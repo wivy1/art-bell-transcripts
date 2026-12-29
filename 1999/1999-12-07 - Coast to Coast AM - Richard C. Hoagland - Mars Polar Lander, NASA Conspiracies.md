@@ -74,7 +74,13 @@ Yeah. Oh my gosh.
 Yeah, I, I.
 
 [00:06:51] Richard C. Hoagland:  
-Anyway, the Da Vinci route, notwithstanding, at the beginning of anything we try to do as human beings, we're always dumb and stupid. We don't know what we're doing, and a lot of people pay you know the ultimate price to give us valuable, priceless information about how to do things. I lived. I grew up with the space program. I probably, and I want to you know say this as modestly as I can, but I probably have forgotten more than Miles O'Brien will ever know. And I wish I had been at CNN, you know, asked to ask some questions of these guys in these press conferences because all the wrong questions were asked, and all the right questions never even got got a nod.
+Anyway, the Da Vinci route, notwithstanding, at the beginning of anything we try to do as human beings, we're always dumb and stupid. We don't know what we're doing, and a lot of people pay you know the ultimate price to give us valuable, priceless information about how to do things. I lived. I grew up with the space program. I probably, and I want to you know say this as modestly as I can, but I probably have forgotten more than Miles O'Brien will ever know. And I wish I had been at CNN, you know, asked to ask some questions of these guys in these press conferences because all the wrong questions were asked,
+
+[00:07:30] Art Bell:  
+Sure.
+
+[00:07:30] Richard C. Hoagland:  
+and all the right questions never even got got a nod.
 
 [00:07:34] Art Bell:  
 I can't imagine they didn't come to you. That CNN would not come to you, with our old friend gone. I would have imagined they'd have come directly to you, John Holliman.
@@ -311,7 +317,13 @@ Which may be exactly. I mean, I can't rule out what you're saying.
 Well, again, as I try to do, I try to document these outrageous, you know, assertions. And tonight I have some pretty extraordinary and outrageous documentation of the outrageous assertions. And I must tell you that the audience at the Preparedness Expo was absolutely bowled over. They were dumbfounded with what we have now been able to put together. And we worked very hard on this. I was working most of this of the summer, even during my recovery from the heart attack, to put these pieces together. Because I frankly think, as I did 10, 15, 20 years ago, that NASA is our last best hope. If we do not diversify, if we don't take the lessons from the solar system, if we don't understand the planet we live on as a planet, if we don't put human beings, you know, on Mars and on the Moon and in the rest of the solar system, the things that nature itself has planned for this planet, if we don't gather enough information to swing the difference to make a difference, are going to wind up with an awful lot of us being very, very, very sorry with nothing we can do about it.
 
 [00:25:15] Art Bell:  
-Well, Richard, right now they just reported the Arctic ice is 40% thinner than it was two decades ago. Now the New York Times is tonight reporting the North Atlantic Current may be changing now. If all of this happens, there may be indeed some very dark days ahead for Earth. Very dark days.
+Well, Richard, right now they just reported the Arctic ice is 40% thinner
+
+[00:25:23] Richard C. Hoagland:  
+Yes.
+
+[00:25:23] Art Bell:  
+than it was two decades ago. Now the New York Times is tonight reporting the North Atlantic Current may be changing now. If all of this happens, there may be indeed some very dark days ahead for Earth. Very dark days.
 
 [00:25:40] Richard C. Hoagland:  
 And the high leverage of space technology. I mean, I have worked with people for like Gerry O'Neill and Jerry Gray, who was at the one of the basic trade groups of aerospace trade groups. I mean, over the years, I have done a lot of mainstream things trying to get space industrialization to be realized.

@@ -223,13 +223,22 @@ I mean, even Philip Klass. Okay, he did not even debunk us last year when we did
 Philip Klass, in fact, took notice and said, "Oh my, very interesting," didn't he?
 
 [00:16:12] Jose Escamilla:  
-Yeah, he said, "Look, it's definitely not a hoax." He said, "If it is a hoax, he definitely fooled me." You know,
-
-[00:16:19] Art Bell:  
-And you know, Mr. Klass, you know -
+Yeah, he said, "Look, it's definitely not a hoax." He said, "If it is a hoax, he definitely fooled me." You know, and you know, Mr. Klass, you know, nobody -
 
 [00:16:22] Art Bell:  
-For Phil Klass, that's like an endorsement. Believe me, it is. I know Phil.
+For Phil Klass, for Phil Klass, that's like an endorsement.
+
+[00:16:26] Jose Escamilla:  
+Mm-hmm.
+
+[00:16:26] Art Bell:  
+Believe me.
+
+[00:16:27] Jose Escamilla:  
+It is. I mean -
+
+[00:16:28] Art Bell:  
+I know Phil.
 
 [00:16:29] Jose Escamilla:  
 That's the first time that he's ever not debunked something. Instead, he said, "I'd like to see further evidence."
@@ -1882,7 +1891,16 @@ Good evening, Art. Good evening, Jose.
 Good evening.
 
 [01:49:35] Caller 14:  
-Jose, you're talking about some very high-speed maneuverings, and it's difficult for us to consider those kind of things without us thinking in terms of technology. But in an organic sense, a cheetah gets moving at 80 miles an hour, and it's chasing down a prey, and it moves with every hair of that animal, with every little movement, nuance of movement, and it makes its response within a split second. Now that's doing just about 80 miles an hour.
+Jose, you're talking about some very high-speed maneuverings, and it's difficult for us to consider those kind of things without us thinking in terms of technology. But in an organic sense, a cheetah gets moving at 80 miles an hour, and it's chasing down a prey,
+
+[01:49:50] Art Bell:  
+Right.
+
+[01:49:50] Jose Escamilla:  
+Right.
+
+[01:49:50] Caller 14:  
+and it moves with every hair of that animal, with every little movement, nuance of movement, and it makes its response within a split second. Now that's doing just about 80 miles an hour.
 
 [01:50:02] Jose Escamilla:  
 Right.

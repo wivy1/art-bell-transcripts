@@ -1157,10 +1157,10 @@ All right, maybe we can squeeze in one more. Diane in Washington, you're on with
 Yes, Art and Jim. Art, a long time ago, you did a show with a guest on who simply said, "If you want to go to another planet, simply ask." You remember that show?
 
 [02:37:22] Art Bell:  
-Vaguely, I remember the question. Yes. Yeah.
+Vaguely, I remember the question. Yes.
 
-[02:37:25] Caller 16 (Diane):  
-Well, I did. I did it that night, and indeed, I did. And long before Jim was on your show, I did travel to another planet. And Jim, I met your was shown in three spheres by my companions, exactly who you describe. But I was not shown on the reptile ones, the bottom parts of them.
+[02:37:24] Caller 16 (Diane):  
+Yeah. Uh-huh. Well, I did. I did it that night, and indeed, I did. And long before Jim was on your show, I did travel to another planet. And Jim, I met your was shown in three spheres by my companions, exactly who you describe. But I was not shown on the reptile ones, the bottom parts of them.
 
 [02:37:49] Art Bell:  
 All right, I'm sorry, hon. We're out of time, Jim. What an incredible interview! Your book, of course, is The Keepers. That's the title: An Alien Message for the Human Race. The Keepers. You're going to want to grab a hold of that. Jim, We'll do another show soon.

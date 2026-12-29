@@ -1247,10 +1247,10 @@ Oh gosh, that's a long story. Let's see. I guess I was always. I grew up in Detr
 Sure was. Yep. Yep. I remember it.
 
 [00:46:15] Marilyn Schlitz:  
-That was a fertile time for all of us.
+That was a fertile time for all of us, I think.
 
 [00:46:17] Art Bell:  
-I think. Yes. Yes, indeed.
+Yes. Yes, indeed.
 
 [00:46:18] Marilyn Schlitz:  
 And so I had the opportunity to go to an undergraduate program at Wayne State University, and the curriculum was really around the idea of revolutions in thought. So we really looked at the ways in which our model of reality changes. You know, every 100 years, or now it's been accelerating so that the world view is changing more rapidly. But the idea that what we assume to be hard and fast rules about the nature of reality have actually changed over time, and that excited me. I thought, you know, we may be capable of many more things than the dominant worldview allows for. So that got me interested in things like parapsychology and the study of remote viewing. These were ideas that I thought serious scientists were looking at with rigor, and yet they were things that that didn't fit within the dominant view of what was possible, so that excited me.
@@ -1409,10 +1409,16 @@ And I would be in another room, and at random times throughout a session, I woul
 How about something less personally embarrassing, like perhaps just raising my heartbeat?
 
 [00:57:27] Marilyn Schlitz:  
-Yes. Huh. Well, it's all about yes. The idea of accelerating the physiology in some way.
+Yes.
 
-[00:57:35] Art Bell:  
-Huh.
+[00:57:27] Art Bell:  
+Uh-huh.
+
+[00:57:30] Marilyn Schlitz:  
+Well, it's all about yes. The idea of accelerating the physiology in some way.
+
+[00:57:34] Art Bell:  
+Yes. Uh-huh.
 
 [00:57:35] Marilyn Schlitz:  
 Just some way to measure a difference.
@@ -1754,7 +1760,13 @@ So, if you feel that way, then you're going to hate my next question. Sorry. If 
 Yeah, I think that's an important question. I think that anything that can be used for good can be used for evil.
 
 [01:21:25] Art Bell:  
-Really? Sure. Now you see a lot of remote viewers that I talk to and people in this field say no. You really can't use it in that way. I've maintained otherwise, and I think that they just have not tried. Many or most of them, I'm sure, are good people. But it does seem to me that whatever has a plus has a negative.
+Really?
+
+[01:21:26] Marilyn Schlitz:  
+Sure.
+
+[01:21:27] Art Bell:  
+Now you see a lot of remote viewers that I talk to and people in this field say no. You really can't use it in that way. I've maintained otherwise, and I think that they just have not tried. Many or most of them, I'm sure, are good people. But it does seem to me that whatever has a plus has a negative.
 
 [01:21:44] Marilyn Schlitz:  
 I think so.

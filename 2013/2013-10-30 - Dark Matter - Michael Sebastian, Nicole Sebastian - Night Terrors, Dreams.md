@@ -334,7 +334,13 @@ I knew it. Okay. Good. Excellent. I am fascinated by witchcraft actually. And I 
 Exactly.
 
 [00:44:06] Art Bell:  
-Yes. Okay. You- All right. So, where do you want to go? There are so many places we can go from here. I think dream intrusion is a great place to go. Is it possible? And I know you're going to say yes that somebody can actually enter your dream. This is frightening, really. It is frightening. Enter your dream and influence you, or even worse, somebody with evil intentions can harm you in the dream state. That's going to take a lot of explaining.
+Yes. Okay.
+
+[00:44:07] Nicole Sebastian:  
+HU, HU, HU.
+
+[00:44:09] Art Bell:  
+Mm. HU, HU, HU. All right. So, where do you want to go? There are so many places we can go from here. I think dream intrusion is a great place to go. Is it possible? And I know you're going to say yes that somebody can actually enter your dream. This is frightening, really. It is frightening. Enter your dream and influence you, or even worse, somebody with evil intentions can harm you in the dream state. That's going to take a lot of explaining.
 
 [00:44:43] Nicole Sebastian:  
 Yes, yes, indeed. You know, dream intrusion, and it's real. It's easy to identify, actually, Art, when someone has a dream or nightmare. You know, let's just call it a dream, anyhow. When an individual has a dream and it's so out of character. That is how you know and identify dream intrusion. The dream you have is so out of character for you, your state of consciousness, your typical dreams. That's how you know. Maybe you know you're in the dream, and all of a sudden, you know you're having sex with your boss in the dream state, and it's something you know that would never enter your mind. It has never entered your mind, and it's something so out of character. That's how you know dream intrusion has occurred.
@@ -625,10 +631,16 @@ Yeah. Ooh. I don't know who sent you that. Was that anonymous?
 There was no return address, and I, you know. So yeah, it was.
 
 [01:13:27] Nicole Sebastian:  
-That was some bad karma. On that. Yeah.
+That was some bad karma on that per-.
 
 [01:13:29] Art Bell:  
-Bad, bad, bad. Yeah. All right, let's move on now. You've actually got something you want to talk about called astral or psychic criminals. How do they take advantage of us in our dreams, and can we call? Ha ha ha! But I heard you mention them earlier-the astral police. Now, first of all, there are astral or psychic criminals. Yes?
+Yeah, bad, bad, bad. Mm-hmm.
+
+[01:13:31] Nicole Sebastian:  
+Yeah.
+
+[01:13:32] Art Bell:  
+All right, let's move on now. You've actually got something you want to talk about called astral or psychic criminals. How do they take advantage of us in our dreams, and can we call? Ha ha ha! But I heard you mention them earlier-the astral police. Now, first of all, there are astral or psychic criminals. Yes?
 
 [01:13:52] Michael Sebastian:  
 Yes. And they exist on the astral plane. Once again, as above, so below. Just like they exist here, there are criminals who take advantage of us in our dreams. People who take advantage of us whenever we're in our astral bodies, and are not fully protected, or possibly. Maybe we stumble into a bad neighborhood, someplace we're not familiar with, and we get out of our depth, and we can come to harm by these psychic criminals.

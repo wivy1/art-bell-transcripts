@@ -593,7 +593,13 @@ Well, it was a great departure from anything else that has ever been done. I was
 Hello.
 
 [00:56:16] Art Bell:  
-Hello. Yes, sir.
+Hello.
+
+[00:56:16] Caller 4 (Floyd Holmes):  
+Art Bell?
+
+[00:56:17] Art Bell:  
+Yes, sir.
 
 [00:56:17] Caller 4 (Floyd Holmes):  
 Let me turn off my radio.
@@ -1868,7 +1874,13 @@ I was there. I remember that.
 Hey, did you see that show that the Discovery Channel is now running on UFOs?
 
 [02:20:19] Art Bell:  
-I- yes, I've heard about it. A lot of people have called me about it. Really?
+I- yes, I've heard about it. A lot of people have called me about it.
+
+[02:20:21] Caller 20 (Richard):  
+Really?
+
+[02:20:22] Art Bell:  
+I didn't see it.
 
 [02:20:22] Caller 20 (Richard):  
 I suggest that you might want to watch it. It shows the planes that you had on your show. They were talking about at least the smoke trail with the donuts around it and all that.
@@ -1964,10 +1976,16 @@ In Pahrump. That's P-A-H-R-U-M-P, Nevada, or N V. Zip code 89041-4755.
 Yeah, and great. I'll get that in the mail tomorrow.
 
 [02:22:02] Art Bell:  
-All right, I'll look forward to that. And she is right. I've heard the same thing. Now, discovery means, I think, recognizing what you're seeing. But she may be exactly right that 2 years ago they got an image of it and simply at that time did not identify it. I'll look forward to getting that photograph. Now, maybe it's just me, but you know we're talking tonight about a sort of an altered sense of reality, a time when you feel a little bit as though things are not quite in sync. I'm having one of those nights tonight. In fact, now I just went outside and I looked at our desert sky. Lo and behold, it is as clear as it can be. The stars are shining and bright, but you know what? There is no moon. At least no moon I can find. Now are we at a new moon? We probably are. Just my luck. It finally clears up, and there's no moon. Now, as you know, I have a telescope, and I'm not adverse to trying some of the other stars or planets to look at. But I thought I would begin with something easy, like the moon. And finally, we get a clear night, and I see no moon. West of the Rockies, you're on the air. Hello.
+All right, I'll look forward to that. And she is right. I've heard the same thing. Now, discovery means, I think, recognizing what you're seeing. But she may be exactly right that 2 years ago they got an image of it and simply at that time did not identify it. I'll look forward to getting that photograph. Now, maybe it's just me, but you know we're talking tonight about a sort of an altered sense of reality, a time when you feel a little bit as though things are not quite in sync. I'm having one of those nights tonight. In fact, now I just went outside and I looked at our desert sky. Lo and behold, it is as clear as it can be. The stars are shining and bright, but you know what? There is no moon. At least no moon I can find. Now are we at a new moon? We probably are. Just my luck. It finally clears up, and there's no moon. Now, as you know, I have a telescope, and I'm not adverse to trying some of the other stars or planets to look at. But I thought I would begin with something easy, like the moon. And finally, we get a clear night, and I see no moon. West of the Rockies, you're on the air.
 
-[02:23:38] Caller 22:  
-Hello. Art Bell?
+[02:23:37] Caller 22:  
+Hello?
+
+[02:23:38] Art Bell:  
+Hello.
+
+[02:23:39] Caller 22:  
+Art Bell?
 
 [02:23:39] Art Bell:  
 That's me.

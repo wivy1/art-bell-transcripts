@@ -1371,7 +1371,19 @@ Yeah.
 Shame on you.
 
 [02:03:43] Caller 7 (Rob):  
-Really. Yeah. Was originally Hollywoodland. Interesting. Oh yeah, that's right. I remember the sign used to be longer. I saw in the '20s the footages. Yes, it Hollywood and then Land on them. Yeah, that's right. Oh God, that was so long ago. Wow. So it's open lines right now, right? Yep. Okay. Well, anyway, your guess was real interesting there.
+Really.
+
+[02:03:44] Art Bell:  
+Yeah. Was originally Hollywoodland.
+
+[02:03:48] Caller 7 (Rob):  
+Interesting. Oh yeah, that's right. I remember the sign used to be longer. I saw in the '20s the footages. Yes, it Hollywood and then Land on them. Yeah, that's right. Oh God, that was so long ago. Wow. So it's open lines right now, right?
+
+[02:03:59] Art Bell:  
+Yep.
+
+[02:04:00] Caller 7 (Rob):  
+Okay. Well, anyway, your guest was real interesting there.
 
 [02:04:03] Art Bell:  
 Yes, he was.

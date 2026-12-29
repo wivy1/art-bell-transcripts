@@ -265,7 +265,19 @@ Hi. My name is Candy, and I'm calling from Sacramento.
 Yes, Candy.
 
 [00:25:04] Caller 6 (Candy):  
-Well, my story is a pretty scary one. I haven't told many people this throughout my lifetime. I'm 36 now, and I remember the weather was hot, so it must have been around June or August in the summer months from school, and I was in the sixth grade, and the family was on vacation and at home. I didn't go with them wherever they went to. I can't remember that now. But Grandpa stayed with me, and he was in the living room, and I was coloring at the dining room table. And I had one of these old organs in my room, and down the hallway I could hear this music coming from the organ, and I knew I didn't leave it on, and it didn't play by itself.
+Well, my story is a pretty scary one. I haven't told many people this throughout my lifetime. I'm 36 now,
+
+[00:25:12] Art Bell:  
+Mm-hmm.
+
+[00:25:14] Caller 6 (Candy):  
+and I remember the weather was hot, so it must have been around June or August in the summer months from school, and I was in the sixth grade, and the family was on vacation and at home. I didn't go with them wherever they went to. I can't remember that now. But Grandpa stayed with me, and he was in the living room, and I was coloring at the dining room table.
+
+[00:25:50] Art Bell:  
+Mm-hmm.
+
+[00:25:50] Caller 6 (Candy):  
+And I had one of these old organs in my room, and down the hallway I could hear this music coming from the organ, and I knew I didn't leave it on, and it didn't play by itself.
 
 [00:26:07] Art Bell:  
 Right.
@@ -1654,7 +1666,13 @@ Hi, Art. This is Robert calling from Little Rock. How are you doing tonight?
 Hey, Robert.
 
 [02:22:36] Caller 36 (Robert):  
-About 10 years ago, I was in my apartment, and I was reading a book. Well, it was The Exorcist by William Peter Blatty, and it was around midnight on a Saturday night, and I had I have I had like a collection of comic book action figures, just kind of lined up on a shelf, you know, like Superman and Batman and so on. And one of them was Morbius, the Living Vampire, which is a good guy in the Marvel Comics Storylines, but he's a pretty sinister-looking character, and they were way up on a shelf above a set of dresser drawers. And so I'm reading the book, and it's midnight, and you know the room doesn't shake, a truck doesn't drive by, there wasn't like a gust of wind or anything, but the Morbius figure, and only that figure, plopped off the shelf and landed into an open drawer of underwear. At the time, it was, it's funny, you know, it's kind of weird, but you know, I don't know if maybe somebody was, you know, like if the spirits were trying to say anything about me, or you know, trying to be funny, but you know, at the time at 12 in the morning, especially when you're reading The Exorcist, it's a little creepy.
+About 10 years ago, I was in my apartment, and I was reading a book. Well, it was The Exorcist by William Peter Blatty, and it was around midnight on a Saturday night, and I had I have I had like a collection of comic book action figures, just kind of lined up on a shelf, you know, like Superman and Batman and so on. And one of them was Morbius, the Living Vampire, which is a good guy in the Marvel Comics Storylines, but he's a pretty sinister-looking character, and they were way up on a shelf above a set of dresser drawers. And so I'm reading the book, and it's midnight, and you know the room doesn't shake, a truck doesn't drive by, there wasn't like a gust of wind or anything, but the Morbius figure, and only that figure, plopped off the shelf and landed into an open drawer of underwear.
+
+[02:23:48] Art Bell:  
+Mm-hmm.
+
+[02:23:50] Caller 36 (Robert):  
+At the time, it was, it's funny, you know, it's kind of weird, but you know, I don't know if maybe somebody was, you know, like if the spirits were trying to say anything about me, or you know, trying to be funny, but you know, at the time at 12 in the morning, especially when you're reading The Exorcist, it's a little creepy.
 
 [02:24:10] Art Bell:  
 Maybe Morbius just had a big fetish.

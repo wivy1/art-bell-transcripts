@@ -49,10 +49,10 @@ All right. Well, now there's also, without going into a long thing about it, the
 Well, this is something I pointed out, you know, 17 years ago that because of all the conditions of Europa, living there in this incredible tidal action of Jupiter. if Io, which we saw in '79 from the Voyager images, has this incredible volcanic activity, literally turning that little moon inside out, it's also about the size of our moon, about 2,000 miles across. Then I reasoned then, and the data now supports the idea that there is internal heating due to tidal energy stolen from Jupiter inside Europa, which could fuel undersea volcanoes and could provide the oases, the nexes for some kind of evolutionary process, up to and including microbes. And I believe stunning things far beyond microbes. But of course, NASA was 17 years behind us back then, and they're about 17 years behind us now. They were just dealing with possibilities of microbes tonight, and frankly, because of hyperdimensional physics, which we have seen played out in the heavens, allow the sun. I think that the evolution on Europa is much more exciting, and in fact, that's the quiet behind the scenes reason for this flat all out push now to send missions to Europa. Huntress was talking about less than two years.
 
 [00:05:36] Art Bell:  
-All right, we will get into depth about what you think might be there. I don't
+All right, we will get into depth about what you think might be there.
 
 [00:05:41] Richard C. Hoagland:  
-Believe you just said that
+I don't believe you just said that
 
 [00:05:43] Art Bell:  
 Next week. Yes, I did say that, didn't I? Congratulations, Richard. It's certainly deserved.
@@ -448,13 +448,7 @@ Glass does not conduct electricity.
 I know, but this does, and we don't know why. So there's a scientific mystery, Jesse's implant.
 
 [00:28:12] Art Bell:  
-Who
-
-[00:28:13] Whitley Strieber:  
-Who
-
-[00:28:13] Art Bell:  
-Looked at that, Whitley?
+Who, who looked at that, Whitley?
 
 [00:28:14] Whitley Strieber:  
 A scientific research organization here in Texas that I've been working with for about a year studying implants, and I can't say their name yet because they're not ready to go public.
@@ -913,10 +907,10 @@ Well, look, I don't for one second blame Guy Kirkwood. If somebody tells you you
 Of course not. And I think that Kirkwood was extremely courageous to come on the air.
 
 [01:00:33] Art Bell:  
-Well, right. I told him earlier I thought it was his best. You know, being public-it's
+Well, right. I told him earlier I thought it was his best. You know, being public-
 
 [01:00:39] Whitley Strieber:  
-A very good defense against people people who are obviously vulnerable in this way.
+It's a very good defense against people people who are obviously vulnerable in this way.
 
 [01:00:44] Art Bell:  
 Yeah.
@@ -1015,16 +1009,22 @@ Oh,
 And begin to wipe its mouth with a little cloth, handling it in a not very sensitive manner. I think they handle it like they might a dangerous animal. They certainly don't handle it as we would handle another human being at all. Oh, God! And one of the things that was so distressing to me was the whole situation seemed so brutal. And I thought to myself, this because of these thugs in this cover up. If this is real, this video is real. This is the face that mankind is turning to this other world, and I was deeply shamed by what I saw, hoping that it was a hoax.
 
 [01:06:07] Art Bell:  
-And you, you, would you think that'll be okay? I know. Then they had you watch it as a group.
+And you, you, would you think that'll be- Okay, I know then they had you watch it as a group.
 
 [01:06:14] Whitley Strieber:  
 Yes.
 
 [01:06:15] Art Bell:  
-And then you had an opportunity to talk with the others. Yeah. So the hoax or valid question aside for a second, what was the reaction of the rest of the group? Was it like yours or different? Well,
+And then you had an opportunity to talk with the others.
+
+[01:06:18] Whitley Strieber:  
+Yeah.
+
+[01:06:18] Art Bell:  
+So the hoax or valid question aside for a second, what was the reaction of the rest of the group? Was it, was it like yours or different?
 
 [01:06:26] Whitley Strieber:  
-I can't speak for the others. I don't think the others had as strong an emotional reaction. At least they didn't give any evidence, in my eyes, to it. I think that they tended to be very cautious about the video, simply because I think everybody in this community is aware of the fact that there is a very high level of hoaxing going on. Lots and lots of fakes are around.
+Well, I can't speak for the others. I don't think the others had as strong an emotional reaction. At least they didn't give any evidence, in my eyes, to it. I think that they tended to be very cautious about the video, simply because I think everybody in this community is aware of the fact that there is a very high level of hoaxing going on. Lots and lots of fakes are around.
 
 [01:06:48] Art Bell:  
 Oh, don't we know it?
@@ -1153,16 +1153,16 @@ Victor,
 Victor, yes, and he's describing the tape and describing the situation and some of the things he says are weak, to be frank. One of the things he says is that a telepath, that the man who is trying to interview the alien is a telepath, and the man who's sitting, seen sitting, in sort of in profile, sitting near the alien, and that the telepathic communication was unsuccessful because of the being's stress; it was incoherent, and that that whole scenario struck me as being made up or improbable in the same sense that the famous interview with, I believe, was Falcon, who turned out to be a gentleman named Richard Doty,
 
 [01:15:47] Art Bell:  
-Who
+Mm-hmm.
 
 [01:15:48] Whitley Strieber:  
-Used to say that the captured alien, the alien that had been captured back in the late '40s, had had its vocal cords repaired by Air Force surgeons so that it could talk,
+Who used to say that the captured alien, the alien that had been captured back in the late '40s, had had its vocal cords repaired by Air Force surgeons so that it could talk,
 
 [01:16:00] Art Bell:  
-And
+Hmm.
 
 [01:16:00] Whitley Strieber:  
-Which is just ridiculous because in the late '40s we couldn't even repair human human vocal cords, let alone alien vocal cords. And this had that same flavor; it's just sort of like an updated version of the same thing. The other thing that he said that was was not very believable was that the beings behind the glass, because of the danger of infection, that they were concerned that the being would become infected by some kind of microbe from our planet, because they themselves had eliminated all viruses and microbes from their world long many thousands of years ago. And I don't know; I'm quite sure you're aware of the way one of the ways our environment works is it's dependent upon the function, especially of microbes.
+And which is just ridiculous because in the late '40s we couldn't even repair human human vocal cords, let alone alien vocal cords. And this had that same flavor; it's just sort of like an updated version of the same thing. The other thing that he said that was was not very believable was that the beings behind the glass, because of the danger of infection, that they were concerned that the being would become infected by some kind of microbe from our planet, because they themselves had eliminated all viruses and microbes from their world long many thousands of years ago. And I don't know; I'm quite sure you're aware of the way one of the ways our environment works is it's dependent upon the function, especially of microbes.
 
 [01:16:55] Art Bell:  
 Oh yes,

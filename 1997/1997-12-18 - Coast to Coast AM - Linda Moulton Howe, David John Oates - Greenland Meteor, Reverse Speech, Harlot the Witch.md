@@ -1358,7 +1358,13 @@ Very significant reversal. Yeah, when I was scared, I mean. So you know, she's n
 Jesus said. Every time I say that name, well, he said, the Father in heaven knows all.
 
 [01:20:03] David John Oates:  
-And hell, and I was scared to meet him. Yeah, when I was scared, I mean. Yeah, when I was scared, I mean. Okay. All right. Clear. Very clear. Now she's the next one. She talked about going to churches and sitting in the congregations, and we get back to the harlot who we have come to know on your program and some of her motives. That was the and here we go.
+And hell, and I was scared to meet him. Yeah, when I was scared, I mean. Yeah, when I was scared, I mean. Okay. All right.
+
+[01:20:13] Art Bell:  
+Boy. Clear.
+
+[01:20:15] David John Oates:  
+Very clear. Now she's the next one. She talked about going to churches and sitting in the congregations, and we get back to the harlot who we have come to know on your program and some of her motives. That was the and here we go.
 
 [01:20:34] Harlot (recording):  
 I have went into churches, I guess I've been coast to coast, and I have been to these churches and I have sat in their congregations. I have become active in their churches.

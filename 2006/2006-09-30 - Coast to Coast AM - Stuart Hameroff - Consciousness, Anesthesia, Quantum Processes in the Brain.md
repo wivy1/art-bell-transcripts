@@ -844,16 +844,19 @@ Well, they're even doing that with television, Doctor. In other words, scan line
 Huh? Well, it could be. I mean, as I said, generally we don't see as much as we think we see because we fill in what we don't see.
 
 [02:04:57] Art Bell:  
-I hear you. All right, let's go to the phone and see what we get. Wildcard line, you're on the air with Dr. Stuart Hameroff.
+I hear you. All right, let's go to the phone and see what we get. Wildcard line, you're on the air with Dr. Stuart Hameroff. Hi.
 
 [02:05:02] Caller 10 (Jeff):  
-Hi. Hi. This is Jeff in Grosse Pointe, Michigan, just outside of Detroit.
+Hi. This is Jeff in Grosse Pointe, Michigan, just outside of Detroit.
 
 [02:05:06] Stuart Hameroff:  
 Hi, Jeff.
 
-[02:05:06] Caller 10 (Jeff):  
-Yes, sir. Have you ever done any experiments at all, or and done any surveys with people who have been put to sleep in surgery, and they remember what's going on? Because I've had several surgeries as a child, and I'm almost 30 now. But here in at our children's hospital, what we offer our patients is, in case of a if you don't want to give a shot, they can breathe through this mask, and we have several different flavors: cherry, orange, bubble gum. I'm sure you're familiar with those.
+[02:05:06] Art Bell:  
+Yes, sir.
+
+[02:05:08] Caller 10 (Jeff):  
+Have you ever done any experiments at all, or and done any surveys with people who have been put to sleep in surgery, and they remember what's going on? Because I've had several surgeries as a child, and I'm almost 30 now. But here in at our children's hospital, what we offer our patients is, in case of a if you don't want to give a shot, they can breathe through this mask, and we have several different flavors: cherry, orange, bubble gum. I'm sure you're familiar with those.
 
 [02:05:39] Stuart Hameroff:  
 Yeah.
@@ -1093,7 +1096,7 @@ Good morning, Art.
 Good morning.
 
 [02:27:14] Caller 16:  
-Dr. Stuart.
+Good morning, Dr. Stuart.
 
 [02:27:16] Stuart Hameroff:  
 Hey, how are you? Good morning.

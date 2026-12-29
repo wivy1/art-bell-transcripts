@@ -110,11 +110,23 @@ Yes. Yeah. I was thinking. I was wondering, do you think Atlanteans deal with sh
 [00:16:32] Art Bell:  
 Oh, I yes, thank you. I think shadow people have been around for the Atlanteans and the Romans and the Greeks and everybody who's been on Earth, and that may go back somewhat further than we believe. Well, gee, a craft over my house, a craft over my house, wonderful! I'll look forward to seeing that photograph. Wild Card Line, you're on the air. Hello.
 
-[00:17:03] Caller 2:  
-Hello. Hi. Hello. Hello. Hello. Hello. Hello.
+[00:17:00] Caller 2:  
+Hello.
 
-[00:17:10] Art Bell:  
-Shall we dance?
+[00:17:01] Art Bell:  
+Hi. Hello?
+
+[00:17:03] Caller 2:  
+Hello.
+
+[00:17:04] Art Bell:  
+Hello. Hello.
+
+[00:17:08] Caller 2:  
+Hello.
+
+[00:17:08] Art Bell:  
+Hello. Shall we dance? Hello?
 
 [00:17:15] Caller 2:  
 Hello.
@@ -1652,10 +1664,10 @@ Do we know what that means? What it says?
 Yes. Melchizedek.
 
 [01:46:17] Art Bell:  
-Really.
+Really. Really.
 
-[01:46:19] Glenn Kimball:  
-Really. Yes. You know who Melchizedek was?
+[01:46:20] Glenn Kimball:  
+Yes. You know who Melchizedek was?
 
 [01:46:22] Art Bell:  
 Yes.
@@ -1913,10 +1925,16 @@ Ah, circle with an X.
 You got to go all the way to the very bottom of the right side of the V.
 
 [01:52:42] Art Bell:  
-Yes. Okay. Fine. It would appear to be the end.
+Yes. Okay. Fine. It would appear to me to be the end.
 
 [01:52:46] Glenn Kimball:  
-Yeah, it would appear to be the end. We drilled a hole there into the cave.
+Yeah, it would appear to be the end.
+
+[01:52:49] Art Bell:  
+Yes.
+
+[01:52:49] Glenn Kimball:  
+We drilled a hole there into the cave.
 
 [01:52:51] Art Bell:  
 You did.

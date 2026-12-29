@@ -2663,7 +2663,13 @@ Where we go through all the weird areas I've been right will be appropriate.
 Oh, I'd love to. All right, wild card line. You're on the air with Richard C. Hoagland.
 
 [02:39:06] Caller 6 (Meredith):  
-Hi. Hi. My name's Meredith, and I'm calling from Georgia.
+Hi.
+
+[02:39:06] Art Bell:  
+Hi.
+
+[02:39:07] Caller 6 (Meredith):  
+My name's Meredith, and I'm calling from Georgia.
 
 [02:39:10] Art Bell:  
 Okay, Meredith.
@@ -2672,10 +2678,10 @@ Okay, Meredith.
 Meredith, can you speak up a bit?
 
 [02:39:11] Art Bell:  
-Yeah, you're going to have to yell at us, hon. Okay.
+Yeah, you're going to have to yell at us, hon.
 
 [02:39:13] Caller 6 (Meredith):  
-Well, I wanted to mention that when you just were saying that about Mars, and well, I know Jupiter. You know, could there have ever been a planet in between those two?
+Okay. Well, I wanted to mention that when you just were saying that about Mars, and well, I know Jupiter. You know, could there have ever been a planet in between those two?
 
 [02:39:26] Richard C. Hoagland:  
 Yes, that's the whole idea.

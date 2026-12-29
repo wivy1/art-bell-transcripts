@@ -128,13 +128,19 @@ Right, but you just did so. You just did so. Let's get this out of the way. How 
 I made a clear, concise conclusion after thinking about it for literally a day, a day and a half. And I turned to my road manager, and he said, "You're out of your mind. Why are you saying this?" I said, "I'm absolutely certain this is going to take place, but I'm also certain, and I hope I'm here. I'm going home every Monday, Tuesday, and Wednesday because of work in the East Coast. I hope I'm here. The day or day will happen because one way or the other. I'm going to hold a press conference the next day and explain a couple of things. The further reasons behind this, and why I feel in the climate of the world today, since 9/11, that this takes on remarkably more serious significance than just some report that's going to be talked about for the next century.
 
 [00:13:44] Art Bell:  
-Okay, stop again. You still haven't answered my question. Exactly, in what manner did this come to you? Did this come to you over a? You said a period of time. Did you just begin to form a conclusion? Did you see something?
+Okay, stop again. You still haven't answered my question. Exactly, in what manner did this come to you? Did this come to you over a? You said a period of time. Did you just begin to form a conclusion?
+
+[00:13:57] The Amazing Kreskin:  
+Yes.
+
+[00:13:57] Art Bell:  
+Did you see something?
 
 [00:13:58] The Amazing Kreskin:  
-It didn't happen immediately. I did not see anything. I didn't get any visions.
+It didn't happen immediately. I did not see anything. I didn't get any visions, no.
 
 [00:14:01] Art Bell:  
-No. Okay.
+Okay.
 
 [00:14:02] The Amazing Kreskin:  
 It came. It came over a series of. Now I have through the years studied the history of sightings. You know, aren't the only thing we ever really learn from history? As I'm sure you agree, is that we never learn from history. When history does tend to repeat itself, if only we would study it. If we would study it regarding wars, if we study it regarding famines, if we study it regarding changes of society,
@@ -2702,7 +2708,13 @@ Oh, absolutely, and that's one of those things that I take pride in doing.
 You know that's tough stuff because again in Japan, you'd stick out like a sore thumb. Any American in Japan sticks out like a sore thumb, and you start approaching areas where women are kept in slavery like that, and you're in immediate, absolute, life-threatening danger.
 
 [02:23:36] Gabriel:  
-Yes. Yes, sir. So definitely be the case.
+Yes. Yes, sir.
+
+[02:23:37] Art Bell:  
+So-
+
+[02:23:37] Gabriel:  
+That would definitely be the case.
 
 [02:23:38] Art Bell:  
 So how would you get a girl out?

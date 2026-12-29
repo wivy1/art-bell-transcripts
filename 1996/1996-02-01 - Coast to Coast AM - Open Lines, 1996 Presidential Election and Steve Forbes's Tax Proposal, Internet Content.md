@@ -1711,7 +1711,13 @@ A decade.
 Well, okay. Have you changed that much? I bought your book.
 
 [01:30:33] Art Bell:  
-Oh, you did. Well, then you see a current photo of me in there. So you tell me, have I changed?
+Oh, you did.
+
+[01:30:35] Caller 17:  
+Mm-hmm.
+
+[01:30:36] Art Bell:  
+Well, then you see a current photo of me in there. So you tell me, have I changed?
 
 [01:30:38] Caller 17:  
 No.

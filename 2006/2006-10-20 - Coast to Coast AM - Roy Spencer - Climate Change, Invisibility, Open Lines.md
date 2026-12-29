@@ -770,7 +770,7 @@ Yeah.
 Are you guys actually Russian agents? Agents of the devil?
 
 [01:25:17] J.C.:  
-Yeah. How much vodka have you drank tonight, you Russian rosy communist?
+Yeah. How much vodka have you drank tonight, you Russian Rooskie communist?
 
 [01:25:22] Caller 11 (Jeff):  
 Well, I'm French, actually.
@@ -1793,10 +1793,7 @@ Ah, okay. Dexter is a Showtime series. He's a cop, but he's also a serial killer
 Uh huh. So he does what the courts are unable to accomplish.
 
 [02:05:08] Caller 22 (Alan):  
-Yeah.
-
-[02:05:09] Caller 22 (Alan):  
-Okay, sir. Well, thank you, and take care, and good night.
+Yeah. Okay, sir. Well, thank you, and take care, and good night.
 
 [02:05:12] Art Bell:  
 Yes, good night indeed. From South Korea, just a bit north here. Let's go to Cape Cod, Massachusetts, and Greg. Hello, Greg.
@@ -2141,10 +2138,10 @@ What do you? What kind of impact do you think invisibility would have on the wor
 Well, I personally think that most of the planet is paranoid anyway. Invisibility, you know, it's kind of like I, you know, I once have been well, actually more than once because my friend owned it to a nudist colony, and just being naked strips you of so much of the defenses that we have. So I don't know if it might not be a similar feeling of, you know, if we're all invisible, it certainly reduces us to a common denominator.
 
 [02:29:11] Art Bell:  
-It certainly would, and you're certainly right. Also, by the way, about nudist colonies or nude areas. I went to a nude beach once, and the novelty wears off quite quickly. And I think a lot of people, when they think of nude this or nude that, they attach some sort of sexuality to it, and that's really not the case. I mean, after perhaps in the first few minutes, you know, you're stimulated a little bit, but then with everybody being naked, if anything, it's kind of a killer in my estimation for sexuality. I guess that has to do with, well, that's a whole other topic and a whole other show. Let's go to Canada. We don't have a lot of time. Linda in Canada, you're on the air.
+It certainly would, and you're certainly right. Also, by the way, about nudist colonies or nude areas. I went to a nude beach once, and the novelty wears off quite quickly. And I think a lot of people, when they think of nude this or nude that, they attach some sort of sexuality to it, and that's really not the case. I mean, after perhaps in the first few minutes, you know, you're stimulated a little bit, but then with everybody being naked, if anything, it's kind of a killer in my estimation for sexuality. I guess that has to do with, well, that's a whole other topic and a whole other show. Let's go to Canada. We don't have a lot of time. Linda in Canada, you're on the air. Hi.
 
 [02:29:57] Caller 29 (Linda):  
-Hi. Hi, Art. Art, I've got to tell you this. Your open lines tonight. You know, you're the captain of this of your helm. Believe me, it's great.
+Hi, Art. Art, I've got to tell you this. Your open lines tonight. You know, you're the captain of this of your helm. Believe me, it's great.
 
 [02:30:06] Art Bell:  
 Well, it's great to be doing it. Thank you.

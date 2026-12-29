@@ -2112,7 +2112,13 @@ It will be like you know treating a patient with a chemo chemotherapy or radiati
 Right. Wildcard line, you're on the air with Major Ed Dames. Hello.
 
 [02:46:46] Caller 5:  
-Hi. Hi. I think I know how he could, when he could remote view to give him his little window before the nuclear bomb goes off.
+Hi.
+
+[02:46:47] Art Bell:  
+Hi.
+
+[02:46:48] Caller 5:  
+I think I know how he could, when he could remote view to give him his little window before the nuclear bomb goes off.
 
 [02:46:55] Art Bell:  
 And and

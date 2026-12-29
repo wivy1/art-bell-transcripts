@@ -1655,10 +1655,10 @@ All right. East of the Rockies, you're on the air with Betty Eadie. Hello.
 Hello.
 
 [02:33:23] Art Bell:  
-Yes, sir. Hello. Yes.
+Yes, sir. Hello.
 
 [02:33:24] Caller 3 (Lee):  
-Hi.
+Yes, hi.
 
 [02:33:25] Art Bell:  
 Hi. Where are you, sir?
@@ -1954,10 +1954,22 @@ Yes, it does. It takes on energy of its own, and it's usually the energy that pe
 All right, east of the Rockies. You're on the air with Betty Eadie. Good morning.
 
 [03:09:03] Caller 6:  
-Good morning. Hi. Am I loud enough for you?
+Good morning.
+
+[03:09:03] Art Bell:  
+Hi.
+
+[03:09:04] Caller 6:  
+Am I loud enough for you?
 
 [03:09:05] Art Bell:  
-Yes, you are. You're doing fine. Where are you?
+Yes, you are. You're doing fine.
+
+[03:09:06] Caller 6:  
+Good.
+
+[03:09:07] Art Bell:  
+Where are you?
 
 [03:09:08] Caller 6:  
 Hickville, Texas.

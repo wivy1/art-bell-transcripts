@@ -237,11 +237,14 @@ Ah, geez, not for years, really. And when I get it, it's usually not very bad. S
 [00:35:22] Art Bell:  
 All right, partner. Well, good luck to you is all I can say. I think that my inclination would be to watch the first round of flu shots. Not that's going to tell you the entire story, because it could be, it could well be that you know they won't figure out until I think as George Carlin once said, you know, a year or two later, one leg gets shorter than the other. Then what? Let me go to this wild card line and say, top of the morning. You're on Coast to Coast AM.
 
-[00:35:52] Art Bell:  
+[00:35:52] Caller 5:  
 Hello.
 
-[00:35:53] Caller 5:  
-Hello. Hey, good morning.
+[00:35:53] Art Bell:  
+Hello.
+
+[00:35:54] Caller 5:  
+Hey, good morning.
 
 [00:35:56] Art Bell:  
 Good morning. Where are you, sir?

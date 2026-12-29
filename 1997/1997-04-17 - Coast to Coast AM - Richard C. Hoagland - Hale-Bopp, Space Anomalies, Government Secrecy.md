@@ -50,7 +50,13 @@ Well, every time you introduce me, the one thing that you neglect to mention is 
 Well, that's a pretty big mouthful, along with the Angstrom Science Award and the rest of it.
 
 [00:08:52] Richard C. Hoagland:  
-But Enterprise, the Enterprise Mission, absolutely has to has to be given credit because there's a lot of other people who are now helping and assisting, assisting, and one of them in particular, Susan Carabine, is not here tonight. She is where I should be. Remember, I was headed for New Mexico tonight when a funny thing happened, and I had to create this piece, which is going to be uploaded to the website in the next, you know, hour or two by Keith.
+But Enterprise, the Enterprise Mission, absolutely has to has to be given credit because there's a lot of other people who are now helping and assisting, assisting, and one of them in particular, Susan Carabine, is not here tonight. She is where I should be. Remember, I was headed for New Mexico
+
+[00:09:07] Art Bell:  
+Oh yes. Yes.
+
+[00:09:07] Richard C. Hoagland:  
+tonight when a funny thing happened, and I had to create this piece, which is going to be uploaded to the website in the next, you know, hour or two by Keith.
 
 [00:09:16] Art Bell:  
 Okay, so it's not actually there.
@@ -2246,10 +2252,10 @@ I guess you have.
 Do you want to take a couple of calls?
 
 [03:01:55] Richard C. Hoagland:  
-Absolutely,
+Absolutely, yes.
 
 [03:01:56] Art Bell:  
-Yes. All right, let's do that.
+All right, let's do that.
 
 [03:01:58] Richard C. Hoagland:  
 Feedback will be useful to see if anybody's been listening.

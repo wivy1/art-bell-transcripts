@@ -283,10 +283,10 @@ Can I make a couple of comments and I'll say something about President Reagan? Y
 Well, they'd have to answer questions if they did that, wouldn't they?
 
 [00:35:12] Caller 5 (JC):  
-Hey, Art, have
+Hey, Art, have you ever act-
 
 [00:35:13] Art Bell:  
-You at least a couple of you out there would say, "Hey, where is Art gone?"
+At least a couple of you out there would say, "Hey, where is Art gone?"
 
 [00:35:18] Caller 5 (JC):  
 Hey, Art.
@@ -585,7 +585,7 @@ It seems to have developed there as a cottage industry. There's a lot of people 
 Oh, you mean they have a law against it?
 
 [00:54:28] Lauren Weinstein:  
-Oh, it is illegal, and they do try to act on it. But these people move around very rapidly, and in fact, there are people out there on the network who have made a career out of responding to these things and playing along with them and trying.
+Oh, it is illegal, and they do try to act on it. But these people move around very rapidly, and in fact, there are people out there on the network who have made a career out of responding to these things and playing along with them and trying to catch the people.
 
 [00:54:40] Art Bell:  
 I've done that a couple times, not to catch them, just because I wanted to see what the rest of the scam looked like.
@@ -1580,7 +1580,7 @@ All right, sir.
 Is Lauren talking this machine that measure will measure brain waves to detect guilt? Anything related to that machinery? I've been hearing about in the last year regarding tells that your face is flushed that you are lying because blood is rushing to your eyeball and forehead area.
 
 [02:17:37] Lauren Weinstein:  
-It actually it does broadly enter into the same area because it does have to do with biometric measurements of looking for physical changes in the body that you can't control and changes.
+It actually it does broadly enter into the same area because it does have to do with biometric measurements of looking for physical changes in the body that you can't control and changes in your blood vessels -
 
 [02:17:50] Caller 8:  
 Even if you're a terrorist.

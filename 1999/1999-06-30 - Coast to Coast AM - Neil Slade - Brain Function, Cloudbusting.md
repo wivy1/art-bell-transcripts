@@ -886,7 +886,13 @@ Yeah, I'm trying to absorb this. Okay, I'm trying to imagine this.
 And this is his model of why this happens. Why, when you start to click your amygdala forward and start using your frontal lobe, why your sexual experience suddenly becomes wildly more intense and becomes longer and longer. As you begin to compute new thoughts. You make new neural connections in the brain. Okay.
 
 [00:58:33] Art Bell:  
-All right. Yes. Right. I'm sure that's correct. Yes.
+All right. Yes.
+
+[00:58:34] Neil Slade:  
+And-
+
+[00:58:34] Art Bell:  
+Right. I'm sure that's correct. Yes.
 
 [00:58:37] Neil Slade:  
 Let's make an analogy. Okay. If you are driving in your car and you're going 10 miles an hour,

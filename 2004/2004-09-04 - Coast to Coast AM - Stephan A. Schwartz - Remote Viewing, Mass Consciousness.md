@@ -651,10 +651,10 @@ Hey, you take care and be safe there.
 Thanks, Art.
 
 [00:38:49] Art Bell:  
-Bye bye. First-time caller line, you're on the air.
+Bye bye. First-time caller line, you're on the air. Hi.
 
 [00:38:52] Caller 14:  
-Hi. Hi, Art. Thanks for taking my call.
+Hi, Art. Thanks for taking my call.
 
 [00:38:54] Art Bell:  
 Sure. Where are you?
@@ -939,7 +939,13 @@ That's right. So suppose, just as an analogy, we were all workstations on a kind
 Roll back. What fish?
 
 [01:01:46] Stephan A. Schwartz:  
-Well, Helmut Schmidt is a very interesting physicist. He's one of the real pioneer researchers in consciousness, I think. And he designed an experiment in which he had a nuclear isotope that was decaying in what, by definition, is a random way, and he recorded onto the onto six the information of those particle emissions as clicks. So when a particle went off, a click occurred on the thing. And so if you played it back, what you would get would be click click click click click back click click click click. You know, it's random. So there would be few clicks.
+Well, Helmut Schmidt is a very interesting physicist. He's one of the real pioneer researchers in consciousness, I think. And he designed an experiment in which he had a nuclear isotope that was decaying in what, by definition, is a random way, and he recorded onto the onto six the information of those particle emissions as clicks. So when a particle went off, a click occurred on the thing. And so
+
+[01:02:26] Art Bell:  
+Right.
+
+[01:02:26] Stephan A. Schwartz:  
+If you played it back, what you would get would be click click click click click back click click click click. You know, it's random. So there would be few clicks.
 
 [01:02:34] Art Bell:  
 Right.
@@ -1301,10 +1307,16 @@ Well, except on the negative side.
 Oh yes. Oh Lord, yes. I mean, the negative side's well populated.
 
 [01:31:46] Art Bell:  
-So I mean, you're right about that, and we are an idea and a concept and a very, very strong one with basic precepts that seem so universal: freedom, individual freedom, and responsibility, and all of that.
+So I mean, you're right about that, and we are an idea and a concept and a very, very strong one with basic precepts that seem so universal: freedom, individual freedom, and responsibility, and all of that. Oh yes, yes.
 
-[01:32:01] Stephan A. Schwartz:  
-Oh yes, yes. And the guys we are fighting are also motivated by an idea. They're not even physically proximate to one another. Well, a virtual state.
+[01:32:02] Stephan A. Schwartz:  
+And the guys we are fighting are also motivated by an idea. They're not even physically proximate to one another.
+
+[01:32:09] Art Bell:  
+Well-
+
+[01:32:09] Stephan A. Schwartz:  
+They are a virtual state.
 
 [01:32:11] Art Bell:  
 Yeah. Here's a.
@@ -1742,10 +1754,10 @@ Well, let's hear it. What do they describe?
 Well, if I describe it, then all your viewers will be predisposed. But all right.
 
 [01:55:56] Art Bell:  
-Yes. Oh no, no, no. You're not getting away with that. Okay.
+Yes. Oh no, no, no. You're not getting away with that.
 
 [01:55:59] Stephan A. Schwartz:  
-Well, I mean, they. What I will tell you that in 1978 they started talking about AIDS. They can call it AIDS. They said there's this blood disease that crosses over from primates, and it comes out of Africa, and it spreads all over the earth and kills tens of thousands of millions of people. And at the time, I thought, what in the world is this? And I took it to a friend of mine, who was the deputy director of cardiovascular research at NIH, and I said to him, "what is this?" And this was in 1979, I think. And he said, "I have no clue." And of course, several years later, AIDS began, '81, whatever it was, began to emerge, and now it's very clear what it is.
+Okay. Well, I mean, they- What- I will tell you that in 1978 they started talking about AIDS. They can call it AIDS. They said there's this blood disease that crosses over from primates, and it comes out of Africa, and it spreads all over the earth and kills tens of thousands of millions of people. And at the time, I thought, what in the world is this? And I took it to a friend of mine, who was the deputy director of cardiovascular research at NIH, and I said to him, "what is this?" And this was in 1979, I think. And he said, "I have no clue." And of course, several years later, AIDS began, '81, whatever it was, began to emerge, and now it's very clear what it is.
 
 [01:56:48] Art Bell:  
 Oh yes.

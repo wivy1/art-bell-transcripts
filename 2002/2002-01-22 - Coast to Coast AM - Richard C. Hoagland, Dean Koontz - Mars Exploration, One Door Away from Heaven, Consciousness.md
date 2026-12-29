@@ -1040,7 +1040,7 @@ Yeah, I actually cover that too. It's a bit of UFO lore that I create for the bo
 Obviously, all right, here it comes again. First-time caller line, you're on the air with Dean Koontz. Where are you, please?
 
 [02:39:53] Caller 4 (Chris):  
-Good morning, it's Chris from Wheeling,
+Good morning, it's Chris from Wheeling, Illinois.
 
 [02:39:55] Art Bell:  
 Wheeling, West Virginia. Yes, sir.

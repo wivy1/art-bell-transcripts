@@ -40,7 +40,13 @@ Well, hydrazine sulfate is a simple chemical, the sulfate salt of the base hydra
 Doctor, cachexia is the wasting away of a person? In other words, caused by their not eating, caused by what?
 
 [00:07:03] Joseph Gold:  
-Caused by the wasting, Art, of chemical energy. There's a really complicated scientific rationale behind it. And what hydrazine sulfate does in the liver, chiefly, is stop the conversion of small molecules to sugar that takes place in the body. That costs the body a lot of energy, and that energy cost is what we call host energy wasting. You stop that, you stop weight loss, and you stop cachexia.
+Caused by the wasting, Art, of chemical energy.
+
+[00:07:08] Art Bell:  
+Okay.
+
+[00:07:09] Joseph Gold:  
+There's a really complicated scientific rationale behind it. And what hydrazine sulfate does in the liver, chiefly, is stop the conversion of small molecules to sugar that takes place in the body. That costs the body a lot of energy, and that energy cost is what we call host energy wasting. You stop that, you stop weight loss, and you stop cachexia.
 
 [00:07:38] Art Bell:  
 How did you discover this use of hydrazine sulfate?
@@ -358,7 +364,19 @@ That's exactly correct.
 All right, you were in a Blackhawk, Major. I was just up in Alaska and was in a Black Hawk, and I'm aware of particularly the rescue types equipment. You have a lot of heat sensing equipment on board, as well as radar and so forth. Were you able to detect anything on instruments?
 
 [00:54:06] Fred Meyer:  
-No. Now we didn't have the we have forward-looking infrared radar, which is a heat-seeking, depicting equipment. We did not have it energized at the time. Ah. It's normal to wait until after sunset to energize that equipment.
+No. Now we didn't have the we have forward-looking infrared radar, which is a heat-seeking,
+
+[00:54:14] Art Bell:  
+Right.
+
+[00:54:16] Fred Meyer:  
+depicting equipment. We did not have it energized at the time.
+
+[00:54:20] Art Bell:  
+Ah.
+
+[00:54:21] Fred Meyer:  
+It's normal to wait until after sunset to energize that equipment.
 
 [00:54:26] Art Bell:  
 Sure.
@@ -1237,7 +1255,13 @@ Yes, and I'm glad you brought that up. Oh, I forgot to talk about nitrogen and i
 The magic bullet.
 
 [02:22:37] William S. Donaldson:  
-Exactly. One single tracer through a partially empty JP-4 tank, you do have volatile fumes in there, particularly when the fuel is cold and the airplane is descending. There's a window there where the golden BB could get you a whole big airplane. And they decided to engineer around that with their C-5, and there may be some combat aircraft, too, that have nitrogen.
+Exactly. One single tracer through a partially empty JP-4 tank, you do have volatile fumes in there, particularly when the fuel is cold and the airplane is descending. There's a window there where the golden BB could get you a whole big airplane.
+
+[02:22:57] Art Bell:  
+Yep.
+
+[02:22:58] William S. Donaldson:  
+And they decided to engineer around that with their C-5, and there may be some combat aircraft, too, that have nitrogen.
 
 [02:23:04] Art Bell:  
 But again, with JP-1, which is what the TWA Flight 800 has.

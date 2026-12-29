@@ -200,10 +200,22 @@ Gathered by Hubble technology.
 Yes, that's correct. Do you not believe that?
 
 [00:14:28] Richard C. Hoagland:  
-If the redshift is wrong, if there's another explanation for the redshift, and it's not cosmological, it isn't because the galaxy is fleeing away at like two thirds or nine tenths the speed of light or whatever that number is, then the distance is wrong, the energy is wrong, and the magnitude of the event is wrong. In other words, the total interpretation depends crucially on that distance, and that's hanging by one slender theoretical interpretation.
+If the redshift is wrong, if there's another explanation for the redshift, and it's not cosmological, it isn't because the galaxy is fleeing away at like two thirds or nine tenths the speed of light or whatever that number is, then the distance is wrong, the energy is wrong, and the magnitude of the event is wrong. In other words, the total interpretation depends crucially on that distance, and that's hanging by one slender theoretical interpretation
 
 [00:14:57] Art Bell:  
-Okay, well I'm not an astronomer, Richard. But Richard, don't you begin to conclude things close in and then extend them out? In other words, we look at we know the distance to the moon, we know the distance to Mars and the other planets within our system, we know all that, right? Yep. Then we look at Alpha Centauri or a close system, and we make conclusions there. And we continue to extend this on out to come up eventually with this theory that we know how far we're looking back. And you say all that's wrong?
+Okay, well I'm not an astronomer.
+
+[00:14:59] Richard C. Hoagland:  
+Of the redshift.
+
+[00:15:00] Art Bell:  
+But Richard, don't you begin to conclude things close in and then extend them out? In other words, we look at we know the distance to the moon, we know the distance to Mars and the other planets within our system, we know all that, right?
+
+[00:15:14] Richard C. Hoagland:  
+Yep.
+
+[00:15:15] Art Bell:  
+Then we look at Alpha Centauri or a close system, and we make conclusions there. And we continue to extend this on out to come up eventually with this theory that we know how far we're looking back. And you say all that's wrong?
 
 [00:15:30] Richard C. Hoagland:  
 Well, it's in gross danger of an extrapolation that isn't warranted by the data because it's assuming that in these immense distances of space and time, the laws of physics, as we think we understand them in the neighborhood, right in our own backyard,
@@ -1238,10 +1250,22 @@ Changing consciousness. Now that's interesting. All right, hold on. We are at th
 To talk with Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:24:51] Art Bell:  
-All right, once again, Richard C. Hoagland. Now, Richard, again, assuming all of this is true, and would you be willing to admit that your hyperdimensional concept is built on as much of a house of bricks as the conventional wisdom concept is? Yeah, in other words, if part of it is wrong, then
+All right, once again, Richard C. Hoagland. Now, Richard, again, assuming all of this is true, and would you be willing to admit that your hyperdimensional concept is built on as much of a house of bricks as the conventional wisdom concept is?
+
+[01:25:12] Richard C. Hoagland:  
+Yes, Art.
+
+[01:25:13] Art Bell:  
+Yeah, in other words, if part of it is wrong, then all-
 
 [01:25:16] Richard C. Hoagland:  
-Of course. But you see, every good theory has got to have checkpoints where you can test it.
+Of course.
+
+[01:25:17] Art Bell:  
+Yes.
+
+[01:25:17] Richard C. Hoagland:  
+But you see, every good theory has got to have checkpoints where you can test it.
 
 [01:25:21] Art Bell:  
 Sure.

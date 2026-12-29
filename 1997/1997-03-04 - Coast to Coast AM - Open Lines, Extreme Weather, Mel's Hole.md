@@ -1944,7 +1944,13 @@ And I went and met them and saw several different ships. I'm very nervous talkin
 I can understand, sure. And so you went and met them and saw ships.
 
 [01:38:57] Caller 29 (Nancy):  
-Yes, and at one point I was taken aboard. And I was not abducted. I went voluntarily.
+Yes, and at one point I was taken aboard.
+
+[01:39:01] Art Bell:  
+Mm-hmm.
+
+[01:39:02] Caller 29 (Nancy):  
+And I was not abducted. I went voluntarily.
 
 [01:39:06] Art Bell:  
 Really.
@@ -1956,7 +1962,13 @@ Yes.
 Should we ask what happened?
 
 [01:39:14] Caller 29 (Nancy):  
-Well, I didn't recall immediately what had happened. It was quite some time later that I realized what had actually happened, and that I do have an implant. But after that particular encounter, and there were other witnesses, and there is tangible evidence still here, other than my implant.
+Well, I didn't recall immediately what had happened. It was quite some time later that I realized what had actually happened, and that I do have an implant. But after that particular encounter, and there were other witnesses,
+
+[01:39:32] Art Bell:  
+Mm-hmm.
+
+[01:39:33] Caller 29 (Nancy):  
+And there is tangible evidence still here, other than my implant.
 
 [01:39:38] Art Bell:  
 Like what?
@@ -2007,7 +2019,13 @@ Well, they don't admit it.
 Well, my son worked on that, and I also have a book right here, a Canadian Forces CP 140 Aurora, and it's 9 by 13, and it has 30-some pages of all the things in it. You believe that?
 
 [01:41:42] Art Bell:  
-Ah, well, I mean, I believe you have it. Now, who can know if it's genuine?
+Ah, well, I mean, I believe you have it.
+
+[01:41:46] Caller 30:  
+Yeah.
+
+[01:41:46] Art Bell:  
+Now, who can know if it's genuine?
 
 [01:41:50] Caller 30:  
 My son, but it says here it was printed by Lockheed, Lockheed California. California Company, a division of Lockheed Aircraft Corporation, Burbank, California.
@@ -3126,7 +3144,13 @@ Oh, I'm sorry.
 It will happen. You will find the right person. That person is out there. I don't know how it will happen. I can't. You know, I'm not good enough to make those kinds of predictions. But
 
 [02:15:42] Caller 44 (Ten):  
-Well, if you think you see him, you can show him my picture. Okay. Because I trust your judgment, because you picked this for me.
+Well, if you think you see him, you can show him my picture. Okay.
+
+[02:15:47] Art Bell:  
+Uh-huh. Okay.
+
+[02:15:48] Caller 44 (Ten):  
+Because I trust your judgment, because you picked this for me.
 
 [02:15:52] Art Bell:  
 I sure did. Thank you, dear. As a matter of fact, to demonstrate to you and Miss Bixman, I hope you're listening, to demonstrate my newly found power as a member of the Trilateral Commission. The day before yesterday, I called the Las Vegas Sun. It's a very mainstream newspaper, and demanded that they run a big story on me. So, if you doubt my power, and you're in Las Vegas, check this morning's Sun newspaper. You'll see a demonstration of my power. International line, you're on the air. Good morning.

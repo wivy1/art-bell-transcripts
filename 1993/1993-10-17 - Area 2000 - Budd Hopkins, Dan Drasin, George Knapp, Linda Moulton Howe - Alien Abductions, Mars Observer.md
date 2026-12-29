@@ -334,10 +334,10 @@ Right.
 But we got all turned around, and you got the wrong day, and then we got the wrong time. And but here you are, back in New York.
 
 [00:32:30] Budd Hopkins:  
-I'm here. Yeah.
+I'm here.
 
 [00:32:30] Art Bell:  
-All right. You've been able to listen to quite a bit this evening. Any reaction to what you've heard so far?
+Yeah. All right. You've been able to listen to quite a bit this evening. Any reaction to what you've heard so far?
 
 [00:32:36] Budd Hopkins:  
 Well, I'll start first with what George was saying about this sense of foreboding that many investigators have.
@@ -1313,10 +1313,10 @@ Fine.
 Okay. Now I've kind of been with you for the last 18 years or so, but you kind of feel like the aliens or some type of evil type of force. But have you been much just like Earth, there's good and there's bad. There's been a war on in heaven for quite some time. Have you been aware?
 
 [01:38:21] Budd Hopkins:  
-Well, I just want to say I'm not getting into disputes as to whether aliens are, you know, gods or devils, which is a kind of theological framework people kind of stuff them into. They're neither one, and they're-
+Well, I just want to say I'm not getting into disputes as to whether aliens are, you know, gods or devils, which is a kind of theological framework people kind of stuff them into. They're neither one, and-
 
 [01:38:34] Caller 11:  
-One or the other. Yes.
+Sure, they're one or the other, yes.
 
 [01:38:35] Budd Hopkins:  
 Oh no.

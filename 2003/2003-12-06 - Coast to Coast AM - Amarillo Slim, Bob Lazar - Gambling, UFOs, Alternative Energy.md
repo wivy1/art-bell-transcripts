@@ -122,7 +122,13 @@ You can keep him off of it. Well, at every entry to any restaurant or lounge or 
 That's right. They'll grab on anything.
 
 [00:12:13] Amarillo Slim:  
-That's right. So I drag him over the bottle. It doesn't take long, and his claws will catch on that indentation.
+That's right. So I drag him over the bottle.
+
+[00:12:15] Art Bell:  
+Wow.
+
+[00:12:15] Amarillo Slim:  
+It doesn't take long, and his claws will catch on that indentation.
 
 [00:12:20] Art Bell:  
 Now you knew this because you'd done this whole bunch times. Obviously, you weren't just.
@@ -1451,7 +1457,13 @@ No, I don't. The system that I came up with first of all converts a conventional
 With how much cost?
 
 [01:41:46] Bob Lazar:  
-Well, let me get to that in a second. The actual conversion is not that difficult, not that terribly expensive. I have not used any energy producing any of the hydrogen that I make, as far as power off the grid, fossil fuels or whatnot, hydrogen is easily electrolyzed by water. You know, if you need to prove it to yourself, take a 12-volt battery, put both wires in the water, add a pinch of salt, and you'll see bubbles coming off of one side. Well, some off the other too. That's hydrogen. Right. Anyway, it's easily produced, and it can be produced with solar panels or a wind turbine. I use solar panels. That's where all my hydrogen comes from. I fill up the Corvette with it, and we drive 700 miles on it. And the car will also run on gasoline.
+Well, let me get to that in a second. The actual conversion is not that difficult, not that terribly expensive. I have not used any energy producing any of the hydrogen that I make, as far as power off the grid, fossil fuels or whatnot, hydrogen is easily electrolyzed by water. You know, if you need to prove it to yourself, take a 12-volt battery, put both wires in the water, add a pinch of salt, and you'll see bubbles coming off of one side. Well, some off the other too. That's hydrogen.
+
+[01:42:18] Art Bell:  
+And that'd be hydrogen.
+
+[01:42:19] Bob Lazar:  
+Right. Anyway, it's easily produced, and it can be produced with solar panels or a wind turbine. I use solar panels. That's where all my hydrogen comes from. I fill up the Corvette with it, and we drive 700 miles on it. And the car will also run on gasoline.
 
 [01:42:35] Art Bell:  
 All right. All right. So that's perfected. I mean, it works, right?

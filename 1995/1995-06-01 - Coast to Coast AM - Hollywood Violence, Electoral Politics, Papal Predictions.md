@@ -3211,7 +3211,13 @@ And I think he did that.
 Mm-hmm.
 
 [03:09:25] Caller 51:  
-And I don't see how you can quite fault him for doing that, as opposed to looking at what he actually said, the content of his message. And I think that what I heard you say was that you kind of keyed on a couple of things there that were a little different than what I've heard locally. There's a man up here named Fritz Pettyjohn. You may know him if you lived up here, and he reported on the speech and indicated that what was important to him was the way in which he did his number on the Time Warner people and said that they were in danger of losing their souls for the way that they were packaging up sleeves for the popular popular popular consumption.
+And I don't see how you can quite fault him for doing that, as opposed to looking at what he actually said, the content of his message.
+
+[03:09:33] Art Bell:  
+Mm-hmm.
+
+[03:09:34] Caller 51:  
+And I think that what I heard you say was that you kind of keyed on a couple of things there that were a little different than what I've heard locally. There's a man up here named Fritz Pettyjohn. You may know him if you lived up here, and he reported on the speech and indicated that what was important to him was the way in which he did his number on the Time Warner people and said that they were in danger of losing their souls for the way that they were packaging up sleeves for the popular popular popular consumption.
 
 [03:10:08] Art Bell:  
 All right, sir.

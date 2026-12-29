@@ -236,7 +236,13 @@ And the various possibilities have included the suggestion that We might have so
 All right. Well, jumping. Let me tell everybody. We received a second letter. I did with more parts. This time, the man suggested didn't suggest said that these were the last things his grandfather had given him. That it was purportedly from the outside or the skin? I think that's right of the spacecraft. Correct, Linda.
 
 [00:24:07] Linda Moulton Howe:  
-This was his exact quote from his letter, which was the third letter sent to you with these pieces. He said, "These scrapings came from the exterior underside of the disc itself. It literally was a quote shell-like unquote shielding of the disc, brittle and layered, almost with a prefabricated design and placing unquote." Now we were lucky this afternoon that the scientist was able to get time on the scanning electron microscope and EDS again, and this is what he found: the size of the two pieces that you sent are about 2 inches long, by 1 inch wide, but only 2 to 3 millimeters thick.
+This was his exact quote from his letter, which was the third letter sent to you with these pieces. He said, "These scrapings came from the exterior underside of the disc itself. It literally was a quote shell-like unquote shielding of the disc, brittle and layered, almost with a prefabricated design and placing"
+
+[00:24:31] Art Bell:  
+Right.
+
+[00:24:32] Linda Moulton Howe:  
+Unquote. Now we were lucky this afternoon that the scientist was able to get time on the scanning electron microscope and EDS again, and this is what he found: the size of the two pieces that you sent are about 2 inches long, by 1 inch wide, but only 2 to 3 millimeters thick.
 
 [00:24:54] Art Bell:  
 Right.

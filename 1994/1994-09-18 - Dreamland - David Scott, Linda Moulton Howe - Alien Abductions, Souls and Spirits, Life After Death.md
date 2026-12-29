@@ -1025,7 +1025,13 @@ Hi.
 I had a- This is Colin from Eugene.
 
 [01:20:04] Art Bell:  
-Eugene, 1120, KPNW. Yes, sir.
+Eugene.
+
+[01:20:05] Caller 9 (Colin):  
+1120, KPNW.
+
+[01:20:06] Art Bell:  
+Yes, sir.
 
 [01:20:07] Caller 9 (Colin):  
 And I kind of had a point I guess to make about- well, this is what I was thinking about when the caller asked about the past lives, about the population explosion.

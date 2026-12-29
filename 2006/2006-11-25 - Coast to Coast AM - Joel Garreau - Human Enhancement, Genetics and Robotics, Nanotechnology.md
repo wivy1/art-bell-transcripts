@@ -869,7 +869,13 @@ A year ago.
 A year ago. What kind of reviews have you received? And you know, I'm sure that other people in your in the publishing business have taken a look-see at it.
 
 [02:20:53] Joel Garreau:  
-Yeah, sure. Well, let's see. You're giving me the chance to do the plug here. The New York Times, I almost- called it captivating, brilliant, enthralling, dazzling.
+Yeah, sure. Well, let's see. You're giving me the chance to do the plug here. The-
+
+[02:21:00] Art Bell:  
+Sure.
+
+[02:21:01] Joel Garreau:  
+The New York Times, I'm almost- called it captivating, brilliant, enthralling, dazzling.
 
 [02:21:07] Art Bell:  
 Wow!

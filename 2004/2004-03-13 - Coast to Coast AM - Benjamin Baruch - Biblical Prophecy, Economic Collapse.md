@@ -2300,10 +2300,10 @@ Yeah.
 So you know, perhaps I think maybe we're describing the same thing. I'm, but I'm not certain.
 
 [02:19:10] Art Bell:  
-West of the Rockies, you're on the air with Benjamin Baruch.
+West of the Rockies, you're on the air with Benjamin Baruch. Hello.
 
 [02:19:14] Caller 14:  
-Hello. Hello, Art.
+Hello, Art.
 
 [02:19:15] Art Bell:  
 Yes.

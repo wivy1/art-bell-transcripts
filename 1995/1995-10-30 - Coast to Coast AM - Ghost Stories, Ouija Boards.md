@@ -710,8 +710,14 @@ West of the Rockies, you're on the air. Good morning.
 [00:56:56] Caller 7 (Dennis):  
 Good morning. This is Dennis from Vancouver.
 
+[00:57:00] Art Bell:  
+Washington?
+
+[00:57:01] Caller 7 (Dennis):  
+Yes.
+
 [00:57:01] Art Bell:  
-Yes. All right.
+All right.
 
 [00:57:02] Caller 7 (Dennis):  
 Let's see. I've got a ghost story. I well, sort of a ghost story. Sort of. Almost a ghost story.
@@ -2609,7 +2615,13 @@ Flew out. And I pulled the blindfold out. I said, "What'd you do, Bruce? You kno
 You remember that story now?
 
 [02:34:23] Art Bell:  
-Ah, I do. Yes. Yeah. And yes, and you know, it is - it's so serious.
+Ah, I do. Yes.
+
+[02:34:24] Caller 25:  
+Yeah.
+
+[02:34:24] Art Bell:  
+And yes, and you know, it is - it's so serious.
 
 [02:34:30] Caller 25:  
 It's very serious.
@@ -3110,13 +3122,25 @@ Well, I mean that's fine. I guess you can get them if you want to get them. Go a
 You don't have to tell me. Actually, I kind of think it's a stupid thing that they're doing. I'm an occultist myself, so I studied this field, and so.
 
 [02:56:48] Art Bell:  
-Okay. Look, it's just a board. If Parker Brothers wants to sell it, that's fine. It's like sitting down. It doesn't matter whether, in my opinion, whether it's a Ouija board or some other instrument that you're inviting, you're concentrating on, and you're consciously inviting an entity to you. You know not what you do. It's not like Monopoly. It's not like playing Monopoly where you're worried about getting a hotel to wipe the other guy out. You're sitting down to consciously invite an entity to direct you. It is not a good idea, whether it's a Ouija board or whether it's a Monopoly board or anything else. If the intent is to invite something in, you be damn sure you think hard about it before you invite something in. You don't want to keep you company. First-time caller line, you're on the air. Hello. Hello. Hi.
+Okay. Look, it's just a board. If Parker Brothers wants to sell it, that's fine. It's like sitting down. It doesn't matter whether, in my opinion, whether it's a Ouija board or some other instrument that you're inviting, you're concentrating on, and you're consciously inviting an entity to you. You know not what you do. It's not like Monopoly. It's not like playing Monopoly where you're worried about getting a hotel to wipe the other guy out. You're sitting down to consciously invite an entity to direct you. It is not a good idea, whether it's a Ouija board or whether it's a Monopoly board or anything else. If the intent is to invite something in, you be damn sure you think hard about it before you invite something in. You don't want to keep you company. First-time caller line, you're on the air. Hello.
+
+[02:57:40] Caller 32:  
+Hello.
+
+[02:57:41] Art Bell:  
+Hi.
 
 [02:57:42] Caller 32:  
-Yeah, I want to speak to Bart.
+Yeah, I want to speak to Bart. Art.
 
 [02:57:44] Art Bell:  
-This is this is Bart Bart Simpson. Turn your radio off, please.
+This is, this is Bart. Bart Simpson.
+
+[02:57:46] Caller 32:  
+Art.
+
+[02:57:47] Art Bell:  
+Turn your radio off, please.
 
 [02:57:48] Caller 32:  
 Yes, I just did.
@@ -3159,10 +3183,16 @@ Art, I just got off work, and it took me a while to settle down and a couple of 
 West of the Rockies, you're on the air. Hi. Hello there.
 
 [03:01:37] Caller 33 (Dan):  
-Hello. Yes, sir.
+Hello.
+
+[03:01:37] Art Bell:  
+Yes, sir.
+
+[03:01:38] Caller 33 (Dan):  
+Art?
 
 [03:01:38] Art Bell:  
-All right. Yes.
+Yes.
 
 [03:01:39] Caller 33 (Dan):  
 Ah, I wanted to give you a little story about my experience with the Ouija board.

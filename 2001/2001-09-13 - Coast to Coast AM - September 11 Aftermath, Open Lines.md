@@ -659,7 +659,19 @@ Indicating that the bulkhead between the cabin area and the pilot area is rather
 I've noticed that myself.
 
 [00:46:08] Caller 14:  
-So I called some of my friends, air engineering people at Lockheed, and at one time they'd given me some test patches off the shuttle to play with. So I went in a garage and I tried to drill on one of those things. You can't drill through them, and it's ultralight. It's a composite, and it would be perfect. So I called them and asked, "Hey, why not?" And they said, "Oh yeah, it's light. Those after shuttles built out of the things, out of this stuff. Get a bunch of it, stick it in there, make a bulkhead that they can't break down. You won't get through it."
+So I called some of my friends, air engineering people at Lockheed,
+
+[00:46:13] Art Bell:  
+Mm-hmm.
+
+[00:46:14] Caller 14:  
+And at one time they'd given me some test patches off the shuttle to play with.
+
+[00:46:20] Art Bell:  
+Mm-hmm.
+
+[00:46:21] Caller 14:  
+So I went in a garage and I tried to drill on one of those things. You can't drill through them, and it's ultralight. It's a composite, and it would be perfect. So I called them and asked, "Hey, why not?" And they said, "Oh yeah, it's light. Those after shuttles built out of the things, out of this stuff. Get a bunch of it, stick it in there, make a bulkhead that they can't break down. You won't get through it."
 
 [00:46:44] Art Bell:  
 Well, I my
@@ -2191,7 +2203,13 @@ Well, I mean, Bin Laden's the king of the terrorists.
 He certainly is. He's been known to wear a blue turban. On top of that, how about that?
 
 [02:40:44] Caller 45 (Steve):  
-Right, and his terror comes from the sky. Hey, whatever happened to those people that went to Gulf Breeze? Remember, they were talking about the American cities being under martial law and stuff like that. Remember that?
+Right, and his terror comes from the sky.
+
+[02:40:46] Art Bell:  
+Mm-hmm.
+
+[02:40:47] Caller 45 (Steve):  
+Hey, whatever happened to those people that went to Gulf Breeze? Remember, they were talking about the American cities being under martial law and stuff like that. Remember that?
 
 [02:40:55] Art Bell:  
 I do recall. Yes.

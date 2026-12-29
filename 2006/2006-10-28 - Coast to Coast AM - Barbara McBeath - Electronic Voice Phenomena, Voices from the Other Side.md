@@ -439,7 +439,13 @@ Yes.
 All right, that could easily have been. I'll catch you. So I'll either catch you or cut you. But either way, a moment ago you said these things are not fearful to you. Now I'll catch you or I'll cut you even more so. How can that not be fearful, Barbara?
 
 [00:50:30] Barbara McBeath:  
-Well, it is fearful if you were having physical harm caused to you, like the scratches that she had. That would be fearful. I'm not stupid, but as far as ghost activity, just typical ghost activity taking place, I have never heard of anything being physically harmful to people. It's usually people's fear that will cause them harm, and how they interpret the activity that's taking place.
+Well, it is fearful if you were having physical harm caused to you, like the scratches that she had. That would be fearful. I'm not stupid, but as far as ghost activity, just typical ghost activity taking place, I have never heard of anything being physically harmful to people. It's usually people's fear that will cause them harm,
+
+[00:51:04] Art Bell:  
+Uh-huh.
+
+[00:51:05] Barbara McBeath:  
+and how they interpret the activity that's taking place.
 
 [00:51:10] Art Bell:  
 Uh huh. Well, you and I disagree. We absolutely disagree. I mean, this scares the hell out of me, and cut two is going to prove that from my point of view.
@@ -1788,7 +1794,13 @@ Yes, I believe it would be. If you have family members that are attached to you 
 Okay. In other words, why not? East of the Rockies, Matt in Iowa. You're on with Barbara.
 
 [02:24:34] Caller 15 (Matt):  
-All right, Barbara. Nice to speak with you two again. And just before I get on with my question for you guys who haven't tried this, it does work. It does come back real. But my question tonight was: Has any of you ever been on a site, whether it be a cemetery or whatever, and played it back to someone and able to identify the voice?
+Art, Barbara. Nice to speak with you two again.
+
+[02:24:37] Barbara McBeath:  
+Thank you.
+
+[02:24:38] Caller 15 (Matt):  
+And just before I get on with my question for you guys who haven't tried this, it does work. It does come back real. But my question tonight was: Has any of you ever been on a site, whether it be a cemetery or whatever, and played it back to someone and able to identify the voice?
 
 [02:24:58] Art Bell:  
 Well, we just sort of answered that one. There was only one instance of that, right, Barbara?

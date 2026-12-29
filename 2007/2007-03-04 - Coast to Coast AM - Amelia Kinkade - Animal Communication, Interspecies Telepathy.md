@@ -759,7 +759,7 @@ Okay. So this is how we teach the class. You send them fear. Fear is a frequency
 Okay, so the idea there is that you're. It's almost like being a dolphin. Another way to look at this is that we're developing our sixth sense. We are sending a laser beam, like a flashlight, into the animal's experience to ask a question. It's going to light up the holographic experience that matches the frequency of the feeling. We can say we can ask anything about their emotions or their history, or their relationships.
 
 [01:24:52] Art Bell:  
-Can I ask you this? I understand that many times you're looking for, I don't know, something that might be physically bothering an animal or something that emotionally is bothering an animal. But I've always sort of wanted to know. Take a generally healthy cat, for example. What are its? I mean, we all know what our daily thoughts are like. They're busied and full of taxes and all the rest of the things that this time of year brings. But what about a cat? What is a cat's concern?
+Can I ask you this? I understand that many times you're looking for, I don't know, something that might be physically bothering an animal or something that emotionally is bothering an animal. But I've always sort of wanted to know. Take a generally healthy cat, for example. What are its? I mean, we all know what our daily thoughts are like. They're busied and full of taxes and all the rest of the things that this time of year brings. But what about a cat? What is a cat's kind of daily thinking?
 
 [01:25:26] Amelia Kinkade:  
 Oh, I'm going to make you ask yours, Art, when you get home today, I'm going to make you ask yours.
@@ -1439,10 +1439,10 @@ Hell.
 Well, yes, yes,
 
 [02:25:12] Amelia Kinkade:  
-Hell,
+Yeah. Hell.
 
 [02:25:13] Art Bell:  
-Yes, and then at some point, I'm not sure what happens, but I guess it's always worked. But it's taken time, and finally they all are friends and they will all sort of curl up in one big cat bundle together now, but it's taken a long time.
+Yes, yes. And then at some point, I'm not sure what happens, but I guess it's always worked. But it's taken time, and finally they all are friends and they will all sort of curl up in one big cat bundle together now, but it's taken a long time.
 
 [02:25:34] Amelia Kinkade:  
 Well, it does. It does. I mean,

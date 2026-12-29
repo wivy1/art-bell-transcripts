@@ -98,7 +98,13 @@ Yes. You mean if their buddy got sucked up and dropped on a fire?
 Yeah. Yes, I do.
 
 [00:18:09] Art Bell:  
-No, I'm very well aware of what you're talking about, and that's one of those things that runs around the internet and goes round and round and round and round. And you never know there might be some kernel of truth to it having occurred, but my general understanding is that's an urban legend. Wildcard line, you're on the air. Good morning. Hello. Going once, going twice, gone. First-time caller line, you're on the air. Yes, sir. Okay, you're going to have to speak up good and loud. Where are you?
+No, I'm very well aware of what you're talking about, and that's one of those things that runs around the internet and goes round and round and round and round. And you never know there might be some kernel of truth to it having occurred, but my general understanding is that's an urban legend. Wildcard line, you're on the air. Good morning. Hello. Going once, going twice, gone. First-time caller line, you're on the air.
+
+[00:18:41] Caller 3:  
+Yes, sir.
+
+[00:18:42] Art Bell:  
+Okay, you're going to have to speak up good and loud. Where are you?
 
 [00:18:45] Caller 3:  
 I'm sorry, Art?
@@ -134,13 +140,19 @@ No. No. No. No. No. He said that's what was said to be launched, but that they w
 Well, the F-16s got one engine.
 
 [00:19:26] Art Bell:  
-And the F-15,
+And the F-15, two?
 
 [00:19:28] Caller 3:  
-Two.
+Yes, sir.
 
 [00:19:28] Art Bell:  
-Yes, sir. Okay. Well, then it was F-15s that he said were launched, right? And you're saying that can't be, huh?
+Okay. Well, then it was F-15s that he said were launched.
+
+[00:19:32] Caller 3:  
+Right.
+
+[00:19:32] Art Bell:  
+And you're saying that can't be, huh?
 
 [00:19:33] Caller 3:  
 No, sir.
@@ -149,7 +161,13 @@ No, sir.
 Okay, I think he said that.
 
 [00:19:35] Caller 3:  
-I'm not giving away any secrets or anything. The F-15s with the two engines left Luke at the end of '94. So they were there. Well, they were in 1994. It was a training base for 15s and 16s.
+I'm not giving away any secrets or anything. The F-15s with the two engines left Luke at the end of '94.
+
+[00:19:43] Art Bell:  
+So they were there.
+
+[00:19:44] Caller 3:  
+Well, they were in 1994. It was a training base for 15s and 16s.
 
 [00:19:49] Art Bell:  
 All right. Well, I think that he made reference to that fact, didn't he? Well,
@@ -386,10 +404,28 @@ Yes, you are.
 Thank you. Do you know if Dark Skies, the TV show, is going to be coming on anytime soon?
 
 [00:32:13] Art Bell:  
-No, it has been canceled. Don't know if another network's gonna. No, by now I would say the odds are nobody is going to pick it up. It's dead meat. Did you ever watch it? I was on it.
+No, it has been canceled.
+
+[00:32:16] Caller 8 (Dale):  
+You don't know if another network's gonna-
+
+[00:32:18] Art Bell:  
+No, by now I would say the odds are nobody is going to pick it up. It's dead meat.
+
+[00:32:24] Caller 8 (Dale):  
+Did you ever watch it?
+
+[00:32:25] Art Bell:  
+I was on it.
 
 [00:32:26] Caller 8 (Dale):  
-You were on it. Yeah. You think it's possible the hives exist?
+You were on it.
+
+[00:32:28] Art Bell:  
+Yeah.
+
+[00:32:28] Caller 8 (Dale):  
+You think it's possible the hives exist?
 
 [00:32:32] Art Bell:  
 Well, I don't know. I was part of MJ-12.
@@ -491,7 +527,13 @@ It was a oh yeah definitely. And I'm trying to think. Well, they're building it 
 That's it. All right. Thank you very much. Somehow, I don't think if it really was Judgment Day that such bunkers would prevent judgment. Do you? I don't think so. Sure, they'd whisk the president and Congress and all down into these deep bunkers, but I don't think Judgment respects any amount of concrete and steel reinforcement at all. East of the Rockies, you are on the air.
 
 [00:37:08] Caller 10 (Jerry):  
-Hi, Art. Jerry from Minneapolis. Yes, sir. Hey, two of the affiliates here in town at ten o'clock news reported that Tom Clancy has just about definitively completed an agreement to purchase the Vikings.
+Hi, Art. Jerry from Minneapolis.
+
+[00:37:09] Art Bell:  
+Yes, sir.
+
+[00:37:10] Caller 10 (Jerry):  
+Hey, two of the affiliates here in town at ten o'clock news reported that Tom Clancy has just about definitively completed an agreement to purchase the Vikings.
 
 [00:37:20] Art Bell:  
 That's what I heard.
@@ -1397,10 +1439,10 @@ Last time, that was then. This is now.
 Yeah, right. And I'm not saying they'd show restraint.
 
 [02:03:52] Art Bell:  
-Last time, I wouldn't have. Last time, no way. East of the Rockies, you're on the air with Stanton Friedman.
+Last time, I wouldn't have. Last time, no way. East of the Rockies, you're on the air with Stanton Friedman. Hello.
 
 [02:03:58] Caller 16 (Gabriel):  
-Hello. Yes. My question is: Is my understanding that a certain solar grid alignment is necessary in order to deploy and probably or properly cause the atomic bomb to create the chain reaction?
+Yes. My question is: Is my understanding that a certain solar grid alignment is necessary in order to deploy and probably or properly cause the atomic bomb to create the chain reaction?
 
 [02:04:16] Art Bell:  
 Actually, I've heard this a million different times, Stan. That nuclear weapons can only be used at certain times under certain conditions. Baloney.

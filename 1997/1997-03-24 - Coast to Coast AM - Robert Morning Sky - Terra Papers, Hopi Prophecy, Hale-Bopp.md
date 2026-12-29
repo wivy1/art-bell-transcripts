@@ -2656,10 +2656,7 @@ Which was very well. The correlation was obvious. When the eclipse occurred, the
 Right, but it was beautiful.
 
 [03:15:01] Art Bell:  
-Yes, and if you'll just wait a couple of weeks, as Hale-Bopp approaches the closest point to the sun, it is definitely possible that Hale-Bopp will begin to brighten. Even though it's a little further away from Earth, it is closer to the source of that which is causing the outgassing, the sun's energy. It may brighten. Wildcard line, you're on the air.
-
-[03:15:26] Art Bell:  
-Hi.
+Yes, and if you'll just wait a couple of weeks, as Hale-Bopp approaches the closest point to the sun, it is definitely possible that Hale-Bopp will begin to brighten. Even though it's a little further away from Earth, it is closer to the source of that which is causing the outgassing, the sun's energy. It may brighten. Wildcard line, you're on the air. Hi.
 
 [03:15:27] Caller 36:  
 Oh, good morning, Mr. Bell.
@@ -2692,13 +2689,13 @@ Disturbing, but we'll see.
 Well, that would be very disturbing, and maybe like a corner shot in a game of eight ball. The moon, of course, what a horrible thought. West of the Rockies, you're on the air. Hello.
 
 [03:16:26] Caller 37:  
-Yes, this is Art Bell speaking? Is
+Yes, this is Art Bell speaking?
 
 [03:16:28] Art Bell:  
-No, this is Howard Stern.
+Is- No, this is Howard Stern.
 
 [03:16:31] Caller 37:  
-No, I don't know. Gotta be. Yeah, I was calling you guys to I heard last summer I read in the Life magazine about this underground volcano.
+Nah, Art Bell. Gotta be. Yeah, I was calling you guys to I heard last summer I read in the Life magazine about this underground volcano.
 
 [03:16:46] Art Bell:  
 Underground? All volcanoes until they erupt here are underground. Wildcard line, you're on the air.

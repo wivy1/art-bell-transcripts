@@ -59,7 +59,13 @@ And it'll eventually get to me. Yes.
 Well, is that in Havana? I mean,
 
 [00:17:42] Art Bell:  
-There are those who have suggested that maybe so. No, Premiere is not in Manila.
+There are those who have suggested that maybe so.
+
+[00:17:43] Caller 1:  
+Manila?
+
+[00:17:45] Art Bell:  
+No, Premiere is not in Manila.
 
 [00:17:47] Caller 1:  
 Well, I'm confused now.

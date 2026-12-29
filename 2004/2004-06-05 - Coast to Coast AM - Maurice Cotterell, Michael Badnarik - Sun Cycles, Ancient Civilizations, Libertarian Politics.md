@@ -1071,8 +1071,20 @@ You could well be the reincarnation. This often happens. I've only ever witnesse
 [02:38:50] Art Bell:  
 Well, there's probably going to be plenty of suffering if you keep it up. All right, hold on. West of the Rockies, you're on the air with Maurice Cotterell. Hello.
 
+[02:39:02] Caller 4:  
+Hi.
+
+[02:39:03] Art Bell:  
+Hi.
+
+[02:39:03] Caller 4:  
+Art?
+
+[02:39:04] Art Bell:  
+Yes.
+
 [02:39:05] Caller 4:  
-Hi. Hi. Art. Yes. Good show. Good to hear you back.
+Good show. Good to hear you back.
 
 [02:39:06] Art Bell:  
 Thank you.

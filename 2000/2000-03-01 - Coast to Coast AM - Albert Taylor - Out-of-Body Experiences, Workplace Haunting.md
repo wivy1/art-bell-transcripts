@@ -1528,7 +1528,13 @@ And that's exactly what inspired that title, is the Audie Murphy movie to Hell a
 Yeah.
 
 [01:30:25] Albert Taylor:  
-But the subtitle is because of our conversations and how so many people believe in a hell, and all of my experiences and I've had tons on the non-physical side. I haven't seen any traces of a hell, but I can say this: since my life is on both sides of the line, you would say the non-physical and the physical, the closest thing to hell that I have experienced has definite definitely been in the physical body. And art, I would say, is a definite result of my book, Soul Traveler. That's what that is all about. It is about the hell that Soul Traveler, that wonderful little diary that I started so many years ago, has really why dragged me through, so to speak.
+But the subtitle is because of our conversations and how so many people believe in a hell, and all of my experiences and I've had tons on the non-physical side.
+
+[01:30:39] Art Bell:  
+Yeah.
+
+[01:30:40] Albert Taylor:  
+I haven't seen any traces of a hell, but I can say this: since my life is on both sides of the line, you would say the non-physical and the physical, the closest thing to hell that I have experienced has definite definitely been in the physical body. And art, I would say, is a definite result of my book, Soul Traveler. That's what that is all about. It is about the hell that Soul Traveler, that wonderful little diary that I started so many years ago, has really why dragged me through, so to speak.
 
 [01:31:13] Art Bell:  
 Why has it dragged you to a physical hell?
@@ -1662,7 +1668,13 @@ Yes, and I wouldn't want to dispute or invalidate it at all. I just would like t
 But haven't you ever wondered, in other words, that you might be dealing with an entity that has you bamboozled?
 
 [01:39:41] Albert Taylor:  
-You know, I thought about that many times, and all I can say is, well, you know, I can say this that I have more trust in this thing that has been assisting me and been there for me than I have ever had in any single thing on this planet. I do not doubt it. I do not fear it
+You know, I thought about that many times, and all I can say is, well, you know, I can say this that I have more trust in this thing that has been assisting me and been there for me
+
+[01:39:58] Art Bell:  
+Yes.
+
+[01:39:59] Albert Taylor:  
+than I have ever had in any single thing on this planet. I do not doubt it. I do not fear it
 
 [01:40:05] Art Bell:  
 Because of
@@ -1749,7 +1761,37 @@ All right. Well, here he is again, Dr. Albert Taylor. Albert, welcome back.
 Thank you, Art. You know, Art, I was thinking. You know, you asked me if I. How do I know?
 
 [01:47:03] Art Bell:  
-Well, all right. Here, here. Let's try this approach. When you finally physically die, your soul takes, basically at least for a period of time, a one-way trip, and they all leave at Gate H, right? Now, how do you know? I mean, we've had reports of these really weird vehicles diving into the ocean. How do you know that your vehicle, when you get on at Gate H, is going up versus, you know,
+Well, all right. Here, here. Let's try this approach. When you finally physically die,
+
+[01:47:09] Albert Taylor:  
+Uh-huh.
+
+[01:47:10] Art Bell:  
+your soul takes, basically at least for a period of time, a one-way trip,
+
+[01:47:16] Albert Taylor:  
+Mm-hmm.
+
+[01:47:17] Art Bell:  
+and they all leave at Gate H,
+
+[01:47:19] Albert Taylor:  
+Mm-hmm.
+
+[01:47:19] Art Bell:  
+right?
+
+[01:47:20] Albert Taylor:  
+Mm-hmm.
+
+[01:47:20] Art Bell:  
+Now, how do you know? I mean, we've had reports of these really weird vehicles diving into the ocean.
+
+[01:47:27] Albert Taylor:  
+Mm-hmm.
+
+[01:47:27] Art Bell:  
+How do you know that your vehicle, when you get on at Gate H, is going up versus, you know,
 
 [01:47:36] Albert Taylor:  
 Versus going down...

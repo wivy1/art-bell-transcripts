@@ -1412,10 +1412,10 @@ Oh yes. Good morning to you.
 I have a question. It's off the subject a little bit. Last Friday you had a guy on Gause, Andrew Gause.
 
 [02:14:47] Art Bell:  
-That's right. Talking about the economy. Yes. Right.
+That's right. Talking about the economy. Yes.
 
-[02:14:51] Caller 14 (Steve):  
-And he was talking about the tax, the consumer tax.
+[02:14:50] Caller 14 (Steve):  
+Right. And he was talking about the tax, the consumer tax.
 
 [02:14:57] Art Bell:  
 Yes.
@@ -1640,10 +1640,10 @@ I mean, people aren't in business to be nice to people, right? They're in busine
 That's correct.
 
 [02:24:06] Caller 18 (Dave):  
-Oh well, I guess we're all victims of monitor,
+Oh well, I guess we're all victims of monetarism then.
 
 [02:24:10] Art Bell:  
-Isn't it? Well, that's what America is based on.
+Well, that's what America is based on.
 
 [02:24:13] Caller 18 (Dave):  
 Well, some of America is good.

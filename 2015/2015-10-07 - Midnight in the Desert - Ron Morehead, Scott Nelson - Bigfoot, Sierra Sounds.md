@@ -410,7 +410,7 @@ No. No, there are more to them than that, and I think if you had that aura about
 Well, you know, it's like an ultimate question that gets a lot of debate about whether the just one at least should be shot so we identify a species.
 
 [00:40:32] Ron Morehead:  
-Yeah, we just had that debate this last weekend. Scott and I did at a conference we had in Oklahoma, and pro kill people were there to do some filming, and they got booed off for the most part. It's a series called Killing Bigfoot, and really they said you just about have to kill one, bring it in for science to accept them. And I said no, you don't. There's so much anecdotal evidence now that, and you got DNA. You can there's all kinds of things that you can pull out of wind now or pull out.
+Yeah, we just had that debate this last weekend. Scott and I did at a conference we had in Oklahoma, and pro kill people were there to do some filming, and they got booed off, I tell you, for the most part. It's a series called Killing Bigfoot, and really they said you just about have to kill one, bring it in for science to accept them. And I said no, you don't. There's so much anecdotal evidence now that, and you got DNA. You can there's all kinds of things that you can pull out of wind now or pull out.
 
 [00:41:09] Art Bell:  
 All right, well I'm going to play this number one again, and Scott, we should be listening to this kind of like you'd listen to a husband and a wife,

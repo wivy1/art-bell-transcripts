@@ -1475,10 +1475,10 @@ And that would validate the whole thing, in my opinion.
 I thought it would be very suspicious if it was contradictory.
 
 [01:44:54] Art Bell:  
-Precisely. East of the Rockies, you're on the air with Dolores Cannon. Hello. Yes. Hello.
+Precisely. East of the Rockies, you're on the air with Dolores Cannon. Hello.
 
-[01:44:59] Caller 9:  
-I want to know, has Nostradamus ever said anything about the New World Order or anything like that?
+[01:44:58] Caller 9:  
+Yes. Hello. I want to know, has Nostradamus ever said anything about the New World Order or anything like that?
 
 [01:45:05] Art Bell:  
 Well, yes, we touched on that earlier. The third Antichrist is now alive, and is in the Middle East, and is being protected by, I guess, the people that you could think of as those who would be behind the New World Order, or grab for power. Is that fair?

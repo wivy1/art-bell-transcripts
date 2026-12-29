@@ -179,10 +179,10 @@ He talked about North Korea using the first nuke in anger. I don't know anything
 Okay, because I was curious about that and if there was any type of a timeline he set down for that.
 
 [00:26:42] Art Bell:  
-Well, yes. What he said was that that attack would occur before the kill shot from the sun, what he calls the kill shot from the sun. However, in this last program, he's not as sure of the timeline, and whether one will occur before the other. Timelines with remote viewing are the most difficult of all to nail down. So there you are, best answer I can give you. He hedged a little bit about the timeline. It could be the kill shot comes first. Wildcard line, you're on the air.
+Well, yes. What he said was that that attack would occur before the kill shot from the sun, what he calls the kill shot from the sun. However, in this last program, he's not as sure of the timeline, and whether one will occur before the other. Timelines with remote viewing are the most difficult of all to nail down. So there you are, best answer I can give you. He hedged a little bit about the timeline. It could be the kill shot comes first. Wildcard line, you're on the air. Hi.
 
 [00:27:18] Caller 4:  
-Hi. Good evening, Art. This is your best friend, North of the Rockies, listening to you on 660 AM, The heartbeat of Alaska, KFAR.
+Good evening, Art. This is your best friend, North of the Rockies, listening to you on 660 AM, The heartbeat of Alaska, KFAR.
 
 [00:27:25] Art Bell:  
 That's North of the Rockies, all right. Man, I should have a North of the Rockies line.
@@ -2581,10 +2581,10 @@ Well, I'm not exactly sure what that means. A lot of times, I'm just plain old p
 Speaking of nothing, I mean, there's a difference between violence and anger. You know, I mean, if you want to go and vent your anger by hurting someone, that's wrong. You know, there's but there's nothing wrong with being angry. I mean,
 
 [03:04:19] Art Bell:  
-Well, she said there is though, and I appreciate your call, but I know she's right. That doesn't stop me from being angry, and I'm just I'm not you know I again I have what is probably not a very healthy attitude. I wish I could find somebody something about a frog that was really cool and I don't know how I passed it up. I'll find it and get it here tomorrow for you. About being angry had to do with a frog. May not make a lot of sense to you right now, but it certainly would if I were to read it to you. Anyway, my attitude, as I told her, is one of really live and let live, and I try to live and let live. That's I practice that. I practice what I preach, and I don't bother people who don't bother me. But when they come after me, my feeling is if they punch me, then I hit them with a sledgehammer, and I suppose that's slowly killing me. It nevertheless remains my attitude, and if people leave me alone, I leave them alone. A good live and let live attitude. But I don't roll over and I don't play dead, for anybody ever. Slowly rotting me away, probably. West of the Rockies, you're on the air.
+Well, she said there is though, and I appreciate your call, but I know she's right. That doesn't stop me from being angry, and I'm just I'm not you know I again I have what is probably not a very healthy attitude. I wish I could find somebody something about a frog that was really cool and I don't know how I passed it up. I'll find it and get it here tomorrow for you. About being angry had to do with a frog. May not make a lot of sense to you right now, but it certainly would if I were to read it to you. Anyway, my attitude, as I told her, is one of really live and let live, and I try to live and let live. That's I practice that. I practice what I preach, and I don't bother people who don't bother me. But when they come after me, my feeling is if they punch me, then I hit them with a sledgehammer, and I suppose that's slowly killing me. It nevertheless remains my attitude, and if people leave me alone, I leave them alone. A good live and let live attitude. But I don't roll over and I don't play dead, for anybody ever. Slowly rotting me away, probably. West of the Rockies, you're on the air. Hi.
 
 [03:05:38] Caller 28:  
-Hi. Good morning, Art.
+Good morning, Art.
 
 [03:05:39] Art Bell:  
 Good morning.
@@ -2596,7 +2596,7 @@ You really had an interesting guest this morning.
 Yes, I did.
 
 [03:05:42] Caller 28:  
-I would have heard the first hour, but Dr. Day made a pretty logical point when she said you wouldn't poison the body if you're healthy. Why do it when you're sick? You know, I find it really ironic that people will pay exorbitant fees to go to an oncologist.
+Wish I would have heard the first hour, but Dr. Day made a pretty logical point when she said you wouldn't poison the body if you're healthy. Why do it when you're sick? You know, I find it really ironic that people will pay exorbitant fees to go to an oncologist.
 
 [03:05:59] Art Bell:  
 Yep.

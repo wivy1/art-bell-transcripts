@@ -1441,7 +1441,19 @@ You should change your channel, and if enough people do that, they'll stop doing
 You know what? Let me interject here. Actually, the noise doesn't reach a higher measured decibel level. What it reaches is the same decibel level, but it's so compressed that it's up at that decibel level the whole time. So it sounds louder.
 
 [02:34:17] Caller 11 (Dan):  
-Very annoying. And then the other thing with noise is, you go to the hospital to get well, and it's one of the noisiest places, and so hard to even get a good night's sleep.
+Very annoying.
+
+[02:34:18] Art Bell:  
+Yeah.
+
+[02:34:18] Caller 11 (Dan):  
+And then the other thing with noise is, you go to the hospital to get well, and it's one of the noisiest places,
+
+[02:34:24] Art Bell:  
+Oh-ho.
+
+[02:34:24] Caller 11 (Dan):  
+and so hard to even get a good night's sleep.
 
 [02:34:27] Art Bell:  
 Oh, is that true?

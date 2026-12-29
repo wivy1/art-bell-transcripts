@@ -944,16 +944,10 @@ Right.
 It's not like you're asking us before you do it.
 
 [01:02:47] John A. Nolan:  
-That's
-
-[01:02:48] Art Bell:  
-That's
-
-[01:02:48] John A. Nolan:  
-True.
+That's, that's true. So the, so what you're saying-
 
 [01:02:51] Art Bell:  
-So, so what they didn't ask. Well, what I'm saying is they didn't ask us.
+They, they didn't ask- Well, what I'm saying is they didn't ask us.
 
 [01:02:53] John A. Nolan:  
 They didn't ask you. Well, as a matter of fact, this has all been part of a very mystical and serpentine process by which I'm actually on your show tonight because Bill Casey asked me or assigned me to ask you tonight if you're willing to surrender in the interest of your personal safety. You know, Bill Casey now, of course, the former CIA director who's been dead for eight or nine years. It was a very long-distance call, but he asked me to ask you if you're willing tonight. So, are you willing? So, obviously, you're not. But you know, it's you know,
@@ -1927,10 +1921,10 @@ I have to go flog myself.
 I'm going to look for you here in a minute. I'm going to log onto my own website if I can, go down and go over to `amazon.com` and see how much they want for your book now. Maybe because you haven't done a show in a while, they have taken it back to its original price. Let's find out.
 
 [01:47:58] John A. Nolan:  
-I think when it first came out, it was $18.70, and then somebody told me just before Christmas that that they'd put it up to 26, and they said their explanation for it was one of the book people said that they have a man.
+I think when it first came out, it was $18.70, and then somebody told me just before Christmas that that they'd put it up to 26, and they said their explanation for it was one of the book people said that they have a-
 
 [01:48:12] Art Bell:  
-Would you look at this? Right, I'm there. I see your book, Confidential. Here it is. John Nolan list price $26. Our price $24.70. You save $1.30. What has happened to Amazon?
+Man, would you look at this? All right, I'm there. I see your book, Confidential. Here it is. John Nolan list price $26. Our price $24.70. You save $1.30. What has happened to Amazon?
 
 [01:48:29] John A. Nolan:  
 I don't know.
@@ -2474,7 +2468,13 @@ Right.
 And then up north of us at Fort Campbell, Kentucky, is the 101st Air Mobile, where they live in helicopters as well. And very often you see flights of helicopters moving about, and you wonder whether or not it's just a troop movement or an exercise or something like that. But you don't think necessarily of them flying over your house.
 
 [02:03:39] Art Bell:  
-Ask you a question. Hovering pattern. Would it be possible for a hovering helicopter laser that would hit your window and allow them to hear everything being said in your room. Just hypothetically, would that be possible?
+Ask you a question.
+
+[02:03:39] John A. Nolan:  
+Just in a, in a hovering pattern.
+
+[02:03:40] Art Bell:  
+Would it be possible for a hovering helicopter to issue a laser that would hit your window and allow them to hear everything being said in your room. Just hypothetically, would that be possible?
 
 [02:03:57] John A. Nolan:  
 Yeah, because it's already established as a technology. Whether they use them out of helicopters, there's a lot of shimmy and shake in a helicopter that might make it a little bit problematic. But-

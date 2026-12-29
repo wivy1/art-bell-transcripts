@@ -587,10 +587,16 @@ Well, these are predictive studies. Now-
 Yes.
 
 [01:04:32] Edward A. Dames:  
-Two types of- two ways of using remote viewing. One is as a predictive tool, which takes very advanced skills that generally only reside here at PSI TECH, with some exceptions that I'll get into. And then as a problem solving tool, what broke, what happened, who killed whom, where is the dead body, that type of the thing. The predictive tool, we as a predictive tool, it is we can still describe events very accurately, as well as we can solving a problem that's contemporary. But what we can't do accurately is look at the time windows. We're very loose in time, three to six months minimally. It's very difficult to establish precise times in the future. We can describe events very accurately. For instance, we're stating that a nuclear weapon will be used on the Korean Peninsula. We believe that to be true, and that was pretty easy for us to ascertain. When that will occur is very difficult for us to do. The next use will be there, but we can only look at the scenario that we describe, which says that it will occur at a time when meetings break down between the North and the South, and the North is starving.
+Two types of- two ways of using remote viewing. One is as a predictive tool, which takes very advanced skills that generally only reside here at PSI TECH, with some exceptions that I'll get into. And then as a problem solving tool, what broke, what happened, who killed whom, where is the dead body, that type of the thing. The predictive tool, we as a predictive tool, it is we can still describe events very accurately, as well as we can solving a problem that's contemporary. But what we can't do accurately is look at the time windows. We're very loose in time, three to six months minimally. It's very difficult to establish precise times in the future. We can describe events very accurately. For instance, we're stating that a nuclear weapon will be used on the Korean Peninsula. We believe that to be true, and that was pretty easy for us to ascertain. When that will occur is very difficult for us to do. The next use will be there, but we can only look at the scenario that we describe, which says that it will occur at a time when meetings break down between the North and the South, and the North is starving. And-
 
 [01:05:55] Art Bell:  
-And can I stop you for a second? I've got some news about North Korea, and this really is serious stuff. This is dated April 21st from the North Korean news agency. This is actually words from North Korea. Quote: "We do not want war, but we never tolerate anyone who tries to hurt the dignity of our nation and the sovereignty of our country. If the United States persistently continues to seek war and confrontation, ignoring our efforts for peace, our people and army will answer its aggression with a thousandfold retaliation." End quote. And now I've got another article here that I read the other night, indicating that there is now not just famine, Ed, in North Korea, but the North Koreans have begun to actually resort to cannibalism. Cannibalism, according to let me read this. According to Doctors Without Borders, a 23-year-old North Korean refugee interviewed in China told of his neighbors eating their own daughter. It went on and said a an 18-year-old North Korean refugee also reportedly told of a neighbor who killed, salted and ate an uncared for orphan. And it goes on and on and on. There is cannibalism going on in North Korea.
+Oh, can I stop you for a second?
+
+[01:05:58] Edward A. Dames:  
+Sure.
+
+[01:05:58] Art Bell:  
+I've got some news about North Korea, and this really is serious stuff. This is dated April 21st from the North Korean news agency. This is actually words from North Korea. Quote: "We do not want war, but we never tolerate anyone who tries to hurt the dignity of our nation and the sovereignty of our country. If the United States persistently continues to seek war and confrontation, ignoring our efforts for peace, our people and army will answer its aggression with a thousandfold retaliation." End quote. And now I've got another article here that I read the other night, indicating that there is now not just famine, Ed, in North Korea, but the North Koreans have begun to actually resort to cannibalism. Cannibalism, according to let me read this. According to Doctors Without Borders, a 23-year-old North Korean refugee interviewed in China told of his neighbors eating their own daughter. It went on and said a an 18-year-old North Korean refugee also reportedly told of a neighbor who killed, salted and ate an uncared for orphan. And it goes on and on and on. There is cannibalism going on in North Korea.
 
 [01:07:22] Edward A. Dames:  
 Good God! The North has absolutely no food left. There's no food left, and there's not. They nothing to lose. I believe that they're going to go south for food. And if you see the rhetoric in the last several days, it has really picked up into a frenzy.
@@ -1088,7 +1094,13 @@ No, I haven't.
 To gain of the robots on Mars.
 
 [01:50:18] Edward A. Dames:  
-Yeah, all of the military, all of my military background really comes to play here. I was a science and technology officer. My job was to discern how foreign systems operate. When we could not defeat these high technology systems, I went for the operator, the human being inside them, or the human being deep under the ground that controlled them. Sure, sure. And so now I'm using the same techniques to discern what kind of sensory systems are connected with these very sentient robots. These are thinking machines. How they operate. What attracts their attention. Their modus operandi, to use, for lack of a better term, those kinds of things. And what we've done is put together some of the working parameters of their sensory system, what would attract them. And I don't want to go into my reasoning right now, or how I my intent to attract came about. But that is essentially what Starman is about: to attract the attention of these robots. While we're on the subject, there is a request that you had in an earlier program for PSI TECH to do, and that is to look at a Mexico City UFO. And before we leave tonight, I want to talk to you about our results on that.
+Yeah, all of the military, all of my military background really comes to play here. I was a science and technology officer. My job was to discern how foreign systems operate. When we could not defeat these high technology systems, I went for the operator, the human being inside them, or the human being deep under the ground that controlled them. Right?
+
+[01:50:40] Art Bell:  
+Sure, sure.
+
+[01:50:41] Edward A. Dames:  
+And so now I'm using the same techniques to discern what kind of sensory systems are connected with these very sentient robots. These are thinking machines. How they operate. What attracts their attention. Their modus operandi, to use, for lack of a better term, those kinds of things. And what we've done is put together some of the working parameters of their sensory system, what would attract them. And I don't want to go into my reasoning right now, or how I my intent to attract came about. But that is essentially what Starman is about: to attract the attention of these robots. While we're on the subject, there is a request that you had in an earlier program for PSI TECH to do, and that is to look at a Mexico City UFO. And before we leave tonight, I want to talk to you about our results on that.
 
 [01:51:33] Art Bell:  
 Oh, absolutely! The video coming from Mexico is astounding, and we're actually in the middle of a UFO flap right now. They're being seen all over place. A little call from Peter Davenport earlier today. Remarkable sightings over Seattle. All parts of the country right now are seeing all kinds of things in our sky. And I talked to a person Ed earlier today, and I'm going to have him on the show in the next couple of weeks. I'm waiting for some documentation, but he designed some of our military satellites, and he said you might be curious to know whether or not our satellites are seeing objects traversing our atmosphere at tremendous speeds. And he said I can tell you, though I shouldn't, that the answer is absolutely yes. We have all the photographic evidence you could ever want of these objects moving at as fast as twenty five, thirty thousand miles an hour through the atmosphere, and we've got other cooperating evidence. But I've got a fellow who actually designed these satellites who says he's got the goods that in fact this is occurring, and so that would suggest we are on an ongoing basis at being visited.
@@ -1931,7 +1943,13 @@ Okay. Now a while back I called and you had had some discussion with Ed about sa
 That's right.
 
 [02:55:52] Caller 9 (Dave):  
-And I called you up at a later date and said, you know, how about us, you know, average Joe's, us blue collars, and you said, well, we'll probably all just die.
+And I called you up at a later date and said, you know, how about us, you know, average Joes, us blue collars,
+
+[02:56:00] Art Bell:  
+Mm-hmm.
+
+[02:56:00] Caller 9 (Dave):  
+and you said, well, we'll probably all just die.
 
 [02:56:04] Art Bell:  
 No.
@@ -2174,7 +2192,13 @@ Yeah, off and on. I guess I was on the internet for a minute, but.
 Okay, Ed, you want to give me capsulized version?
 
 [03:10:22] Edward A. Dames:  
-A down and dirty would be comparing an electron and how it forms an elect the illusion of an electron cloud under an electron microscope. That particular dish saucer-shaped object-I don't want to call it a vehicle-was produced in a similar fashion by a small sphere about a foot in diameter, a single one, moving very rapidly in an Etch A Sketch, three-dimensional Etch A Sketch type of a fashion, making, creating the illusion of that particular symmetry, that particular geometry. That same sphere is used by another agency, an alien agency, to create crop circles. It's sort of a general use tool.
+A down and dirty would be comparing an electron and how it forms an elect the illusion of an electron cloud under an electron microscope. That particular dish saucer-shaped object-I don't want to call it a vehicle-was produced in a similar fashion by a small sphere about a foot in diameter, a single one,
+
+[03:10:45] Art Bell:  
+Right.
+
+[03:10:45] Edward A. Dames:  
+moving very rapidly in an Etch A Sketch, three-dimensional Etch A Sketch type of a fashion, making, creating the illusion of that particular symmetry, that particular geometry. That same sphere is used by another agency, an alien agency, to create crop circles. It's sort of a general use tool.
 
 [03:11:10] Art Bell:  
 All right. Here we go. West of the Rockies. You are on the air with Major Ed Dames. Hi.

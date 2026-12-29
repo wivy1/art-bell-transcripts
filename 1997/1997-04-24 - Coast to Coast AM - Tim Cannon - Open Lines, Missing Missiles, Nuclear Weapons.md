@@ -1495,7 +1495,13 @@ Good morning, Art. I'm Dana calling from Edmonton, Alberta, Canada.
 Edmonton, Alberta. Yes, sir.
 
 [01:10:10] Caller 23 (Dana):  
-I tell you, this is a very Darwin night, Mr. Negative, the ham guy, and the moving planet guy. I don't know. I don't know. I keep writing them down. I'm laughing too hard tonight. This is a lot of entertainment. But you brought up one thing earlier on in the show, and talking about the this truck with these inert missiles.
+I tell you, this is a very Darwin night, Mr. Negative, the ham guy,
+
+[01:10:20] Art Bell:  
+Yes.
+
+[01:10:20] Caller 23 (Dana):  
+and the moving planet guy. I don't know. I don't know. I keep writing them down. I'm laughing too hard tonight. This is a lot of entertainment. But you brought up one thing earlier on in the show, and talking about the this truck with these inert missiles.
 
 [01:10:41] Art Bell:  
 Oh yes, the inert missiles. Yes.

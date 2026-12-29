@@ -67,7 +67,13 @@ And I kept looking for something, you know. And he wanted to go back after about
 Apparently alive or dead?
 
 [00:06:42] Caller 1 (Virginia):  
-Well, it was hard to tell at this point. And so to answer my son's question, I said, "Well, you know, it's a man laying in the surf." Well, you know how, when you shine your light on somebody, you instinctively you just kind of have this "oops" reaction, and you shine the light right back off.
+Well, it was hard to tell at this point.
+
+[00:06:45] Art Bell:  
+Okay.
+
+[00:06:46] Caller 1 (Virginia):  
+And so to answer my son's question, I said, "Well, you know, it's a man laying in the surf." Well, you know how, when you shine your light on somebody, you instinctively you just kind of have this "oops" reaction, and you shine the light right back off.
 
 [00:07:03] Art Bell:  
 Right.
@@ -1009,7 +1015,13 @@ They could not even wedge that door open. My friends had not unpacked all their 
 Right.
 
 [00:58:19] Caller 8 (Pat):  
-So, they said, "Well, we'll go check around at the patio door." So they went to look there, and there had, there was nobody there at all. But when the policemen saw my friend, they remembered that they had been there once before, but they had never been able to find anybody at the house. So my friend said, "Okay, you can leave. You know, it'll be okay. Now we never hear this more than once a night." So I, what do you mean? You never hear this more than once a night? Well, it seems that the original owner that had the house had hung herself in the kitchen.
+So, they said, "Well, we'll go check around at the patio door." So they went to look there, and there had, there was nobody there at all. But when the policemen saw my friend, they remembered that they had been there once before, but they had never been able to find anybody at the house.
+
+[00:58:40] Art Bell:  
+Uh-huh.
+
+[00:58:41] Caller 8 (Pat):  
+So my friend said, "Okay, you can leave. You know, it'll be okay. Now we never hear this more than once a night." So I, what do you mean? You never hear this more than once a night? Well, it seems that the original owner that had the house had hung herself in the kitchen.
 
 [00:59:02] Art Bell:  
 This is like the third or the fourth suicide. It seems like suicides, for some reason, are more likely to remain than others. That should be telling. That's a strong message, I think. So she had hung herself.
@@ -1327,7 +1339,13 @@ Yeah.
 So you just don't do that. And so now, what happened to our friend?
 
 [01:14:51] Caller 11 (Steve):  
-Well, his girlfriend was crying hysterically, like, "Stop this! I'm getting scared." And he's like, "I'm not scared. This is nothing." And so I think my friend told me, like they all started going home, maybe like at one in the morning.
+Well, his girlfriend was crying hysterically, like, "Stop this! I'm getting scared." And he's like, "I'm not scared. This is nothing."
+
+[01:15:00] Art Bell:  
+Uh-huh.
+
+[01:15:00] Caller 11 (Steve):  
+And so I think my friend told me, like they all started going home, maybe like at one in the morning.
 
 [01:15:09] Art Bell:  
 Yeah.
@@ -2680,7 +2698,13 @@ Hello.
 Hi.
 
 [02:36:36] Caller 27 (Jerry):  
-Hi. My name is Jerry. Well, I since I was a kid, I've seen several different things. I guess I've been kind of sensitive to it. And actually, it's kind of funny that some of the spirits have told me that all they really want is to be seen and to be acknowledged.
+Hi. My name is Jerry. Well, I since I was a kid, I've seen several different things. I guess I've been kind of sensitive to it.
+
+[02:36:45] Art Bell:  
+Uh-huh.
+
+[02:36:46] Caller 27 (Jerry):  
+And actually, it's kind of funny that some of the spirits have told me that all they really want is to be seen and to be acknowledged.
 
 [02:36:54] Art Bell:  
 Yeah, I take it that's a problem on the other side that you're not seen, you're not acknowledged, and that must be rather frustrating for the people on the other side.
@@ -3172,7 +3196,13 @@ I was terrified because all of a sudden it really hit me that I'm alone in this 
 Yeah, when you're in a dorm, nobody hears you scream.
 
 [02:57:00] Caller 30 (Cynthia):  
-Well, this is a huge house, separate from everything. And while this is happening, the phone starts ringing way, way down the hall. It's probably ten bedrooms away. There's this little tiny closet with one phone for the whole floor.
+Well, this is a huge house, separate from everything.
+
+[02:57:03] Art Bell:  
+Uh-huh.
+
+[02:57:04] Caller 30 (Cynthia):  
+And while this is happening, the phone starts ringing way, way down the hall. It's probably ten bedrooms away. There's this little tiny closet with one phone for the whole floor.
 
 [02:57:15] Art Bell:  
 Yes.

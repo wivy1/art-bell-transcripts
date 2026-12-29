@@ -1328,7 +1328,13 @@ That's absolutely true. And the easiest way to start, before you go into meditat
 You might even throw something else in, like thank you and hey, can you do something about those clouds? Just kidding. First-time caller line, you're on the air with Dr. Russell Targ. Make that wildcard line. I'm sorry.
 
 [02:10:31] Caller 9:  
-Hello. Hello. Hello, Mr. Targ. Good morning.
+Hello?
+
+[02:10:31] Art Bell:  
+Hello.
+
+[02:10:32] Caller 9:  
+Hello, Mr. Targ. Good morning.
 
 [02:10:34] Art Bell:  
 That's Doctor Targ.

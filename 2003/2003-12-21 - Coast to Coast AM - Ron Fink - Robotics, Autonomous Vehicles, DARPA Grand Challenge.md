@@ -35,7 +35,13 @@ You're where in Arizona? Where?
 I'm sorry, I'm in Phoenix, Arizona.
 
 [00:05:28] Art Bell:  
-You're in Phoenix. All right. Yes. Okay.
+You're in Phoenix. All right.
+
+[00:05:29] Caller 1 (Thomas):  
+Yes.
+
+[00:05:29] Art Bell:  
+Okay.
 
 [00:05:30] Caller 1 (Thomas):  
 And they came for a visit last weekend and had reservations to stay up in the Sedona area. And to make a long story short, they came home yesterday, back to my house here in Phoenix. And in talking to them, they his fiance pulls out this picture that she said she got while they were up there. And at first, I didn't know what it was about. I took a look at it and I said, "Oh my God!"
@@ -1812,13 +1818,13 @@ Lidar is a scanning laser system that can pinpoint distances within a centimeter
 Gee, Ron, you know, it seems to me as though the work you're doing is more crucial to the operation of a potential autonomous vehicle than somebody who would have come up with the mechanical abilities to respond to the software orders you're capable of giving it. I mean, that just seems like almost kids' play compared to what you're doing.
 
 [01:18:25] Ron Fink:  
-I think so.
+I think so, yes.
 
 [01:18:26] Art Bell:  
-Yes. Yeah. Yeah. So do I.
+Yeah. Yeah. So do I. I mean-
 
 [01:18:27] Ron Fink:  
-I mean, that's why we need the you know the hugely parallel systems.
+That's why we need the you know the hugely parallel systems.
 
 [01:18:31] Art Bell:  
 Well, then what the hell's the matter with DARPA? They should be looking at it the same way: a translation into mechanical realities. Nothing compared to the ability to write the software to operate it.

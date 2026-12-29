@@ -285,10 +285,10 @@ Art, I have had a chance to listen to your show a few times. Really enjoy it. I'
 
 From Dave, I don't know, Dave. I believe those stats, though, are about correct regarding the honeybees.
 
-West of the Rockies. You're on the air.
+West of the Rockies. You're on the air. Hi.
 
 [00:33:12] Caller 5:  
-Hi. Hi, Art. It's been a long time. I didn't talk. I haven't talked to you since back before the November eighth election.
+Hi, Art. It's been a long time. I didn't talk. I haven't talked to you since back before the November eighth election.
 
 [00:33:17] Art Bell:  
 Wow. Where Where are you?
@@ -831,10 +831,10 @@ Uh huh. Well, I'd like to say we're glad to have you, but we're not. Go go home,
 [01:00:34] Art Bell:  
 For those of you that would have computers and would like that audio report, the one I just aired, it is available in its entirety on my web page.
 
-For those of you who had web page trouble the other night after Dreamland, sorry about that. It was down for a while, technical glitch. Back up and running, just spiffy at the moment. So if you want to go up there and get it, it is `www.artbell.com`. `www.artbell.com`. That entire audio report up there, a very comprehensive one from Linda Moulton Howe, and I thought you should hear it. Weird stuff west of the Rockies. You're on the air.
+For those of you who had web page trouble the other night after Dreamland, sorry about that. It was down for a while, technical glitch. Back up and running, just spiffy at the moment. So if you want to go up there and get it, it is `www.artbell.com`. `www.artbell.com`. That entire audio report up there, a very comprehensive one from Linda Moulton Howe, and I thought you should hear it. Weird stuff west of the Rockies. You're on the air. Hi.
 
 [01:01:15] Caller 11 (Dana):  
-Hi. Hi. This is Dana, and I'm calling from KEX.
+Hi. This is Dana, and I'm calling from KEX.
 
 [01:01:18] Art Bell:  
 Yes.

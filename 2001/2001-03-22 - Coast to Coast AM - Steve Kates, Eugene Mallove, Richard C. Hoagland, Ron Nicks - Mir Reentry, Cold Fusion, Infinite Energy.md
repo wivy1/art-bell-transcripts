@@ -608,7 +608,7 @@ Right.
 12 years have gone by.
 
 [01:16:07] Richard C. Hoagland:  
-Well, they went.
+Well, they went for three-
 
 [01:16:08] Art Bell:  
 So where the hell is the cold fusion gigantic demonstration proving everybody to be a liar? 12 years. Come on, they could have had it gone by now.

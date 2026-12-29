@@ -1653,10 +1653,16 @@ Okay. You might want to look into that number. You're on Dark Matter with Art Be
 Hello.
 
 [02:52:52] Art Bell:  
-Yes. Hello?
+Yes.
 
-[02:52:53] Caller 10:  
-Hello. Yeah, I was just going to ask a question. It might be a little silly, but you have all these comedy movies out that show about other life forms already living on our planet. I mean, how possible would that be? Since earlier y'all were talking about the intelligence of their life form is much greater than ours. You know what? What? What is there to say that there aren't some already living here, and we're just looking in the wrong places?
+[02:52:52] Caller 10:  
+Hello.
+
+[02:52:53] Art Bell:  
+Hello, hello.
+
+[02:52:54] Caller 10:  
+Hey, um, yeah, I was just going to ask a question. It might be a little silly, but you have all these comedy movies out that show about other life forms already living on our planet. I mean, how possible would that be? Since earlier y'all were talking about the intelligence of their life form is much greater than ours. You know what? What? What is there to say that there aren't some already living here, and we're just looking in the wrong places?
 
 [02:53:32] Art Bell:  
 Well, Seth says there are not.

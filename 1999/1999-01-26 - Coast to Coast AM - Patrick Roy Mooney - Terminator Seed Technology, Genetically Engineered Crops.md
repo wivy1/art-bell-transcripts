@@ -24,10 +24,10 @@ I guess you know there are various ways. We're all going to go. Nobody's getting
 And you know, I was thinking. Of course, I'm falling in love with this ELO song, as you can tell. Again. Wouldn't this make a great candidate to be phased? It's been tearing at me for the last couple of days, which, by the way, have been spent buried inside a computer, trying to figure out - configure an ISDN line that refused to be configured. And I want to thank Ernie Swally of ISAT in Las Vegas for spending the last two or three days on the phone with me and several other people. It was Ernie who finally figured it out, and so the ISDN line is up and running like a bandit. I'm telling you, after years now of having modem connections at, oh, in the early years, 19.2 was pretty good. 21.6 then was a thrill, and one day I actually hit 28.8, and that was unbelievable. And now, ladies and gentlemen, I'm scooting along at 128 kilobytes a second, and I've got to tell you, even though it was tragic, a tragic amount of man hours that it took to get it accomplished, we did. And you know, when it's working, it's boy, is it worth it? It's really neat. So the ISDN woes are finally over, and it was one of those Ernie Swally. I guess is kind of like I am. Bless his heart, he's one of those guys who will not quit on principle. I mean, you just don't let something like that beat you. You either beat it or you die trying. And Ernie and I nearly died trying. He runs that IP in Las Vegas. ISAT, and we nearly died trying. But the guy spent days on the phone with me. Literally, my wife can tell you days on the phone to do this. I'm sure she was beginning to wonder about my sanity, as I wondered at times about it as we fought the good fight. It's been absolutely unbelievable, but now it is done, and now things are better.
 
 [00:26:36] Art Bell:  
-Now, talk about tragedy. I appear to have lost my Fat Whacker, my Super Fat Whacker tape. What have I done with my Super Fat Whacker tape? Oh no! West of the Rockies, you are on the air.
+Now, talk about tragedy. I appear to have lost my Fat Whacker, my Super Fat Whacker tape. What have I done with my Super Fat Whacker tape? Oh no! West of the Rockies, you're on the air. Hi.
 
-[00:26:52] Caller 1 (Andrew):  
-Hi. Hi, Art.
+[00:26:53] Caller 1 (Andrew):  
+Hi, Art.
 
 [00:26:54] Art Bell:  
 Hello.

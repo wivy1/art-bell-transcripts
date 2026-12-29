@@ -542,7 +542,13 @@ Yeah, it's a good point. How do you get away with it?
 Right and well, the point is is that is that what I say and what other researchers say has almost no effect whatsoever on anybody or anything.
 
 [01:00:31] Art Bell:  
-No, what I mean is, how do you get away with it academically? Just as a matter of curiosity, how do you? Well, I mean, John Mack, you know what happened to him.
+No, what I mean is, how do you get away with it academically? Just as a matter of curiosity, how do you get away-
+
+[01:00:36] David M. Jacobs:  
+Well-
+
+[01:00:36] Art Bell:  
+I mean, John Mack, you know what happened to him.
 
 [01:00:38] David M. Jacobs:  
 There is a price to pay in academics if you do this, and you'll notice that you introduced me as associate professor of history.

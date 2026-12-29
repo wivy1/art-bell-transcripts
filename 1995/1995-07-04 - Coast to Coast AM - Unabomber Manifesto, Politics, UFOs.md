@@ -1743,7 +1743,13 @@ All right.
 Thank you very much for the call. One can only imagine what kind of diet he's been subsiding on, subsisting on under the house. Everything I suspect that crawls. But you got to do what you got to do, right? First-time caller line, you're on the air.
 
 [02:36:26] Caller 24 (Chris):  
-Hi. Hello. This is Chris. I'm from Sterling. I'm listening to you on WSDR.
+Hi.
+
+[02:36:27] Art Bell:  
+Hello.
+
+[02:36:27] Caller 24 (Chris):  
+This is Chris. I'm from Sterling. I'm listening to you on WSDR.
 
 [02:36:32] Art Bell:  
 Where is that?

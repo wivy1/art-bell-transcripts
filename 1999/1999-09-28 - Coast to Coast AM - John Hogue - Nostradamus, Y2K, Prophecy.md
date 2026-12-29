@@ -1528,16 +1528,22 @@ Maybe we were like Sitchin said, you know, just put here to dig gold, not made t
 Yeah, and that brings a whole other issue of what the real final frontier may be for the human race in the next 1,000 years. May not be going into space, although we'll do that. It may be just understanding the capacity of that other 90% of the brain we don't use.
 
 [02:19:06] Art Bell:  
-That might be it. All right, let's see what's out there. First-time caller line. You're on the air with John Hogue.
+That might be it. All right, let's see what's out there. First-time caller line. You're on the air with John Hogue. Hi.
 
-[02:19:11] Caller 8 (Danny):  
-Hi. Hey, this is Danny from Kentucky.
+[02:19:12] Caller 8 (Danny):  
+Hey, this is Danny from Kentucky.
 
 [02:19:15] Art Bell:  
 Hi, Danny.
 
 [02:19:16] Caller 8 (Danny):  
-How's it going? All right. My question is: Is in his research on Nostradamus, did he ever come up with anything dealing with the Illuminati or you know the Trilateral Commission? And if you don't mind, what your views on all that is?
+How's it going?
+
+[02:19:17] Art Bell:  
+All right.
+
+[02:19:18] Caller 8 (Danny):  
+My question is: Is in his research on Nostradamus, did he ever come up with anything dealing with the Illuminati or you know the Trilateral Commission? And if you don't mind, what your views on all that is?
 
 [02:19:31] Art Bell:  
 All right. Other words, all the secret societies out there. Must well throw the Masons in. All of these different secret societies, the Illuminati, these societies that are supposedly holding earth-shaking or changing secrets.

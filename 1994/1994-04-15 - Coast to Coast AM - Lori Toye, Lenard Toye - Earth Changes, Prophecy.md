@@ -1828,10 +1828,10 @@ They'd be burning you at the stake. A lot of people might even think you're a wi
 Because they're entitled to an opinion, huh?
 
 [01:52:03] Art Bell:  
-Yeah, they are. On the wild card line, you're on the air with Lori Toye.
+Yeah, they are. On the wild card line, you're on the air with Lori Toye. Hello.
 
 [01:52:08] Caller 20 (John):  
-Hello. Yeah, this is John in Bozeman, Montana.
+Yeah, this is John, John in Bozeman, Montana.
 
 [01:52:10] Art Bell:  
 Hello, John.

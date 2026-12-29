@@ -53,10 +53,10 @@ Oh yeah. They had to rename it before it's ever going to be news.
 Yeah, yeah. There's just it's so easy to put up to construct these kinds of stories. I mean, some people actually believe the stories in the Weekly World News. If you remember that paper, yeah.
 
 [00:12:26] Art Bell:  
-But this is so important. I mean, my poor wife is Catholic. I'm telling you, she was counting sins earlier today. You know. Yeah.
+But this is so important. I mean, my poor wife is Catholic. I'm telling you, she was counting sins earlier today. You know.
 
-[00:12:35] Loyd Auerbach:  
-It's scary. It's scaremongering.
+[00:12:34] Loyd Auerbach:  
+Yeah, it's scary. It's scaremongering.
 
 [00:12:37] Art Bell:  
 Yeah, it is. And I've fallen for a few things myself, but this one actually for a little while scared me because I was seeing it in so many places. Anyway, I'll be curious to see.

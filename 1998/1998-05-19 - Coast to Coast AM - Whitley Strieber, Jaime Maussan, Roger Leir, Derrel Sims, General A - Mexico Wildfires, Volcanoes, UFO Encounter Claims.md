@@ -231,7 +231,19 @@ And so I appreciate it, Jaime. Thank you so very much, and we will call you late
 Okay.
 
 [00:34:21] Art Bell:  
-All right, Jaime. Jaime, thank you. Right, take care,
+All right, Jaime.
+
+[00:34:22] Jaime Maussan:  
+Okay.
+
+[00:34:23] Art Bell:  
+Jaime, thank you.
+
+[00:34:23] Jaime Maussan:  
+Okay, Art.
+
+[00:34:24] Art Bell:  
+Right, take care.
 
 [00:34:25] Jaime Maussan:  
 Whitley. Hi.
@@ -1158,7 +1170,13 @@ Good night. Take care, my oh my oh my. Comments, please. I'm Art Bell. We'll get
 Morning, everybody. I'm Art Bell. This is Coast to Coast AM. Art, please describe any symptoms of the in quotes X Files sickness. I don't have them, my friend. This is Ken in San Ramon. My two boys have been sick with vomiting, headaches. The older for nearly three weeks, the younger for a couple of days now. The doctors cannot diagnose it, other than to say some type of unknown virus. It wasn't near fatal, but he was sick bad enough to stay out of school. I wish I could give you symptoms, and I went to my source at KNBC in Los Angeles and asked for exactly that. When I get it, if I get it, you'll get it. West of the Rockies, you're on the air. Good morning.
 
 [02:06:48] Caller 2 (Ken):  
-Good morning, Art. This is Ken in Marina, California. Yes, sir. I think how well do you know that general?
+Good morning, Art. This is Ken in Marina, California.
+
+[02:06:51] Art Bell:  
+Yes, sir.
+
+[02:06:51] Caller 2 (Ken):  
+Um, I think, how, how well do you know that general?
 
 [02:06:56] Art Bell:  
 I don't know him at all.

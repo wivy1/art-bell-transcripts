@@ -1334,7 +1334,13 @@ Yeah, right, exactly. In fact, you know, Linda, you're pointing out something el
 Right.
 
 [02:19:54] Jack Shulman:  
-And interestingly, and I think you and I have had this discussion in the past. I know you and I could probably argue this for the next 12 years, and we, you know, come up with all sorts of interesting facts. But the fact is, you know, remember White Sands was the place where the V-1 and the V-2 were being analyzed by the Department of the Army and by the various sundry consultants, including Bell Labs and Bell Aerospace, was out of New England, and Bell Labs was sort of the parent company's research arm. And there was also advanced research into weapons-grade radar systems going on in the area, involving also Bell Labs and AT&T, and also some very, very advanced communications technology that ultimately today we see some of that technology having evolved into satellite communications.
+And interestingly, and I think you and I have had this discussion in the past. I know you and I could probably argue this for the next 12 years, and we, you know, come up with all sorts of interesting facts. But the fact is, you know, remember White Sands was the place where the V-10 and the V-2 were being analyzed by the Department of the Army and by the various and sundry consultants, including Bell Labs and Bell Aerospace.
+
+[02:20:13] Linda Moulton Howe:  
+Right.
+
+[02:20:14] Jack Shulman:  
+Bell Aerospace was out of New England, and Bell Labs was sort of the parent company's research arm. And there was also advanced research into weapons-grade radar systems going on in the area, involving also Bell Labs and AT&T, and also some very, very advanced communications technology that ultimately today we see some of that technology having evolved into satellite communications.
 
 [02:20:37] Art Bell:  
 Jack, I have a question. Between the notebook, the transcapacitor technology, and the break-in and the fax you received, do you make any connection at all?

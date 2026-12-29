@@ -1223,7 +1223,13 @@ Well, we try not to be. We try to be not to be holier than thou with the America
 All right, so what you have been telling me then would apply to you and me?
 
 [01:58:13] Ronald Klatz:  
-Absolutely, people just like us. That's the those are the only people who we're caring for in this academy is normal everyday human beings. Now, interestingly, the Academy of Anti-Aging Medicine got its start from Olympic physicians. It started. It came out of Olympic training technologies.
+Absolutely, people just like us. That's the those are the only people who we're caring for in this academy is normal everyday human beings.
+
+[01:58:23] Art Bell:  
+Wow.
+
+[01:58:24] Ronald Klatz:  
+Now, interestingly, the Academy of Anti-Aging Medicine got its start from Olympic physicians. It started. It came out of Olympic training technologies.
 
 [01:58:33] Art Bell:  
 Well, there is this doctor. I talked to you earlier about the state of the ecology, and one thing's for sure: when you have a lifespan of seventy-five or six years, you tend to think in that span. In other words, you don't really worry about what's going to occur 80 or 100 or 150 years from now. And if you live longer, you're much more likely to be very concerned about 150 years or 200 years from now.
@@ -1259,7 +1265,13 @@ The problem with women is women obviously, you know, ovulate one egg at a time, 
 Which accounted for the seven seven year twin episode the other day.
 
 [02:02:00] Ronald Klatz:  
-Exactly. Exactly. Well, now we're finding in the latest researches is that we may be able to use cow eggs in place of human eggs as incubators for these cloning experiments.
+Exactly. Exactly. Well, now we're finding in the latest researches is that we may be able to use cow eggs in place of human eggs
+
+[02:02:11] Art Bell:  
+What?
+
+[02:02:12] Ronald Klatz:  
+as incubators for these cloning experiments.
 
 [02:02:17] Art Bell:  
 Now wait a minute. You take a cow egg?

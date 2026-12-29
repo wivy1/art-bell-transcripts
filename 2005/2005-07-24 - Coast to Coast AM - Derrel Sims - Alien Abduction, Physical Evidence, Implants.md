@@ -2246,7 +2246,7 @@ I have a question for Derrel, and also a question for you. And I'll just go ahea
 Okay.
 
 [02:18:01] Caller 10:  
-First of all, Derrel, do you think it's possible in any way that maybe these beings are us from the future coming back? And you pointed out that maybe they were trying to alter our DNA. Maybe there's something with the Earth changes that Art has spoken about so many times, where there's like a nuclear winter and we have to live underground.
+First of all, Derrel, do you think it's possible in any way that maybe these beings are us from the future coming back? And you pointed out that maybe they were trying to alter our DNA. Maybe there's something with the Earth changes that Art has spoken about so many times, where there's like a nuclear winter and we have to live underground, which would explain the-
 
 [02:18:26] Art Bell:  
 Well, ma'am, if they're traveling through time and alter our DNA, they're altering their DNA.

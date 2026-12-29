@@ -719,10 +719,10 @@ All right, that's exactly what they're putting in these C-130s now, and if- and 
 Well, there's some discussion that could actually pierce the ionosphere,
 
 [01:16:12] Art Bell:  
-Blow holes in it?
+Blow holes in it. Yes.
 
-[01:16:13] Jim Larranaga:  
-Yes. And then you've got a whole force of energy blowing back in that sends a tailspin. But
+[01:16:14] Jim Larranaga:  
+And then you've got a whole force of energy blowing back in that sends a tailspin. But
 
 [01:16:21] Art Bell:  
 Well, you said it could be a mass weapon of mass destruction. It could also, they claim, do mind control and all kinds of other things. Do you think we really should be tampering with these forces of nature, or do you think we have no choice? In other words, that other governments are doing this.
@@ -796,7 +796,25 @@ Mm-hmm. One thing that's making this technology so much easier to work with. I m
 Global Weather Network. And you're saying all of these computers feed some big Cray someplace that then decides. Yeah, that's very interesting. That if you want to control things, here is your trigger point.
 
 [01:23:27] Jim Larranaga:  
-Yes, here's your most like likely outcome. It's not 100, of course. Yeah, yeah. They're using chaos theory and these nonlinear mathematical algorithms that just crank and just say, okay, here's the most likely outcome. Of course, this is the danger of it, but put a chemtrail here, put a chemical there, and boom, you've got and boom, you order weather.
+Yes, here's your most like likely outcome. It's not a hundred percent, of course.
+
+[01:23:31] Art Bell:  
+Ay yi yi.
+
+[01:23:32] Jim Larranaga:  
+But they're using chaos theory and these nonlinear mathematical algorithms that just crank and just say, okay, here's the most likely outcome. Of course, this is the danger of it, but put a chemtrail here, put a chemical there,
+
+[01:23:47] Art Bell:  
+Yes.
+
+[01:23:47] Jim Larranaga:  
+and boom, you've got
+
+[01:23:48] Art Bell:  
+And boom, you-
+
+[01:23:49] Jim Larranaga:  
+made-to-order weather.
 
 [01:23:50] Art Bell:  
 I've got you. Well, I guess here's another way to look at it. If we develop the technology, meaning we, the U.S., develop the technology, then hopefully we are going to use it for our benefit, and conversely for the detriment of, I guess, somebody else. I mean, I don't know, Canada, Mexico. If you consider our hemisphere, I suppose if we try and do something good for ourselves, we're going to do something not so good for somebody else. If we're being selfish about it, and that's the way things are usually done, aren't they?

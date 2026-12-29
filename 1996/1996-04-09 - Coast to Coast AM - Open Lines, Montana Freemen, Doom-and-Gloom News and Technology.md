@@ -508,10 +508,10 @@ Yeah. Yeah. Bye. Yes. I had a feeling that women were going to react this way. I
 Wow, I can't believe I got through.
 
 [00:48:29] Art Bell:  
-Believe it. It's Amazing.
+Believe it.
 
-[00:48:31] Caller 9:  
-I just started listening to you. Well, I don't know, a few months ago, as I came into having insomnia, worrying about what I'm going to be doing next year after I've graduated from school.
+[00:48:30] Caller 9:  
+It's amazing. I just started listening to you. Well, I don't know, a few months ago, as I came into having insomnia, worrying about what I'm going to be doing next year after I've graduated from school.
 
 [00:48:44] Art Bell:  
 Oh, well, college?
@@ -927,7 +927,19 @@ How are you?
 Ah, fine. Nashville, I take it, right?
 
 [01:03:39] Caller 13 (Marshall):  
-Yes, sir. Okay. Yes, sir. Yes. I just had a few things I wanted to talk to you about. I don't want to sound rude or crude or anything, but it always seems like your program thrives on doom and gloom type of stuff, and I can't understand why you can't really try to talk about any good stuff.
+Yes, sir.
+
+[01:03:40] Art Bell:  
+Okay.
+
+[01:03:40] Caller 13 (Marshall):  
+Yes, sir.
+
+[01:03:41] Art Bell:  
+Yes.
+
+[01:03:41] Caller 13 (Marshall):  
+I just had a few things I wanted to talk to you about. I don't want to sound rude or crude or anything, but it always seems like your program thrives on doom and gloom type of stuff, and I can't understand why you can't really try to talk about any good stuff.
 
 [01:04:04] Art Bell:  
 All right, why don't you start us off?
@@ -2243,7 +2255,10 @@ Hello. Where are you, sir?
 Calling from Taipei.
 
 [02:18:32] Art Bell:  
-Taipei, Taiwan. All right. Yes, sir.
+Taipei, Taiwan. All right.
+
+[02:18:33] Caller 38:  
+Yes, sir.
 
 [02:18:34] Art Bell:  
 That's where Bob Crane just was.

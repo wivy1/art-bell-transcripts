@@ -914,10 +914,16 @@ All right. What about this idea that we are being slowly invaded by half humans 
 Well, that's what I'm saying. Is they're coming back to collect. Maybe their only reason for making us in the first place, you know, is that we would procreate and we get real smart and we do things. And there's all these natural resources like steel and copper and stuff that was exploitable, and now we've exploited it all, and now it's all laying on the surface. And you know, imagine people wanting to make spearheads back in the Stone Age or whatever-they can find that stuff on the surface. Now try it. If everybody went to the Stone Age, we'd never be able to find nothing. But anyways, these aliens could come down and just collect. Now that's all made. It's all this steel is all on the surface.
 
 [00:59:25] Art Bell:  
-So in other words, if they didn't have to encounter us poor human beings, they could just collect all the scrap and they would have all this, well, everything, right? So yeah, maybe, maybe. Victor, hello there.
+So in other words, if they didn't have to encounter us poor human beings, they could just collect all the scrap and they would have all this, well, everything, right? So yeah, maybe, maybe. Victor, hello there. On Skype.
 
 [00:59:41] Caller 12 (Victor):  
-Hi. Hi. Can you hear me?
+Hi.
+
+[00:59:42] Art Bell:  
+Hi.
+
+[00:59:43] Caller 12 (Victor):  
+Can you hear me?
 
 [00:59:44] Art Bell:  
 I do.
@@ -1073,10 +1079,7 @@ Must be true then.
 I don't know. Maybe it is. Maybe it isn't. So, was that one of the most interesting interviews you've ever had?
 
 [01:05:04] Art Bell:  
-Oh gosh, how could I pick? I, you know, people ask me that all the time. The most interesting interview. The most interesting topic. Oh my God, I've done so many. I have done thousands upon thousands upon thousands of interviews, and so to pick one out would be impossible. Yes, I guess it could be said it was one of the more interesting. It certainly stood out in your mind, right? And on Skype, you're on the air.
-
-[01:05:35] Art Bell:  
-Hello.
+Oh gosh, how could I pick? I, you know, people ask me that all the time. The most interesting interview. The most interesting topic. Oh my God, I've done so many. I have done thousands upon thousands upon thousands of interviews, and so to pick one out would be impossible. Yes, I guess it could be said it was one of the more interesting. It certainly stood out in your mind, right? And on Skype, you're on the air. Hello.
 
 [01:05:37] Caller 15 (Connor):  
 Hi, this is Connor in Oklahoma.
@@ -1726,8 +1729,14 @@ You're raging into the night with Midnight in the Desert. To be part of the show
 [01:36:16] Art Bell:  
 Or of course on Skype at MITD51 or outside North America MITD55. And with that in mind, let's see where we go. Let's give that prison time to set up. By the way, there has been no, as of yet, J.C. presence. So, if this show goes by without J.C. making some sort of appearance. I am going to conclude that the person doing the posting on Facebook, well, just is not working for the Lord. Let's put it that way. Oklahoma City. Hello. Hello. Going once.
 
+[01:37:05] Caller 23:  
+Art?
+
+[01:37:06] Art Bell:  
+Yes.
+
 [01:37:06] Caller 23:  
-Yes. Hey. Hey. Thank you for taking my call, sir.
+Hey. Hey. Thank you for taking my call, sir.
 
 [01:37:09] Art Bell:  
 Yes, you bet.
@@ -1847,10 +1856,10 @@ That was Tatiana. She doesn't know my temperature. Okay. Listen. Don't try to ge
 I did.
 
 [01:41:09] J.C. Webster:  
-She cursed. She cursed upon J.C. and put upon a curse upon him. J.C.
+She cursed. She cursed upon J.C. and put upon a curse upon him, upon his body.
 
-[01:41:14] Art Bell:  
-How would you know? How would you know who I had on if you were out in the middle of the wilderness?
+[01:41:13] Art Bell:  
+J.C., how would you know? How would you know who I had on if you were out in the middle of the wilderness?
 
 [01:41:19] J.C. Webster:  
 This was before. This is what drove J.C. to the wilderness. Was the sickness and the demonetry that had been put upon J.C. Yes, an attempt to kill J.C.
@@ -1868,10 +1877,16 @@ Did you meet? Did you meet the Lord?
 I met with the Lord and received the new, the revelation of the blood moon. And you know what the Lord told J.C.?
 
 [01:42:14] Art Bell:  
-You would have been out there during the blood moon. That's true. What? What did the Lord? What? What did the Lord say?
+You would have been out there during the blood moon. That's true. What? What did the Lord-
+
+[01:42:17] J.C. Webster:  
+The Lord-
+
+[01:42:18] Art Bell:  
+What? What did the Lord say?
 
 [01:42:19] J.C. Webster:  
-J.C., you have been so kind and tolerant and forgiving up until this point. You have been weak in my presence, and you need to get it together. The spiritual cold war is over, J.C. The spiritual cold war.
+The Lord said, J.C., you have been so kind and tolerant and forgiving up until this point. You have been weak in my presence, and you need to get it together. The spiritual cold war is over, J.C. The spiritual cold war.
 
 [01:42:38] Art Bell:  
 And you are now the anointed one.

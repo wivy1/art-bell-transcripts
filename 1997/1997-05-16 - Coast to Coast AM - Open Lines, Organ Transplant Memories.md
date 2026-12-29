@@ -2139,10 +2139,16 @@ Hi. Earlier, you had mentioned placing different parts of animals in humans, and
 I'm aware of that. Yes, but suppose it becomes more massive. Suppose we begin using hearts, lungs.
 
 [02:07:18] Caller 27 (Juanita):  
-Well, they used a baboon heart in a baby, and then the man
+Well, they used a baboon heart in a little
+
+[02:07:20] Art Bell:  
+I know. I know.
+
+[02:07:21] Caller 27 (Juanita):  
+baby, and then the man with the AIDS-
 
 [02:07:24] Art Bell:  
-With the baby. But but but the baby did not live. You'll recall
+But but but the baby did not live. You'll recall
 
 [02:07:27] Caller 27 (Juanita):  
 About 17 days, I think.
@@ -3206,7 +3212,13 @@ Let me hear it. I generally don't like this whole thing.
 Okay, Dad. The first thing Dad told me was, "How can you say you've been there if you've never been there before?" That was one. I think my answer to it was-
 
 [02:51:30] Art Bell:  
-Let me stop you right there. How can you say you've been there if you've never been there before? Where is the riddle in that? That's just common sense.
+Let me stop you right there. How can you say you've been there if you've never been there before?
+
+[02:51:36] Caller 34 (Joe):  
+Right.
+
+[02:51:36] Art Bell:  
+Where is the riddle in that? That's just common sense.
 
 [02:51:39] Caller 34 (Joe):  
 It's just no. It's a. It's a thing. It was a- it was something to think about.

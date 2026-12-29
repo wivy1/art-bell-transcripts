@@ -1565,7 +1565,7 @@ Yep,
 You got to have the old one die.
 
 [02:09:25] John Cogan:  
-That's about it. Absolutely. Uh huh. Absolutely.
+That's about it.
 
 [02:09:38] Art Bell:  
 I see. That may not be strictly true. It may be good for some things. Population reduction.

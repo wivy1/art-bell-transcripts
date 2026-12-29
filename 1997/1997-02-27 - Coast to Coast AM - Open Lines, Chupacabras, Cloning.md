@@ -26,7 +26,7 @@ Neuroscientists yesterday reported compelling new evidence that intuition plays 
 Now, what does that mean? Does that mean that those people who don't have intuition are brain damaged? Sounds that way. Anyway, it's a long article, and you can read it at the Washington Post website, or you know, get a copy of the Washington Post. But anyway, that's it. "Scientists Have a Hunch: Intuition Makes Sense." I love that headline. West of the Rockies, you're on the air. Good morning. Hello there. No, I didn't push the right button. I'm sorry. East of the Rockies, you're on the air. Good morning.
 
 [00:26:44] Caller 1 (Brenda):  
-Good morning. Hi, this is Brenda calling from Lexington.
+Good morning, Art. This is Brenda calling from Lexington.
 
 [00:26:47] Art Bell:  
 Lexington, Kentucky. Hi, Brenda.
@@ -811,16 +811,16 @@ Oh, listen, all kinds of lines like, "Oh my God, look at that!"
 Yeah, you know, because if by some chance somebody out there that who is a former ham operator, luckily might have that.
 
 [01:16:40] Art Bell:  
-Well, if there's any audio, yeah, no. Look, I okay, I'm with you. Thank you. If there's anybody out there who has actual audio recordings of any of that, you know, I would like to lay my hands on them. Now I've seen transcripts; they can be cooked. I mean, just like they cooked up my death announcement, right? You can cook up anything on the internet, so you've got to be aware of that. But actual audio recordings, now that'd be horse of a different color, and I would love to get my hands on those. First-time caller line, you're on the air.
-
-[01:17:14] Caller 12:  
-Hi.
-
-[01:17:16] Art Bell:  
-Hello.
+Well, if there's any audio, yeah, no. Look, I okay, I'm with you. Thank you. If there's anybody out there who has actual audio recordings of any of that, you know, I would like to lay my hands on them. Now I've seen transcripts; they can be cooked. I mean, just like they cooked up my death announcement, right? You can cook up anything on the internet, so you've got to be aware of that. But actual audio recordings, now that'd be horse of a different color, and I would love to get my hands on those. First-time caller line, you're on the air. Hi. Hello.
 
 [01:17:17] Caller 12:  
-Hello. Hey.
+Hello.
+
+[01:17:17] Art Bell:  
+Hello.
+
+[01:17:18] Caller 12:  
+Hey.
 
 [01:17:19] Art Bell:  
 Hi.
@@ -1332,7 +1332,13 @@ So you know, we're talking about all kinds of things here, and whatever you-the 
 And once again, I am not dead. There is a big, big article circulating out there in the internet saying that Art Bell is dead. I'm not dead. I've been getting calls from my affiliates saying, "Is Art Bell dead?"
 
 [01:38:04] Art Bell:  
-And here is an email I got earlier. How would you have answered this? "Hi, Art, rumor has it you're dead. Is this true? If I don't hear from you, I'll have to assume it is. A tragic loss. If you're not dead, thanks for your reply." Signed, Scott. I didn't answer it, so Scott probably figures I'm dead. The next time I think somebody asks me, I'm going to say, "Yes, but I have arisen." First-time caller line, you're on the air. Yes, hi. Now you got to play the game here. "If I was a dictator..."
+And here is an email I got earlier. How would you have answered this? "Hi, Art, rumor has it you're dead. Is this true? If I don't hear from you, I'll have to assume it is. A tragic loss. If you're not dead, thanks for your reply." Signed, Scott. I didn't answer it, so Scott probably figures I'm dead. The next time I think somebody asks me, I'm going to say, "Yes, but I have arisen." First-time caller line, you're on the air.
+
+[01:38:39] Caller 17:  
+Yes, hi.
+
+[01:38:40] Art Bell:  
+Now you got to play the game here. "If I was a dictator..."
 
 [01:38:43] Caller 17:  
 Okay.
@@ -2408,13 +2414,19 @@ Actually, I'm nearly always on the edge of out of control. Huh. Top of the morni
 [02:17:59] Art Bell:  
 Oh, I'll tell you if I could play the piano like that, I wouldn't be talking. I love piano. 
 
-Under the category of it figures, here we go. Art. I wanted to let you know that in this week's Variety, here in Hollywood, Hollywood, if she could. Anyway, in Hollywood, they published the year's filming calendar, and one of the films to begin shooting in September is Chupacabra. Avalon Systems, film location San Juan, Puerto Rico. Executive producer, blah blah blah blah. Thought you'd find it interesting, Mark. Mark sent that to me. So there you are. It figured a movie called Chupacabra, filmed in San Juan. It absolutely figured that should be something. West of the Rockies, you're on the air. Good morning. Yeah. Hello.
+Under the category of it figures, here we go. Art. I wanted to let you know that in this week's Variety, here in Hollywood, Hollywood, if she could. Anyway, in Hollywood, they published the year's filming calendar, and one of the films to begin shooting in September is Chupacabra. Avalon Systems, film location San Juan, Puerto Rico. Executive producer, blah blah blah blah. Thought you'd find it interesting, Mark. Mark sent that to me. So there you are. It figured a movie called Chupacabra, filmed in San Juan. It absolutely figured that should be something. West of the Rockies, you're on the air. Good morning.
+
+[02:18:58] Caller 58:  
+Yeah.
+
+[02:18:59] Art Bell:  
+Hello.
 
 [02:18:59] Caller 58:  
-This is KXLE.
+This is KXLE. Ellensburg.
 
-[02:19:03] Art Bell:  
-Ellensburg. Now you've got your radio on, don't you?
+[02:19:04] Art Bell:  
+Now you've got your radio on, don't you?
 
 [02:19:07] Caller 58:  
 Oh, yeah.

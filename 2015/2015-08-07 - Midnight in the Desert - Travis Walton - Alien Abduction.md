@@ -935,10 +935,16 @@ You know what the internet's like, Travis. And there was a suggestion a few year
 No, there's no possibility to that. You know, that was kind of a theory that was put forth because people were desperate to explain it away. And you know, well, why does he pass a lie detector test? Well, he believes it happened, so he really hallucinated it, and it didn't really happen, but he thinks it did. But you know, that theory and the transitory psychosis theory, and another one involving hypnosis, have no basis because it doesn't explain how seven people can have an identical hallucination.
 
 [01:32:05] Art Bell:  
-Really. Really. All right, let's go.
+Really. Really. All right, let's go to-
 
 [01:32:07] Travis Walton:  
-Also, medical tests showed no trace of any drug in my body.
+Also, also,
+
+[01:32:08] Art Bell:  
+Yes.
+
+[01:32:08] Travis Walton:  
+medical tests showed no trace of any drug in my body.
 
 [01:32:11] Art Bell:  
 Thank you. Scott, You're on the air with Travis. Hi.

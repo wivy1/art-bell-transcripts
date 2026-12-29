@@ -737,10 +737,10 @@ Absolutely, absolutely. At that time, we released the highest levels ever record
 Isn't that something? 1,000 times normal.
 
 [00:55:49] Sam Parnia:  
-Absolutely. Yes. Yes.
+Absolutely. Yes. Yes. Yes.
 
 [00:55:51] Art Bell:  
-Yes. Okay. We know that, which is fascinating. Are there ethical reasons why we have not been able to have somebody in the right machine, or even multiple somebodies who are in the process of dying, to determine what does occur in the brain, what part of the brain becomes active during that process? Are there ethical reasons why we don't know?
+Okay. We know that, which is fascinating. Are there ethical reasons why we have not been able to have somebody in the right machine, or even multiple somebodies who are in the process of dying, to determine what does occur in the brain, what part of the brain becomes active during that process? Are there ethical reasons why we don't know?
 
 [00:56:15] Sam Parnia:  
 Well, it's actually there are two separate questions. Obviously, different parts of the brain would become activated.

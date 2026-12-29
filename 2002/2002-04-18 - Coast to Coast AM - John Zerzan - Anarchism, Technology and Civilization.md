@@ -164,13 +164,10 @@ Well, it's going to be an interesting time, my friend. Thank you.
 Thanks, Art.
 
 [00:37:22] Art Bell:  
-Take care. We should really be doing both. I think in the short term, because of the time required to get to a good alternative fuel source, we have no choice, and we should explore ANWR. Have to almost. But boy, if we don't get moving, if we don't get moving, the gas frustrations of the '70s will look like child's play, and I mean child's play. And I don't know how many of you are old enough to remember long, gigantic lines at gas stations. Remember that? People fight, breaking out into fistfights. It was horrible. What went on across the country? That can happen today. Boom! Just like that. Just like that. All they have to do is cut us off. There's already trouble, you know, in Venezuela and Iraq with regard to oil, and so prices are beginning to spike now. You may have noticed, and they're talking, rumoring, $3.50 gas by summer. That would be a horrendous blow to the economy. Horrendous.
+Take care. We should really be doing both. I think in the short term, because of the time required to get to a good alternative fuel source, we have no choice, and we should explore ANWR. Have to almost. But boy, if we don't get moving, if we don't get moving, the gas frustrations of the '70s will look like child's play, and I mean child's play. And I don't know how many of you are old enough to remember long, gigantic lines at gas stations. Remember that? People fight, breaking out into fistfights. It was horrible. What went on across the country? That can happen today. Boom! Just like that. Just like that. All they have to do is cut us off. There's already trouble, you know, in Venezuela and Iraq with regard to oil, and so prices are beginning to spike now. You may have noticed, and they're talking, rumoring, $3.50 gas by summer. That would be a horrendous blow to the economy. Horrendous. East of the Rockies, you're on the air. Hello.
 
-[00:38:31] Art Bell:  
-East of the Rockies, you're on the air.
-
-[00:38:33] Caller 3 (John):  
-Hello. Hey, Art. Good morning.
+[00:38:34] Caller 3 (John):  
+Hey, Art. Good morning.
 
 [00:38:34] Art Bell:  
 Good morning.

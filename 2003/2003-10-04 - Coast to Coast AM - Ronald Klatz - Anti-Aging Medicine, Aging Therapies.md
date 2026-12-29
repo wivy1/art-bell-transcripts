@@ -263,10 +263,10 @@ Well, you just never know what might be possible in this world. But I appreciate
 Okay.
 
 [00:40:57] Art Bell:  
-Thank thank you very much. Neat stuff. If you can imagine actually hesitating for a moment in midair, one way or the other. First-time caller line without a lot of time. You're on the air.
+Thank thank you very much. Neat stuff. If you can imagine actually hesitating for a moment in midair, one way or the other. First-time caller line without a lot of time. You're on the air. Hi.
 
 [00:41:08] Caller 6 (Tom):  
-Hi. Hey, I'm Tom. I'm one of your truck driving buddies going through Fort Worth.
+Hey, Art, it's Tom. I'm one of your truck driving buddies going through Fort Worth.
 
 [00:41:12] Art Bell:  
 Yes, sir.

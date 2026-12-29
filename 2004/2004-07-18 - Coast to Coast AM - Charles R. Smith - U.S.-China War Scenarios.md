@@ -1010,7 +1010,13 @@ To talk with Art Bell, the Wildcard line is area code 775-727-1295. The first-ti
 Well, we've really gotten ourselves into it this time, haven't we? Charles Smith is my guest, and we've been discussing exactly that war, possibility of war with China. Or if you listen to Charles, perhaps the probability of war with China. We'll be right back. Once again, Charles Smith, a rough customer. Hey, Charles, welcome back. Thank you, Charles. What makes you think that we would defend Taiwan if it came down to it? I mean, from not that I'm looking at things as the Chinese. Well, yes, I am. I'm trying for a second to look at things as the Chinese do. They feel that they have a historical claim to Taiwan. They feel Taiwan should be in their sphere of influence. From their point of view, you can see how they and why they feel about Taiwan the way they do. I'm not sure we'd defend it. Are you?
 
 [01:28:36] Charles R. Smith:  
-Well, it's when we start getting into that question that it makes war more likely, not less.
+Well, it's when we start getting into that question
+
+[01:28:41] Art Bell:  
+Yes.
+
+[01:28:42] Charles R. Smith:  
+that it makes war more likely, not less.
 
 [01:28:45] Art Bell:  
 But it's a necessary. I mean, you can't just avoid it. Would we?

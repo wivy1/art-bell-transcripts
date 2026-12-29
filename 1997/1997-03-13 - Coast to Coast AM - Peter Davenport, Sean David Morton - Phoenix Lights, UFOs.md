@@ -85,7 +85,13 @@ One thing I might add, if we have just a second more.
 Sure.
 
 [00:17:46] Peter Davenport:  
-I tried to contact Luke Air Force Base tonight. They took a lot of calls on this. Two people reported to us that as the objects moved to the south generally over Phoenix, people saw two what appeared to be military jets coming from the northwest or maybe the north, going flying right at the formation of objects, and the objects suddenly disappeared very shortly thereafter. And the two apparently jet aircraft, they could be heard to be jet aircraft turned around and went back to the northwest. That's in the direction of Luke Air Force Base.
+I tried to contact Luke Air Force Base tonight. They took a lot of calls on this. Two people reported to us that as the objects moved to the south generally over Phoenix, people saw two what appeared to be military jets coming from the northwest or maybe the north, going flying right at the formation of objects,
+
+[00:18:07] Art Bell:  
+Uh-huh.
+
+[00:18:08] Peter Davenport:  
+And the objects suddenly disappeared very shortly thereafter. And the two apparently jet aircraft, they could be heard to be jet aircraft turned around and went back to the northwest. That's in the direction of Luke Air Force Base.
 
 [00:18:22] Art Bell:  
 Luke didn't want to talk to you.
@@ -312,10 +318,34 @@ Fine, so maybe I'll start calling them the stuck up tall guys. The stuck up tall
 Exactly. From outer space.
 
 [00:35:34] Art Bell:  
-Anyway, they are absolutely incredible photographs. All right, photograph number 2, taken in '95, again by the same plianting contact. Yep. The interesting thing here is, first of all, am I seeing many UFOs in this, or am I seeing one in travel? I can't quite figure that out. No,
+Anyway, they are absolutely incredible photographs. All right, photograph number 2,
+
+[00:35:40] Sean David Morton:  
+Mm-hmm.
+
+[00:35:40] Art Bell:  
+Taken in '95,
+
+[00:35:42] Sean David Morton:  
+Right.
+
+[00:35:42] Art Bell:  
+Again by the same Pleiadian contact.
+
+[00:35:45] Sean David Morton:  
+Yes.
+
+[00:35:45] Art Bell:  
+The interesting thing here is, first of all, am I seeing many UFOs in this, or am I seeing one in travel? I can't quite figure that out.
 
 [00:35:58] Sean David Morton:  
-There's there's actually there's four in the photograph, and those four ships actually are each ship is a different design. You'll actually see that the first two crafts that you saw in the first photograph are the crafts on the right and the left, and then another very well. There's another variation, and then actually the most interesting craft is the one that's on the far left. Now, when these he lived or he just moved just recently, but he lived on the top story of a condo off a golf course in Miami Beach, and these Pleiadian crafts would literally open the invisibility screens long enough for him to take these photographs. And in that particular particular photo, what you see across the photo is he's crouching down, taking the photograph up through the railing of his patio in order to get these four ships in perspective. Now he's got dozens of photographs of whole V-shaped flankses of ships. That well, he's actually got this on video as well of a fleet of craft, and then a helicopter starts coming in. His house is just ringed by these weird black helicopters that keep coming around every time he's having a contact, and then you can see the phases of this whole flanks of ships actually just disappearing right before your eyes. We did a piece on Adrain for Strange Universe, and one of the most fascinating pieces of video footage that we had was of an actual craft where the invisibility field turns on right in front of you, and the craft literally disappears right before your eyes. So what you're seeing in that photo is you're seeing four different phases of Pleiadian technology. Now the one on the far left, and the reason it's the most interesting is that he says that that sort of short, stumpy craft was actually built apparently by the Germans in the 1910s and '20s.
+No, there's actually there's four ships in the photograph, and those
+
+[00:36:01] Art Bell:  
+Four ships.
+
+[00:36:02] Sean David Morton:  
+Four ships actually are each ship is a different design. You'll actually see that the first two crafts that you saw in the first photograph are the crafts on the right and the left, and then another very well. There's another variation, and then actually the most interesting craft is the one that's on the far left. Now, when these he lived or he just moved just recently, but he lived on the top story of a condo off a golf course in Miami Beach, and these Pleiadian crafts would literally open the invisibility screens long enough for him to take these photographs. And in that particular particular photo, what you see across the photo is he's crouching down, taking the photograph up through the railing of his patio in order to get these four ships in perspective. Now he's got dozens of photographs of whole V-shaped flankses of ships. That well, he's actually got this on video as well of a fleet of craft, and then a helicopter starts coming in. His house is just ringed by these weird black helicopters that keep coming around every time he's having a contact, and then you can see the phases of this whole flanks of ships actually just disappearing right before your eyes. We did a piece on Adrain for Strange Universe, and one of the most fascinating pieces of video footage that we had was of an actual craft where the invisibility field turns on right in front of you, and the craft literally disappears right before your eyes. So what you're seeing in that photo is you're seeing four different phases of Pleiadian technology. Now the one on the far left, and the reason it's the most interesting is that he says that that sort of short, stumpy craft was actually built apparently by the Germans in the 1910s and '20s.
 
 [00:37:46] Art Bell:  
 All right, the one on the very far left
@@ -867,7 +897,13 @@ Well, maybe it's good and maybe it isn't, Sean. Michael Crichton in his latest b
 Do you think that it's a? Do you think that the mass of human knowledge actually doubling or tripling every couple of years or so? That if one person comes up with the idea and another person comes up with the idea, that maybe those two people working together can actually realize that idea much more quickly.
 
 [01:20:41] Art Bell:  
-Maybe, maybe. I'm not sure which is true. I kind of lean toward, you know, the positive view of the interconnectivity. But I'm not positive.
+Maybe, maybe. I'm not sure which is true. I kind of lean toward, you know, the positive view of the interconnectivity.
+
+[01:20:50] Sean David Morton:  
+Mm-hmm.
+
+[01:20:51] Art Bell:  
+But I'm not positive.
 
 [01:20:52] Sean David Morton:  
 Well, I guess obviously the downside is is that one, if one is telepathic, then one begins to become sort of like a hive mind, you become like bees or ants or I don't know the gray bees or something, where you begin to lose your individuality and individual forms of thought by constantly sharing a group consciousness. So I mean that's the downside to it is that we're bombarded by other people's thoughts and ideas and opinions, and eventually does that kill emotion? In

@@ -1871,7 +1871,13 @@ There are many books out with Mary, visionaries that have had prophetic informat
 All right, listen, you two. Thank you very, very much. The Dream Team, Pat and Jim Fregia, and by the way, if you want their book and you want to know more, the book is $12.95. The video is $17.95. The book is called Know Your Dreams, Know Yourself. There's one eight hundred number that serves all. It's 1-800-247-6553. That's 1-800-247-6553. Good night, team.
 
 [02:52:21] Jim Fregia:  
-Good night. Good night, Art. Appreciate being on the show.
+Good night, Art.
+
+[02:52:22] Pat Fregia:  
+Good night, Art.
+
+[02:52:22] Jim Fregia:  
+Appreciate being on the show.
 
 [02:52:24] Art Bell:  
 Right. Thank you both very much, and I'm sorry time is so short. Take care.

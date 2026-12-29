@@ -530,10 +530,10 @@ Yeah, that's what we hear from people who have this experience. Yes.
 Yeah, and it looked like my grandma, but she was still alive, so it might have been my grandma's mother that I was speaking to, and my grandfather. My grandfather said that he didn't want me there because it wasn't time for me, and he ordered my grandmother to bring me back.
 
 [00:39:18] Art Bell:  
-Now that's really, really interesting because could it be true? She said she felt as a grandmother, but no, it must not. It could not have been because she was still alive. Now maybe our lack of understanding of the other side-you've got to admit, folks-we don't know a whole lot about it, right? We don't know much about the other side. Its nature. It may be that on the other side, people who are with us now are with us there. That's a line of thought worth pursuing, isn't it? So, in other words, somebody alive now could be there as well. Mix you up to think about that. It does me a little bit, but I understand that in a complex world over there, that we don't even begin to understand the physics of or anything else. Something like that might easily be possible. So, I wouldn't dismiss the fact so quickly that it was her. Well, interesting stories. Oh, would have been on the air. You're not though. East of the Rockies. You're on the air.
+Now that's really, really interesting because could it be true? She said she felt as a grandmother, but no, it must not. It could not have been because she was still alive. Now maybe our lack of understanding of the other side-you've got to admit, folks-we don't know a whole lot about it, right? We don't know much about the other side. Its nature. It may be that on the other side, people who are with us now are with us there. That's a line of thought worth pursuing, isn't it? So, in other words, somebody alive now could be there as well. Mix you up to think about that. It does me a little bit, but I understand that in a complex world over there, that we don't even begin to understand the physics of or anything else. Something like that might easily be possible. So, I wouldn't dismiss the fact so quickly that it was her. Well, interesting stories. Oh, would have been on the air. You're not though. East of the Rockies. You're on the air. Hi.
 
 [00:40:24] Caller 6 (Adam):  
-Hi. Hi. How's it going?
+Hi. How's it going?
 
 [00:40:25] Art Bell:  
 It's going okay, sir. Where are you?

@@ -169,10 +169,7 @@ I appreciate it, man. I've been a big fan of your show for a very long time, so.
 Thank you very much for the call and take care. Yes, I think that's the way it would go for the majority of people. Aliens? Well, okay. If they come down holding the Bible, and saying we too believe in God, okay, aliens, no problem. If they come down and say, "Look, you were seeded here just like we were by the Type Three civilization, three stars to the right," then there'd be trouble. Big, big trouble. Hello there, Dark Matter, and you are on the air.
 
 [00:20:12] Caller 4 (Larry):  
-Hello, my name is Larry. I'm calling from Northwestern Minnesota.
-
-[00:20:15] Art Bell:  
-Thank you.
+Hello, my name is Larry. I'm calling from Northwestern Minnesota. Thank you.
 
 [00:20:16] Art Bell:  
 How you doing, Larry?
@@ -1044,10 +1041,13 @@ Dark Matter. You're on the air.
 Art Bell, this is Bill. One of your friendly truck drivers calling you in. Welcome back, buddy. Haven't heard you for a long time.
 
 [01:10:39] Art Bell:  
-Thank you.
+Thank you. Isn't it-
 
-[01:10:40] Art Bell:  
-It's cool as a truck driver that you can drive from one end of the country to the other and never lose the signal, huh?
+[01:10:40] Caller 20 (Bill):  
+Boy, what a-
+
+[01:10:41] Art Bell:  
+It's pretty cool as a truck driver that you can drive from one end of the country to the other and never lose the signal, huh?
 
 [01:10:48] Caller 20 (Bill):  
 I love that satellite thing. That is the best thing since sliced bread. I got to say.
@@ -1698,7 +1698,10 @@ Yeah, we had this ghost there, and everybody knew it. The neighbors, it was on a
 Oh, brother! Oh, that'd be enough for me.
 
 [02:01:24] Caller 35 (Ben):  
-Yeah.
+All at once. Yeah.
+
+[02:01:26] Art Bell:  
+So what-
 
 [02:01:26] Caller 35 (Ben):  
 We finally moved out of that place, but
@@ -1713,10 +1716,10 @@ No, they actually have it on the market right now, and so I don't even live ther
 I appreciate the call, sir. How about the rest of you? Would you warn if you were moving out of a haunted house? There are actually laws now, you know, that require you they do to notify somebody if a house is haunted. However, in real life, I would have to say to warn the person who would be buying the house that you've been trying to sell for some time, particularly in a market like this, would probably not be something you would do. So what would you do? Answer: You'd keep your mouth shut. You wanted to sell your house, you'd keep your mouth shut. And this is how haunted houses are sold.
 
 [02:02:30] Art Bell:  
-Dark Matter, you are... Wait a minute here. Now you're on the air.
+Dark Matter, you are... Wait a minute here. Now you're on the air. Hi.
 
-[02:02:35] Caller 36 (William):  
-Hi. Hi, Art. This is William from Texas. First of all, are you still taking normal open calls, or is this time traveler time?
+[02:02:36] Caller 36 (William):  
+Hi, Art. This is William from Texas. First of all, are you still taking normal open calls, or is this time traveler time?
 
 [02:02:42] Art Bell:  
 I am. I am until the break. The break is coming up pretty soon, and then I'm not going to take normal calls. I'm going to take time traveler calls for a full break.
@@ -2563,10 +2566,7 @@ Father Martin has passed away.
 Yes, I know, but didn't he write some books?
 
 [02:56:30] Art Bell:  
-Oh yes. Ah yes. Just Google him. Trust me, Google him on. Well, where else? Google, and you'll find lots of information on Father Martin. You're on the air, Dark Matter.
-
-[02:56:41] Art Bell:  
-Hi.
+Oh yes. Ah yes. Just Google him. Trust me, Google him on. Well, where else? Google, and you'll find lots of information on Father Martin. You're on the air, Dark Matter. Hi.
 
 [02:56:42] Caller 54:  
 Hi. How are you, Art?

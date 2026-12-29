@@ -336,7 +336,13 @@ Thank you.
 Ah, again, you know, let's stick on the subject of ghosts for a few moments, because this has been driving me absolutely crazy. It's frankly one of the reasons that I do this program. In other words, we look into life after death in lots of different ways, and one of them obviously has got to be ghosts. If you can prove there are ghosts, then I think that you prove that there is an existence beyond the physical. So it's very, very, very important. And there are other examples down within the Tampa Triangle of ghost activity, aren't there?
 
 [00:20:57] Bill Miller:  
-Yes, sir. In fact, right on the Sunshine Skyway Bridge (the same place where the ghost of the Greyhound bus is frequently seen) is the ghost of the blonde hitchhiker. Now, in the folklore of ghost literature, there's many instances of hitchhikers that are ghosts, but we have one on the Sunshine Skyway Bridge that is seen by so many people that it's become regular for cars with out-of-state plates to pull up to the toll plazas on either side of the bridge and report this ghost. And what they describe is this: they say as they're driving along the road, and usually these are senior citizens or older people or or professional people, people who would normally not stop for a hitchhiker, and yet they see this young woman standing by the side of the road, and she looks like she's disheveled, or maybe she's just had a fight with her boyfriend or something. Right. Perhaps they're reminded of their own daughter, so they break with their normal rule of not picking up hitchhikers, and they stop and they pick this young woman up.
+Yes, sir. In fact, right on the Sunshine Skyway Bridge (the same place where the ghost of the Greyhound bus is frequently seen) is the ghost of the blonde hitchhiker. Now, in the folklore of ghost literature, there's many instances of hitchhikers that are ghosts, but we have one on the Sunshine Skyway Bridge that is seen by so many people that it's become regular for cars with out-of-state plates to pull up to the toll plazas on either side of the bridge and report this ghost. And what they describe is this: they say as they're driving along the road, and usually these are senior citizens or older people or or professional people, people who would normally not stop for a hitchhiker, and yet they see this young woman standing by the side of the road, and she looks like she's disheveled, or maybe she's just had a fight with her boyfriend or something.
+
+[00:21:46] Art Bell:  
+Right.
+
+[00:21:47] Bill Miller:  
+Perhaps they're reminded of their own daughter, so they break with their normal rule of not picking up hitchhikers, and they stop and they pick this young woman up.
 
 [00:21:54] Art Bell:  
 Right.

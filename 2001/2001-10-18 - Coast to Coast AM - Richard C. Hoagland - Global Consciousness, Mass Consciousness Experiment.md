@@ -1536,10 +1536,28 @@ Which, if you read our piece on the web that has the Princeton data and a lot of
 He knows what other people who know the secret may know.
 
 [02:30:20] Richard C. Hoagland:  
-Well, given that a lot of the stuff under his tutelage has gone according to the numbers,
+Well, given that a lot of the stuff under his tutelage
+
+[02:30:24] Art Bell:  
+Right. Right.
+
+[02:30:25] Richard C. Hoagland:  
+has gone according to the numbers,
 
 [02:30:26] Art Bell:  
-He would have to know, Richard. He would have to know if what you say is true. Yeah, he would have to know. I agree with that.
+He would have to know, Richard.
+
+[02:30:27] Richard C. Hoagland:  
+He would have to know.
+
+[02:30:27] Art Bell:  
+If what you say is true, he would have to know.
+
+[02:30:29] Richard C. Hoagland:  
+Yeah, he would have to know.
+
+[02:30:29] Art Bell:  
+I agree with that.
 
 [02:30:30] Richard C. Hoagland:  
 So let me tell you what happened tonight. I got, as I said earlier, a call from one of my sources that has excellent contacts in the current administration, and so I asked him point blank. I said, "What the hell is going on with Dan Goldin?" And I hoped I would have information, specific information by airtime. Instead, it looks like everybody has been left flat-footed. There is no replacement. There is no rumor of a-
@@ -2079,7 +2097,13 @@ I'm calling from Asheville, North Carolina.
 Okay.
 
 [03:02:15] Caller 8:  
-And I've listened to your show off and on, and never really been super inspired to call until you started talking about all this global cosmic consciousness and the experiments you've been doing. And if I could, I have some really important events that I'd like to talk to you both about. But I have a quick question just about the phone calling, just because I've never called before, and just help me in the future if I want to call. Do you only take calls when you say you're about to take calls, or
+And I've listened to your show off and on, and never really been super inspired to call until you started talking about all this global cosmic consciousness and the experiments you've been doing.
+
+[03:02:26] Art Bell:  
+Mm-hmm.
+
+[03:02:26] Caller 8:  
+And if I could, I have some really important event that I'd like to talk to you both about. But I have a quick question just about the phone calling, just because I've never called before, and just help me in the future if I want to call. Do you only take calls when you say you're about to take calls, or
 
 [03:02:44] Art Bell:  
 Yes, either I'm in open lines. I'll be in open lines tomorrow night, and then we'll take calls all night. Or if I have a guest, I open the lines at I don't know whenever it seems appropriate to do so.

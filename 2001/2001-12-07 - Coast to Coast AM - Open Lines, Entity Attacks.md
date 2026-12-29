@@ -124,7 +124,13 @@ Well,
 You know, we were kind of scared, but in the other sense, it was kind of neat.
 
 [00:16:57] Art Bell:  
-Raining? Well, I guess if you're a kid, you'd go, "Wow, it's raining rocks." But that's as cool as it would get. I mean, it's not good to rain rocks.
+Raining? Well, I guess if you're a kid, you'd go, "Wow, it's raining rocks."
+
+[00:17:03] Caller 1:  
+Uh-huh.
+
+[00:17:04] Art Bell:  
+But that's as cool as it would get. I mean, it's not good to rain rocks.
 
 [00:17:08] Caller 1:  
 Do you? I mean, Art, did you get?

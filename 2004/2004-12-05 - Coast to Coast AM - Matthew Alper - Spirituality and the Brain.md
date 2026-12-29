@@ -1134,7 +1134,19 @@ Into it, yeah. If we were contacted, if SETI got a hit, and we were contacted by
 So these aren't teenagers doing Morse code?
 
 [01:31:27] Art Bell:  
-No, no, no, no, no, no. Real alien contact. Now, would your expectation be that these alien beings would be worshippers of something?
+No, no, no, no, no, no.
+
+[01:31:29] Matthew Alper:  
+Okay.
+
+[01:31:29] Art Bell:  
+Real alien contact.
+
+[01:31:31] Matthew Alper:  
+Right.
+
+[01:31:31] Art Bell:  
+Now, would your expectation be that these alien beings would be worshippers of something?
 
 [01:31:42] Matthew Alper:  
 Also, an excellent question. Very hard to say because it would a lot of it would depend on their concepts of self, their concepts of death.
@@ -1341,7 +1353,13 @@ Yes.
 Love part, the God part, the sex part, and now even the guilt part. Is that right?
 
 [01:44:08] Matthew Alper:  
-That's correct. Even well, guilt related to moral consciousness. They're finding that one's capacity to understand right from wrong, to understand like the difference between doing something good for another person and doing something selfish or bad to another person, is dependent to a large extent on the functioning of specific regions in the brain. Certain regions that, in individuals who there's damage to the brain, to that part of the brain, have a tendency to become sociopathic. So
+That's correct. Even well, guilt related to moral consciousness. They're finding that one's capacity to understand right from wrong,
+
+[01:44:18] Art Bell:  
+Yes.
+
+[01:44:19] Matthew Alper:  
+to understand like the difference between doing something good for another person and doing something selfish or bad to another person, is dependent to a large extent on the functioning of specific regions in the brain. Certain regions that, in individuals who there's damage to the brain, to that part of the brain, have a tendency to become sociopathic. So
 
 [01:44:42] Art Bell:  
 It's true. I mean, there are criminals who have killed and killed and killed and killed, even serial killers, who when they're caught don't have one iota of remorse or guilt or anything else for what they've done. Only feeling poorly that they can't go do more of it.
@@ -1383,7 +1401,19 @@ Their brain doesn't have the capacity for them to understand, as you said, remor
 Right.
 
 [01:47:04] Matthew Alper:  
-Well, we have two options. We can either, and in a sense, you know, and we need to almost, if we're going to begin to look at sociopathy, you know, let's say acts of murder. In terms of rather than looking at it as acts of evil, we're actually going to have to start to look at this as just people who are born with genetic defects. We almost can't hold it against them, and in many cases, they start to show symptoms as children. That's why the FBI has profiles on these serial killers, and they tend to almost invariably follow a few certain symptoms, such as, as children they are often cruel to animals, they will torture animals, they have a tendency toward pyromania,
+Well, we have two options. We can either, and in a sense, you know, and we need to almost, if we're going to begin to look at sociopathy, you know, let's say acts of murder. In terms of rather than looking at it as acts of evil, we're actually going to have to start to look at this as just people who are born with genetic defects. We almost can't hold it against them, and in many cases, they start to show symptoms as children.
+
+[01:47:30] Art Bell:  
+Right.
+
+[01:47:31] Matthew Alper:  
+That's why the FBI has profiles on these serial killers, and they tend to almost invariably follow a few certain symptoms, such as, as children they are often cruel to animals, they will torture animals,
+
+[01:47:44] Art Bell:  
+That's right.
+
+[01:47:44] Matthew Alper:  
+they have a tendency toward pyromania,
 
 [01:47:46] Art Bell:  
 Yes.
@@ -2252,7 +2282,13 @@ Hi, Art. Boy, you're in great form tonight.
 Ah, thank you.
 
 [02:44:27] Caller 14 (Anne):  
-Anne in New Mexico, stating my position. My heart knows that Yahweh, the Planner, Executor, and Revealer, has revealed to me through His Word what's happening. Listening to you, and it's great. It's really great listening to you, Matthew. I think you're totally honest. That's what I like about you. You're talking about the programming, and you also explained the universe as phenomena of nature. Well, there's the phenomena, which all of this is, but then there's the noumena, which is the thing in itself.
+Anne in New Mexico, stating my position. My heart knows that Yahweh, the Planner, Executor, and Revealer, has revealed to me through His Word what's happening. Listening to you, and it's great. It's really great listening to you, Matthew. I think you're totally honest. That's what I like about you. You're talking about the programming, and you also explained the universe as phenomena of nature.
+
+[02:44:58] Matthew Alper:  
+Mm-hmm.
+
+[02:44:59] Caller 14 (Anne):  
+Well, there's the phenomena, which all of this is, but then there's the noumena, which is the thing in itself.
 
 [02:45:06] Matthew Alper:  
 Okay.

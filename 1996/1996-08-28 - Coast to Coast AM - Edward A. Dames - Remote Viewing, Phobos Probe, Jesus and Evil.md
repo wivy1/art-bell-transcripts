@@ -230,7 +230,13 @@ Well, I can only judge by the behavior and use our own analytical terms. My comp
 No, I understand. In other words, you do specific jobs, and you were commissioned by the Russians to find out what happened.
 
 [00:17:36] Edward A. Dames:  
-Yeah, we were commissioned by the Russians initially, and then we the company picked this up as an in-house project and looked at it more circumspectly. What we can say about the machine that arose from the Martian surface, and we have a lot to say about that in our report, is that it seems to have a type of ascension, something that goes beyond the idea of artificial, advanced artificial intelligence. It has characteristics that are like a friendly, loyal guard dog, but it has behavior, some behaviors that mimic what, in anthropomorphic terms, what one would see in a Saint Bernard or a dolphin that would respond to a to evolved intelligences, a human, an injured human, or a stranded human. So there's something about this that is like an escort vehicle or a rescue vehicle, but it's not designed for a NASA spacecraft. It's designed for someone else's conveyance. It comes up to meet. It's designed to meet somebody else's conveyance. Now, who that somebody else is is the subject of a future report that PSI TECH will have, and we're studying that now. Having said that, there is a control element that is a command and control element beneath the Martian surface that does appear to have associated with it biological life forms.
+Yeah, we were commissioned by the Russians initially, and then we the company picked this up as an in-house project and looked at it more circumspectly. What we can say about the machine that arose from the Martian surface, and we have a lot to say about that in our report, is that it seems to have a type of ascension, something that goes beyond the idea of artificial, advanced artificial intelligence. It has characteristics that are like a friendly, loyal guard dog, but it has behavior, some behaviors that mimic what, in anthropomorphic terms, what one would see in a Saint Bernard or a dolphin that would respond to a to evolved intelligences, a human, an injured human,
+
+[00:18:23] Art Bell:  
+Wow.
+
+[00:18:23] Edward A. Dames:  
+or a stranded human. So there's something about this that is like an escort vehicle or a rescue vehicle, but it's not designed for a NASA spacecraft. It's designed for someone else's conveyance. It comes up to meet. It's designed to meet somebody else's conveyance. Now, who that somebody else is is the subject of a future report that PSI TECH will have, and we're studying that now. Having said that, there is a control element that is a command and control element beneath the Martian surface that does appear to have associated with it biological life forms.
 
 [00:19:02] Art Bell:  
 Oh,
@@ -257,7 +263,13 @@ All right, an irresistible target, and you had not done any work, and may still 
 I saw that on your website.
 
 [00:23:26] Art Bell:  
-Isn't that something? And then, of course, the bomb theory. And I'm wondering if PSI TECH has done or intends to do any work on this problem.
+Isn't that something?
+
+[00:23:27] Edward A. Dames:  
+Mm-hmm.
+
+[00:23:27] Art Bell:  
+And then, of course, the bomb theory. And I'm wondering if PSI TECH has done or intends to do any work on this problem.
 
 [00:23:35] Edward A. Dames:  
 Well, Art, this type of problem is very easy for us to do. It's the kind of thing that does not require a lot of work to determine to ascertain the nature of that event, whatever happened. It would be a lot of work to track down if it was indeed a bomb or missile. To track down the culprits, the perpetrators of the event, that would require a lot of work and would take weeks before we could pinpoint the individual or individuals involved. If we do the work, we would make it available to the public. In the past, we've worked with the FBI and other law enforcement agencies and federal agencies. When we work with federal agencies, we have to keep the work quiet, as you might imagine. You don't do things like that and

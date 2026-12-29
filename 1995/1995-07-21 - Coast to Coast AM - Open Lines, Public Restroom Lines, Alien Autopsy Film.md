@@ -876,10 +876,16 @@ Now I do listen to your first hour, and I do have my even my pastor listens to y
 Wow.
 
 [01:19:38] Caller 14:  
-So I've got about possibly, maybe 15 people out there listening to you. But now that I have this beloved scanner, it's all your fault. Have a
+So I've got about possibly, maybe 15 people out there listening to you. But now that I have this beloved scanner,
+
+[01:19:49] Art Bell:  
+Uh-huh.
+
+[01:19:50] Caller 14:  
+It's all your fault. Have a good night.
 
 [01:19:52] Art Bell:  
-Good night. Yeah, thank you very much. I'm not sure how to react to that. It is true. Scanners are a trip, you know. I mean, find out what's going on in your community if you have the guts for it. Now, if you have never listened to the police, for example, and you begin listening to the police, it's gonna, it's really gonna freak you out. I'm not kidding. You have no idea what's going on around you, and frankly, scanners are not good for everybody because maybe there are some things that you don't need to know, that you shouldn't know. That will just, as I said, freak you out to know the crime going on around you. You'll be suddenly aware and uneasy. So it is a mixed bag. But for those who like reality, it's really a trip. And I too love scanners. But it'd be really rude for me to be listening to a scanner as well as illegal while I'm on the air. On the wildcard line, you're on the air. Hello.
+Well, I'm not- yeah, thank you very much. I'm not sure how to react to that. It is true. Scanners are a trip, you know. I mean, find out what's going on in your community if you have the guts for it. Now, if you have never listened to the police, for example, and you begin listening to the police, it's gonna, it's really gonna freak you out. I'm not kidding. You have no idea what's going on around you, and frankly, scanners are not good for everybody because maybe there are some things that you don't need to know, that you shouldn't know. That will just, as I said, freak you out to know the crime going on around you. You'll be suddenly aware and uneasy. So it is a mixed bag. But for those who like reality, it's really a trip. And I too love scanners. But it'd be really rude for me to be listening to a scanner as well as illegal while I'm on the air. On the wildcard line, you're on the air. Hello.
 
 [01:21:01] Caller 15 (Rick):  
 Well, hi, Art. This is Rick from Reno.
@@ -2728,13 +2734,19 @@ So it has become genetic?
 Oh, I don't know about that. More-
 
 [03:06:45] Art Bell:  
-Well then, more like
+Well then, why-
 
-[03:06:47] Caller 39 (Brian):  
-A learned response, I guess.
+[03:06:46] Caller 39 (Brian):  
+More like a learned response, I guess.
 
 [03:06:48] Art Bell:  
-Well, learned response. Well then, so then when the women are at the end of the aisle, they're not going to disturb anybody, and they still go together, right? How do you account for that?
+Well, learned res- Well then, so then when the women are at the end of the aisle, they're not going to disturb anybody, and they still go together.
+
+[03:06:55] Caller 39 (Brian):  
+Right.
+
+[03:06:55] Art Bell:  
+So how do you account for that?
 
 [03:06:56] Caller 39 (Brian):  
 Well, that's a good question. But I just always assumed, like in my mother's day, when women would get up during dinner, that all the men would stand so that they wouldn't have to keep on getting up and down and up and down.

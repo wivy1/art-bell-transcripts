@@ -2306,10 +2306,10 @@ And there was greenery all around it, like in a circle, covering it. Like, had t
 Was this anywhere near Camp Lejeune?
 
 [02:55:30] Art Bell:  
-Well, no, Camp Lejeune is in North Carolina. I was born on Camp Lejeune. I know where that is. Was that in
+Well, no, Camp Lejeune is in North Carolina. I was born on Camp Lejeune. I know where that is.
 
-[02:55:35] John A. Keel:  
-North Carolina?
+[02:55:34] John A. Keel:  
+Was that in North Carolina?
 
 [02:55:35] Art Bell:  
 Yes, uh-huh.
@@ -2363,7 +2363,7 @@ Yeah, I think that's been the case for a very long time, and I would suspect tha
 In what?
 
 [02:58:27] John A. Keel:  
-Inside the government and in Washington, and I worked directly under the Secretary of HEW, who was Elliot Richardson.
+Inside the government and in Washington, and I worked directly under the Secretary of HEW, who was Elliot Richardson at the time.
 
 [02:58:37] Art Bell:  
 Oh, of course, yes.

@@ -146,7 +146,13 @@ Well, what I had heard about this flu was that you had bad headaches, then you w
 Uh-huh.
 
 [00:11:32] Terence McKenna:  
-And I thought, aha, it's going to turn into a flu. So I went into the bathroom, and then it was, you know, and speaking as a psychedelic explorer, all hell broke loose. It was very confusing, and it was confounding. I had no idea what was happening. I was having hallucinations. I was not sure where I was or who I was. I had two or three more of these seizures as Christy wrestled me down the mountain.
+And I thought, aha, it's going to turn into a flu.
+
+[00:11:36] Art Bell:  
+Right.
+
+[00:11:36] Terence McKenna:  
+So I went into the bathroom, and then it was, you know, and speaking as a psychedelic explorer, all hell broke loose. It was very confusing, and it was confounding. I had no idea what was happening. I was having hallucinations. I was not sure where I was or who I was. I had two or three more of these seizures as Christy wrestled me down the mountain.
 
 [00:12:08] Art Bell:  
 So in other words, in a way, you had a form of consciousness during these seizures, at least enough that you're able to remember what you're telling me right now.
@@ -242,7 +248,13 @@ Well, I mentioned community immunity. I think what we're really talking about he
 That's right.
 
 [00:21:47] Terence McKenna:  
-And once they pull the rug out from under you and give you a death sentence, suddenly the lights come on, and you realize that love is what it's all about. And love is what keeps people going. It cures diseases. It brings children into the world. It makes people able to die with dignity. And I think if anything can change the statistics and turn this into a happy story, it's the community that has supported me and cares about me and affirmed the things that I was into. I was very attentive to the concentrated moment that you organized and sent, and while it was happening, which was just before the Gamma Knife procedure,
+And once they pull the rug out from under you and give you a death sentence, suddenly the lights come on, and you realize that love is what it's all about.
+
+[00:22:02] Art Bell:  
+That's right.
+
+[00:22:02] Terence McKenna:  
+And love is what keeps people going. It cures diseases. It brings children into the world. It makes people able to die with dignity. And I think if anything can change the statistics and turn this into a happy story, it's the community that has supported me and cares about me and affirmed the things that I was into. I was very attentive to the concentrated moment that you organized and sent, and while it was happening, which was just before the Gamma Knife procedure,
 
 [00:22:43] Art Bell:  
 Yes.
@@ -1119,7 +1131,13 @@ Yeah, I really thought we should kind of lay that down before we got to the prop
 Yes.
 
 [01:47:15] Art Bell:  
-Now you heard me read what you sent me. Now obviously this got my attention, and I'd like to take it piece by piece.
+Now you heard me read what you sent me.
+
+[01:47:20] Stewart Best:  
+Mm-hmm.
+
+[01:47:21] Art Bell:  
+Now obviously this got my attention, and I'd like to take it piece by piece.
 
 [01:47:27] Stewart Best:  
 Right.
@@ -1825,7 +1843,25 @@ Right.
 Right?
 
 [02:41:05] Stewart Best:  
-But you see, here's the problem. If they're predicating everything on normal law, you see. If the natural law is altered, those all don't mean anything.
+But you see, here's the problem.
+
+[02:41:07] Caller 5 (Dave):  
+Go ahead.
+
+[02:41:08] Stewart Best:  
+If they're predicating everything on normal law, you see.
+
+[02:41:15] Caller 5 (Dave):  
+Mm-hmm.
+
+[02:41:15] Stewart Best:  
+If the natural law is altered,
+
+[02:41:19] Caller 5 (Dave):  
+Mm-hmm.
+
+[02:41:19] Stewart Best:  
+those all don't mean anything.
 
 [02:41:21] Art Bell:  
 Yeah.

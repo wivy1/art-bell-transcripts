@@ -765,7 +765,13 @@ Usually lovers.
 Right?
 
 [01:35:03] Art Bell:  
-Maybe that sort of thing. Maybe I don't know, but of
+Maybe that sort of thing.
+
+[01:35:04] Bill Sweet:  
+Something strange.
+
+[01:35:05] Art Bell:  
+Maybe I don't know, but of
 
 [01:35:09] Bill Sweet:  
 It, it seems to me that the hate mail we were getting, people working against us. All these things seem to be coming to a head, but at the same time, like you know, everything happens at once. We were about ready to have a breakthrough, and so it seems to me that it didn't fit.
@@ -972,7 +978,13 @@ Yeah, Bill. Toward the end of this document, was there anything indicating they 
 They were wrapping up their experiments at this time, and were going to go on a vacation. So and it doesn't lead anywhere, does it, Art?
 
 [01:44:36] Art Bell:  
-Well, it leads all in the wrong direction. Now you're saying they were going to go on a vacation. That's anticipating something good, not a time when you put a shotgun in your mouth.
+Well, it leads all in the wrong direction. Now you're saying they were going to go on a vacation. That's anticipating something good,
+
+[01:44:42] Bill Sweet:  
+Correct.
+
+[01:44:42] Art Bell:  
+not a time when you put a shotgun in your mouth.
 
 [01:44:45] Bill Sweet:  
 Yeah, they were going to. That's right. And they had ordered. And funny thing was, after the suicides, a chair and a bed. Let's say I don't know which, maybe both that they had ordered. They had ordered a new chair for their computer desk, and it came after the suicides, and they just ordered. And John Klingbeil was going to get a new dog, and he had it all picked out and everything. The here's the answer to the question: It doesn't make sense.

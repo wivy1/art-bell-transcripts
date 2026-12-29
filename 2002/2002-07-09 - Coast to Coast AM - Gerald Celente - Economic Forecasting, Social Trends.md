@@ -1324,7 +1324,13 @@ So if that happened, if that did occur, would America collapse?
 It would probably financially collapse. It would cause panic. Look what look at the panic that just a couple of anthrax-laden letters caused.
 
 [01:41:03] Gerald Celente:  
-Yes, it would, because right now we're in a near panic position with people wondering what's holding up this house of cards economy that was built on fraud and deceit, greed, and lies. So you layer on top of this another terrorist attack, and you have calamity. And by the way, Wall Street knows this. They all talk about it, but they don't talk about the extreme of where it can go. You know, look at the stupidity of what happened on July 5th. The stock market went up, what, 350-something points in the middle of the day?
+Yes, it would, because right now we're in a near panic position with people wondering what's holding up this house of cards economy
+
+[01:41:11] Art Bell:  
+Yeah.
+
+[01:41:11] Gerald Celente:  
+that was built on fraud and deceit, greed, and lies. So you layer on top of this another terrorist attack, and you have calamity. And by the way, Wall Street knows this. They all talk about it, but they don't talk about the extreme of where it can go. You know, look at the stupidity of what happened on July 5th. The stock market went up, what, 350-something points in the middle of the day?
 
 [01:41:38] Art Bell:  
 Half a day. Half a day.

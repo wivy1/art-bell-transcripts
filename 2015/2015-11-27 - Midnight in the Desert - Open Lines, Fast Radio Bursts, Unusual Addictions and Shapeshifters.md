@@ -1192,7 +1192,13 @@ Right.
 But if they print books horizontally. Let's see if it's an instruction manual for something like that. Then it'll be from left to right. So it makes it like doubly backwards because there's two different writing systems.
 
 [01:01:40] Art Bell:  
-It does. That's exactly right. All right, Michelle. Thank you so much, and I'll look forward to hearing from one of your students. I guess on Tuesday. That should be actually that's kind of interesting. That should be kind of fun. And it is such a very different culture, the Japanese culture. That yes, as you begin to integrate with it, you have to actually begin to think of everything in a very sort of different reverse way. Even socially, it's kind of an opposite, and listen. I want to remind people. I've seen several on the international line, and for that matter, the national Skype line. If I don't answer right away, just redial. Just continue to redial. If you begin to hear my audio, if you hear the show, that means, guess what? You got through. So hang in there, and I will get to you. It's a free call, so you can afford to wait a little bit. Let's go to Roswell. Roswell, really? You're on the air. No, you're in Montana. Hello. Hello. Yes.
+It does. That's exactly right. All right, Michelle. Thank you so much, and I'll look forward to hearing from one of your students. I guess on Tuesday. That should be actually that's kind of interesting. That should be kind of fun. And it is such a very different culture, the Japanese culture. That yes, as you begin to integrate with it, you have to actually begin to think of everything in a very sort of different reverse way. Even socially, it's kind of an opposite, and listen. I want to remind people. I've seen several on the international line, and for that matter, the national Skype line. If I don't answer right away, just redial. Just continue to redial. If you begin to hear my audio, if you hear the show, that means, guess what? You got through. So hang in there, and I will get to you. It's a free call, so you can afford to wait a little bit. Let's go to Roswell. Roswell, really? You're on the air. No, you're in Montana. Hello.
+
+[01:02:55] Caller 12:  
+Hello.
+
+[01:02:56] Art Bell:  
+Yes.
 
 [01:02:57] Caller 12:  
 Hello, Art.
@@ -3092,7 +3098,13 @@ Hello.
 Did Art Bell sell his soul to the devil on a Ouija board to become the greatest radio show host ever? And if so, would he tell us? Thank you.
 
 [02:19:23] Art Bell:  
-You're welcome. Hello. You're on the air. Hello. Yes. Hello.
+You're welcome. Hello. You're on the air.
+
+[02:19:26] Caller 54:  
+Hello.
+
+[02:19:27] Art Bell:  
+Yes. Hello.
 
 [02:19:28] Caller 54:  
 Hi. I'm trying to get a friend of mine named Rick.

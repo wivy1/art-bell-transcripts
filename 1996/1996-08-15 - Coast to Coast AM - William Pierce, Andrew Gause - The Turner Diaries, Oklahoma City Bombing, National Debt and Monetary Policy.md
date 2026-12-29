@@ -1463,7 +1463,13 @@ All right, on the first-time caller line, you're on the air with Andrew Gause. H
 Yes, I'm calling from Vancouver, Washington.
 
 [02:07:31] Art Bell:  
-Yes, sir. Glad to have you. Yes, sir.
+Yes, sir. Glad to have you.
+
+[02:07:32] Caller 1:  
+KEX.
+
+[02:07:33] Art Bell:  
+Yes, sir.
 
 [02:07:34] Caller 1:  
 You spoke earlier about the commodity market and the options market. What would be the worth in looking at that way? And let's say the gold is $400 an ounce, and you say you have an approximate net worth of $400,000, that you went into the commodity market, the options market, say a year or a year and a half out, and took a contract for 1,000 ounces of gold or the equivalent in silver.
@@ -1484,10 +1490,10 @@ Right.
 What I don't know.
 
 [02:09:19] Andrew Gause:  
-American Eagles, they're called.
+American Eagles, they're called. Yes.
 
 [02:09:21] Caller 1:  
-Yes. Yeah, and you can do that with I understand with gold coin one-ounce coins or with the silver coin, or for bullion I guess too.
+Yeah, and you can do that with I understand with gold coin one-ounce coins or with the silver coin, or for bullion I guess too.
 
 [02:09:28] Andrew Gause:  
 Yeah, you can do it with silver eagles, one-ounce eagles, and gold eagles. Those are the two acceptable vehicles in the IRA.

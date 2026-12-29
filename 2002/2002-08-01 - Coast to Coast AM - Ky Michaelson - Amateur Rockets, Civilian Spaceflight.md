@@ -438,10 +438,16 @@ Well, wouldn't it be the damnedest thing if because we shoot and chase UFOs, sho
 But that's exactly right, and we're pretty much ahead of everybody else in UFO investigation. Field since World War II, we've been documenting with the Foo Fighters and you know the so-called Gremlins.
 
 [00:35:43] Art Bell:  
-Yeah, I know, but you just think about it for a second. Imagine a headline. I don't know how it would read. Bangladesh dictates terms to world. Maybe something like that. Bangladesh takes over world. You know, gets welcomes technology that the U.S. would not allow anywhere near its shores without a threat of terminal bodily harm, and so they go to Bangladesh or something, and that's it for us. East of the Rockies, you're on the air. Hello. Hello. Yes. Hello.
+Yeah, I know, but you just think about it for a second. Imagine a headline. I don't know how it would read. Bangladesh dictates terms to world. Maybe something like that. Bangladesh takes over world. You know, gets welcomes technology that the U.S. would not allow anywhere near its shores without a threat of terminal bodily harm, and so they go to Bangladesh or something, and that's it for us. East of the Rockies, you're on the air. Hello.
+
+[00:36:17] Caller 3:  
+Hello?
+
+[00:36:18] Art Bell:  
+Yes. Hello.
 
 [00:36:20] Caller 3:  
-Yes. You know, I'm really concerned about this. I say railing about against Iraq, and I think that people have got to start using their own head because the Democrats, the Republicans, and the corporate media, which interlocks with the military-industrial corporations in this country, always bipartisanly support wars, interventions that cause deaths of millions of people abroad and hundreds and thousands of Americans.
+Yes. You know, I'm really concerned about this saber-rattling about, against Iraq, and I think that people have got to start using their own head because the Democrats, the Republicans, and the corporate media, which interlocks with the military-industrial corporations in this country, always bipartisanly support wars, interventions that cause deaths of millions of people abroad and hundreds and thousands of Americans.
 
 [00:36:48] Art Bell:  
 All this said, all this said, sir. The fact of the matter is, he is as fast as he can putting together the deadliest germs to try to. Well, hold on. Not sure. Yes, it is so.
@@ -1450,10 +1456,10 @@ Yes, yes,
 Yes. And it happens. It's going to happen.
 
 [01:37:28] Ky Michaelson:  
-It happens. Well, I think it probably happens a lot. I think
+It happens. Well, I think it probably happens a lot.
 
 [01:37:31] Art Bell:  
-It probably does too. So, so they settled this how?
+Yeah, I think it probably does too. So, so they settled this how?
 
 [01:37:36] Ky Michaelson:  
 Well, what happened is then the Space Transportation Department was put in the place in 1984, I believe, to facilitate people like me to put rockets in space. And the bottom line is they never even had a licensing. I mean, they didn't even have a piece of paper that they could send out for me to even fill. And there was like 25 members of this CATS group that went in there to be licensed, and every one of them was so dishearted because of all the red tape that they got in Washington D.C. They they quit.
@@ -2497,13 +2503,19 @@ You know, amateur, amateurs, yes,
 Launch into space. Yep. And you are willing, you think, to donate it to the Smithsonian.
 
 [02:30:09] Ky Michaelson:  
-Well, yeah, that's where we're damned up, potentially. Yes.
+Well, yeah, that's where it'd end up eventually, yes.
 
 [02:30:11] Art Bell:  
-All right. Wildcard line, you're on the air with Ky Michaelson. Hello. All right.
+All right. Wildcard line, you're on the air with Ky Michaelson. Hello.
 
 [02:30:15] Caller 12:  
-Yes. I'm surprised you haven't played Rocket Man as bumper music yet tonight.
+Art?
+
+[02:30:15] Art Bell:  
+Yes.
+
+[02:30:16] Caller 12:  
+I'm surprised you haven't played Rocket Man as bumper music yet tonight.
 
 [02:30:20] Art Bell:  
 Well, you obviously haven't heard the whole show, have you?
@@ -3055,7 +3067,7 @@ Yeah, you know, I just be honest with you, I know nothing about that.
 All right, west of the Rockies, you're on the air with Ky Michaelson. Hello.
 
 [02:50:57] Caller 19:  
-Yes. Yeah. Hi, hi, Art. Yeah, I just
+Yes. Yeah. Hi, hi, Art. Yeah, I just had a quick question.
 
 [02:50:59] Art Bell:  
 Okay. No, no, we're only allowed one call per show, sir. I appreciate it, though. I could tell from your background. First-time caller line, you're on the air with Ky Michaelson. Hello.

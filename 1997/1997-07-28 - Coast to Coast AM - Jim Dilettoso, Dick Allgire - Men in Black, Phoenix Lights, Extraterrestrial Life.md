@@ -509,7 +509,25 @@ All right, let me go straight to the bottom line.
 Sure.
 
 [00:40:14] Art Bell:  
-I've heard descriptions just like the one you're telling me. I've had my own experience. This means to me that dogs, cats, other animals, maybe all animals have souls, have an existence. I don't know if maybe it's a word people are going to argue with when I say souls, but they have an afterlife as do we, and maybe repetitive lives, as we may, if reincarnation is real. And there are many, many profound questions that need to be answered quickly if what we believe may be true is true. I mean, if they have souls,
+I've heard descriptions just like the one you're telling me. I've had my own
+
+[00:40:19] Caller 8 (Lisa):  
+Mm-hmm.
+
+[00:40:19] Art Bell:  
+experience.
+
+[00:40:20] Caller 8 (Lisa):  
+Mm-hmm.
+
+[00:40:21] Art Bell:  
+This means to me that dogs, cats, other animals, maybe all animals have souls, have an existence. I don't know if maybe it's a word people are going to argue with when I say souls, but they have an afterlife as do we, and maybe repetitive lives, as we may, if reincarnation is real.
+
+[00:40:47] Caller 8 (Lisa):  
+Mm-hmm.
+
+[00:40:47] Art Bell:  
+And there are many, many profound questions that need to be answered quickly if what we believe may be true is true. I mean, if they have souls,
 
 [00:40:58] Caller 8 (Lisa):  
 We shouldn't be eating them, right?
@@ -725,7 +743,19 @@ I think it was. I mean, I really do. They did a good job of portraying many of t
 Yes, yes.
 
 [00:56:17] Caller 13 (Bill):  
-And one of the part of the footage that they had showed this evening on the video was from Brazil, I believe. I may be incorrect, but when you see it, you can take a look for it. And the craft that they were showing was flashing various different shaped features as it was in the air. And one of the crop circles you had mentioned that night with him was from the one from Stonehenge. It had just gone up on your website at that time. Correct. And it was eerily familiar to the crop circle. Some of the shapes that the craft that they had showed on the video was flashing. And I thought it was pretty interesting to see that since I had just seen it today, also, so you might want to check that out when you see that.
+And one of the part of the footage that they had showed this evening on the video was from Brazil, I believe. I may be incorrect, but when you see it, you can take a look for it. And the craft that they were showing was flashing various different shaped features as it was in the air. And one of the crop circles you had mentioned that night with him was from the one from Stonehenge.
+
+[00:56:43] Art Bell:  
+Yes.
+
+[00:56:43] Caller 13 (Bill):  
+It had just gone up on your website at that time.
+
+[00:56:46] Art Bell:  
+Correct.
+
+[00:56:46] Caller 13 (Bill):  
+And it was eerily familiar to the crop circle. Some of the shapes that the craft that they had showed on the video was flashing. And I thought it was pretty interesting to see that since I had just seen it today, also, so you might want to check that out when you see that.
 
 [00:57:05] Art Bell:  
 All right.
@@ -1901,7 +1931,13 @@ Well, initially they wanted to, I think, size me up. Okay. Spend a couple minute
 Right.
 
 [01:52:28] Jim Dilettoso:  
-So they asked for me and recognized me, and we they immediately said, you know, that they would like to see video of the Phoenix Lights. Do I have it available? And I said, well, I'm kind of busy right now. Could we talk a little bit? And the leader of the three said, well, I think it would be good for you for us to talk right now. And I said, okay. What will be talking about?
+So they asked for me and recognized me, and we they immediately said, you know, that they would like to see video of the Phoenix Lights. Do I have it available?
+
+[01:52:42] Art Bell:  
+Mm-hmm.
+
+[01:52:42] Jim Dilettoso:  
+And I said, well, I'm kind of busy right now. Could we talk a little bit? And the leader of the three said, well, I think it would be good for you for us to talk right now. And I said, okay. What will be talking about?
 
 [01:53:00] Art Bell:  
 And at some point, Jim, did you say, you know, a natural question: Who are you guys?

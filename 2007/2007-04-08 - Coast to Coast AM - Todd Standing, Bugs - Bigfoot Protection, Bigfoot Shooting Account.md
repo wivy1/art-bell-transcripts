@@ -52,10 +52,10 @@ Indeed, so. I don't think it's impossible. I mean, we have the technology.
 Well, I suppose we do. I don't know. We actually we had one very large bee outside our house here in Nevada, which we watched the other day. We had only one, and the little guy. We were urging him on from flower to flower, and he dutifully went around and pollinated, spread it all around. But in terms of doing it ourselves, I don't know how would you suggest it be done?
 
 [00:17:10] Caller 1 (Epoch):  
-I'm sure we could figure out something. I guess like a little Q-tip, and if everybody did enough. We would really have it like if we all grew our gardens and we all pollinated our own stuff. I don't think.
+I'm sure we could figure out something. I guess like a little Q-tip, and if everybody did enough. We would really have it like if we all grew our gardens and we all pollinated our own stuff. I don't think it'd be-
 
 [00:17:21] Art Bell:  
-Do you have really sweet lips?
+Do you have a- do you have really sweet lips?
 
 [00:17:24] Caller 1 (Epoch):  
 Sometimes depends on if I've been eating cotton candy.
@@ -1796,7 +1796,7 @@ Okay, Danny in Nashville, Tennessee. You're on with Todd.
 Yeah, good morning. I was calling to ask Todd if he knew anything about. They found some bones in a cave up by Tennessee, East Tennessee, and it's a state park now. But they said it was a giant sloth. They found. They said the bones are about 200 years old, but it was a- they said it was a nine-foot sloth. I don't. I've never heard anything. Anybody even talking about anything like that around here?
 
 [02:31:54] Todd Standing:  
-Those, you know, there's so many. I know precisely what you're talking about, and there's so many instances like that that happen, and I don't know why the information just disappears to nothing. I hear somebody has a hand, and it's analyzed. It's not human. What happened to that hand? And I remember people. I saw photographs of people measuring this, and it couldn't. I showed these photographs to a primatologist, and say that can't possibly be a sloth because look at the by whatever evidence and knowledge that he had. And yet, and now this is all gone. It's, you know, it's like there's - I hate to say it - it's like there's some kind of conspiracy. Just the truth is, ultimately, yeah, there has to be a body to get - if somebody came - there's been DNA. There's already been - it's unknown species, the footprints, and there's so much evidence out there already. The only thing that's going to conclusively prove these animals exist to science, which is a very conservative - science has just always been conservative that way - is a body. That's what's necessary. Nothing else.
+Those, you know, there's so many. I know precisely what you're talking about, and there's so many instances like that that happen, and I don't know why the information just disappears to nothing. I hear somebody has a hand, and it's analyzed. It's not human. What happened to that hand? And I remember people. I saw photographs of people measuring this, and it couldn't. I showed these photographs to a primatologist, and say that can't possibly be a sloth because look at the by whatever evidence and knowledge that he had. And yet, and now this is all gone. It's, you know, it's like there's - I hate to say it - it's like there's some kind of conspiracy. Just the truth is, ultimately, yeah, there has to be a body to get - if somebody came - there's been DNA. There's already been - it's unknown species, the footprints, and there's so much evidence out there already. The only thing that's going to conclusively prove these animals exist to science, which is a very conservative - science has just always been conservative that way - is a body. That's what's necessary. Nothing else will do.
 
 [02:32:49] Art Bell:  
 You're absolutely right, Todd. I've heard of a number of instances where they test something. They say it's non- not human DNA, or it's not known DNA. There's nothing on Earth that we can identify this DNA with, and then it gets put up on the shelf, and you don't hear another thing about it.

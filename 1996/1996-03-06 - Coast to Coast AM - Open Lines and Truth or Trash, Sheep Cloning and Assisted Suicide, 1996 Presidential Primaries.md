@@ -1632,8 +1632,17 @@ Is this Art Bell?
 [01:43:59] Art Bell:  
 Yes. Yes.
 
-[01:44:06] Art Bell:  
-I'm what? East of the Rockies, you're on the air. Hello. Hello there. Hello. Yes, hello. What do you think of Cy's story? Truth or trash?
+[01:44:07] Caller 35:  
+Um.
+
+[01:44:08] Art Bell:  
+Um what? East of the Rockies, you're on the air. Hello. Hello there.
+
+[01:44:27] Caller 36:  
+Hello.
+
+[01:44:28] Art Bell:  
+Yes, hello. What do you think of Cy's story? Truth or trash?
 
 [01:44:30] Caller 36:  
 Trash.
@@ -1864,7 +1873,13 @@ But Jim, you swear on that old car of yours, on the memory of it, that that is t
 Certainly.
 
 [01:51:15] Art Bell:  
-Okay, well you got him then. Thank you. Okay. Take care. Got him. Got him. Got him. Got him. I love it when the panel starts to fall on their face. All right. Well, that was a pretty good story. That reminded me of Christine. Do you remember Christine? Remember that movie? Car would start, crushed people, start all by itself. Maybe my adding that somehow harmed the story. I don't know. I hope not. On our truth or trash line, you're on the air. Hello.
+Okay, well you got him then. Thank you.
+
+[01:51:18] Caller 37 (Jim):  
+Okay.
+
+[01:51:18] Art Bell:  
+Take care. Got him. Got him. Got him. Got him. I love it when the panel starts to fall on their face. All right. Well, that was a pretty good story. That reminded me of Christine. Do you remember Christine? Remember that movie? Car would start, crushed people, start all by itself. Maybe my adding that somehow harmed the story. I don't know. I hope not. On our truth or trash line, you're on the air. Hello.
 
 [01:51:47] Caller 42 (Chris):  
 Hi, Art.
@@ -2911,7 +2926,13 @@ So that was our excuse. We're out fishing, you know, and trolling, trying to pic
 Yeah.
 
 [02:27:01] Caller 70 (Dave):  
-And so they waved us up close and put out a couple fenders, you know. And next thing, you know, we couldn't understand them; they couldn't understand us, you know. Right. But there were guys there with guns and everything, and we were looking at the array and all the radar and the antennas and whatever, you know. So we got four bottles of potato vodka. We're all excited, and we, soon as we get back to the boat basin area, what's known as the Agana boat basin, Guam had been previously run by the Navy, and it still had big, huge Navy presence as it does today.
+And so they waved us up close and put out a couple fenders, you know. And next thing, you know, we couldn't understand them; they couldn't understand us, you know.
+
+[02:27:09] Art Bell:  
+Right.
+
+[02:27:09] Caller 70 (Dave):  
+But there were guys there with guns and everything, and we were looking at the array and all the radar and the antennas and whatever, you know. So we got four bottles of potato vodka. We're all excited, and we, soon as we get back to the boat basin area, what's known as the Agana boat basin, Guam had been previously run by the Navy, and it still had big, huge Navy presence as it does today.
 
 [02:27:31] Art Bell:  
 Yeah.

@@ -367,10 +367,16 @@ And hopefully I would have been lucky enough to meet Mr. Hoagland. Unfortunately
 I'm not really sure. I have no idea if it's close in lateral lines. I have no idea. I mean, you get out a globe and you can decide for yourself. But I can tell you this: if you get the opportunity to go to Egypt and Giza, you should go. My wife and I were very fortunate, along with some of you, to go to Egypt, and Egypt was amazing. It gives you a whole new sort of look at life. To go and to look at something that ancient and that incredible and that impossible, and as you actually walk in it and you touch it and you look at it, you have a sense of wonder and awe that it could ever have been done because it can't even be done today. They can't duplicate what was done then. Not even close. Nobody has a clue how it was done. There was some sort of technology that they had that we probably could still have if we had remembered. But apparently we've forgotten. First-time caller line, you're on the air. Hi.
 
 [00:35:34] Caller 9:  
-Oh, hi, Art. Hello.
+Oh, hi, Art.
 
 [00:35:35] Art Bell:  
-Oh, hello. Hello. Yes, sir.
+Hello.
+
+[00:35:35] Caller 9:  
+Oh, hello.
+
+[00:35:36] Art Bell:  
+Hello. Yes, sir.
 
 [00:35:37] Caller 9:  
 Oh, hi. As regards to the previous call talking about immigration, I mean, look what they did to Pat Buchanan when he brought that up. I mean, they virtually tarred and feathered the guy. It's like a big taboo in this country, and it's a total outrage. Art, as far as that CIA operative in Afghanistan, I mean, I was totally outraged what happened to that young man. Why weren't those prisoners strip searched and put in shackles with more American firepower in the room before they conducted those interviews with those prisoners?
@@ -988,7 +994,19 @@ Unless you have another event like he described, the comets hit, colliding each 
 That would appear to be a sun not setting. It'd be as bright as the sun, I suppose. Yeah.
 
 [01:10:28] Caller 17:  
-Yes. Yeah. And again, there were hailstorms that came down that defeated the enemy, caused them to try to go back to caves. If you read that passage in Joshua 10, right? And it defeated the enemy that way. And the timing of that was in the twelve hundred BC.
+Yes.
+
+[01:10:29] Art Bell:  
+Yeah.
+
+[01:10:29] Caller 17:  
+And again, there were hailstorms that came down that defeated the enemy, caused them to try to go back to caves. If you read that passage in Joshua 10.
+
+[01:10:40] Art Bell:  
+Right.
+
+[01:10:41] Caller 17:  
+And it defeated the enemy that way. And the timing of that was in the twelve hundred BC.
 
 [01:10:46] Art Bell:  
 Yeah. Oh yeah. I listen. I agree. I think there's a human history that the academics refuse to admit to, but is becoming, you know, almost more than obvious. All of the discoveries going on would indicate that we were around long, long, long before they tell us we were. You know, somebody was here. I mean, there are artifacts. There's forbidden archaeology. There's evidence below our sea, below our earth, and it's generally ignored by the academics. But we're hearing so much of it, so much breaking news here on Coast to Coast AM about all of this that I'm beginning to conclude it's almost a foregone conclusion for me now. I know that that goes against a lot of the grain out there, but you know the evidence really is getting pretty strong. East of the Rockies, you're on the air. Hi.
@@ -1348,7 +1366,13 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 Hey, are the Raiders kicking butt this year or what? And by the way, I'm still waiting for this year's autographed calendar of the Raiders cheerleaders. I had one last year, and now it's in my archives. I need one for the balance of-actually, I need one for next year. How about it, Raiders cheerleaders? You ought to see my calendar. I mean, you ought to see my calendar-the one they sent me. All right, open lines all night long. Stay right where you are. All right, back to the phone lines. Open lines Friday night, Saturday morning. It's a-it's a great time, and you're a great bunch. Here we go. First-time caller line. You're on the air.
 
 [01:26:53] Caller 21 (Sarah Jane):  
-Hi, Art. Yes. This is Sarah Jane from the Appalachian Mountains of Virginia.
+Hi, Art.
+
+[01:26:54] Art Bell:  
+Yes.
+
+[01:26:55] Caller 21 (Sarah Jane):  
+This is Sarah Jane from the Appalachian Mountains of Virginia.
 
 [01:26:58] Art Bell:  
 Sarah Jane, how are you?
@@ -2727,8 +2751,8 @@ Lots and lots. So in other words, as to even disrupt the present general relatio
 [02:38:10] Caller 38 (Mike):  
 Something like that. Yes.
 
-[02:38:13] Art Bell:  
-Would there be any particular? Would you clone varying types of women, or do you have one type in mind?
+[02:38:12] Art Bell:  
+Mm-hmm. Would there be any particular? Would you clone varying types of women, or do you have one type in mind?
 
 [02:38:21] Caller 38 (Mike):  
 Some variation, but not too much. Some variation, but all somewhat attractive.

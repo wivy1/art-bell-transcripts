@@ -1107,10 +1107,22 @@ What I always thought.
 And so I can't understand why it would have weight. I also have to wonder about this study to some degree, because I am not aware of it being in any of the textbooks I've ever read about pathology, and I don't think anyone's really pursued this line of research.
 
 [01:51:30] Art Bell:  
-Well, that's true, since, but there are lots of moral, ethical reasons why they have not and could then. And believe me, it is true because I got a copy of it. It was published, and I put it up on my website, so you might check into it. West of the Rockies, you're on the air with Brian Shock. Hi. Hi. Hi. Turn your radio off.
+Well, that's true, since, but there are lots of moral, ethical reasons why they have not and could then. And believe me, it is true because I got a copy of it. It was published, and I put it up on my website, so you might check into it. West of the Rockies, you're on the air with Brian Shock. Hi.
 
-[01:51:52] Caller 6:  
-Oh yes, thank you. I got to do that. Yes, I do. Room, I got out of the room. Somebody's listening to it. Yes, that's quite interesting. I had my medical training goes back to late 1937, but I'm not. I'm anxious to ask him about liquid nitrogen. Is that's what they're preserved in? I presume, right?
+[01:51:51] Caller 6:  
+Hi.
+
+[01:51:52] Art Bell:  
+Hi. Turn your radio off, please.
+
+[01:51:53] Caller 6:  
+Oh yes, thank you. Thank you. I got to do that.
+
+[01:51:56] Art Bell:  
+Yes, you do.
+
+[01:51:56] Caller 6:  
+Get out of the room. I got out of the room. Somebody's listening to it. Yes, that's quite interesting. I had my medical training goes back to late 1937, but I'm not. I'm anxious to ask him about liquid nitrogen. Is that's what they're preserved in? I presume, right?
 
 [01:52:14] Brian Shock:  
 That's right.
@@ -1323,7 +1335,13 @@ Yeah, and they don't replace the blood that they take out with any type of fluid
 They did not.
 
 [02:02:17] Brian Shock:  
-No, it's a mistake to try and equate the brain too closely with the computer. The brain is not really a computer, and it certainly doesn't operate on the same principles. Obviously, when you turn off the computer, everything that's in the RAM disappears. But that's not the way it works in the brain. We, our memories are not dependent on electrical processes to be maintained anyway. So that's not really a problem.
+No, it's a mistake to try and equate the brain too closely with the computer. The brain is not really a computer, and it certainly doesn't operate on the same principles. Obviously, when you turn off the computer, everything that's in the RAM disappears.
+
+[02:02:32] Art Bell:  
+Right.
+
+[02:02:33] Brian Shock:  
+But that's not the way it works in the brain. We, our memories are not dependent on electrical processes to be maintained anyway. So that's not really a problem.
 
 [02:02:45] Caller 8:  
 Okay.
@@ -2453,16 +2471,22 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. 
 Do we really know so much about life and death that we can make judgments about what Alcor is doing? I don't think so. A moment, we'll get back to my guest Brian Shock. I'm Art Bell.
 
 [03:05:49] Art Bell:  
-Tomorrow night, I'm going to interview a woman who, all her life, has lived with wolves. That's all I'm going to tell you about it right now. Fascinating lady who has lived with wolves. Imagine that. West of the Rockies, you're on the air with Brian Shock. Hi. Hi. Where are you?
+Tomorrow night, I'm going to interview a woman who, all her life, has lived with wolves. That's all I'm going to tell you about it right now. Fascinating lady who has lived with wolves. Imagine that. West of the Rockies, you're on the air with Brian Shock. Hi.
 
 [03:06:13] Caller 26 (Dave):  
+Hi.
+
+[03:06:14] Art Bell:  
+Where are you?
+
+[03:06:14] Caller 26 (Dave):  
 I'm in Kamloops, BC. This is Dave, first-time caller.
 
-[03:06:16] Art Bell:  
+[03:06:17] Art Bell:  
 British Columbia. All right, Dave.
 
-[03:06:17] Caller 26 (Dave):  
-Right, listening on KOMO, out of Seattle.
+[03:06:18] Caller 26 (Dave):  
+That's right, listening on KOMO, out of Seattle.
 
 [03:06:19] Art Bell:  
 All right.

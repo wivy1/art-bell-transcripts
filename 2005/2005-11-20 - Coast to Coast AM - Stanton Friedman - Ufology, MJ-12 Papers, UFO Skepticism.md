@@ -1852,7 +1852,7 @@ Hello.
 Hi.
 
 [02:38:47] Caller 6 (Carolyn):  
-You calling me?
+Are you calling me?
 
 [02:38:48] Art Bell:  
 Yes. No.

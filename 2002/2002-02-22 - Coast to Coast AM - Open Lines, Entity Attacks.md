@@ -2287,7 +2287,13 @@ And now, as to how I defended myself,
 So common. I mean, all of this has to be real. In other words, there has to be something real to it. There, story after story after story. It's not BS. This really is happening. Okay, so wait on you.
 
 [01:58:44] Caller 24:  
-Yep. Now, as to how I defended myself, quick bit of history about my personality. I grew up with a plethora of dogs and cats, and we all just absolutely loved each other. I've been very good with animals. I could go to sleep by myself, and when I'd wake up in the morning, there'd be literally four animals in the bed with me, and I'd usually have an arm around one or two of them. And basically, I think I just developed a sleep time habit of automatically cuddling with anything that touched me.
+Yep. Now, as to how I defended myself, quick bit of history about my personality. I grew up with a plethora of dogs and cats, and we all just absolutely loved each other. I've been very good with animals. I could go to sleep by myself, and when I'd wake up in the morning, there'd be literally four animals in the bed with me, and I'd usually have an arm around one or two of them.
+
+[01:59:07] Art Bell:  
+Yeah.
+
+[01:59:08] Caller 24:  
+And basically, I think I just developed a sleep time habit of automatically cuddling with anything that touched me.
 
 [01:59:14] Art Bell:  
 Okay, well, proceed.

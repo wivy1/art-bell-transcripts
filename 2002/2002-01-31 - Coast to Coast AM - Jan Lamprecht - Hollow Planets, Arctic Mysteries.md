@@ -816,10 +816,10 @@ All right, let me jump back to the phones very quickly. Wildcard line, you're on
 Hello.
 
 [01:37:57] Art Bell:  
-Hello. Hi.
+Hello.
 
-[01:37:58] Caller 2 (Marlena):  
-Am I on?
+[01:37:57] Caller 2 (Marlena):  
+Hi. Am I on?
 
 [01:37:59] Art Bell:  
 Yes, you're on, ma'am.

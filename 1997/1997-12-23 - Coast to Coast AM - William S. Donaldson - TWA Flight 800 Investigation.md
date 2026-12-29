@@ -116,13 +116,19 @@ Well, if you throw a match into it, it catches on fire.
 What?
 
 [00:22:51] William S. Donaldson:  
-Yeah, it could burn and explode. They said that the their scientists said that the maximum explosive force would be or the range would be between 40 pounds per square inch to 60 pounds per square inch, and the tank itself will hold about 20 pounds minimum. So it's I'll put that as flammable marginally explosive.
+Yeah, it could burn and explode. They said that the their scientists said that the maximum explosive force would be or the range would be between 40 pounds per square inch to 60 pounds per square inch, and the tank itself will hold about 20 pounds minimum. So it's I'll put that as flammable marginally explosive. Okay?
 
 [00:23:14] Art Bell:  
-Okay. Right.
+All right.
 
 [00:23:14] William S. Donaldson:  
-Now here's what they didn't tell you, and they didn't even say they didn't even cover it in their data. When they the 6,000 pages of stuff they handed all these reporters, TWA's temperature was 71 degrees when they took off. Okay, right. There's 17 degrees difference, and that airplane wasn't trying to cool a 90-degree fuselage with all that waste heat going up around the tank. So what I'm trying to tell you, TWA's tank at altitude was probably 25 degrees cooler than the test aircraft that barely made it into the flammable explosive zone.
+Now here's what they didn't tell you, and they didn't even say they didn't even cover it in their data. When they the 6,000 pages of stuff they handed all these reporters, TWA's temperature was 71 degrees when they took off. Okay?
+
+[00:23:31] Art Bell:  
+Right.
+
+[00:23:31] William S. Donaldson:  
+There's 17 degrees difference, and that airplane wasn't trying to cool a 90-degree fuselage with all that waste heat going up around the tank. So what I'm trying to tell you, TWA's tank at altitude was probably 25 degrees cooler than the test aircraft that barely made it into the flammable explosive zone.
 
 [00:23:52] Art Bell:  
 Gotcha. Okay, now let's go on to what you're saying is smoking gun,

@@ -1179,7 +1179,19 @@ That was clear at any speed.
 That one's very clear. Yeah.
 
 [01:05:21] Art Bell:  
-And that was the moment when he was resigning from the Senate, and you know that was heartfelt. That had to be heartfelt. It was all his life's work.
+And that was the moment when he was resigning from the Senate.
+
+[01:05:24] David John Oates:  
+Correct.
+
+[01:05:24] Art Bell:  
+And you know that was heartfelt. That had to be heartfelt.
+
+[01:05:25] David John Oates:  
+Oh, absolutely.
+
+[01:05:26] Art Bell:  
+It was all his life's work.
 
 [01:05:27] David John Oates:  
 Absolutely. Okay. Now the next one. He's talking about some of the bad press he's getting. You know, talking about the he didn't get particularly good press at one stage, and well, some people might say he's still not.

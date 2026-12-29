@@ -535,8 +535,11 @@ No, I wouldn't.
 [01:03:09] Art Bell:  
 Only a dummy like that would say no, right? Everybody wants to feel younger. What about if I say this? As the weeks wear on, not only will you feel younger, you'll actually begin to get younger. That's the only way to put it. Human growth hormone does that. There are two versions: one injectable from your doctor or a doctor, and the other is Ultimate HGH, which instead causes your body to generate more of its own human growth hormone. Good idea, right? Safe. Higher energy levels, same HGH, diminished wrinkling of skin, the wrinkles begin to fade. Increased exercise performance, better memory, sharper vision, improved cholesterol profile, regeneration of the heart, lungs, liver, kidneys, mood elevation. Heck, that's definitely younger and younger, right? Well, here's the deal. About $33 a month compares to about 100 bucks a month for other similar competitive products. So it's a good deal. We include a $20 book, absolutely free, so you can read about what's happening to you. Doesn't that sound like a good idea? Call Great American Products and get Ultimate HGH at 1-800-557-4627. That's 1-800-557-4627. Right, here we go, and these this should, as I said, really be something. Grant Jeffrey is internationally recognized as a leading author writing about Bible prophecy, apologetics, privacy, and technology issues. His research in prophecy as well as apologetics has been recognized by numerous authorities and authors. More than 4 million readers have read Grant's seventeen best-selling books, seventeen, as well as many who've enjoyed his videos and audio tapes during the last 13 years. Very well read in the area that he's going to, well written, I guess I should say, in the area he's going to speak. Mike Heiser, you probably know he's been on the program before. He's currently writing his PhD dissertation in Hebrew Bible and ancient Semitic languages at the University of Wisconsin-Madison. Holds an MA in ancient history from an Ivy League institution, University of Pennsylvania. Major fields, ancient Israel and Egyptology. I think you get the picture. Again, Mike Heiser is author of The Bible Code Myth. Grant Jeffrey is one of the world's leading authorities on the Bible Code, and I thought it appropriate. Well, first of all, gentlemen, good evening.
 
+[01:05:45] Grant Jeffrey:  
+Good evening.
+
 [01:05:45] Michael Heiser:  
-Good evening. Good evening, Art.
+Good evening, Art.
 
 [01:05:46] Art Bell:  
 Okay, I thought that we'd start out with Grant, and I don't know why I think this, except that I don't know a lot about either one of your professional endeavors, gentlemen. I don't know a lot about the Bible Code, and so, Grant, it made sense to me that we would start with you, if that's all right.
@@ -1824,8 +1827,14 @@ I tell you, Art, it's tough. Right. The only way I know is from the experience I
 [03:20:38] Art Bell:  
 Okay. Okay. Well, born again. I have no no comeback for that, and nor would I attempt to assault your faith in any way whatsoever. And you believe what you believe. It's just that when I heard that, I went, You should see some of the letters I Now, I'm sure that you have had an experience that is beyond question for you and supports your faith. I have never had that, and when I hear that, when I hear that it was the divine word of God that came to these people that actually accounted for the origin of the Bible in the first place. Well, I'm just telling you what I get in the mail, and what is the difference? Time, 2,450 years, something like that. East of the Rockies, you're on the air. Hello.
 
-[03:21:43] Caller 3:  
-Hi, Art. Hello. Hey, I was.
+[03:21:44] Caller 3:  
+Hi, Art.
+
+[03:21:45] Art Bell:  
+Hello.
+
+[03:21:46] Caller 3:  
+Hey, um, I was-
 
 [03:21:47] Art Bell:  
 Where are you?
@@ -2959,10 +2968,10 @@ And three years now.
 Okay, sir. Take care.
 
 [04:37:48] Caller 21 (Colin):  
-Okay, you too. Right.
+Okay, you too.
 
 [04:37:49] Art Bell:  
-That's. I think his next appearance is going to be filling in for Mike Reagan. Wildcard line, you're on the air. Hello.
+Right. That's- I think his next appearance is going to be filling in for Mike Reagan. Wildcard line, you're on the air. Hello.
 
 [04:37:56] Caller 22:  
 That's me. Aloha. How are you?
@@ -2995,10 +3004,10 @@ Exactly. That's what I'm worried about. I mean, I could be an anonymous person. 
 You know what? I'm a lot more worried about Echelon than I am remote viewers.
 
 [04:39:09] Caller 22:  
-But you're not a woman.
+But you're not a woman. You gonna tell me that remote viewers can't be perverts?
 
 [04:39:12] Art Bell:  
-Telling me that remote viewers can be perverts? Oh. So. Oh, I see.
+No, I'm not. Oh. So. Oh, I see.
 
 [04:39:18] Caller 22:  
 Yeah. So you're not a woman. You don't think like a woman, right?

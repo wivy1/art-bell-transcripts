@@ -371,7 +371,13 @@ It's made me aware that you know, I've got a sign in my kitchen that says, "I lo
 Mm-hmm.
 
 [00:28:28] Frances Emma Barwood:  
-And I think you know, government has gotten too much power, and people are too afraid of things. I mean, I have been warned by so many people like just watch your back. And one pilot said to me, watch your six. Well, I didn't know what a six was until another pilot explained it to me. And you know, it's really sad to feel that way because the people are supposed to be the bosses, and somewhere along the line it has totally reversed. But it's reversed all the way to where the city is supposed to be the main power, the state the secondary, and the federal the third, and the people are over all of that, and it's totally reversed where the federal government is, you know, on top of everything and total power and over everybody else, and it's just
+And I think you know, government has gotten too much power, and people are too afraid of things. I mean, I have been warned by so many people like just watch your back. And one pilot said to me, watch your six. Well, I didn't know what a six was until another pilot explained it to me.
+
+[00:28:48] Art Bell:  
+Mm-hmm.
+
+[00:28:48] Frances Emma Barwood:  
+And you know, it's really sad to feel that way because the people are supposed to be the bosses, and somewhere along the line it has totally reversed. But it's reversed all the way to where the city is supposed to be the main power, the state the secondary, and the federal the third, and the people are over all of that, and it's totally reversed where the federal government is, you know, on top of everything and total power and over everybody else, and it's just
 
 [00:29:18] Art Bell:  
 Frances. I've been warned a million times to don't talk about this or don't talk about this. Don't open this up, or you're going to be history. And I've ceased caring. You know, I too.
@@ -845,7 +851,13 @@ Right. The flare story seemed to flare up and then quickly die off.
 Yeah, I think it started the next day because of the video. the only video they had, these things were looked stationary, and somebody said, "Well, the only thing that we know that can do that are the military flares that have the parachutes. They seem to tend to hold their position for a while and then disappear." So, but that was just making an explanation for the video that really has nothing to do with the fact that this thing floated for miles and miles.
 
 [00:59:00] Art Bell:  
-Yes, indeed. How do you feel about the city's reaction? Now, I read the piece by the Republic on the air, and the city's reaction seems to be, we don't want to investigate anything like that.
+Yes, indeed. How do you feel about the city's reaction? Now, I read the piece by the Republic on the air,
+
+[00:59:12] Caller 3 (Scott):  
+Uh-huh.
+
+[00:59:13] Art Bell:  
+And the city's reaction seems to be, we don't want to investigate anything like that.
 
 [00:59:18] Caller 3 (Scott):  
 It seems to be nervous. It seems to be a nervous reaction. The only thing I've heard from the mayor, any quote that I, it may not even be a real quote, but it seems that he said there are no UFOs over Phoenix. And that's where the terminology of UFO gets confused. People forget it. It doesn't mean it's something from outer space. It's just, we don't know what it is.
@@ -1596,7 +1608,13 @@ How much more credibility can you get? You would think that it was like Lyndon L
 Yeah, exactly.
 
 [01:55:39] Caller 14:  
-Well, nice talking to you, Art. Take care, sir. Carry on.
+Well, nice talking to you, Art.
+
+[01:55:42] Art Bell:  
+Take care, sir. Thank you.
+
+[01:55:42] Caller 14:  
+Carry on.
 
 [01:55:44] Art Bell:  
 All right, heroin chicks, yeah, heroin chicks. I've always screwed that up, but actually, in this case, it works, doesn't it? And I just don't make the connection the president is making. I have always looked at models coming down the ramp and said to myself, "What's the matter with these people? Why don't they put a little bit of meat on their bones?" And this was years before heroin became chic. And I'm not even sure it is now. Since when did it become so? First-time caller line, you're on the air.

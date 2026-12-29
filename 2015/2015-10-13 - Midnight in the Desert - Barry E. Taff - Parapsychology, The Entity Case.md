@@ -1692,7 +1692,13 @@ Okay, well, I'm sorry, that's the best answer I can offer. I don't think so. Geo
 Hello.
 
 [02:20:17] Art Bell:  
-Hello. Yes.
+Hello.
+
+[02:20:17] Caller 14:  
+Art?
+
+[02:20:18] Art Bell:  
+Yes.
 
 [02:20:19] Caller 14:  
 Just wanted to make sure it was me.

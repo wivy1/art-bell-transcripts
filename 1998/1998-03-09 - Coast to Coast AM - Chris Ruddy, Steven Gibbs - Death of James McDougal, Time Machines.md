@@ -2072,13 +2072,13 @@ But wouldn't you become one with the Lord, because you would be omnipresent, and
 Oh, well, I think that a lot hinges on the aspect of faith. You know, this ain't this unit is no substitute for faith. Faith has to come from within.
 
 [01:58:57] Art Bell:  
-Oh, that's a good place for us to end it, Steven. Listen, I'm going to give out your address, folks. You can get a time travel catalog, which I guarantee is great to have on your coffee table, even if you never get a machine, by writing to, sending $1 to Steven Gibbs. What, G-I-B-B-S?
+Oh, that's a good place for us to end it, Steven. Listen, I'm going to give out your address, folks. You can get a time travel catalog, which I guarantee is great to have on your coffee table, even if you never get a machine, by writing to, sending $1 to Steven Gibbs. That's what, G-I-B-B-S?
 
 [01:59:15] Steven Gibbs:  
-Yeah, yeah, Steven. Yeah, G-I-B-B-S. That's
+Yeah, yeah, Steven. Yeah, G-I-B-B-S.
 
-[01:59:20] Art Bell:  
-RR 1. I bet that stands for rural route.
+[01:59:19] Art Bell:  
+That's RR 1. I bet that stands for rural route.
 
 [01:59:23] Steven Gibbs:  
 Yeah,

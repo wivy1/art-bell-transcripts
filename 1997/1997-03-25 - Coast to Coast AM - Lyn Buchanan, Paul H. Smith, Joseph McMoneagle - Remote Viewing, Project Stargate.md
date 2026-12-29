@@ -2191,7 +2191,13 @@ Simply because we could see into some of the inner workings and such.
 All right, back to the many waiting phones. Wildcard line, you're on the air with Lyn Buchanan. Hi.
 
 [03:04:22] Caller 11 (Michael):  
-Howdy. I'm Michael in California. Just as a footnote, I recall the government doing considerable research on the use of mind-altering substances in the '50s, which they also abandoned at some point and now considered somewhat threatening or, for some reason, pretty penalizable. But aside from that, would you not think say that some people are more adept at becoming quality viewers and that at certain times it seems to function better than perhaps with others?
+Howdy. I'm Michael in California. Just as a footnote, I recall the government doing considerable research on the use of mind-altering substances in the '50s, which they also abandoned at some point and
+
+[03:04:36] Art Bell:  
+Oh, yes.
+
+[03:04:37] Caller 11 (Michael):  
+now considered somewhat threatening or, for some reason, pretty penalizable. But aside from that, would you not think say that some people are more adept at becoming quality viewers and that at certain times it seems to function better than perhaps with others?
 
 [03:04:57] Art Bell:  
 Well, all right. Let's narrow that down to the first part of your question. The Irish government indeed experimented with mind altering substances. Were there ever, or if you can't answer this, and I'd rather have the answer that you can't answer it, but were there ever attempts that you were aware to enhance the ability of a remote viewer with some sort of psychedelic chemical?
@@ -2332,7 +2338,13 @@ On that. Well, there was a there's a second part to the question. Okay. If so, w
 I don't remember specifically getting that. I have always felt that a form of man was yes, but that I didn't get that from remote viewing. I got that from other studies that I've done. Okay. Simple archaeological findings.
 
 [03:16:13] Art Bell:  
-And then a good P.S. here. P.S. Why can't remote viewers win lotteries? And before you answer that, I would have answered Russ in California by saying, Russ, how do you know that a lot of the winners of lotteries aren't remote viewers? But you answer the way you want, Lyn.
+And then a good P.S. here. P.S. Why can't remote viewers win lotteries? And before you answer that, I would have answered Russ in California by saying, Russ, how do you know that a lot of the winners of lotteries aren't remote viewers?
+
+[03:16:33] Lyn Buchanan:  
+Yeah.
+
+[03:16:35] Art Bell:  
+But you answer the way you want, Lyn.
 
 [03:16:37] Lyn Buchanan:  
 All right, we have people working on numbers, which is a very hard thing to do in remote viewing. There is another type of remote viewing called alternate. I mean, well, ARV, alternate remote viewing, which substitutes remote viewing targets, for the numbers,
@@ -2557,7 +2569,13 @@ Lyn, do you know her?
 No, I don't. Uh-uh.
 
 [03:27:09] Caller 16:  
-Many years ago, I have a son missing and assumed dead. And many years ago, I read about her in, I think it was the Enquirer, and I called the lieutenant. I think his name was Kirkwood, and he put he got me in touch with her, and she was trying with her group at that particular time to try to find out what happened to my son.
+Many years ago, I have a son missing and assumed dead. And many years ago, I read about her in, I think it was the Enquirer, and I called the lieutenant. I think his name was Kirkwood, and he put- he got me in touch with her,
+
+[03:27:26] Lyn Buchanan:  
+Mm-hmm.
+
+[03:27:26] Caller 16:  
+and she was trying with her group at that particular time to try to find out what happened to my son.
 
 [03:27:35] Lyn Buchanan:  
 Right.

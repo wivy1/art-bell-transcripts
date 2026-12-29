@@ -309,7 +309,7 @@ His job.
 Yeah.
 
 [00:26:08] Peter Davenport:  
-He is an investigator, and he said, "Look, I've got 30 years plus in this business. If I go on a program,"
+He is an investigator, and he said, "Look, I've got 30 years plus in this business. I do not- if, if I go on a program,"
 
 [00:26:19] Art Bell:  
 Yeah.
@@ -513,7 +513,13 @@ Oh yeah, it was bigger than that. Like for example, if Venus were up or somethin
 Okay, pretty good size.
 
 [00:40:20] Peter Davenport:  
-For, excuse me, for something to hover for 30 minutes, if it were man-made, that is a long time for an object to stay more or less motionless in the atmosphere. They can do it. Helicopters can do it, but when they do it, they burn a huge amount of fuel.
+For, excuse me, Art, but-
+
+[00:40:22] Art Bell:  
+Go ahead.
+
+[00:40:22] Peter Davenport:  
+For something to hover for 30 minutes, if it were man-made, that is a long time for an object to stay more or less motionless in the atmosphere. They can do it. Helicopters can do it, but when they do it, they burn a huge amount of fuel.
 
 [00:40:40] Steve Cattola:  
 Yeah.

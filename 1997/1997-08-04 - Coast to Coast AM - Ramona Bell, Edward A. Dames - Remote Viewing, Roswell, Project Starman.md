@@ -2101,17 +2101,29 @@ Uh huh.
 [02:49:34] Ed Dames:  
 I would say probably three months, two and a half to three months, because you have to practice. It is a skill and it requires practice, so you practice against unknown targets, blind targets, and we teach you how to set up those problem sets and select them. About three months.
 
+[02:49:55] Art Bell:  
+Okay.
+
 [02:49:55] Caller 10:  
-Okay. In hours, how would that be? I mean, are you talking a certain amount of hours a day or?
+In, in hours, how, how would that be? I mean, are you talking a certain amount of hours a day or, or per week?
 
 [02:50:01] Ed Dames:  
 Yes, yes, I am. About an hour a day for three months.
 
-[02:50:06] Art Bell:  
-Okay. All right. Excellent. Thank you very much. Thank you very much for the call. First-time caller line, you're on the air with Major Ed Dames.
+[02:50:06] Caller 10:  
+Okay.
 
-[02:50:12] Caller 11 (Mike):  
-Hi. Hi. How's it going? This is the first time I've ever gotten to go through. My name is Mike. I'm calling from Tennessee.
+[02:50:06] Art Bell:  
+All right.
+
+[02:50:07] Caller 10:  
+Excellent. Thank you very much.
+
+[02:50:08] Art Bell:  
+Thank you very much for the call. First-time caller line, you're on the air with Major Ed Dames. Hi.
+
+[02:50:13] Caller 11 (Mike):  
+Hi. How's it going? This is the first time I've ever gotten to go through. My name is Mike. I'm calling from Tennessee.
 
 [02:50:18] Art Bell:  
 Yes, Mike.

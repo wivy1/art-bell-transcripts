@@ -70,7 +70,13 @@ In fact, you are the first person to tell me of these rumors. I see. Please tell
 You don't want to know. It has something to do with astronomers and things that were seen during the some objects that were seen during the total eclipse that we had, and you know it would be a show for you, believe me. What is the sixth extinction?
 
 [00:09:12] Chris Carter:  
-Well, there have been historically, I should say, prehistorically as well, five great extinctions in the history of the Earth, where a great number of the plant and animal species across time have died, including the dinosaurs. And there is a predicted or projected sixth extinction by scientists, which we would fall victim to, and we play with this idea in the first and second episode of the X-Files.
+Well, there have been historically, I should say, prehistorically as well, five great extinctions in the history of the Earth, where a great number of the plant and animal species across time have died, including the dinosaurs.
+
+[00:09:32] Art Bell:  
+Mm-hmm.
+
+[00:09:33] Chris Carter:  
+And there is a predicted or projected sixth extinction by scientists, which we would fall victim to, and we play with this idea in the first and second episode of the X-Files.
 
 [00:09:53] Art Bell:  
 Do you not wish to tell the audience from what quarter this extinction would come?
@@ -712,7 +718,19 @@ You understand me? And what you do, you trigger the mind power of hundreds of th
 Yes.
 
 [01:09:20] Uri Geller:  
-And together, that is an immense power. So so you know, I became famous when I looked into the camera. It was on the BBC and then the radio show. Actually, I was interviewed by a man called Jimmy Young. This is going back 28 years ago, and I bent his key, his producer's key, and actually he was arrested. The producer was arrested that night trying to break into his own house, and he has to be bailed the next morning because he tried to get in through the window. But on that show, something made me tell people to bring their broken watches to the radio set, and I said one, two, three, work, and the BBC's telephone system blew up. People, this is true. People were calling up in a panic that the watches that didn't work for years-they were grandfather clocks and pocket watches, 70, 80 years old-that watchmakers sent home that they can't fix came alive. So for years I thought, wow, this is unbelievable. I possess a power that can fly through the airwaves, go through the television sets and radios and affect people at home, but I was wrong.
+And together, that is an immense power. So so you know, I became famous when I looked into the camera. It was on the BBC and then the radio show. Actually, I was interviewed by a man called Jimmy Young. This is going back 28 years ago, and I bent his key, his producer's key, and actually he was arrested. The producer was arrested that night trying to break into his own house, and he has to be bailed the next morning because he tried to get in through the window. But on that show, something made me tell people to bring their broken watches to the radio set, and I said one, two, three, work, and the BBC's telephone system blew up. People, this is true. People were calling up in a panic that the watches that didn't work for years-they were grandfather clocks and pocket watches, 70, 80 years old-that watchmakers sent home that they can't fix came alive.
+
+[01:10:21] Art Bell:  
+Yes.
+
+[01:10:22] Uri Geller:  
+So for years I thought, wow, this is unbelievable.
+
+[01:10:25] Art Bell:  
+Yes.
+
+[01:10:26] Uri Geller:  
+I possess a power that can fly through the airwaves, go through the television sets and radios and affect people at home, but I was wrong.
 
 [01:10:34] Art Bell:  
 And it affected you, didn't it?
@@ -1171,7 +1189,13 @@ I was actually asked to help England beat Scotland.
 Were you really?
 
 [01:33:23] Uri Geller:  
-Yeah. So they put me in a helicopter, hovering over Wembley. That's where the match played. And Scotland got a penalty shoot. So their main player, the captain, put the ball down. A guy called Gary McAllister. And I concentrated in the helicopter. And I swear to you, Art, and this is filmed by hundreds of cameras. The ball moved away from his leg, from being a stationary ball, it moved away, and he missed the penalty. So you can imagine how angry Scotland were.
+Yeah. So they put me in a helicopter, hovering over Wembley. That's where the match played. And Scotland got a penalty shoot. So their main player, the captain, put the ball down. A guy called Gary McAllister. And I concentrated in the helicopter. And I swear to you, Art, and this is filmed by hundreds of cameras.
+
+[01:33:44] Art Bell:  
+Yes.
+
+[01:33:45] Uri Geller:  
+The ball moved away from his leg, from being a stationary ball, it moved away, and he missed the penalty. So you can imagine how angry Scotland were.
 
 [01:33:53] Art Bell:  
 Well, I can imagine, and Big Ben is nothing compared to affecting a soccer game. You weren't responsible for the behavior of the English in the last World Cup in France, were you?
@@ -1498,7 +1522,13 @@ You see, Art. Once again, I came from a very poor family and we had nothing when
 Makes sense to me.
 
 [01:59:07] Uri Geller:  
-Yup, and try to influence the roulette table. And what I did is I stood by the sort of turning roulette. Now I either predicted on which number the ball will fall, or with PK I made it fall on the number I put my money on.
+Yup, and try to influence the roulette table. And what I did is I stood by the sort of turning roulette.
+
+[01:59:16] Art Bell:  
+Yes.
+
+[01:59:17] Uri Geller:  
+Now I either predicted on which number the ball will fall, or with PK I made it fall on the number I put my money on.
 
 [01:59:28] Art Bell:  
 Yes.

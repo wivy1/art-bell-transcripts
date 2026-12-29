@@ -1337,7 +1337,7 @@ Well, wait a minute. Let me qualify you first. Now this is a time traveler's lin
 No, but I saw one when I was a child.
 
 [01:33:52] Art Bell:  
-Okay, well, how do you know you saw one? I might go for this.
+Okay, well, how do you know you saw one? I might go for this. Go ahead.
 
 [01:33:55] Caller 16:  
 Well, I believe I did.

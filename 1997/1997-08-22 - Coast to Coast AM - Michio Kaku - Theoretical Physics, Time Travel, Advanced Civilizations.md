@@ -885,7 +885,13 @@ What right do they have to take that chance without our input?
 I think you hit the nail on the head. We live in a democratic society, and a democratic society can only flourish if everybody knows what the real risks are. We're not children. If the American people want to send plutonium into outer space, that's their decision. But at least they should be told that it's potentially dangerous. That they themselves admit that thousands could be killed. I suspect hundreds of thousands could be killed. Okay, and they're not being honest. They're not telling the American people it's dangerous. All the press releases simply ignore mention of the fact that it's plutonium energized in outer space.
 
 [01:43:41] Art Bell:  
-Yes, indeed. Well, I have this question also about other science that is going on. For example, it was a year or two years ago, I can't recall, in the San Francisco area, in an effort to do an AIDS experiment, they destroyed with radiation the immune system or what was left of it of an AIDS patient, and replaced it with a baboon's immune system.
+Yes, indeed. Well, I have this question also about other science that is going on. For example, it was a year or two years ago, I can't recall, in the San Francisco area, in an effort to do an AIDS experiment, they destroyed with radiation the immune system or what was left of it of an AIDS patient,
+
+[01:44:00] Michio Kaku:  
+Is that right?
+
+[01:44:00] Art Bell:  
+and replaced it with a baboon's immune system.
 
 [01:44:04] Michio Kaku:  
 Oh, I heard about that experiment, right?
@@ -1647,7 +1653,25 @@ Well, that was extremely interesting.
 He has also developed a flashlight with the same mechanism.
 
 [02:51:21] Caller 9 (Robert):  
-And a great guy. I enjoyed that. Anyway, yes, Doctor, it's a pleasure to speak to you, sir. Since I've been listening, my list of about 26 questions. I don't think Mr. Bell let me speak to you for two hours, but my original question, I wanted to change that because I you're talking about the ozone layer and the problems, and on Mr. Bell's show, the information that he has relayed to us, what's going on in New Zealand about the plants, everything is changing color. How it's affecting all over the world. Is there anything that can be done to turn that around on this Earth?
+And a great guy.
+
+[02:51:23] Art Bell:  
+Yep.
+
+[02:51:23] Caller 9 (Robert):  
+I enjoyed that.
+
+[02:51:24] Art Bell:  
+Anyway.
+
+[02:51:25] Caller 9 (Robert):  
+Yes, Doctor, it's a pleasure to speak to you, sir.
+
+[02:51:28] Michio Kaku:  
+Mm-hmm.
+
+[02:51:30] Caller 9 (Robert):  
+Since I've been listening, my list of about 26 questions. I don't think Mr. Bell let me speak to you for two hours, but my original question, I wanted to change that because I you're talking about the ozone layer and the problems, and on Mr. Bell's show, the information that he has relayed to us, what's going on in New Zealand about the plants, everything is changing color. How it's affecting all over the world. Is there anything that can be done to turn that around on this Earth?
 
 [02:52:03] Michio Kaku:  
 Yeah, I've I reviewed a number of proposals where you know some scientists have proposed sending you know high-altitude airplanes to seed the upper atmosphere and stuff. But if you do the calculation, the amount of tonnage necessary to make even the smallest dent in ozone depletion would bankrupt any modern industrial nation. It's simply the fact that we know we've had 40 years in which to destroy the ozone layer, with millions of gallons of this stuff all over the earth, and it rises very slowly. One molecule destroys about 100,000 of ozone molecules, and to reduce that damage, Mother Nature is just going to have to slowly absorb it over a twenty forty year period of time. Human intervention at the present time with mechanical devices is simply staggeringly expensive at the present time.

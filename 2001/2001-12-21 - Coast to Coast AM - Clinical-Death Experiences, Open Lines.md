@@ -193,7 +193,13 @@ Didn't she end up hanging herself?
 Yes, she accused she had unrequited love respect to Hippolytus, and she accused him of rape, and she then she hung herself.
 
 [00:40:59] Art Bell:  
-Yes, I believe that is absolutely accurate. The word the name Phaedra is just it's eerie. It's kind of eerie. I had a very interesting experience earlier today. I was doing a little bit of I opened the phone lines for a while on KNYE 95.1, KNYE, here in Pahrump, and a young lady named Phaedra called me. I thought that was amazing. Phaedra called me, and she had been named Phaedra back in the late '60s by her mom, who had been influenced by that song. And I thought that was quite remarkable. I have never known anybody actually named Phaedra, but here in Pahrump we have one. East of the Rockies, you're on the air. Hello. Hello. Hello. Yes, you're on the air, sir.
+Yes, I believe that is absolutely accurate. The word the name Phaedra is just it's eerie. It's kind of eerie. I had a very interesting experience earlier today. I was doing a little bit of I opened the phone lines for a while on KNYE 95.1, KNYE, here in Pahrump, and a young lady named Phaedra called me. I thought that was amazing. Phaedra called me, and she had been named Phaedra back in the late '60s by her mom, who had been influenced by that song. And I thought that was quite remarkable. I have never known anybody actually named Phaedra, but here in Pahrump we have one. East of the Rockies, you're on the air. Hello. Hello.
+
+[00:42:00] Caller 3 (Roy):  
+Hello.
+
+[00:42:00] Art Bell:  
+Yes, you're on the air, sir.
 
 [00:42:01] Caller 3 (Roy):  
 Hi. Hi, Art. How are you doing?
@@ -391,19 +397,19 @@ In the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of th
 In the beginning of this song, I sing about countries where they turn back time. I've been to the Greek Islands. When you go to the Greek Islands, it's kind of they turn back time. When you walk off the ship and you walk on to one of these islands, it's just like the clock went back. It's like you went back a hundred years. It's absolutely amazing. It is, in fact, like time's turned back. Anyway, listen. Remember, my first-time caller line is only for those who have actually experienced clinical death. I don't know why I'm on this kick, morbid little kick, huh? But it's interesting. The whole area is now not just interesting, but almost an absolute fascination. But by the way, would I flatline voluntarily to find out? No, I wouldn't. But those of you who have been there involuntarily, well, I'm sure you've got a story to-
 
 [01:08:38] Art Bell:  
-All right, back into the night we go, and on my clinical death line, you're on the air.
+All right, back into the night we go, and on my clinical death line, you're on the air. Hello.
 
 [01:08:47] Caller 6 (Maury):  
-Hello. Hello.
+Hello.
 
 [01:08:48] Art Bell:  
 Hi.
 
 [01:08:49] Caller 6 (Maury):  
-Hi. How are you,
+Hi.
 
 [01:08:50] Art Bell:  
-And what's your first name?
+How are you, and what's your first name?
 
 [01:08:52] Caller 6 (Maury):  
 My first name is Maury.
@@ -691,10 +697,10 @@ Sure.
 I was wondering if you heard about the government releasing this information that these whales that mysteriously were beaching were actually killed by sonar experiments. Have you heard of that?
 
 [01:18:50] Art Bell:  
-Well, okay, you'll get my comments off the air. No, I certainly haven't. I've heard a great deal of speculation from people like Greenpeace and a lot of activist organizations that this incredibly high decibel sonar the Navy is using right now is causing death and is causing beachings. Whether anybody has actually proven the positive relationship or not, I'm not aware of that. You may know of the story that I am not yet aware. But if that is occurring, then of course the Navy should cease those operations immediately. But I suppose beachings and the use of this loud decibel sonar-you know-it's going to be very hard to connect. A lot of you may say no brainer, but really, until you can make a direct evidentiary connection, you're not going to get them to stop. That's for sure. West of the Rockies, you're on the air.
+Well, okay, you'll get my comments off the air. No, I certainly haven't. I've heard a great deal of speculation from people like Greenpeace and a lot of activist organizations that this incredibly high decibel sonar the Navy is using right now is causing death and is causing beachings. Whether anybody has actually proven the positive relationship or not, I'm not aware of that. You may know of the story that I am not yet aware. But if that is occurring, then of course the Navy should cease those operations immediately. But I suppose beachings and the use of this loud decibel sonar-you know-it's going to be very hard to connect. A lot of you may say no brainer, but really, until you can make a direct evidentiary connection, you're not going to get them to stop. That's for sure. West of the Rockies, you're on the air. Hello.
 
 [01:19:55] Caller 9 (Thomas):  
-Hello. Good morning, Art. This is Thomas in Mesa, Arizona, 550 KFYI.
+Good morning, Art. This is Thomas in Mesa, Arizona, 550 KFYI.
 
 [01:19:59] Art Bell:  
 Yes, sir. Welcome to the program.
@@ -901,10 +907,7 @@ And well, what I would say to you is stay in touch with me, will you? And as you
 Okay. All right.
 
 [01:41:23] Art Bell:  
-Thank you very much. You never know exactly how to react to a story like that. I have no reason to believe he's not telling the truth. There's no way, of course, at this point to prove it. However, in the future, if he has such vivid visions, then he has the opportunity to get them here, and I'll get them on the air, and we'll memorialize them. Then we'll listen harder. East of the Rockies, you're on the air.
-
-[01:41:51] Art Bell:  
-Hi.
+Thank you very much. You never know exactly how to react to a story like that. I have no reason to believe he's not telling the truth. There's no way, of course, at this point to prove it. However, in the future, if he has such vivid visions, then he has the opportunity to get them here, and I'll get them on the air, and we'll memorialize them. Then we'll listen harder. East of the Rockies, you're on the air. Hi.
 
 [01:41:52] Caller 12:  
 Hi. How are you?
@@ -1783,10 +1786,7 @@ Then you should try it.
 I want to turn to my left, and I want to look and see what it was or who it was. I think perhaps maybe the death angel, or maybe the life creator, the force, the life force. Maybe they send messengers to bring you where you're supposed to go.
 
 [02:42:27] Art Bell:  
-I don't blame you. I do it. I would want to do the exact same thing if that had happened to me. Wow, what a story! So there was a presence with her waiting. Now, what does- That it's not all in our hands. I mean, why would there be a presence there waiting, unless it was somewhat unsure, the outcome was unsure? Other than again, you would think God or the Creator would know for sure that you're dead. Mean, maybe He doesn't, and maybe it's not entirely within the Lord's hands whether you're going to die or return to your body. Maybe it's just not. Maybe He doesn't wish it to be entirely in His hands. And so there's somebody there just in case the most probable occurs, and you need guidance from there forward. In this case, of course, she didn't. But she was aware enough and knew that they had dropped, you know, in the middle of trying to revive her dead body, they has dropped scalpel and it stabbed her in the arm. Now, like Pam Reynolds, how can you possibly account for these stories without colliding with this wall of oh my God, there's something on the other side, you know, all this is real. It's not a joke. It's not a wish. It's not a hope. It's not even a faith. It's a fact that there is something beyond. How many stories like this can you hear from obviously a very articulate people who don't sound one little bit like they're making it up, do they? Wildcard line, you're on the air.
-
-[02:44:31] Art Bell:  
-Hello.
+I don't blame you. I do it. I would want to do the exact same thing if that had happened to me. Wow, what a story! So there was a presence with her waiting. Now, what does- That it's not all in our hands. I mean, why would there be a presence there waiting, unless it was somewhat unsure, the outcome was unsure? Other than again, you would think God or the Creator would know for sure that you're dead. Mean, maybe He doesn't, and maybe it's not entirely within the Lord's hands whether you're going to die or return to your body. Maybe it's just not. Maybe He doesn't wish it to be entirely in His hands. And so there's somebody there just in case the most probable occurs, and you need guidance from there forward. In this case, of course, she didn't. But she was aware enough and knew that they had dropped, you know, in the middle of trying to revive her dead body, they has dropped scalpel and it stabbed her in the arm. Now, like Pam Reynolds, how can you possibly account for these stories without colliding with this wall of oh my God, there's something on the other side, you know, all this is real. It's not a joke. It's not a wish. It's not a hope. It's not even a faith. It's a fact that there is something beyond. How many stories like this can you hear from obviously a very articulate people who don't sound one little bit like they're making it up, do they? Wildcard line, you're on the air. Hello.
 
 [02:44:31] Caller 18:  
 Hello.
@@ -1840,10 +1840,10 @@ Or how about this? You're in an enclosed space, and you can hear your casket bei
 That's what I was thinking. Oh my God! Yeah. Yeah, better not think that.
 
 [02:46:45] Art Bell:  
-Thank you. Okay. No, I don't think so. Of course, if Doctor Kaku was right, then that could conceivably be the horrendous result. Yeah, I don't think so. East of the Rockies, you are on the air.
+Thank you. Okay. No, I don't think so. Of course, if Doctor Kaku was right, then that could conceivably be the horrendous result. Yeah, I don't think so. East of the Rockies, you are on the air. Hello.
 
 [02:47:00] Caller 19 (Raymond):  
-Hello. Good morning, Mr. Bell.
+Good morning, Mr. Bell.
 
 [02:47:01] Art Bell:  
 Yes, sir.
@@ -2358,10 +2358,7 @@ The Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the R
 That's that song. It just always seems
 
 [03:34:24] Art Bell:  
-Oh, Sears has good ads. Good morning, everybody. It's been a very unusual program. Not frequently do you hear what you're hearing tonight? Very, very unusual, actually. On the clinically dead line, you're on the air.
-
-[03:34:39] Art Bell:  
-Hello.
+Oh, Sears has good ads. Good morning, everybody. It's been a very unusual program. Not frequently do you hear what you're hearing tonight? Very, very unusual, actually. On the clinically dead line, you're on the air. Hello.
 
 [03:34:39] Caller 25 (Barbara):  
 Hello, Art.
