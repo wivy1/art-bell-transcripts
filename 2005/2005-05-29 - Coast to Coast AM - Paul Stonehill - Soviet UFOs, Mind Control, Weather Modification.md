@@ -537,10 +537,10 @@ Of course, they did, Paul. We had an incident, a very large incident in which di
 The story is true. 1982, Ukraine, and I basically, you know, come down to it, a nuclear war, you know, could have been able to a nuclear war could have started any moment, and that's one of the most sinister cases, but by no means the only case of an-
 
 [01:01:25] Art Bell:  
-I'm sure that's not all, but I'm I want to be straight on what actually did happen. The story I got was that these ICBMs actually went into launch sequence. The countdown began. They couldn't stop it. They ended up ripping out consoles and checking everything out, and never did find anything wrong. I mean, is that basically
+I'm sure that's not all, but I'm I want to be straight on what actually did happen. The story I got was that these ICBMs actually went into launch sequence. The countdown began. They couldn't stop it. They ended up ripping out consoles and checking everything out, and never did find anything wrong. I mean, is that basically how it-
 
 [01:01:47] Paul Stonehill:  
-Never did find anything wrong? You're right, and that's what happened. And they, you know, few people, you know, got gray hair because of that. But the situation is that years later, for some reason, they're trying to change the story. Some of those involved, not all,
+Never did find anything wrong. You're right, and that's what happened. And they, you know, few people, you know, got gray hair because of that. But the situation is that years later, for some reason, they're trying to change the story. Some of those involved, not all,
 
 [01:02:04] Art Bell:  
 Oh.

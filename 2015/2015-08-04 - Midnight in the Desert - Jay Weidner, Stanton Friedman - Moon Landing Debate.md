@@ -250,7 +250,13 @@ I think. Remember, we lost three guys on the pad. Three guys died, and Grissom a
 Well, the video which is very crappy quality, is broadcast from the moon. There's a four-second delay, and they NASA then recorded over those two-inch videotapes. So that footage is all missing and gone now. They didn't have enough money, so they reused the two-inch videotape reels and shot other stuff over it. So we have none of the original footage is available.
 
 [00:36:25] Art Bell:  
-You know, I actually heard that. I actually heard that, and it's unbelievable to me. How could we possibly do that? Have you heard that, Stanton?
+You know, I actually heard that. I actually heard that, and it's unbelievable to me.
+
+[00:36:30] Jay Weidner:  
+It is unbelievable.
+
+[00:36:30] Art Bell:  
+How could we possibly do that? Have you heard that, Stanton?
 
 [00:36:34] Stanton Friedman:  
 Yes, I have. And people change, and there've been a lot of dumb things done in the world. You know, didn't on one of the space missions somebody use metric or not metric.

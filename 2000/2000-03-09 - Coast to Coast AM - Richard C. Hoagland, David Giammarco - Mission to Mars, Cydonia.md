@@ -230,7 +230,13 @@ Mm-hmm.
 And this, what does this mean to you that there are two trailers out there running, and even possibly two versions of the ending of the film? Could that be true?
 
 [00:11:06] David Giammarco:  
-It's. I checked out the film as I said. I saw it two weeks ago, and I checked it out again last night. And the print that was here in Toronto still was the exact same version I saw in L.A. So, as of last night, it was still the same print.
+It's. I checked out the film as I said. I saw it two weeks ago, and I checked it out again last night. And the print that was here in Toronto still was the exact same version I saw in L.A. So-
+
+[00:11:18] Art Bell:  
+All right then.
+
+[00:11:18] David Giammarco:  
+As of last night, it was still the same print.
 
 [00:11:21] Art Bell:  
 All right then. Why this trailer? Do you suppose they sat in there and said, you know, we've really had it with Hoagland, and we're going to put this trailer out, and we're going to drive him totally up a tree? It's either that, or they want a little controversy to get people into the theater, or I don't know what.

@@ -3319,7 +3319,13 @@ What new revelation?
 The one that I am receiving from the Lord and the new commandments.
 
 [03:21:54] Art Bell:  
-Your revelation? Oh, new commandments. Hey, wait a minute, wait a minute. This is really cool. What are the new commandments?
+Your revelation? Oh, new c- Wait a minute.
+
+[03:21:56] Caller 46 (J.C.):  
+I am-
+
+[03:21:57] Art Bell:  
+Hey, wait a minute, wait a minute. This is really cool. What are the new commandments?
 
 [03:22:02] Caller 46 (J.C.):  
 Well, God and I are working on the new commandments in chorus together. We've been working for some time because the people have ignored the Ten Commandments. So we are much closer to keeping the people in mind by giving specifics, such as thou shalt not smoke. Thou shalt not fornicate. Thou shalt not do drugs. Thou shalt not worship the devil. Thou shalt not listen to rock and roll music. Thou shalt not be a part of the new age.

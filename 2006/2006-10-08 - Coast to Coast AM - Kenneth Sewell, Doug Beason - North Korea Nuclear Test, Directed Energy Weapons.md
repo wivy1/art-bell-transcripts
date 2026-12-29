@@ -374,10 +374,10 @@ I really do understand. Believe me, and I'll try and be as gentle as I can.
 Right. And there's another purpose for that, Art, too, is that you never want to quite tip your hand either on what information you do know, because that gives adversaries or other people knowledge of what your capabilities are, as well.
 
 [00:57:04] Art Bell:  
-Well, that's right. I mean, if we have satellites that can detect a nuclear explosion, for example, independent of any other source, we wouldn't want them to know that.
+Well, that's right. I mean, if we have satellites that can detect a nuclear explosion, for example, independent of any other source, we wouldn't want them to know that. Just as an example.
 
 [00:57:16] Doug Beason:  
-Or any other type of way to get the data,
+Or any other type of way to get the data.
 
 [00:57:20] Art Bell:  
 Or any other way. Yes, indeed, including human intelligence or whatever else you might have. Of course, you don't want to tip your hand, and I don't want you to tip any hands at all at the moment. And I know it's very awkward for you, but it's almost impossible for me not to discuss this. Can you venture into the world of just your opinion without getting in trouble?

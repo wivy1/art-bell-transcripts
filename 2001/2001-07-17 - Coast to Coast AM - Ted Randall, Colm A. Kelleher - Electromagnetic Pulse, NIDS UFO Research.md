@@ -569,7 +569,7 @@ Very much on edge. You know, this is not the first power surge that we've taken.
 So in other words, you're a little suspicious of HAARP too.
 
 [00:39:25] Ted Randall:  
-Well, you know, the thing of it is, is Franklin, Tennessee, received a tremendous shock wave of some kind on Saturday, and then I guess they received another one on Monday. Those coincide with
+Well, you know, the thing of it is, is Franklin, Tennessee, received a tremendous shock wave of some kind on Saturday, and then I guess they received another one on Monday. Those coincide with this.
 
 [00:39:40] Art Bell:  
 Something is going on in Tennessee, brother. We're out of time. Listen, thank you, Ted. I'll probably have you on again. Let's track this together because I'm very interested in what happened to you.

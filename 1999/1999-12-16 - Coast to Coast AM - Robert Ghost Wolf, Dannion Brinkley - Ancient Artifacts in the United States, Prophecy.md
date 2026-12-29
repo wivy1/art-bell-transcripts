@@ -2136,11 +2136,20 @@ Yes, sir.
 [01:56:25] Caller 12 (Bob):  
 I looked at both of your sites earlier this evening, just briefly. On Art, I notice you have mainly the artifacts, and Robert, on yours, aren't there some external shots of like carvings in the hills, like griffin or Sphinxy sorts of things? Some cool things that are shots that you took of the area.
 
+[01:56:44] Art Bell:  
+No, this-
+
 [01:56:44] Robert Ghost Wolf:  
-No, this that was the Colorado.
+No, that was the Colorado.
 
 [01:56:46] Art Bell:  
-Yeah, that's the Colorado, an entirely different area. That's a show we did, God, two years ago, Robert.
+Yeah, that's-
+
+[01:56:46] Caller 12 (Bob):  
+Oh, oh, oh, okay.
+
+[01:56:47] Art Bell:  
+That's the Colorado, an entirely different area. That's a show we did, God, two years ago, Robert.
 
 [01:56:52] Robert Ghost Wolf:  
 Yeah, nope, that was for a sequel, actually.

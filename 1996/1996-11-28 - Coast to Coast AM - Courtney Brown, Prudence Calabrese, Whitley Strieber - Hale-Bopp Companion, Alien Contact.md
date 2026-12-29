@@ -1633,7 +1633,13 @@ Yes. Now this astronomer that we've been discussing all morning. When did you le
 No, no, no. I've never communicated directly with him. I thought about doing it, but then I decided I would wait. And
 
 [02:08:04] Art Bell:  
-All right. Well, this is also worth saying for the sake of the audience, Whitley, who's probably they're all sitting back saying, "Oh, come on, Whitley." When you first heard about this astronomer, you began an immediate investigation on your own, separate, separate from before you would go public on something like this. Obviously, and you confirmed you know who this astronomer is.
+All right. Well, this is also worth saying for the sake of the audience, Whitley, who's probably they're all sitting back saying, "Oh, come on, Whitley." When you first heard about this astronomer, you began an immediate investigation on your own, separate-
+
+[02:08:21] Whitley Strieber:  
+Yes.
+
+[02:08:21] Art Bell:  
+Separate from before you would go public on something like this. Obviously, and you confirmed- You know who this astronomer is, don't you?
 
 [02:08:28] Whitley Strieber:  
 Yeah, he exists, all right. And I think that his data is probably really pretty good. I'd be surprised if this data was proved conclusively to be incorrect. I think there's reason to expect that even if the community of astronomers or the space scientists at NASA or somebody like that who might have a vested interest throw up a lot of flack about this, the fact remains is, it's real and the public, us, we can react to it in a sane manner. Even if that unfortunately doesn't happen in the scientific culture. Only I must tell you that, I the scientific culture has been changing a lot just as in recent years. People are not stupid. They wake. They know something's going on out there, and even even people within the sciences are well aware of that, and they see the sort of orchestrated denial that takes place, and they just a lot of people, who I would never have expected would be getting into contact with me, have been calling me, writing me, or coming up to me at conferences and things, and. they're you know they're interested that they realize there's something on going on here, and I think now that this is probably going to cause the pendulum to really swing because a lot of scientists are going to just say to themselves, well, listen, we're we can't go on ignoring this data here. This is this is a mistake, and we've got to change things. And I think that probably there's going to be a groundswell of interest as soon as this data gets out, as long as it's presented in a very coherent way.

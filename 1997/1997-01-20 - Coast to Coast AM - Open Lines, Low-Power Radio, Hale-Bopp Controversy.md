@@ -689,10 +689,10 @@ And J.C. in San Diego, I think he's right. He's got it right, you know. You'll b
 Yes.
 
 [00:46:08] Caller 9:  
-He won a lot of-
+He won a lot of my res-
 
 [00:46:09] Art Bell:  
-That was Doctor Brown, by the way.
+That's Doctor Brown, by the way.
 
 [00:46:11] Caller 9:  
 Yes, Doctor Brown. Maybe not too much longer, but he won a lot of my respect listening to him over the- this whole Hale-Bopp situation, and I listened to him very intently, and I had a lot of respect for him until lately, I thought over this whole thing, this photograph thing. You kept holding on to it, and held on to it. And for a while, I kept saying, you know, I started to get really ticked. I thought, you know, Art Bell, you better release this thing, or you're- you were starting to get in my bad books a bit. I thought, you know, like this is that sounded like a real game. And then, bang! You came out with that program the other night, and Courtney Brown crashed, burned, badly, and I have lost all respect for the man. To the point where, if you have him on your show again, unless he's on there to either quote unquote confess or share his source, I'll turn it off. I have no respect at all for him.

@@ -2211,9 +2211,15 @@ Yeah, and the thing that just you know really got me was that seeing in the dayl
 Well, ghosts can do that. I mean, they can go through material things.
 
 [02:48:59] Caller 28 (Jeff):  
-Yeah, well. Yeah, no kidding. I mean, but I, you know, I just couldn't figure that out. Well, I stayed there the whole day. I mean, we were hanging out. We went back that night. I had brought a really big flashlight with me. We went through the whole place again. Nothing happened. We went out the back again, and we went out into the courtyard. We went up the same flight of stairs back to the very same room. Went inside. It's like peering through there. There's a little bathroom. It's all broken up. I mean, this place is abandoned, and it's been that way for quite some time. And then, as we were peering into this bathroom with a flashlight, all of a sudden there's this loud boom noise. But it was so strange because it was like just a second before that noise, we both just sort of simultaneously jumped back a step together. And then this noise, and then these bats come flying out of this bathroom, you know, and like they're all, you know, I mean, brushing through the hair and across the face and everything. But I heard these two very distinct grunting noises, very low, guttural grunt, grunt. And it was like bats don't make that kind of noise. And in my head, now I'm not telling you, so I heard a voice say, "Get out." I did not, but in my head, those words translated to that. If that makes sense,
+Yeah, well. Yeah, no kidding. I mean, but I, you know, I just couldn't figure that out. Well, I stayed there the whole day. I mean, we were hanging out. We went back that night. I had brought a really big flashlight with me. We went through the whole place again. Nothing happened. We went out the back again, and we went out into the courtyard. We went up the same flight of stairs back to the very same room. Went inside. It's like peering through there. There's a little bathroom. It's all broken up. I mean, this place is abandoned, and it's been that way for quite some time. And then, as we were peering into this bathroom with a flashlight, all of a sudden there's this loud boom noise. But it was so strange because it was like just a second before that noise, we both just sort of simultaneously jumped back a step together. And then this noise, and then these bats come flying out of this bathroom, you know, and like they're all, you know, I mean, brushing through the hair and across the face and everything. But I heard these two very distinct grunting noises, very low, guttural grunt, grunt. And it was like bats don't make that kind of noise. And in my head, now I'm not telling you, so I heard a voice say, "Get out." I did not, but in my head, those words translated to that. If that makes sense.
 
 [02:50:28] Art Bell:  
+To get out.
+
+[02:50:29] Caller 28 (Jeff):  
+Yeah, I-
+
+[02:50:29] Art Bell:  
 Well, it makes sense, and you should have gotten immediately out. That's certainly what I would have done.
 
 [02:50:35] Art Bell:  

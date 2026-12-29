@@ -1498,13 +1498,25 @@ Yes.
 Finds out does Leroy's course and serves the notice and lien, and Shepard does all the steps, and winds up by getting a warrant check for $72,777, which he sends off to them. When the manure hit the air conditioner at the beginning of this week, we're thinking, "oh, are they going to come for us?" What came instead was a letter from the IRS to my mother today saying, "We are crediting your overpayment, the extra $10 beyond what you owed us, to some other account." We know nothing because this is the first they've ever said it about anything. She's already stopped filing, and it's gone. These things work.
 
 [01:46:27] Art Bell:  
-Oh well, look, there may be a lot of legal maneuvering that does work. I'm not suggesting it doesn't. I really don't know, and
+Oh well, look, there may be a lot of legal maneuvering that does work. I'm not suggesting it doesn't.
 
-[01:46:35] Caller 11 (Richard):  
-I'm not defending.
+[01:46:34] Caller 11 (Richard):  
+It's not a matter of legal maneuvering, Art.
+
+[01:46:34] Art Bell:  
+I really don't know.
+
+[01:46:36] Caller 11 (Richard):  
+And I'm not defending-
+
+[01:46:36] Art Bell:  
+Well, it is.
+
+[01:46:37] Caller 11 (Richard):  
+Listen, please.
 
 [01:46:37] Art Bell:  
-Listen, yes, yes, it is legal maneuvering.
+Yes, yes, it is legal maneuvering.
 
 [01:46:39] Caller 11 (Richard):  
 Listen, I'm not defending what is being done as far as any bullying is concerned. I don't know, and I don't pretend to know, and that's my concern about a person with your very articulate ability and your position there on the communication line that you don't know either. You're getting hearsay.

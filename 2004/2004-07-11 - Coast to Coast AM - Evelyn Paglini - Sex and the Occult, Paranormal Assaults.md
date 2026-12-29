@@ -1497,10 +1497,16 @@ Yeah.
 I can give them certain rituals to abate it or to have it lessen. But if the attack increases, then I've got to pull out the big guns.
 
 [01:45:15] Art Bell:  
-Is it normally these attacks that occur in the middle of the night, Evelyn? Are they normally somebody who's astrally projecting, or would there be more spirits doing this, or
+Is it normally these attacks that occur in the middle of the night, Evelyn? Are they normally somebody who's astrally projecting, or would there be more spirits doing this, or-
 
 [01:45:28] Evelyn Paglini:  
-Can be either or? That's why I said I'd have to talk to the person.
+Can be either or.
+
+[01:45:29] Art Bell:  
+Yeah.
+
+[01:45:29] Evelyn Paglini:  
+That's why I said I'd have to talk to the person.
 
 [01:45:31] Art Bell:  
 Well, no, I've got that, but I mean, is there one that's predominant more likely?

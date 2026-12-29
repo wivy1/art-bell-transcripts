@@ -1283,7 +1283,7 @@ Well, see, she would be if you listen what I said closest. She would have had to
 Marilyn Monroe was an assassin.
 
 [01:30:30] Caller 11 (Steve):  
-Yes, and she worked with the mob in 1962, '63, and it was only later she volunteered for that assignment.
+Yes, and she worked with the mob in 1962, '63, and it was only later she volunteered for that assignment. But she was also still-
 
 [01:30:38] Art Bell:  
 Holy mackerel.

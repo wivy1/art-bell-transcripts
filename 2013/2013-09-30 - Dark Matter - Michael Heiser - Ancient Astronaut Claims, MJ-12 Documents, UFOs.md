@@ -152,7 +152,7 @@ I would describe myself as someone who, again, would like these things to be tru
 Are you convinced? Are you convinced of evolution, Mike?
 
 [00:31:26] Michael Heiser:  
-Yeah, I think evolution is a reality. The question in my mind. There are questions in my mind, like to what extent, what mechanisms did it need? You know, I'm sort of at an advantage here because when I was in graduate school, the place where I went to church was heavily heavily populated by professors from the hard sciences at the university there, the University of Wisconsin. We had the head of environmental studies. We had the head of botany. We had two research physicists. We had a geologist. We had a professor of electrical engineering. We had another one in chemistry. I mean, the people like me in the humanities were like completely outnumbered, and all of them were very serious, you know, about their faith, their theological commitments, and every one of them accepted the idea that, well, evolution, that's how God did it. No kidding. It's a no-brainer. They just didn't flinch about it. It was not trying to start a conversation with you know with them well what do you think about people who you know might be here even in our church or some colleague you have somewhere or some acquaintance that don't agree? To them it was just, it wasn't even a sensible question to ask. But yet they were very serious. Well, I, I sort of I spent nine years in that environment and so I just have to chuckle you know when I read things or hear things about how this is sort of an all or nothing proposition you know we either have to accept this or that the Bible or evolution. There's no in-between. It's like I just know better. I know intellectually better because I read lots of stuff, but I know by experience as well that these are not mutually exclusive things. And so I'm not a scientist. I have to depend on scientists to sift arguments for me. I read things that I appreciate, you know, on evolution. I read, you know, there's a lot of debate within the hard sciences about evolution. In evolution, don't all agree?
+Yeah, I think evolution is a reality. The question in my mind. There are questions in my mind, like to what extent, what mechanisms did it need? You know, I'm sort of at an advantage here because when I was in graduate school, the place where I went to church was heavily heavily populated by professors from the hard sciences at the university there, the University of Wisconsin. We had the head of environmental studies. We had the head of botany. We had two research physicists. We had a geologist. We had a professor of electrical engineering. We had another one in chemistry. I mean, the people like me in the humanities were like completely outnumbered, and all of them were very serious, you know, about their faith, their theological commitments, and every one of them accepted the idea that, well, evolution, that's how God did it. No kidding. It's a no-brainer. They just didn't flinch about it. It was not trying to start a conversation with you know with them well what do you think about people who you know might be here even in our church or some colleague you have somewhere or some acquaintance that don't agree? To them it was just, it wasn't even a sensible question to ask. But yet they were very serious. Well, I, I sort of I spent nine years in that environment and so I just have to chuckle you know when I read things or hear things about how this is sort of an all or nothing proposition you know we either have to accept this or that the Bible or evolution. There's no in-between. It's like I just know better. I know intellectually better because I read lots of stuff, but I know by experience as well that these are not mutually exclusive things. And so I'm not a scientist. I have to depend on scientists to sift arguments for me. I read things that I appreciate, you know, on evolution. I read, you know, there's a lot of debate within the hard sciences about evolution. Evolutionists don't all agree.
 
 [00:33:27] Art Bell:  
 Right? Isn't it easily said, Mike, that you know God may have started the process of evolution, and that sort of cleans it all up right there?
@@ -260,10 +260,28 @@ That everybody sort of develops these unconscious patterns, and so she actually 
 Right.
 
 [00:50:05] Michael Heiser:  
-So we had to pull those out, and then we needed documents that were more than one or two sentences because some of these are just memos that you know just one sentence, and so we had to have at least a paragraph. So we winnowed that, and then we wanted to zero in on the documents. And this was really a funding issue because I was paying for this. Which are the ones that have the most content that that is the most explosive? You know, which are the ones that talk about extraterrestrial, you know, bodies or you know something that really you know has an important role to play potentially in the whole narrative. And so we got a hold of those. And so what you do then is you have your documents that you want to test the attribution. So what I had to do, and I enlisted the help of a couple people to find, okay, we're going to test two documents here that were written by you know General Twining. Well, let's go to archive websites, and we would, you know, try to find documents that nobody is going to dispute by this particular person. So we pull half a dozen of those, and we had to get them all typed out. We typed them as they were. We didn't correct anything if there were typos in there. And she basically takes all of that, and she's trying to establish, again, using the computer, patterns. Again, isolating on the function words within that person's consciousness. So even if they were dictated as opposed to handwritten letters that were later transcribed, it's still the reflecting the thought pattern of the person that produced the particular document. And so all of the knowns get fed in, and then you know patterns are established, and then the unknowns. Really, and what she did was kind of interesting. She took all of them, regardless of author attribution, in one round of tests, and sort of put those against all of the knowns by all the different people. There were 17 total documents, eight or nine different authors. And I asked her, well, why why would you do that round of testing? And she said, if some of these documents, regardless of who the authorship is attributed to, if they start matching each other, regardless of the name, that's going to tell us that there may have been a common hand in producing them,
+So we had to pull those out, and then we needed documents that were more than one or two sentences because some of these are just memos that you know just one sentence, and so we had to have at least a paragraph. So we winnowed that, and then we wanted to zero in on the documents. And this was really a funding issue because I was paying for this. Which are the ones that have the most content that that is the most explosive? You know, which are the ones that talk about extraterrestrial, you know, bodies or you know something that really you know has an important role to play potentially in the whole narrative. And so we got a hold of those. And so what you do then is you have your documents that you want to test the attribution. So what I had to do, and I enlisted the help of a couple people to find, okay, we're going to test two documents here that were written by you know General Twining. Well, let's go to archive websites, and we would, you know, try to find documents that nobody is going to dispute by this particular person. So we pull half a dozen of those, and we had to get them all typed out. We typed them as they were. We didn't correct anything if there were typos in there. And she basically takes all of that, and she's trying to establish, again, using the computer, patterns. Again, isolating on the function words within that person's consciousness. So even if they were dictated as opposed to handwritten letters that were later transcribed, it's still the reflecting the thought pattern of the person that produced the particular document. And so all of the knowns get fed in, and then you know patterns are established, and then the unknowns. Really, and what she did was kind of interesting. She took all of them, regardless of author attribution, in one round of tests, and sort of put those against all of the knowns by all the different people. There were 17 total documents, eight or nine different authors. And I asked her, well, why why would you do that round of testing? And she said, if some of these documents, regardless of who the authorship is attributed to, if they start matching each other, regardless of the name, that's going to tell us
+
+[00:52:26] Art Bell:  
+Uh-huh.
+
+[00:52:27] Michael Heiser:  
+That there may have been a common hand in producing them.
 
 [00:52:30] Art Bell:  
-I've got it right. Let me just pause for one second, and that's fascinating. What is her record? In other words, this sort of a test must have some sort of percentage of success associated with it historically, right?
+I've got it. Right.
+
+[00:52:32] Michael Heiser:  
+You know, which I thought- I didn't even think of that.
+
+[00:52:32] Art Bell:  
+Let me just pause for one second, and that's
+
+[00:52:36] Michael Heiser:  
+Mm-hmm.
+
+[00:52:37] Art Bell:  
+Fascinating. What is her record? In other words, this sort of a test must have some sort of percentage of success associated with it historically, right?
 
 [00:52:52] Michael Heiser:  
 Well, there's going to be in the results that are produced. You're going to have this. If you look at the actual document, the actual article on the website, I have the Excel tables reproduced in that document. It's a PDF, and there's going to be a number. I hate to use the word percentage, but that's-I'm not a math person, so I'll use it. There's a percentile number that is produced by the databases, the procedures that she uses, and she will then she actually would tell me because I'm I can't decipher this. She told me what the numbers meant as far as okay, this one you know fits in with the patterning of the knowns, and so I would colorize them in the document for the reader. This one doesn't. This one does, and then she actually went we went through every line of the spreadsheet, and she said she would highlight which ones that appeared to her eye mathematically again.
@@ -554,10 +572,10 @@ Well, okay. Mike Heiser is my guest, and gee, I've got a good question. It invol
 Yeah, there are certainly genetic arguments against it. I've actually followed this one for the last two or three years pretty closely. It's quite controversial even within Christian circles because you have Christian geneticists on both sides of this one. Here in my neck of the woods, there is the guy lives who more or less started the whole thing. Dennis Venema of Trinity Western produced an article that really argued against a historical Adam and Eve because of statistics that you can't account for populations as we know them, as coming from a single pair. And that's been batted around quite a bit. Some people, and I think about this. Some people would say, "Well, we don't really need to care about a single pair because if we go back to a literal reading of Genesis after the flood, we have more than one pair. We have four: Noah and his sons." And so then the argument proceeds from there. My view is I don't think that theologically we have to affirm a historical Adam. Although I'm not convinced that we shouldn't affirm that. In other words, I think the genetics is still divided on the issue. So I think you know 5, 10, 20 years. You know we may you know statistical genetics might be an area that really gets a lot of attention. More work's put into it. We might have something more conclusive than it is now. But there are good arguments.
 
 [01:40:41] Art Bell:  
-You sound pretty unsure, but what I notice is our arguments.
+You sound pretty unsure, but what I notice is arguments that-
 
-[01:40:46] Michael Heiser:  
-I don't know where to come down.
+[01:40:45] Michael Heiser:  
+Yeah, I don't know where to come down.
 
 [01:40:48] Art Bell:  
 Yeah, but I've I have noticed that arguments that could go either way, like somebody who is a little married to what he believes, you have them fall down in your direction.
@@ -1009,8 +1027,11 @@ Yes.
 [02:31:20] Caller 6:  
 Hey, Roswell. First-time caller.
 
+[02:31:22] Art Bell:  
+Thank you.
+
 [02:31:23] Michael Heiser:  
-Me.
+Hey.
 
 [02:31:24] Caller 6:  
 I'm this west from Northern Michigan right now. I just wanted to ask your guest what his ideas, his thoughts are on other dimensions, higher dimensions, and which is something that really cannot be proved, actually. And if he does believe in a god, does he not believe? Does he or does he not believe if it's like a multi-dimensional being, which in itself means that it cannot be proved?
@@ -1258,8 +1279,11 @@ You don't. You don't need. You don't need to be.
 [02:49:05] Caller 10:  
 And I'm just. I'm just listening to you, and you're saying just now here recently of someone being able to write a DNA. Well, I keep listening to this show, and I look up in the stars and all the vast universe and all the stars and billions and billions of trillions as like infinity up there, and I'd have to be pretty naive to think that we were the only little speck in the infinite world that their life exists as we know it. You know, I would assume that there was something somewhere in some faraway galaxy or whatever. How come they haven't reached that technology that they can write DNA? That oops, made a mistake. I'm gonna throw it over here on this rock to let it grow. You know, and see what happens. So, in the way you're describing it to me is there's my God. He just created us. So who is he? Who created him? Someone did the same thing to them and threw them on a rock and let them grow. You know, I don't understand.
 
+[02:50:06] Michael Heiser:  
+Well, I-
+
 [02:50:06] Caller 10:  
-Well, I can go home. You know.
+I can go home. You know.
 
 [02:50:08] Michael Heiser:  
 Yeah. What you're doing is you're taking points of data. You're taking you know specific ideas, and you are connecting them again, which is a normal impulse. But the question is, is that connection coherent? Is it compelling? Is it the only connection that can be made? The answer to all three of those is no, no, and no. So I wouldn't be too disturbed over the fact that you can think those connections. That doesn't make them real. I certainly would not say that because we can do something now that somebody did before, back in Adam and Eve. I have no basis to make that sort of statement, and nobody else does either. Okay, all we're describing is to be really, really blunt about it. And I think you know, based on other guests that Art has had now and in the past, we're going to get ourselves in a whole lot of trouble because we seem to be hurtling toward this, you know, fulfilling this impulse, which isn't a good one. That is to be as gods, and you know that's what frightens me. It's not the idea that we can do this, and now I'm going to project that back into the remote past, and that must be why we're here. And my concern is really the here and now that we are at this point where we're entertaining some of these thoughts. And again, I am not predisposed to thinking that people in power who have these technologies are only thinking about wonderful ways to use them,
@@ -1421,10 +1445,10 @@ Again, that's just a theological statement, and you could approach it two ways. 
 Okay, well, thanks a lot. I really appreciate the conversation.
 
 [03:08:01] Art Bell:  
-You bet.
+Oh, you're welcome.
 
-[03:08:01] Caller 13:  
-Me too.
+[03:08:01] Michael Heiser:  
+You bet. Me too.
 
 [03:08:02] Art Bell:  
 Take care. Here's somebody, Shep, who says, "Mike, Mike says that a lot of people's path to belief makes no sense, but faith is itself, by definition, a path to belief that does not make sense. Isn't his fundamentalism caught up in the same problem?"
@@ -1475,10 +1499,13 @@ Mike.
 Yes.
 
 [03:12:12] Caller 15 (Mike):  
-My name is Mike too. I guess two Mikes don't make it right, huh?
+My name is Mike too. I guess two Mikes don't make a right, huh?
 
-[03:12:17] Caller 15 (Mike):  
-I would agree. If God created everything, then who or what created God? And I'll take my answer off air. Thanks, Art.
+[03:12:19] Michael Heiser:  
+I would agree.
+
+[03:12:21] Caller 15 (Mike):  
+If God created everything, then who or what created God? And I'll take my answer off air. Thanks, Art.
 
 [03:12:29] Art Bell:  
 You're very welcome.

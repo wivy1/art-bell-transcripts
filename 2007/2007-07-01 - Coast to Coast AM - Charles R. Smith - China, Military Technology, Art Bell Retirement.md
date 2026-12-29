@@ -461,10 +461,10 @@ What do you think? Let's talk about Taiwan for a moment. I'm curious what your f
 Depends on how far they would do it. If it's a political statement, they've already made that. The economic realm-well, they're trying, but the Taiwanese, of course, have a pretty good-sized economy on their own. If it's a military statement, like a blockade, missile barrage,
 
 [00:54:43] Art Bell:  
-Something like that. Yeah,
+Something like that. Yes.
 
-[00:54:46] Charles R. Smith:  
-Of an invasion, but a blockade, for example, which would be a general violation of international law. I'm sure that we'd see an American task force in the form of one or two, or perhaps up to five or six carrier battle groups move into the area. It would be one of those let's draw the line in the sand sort of thing.
+[00:54:45] Charles R. Smith:  
+Yeah, short of an invasion, but a blockade, for example, which would be a general violation of international law. I'm sure that we'd see an American task force in the form of one or two, or perhaps up to five or six carrier battle groups move into the area. It would be one of those let's draw the line in the sand sort of thing.
 
 [00:55:09] Art Bell:  
 The let me play devil's advocate with you a little bit. The United States has a long reach. We control outside of Cuba, and that's by prior agreement. We pretty much control all within our sphere of influence. I mean, wouldn't you agree? Outside of Cuba,

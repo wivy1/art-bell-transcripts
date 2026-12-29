@@ -249,10 +249,16 @@ Yeah, and interestingly, there have been a couple reports over the last few year
 Sure.
 
 [00:30:16] Andrew Karam:  
-And I mean, first of all, yeah, there was detectable cesium in the tuna, but something that a lot of people don't realize is there's detectable radioactive potassium in the tuna also. And for that matter, I've got instruments at home that I can measure radioactive potassium in bananas or salt substitute. So there's, you know, just 0.01% of potassium is naturally radioactive. It's been on Earth ever since the Earth first formed. So the question is not is the radioactivity there, but is it enough to cause any problems?
+And I mean, first of all, yeah, there was detectable cesium in the tuna, but something that a lot of people don't realize is there's detectable radioactive potassium in the tuna also. And for that matter, I've got instruments at home that I can measure radioactive potassium in bananas or salt substitute. So there's, you know, just 0.01% of potassium is naturally radioactive. It's been on Earth ever since the Earth first formed. So the question is not is the radioactivity there, but-
 
-[00:30:49] Art Bell:  
-Exactly.
+[00:30:48] Art Bell:  
+How much?
+
+[00:30:48] Andrew Karam:  
+is it enough to cause any problems? Exactly.
+
+[00:30:50] Art Bell:  
+Mm-hmm.
 
 [00:30:50] Andrew Karam:  
 Yeah, and I guess as one example, I take a baby aspirin every day because heart disease runs in my family, and taking an aspirin a day hopefully will help to stave that off. But I also know that if I swallow a whole bottle of aspirin at once, it'll kill me.

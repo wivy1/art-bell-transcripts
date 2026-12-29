@@ -1359,7 +1359,7 @@ Right. That's a brittle, brittle break. When you go into the subduction zones, l
 And and also, normally you send out the seismic fax alerts, which I find incredibly informative. But they show a radius of the earthquake where it felt and so forth. But for a South American earthquake to be felt in Toronto, Canada, seems impossible to me.
 
 [01:52:59] Charles Watson:  
-Well, it was also because it was so deep. Okay, you know, when you're when the source is starting out all the way down there, the waves have a lot easier mechanisms to get further lot quicker, and so with enough velocity, and so then they can, you can actually start feeling things like that when they get farther away.
+Well, it was also because it was so deep. Okay, you know, when you're when the source is starting out all the way down there, the waves have a lot easier mechanisms to get further away a lot quicker, and so with enough velocity, and so then they can, you can actually start feeling things like that when they get farther away.
 
 [01:53:24] Art Bell:  
 But if it was a gigantic event deep in the earth, the potential effect would be incredible in terms of. I mean, the circles that you draw for these earthquakes.

@@ -541,7 +541,13 @@ My surmise is that the characteristic X's that we are seeing all over North Amer
 Well, they yeah, absolutely. From satellite, you'd be able to see them very easily. Now, I had since we seem to be a nice testing ground here in my part of Nevada for just about everything in the world. My wife and I had an experience. Gee, it was a couple of years ago at least, William, and I think I described it to you then and briefly again. It was a beautiful, clear, sunny day, very dry here in Nevada. Typically, desert weather. Beautiful day, as a matter of fact. My wife and I were both outside, and here comes the X patterns. Shoo, shoo, shoo, shoo, and we had some X's up there, and instead of doing what a contrail normally does, these began to turn from white to kind of a dirty color, and moreover, the beautifully clear dry day here in the desert suddenly turned to one where at least half the sky or better than half the sky was now covered with kind of a dingy colored, almost a brown colored gunk that appeared to come from these damn so-called contrails. Now, on top of that, the air began to take on kind of an oily, icky feel to it, and then my wife and I both got sick as hell for a while. That happened to us. Is that normal or is that abnormally normal?
 
 [00:55:45] William Thomas:  
-It's normal in terms of chemtrail experience. Many observers report a metallic taste in their mouth, the smell of oil or petroleum refineries. None are in the area.
+It's normal in terms of chemtrail experience. Many observers report a metallic taste in their mouth, the smell of oil or petroleum refineries
+
+[00:55:57] Art Bell:  
+What we got is oil.
+
+[00:55:58] William Thomas:  
+when none are in the area.
 
 [00:55:59] Art Bell:  
 We got oil, and believe me, we have no refineries anywhere near us. This is a very clean community that way, and just a valley unto its own. But I saw the sky transformed, Will. I saw it transformed, and I got sick from it. And I have no question in my mind about that. Nor does my wife.

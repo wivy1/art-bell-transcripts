@@ -184,7 +184,13 @@ There you go.
 Okay.
 
 [00:44:52] Caller 3 (Peter):  
-And as I looked, this is where everything starts getting strange. As I looked into the weeds and the grass there, I saw a sort of a vision of a man and a woman laying in the grass, and I thought to myself, "Oh, this is stupid. You've walked on to something private here in the middle of the night," and I just couldn't cogitate what was going on. As I looked again, these two figures kind of shrunk. I don't know how others say it, but they just kind of shrunk.
+And as I looked, this is where everything starts getting strange. As I looked into the weeds and the grass there, I saw a sort of a vision of a man and a woman laying in the grass.
+
+[00:45:07] Art Bell:  
+Mm.
+
+[00:45:08] Caller 3 (Peter):  
+And I thought to myself, I said, "Oh, this is stupid. You've walked on to something private here in the middle of the night," and I just couldn't cogitate what was going on. As I looked again, these two figures kind of shrunk. I don't know how others say it, but they just kind of shrunk.
 
 [00:45:27] Art Bell:  
 You mean literally?

@@ -415,7 +415,7 @@ You're not accusing Saddam Hussein of lying, are you?
 Well, I'd accuse him of almost anything and go to sleep at night.
 
 [00:27:59] Art Bell:  
-I don't know. You know, for the first time, the administration seems to be leaning toward suggesting that even they are beginning to believe there may not have been any weapons of mass destruction. There is a new team taking over, and the old team said, "They weren't there. No way." Wildcard line, you're on the air. Hello.
+Yeah, I don't know. You know, for the first time, the administration seems to be leaning toward suggesting that even they are beginning to believe there may not have been any weapons of mass destruction. There is a new team taking over, and the old team said, "They weren't there. No way." Wildcard line, you're on the air. Hello.
 
 [00:28:25] Caller 8:  
 Hi, Art.

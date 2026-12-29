@@ -789,7 +789,13 @@ But ultimately, then software will be the command and control mechanism that tel
 Yes. Software is a huge player, and as software learns by its own mistakes, it is taking over the manufacturing processes.
 
 [01:04:38] Art Bell:  
-Oh, as it learns by its own mistakes-that of course is beginning to get into the artificial intelligence world, right?
+Oh, as it learns by its own mistakes-
+
+[01:04:41] Douglas Mulhall:  
+That's correct.
+
+[01:04:41] Art Bell:  
+That of course is beginning to get into the artificial intelligence world, right?
 
 [01:04:46] Douglas Mulhall:  
 That is correct.

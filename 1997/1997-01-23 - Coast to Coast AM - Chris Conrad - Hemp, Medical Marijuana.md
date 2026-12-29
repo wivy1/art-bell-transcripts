@@ -468,7 +468,13 @@ All right. Now the medical benefits. I really do want to know about that. The re
 Serious is the word that we use.
 
 [00:51:03] Art Bell:  
-Serious, oh that was the word serious. Right, all right. AIDS. What does it really do?
+Serious, oh that was the word serious.
+
+[00:51:05] Chris Conrad:  
+Correct.
+
+[00:51:06] Art Bell:  
+All right. AIDS. What does it really do?
 
 [00:51:09] Chris Conrad:  
 The effects of cannabis should be broken into three categories. The first is the physical effects, and then there's the neurological effects, and then there's the effects of smoking. Now the negative effects that we talked about on the lungs, that's strictly from smoking. If you eat it, you don't get any of those. So looking at the way the cannabis itself functions, you've got the physical and the neurological. On the physical point of view, it does it dries and drains the system. It flushes the human anatomy for one is one example. What that means is, in addition to what we talked about, drying out your sinuses, drying out your mouth, it also reduces the. It dries out your eyes. Glaucoma is a leading cause of blindness that is caused by a buildup of too much liquid in your eyes, too much pressure. Really. And so, what happens? They have medicines to try to. There's little ducts that are supposed to be draining your eye, and they're not functioning properly in glaucoma. So, we use medicines to try to open those ducts. We use surgery to try to open those ducts. Some of them work, some of them don't work. There's all sorts of side effects. You can go blind from the surgery. Marijuana does something completely different. It reduces the moisture in your eye, and so that's how it lowers the pressure. That's one example of a physical effect. Now, on the other hand, you've got neurological effects, and that's for people who have. I would have to put the appetite stimulation in the neurological category now because we haven't found a physical trigger yet.
@@ -1203,10 +1209,10 @@ Okay. Well, let me just start with this one because this is on the table. First 
 I'm not. I've heard you say this before.
 
 [01:54:23] Chris Conrad:  
-Okay. Fine. Now, if you look at the statistics about what's going on, first off, marijuana hasn't been legalized, and yet teenage use has gone up. So therefore, keeping it illegal has not kept the use down. Second off, teenage marijuana use is at a very high level right now. What else has happened? The
+Okay. Fine. Now, if you look at the statistics about what's going on, first off, marijuana hasn't been legalized, and yet teenage use has gone up. So therefore, keeping it illegal has not kept the use down. Second off, teenage marijuana use is at a very high level right now. What else has happened? The teenage acciden-
 
 [01:54:41] Caller 9 (Monty):  
-Teenage methamphetamine has gone up, and our diseases have gone up, and everything else, yes.
+Oh, methamphetamine has gone up, and our diseases have gone up, and everything else, yes.
 
 [01:54:46] Chris Conrad:  
 But the relevant issue here is that teenage fatalities have gone down, teenage involvement in violent crimes has gone down, teenage arrests for drug offenses has gone up, teenage student SAT scores have gone up. So there's no evidence whatsoever that teenagers smoking marijuana, which I don't favor, has caused any social problem other than the fact that politicians are using it as an excuse to continue this prohibition against cannabis, which they didn't ever justify in the first place. And if you could answer a question for me, officer, if you have the choice that there's a truck driver coming towards you on the freeway, they're either drunk or they're high on marijuana. Sober is not an option, but they're coming towards you, and you're going towards them. Which would you prefer to have a driver on alcohol or on cannabis?

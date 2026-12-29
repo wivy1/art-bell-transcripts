@@ -2507,7 +2507,7 @@ And Satan is, you know, and Satan is my master, and everything that I do. It's l
 I guess I have a question for you. Yes, okay. I'm pagan myself, and what I don't I've always viewed Satanism as a radically dissenting Christian sect because you follow the same belief system. It's just you work the opposite side of the street.
 
 [03:13:06] Harlot the Witch:  
-Ma'am, it is nowhere near the same. Let me give you a perfect example. In the Christian church, they do this: "Blessed are the poor in spirit. Blessed are the merciful, and so on. Blessed they may be in the eyes of God. Unblessed, unholy, blessed they are because they will be trodden upon and stomped down by cloven hooves army, it's different, hon. It's totally different.
+Ma'am, it is nowhere near the same. Let me give you a perfect example. In the Christian church, they do this: "Blessed are the poor in spirit. Blessed are the merciful, and so on. Blessed they may be in the eyes of God. Unblessed, unholy, blessed they are because they will be trodden upon and stomped down by cloven hooves and our army. It's different, hon. It's totally different.
 
 [03:13:34] Caller 18:  
 Yeah,

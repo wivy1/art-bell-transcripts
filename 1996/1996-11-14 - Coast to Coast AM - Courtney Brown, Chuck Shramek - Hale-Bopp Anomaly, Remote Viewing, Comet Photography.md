@@ -1016,10 +1016,10 @@ I thought it was wonderful. In fact, I really liked Mr. Mr. Shramek. I thought h
 Well, this is such rock you back in your seat information that I had to redo this. I just had to for my own sanity. Now,
 
 [01:28:32] Courtney Brown:  
-Now I'm also a little concerned about the new listeners that have just come in and don't really know the data gathering procedures. But of
+Now I'm also a little concerned about the new listeners that have just come in and don't really know the data gathering procedures. But of remote - of scientific remote viewing.
 
 [01:28:39] Art Bell:  
-Remote, I'm concerned about myself. Just in hearing all this, we will cover that again briefly. But, Doctor, you've contacted a top ten astronomical university. Is that correct?
+I'm concerned about myself. Just in hearing all this, we will cover that again briefly. But, Doctor, you've contacted a top ten astronomical university. Is that correct?
 
 [01:28:52] Courtney Brown:  
 One of the best of the best.

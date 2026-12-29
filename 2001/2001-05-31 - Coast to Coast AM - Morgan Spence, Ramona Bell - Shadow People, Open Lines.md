@@ -545,7 +545,19 @@ I thought you get a laugh out of that.
 I saw the same movie.
 
 [00:42:14] Caller 6 (Iron Mike):  
-Yeah. Okay. Tell me why you know with the controversy about man going to the moon.
+Yeah. Okay. Tell me why, you know, with the-
+
+[00:42:20] Art Bell:  
+To serve man.
+
+[00:42:21] Caller 6 (Iron Mike):  
+Controversy about-
+
+[00:42:23] Art Bell:  
+With man.
+
+[00:42:24] Caller 6 (Iron Mike):  
+Man going to the moon.
 
 [00:42:26] Art Bell:  
 What about it?
@@ -1031,7 +1043,7 @@ Right, exactly, and that's why I don't place too much value on previous belief s
 Well, there are many people who believe that when you die, you simply your energy simply switches frequencies, more or less, to put it one way, that you switch frequencies and that you probably go into a range of frequencies that normal human beings under normal conditions would never see, would never be aware of.
 
 [01:18:37] Morgan Spence:  
-I would agree with that, absolutely. And I would also add that there are people who believe that there's no such thing as a soul and I actually believe that they're basically deluding themselves because they're frightened of it. All maybe they're just a little too comfortable with feeling that they have an understanding of everything that exists. Because frankly, we don't want to believe that we don't understand anything that that exists, because that leaves us sort of clueless, and our egos don't like that.
+I would agree with that, absolutely. And I would also add that there are people who believe that there's no such thing as a soul or soul energy, and I actually believe that they're basically deluding themselves because they're frightened of it all. Maybe they're just a little too comfortable with feeling that they have an understanding of everything that exists. Because frankly, we don't want to believe that we don't understand anything that that exists, because that leaves us sort of clueless, and our egos don't like that.
 
 [01:19:05] Art Bell:  
 That's right.

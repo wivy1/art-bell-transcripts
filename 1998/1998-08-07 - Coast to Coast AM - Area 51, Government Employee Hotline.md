@@ -481,7 +481,7 @@ Right. Not at the time I didn't, but I do now.
 Mm-hmm. And so, what precisely occurred?
 
 [00:21:42] Caller 4:  
-Well, most of my friends were like passed and I still wait. So I take a walk, and I kind of, in a sense, crossed over into Area 51.
+Well, most of my friends were like passed out, and I still wait. So I take a walk, and I kind of, in a sense, crossed over into Area 51.
 
 [00:21:57] Art Bell:  
 You kind of crossed over into Area 51?
@@ -760,7 +760,7 @@ I know an attorney - this is something that eventually is going to be public if 
 I heard of it. NPR ran a series on that not too long ago.
 
 [00:29:35] Art Bell:  
-Are you at all concerned that you might have been exposed to something that might make you sick?
+Mm-hmm. Are you at all concerned that you might have been exposed to something that might make you sick?
 
 [00:29:40] Caller 5:  
 Oh, over the years, I probably have exposed some exotic stuff, but it's nothing. I'm still alive today, and I'm not sick, so I'm not going to worry about it.

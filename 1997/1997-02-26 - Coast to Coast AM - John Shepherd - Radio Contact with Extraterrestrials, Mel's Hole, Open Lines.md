@@ -2008,7 +2008,13 @@ Secret codes. I don't know what they are.
 I don't know. It'd be kind of interesting if you could.
 
 [02:36:39] Art Bell:  
-4. 12. H. 16. Dash. 4, 3.
+4. 12. H. 16. Dash. 4.
+
+[02:36:46] Caller 24 (Dan):  
+Yeah.
+
+[02:36:46] Art Bell:  
+3.
 
 [02:36:47] Caller 24 (Dan):  
 That's about it. Oh, on the BayGen radio. Yeah, I've had one of those for several months, and I'll tell you what, that everything you say it is, great for camping. I take that along with my Select-A-Tenna. W. People that don't have one, they don't know what they're missing.

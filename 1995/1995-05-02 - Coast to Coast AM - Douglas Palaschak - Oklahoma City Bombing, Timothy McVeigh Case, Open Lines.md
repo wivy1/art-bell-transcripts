@@ -180,16 +180,19 @@ Why do you think that his current attorneys are begging to get off the case?
 Well, I think if I had a friend who had been blown up in the building, I probably would not want to be in the case either.
 
 [00:15:42] Art Bell:  
-Either, yeah. Well, I guess that makes sense. Do you think there might be motives beyond that? In other words, I don't know how attorneys think. Frankly, maybe you can help me out, Douglas. I mean, when you represent somebody like that, oftentimes, if you do a good job and you come to their defense zealously, people treat you as their proxy.
+Either, yeah. Well, I guess that makes sense. Do you think there might be motives beyond that? In other words, I don't know how attorneys think. Frankly, maybe you can help me out, Douglas. I mean-
 
-[00:16:06] Douglas Palaschak:  
+[00:15:55] Douglas Palaschak:  
+When you represent somebody like that, oftentimes, if you do a good job and you come to their defense zealously, people treat you as their proxy.
+
+[00:16:06] Art Bell:  
 That's right.
 
 [00:16:07] Douglas Palaschak:  
-And that's-
+And oftentimes-
 
 [00:16:08] Art Bell:  
-Right. Aren't you so- aren't you worried about that, Douglas? I mean, if they accept you and you defend him, and you've already told me, basically you think that he did the deed. How could, how could you live with yourself? Let's say you did a great job, Douglas, and you got this guy off somehow, incredibly, magically, a technicality or through great lawyering,
+That's right. Aren't you- so aren't you worried about that, Douglas? I mean, if they accept you and you defend him, and you've already told me, basically you think that he did the deed. How could, how could you live with yourself? Let's say you did a great job, Douglas, and you got this guy off somehow, incredibly, magically, a technicality or through great lawyering,
 
 [00:16:33] Douglas Palaschak:  
 Or a loophole,
@@ -680,10 +683,22 @@ Now, Douglas is saying that he would like the opportunity to defend Timothy McVe
 Yes, I am.
 
 [00:42:32] Art Bell:  
-Here they come. Okay. East of the Rockies, you're on the air with Douglas. Hello.
+Here they come.
+
+[00:42:33] Douglas Palaschak:  
+Okay.
+
+[00:42:34] Art Bell:  
+East of the Rockies, you're on the air with Douglas. Hello.
 
 [00:42:36] Caller 9:  
-Yes, Douglas. Yes, sir. I agree with you that it might be a civil war. That he thinks it's civil war because in the letter to his congressman, he stated that to get his ideas to come into effect, it might take a civil war. He used those words. Now, my question that I have is, in defending him, I still can't. I have to agree with Art Bell that I cannot see that. I cannot see that this has anything to do with Waco. But what I do think it has to do with this civil war did not start with Waco or Oklahoma City. It started when these right wingers started killing doctors about a year ago.
+Yes, Douglas?
+
+[00:42:38] Douglas Palaschak:  
+Yes, sir.
+
+[00:42:39] Caller 9:  
+I agree with you that it might be a civil war. That he thinks it's civil war because in the letter to his congressman, he stated that to get his ideas to come into effect, it might take a civil war. He used those words. Now, my question that I have is, in defending him, I still can't. I have to agree with Art Bell that I cannot see that. I cannot see that this has anything to do with Waco. But what I do think it has to do with this civil war did not start with Waco or Oklahoma City. It started when these right wingers started killing doctors about a year ago.
 
 [00:43:18] Douglas Palaschak:  
 So you think Timothy McVeigh, oh, is aligned with the abortion?
@@ -1068,7 +1083,13 @@ All right. Thank you. You call back later, and I'd be glad to comment with you o
 First-time caller line. You're on the air with Douglas.
 
 [00:58:59] Caller 15:  
-All right, Art. Douglas. Yes, sir. You know, I've got a problem. You know, I agree with the fact that, that people are entitled to a zealous defense.
+All right, Art. Douglas?
+
+[00:59:01] Douglas Palaschak:  
+Yes, sir.
+
+[00:59:02] Caller 15:  
+You know, I've got a problem. You know, I agree with the fact that, that people are entitled to a zealous defense.
 
 But I'm a military former military man myself from the Marines, and I was a sniper, and we're target specific. So if this guy had a beef with the ATF or the DEA or the FBI, that should have been the target. That particular office.
 
@@ -1209,10 +1230,10 @@ The, the thing that the question that I have to ask is, after they had the trial
 Well, tell me again specifically what happened. I'm sorry, I don't know enough about that jury trial to know without you telling me a few more details. You're saying there were, there were some jurors and the judge took them off. Hello?
 
 [01:08:40] Art Bell:  
-I don't think the caller is still, still there. Well,
+I don't think the caller is still, still there.
 
-[01:08:44] Douglas Palaschak:  
-I'm going to assume, if you'd like me to do that, that the judge took, took some jurors off.
+[01:08:43] Douglas Palaschak:  
+Well, I'm going to assume, if you'd like me to do that, that the judge took, took some jurors off.
 
 [01:08:48] Art Bell:  
 Yes, but that may be.
@@ -1301,10 +1322,10 @@ Oh, I definitely do think it's a problem. I'm just saying, if you bite off too b
 All right, Wildcard line, you're on the air with Douglas. Hello.
 
 [01:13:38] Caller 21:  
-Hi,
+Hi, Art.
 
 [01:13:39] Art Bell:  
-All. Hello, where are you?
+Hello, where are you?
 
 [01:13:40] Caller 21:  
 KGA, Spokane.
@@ -1535,7 +1556,7 @@ Well, well,
 I agree with you about the taxing thing.
 
 [01:22:31] Art Bell:  
-The taxing. What about?
+The taxing. What about the-
 
 [01:22:32] Douglas Palaschak:  
 I think we're overtaxed.
@@ -2128,7 +2149,7 @@ The question that you posed to him about how can you defend a person that even i
 That's disbarred.
 
 [01:53:32] Douglas Palaschak:  
-I had a different. My answer to that was that I would not defend.
+I had a different- My answer to that was that I would not defend somebody-
 
 [01:53:35] Caller 34 (Chris):  
 I don't want to talk to you. You mean you you you don't have a clue, man? You're just doing this to further your career. You you know, you're just a punk.
@@ -2664,10 +2685,7 @@ How are you tonight?
 I'd be a lot better if you'd hang up the portable phone and pick up a real one.
 
 [02:33:08] Caller 45:  
-Yeah, that's what I'm heading for.
-
-[02:33:11] Caller 45:  
-I wanted to get away from the radio.
+Yeah, that's what I'm heading for. I wanted to get away from the radio.
 
 [02:33:13] Art Bell:  
 Thank you, and once again, ladies and gentlemen, that is how traditional portable telephones sound. It is pathetic. No reflection. No ill. Pathetic. Oh, you should have heard all the hum.
@@ -2786,33 +2804,33 @@ Yes.
 And was in a body cast from abuse, and he represented them and kept the DHS from getting in any information into the hearing.
 
 [02:48:36] Art Bell:  
-Well, look. All right. Thank you. I've got to go. He may have done good things, but I am sorry. I personally. Look, Gordon Liddy's comments are defensible, but and it's a big but. They were not helpful comments. He had to know that. He knows that. I mean, you can say if a guy, an FBI agent or a BATF agent, knocks your door down with a battering ram and begins to spray your home with automatic machine gun fire, then you can shoot to the groin, he said, or shoot to the head, or whatever it was he said. And in that context, it's probably a justifiable statement. You're acting in immediate defense of your life, but to make such a statement about how to kill a public official, even with that context present, is fueling the fire. In my opinion, and that's why I objected to those comments. Defensible, yes, if you strictly adhere to the context, but in the overall picture, certainly not helpful. Huh? Wild Card line, you're on the air. There it was, Grant,
+Well, look. All right. Thank you. I've got to go. He may have done good things, but I am sorry. I personally. Look, Gordon Liddy's comments are defensible, but and it's a big but. They were not helpful comments. He had to know that. He knows that. I mean, you can say if a guy, an FBI agent or a BATF agent, knocks your door down with a battering ram and begins to spray your home with automatic machine gun fire, then you can shoot to the groin, he said, or shoot to the head, or whatever it was he said. And in that context, it's probably a justifiable statement. You're acting in immediate defense of your life, but to make such a statement about how to kill a public official, even with that context present, is fueling the fire. In my opinion, and that's why I objected to those comments. Defensible, yes, if you strictly adhere to the context, but in the overall picture, certainly not helpful. Huh? Wild Card line, you're on the air.
 
-[02:50:11] Caller 47:  
-Two lists, California.
+[02:50:10] Caller 47 (Grant):  
+Hi, Art. This is Grant. Two lists, California.
 
 [02:50:12] Art Bell:  
 Yes, sir.
 
-[02:50:13] Caller 47:  
+[02:50:13] Caller 47 (Grant):  
 And tonight is the kind of night that I'm just happy. I'm an Art Bell addict. It's a great show.
 
 [02:50:20] Art Bell:  
 Well, I don't know whether it is or not. It's a hard show. This series of shows that we've done, I'm thinking in my mind, sir, are the hardest shows that I've done since I've been on the air, and that's a lot of years now. And that includes some wars and some pretty bad and rough times. This has been the worst.
 
-[02:50:42] Caller 47:  
+[02:50:42] Caller 47 (Grant):  
 Well, I'm just I'm still stunned that I got in so soon. I've been trying for a couple hours on and off. You know.
 
 [02:50:50] Art Bell:  
 Well, I'm glad. I'm glad you made it.
 
-[02:50:52] Caller 47:  
+[02:50:52] Caller 47 (Grant):  
 I don't want to waste the time. Waste it, but it was, it's excellent show, and I wanted it. I lost my train of thought. I'm just so excited I got through. Anyways, I imagine having somebody else that might have another sentence. I get out. I'm kind of nervous, but anyhow.
 
 [02:51:10] Art Bell:  
 I appreciate the sentiment, sir.
 
-[02:51:12] Caller 47:  
+[02:51:12] Caller 47 (Grant):  
 Yeah, I was going to comment with lawyer talking and all that. It was good. It was good, almost as good as a UFO type guys.
 
 [02:51:19] Art Bell:  
@@ -3367,7 +3385,7 @@ Well,
 Do they, sir? Sir.
 
 [03:15:08] Caller 55:  
-To the teeth, and they're ready for it.
+They're armed to the teeth, and they're ready for it.
 
 [03:15:09] Art Bell:  
 Oh, oh, sir.

@@ -1372,7 +1372,7 @@ And there's not a thing we can do about it that I'm aware of.
 And they do die of fright, don't they?
 
 [01:30:19] Peter Davenport:  
-Yeah, of course they do. It happens in the wild all the time. I understand. I'm not a specialist in these fields, but I can just imagine some kind of Independence Day barbecue just on the far side of the moon or something like that. But you know, I have read. I'm not a specialist in the field of animal mutilation, but there have been. And Linda Moulton Howe could really
+Yeah, of course they do. It happens in the wild all the time. I understand. I'm not a specialist in these fields, but I can just imagine some kind of Independence Day barbecue just on the far side of the moon or something like that. But you know, I have read. I'm not a specialist in the field of animal mutilation, but there have been. And Linda Howe could really
 
 [01:30:43] Art Bell:  
 Linda certainly is
@@ -2627,7 +2627,7 @@ Yeah, exactly. Okay, my question then is: your bumper music, does that work the 
 When you use a portion of a song, and I'm not an expert on
 
 [02:47:19] Caller 19:  
-Like your Highwaymen, for example.
+Like your Highwaymen, for example. Waylon Jennings, Willie Nelson.
 
 [02:47:21] Art Bell:  
 Yeah, I understand. I'm not an expert on this.

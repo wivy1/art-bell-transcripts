@@ -314,13 +314,13 @@ Yeah, and instead of just one, so that suggests that well maybe they've got more
 Mm-hmm.
 
 [00:15:35] Seth Shostak:  
-Done a little bit of local colonization. And the third thing that strikes me is, whereas on the bottom of the Arecibo message you have a picture of the Arecibo antenna and a little diagram of how it works. You have something here that I don't know what it is. It looked to me like some sort of spacecraft with solar panels or something like that, but I really don't know what it is. In any case,
+Done a little bit of local colonization. And the third thing that strikes me is, whereas on the bottom of the Arecibo message you have a picture of the Arecibo antenna and a little diagram of how it works. You have something here that I don't know what it is. It looked to me like some sort of spacecraft with solar panels or something like that, but I really don't know what it is. In any case, that-
 
 [00:15:56] Art Bell:  
-Something else, maybe some other intended mode of transmission or something
+Something else, maybe some other intended mode of transmission or something one could imagine.
 
 [00:16:01] Seth Shostak:  
-One could imagine. Yeah, that's a bit of a mystery, but it's clearly changed.
+Yeah, but it's- that's a bit of a mystery, but it's clearly changed.
 
 [00:16:05] Art Bell:  
 All right, all right, Seth, hold tight. We're at the bottom of the hour. I think we all now have a 101 on that signal that was sent out. I had no idea it was an effective radiated power of 2 trillion watts. Holy mackerel! That is one mother of a signal. Coming up in a few moments, more Seth and Richard C. Hoagland. Well, this incredible crop glyph. And by the way, those who think it was computer simulation, you're all wrong. It really is crop circle. That'll be verified again and again tonight. That's really not even in question. Although some people inevitably question it and say, Oh, it's a computer thing. Well, no, it's not. It's a rendering of what exactly appeared in that wheat field. I might add near a Chilbolton Observatory.

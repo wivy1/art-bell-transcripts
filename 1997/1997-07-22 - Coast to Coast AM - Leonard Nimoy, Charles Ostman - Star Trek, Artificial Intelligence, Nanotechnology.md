@@ -1670,7 +1670,13 @@ Well, it already is in a way.
 All right. Already is in a way. Even this sentience, allowed to build, allowed to expand, allowed to learn, toward its goal of understanding and forecasting and having to do with things economic, might begin to look from an economic perspective at what's going on, and conclude that the economy, at some point, is going to collapse or be not tenable for the number of people on Earth, and begin moving in the direction we talked about. Anyway, and if it had control of the internet or was a sentient on the internet, something you frequently talk about, as I said earlier, everybody's password, everybody's protection would be absolutely without value if this mind, without conscience, decided that for our own good, the economy was on the brink of absolute disaster because of what we're doing. Therefore, the corrective measures will be taken. Blah blah blah blah.
 
 [01:50:03] Charles Ostman:  
-Yeah, no, I can see where we're going. This let me toss in. And first of all, as a matter of just understanding the internal workings of this realm, for the sake of general discussion, I think the idea of having protection, your password, your encryption, etc. These don't really exist anyway. It's a false blanket security.
+Yeah, no, I can see where we're going. This let me toss in. And first of all, as a matter of just understanding the internal workings of this realm, for the sake of general discussion, I think the idea of having protection, i.e., your password, your encryption, etc.
+
+[01:50:21] Art Bell:  
+Mm-hmm.
+
+[01:50:21] Charles Ostman:  
+These don't really exist anyway. It's a false blanket security.
 
 [01:50:24] Art Bell:  
 I agree.

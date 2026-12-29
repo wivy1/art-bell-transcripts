@@ -505,7 +505,7 @@ Absolutely.
 Let's hear.
 
 [00:35:44] Caller 11:  
-It doesn't involve chickens.
+And it doesn't involve chickens.
 
 [00:35:46] Art Bell:  
 Thank you. All right, let's hear it.
@@ -2566,7 +2566,13 @@ It's about a month and a half after. Well, they saved all the skin,
 Yes,
 
 [01:39:52] Caller 39 (John):  
-And they got her to the doctors, yes, and the doctors were re able to attach it, and all there was just a minor blemish around her face,
+And they got her to the doctors.
+
+[01:39:55] Art Bell:  
+Yes.
+
+[01:39:55] Caller 39 (John):  
+And the doctors were re able to attach it, and all there was just a minor blemish around her face,
 
 [01:40:03] Art Bell:  
 And her face literally peeled off,
@@ -2875,10 +2881,10 @@ How you doing? This is Don from Erie, PA.
 Yes, sir.
 
 [01:54:00] Caller 60 (Don):  
-AM 1260
+AM 1260 WLKK.
 
 [01:54:01] Art Bell:  
-WLKK. That's it. The way to do it. Truth or trash?
+That's it. The way to do it. Truth or trash?
 
 [01:54:04] Caller 60 (Don):  
 I think it's trash.
@@ -3373,10 +3379,16 @@ One carat.
 One carat. It never came out, and my parents kept checking every time I went to the bathroom to get their ring back.
 
 [02:04:27] Art Bell:  
-I'm sure they did. Oh my god,
+I'm sure they did. Oh my God, what a nightmare!
 
 [02:04:28] Caller 70 (Vic):  
-Nightmare! It never came out. Well, about 6 years ago, yeah, 10 years.
+And it never came out. Well, about 6 years ago-
+
+[02:04:33] Art Bell:  
+Yes?
+
+[02:04:33] Caller 70 (Vic):  
+10 years-
 
 [02:04:34] Art Bell:  
 There's more.
@@ -3565,7 +3577,13 @@ What's your...
 My name is Uther.
 
 [02:07:54] Art Bell:  
-Luther. Yeah. Or Luther.
+Uther?
+
+[02:07:55] Caller 48 (Uther):  
+Yeah.
+
+[02:07:55] Art Bell:  
+Or Luther?
 
 [02:07:56] Caller 48 (Uther):  
 Uther.
@@ -3859,10 +3877,10 @@ So we chose, and so did the dad of the dog, the owner of the dog, chose to do an
 Uh huh. Did they do an X-ray first?
 
 [02:21:37] Caller 76 (Troy):  
-Yeah, we had done the X-rays, the ultrasound, and knew there was something in there. Oh,
+Yeah, we had done the X-rays, the ultrasound, and knew there was something in there.
 
 [02:21:40] Art Bell:  
-okay.
+Oh, okay.
 
 [02:21:41] Caller 76 (Troy):  
 So we did the what we call an exploratory or laparotomy.
@@ -4594,10 +4612,16 @@ Is it good?
 Yeah.
 
 [02:49:02] Art Bell:  
-Proceed. Okay.
+Proceed.
 
-[02:49:07] Caller 88:  
-When the Japanese bombed Pearl Harbor, yes, there was this Japanese bomber,
+[02:49:03] Caller 88:  
+Okay. When the Japanese bombed Pearl Harbor,
+
+[02:49:10] Art Bell:  
+Yes.
+
+[02:49:10] Caller 88:  
+There was this Japanese bomber,
 
 [02:49:13] Art Bell:  
 Yes,

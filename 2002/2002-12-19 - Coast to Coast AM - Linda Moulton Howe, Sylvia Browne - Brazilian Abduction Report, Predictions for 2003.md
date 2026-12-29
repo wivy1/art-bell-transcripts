@@ -914,7 +914,7 @@ No, I don't. I don't deal in that. I, you know, if I get on a road and I get on 
 Yeah, you're on a four-lane highway here. You're racing down the road. This is a big one, and so you're.
 
 [01:16:18] Sylvia Browne:  
-No, I won't be deterred. You know, people can say, "Well, can you modify? Can you?" No, I won't. The same thing if I'm doing a reading for somebody. If I'm convinced that they have a hot gallbladder, I'm not going to back up. I don't care if they say they don't have pain. I'm going to still nag them until I'm half nuts or they are.
+No, I won't be deterred. You know, people can say, "Well, can you modify? Can you?" No, I won't. The same thing if I'm doing a reading for somebody. If I'm convinced that they, let's say, have a hot gallbladder, I'm not going to back up. I don't care if they say they don't have pain. I'm going to still nag them until I'm half nuts or they are.
 
 [01:16:36] Art Bell:  
 Let's look at that for a second. We're not going to do readings tonight, individual readings. I never do that on the air. But you've done so many of them, and in many cases, you have told people specific medical things that are wrong. They didn't even know they had wrong. How many times has that turned in reality? In other words, somebody finally gets bugged enough to go to the doctor just to say, "Watch me prove her wrong."

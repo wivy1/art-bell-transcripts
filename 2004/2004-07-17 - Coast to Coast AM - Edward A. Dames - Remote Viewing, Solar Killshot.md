@@ -2114,7 +2114,7 @@ Hi. I was wondering if there were any of our enemies today using this technology
 Well, two questions, really. I think, are any foreign governments, our enemies, specifically using this?
 
 [02:41:23] Edward A. Dames:  
-The People's Republic of China is moving along by leaps and bounds, including in our sister science, the not remote influencing, but telekinesis. So that's one of the reasons the Matrix Intelligence Agency was created, was to counter that. And I speak that language fluently, Mandarin.
+The People's Republic of China is moving along by leaps and bounds, including in our sister science, the not remote influencing, but telekinesis. So that's one of the reasons the Matrix Intelligence Agency was created, was to counter that. And I speak that language fluently, Mandarin. And I know that culture well.
 
 [02:41:44] Art Bell:  
 I know you do. You speak Chinese. How do you come to speak Chinese fluently?

@@ -2489,10 +2489,10 @@ Fantastic.
 All right.
 
 [02:14:08] Caller 22 (Terry):  
-All right, thank you,
+All right, thank you, Art.
 
 [02:14:09] Art Bell:  
-Sir. Thank you. As soon as we are able to tell you more, we will. But there's a lot going on. I can say that. I just I can't say any more. I'm sorry. It will become apparent to you in near time. That's all I can say. And I'm really sorry. I know. I'm I will be absolutely as open as can be with regard to the materials that I have. I can promise you that. With respect to additional evidence, there's going to be some very serious information developing, and I can't say any more than that. All right. But with respect to my materials, and the ongoing testing, be assured you will know as we know. First-time caller line, you're on the air. Hi.
+Thank you. As soon as we are able to tell you more, we will. But there's a lot going on. I can say that. I just I can't say any more. I'm sorry. It will become apparent to you in near time. That's all I can say. And I'm really sorry. I know. I'm I will be absolutely as open as can be with regard to the materials that I have. I can promise you that. With respect to additional evidence, there's going to be some very serious information developing, and I can't say any more than that. All right. But with respect to my materials, and the ongoing testing, be assured you will know as we know. First-time caller line, you're on the air. Hi.
 
 [02:15:04] Caller 23:  
 Yeah, hi, Art. I saw that flash last night.

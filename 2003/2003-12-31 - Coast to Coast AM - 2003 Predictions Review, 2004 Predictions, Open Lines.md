@@ -2314,13 +2314,19 @@ That's a scary proposition, isn't it? Is it a prediction you're making? I mean, 
 I think it. Yeah, I can see it happening again, particularly with some new information that we've had recently. That there's been another case that's been found in Hong Kong or in the part of China. I'm trying to think of the district.
 
 [01:37:54] Art Bell:  
-You want to know something really, I guess, surprising from my point of view, and that is that SARS didn't become an epidemic last time. I mean,
+You want to know something really, I guess, surprising from my point of view, and that is that SARS didn't become an epidemic last time. I mean-
 
 [01:38:06] Caller 33 (Colleen):  
-For once, my family's from
+Well, it did-
+
+[01:38:06] Art Bell:  
+For once-
+
+[01:38:06] Caller 33 (Colleen):  
+where my family's from. It did.
 
 [01:38:07] Art Bell:  
-It. Well, no, I understand, but for once they but they did get it under control. They actually got hold of it. Now I understand there's some leaks right now, and one or two cases showing up here or there, but the worldwide epidemic that could have happened, it
+I- Well, no, I understand, but for once they but they did get it under control. They actually got hold of it. Now I understand there's some leaks right now, and one or two cases showing up here or there, but the worldwide epidemic that could have happened, it
 
 [01:38:22] Caller 33 (Colleen):  
 Didn't happen.

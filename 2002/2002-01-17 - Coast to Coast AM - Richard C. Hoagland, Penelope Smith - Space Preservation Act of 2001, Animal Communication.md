@@ -1530,13 +1530,19 @@ How unhappy can a pet get when you leave the house? I mean, there are some.
 Everybody's different. You know, it depends on them. You know, I mean, if you communicate well about what's going on, if they have their needs met, if they get enough exercise, depends. You know, dogs, cats, whoever. Everybody's different. You know what? What is the situation? You know, for example, I go out of town often, and when I first started going out of town, my young cats. I mean, they didn't like it. They didn't like that I left. But I told them, okay, I'm going to be gone for a certain amount of time, and I want you to stay in touch with me, and I'm going to stay in touch with you, and I want you to help me energetically with my work. So they felt united with me and didn't then get so pissed off. But if I don't think of them, if I don't stay in touch as well with them, then they can get more like, hey, you ignored us, and not be real happy about it when I get home.
 
 [01:53:10] Art Bell:  
-Well,
+Well, when-
 
 [01:53:10] Penelope Smith:  
-Generally, I you know I stay in tune with them
+But generally I, you know, I stay in tune with them.
 
 [01:53:13] Art Bell:  
-When we're packing. You know, getting ready to go somewhere. Our cats get pissed.
+When we're packing. You know, getting ready to go somewhere.
+
+[01:53:17] Penelope Smith:  
+Mm-hmm.
+
+[01:53:17] Art Bell:  
+Our cats get pissed.
 
 [01:53:18] Penelope Smith:  
 Yeah,

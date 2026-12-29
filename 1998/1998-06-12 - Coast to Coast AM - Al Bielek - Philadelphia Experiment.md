@@ -380,10 +380,10 @@ Alternating on these four elements. And then what else was on the ship to achiev
 They only had a system for generating a rotating magnetic field.
 
 [00:20:55] Art Bell:  
-A rotating magnetic field.
+Ta-da. A rotating magnetic field. In other words-
 
 [00:20:58] Al Bielek:  
-In other words, that you have to pump current through the coil,
+Now, to produce that, you have to pump current through the coil,
 
 [00:21:02] Art Bell:  
 Yep.

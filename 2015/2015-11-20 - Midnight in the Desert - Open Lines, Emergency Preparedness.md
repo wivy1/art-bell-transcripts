@@ -1090,6 +1090,12 @@ Well, that's right.
 Yeah, he goes absolutely nuts if somebody's at the door. So, anyway, that's kind of where I'm at with this.
 
 [01:11:42] Art Bell:  
+What's-
+
+[01:11:42] Caller 13:  
+You know what-
+
+[01:11:43] Art Bell:  
 What's in your kit to survive?
 
 [01:11:47] Caller 13:  

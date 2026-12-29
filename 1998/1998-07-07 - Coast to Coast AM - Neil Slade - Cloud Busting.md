@@ -2618,7 +2618,19 @@ Thank you.
 Okay. Anyway, what I'd also like to ask Neil is this: I'm left-handed. Is there a difference or an enhancement to left-handed compared to right-handed people?
 
 [02:48:41] Neil Slade:  
-I recall reading something about this in one of Lingo's journals many years ago. I'll tell you what I know to be true. The right side of the brain controls the left side of the body's motor functions. There's a crossover. Your left eyeball, for example, the optic nerves go to the left side. No, the left side eyeball goes to the right side of the brain to be computed, and vice versa. Left-handed people, I'm trying to remember now what his journal writings were, tend to be more right brain dominant. You're right-handed, you're more left-brain dominant. Is what I'm saying making sense?
+I recall reading something about this in one of Lingo's journals many years ago. I'll tell you what I know to be true. The right side of the brain controls the left side of the body's motor functions.
+
+[02:49:00] Caller 18:  
+Right.
+
+[02:49:00] Neil Slade:  
+There's a crossover.
+
+[02:49:01] Caller 18:  
+Mm-hmm.
+
+[02:49:01] Neil Slade:  
+Your left eyeball, for example, the optic nerves go to the left side. No, the left side eyeball goes to the right side of the brain to be computed, and vice versa. Left-handed people, I'm trying to remember now what his journal writings were, tend to be more right brain dominant. You're right-handed, you're more left-brain dominant. Is what I'm saying making sense?
 
 [02:49:37] Caller 18:  
 Yes.

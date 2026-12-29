@@ -2015,7 +2015,7 @@ Right.
 That's how I look at it. Let's get past arguing about what's doing it. Let's just observe. Hey, it's happening. And now let's start doing something about it. That's my position. Listen, I do I do want to talk about your books because our program is ending. You've got two that are listed here: *Our Molecular Future* and *Has Heart Disease Been Cured?* I take it that you would recommend to a new listener who's been intrigued tonight by what you've said. There's plenty of intrigue, that's for sure. Would should they start with molecular future or the heart disease book?
 
 [02:46:08] Douglas Mulhall:  
-They are companion books, Art, and anyone who has a heart condition should definitely go straight to *Has Heart Disease Been Cured?*
+They are companion books, Art, and anyone who has a heart condition should definitely go straight to *Has Heart Disease Been Cured?* Question mark.
 
 [02:46:17] Art Bell:  
 Would it help them?

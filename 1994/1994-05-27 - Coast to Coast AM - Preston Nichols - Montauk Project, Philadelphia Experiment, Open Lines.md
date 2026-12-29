@@ -508,8 +508,11 @@ Asbestos
 [00:27:25] Preston Nichols:  
 Around the facility, there's these elevated pipes that they use to carry hot water, which have asbestos jacket. Even to this day, they haven't taken that off, and that's the easiest thing to get off.
 
+[00:27:35] Art Bell:  
+Hmm.
+
 [00:27:36] Preston Nichols:  
-And probably some of the most dangerous, as the wind blows, that asbestos is powdering and being blown all over the place. So if they were really removing asbestos, have been one of the first things they would have gotten to.
+And probably some of the most dangerous, as the wind blows, that asbestos is powdering and being blown all over the place. So if they were really removing asbestos, that would have been one of the first things they would have gotten to.
 
 [00:27:47] Art Bell:  
 Well, what kind of buildings are there?

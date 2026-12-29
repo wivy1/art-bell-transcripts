@@ -1606,13 +1606,13 @@ Severs muscles.
 There it is. You can hear it there. You just count the syllable count out. It's a faint reversal. It's under the breath. I played it because it's a congruent reversal. It's just you know adding extra information to his tale, so the strongest.
 
 [01:45:48] Art Bell:  
-It severs your muscles. Yeah,
+It severs your muscles.
 
 [01:45:49] David John Oates:  
-Which is what the light cutting torch did, you know, and
+Yeah, which is what the light cutting torch did, you know, and just -
 
 [01:45:52] Art Bell:  
-Just. Well, I start thinking about animal mutilations when you play something like that.
+Well, I start thinking about animal mutilations when you play something like that.
 
 [01:45:57] David John Oates:  
 Right. Oh, I can understand why. This next reversal is also about the light cutting torch. It's a very amusing one. I don't really know what it means.

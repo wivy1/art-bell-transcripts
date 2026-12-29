@@ -59,10 +59,10 @@ Okay, but at all this prior military service, Colonel, you never laid hands on a
 No, I didn't. Not until I got to Fort Riley, Kansas,
 
 [00:13:44] Art Bell:  
-Was very terrestrial and very normal and very heroic. Very
+Was very terrestrial and very normal and very heroic, I might add.
 
 [00:13:47] Philip J. Corso:  
-Normal, yes, it was.
+Very normal, yes, it was.
 
 [00:13:49] Art Bell:  
 And that's where I guess with General Trudeau. In what year?
@@ -443,10 +443,10 @@ Oh no, I understand. When I asked, I meant what type of aircraft? Do you know of
 That was flying all the way over. These were probes along the borders.
 
 [00:38:36] Art Bell:  
-All right. Both of
+All right. Both of -
 
 [00:38:37] John B. Alexander:  
-They would go in.
+And they would be - they would go in.
 
 [00:38:38] Art Bell:  
 Gentlemen, hold on. We're at a break point. We'll be right back. This is CBC.

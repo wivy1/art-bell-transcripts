@@ -475,7 +475,13 @@ Raid.
 So the police invaded a an apartment building.
 
 [00:39:51] Caller 8:  
-No, raided an apartment building with the medical people.
+No, raided an apartment building with-
+
+[00:39:55] Art Bell:  
+Excuse me, raided.
+
+[00:39:55] Caller 8:  
+With the Medi-Cal people.
 
 [00:39:58] Art Bell:  
 Yes, and what did they find?
