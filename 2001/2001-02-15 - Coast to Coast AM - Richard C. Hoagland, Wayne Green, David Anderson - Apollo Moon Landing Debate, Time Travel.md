@@ -1409,7 +1409,25 @@ Well, what's interesting is, you know, there's certain things we do understand. 
 You can do it reliably, repeat repeatedly, or you said sometimes.
 
 [01:29:14] David Anderson:  
-Oh, okay. When I say that, what I mean is, is that we can create. When we create a time warp field, we can. I'll say it simply. We can adjust the time rate inside the field. We can speed it up, maybe to about a factor of three to four times the time rate outside of the field. So we can actually make time pass three times faster inside the field, or we can slow it down. When we slow down too far, the field becomes unstable.
+Oh, okay. When I say that, what I mean is, is that we can create. When we create a time warp field, we can. I'll say it simply. We can adjust the time rate inside the field. We can speed it up,
+
+[01:29:25] Art Bell:  
+Oh.
+
+[01:29:25] David Anderson:  
+Maybe to about a factor of three to four times the time rate outside of the field. So we can actually make time pass three times faster inside the field,
+
+[01:29:34] Art Bell:  
+Huh.
+
+[01:29:34] David Anderson:  
+Or we can slow it down.
+
+[01:29:36] Art Bell:  
+Uh-huh.
+
+[01:29:37] David Anderson:  
+When we slow down too far, the field becomes unstable.
 
 [01:29:41] Art Bell:  
 When you slow down too far, the field becomes unstable.

@@ -137,7 +137,13 @@ And I start. I called the lady up and I said, "He's out there. He can't get out.
 Yeah.
 
 [00:17:33] Caller 2:  
-Three and one half weeks later, the cat moved out into the house, walked over to the lady and put his paw out. We don't. And she brought him to me, and he was thin as a rail and just dehydrated and everything else. But he survived. He's a wonderful cat, black cat. Wouldn't you know?
+Three and one half weeks later,
+
+[00:17:37] Art Bell:  
+Oh, God.
+
+[00:17:37] Caller 2:  
+The cat moved out into the house, walked over to the lady and put his paw out. We don't. And she brought him to me, and he was thin as a rail and just dehydrated and everything else. But he survived. He's a wonderful cat, black cat. Wouldn't you know?
 
 [00:17:58] Art Bell:  
 That's an incredible story.
@@ -2207,10 +2213,22 @@ Well, let me ask you a couple of questions then.
 Yeah, go ahead.
 
 [02:22:44] Art Bell:  
-The problem that I always had with them was twofold. One that the house that certainly it cools the house, but that the house begins to get musty.
+The problem that I always had with them was twofold. One that the house that certainly it cools the house,
+
+[02:22:51] Caller 15:  
+Yeah.
+
+[02:22:52] Art Bell:  
+But that the house begins to get musty.
 
 [02:22:55] Caller 15:  
-Well, you have to keep a window open, and that makes it in, you know, whatever window you open.
+Well, you have to keep a window open,
+
+[02:22:57] Art Bell:  
+Yes.
+
+[02:22:57] Caller 15:  
+And that makes it in, you know, whatever window you open.
 
 [02:22:59] Art Bell:  
 Actually for it to even work properly, you have to have a window somewhat open.

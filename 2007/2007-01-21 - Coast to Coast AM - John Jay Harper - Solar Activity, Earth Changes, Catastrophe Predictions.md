@@ -1113,7 +1113,7 @@ John's really got me thinking about this because I spent quite a bit of time wit
 I don't see any other reasonable conclusion. I mean, I guess the percentage-if we get 50% reduction in capability-what does it do to the regional community in terms of economy, and how fast, you know, can we put them back up, if ever? And is that what the goal of our life is-is to keep building a technology infrastructure that takes us farther and farther away from the lifestyle that you just shared with us, that your in-laws experience in the Philippines?
 
 [02:22:21] Art Bell:  
-Let me ask this, John, and you may not have the full answer to it, but we do have a constellation of satellites up there-a giant one. Do we have any protection, John, that you're aware of? The general public might not be, or are they simply sitting ducks?
+Mm-hmm. Let me ask this, John, and you may not have the full answer to it, but we do have a constellation of satellites up there-a giant one. Do we have any protection, John, that you're aware of? The general public might not be, or are they simply sitting ducks?
 
 [02:22:42] John Jay Harper:  
 There are some safety measures put in place, just like, for example, in the International Space Station, we had to scramble those folks into a safer area, didn't we, a couple weeks ago when the flare

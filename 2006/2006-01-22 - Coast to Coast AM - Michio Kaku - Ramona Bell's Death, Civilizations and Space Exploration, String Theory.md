@@ -672,7 +672,7 @@ And you think that there's an economic model that makes all of this work and mak
 Well, you know, I do a lot of traveling, and when I go into Europe, all the people in Europe are envious, just tremendously envious of the United States because it is this creative engine. Now, in the United States, we like to bellyache. Everyone bellyaches in the United States until you go overseas, and when you go overseas, you realize that most people think of the United States as this creative juggernaut.
 
 [01:27:32] Art Bell:  
-Well -
+Well, it's true.
 
 [01:27:32] Michio Kaku:  
 That all the software, all the Hollywood movies, all the songs.

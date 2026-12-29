@@ -213,13 +213,13 @@ Yeah, that's all.
 Yeah, but she says we don't stray. We don't go out with other people. We have a friend.
 
 [00:29:09] Art Bell:  
-Oh, look, I you know there's nothing, Joe, that is universally true. I'm sure that it occurs.
+Oh, look, I you know there's nothing, Joe, that is universally true. I'm sure that it occurs, particularly where-
 
 [00:29:15] Caller 6 (Joe):  
-Oh yeah, she said that too. But she says, on the whole, we really don't believe in going against our man when we're talking about it.
+Well, yeah, she said that too. But she says, on the whole, we really don't, don't believe in going against our man when we-
 
 [00:29:21] Art Bell:  
-That's a pretty fair statement. Yeah.
+That's, uh, that's, that's a pretty fair statement. Yeah.
 
 [00:29:24] Caller 6 (Joe):  
 Yeah. Now, my last topic is. I like your comment on Gonzales. I heard on the news that he's trying to get warrantless searches into people's homes, and I like your comment. I know you're a libertarian. You're against that, but I wanted to hear your comments on it.
@@ -448,7 +448,19 @@ Well, you know there is no such thing as a quote unquote ghost meter, and so rig
 For example?
 
 [00:53:26] Joshua P. Warren:  
-Well, one of my favorite devices to actually measure electrostatic anomalies is a simple fluorescent bulb. You see, if you take a fluorescent bulb and you bring it into an area where there is a buildup of electrostatic charge, by simply holding this thing in your hand, it will start to glow and flicker.
+Well, one of my favorite devices to actually measure electrostatic anomalies is a simple fluorescent bulb. You see, if you take a fluorescent bulb and you bring it into an area where there is a buildup of electrostatic charge,
+
+[00:53:39] Art Bell:  
+Mm-hmm.
+
+[00:53:39] Joshua P. Warren:  
+By simply holding this thing in your hand, it will start
+
+[00:53:42] Art Bell:  
+That's right.
+
+[00:53:42] Joshua P. Warren:  
+to glow and flicker.
 
 [00:53:45] Art Bell:  
 Oh, that's absolutely correct. Yes.

@@ -98,7 +98,13 @@ Heavy browed. This is a primitive hominid. It's not an alien. It's not a gray. I
 I never looked like that. You might have looked like that.
 
 [00:07:32] Richard C. Hoagland:  
-Ancient ancestors. You would find... go to your National Geographic. You know, the last several years of issues where they've dealt with anthropological issues, and you will see this type of image staring back at you, as representative of what we used to be. So then you ask yourself: This is, by the way, the first time a face, in this intricate manner, has ever appeared at any of the quote crop circles at any time in the whole phenomenon going back to the '70s.
+Ancient ancestors.
+
+[00:07:33] Art Bell:  
+Mm-hmm.
+
+[00:07:33] Richard C. Hoagland:  
+You would find... go to your National Geographic. You know, the last several years of issues where they've dealt with anthropological issues, and you will see this type of image staring back at you, as representative of what we used to be. So then you ask yourself: This is, by the way, the first time a face, in this intricate manner, has ever appeared at any of the quote crop circles at any time in the whole phenomenon going back to the '70s.
 
 [00:07:58] Art Bell:  
 Yeah, absolutely. Ever. Nobody's ever seen this until now.

@@ -1563,7 +1563,13 @@ This is Halloween stuff all the way. We only have one more to go, and then we're
 On this, this was set up in a room by itself. We had left the building, and this building has not had running water to it for at least 20 years. There's, I believe, there still is not running water in this. But you're going to hear water, and it's a child that says, "It says I can't breathe," and the whole segment is like 15 seconds.
 
 [02:06:25] Art Bell:  
-Oh, you know, I think I remember. Yeah. Did we do this? We did this on a previous show, right?
+Oh, you know, I think I rem-
+
+[02:06:27] Barbara McBeath:  
+Yeah.
+
+[02:06:27] Art Bell:  
+Did we do this? We did this on a previous show, right?
 
 [02:06:30] Barbara McBeath:  
 Yes. We thought we had this for the Halloween.
@@ -1638,7 +1644,7 @@ I've listened to the gallery all the way through the EVP gallery at `ghostpix.co
 Yeah, I know. I recall that one myself. Okay, Barbara, it's a good question. What has humored you the most, or scared you the most?
 
 [02:12:16] Barbara McBeath:  
-Boy, that's there. There really hasn't been any that have scared me. There's been some that have bothered me. That would really be a difficult one to the one that amazed me the most was the ones with the- I don't know if you recall, Art, but the ones with the pipes rattling, we could
+Boy, that's there. There really hasn't been any that have scared me. There's been some that have bothered me. That would really be a difficult one to the one that amazed me the most was the ones with the- I don't know if you recall, Art, but the ones with the pipes rattling, we could audibly hear-
 
 [02:12:37] Art Bell:  
 Oh, I do, I do. Oh, yes, yes, yes.

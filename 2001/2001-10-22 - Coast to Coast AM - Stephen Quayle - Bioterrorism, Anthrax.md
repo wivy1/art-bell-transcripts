@@ -737,7 +737,19 @@ Well, first of all, I would find out. You know, I tell everyone they should be p
 So you would run.
 
 [01:12:13] Stephen Quayle:  
-Yeah, and I mean, and see, but that's the problem because first of all, what I would do, Art, because of you know all the years I've spent on this subject, I would basically make sure that if I lived in a target area, and that's any major city with a population probably of over 50,000, I would have a biological mask, you know, a gas mask. And by the way, that's kind of a misnomer. Any mask that's set up for NBC nuclear, biological, and chemical will cover you on all this stuff. And I don't believe chemicals will be released on the massive population because biologicals are more effective. Chemicals would be only used like in an office building or a tunnel, subway, railway, whatever.
+Yeah, and I mean, and see, but that's the problem because first of all, what I would do, Art, because of you know all the years I've spent on this subject, I would basically make sure that if I lived in a target area, and that's any major city with a population probably of over 50,000, I would have a biological mask, you know, a gas mask. And by the way, that's kind of a misnomer. Any mask that's set up for NBC nuclear, biological, and chemical will cover you on all this stuff. And I don't believe chemicals will be released on the massive population because biologicals are more effective.
+
+[01:12:46] Art Bell:  
+Sure.
+
+[01:12:46] Stephen Quayle:  
+Chemicals would be only used like in an office building or a
+
+[01:12:50] Art Bell:  
+Sure.
+
+[01:12:50] Stephen Quayle:  
+tunnel, subway, railway, whatever.
 
 [01:12:52] Art Bell:  
 Gotcha.

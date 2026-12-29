@@ -221,7 +221,13 @@ Yes, I have. It's this was really astonishing. Today has been kind of like going
 And I'm sure you felt the exhilaration of some vindication because here was the governor of the state calling for what you had simply called for and got so much trouble for.
 
 [00:28:15] Frances Barwood:  
-That's true, and it was you know one of the things that I said was you know well, I guess he's really a you know not afraid because it seems like everybody else is afraid to deal with this, and then this evening, as we were sitting down, grabbing a bite to eat, had the TV on, and they have this live press conference, and here he is, saying, you know, they've got this breakthrough, and they've, it was a hoax, and they caught the perpetrator, and out walks this, you know, alien person, and it was like my husband just turned around and he goes, oh brother, it's a joke, and it's kind of the feeling, you know, it's like, how can you joke about something that so many people feel so serious about, and are so curious about whether they've seen it or didn't see it, they know that something happened that night.
+That's true, and it was you know one of the things that I said was you know well, I guess he's really a you know not afraid because it seems like everybody else is afraid to deal with this, and then this evening, as we were sitting down, grabbing a bite to eat, had the TV on, and they have this live press conference, and here he is, saying, you know, they've got this breakthrough, and they've, it was a hoax, and they caught the perpetrator, and out walks this, you know, alien person,
+
+[00:28:51] Art Bell:  
+Uh-huh.
+
+[00:28:52] Frances Barwood:  
+and it was like my husband just turned around and he goes, oh brother, it's a joke, and it's kind of the feeling, you know, it's like, how can you joke about something that so many people feel so serious about, and are so curious about whether they've seen it or didn't see it, they know that something happened that night.
 
 [00:29:14] Art Bell:  
 Okay, I sat and I tried to imagine why the governor, assuming he's stable, would do such a thing. And the only thing I could come up with is he is in under federal indictment. Is that correct?
@@ -638,7 +644,13 @@ Oh yes. Without this, they'd be getting away with murder like they've been doing
 Careful about your words because we have more news. I would think that myself. Yeah. Okay.
 
 [01:02:30] Richard C. Hoagland:  
-So I ran the pattern for the 20th. I ran. I ran the program and bingo, the pattern popped out at the time on the 20th, which they are claiming on their website that they are going to land.
+So I ran the pattern for the 20th. I ran. I ran the program and bingo, the pattern popped out
+
+[01:02:36] Art Bell:  
+Mm-hmm.
+
+[01:02:37] Richard C. Hoagland:  
+at the time on the 20th, which they are claiming on their website that they are going to land.
 
 [01:02:42] Art Bell:  
 Mm-hmm.

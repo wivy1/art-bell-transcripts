@@ -59,7 +59,13 @@ A lot of guns in America. Boy, there's a lot of guns in America.
 Oh, there's a lot of guns.
 
 [00:07:46] Art Bell:  
-I've got my own share. Yep. And I think people do not have very much of an understanding of when they may and when they may not use a gun. State to state now, in a lot of the western states, some eastern, even in Florida, you can take a short course and carry a concealed weapon. But even that aside, millions of guns. How many guns are in America?
+I've got my own share.
+
+[00:07:48] Alexander Jason:  
+Yep.
+
+[00:07:49] Art Bell:  
+And I think people do not have very much of an understanding of when they may and when they may not use a gun. State to state now, in a lot of the western states, some eastern, even in Florida, you can take a short course and carry a concealed weapon. But even that aside, millions of guns. How many guns are in America?
 
 [00:08:13] Alexander Jason:  
 Oh, I think there's more than 100 million. I don't know. No one, no one really knows, but there's at least 100 million guns sitting in homes,
@@ -1124,10 +1130,10 @@ Well, yes, but the presumption of that question is that is what you're doing. No
 Well, you really you really shouldn't define it that way because in a real emergency event where you're going to use deadly force, you're lucky to hit the guy at all, and you should aim for the center of mass, not because that's the most deadly spot, is that gives you the best hit probability, because you're going to be very nervous, things are moving quickly, he's maybe moving, you're moving, you just want to get some shots there to stop him from attacking you or stop him from doing what he's doing, to prevent him from shooting you or stabbing you or whatever he's trying to do, and that is you just you just shoot. You don't you don't think about I'm going to wound him, I'm going to kill him. And if you do, if you if you have that presence of mind, don't say that. When the police get there, you say I shot him. You know, I don't know where I hit him in the knee, whatever. You don't say. You know, I thought I just hit him in the knee because I knew I know that I can kill him. So I thought that then it sounds like you're some kind of nut. This is kind of weird. Where you're picking your shots and stuff. Just the guy threatened my life and I shot him.
 
 [01:33:26] Art Bell:  
-The great. What about the great? Remember the great case? I can't remember the guy's name just offhand right now. It'll come back to me. The subway in New York. Hey,
+The great. What about the great? Remember the great case? I can't remember the guy's name just offhand right now. It'll come back to me. The subway in New York.
 
 [01:33:34] Alexander Jason:  
-Bernhard Goetz.
+Yeah, Bernie Goetz.
 
 [01:33:35] Art Bell:  
 Thank you. The Goetz case. How did you look at that one? I mean, he was he claims he was threatened with whatever it was-a screwdriver, something or another, knife, whatever.

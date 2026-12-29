@@ -299,7 +299,19 @@ As was pointed out, you wouldn't have breaks. You couldn't have breaks. You've a
 Yes. So, in other words, if the stress builds up, then the stress relieves itself by flowing at a very slow pace. It flows, and so there can never be a sudden stress. So what happens is, according to scientists, and according to all the known materials they have, there is no material known to man which will not be able to flow beneath the depth of 150 kilometers. And therefore, there should between 70 and 150 kilometers we should see less and less seismic activity, and then below 150, none at all. The reality of the matter is that there are things called deep quakes which go down to 700 kilometers beneath the Earth.
 
 [00:28:31] Art Bell:  
-Well, you know, it's funny you should mention that, Jan, because a few years ago on this program, I read about a quake somewhere in South America. I can't recall exactly. It was in South America, 700 kilometers deep, and that damn thing was felt all the way to New York.
+Well, you know, it's funny you should mention that, Jan, because a few years ago on this program, I read about a quake somewhere in South America. I can't recall exactly.
+
+[00:28:39] Jan Lamprecht:  
+That's it.
+
+[00:28:40] Art Bell:  
+It was in South America, 700 kilometers deep.
+
+[00:28:43] Jan Lamprecht:  
+That's it.
+
+[00:28:43] Art Bell:  
+And that damn thing was felt all the way to New York.
 
 [00:28:47] Jan Lamprecht:  
 Absolutely, it was one of the most devastating quakes and felt the furthest distance from it.
@@ -496,7 +508,13 @@ So you begin to realize that all cartography is controlled by the military, and 
 [00:50:06] Art Bell:  
 They can also have things removed from satellite photographs, and oh, they can do all kinds of things.
 
-[00:50:14] Jan Lamprecht:  
+[00:50:15] Jan Lamprecht:  
+Exactly.
+
+[00:50:16] Art Bell:  
+Yeah.
+
+[00:50:16] Jan Lamprecht:  
 Now, I mean, as a computer programmer, I'm very suspicious of satellite photographs because they're all digital, and digital things can you can have a filter applied to it. Filter being a computer program that is set up to look for certain things and remove them. And they have these filters on photographs that come from satellite. In fact, in my book, I make an interesting point. Carl Sagan said that once he viewed a photograph of Phobos, the moon of Mars, and it looked like it had a hole through it, or there was a hole there was an area that looked very bizarre. And then he applied a filter to it, and then this thing went away. Now you wonder to yourself, okay, maybe in that case there wasn't anything suspicious. But you wonder to yourself if on normal satellite photographs, you know, before a company, even a private company, launches a satellite, how do you know that there isn't a procedure in place-
 
 [00:51:19] Art Bell:  

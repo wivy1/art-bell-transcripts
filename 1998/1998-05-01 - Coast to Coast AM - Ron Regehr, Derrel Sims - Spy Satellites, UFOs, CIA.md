@@ -250,7 +250,13 @@ You wouldn't think they'd have to add that to the list. Do you have a little sig
 No, but we have like rules that everybody should know that they're posted up. Yeah, I think we do.
 
 [00:22:14] Art Bell:  
-Yeah, and now they're going to have to add weapons of mass destruction. Yep. Great. What grade are you in?
+Yeah, and now they're going to have to add weapons of mass destruction.
+
+[00:22:19] Caller 3 (Leah):  
+Yep.
+
+[00:22:20] Art Bell:  
+Great. What grade are you in?
 
 [00:22:21] Caller 3 (Leah):  
 I'm in eighth.
@@ -274,7 +280,13 @@ That's right. You don't with minors.
 Yeah.
 
 [00:22:36] Art Bell:  
-Well, anyway, stay away from the napalm. Yep. Thanks. Thanks for the call.
+Well, anyway, stay away from the napalm.
+
+[00:22:40] Caller 3 (Leah):  
+Yep.
+
+[00:22:41] Art Bell:  
+Thanks. Thanks for the call.
 
 [00:22:41] Caller 3 (Leah):  
 Thank you.
@@ -2991,7 +3003,13 @@ So, how would you like to have a VHF transmitter like that?
 Well, I probably wouldn't be around to talk about it right now. I'd probably be in a cancer ward somewhere.
 
 [02:56:07] Caller 20:  
-Yeah, I'll tell you. We had Russian trawlers that hung around, and legend goes that the Russian trawler got too close to the island, so they aimed this 150-foot dish at it and cranked it up. That would do it. It did an about-face. The sterilized Russians aboard, of course, they had smoke coming out of it.
+Yeah, I'll tell you. We had Russian trawlers that hung around, and legend goes that the Russian trawler got too close to the island, so they aimed this 150-foot dish at it and cranked it up.
+
+[02:56:19] Art Bell:  
+That would do it.
+
+[02:56:20] Caller 20:  
+It did an about-face. The sterilized Russians aboard, of course, they had smoke coming out of it.
 
 [02:56:26] Art Bell:  
 I heard a rumor about that.

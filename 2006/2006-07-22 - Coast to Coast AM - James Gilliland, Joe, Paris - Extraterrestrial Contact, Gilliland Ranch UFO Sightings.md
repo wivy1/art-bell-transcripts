@@ -856,7 +856,13 @@ Okay.
 There's like a field of plasma that appears around these ultra-dimensional ones before they appear, and they just seem to walk out of this. It almost looks like a mist, you might say, like a white plasma field, and they just pretty much walk right out of it. It's pretty amazing.
 
 [01:45:33] Art Bell:  
-All right. Since you've had quite a bit of communication with them, there is apparently a message for humanity. Yes. What is the message?
+All right. Since you've had quite a bit of communication with them, there is apparently a message for humanity.
+
+[01:45:42] James Gilliland:  
+Yes.
+
+[01:45:42] Art Bell:  
+What is the message?
 
 [01:45:44] James Gilliland:  
 Well, you know, the bottom line is the same message that they've been giving us is the same message that every master teacher has given us. You know, to every culture, and it's time to start being kind to each other and the planet and living in harmony, you know, with each other and the environment. And they're assisting us to release the past. The main message is they're telling us that we have to stop living in the past and letting the past create our future because you know all of these old grudges and wounds and traumas from past experiences are playing out now in our relationships and you know in these wars. Everything we're going through an amazing shift of energy, a frequency shift, and what we're seeing is everything coming up to the surface? All the lower frequency energies and that we're holding in our bands that we need to release right now, and we have these fields around our bodies that we hold consciousness in these fields, and we have a lot of dense consciousness that we have to release right now through this process. And

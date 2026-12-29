@@ -628,8 +628,8 @@ Okay, I'll buy it. But again, so that you're referring to some sort of suspended
 [01:00:55] Anthony Rizzi:  
 Yes, for example.
 
-[01:00:57] Art Bell:  
-But what about an actual device, he says again, that would thrust you into the future? The time machine kind of thing.
+[01:00:55] Art Bell:  
+Yeah, okay. But what about an actual device, he says again, that would thrust you into the future? The time machine kind of thing.
 
 [01:01:09] Anthony Rizzi:  
 And why would you consider that not the time machine?
@@ -854,7 +854,7 @@ Okay.
 And that happens in quantum mechanics. You're dealing with probabilities all the time.
 
 [01:20:35] Art Bell:  
-Do you think that human consciousness survives death?
+Uh-huh. Do you think that human consciousness survives death?
 
 [01:20:42] Anthony Rizzi:  
 Yes, I do.

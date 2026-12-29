@@ -652,10 +652,28 @@ I'm not saying the plates are not moving. I'm just saying that that's not the ul
 Okay.
 
 [00:50:41] Richard C. Hoagland:  
-And what's going on at the South Pole right now is pretty interesting because the hyperdimensional model predicts that not only are you going to see a lot of activity, but that's probably the reason why you're getting a lot of melting.
+And what's going on at the South Pole right now is pretty interesting because the hyperdimensional model predicts that not only are you going to see a lot of activity, but that's probably the reason why you're getting a lot of melting. All right? I-
 
-[00:50:54] Art Bell:  
-All right. And by the way, there is a lot of that's another story I'm following. Yep. They're talking about the possibility now, Richard, of the whole damn thing melting. Yep. And if that occurred, sea levels they say could rise by as much as 50 feet.
+[00:50:55] Art Bell:  
+There- and by the way, there is a lot of- that's another story
+
+[00:50:59] Richard C. Hoagland:  
+Yep.
+
+[00:50:59] Art Bell:  
+I'm following.
+
+[00:51:00] Richard C. Hoagland:  
+Yep.
+
+[00:51:00] Art Bell:  
+They're talking about the possibility now, Richard, of the whole damn thing melting.
+
+[00:51:05] Richard C. Hoagland:  
+Yep.
+
+[00:51:05] Art Bell:  
+And if that occurred, sea levels they say could rise by as much as 50 feet.
 
 [00:51:12] Richard C. Hoagland:  
 That's because of the bathtub effect.
@@ -958,10 +976,22 @@ Really?
 Yes, yes. It was a year ago.
 
 [01:04:37] Art Bell:  
-Now here's what I find to be really, really intriguing. She's in this race now in Arizona for she's running to be Secretary of State, and her opponent has gazillions of dollars, and she has almost no dollars. Yep. And she's actually, I'm hearing that she's ahead in the polls.
+Now here's what I find to be really, really intriguing. She's in this race now in Arizona for she's running to be Secretary of State, and her opponent has gazillions of dollars, and she has almost no dollars.
+
+[01:04:55] Richard C. Hoagland:  
+Yep.
+
+[01:04:56] Art Bell:  
+And she's actually, I'm hearing that she's ahead in the polls.
 
 [01:05:00] Richard C. Hoagland:  
-She is winning in the polls because people are smart. Incredible. This is wondrously incredible, and it basically goes to my Jeffersonian streak, which is that most people, provided the right information, will make the right decision.
+She is winning in the polls because people are smart.
+
+[01:05:02] Art Bell:  
+Incredible.
+
+[01:05:03] Richard C. Hoagland:  
+This is wondrously incredible, and it basically goes to my Jeffersonian streak, which is that most people, provided the right information, will make the right decision.
 
 [01:05:12] Art Bell:  
 Well, this has not been the case in the past, though.
@@ -1316,7 +1346,13 @@ Wow.
 At this early stage in this set of observations, so what I am predicting in the paper is, look, you want to test this model. The model says that the luminosity, if they're hyperdimensionally derived, will have one key difference with any other explanation that no one has yet tested. The luminosities should change with time, both short-term changes, days, months, long-term changes, years, and because NASA and the guys that work for NASA believe that this stuff is cosmological, meaning it's kind of cast in concrete, it's on a huge geological time frame. Once they got the luminosities pegged down from the Voyager and the Pioneer missions, they never went back and looked. No one has looked at the infrared signatures, the outputs of these planets since the 1970s, because they think it's permanent on a geological timescale. They're constant. Our model says, no, boys and girls, they're not constant. Go look at the next week, next month, next year, and they will have changed. Now there's one mission-
 
 [01:26:19] Art Bell:  
-Richard. These changes in luminosity. Yep. Are these changes concurrent with the changes we were talking about earlier, volcanism, the weather changes, and all the rest of it? Is that what a planet goes through?
+Richard. These changes in luminosity.
+
+[01:26:23] Richard C. Hoagland:  
+Yep.
+
+[01:26:23] Art Bell:  
+Are these changes concurrent with the changes we were talking about earlier, volcanism, the weather changes, and all the rest of it? Is that what a planet goes through?
 
 [01:26:37] Richard C. Hoagland:  
 Yes. Short answer is yes.

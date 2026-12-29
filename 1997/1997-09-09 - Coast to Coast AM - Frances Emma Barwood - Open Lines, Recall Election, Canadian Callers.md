@@ -200,7 +200,13 @@ That might get me off the hook. I have been dreading it.
 Oh my!
 
 [00:31:04] Art Bell:  
-I know it's coming. I did it with my last book, you know. I did a an audio tape, and it's like reliving the whole thing again. And if they will do it, oh, I'll do. Listen, I'll call in the morning. Thank you.
+I know it's coming. I did it with my last book, you know. I did a an audio tape, and it's like reliving the whole thing again.
+
+[00:31:11] Caller 3 (Ann):  
+Uh-huh.
+
+[00:31:11] Art Bell:  
+And if they will do it, oh, I'll do. Listen, I'll call in the morning. Thank you.
 
 [00:31:16] Caller 3 (Ann):  
 Wonderful. Well, I'm enjoying your open lines tonight, and I've tried to get through many, many nights. As a matter of fact, I got through twice tonight, but the lady recording cut me off. You know, your party hasn't answered.
@@ -545,10 +551,22 @@ Now, what does that say about the mayor?
 Well, what's interesting is, you know, if you go back over this whole thing from the very beginning, including the zoning case, which is something that he worked on, I didn't, and then when we get to the most recent thing, which is the lights over Phoenix, and it was something that I asked about, and all he did was make fun of me and not want to answer any questions. It really makes you wonder, you know, where what his agenda was as far as running a candidate against me.
 
 [00:45:46] Art Bell:  
-Certainly does, doesn't it? So maybe in the next, will there be another council meeting between now and the next three months?
+Certainly does, doesn't it?
+
+[00:45:47] Frances Emma Barwood:  
+Yeah.
+
+[00:45:48] Art Bell:  
+So maybe in the next, will there be another council meeting between now and the next three months?
 
 [00:45:53] Frances Emma Barwood:  
-Well, oh yes. Maybe, as a matter of fact, tomorrow.
+Well, oh yes.
+
+[00:45:55] Art Bell:  
+Maybe you-
+
+[00:45:55] Frances Emma Barwood:  
+As a matter of fact, tomorrow.
 
 [00:45:56] Art Bell:  
 Tomorrow, maybe. Maybe tomorrow, you should go in, and when the question part comes up, when you can ask if you could possibly revisit the question of the lights over Phoenix.
@@ -647,7 +665,25 @@ Oh, I see. To replicate it, yes, I suppose there would be that, but I would thin
 There's a lot of small countries who really don't have a nuclear program.
 
 [00:53:18] Art Bell:  
-So you well, there's a profit motive. Now, you could turn around and resell it to some small country somewhere, Peru, for example. They'd probably like have a nuke. Oh, Castro! Now think what Castro would pay for a nuke. Boy, that's a wonderful thought, Anthony. Trouble is, we all know who he'd use it against. I don't know. I'm trying to give it some thought. There's got to be a use. There's 100 of them. It's reported out there. And we'll think of something. I appreciate your call, sir. Yep. I found this, so we'll be right back.
+So you well, there's a profit motive. Now, you could turn around and resell it to some small country somewhere.
+
+[00:53:26] Caller 8:  
+Mm-hmm.
+
+[00:53:27] Art Bell:  
+Peru, for example. They'd probably like to have a nuke. Oh, Castro!
+
+[00:53:32] Caller 8:  
+Oh.
+
+[00:53:32] Art Bell:  
+Now think what Castro would pay for a nuke.
+
+[00:53:35] Caller 8:  
+Boy, those are wonderful thoughts, aren't they?
+
+[00:53:37] Art Bell:  
+Mm-hmm. Trouble is, we all know who he'd use it against. I don't know. I'm trying to give it some thought. There's got to be a use. There's 100 of them. It's reported out there. And we'll think of something. I appreciate your call, sir. Yep. I found this, so we'll be right back.
 
 [00:54:21] Art Bell:  
 Jim in Las Vegas says, "Hey Art, why not use a Baylis Clockwork Generator on the Cassini Space Probe?" Well, Jim, the problem is the Baylis Clockwork Generator requires somebody to turn the crank. Now, I suppose you could send it out there and hope that as it wound down slowly, some six-fingered alien hand would come along and give it a good crank, but I wouldn't bet on that. On my international line, you're on the air. Good morning.
@@ -1148,7 +1184,19 @@ A big archipelago we have. Anyway, this golden spruce is a ja was a giant Sitka 
 Right.
 
 [01:36:44] Caller 16 (Bob):  
-A grandfather and the boy, and a boy fled the village. They were the only two survivors, and the boy looked back to take one last view at the village, and he turned into this tree, the golden spruce. And the myth is that he would be remembered by the last generation of people on Earth. Well, anyway, getting back to the modern day, this tree was cut down about a year ago by a chainsaw-wielding nut who actually really had to go through a lot of effort.
+A grandfather and the boy, and a boy fled the village. They were the only two survivors, and the boy looked back to take one last view at the village, and he turned into this tree, the golden spruce. And the myth is that he would be remembered by the last generation of people on Earth. Well, anyway, getting back to the modern day, this tree was cut down about a year ago
+
+[01:37:18] Art Bell:  
+Great.
+
+[01:37:18] Caller 16 (Bob):  
+By a chainsaw-wielding nut
+
+[01:37:20] Art Bell:  
+Great.
+
+[01:37:21] Caller 16 (Bob):  
+Who actually really had to go through a lot of effort.
 
 [01:37:25] Art Bell:  
 So you folks in Canada have your own problems.

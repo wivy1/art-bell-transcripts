@@ -70,7 +70,13 @@ Anyway, back to dreams. So there must be some good reason that we dream. Well, m
 Well, we know that most, all, almost all species of mammals dream, Art, and so the speculation is that there's a there's something going on with brain regeneration. You know, that it's a basic biological function that happens, and also we can see with animals if those that they have been able to hook up to electrodes and see what's going on in their brains a little bit when they're dreaming. The speculation is that they are rehearsing life strategies for animals. That is, procreation and hunting, nesting, those types of behaviors, because they have a similar brain activity as they do when they're creating a nest, when they're looking for a mate, when they're hunting. So it looks like they're dreaming about the important things in their life.
 
 [00:09:37] Art Bell:  
-I guess they are. My cats dream, and when they do, they run in their sleep and they meow. You know, like they're chasing something. Either one of the, maybe something of the, a cat of the opposite sex or a mouse. I mean, clearly they're having that dream. They're running like crazy.
+I guess they are. My cats dream, and when they do, they run in their sleep and they meow. You know, like they're chasing something.
+
+[00:09:44] Gillian Holloway:  
+Mm-hmm.
+
+[00:09:44] Art Bell:  
+Either one of the, maybe something of the, a cat of the opposite sex or a mouse. I mean, clearly they're having that dream. They're running like crazy.
 
 [00:09:55] Gillian Holloway:  
 Right, right. They are, and there are very if you, I mean, everyone has observed that there are very few things in nature that are just throwaways, and the dreaming activity is pronounced in mammals and in humans, and so we have to assume, as you said, that there's something productive intended here that has remained with us for good reason. So the psychological ideas about dreaming have been a more recent area of inquiry and understanding, but before that, the phenomenon of dreaming we assume is leading us and preparing us for what comes next. And in fact, in my research and collecting dreams from different age groups of people, it's very clear to me that there's a cluster effect that we dream about things that are coming up in the next couple of years. When your kids have not yet gone to school, they'll start dreaming about first grade before they go. And if you're pre-adolescent, you'll start dreaming about your first kiss before you have it. You're dreaming about the next big thing that's coming. So it certainly seems that there's a developmental preparation going on for us.
@@ -259,10 +265,22 @@ It's certainly not necessary to have an OBE to be lucid in a dream, but that is 
 Okay, I have a couple of questions for you about OBEs. Have you ever had one yourself?
 
 [00:22:19] Gillian Holloway:  
-Oh, absolutely! In fact, I've had a few throughout my life, and last year I checked out.
+Oh, absolutely! In fact,
+
+[00:22:21] Art Bell:  
+Okay, okay.
+
+[00:22:21] Gillian Holloway:  
+I've had a few throughout my life,
+
+[00:22:23] Art Bell:  
+Okay.
+
+[00:22:23] Gillian Holloway:  
+And last year I checked out.
 
 [00:22:26] Art Bell:  
-This is just one quick question, please. If you've had an OBE, I've never had one. I want one, but I've had really cool people lately on talking about OBEs, and one of them said something that I thought was really cool. He said he can walk right through buildings, he can walk through walls, he can walk through doors, and he added something that when he walks through solid objects in an OBE state, you can kind of feel a little bit more resistance or resistance as you move through them, and you can kind of feel the texture of them as you move through them. Does that sound familiar?
+All right. This is just one quick question, please. If you've had an OBE, I've never had one. I want one, but I've had really cool people lately on talking about OBEs, and one of them said something that I thought was really cool. He said he can walk right through buildings, he can walk through walls, he can walk through doors, and he added something that when he walks through solid objects in an OBE state, you can kind of feel a little bit more resistance or resistance as you move through them, and you can kind of feel the texture of them as you move through them. Does that sound familiar?
 
 [00:23:13] Gillian Holloway:  
 Oh yeah, that's exactly right. Yeah.
@@ -729,7 +747,13 @@ Actually, I am.
 Are you okay?
 
 [00:48:23] Art Bell:  
-I think. Well, I mean, okay. Another thing about dreams, of course, is that generally, yeah, you have a dream and you go that was something in the morning when you wake up, and then even though it was something, unless you, I don't know, have a discussion with somebody about it or write it down or in some way memorialize it almost on the spot. It fades into oblivion and is gone. Why?
+I think. Well, I mean, okay. Another thing about dreams, of course, is that generally, yeah, you have a dream and you go that was something in the morning when you wake up, and then even though it was something, unless you, I don't know, have a discussion with somebody about it or write it down or in some way memorialize it almost on the spot. It fades into oblivion and is gone.
+
+[00:48:50] Gillian Holloway:  
+Mm-hmm.
+
+[00:48:51] Art Bell:  
+Why?
 
 [00:48:52] Gillian Holloway:  
 Well, the memory, the state of dreaming is so different from waking consciousness when we're busy that as soon as we start getting busy, that dream fades away. Unless you're able to kind of remember it or go through it once, trace it back like a movie before you get up. If you can do that, then you're more likely to retain the whole thing.
@@ -741,7 +765,13 @@ Okay, is there value in remembering your dream?
 Well, you know, naturally, I think so. The more you remember them, for one thing, the more you remember them. That is the quickest way to become lucid in your dreams. Is if you remember them, and you're so familiar with your landscape that you can start to recognize it's dreamlike, and then you kind of catch on and have a lot more freedom that way. But also, when you remember your dreams frequently, you have access to all the other half of your own intellect, and it can give you an edge just in making decisions, in trusting your intuition, in having that sense of what's about to happen, that déjà vu moment.
 
 [00:50:10] Art Bell:  
-Okay, I'm going to push you a little bit here. I know that there are people who have dreams about the dead. You know, their dad, their mom, a lost partner, a child-hopefully not. But I mean, have dreams about the dead and conversing with the dead. In your opinion, are they actually speaking with these people?
+Okay, I'm going to push you a little bit here. I know that there are people who have dreams about the dead. You know, their dad, their mom, a lost partner, a child-hopefully not. But I mean, have dreams about the dead and conversing with the dead.
+
+[00:50:31] Gillian Holloway:  
+Mm-hmm.
+
+[00:50:33] Art Bell:  
+In your opinion, are they actually speaking with these people?
 
 [00:50:41] Gillian Holloway:  
 Well, visitation dreams or after death communication dreams are qualitatively very different from grief dreams, and so I believe that yes, those people who feel that they are connecting and making having a conversation with the dead, I've come to believe that they are.
@@ -1274,9 +1304,18 @@ And I asked the question: What exactly am I looking at? I wasn't asking anybody 
 Oh my!
 
 [01:28:47] Caller 5:  
-A lot of people. You get a lot of people that have these dreams about going to weird places because I've had about two or three of these my whole life, and they're always the same. There's always other people there, just like me, that just look like just like they're visiting.
+A lot of people. You get a lot of people that have these dreams about going to weird places because I've had about two or three of these my whole life,
 
-[01:29:02] Art Bell:  
+[01:28:56] Gillian Holloway:  
+Mm-hmm.
+
+[01:28:56] Caller 5:  
+And they're always the same. There's always other people there, just like me, that just look like just like they're visiting.
+
+[01:29:02] Gillian Holloway:  
+Mm-hmm.
+
+[01:29:03] Art Bell:  
 And they answer your questions.
 
 [01:29:07] Caller 5:  
@@ -1355,7 +1394,13 @@ Now I thought this was weird myself.
 So this was told to you like, a voice telling you this.
 
 [01:32:03] Caller 6 (Raymond):  
-It was like other people that were in the dream with me were telling me what it was that was going on, and it was really strange.
+It was like other people that were in the dream with me were telling me
+
+[01:32:07] Gillian Holloway:  
+Mm-hmm.
+
+[01:32:08] Caller 6 (Raymond):  
+what it was that was going on, and it was really strange.
 
 [01:32:13] Gillian Holloway:  
 Wow!
@@ -1507,8 +1552,8 @@ All right, can you hear me?
 [01:39:46] Art Bell:  
 Yeah, but you're kind of broken up.
 
-[01:39:50] Caller 8 (Mitch):  
-Hopefully it fixes itself. I was calling about my most recent lucid dream,
+[01:39:48] Caller 8 (Mitch):  
+All right. Hopefully it fixes itself. I was calling about my most recent lucid dream,
 
 [01:39:56] Art Bell:  
 Mitch. It's not going to fix itself. So I don't know what kind of mic you're on, but you need to change that. And absolutely, Mitch, change that profile picture. It's just not something people would answer. Let's go to the phones. Sorry about that, Mitch, but you were just sort of here and gone.
@@ -1895,7 +1940,19 @@ Right. He's gone now, but right. Yeah,
 Yeah.
 
 [02:01:24] Art Bell:  
-To me, it sounded like a terror dream or a nightmare, if you will, and then death, and then moving somewhere after death. That's what it sounded like to me. Maybe I've been doing this show too long, but you know he mentioned a wormhole, traveling through a wormhole. Yeah, that sounds kind of like an after death deal.
+To me, it sounded like a terror dream or a nightmare, if you will, and then death, and then moving somewhere after death. That's what it sounded like to me.
+
+[02:01:39] Gillian Holloway:  
+Yes. And-
+
+[02:01:39] Art Bell:  
+Maybe I've been doing this show too long, but you know he mentioned a wormhole, traveling through a wormhole.
+
+[02:01:45] Gillian Holloway:  
+Mm-hmm. Mm-hmm. Yeah.
+
+[02:01:46] Art Bell:  
+So that sounds kind of like an after death deal.
 
 [02:01:50] Gillian Holloway:  
 Yeah, it did. It does for all intents and purposes exactly a near-death experience with the accompanying kind of upliftment that people sometimes report.
@@ -1951,7 +2008,13 @@ Joel Hodgson, creator of cult television classic Mystery Science Theater 3000, d
 With regard to that last commercial, straight edge screwdrivers don't bother me a bit. Terrified of Phillips, though, they've got kind of a otherworldly tip to them, right? Just kidding.
 
 [02:07:10] Art Bell:  
-All right, Doctor, welcome back. And my guest is, so that you all know, Doctor Gillian Holloway. We're talking about dreams, and there is a type of dream I have that is really annoying, Doctor, and it is annoying. In other words, I wake up usually having to use the restroom, right? And I wake up from the dream and I say, "That was annoying. That was frustrating." I, that dream really. There's a word for it that I don't want to use. It was awful. In other words, I had to work. I was trying to attain some goal that I couldn't attain, and I was just frustrated as hell. And then I woke up and I said, "I'm not going for that one again." And when I came back to bed, I did what you suggested: turned over the other way, had a restful night for the rest of the night. That's happened to me quite a number of times. Is that normal?
+All right, Doctor, welcome back. And my guest is, so that you all know, Doctor Gillian Holloway. We're talking about dreams, and there is a type of dream I have that is really annoying, Doctor, and it is annoying. In other words, I wake up usually having to use the restroom, right? And I wake up from the dream and I say, "That was annoying. That was frustrating." I, that dream really. There's a word for it that I don't want to use. It was awful. In other words, I had to work. I was trying to attain some goal that I couldn't attain, and I was just frustrated as hell. And then I woke up and I said, "I'm not going for that one again." And when I came back to bed, I did what you suggested: turned over the other way, had a restful night for the rest of the night.
+
+[02:08:01] Gillian Holloway:  
+Mm-hmm.
+
+[02:08:02] Art Bell:  
+That's happened to me quite a number of times. Is that normal?
 
 [02:08:07] Gillian Holloway:  
 Yeah, actually, it is. I mean, what you're bringing up is one of the secrets to dream re-entry, which is going back into the same dream or dream avoidance, or you want to go into a completely other one.

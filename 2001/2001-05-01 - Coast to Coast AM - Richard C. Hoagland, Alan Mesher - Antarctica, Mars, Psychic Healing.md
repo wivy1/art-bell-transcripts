@@ -1784,7 +1784,13 @@ Well, I don't know. Do I need both?
 Well, you might enjoy them.
 
 [01:52:36] Art Bell:  
-All right. All right. Yeah. Sure. Send them along. I'll try it. I'm trying anything. You say here that there is a relationship between sexuality and identity.
+All right.
+
+[01:52:37] Alan Mesher:  
+Yeah.
+
+[01:52:37] Art Bell:  
+All right. Yeah. Sure. Send them along. I'll try it. I'm trying anything. You say here that there is a relationship between sexuality and identity.
 
 [01:52:45] Alan Mesher:  
 Yeah, there sure is. There sure is. And what I've noticed in a number of clients, and the way I've come to this conclusion is by the work I've done with people. You know, when you see the same thing occurring many times, they go, "Aha!" And the relationship between sexuality and identity is simply this: with a lot of people who do not know who they are, who you would put in the category of lost souls.
@@ -1970,7 +1976,19 @@ Yes.
 And as those sounds get- come on, first it seems sort of funny to do it, but as you get into it and as all that material comes up, all of a sudden it has a life of its own, and you'll find yourself making sounds you never heard before and saying things you can't believe you said. And your body might be moving and shaking and twisting and kicking, and you might be perspiring and getting very hot or very cold or shaking. All sorts of phenomena will occur as this energy is cleared, and that's generally what will happen when I work with somebody over the phone. We'll get into these spaces.
 
 [02:02:24] Art Bell:  
-All right, whether you're over the phone or in person, Alan. Yeah. And you release this negative energy. Where does this energy go?
+All right, whether you're over the phone or in person, Alan.
+
+[02:02:28] Alan Mesher:  
+Yeah.
+
+[02:02:28] Art Bell:  
+And you release this negative energy.
+
+[02:02:30] Alan Mesher:  
+Mm-hmm.
+
+[02:02:30] Art Bell:  
+Where does this energy go?
 
 [02:02:32] Alan Mesher:  
 It's just dissolved. It gets dissolved and it's gone.

@@ -1925,13 +1925,25 @@ What's that?
 Getting a little long in the tooth.
 
 [02:29:21] Caller 11 (The Shadow):  
-Yeah, I just missing one in the front actually. Oh. Anyway, I agree with Bob Larson. In fact, I wanted to call you up and say the same things that Bob Larson. I believe exactly, you know, that a lot of this stuff about the UFOs and stuff.
+Yeah, I just missing one in the front actually.
+
+[02:29:25] Art Bell:  
+Oh.
+
+[02:29:26] Caller 11 (The Shadow):  
+Anyway, I agree with Bob Larson. In fact, I wanted to call you up and say the same things that Bob Larson. I believe exactly, you know, that a lot of this stuff about the UFOs and stuff.
 
 [02:29:35] Art Bell:  
 Yes.
 
 [02:29:36] Caller 11 (The Shadow):  
-He said are demons. Demons. Exactly. In fact, I would actually tell you one of the worst things you could do if you ever.
+He said are demon-
+
+[02:29:38] Art Bell:  
+Demons.
+
+[02:29:39] Caller 11 (The Shadow):  
+Exactly. In fact, I would actually tell you one of the worst things you could do if you ever.
 
 [02:29:42] Art Bell:  
 The only problem with that theory is, and just listen very carefully that if and I said this to someone the other night. If these are demons, then one should be able to observe the usual. Oh, I don't know, triangle, saucer, little green guys, little gray guys, little guys of all sorts from all sorts of places, and simply say, in the name of the Lord Jesus Christ, be gone, and they should be gone as Bob Larson is able to cast out demons. But it just doesn't seem to work that way, does it? Now, if you can't cast them away in that same manner, then why can we not imagine that there are both, that there are demons of the type Reverend Larson deals with, and there and other exorcists, and that there are also visitors from elsewhere. They would not so easily be cast away, would they? They might not even know whose name you're using. West of the Rockies, you're on the air. No, now you're on the air. Hello.

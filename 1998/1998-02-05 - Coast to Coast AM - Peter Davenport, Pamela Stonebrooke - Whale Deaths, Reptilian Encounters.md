@@ -733,6 +733,9 @@ But I would presume that when you described for the person who did this, very go
 [01:05:16] Pamela Stonebrooke:  
 Now, it reminded me of a tattooed being,
 
+[01:05:22] Art Bell:  
+So, so-
+
 [01:05:22] Pamela Stonebrooke:  
 Totally tattooed with a snake type, you know.
 
@@ -914,10 +917,16 @@ Well, it was very aggressive, and I believe that I was in a lot of fear because 
 I'm looking at this guy, and I wouldn't conclude I wouldn't die if I tangled with him.
 
 [01:13:22] Pamela Stonebrooke:  
-Well, the thing is, like I say, I didn't get that sort of telepathic communication from the greys. It was cold. It was clinical, and
+Well, the thing is, like I say, I didn't get that sort of telepathic communication from the greys. It was cold. It was clinical, and the-
 
 [01:13:32] Art Bell:  
-So that was really more frightening than this because at least here you were getting some sort of mental emotional connection.
+And so that was really more frightening than this
+
+[01:13:34] Pamela Stonebrooke:  
+Absolutely.
+
+[01:13:35] Art Bell:  
+Because at least here you were getting some sort of mental emotional connection.
 
 [01:13:39] Pamela Stonebrooke:  
 Exactly, and I was having severe physical symptoms from some of the procedural stuff that was going on with the greys. So this was at least pleasurable, and I decided in the middle of the sex act to get out of fear. I mean, that's what I had been teaching myself for a year and a half anyway with these experiences. I have to stay out of fear. I've got to conquer that, otherwise I'm not centered enough to deal with it.
@@ -1925,7 +1934,13 @@ Very small town. My, I have a question. After I just want to say, oh, our small 
 In South Carolina?
 
 [01:53:41] Caller 3:  
-Yes, sir. It wasn't. I've never heard. I turned into the radio station night and heard this, and I hadn't heard anything about it, you know since. I hadn't heard anything about anywhere else. I thought it was just you know.
+Yes, sir.
+
+[01:53:42] Art Bell:  
+Sure.
+
+[01:53:42] Caller 3:  
+It wasn't. I've never heard. I turned into the radio station night and heard this, and I hadn't heard anything about it, you know since. I hadn't heard anything about anywhere else. I thought it was just you know.
 
 [01:53:52] Art Bell:  
 Oh no! Look, we're used to this. We open the lines. Last time we did it a year ago, we got the same kind of thing. Pamela, there's another reptilian sighting for you.
@@ -2510,7 +2525,13 @@ Yes,
 Yes, ma'am. I'd had a tail.
 
 [02:13:58] Pamela Stonebrooke:  
-We've seen that many times, like in the Inquirer and things like that. You know, when I did your show last time, I got an email from a woman in Brazil who's a head of a UFO research group there, and she was totally fascinated because she said that there are so many reports of reptilian interactions in Brazil. I mean, that's one of the things I'd like to do with the advance of my book is possibly go there and interview with her because I know there are accounts outside of the United States where people aren't so afraid to talk about this, you know, where sensuality is celebrated and sexuality is celebrated, and not manipulated and repressed as it is in our society.
+We've seen that many times, like in the Inquirer and things like that. You know, when I did your show last time, I got an email from a woman in Brazil who's a head of a UFO research group there,
+
+[02:14:10] Art Bell:  
+Yeah.
+
+[02:14:10] Pamela Stonebrooke:  
+And she was totally fascinated because she said that there are so many reports of reptilian interactions in Brazil. I mean, that's one of the things I'd like to do with the advance of my book is possibly go there and interview with her because I know there are accounts outside of the United States where people aren't so afraid to talk about this, you know, where sensuality is celebrated and sexuality is celebrated, and not manipulated and repressed as it is in our society.
 
 [02:14:38] Art Bell:  
 We are a very Victorian society, aren't we?

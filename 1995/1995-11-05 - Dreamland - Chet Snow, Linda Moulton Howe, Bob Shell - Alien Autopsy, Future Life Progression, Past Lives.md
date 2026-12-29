@@ -84,10 +84,10 @@ Okay, that really is important, Linda.
 Yes.
 
 [00:06:25] Art Bell:  
-For people to understand, because you know Doug and Dave were only the beginning, and I'm sure that some crop circles have been created by Doug and Dave wannabes. But
+For people to understand, because you know Doug and Dave were only the beginning, and I'm sure that some crop circles have been created by Doug and Dave wannabes.
 
 [00:06:35] Linda Moulton Howe:  
-Certainly not all of them, and not worldwide.
+But certainly not all of them, and not worldwide.
 
 [00:06:38] Art Bell:  
 And not and not with these biological changes.
@@ -494,7 +494,13 @@ Well,
 And these are having a very distinct effect even on our climate. Even as I sit here - oh no, it's true. It's true. We need to be prepared for a very cold winter across the northern part of the United States this year.
 
 [00:42:13] Art Bell:  
-The number of hurricanes this year, Gordon forecasts those. Gordon, unfortunately, from my way of thinking, is hitting it right on the money, disturbingly on the money. The eruption or threatened, excuse me, threatened eruption of Etna, for example, and Vesuvius, for example. I saw CBS report on Vesuvius
+The number of hurricanes this year, Gordon forecasts those. Gordon, unfortunately, from my way of thinking, is hitting it right on the money, disturbingly on the money. The eruption or threatened, excuse me, threatened eruption of Etna, for example, and Vesuvius, for example.
+
+[00:42:32] Chet Snow:  
+That's right.
+
+[00:42:32] Art Bell:  
+I saw CBS report on Vesuvius
 
 [00:42:35] Chet Snow:  
 That there's new earth tremors around Vesuvius, and that is very, very important because in the sequence of events, if Vesuvius goes before there's significant earthquakes in Japan. It will mean almost like a jump start, and I would think that that's even more serious than the worst case scenarios that I have seen with people. That normally the sequence begins with India, interestingly enough, goes through Japan, almost ricochets around the world toward Vesuvius and then Martinique, and then North America, and particularly the upper northwest coast of America and the Los Angeles area. Those two places, Washington State and Los Angeles.
@@ -562,7 +568,13 @@ And we all know that this random violence thing is increasing, just as the time 
 You just spent a lot of time in France. Here in America, increasing does not do justice to what's going on. I mean, it's just flat out of control. What's going on in Europe, Doctor?
 
 [00:48:08] Chet Snow:  
-Well, I hate to tell you this, but the things that we see in America now - I've just been back a couple weeks, so it's hard to get a real handle on it. But here, I'm near Washington, D.C., where you'd think, my God, it would be awful. There are more violent acts of social disruption taking place weekly in the country of France that I've seen over the last six months than anything in this country going on. They're on the brink of a civil war within their own society, having a lot of it having to do with civil rights problems and massive unemployment. They have 11 to 12% to 15% unemployment.
+Well, I hate to tell you this, but the things that we see in America now - I've just been back a couple weeks, so it's hard to get a real handle on it. But here, I'm near Washington, D.C., where you'd think, my God, it would be awful. There are more violent acts of social disruption taking place weekly in the country of France that I've seen over the last six months than anything in this country going on.
+
+[00:48:33] Art Bell:  
+All right.
+
+[00:48:33] Chet Snow:  
+They're on the brink of a civil war within their own society, having a lot of it having to do with civil rights problems and massive unemployment. They have 11 to 12% to 15% unemployment.
 
 [00:48:45] Art Bell:  
 All right, doctor, hold on just a moment. We'll be right back to you. And you know, I've heard rumblings of civil war following the assassination of Rabin in Israel. And that was an interesting answer. I am a keen observer of what's going on in this country. I flipped on the local news before I came in to the show tonight, and it was a triple murder, I think, and a double murder, and another murder. It's like they had the murder stories just lined up. People blazing away at each other and killing each other in the city adjacent to me in Las Vegas. And Las Vegas is no different than any other city. Look around you, folks. It definitely is quickening.
@@ -592,13 +604,13 @@ It will be a transition, Art. Very important distinction. Well, these are these.
 You're saying that that's an important point. At one point, Christianity embraced the idea of rebirth, correct?
 
 [00:52:01] Chet Snow:  
-Human rebirth.
+Human rebirth. That's right.
 
 [00:52:02] Art Bell:  
-Human rebirth,
+Human rebirth.
 
 [00:52:03] Chet Snow:  
-Not transmigration, not going into animals or anything.
+Not, not transmigration, not going into animals or anything.
 
 [00:52:06] Art Bell:  
 Human rebirth. When was that specifically written out of Christianity?

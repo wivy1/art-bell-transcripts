@@ -636,7 +636,13 @@ Oh.
 In a few minutes here, you'll get to see this shot if I can get it up there. Do if I can do the next thing I need to do, which is to get out of this file.
 
 [00:52:41] Art Bell:  
-All right, I'm going to tell everybody the World Wide Web page again how to get there. Blah blah blah, and then you're going to tell them what's up there. Yep. It is `www.artbell.com` on the web. Go up there because a lot of what we're going to talk about this morning are talking about is there to be viewed. The press release, the New York-
+All right, I'm going to tell everybody the World Wide Web page again how to get there. Blah blah blah, and then you're going to tell them what's up there.
+
+[00:52:48] Richard C. Hoagland:  
+Yep.
+
+[00:52:49] Art Bell:  
+It is `www.artbell.com` on the web. Go up there because a lot of what we're going to talk about this morning are talking about is there to be viewed. The press release, the New York-
 
 [00:52:59] Richard C. Hoagland:  
 Releases. There are three of them that we've released on three successive days.
@@ -2169,7 +2175,13 @@ All right, this caller has something else, sir.
 Okay, the last two things are really quick here. One of the preeminent people in physics today, being Stephen Hawking, I would like to know if anyone has gotten him any information on your hyperdimensional physics, because I think he could probably really do a great deal in this, knowing his interests. And finally, I recall on the news, and I had another friend that remembered this. The day that the Russian Mars satellite came up missing, they had a picture of the last thing the Russian Mars satellite saw, and it was an object coming toward it. Now, I don't recall exactly what it was, but I recall the news person saying that it was a cylindrical object about a mile long. Now, that could be given the you know being in space, hard to tell things. And I'm wondering if you happen to remember that.
 
 [02:26:48] Art Bell:  
-All right, I do. Yes. What do you recall of the description of the object, Richard?
+All right, I do.
+
+[02:26:48] Richard C. Hoagland:  
+Vividly. Vividly.
+
+[02:26:50] Art Bell:  
+Yes. What do you recall of the description of the object, Richard?
 
 [02:26:54] Richard C. Hoagland:  
 Well, all right. The actual object is not what it was claimed to be. The this just gets complicated. If you're trying to keep something secret, Arthur, in the world we live in now, it's very hard to keep secret.

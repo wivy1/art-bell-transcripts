@@ -94,7 +94,7 @@ Yeah.
 But the commercials. But the commercials come in loud and clear.
 
 [00:25:24] Caller 1 (Ben):  
-Yeah, I know. I know. Just when you were talking about one of the volcano things and you said this just ended and then it fades out. I'm like,
+Yeah, I know. I know. Just when you were talking about one of the volcano things and you said "This just in," and then it fades out. I'm like,
 
 [00:25:31] Art Bell:  
 Right? That's exactly right.
@@ -2067,7 +2067,13 @@ This is Bill from Little Rock, Arkansas.
 Hello, Bill.
 
 [01:35:24] Caller 27 (Bill):  
-And I'm calling. It was just very interesting that you were talking about amateur radio just now. I'm here. I was calling to suggest that anyone interested in amateur radio that the field day exercise was coming up this weekend.
+And I'm calling. It was just very interesting that you were talking about amateur radio just now.
+
+[01:35:30] Art Bell:  
+I'm a ham.
+
+[01:35:30] Caller 27 (Bill):  
+I was calling to suggest that anyone interested in amateur radio that the field day exercise was coming up this weekend.
 
 [01:35:37] Art Bell:  
 Right.
@@ -2505,7 +2511,19 @@ You sound like Major Dames. You know the guest I had on last week?
 I didn't listen last week.
 
 [01:45:58] Art Bell:  
-You didn't listen. No. I see. Well, maybe you remotely heard it. That's exactly what he was saying-that our immune, Yes, that our immune systems are breaking down due to the ozone problem.
+You didn't listen.
+
+[01:46:00] Caller 34:  
+No.
+
+[01:46:00] Art Bell:  
+I see. Well, maybe you remotely heard it. That's exactly what he was saying-that our immune-
+
+[01:46:07] Caller 34:  
+Really?
+
+[01:46:08] Art Bell:  
+Yes, that our immune systems are breaking down due to the ozone problem.
 
 [01:46:11] Caller 34:  
 Oh boy! I'm glad somebody is saying it because I thought that for a long time. I was diagnosed maybe about five years ago with it.
@@ -3607,8 +3625,14 @@ Something like this.
 [02:24:40] Caller 83 (Sandman):  
 Something like that. Yeah, that'd be cool.
 
-[02:24:42] Art Bell:  
-Thanks. You bet. See you later. Yeah, that's it. I've always I've taken that tack. You know, I mean, the more you deny something, the more people say, "That's you. You're a one-worlder. You're in the Triilateral Commission, aren't you? Council on Foreign Relations. We know you sit there. You're a Mason. You're CIA. You're the devil." Don't deny it. I mean, it stops them cold. You know, if they think you're the devil, let them think you're the devil. West of the Rockies, you're on the air.
+[02:24:44] Art Bell:  
+Thanks.
+
+[02:24:45] Caller 83 (Sandman):  
+You bet.
+
+[02:24:46] Art Bell:  
+See you later. Yeah, that's it. I've always I've taken that tack. You know, I mean, the more you deny something, the more people say, "That's you. You're a one-worlder. You're in the Triilateral Commission, aren't you? Council on Foreign Relations. We know you sit there. You're a Mason. You're CIA. You're the devil." Don't deny it. I mean, it stops them cold. You know, if they think you're the devil, let them think you're the devil. West of the Rockies, you're on the air.
 
 [02:25:20] Caller 84 (Barbara):  
 Hi, Art. This is Barbara in Surprise, Arizona, the other part of the desert. Happy, happy birthday, love your show.
@@ -3860,7 +3884,19 @@ Yes.
 Can you do that laugh in a really high voice as well as a low one?
 
 [02:30:55] Art Bell:  
-You would, you would be very surprised what I can do. I can go absolutely crazy, absolutely crazy. Or I can go the other direction. I can go in any direction I want. I can go absolutely nuts. oh. Does that does that help you? A little bit. West of the Rockies, you're on the air.
+You would, you would be very surprised what I can do. I can go absolutely crazy, absolutely crazy. Or I can go the other direction. I can go in any direction I want. I can go absolutely nuts. I can go higher and higher and higher.
+
+[02:31:09] Caller 107 (Dave):  
+Uh-oh.
+
+[02:31:11] Art Bell:  
+Does that does that help you?
+
+[02:31:12] Caller 107 (Dave):  
+A little bit.
+
+[02:31:14] Art Bell:  
+West of the Rockies, you're on the air.
 
 [02:31:15] Caller 108:  
 Oh, how would you like to get Nader on your show as a guest?

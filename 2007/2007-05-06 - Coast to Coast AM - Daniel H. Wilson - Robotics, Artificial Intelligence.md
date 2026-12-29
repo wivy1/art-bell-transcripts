@@ -706,11 +706,11 @@ Then what do you use for sensors then? If you can't do that?
 [01:10:37] Daniel H. Wilson:  
 Well, you use passive sensors like cameras and microphones, but you can't use any active illumination with your cameras. So, you know, you might actually just have a spotlight next to a camera normally, you know, for visible light, or you might have an IR light source, you know, with an IR camera.
 
-[01:10:56] Art Bell:  
-Sure.
+[01:10:55] Art Bell:  
+Sure. Sure.
 
 [01:10:56] Daniel H. Wilson:  
-Sure. So yeah, just cameras and microphones. It's pretty much what we had to deal with, which makes it pretty tough at night.
+So, so yeah, just cameras and microphones. It's pretty much what we had to deal with, which makes it pretty tough at night.
 
 [01:11:03] Art Bell:  
 And you did it.
@@ -1030,7 +1030,13 @@ So yeah, this is already all of this is going together. What's really interestin
 Sure. Sure.
 
 [01:35:50] Daniel H. Wilson:  
-And so that means figuring out who the people are, and that means that can mean some face recognition stuff going on. So, these cars are really, really aware of their local area, and they have to be.
+And so that means figuring out who the people are, and that means that can mean some face recognition stuff going on.
+
+[01:35:59] Art Bell:  
+Hmm.
+
+[01:35:59] Daniel H. Wilson:  
+So, these cars are really, really aware of their local area, and they have to be.
 
 [01:36:05] Art Bell:  
 By the way, I haven't tested it, and I should. I wonder if my camera would recognize the head of a human turned away from it, or only one turned toward it.
@@ -1151,7 +1157,13 @@ Transatlantic flight.
 Exactly right. Go to the poles, things like that, and you know I'm happy to see that people are getting are being optimistic about the technology.
 
 [01:48:52] Art Bell:  
-Well, I have a friend who is orbiting satellites privately right now, and plans eventually to have a well a space station in which we can all perhaps take a vacation one day. I mean, he's actually working on that.
+Well, I have a friend who is orbiting satellites privately right now, and plans eventually to have a well a space station in which we can all perhaps take a vacation one day.
+
+[01:49:09] Daniel H. Wilson:  
+Hmm, this is-
+
+[01:49:09] Art Bell:  
+I mean, he's actually working on that.
 
 [01:49:11] Daniel H. Wilson:  
 Your friend doesn't work for Bigelow Aerospace, does he?
@@ -1159,8 +1171,8 @@ Your friend doesn't work for Bigelow Aerospace, does he?
 [01:49:14] Art Bell:  
 My friend is Mr. Bigelow. Yes.
 
-[01:49:16] Daniel H. Wilson:  
-Yeah. So this is something that I've kind of caught onto a little bit. So the X Prize was offered to anybody who could take a ship up about 70 miles and do it again and hang out there for a little while. And if you look at that, what you see is that when you get to 70 miles, two things happen. You can see the curvature of the Earth, which is really beautiful, and it reminds you that you know it's not flat; it's finite. You know, you remember how the huge impact that the first image of Earth from space had on the public consciousness.
+[01:49:15] Daniel H. Wilson:  
+Or she? Yeah. So this is something that I've kind of caught onto a little bit. So the X Prize was offered to anybody who could take a ship up about 70 miles and do it again and hang out there for a little while. And if you look at that, what you see is that when you get to 70 miles, two things happen. You can see the curvature of the Earth, which is really beautiful, and it reminds you that you know it's not flat; it's finite. You know, you remember how the huge impact that the first image of Earth from space had on the public consciousness.
 
 [01:49:48] Art Bell:  
 Tremendous.

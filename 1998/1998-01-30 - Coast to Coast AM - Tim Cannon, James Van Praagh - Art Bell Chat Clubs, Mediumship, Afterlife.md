@@ -1634,7 +1634,13 @@ Okay. Okay.
 That's what happens.
 
 [01:29:08] Caller 4 (Paul):  
-Yeah, that makes plenty of sense. Also, I want to just tell you about a certain few things that happened to me that I really haven't been able to talk to many people about because they obviously don't understand them. But you're talking about being more openly, psychically or spiritually, and having entities all of a sudden like coming over and wanting to play, to steal energy or whatever that may be for the lower forms. Yeah. Yes.
+Yeah, that makes plenty of sense. Also, I want to just tell you about a certain few things that happened to me that I really haven't been able to talk to many people about because they obviously don't understand them. But you're talking about being more openly, psychically or spiritually, and having entities all of a sudden like coming over and wanting to play, to steal energy or whatever that may be for-
+
+[01:29:37] Art Bell:  
+The lower forms, yeah.
+
+[01:29:38] Caller 4 (Paul):  
+Yes.
 
 [01:29:39] James Van Praagh:  
 Definitely. Mischievous, of course. Unevolved.
@@ -2087,7 +2093,7 @@ Sure, because we become conditioned to this world, this earth world, and then we
 So then maybe when a lot of people get older and begin to slip into a state that we almost might regard as so almost catatonic or off into a different world or maybe diagnosed as schizophrenic or who knows you know at the end of life the way people get diagnosed they may not necessarily be exactly in that condition they simply are listening and speaking and hearing and seeing elsewhere.
 
 [01:46:58] James Van Praagh:  
-That's right. That's right. In many cases they would be. Yep. I would always say that. I agree with you.
+That's right. That's right. In many cases they would be. Yep. I would always say that. Mm-hmm. I agree with you.
 
 [01:47:04] Art Bell:  
 Wow. Oh, all right. West of the Rockies, you're on the air with James Van Praagh. Hello.
@@ -2318,7 +2324,13 @@ Has God revealed to me my
 Purpose or your goal in this life?
 
 [01:55:49] James Van Praagh:  
-Definitely. Yes. It's what I'm doing. I believe I came back here. My mission here was to help heal people, and that's what I'm doing. And I'm living God's work by doing what I'm doing. You know, I'm an instrument of God. I believe.
+Definitely. Yes. It's what I'm doing. I believe I came back here. My mission here-
+
+[01:55:54] Caller 12:  
+Uh-huh.
+
+[01:55:54] James Van Praagh:  
+-was to help heal people, and that's what I'm doing. And I'm living God's work by doing what I'm doing. You know, I'm an instrument of God. I believe.
 
 [01:56:02] Caller 12:  
 Are you feeding them or are you teaching them how to fish?
@@ -2482,8 +2494,11 @@ But isn't that a little, to a certain extent, a little nihilist to think that by
 [02:03:46] James Van Praagh:  
 Oh no, love means everything here.
 
-[02:03:47] Caller 14 (Dave):  
-Oh. Oh yeah, here, here, but I mean in the grand scale of everything, the love that you have for this one particular person this time around may not mean anything in the grand scale.
+[02:03:47] Art Bell:  
+Oh.
+
+[02:03:48] Caller 14 (Dave):  
+Oh yeah, here, here, but I mean in the grand scale of everything, the love that you have for this one particular person this time around may not mean anything in the grand scale.
 
 [02:03:57] James Van Praagh:  
 Oh, of course it does. I'm sure it teaches you more about loving yourself.

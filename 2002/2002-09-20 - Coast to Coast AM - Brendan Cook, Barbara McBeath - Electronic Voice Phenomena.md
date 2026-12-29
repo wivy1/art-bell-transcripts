@@ -230,7 +230,13 @@ I've been listening to your show for the past year now. I got tuned into your sh
 It is somewhat diverse.
 
 [00:26:02] Caller 4 (Andy):  
-And see, the reason why I was looking for an old movie, Bigfoot movie, one time, and I got, you know, through your show, I've got to Robert Morgan's website, and now I got to where I'm pretty good friends with him.
+And see, the reason why I was looking for an old movie, Bigfoot movie, one time, and I got, you know, through your show, I've got to Robert Morgan's website, and
+
+[00:26:14] Art Bell:  
+Oh yes.
+
+[00:26:14] Caller 4 (Andy):  
+now I got to where I'm pretty good friends with him.
 
 [00:26:16] Art Bell:  
 Oh yes.
@@ -1178,7 +1184,13 @@ You don't need to.
 Oh boy! All right, number 4.
 
 [01:15:19] Brendan Cook:  
-All right. Well, this one, I was with the homeowner, and we were up in his bedroom, which is another place where he said he's seen the child. And he had one of his son's toys because he knows that the ghost child seemed to like to play with his son's toys. And so he set the toy on the ground, and you'll hear him say, "Here, buddy."
+All right. Well, this one, I was with the homeowner, and we were up in his bedroom, which is another place where he said he's seen the child.
+
+[01:15:28] Art Bell:  
+Mm-hmm.
+
+[01:15:29] Brendan Cook:  
+And he had one of his son's toys because he knows that the ghost child seemed to like to play with his son's toys. And so he set the toy on the ground, and you'll hear him say, "Here, buddy."
 
 [01:15:41] Art Bell:  
 That would be the homeowner saying.

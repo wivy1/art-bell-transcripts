@@ -935,7 +935,13 @@ No kidding.
 Yeah. So that's an example of a combination of theatrical film and documentary that basically came out of the blue and has been a wild success. I mean, and who would have thought that a movie that's trying to portray the meaning of quantum mechanics would be a big success?
 
 [00:59:01] Art Bell:  
-Who would have thought? Yeah. Now that there are these additional years under the belt of the project itself, is it beginning to gather enough evidence so that more academics are going, "I guess we better take a look at this"?
+Who would have thought?
+
+[00:59:03] Dean Radin:  
+Yeah.
+
+[00:59:03] Art Bell:  
+Yeah. Now that there are these additional years under the belt of the project itself, is it beginning to gather enough evidence so that more academics are going, "I guess we better take a look at this"?
 
 [00:59:20] Dean Radin:  
 I wouldn't say that the Global Consciousness Project alone has done that.

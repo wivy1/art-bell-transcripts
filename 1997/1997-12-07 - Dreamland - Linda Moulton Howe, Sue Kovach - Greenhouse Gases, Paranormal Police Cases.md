@@ -815,7 +815,19 @@ Okay. Immediately, I point my weapon at him. Okay. You know, and I tell him to f
 Understood.
 
 [01:04:25] Caller 2:  
-So I fired off two rounds to the door, which through the police academy, well, they'll tell you never to fire through anything at somebody because you don't know what it's going to hit or where it's going to go. And I realized what I did, and I was in a state of panic. I opened the door, you know, and the bullets had went. Both bullets had went clean through the door. Okay, we shoot very hot rounds, +P+ rounds.
+So I fired off two rounds to the door, which through the police academy, well, they'll tell you never to fire through anything at somebody because you don't know what it's going to hit or where it's going to go.
+
+[01:04:34] Art Bell:  
+Right.
+
+[01:04:36] Caller 2:  
+And I realized what I did, and I was in a state of panic. I opened the door, you know, and the bullet had went- Both bullets had went clean through the door. Okay, we shoot very hot rounds,
+
+[01:04:46] Art Bell:  
+Right.
+
+[01:04:46] Caller 2:  
++P+ rounds.
 
 [01:04:47] Art Bell:  
 Right.

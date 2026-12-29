@@ -955,7 +955,13 @@ Oh, I agree too.
 Good.
 
 [01:10:04] Caller 12 (Mike):  
-I just, I kind of think that the whole system, though, is... In the last 20 years, it's been stacked against people in general. And I hate to say it's been aimed at the middle class to kind of tone us back, so we don't have a voice anymore. I think they've taken too many liberties with.
+I just, I kind of think that the whole system, though, is... In the last 20 years, it's been stacked against people in general.
+
+[01:10:15] Art Bell:  
+Uh-huh.
+
+[01:10:15] Caller 12 (Mike):  
+And I hate to say it's been aimed at the middle class to kind of tone us back, so we don't have a voice anymore. I think they've taken too many liberties with.
 
 [01:10:27] Art Bell:  
 Okay, so do you have this famous anger, sir? I mean, would you, or maybe your wife? Your wife angry?
@@ -1071,8 +1077,8 @@ Okay, so somebody named Crypto Lord ought to have a an opinion on Apple and the 
 [01:14:53] Caller 13 (Crypto Lord):  
 Yeah, you know, it's kind of hard to say about that. I kind of think that Apple should stick by their guns on it and not you know give up the code or anything.
 
-[01:15:07] Art Bell:  
-I am in agreement with that. I figure somebody named Crypto Lord is like really, really into the internet and tech stuff like that, right?
+[01:15:06] Art Bell:  
+Mm-hmm. I am in agreement with that. I figure somebody named Crypto Lord is like really, really into the internet and tech stuff like that, right?
 
 [01:15:17] Caller 13 (Crypto Lord):  
 Yeah, remember I emailed you that time about Windows 10. In fact, I've got a good story about Windows 10 for you. Have you ever did you put 10 on your computers yet?
@@ -1185,7 +1191,19 @@ Yeah, I have, and I'm a bit disturbed by it because it says that like the Metrop
 Yes.
 
 [01:21:31] Caller 14 (Johnny Webb):  
-And the other thing I wanted to talk to you about was the drones, Art. You know, you talked about getting a new drone and some quite good ones on the phone. But you mentioned Area 6, or you know, part of the Area 51. And my understanding is that's a DARPA Department of Advanced Research Program Agency, and it's a drone base. But what concerns me?
+And the other thing I wanted to talk to you about was the drones, Art. You know, you talked about getting a new drone.
+
+[01:21:37] Art Bell:  
+I did.
+
+[01:21:37] Caller 14 (Johnny Webb):  
+And there's some quite good ones on the phone.
+
+[01:21:39] Art Bell:  
+Oh yes.
+
+[01:21:39] Caller 14 (Johnny Webb):  
+But you mentioned Area 6, or you know, part of the Area 51. And my understanding is that's a DARPA Department of Advanced Research Program Agency, and it's a drone base. But what concerns me?
 
 [01:21:50] Art Bell:  
 Well, why would they put it right in the middle of the air? You know, where we exploded the atomic bombs, did all the testing.

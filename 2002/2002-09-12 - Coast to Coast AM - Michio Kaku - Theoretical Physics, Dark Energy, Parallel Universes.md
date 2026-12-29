@@ -1640,7 +1640,13 @@ Right?
 Is there great raging controversy about this edgy stuff?
 
 [02:17:39] Michio Kaku:  
-Well, the City University of New York is one of the largest systems in the country. It's a huge system, right? And I teach at the flagship university, the City College of New York, but the City University of New York has Brooklyn College and Queens College, and a whole bunch of college senior colleges and junior colleges. It's a huge educational system, and it produces you know lots of scholars at both the PhD level and the undergraduate level. But unfortunately, I have to say that I would actually like it if there was some kind of raging debate with controversies and people yelling and screaming at each other about these questions.
+Well, the City University of New York is one of the largest systems in the country. It's a huge system.
+
+[02:17:46] Art Bell:  
+Right.
+
+[02:17:46] Michio Kaku:  
+And I teach at the flagship university, the City College of New York, but the City University of New York has Brooklyn College and Queens College, and a whole bunch of college senior colleges and junior colleges. It's a huge educational system, and it produces you know lots of scholars at both the PhD level and the undergraduate level. But unfortunately, I have to say that I would actually like it if there was some kind of raging debate with controversies and people yelling and screaming at each other about these questions.
 
 [02:18:18] Art Bell:  
 Not,

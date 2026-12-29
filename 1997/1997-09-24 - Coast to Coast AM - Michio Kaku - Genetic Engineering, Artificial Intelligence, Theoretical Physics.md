@@ -260,10 +260,10 @@ Yeah.
 When is it possible, or will it be possible, that a computer, as speed and storage increase, will at some point, with enough knowledge, achieve self-awareness?
 
 [00:28:48] Michio Kaku:  
-Okay. Now we're getting into a murky area. Yeah.
+Okay. Now we're getting into a murky area.
 
 [00:28:50] Art Bell:  
-Oh, yeah.
+Yeah. Oh, yeah.
 
 [00:28:51] Michio Kaku:  
 We're beyond now 50 years. Okay. Within 50 years, we'll have a software program you put into your computer, and your computer will talk back to you. You can joke with it. You can talk to it. It'll plan your schedule for you. It'll ward off people you don't particularly like. It'll set up appointments and so on and so forth. But then, at one point, will it have a will of its own? At what point will it start to say, well, why should I obey this person? Right, I'm smarter than he is.

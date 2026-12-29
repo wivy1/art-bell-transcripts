@@ -173,7 +173,13 @@ Well, it's speculation about the silicon granules in one of the five little squa
 A type of crinkly thing that would regain its shape.
 
 [00:14:42] Linda Moulton Howe:  
-And and he said he told me in that interview that he never personally crinkled them up. His father told him that. He never did it himself, but he said that he did handle the material. He saw for himself Those fuchsia-colored symbols in these little three-eighths of an inch wide little beams that were so light and have been compared in other research to balsa wood, looking like sort of a silvery, coppery color, but being compared to balsa wood. Again, all of that is quite different from this aluminum, aluminum, aluminum.
+And and he said he told me in that interview that he never personally crinkled them up. His father told me, told him that.
+
+[00:14:50] Art Bell:  
+I see.
+
+[00:14:51] Linda Moulton Howe:  
+He never did it himself, but he said that he did handle the material. He saw for himself Those fuchsia-colored symbols in these little three-eighths of an inch wide little beams that were so light and have been compared in other research to balsa wood, looking like sort of a silvery, coppery color, but being compared to balsa wood. Again, all of that is quite different from this aluminum, aluminum, aluminum.
 
 [00:15:20] Art Bell:  
 So we have something interesting on our hands.

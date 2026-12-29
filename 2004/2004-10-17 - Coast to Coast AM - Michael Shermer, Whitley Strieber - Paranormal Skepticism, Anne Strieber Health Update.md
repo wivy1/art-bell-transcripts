@@ -1762,10 +1762,10 @@ No kidding. So there's just not a thing to it?
 No, there's not. I mean, people can find water, but that doesn't mean they're that that they're doing it by that effect. It's just that there's a lot of groundwater, and if you make enough guesses, you're going to be right.
 
 [01:56:37] Art Bell:  
-Would the word agnostic or atheist more likely describe you?
+Would the word agnostic or atheist more likely describe you, honestly?
 
 [01:56:43] Michael Shermer:  
-Well, honestly, I'm not crazy about labels. Agnostic is fine.
+Well, I'm not crazy about labels. Agnostic is fine.
 
 [01:56:46] Art Bell:  
 But they have meaning. These words have meaning.
@@ -2740,16 +2740,16 @@ Yeah.
 So, what do you think's going on there?
 
 [02:48:56] Michael Shermer:  
-You mean with the stare at stuff?
+You mean with the stared-at stuff?
 
 [02:48:58] Art Bell:  
 Yeah.
 
 [02:48:59] Michael Shermer:  
-Intuition in general?
+Or you mean intuition in general?
 
 [02:49:00] Art Bell:  
-Anything like that?
+Or anything like that. That's an example.
 
 [02:49:00] Michael Shermer:  
 Okay. Here's what I think is going on with intuition in general: is that we evolved in a social environment as well as a physical environment, and it's really it was really important for our ancestors to be able to read social situations, be able to judge other people quickly, be able to assess relationships between people. That's equally as powerful a part of our evolutionary history as is other things, the physical environment, for example. So I think we've developed good skills, intuitive skills at that sort of thing, and I think some people are better at it than others. So when we talk about women having more intuitive power than men, something like that, I don't think it's a secret, mysterious, paranormal power. I think it's just being tuned into your social environment, and women tend to be more tuned into the social environment than men are. And so, yeah, I think there's something to intuition there,

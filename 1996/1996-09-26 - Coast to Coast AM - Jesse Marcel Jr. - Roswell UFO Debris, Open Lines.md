@@ -446,13 +446,31 @@ Were there pieces? Now, now, I'm imagining there were quite a few GIs out there 
 Oh, certainly. As a matter of fact, you know, there was much of it that we dumped on the kitchen floor that we later jokingly thought that well, we probably my mother probably swept some of it out the back door.
 
 [00:25:51] Art Bell:  
-In other words, a few little pieces might have been left from gathering them up.
+In other words, a few little pieces might have been left
+
+[00:25:57] Jesse Marcel Jr.:  
+Yeah.
+
+[00:25:57] Art Bell:  
+from gathering them up.
 
 [00:25:58] Jesse Marcel Jr.:  
-As a matter of fact, about that time, approximately, we had laid a concrete slab in back of the kitchen door to mount a Bendix washing machine. Oh no! And we thought that well, you know, if this happened before we laid that slab, there might be some of this underneath the slab, but I later talked to my dad. He said, "No, we laid this slab after this happened." So, means that's what
+As a matter of fact, about that time, approximately, we had laid a concrete slab in back of the kitchen door to mount a Bendix washing machine.
+
+[00:26:10] Art Bell:  
+Oh no!
+
+[00:26:10] Jesse Marcel Jr.:  
+And we thought that well, you know, if this happened before we laid that slab, there might be some of this underneath the slab, but I later talked to my dad. He said, "No, we laid this slab after this happened." So, no such luck.
 
 [00:26:21] Art Bell:  
-Buried like Jimmy Hoffa. Yeah. So that that was done afterward. Could could there be? Do you think there could be something left under that slab or around that slab?
+You mean buried like Jimmy Hoffa?
+
+[00:26:23] Jesse Marcel Jr.:  
+Yeah.
+
+[00:26:27] Art Bell:  
+So that that was done afterward. Could could there be? Do you think there could be something left under that slab or around that slab?
 
 [00:26:35] Jesse Marcel Jr.:  
 Well, you know, it wouldn't be under because the slab was laid before this happened.
@@ -2187,7 +2205,13 @@ It's actually, it's totally deadly. I mean, they feed you the best food.
 Really?
 
 [01:54:40] Art Bell:  
-The- I mean, the best food in the world, all you want, any time of day or night, and there is no way to go on that cruise without coming back with more pounds.
+The- I mean, the best food in the world, all you want, any time of day or night,
+
+[01:54:46] Caller 18:  
+Oh my God.
+
+[01:54:46] Art Bell:  
+and there is no way to go on that cruise without coming back with more pounds.
 
 [01:54:52] Caller 18:  
 No, seriously. I mean, you know, the pyramids are there for many lifetimes. We only have you for one lifetime.

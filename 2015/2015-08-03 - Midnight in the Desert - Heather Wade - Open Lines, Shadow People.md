@@ -1781,7 +1781,13 @@ That's right.
 Okay, so my second question is, I know that you haven't been actively pursuing it, but are you aware of any other terrestrial radio stations across the country that have expressed interest in picking up your show as an affiliate?
 
 [01:52:53] Art Bell:  
-Yes, yes, yes. We have. Ooh. Well, you know what? We're not. You're absolutely right. We're not aggressively pursuing it. We haven't called any of these stations that have joined us. They all came to us, and I'm still not sure. I mean, I guess it's cool, but you know, this is such an experiment we're doing that I don't know what direction we're going to go. Ultimately, maybe you know the commercials will go and we'll be listener supported. I don't know. Sure, you know everything's open.
+Yes, yes, yes. We have.
+
+[01:52:55] Caller 21 (Michael):  
+Ooh, exciting.
+
+[01:52:55] Art Bell:  
+And, well, you know what? We're not. You're absolutely right. We're not aggressively pursuing it. We haven't called any of these stations that have joined us. They all came to us, and I'm still not sure. I mean, I guess it's cool, but you know, this is such an experiment we're doing that I don't know what direction we're going to go. Ultimately, maybe you know the commercials will go and we'll be listener supported. I don't know. Sure, you know everything's open.
 
 [01:53:26] Caller 21 (Michael):  
 I think that having terrestrial stations gives you a larger audience, certainly, right?
@@ -2496,10 +2502,22 @@ Well, that certainly, through the ages, has motivated many people to go on many 
 The reason that I called you is because my son wants to arrange a live communication from 2060 to you from Mars.
 
 [02:24:58] Art Bell:  
-Oh, good lord, yes. Good lord, yes. And here's what I would suggest.
+Oh, good lord, yes. Good lord, yes.
 
 [02:25:01] Caller 23 (Frank):  
-In preparation, and it will take some time to arrange this, but there is a very good reason that he feels very strongly that this needs to occur.
+And-
+
+[02:25:01] Art Bell:  
+Here's what I would suggest.
+
+[02:25:02] Caller 23 (Frank):  
+It will take some preparation, and it will take some time to arrange this,
+
+[02:25:06] Art Bell:  
+Okay.
+
+[02:25:06] Caller 23 (Frank):  
+But there is a very good reason that he feels very strongly that this needs to occur.
 
 [02:25:16] Art Bell:  
 I'm with him,

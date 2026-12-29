@@ -777,7 +777,13 @@ He might have, but what kind of toll is it going to take over there too?
 I don't know, and you know he probably doesn't care.
 
 [01:32:16] Caller 6 (Dave):  
-It might be the mouse that got the cat, but the mouse died too. You know. Say, did you get my fax? I sent about about the about in text.
+It might be the mouse that got the cat, but the mouse died too.
+
+[01:32:20] Art Bell:  
+Mm-hmm.
+
+[01:32:21] Caller 6 (Dave):  
+You know. Say, did you get my fax? I sent about about the about in text.
 
 [01:32:25] Art Bell:  
 About what?
@@ -1421,7 +1427,19 @@ Right. Well-
 But whether or not you are thinking creatively is another question. It may make you dumb in another way. That is not the argument. The argument is its relative danger compared to alcohol. The argument is the government including it with the really hard and dangerous drugs, which then turns the whole thing into a lie, causing our children to say, "Hey, they lie their butts off about this," and so it makes it easier to go to the white powder.
 
 [02:01:42] Caller 18 (Jim):  
-And that's a very good point, and that's a point that really deserves a lot of attention because they should never lump together all of the drugs that they have lumped together. They lump crack cocaine together with marijuana. Now get real, you know, you got a guy out there that's smoking a joint, that's sitting back going, "Wow, you know, this TV program's really interesting," or "Wow, this music sounds really good," or "Wow, look at the pretty flowers or the pretty trees," you know. Then you have a guy out there that he's sitting in the back alley, shoving a needle in his arm full of heroin, and those guys could both go to jail for the same amount of time. It's absolutely ludicrous, and the fact that they're trying to say that California and Arizona cannot pass laws just shows that they are a fascist government, and they're blatant about it by the fasces that are on the sides of the back of Congress.
+And that's a very good point, and that's a point that really deserves a lot of attention because they should never lump together all of the drugs that they have lumped together. They lump crack cocaine together with marijuana. Now get real, you know, you got a guy out there that's smoking a joint, that's sitting back going, "Wow, you know, this TV program's really interesting," or "Wow, this music sounds really good," or "Wow, look at the pretty flowers or the pretty trees," you know.
+
+[02:02:09] Art Bell:  
+Mm-hmm.
+
+[02:02:10] Caller 18 (Jim):  
+Then you have a guy out there that he's sitting in the back alley, shoving a needle in his arm full of heroin.
+
+[02:02:16] Art Bell:  
+Yep.
+
+[02:02:16] Caller 18 (Jim):  
+And those guys could both go to jail for the same amount of time. It's absolutely ludicrous, and the fact that they're trying to say that California and Arizona cannot pass laws just shows that they are a fascist government, and they're blatant about it by the fasces that are on the sides of the back of Congress.
 
 [02:02:35] Art Bell:  
 All right.
@@ -1776,7 +1794,13 @@ Okay, but sometimes unconditional love actually creates the need for rules. And 
 Well, if you can spoil a child by giving them too many material things, but I don't think you can spoil anything or anybody with too much love.
 
 [02:17:06] Art Bell:  
-That I agree with. But sometimes love has got to be tempered with inculcating responsibility and those kinds of ideas as well, and that's part of love, isn't it?
+That I agree with. But sometimes love has got to be tempered with inculcating responsibility and those kinds of ideas as well, and that's part of love.
+
+[02:17:21] Caller 24:  
+Mm-hmm.
+
+[02:17:21] Art Bell:  
+Isn't it?
 
 [02:17:22] Caller 24:  
 Well, I think if you parents are models for their children, and if they really have unconditional love, and they have trust, and they have respect, this will be modeled for the children, and they will learn this growing up. But now, if they're false, like for instance, somebody calls up and and the child says, "Hey, mom, so and so is on the phone,"
@@ -2087,7 +2111,13 @@ I was going to talk about the marijuana like that, you know, put your restrictio
 Not if people grow in their backyard.
 
 [02:35:01] Caller 30:  
-Yeah, well that's true too. Yeah, and there's more stuff like a. You don't hear about people going out and buying a joint and killing somebody over a joint. You hear them going out and killing somebody for $5 rock, you know, piece of cocaine. So you got population control. The government says, you know, hey, they're out killing people. It's one less person. You know, most people that smoke cocaine and do that hard drugs, they're on the low totem pole anyway. So, in a way, you got population control there too.
+Yeah, well that's true too. Yeah, and there's more stuff like a. You don't hear about people going out and buying a joint and killing somebody over a joint. You hear them going out and killing somebody for $5 rock, you know, piece of cocaine.
+
+[02:35:15] Art Bell:  
+Mm-hmm.
+
+[02:35:16] Caller 30:  
+So you got population control. The government says, you know, hey, they're out killing people. It's one less person. You know, most people that smoke cocaine and do that hard drugs, they're on the low totem pole anyway. So, in a way, you got population control there too.
 
 [02:35:32] Art Bell:  
 In a way, thank you. There are a lot of people who believe the conspiratorial view that the government, to control the people, has been doing two things: one, introducing drugs to the population, particularly so with regard to the black population, and then fostering a false war against it. I don't necessarily believe in all of that, because the government is not tipping the hands, the government is not snorting the coke, nor shooting the heroin. It is the people that are doing that. East of the Rockies, no marketplace, and they couldn't possibly do it, could they? East of the Rockies, you're on the air.

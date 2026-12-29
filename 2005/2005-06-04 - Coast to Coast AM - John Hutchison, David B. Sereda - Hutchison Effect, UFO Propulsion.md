@@ -677,7 +677,13 @@ Bismuth, magnesium, very unusual, strange, impossible to duplicate combinations.
 Wow.
 
 [00:59:43] Art Bell:  
-Yeah, wow. It was wow, actually. Yeah. And so we have some of this, and I imagine there are other samples. Are you in a position, John, to actually perform these experiments, or simply help others, or what?
+Yeah, wow. It was wow, actually.
+
+[00:59:46] David B. Sereda:  
+Yeah.
+
+[00:59:47] Art Bell:  
+And so we have some of this, and I imagine there are other samples. Are you in a position, John, to actually perform these experiments, or simply help others, or what?
 
 [00:59:58] John Hutchison:  
 Well, I would love to help others. It's just that I was doing some levitation experiments for Discovery Channel networks.

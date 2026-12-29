@@ -1052,10 +1052,10 @@ So I think that when you and I kind of have a chuckle about, you know, why are t
 Right, you are. All right. Well, listen, you two. Would you like to take some calls? Do you have any other information that's a must get out before we begin to have a dialogue with people on the phones?
 
 [01:35:49] Holly Deyo:  
-One other thing. Art?
+One other thing, Art, yes.
 
 [01:35:50] Art Bell:  
-Yes. Sure.
+Sure.
 
 [01:35:52] Holly Deyo:  
 We're hearing from folks, disturbing as it is, through lots of email and so forth, that people think if they get through Y2K, they're home free, there's no sweat.
@@ -2019,7 +2019,10 @@ Good morning.
 Good morning, sir. Where are you?
 
 [02:37:57] Caller 7 (John):  
-This is John. I'm calling from Erie, Pennsylvania. Erie.
+This is John. I'm calling from Erie, Pennsylvania.
+
+[02:37:59] Art Bell:  
+Erie.
 
 [02:38:00] Holly Deyo:  
 Hi, John.

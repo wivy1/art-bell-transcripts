@@ -1076,7 +1076,7 @@ You've never been tempted to put a few in a chamber and spin it?
 No, no. Although you know, maybe if I've got a terminal disease, quantum suicide might be my experiment.
 
 [01:54:56] Art Bell:  
-And that's something. Okay. Well, we're about to move to the audience. They've obviously got a million questions. All of this is really tantalizing and also really depressing because I want to. I honestly want to believe, and I'm sure in some sense you do too, that you have free will and that everything you're doing is spur of the moment and something you just thought of. And to think that everything that we're doing has all been done before, and as they say, there's nothing new under the sun. It's just terribly depressing.
+Isn't that something? Okay. Well, we're about to move to the audience. They've obviously got a million questions. All of this is really tantalizing and also really depressing because I want to. I honestly want to believe, and I'm sure in some sense you do too, that you have free will and that everything you're doing is spur of the moment and something you just thought of. And to think that everything that we're doing has all been done before, and as they say, there's nothing new under the sun. It's just terribly depressing.
 
 [01:55:37] Charles Seife:  
 Yeah, it's vanity of vanities. That the loss of free will. I mean, what we pride ourselves on, and what even God, in most philosophies, grants us, is the ability to make choices. If everything's been done, and not only is everything being done, but in that the universe, everything is being done exactly in the same way, or exactly in the same way with a little change, it's inhuman. It really is.

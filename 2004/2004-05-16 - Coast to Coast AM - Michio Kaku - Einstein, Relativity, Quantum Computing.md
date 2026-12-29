@@ -1476,7 +1476,13 @@ Uh-huh.
 But... so I'm very sorry to be giving you that news.
 
 [02:40:44] Michio Kaku:  
-I see. Yeah, because I had corresponded with him and talked to him on many occasions. Well, about cold fusion, I had long, long talks with Eugene, and where we differed a little bit was on again the question of reproducibility. He said that he had devices that could produce energy from almost nothing. It appeared.
+I see. Yeah, because I had corresponded with him and talked to him on many occasions. Well, about cold fusion,
+
+[02:40:51] Art Bell:  
+Yes.
+
+[02:40:52] Michio Kaku:  
+I had long, long talks with Eugene, and where we differed a little bit was on again the question of reproducibility. He said that he had devices that could produce energy from almost nothing. It appeared.
 
 [02:41:05] Art Bell:  
 Yes.

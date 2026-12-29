@@ -559,8 +559,8 @@ Then maybe a cat, and then you get the idea. We'll be back. Madman Marcum is her
 [00:20:46] Mike Marcum:  
 Ah, I don't know. Everybody called me, did.
 
-[00:20:49] Art Bell:  
-Well, it's.
+[00:20:52] Art Bell:  
+Yeah. Well, it's-
 
 [00:20:53] Mike Marcum:  
 Nobody around here calls me that, though.

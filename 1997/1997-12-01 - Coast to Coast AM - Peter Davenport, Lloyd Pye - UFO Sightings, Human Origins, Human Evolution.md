@@ -650,13 +650,13 @@ Actually, yours. It's called Amite.
 Amite. Close enough. All right. Went on to college at Tulane. You were a punter and a running back. Any comments on the game last night?
 
 [00:50:56] Lloyd Pye:  
-Which one? Oh,
+Which one?
 
 [00:50:57] Art Bell:  
-Green Bay.
+Oh, Green Bay.
 
 [00:50:59] Lloyd Pye:  
-Oh. No, the. I don't want to. I don't want to cause trouble right away. I think was a great game. Let it go at that.
+Oh. No, no, that's okay for the- I don't want to. I don't want to cause trouble right away. I think it was a great game. Let it go at that.
 
 [00:51:06] Art Bell:  
 Really intriguing. All right, and then you got to BS in psychology, right? And then somehow you went into the military and got involved in intelligence.

@@ -754,7 +754,13 @@ No, that's so. That is so clear, David. What are the odds of the word Cydonia co
 It's impossible. It's astronomical. I've never heard Cydonia in reverse ever.
 
 [01:03:09] Art Bell:  
-Listen, that's just-it's so clear. I understand. It's so clear that you don't need to slow it up. Just give us the reversal again, regular speed.
+Listen, that's just-it's so clear. I understand.
+
+[01:03:11] David John Oates:  
+Yeah.
+
+[01:03:12] Art Bell:  
+It's so clear that you don't need to slow it up. Just give us the reversal again, regular speed.
 
 [01:03:18] David John Oates:  
 Here we go. Very loud, Australia. I mean, you know, the "We are where involved with Cydonia" grammatically correct sentence makes complete logical sense. It's totally congruent with what's been spoken forwards. I mean, you tell me this is a coincidence or even imagination. I mean, that's as plain as day.

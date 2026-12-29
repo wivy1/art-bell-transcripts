@@ -719,7 +719,13 @@ Completely agree with you that it has. You, if you go back through the entire ev
 I'm willing to ask that question. Why we've got a guy standing in the rain in London, Linda. So let's let him.
 
 [02:12:58] Linda Moulton Howe:  
-Yes, and he asked the question about the 18 withheld UFO/UAP-related files by the MOD, and they started with work by John Burroughs, and they finally admitted to John in September of 2014 that in spite of all of the big show in 2011 that the MOD had released all of their UFO files to the National Archive, they didn't, and we knew it. But now they have admitted it, and right now the 18, six of them are policy files. They are labeled as policy files. John thinks there's a possibility that if we actually could get access to those files. It might be very, very important material. But in quoting him from an interview I did, when he has been getting these admissions, he said that. Do I think at the end of the day in September of 2015, and now the MOD has extended from 2015 September to the end, possibly the spring or the end of 2016, they pushed it back the release on these 18 withheld files even further. So John says, do I think at the end of the day in September 2015, next year if they release this, it's going to tell us anything? Probably not. They're going to cover it up, and they are just going to blow it off. But you never know if you keep the pressure on, what will they end up doing? Because I believe this pressure itself got them to release something they did not want out,
+Yes, and he asked the question about the 18 withheld UFO/UAP-related files by the MOD.
+
+[02:13:07] Art Bell:  
+Right.
+
+[02:13:07] Linda Moulton Howe:  
+And they started with work by John Burroughs, and they finally admitted to John in September of 2014 that in spite of all of the big show in 2011 that the MOD had released all of their UFO files to the National Archive, they didn't, and we knew it. But now they have admitted it, and right now the 18, six of them are policy files. They are labeled as policy files. John thinks there's a possibility that if we actually could get access to those files. It might be very, very important material. But in quoting him from an interview I did, when he has been getting these admissions, he said that. Do I think at the end of the day in September of 2015, and now the MOD has extended from 2015 September to the end, possibly the spring or the end of 2016, they pushed it back the release on these 18 withheld files even further. So John says, do I think at the end of the day in September 2015, next year if they release this, it's going to tell us anything? Probably not. They're going to cover it up, and they are just going to blow it off. But you never know if you keep the pressure on, what will they end up doing? Because I believe this pressure itself got them to release something they did not want out,
 
 [02:14:39] Art Bell:  
 All right.
@@ -752,10 +758,16 @@ Okay.
 KIC. Artificial megastructure.
 
 [02:15:24] Art Bell:  
-I can certainly go along with that. All right. Let's try a phone call, shall we? Hi, you're on with Linda Moulton Howe.
+I can certainly go along with that. All right. Let's try a phone call, shall we? Hi, you're on with Linda Howe.
 
 [02:15:31] Caller 3:  
-Hi, how's it going? I got a question for Linda. There's you haven't touched on any of the cow mutilations tonight.
+Hi, how's it going?
+
+[02:15:32] Art Bell:  
+Fine.
+
+[02:15:32] Caller 3:  
+I got a question for Linda. There's you haven't touched on any of the cow mutilations tonight.
 
 [02:15:39] Art Bell:  
 No, we haven't.

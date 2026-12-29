@@ -326,10 +326,10 @@ Yeah.
 All right. And now there's another case. Yet an even more recent case.
 
 [00:31:19] Colm A. Kelleher:  
-Yeah, there was an even more recent case at the end of December, and this again happened in Northern California. It happened just before New Year's Eve Northern California, about 10 miles, 10 to 15 miles away from this the second case that I've just been talking about. And this was a premature seven-month-old Charolais calf. It was found by the ranchers. Now the unusual thing about this was that the entire head of the animal had been removed, which is again not the usual type of mutilation that NIDS is used to receiving. But the extraordinary thing about this case was that the hide had been removed very, very carefully from the head of the animal prior to the removal of the head. In other words, it had been decapitated after the skin was removed, and the entire skin of the head was attached to the remainder of the animal as it lay on the ground.
+Yeah, there was an even more recent case at the end of December, and this again happened in Northern California. It happened just before New Year's Eve Northern California, about 10 miles, 10 to 15 miles away from this the second case that I've just been talking about. And this was a premature seven-month-old Charolais calf. It was found by the ranchers. Now the unusual thing about this was that the entire head of the animal had been removed, which is again not the usual type of mutilation that NIDS is used to receiving. But the extraordinary thing about this case was that the hide had been removed very, very carefully from the head of the animal prior to the removal of the head. In other words, it had been decapitated after the skin was removed, and the entire skin of the head was attached to the remainder of the animal as it lay on the ground, which-
 
 [00:32:16] Art Bell:  
-All right, all right. Fast question for you: Does any of this, Colm, to those who know about these things, the experts you have, does any of it make sense from a research point of view? If there was some kind of sampling going on, does the forensic M.O. here match any anything that your scientists can tell you looks like research?
+Oh my God. All right, all right. Fast question for you: Does any of this, Colm, to those who know about these things, the experts you have, does any of it make sense from a research point of view? If there was some kind of sampling going on, does the forensic M.O. here match any anything that your scientists can tell you looks like research?
 
 [00:32:44] Colm A. Kelleher:  
 Not in these three cases. Not in these three cases. These three cases are the real outliers, and we actually hesitated in publishing them because they are so far outside the norm of what we're used to dealing with, which is removal of an eye, removal of an ear, removal of lips or tongue, and then removal of either reproductive organs or excretory organs. That's it. There's not this kind of removal of the head or removal of the vast majority of the body of the animal. So those three cases, there's really no indication of sampling or research or anything like that. You could always apply that explanation to the vast majority of animal mutilations, with the caveat of why would anybody who's doing research like this leave animals on the ground for ranchers to find if it was just like a covert research exercise?
@@ -542,7 +542,13 @@ Like what?
 Well, the epidermis was not burned. There was no change whatsoever in the outer skin cells, but the black pigment cells did not die when the they absorbed the light. But their tiny pigment granules were vaporized. And it affected only the granules within the cells. The cells stayed alive. What also happened is they lost the ability to contract the granules and make the skin look blanched or light. So they had this fully expanded pigment granule, which pigment cell, which is like a giant amoeba under the skin. So that area looked really dark.
 
 [00:52:13] Art Bell:  
-So in that way, you were able to actually put some identifying mark on them.
+So in that way, you were able to actually put some identifying mark
+
+[00:52:17] Joyce Hawkes:  
+Yeah.
+
+[00:52:17] Art Bell:  
+on them.
 
 [00:52:18] Joyce Hawkes:  
 We were.

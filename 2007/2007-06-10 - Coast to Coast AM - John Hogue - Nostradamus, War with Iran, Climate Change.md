@@ -815,13 +815,19 @@ Yeah, it's pretty shocking. I was basically sad.
 I'll tell you what. Just look. Don't look for it now. Look for it at the top of the hour.
 
 [01:50:03] John Hogue:  
-Yeah, I will have it by the top of the hour, and I'll speak it verbatim and the sources that you can all check. It's been kind of bandied around for years now. It's amazing how these things though don't get reported reported here in America, we are in such a censorship situation these days. And all my life, I've never seen this kind of selective amnesia, selective ignorance of things, and then and then things that seem completely irrelevant to our lives become things drummed into us, like what's happening to Paris Hilton or Anna Nicole Smith, or and yet
+Yeah, I will have it by the top of the hour, and I'll speak it verbatim and the sources that you can all check. It's been kind of bandied around for years now. It's amazing how these things though don't get
+
+[01:50:17] Art Bell:  
+Reported?
+
+[01:50:17] John Hogue:  
+Reported here in America. We are in such a censorship situation these days. And all my life, I've never seen this kind of selective amnesia, selective ignorance of things, and then and then things that seem completely irrelevant to our lives become things drummed into us, like what's happening to Paris Hilton or Anna Nicole Smith, or- and yet there's
 
 [01:50:45] Art Bell:  
-There's who the hell cares? I'm so sick of that stuff. There's
+Who the hell cares? I'm so sick of that stuff.
 
 [01:50:47] John Hogue:  
-230,000 Turkish soldiers that have been on the border with Kurdistan since May, and right as we speak, they are shelling back and forth on the border, about to go in to fight 4,000 PKK Kurdish rebels, we have a situation there that alone could be the tripwire to a number of things escalating, and it's happening right now. And we're worried about whether Paris Hilton is seeing her shrink in the jail or not. Yeah, something that directly impact the area where all our fossil fuels, the majority of them, come, and affect and impact everybody's life in the world. If this thing should go unravel,
+There's 230,000 Turkish soldiers that have been on the border with Kurdistan since May, and right as we speak, they are shelling back and forth on the border, about to go in to fight 4,000 PKK Kurdish rebels, we have a situation there that alone could be the tripwire to a number of things escalating, and it's happening right now. And we're worried about whether Paris Hilton is seeing her shrink in the jail or not. Yeah, something that directly impact the area where all our fossil fuels, the majority of them, come, and affect and impact everybody's life in the world. If this thing should go unravel,
 
 [01:51:33] Art Bell:  
 Of course it would. Yeah, of course it would.
@@ -956,10 +962,10 @@ Yeah, there there are the they're called the codenamed NATO names, the Sunburn a
 Yeah, and you're saying the Phalanx or the
 
 [02:05:12] John Hogue:  
-These missiles are actually these new Russian missiles can not only move in their terminal velocity into wild maneuvers at Mach 2, but they might actually even confuse the RAM batteries of anti-missiles that are usually used to shoot them down by U.S. ships and the Gatling guns that a lot of people have probably seen on TV. These these actually they're affectionately called R two D two because they look like the domed robot. They do,
+These missiles are actually these new Russian missiles can not only move in their terminal velocity into wild maneuvers at Mach 2, but they might actually even confuse the RAM batteries of anti-missiles that are usually used to shoot them down by U.S. ships and the Gatling guns that a lot of people have probably seen on TV. These these actually they're affectionately called R two D two because they look like the domed robot.
 
-[02:05:43] Art Bell:  
-Yeah.
+[02:05:42] Art Bell:  
+They do, yeah.
 
 [02:05:43] John Hogue:  
 Yeah. They shoot something like 4,000 DU depleted uranium rounds a minute if they were let loose to do so, and they usually can shoot down something coming within the envelope of 5 miles. So it's pretty dramatic, but these other missiles, these rotating missiles that are shot in batteries of four, are also very good at knocking down missiles. But again, it's the question of in theory. When it's all we have, nobody's actually gone to war with swarm missile attacks. In theory, probably could shoot them down, but the whole idea is they've got a whole lot of them, these missiles, and they also can launch them from their submarines. Iran has also been stockpiling a new mine that sits at the bottom of the ocean and then is triggered to by a rocket to shoot up at 70 miles an hour to break the keel of a carrier from the bottom of the sea. These systems are born out of a superpower that lost the Cold War. You know, one of the curses of winning is that you think your old think doesn't need to be changed because you won the war. It makes sense. Why should I change my thinking? And that's kind of the strange curse of winning is that you don't adapt. Whereas if you lose, like the Soviet Union did, the survivors of that started creating instruments to counter the victorious strategies of the Americans in ways that the American military is not really compensated for or adapted to. And unfortunately, we have one of those situations where we may get a very shocking surprise.

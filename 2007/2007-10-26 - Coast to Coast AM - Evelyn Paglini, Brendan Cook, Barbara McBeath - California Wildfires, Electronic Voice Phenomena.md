@@ -182,7 +182,7 @@ Mm-hmm. So the Hollywood Hills, huh?
 Yeah, and I hope I'm wrong.
 
 [00:17:36] Art Bell:  
-Now I hope you're wrong too. But based on how long, if you know, my memory's getting older as I am, or a little weaker as I get older. I don't know, but you've been making psychic predictions now on this program for how many years?
+Now I hope you're wrong too. But based on- how long have- you know, my memory's getting older as I am, or a little weaker as I get older. I don't know, but you've been making psychic predictions now on this program for how many years?
 
 [00:17:54] Evelyn Paglini:  
 It's going to be 11 years.

@@ -2045,7 +2045,13 @@ All right.
 Maybe I'm ignorant. I don't understand that.
 
 [02:02:45] Art Bell:  
-No, I think we get the direction of the question. Absolutely.
+No, I think we get the direction of the question.
+
+[02:02:47] Rama P. Coomaraswamy:  
+It sounds-
+
+[02:02:47] Art Bell:  
+Absolutely. Father?
 
 [02:02:49] Rama P. Coomaraswamy:  
 It sounds to me like you're what is referred to as a fundamentalist, and to my mind, the issue is not terribly important. What would you like to call priests? Now you probably object to the fact. I'm making an assumption here.

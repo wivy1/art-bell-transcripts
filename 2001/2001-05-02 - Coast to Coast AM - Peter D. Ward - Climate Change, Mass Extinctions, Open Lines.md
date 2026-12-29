@@ -119,7 +119,13 @@ Yep, that's true. Well, you throw so much out there. How about this hell guy's e
 Well, we've heard Dan's story in great detail, and I think it's fair to allow this man to tell his story in equal solitary detail. And then, you know, if there's reason to get them together after that, we'll see.
 
 [00:28:42] Caller 2:  
-That might be fun. Yeah. I think the odds on the interview might be Slim and none, and Slim left out.
+That might be fun.
+
+[00:28:43] Art Bell:  
+Yeah.
+
+[00:28:44] Caller 2:  
+I think the odds on the interview might be Slim and none, and Slim left town.
 
 [00:28:49] Art Bell:  
 Oh, you mean Tito?

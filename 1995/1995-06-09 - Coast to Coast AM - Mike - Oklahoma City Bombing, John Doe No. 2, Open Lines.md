@@ -506,10 +506,10 @@ I'm here. Go ahead.
 All right. I take it you're getting communication from elsewhere.
 
 [00:38:22] Mike:  
-I am, sir. That's story of my life.
+I am, sir. That's story of my life, I think.
 
-[00:38:24] Art Bell:  
-I think. Yeah, I bet. What do they want us to know?
+[00:38:25] Art Bell:  
+Yeah, I bet. What do they want us to know?
 
 [00:38:31] Mike:  
 Basically where we're going. Just something that, that needs to be- I need to let you know. And as far as validity, as far as credibility, each photo lineup that we did with these individuals, each photo lineup was taped from the beginning, the moment we started talking to them, through the whole setup.

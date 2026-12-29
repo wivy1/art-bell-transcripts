@@ -231,7 +231,13 @@ Right.
 And some of those have absolutely remarkable potential medicinal qualities, like anti-cancer agents and antibacterial qualities that are hundreds of times more powerful than what we find in similar animals in the ocean.
 
 [00:23:55] Art Bell:  
-Yeah, that's exactly what I was talking about. So you do find stuff like that. Wow.
+Yeah, that's exactly what I was talking about. So you
+
+[00:23:57] Jill Heinerth:  
+Mm-hmm.
+
+[00:23:58] Art Bell:  
+Do find stuff like that. Wow.
 
 [00:24:00] Jill Heinerth:  
 Yeah, absolutely.
@@ -1366,7 +1372,13 @@ No, I mean, I got to drive that here on Earth as a part of its development, but 
 Gotcha. How do you all map normally? I mean, if you're into a cave that has never been explored, how do you map it?
 
 [01:31:08] Jill Heinerth:  
-So traditionally, it's been really simple. We've literally run a guideline and measured everything with a standard compass and knotted guideline or with measuring tapes. But I've also, as I said, worked on projects where we use things like this sonar mapper developed by Bill Stone, which could measure the distance from the mapper to the walls of the cave in 32 directions, like four times a second, and bring back all that data.
+So traditionally, it's been really simple. We've literally run a guideline and measured everything with a standard compass and knotted guideline or with measuring tapes. But I've also, as I said, worked on projects where we use things like this sonar mapper developed by Bill Stone, which could measure the distance from the mapper to the walls of the cave in 32 directions, like four times a second, and
+
+[01:31:37] Art Bell:  
+Wow.
+
+[01:31:37] Jill Heinerth:  
+Bring back all that data.
 
 [01:31:40] Art Bell:  
 So you get a virtual picture when you're
@@ -1816,7 +1828,13 @@ Actually, Jill, I was going to ask- and caller, hold on, just one sec. Do you ev
 A bioluminescence, you mean?
 
 [01:59:08] Art Bell:  
-Yeah, bio- yes.
+Yeah, bio-
+
+[01:59:08] Jill Heinerth:  
+Yeah.
+
+[01:59:08] Art Bell:  
+Yes.
 
 [01:59:09] Jill Heinerth:  
 So, yeah, there is quite a bit of bioluminescence in the ocean, and then I've seen some in cave animals, but also in fossils. We can look at ancient shells that are now like within caves and look at them under blacklight, basically, and see patterns on them that glow in the dark.
@@ -2184,7 +2202,19 @@ Any idea how deep that is? The Blue Hole?
 Oh boy, I'm trying to remember. It's I think it's like 400 plus. Yeah. Yeah.
 
 [02:24:58] Caller 9:  
-Huh. Really deep. Thank you so much. Very interesting, and I love hearing you. And thank you, Art.
+Huh.
+
+[02:24:58] Art Bell:  
+Really deep.
+
+[02:24:59] Caller 9:  
+Thank you so much. Very interesting.
+
+[02:25:02] Art Bell:  
+Oh.
+
+[02:25:02] Caller 9:  
+And I love hearing you. And thank you, Art.
 
 [02:25:04] Art Bell:  
 It is interesting. Thank you. And quickly, Tacoma, Washington. Tacoma, going once, going twice, gone. Hello there. You're on the air.

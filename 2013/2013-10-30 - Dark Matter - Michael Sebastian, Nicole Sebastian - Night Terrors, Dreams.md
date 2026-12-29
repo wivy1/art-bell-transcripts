@@ -448,7 +448,13 @@ Yeah. So that's what Michael, you know, was saying. They don't even realize it h
 Oh my, that's very disturbing. Particularly, I would add for a public figure, because you know there are potentially millions of people who know me, or know of me, or maybe even obsess about me. Not millions obsessing, but some. You know, by percentage. So, is a public figure just out of curiosity more? Should a public figure be more concerned about this sort of thing than the average person? Because there's going to be more people thinking about you, perhaps ill will. I don't know.
 
 [00:54:38] Nicole Sebastian:  
-I absolutely. It's pure math. You know, more people are aware of you. Yeah. More people have an opinion about you, so it's pure math, and absolutely that is the case.
+I absolutely. It's pure math. You know, more people are aware of you.
+
+[00:54:43] Michael Sebastian:  
+Yeah.
+
+[00:54:43] Nicole Sebastian:  
+More people have an opinion about you, so it's pure math, and absolutely that is the case.
 
 [00:54:48] Michael Sebastian:  
 That's why public figures-if you'll just-you kind of notice, in general, as a generalization, public figures have more. They pull more heat, is one way of saying it. That's because so many people are aware of them, are focusing on them, with all kinds of negative thoughts, and they do impact our, like Nicole said, our different bodies. So you know the old saying: keep a low profile, keep it on the down low. There's a reason for that because you don't want to pull that. You've got the secret. HU it up, Art.
@@ -562,7 +568,19 @@ You know, once again, you two. Some of what you're saying really has echoes of t
 Well, we just see it as tools of Holy Spirit. To be honest with you, that's what we call it. That's how we refer to it. If it happens to correlate, you know, that's then I guess those witches are pretty up on some good tools.
 
 [01:03:05] Art Bell:  
-Oh, they are. They are. Oh, I do. Listen, one of the witches I talk to is a warrior, a spiritual warrior, and so she knows. Believe me about these things and much more things that can be done to people that would curl your hair. So yes.
+Oh, they are. They are.
+
+[01:03:06] Nicole Sebastian:  
+You know what I'm saying?
+
+[01:03:07] Art Bell:  
+Oh, I do.
+
+[01:03:08] Nicole Sebastian:  
+Yep.
+
+[01:03:08] Art Bell:  
+Listen, one of the witches I talk to is a warrior, a spiritual warrior, and so she knows. Believe me about these things and much more things that can be done to people that would curl your hair. So yes.
 
 [01:03:23] Nicole Sebastian:  
 Yeah. So you know what I said to the client? I said, you know, if you got to do these things, really, you can be your own psychic. You can be your own medium. You don't need John Edward. You just if you use the Trust Yourself System, dream signs and intuition, coupled with the HU, you can have all the answers you want. You can see your future, etc., etc. And you know she has our books and stuff, and so that's all cool. So she's got the techniques. I said, but if you gotta do it, I said, go to McDonald's. Keep it out of the house, you know. Keep it out of the house.

@@ -41,10 +41,22 @@ That's correct.
 And there was no, not only no transponder, but at that close range, the tower should have painted on A-10s, which is what the National Guard is claiming they were flying. What they call skin track, radar signals literally off the metal of the airplane skin.
 
 [00:12:01] Art Bell:  
-Well, I think that they're trying to claim that the flares were dropped at the Barry Goldwater Air Force Range, 60 miles southwest of Phoenix. Well, how does that explain the airline pilot seeing the object directly above him at Sky Harbor? I don't know. I guess they are figuring these flares drifted in precise formulation all those miles. I don't know. It seems to me there should have been some radar, even if it was that far away. There should have been transponders operating. Well, no.
+Well, I think that they're trying to claim that the flares were dropped at the Barry Goldwater Air Force Range, 60 miles southwest of Phoenix. Well, how does that explain the airline pilot seeing the object directly above him at Sky Harbor? I don't know. I guess they are figuring these flares drifted in precise formulation all those miles. I don't know. It seems to me there should have been some radar, even if it was that far away. There should have been transponders operating.
+
+[00:12:30] Richard C. Hoagland:  
+Well, no, Art.
+
+[00:12:30] Art Bell:  
+They would have known.
 
 [00:12:31] Richard C. Hoagland:  
-Look, this is as silly as the Air Force dummy thing for Roswell. Yeah. This is getting worse and worse. If these are the people charged our national defense, we're in trouble. And you know, it's the same caliber of Saturday Night at the Movies or Keystone Cops that we're going to talk about in the next hour or two regarding the operations of the Pathfinder mission. All right, which is why we have Marvin and Ken coming on in an hour from now or so because professional people who do what they do in their daily activities cannot be this incompetent or this you know out of touch unless someone is mandating that they appear to be.
+Look, this is as silly as the Air Force dummy thing for Roswell.
+
+[00:12:35] Art Bell:  
+Yeah.
+
+[00:12:35] Richard C. Hoagland:  
+This is getting worse and worse. If these are the people charged our national defense, we're in trouble. And you know, it's the same caliber of Saturday Night at the Movies or Keystone Cops that we're going to talk about in the next hour or two regarding the operations of the Pathfinder mission. All right, which is why we have Marvin and Ken coming on in an hour from now or so because professional people who do what they do in their daily activities cannot be this incompetent or this you know out of touch unless someone is mandating that they appear to be.
 
 [00:13:11] Art Bell:  
 Richard, we do not have as good a telephone connection as we normally do. What sort of phone are you on?
@@ -389,7 +401,16 @@ And those two widened spaces, I would imagine, are the places where they calcula
 Richard, then why would you speculate that two points along this dig they widened the area looking for what?
 
 [00:36:44] Richard C. Hoagland:  
-Well, that would be where you would be digging your 90-degree tunnel to the south, and you would need to have room to actually fill the bags and bring the bags out. In other words, they're like waste stations. Yeah. Now go to the bags, Tom. Tell him where you found the bags.
+Well, that would be where you would be digging your 90-degree tunnel to the south, and you would need to have room to actually fill the bags and bring the bags out. In other words, they're like way stations.
+
+[00:36:58] Art Bell:  
+Mm.
+
+[00:36:59] Tom Danley:  
+Yeah.
+
+[00:36:59] Richard C. Hoagland:  
+Now go to the bags, Tom. Tell him where you found the bags.
 
 [00:37:03] Tom Danley:  
 Okay. Well, after that layer, we went up to the next level, and when we crawled through the hole into that cavity,
@@ -1679,7 +1700,13 @@ That's what I'm getting, and I take it that's some of what you're getting.
 Yes, it is, and the air here in Phoenix is far from being clean, so you think we'd see the beam?
 
 [02:07:15] Art Bell:  
-In other words, you've got enough particulate matter in the air that the beam should be visible. Yes. All right, John, you were not able to get a cloud cover altitude for us.
+In other words, you've got enough particulate matter in the air that the beam should be visible.
+
+[02:07:19] Caller 1 (John):  
+Yes.
+
+[02:07:20] Art Bell:  
+All right, John, you were not able to get a cloud cover altitude for us.
 
 [02:07:25] Caller 1 (John):  
 I can't even get a phone line out here.
@@ -2003,7 +2030,13 @@ Remember Ballard's exploration of the Titanic. Remember how the Titanic, when it
 Right.
 
 [02:19:46] Richard C. Hoagland:  
-And there's this vast debris field between the two sections. Art. We're talking the equivalent on Mars of a debris field of the stuff from inside the right-hand peak, i.e. maybe pyramids, strewn out by the water, wrenched and mangled and torn, and everything from computers to lawn furniture to paintings to God knows what could be in there. And this little rover could wander up to the debris within a few hundred feet of this lander. It could then put its little X-ray gadget on this debris and give us the first reading of extraterrestrial manufactured material.
+And there's this vast debris field
+
+[02:19:49] Ron Nicks:  
+Right.
+
+[02:19:49] Richard C. Hoagland:  
+Between the two sections, Art. We're talking the equivalent on Mars of a debris field of the stuff from inside the right-hand peak, i.e. maybe pyramids, strewn out by the water, wrenched and mangled and torn, and everything from computers to lawn furniture to paintings to God knows what could be in there. And this little rover could wander up to the debris within a few hundred feet of this lander. It could then put its little X-ray gadget on this debris and give us the first reading of extraterrestrial manufactured material.
 
 [02:20:29] Ron Nicks:  
 In fact, if you ask Art, what can we see? I wish I had the picture in front of me, but I don't. But I believe you'll see it. Look at the color panorama again. And Richard, you might be able to guide him more directly to it. There are rocks very close in to the near field, close to the lander, on the left-hand side.
@@ -2282,7 +2315,13 @@ But in the raw data.
 That's right. Because I find it very difficult to convince people by looking at very high-resolution close-ups where you can't see a picture of anything. You got to be able to relate it to something to begin to convince people, and then show them. Okay, we're going to look at this area a little closer up. Are you still with me? And get to that point, and then they can begin to relate clearly from one to the other. But you got to start to me with raw data, the basic. Here's a picture. What do you see? And that's kind of what I've tried to explain to the listeners tonight.
 
 [02:37:59] Richard C. Hoagland:  
-Ron, let me ask you a question. Yeah. Since you brought up part of your background is photo interpretation.
+Ron, let me ask you a question.
+
+[02:38:01] Ron Nicks:  
+Yeah.
+
+[02:38:01] Richard C. Hoagland:  
+Since you brought up part of your background is photo interpretation.
 
 [02:38:05] Ron Nicks:  
 Yeah.
@@ -3125,7 +3164,13 @@ Yeah. They have 18 months, 20 days long, and then there's 5 days left over, whic
 Okay.
 
 [03:14:34] Caller 11:  
-That's just coincidental date I wanted to mention to you. I had a question for you. I know you've done a lot of work with the 19.5 degrees. Yep. With the Jupiter red spot, the sunspot, cloud bands on Saturn. I wanted to ask you, have you drawn any conclusion, or what's the significance of that 19.5 degrees?
+That's just coincidental date I wanted to mention to you. I had a question for you. I know you've done a lot of work with the 19.5 degrees.
+
+[03:14:41] Richard C. Hoagland:  
+Yep.
+
+[03:14:41] Caller 11:  
+With the Jupiter red spot, the sunspot, cloud bands on Saturn. I wanted to ask you, have you drawn any conclusion, or what's the significance of that 19.5 degrees?
 
 [03:14:52] Richard C. Hoagland:  
 Well, in the classical equations of Maxwell, in the work of Lord Kelvin, who was one of the founders of modern physics a century ago in England?
@@ -3254,7 +3299,13 @@ It's perfectly healthy.
 There is no reason why they couldn't do that once they've exhausted the immediate available testing and rocks and doobie doos that they're doing.
 
 [03:22:02] Richard C. Hoagland:  
-Well, they've given it now a ten-foot mission on its own, which I think is a precursor for a much more extended foray. In fact, they more almost said that at USGS the other day. He said that we're it's chomping at the bit to go and go out to that hill and things like that. Yes. So they're thinking. Somebody's thinking. Peter Smith is obviously dangling this image. This on again, off again is baffling because it wasn't there and then it is there, and this is weird.
+Well, they've given it now a ten-foot mission on its own, which I think is a precursor for a much more extended foray. In fact, they more almost said that at USGS the other day. He said that we're it's chomping at the bit to go and go out to that hill and things like that.
+
+[03:22:20] Art Bell:  
+Yes.
+
+[03:22:21] Richard C. Hoagland:  
+So they're thinking. Somebody's thinking. Peter Smith is obviously dangling this image. This on again, off again is baffling because it wasn't there and then it is there, and this is weird.
 
 [03:22:36] Art Bell:  
 All right, Richard. It has always been a pleasure, and now there will be some other geologists. I thought Ron Nicks was particularly credible this morning, and people can argue with you, and they will, because you bring that out in people, Richard. But I thought Ron Nicks's explanation demands some questions be answered, so I'm with you on this one.

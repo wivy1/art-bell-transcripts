@@ -1205,7 +1205,7 @@ Yeah, well, very interesting piece of ice that suddenly does a 90-degree turn an
 It is indeed.
 
 [01:45:40] Richard Boylan:  
-Yeah, and what comes up from Earth towards a neutral particle beam Star Wars weapon blast.
+Yeah, and what comes up from Earth towards it is a neutral particle beam Star Wars weapon blast.
 
 [01:45:51] Art Bell:  
 It sure looks like it.

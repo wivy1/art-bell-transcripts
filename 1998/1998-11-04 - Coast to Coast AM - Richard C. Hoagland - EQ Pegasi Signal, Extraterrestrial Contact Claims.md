@@ -895,10 +895,10 @@ NASA NEAR with December 7th is one of the phrases that was used. And December 7t
 Yes.
 
 [00:53:30] Richard C. Hoagland:  
-All right.
+All right. Land of the rising sun.
 
 [00:53:30] Art Bell:  
-That's right. See, it fits right in with my Trojan horse thing.
+That- see, it fits right in with my Trojan horse thing.
 
 [00:53:33] Richard C. Hoagland:  
 Yeah, but where was Pearl Harbor?
@@ -1707,13 +1707,19 @@ Yes, sir.
 A point that I would like to make: when Mister Dore made the retraction statement yesterday, I believe it was-
 
 [01:39:33] Art Bell:  
-That's correct. It was yesterday, right, Richard?
+That's cor- it was yesterday, right, Richard?
 
-[01:39:36] Richard C. Hoagland:  
-Yes.
+[01:39:35] Richard C. Hoagland:  
+Yep.
 
 [01:39:36] Caller 5 (Brent):  
-Yes. You made the comment that possibly he had put a few phrases in there to tell us something, as he referred to being depressed, and that it must be the weather, things of that sort. I believe Project 415 is probably being fed to us to take us off the beaten track. You know, to get us off of where we're supposed to be looking. And the reason why I say that, if you add the numbers together, four, one, and five, you come up with ten. If you add the numbers twelve and seven, the proposed arrival date, one, two, and seven equals ten. Ten being positive, as in it being a true statement. "Must be the weather," I believe, is that it's a stormy or sad day, or possibly himself because he can no longer pursue this, or for mankind as some type of warning. I believe the pressure from the NSA has caused him to put out the statement just to draw us away from the facts.
+Yes.
+
+[01:39:36] Art Bell:  
+Yeah.
+
+[01:39:36] Caller 5 (Brent):  
+You made the comment that possibly he had put a few phrases in there to tell us something, as he referred to being depressed, and that it must be the weather, things of that sort. I believe Project 415 is probably being fed to us to take us off the beaten track. You know, to get us off of where we're supposed to be looking. And the reason why I say that, if you add the numbers together, four, one, and five, you come up with ten. If you add the numbers twelve and seven, the proposed arrival date, one, two, and seven equals ten. Ten being positive, as in it being a true statement. "Must be the weather," I believe, is that it's a stormy or sad day, or possibly himself because he can no longer pursue this, or for mankind as some type of warning. I believe the pressure from the NSA has caused him to put out the statement just to draw us away from the facts.
 
 [01:40:36] Art Bell:  
 Well, that's, I guess, equally possible. Look, I want- if you go to my website right now in the links section of my website, you will- the top item you will see- you've got to click on links- is the FBI letter that we received when we just- and actually we didn't fully even use their- the FBI seal. We received the following letter on April 1st, 1997. "An altered news release depicting the official seal of the Federal Bureau of Investigation, FBI, had been downloaded and altered to appear on the Art Bell website as an April Fool's joke. Your name Myron McLeod appears as the administrative contact for the Art Bell website," and they wrote it to him. "Please be aware that, regardless of intention or the appearance of a disclaimer, misuse of the FBI name and/or seal without notification of the FBI is punishable by law. Although the aforementioned joke can no longer be reached via the home page, it is accessible at blah blah blah blah, and should be removed immediately to avoid further contact from the FBI. The U.S. Attorney's Office, San Diego, has also been apprised of this matter. Sincerely, blah blah." That's the letter we got for our little April Fool's joke, and still at this hour, the NSA seal remains at the GeoCities site. Doesn't make sense to me. How about you, Richard?
@@ -2418,7 +2424,13 @@ Really?
 Yes. Seven Pegasus, I guess you would call them. Pegasus. Seven is tetrahedral. Pegasus is connected via this set of numbers to the physics in the mythology. And what happened to Apollo 13?
 
 [02:28:53] Art Bell:  
-A lot of bad stuff. Yeah.
+A lot of bad stuff.
+
+[02:28:53] Richard C. Hoagland:  
+Almost didn't make it.
+
+[02:28:54] Art Bell:  
+Yeah.
 
 [02:28:54] Richard C. Hoagland:  
 All right. They almost died.

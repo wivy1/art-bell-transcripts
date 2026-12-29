@@ -1975,7 +1975,13 @@ Right. But you see, that's not right.
 Oh.
 
 [01:31:12] Caller 25:  
-Because I could go very slowly as long as I have the correct acceleration.
+Because I-
+
+[01:31:14] Art Bell:  
+Go ahead.
+
+[01:31:14] Caller 25:  
+I could go very slowly as long as I have the correct acceleration.
 
 [01:31:17] Art Bell:  
 Well, that that would be true. I mean, you could slowly drift up and drift up and keep going slowly.
@@ -2161,7 +2167,13 @@ No, I have always wanted to come to Sedona.
 Well, there's a local rumor amongst the ufologists that there is a secret underground government base in Secret Canyon.
 
 [01:36:43] Art Bell:  
-Why Sedona? No, now, I would like to first understand. By the way, we're glad to be on the air in Sedona. I made special note when your station came on the air because Sedona is sort of the mystical, new age capital of the entire universe. And I've always. And the question is, why?
+Sedona. Why Sedona? No, now, I would like to first understand. By the way, we're glad to be on the air in Sedona.
+
+[01:36:50] Caller 28 (Joe):  
+Yeah. Brand new.
+
+[01:36:50] Art Bell:  
+I made special note when your station came on the air because Sedona is sort of the mystical, new age capital of the entire universe. And I've always. And the question is, why?
 
 [01:37:03] Caller 28 (Joe):  
 Well, if you haven't been here, the scenery is unbelievable.
@@ -2702,7 +2714,13 @@ Well, Powell. Powell. Fortunately, is not a quote unquote politician. I think th
 Charlie, there's been so damn much attrition with the Democrats lately. You're lucky. You're lucky. You've got even a minimal vote you can muster in the House anymore.
 
 [01:57:22] Caller 33 (Charlie Liberal):  
-Well, a, there's the the Republicans right now are no longer concerned about whether they're going to win the presidency or not. They're worried about whether they're going to keep control of Congress. Well, you are. The bottom line.
+Well, a, there's the the Republicans right now are no longer concerned about whether they're going to win the presidency or not. They're worried about whether they're going to keep control of Congress.
+
+[01:57:32] Art Bell:  
+Well, you are-
+
+[01:57:32] Caller 33 (Charlie Liberal):  
+That's the bottom line.
 
 [01:57:33] Art Bell:  
 You are. Yeah, you are right about that. Thanks, Charles. He's right about that. The campaign right now is going so poorly. I mean, I couldn't script it to go any more poorly for Bob Dole. The latest today is that Bob Dole will now no longer seek to reverse the assault weapons ban. He's given up on that one. So there you are, and he weakly says, "Well, a bunch of those guns are now available anyway." So he will not attempt to reverse that that ban. You know, by the time they're done, that is Bill Clinton stealing what few ideas Bob Dole has had, and Bob Dole compromising toward the left. There's going to be absolutely no difference whatsoever between those two guys, except their age. That's going to be all that's left.

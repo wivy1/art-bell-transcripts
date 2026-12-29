@@ -1472,10 +1472,16 @@ Yeah.
 Useless eaters. All right, George.
 
 [01:24:53] George Green:  
-Reusable containers, whatever. At that time, I mean, we're nothing. There was the terminology right now. We're nothing more than a commodity. Yeah.
+Expendable containers, whatever. At that time, I mean, we're nothing. There was the terminology
+
+[01:24:58] Art Bell:  
+George.
+
+[01:24:59] George Green:  
+right now. We're nothing more than a commodity.
 
 [01:25:01] Art Bell:  
-Okay. Hold on, George. We're going to take a break and we'll be right back. I think.
+Yeah. Okay. Hold on, George. We're going to take a break and we'll be right back. I think.
 
 [01:27:04] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1916,10 +1922,16 @@ Okay, proceed.
 Okay, there's only two things on your show that I've heard in the past like five years that really frighten me. The first thing is your coast or ghost to coast.
 
 [01:45:27] Art Bell:  
-Ghost to Ghost. Yes.
+Ghost to Ghost?
 
-[01:45:29] Caller 17:  
-Yes. Every time I hear the ghost stories, I have to turn the radio down really low. So it's just you know noise in the background.
+[01:45:28] Caller 17:  
+Yes.
+
+[01:45:29] Art Bell:  
+Yes.
+
+[01:45:30] Caller 17:  
+Every time I hear the ghost stories, I have to turn the radio down really low. So it's just you know noise in the background.
 
 [01:45:37] Art Bell:  
 See, I have the opposite reaction to it. I turn that up high and listen to it very carefully. Okay, Ghost to Ghost.

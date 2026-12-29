@@ -170,7 +170,7 @@ I- well, frankly, I have no idea. I have no idea, but I think, you know, sometim
 Oh yes, well, or try to imagine the missing lines. That's a riot. That's an absolute- so-
 
 [00:16:46] Zecharia Sitchin:  
-Well, now I- this is the first time, by the way, I mentioned it to anybody.
+Well, now, now I- this is the first time, by the way, Art, I- I mentioned it to anybody.
 
 [00:16:51] Art Bell:  
 Well, now, Zecharia-
@@ -1010,7 +1010,7 @@ I mean, everybody, the NIH is using aura studies.
 Sure. Sure.
 
 [01:09:15] Dannion Brinkley:  
-And that Russian guy, I just saw a report on a guy who is taking aura measurements with a Kirlian camera that is being built into Russian fighter planes.
+And that Russian guy, I just saw a report on a guy who is taking auric measurements with a Kirlian camera that is being built into Russian fighter planes.
 
 [01:09:26] Art Bell:  
 Oh, I know that, but back then, of course, no aura talk.
@@ -1631,7 +1631,7 @@ Well, it might be why. But I mean-
 Anyway, the point is- Okay.
 
 [01:48:35] Dannion Brinkley:  
-Yeah, then I moved into this cathedral. This what would because I've been in the cathedrals of Europe, and I have since seen that's what it was like. I'd never been in the cathedral of Europe before the near-death experience.
+And then- yeah, then I moved into this cathedral. This what would because I've been in the cathedrals of Europe, and I have since seen that's what it was like. I'd never been in the cathedral of Europe before the near-death experience.
 
 [01:48:47] Art Bell:  
 It starts to sound a little religious here at the cathedral.
@@ -2180,7 +2180,7 @@ Is it continuing to fade?
 Well, to a certain point, thank God. Now I only know 90% of everybody's business, you know, but I don't have the power of the mind skills that I had when I could move objects and I could, you know, affect electricity. These are things in the first 2 years, like '76 and '77. I could do. I could change and put my hand over watches and like LED watches, not like, you know, like making watches stop or start. It have to be electronic. But those things have subsided. But the intuitive thing is, since I focus so much in end-of-life care, I believe that I can teach people how to do what I do. That's what `dannion.com` is about, and that's what you allow me to talk about. I- because-
 
 [02:23:36] Art Bell:  
-How do you think that you can really teach people to do what you do without them having had the profound experience that you-
+How do you- how do you think that you can really teach people to do what you do without them having had the profound experience that you-
 
 [02:23:46] Dannion Brinkley:  
 Compassion in Action. I mean, you know, just the foundation and the trainings, they really are the map. They disguise- I want everybody to be Harry Potter. I want everybody to have and feel that place.
@@ -3065,10 +3065,25 @@ Hi. Where are you?
 I'm in Austin, Texas. This is Eric.
 
 [02:59:25] Art Bell:  
-Yes, Eric. Right.
+Yes, Eric.
+
+[02:59:26] Dannion Brinkley:  
+Right.
 
 [02:59:26] Caller 7 (Eric):  
-Hi. How you doing? Welcome back. By the way, thank you. Also, that automation system is an ENCO system, isn't it?
+Hey, how you doing?
+
+[02:59:28] Dannion Brinkley:  
+Great.
+
+[02:59:28] Caller 7 (Eric):  
+Welcome back, by the way.
+
+[02:59:29] Art Bell:  
+Thank you.
+
+[02:59:29] Caller 7 (Eric):  
+Also, that- that automation system is an ENCO system, isn't it?
 
 [02:59:34] Art Bell:  
 I beg your pardon?

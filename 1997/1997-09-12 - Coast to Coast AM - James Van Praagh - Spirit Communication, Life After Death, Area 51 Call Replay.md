@@ -134,7 +134,13 @@ Right.
 The world around you, the world you see, the world you don't see, and you have to take extra care of your physical body, your mental body, emotional body, spiritual body. There's a lot to it. It's not all fun and games.
 
 [00:13:42] Art Bell:  
-Oh, I know that. Yeah. I'm going to have a guest on next week, James, that I haven't had on for a year, and it's because of his physical condition. When he does what he does, it drains him in such a way that he really doesn't function properly for quite a while. He's Gordon-Michael Scallion.
+Oh, I know that.
+
+[00:13:43] James Van Praagh:  
+Yeah.
+
+[00:13:43] Art Bell:  
+I'm going to have a guest on next week, James, that I haven't had on for a year, and it's because of his physical condition. When he does what he does, it drains him in such a way that he really doesn't function properly for quite a while. He's Gordon-Michael Scallion.
 
 [00:14:02] James Van Praagh:  
 Mm-hmm.
@@ -251,7 +257,13 @@ Well, when the molecules vibrate at a faster, faster rate of speed, that's where
 But occasionally, along comes somebody who is.
 
 [00:19:22] James Van Praagh:  
-Correct. That's right. Yes, I am that way, and I. But there are certain. It's very interesting because there are certain skills that various mediums will have.
+Correct. That's right. That's right.
+
+[00:19:24] Art Bell:  
+Yes. All right.
+
+[00:19:25] James Van Praagh:  
+And I, I am that way, and I. But there are certain. It's very interesting because there are certain skills that various mediums will have.
 
 [00:19:30] Art Bell:  
 Hold tight. We're at the bottom of the hour, and I've got to break here.
@@ -581,7 +593,13 @@ Well, I think the more we do know about the spirit world, I do believe it will h
 You know what a remote viewer is, right?
 
 [00:38:38] James Van Praagh:  
-Oh sure, definitely.
+Oh sure.
+
+[00:38:39] Art Bell:  
+Uh-huh.
+
+[00:38:39] James Van Praagh:  
+Definitely.
 
 [00:38:40] Art Bell:  
 What realm are remote viewers operating in?
@@ -1179,7 +1197,13 @@ Oh, I think it would be a major change. Society, the way we live our lives, woul
 Cast aside a lot of material interests.
 
 [01:22:26] James Van Praagh:  
-You bet. You bet. And you know, material things. We're here to learn through material things. They're not bad things. Those are good things. It's just that when they become your creator, those material things, they run your life, and it's not the right thing.
+You bet.
+
+[01:22:26] Art Bell:  
+That sort of thing.
+
+[01:22:27] James Van Praagh:  
+You bet. And you know, material things. We're here to learn through material things. They're not bad things. Those are good things. It's just that when they become your creator, those material things, they run your life, and it's not the right thing.
 
 [01:22:39] Art Bell:  
 But you said prejudices are carried. In other words, Archie Bunker dies. Archie Bunker's still Archie Bunker up in heaven, assuming he makes the ride.
@@ -1356,22 +1380,91 @@ As you're talking like miscarriages and things like this.
 Yes, and full term births who suddenly perish before they're born.
 
 [01:29:34] James Van Praagh:  
-I haven't. No, I haven't had that. Although I have had guides have come through, and other relatives of people have come through and said that that soul needed to go through that experience, and that person who was carrying that that being, that baby, had to go through the experience as well. That it was a shared agreement between them. And you know, you have to remember, just not every soul is supposed to have experiences of 70, 80, 90 years. Right. Only need 10 years, 20 years. Some only need to go to that birth experience. You know what I'm saying? So we can't measure things just by 70 or 80, 90 years longevity.
+I haven't. No, I haven't had that. Although I have had guides have come through, and other relatives of people have come through and said that that soul needed to go through that experience, and that person who was carrying that that being, that baby,
+
+[01:29:47] Caller 2:  
+Mm-hmm.
+
+[01:29:47] James Van Praagh:  
+had to go through the experience as well.
+
+[01:29:50] Caller 2:  
+Mm-hmm.
+
+[01:29:50] James Van Praagh:  
+That it was a shared agreement between them.
+
+[01:29:52] Caller 2:  
+I see.
+
+[01:29:53] James Van Praagh:  
+And you know, you have to remember, just not every soul is supposed to have experiences of 70, 80, 90 years.
+
+[01:29:59] Caller 2:  
+Right.
+
+[01:29:59] James Van Praagh:  
+Some only need 10 years, 20 years. Some only need to go to that birth experience.
+
+[01:30:03] Caller 2:  
+Mm-hmm.
+
+[01:30:04] James Van Praagh:  
+You know what I'm saying?
+
+[01:30:05] Caller 2:  
+Mm-hmm.
+
+[01:30:05] James Van Praagh:  
+So we can't measure things just by 70 or 80, 90 years longevity.
 
 [01:30:10] Caller 2:  
 I suppose.
 
+[01:30:11] James Van Praagh:  
+Yeah.
+
 [01:30:11] Art Bell:  
-Yeah. All right. Thank you very much. Thank you. I've quick question that I want to throw in here. What you do as a medium, you're well respected by everybody I've talked to. But there are a lot of people who claim to be mediums who are frauds.
+All right. Thank you very much.
+
+[01:30:13] James Van Praagh:  
+Thank you.
+
+[01:30:14] Art Bell:  
+I'm- quick question that I want to throw in here.
+
+[01:30:16] James Van Praagh:  
+Mm-hmm.
+
+[01:30:17] Art Bell:  
+What you do as a medium, you're well respected by everybody I've talked to. But there are a lot of people who claim to be mediums
+
+[01:30:27] James Van Praagh:  
+Mm-hmm.
+
+[01:30:27] Art Bell:  
+who are frauds.
 
 [01:30:28] James Van Praagh:  
-You betcha. Now loaded with them in this field. Loaded with them.
+You betcha.
+
+[01:30:29] Art Bell:  
+Now, wh-
+
+[01:30:29] James Van Praagh:  
+Loaded with them in this field.
+
+[01:30:32] Art Bell:  
+Yeah.
+
+[01:30:32] James Van Praagh:  
+Loaded with them.
 
 [01:30:32] Art Bell:  
 Yep, that's what I was going to say.
 
 [01:30:33] James Van Praagh:  
-Always having to prove myself. Yep, I agree. And I am one that goes out just like Houdini, who I love, goes out and I try to prove the frauds. Teach class, and I insist at the end of my classes that the individual they put a blindfold on and they start doing their demonstration. They can't do it, then they're not in the class. That's it.
+I'm always having to prove myself. Yep, I agree. And I am one that goes out just like Houdini, who I love, goes out and I try to prove the frauds. Teach class, and I insist at the end of my classes that the individual they put a blindfold on and they start doing their demonstration. They can't do it, then they're not in the class. That's it.
 
 [01:30:59] Art Bell:  
 Wow! All right, Wildcard line, you're on the air with James Van Praagh. Where are you, please? Hello.
@@ -1950,7 +2043,13 @@ Okay. More of a dark colored dog. Your dad, is he's very good sense of humor. He
 Yeah.
 
 [01:48:42] James Van Praagh:  
-He likes to laugh. Your father. Yeah. Understand that?
+He likes to laugh, your father.
+
+[01:48:44] Caller 5 (Darcy):  
+Yeah.
+
+[01:48:44] James Van Praagh:  
+You understand that?
 
 [01:48:45] Caller 5 (Darcy):  
 Oh yeah.
@@ -2142,13 +2241,25 @@ Uh huh. Because it's only two, and I'm going to tell you something which sounds 
 Huh.
 
 [01:53:04] James Van Praagh:  
-Okay. Someone bought a stuffed animal, or he received a stuffed animal. I don't know if it's a little horsey or what it was, but he said it was from him. Do you recognize that the stuffed animal recently?
+Okay. Someone bought a stuffed animal, or he received a stuffed animal. I don't know if it's a little horsey or what it was, but he said it was from him.
+
+[01:53:11] Caller 5 (Darcy):  
+Huh.
+
+[01:53:12] James Van Praagh:  
+Do you recognize that, the stuffed animal recently?
 
 [01:53:15] Caller 5 (Darcy):  
 There's so many around, but it's a possibility.
 
 [01:53:17] James Van Praagh:  
-Check, ask your wife about a stuffed animal, and see if there's one like a little horse or a pony, a little thing like that. Okay.
+Okay. Check, ask your wife
+
+[01:53:19] Caller 5 (Darcy):  
+Yeah.
+
+[01:53:19] James Van Praagh:  
+about a stuffed animal, and see if there's one like a little horse or a pony, a little thing like that. Okay.
 
 [01:53:23] Caller 5 (Darcy):  
 Thanks a lot, Jamie.
@@ -2358,7 +2469,19 @@ And you're coming from an intellectual point of view, and maybe it's a heavy, it
 You know, I'm going to be absolutely honest with you. I sit here wavering between thinking, you know, here's James telling somebody something that he could just be pulling out of the air and telling them and testing for a reaction, and sort of pursuing what seems like the more likely path. But I'm hearing you say things that seem to go beyond that in knowledge, and that's what's giving me the heebie-jeebies.
 
 [01:56:46] James Van Praagh:  
-Well, you see, the specialty that I have is that I give evidential details. Not, you know, come on, who makes furniture? Not every grandfather made furniture. And it gets better than that. These are these readings have been just okay for me. Usually they're pretty much more. But you know, at radio again, you're open to a lot of conditions. Of course, but it's pretty amazing in a demonstration with a just ordinary people. Majority of those people have never been to anything like this, and they don't believe in it. And I welcome skeptics. I love to have skeptics because I believe everyone should be skeptical as long as they have an open mind.
+Well, you see, the specialty that I have is that I give evidential details.
+
+[01:56:50] Art Bell:  
+Yes.
+
+[01:56:50] James Van Praagh:  
+Not, you know, come on, who makes furniture? Not every grandfather made furniture. And it gets better than that. These are these readings have been just okay for me. Usually they're pretty much more. But you know, at radio again, you're open to a lot of conditions.
+
+[01:57:02] Art Bell:  
+Of course.
+
+[01:57:03] James Van Praagh:  
+But it's pretty amazing in a demonstration with a just ordinary people. Majority of those people have never been to anything like this, and they don't believe in it. And I welcome skeptics. I love to have skeptics because I believe everyone should be skeptical as long as they have an open mind.
 
 [01:57:17] Art Bell:  
 What about the somewhat less than fully amazing James Randi? Why don't you go collect his million dollars?
@@ -2427,7 +2550,13 @@ Right, right. You know what, Fred? Let me just say one thing to you. Thoughts ar
 Okay.
 
 [01:59:00] James Van Praagh:  
-So, but what I'm trying to get the point is is that thoughts are real. So your uncle will receive your thoughts and prayers. So he knows how you feel. Yeah. You do not need a medium per se to go and answer it. You can go to him and talk to him yourself, and he will receive it. You might not be able to hear him like media might be able to, but you'll definitely be able to hear your thoughts.
+So, but what I'm trying to get the point is is that thoughts are real. So your uncle will receive your thoughts and prayers. So he knows how you feel.
+
+[01:59:08] Caller 7 (Fred):  
+Yeah.
+
+[01:59:08] James Van Praagh:  
+You do not need a medium per se to go and answer it. You can go to him and talk to him yourself, and he will receive it. You might not be able to hear him like media might be able to, but you'll definitely be able to hear your thoughts.
 
 [01:59:20] Caller 7 (Fred):  
 Great.

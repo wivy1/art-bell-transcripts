@@ -245,7 +245,25 @@ What are you going to think? Think about it.
 Well, you're gonna say rotten Yanks or whatever.
 
 [00:15:03] Michio Kaku:  
-Yeah, and then you're gonna say, hey, look, I can build suitcase bombs. No. I can build chaff, right? Decoys. I can simply multiply the number of warheads, and it's endless. It is endless. I tell you, man, it is very easy to put weapons in outer space. Very easy.
+Yeah, and then you're gonna say, hey, look, I can build suitcase bombs.
+
+[00:15:07] Art Bell:  
+No.
+
+[00:15:07] Michio Kaku:  
+I can build chaff.
+
+[00:15:09] Art Bell:  
+Right.
+
+[00:15:09] Michio Kaku:  
+Decoys.
+
+[00:15:10] Art Bell:  
+Right.
+
+[00:15:10] Michio Kaku:  
+I can simply multiply the number of warheads, and it's endless. It is endless. I tell you, man, it is very easy to put weapons in outer space. Very easy.
 
 [00:15:19] Art Bell:  
 Oh, I know. That's why I keep mentioning it.

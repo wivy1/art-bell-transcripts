@@ -1072,7 +1072,13 @@ Neil
 And is viewed with suspicion amongst the Muslim community in England.
 
 [01:47:33] Art Bell:  
-Okay, Neil, and caller, thank you. That was a good call, really a good call.
+Okay, Neil.
+
+[01:47:34] Neil Sanders:  
+Yeah.
+
+[01:47:34] Art Bell:  
+And caller, thank you. That was a good call, really a good call.
 
 [01:47:38] Neil Sanders:  
 Yeah, cheers, James.

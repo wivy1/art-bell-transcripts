@@ -441,13 +441,19 @@ Exactly, Whitley. In other words, if somebody had come from 1,000 light years aw
 That's right, and maybe their dimensions are just as limited, but different, and maybe they are struggling to cross through into our dimension. I think that it might have been again Martin Rees, who said on my program. It might. It was maybe it was another physicist. I'm not sure, but one of them said a very interesting thing. He said the way we understand these brane worlds now, these membrane - they call them "brane" because it's a contraction of "membrane" - that there is a kind of membrane between these universes, and this membrane that it is infinitely thin. In other words, it is all it is virtually non-existent. But it would take, as we understand it, more energy than exists in the universe, in our whole universe, to cross it. And so, if they figured out a way to cross it, that's awesome.
 
 [00:56:33] Art Bell:  
-With physics that we now understand, it would take that kind of energy.
+With physics that, that we now understand, it would take that, that kind of energy.
 
-[00:56:37] Whitley Strieber:  
-Yeah, yeah - that's right.
+[00:56:36] Whitley Strieber:  
+As we now understand.
 
-[00:56:39] Art Bell:  
-But perhaps they have come to some understanding of how to cross it briefly for some periods of time, or maybe they're getting better at it all the time, and maybe that's why we're experiencing more. I don't know, but I do. I wonder myself, Whitley, if as you point out, the government would finally announce something if it has anything to do with collective consciousness or the focusing of energy on a certain thought that would open that door? That might do the trick, huh?
+[00:56:37] Art Bell:  
+Yeah.
+
+[00:56:38] Whitley Strieber:  
+Yeah.
+
+[00:56:38] Art Bell:  
+That's right. But perhaps they have come to some understanding of how to cross it briefly for some periods of time, or maybe they're getting better at it all the time, and maybe that's why we're experiencing more. I don't know, but I do. I wonder myself, Whitley, if as you point out, the government would finally announce something if it has anything to do with collective consciousness or the focusing of energy on a certain thought that would open that door? That might do the trick, huh?
 
 [00:57:08] Whitley Strieber:  
 Well, I think that we - I would not be an advocate of that. I don't think that opening this door indiscriminately is the way to go.
@@ -805,7 +811,13 @@ Okay. Well, caller, what makes you certain that all of this is some sort of exte
 Well, first of all, let me explain to you something. I've gone through the missing time and ended up in places where it's two hours later, and I'm dropped off in a completely different area. I am a hypnotist for over 36 years. One time, they took me up in a craft where they adapted an exercise that hypnotists know, where they put the hands on the back and they take a person through a circular motion. They adapted the beams so that I and a friend went up in a craft. Another time, I was with this sighted girlfriend, and we both woke up and found a large puncture wound on our foreheads with a big knot. And she looked at it, and looked at me, and looked at her, and said, "Dan, we -" and we both felt them. They had tried to induce partial or amnesia when they brought us back. I've had markings on my body, just lots of different things.
 
 [02:07:57] Art Bell:  
-What about your sight? Well, I'm curious, Whitley. How in the world, when you hear stories like this, do you discern? No disrespect to the last caller, but how do you discern between people telling stories and imaginations and the real thing? I suppose you're - since you've been there and done that, you probably can discern, can't you?
+Okay.
+
+[02:07:57] Whitley Strieber:  
+What about your sight?
+
+[02:07:58] Art Bell:  
+All right. Well, I, I'm curious, Whitley. How in the world, when you hear stories like this, do you discern? No disrespect to the last caller, but how do you discern between people telling stories and imaginations and the real thing? I suppose you're - since you've been there and done that, you probably can discern, can't you?
 
 [02:08:19] Whitley Strieber:  
 Well, I can, to be honest with you, and it's true that people who really are in the experience generally always can. But at the same time, it's not appropriate for me to say, well, to pass judgment on people because maybe I'd be wrong. I mean, you know, I don't know. I mean, I think I can. I wouldn't presume to do that because the dialoguing that's necessary, part of it, has to do with letting all of that stuff come out, and over time, what is real will gradually be what is left over time, just the same way as panning for gold. If you keep panning, eventually, what you all you've got left in your pan is the gold.

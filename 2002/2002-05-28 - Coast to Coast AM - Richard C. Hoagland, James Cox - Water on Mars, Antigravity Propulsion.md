@@ -227,7 +227,13 @@ About, I think the temperature rises about a degree every 1,000 feet or somethin
 Mm-hmm.
 
 [00:07:14] Richard C. Hoagland:  
-So by the time you get down to you know a mile or so for the deepest you know gold or diamond mines, the temperature is in the like 110, 120 degrees. So they're assuming that if you have geothermal, which would be areothermal, using the right Mars nomenclature, energy sources under the Mars underground.
+So by the time you get down to you know a mile or so for the deepest you know gold or diamond mines,
+
+[00:07:20] Art Bell:  
+Uh-huh.
+
+[00:07:21] Richard C. Hoagland:  
+the temperature is in the like 110, 120 degrees. So they're assuming that if you have geothermal, which would be areothermal, using the right Mars nomenclature, energy sources under the Mars underground.
 
 [00:07:35] Art Bell:  
 Yes.

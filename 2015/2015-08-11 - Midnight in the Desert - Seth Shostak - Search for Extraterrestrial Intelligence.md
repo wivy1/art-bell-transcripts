@@ -658,7 +658,13 @@ Then, from the standpoint of somebody on the ground, they would say, "Okay, it t
 They would have only aged a couple of months, but still, they would have spent 1,400 linear years in travel, wouldn't they?
 
 [00:51:29] Seth Shostak:  
-Only by the calendar and the clock back on Earth. The clocks on their ship would have said, "Well, we've been here for three months or whatever it was." Yeah, that's relativity. I mean, it's nonintuitive.
+Only by the calendar and the clock back on Earth. The clocks on their ship would have said,
+
+[00:51:35] Art Bell:  
+Oh, really?
+
+[00:51:35] Seth Shostak:  
+"Well, we've been here for three months or whatever it was." Yeah, that's relativity. I mean, it's nonintuitive.
 
 [00:51:40] Art Bell:  
 Well, that's relatively cool.
@@ -1145,7 +1151,13 @@ It is off.
 Okay, excellent. Thank you. All right, it's midnight. You're on with Seth. Go ahead.
 
 [01:19:17] Caller 6 (Wade):  
-Hello, Art. How are you doing? This is Wade. Ham radio operators around the world are listening to you this evening, and I've got a question about the reason you need high-powered transmitters to listen. The spacecraft that just did the Pluto flyby has a maximum output of 12 watts. 12 watts isn't a lot of power, and it's got about a 30 dB gain antenna. That's one, and the other one it is called long path, and the signal does skip around the world. And a lot of times, I've been unable to work stations pointing my beam type antenna directly at them, but been able to operate with them through the long path.
+Hello, Art. How are you doing? This is Wade. Ham radio operators around the world are listening to you this evening, and I've got a question about the reason you need high-powered transmitters to listen. The spacecraft that just did the Pluto flyby has a maximum output of 12 watts.
+
+[01:19:32] Art Bell:  
+Mm-hmm.
+
+[01:19:33] Caller 6 (Wade):  
+12 watts isn't a lot of power, and it's got about a 30 dB gain antenna. That's one, and the other one it is called long path, and the signal does skip around the world. And a lot of times, I've been unable to work stations pointing my beam type antenna directly at them, but been able to operate with them through the long path.
 
 [01:19:53] Art Bell:  
 All right, opposite direction

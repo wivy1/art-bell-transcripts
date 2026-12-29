@@ -1169,13 +1169,25 @@ That's what part of that was.
 Oh, God, I've heard a lot of stories like this, and I think there are many. I have a very good friend that works for a major company, which I can't name. And I'm- when I- when he retires from this company, I'm going to have him on on the air, and we're going to tell some of these stories. But you are exactly right. That particular crash-
 
 [01:17:27] Caller 17:  
-Four- I think it was Flight 401, wasn't it?
+Four-
+
+[01:17:28] Art Bell:  
+And-
+
+[01:17:28] Caller 17:  
+I think it was Flight 401, wasn't it?
 
 [01:17:29] Art Bell:  
-401 or 409.
+401 or 409, I-
 
-[01:17:31] Caller 17:  
-They were chalky white looking, the individuals, but they looked solid.
+[01:17:30] Caller 17:  
+Four- they were chalky white looking, the individuals,
+
+[01:17:34] Art Bell:  
+And-
+
+[01:17:34] Caller 17:  
+but they looked solid.
 
 [01:17:35] Art Bell:  
 Listen to me. I'm telling you, I've heard privately told, not for attribution, stories just like the one you're telling me right now, and it's going on to this day. Aircraft are haunted.
@@ -1482,10 +1494,10 @@ Haven't you ever thought of having a priest in to try and stop it?
 It's never been threatening enough to, in my opinion, to call a priest. And I have tried to communicate with them.
 
 [01:33:53] Art Bell:  
-No offense, but I don't know how you sleep at night. I mean, it may not have done anything yet, but if- if those spirits are there, well, of course, they're there, but-
+No offense, but I don't know how you sleep at night. I mean, it may not have done anything yet, but if- if those spirits are there, well, of course, that's you-
 
 [01:34:02] Caller 20 (Henry):  
-They're- they're not harmful. They're just to be. I don't. They don't realize they're dead because of the way they died.
+They're- they're there, but they're- they're not harmful. They're just- I- to be- I don't- they don't realize they're dead because of the way they died.
 
 [01:34:09] Art Bell:  
 Oh, I've often wondered about that. Whether- whether spirits do realize they are dead.

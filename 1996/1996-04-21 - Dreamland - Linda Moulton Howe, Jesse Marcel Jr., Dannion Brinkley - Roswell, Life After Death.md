@@ -1348,10 +1348,10 @@ Thirteen fifty for each book and please write on the envelope. Art Bell is wonde
 Dannion, as always, it's a great pleasure. I'm glad we caught you at such a interesting moment in your existence.
 
 [01:55:11] Dannion Brinkley:  
-Before you go, Art, please explain that to me.
+Explain, before you go, Art, please explain that to me. What is the difference?
 
 [01:55:14] Art Bell:  
-What is I sense? I don't know. I sense a changed Dannion, an affected Dannion by being in Peru. I'm sure.
+I sense, I don't know. I sense a changed Dannion, an affected Dannion by being in Peru. I'm sure.
 
 [01:55:24] Dannion Brinkley:  
 Come, go with me, Art.

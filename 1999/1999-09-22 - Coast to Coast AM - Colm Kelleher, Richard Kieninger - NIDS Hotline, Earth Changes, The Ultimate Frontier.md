@@ -22,10 +22,16 @@ Yes, that's actually correct. As you probably know, we have been fairly low key 
 Fairly low key, Colm. Most people would say secretive.
 
 [00:07:37] Colm Kelleher:  
-Well, I've seen that word definitely secretive.
+Well, I've seen that word definitely used.
 
-[00:07:41] Art Bell:  
-But everybody needs to understand that your organization investigates unusual phenomena, and that as sometimes during the course of that investigation, not having the public trampling down the areas that you're investigating requires some degree of secrecy.
+[00:07:40] Art Bell:  
+Have you? Yes. Mm-hmm.
+
+[00:07:41] Colm Kelleher:  
+Secretive, but-
+
+[00:07:42] Art Bell:  
+Everybody needs to understand that your organization investigates unusual phenomena, and that as sometimes during the course of that investigation, not having the public trampling down the areas that you're investigating requires some degree of secrecy.
 
 [00:08:02] Colm Kelleher:  
 That's correct, because obviously, if we're trying to move into an elusive phenomenon, the chances are it's not going to hang around very often. If we have lots of people having picnics from the back of trucks, etc. So what we try to do is do the research as quietly as possible, and then when we can, when we feel we can stand behind the research, we then publish. But as I said, we're moving into a different element now, and briefly, what we've done is we've substantially upgraded an awful lot of our capabilities. We've hired a series of investigators.

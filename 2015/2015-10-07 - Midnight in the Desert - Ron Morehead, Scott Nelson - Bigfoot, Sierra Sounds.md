@@ -1485,11 +1485,11 @@ I'm doing fine.
 [01:57:49] Caller 3:  
 Great. Very impressive recordings.
 
-[01:57:53] Art Bell:  
-Yes.
+[01:57:52] Art Bell:  
+Oh, yes. Yes, yes.
 
-[01:57:53] Caller 3:  
-Yes. Main reason I called is the Sierras are very near and dear to me, and I used to do a lot of backpacking for weeks at a time back in the early '80s. And the one that sent chills down my spine was the one with the rocks. My wife woke me up one night on one of our treks, and
+[01:57:54] Caller 3:  
+Main reason I called is the Sierras are very near and dear to me, and I used to do a lot of backpacking for weeks at a time back in the early '80s. And the one that sent chills down my spine was the one with the rocks. My wife woke me up one night on one of our treks, and
 
 [01:58:13] Art Bell:  
 Not with rocks, I hope.

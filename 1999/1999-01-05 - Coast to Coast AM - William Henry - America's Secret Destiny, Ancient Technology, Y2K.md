@@ -1797,7 +1797,13 @@ Yes.
 Yeah, hi. I also disagree with your guest about the meaning of the Great Seal on the back of the dollar bill. That was designed by Freemasons, and it's not the Eye of God on the top of it. That's the Eye of their God, Lucifer. And you can prove it by take a hexagram.
 
 [02:06:21] Art Bell:  
-Hold it, hold it, hold it. Hang on. Slow up here. The God Lucifer, their God, the Masons' God is Lucifer, is what you just said. Will you?
+Hold it, hold it, hold it.
+
+[02:06:22] William Henry:  
+Hang on.
+
+[02:06:22] Art Bell:  
+Slow, slow up here. The God Lucifer, their God, the Masons' God is Lucifer, is what you just said. William?
 
 [02:06:29] Caller 9:  
 Yes. A top Freemason named Albert Pike admitted that in his book Morals and Dogma.

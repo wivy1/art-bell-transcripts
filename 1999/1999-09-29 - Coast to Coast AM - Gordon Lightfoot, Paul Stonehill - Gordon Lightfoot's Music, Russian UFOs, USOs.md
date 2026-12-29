@@ -1500,13 +1500,25 @@ Listen, I have a question for both of you. You know, I've been listening to you 
 Yes, sir.
 
 [02:08:25] Caller 4 (Dave):  
-And you know, this thing about the NASA and the security, I'm beginning to wonder if you are under direct orders of NASA to maintain security, and let's suppose that the top management in the government has got messages from these aliens to say, if you divulge this, we will do very damaging things. But you wanted to get the message out.
+And you know, this thing about the NASA and the security, I'm beginning to wonder if you are under direct orders of NASA to maintain security, and let's suppose that the top management in the government has got messages from these aliens to say, if you divulge this, we will do very damaging things.
+
+[02:08:43] Art Bell:  
+Yes.
+
+[02:08:43] Caller 4 (Dave):  
+But you wanted to get the message out.
 
 [02:08:46] Art Bell:  
 Yes.
 
 [02:08:47] Caller 4 (Dave):  
-Wouldn't you try to put it out in kind of a coded way by giving really stupid explanations? And my question to Paul is, having come from the Soviet Union, they may be a little more familiar with passive resistance to direct governmental authority. And Paul, if you were going to resist something where you knew you spoke out directly, you could be bodily harmed. Would it seem reasonable to put out explanations through management that might slide through, or some other kind of passive resistance things? And do you know of any other incidents, either in the U.S. or Russia, where really silly explanations come out from very intelligent people that would kind of like make claims that would make you very skeptical of what you just heard?
+Wouldn't you try to put it out in kind of a coded way
+
+[02:08:50] Art Bell:  
+Yes.
+
+[02:08:50] Caller 4 (Dave):  
+by giving really stupid explanations? And my question to Paul is, having come from the Soviet Union, they may be a little more familiar with passive resistance to direct governmental authority. And Paul, if you were going to resist something where you knew you spoke out directly, you could be bodily harmed. Would it seem reasonable to put out explanations through management that might slide through, or some other kind of passive resistance things? And do you know of any other incidents, either in the U.S. or Russia, where really silly explanations come out from very intelligent people that would kind of like make claims that would make you very skeptical of what you just heard?
 
 [02:09:30] Paul Stonehill:  
 Excellent. Actually, it's a very good idea. I think it's quite possible there may be people who are fed up and need to find a way to express themselves, and maybe that's the way. I maybe there are other ways. I once met here, a former U.S. top gun flyer, and I hope he's still alive. He had flown a lot of aircraft during the 1950s. He doesn't believe in God and devil and UFOs, but he did tell me that in back in 1955, I think, he was called to chase something that was speeding through the sky at incredible speed. And he said, "Not us, not the Russians. We did not have such technology." And he chased it over two states.

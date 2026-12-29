@@ -397,8 +397,8 @@ Correct. Correct.
 [00:28:48] Lorraine Day:  
 All right. And if you see a dead animal on the road and vultures are eating it, the vultures did not attract the dead animal. The dead animal attracted the vultures.
 
-[00:28:57] Art Bell:  
-Of course, yes.
+[00:28:56] Art Bell:  
+Attracted the vultures. Yes, of course, yes.
 
 [00:28:57] Lorraine Day:  
 It is the dead and dying tissue that attracts the cleanup crew. Bacteria and viruses are the cleanup crew. When they come in, they are attacking the already dead and dying tissue in your body that got that way because of the way we eat and the way we live, and so they're actually our friends. They come in and they start to clean up the mess, and when they do, they clean out the toxins, pour it into your bloodstream, so your bloodstream can get rid of it. But when they do so, those toxins give you symptoms. Then you go to the doctor, and the doctor says you have a disease because you have these symptoms, and we'll give you a drug to stop these symptoms. But then you still have a dirty body that needs to be cleaned out, and it will just wait for another sickness to come along. You see what I mean?
@@ -1753,7 +1753,13 @@ Okay.
 Well, I was actually all right before the show. I'm not sure about now.
 
 [01:58:36] Caller 8:  
-I had a question for the doctor. Considering her where she was, and your, doctor, your view on the medical field now. I mean, I work in the medical field now, but I'm not a doctor. But I'm considering maybe doing that. Would you still recommend that?
+I had a question for the doctor.
+
+[01:58:38] Art Bell:  
+Sure.
+
+[01:58:38] Caller 8:  
+Considering her where she was, and your, doctor, your view on the medical field now. I mean, I work in the medical field now, but I'm not a doctor. But I'm considering maybe doing that. Would you still recommend that?
 
 [01:58:52] Lorraine Day:  
 Going to medical school, you mean?

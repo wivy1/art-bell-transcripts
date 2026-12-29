@@ -192,8 +192,8 @@ And in his research, has he come up with any data?
 [00:21:28] Kathy Kramer:  
 Well, they what they what I have is just we had some information about a lake, but he still I still have to wait for the final I guess you'd say final analysis from him.
 
-[00:21:42] Edward A. Dames:  
-Well, you won't get it. Lyn Buchanan worked for me, and he was my database manager at the unit, my military unit. And he was not a remote viewer. In fact, he he I attempted to train him per his request, but he did not complete the training course because he did not have the discipline to do that. And for him to say that he was a remote viewer is tantamount to saying that for let's say an aircraft mechanic on a flight line saying that he's a pilot. So they may be able to taxi the plane up and down the runway, but they can't take it off and they can't find their way back again too. So what I'm saying is that there is he does not possess the expertise, nor does anyone in the world outside of PSI TECH to use psychically derived data and guarantee the results. So this is the kind of company that we are, and we do guarantee our results. So that when we say not only is your brother dead, not only is he the victim of a homicide, and not only is he buried in the state of Montana, but we're going to provide information about we're going to reconstruct the event. And, uh-
+[00:21:41] Edward A. Dames:  
+Mm-hmm. Well, you won't get it. Lyn Buchanan worked for me, and he was my database manager at the unit, my military unit. And he was not a remote viewer. In fact, he he I attempted to train him per his request, but he did not complete the training course because he did not have the discipline to do that. And for him to say that he was a remote viewer is tantamount to saying that for let's say an aircraft mechanic on a flight line saying that he's a pilot. So they may be able to taxi the plane up and down the runway, but they can't take it off and they can't find their way back again too. So what I'm saying is that there is he does not possess the expertise, nor does anyone in the world outside of PSI TECH to use psychically derived data and guarantee the results. So this is the kind of company that we are, and we do guarantee our results. So that when we say not only is your brother dead, not only is he the victim of a homicide, and not only is he buried in the state of Montana, but we're going to provide information about we're going to reconstruct the event. And, uh-
 
 [00:22:56] Kathy Kramer:  
 So that was, uh-huh.
@@ -688,7 +688,13 @@ No, I don't. In fact, we're working, as you know, some serious survival issues.
 I know.
 
 [01:12:25] Edward A. Dames:  
-And those, those plus the what we did volunteer to do was the Kramer case. Right. As that's
+And those, those plus the what we did volunteer to do was the Kramer case.
+
+[01:12:32] Art Bell:  
+Right.
+
+[01:12:32] Edward A. Dames:  
+As, uh, as-
 
 [01:12:33] Art Bell:  
 That's right. And you said this would be somewhere down line, and so that's exactly correct. I recall.

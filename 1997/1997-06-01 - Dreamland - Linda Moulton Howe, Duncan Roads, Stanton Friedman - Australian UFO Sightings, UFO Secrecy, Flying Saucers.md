@@ -250,8 +250,8 @@ And at frequent intervals.
 [00:52:39] Art Bell:  
 Okay, so then Major Marcel had there been one or twenty, would have instantly, instantly recognized a weather balloon. One or two.
 
-[00:52:49] Stanton Friedman:  
-Yes, and not only that, he never reported seeing string holding these things together. The radar reflectors were flimsy kind of things. They had to be very lightweight, you understand. So, sort of like kites, also wood and very thin aluminum foil, and any three-year-olds can tear. And so he was familiar with balloons. He had courses in radar. The use of radar for monitoring things in the sky. Served in the Pacific, Colonel Blanchard. Same way, you know. There was warfoot. They were both involved in it, and Roswell itself launched balloons every day. And so, there's no question that he would have recognized one of the things that impressed him. And from our first conversation, he said this was that there was nothing conventional.
+[00:52:48] Stanton Friedman:  
+Of course. Yes, and not only that, he never reported seeing string holding these things together. The radar reflectors were flimsy kind of things. They had to be very lightweight, you understand. So, sort of like kites, also wood and very thin aluminum foil, and any three-year-olds can tear. And so he was familiar with balloons. He had courses in radar. The use of radar for monitoring things in the sky. Served in the Pacific, Colonel Blanchard. Same way, you know. There was warfoot. They were both involved in it, and Roswell itself launched balloons every day. And so, there's no question that he would have recognized one of the things that impressed him. And from our first conversation, he said this was that there was nothing conventional.
 
 [00:53:35] Art Bell:  
 All right. Well, this is very impressive and undeniable. If your soulmate Phil Klass were here, what would he say, confronted with what you just said?
@@ -707,7 +707,13 @@ The cult of SETI.
 Well, what is a cult? It's got charismatic leadership, a strong dogma, strong resistance to outside ideas, and a strong notion of its own importance. If that doesn't describe SETI, and no evidence, that's the worst part.
 
 [01:38:27] Art Bell:  
-All right. Look, if I don't go to the phones, I'm going to be in trouble. So the ever persistent voice from Arizona, I think you're on the air with Stanton Friedman. Good, good evening.
+All right. Look, if I don't go to the phones, I'm going to be in trouble.
+
+[01:38:31] Stanton Friedman:  
+All right.
+
+[01:38:31] Art Bell:  
+So the ever persistent voice from Arizona, I think you're on the air with Stanton Friedman. Good, good evening.
 
 [01:38:39] Caller 1 (Fritz):  
 Good evening. This is Fritz from Phoenix, of course.

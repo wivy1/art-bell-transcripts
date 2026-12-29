@@ -1761,7 +1761,7 @@ Oh, I certainly will.
 And just wanted to thank you for your programming and thanks. I hope that you and your wife and everybody are okay, and I hope we all have a little prayer in our hearts tonight.
 
 [02:16:38] Art Bell:  
-Indeed, thank you very much. You know, a lot of people have different views about a higher power, God, but I believe in it. You know, I certainly believe in a higher power, and I believe that prayer works. I know. I can say more than that. I know prayer works. We have done experiments that it conclusively prove prayer works, and so I think yeah, prayer would be appropriate. So many lives have been lost. They're not even talking yet about how many thousands, maybe tens of thousands. It was my understanding that 50,000 people on an average workday worked in those buildings, those 110-story buildings that came tumbling down. 50,000 people on an average day, 100,000 visiting those buildings, the Twin Towers, 100,000 people. So they're not even they're saying that the number may be more than New York can handle. Mayor Giuliani said that the number when it's finally known may be more than they can handle. Wildcard line, you're on the air. Hello.
+Indeed, thank you very much. You know, a lot of people have different views about a higher power, God, but I believe in it. You know, I certainly believe in a higher power, and I believe that prayer works. I- no, I can say more than that. I know prayer works. We have done experiments that it conclusively prove prayer works, and so I think yeah, prayer would be appropriate. So many lives have been lost. They're not even talking yet about how many thousands, maybe tens of thousands. It was my understanding that 50,000 people on an average workday worked in those buildings, those 110-story buildings that came tumbling down. 50,000 people on an average day, 100,000 visiting those buildings, the Twin Towers, 100,000 people. So they're not even they're saying that the number may be more than New York can handle. Mayor Giuliani said that the number when it's finally known may be more than they can handle. Wildcard line, you're on the air. Hello.
 
 [02:17:53] Caller 28 (Richard):  
 Yes. Hi, Art. This is Richard. I'm a truck driver in Waco, Texas, right at the moment.
@@ -1866,7 +1866,7 @@ Oh, he just said all those souls, and I just had an image of all those souls. I'
 Yes, ma'am.
 
 [02:24:48] Caller 30:  
-I wish it was better circumstances, but after a whole day of watching so much, and thank you so much. Battery's gonna go dead. Oh my gosh! And I have so much to say. The building you were talking about-it did look like it fell, kind of odd, didn't it?
+I wish it was better circumstances, but after a whole day of watching so much and listening to so much. Battery's gonna go dead. Oh my gosh! And I have so much to say. The building you were talking about-it did look like it fell, kind of odd, didn't it?
 
 [02:25:04] Art Bell:  
 Yes.
