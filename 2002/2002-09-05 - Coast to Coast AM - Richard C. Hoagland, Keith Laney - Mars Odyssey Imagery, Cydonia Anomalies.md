@@ -814,8 +814,11 @@ Right.
 [00:32:15] Richard C. Hoagland:  
 Now look at the profile. The face, by the way, is the little yellow blip just to the left of the big red blip. You see it?
 
-[00:32:26] Art Bell:  
-It looks like a tiny little yellow pyramid on the graph. Yes, yes, yes, yes. I see it.
+[00:32:26] Richard C. Hoagland:  
+It looks like a tiny little yellow pyramid on the graph.
+
+[00:32:30] Art Bell:  
+Yes, yes, yes, yes. I see it.
 
 [00:32:32] Richard C. Hoagland:  
 All right, that's the face. Everything to the left of that is north.

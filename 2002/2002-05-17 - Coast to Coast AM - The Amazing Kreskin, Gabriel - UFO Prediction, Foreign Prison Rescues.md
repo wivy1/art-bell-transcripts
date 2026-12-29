@@ -98,13 +98,13 @@ That's all right.
 I said it in March, but I'm glad you're tracking me after a show. Sometimes I get a little bit disoriented. But it'll be in May or June, and as I said in March. But when Regis and some of the shows started discussing it three weeks ago, I thought I have to follow through further what I promised. I said last March that when I came back to the states, I would further formalize what I my position. And I went on the Fox News Network. I've known Roger Ailes, who's the head of Fox, for many years since he, you know, was with Mike Douglas, and then when he went to Nixon, worked for Nixon, and then he worked for Reagan and then became Bush's campaign manager. The first, the first election. The second was a disaster for Bush. Roger left and said he had had it with politics. He went back to head a network. I went to them two weeks ago Monday morning and handed them a letter, in my own handwriting, that further said, as I promised, if I fail, that I would turn over $50,000 to them, to the news network staff, for them to distribute to whatever charities they see fit. The reason I made, Art, the reason I made is-
 
 [00:12:31] Art Bell:  
-I stop for a second. I'm sorry. Let's go back to why you did this in the first place. I would be interested to know.
+I stop for a second. I'm sorry. Let's go back to why you did this in the first place. I would be interested to know how this came to you.
 
 [00:12:38] The Amazing Kreskin:  
 First of all, I am not. I'm really not into. For many years, I just turned against the ideas of making predictions. There's a whole story about this,
 
 [00:12:48] Art Bell:  
-Right? But you just saw. You just did. So let's get this out of the way. How did this come to you?
+Right, but you just did so. You just did so. Let's get this out of the way. How did this come to you?
 
 [00:12:54] The Amazing Kreskin:  
 I made a clear, concise conclusion after thinking about it for literally a day, a day and a half. And I turned to my road manager, and he said, "You're out of your mind. Why are you saying this?" I said, "I'm absolutely certain this is going to take place, but I'm also certain, and I hope I'm here. I'm going home every Monday, Tuesday, and Wednesday because of work in the East Coast. I hope I'm here. The day or day will happen because one way or the other. I'm going to hold a press conference the next day and explain a couple of things. The further reasons behind this, and why I feel in the climate of the world today, since 9/11, that this takes on remarkably more serious significance than just some report that's going to be talked about for the next century.
