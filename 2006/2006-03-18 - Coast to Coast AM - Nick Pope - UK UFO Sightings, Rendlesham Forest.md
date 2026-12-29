@@ -52,10 +52,22 @@ But it was for the cats.
 Yeah.
 
 [00:12:34] Caller 1:  
-And anyway, the other thing when you're on the telephone, cats don't know what a phone is. They hear you talking. They think you're talking to them. And why aren't you paying attention to them? Well, that's why they're always bugging you when you're on the phone.
+And anyway, the other thing when you're on the telephone, cats don't know what a phone is. They hear you talking. They think you're talking to them. And why aren't you paying attention to them?
+
+[00:12:42] Art Bell:  
+Well.
+
+[00:12:42] Caller 1:  
+That's why they're always bugging you when you're on the phone.
 
 [00:12:44] Art Bell:  
-I have five of them, so close. Close your eyes and try and imagine what it's like to have five cats. Every one of them a darling, but they all well. There is something about a closed door that causes alarms go to go off in a little cat brain inside that little furry head. Alarm bells go off, and doors must not be closed. And whatever's going on on the other side of that closed door is obviously more interesting than where they are. So even though they have the entire house to roam and trouble to get in, it is that one room they must get in. In that case, my studio. Wild card line, you're on the air. Hello.
+I have five of them, so-
+
+[00:12:45] Caller 1:  
+I have three.
+
+[00:12:46] Art Bell:  
+Close, close your eyes and try and imagine what it's like to have five cats. Every one of them a darling, but they all well. There is something about a closed door that causes alarms go to go off in a little cat brain inside that little furry head. Alarm bells go off, and doors must not be closed. And whatever's going on on the other side of that closed door is obviously more interesting than where they are. So even though they have the entire house to roam and trouble to get in, it is that one room they must get in. In that case, my studio. Wild card line, you're on the air. Hello.
 
 [00:13:26] Caller 2:  
 Hey, Art. Hey. I want to know. There's a lot of things I'd love to do both, but I want to know if you were to talk to somebody from the future, let's just say that's me. What would be the one science question you would absolutely want to know first and foremost?
@@ -1033,10 +1045,16 @@ That is. That's what I'm saying. It is happening in Britain, and you know, it's 
 And France is quite open. Italy is quite open. I went to a conference a couple of years back, and the Italian Air Force sent a delegation in full uniform to give a presentation. Now you don't see that in many countries.
 
 [00:48:33] Art Bell:  
-No, you don't.
+No, you don't. Even the-
 
-[00:48:34] Nick Pope:  
-Even Brazil, of course. Yeah. And
+[00:48:35] Nick Pope:  
+And Brazil, of course.
+
+[00:48:36] Art Bell:  
+Yeah.
+
+[00:48:36] Nick Pope:  
+And
 
 [00:48:37] Art Bell:  
 Even the Vatican.

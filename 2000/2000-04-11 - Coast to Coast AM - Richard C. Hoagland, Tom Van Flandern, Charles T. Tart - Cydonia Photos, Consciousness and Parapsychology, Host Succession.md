@@ -1136,7 +1136,13 @@ Mm-hmm.
 Not only is it possible, but he can do it.
 
 [01:37:03] Charles T. Tart:  
-Well, we also know, you know, call it psychokinesis instead of remote influencing. I mean, remote influencing sounds like a more scientific and new term, but we've known about psychokinesis abilities for years. People can influence biological preparations. You bet. They can influence other people's physiology. They can influence dice, electronic machines. Most of the time, it's a very small influence in terms of the actual quantity of it. So, in that sense, you don't have to worry about it practically. But presumably, somebody might learn to get very good at it.
+Well, we also know, you know, call it psychokinesis instead of remote influencing. I mean, remote influencing sounds like a more scientific and new term, but we've known about psychokinesis abilities for years. People can influence biological preparations.
+
+[01:37:17] Art Bell:  
+You bet.
+
+[01:37:17] Charles T. Tart:  
+They can influence other people's physiology. They can influence dice, electronic machines. Most of the time, it's a very small influence in terms of the actual quantity of it. So, in that sense, you don't have to worry about it practically. But presumably, somebody might learn to get very good at it.
 
 [01:37:34] Art Bell:  
 Well, they should come here to Nevada and Las Vegas if they do.
@@ -1826,7 +1832,13 @@ And it can certainly be the case if the out of the body experience is a purely s
 Yes,
 
 [02:50:11] Charles T. Tart:  
-It's not visible down in the room, but anybody floating near the ceiling could see it. Yes. Well, she had a number of out of the body experiences that she'd wake up and tell me about over the several nights I studied her. There was a unique brainwave pattern with it that was really interesting. Would give me clues as to how to do research if I ever wanted to train people.
+It's not visible down in the room, but anybody floating near the ceiling could see it.
+
+[02:50:15] Art Bell:  
+Yes.
+
+[02:50:15] Charles T. Tart:  
+Well, she had a number of out of the body experiences that she'd wake up and tell me about over the several nights I studied her. There was a unique brainwave pattern with it that was really interesting. Would give me clues as to how to do research if I ever wanted to train people.
 
 [02:50:27] Art Bell:  
 Now you're cooking. What? What? And different in what way? Can you describe in what way?
@@ -2114,13 +2126,31 @@ My first name is Alan.
 Alan. Great to have you. What's up?
 
 [03:18:12] Caller 2 (Alan):  
-Yes. Well, many things that the doctor spoke about marijuana struck a deep chord in me. I can't speak as a Rastafarian. I share some of their beliefs. The doctor may know a little bit about the belief. I'm a little nervous. First, well, just think about what we've been touching upon. The Rastas view the world. First of all,
+Yes. Well, many things that the doctor spoke about marijuana struck a deep chord in me. I can't speak as a Rastafarian. I share some of their beliefs. The doctor may know a little bit about the belief. I'm a little nervous. First,
+
+[03:18:34] Art Bell:  
+Well, just think about-
+
+[03:18:34] Caller 2 (Alan):  
+What we've been touching upon, the Rastas view the world-
+
+[03:18:40] Art Bell:  
+What? First of all,
+
+[03:18:41] Caller 2 (Alan):  
+As-
 
 [03:18:42] Art Bell:  
 Hold it, slow down. What's that? What's a Rast?
 
 [03:18:45] Caller 2 (Alan):  
-Rastafari? Yeah, it's a spiritual belief originating out of Jamaica. Reggae music is an outgrowth of that, as a musical expression of that, especially in the classic days of the '70s.
+Rastafari?
+
+[03:18:46] Art Bell:  
+Yeah.
+
+[03:18:47] Caller 2 (Alan):  
+It's a spiritual belief originating out of Jamaica. Reggae music is an outgrowth of that, as a musical expression of that, especially in the classic days of the '70s.
 
 [03:19:02] Art Bell:  
 Well, music itself produces an altered state, right?

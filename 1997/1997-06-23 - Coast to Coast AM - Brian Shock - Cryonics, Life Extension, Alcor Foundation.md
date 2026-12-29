@@ -815,7 +815,13 @@ Okay. I didn't think it was that loud. Well, just one second.
 All right. Holding while you do that.
 
 [01:22:51] Caller 3:  
-Okay. That's better. Now, a couple of things. First off, I wanted to note that the some of the social issues involved with integration of a reanimated person back into society have been dealt with back in the '50s. Actually, Robert Heinlein's novel *The Door into Summer* comes to immediate mind, and also the problem of voluntary suicide and with regard to a life extended society was touched upon in *Time Enough for Love*, which he also wrote. I was wondering about your the what Alcor is doing with regard to popular acceptance. I've noticed there was an episode of ER this season which dealt with a patient who arrived in the emergency room with a life extension company bracelet on his arm, and they had to freeze the body. Wow. While waiting for you know somebody to come from California to collect the body, and on The Nanny of all places, they were they did an episode where they talked about cryonics, and I recognized the actors holding a copy of Cryonics: Reaching for Tomorrow.
+Okay. That's better. Now, a couple of things. First off, I wanted to note that the some of the social issues involved with integration of a reanimated person back into society have been dealt with back in the '50s. Actually, Robert Heinlein's novel *The Door into Summer* comes to immediate mind, and also the problem of voluntary suicide and with regard to a life extended society was touched upon in *Time Enough for Love*, which he also wrote. I was wondering about your the what Alcor is doing with regard to popular acceptance. I've noticed there was an episode of ER this season which dealt with a patient who arrived in the emergency room with a life extension company bracelet on his arm, and they had to freeze the body.
+
+[01:23:38] Art Bell:  
+Wow.
+
+[01:23:38] Caller 3:  
+While waiting for you know somebody to come from California to collect the body, and on The Nanny of all places, they were they did an episode where they talked about cryonics, and I recognized the actors holding a copy of Cryonics: Reaching for Tomorrow.
 
 [01:23:51] Brian Shock:  
 Right. Prop. Yeah, I actually talked to them about that. The writers for the show called me and asked about some information, so I sent that to them. I would have been interested in seeing that episode. I didn't happen to see that one. I wasn't.
@@ -2225,7 +2231,19 @@ Well, we have a. It seems like we're setting up a paranoia about UFOs and what's
 Sir, we talk many nights about UFOs, but we are not talking about UFOs tonight.
 
 [02:49:55] Caller 21 (Ernie):  
-All right. Well, you talked about cryogenics. All right, but cryogenics. I don't. I in that field, I think that that it's. I think it's something that we shouldn't be messing with. Why? Because it's not. Yes. It's not something that that that we really understand enough about.
+All right. Well, you talked about cryogenics. All right, but cryogenics. I don't. I in that field, I think that that it's. I think it's something that we shouldn't be messing with.
+
+[02:50:08] Art Bell:  
+Why?
+
+[02:50:09] Caller 21 (Ernie):  
+Because it's not.
+
+[02:50:15] Art Bell:  
+Yes?
+
+[02:50:16] Caller 21 (Ernie):  
+It's not something that that that we really understand enough about.
 
 [02:50:20] Art Bell:  
 Well, there's lots of things we mess with that we don't understand. That's how we make progress. I mean, would you have been sitting there when Alexander Graham Bell was about to try and do heresy of sending voice over wire? And would you have been saying, "Now, Alexander, you've got to stop that. We don't understand about these kinds of things, and you don't want to send a voice over a wire."

@@ -1493,7 +1493,13 @@ Hi, this is Golden in Houston on KTRH 740.
 Texas, yes, sir.
 
 [02:46:44] Caller 13 (Golden):  
-Yes, the photos inside the crop circle with the time dilation effect. Yes. Effect that seems to be the camera effect seems to be because of the time dilation. And are the cameras or the watches digital or mechanical that have been affected?
+Yes, the photos inside the crop circle with the time dilation
+
+[02:46:49] Art Bell:  
+Yes.
+
+[02:46:50] Caller 13 (Golden):  
+effect that seems to be the camera effect seems to be because of the time dilation. And are the cameras or the watches digital or mechanical that have been affected?
 
 [02:47:07] Art Bell:  
 Uh huh. Good question. Only digital stuff and cameras, or what, Professor?

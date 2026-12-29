@@ -596,10 +596,10 @@ Do you mean how often we can?
 Yeah, yeah. How often you're able? You know, if you have somebody right there, how often you're able to restart a heart versus how often you call the time of death?
 
 [00:43:04] Sam Parnia:  
-Well, that depends on a number of different circumstances. For example, you know, how long someone's heart had stopped in the first place. The longer that period becomes, the less likely we are to be able to restart it. In general, if we can have a patient, if we can have people resuscitated back to life and discharged from hospital, say within seven days, we'd be expecting about sort of 20% success rate, about
+Well, that depends on a number of different circumstances. For example, you know, how long someone's heart had stopped in the first place. The longer that period becomes, the less likely we are to be able to restart it. In general, if we can have a patient, if we can have people resuscitated back to life and discharged from hospital, say within seven days, we'd be expecting about sort of 20% success rate.
 
 [00:43:33] Art Bell:  
-20%.
+About 20%?
 
 [00:43:34] Sam Parnia:  
 Yes, absolutely. Obviously, you have to appreciate when people have a cardiac arrest. By definition, they've reached a point of death, and

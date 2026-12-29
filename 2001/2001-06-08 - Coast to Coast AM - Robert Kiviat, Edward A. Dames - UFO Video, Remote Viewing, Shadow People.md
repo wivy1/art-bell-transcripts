@@ -305,7 +305,13 @@ Sure,
 With the cases that you have. So they have. So basically, Santiago and I are talking. There's no guarantee that it will pan out. Neither will... we never know if any case, Art, isn't going to become something other than what we thought, even during or before the airing, and even after the airing. So we're trying to get the public the best evidence and see if it stands.
 
 [00:31:45] Art Bell:  
-I understand. Bob, I've got a question for you. Sure. This is purely speculative, so you don't have to answer this. But I mean, if Dan Goldin is sitting at home, NASA's Dan Goldin, watching, I don't know, he probably watches NASA Select all the time. I don't know, and he notices something out the window. "Honey, look at that!" Grabs his camcorder. Dan Goldin runs out into his front yard and films something like this lady did. Comes back in. What do you think Dan Goldin does with the footage? That's a more important question than you know.
+I understand. Bob, I've got a question for you.
+
+[00:31:47] Robert Kiviat:  
+Sure.
+
+[00:31:48] Art Bell:  
+This is purely speculative, so you don't have to answer this. But I mean, if Dan Goldin is sitting at home, NASA's Dan Goldin, watching, I don't know, he probably watches NASA Select all the time. I don't know, and he notices something out the window. "Honey, look at that!" Grabs his camcorder. Dan Goldin runs out into his front yard and films something like this lady did. Comes back in. What do you think Dan Goldin does with the footage? That's a more important question than you know.
 
 [00:32:17] Robert Kiviat:  
 That's an interesting question because if there was undisputed evidence,
@@ -829,7 +835,13 @@ Yeah, because the Sumerians counted the moon and the sun as heavenly bodies with
 So you're saying there was some incredible geologic disturbance as a result of some large planetary body or some large whatever it would be coming very close to Earth.
 
 [01:14:50] Ed Dames:  
-Yes, we actually moved. We remote viewed this particular heavenly body, and it meets all of the criteria of a planet. So that's why I'm tending to believe that Sitchin really has done his homework and is on to something. Wow! It is not. It was not a comet. It was not an asteroid. It was not anything else. The colors that we have, the descriptions of when we go down to the surface of this particular heavenly body, it's like Mars in some respects. It's very large, brown, red, and it passed close enough to the Earth to disturb the Earth to the point where well, you can see what happened. 2,200 feet in a matter of minutes.
+Yes, we actually moved. We remote viewed this particular heavenly body, and it meets all of the criteria of a planet. So that's why I'm tending to believe that Sitchin really has done his homework and is on to something.
+
+[01:15:05] Art Bell:  
+Wow!
+
+[01:15:05] Ed Dames:  
+It is not. It was not a comet. It was not an asteroid. It was not anything else. The colors that we have, the descriptions of when we go down to the surface of this particular heavenly body, it's like Mars in some respects. It's very large, brown, red, and it passed close enough to the Earth to disturb the Earth to the point where well, you can see what happened. 2,200 feet in a matter of minutes.
 
 [01:15:32] Art Bell:  
 Now I know that timelines are the most difficult thing with remote viewing, but any chance of any guess at a timeline on this one?
@@ -1363,7 +1375,19 @@ If it were transparent indeed, it would still cast a shadow, Art, and it might b
 Oh, that's a very good point.
 
 [02:00:56] Ed Dames:  
-And that's what these ghosts are. They're just out, and the way they are massed, they do have form, albeit not solid. But the spectrum that they're visible in is just outside the range of human vision. The dog can pick it up. That's why dogs track something across the room, and you're wondering what is that dog looking at. Yep. And the dog puts its head back down and goes to sleep.
+And that's what these ghosts are. They're just out, and the way they are massed, they do have form, albeit not solid. But the spectrum that they're visible in is just outside the range of human vision.
+
+[02:01:14] Art Bell:  
+Must be.
+
+[02:01:14] Ed Dames:  
+The dog can pick it up. That's why dogs track something across the room, and you're wondering what is that dog looking at.
+
+[02:01:19] Art Bell:  
+Yep.
+
+[02:01:19] Ed Dames:  
+And the dog puts its head back down and goes to sleep.
 
 [02:01:21] Art Bell:  
 Cats certainly do it too.

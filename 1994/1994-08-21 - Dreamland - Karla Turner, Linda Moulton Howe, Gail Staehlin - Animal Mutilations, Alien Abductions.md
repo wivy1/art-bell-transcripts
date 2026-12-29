@@ -1125,7 +1125,13 @@ Doctor Turner, yes, I have had an experience, like when your husband said that h
 With his father.
 
 [01:18:13] Caller 5:  
-Yeah, and I don't know how to describe it, but I've had a really similar experience, right down to the scar on the back of my leg. Mm. And I was wondering, aside from insatiable curiosity, is there more, like altruistic reason you can give me for pursuing something like this, and what I should do?
+Yeah, and I don't know how to describe it, but I've had a really similar experience, right down to the scar on the back of my leg.
+
+[01:18:22] Karla Turner:  
+Mm.
+
+[01:18:23] Caller 5:  
+And I was wondering, aside from insatiable curiosity, is there more, like altruistic reason you can give me for pursuing something like this, and what I should do?
 
 [01:18:32] Karla Turner:  
 Reasons for pursuing the investigation of your own possible experiences?

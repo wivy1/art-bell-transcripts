@@ -2565,10 +2565,10 @@ Yeah, it's hard. You know, you get two radio stations in the same town, and they
 Well, stop me if I'm treading on dangerous ground here, but the big broadcaster here in Cincinnati, Jacor,
 
 [02:09:49] Art Bell:  
-Yes, is
+Yes.
 
 [02:09:50] Caller 16:  
-Taking over your channel in Rochester.
+Is taking over your channel in Rochester.
 
 [02:09:55] Art Bell:  
 Uh huh. Yeah, we're on a bunch of Jacor stations all over the country.

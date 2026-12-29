@@ -222,14 +222,14 @@ Sure.
 [00:26:29] Art Bell:  
 You know, people complained about that. So much happened. Well, it's a movie, you know. But could that occur? Could rapid climate change occur? Yes, sir. It could.
 
-[00:26:41] Caller 6:  
-Okay, but how likely would it be? Is it something that we really need to worry about, or is it something that's not very likely to happen?
+[00:26:40] Caller 6:  
+Mm-hmm. Okay, but how likely would it be? Is it something that we really need to worry about, or is it something that's not very likely to happen?
 
 [00:26:47] Art Bell:  
 Well, I think it's quite likely to happen, frankly. And what I've been preaching, I think, is that we should begin becoming proactive about it instead of arguing about whether man's hand is involved and whether CO2 level, you know, the whole thing. Forget about that and simply observe that indeed the climate is beginning to change, and so areas where certain things will grow will have to be shifted. We're survivors, and if we want to remain survivors, we will note what's going on in the world around us and adapt. East of the Rockies, you're on the air. Hi.
 
 [00:27:25] Caller 7 (Brooke):  
-Hi. Yes, Art. This is Brooke, and I'm calling from Rhode Island.
+Yes, Art. This is Brooke, and I'm calling from Rhode Island.
 
 [00:27:29] Art Bell:  
 Welcome, Brooke.

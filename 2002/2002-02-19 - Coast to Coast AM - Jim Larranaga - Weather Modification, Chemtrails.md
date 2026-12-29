@@ -1543,10 +1543,16 @@ I beg your pardon.
 I beg your pardon. Okay, not everybody can talk at once, Jim. What did you say?
 
 [02:12:36] Jim Larranaga:  
-Oh, I was just saying it's all those news events are recorded on videotape. You know they probably erased it and it's gone
+Oh, I was just saying it's all those news events are recorded on videotape. You know they probably erased it and it's gone and didn't exist.
 
-[02:12:44] Caller 14:  
-And didn't even know I was talking about it. Oh well. So, like you were saying a minute ago, was yanked.
+[02:12:45] Caller 14:  
+They didn't even know that I was talking about it.
+
+[02:12:48] Art Bell:  
+Oh well.
+
+[02:12:49] Caller 14:  
+So, like you were saying a minute ago, was yanked.
 
 [02:12:51] Art Bell:  
 Uh-huh. Yeah, a lot of this stuff has been yanked, and any of these stories about strange radar returns, and strange inexplicable weather, and reports of chemtrails, and all the rest of it, all of it seems to sort of just disappear now. I don't know about Men in Black. I really don't. But-

@@ -1233,10 +1233,10 @@ All right, let me draw an obvious possible implication of why they'd be interest
 Yes, I mean I could take a swag. I'm the swag is that they're actually looking at miniatures. They're looking at insects that probably don't exist on their planet, which look so much like them in terms of natural history. They're probably fascinated with them. I mean, think about if we went to their planet and there were little homunculi that looked like us but were as intelligent as a beetle.
 
 [01:22:53] Art Bell:  
-Okay, but if these are intelligent beetles, obviously very intelligent, interstellar travel. Why wouldn't they immediately recognize the difference between? I don't know. It's like us looking at an ape. You know, maybe we were once an ape. I don't know. But maybe it's
+Okay, but if these are intelligent beetles, obviously very intelligent, interstellar travel. Why wouldn't they immediately recognize the difference between? I don't know. It's like us looking at an ape. You know, maybe we were once an ape. I don't know. But-
 
-[01:23:11] Edward A. Dames:  
-Because maybe it's that. Maybe they're looking at something that they perceive as part of their,
+[01:23:10] Edward A. Dames:  
+Maybe it's because- maybe it's that. Maybe they're looking at something that they perceive as part of their,
 
 [01:23:15] Art Bell:  
 But we're so obviously intelligent compared to bugs.
@@ -1812,10 +1812,10 @@ Told you that's why I.
 It's murder. That's murder.
 
 [01:50:17] Edward A. Dames:  
-It's
+It's essentially-
 
 [01:50:17] Art Bell:  
-Essentially, even though he's a bastard, it's still the murder of a bastard, and you can't, you know, you just can't put people into that situation.
+I mean, even though he's a bastard, it's still the murder of a bastard, and you can't, you know, you just can't put people into that situation.
 
 [01:50:25] Edward A. Dames:  
 That's why I asked for volunteers. It's essentially an assassination attempt disguised as an interference experiment.
@@ -2625,13 +2625,19 @@ That's - we know this because we actually looked at places in North America.
 I think I've heard you talk about that previously.
 
 [02:20:30] Caller 13 (Rosemary):  
-Okay, and with what kind of radiation are you looking at? Is it like we've already had like an X-17 and an X-28, which
+Okay, and with what kind of radiation are you looking at? Is it like we've already had like an X-17 and an X-28?
 
 [02:20:39] Edward A. Dames:  
-Were not pointed our way? Thank goodness.
+Which were not pointed our way, thank goodness.
 
 [02:20:41] Art Bell:  
-Yeah. Thank God. It might have been even more than that. Scientists aren't quite sure. It sent the scales right, actually, right off the- it went right off the scale of the satellites that were up there to measure the largest possible thing that could ever occur on the sun, and they were wrong by a factor of quite a bit. And that was a shot across the bow, correct, Ed?
+Yeah. Thank God.
+
+[02:20:42] Caller 13 (Rosemary):  
+Yeah.
+
+[02:20:42] Art Bell:  
+It might have been even more than that. Scientists aren't quite sure. It sent the scales right, actually, right off the- it went right off the scale of the satellites that were up there to measure the largest possible thing that could ever occur on the sun, and they were wrong by a factor of quite a bit. And that was a shot across the bow, correct, Ed?
 
 [02:21:00] Edward A. Dames:  
 Correct, correct. Now we're looking at heat, mostly heat. We're not looking at the protons. When I say they're coming down to the deck, means that they're going to heat up the Earth's atmosphere. So we're looking at heat. A lot of problems with desiccation, no water.

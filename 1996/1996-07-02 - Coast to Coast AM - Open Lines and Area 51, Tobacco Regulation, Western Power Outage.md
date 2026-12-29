@@ -281,10 +281,16 @@ I don't mean to depress you, but I just-
 Oh, it doesn't depress me. In fact, it excites me. I think what's going to happen is, I mean, our culture has to become more dynamic. It has to be able to adjust more rapidly. And frankly, I think the coming century is going to be an extremely exciting one. And I'm glad I'm going to spend the majority of my life in it. But unfortunately, you know, we have to we have we have a lot of growing pains to go through, and we see them more and more every day.
 
 [00:33:24] Art Bell:  
-I appreciate the call, sir, and I agree. And that is the way I feel about it. And that's just the observation of somebody who does a talk show, day in and day out, sees stories like this one about the six-year-olds. Mom lets them go into a bloodsport fight for entertainment, tapes it for later enjoyment, that sort of thing. Oh no, the light in the cockpit-she's blinking hard. East of the Rockies, you're on the air.
+I appreciate the call, sir, and I agree. And that is the way I feel about it. And that's just the observation of somebody who does a talk show, day in and day out, sees stories like this one about the six-year-olds. Mom lets them go into a bloodsport fight for entertainment, tapes it for later enjoyment, that sort of thing. Oh no, the light in the cockpit-she's blinking hard. East of the Rockies, you're on the air. Hi.
 
 [00:34:09] Caller 5 (Pat):  
-Hi. Hi. Hello. Hi. This is Pat from Michigan calling.
+Hi.
+
+[00:34:10] Art Bell:  
+Hello.
+
+[00:34:11] Caller 5 (Pat):  
+Hi. This is Pat from Michigan calling.
 
 [00:34:13] Art Bell:  
 Hello, Pat.
@@ -1416,7 +1422,13 @@ You made a comment about an interview with Bob Dole a little while ago.
 That's right.
 
 [01:41:32] Caller 26:  
-You mentioned Imus. Oh yes. Comedy routine.
+You mentioned Imus.
+
+[01:41:33] Art Bell:  
+Ah yes.
+
+[01:41:33] Caller 26:  
+Comedy routine.
 
 [01:41:35] Art Bell:  
 Yeah.
@@ -1577,8 +1589,8 @@ Really?
 [01:45:28] Caller 28:  
 Yeah. You really helped me out there.
 
-[01:45:30] Art Bell:  
-How is it we helped?
+[01:45:29] Art Bell:  
+How is-how is it we helped?
 
 [01:45:31] Caller 28:  
 I was just so lonely up there, you know. I was up there, and I heard helicopters and stuff coming after me, and you know I hiked down there as fast as I could, but without listening to you, I probably couldn't have made it.
@@ -2200,13 +2212,10 @@ When they're coming in to and she's on the air to the very last.
 Oh yes, yes. Well, I've always anticipated being on the air until the very last, you know, talking the comedy in and.
 
 [02:11:19] Caller 39 (David):  
-Yep. Totally.
+Yep. Totally. Totally.
 
 [02:11:20] Art Bell:  
-Totally.
-
-[02:11:21] Art Bell:  
-That's me.
+That's-that's me.
 
 [02:11:22] Caller 39 (David):  
 Yep. And when we were talking about Pat Buchanan and politics.
@@ -2679,7 +2688,13 @@ Yes, this is Kevin from Pulaski, Tennessee.
 How you doing?
 
 [02:29:48] Caller 49 (Kevin):  
-I'm doing pretty good. I just want to say I work over in Lewisburg, Tennessee, as a security guard. Yes. I listen to your show every night, and I called you last night, by the way.
+I'm doing pretty good. I just want to say I work over in Lewisburg, Tennessee, as a security guard.
+
+[02:29:53] Art Bell:  
+Yes.
+
+[02:29:54] Caller 49 (Kevin):  
+I listen to your show every night, and I called you last night, by the way.
 
 [02:29:57] Art Bell:  
 Oh.

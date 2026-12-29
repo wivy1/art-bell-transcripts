@@ -552,7 +552,7 @@ But eventually, somebody will. Just a matter of time. And once somebody uses tha
 My guess, sir, would be the first nuke used in anger is probably going to be used by a terrorist.
 
 [00:36:22] Caller 12 (Brian):  
-Could be, you know, the Pakistanis got them. The what? Indians got them.
+Could be, you know, the Pakistanis got them. The, um, what, India's got them.
 
 [00:36:27] Art Bell:  
 Yes.
@@ -1514,7 +1514,13 @@ Yes, sir. It was.
 It was wonderful. Yes, I know. I did. We, my wife and I, did the same thing. We have an American flag here. We're more likely to fly the Jolly Roger, but today we hoisted up the American flag to half staff. As a matter of fact, I took a picture of it on my webcam. It's on my webcam right now, and put up our own flag. And we noticed them going up around our neighborhood as well. So you're absolutely right. It's just that you know this incredible coming together and patriotism is beginning to turn a little bit into anger, and it's going to be a somewhat uncontrolled anger if something doesn't happen to satiate it pretty soon.
 
 [01:42:36] Caller 31 (Merlin):  
-Well, I don't know if you're aware of it, probably not, because I don't think the national news has picked it up yet. But right here in Dallas, we've already had several vandalism attacks on some local mosques and different things like that, and of course the FBI is down here trying to solve that. And that's not the right way to go about it. But in one sense, I can almost understand the anger, simply because people do get frustrated. They're mad. They're upset. I know. And since we don't have any way to actually vent it, some people. And don't get me wrong, I don't condone that at all. I think it's absolutely deplorable. But at the same time, I can sort of understand somebody being very upset.
+Well, I don't know if you're aware of it, probably not, because I don't think the national news has picked it up yet. But right here in Dallas, we've already had several vandalism attacks on some local mosques and different things like that, and of course the FBI is down here trying to solve that. And that's not the right way to go about it. But in one sense, I can almost understand the anger, simply because people do get frustrated. They're mad. They're upset.
+
+[01:43:02] Art Bell:  
+I know.
+
+[01:43:02] Caller 31 (Merlin):  
+And since we don't have any way to actually vent it, some people. And don't get me wrong, I don't condone that at all. I think it's absolutely deplorable. But at the same time, I can sort of understand somebody being very upset.
 
 [01:43:15] Art Bell:  
 It's a base. It's a base human instinct, sir. And I, while I understand it, I don't condone it. We all have to come together to try and stop it. Because it's going to get worse before it gets better.
@@ -1766,7 +1772,13 @@ That really just doesn't match. I'm sorry.
 No, that's right. We have a little delay here with such a long-distance call. Yes, I've seen them, and to add to it, there are people at networks, sir, who have been threatened with death should they continue to run them.
 
 [01:59:32] Caller 36:  
-Unbelievable. Unbelievable. I just want to let you know, though, that that just doesn't match my experience here in Saudi Arabia. I've had more than 20 Saudis come up to me with tears in their eyes, wishing me and my family here and in the states better, go well. You know, we have to be very, very cautious. I know this is said over and over and over again, but it can't be said enough about overgeneralizing and tarring an entire race or people or religion or country with the same brush. I know. There's nuts everywhere.
+Unbelievable. Unbelievable. I just want to let you know, though, that that just doesn't match my experience here in Saudi Arabia. I've had more than 20 Saudis come up to me with tears in their eyes, wishing me and my family here and in the states better, go well. You know, we have to be very, very cautious. I know this is said over and over and over again, but it can't be said enough about overgeneralizing and tarring an entire race or people or religion or country with the same brush.
+
+[01:59:58] Art Bell:  
+I know.
+
+[01:59:58] Caller 36:  
+There's nuts everywhere.
 
 [02:00:00] Art Bell:  
 There sure are, and the increasing anger that, if you've been listening, I'm sure you've been noting and hearing, and frustration is really beginning to move now and accelerate exponentially. And as it does, it's going to get tougher and tougher.

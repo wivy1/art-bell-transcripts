@@ -792,10 +792,10 @@ Nothing like what I play.
 Nothing like.
 
 [00:55:44] Art Bell:  
-It was
+All right.
 
 [00:55:44] Caller 11 (Bugs):  
-More of a scream.
+It was more of a scream.
 
 [00:55:46] Art Bell:  
 A scream.

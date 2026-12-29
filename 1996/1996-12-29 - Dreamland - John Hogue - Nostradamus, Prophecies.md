@@ -923,7 +923,7 @@ That have a life expectancy which runs out in 1996.
 Including, by the way, John, one that's being built as we speak in Cuba. Right.
 
 [01:27:58] John Hogue:  
-And this, there is a nuclear reactor in Bulgaria that is in a warehouse. It has no shielding whatsoever. Its parts are rusting. Its Russian instructors left town because they weren't being paid, and they left the plant to their students, and it's still running. Now I'm more amazed that we haven't had another Chernobyl of equal disaster happening, but I think that is one of the highest potentials in the next five years. Nostradamus talked plague of false dust that will require Southern Europe's evacuation for nine months. Now, if that doesn't sound like either nuclear terrorism or a nuclear disaster in the Balkans or Italy or what have you, if you look at the wind patterns of the areas, it would of course go over those areas. 
+And this, there is a nuclear reactor in Bulgaria that is in a warehouse. It has no shielding whatsoever. Its parts are rusting. Its Russian instructors left town because they weren't being paid, and they left the plant to their students, and it's still running. Now I'm more amazed that we haven't had another Chernobyl of equal disaster happening, but I think that is one of the highest potentials in the next five years. Nostradamus talked about a plague of false dust that will require Southern Europe's evacuation for nine months. Now, if that doesn't sound like either nuclear terrorism or a nuclear disaster in the Balkans or Italy or what have you, if you look at the wind patterns of the areas, it would of course go over those areas. 
 
 [01:28:52] Art Bell:  
 Where does Southern Europe evacuate to?

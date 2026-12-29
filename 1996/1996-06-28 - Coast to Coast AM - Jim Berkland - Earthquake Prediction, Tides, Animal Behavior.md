@@ -2851,7 +2851,13 @@ Sure. Where are you?
 I am Minneapolis.
 
 [02:41:04] Art Bell:  
-Minneapolis. Oh boy.
+Minneapolis.
+
+[02:41:05] Jim Berkland:  
+Oh boy.
+
+[02:41:05] Art Bell:  
+All right. All right.
 
 [02:41:07] Caller 16:  
 I enjoy your program very much, but I do work daily, so I don't get to watch listen to very often. What I was concerned about was I'm flying into to San Jose Sunday for trial for on Monday.
@@ -3252,13 +3258,34 @@ And it was doing that 10 years ago, I guess, 1980, when they had a series of six
 I wouldn't like that. I wouldn't like ground swelling. West of the Rockies, you're on the air with Jim Berkland. Hi.
 
 [02:55:18] Caller 20 (Denise):  
-Hello. Hello. Hey. My name is Denise. I'm from Washington State.
+Hello.
+
+[02:55:19] Art Bell:  
+Hello.
+
+[02:55:19] Jim Berkland:  
+Hey.
+
+[02:55:20] Caller 20 (Denise):  
+My name is Denise. I'm from Washington State.
 
 [02:55:22] Art Bell:  
 Hi.
 
 [02:55:23] Caller 20 (Denise):  
-Thank you very much, Art. I love your program. Thank you. And my question is, I truly believe, and I told a lot of friends, I happen to have a lot of dreams, and I almost when we had the San Francisco earthquake several years ago.
+Thank you very much, Art.
+
+[02:55:24] Art Bell:  
+Sure.
+
+[02:55:24] Caller 20 (Denise):  
+I love your program.
+
+[02:55:25] Art Bell:  
+Thank you.
+
+[02:55:26] Caller 20 (Denise):  
+And my question is, I truly believe, and I told a lot of friends, I happen to have a lot of dreams, and I almost when we had the San Francisco earthquake several years ago.
 
 [02:55:39] Jim Berkland:  
 Yeah.

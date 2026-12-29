@@ -265,10 +265,10 @@ Back in July, I sent you a couple of pictures of what I believed to have capture
 A wormhole over Dayton, Ohio. Now I should have remembered a photograph like that.
 
 [00:32:27] Caller 3:  
-Well, actually, I sent those at an overnight express, and I've been faxing you endlessly on this subject. Linda Moulton Howe has hard copies of this photo that so far cannot be explained. I believe I can explain them, and I think it's something that you also know about the HAARP Project. They are
+Well, actually, I sent those at an overnight express, and I've been faxing you endlessly on this subject. Linda Moulton Howe has hard copies of this photo that so far cannot be explained. I believe I can explain them, and I think it's something that you also know about the HAARP Project. They are manufacturing wormholes.
 
 [00:32:51] Art Bell:  
-now. I don't. Well, now wait a minute. I don't know that the HAARP Project makes wormholes. It. I know what it does do, and that is not one of the stated goals. Nor would it seem to be possible with the power levels they're using, because if you talk to a physicist, sir, to make a wormhole, you would need an amount of power that would rival the output of a sun.
+Now, I don't. Well, now wait a minute. I don't know that the HAARP Project makes wormholes. It. I know what it does do, and that is not one of the stated goals. Nor would it seem to be possible with the power levels they're using, because if you talk to a physicist, sir, to make a wormhole, you would need an amount of power that would rival the output of a sun.
 
 [00:33:16] Caller 3:  
 Well, that may be true, but an article by John Quinn states that they are making with Navy SEALs in Puerto Rico, there has been reported pictures of dimensional or interdimensional portal activity.
@@ -3259,10 +3259,10 @@ The problem is that they've got to pay the electric bill, and they have big tran
 It is because it's such a dynamic medium. It really is.
 
 [03:27:37] Art Bell:  
-It really is. You're correct. I agree with
+It really is. You're correct. I agree with you.
 
 [03:27:40] Caller 17:  
-You. I've listened to it actually since I say I've been listening to shortwave since 1972. I think I missed WNYW, your former commercial shortwave station out in New York. I missed them by about a year or two, I think. Yeah, and they were around. They were the old. I think they were the old WRUL, which was out of Boston, Mass, and then they moved it to New York.
+I've listened to it actually since I say I've been listening to shortwave since 1972. I think I missed WNYW, your former commercial shortwave station out in New York. I missed them by about a year or two, I think. Yeah, and they were around. They were the old. I think they were the old WRUL, which was out of Boston, Mass, and then they moved it to New York.
 
 [03:28:05] Art Bell:  
 Well, we have contemplated now for years, thank you, putting the show on shortwave, but we just haven't done it. And you know why? Because of what I just talked about. Because we don't want to get mixed up with a lot of what's on there now. That's not to say we will not eventually go on some shortwave station, but there's so much of radical radio that we just don't want to get mixed up in it. So we've had some opportunities and haven't done it. Then, of course, there's been sort of a race of technology that has overtaken shortwave. With satellite delivery, you can talk to people all over the world without any fading and the rest of that because so much has changed. Eventually, radio will come to you. Let me bitch about something while I've got the chance. You know these various television services like the Dish Service or DirecTV, I've got both of them here, and they're wonderful, but they've got like 100 music channels. I mean, you can hear Italian polka channel music 24 hours a day. And so my question is, since talk radio is the number one format in the world, how are these satellite services servicing their customers by not put putting talk having at least one channel, one channel for talk radio? I think it's an abomination. It's ridiculous. Why aren't we on these direct satellite services? Talk radio should be all over it. At least one channel. So if you next time you send in your build a dish or direct or RCA whoever you deal with, raise hell with them. Tell them how come you don't have talk radio on there? What the hell's the matter with you people? Who needs all of that music? I mean, the music is nice. It's fine, but there is this other medium. In fact, the all-consuming talk radio medium, number one right now, and you guys don't even have it. What the hell's the matter with you? Raise hell with them. West of the Rockies, you're on the air.

@@ -1325,7 +1325,13 @@ And there was this 12 or 13 year old girl who was just about the same size as it
 Right.
 
 [01:10:36] Caller 12 (Tony):  
-Right. And the next day, they said that they had two dogs, and one dog you would have to drag him in out of the rain. He didn't like to come in at all. Yeah. And this dog, the next night, ran to the back of the house, came in the front door, ran to the back of the house. The other dog would not go near the front door. My brother wouldn't go in anywhere near the front of the house, and neither would his wife. And they said that there was I can't remember now what they said, but there was something going on outside that apparently scared the dogs or whatever, and it. I don't know why, but I wasn't surprised. I wasn't shocked. I wasn't afraid. It was just there, and I looked at him, and he looked at me.
+Right. And the next day, they said that they had two dogs, and one dog you would have to drag him in out of the rain. He didn't like to come in at all.
+
+[01:10:48] Art Bell:  
+Yeah.
+
+[01:10:49] Caller 12 (Tony):  
+And this dog, the next night, ran to the back of the house, came in the front door, ran to the back of the house. The other dog would not go near the front door. My brother wouldn't go in anywhere near the front of the house, and neither would his wife. And they said that there was I can't remember now what they said, but there was something going on outside that apparently scared the dogs or whatever, and it. I don't know why, but I wasn't surprised. I wasn't shocked. I wasn't afraid. It was just there, and I looked at him, and he looked at me.
 
 [01:11:34] Art Bell:  
 So you're really familiar with grays.
@@ -2389,7 +2395,19 @@ Right, but this was opposite smokestacks. No, those really tall stacks.
 Yes.
 
 [01:58:59] Caller 21 (Joy):  
-And it stood. It stayed there for about 30 minutes. That's all. Yeah. And we were watching it. At this point, my husband and the people we were having dinner with, we were all looking at it, and we not only were looking at it just off the deck, we were looking at it through one of those spyglass telescopes.
+And it stood. It stayed there for about 30 minutes.
+
+[01:59:08] Art Bell:  
+That's a-
+
+[01:59:08] Caller 21 (Joy):  
+And we were watching it.
+
+[01:59:09] Art Bell:  
+Yeah.
+
+[01:59:09] Caller 21 (Joy):  
+At this point, my husband and the people we were having dinner with, we were all looking at it, and we not only were looking at it just off the deck, we were looking at it through one of those spyglass telescopes.
 
 [01:59:24] Art Bell:  
 But by now, people should have been grabbing cameras and video cameras and all kinds of things.

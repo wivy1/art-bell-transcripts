@@ -2423,10 +2423,16 @@ Oh yeah.
 Except if you put your hands under one of the automatic water things, water.
 
 [01:48:55] Caller 19 (Di):  
-Oh no no no! That when I do that, I'm in real time, conscious time. I'm not traveling. I'm just out of body. I'm out of body for most of the time because, and I don't know when I go, but I always know when I come back because I feel like I've just landed very quickly in an elevator, and then I'm looking at somebody who's talking to me, and I'm thinking, oh my god, they've been talking to me, and I haven't heard a word. What time is it? And it's
+Oh no no no! That when I do that, I'm in real time, conscious time. I'm not traveling. I'm just out of body. I'm out of body for most of the time because, and I don't know when I go, but I always know when I come back because I feel like I've just landed very quickly in an elevator, and then I'm looking at somebody who's talking to me, and I'm thinking, oh my god, they've been talking to me, and I haven't heard a word.
+
+[01:49:16] Art Bell:  
+Mm-hmm.
+
+[01:49:16] Caller 19 (Di):  
+What time is it? You know, I, it's, it's-
 
 [01:49:18] Art Bell:  
-Because you're not there. You're somewhere else.
+And it's because you're not there. You're somewhere else.
 
 [01:49:20] Caller 19 (Di):  
 I'm somewhere else. Yeah. And but in terms of my predictions, they're never wrong. We actually spoke. The first time I spoke to you was when the anthrax thing broke out.

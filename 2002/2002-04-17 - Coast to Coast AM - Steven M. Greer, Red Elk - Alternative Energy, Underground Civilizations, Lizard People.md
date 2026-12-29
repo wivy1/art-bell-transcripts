@@ -1094,7 +1094,13 @@ Actually, in song, I couldn't get much closer than Seattle. He's not in Seattle,
 Because they are white and they're just starting to learn
 
 [02:05:38] Art Bell:  
-Because they're white and just starting to learn, huh? Yeah. Ah. You wouldn't think that a rock, as a whole, would have a lot to contribute. Now some rocks, perhaps more than others, depending on where they've been and what they've been doing, I guess. But I'm serious. What could be derived? What information, if you could communicate in some manner with a rock, could you possibly get?
+Because they're white and just starting to learn, huh?
+
+[02:05:41] Red Elk:  
+Yeah.
+
+[02:05:43] Art Bell:  
+Ah. You wouldn't think that a rock, as a whole, would have a lot to contribute. Now some rocks, perhaps more than others, depending on where they've been and what they've been doing, I guess. But I'm serious. What could be derived? What information, if you could communicate in some manner with a rock, could you possibly get?
 
 [02:06:08] Red Elk:  
 Well, you speak as if I don't. If I could, no, I do. I'm sorry, I don't. I do.
@@ -1379,10 +1385,16 @@ Red Elk, you're back on the air again.
 Okay, let's wrap this little piece up. But I'm not off of the subject about your mirrors. Actually, we're right on it. We're reading a story, and this woman who heard this voice, she's probably Catholic. Most of those over there are at that.
 
 [02:34:23] Art Bell:  
-Majority of Filipinos are Catholic.
+Majority of Filipinos are Catholic, yes.
 
-[02:34:25] Red Elk:  
-Yes, not all, but most. Majority. Yes. You know come forth with this, you know, is scary to her, and I was mentioning, what are you going to do with a our two-legged love, you know, on mountain top, but talking to three dead men. The fact is, and this goes to the whole thing. The fact is, we're not to call up the dead if they show up. What are you going to do about it? You understand?
+[02:34:26] Red Elk:  
+Yeah, not all, but most.
+
+[02:34:28] Art Bell:  
+The majority, yes.
+
+[02:34:29] Red Elk:  
+You know, to come forth with this, you know, is scary to her, and I was mentioning, what are you going to do with a our two-legged love, you know, on mountain top, but talking to three dead men. The fact is, and this goes to the whole thing. The fact is, we're not to call up the dead if they show up. What are you going to do about it? You understand?
 
 [02:34:57] Art Bell:  
 Oh yeah,

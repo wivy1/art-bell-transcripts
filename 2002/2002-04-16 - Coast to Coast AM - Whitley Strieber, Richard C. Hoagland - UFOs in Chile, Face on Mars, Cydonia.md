@@ -1154,7 +1154,13 @@ And as I've looked at this over the years, the question that I always had was, w
 Yes, of course.
 
 [01:17:45] Richard C. Hoagland:  
-To look at faces and pyramids. Sure. That's the place everybody thinks of.
+To look at faces and pyramids.
+
+[01:17:46] Art Bell:  
+Sure.
+
+[01:17:46] Richard C. Hoagland:  
+That's the place everybody thinks of.
 
 [01:17:48] Art Bell:  
 That's where they are.
@@ -2933,7 +2939,13 @@ No doubt. Yep. Okay.
 All right. Listen, I've got
 
 [03:11:02] Richard C. Hoagland:  
-And one more point. Yes. The math all over geometry says tetrahedron, tetrahedron, tetrahedron. Well, tetrahedrons rotating do weird, funny things in our dimension.
+And one more point.
+
+[03:11:04] Art Bell:  
+Yes.
+
+[03:11:04] Richard C. Hoagland:  
+And the math all over geometry says tetrahedron, tetrahedron, tetrahedron. Well, tetrahedrons rotating do weird, funny things in our dimension.
 
 [03:11:13] Art Bell:  
 Yep.

@@ -305,7 +305,13 @@ Yeah, right. East of the Rockies, you're on the air with the MacGregors. Hello.
 Hi, I'm calling to suggest to listeners how to use lucid dreams to remember past lives, which I successfully do. And the way it works is, I fall asleep listening to the radio and hear the radio in my sleep, in my dreams. So I pick a commercial that I hear sometimes, and I practice thinking every time I hear that commercial, I will wonder if I'm dreaming. And to test this is when I hear the commercial, I cover my ear canals with my thumbs. If I still hear the commercial, I know I'm dreaming. Then I remember past lives by controlling my lucid dreams. And another method to have lucid dreams, which
 
 [00:20:52] Art Bell:  
-In other words, you use a marker on the radio like a commercial as a like a trigger.
+In other words, you use a marker on the radio like a commercial as a-
+
+[00:20:57] Rob MacGregor:  
+Like a trigger.
+
+[00:20:58] Art Bell:  
+Like a trigger.
 
 [00:21:00] Caller 4:  
 Yeah, I practice thinking every time I hear that commercial, I will wonder if I'm dreaming, and it works very easily. I fall asleep listening to the radio anyway. It's great, and the second method to have lucid dreams, which I find also works, is I keep I connect it to the word it. I keep thinking it. I might be dreaming now, so I repeat it. I might be dreaming now. Meditating for a few minutes, so that automatically when I'm awake or dreaming, if I say or think the word it, I automatically think I might be dreaming now. You know, because I connected that by habit to the word it, and to remember dreams, which works very well, is I selected for instance the word bottle, and when I'm having a lucid dream, I point at something, and at least three times I say "bottle shopping center," so that I connect the content of the dream to the word bottle. So that after I wake up and I think of the word bottle, then I automatically think shopping center, and the memory comes back to me. And I then I just choose a new word to do the same.

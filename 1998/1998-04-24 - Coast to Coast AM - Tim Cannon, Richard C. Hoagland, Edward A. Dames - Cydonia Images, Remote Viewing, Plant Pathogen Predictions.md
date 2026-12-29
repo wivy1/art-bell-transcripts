@@ -1004,10 +1004,10 @@ As you know, we've actually it's been 15 years since Richard C. Hoagland I think
 Oh my!
 
 [01:42:02] Edward A. Dames:  
-It is like a pendulum, like an electronic clock. All right, we don't quite understand it. We have all through the years tried to discern what it is and gather information
+It is like a pendulum, like an electronic clock. All right, we don't quite understand it. We have all through the years tried to discern what it is and gather information about it.
 
 [01:42:16] Art Bell:  
-About it. Okay, when you said originally something is waking up, the implication was biological. But what you're telling us now is it is mechanical in nature.
+Okay, when you said originally something is waking up, the implication was biological. But what you're telling us now is it is mechanical in nature.
 
 [01:42:24] Edward A. Dames:  
 I haven't discussed what's waking up yet.
@@ -2221,11 +2221,14 @@ So how does this compare to lucid dreaming?
 [03:08:20] Edward A. Dames:  
 I don't know. As a, I never, I've never engaged in lucid dreaming. You'd have to talk to one of either one of my employees or one of our or someone who has taken the tape course, who is familiar with lucid dreaming. I can't help you there.
 
-[03:08:34] Caller 12:  
-All right. My only other question would be, how do you get a job with
+[03:08:35] Art Bell:  
+All right.
+
+[03:08:35] Caller 12:  
+My only other question would be, how do you get a job?
 
 [03:08:39] Edward A. Dames:  
-My company?
+With my company?
 
 [03:08:40] Caller 12:  
 Yeah.

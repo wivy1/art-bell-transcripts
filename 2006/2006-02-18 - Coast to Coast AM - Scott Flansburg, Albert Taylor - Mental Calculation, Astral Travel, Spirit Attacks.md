@@ -895,7 +895,19 @@ Well, you definitely don't look your best when you're dead.
 No, no, not or unconscious or drooling or any of those things.
 
 [01:03:23] Art Bell:  
-Yes, that's right. That's right. Okay. Well, so you know this is real, and I suppose after you wrote your book, you probably, if my guess is correct, you were inundated. You were probably buried in emails and letters and correspondence from people because this is going on all around the world.
+Yes, that's right. That's right. Okay. Well, so you know this is real, and I suppose after you wrote your book,
+
+[01:03:31] Albert Taylor:  
+Mm-hmm.
+
+[01:03:31] Art Bell:  
+You probably, if my guess is correct, you were inundated. You were probably
+
+[01:03:35] Albert Taylor:  
+Yes.
+
+[01:03:35] Art Bell:  
+Buried in emails and letters and correspondence from people because this is going on all around the world.
 
 [01:03:41] Albert Taylor:  
 Over the world.
@@ -1105,7 +1117,13 @@ Yeah.
 And I started. I said I'm going to mention these things, and I want each of you to raise your hand and keep it up. And when I'm finished, I want to look at the room. So I started saying, "How many people have ever felt paralyzed? How many people have ever heard their name being called while they were drifting off to sleep or waking up? How many people have ever felt like vibrating?" And I mentioned all these things, and by the time I was done, it was about 100 representatives in the room who sell books to libraries and things like that. By the time I was finished, 70 people had their hands up.
 
 [01:14:33] Art Bell:  
-Yeah, I believe it. I might have even called it. I might have even guessed a higher figure. Albert, hold on. Really, I've got to ask, Albert. Astral sex. You know, sex is such a, in one way, big part of life. In another way, not a big part of life. But I mean, it's a very, it's one of the stronger human drives. I think you know, be fair to say that, right?
+Yeah, I believe it. I might have even called it. I might have even guessed a higher figure. Albert, hold on. Really, I've got to ask, Albert. Astral sex. You know, sex is such a, in one way, big part of life. In another way, not a big part of life. But I mean, it's a very, it's one of the stronger human drives.
+
+[01:14:55] Albert Taylor:  
+Right.
+
+[01:14:55] Art Bell:  
+I think you know, be fair to say that, right?
 
 [01:14:57] Albert Taylor:  
 Right. Yes, it would.
@@ -1336,7 +1354,13 @@ Yeah, to some degree, I guess maybe it's closely related, because it is somethin
 I know, Albert. I get the calls. I talk to the women. It's true. And that's when I started doing programs on these attacks. I started realizing, oh my God, this is real. Not only is it real, but it's really prevalent.
 
 [01:25:18] Albert Taylor:  
-Right. Yes, it is. That's the shocking part.
+Right.
+
+[01:25:18] Art Bell:  
+And-
+
+[01:25:18] Albert Taylor:  
+Yes, it is. That's the shocking part of it.
 
 [01:25:20] Art Bell:  
 That's the shocking part. And you know, as you point out, the women won't talk about it except in a venue like this.

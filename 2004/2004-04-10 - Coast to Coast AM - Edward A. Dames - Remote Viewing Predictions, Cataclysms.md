@@ -500,7 +500,19 @@ The big ones are the easiest ones, aren't? They're so easy because unconscious a
 But you've also hit a lot. I mean, you look. You don't predict some of these things. They're not even likely. It's not like calling a fifty-fifty shot. You're saying, Look, the sun is going to fire this gigantic shot across the bow. Well, that's not an easily predictable thing. And boom, there it is. So you know the audience can judge for themselves. You've hit a lot. You've missed some, but in my estimation, you know these things are one in a million shot across about one in a million.
 
 [00:55:39] Edward A. Dames:  
-Well, they're unprecedented, aren't? What we're going to see, I think, to their unprecedented. Exactly. Very much like your book, The Coming Global Superstorm. Yes. There's no precedent in history for what's coming. I'll talk more about that.
+Well, they're unprecedented, aren't? What we're going to see, I think, to their unprecedented.
+
+[00:55:43] Art Bell:  
+Exactly.
+
+[00:55:43] Edward A. Dames:  
+It's very much like your book, The Coming Global Superstorm.
+
+[00:55:46] Art Bell:  
+Yes.
+
+[00:55:46] Edward A. Dames:  
+There's no precedent in history for what's coming. I'll talk more about that.
 
 [00:55:51] Art Bell:  
 I don't think there's any precedent in history for what's going on right now, Ed.
@@ -1172,7 +1184,13 @@ Well, what we said was that I was attempting to establish with my team to bracke
 Yes.
 
 [01:44:07] Edward A. Dames:  
-Bracket it. Yes. The way that, but specifically, what I meant was to establish a recognizable event that immediately precedes this discontinuity, and that's what we had to work on. Turned out that that wasn't that difficult.
+Bracket it.
+
+[01:44:08] Art Bell:  
+Yes.
+
+[01:44:08] Edward A. Dames:  
+The way that, but specifically, what I meant was to establish a recognizable event that immediately precedes this discontinuity, and that's what we had to work on. Turned out that that wasn't that difficult.
 
 [01:44:26] Art Bell:  
 I can't even imagine what it would be like if the Earth's people had three months' notice of something that was going to come that close to Earth. I mean, very rapidly when they saw its size, they would understand. Our scientists would certainly understand the effect that it would have on Earth, or likely would have on Earth, and it would be, you know, it.
@@ -2240,7 +2258,13 @@ All right. Well, listen. Thanks for the call all the way from Spain. I really ap
 There's just too much and it's too fast and I wish it weren't moot. I hate even using that word. But because of the sense of urgency and the I mean a couple of years isn't a lot of time. Yes, when even the major wars now are moot because the great cleansing is coming here. You sound in terms of justice, man. I sure wish I could go after every single one.
 
 [02:47:07] Art Bell:  
-Yeah, you sound like a Hopi. You know, Hopi use words like that. Like what? Like the great cleansing, they use phrases like that.
+Yeah, you sound like a Hopi. You know, Hopi use words like that. Cleansing.
+
+[02:47:13] Edward A. Dames:  
+Like what, Art?
+
+[02:47:14] Art Bell:  
+Like the great cleansing, they use phrases like that.
 
 [02:47:19] Edward A. Dames:  
 The fourth world and the.

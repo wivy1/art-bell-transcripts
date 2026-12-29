@@ -560,7 +560,13 @@ They say it was a threat to Air Force One, and that perhaps the terrorists knew 
 Yeah.
 
 [01:14:23] Christopher Ruddy:  
-They don't want to tell us the whole truth. Of course. For example, we know that the president had a prayer meeting before his address to Congress, and it was revealed we had it up on Newsmax, and he met with Billy Graham's son and a number of others, but he told them that there was things he couldn't tell them, and that there was the possibility of the use of a nuclear weapon, and that their prayers were more needed than ever.
+They don't want to tell us the whole truth.
+
+[01:14:24] Art Bell:  
+Of course.
+
+[01:14:24] Christopher Ruddy:  
+For example, we know that the president had a prayer meeting before his address to Congress, and it was revealed we had it up on Newsmax, and he met with Billy Graham's son and a number of others, but he told them that there was things he couldn't tell them, and that there was the possibility of the use of a nuclear weapon, and that their prayers were more needed than ever.
 
 [01:14:48] Art Bell:  
 Oh my God. What do you suppose that means? Does that mean that we have knowledge that they have a nuclear weapon? I can only imagine that. Well, not that we would use one because if we were to use a nuclear weapon, our coalition would go. That'd be it.
@@ -1385,7 +1391,13 @@ I'm not going to take it.
 I can't believe that. It's unbelievable.
 
 [02:17:30] Art Bell:  
-Yeah, it's how people are. You know, minds can get small, but rarely was I aware they could get that small. You know, whether you agree or disagree, there's plenty of people in the world that I disagree with. As a matter of fact, frankly, I disagree most times with Rush. So what? Right. You know, I mean, such an attitude just pisses me off. Excuse me.
+Yeah, it's how people are. You know, minds can get small, but rarely was I aware they could get that small. You know, whether you agree or disagree, there's plenty of people in the world that I disagree with. As a matter of fact, frankly, I disagree most times with Rush. So what?
+
+[02:17:47] Caller 13 (Denise):  
+Right.
+
+[02:17:47] Art Bell:  
+You know, I mean, such an attitude just pisses me off. Excuse me.
 
 [02:17:52] Caller 13 (Denise):  
 Yes. Well. Well, now people are just-they're very heartless and.

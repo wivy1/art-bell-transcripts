@@ -1013,7 +1013,13 @@ Hi.
 Jeff from Tahoe, California. Before we get into scientific explanations of what's going on, everything, I just want to kind of touch on the moral issue of what's going on here. I totally have respect for you guys. Not you guys are obviously sticking your neck out on the line. And I guess what the callers just probably need to hear is is reassurance on that level. Obviously if this is a hoax, I'm in I'm being entertained tonight, but I don't believe it is. I believe you're both respect respectable people and and and going on that. So I just
 
 [01:29:39] Art Bell:  
-You know with as much information callers I have right now, I can only say what I said in the warning at the beginning. That is to the best of my knowledge.
+You know, with as much information, caller, as I have right now-
+
+[01:29:42] Caller 1 (Jeff):  
+Uh-huh.
+
+[01:29:42] Art Bell:  
+I can only say what I said in the warning at the beginning. That is to the best of my knowledge.
 
 [01:29:46] Caller 1 (Jeff):  
 Right.

@@ -1466,7 +1466,13 @@ Yes, that's right. No, otherwise it doesn't mention anything. But I mean, it wou
 Right. Well, I'd be interested to you know hear or see a follow-up on you know with more specific data as to what the global effects would be, not just the effects there in Northern Europe.
 
 [01:33:10] Art Bell:  
-Well, I'm sure as others pick this up now, there'll be a lot of interviews. I just can't imagine a story of this magnitude with this kind of heavyweight scientific stuff behind it wouldn't get picked up by the big networks. But maybe we ought to make a bet on that. You think? What do you think? Do you think ABC, NBC, CBS, and even CNN will pick it up?
+Well, I'm sure as others pick this up now, there'll be a lot of interviews. I just can't imagine a story of this magnitude with this kind of heavyweight scientific stuff behind it wouldn't get picked up by the big networks. But maybe we ought to make a bet on that. You think?
+
+[01:33:28] Caller 19:  
+Okay.
+
+[01:33:29] Art Bell:  
+What do you think? Do you think ABC, NBC, CBS, and even CNN will pick it up?
 
 [01:33:34] Caller 19:  
 You know, at 50-50, it depends on what's more important to them.
@@ -1781,7 +1787,13 @@ I'd love to share my encounter with a non-human entity.
 Share.
 
 [01:44:15] Caller 23 (Kyle):  
-Okay. This is about the spring of 2001. I was lying in bed late in the evening, past 12 midnight, with the lights on, and I opened my eyes to see a solid figure standing in my doorway, about 5 to 6 feet tall, in a long black gown, like a graduation kind of gown look like. Yes. Had this mask on, with like two vertical horns, and
+Okay. This is about the spring of 2001. I was lying in bed late in the evening, past 12 midnight, with the lights on, and I opened my eyes to see a solid figure standing in my doorway, about 5 to 6 feet tall, in a long black gown, like a graduation kind of gown look like.
+
+[01:44:38] Art Bell:  
+Yes.
+
+[01:44:38] Caller 23 (Kyle):  
+Had this mask on, with like two vertical horns, and
 
 [01:44:45] Art Bell:  
 Two vertical horns.
@@ -2036,7 +2048,13 @@ It looked like Max, Max Schreck, Nosferatu.
 Yeah. Okay.
 
 [01:57:06] Caller 26 (Mitzi):  
-But I couldn't actually see it. But I knew it was there, and it squeaked my eye. My I cover my eyes because the sun comes in. Yeah. This little eye mask, and it squeaked the band on that, and I just kind of screamed, and it disappeared. And the next day, well, no, actually, the day previous to that, my friend over in England had had a similar experience with something like that, and they call it hypnagogic hallucinations. The scientists have a name for it, but I don't think it covers the experience at all. It's very.
+But I couldn't actually see it. But I knew it was there, and it squeaked my eye. My - I cover my eyes because the sun comes in.
+
+[01:57:14] Art Bell:  
+Yes.
+
+[01:57:14] Caller 26 (Mitzi):  
+This little eye mask, and it squeaked the band on that, and I just kind of screamed, and it disappeared. And the next day, well, no, actually, the day previous to that, my friend over in England had had a similar experience with something like that, and they call it hypnagogic hallucinations. The scientists have a name for it, but I don't think it covers the experience at all. It's very.
 
 [01:57:40] Art Bell:  
 And what is it you think was on your back?

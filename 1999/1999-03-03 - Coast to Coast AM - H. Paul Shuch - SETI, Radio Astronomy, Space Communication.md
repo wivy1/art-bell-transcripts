@@ -1348,7 +1348,13 @@ Sure.
 It tells you your grid square. I am Foxtrot November One One Lima Hotel. That's my SETI station identifier.
 
 [02:01:21] Art Bell:  
-Okay. So far, no sweat. Easy. I understand. But okay. How do you know where I'm pointed?
+Okay. So far, no sweat. Easy. I understand. But-
+
+[02:01:23] H. Paul Shuch:  
+Okay.
+
+[02:01:24] Art Bell:  
+How do you know where I'm pointed?
 
 [02:01:25] H. Paul Shuch:  
 Now you need to be able to. If you're in the northern hemisphere, it's easy because you pick a clear night and you find the North Star. You need to know where true north is.

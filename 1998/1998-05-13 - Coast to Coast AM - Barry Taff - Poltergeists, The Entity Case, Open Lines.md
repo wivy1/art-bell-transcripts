@@ -350,7 +350,13 @@ Sounds good. So far, The Ultimate Evil.
 The Ultimate Evil. Yeah. Well, he was investigating the Son of Sam case.
 
 [00:37:11] Art Bell:  
-Ah yes. New York. Oh yes, yes, yes.
+Ah yes.
+
+[00:37:13] Caller 5:  
+In New York, way back when.
+
+[00:37:13] Art Bell:  
+Oh yes, yes, yes.
 
 [00:37:15] Caller 5:  
 And he what he discovered was, despite the official police version that David Berkowitz was the lone guy, he found out that actually there was a number of people involved in the killings, and they belonged to a satanic cult and the murders were actually ritual murders, and that there is this kind of a network of cults.
@@ -962,7 +968,13 @@ Well, if these intelligences can travel vast whatever they are, if they can let'
 All right.
 
 [01:39:26] Barry Taff:  
-They can traverse the distances in real time, not over hundreds, thousands, or millions of years. Right. They have to be able to travel through some sort of dimensional shift, whether it's you know rotating wormholes or quantum singularities, otherwise they couldn't get here. So there may not be a lot of difference between dimensional jumping or shifting and interstellar travel at superluminal speeds. But the bottom line is, these technologies, this technology that by whatever is visiting us, is so superior to us, it'd be like us looking at amoeba.
+They can traverse the distances in real time, not over hundreds, thousands, or millions of years.
+
+[01:39:32] Art Bell:  
+Right.
+
+[01:39:33] Barry Taff:  
+They have to be able to travel through some sort of dimensional shift, whether it's you know rotating wormholes or quantum singularities, otherwise they couldn't get here. So there may not be a lot of difference between dimensional jumping or shifting and interstellar travel at superluminal speeds. But the bottom line is, these technologies, this technology that by whatever is visiting us, is so superior to us, it'd be like us looking at amoeba.
 
 [01:39:59] Art Bell:  
 What made you take the leap from being a parapsychologist to, in some ways, becoming a ufologist in this book? I mean, what made you investigate UFOs? Why did you go after that?

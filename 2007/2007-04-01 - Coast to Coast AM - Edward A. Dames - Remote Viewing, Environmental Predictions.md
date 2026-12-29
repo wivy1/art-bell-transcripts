@@ -1012,10 +1012,10 @@ That's something we never even talked about. There was, you remember that movie 
 Was this Tom Cruise movie?
 
 [01:45:14] Art Bell:  
-Yeah, I can't remember the name of it now, but it -
+Yeah, I can't remember the name of it just now, but it -
 
-[01:45:17] Edward A. Dames:  
-Something -
+[01:45:16] Edward A. Dames:  
+Yeah, I was, uh, something -
 
 [01:45:18] Art Bell:  
 They had this unit put together about pre-crime.

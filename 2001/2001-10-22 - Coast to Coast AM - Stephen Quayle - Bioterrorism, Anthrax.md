@@ -11,7 +11,13 @@ From the high desert and the great American Southwest, I bid you all good evenin
 All right, there you have it. That's Midnight in the- boy, that's an awesome song, absolutely awesome. A couple of new photos of Crystal in my studio. I don't know how she did it. She's obviously a listener because she captured the spirit, the idea, the feel. Everything about the program was captured in one song, and she did that. Could only have been done fairly frequent listener. All right, open lines. I promised open lines. We have first-time caller line. You're on the air. Hi.
 
 [00:15:53] Caller 1 (Kenny):  
-Hi, Art. Hello. Kenny in Fort Lauderdale.
+Hi, Art.
+
+[00:15:54] Art Bell:  
+Hello.
+
+[00:15:55] Caller 1 (Kenny):  
+Kenny in Fort Lauderdale.
 
 [00:15:56] Art Bell:  
 Kenny, I've got a lot of echo here for some reason.
@@ -212,7 +218,13 @@ Than it already had.
 Yeah, I think that's a given. It's going to escalate further. Thank you. Even if it's just whatever attack has already occurred, you know, I knew that there would be people that had gotten sick and had come in contact with this that would not get reported for some time. But the way it's developing to me is really worrisome. Listening to the experts on CNN today, I was not at all comforted. It's like the experts, you know, they were throwing up their hands. They didn't know what to say. Well, Judy, they would say that's one mystery, and we just don't understand it. There's an awful lot about this we just don't understand. Wildcard line, you're on the air. Hello,
 
 [00:29:01] Caller 5 (Dean):  
-Hello, sir. Hi, how are you doing tonight?
+Hello, sir.
+
+[00:29:02] Art Bell:  
+Hi.
+
+[00:29:02] Caller 5 (Dean):  
+How are you doing tonight?
 
 [00:29:03] Art Bell:  
 Okay, where are you?
@@ -284,13 +296,13 @@ No, sir. In fact, ironically, each day it writes the ending because I moved down
 You're dead on the money. Thank you very much. There, in the first hours, I don't know if any of you remember of the Gulf War, there were some incredibly graphic pictures which were taken from an Apache helicopter which was attacking the front lines. They very quickly censored those and removed those from CNN. And so it just goes to show that we are, of course, propagandized. That doesn't- Don't interpret that to mean that I think that we're wrong or on the wrong moral side of the argument because I think we're squarely on the right side. All I'm suggesting to you is it is a natural course of events that we propagandize our own people. And I suppose it's easy to forget that. You know, when you're watching CNN or you're watching one of the other network nightly newscasts or whatever your news source is, it's easy to forget. And we've got a free press, but that doesn't mean that we don't have a propagandized press because we do. East of the Rockies, you're on the air. Hello.
 
 [00:33:48] Caller 6:  
-Hello, Art. Hi.
+Hello, Art.
 
-[00:33:50] Art Bell:  
-Hi there.
+[00:33:49] Art Bell:  
+Hi.
 
 [00:33:50] Caller 6:  
-I want to talk about something different.
+Hi there. I wanted to talk about something different.
 
 [00:33:53] Art Bell:  
 Okay.
@@ -1244,7 +1256,13 @@ That's correct. In the news, it was on the news. Art, you sort of just missed it
 Yeah, I saw. No, I saw that. All right, I appreciate the call, sir. Yeah, I saw that. I think though, what I did not see was this Ebola outbreak. I guess it hit the news, but it seems to me all the talking heads ought to be talking about this and asking. It seems like it's tailor made for them. Is this a message? What do we know about this outbreak, if anything? It just it does seem like a clear message. What a strange place for Ebola to break out. East of the Rockies, you're on the air with Steve Quayle. Hello.
 
 [02:14:02] Caller 11:  
-Oh yes, Art. Hello, Art. Hi. Steve. Yes, I've read a book some years back. Was written by an author by the name of William Cooper. Behold a Pale Horse.
+Oh yes, Art. Hello, Art.
+
+[02:14:04] Art Bell:  
+Hi.
+
+[02:14:04] Caller 11:  
+Steve. Yes, I've read a book some years back. Was written by an author by the name of William Cooper. Behold a Pale Horse.
 
 [02:14:11] Art Bell:  
 Yes.
@@ -1397,7 +1415,13 @@ The best contagion to spread by air.
 According to Byron Weeks, again, former probably one of the most well written, by the way, medical doctors on it, smallpox, anthrax, and bubonic plague have all had 20 years of development, so they're all aerosolized. So any one of a numerous biological pathogens are going to be spread that way.
 
 [02:28:26] Caller 14:  
-All right. Number two. What's the best contagion to spread by water? Headwaters. Our major rivers, our Great Lakes. Yeah. Well, listen, Officer. Thank you, gentlemen. Good night, world.
+All right. Number two. What's the best contagion to spread by water? Headwaters. Our major rivers, our Great Lakes.
+
+[02:28:36] Art Bell:  
+Yeah.
+
+[02:28:36] Caller 14:  
+I'll listen off air. Thank you, gentlemen. Good night, world.
 
 [02:28:38] Art Bell:  
 Yeah. Good night. All right. Yeah. By water, what would the answer be?
@@ -1685,10 +1709,10 @@ Okay, turn it down.
 Turn it off.
 
 [02:42:59] Caller 20:  
-Turn it off. Yes.
+Turn it off. Okay.
 
-[02:43:00] Art Bell:  
-Click off.
+[02:42:59] Art Bell:  
+Yes. Click off.
 
 [02:43:01] Caller 20:  
 Question I'm calling is Steve. The book in your book, do you have the detailed out on how to protect yourself against biological weapons?

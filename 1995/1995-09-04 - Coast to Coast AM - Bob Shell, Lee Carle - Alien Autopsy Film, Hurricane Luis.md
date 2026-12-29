@@ -2033,10 +2033,10 @@ Well, better-
 Watch himself because he doesn't know what he's talking about.
 
 [02:00:37] Art Bell:  
-I think healthy skepticism is one thing, and there's nothing wrong with that. But that call was obviously- I think
+I think healthy skepticism is one thing, and there's nothing wrong with that. But that call was obviously-
 
 [02:00:46] Caller 16:  
-He just should hang up on him.
+I think you just should hang up on him, Art.
 
 [02:00:48] Art Bell:  
 No, it was a frightened person, sir. I don't want to- you know, there's- I don't want to be mean to anybody. Here's one for you, Bob. "Can you ask your guest if he knows if any blood or tissue samples were saved so possible DNA test could be done today?"
@@ -3010,13 +3010,13 @@ Oh, yeah. I- well, last night I- when I was calling my brother I called for abou
 Yes, I bet.
 
 [02:56:45] Caller 24 (Diana):  
-And so I couldn't get through. So I finally got through when it was- when
+And so I couldn't get through. So I finally got through when it was eleven.
 
 [02:56:48] Art Bell:  
-It begins to get like that, it's really strange. All circuits are busy going from here to there, but they can still manage to get out from there to here.
+When it begins to get like that, it's really strange. All circuits are busy going from here to there, but they can still manage to get out from there to here.
 
 [02:56:56] Caller 24 (Diana):  
-Exactly, and I remember I'm telling you when, when Hurricane Hugo came by, it's a very strange feeling to be on a little island and be totally isolated, because we didn't have at, you know, at our house where I was living, we didn't have electricity for almost three months after that, so we never got to see TV or anything, and it was very hard living you know after that because you know you just totally cut off from the world you know and it's very strange feeling. And WSTA stayed right on the air as long as they could, and everybody that had you know battery-operated radios, that was the only kind of communication to find out what was-
+Right. Exactly, and I remember I'm telling you when, when Hurricane Hugo came by, it's a very strange feeling to be on a little island and be totally isolated, because we didn't have at, you know, at our house where I was living, we didn't have electricity for almost three months after that, so we never got to see TV or anything, and it was very hard living you know after that because you know you just totally cut off from the world you know and it's very strange feeling. And WSTA stayed right on the air as long as they could, and everybody that had you know battery-operated radios, that was the only kind of communication to find out what was-
 
 [02:57:37] Art Bell:  
 That's what I, I, uh- right. Well, thank you very much.

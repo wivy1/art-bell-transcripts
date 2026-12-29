@@ -1561,10 +1561,10 @@ I never do. No, no, no, no. But wouldn't they make the assumption with a lander 
 No, no, no, because of that red corridor. In other words, the Newton's laws being what they are, and the trajectory calculations being what they were that morning, they had a very narrow ellipse of where they knew it came down. In other words, if it was following the stated mission flight plan, it had to be within that very narrow ellipse that was marked on all the maps that we've seen all over television.
 
 [02:15:15] Art Bell:  
-Yeah, but how much confidence is there that it was
+Yeah, but how much confidence is there that it was-
 
 [02:15:18] Richard C. Hoagland:  
-Very high? That the so-called three sigma, which is the really high precision, puts it somewhere in that ellipse, which is like 30 miles wide and maybe 200 miles long. It's a very tiny part of Mars. Very tiny.
+Oh, very high. The so-called three sigma, which is the really high precision, puts it somewhere in that ellipse, which is like 30 miles wide and maybe 200 miles long. It's a very tiny part of Mars. Very tiny.
 
 [02:15:30] Art Bell:  
 I have another question for you, and I think I might have asked you this. I'm not sure. NASA actually said at one point that they were going to have the Hubble telescope look for the parachute on Mars the lander?
@@ -2087,10 +2087,10 @@ I think that what we're seeing in the last several days are deliberate leaks by 
 All right, Richard, what can they have it do? What can they try? Let's assume that they confirm they've got UHF weak contact. We can pump out lots of RF from Earth. We can get commands to it. What can they command to do and try and resurrect the mission in some manner?
 
 [02:41:50] Richard C. Hoagland:  
-If we are correct and it's sitting safe and sound at Cydonia, then there's nothing wrong with it, and that means that if you send commands, that's
+If we are correct and it's sitting safe and sound at Cydonia, then there's nothing wrong with it, and that means that if you send commands from both-
 
 [02:41:58] Art Bell:  
-One one possibility. But let's for a second assume what they're saying is true-that it's down about where it was supposed to be, but it's tipped over, you know, down on the side of a mountain, or in a crevice, or whatever in the hell. What can they send on UHF to try and resurrect the mission?
+That's one- one possibility. But let's for a second assume what they're saying is true-that it's down about where it was supposed to be, but it's tipped over, you know, down on the side of a mountain, or in a crevice, or whatever in the hell. What can they send on UHF to try and resurrect the mission?
 
 [02:42:14] Richard C. Hoagland:  
 Well, remember they sent the commands to have the UHF system fire back.

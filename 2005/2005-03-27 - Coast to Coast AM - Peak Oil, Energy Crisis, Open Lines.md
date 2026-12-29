@@ -677,7 +677,13 @@ Yeah.
 That's right. Well, okay, that is right. And so I'm not sure that that I'm not sure that's going to work. West of the Rockies, you're on the air. Good morning.
 
 [00:58:35] Caller 9 (Scott):  
-Good morning. Scott, Anaheim, California. Yes. I myself believe that it is a conspiracy. I'm not one of those people to think that everything's a conspiracy, but three years ago, as I stated, I'm a resident of California. Three years ago, when we were having those rolling blackouts and brownouts.
+Good morning, Art. Scott, Anaheim, California.
+
+[00:58:37] Art Bell:  
+Yes.
+
+[00:58:38] Caller 9 (Scott):  
+I myself believe that it is a conspiracy. I'm not one of those people to think that everything's a conspiracy, but three years ago, as I stated, I'm a resident of California. Three years ago, when we were having those rolling blackouts and brownouts.
 
 [00:58:51] Art Bell:  
 Oh, I know.
@@ -1650,10 +1656,16 @@ All right. Well, listen, you're saying basically that in America we don't get th
 Well, that's a lot of pressure to put on me, but I can do the best I can. Right. Essentially, it just you-you kind of gave an example of that when you kind of responded to that other caller, and I think what he was trying to get across was that you know in a lot of ways, like it or not, the rest of the world is frustrated with the United States.
 
 [01:52:06] Art Bell:  
-Okay.
+Mm-hmm.
 
 [01:52:06] Caller 20:  
-Yes. That is a fact.
+Okay, and
+
+[01:52:07] Art Bell:  
+Yes.
+
+[01:52:07] Caller 20:  
+That is a fact.
 
 [01:52:09] Art Bell:  
 Yes.

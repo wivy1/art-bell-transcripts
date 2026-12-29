@@ -522,10 +522,10 @@ And I guess to that degree, certainly may have done it. I mean, the internet is 
 It's in some respects, it's almost been too successful because I think what we've got now is a system where spam will continue even in the event of a nuclear war. Spam and roaches, I think, is what we'll have.
 
 [00:49:02] Art Bell:  
-Spam and cockroaches. Yes, you're probably right. If somehow, after a nuclear conflict, you managed to get a computer up and running and connected to some kind of internet, there'd probably be something that would come through and say, "We've got this pill-an
+Spam and cockroaches. Yes, you're probably right. If somehow, after a nuclear conflict, you managed to get a computer up and running and connected to some kind of internet, there'd probably be something that would come through and say, "We've got this pill."
 
 [00:49:24] Lauren Weinstein:  
-Extra three inches, even though the air is radioactive."
+"An extra three inches, even though the air is radioactive."
 
 [00:49:27] Art Bell:  
 Yeah, that's right.
@@ -1271,7 +1271,13 @@ The brick is red. I mean, the same kind of problem. And in fact, you pick up so 
 Is there encryption that cannot be broken?
 
 [01:45:50] Lauren Weinstein:  
-Sure, there is
+Sure.
+
+[01:45:51] Art Bell:  
+There is?
+
+[01:45:51] Lauren Weinstein:  
+Yes.
 
 [01:45:52] Art Bell:  
 That absolutely cannot be broken?
@@ -2009,10 +2015,16 @@ Right. That's astounding. That's astounding. So I guess your advice, Lauren, is 
 I can't. I can't, offhand, think of anything else. The only way that something like this could be controlled would be to demonstrate that he is not behaving in a way that a rational person would behave, and that there are avenues that can be taken in terms of courts and rulings that can be made to put controls on what he can do with the bank accounts and such. I think that might be the only avenue to explore.
 
 [02:46:03] Art Bell:  
-Boy, of all the calls, I thought
+Boy, of all the calls, I thought we might-
 
 [02:46:05] Lauren Weinstein:  
-A very sad situation. Yeah, and I wish I had something better to say about that. A better solution.
+A very sad situation.
+
+[02:46:07] Art Bell:  
+Yeah.
+
+[02:46:07] Lauren Weinstein:  
+And I wish I had something better to say about that. A better solution.
 
 [02:46:14] Art Bell:  
 West of the Rockies, you're on the air with Lauren Weinstein. Hi.

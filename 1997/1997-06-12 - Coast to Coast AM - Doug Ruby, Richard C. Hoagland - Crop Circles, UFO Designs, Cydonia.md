@@ -1560,7 +1560,13 @@ Correct.
 Or models of it. I believe 50 years ago, there was proof of your theory found with the Roswell crash when there was parts taken from it. I believe the guy's name was Jesse Raphael, the major.
 
 [02:42:24] Art Bell:  
-No. Okay. Major Jesse Marcel.
+No.
+
+[02:42:27] Caller 8 (Bob):  
+Okay. Right.
+
+[02:42:28] Art Bell:  
+Major Jesse Marcel.
 
 [02:42:28] Caller 8 (Bob):  
 Okay, that's it. I'm sorry. All right, he evidently took parts and gave it to his son to look at.
@@ -2373,10 +2379,10 @@ So do I.
 Okay, thank you.
 
 [03:15:23] Art Bell:  
-Thank you. Right, right, right, right. Well, the latest example of a crop circle, literally hours old, is on my website now at `www.artbell.com`. It's in a brand new crop. It's from Stonehenge, England, and it's on the Crop Circle Connector page, which we have a link to. Take a look. According to my guest, this particular crop circle is part of a diagram of a propulsion system, but I'm not doing justice to the explanation of how this information was arrived at. As the caller said, the first three hours of this program explain it all. West of the Rockies, you're on the air.
+Thank you. Right, right, right, right. Well, the latest example of a crop circle, literally hours old, is on my website now at `www.artbell.com`. It's in a brand new crop. It's from Stonehenge, England, and it's on the Crop Circle Connector page, which we have a link to. Take a look. According to my guest, this particular crop circle is part of a diagram of a propulsion system, but I'm not doing justice to the explanation of how this information was arrived at. As the caller said, the first three hours of this program explain it all. West of the Rockies, you're on the air. Hi.
 
 [03:16:19] Caller 23 (Richard):  
-Hi. Yes. Hi, Art Bell. This is Richard from San Jose.
+Yes. Hi, Art Bell. This is Richard from San Jose.
 
 [03:16:22] Art Bell:  
 Yes, sir.

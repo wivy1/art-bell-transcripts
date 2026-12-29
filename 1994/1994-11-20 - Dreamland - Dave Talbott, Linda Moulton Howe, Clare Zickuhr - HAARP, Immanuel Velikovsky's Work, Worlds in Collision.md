@@ -110,7 +110,13 @@ Wow.
 And, Art, as you know, since the Reagan administration in the 1980s, there have long been rumors that the Star Wars program is actually part of some kind of Earth secret war with an off-planet intelligence. That's the question we always have to keep raising.
 
 [00:08:42] Art Bell:  
-Well, I have two big questions. One involves: I wonder what frequencies will be emitted by this HAARP project, both toward the ionosphere and apparently toward the Earth. This sounds like a dual mission. They said they're going to be looking for hidden tunnels, in effect, mapping the underground earth. That's what I got out of it. Yeah. And then, then also trying to affect the ionosphere.
+Well, I have two big questions. One involves: I wonder what frequencies will be emitted by this HAARP project, both toward the ionosphere and apparently toward the Earth. This sounds like a dual mission. They said they're going to be looking for hidden tunnels, in effect, mapping the underground earth. That's what I got out of it.
+
+[00:09:03] Linda Moulton Howe:  
+Yeah.
+
+[00:09:03] Art Bell:  
+And then, then also trying to affect the ionosphere.
 
 [00:09:07] Linda Moulton Howe:  
 By yeah, manipulating it, oscillating it, and by actually blasting holes in it.
@@ -1087,7 +1093,13 @@ Yes. Thanks for taking my call tonight. Jamie, program director of OK Gold in No
 Yes, sir.
 
 [01:40:40] Caller 16 (Jamie):  
-We've got. I've got a question, and I'm sorry I missed part of the show tonight. But did you touch on anything that had to do with the? You do a lot of the mythological studies. Yes. Did you touch on anything that had to do with the pyramids in Egypt?
+We've got. I've got a question, and I'm sorry I missed part of the show tonight. But did you touch on anything that had to do with the? You do a lot of the mythological studies.
+
+[01:40:50] Dave Talbott:  
+Yes.
+
+[01:40:51] Caller 16 (Jamie):  
+Did you touch on anything that had to do with the pyramids in Egypt?
 
 [01:40:54] Dave Talbott:  
 Well, I'm very interested in pyramids as a global phenomenon because the pyramid as a symbolic form does not have any reference to anything that we experience in the sky today, and yet there are surprisingly similar forms. And yes, the pyramid does figure very prominently in my own research, but I would then have to make sense of that. I would have to begin talking about the world mountain or cosmic mountain, and on every continent, really, the pyramid was a symbol of what was remembered as the world mountain. But that's a subject that is hard to approach without covering other ground first.

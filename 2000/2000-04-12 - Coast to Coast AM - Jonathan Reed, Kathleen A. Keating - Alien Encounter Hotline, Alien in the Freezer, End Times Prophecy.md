@@ -2594,7 +2594,13 @@ Right.
 And I think that that is the best way to judge a visionary.
 
 [02:31:49] Caller 15 (Kevin):  
-Right. Yeah, I do too. Isn't a computer that they built in Belgium going to play a big role for the Antichrist?
+Right.
+
+[02:31:50] Art Bell:  
+Yeah, I do too.
+
+[02:31:50] Caller 15 (Kevin):  
+Also, isn't a computer that they built in Belgium going to play a big role for the Antichrist?
 
 [02:31:59] Kathleen Keating:  
 They call it the Beast. Yeah. It's all going to come down to numbers and barcodes, and money and the lack thereof.

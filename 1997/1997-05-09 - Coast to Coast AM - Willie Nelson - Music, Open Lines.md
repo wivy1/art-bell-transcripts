@@ -1266,7 +1266,7 @@ But everything is relative. You know, there's. I used to have this saying: of al
 How do you handle it mentally? Once, once you got to the point where I mean, there was a breakout in your career. All of a sudden, you know, you were known nationally. I mean, everybody began to know you, and it's a pressure, isn't it?
 
 [01:07:17] Willie Nelson:  
-Well, I guess it is. You know, I don't think about it. I really don't think about it. There's a- I know there's a responsibility to keep the music going. I know. have a responsibility to Faron Young and to Little Jimmy Dickens and to Hank Williams and I take that very seriously.
+Well, I guess it is. You know, I don't think about it. I really don't think about it. There's a- I know there's a responsibility to keep the music going. I know I have a responsibility to Faron Young and to Little Jimmy Dickens and to Hank Williams and I take that very seriously.
 
 [01:07:41] Art Bell:  
 You gonna you gonna ever stop? You gonna ever go fishing, or are you gonna keep singing till you drop?
@@ -2104,7 +2104,19 @@ Yeah. What was your first album?
 It was called And Then I Wrote. It was on Liberty Records.
 
 [01:40:27] Caller 19 (Jeff):  
-Yeah. Okay. Yeah. It was just I have a little book here. I was just looking at. Hey, I didn't get a chance to check out any of the Farm Aid. Yeah. But my hometown and you guys played their Farm Aid IV, Indianapolis. Yes, sir. And I got lucky. I happened to get the whole thing on videotape.
+Yeah. Okay. Yeah. It was just I have a little book here. I was just looking at. Hey, I didn't get a chance to check out any of the Farm Aid.
+
+[01:40:37] Willie Nelson:  
+Yeah.
+
+[01:40:38] Caller 19 (Jeff):  
+But my hometown, you guys played there, Farm Aid IV, Indianapolis.
+
+[01:40:43] Willie Nelson:  
+Yes, sir.
+
+[01:40:44] Caller 19 (Jeff):  
+And I got lucky. I happened to get the whole thing on videotape.
 
 [01:40:47] Willie Nelson:  
 Great.

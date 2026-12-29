@@ -201,7 +201,13 @@ The radar showed nothing. You lost radios and you lost GPS.
 Right.
 
 [00:11:42] Art Bell:  
-Now, GPS is a constellation of satellites that orbit the Earth. Right. So you lost low frequency radio and you lost the spectrum all the way up through satellite.
+Now, GPS is a constellation of satellites
+
+[00:11:46] Bill Miller:  
+Right.
+
+[00:11:46] Art Bell:  
+that orbit the Earth. So you, you lost low frequency radio and you lost the spectrum all the way up through satellite.
 
 [00:11:56] Bill Miller:  
 Yes, and it came back shortly after it disappeared. So I don't know. It was like a fog, like a low fog, but it wasn't a fog. Because it was a beautiful morning, and it was there, and then it was gone. So it was an interesting phenomenon to see.
@@ -1419,7 +1425,7 @@ First, the Mary picture that's on the finance building in Clearwater,
 Yes,
 
 [01:22:38] Caller 14:  
-Is quite realistic when you're actually there in person looking at it.
+Is quite realistic when you're actually there in person looking at it, because-
 
 [01:22:43] Art Bell:  
 You've been there. You've seen it.

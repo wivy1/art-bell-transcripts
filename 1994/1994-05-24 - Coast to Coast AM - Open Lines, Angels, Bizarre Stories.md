@@ -130,10 +130,10 @@ Yes, I do, because the Bible describes angels.
 Did you happen to see that program?
 
 [00:23:35] Caller 1:  
-I did see the end of it. Yes.
+I did see the end of it. Yes. Just the end of-
 
 [00:23:37] Art Bell:  
-Well, I'll tell you, it was something else. Thank you very much. Every now and then, there is something that comes along that just puts a chill right down my spine. And there were a couple of times watching that when I definitely got that effect. I mean, just a kind of you know that chill that goes right down the spine and kind of spreads out. It kind of got to me. I too think there may be something to this angel business. Hello there, on the toll-free line, you're on the air.
+Boy, it was- I'll tell you, it was something else. Thank you very much. Every now and then, there is something that comes along that just puts a chill right down my spine. And there were a couple of times watching that when I definitely got that effect. I mean, just a kind of you know that chill that goes right down the spine and kind of spreads out. It kind of got to me. I too think there may be something to this angel business. Hello there, on the toll-free line, you're on the air.
 
 [00:24:06] Caller 2:  
 Hey, Art, let me kill my radio here.
@@ -3040,16 +3040,22 @@ Or touched, yeah, touched by someone, or as they used to say, touched.
 Touched, yeah, touched.
 
 [02:42:16] Caller 34 (Stan):  
-Well, I called about you. You proposed a question at the top of your program. I don't know if it has been addressed or not about our president extending most favored nation status to China.
+Well, I called about you. You proposed a question at the top of your program. I don't know if it has been addressed or not about our president extending most favored nation status.
 
 [02:42:28] Art Bell:  
-Yes.
+To China, yes.
 
 [02:42:29] Caller 34 (Stan):  
 Yes. And I think this is going to be a question of he's going to do the right thing for wrong reasons.
 
 [02:42:38] Art Bell:  
-That's probably correct. Yes. Yeah. He's gonna it's going to be a bitter pill though, considering the criticisms he made of George Bush.
+That's probably correct. Yes. Mm-hmm.
+
+[02:42:40] Caller 34 (Stan):  
+Yeah.
+
+[02:42:41] Art Bell:  
+He's gonna- it's going to be a bitter pill though, considering the criticisms he made of George Bush.
 
 [02:42:49] Caller 34 (Stan):  
 Well, that's still in keeping with his agenda. I mean, he did that. He criticized George Bush about his Haiti policy.
@@ -3627,7 +3633,13 @@ Yeah, but I don't read that. Yeah, I know, sir. I know, sir. I know, sir. But I 
 Okay, let me just wrap it up with this. At what point do you just ask a waiter, a waitress, or a manager? "I am looking for service. Do you want my business or not?" And say, "With that, I will take my business elsewhere."
 
 [03:13:21] Art Bell:  
-Well, that's exactly what I would have done, of course. Okay. All right. Thank you. No, no, it was just wrong. Period. There's no way to argue reasonably around that. These obviously were well-groomed, well-dressed black men in business suits. You know what the Secret Service guys look like. I don't need to tell you. They were on their way to a presidential protection mission, so they were dressed and had the appearances I just described to you. Without question, only thing was they were black. So there's no way in hell to justify that. It was just plain wrong, plain wrong. And so that's all I have to say about it.
+Well, that's what I- exactly what I would have done, of course.
+
+[03:13:25] Caller 40 (Bob):  
+Okay.
+
+[03:13:25] Art Bell:  
+All right. Thank you. No, no, it was just wrong. Period. There's no way to argue reasonably around that. These obviously were well-groomed, well-dressed black men in business suits. You know what the Secret Service guys look like. I don't need to tell you. They were on their way to a presidential protection mission, so they were dressed and had the appearances I just described to you. Without question, only thing was they were black. So there's no way in hell to justify that. It was just plain wrong, plain wrong. And so that's all I have to say about it.
 
 [03:14:09] Art Bell:  
 On the wild card line, you're on the air. Hello.

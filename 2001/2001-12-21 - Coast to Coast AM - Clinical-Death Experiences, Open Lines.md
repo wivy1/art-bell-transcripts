@@ -400,7 +400,7 @@ If you missed the big Nostradamus issue of After Dark in November, you can still
 In the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:03:37] Art Bell:  
-In the beginning of this song, I sing about countries where they turn back time. I've been to the Greek Islands. When you go to the Greek Islands, it's kind of they turn back time. When you walk off the ship and you walk on to one of these islands, it's just like the clock went back. It's like you went back a hundred years. It's absolutely amazing. It is, in fact, like time's turned back. Anyway, listen. Remember, my first-time caller line is only for those who have actually experienced clinical death. I don't know why I'm on this kick, morbid little kick, huh? But it's interesting. The whole area is now not just interesting, but almost an absolute fascination. But by the way, would I flatline voluntarily to find out? No, I wouldn't. But those of you who have been there involuntarily, well, I'm sure you've got a story to-
+In the beginning of this song, I sing about countries where they turn back time. I've been to the Greek Islands. When you go to the Greek Islands, it's kind of they turn back time. When you walk off the ship and you walk on to one of these islands, it's just like the clock went back. It's like you went back a hundred years. It's absolutely amazing. It is, in fact, like time's turned back. Anyway, listen. Remember, my first-time caller line is only for those who have actually experienced clinical death. I don't know why I'm on this kick, morbid little kick, huh? But it's interesting. The whole area is now not just interesting, but almost an absolute fascination. But by the way, would I flatline voluntarily to find out? No. No, I wouldn't. But those of you who have been there involuntarily, well, I'm sure you've got a story to-
 
 [01:08:38] Art Bell:  
 All right, back into the night we go, and on my clinical death line, you're on the air. Hello.
@@ -2586,7 +2586,19 @@ Okay. Well, how about this? It's bound to get better, because according to what 
 Yeah, I mean, you know, I came to with no teeth. My teeth were chipped because they had fallen on that.
 
 [03:41:25] Art Bell:  
-I'm getting the picture. Oh, You were wrecked. Correct. But so there you are. It can do nothing but get better. Have a cheery thought for the night and think that.
+I'm getting the picture.
+
+[03:41:26] Caller 25 (Barbara):  
+Oh, it, it-
+
+[03:41:27] Art Bell:  
+You were wrecked.
+
+[03:41:28] Caller 25 (Barbara):  
+Correct.
+
+[03:41:28] Art Bell:  
+But so there you are. It can do nothing but get better. Have a cheery thought for the night and think that.
 
 [03:41:36] Caller 25 (Barbara):  
 Okay, I will.

@@ -992,19 +992,31 @@ What if I was going to tell you that I can prove in the next few minutes that Ha
 Well, then I'd probably want to run a commercial to hold them over and make them listen. But I won't do that. So you go ahead and tell us. That's too important to me.
 
 [01:12:27] Richard C. Hoagland:  
-Well, let me just let that lie for a few minutes. No, absolutely. Come on, this is
+Well, let me just let that lie for a few minutes here.
+
+[01:12:29] Art Bell:  
+No!
+
+[01:12:30] Richard C. Hoagland:  
+Absolutely. Come on, this is
 
 [01:12:32] Art Bell:  
 No, no. You can't tempt us like that.
 
 [01:12:34] Richard C. Hoagland:  
-I can do that. Yes, yes. Because I want to go back to Bill Cooper.
+I can do that. Yes, yes. Because I want to go back to Bill Cooper. It relates. Believe me,
 
-[01:12:38] Art Bell:  
-It relates. All
+[01:12:40] Art Bell:  
+All right, all right.
 
-[01:12:39] Richard C. Hoagland:  
-Right, all right. All right. Our effort for the last 15 years since I got into this, and realized that it was so much deeper and wider than I could have possibly imagined, and became determined I'm going to see it through till the bitter end. Wherever the truth leads, I'm going to be there. I'm going to follow. Right. And it has led in some stunning and astonishing and surprising directions. that being the cornerstone of the work that I and my colleagues are trying to do to the best of our ability. When we discover new stuff, I have to report it. If we can document, if we can support it, so other people can follow the same trail, so they can replicate it.
+[01:12:41] Richard C. Hoagland:  
+It all relates.
+
+[01:12:42] Art Bell:  
+All right.
+
+[01:12:43] Richard C. Hoagland:  
+Our trek, our effort for the last 15 years since I got into this, and realized that it was so much deeper and wider than I could have possibly imagined, and became determined I'm going to see it through till the bitter end. Wherever the truth leads, I'm going to be there. I'm going to follow. Right. And it has led in some stunning and astonishing and surprising directions. that being the cornerstone of the work that I and my colleagues are trying to do to the best of our ability. When we discover new stuff, I have to report it. If we can document, if we can support it, so other people can follow the same trail, so they can replicate it.
 
 [01:13:24] Art Bell:  
 Right.

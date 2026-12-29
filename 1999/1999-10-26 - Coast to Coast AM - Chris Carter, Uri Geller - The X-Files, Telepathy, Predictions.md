@@ -301,7 +301,13 @@ Well, Millennium isn't on anymore, actually. So it's already been affected.
 Oh, I'm sorry. Why am I smiling?
 
 [00:28:58] Chris Carter:  
-Yes. You know, I don't know. I don't know what the sort of that's the Y2K question. It is. Yes. I don't know. I don't know the answer. It won't affect it, as far as I'm concerned. I continue. I'll continue to do the same thing I've always done over seven years, which try to do the best you know show possible. But I'm very curious to see what happens at the turn of the century, and in how I might in fact use some of what happens for stories.
+Yes. You know, I don't know. I don't know what the sort of that's the Y2K question.
+
+[00:29:05] Art Bell:  
+It is. Yes.
+
+[00:29:06] Chris Carter:  
+I don't know. I don't know the answer. It won't affect it, as far as I'm concerned. I continue. I'll continue to do the same thing I've always done over seven years, which try to do the best you know show possible. But I'm very curious to see what happens at the turn of the century, and in how I might in fact use some of what happens for stories.
 
 [00:29:30] Art Bell:  
 I'm very curious what's going to happen too. Do you have any guesses about this whole Y2K thing? I mean, there's a million different scenarios, from very grim to nothing but a hiccup and a laugh and another glass of champagne.
@@ -607,7 +613,25 @@ Oh.
 Very few people know that. But you know, I was taken straight into Stanford Research Institute, and that's where it all started. It was funded by the American Defense Department.
 
 [00:59:25] Art Bell:  
-That's right. Now, I have interviewed quite a number of remote viewers. In fact, almost all of the ones in the government program. Yes. And I ask them all about remote influencing. Very different than remote viewing. A step beyond remote viewing.
+That's right. Now, I have interviewed quite a number of remote viewers.
+
+[00:59:31] Uri Geller:  
+Mm-hmm.
+
+[00:59:31] Art Bell:  
+In fact, almost all of the ones in the government program.
+
+[00:59:35] Uri Geller:  
+Yes.
+
+[00:59:36] Art Bell:  
+And I ask them all about remote influencing.
+
+[00:59:39] Uri Geller:  
+Mm-hmm.
+
+[00:59:40] Art Bell:  
+Very different than remote viewing. A step beyond remote viewing.
 
 [00:59:43] Uri Geller:  
 True.
@@ -694,7 +718,13 @@ So it's a privilege being on your show. You know, like you heard about me for so
 Yes, it is strange that our paths have not crossed until now, isn't it?
 
 [01:06:19] Uri Geller:  
-But you see, there is a reason for everything, and here I am sitting today talking to you. And like I said, I don't think it's about plugging books, and it's about something different. It's about something with different facets and maybe higher dimensions. I would like to believe, Art, that someday, you and I and all your listeners and your followers, and your fans, and your people who don't like you, and people who love you, will be united somehow, and with the power of our minds. And I know this sounds fantasy now. No, it doesn't. And I know that some people will smile, but I hope that someday, with the power of our brains, with our human potential, we will be able to neutralize nuclear weapons. This is a dream I have, but I think that it is somewhere shrouded in reality, and the day will come when that event will happen.
+But you see, there is a reason for everything, and here I am sitting today talking to you. And like I said, I don't think it's about plugging books, and it's about something different. It's about something with different facets and maybe higher dimensions. I would like to believe, Art, that someday, you and I and all your listeners and your followers, and your fans, and your people who don't like you, and people who love you, will be united somehow, and with the power of our minds. And I know this sounds fantasy now.
+
+[01:06:57] Art Bell:  
+No, it doesn't.
+
+[01:06:58] Uri Geller:  
+And I know that some people will smile, but I hope that someday, with the power of our brains, with our human potential, we will be able to neutralize nuclear weapons. This is a dream I have, but I think that it is somewhere shrouded in reality, and the day will come when that event will happen.
 
 [01:07:23] Art Bell:  
 I tried seven massive experiments, Uri. They were very interesting experiments. Since I have such a big audience, millions of people.
@@ -1480,7 +1510,13 @@ And I write my books. I write my columns. Sometimes I travel around the world pr
 I do agree. Do you feel like you have done the bulk of what you have wanted to accomplish? You have accomplished, and now you're living your life. And
 
 [01:53:38] Uri Geller:  
-Well, Art, I don't think anyone comes to perfection, even near perfection. That's right. I like you, and like all of our listeners, we're all the time searching. We all the time feel that there's something big around the corner, something that can change our lives even further. Something positive, something awesome, and we are in a journey. We are constant journey all the time.
+Well, Art, I don't think anyone comes to perfection, even near perfection.
+
+[01:53:44] Art Bell:  
+That's right.
+
+[01:53:44] Uri Geller:  
+I, like you, and like all of our listeners, we're all the time searching. We all the time feel that there's something big around the corner, something that can change our lives even further. Something positive, something awesome, and we are in a journey. We are constant journey all the time.
 
 [01:54:06] Art Bell:  
 Do you believe that something big around the corner, something big is coming? Do you?
@@ -1594,7 +1630,19 @@ And I was on the floor in a porched room, 36 miles out of Manhattan, in a house 
 Could he explain it?
 
 [02:04:40] Uri Geller:  
-No, no. He suspected that maybe I was tricking him. And there was snow outside, so his first reaction was to go out to the garden to look for footprints. Of course. And this is a summer porch which was sealed with a thin metal you know sort of a mesh to keep out flies. Yes, yes. Insects, and that was torn from the outside. The glass on the table was on the floor broken. And you know when it dawned on me, the severity of this event was when he drove me back to Manhattan in his daughter's Volkswagen. That's when I realized, my God, what happened was that I just, in no time, suddenly materialized, or whatever you want to call it, bilocated into Ossining, New York. And when I wrote about it in my first book, in my story, which actually one of your listeners brought up, it really damaged me because people said, "This is too much, Geller. You know, bending spoons and reading minds is one thing, but you are telling us that what to believe you that you dematerialized from Manhattan and appeared in Ossining, New York.
+No, no. He suspected that maybe I was tricking him. And there was snow outside, so his first reaction was to go out to the garden to look for footprints.
+
+[02:04:50] Art Bell:  
+Of course.
+
+[02:04:51] Uri Geller:  
+And this is a summer porch which was sealed with a thin metal you know sort of a mesh to keep out flies.
+
+[02:05:00] Art Bell:  
+Yes, yes.
+
+[02:05:00] Uri Geller:  
+Insects, and that was torn from the outside. The glass on the table was on the floor broken. And you know when it dawned on me, the severity of this event was when he drove me back to Manhattan in his daughter's Volkswagen. That's when I realized, my God, what happened was that I just, in no time, suddenly materialized, or whatever you want to call it, bilocated into Ossining, New York. And when I wrote about it in my first book, in my story, which actually one of your listeners brought up, it really damaged me because people said, "This is too much, Geller. You know, bending spoons and reading minds is one thing, but you are telling us that what to believe you that you dematerialized from Manhattan and appeared in Ossining, New York.
 
 [02:05:50] Art Bell:  
 They're not really different things, though, are they?
@@ -1723,7 +1771,19 @@ Thank you.
 And you have single-handedly raised the consciousness of this planet by a few notches back in the '70s when you made your appearances all over the planet. But you are now reaching a new generation, and that that generation has very little knowledge with your connection with the visitors. So please tell us a little bit about Spectra, your experience in the desert.
 
 [02:12:00] Uri Geller:  
-Art. In 1972, when Dr. Andrija Puharich came to test me in Israel, the American Defense Department sent him through Edgar Mitchell and Hal Puthoff, Russell Targ. It was all paid by the government. The test, and he watched me. I mean, at that time in 1972, I was finished in Israel. I was a superstar from '69 to '71, but because I'm not a magician, Art, I couldn't change my act, and I found myself in 1972 performing in nightclubs. It was awful. I was finished. I was destroyed, and Puharich was sitting there looking at me, and he then he called me to his table, and he said to me, "Look, Uri, what I've seen you do-any magician can do with tricks-but I want you to demonstrate this under my controlled conditions." And I liked Andrija. He was-he looked like an Einstein. And during the tests with Puharich, the most incredible phenomenon happened. He would put a tape recorder, a new tape. He-he brought his own Sony tape recorder from the United States. Yes. With brand new tapes that that were covered with sellotape paper, he would peel it open, put the tape in the recorder to tape me, and instead, suddenly, in front of our eyes-and there were some Mossad agents there too who witnessed this-the buttons of the tape recorder would be pressed almost like an invisible hand pushed the button, and a very strange voice would come out.
+Art. In 1972, when Dr. Andrija Puharich came to test me in Israel, the American Defense Department sent him through Edgar Mitchell and Hal Puthoff, Russell Targ. It was all paid by the government. The test, and he watched me. I mean, at that time in 1972, I was finished in Israel. I was a superstar from '69 to '71, but because I'm not a magician, Art, I couldn't change my act, and I found myself in 1972 performing in nightclubs. It was awful. I was finished. I was destroyed, and Puharich was sitting there looking at me, and he then he called me to his table, and he said to me, "Look, Uri, what I've seen you do-any magician can do with tricks-but I want you to demonstrate this under my controlled conditions." And I liked Andrija. He was-he looked like an Einstein. And during the tests with Puharich, the most incredible phenomenon happened. He would put a tape recorder, a new tape. He-he brought his own Sony tape recorder from the United States.
+
+[02:13:13] Art Bell:  
+Yes.
+
+[02:13:13] Uri Geller:  
+With brand new tapes.
+
+[02:13:14] Art Bell:  
+Yes.
+
+[02:13:15] Uri Geller:  
+That were covered with sellotape paper, he would peel it open, put the tape in the recorder to tape me, and instead, suddenly, in front of our eyes-and there were some Mossad agents there too who witnessed this-the buttons of the tape recorder would be pressed almost like an invisible hand pushed the button, and a very strange voice would come out.
 
 [02:13:38] Art Bell:  
 Oh,

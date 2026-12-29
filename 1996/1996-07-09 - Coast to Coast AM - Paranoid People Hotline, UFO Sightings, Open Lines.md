@@ -81,7 +81,13 @@ Yeah.
 Okay. And
 
 [00:26:04] Caller 1 (Jim):  
-I couldn't believe it. And I just told him, "Well, I'm not interested." And the guy just cursed me to no end. Really? I thought I'd let you know.
+I couldn't believe it. And I just told him, "Well, I'm not interested." And the guy just cursed me to no end.
+
+[00:26:11] Art Bell:  
+Really?
+
+[00:26:11] Caller 1 (Jim):  
+I thought I'd let you know.
 
 [00:26:13] Art Bell:  
 Well, that is terrible if true, and we will check into it. Where are you calling from?
@@ -1264,7 +1270,13 @@ Okay,
 It's a terrible idea. Why? Gold, because gold, for example, needs to be stored. It costs to store. It does not provide a return on your investment. It may hedge you against inflation, but Pat Robertson has been saying for two years that gold is going to go to $500 an ounce, and it's done nothing but go down. And
 
 [01:08:09] Art Bell:  
-Yes, but yes, but the stock market has been going up, and when that is the case, and everything is relatively hunky-dory. That's right. Gold either hangs around just below $400, or even drops. But let a hint of trouble come along, and believe me, sir, you look down a road a few years, and it's a common.
+Yes, but yes, but the stock market has been going up, and when
+
+[01:08:13] Caller 17:  
+Yeah, so-
+
+[01:08:14] Art Bell:  
+That is the case, and everything is relatively hunky-dory. That's right. Gold either hangs around just below $400, or even drops. But let a hint of trouble come along, and believe me, sir, you look down a road a few years, and it's a common.
 
 [01:08:29] Caller 17:  
 I disagree with you completely. Even if it is, gold is an inappropriate investment for the individual investor. It's just there's just so many things out there that are better.

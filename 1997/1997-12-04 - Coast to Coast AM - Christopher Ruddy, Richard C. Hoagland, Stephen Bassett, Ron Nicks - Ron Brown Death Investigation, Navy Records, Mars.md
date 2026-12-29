@@ -805,10 +805,10 @@ Because?
 Because it says specifically, and Margaret Mead was a part of this study, and I worked with Margaret Mead when I was at the American Museum of Natural History, in the astronomy department, you know, running the planetarium. She was at the other end of the complex there on 82nd Street in her tower office, stalking around with her big walking stick, grappling with anthropological questions. She was part of the study, and her experience had been in American Samoa, a primitive culture destroyed by contact with a quote superior culture. It was the Mead influence on the Brookings Report, which apparently colored and has colored all NASA policy from then to now, because the study said that the fear of revealing this to the American people was predicated on the fear of the destruction of civilization in the mode of American Samoa. In other words, if we were to contact or even run into information relevant to a higher level society than ours, our culture would be decimated. Per the experience of Margaret Mead and others of her ilk, and so in the New York Times for December 16th, above the fold, they headline read: "Government Report Says Civilization Doomed If ETs Discovered," or something to the effect. I forget the exact headline.
 
 [01:33:49] Art Bell:  
-This is a okay, and so in other words, we have
+This is a okay, and so in other words, they're saying-
 
 [01:33:52] Richard C. Hoagland:  
-That headline by the way, and that that story from the New York Times on our website as well.
+We have that headline by the way, and that that story from the New York Times on our website as well.
 
 [01:33:56] Art Bell:  
 I understand, and people can see it right now if they wish. Now, Richard, this is the one area where you and I, over the years, have disagreed. You know what? I still agree with the conclusion of that report, Richard.

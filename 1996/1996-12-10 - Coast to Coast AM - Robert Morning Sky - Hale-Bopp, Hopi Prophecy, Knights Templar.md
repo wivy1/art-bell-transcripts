@@ -65,7 +65,19 @@ And I, I, I, my fax to you. What I said was that that if on a worst case scenari
 Well, now let me stop you before you go on. It's not just Chuck Shramek and Art Bell. It's about 10 separate photographs, maybe more than that. Now, from other sources, including the Hubble telescope, there have got to be at least 10 photographs up there, aside from Chuck Shramek's.
 
 [00:09:57] Robert Morning Sky:  
-And you're correct. My the starting point, I believe, for the companion phenomena had to have been Chuck Shramek and Mr. Bell. Absolutely. And that's why I extend you the thanks because you started the ball rolling. As I was going to say, having intellectually said you might have made a mistake, I also now have to say to you that having seen not only your photographs but other photographic evidence from other websites and from other sources,
+And you're correct. My the starting point, I believe, for the companion phenomena had to have been
+
+[00:10:05] Art Bell:  
+Chuck Shramek.
+
+[00:10:06] Robert Morning Sky:  
+Mr. Shramek and Mr. Bell.
+
+[00:10:07] Art Bell:  
+Absolutely.
+
+[00:10:07] Robert Morning Sky:  
+And that's why I extend you the thanks because you started the ball rolling. As I was going to say, having intellectually said you might have made a mistake, I also now have to say to you that having seen not only your photographs but other photographic evidence from other websites and from other sources,
 
 [00:10:27] Art Bell:  
 Right?
@@ -365,7 +377,13 @@ Let me, if I may, I'm going to interrupt the progression here of the Hopi prophe
 All right.
 
 [00:48:48] Robert Morning Sky:  
-This particular gentleman has suggested, and again, he is a physicist, that if you have a cluster of bodies that have a magnetic field around them, in other words, if you could imagine a cluster of grapes that have a magnetic field, this comet, we already have several astronomers, professionals, and observatories that are telling us that the comet Hale-Bopp is not only spinning on its axis, it is also tumbling. So it is falling forward and spinning. Now, if there is a cluster of bodies in the comet Hale-Bopp, and a cluster could be as simple as four or five, what we would see is as this again using the analogy of the grape cluster, as it is turning, there will be points at which perhaps numerous bodies of the grape cluster face the sun. Yes. It would be brighter.
+This particular gentleman has suggested, and again, he is a physicist, that if you have a cluster of bodies that have a magnetic field around them, in other words, if you could imagine a cluster of grapes that have a magnetic field, this comet, we already have several astronomers, professionals, and observatories that are telling us that the comet Hale-Bopp is not only spinning on its axis, it is also tumbling. So it is falling forward and spinning. Now, if there is a cluster of bodies in the comet Hale-Bopp, and a cluster could be as simple as four or five, what we would see is as this again using the analogy of the grape cluster, as it is turning, there will be points at which perhaps numerous bodies of the grape cluster face the sun.
+
+[00:49:52] Art Bell:  
+Yes.
+
+[00:49:52] Robert Morning Sky:  
+It would be brighter.
 
 [00:49:53] Art Bell:  
 Yes.
@@ -446,7 +464,13 @@ I would suggest that again, that seems to be fulfilled. We are seeing halos arou
 Strange. That's exactly what I was thinking about.
 
 [01:05:07] Robert Morning Sky:  
-Yes. Is it possible that this phenomenal movie ID four Is it somehow? I don't know.
+Yes. Is it possible that this phenomenal movie ID four-
+
+[01:05:13] Art Bell:  
+Mm-hmm.
+
+[01:05:15] Robert Morning Sky:  
+Is it somehow? I don't know.
 
 [01:05:18] Art Bell:  
 Hollywood Hollywood prophecy, Robert.
@@ -737,7 +761,13 @@ All right.
 My question: You had mentioned earlier the Roman and I believe you said the Greek prophecies, and I wanted to ask you if the Roman prophecies were the only ones that you mentioned that I caught that were in the area of Europe or Asia. Do you see any similarities in that with the abundance of crop circles that seem to be profoundly in the area of Europe, mainly England? I mean, is there anything in the Roman prophecies that differ from the others that would, you know, signify that this is a major area for that type of activity. Or,
 
 [01:44:21] Robert Morning Sky:  
-I'm not sure I quite follow the question, but I will say that there are numerous descriptions of, for lack of a better term, gods of change, gods or goddesses that do their, in quotation marks, they do their thing in order to create change. The crop circles seem to be a very clear indication that we are being signaled. Now, again, without, because I don't want to take away the work of a man whom I respect highly, Colin Andrews. Many of you may have heard about the film that has emerged that has the circles of light that are swirling around a grassy field. Suddenly, the formation appears and they disappear. Absolutely. And and there have been a lot of questions as to whether or not it's authentic, whether or not this thing is actually happening. And again, I don't want to take anything away from Colin because he deserves the credit for the work. I would suggest that he will very shortly make an announcement that is going to astound the world, and that you will have without a doubt evidence that the crop circles are definitely a signal, and that they are linked. And we didn't have time to get into the number twenty three and why that plays such a crucial part. But Roman prophecies link the gods and goddesses of change to the Hopi, to the Egyptian, and specifically, I think, to the crop circles. They are the contemporary what is it? The contemporary billboard. This is where we are being signaled in very clear manner. Change is about to occur.
+I'm not sure I quite follow the question, but I will say that there are numerous descriptions of, for lack of a better term, gods of change, gods or goddesses that do their, in quotation marks, they do their thing in order to create change. The crop circles seem to be a very clear indication that we are being signaled. Now, again, without, because I don't want to take away the work of a man whom I respect highly, Colin Andrews. Many of you may have heard about the film that has emerged that has the circles of light that are swirling around a grassy field. Suddenly, the formation appears and they disappear.
+
+[01:45:14] Art Bell:  
+Absolutely.
+
+[01:45:14] Robert Morning Sky:  
+And and there have been a lot of questions as to whether or not it's authentic, whether or not this thing is actually happening. And again, I don't want to take anything away from Colin because he deserves the credit for the work. I would suggest that he will very shortly make an announcement that is going to astound the world, and that you will have without a doubt evidence that the crop circles are definitely a signal, and that they are linked. And we didn't have time to get into the number twenty three and why that plays such a crucial part. But Roman prophecies link the gods and goddesses of change to the Hopi, to the Egyptian, and specifically, I think, to the crop circles. They are the contemporary what is it? The contemporary billboard. This is where we are being signaled in very clear manner. Change is about to occur.
 
 [01:46:12] Art Bell:  
 All right, west of the Rockies, you're on the air with Robert Morning Sky. Good morning.

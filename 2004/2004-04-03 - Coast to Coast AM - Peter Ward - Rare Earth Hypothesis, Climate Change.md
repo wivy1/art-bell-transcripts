@@ -948,10 +948,22 @@ Okay.
 Let's define complex life as remember the flatworm you had in school, planaria. I'll go even that simple. And if you get as complex as a flatworm or a garden worm, that's really complex life.
 
 [01:34:30] Art Bell:  
-Okay, and so you're suggesting even that is even
+Okay.
+
+[01:34:31] Peter Ward:  
+I mean, I don't-
+
+[01:34:31] Art Bell:  
+And so you're suggesting even that is-
 
 [01:34:33] Peter Ward:  
-That we don't even have to go to intelligence or mammals or anything like it. Let's just go to anything that has multicellularity, where the cells all have to work together.
+Even that. We don't even have to go to intelligence or mammals or anything like it. Let's just go to anything that has multicellularity, where the
+
+[01:34:40] Art Bell:  
+Okay.
+
+[01:34:40] Peter Ward:  
+Cells all have to work together.
 
 [01:34:42] Art Bell:  
 All right,

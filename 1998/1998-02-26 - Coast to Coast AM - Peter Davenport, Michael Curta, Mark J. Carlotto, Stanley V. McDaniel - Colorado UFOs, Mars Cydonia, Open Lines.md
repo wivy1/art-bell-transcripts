@@ -2105,7 +2105,7 @@ I stand by my story as a speculation, not as an attack. Merely as could it be po
 Can you understand that a lot of people reading your story, your speculation, would embrace it as fact?
 
 [02:36:01] Caller 15 (Michael Hemmingson):  
-I could understand that, but having gone when I went on your webpage to reread it again of something I wrote a year ago and riddled with typos too because I was probably up late at night when I did it. I'm not sure if they would actually think I was being serious, or if it was just merely a speculation. Not as, oh yes, our Bill is a CIA agent or something like that.
+I could understand that, but having gone when I went on your webpage to reread it again of something I wrote a year ago and riddled with typos too because I was probably up late at night when I did it. I'm not sure if they would actually think I was being serious, or if it was just merely a speculation. Not as, oh yes, Art Bell is a CIA agent or something like that.
 
 [02:36:28] Art Bell:  
 That this regional talk show host would meet up with these MIB types, and they would say, "Let's not stop him. It is decided. Your words, quote, let's make him bigger for our purposes."
@@ -3062,7 +3062,13 @@ Uh huh. Well, my guess would be you would hear us blasting away from Windsor. We
 great show, Art. I really, I really, you know, most nights I just can't. I turn down my radio, and the other guys come in the morning, but I listen to you until you go off at six.
 
 [03:11:52] Art Bell:  
-All right, my friend. Thank you. Thank you very much. That's right. That's Eastern. A lot of people don't know that, but Michigan. It doesn't seem like it ought to be, but Michigan is in the Eastern time zone. If you look at a map, it looks dumb. It should be Central, but it's not. It's Eastern. West of the Rockies, you're on the air.
+All right, my friend. Thank you.
+
+[03:11:54] Caller 21:  
+Thank you very much.
+
+[03:11:55] Art Bell:  
+That's right. That's Eastern. A lot of people don't know that, but Michigan. It doesn't seem like it ought to be, but Michigan is in the Eastern time zone. If you look at a map, it looks dumb. It should be Central, but it's not. It's Eastern. West of the Rockies, you're on the air.
 
 [03:12:15] Caller 22 (Chris):  
 Hi, this is Chris from Vancouver, Canada.

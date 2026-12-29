@@ -407,10 +407,10 @@ Yeah. And so I had to kind of deprogram my some of my programming. And the secon
 All right, so you actually you solicited this. In other words, you wanted to be able to do exactly what you're doing right now, and that's a request you made when you got on the other side. That's it.
 
 [01:01:14] James Gilliland:  
-Exactly. Exactly. The last words I heard were "As you wish," and I was back
+Exactly. Exactly. The last words I heard were "As you wish," and I was back in the body.
 
 [01:01:17] Art Bell:  
-On the line. As you, so it is written, or something like that. All right, James, hold on. We're coming up to a break. James Gilliland is my guest, and believe me, folks, this is not all foo foo. Countless numbers of witnesses, many of them working for aerospace firms and that sort of thing, have confirmed what James is saying tonight. So come right back because we'll be right here. I'm Art Bell from Manila in the Philippine Islands.
+As you, so it is written, or something like that. All right, James, hold on. We're coming up to a break. James Gilliland is my guest, and believe me, folks, this is not all foo foo. Countless numbers of witnesses, many of them working for aerospace firms and that sort of thing, have confirmed what James is saying tonight. So come right back because we'll be right here. I'm Art Bell from Manila in the Philippine Islands.
 
 I am Art Bell, and my guest is James Gilliland. Now, I've got actually most mostly favorable fast blast on James so far, but Mike in Auburn, Washington says, you know, you your guest had me until he mentioned the near death experience, and actually that's Scott in Manitoba, Canada. Thank you, Scott. Well, I guess he doesn't have you now, but he has me, and the reason he has me is because I've interviewed any number of people, pilots, aerospace workers, all kinds of people who have been to his ranch and, without qualification, have said they have seen these vehicles not far away, not little dots of light, but metallic ships that have passed right over them, that sort of thing. And you just don't get that kind of testimony from person after person after person, and not just regular people, although we've had plenty of those, but people involved in aerospace and pilots and those sort of people. You don't get that kind of testimony without it being true. In a moment, James Gilliland will be right back.
 

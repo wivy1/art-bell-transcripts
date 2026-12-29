@@ -732,7 +732,13 @@ So if I'd been able to remember it, you're saying that I actually I did have a d
 Well, that's one possibility. Art, we don't know for sure that that, because there are other ways of unconsciously solving problems. Of course, your brain was still working on it. That's clear. That's why next morning, ah, all became clear. But Dominick's point about the brain being activated very much like it is when it's awake is a very important and subtle point. It's that when we're dreaming, our brain is involved in the same world simulation or world construction that we do while we're awake. And it's hard to believe because you say, you know, I look out right now and I see the room around me. I think that the reality is out there. But if I were dreaming now and I would have a similar experience, I'd open, you know, look around and I'd see a dream world that would look just as vividly real as the one that I experienced while awake. So what does that say? That says that somehow the brain's world simulation or consciousness is inside us. That's what the brain is doing. It's not the reality is not outside. It's inside. And so that creativity, that ability to change your reality, is so obviously within us. We can experience that very directly in the lucid dream state.
 
 [01:12:16] Dominick Attisani:  
-And that's sometimes why it's so tricky to distinguish that you're frankly in a dream. When dreaming, you often think you're awake in the dream, but you're not lucid. You sort of stumble through and say, Oh, right, here's my dream car. Oh yeah, yeah. Have to go to dream work. See my dream boss.
+And that's sometimes why it's so tricky to distinguish that you're frankly in a dream. When dreaming, you often think you're awake in the dream, but you're not lucid. You sort of stumble through and say, Oh,
+
+[01:12:29] Art Bell:  
+Right.
+
+[01:12:29] Dominick Attisani:  
+Here's my dream car. Oh yeah, yeah. Have to go to dream work. See my dream boss.
 
 [01:12:34] Art Bell:  
 But all right, how did you gentlemen begin to be able to recognize that you were actually in a dream? Because it seems to me what you're doing is you're mixing your conscious with your unconscious, right?

@@ -2741,7 +2741,7 @@ Steven Greer, Doctor.
 Yeah. Is he going to be on anytime?
 
 [01:47:07] Art Bell:  
-Yeah, I'd love to have him on. We'll have Doctor Greer on and ask him how it went with the testimony. He went back to Washington and brought a bunch of people. You know, I'm sure. Well, I can't speak for him, but I'm sure he is to some degree disappointed that there was not more impact in the press. I knew he was going to do it. I had him on the show, of course. And did the big networks pick it up? Have we heard about it? Yes, of course. But we would hear.
+Yeah, I'd love to have him on. We'll have Doctor Greer on and ask him how it went with the testimony. He went back to Washington and brought a bunch of people. You know, I'm sure. Well, I can't speak for him, but I'm sure he is to some degree disappointed that there was not more impact in the press. I knew he was going to do it. I had him on the show, of course. And did the big networks pick it up? Mm-mm. Have we heard about it? Yes, of course. But we would hear.
 
 West of the Rockies, you're on the air. Hi.
 

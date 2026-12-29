@@ -517,10 +517,10 @@ That's correct. An eight minutes sterilized cockpit, so there's nobody gets in t
 Okay, what kind of aircraft do you fly?
 
 [00:16:04] Caller 5:  
-Well, it depends on the day situation, but
+Well, it depends on the day situation, but-
 
 [00:16:08] Art Bell:  
-So in other words, the sterilization only lasts so long.
+I see. So in other words, the sterilization only lasts so long.
 
 [00:16:11] Caller 5:  
 Well, no.

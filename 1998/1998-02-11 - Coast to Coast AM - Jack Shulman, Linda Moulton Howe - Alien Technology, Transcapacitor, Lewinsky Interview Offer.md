@@ -305,10 +305,10 @@ I've been interested in UFOs, but I've never before seen anything that I could c
 What did you see?
 
 [00:33:24] Caller 6 (Norm):  
-Okay, that's what I wanted to ask you. If you've ever seen anything with characteristics like this craft, it was circular, about 25 feet in diameter and approximately 8 to 10 feet high. Now, now
+Okay, that's what I wanted to ask you. If you've ever seen anything with characteristics like this craft, it was circular, about 25 feet in diameter and approximately 8 to 10 feet high.
 
 [00:33:39] Art Bell:  
-To get those measurements, it must have been really in your face.
+Now, now to get those measurements, it must have been really in your face.
 
 [00:33:42] Caller 6 (Norm):  
 It was less than a quarter of a mile and about 500 feet in the air.
@@ -335,7 +335,19 @@ Absolutely, totally silent. It was tumbling.
 Oh, now see, that would have just scared the fire out of me.
 
 [00:34:11] Caller 6 (Norm):  
-I just I stood and watched it. It was very strange. The most the weirdest part about it that got to me, I it looked like an Oreo cookie. Okay, you know, forget the pun. That wasn't supposed to be a pun. That's what it resembled. I know. Upper and lower halves were bigger than the middle portion, the middle segment, right? Slightly, and I could see all aspects of it because I watched it tumble, and it was there for several minutes, just tumbling.
+I just I stood and watched it. It was very strange. The most the weirdest part about it that got to me, I it looked like an Oreo cookie. Okay, you know, forget the pun. That wasn't supposed to be a pun. That's what it resembled.
+
+[00:34:27] Art Bell:  
+I know. I-
+
+[00:34:27] Caller 6 (Norm):  
+Upper and lower halves were bigger than the middle portion, the middle segment.
+
+[00:34:33] Art Bell:  
+Right.
+
+[00:34:34] Caller 6 (Norm):  
+Slightly, and I could see all aspects of it because I watched it tumble, and it was there for several minutes, just tumbling.
 
 [00:34:42] Art Bell:  
 Well, all right. I thank you for the call and the sighting report. I have no idea what to say to you about that. You're one of millions. We generally don't do just sighting reports here because, frankly, as I said yesterday, and I'm going to say it again today, we are way past the threshold of whether they are here. They are here. Something is here. It's clear. More Americans than not have seen something. Take calls all night long. That threshold is now passed. A wild card line. You're on the air. Hello.
@@ -926,7 +938,13 @@ And this event happening out of the blue, and we've been in that facility five, 
 At this point, you're probably concerned for your physical well-being.
 
 [01:31:08] Jack Shulman:  
-Well, I can tell you that at that particular moment, I wasn't certain what was going on, so I can tell you I called each of my family members and loved ones to see if anything had happened in their homesteads and to make certain that they were okay. Of course. With local police in each town and said you knew me and said look, you know my mother and father are alone. Could you perhaps just check to see if everything's all right. So I worried at first about them, and then I started worrying a little bit about my staff and myself.
+Well, I can tell you that at that particular moment, I wasn't certain what was going on, so I can tell you I called each of my family members and loved ones to see if anything had happened in their homesteads and to make certain that they were okay.
+
+[01:31:20] Art Bell:  
+Of course.
+
+[01:31:20] Jack Shulman:  
+And talked with local police in each town and said you knew me and said look, you know my mother and father are alone. Could you perhaps just check to see if everything's all right. So I worried at first about them, and then I started worrying a little bit about my staff and myself.
 
 [01:31:36] Art Bell:  
 Right.
@@ -1340,13 +1358,16 @@ Well, I'm using the term Air Force because today the Air Force is the party resp
 Well, at one time it was the Army Air Force, actually.
 
 [02:19:35] Jack Shulman:  
-Yeah, the Army Air Force was in fact a part of the Army until the fall
+Yeah, the Army Air Force was in fact a part of the Army.
 
 [02:19:38] Linda Moulton Howe:  
-Of '47.
+Until the fall of '47.
+
+[02:19:39] Art Bell:  
+Yeah.
 
 [02:19:39] Jack Shulman:  
-Yeah, right, exactly. In fact, you know, Linda, you're pointing out something else. You're a very, very intuitive investigator. You're pointing out the fact that at some point there it became critical for the Army to divest the Army Air Force into a separate entity.
+Right, exactly. In fact, you know, Linda, you're pointing out something else. You're a very, very intuitive investigator. You're pointing out the fact that at some point there it became critical for the Army to divest the Army Air Force into a separate entity.
 
 [02:19:53] Linda Moulton Howe:  
 Right.
@@ -1469,7 +1490,19 @@ Right.
 Though this is interesting. As an electrical engineer, I'm far more interested in the implications for the future. Please ask Jack the following questions. One, are the transcapacitor materials similar or the same as those used in present ICs?
 
 [02:30:15] Jack Shulman:  
-Well, some of them are, but not the ones that mean specifically how they semiconduct precisely. They aren't Varonoli type effect devices. Are they? They are, in fact, quantum devices, which should make some sense to the gentleman from Stanford.
+Well, some of them are, but not the ones that mean specifically how they semiconduct precisely. They aren't Varonoli type effect devices.
+
+[02:30:26] Art Bell:  
+Are the-
+
+[02:30:26] Jack Shulman:  
+They are, in fact, quantum devices, which should make some sense to the
+
+[02:30:29] Art Bell:  
+All right.
+
+[02:30:29] Jack Shulman:  
+gentleman from Stanford.
 
 [02:30:30] Art Bell:  
 Are the manufacturing processes required to build the transcapacitors similar or the same as used in present ICs?
@@ -1706,7 +1739,13 @@ And you know, how did the principles survive the process? I don't know that they
 And can we know the truth before we get out of this particular century? That is my hope.
 
 [02:44:15] Jack Shulman:  
-I would agree with you, Linda. And by the way, I'd like to thank both of you, because it's a tough subject. It's difficult, you know. At our core, all of us, I think, everybody, particularly the two people I'm listening to on the phone, want to get to the truth, to the bottom of this thing, right? Because of a, of I think a moral commitment, both of you, that's to something a little bit higher than just what this type of radio programming is about, per se. You bet. Selling advertisement.
+I would agree with you, Linda. And by the way, I'd like to thank both of you, because it's a tough subject. It's difficult, you know. At our core, all of us, I think, everybody, particularly the two people I'm listening to on the phone, want to get to the truth, to the bottom of this thing, right? Because of a, of I think a moral commitment, both of you, that's to something a little bit higher than just what this type of radio programming is about, per se.
+
+[02:44:40] Art Bell:  
+You bet.
+
+[02:44:41] Jack Shulman:  
+Selling advertisement.
 
 [02:44:42] Linda Moulton Howe:  
 Yeah, we really want to know the truth.

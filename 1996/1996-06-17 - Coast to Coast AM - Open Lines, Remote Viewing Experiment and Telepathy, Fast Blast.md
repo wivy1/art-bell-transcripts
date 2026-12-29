@@ -5420,10 +5420,10 @@ Yeah. Well, it ain't over.
 Yeah, I know.
 
 [03:13:56] Art Bell:  
-Far from. And as I told Doc, he's going to. He better start saying the phrase "criminal referrals." And
+Far from. And as I told Doc, he's going to. He better start saying the phrase "criminal referrals."
 
 [03:14:03] Caller 200:  
-it's going to rub off hard.
+And it's going to rub off, Art.
 
 [03:14:04] Art Bell:  
 Yeah.
@@ -5498,10 +5498,10 @@ Is it?
 And it's right next to lead, and it's considered post-transition metal.
 
 [03:15:04] Art Bell:  
-It's really weird stuff. It is
+It's really weird stuff, huh?
 
 [03:15:05] Caller 202 (Scott):  
-when it makes when it makes an alloy with metals, it has an unusual property. It prevents when it shrinks, it doesn't shrink when it solidifies.
+It is. When it makes when it makes an alloy with metals, it has an unusual property. It prevents when it shrinks, it doesn't shrink when it solidifies.
 
 [03:15:15] Art Bell:  
 What can you imagine bismuth alloyed with magnesium in layers, microns thin, would be?

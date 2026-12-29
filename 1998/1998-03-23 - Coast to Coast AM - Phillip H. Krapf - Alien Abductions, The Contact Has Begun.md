@@ -1517,7 +1517,13 @@ There are going to be those out there who are going to say, "Look, yeah, here's 
 I copy the editor, not the editor.
 
 [01:40:17] Art Bell:  
-Copy editor. I understand. But nevertheless, retired early, really missed what he did, and thought something up like this to write about. There'd be that rap. What do you say? Of course. Yeah. What do you say to those people?
+Copy editor. I understand. But nevertheless, retired early, really missed what he did, and thought something up like this to write about. There'd be that rap. What do you say to
+
+[01:40:29] Phillip H. Krapf:  
+Of course.
+
+[01:40:29] Art Bell:  
+Yeah. What do you say to those people?
 
 [01:40:32] Phillip H. Krapf:  
 They're entitled to their opinion, as long as they don't, as long as they don't start making up stories and defaming me. They're entitled to their opinion. I'm not going to. I'm not going to try to convince or persuade anybody. I'm sure there are a lot of people like that. I'm sure that my former colleagues are having a big laugh.
@@ -1637,10 +1643,16 @@ According to their timetable, there is going to be a summit conference first, an
 And do you have any sense time wise of when that will occur, when the summit will occur?
 
 [01:47:55] Phillip H. Krapf:  
-Yes, according to the timetable. The reports are supposed to be done. I think around 2001. Then they get the they get processed up through the chain of command. About 2002. Then the various ambassadors are going to start going into action, supposedly, and then they'll lay the groundwork for the summit conference. The summit conference, I think, will take place somewhere around. I'm trying to remember it from the book around 2005, I believe. But then there'll be again more indoctrination and things like that of the representatives from Earth that will last for another several years, and then around 2008, 2009, in there I believe. And again, of course, I think I'm going to have to go back to the book to read it. And this is a general timetable. Of course, it's not very far away. Yeah, and it's not set in stone either.
+Yes, according to the timetable. The reports are supposed to be done. I think around 2001. Then they get the they get processed up through the chain of command. About 2002. Then the various ambassadors are going to start going into action, supposedly, and then they'll lay the groundwork for the summit conference. The summit conference, I think, will take place somewhere around. I'm trying to remember it from the book around 2005, I believe. But then there'll be again more indoctrination and things like that of the representatives from Earth that will last for another several years, and then around 2008, 2009, in there I believe. And again, of course, I think I'm going to have to go back to the book to read it. And this is a general timetable. Of course, it's not
 
-[01:49:13] Art Bell:  
-And then it does, however, make sense to me. In other words, if you were going to try to establish contact in the manner that you have described for the reasons you have described, right? Yeah, it makes sense. You would start with people like yourself and ambassadors, and there would eventually be a summit meeting, and then I guess the information would filter finally down to the people. The question, of course, is what governments will do.
+[01:49:10] Art Bell:  
+It's not very far away.
+
+[01:49:11] Phillip H. Krapf:  
+Yeah, and it's not set in stone either. And then
+
+[01:49:14] Art Bell:  
+It does, however, make sense to me. In other words, if you were going to try to establish contact in the manner that you have described for the reasons you have described, right? Yeah, it makes sense. You would start with people like yourself and ambassadors, and there would eventually be a summit meeting, and then I guess the information would filter finally down to the people. The question, of course, is what governments will do.
 
 [01:49:41] Phillip H. Krapf:  
 Right.

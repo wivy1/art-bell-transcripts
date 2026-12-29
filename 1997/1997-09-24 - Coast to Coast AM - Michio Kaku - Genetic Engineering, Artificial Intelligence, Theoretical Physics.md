@@ -1415,19 +1415,25 @@ Oh, as a matter of fact, better than that, I believe the Defense Department just
 That's right. The MIRACL laser. It's an $800 million laser that'll blast a $30 million communication satellite right out of the sky. That of course was hush-hush for a long time. The fact that we have super lasers that can conceivably knock out satellites out of the sky. Now of course there's a drawback to that because who? What country is most dependent on satellites?
 
 [02:08:31] Art Bell:  
-We are
+We are.
 
 [02:08:31] Michio Kaku:  
 Not Iraq.
 
 [02:08:32] Art Bell:  
-No,
+No.
 
 [02:08:33] Michio Kaku:  
-Iraq has most satellites.
+Iraq has no satellites.
 
 [02:08:34] Art Bell:  
-That's right. We are most dependent. Ah, you bet.
+That's right. We are.
+
+[02:08:34] Michio Kaku:  
+We are most dependent.
+
+[02:08:35] Art Bell:  
+Ah, you bet.
 
 [02:08:36] Michio Kaku:  
 The danger is that we may shoot ourselves in the foot, or you know, pick up a rock and drop it on our own feet. We got to be very careful about this because lasers are rather easy to build. You know, Iraq can build lasers, but hey, who has satellites?

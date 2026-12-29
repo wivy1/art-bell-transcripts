@@ -759,10 +759,16 @@ Yes.
 Anyway, after you said that some pictures could be faked,
 
 [00:56:08] Art Bell:  
-Manipulated,
+Manipulated. Oh, yes.
 
 [00:56:08] Caller 13 (Travis):  
-Manipulated, even, yeah. Sure. I saw a really cool question come up here, and I thought I might ask you it.
+Manipulated, even, yeah.
+
+[00:56:10] Art Bell:  
+Sure.
+
+[00:56:10] Caller 13 (Travis):  
+I saw a really cool question come up here, and I thought I might ask you it.
 
 [00:56:14] Art Bell:  
 All right.
@@ -1263,10 +1269,22 @@ That's about what I did. I just want to tell you that chupacabras are real. I kn
 Have you?
 
 [01:23:03] Caller 22 (Kansas Corn Conservative):  
-I think so. One of them,
+I think so.
+
+[01:23:04] Art Bell:  
+Mm-hmm.
+
+[01:23:05] Caller 22 (Kansas Corn Conservative):  
+One of them,
 
 [01:23:07] Art Bell:  
-Sir. Actually, have you seen the photograph, the alleged photograph of the chupacabra that I have?
+Sir.
+
+[01:23:07] Caller 22 (Kansas Corn Conservative):  
+Actually-
+
+[01:23:07] Art Bell:  
+Have you seen the photograph, the alleged photograph of the chupacabra that I have?
 
 [01:23:13] Caller 22 (Kansas Corn Conservative):  
 Yeah, I thought it was Bob Dole at first, but and this is
@@ -2395,7 +2413,13 @@ Oh.
 And ever since I worked for about five or six years, and ever since I've had to go on like antidepressants during the day and sleeping pills at night because I can't sleep at night.
 
 [02:05:01] Art Bell:  
-Wait a minute now. Wait a minute. Do you still work at night?
+Wait a minute now. Wait a minute.
+
+[02:05:02] Caller 38:  
+Huh?
+
+[02:05:02] Art Bell:  
+Do you still work at night?
 
 [02:05:04] Caller 38:  
 No.

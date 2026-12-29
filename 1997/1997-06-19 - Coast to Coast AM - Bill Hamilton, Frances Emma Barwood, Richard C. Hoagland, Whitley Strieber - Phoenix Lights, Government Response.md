@@ -433,8 +433,14 @@ All right. In other words, get a spine out there.
 [00:43:14] Frances Barwood:  
 Yeah, kind of.
 
-[00:43:15] Art Bell:  
-Get a clue. Don't be a wimp. Right, Frances. Thank you. Stay tuned. Richard Hoagland is coming up.
+[00:43:16] Art Bell:  
+Get a clue.
+
+[00:43:16] Frances Barwood:  
+Don't be a wimp. Right.
+
+[00:43:17] Art Bell:  
+Don't be a wimp. Right. Frances. Thank you. Stay tuned. Richard Hoagland is coming up.
 
 [00:43:23] Frances Barwood:  
 Thank you.
