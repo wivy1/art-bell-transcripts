@@ -986,13 +986,13 @@ Meaning that it has no crystalline form. Now, I was able to find out, and I don'
 What do they use it for?
 
 [01:15:48] Roger Leir:  
-I don't know. They wouldn't tell me that. And they'd have to kill me.
+I don't know. They wouldn't tell me that. And they'd have to kill me, I guess.
 
 [01:15:53] Art Bell:  
 But you're sure that we really do. Mean we?
 
 [01:15:56] Roger Leir:  
-Yeah, we know they gave that up. We do know how to make it, and they even explained the process, which is highly technical, and I didn't even understand it all. So they told it to the right person.
+Yeah, we, we know they, they, they gave that up. We do, we do know how to make it, and they even explained the process, which is highly technical, and I didn't even understand it all. So they told it to the right person.
 
 [01:16:08] Art Bell:  
 Yeah. Just out of curiosity, Doctor, what percentage of the objects that you have removed have come from people who have claimed abduction?
@@ -1730,10 +1730,10 @@ That's correct. He said that he tried to explain it as best as he could by and a
 Right.
 
 [02:05:55] Roger Leir:  
-Because when the bone ends were approximated, he couldn't move It
+Because when the bone ends were approximated, he couldn't move it.
 
 [02:06:00] Art Bell:  
-You time it healed right away.
+You're telling me it healed right away?
 
 [02:06:02] Roger Leir:  
 The whole thing healed. He said within 24 hours, bone and superficial tissue.

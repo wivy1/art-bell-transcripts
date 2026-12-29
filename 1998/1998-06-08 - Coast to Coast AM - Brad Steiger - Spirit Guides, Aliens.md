@@ -311,7 +311,13 @@ I was talking to a person who gives a lot of money. He's a good zillionaire in L
 Right.
 
 [00:27:00] Art Bell:  
-And I said, well, let me tell you something. Number one, I think that we're dealing with the same thing. It's all the same thing, somehow or another. It may be extra dimensionality. It may be who knows what it is. But whatever it is, it's a single source of something we all don't yet understand. Right. And he said, "I agree completely."
+And I said, well, let me tell you something. Number one, I think that we're dealing with the same thing. It's all the same thing, somehow or another. It may be extra dimensionality. It may be who knows what it is. But whatever it is, it's a single source of something we all don't yet understand.
+
+[00:27:20] Brad Steiger:  
+Right.
+
+[00:27:20] Art Bell:  
+And he said, "I agree completely."
 
 [00:27:22] Brad Steiger:  
 Well, that makes three of us then.
@@ -655,6 +661,9 @@ If we were to be graded today on the old school grading system A, B, C, D, E, F,
 [01:07:14] Brad Steiger:  
 As a species?
 
+[01:07:15] Art Bell:  
+Mm-hmm.
+
 [01:07:17] Brad Steiger:  
 Oh, you know, when the year 2000 here again. You know, my idealism when I started out, age 21. I have my mission. I'm going to prove this. I'm going to prove that. I thought by the year 2000 that the new Renaissance was going to come. That there would be no bigotry, there would be no prejudice, there would be no greed, there would be no war, there would be no pollution. And I see all these things. And there again, what makes it work for me, Art, is a schoolhouse Earth. Not everyone passes. Some people are going to have to go back and start over until they get it right.
 
@@ -743,10 +752,13 @@ Well, you can, and if you've got a good medical team there, you can clinically k
 Well, you've seen Flatliners, I'm sure.
 
 [01:15:23] Art Bell:  
-Oh yeah, sure. But I mean, that's a movie.
+Oh yeah, sure.
 
-[01:15:26] Art Bell:  
-But the reality is, it can be done.
+[01:15:24] Brad Steiger:  
+Mm-hmm.
+
+[01:15:24] Art Bell:  
+But I mean, that's a movie. But the reality is, it can be done.
 
 [01:15:28] Brad Steiger:  
 Yeah.
@@ -1091,7 +1103,13 @@ Okay. Do you happen to have the address of that particular organization?
 No, I don't. I mean, not-not at hand. Sorry.
 
 [01:33:55] Caller 3 (Red):  
-Uh huh. Not at hand. Okay. Was that located in Holden, Maine?
+Uh huh.
+
+[01:33:55] Brad Steiger:  
+Not at hand.
+
+[01:33:56] Caller 3 (Red):  
+Okay. Was that located in Holden, Maine?
 
 [01:33:59] Brad Steiger:  
 That I-I don't recall.
@@ -1099,11 +1117,14 @@ That I-I don't recall.
 [01:34:01] Caller 3 (Red):  
 Uh huh. Okay. And I was just wondering if perhaps you'd explain to the listeners, Mr. Reich's research into orgone energy.
 
+[01:34:11] Brad Steiger:  
+Well.
+
 [01:34:12] Art Bell:  
-Well. All right. Go ahead. Give it a try, Brad.
+All right. Go ahead. Give it a try, Brad.
 
 [01:34:15] Brad Steiger:  
-In a kind of a capitalization.
+In a kind of a capsulization.
 
 [01:34:18] Art Bell:  
 Sure.
@@ -1180,7 +1201,13 @@ That's right.
 To make a long story short, here in our wonderful little Iowa community, some years ago, there was a very wonderful woman who church every Sunday. The model-I mean, she was the ideal. She was to the point where you know I was making jokes about you know like you know if she says it, it's law. She would tell, and I heard her tell a story one time of an experience that happened to her, and everyone's laughing and everything because it's such an extraordinary experience. Well, of course, I travel a great deal, and it wasn't long before I heard the same story in another part of the country, and I realized it was an urban legend that she was projecting and saying it happened to her. Now I heard her do that again with another popular urban legend that was going the rounds, and when I suggested, not to her, but just to someone else, that she might not really have had that happen to her, I was nearly beheaded. I mean, it was as if I had insulted the, you know, Queen Elizabeth in the 16th century. You know, back in those days, she, the way she told it, the way she reacted, I think she might have thought it happened to her because it sounded good and she got attention. So one thing I've learned interviewing people, whether they said they see an angel or they see a UFO, and sometimes editors get after me because I say the person claimed it is alleged. They say just say it, that's more forceful. But what I have to say as a journalist is this is what this person claimed. It may well have happened. Now to me. 90% of the UFO experience is an aspect of the individual mystical experience. I think there's a physical part of it, maybe 10% or less. The rest is part of the individual mystical experience. So if it is an individual subjective experience, no one can really judge if it is true or false in an objective sense. Well, this is completely true in a subjective.
 
 [01:42:26] Art Bell:  
-This is, but this is more pragmatic than that. In other words, they say in the manual that comes with it, for example, that somebody who is psychotic and who believes every word they're saying, even though there's not a bit of truth to it, this person is not testable. Okay. Not by this thing or by anything else. They say that in the manual.
+This is, but this is more pragmatic than that. In other words, they say in the manual that comes with it, for example, that somebody who is psychotic and who believes every word they're saying, even though there's not a bit of truth to it, this person is not testable.
+
+[01:42:45] Brad Steiger:  
+Okay.
+
+[01:42:45] Art Bell:  
+Not by this thing or by anything else. They say that in the manual.
 
 [01:42:49] Brad Steiger:  
 Okay.
@@ -1192,7 +1219,13 @@ In addition, if the person is elderly and has forgotten, but nevertheless they t
 So if I, if you're talking to me and I say yes, or and when the car hit me, it just hurt my neck terribly. I think I have whiplash.
 
 [01:43:20] Art Bell:  
-Yeah. Okay. Exactly. That it seems to me has tremendous implications for society.
+Yeah.
+
+[01:43:21] Brad Steiger:  
+Okay.
+
+[01:43:21] Art Bell:  
+Yeah, exactly. That it seems to me has tremendous implications for society.
 
 [01:43:27] Brad Steiger:  
 Well, it does. If it is not abused.

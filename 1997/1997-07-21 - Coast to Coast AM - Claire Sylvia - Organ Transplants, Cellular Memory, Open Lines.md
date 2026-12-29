@@ -38,7 +38,13 @@ Well, I'll go along with you for a moment here. Imagine this. Imagine a gigantic
 Yeah.
 
 [00:16:54] Art Bell:  
-I mean, a monster. Right. They've been known to do what? Knock out satellites, right?
+I mean, a monster.
+
+[00:16:56] Caller 1 (Mike):  
+Right.
+
+[00:16:56] Art Bell:  
+They've been known to do what? Knock out satellites, right?
 
 [00:16:59] Caller 1 (Mike):  
 Exactly.
@@ -2725,7 +2731,13 @@ From California.
 Okay.
 
 [02:32:55] Caller 31:  
-Can I have a question for the lady? All right. Actually, more like a comment. I was really impressed of her great being and her survival, really. It just happened that I found out about six months ago that one of my nephews who had gone through a transplant for his pancreas, his kidneys, his liver, he had gone through almost to the verge of losing his toes because of the medication. And I thought, what can she comment on it, or is this because she's having something? I'm sorry, I'm a little bit nervous.
+Can I have a question for the lady?
+
+[02:32:56] Art Bell:  
+All right.
+
+[02:32:57] Caller 31:  
+Actually, more like a comment. I was really impressed of her great being and her survival, really. It just happened that I found out about six months ago that one of my nephews who had gone through a transplant for his pancreas, his kidneys, his liver, he had gone through almost to the verge of losing his toes because of the medication. And I thought, what can she comment on it, or is this because she's having something? I'm sorry, I'm a little bit nervous.
 
 [02:33:38] Art Bell:  
 Well, okay, she's going through actually a transition. I think we're about to with medicine now, and I guess that is the tough part of it, Claire. The medicine you have to continue to take after the transplant.
@@ -3685,19 +3697,25 @@ I'm- well, sure I do. Sure I do. And I was raised in a very conservative Christi
 Oh yes.
 
 [03:25:46] Caller 44 (Carrie):  
-I could have had a living donor give me a kidney, but in order to resolve my diabetes, I had to have a cadaveric donor, which meant someone had to die. And that's something that you really wrestle with because you don't ever want to be in a position, whether you're sitting on a dialysis machine or you're sitting on a heart machine, that you're wishing that someone would die? That's a very difficult to do.
+I could have had a living donor give me a kidney, but in order to resolve my diabetes, I had to have a cadaveric donor, which meant someone had to die. And that's something that you really wrestle with because you don't ever want to be in a position, whether you're sitting on a dialysis machine or you're sitting on a heart machine, that you're wishing that someone would die? That's a very difficult position to be in.
 
 [03:26:08] Art Bell:  
-I never thought. I never thought about that.
+Oh, I never thought. I never thought about that.
 
 [03:26:10] Caller 44 (Carrie):  
-Yeah.
+Yeah. Yeah.
 
 [03:26:11] Art Bell:  
-Yeah. That that is. That's kind of what it comes down to, isn't it? That you're wishing for the organ, therefore you're wishing someone would die.
+But that, that, that is. That's kind of what it comes down to, isn't it? That you-
 
-[03:26:21] Caller 44 (Carrie):  
-And in reality, and this is the part we have to come to grips with. People do die. People do die. This you're going to die, Art. So am I.
+[03:26:15] Caller 44 (Carrie):  
+Oh.
+
+[03:26:15] Art Bell:  
+You're wishing for the organ, therefore you're wishing-
+
+[03:26:19] Caller 44 (Carrie):  
+Someone would die. And in reality, and this is the part we have to come to grips with. People do die. People do die. This you're going to die, Art. So am I.
 
 [03:26:32] Art Bell:  
 Yep.

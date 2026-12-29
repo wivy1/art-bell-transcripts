@@ -672,16 +672,28 @@ Right.
 P.O. Box 20351, Sedona, S-E-D-O-N-A, Arizona, 86341. Or lastly, and we're going to get beep soon if I give this out, but you can call me. That's how important this is to me that you call. I'm open to anybody who has evidence.
 
 [00:36:52] Peter Gersten:  
-You can call me at 520-284.
+You can call me at 520-
+
+[00:36:53] Art Bell:  
+Oh boy.
+
+[00:36:54] Peter Gersten:  
+284.
 
 [00:36:55] Art Bell:  
 You're sure you want to do this, right?
 
 [00:36:57] Peter Gersten:  
-Why not? 5248.
+Why not?
+
+[00:36:58] Art Bell:  
+Five-
+
+[00:36:58] Peter Gersten:  
+5248.
 
 [00:37:00] Art Bell:  
-Why not? 520-
+Why not? 520-28-
 
 [00:37:01] Peter Gersten:  
 284-5248. I just ask that the people be respectful of the times. I'm in the Pacific time zone, so it's close to 11 o'clock here. So just be considerate, and I'm sure. You can reach me sooner or later, and I will talk to you if you email me, write me, or call me. I will talk to you directly. And for those that aren't online, do not have access, we are now having, as I mentioned before, an offline, a regular newsletter that we send out to subscribers who don't have email.
@@ -2118,13 +2130,13 @@ alien tostadas or whatever.
 I do know that people have many dreams along these lines, and I think it's interesting when you look at the dreams and mental images that we have of that sort. But I'm not aware of any physical evidence along those lines in terms of genetic engineering and genetic experiments. One of the most interesting hypotheses of which I'm aware is the work of Zecharia Sitchin, who suggests that maybe about two three hundred thousand years ago, aliens created the human race by mixing their own genes with those of some of the local primates on the planet, so they may even be our ancestors.
 
 [02:48:13] Art Bell:  
-What do you think of the concept of cloning, Doctor? Am
+What do you think of the concept of cloning, Doctor?
 
 [02:48:19] Jeffrey Mishlove:  
-I in favor of cloning?
+Am I in favor of cloning? Is-
 
 [02:48:21] Art Bell:  
-Is just the whole idea of cloning. I'm asking.
+Just the whole idea of cloning. I'm asking.
 
 [02:48:24] Jeffrey Mishlove:  
 Well, I think for sure it's in our future that there's some thought that we ought to go very slowly and think it through carefully, and I agree with that. But undoubtedly, that technology will be part of the human future, and I think what we'll see is that we will begin to consciously modify our own genetic structure. We will begin to consciously participate in the process of evolution itself, and that is likely to get very strange. Things things are in store for us in the human future that are very, very hard to even imagine right now.

@@ -1178,10 +1178,10 @@ Right. Right.
 Have spoken about this, and they both feel, if I'm not mistaken, that the money that was supposedly going into Star Wars research was actually going into mind control technology and non-lethal weaponry and areas in that regard. All right, well, kind of the black budget. All right, I have numbers for them if you'd like those off the air that I could.
 
 [01:49:45] Art Bell:  
-Yes, you will have to get them to me though by email or snail mail or what
+Yes, you will have to get them to me though by email or snail mail or-
 
 [01:49:49] Caller 6 (Patrick):  
-I don't know which.
+What? I don't know which.
 
 [01:49:50] Art Bell:  
 Or by fax or whatever method.
@@ -1270,7 +1270,13 @@ Yes.
 Do that yet?
 
 [01:56:13] Art Bell:  
-Not yet. No. Of course, as you know, I went on vacation almost immediately, but I'm going to give it a try shortly.
+Not yet. No. Of course, as you know, I went on vacation
+
+[01:56:17] Caller 8 (Ed):  
+Yeah.
+
+[01:56:18] Art Bell:  
+Almost immediately, but I'm going to give it a try shortly.
 
 [01:56:20] Caller 8 (Ed):  
 Sounds good.
@@ -1785,7 +1791,13 @@ Yes.
 I did too. I thought it was immensely entertaining, and most people don't even know about it.
 
 [02:14:56] Art Bell:  
-Stephen King. Yeah. I'm a very, very big movie fan.
+Stephen King.
+
+[02:14:57] Caller 13 (Dan):  
+Yeah. I-
+
+[02:14:59] Art Bell:  
+I'm a very, very big movie fan.
 
 [02:15:03] Caller 13 (Dan):  
 Well, that was a gem. Max von Sydow was a perfect actor for that part.
@@ -2210,8 +2222,8 @@ Say, listen, two things. One, I don't think that global warming is contributed t
 [02:38:09] Art Bell:  
 Well, it's a good question.
 
-[02:38:10] Caller 18 (Daryl):  
-Another thing, that guy that called from car phone, like me,
+[02:38:12] Caller 18 (Daryl):  
+Another thing, that guy that called from his car phone, like me,
 
 [02:38:18] Art Bell:  
 Yes.

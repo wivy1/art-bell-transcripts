@@ -476,7 +476,7 @@ It'll end it real quick. But they, you know, they can do all of those things. Bu
 What about fear? Could they produce?
 
 [01:00:06] Nicholas J. Begich:  
-Absolutely, they can. They can create a highly agitated state. They could create a fear state using the same system. Because when you look at the brainwave patterns of people who are in those states of consciousness, if you can drive a signal in that more or less reproduces, the brain will then train or lock onto those signals, more or less mirror them if the energy is correctly administered.
+Absolutely, they can. They can create a highly agitated state. They could create a fear state using the same system. Because when you look at the brainwave patterns of people who are in those states of consciousness, if you can drive a signal in that more or less reproduces it, the brain will entrain or lock onto those signals, more or less mirror them if the energy is correctly administered.
 
 [01:00:30] Art Bell:  
 Okay, Doctor. Now, having heard all this, the military denies HAARP is a weapon. Correct?
@@ -1014,7 +1014,13 @@ But you know, let's make sure our congressional delegations are aware that we're
 And at least try and understand what it is, and debate the advocates. The Mr. Coleen, thank you, of continuing. It's getting late or early. Wildcard line, you're on the air with Dr. Nick Begich. Hello.
 
 [01:55:58] Caller 6:  
-Dr. Begich, I'm calling from Fairbanks, Alaska.
+Dr. Begich.
+
+[01:55:59] Nicholas J. Begich:  
+Yes.
+
+[01:55:59] Caller 6:  
+I'm calling from Fairbanks, Alaska.
 
 [01:56:02] Nicholas J. Begich:  
 Yes.
@@ -1152,7 +1158,13 @@ Okay, that one was forwarded by Newt Gingrich, I think, wasn't it?
 That's correct.
 
 [02:01:19] Art Bell:  
-Okay. All right, thank you very much, caller. Doctor, indeed, the human body can be heated. Let me tell you a little story. I was working. I used to work in microwave and antennas, and I was installing an antenna on a place called Fremont Peak, and I was about 270 feet, almost 300 feet in the air, working on a stationmaster antenna, a certain kind of antenna, installing it, and I noticed my leg was getting warm, really warm, and it was a cool day. I had gloves on, you know, way up in the air, no reason for my leg to be getting warm. Then it began to get hot. I looked down, and I was standing right in front of a microwave, a Ma Bell microwave dish, telephone microwave dish, and so people should understand that RF energy can literally cook you as we cook our favorite food items in a microwave, right? And that gives them some sense. And I've worried about my leg ever since. East of the Rockies, you're on the air with Doctor Nick Begich. Hello.
+Okay. All right, thank you very much, caller. Doctor, indeed, the human body can be heated. Let me tell you a little story. I was working. I used to work in microwave and antennas, and I was installing an antenna on a place called Fremont Peak, and I was about 270 feet, almost 300 feet in the air, working on a stationmaster antenna, a certain kind of antenna, installing it, and I noticed my leg was getting warm, really warm, and it was a cool day. I had gloves on, you know, way up in the air, no reason for my leg to be getting warm. Then it began to get hot. I looked down, and I was standing right in front of a microwave, a Ma Bell microwave dish, telephone microwave dish, and so people should understand that RF energy can literally cook you as we cook our favorite food items in a microwave.
+
+[02:02:16] Nicholas J. Begich:  
+Right.
+
+[02:02:17] Art Bell:  
+And that gives them some sense. And I've worried about my leg ever since. East of the Rockies, you're on the air with Doctor Nick Begich. Hello.
 
 [02:02:26] Caller 10 (Albert):  
 How you doing? My name is Albert.

@@ -22,11 +22,20 @@ And as part of that, they mentioned that the movie that was you know our book re
 [00:06:53] Whitley Strieber:  
 It's because they've had absolutely incredible weather changes in China in the past, especially the past six months, really with devastating floods and storms of a kind that they have really never seen before, and the government is concerned. One of the reasons is that pollution above China is really intense, and the more of this there is, the more violent the weather changes in a given area, and you know it's so intense in China that we now routinely-it used to be a news item when clouds of smog, basically from China, reached the United States. Now they reach it, reach here, you routinely throughout the winter.
 
+[00:07:40] Art Bell:  
+It's really weird.
+
 [00:07:40] Whitley Strieber:  
-It's really. You don't no longer think about it.
+And you no longer think about it.
 
 [00:07:42] Art Bell:  
-Yeah, it's very weird, Whitley. Weird indeed. We've had it here where it's like a yellow gook descended on you, and it takes two or three days, and then our weather forecast people locally figure out what's happened, and it's come from that away. They also from China, yeah. Yeah, they showed deserts going marching right up to the very edge of towns in China where there had never before been deserts.
+Yeah, it's very weird, Whitley. Weird indeed. We've had it here where it's like a yellow gook descended on you, and it takes two or three days, and then our weather forecast people locally figure out what's happened, and it's come from that away. They also showed-
+
+[00:07:56] Whitley Strieber:  
+From China, yeah.
+
+[00:07:57] Art Bell:  
+Yeah, they showed deserts going marching right up to the very edge of towns in China where there had never before been deserts.
 
 [00:08:06] Whitley Strieber:  
 The Chinese are, if you can believe this, they have a plan in place to move Beijing if necessary if they are unable to stop the deserts, and the desert started during the great, this particular desert started during the crazy agricultural lunacy of the Great Leap Forward, back in the '50s and '60s. In the once the desert got underway, it was just there was just never any way to stop it, and it's basically a man-made phenomenon built out of an idiotic ideology and not a lot of science.
@@ -134,7 +143,10 @@ Do you want to hazard a guess? Hazard a guess about what is driving all of this?
 I mean, I know what's driving it. There's no question about it at all. It's carbon dioxide in the lower atmosphere is retaining causing the heat to be retained in the lower atmosphere.
 
 [00:16:12] Art Bell:  
-Well, there's a lot of fighting out.
+Well, there's a lot of fighting-
+
+[00:16:13] Whitley Strieber:  
+Not radiating out.
 
 [00:16:14] Art Bell:  
 A lot of fighting about that, Whitley.
@@ -143,10 +155,10 @@ A lot of fighting about that, Whitley.
 Well, it's. I'm sorry, it's there.
 
 [00:16:18] Art Bell:  
-Let's see. Here's the math.
+Let's see. Here's the story.
 
-[00:16:20] Whitley Strieber:  
-Is there?
+[00:16:19] Whitley Strieber:  
+The math is there. The thing about it is-
 
 [00:16:21] Art Bell:  
 Here's the story. Just one second. From Reuters, Whitley. The story is: global warming may spur fiercer hurricanes: experts. Now you know what they're saying here-that what you just said. However, the Republican-led panel heard testimony from several scientists who said that emissions known as greenhouse gases were gradually raising the Earth's temperature, would contribute. Blah blah. However, ten climatologists and scientists sent a letter to Senator McCain, the Arizona Republican who heads the committee, saying there is no scientific evidence, none, of any link between severe weather like hurricanes, blizzards, heat waves, and global warming. Ten, ten.
@@ -215,7 +227,10 @@ You're talking about this particular program.
 Well, they protested the. I'm not sure if this was part of the same program, but the U.S. also had a program back then where they were seeding hurricanes, and they were seeding them to try to get them to produce rain, and therefore to slow down the rotational energy of the hurricane because the clouds get heavier and they start to move slower when they begin to.
 
 [00:24:36] Art Bell:  
-In other words, to exhaust them before they reach the United States,
+In other words, to exhaust them, uh, to-
+
+[00:24:39] Whitley Strieber:  
+Before they reach the United States.
 
 [00:24:41] Art Bell:  
 Which is fine for us.
@@ -819,6 +834,9 @@ Yes, the U.S. military, not NOAA, mind you, folks. But you know, it'd be all rig
 [01:38:34] William Thomas:  
 It's a very frightening statement. First, we don't know how to quote control this. What the unintended effects would be of trying to weaponize huge geophysical weapons like HAARP, like chemtrails, like hurricane seeding as weapons, creating earthquakes. This has resonance. This has consequences. And when you mess with chaotic systems, you cannot foresee what they will be.
 
+[01:39:04] Art Bell:  
+Yeah.
+
 [01:39:04] William Thomas:  
 So this makes me very nervous.
 
@@ -1204,7 +1222,10 @@ Are you going to be able to finally nail all this down? Do you think? Is it goin
 Well, I don't know, Art. You know, I we have lab tests, we have air traffic controllers. We have the woman tonight who phoned in. We have all but one thing. That is a person on a flight crew phoning up with credentials or documentation to prove the statement.
 
 [02:09:15] Art Bell:  
-Well, maybe, maybe they would go to jail for a very long time.
+Well, maybe, maybe, William-
+
+[02:09:16] William Thomas:  
+They would go to jail for a very long time.
 
 [02:09:19] Art Bell:  
 Well, maybe we'll get that. Nevertheless, William, hold tight. We'll be right back. This is Coast to Coast AM.
@@ -1555,10 +1576,10 @@ Yes. Well, I'm asking how you know what you're seeing is not that.
 Because evaporation, a contrail is going to dissipate. A chemtrail. If they leave something behind, it expands. It leaves this long cloud zigzagging across the line, across the sky, and it stays there for too long.
 
 [02:26:25] Art Bell:  
-There
+Mm-hmm.
 
 [02:26:26] Caller 8:  
-There has to be some chemical there to keep it from
+There, there has to be some chemical there to keep it from
 
 [02:26:29] Art Bell:  
 Dispersing.
@@ -1772,8 +1793,17 @@ Have they documented the fact that they've moved the jet stream? If so, that's s
 [02:40:37] William Thomas:  
 We have documented the Soviets doing that with the seven HAARP-like transmitters I mentioned. That's an affirm, if you like. Now, if the jet stream can shove high and low pressure systems around, which I presume it can, then it's yes on both counts. But yes to the jet stream.
 
+[02:40:53] Art Bell:  
+Well, as, as- Yeah.
+
 [02:40:54] William Thomas:  
-I asked Bernard Eastlund that question, and he said yes, we can move the jet stream.
+I asked Bernard Eastlund that question.
+
+[02:40:57] Art Bell:  
+And?
+
+[02:40:57] William Thomas:  
+And he said yes, we can move the jet stream.
 
 That's how we built.
 

@@ -1899,8 +1899,8 @@ Yes, sir.
 [02:09:09] Caller 18:  
 How are you doing this evening, Mister Bell?
 
-[02:09:11] Art Bell:  
-I'm doing all right.
+[02:09:10] Art Bell:  
+All right. I'm doing all right.
 
 [02:09:12] Caller 18:  
 I've just had a couple of comments, really. A couple things have been on my mind lately.
@@ -1948,16 +1948,19 @@ That's what he said.
 Minimal impact, anyway.
 
 [02:10:06] Art Bell:  
-That's right.
+That's right. That's right.
 
 [02:10:08] Caller 18:  
 Well, I'm sure there was some sort of some degree of global warming in the past without human interaction.
 
+[02:10:14] Art Bell:  
+Mm-hmm.
+
 [02:10:15] Caller 18:  
-But I mean, right now, at the rate we're burning hydrocarbons, you know.
+But I mean, right now, at the rate we're burning hydrocarbons, you know, fossil fuels.
 
 [02:10:19] Art Bell:  
-But see, here's the real question: If we're entering a cycle of warmer times, and then you throw on top of that, man's newly acquired emissions. Then you've got something more. Well, all right. Let's go and make maximum use of time. First-time caller line. You're on the air. Good morning.
+Yeah, but see, here's the real question: If we're entering a cycle of warmer times, and then you throw on top of that, man's newly acquired emissions. Then you've got something more. Well, all right. Let's go and make maximum use of time. First-time caller line. You're on the air. Good morning.
 
 [02:10:51] Caller 19:  
 Good morning, Art. I'm actually calling from that small piece of hell that the son of Satan called about. I'm calling from there.
@@ -2290,10 +2293,10 @@ Oh, paradise! Paradise for starters is little things, is like respecting a tree,
 Well, I eat meat.
 
 [02:21:39] Caller 23:  
-It's really not. There's well, there's many different things. It's very unhealthy, is it? Or organic meat? That yeah,
+It's really not. There's well, there's many different things. It's very unhealthy. Is it organic meat that you're at least eating?
 
 [02:21:43] Art Bell:  
-But man, you're talking about an inch-thick New York steak here, you know, just delicious, absolutely on the grill. I mean, how can you not? Just
+Yeah, but man, you're talking about an inch-thick New York steak here, you know, just delicious, absolutely on the grill. I mean, how can you not? Just
 
 [02:21:52] Caller 23:  
 I've been a meat eater for 24 years, so I've definitely like I I've ate like I'm not I'm not throwing stones now, but it's just a matter of opening up.

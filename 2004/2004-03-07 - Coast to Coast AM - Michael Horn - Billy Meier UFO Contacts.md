@@ -564,10 +564,16 @@ Fair enough. What? How does Billy Meier stay alive? How does he make his living?
 You know, I don't know totally. He has some pension because he's partially disabled, having you know lost an arm, and he's worked over there. They have a cooperative living situation to a degree, but I don't want to avoid the question that you raised about me. I mean, I'll come back to that. I made a DVD, which I call a lectumentary, and basically I used PowerPoint and narrated it. I included film and video and sounds and documents. I screened- not screened, scanned in the text from some of the copyrighted books and documents. We're going to get to what I call the higher standard of proof. People can argue all they want about photographs and films, even though there's nobody on the planet that has yet to duplicate the stuff. And I, you know, it's like we can have the discussion endlessly about photos and films and okay.
 
 [00:53:17] Art Bell:  
-Should I presume, Michael, that you have a deal with Billy, and that some portion of your profits are then realized by the nonprofit organization around Billy Meier? Is it
+Should I presume, Michael, that you have a deal with Billy, and that some portion of your profits are then realized by the nonprofit organization around Billy Meier? Is it-
 
 [00:53:29] Michael Horn:  
-No, no, no? I actually I offered them. I mean, I don't mind saying this because it exactly went down. I asked them if they wanted an override from the sales of the DVD that I did, and they said no.
+No.
+
+[00:53:29] Art Bell:  
+No?
+
+[00:53:30] Michael Horn:  
+No. I actually I offered them. I mean, I don't mind saying this because it exactly went down. I asked them if they wanted an override from the sales of the DVD that I did, and they said no.
 
 [00:53:40] Art Bell:  
 No.
@@ -1424,7 +1430,13 @@ No,
 That's a year ago.
 
 [02:00:07] Michael Horn:  
-That's not what I said. I said you've had three years, Vaughn, to duplicate one of these photos and the film segment that you said was hoaxed, sir. And I said, go ahead and do it. You told me your photo lab was not set up yet, and I told you that Mr. Meier didn't have the luxury of a photo lab. And in the three years period of time in which you had not produced one photo or one film segment, in that same period of time in the mid-'70s, Meier had produced 1,200 with multiple UFOs, and that these things had been examined by experts. Okay. And go ahead. I don't want to take your time.
+That's not what I said. I said you've had three years, Vaughn, to duplicate one of these photos and the film segment that you said was hoaxed, sir. And I said, go ahead and do it. You told me your photo lab was not set up yet, and I told you that Mr. Meier didn't have the luxury of a photo lab. And in the three years period of time in which you had not produced one photo or one film segment, in that same period of time in the mid-'70s, Meier had produced 1,200 with multiple UFOs, and that these things had been examined by experts.
+
+[02:00:39] Caller 1 (Vaughn):  
+Okay.
+
+[02:00:39] Michael Horn:  
+And go ahead. I don't want to take your time.
 
 [02:00:41] Caller 1 (Vaughn):  
 Yeah. No, I just wanted to point out that we did talk at the Consciousness Expo, and you made it clear that whether we duplicated it even exactly wouldn't have made any difference to you.

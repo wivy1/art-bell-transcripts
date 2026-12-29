@@ -1210,7 +1210,13 @@ Yeah, individual. Yes, you can avoid. You can zig when you should not have zagge
 So the implication of that is that we're not all puppets on a string with a preordained life that we act out like little actors and actresses, right?
 
 [01:45:45] Edward A. Dames:  
-We have a pretty tight box, but we do have a yes no control button, and at any given time we can go left or right within a certain narrow range, obviously of performance and behavior. But yes, we have choices, and the problem is we don't have awareness. Our awareness isn't that great. That's why I love my job, remote viewing, because even though you may not act on the information, you have a whole lot more awareness of what's going down than you would without this. Because these tools get around the act of imagination, the egoic mind, the thinking process. It's very much cut and dry, and you may not like the answers and the information because that's what remote viewing is: information collection. Right. You may not like it, but it's there in your face, and you can choose on whether to act on it or not.
+We have a pretty tight box, but we do have a yes no control button, and at any given time we can go left or right within a certain narrow range, obviously of performance and behavior. But yes, we have choices, and the problem is we don't have awareness. Our awareness isn't that great. That's why I love my job, remote viewing, because even though you may not act on the information, you have a whole lot more awareness of what's going down than you would without this. Because these tools get around the act of imagination, the egoic mind, the thinking process. It's very much cut and dry, and you may not like the answers and the information because that's what remote viewing is: information collection.
+
+[01:46:31] Art Bell:  
+Right.
+
+[01:46:32] Edward A. Dames:  
+You may not like it, but it's there in your face, and you can choose on whether to act on it or not.
 
 [01:46:38] Art Bell:  
 Have you ever acted on viewing that you have done of your own rather immediate future? I'm not talking now about your death, but just something in the next few years, for example.
@@ -1789,7 +1795,13 @@ Oh, thank you. Hi, Art.
 Hi.
 
 [02:27:12] Caller 15:  
-Hi, Major Dames. It's such a thrill to talk to you. You might know that Father Andrew Wingate told told George Noory that Heaven had said that Pope John Paul II was not actually going to die, but was going to go into exile. Yes. So I wonder if you know is Pope John Paul really dead? And if you say he is, then would you do you know if in the next few years he is going to come back to life as himself.
+Hi, Major Dames. It's such a thrill to talk to you. You might know that Father Andrew Wingate told told George Noory that Heaven had said that Pope John Paul II was not actually going to die, but was going to go into exile.
+
+[02:27:31] Art Bell:  
+Yes.
+
+[02:27:31] Caller 15:  
+So I wonder if you know is Pope John Paul really dead? And if you say he is, then would you do you know if in the next few years he is going to come back to life as himself.
 
 [02:27:47] Art Bell:  
 Okay, I don't know why Father Wingate made that statement, and I don't know how he has what statements he's made about that since. But my view is the Pope definitely died, and that that's about it for me. And you have any comment, Ed? I don't know whether you caught that on the program?
@@ -1801,10 +1813,16 @@ Remote viewing has limitations, Art, and one of the limitations is if when we de
 Okay, east of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:28:53] Caller 16:  
-Hi. Yes. Can you tell me, in your opinion, what a meteor shower? If we had a meteor shower, do you feel it could make our atmosphere radioactive or poisoning to our existence? As far as a you know, with a meter meteor shower, you're talking about a wild a gale. In other words,
+Hi. Yes. Can you tell me, in your opinion, what a meteor shower? If we had a meteor shower, do you feel it could make our atmosphere radioactive or poisoning to our existence? As far as a you know, with a meter meteor shower, you're talking about a while ago. In other words,
 
 [02:29:14] Art Bell:  
-He's been talking talking about a meteor shower, sir. That would be so serious it would force the shuttle down, possibly even the International Space Station. Right. And it's a big marker to look at. So I guess Ed, this caller is saying, well, could the meteors introduce some biological agent, or would there be further harm from them than just the meteors falling?
+Well, he's been talking about a- he's been talking about a meteor shower, sir, that would be so serious it would force the shuttle down, possibly even the International Space Station.
+
+[02:29:22] Caller 16:  
+Right.
+
+[02:29:22] Art Bell:  
+And it's a big marker to look at. So I guess Ed, this caller is saying, well, could the meteors introduce some biological agent, or would there be further harm from them than just the meteors falling?
 
 [02:29:34] Edward A. Dames:  
 Actually, it's an interesting question because we do have remote viewing sessions to indicate there is something that happens to our atmosphere that is totally unprecedented. And yes, it does deal with some type of, for lack of a better word, poison. But it is not biological.
@@ -2110,13 +2128,13 @@ Paris, France.
 Paris.
 
 [02:48:31] Caller 23:  
-Oh, hello. How are you? I spoke with you about two weeks ago about the energy crisis.
+Oh, hello. How are you? I spoke with you about two weeks ago about the energy crisis. How are you?
 
 [02:48:35] Art Bell:  
-I recall. God, I love Paris.
+I recall. Oh God, I love Paris.
 
-[02:48:37] Caller 23:  
-Please indulge me. I've had the great opportunity of being able to correspond and speak with personally Joseph McMoneagle. I'm sure Mr. Dames knows Joseph.
+[02:48:36] Caller 23:  
+How are you? Please indulge me. I've had the great opportunity of being able to correspond and speak with personally Joseph McMoneagle. I'm sure Mr. Dames knows Joseph.
 
 [02:48:48] Edward A. Dames:  
 Joe worked in the psi-spy unit and ran many kinds of

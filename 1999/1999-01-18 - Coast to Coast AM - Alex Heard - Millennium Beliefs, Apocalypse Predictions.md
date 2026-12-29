@@ -532,7 +532,7 @@ Prince?
 That's not his real name.
 
 [00:25:28] Art Bell:  
-That was Prince. You said.
+That was Prince, you said, right?
 
 [00:25:29] Alex Heard:  
 He has a plan to build a artificial island in the Caribbean.
@@ -1280,10 +1280,10 @@ Yes.
 And we were all just goofing around late one night, and we're like, "Hey, so we get our pictures taken by the sign on Denton Road." So we're just you know, grabbing a lot of pictures, no big deal. And about I guess a week later, maybe two weeks later, we got the film developed, and oh my.
 
 [01:02:15] Art Bell:  
-Now that
+Now-
 
 [01:02:15] Caller 1 (Jeff Burden):  
-And it completely floored all of us.
+We saw that, and it completely floored all of us.
 
 [01:02:17] Art Bell:  
 Is it? This is a young lady in the photograph, isn't it?
@@ -1580,7 +1580,13 @@ You know,
 I think.
 
 [01:14:43] Art Bell:  
-But I think the answer is nothing. I don't think anything can be done. And if you think something can be done, tell me what it is, because we've got a world full of nations who want what we've got, and if they get it, then we're absolutely out of the ballpark. I'm telling you. I mean, what we're doing right now is bad enough. But you go around and look at the rest of the nations that want a car, that want a house, that want all the basic luxuries and comforts that we have. If they get them, we're cooked.
+But I think the answer is nothing. I don't think anything can be done.
+
+[01:14:47] Alex Heard:  
+Right.
+
+[01:14:47] Art Bell:  
+And, and if you, if you think something can be done, tell me what it is, because we've got a world full of nations who want what we've got, and if they get it, then we're absolutely out of the ballpark. I'm telling you. I mean, what we're doing right now is bad enough. But you go around and look at the rest of the nations that want a car, that want a house, that want all the basic luxuries and comforts that we have. If they get them, we're cooked.
 
 [01:15:14] Alex Heard:  
 Yeah. Well, I try to remain more optimistic than that, but I can see why people feel kind of depressed sometimes. But you know, we'll just have to see. Now, one interesting experience I had when I wrote about Earth changes, I participated in a workshop. This may have been the strangest thing I did, called the Council of All Beings. Have you ever heard of that?
@@ -2153,7 +2159,7 @@ No, not at the moment, unless I'm not aware of it.
 Now, what made you say that?
 
 [01:45:46] Caller 4 (Jay):  
-I don't know. I just.
+I don't know. I just, it just-
 
 [01:45:50] Art Bell:  
 Some sort of psychic insight?
@@ -3479,7 +3485,19 @@ Of course.
 There you know he.
 
 [02:37:00] Art Bell:  
-Why doesn't your friend just bring one of these to NBC, CBS, ABC, CNN, MSNBC, me, anybody?
+Why doesn't your friend just bring one of these to NBC, CBS,
+
+[02:37:04] Caller 13:  
+Yeah.
+
+[02:37:04] Art Bell:  
+ABC, CNN,
+
+[02:37:06] Caller 13:  
+I know.
+
+[02:37:06] Art Bell:  
+MSNBC, me, anybody?
 
 [02:37:09] Caller 13:  
 Yes, I was suggesting maybe he could send you one or something.

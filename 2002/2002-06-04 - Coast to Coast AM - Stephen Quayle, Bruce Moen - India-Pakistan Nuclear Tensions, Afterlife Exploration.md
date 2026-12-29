@@ -11,10 +11,10 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Sure is. My guest is Stephen Quayle. You've got to have a an attitude about this kind of thing. You know, if they're going to go to war, there's not a whole hell of a lot we can do about it. Or maybe there is. I don't. You know, Richard Hoagland the other night was saying there is. We have the we could actually stop it if it got started. I'm not as confident about that. This is what Stephen Quayle has on his website is really cool. I don't know, I kind of like it. By the way, you'll notice on my website tonight on the webcam photo, I've got a Premiere Network Operations T-shirt on. They just sent that to me. Thank you very much, guys. And in celebration of that, I think, see, I'm on the Map Blaster page, and so where is my network there in Sherman Oaks, California? So I think I'm going to blow them up. Let's see why. Well, let's go. Let's see, one megaton surface blast. That sounds good. One megaton surface blast fallout map, damage map, fallout map. Let's go with the damage map and make it one megaton, and let's go down here and put in Sherman Oaks, California, U.S. And now all we have to do is hit the detonate button, which is red. And looks like it detonates somewhere near Oxnard Street. And let's see, there's the network. Oh no, wouldn't be there. Wouldn't be there. In fact, it blasts out to Burbank actually. So now there went the network. All right, in a moment back to Stephen Quayle. Well, Stephen, I really like your map damage setup here. Destroying the network was actually somewhat satisfying. Hitting that red button. You know you could, you know how you could make it even a little better, you need you would need some moving GIFs. But what you have is you have a mushroom cloud, and you show it detonating at the precise place, and then a spreading out, and then you have little red rays that are the radiation. Just a suggestion.
 
 [00:03:15] Stephen Quayle:  
-Yeah, the other thing good about that is you can show the fallout pattern. The fallout pattern would be good too. You could extrapolate
+Yeah, the other thing good about that is you can show the fallout pattern. The fallout pattern would be good too. You could extrapolate that because-
 
 [00:03:20] Art Bell:  
-That absolutely
+Absolutely.
 
 [00:03:21] Stephen Quayle:  
 Because you could even extract extrapolate that into a biological release because obviously the winds. There's an assumption in this model, and by the way, it's not mine. We, you know, I did not develop this. I just want to make it clear. But we wanted to put it on the website so people could see. Also, there's that Nuclear War Survival Skills. That's a book that's free that people can download. I find that people don't understand, you know, because they put it out of their mind or just haven't had to deal with before, but on the same page over to the left, Nuclear War Survival Skills. That's written by Cresson Kearny. It's free and it's probably the best source of information if someone wants to know what they can do. You know,
@@ -203,10 +203,10 @@ That's some-that's some serious sheep.
 Yeah, and you know the point is is that you're talking about reasonable people. I would assume that having read the Pakistani war doctrine in the last 48 hours and listening to their biggest generals, both retired and active, and they basically say, "Hey, it's a given. We'll have to go this way." And India saying, "It's a given. We're going to go in, boys, and we're going to basically ask you to make the supreme sacrifice in a decisive war."
 
 [00:17:43] Art Bell:  
-Who do you think is likely to start the conventional aspect of the war? In the conventional aspect,
+Who do you think is likely to start the conventional aspect of the war? India or Pakistan?
 
-[00:17:48] Stephen Quayle:  
-You know, I mean, I don't know if you consider it war, but I mean,
+[00:17:47] Stephen Quayle:  
+Well, the conventional aspect, you know, I mean, I don't know if you consider it war, but I mean,
 
 [00:17:51] Art Bell:  
 There's gunfire. Yeah, I know. There's gunfire and artillery going right now, but I, I mean, you know, the point
@@ -778,7 +778,10 @@ Monster from the id.
 [00:58:57] Bruce Moen:  
 Yes. And I would. My suggestion is that that in my experience and exploration, I found that there's something called the law of love and fear. That says love and fear cannot coexist. If I encounter something that causes me to feel fear. If I do something to cause myself to feel love, I don't mean just think about it. I mean feel it and project that love energy to whatever it is that's causing me to feel fear. One of two things will happen. If it's my own fear taking form, it'll just disappear. And this I've seen this happen over and over. The other possibility is that my own fear is sort of making a mask over something that's really there. In which case, the mask disappears, and I see what's really there. The other possibility is I'm dealing with someone who's just not a very nice person who's doing everything they can to cause me to feel fear.
 
-[00:59:57] Bruce Moen:  
+[00:59:58] Art Bell:  
+Mm-hmm.
+
+[00:59:59] Bruce Moen:  
 Love and fear cannot be in the same place in the same time.
 
 [01:00:01] Art Bell:  
@@ -944,10 +947,10 @@ Yes, and they may end up in a place where they're living exclusively with others
 So then they're with their buds, which means there'd be hundreds of virgins around.
 
 [01:12:39] Bruce Moen:  
-Or there
+Or there may be-
 
 [01:12:39] Art Bell:  
-May at least for a short time.
+At least for a short time.
 
 [01:12:41] Bruce Moen:  
 Or there may be no virgins. There may be only terrorists like themselves who are bent on these heroic acts of horrific terrorism and perpetrating them on the other members of that belief system, territory.
@@ -962,9 +965,12 @@ Yeah. Be it'd be more like a place called Thieves' Hell that that I explored usi
 Thieves' Hell.
 
 [01:13:08] Bruce Moen:  
-Thieves' Hell. Yeah, a place that is populated entirely by thieves. Huh.
+Thieves' Hell. Yeah, a place that is populated entirely by thieves.
 
-[01:13:15] Bruce Moen:  
+[01:13:14] Art Bell:  
+Huh.
+
+[01:13:17] Bruce Moen:  
 The description is in my fourth book, Voyage to Curiosity's Father, but in the exploration that a friend of mine and I did of this place, it turned out that that being a thief is really a system of beliefs, and we're not talking about someone who just you know steals occasionally. We're talking about a real hardcore thief. And in an exploration, a friend of mine did of Thief's Hell.
 
 [01:13:42] Art Bell:  
@@ -1309,8 +1315,11 @@ Right.
 [01:33:56] Bruce Moen:  
 One in particular was a woman who held that belief, and unfortunately, or fortunately, her own perception had opened somewhat. And every time she laid down to go to sleep, she encountered these dark demons. And in the workshop, probably the one exercise I teach that it was the only one I could teach was one that she learned. One in which you do something to cause yourself to feel love, and then project that love. And in that exercise, as she closed her eyes to begin the exercise, she immediately perceived these demons she had always seen, and as she began to cause herself to feel love, realized there was a squirt gun in her hand, a non-physical squirt gun with a little tube connected to her heart, and so she took the little squirt gun and gave each one of them a shot, and they all disappeared.
 
-[01:34:52] Bruce Moen:  
-But yeah, Art, it's it's. I'm not here to change anyone's beliefs about anything, and if you choose to believe that there are demons out there, I would say that it's in some ways very similar to choosing to believe that the earth is flat, and that if you sail too far from the shore, you'll fall into the great abyss.
+[01:34:52] Art Bell:  
+Mm-hmm.
+
+[01:34:53] Bruce Moen:  
+But yeah, Art, it's it's. I mean, I'm not here to change anyone's beliefs about anything, and if you choose to believe that there are demons out there, I would say that it's in some ways very similar to choosing to believe that the earth is flat, and that if you sail too far from the shore, you'll fall into the great abyss.
 
 [01:35:10] Art Bell:  
 Do you think? Do you think, Bruce, that we are meant to speak with the dead? Do you think that Mother Nature or the creative force, or whatever you want to call it, wants these two planes to interact, or will allow these two planes to interact? A lot of people feel whatever we call the veil is dropping, and more and more people are communicating with the other side. And eventually, it'll be an open, kind of like a, you know, an open meeting place, and the living and the dead will speak all the time.

@@ -1667,8 +1667,11 @@ I know that's the one shot taken, and I said a video camera. That one shot, I do
 [01:45:28] Art Bell:  
 All right,
 
-[01:45:28] Richard C. Hoagland:  
-And that Earth and that shot. James, let me ask. You know, given the state of the art of television in 1969, which I was obviously intimately familiar with, given the fact that we were doing simulations showing the Earth above our lunar landscape here on Earth in the simulation. Why do you put so much importance in Ed Fendell pointing the camera up and looking at the Earth? In fact, there is video of him doing that, and I have looked through hundreds of hours of this stuff looking for other evidence of the things that we're pursuing. And you know, I will provide it to you. But to me, it's almost a non sequitur because so you've got a shot of the Earth on the TV. If you think they faked it, why wouldn't they faked that too?
+[01:45:29] James Collier:  
+And that Earth in that shot-
+
+[01:45:29] Richard C. Hoagland:  
+But Jim, James, James, let me ask. You know, given the state of the art of television in 1969, which I was obviously intimately familiar with, given the fact that we were doing simulations showing the Earth above our lunar landscape here on Earth in the simulation. Why do you put so much importance in Ed Fendell pointing the camera up and looking at the Earth? In fact, there is video of him doing that, and I have looked through hundreds of hours of this stuff looking for other evidence of the things that we're pursuing. And you know, I will provide it to you. But to me, it's almost a non sequitur because so you've got a shot of the Earth on the TV. If you think they faked it, why wouldn't they faked that too?
 
 [01:46:14] James Collier:  
 I totally understand that, but I don't have it. And in my investigation, that was just one of the points. If I think you and I both agree, they faked a lot of video.
@@ -2065,7 +2068,13 @@ Well, we call the Van Allen belts the Van Allen belts after James Van Allen, who
 All right. Now, Van Allen wrote that his first report in Scientific American magazine in March of 1959, and again he wrote in Science Something magazine in 1961, and reiterated that everything he found in '59 was the same as '61, and what he said was that the astronauts would have to travel very quickly through it. And even though they traveled quickly through the belt, they'd have been in there anywhere from what six hours. They would have needed extraordinary protection, meaning lead in the spaceship. And the problem was they couldn't boost a spaceship with lead off the ground. Now, what do you think of aluminum as a prevention for radiation?
 
 [02:08:50] Richard C. Hoagland:  
-Well, it depends on the kind of radiation. Radiation in the belts is in the form of two kinds of particles, primarily protons, hydrogen nuclei and electrons. Electrons can be stopped easily by aluminum and or even you know several sheets of paper, depending upon their velocity and the energy. Okay. Protons are harder to stop, but sometimes low velocity particles are more damaging than high velocity particles because low velocity particles will get trapped and will produce secondaries, which then puncture or penetrate you know vital biological areas of the human body. Whereas high velocity high energy particles go right through almost like a pane of glass, and very few of the particles interact with the organism and therefore leave radiation damage.
+Well, it depends on the kind of radiation. Radiation in the belts is in the form of two kinds of particles, primarily protons, hydrogen nuclei and electrons. Electrons can be stopped easily by aluminum and or even you know several sheets of paper, depending upon their velocity and the energy.
+
+[02:09:12] James Collier:  
+Okay.
+
+[02:09:13] Richard C. Hoagland:  
+Protons are harder to stop, but sometimes low velocity particles are more damaging than high velocity particles because low velocity particles will get trapped and will produce secondaries, which then puncture or penetrate you know vital biological areas of the human body. Whereas high velocity high energy particles go right through almost like a pane of glass, and very few of the particles interact with the organism and therefore leave radiation damage.
 
 [02:09:45] James Collier:  
 Right. And so, also they found out that when those particles hit metal, they turned into X-rays.
@@ -2669,16 +2678,28 @@ Yeah, just orbited and then came back. They did that so many. John Glenn did it.
 Wasn't hard. So they just orbited and came home.
 
 [02:49:46] James Collier:  
-Correct. Because now look, here's what they had to do. They had to go to their wives, and you and I got wives, you know, and you go to Ramona and say, look, Ramona, I got a. They're going to make me a guinea pig twice, but I got the right stuff. One, I got to go through the Van Allen radiation belt. I could come home with chromosome damage, brain damage, cancer, terminal. But we're going to test it. They're dropping the standards. We're going to test it, and they're telling us that aluminum is fine and don't worry about it. And then when we get to the moon, we never flew the LM on Earth. It could never lift off in the Earth's gravity. We only sat in the penny arcade type simulator. And so we're going to test it out there. And nothing.
+Correct. Because now look, here's what they had to do. They had to go to their wives, and you and I got wives, you know, and you go to Ramona and say, look, Ramona, I got a. They're going to make me a guinea pig twice, but I got the right stuff. One, I got to go through the Van Allen radiation belt. I could come home with chromosome damage, brain damage, cancer, terminal. But we're going to test it. They're dropping the standards. We're going to test it, and they're telling us that aluminum is fine and don't worry about it. And then when we get to the moon, we never flew the LM on Earth. It could never lift off in the Earth's gravity. We only sat in the penny arcade type simulator. And so we're going to test it out there. And nothing ever goes wrong.
+
+[02:50:26] Richard C. Hoagland:  
+Now, do you remember Apollo 9?
 
 [02:50:27] Art Bell:  
-She probably asked me what was the pay, Jim. Jim,
+Well, she'd probably ask me what was the pay.
+
+[02:50:30] Richard C. Hoagland:  
+Jim.
 
 [02:50:31] James Collier:  
-That's exactly what they did say.
+Right.
+
+[02:50:31] Richard C. Hoagland:  
+Jim.
+
+[02:50:31] James Collier:  
+That's exactly what they did say. What's the pay?
 
 [02:50:33] Art Bell:  
-What's the pay?
+I know.
 
 [02:50:34] Richard C. Hoagland:  
 Jim, do you remember Apollo 9?
@@ -2777,7 +2798,13 @@ That assertion I'll stand on. I'll stick my knife in the cards. I'll put them on
 Okay, fair enough. You've got the film, Richard. How could they have kept that thing stable in a horizontal movement?
 
 [02:55:24] Richard C. Hoagland:  
-Because you're dealing with frictionless environments. All right, it did have a lot-ten thousand of ten thousand pounds of thrust. He's right, coming down. It was coming down in a forward direction. As it came down, it pitched over. That's what the little 100-pound thrusters are designed for. The key is, and have you ever tried to balance a pencil on your let's say your index finger? Yeah. All right. Have you ever seen jugglers balancing, you know, large objects? The key is to keep the thrust vector through the center of gravity. That's what the gimbal nozzle on the engine was designed to do. It wasn't maintaining an attitude only using the 100-pound thrusters outside the windows. It was using thrust vector control by gimballing the entire engine so that with a little bit of tilt forward, You had a component of velocity in the forward direction, or sideways, or even back if it was in a hover, like a helicopter. If you see a Bell helicopter tilting slightly, it can move backwards and forwards. There's no difference in force between rotor blades and rocket thrust in a vacuum.
+Because you're dealing with frictionless environments. All right, it did have a lot-ten thousand pounds of thrust. He's right, coming down. It was coming down in a forward direction. As it came down, it pitched over. That's what the little 100-pound thrusters are designed for. The key is, and have you ever tried to balance a pencil on your let's say your index finger?
+
+[02:55:48] James Collier:  
+Yeah.
+
+[02:55:49] Richard C. Hoagland:  
+All right. Have you ever seen jugglers balancing, you know, large objects? The key is to keep the thrust vector through the center of gravity. That's what the gimbal nozzle on the engine was designed to do. It wasn't maintaining an attitude only using the 100-pound thrusters outside the windows. It was using thrust vector control by gimballing the entire engine so that with a little bit of tilt forward, You had a component of velocity in the forward direction, or sideways, or even back if it was in a hover, like a helicopter. If you see a Bell helicopter tilting slightly, it can move backwards and forwards. There's no difference in force between rotor blades and rocket thrust in a vacuum.
 
 [02:56:34] James Collier:  
 Not in-
@@ -3053,28 +3080,34 @@ What do you mean in the simulator?
 That's what I mean.
 
 [03:13:27] James Collier:  
-I know, but that's not the LM. The LM is what went thing.
+I know, but that's not the LM. The LM is what went to the moon-
 
-[03:13:30] Art Bell:  
-It's 702-727-1295.
+[03:13:30] Art Bell (recording):  
+Do the wild thing. It's 702-727-1295.
 
 [03:13:36] James Collier:  
 Look,
 
 [03:13:36] Art Bell:  
-No,
+No, no, no, no, no.
 
-[03:13:36] James Collier:  
-No, no, no, no.
+[03:13:37] James Collier:  
+I'm telling you-
 
 [03:13:37] Art Bell:  
-I'm telling you, there's the first time I had to hit the button. No, you're. I'm sorry.
+Now, there's the first time I had to hit the button. Now you-
+
+[03:13:40] James Collier:  
+I know, I'm sorry about that.
+
+[03:13:41] Art Bell:  
+That's a word you used-
 
 [03:13:41] James Collier:  
-That's a word you use.
+I got emotional about that, and I know you got the button.
 
-[03:13:43] Art Bell:  
-Emotional about FCC. I know you got the button. I got the FCC. Come on, Jim.
+[03:13:42] Art Bell:  
+FCC. I got the FCC. Come on, Jim.
 
 [03:13:46] James Collier:  
 Yes, I'm sorry, but I got emotional about that because I'm not arguing semantics. I'm telling you, there is a major fraud, and that Richard C. Hoagland is trying to protect his position that people built glass houses on a place where God throws stones. I don't buy it whatsoever.

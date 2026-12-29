@@ -173,7 +173,19 @@ Yeah, well, I think what happened is Hoagland's got an original footage that inc
 Oh, you don't have it.
 
 [00:11:49] Caller 3 (John):  
-And well, I don't have all of the footage. No, I got the STS-80 on December 1st at five minutes to twelve Pacific about 25 after 12, which had been December 2nd, right? Pacific Standard Time. Oh, okay. What I sent Bill on the clip was a control track. It had the low image night camera.
+And well, I don't have all of the footage. No, I got the STS-80 on December 1st at five minutes to twelve Pacific Standard Time to about 25 after 12, which had been December 2nd.
+
+[00:12:04] Art Bell:  
+Right.
+
+[00:12:05] Caller 3 (John):  
+Pacific Standard Time.
+
+[00:12:06] Art Bell:  
+Oh, okay.
+
+[00:12:07] Caller 3 (John):  
+What I sent Bill on the clip was a control track. It had the low image night camera.
 
 [00:12:13] Art Bell:  
 Yes.
@@ -182,10 +194,16 @@ Yes.
 From a previous mission day, as a control tape to show what's typical, and then I put the STS-80 December 1st footage following that after control track break to show the non typical anomalous content. But that didn't mean that I had all the footage for the whole mission, which I didn't.
 
 [00:12:33] Art Bell:  
-Okay, well a remarkable event is captured on tape. I've got it.
+Okay, well a remarkable event is captured on tape. I've got it. So.
 
 [00:12:39] Caller 3 (John):  
-So. Yeah, I'm sitting here watching NASA Select right now on the current mission, and there's something that's very perplexing to me, which I wanted to bring up on the program.
+Yeah, I'm sitting here watching NASA Select right now on the current mission, and
+
+[00:12:42] Art Bell:  
+Right.
+
+[00:12:42] Caller 3 (John):  
+there's something that's very perplexing to me, which I wanted to bring up on the program.
 
 [00:12:45] Art Bell:  
 What do you see?
@@ -299,10 +317,10 @@ Well, this is one of the reasons I called when I was listening to Lan Lamphere e
 Well, it would have been the space shuttle at that kind of speed.
 
 [00:17:24] Caller 3 (John):  
-Yeah, it would seem so, except for the space shuttle is out of the atmosphere. Ah, that's true.
+Yeah, it would seem so, except for the space shuttle is out of the atmosphere.
 
-[00:17:29] Art Bell:  
-All right. Well, listen. Hold on a moment. We'll get right back to you. This is CBC,
+[00:17:28] Art Bell:  
+Ah, that's true. All right. Well, listen. Hold on a moment. We'll get right back to you. This is CBC. Break, John.
 
 [00:17:59] Ross Mitchell (recording):  
 That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -515,7 +533,13 @@ Well, you know, how come, you know, they still teach you in school? I'm not that
 Well, a lump. I that's not quite fair. No, there is an atmosphere on Mars. Not much of one, but there is.
 
 [00:26:00] Caller 6:  
-It looks like a bunch of rocks. Is all it looks like to me. Well, you know, I'm entitled to my opinion. Well, I think that people need to realize that we're having part of the quickening is our totally changing technology. We're having such vast amounts of information that our view of life, the universe, and everything is changing quickly.
+It looks like a bunch of rocks. Is all it looks like to me.
+
+[00:26:02] Art Bell:  
+Well, yeah, but-
+
+[00:26:03] Caller 6:  
+Well, I'm entitled to my opinion. Well, I think that people need to realize that we're having part of the quickening is our totally changing technology. We're having such vast amounts of information that our view of life, the universe, and everything is changing quickly.
 
 [00:26:20] Art Bell:  
 Yes.
@@ -751,8 +775,14 @@ Yeah, that's what they say. Are you? Do we really believe they'll land on Mars? 
 [00:35:23] Art Bell:  
 Well, we did it before.
 
-[00:35:27] Caller 9 (Dorothy):  
-Yeah. So we're going to do it again, maybe. Okay. All right.
+[00:35:25] Caller 9 (Dorothy):  
+Yeah.
+
+[00:35:26] Art Bell:  
+So we're going to do it again. Maybe.
+
+[00:35:28] Caller 9 (Dorothy):  
+Okay. All right.
 
 [00:35:30] Art Bell:  
 All right. Thank you. Now, there's a lot that can go wrong. And now we have word again. I'll read the headline without going through the whole story. Dust storm menaces Mars probe landing site. This is an unusual, never before seen at this time of year, massive dust storm that could turn into a global event on Mars. Now, Pathfinder is not going to see much if it is enveloped in a dust storm, is it? First-time caller line, you're on the air.
@@ -1150,7 +1180,13 @@ In other words, I'm not saying that he will. It may come down on the fourth. It 
 Yeah, but the main reason that I called was earlier you spoke of something where you know looking at Venus because it's so bright, it sometimes will look like it's moving.
 
 [01:07:11] Art Bell:  
-Well, when it's low in the atmosphere, you're looking through a great deal of atmosphere. You know, when it's close to the horizon. Right. And there's something that occurs with your eyes when you stare straight at it, and it begins to look like it moves up and down and sideways and all over the place.
+Well, when it's low in the atmosphere, you're looking through a great deal of atmosphere. You know, when it's close to the horizon.
+
+[01:07:17] Caller 16 (Mike):  
+Right.
+
+[01:07:18] Art Bell:  
+And there's something that occurs with your eyes when you stare straight at it, and it begins to look like it moves up and down and sideways and all over the place.
 
 [01:07:28] Caller 16 (Mike):  
 Yeah, but one thing that if you're looking at something in the sky, you if you look when it's darker, you know if you're looking near sunset, yeah, I can see that. But if you're looking where you have a background of stars to compare it against, because recently I went to an observatory to look at Hale-Bopp, one of the last looks at it that we had here, and looking out on the horizon, you know, we're standing talking, waiting in line to get into this observatory, looked through this 40-inch telescope at Hale-Bopp, and we were looking out way off in the horizon, pretty low but way far out, and we saw this background of three stars moving very, very, very slowly against the background, and you could see that it was moving against the background. But the three stars were in relation to one another, moving you know, moving together, but changing against everything.
