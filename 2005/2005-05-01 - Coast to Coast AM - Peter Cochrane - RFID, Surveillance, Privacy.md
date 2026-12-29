@@ -1544,10 +1544,10 @@ Peter, is there any such thing as an unbreakable code?
 In principle, there is. We can use quantum cryptography to make codes that, in principle, cannot be cracked. But you then look at quantum computers, and well, perhaps. Yeah, I think it would be a brave man who would say that there are codes that cannot be cracked. I've never held that view. The what you can do is make them so complex that you need so much resource that it's virtually impossible, or for the moment, it's impossible.
 
 [02:42:35] Art Bell:  
-All right, West of the Rockies. You're on the air with Peter Cochrane.
+All right, West of the Rockies. You're on the air with Peter Cochrane. Hi.
 
 [02:42:39] Caller 15:  
-Hi. Yes, Art.
+Yes, Art?
 
 [02:42:40] Art Bell:  
 Yes.

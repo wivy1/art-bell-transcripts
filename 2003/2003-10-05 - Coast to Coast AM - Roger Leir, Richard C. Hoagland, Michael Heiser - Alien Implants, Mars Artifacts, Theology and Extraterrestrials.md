@@ -470,7 +470,13 @@ Oh, that's good. That's a good question because boy, that sticks it right home. 
 Yes, well, you know, the one that stood the hair on the back of my neck straight up was when Whitley and the surgeon who did the work on Whitley were on the program, and the surgeon said straight to me, Art, I got in there, I got near it with a scalpel, and I watched it move within his ear. The implant moved by itself to a place where I couldn't get it without doing damage.
 
 [00:39:01] Roger Leir:  
-Well, Art, the last case I did was a case of a lady who had an object in the arm that, when you touched it, it moved out of the way. And we went to remove it. Yeah. The surgeon that did it had to put a finger on either side to keep it in the surgical wound area.
+Well, Art, the last case I did was a case of a lady who had an object in the arm that, when you touched it, it moved out of the way. And when we went to remove it,
+
+[00:39:13] Art Bell:  
+Yeah.
+
+[00:39:13] Roger Leir:  
+The surgeon that did it had to put a finger on either side to keep it in the surgical wound area.
 
 [00:39:21] Art Bell:  
 Oh my! Really?
@@ -1091,7 +1097,13 @@ Science is prediction.
 Yeah, I guess.
 
 [01:08:23] Richard C. Hoagland:  
-You know, the way you figure this puzzle out, whether it's natural down there or was built, is by getting enough different images, at enough different lighting angles, in enough different wavelengths, to put together a coherent story. Now we've had to wait patiently, decade upon decade, for NASA to send missions, lose missions. Yes. You know, ignore missions, ignore Cydonia, claim they couldn't take. Remember when Malin was claiming he could never take a new picture because he couldn't find it?
+You know, the way you figure this puzzle out, whether it's natural down there or was built, is by getting enough different images, at enough different lighting angles, in enough different wavelengths, to put together a coherent story. Now we've had to wait patiently, decade upon decade, for NASA to send missions, lose missions.
+
+[01:08:44] Art Bell:  
+Yes.
+
+[01:08:44] Richard C. Hoagland:  
+You know, ignore missions, ignore Cydonia, claim they couldn't take. Remember when Malin was claiming he could never take a new picture because he couldn't find it?
 
 [01:08:53] Art Bell:  
 Yes.
@@ -1652,10 +1664,22 @@ Me too.
 Okay. But I think it's because again, I said how it's packaged, and let's divide that into points A and B. Part of the problem with the need for packaging, even bringing that up, is that people, in my estimation, have a superficial knowledge. Religious people have a superficial knowledge of theology and the Bible. I mean, they don't really read very far into it and actually think very broadly,
 
 [01:35:15] Art Bell:  
-But we're not talking about how well you wish they were educated. We have to talk about what they do know,
+But we're not talking about how well you wish they were educated.
+
+[01:35:19] Michael Heiser:  
+That's right.
+
+[01:35:19] Art Bell:  
+We have to talk about what they do know,
 
 [01:35:21] Michael Heiser:  
-Right? And that's point B, and that's why I do think that that Brookings does paint a realistic scenario. You bet. And what it's going to take is it's going to take, you know, the whole, the real crux of the issue for many people, and I'm going to put Christian, Muslim, Jew here into one category, and educated and non-educated into one category. The real crux of the issue is this issue of human origins. Now that question is actually separable from the question of is there intelligent extraterrestrial life. I mean, we tend to connect them, but there's no necessary logical connection.
+Right? And that's point B, and that's why I do think that that Brookings does paint a realistic scenario.
+
+[01:35:30] Art Bell:  
+You bet.
+
+[01:35:30] Michael Heiser:  
+And what it's going to take is it's going to take, you know, the whole, the real crux of the issue for many people, and I'm going to put Christian, Muslim, Jew here into one category, and educated and non-educated into one category. The real crux of the issue is this issue of human origins. Now that question is actually separable from the question of is there intelligent extraterrestrial life. I mean, we tend to connect them, but there's no necessary logical connection.
 
 [01:35:59] Richard C. Hoagland:  
 Well, let me interrupt.

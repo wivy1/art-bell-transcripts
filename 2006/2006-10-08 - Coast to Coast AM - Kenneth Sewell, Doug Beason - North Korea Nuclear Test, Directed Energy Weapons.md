@@ -118,7 +118,13 @@ Kenneth, hold tight. We're here at the bottom of the hour. North Korea has appar
 Southeast Asia in the news right now. North Korea apparently has detonated a nuclear device. Now, here's what we know: it probably occurred at about 01:36 Greenwich Mean Time. The intended magnitude was about 400 kilotons. Staying in the magnitude category, originally reported as about a 3.5 magnitude seismic event by the South Koreans, but USGS in Florida is reporting 4.2 initial magnitude. It will settle that out eventually. You know, the USGS locations will compare notes and they'll find depth and do a whole lot of research, which you can be damn sure U.S. intel is doing right now. U.S. intel cannot confirm the test, but all indications are that indeed a nuclear device was detonated. North Korea having a nuclear weapon, of course, is an incredible, just an absolutely awful development. We all knew that it might happen. Well, apparently it has happened. My guest rather, is Kenneth Sewell. He'll comment further about all of this in a moment. Japan, as you might imagine, calling it a grave threat. Kenneth Sewell is my guest. Kenneth has an awful lot of experience on board a U.S. nuclear submarine. Kenneth, welcome back. You said that if you were president, you would immediately begin to blockade North Korea. Now, a couple of things about that. One, North Korea, as you pointed out, is virtually starving to death now. Probably more than 3,000 people a month starve to death in North Korea on a regular basis. This country is desperate. A blockade of North Korea, cutting off virtually the only, with or without the permission of China, and one would imagine it could only occur with the permission of China. But I mean, cutting off what little they do get now from China would wouldn't that possibly push them over the edge and cause them to do something China or not?
 
 [00:23:24] Kenneth Sewell:  
-Well, if you remember during the Cuban Missile Crisis, we inspected all the ships going in and out of the island, and we let every ship through that was carrying food or normal commerce. We could do the same thing here. If the Chinese now, what this does, it bottles up the North Koreans. You know, there's another element to this that we haven't talked about. You know, Kim now has a new weapon to export. You know, we know that terrorists are actively seeking to obtain a nuclear weapon. We know that they've got, I believe, they call it a fatwa. They've got a permission from the religious leaders to use the nuclear weapon against the United States. North Korea needs money. They have money. Now the question is: Is Kim crazy enough to sell a bomb in a submarine to Al Qaeda? And what if Al Qaeda used that bomb against a U.S. city? What if they claimed responsibility for the attack? Who would we retaliate against? You know.
+Well, if you remember during the Cuban Missile Crisis, we inspected all the ships going in and out of the island, and we let every ship through that was carrying food or normal commerce.
+
+[00:23:35] Art Bell:  
+That's a good point.
+
+[00:23:35] Kenneth Sewell:  
+We could do the same thing here. If the Chinese now, what this does, it bottles up the North Koreans. You know, there's another element to this that we haven't talked about. You know, Kim now has a new weapon to export. You know, we know that terrorists are actively seeking to obtain a nuclear weapon. We know that they've got, I believe, they call it a fatwa. They've got a permission from the religious leaders to use the nuclear weapon against the United States. North Korea needs money. They have money. Now the question is: Is Kim crazy enough to sell a bomb in a submarine to Al Qaeda? And what if Al Qaeda used that bomb against a U.S. city? What if they claimed responsibility for the attack? Who would we retaliate against? You know.
 
 [00:24:15] Art Bell:  
 All right. Now I'm not a nuclear expert, Kenneth, but I do think that nuclear weapons have very specific signatures. In other words, if a nuclear weapon went off, for example, in Los Angeles or San Francisco or something, it would not be very long before we knew the origin of the manufacturer. Am I right or wrong?
@@ -347,7 +353,19 @@ Yeah, that's right. Which, and in fact, from what I've seen on the news services
 That they wanted. Yeah, I heard that. But again, that might make that we might have to wait on what they finally settle out on in terms of the magnitude of the geologic disruption that resulted. Is that fair?
 
 [00:56:16] Doug Beason:  
-Yes, absolutely. In fact, I just want to make it clear that you know tonight I'm actually being interviewed for my book on directed energy, and I'm not representing myself in an official capacity from being from Los Alamos. That I'm answering these questions as a private citizen. Yes. So again, you never want to upstage your boss. On it's called getting out in front of the headlights. You never want to do that.
+Yes, absolutely. In fact, I just want to make it clear that you know tonight I'm actually being interviewed for my book on directed energy, and I'm not representing myself in an official capacity from being from Los Alamos. That I'm answering these questions as a private citizen.
+
+[00:56:33] Art Bell:  
+Yes, I-
+
+[00:56:34] Doug Beason:  
+So-
+
+[00:56:35] Art Bell:  
+I can see that.
+
+[00:56:35] Doug Beason:  
+Again, you never want to upstage your boss. On it's called getting out in front of the headlights. You never want to do that.
 
 [00:56:40] Art Bell:  
 I really do understand. Believe me, and I'll try and be as gentle as I can.
@@ -705,7 +723,13 @@ Well, Brilliant Pebbles, except it's not being launched from space to intercept 
 Doctor, maybe you can answer this, but probably not. You're into lasers, so this is a laser-like question. It was not, but a few days ago that there were rumblings of a story, doctor, that the Chinese had blinded, or attempted to blind. We have no way of knowing without being privy to the kind of intelligence you probably have. Some of our best spy satellites. Now, it seems like interesting timing that the Chinese would, if they did, try to blind our satellites a few days prior to a North Korean nuclear test. Now, do you know offhand whether they actually did attempt that? Whether it was successful? Whether that's something in the world of lasers that you can talk about, or whether you'd just rather go on to whatever the next subject is?
 
 [01:53:10] Doug Beason:  
-Yeah, I'd rather go on, but you know, but when you say that, people always assume that you know they do, yeah. I would be very disturbed if something like that happened. But you know, first I would be very tough. We have a, of course, there are a lot of you know satellites in orbit, and you know what you can attribute to one country is always a matter of speculation and you know debate as well. But I think especially from the reaction that I've been seeing from the news tonight that the Chinese have that they were pretty upset about these tests that the North Korean have conducted.
+Yeah, I'd rather go on, but you know, but when you say that, people always assume that, you know, that you know something.
+
+[01:53:17] Art Bell:  
+They do.
+
+[01:53:18] Doug Beason:  
+Yeah. I would be very disturbed if something like that happened. But you know, first I would be very tough. We have a, of course, there are a lot of you know satellites in orbit, and you know what you can attribute to one country is always a matter of speculation and you know debate as well. But I think especially from the reaction that I've been seeing from the news tonight that the Chinese have that they were pretty upset about these tests that the North Korean have conducted.
 
 [01:53:58] Art Bell:  
 Boy, I hope so.

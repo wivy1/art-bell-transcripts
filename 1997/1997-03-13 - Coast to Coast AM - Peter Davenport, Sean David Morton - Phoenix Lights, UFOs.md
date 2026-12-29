@@ -1059,7 +1059,13 @@ If you can,
 Does it have to happen?
 
 [01:40:42] Sean David Morton:  
-Does it have to happen? Yeah. No. Might it happen? This is how I once again how I view history is that it's sort of like a massive college, and the college is that everybody comes in for their classes. And let's say we all meet up in freshman orientation, and we go off, and you become a radio announcer, and I become a writer, and you know we do all these different things, but we then have to meet back in the classes that are required. We have to take Spanish or English or a science or mathematics, and so there are certain classes that humanity signs up to take, and we can either create these classes in such a way where we incarnate for a very specific reason,
+Does it have to happen?
+
+[01:40:43] Art Bell:  
+Yeah.
+
+[01:40:43] Sean David Morton:  
+No. Might it happen? This is how I once again how I view history is that it's sort of like a massive college, and the college is that everybody comes in for their classes. And let's say we all meet up in freshman orientation, and we go off, and you become a radio announcer, and I become a writer, and you know we do all these different things, but we then have to meet back in the classes that are required. We have to take Spanish or English or a science or mathematics, and so there are certain classes that humanity signs up to take, and we can either create these classes in such a way where we incarnate for a very specific reason,
 
 [01:41:20] Art Bell:  
 Right?

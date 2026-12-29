@@ -902,7 +902,7 @@ And again, if somebody wants to remote view in order to well, frankly, make a lo
 They're going to have to go through the advanced workshop for that, or practice for at least I would say six months before they really get good enough to be able to tackle those kinds of situations. However, that's the kind of thing that we're doing in terms of my team. But if they want to win the daily three lottery, those skills are fairly easy. In fact, two of my students who won the Texas State Lottery twice produced a DVD on winning the lottery too. So it's not that's not that difficult.
 
 [01:55:29] Art Bell:  
-No kidding. And again, you've got winning lottery tickets posted, and you're just about to post the results of the Las Vegas betting on your website as well.
+No kidding. And again, you've got winning lottery tickets posted, and you're just about to post the results of the Las Vegas betting on your website as well, right?
 
 [01:55:37] Edward A. Dames:  
 Oh, yeah, we're about to post oh anywhere from twenty to seventy thousand worth, and we'll keep putting them up there just to rub it in. I mean, excuse me, just to demonstrate that. I mean, this is a big thing after 22 years. We had some big breakthroughs lately. All of a sudden, I'm glad I didn't retire.

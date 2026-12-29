@@ -2780,10 +2780,10 @@ Sure.
 You know, for those of us who are in the system, the difficulty with cultivating a new identity is the social security number, and short of reading the obits, you offer any tips on ways to get around that for someone who's not interested in leaving the country would want to stay in the United States? How easy is it to trace down the Social Security number by that number alone, and what are some ways around that other than assuming a deceased person's identity?
 
 [02:24:24] Edmund Pankau:  
-The thing is, your Social Security number is going to be traceable through everything you do that's ever gets reported to a credit bureau. If you buy a car, if you get an insurance policy, if you have a credit card, that all gets reported. The only way around that is to do as Ted Kaczynski does and just limit to the point he did your transactions that get reported to a credit bureau. The only other thing around that is to create a full new identity, and it's not illegal to have another identity. It's just illegal to use it for improper purposes. So you know, you it's something that you've got to decide what you want.
+The thing is, your Social Security number is going to be traceable through everything you do that's ever gets reported to a credit bureau. If you buy a car, if you get an insurance policy, if you have a credit card, that all gets reported. The only way around that is to do as Ted Kaczynski does and just limit to the point he did your transactions that get reported to a credit bureau. The only other thing around that is to create a full new identity, and it's not illegal to have another identity. It's just illegal to use it for improper purposes. So you know, you- it's something that you've got to sit and decide what you want.
 
-[02:25:07] Art Bell:  
-Excuse me, let me stop you. It is not illegal to have another identity. It's just illegal to use it for nefarious purpose.
+[02:25:05] Art Bell:  
+Is that- is that- now wait a minute. Excuse me, let me stop you. It is not illegal to have another identity. It's just illegal to use it for nefarious purpose.
 
 [02:25:16] Edmund Pankau:  
 Right. All these movie stars-that's not their real name. They go and file an assumed name and have a whole new identity.

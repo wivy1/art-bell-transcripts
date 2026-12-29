@@ -50,7 +50,19 @@ Well, my feeling on it is that the people that experience this have allowed the 
 Oh, I see. So you're saying that people who are stressed, people who are weakened, are more available for invasion,
 
 [00:11:16] Dr. Incognita:  
-Exactly. A person who's able to handle stress well, basically have a positive nature. We all get negative facets that hit us, but if you can learn how to let it go, ground it, then you're going to remain more healthy than someone who just gets absorbed in grief or anger or resentment.
+Exactly. A person who's able to handle stress well, basically have a positive nature. We all get negative facets that hit us, but if you can learn how to let it go, ground it, then you're going to remain more healthy than someone who just gets absorbed in grief
+
+[00:11:32] Art Bell:  
+Sure.
+
+[00:11:32] Dr. Incognita:  
+or anger
+
+[00:11:33] Art Bell:  
+Sure.
+
+[00:11:33] Dr. Incognita:  
+or resentment.
 
 [00:11:34] Art Bell:  
 Sure. All right. Well, what about this lady who wrote me the email? I mean, she was saying, "Look, I'll bet you that a good, healthy percentage, if not most of the responses you got were negative," and they were, but not by much. Fully half of them were from people who were saying, 'You know, it wasn't bad.' So they're not all negative, and you were sort of drawing connotation there, where the weak is taken over by somebody who attacks them. But I guess in some cases it's not necessarily unwelcome or whatever.
@@ -1817,7 +1829,19 @@ I'm just fine.
 Welcome to the program.
 
 [02:26:48] Caller 15:  
-Thank you very much. I'm a first-time caller. My father and I both listen to your show a lot, and we listen to George. And the reason I'm calling is, back in the '70s, I was about during the gas shortage. I was about 16, 17 years old, and my stepfather he owns some oil wells in West Virginia, and the government at that time and the company-I'm not going to mention it-the oil company that he was selling oil to-they subsidized him at that time to quit pumping oil. And also, I don't know if Richard knows much about that, but also they do the same thing with crops up here in Ohio. They subsidize farmers not to grow corn and that type of thing. Yeah, I know. I know that for a fact too.
+Thank you very much. I'm a first-time caller. My father and I both listen to your show a lot, and we listen to George. And the reason I'm calling is, back in the '70s, I was about during the gas shortage. I was about 16, 17 years old, and my stepfather he owns some oil wells in West Virginia, and the government at that time and the company-I'm not going to mention it-the oil company that he was selling oil to-they subsidized him at that time to quit pumping oil. And also, I don't know if Richard knows much about that, but also they do the same thing with crops up here in Ohio. They subsidize farmers not to grow corn
+
+[02:27:29] Art Bell:  
+Hmm.
+
+[02:27:30] Caller 15:  
+and that type of thing.
+
+[02:27:33] Art Bell:  
+Yes.
+
+[02:27:33] Caller 15:  
+I know. I know that for a fact too. Also-
 
 [02:27:35] Art Bell:  
 Okay, well that's right, Richard. Do you want to comment on that?

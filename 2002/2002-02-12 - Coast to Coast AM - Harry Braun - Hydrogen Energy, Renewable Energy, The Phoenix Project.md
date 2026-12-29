@@ -1159,7 +1159,7 @@ Well, it's a good question. It's a very relatively simple device. In fact, when 
 Right.
 
 [01:14:33] Harry Braun:  
-The fuel cell does the exact opposite reaction. In other words, you now have the gaseous hydrogen and oxygen. You bring them together, and you form electricity and water. So it's and there are devices that do the same function.
+The fuel cell does the exact opposite reaction. In other words, you now have the gaseous hydrogen and oxygen. You bring them together, and you form electricity and water. So it's and there are devices that do the same function both ways.
 
 [01:14:48] Art Bell:  
 Can you make hydrogen at home?

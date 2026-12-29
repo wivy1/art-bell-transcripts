@@ -224,7 +224,7 @@ No, and I would give the address to anybody who wants to get And it's you know i
 The next problem is for somebody out there who's been diagnosed. If they're in the middle of chemo or radiation, what can they do?
 
 [00:12:15] Kathy Keeton:  
-Hydrazine works rather well with radiation. It potentiates it. You just need less of it.
+Hydrazine works rather well with radiation. It perpetuates it. You just need less of it.
 
 [00:12:21] Art Bell:  
 What about finding a doctor?

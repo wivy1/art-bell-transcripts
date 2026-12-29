@@ -875,7 +875,13 @@ Like behind a tree with my little army men and my cars.
 Oh yes, I played with army men.
 
 [00:32:09] Caller 5 (Bob):  
-And this guy shows up and he's like dressed all in white. It's almost like a uniform, and he had gray hair, almost white. Yes. And I kind of recognized him at the after the conversation, and I think it was me. But he asked me a lot of questions. Yeah, he knew everything.
+And this guy shows up and he's like dressed all in white. It's almost like a uniform, and he had gray hair, almost white.
+
+[00:32:19] Art Bell:  
+Yes.
+
+[00:32:19] Caller 5 (Bob):  
+And I kind of recognized him at the after the conversation, and I think it was me. But he asked me a lot of questions. Yeah, he knew everything.
 
 [00:32:33] Art Bell:  
 Oh, that's really intriguing. So, in other words, your older self from the future or a future came and met you.
@@ -1169,10 +1175,22 @@ Bingo. Okay, I had a feeling it was going to be that.
 Well, actually, believe it or not, that's probably not the most important element. It's actually it's important. We found out from a stability standpoint, it's important. But then we use an injector system that establishes what I'll just say is a necessary core environment, and that's the key element there is the injection of a gas reagent. The third step is that we use a high-energy laser array to introduce and then to induce and then modulate the field. And this is, I guess, I'll say for some of the scientists out there, this is similar, not identical, but similar to what's done in high-energy plasma physics.
 
 [00:51:13] Art Bell:  
-Well, let me tell you what's blowing me away about this. All right. Certainly. I don't know whether you are familiar with the story of the Philadelphia Experiment.
+Well, let me tell you what's blowing me away about this. All right.
+
+[00:51:16] David Anderson:  
+Certainly.
+
+[00:51:16] Art Bell:  
+I don't know whether you are familiar with the story of the Philadelphia Experiment.
 
 [00:51:21] David Anderson:  
-Of course, I am. Absolutely. I share the same passion with you.
+Of course, I am. Absolutely.
+
+[00:51:23] Art Bell:  
+All right.
+
+[00:51:23] David Anderson:  
+I share the same passion with you.
 
 [00:51:24] Art Bell:  
 Okay. Well, I've interviewed a number of people who claim involvement in that, and the technical description that they gave, Doctor, of the equipment that was used in that experiment, which really was a radar evasion experiment more than it was time travel or invisibility or anything like that. I but they used rotating fields, magnetic fields, and RF as well. Rotating RF fields. I'm trying to remember the exact configuration and power amounts. But are you familiar with the story vaguely?
@@ -1556,7 +1574,13 @@ Maybe so, but coming back to your hardware, if you put a clock in a time warp fi
 I don't believe in cause and effect or cause and consequence or whatever you want to say. I believe that cause and effect is dead. I think that our world and the science of mathematics and physics now show that time travel to the future, time travel to the past, or time control technology is all real science. I think this notion of cause and effect is more along the lines of a paradox. It's like, for instance, it's nonsense to suggest that a moving object shrinks and gets heavier, or it's nonsense to suggest that a astronaut who travels to a distant star and returns will be younger than her twin brother she left behind. But it's not science fiction; it's science facts. And I think what we see here, Art, is really these are sometimes what we call paradoxes. But I think these paradoxes are places where our rational minds really bump into their own limitations.
 
 [01:27:15] Art Bell:  
-Well, I wouldn't see a paradox involved in, for example, an astronaut, as you point out, traveling, coming back, and relatively not having aged. Don't see a paradox there. Correct. But in creating a field, a time warp field, as you have done, I do see a potential paradox or effect of some kind. In other words, here we've got something rushing as you bring it back from the future or the past back into the present again.
+Well, I wouldn't see a paradox involved in, for example, an astronaut, as you point out, traveling, coming back, and relatively not having aged. Don't see a paradox there.
+
+[01:27:27] David Anderson:  
+Correct.
+
+[01:27:27] Art Bell:  
+But in creating a field, a time warp field, as you have done, I do see a potential paradox or effect of some kind. In other words, here we've got something rushing as you bring it back from the future or the past back into the present again.
 
 [01:27:45] David Anderson:  
 Yes.
@@ -1595,7 +1619,13 @@ Very heavy gravity.
 As in heavy gravity. Black hole, edge of black hole type gravity, right?
 
 [01:29:47] David Anderson:  
-Not quite, not quite, not quite that magnitude. No, very close. Yes. And Frank Tipler took Kurt Gödel's work and he expanded greatly on it. Even he published a number of papers on what's called the Tipler cylinder or the rotating cylinder, and it talks about a hypothetical cylinder, you could large, infinitely long cylinder you could build in space, heavy enough mass. You rotate it, you could actually fly a ship along a specific path and go back into the past. And, Art, what's most exciting about this, I'd encourage your listeners to read about it, is it is the first proof that shows that travel to the past does not violate the laws of math and physics.
+Not quite, not quite, not quite that magnitude.
+
+[01:29:50] Art Bell:  
+No?
+
+[01:29:50] David Anderson:  
+But very close. Yes. And Frank Tipler took Kurt Gödel's work and he expanded greatly on it. Even he published a number of papers on what's called the Tipler cylinder or the rotating cylinder, and it talks about a hypothetical cylinder, you could large, infinitely long cylinder you could build in space, heavy enough mass. You rotate it, you could actually fly a ship along a specific path and go back into the past. And, Art, what's most exciting about this, I'd encourage your listeners to read about it, is it is the first proof that shows that travel to the past does not violate the laws of math and physics.
 
 [01:30:24] Art Bell:  
 Well, that would be like Star Trek. In other words, they travel in essence hyperdimensional space along a specific path and achieved time travel to the past.
@@ -2312,7 +2342,13 @@ Jason, you're going to have to yell at us a little. You're not too loud.
 Okay. Hi, Art. My question for Dr. Anderson is: With your time alteration experiments, have you ever attempted these experiments with the clock mechanism shielded in, like a metal ball, something that would completely isolate it from the electromagnetic field that you're generating, but still placing it within the boundary layer? And would you have any measurable time dilation effects under those conditions?
 
 [02:23:22] David Anderson:  
-The answer to that question is absolutely yes. We have. We've used a number of different materials with a lot of different, I guess I'll say, characteristics with different permeability and permittivity, from metals to synthetics and other things. And we have seen no effect as a result of having a clock inside a shield, which was interesting to us. We weren't sure exactly what to expect. And we finally got the field size larger. Sure. We were able to run those experiments, and we have not seen any detriment to having everything within that within this shell of the boundary layer is affected to the time rate divergence.
+The answer to that question is absolutely yes. We have. We've used a number of different materials with a lot of different, I guess I'll say, characteristics with different permeability and permittivity, from metals to synthetics and other things. And we have seen no effect as a result of having a clock inside a shield, which was interesting to us. We weren't sure exactly what to expect. And we finally got the field size larger.
+
+[02:23:47] Art Bell:  
+Sure.
+
+[02:23:48] David Anderson:  
+We were able to run those experiments, and we have not seen any detriment to having everything within that within this shell of the boundary layer is affected to the time rate divergence.
 
 [02:23:59] Art Bell:  
 So in other words, the shield and the clock itself would be equally affected.

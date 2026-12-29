@@ -174,7 +174,13 @@ And actually, Joe, I made a mistake. I'm sorry. I shouldn't have broadened it to
 Yes, they did. Well, again, I think you have to go back. You have to understand history. Their markets were very strong in the '80s. First, we had housing top out in 1989, and then their stock market followed in 1990. We followed very similarly here in the United States. We had housing top out in 2006, and then the stock market follow in 2007. But I think when you take a look at the comparisons, the Japanese government, as you know, Art, has pumped trillions of Japanese yen into the economy, and they have yet to be able to revitalize the markets. At the peak in 1990 we had the Nikkei market at 38,000. It's currently less than 10,000, and they have yet to have the banks write off all the bad loans, and we have yet to see a meaningful recovery in real estate. So I tend to believe that the U.S. will follow very closely to what took place in Japan over 20 years ago.
 
 [00:31:07] Art Bell:  
-Okay, back to the U.S. right now. Okay. The residential crisis, the housing market, the residential aspect of it, is kind of what I don't know tipped everything over. And I've been hearing for a long time that the commercial real estate market is the shoe yet to fall.
+Okay, back to the U.S. right now.
+
+[00:31:09] Joseph Meyer:  
+Okay.
+
+[00:31:09] Art Bell:  
+Um, the, the residential crisis, the housing market, the residential aspect of it, is kind of what I don't know tipped everything over. And I've been hearing for a long time that the commercial real estate market is the shoe yet to fall.
 
 [00:31:28] Joseph Meyer:  
 You're absolutely right.
@@ -961,7 +967,13 @@ That's true.
 I get a lot of faxes, particularly after we do a show, of very dedicated, serious, honest folks trying to convert me.
 
 [01:42:37] Art Bell (recording):  
-Well, of course. Okay. Why do you two think the Brookings Institution concluded that it would be basically a social disaster if ET, if contact was made, if it was imminent, if it was
+Well, of course.
+
+[01:42:38] Richard C. Hoagland (recording):  
+Okay?
+
+[01:42:38] Art Bell (recording):  
+Why do you two think the Brookings Institution concluded that it would be basically a social disaster if ET, if contact was made, if it was imminent, if it was
 
 [01:42:51] Michael Heiser (recording):  
 It was 40 years ago.

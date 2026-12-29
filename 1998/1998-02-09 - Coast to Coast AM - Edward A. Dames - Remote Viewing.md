@@ -863,10 +863,16 @@ Okay.
 Otherwise, we would have done it for the National Security Agency, who was very interested in numbers and codes.
 
 [01:29:56] Art Bell:  
-Sure, they were. Wildcard line. You're on the air with Major Ed Dames.
+Sure, they were. Wildcard line. You're on the air with Major Ed Dames. Good morning.
 
 [01:29:59] Caller 4 (Kathy):  
-Good morning, Art. This is Kathy in Reno. Yes, Mr. Dames, it's an honor to speak to you.
+Good morning, Art. This is Kathy in Reno.
+
+[01:30:03] Art Bell:  
+Yes.
+
+[01:30:04] Caller 4 (Kathy):  
+Mr. Dames, it's an honor to speak to you.
 
 [01:30:07] Ed Dames:  
 Pleasure.
@@ -1142,7 +1148,13 @@ It's transcendental, all right. Know that your our bodies are gone because we di
 Okay, east of the Rockies, you're on the air with Major Ed Dames. Hello.
 
 [01:47:26] Caller 8 (Aaron):  
-Hi. Hi. This is Aaron from Edinboro, Pennsylvania.
+Hi.
+
+[01:47:27] Art Bell:  
+Hi.
+
+[01:47:28] Caller 8 (Aaron):  
+This is Aaron from Edinboro, Pennsylvania.
 
 [01:47:30] Art Bell:  
 Hi, Aaron.

@@ -862,7 +862,13 @@ Okay, so kid behind me, he puts the seat up. I don't know this, and I sit down. 
 Oh, I bet it did.
 
 [00:47:09] Caller 13 (Bob):  
-But I didn't want the kid to know it. Oh. I didn't want to give him the satisfaction of knowing. So I just put the seat down, sat down, and the pain got so bad, I put my head down on the desk and passed out. Next thing I knew, I came to. Could have been maybe 5, 10 minutes later. I think it was 10 minutes later.
+But I didn't want the kid to know it.
+
+[00:47:10] Art Bell:  
+Oh. Oh.
+
+[00:47:11] Caller 13 (Bob):  
+I didn't want to give him the satisfaction of knowing. So I just put the seat down, sat down, and the pain got so bad, I put my head down on the desk and passed out. Next thing I knew, I came to. Could have been maybe 5, 10 minutes later. I think it was 10 minutes later.
 
 [00:47:26] Art Bell:  
 Yes.
@@ -1030,7 +1036,19 @@ So he came home from work and his wife wasn't around.
 Wasn't there?
 
 [00:52:08] Caller 17 (Nita):  
-And the door was open. Mm. The car was gone. Mm. And it, her purse was gone.
+And the door was open.
+
+[00:52:09] Art Bell:  
+Mm.
+
+[00:52:10] Caller 17 (Nita):  
+The car was gone.
+
+[00:52:11] Art Bell:  
+Mm.
+
+[00:52:12] Caller 17 (Nita):  
+And it, her purse was gone.
 
 [00:52:13] Art Bell:  
 Mm. Well, he would presume she was out.
@@ -2620,7 +2638,19 @@ Oh, it's great. I'm so. My name is Tom. I'm from New Jersey.
 Yes, Tom.
 
 [01:42:55] Caller 54 (Tom):  
-All right. Here's a story. So it's placed out here, and what happened was very eccentric, get a loner man out here in Piscataway, New Jersey. What he did was he was a strange man. Nobody by. He died in the year 1963. And when that happened, he had no family to, I guess, give away his stuff to, or in any kind of will of that nature. So his local parish or priest of that nature went over and checked out the house to, I guess, account for some of the things that he may have had. I guess to help them see if they could find some heirs to the whatever fortune. I apologize. Yes. Whatever fortune he might have, so they're going through all the stuff and they find that this guy pretty much lived like a pig, and there was you know stuff all over the place, and he seemed to have a fixation with paper, where he put paper and closed paper and this paper and there. But in between some of the paper, they found money, lots of money. They found, and it actually added up to about a half a million dollars.
+All right. Here's a story. So it's placed out here, and what happened was very eccentric, get a loner man out here in Piscataway, New Jersey. What he did was he was a strange man. Nobody by. He died in the year 1963. And when that happened, he had no family to, I guess, give away his stuff to, or in any kind of will of that nature. So his local parish or priest of that nature went over and checked out the house to, I guess, account for some of the things that he may have had. I guess to help them see if they could find some heirs to the whatever-
+
+[01:43:36] Art Bell:  
+Whatever it was.
+
+[01:43:36] Caller 54 (Tom):  
+Whatever, whatever fortune. I apologize.
+
+[01:43:39] Art Bell:  
+Yes, go ahead.
+
+[01:43:40] Caller 54 (Tom):  
+Whatever fortune he might have, so they're going through all the stuff and they find that this guy pretty much lived like a pig, and there was you know stuff all over the place, and he seemed to have a fixation with paper, where he put paper and closed paper and this paper and there. But in between some of the paper, they found money, lots of money. They found, and it actually added up to about a half a million dollars.
 
 [01:44:04] Art Bell:  
 Oh my.
@@ -4954,7 +4984,13 @@ And that's the story I call, "You think you're having a bad day?"
 All right. We are going to submit this to a jury. I am very, very curious what our jury will have to say about this. East of the Rockies, you are on the air. You've heard the man in the wetsuit, with every bone in his body just about broken and dead, lying on the forest floor. What do you say, truth or trash?
 
 [03:04:23] Caller 92:  
-Well, I've seen those helicopters do their thing. Uh-huh. Well, I'd say it's true.
+Well, I've seen those helicopters do their thing.
+
+[03:04:26] Art Bell:  
+Uh-huh.
+
+[03:04:27] Caller 92:  
+Well, I'd say it's true.
 
 [03:04:31] Art Bell:  
 True. Got you. All right, that's one for true. And wildcard line, you're on the air. What do you say about the fellow dumped apparently out of a helicopter onto the forest floor?
@@ -5812,7 +5848,13 @@ Yeah.
 And so you're telling me that they were so freaked out about this, they didn't want the press to know. They made you sign a statement saying you wouldn't tell the press.
 
 [03:34:00] Caller 103 (John):  
-Right. That's absolutely right. Why don't I break this? I did call the Nuclear Regulatory Commission, and two years later, they woke up a guy in one of the online reactors control rooms by tapping him on the shoulder to wake him up.
+Right. That's absolutely right. But I did call-
+
+[03:34:03] Art Bell:  
+Well, I don't know how to break this to you.
+
+[03:34:03] Caller 103 (John):  
+I did call the Nuclear Regulatory Commission, and two years later, they woke up a guy in one of the online reactors control rooms by tapping him on the shoulder to wake him up.
 
 [03:34:14] Art Bell:  
 Oh, that's really what I wanted to hear to begin my weekend. You know, it really makes one wonder: Are they telling us the truth about things? Probably not.

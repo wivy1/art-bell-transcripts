@@ -1379,10 +1379,16 @@ Yeah. Yeah. All right. Well, if we may, let us return because I want to understa
 At least two and a half miles.
 
 [02:15:20] Art Bell:  
-Two and a half miles. Right.
+Two and a half miles.
 
 [02:15:20] Jaime Shandera:  
-Now here's what a very interesting thing happens here. If you take the MJ12 documents and you look at the statements being made in there, and they reference the Roswell crash. Right. And they say that bodies were found and the wreckage was found. That bodies had apparently ejected from the craft.
+Right. Now here's what a very interesting thing happens here. If you take the MJ12 documents and you look at the statements being made in there, and they reference the Roswell crash.
+
+[02:15:29] Art Bell:  
+Right.
+
+[02:15:29] Jaime Shandera:  
+And they say that bodies were found and the wreckage was found. That bodies had apparently ejected from the craft.
 
 [02:15:35] Art Bell:  
 Right.
@@ -1691,19 +1697,19 @@ Hello, Art.
 Yes, sir. Where are you?
 
 [02:36:40] Caller 4 (Mike):  
-This is Mike from Maui. Maui, Hawaii.
+This is Mike from Maui.
 
-[02:36:43] Art Bell:  
-All right. Yes.
+[02:36:42] Art Bell:  
+Maui, Hawaii. All right.
 
-[02:36:44] Caller 4 (Mike):  
-And how are you again?
+[02:36:43] Caller 4 (Mike):  
+Yes. And how are you again?
 
 [02:36:45] Art Bell:  
-Fine, great.
+Fine.
 
-[02:36:46] Caller 4 (Mike):  
-Thank you for your wonderful guest, Mister Shandera. Shandera, let me say it correctly. Shandera. Well, I want to disrespect him. Is that correct? Shandera. Shandera. Thank you. You know, I am very excited to hear someone of your nature come on and recite a lot of documents, drop a lot of names. The thing that upsets me, and it isn't what you're doing, is the fact that the people that you're referring to aren't as brave as you. I know Art works as hard as anybody is, including a coach of a winning NFL team just to get to playoffs, and that's not an easy feat. Art probably times ten that. And what I appreciate is the fact that we can get it this far. What I question, though, is with all the accuracy-or should I say alleged accuracy-of a lot of people that have worked in the NASA and the research of aerospace. Why is it that the documents are always available, whether they're accurate or not? But it just seems so difficult to get them to just come on the air, whether it be your show, Art, or anybody else's show, or just plain old network television. And I think that that draws a lot of funds, including advertising, which makes it lucrative for these people. Which that is why they're in the business-television networks and radio networks. And I just think it's a shame that people like Mr. Shandera and others, including Richard Hoagland and other folks of that nature. Even through such a fantastic show and a venue that you've used, we just somehow, and I think it sheds a lot of curiosity on the validity of what they're trying to say. I believe in what I have learned in your show, give or take a few oddities. And but I think the proof is in the pudding, and the pudding is not being shown. We're just getting words.
+[02:36:45] Caller 4 (Mike):  
+Great. Thank you for your wonderful guest, Mister Shandera. Shandera, let me say it correctly. Shandera. Well, I want to disrespect him. Is that correct? Shandera. Shandera. Thank you. You know, I am very excited to hear someone of your nature come on and recite a lot of documents, drop a lot of names. The thing that upsets me, and it isn't what you're doing, is the fact that the people that you're referring to aren't as brave as you. I know Art works as hard as anybody is, including a coach of a winning NFL team just to get to playoffs, and that's not an easy feat. Art probably times ten that. And what I appreciate is the fact that we can get it this far. What I question, though, is with all the accuracy-or should I say alleged accuracy-of a lot of people that have worked in the NASA and the research of aerospace. Why is it that the documents are always available, whether they're accurate or not? But it just seems so difficult to get them to just come on the air, whether it be your show, Art, or anybody else's show, or just plain old network television. And I think that that draws a lot of funds, including advertising, which makes it lucrative for these people. Which that is why they're in the business-television networks and radio networks. And I just think it's a shame that people like Mr. Shandera and others, including Richard Hoagland and other folks of that nature. Even through such a fantastic show and a venue that you've used, we just somehow, and I think it sheds a lot of curiosity on the validity of what they're trying to say. I believe in what I have learned in your show, give or take a few oddities. And but I think the proof is in the pudding, and the pudding is not being shown. We're just getting words.
 
 [02:38:40] Art Bell:  
 Well, the answer is the answer to your question is that a lot of people of the caliber that you're talking about are scared to come forward, and they have good reason to be scared to come forward. Jaime gave us a very good example of that a few moments ago. A man who developed film wouldn't even talk about what was on it. Said it related to that thing in Roswell, and had a gun put to his head. And to this day, will not talk. A lot. Are there a lot of people? Do you think, Jaime, in that category?
@@ -2081,10 +2087,10 @@ Well, they have all sorts of security in place in that area. Believe me, you can
 Oh, absolutely, absolutely.
 
 [03:11:57] Art Bell:  
-First-time caller line, you're on the air with Jaime-
+First-time caller line, you're on the air with Jaime Shandera. Hi.
 
 [03:12:00] Caller 11:  
-Hi. Yeah, let me turn my radio down.
+Yeah, let me turn my radio down.
 
 [03:12:02] Art Bell:  
 Yes.

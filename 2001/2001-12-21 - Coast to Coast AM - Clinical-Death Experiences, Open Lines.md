@@ -2180,8 +2180,20 @@ Yeah, well.
 [03:13:21] Caller 22 (Stephen):  
 Yeah, they said that it was good for us because we were making money off of the crop that we were growing.
 
-[03:13:27] Art Bell:  
-But yeah, I'm familiar with those sorts of is that they're usually as short sighted as the nose of the writer that's authored it. Anyway, your ghost story?
+[03:13:26] Art Bell:  
+Mm.
+
+[03:13:27] Caller 22 (Stephen):  
+But-
+
+[03:13:28] Art Bell:  
+Yeah, I'm familiar with those sorts of stories.
+
+[03:13:30] Caller 22 (Stephen):  
+My, um, my ghost story is, uh-
+
+[03:13:33] Art Bell:  
+And they're usually as short sighted as the nose of the writer that authored it. Anyway, your ghost story?
 
 [03:13:40] Caller 22 (Stephen):  
 Oh yeah. Well, I lived with my grandmother until I was seven, and she died. And I was in the funeral home, and I was sitting there looking at her, and she sat up in you know in her casket. She sat up and turned and looked at me. Why? And then someone started talking to me, and when I looked back, she was laying back down.

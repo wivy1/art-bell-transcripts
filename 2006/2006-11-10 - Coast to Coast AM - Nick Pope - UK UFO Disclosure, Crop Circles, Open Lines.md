@@ -350,7 +350,7 @@ That I can. That that I can do.
 Proceed.
 
 [00:52:08] Caller 4 (Maitreya):  
-All right. Well, I'm trying to make it as simple as I can. I mean, the whole world wants one simple answer for everything, and I'm
+All right. Well, I'm trying to make it as simple as I can. I mean, the whole world wants one simple answer for everything, and I mean, unfortunately -
 
 [00:52:17] Art Bell:  
 Okay. So out with it.
@@ -1371,7 +1371,25 @@ I'd like to make a comment to he thou dubbed warmonger, and yes, he said that th
 Well, the United States, the United States, 1912, sir. The United States military, if it decided to use all of its force, is clearly undefeatable.
 
 [02:28:55] Caller 14 (Alan):  
-Oh yeah, the U.S. used all of their force now to stomp Canada, no problem. But the fact is that we've already done it. Anyways, that's not what I'm calling in tonight. I don't want to do any of the war stuff. We see much of it in the news anyway. So what I'd like to call about is tomorrow, and a possible way to send a message to whatever is using 11:11 to send us messages. Tomorrow, I don't know if you for Veterans Day, but here in Canada we have Remembrance Day, and I know it's on the same day at 11 o'clock we hold a moment of silence for the fallen. My idea is to push that moment of silence back to 11:11, because
+Oh yeah, the U.S. used all of their force now to stomp Canada, no problem. But the fact is that we've already done it. Anyways, that's not what I'm calling in tonight. I don't want to -
+
+[02:29:03] Art Bell:  
+All right.
+
+[02:29:04] Caller 14 (Alan):  
+Do any of the war stuff.
+
+[02:29:05] Art Bell:  
+Okay.
+
+[02:29:05] Caller 14 (Alan):  
+We see too much of it in the news anyway. So what I'd like to call about -
+
+[02:29:07] Art Bell:  
+All right.
+
+[02:29:08] Caller 14 (Alan):  
+Is tomorrow, and a possible way to send a message to whatever is using 11:11 to send us messages. Tomorrow, I don't know if you for Veterans Day, but here in Canada we have Remembrance Day, and I know it's on the same day at 11 o'clock we hold a moment of silence for the fallen. My idea is to push that moment of silence back to 11:11, because
 
 [02:29:29] Art Bell:  
 Why? Let me push you back a little bit and ask you why you think 11:11, the numbers 11:11, are sending us a message.

@@ -1193,13 +1193,13 @@ And there was, I don't want to say demonic, but that's kind of what it was. I me
 You got to remember, Art, Brendan is the skeptic. He tells you, he'll tell you, he'll tell all of your millions of listeners that you know that he doesn't feel a thing. But as somebody that's empathic and somebody that that works with him all the time, he feels things regularly. This was a very dark house. Still is a very dark house. This family, this poor family, I'm reluctant to even talk about it, has been chased to three different homes over the past 10 years, and whatever this thing is, keeps following them. And we, it's we're still investigating this as we're talking to you now. An investigation is ongoing with this poor family.
 
 [01:29:17] Art Bell:  
-Did they invite you specifically?
+Did they, uh, did they invite you specifically to-
 
 [01:29:21] Jimmy Chunga:  
 Oh yeah, they did.
 
 [01:29:21] Brendan Cook:  
-They didn't even invite us. They begged.
+They didn't even invite us. They begged us.
 
 [01:29:23] Jimmy Chunga:  
 They begged. And we kept telling them no, and they wouldn't let up because you know typically you know what we tell people is that when you're dealing with something that's demonic in nature or what is potentially demonic in nature that's never been human and all it wants to do is hurt you know the fun times of ghost investigating are over. This is not something you mess with. You run, and that's all you do. You don't mess with it.

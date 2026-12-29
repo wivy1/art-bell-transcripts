@@ -569,7 +569,13 @@ We have that capability. We have the resources, but the way the system is set up
 Well, yes, but according to all prophecy, time is short. So, I believe the year that most point to is 2012, depending on the calendar you use.
 
 [00:54:24] Moira Timms:  
-However, that is true. But we have the force of history behind us in the sense that many, many influences are coming to bear upon the human condition right now. These are things that we can only really insert our way into. We look at the prophecies and we take the experience of some of us. I mean, there's extraordinary things happening on the planet that you report on all the time. Yes. So this wasn't so 50 years ago. So we're getting into some deep water and some interesting domains of consciousness. You know. So to keep one's centre and to keep making sense of it all seems to be one of the major challenges. And so what I suggest is to have the guideline of you know the prophetic consensus to look at the past and see the patterns of meaning that can be and are repeating themselves is to give us a sense of where we're going. That way we can sort of navigate with some sense of direction. And so it's always part of the mythology that the first time is the perfect time, you know, the innocent time. There was the paradise, right? The golden age.
+However, that is true. But we have the force of history behind us in the sense that many, many influences are coming to bear upon the human condition right now. These are things that we can only really insert our way into. We look at the prophecies and we take the experience of some of us. I mean, there's extraordinary things happening on the planet that you report on all the time, you know.
+
+[00:54:27] Art Bell:  
+Oh, yes.
+
+[00:54:28] Moira Timms:  
+So this wasn't so 50 years ago. So we're getting into some deep water and some interesting domains of consciousness. You know. So to keep one's centre and to keep making sense of it all seems to be one of the major challenges. And so what I suggest is to have the guideline of you know the prophetic consensus to look at the past and see the patterns of meaning that can be and are repeating themselves is to give us a sense of where we're going. That way we can sort of navigate with some sense of direction. And so it's always part of the mythology that the first time is the perfect time, you know, the innocent time. There was the paradise, right? The golden age.
 
 [00:55:36] Art Bell:  
 The golden age.
@@ -686,10 +692,16 @@ Oh, good. I've got it. Yes, sir.
 Greetings from a fellow ham radio operator.
 
 [01:05:42] Art Bell:  
-Ah, indeed. Yes.
+Ah, indeed.
 
-[01:05:46] Caller 1:  
-My comment. Yes, sir. No, no offense to your guest, but I've never heard so much doublespeak in my whole life. I'm a Christian, and I can tell you that the Bible is true because it is a supernatural book to the believer.
+[01:05:45] Caller 1:  
+Yes. My comment.
+
+[01:05:47] Art Bell:  
+Yes, sir.
+
+[01:05:48] Caller 1:  
+No, no offense to your guest, but I've never heard so much doublespeak in my whole life. I'm a Christian, and I can tell you that the Bible is true because it is a supernatural book to the believer.
 
 [01:06:02] Art Bell:  
 Well, I don't. I didn't hear her say it wasn't true.
@@ -1166,10 +1178,16 @@ Oh
 Yes. We're going to do some grid engineering. We're going to reenact an ancient Egyptian ceremony to bring positive energy into the planet and the grid system at sacred sites. So this has implications for planetary healing and personal, personal inner work too. So we'll be exploring some of these sites.
 
 [01:36:00] Art Bell:  
-Okay. West of the Rockies, you're on the air with Moira Timms.
+Okay. West of the Rockies, you're on the air with Moira Timms. Hi.
 
 [01:36:03] Caller 6:  
-Hi. Ah, yes. Your guest had mentioned a Graham Hancock's book, Fingerprints of the Gods. Yes. And in that, he had mentioned, or actually, he gave a date. I believe it was 2012?
+Ah, yes. Your guest had mentioned a Graham Hancock's book, Fingerprints of the Gods.
+
+[01:36:11] Art Bell:  
+Yes.
+
+[01:36:11] Caller 6:  
+And in that, he had mentioned, or actually, he gave a date. I believe it was 2012?
 
 [01:36:17] Art Bell:  
 Yes.

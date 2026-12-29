@@ -616,7 +616,13 @@ Cool. Well, the reason for my call is, first of all, not when we were. I think i
 You're breaking up a little bit now on Skype.
 
 [00:49:50] Caller 8 (Bodan):  
-Okay, I'm calling from my BlackBerry, but the reason for my call is to talk to you guys about ayahuasca. Oh yes. And implants. I don't know if you. I heard something. Somebody was talking about implants earlier.
+Okay, I'm calling from my BlackBerry, but the reason for my call is to talk to you guys about ayahuasca.
+
+[00:49:58] Art Bell:  
+Oh yes.
+
+[00:49:58] Caller 8 (Bodan):  
+And implants. I don't know if you. I heard something. Somebody was talking about implants earlier.
 
 [00:50:04] Art Bell:  
 Yes.
@@ -652,7 +658,19 @@ Longtime listener, first-time caller, and it's like meeting an old member of the
 Well, you're very welcome, and I'm glad that I did not spontaneously actually completely disappear, like the story. I.
 
 [00:52:49] Caller 9:  
-Oh, that's why I'm calling you this evening. Oh, yes, and now this is not an ayahuasca experience I'm about to share with you. Okay. I don't want to frighten our Canadian listeners.
+Oh, that's why I'm calling you this evening.
+
+[00:52:51] Art Bell:  
+Oh.
+
+[00:52:52] Caller 9:  
+Yes, and now this is not an ayahuasca experience I'm about to share with you.
+
+[00:52:57] Art Bell:  
+Okay.
+
+[00:52:57] Caller 9:  
+I don't want to frighten our Canadian listeners.
 
 [00:53:00] Art Bell:  
 All right.
@@ -664,7 +682,25 @@ Let me tell you two very quick examples. These are called bilocation, and they m
 Yes.
 
 [00:53:38] Caller 9:  
-Stood in the doorway. People came up to me, talked to me, but I didn't respond back, and I disappeared in front of them. Now, I had no memory of doing this. I had no consciousness of doing this. It happened during times of day when I would have been sleeping and so forth. But it was obviously a condition of bilocation, where I physically showed up, and many people saw me standing there at the same time. At the same time, I know it catches your breath for a moment. But I think part of this is quantum entanglement. We could get into that, but the bottom line is the second thing: there is a very steep road in Little Rock, Arkansas, called Markham. It goes up and down and up and down, and you can't see the drivers who are coming on the other side of the hill very well. Yeah. On one particular day, the roads were particularly slippery. I came up over a hill, came down to where a stop sign was, could not stop because of the ice. Another car was coming at me. One of those station wagons used to have the fake wood on the side of them, if you'll remember them. Sure. And we passed through each other. Now, hold your breath for a moment. Let me explain this. I literally could experience his body, his car, the people in his car, passing through me, and what he was thinking and experiencing simultaneously. Wow! Both we both hit our brakes and stopped immediately when we couldn't slow down. And I believe it freaked out this gentleman.
+Stood in the doorway. People came up to me, talked to me, but I didn't respond back, and I disappeared in front of them. Now, I had no memory of doing this. I had no consciousness of doing this. It happened during times of day when I would have been sleeping and so forth. But it was obviously a condition of bilocation, where I physically showed up, and many people saw me standing there at the same time. At the same time, I know it catches your breath for a moment. But I think part of this is quantum entanglement. We could get into that, but the bottom line is the second thing: there is a very steep road in Little Rock, Arkansas, called Markham. It goes up and down and up and down, and you can't see the drivers who are coming on the other side of the hill very well.
+
+[00:54:22] Art Bell:  
+Yeah.
+
+[00:54:23] Caller 9:  
+On one particular day, the roads were particularly slippery. I came up over a hill, came down to where a stop sign was, could not stop because of the ice. Another car was coming at me. One of those station wagons used to have the fake wood on the side of them, if you'll remember them.
+
+[00:54:38] Art Bell:  
+Sure.
+
+[00:54:40] Caller 9:  
+And we passed through each other. Now, hold your breath for a moment. Let me explain this. I literally could experience his body, his car, the people in his car, passing through me, and what he was thinking and experiencing simultaneously.
+
+[00:54:56] Art Bell:  
+Wow!
+
+[00:54:57] Caller 9:  
+We both, we both hit our brakes and stopped immediately when we couldn't slow down. And I believe it freaked out this gentleman.
 
 [00:55:07] Art Bell:  
 Okay, well that that really deserves a wow. And so let me ask you, when you were passing through, was there enough time for you to sort of understand what you were feeling from him?
@@ -688,7 +724,13 @@ Neither experience was consciously done.
 Too bad. You know, you should give it a shot. See if you can meditate and jump.
 
 [00:56:25] Caller 9:  
-Oh, Mister Bell, I'm far beyond that at this point. Really? I can do things that a certain major of yours would probably have a pampers day if I told him what I could do from a distance.
+Oh, Mister Bell, I'm far beyond that at this point.
+
+[00:56:31] Art Bell:  
+Really?
+
+[00:56:31] Caller 9:  
+I can do things that a certain major of yours would probably have a pampers day if I told him what I could do from a distance.
 
 [00:56:38] Art Bell:  
 Really?
@@ -955,7 +997,13 @@ Well, I've kind of been recently concerned about the events in society lately, a
 What is it you think you're preparing for? In other words, what do you see happening?
 
 [01:09:51] Caller 13:  
-Well, the general way society is going already is you know scary with people with what guns and knives and. I had a friend who, a guy with a knife, just walked right into her house. Really. One night, and that has me scared. So.
+Well, the general way society is going already is you know scary with people with what guns and knives and. I had a friend who, a guy with a knife, just walked right into her house.
+
+[01:10:07] Art Bell:  
+Really.
+
+[01:10:07] Caller 13:  
+One night, and that has me scared. So.
 
 [01:10:13] Art Bell:  
 Yeah, I think that's maybe the scariest thing of all. We can all imagine carjackings or something, but somebody just breaking down your door or breaking a window and getting in your house. My God, that's scary.
@@ -1666,7 +1714,13 @@ Yeah. Hi, Art. Can you hear me?
 I can hear you fine, Mark. I know that Switzerland is not yet affected, but man oh man, that that part of the world is really in trouble right now, Mark.
 
 [01:42:17] Caller 20 (Mark):  
-Well, let me tell you, there are armed policemen now in the railway stations. Wow. Here in Switzerland, and there's big discussion now about Switzerland leaving the Schengen Agreement and reinstating full border controls. Really?
+Well, let me tell you, there are armed policemen now in the railway stations.
+
+[01:42:22] Art Bell:  
+Wow.
+
+[01:42:22] Caller 20 (Mark):  
+Here in Switzerland, and there's big discussion now about Switzerland leaving the Schengen Agreement and reinstating full border controls. Really?
 
 [01:42:35] Art Bell:  
 Yeah. Really? Gosh, there are unprecedented things happening in the world right now. A little bit of fear goes a long, long way, doesn't it?
@@ -1804,7 +1858,13 @@ Marijuana, I hope being legalized here, so just bring that into conversation.
 So it depends upon the state you're calling from.
 
 [01:48:19] Caller 21:  
-It does. Let's see. Well, let me go through my list real quick. Now, make a comment if that's okay. Sure. Okay. First of all, I was pronounced dead at birth, and I say that not for self-indulgence, but reference.
+It does. Let's see. Well, let me go through my list real quick. Now, make a comment if that's okay.
+
+[01:48:24] Art Bell:  
+Sure.
+
+[01:48:25] Caller 21:  
+Okay. First of all, I was pronounced dead at birth, and I say that not for self-indulgence, but reference.
 
 [01:48:30] Art Bell:  
 I was going to guess that anyway.

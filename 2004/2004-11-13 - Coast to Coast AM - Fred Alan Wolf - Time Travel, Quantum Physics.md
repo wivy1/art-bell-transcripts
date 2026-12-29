@@ -1210,7 +1210,13 @@ Yes.
 That frankly, if you didn't know, if you were set up for it correctly, you would not know that you're talking to a computer. That a computer is giving you answers or responding to you.
 
 [01:45:02] Fred Alan Wolf:  
-Even the search engines have kind of artificial intelligence.
+No, even the search engines have-
+
+[01:45:04] Art Bell:  
+Yes. Yes, yeah.
+
+[01:45:04] Fred Alan Wolf:  
+Have a kind of artificial intelligence.
 
 [01:45:06] Art Bell:  
 Thank you. Exactly.
@@ -1219,7 +1225,13 @@ Thank you. Exactly.
 I'm not denying any of that. That's all classical. That's all classical computation.
 
 [01:45:11] Art Bell:  
-Well, then define more finely that.
+Well, then define-
+
+[01:45:12] Fred Alan Wolf:  
+But, but, but, but-
+
+[01:45:13] Art Bell:  
+More finely that.
 
 [01:45:14] Fred Alan Wolf:  
 Because you can ask more refined questions and it wouldn't be able to answer. At a certain point, it would say, you know, I that does not compute.

@@ -587,10 +587,10 @@ Okay, and you think using what kind of propulsion?
 Well, the current Nuclear Systems Initiative, which is what NASA is calling this new nuclear program, is envisioning nuclear electric, which means you have a big reactor, which basically generates electricity,
 
 [00:33:47] Art Bell:  
-Just like in a submarine. So,
+Just like in a submarine so far.
 
 [00:33:48] Richard C. Hoagland:  
-Like a submarine, which then is used to propel ions out the back end in an ion engine or a cluster of ion engines, and you go forward. And it has much higher efficiency. It has much higher.
+Yeah, like in a submarine, which then is used to propel ions out the back end in an ion engine or a cluster of ion engines, and you go forward. And it has much higher efficiency. It has much higher.
 
 [00:34:03] Art Bell:  
 But it's got a long build-up time, doesn't it?

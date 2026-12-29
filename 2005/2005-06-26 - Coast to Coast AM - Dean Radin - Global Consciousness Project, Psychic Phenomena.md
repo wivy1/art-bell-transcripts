@@ -2162,10 +2162,16 @@ Oh, you know that's a leap, but I mean -
 No, I think it's - yes, I would agree.
 
 [02:16:07] Art Bell:  
-I was going to say, why not? Yes, absolutely. Wildcard line, you're on the air with Dean Radin.
+I was going to say, why not?
+
+[02:16:08] Dean Radin:  
+Yeah.
+
+[02:16:08] Art Bell:  
+Yes, absolutely. Wildcard line, you're on the air with Dean Radin. Hello.
 
 [02:16:11] Caller 20 (Jamie):  
-Hello, how are you guys this evening?
+How are you guys this evening?
 
 [02:16:14] Art Bell:  
 Just fine, sir.

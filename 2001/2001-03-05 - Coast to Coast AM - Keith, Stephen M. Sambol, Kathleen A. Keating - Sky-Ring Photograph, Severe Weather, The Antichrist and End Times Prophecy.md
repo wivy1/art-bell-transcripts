@@ -2615,7 +2615,7 @@ Can he be seen?
 Pardon me?
 
 [02:18:58] Caller 9 (Barry):  
-Can he be seen?
+Can he be seen? Can you see him?
 
 [02:19:00] Kathleen A. Keating:  
 His son can be seen. He cannot be seen.

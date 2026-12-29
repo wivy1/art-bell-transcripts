@@ -1405,13 +1405,13 @@ Yes, sir.
 Produced illegal patents.
 
 [01:41:21] Art Bell:  
-All right, I do it at regular speed for me. Okay.
+All right, do it, do it at regular speed for me.
 
-[01:41:25] David John Oates:  
-Produced illegal
+[01:41:23] David John Oates:  
+Okay.
 
-[01:41:28] Art Bell:  
-Patents is quite clear.
+[01:41:27] Art Bell:  
+Produced illegal patents is quite clear.
 
 [01:41:29] David John Oates:  
 Extremely clear, and you just consider the implications of that. Is the patents on the integrated is on the IC chip illegal? What about fiber optics?
@@ -2437,13 +2437,13 @@ That's true. God, good, good, good description. And adding to your chat club, I'
 All right.
 
 [02:37:04] David John Oates:  
-And Portland, I just received an email too from Portland chat club. Want me there? Really?
+And Portland, I just received an email too from Portland chat club want me there. So-
 
 [02:37:09] Art Bell:  
-Oh my.
+Really? Oh my.
 
 [02:37:10] David John Oates:  
-So this is exciting, isn't it?
+And this is exciting, isn't it?
 
 [02:37:11] Art Bell:  
 Travelling all over the place, aren't you?
@@ -2469,13 +2469,16 @@ And me doing the trance work. Do you think my concerns are valid, or am I just b
 I was going to say you don't need to be concerned, or maybe there is a.
 
 [02:38:18] David John Oates:  
-Okay, so she says you don't need to be concerned, but that's what she says. I'll mess with you bloody ass.
+Okay, so she says you don't need to be concerned, but that's what she says. I'll mess with you, you bloody ass.
 
 [02:38:27] Annie (recording):  
 Oh yes, yes, yes. Oh yes, yes, yes.
 
-[02:38:29] David John Oates:  
-Yes. Clearly, we had some problems, and we did. We had a lot of problems once I started doing sessional work. A lot of issues came up, and it was a rough, it was a real rough ride for her as well as me.
+[02:38:34] Art Bell:  
+Yes.
+
+[02:38:35] David John Oates:  
+Clearly, we had some problems, and we did. We had a lot of problems once I started doing sessional work. A lot of issues came up, and it was a rough, it was a real rough ride for her as well as me.
 
 [02:38:46] Art Bell:  
 There's probably a cardinal rule with anybody who does this, and that is don't do it with your loved ones. Don't do it with your family. I mean, that's just
@@ -2538,7 +2541,13 @@ Doing what?
 Well, back east they used coal in the winter time.
 
 [02:42:37] David John Oates:  
-And one of the things we see in reverse speech is often what we're saying forward is formulated in the unconscious mind before we actually say it, and it's very common to see people's statements appear backwards before it does forwards, and then reversal occurs on me when I say, Oh really? Oh really? And I run this back, and nothing. And have to tell you what this one says. Nothing wrong. You hear that one, okay?
+And one of the things we see in reverse speech is often what we're saying forward is formulated in the unconscious mind before we actually say it, and it's very common to see people's statements appear backwards before it does forwards, and then reversal occurs on me when I say, Oh really?
+
+[02:42:55] David John Oates (recording):  
+Oh really?
+
+[02:42:56] David John Oates:  
+And I run this back, I'm not going to even have to tell you what this one says. Nothing wrong. You hear that one, okay?
 
 [02:43:03] Art Bell:  
 No. Well, I mean, I heard it, but I didn't understand.

@@ -938,7 +938,13 @@ All right, the second fax number:
 All right, Richard, I appreciate your coming on tonight. I know you weren't necessarily prepared to do it, but events propelled it, and I appreciate your coming on.
 
 [01:26:21] Richard C. Hoagland:  
-Well, we have additional information, which, as you know, I need more time to present. We're doing a very intensive historical search now, on the origin and founding of Phoenix, and connections to Washington to President Ulysses Grant. We've turned up some pretty interesting things that are consistent with this Masonic pattern in NASA.
+Well, we have additional information, which, as you know, I need more time to present.
+
+[01:26:26] Art Bell:  
+I understand.
+
+[01:26:26] Richard C. Hoagland:  
+We're doing a very intensive historical search now, on the origin and founding of Phoenix, and connections to Washington to President Ulysses Grant. We've turned up some pretty interesting things that are consistent with this Masonic pattern in NASA.
 
 [01:26:42] Art Bell:  
 Allow us to get into detail next week on that. At the moment, I've got to scoot, but you have done yourself proud. Thank you, Richard.

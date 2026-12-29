@@ -906,10 +906,10 @@ My God.
 Three drops. This is very ancient art. This has gone back thousands of years.
 
 [01:13:10] Art Bell:  
-I've never heard of anything
+I've never heard-
 
 [01:13:11] Evelyn Paglini:  
-New.
+Not something new.
 
 [01:13:11] Art Bell:  
 I've never heard of anything like this in my life.

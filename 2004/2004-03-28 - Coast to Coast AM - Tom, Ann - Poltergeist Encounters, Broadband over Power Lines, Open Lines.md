@@ -818,10 +818,10 @@ He didn't get in the car. He just said that for whatever reason. He just said th
 You were seeing them. Yeah, you were paying attention.
 
 [00:55:52] Caller 3 (Steve):  
-Well, not really. But this big beam of light was shot up, shot right towards this sign. I would have never seen it. My hips would not have shown it. Would not have lit it up. This big beam of light lights up the.
+Well, not really. But this big beam of light was shot up, shot right towards this sign. I would have never seen it. My hips would not have shown it. Would not have lit it up. This big beam of light.
 
 [00:56:09] Art Bell:  
-My God.
+Lights up the. My God.
 
 [00:56:11] Caller 3 (Steve):  
 Up, it said emergency room, and it had an L going to the left. This is like at Imperial and Wilmington, and then going west. And it was Martin Luther King Hospital. If you're going to get shot or stabbed, that's the place to go because they got a trauma center on standby.

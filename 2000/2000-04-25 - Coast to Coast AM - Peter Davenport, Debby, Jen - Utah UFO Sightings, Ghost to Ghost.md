@@ -953,7 +953,7 @@ Good evening. Where are you?
 Ah, this is Jean. I've been up in Victoria, British Columbia.
 
 [00:47:26] Art Bell:  
-Welcome to the program. Good evening.
+Welcome to the program. Good to have-
 
 [00:47:28] Caller 4 (Jean):  
 Thank you very much. There's a house in town, Art, here in Victoria, that my parents bought back in about 1941.

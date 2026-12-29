@@ -1004,10 +1004,13 @@ Okay. Let's go to Stockton, California, on the phone and say you're on the air w
 Hey, this is Benny from Stockton, California. How's it going, guys?
 
 [01:44:14] Art Bell:  
-It's going well. Thank you. Good.
+It's going well. Thank you.
+
+[01:44:15] Dennis McKenna:  
+Good.
 
 [01:44:16] Caller 4 (Benny):  
-Can you hear me well?
+Can you hear me well, Art?
 
 [01:44:17] Art Bell:  
 I hear you fine. Go ahead.
@@ -1277,7 +1280,13 @@ Hello.
 Yes. Hi.
 
 [01:59:03] Caller 9:  
-Ah, all right. Yes. Yeah. Listen, you just mentioned the ear brain connection modeling reality for you. It absolutely is medical science proven fact. I mean, it's called psychoacoustics, and it was if you, for example, if you have something a sound in monaural coming at you, and your two speakers set in stereo separated, and you delay one speaker by like a millisecond, the speaker disappears. I mean, as far acoustically, it's you see the meters movement, nothing's coming out, and what happens is the sound on your other ear is intensified. This is so that if somebody's like throwing a rock or something's coming at you, you get some sort of survival protection of some kind in signaling. You know that's what they feel. There's a lot of these events. So modeling of reality is scientifically sound. Now the question is when you take something that creates distortion, is it you know connecting you to some new receivers or is it just fooling with the modulation?
+Ah, Art.
+
+[01:59:04] Art Bell:  
+Yes.
+
+[01:59:05] Caller 9:  
+Yeah. Listen, you- your guest mentioned the ear brain connection modeling reality for you. It absolutely is medical science proven fact. I mean, it's called psychoacoustics, and it was if you, for example, if you have something a sound in monaural coming at you, and your two speakers set in stereo separated, and you delay one speaker by like a millisecond, the speaker disappears. I mean, as far acoustically, it's you see the meters movement, nothing's coming out, and what happens is the sound on your other ear is intensified. This is so that if somebody's like throwing a rock or something's coming at you, you get some sort of survival protection of some kind in signaling. You know that's what they feel. There's a lot of these events. So modeling of reality is scientifically sound. Now the question is when you take something that creates distortion, is it you know connecting you to some new receivers or is it just fooling with the modulation?
 
 [02:00:19] Art Bell:  
 Yes,

@@ -1260,10 +1260,16 @@ How do you do?
 I'd like to ask a question of Richard if the different energy bodies he discussed can be used for healing the physical body.
 
 [01:56:18] Richard Kieninger:  
-Well, I don't used as a oh not the right word, but they're definitely involved.
+Well, I don't- Used is a-
 
-[01:56:23] Caller 3:  
-For like Edgar Cayce.
+[01:56:20] Art Bell:  
+Oh, okay.
+
+[01:56:20] Richard Kieninger:  
+Not the right word, but they're definitely involved.
+
+[01:56:22] Art Bell:  
+You mean, you mean like, for example, like Edgar Cayce?
 
 [01:56:26] Richard Kieninger:  
 Yes.
@@ -1786,7 +1792,13 @@ Yeah, I know. I realize that I might have inadvertently set off NORAD.
 How'd you like to have had a Sidewinder down your chimney?
 
 [02:38:28] Caller 9:  
-They would have been not very liable, I think. And I think that well, I think that would be. However, they were flying over. I did one, Art. They did one pass over. They and then they continued southeast and they kicked their afterburners. I will confirm that. And the second night, I will also confirm.
+They would have been-
+
+[02:38:30] Art Bell:  
+Well, that's air-to-air, actually.
+
+[02:38:31] Caller 9:  
+Very liable, I think. And I think that well, I think that would be. However, they were flying over. I did one, Art. They did one pass over. They and then they continued southeast and they kicked their afterburners. I will confirm that. And the second night, I will also confirm.
 
 [02:38:50] Art Bell:  
 You did it. You mean you did it again?
@@ -2134,7 +2146,7 @@ Thank you.
 Take care. Good idea, actually.
 
 [02:52:30] Art Bell:  
-Another classic, Mr. Diamond. Thank the Lord for the nighttime. Me too. Daytime, that's for everybody else. I and you should too. Good morning, everybody. Ah well, I didn't run the one going in, but I ran one earlier for grin. So, but that wouldn't count, would it? Ah, new stuff. Hard for old bones to learn new stuff. Here's a pretty interesting fax. It's going to be a little hard to read because it didn't come through quite right. But it says, "Dear Art, I'm living in a downcast hell right now. I'm right in the middle of all the flooding here in North Carolina. Often wondered what I would do if I was put into the situation of others starving while I had saved for Y2K. Well, guess what? It just happened. No one had food and water, and I had it all. It took me eight months to collect to save the water, the beans, the rice, because I lived on a moderate income. But you know what? I gave it all away. I couldn't survive while others didn't and did without. My heart was weak when they needed, so now I've got to start all over again. But I will. Thanks for getting me motivated. You saved a lot of people out here from going hungry." And I can't read. I think it's Brenda or Sandra. I can't read the signature at the bottom, but you get the idea, right? People tend to not to want to listen to this kind of thing until it's too late. By the way, the Romeo and Juliet I was referring to was the one with Olivia Hussey. Oh, she was unbelievable in that movie, Olivia Hussey. It was just simply unbelievable, unbelievable. And I've got a copy of that. I think it was my favorite version of Romeo and Juliet, and that was because of Olivia Hussey. West of the Rockies, you're on the air. Hi.
+Another classic, Mr. Diamond. Thank the Lord for the nighttime. That'd be me too. Daytime, that's for everybody else. I and you should too. Good morning, everybody. Ah well, I didn't run the one going in, but I ran one earlier for grin. So, but that wouldn't count, would it? Ah, new stuff. Hard for old bones to learn new stuff. Here's a pretty interesting fax. It's going to be a little hard to read because it didn't come through quite right. But it says, "Dear Art, I'm living in a downcast hell right now. I'm right in the middle of all the flooding here in North Carolina. Often wondered what I would do if I was put into the situation of others starving while I had saved for Y2K. Well, guess what? It just happened. No one had food and water, and I had it all. It took me eight months to collect to save the water, the beans, the rice, because I lived on a moderate income. But you know what? I gave it all away. I couldn't survive while others didn't and did without. My heart was weak when they needed, so now I've got to start all over again. But I will. Thanks for getting me motivated. You saved a lot of people out here from going hungry." And I can't read. I think it's Brenda or Sandra. I can't read the signature at the bottom, but you get the idea, right? People tend to not to want to listen to this kind of thing until it's too late. By the way, the Romeo and Juliet I was referring to was the one with Olivia Hussey. Oh, she was unbelievable in that movie, Olivia Hussey. It was just simply unbelievable, unbelievable. And I've got a copy of that. I think it was my favorite version of Romeo and Juliet, and that was because of Olivia Hussey. West of the Rockies, you're on the air. Hi.
 
 [02:54:58] Caller 15 (Robert):  
 Hi, Art. How you doing tonight?
@@ -2401,13 +2413,13 @@ I've listened to your show for over a year. I really get a kick out of it.
 Well, thank you. I do too.
 
 [03:03:45] Caller 20:  
-I was wondering, did anyone ever elaborate on the non-canonized books of the Bible? You had a caller about two.
+I was wondering, did anyone ever elaborate on the non-canonized books of the Bible? You had a caller about two hours earlier.
 
 [03:03:51] Art Bell:  
-We have about five people so far. Yes,
+Well, you have about five people so far. Yes.
 
 [03:03:53] Caller 20:  
-I'm sorry, I turned off the radio.
+I'm sorry, I turned off the radio about an hour ago.
 
 [03:03:55] Art Bell:  
 Oh, that's all right. Yeah, that's all right.

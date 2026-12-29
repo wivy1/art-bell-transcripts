@@ -2248,8 +2248,11 @@ Oh, that's not true.
 [02:46:31] Michael Fumento:  
 They put out a draft report, a very fat draft report that they thought nobody would read. I read it. Not true. I wrote about it, and I showed that the very studies that they cited as showing that it was carcinogenic showed quite the opposite. For example, one study would show it causes leukemia, but none of the others did. One study says it causes lymphoma, but none of the others did. Some of the studies found no cancers in any place. Well, the EPA says, "Aha! You see, it caused a lymphoma in one place, and it caused a leukemia in another. Therefore, it's a carcinogen." No, science-based analysis says if you're not finding the same types of cancers in different studies, that these are things. These are called statistical artifacts.
 
-[02:47:21] Caller 9 (Chris):  
-Huh? Right. Sure. And Stanford University doesn't know what they're talking about, and neither does Berkeley. Correct.
+[02:47:22] Art Bell:  
+Huh?
+
+[02:47:22] Caller 9 (Chris):  
+Right. Sure. And Stanford University doesn't know what they're talking about, and neither does Berkeley. Correct.
 
 [02:47:31] Michael Fumento:  
 Very often, Stanford and Berkeley and Johns Hopkins and Harvard will produce flawed data. Nobody's perfect, and they're also they make decisions based on grant proposals as well. I don't happen to know what you were talking about specifically.
@@ -2284,11 +2287,11 @@ No, LD50. I agree with you that LD50 would be a totally- We're discussing things
 [02:49:37] Michael Fumento:  
 And does it talk about UFO abductions where the person is impregnated and then returned to Earth on demon children?
 
-[02:49:44] Caller 9 (Chris):  
-No, sir. No, sir.
+[02:49:42] Caller 9 (Chris):  
+No, sir. No, sir. No, sir. Nine hundred-
 
 [02:49:46] Michael Fumento:  
-No, sir. Okay. Well, it should because it's absolute nonsense about vaccines not preventing disease.
+Okay. Well, it should because it's absolute nonsense about vaccines not preventing disease.
 
 [02:49:51] Art Bell:  
 All right.

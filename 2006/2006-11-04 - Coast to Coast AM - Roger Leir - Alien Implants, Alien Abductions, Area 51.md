@@ -1284,10 +1284,10 @@ Yeah, you better put your fingers in your ears and run.
 No, qualified. I'm asking you for your personal opinion.
 
 [02:12:12] Roger Leir:  
-Yeah, this is my.
+Yeah, this is my personal opinion.
 
 [02:12:12] Art Bell:  
-Been doing this so long now. Yeah.
+You've been doing this so long now. Yeah.
 
 [02:12:14] Roger Leir:  
 Yeah, I think that you know that something is going on which has to do with human genetics, and I agree with David Jacobs that that looks like there's some kind of a hybrid program going on. Most cases of abduction involve something genetics, ovum and sperm. Now that may not be the only answer, and I've done a study on 17 functional growth characteristics in children over a 40-year period, and then find out that these characteristics have been accelerated from 16 to 80%.

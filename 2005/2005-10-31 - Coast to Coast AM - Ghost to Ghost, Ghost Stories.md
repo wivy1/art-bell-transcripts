@@ -2305,10 +2305,10 @@ Commit suicide, and then they talk to their third friend, Kim, and Kim was also 
 Got it. Got it. And so this friend actually did commit suicide. Did they finally find the body?
 
 [02:10:27] Caller 26 (Raven):  
-And in each dream, as the months went by, he looked more and more like ugly and decomposing. And after a while, was like fungus all over his face, and like slime and decay. And he just you know got more and more messed up. And you know after I was like, yeah,
+And in each dream, as the months went by, he looked more and more like ugly and decomposing. And after a while, was like fungus all over his face, and like slime and decay. And he just you know got more and more messed up. And you know after I was like, "Bury me!" You know, like that.
 
 [02:10:46] Art Bell:  
-I got it. All right,
+Yeah, I got it. All right,
 
 [02:10:48] Caller 26 (Raven):  
 That was horrible. This is a true story. And so finally, the next door neighbor came home up to his vacation house next door to Gary's house and pulled into the driveway, and here was Vern's car, and he had a hose going from the exhaust pipe up into the cabin of the car.

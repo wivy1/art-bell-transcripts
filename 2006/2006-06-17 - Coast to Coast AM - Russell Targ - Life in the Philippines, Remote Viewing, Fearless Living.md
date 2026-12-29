@@ -164,7 +164,13 @@ I know.
 Yeah, it's just like, you know, it hurts, but anyway, now I'm really happy, and I learned that Airyn is a public school teacher.
 
 [00:24:22] Art Bell:  
-She is a public school teacher. That's right, and she had just finished. She had graduated from college and had done student teaching in... I'm going to slaughter this name, Cagayan de Oro City, on Mindanao, and she was you know a public school teacher there, hon. When they finished their student teaching, they probably have to go up into the mountains somewhere and do teaching for two or three years, and so thank goodness she does not have to do that.
+She is a public school teacher. That's right, and she had just finished. She had graduated from college and had done student teaching in... I'm going to slaughter this name, Cagayan de Oro City,
+
+[00:24:34] Caller 3 (Nena):  
+Yeah, I know.
+
+[00:24:35] Art Bell:  
+on Mindanao, and she was you know a public school teacher there, hon. When they finished their student teaching, they probably have to go up into the mountains somewhere and do teaching for two or three years, and so thank goodness she does not have to do that.
 
 [00:24:51] Caller 3 (Nena):  
 You know why I'm so I'm so interested because I worked for the Government Service Insurance System for 21 years, and we have a branch office in Cagayan de Oro, and for sure Airyn’s under our branch office in Cagayan de Oro. I think.
@@ -1071,7 +1077,13 @@ Yeah.
 Do you have any tools that you can use when you're in that state? Like anything, is there anything you could tell me that so I could like focus?
 
 [02:27:03] Russell Targ:  
-Well, the tools to use is to learn lucid dreaming. Yeah. So that you can wake up in your dream. Stephen LaBerge teaches this. He's got a couple of books. So you want to go to sleep. The specific tool to get to use -
+Well, the tools to use is to learn lucid dreaming.
+
+[02:27:08] Caller 17 (Big John):  
+Yeah.
+
+[02:27:08] Russell Targ:  
+So that you can wake up in your dream. Stephen LaBerge teaches this. He's got a couple of books. So you want to go to sleep. The specific tool to get to use -
 
 [02:27:19] Caller 17 (Big John):  
 Is like clear your head out?

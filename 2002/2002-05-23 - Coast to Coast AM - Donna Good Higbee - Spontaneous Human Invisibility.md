@@ -1061,7 +1061,13 @@ Okay, that's easy. Let me give it again. People are going to another reaching fo
 Yes.
 
 [01:37:58] Art Bell:  
-Right. Okay. Well, prepare thyself. Now that may not be. He did say, in fact, that he has achieved real invisibility, but also added that he could project into people to see something that was not. Yeah. You know, like a police uniform. That's pretty stark.
+Right. Okay. Well, prepare thyself. Now that may not be. He did say, in fact, that he has achieved real invisibility, but also added that he could project into people to see something that was not.
+
+[01:38:13] Donna Good Higbee:  
+Yeah.
+
+[01:38:13] Art Bell:  
+You know, like a police uniform. That's pretty stark.
 
 [01:38:16] Donna Good Higbee:  
 That's a different category, in a way. I think that falls more into the category that I'll address, where we talk about the cloud, and we're talking about intent and desire as being the motivating factors to do it.
@@ -1601,7 +1607,13 @@ Yep.
 And the people that are contacting me are very upset. If anything, thinking they're going crazy. Their last thing they're doing is willingness to happen or wishing to be invisible. There's a few, you know, like maybe these people at the police department that want to not be there and would like not to be seen. And then it somehow happens. And I think they are causing that. But most of my cases, almost all of them, with the exception of just a few like that, this is happening as my little blurb spontaneously and involuntarily.
 
 [02:20:32] Art Bell:  
-Yeah, but wouldn't that be the case if all of this is true, if I mean if everything we're talking about is true, at least people able to become invisible. If that's really true, then that would be an innate human ability that we have not that obviously we haven't really explored, except for the yogis and you know whoever all that type of person. It would be a great unknown, so it would tend to occur spontaneously and almost without the person. That doesn't mean that people couldn't train themselves to use this if they knew how.
+Yeah, but wouldn't that be the case if all of this is true, if I mean if everything we're talking about is true, at least people able to become invisible. If that's really true, then that would be an innate human ability that we have not that obviously we haven't really explored, except for the yogis and you know whoever all-
+
+[02:20:56] Donna Good Higbee:  
+That's true.
+
+[02:20:56] Art Bell:  
+that type of person. It would be a great unknown, so it would tend to occur spontaneously and almost without the person. That doesn't mean that people couldn't train themselves to use this if they knew how.
 
 [02:21:11] Donna Good Higbee:  
 I agree. I think they could. If they knew it existed and they knew how. Now, if you go way back into like Patanjali with yoga sutras and things of that nature. There were instructions, but Patanjali gave instructions in those how to become invisible. The Rosicrucians have manuals how to walk invisible among men. I mean, there are manuals out there, and there are people who I think have done the training and can do it. I don't think that that's an impossibility at all.
@@ -1928,7 +1940,7 @@ I wanted to see if she had ever recorded a case possibly where someone in the st
 Poltergeist-like activity. Oh, there's a really good one. Yes, Donna.
 
 [02:45:04] Donna Good Higbee:  
-Yes, I'm happy to address that. I'm not. I don't have the answers. I'm still pursuing this, as we all are. But it seems that anything in direct contact with the person, if they're holding it, you know, they have a coat draped over their arm, whatever. That seems to be included in their frequency shift, and the person doesn't see that either. So you wouldn't just see a coat going through the air without a person holding it or.
+Yes, I'm happy to address that. I'm not. I don't have the answers. I'm still pursuing this, as we all are. But it seems that anything in direct contact with the person, if they're holding it, you know, they have a coat draped over their arm, whatever. That seems to be included in their frequency shift, and the person doesn't see that either. So you wouldn't just see a coat going through the air without a person holding it or a teacup.
 
 [02:45:34] Art Bell:  
 Well, all right. Then if a person in that state were to pick up a physical object, or come in contact with a physical object while in that state, what would occur to that object? Would it suddenly wink out as well?

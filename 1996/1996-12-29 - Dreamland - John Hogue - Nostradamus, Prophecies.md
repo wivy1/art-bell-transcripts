@@ -677,7 +677,19 @@ Because I for the past five years I've had have gotten a lot into dreams and I'v
 All right, well that brings up a good point, John. I was talking to a guest about dreams not long ago, and we rarely, except on shows like this, compare dreams. And it was suggested that we have a dream registry, literally, where people can record their dreams, and we can begin to decide if mankind is beginning to have mass prophetic dreams of the future. Because otherwise, I know of no such collection point of that sort of information.
 
 [01:10:19] John Hogue:  
-Well, they call it in some cases the Akashic Records. I remember when I had a near-death experience that I had; it's what might have been an experience of a glimpse of that, and later in my studies in India, mystics taught me that there are levels of collective. There's the collective unconscious and the collective super unconscious. Exactly. That we not only have personal unconscious dreams, but we can, with awareness, tap into the collective dreams of the human race. And in the same way, we can awaken to collective consciousness and collective super consciousness. The apocalypse of the Buddhas, if you will. You know, apocalypse means enlightenment in ancient Greek.
+Well, they call it in some cases the Akashic Records. I remember when I had a near-death experience that I had; it's what might have been an experience of a glimpse of that, and later in my studies in India, mystics taught me that there are levels of collective. There's the collective unconscious and
+
+[01:10:39] Art Bell:  
+Yes.
+
+[01:10:39] John Hogue:  
+the collective super unconscious.
+
+[01:10:41] Art Bell:  
+Exactly.
+
+[01:10:42] John Hogue:  
+That we not only have personal unconscious dreams, but we can, with awareness, tap into the collective dreams of the human race. And in the same way, we can awaken to collective consciousness and collective super consciousness. The apocalypse of the Buddhas, if you will. You know, apocalypse means enlightenment in ancient Greek.
 
 [01:11:05] Art Bell:  
 Well, all of this begins to sound a little New Agey, but what I'm saying is, what if something awful happens and it turns out that maybe millions of people were having similar dreams, and somehow, because we never compared, never collected, we missed it. The message was there. We were all being warned. But we missed it, John. All right, hold on. We're at the bottom of the hour, and we'll be right back. My guest is John Hogue. He's a Nostradamus scholar, and there will be more. From the High Desert, an area near Dreamland, this is Dreamland.
@@ -899,7 +911,13 @@ Well, it can, however, it can refer to locusts. It can refer to locust plague. I
 John, are you sure that the Chernobyl or Wormwood prophecy is yet totally fulfilled? I ask that because 60 Minutes and lots of other credible organizations have recently done stories on the deteriorating sarcophagus that was placed over Chernobyl. Yeah. It's cracking. Yeah. It's beginning to leak, and they're concerned about an explosion.
 
 [01:27:34] John Hogue:  
-I wish they would talk about another important point of the IAEA. Maybe we can tell everybody about this. That most there are 10 to 11 Chernobyl-style reactors. Oh yes, that have a life expectancy which runs out in 1996.
+I wish they would talk about another important point of the IAEA. Maybe we can tell everybody about this. That most there are 10 to 11 Chernobyl-style reactors.
+
+[01:27:46] Art Bell:  
+Oh yes.
+
+[01:27:47] John Hogue:  
+That have a life expectancy which runs out in 1996.
 
 [01:27:52] Art Bell:  
 Including, by the way, John, one that's being built as we speak in Cuba. Right.

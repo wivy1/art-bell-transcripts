@@ -1704,16 +1704,22 @@ Correct.
 The fact that they hit the surface simultaneously, a heavy steel hammer and a feather, indicates to me that it was done in a vacuum.
 
 [01:49:12] James Collier:  
-No, I've got a feather here, same one, and it will fall at the same rate as the hammer. I did it. I've demonstrated it to people because I got the feather.
+No, I've got a feather here, same one, and it will fall at the same rate as the hammer. I did it. And I've demonstrated it to people
+
+[01:49:19] Richard C. Hoagland:  
+Is it on your tape?
+
+[01:49:19] James Collier:  
+because I got the feather.
 
 [01:49:20] Richard C. Hoagland:  
 Is it on your tape?
 
 [01:49:22] James Collier:  
-No. No.
+No.
 
-[01:49:24] Richard C. Hoagland:  
-Nothing you claim you've proven is on your tape.
+[01:49:22] Richard C. Hoagland:  
+No. Nothing you claim you've proven is on your tape.
 
 [01:49:27] James Collier:  
 Yeah, but Galileo's law.

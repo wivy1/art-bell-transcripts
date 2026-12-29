@@ -2472,7 +2472,7 @@ Thank you.
 My question though for you is what is your opinion of the small wind industry?
 
 [02:43:28] Art Bell:  
-Right. Oh, that's such a very good question. I have the same question, Richard. The small wind industry-it is a small industry-and I too have had a couple of wind generators up, albeit beta testing for the companies. But you know, I've had a little trouble, and I had to pull down, put up new ones. Where are we today?
+All right. Oh, that's such a, such a very good question. I have the same question, Richard. The small wind industry-it is a small industry-and I too have had a couple of wind generators up, albeit beta testing for the companies. But you know, I've had a little trouble, and I had to pull down, put up new ones. Where are we today?
 
 [02:43:50] Richard Perez:  
 Well, I wish I could say these things were trouble-free. They are not. I've had three wind generators in the last 10 years. They break.
@@ -2517,16 +2517,16 @@ Hello. I'm calling about, well, a quick program note. Tomorrow when you do the U
 All right. Well, we'll see.
 
 [02:45:59] Caller 19:  
-Okay. The other thing is, there is a Skycar that you interviewed the professor that was making that some years-
+Okay. The other thing is, there is a Skycar that you interviewed the professor that was making that some years back.
 
 [02:46:04] Art Bell:  
-That would be the Moller Skycar. Yes.
+That would be the Moller, the Moller Skycar. Yes.
 
 [02:46:07] Caller 19:  
 Yes. And I think that would be fabulous as a new energy source. And the third thing is about-
 
 [02:46:13] Art Bell:  
-Wait, wait, wait, wait. It wouldn't be a source here.
+Wait, wait, wait, wait. It wouldn't be a source, dear.
 
 [02:46:17] Caller 19:  
 Well, I-

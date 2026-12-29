@@ -2544,7 +2544,13 @@ Yes.
 And I was thinking, you know, what if those clones? You know, it happened, and a whole bunch of them got cloned of humans, and once they grew up, they all got together and turned on mankind. And so I was.
 
 [03:10:00] Art Bell:  
-That's very easy to imagine, Tammy, because I think that clones will be absolutely discriminated against, and inevitably a large or growing group-and they'd be a fast-growing group, by the way-of people getting discriminated against react violently, and so it's not too hard to imagine that could happen.
+That's very easy to imagine, Tammy, because I think that clones will be absolutely discriminated against, and inevitably a large or growing group-and they'd be a fast-growing group, by the way-of people getting discriminated against react violently, and-
+
+[03:10:20] Caller 25 (Tammy):  
+Right.
+
+[03:10:20] Art Bell:  
+So it's not too hard to imagine that could happen.
 
 [03:10:22] Caller 25 (Tammy):  
 Because, like you were talking about, you know, of clones being cloned of humans, and you know they could come into your home and be your maid.

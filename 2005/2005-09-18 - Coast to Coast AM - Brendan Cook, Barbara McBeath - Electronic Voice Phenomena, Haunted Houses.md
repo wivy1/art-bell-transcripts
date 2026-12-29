@@ -473,7 +473,7 @@ And you can pick up EVP on a record on a audio or a video recorder.
 So, Barbara, you're saying you believe that your expectation, your own willpower may, in fact, open a door. Is that a way to put it?
 
 [00:56:35] Barbara McBeath:  
-Your attitude has a lot to do with how they respond to you.
+I think your attitude has a lot to do with how they respond to you.
 
 [00:56:40] Art Bell:  
 Your attitude, okay. Barbara McBeath and Brendan Cook go into really weird places. Oh God, into you know prisons and hospitals and graveyards, and they take recorders and they record the voices of people on the other side. Pretty weird as an avocation, I would say. You two, pretty weird.
@@ -1460,7 +1460,7 @@ Yes, they need to research and educate themselves on what they're doing.
 All right. In the meantime, how do they get rid of somebody? Obviously, you know. I mean, scratches and physical things. This is really bad. So, how do they exorcise? Perhaps the right word.
 
 [01:46:39] Brendan Cook:  
-As far as it goes with them, I mean, we told them to do the standard thing that we tell people to do. If it really bothers them, you know, tell this thing it has to leave. Say, I do not want you here. You are not allowed to be here. You are in my space now. The thing is, with this, like I said, I do not believe this was an actual ghost. I think this is something completely different. And I mean, it's we don't do exorcisms. We don't do things like that. And we told them that, you know, and I don't even know if they could do anything that would actually work.
+As far as - as far as it goes with them, I mean, we told them to do the standard thing that we tell people to do. If it really bothers them, you know, tell this thing it has to leave. Say, I do not want you here. You are not allowed to be here. You are in my space now. The thing is, with this, like I said, I do not believe this was an actual ghost. I think this is something completely different. And I mean, it's we don't do exorcisms. We don't do things like that. And we told them that, you know, and I don't even know if they could do anything that would actually work.
 
 [01:47:14] Art Bell:  
 So, what hope were you giving them that you would somehow understand what the spirit wanted, or get some information that would help them be rid of it?
@@ -1478,7 +1478,7 @@ Well, it depends on if they've continued doing what they were doing and have not
 So, what kind of specific precaution would you talk about, for example?
 
 [01:47:58] Brendan Cook:  
-Well -
+Well, I -
 
 [01:48:00] Barbara McBeath:  
 See, this is out of our realm.

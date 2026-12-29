@@ -1408,7 +1408,7 @@ Now he's talking about embargoing the Dominican Republic.
 That's right.
 
 [01:08:05] Caller 19:  
-I have never seen such a disaster in my life for a country that we got as a leadership of this one, a third world under resource country. I've seen with better plans, and I heard in the last news hour that the United Nations has been petitioned by Colombia to maybe put some more gun controls on the United States because they hit their exporting arms to third world countries or smuggle them out of the country. If this crap comes on this way, let me tell you, the French or the Belgians out will ship them all the arms they want.
+I have never seen such a disaster in my life for a country that we got as a leadership of this one, a third world under resource country. I've seen with better plans, and I heard in the last news hour that the United Nations has been petitioned by Colombia to maybe put some more gun controls on the United States because they hit their exporting arms to third world countries or smuggle them out of the country. If this crap comes on this way, let me tell you, the French or the Belgians out of Liège will ship them all the arms they want.
 
 [01:08:37] Art Bell:  
 Of course,

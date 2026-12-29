@@ -1216,7 +1216,10 @@ We'll go check it out, and maybe it is in your town.
 All right,
 
 [01:11:27] James Collier:  
-Checked it out. Okay.
+Checked it out.
+
+[01:11:28] Caller 5 (Craig):  
+Okay.
 
 [01:11:28] Art Bell:  
 All right, thank you, sir. Wildcard line, you're on the air with James Collier. Hi.
@@ -1687,7 +1690,13 @@ Not all of them, James.
 It is the majority are honest, but the people who are running elections are behind closed doors, and they're a handful compared to the population.
 
 [01:21:11] Art Bell:  
-West of the Rockies, you're on the air with James Collier. Hello. Hello. Where are you?
+West of the Rockies, you're on the air with James Collier.
+
+[01:21:14] Caller 10:  
+Hello.
+
+[01:21:15] Art Bell:  
+Hello. Where are you?
 
 [01:21:16] Caller 10:  
 I'm in Banning, California.
@@ -1873,13 +1882,16 @@ Where are you?
 I'm in Banning.
 
 [01:27:27] Art Bell:  
-Banning, California. Oh, that's right. I'm sorry. I let you.
+Banning, California. Oh, that's right. I'm sorry. I let you-
 
-[01:27:30] Caller 10:  
-Yeah. Right. The paper ballots.
+[01:27:29] Caller 10:  
+Yeah.
 
-[01:27:31] James Collier:  
-How do they rig them?
+[01:27:30] Art Bell:  
+Left you on hold.
+
+[01:27:30] James Collier:  
+Right. The paper ballots. How do they rig them?
 
 [01:27:32] Art Bell:  
 Yeah.
@@ -3163,7 +3175,13 @@ Yeah, there you go. I do want to say that I have seen Independence Day. I saw it
 Well, it may be one of those things where you know it was said or it was background, and you wouldn't hear it unless you were listening for it. But you know, getting a fax like this was enough to make me ask the people that are going to be going in the next few days to listen specifically for it.
 
 [02:29:03] Caller 30 (Tom):  
-Right. That's what I was going to say. The war room chats are very, you know, lots of people are talking about lots of different things at the same time. Right. And I was going to say that it may be one of those things that you may need a good VCR and a pause button, you know.
+Right. That's what I was going to say. The war room chats are very, you know, lots of people are talking about lots of different things at the same time.
+
+[02:29:10] Art Bell:  
+Right.
+
+[02:29:11] Caller 30 (Tom):  
+And I was going to say that it may be one of those things that you may need a good VCR and a pause button, you know.
 
 [02:29:17] Art Bell:  
 Well, you know, it it could be. I mean, it could be. They could have slipped it in there. You know, when they do movies like that, I mean, who knows?

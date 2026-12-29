@@ -1304,7 +1304,7 @@ Hey,
 One of these days, no doubt, they will change your shift, and our fortunes will with that shift change.
 
 [01:22:00] Caller 16 (The Conservative Nightmare):  
-Yes, yes. Your show will take on a more rock and roll quality.
+Yes, yes. Your show will take on a more rock and roll quality, shall we say?
 
 [01:22:04] Art Bell:  
 Yeah, right.

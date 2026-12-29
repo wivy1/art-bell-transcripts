@@ -311,7 +311,19 @@ Yes, I know.
 The distortion, the complete ruination of nature.
 
 [00:38:20] Art Bell:  
-I'm afraid I can tell you more, Father, from the north central part of the United States across to Vermont, to Montreal, even in Japan now. Yeah, deformed frogs with four to six legs, as you pointed out, eyes in throats, missing eyes, and I could go on and on. Horrible! I know. Horrible deformities. Something's happening.
+I'm afraid I can tell you more, Father, from the north central part of the United States across to Vermont, to Montreal, even in Japan now. Yeah, deformed frogs with four to six legs, as you pointed out, eyes in throats, missing eyes, and I could go on and on. Horrible!
+
+[00:38:40] Malachi Martin:  
+I know.
+
+[00:38:40] Art Bell:  
+Horrible
+
+[00:38:41] Malachi Martin:  
+I know.
+
+[00:38:41] Art Bell:  
+Deformities. Something's happening.
 
 [00:38:43] Malachi Martin:  
 Well, and then, by the way, we should also add things we are not told in public: the deformed babies that are born in a section of Europe, which is also covered by the Chernobyl explosion, but also simply happening to form deformations of adults as well as children, and they're not reported widely.
@@ -407,7 +419,19 @@ In other words, their pact, their deal, they are at peace with and comfortable w
 That's right. That's right. And they have passed through the usual satanist rituals too, the three satanist rituals: the power of inflicting pain, the power of hating, and the power of burning fire. Fire is a is is part of the satanist and the luciferian Development, and they've passed through all those with flying colors.
 
 [00:45:49] Art Bell:  
-Doctor, I want to circle back for a second. Sure. You scared me quite well. You said, and this was going to be a major question for you this morning. Yeah. I talked to you about the quickening.
+Doctor, I want to circle back for a second.
+
+[00:45:52] Malachi Martin:  
+Sure.
+
+[00:45:53] Art Bell:  
+You scared me quite well. You said, and this was going to be a major question for you this morning.
+
+[00:46:00] Malachi Martin:  
+Yeah.
+
+[00:46:00] Art Bell:  
+I talked to you about the quickening.
 
 [00:46:02] Malachi Martin:  
 Yeah.
@@ -416,7 +440,13 @@ Yeah.
 I didn't even get to all the facets. Yeah. To me, it's many, many things. But you said there was a huge increase. Yeah. In the number of possessions, and I was going to ask you that. To me, that just adds to the pile. That is true. There's more now.
 
 [00:46:16] Malachi Martin:  
-It's about since 1975, when I really started noticed exorcisms in the United States. It's about 800% increase in frequency. Oh my. In frequency, and it's extraordinary. It's extraordinary. And the one part of the phenomenon is this, Art, that now, for the first time, exorcists and psychiatrists are working closely together. And I work with psychiatrists. I do the spiritual side of it, and they do the psychiatric end of it. There's always a psychiatric preparation and follow up on after an exorcism.
+It's about since 1975, when I really started noticed exorcisms in the United States. It's about 800% increase in frequency.
+
+[00:46:30] Art Bell:  
+Oh my.
+
+[00:46:30] Malachi Martin:  
+In frequency, and it's extraordinary. It's extraordinary. And the one part of the phenomenon is this, Art, that now, for the first time, exorcists and psychiatrists are working closely together. And I work with psychiatrists. I do the spiritual side of it, and they do the psychiatric end of it. There's always a psychiatric preparation and follow up on after an exorcism.
 
 [00:46:57] Art Bell:  
 You mentioned that one psychiatrist simply gave up psychiatry.
@@ -512,7 +542,19 @@ All right, this is something I want to ask about, if I might, for a moment, Doct
 Sure, sure.
 
 [01:09:32] Art Bell:  
-I had a call a couple of weeks ago from a woman who said that she had been in bed, believe this, with her children one night, and she was attacked, doctor. Attacked by some sort of demon or spirit that was actually waiting upon her, actually trying to sodomize and sure and rape her. Sure. And she was unable to speak, unable to move, unable to utter anything. And in the middle of this attack, the phone rang. The answering machine came on. Somebody's voice began speaking, and whatever it was, left. Now, she said that the only way this thing would leave, and she had been attacked many times, was if she audibleized, audibleized some sort of something. And and I and she said I I sat there and I prayed and I asked God to cast off whatever this was, and it would not go. And my question was, and I pondered after the call. It was a very serious, very scary call.
+I had a call a couple of weeks ago from a woman who said that she had been in bed, believe this, with her children one night, and she was attacked, doctor. Attacked by some sort of demon or spirit that was actually waiting upon her, actually trying to sodomize and-
+
+[01:09:56] Malachi Martin:  
+Sure.
+
+[01:09:57] Art Bell:  
+And rape her.
+
+[01:09:58] Malachi Martin:  
+Sure.
+
+[01:09:58] Art Bell:  
+And she was unable to speak, unable to move, unable to utter anything. And in the middle of this attack, the phone rang. The answering machine came on. Somebody's voice began speaking, and whatever it was, left. Now, she said that the only way this thing would leave, and she had been attacked many times, was if she audibleized, audibleized some sort of something. And and I and she said I I sat there and I prayed and I asked God to cast off whatever this was, and it would not go. And my question was, and I pondered after the call. It was a very serious, very scary call.
 
 And I pondered afterwards, if God hears our prayers, those silently forward, then why would God not hear a silent plea, a scream, as it were? Why must something like this be audibleized?
 
@@ -523,7 +565,25 @@ There are mysteries about this entire situation, which we to which we have no an
 And there's no specific answer as to that.
 
 [01:12:05] Malachi Martin:  
-No specific answer. And you know, Art, the biggest problem is who is possessable? People are always asking me, "Am I liable to be possessed?" And we have tried to create a profile of the possessable person, but we have found that neither sex, nor education, nor colour, nor race, nor education, nor riches, nor poverty, nothing makes a difference. It's apparently to our mind, it's random, random choice. This is. I know very naughty people. Yes. Who are not a bit possessed, but just very naughty men and women. And then I know people who are not naughty at all, but lapse in one thing, and they do undergo possession.
+No specific answer. And you know, Art, the biggest problem is who is possessable? People are always asking me, "Am I liable to be possessed?" And we have tried to create a profile of the possessable person, but we have found that neither sex, nor education, nor colour, nor race, nor education, nor riches, nor poverty, nothing makes a difference. It's apparently to our mind, it's random, random choice.
+
+[01:12:32] Art Bell:  
+This is-
+
+[01:12:32] Malachi Martin:  
+I know very naughty people.
+
+[01:12:34] Art Bell:  
+Yes.
+
+[01:12:34] Malachi Martin:  
+Who are not a bit possessed, they're just very
+
+[01:12:36] Art Bell:  
+Very naughty.
+
+[01:12:36] Malachi Martin:  
+Naughty men and women. And then I know people who are not naughty at all, but lapse in one thing, and they do undergo possession.
 
 [01:12:43] Art Bell:  
 Knowing the nature of humans, if somebody has made in effect a pact with the devil, yes, yes, is it not more likely that those cases of possession would more frequently than not be the rich, the powerful, those who have attained great material success or wealth?
@@ -1345,13 +1405,19 @@ That's quite all right. A wonderful program, Art and Father Malachi. I think one
 Oh, yeah,
 
 [02:33:47] Caller 2:  
-Ernest J. Menard. Yes,
+Ernest J. Menard.
 
 [02:33:48] Malachi Martin:  
-Yes, yes.
+Yes, yes, yes, yes.
 
 [02:33:49] Caller 2:  
-And I was a seminarian at with the pre-mass attentions in L.A. for a while. But I wanted to talk. First of all, would you tell Art something about the three days of darkness when I'm done?
+And I was a seminarian at with the pre-mass attentions in L.A. for a while.
+
+[02:33:54] Malachi Martin:  
+Uh-huh, uh-huh.
+
+[02:33:55] Caller 2:  
+But I wanted to talk. First of all, would you tell Art something about the three days of darkness when I'm done?
 
 [02:34:02] Malachi Martin:  
 Yes, I will briefly.
@@ -1675,16 +1741,28 @@ A young priest.
 Yeah. Who was possessed? And it was long drawn out. It was bloody and disgusting, and took a heavy toll on everybody involved.
 
 [02:47:18] Art Bell:  
-Can you tell us the manner of the possession? How would a priest be possessed? Was he himself doing an exorcism? No,
+Can you tell us the manner of the possession? How would a priest be possessed? Was he himself doing an exorcism?
 
 [02:47:25] Malachi Martin:  
-No, no, no, no, no, no. He yielded piece by piece by piece.
+No, no, no, no, no, no, no. He yielded piece by piece by piece.
 
 [02:47:29] Art Bell:  
 Oh,
 
 [02:47:31] Malachi Martin:  
-Because it's never sudden. It's never sudden. It's just a little bit here and a little bit there. And he yielded to temptation. It wasn't sexual temptation either. It was pride and arrogance. And then this mystery of choice comes in the selectivity. As I say, I said before earlier in the broadcast. There's no profile. We try to create a profile. There's none. Some of them who some men who are very naughty are not possessed. Some men who are possessed are not very nasty in their lives. They're not crooks. They're not evil in that sense, but they are possessed. So, but why he yielded? God only knows. It's free will, of course. But it was a very distressing thing, and involved a lot of people. Involved his whole family. Involved his whole parish. Involved the local bishop. Wow. And was very distressing. And he emerged from it, but he succumbed after a short time. He he died. He died. He was he was cured. He was he was saved, but he died, and he came out of it, utterly white. And he was a young man with a big shock of red hair, and a young man, he was a young priest, but the rot had started very early on in his family. He had never told anybody anything about it, and it was the most distressing thing I've been through. It really was the most distressing one.
+Because it's never sudden. It's never sudden. It's just a little bit here and a little bit there. And he yielded to temptation. It wasn't sexual temptation either. It was pride and arrogance. And then this mystery of choice comes in the selectivity. As I say, I said before earlier in the broadcast. There's no profile. We try to create a profile. There's none. Some of them who some men who are very naughty are not possessed. Some men who are possessed are not very nasty in their lives. They're not crooks. They're not evil in that sense, but they are possessed. So, but why he yielded? God only knows. It's free will, of course. But it was a very distressing thing, and involved a lot of people. Involved his whole family. Involved his whole parish. Involved the local bishop.
+
+[02:48:23] Art Bell:  
+Wow.
+
+[02:48:25] Malachi Martin:  
+And was very distressing. And he emerged from it, but he succumbed after a short time. He died.
+
+[02:48:33] Art Bell:  
+He died.
+
+[02:48:33] Malachi Martin:  
+He was cured. He was he was saved, but he died, and he came out of it, utterly white. And he was a young man with a big shock of red hair, and a young man, he was a young priest, but the rot had started very early on in his family. He had never told anybody anything about it, and it was the most distressing thing I've been through. It really was the most distressing one.
 
 [02:49:00] Art Bell:  
 How did you come out of it?
@@ -1867,7 +1945,13 @@ The question I have for you, though, is now there's a person up here who is infe
 Who's in touch with what?
 
 [03:12:02] Caller 5:  
-Demons. I mean, you can actually see it because some of the stuff he does. Yes. And I was just wondering, as a Christian, should I even attempt to cast them out, or just leave them alone?
+Demons. I mean, you can actually see it because some of the stuff he does.
+
+[03:12:07] Malachi Martin:  
+Yes.
+
+[03:12:08] Caller 5:  
+And I was just wondering, as a Christian, should I even attempt to cast them out, or just leave them alone?
 
 [03:12:12] Art Bell:  
 Oh, that's a good question.
@@ -2137,7 +2221,25 @@ All right, you answered that in a very straightforward way, Doctor. Stand by. We
 Once again, here I am. My guest is Doctor Malachi Martin in Manhattan, up very late at this hour, and we'll get right back to him. Mars is coming. That's right, everybody. It's really coming. Mars is about to be this coming summer, it's about to be closer to Earth than it's been in 50,000 years. Your view of Mars through a high-class deep space telescope is going to be the best view there's been in 50,000 years. This is not to be missed, and so we have for you this wonderful big classic telescope. This is the monster of them all, folks. Comes on a tripod with an equatorial mount. It's absolutely the best scope for the money and deep space stargazing, planet hunting, and visiting real close up with Mars. What an opportunity! It's at `forthenightsky.com`. That's f o r the `nightsky.com`. And aside from just that event, worth seeing once in a lifetime. Getting a telescope for you and your family will begin to change your outlook on a lot of things in life. About who we are and where we are with reference to everything else that's out there. It's very educational as well as fun. The number, if you'd like to order for Christmas, is 1-800-394-3307. At forthenightsky dot com on the web. That's f o r the nightsky dot com on the web. Or 1-800-394-3307.
 
 [03:31:03] Art Bell:  
-All right, I'm sort of sorting through the faxes and questions that I'm getting. Dr. Martin, another one I want you to listen to here. Sure. Dr. Martin, I went to Brophy College Prep in Phoenix, the premier Jesuit high school in Arizona. Yes. Since I've left there, I've been tormented by a will that is other than my own. I've been forced to commit acts that I would never have dreamed possible myself. I have no control over them. I want to do otherwise, but I can't stop. I feel I've been violated spiritually. I've had my mind and will taken over by other spirits. I know I have felt a force in me driving me to do other than I want to do. I am not a Jesuit. I am more or less of the new spirituality that's out there. I feel I have been tormented by demons and have been possessed. I need to know how I can stop it. I want to have faith, and I'm but I'm scared. I believe each individual holds God within himself, but I'm so afraid of losing control to these others again that I can't hold any faith at all. What can I do?
+All right, I'm sort of sorting through the faxes and questions that I'm getting. Dr. Martin,
+
+[03:31:09] Malachi Martin:  
+Yes.
+
+[03:31:10] Art Bell:  
+Another one I want you to listen to here.
+
+[03:31:11] Malachi Martin:  
+Sure.
+
+[03:31:13] Art Bell:  
+Dr. Martin, I went to Brophy College Prep in Phoenix, the premier Jesuit high school in Arizona.
+
+[03:31:19] Malachi Martin:  
+Yes.
+
+[03:31:20] Art Bell:  
+Since I've left there, I've been tormented by a will that is other than my own. I've been forced to commit acts that I would never have dreamed possible myself. I have no control over them. I want to do otherwise, but I can't stop. I feel I've been violated spiritually. I've had my mind and will taken over by other spirits. I know I have felt a force in me driving me to do other than I want to do. I am not a Jesuit. I am more or less of the new spirituality that's out there. I feel I have been tormented by demons and have been possessed. I need to know how I can stop it. I want to have faith, and I'm but I'm scared. I believe each individual holds God within himself, but I'm so afraid of losing control to these others again that I can't hold any faith at all. What can I do?
 
 [03:32:06] Malachi Martin:  
 Go to the local priest, bishop, and get an exorcist.

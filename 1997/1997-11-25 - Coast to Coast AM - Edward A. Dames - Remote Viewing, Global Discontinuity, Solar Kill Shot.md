@@ -1952,10 +1952,10 @@ Last summer, and how those people over there were getting a little bit on edge a
 Dames.
 
 [02:40:13] Caller 15 (Tim):  
-Dames is what I'm saying. Dames.
+Dames is what I meant to say.
 
-[02:40:15] Art Bell:  
-Yes. Okay. Thank you. He. I mean, he's really saying exactly what I said a little while ago. You don't rule out the concurrence of a religious event. In other words, I always thought. I mean, are great arguments that go on about whether we were created or whether we are here through a process of evolution that began with lightning striking some sort of soup. Two could easily go together. That that lightning bolt hit the soup the way it did because a creator had it do that. And so, an event of the kind you are describing cannot be ruled out as a religious event, can it?
+[02:40:13] Art Bell:  
+D-A-M-E-S. Yes. Okay. Thank you. He. I mean, he's really saying exactly what I said a little while ago. You don't rule out the concurrence of a religious event. In other words, I always thought. I mean, are great arguments that go on about whether we were created or whether we are here through a process of evolution that began with lightning striking some sort of soup. Two could easily go together. That that lightning bolt hit the soup the way it did because a creator had it do that. And so, an event of the kind you are describing cannot be ruled out as a religious event, can it?
 
 [02:40:57] Edward A. Dames:  
 No, I agree. I agree 100% with you.
@@ -2534,22 +2534,28 @@ It's baloney, then.
 Well, the Soviets thought they had something, and it was you know, and DMSO was a part of it. But it, generally speaking, it, I won't say it's baloney, and I won't say it's completely a placebo. There may be some biochemistry behind it that that connects it with protection, but working side by side with the best DOD biochemists in the business, they said no.
 
 [03:20:11] Art Bell:  
-100 feet of ground above you is better. Yeah. Oh, wildcard line. You're on the air with Major Ed Dames.
+100 feet of ground above you is better. Yeah. Oh, wildcard line. You're on the air with Major Ed Dames. Hi.
 
 [03:20:19] Caller 27 (Frank):  
-Hi. Yes. Hi, Art and Ed, this is Frank in Seattle.
+Yes. Hi, Art and Ed, this is Frank in Seattle.
 
 [03:20:22] Art Bell:  
 Yes, sir.
 
 [03:20:22] Caller 27 (Frank):  
-I wanted to bring to your attention that you had a guest on a while ago by name of Charles Cagle.
+I wanted to bring to your attention that you had a guest on a while ago, Carl, by name of Carl Cagle, or Charles Cagle?
 
-[03:20:30] Art Bell:  
-You don't have to bring that to my attention.
+[03:20:29] Art Bell:  
+Cagle. You don't have to bring that to my attention.
 
 [03:20:32] Caller 27 (Frank):  
-Right. And I just I mentioned about you know he had said similar things to what Ed was saying. I know. And I thought I would you know bring that out. But I thought I also said too that that Richard Hoagland I don't think agrees with this type of assessment as far as what would happen here as far as the sun you know causing these problems.
+Right. And I just thought I'd mention about you know he had said similar things to what Ed was saying.
+
+[03:20:39] Art Bell:  
+I know.
+
+[03:20:40] Caller 27 (Frank):  
+And I thought I would you know bring that out. But I thought I also said too that that Richard Hoagland I don't think agrees with this type of assessment as far as what would happen here as far as the sun you know causing these problems.
 
 [03:20:58] Art Bell:  
 Well, we'll have a chance to ask Richard about that, but I would think that if what Ed suggests did occur, that the effects could be as suggested. Now, of course, Richard will comment on that. East of the Rockies, you're on the air with Major Ed Dames. Hello.

@@ -234,7 +234,13 @@ Well, I tell you what, when your baby gets here and starts about six or eight mo
 I believe it, sir. I think that little children are just like cats in that regard, and I think that it's very likely they see things we don't, and then civilization trains them away from believing they can see these things, and then sure enough, they don't.
 
 [00:34:25] Caller 5 (Matt):  
-That's right. Well, we're deprogrammed, and we've never told either one of our kids. It's just your imagination. You're seeing things. They said, "Well, we saw this and that." Oh, what it looked like?-
+That's right. Well, we're deprogrammed, and we've never told either one of our kids. It's just your imagination. You're seeing things. They said, "Well, we saw this and that." "Oh, what did it look like?"
+
+[00:34:36] Art Bell:  
+Uh-huh.
+
+[00:34:36] Caller 5 (Matt):  
+And-
 
 [00:34:38] Art Bell:  
 And you get the strangest darn stories, don't you?

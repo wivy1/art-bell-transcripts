@@ -1073,7 +1073,7 @@ All right.
 And I have not explored this, and the reason why we have not explored it is because what good would it do in terms of remote viewing? It's an adventure, but in my business we have to have feedback, and we've got to be able to validate our results. And until somebody goes up there and sees this, if you this sounds like science fiction, it does.
 
 [01:44:44] Art Bell:  
-Well, so when you say something is waking up, you're detecting some sort of change in the nature of the stasis of these things.
+Well, so when you say something is waking up, you're detecting some sort of change in the nature of the stasis of these things, these fetuses.
 
 [01:44:56] Edward A. Dames:  
 Okay, let me continue.
@@ -1940,10 +1940,10 @@ Wow. Was it malevolent in intent?
 No, absolutely not. No, it was an accident. It was a miscalculation on the part of its controllers. It was a mathematical miscalculation, and
 
 [02:52:25] Caller 8 (Pete):  
-But you're reasonably sure its controllers per se of earthly origin.
+But you're reasonably sure its controllers per se were not of earthly origin.
 
 [02:52:32] Edward A. Dames:  
-No, no, they could have been of earthly origin, but if they were in distant future. And this device was being sent through time, just happened to scratch the surface of gravity, space time, at that particular location, and in so doing, ruptured a membrane. Let's say,
+No, no, they could have been of earthly origin, but if they were, they were in the distant future. And this device was being sent through time, just happened to scratch the surface of gravity, space time, at that particular location, and in so doing, ruptured a membrane. Let's say,
 
 [02:52:50] Caller 8 (Pete):  
 Wow, a time travel related incident.
@@ -2402,7 +2402,7 @@ Yeah. Well, you mentioned one time you could not read in remote viewing or under
 That's correct. We can't. Often, the words and letters are being. We don't have the capability to do that, but we can extract all the ideas behind them.
 
 [03:13:37] Caller 17 (Larry):  
-It interested me as a Christian because I read that my God is the author of creation, and He is also called the Word. He's not just your God, is He?
+Oh, it interested me as a Christian because I read that my God is the author of creation, and He is also called the Word. He's not just your God, is He?
 
 [03:13:53] Edward A. Dames:  
 Well, we're getting in epistemology and eschatology here,

@@ -911,7 +911,13 @@ I think it's a fascinating situation when the Republicans are contemplating impe
 Our monster, yeah. Now, most of conservative talk radio all across America, all I hear is, "My God, how can the polls be saying this? It's impossible. What's happened to America? Why is the president so popular?" That's what everybody's asking. Why is he so popular?
 
 [02:21:55] Terence McKenna:  
-Because it's an issue where people can finally vote against having all this moralizing, right-wing, fundamentalist, holier-than-thou crap shoved down their throats, and people love to support the president, even if they think the very worst of him. In the case of his behavior with these women, I think it's a real resentment against. I mean, do you believe? You know, I read a statistic that some radical S and M scene went online on the internet, and it took them three days to get the computers cranked open enough to accept all of the calls from Washington D.C. So I just think it's a nest of vipers.
+Because it's an issue where people can finally vote against having all this moralizing, right-wing, fundamentalist, holier-than-thou crap shoved down their throats.
+
+[02:22:08] Art Bell:  
+Yeah.
+
+[02:22:08] Terence McKenna:  
+And people love to support the president, even if they think the very worst of him. In the case of his behavior with these women, I think it's a real resentment against. I mean, do you believe? You know, I read a statistic that some radical S and M scene went online on the internet, and it took them three days to get the computers cranked open enough to accept all of the calls from Washington D.C. So I just think it's a nest of vipers.
 
 [02:22:44] Art Bell:  
 Do you have that URL?

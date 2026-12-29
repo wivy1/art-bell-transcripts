@@ -2110,10 +2110,10 @@ Okay. That this question is unrelated to my guest, sir.
 Oh, it is?
 
 [02:48:24] Art Bell:  
-Yes, it is. Okay.
+Yes, it is.
 
 [02:48:25] Caller 10:  
-Well, had one more.
+Okay. Well, I had one more.
 
 [02:48:26] Art Bell:  
 Sure.

@@ -542,10 +542,10 @@ Yeah, but Phil Spector was producing records with a lot of African American wome
 Uh huh. Yeah. Well, he sure did that, didn't he?
 
 [00:45:15] Nancy Sinatra:  
-Yeah. Well, he knew what to do.
+Yeah. Well, he knew what to do. He was right.
 
 [00:45:17] Art Bell:  
-He was right. He's quite some guy, isn't he? He's kind of a crusty old, interesting guy to talk to.
+He's, uh, he's quite some guy, isn't he? He's kind of a crusty old, interesting guy to talk to.
 
 [00:45:27] Nancy Sinatra:  
 Yeah, isn't he?
@@ -1436,10 +1436,10 @@ And yet, the fundamental, the Islamic fundamentalists, for example, believe that
 And I agree. Listen, I agree with that, and that's why I don't believe that true Christianity is religion. See, religion is man seeking to gain God's acceptance by what he does, to earn God's acceptance through his merit. Christianity says man has no merit and can never be good enough for God to accept. And so we simply receive a gift of pardon that God offers us, and this puts us into a living personal relationship with God. It's not something you have to strive for, and it's a personal relationship. It's not going about you know trying to do things in order to earn God's acceptance. And God changes us from within, rather than us trying to change ourselves by our own good deeds and by our own self will. But I can see we're looking at religion as a whole. It must be bewildering.
 
 [02:49:25] Art Bell:  
-You can have that view. Yeah, absolutely.
+You can have- you can have that view.
 
 [02:49:26] Hal Lindsey:  
-I can understand it because
+Yeah, absolutely. I can understand it because
 
 [02:49:29] Art Bell:  
 All of us go out.
@@ -1610,7 +1610,13 @@ Oh, there are a lot of utilitarian good reasons for why something like that woul
 You bet.
 
 [03:15:09] Hal Lindsey:  
-And the only thing is that the downside is it allows someone who's in charge to centralize power and gain control over everybody with a chip.
+And the only thing is that the downside is it allows someone who's in charge to centralize power
+
+[03:15:17] Art Bell:  
+Yes.
+
+[03:15:17] Hal Lindsey:  
+and gain control over everybody with a chip.
 
 [03:15:19] Art Bell:  
 Yes. Well, how far are we from it? I mean, we swipe.
@@ -1619,7 +1625,13 @@ Yes. Well, how far are we from it? I mean, we swipe.
 Well, this is already there.
 
 [03:15:23] Art Bell:  
-Go to the grocery store. You go to the grocery store now and you swipe a card, a debit card or a bank card, to pay for what you just bought. Now, how much of a jump from that is it to an even more secure chips right here in the palm of my hand? Just move your hand over the barcode reader and you can buy whatever you want.
+Go to the grocery store.
+
+[03:15:24] Hal Lindsey:  
+The technology's there.
+
+[03:15:24] Art Bell:  
+You go to the grocery store now and you swipe a card, a debit card or a bank card, to pay for what you just bought. Now, how much of a jump from that is it to an even more secure chips right here in the palm of my hand? Just move your hand over the barcode reader and you can buy whatever you want.
 
 [03:15:42] Hal Lindsey:  
 The technology exists right now do it to have it have a chip that could be read from the satellite.
