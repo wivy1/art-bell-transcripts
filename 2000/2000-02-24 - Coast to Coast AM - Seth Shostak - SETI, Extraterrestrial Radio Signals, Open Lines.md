@@ -1625,7 +1625,7 @@ broadcast of the Olympics in Berlin to get to these aliens, and for their signal
 And so there was Hitler.
 
 [01:47:39] Seth Shostak:  
-Yes, exactly. Well, that now, mind you, maybe the aliens are judging us by Lucy or perhaps Mr. Ed. I don't know.
+Yes, exactly. Well, that's- Now, mind you, maybe the aliens are judging us by, by Lucy or perhaps Mr. Ed. I don't know.
 
 [01:47:48] Art Bell:  
 Then we're going to be wiped out.

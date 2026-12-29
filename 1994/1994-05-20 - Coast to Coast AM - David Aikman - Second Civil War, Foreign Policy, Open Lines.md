@@ -324,7 +324,13 @@ All right. The IAEA inspectors are now there, but the fuel rods have been pulled
 Well, the inspections the North Koreans are permitting would give the International Atomic Energy Agency a chance to look at the sort of nuclear history of the last few months, which is one of the things that has most concerned the UN. Because if you can follow the nuclear history, you can find out whether plutonium has been removed or not, and if plutonium has not been removed, at least that means that the North Koreans have not been doing anything that they shouldn't have been doing in the last, let's say, eight weeks, and that's an important change.
 
 [00:27:13] Art Bell:  
-It is, but the consensus seems to be that they may well already have one or two nuclear devices, perhaps crude, and our president had said the North Koreans must not be allowed to have one. Right. So again, he kind of did the two shovel there.
+It is, but the consensus seems to be that they may well already have one or two nuclear devices, perhaps crude, and our president had said the North Koreans must not be allowed to have one.
+
+[00:27:28] David Aikman:  
+Right.
+
+[00:27:29] Art Bell:  
+So, so again, he kind of did the two shovel there.
 
 [00:27:32] David Aikman:  
 Right. That's true, and of course, he has made about as unequivocal statements as you can make without looking. Let's hope he doesn't, but without looking, very very uncertain if he backs down.

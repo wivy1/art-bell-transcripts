@@ -1160,16 +1160,16 @@ Well, I'll tell you what I think they are. In in just to sum it up quickly, ther
 What would you say to the average person if they are on the edge of, or beginning to experience an encounter, would you say, A, embrace it and go with it, or B, run like hell?
 
 [01:26:25] Whitley Strieber:  
-Neither. I would say, take what you can from it, but be cautious and be wise, because if you embrace this totally, you're making yourself out to be a fool. If you run from it, you're wasting it. So, go for it.
+Neither. I would say, take what you can from it, but be cautious and be wise, because if you embrace this totally, you're making yourself out to be a fool. If you run from it, you're wasting it. So, go for it. Take what you can from it. Be careful.
 
-[01:26:45] Art Bell:  
-Take what you can from it. Be careful. Take each wary step, one at a time.
+[01:26:49] Art Bell:  
+Take each wary step, one at a time.
 
-[01:26:51] Whitley Strieber:  
-Exactly.
+[01:26:50] Whitley Strieber:  
+Exactly. Take it a step at a time.
 
-[01:26:51] Art Bell:  
-Take it a step at a time. I've got you. All right. East of the Rockies. Not a lot of time. You're on the air with Whitley Strieber. Hello.
+[01:26:53] Art Bell:  
+I've got you. All right. East of the Rockies. Not a lot of time. You're on the air with Whitley Strieber. Hello.
 
 [01:26:58] Caller 7 (Dave):  
 Yeah. This is Dave in Illinois.

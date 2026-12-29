@@ -169,6 +169,9 @@ Hi.
 [00:37:32] Caller 6 (Joy):  
 I'm delighted to speak with you again. I have an idea for how we can get to peace on this planet.
 
+[00:37:40] Art Bell:  
+Hmm.
+
 [00:37:41] Caller 6 (Joy):  
 Yeah, and it takes a little truth and openness, but it's a very doable thing.
 
@@ -215,10 +218,13 @@ It would generate immediately $0.5 trillion. $0.5 trillion. That's $500 billion 
 It would do so very much that is positive. It would create so much more the border issues. A lot of that would be negated because people could be growing things down in Mexico. They would have income down there also. Also, honorable income. It is one of the most honorable and magnificent plants. For 10,000 years, it has been utilized, and here it has been maybe 70 years or so that it's been lied about and deceived all of us. So, or not all of us, but for some extent. So, I think it's time that we talk about it.
 
 [00:39:34] Art Bell:  
-I know I know I know I know
+I know, I know, I know, I know. I know.
 
 [00:39:36] Caller 6 (Joy):  
-I know really.
+I think we really have-
+
+[00:39:36] Art Bell:  
+I know.
 
 [00:39:37] Art Bell:  
 But remember, there is a war on drugs, which it got abs. It was such a shame that marijuana got included. The hemp plant got included in the war on drugs. What a mistake! And of course, once a government makes a mistake, it doesn't very easily turn it around. Now, I would make the case that marijuana, as smoked, is far, far less dangerous than alcohol. Far less costly to the economy than alcohol. The reason I think that it was banned, well, because it slows people down. Some might say it makes them lazy. And America, oh, America, likes its people active, workaholics. It wants workaholics. And if you're going to just sit down and sort of enjoy the world and look at the flowers and think everything is wonderful and beautiful, you're not working, and that costs the economy money, and that, my friend, is why I think it is not legal. From the Philippines, I'm Art Bell. Morning, everybody. Afternoon, evening, whatever it is, wherever you are, worldwide. This indeed is Coast to Coast AM. Dr. Bernard Haisch is an astrophysicist. He's an author of over 130 scientific publications, so he has not perished. He serves as a scientific editor of the Astrophysical Journal. He did that for 10 years. Was principal investigator on several NASA research projects. His professional positions include staff scientist at the Lockheed Martin Solar and Astrophysics Laboratory and deputy director of the Center for Extreme Ultraviolet Astrophysics at the University of California. Good heavens! Of course, in Berkeley. In addition, he was also editor in chief of the Journal of Scientific Exploration. Now, those are heavy, heavy-duty credentials. And what is he here to talk about? Well, we're about to find out. His book, "The God Theory: Universes, Zero-Point Fields, and What's Behind It All." That's a-it's quite a claim of territory to be covering in an interview like this with a resume like that, in a moment, Doctor Haisch.
@@ -692,10 +698,10 @@ Doctor, just before we launch into phone calls, which we're about to do here, is
 Well, I guess I want to talk for a couple of minutes about what I'm doing currently, which is working on the Digital Universe, because I agree with you that science education in the U.S. is a problem, and one of the things is that the internet is has such potential to educate people and to inspire, especially young people, to begin to investigate the nature of the cosmos and to have careers in science. So, with the Digital Universe, we founded a foundation of which I'm president, called the Digital Universe Foundation, and our objective is to create, in effect, what would be kind of a PBS of the web, in the same way that the public television system is sort of separate from the commercial system and provides a high quality level of both entertainment and education. We're trying to form a part of the web that will be a place where experts can identify worthwhile material, provide new content, provide interesting ways to present trips through the human body and trips through the universe and all sorts of valuable educational tools in an area of the web that is sort of segregated from the rest. And we call the Digital Universe. And so I invite the listeners to go to `digitaluniverse.net` to see what I'm talking about. But it's a very ambitious program that ultimately I think will result in what Carl Sagan would have called the Encyclopedia Galactica. That's what we hope to create over the next few years, the next few decades with the Digital Universe.
 
 [02:02:59] Art Bell:  
-That's `digitaluniverse.net`. dot net
+That's `digitaluniverse.net`.
 
-[02:03:02] Bernard Haisch:  
-That's correct.
+[02:03:01] Bernard Haisch:  
+Dot net. That's correct.
 
 [02:03:03] Art Bell:  
 Okay. Well, we can certainly send you some visitors. No question about that.
@@ -704,7 +710,13 @@ Okay. Well, we can certainly send you some visitors. No question about that.
 All right, away we go. Let's see. Let's go to Mike in Ohio. You're on the air with Dr. Haisch.
 
 [02:03:17] Caller 7 (Mike):  
-Good evening, Art and Dr. Haisch. Another top ten show, guys. Art, thank you. I can hear Terence McKenna's just beaming from the afterlife from hearing Dr. Haisch link God and novelty as scientifically as possible. I can only imagine the book you might write, Dr. Haisch, if you did DMT. Dr. Haisch,
+Good evening, Art and Dr. Haisch. Another top ten show, guys. Art-
+
+[02:03:22] Art Bell:  
+Thank you.
+
+[02:03:23] Caller 7 (Mike):  
+I can hear Terence McKenna's just beaming from the afterlife from hearing Dr. Haisch link God and novelty as scientifically as possible. I can only imagine the book you might write, Dr. Haisch, if you did DMT. Dr. Haisch,
 
 [02:03:38] Bernard Haisch:  
 I've heard of that. I'm not anxious to take it, but I've heard of that.

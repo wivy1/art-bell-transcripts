@@ -845,10 +845,34 @@ Okay.
 So I think that was a kind of interesting, especially since it was way before Syria or anything else like that.
 
 [01:22:15] Art Bell:  
-Right. Okay. You've got one more big thing. Oh
+Right. Okay. You've got one more big thing?
 
-[01:22:18] Caller 6 (Stephen):  
-Yes. And how that ties into? By the way, the first thing I was talking about when you asked me, what do you think would really happen? I think chemical attacks, serious chemical attacks and serious decimation of like European economy would absolutely affect our economy and would just destroy our way of life. So I do believe that that would be one of the things that would bring about a dramatic change in our way of life. Beyond that, the third thing I want to talk about was actually your first caller, where he said he started to talk about like current generation, like stop looking at their iPhones. I mean, I'm from that generation. Yes, and honestly, like in my opinion, the problem is mostly not our generation, but rather just in general, we aren't any worse than any previous or any preceding generation, baby boomers, what have you, are no treat. Have been no no particular boon to the country. It's just that if you look at how horribly set up the country is, just structurally, how many just structural differences, disadvantages that we have for like the future, be it population growth rates, whatever you want to call it, whatever you want to bring up. Honestly, we have so many things coming to a head at this point where there has to be a dramatic change, or right, right, we're just totally kind of screwed.
+[01:22:17] Caller 6 (Stephen):  
+Oh, yes. And how that ties into? By the way, the first thing I was talking about when you asked me, what do you think would really happen? I think chemical attacks, serious chemical attacks and serious decimation of like European economy would absolutely affect our economy and would just destroy our way of life. So I do believe that that would be one of the things that would bring about a dramatic change in our way of life. Beyond that, the third thing I want to talk about was actually your first caller, where he said he started to talk about like current generation, like stop looking at their iPhones. I mean, I'm from that generation.
+
+[01:23:01] Art Bell:  
+Yes.
+
+[01:23:02] Caller 6 (Stephen):  
+And honestly, like in my opinion, the problem is mostly not our generation, but rather just in general, we aren't any worse than any previous or any preceding generation, baby boomers, what have you, are no treat. Have been no no particular boon to the country. It's just that if you look at how horribly set up the country is, just structurally, how many just structural differences, disadvantages that we have for like the future, be it population growth rates, whatever you want to call it.
+
+[01:23:17] Art Bell:  
+Well-
+
+[01:23:17] Caller 6 (Stephen):  
+Whatever you want to bring up.
+
+[01:23:19] Art Bell:  
+What-
+
+[01:23:19] Caller 6 (Stephen):  
+Honestly, we have so many things coming to a head at this point where there has to be a dramatic change, or-
+
+[01:23:24] Art Bell:  
+Right, right, right.
+
+[01:23:25] Caller 6 (Stephen):  
+We're just totally kind of screwed.
 
 [01:23:47] Art Bell:  
 Right. Well, when the fertilizer hits the fan, we'll find out what this generation is made of. I wonder how they would react. It is kind of an interesting question in a lot of ways, because of course, when Vietnam was the issue, many declined to participate. Went Canada and did other things. So I don't think we're going to find out really the answer to that question until, as I mentioned, the fertilizer hits the fan. Going overseas to Sean. Hello.

@@ -959,7 +959,13 @@ Actually, he's got now a new book, Cosmic Conspiracy, the Millennium version. At
 No, I didn't get a chance to hear the show last night.
 
 [01:19:45] Art Bell:  
-He suggested that indeed such a prophet as yourself will come, one who is seen to be accurate. Boom, boom, boom, boom, boom. But that this prophet may well be the Antichrist. So I want to know. Okay. Inquiring minds want to know. Are you in fact the Antichrist? This is a yes or no question.
+He suggested that indeed such a prophet as yourself will come, one who is seen to be accurate. Boom, boom, boom, boom, boom. But that this prophet may well be the Antichrist. So I want to know.
+
+[01:20:06] Sean David Morton:  
+Okay.
+
+[01:20:07] Art Bell:  
+Inquiring minds want to know. Are you in fact the Antichrist? This is a yes or no question.
 
 [01:20:15] Sean David Morton:  
 Well, you see, I used to be because my grandmother used to call me that when she used to chase me around the house with a belt trying to give me a whooping. And she said, "You come back here, you little Antichrist, you!" So the world better be happy that I grew out of it. Because if I didn't, you'd all be in a whole bunch of trouble. You better be glad that my Irish grandmother caught me and gave me a whooping with that belt. So

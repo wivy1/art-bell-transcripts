@@ -1507,10 +1507,13 @@ More men aren't insulted by what you say.
 Men are insulted?
 
 [01:57:36] Caller 12 (Catherine):  
-I- my male friends would be very insulted by what you're saying. I just- it's just-
+I- my male friends would be very insulted by what you're saying. I just- it's just unbelievable.
 
 [01:57:41] Rosalie Osias:  
 You must have a very unique group.
+
+[01:57:42] Art Bell:  
+I don't know.
 
 [01:57:44] Caller 12 (Catherine):  
 Well, I don't know. I just- I'm not trying to be a prude or something, but the idea that, you know-

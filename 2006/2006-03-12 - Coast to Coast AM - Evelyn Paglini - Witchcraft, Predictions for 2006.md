@@ -1340,13 +1340,22 @@ No, no, no, no, no. If you were to put a curse on somebody,
 Yeah.
 
 [01:17:20] Art Bell:  
-There is popular legend that there's karma, right?
+There is popular legend that there's karma, and-
 
-[01:17:25] Evelyn Paglini:  
-And so you would pay the price.
+[01:17:23] Evelyn Paglini:  
+Right.
 
-[01:17:25] Art Bell:  
-That's my question, young.
+[01:17:24] Art Bell:  
+And, and you-
+
+[01:17:24] Evelyn Paglini:  
+So you would pay the price or not?
+
+[01:17:26] Art Bell:  
+That's my question, yeah.
+
+[01:17:27] Evelyn Paglini:  
+Yeah.
 
 [01:17:27] Evelyn Paglini:  
 If you have justification, no. If that person is an innocent victim, yes.
@@ -2027,7 +2036,7 @@ Yes.
 Then you can push the white button, allow the elevator door to ascend and close again, And when ready, they will again push the red button, allow it slowly to descend, and their second spirit guide will come out.
 
 [01:51:14] Art Bell:  
-Only natural.
+Holy mackerel.
 
 [01:51:15] Evelyn Paglini:  
 So they will receive both a male and a female spirit guide by doing this. They will be able to use the spirit guide for as long as that guide decides to remain present. When their task has been finished, then they will leave, and another, if necessary, can be retrieved with this test.

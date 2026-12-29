@@ -1266,10 +1266,22 @@ Yeah, and I think to slightly change the metaphor, what I'm saying is that there
 Yes.
 
 [01:29:57] Guy Finley:  
-And then there is the kind of life that I'm describing-that is indeed not only possible, but I believe what we're here for, where we realize that trying to win those kind of races just spends our life on a track created by something that really has no essential value. I hear that. See…
+And then there is the kind of life that I'm describing-that is indeed not only possible, but I believe what we're here for, where we realize that trying to win those kind of races just spends our life on a track created by something that really has no essential value to…
+
+[01:30:18] Caller 2:  
+I hear that.
+
+[01:30:19] Guy Finley:  
+See…
+
+[01:30:20] Caller 2:  
+I hear that.
+
+[01:30:20] Guy Finley:  
+That's all I'm saying.
 
 [01:30:21] Caller 2:  
-I hear that. That's all I'm saying. I think I'm in the middle of all that because I get mad, but yet I rationalize my good behavior.
+I think I'm in the middle of all that because I get mad, but yet I rationalize my good behavior.
 
 [01:30:26] Guy Finley:  
 What good is it to run a race and cross the finish line and get ready to get your trophy and the starting and bang, the starting gun goes again? You have to go run the race again.
@@ -1886,7 +1898,13 @@ But if it takes you away from your goal.
 Well, then obviously.
 
 [01:59:14] Caller 6 (Don):  
-And being the person you are, you're very goal oriented. I am. Most of your descriptions were goal oriented, on selling a book or getting a particular town for your radio station.
+And being the person you are, you're very goal oriented.
+
+[01:59:19] Art Bell:  
+I am.
+
+[01:59:19] Caller 6 (Don):  
+Most of your descriptions were goal oriented, on selling a book or getting a particular town for your radio station.
 
 [01:59:28] Art Bell:  
 Yeah, I'm a serious Type A personality without apology.
@@ -2129,7 +2147,25 @@ Yes.
 And I had five or six packages out. I was all concerned about it. And yes, what happened was, is like you know, at that time I was consumed emotionally about something that I could not control.
 
 [02:14:46] Art Bell:  
-Ah, but you see, you can control it. In other words, I tracked and I tracked and I tracked until I found out what happened. Right. Then I took steps and went and got my delivery. Yeah. I became proactive. I didn't just steam. I steamed, but then I did. I reacted. I did a positive thing that ended up in a positive resolution for me.
+Ah, but you see, you can control it. In other words, I tracked and I tracked and I tracked
+
+[02:14:53] Caller 9 (Jim):  
+Right.
+
+[02:14:54] Art Bell:  
+until I found out what happened.
+
+[02:14:56] Caller 9 (Jim):  
+Right.
+
+[02:14:56] Art Bell:  
+Then I took steps and went and got my delivery.
+
+[02:15:00] Caller 9 (Jim):  
+Yeah.
+
+[02:15:01] Art Bell:  
+I became proactive. I didn't just steam. I steamed, but then I did. I reacted. I did a positive thing that ended up in a positive resolution for me.
 
 [02:15:14] Caller 9 (Jim):  
 Okay. Well, I'll try to put it in another context. Okay. Okay. What he was saying, what I think Mr. Finley was saying, is that we're all concerned about what's happening. We know, like your book addresses that. There's a an unknown, you know, quantity. Like you know, the world is going at the pace it's going is self-destructing. We know that. What he's saying is, is that if you get yourself involved emotionally, and if you're overwhelmed by it, there's no way that you can see the outcome or the explanation for it. Do you understand what I'm saying?
@@ -2309,7 +2345,13 @@ Well, what I would like to see constructively, and I've been angry. Believe me, 
 And that would be an enemy that's not within, I would think.
 
 [02:29:29] Art Bell:  
-No, that's an external enemy. Yeah. You're absolutely right. Thank you. Take care. Yes, they've got hearings going with IRS horror stories, of which there are many, and there is not going to be a resolution to it because the IRS is a power base that allows the government to socially manipulate our behavior. It's the name of that game. And I suppose when I do a commercial, I'm trying to socially manipulate you as well. Hell.
+No, that's an external enemy.
+
+[02:29:31] Caller 12:  
+Yeah.
+
+[02:29:32] Art Bell:  
+You're absolutely right. Thank you. Take care. Yes, they've got hearings going with IRS horror stories, of which there are many, and there is not going to be a resolution to it because the IRS is a power base that allows the government to socially manipulate our behavior. It's the name of that game. And I suppose when I do a commercial, I'm trying to socially manipulate you as well. Hell.
 
 [02:29:59] Ramona Bell:  
 And this is Ramona Bell back on the air, giving you some travel tips, especially for our very large group who is going to be going with us to Athens, Egypt. We're going to Israel, several island, several of the Greek islands, making a stop in Naples, Italy, and we are also going to be ending our cruise in Rome. For all of those who are going with us but are not going to Athens to spend a couple of days there, you will be arriving in Athens on October the 1st. On excuse me, October the 2nd, at the port of Athens, and we will be departing at 5 p.m. in the evening. Just so you know, when you're doing international travel, you must be at the airport at least two hours before your flight takes off. It's extremely important that you do this. It's for baggage checks. It is to make sure that you are going to be with your baggage, and this is very important because if you're not there, but your bags are, they're going to be left behind. So, be sure to check your tickets and your itineraries to check connecting flights. Just make sure that all of the material that you have you read in advance of this trip. Now, beginning In Greece, once we depart, we will spend one day at sea, which is the day that we are going to be doing our picture taking. And for those who are traveling with us, we are going to do it in one day. That means everyone will have to take their pictures with us on the day of the third while we are at sea, and it will be from 1 until 3 in the afternoon at a place that will be announced on board the ship. Our first stop is going to be in Alexandria, Egypt. And for those who are not prepared for Alexandria, let me inform you of the temperatures there. The temperatures in Alexandria currently at this time of year are going to be between the high 90s. You know, high 90s with maybe one day of rain during the year. Though the last moment that I had checked the weather in Egypt, it was raining. So be prepared for extremely warm weather.
@@ -2493,7 +2535,19 @@ Well, how do you think they would go about doing that?
 Well, I don't know. If it depends on your point of view, you can view what occurred as a coincidence that satellite just happened to lose Earth lock, which is what GE Americom said at the moment that caller got to a critical point, and it was a great, incredible coincidence. Or you could take the point of view that somebody knocked us off the air. I don't know which is true. What do you think?
 
 [02:50:32] Caller 15 (John):  
-Well, I think that somebody did knock you off the air. Well, I seriously think that. It's. I mean, I seriously think that. Who knows if this story is true or not?
+Well, I think that somebody did knock you off the air.
+
+[02:50:34] Art Bell:  
+Mm-hmm. Well…
+
+[02:50:35] Caller 15 (John):  
+I seriously think that.
+
+[02:50:37] Art Bell:  
+It's…
+
+[02:50:37] Caller 15 (John):  
+And, uh, I mean, I seriously think that. Who knows if this story is true or not?
 
 [02:50:44] Art Bell:  
 Ah, that's right. But I would think that knocking us off the air in the middle of something like that only underlines the probability that the story was true. And if they had left him on the air, people might dismiss it as a total nutcase. But the fact that we went off the air gives credence to what he was saying. So, you know, if their aim was to somehow censor what he was saying, it had the opposite effect. By the way, what are you doing on Okinawa?

@@ -141,7 +141,7 @@ And you're saying that you actually at times get audio with the, you know, I say
 Yes, I do. I hear screams.
 
 [00:16:30] Art Bell:  
-Oh, yeah.
+Ay yi yi.
 
 [00:16:31] Evelyn Paglini:  
 Oh yeah. I feel the panic. I feel the chill go through me, and the images I see. I have to turn off. I have to turn away.
@@ -1578,7 +1578,13 @@ So you're suggesting that somebody at 19.5 wouldn't have the problem?
 Depending upon whether they're commercial or natural hives and the size of the comb and the resonant frequencies. I mean, this whole model goal fits together. It's testable. I'm not trying to prove this tonight. I'm trying to put an idea out there so others can help prove it.
 
 [02:08:59] Art Bell:  
-Right. No, I'm you there. All right, so, Pat, you have a lot of bees.
+Right. Right. No, I'm with you there.
+
+[02:08:59] Caller 7 (Pat):  
+Oh!
+
+[02:09:01] Art Bell:  
+All right, so, Pat, you have a lot of bees.
 
 [02:09:03] Caller 7 (Pat):  
 And they're so nice.
@@ -1779,13 +1785,13 @@ Exactly. Going through a phone system, it's, what, 5,000 hertz?
 At best, more like three, probably. Anyway, Richard, look, it's interesting. I bought the whole torsion field physics concept and its effect on virtually everything. Again, I'm not sure that you've proven a change in frequency, and then beyond that, that's what happened to the hives, but could be. Charles in Ormond Beach, Florida. You're on the air with Richard.
 
 [02:21:35] Caller 14 (Charles):  
-Okay, that's Ormond Beach. It's a suburb of Daytona. Yeah, I'd like to address my question to Mr. Hoagland's reference to the climate or the cyclical climate in the universe. I personally am intrigued by his reference to the physics, the kind of physics you mentioned? It was the-
+Okay, that's Ormond Beach. It's a suburb of Daytona. Yeah, I'd like to address my question to Mr. Hoagland's reference to the climate or the cyclical climate in the universe. I personally am intrigued by his reference to the physics, the- what was the kind of physics you mentioned? It was the-
 
 [02:22:02] Richard C. Hoagland:  
 Well, it's the field where the papers are all published is called torsion field physics.
 
-[02:22:07] Caller 14 (Charles):  
-Torsion physics. Now, I you can laugh at me and you can throw eggs at me if you like, probably tainted with melamine from the chicken feed, but I am convinced I've had and still have the theory of everything and had it for years. Now, I find your torsion physics an element in that theory. And here's my question I pose to you: Can you see? And it's pretty profound in the ever-expanding universe, and Earth's participation as a piece of matter in that expansion, the having a relation to the climate in the universe, and of course subsequently a climate change on Earth, right down to the bees.
+[02:22:06] Caller 14 (Charles):  
+That's it. Torsion physics. Now, I you can laugh at me and you can throw eggs at me if you like, probably tainted with melamine from the chicken feed, but I am convinced I've had and still have the theory of everything and had it for years. Now, I find your torsion physics an element in that theory. And here's my question I pose to you: Can you see? And it's pretty profound in the ever-expanding universe, and Earth's participation as a piece of matter in that expansion, the having a relation to the climate in the universe, and of course subsequently a climate change on Earth, right down to the bees.
 
 [02:22:49] Richard C. Hoagland:  
 Well, first of all, the universe is too big a canvas. The landscape we're talking about is the solar system, which is a central star orbited by eight planets, one dethroned planet, and a bunch of other junk, and probably a couple of guys out there, you know, besides Sedna and what's her name that we haven't found yet. And it's the orbiting rotations in this torsion field model that change the ripples, the three dimensional ripples in the spacetime fabric in the ether, going on between all of these bodies, which interacts with everything in the system, including the biology going on here on planet Earth. And if there's biology on Mars, it would interact with that in the same way. Now I know because I've measured it that these celestial alignments between spinning celestial objects changes this torsion field physics. I've been able to measure the actual changes on a computer screen. I've got screenshots. I'm putting them up. I've got them in papers. I've sent them to other colleagues. I'm going to put them as, you know, correlative evidence in this series of papers we're going to put up in the next few days.

@@ -1649,7 +1649,13 @@ Hey, Art. I just wanted to have a quick share something with you guys. I had my 
 My God. Well, how would you know? How would you know that?
 
 [02:25:25] Caller 12 (Thomas Short):  
-Well, I'm getting to get into that. This is pretty cool. Add my and a guy in military fatigues who I had no idea who it was. So fast forward to the next morning, my dad gets a phone call. Found out grandma died. Okay, so and then we went down to her where she was getting cleaning stuff going out. And I told my dad that he had a sister that passed away, which was an aunt of mine. He goes, "You're full of it." Fast forward two years later, we go to a family reunion. My dad's parents were split up, and my grandpa was telling my dad that he had a sister that died between him and his sister, and he was just looking at me, glaring at me like totally crazy. And the guy in the military fatigues, I later found out, was my grandpa who died in the First World War, one of my grand-
+Well, I'm getting to that.
+
+[02:25:26] Art Bell:  
+Okay.
+
+[02:25:26] Caller 12 (Thomas Short):  
+This is pretty cool. Add my and a guy in military fatigues who I had no idea who it was. So fast forward to the next morning, my dad gets a phone call. Found out grandma died. Okay, so and then we went down to her where she was getting cleaning stuff going out. And I told my dad that he had a sister that passed away, which was an aunt of mine. He goes, "You're full of it." Fast forward two years later, we go to a family reunion. My dad's parents were split up, and my grandpa was telling my dad that he had a sister that died between him and his sister, and he was just looking at me, glaring at me like totally crazy. And the guy in the military fatigues, I later found out, was my grandpa who died in the First World War, one of my grand-
 
 [02:26:05] Albert Taylor:  
 Mm-hmm.

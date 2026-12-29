@@ -764,7 +764,7 @@ Right. I heard it in that first recording, without question.
 Absolutely. Yep.
 
 [01:03:37] Art Bell:  
-Is that
+Is that the- is it-
 
 [01:03:38] Scott Nelson:  
 There's just too many characteristics of language evident in the tapes that they that it's undeniable. It's undeniable anymore.
@@ -1090,7 +1090,13 @@ Distance apart. Yeah.
 But same place, different day.
 
 [01:27:18] Ron Morehead:  
-Different day. Well, some of the different day. Yeah, the first two were the same day. Well, no, I can't say that either. We've got a lot of recordings, Art. All of us are recording. I've got hours of this stuff.
+Different day. Well, some of them different day.
+
+[01:27:19] Art Bell:  
+Generally.
+
+[01:27:20] Ron Morehead:  
+Yeah, the first two were the same day. Well, no, I can't say that either. We've got a lot of recordings, Art. All of us are recording. I've got hours of this stuff.
 
 [01:27:29] Art Bell:  
 Really?

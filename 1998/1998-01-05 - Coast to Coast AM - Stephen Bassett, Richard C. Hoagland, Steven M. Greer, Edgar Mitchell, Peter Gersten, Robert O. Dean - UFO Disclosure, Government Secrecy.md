@@ -935,16 +935,28 @@ People in the military have had personal contact with extraterrestrials, Peter.
 Okay, but we don't have to rely on the government. Let's take responsibility. In other words, when we're ready for contact, the signpost, the measure is the fact that we take our power back from the government and determine what is going on, not relying on anybody else.
 
 [02:28:43] Robert O. Dean:  
-You don't think we can demand open hearings from Congress and get the first base on that?
+You don't think we can demand open hearings from Congress and get to first base on that?
 
 [02:28:47] Peter Gersten:  
-So, hey, listen, open hearings have been going on for the last 20, 30 years, right? All of a sudden, open hearings go. You're talking about
+Yeah. So, hey, listen, open hearings have been going on for the last 20, 30 years, right?
+
+[02:28:52] Robert O. Dean:  
+Well-
+
+[02:28:52] Peter Gersten:  
+All of a sudden, open hearings-
+
+[02:28:53] Robert O. Dean:  
+No.
+
+[02:28:53] Peter Gersten:  
+Go. You're talking about-
 
 [02:28:54] Robert O. Dean:  
 We've never had an open hearing.
 
 [02:28:55] Peter Gersten:  
-We're talking about classified information.
+You're talking about classified information.
 
 [02:28:57] Robert O. Dean:  
 Yes,
@@ -956,7 +968,7 @@ It's not going to remain open.
 We're talking about national security, and whose security are we talking about here?
 
 [02:29:04] Peter Gersten:  
-National security. Let me tell you, Congress is not going to be allowed to talk about national security hearings issues in front of the press-they're not going to be able to do it.
+Okay, national security. Let me tell you, Congress is not going to be allowed to talk about national security hearings issues in front of the press-they're not going to be able to do it.
 
 [02:29:16] Stephen Bassett:  
 Who won't be here if I could? Fellows, let me step in for a second. What intrigues me about this discussion? There's several things that intrigue me. The first one is this: the everyone brings into this field their own particular background, and they're going to have to deal with the field in the basis of where they're coming from. And of course, this is what paradigm is all about: reviewing the world and then rechanging it, always again from a single perspective. Peter, of course, comes from a background of law and particularly criminal law, which is a fundamentally an adversarial process in which you take on an adversary. And as a result, he's approaching it that way. He's using that kind of terminology. Some, Bob, on the other hand, has kind of worked with the government. He's been there. He's been in the military. He has a lot of affection for the military. He served well, and I think he enjoyed his service. So he wants to see a bridge occur in which we're really kind of partnering our way to this paradigm. So what you have are two different life approaches to the same issue. But what's more important, the point I'd like to make is this: what I these kinds of discussions are what I call pre-paradigm analysis, meaning that intelligent people, not a few but thousands, and even institutions and think tanks, sitting around and discussing these things, this pre-paradigm analysis of how we take this and what is going to work, what's not going to work, what may be going on, so that as we move through disclosure, we have a platform from which to build. Unfortunately, since the media is hard to describe, the media they're virtually it's a joke to them. Academia is frozen solid with silence, and the government, of course, is playing a game. There is no pre-paradigm analysis. We're building up to the big surprise. This is a big mistake. I love this kind of talk. I love to see it.

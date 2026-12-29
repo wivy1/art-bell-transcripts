@@ -302,7 +302,13 @@ Oh yeah, well you're in a broom closet. It's weightless, and you don't want anyt
 Oh no, you don't want floating. No.
 
 [00:25:45] David Adair:  
-No, so well they made a really interesting material that could absorb nastiness away from you, and still kind of keep you dry. So and transfer we call Johnson. You get the disposable diaper, and that's where it came from.
+No, so-
+
+[00:25:46] Art Bell:  
+'Course not.
+
+[00:25:46] David Adair:  
+Well they made a really interesting material that could absorb nastiness away from you, and still kind of keep you dry. So and transfer we call Johnson. You get the disposable diaper, and that's where it came from.
 
 [00:25:57] Art Bell:  
 You're kidding, really?
@@ -812,10 +818,22 @@ Right, it's a fusion reaction. You collide with the particles accelerators. You 
 And so you get a fusion reaction. And you hold it all in a containment with electromagnetics.
 
 [00:56:37] David Adair:  
-Right. You use. Let me back. Okay, let's back up to the beginning of all this. I started working on this design, and as years went on, I was about 15 years old. When I come to the end of my math capabilities, I just could not extend the algorithms of this thing, which would map out a containment field, and you gotta understand this is 1969. Right. There's no laptop, there's no CDs, no hard disk, no CD-ROMs drive. Right. There's no, you know, cellular phones, no faxes, no beepers. All I've got is a chalkboard, pencil and paper, and a slide rule. Handheld calculators didn't come out till about eight, nine years later. That's right.
+Right. You use. Let me back. Okay, let's back up to the beginning of all this. I started working on this design, and as years went on, I was about 15 years old. When I come to the end of my math capabilities, I just could not extend the algorithms of this thing, which would map out a containment field, and you gotta understand this is 1969.
+
+[00:57:04] Art Bell:  
+Right.
+
+[00:57:05] David Adair:  
+There's no laptop, there's no CDs, no hard disk, no CD-ROMs drives.
+
+[00:57:12] Art Bell:  
+Right.
+
+[00:57:13] David Adair:  
+There's no, you know, cellular phones, no faxes, no beepers. All I've got is a chalkboard, pencil and paper, and a slide rule. Handheld calculators didn't come out till about eight, nine years later by Texas Instruments.
 
 [00:57:22] Art Bell:  
-That's right.
+That's right. That's right.
 
 [00:57:24] David Adair:  
 So I am down to bare bones with sticks and stones here, Bud. And I saw, and I've worked math, math, math until I was working something I didn't even know a name for it really until later. Y'all call it quantum mechanics. So in quantum physics area where I was working in the math area, I just come to the end of my rope. So my science teacher, if you imagine high school science teacher, got to deal with me. He looked at my math work and he took it over to some colleagues at Ohio State University. They looked at it and they're going, God, where'd you get this? Looks like it's from Cambridge. And he goes, No, man, it's from this kid out here in the cow fields. So anyway, they put a stamp on it and mailed it. There's no other way to mail, y'all. So they mailed the thing over to Cambridge, England, to a little guy named Stephen Hawking. Hawking takes a look at it and Steve Hawking, yeah, and he finds it interesting. And three weeks later, I'm taken to Ohio State during my summer vacation to see some people and my science teacher takes me there. Morris Martin takes me there, and we get there and we go in a room. First thing I see is all my math scattered all over the drawing boards, and I kind of get a little upset about that. Who's messing with my work? And I hear this little voice yell, "Your work, indeed." I go, "Yeah," and I take a closer look. I went, "Oh, somebody else's work." I went, "Science, you can change that down on the lower end of the board there." And this little guy stands up with a cane. He goes, "Indeed," and he says, "Show me." I said, "Sure. Watch this. This is how you can validate this theorem." So I do this, and write this down. And he goes, "How do you validate it?" And I said, "Rocket engine." So he went, "Holy smokes!" He said, "Have a seat." And that was Stephen Hawking, and he had come to Ohio State for a couple of reasons. He worked with a place called Battelle Memorial. It's a big think tank up there, and I think this-yeah, this was 1969, just beginning of it, or no summer of '69. And we sat there and we talked for a while. So for about two days, while he was doing some work for Battelle, I spent time with him, and he was a big help in the math area. I bet. And see, this is what-20, oh, what, 30 years ago? Sure. So nobody knew anybody, you know, Hawking. He's just-he was in his early 20s. I mean, he was the only young guy. But we kind of hit it off pretty well. He's a real nice guy. He was even frail then, and he was on a cane. You could tell there's something bothering him. But anyway, the only thing we could come up with after we got through, and he was stuck in the same area I was, we both come to the end of our rope in the algorithms because we needed very powerful, fast computers, and we had nothing available at the time. So we could only sustain the field maybe for five seconds. But let me tell you, five seconds is a lifetime in a rocket engine.
@@ -1181,10 +1199,10 @@ Wow.
 And so we get down, and boy, the floor flushes out. Which and there's this hangar bay down there. It is so huge. It's like a rainbow roof design. But the walls kind of-they don't really curve. They taper at a like an oblique angle, and all the labs and the shops and workbays are built into the to the mountain underneath. So the center bays are open and they're not obstructed by anything. It's huge.
 
 [01:28:47] Art Bell:  
-Sounds just like ID4. Independence Day.
+Sounds just like ID4. Independence Day. Independence-
 
 [01:28:53] David Adair:  
-Independence. Oh, okay.
+Oh, okay.
 
 [01:28:54] Art Bell:  
 Remember when they took the president and so forth, and everybody went into Area 51?

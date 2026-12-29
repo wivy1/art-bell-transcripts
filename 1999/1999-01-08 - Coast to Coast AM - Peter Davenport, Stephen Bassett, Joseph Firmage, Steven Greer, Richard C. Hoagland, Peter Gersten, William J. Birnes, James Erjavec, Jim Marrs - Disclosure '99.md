@@ -124,7 +124,13 @@ Yes, that that's I've never been in there, but there's a huge air force base. Bu
 Okay, and any distinctive color to it that you can identify?
 
 [00:12:22] Unknown Speaker 1 (recording):  
-Being a dark night and with no moon, I could see was black, and the lights weren't colored. That starburst in the center of it looked like sparklers going off. It was white light, all white light. If it had any colored lights, they weren't point of view.
+Being a dark night and with no moon, I could see was black, and the lights weren't colored. That starburst in the center of it
+
+[00:12:31] Peter Davenport (recording):  
+Uh-huh.
+
+[00:12:32] Unknown Speaker 1 (recording):  
+looked like sparklers going off. It was white light, all white light. If it had any colored lights, they weren't point of view.
 
 [00:12:40] Peter Davenport (recording):  
 And where are you located, please, relative to Chico?
@@ -204,13 +210,13 @@ Yeah, yeah.
 I'm sure that some of it will be televised, but there are some aspects of it, even by constitutional law, that cannot be. But more importantly, there's another basis for seeing it, namely this: that the Senate is filled with mostly men, as it happens, who I think they're a lot smarter and wiser than their House counterparts, and they don't have any plans, as far as I can see, to throw themselves on the bonfire that the House has built. So if you're out parking the car, you just might miss the conclusion to this one-year fiasco, because I think they're going to wrap it up pretty quickly.
 
 [00:23:28] Art Bell:  
-Yeah,
+Yeah. So do I.
 
 [00:23:29] Stephen Bassett:  
-Sure. Not prolong this.
+And not prolong this. I would hope because-
 
 [00:23:30] Art Bell:  
-Yeah. Words, they will reach a juncture point. It is my understanding when they will decide whether to even proceed with the trial. In other words, if there is enough evidence to even keep going, do you think it'll make it past that point?
+Yeah. Well, in other words, they will reach a juncture point. It is my understanding when they will decide whether to even proceed with the trial. In other words, if there is enough evidence to even keep going, do you think it'll make it past that point?
 
 [00:23:46] Stephen Bassett:  
 I think it will. I think they will open the trial and then they will very quickly sort of move towards a censure vote of some kind. I think that's my call. I doubt that they would not even have the trial. They don't even open it. I think there'll be some people in the house too offended. But again, my call is it's going to be fairly quickly, and I've got my fingers crossed.
@@ -1286,10 +1292,10 @@ All right, back now to my guest Stephen Bassett in Washington, James Erjavec, wh
 [02:38:55] Stephen Bassett:  
 Okay.
 
-I think that there's a wonderful irony and metaphor here, and that is that we have a gentleman on James Erjavec who's involved in some research involving Mars, which if it goes where I think it's going to go, will virtually explode on the scene and change his life and a lot of other people's lives. And we've just been joined by a gentleman named after the planet.
+I think that there's a wonderful irony and metaphor here, and that is that we have a gentleman on James Erjavec who's involved in some research involving Mars, which if it goes where I think it's going to go, will virtually explode on the scene and change his life and a lot of other people's lives. And we've just been joined by a gentleman named after the planet. So, it's important maybe-
 
 [02:39:18] Jim Marrs:  
-So who's been studying Erjavec?
+Who's been studying Erjavec?
 
 [02:39:20] Art Bell:  
 What now?
@@ -1300,7 +1306,7 @@ Who's been studying Erjavec?
 [02:39:22] Stephen Bassett:  
 Exactly.
 
-[02:39:23] Art Bell:  
+[02:39:24] Jim Marrs:  
 I thought that's what you were going to say.
 
 [02:39:26] Stephen Bassett:  
@@ -1579,8 +1585,14 @@ Right,
 [03:10:29] Art Bell:  
 I don't mind.
 
-[03:10:30] Jim Marrs:  
-Well, I think the listeners. This was already brought up a little bit earlier, but let me put it in a more human form. This is a little story that dates back a few years. There was a fellow named Todd Putnam who was editor of a newsletter called the National Boycott News, and he kept up with the boycotts against big corporations, you know, and he was contacted by the Today program of NBC, and they were going to do a news special about boycotts and how people try to use this to affect corporate behavior, and so the staffer from NBC that called him up said, "What is the biggest boycott going on in the country today?" And he said, "Well, I really believe the biggest boycott going on right now is against General Electric." And they said, "Oh, well, we can't do that." Well, actually, we could do that, but we won't. And of course, the reason for that was that in 1986, NBC News was bought up, or NBC Network was bought up by General Electric, which has already been brought out tonight.
+[03:10:29] Jim Marrs:  
+Well-
+
+[03:10:31] Stephen Bassett:  
+You don't mind, huh?
+
+[03:10:31] Jim Marrs:  
+Well, but, but I think, I think the listeners- This was already brought up a little bit earlier, but let me put it in a more human form. This is a little story that dates back a few years. There was a fellow named Todd Putnam who was editor of a newsletter called the National Boycott News, and he kept up with the boycotts against big corporations, you know, and he was contacted by the Today program of NBC, and they were going to do a news special about boycotts and how people try to use this to affect corporate behavior, and so the staffer from NBC that called him up said, "What is the biggest boycott going on in the country today?" And he said, "Well, I really believe the biggest boycott going on right now is against General Electric." And they said, "Oh, well, we can't do that." Well, actually, we could do that, but we won't. And of course, the reason for that was that in 1986, NBC News was bought up, or NBC Network was bought up by General Electric, which has already been brought out tonight.
 
 And as long as you have these major networks and these major mass media, the so-called establishment media, Time, Newsweek, U.S. News and World Report, New York Times, Washington Post, and these TV networks, as long as they're under the control of people that are owned by these defense contractors, let's face it, and have extensive ties into the banking interest, into the military interest. You know, it's going to be an uphill fight.
 

@@ -246,10 +246,7 @@ Oh yes, reincarnate with us.
 This is what they call in football a three-peat.
 
 [00:24:48] Art Bell:  
-That's right.
-
-[00:24:51] Art Bell:  
-Look, a lot of people, even though we warned them and promoted your movie, don't know about Search for Grace. The Search for Grace. Tell them about your movie and about that case, Doctor.
+Yes. That's right. Look, a lot of people, even though we warned them and promoted your movie, don't know about Search for Grace. The Search for Grace. Tell them about your movie and about that case, Doctor.
 
 [00:25:01] Bruce Goldberg:  
 Well, one of the criticisms that not only my work but my colleagues have had over the years is that even though the clinical cases are very dramatic and very impressive, and of course that's my main purpose, people come to my Los Angeles office not to document lives but to solve clinical issues. But they say, well, why? But can you prove it? Can you, can you substantiate with evidence?
@@ -1476,10 +1473,10 @@ Abortion is considered a big issue. Has nothing to do with really a reincarnatio
 It's simply an issue that has been based upon society's mentality. Religion has a lot to do with it. You know there is a correlation between this country's belief, which is only 40% reincarnation, and the theological systems, which do not like to believe in reincarnation, even though it's a part of all religions, because it conflicts with the self interests of if you believe in reincarnation, what do you need a church for? You see, so it's simply a political issue, or it's a- it has nothing to do with the reality of the universe's function.
 
 [01:57:32] Art Bell:  
-It might be interesting, though, to ask: Is abortion then, Doctor, just sort of another karmic trail, I guess. It's a good question.
+It might be interesting, though, to ask: Is abortion then, Doctor, just sort of another karmic- another karmic trail, I guess, because-
 
-[01:57:47] Bruce Goldberg:  
-It's actually a karmic choice. If you- let's say that you're about to reincarnate, you've already chosen a body, but now, of course, you would know this in the higher planes. Which is why it's a little bit of a moot argument. But let's say that, for example, that you chose a body and your mother decided to have an abortion three or four months into term.
+[01:57:46] Bruce Goldberg:  
+It's a good question. It's actually a karmic choice. If you- let's say that you're about to reincarnate, you've already chosen a body, but now, of course, you would know this in the higher planes. Which is why it's a little bit of a moot argument. But let's say that, for example, that you chose a body and your mother decided to have an abortion three or four months into term.
 
 [01:58:06] Art Bell:  
 It's kind of a karmic crap out, really.

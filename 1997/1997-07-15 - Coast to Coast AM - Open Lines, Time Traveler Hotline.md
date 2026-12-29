@@ -13,7 +13,7 @@ From the high desert and the Great American Southwest, I bid you all good evenin
 Hello.
 
 [00:18:27] Art Bell:  
-Hi. Turn your radio off, please. That's always number one. Get that sucker off right away. All right. Where are you calling from? Hello. Going once. Going twice. Go on. West of the Rockies, you're on the air. Hi.
+Hi. Turn your radio off, please. That's always number one. Get that sucker off right away. All right. Where are you calling from? Hello. Going once. Going twice. Gone. West of the Rockies, you're on the air. Hi.
 
 [00:18:46] Caller 2:  
 Hi. I was wondering if you ever had anybody on the show talk about elves.
@@ -322,10 +322,10 @@ Yeah.
 I can imagine a certain affinity for that thing.
 
 [00:31:00] Caller 4 (Jim):  
-It's like a spitting snake.
+It's like a spitting snake. I don't think they have spitting snakes out there at Chupala Verdega. I don't understand.
 
-[00:31:02] Art Bell:  
-I don't think they have spitting snakes out there at Chupala Verdega. I don't have spitting snakes.
+[00:31:05] Art Bell:  
+Spitting snakes?
 
 [00:31:07] Caller 4 (Jim):  
 They don't have any type of snakes that spit out there, do they? Like they do back in India.
@@ -706,7 +706,7 @@ Very clear. I mean, it just flabbergasted everyone, myself included.
 Well, I'm afraid I would have to hear that to believe it.
 
 [00:42:28] Caller 8 (Robert):  
-Right. My about the time travel.
+Right. My- about the time travel?
 
 [00:42:33] Art Bell:  
 Do you think I should be opening the timeline?

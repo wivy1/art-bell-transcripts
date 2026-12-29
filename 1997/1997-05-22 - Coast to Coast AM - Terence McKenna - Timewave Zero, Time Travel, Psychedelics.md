@@ -653,10 +653,10 @@ Yes.
 And I think when you put the Dreamtime, the chemistry of DMT, the abduction stories together and the depth with which modern media has programmed and messed with people, you're very close to being able to begin to talk about the alien phenomenon. I think there are aliens, but I think they can only reach us through our minds. They don't cross the universe in ships of titanium. They don't even project holograms of themselves into the desert air. They come through the human mind, and if you look at the human mind in all cultures and in all times and places, except Western Europe, in a few intellectuals in the past few hundred years, the human mind has always been haunted by sprites, gnomes, nixies, elves.
 
 [01:11:17] Art Bell:  
-Yes.
+Yes. Yes.
 
 [01:11:18] Terence McKenna:  
-Yes. So I don't see the UFO, the modern wave, as anything more than the latest wave of this mysterious relationship we have with disembodied minds through the imagination. Well, then people say, "well, so this is the old psychological reduction argument." No, because when I say the human imagination, I don't mean some paltry psychological function. I think the human imagination is the largest part of us, and where we're going to spend most of the rest of human history.
+So I don't see the UFO, the modern wave, as anything more than the latest wave of this mysterious relationship we have with disembodied minds through the imagination. Well, then people say, "well, so this is the old psychological reduction argument." No, because when I say the human imagination, I don't mean some paltry psychological function. I think the human imagination is the largest part of us, and where we're going to spend most of the rest of human history.
 
 [01:11:59] Art Bell:  
 Hear, hear. All right. How is such a theory greeted by the majority of people who listen to it? I mean, right now I'm getting a lot of faxes, and a lot of people are really hearing what you're saying. Even though you've got to listen very carefully, they're hearing what you're saying, Terence, and a lot of them are agreeing with you. But there's going to be a big body of very violent disagreement too, isn't there?
@@ -1414,10 +1414,10 @@ Okay, and I wanted to start by actually commenting on a couple of things that ha
 That's a very interesting point, Terence. Let me ask you a question: Do you contemplate the possibility that your trip will be complete before 2012? In other words, your personal trip, that you will conclude at some point that you've done as much as you need to do and know what you need to know and don't need to do it anymore.
 
 [02:15:22] Terence McKenna:  
-I can imagine that. I can imagine that. What I would like to do is take my ideas and turn them over to a general community of interested people and let the chips fall where they may. You know, science is the only human endeavor where you actually get points for proving you're wrong, and I love that approach. I'm not interested in pontificating or building dogma or founding a cult. I'm interested in the ongoing adventure, which is a collective adventure, of generating ideas, testing them against reality and the evidence, discussing them with other people, and then going on to build better ideas. And I cannot believe that Timewave Zero is finished or complete, because I have finished with it. I'm hoping that like work done by greats in the past, this thing can actually be validated as a real insight into how nature works. Right.
+I can imagine that. I can imagine that. What I would like to do is take my ideas and turn them over to a general community of interested people and let the chips fall where they may. You know, science is the only human endeavor where you actually get points for proving you're wrong, and I love that approach. I'm not interested in pontificating or building dogma or founding a cult. I'm interested in the ongoing adventure, which is a collective adventure, of generating ideas, testing them against reality and the evidence, discussing them with other people, and then going on to build better ideas. And I cannot believe that Timewave Zero is finished or complete, because I have finished with it. I'm hoping that like work done by greats in the past, this thing can actually be validated as a real insight into how nature works.
 
 [02:16:36] Art Bell:  
-Well, that would have been an arrogant attitude, and I'm glad to see you not displaying it.
+Right. Well, that would have been an arrogant attitude, and I'm glad to see you not displaying it.
 
 [02:16:40] Terence McKenna:  
 Yes, I would like to see this thing broken on the wheel of rational discourse, or progressively advanced to new levels.
@@ -1843,7 +1843,19 @@ Washington.
 Oh.
 
 [02:34:46] Caller 17 (John):  
-Yes. Well, I just wanted to mention, you know, that the Bible does say that at the that every knee shall bow and confess that Christ is Lord.
+Yeah.
+
+[02:34:46] Art Bell:  
+Yes.
+
+[02:34:47] Caller 17 (John):  
+Well, I just wanted to mention, you know, that the Bible does say that at the- that every knee shall bow and tongue confess
+
+[02:34:53] Art Bell:  
+Mm-hmm.
+
+[02:34:54] Caller 17 (John):  
+that Christ is Lord.
 
 [02:34:55] Art Bell:  
 Yep.

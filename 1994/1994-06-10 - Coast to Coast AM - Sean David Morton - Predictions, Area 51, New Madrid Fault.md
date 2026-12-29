@@ -1861,10 +1861,10 @@ You know, and I just I'm wondering where, you know, all these names, and I see t
 All right, good. Hold it there. A demonic situation, Sean. Some people would say that what you're saying and the source of what you're saying is demonic. What do you say to them?
 
 [02:15:24] Sean David Morton:  
-I have no response. I'm going to say that it's not.
+I have no response. I'm going to say that it's not. I- I'm-
 
-[02:15:28] Art Bell:  
-I'm. How do you know?
+[02:15:29] Art Bell:  
+How do you know?
 
 [02:15:32] Sean David Morton:  
 Well, my aspect. I mean, having having studied demonology. I mean, when you're talking about aspects of demonology, you're talking about someone or something that has the detriment of the evolution of mankind involved. Who attacks the spirit and attacks the soul? My whole gist of my teachings is to get people to return to the original laws of the Old Testament, the first five books of the Old Testament.
