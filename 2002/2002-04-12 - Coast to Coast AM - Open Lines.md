@@ -2861,7 +2861,13 @@ And there was some old folks who had owned it, and the I'm saying old, well I'm 
 Yeah, well, it's all relative.
 
 [02:12:16] Caller 24 (Jack):  
-Yeah, anyway, and he didn't want to leave the house. What had happened is they had a tax problem, you know. Believe it or not, they were about five years in arrears, and it's a real kind county because three years is usually max. So anyway, they finally got out of it because they had the house was paid for. Okay. So anyway, this old man used to be down where I'm living. I live in the lower area, and the thing is, is he used to sit down here with his pussy cat, have the drapes and all the nice windows down here, and look out there. And he just loved this place, and this is the place he figured he would retire. As it was, the financially he couldn't do it.
+Yeah, anyway, and he didn't want to leave the house. What had happened is they had a tax problem, you know. Believe it or not, they were about five years in arrears, and it's a real kind county because three years is usually max. So anyway, they finally got out of it because they had the house was paid for.
+
+[02:12:33] Art Bell:  
+Okay.
+
+[02:12:33] Caller 24 (Jack):  
+So anyway, this old man used to be down where I'm living. I live in the lower area, and the thing is, is he used to sit down here with his pussy cat, have the drapes and all the nice windows down here, and look out there. And he just loved this place, and this is the place he figured he would retire. As it was, the financially he couldn't do it.
 
 [02:12:53] Art Bell:  
 Gotcha.
@@ -3487,7 +3493,19 @@ You can see past lives.
 Yes, and the first time it happened, of course, it scared me to death. But you put a light off to the side and just look just past your eyes, and you will get visions of past lives, and it's very interesting.
 
 [02:43:38] Art Bell:  
-It has. I keep saying it. It has something to do with a feedback that goes on with a mirror image. Definitely. And if there are two mirrors, it may be multiplied. I'm telling you, there's something to this.
+It has. I keep saying it. It has something to do with a feedback
+
+[02:43:42] Caller 31 (Debbie):  
+Yeah.
+
+[02:43:42] Art Bell:  
+that goes on with a mirror image.
+
+[02:43:44] Caller 31 (Debbie):  
+Definitely.
+
+[02:43:44] Art Bell:  
+And if there are two mirrors, it may be multiplied. I'm telling you, there's something to this.
 
 [02:43:50] Caller 31 (Debbie):  
 Yes, I'd like to try the two mirrors.

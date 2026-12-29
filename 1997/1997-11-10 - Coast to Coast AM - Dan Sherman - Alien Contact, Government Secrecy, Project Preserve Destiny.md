@@ -437,7 +437,25 @@ I went to the school as long as I went to the other school. It was approximately
 Two months. And what was the school all about? I mean, what did they have you doing?
 
 [00:29:28] Dan Sherman:  
-Well, that's a hefty chapter in the book, right there. It was interacting with a computer terminal. I guess that's the best way I can describe it. I would sit at the computer terminal at a computer screen, and I had headphones on, and my instructor would interface with me through the headphones, and I never saw my instructor. Okay. He would describe to me what I was supposed to do, and then he would leave me alone for like hours at a time, sometimes days at a time, you know, until I had mastered the task that I was told to do. And it was a gradual process. First, I started with, well, let me back up. We had sine waves, or I had sine waves in front of me on the computer terminal. Okay. I say we because there was another guy that was going through the school at the same time at another terminal. Sine waves. Yeah. Okay. It was there were 10 boxes within the computer screen that I was looking at, and they were sort of like LED boxes. And there was a baseline that went through it, and then a sine wave that went, you know, it's like an oscilloscope. A sine wave that went intersected a baseline.
+Well, that's a hefty chapter in the book, right there. It was interacting with a computer terminal. I guess that's the best way I can describe it. I would sit at the computer terminal at a computer screen, and I had headphones on, and my instructor would interface with me through the headphones, and I never saw my instructor. Okay. He would describe to me what I was supposed to do, and then he would leave me alone for like hours at a time, sometimes days at a time, you know, until I had mastered the task that I was told to do. And it was a gradual process. First, I started with, well, let me back up. We had sine waves, or I had sine waves in front of me on the computer terminal.
+
+[00:30:22] Art Bell:  
+Okay.
+
+[00:30:22] Dan Sherman:  
+I say we because there was another guy that was going through the school at the same time at another terminal.
+
+[00:30:27] Art Bell:  
+Sine waves.
+
+[00:30:28] Dan Sherman:  
+Yeah.
+
+[00:30:29] Art Bell:  
+Okay.
+
+[00:30:29] Dan Sherman:  
+It was- there were 10 boxes within the computer screen that I was looking at, and they were sort of like LED boxes. And there was a baseline that went through it, and then a sine wave that went, you know, it's like an oscilloscope. A sine wave that went intersected a baseline.
 
 [00:30:52] Art Bell:  
 So, like an AC sine wave across a baseline.
@@ -2054,7 +2072,13 @@ Well, they don't understand that your mother is also involved.
 Well, but I think that she's involved to such a small degree. I mean, now obviously at the time she was a very integral part of it. Yeah, you're right. You know, I probably should, but I don't want to create a chasm between my mother and I think that this may do it. It may not. You know, I may be thinking wrong here, but and eventually I know it will probably come out.
 
 [02:34:35] Art Bell:  
-Well, there are two ways of looking at this, and I think the caller makes a good point. One is that it might be better, Dan, that she would hear it from you. Yeah. Then somebody is eventually, particularly after the kind of exposure you're getting on this program, somebody eventually is going to go to her and say, "Hey, I know your son. Yeah. He wrote a book. You ought to read it. It has to do with you."
+Well, there are two ways of looking at this, and I think the caller makes a good point. One is that it might be better, Dan, that she would hear it from you.
+
+[02:34:47] Dan Sherman:  
+Yeah.
+
+[02:34:47] Art Bell:  
+Then somebody is eventually, particularly after the kind of exposure you're getting on this program, somebody eventually is going to go to her and say, "Hey, I know your son. Yeah. He wrote a book. You ought to read it. It has to do with you."
 
 [02:35:03] Dan Sherman:  
 I'm sorry, folks. I made a mistake. My name is Bob Smith, not Dan Sherman.
@@ -2474,7 +2498,19 @@ Well, the eating aspect, no, I had the impression that they did have some sort o
 Really? Can you give me any sense of how you came away with that impression?
 
 [02:57:34] Dan Sherman:  
-Well, again, a lot of these conversations I had over time, and I kind of assimilated information over time and kind of put two and two together and this together. I mean, it wasn't like I had a transcribed dialogue. I hear you. Individual pieces out, but I have certain memories of the discussions that we had and what my opinions formulated into over time.
+Well, again, a lot of these conversations I had over time, and I kind of assimilated information over time and kind of put two and two together and this together.
+
+[02:57:45] Art Bell:  
+Mm-hmm.
+
+[02:57:45] Dan Sherman:  
+I mean, it wasn't like I had a transcribed dialogue.
+
+[02:57:51] Art Bell:  
+I hear you.
+
+[02:57:52] Dan Sherman:  
+Individual pieces out, but I have certain memories of the discussions that we had and what my opinions formulated into over time.
 
 [02:58:02] Art Bell:  
 All right, that's pretty general. You said, yeah, yeah. You said your impression was that they had a shorter lifespan. Can you give me a sense of what added up to that impression?
@@ -2516,7 +2552,13 @@ No, not the gray project.
 Okay, then also, I'll get off the phone here. Can you go in like a little more detail of what your genetic, what you say it was, genetic alteration was, and also, did you ever like find out where these aliens were at, or get any kind of impression where they were talking to you from?
 
 [03:00:04] Art Bell:  
-All right, that is a fair question. I think the first answer is no. He's already answered that. Though genetic testing might be in the offing, and he's certainly up for it. Sure. But the other question is interesting. Any idea with regard to did they ever tell you where they are from?
+All right, that is a fair question. I think the first answer is no. He's already answered that. Though genetic testing might be in the offing, and he's certainly up for it.
+
+[03:00:13] Dan Sherman:  
+Sure.
+
+[03:00:14] Art Bell:  
+But the other question is interesting. Any idea with regard to did they ever tell you where they are from?
 
 [03:00:21] Dan Sherman:  
 I never got an impression of where they were. I asked on several occasions where they came from, and you know how they got here, and you know if indeed they came from a long distance. And I always got the impression when I ever talked about any type of travel or location or anything like that, that time absolutely meant nothing to them. Time was not a concept that they were bound by. It was a concept that our reality or we as humans were bound by, but not them. So therefore, distance when you when time when you're not bound by time, distance is no longer valid either. So I don't I just never got the impression of how far they were, you know, where they were from. And but as far as mode of travel, he said that, and I touched on a little earlier. He said that they actually went around time.

@@ -2643,10 +2643,22 @@ Right?
 What is the effect of that? I've never wanted to pursue this, even though I know a lot of magic practitioners, because I just thought it was not really quite kosher.
 
 [02:46:48] Art Bell:  
-Yeah, what is the natural effect of right, Evelyn?
+Yeah, what is the natural effect of it, Evelyn?
+
+[02:46:50] Caller 19:  
+Right.
+
+[02:46:50] Evelyn Paglini:  
+There is, there is karmic payback.
 
 [02:46:51] Caller 19:  
-What's the after effect? Payback. Yeah. Well, what is it? And aren't you, in fact, I mean, you're giving this information to people who will use it for selfish reasons, not just spiritual warriors. I mean, let's face it. So how do you reconcile?
+What's the after effect? Yeah. Well, what is it?
+
+[02:46:53] Art Bell:  
+Yeah.
+
+[02:46:53] Caller 19:  
+And aren't you, in fact, I mean, you're giving this information to people who will use it for selfish reasons, not just spiritual warriors. I mean, let's face it. So how do you reconcile?
 
 [02:47:02] Evelyn Paglini:  
 But I'm also putting enough power into the right hand so that they can not be a victim anymore.

@@ -180,10 +180,16 @@ A what? Wait a minute. A palm button?
 Yeah, it's a big button on the wall, and you push that to activate the doors.
 
 [00:23:37] Art Bell:  
-Oh, okay.
+Oh, okay. Yes.
 
 [00:23:38] Caller 2 (Joyce):  
-Yes. Yes. Yeah, into the intensive care.
+To enter into-
+
+[00:23:38] Art Bell:  
+Yes, yes, yes. Yes.
+
+[00:23:39] Caller 2 (Joyce):  
+Yeah, into the intensive care.
 
 [00:23:40] Art Bell:  
 Yes.
@@ -684,7 +690,13 @@ You have wind. Oh, that's exactly right. This sounds a lot like the Bermuda Tria
 Exactly. This is the real strange deal. So anyway, we went through the fog bank. I got all the modern electronics: radar, LORAN-C, GPS, all the modern electronics, autopilot. So we get through the fog bank, and strange thing happens. I lose contact with the shore on my radar, and I'm only traveling 4 or 5 miles off the coastline. And I had three other guys there with me, my crew, and thought I was seeing things. I thought my radar wasn't working properly, so I punched in the coordinates on my LORAN and my GPS, and there is no coordinates. Everything turns up zero zero zero.
 
 [00:46:14] Art Bell:  
-Might I inject here a time delay? Oh. Oh. Hello. Seeing this a time delay. That is an incredible story so far. So everything. So in other words, you're suggesting that you went to a time before there was GPS. But wait a minute, you lost land on radar, so if you had moved in time and remained stationary, anyway, you've got me confused now. So continue with the story.
+Might I inject here a time-delayed uh-oh? Uh-oh.
+
+[00:46:21] Caller 5 (Darren):  
+Hello?
+
+[00:46:22] Art Bell:  
+See, there's that time delay. That is an incredible story so far. So everything. So in other words, you're suggesting that you went to a time before there was GPS. But wait a minute, you lost land on radar, so if you had moved in time and remained stationary, anyway, you've got me confused now. So continue with the story.
 
 [00:46:50] Caller 5 (Darren):  
 Yeah, well, we were by golly, we were all confused about this time. There's no land on the radar or no coordinates, and the compass is spinning in circles. So any navigator that would know you're in trouble when this happens, when you lose all electronics, and we had power to the electronics, so we're heading off in a fog bank with no electronics and absolutely no compass that has a correct heading, and we're pretty concerned about this whole situation. So we, all I know, is to slow down the boat and just jog along at the same course that we were headed. I didn't want to change any course because I wanted to hopefully eventually end up out of the fog bank and still on the same course that that I was heading in the first place. And so this is when the story gets real strange. We traveled for approximately three days in this fog at a slow idle, and when we come out of the fog, all of a sudden it's a bright, beautiful, sunny day, and I don't recognize the coastline where I'm at. And I grew up here in Alaska, fished here all my life, and we're in some different place. But you know, I see other boats in the area, and I get on a my local weather station on the VHF. It's just a WX button. You hit local weather, and it was Texas weather. We were in Texas water.
@@ -3154,10 +3166,22 @@ Yes, I am a time traveler. As you asked me when you were screening the calls, ye
 Yes, and where have you traveled from?
 
 [02:48:55] Caller 31:  
-The Middle Ages, year 1061. I am part of a group led by a person by the name of Hannibas. Cannabis. Correct.
+The Middle Ages, year 1061. I am part of a group led by a person by the name of Hannibas.
+
+[02:49:04] Art Bell:  
+Hannibas?
+
+[02:49:05] Caller 31:  
+Correct.
 
 [02:49:05] Art Bell:  
-Not cannabis, but Hannibas. Hannibas built a machine, or what?
+Not cannabis,
+
+[02:49:06] Caller 31:  
+No.
+
+[02:49:06] Art Bell:  
+but Hannibas. Hannibas built a machine, or what?
 
 [02:49:11] Caller 31:  
 Hannibas built a machine. That's correct, and he has traveled up to the year around 2014. I stopped at this point.

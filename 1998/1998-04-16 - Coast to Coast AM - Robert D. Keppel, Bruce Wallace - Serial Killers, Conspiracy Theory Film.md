@@ -311,7 +311,13 @@ Well, it's difficult. And one, they don't just ruin your life with the, you know
 Well, we'll get to that. But let me back up to the torture part in the movie with Gibson. They showed the typical interrogation, the horrible interrogation, the eyes taped wide open, that kind of thing. Has that ever happened to you?
 
 [00:16:32] Bruce Wallace:  
-Yeah, it has. Yeah. They use tape, and they use these things. They're like monocles without glass in them.
+Yeah.
+
+[00:16:34] Art Bell:  
+It has?
+
+[00:16:34] Bruce Wallace:  
+Yeah. They use tape, and they use these things. They're like monocles without glass in them.
 
 [00:16:47] Art Bell:  
 How did you get away from that? Or did you not? I mean, did you? In other words, how are you here talking to me and everybody else about all of this tonight? How are you able to be doing that?

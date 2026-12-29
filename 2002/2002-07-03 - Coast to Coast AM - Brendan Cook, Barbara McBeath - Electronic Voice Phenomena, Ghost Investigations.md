@@ -908,7 +908,13 @@ Yes, I did.
 It had a very weird speech.
 
 [01:03:24] Art Bell:  
-End of my life. Something that I suppose a ghost, something that would remain here, would have time to consider the end of my life. End of my life. Yeah. Really. That's that's really that. But that's very non-responsive, isn't it? To yes. The comment that was made.
+End of my life. Something that I suppose a ghost, something that would remain here, would have time to consider the end of my life. End of my life. Yeah. Really. That's that's really that. But that's very non-responsive, isn't it, to-
+
+[01:03:42] Barbara McBeath:  
+Yes.
+
+[01:03:42] Art Bell:  
+-the comment that was made?
 
 [01:03:43] Barbara McBeath:  
 Right. It has. It really has nothing to do with what was said there.
@@ -1652,7 +1658,13 @@ Boy, is that weird.
 It is. It's almost a phenomena inside of phenomena.
 
 [01:38:16] Art Bell:  
-Yeah, it might indicate the electromagnetic phenomena. It can be very narrow, very small. That the window can be very narrow and very small, or it can be large enough to hit all five recorders that are with you at the time. That's interesting. That's true. Have you ever taken with you magnetometers, other instruments that would indicate some sort of paranormal energy?
+Yeah, it might indicate the electromagnetic phenomena. It can be very narrow, very small. That the window can be very narrow and very small, or it can be large enough to hit all five recorders that are with you at the time. That's interesting.
+
+[01:38:32] Brendan Cook:  
+That's true.
+
+[01:38:33] Art Bell:  
+Have you ever taken with you magnetometers, other instruments that would indicate some sort of paranormal energy?
 
 [01:38:41] Brendan Cook:  
 Well, we do. We take EMF detectors, thermal scanners, the infrared cameras, things like that. And and

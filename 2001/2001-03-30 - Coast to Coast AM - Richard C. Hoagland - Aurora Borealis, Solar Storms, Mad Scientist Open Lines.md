@@ -26,7 +26,13 @@ And I was standing outside on the balcony
 Sure.
 
 [00:00:27] Richard C. Hoagland:  
-In Placitas, describing all this weirdness.
+In Placitas, describing
+
+[00:00:28] Art Bell:  
+Sure.
+
+[00:00:28] Richard C. Hoagland:  
+all this weirdness.
 
 [00:00:29] Art Bell:  
 Oh, there you are. You're in the mountains of New Mexico.
@@ -116,7 +122,7 @@ We're about 400 miles-
 I watched a whole part of the red sky, Richard, move from the east nearly toward Las Vegas, from where I am, all the way to the west toward California.
 
 [00:03:48] Richard C. Hoagland:  
-Oh, well, now toward you, toward the west. I'm on the portable here, but I change my orientation—the antenna pattern goes weird. I'm seeing red streamers, pale, large, diffuse red streamers. But if I look to the north, they're brilliant blue-green, and I can now begin to see spikes in them, like long, spiky shafts,
+Oh, well, now toward you, toward the west. I'm on the portable here. When I change my orientation—the antenna pattern goes weird. I'm seeing red streamers, pale, large, diffuse red streamers. But if I look to the north, they're brilliant blue-green, and I can now begin to see spikes in them, like long, spiky shafts,
 
 [00:04:09] Art Bell:  
 Wow.
@@ -125,7 +131,7 @@ Wow.
 Picking up like the classic photos you've seen of aurora. And it's so bright. Get a long mic cord and go outside and do the rest of the show.
 
 [00:04:17] Art Bell:  
-I wish I had that long of mic cord. I might get myself on a portable phone if it really gets berserk out there. I'm not going to be able to stand it.
+I wish I had that long of mic cord. I might get myself on a portable phone if it really gets berserk out there. I can't- I'm not going to be able to stand it.
 
 [00:04:26] Richard C. Hoagland:  
 Well, it's going to go on all night.

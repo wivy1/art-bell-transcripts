@@ -770,7 +770,7 @@ Well, you can't even rule out the rock scenario. I think we've identified 1 out 
 Oh, there's plenty out there, and certainly I have a lot of friends in that business. And it is enough to really be sobering. You talk to these people, and I was- I had the privilege of knowing the late Gene Shoemaker, who spent a lot of his time peering out through telescopes trying to find these things.
 
 [01:13:35] Art Bell:  
-As does his wife.
+You bet. As does his wife.
 
 [01:13:36] Peter D. Ward:  
 Oh yes, and Mr. Levy, they're compatriots, and these people are, as we're doing, Art, spending time not sleeping, looking out for humanity.

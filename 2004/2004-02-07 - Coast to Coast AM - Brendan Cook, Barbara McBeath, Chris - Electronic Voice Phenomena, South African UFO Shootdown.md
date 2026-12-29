@@ -2402,7 +2402,13 @@ Okay, on this one, we were in a mausoleum, and you're going to hear me. I was co
 You guys discovered the C. Crane LED flashlights, yeah? I'm serious. They'd be really good.
 
 [02:13:49] Barbara McBeath:  
-Well, I don't doubt that. Actually, I'll have to look into this.
+Well -
+
+[02:13:49] Brendan Cook:  
+I don't doubt that, actually.
+
+[02:13:51] Barbara McBeath:  
+I'll have to look into this.
 
 [02:13:53] Art Bell:  
 You should. They'll last many times longer. Anyway, plug aside. Couldn't resist.
@@ -2675,7 +2681,13 @@ It's cold. Well, automatically, I don't like that. And never again. Once again, 
 No, no, no. But we have had cases where we would go to a location and record the same person's voice, you know, on three separate occasions, and then we would go back and never record that person again.
 
 [02:29:04] Art Bell:  
-Well, maybe that's hopeful. Yeah. You know, they got up and moved on up. All right. The GIS in the middle of the night. I'm Art Bell.
+Well, maybe that's hopeful.
+
+[02:29:07] Barbara McBeath:  
+Yeah.
+
+[02:29:08] Art Bell:  
+You know, they got up and moved on up. All right. The GIS in the middle of the night. I'm Art Bell.
 
 [02:29:26] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

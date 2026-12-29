@@ -1762,7 +1762,13 @@ And then the next thing that can happen, of course, is a major earthquake, unusu
 Are you aware that, I mean, we all, you know, there's much controversy, of course, about HAARP. But are there experiments going on, or that have been going on, that delve into Tesla technology that we don't know about? I mean, just forget about HAARP for a second.
 
 [01:55:19] Stewart Best:  
-Oh, absolutely. I think so. And the reason I think so is something that the scriptures say that the fake Messiah arrives with all lying signs and wonders. And if you go back into the Book of Revelation, it more or less indicates that very high technology we call black operations are used to fool the world.
+Oh, absolutely. I think so. And the reason I think so is something that the scriptures say that the fake Messiah arrives with all lying signs and wonders. And if you go back into the Book of Revelation, it more or less indicates that very high technology we'd call black operations
+
+[01:55:46] Art Bell:  
+Yeah.
+
+[01:55:46] Stewart Best:  
+Are used to fool the world.
 
 [01:55:49] Art Bell:  
 To what end?

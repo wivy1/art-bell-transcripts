@@ -20,7 +20,7 @@ Well, let me give you an outline. The last time you and I were talking on your s
 That's right. A lot of people didn't believe it, and I got the link and I put it up on our website. And indeed, it was true. Yes.
 
 [00:04:00] Stephen Quayle:  
-Now, our Jane's Defence Weekly, the most prestigious publication in the world on all types of military issues, ran an article that's claimed that the thing is spreading. This outbreak, this what I would call pandemic, is spreading. They now have 140 quarantine bases in Iran, Pakistan, and Afghanistan. This is something the mainstream news is not paying any attention to.
+Now, Art, Jane's Defence Weekly, the most prestigious publication in the world on all types of military issues, ran an article that's claimed that the thing is spreading. This outbreak, this what I would call pandemic, is spreading. They now have 140 quarantine bases in Iran, Pakistan, and Afghanistan. This is something the mainstream news is not paying any attention to.
 
 [00:04:26] Art Bell:  
 What did you say? 140 quarantine bases.
@@ -1748,10 +1748,10 @@ Yeah. Ah, this is Esther, and I'm listening on WABC.
 In New York, yes.
 
 [02:05:57] Caller 1 (Esther):  
-Yeah, and my question well, first I wanted to ask how to convince my family that Mr. Elkwood is this, but then when he says he could fly, I thought that if he goes on one of the television shows and actually shows people this, everybody will believe everything he says.
+Yeah, and my question is- Well, first I wanted to ask how to convince my family that Mr. Elk, what he says, but then when he said he could fly, I thought that if he goes on one of the television shows and actually shows people this, everybody will believe everything you say. So, if-
 
 [02:06:16] Art Bell:  
-So that is such a good point. I mean, it really is. Now you'd have to. You wouldn't want to go on the lower class shows.
+That is such a good point. I mean, it really is. Now you'd have to. You wouldn't want to go on the lower class shows.
 
 [02:06:23] Caller 1 (Esther):  
 No.
@@ -2431,14 +2431,14 @@ Hello, Art.
 [02:31:33] Art Bell:  
 Yes.
 
-[02:31:36] Caller 6:  
+[02:31:34] Caller 6:  
 Yes. Maybe this is going to sound kind of crazy, but maybe he can help me with this. But it's kind of weird. But when I-
 
 [02:31:43] Art Bell:  
-We don't have a very good connection, sir. So you'll have to.
+Okay, we don't have a very good connection, sir. So you'll have to-
 
 [02:31:46] Caller 6:  
-All right, can you? Hello.
+All right, can you hear- Hello?
 
 [02:31:48] Art Bell:  
 There's something really wrong with your connection.

@@ -535,10 +535,10 @@ I am too. I'm sitting here looking at the moon right now. I'm a Dennis survivor,
 You're a what survivor?
 
 [00:22:49] Caller 8:  
-The Hurricane Dennis.
+The Hurricane Dennis came down through here.
 
 [00:22:51] Art Bell:  
-Oh, are you in North Carolina?
+Oh, you're- are you in- are you in North Carolina?
 
 [00:22:54] Caller 8:  
 Yeah.
@@ -628,7 +628,13 @@ Uh huh.
 But it's very nice to speak to you. First time. I'll try again.
 
 [00:25:44] Art Bell:  
-All right, you do that. Watch your liver.
+All right, you do that.
+
+[00:25:45] Caller 9 (Jean):  
+Thank you.
+
+[00:25:45] Art Bell:  
+Watch your liver.
 
 [00:25:46] Caller 9 (Jean):  
 All right, yes, sir.

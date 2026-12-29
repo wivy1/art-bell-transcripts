@@ -362,7 +362,13 @@ He did. Thank you. A couple things in the question for you. One of them is I don
 I've thought the same thing, and maybe the answer is, sir, they're just cranking HAARP up now, and they're at low power levels, and they need to get it going. So maybe they're not ready to use it yet.
 
 [00:37:43] Caller 5:  
-Okay, that could be so. That could be. The other one is about that baby. I'm wondering if, since I do believe in walk-ins, if that child might be a walk-in now, and if it is, that's one heck of a strong walk-in. That's not.
+Okay, that could be so.
+
+[00:37:44] Art Bell:  
+Mm-hmm.
+
+[00:37:44] Caller 5:  
+That could be. The other one is about that baby. I'm wondering if, since I do believe in walk-ins, if that child might be a walk-in now, and if it is, that's one heck of a strong walk-in. That's not.
 
 [00:37:56] Art Bell:  
 I'm afraid I don't understand the term walk-in.

@@ -548,7 +548,19 @@ That's right.
 And the phone lines lit up.
 
 [00:40:00] Art Bell:  
-Yeah, well, there was a reason why I wrote to you. Obviously. I mean, it had started to come up on the program again and again and again. I had callers who were making claims, and I had had an experience myself that I'm sure you recall. So -
+Yeah, well, there was a reason why-
+
+[00:40:03] Albert Taylor:  
+Obviously.
+
+[00:40:03] Art Bell:  
+-I wrote to you. I mean, it had started to come up on the program again and again and again. I had callers who were making claims, and I had had an experience myself that I'm sure you-
+
+[00:40:14] Albert Taylor:  
+Right.
+
+[00:40:15] Art Bell:  
+-recall. So -
 
 [00:40:16] Albert Taylor:  
 Yeah, your Paris experience.

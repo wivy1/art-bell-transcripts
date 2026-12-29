@@ -665,7 +665,13 @@ It's dead.
 It is. It is history. It is no longer with us, or so we are told. Okay. We have in orbit tonight a spacecraft called Mars Surveyor, with two wing-like solar panels dipping through the atmosphere, but in a very gingerly fashion, because as I said before the break a few weeks ago, NASA claimed that they suddenly encountered a technical problem, a glitch, and the rate of aerobraking they initially envisioned, which would have placed the spacecraft in a proper orbit to take photographs to commence the scientific mission proper officially in March of next year, had to be delayed one full year, Art, till March of 1999. A year. A year. Now that means, and I've got technical experts who are part of our enterprise family doing the celestial mechanics calculations, including an old friend of ours, Tom Van Flandern, who, by the way, is calling me up and now asking conspiratorial questions. Is becoming more and more suspicious of the stated things coming out of NASA, and as you know, Tom has been very loath to critique the politics and has preferred to remain neutral and to basically remain on the side of well, if they're not looking, it's because scientifically they can't support the idea of looking.
 
 [01:18:19] Art Bell:  
-All right, Richard. I am not a rocket scientist, but they've sent several missions to Mars, and in those they have measured carefully during descent the atmosphere of Mars. Yep. Now, what part of this don't I understand? In other words, they understood the density of the atmosphere at various levels. How could they make a mistake such a big one with the aerobraking procedure?
+All right, Richard. I am not a rocket scientist, but they've sent several missions to Mars, and in those they have measured carefully during descent the atmosphere of Mars.
+
+[01:18:30] Richard C. Hoagland:  
+Yep.
+
+[01:18:31] Art Bell:  
+Now, what part of this don't I understand? In other words, they understood the density of the atmosphere at various levels. How could they make a mistake such a big one with the aerobraking procedure?
 
 [01:18:43] Richard C. Hoagland:  
 That's an excellent non-technical question, Art. You got to the heart of the problem because in the initial 45-hour orbit, it takes you what 24 hours to climb up to apogee, and then 24 hours to fall back down to perigee.
@@ -919,7 +925,13 @@ Yes,
 We can't. If it's classified or it's privileged, you know, information, the agencies and basically them alone decide what gets shredded. Which means we have in essence a license to steal. If there is an ulterior motive on the part of someone either in or out of government, it doesn't have to be an agency. It can be a handful of people in the agency who know there's a consignment of, you know, the phone records.
 
 [01:45:51] Art Bell:  
-Well, Richard, one thing's for sure: you can't revise history until you destroy the evidence of the real thing. Precisely. And so on that note, hold on. When we come back, Steve Bassett will be here. I'm Art Bell, and this is Coast to Coast AM. If you're not staying up to listen to me, you really don't know what you're missing. This is Art Bell, and our all night Coast to Coast program is an experience. It's talk radio with no safety net. You never know who's going to call in next, what they're going to say, and how I'm going to handle it. Weeknights, it's Coast to Coast with me, Art Bell. Dreamland is an area in Nevada. Dreamland is also a radio show which comes from Nevada. I know because I'm Art Bell, host of Dreamland, the radio show. Not the place. On Dreamland, we talk about strange and unusual things. Some might even call them weird. Join me here for Dreamland.
+Well, Richard, one thing's for sure: you can't revise history until you destroy the evidence of the real thing.
+
+[01:45:58] Richard C. Hoagland:  
+Precisely.
+
+[01:45:58] Art Bell:  
+And, and so on that note, hold on. When we come back, Steve Bassett will be here. I'm Art Bell, and this is Coast to Coast AM. If you're not staying up to listen to me, you really don't know what you're missing. This is Art Bell, and our all night Coast to Coast program is an experience. It's talk radio with no safety net. You never know who's going to call in next, what they're going to say, and how I'm going to handle it. Weeknights, it's Coast to Coast with me, Art Bell. Dreamland is an area in Nevada. Dreamland is also a radio show which comes from Nevada. I know because I'm Art Bell, host of Dreamland, the radio show. Not the place. On Dreamland, we talk about strange and unusual things. Some might even call them weird. Join me here for Dreamland.
 
 [01:47:18] Ross Mitchell (recording):  
 Dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
@@ -1621,7 +1633,25 @@ Remember, Art.
 They talked about high silica contents, and somehow that got in ongoing discussions and press conferences and captions on photos and what have you from the Ames site. It got into quartz content, that it was like quartz, SiO2, silicon dioxide, and then that got translated into well, these rocks are like andesites, and I thought, wait a minute, andesites are notoriously poor in quartz. Andesites are principally plagioclases, which I apologize for all these words. They're just minerals, okay? Names. A plagioclase is principally a sodium calcium aluminum silicate, okay, and that silicate part is an Si, silicon and oxygen combination. Okay, there is oxygen, the element oxygen, combined in that mineral. But they called these things andesites. Well, now even as of November 4th, it's being called andesite-like. That doesn't make any sense because with regard to being andesites, if there's quartz present, because the oxygen and silicon that are in the plagioclase are wrapped up as the mineral plagioclase, not as the mineral quartz. And andesites are again notably low in quartz. By that I mean less than 10%, probably. So it's almost like I don't know whether it's misinformation if it's just the heat of the moment trying to explain something, explain what the rocks are. I mean, I can see how that might happen. An andesite is an extrusive or a rock that's deposited out on the surface in a molten type of fashion, volcanic type of rock. There are volcanics on Mars, so I can see how that might happen. But I can't see how, after several months, they're still calling something andesite-like, and there's still some kind of indication that there's a quartz content to these things. Well, they do have some quartz, but if it doesn't have very much, it wouldn't be called an andesite, okay? And there's nothing to say that there was quartz. They just talked about silica, high silica content. So it's these sorts of things that are fairly detailed and get into the chemistry of it, but it still makes you scratch your head and say, why? Why is this group of world recognized experts making errors like that?
 
 [02:59:30] Art Bell:  
-Well, I think Richard can answer that one. Listen, Ron, we're going to cut it off right now if we can with you, and there will be geologists contacting you. I guarantee it. Great. And I would like to have you along with them back on.
+Well, I think Richard can answer that one. Listen, Ron, we're going to cut it off right now
+
+[02:59:36] Ron Nicks:  
+Yeah.
+
+[02:59:37] Art Bell:  
+If we can with you, and
+
+[02:59:38] Ron Nicks:  
+Sure.
+
+[02:59:38] Art Bell:  
+There will be geologists contacting you. I guarantee it.
+
+[02:59:42] Ron Nicks:  
+Great.
+
+[02:59:43] Art Bell:  
+And I would like to have you along with them back on.
 
 [02:59:46] Ron Nicks:  
 Sure.
@@ -1639,7 +1669,19 @@ So, Ron, thank you for being here.
 You bet.
 
 [02:59:53] Art Bell:  
-Take care. That's Ron Nicks, folks, and Richard. I've got a bulletin for you. This just now cleared the Associated Press wire. A military medical examiner said Thursday that an autopsy should have been performed on Commerce Secretary Ron Brown after he died in a plane crash to investigate a suspicious skull wound. Authorities considered but ruled out the possibility that Brown had been shot. No autopsy was performed, and authorities concluded that Brown died of injuries sustained in the '96 crash in Croatia. Air Force Lieutenant Colonel Steve Cogswell, a deputy medical examiner at the Armed Forces Institute of Pathology, said Thursday he believes the head wound could have been caused by a bullet from a .45 gun. Talk about immediate reaction, Richard. That one just cleared the wires. Fantastic. So, so there you are. Occasionally, I guess people listen.
+Take care. That's Ron Nicks, folks, and Richard. I've got a bulletin for you. This just now cleared the Associated Press wire. A military medical examiner said Thursday that an autopsy should have been performed on Commerce Secretary Ron Brown after he died in a plane crash to investigate a suspicious skull wound. Authorities considered but ruled out the possibility that Brown had been shot. No autopsy was performed, and authorities concluded that Brown died of injuries sustained in the '96 crash in Croatia. Air Force Lieutenant Colonel Steve Cogswell, a deputy medical examiner at the Armed Forces Institute of Pathology, said Thursday he believes the head wound could have been caused by a bullet from a .45 caliber gun. Talk about immediate reaction, Richard.
+
+[03:00:48] Richard C. Hoagland:  
+Wow.
+
+[03:00:49] Art Bell:  
+That one just cleared the wires.
+
+[03:00:50] Richard C. Hoagland:  
+Fantastic.
+
+[03:00:52] Art Bell:  
+So, so there you are. Occasionally, I guess people listen.
 
 [03:00:56] Richard C. Hoagland:  
 Well, there are two examples. The other night you had Commander Donaldson on, and he made the point that if 800 had exploded from the central fuel tank, etc.

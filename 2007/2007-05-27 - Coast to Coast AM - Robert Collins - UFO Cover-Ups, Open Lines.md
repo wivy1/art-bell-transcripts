@@ -378,7 +378,7 @@ Well, this I'm serious. This is what I would do. I would put Bush, Cheney, the I
 This whole concept has been considered before. For example, take the world leaders, and instead of having a war that involves all the citizens, the able bodied citizens of the individual associated countries, you take the leaders and let them fight it out. But that doesn't work. It's just sort of a, I guess, a satisfying intellectual exercise. Now, I thought the straightjackets was kind of a macabre touch. First-time caller line, you're on the air. Hello.
 
 [00:34:35] Caller 11 (Marcos):  
-Yes.
+Yes. Hello?
 
 [00:34:37] Art Bell:  
 Yes. Hello.
@@ -837,7 +837,13 @@ Was he still active duty when he handed you these?
 Oh, he's civil service.
 
 [01:02:00] Art Bell:  
-Civil service, but still employed.
+Civil service,
+
+[01:02:01] Robert Collins:  
+Right.
+
+[01:02:01] Art Bell:  
+but still employed.
 
 [01:02:02] Robert Collins:  
 Right. Yeah, he had a huge interest in it and finding out whether those vaults were really there or not, and so he did a lot of his own investigation plus we were working together, and he gave me a lot of those drawings, which I ran copies of them, scanned them in, and then destroyed the original copies so he wouldn't get in trouble.

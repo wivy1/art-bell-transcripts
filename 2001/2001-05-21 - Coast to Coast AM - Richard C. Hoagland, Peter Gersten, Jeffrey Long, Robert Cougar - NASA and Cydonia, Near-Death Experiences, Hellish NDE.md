@@ -2347,7 +2347,13 @@ Okay.
 That's what I do for a living. I do it all the time. Actually, I delivered to Pahrump, Nevada, one time.
 
 [02:58:57] Art Bell:  
-Really? Well, people die here. Like everywhere else, yeah. Do these tombstones are they yet inscribed with names?
+Really? Well, people die here. Like everywhere else.
+
+[02:59:05] Caller 12 (Mike):  
+Yeah.
+
+[02:59:05] Art Bell:  
+Do these tombstones are they yet inscribed with names?
 
 [02:59:09] Caller 12 (Mike):  
 Some of them are, yeah.
@@ -2782,7 +2788,7 @@ That's right.
 That plays into the next thing I want to tell you too. I have developed a way, believe it or not, to reliably induce an after-death communication. And I was doing this with one of my subjects, and after she had a nice chat with her mother, which instantly resolved all her grief issues, another entity came through her, appeared before her, and she became very cold and turned kind of blue and started shivering. I had to go get her a blanket. But this entity was in that second form of hell, which was the dreary one, where they're very isolated and they keep reliving some of their past experiences that they consider to be, you know, unforgivable. So what happened was this entity came through her, and we weren't trying to get this entity through. I mean, this was a shock to both of us. But this entity told me that he had murdered, killed himself, suicide, and he gave me the date. He told me he that he wanted me to contact his girlfriend because when he killed himself, he blamed her and wrote her a long letter, and then he stabbed himself, which I think is kind of a bizarre way to die. But-
 
 [03:20:05] Art Bell:  
-It is.
+Boy, it is.
 
 [03:20:06] Caller 17 (Patricia McGill):  
 It is. But he stabbed himself in the stomach of all things. He gave me all kinds of, and even provided me with the phone number for this girlfriend to call, for me to call her, and so I did. And the person I reached said, "Oh, she moved a couple months ago, so I'm not sure if I could ever track her down." But it did prove that she at one time lived there, and I don't think the subject was faking it because, like I said, she turned blue, she teeth was chattering. This ghost, if you will, the suicide said that he was in a kind of a landscape which was featureless, dull, drab, and everybody kind of walked around, totally feeling isolated and depressed, and they were unaware of anybody else around them. So this fit that second view of hell that she had, where also people could leave if they wanted to. All they had to do was just ask for some help.

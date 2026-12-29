@@ -2454,10 +2454,10 @@ Good morning, sir. Where are you?
 I'm in Santa Rosa, California, listening to KSRO 1350, Sonoma County's news, weather, and talk station.
 
 [03:03:25] Art Bell:  
-That's the way to do a promo. Howdy. Thanks.
+That's the way to do a promo. Howdy.
 
-[03:03:27] Caller 23:  
-So, yeah, I'm looking at the face now on the Crop Circle Connector page itself. They have a little thumbnail when we're down on the page, which makes it easier to see this. And it's just like you know how you know on the newspaper and the black and white photos, they have the halftone kind of for the photograph.
+[03:03:28] Caller 23:  
+Thanks. So, yeah, I'm looking at the face now on the Crop Circle Connector page itself. They have a little thumbnail when we're down on the page, which makes it easier to see this. And it's just like you know how you know on the newspaper and the black and white photos, they have the halftone kind of for the photograph.
 
 [03:03:44] Art Bell:  
 You know, first thing I ought to tell you, sir, is that a lot of people-that not a lot, but some people-are saying this is not a crop circle at all? It's baloney. This is somebody's crocheting. Well, it's not crocheting, folks. It's a real crop circle, right, sir?

@@ -200,7 +200,13 @@ Oh, I understand. I'm talking about there's three different types of electricity
 And by the way, I put a scope on it. There's components of both AC and DC.
 
 [00:31:47] Caller 3:  
-Well, yeah. I mean, we don't have any engines or machines that are using static electricity, which is definitely a possibility. But once you put an amp down for some reason with the our electronics, actually, the first electric engines were static engines. They smelled too. Yeah. Like ozone, they called them.
+Well, yeah. I mean, we don't have any engines or machines that are using static electricity, which is definitely a possibility. But once you put an amp down for some reason with the our electronics, actually, the first electric engines were static engines. They smelled too.
+
+[00:32:04] Art Bell:  
+Yeah.
+
+[00:32:04] Caller 3:  
+Smelled like ozone, they called them.
 
 [00:32:05] Art Bell:  
 Well, I'm sure they would.
@@ -656,7 +662,7 @@ As crazy. So the point is that certain forecasts actually have come true, and ot
 Well, with regard to nanotechnology, we can look at what was promised. I can recall talking to people like yourself a few years ago, and at that point, nanotechnology was the gleam in the eye of a person like yourself. And now we have practical application already, so it does look like this is taking off quick.
 
 [00:58:54] Douglas Mulhall:  
-The manipulation of atoms at the molecular scale is it's phenomenal. What's happening? I'm even surprised by some of it. It's that's not to say that everything is going to transform tomorrow, but I think your statement is going to be correct. I think you're going to be proven correct, and that is that it's going to transform what we are. And you know, just to give some other examples, you know, all this controversy that happened when we had PABA in suntan lotion, and then it turned out to be carcinogenic, and that didn't work too well.
+The manipulation of atoms at the molecular scale is- it's phenomenal what's happening. I'm even surprised by some of it. It's that's not to say that everything is going to transform tomorrow, but I think your statement is going to be correct. I think you're going to be proven correct, and that is that it's going to transform what we are. And you know, just to give some other examples, you know, all this controversy that happened when we had PABA in suntan lotion, and then it turned out to be carcinogenic, and that didn't work too well.
 
 [00:59:31] Art Bell:  
 Yes. Yes.
@@ -1571,10 +1577,16 @@ Hi.
 Hi. I'm calling from Wichita, Kansas, and my name is Sai.
 
 [02:20:01] Art Bell:  
-Yes, Wichita, Kansas.
+Yes, Wichita, Kansas. All right.
 
-[02:20:02] Caller 8 (Sai):  
-All right. Yeah. What a great show today, sir, and what a great guest to have on the show. Indeed. I just have two quick questions. Earlier in the show, he was talking about something invisible, making the cosmetics invisible. And is that possible while cloning, for example, the Dolly the sheep? Is that possible to genetic nanotechnology? By using nanotechnology, we can make the newborn invisible. Where I'm getting to is, we can have invisible robos, which can crime fight, which can do crime fight in hostage situations, which is invisible, which will be much more advantageous. And second, my second question is that.
+[02:20:05] Caller 8 (Sai):  
+Yeah. What a great show today, sir, and what a great guest to have on the show.
+
+[02:20:09] Art Bell:  
+Indeed.
+
+[02:20:10] Caller 8 (Sai):  
+I just have two quick questions. Earlier in the show, he was talking about something invisible, making the cosmetics invisible. And is that possible while cloning, for example, the Dolly the sheep? Is that possible to genetic nanotechnology? By using nanotechnology, we can make the newborn invisible. Where I'm getting to is, we can have invisible robos, which can crime fight, which can do crime fight in hostage situations, which is invisible, which will be much more advantageous. And second, my second question is that.
 
 [02:20:48] Art Bell:  
 Well, wait a minute, one one at a time. Did you get that one, Douglas?

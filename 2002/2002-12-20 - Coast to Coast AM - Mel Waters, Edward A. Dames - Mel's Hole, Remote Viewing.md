@@ -1330,7 +1330,13 @@ Yeah, I do, Art. I actually do.
 What gives you the confidence that you don't normally have regarding timelines to say you think it's that close? What led you there?
 
 [01:12:24] Edward A. Dames:  
-Well, we can't do it using remote viewing necessarily. We could look at the nearest event, and we have, but all we get is war in the Middle East. So that's too spread out as an event. It's just if you look at the way things are going right now, it's tactically very sound for China to push North Korea, and North Korea is primed to use the one and a half weapons that they have at this juncture. They're mad as pismires, and it's a perfect timing. Because you know, once we finish up in Iraq, we're gonna go right to North Korea. Why should they wait for that to happen? I wouldn't. If you were Kim Jong Il, would you wait? I wouldn't. I wouldn't do that at all. I'd wait till we were caught up and we were using all our inventory, our cruise missiles, up in the Iraqi war.
+Well, we can't do it using remote viewing necessarily. We could look at the nearest event, and we have, but all we get is war in the Middle East. So that's too spread out as an event. It's just if you look at the way things are going right now, it's tactically very sound for China to push North Korea, and North Korea is primed to use the one and a half weapons that they have at this juncture. They're mad as pismires, and it's a perfect timing. Because you know, once we finish up in Iraq, we're gonna go right to North Korea. Why should they wait for that to happen? I wouldn't.
+
+[01:13:04] Art Bell:  
+Mm-hmm.
+
+[01:13:06] Edward A. Dames:  
+If you were Kim Jong Il, would you wait? I wouldn't. I wouldn't do that at all. I'd wait till we were caught up and we were using all our inventory, our cruise missiles, up in the Iraqi war.
 
 [01:13:17] Art Bell:  
 Yes,
@@ -1537,7 +1543,13 @@ Totally out of character.
 Larry King show. I know he likes her.
 
 [01:23:11] Art Bell:  
-Well, she's liked by millions. Yeah. You know, for the psychic work she does.
+Well, she's liked by millions.
+
+[01:23:13] Edward A. Dames:  
+Yeah.
+
+[01:23:14] Art Bell:  
+You know, for the psychic work she does.
 
 [01:23:16] Edward A. Dames:  
 She sounds like salt of the earth.

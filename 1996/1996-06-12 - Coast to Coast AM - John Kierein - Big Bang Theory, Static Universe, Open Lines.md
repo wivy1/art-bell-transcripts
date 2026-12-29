@@ -2294,7 +2294,7 @@ Whatever the case may be, I'm glad you are not dead.
 Hey, I want to congratulate you on that show. Believe it or not, that you did. What is that? Believe it or, where you voted? People had a story that was true or
 
 [02:43:14] Art Bell:  
-Truth or trash.
+Truth or Trash, it's called.
 
 [02:43:15] Caller 34:  
 Truth or trash? I tell you, I laughed myself silly that night.

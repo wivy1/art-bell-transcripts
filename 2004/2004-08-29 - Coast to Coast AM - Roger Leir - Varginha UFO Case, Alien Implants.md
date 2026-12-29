@@ -950,7 +950,13 @@ The last one I think was two and a half to three milligauss. You on a Gauss mete
 Wow.
 
 [01:13:51] Roger Leir:  
-So when we take these things out, we don't get anything. And the this last object was so highly magnetic, the instruments that we use during surgery. That's you know they're made by the surgical manufacturing company to not be dangerous, and so they don't easily get magnetized. Right. So when we took this thing out and put it into the container. The instrument that I used, the clamp to take it out with, was already magnetized. And all I did was took another instrument, which we call a mosquito.
+So when we take these things out, we don't get anything. And the this last object was so highly magnetic, the instruments that we use during surgery. That's you know they're made by the surgical manufacturing company to not be dangerous, and so they don't easily get magnetized.
+
+[01:13:59] Art Bell:  
+Right.
+
+[01:13:59] Roger Leir:  
+So when we took this thing out and put it into the container. The instrument that I used, the clamp to take it out with, was already magnetized. And all I did was took another instrument, which we call a mosquito.
 
 [01:14:26] Art Bell:  
 That would have been a very large magnetic field to achieve that.
@@ -1868,10 +1874,16 @@ Well, there was because he was able to describe the minute details of the blood,
 But he saw it all.
 
 [02:17:48] Roger Leir:  
-He saw it all. But you know, again, my quest for going there was the hope of bringing back physical evidence. Right. But just almost as important as physical evidence itself sometimes is reliable eyewitness testimony.
+He saw it all. But you know, again, my quest for going there was the hope of bringing back physical evidence.
+
+[02:17:57] Art Bell:  
+Right.
+
+[02:17:57] Roger Leir:  
+But just almost as important as physical evidence itself sometimes is reliable eyewitness testimony. So this is a jewel.
 
 [02:18:04] Art Bell:  
-So this is a jewel. Yeah, first person stuff like this, you betcha. So anyway, he saw the being leave the facility in good condition or in okay condition, satisfactory.
+Yes. Yeah, first person stuff like this, you betcha. So anyway, he saw the being leave the facility in good condition or in okay condition, satisfactory.
 
 [02:18:15] Roger Leir:  
 Right, with a military contingent. Now we have eyewitness testimony again that says that this being was taken with several adjoining vehicles immediately to another hospital called Humanitas Hospital. Was taken in that hospital, and the following day, three trucks pulled up to the back of the hospital, each looking like the other military trucks, flatbed with a canvas cover and a box, something like a casket, was loaded onto the back of one of these trucks, and this being was placed in it and taken away. So within 24 hours,

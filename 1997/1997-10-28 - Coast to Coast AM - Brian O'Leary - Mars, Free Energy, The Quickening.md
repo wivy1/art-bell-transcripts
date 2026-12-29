@@ -437,10 +437,10 @@ I'm on the air.
 I hope so. Yes. Turn your radio off, please.
 
 [00:44:15] Caller 7:  
-One second, please. All right.
+One second, please.
 
 [00:44:16] Art Bell:  
-You need to have your radio nearby so when you get on the air, you can turn it down immediately.
+All right. You need to have your radio nearby so when you get on the air, you can turn it down immediately.
 
 [00:44:23] Caller 7:  
 Hi, Art.
@@ -854,10 +854,22 @@ Okay, would you turn your radio off, please?
 I'm sorry. Is that better?
 
 [01:09:46] Art Bell:  
-Just off, all the way off.
+Just off, all the way off. Click.
 
-[01:09:47] Caller 13:  
-Click. There we go. I unplugged it. It's a clock radio. There you go. And the other morning, you, a gentleman called in, wanting you to do a show on Freemasons.
+[01:09:49] Caller 13:  
+There we go.
+
+[01:09:50] Art Bell:  
+Okay.
+
+[01:09:50] Caller 13:  
+I unplugged it. It's a clock radio.
+
+[01:09:52] Art Bell:  
+There you go.
+
+[01:09:54] Caller 13:  
+And the other morning, you, a gentleman called in, wanting you to do a show on Freemasons.
 
 [01:09:59] Art Bell:  
 Mm-hmm.
@@ -1121,7 +1133,19 @@ This must have been the granddaddy of all. But that isn't the end of the story.
 Okay.
 
 [01:27:26] Caller 17 (Nick):  
-During the time that these episodes were going on, we had malfunctions of electrical equipment on both ends. Oh. I had a malfunction of a tape recorder, which I recycled and recycled and tried to get to go into the record mode. Not only wouldn't it go into the record mode, but the pinch roller would not engage. That's a mechanical function.
+During the time that these episodes were going on, we had malfunctions of electrical equipment
+
+[01:27:34] Art Bell:  
+Oh.
+
+[01:27:34] Caller 17 (Nick):  
+on both ends.
+
+[01:27:36] Art Bell:  
+Oh.
+
+[01:27:36] Caller 17 (Nick):  
+I had a malfunction of a tape recorder, which I recycled and recycled and tried to get to go into the record mode. Not only wouldn't it go into the record mode, but the pinch roller would not engage. That's a mechanical function.
 
 [01:27:52] Art Bell:  
 Right.
@@ -1394,7 +1418,13 @@ Well, I believe I'm a big time believer in God, and I thought I had a few things
 You mean the Bible?
 
 [01:59:19] Caller 21:  
-The Bible. I've read it several times. Yeah. You believe that it's a, it has to be a generation from God itself to understand it.
+The Bible.
+
+[01:59:20] Art Bell:  
+I've read it several times.
+
+[01:59:21] Caller 21:  
+Yeah. You believe that it's a, it has to be a generation from God itself to understand it.
 
 [01:59:29] Art Bell:  
 I think that it's possible that the Bible is not a literal translation. That some has been lost. That it may not be the precise word. So, that's my answer. I don't. I understand that a religious fundamentalist, probably like yourself, and that's what you sound like you are, would believe every word literally written. I'm unable to do that. It requires a leap of faith. I think that it is probably the word of man mixed with the word of God. And yeah, you're right. It's not a religious show, but in traditional religion, most of the traditional religions, it is as though we must fear God. We must fear God. It's a fear-based thing, and I just can't buy into that. I don't think that God wanted us to fear Him. That God is a fearsome thing. I've always had a difficult time with that. And here's a doctor in Lexington, Kentucky. Art, I don't understand why you think we doctors have not yet cured the common cold. Of course we have. We simply tell the patients to take the necessary of the steps necessary, which will result in the cure. The patient is to stand in the cold rain for one hour. Then, of course, he gets pneumonia, and that we can treat with antibiotics. Voila. Yeah, thank you, doctor. East of the Rockies, you're on the air. Hello.

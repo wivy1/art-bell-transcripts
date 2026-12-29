@@ -1238,10 +1238,10 @@ But they launched.
 Well, they could be. And as a matter of fact, in my own personal time that this happened, I was in a room. There were stars all over the room. I mean, not just on the walls. These were like little lights hanging in the sky. It's sort of like a three-dimensional type of effect in this room. Right. And I said to Hitar, "So, which place are you from?" And he said to me, "Well, can you pick out the one that Earth is around?" And of course, I couldn't. I'm looking at all these lights. I mean, little blue ones, little orange ones. Not having an astronomy background,
 
 [01:17:56] Art Bell:  
-Sure,
+Sure. Sure, you wouldn't know.
 
 [01:17:57] Michelle LaVigne:  
-You wouldn't. I'm looking at these things. They were pretty, but they didn't mean anything to me. I said no, and then he said, "So what difference does it make? I could point to any of these, and it wouldn't make any difference to you, because you don't have a starting point."
+I'm looking at these things. They were pretty, but they didn't mean anything to me. I said no, and then he said, "So what difference does it make? I could point to any of these, and it wouldn't make any difference to you, because you don't have a starting point."
 
 [01:18:08] Art Bell:  
 He had a good point, and we'll be right back to you, Michelle. Michelle LaVigne, experienced abductee. All right, let's roll.

@@ -55,7 +55,13 @@ Yes.
 Oh, okay. Well, I believe him. I believe him.
 
 [00:15:22] Art Bell:  
-Yes, he- Yes, he shared with me where they are, and I promptly burned it. I, you know, look. Yeah. His issues were serious. The guy could be conceivably charged with murder, or something like that. And so, in the end, the decision to go forward or not had to be his. And I frankly did understand why he didn't go forward. Thank you very much. We had people calling us attorneys, and others who did suggest the man could conceivably be in a very, very great deal of trouble, and charged with something. He didn't know exactly what he had killed. He was pretty darn certain they weren't human, but on the other hand, you never know. There could be feral humans out there. There could be all kinds of things. And I guess in the end, I had to honor his wishes on the subject. West of the Rockies, you're on the air. Hi.
+Yes, he- Yes, he shared with me where they are, and I promptly burned it. You know, look. Look.
+
+[00:15:30] Caller 1 (Dan):  
+Yeah.
+
+[00:15:30] Art Bell:  
+His issues were serious. The guy could be conceivably charged with murder, or something like that. And so, in the end, the decision to go forward or not had to be his. And I frankly did understand why he didn't go forward. Thank you very much. We had people calling us attorneys, and others who did suggest the man could conceivably be in a very, very great deal of trouble, and charged with something. He didn't know exactly what he had killed. He was pretty darn certain they weren't human, but on the other hand, you never know. There could be feral humans out there. There could be all kinds of things. And I guess in the end, I had to honor his wishes on the subject. West of the Rockies, you're on the air. Hi.
 
 [00:16:21] Caller 2 (Ed):  
 Hi, Art. This is Ed in Los Angeles.
@@ -739,7 +745,13 @@ Of Pakistan.
 Yes.
 
 [01:00:21] Art Bell:  
-Uh-huh. How close? How close to gaining control of them would any militant be?
+Uh-huh.
+
+[01:00:21] Howard Bloom:  
+The leader of Pakistan.
+
+[01:00:22] Art Bell:  
+How close? How close to gaining control of them would any militant be?
 
 [01:00:27] Howard Bloom:  
 Very, because most the militants in Islam do a great deal of practicing for what they're going to do later, and a lot of that practice is taking place in the city of Karachi, where they've done things like blown up bridges that are used almost exclusively by generals in the Pakistani army and navy, and the fact is that those two submarines I've spoken of are headquartered in Karachi.

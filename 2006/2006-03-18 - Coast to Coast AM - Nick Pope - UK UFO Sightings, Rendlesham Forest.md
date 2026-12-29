@@ -1327,7 +1327,13 @@ I just can't answer or speculate on that.
 Just whisper it in my ear, Nick. Do you think that? Do you think that a lot of people in Great Britain do? I mean, you can answer it this way. Do you think they suspect the American government knows much more than anybody's been told?
 
 [01:07:50] Nick Pope:  
-That's a fairly widely held belief. Yes, as to whether it's a belief within government here, I would say probably not. But that said, don't don't let me imply in any way that many, many people in government, in the military, in intelligence, don't actually believe this. They do. They certainly believe even in the possibilities of an extraterrestrial reality, it's just that it's a difficult subject to talk about. But you know, this is where this is one of the things that I think with all of this, you know, a lot of listeners may be saying, "Well, so what?"
+That's a fairly widely held belief. Yes, as to whether it's a belief within government here, I would say probably not. But that said, don't don't let me imply in any way that many, many people in government, in the military, in intelligence, don't actually believe this. They do.
+
+[01:08:12] Art Bell:  
+Mm.
+
+[01:08:12] Nick Pope:  
+Um, they- they certainly believe even in the possibilities of an extraterrestrial reality, it's just that it's a difficult subject to talk about. But you know, this is where this is one of the things that I think with all of this, you know, a lot of listeners may be saying, "Well, so what?"
 
 [01:08:29] Art Bell:  
 Well, I mean, I just heard you get very cautious, Nick, and so I guess I want to ask, how many things are there that you would react just that way too if I were to ask about them? Things that you just cannot talk about that's in some way related to ufology.

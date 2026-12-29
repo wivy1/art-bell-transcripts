@@ -2384,7 +2384,7 @@ Yeah, I go along with the same thing, Art. I mean, I said earlier that I respect
 Nor mine. But most of all, creator. My idea of a creator is not a mean-spirited punisher of generations to come.
 
 [03:46:54] Charles T. Tart:  
-Right. I expect God to be way beyond me, and I'm not mean enough to punish innocent children.
+Right. I expect God to be way beyond me, and I'm not mean enough to publish- punish innocent children.
 
 [03:47:00] Art Bell:  
 You're mean enough to publish some of this, though. First-time caller line. You're on the air with the mean Doctor Tart.
@@ -2591,7 +2591,13 @@ Now, if your arm acted on that, nighttime would be pretty chaotic. So these inhi
 Right.
 
 [03:59:54] Charles T. Tart:  
-Well, in the cat, the paralysis center has been surgically destroyed in experiments, so they act out their dreams. And cats dream about washing, lying down, and chasing little mice. Do they really? At least they act the same way as they would if they were actually doing those things.
+Well, in the cat, the paralysis center has been surgically destroyed in experiments, so they act out their dreams. And cats dream about washing, lying down, and chasing little mice. They do.
+
+[04:00:08] Art Bell:  
+Do they really?
+
+[04:00:09] Charles T. Tart:  
+At least they act the same way as they would if they were actually doing those things.
 
 [04:00:16] Art Bell:  
 That's amazing, and we really know that for sure, huh?
@@ -2705,10 +2711,10 @@ Yeah, well, of course, hypnotizing someone else has nothing to do with whether y
 Ah, but I think one though explains the other, to a degree. In other words, to hypnotize, you must have the ability to absolutely convince the person you're going to hypnotize that you are going to successfully be able to do it. That's one of the-
 
 [04:16:45] Charles T. Tart:  
-That certainly helps.
+That certainly helps, yes.
 
 [04:16:47] Art Bell:  
-Prerequisites, yes. And it's a master kind of situation. I it's hard to discuss even it's even hard to talk about.
+Prerequisites, yes. And it's a master kind of situation. I- it's hard to discuss even, it's even hard to talk about.
 
 [04:16:57] Charles T. Tart:  
 Well, there are some mastery issues in hypnosis, but a lot of it also is the subject. I'll tell you a funny story. One of the pioneers in hypnosis research was a psychologist named George Estabrooks back at Colgate University. And back in the '30s, he wondered, could a person be hypnotized by a phonograph record? If that was the high technology at the time, and did it really take a special relationship, or could you just record the procedure on a phonograph?
@@ -2945,7 +2951,7 @@ David Anderson was the time travel gentleman you had on a week ago.
 Oh, oh, that David Anderson. Okay, thank you very much. All right, yeah, you're welcome. A very different discipline indeed. He refers to somebody doing true time travel experiments out on Long Island right now, machinery real experiments.
 
 [04:28:29] Charles T. Tart:  
-That appeals to the ham in me.
+Hmm. That appeals to the ham in me.
 
 [04:28:33] Art Bell:  
 Yeah, you know there's a movie coming out called Frequency. Have you been hearing about that?

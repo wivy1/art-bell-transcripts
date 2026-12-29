@@ -30,10 +30,22 @@ Hello, this is Rose from the Reno area.
 Hello, Rose.
 
 [00:32:17] Caller 1 (Rose):  
-And I'm talking about the little Sangean radio. Oh, when I was down in Shoshone.
+And I'm talking about the little Sangean radio.
+
+[00:32:22] Art Bell:  
+Oh.
+
+[00:32:22] Caller 1 (Rose):  
+When I was down in Shoshone.
 
 [00:32:24] Art Bell:  
-You're talking about the pocket radio, DT-200V. I love mine. I got mine in my hand. Yeah.
+You're talking about the-
+
+[00:32:26] Caller 1 (Rose):  
+Pocket radio.
+
+[00:32:27] Art Bell:  
+DT-200V. I love mine. I got mine in my hand. Yeah.
 
 [00:32:30] Caller 1 (Rose):  
 Yeah, and anyway, I was in Shoshone.
@@ -294,7 +306,13 @@ Well, it was a report by Brian Kundl on the photon belt, which we're supposed to
 Yes, coincidentally, the end of the Mayan calendar.
 
 [00:41:21] Caller 4 (Mike):  
-Yeah. Yes. What did they know, eh? Well, it's also been stated that we revolve around a central sun, which is in the middle of this photon belt, which it takes us 24,000 years to make one revolution, and we go through the belt twice. So it fits in with all the dates that you're coming up with-12,000 years and 10,000 years. Yes, and it's fitting in perfectly. And they say that radiation is going to wipe us out. Now, in your Astro D satellite that was sent up, they had two X-ray detectors. Yes, isn't that interesting?
+Yeah.
+
+[00:41:22] Art Bell:  
+Yes.
+
+[00:41:22] Caller 4 (Mike):  
+What did they know, eh? Well, it's also been stated that we revolve around a central sun, which is in the middle of this photon belt, which it takes us 24,000 years to make one revolution, and we go through the belt twice. So it fits in with all the dates that you're coming up with-12,000 years and 10,000 years. Yes, and it's fitting in perfectly. And they say that radiation is going to wipe us out. Now, in your Astro D satellite that was sent up, they had two X-ray detectors. Yes, isn't that interesting?
 
 [00:41:58] Art Bell:  
 Yes, although it wouldn't give you very much warning, sir. You know, not very much at all, as a matter of fact. Our sun was always thought to be an extremely stable star, but a few years ago, astronomers began to find other supposedly stable stars that every now and then do a burp. Now, in the case of a planet like ours, as far as we are from the sun, if our sun ever were to do one of these burps-that is, somewhat of an understated word-it could erase all life down to microbial life, including microbial life, and simply sterilize the planet. That actually could happen. Very remote chance of that, thank God. But scientists, astronomers have seen suns like ours do exactly that. Suddenly, boom! That's it. Little thing for the sun, big thing for Earth. Well, anyway, the people on it, the Earth would go on just fine. But a lot of the Israeli scientists think that's what happened to the dinosaurs. West of the Rockies, you're on the air. Hello.
@@ -954,7 +972,13 @@ I think I am. Yeah, I expect. I expect I am. Although, frankly, the places where
 Perhaps not.
 
 [01:34:26] Graham Hancock:  
-They're often in much deeper water. But I'd be very surprised if some anomalies have not been found. And indeed, we have reports from the Russians going back to the 1980s of quite a few very strange things being found in the Atlantic Ocean.
+They're often in much deeper water. But I'd be very surprised if some anomalies have not been found. And indeed, we have reports from the Russians going back to the 1980s of quite a few very strange-
+
+[01:34:36] Art Bell:  
+Oh.
+
+[01:34:36] Graham Hancock:  
+Things being found in the Atlantic Ocean.
 
 [01:34:37] Art Bell:  
 Oh, really? Okay, let's hold it right there. We're at the top of the hour. Graham Hancock is my guest from Great Britain. I'm Art Bell. This is Coast to Coast AM. We'll be right back.

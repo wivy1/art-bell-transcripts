@@ -799,7 +799,13 @@ Yeah,
 It was sort of frozen, but turning slowly.
 
 [00:57:51] Robert A. Fairfax:  
-Yes, yes. And then also, it seemed to be disappearing up into the hull, though there wasn't any opening that was described.
+Yes, yes.
+
+[00:57:52] Art Bell:  
+Huh.
+
+[00:57:53] Robert A. Fairfax:  
+And then also, it seemed to be disappearing up into the hull, though there wasn't any opening that was described.
 
 [00:58:02] Peter Davenport:  
 That was an interesting part of their testimony or their statement. They were looking down. We estimate about 280 feet vertical elevation difference between the observers and the UFO that was below them. So they were looking at the top of the object when it was going after the elk.

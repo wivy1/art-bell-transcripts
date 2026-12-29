@@ -671,7 +671,13 @@ You know what that's all about. It's all about what you and I've been talking ab
 Liberty, yeah, freedom.
 
 [01:03:33] Steve Shenk:  
-Yep, that's right. The choice, the extent to which we as families are dependent, is the extent to which we've forfeited our liberty to other sources, the extent to which we can become self-sufficient and sustain ourselves, no matter what. Let me ask you this: Do you really care, right now, with regard to your water supply, whether the grid goes down?
+Yep.
+
+[01:03:34] Art Bell:  
+That's right.
+
+[01:03:34] Steve Shenk:  
+Freedom to choose. The extent to which we as families are dependent, is the extent to which we've forfeited our liberty to other sources, the extent to which we can become self-sufficient and sustain ourselves, no matter what. Let me ask you this: Do you really care, right now, with regard to your water supply, whether the grid goes down?
 
 [01:04:03] Art Bell:  
 No, no, it would make no difference to me now if the grid went down.

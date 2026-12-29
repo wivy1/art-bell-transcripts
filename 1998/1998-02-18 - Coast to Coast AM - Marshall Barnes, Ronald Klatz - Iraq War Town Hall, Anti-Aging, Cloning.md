@@ -221,7 +221,19 @@ What did he say?
 You know, basically what he said was that to paraphrase it was that he said that they have capabilities right now to monitor what Saddam Hussein is doing, and those are sufficient for that at this time. So basically, it was kind of like saying, "No, we're not going to use live satellite remote viewing." But he didn't come out and say, "No, we're not going to do it." But that was basically where he was coming from. But it was a funny. He had this expression on his face, like, "Oh my God, what? Who the hell is this guy?" But it was pretty funny. So that's what I came to do. I knew it was going to be a press conference with just the media. I was there for that, and then I almost didn't even get bothered going to the town meeting because we thought it was just going to be like, you know, one of those things on Nightline. I mean, everyone did The entire, this is really important, is that the initial the people that were actually there from the media, whether it was local, regional, or national, were totally blown away. Everyone was taken by surprise by what was happening, and I was interested in seeing what spin they were going to put on it. And they really the spin.
 
 [00:25:03] Art Bell:  
-By the way, did you see it? I saw. Of course, CNN went back to their anchors after the event, and they were very, very defensive about the whole thing.
+By the way, did you see it? I saw. Of course, CNN went back to their anchors
+
+[00:25:08] Marshall Barnes:  
+Right.
+
+[00:25:08] Art Bell:  
+After the event,
+
+[00:25:10] Marshall Barnes:  
+Mm-hmm.
+
+[00:25:10] Art Bell:  
+And they were very, very defensive about the whole thing.
 
 [00:25:14] Marshall Barnes:  
 Oh yeah, because they were shaken up. They didn't know what to put what spin to put on it at that moment because they were still in shock.
@@ -593,13 +605,19 @@ No, I'm not.
 All right. She was a surgeon in San Francisco that got into a great deal of controversy about AIDS.
 
 [01:03:44] Ronald Klatz:  
-Oh yes, I think I have heard about her. Yes, an orthopedic surgeon.
+Oh yes, I think I have heard about her.
+
+[01:03:46] Art Bell:  
+Yes.
+
+[01:03:46] Ronald Klatz:  
+She's an orthopedic surgeon?
 
 [01:03:47] Art Bell:  
-That's right.
+That's right. That's right.
 
 [01:03:48] Ronald Klatz:  
-That's right. And she was concerned about AIDS being spread by aerosol and other things.
+And she was concerned about AIDS being spread by aerosol and other things.
 
 [01:03:51] Art Bell:  
 That's right. But she recently came down with a late stage cancer, and she had on her chest something the size of a grapefruit. I mean, it looked like something out of the movie Alien. It was horrible.

@@ -605,7 +605,13 @@ They're not. They're not. It has to do with as the masters have explained with e
 I am yes.
 
 [00:53:05] Lori Toye:  
-Okay. The planet itself has a chakra system, and they call these vortexes these areas that are known as chakras. They're places where the Earth takes in energy and releases energy. Well, during this time of this great shifting, not only a shifting of the poles, but also shifting of tectonic plates and shifting of consciousness. They say that that during that time that these chakra centers will shift. Many of them will change locations. They're present right now on the planet. Many of them will change locations, and they will also accelerate during the time of this global spiritual awakening,
+Okay. The planet itself has a chakra system, and-
+
+[00:53:11] Art Bell:  
+Right.
+
+[00:53:11] Lori Toye:  
+They call these vortexes these areas that are known as chakras. They're places where the Earth takes in energy and releases energy. Well, during this time of this great shifting, not only a shifting of the poles, but also shifting of tectonic plates and shifting of consciousness. They say that that during that time that these chakra centers will shift. Many of them will change locations. They're present right now on the planet. Many of them will change locations, and they will also accelerate during the time of this global spiritual awakening,
 
 [00:53:46] Art Bell:  
 Will the number of chakras increase?

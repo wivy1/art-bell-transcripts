@@ -647,7 +647,7 @@ Yeah.
 But that's only one of two or three possible ways. The second one, which has to do with human beings, is that we may actually be able to enhance our own intelligence internally, either biologically through biomedical enhancements or by attaching our own neural passages to mechanized and electronic neural pathways.
 
 [01:34:55] Art Bell:  
-As I recently interviewed a professor in England who's doing exactly that, I'm sure you read about it, or did you not? He's been attaching computers to the neural network in his wrist, actually.
+As I recently interviewed a professor in England who's doing exactly that, I'm sure you read about it, or did you not? He's been attaching computers to the neural network in his wrist, actually, in his-
 
 [01:35:10] Douglas Mulhall:  
 In his arm, yeah.
@@ -655,8 +655,8 @@ In his arm, yeah.
 [01:35:10] Art Bell:  
 In his arm. Yeah.
 
-[01:35:12] Douglas Mulhall:  
-He had this operation. Well, and you know, Art, there's superb example. In the last three years, artificial retinas have been implanted into macular degeneration patients. And the reason I mention this is because it's another good example of, you know, when we have this fear of this Pandora's box that we may be opening up, we also have to look at how, you know, how we can do things for people that actually indicate positive results that don't make people so afraid of these technologies. And artificial retinas are a good example because the prime cause of blindness in seniors today is macular degeneration. And a group called Optobionics in the United States succeeded to put a chip with about 1,000 tiny little computers on it in the back of the retina, and attach it to the optical nerve. So what happens is that the light comes in through the lens, is interpreted by these 1,000 or so computers on a chip that is just sitting on the back of your eye, and those interpret the signal and send it directly through the optical nerve to the brain. And these people have been able to actually see where they could not see before.
+[01:35:11] Douglas Mulhall:  
+Mm-hmm. He's had this operation. Well, and you know, Art, there's a superb example. In the last three years, artificial retinas have been implanted into macular degeneration patients. And the reason I mention this is because it's another good example of, you know, when we have this fear of this Pandora's box that we may be opening up, we also have to look at how, you know, how we can do things for people that actually indicate positive results that don't make people so afraid of these technologies. And artificial retinas are a good example because the prime cause of blindness in seniors today is macular degeneration. And a group called Optobionics in the United States succeeded to put a chip with about 1,000 tiny little computers on it in the back of the retina, and attach it to the optical nerve. So what happens is that the light comes in through the lens, is interpreted by these 1,000 or so computers on a chip that is just sitting on the back of your eye, and those interpret the signal and send it directly through the optical nerve to the brain. And these people have been able to actually see where they could not see before.
 
 [01:36:25] Art Bell:  
 They begin to see. Well, take Rush Limbaugh, the cochlear implant. He can hear where he could not hear previously. These are amazing things. There's absolutely no question about it.

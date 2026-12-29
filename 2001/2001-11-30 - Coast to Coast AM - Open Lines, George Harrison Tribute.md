@@ -1006,7 +1006,13 @@ And basically, she had talked. The interview was with Paulina Zelitsky. Paulina 
 Yes, sir.
 
 [01:09:29] Caller 17:  
-To see if there are any events that cross that particular time frame. Right. And if you go to Joshua chapter 10, there's a famous incident in the Old Testament there when Joshua were fighting the Amorite kings, and it's called the long. Some people noted as the long day in the Bible when the sun didn't set, and Joshua prayed to the to pray to God that they would defeat the Amorite kings, and God rained down hailstorms.
+To see if there are any events that cross that particular time frame.
+
+[01:09:34] Art Bell:  
+Right.
+
+[01:09:35] Caller 17:  
+And if you go to Joshua chapter 10, there's a famous incident in the Old Testament there when Joshua were fighting the Amorite kings, and it's called the long. Some people noted as the long day in the Bible when the sun didn't set, and Joshua prayed to the to pray to God that they would defeat the Amorite kings, and God rained down hailstorms.
 
 [01:10:05] Art Bell:  
 Well, all I could imagine the sun not setting-you'd either have to be at a very high northern latitude, A or B. The Earth would shift on its axis. That's about the only way you get sun not setting.

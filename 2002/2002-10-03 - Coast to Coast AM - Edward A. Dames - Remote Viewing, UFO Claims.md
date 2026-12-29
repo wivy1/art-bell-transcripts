@@ -1402,7 +1402,7 @@ Is this?
 I'm walking. I'm walking the edge here now. Just to let you know.
 
 [01:48:07] Art Bell:  
-Is this okay? Well, let me get up there on the edge with you for a second. Is this weapon system being tested or is it fully deployed?
+Is this- Okay, well, let me get up there on the edge with you for a second. Is this weapon system being tested or is it fully deployed?
 
 [01:48:18] Edward A. Dames:  
 It's not fully deployed.
@@ -1834,7 +1834,13 @@ Mad cow disease, yeah.
 That is a time bomb ticking away in a lot of people. There's a latency. You know how, for instance, a virus, viral infection, or bacterial infection, bacterial disease, that has a latency period before your body begins to react, before you feel sick.
 
 [02:15:28] Art Bell:  
-Oh yeah, and in AIDS, I think it's up to a dozen, 13 years at the outside. Yeah.
+Oh yeah, and in-
+
+[02:15:29] Edward A. Dames:  
+Prions-
+
+[02:15:29] Art Bell:  
+In AIDS, I think it's up to a dozen, 13 years at the outside. Yeah.
 
 [02:15:35] Edward A. Dames:  
 Yes, at the outside, usually it's much shorter than that, two to four. But prions, the mad cow disease, can be a long time, and there are you see nothing, you don't know that you have it, right? Bovine spongiform encephalopathy and its equivalents. You don't know that you have that. That your brain is turned into Swiss cheese. It's a time bomb ticking away. And a lot of people who are infected, lots of people have eaten infected meat, right?
@@ -2377,7 +2383,7 @@ Yeah, it's the Nibiru will come before we get hit by disease. The diseases will 
 So you don't have to do your homework on Nibiru. You've already done it.
 
 [02:44:11] Edward A. Dames:  
-Great. Yeah.
+Great. Uh-huh. Yeah.
 
 [02:44:14] Art Bell:  
 So this is all-it's all true. True and

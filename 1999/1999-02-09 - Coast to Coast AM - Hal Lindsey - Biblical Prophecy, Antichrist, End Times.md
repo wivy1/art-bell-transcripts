@@ -2783,13 +2783,13 @@ Yeah.
 I mean, they're just really preaching like crazy to me. But I've got to be honest with you, Hal.
 
 [02:45:24] Hal Lindsey:  
-You'd never find me doing that.
+You'd never, you'd never find me doing that.
 
 [02:45:27] Art Bell:  
-I understand. No, I'm just trying to set this up. These are real people that I know that I have a problem with in my life.
+The- I unders- No, I'm just trying to set this up. These are real people that I know that I have a problem with in my life.
 
 [02:45:33] Hal Lindsey:  
-I understand.
+Right, I understand. I understand.
 
 [02:45:33] Art Bell:  
 And some of them, while preaching one side, from the other side, they are the most unethical, immoral, backstabbing, son of a guns that you'd ever want to meet in your whole life. And it is so hypocritical that I can't stand it.

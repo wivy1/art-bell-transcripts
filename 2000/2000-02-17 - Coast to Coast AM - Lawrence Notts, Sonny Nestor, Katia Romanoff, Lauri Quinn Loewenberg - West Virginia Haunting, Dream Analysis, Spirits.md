@@ -2198,7 +2198,19 @@ Great. I had kind of a question for the man that had cut down the timber.
 Well, he's not here right now.
 
 [02:10:37] Caller 1 (Denise):  
-Well, you know, I am listening through the internet, so I'm having to hang up every time I need to call. Oh. I may have missed something. I was just wondering if he had talked to the ghost that he was seeing.
+Well, you know, I am listening through the internet, so I'm having to hang up every time I need to call.
+
+[02:10:43] Art Bell:  
+Oh.
+
+[02:10:44] Caller 1 (Denise):  
+So I may have missed something.
+
+[02:10:45] Art Bell:  
+Okay.
+
+[02:10:45] Caller 1 (Denise):  
+I was just wondering if he had talked to the ghost that he was seeing.
 
 [02:10:51] Art Bell:  
 I asked him that very question, and he said the entities were communicating in a language that he could not understand. He thought it might be Native American or foreign in some manner. He couldn't make out. He said he would hear voices as if they were in the other room, and when you go to that room, then it's as in, like the room you came from. Okay.

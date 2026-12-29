@@ -256,7 +256,13 @@ I would imagine. I don't know, to be quite honest. I really don't know. I mean, 
 Okay, I was just curious. I know your government is a little bit tighter than ours in a lot of regards, and that might be one of them. It could be stopped. I believe it could be stopped. Well,
 
 [00:30:27] Neil Sanders:  
-Yeah, I do. I think it's very strange. I, you know, I mean, you could even look at sort of like the utilisation of Twitter and certain. Yeah. I mean, certain elements of the Arab Spring and such like that. I mean, for example, in Iran, it was proven that the CIA were trying to foment riots for one reason or another, but with the use of Twitter and social media and such like that. So we're now in a cyber world, basically cyber espionage as well. And by that, I don't mean in space. So yeah, it's again, it's very, very strange. But again, Hill and Knowlton, by the way, is the PR firm that was hired by the American government to convince us to go to war against Iraq the first time, where they got the girl out and pretended that she was Kuwaiti and that she'd seen Iraqi soldiers murdering babies, dragging them out of incubators, and it transpired that she was actually a good friend of President Bush.
+Yeah, I do. I think it's very strange. I, you know, I mean, you could even look at sort of like the utilisation of Twitter and certain-
+
+[00:30:36] Art Bell:  
+Yes.
+
+[00:30:36] Neil Sanders:  
+I mean, certain elements of the Arab Spring and such like that. I mean, for example, in Iran, it was proven that the CIA were trying to foment riots for one reason or another, but with the use of Twitter and social media and such like that. So we're now in a cyber world, basically cyber espionage as well. And by that, I don't mean in space. So yeah, it's again, it's very, very strange. But again, Hill and Knowlton, by the way, is the PR firm that was hired by the American government to convince us to go to war against Iraq the first time, where they got the girl out and pretended that she was Kuwaiti and that she'd seen Iraqi soldiers murdering babies, dragging them out of incubators, and it transpired that she was actually a good friend of President Bush.
 
 [00:31:26] Art Bell:  
 Yeah, I remember that.

@@ -64,7 +64,13 @@ But then to jump to the end of it for a second, I saw a piece not very long ago 
 [00:06:39] Michael H. Brown:  
 Well, there's a lot of misunderstanding because of what the Love Canal is. Because there were two Love Canals. What the Love Canal is and what the Love Canal is not.
 
-You see, in 1978, there was an evacuation of the 238 homes that were closest to this leaking chemicals. Two years later, after a lot, lot of protest, there was an evacuation of people who lived somewhat farther away and were not, in many cases, really in the type of danger those original inhabitants were, but were moved for really political and psychological, emotional reasons. Ah ha! And it's that outer zone that - parts of which they're thinking of re-inhabiting or are re-inhabiting and making it seem like Love Canal was nothing, a lot of hot air, but it wasn't. It was toxic air, and those homes closest to Love Canal could never be re-inhabited because they don't exist. They've been bulldozed over and dumped in a special landfill. So there's a lot of misunderstanding.
+You see, in 1978, there was an evacuation of the 238 homes that were closest to this leaking chemicals. Two years later, after a lot, lot of protest, there was an evacuation of people who lived somewhat farther away and were not, in many cases, really in the type of danger those original inhabitants were, but were moved for really political and psychological, emotional reasons.
+
+[00:07:18] Art Bell:  
+Ah ha!
+
+[00:07:19] Michael H. Brown:  
+And it's that outer zone that - parts of which they're thinking of re-inhabiting or are re-inhabiting and making it seem like Love Canal was nothing, a lot of hot air, but it wasn't. It was toxic air, and those homes closest to Love Canal could never be re-inhabited because they don't exist. They've been bulldozed over and dumped in a special landfill. So there's a lot of misunderstanding.
 
 [00:07:44] Art Bell:  
 Could a person live at ground zero today, or is it still basically uninhabitable?
@@ -960,7 +966,13 @@ Now, this sounds preposterous to a lot of people, and in fact, if you look histo
 All right, economically, politically, I would say the new world order is on the way, Michael. Anybody with any common sense looks at how things develop, and they develop first economically, and we are now hooked up economically, without any doubt, if not interdependent, and the political changes inevitably follow that. So we're headed, you know, toward a one world something. Does it have to be, in your opinion, evil?
 
 [01:28:24] Michael H. Brown:  
-Well, certainly it doesn't have to be. Or will it be? It's very, very dangerous. Art, I got to be honest with you. I'm wary of the, I'm wary a lot of times of the United Nations and what they propagate. Indeed. Because if if you put if you have anything that can control a world from a single source, you have to be wary that that single source is going to end up being evil.
+Well, certainly it doesn't have to be. Or will it be? It's very, very dangerous. Art, I got to be honest with you. I'm wary of the, I'm wary a lot of times of the United Nations and what they propagate.
+
+[01:28:39] Art Bell:  
+Indeed.
+
+[01:28:41] Michael H. Brown:  
+Because if if you put if you have anything that can control a world from a single source, you have to be wary that that single source is going to end up being evil.
 
 Throughout history, the world has never been united as one world, and you're right. There are movements in that direction. There are some frightening things that when you look at what's happening in Brussels with unifying Europe, when you look at the trade agreements and so forth.
 
@@ -1890,10 +1902,16 @@ Jeez. Sick. Very sick, sir. Wild card line. You're on the air.
 Okay. Let me get the radio here.
 
 [02:41:52] Art Bell:  
-Get get that radio.
+Get get that radio. Get that radio.
 
-[02:41:53] Caller 22:  
-Get that radio. Got it. Good. Calling from Las Vegas, KDWN.
+[02:41:54] Caller 22:  
+Got it.
+
+[02:41:55] Art Bell:  
+Good.
+
+[02:41:55] Caller 22:  
+I'm calling from Las Vegas, KDWN.
 
 [02:41:58] Art Bell:  
 Yes, sir.

@@ -530,10 +530,22 @@ Mhm.
 Why did they craft on the beginning of that mission a lunar probe? Why did they decide suddenly to stick this thing into orbit about the moon, take 2 million pictures, and then leave from the moon and go off to the asteroid? In other words, the moon the lunar part was an add-on. It was an ad hoc, sudden change, an enhancement of the previously defined deep space mission called Clementine.
 
 [00:48:30] Art Bell:  
-Well, on the one hand, you could say it's been all those years since we've been back to the moon. Yep. They would say, well, that's because there's nothing interesting to see on the moon.
+Well, on the one hand, you could say it's been all those years since we've been back to the moon.
+
+[00:48:36] Richard C. Hoagland:  
+Yep.
+
+[00:48:37] Art Bell:  
+They would say, well, that's because there's nothing interesting to see on the moon.
 
 [00:48:41] Richard C. Hoagland:  
-So they sent a spacecraft to go and take 2 million images
+So they sent a spacecraft to go and take
+
+[00:48:41] Art Bell:  
+So then, then why- That's right.
+
+[00:48:43] Richard C. Hoagland:  
+2 million images
 
 [00:48:45] Art Bell:  
 That we can't see.
@@ -1883,10 +1895,10 @@ No, he said this.
 He said this. He said that.
 
 [01:54:31] Art Bell:  
-All right, listen. We're coming to the top of the hour. I want to. We've got to get to the phones, but I want to read this to you. Art sixty is an interesting number for other reasons. Remember the twelfth planet. We have sixty seconds per minute, sixty minutes per hour, that would be 3,600 seconds per hour. Sixty cycles of sixty cycles. 3,600. Yep. Man is
+All right, listen. We're coming to the top of the hour. I want to. We've got to get to the phones, but I want to read this to you. Art sixty is an interesting number for other reasons. Remember the twelfth planet. We have sixty seconds per minute, sixty minutes per hour, that would be 3,600 seconds per hour. Sixty cycles of sixty cycles. 3,600.
 
-[01:54:56] Richard C. Hoagland:  
-Onto it, or woman.
+[01:54:55] Richard C. Hoagland:  
+Yep. Man is onto it, or woman.
 
 [01:54:58] Art Bell:  
 That. So that makes lots of sense to you.

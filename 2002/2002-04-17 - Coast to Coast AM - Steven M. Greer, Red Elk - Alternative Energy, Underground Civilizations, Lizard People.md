@@ -518,7 +518,7 @@ Yes.
 Why?
 
 [01:14:23] Red Elk:  
-No, no, it, no, I'll say no more. But yes. Well, I will say a little bit more. You know, I've talked about lizard people and stuff, and people really think I'm under my tree.
+No, no, it, no, I'll say no more. But yes. Well, I will say a little bit more. You know, I've talked about lizard people and stuff, and people really think I'm out of my tree.
 
 [01:14:40] Art Bell:  
 I know.
@@ -527,9 +527,15 @@ I know.
 It well, that's all right. Hey, it's my tree.
 
 [01:14:44] Art Bell:  
-It's your tree. Is that right?
+It's your tree.
 
 [01:14:45] Red Elk:  
+It's my tree.
+
+[01:14:46] Art Bell:  
+You've got that right.
+
+[01:14:47] Red Elk:  
 Yeah, and we do have interaction with these beings, as well as a number of other beings, and these beings, the vast majority of them are literally not of this planet, and the lizard beings, the Draconians, they themselves have colonized this planet eons ago. Literally, not more than two you know than a blink, as far as time goes, from when Lucifer came. So they are colonized now from three of their own planets, and to them this is home. It's just like you white people, America's your home. You colonized it, and to the Indians, it's our home.
 
 [01:15:41] Art Bell:  
@@ -545,7 +551,13 @@ Sorta, kinda.
 Sorta, kinda.
 
 [01:15:49] Art Bell:  
-Well, at least sorta, kinda. So, I guess most people they want to know about what's below us. They want to know about these creatures that are not really human that we can't call human. Well, the origins of these creatures. I mean, have they always been beneath our earth?
+Well, at least sorta, kinda. So, I guess most people they want to know about what's below us. They want to know about these creatures that are not really human that we can't call human.
+
+[01:16:09] Red Elk:  
+Well, we-
+
+[01:16:10] Art Bell:  
+The origins of these creatures. I mean, have they always been beneath our earth?
 
 [01:16:14] Red Elk:  
 No, no. They came shortly after Lucifer went in.
@@ -2207,10 +2219,10 @@ All right, my website is, you know, the http thing, and then it's all small all 
 `redelk.org`.
 
 [03:34:24] Red Elk:  
-People make a mistake and type in com.
+Yes, but people make a mistake and type in com.
 
 [03:34:27] Art Bell:  
-I know. Well, everything's com, you know. I'm glad you're an org.
+I know. Well, everything's com, you know, so I'm glad you're an org.
 
 [03:34:33] Red Elk:  
 Next time, if there ever is, sir, at your command, if there is a next time, I would like to literally take about 10 minutes, and people come on board with pen and pencil, a pencil and paper, and I will tell how to practice on-demand mental telepathy. We will break AT&T, and our government will not be able to trace masses of people's thoughts, and they won't be listening in. They just can't do it. They haven't got the manpower, and it's a matter of practice.

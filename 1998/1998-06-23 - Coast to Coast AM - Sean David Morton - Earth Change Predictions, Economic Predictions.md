@@ -410,13 +410,13 @@ And to go back to recap, what we were talking about some of the predictions that
 Oh, it sure is.
 
 [00:38:01] Sean David Morton:  
-Cure for a major sexual disease. Of course, we talked about you know Viagra. And oh, that's true.
+Cure for a major sexual disease. Of course, we talked about you know Viagra. And-
 
 [00:38:07] Art Bell:  
-Well, that's true.
+Oh, that's true. Well, you- that's true.
 
 [00:38:08] Sean David Morton:  
-I mean, it's a major sexual disease, and you know the big joke being that if you take Viagra and extra strength Rogaine that you get hair like Don King. Have you heard that one? So anyway, so that's what we covered in the so so let's go down point by point here.
+I mean, it's a major sexual disease, and you know the big joke being that if you take Viagra and extra strength Rogaine that you get hair like Don King. Have you heard that one? That's- So anyway, so that's what we covered in the- So, so let's go down point by point here.
 
 [00:38:27] Art Bell:  
 All right, good.
@@ -650,10 +650,10 @@ I just, you know, very cool. I just got the following email, short and simple, a
 Well, can he actually see them on your website, or does just a blank space come up in his mind when he looks at?
 
 [01:02:10] Art Bell:  
-Well, it.
+Well, it- I have no comment.
 
-[01:02:11] Sean David Morton:  
-I have- I can't see them. You know, they can't be there, and therefore they aren't there.
+[01:02:16] Sean David Morton:  
+I can't see them. You know, they can't be there, and therefore they aren't there.
 
 [01:02:20] Art Bell:  
 Well, something like that. Yeah, I mean that is actually what that says, and that relates to the way some people who are listening to you tonight react to what you're saying.
@@ -1169,10 +1169,10 @@ Well, most of the shuttle programs got moved up to Utah to the Area 6313, I thin
 Oh yes.
 
 [02:02:33] Sean David Morton:  
-But we said you know we had not had a sighting when we when I started going out there in February of '91 and actually saw flying saucers for the first time when it almost bounced off our car. We didn't really have a decent sighting up until I think after the spring of '93. There was really nothing there. We had heard that the majority of the saucer program had been moved to out to Tucson, and supposedly they had the extraterrestrials actually there that they were interviewing, according to our friend, the mysterious Victor, from '89, actually '88, until about '91 or so.
+But we said you know we had not had a sighting when we when I started going out there in February of '91 and actually saw flying saucers for the first time when it almost bounced off our car. We didn't really have a decent sighting up until I think after the spring of '93. There was really nothing there. We had heard that the majority of the saucer program had been moved to out to Tucson, and supposedly they had the extraterrestrials actually there that they were interviewing, according to our friend, the mysterious Victor, from '89, actually '88, until about '91 or so. So-
 
 [02:03:06] Art Bell:  
-And you mentioned Victor.
+Glad you mentioned Victor.
 
 [02:03:09] Sean David Morton:  
 I'm trying to get him back on the show. I promise. When they actually release this thing, you know, the alien interview at Area 51, they release it nationally in August. I've been begging Tom Coleman to try to get him to come back on. And well, I'm still pulling.

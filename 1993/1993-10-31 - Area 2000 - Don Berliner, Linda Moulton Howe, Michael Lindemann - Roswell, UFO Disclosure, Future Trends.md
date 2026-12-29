@@ -804,7 +804,13 @@ Don.
 What? All right, let me take it from there, Nancy. Thank you, Don. What about UFO studies prior to the mid '40s? As you go on back, incidents like the ones, the one that she just described, or others. Is there a lot of history prior to the mid '40s?
 
 [01:08:43] Don Berliner:  
-Oh sure. In fact, the first recognized wave of sightings was exactly what Nancy was talking about. There were reports from coast to coast of what became known as the 1897 airships. Ah. Not all that much similarity to modern UFOs or flying saucers, except that they were just as mysterious. They a lot of the reports were obviously phony, created by unscrupulous newspaper reporters.
+Oh sure. In fact, the first recognized wave of sightings was exactly what Nancy was talking about. There were reports from coast to coast of what became known as the 1897 airships.
+
+[01:08:58] Art Bell:  
+Hm.
+
+[01:08:59] Don Berliner:  
+Ah. Not all that much similarity to modern UFOs or flying saucers, except that they were just as mysterious. They a lot of the reports were obviously phony, created by unscrupulous newspaper reporters.
 
 But it appears that there was also something substantial going on that could not be explained by existing lighter-than-air craft. There's almost no lighter-than-air craft flown in this country.
 

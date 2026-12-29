@@ -129,7 +129,13 @@ And that was Satan or his one of his minions.
 Whoever was in there, this spirit of unforgiveness. I-
 
 [00:29:32] Art Bell:  
-I've got you. I've got you. I think I've got it. Thank you. I am very, very interested in this, as you all know. I interviewed Father Malachi Martin, the exorcist, many times during his incredible life. And this story that I read to you tonight about the Vatican exorcisms, I know a lot of it just sounds outrageous. Again, it's a Reuters story. I am not at all what you would call a religious person. Not even in certainly in no formal way. And yet, I do really buy into this. I mean, I really do buy into this that there is a negative force. You call it the devil or Lucifer, if you wish, and there are minions which inhabit from time to time the bodies of people and cause them to do unbelievable things. Even if it's like this lady. In other words, she didn't care for anything. She didn't care for her family. She didn't care for about anything around her, all she did was lay around all the time. That it could be just such a sharp and an incredible degree that it really could be evil within, and in her case, she claims it was. I don't know, but I do know that this whole thing appears to be real. There really does appear to be a negative force in the world. It really can inhabit people. Really seems true. Wildcard line, you're on the air. Hello.
+I've got you.
+
+[00:29:34] Caller 1 (Mary):  
+Huh?
+
+[00:29:34] Art Bell:  
+I've got you. I think I've got it. Thank you. I am very, very interested in this, as you all know. I interviewed Father Malachi Martin, the exorcist, many times during his incredible life. And this story that I read to you tonight about the Vatican exorcisms, I know a lot of it just sounds outrageous. Again, it's a Reuters story. I am not at all what you would call a religious person. Not even in certainly in no formal way. And yet, I do really buy into this. I mean, I really do buy into this that there is a negative force. You call it the devil or Lucifer, if you wish, and there are minions which inhabit from time to time the bodies of people and cause them to do unbelievable things. Even if it's like this lady. In other words, she didn't care for anything. She didn't care for her family. She didn't care for about anything around her, all she did was lay around all the time. That it could be just such a sharp and an incredible degree that it really could be evil within, and in her case, she claims it was. I don't know, but I do know that this whole thing appears to be real. There really does appear to be a negative force in the world. It really can inhabit people. Really seems true. Wildcard line, you're on the air. Hello.
 
 [00:31:14] Caller 2:  
 Good evening, sir. How are you this evening?
@@ -1021,7 +1027,13 @@ Correct.
 So I think that is ongoing. I think that's where it did start. I think that the Russians had the early technology, and Tesla was the one who brought it to the U.S.
 
 [01:37:52] Art Bell:  
-Tesla was our guy. Yeah. I know the stories are all true about the government rushing in and confiscating all of Tesla's writings and materials and everything after he passed away, and deeply classifying it. And so you just know they're doing something with it. I would like to turn you over to the audience.
+Tesla was our guy.
+
+[01:37:53] Jim Larranaga:  
+Yeah.
+
+[01:37:53] Art Bell:  
+I know the stories are all true about the government rushing in and confiscating all of Tesla's writings and materials and everything after he passed away, and deeply classifying it. And so you just know they're doing something with it. I would like to turn you over to the audience.
 
 [01:38:09] Jim Larranaga:  
 Sure.
@@ -1735,13 +1747,25 @@ I know.
 And they said that athletes are actually more at risk, and it's also the first time I've heard the EPA come out and say that the air pollution due to factory emissions and smog is dangerous to the fetus, and that the people in the inner cities around all this pollution have gotten the asthma. And I go through the newspaper want ads, and there is an exorbitant amount of work for social workers that in all these different group homes for developmentally disabled children, and I think there's a correlation.
 
 [02:21:53] Art Bell:  
-I couldn't agree more with you. Thank you very much. I too see these correlations, and it could easily be. She's right. For example, about the monarch, there were 250 million monarchs killed in an ice storm in Mexico, of all places. Isn't that incredible?
+I couldn't agree more with you. Thank you very much. I too see these correlations, and it could easily be. She's right. For example, about the monarch, there were 250 million monarchs killed in an ice storm in Mexico, of all places.
 
-[02:22:15] Jim Larranaga:  
-Yes, absolutely incredible.
+[02:22:14] Jim Larranaga:  
+Isn't that incredible?
 
-[02:22:17] Art Bell:  
-And that could be one of those oops things, right? That we just sort of, you know, it's reported as a freak accident, but 200. Yeah. The storm of a century, but it seems to happen every three or four years. East of the Rockies, you're on the air with Jim Larranaga and Art Bell. Hi.
+[02:22:15] Art Bell:  
+Yes, absolutely incredible. And that could be one of those oops things.
+
+[02:22:20] Jim Larranaga:  
+Right.
+
+[02:22:21] Art Bell:  
+That we just sort of, you know, it's reported as a freak accident, but 250 million.
+
+[02:22:27] Jim Larranaga:  
+Yeah. The storm of a century, but it seems to happen every three or four years.
+
+[02:22:31] Art Bell:  
+East of the Rockies, you're on the air with Jim Larranaga and Art Bell. Hi.
 
 [02:22:35] Caller 18 (Keith):  
 Oh yes, hello, Art. This is Keith from Hamilton, Ontario.

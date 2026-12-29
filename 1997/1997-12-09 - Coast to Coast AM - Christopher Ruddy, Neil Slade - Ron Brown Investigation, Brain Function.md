@@ -617,10 +617,10 @@ And you could see its function and innards as you would with an X-ray or MRI or,
 Yeah, it's very interesting that he has this ability and he's in the business of healing people.
 
 [00:54:09] Art Bell:  
-Yeah.
+Yeah. Oh yes.
 
 [00:54:09] Neil Slade:  
-Oh yes. Part of the brain that allows us these wonderful psychic, unusual powers that are out of the ordinary, the telepathy and the precognition.
+The part of the brain that allows us these wonderful psychic, unusual powers that are out of the ordinary, the telepathy and the precognition.
 
 [00:54:20] Art Bell:  
 Yes.
@@ -905,10 +905,16 @@ Yeah, kids, you're on your own. Yeah,
 And we can even use.
 
 [01:06:01] Art Bell:  
-You need to say no more. You can then move on to look at dogs and cats and other. Right.
+You need to say no more. You can then move on to look at dogs and cats and other-
 
-[01:06:09] Neil Slade:  
-The mammals add on social behaviors to the basic reptilian survival skills.
+[01:06:08] Neil Slade:  
+Right. The mammals add on
+
+[01:06:10] Art Bell:  
+Mammals.
+
+[01:06:10] Neil Slade:  
+social behaviors to the basic reptilian survival skills.
 
 [01:06:19] Art Bell:  
 That seems clear and logical.
@@ -1877,10 +1883,10 @@ I know about the casino industry, and there are people like this caller, who win
 Well, I think you know I think gambling entertainment is something that that society benefits from some to some degree.
 
 [02:00:31] Art Bell:  
-We're not arguing that the benefits are not of gambling. Yeah.
+We're not arguing the benefits or not of gambling. We're-
 
 [02:00:34] Neil Slade:  
-So if the casinos lose money, well, they're going to go out of business, and then their function will be non-existent.
+Yeah. So if the casinos lose money, well, they're going to go out of business, and then their function will be non-existent.
 
 [02:00:43] Art Bell:  
 Yes, I know. I don't. When you break it down to the level of this caller, though, he's sitting there, and we're talking about him versus the people he's dealing to, and the immediate effect is the person loses, and he wins, and it's a negative effect on them. So he is using this power in a way that would be less than fully ethical.

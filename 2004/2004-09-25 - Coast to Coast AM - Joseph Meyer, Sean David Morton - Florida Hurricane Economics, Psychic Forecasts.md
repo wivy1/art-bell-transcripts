@@ -1402,7 +1402,7 @@ But how much of the Islamic world, by percentage, do you think is radicalized to
 I would say, well, right now it's probably 30%.
 
 [01:47:35] Art Bell:  
-Thirty,
+Thirty percent.
 
 [01:47:36] Sean David Morton:  
 If you will, of about the billion Muslims worldwide.

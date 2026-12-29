@@ -532,7 +532,13 @@ Well, a neuron is kind of a squid-shaped structure. You know, a squid has like o
 Okay. Okay. Can you, for the sake of my sake as well as that of the audience, define what you mean by a quantum process?
 
 [01:11:03] Stuart Hameroff:  
-Well, that is the big question. The quantum world. Let me back up. It seems as though the universe is described by two different sets of laws, two sets of two different realities. At our everyday world, you know, meters, centimeters, millimeters, even a lot smaller. It's the classical world. Things are predictable. Things are in one place at one time. Things act as they act like particles, objects.
+Well, that is the big question. The quantum world. Let me back up. It seems as though the universe is described by two different sets of laws, two sets of two different realities. At our everyday world, you know, meters, centimeters, millimeters, even a lot smaller. It's the classical world. Things are predictable. Things are in one place at one time. Things act as part- they act like particles,
+
+[01:11:33] Art Bell:  
+Mm-hmm.
+
+[01:11:33] Stuart Hameroff:  
+Objects.
 
 [01:11:34] Art Bell:  
 I'm with you.

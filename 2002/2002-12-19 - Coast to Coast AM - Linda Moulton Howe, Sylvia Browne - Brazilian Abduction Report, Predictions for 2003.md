@@ -1625,7 +1625,7 @@ Because everyone wanted to know what their spirit guide was and if they had one 
 Again, you have considered and absolutely reject the concept that it could be all baloney.
 
 [02:09:09] Sylvia Browne:  
-Oh God, yes, absolutely.
+Oh God, yes, absolutely. I know it's true.
 
 [02:09:12] Art Bell:  
 All right, folks. All right, Contacting Your Spirit Guide. I assume `amazon.com`, all the usual suspects, yeah. With us on,
@@ -2522,7 +2522,13 @@ They can.
 Then you're Miss Cleo. You know.
 
 [02:40:24] Art Bell:  
-Of that which you have kept track of with regard to your own validation, is there any way to quantify how you've done?
+Of that which you have kept track of with regard to your own validation,
+
+[02:40:32] Sylvia Browne:  
+Mm-hmm.
+
+[02:40:33] Art Bell:  
+is there any way to quantify how you've done?
 
 [02:40:38] Sylvia Browne:  
 Yeah, I run between about 85% to 90%. We run it through the statistical thing. I don't know how they do it, but they do it on the computers, and I run about 85% to 90%.

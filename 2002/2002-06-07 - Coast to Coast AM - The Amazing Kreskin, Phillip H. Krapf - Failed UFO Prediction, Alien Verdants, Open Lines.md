@@ -2520,7 +2520,13 @@ How did they react to all this?
 Well, my two of my mother's friends never came around again. And my mother, she just-I mean, it's mind-boggling because she has pictures of the boat.
 
 [02:19:37] Art Bell:  
-Mom's, yeah. Moms have to let you stay, so. Yeah. Good for you, I guess.
+Mom's, yeah. Moms have to let you stay, so.
+
+[02:19:41] Caller 21 (Andre):  
+Yeah.
+
+[02:19:41] Art Bell:  
+Good for you, I guess.
 
 [02:19:42] Caller 21 (Andre):  
 But she's-I don't know if it's something I'd like to find out if any other people have seen their mother before they were even conceived.

@@ -195,10 +195,10 @@ It's like half full, I guess, half empty, whatever you would say.
 Well, is that the way it was before the thing hit?
 
 [00:17:14] Caller 3:  
-Oh no, it was full. I think a lot of it went out through the cracks deep into the ground. Yep.
+Oh no, it was full. I think a lot of it went out through the cracks deep into the ground.
 
-[00:17:22] Art Bell:  
-We've got to be straight here. The pool was full.
+[00:17:21] Art Bell:  
+Yep. We've got to be straight here. The pool was full.
 
 [00:17:26] Caller 3:  
 Right.
@@ -3438,10 +3438,10 @@ Yeah, it may be. It may be terrible. We'll see. Yeah.
 And anyways, I just liked your show. I think you're a cool guy.
 
 [02:21:51] Art Bell:  
-Well, thank you. We're a little different than what you hear on a lot of Canadian radio. That's for sure. Well,
+Well, thank you. We're a little different than what you hear on a lot of Canadian radio. That's for sure.
 
 [02:21:57] Caller 46 (Tim):  
-I'll tell you, we get a lot of boring conservative stuff up here in Canada, and the odd time I like to throw your name at some of these talk show hosts out here, it just rattles them up when they start squawking about it.
+Well, I'll tell you, we get a lot of boring conservative stuff up here in Canada, and the odd time I like to throw your name at some of these talk show hosts out here, it just rattles them up when they start squawking about it.
 
 [02:22:07] Art Bell:  
 I know.
@@ -3554,10 +3554,10 @@ Right. Well, I'm a twin, an identical twin, so I sort of feel like a clone becau
 You are an identical twin.
 
 [02:25:56] Caller 48:  
-Right.
+Right. Mm-hmm.
 
 [02:25:57] Art Bell:  
-Mm-hmm. Really identical in every single way.
+Really identical in every single way?
 
 [02:26:00] Caller 48:  
 Yeah. He's on the East Coast. I'm on the West Coast, and you know we have so many similarities. When we get together, my kids, when they were small, never wanted to let me go because they were afraid they might accidentally be left with my brother. And so it's kind of interesting, but one other thing: rules for cats.

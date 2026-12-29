@@ -376,16 +376,16 @@ It's not going to be a bomb that blows, a breach in a biohazard, or some other p
 Kaboom.
 
 [00:35:52] Charles Ostman:  
-It kaboom. I mean, 8, 10 days max. It would be free for all. It'd be wild panic. All of your electronic currency would have no value, and we're still using coins and pieces of paper, which is about to go away. By the way, e-cash is right around the corner. It's a whole other agenda about that, which probably I shouldn't get into because it would be too complex for the moment. But kind of get it is you have this convergent, as I say, of all these different forces-social, economic, political, even as well as technology-in a big way, all focusing on a common target and the timeline of that target. Here's where your clickingity comes in. Like I said, it's a matter of a very small handful of years, and it will be fed to the outside world, to the general public, in layers that will be ever more temporarily compressed together. And what will happen is people will be sort of indoctrinated into accepting these things as the norm of their world. So right now, which is why I'm teaching a course, I'm teaching at SSU. This is the moment in try to at least gain some sense of awareness of how these things are happening, and what form will they be presented to you? Most likely as an entertainment product per se at first,
+It kaboom. I mean, 8, 10 days max. It would be free for all. It'd be wild panic. All of your electronic currency would have no value, and we're still using coins and pieces of paper, which is about to go away. By the way, e-cash is right around the corner. It's a whole other agenda about that, which probably I shouldn't get into because it would be too complex for the moment. But kind of get it is you have this convergent, as I say, of all these different forces-social, economic, political, even as well as technology-in a big way, all focusing on a common target and the timeline of that target. Here's where your clickingity comes in. Like I said, it's a matter of a very small handful of years, and it will be fed to the outside world, to the general public, in layers that will be ever more temporarily compressed together. And what will happen is people will be sort of indoctrinated into accepting these things as the norm of their world. So right now, which is why I'm teaching a course, I'm teaching at SSU. This is the moment in try to at least gain some sense of awareness of how these things are happening, and what form will they be presented to you? Most likely as an entertainment product per se at first.
 
 [00:36:54] Art Bell:  
-And
+Mm-hmm.
 
 [00:36:55] Charles Ostman:  
-Knowing how to adapt and therefore empower yourself to use these tools can be useful as an educational system. I see spectacular potential for great games.
+And knowing how to adapt and therefore empower yourself to use these tools can be useful as an educational system. I see spectacular potential for great games.
 
 [00:37:06] Art Bell:  
-Of course,
+Oh yes. Oh, of course.
 
 [00:37:07] Charles Ostman:  
 But if this process were inverted in a negative way, well, all bets are off. Hence the evolutionary test.
@@ -556,10 +556,10 @@ Right, Charles.
 Yes.
 
 [00:54:47] Art Bell:  
-How far into this intelligence do we get before we reach? I mean, would you define that if reached as sentient or not quite? There's a big weak point there someplace.
+How far into this intelligence do we get before we reach? I mean, would you define that if reached as sentience or not quite? There's a big leap point there someplace.
 
 [00:55:02] Charles Ostman:  
-Well, if you want to design an emotional cognition system, you can go as far back as the early '80s. One of the great minds that I bow before, and if I ever had a chance to talk with the gentleman, I would be just in awe beyond speech, because it's hard to imagine, because I've blogged way so much. His name is Stephen Grossberg, and he wrote a very well-known book that anyone who's taken your basic AI courses have known about. Called Neural Networks and Natural Intelligence. Buried back in the last 12, you know, 13 chapters in, he stumble into a really really interesting compelling model. He's got his version of an emotional cognition image, and it's one of several I've studied, by the way, which back in his day would have been very difficult to implement, and it certainly would go far beyond the computational capacity of quote unquote traditional computers and or traditional computing languages.
+Well, if you want to design an emotional cognition engine, you can go as far back as the early '80s. One of the great minds that I bow before, and if I ever had a chance to talk with the gentleman, I would be just in awe beyond speech, because it's hard to imagine, because I've blogged way so much. His name is Stephen Grossberg, and he wrote a very well-known book that anyone who's taken your basic AI courses have known about. Called Neural Networks and Natural Intelligence. Buried back in the last 12, you know, 13 chapters in, he stumble into a really really interesting compelling model. He's got his version of an emotional cognition image, and it's one of several I've studied, by the way, which back in his day would have been very difficult to implement, and it certainly would go far beyond the computational capacity of quote unquote traditional computers and or traditional computing languages.
 
 [00:55:52] Art Bell:  
 Ah,

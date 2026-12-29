@@ -26,7 +26,13 @@ A minute later.
 That's. It's got to be at least 50, maybe more, like 100 miles between Paulden and Prescott, Arizona. Two or three minutes later, they were seen all over Phoenix, Arizona, over Glendale, over Tempe, and literally the calls were coming in on top of each other.
 
 [00:14:11] Art Bell:  
-Listen, I can tell you it's true because I sat down here at the board just before the program began to answer a few calls, and the Arizona calls were frantic. Art, you should see what's going on down here. Yeah. So what are people saying? What is the best description of these objects so far?
+Listen, I can tell you it's true because I sat down here at the board just before the program began to answer a few calls, and the Arizona calls were frantic. Art, you should see what's going on down here.
+
+[00:14:23] Peter Davenport:  
+Yeah.
+
+[00:14:24] Art Bell:  
+So what are people saying? What is the best description of these objects so far?
 
 [00:14:29] Peter Davenport:  
 Yeah, there've been multiple descriptions, but the people up in northern Arizona saw lights that were distinctly red. By the time they'd gotten down to Phoenix, they were white, the color of stars, bluish white. People described. But excuse me, I'm suffering from a cold here tonight.

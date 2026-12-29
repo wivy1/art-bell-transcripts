@@ -2398,7 +2398,13 @@ Yeah, and some of these people call in say, "You know what? I, I hate Bill Clint
 Again, you're right in the same sense that the devil balances the positive God for us.
 
 [01:46:43] Caller 26 (Charlie Liberal):  
-Well, liberalism, conservatism isn't evil, and liberalism isn't evil. It's just, you have a different political philosophy as far as what government should be doing. I think government should be proactive. You think government should kind of stay back a little bit.
+Well, liberalism, conservatism isn't evil, and liberalism isn't evil. It's just, you have a different polit- you have a different political philosophy as far as what government should be doing. I think gov-
+
+[01:46:55] Art Bell:  
+Yeah, that's right.
+
+[01:46:56] Caller 26 (Charlie Liberal):  
+I think government should be proactive. You think government should kind of stay back a little bit.
 
 [01:47:00] Art Bell:  
 That's right.

@@ -311,13 +311,19 @@ No, and the information they're giving the public, I think, is disinformation or
 Yes.
 
 [00:48:36] Christopher Ruddy:  
-We have plenty of medicine if there is an outbreak. Don't worry about it. Well, here's the problem. Here we had the first test case. Really, it was in American Media, and there was a case of pulmonary anthrax, and the media at first just said, well, there's always every year a case of anthrax. Well, there hasn't been a case of pulmonary anthrax since 1976, so this should have set off alarm bells.
+We have plenty of medicine if there is an outbreak. Don't worry about it. Well, here's the problem. Here we had the first test case. Really, it was in American Media, and there was a case of pulmonary anthrax, and the media at first just said, well, there's always every year a case of anthrax. Well, there hasn't been a case of pulmonary anthrax since 1976.
+
+[00:48:57] Art Bell:  
+Right.
+
+[00:48:57] Christopher Ruddy:  
+So this should have set off alarm bells.
 
 [00:48:59] Art Bell:  
 Right.
 
 [00:49:00] Christopher Ruddy:  
-Right. And what I was called by a doctor friend in New York, and he said, look, if people in your area die or start to die of anthrax, past this guy Bob Stevens, you should immediately go on antibiotics. I said, well, if we get, if I get the flu, he said, no, no, no, you misunderstand. The government's not telling people the truth on this. By the time you get the symptoms, you're dead. It's almost a strong probability, like 90%, you will die, even if you take massive amounts of antibiotics intravenously, and this is why, after ignoring this and saying that it wasn't a problem, everybody over at American Media, I'm told, has been already informed, even if they don't have any symptoms, to start going on a regimen of antibiotics, a 15-day regimen apparently, and that is good sense. But the government should be explaining this to people that if people in your community, you know, get die of anthrax, you should have and people should have a supply of antibiotics on hand, even a limited amount.
+And wh- I was called by a doctor friend in New York, and he said, look, if people in your area die or start to die of anthrax, past this guy Bob Stevens, you should immediately go on antibiotics. I said, well, if we get, if I get the flu, he said, no, no, no, you misunderstand. The government's not telling people the truth on this. By the time you get the symptoms, you're dead. It's almost a strong probability, like 90%, you will die, even if you take massive amounts of antibiotics intravenously, and this is why, after ignoring this and saying that it wasn't a problem, everybody over at American Media, I'm told, has been already informed, even if they don't have any symptoms, to start going on a regimen of antibiotics, a 15-day regimen apparently, and that is good sense. But the government should be explaining this to people that if people in your community, you know, get die of anthrax, you should have and people should have a supply of antibiotics on hand, even a limited amount.
 
 [00:50:04] Art Bell:  
 Well, that's another thing. On that program, he said, no, you should not store antibiotics. No, you should not get a gas mask. No, you should not worry.

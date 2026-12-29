@@ -1187,7 +1187,7 @@ But the question is, the guest seemed to indicate that he didn't. I guess I got 
 Yeah, well, I agree with him. It hasn't. Well, I mean, if you take the number, the raw number of sightings and witness testimony, you can make an argument that it amounts to a credible thing. But you know, scientifically, classic scientific, provable, repeatable stuff. No, not that
 
 [02:00:43] Caller 12 (Johnny):  
-True. That's true. I mean, it hasn't, and I brought it up in Doctor Jacobs' course. It's all of the evidence is anecdotal, but like you said, the raw number and the credibility of some of the witnesses, like the pilots.
+True, true. That's true. I mean, it hasn't, and I brought it up in Doctor Jacobs' course. It's all of the evidence is anecdotal, but like you said, the raw number and the credibility of some of the witnesses, like the pilots.
 
 [02:00:58] Art Bell:  
 I know. Trust me, I know. Doctor, any comments?

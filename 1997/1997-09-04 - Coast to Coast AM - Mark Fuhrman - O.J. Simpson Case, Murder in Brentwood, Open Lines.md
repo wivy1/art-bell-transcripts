@@ -2387,13 +2387,31 @@ Hi, Art. Yeah, my thoughts and prayers are with Dannion Brinkley.
 Good.
 
 [03:48:07] Caller 16:  
-My mother was in the same situation, and it's not a good situation. No. I do have a.
+My mother was in the same situation, and it's not a good situation.
+
+[03:48:12] Art Bell:  
+No.
+
+[03:48:13] Caller 16:  
+I do have a-
 
 [03:48:14] Art Bell:  
-It's even. It's actually even worse in Dannion's case because I know it is. You know, when you're taking blood thinners. Right. Right. Not good. It's not good at all.
+It's even. It's actually even worse in Dannion's case because-
 
-[03:48:25] Caller 16:  
-You know, I do pray for him on that.
+[03:48:18] Caller 16:  
+I know it is.
+
+[03:48:19] Art Bell:  
+You know, when you're taking blood thinners.
+
+[03:48:21] Caller 16:  
+Right. Right.
+
+[03:48:23] Art Bell:  
+Not good.
+
+[03:48:24] Caller 16:  
+It's not good at all. You know, I do pray for him on that.
 
 [03:48:28] Art Bell:  
 Term. Now, see the way you just used it. Not all right.

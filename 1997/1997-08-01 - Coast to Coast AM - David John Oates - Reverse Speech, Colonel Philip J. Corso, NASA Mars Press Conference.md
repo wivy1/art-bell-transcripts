@@ -377,7 +377,13 @@ I mean, that's just as clear as forward.
 Yeah. I mean.
 
 [00:28:25] Art Bell:  
-We had to sign it, and I'll tell you, there were there was blood on the floor back in '93. Oh yeah, I'll never forget that vote. That was back when politics was interesting. We had to sign it.
+We had to sign it, and I'll tell you, there were there was blood on the floor back in '93.
+
+[00:28:29] David John Oates:  
+Oh yeah.
+
+[00:28:30] Art Bell:  
+I'll never forget that vote. That was back when politics was interesting. We had to sign it.
 
 [00:28:34] David John Oates:  
 Yeah, there was no choice. Here it is once more. We are to sign it. Okay, so yeah, that sets the theme. He was, you know, there was a real pressure on him, obviously, to pass his budget through.
@@ -1189,7 +1195,13 @@ Yeah, and a lot of his reversals are very simple. There's really no need for an 
 Oh boy. Later on, he used to joke a lot when he come into my office and he say, "Where's Corso's junk file? Where's nut file? Because the items are actually on my desk and they look like I picked them out of a wastepaper or something."
 
 [01:20:42] David John Oates:  
-And he's just reminiscing. Sure. Backwards, he says, "I set him off once in a while."
+And he's just reminiscing.
+
+[01:20:44] Art Bell:  
+Sure.
+
+[01:20:45] David John Oates:  
+Backwards, he says, "I set him off once in a while."
 
 [01:20:49] Philip J. Corso (recording):  
 I'll set him off once in a while.

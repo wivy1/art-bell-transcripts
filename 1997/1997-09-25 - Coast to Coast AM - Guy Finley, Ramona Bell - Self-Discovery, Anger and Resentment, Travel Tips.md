@@ -1447,11 +1447,11 @@ Like a knee-jerk reaction with the police officer that was on the line.
 [01:40:00] Guy Finley:  
 Well, look again. That's an extreme case. A man pulls a gun; he has no choice. He's instructed. He must do that. Let's try to get away from these extreme instances. You and I will rarely have an instance where someone pulls. Well, of course, the world the way it is today.
 
-[01:40:15] Caller 3 (Dorn):  
-Yeah. Yeah.
+[01:40:15] Art Bell:  
+Yeah.
 
 [01:40:15] Guy Finley:  
-Who knows?
+Yeah, who knows?
 
 [01:40:16] Caller 3 (Dorn):  
 Well, 12 years ago, I was a group of friends and I were assaulted with two-by-fours.
@@ -2718,13 +2718,31 @@ You don't know?
 No, I don't know. That's what I say. I'm not going to bother delving into even asking him that kind of question until I can conclusively prove he is one.
 
 [03:00:11] Caller 19 (Steve):  
-Gotcha, gotcha. Well, hey, if nothing else, man, I love listening to the show. It's great. You're fantastic. I got both your books. I've read them both. I got them in reverse order, actually. I read The Quickening first, and then I read your first book.
+Gotcha, gotcha. Well, hey, if nothing else, man, I love listening to the show. It's great. You're fantastic. I got both your books. I've read them both. I got them in reverse order, actually. I read The Quickening first, and then I read your first book, but-
 
 [03:00:22] Art Bell:  
-Oh, you did. That's interesting.
+Oh, you did.
+
+[03:00:23] Caller 19 (Steve):  
+Yeah.
+
+[03:00:23] Art Bell:  
+That's interesting.
 
 [03:00:24] Caller 19 (Steve):  
-Yeah. Yeah. Well, I first heard about The Quickening actually early. I've been listening to you for about a year now, and I first got The Quickening, read it, was lucky enough to get one of the signed copies, and then I ordered The Art of Talk. I got a friend who works for a bookstore, so I can get them at discounted prices, so it was just kind of nice. All right. But yeah, that was. I've enjoyed both your books. I love listening to the show, man, and it helps. It helps the nights go by. It keeps the mental stimulation going when I'm driving around in the dark all night and look up in the sky and I think of you. And I hope you and your wife have a great time. Thank you over in Europe and in Egypt and just. I'm looking forward to hear how everything goes for you guys.
+Yeah. Well, I first heard about The Quickening actually early. I've been listening to you for about a year now, and I first got The Quickening, read it, was lucky enough to get one of the signed copies, and then I ordered The Art of Talk. I got a friend who works for a bookstore, so I can get them at discounted prices, so it was just kind of nice.
+
+[03:00:43] Art Bell:  
+All right.
+
+[03:00:43] Caller 19 (Steve):  
+But yeah, that was- I've enjoyed both your books. I love listening to the show, man, and it helps. It helps the nights go by. It keeps the mental stimulation going when I'm driving around in the dark all night and look up in the sky and I think of you. And I hope you and your wife have a great time-
+
+[03:00:59] Art Bell:  
+Thank you.
+
+[03:00:59] Caller 19 (Steve):  
+Over in Europe and in Egypt and just. I'm looking forward to hear how everything goes for you guys.
 
 [03:01:05] Art Bell:  
 Oh, it'll be an adventure.

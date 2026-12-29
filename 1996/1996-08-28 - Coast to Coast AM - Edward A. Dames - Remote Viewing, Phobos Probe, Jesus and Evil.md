@@ -401,10 +401,10 @@ That's true.
 So that these rigorous protocols, when they've been abandoned in many cases, or altered to the point where the information, the accuracy rates are starting to fall off tremendously.
 
 [00:34:17] Art Bell:  
-All right. Regarding targets, how detailed information can be gathered? What sort of detail
+All right. Regarding targets, how detailed information can be gathered? What sort of detail can you get?
 
-[00:34:25] Edward A. Dames:  
-Can you get? Extreme detail, depending upon the length of the project, particularly if I were to look at the inside, let's say I wanted to describe the the a hydrogen leak on a space shuttle.
+[00:34:26] Edward A. Dames:  
+Extreme detail, depending upon the length of the project, particularly if I were to look at the inside, let's say I wanted to describe the the a hydrogen leak on a space shuttle.
 
 [00:34:41] Art Bell:  
 Yes.
@@ -1790,16 +1790,16 @@ The dyslexic would not see President Kennedy shooting Oswald.
 Is this going to be a joke?
 
 [02:18:13] Art Bell:  
-Yeah, it was a joke.
+Yeah, that was a joke.
 
 [02:18:14] Edward A. Dames:  
 Oh, okay.
 
 [02:18:14] Art Bell:  
-That was true.
+That was a joke.
 
-[02:18:15] Edward A. Dames:  
-Yeah, the organization. What was it? A damn Mothers Against Dyslexia.
+[02:18:17] Edward A. Dames:  
+Yeah, the organization. What was it? DAM, Mothers Against Dyslexia.
 
 [02:18:24] Art Bell:  
 Jimmy Jimmy Hoffa.

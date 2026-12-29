@@ -1824,7 +1824,13 @@ I want to ask you: could you remote view the singular claims that the Bible make
 No, we could not. It's too abstract. There's nothing we can get our teeth into. We have to. We need something that's physical, an actual. In almost all cases, we need to have something that's physically related to the target, rather than an abstract.
 
 [02:17:25] Art Bell:  
-Right. Well, I know this probably would get you know it's a troublesome area to be sure, but you did once tell me you remote viewed the physical man Jesus did in fact did in fact walk this earth.
+Right. Well, I know this probably would get you know it's a troublesome area to be sure, but you did once tell me you remote viewed the physical man Jesus did in-
+
+[02:17:37] Edward A. Dames:  
+Jesus of Nazareth, yes.
+
+[02:17:38] Art Bell:  
+Did in fact walk this earth.
 
 [02:17:40] Edward A. Dames:  
 Correct.
@@ -1833,7 +1839,13 @@ Correct.
 Now, is there any way you could go beyond that and find out if Jesus is the only true path that that others that Buddha that that Mohammed that other great prophets are not the path. That Jesus is the only path.
 
 [02:18:04] Edward A. Dames:  
-No, or or I think the question we might not even be able to articulate the question, and it may be an ignorant question. Who knows? No, there's not. There's no way to handle that in my technology.
+No.
+
+[02:18:04] Art Bell:  
+Or, or, or-
+
+[02:18:04] Edward A. Dames:  
+Especially since I think the question, we might not even be able to articulate the question, and it may be an ignorant question. Who knows? No, there's not. There's no way to handle that in my technology.
 
 [02:18:16] Art Bell:  
 It's just as well.

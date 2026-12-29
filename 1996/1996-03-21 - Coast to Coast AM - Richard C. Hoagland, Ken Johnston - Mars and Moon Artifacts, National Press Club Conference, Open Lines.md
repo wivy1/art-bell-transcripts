@@ -67,10 +67,16 @@ Did anybody tape that?
 Did anybody tape what? The-
 
 [00:07:18] Richard C. Hoagland:  
-I actually did not call, so I didn't hear. But I understand that when you call up, you got a one of these dial selector things. If you are, if you would like to know about the Hoagland press conference, press something or
+I actually did not call, so I didn't hear. But I understand that when you call up, you got a one of these dial selector things.
+
+[00:07:24] Art Bell:  
+That's right.
+
+[00:07:24] Richard C. Hoagland:  
+If you are, if you would like to know about the Hoagland press conference, press something or other.
 
 [00:07:28] Art Bell:  
-Other. That's right. I don't know if anybody taped it. I didn't, but I got a lot of reports on it, so I know it's true.
+That's right. I don't know if anybody taped it. I didn't, but I got a lot of reports on it, so I know it's true.
 
 [00:07:34] Richard C. Hoagland:  
 See, I have not talked to Brian Lamb directly, and I would love to because I don't understand the logic. If you think we're silly and we're out to lunch, fine, ignore us. If you don't think we're silly and you think there's something interesting, why not put us on the air? But if you think we're silly and you still show up and you put it on tape so that there's a record of it, but you're not going to use it, that's kind of a waste of time and effort and money, isn't it?
@@ -925,7 +931,13 @@ Now there's a reason for that. Mars is too narrowly focused. We now have demonst
 Yes.
 
 [01:15:26] Richard C. Hoagland:  
-I'm beginning to suspect that it's not limited just to that. There's other NASA data sets that we've been quietly looking at that are very provocative and troubling. If you don't understand that, maybe you're looking at artificial stuff as opposed to natural stuff, and that will be discussed in future you know programs that you and I will do and future things that we will publish. Fine. The point is that we needed a broader focus. So I've been thinking for the last week or so as we're building up to this, what are we going to do? How do we move the focus and broaden it from Mars to the whole NASA solar system exploration and probing questions on what is really out there? And I realized that already the name had been given to us. But a few nights ago, Alan Keyes, who was a very interesting person,
+I'm beginning to suspect that it's not limited just to that. There's other NASA data sets that we've been quietly looking at that are very provocative and troubling. If you don't understand that, maybe you're looking at artificial stuff as opposed to natural stuff, and that will be discussed in future you know programs that you and I will do and future things that we will publish.
+
+[01:15:48] Art Bell:  
+Fine.
+
+[01:15:49] Richard C. Hoagland:  
+The point is that we needed a broader focus. So I've been thinking for the last week or so as we're building up to this, what are we going to do? How do we move the focus and broaden it from Mars to the whole NASA solar system exploration and probing questions on what is really out there? And I realized that already the name had been given to us. But a few nights ago, Alan Keyes, who was a very interesting person,
 
 [01:16:14] Art Bell:  
 Yes,
@@ -1571,7 +1583,13 @@ Well, yeah, you're right. You're right. Obviously, so yes.
 But his feet are throbbing for days, I'm sure, and he probably thinks you're going to hurt him again.
 
 [02:13:37] Art Bell:  
-Absolutely not, as I know, you know, I.
+Absolutely not, as-
+
+[02:13:39] Caller 7:  
+I know.
+
+[02:13:39] Art Bell:  
+You know, I-
 
 [02:13:40] Caller 7:  
 I know.
@@ -3026,7 +3044,13 @@ How are you doing tonight?
 I'm just fine. You know, I've actually I always thought of Missoula, Montana, as not real liberal. Actually, I thought of it as probably extremely conservative. Probably, probably a lot of farming in the area. No, no. The is, it's a college town and very liberal.
 
 [03:23:13] Caller 31 (Amson):  
-Yeah, it's the most liberal place in Montana. I've lived all over Montana, born and bred in Montana, and it is it's the most liberal place here. But it is still too conservative for me. I'm headed to Seattle, buying a sailboat. I'm going to stay there for a while. But I was calling just because. Oh, Elizabeth rocked tonight! Wow, she was on. She was on tonight. I was loving it.
+Yeah, it's the most liberal place in Montana. I've lived all over Montana, born and bred in Montana, and it is it's the most liberal place here. But it is still too conservative for me. I'm headed to Seattle, buying a sailboat. I'm going to stay there for a while. But I was calling just because. Oh, Elizabeth rocked tonight!
+
+[03:23:30] Art Bell:  
+I know.
+
+[03:23:30] Caller 31 (Amson):  
+Wow, she was on. She was on tonight. I was loving it.
 
 [03:23:34] Art Bell:  
 She was on. That's true. She was on.

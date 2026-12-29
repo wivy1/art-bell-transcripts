@@ -1081,10 +1081,16 @@ Wow.
 Especially epileptics.
 
 [01:38:44] Art Bell:  
-I hadn't. I'd never considered that as my.
+I hadn't. I'd never considered that as- my, my.
 
 [01:38:49] Ed Dames:  
-And in Trevor's case, if he needs to, I mean, if he could get off of the drugs, that would be helpful. But if he's still undergoing schizophrenia, there's you're still going to have poltergeist activity up until the time he's about 14 years old. Then it will go away. That's what happens.
+And in Trevor's case, if he needs to, I mean, if he could get off of the drugs, that would be helpful. But if he's still undergoing schizophrenia, there's you're still going to have poltergeist activity up until the time he's about 14 years old. Then it will go away.
+
+[01:39:11] Art Bell:  
+Whew!
+
+[01:39:12] Ed Dames:  
+And that's what happens.
 
 [01:39:13] Art Bell:  
 Well, I can tell you that most people that have responded to me about this have said, "Total, totally creeps them out." I mean, you look at this picture and you go, "Hoo," like that.
@@ -1303,10 +1309,10 @@ Yes. Now the reason the American public is not privy to those objects are mostly
 I still, I'm not clear though, Ed, on how something without form produces what you call a real shadow. It's energy that is at a frequency that we're not seeing. This in quotes ghost that's producing the shadow.
 
 [01:56:31] Ed Dames:  
-It's just outside the bandwidth of human vision. In fact, a dog's dogs and some bird birds and dogs can pick up. It seems to the artifact of the presence, the signature of the presence of one of these of the.
+It's just outside the bandwidth of human vision. In fact, a dog's dogs and some bird birds and dogs can pick up. It seems to the artifact of the presence, the signature of the presence of one of these, of a ghost-
 
 [01:56:48] Art Bell:  
-Oh, I think that's absolutely correct. Yes,
+Boy, I think that's absolutely correct. Yes.
 
 [01:56:50] Ed Dames:  
 Appears to bleed into the low ultraviolet, so that you can just barely detect it out of the corner of your eye. It's interfering with. It's actually because there's a presence there. There is some mass. There's some. There's some actual coalescence of some type of into the mass that's in the room.
@@ -1567,7 +1573,7 @@ This comes real close to what you can't talk about, and never have talked about 
 You're going to bring up chemtrails.
 
 [02:14:19] Art Bell:  
-Yeah. What I'm going to ask though, don't say a word yet, please. Would it surprise you to know that a lot of people believe that chemtrails are an attempt to manipulate our weather? Would it surprise you to know a lot of people believe that?
+Yeah. What I'm going to ask though, now don't say a word yet, please. Would it surprise you to know that a lot of people believe that chemtrails are an attempt to manipulate our weather? Would it surprise you to know a lot of people believe that?
 
 [02:14:42] Ed Dames:  
 No, it would not.
@@ -1876,10 +1882,13 @@ I had a show earlier in the week that has got to go down as a classic radio prog
 I had one of my students tell me about this show.
 
 [02:35:03] Art Bell:  
-Okay. Bugs, I think everybody who listened agreed was telling us a true story. He killed two of what he thought were Bigfoot, Ed.
+Okey-doke. Bugs, I think everybody who listened agreed was telling us a true story. He killed two of what he thought were Bigfoot, Ed.
 
 [02:35:17] Ed Dames:  
-This is how my students related this to me.
+This is how my students related this to me, yes.
+
+[02:35:17] Art Bell:  
+And-
 
 [02:35:19] Art Bell:  
 Yep, and buried them, Ed. Buried them. Bugs has sent me a map. I know Bugs' identity, and he sent me a map of where the bodies were buried. And he's concerned about the possibility that he might be charged with murder should somebody go and dig these up. It's something running through his mind, and of course it would run through his mind. At the time, he said they were half human, half something else, but they were human enough to scare him. And they, Bugs and his buddies, buried these creatures. And we're in a dilemma right now about the whole thing. Is there a way that you can look at what Bugs buried?

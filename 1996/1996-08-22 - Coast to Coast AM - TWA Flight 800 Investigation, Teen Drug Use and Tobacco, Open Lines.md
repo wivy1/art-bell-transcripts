@@ -94,7 +94,13 @@ Oh no, no, they're good friends. I mean, they're people.
 Well, yeah, but if those people and friends are sitting around smoking a joint or worse, and you're not, and you're just sitting there, after a while, that doesn't work out.
 
 [00:24:26] Caller 1:  
-Well, it's different than that. I mean, you don't just you're not just around all the time smoking it. You're not that's not all you do all the time. I mean, you're either at home doing it or you're with a friend doing it. You're not. I mean, you don't have to be doing it 24 hours a day. You know, so when I'm around them, either I'm with them and they're doing something, and I just choose not to, which is okay with them. I mean,
+Well, it's different than that. I mean, you don't just you're not just around all the time smoking it. You're not that's not all you do all the time. I mean,
+
+[00:24:35] Art Bell:  
+Mm-hmm.
+
+[00:24:36] Caller 1:  
+you're either at home doing it or you're with a friend doing it. You're not. I mean, you don't have to be doing it 24 hours a day. You know, so when I'm around them, either I'm with them and they're doing something, and I just choose not to, which is okay with them. I mean,
 
 [00:24:50] Art Bell:  
 Well, that that's that that's interesting. And I listen. I appreciate your call, but I have a good recollection of the culture of drugs. And believe me, in the circles where they're being done, and he did admit to about half his friends, they do not long tolerate nor have interest in those who are not doing them, and those who are not doing them do not very long have interest in the culture that is. It's a really serious problem, and this report is a damned serious report. This 166% increase. I mean, we're talking about young people here in the use of cocaine, and I do believe in this case. And I, you know me, I don't jump to the cover-up charge, but I honestly believe this drive on tobacco right now is a cover-up, is a way of diverting the news about the really serious problem with hard drugs. It's political trouble for the Clinton administration. I really do view it that way. A wild card line. You're on the air. Good morning. If I push the button, you are wild card line. Now you're on the air. Hello. Hello there.

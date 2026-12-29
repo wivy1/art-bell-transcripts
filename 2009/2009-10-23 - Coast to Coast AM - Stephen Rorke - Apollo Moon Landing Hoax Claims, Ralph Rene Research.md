@@ -648,8 +648,11 @@ In other words, whatever the strength of light arriving on the lunar surface, wh
 [01:35:38] Caller 3 (Bob):  
 May I respond?
 
-[01:35:40] Stephen Rorke:  
+[01:35:40] Art Bell:  
 Yeah, sure.
+
+[01:35:40] Stephen Rorke:  
+Mm-hmm.
 
 [01:35:40] Caller 3 (Bob):  
 Okay, we're not talking about the reflection off a very low reflective albedo from the moon. We are talking about direct reflection from the Earth, not bouncing off the lunar surface, which you're correct is about 7%, close to asphalt. We're talking about direct illumination, analogous to the full moon on Earth, but vastly brighter because it is the Earth with its cloud layer being reflected directly on the astronauts.

@@ -16,7 +16,13 @@ Who out there is messing around with the price of gasoline? Now we all know that
 Oh, how are you, Art? I'm sorry, I'm getting down the radio. I apologize. I have to grab it real quick.
 
 [00:13:27] Art Bell:  
-All right. Well, grab- There. There it is. All right. Good.
+All right. Well, grab that radio.
+
+[00:13:28] Caller 1 (Joe):  
+There, it's down.
+
+[00:13:29] Art Bell:  
+All right. Good.
 
 [00:13:29] Caller 1 (Joe):  
 Can you tell what kind of phone I'm on?
@@ -40,10 +46,16 @@ That's right. How you doing, Joe?
 Not too good. Got the pictures of the cat out, but they'll get to you eventually. I was thinking of something you had. First of all, before I ask my question, would you tell us how your power problem is? You forgot to mention that.
 
 [00:13:52] Art Bell:  
-Well, no, I didn't forget to mention it. I said I think that it's fixed, but you never know until you operate for a while. I mean, we think we've got it, but I don't want to open my big mouth and then find out some other piece of equipment was down. You know, this stuff has been here now for years, Joe, and like some of us who are growing older, things begin to break down after a while.
+Well, no, I didn't forget to mention it. I said I think that it's fixed, but you never know until you operate for a while. I mean, we think we've got it, but I don't want to open my big mouth and then find out some other piece of equipment was down. You know, this stuff has been here now for years, Joe, and like some of us who are growing older, things begin to break down
 
 [00:14:16] Caller 1 (Joe):  
-My question- You'll get the picture through. My question is to you: On the- Remember a long time ago, you had Captain Crunch?
+Yeah.
+
+[00:14:16] Art Bell:  
+after a while.
+
+[00:14:17] Caller 1 (Joe):  
+Yeah. My question- You'll get the picture soon. My question is to you: On the- Remember a long time ago, you had Captain Crunch?
 
 [00:14:24] Art Bell:  
 Oh, of course.
@@ -142,7 +154,7 @@ I see. Well, I'm sorry to hear about what you went through, Joe, but you screw w
 This is Coast to Coast AM with Art Bell, from the Kingdom of Nye.
 
 [00:17:44] Art Bell:  
-Other weird time zones besides Nepal would include, for example, Newfoundland, Tehran, Bombay, Calcutta, New Delhi, Darwin, and Adelaide in Australia. Now they all are on the half hour. Did you know that you can win money at bars with information like that? That the guy they had on the World's- Anybody see the World's Funniest Videos the other day? They had this guy. If there's anybody else out there who can do it, I'd love to hear from you. But they demonstrated on video. This guy was able to stick out his tongue. Try it yourself. He was able to stick out his tongue and touch his eyebrow with it. Now, how about you? How can you do your best effort? I can't even get to the top of my mustache, much less my eyebrows. Can you imagine that? They showed it on video. Wouldn't have believed it unless I'd seen it with my own eyes. We're going to be talking to Nepal and Broughton Coburn at the top of the hour. Wrote a book called Everest: Mountain Without Mercy. Did a lot of writing for National Geographic. It's really a fascinating topic. In the meantime, open lines. All right, back to open lines, and who knows what. West of the Rockies, you're on the air. Top of the morning.
+Other weird time zones besides Nepal would include, for example, Newfoundland, Tehran, Bombay, Calcutta, New Delhi, Darwin, and Adelaide in Australia. Now they all are on the half hour. Did you know that you can win money at bars with information like that? That the guy they had on the World's- Anybody see the World's Funniest Videos the other day? They had this guy. If there's anybody else out there who can do it, I'd love to hear from you. But they demonstrated on video. This guy was able to stick out his tongue. Try it yourself. He was able to stick out his tongue and touch his eyebrow with it. Now, how about you? How can you do? Your best effort. I can't even get to the top of my mustache, much less my eyebrows. Can you imagine that? They showed it on video. Wouldn't have believed it unless I'd seen it with my own eyes. We're going to be talking to Nepal and Broughton Coburn at the top of the hour. Wrote a book called Everest: Mountain Without Mercy. Did a lot of writing for National Geographic. It's really a fascinating topic. In the meantime, open lines. All right, back to open lines, and who knows what. West of the Rockies, you're on the air. Top of the morning.
 
 [00:19:22] Caller 2:  
 Ah, evening, Art.
@@ -181,7 +193,7 @@ Well, I was just wondering, could it be possible that they would, the Serbs, spr
 God, I don't know.
 
 [00:19:55] Caller 2:  
-Just kind of occurred to me. I thought I'd talk.
+Just kind of occurred to me. I thought I'd toss that out there.
 
 [00:19:56] Art Bell:  
 What a horrid little thought! When you have them, you have real whiz-bangers, don't you? That's horrible. So, in other words, by now, your theory is that enough refugees have been scattered around the world to ensure the job is done, right?
@@ -664,7 +676,7 @@ with an EMP.
 Well, the-
 
 [00:34:05] Art Bell:  
-I know about that, but we're talking about such a scale here
+I know about that, but boy, we're talking about such a scale here
 
 [00:34:09] Caller 9 (Sasquatch):  
 Mm-hmm.

@@ -2030,7 +2030,13 @@ Well, it's a long story, but a-
 Short version.
 
 [02:08:45] David Adair:  
-A short version is I got out of there with help of LeMay, and it was quiet for the. That was the end of my summer vacation in my junior year of high school. I spent my summer vacation. So next year, I graduated from high school, and I was getting ready to go to OSU, Ohio State University, in theoretical astrophysics, and I never made it because a guy from DOD stepped up in my graduation line, handed me a letter, and opened up and said, "Greetings. It's June 10, 1972. I'm drafted on the spot." And they came, got me, and they just took me, and I ended up finally ended up spending, after we compromised, 10 years in the United States Navy. 10 years. So the thing was, we just kind of let it blow by, and I was quiet, and I had a 3D career science, and I just didn't want, I voluntarily
+A short version is I got out of there with help of LeMay, and it was quiet for the. That was the end of my summer vacation in my junior year of high school. I spent my summer vacation. So next year, I graduated from high school, and I was getting ready to go to OSU, Ohio State University, in theoretical astrophysics, and I never made it because a guy from DOD stepped up in my graduation line, handed me a letter, and opened up and said, "Greetings. It's June 10, 1972. I'm drafted on the spot." And they came, got me, and they just took me, and I ended up finally ended up spending, after we compromised, 10 years in the United States Navy.
+
+[02:09:28] Art Bell:  
+10 years.
+
+[02:09:29] David Adair:  
+So the thing was, we just kind of let it blow by, and I was quiet, and I had a 3D career science, and I just didn't want, I voluntarily
 
 [02:09:37] Art Bell:  
 Didn't want to blow your career.
@@ -3356,7 +3362,13 @@ No, I don't have a 1-800 number, but I'll give you a mailing address. You can se
 What is the address, real quick?
 
 [03:02:10] David Adair:  
-The address is 108 Park Place. Just like on Boardwalk. Yeah. Place Stockbridge, one word. S-T-O-C-K bridge. Stockbridge, Georgia. 30281.
+The address is 108 Park Place. Just like on Boardwalk.
+
+[03:02:17] Art Bell:  
+Yeah.
+
+[03:02:17] David Adair:  
+Park Place, Stockbridge, one word. S-T-O-C-K bridge. Stockbridge, Georgia. 30281.
 
 [03:02:25] Art Bell:  
 Give that zip code again.

@@ -360,7 +360,13 @@ Now the aircraft wings fall off on this airplane. They start getting structural 
 No, I've got it. He didn't do it in the aircraft.
 
 [00:36:00] David Pares:  
-Yeah, I mean, there's no way this aircraft could do this. And so, if we look at the total time, even if we try to go back and try to disprove what he was able to do, 250 miles in 47 minutes, he still got to go 319 miles an hour. It's impossible for that aircraft to do that. All right, so he clears with the tower. He clears with the approach control. He gets to West Palm Beach. He's kind of baffled by this whole situation. He lands at 3:47 in the afternoon. So he's got verification of people seeing him take off at three. He's got verification of people seeing him at 3:47. All right, he goes and he refuels the aircraft because this guy does everything by the book, and when he lands, he refuels the aircraft. I got his refueling ticket. I got a copy of it, and it indicates that on that day, he only used 29 gallons.
+Yeah, I mean, there's no way this aircraft could do this. And so, if we look at the total time, even if we try to go back and try to disprove what he was able to do, 250 miles in 47 minutes, you still got to go 319 miles an hour.
+
+[00:36:18] Art Bell:  
+Sure.
+
+[00:36:18] David Pares:  
+It's impossible for that aircraft to do that. All right, so he clears with the tower. He clears with the approach control. He gets to West Palm Beach. He's kind of baffled by this whole situation. He lands at 3:47 in the afternoon. So he's got verification of people seeing him take off at three. He's got verification of people seeing him at 3:47. All right, he goes and he refuels the aircraft because this guy does everything by the book, and when he lands, he refuels the aircraft. I got his refueling ticket. I got a copy of it, and it indicates that on that day, he only used 29 gallons.
 
 [00:36:57] Art Bell:  
 I think I would have started drinking heavily, and he goes right back to refuel the aircraft, huh?

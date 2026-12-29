@@ -449,7 +449,13 @@ I have kind of a comment about J.C.'s view and women.
 Yes.
 
 [00:12:49] Caller 2 (Mark):  
-First of all, the book which he claims to have read- I'll paraphrase. It says for us men to love our significant other, and I won't quote it because I know you don't like that on the air. But it does say that. And in my opinion, you know, J.C., you- I gotta- I am a Christian, and, you know.
+First of all, the book which he claims to have read- I'll paraphrase. It says for us men to love our significant other, and I won't quote it because I know you don't like that on the air. But it does say that. And in my opinion, you know, J.C., you- I gotta- I am a Christian, and-
+
+[00:13:17] J.C.:  
+Uh-huh.
+
+[00:13:17] Caller 2 (Mark):  
+You know.
 
 [00:13:18] J.C.:  
 Yes.
@@ -554,7 +560,7 @@ Art, you're very open-minded for, you know, something like that on your show,
 I'm open to the Lord.
 
 [00:15:54] Caller 2 (Mark):  
-So you have a good night then, Art, and God bless, and I'll keep you and your family situation there in my prayers.
+So you have a good night then, Art, and God bless, and I'll keep you and your family situation there in my deepest prayers.
 
 [00:16:01] Art Bell:  
 Yes, please do. Thank you, thank you very much.
@@ -593,7 +599,7 @@ Okay, go ahead.
 The next- No, no, don't-
 
 [00:16:26] Art Bell:  
-Wait till he finishes with the question, J.C.
+No, wait till he's finished- Wait till he's finished with the question, J.C.
 
 [00:16:29] J.C.:  
 All right, all right.
@@ -1034,7 +1040,13 @@ I remember him.
 Oh, you do?
 
 [00:25:38] J.C.:  
-He was the voice of Soviet propaganda on your show. You were in collusion with him.
+He was the voice of Soviet propaganda on your show.
+
+[00:25:42] Art Bell:  
+East of the Rock-
+
+[00:25:42] J.C.:  
+You were in collusion with him.
 
 [00:25:43] Art Bell:  
 I was in collusion. East of the Rockies, you're on the air with J.C.

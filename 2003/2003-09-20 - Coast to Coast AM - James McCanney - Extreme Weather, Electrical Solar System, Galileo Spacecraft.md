@@ -1349,13 +1349,19 @@ The amount of X-ray and ultraviolet light reflecting off the other moons of Jupi
 Is there any possibility at all that something could trigger Jupiter into a chain reaction?
 
 [01:54:33] James McCanney:  
-Oh, absolutely.
+Oh, absolutely. Yes.
 
-[01:54:34] Art Bell:  
+[01:54:35] Art Bell:  
+Oh, yes?
+
+[01:54:36] James McCanney:  
 Yes.
 
-[01:54:35] James McCanney:  
-Yes. Yes. Yes. In fact, Jupiter is literally a small star. It produces about twice the amount of energy that arrives from the Sun. It gives off about twice that energy in the form of infrared light. But literally, if enough energy hit Jupiter, it could trigger it. In fact, actually, Saturn is a better candidate because Saturn is far more active than Jupiter is.
+[01:54:36] Art Bell:  
+Yeah.
+
+[01:54:36] James McCanney:  
+Yes. In fact, Jupiter is literally a small star. It produces about twice the amount of energy that arrives from the Sun. It gives off about twice that energy in the form of infrared light. But literally, if enough energy hit Jupiter, it could trigger it. In fact, actually, Saturn is a better candidate because Saturn is far more active than Jupiter is.
 
 [01:55:03] Art Bell:  
 Although we are going to smash into Jupiter,

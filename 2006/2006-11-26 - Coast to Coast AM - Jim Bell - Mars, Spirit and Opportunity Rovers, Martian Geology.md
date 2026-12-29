@@ -188,10 +188,10 @@ Good evening, Art. How you doing, sir?
 I'm fine.
 
 [00:31:49] Caller 4 (Stephen):  
-Fantastic. Getting kind of deep here, aren't we?
+Fantastic. Getting kind of deep here, aren't we? Really deep.
 
 [00:31:54] Art Bell:  
-Really? Sometimes it's inevitable.
+Well, sometimes it's inevitable.
 
 [00:31:56] Caller 4 (Stephen):  
 It sure is. Personally, I've got a few years left to go, and I just rather not think about my demise, if you know what I mean.
@@ -224,10 +224,16 @@ December.
 In- no, no, no. June 17th.
 
 [00:32:51] Caller 4 (Stephen):  
-Oh, that's right, June. That's right.
+Oh, that's right, June. That's right. Okay.
 
 [00:32:53] Art Bell:  
-June 17th is my birthday. Now, would that be something, or would that be something?
+June 17th is my birthday. Now,
+
+[00:32:55] Caller 4 (Stephen):  
+All right.
+
+[00:32:55] Art Bell:  
+Would that be something, or would that be something?
 
 [00:32:58] Caller 4 (Stephen):  
 That's going back. I'm gonna tell you that would be one to really think about. But look here, I hadn't spoken to you since before the elections. How did you like the way everything turned out here in the states?
@@ -513,10 +519,10 @@ All right, all right. Let me ask you, even if it's technical, present me with th
 Yeah. Several different lines of evidence. One piece of evidence I mentioned was the minerals. So there are certain kinds of minerals there, and they're similar in some ways to minerals that we find on the Earth. And I'll give you one example: a certain kind of mineral called jarosite. J-A-R-O-S-I-T-E. It's an iron-bearing sulfate mineral that has water or hydroxide in its mineral structure. And this is off. This kind of mineral is found on the Earth as well in places where water and rock are interacting. And it requires this mineral requires water, liquid water, in order to form. And some of that water is actually still there in the mineral structure, and we can see evidence for it. We can measure its presence and abundance with the instruments on the rover.
 
 [00:52:35] Art Bell:  
-And you have found it in the amount of abundance that would clearly say this did not come from I don't know something that crashed into the planet.
+And you have found it in the amount of abundance that would clearly say this did not come from I don't know something that crashed into the planet or something of that sort.
 
 [00:52:46] Jim Bell:  
-Right. Yeah. Exactly. It's not like a fluke, you know, meteorite or something. No, it's really it's in the rock in outcrop rocks that we see on the ground in tens of percent abundances. And it's not the only one. There are other kinds of hydrated. They're called hydrated minerals when they have water in their structure. And that water has to come from somewhere. And just like on the Earth, it comes from water that was on the surface, rainwater, groundwater, you know, that's interacting with the rock in a warm and wet and ultimately very Earth-like environment. Long time ago,
+Right. It's not- Yeah. Exactly. It's not like a fluke, you know, meteorite or something. No, it's really it's in the rock in outcrop rocks that we see on the ground in tens of percent abundances. And it's not the only one. There are other kinds of hydrated. They're called hydrated minerals when they have water in their structure. And that water has to come from somewhere. And just like on the Earth, it comes from water that was on the surface, rainwater, groundwater, you know, that's interacting with the rock in a warm and wet and ultimately very Earth-like environment. Long time ago,
 
 [00:53:24] Art Bell:  
 Professor, can you stick your neck out far enough to say that there were oceans, or that part of the planet was covered, or that the entire planet might have been a water planet at some point?
@@ -946,7 +952,7 @@ It's discretionary funding. It's discretionary spending on the part of our gover
 All right, let's talk for a second about the private sector. It's not that there's nothing going on. For example, a very good friend of mine, Robert Bigelow, as you know, has launched a spacecraft and has eventual plans to try and put a hotel in space.
 
 [01:55:27] Jim Bell:  
-Yeah. No, and I think that's that there is a definite future in that. There's a definite future in space tourism. There's a definite future in individual entrepreneurs, business people reaching out into the space frontier. I think those days are coming. But still, a dedicated, long-term program of getting astronauts into low Earth orbit, sending them to asteroids, sending them to the moon, sending them to Mars, is still only within the reach of one or more governments working together to put that kind of money together.
+Yep. No, and I think that's that there is a definite future in that. There's a definite future in space tourism. There's a definite future in individual entrepreneurs, business people reaching out into the space frontier. I think those days are coming. But still, a dedicated, long-term program of getting astronauts into low Earth orbit, sending them to asteroids, sending them to the moon, sending them to Mars, is still only within the reach of one or more governments working together to put that kind of money together.
 
 [01:56:05] Art Bell:  
 That said, how has NASA's attitude about the kind of thing that Robert Bigelow and some others are doing? How has it morphed over time? I know that in the beginning, you guys weren't really all that wild about the private sector going to space. Has that changed?

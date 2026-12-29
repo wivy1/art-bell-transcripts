@@ -329,10 +329,10 @@ Right.
 And you're thinking, well, wait a second, hold the fort here. We were taught since our earliest days of high school chemistry that any hydrocarbon, even something as simple as methane, has to come from biological sources. That was just the way it was taught. Well, not so fast. You know, you have to understand. You get to a certain critical mass threshold where it's drummed into people's heads. This is how it is. This is the science. No debate. This is how it's going to be. This is the policy. You know, et cetera. Science is replete with myriad examples where what we thought was the absolute unarguable. You know, this is a chisel and stone for all eternity. Answer.
 
 [00:23:31] Art Bell:  
-Yes.
+Yes. Yes.
 
 [00:23:32] Charles Ostman:  
-Yes. Gee, second or third, fourth look, it wasn't quite how we saw it to be. This is another example. In fact, the original sort of chemistry debate came out of Russia. Well over a century ago, there was kind of a tussle between these two famous Russian scientists. One was talking about that it was a biologically derived source. The other was saying no, it's more of a geological source, and kind of for political reasons. Actually, the sort of bio guy won out, and it became dogma. It became, you know, the law of God as it were.
+Gee, second or third, fourth look, it wasn't quite how we saw it to be. This is another example. In fact, the original sort of chemistry debate came out of Russia. Well over a century ago, there was kind of a tussle between these two famous Russian scientists. One was talking about that it was a biologically derived source. The other was saying no, it's more of a geological source, and kind of for political reasons. Actually, the sort of bio guy won out, and it became dogma. It became, you know, the law of God as it were.
 
 [00:24:04] Art Bell:  
 Yeah, but you know, Charles, oil wells are beginning to dry up. I mean, that's happening. They are. There are a few strange people out there who say, "Oh no, look, they're refilling." But you know, actually, they don't seem to be, Charles. They don't fill up at the rate.
@@ -1520,7 +1520,13 @@ And the same is true for your mind. Suppose you had the ability to replace damag
 Is that you?
 
 [01:36:27] Charles Shults III:  
-Is it you? It certainly you would feel the same, and you would act the same, and you'd have all the same memories. Is it really you? And it's a question that you really cannot answer.
+Is it you?
+
+[01:36:28] Art Bell:  
+Mm-hmm.
+
+[01:36:28] Charles Shults III:  
+It certainly - you would feel the same, and you would act the same, and you'd have all the same memories. Is it really you? And it's a question that you really cannot answer.
 
 [01:36:37] Art Bell:  
 Well, Sir Charles, excuse me. If we get a computer capable of accepting the contents of a human mind, what is your best guess about how whole the transfer will be? In other words, will that now machine understand who it is in every way and understand now it's inside something else?
@@ -1874,16 +1880,22 @@ You're talking about a transporter.
 In a sense, yes, and because it didn't have any functions-neurological functions or memories-experimentation was being done to fuse engrams or neurons to a computer chip, and literally before the disintegration process, in other words, from that life form to the computer chip, and all of the functions were then downloaded into that computer chip with those engrams or whatever they are on the computer.
 
 [01:57:22] Art Bell:  
-Well, I certainly was not aware that we were - that we had a transporter for life forms, and what you're saying is we do, or somebody's done it, and then -
+Well, I certainly was not aware that we were - that we had a transporter for life forms, and what you -
+
+[01:57:27] Caller 2 (Edward):  
+Well -
+
+[01:57:28] Art Bell:  
+What you're saying is we do, or somebody's done it, and then -
 
 [01:57:31] Caller 2 (Edward):  
 Well, this was - this came up in a conversation, and I trust the person that was talking about it.
 
 [01:57:39] Art Bell:  
-Okay, well that it seems a little out of the realm of possibility, but let's ask Sir Charles: have you
+Okay, well that it seems a little out of the realm of possibility, but let's ask Sir Charles. Have you even heard -
 
 [01:57:45] Charles Shults III:  
-Even heard anything at this point that is used to disintegrate and reassemble organisms? But I can tell you this much: there were some experiments done with brain tissue and types of antifreeze, so that they could freeze in cryonic mode, freeze, and then reactivate the brain tissue after thawing it. And one of the interesting things they discovered is when you thaw out neurons after they've been successfully frozen, if they have not been damaged, they automatically resume firing as if they have been all along. So they don't need to jumpstart them once they're activated again.
+I'm not aware of anything at this point that is used to disintegrate and reassemble organisms? But I can tell you this much: there were some experiments done with brain tissue and types of antifreeze, so that they could freeze in cryonic mode, freeze, and then reactivate the brain tissue after thawing it. And one of the interesting things they discovered is when you thaw out neurons after they've been successfully frozen, if they have not been damaged, they automatically resume firing as if they have been all along. So they don't need to jumpstart them once they're activated again.
 
 [01:58:21] Art Bell:  
 Huh, as in reanimation?

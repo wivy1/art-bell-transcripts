@@ -1313,13 +1313,13 @@ Well, I believe it is, and if we take it one step further, according to ancient 
 Well, I understand, and perhaps the audience could best understand if I explain very briefly that there is a signal now. If I turn Gregg's pot down, and I say absolutely nothing for a few seconds. All you will hear is an unmodulated signal. There, that was an unmodulated signal. In other words, you hear nothing. Or if you're listening to AM radio, perhaps you hear a carrier, the carrier of the radio station that would like to be carrying my modulation because they hate dead air. When I speak, or when Gregg speaks, we have modulation. In other words, we have information imparted to this carrier. Is it not possible that our DNA, with this energy we are just discovering, is in effect modulating the energy that we are now just discovering, and that it is having the effect that laid down these patterns in the field? Something that I think has to be at least considered.
 
 [01:21:03] Gregg Braden:  
-Well, precisely. Wait until we get into these experiments tonight, Art.
+Well, precisely. Wait until we get into these experiments tonight, Art. They're -
 
 [01:21:06] Art Bell:  
 Right.
 
 [01:21:07] Gregg Braden:  
-Right. In very lay terms, we're going to be describing phenomenon that many people think are mysterious miracles, and they're being documented now in laboratory situations. What it says, the bottom line to all of this, and the ancient many of the ancient texts, the scrolls, the biblical edits that we lost, they're saying that we have we're directly related to the physical matter of the world around us, and that through emotions in our bodies we can change the DNA in our bodies, and that DNA is what affects the world around us. It says there is there's a direct link, and that we are no longer observers; that we are participants in the events that unfold in our lives. And to many people, that's a frightening prospect. And to many others, it's a great relief.
+They - in very lay terms, we're going to be describing phenomenon that many people think are mysterious miracles, and they're being documented now in laboratory situations. What it says, the bottom line to all of this, and the ancient many of the ancient texts, the scrolls, the biblical edits that we lost, they're saying that we have we're directly related to the physical matter of the world around us, and that through emotions in our bodies we can change the DNA in our bodies, and that DNA is what affects the world around us. It says there is there's a direct link, and that we are no longer observers; that we are participants in the events that unfold in our lives. And to many people, that's a frightening prospect. And to many others, it's a great relief.
 
 [01:21:57] Art Bell:  
 Well, I guess if it were universally realized, we could begin making some, you know, rather positive changes. But if you look at the general situation in the world right now, Gregg, and you suggest to yourself that we are doing it, then we would appear to some to be somewhat suicidal.
@@ -1568,7 +1568,13 @@ All right, the third picture down, I can only tell you as I look at it, by Sue B
 Mountain with trees. There should be an image there that is the stomach of a cow, bovine stomach.
 
 [01:51:30] Art Bell:  
-A bovine stomach. Okay, let me see. Yes, okay, I've got it. Bovine. Oh, bovine stomach. Okay. Yes.
+A bovine stomach. Okay, let me see. Yes, okay, I've got it. Bovine. Oh, bovine stomach. I've got it.
+
+[01:51:37] Gregg Braden:  
+Okay.
+
+[01:51:38] Art Bell:  
+Yes.
 
 [01:51:38] Gregg Braden:  
 Well, this is from the same period of time from George De La Warr. He was working with his machine at the hospital in London, a veterinarian in the states had a cow that was it was ill. He couldn't tell what was wrong with it. He'd heard about De La Warr's work and he said, "Let's try it." So he sent a drop of the blood from the cow to George De La Warr, and again, De La Warr could tune to various fields from that drop of blood. He had a way of tuning. It's through resonance, and he could tune to specific organs or general views. And he focused on the stomach of the cow. And the image that you see is not a an X-ray. It is a photograph of the energetic blueprint of the stomach of that particular cow, like the previous image was not an X-ray. It was the energetic blueprint of the fetus and living fetus inside the woman.

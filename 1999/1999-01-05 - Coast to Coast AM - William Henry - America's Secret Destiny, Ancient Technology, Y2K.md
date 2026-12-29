@@ -1134,7 +1134,13 @@ And the myths that you're talking about can be applicable to biblical occurrence
 Yeah, exactly. But not aliens so much in the sense that they're separate from us. I mean, what emerges from these stories is that we're part of the same family. So there's it's not so much a separateness issue as it is what they came here on a rescue mission, and they were here to save souls. They were here to rescue people. They were here to deliver sacred teachings that will enable each of us to increase our spiritual vision, our spiritual vibration, our spiritual abilities, if you will.
 
 [01:27:15] Art Bell:  
-Okay, William, should we think of these who will return? Should we think of them as gods with small G's, or simply would a more contemporary explanation be what they are is ETs with knowledge and abilities so far beyond our own that they are as gods to us?
+Okay, William, should we think of these who will return? Should we think of them as gods with small G's?
+
+[01:27:26] William Henry:  
+The-
+
+[01:27:26] Art Bell:  
+Or, or simply would a more contemporary explanation be what they are is ETs with knowledge and abilities so far beyond our own that they are as gods to us?
 
 [01:27:41] William Henry:  
 Right. The Celtic people had a wonderful description of them. They called them with a small g gods but not gods.
@@ -1194,7 +1200,13 @@ Uh huh. I see that.
 Made of solid gold. The device, its dimension shifting ability is noted. There's a what's called the uraeus serpent up at the top of the device, and that in the Egyptian tradition always signified some sort of a dimension shift.
 
 [01:30:54] Art Bell:  
-Okay, but this is a drawing. Now, where is this device now?
+Okay, but this is a drawing.
+
+[01:30:57] William Henry:  
+Mm-hmm.
+
+[01:30:57] Art Bell:  
+Now, where is this device now?
 
 [01:31:01] William Henry:  
 It was in Abydos. I believe that the device now is probably in America.
@@ -1536,13 +1548,10 @@ Okay.
 It's and these are all documented in my book One Foot in Atlantis: The Secret Occult History of World War II. It's an amazing story, and I had no idea that this device that I've been describing was actually what they were going after until after I finished the book. I had been researching it independently without really realizing that that's what it was.
 
 [01:53:03] Art Bell:  
-Okay. So I've not done this research, but you're are you telling me that it's concrete that FDR? We can find out if we research properly.
+Okay. So I've not done this research, but you're- are you telling me that it's, it's concrete that FDR, we can find out if we research properly, absolutely was in search of this device and dispatched people to go get it?
 
-[01:53:16] William Henry:  
-Absolutely,
-
-[01:53:17] Art Bell:  
-Was in search of this device and dispatched people to go get it.
+[01:53:20] William Henry:  
+Yes.
 
 [01:53:21] William Henry:  
 Yes, you can. There's the letter that is in my book is really incredible. FDR was of course a Freemason and he and Henry A. Wallace sort of envisioned themselves as Grail knights. And in particular, Henry Wallace. I mean, he was FDR's third term vice president. Later, ran for president in '48. And this is when a lot of this material started to come out because his political enemies used it against him in the political campaign, saying, "Look, this guy's, you know, he's got this Russian guru. He's looking for Jesus in Mongolia. This guy's a nutcase." When in fact, what he was trying to pull off was the plan of the founding fathers, who were operating off of a book written by Sir Francis Bacon called The New Atlantis, in which Bacon envisioned the rise of a technologically advanced civilization in America. That book was on the nightstands of the founding fathers, probably not literally but figuratively, right next to the Bible. And in fact, it was Francis Bacon, the author of that book, that translated the King James version of the Bible, the one that most of us read in Sunday school these days. So that gives you an idea of the political motivation behind Bacon and his intention when he translated the King James version of the Bible. They knew that there was a pre-flood advanced pre-flood civilization, and that that civilization would arise in America at this time.

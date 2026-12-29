@@ -1205,7 +1205,7 @@ I mean, isn't that a little worrisome? If you invent something totally revolutio
 Well, yes, but you know, the whole argument in the science community has been for years and years and years that scientists who contribute to these types of inventions are also putting that out there in the public domain. And here's the important dividing line. The important dividing line is when scientists invent platforms that can be used across a whole bunch of industries to develop patentable inventions, as opposed to patenting the platforms themselves, and the class example of that is HTML markup language that's used that allowed the internet to be used by everybody. Now, if someone had patented that, we would be in big trouble.
 
 [01:39:15] Art Bell:  
-We wouldn't have it.
+We wouldn't have it. Yeah.
 
 [01:39:15] Douglas Mulhall:  
 That's right. They gave it away, and it's those kinds of people who, more than the Microsofts of the world, are enabling these types of new technologies to run across all kinds of platforms.

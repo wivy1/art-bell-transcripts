@@ -50,10 +50,16 @@ I know, Linda. Do you think it's getting any easier out there? I'll tell you thi
 Right?
 
 [00:09:06] Art Bell:  
-When we begin to get prophecy fulfillment, when we begin to get films like the one of the Socorro question mark dissection.
+When we begin to get prophecy fulfillment, when we begin to get films like the one of the Socorro question mark-
+
+[00:09:17] Linda Moulton Howe:  
+Right.
+
+[00:09:17] Art Bell:  
+dissection, that sort of thing.
 
 [00:09:18] Linda Moulton Howe:  
-No one has proved to be false yet, and even Time and Newsweek acknowledge that.
+Which no one has proved to be false yet, and even Time and Newsweek acknowledge that.
 
 [00:09:23] Art Bell:  
 I heard a report from somebody who called up again, taking a shot at me the other night on some of their show, and he said, "Oh, you know that was a what's called a blood knife. That was a knife that produces blood." He said, and so Art Bell's full of baloney. Oh,

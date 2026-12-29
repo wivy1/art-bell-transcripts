@@ -1036,7 +1036,13 @@ Okay.
 And that's where I get the age from. It's from the modern geological literature on that particular location, and that's the way I work. Basically, you have to have some kind of framework for discussing these things with the scientific-
 
 [01:19:20] Art Bell:  
-Yeah, but my God, think about what you're saying-that there were crude, albeit weapons, tools, signs of civilization of some sort, perhaps very primitive. Who knows?
+Yeah, but my God, think about what you're saying-that there were crude, albeit, weapons,
+
+[01:19:27] Michael Cremo:  
+Mm-hmm.
+
+[01:19:27] Art Bell:  
+Tools, signs of civilization of some sort, perhaps very primitive. Who knows?
 
 [01:19:34] Michael Cremo:  
 Right.

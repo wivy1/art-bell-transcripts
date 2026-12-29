@@ -656,7 +656,13 @@ Yeah. Now it's, it was on a white shirt like a t-shirt my wife had in the car.
 Right.
 
 [00:17:37] Caller 1 (Rob):  
-And then it turned kind of brown. Now it was red when we absorbed it on the shirt. Now it turned kind of brown color. Oh. I don't know.
+And then it turned kind of brown. Now it was red when we absorbed it on the shirt. Now it- now it turned kind of brown color.
+
+[00:17:47] Art Bell:  
+Oh.
+
+[00:17:48] Caller 1 (Rob):  
+I don't know.
 
 [00:17:49] Art Bell:  
 All right. Here's what I think we ought to do in order. One, I think you should call a veterinarian, and see if you can solicit that person's confidence, and get them to come and examine this creature. That's number one. Number two, I would like your permission to turn your name over to Robert W. Morgan and have him privately contact you. He's a Bigfoot researcher.
@@ -2783,7 +2789,13 @@ Yeah. That's subtle. I mean, you sit in a lawn chair and you concentrate on a cl
 Is that subtle? That's pretty macro.
 
 [02:29:36] Art Bell:  
-Well, yeah, yeah, macro indeed, subtle, but subtle, yes, in a way, in other words, subtle as compared to a tree jumping back on a stump, for sure. So one can imagine two things. One, it is so subtle that it's our imaginations doing the work for us. Yeah. But of course, your work would tend to argue with that fact. So yeah, as you said, he pointed out something very interesting. It is subtle.
+Well, yeah, yeah, macro indeed, subtle, but subtle, yes, in a way, in other words, subtle as compared to a tree jumping back on a stump, for sure. So one can imagine two things. One, it is so subtle that it's our imaginations doing the work for us.
+
+[02:29:55] Marilyn Schlitz:  
+Yeah.
+
+[02:29:55] Art Bell:  
+Uh, but of course, your work would tend to argue with that fact. So yeah, as you said, he pointed out something very interesting. It is subtle.
 
 [02:30:05] Marilyn Schlitz:  
 In most of the experiments, like if you're looking at mind over matter kind of experiments, if that's the right way to think about it, which it might not be, you know, but let's just think about it that way for a minute. Then most of the experiments that we've done involve some systems that have randomness. So we're really kind of looking for busy, noisy systems, so that this kind of subtle influence can take place. And human physiology is one of those places where it's a complex system, and you can have multiple gateways in. I think that I wouldn't rule out the possibility that people could fell a tree with their mind.

@@ -2210,10 +2210,16 @@ Oh yes, in fact, that's the term we usually use.
 It is. Oh, all right. From Mike in El Cajon, here is a slogan that I had read for cryogenics. It's where the elite beat the heat and avoid having to meet Saint Pete.
 
 [02:48:29] Brian Shock:  
-Uh huh. I've actually heard that. That's from Matt Groening's Life in Hell comic strip. He actually did one called Akbar and Jeff's Cryo Hut. That was back in the late '80s.
+Uh huh. I've actually heard that. That's from Matt Groening's Life in Hell comic strip. He actually did one called Akbar and Jeff's Cryo Hut. That was back in the late '80s, I recall.
 
-[02:48:43] Art Bell:  
-I recall. I see. All right, back to the phones. First-time caller line, you're on the air with Brian Shock. Hi. Hello. Hello.
+[02:48:45] Art Bell:  
+I see. All right, back to the phones. First-time caller line, you're on the air with Brian Shock. Hi.
+
+[02:48:51] Caller 21 (Ernie):  
+Hello?
+
+[02:48:52] Art Bell:  
+Hello.
 
 [02:48:53] Caller 21 (Ernie):  
 Oh, my name is Ernie. I'm calling from Caldwell, Idaho.

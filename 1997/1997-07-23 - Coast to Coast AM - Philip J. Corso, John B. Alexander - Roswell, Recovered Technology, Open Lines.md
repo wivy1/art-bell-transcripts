@@ -728,7 +728,7 @@ We did. We made that name up. Extraterrestrial biological entities.
 You made that name up.
 
 [00:57:07] Philip J. Corso:  
-We made that up in the army, and we called them. We called them. We came to conclusion that they were definitely clones made specifically for space travel, since man today cannot travel in space. Now NASA might object to my book because I make that statement that man cannot travel in space if these clones were made of that. Of course, somebody's going to come back and say we spend billions and still man can travel in space. Well, it's a fact, and nothing I can do about it. It's true. And on Mir, when they come off Mir, they've been up for three months. I have to help them off bone marrow and the muscles are affected.
+We made that up in the army, and we called them. We called them. We came to conclusion that they were definitely clones made specifically for space travel, since man today cannot travel in space. Now NASA might object to my book because I make that statement that man cannot travel in space if these clones were made of that. Of course, somebody's going to come back and say we spend billions and still man can travel in space. Well, it's a fact, and nothing I can do about it. It's true. And on Mir, when they come off Mir, they've been up for three months. I have to help them off. The bone marrow and the muscles are affected.
 
 [00:57:47] Art Bell:  
 All of that is true,
@@ -1854,7 +1854,13 @@ I don't know.
 And that's what you're. I know that's what you're asking me now. But I'm. My point is that's why I want to. You know, tomorrow's show is going to be incredible because I know they all are. But this deserves a Saturday repeat because everybody has to hear this again and again.
 
 [02:07:21] Art Bell:  
-All right, I'll see to it. Thanks, sir. Thank you very much for the call. Yeah, maybe it's not fair that I ask you to react because I'm not sure how to react myself. What we were just told is that a very great deal of what we utilize now, our current technology, computer technology, fiber optics, night vision, and certain fabrics, much of our current technology has been derived not through our own specific ingenuity. Although I suppose you can give credit where credit is due, they had to figure out what they had in their hands. But this technology came from elsewhere, and you've got to kind of let that settle in on you a little bit before you can react. So maybe I'm asking for reaction too quickly. First-time caller line, you're on the air. Hi.
+All right, I'll see to it.
+
+[02:07:23] Caller 1:  
+Thanks, Art.
+
+[02:07:23] Art Bell:  
+Thank you very much for the call. Yeah, maybe it's not fair that I ask you to react because I'm not sure how to react myself. What we were just told is that a very great deal of what we utilize now, our current technology, computer technology, fiber optics, night vision, and certain fabrics, much of our current technology has been derived not through our own specific ingenuity. Although I suppose you can give credit where credit is due, they had to figure out what they had in their hands. But this technology came from elsewhere, and you've got to kind of let that settle in on you a little bit before you can react. So maybe I'm asking for reaction too quickly. First-time caller line, you're on the air. Hi.
 
 [02:08:22] Caller 2 (Jack):  
 Hello, Art.

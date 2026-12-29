@@ -600,7 +600,13 @@ Ah.
 Their point.
 
 [00:53:55] Art Bell:  
-Radio stations, sir, are may be owned by wealthy people. Radio and television may be licensed to print money, but the money only comes when the ratings are there. Now, how do you get the ratings? Huh? That you get people to listen. Why do people listen? I don't. If if you think now, I'll tell you what,
+Radio stations, sir, are may be owned by wealthy people. Radio and television may be licensed to print money, but the money only comes when the ratings are there. Now, how do you get the ratings? Huh? That you get people to listen. And why do people listen?
+
+[00:54:15] Caller 7:  
+I don't.
+
+[00:54:15] Art Bell:  
+See, if if you think now, I'll tell you what,
 
 [00:54:19] Caller 7:  
 Mister.
@@ -1778,7 +1784,13 @@ Yeah, I have a lot of empathy for you with the gentleman that called in and comp
 Oh yeah.
 
 [02:03:21] Caller 24:  
-I mean, hasn't he ever heard of inflation? You know, I subscribe to Harper's. I pay like ten, twelve dollars a year. New Yorker. I pay like 33¢ in the issue. They've been in business for 100 years. You're trying to put out something new. Yep. You know, what I wanted to talk to you about was, you know, the woman in Detroit.
+I mean, hasn't he ever heard of inflation? You know, I subscribe to Harper's. I pay like ten, twelve dollars a year. New Yorker. I pay like 33¢ in the issue. They've been in business for 100 years. You're trying to put out something new.
+
+[02:03:39] Art Bell:  
+Yep.
+
+[02:03:39] Caller 24:  
+You know, what I wanted to talk to you about was, you know, the woman in Detroit.
 
 [02:03:46] Art Bell:  
 Yes.
@@ -1850,10 +1862,10 @@ About the woman in Detroit. You know, because their whole show is you know they'
 Is it a shock jock kind of thing?
 
 [02:05:58] Caller 24:  
-Yeah, right, exactly. And
+Yeah, right, exactly. And I couldn't believe, you know.
 
 [02:05:59] Art Bell:  
-I couldn't believe it. It's hard to imagine anything at all. Thank you for the call. Funny at all? Funny about that situation? It is so sad that I worry. I really, I worry for all of us.
+Well, it's hard, it's hard to imagine anything at all, thank you for the call, funny, at all funny about that situation. It is so sad that I worry. I really, I worry for all of us.
 
 And as I said, the New York City incident - you recall how shocking and awful that was. Today, I can hardly come on the air without hearing about some five-year-old's eyelids glued shut by daddy. One child who kills another-a lady jumping off a bridge. Mama throwing a baby out of a window. Crack, mom. You know, I really could go on and on and on. In other words, what once was shocking and very unusual today is becoming. I guess we're all getting a little numb. And I'm sorry, but it's getting to be the norm. I'm Art Bell, and we will be right back.
 

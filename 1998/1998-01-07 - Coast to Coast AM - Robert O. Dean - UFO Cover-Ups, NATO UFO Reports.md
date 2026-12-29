@@ -1918,7 +1918,13 @@ You know, there was.
 He's also convinced that the Anunnaki are probably the ones that look very much like us, not the lizards.
 
 [01:44:16] Art Bell:  
-There was also Bob a photograph taken at the very last second before destruction of a Russian probe to Mars of a gigantic craft. I mean, this thing snapped it just before there was either a collision or it was destroyed or whatever. A Russian probe.
+There was also, Bob, a photograph taken at the very last second before destruction of a Russian probe to Mars,
+
+[01:44:25] Robert O. Dean:  
+Mm-hmm.
+
+[01:44:26] Art Bell:  
+Of a gigantic craft. I mean, this thing snapped it just before there was either a collision or it was destroyed or whatever. A Russian probe.
 
 [01:44:39] Robert O. Dean:  
 Yeah.

@@ -728,10 +728,10 @@ Oh, that's about 4.5 light years.
 4.5 light years. Yeah, that's if we were on Alpha Centauri with a decent-sized dish, and we were pointed our way, back toward us right now. What would we be getting?
 
 [00:42:53] Seth Shostak:  
-You'd mostly you'd be getting military radar. That I mean that would be the most obvious signal, and so that would tell you something about us. It-
+You'd mostly you'd be getting military radar. That I mean that would be the most obvious signal, and so that would tell you something about us.
 
 [00:43:00] Art Bell:  
-But it would be absolutely obvious, wouldn't it? Military radar would be obvious enough to be regarded as intelligently sourced.
+It- but it would be absolutely obvious, wouldn't it? Military radar would be obvious enough to be regarded as intelligently sourced.
 
 [00:43:10] Seth Shostak:  
 Yep, yep, no doubt about it. I mean, not terribly interesting. It's not like poetry, but it would be the strongest, obvious signal that there's something down here that knows the laws of physics.
@@ -766,8 +766,8 @@ Or how about 100,000-watt Class C FM stations?
 [00:44:28] Seth Shostak:  
 Yeah, also FM is also good. Now AM is not quite so good because you know it bounces off the ionosphere.
 
-[00:44:34] Art Bell:  
-Right. I know, but everything VHF and up pretty much would be a mass jumble of noise four light years away.
+[00:44:32] Art Bell:  
+Right. The ionosphere. Right. I know, but everything VHF and up pretty much would be a mass jumble of noise four light years away.
 
 [00:44:44] Seth Shostak:  
 That's right. That's right. And but you know the most powerful signals are indeed those radars and television. Although it would take a pretty you know it would take maybe 1,000 acres of rooftop Yagis, TV antennas to find that television signal. But you know that's not so much. I mean, you could do that, and you know there probably are 1,000 acres of rooftop Yagis in any small section of Los Angeles. So if you connected them all together, put them onto a receiver, you could pick up TV from Alpha Centauri. So that's not so hard. And as I say, those early episodes of I Love Lucy now, which have been beamed into space for 40 years now, those first episodes are washing over a new star system at the rate of about one a day.
@@ -962,10 +962,22 @@ Well, that's the point that she makes. She says exactly that, and the way these 
 Yes,
 
 [00:57:27] Seth Shostak:  
-Very crudely, that's the way it's done, and so they do that, and they find that well, on that sort of a scale, humans Homo sapiens comes out the winner, but number two are things like what white-sided dolphins or something Pacific plank dolphins some sort of dolphins, and then the huh, you know...
+Very crudely, that's the way it's done, and so they do that, and they find that well, on that sort of a scale, humans Homo sapiens comes out the winner, but number two are things like what white-sided dolphins or something Pacific plank dolphins some sort of dolphins, and then...
+
+[00:57:48] Art Bell:  
+Uh-huh.
+
+[00:57:49] Seth Shostak:  
+You know, and...
 
 [00:57:50] Art Bell:  
-So dolphins would be number two, huh? So maybe they are intelligent, and maybe they don't really care or want to talk to us or have any communication with us. Listen, hold on, we're at the bottom of the hour, all right?
+So dolphins would be number two, huh?
+
+[00:57:53] Seth Shostak:  
+Yeah.
+
+[00:57:53] Art Bell:  
+So maybe, maybe they are intelligent, and maybe they don't really care or want to talk to us or have any communication with us. Listen, hold on, we're at the bottom of the hour, all right?
 
 [00:58:06] Seth Shostak:  
 I'll be here.

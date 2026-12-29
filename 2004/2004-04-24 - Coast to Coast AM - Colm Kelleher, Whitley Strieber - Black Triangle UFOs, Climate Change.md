@@ -496,7 +496,13 @@ Oh you've got to be kidding!
 Yeah, we had a C-130 in the air at the time. I mean, this thing, according to four, actually five separate police officers, would dwarf a C-130 and completely the wrong shape.
 
 [01:09:14] Art Bell:  
-Not even close. Not even. I was not even. Actually, you know what? I was embarrassed for Nellis. If Nellis had said, you know, we had a secret mission which may have overflown the Pahrump Valley, and that's all they had said, I'd have gone, oh, okay. But I mean, to go on and say it was a C-130, I actually got kind of embarrassed for them and angry at the same time. It was like that. That's embarrassing.
+Not even close. Not even- I was-
+
+[01:09:16] Colm Kelleher:  
+Not even close.
+
+[01:09:17] Art Bell:  
+Actually, you know what? I was embarrassed for Nellis. If Nellis had said, you know, we had a secret mission which may have overflown the Pahrump Valley, and that's all they had said, I'd have gone, oh, okay. But I mean, to go on and say it was a C-130, I actually got kind of embarrassed for them and angry at the same time. It was like that. That's embarrassing.
 
 [01:09:44] Colm Kelleher:  
 It is kind of insulting, you know. We had one of our the investigators we sent out to Illinois was a retired member of Air Force Office of Special Investigations, and he actually gained entrance to Scott Air Force Base and was sitting in the commander's office, commander of AFOSI on Scott Air Force Base.
@@ -1048,7 +1054,13 @@ White orbs. Yeah. There's a long many many different traditions in the Native Am
 Yes. Yes. So and then there's time travel. I mean, there's every reason. It doesn't take a great imaginative mind to think that, well, one day time travel may well be invented. That day could be far into the future because it takes a very great deal of power, we think, to accomplish it, but it might be done. And if so, then there's every reason to believe that we could be visited by people, say, from our future. It's not so unreasonable.
 
 [02:16:16] Colm Kelleher:  
-That's- yeah. From what I know, the physics of time travel is getting more mainstream all the time. All the time. And this kind of physics is published in mainstream journals as a matter of course, whereas maybe 30, 40 years ago that was not the case, but it is not breaking any laws of physics as we know it. So there's really no reason apart from as you mentioned the energy that would prevent time travel. But whether these creatures or whatever they are, are coming back from another time, we have no way of knowing.
+That's- yeah. From what I know, the physics of time travel is getting more mainstream all the time.
+
+[02:16:23] Art Bell:  
+All the time.
+
+[02:16:24] Colm Kelleher:  
+And this kind of physics is published in mainstream journals as a matter of course, whereas maybe 30, 40 years ago that was not the case, but it is not breaking any laws of physics as we know it. So there's really no reason apart from as you mentioned the energy that would prevent time travel. But whether these creatures or whatever they are, are coming back from another time, we have no way of knowing.
 
 [02:17:01] Art Bell:  
 But it's just one of those things that it is so frustrating. I mean, they fly in our skies, they crawl through holes that people see, they do all these things that people see without leaving physical trace and smoking guns. So I don't know. It kind of forces you into these areas. Let's kind of explore the phones and see what we get. First-time caller line, you're on the air with Colm Kelleher. Hello.

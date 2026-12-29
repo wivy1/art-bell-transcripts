@@ -808,7 +808,13 @@ Yes. Mm-hmm.
 Yeah. While they were speaking, and boy, I tell you, it's almost like pulling teeth with Edgar sometimes, isn't it? I mean, he's a brilliant man, but his delivery is somewhat plodding. He is a true scientist. I mean, the man is brilliant. There's no no question. He deserves his Ph.D.
 
 [00:47:12] Art Bell:  
-Well, I think that's what Created the magic was the contrast of Hoagland, who is rapid fire. Yeah, he's a he's a laser machine gun man. Yeah, that's right. And Mitchell, who is, as you point out, plotting and very scientific and very careful with his words. It's like the rabbit in the hare, almost something like that. And yet, there was a meeting, a slow meshing of the minds that was magical to listen to.
+Well, I think that's what Created the magic was the contrast of Hoagland, who is rapid fire.
+
+[00:47:20] Caller 11 (Mitch):  
+Yeah, he's a he's a laser machine gun man.
+
+[00:47:22] Art Bell:  
+Yeah, that's right. And Mitchell, who is, as you point out, plodding and very scientific and very careful with his words. It's like the rabbit in the hare, almost something like that. And yet, there was a meeting, a slow meshing of the minds that was magical to listen to.
 
 [00:47:40] Caller 11 (Mitch):  
 Oh, it was, it was. There was something about that, though. It was almost frustrating to me. Let me see if you agree with my reading on this. I have a feeling that towards the end there, that Ed Mitchell was going towards spirits' action on matter. It wasn't actually said in those words. Yes, but I believe that that's where he was going with that.

@@ -1244,7 +1244,13 @@ Yes.
 Do you sleep with your husband?
 
 [01:41:49] Caller 8 (Carolyn):  
-My husband is a merchant seaman, so he's gone often. Ah. He has come up when he's been here, and you know, it's just the strangest thing.
+My husband is a merchant seaman, so he's gone often.
+
+[01:41:53] Art Bell:  
+Ah.
+
+[01:41:53] Caller 8 (Carolyn):  
+These have come up when he's been here, and you know, it's just the strangest thing.
 
 [01:41:59] Art Bell:  
 So many times you're a lonely target, right?
