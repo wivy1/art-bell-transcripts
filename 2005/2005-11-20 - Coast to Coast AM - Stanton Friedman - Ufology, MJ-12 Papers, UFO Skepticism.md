@@ -22,8 +22,11 @@ And then finally, in this area, my little area of the world. There is some inter
 [00:20:51] Art Bell:  
 And when we come back, as I said, we're going to concentrate on UFOs. So, if you have had an encounter, a very close encounter with a UFO, I want to hear from you. Top of the hour, Stanton Friedman. He's devoted his whole life to the study of ufology. Ever since Roswell, he's been on it. I'm Art Bell.
 
-[00:23:49] Art Bell:  
-Art Bell. It is indeed a rare, very rare privilege lately to be here with you, and certainly fun. Stanton Friedman's going to be on tonight. We're going to talk about UFOs. We're going to talk about UFOs now as well. I'm inviting you to come forth with any recent story you have, any recent encounter you may have had. All of that next.
+[00:23:47] Ross Mitchell (recording):  
+This is Coast to Coast AM with Art Bell.
+
+[00:23:50] Art Bell:  
+It is indeed a rare, very rare privilege lately to be here with you, and certainly fun. Stanton Friedman's going to be on tonight. We're going to talk about UFOs. We're going to talk about UFOs now as well. I'm inviting you to come forth with any recent story you have, any recent encounter you may have had. All of that next.
 
 [00:24:28] Art Bell:  
 As promised, now to your calls to remind you that Stanton Friedman will be here at the top of the hour. Perhaps Stanton could claim the title of the grandfather now of ufology. I'm not sure I'd have to think about that, but certainly he's very close to that. So it's going to be an interesting evening, and these things are with us all over our skies. Let's see what you have to say. Uh, good evening, first-time caller line. You're on the air.
@@ -197,10 +200,16 @@ Yeah, I had a UFO experience. Actually, it was in October 2000, and it actually 
 Ah, yes.
 
 [00:37:07] Caller 4 (Dan):  
-And this might ring a bell, but I was putting up some permanent wind streamers that our club had been putting up at sites. And I was down there by myself. Everybody else had left, and it was getting dark. And to the south of the mountain, about 15 miles, was Interstate 8 running to Yuma and San Diego. And I saw lights, and I thought they were helicopters. I thought there was a wreck, maybe down on Interstate 8, so I didn't think anything of it. I kept walking around, you know, finishing up, getting ready to go home, and the lights started illuminating the top of a bluff just to the south of me. And shortly after that, I realized these things were not helicopters. They were moving really sporadically. There were three of them.
+And this might ring a bell, but I was putting up some permanent wind streamers that our club had been putting up at sites. And I was down there by myself. Everybody else had left, and it was getting dark. And to the south of the mountain, about 15 miles, was Interstate 8 running to Yuma and San Diego. And I saw lights, and I thought they were helicopters. I thought there was a wreck, maybe down on Interstate 8, so I didn't think anything of it. I kept walking around, you know, finishing up, getting ready to go home, and the lights started illuminating the top of a bluff just to the south of me. And shortly after that, I realized these things were not helicopters. They were moving really sporadically.
+
+[00:38:00] Art Bell:  
+Right.
+
+[00:38:00] Caller 4 (Dan):  
+There were three of them.
 
 [00:38:01] Art Bell:  
-Right. Right.
+Right.
 
 [00:38:01] Caller 4 (Dan):  
 And this went on for over an hour and five minutes, is how long it lasted. And I was absolutely terrified. It got so scary. They were illuminating the ground below them. They were doing these gyrations that looked like a heart monitor, even going faster than a heart monitor, and that's when I realized it's like there's no way that there could be a physical being in that ship without just the g forces alone

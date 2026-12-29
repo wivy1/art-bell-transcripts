@@ -3160,7 +3160,7 @@ Okay. Yes. Go right ahead.
 I hate to put a dollar on the show. I wanted to ask you two baseball questions if I could.
 
 [02:18:17] Art Bell:  
-I don't know a damn thing about baseball. To me, is boring.
+I don't know a damn thing about ba- Baseball to me is boring.
 
 [02:18:20] Caller 21 (Keith):  
 Okay.
@@ -4522,10 +4522,22 @@ But this is true, though, and you-you-you come, does something to your brain, an
 Like something that sounds almost like something from Dracula.
 
 [03:01:08] Caller 33:  
-Yeah, it's worse because it's-it's all you crave after that is that experience.
+Yeah, it's worse because it's-it's all you crave after that is that experience over and over again.
 
 [03:01:16] Art Bell:  
-Adrenal glands, you've got to have more and more adrenal glands to get the same kick. Yep. I think I've got it. All right. All right. Thank you. Adrenal glands in the eye. Soon you have to have larger and larger adrenal glands with more adrenal. East of the Rockies, you're on the air.
+Adrenal glands, you've got to have more and more adrenal glands to get the same kick.
+
+[03:01:21] Caller 33:  
+Yep.
+
+[03:01:22] Art Bell:  
+I think I've got it.
+
+[03:01:24] Caller 33:  
+All right.
+
+[03:01:25] Art Bell:  
+All right. Thank you. Adrenal glands in the eye. Soon you have to have larger and larger adrenal glands with more adrenal. East of the Rockies, you're on the air.
 
 [03:01:42] Caller 34 (Mary):  
 Yeah, this is Mary, and I'm calling from Fort Walton Beach, Florida. And since you seem to be pretty up to date on international events, I was wondering: with school shootings, is that a worldwide phenomenon, or is that just basically going on here in America?

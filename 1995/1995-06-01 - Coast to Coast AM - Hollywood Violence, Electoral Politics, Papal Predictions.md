@@ -631,10 +631,10 @@ Okay. There we go.
 Where are you calling from?
 
 [00:53:25] Caller 11 (Bill):  
-I'm calling from Diamond Springs,
+I'm calling from Diamond Springs, California.
 
 [00:53:28] Art Bell:  
-California. Okay.
+Okay.
 
 [00:53:28] Caller 11 (Bill):  
 And I'm Bill.
@@ -2880,7 +2880,13 @@ Well, you said why aren't they showing up at historical events now? And I said w
 Well, that's actually a good counterpoint. Thank you. Well, that's all I had.
 
 [02:59:03] Art Bell:  
-Okie dokie. Thank you very much for the call. Next time, pick the door that says Bosley. Pick the door that says Bosnia. First-time caller line, you're on the air. Hello. Yes. Yes.
+Okie dokie. Thank you very much for the call. Next time, pick the door that says Bosley. Pick the door that says Bosnia. First-time caller line, you're on the air. Hello.
+
+[02:59:15] Caller 48:  
+Yes.
+
+[02:59:16] Art Bell:  
+Yes.
 
 [02:59:17] Caller 48:  
 Yes. Is this Art Bell?

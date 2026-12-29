@@ -1484,7 +1484,22 @@ What was your name?
 Sarah.
 
 [01:47:39] Thunder Strikes:  
-Sarah. Sarah. Sarah. When you saw their appearance, did you see them to the right side or to the left side? More friendly, and can you give a basic description of the thing you were doing at the time? What was the event that you were experiencing at the moment?
+Sarah.
+
+[01:47:39] Art Bell:  
+Sarah.
+
+[01:47:39] Caller 1 (Sarah):  
+Uh-huh.
+
+[01:47:39] Thunder Strikes:  
+Sarah. When you saw their appearance, did you see them to the right side or to the left side?
+
+[01:47:44] Caller 1 (Sarah):  
+Oh, jeez.
+
+[01:47:45] Thunder Strikes:  
+More friendly, and can you give a basic description of the thing you were doing at the time? What was the event that you were experiencing at the moment?
 
 [01:47:52] Caller 1 (Sarah):  
 Oh, jeez, I'm trying to think. I think I see them from both sides. I honestly haven't ever really paid attention to that, but a lot of times it just happens late at night when I'm sitting at the computer. I notice a lot when I'm sitting at the computer and usually only at night. And a lot of times lately, just the past few nights actually, laying in bed, like I'll see little flashes out of the corner of my eye and I look and nothing's there.
@@ -1639,8 +1654,14 @@ All right, Kenny Young says, "I have attached a picture, and I quickly drew the 
 [01:52:26] Art Bell:  
 Was hard to get an exact size of the shadow person because I ran across the street really fast. Don't blame you, Ken.
 
-[01:52:32] Thunder Strikes:  
-Yeah, see that's why as our metabolism increases, Art, our heightened awareness brings them into the normal awareness screen of perception, where we're moving like say at the speed of sound, but they're operating in a parallel dimension and in the dimension which we can access to heightened awareness, and they're moving say maybe Mach 4, they're going above the speed of sound, so they're going to appear extremely fast to us. Does that make sense?
+[01:52:33] Thunder Strikes:  
+And they do move quick.
+
+[01:52:34] Art Bell:  
+Yeah.
+
+[01:52:35] Thunder Strikes:  
+And see that's why as our metabolism increases, Art, our heightened awareness brings them into the normal awareness screen of perception, where we're moving like say at the speed of sound, but they're operating in a parallel dimension and in the dimension which we can access to heightened awareness, and they're moving say maybe Mach 4, they're going above the speed of sound, so they're going to appear extremely fast to us. Does that make sense?
 
 [01:53:05] Art Bell:  
 Yes, it makes all the sense in the world. Yes, of course. All right, Wildcard line, you're on the air with Thunder Strikes. Hello.
@@ -2345,7 +2366,19 @@ I saw them.
 Well, you know, if you get scared enough, maybe they will. I mean, they're drawn to that fear.
 
 [02:15:17] Art Bell:  
-Well, remember what was said earlier, ma'am, and that is that they feed on that fear. So if you do see one, you'll be giving it snacks.
+Well, remember what was said earlier, ma'am, and that is that they feed on that fear. So-
+
+[02:15:24] Caller 7:  
+Yeah.
+
+[02:15:25] Art Bell:  
+So if you do-
+
+[02:15:25] Caller 7:  
+Yeah, I understand that.
+
+[02:15:26] Art Bell:  
+If you do see one, you'll be giving it snacks.
 
 [02:15:29] Thunder Strikes:  
 That's right.

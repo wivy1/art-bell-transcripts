@@ -1466,13 +1466,19 @@ Oh wow!
 And what happened? There was this little crevice in this debris. There was this crevice going out, and it was always there. We never saw it because of this tremendous dust cloud that was outside.
 
 [01:56:46] Art Bell:  
-So it's
+So it was black.
 
 [01:56:46] Richard Picciotto:  
-Black.
+And also-
 
 [01:56:47] Art Bell:  
-There was no light to be coming through. Right. So black. Oh, I've got it. Yeah.
+There was no light to be coming through.
+
+[01:56:48] Richard Picciotto:  
+Right.
+
+[01:56:49] Art Bell:  
+It was so black. Oh, I've got it. Yeah.
 
 [01:56:51] Richard Picciotto:  
 And also, outside the surrounding buildings were on fire. We had a we had buildings ranging from 9 to 47 stories. Six World Trade Center was a 47-story building that was completely engulfed in fire. That eventually collapsed also a few hours later.

@@ -2110,7 +2110,13 @@ Good morning, gentlemen.
 Good morning.
 
 [04:15:50] Caller 8:  
-Art. Yes. My local AM channel here, was on the blink earlier and stuff. What happened with you?
+Art?
+
+[04:15:50] Art Bell:  
+Yes.
+
+[04:15:51] Caller 8:  
+My local AM, AM channel here, was on the blink earlier and stuff. What happened with you?
 
 [04:16:01] Art Bell:  
 There's really nothing I should discuss.

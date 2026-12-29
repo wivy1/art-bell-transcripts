@@ -1608,7 +1608,13 @@ Where do you have empirical evidence of God, Professor?
 No, not of God. Empirical evidence that they're out there.
 
 [02:14:36] Art Bell:  
-Yes, oh, I understand. Yeah, but you have stated a belief in God. Said you're a Christian.
+Yes, oh, I understand.
+
+[02:14:37] Guillermo Gonzalez:  
+Yeah.
+
+[02:14:38] Art Bell:  
+But you have stated a belief in God. Said you're a Christian.
 
 [02:14:41] Guillermo Gonzalez:  
 Yes. Now, our book doesn't presuppose that, but my personal belief in God, I think.
@@ -1866,10 +1872,19 @@ Right. Exactly. Exactly. I have one more question, Professor.
 Okay.
 
 [02:24:48] Caller 6:  
-You mentioned before some of the radioactive elements that are part of the Earth and plate tectonics and that sort of thing. I wonder if you're familiar with the production of. I saw a show about the production of synthetic diamonds over in some technicians or scientists working on this over in Russia someplace. I've seen a documentary about that.
+You mentioned before some of the radioactive elements that are part of the Earth and plate tectonics and that sort of thing. I wonder if you're familiar with the production of. I saw a show about the production of synthetic diamonds over in some technicians or scientists working on this over in Russia someplace.
+
+[02:25:09] Art Bell:  
+Oh, yes.
+
+[02:25:09] Guillermo Gonzalez:  
+I've seen a documentary about that.
+
+[02:25:11] Caller 6:  
+Right.
 
 [02:25:11] Art Bell:  
-Right. Yes. Threatening to put the big diamond companies, mining companies, out of business.
+Yes. Threatening to put the big diamond companies, mining companies, out of business.
 
 [02:25:16] Caller 6:  
 Yes, sir.
@@ -1977,7 +1992,13 @@ I suppose so. All right, Professor, hold tight. We're at the bottom of the hour,
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:39] Art Bell:  
-Professor Guillermo Gonzalez is my guest. He's a professor of astronomy and physics who believes that we're all alone. That's what he believes. That we're it. We're all alone. That we can adventure. That science is well, it's the prospect of doing just that. And I guess that's our mission: to populate perhaps the closer planets first, and then on out. But basically, that we're all alone; that we are the ones. We, are the genesis for all that will be. Once again, Professor Guillermo Gonzalez, and he wrote a book called The Privileged Planet. That's what we're talking about, really. And you can get in depth with all of this by getting his book, which I presume is in you know all the usual suspected places: `Amazon.com` and so forth. Yes. Yes. All right. How long has it been out, Professor?
+Professor Guillermo Gonzalez is my guest. He's a professor of astronomy and physics who believes that we're all alone. That's what he believes. That we're it. We're all alone. That we can adventure. That science is well, it's the prospect of doing just that. And I guess that's our mission: to populate perhaps the closer planets first, and then on out. But basically, that we're all alone; that we are the ones. We, are the genesis for all that will be. Once again, Professor Guillermo Gonzalez, and he wrote a book called The Privileged Planet. That's what we're talking about, really. And you can get in depth with all of this by getting his book, which I presume is in you know all the usual suspected places: `Amazon.com` and so forth.
+
+[02:33:41] Guillermo Gonzalez:  
+Yes.
+
+[02:33:42] Art Bell:  
+Yes. All right. How long has it been out, Professor?
 
 [02:33:46] Guillermo Gonzalez:  
 It was released in early March.

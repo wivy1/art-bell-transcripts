@@ -284,6 +284,9 @@ I recall. Yeah.
 [00:36:43] Caller 7 (Larry):  
 Read on it.
 
+[00:36:44] Art Bell:  
+Yeah.
+
 [00:36:44] Caller 7 (Larry):  
 Has he gotten in touch with you?
 
@@ -1134,7 +1137,13 @@ Portland, Maine.
 Yeah.
 
 [01:59:07] Art Bell:  
-Oh, Flight 11. Flight 11. Okay. Okay. Yes.
+Oh, Flight 11. Flight 11. Okay.
+
+[01:59:09] Caller 14:  
+Okay.
+
+[01:59:10] Art Bell:  
+Yes.
 
 [01:59:11] Caller 14:  
 Another thing is, I've always wanted to contact you and ask you this: Do you know a name by the name of Alex Tanous, Doctor Alex Tanous?

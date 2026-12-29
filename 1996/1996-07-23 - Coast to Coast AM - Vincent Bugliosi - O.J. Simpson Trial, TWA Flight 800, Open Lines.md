@@ -598,7 +598,13 @@ I hate to be suspicious. I really do because I want to trust our government, but
 Well, we should follow and see what happens to the lives of these people who were witnesses who feel they saw a flare or a missile being launched.
 
 [01:13:50] Art Bell:  
-Well, we should. Thank you very much. The testimony that I find most credible of all are two military pilots, according to ABC, who were on a commercial flight and watched a missile rise to Flight 800. Now that's tough testimony to refute. Now, where did the missile come from? I don't know. A terrorist in a boat? A live fire exercise of some kind. You would think we'd certainly know about that by now. After all, the Pentagon should know where and when they fired missiles. That should not be a mystery at this juncture, should it? There's something rotten in Denmark, or more appropriately, off the Long Island shore. Something's wrong here. West of the Rockies, you're on the air. Hello. Hello. Yes, sir.
+Well, we should. Thank you very much. The testimony that I find most credible of all are two military pilots, according to ABC, who were on a commercial flight and watched a missile rise to Flight 800. Now that's tough testimony to refute. Now, where did the missile come from? I don't know. A terrorist in a boat? A live fire exercise of some kind. You would think we'd certainly know about that by now. After all, the Pentagon should know where and when they fired missiles. That should not be a mystery at this juncture, should it? There's something rotten in Denmark, or more appropriately, off the Long Island shore. Something's wrong here. West of the Rockies, you're on the air. Hello.
+
+[01:14:45] Caller 2:  
+Hello, Art.
+
+[01:14:46] Art Bell:  
+Yes, sir.
 
 [01:14:47] Caller 2:  
 I think the government knows what happened.
@@ -1219,13 +1225,25 @@ Thank you.
 Sure.
 
 [01:53:47] Art Bell:  
-See you later. Yikes! This is from Paul in Odessa, Texas. Listening to KRIL there, dear Art. Not only did they get the wrong airliner, but they know in their hearts that we will indeed blow the hell out of whomever is responsible, despite the Clinton administration. You know, I hit the button by accident, sir. Sorry, blew it off the map. Won't do it again, sir. So, a lot of people think they got the wrong airplane. They meant to get an Israeli plane. On my Florida line, you're on the air. Hello. Hi. Hi. Where are you?
+See you later. Yikes! This is from Paul in Odessa, Texas. Listening to KRIL there, dear Art. Not only did they get the wrong airliner, but they know in their hearts that we will indeed blow the hell out of whomever is responsible, despite the Clinton administration. You know, I hit the button by accident, sir. Sorry, blew it off the map. Won't do it again, sir. So, a lot of people think they got the wrong airplane. They meant to get an Israeli plane. On my Florida line, you're on the air. Hello.
+
+[01:54:38] Caller 14:  
+Hi.
+
+[01:54:38] Art Bell:  
+Hi. Where are you?
 
 [01:54:39] Caller 14:  
 Fort Lauderdale.
 
 [01:54:40] Art Bell:  
-Fort Lauderdale. Turn your radio off for us. Okay, one second, if you would. Fort Lauderdale, chupacabra territory, huh?
+Fort Lauderdale. Turn your radio off for us.
+
+[01:54:42] Caller 14:  
+Okay, one second.
+
+[01:54:43] Art Bell:  
+If you would. Fort Lauderdale, chupacabra territory, huh?
 
 [01:54:47] Caller 14:  
 Okay, it's off.
@@ -3074,7 +3092,13 @@ And you're not going to tell us when that is?
 Well, it's going to be while I'm on vacation. I'm going on vacation in nine days. Sometime during that time, it will play.
 
 [03:19:52] Caller 37 (Katie):  
-So first of August. So. Oh, I think I'm onto something.
+So first of August, probably.
+
+[03:19:54] Art Bell:  
+So, well...
+
+[03:19:57] Caller 37 (Katie):  
+Oh, I think I'm onto something.
 
 [03:19:58] Art Bell:  
 Yeah. Well, you are. So you listen for that. I'm not. I'm not giving dates. I've decided not to give dates of certain shows. To give it all away, right? Why? Why end the mystery? That's what they used to say about miniskirts. I think my mom said that. Sister, west of the Rockies, you're on the air. Hi.

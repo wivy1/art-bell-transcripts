@@ -565,10 +565,10 @@ Well, again, I was tired. It was 2:30 in the morning. You know, I felt a little 
 I'm going to guess you're on a Bluetooth, right?
 
 [00:51:49] Caller 5 (Rob):  
-I'm on a Bluetooth. No, I'm on a cell phone.
+I'm on a Bluetooth? No, I'm on a cell phone. Yeah.
 
 [00:51:51] Art Bell:  
-Yeah, cell phone. Okay.
+Yeah. Cell phone. Okay.
 
 [00:51:53] Caller 5 (Rob):  
 Yeah. So, like, I figured as long as the pressure doesn't become any more so, or this thing doesn't grab me, I you know I'm not going to look back. You know.
@@ -775,10 +775,10 @@ Well, maybe not ultraviolet. But what I'm saying is, everything runs on frequenc
 Well, that adjusts everything. You know, really adjusts you.
 
 [01:03:10] Caller 8 (Cameron):  
-Everything runs on frequencies. So one frequency, something should transfer from energy to matter, for instance.
+Everything runs on frequencies. So one frequency, something should transfer from energy to matter, for instance. You know.
 
 [01:03:18] Art Bell:  
-You know. Well, I don't want it to do that. It was all enough matter for me. I could see through it, so it wasn't matter matter. And frankly, if it had turned into matter, I'd have been going for the gun right away. Oh God, it scared me.
+Well, I don't want it to do that. It was all enough matter for me. I could see through it, so it wasn't matter matter. And frankly, if it had turned into matter, I'd have been going for the gun right away. Oh God, it scared me.
 
 [01:03:31] Caller 8 (Cameron):  
 Another quick thing before you hang up. You know that Forrest Bird, he was an inventor that invented the iron lung that saved all those polio kids. He died just the other day.
@@ -1286,7 +1286,7 @@ And it comes in very well.
 I love the way a southern person says that five. 5085.
 
 [01:31:43] Caller 14:  
-I know, I know what you think about us.
+I know, I know, I know what you think about us.
 
 [01:31:46] Art Bell:  
 Not at all. No, I actually love the accent. I love it.
@@ -1295,16 +1295,16 @@ Not at all. No, I actually love the accent. I love it.
 Well, thank you, but you know that there's not much I can do about it.
 
 [01:31:55] Art Bell:  
-Actually, you know what? A lot of singers, whether they're from the South or not, when they sing, pronounce things as though they're from the South.
+Actually, you know what? A lot of singers, whether they're from the South or not, when they sing, pronounce things as though they're from the South. "Ah."
 
 [01:32:06] Caller 14:  
-Ah. Really?
+Really?
 
 [01:32:07] Art Bell:  
-Yeah. "I" becomes "I". And.
+Yeah. "I" becomes "I". And, and so forth and so on.
 
 [01:32:11] Caller 14:  
-Are you talking about country music singers?
+Are you talking about country, country music singers?
 
 [01:32:14] Art Bell:  
 Not just country music singers, but any singers.
@@ -2679,10 +2679,10 @@ I haven't had a need to seek it out.
 Okay.
 
 [02:34:19] Caller 31 (Terry):  
-My understanding is that it would be a simulcast.
+My understanding is that it would be a simulcast. Yeah.
 
 [02:34:21] Art Bell:  
-Yeah. Wow. That's pretty exciting. We're all over short wave. It's so appropriate. I love radio.
+Wow. That's pretty exciting. We're all over short wave. It's so appropriate. I love radio.
 
 [02:34:30] Caller 31 (Terry):  
 Yeah, yeah, it's wonderful, and amateur radio is a great hobby too. I wish I could afford it. But I wanted to ask a question.

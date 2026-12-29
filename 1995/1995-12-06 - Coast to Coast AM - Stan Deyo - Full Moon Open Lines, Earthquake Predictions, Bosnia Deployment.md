@@ -1372,12 +1372,19 @@ Yes, they did. The committee. They found him
 Three charges. No, no, no, no. No, the ethics committee is investigating Doc.
 
 [01:46:31] Caller 24 (Doctor Democrat):  
-No, Art. I beg to pardon with you. Or you found him guilty. No, no. They found him guilty for soliciting on the floor for self-interest, self-gain. Read, read the papers tomorrow. I'm right. They found him guilty.
+No, Art. I beg to pardon with you. Or you found him guilty. No, no. They found him guilty for soliciting on the floor for self-interest, self-gain. Read, read the papers tomorrow. I'm right.
 
-[01:46:44] Caller 24 (Doctor Democrat):  
-All
+[01:46:43] Art Bell:  
+Okay.
 
-Right. The other charge.
+[01:46:43] Caller 24 (Doctor Democrat):  
+They found him guilty.
+
+[01:46:44] Art Bell:  
+All right.
+
+[01:46:45] Caller 24 (Doctor Democrat):  
+The other charge is they're going to investigate.
 
 [01:46:46] Art Bell:  
 And what is the? And what is what is the punishment that they are leveling for this?

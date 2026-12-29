@@ -308,7 +308,13 @@ Okay. He said, "But those stories generally all came back, occasionally with som
 You're aware there's been a second set of sightings now.
 
 [00:34:12] Jim Marrs:  
-Oh yes, oh yes. And I again, players brace themselves because there's going to be more.
+Oh yes, oh yes. And I-
+
+[00:34:15] Art Bell:  
+Again, flares.
+
+[00:34:16] Jim Marrs:  
+People better brace themselves because there's going to be more.
 
 [00:34:21] Art Bell:  
 Well, I've had a number of people make predictions that there will be a major daytime sighting over some big U.S. city, and this year,
@@ -383,7 +389,13 @@ All right, back now to Jim Marrs. Jim, are you there? Are you there?
 I'm here.
 
 [00:44:16] Art Bell:  
-All right, here comes the public first-time caller line. You're on the air with Jim Marrs. Good morning. Hello there. Yeah. Yes, are you there?
+All right, here comes the public first-time caller line. You're on the air with Jim Marrs. Good morning. Hello there.
+
+[00:44:24] Jim Marrs:  
+Yeah.
+
+[00:44:24] Art Bell:  
+Yes, are you there?
 
 [00:44:26] Jim Marrs:  
 Yeah. Oh, you're asking the caller.
@@ -488,7 +500,10 @@ Oh, what approximately when did they reappear?
 January. I'm sorry, I don't have a date. Do you know, Jim?
 
 [00:50:15] Jim Marrs:  
-I don't have the precise date. It's been about what? About a week ago. Yeah.
+I don't have the precise date. It's been about what? About a week ago?
+
+[00:50:20] Art Bell:  
+Yeah.
 
 [00:50:21] Caller 3:  
 Well, in December, we were driving south of Phoenix on I-8 from Tucson to San Diego, and what we saw was a very fast traveling object from the south to the north. It was at night, and the odd thing about it was so bright you could see the vapor trail behind it, and the trail was a typical trail. It was more like a knotted, like knots in a rope.
@@ -914,7 +929,13 @@ He knew a lot. I also quote in there a man by the name of Bill Holden, who was a
 Let me tell you a little story about Jimmy Carter. I had a call from you know just a regular listener, Jim, who said that he went to a book signing of Jimmy Carter's, and of course, Jimmy Carter, in his campaign, had said that he would reveal what he could find out about UFOs if he got into office. Right. Well, this fellow went up to Jimmy Carter, who was keeping his head down, you know the way you are at a book signing, just signing one after another, and managed to capture his eye attention and asked Jimmy Carter, "Mr. President, what can you tell us now that you're actually out of office?" And the president looked up with actually a tear in his eye and made no comment at all, but was obviously very moved and knew something.
 
 [01:48:57] Jim Marrs:  
-Right. But see, you have to ask yourself: Well, where, where, where? What is their source of information? Who's telling them? And are they telling them the real truth or the military's truth? This is like Corso, you know, makes the argument that it was all necessary-the secrecy and the gaining the technology was all necessary because these aliens are bad and terrible and they're our enemy, and he had to save the Earth. In fact, he-I believe he almost says that in the tail end of his book. He said he saved humanity or something like that. Right. Well, you know, I had to ask, you know, why? You know, what made you think these aliens are enemies and are terrible? And you know the response. And this is typical Cold War mentality. Well, they flew over our prohibited airspace, and they hovered over our military installations, and they wouldn't
+Right. But see, you have to ask yourself: Well, where, where, where? What is their source of information? Who's telling them? And are they telling them the real truth or the military's truth? This is like Corso, you know, makes the argument that it was all necessary-the secrecy and the gaining the technology was all necessary because these aliens are bad and terrible and they're our enemy, and he had to save the Earth. In fact, he-I believe he almost says that in the tail end of his book. He said he saved humanity or something like that.
+
+[01:49:27] Art Bell:  
+Right.
+
+[01:49:28] Jim Marrs:  
+Well, you know, I had to ask. I said, you know, why? You know, what made you think these aliens are enemies and are terrible? And you know the response. And this is typical Cold War mentality. Well, they flew over our prohibited airspace, and they hovered over our military installations, and they wouldn't
 
 [01:49:50] Art Bell:  
 Stop when we said stop.
@@ -1601,7 +1622,13 @@ You better be.
 Yeah. Oh, okay. I thought I was being screened.
 
 [02:37:20] Art Bell:  
-No. Okay. Don't screen calls.
+No.
+
+[02:37:21] Caller 24:  
+Oh, okay.
+
+[02:37:21] Art Bell:  
+I don't screen calls.
 
 [02:37:22] Caller 24:  
 I thought it happened one time before when I called, but that was weird. Okay.

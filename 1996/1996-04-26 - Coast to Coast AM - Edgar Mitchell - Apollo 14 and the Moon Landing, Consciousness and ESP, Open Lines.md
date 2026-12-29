@@ -771,7 +771,7 @@ Three sets of four. What? What? Where are we at on that?
 Not complete.
 
 [00:55:52] Caller 16 (Phil):  
-Not. I didn't think so. I didn't think so. Every time I.
+Not. I didn't think so. I didn't think so. Every time I hear it-
 
 [00:55:55] Art Bell:  
 You'd know there'd be a big news bulletin, you know, CNN breaking news, and there'd be a shot of where California used to be.

@@ -559,10 +559,28 @@ So that's amazing, James. How many people are actually there with you right now?
 Right now, I haven't been outside, but I know there's at least three guests, and there's two others. Five, and there's two others down the road. There's seven, eight. There's at least eight people here right now. I don't know how many are actually sitting out there, but I would imagine most of them are probably out there.
 
 [01:19:37] Art Bell:  
-Okay. If during one listen to me, if during one of the breaks, you would like to take a moment and bring one of the people in that has been witnessing this as we're doing the show right now. Okay. I would love to talk with them.
+Okay. If-
+
+[01:19:39] James Gilliland:  
+Actually, they're listening to you right now. They-
+
+[01:19:40] Art Bell:  
+If, if during one- listen to me, if during one of the breaks, you would like to take a moment and bring one of the people in that has been witnessing this as we've- as we're doing the show right now.
+
+[01:19:50] James Gilliland:  
+Okay.
+
+[01:19:50] Art Bell:  
+I would love, I would love to talk with them.
 
 [01:19:54] James Gilliland:  
-Yeah, they're listening to you right now. I gave them my C. Crane radio to go out and listen to the show, so they're out there listening to the show right now. And if they want to come in, you know, I can probably set it up to bring a couple in and put them right on the air here.
+Yeah, they're listening to you right now. I gave them my C. Crane radio to-
+
+[01:19:58] Art Bell:  
+I see.
+
+[01:19:58] James Gilliland:  
+go out and listen to the show, so they're out there listening to the show right now. And if they want to come in, you know, I can probably set it up to bring a couple in and put them right on the air here.
 
 [01:20:08] Art Bell:  
 All right. What? Yes, please do that. We're coming up to a break. Maybe after the break. In the meantime, humanity is on a kind of a rickety course right now. Obviously, whether you know, no matter where you look, whether you look at our human actions or you look at what's going on on the planet, it's a pretty rickety course. Do they have any comment on where we're headed and how quickly we're going to get to a tipping point?
@@ -1032,8 +1050,11 @@ Hello.
 [02:06:36] James Gilliland:  
 Hello.
 
+[02:06:37] Art Bell:  
+Hello.
+
 [02:06:37] Caller 7:  
-Hello. Hello. First, I - you started the show with saying that SETI had had contacts that -
+Hello. First, I - you started the show with saying that SETI had had contacts that -
 
 [02:06:46] Art Bell:  
 I sure did.

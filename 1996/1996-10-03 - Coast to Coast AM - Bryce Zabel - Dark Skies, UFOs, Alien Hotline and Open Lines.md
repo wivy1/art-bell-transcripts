@@ -419,13 +419,13 @@ What about the president who was seen in the second episode? Is there any basis 
 On the fact that the president,
 
 [00:36:00] Art Bell:  
-Truman, yeah. Well, no, the Truman. Oh,
+Truman, yeah. Well, no, the Truman-
 
-[00:36:03] Bryce Zabel:  
-The true. Oh, you're talking about Truman
+[00:36:02] Bryce Zabel:  
+Oh, the Tru- Oh, you're talking about Truman now.
 
 [00:36:04] Art Bell:  
-Now. Yes. Uh huh.
+Yes. Uh huh.
 
 [00:36:05] Bryce Zabel:  
 Oh, the. I'm sorry. On the Roswell situation, what we tried to do, just for those people who are listening that may not have seen the episode, what we did in our first full episode is we went back to Roswell and level one of Roswell may very well be that a weather balloon crashed there, and level two of Roswell may very well be that a UFO crashed there and they covered it up. Well, the Dark Skies level is level three, where we said that they had arranged a contact meeting that Harry Truman was there.

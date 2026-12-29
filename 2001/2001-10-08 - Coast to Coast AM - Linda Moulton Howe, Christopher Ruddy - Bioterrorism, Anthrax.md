@@ -932,10 +932,13 @@ Hi, Christopher.
 Yes.
 
 [01:52:43] Caller 4:  
-Hello. Yes, sir.
+Hello.
 
-[01:52:45] Art Bell:  
-Go ahead.
+[01:52:44] Christopher Ruddy:  
+Yes, sir.
+
+[01:52:44] Art Bell:  
+Go ahead, sir. Go ahead.
 
 [01:52:45] Caller 4:  
 Oh, I was saying that I don't really think that Bin Laden did this. I think that he's taken some of the glory, like you said, he's their PR man. But I kind of suspect that the real people behind it was Iraq, Iran, and Hamas, which is very, I think, a lot of people aren't looking at Hamas. And if you looked at his interview, the leader of Hamas, right after the attack, he said, "I think the United States should rethink the Palestinian question," and he had a very smug look on his face. Now there was an article in the Tucson Citizen on Saturday about Mohammed Atta had met with a very high-ranking Iraqi intelligence agent, and apparently left his last will and testament with this guy. But I'm wondering if anybody's looking at Hamas's connection. And then my second thing is that I think you know those suitcase nuclear bombs you were talking about, and these sleeper agencies coming from New York, I would look right around the Brighton Beach area and the Russian neighborhood there because there's a lot of Chechens there.
@@ -1319,7 +1322,13 @@ That's the only thing I could come up with, and it just doesn't make any more se
 All right, sir. Thank you. Well, it doesn't make sense to me. In other words, to imagine that anthrax would be distributed in publications like that does not make sense, and it's a gigantic leap from they got something in the mailroom that people handled. However, what does make sense is that you would attack a media outlet, because what better way to ensure you get national publicity? And what is terror all about, right? Other than to terrorize, and you can terrorize by simply not doing the big things like the Trade Center, but doing the smaller things and having that publicity get out, right? Wildcard line, you're on the air. Hello.
 
 [02:16:15] Caller 12:  
-Hello. Hello. Hi, Art. How you doing this morning?
+Hello.
+
+[02:16:16] Art Bell:  
+Hello.
+
+[02:16:17] Caller 12:  
+Hi, Art. How you doing this morning?
 
 [02:16:19] Art Bell:  
 Okay, sir. Where are you?
@@ -1646,7 +1655,13 @@ No, I don't either. And I, you know, I think we can take it. I really think we c
 I agree.
 
 [02:30:26] Art Bell:  
-Good night. Good night. First-time caller line, you're on the air. Hello.
+Take care.
+
+[02:30:26] Caller 18 (Feather):  
+Good night.
+
+[02:30:27] Art Bell:  
+Good night. First-time caller line, you're on the air. Hello.
 
 [02:30:30] Caller 19 (John):  
 Yeah, this is hi Art. This John in Anchorage.

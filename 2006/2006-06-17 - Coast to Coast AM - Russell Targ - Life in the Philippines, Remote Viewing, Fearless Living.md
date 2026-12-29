@@ -913,10 +913,16 @@ All right, well, I guess you just knew.
 Well, the moral of the story is to pay attention to your dreams. That's right. The blessing that you were able to. But I had a neighbor who told my wife that she had a frightening dream that she ran into a woman and the woman was thrown up on the hood of the car, and our neighbor got to look right into the eyes of the woman she hit and revealed this whole thing to my wife. It was an upsetting dream that she had, and two days later the woman, which she didn't know of course, jumped out between cars and she did in fact hit the woman and she was thrown up on the hood of her car and looked into her eyes. So it completely recapitulated the dream.
 
 [02:12:39] Art Bell:  
-All right, Russell, we're coming up on a break here. We've got to hold tight. But that's incredible, Russell Targ and remote viewing are the subject. Good, good morning, good afternoon, good evening, whatever it is, wherever you are, and we virtually cover it all. I'm Art Bell from Manila, Southeast Asia, in the Philippines. Actually, from an area, a pretty big area. You might want to take a look at the Philippines on a map. 7,000, that's 7,000. Okay, Russell, your book, The End of Suffering, interesting. There's a question mark at the end. It may be in the book. I don't have copies of the book.
+All right, Russell, we're coming up on a break here. We've got to hold tight. But that's incredible, Russell Targ and remote viewing are the subject. Good, good morning, good afternoon, good evening, whatever it is, wherever you are, and we virtually cover it all. I'm Art Bell from Manila, Southeast Asia, in the Philippines. Actually, from an area, a pretty big area. You might want to take a look at the Philippines on a map. 7,000, that's 7,000. Okay, Russell, your book, The End of Suffering, interesting. There's a question mark at the end. It may be in the book. I don't have a copy of the book in front of me.
 
 [02:13:17] Russell Targ:  
-No question mark in the book. All right. It must be in your communication.
+No, no question mark in the book.
+
+[02:13:19] Art Bell:  
+All right.
+
+[02:13:19] Russell Targ:  
+It must be in your communication.
 
 [02:13:21] Art Bell:  
 That's right. Somebody sent me a sheet here and put a question mark at the end. So there is no question mark. It is The End of Suffering.

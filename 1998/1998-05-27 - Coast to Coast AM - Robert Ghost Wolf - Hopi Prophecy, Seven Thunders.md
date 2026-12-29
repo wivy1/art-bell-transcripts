@@ -887,7 +887,13 @@ We would start to be. We would start to go against the laws of nature, and that 
 All right. Well, that's long since occurred.
 
 [01:08:55] Robert Ghost Wolf:  
-Yes. Then we move into the second thunders, and the second thunder had to do with the coming of the comet. Hale-Bopp. Hale-Bopp. Yeah, I was just with him up there in Anchorage. He's an interesting guy, Mr. Bopp.
+Yes. Then we move into the second thunders, and the second thunder had to do with the coming of the comet.
+
+[01:09:05] Art Bell:  
+Hale-Bopp?
+
+[01:09:05] Robert Ghost Wolf:  
+In the sky. Hale-Bopp. Yeah, I was just with him up there in old Anchorage. He's an interesting guy, Mr. Bopp.
 
 [01:09:12] Art Bell:  
 Oh, Mr. Bopp. Yeah, I've talked with Alan Hale many times, but never Thomas Bopp.

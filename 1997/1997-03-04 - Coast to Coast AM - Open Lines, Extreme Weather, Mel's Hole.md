@@ -4298,10 +4298,10 @@ Hey, did you ever hear top of the hour news?
 Well, maybe not the same news you heard.
 
 [02:51:50] Caller 61 (Jan):  
-Right. Well, they said they. I'm here in Las Vegas. They said they can make a chicken have the sound of a quail. Yep. Yep. Yep.
+Right. Well, they said they. I'm here in Las Vegas. They said they can make a chicken have the sound of a quail.
 
-[02:52:00] Art Bell:  
-I already knew about that. Yes.
+[02:51:59] Art Bell:  
+Yep. Yep. Yep. I already knew about that. Yes.
 
 [02:52:01] Caller 61 (Jan):  
 Wow, that's amazing. Well, anyway, listen, I want to ask you about one of your bumper songs.

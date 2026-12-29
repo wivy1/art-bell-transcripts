@@ -1112,10 +1112,22 @@ Thank you, Art.
 Thank you, thank you, and take care. Yeah, one of you psychics out there should have warned me, “Art, don't go on vacation.” I don't have a good history with the vacations. I mean, I've got a really, really bad history. For those who have been listening for, you know, a lot of years, you know that something always always happens. Something of great magnitude occurs when I go on vacation, either to me or others of the world. First-time caller line, you're on the air. Hi.
 
 [00:39:23] Caller 7:  
-Yeah, hi, Art. Hello. You were you had a hurt back. I'm sorry to hear about that.
+Yeah, hi, Art.
+
+[00:39:25] Art Bell:  
+Hello.
+
+[00:39:26] Caller 7:  
+You were- you had a hurt back, and I'm sorry to hear about that.
 
 [00:39:31] Art Bell:  
-That's all right, sir. I'm not talking about my back anymore. I know. You know, it's kind of boring to most everybody. It's to me, it's of immediate crisis to everybody else. You know, who wants to hear about somebody else's ills? What's on your mind, sir?
+That's all right, sir. I'm not talking about my back anymore.
+
+[00:39:34] Caller 7:  
+I know.
+
+[00:39:34] Art Bell:  
+It's, it's, it's, you know, it's kind of boring to most everybody. It's to me, it's of immediate crisis to everybody else. You know, who wants to hear about somebody else's ills? What's on your mind, sir?
 
 [00:39:42] Caller 7:  
 The you did a show a few months back about a guy that what was it? He was going to blast off on a rocket.
@@ -1628,10 +1640,10 @@ Right.
 And how stressful it is to land on one of those, as compared to how stressful it was to land on the moon, where you had a big target. And I thought, wow, this guy really has nerves of steel.
 
 [01:12:57] Art Bell:  
-Uh-huh.
+Uh-huh. Yes.
 
-[01:12:57] Marilyn Schlitz:  
-Yes. And then combine that very pragmatic, rational scientist who was able and confident enough in Western scientific technology to take him to the moon and to come back, and to realize that's not the full story, and that really reality may be something much more complex than just the physical.
+[01:12:58] Marilyn Schlitz:  
+And then combine that, that very pragmatic, rational scientist who was able and confident enough in Western scientific technology to take him to the moon and to come back, and to realize that's not the full story, and that really reality may be something much more complex than just the physical.
 
 [01:13:20] Art Bell:  
 Well, here's one thing for us all to consider: the kind of man that Edgar Mitchell is now would not have been allowed on an Apollo mission. I mean, if he had expressed his views, as we've heard them in the years since, I doubt he would have gone on that mission in the first place.
@@ -2164,8 +2176,14 @@ So that's kind of my vision of it. Is-
 [01:51:17] Art Bell:  
 Yeah, they're all around us all the time.
 
+[01:51:18] Marilyn Schlitz:  
+Mm-hmm.
+
+[01:51:19] Art Bell:  
+Sure.
+
 [01:51:19] Marilyn Schlitz:  
-Sure. And I actually love the concept of consciousness as nature, consciousness as the whole. It's that great organizing intelligence that we're all part of, and so when we are able to do these kinds of things like remote viewing, somehow we're able to tap into an interconnectedness that we don't see ordinarily. You know what I mean?
+And I actually love the concept of consciousness as nature, consciousness as the whole. It's that great organizing intelligence that we're all part of, and so when we are able to do these kinds of things like remote viewing, somehow we're able to tap into an interconnectedness that we don't see ordinarily. You know what I mean?
 
 [01:51:44] Art Bell:  
 Yes, I'm relatively sure that the capabilities that we're talking about tonight of the mind, or even of mass minds, are absolutely real. I've conducted some pretty significant experiments of my own here on the radio, utilizing millions of people. We've created rain where there should not and was not rain. We've done all kinds of things, and we did it to the point that it began to scare me.
@@ -2431,8 +2449,14 @@ Question and after that a comment that the doctor might find fascinating to look
 [02:10:53] Marilyn Schlitz:  
 What is it?
 
-[02:10:53] Caller 10:  
-Or how does that relate to thought? What is it? Oh yeah, and is there any particular frequency responses within it that might be noticeable during these periods of time?
+[02:10:54] Caller 10:  
+Yes.
+
+[02:10:54] Marilyn Schlitz:  
+Or how does that relate to psi?
+
+[02:10:55] Caller 10:  
+What is it? Oh yeah, and is there any particular frequency responses within it that might be noticeable during these periods of time?
 
 [02:11:06] Marilyn Schlitz:  
 You know, there are no data yet to answer your question.
@@ -2888,7 +2912,13 @@ Okay.
 Doctor, I had a question for you. I wanted to know what advice you would have for someone like me who has a.
 
 [02:42:59] Art Bell:  
-You're deteriorating on us. You're on a cell phone, obviously. We've lost her. Are you there, hun? No, she's gone. That's a cell phone for you. Oh. Great technology. East of the Rockies, you're on the air with Doctor Schlitz. Hello.
+You're deteriorating on us. You're on a cell phone, obviously. We've lost her. Are you there, hun? No, she's gone. That's a cell phone for you.
+
+[02:43:09] Marilyn Schlitz:  
+Uh-oh.
+
+[02:43:10] Art Bell:  
+Great technology. East of the Rockies, you're on the air with Doctor Schlitz. Hello.
 
 [02:43:14] Caller 16 (Greg):  
 Hi. This is Greg. Out of Wisconsin.

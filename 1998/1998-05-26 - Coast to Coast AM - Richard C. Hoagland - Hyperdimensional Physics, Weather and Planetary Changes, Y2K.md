@@ -2306,7 +2306,13 @@ Well, at that moment, but not for weeks prior, you know.
 Well, that's the story they had on India. And anyway, listen-we're way short on time, and I've got people waiting who've been waiting. Wildcard line, you're on the air with Richard C. Hoagland.
 
 [02:32:03] Caller 3 (Brad):  
-Ah, thank you, Art. Sure. Hi, this is Brad from Poulsbo.
+Ah, thank you, Art.
+
+[02:32:05] Art Bell:  
+Sure.
+
+[02:32:06] Caller 3 (Brad):  
+Hi, this is Brad from Poulsbo.
 
 [02:32:09] Art Bell:  
 Yes, Brad.

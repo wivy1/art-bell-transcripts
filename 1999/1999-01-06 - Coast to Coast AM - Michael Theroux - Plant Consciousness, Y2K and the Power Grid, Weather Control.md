@@ -167,7 +167,7 @@ Well, let's force the issue.
 I think we should.
 
 [00:23:30] Art Bell:  
-All time Pacific. Everybody else convert.
+All times Pacific. Everybody else convert.
 
 [00:23:33] Caller 2:  
 That's right. Yeah. No more daylight savings time either
@@ -2290,7 +2290,19 @@ Okay. Well, Michael, let me put it to you very briefly. What we have here is som
 Well, we still kill the messenger today.
 
 [02:57:38] Caller 14 (Joe):  
-Well, that's the whole equation that so many people who are you know very reliable people, individual civilians. You know, like this one lady called earlier. She reported. What do you think about and an individual, a civilian reporting something as opposed to the United States Air Force and Blue Book?
+Well, that's the whole equation that so many people who are you know very reliable people, individual civilians. You know, like this one lady called earlier. She reported. What do you think about and an individual, a civilian reporting something as opposed to
+
+[02:57:58] Art Bell:  
+Right.
+
+[02:57:58] Caller 14 (Joe):  
+The United States Air Force
+
+[02:57:59] Art Bell:  
+Right.
+
+[02:57:59] Caller 14 (Joe):  
+And Blue Book?
 
 [02:58:00] Art Bell:  
 Right. Sure.
@@ -2299,7 +2311,13 @@ Right. Sure.
 Get the picture?
 
 [02:58:02] Art Bell:  
-Yes, very clearly.
+Yes,
+
+[02:58:02] Caller 14 (Joe):  
+Okay.
+
+[02:58:02] Art Bell:  
+Very clearly.
 
 [02:58:03] Caller 14 (Joe):  
 Okay. So now, Michael, when I'm listening to you, I'm listening to an individual who you know has never really seen something, broad daylight, eight ten hours, right? And they know what they see. You know, they have good visibilities. They're normal people, and then everybody takes the word of the Air Force as opposed to them, and that's what I think Art has a real touch for, and that's the incredible frustration of normal, ordinary, decent, law-abiding people that have their head screwed on right,

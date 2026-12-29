@@ -311,7 +311,13 @@ Oh well, then fifty-two. About.
 It was fifty-two. Celebrity versus tree accident of some kind, and somebody has named indeed somebody who was hit by a tree, and so that definitely qualifies. Wildcard line, you're on the air. Hi.
 
 [00:15:40] Caller 6:  
-Hi, Art. Yes. Sure is a pleasure to speak with you.
+Hi, Art.
+
+[00:15:41] Art Bell:  
+Yes.
+
+[00:15:41] Caller 6:  
+Sure is a pleasure to speak with you.
 
 [00:15:43] Art Bell:  
 Glad to have you.
@@ -509,10 +515,22 @@ Probably could be everything you said. Now, I don't want to go too far out on a 
 Yeah, that one blew up in your face.
 
 [00:23:17] Caller 9 (Blair):  
-Well, I talk to the people in Oklahoma and Texas right now, though.
+Well, tell it to the people in Oklahoma and Texas right now, though.
 
 [00:23:21] Art Bell:  
-Well, yeah, I know. There is an energy. Those are not pieces of it. Yeah.
+Well, yeah, I know, but-
+
+[00:23:22] Caller 9 (Blair):  
+And there is an energy.
+
+[00:23:23] Art Bell:  
+But those are not pieces of it.
+
+[00:23:24] Caller 9 (Blair):  
+Yeah.
+
+[00:23:25] Art Bell:  
+Yeah.
 
 [00:23:25] Caller 9 (Blair):  
 But the energy that is coming down is sort of discordant with those tornadoes in the middle of November.
@@ -2175,7 +2193,13 @@ Well, that's it. Thank you.
 It's 104. Remember that number.
 
 [01:36:45] Caller 40 (Jim):  
-Okay, thank you, Art. All right, pleasure talking with you.
+Okay, thank you, Art.
+
+[01:36:46] Art Bell:  
+All right.
+
+[01:36:46] Caller 40 (Jim):  
+Pleasure talking with you.
 
 [01:36:47] Art Bell:  
 And with you, sir. East of the Rockies, you're on the air. Hi.

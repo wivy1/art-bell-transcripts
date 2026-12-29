@@ -3050,10 +3050,10 @@ It's the one that- the machine that you have on your- or the machine that you ha
 No.
 
 [02:59:44] Caller 7 (Eric):  
-No?
+No? Oh.
 
 [02:59:44] Art Bell:  
-Oh. No. It's a Sony MiniDisc.
+No. It's a Sony MiniDisc.
 
 [02:59:46] Caller 7 (Eric):  
 Oh well, okay. I was just thinking you had what a lot of the radio stations had.
@@ -3482,7 +3482,10 @@ I got you. All right, Dan, hold on. West of the Rockies, you're on the air.
 This is Diane in Sacramento.
 
 [03:23:36] Art Bell:  
-Hello. Hi, Diane.
+Hello.
+
+[03:23:37] Dannion Brinkley:  
+Hi, Diane.
 
 [03:23:38] Caller 12 (Diane):  
 Hi. I had a- now I have a few questions or comments. When you were talking about suicide, I was wondering if people did reincarnate and have to live through a miserable life if they committed suicide to get out of the life they were in.

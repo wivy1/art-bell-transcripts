@@ -490,9 +490,21 @@ Well, they're making arrests all over the world. I'm hearing just tonight. I rea
 Oh yeah, yeah. I mean, any of this is going to be all of these doors will be open to them because our government is wide open, and that's why you know that's why we're a great government. Unfortunately, have you? I wanted to know have you seen a special called "Lifting the Veil"?
 
 [00:41:12] Art Bell:  
-Yes. I would rather, as a matter of fact, CNN profiled it earlier tonight about the women of Afghanistan. Yes.
+Yes.
+
+[00:41:14] Caller 5:  
+I would recommend-
+
+[00:41:14] Art Bell:  
+As a matter of fact, CNN profiled it earlier tonight about the women of Afghanistan.
 
 [00:41:20] Caller 5:  
+Yes.
+
+[00:41:20] Art Bell:  
+Yes.
+
+[00:41:21] Caller 5:  
 I would recommend everybody in America watch that program and maybe they get a better idea.
 
 [00:41:26] Art Bell:  
@@ -768,7 +780,13 @@ I'm not going to tell you the end of the book. But he has a run-in with a CIA ag
 I was going to say that makes it worse.
 
 [01:14:30] David Hagberg:  
-It was. Thank you, and that nobody knows. I nobody really knows. Could be even the Osama himself does not know. His family has disowned him. He has a brother. Had a brother. I think it was a brother living here in Florida, and his brother had disowned him. In fact, they closed down their house. I think it's Lauderdale. Closed down their house and boogie back to Saudi Arabia. I don't like it. Really. Yeah. In fact, he had a brother up in I want to say somewhere in Maryland, Baltimore, something like that. Anybody understand the bin Laden family. The dad has like about 50 or 60 kids. Bin Laden himself has three wives and maybe several dozen children. And what a way to treat wives and family! They're living in caves in the mountains of Afghanistan.
+It was. Thank you, and that nobody knows. I nobody really knows. Could be even the Osama himself does not know. His family has disowned him. He has a brother. Had a brother. I think it was a brother living here in Florida, and his brother had disowned him. In fact, they closed down their house. I think it's Lauderdale. Closed down their house and boogied back to Saudi Arabia. I don't blame him.
+
+[01:14:57] Art Bell:  
+Oh, really?
+
+[01:14:58] David Hagberg:  
+Yeah. In fact, he had a brother up in I want to say somewhere in Maryland, Baltimore, something like that. Anybody understand the bin Laden family. The dad has like about 50 or 60 kids. Bin Laden himself has three wives and maybe several dozen children. And what a way to treat wives and family! They're living in caves in the mountains of Afghanistan.
 
 [01:15:20] Art Bell:  
 Are we going- Are we going to be able to find them?

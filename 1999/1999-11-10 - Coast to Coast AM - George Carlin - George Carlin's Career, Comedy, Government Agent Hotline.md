@@ -631,7 +631,13 @@ All right. Well, thanks a lot, Art.
 All right. Take care. East of the Rockies, you're on the air. Hi.
 
 [00:55:14] Caller 6:  
-Hello. Hello. Is this the Art Bell show? Show.
+Hello.
+
+[00:55:14] Art Bell:  
+Hello.
+
+[00:55:15] Caller 6:  
+Is this the Art Bell show?
 
 [00:55:17] Art Bell:  
 Yes, it is.
@@ -3229,7 +3235,13 @@ Yeah, he's it's a relatively new shortwave radio station down in Monticello, Mai
 What kind of stuff does he talk about?
 
 [03:26:45] Caller 17:  
-Well, okay, basically what he does is he rents commercial airtime to not only the religious groups and everybody, but he rents a lot of time to people who just want to put on programs. You know, like they have all these shows and things like that. Oh yeah. They have you know basically all kinds of music on there.
+Well, okay, basically what he does is he rents commercial airtime to not only the religious groups and everybody, but he rents a lot of time to people who just want to put on programs. You know, like they have all these shows and things like that.
+
+[03:27:02] Art Bell:  
+Oh yeah.
+
+[03:27:05] Caller 17:  
+They have you know basically all kinds of music on there.
 
 [03:27:07] Art Bell:  
 The problem, you know, what the problem is with commercial shortwave?
@@ -3370,10 +3382,16 @@ All right. Well, then say good night, everybody.
 Good night, the world.
 
 [03:32:43] Art Bell:  
-Good night to the world. Yes. Well done. Thank you. See you later.
+Good night to the world.
+
+[03:32:44] Caller 18:  
+Yes.
+
+[03:32:44] Art Bell:  
+That’s well done. Thank you. See you later.
 
 [03:32:47] Caller 18:  
-Bye.
+Bye, Art.
 
 [03:32:48] Art Bell:  
 All right. Now Peter Davenport in the first hour tomorrow night, with a couple of major heavy pilots, pilots of heavies, I guess I ought to say, and an air traffic controller. It's going to be quite a night. And then of course, it's Ed Dames from the High Desert. Night all.

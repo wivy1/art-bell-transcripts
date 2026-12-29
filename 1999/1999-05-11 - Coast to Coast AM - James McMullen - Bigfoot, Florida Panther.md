@@ -850,10 +850,22 @@ Yeah. Okay. A lot of stores have that.
 And I'm really disturbed about prices getting so far out of sight that people on Social Security, like me, for another six months. How in the world are we going to survive on a little - what little we get?
 
 [00:35:02] Art Bell:  
-Well, again, I would say to you. Now it may well be that I'm out of the loop here, but I don't think so. Inflation rates right now are at all-time lows. Just about at all-time lows. I can remember when we had about a 21% inflation rate for a while. Now that - remember that? Oh, you do. You remember? You remember that?
+Well, again, I would say to you. Now it may well be that I'm out of the loop here, but I don't think so. Inflation rates right now are at all-time lows. Just about at all-time lows. I can remember when we had about a 21% inflation rate for a while. Now that was-
 
-[00:35:25] Caller 14:  
-64\.
+[00:35:20] Caller 14:  
+I remember that.
+
+[00:35:21] Art Bell:  
+Oh, you do. You remember?
+
+[00:35:23] Caller 14:  
+Oh, yes, I-
+
+[00:35:24] Art Bell:  
+You remember that?
+
+[00:35:24] Caller 14:  
+I'm 64.
 
 [00:35:25] Art Bell:  
 Oh, okay. Well, then, sure, of course, you remember that. Now that was inflation compared to what we've got today. Today, in fact, inflation is so damn low that if you have money in the bank, you can't get interest rates worth a damn thing.

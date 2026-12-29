@@ -731,13 +731,25 @@ You think so?
 In 10 years, easily. And not only could we do that, the corporate world could make great profits doing it. I'll give you an example.
 
 [00:50:54] Art Bell:  
-Well, then they ought to do it. I mean, we're almost out of time. Okay.
+Well, then they ought to do it. I mean, we're almost out of time.
 
 [00:50:56] Whitley Strieber:  
+Okay.
+
+[00:50:57] Art Bell:  
+We're almost out-
+
+[00:50:57] Whitley Strieber:  
 They won't do it.
 
 [00:50:58] Art Bell:  
-They won't do it. Why not? Money is money.
+They won't do it?
+
+[00:50:59] Whitley Strieber:  
+No.
+
+[00:51:00] Art Bell:  
+Why not? Money is money.
 
 [00:51:05] Whitley Strieber:  
 Yes, but getting people to try something new is hard. DuPont has done it and had a great success with it.
@@ -1559,7 +1571,13 @@ Okay. Can you tell? Can you tell me in layman's language how a nuclear engine in
 Okay, there are several. I can think of three right off the bat. One is, and I think this is what'll keep us thinking: is you take the most efficient power reactor the Navy has produced.
 
 [01:46:14] Art Bell:  
-Right. All right. Right.
+Right.
+
+[01:46:14] Richard C. Hoagland:  
+All right?
+
+[01:46:15] Art Bell:  
+Right.
 
 [01:46:15] Richard C. Hoagland:  
 And what do power reactors do in a nuclear submarine? They don't propel the ship, the boat, directly.
@@ -2102,7 +2120,7 @@ Several hundred foot wide doors now in Monuments. This is like almost 20 years a
 No, I see it. I see it clearly.
 
 [02:18:43] Richard C. Hoagland:  
-I said that these buttresses may have been not just, you know, things to keep the pyramid up, like a buttress is supposed to, like the Cathedral of Notre Dame. The buttresses are basically part of the architectural form to keep the cathedral from collapsing.
+I said that these buttresses may have been not just, you know, things to keep the pyramid up, like a buttress is supposed to, like the Cathedral of Notre Dame. The buttresses are basically part of the architectural form to keep the cathedral from collapsing, right?
 
 [02:18:58] Art Bell:  
 Right. Sure.
@@ -3302,7 +3320,7 @@ My question is, I want to switch lanes a little bit. Go back to the nuclear reac
 Okay. Sure.
 
 [03:37:07] Caller 5 (Thomas):  
-There are two loops. There's a primary loop and there's a secondary loop, and they're separate from each other. The primary is pressurized, and the secondary is not. How is the secondary loop going to react under low gravity or even no gravity?
+There are two- there are two loops. There's a primary loop and there's a secondary loop, and they're separate from each other. The primary is pressurized, and the secondary is not. How is the secondary loop going to react under low gravity or even no gravity?
 
 [03:37:26] Richard C. Hoagland:  
 Probably not. Not a real change. In other words, it's in the engineering, it's in the materials, it's in the coolant selection of the materials and the coolant. There's a lot of coolants that have been used in nuclear reactors in space, and over the last 20, 30 years by the Russians, the Topaz reactors. We had a couple of reactors that the DOD put into orbit for reconnaissance satellites. The Russians use them for radar reconnaissance. So it's not as if this is a brand new idea. It's just a brand new idea to do it big time with NASA to take civilians to Mars.

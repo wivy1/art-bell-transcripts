@@ -49,10 +49,10 @@ Well, I'm just telling you. I've been trying to get through to you because when 
 Well, I appreciate your concern for my little Philippine cat, but what about?
 
 [00:16:02] Caller 2 (Billy):  
-I love cats.
+Oh, I cried. I love cats.
 
 [00:16:03] Art Bell:  
-What? Yeah, but how about myself and my wife, and then all those Filipinos who live there?
+What? What? Yeah, but how about myself and my wife, and then all those Filipinos who live there?
 
 [00:16:08] Caller 2 (Billy):  
 You must get your kittens out of there, and anybody else that is close to you, because it maybe not that might won't kill them. I didn't think it would kill you, but you would be cut off from everything. And here you're having this new little baby. I tell you, I paced the floor that night. We told about the kitty's not crying. I said, "How am I going to get through to him? He's got to get out the of the Philippines.

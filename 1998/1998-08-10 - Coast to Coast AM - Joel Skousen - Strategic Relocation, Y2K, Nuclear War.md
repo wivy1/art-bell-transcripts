@@ -998,7 +998,13 @@ Okay, all right. Wildcard line, you're on the air.
 Hello.
 
 [01:20:36] Art Bell:  
-Hi. Hi. Joel Skousen is here. I'm Art Bell. You're on the air.
+Hi.
+
+[01:20:36] Caller 5:  
+Hi.
+
+[01:20:36] Art Bell:  
+Joel Skousen is here. I'm Art Bell. You're on the air.
 
 [01:20:39] Caller 5:  
 Hi. I wanted to make a comment about Mr. Skousen's scenario.

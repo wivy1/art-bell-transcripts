@@ -415,7 +415,13 @@ Yeah, well, and I'm, and I guess what I mean is if it were all put into the imme
 Uh huh. When the accident happened, I was in the Philippines, living in Manila, and we were really afraid that it was coming our way. However, it really didn't. Interestingly, the prevailing winds apparently always carry it, just like your airplane that went to Japan. The shortest route goes up near Alaska and then on down toward the American Northwest and the American Southwest. Even where I am here in the desert, yeah, it's a nice little. I mean, if you look at the maps of the distribution, the way it occurs, we're talking about airborne here. It does come here, right?
 
 [00:47:40] Andrew Karam:  
-Yes. Yeah, and like I said, we did measure it in the air here in New York City. The EPA had a website where they were displaying the results of air and rainwater samples for a couple months after the accident. But it was, and I know I keep on saying the same thing. There's a difference between what we can detect and what will actually cause harm.
+Yes.
+
+[00:47:41] Art Bell:  
+Hmm.
+
+[00:47:41] Andrew Karam:  
+Yeah, and like I said, we did measure it in the air here in New York City. The EPA had a website where they were displaying the results of air and rainwater samples for a couple months after the accident. But it was, and I know I keep on saying the same thing. There's a difference between what we can detect and what will actually cause harm.
 
 [00:48:01] Art Bell:  
 Right.
@@ -667,10 +673,16 @@ Okay,
 Don't worry.
 
 [01:09:31] Andrew Karam:  
-Yeah, let me first talk from just the standpoint of the engineering that goes into the casks and the radiation dose rates and all of that. And with some of this, I can give maybe a little bit more information because my doctoral advisor did some of the testing on these casks, including simulating terrorist attacks on them. And the casks themselves are pretty well designed. There's a really neat video if you go online. If you just do a Google search for something, I think it's nuclear waste cask and train. You find a really neat video of a locomotive, rocket powered, being shot into one of these fuel canisters.
+Yeah, let me first talk from just the standpoint of the engineering that goes into the casks and the radiation dose rates and all of that. And with some of this, I can give maybe a little bit more information because my doctoral advisor did some of the testing on these casks, including simulating terrorist attacks on them. And the casks themselves are pretty well designed. There's a really neat video if you go online. If you just do a Google search for something, I think it's nuclear waste cask and train. You find a really neat video of a locomotive, rocket powered, being shot into one of these spent fuel canisters. And-
 
 [01:10:11] Art Bell:  
-I remember that. Yeah, I remember it.
+I remember that.
+
+[01:10:12] Andrew Karam:  
+Yeah, you see-
+
+[01:10:12] Art Bell:  
+I remember it. Yes.
 
 [01:10:13] Andrew Karam:  
 You see the canister go flying off, and the locomotive, the front end of that's pretty beat up, and the canister is kind of mildly dinged. Well, actually a little bit more than mildly, but it's intact. You know, they're designed to withstand an awful lot. You know, they're not going to withstand everything, but they can withstand most of the reasonable things that we expect them to see and an awful lot of unreasonable things.
@@ -1792,8 +1804,11 @@ Yeah, the scary stuff, doctor.
 [02:24:37] Andrew Karam:  
 Oh, I understand that completely. And yeah, the analogy that I use sometimes is it's not unlike my son's room to pick on them again. That my the room does not pose an immediate risk to my health, but I'm not sure if I would want to spend the rest of my life there unless some cleanup were done.
 
-[02:24:56] Art Bell:  
-Thank you. Okay, well, thank you very much for the call, and please do call us again. Let's go to Ohio and Jim.
+[02:24:55] Caller 16 (Clark):  
+Well, thank you.
+
+[02:24:55] Art Bell:  
+Yes. Okay, well, thank you very much for the call, and please do call us again. Let's go to Ohio and Jim.
 
 [02:25:03] Caller 17 (Jim):  
 Hey, Art Bell. I've heard so much about you over the years, and how you doing, Andy?
@@ -1817,10 +1832,10 @@ Now, believe it or not, they built a nuclear airplane back in the '60s.
 Is it car?
 
 [02:25:53] Andrew Karam:  
-Oh, yeah, but well, okay. So I guess I'm generalizing again, figuring if it's up in the air and flying that it counts. But they did have a flying nuclear-powered aircraft in the '60s, and the problem was it had just put out too much radiation. And the reason for that is because you got the weight constraints. If you are going to make something that puts out enough power, but is light enough to get up into the air. You got to do away with a lot of the shielding and the other support systems that keep the outside or the rest of the world safe. And they couldn't figure out how to do that. Yeah, but
+Oh, yeah, but well, okay. So I guess I'm generalizing again, figuring if it's up in the air and flying that it counts. But they did have a flying nuclear-powered aircraft in the '60s, and the problem was it had just put out too much radiation. And the reason for that is because you got the weight constraints. If you are going to make something that puts out enough power, but is light enough to get up into the air. You got to do away with a lot of the shielding and the other support systems that keep the outside or the rest of the world safe. And they couldn't figure out how to do that. But don't-
 
 [02:26:27] Art Bell:  
-Isn't it you know distributed into the air and sort of melts into the air, right?
+Yeah, but isn't it, you know, distributed into the air and sort of melts into the air, right?
 
 [02:26:33] Andrew Karam:  
 Well, but you're still kind of spewing fallout where you go. And if you're high enough up in the air, yeah, you're right. The radiation itself, the direct radiation would dissipate to the point where it would not be a threat to anybody. But it's the radioactive waste, and then you also, if you're getting trying to pare the weight to a minimum, then you're also cutting out some of the safety systems. So it's one of those things where technically it can work, and to extrapolate that down to a car, it's possible, but right now it's just not all that good a way to go. In the future, we can only hope.

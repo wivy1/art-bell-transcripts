@@ -1405,7 +1405,7 @@ No, but then I can't drive while I'm on it either.
 Ah, well, that's a that's interesting. Thank you very much. All right. So Mexico City is going to have an earth event. Now that could be any sort of very large event, but it says it's going to be very soon. I kind of like having internet as I go, and for a number of reasons, I've got a little camera mounted in the RV, and I let it send pictures back to a special website, and we have a lot of fun with that. So I kind of like it in motion. And so the packet services, for example, on T-Mobile that I use work very well. But there are there you know a lot of changes coming in the mobile industry, and broadband is getting faster and faster and faster. Wildcard line, you're on the air. Hello.
 
 [01:31:10] Caller 19:  
-That me?
+That me, Art?
 
 [01:31:10] Art Bell:  
 That would be you. Yes.
@@ -1825,7 +1825,19 @@ Hey, Art, how are you doing tonight?
 Ah, just great.
 
 [01:51:29] Caller 26 (Norton):  
-Great. I'm Norton from Michigan. Yes. My prophecy is June 1st, the year 2005. China will become very interested in Iraq, and we will still be pseudo occupying the nation, and it's not going to bode well with the United States.
+Great. I'm Norton from Michigan, and-
+
+[01:51:31] Art Bell:  
+Yes.
+
+[01:51:32] Caller 26 (Norton):  
+My prophecy is June 1st-
+
+[01:51:35] Art Bell:  
+Mm-hmm.
+
+[01:51:36] Caller 26 (Norton):  
+The year 2005. China will become very interested in Iraq, and we will still be pseudo occupying the nation, and it's not going to bode well with the United States.
 
 [01:51:49] Art Bell:  
 Well, what are you suggesting that China will want to supplant our presence in Iraq, or what?

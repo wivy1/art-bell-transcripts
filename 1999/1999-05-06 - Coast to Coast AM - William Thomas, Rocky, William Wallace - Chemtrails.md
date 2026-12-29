@@ -646,7 +646,13 @@ Sure.
 There is some recent scientific discussion with regard to contrails, just regular old contrails, turning into weather events. In other words, actually beginning to form, I don't know, cumulus clouds or whatever kind of clouds they are that then turn into cloud banks. Are you aware of that?
 
 [01:02:38] Rocky:  
-I'm not aware of it, but with air traffic and the way you know, when we're in the air, we get routed along with other air traffic by controllers. Although we do get certain blocks of airspace for ourselves, and everybody's routed along kind of invisible highways in the sky, and that's a reason for a lot of the crosshatching. The intersections that are seen are simply aircraft flying from one place to another, and they go over the same waypoint or nav beacon on the ground.
+I'm not aware of it, but with air traffic and the way you know, when we're in the air, we get routed along with other air traffic by controllers. Although we do get certain blocks of airspace for ourselves, and everybody's routed along kind of invisible highways in the sky, and that's-
+
+[01:02:54] Art Bell:  
+Right.
+
+[01:02:54] Rocky:  
+a reason for a lot of the crosshatching. The intersections that are seen are simply aircraft flying from one place to another, and they go over the same waypoint or nav beacon on the ground.
 
 [01:03:06] Art Bell:  
 So you haven't heard any discussion of even regular contrails turning into cloud banks?
@@ -1814,7 +1820,13 @@ I'll give three quick answers. One, as we've noted, the U.S. government has been
 Sure does.
 
 [02:48:33] William Thomas:  
-Military commanders, as I note in my revised April edition of my Y2K book, are extremely concerned, and frankly, no one knows what will happen. But if you are in the military in a command situation, you do know this: that on January 1st next year, if you press a button on your communications, navigation, or weapon systems, you do not know if those systems will work as intended. Perhaps these flights are being intensified, and the spraying is being intensified to beat the clock, so to speak. What if the U.S. government was so concerned about a possible uprising? We're talking an armed uprising of some very nervous people in the United States. We know there are plans afoot for martial law. We know there are Urban Warrior exercises with the military in major cities across America right now have been going on. What if the government decided that one way to literally cool this whole thing out was to make people sick enough and confused enough that they would not be able to resist anyone coming to disarm them? They would not be able to take their protest, if you like, or their alarm, for that matter, to the streets. A wild speculation, perhaps. Except in my investigations, Art, I have run into FEMA on a couple of occasions in connection with, let's say, shadowy figures that keep turning up around some of the more major incidents, Oakville, Washington, for one, and other incidents.
+Military commanders, as I note in my revised April edition of my Y2K book, are extremely concerned, and frankly, no one knows what will happen. But if you are in the military in a command situation, you do know this: that on January 1st next year, if you press a button on your communications, navigation, or weapon systems, you do not know if those systems will work as intended. Perhaps these flights are being intensified, and the spraying is being intensified to beat the clock, so to speak. What if the U.S. government was so concerned about a possible uprising? We're talking an armed uprising of some very nervous people in the United States. We know there are plans afoot for martial law. We know there are Urban Warrior exercises with the military in major cities across America right now-
+
+[02:49:32] Art Bell:  
+That's correct.
+
+[02:49:32] William Thomas:  
+have been going on. What if the government decided that one way to literally cool this whole thing out was to make people sick enough and confused enough that they would not be able to resist anyone coming to disarm them? They would not be able to take their protest, if you like, or their alarm, for that matter, to the streets. A wild speculation, perhaps. Except in my investigations, Art, I have run into FEMA on a couple of occasions in connection with, let's say, shadowy figures that keep turning up around some of the more major incidents, Oakville, Washington, for one, and other incidents.
 
 [02:50:16] Art Bell:  
 And the only problem with all this is that they should be preparing for that. I mean, awful as that may sound, it is, after all, our government's job to preserve order in a situation that might get out of control. I mean, that is their job. And if Y2K potentially - nobody knows what's really going to happen, it seems like - but if something did happen, they would be derelict of duty if they didn't have a plan in place to keep order, wouldn't they?

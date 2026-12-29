@@ -68,7 +68,13 @@ I was. I was walking around. I was- I actually went outside and I was walking ar
 I don't know. What do you? All right. What do you think the intent was of what was done to you? What? Why? Any idea? Guess.
 
 [00:14:40] Caller 1 (Mary):  
-Well, what I understand is that I could tell he - I'll just call it a he - had never experienced the human physical body before. He seemed somewhat maybe more dimensional. Maybe that's why he hadn't. He just seemed so amazed with petting the dog and petting the cat.
+Well, what I understand is that I could tell he - I'll just call it a he - had never experienced the human physical body before. He seemed somewhat maybe more dimensional. Maybe that's why he hadn't. He just seemed so amazed with-
+
+[00:15:03] Art Bell:  
+So at the time that-
+
+[00:15:04] Caller 1 (Mary):  
+Petting the dog and petting the cat and-
 
 [00:15:07] Art Bell:  
 Got it. At the time that he was in you, so to speak, or meshed with you, not only was he detecting you, but you were detecting his feelings as well.
@@ -893,13 +899,19 @@ Well, there was a situation that was going on at that time in South Korea that m
 Right.
 
 [00:58:37] Caller 8:  
-And I was involved with a particular group of people that was involved in various investigations. Long story short, was that this gentleman who had contacted me very secretly had informed me that there were individuals on the base at the time that felt that my knowledge of certain things was injurious to them and that I was in danger. He informed me that the U.S. government was not going to allow anything to happen to me because I had a red file on me. That's the first time that I ever had access to that kind of information. What he did to confirm and verify that he was valid, there were things that he told me in a two-hour secret meeting that occurred within the livelihoods and the life of my family members that only could have been known by just family members. It's almost as if there was a taping device in the house or on the phone.
+And I was involved with a particular group of people that was involved in various investigations. Long story short, was that this gentleman who had contacted me very secretly had informed me that there were individuals on the base at the time that felt that my knowledge of certain things was injurious to them and that I was in danger. He informed me that the U.S. government was not going to allow anything to happen to me because I had a red file on me. That's the first time that I ever had access to that kind of information. What he did to confirm and verify that he was valid, there were things that he told me in a two-hour secret meeting that occurred within the livelihoods and the life of my family members that only could have been known by just family members. It's almost as if there was a taping device in the house or on the phone, in regard-
 
 [00:59:57] Art Bell:  
 They knew things.
 
 [00:59:59] Caller 8:  
-Oh, very, very, very.
+Oh.
+
+[00:59:59] Art Bell:  
+Yeah.
+
+[00:59:59] Caller 8:  
+Very, very, very.
 
 [01:00:01] Art Bell:  
 Okay, we don't have a lot of time, so you got to get a bottom line for it.
@@ -1547,10 +1559,10 @@ Well, I think it would be a fantastic topic for a program. If you could get, I c
 I understand.
 
 [01:33:26] Caller 13 (Bill):  
-They hear me, and they laugh at me, and they say you're crazy.
+They hear me, and they laugh at me, and they say you're crazy, you're out of your mind.
 
 [01:33:28] Art Bell:  
-No, no, no, no, no, no. You've found somebody who believes you. I do, sir. I'm fascinated with the whole field. I am looking for somebody. I tried to pursue people who might have followed up on George Meek's work. There is a number of people who are building electronics to duplicate what Meeks did and try to continue the experiment. Oh no, I believe you, sir.
+No, no, no, no, no, no, no. You've found somebody who believes you. I do, sir. I'm fascinated with the whole field. I am looking for somebody. I tried to pursue people who might have followed up on George Meek's work. There is a number of people who are building electronics to duplicate what Meeks did and try to continue the experiment. Oh no, I believe you, sir.
 
 [01:33:56] Caller 13 (Bill):  
 I appreciate that.

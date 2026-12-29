@@ -826,7 +826,19 @@ Building like objects. What sort of building like objects?
 Well, I haven't seen that picture myself, but that was the description that the Tom Van Flandern gave me. You yes, and you know, I couldn't pin him down any more than that. I don't think he's you know given. Obviously, he's not given to hyperbole, so last person to be. So you know, that's as far as we could make it. But he feels as I do that this greatly enhances the likelihood that it's artificially constructed, meaning that it was actually built by somebody.
 
 [00:52:07] Art Bell:  
-By somebody or by us? I mean, I mean, I don't know. By us? Well, all right. I'm just jumping ahead a little bit. There are a lot of people who think that we are Martians.
+By somebody or by us? I mean, I mean, I, I-
+
+[00:52:14] Michael C. Luckman:  
+I don't know about "by us."
+
+[00:52:14] Art Bell:  
+I'm, I'm just- Well, all right. I'm just jumping ahead a little bit.
+
+[00:52:17] Michael C. Luckman:  
+Yeah.
+
+[00:52:17] Art Bell:  
+There are a lot of people who think that we are Martians.
 
 [00:52:22] Michael C. Luckman:  
 Yes.
@@ -1252,7 +1264,7 @@ But then I mean, then again, Art, you know we have the you know the SETI project
 You know what? You know what? Actually, they sent one signal. SETI sent one signal from Arecibo, Michael, and then they've never sent one since. And one of the reasons they've never sent one is the same reason I just cited to you that many scientists have said it might not be a really bright idea to put a beacon out there and say here we are, you know.
 
 [01:19:03] Michael C. Luckman:  
-Well, this is what I feel. I feel like you that we're in very rough shape environmentally, and with the terrorist situation, which I don't think is going to go away at all. I mean, the government tells us that this will not end in our lifetime. That this war will not end in our lifetime. And I think, in fact, as unpleasant as it is, that we may, in fact, be living in you know what in the New Testament is referred to as the end times, I hate to say it, say that, but I think that that might be.
+Well, this is what I feel. I feel like you that we're in very rough shape environmentally, and with the terrorist situation, which I don't think is going to go away at all. I mean, the government tells us that this will not end in our lifetime. That this war will not end in our lifetime. And I think, in fact, as unpleasant as it is, that we may, in fact, be living in you know what in the New Testament is referred to as the end times, I hate to say it, say that, but I think that that might be the case.
 
 [01:19:33] Art Bell:  
 No, you can say that.
@@ -2213,7 +2225,7 @@ No, fax is bad.
 You're not accepting snail mail either, are you?
 
 [02:22:01] Art Bell:  
-Not at the moment. But if you can get somebody with a scanner, get it scanned, and just fire it over.
+Not at the moment. But if you can get somebody with a scanner, get it scanned, and just fire it over. I'd love to see it.
 
 [02:22:06] Caller 12:  
 Okay, I'll see what I can do. And something else I want to get you. When you start accepting snail mail,

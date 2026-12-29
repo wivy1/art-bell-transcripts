@@ -1832,10 +1832,10 @@ Okay, now one other little gun before I go there. The famous shot of the Apollo 
 Actually, that is not true. When I looked at the Apollo 14 photography, which Ken provided me, was first generation, and it's very important that we compare apples with apples and oranges. And I wanted to look at this pristine, you know, film and photography, which had been kept in a vault for 30 years. One of the key things that I looked at was the close-ups under the descent engine bell of the blast effect on the lunar surface from the descent of Apollo 14, because obviously, as with James, I have been questioning every single facet of the lunar program, looking for inconsistencies, looking for where NASA is not telling us the truth, looking for ways in which I could calibrate or test this model that there's things on the moon they don't want us know we're there. And one of the things I found out with the close-ups that I had never had access to before was a radial striation pattern on a relatively hard pan surface, where the descent engine, as it came down, it blasted out radially very light stuff, and in fact you can see wind streaks radially extending out from the engine bell. But you do not see the crater. He's absolutely right. Now, why don't you see a crater? The answer has to do with the consistency of the lunar surface in opposition to the models of the lunar surface before we got there. In other words, it's very interesting to argue theory over fact.
 
 [01:58:26] Art Bell:  
-They thought we might sink into lunar dust. That was
+They thought we might sink into lunar dust and just disappear.
 
 [01:58:28] Richard C. Hoagland:  
-Tommy Cole's idea. But even the more benign models said there would maybe a fluffy layer, and that the descent engine coming down in a vacuum should basically scoop out a crater. Well, what you got to understand is that in a vacuum, where you don't have a constraining atmosphere like on Earth, a rocket exhaust is not a pencil beam of fire coming out in a directed blast. It in fact is a sphere. As soon as that exhaust gas leaves the engine bell, it expands as a sphere in all direction. So the pressure per square inch on the ground is relatively small compared to the same test carried out in an atmosphere here on Earth.
+That was Tommy Gold's idea. But even the more benign models said there would maybe a fluffy layer, and that the descent engine coming down in a vacuum should basically scoop out a crater. Well, what you got to understand is that in a vacuum, where you don't have a constraining atmosphere like on Earth, a rocket exhaust is not a pencil beam of fire coming out in a directed blast. It in fact is a sphere. As soon as that exhaust gas leaves the engine bell, it expands as a sphere in all direction. So the pressure per square inch on the ground is relatively small compared to the same test carried out in an atmosphere here on Earth.
 
 [01:59:14] James Collier:  
 Yeah, but 10,000 pounds of down thrust. I don't care what you're telling me. It was only a foot or so off the ground. And the famous picture that anybody can go to their book and look at shows you no striations at all.
@@ -2258,16 +2258,31 @@ No, if the belts were not there, the belts would not be there. In other words, i
 No, no, the belts create the protection. They get trapped in it just by virtue of they exist. Well, they're coming through the universe and getting trapped in the radiation, the magnetic field of the Earth.
 
 [02:22:06] Richard C. Hoagland:  
-Well, but I don't understand. They're also
+Well, but I don't understand your point.
 
 [02:22:07] James Collier:  
-Going through on the moon too. Same group. Because when you go to the moon and you're walking around on the moon and there's no belt to protect you, you're getting direct radiation.
+They're also going through on the moon too.
+
+[02:22:09] Richard C. Hoagland:  
+But what's the point?
+
+[02:22:10] James Collier:  
+The same group. Because when you go to the moon and you're walking around on the moon and there's no belt to protect you,
+
+[02:22:15] Richard C. Hoagland:  
+No, there was-
+
+[02:22:16] James Collier:  
+You're getting direct radiation.
 
 [02:22:17] Richard C. Hoagland:  
 By the time you get to the moon, the Van Allen belts no longer exist.
 
 [02:22:21] James Collier:  
-I know, but the radiation from the sun is still there, as on with Mars and all the other planets. The background radiation, particle radiation from the sun, is non-existent.
+I know, but the radiation from the sun is still there, as on with Mars and all the other planets.
+
+[02:22:26] Richard C. Hoagland:  
+The background radiation, particle radiation from the sun, is non-existent.
 
 [02:22:30] Art Bell:  
 There might be risk, I suppose, from a flare.
@@ -2455,7 +2470,7 @@ Because there's atmosphere.
 No, it's because of the size of molecules interacting with wavelengths of light. Are you telling me that blue light coming through that window is because there was a film of particulate matter from the craft floating around in the cabin creating a haze that did blue scattering just like an atmosphere on the window?
 
 [02:38:42] James Collier:  
-All right, I'll give you that. Now, I videotaped the LEM in both Houston and the LEM in Washington. When you see it, you will see that the hatch on the ceiling of the LEM opens downward into the LEM. That's the one that lands on the moon, and it's there's a rim around it. It's one inch.
+All right, I'll give you that. Now, I went to- I videotaped the LEM in both Houston and the LEM in Washington. When you see it, you will see that the hatch on the ceiling of the LEM opens downward into the LEM. That's the one that lands on the moon, and it's there's a rim around it. It's one inch.
 
 [02:39:07] Richard C. Hoagland:  
 This is above the ascent engine.
@@ -2792,7 +2807,7 @@ Yeah, but
 Before I open my mouth about the lunar artifacts at Ohio State University, I spent four years.
 
 [03:00:09] James Collier:  
-I'll tell. All right, I'll tell you somebody. The guy's name is Bill Kaysing. He's an ex-Rocketdyne technical writer who did the jet propulsion stuff for Rocketdyne. Who built the jet propulsion?
+I'll tell. All right, I'll tell you somebody. The guy's name is Bill Kaysing. He's a Rocketdyne- he's an ex-Rocketdyne technical writer who did the jet propulsion stuff for Rocketdyne, who built the jet propulsion.
 
 [03:00:22] Richard C. Hoagland:  
 Now is this the guy that wrote the book? We never went to the moon.

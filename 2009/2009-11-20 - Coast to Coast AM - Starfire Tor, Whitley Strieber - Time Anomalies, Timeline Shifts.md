@@ -399,12 +399,24 @@ This is in Southern California.
 In Southern California.
 
 [01:06:56] Starfire Tor:  
-Right. Right.
+Right. Right. And-
 
-[01:06:56] Art Bell:  
-A lot of Circuit Cities disappeared in recent years. You know, they went. Well, they went under. Circuit City went under.
+[01:06:57] Art Bell:  
+A lot of Circuit Cities disappeared in recent years. You know, they went-
 
-[01:07:04] Starfire Tor:  
+[01:07:02] Starfire Tor:  
+Well-
+
+[01:07:03] Art Bell:  
+They went under.
+
+[01:07:03] Starfire Tor:  
+Circuit City went under.
+
+[01:07:04] Art Bell:  
+But, um, back then, no.
+
+[01:07:05] Starfire Tor:  
 I know.
 
 [01:07:05] Art Bell:  

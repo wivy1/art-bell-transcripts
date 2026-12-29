@@ -836,10 +836,22 @@ Take a city like New York, for example. If the authorities had 12 hours' warning
 There isn't our official position, but I have a look at the Israelis. Have a look at the Europeans during World War II. Took precautions, and the Israelis, when this new thing was going to come up with Hussein, they were there looking at their safe rooms, checking their gas masks, and they were ready to hunker down. They weren't ready to flee.
 
 [00:56:31] Art Bell:  
-You are quite right. I saw it on CNN. They all had gas masks. They appeared ready. They were huddled in rooms. They knew what to do. The worst thing you can do,
+You are quite right. I saw it on CNN. They all had gas masks.
+
+[00:56:36] Ted Wright:  
+Right.
+
+[00:56:36] Art Bell:  
+They appeared ready. They were huddled in rooms.
+
+[00:56:40] Ted Wright:  
+Right.
+
+[00:56:40] Art Bell:  
+They knew what to do. We don't. We sure don't.
 
 [00:56:42] Ted Wright:  
-If there is a nuclear or a chemical attack or any accident, the worst thing you can do is flee. You have to prepare safe rooms in our own houses, and we have to be educated as to how to do it. It's not that difficult.
+The worst thing you can do, Art, if there is a nuclear or a chemical attack or any accident, the worst thing you can do is flee. You have to prepare safe rooms in our own houses, and we have to be educated as to how to do it. It's not that difficult.
 
 [00:56:57] Art Bell:  
 All right. What would you recommend?
@@ -2036,10 +2048,10 @@ I would too. I just I'm amazed by the system.
 Thank you very much, Art. It's been a pleasure.
 
 [02:09:02] Art Bell:  
-Thank you very much.
+Thank you very much, Ted.
 
-[02:09:02] Ted Wright:  
-It helpful.
+[02:09:04] Ted Wright:  
+I hope I've been helpful.
 
 [02:09:04] Art Bell:  
 You certainly have. Take care, my friend. That's Ted Wright, who wrote Wright's Complete Disaster Survival Manual. FEMA recommended reading material. It's written for the average guy or gal, and so if survival is on your mind, you might want to call and get a copy. It's $17.95 delivered to you. I understand it is written for the average guy or gal. That would be us, right? So, what are you? A survivor? Are you going to go out and open your arms and say, "Take me"? I don't want to be around anymore. If you're a survivor, this is a book you'd want to read. This is Coast to Coast AM.

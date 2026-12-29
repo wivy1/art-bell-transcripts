@@ -86,10 +86,10 @@ Well said. I agree with you. Most times, Nightline has been one of the better br
 Yep.
 
 [00:08:44] Art Bell:  
-But the Roswell myth.
+But the Roswell myth. Well.
 
 [00:08:46] John Kirby:  
-Well. Well, you know, the only time we'll know the Roswell event really happened and the craft was extraterrestrial is when you find a piece of debris that's undoubtedly not from Earth, and you can trace the pedigree back to the Roswell case, and you can that's one way to say I've got a piece of debris that can be actually verified.
+Well, you know, the only time we'll know the Roswell event really happened and the craft was extraterrestrial is when you find a piece of debris that's undoubtedly not from Earth, and you can trace the pedigree back to the Roswell case, and you can that's one way to say I've got a piece of debris that can be actually verified.
 
 [00:09:05] Art Bell:  
 All right, well, all the evidence is anecdotal. Well, now at Roswell, I don't know whether you're aware of it, but there was a presentation by Paul Davids and company with regard to a piece of claimed wreckage from Roswell, and they claim to have reports showing. And by the way, there's a lot of confusion. These are not what are affectionately known as Art's Parts. You know the stuff I have.
@@ -2546,7 +2546,13 @@ A lot of people believe that it can actually be used. Well, what they do is they
 They're going to actually heat it and blow a hole in it.
 
 [02:52:29] Caller 22:  
-That's one of the theories that that possibly could happen. Well, they're going to try to do that. Yeah. Well, that's how it works. But the theory with punching a hole through it hasn't actually been proven. But it's all based on Nikola Tesla's work. The main the scariest part is the fact that. They believe that certain frequencies can actually be used in warfare in order to
+That's one of the theories that that possibly could happen.
+
+[02:52:36] Art Bell:  
+Well, they're going to try to do that.
+
+[02:52:37] Caller 22:  
+Yeah. Well, that's how it works. But the theory with punching a hole through it hasn't actually been proven. But it's all based on Nikola Tesla's work. The main the scariest part is the fact that. They believe that certain frequencies can actually be used in warfare in order to
 
 [02:53:01] Art Bell:  
 That's correct

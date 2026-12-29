@@ -671,7 +671,13 @@ Right, but there's so many. I mean, there's so much evidence. So much evidence. 
 Meier.
 
 [00:32:29] Caller 7:  
-Yes. Yeah. I mean, the evidence that's out there.
+Yes.
+
+[00:32:29] Art Bell:  
+Yeah.
+
+[00:32:30] Caller 7:  
+I mean, the evidence that's out there.
 
 [00:32:32] Art Bell:  
 I know, but there are also people. There's also people out there who think the Meier case is a big hoax.

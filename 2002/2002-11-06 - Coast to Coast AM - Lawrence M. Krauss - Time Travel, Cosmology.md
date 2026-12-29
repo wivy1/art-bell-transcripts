@@ -17,7 +17,13 @@ Check out some of their harmony. I mean, it's unbelievable, and their octave cha
 Good morning, everybody. About to launch into unscreened open lines coming up next. You'll stay right where you are. Anything goes as usual.
 
 [00:23:53] Art Bell:  
-Into the night we now go. First-time caller line, you're on the air. Hello there. Hello. Yes, hello.
+Into the night we now go. First-time caller line, you're on the air. Hello there. Hello.
+
+[00:23:59] Caller 1:  
+Hello.
+
+[00:24:00] Art Bell:  
+Yes, hello.
 
 [00:24:01] Caller 1:  
 Yes, I wanted to comment on the thing you said earlier about the chips being implanted into people.
@@ -533,7 +539,13 @@ At any rate, you're not in imminent danger of turning into a French fry.
 If you hear me scream and run away, I don't think so.
 
 [00:49:35] Art Bell:  
-All right, good. Well, then it'll give you a nice, relaxed atmosphere to sit there and just sort of tell us everything you know. Yes. All right, Professor. It's rare indeed and an honor to get somebody on the air with your kind of credentials, and so I've got a lot of very interesting questions for you. Beginning with time. For me personally, time travel has always been probably I don't know the most intriguing thing I could even consider doing. In if I had anything I named that I wanted to do before my life ended, traveling in time definitely would be up there at the head of the list.
+All right, good. Well, then it'll give you a nice, relaxed atmosphere to sit there and just sort of tell us everything you know in -
+
+[00:49:42] Lawrence M. Krauss:  
+Yes.
+
+[00:49:42] Art Bell:  
+Mm-hmm. All right, Professor. It's rare indeed and an honor to get somebody on the air with your kind of credentials, and so I've got a lot of very interesting questions for you. Beginning with time. For me personally, time travel has always been probably I don't know the most intriguing thing I could even consider doing. In if I had anything I named that I wanted to do before my life ended, traveling in time definitely would be up there at the head of the list.
 
 [00:50:14] Lawrence M. Krauss:  
 Sure. Well, you're not alone. I think everyone would love to go back in time and either correct the errors of their youth or relive them, depending on their mood.
@@ -1556,10 +1568,19 @@ I'm calling from London in the UK. I've called. My name's Jeff. I called before.
 Okay, Jeff, welcome.
 
 [02:26:02] Caller 7 (Jeff):  
-Okay, thank you. Right. Yeah, I had some questions for Professor Krauss.
+Okay, thank you.
+
+[02:26:03] Lawrence M. Krauss:  
+Right.
+
+[02:26:04] Caller 7 (Jeff):  
+Yeah, I had some questions for Professor Krauss.
 
 [02:26:06] Art Bell:  
 Yes.
+
+[02:26:06] Lawrence M. Krauss:  
+Sure.
 
 [02:26:07] Caller 7 (Jeff):  
 Okay. First of all, the idea of life transporting around not so much intergalactically but within our galaxy has actually been proposed by Marshall T. Savage. He reckons it could be done with about 1,000 years. Well, maybe yes, maybe no. But I certainly believe that we could travel to somewhere like Alpha Centauri fairly quickly because it would only take us about a year to reach light speed if we accelerated at 1g.

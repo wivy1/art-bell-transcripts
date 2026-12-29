@@ -440,10 +440,22 @@ It's just it was just it's been a random thought with me for a while now that if
 That's right.
 
 [00:50:12] Art Bell:  
-And if we had even a small percentage of them, participating. Unfortunately,
+And if we had even a small percentage of them-
 
-[00:50:17] Jim Fregia:  
-Go back in our society, most people don't remember because our society doesn't value them. Everybody dreams. Everybody dreams every night.
+[00:50:15] Jim Fregia:  
+Well-
+
+[00:50:15] Art Bell:  
+Participating, we-
+
+[00:50:16] Jim Fregia:  
+Unfortunately-
+
+[00:50:17] Art Bell:  
+Go ahead.
+
+[00:50:18] Jim Fregia:  
+In our society, most people don't remember because our society doesn't value them. Everybody dreams. Everybody dreams every night.
 
 [00:50:27] Art Bell:  
 Well, tell me why we should value them. Tell me why you're convinced this is not some simple random firing of the synapses as our body recharges.

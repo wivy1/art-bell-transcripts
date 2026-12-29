@@ -1250,7 +1250,13 @@ Do the wild thing at 775-727-1295.
 We don't allow last names on the show, so I'm going to bleep that out, and we're going to start fresh. Your name is Richard, right?
 
 [02:29:38] Caller 10 (Richard):  
-Yes. Okay. You had talked earlier in the show about being able to remote view into someone, and there's been cases of persons that have gone and had sexual conduct or experience with their spouses or other persons. And my question is this: Would it be safe to assume that some there's been purported cases of persons that have been assaulted by entities. Would it be safe to assume that maybe it was other persons that were remote viewing into these women? Are you familiar with those cases? I think you are, Mr. Bell.
+Yes.
+
+[02:29:39] Art Bell:  
+And-
+
+[02:29:39] Caller 10 (Richard):  
+Okay. You had talked earlier in the show about being able to remote view into someone, and there's been cases of persons that have gone and had sexual conduct or experience with their spouses or other persons. And my question is this: Would it be safe to assume that some there's been purported cases of persons that have been assaulted by entities. Would it be safe to assume that maybe it was other persons that were remote viewing into these women? Are you familiar with those cases? I think you are, Mr. Bell.
 
 [02:30:14] Russell Targ:  
 Well, I'm not in detail. I'm familiar with the idea. That is, there's certainly a big literature on psychic sexuality. In fact, the great remote viewer Ingo Swann has published a book called Psychic Sexuality, which would be the place to start. And as I mentioned earlier, MacKinlay Kantor has a book called Don't Touch Me, and there's a whole literature of people who have sexual encounter with distant other living people. So it's not really entities, but one person can have a encounter with another. The literature is about sex on the astral plane. Aleister Crowley writes about this. So that's a subject that's been of great interest for a lot of years.

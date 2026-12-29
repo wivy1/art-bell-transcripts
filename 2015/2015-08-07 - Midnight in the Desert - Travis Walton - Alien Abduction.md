@@ -1478,7 +1478,13 @@ You cause us a lot of sleepless nights in a good way, you know.
 Oh, thank you. Where are you?
 
 [02:05:59] Caller 14 (Nathan):  
-My question was, like, do you think the ETs that you saw are kind of like, you know, like a like robots or biologically programmed, you know, like you know, like if we see an ant hill, we send cameras down there, or you know what I mean? Do you think they're like a way to communicate, a bridge? Like if they're like fourth dimensional beings, you know, do you think that's a way to communicate with us?
+Anyways, my question was-
+
+[02:06:00] Art Bell:  
+I can't get that out.
+
+[02:06:03] Caller 14 (Nathan):  
+like, do you think the ETs that you saw are kind of like, you know, like a like robots or biologically programmed, you know, like you know, like if we see an ant hill, we send cameras down there, or you know what I mean? Do you think they're like a way to communicate, a bridge? Like if they're like fourth dimensional beings, you know, do you think that's a way to communicate with us?
 
 [02:06:33] Travis Walton:  
 Well, you know, using Occam's razor, I see that no necessity for that. I, you know, if an advanced civilization could create a being that could stand in for an organic being to resemble in every way a living, breathing thing. It would be undetectable, so there would have been no way that I could have seen such a creation. But I also don't see the necessity of it. I think with their kind of technology, it's not that big of a leap to come here. It's just that they're being very circumspect out of you know respect for our level of development.

@@ -248,7 +248,13 @@ Yeah, and I've looked at those too because I'm looking at buying a home myself r
 Wait a little bit. The mortgage rates follow generally, not all the way down, but they follow in dips. You know, after the a month or two after the Fed has acted.
 
 [00:18:34] Caller 5 (Scott):  
-Yeah, and in most companies right now are taking the position that they're kind of holding back to see how consumer confidence or if anything actually swings back into play. Like how very much out there right now. No, no, no. And then your last caller. I was just listening to the gentleman from Boston. I spent a lot of time in the Marine Corps. I spent years in the Marine Corps.
+Yeah, and in most companies right now are taking the position that they're kind of holding back to see how consumer confidence or if anything actually swings back into play. Like how the market actually comes-
+
+[00:18:45] Art Bell:  
+Yeah, well, there's not- not very much out there right now.
+
+[00:18:47] Caller 5 (Scott):  
+No, no, no. And then your last caller. I was just listening to the gentleman from Boston. I spent a lot of time in the Marine Corps. I spent years in the Marine Corps.
 
 [00:18:57] Art Bell:  
 Listen, I'll tell you what. You want to hold through the break? Just stay right there. Perfect. Okay. I'm Art Bell from the High Desert. This is Coast to Coast AM.

@@ -294,7 +294,13 @@ In Japan. All right. So you're in danger too.
 I guess so. I'm always in danger here. In fact, we just had a five earthquake in Tokyo Bay this morning.
 
 [00:16:53] Art Bell:  
-Do you want to debate this guy who says we're going to we're going to die?
+Do you want to debate this guy who says we're going to-
+
+[00:16:54] Caller 7 (Michelle):  
+Sure.
+
+[00:16:55] Art Bell:  
+We're going to die?
 
 [00:16:56] Caller 7 (Michelle):  
 I'll give it a try.
@@ -804,7 +810,13 @@ Well, I will say that Art, you're going to have a heck of a night, a heck of a t
 Really?
 
 [00:39:30] Caller 8:  
-But let's start with this fact that I mean, there's more than 1,500 of these potentially hazardous asteroids that are already out there. Yeah. If you want to talk about the TC4, I mean, that's expected to hit us in 2017. It already missed us in 2012.
+But let's start with this fact that I mean, there's more than 1,500 of these potentially hazardous asteroids that are already out there.
+
+[00:39:37] Art Bell:  
+Yeah.
+
+[00:39:37] Caller 8:  
+If you want to talk about the TC4, I mean, that's expected to hit us in 2017. It already missed us in 2012.
 
 [00:39:45] Art Bell:  
 Wait a minute. Which side of the argument are you on?

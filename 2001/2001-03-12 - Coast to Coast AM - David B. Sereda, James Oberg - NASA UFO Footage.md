@@ -52,10 +52,10 @@ Yes, it is. But it's kind of a weak station here. But I'm sure it's better than 
 Hey, listen. That station is 100,000 watts, so I don't know about weak. Put up an antenna.
 
 [00:24:50] Caller 1 (Buddy):  
-Yeah, well, listen to it on the CC. Well, it's mostly good for AM anyway, though, isn't it? CC, isn't it? Oh, I see. Your oh,
+Yeah, well, listen to it on the CC. Well, it's mostly good for AM anyway, though, isn't it? CC, isn't it?
 
-[00:24:55] Art Bell:  
-So well, you can put up an FM antenna and attach it to the back of CCRadio. Take a look.
+[00:24:54] Art Bell:  
+Oh, I see. You're- oh, so, well, you can put up an FM antenna and attach it to the back of CCRadio. Take a look.
 
 [00:24:59] Caller 1 (Buddy):  
 Yeah, I do, but I'm sitting here in an apartment, so I don't get very good.
@@ -361,7 +361,19 @@ Before he died.
 Yes. And where do you see this?
 
 [00:34:36] Caller 5 (Jason):  
-He died one hour before we landed in New Zealand, which was pretty horrific for my mother and all. Yeah, of course. And they pulled us off the plane, blah blah blah. And-
+He died one hour before we landed
+
+[00:34:40] Art Bell:  
+Oh.
+
+[00:34:40] Caller 5 (Jason):  
+in New Zealand, which was pretty horrific for my mother and all.
+
+[00:34:46] Art Bell:  
+Yeah, of course.
+
+[00:34:46] Caller 5 (Jason):  
+And they pulled us off the plane, blah blah blah. And-
 
 [00:34:49] Art Bell:  
 I tell you, he went because he was critically ill.
@@ -1876,10 +1888,10 @@ Yeah, but is it not also possible that the camera vidicons that you spoke of a l
 It wouldn't because you'd see something that would be big. You'd see something that would be more than either more than just a dot or a circle. This the circular stuff, and the reason I suspect that's a camera artifact is twofold. First, we've seen it in other scenes, including from that flight, in which the camera focus varies, and turns out that we're looking at a star field and goes out of focus and shows a bunch of circles with that those funny little notches in them. And the second thing, reason I think those notches are camera artifacts and not real physical objects is that as the objects move across the screen, when the screen is full of these dots and the tether is in view, the notch moves around the circle. It turns takes different positions as the object moves, but it takes the same clock position for the same screen position, and as each object moves from one corner to another and followed by another one, the notches go through the same pattern. And David can try that too.
 
 [02:30:13] David B. Sereda:  
-I've actually tried that, and I didn't find that to be true. Yeah.
+I've actually tried that, and I didn't find that to be true.
 
-[02:30:17] James Oberg:  
-So,
+[02:30:16] James Oberg:  
+Yeah. So,
 
 [02:30:17] David B. Sereda:  
 But I think you just made a great point, there, James. I wanted to highlight that as far as detecting an extraterrestrial craft. Going back to what Earl Van Landingham, who I don't know if you know Earl. Do you know him?

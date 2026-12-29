@@ -68,7 +68,13 @@ The only question I would ask is how much emotive or sensitivity do they feel in
 I got you. All right, thank you very much. No, I actually meant any doubt about the fact that you're really hearing ghosts, but I don't think there was in his mind any doubt at all. I'll tell you kind of an interesting story. When Brendan Cook and Barbara McBeath, and maybe you want to make note of this, just kill my own show here. My wife won't listen to it. She won't listen. She'll listen to a few of them, and then her. I'll tell you what her comments were. She said that she thinks listening to voices like this from the dead is going to psychologically set a person up to perhaps have a contact themselves along these lines. In other words, just the mere act of listening to it, she thinks, sets you up in a sort of a psychological mode, would be the word, to be in receipt of or to have a door open to you and to have some kind of experience. And I'm not sure that's incorrect. And so you might bear that one in mind. First-time caller line, you're on the air. Hello.
 
 [00:18:04] Caller 2:  
-Hello. Hello.
+Hello.
+
+[00:18:05] Art Bell:  
+Hello.
+
+[00:18:05] Caller 2:  
+Art?
 
 [00:18:05] Art Bell:  
 Yes.
@@ -311,7 +317,13 @@ Well, I don't know how they could do that more than they're doing that now, and 
 Well, what I'm getting at is if they notice that
 
 [00:32:46] Art Bell:  
-I mean, listen to the voices; they're all different. You got children on there. Yes. You've got old men. You've got old women. You've got middle-aged people. You seem to have all ages represented from the other side, for whatever that's worth.
+I mean, listen to the voices; they're all different. You got children on there.
+
+[00:32:50] Caller 5 (George):  
+Yes.
+
+[00:32:50] Art Bell:  
+You've got old men. You've got old women. You've got middle-aged people. You seem to have all ages represented from the other side, for whatever that's worth.
 
 [00:32:59] Caller 5 (George):  
 This is true, but maybe if they actually took the audio and put it through, you know, get waveform analysis out of it, understand maybe there's a characteristic to it.

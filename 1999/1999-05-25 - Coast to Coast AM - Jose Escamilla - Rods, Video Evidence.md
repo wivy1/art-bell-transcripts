@@ -1021,7 +1021,7 @@ Was that?
 I just thought it was. You know, this makes me feel a whole lot better because my friends thought I was nuts.
 
 [01:06:25] Jose Escamilla:  
-Well, you know what? Tell your friends you're in the same circle with me, man. And I know I'm a nut, so -
+Well, you know what? Tell your friends you're in the same circle with me, man. And I know I'm a nut, so - you know, what's the difference?
 
 [01:06:30] Caller 2:  
 Yeah, I mean. I really like your show, Art. You're a fantastic person.
@@ -1099,7 +1099,10 @@ This is Fritz from Phoenix.
 Hi, Fritz.
 
 [01:10:35] Caller 4 (Fritz):  
-Jose, what a pioneer you are! Single-handedly, you're throwing a curveball to the scientific community. They better get their heads out of the sandbox and pay attention to your life forms surfing through the atmosphere. It's outstanding. I've seen one of your first Roswell footage, and you are a prince bringing this to the public. One question: Have you ever tried, you or your crew, mentally stimulating them, like addressing them, thinking of a mental picture, like flying circles, stopping midair, flight over the tree, etc.?
+Jose, what a pioneer you are! Single-handedly, you're throwing a curveball to the scientific community. They better get their heads out of the sandbox and pay attention to your life forms surfing through the atmosphere. It's outstanding. I've seen one of your first Roswell footage, and you are a prince bringing this to the public. One question: Have you ever tried, you or your crew, mentally stimulating them, like addressing them, thinking of a mental picture, like fly in circles, stop in midair, fly towards a tree, etc.?
+
+[01:11:08] Art Bell:  
+Uh-huh.
 
 [01:11:08] Jose Escamilla:  
 Like to bring them in?
@@ -1507,7 +1510,19 @@ And then there was a still photograph taken by somebody at a party of what appea
 And you know that scared the heck out of me. I mean, way back then, I did an extensive research on flight, you know TWA Flight 800, and I found out that there were five other flights that went down with the same M.O. There was something that went through the fuselage right above the transponder and didn't leave a trace, did not explode upon impact, and there was a sound recorded on the voice recorders. And I've always wanted to hear that sound because, man, if these things were crashing jets, you know, it scared the crap out of me. But this was off Long Island, wasn't it?
 
 [01:33:30] Art Bell:  
-Oh yes. Yes. Yes.
+Oh yes.
+
+[01:33:30] Jose Escamilla:  
+Well, it-
+
+[01:33:31] Art Bell:  
+Yes.
+
+[01:33:31] Jose Escamilla:  
+Okay.
+
+[01:33:31] Art Bell:  
+Yes.
 
 [01:33:32] Jose Escamilla:  
 Well, we now have footage taken off Long Island Sound of rods entering and emerging out of the ocean. So I think what happened with that NBC photo was they just incidentally captured a rod in the sky. Whether it went through the jets is another question, you know.
@@ -1711,7 +1726,13 @@ Obviously, you've got to do that.
 You have to do that. That's part of the scientific study. You have to show what is different in the characteristics of anything that you, you know, that you investigate.
 
 [01:41:08] Art Bell:  
-I'm convinced that anybody who would see this video would understand immediately they are not bugs, but it's just something you should do, and going to do obviously.
+I'm convinced that anybody who would see this video would understand immediately they are not bugs, but it's just something you should do.
+
+[01:41:14] Jose Escamilla:  
+Sure.
+
+[01:41:14] Art Bell:  
+And, and you are going to do, obviously.
 
 [01:41:16] Jose Escamilla:  
 I am going to do that, and this video is going to nail it on the head. I mean, I've got to do it. That's part of the investigation.

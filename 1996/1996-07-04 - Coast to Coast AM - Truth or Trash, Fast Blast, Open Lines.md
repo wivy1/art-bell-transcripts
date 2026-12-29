@@ -3943,7 +3943,13 @@ All right. Thank you. He lied, and he was caught, and the panel now goes slightl
 Yes.
 
 [02:38:14] Art Bell:  
-Turn your radio off. It's off. Do you have a story?
+Turn your radio off.
+
+[02:38:15] Caller 103 (Kendall):  
+It's off.
+
+[02:38:15] Art Bell:  
+Do you have a story?
 
 [02:38:16] Caller 103 (Kendall):  
 Yes, I do. About three years ago. Oh, my name's Kendall. I'm in Phoenix.

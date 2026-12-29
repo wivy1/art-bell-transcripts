@@ -1408,11 +1408,17 @@ All right, east of the Rockies, you're on the air with Dolores Cannon. Hello.
 [01:40:17] Caller 7 (John):  
 Hello, my name is John.
 
-[01:40:19] Art Bell:  
-Yeah. And where are you calling from?
+[01:40:19] Dolores Cannon:  
+Yeah.
+
+[01:40:20] Art Bell:  
+And where are you calling from?
 
 [01:40:21] Caller 7 (John):  
-I'm calling from Atoka, Oklahoma. Okay.
+I'm calling from Atoka, Oklahoma.
+
+[01:40:23] Art Bell:  
+Okay.
 
 [01:40:24] Dolores Cannon:  
 That's close to us.

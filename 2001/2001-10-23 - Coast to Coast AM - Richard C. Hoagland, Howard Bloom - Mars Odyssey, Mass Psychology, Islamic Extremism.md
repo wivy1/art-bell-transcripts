@@ -1998,7 +1998,13 @@ KCMO.
 Listen, I want to remind everybody: do not send me post office mail. We are not accepting it. We are not going through it for obvious reasons. Send me email, and you can do that by sending it to Art Bell. That's me: A-R-T-B-E-L-L, `artbell@mindspring.com`, or `artbell@aol.com`. I've got two accounts: `artbell@mindspring.com` and `artbell@aol.com`. That's the way to get me. Howard Bloom is right here. The way to get to him is on the phone. First-time caller line. You're on the air with Howard Bloom. Good morning.
 
 [02:51:37] Caller 3 (Sharon):  
-Good morning. Hi. Hi. I'm thrilled to be here with you guys.
+Good morning.
+
+[02:51:38] Art Bell:  
+Hi.
+
+[02:51:38] Caller 3 (Sharon):  
+Hi. I'm thrilled to be here with you guys.
 
 [02:51:41] Art Bell:  
 We're thrilled to have you. What is your name and where are you?
@@ -2082,7 +2088,13 @@ It is also almost a majority tribe in Pakistan. So, getting the Pashtun on our s
 Yeah, I know, but they're on with an onslaught like that. Their entire society could crumble. Well, you mean one out of the box? That's out of the box. All right. Yeah. Wildcard line. You're on the air with Howard Bloom. Hello.
 
 [02:56:36] Caller 4:  
-Hello. Hello. Yes. Hi, Art.
+Hello.
+
+[02:56:37] Art Bell:  
+Hello.
+
+[02:56:37] Caller 4:  
+Yes. Hi, Art.
 
 [02:56:39] Art Bell:  
 Hi.

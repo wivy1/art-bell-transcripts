@@ -197,10 +197,10 @@ I hear you. Well, I appreciate it. That's all I really wanted to say right now. 
 Take care.
 
 [00:27:55] Caller 3 (Brian):  
-All right. Cool. Appreciate it. Right.
+All right. Cool. Appreciate it.
 
-[00:27:57] Art Bell:  
-All right. From South Carolina. Sure. Don't you feel it? That's where my book, The Quickening, came from. The fact that I felt it, and the reason I wrote it, I think, is because people would say, "Well, it's communication, Art. You know, it's all the instant. It's the internet. It's the networks. It's television, and we're simply hearing about this more frequently. And so the book was necessary to quiet those And prove them wrong, and it does that. So, if you want to read it for yourself, get a copy of it and try and deny the documentation within. In every single important area of human endeavor, we are obviously racing toward an event. On my international line, you're on the air. Good morning.
+[00:27:56] Art Bell:  
+Right. All right. From South Carolina. Sure. Don't you feel it? That's where my book, The Quickening, came from. The fact that I felt it, and the reason I wrote it, I think, is because people would say, "Well, it's communication, Art. You know, it's all the instant. It's the internet. It's the networks. It's television, and we're simply hearing about this more frequently. And so the book was necessary to quiet those And prove them wrong, and it does that. So, if you want to read it for yourself, get a copy of it and try and deny the documentation within. In every single important area of human endeavor, we are obviously racing toward an event. On my international line, you're on the air. Good morning.
 
 [00:29:01] Caller 4 (Rob):  
 Good morning, Art. It's Rob from Alberta, Canada, calling.

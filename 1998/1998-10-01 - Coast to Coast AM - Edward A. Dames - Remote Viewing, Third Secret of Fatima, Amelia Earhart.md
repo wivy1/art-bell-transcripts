@@ -1287,7 +1287,13 @@ Well, I faxed you four pages out of the UFO Encyclopedia about Project Twinkle, 
 So the original conclusion was that whatever these are, they are under intelligent control.
 
 [01:46:07] Edward A. Dames:  
-That is one of the conclusions that was derived from as a result of Project Twinkle in 1952, and that project was interrupted by the Korean War. But I'll tell you what PSI TECH found, without going into the proprietary stuff. This is why we don't do corporate contracts anymore. We stopped in 1994 because contracts were very interesting: advanced deep space propulsion systems, those kind of things. And I can't talk about them because our customers own the work.
+That is one of the conclusions that was derived from as a result of Project Twinkle in 1952, and that project was interrupted by the Korean War. But I'll tell you what PSI TECH found, without going into the proprietary stuff. This is why we don't do corporate contracts anymore. We stopped in 1994 because the corporate contracts were very interesting: advanced deep space propulsion systems, those kind of things.
+
+[01:46:34] Art Bell:  
+Mm-hmm.
+
+[01:46:34] Edward A. Dames:  
+And I can't talk about them because our customers own the work.
 
 [01:46:39] Art Bell:  
 Sure.

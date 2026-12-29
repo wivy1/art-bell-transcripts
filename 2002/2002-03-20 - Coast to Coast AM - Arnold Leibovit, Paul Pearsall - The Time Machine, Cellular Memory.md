@@ -1753,7 +1753,19 @@ I think he was probably a truck driver or something. He was probably hit by a bi
 Wow.
 
 [02:12:13] Paul Pearsall:  
-Do you hear the subtleness there? He got a lot wrong, but he got the energy of that train smash. His wife says he's like a kid again. He used to struggle to breathe and had no stamina at all. Of course, he was very sick. The transplant changed that. Well, you'd expect it. He keeps talking about power and energy all the time, though. He says he has had several dreams that he's driving a huge truck and hit head-on by it. That's all he can talk about. So do you hear how that's being transformed? That's a subtle kind of process, but that energy of that accident seemed to have been still stored in that heart, and it came through. Gosh, I got a funny one for you if you want one, because most of these are so strong. This one made all of the scientists laugh.
+Do you hear the subtleness there? He got a lot wrong, but he got the energy of that train smash. His wife says he's like a kid again. He used to struggle to breathe and had no stamina at all. Of course, he was very sick. The transplant changed that. Well, you'd expect it. He keeps talking about power and energy all the time, though. He says he has had several dreams that he's driving a huge truck and hit head-on by it. That's all he can talk about. So do you hear how that's being transformed? That's a subtle kind of process, but that energy of that accident seemed to have been still stored in that heart.
+
+[02:12:46] Art Bell:  
+That's remarkable.
+
+[02:12:47] Paul Pearsall:  
+And it came through.
+
+[02:12:48] Art Bell:  
+Gosh.
+
+[02:12:49] Paul Pearsall:  
+I got a funny one for you if you want one, because most of these are so strong. This one made all of the scientists laugh.
 
 [02:12:55] Art Bell:  
 Go right ahead.

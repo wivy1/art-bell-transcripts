@@ -2662,7 +2662,19 @@ And the bottom line is
 I've got it, sir. Okay, thank you very much. I've got it. Divide them up. That would be an unnerving thing, wouldn't it? See a world body meeting to divide you up when you thought you had fought for a revolution that you had won. Evil as it is, women suppressing and torturing as it is, they do have it. It would be unnerving to see your little empire carved up, wouldn't it? First-time caller line, you're on the air. Hello.
 
 [02:03:13] Caller 36 (Jim):  
-Hello, Art. Yes. My name's Jim. Yes. Tampa.
+Hello, Art.
+
+[02:03:14] Art Bell:  
+Yes.
+
+[02:03:14] Caller 36 (Jim):  
+My name's Jim.
+
+[02:03:15] Art Bell:  
+Yes.
+
+[02:03:15] Caller 36 (Jim):  
+In Tampa.
 
 [02:03:16] Art Bell:  
 Yes, Jim.
@@ -2932,7 +2944,13 @@ I sure hope so. I enjoy your show a lot.
 Thank you, and take care. Yeah. There are things going on in Afghanistan right now that we will not know about. Even a decade may pass, and we will not know about it. But we know how to play for keeps. Believe me. East of the Rockies, you're on the air. Hello.
 
 [02:18:47] Caller 41 (Glenn):  
-Hi, Art. Hi. Hey, I hope you and your family are doing well this morning.
+Hi, Art.
+
+[02:18:47] Art Bell:  
+Hi.
+
+[02:18:48] Caller 41 (Glenn):  
+Hey, I hope you and your family are doing well this morning.
 
 [02:18:50] Art Bell:  
 Thank you.
@@ -3004,7 +3022,13 @@ Hi, Art. My name is Terry, and I'm calling from Pacifica, California, and we hav
 Oh, good. Well, there must be more than you there.
 
 [02:22:28] Caller 42 (Terry):  
-Yes. Okay. We enjoyed listening to your program and the guys before you, and you know we want to do our part and you know share with what we think of, and we think we have a pretty good idea.
+Yes.
+
+[02:22:29] Art Bell:  
+Okay.
+
+[02:22:30] Caller 42 (Terry):  
+We enjoyed listening to your program and the guys before you, and you know we want to do our part and you know share with what we think of, and we think we have a pretty good idea.
 
 [02:22:43] Art Bell:  
 Okay, wait.
@@ -3499,7 +3523,13 @@ Another thing. And actually, sending people on an unexpected trip is something t
 And another thing is that those bats go into caves. I wonder what you could infect them with to carry into the caves.
 
 [02:42:25] Art Bell:  
-Well, it's hard to give a bat anything it probably already doesn't have. But your idea again has merit. Thank you. Okay. Thank you. Right. Bats. What a wild idea! What a totally wild idea! Now there have been a number of ideas tonight that I do think people in the Defense Department should begin to actively consider. That's definitely one of them. West of the Rockies, you're on the air. Hi.
+Well, it's hard to give a bat anything it probably already doesn't have. But your idea again has merit. Thank you.
+
+[02:42:31] Caller 49 (Robert):  
+Okay, thank you.
+
+[02:42:32] Art Bell:  
+Right. Bats. What a wild idea! What a totally wild idea! Now there have been a number of ideas tonight that I do think people in the Defense Department should begin to actively consider. That's definitely one of them. West of the Rockies, you're on the air. Hi.
 
 [02:42:55] Caller 50 (Victor):  
 Oh, hi. This is Victor in Redondo Beach, listening on KFI.

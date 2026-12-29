@@ -1802,10 +1802,13 @@ Exactly. These are just these are things written by men to control masses. That'
 Yeah, I guess I more or less agree with that. Wildcard line, you're on the air with John Hogue. Hello.
 
 [02:41:22] Caller 9:  
-Hello, Art. I'm calling out of Memphis. Been listening to you since three years ago when I first heard you, and I'm going to talk real fast, which will take a lot of the compassion out of my voice. I have a couple of questions and then a couple of comments, and then I'll hang up.
+Hello, Art. I'm calling out of Memphis. Been listening to you since three years ago when I first heard you, and I'm going to talk real fast, which will take a lot of the compassion out of my voice. I have a couple of questions and then a couple of comments, and then I'll hang up, okay?
 
 [02:41:38] Art Bell:  
-Okay. Sure.
+Sure.
+
+[02:41:38] John Hogue:  
+Okay.
 
 [02:41:38] Caller 9:  
 Mr. Hogue, I'm one of those that I'm not throwing a stone, Christians. Okay. And Jesus loves you, and the reason that some of them get so angry is because to them Jesus is the most wonderful thing, and to me that ever lived, and he died for us. And you know how men get mad when you, or women too, when you speak ill of their mother. Well, we're even worse about Jesus than that. Are you familiar with C.S. Lewis? Is the first question. He was a friend of J.R. Tolkien, and he said, "What do you think of Jesus and who he was? You either have to believe what he said he was, and he said he was God, or you've got to believe that he was the craziest, most diabolical liar that ever lived. And where do you get all this info that you accumulate? You're believing from history and things that you've read or people that you've talked to, just like we do. Only our book is supposed to be inspired by God. Both of me. No, wait just a minute. You can't read Sumerian or Akkadian, probably, can you? And this is where you're getting this from things you've read or things you've experienced, talking to other people. And there is a reverent fear of God. And there's somebody I'd like for you to get on. It's Hugh Ross. He's a creation physicist. Can I give you the www to get him?

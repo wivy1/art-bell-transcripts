@@ -1109,10 +1109,10 @@ Oh, okay, great. Yeah, I have a very dear friend that has lupus, and that was on
 Been tempted to try it myself lately.
 
 [01:56:55] Caller 9 (Mel):  
-Uh huh. Yeah, I guess you got from the plane trip, huh?
+Uh huh. Yeah, I guess you got from the plane trip, huh? That's- I have the same-
 
 [01:57:00] Art Bell:  
-That's- Yeah. I'm so angry. I'm so angry about that.
+Yeah. I'm so angry. I'm so angry about that.
 
 [01:57:03] Caller 9 (Mel):  
 Yeah. Well, the same thing happens to me every time I go on a trip. I get sick.
@@ -1528,7 +1528,7 @@ Yeah, oh yeah, turn it off and get good and close to the phone. Yell at us becau
 Okay, sir. Yeah, I'm sorry about your lip.
 
 [02:09:56] Art Bell:  
-Yeah.
+Yeah. Thank you.
 
 [02:09:57] Caller 14:  
 Were you thinking about that sealed with a kiss, Parker?
@@ -1774,10 +1774,19 @@ Well, if there's any glue left on my lip, I'm sure as hell not going to splash a
 I was more concerned. You said it was. I didn't know if it was still on your hand or not.
 
 [02:18:23] Art Bell:  
-It is. Yeah, it is. It's all over. Yeah.
+It is. Yeah, it is. It's all over.
+
+[02:18:25] Caller 17 (Ed):  
+Yeah.
+
+[02:18:25] Art Bell:  
+Yeah.
 
 [02:18:26] Caller 17 (Ed):  
 What a mess.
+
+[02:18:27] Art Bell:  
+Oh.
 
 [02:18:27] Caller 17 (Ed):  
 Well, I hope your cats were keeping you company when you were sick. I know they're good.
@@ -2802,7 +2811,7 @@ Hello?
 Hello. Do you have any questions for Mel? Hello. Okay, well, I guess that guy gave up. East of the Rockies, you're on the air with Mel. Hello.
 
 [03:01:05] Caller 28:  
-Hello. Oh, you got a guest now?
+Hello. Oh, you got a- you got a guest now?
 
 [03:01:07] Art Bell:  
 I did. Well, I mean, sorta.
@@ -3158,8 +3167,20 @@ Well, now Mel hasn't made this public as far as I know. Have you, Mel?
 [03:09:30] Mel Waters:  
 No, it's just on my land.
 
-[03:09:32] Art Bell:  
-I see. So, newspapers know about it. Well, I mean, wait, wait. This is the first public announcement of the hole.
+[03:09:32] Caller 33 (Barry):  
+I see.
+
+[03:09:32] Mel Waters:  
+My neighbors know about it.
+
+[03:09:33] Art Bell:  
+So until-
+
+[03:09:34] Caller 33 (Barry):  
+Well-
+
+[03:09:34] Art Bell:  
+But I mean, wait, wait. This is the first public announcement of the hole?
 
 [03:09:39] Mel Waters:  
 As far as I know, there's no newspaper accounts of it. You know, not in the Daily Record or in the Herald.
@@ -3366,10 +3387,10 @@ Only if we were all lucky. West of the Rockies, you're on the air with Mel. Hell
 Yeah, this is Terry from Bremerton.
 
 [03:16:02] Art Bell:  
-Hello, Terry. Oh, you up in Washington again?
+Hello, Terry. Oh, you up in Washington again? Yeah.
 
-[03:16:04] Caller 35 (Terry):  
-Yeah. Right. Well, I was wondering about how much does 15 miles of fishing line weigh?
+[03:16:05] Caller 35 (Terry):  
+Right. Well, I was wondering about how much does 15 miles of fishing line weigh?
 
 [03:16:14] Mel Waters:  
 I have no idea. I'm just letting that sucker go down. I have not reeled it in.

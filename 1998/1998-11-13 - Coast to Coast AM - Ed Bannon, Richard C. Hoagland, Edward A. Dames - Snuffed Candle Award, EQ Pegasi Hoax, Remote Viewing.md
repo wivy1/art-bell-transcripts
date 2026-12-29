@@ -1259,10 +1259,10 @@ The ozone, anything in the neotenic stage, in the developmental stage, it- see, 
 As a matter of fact, actually they've done follow-on research, Ed, to really prove it because they've had eggs that they intentionally screened from the sun, and eggs left in the sun.
 
 [01:36:14] Edward A. Dames:  
-Yeah. Anything that's exposed. Lots of insects lay their eggs on the underside of leaves, so they're actually protected. But other things that expose themselves to the sun in their normal course of life, whether it's a week or a day or a month, like bees, for instance, I've said before, bees will suffer blindness because they can no longer adapt to the high levels of UV in certain areas, belts in the Northern Hemisphere, particularly, and they will- they die off for that reason alone.
+Yeah. Anything that's exposed. Lots of insects lay their eggs on the underside of leaves, so they're actually protected. But other things that expose themselves to the sun in their normal course of life, whether it's a week or a day or a month, like bees, for instance, I've said before, bees will suffer blindness because they can no longer adapt to the high levels of UV in certain areas, belts in the Northern Hemisphere, particularly, and they will die off for that reason alone.
 
 [01:36:46] Art Bell:  
-Do you understand why a lot of what you say makes people angry?
+Ed, do you understand why a lot of what you say makes people angry?
 
 [01:36:56] Edward A. Dames:  
 Absolutely. In fact, I can only imagine how many enemies I've made tonight particularly among the gay community.
@@ -1379,10 +1379,16 @@ A skinny pyramid, pyramidal feature sitting on one of the craters in the Cydonia
 Okay, so basically, that as far as you got with that project, and you can't get any farther with that, is that correct?
 
 [01:43:43] Edward A. Dames:  
-We probably could, but I don't think it would serve any useful purpose. What could we do with the information, as opposed to say finding an abductor and their and an abductee or your missing children? We're probably better served, or at least technical remote viewers better served by doing the tactical level things, by getting the bad guy here down on terra firma, than looking at the rest of the universe, which is teeming with life and things that we don't understand. Although having said that, I am trying to talk my high-school-age son into becoming an exobiologist, and this would be a great tool for people if he becomes one. For an exobiologist to point their instruments in certain places, where as a remote viewer they discern life.
+We probably could, but I don't think it would serve any useful purpose. What could we do with the information, as opposed to say finding an abductor and their and an abductee or your missing children? We're probably better served, or at least technical remote viewers better served by doing the tactical level things, by getting the bad guy here down on terra firma, than looking at the rest of the universe, which is teeming with life and things that we don't understand. Although having said that, I am trying to talk my high-school-age son into becoming an exobiologist, and this would be a great tool for people if he becomes one. For an exobiologist to point their instruments in certain places, where as a remote viewer they've discerned life.
 
-[01:44:33] Caller 1:  
-Okay, now pardon me. That work that you've done so far with that, or that you had done in the past, to your mind, that is an existing thing. Is that correct?
+[01:44:34] Caller 1:  
+Okay, now-
+
+[01:44:34] Edward A. Dames:  
+in any form.
+
+[01:44:35] Caller 1:  
+Pardon me. That work that you've done so far with that, or that you had done in the past, to your mind, that is an existing thing. Is that correct?
 
 [01:44:47] Edward A. Dames:  
 Yes, correct.
@@ -1415,7 +1421,7 @@ Oh, great! The second part, my question is: in doing your review of the Revelati
 All right, that is an interesting question.
 
 [01:47:09] Edward A. Dames:  
-That would be something that we would have to actually target when we- it would- big library, the Library of Congress, unless you knew what specific book you were looking for, you would miss all the other books. And if something like this would occur, let's say a landing, that's not- we'd have to know the name of it. We'd have to know the specific- the idea to turn our attention to this infinitely complex library where all these patterns of information are. We have to have a specific name for a target. It would be too generic to just search for a landing. For we could do it, but it would take a lot of work. And we have not searched for something like that.
+That would be something that we would have to actually target. When we- it would be- think of going into a big library, the Library of Congress, unless you knew what specific book you were looking for, you would miss all the other books. And if something like this would occur, let's say a landing, that's not- we'd have to know the name of it. We'd have to know the specific- the idea to turn our attention to this infinitely complex library where all these patterns of information are. We have to have a specific name for a target. It would be too generic to just search for a landing. For we could do it, but it would take a lot of work. And we have not searched for something like that.
 
 [01:47:56] Art Bell:  
 And here's something I would like to suggest you work on. Listener writes, and I can verify this: "Dear Art. Oh my God, I saw, rather, heard a radio report this last week saying that a problem had developed with the Hubble Telescope that would require it to be taken offline for two years. What the hell's going on? I'm not sitting very easy about this. Could you look into-" I mean, it really is astounding to me that they could have a problem that would require the telescope be turned off for two years. It is curious.

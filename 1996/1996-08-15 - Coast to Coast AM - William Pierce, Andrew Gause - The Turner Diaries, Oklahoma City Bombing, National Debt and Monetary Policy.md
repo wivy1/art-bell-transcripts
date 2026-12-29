@@ -386,10 +386,10 @@ Right. Well, I you know, as I said, I was following all this, and it was a while
 Exactly.
 
 [00:47:29] William Pierce:  
-So it you know it took me a while to understand what had happened too. I
+So it you know it took me a while to understand what had happened too. I, I don't tend to jump to conclusions.
 
-[00:47:36] Art Bell:  
-All right. So it came slowly, but at some point you must have begun to see the fact that there was a connection, or that people would perceive there was a connection. One of the two.
+[00:47:37] Art Bell:  
+All right. So, so, so it came slowly, but at some point you must have begun to see the fact that there was a connection, or that people would perceive there was a connection. One of the two.
 
 [00:47:49] William Pierce:  
 No, not really. You know, it was quite a while later before there were reports that what's his name McVeigh had read The Turner Diaries, and he had talked about it to some of his army buddies. You know, I've watched the news reports of the World Trade Center bombing too, and it came out, I think, a little bit more clearly and a little earlier in that bombing that it was a truck bomb that was used in the World Trade Center bombing. Now, people don't ask me, say, "Well, don't you feel responsible for the World Trade Center bombing?" I mean, after all, it was a bomb similar to the one you described in the Turner Diaries. And I say nonsense. It's clear again that the motivation for that bombing was not something that these folks who blew up the World Trade Center had read in a book, it was what our government has actually been doing over in the Middle East, and these folks wanted to send a message to the government, say, "Hey, we don't appreciate the fact that you're supporting Israel, and Israel is killing our people." And I think again, in the case of the Oklahoma City bombing, it was somebody who wanted to send a message to the government about something that the government had actually done, namely the massacre in Waco. It wasn't an inspiration that came from reading a book, my book, or anybody else's book.

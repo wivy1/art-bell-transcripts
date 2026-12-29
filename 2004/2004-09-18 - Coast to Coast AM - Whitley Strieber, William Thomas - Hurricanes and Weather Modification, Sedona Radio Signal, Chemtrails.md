@@ -1309,7 +1309,13 @@ Well, I'm for taking them away from everybody. I hate them. They have the audio 
 Yes,
 
 [02:20:32] Art Bell:  
-That's my complaint. It's very different than yours. Nevertheless, back to the phones. First-time caller line. You're on the air with William Thomas. Hi. Hello. Hello there. Yes, yes. Turn your radio to the off position.
+That's my complaint. It's very different than yours. Nevertheless, back to the phones. First-time caller line. You're on the air with William Thomas. Hi. Hello.
+
+[02:20:40] Caller 6 (Bob):  
+Hello there.
+
+[02:20:40] Art Bell:  
+Yes, yes. Turn your radio to the off position and-
 
 [02:20:44] Caller 6 (Bob):  
 Yes, it's off.
@@ -1614,6 +1620,9 @@ Punta Gorda.
 [02:37:23] Art Bell:  
 Oh God, ground zero.
 
+[02:37:25] William Thomas:  
+Oh my goodness.
+
 [02:37:26] Caller 10:  
 Yeah.
 
@@ -1642,18 +1651,34 @@ I think because we were the best city to be hit.
 I think that yes, he was implying that correct. He was yes.
 
 [02:38:05] Caller 10:  
-Yeah. Well, you know, I think that if the government could move a storm, I would assume they would move it away from the United States. Period. I would think. I would assume. Am I wrong?
+Yeah. Well, you know, I think that if the government could move a storm, I would assume they would move it away from the United States. Period. I would think. I would assume. Am I wrong? Right?
 
 [02:38:17] Art Bell:  
-Right? Well, we don't know. That's the problem. In other words, do they have a little bit of control over storms? Yeah, that's what I'd like to know. Do they have a lot of control over storms? We obviously don't have the answer to that question. We don't even know if they have a little control. But yeah, that's what the man was implying. Implied, right? Oh, clearly, yes.
+Well, we don't know. That's the problem. In other words, do they have a little bit of control over storms?
+
+[02:38:21] Caller 10:  
+Yeah, that's what I'd like to know.
+
+[02:38:22] Art Bell:  
+Or do they have a lot of control over storms? We obviously don't have the answer to that question. We don't even know if they have a little control. But yeah, that's what the man was implying.
+
+[02:38:30] Caller 10:  
+Implying, right?
+
+[02:38:31] Art Bell:  
+Oh, clearly, yes.
 
 [02:38:32] Caller 10:  
 Yeah.
 
-All right.
-
 [02:38:33] Art Bell:  
-Thank you very much. Take care. Right in the center of the storm. First-time caller line. You're on the air with William Thomas. Hello. Yo. I sense another truck. Turn your radio off, please, and proceed.
+All right. Thank you very much.
+
+[02:38:34] Caller 10:  
+Mm-hmm, bye.
+
+[02:38:35] Art Bell:  
+Take care. Right in the center of the storm. First-time caller line. You're on the air with William Thomas. Hello. Yo. I sense another truck. Turn your radio off, please, and proceed.
 
 [02:38:46] Caller 11:  
 Yeah. How you are?

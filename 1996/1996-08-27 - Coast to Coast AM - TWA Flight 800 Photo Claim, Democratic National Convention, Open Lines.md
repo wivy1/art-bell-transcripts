@@ -347,7 +347,13 @@ Good. Okay,
 I want to say one thing: that you are the only single most, the single most entertaining thing to listen to at three o'clock in the morning, and that you're God, I worship you. That's
 
 [00:52:14] Art Bell:  
-All. Well, thank you. I'm not God. I'm not God. Nor am I the Antichrist. So I really can't take credit for either one. Not God, and I'm definitely not the Antichrist. How do I know that? Well, there was a Catholic priest that came on our cruise, and he looked at me and he said, "Actually, I asked him. I said, 'Father, do you think I'm the Antichrist?'" And he said, "Well, you know what? First, I did, but you're not." So that's my best evidence. Catholic father looked me right in the eye and told me I wasn't. Be fun to hear from him. God, that was a great cruise. First time caller line, you're on the air. Hello. Hello. Yes, sir. Yes, turn your radio off. God, that was a great cruise. Turn it off.
+All. Well, thank you. I'm not God. I'm not God. Nor am I the Antichrist. So I really can't take credit for either one. Not God, and I'm definitely not the Antichrist. How do I know that? Well, there was a Catholic priest that came on our cruise, and he looked at me and he said, "Actually, I asked him. I said, 'Father, do you think I'm the Antichrist?'" And he said, "Well, you know what? First, I did, but you're not." So that's my best evidence. Catholic father looked me right in the eye and told me I wasn't. Be fun to hear from him. God, that was a great cruise. First time caller line, you're on the air. Hello.
+
+[00:53:05] Caller 10:  
+Hello. Art?
+
+[00:53:06] Art Bell:  
+Yes, sir. Yes, turn your radio off. God, that was a great cruise. Turn it off.
 
 [00:53:09] Caller 10:  
 Yes, we're off. I had a little news flash that was very very strange the other day that I heard on the ABC radio network here in San Antonio.
@@ -3150,25 +3156,43 @@ Mm Mm-hmm.
 Mm-hmm. So,
 
 [03:09:34] Caller 46 (Mike):  
-Speaking of credibility, I just saw on one of the tabloids this morning. I was in a store, and they had a picture on the front page of the Martian life forms, and it looked like a blown up picture of a some sort of insect, a fly or something. Really? And at the bottom of the front page, they had the face, the Mar, the Martian, the face on Mars.
+Speaking of credibility, I just saw on one of the tabloids this morning. I was in a store, and they had a picture on the front page of the Martian life forms, and it looked like a blown up picture of a some sort of insect, a fly or something.
+
+[03:09:56] Art Bell:  
+Really?
+
+[03:09:57] Caller 46 (Mike):  
+And, and at the bottom of the, the front page, they had the face, the Mar, the Martian,
 
 [03:10:03] Art Bell:  
 Yes.
 
+[03:10:03] Caller 46 (Mike):  
+the face on Mars.
+
+[03:10:04] Art Bell:  
+Yes.
+
 [03:10:04] Caller 46 (Mike):  
-Yes. And I just bought Mark Carlotto's book last week, as a matter of fact.
+And I just bought Mark Carlotto's book last week, as a matter of fact.
 
 [03:10:08] Art Bell:  
 Oh yes.
 
 [03:10:08] Caller 46 (Mike):  
-Which is you know very credible and goes into quite quite a bit detail about it.
+Which is you know very credible and goes into
+
+[03:10:11] Art Bell:  
+Of course.
+
+[03:10:12] Caller 46 (Mike):  
+quite, quite a bit of detail about it.
 
 [03:10:14] Art Bell:  
-Or
+Oh, he's a credible scientist.
 
 [03:10:14] Caller 46 (Mike):  
-Is a credible scientist? They stick it in a tabloid, and that kind of, you know, takes away from the credibility of it.
+But then they stick it in a tabloid, and that kind of, you know, takes away from the credibility of it.
 
 [03:10:21] Art Bell:  
 Yeah. Well, we're look. We're lucky we didn't see the bug you talked about crawling across the face. The way the tabloids do it. I wonder how they could get a bacteria to look like a microscopic chupacabra from Mars. Anyway, west of the Rockies, you're on the air. Hi.

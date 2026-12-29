@@ -122,8 +122,8 @@ No, I didn't. No, I just told him about it. He meant doing it to other students.
 [00:20:46] Art Bell:  
 Oh, I see. Yeah, but he had just threatened you with expulsion for doing it.
 
-[00:20:49] Barry E. Taff:  
-Yeah,
+[00:20:48] Barry E. Taff:  
+Yeah. Yeah.
 
 [00:20:49] Art Bell:  
 And so you're telling him about his own scar. Okay.
