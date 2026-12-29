@@ -1461,10 +1461,16 @@ I would like to fax you a copy of the drawing. I've not read your book, nor even
 What is your drawing, sir?
 
 [02:34:11] Caller 6 (Kelly):  
-It's a wheel within a wheel, and if you read the Bible in Ezekiel, of course, it talks about a wheel within a wheel, and wheels all about.
+It's a wheel within a wheel, and if you read the Bible in Ezekiel, of course, it talks about a wheel within a wheel, and wheels all about. And...
 
-[02:34:23] Art Bell:  
-And it does. There's no question about it. It sure does. All right. Well, thank you very much for the call, and I'm sure you've heard that reference before, Doug.
+[02:34:24] Art Bell:  
+It does. There's no question about it.
+
+[02:34:26] Caller 6 (Kelly):  
+It sure does.
+
+[02:34:27] Art Bell:  
+All right. Well, thank you very much for the call, and I'm sure you've heard that reference before, Doug.
 
 [02:34:33] Doug Ruby:  
 I can't. I can't believe the perception of your listeners here. He's dead on. There is information in the Bible about this machine, and other places. There are some written instructions out there.
@@ -2442,7 +2448,13 @@ Man, what a show.
 I know.
 
 [03:18:35] Caller 24 (Andy):  
-I mean, come on. Quickening is not enough to describe how things are coming together. Yep. The way all these areas of consciousness, awareness, reality, all of this stuff is obviously one. As God is everything. Well, how could God be everything? Well, lo and behold, everything is. All the stuff is all jumbled up. It's amazing. I love this guy. The way he incorporated the metaphysical aspects of what he's doing so so easily and so.
+I mean, come on. Quickening is not enough to describe how things are coming together.
+
+[03:18:43] Art Bell:  
+Yep.
+
+[03:18:44] Caller 24 (Andy):  
+The way all these areas of consciousness, awareness, reality, all of this stuff is obviously one. As God is everything. Well, how could God be everything? Well, lo and behold, everything is. All the stuff is all jumbled up. It's amazing. I love this guy. The way he incorporated the metaphysical aspects of what he's doing so so easily and so.
 
 [03:19:19] Art Bell:  
 I know the only thing that really bothers me about what happened tonight.

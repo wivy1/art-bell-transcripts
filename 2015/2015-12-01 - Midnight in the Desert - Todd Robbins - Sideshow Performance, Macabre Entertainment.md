@@ -998,7 +998,7 @@ Yeah.
 I'm. I have not watched. What's it all about?
 
 [01:23:05] Todd Robbins:  
-Well, Investigation Discovery is a one of the Discovery Channels, one of the networks that-
+Well, Investigation Discovery is a one of the Discovery Channels, one of the networks that Discovery Communications has.
 
 [01:23:13] Art Bell:  
 Oh, yes. Yes, yes, yes. I understand that.
@@ -1682,7 +1682,19 @@ Can you explain fire eating?
 What was that?
 
 [02:02:31] Art Bell:  
-Can you explain fire eating? That's another one. All right, hold on. We're at this break.
+Can you explain fire eating? That's another one.
+
+[02:02:33] Todd Robbins:  
+Yeah.
+
+[02:02:34] Art Bell:  
+All right.
+
+[02:02:35] Todd Robbins:  
+Yeah.
+
+[02:02:35] Art Bell:  
+Hold on, hold on. We're, we're at this break.
 
 [02:02:38] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. To some, Nessie may be a mythical creature, but Scotland was once home to enormous dinosaurs that waded in shallow waters. Researchers from the University of Edinburgh have stumbled across several hundred footprints in a coastal lagoon on the Isle of Skye, which were dated to the Middle Jurassic period, some 170 million years ago. The size of the prints, up to 70 centimeters across, suggests they were left by early sauropods, which had a bigger footprint than a T. rex. Sauropods were also the largest creatures to have ever lived on land. These massive plant eaters weighed around 20 tons, were up to 15 meters long, and several stories high. This discovery also heralds the largest set of dinosaur footprints ever to be located in Scotland, and it helps to piece together how and where these large creatures might have lived. Sauropods weren't swimmers, but they could have moved around knee deep in the brackish lagoons. Scientists speculate that they might have traveled to the lagoon for food, or perhaps for protection from other predators. Since few fossils survive the Middle Jurassic period, and even fewer sauropod tracks have been discovered around the world, this rare find could lead us to understand how the creatures might have walked over the course of their evolution.

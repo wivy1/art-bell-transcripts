@@ -2382,16 +2382,22 @@ And Premier Gorbachev also made an almost identical statement once that I'm awar
 Right.
 
 [02:23:13] Ron Regehr:  
-And just during the break, I highlighted some on the Planetary Defense Workshop participants. There's let's see, seven, eight pages, three, fifteen people per page. Chief of the Kinetic Impact Branch at Phillips Laboratories at Kirtland Air Force Base, the Director of Advanced Projects at Edwards Air Force Base, Chief Scientist, Planetary Institute at Tucson, the Ondřejov Astronomical Observatory from the Czech Academy of Science in the Czech Republic, Russian Federal Nuclear Center, Novgorod Region, Russia. Chief Scientist, the Pentagon, the head of International Security Consulting, Russian Federal Nuclear Center, at Chelyabinsk Region, Russia. The National Astronomical Observatory, at Mitaka, Tokyo, Japan. The Planetary Defense Mission Planner, from Vandenberg Air Force Base, Lawrence Livermore Labs, Ames Research Center, NASA, Department of Energy. Goes on and on and on. Lunar planetary labs, Russian Federal Nuclear Center. I named those before. Why?
+And just during the break, I highlighted some on the Planetary Defense Workshop participants. There's let's see, seven, eight pages, three, fifteen people per page. Chief of the Kinetic Impact Branch at Phillips Laboratories at Kirtland Air Force Base, the Director of Advanced Projects at Edwards Air Force Base, Chief Scientist, Planetary Institute at Tucson, the Ondřejov Astronomical Observatory from the Czech Academy of Science in the Czech Republic, Russian Federal Nuclear Center, Novgorod Region, Russia. Chief Scientist, the Pentagon, the head of International Security Consulting, Russian Federal Nuclear Center, at Chelyabinsk Region, Russia. The National Astronomical Observatory, at Mitaka, Tokyo, Japan. The Planetary Defense Mission Planner, from Vandenberg Air Force Base, Lawrence Livermore Labs, Ames Research Center, NASA, Department of Energy. Goes on and on and on. Lunar planetary labs, Russian Federal Nuclear Center. I named those before.
 
-[02:24:36] Art Bell:  
-Why are the two of you? I'm curious. Why are the two of you deciding to come forward now after all this time?
+[02:24:35] Art Bell:  
+Why - why are the two of you? I'm curious. Why are the two of you deciding to come forward now after all this time?
 
 [02:24:43] Ron Regehr:  
-Derrel, you want to have that one first?
+Derrel, you want to have that one first, or you want me to go?
 
 [02:24:45] Derrel Sims:  
-Well, okay. I was asked that question by a movie producer just recently. I can imagine. Wants to. There's an offer to make a movie based on some of the things I'm relating here in my life. And basically, what it amounts to is, he said, "Why are you coming forward with this kind of information? Why are you putting this finally in a book after 34 years of investigations, why are you coming forward with physical evidence?" And he said, and I understand that there's a lot better evidence that you have, even than implants, as great as that stuff is. Why? And I said, well, I didn't think until this year that I could really make a case. I said, I think we can now.
+Well, okay. I was asked that question by a movie producer just recently.
+
+[02:24:53] Art Bell:  
+Mm-hmm. I can imagine.
+
+[02:24:53] Derrel Sims:  
+And he wants to - There's an offer to make a movie based on some of the things I'm relating here in my life. And basically, what it amounts to is, he said, "Why are you coming forward with this kind of information? Why are you putting this finally in a book after 34 years of investigations, why are you coming forward with physical evidence?" And he said, and I understand that there's a lot better evidence that you have, even than implants, as great as that stuff is. Why? And I said, well, I didn't think until this year that I could really make a case. I said, I think we can now.
 
 [02:25:33] Art Bell:  
 I know that you work closely with Dr. Roger Leir, and we've had him on the air. And you told me something the other day, something that Dr. Leir is into that is new. What's he doing?
@@ -2544,10 +2550,16 @@ Edgar Mitchell.
 Edgar Mitchell has also said that. Okay. So, as a matter of fact, I have news from a reporter in Hawaii who's a friend of mine, that Buzz Aldrin did a talk, and at the end of the talk, very much at the very end, he uncovered a palette with a picture of a typical gray, and he pointed at it, and without a smile on his face, he said, "These guys really exist," and there was just this sudden silence in the room. He didn't laugh. There was some a little nervous chuckling out in the audience, and it was over. But he said that.
 
 [02:34:19] Derrel Sims:  
-Well, it's interesting that NASA specialists, NASA's primary investigator Farouk El-Baz, makes statements commonly concerning the huge, large spires that have been spotted on the moon by our people, and some of them is five and six times the height of the Empire State Building. Yep.
+Well, it's interesting that NASA specialists, NASA's primary investigator Farouk El-Baz, makes statements commonly concerning the huge, large spires that have been spotted on the moon by our people, and some of them is five and six times the height of the Empire State Building.
+
+[02:34:43] Art Bell:  
+Yep.
+
+[02:34:44] Derrel Sims:  
+He said these -
 
 [02:34:44] Art Bell:  
-Richard C. Hoagland has talked about this. People say he's crazy as a loon. You know, glass or crystal spires rising off the face of the moon. As a matter of fact, he made a rather compelling story that one of our spacecraft, which terminated boom like that ran into one of these things.
+Richard Hoagland has talked about this. People say he's crazy as a loon. You know, glass or crystal spires rising off the face of the moon. As a matter of fact, he made a rather compelling story that one of our spacecraft, which terminated boom like that ran into one of these things.
 
 [02:35:06] Derrel Sims:  
 Well, this seems rather interesting to me that a NASA, a current employee and one of the highest-ranking people in his entire field, would make public statements like this. And his statement was that we probably are looking at the possibility of alien artifacts, as you know, as we describe them. He said, and then maybe we're not understanding what we're seeing. He said, but these are not made from the materials that's made from the moon.

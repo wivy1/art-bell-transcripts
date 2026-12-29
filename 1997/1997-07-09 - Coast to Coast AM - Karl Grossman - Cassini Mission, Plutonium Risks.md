@@ -911,7 +911,7 @@ Good morning, Art. My name is Scott, and I'm calling from southwestern British C
 All right.
 
 [01:15:53] Caller 6 (Scott):  
-I'm calling about- call last week about the space program. I'm calling this week about the space program.
+I'm- I'm calling about- call la- last week about the space program. I'm calling this week about the space program.
 
 [01:15:58] Art Bell:  
 Okay.
@@ -1739,7 +1739,7 @@ Good morning, Art. My name is Scott, and I'm calling from southwestern British C
 All right.
 
 [01:58:04] Caller 16 (Scott):  
-I'm calling about- call last week about the space program. I'm calling this week about the space program.
+I'm- I'm calling about- call la- last week about the space program. I'm calling this week about the space program.
 
 [01:58:09] Art Bell:  
 Okay.

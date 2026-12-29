@@ -800,7 +800,13 @@ Yeah, the rubbing plate is the second half of the machine down below the dials a
 Yeah, that's correct.
 
 [00:49:42] Art Bell:  
-So you've got these phone cords wrapped around your head. Yeah. Which are coils, in fact. And plug into the machine, and so you've got these around your head, and now you're rubbing this plate in a counterclockwise or clockwise position. What's the difference?
+So you've got these phone cords wrapped around your head.
+
+[00:49:46] Steven Gibbs:  
+Yeah.
+
+[00:49:47] Art Bell:  
+Which are coils, in fact. And plug into the machine, and so you've got these around your head, and now you're rubbing this plate in a counterclockwise or clockwise position. What's the difference?
 
 [00:49:58] Steven Gibbs:  
 It don't matter. It the current flows in both directions, so it doesn't matter.
@@ -1481,7 +1487,13 @@ And this happened while you were using his machine. You saw all this.
 Yeah, yeah. It was. I had the machine on at the time, and I started to feel a little dizzy. And I also remembered that. Well, maybe I got a little nervous too. That's possible.
 
 [01:28:14] Art Bell:  
-I can understand that. Yeah. No question about it. It would make me. It's going to make me nervous to try it too.
+I can understand that.
+
+[01:28:15] Augie Nost:  
+Yeah.
+
+[01:28:16] Art Bell:  
+No question about it. It would make me. It's going to make me nervous to try it too.
 
 [01:28:20] Augie Nost:  
 Yeah.
@@ -1847,7 +1859,13 @@ You know, I'm going to answer your question. I understand. Thank you. That as pe
 Yeah.
 
 [01:44:25] Art Bell:  
-And 200 people before you even went on the air voted, and you were voted as being reasonably credible, right, sort of in the middle. Yeah. But as the program has gone on, your credibility rating, Steven, has gone back to 1955. So you know, I understand, Steven, why people react the way they do to what you say. But the reason I brought you back is because I think there is something to you, and I see the principles involved in your machine. Does it work? Hell, I don't know. Maybe I'm about to find out.
+And 200 people before you even went on the air voted, and you were voted as being reasonably credible, right, sort of in the middle.
+
+[01:44:34] Steven Gibbs:  
+Yeah.
+
+[01:44:35] Art Bell:  
+But as the program has gone on, your credibility rating, Steven, has gone back to 1955. So you know, I understand, Steven, why people react the way they do to what you say. But the reason I brought you back is because I think there is something to you, and I see the principles involved in your machine. Does it work? Hell, I don't know. Maybe I'm about to find out.
 
 [01:45:03] Steven Gibbs:  
 Yeah, I would say so.
@@ -1865,7 +1883,13 @@ The 27th of this month.
 Yeah.
 
 [01:45:22] Art Bell:  
-So that's like 17 days from now. Yep. All right. So you know, in answer to the caller's question, until I have done this myself, how can I make that judgment? I just know that Steven really has been building these, and that I really have talked to people who have used them and claim they work. I brought one on the air a little while ago. So, you know, I would say to people in the listening audience, you ought not judge a book by its cover, and people do that, and it's perhaps a gigantic mistake. Anyway, first-time caller line, you're on the air with Steven Gibbs.
+So that's like 17 days from now.
+
+[01:45:24] Steven Gibbs:  
+Yep.
+
+[01:45:27] Art Bell:  
+All right. So you know, in answer to the caller's question, until I have done this myself, how can I make that judgment? I just know that Steven really has been building these, and that I really have talked to people who have used them and claim they work. I brought one on the air a little while ago. So, you know, I would say to people in the listening audience, you ought not judge a book by its cover, and people do that, and it's perhaps a gigantic mistake. Anyway, first-time caller line, you're on the air with Steven Gibbs.
 
 [01:46:00] Caller 2 (Doug):  
 Aloha, Steve. Aloha, Art. Hi there, Doug in Honolulu, Hawaii.
@@ -1886,7 +1910,7 @@ God, I never thought about that, Steven. If you were to go, we already have emer
 Yeah, yeah. But see, the thing that people don't realize is the unit puts an extremely powerful tachyon field around you that repels any chance for coming down with any of these viruses. And not only that, you probably wouldn't stay there long enough to contract something.
 
 [01:47:17] Art Bell:  
-Well, I don't know if you can say that. I mean, all it takes is one person in the year 2006 to go, and you're there. You are. But I mean, your machine may take care of it. That's a good answer. Wildcard line, you're on the air with Steven Gibbs. Hello.
+Well, I don't know if you can say that. I mean, all it takes is one person in the year 2006 to go, and you're- there you are. But I mean, your machine may take care of it. That's a good answer. Wildcard line, you're on the air with Steven Gibbs. Hello.
 
 [01:47:33] Caller 3 (Kathy):  
 Good morning, Art. This is Kathy in Reno.

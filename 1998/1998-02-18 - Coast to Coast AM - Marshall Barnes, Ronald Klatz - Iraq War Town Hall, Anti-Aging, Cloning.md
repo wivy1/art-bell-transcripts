@@ -1196,10 +1196,16 @@ I mean, you look at Dick Clark, for example.
 Well, he ain't doing it with vitamins alone. Let me put it that way.
 
 [01:54:35] Art Bell:  
-I always suspected that, and I always rather suspected that the upper crust, the financially stable and rich, have been doing this for some time,
+I always suspected that, and I always rather suspected that the upper crust, the financially stable and rich, have been doing this for some time?
 
 [01:54:47] Ronald Klatz:  
-Quite some time, and you know, anti-aging medicine is a it's a very serious technology, and the good news is it's available to anyone who's willing to educate themselves, anyone who's willing to make an effort. It's very very inexpensive life insurance. You can get started on an anti-aging medical program for as little as $1,000 a year.
+Quite some time.
+
+[01:54:48] Art Bell:  
+I thought so.
+
+[01:54:48] Ronald Klatz:  
+And you know, anti-aging medicine is a it's a very serious technology, and the good news is it's available to anyone who's willing to educate themselves, anyone who's willing to make an effort. It's very very inexpensive life insurance. You can get started on an anti-aging medical program for as little as $1,000 a year.
 
 [01:55:08] Art Bell:  
 Wow.

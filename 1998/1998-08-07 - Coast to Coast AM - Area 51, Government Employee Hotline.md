@@ -1501,10 +1501,10 @@ I understand. Now, I want to try something out on you. You have these remarkably
 Yes.
 
 [00:57:54] Art Bell:  
-I understand you're going to write a book, publish a book, and most people who write books and publish books want publicity to sell their books.
+I understand you're going to write a book, publish a book, and most people who write books and publish books want publicity to sell their books, yes?
 
 [00:58:03] Caller 9:  
-Yes. Sure.
+Sure.
 
 [00:58:05] Art Bell:  
 So, would it not be advantageous to you to take one of the more intriguing photographs and send it to somebody like me, who would then interview you when your book comes out?

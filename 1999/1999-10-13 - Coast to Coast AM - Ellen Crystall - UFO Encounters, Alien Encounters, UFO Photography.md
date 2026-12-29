@@ -193,7 +193,25 @@ I frustrate them usually.
 Yeah. I had. Yeah. Well, I won't say what group in, but they come.
 
 [00:31:47] Art Bell:  
-I know who they are. I mean, okay. They wear ties. They ride bikes. Right. They're very nice, and you know, usually they finally give up on me and say, well, please take this and read it, and we'll see you later.
+I know who they are. I mean-
+
+[00:31:48] Caller 2:  
+Okay.
+
+[00:31:49] Art Bell:  
+They wear ties. They ride bikes.
+
+[00:31:50] Caller 2:  
+Right.
+
+[00:31:50] Art Bell:  
+They're very nice, and you know, usually they-
+
+[00:31:52] Caller 2:  
+Nice.
+
+[00:31:53] Art Bell:  
+They finally give up on me and say, well, please take this and read it, and we'll see you later.
 
 [00:31:57] Caller 2:  
 I know. Well, I've already ordered both of the videos they have on the TV and the Bible and all that to see it. You know, get curious.
@@ -3105,10 +3123,10 @@ Yeah. I'm sorry, Flatbush.
 That's all right.
 
 [03:32:53] Art Bell:  
-Flatbush.
+Flatbush. I don't know why.
 
-[03:32:54] Ellen Crystall:  
-I don't know why. Yeah. I mean, there are military bases all over. But you know, I mean, I've been in touch with the air traffic controllers at the airport that's closest to Pine Bush, and I've talked to military people. And I mean, there may be one. If there's one experimental plane like out of the base, that's all there is, you know. And in fact, a number of years ago, somebody like the media kept claiming there were a group of ultralight pilots flying across New York State.
+[03:32:55] Ellen Crystall:  
+Yeah. I mean, there are military bases all over. But you know, I mean, I've been in touch with the air traffic controllers at the airport that's closest to Pine Bush, and I've talked to military people. And I mean, there may be one. If there's one experimental plane like out of the base, that's all there is, you know. And in fact, a number of years ago, somebody like the media kept claiming there were a group of ultralight pilots flying across New York State.
 
 [03:33:32] Art Bell:  
 That was right. Information trying to freak people.
@@ -4424,7 +4442,13 @@ Well, have at it.
 Okay.
 
 [04:37:15] Art Bell:  
-All right. Have at it. Yep. See you later. That was pretty good. He had the answer ready. I mean, that was the problem that he would have subconsciously suggested what I dream, but he only told me it's like ripping a hundred dollar bill in half, right? Pretty good. We'll see. West of the Rockies, you're on the air. Hello.
+All right. Have at it. Yep.
+
+[04:37:17] Caller 23:  
+See you later.
+
+[04:37:21] Art Bell:  
+That was pretty good. He had the answer ready. I mean, that was the problem that he would have subconsciously suggested what I dream, but he only told me it's like ripping a hundred dollar bill in half, right? Pretty good. We'll see. West of the Rockies, you're on the air. Hello.
 
 [04:37:37] Caller 24:  
 Oh, let me get the radio.

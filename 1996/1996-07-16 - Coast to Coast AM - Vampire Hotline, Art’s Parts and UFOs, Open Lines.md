@@ -2440,13 +2440,19 @@ You know, it's just you don't get that sound that this person is savvy for being
 Well, yes, I know, but what's to suggest that ignorance or even a lack of the ability to spell or read does not survive the ages? I'm sure that it does.
 
 [02:18:04] Caller 29 (Rex):  
-Well, all right, I would just think that they would learn learn to speak a little better.
+Well, all right, I would just think that they would learn-
+
+[02:18:08] Art Bell:  
+Yeah.
+
+[02:18:08] Caller 29 (Rex):  
+Learn to speak a little better.
 
 [02:18:10] Art Bell:  
-Well, not everybody is a public speaker. Oh, yeah,
+Well, not everybody is a public speaker. And, and, and-
 
-[02:18:14] Caller 29 (Rex):  
-absolutely. No, I understand. I mean, you know, they could be nervous on the radio. Hey, I'm even nervous too.
+[02:18:13] Caller 29 (Rex):  
+Yeah, oh yeah, absolutely. No, I understand. I mean, you know, they could be nervous on the radio. Hey, I'm even nervous too.
 
 [02:18:18] Art Bell:  
 See?

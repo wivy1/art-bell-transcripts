@@ -383,7 +383,13 @@ Okay. All it's not rocket science. It's very simple. We started out looking at d
 Cabal makes it-it almost sounds too formal. All right, this is-and people tend to put labels on things, and it's so easy to haul up your latest hate group and say, "Okay, they're responsible." In fact, it's not that simple. There's an awful lot of gamesmanship. There's an awful lot of deception. There's an awful lot of-you know-leading with your left when you're doing something over on the right. But somebody, for whatever reason, has made a concerted effort to keep us from knowing that the human race has a much more extraordinary history than most of the textbooks talk about, and as the space program developed, they made darn sure that the data that came back to Earth first was filtered through key eyes and hands. And what the American people, and the political people, and the so-called people in responsible positions at NASA and others got was sanitized information. Because it's now very obvious that 99.9% of the space agency doesn't know what's out there.
 
 [00:47:50] Art Bell:  
-All right. Well, then, Richard, are you saying that this group, whoever they are, whatever they are, need a means to communicate and coordinate? And was it then your suspicion that this group of clothing stores somehow was a front for or involved in this coordination in communication? Is that what it comes down to?
+All right. Well, then, Richard, are you saying that this group, whoever they are, whatever they are-
+
+[00:47:56] Richard C. Hoagland:  
+Mm-hmm.
+
+[00:47:56] Art Bell:  
+Need a means to communicate and coordinate? And was it then your suspicion that this group of clothing stores somehow was a front for or involved in this coordination in communication? Is that what it comes down to?
 
 [00:48:15] Richard C. Hoagland:  
 No, that's what it comes down to. I use the comparison with the old Man from U.N.C.L.E. TV series, where you would enter the little dry cleaning store,

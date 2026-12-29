@@ -885,7 +885,13 @@ Yeah.
 And I have to wonder, frankly, whether there was total destruction.
 
 [02:19:19] Nicholas J. Begich:  
-Yeah, because you know in this case, as as we're as we're speaking, as even if some of this were to escape into the environment, be picked up and absorbed by people, and then and then hit with this new class of weapons resonating at the right frequencies, we've got big problems. And you know whether it's accidental, deliberate, the whole you know war is ugly, war is horrible. We all agree on that. But maybe these weapons go you know go to the same classification as what we found in the trenches in World War One-that you know, biological or in that case, chemical agents were inhumane-and maybe that's really what we're talking about here: is the inhumanity of a weapon system that can create these kind of effects, and the need for them becomes somewhat questionable, particularly when you consider these technological transfers to the Department of Justice, when you consider the whole concept of the military in this case, looking at the introduction of new technologies that they know full well run counter to American values, and they actually spell it out in their own documents, and yet they're looking for ways to bring them.
+Yeah, because you know in this case, as as we're as we're speaking, as even if some of this were to escape into the environment, be picked up and absorbed by people, and then and then hit with this new class of weapons resonating at the right frequencies, we've got big problems. And you know whether it's accidental, deliberate, the whole you know war is ugly, war is horrible. We all agree on that. But maybe these weapons go you know go to the same classification as what we found in the trenches in World War One-that you know, biological or in that case, chemical agents were inhumane-and maybe that's really what we're talking about here: is the inhumanity of a weapon system that can create these kind of effects, and the need for them becomes somewhat questionable, particularly when you consider these technological transfers to the Department of Justice, when you consider the whole concept of the military in this case, looking at the introduction of new technologies that they know full well run counter to American values, and they actually spell it out in their own documents.
+
+[02:20:25] Art Bell:  
+All right.
+
+[02:20:25] Nicholas J. Begich:  
+And yet they're looking for ways to bring them.
 
 [02:20:26] Art Bell:  
 All right, Doctor, back to the phones, East of the Rockies. You're on the air with Doctor Nick Begich. Hello.
@@ -1256,13 +1262,25 @@ And assuming that we got into a world war, would Would the electromagnetic field
 In other words, is there a defense against this kind of weapon? That's a really good question.
 
 [02:45:30] Nicholas J. Begich:  
-Okay, let's take the first part in terms of the other world powers. There's an article that appeared that we got after publication of our book. It was published in the summer 1993, and it referenced a front page article on April 2nd in a circular in the Soviet Union, or actually Russia. And I'm not sure how to pronounce it. I'm going to just massacre this word. It's the best spell it. I-Z-V-E-S-T-I-A. Izvestia. Yep, and that's an official was formerly an official Soviet government newspaper. On April 2nd of '93, they made an overture to the United States to join with them in their scientific research on SDI, on strategic defense initiatives, Star Wars weapons. And when I read this article, it was stunning because it it actually it's a ground based Star Wars weapon system that talks about utilization of antenna arrays to generate 1 billion watts for the purpose of knocking out missiles by first being able to track them with the same system and then knock them out by creating a plasma in front of them that causes them to hit these enormous drag forces, causing them to break up and basically crash. It also mentions biological effects and all of the effects that we've associated with HAARP in this article, referenced in referencing this Soviet former Soviet news publication. So, yeah, I think it's fair to say that these weapons exist on some level, certainly in the Soviet Union, based on that and based on the earlier woodpecker technology.
+Okay, let's take the first part in terms of the other world powers. There's an article that appeared that we got after publication of our book. It was published in the summer 1993, and it referenced a front page article on April 2nd in a circular in the Soviet Union, or actually Russia. And I'm not sure how to pronounce it. I'm going to just massacre this word. It's the best spell it. I-Z-V-E-S-T-I-A.
+
+[02:45:59] Art Bell:  
+Izvestia.
+
+[02:46:01] Nicholas J. Begich:  
+Yep, and that's an official- was formerly an official Soviet government newspaper. On April 2nd of '93, they made an overture to the United States to join with them in their scientific research on SDI, on strategic defense initiatives, Star Wars weapons. And when I read this article, it was stunning because it it actually it's a ground based Star Wars weapon system that talks about utilization of antenna arrays to generate 1 billion watts for the purpose of knocking out missiles by first being able to track them with the same system and then knock them out by creating a plasma in front of them that causes them to hit these enormous drag forces, causing them to break up and basically crash. It also mentions biological effects and all of the effects that we've associated with HAARP in this article, referenced in referencing this Soviet former Soviet news publication. So, yeah, I think it's fair to say that these weapons exist on some level, certainly in the Soviet Union, based on that and based on the earlier woodpecker technology.
 
 [02:47:12] Art Bell:  
 All right. Having said that, then go to the second part of the question that I asked: Is there, would there be, assuming a high-powered HAARP was operating and aimed at us, would there be a defense against it? And if so, what would that be?
 
 [02:47:28] Nicholas J. Begich:  
-Okay, there's a couple of things that have come up. First of all, Phillips Laboratories, which is sort of the branch of the Air Force, that's actually where John Hanscom, or excuse me, where Heckscher works at Hanscom Air Force Base, is at the same time as they're developing the HAARP technologies, are also developing what they call hardening technologies. When you go to Phillips Laboratory on the World Wide Web, you'll see a listing of their major projects, and you'll see a number of projects associated with hardening technologies to guard against electromagnetic radiations of high yields. In other words, we want to be able to protect against these kinds of systems. So the same lab that's developing HAARP is also, in part, developing those technologies. All right,
+Okay, there's a couple of things that have come up. First of all, Phillips Laboratories, which is sort of the branch of the Air Force, that's actually where John Hanscom, or excuse me, where Heckscher works at Hanscom Air Force Base, is at the same time as they're developing the HAARP technologies, are also developing what they call hardening technologies. When you go to Phillips Laboratory on the World Wide Web, you'll see a listing of their major projects.
+
+[02:47:52] Art Bell:  
+Yes, sir.
+
+[02:47:53] Nicholas J. Begich:  
+And you'll see a number of projects associated with hardening technologies to guard against electromagnetic radiations of high yields. In other words, we want to be able to protect against these kinds of systems. So the same lab that's developing HAARP is also, in part, developing those technologies. All right,
 
 [02:48:09] Art Bell:  
 Well, all right, Doctor, we've got to hold it there, and we'll finish up on this subject when we come back after the bottom of the hour. Very interesting.
@@ -1288,7 +1306,13 @@ And there's, in fact, the document we drew from was a United States Senate repor
 Insane. Absolutely, you know. And the funny thing is, Doctor, there was a day in this country when if you had told me that our government was feeding nuclear this or that to children or pregnant women, I they would have been fighting words for me.
 
 [02:53:05] Nicholas J. Begich:  
-You bet. And all of us feel that way, and we all feel a sense of betrayal when our government, that's supposed to represent us, has engaged in this kind of behavior. This is what we expect of the countries that we were in a cold war with, and yet the same kind of things going on within this country is abominable. And the idea that they would continue along these lines, which I believe they have, and I think we prove it, lay it out very clearly in our work. That you know this is not science fiction. This is not something that we dreamed up. We have put together the source documents. We know it's the tip of a very large iceberg, but it is sufficient to cause anyone who reads this material to come to a conclusion that hey, this deserves a public airing at a minimum, and you know at best a moratorium on this science till we can really truly assess what we're about to embark on here in this technology.
+You bet. And all of us feel that way, and we all feel a sense of betrayal when our government, that's supposed to represent us, has engaged in this kind of behavior. This is what we expect of the- of the countries that- that we were in a cold war with.
+
+[02:53:20] Art Bell:  
+Mm-hmm.
+
+[02:53:20] Nicholas J. Begich:  
+And yet the same kind of things going on within this country is abominable. And the idea that they would continue along these lines, which I believe they have, and I think we prove it, lay it out very clearly in our work. That you know this is not science fiction. This is not something that we dreamed up. We have put together the source documents. We know it's the tip of a very large iceberg, but it is sufficient to cause anyone who reads this material to come to a conclusion that hey, this deserves a public airing at a minimum, and you know at best a moratorium on this science till we can really truly assess what we're about to embark on here in this technology.
 
 [02:54:02] Art Bell:  
 Doctor, I want to give you one more chance here, and I also want to do it to be careful because the last time you gave out the number to order your book, it caused havoc in Alaska. So let's give the number very, very carefully, please.

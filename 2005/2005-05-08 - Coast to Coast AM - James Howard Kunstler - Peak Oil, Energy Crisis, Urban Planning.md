@@ -1494,7 +1494,7 @@ You're indeed the exact kind of place that he suggests will make out best in the
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:57] Art Bell:  
-Perhaps nothing is as it seems. Good morning, James Howard Kunstler is my guest, and what a dire message he carries. The book is called The Long Emergency. Which of the- If you imagine the economic, social changes that have been outlined tonight by my guest, then you have to imagine a drastic change in politics, because that reflects, of course, what's going on. And so, how will American politics change through this period of time? Any projections?
+Perhaps nothing is as it seems. Good morning. James Howard Kunstler is my guest, and what a dire message he carries. The book is called The Long Emergency. If you imagine the economic, social changes that have been outlined tonight by my guest, then you have to imagine a drastic change in politics, because that reflects, of course, what's going on. And so, how will American politics change through this period of time? Any projections?
 
 [02:35:43] James Howard Kunstler:  
 From me, Art?

@@ -473,10 +473,22 @@ Like water.
 Exactly. So if you shoot this shear thickening fluid, what they found was that suddenly it becomes rigid and absorbs the shock in that way. And then when that energy dissipates, it goes back to being soft. And a lot of the conjectures and many people looking at nano kind of structures to aid body armor have that same principle that you have a lot of, and we're looking at that as well. A lot of local decision-making units, and when there's a big change in the environment, like a bullet or heat or who knows what, or even a poison, that there's an appropriate change in the vest. So, some models propose using different kind of metals distributed around the fibers. You have to understand another thing about carbon nanotubes are, is that they can behave depending on how the chicken wire is twisted, either as a metal or as an insulator, even or the semiconductor. So you could achieve that by weaving appropriate nanotubes in, or using other methods.
 
 [00:59:50] Art Bell:  
-Professor, how is the knowledge to act programmed into the material? How does it know or understand to make that decision? What have you done to give that capability?
+Professor, how is the knowledge to act programmed into the material? How does it know or understand to make that decision? What have you done to give it that-
 
-[01:00:06] Bart Kosko:  
-To encode that memory structure, very much like litmus paper, which encodes the physical properties, the responses to acids and bases, and it's very structured. If you had something that responded only to high energy, for example, I said if you distributed some metal throughout, and there was an appropriate magnetic field, perhaps through another sensing device, then suddenly it would become very rigid and perhaps repel the bullet or whatever it is, the baseball bat that's striking the vest, depending upon the time lag. But you program it in advance. For example, we found in our paper that we also at the website on nanotubes, that and using those for little antennas. And studying how you could modify those to detect different frequencies. A lot of work done that by changing the length of the tube, you can change the kind of frequencies it codes for. Now, bear in mind, Art, that a little patch or patch they call it of nanotubes, one inch square, will contain trillions of nanotubes. And a lot of labs grow these all the time. They get all tangled up because of what's called the van der Waals force. But everyone's working on that to straighten that out. But there's a lot of tubes there, so you can technically encode the information you want in the length of the tube, in the kind of chemical bath that you give the tube.
+[01:00:03] Bart Kosko:  
+It's very much- exactly.
+
+[01:00:05] Art Bell:  
+That capability?
+
+[01:00:05] Bart Kosko:  
+Right, to encode that memory structure.
+
+[01:00:06] Art Bell:  
+Yes, yes.
+
+[01:00:07] Bart Kosko:  
+Very much like litmus paper, which encodes the physical properties, the responses to acids and bases, and it's very structured. If you had something that responded only to high energy, for example, I said if you distributed some metal throughout, and there was an appropriate magnetic field, perhaps through another sensing device, then suddenly it would become very rigid and perhaps repel the bullet or whatever it is, the baseball bat that's striking the vest, depending upon the time lag. But you program it in advance. For example, we found in our paper that we also at the website on nanotubes, that and using those for little antennas. And studying how you could modify those to detect different frequencies. A lot of work done that by changing the length of the tube, you can change the kind of frequencies it codes for. Now, bear in mind, Art, that a little patch or patch they call it of nanotubes, one inch square, will contain trillions of nanotubes. And a lot of labs grow these all the time. They get all tangled up because of what's called the van der Waals force. But everyone's working on that to straighten that out. But there's a lot of tubes there, so you can technically encode the information you want in the length of the tube, in the kind of chemical bath that you give the tube.
 
 [01:01:21] Art Bell:  
 So is it a material reaction that we're observing when it adapts? Is that something an actual material reaction, or is it some decision-making process that is made in some way I don't understand. A material can make any decision.

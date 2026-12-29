@@ -2766,10 +2766,10 @@ We need a good war, yeah.
 Yeah, Antarctica. I think it's the only one we could.
 
 [02:01:43] Art Bell:  
-We declare war on the Antarctic. Well, that would be like declaring war on the UN. Because that would be fine
+We declare war on the Antarctic. Well, that would be like declaring war on the UN. Because the Antarctic-
 
 [02:01:48] Caller 39 (Reagan):  
-Too.
+That'd be fine too.
 
 [02:01:49] Art Bell:  
 I understand. That's right. There are many, many countries we could start a full world war that way. Now you're really talking.
@@ -4559,7 +4559,7 @@ Okay. I'm calling about the new show on TLC. It's called Future Fantastic.
 Ah, I have heard of that somewhere.
 
 [02:56:44] Caller 63 (Bill):  
-Yeah. Guys, we're talking about the chicken that's crossed with the quail brain.
+Yeah. You guys were talking about the chicken that's crossed with the quail brain.
 
 [02:56:51] Art Bell:  
 That's right. Yes. And so the chicken makes sounds like the quail.
@@ -5738,13 +5738,37 @@ Well, listen, I would hope that you would call us from time to time, and particu
 Well, you know, I can't compromise anything though. I can give you the company line. That's about it.
 
 [03:27:39] Art Bell:  
-The company line, huh? Well, that's fine. That's fine. Well, let's do so on twenty meters some night, huh? I'll write you a letter to your P.O. box and we'll set up a schedule. Are you on the air on twenty over there already?
+The company line, huh? Well, that's fine. That's fine.
+
+[03:27:42] Caller 75 (Heavy Barrel):  
+Hey, let's QSO on twenty meters some night, huh?
+
+[03:27:45] Art Bell:  
+Um.
+
+[03:27:46] Caller 75 (Heavy Barrel):  
+I'll write you a letter to your P.O. box and we'll set up a sked.
+
+[03:27:49] Art Bell:  
+Are you on the air on twenty over there already?
 
 [03:27:51] Caller 75 (Heavy Barrel):  
-Oh yes. Well, can I give my call? It's protected. It's assigned to a P.O. box. They can't find my yeah. Okay,
+Oh yes.
 
-[03:27:59] Art Bell:  
-Go ahead and give your call then.
+[03:27:52] Art Bell:  
+Well-
+
+[03:27:52] Caller 75 (Heavy Barrel):  
+Can I give my call? It's protected.
+
+[03:27:55] Art Bell:  
+Um.
+
+[03:27:56] Caller 75 (Heavy Barrel):  
+It's assigned to a P.O. box. They can't find my street address.
+
+[03:27:58] Art Bell:  
+Yeah. Okay, go ahead and give your call then.
 
 [03:28:00] Caller 75 (Heavy Barrel):  
 All right. Anybody wishing to look up in an international call book and write to me, it's HL9RK. Hotel Lima Nine, Romeo Kilo.

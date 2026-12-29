@@ -1274,10 +1274,10 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 It is indeed, and we have Dr. Melvin Morse here. Very, very interesting man. Very interesting. Not the usual NDE interviews that we get. That's for sure. And there's going to be more of it in a moment. And yes, we're getting close to opening the phone lines, so don't despair. Crawl up near your phone. Get comfortable. Get ready. It's getting close. Here we go again. Dr. Melvin Morse back with us. Doctor, I'm reading a little of the material I got from your website, and one of the things it says here is that the effects of near-death experiences apparently, occasionally, in some way, affect the immune system.
 
 [01:26:45] Melvin Morse:  
-Absolutely.
+Absolutely. Sure.
 
 [01:26:46] Art Bell:  
-Sure. How so, and why so?
+How so, and why so?
 
 [01:26:48] Melvin Morse:  
 I think in two ways. One way is that it causes a personality transformation, which is for the positive. People that have near-death experiences generally feel connected with all of life. They have kind of an optimistic, upbeat point of view. They think that their lives have meaning, and just that alone will boost your immune system.
@@ -1582,14 +1582,14 @@ A bias.
 [01:50:22] Melvin Morse:  
 A bias, and there, I think, I don't think you can put them in the same category. Let me, real quick, I can tell you. I bought a house on the Oregon coast, and it was haunted by a ghost. And we heard the footsteps of this ghost all the time, and we heard a door opening, and then we saw the footsteps.
 
-[01:50:39] Art Bell:  
-Really?
+[01:50:38] Art Bell:  
+Really? Really?
 
 [01:50:40] Melvin Morse:  
-Yeah. Oh, yeah.
+Yeah. Oh, yeah. Yeah.
 
 [01:50:41] Art Bell:  
-Yeah. And you know, keep going.
+And- and you- no, keep going. And you saw footsteps?
 
 [01:50:43] Melvin Morse:  
 And so we thought to ourselves, well, this must be some sort of you know ghost.
@@ -2651,10 +2651,10 @@ Hello.
 I just wanted to ask him. I have fallen asleep and missed some of the show. I'm sorry. But how do you predict - how does he reconcile that people can predict things years ahead? And how can I know what the weather is going to be the next three months or even the next day without listening to the weather?
 
 [02:47:39] Art Bell:  
-All right.
+All right, Doc-
 
 [02:47:39] Melvin Morse:  
-Oh, okay. Because what my theory is that we use a certain part of our brain called our right temporal lobe to access a timeless, spaceless, sort of endless source of energy and knowledge that physicists would call non-local reality, which is you know, which is basically all of reality all wrapped up together, so the seeing the future and seeing the past, of course, then you know would be quite straightforward because you're accessing this timeless place. And I would use as evidence of that when you look at people like, for example, Edgar Cayce, who you know I think you know a credible sort of prophet. One thing that you notice about them is they can't tell you exactly when it's going to happen, you know. And Edgar Cayce himself said that when he was in these states, he couldn't really tell whether it's going to happen in 10 years or 100 years or 1,000 years.
+Oh, okay. Because what- what my- my theory is that we use a certain part of our brain called our right temporal lobe to access a timeless, spaceless, sort of endless source of energy and knowledge that physicists would call non-local reality, which is you know, which is basically all of reality all wrapped up together, so the seeing the future and seeing the past, of course, then you know would be quite straightforward because you're accessing this timeless place. And I would use as evidence of that when you look at people like, for example, Edgar Cayce, who you know I think you know a credible sort of prophet. One thing that you notice about them is they can't tell you exactly when it's going to happen, you know. And Edgar Cayce himself said that when he was in these states, he couldn't really tell whether it's going to happen in 10 years or 100 years or 1,000 years.
 
 [02:48:35] Art Bell:  
 Remote viewers have the exact same difficulty.

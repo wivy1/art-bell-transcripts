@@ -805,7 +805,19 @@ No,
 There was money on the table.
 
 [00:58:20] Caller 9:  
-No, no, I will not do that. I will. I will tell you a story. Not be short. If your other listeners' time, I had a very close girlfriend who I was with for some time, who was a stockbroker, and she handed me the paper one day and said, "Well, if you're so good at this, tell me which stocks I should buy in the market, and so forth." And I went bingity, and said this and this. These will go up. This will go down. Handed it over to her. Gave her twelve stocks, and that was it. The next day, she came back and she said, "If I had done what you said, I would have made $1 million today." I want you to help. I said, "I won't do it." Let's just say that relationship didn't last long.
+No, no, I will not do that. I will. I will tell you a story.
+
+[00:58:26] Art Bell:  
+Gotta be short.
+
+[00:58:26] Caller 9:  
+And I don't want to take up your other listeners' time.
+
+[00:58:28] Art Bell:  
+Yes.
+
+[00:58:29] Caller 9:  
+I had a very close girlfriend who I was with for some time, who was a stockbroker, and she handed me the paper one day and said, "Well, if you're so good at this, tell me which stocks I should buy in the market, and so forth." And I went bingity, and said this and this. These will go up. This will go down. Handed it over to her. Gave her twelve stocks, and that was it. The next day, she came back and she said, "If I had done what you said, I would have made $1 million today." I want you to help. I said, "I won't do it." Let's just say that relationship didn't last long.
 
 [00:58:59] Art Bell:  
 Not that.
@@ -1594,9 +1606,15 @@ I don't know. It's just like I just constantly wonder about it, you know. If I c
 All right. Well, listen, brother, I've got to go. We've got a break, and I've got to go. But Tom, call me again.
 
 [01:35:50] Caller 17 (Tom):  
-I'd love to. Thank you, Art. Thank you for everything.
+I'd love to. Thank you, Art.
 
 [01:35:51] Art Bell:  
+Right.
+
+[01:35:51] Caller 17 (Tom):  
+Thank you for everything.
+
+[01:35:52] Art Bell:  
 Take care. If you can hear us on a bus in Beijing. On a bus in Beijing, China. I'm Art Bell. This is Midnight in the Desert. And of course, if you're on a bus in Beijing, that was so cool. That really was cool. Imagine it. These days, you can do a radio program, and you've got a listener on a bus in Beijing. That really tops them all so far. I love getting calls from outside the area, but that one really took the cake. So, if you're out in the world somewhere, the wide world, reach us please for free using Skype, and simply put us in as MITD55. Five five? Anywhere in the rest of the world, MITD five five. That was cool, really cool. Okay, let's go. First-time caller, Houston. You're on the air.
 
 [01:37:01] Caller 18 (Jose):  
@@ -1819,7 +1837,13 @@ Oh, we did.
 Create themselves.
 
 [01:45:54] Art Bell:  
-Look, look, look, look. When you're looking at the caliphate, and you say who is responsible for that? The U.S. clearly. What we did in Iraq set the stage for everything going on right now. I agree. You know, that's not to say that it might not have happened anyway. But Mark, I've got to agree. We, it's our karma.
+Look, look, look, look. When you're looking at the caliphate, and you say who is responsible for that? The U.S. clearly. What we did in Iraq set the stage for everything going on right now.
+
+[01:46:10] Caller 20 (Mark):  
+I agree.
+
+[01:46:10] Art Bell:  
+You know, that's not to say that it might not have happened anyway. But Mark, I've got to agree. We, it's our karma.
 
 [01:46:21] Caller 20 (Mark):  
 Yep.
@@ -1939,7 +1963,13 @@ Well, I'm not sure that's Matrix, but it might be.
 You never know, eh?
 
 [01:51:55] Art Bell:  
-You never know. If it's all the digital world, it could be just a glitch. Yeah. When I saw this picture on my own website of people who spontaneously ceased to exist, I looked at that picture and I went, "Did you see it?".
+You never know.
+
+[01:51:57] Caller 22:  
+If it's all the digital world, it could be just a glitch.
+
+[01:52:05] Art Bell:  
+Yeah. When I saw this picture on my own website of people who spontaneously ceased to exist, I looked at that picture and I went, "Did you see it?".
 
 [01:52:17] Caller 22:  
 Yeah. Oh, by the way, Art, I would like to ask if you were all right and everyone was worried from DM Talk whether if you're okay and what happened to you.

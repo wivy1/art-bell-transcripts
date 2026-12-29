@@ -80,7 +80,13 @@ So I'm looking at it right now as I'm talking to you. Again, at first glance, it
 Yeah, I know.
 
 [00:25:56] Dale Kaczmarek:  
-Everything in front of your headset is just generally white, and there is some actually coming off the actual forehead into you know space here. Yeah. I have seen only maybe a handful of similar photographs. This could be a lot of different things. At first glance, it looks to me like some form of energy, maybe some form of ectoplasm, some sort of living energy.
+Everything in front of your headset is just generally white, and there is some actually coming off the actual forehead into you know space here.
+
+[00:26:06] Art Bell:  
+Yeah.
+
+[00:26:08] Dale Kaczmarek:  
+I have seen only maybe a handful of similar photographs. This could be a lot of different things. At first glance, it looks to me like some form of energy, maybe some form of ectoplasm, some sort of living energy.
 
 [00:26:28] Art Bell:  
 Okay, let me stop you right there.
@@ -569,7 +575,13 @@ I went there to investigate. I figured this had to be some form of optical illus
 Right.
 
 [01:18:43] Dale Kaczmarek:  
-At any the same time, they're very spontaneous, very random. I got there, could not find anybody to actually show me the location. Went there myself, began looking around. This is about maybe eight o'clock in the evening, a summer evening. This almost threw off for another half hour, 45 minutes or so. I began to see a strange mist beginning to form between a small tombstone and a tree. Oh. Wasn't ground fog. Wasn't smoke. It wasn't haze. It wasn't the humidity in the air. It began darting around rapidly between a tree and a tombstone. Some parts were more translucent. Other parts were more visually opaque. I said, "Well, I must at least get this on film. See what I can maybe analyze it later."
+At any the same time, they're very spontaneous, very random. I got there, could not find anybody to actually show me the location. Went there myself, began looking around. This is about maybe eight o'clock in the evening, a summer evening. This almost threw off for another half hour, 45 minutes or so. I began to see a strange mist beginning to form between a small tombstone and a tree.
+
+[01:19:04] Art Bell:  
+Oh.
+
+[01:19:05] Dale Kaczmarek:  
+Wasn't ground fog. Wasn't smoke. It wasn't haze. It wasn't the humidity in the air. It began darting around rapidly between a tree and a tombstone. Some parts were more translucent. Other parts were more visually opaque. I said, "Well, I must at least get this on film. See what I can maybe analyze it later."
 
 [01:19:23] Art Bell:  
 Of course.
@@ -641,7 +653,13 @@ Exactly. That's how ghost photographs are very often taken. You're basically wha
 Right.
 
 [01:21:53] Dale Kaczmarek:  
-And then you can look at that moment that you just froze in your hand. Whatever's there is there. It may have been there in a blink of an eye. One second it was gone, next second it was there. Yeah. Etc. It's just that's how many of these photographs are taken. You know, in a twinkling of an eye.
+And then you can look at that moment that you just froze in your hand. Whatever's there is there. It may have been there in a blink of an eye. One second it was gone, next second it was there.
+
+[01:22:03] Art Bell:  
+Yeah.
+
+[01:22:04] Dale Kaczmarek:  
+Etc. It's just that's how many of these photographs are taken. You know, in a twinkling of an eye.
 
 [01:22:11] Art Bell:  
 So really, a lot of your research has been in interpretation of these photographs.

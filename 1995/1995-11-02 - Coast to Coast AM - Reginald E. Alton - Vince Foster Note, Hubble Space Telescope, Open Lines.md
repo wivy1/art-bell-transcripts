@@ -630,7 +630,13 @@ Say WHAM.
 Yeah, WHAM.
 
 [00:52:43] Caller 8:  
-Yeah. Yes. And would just sort of like to talk about maybe AM radio.
+Yeah.
+
+[00:52:45] Art Bell:  
+Yes.
+
+[00:52:46] Caller 8:  
+And would just sort of like to talk about maybe AM radio.
 
 [00:52:49] Art Bell:  
 Well, I'm all up for that.

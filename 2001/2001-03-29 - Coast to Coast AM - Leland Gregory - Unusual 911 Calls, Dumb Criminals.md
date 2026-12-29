@@ -1391,7 +1391,13 @@ Well, you've got to give the 911 operator a lot of credit. There, she hung in lo
 Oh yeah. What I love is when they recap it to try to let the caller know how stupid they sound. She said, "Now let me see. You're calling emergency 911 because you have a fax, an immediate fax that needs to go out immediately, you know, and you need $2." "Yep, that's right." It didn't register like, "Hey, moron, don't do that."
 
 [00:51:04] Art Bell:  
-I respond to some callers in the same way. It's kind of like, "Stop a minute in your story. Now let me get this straight. What's saying here?" Some of it is so fantastic that I hear from my callers that I have to literally, just as she did, stop them and be sure in my mind that they just said what they really said. And that's what happened to that young lady.
+I respond to some callers in the same way. It's kind of like, "Stop a minute in your story. Now let me get this straight. What's saying here?"
+
+[00:51:11] Leland Gregory:  
+Mm-hmm.
+
+[00:51:12] Art Bell:  
+Some of it is so fantastic that I hear from my callers that I have to literally, just as she did, stop them and be sure in my mind that they just said what they really said. And that's what happened to that young lady.
 
 [00:51:24] Leland Gregory:  
 Yeah, she's actually one of my friends who's a dispatcher.
@@ -1832,7 +1838,13 @@ And that's why everybody can identify with these kinds of things.
 Mm-hmm. And there's a lot of samples. When I wrote the book, "What's the Number for 911?" I came across just a ton of transcripts that I was unable to find the actual audio for. But I put the transcripts in the book. So "What's the Number for 911?" It has about 170 stories and transcripts, and the CD Wacky 911 has, like I said, about 44 tracks and is about an hour in length.
 
 [01:00:44] Art Bell:  
-Now, if you put Joe and the Deer in the book, did you put it in uncensored?
+Now, if you put Joe and the Deer in the book,
+
+[01:00:47] Leland Gregory:  
+Mm-hmm.
+
+[01:00:48] Art Bell:  
+did you put it in uncensored?
 
 [01:00:51] Leland Gregory:  
 No.
@@ -5372,7 +5384,13 @@ Yeah.
 You know, because it's not like it was a you know a shooting at a school and no one was reported. It was usually someone who had too much to drink and sat on their cell phone.
 
 [02:29:07] Art Bell:  
-Yep. All right. Well, listen. Let's take a few calls. You've entertained them. Let's see if they'll entertain you. Okay. First-time caller line. You're on the air with Leland Gregory. Hello.
+Yep.
+
+[02:29:07] Leland Gregory:  
+So.
+
+[02:29:08] Art Bell:  
+All right. Well, listen. Let's take a few calls. You've entertained them. Let's see if they'll entertain you. Okay. First-time caller line. You're on the air with Leland Gregory. Hello.
 
 [02:29:17] Caller 2 (Wade):  
 Yeah, Art, this is Wade. I'm calling from Louisa, Kentucky.

@@ -2138,11 +2138,20 @@ Uh huh.
 [01:40:24] Richard C. Hoagland:  
 And now tonight you come on like a pussycat.
 
-[01:40:26] Robert A.M. Stephens:  
-I'm not a pussycat.
-
 [01:40:28] Richard C. Hoagland:  
-I don't believe a word of it. I don't believe a word of it.
+And frankly—
+
+[01:40:28] Robert A.M. Stephens:  
+I'm not a pussycat. I'm telling you, you're a pathologic liar.
+
+[01:40:29] Richard C. Hoagland:  
+I don't believe a word of it, Stephens.
+
+[01:40:31] Art Bell:  
+All right, Richard.
+
+[01:40:31] Richard C. Hoagland:  
+I don't believe a word of it.
 
 [01:40:32] Art Bell:  
 Okay, Richard.
@@ -2153,11 +2162,17 @@ I'm telling you, you're a liar. As far as your data, your personal reference to 
 [01:40:41] Art Bell:  
 So you're saying that he's Robert that he's lying about the data?
 
-[01:40:50] Robert A.M. Stephens:  
-Huh. Ask me why.
+[01:40:49] Robert A.M. Stephens:  
+Uh-huh. Ask me why.
 
 [01:40:51] Art Bell:  
-Now that why? Okay, why?
+Now that—
+
+[01:40:51] Robert A.M. Stephens:  
+Ask me why.
+
+[01:40:52] Art Bell:  
+Okay, why?
 
 [01:40:53] Robert A.M. Stephens:  
 Because he puts on NEXRAD imagery, but he does not put on NEXRAD means Next Generation. They're having all kind of trouble with it, but he does not, or any of the sites mentioned, put on the original 20 years of radar data. The 20-year-old radar data that's been in place since 1954, say, it shows no rings, but NEXRAD does, and NEXRAD's in trouble.

@@ -928,16 +928,28 @@ Did you not see a UFO yourself?
 Yes.
 
 [01:20:34] Caller 12:  
-Then what's the big deal? What's going on?
+Then what's the big deal? What's going on? You have listeners-
 
 [01:20:35] Art Bell:  
-Well, I don't know where it came from.
+Well, I I I don't know where it came from.
 
 [01:20:37] Caller 12:  
-You have listeners.
+You have listeners out there.
 
 [01:20:38] Art Bell:  
-Wait, no, just one, uno momento. Okay. I saw it, and I described it in very precise detail. Right. But for all I know, it came from Area 51 over the hill here. I have no way of knowing that it came from another star system or dimension or I I know I don't know.
+Wait, no, just one mo- uno momento.
+
+[01:20:40] Caller 12:  
+Okay.
+
+[01:20:41] Art Bell:  
+I saw it, and I described it in very precise detail.
+
+[01:20:45] Caller 12:  
+Right.
+
+[01:20:45] Art Bell:  
+But for all I know, it came from Area 51 over the hill here. I have no way of knowing that it came from another star system or dimension or I I know I don't know.
 
 [01:20:57] Caller 12:  
 But you tried to explain it. Now, how would you like it if everybody just said to you, "I don't believe it"? How would you like that?
@@ -3200,7 +3212,13 @@ Just real quick.
 Yes.
 
 [03:11:07] Caller 43:  
-I guess Vanna White was downtown in Seattle at the Pike Place Market.
+I guess Vanna White was downtown in Seattle
+
+[03:11:11] Art Bell:  
+Yes.
+
+[03:11:11] Caller 43:  
+At the Pike Place Market.
 
 [03:11:13] Art Bell:  
 Yes.
@@ -3218,7 +3236,13 @@ Yeah, and she was tossing fish at the fish market.
 She was.
 
 [03:11:19] Caller 43:  
-Yes, that's what I heard on the radio this afternoon. Huh. But
+Yes, that's what I heard on the radio this afternoon. So-
+
+[03:11:23] Art Bell:  
+Uh-huh.
+
+[03:11:24] Caller 43:  
+But-
 
 [03:11:24] Art Bell:  
 Would you think that it would? I mean, how do you feel about having this on the Space Needle? I want your true feelings.

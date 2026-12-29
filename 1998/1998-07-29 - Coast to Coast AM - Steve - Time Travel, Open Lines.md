@@ -95,7 +95,13 @@ What do you mean by a tapestry? I understand linear time. I sit here and I watch
 Time has many dimensions of its own, and anybody who's read a lot of science fiction would talk about parallel universes and alternate realities. The nature of time has more to do with weaving, weaving patterns.
 
 [00:21:14] Art Bell:  
-All right. Well, even the nation's best theoretical physicists say that multi dimensions are probable, not possible, but probable.
+All right. Well, even the nation's best theoretical physicists say that multi dimensions are probable,
+
+[00:21:23] Caller 2 (Peter):  
+Yes.
+
+[00:21:23] Art Bell:  
+not possible, but probable.
 
 [00:21:27] Caller 2 (Peter):  
 Mm-hmm. My experience of it has less to do with traveling than it has to do with shifting the attention of where we choose to perceive ourselves in time and space.
@@ -1202,13 +1208,13 @@ Yeah.
 The most important thing is to realize the unusual media control of political issues. Apparently, all you seem to need is a media perspective, and everyone seems to say, "Well, this must be the way it is." But you must realize what will change most in the future, starting in 1999, for example, is that as more time goes on, it will be clear that the media is creating the false sense that Bill Clinton, for example, or the United States is in control of the world, when in fact they never have been, and it will ultimately be revealed that in fact the British Empire never even ended in the first place, and it still continues to this day, with London, of course, being the center where the Illuminati is actually located today.
 
 [01:26:05] Art Bell:  
-The Illuminati
+The Illuminati.
 
-[01:26:07] Caller 11 (Steve):  
-Established in 1776,
+[01:26:06] Caller 11 (Steve):  
+Mm-hmm. Established in 1776.
 
 [01:26:09] Art Bell:  
-And the Illuminati controls everything.
+And the Illuminati controls everything?
 
 [01:26:12] Caller 11 (Steve):  
 No, the Illuminati are like what you would think of as in-between go-betweens, between the Pleiadians and the Freemasons. Who the Freemasons are located in London, actually their main headquarters, our world headquarters, and then that would make the United States from 1815 onward like a province of Great Britain for all practical purposes. And everyone knows this. That's elected president, and there will be documents released in the 21st century to even prove this. That's one of the things they've got classified above top secret now.
@@ -3472,8 +3478,8 @@ Very small percentages leave at first. It's about it's done in groups of about 1
 [03:07:57] Art Bell:  
 Boy, you sure do have down some specifics.
 
-[03:08:02] Caller 33 (USA 37 million):  
-And I came back. In fact, I came back four days from now, and I heard that you were doing this show tonight, so I just came back here tonight, four days. I was actually at Monday, and I just came back here for this because you were doing this Thursday morning thing here.
+[03:08:01] Caller 33 (USA 37 million):  
+Mm-hmm. And I came back. In fact, I came back four days from now, and I heard that you were doing this show tonight, so I just came back here tonight, four days. I was actually at Monday, and I just came back here for this because you were doing this Thursday morning thing here.
 
 [03:08:17] Art Bell:  
 You would have known, of course.
@@ -3500,13 +3506,31 @@ Well, I don't know. The Cowboys were kind of faltering, so I don't know if it wo
 Well, there are four winners in the Powerball, and one of them is going to give nearly 90% of his portion of it to charity.
 
 [03:08:55] Art Bell:  
-No kidding. Now that is very specific. Anything else?
+No kidding.
+
+[03:08:56] Caller 33 (USA 37 million):  
+Mm-hmm.
+
+[03:08:58] Art Bell:  
+Now that is very specific.
+
+[03:09:00] Caller 33 (USA 37 million):  
+Mm-hmm.
+
+[03:09:02] Art Bell:  
+Anything else?
 
 [03:09:02] Caller 33 (USA 37 million):  
 Well, just look for those things, and next time you do this, I may come back.
 
 [03:09:06] Art Bell:  
-I certainly hope so. We will know you by
+I certainly hope so.
+
+[03:09:08] Caller 33 (USA 37 million):  
+Okay.
+
+[03:09:08] Art Bell:  
+We will know you by
 
 [03:09:10] Caller 33 (USA 37 million):  
 USA 37 million.

@@ -845,10 +845,16 @@ According to Teller's calculation. That this would be exploded much higher than 
 And if we lost 1% of the atmosphere, what would happen?
 
 [01:21:31] Peter D. Ward:  
-Well, I don't know because again, the calculations of this are secret. But nevertheless, Teller seemed to intimate that this would be fairly catastrophic. And when this particular man is talking about something being fairly catastrophic, you better lose track. Really bad.
+Well, I don't know because again, the calculations of this are secret. But nevertheless, Teller seemed to intimate that this would be fairly catastrophic. And when this particular man is talking about something being fairly catastrophic-
 
-[01:21:48] Art Bell:  
-Really bad. Yes, good point. Do you think that Mr. Teller knows that there is such a thing as a doomsday weapon? Something so horrendous that it would kill everybody involved, including its makers?
+[01:21:46] Art Bell:  
+You better listen.
+
+[01:21:46] Peter D. Ward:  
+I suspect really bad. Really bad.
+
+[01:21:50] Art Bell:  
+Yes, good point. Do you think that Mr. Teller knows that there is such a thing as a doomsday weapon? Something so horrendous that it would kill everybody involved, including its makers?
 
 [01:22:07] Peter D. Ward:  
 I have no idea. I was only lucky enough to spend, I guess, two parts of two days with him, and there were very memorable moments. The funny thing is, I kept thinking, "This is Bela Lugosi's brother." The physical similarity between the two was amazing. Same accent, same face.

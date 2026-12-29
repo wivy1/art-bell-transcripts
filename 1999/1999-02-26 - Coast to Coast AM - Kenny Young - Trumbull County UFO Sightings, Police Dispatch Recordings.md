@@ -2405,10 +2405,10 @@ Right.
 Apparently they didn't. And then I also noted one person who said, one officer who said that it moved from across a tree from one side of the tree to the next. Isn't that what I heard?
 
 [01:38:55] Kenny Young:  
-Sure.
+Sure. Right.
 
-[01:38:55] Art Bell:  
-Right. That's what I heard. Yeah. So a star wouldn't do that, Kenny. In terms of a close reference object, there's no way in hell a star would do that. We'll be right back.
+[01:38:56] Art Bell:  
+That's what I heard. Yeah. So a star wouldn't do that, Kenny. In terms of a close reference object, there's no way in hell a star would do that. We'll be right back.
 
 [01:39:07] Kenny Young:  
 We're going to get into next here is the police pursuit.

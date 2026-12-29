@@ -2045,7 +2045,13 @@ People are going nuts with your website down.
 I know it. They're doing everything they can. They I think 300,000 people hit it at once, literally. That's-
 
 [01:54:28] Art Bell:  
-Yes. No, I understand, Kathleen. We have a very, very large pipe, a 100 megabit pipe, if you can believe that, for our website. But every other guest website we put up crashes because of the immediate load that slammed into it. So people will be able to get in there in the next few days. But during the program tonight, folks, you may not make it. Let's face facts. But up there is the name of the Antichrist and the organization that is forwarding the Antichrist, according to Kathleen. All right.
+Yes. No, I understand, Kathleen. We have a very, very large pipe, a 100 megabit pipe, if you can believe that, for our website. But every other guest website we put up crashes because of the immediate load that slammed into it. So people will be able to get in there in the next few days. But during the program tonight, folks, you may not make it. Let's face facts. But up there is the name of the Antichrist and the organization that is forwarding the Antichrist, according to Kathleen.
+
+[01:54:56] Kathleen A. Keating:  
+Mm-hmm.
+
+[01:54:56] Art Bell:  
+All right.
 
 [01:54:57] Kathleen A. Keating:  
 And according to Father Martin, and 500 visionaries who don't talk to one another have come to the same conclusion.
@@ -2576,7 +2582,19 @@ All right. Thank you very much. In other words, there will be miracles. There wi
 Mm-hmm. And to some people, he's their worst nightmare. He gets into their dreams. The people that have visited his website.
 
 [02:16:57] Art Bell:  
-Savior, savior of the earth, savior of people, worker of miracles.
+Savior, savior of the earth,
+
+[02:16:58] Kathleen A. Keating:  
+Yeah.
+
+[02:16:58] Art Bell:  
+savior of people,
+
+[02:16:59] Kathleen A. Keating:  
+Oh, yeah.
+
+[02:16:59] Art Bell:  
+worker of miracles.
 
 [02:17:01] Kathleen A. Keating:  
 Yeah. The peacemaker.

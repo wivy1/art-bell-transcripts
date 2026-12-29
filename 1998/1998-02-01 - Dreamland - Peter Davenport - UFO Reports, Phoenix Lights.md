@@ -148,8 +148,8 @@ There was no question about that. That was during the A-10 incident.
 [00:11:42] Peter Davenport:  
 That's right. It was shortly after that they closed down Cheyenne Mountain to all visitors, and they were serious about it. In this case, on the 13th of March, about a month earlier, they went from DEFCON five to DEFCON three. It is reported to us. Now that is interesting.
 
-[00:12:00] Art Bell:  
-A minute now. They say that UFOs are no threat, no threat to national security.
+[00:12:01] Art Bell:  
+Now wait a minute now. They say that UFOs are no threat, no threat to national security.
 
 [00:12:10] Peter Davenport:  
 Yes.

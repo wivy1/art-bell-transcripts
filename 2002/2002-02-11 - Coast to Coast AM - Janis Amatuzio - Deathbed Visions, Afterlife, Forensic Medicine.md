@@ -1038,7 +1038,19 @@ Well, that's quite interesting. Most of my colleagues have accepted it pretty we
 Huh.
 
 [01:40:45] Janis Amatuzio:  
-And I said, "Well, we'll see, won't we, John?" And another
+And I said, "Well, we'll see, won't we, John?"
+
+[01:40:48] Art Bell:  
+Huh.
+
+[01:40:49] Janis Amatuzio:  
+And
+
+[01:40:50] Art Bell:  
+Yep.
+
+[01:40:50] Janis Amatuzio:  
+another time
 
 [01:40:50] Art Bell:  
 John will see. Yes, he will.
@@ -1226,7 +1238,13 @@ Uh huh.
 It's quite fascinating, Mr. MacDougall's work.
 
 [02:00:46] Art Bell:  
-I'm referring, of course, to the study done in the early 1900s about a loss of weight at the instant of death. Now, can you imagine that any studies such as that could be done today?
+I'm referring, of course, to the study
+
+[02:00:50] Janis Amatuzio:  
+Yes.
+
+[02:00:51] Art Bell:  
+done in the early 1900s about a loss of weight at the instant of death. Now, can you imagine that any studies such as that could be done today?
 
 [02:01:04] Janis Amatuzio:  
 Well, I'm not sure that I don't see why it couldn't be done if somebody wanted to do it. But you know what I find fascinating about this is that I think that this is medicine's or science's attempt, you know, to it's an old study to answer an age-old question, and that is what left.

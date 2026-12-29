@@ -1523,10 +1523,22 @@ All right, ready.
 Okay, let's go to California and Scott. You're on with the Ghostbuster gals.
 
 [02:03:29] Caller 1 (Scott):  
-Hey, thanks for taking my call. I used to listen to you quite a bit on AM. Have you had - or your guests - are - you're probably familiar with Goldfield, Nevada, and the Goldfield Hotel.
+Hey, thanks for taking my call. I used to listen to you quite a bit on AM. Have you had - or your guests - are - you're probably familiar with Goldfield, Nevada,
 
-[02:03:44] Art Bell:  
-Oh yes, Goldfield. Another very, very haunted hotel. Yes.
+[02:03:42] Art Bell:  
+I am.
+
+[02:03:42] Caller 1 (Scott):  
+And the Goldfield- and the Goldfield Hotel.
+
+[02:03:46] Art Bell:  
+Oh yes.
+
+[02:03:47] Caller 1 (Scott):  
+Goldfield- Goldfield-
+
+[02:03:49] Art Bell:  
+Another very, very haunted hotel. Yes.
 
 [02:03:52] Caller 1 (Scott):  
 Yeah. So I was wondering if your guests have been there, investigated it, or any of that, and just was curious if you've made it over to Goldfield.

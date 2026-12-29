@@ -22,7 +22,13 @@ Hi, Art.
 Hi.
 
 [00:05:38] Art Bell:  
-Hi. What you hear in the background is my computer's coming back up because we just had a momentarily a momentary power failure here. Did you get any jolt over there in Las Vegas?
+Hi. What you hear in the background is my computer's coming back up because we just had a momentarily - a momentary power failure here.
+
+[00:05:47] Tricia McGill:  
+Mm-hmm.
+
+[00:05:48] Art Bell:  
+Did you get any jolt over there in Las Vegas?
 
 [00:05:51] Jeffrey Long:  
 Nope. We got a little rain, but nothing like what you're running into. It sounds like.
@@ -463,7 +469,13 @@ Huh. Do you have children?
 Yes, I do.
 
 [00:31:54] Art Bell:  
-You do. Have you led a reasonably good life? Do you think?
+You do.
+
+[00:31:54] Sarah:  
+Mm-hmm.
+
+[00:31:55] Art Bell:  
+Have you led a reasonably good life? Do you think?
 
 [00:32:01] Sarah:  
 Well, you know, when this happened, which was now 10 years ago, it took me that long. As Jeff was saying for him, it took me about 10 years before I was really able to talk about this to anybody else.
@@ -721,7 +733,13 @@ Thank you.
 All right. Well, it takes a lot of guts, I think, especially publicly, to talk about this. So, you are now left without the use of one arm. Have you otherwise recovered, or are there any other lingering physical problems?
 
 [00:42:39] Sarah:  
-Well, I have in that arm. I have a condition that's called reflex sympathetic dystrophy, which means I'm in pain all the time. So that has really changed my life in a great deal of ways. Also, because when you experience pain, I think when you're that young, and I didn't really have any, you know, precedent in my life for acute injury or acute pain. So it really served to kind of change my perspective, especially about human beings and suffering.
+Well, I have in that arm. I have a condition that's called reflex sympathetic dystrophy, which means I'm in pain all the time. So that has really changed my life in a great deal of ways. Also, because when you experience pain, I think when you're that young, and I didn't really have any, you know, precedent in my life for acute injury or acute pain. So it really served to kind of change my perspective,
+
+[00:43:10] Art Bell:  
+I'll bet.
+
+[00:43:11] Sarah:  
+especially about human beings and suffering.
 
 [00:43:14] Art Bell:  
 Sure.
@@ -1201,7 +1219,19 @@ Okay.
 No matter what was happening, even in the state of utter joy and bliss, I was in utter joy and bliss, and yet the joy and bliss was also outside me, and happening around me. And at one point, to be perfectly honest with you, it got kind of dull. And so I decided that I was going to leave this place of joy and bliss. And so I said to the light, "I said, I'm leaving." And the light said, "Great." And I thought, "Okay."
 
 [01:09:25] Art Bell:  
-You know, so far I'm right with you because the feeling of eternal joy and bliss would, after a while, I suppose, sort of.
+You know, so far I'm right with you
+
+[01:09:27] Sarah:  
+Yeah.
+
+[01:09:27] Art Bell:  
+because the feeling of eternal joy and bliss
+
+[01:09:31] Sarah:  
+Yes.
+
+[01:09:31] Art Bell:  
+would, after a while, I suppose, sort of, sort of...
 
 [01:09:37] Sarah:  
 And I guess that sounds kind of sacrilegious.
@@ -1498,10 +1528,10 @@ Oh, it was bizarre. The cashier just saw me staring at these Buffalo nickels, ju
 Well, that's what a lot of people would call synchronicity.
 
 [01:29:41] Jeffrey Long:  
-Oh, you better believe it.
+Oh, you better believe it. Synchronicity.
 
 [01:29:42] Art Bell:  
-Unbelievable synchronicity.
+Unbelievable synchronicity, yes.
 
 [01:29:43] Jeffrey Long:  
 And you know what? That was just a very, very beginning shot. Things were to get even more interesting beyond that. Following that, while my ex-wife was pregnant with the first child that we were to have, I had a number of these kind of dreams, which were associated with this sensation upon awakening, which I can't really describe, except it's kind of a sensation that this is real, this is valid, kind of a tingling feeling, and it was always associated with dreams that would come true. Another one of the real dramatic kind of hits, if you will, is I woke up and I said, "Hey, I sensed this number," and I had this vision of a number, and it was circled in ink and had kind of a little curly Q around it. And when I woke up, I said, "Aha! There's absolutely no way this can be true. What's this about this number with a circle around it and a little curly Q? I've got it now. There's no way that could be make you know make any sense in the real world." Well, that very day, I was going up. I was in my residency training at that time, and I went up into the locker room the very next day to do a surgical procedure. And while I was up in the locker room, I said, "Geez, I remember that number that had a circle around it. What if that's a locker number?" So, said, went to the very corner of the locker room and where I'd never been before. This is not something that ever had any prior chance to observe. But off in a corner of the locker room that I'd never been before, I sought out that locker number that I saw in my dream that had the circle with a curly Q around it.
@@ -2405,7 +2435,19 @@ And I was just getting back cutting the straw and I loaded up on the back of the
 Yeah.
 
 [02:34:13] Caller 6:  
-And it started to slide out of control. The front end of the tractor went out from under itself. I tried to jump clear from it.
+And it started to slide out of control. The front end of the tractor
+
+[02:34:16] Tricia McGill:  
+Mm-hmm.
+
+[02:34:17] Caller 6:  
+went out from under itself.
+
+[02:34:18] Tricia McGill:  
+Mm-hmm.
+
+[02:34:18] Caller 6:  
+I tried to jump clear from it.
 
 [02:34:20] Tricia McGill:  
 Yeah.

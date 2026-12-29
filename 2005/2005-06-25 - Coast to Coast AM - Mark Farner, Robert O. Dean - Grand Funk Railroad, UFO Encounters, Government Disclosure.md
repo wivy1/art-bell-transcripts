@@ -305,10 +305,10 @@ From Grand Funk to Grace. That's great. Ah, and what it's the story of Grand Fun
 It's my story, which includes the years of Grand Funk, but also tells about my father, who was a War Two vet, tank driver in the Seventh Armored Division. My mother, who was the first female welder at Fisher Body, where they were making Sherman tanks, the kind that my dad drove.
 
 [00:19:51] Art Bell:  
-No kidding.
+No kidding. Yeah.
 
 [00:19:51] Mark Farner:  
-Oh yeah. Yeah, it's quite a story. Kristofer Engelhardt, the author, is a Michigan resident, knows the whole the history of Michigan and the different groups. That of course, a lot of music came out of Michigan because I believe from the auto factories being there that it drew people from all over the United States, different various types of you know musical tastes, especially from well, my mother's side of the family was Leachville, Arkansas, and my grandpa Cotton, Uncle Woody, everybody moved to Flint, Michigan to get these high-paying auto factory jobs. It brought a lot of musicians into the area that you know combined their musical talents with other musicians who were brought in from there, and so we had a nice pool of talent in Michigan. A lot of bands came out of the area, and so Chris put together the whole book in a really good way. I mean, you know, kids, he's very meticulous about detail, and I'm very satisfied with the job that was done on it.
+Yeah, it's quite a story. Kristofer Engelhardt, the author, is a Michigan resident, knows the whole the history of Michigan and the different groups. That of course, a lot of music came out of Michigan because I believe from the auto factories being there that it drew people from all over the United States, different various types of you know musical tastes, especially from well, my mother's side of the family was Leachville, Arkansas, and my grandpa Cotton, Uncle Woody, everybody moved to Flint, Michigan to get these high-paying auto factory jobs. It brought a lot of musicians into the area that you know combined their musical talents with other musicians who were brought in from there, and so we had a nice pool of talent in Michigan. A lot of bands came out of the area, and so Chris put together the whole book in a really good way. I mean, you know, kids, he's very meticulous about detail, and I'm very satisfied with the job that was done on it.
 
 [00:20:55] Art Bell:  
 All right, so if you want to know the story, that's how it's available. Well, I don't know `amazon.com`, probably, right?

@@ -834,7 +834,19 @@ Well, your I guess again we can tell them a little bit. The people in the West i
 That's correct. Yes.
 
 [01:00:25] Art Bell:  
-That'd be exactly the way it would be, David. I guarantee it. So you hit that one on the head on the wild card line. You're on the air with David Aikman. Hello.
+That'd be exactly the way it would be, David. I guarantee it.
+
+[01:00:27] David Aikman:  
+Well-
+
+[01:00:28] Art Bell:  
+So you hit that one on the head. On the-
+
+[01:00:29] David Aikman:  
+Okay.
+
+[01:00:30] Art Bell:  
+On the wild card line. You're on the air with David Aikman. Hello.
 
 [01:00:33] Caller 10:  
 Good morning, Albuquerque.

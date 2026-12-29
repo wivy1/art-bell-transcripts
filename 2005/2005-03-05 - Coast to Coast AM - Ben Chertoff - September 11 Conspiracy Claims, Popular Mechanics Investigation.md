@@ -435,7 +435,19 @@ But they did call NORAD. They did call NORAD several times.
 They did, and they called also for Flight 11. At one point, they thought it was going to Washington because they didn't know where it was headed. And then New York Center, which is New York Terminal Approach. I'm sorry, not New York Center, but New York Terminal Approach at JFK actually called NEADS, and this is outside of the chain of command. This is completely outside of the chain of command. They were just picking up the phone and dialing the number
 
 [01:18:35] Art Bell:  
-Because there was really no precedent for this. None whatsoever. Picking up the phone, a regular old phone, and calling NORAD and saying, "Hey, trouble here." So anyway, we've got to jump to it. What happened to the jets that were scrambled? How far did they get? How close did they get?
+Because there was really no precedent for this.
+
+[01:18:38] Ben Chertoff:  
+None whatsoever.
+
+[01:18:38] Art Bell:  
+So they were picking up the phone, a regular old phone, and calling NORAD and saying, "Hey, trouble here." So
+
+[01:18:43] Ben Chertoff:  
+Exactly.
+
+[01:18:43] Art Bell:  
+Anyway, we've got to jump to it. What happened to the jets that were scrambled? How far did they get? How close did they get?
 
 [01:18:50] Ben Chertoff:  
 Well, what happened was they ended up out in a holding pattern over right over the Atlantic Ocean, off of Long Island, because nobody knew where these planes were. Because NORAD didn't have its own system of radar that could see effectively inside that air corridor, especially when you get into Western New York. And so these planes are being held out there. They're of course under the when if they're going to be vectored in after a flight, they're going to be vectored in by air traffic control because they're flying in one of the busiest air corridors in the country. And they so they're hanging out over the Atlantic Ocean. Air traffic control is scrambling to try to find these flights. They couldn't find the flights.

@@ -353,7 +353,7 @@ Basically, we've explored right now about fifty different offshoots of the plane
 Holy smokes! You mean different dimensional renderings of Earth?
 
 [00:14:04] Caller 2 (Robert):  
-Basically, from our dimension, how time is split differently. There's a lot of of course. There's a couple of splits Where the United States lost the Cold War, we of course there's several where we lost the Civil War. There's one where basically Nazi Germany won.
+Different what-ifs. Basically, from our dimension, how time is split differently. There's a lot of of course. There's a couple of splits Where the United States lost the Cold War, we of course there's several where we lost the Civil War. There's one where basically Nazi Germany won.
 
 [00:14:29] Art Bell:  
 Nazi Germany won?
@@ -509,7 +509,13 @@ Just a little longer?
 Probably maybe 10 more minutes. I really don't. I it's conspiracy. Conspiracy. I really don't like this.
 
 [00:19:29] Art Bell:  
-All right, all right, all right, all right. Give me 10 minutes. I'll be happy with that. Stand by, in this dimension. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
+All right, all right, all right, all right. Give me 10 minutes. I'll be happy with that.
+
+[00:19:32] Caller 2 (Robert):  
+Okay.
+
+[00:19:33] Art Bell:  
+All right. Stand by, in this dimension. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
 [00:19:42] Art Bell:  
 You know, at the top of the hour, we have a Ph.D.-type professor coming on to talk about time travel. Real-time travel is such a romantic notion for me. How about you?
@@ -530,7 +536,7 @@ Yes, as far as we know. I guess one thing.
 So that means Art Bell, the talk show host, and Art Bell, the senator. Do they live to be different ages?
 
 [00:21:01] Caller 2 (Robert):  
-They can. I mean, I know of you at least in one other dimension where you host. You're not going to believe this. You host a talk show on the moon. You are basically broadcast from the moon.
+Yes. Yes, they can. I mean, I know of you at least in one other dimension where you host. You're not going to believe this. You host a talk show on the moon. You are basically broadcast from the moon.
 
 [00:21:13] Art Bell:  
 From the moon?

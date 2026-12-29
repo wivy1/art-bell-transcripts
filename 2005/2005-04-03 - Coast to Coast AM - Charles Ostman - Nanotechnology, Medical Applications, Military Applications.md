@@ -1484,7 +1484,7 @@ I mean, it's not like we had it all down pat before we went to war with Iraq.
 I agree with you, Art. I we're on the same page, and that's a good metaphor to suggest how far off our intelligence really can be, and there we were going for something kind of simple, you know, big chemistry, big nuclear, that kind of stuff. This new generation of stuff could literally be hidden away anywhere, and so this is going to be a very difficult thing to keep track of. I agree.
 
 [01:40:46] Art Bell:  
-Yes, nanotechnology is something that can be done in a little lab way underground.
+Yes, nanotechnology is something that can be done in a little lab way underground. It doesn't-
 
 [01:40:52] Charles Ostman:  
 Absolutely.

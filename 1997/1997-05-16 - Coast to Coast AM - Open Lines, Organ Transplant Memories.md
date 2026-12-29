@@ -526,15 +526,13 @@ Well, stop for a second. Let's talk about. I mean, they apologized today. Our pr
 Okay.
 
 [00:39:57] Art Bell:  
-All right. 400 black men who had syphilis were allowed to go to the end stage death. Right.
+All right. 400 black men who had syphilis were allowed to go to the end stage, death. Right? Death.
 
 [00:40:04] Caller 7 (Marcus):  
-Right.
+Right. From the 1930s and '40s.
 
-[00:40:04] Art Bell:  
-From 1930s and '40s.
-
-What is it that our president just apologized for? What is the word for it?
+[00:40:05] Art Bell:  
+So, what is it that our president just apologized for? What is the word for it?
 
 [00:40:11] Caller 7 (Marcus):  
 I would say a small slice of genocide.
@@ -1884,10 +1882,10 @@ How old are you?
 I'm 63.
 
 [01:54:54] Art Bell:  
-63, and how long?
+63, and how long, how long?
 
-[01:54:56] Caller 23 (Lee):  
-How long? I'm going on 63.
+[01:54:55] Caller 23 (Lee):  
+Well, 62. I'm going on 63.
 
 [01:54:57] Art Bell:  
 And how long have you been a fisherman?

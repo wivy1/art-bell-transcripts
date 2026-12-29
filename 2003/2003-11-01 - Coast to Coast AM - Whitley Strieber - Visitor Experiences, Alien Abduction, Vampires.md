@@ -2126,7 +2126,7 @@ You're referring to Roswell.
 Roswell, absolutely. And you know, the one of the people that one of the disinformation people, a guy named Philip Klass.
 
 [02:25:58] Art Bell:  
-Oh, I know.
+Oh, I know Phil.
 
 [02:25:59] Whitley Strieber:  
 He was adamant. Roswell case closed.

@@ -20,7 +20,13 @@ Thank you very much.
 Hello, Sean.
 
 [00:12:39] Sean David Morton:  
-I appreciate it. I'm a mafia don now. I guess. Ah. I'd like to thank you for being on the show. It's a great honor that you accepted my offer, which you couldn't refuse.
+I appreciate it. I'm a mafia don now, I guess.
+
+[00:12:42] Art Bell:  
+Ah.
+
+[00:12:44] Sean David Morton:  
+I'd like to thank you for being on the show. It's a great honor that you accepted my offer, which you couldn't refuse.
 
 [00:12:49] Art Bell:  
 You're very, very welcome, and you'll find a reason to do us a favor sometime in the future. You do it a lot better than I do, actually. Yeah, good to have you, Sean.

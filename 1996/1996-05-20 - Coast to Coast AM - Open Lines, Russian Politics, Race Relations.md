@@ -400,7 +400,13 @@ You know something's happening here.
 Where?
 
 [00:44:11] Caller 8:  
-Well. L.A. Yeah.
+Well-
+
+[00:44:12] Art Bell:  
+L.A.?
+
+[00:44:12] Caller 8:  
+Yeah.
 
 [00:44:13] Art Bell:  
 What?

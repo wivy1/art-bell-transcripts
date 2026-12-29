@@ -677,7 +677,7 @@ Ay ay ay. As we all get older, doing shows is a little tougher than it used to b
 Yeah, it's the hard part is it takes longer to get ready now.
 
 [00:50:14] Art Bell:  
-Yeah, that's right.
+Yeah, that's right. It does.
 
 [00:50:15] Nancy Sinatra:  
 With the makeup and the hair and what to wear, because I, you know, at my age, still doing rock and roll. Who the hell knows what to wear? I don't know what to wear. People expect boots and miniskirts, but you know, come on, I don't do that anymore. I mean, I do for an occasional show, but I just feel so stupid, foolish.

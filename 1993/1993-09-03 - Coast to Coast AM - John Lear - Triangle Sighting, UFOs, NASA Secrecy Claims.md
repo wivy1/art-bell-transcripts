@@ -215,7 +215,7 @@ The President of the United States makes decisions on information that is fed to
 So basically, that's how it goes. The president of the United States does not have a need to know to run the day-to-day stuff. He's merely a figurehead as far as running our country.
 
 [00:29:01] Art Bell:  
-All right, this implies then an ongoing, literally, I guess I hate to use the phrase because it's such a catchphrase, but a secret government, a government that transcends presidential administrations that come and go, and holds some very important information always to itself. Is that right?
+All right, this implies then an ongoing, literally, I guess I hate to use the phrase because it's such a catchphrase, but a secret government, a government that transcends presidential administrations that come and go, and holds some very important information always to itself. 'Bout right?
 
 [00:29:20] John Lear:  
 Certainly, and that was set up by President Truman in 1947. It was called the MJ-12. He initially appointed the 12 persons that were part of that secret government. They were various intelligence, military, and scientific personnel to basically study the recovered saucer and the implications of it.

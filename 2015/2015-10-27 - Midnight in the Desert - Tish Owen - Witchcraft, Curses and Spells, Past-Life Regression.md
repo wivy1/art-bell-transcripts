@@ -423,7 +423,13 @@ Yeah,
 And I see no difference. I'm besieging and putting the energy.
 
 [00:33:04] Art Bell:  
-Well, I'll ask you about a difference. All right, you ready? All right. So, I imagine the young girl besieging heaven for something or another, and then I wonder if this same young girl, trained in witchcraft in the very most powerful, darkest part of witchcraft, could instead of besieging, you know, up there, besiege whatever it is that you witches besiege, and which would be the more effective?
+Well, I'll ask you about a difference. All right, you ready?
+
+[00:33:06] Tish Owen:  
+All right.
+
+[00:33:07] Art Bell:  
+All right. So, I imagine the young girl besieging heaven for something or another, and then I wonder if this same young girl, trained in witchcraft in the very most powerful, darkest part of witchcraft, could instead of besieging, you know, up there, besiege whatever it is that you witches besiege, and which would be the more effective?
 
 [00:33:36] Tish Owen:  
 Okay. So if you're asking about besieging the devil, first of all, I don't believe in the devil.

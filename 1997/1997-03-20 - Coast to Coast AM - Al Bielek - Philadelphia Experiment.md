@@ -1441,7 +1441,7 @@ Once you jump through those fields and you were in hyperspace, there is nothing 
 I wonder if some of that was controlled from Montauk somehow.
 
 [01:32:46] Al Bielek:  
-Possible. It's also possible it was controlled from another, still higher source. One can speculate, and that's about.
+Possible. It's also possible it was controlled from another, still higher source. One can speculate, and that's about all.
 
 [01:32:53] Art Bell:  
 That's about all. Yeah.
@@ -1450,10 +1450,16 @@ That's about all. Yeah.
 Right.
 
 [01:32:55] Art Bell:  
-All right. So for some reason, though, it had to be you that went back. So, so
+All right. So for some reason, though, it had to be you that went back. So-
+
+[01:33:02] Al Bielek:  
+Right.
+
+[01:33:03] Art Bell:  
+So then-
 
 [01:33:03] Al Bielek:  
-Then sent us back to the Eldridge, and we found some axes and with heavy insulated gloves on because-
+Well, they sent us back to the Eldridge, and we found some axes and with heavy insulated gloves on because-
 
 [01:33:10] Art Bell:  
 Okay, can I can I stop you? Please let me stop you.

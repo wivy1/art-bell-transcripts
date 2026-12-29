@@ -400,7 +400,13 @@ Yeah. Well, the moon's out. It's beautiful here. You know, it's quiet.
 It's just a, you know, the pin-drop thing. I mean, I can hear the little things crunching under your feet as you walk.
 
 [00:32:21] Caller 7 (Bill):  
-Yeah, isn't that nice? I'm from New England originally. I'm on an old ranch out here, and there's no phone lines or anything, so I have to use the cell phone.
+Yeah, isn't that nice? I'm from New England originally. I'm on an old ranch out here, and there's no phone lines or anything, so
+
+[00:32:27] Art Bell:  
+I see.
+
+[00:32:27] Caller 7 (Bill):  
+I have to use the cell phone.
 
 [00:32:30] Art Bell:  
 Okay.

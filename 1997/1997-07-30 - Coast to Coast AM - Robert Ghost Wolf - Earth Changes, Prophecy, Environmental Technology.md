@@ -25,7 +25,7 @@ Good to be back. It's been a while.
 It's been a while, Robert. Give us your background. You're Native American, and you're kind of a mixture Native American.
 
 [00:06:56] Robert Ghost Wolf:  
-I'm what they call a Metis, right? I'm a mixed blood. I have Lakota and Iroquois and European, and basically, I have been working again with elders for 25 years, going around talking and working and collecting stones and finding out different truths, and it's been pretty incredible journey. And
+I'm what they call a Metis, Art. I'm a mixed blood. I have Lakota and Iroquois and European, and basically, I have been working again with elders for 25 years, going around talking and working and collecting stones and finding out different truths, and it's been pretty incredible journey. And
 
 [00:07:25] Art Bell:  
 Dancing.

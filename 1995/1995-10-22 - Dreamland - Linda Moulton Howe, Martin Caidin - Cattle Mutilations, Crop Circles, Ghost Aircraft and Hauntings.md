@@ -673,7 +673,10 @@ All right.
 That's C A I D I N.
 
 [01:08:28] Caller 1:  
-C A I D I N. Right.
+C A I D I N.
+
+[01:08:29] Art Bell:  
+Right.
 
 [01:08:29] Martin Caidin:  
 That's right.
@@ -1168,7 +1171,13 @@ Oh, great. Yeah, something that's been bothering me for about 20 years or so.
 Where are you?
 
 [01:42:19] Caller 8:  
-Oh, I'm in Alaska. Anchorage,
+Oh, I'm in Alaska.
+
+[01:42:20] Art Bell:  
+Alas-
+
+[01:42:20] Caller 8:  
+Anchorage.
 
 [01:42:21] Art Bell:  
 Anchorage, Alaska. All right.

@@ -231,10 +231,16 @@ Economic. Yeah, right. Your latest book, Doctor, *Hidden Truth, Forbidden Knowle
 Oh, just a couple months. I sent you a copy. I don't know if it got to you all the way over in the Philippines.
 
 [00:39:46] Art Bell:  
-I don't think it's not made it yet.
+I don't think it's, it's not made it yet.
 
 [00:39:48] Steven M. Greer:  
-Oh, somebody, compass guy, made it and signed it to you and wrote you a little note. Oh no. Anyway, I hopefully well, if you don't get it, let me know and I'll send you another one.
+Oh, somebody, compass guy, made it and signed it to you and wrote you a little note.
+
+[00:39:51] Art Bell:  
+Oh no.
+
+[00:39:52] Steven M. Greer:  
+Anyway, I hopefully well, if you don't get it, let me know and I'll send you another one.
 
 [00:39:56] Art Bell:  
 All right. Obviously, we need to do an entire program somewhere in the future here. So maybe you can cut away the time. What do you think?

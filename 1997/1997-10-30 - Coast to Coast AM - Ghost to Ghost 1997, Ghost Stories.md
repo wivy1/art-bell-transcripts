@@ -2391,7 +2391,13 @@ And I got a story for you.
 All right.
 
 [04:36:41] Caller 28 (Tish):  
-Had a 97-year-old aunt two years ago died, and the funny thing was, is before she died, we were called up to the hospital that morning. They said, "Oh, she wasn't going to live." So we all went up there, and we all sat around. And of course, she didn't pass on. She kept saying, "This is Saturday night. You don't die till Sunday." So we're all sitting there, all real nervous, and everybody says, "Well, you, your brother, and your husband, I'll stay behind, and when she gets ready for that point in time, you come get us." Before going out the door, they had taken her wedding ring off, which her husband had made just out of a tube piping, and they'd been married a great many years. You know, Christian people.
+Had a 97-year-old aunt two years ago died, and the funny thing was, is before she died, we were called up to the hospital that morning. They said, "Oh, she wasn't going to live." So we all went up there, and
+
+[04:36:55] Art Bell:  
+Sure.
+
+[04:36:55] Caller 28 (Tish):  
+We all sat around. And of course, she didn't pass on. She kept saying, "This is Saturday night. You don't die till Sunday." So we're all sitting there, all real nervous, and everybody says, "Well, you, your brother, and your husband, I'll stay behind, and when she gets ready for that point in time, you come get us." Before going out the door, they had taken her wedding ring off, which her husband had made just out of a tube piping, and they'd been married a great many years. You know, Christian people.
 
 [04:37:25] Art Bell:  
 Sure.
@@ -2547,7 +2553,13 @@ Well, the story I've got has got me thinking all these years about the energies 
 Yes.
 
 [04:46:07] Caller 30:  
-And we were on the code blue team. You know, we saw a lot of death. I'm afraid, sorry to say. And this one night, this gentleman came in. He was in his late 60s, early 70s. Was very tall, very you know, distinct-looking fellow wearing blue jeans and a black and red plaid shirt. So I mean, he was going to stand out in the crowd.
+And we were on the code blue team. You know, we saw a lot of death, I'm afraid, and
+
+[04:46:11] Art Bell:  
+Sure.
+
+[04:46:11] Caller 30:  
+Sorry to say. And this one night, this gentleman came in. He was in his late 60s, early 70s. Was very tall, very you know, distinct-looking fellow wearing blue jeans and a black and red plaid shirt. So I mean, he was going to stand out in the crowd.
 
 [04:46:26] Art Bell:  
 Sure.

@@ -773,10 +773,10 @@ I think if I came back 1,000 years in the future, I would find people here. I th
 You believe in evolution, right?
 
 [00:53:33] J. Richard Gott III:  
-Sure, sure. I'd be interested to see what had happened, and I would certainly that would be worth a one-way trip.
+Sure, sure. I'd be interested to see what had happened, and I would certainly that would be worth a one-way trip, yes.
 
-[00:53:43] Art Bell:  
-Yes, and it would be a one-way trip, wouldn't it?
+[00:53:45] Art Bell:  
+And it would be a one-way trip, wouldn't it?
 
 [00:53:49] J. Richard Gott III:  
 Well, except for the possibilities of traveling to the past. H. G. Wells, in his book, it was interesting. His time traveler went 800,000 years into the future, and to see what had happened to the human race, and he found out it had split into two species: one that was living above ground, and one that was living below.
@@ -961,7 +961,13 @@ All right, professor.
 But if we don't do that, if we're just stuck on the Earth and we go extinct on the Earth, then you and I are not special at all.
 
 [01:10:56] Art Bell:  
-That's right. Yes. All right. Look, let's talk a little bit about travel. No, let's for a second. You believe I'm sure that in 1,000 years, 2,000 years, 5,000 years, somewhere in there, time travel to the past is probably going to be technically feasible, fair, if we don't destroy ourselves.
+That's right.
+
+[01:10:57] J. Richard Gott III:  
+Yeah.
+
+[01:10:59] Art Bell:  
+Yes. All right. Look, let's talk a little bit about travel. No, let's for a second. You believe I'm sure that in 1,000 years, 2,000 years, 5,000 years, somewhere in there, time travel to the past is probably going to be technically feasible, fair, if we don't destroy ourselves.
 
 [01:11:20] J. Richard Gott III:  
 Well, well, I think again to do time travel to the past, as I would mention, time travel to the past is a project really that only a super civilization could attempt.

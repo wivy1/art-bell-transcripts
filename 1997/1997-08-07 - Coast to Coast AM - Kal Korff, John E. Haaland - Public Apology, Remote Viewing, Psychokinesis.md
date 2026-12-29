@@ -839,7 +839,13 @@ And the viewer, that is the person who is receiving the information, at Tuesday 
 Yes.
 
 [00:52:00] John E. Haaland:  
-And in a real time situation, at that same time, the person would be in Paris looking at the Eiffel Tower, but the person who was doing the actual seeing or viewing did not know where the other person was going. Got it. Now in this actual experiment, what actually happened is that the individual who is seeing looked at it two days before the person drew the information from the hat to tell them where to go, and that's the correlation called precognitive.
+And in a real time situation, at that same time, the person would be in Paris looking at the Eiffel Tower, but the person who was doing the actual seeing or viewing did not know where the other person was going.
+
+[00:52:13] Art Bell:  
+Gotcha.
+
+[00:52:13] John E. Haaland:  
+Now in this actual experiment, what actually happened is that the individual who is seeing looked at it two days before the person drew the information from the hat to tell them where to go, and that's the correlation called precognitive.
 
 [00:52:28] Art Bell:  
 Yes.
@@ -1217,7 +1223,13 @@ Yes,
 The most common intellectual process, just plain wanting it, is the least effective. Just plain getting your, you know, just looking at it and sort of saying with your mind, talking to yourself like humans do.
 
 [01:39:12] Art Bell:  
-Well, the other thing I noticed, and I clearly noticed it, as my attention would wander a little bit. You know, it's work doing that. Yeah. As my attention would wander, my score would wander.
+Well, the other thing I noticed, and I clearly noticed it, as my attention would wander a little bit. You know, it's work doing that.
+
+[01:39:21] John E. Haaland:  
+Yeah.
+
+[01:39:21] Art Bell:  
+As my attention would wander, my score would wander.
 
 [01:39:25] John E. Haaland:  
 Yes, it's very, very sensitive to that, and it's as I said, if you just listen to your own mind talking, it's very difficult to make it work. But if you talk to your computer, if oddly one of the most successful protocols is interacting with the machine like it's alive, really relating to it, that tends to give you higher scores. And so as we've looked at this as a there's a lot of questions in all the years of the PEAR Lab research at Princeton, they just demonstrated the phenomena. They did not try to get into a mechanism of how it might work. The model they've used is quantum mechanics. But as
@@ -2603,7 +2615,13 @@ You know, something that happens somewhere tends to be reflected elsewhere very 
 And David Bohm, he figures.
 
 [03:16:24] John E. Haaland:  
-Right. That's that whole issue of the implicate order. Yep. Again, behind it all, same concept.
+Right. That's that whole issue of the implicate order.
+
+[03:16:27] Caller 21:  
+Yep.
+
+[03:16:27] John E. Haaland:  
+Again, behind it all, same concept.
 
 [03:16:30] Caller 21:  
 Thank you, Art.

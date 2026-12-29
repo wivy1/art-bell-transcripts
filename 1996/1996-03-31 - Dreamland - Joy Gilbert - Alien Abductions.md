@@ -1243,8 +1243,12 @@ No, but you've had the needle in the eye, and you've got a Mercedes, and I've go
 How you doing, Art?
 
 [01:07:49] Art Bell:  
-Okay, where are you? Which station?
+Okay, where are you?
 
+[01:07:50] Caller 8:  
+Wichita, Kansas.
+
+[01:07:51] Art Bell:  
 All right.
 
 [01:07:52] Caller 8:  
@@ -1253,11 +1257,8 @@ Yeah, Joy, I wanted to ask you a question. You said that you see.
 [01:07:55] Joy Gilbert:  
 Yes.
 
-[01:07:55] Art Bell:  
-Yes. Okay,
-
-[01:07:56] Caller 8:  
-I wanted to know if you could tell me also, see if you could tell the audience a little bit about the resonance field that's being made right now.
+[01:07:55] Caller 8:  
+Yes. Okay, I wanted to know if you could tell me also, see if you could tell the audience a little bit about the resonance field that's being made right now.
 
 [01:08:04] Art Bell:  
 Okay, what did you say?

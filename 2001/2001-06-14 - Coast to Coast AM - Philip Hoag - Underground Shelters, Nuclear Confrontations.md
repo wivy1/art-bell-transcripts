@@ -122,7 +122,19 @@ Yeah, I know, but this is not the other side of the world.
 Yeah, right, right. That'd be real. That'd be really unusual.
 
 [00:27:59] Art Bell:  
-Maybe some people will take a look then. Yep. A little eye developing, going the wrong way. All right, sir, I appreciate it.
+Maybe some people will take a look then.
+
+[00:28:01] Caller 2 (No Lift):  
+Yep.
+
+[00:28:02] Art Bell:  
+A little eye developing, going the wrong way.
+
+[00:28:04] Caller 2 (No Lift):  
+Right.
+
+[00:28:04] Art Bell:  
+All right, sir, I appreciate it.
 
 [00:28:05] Caller 2 (No Lift):  
 Sure thing.

@@ -749,7 +749,13 @@ Oh God! And I'll tell you a story that's very interesting. I work with some Phil
 You have seen these Filipino healers do this.
 
 [00:43:54] James Van Praagh:  
-Oh yeah, and I've seen Brazilians too. I go down to Brazil every year. I'm going in March, and I see them. They do this. They go right through the body and they pull the negative charges out. You see, it has to exist in a certain level. Here we talk about frequency again. The last frequency it exists on is the physical. First there is thought, and then you will manifest that thought. We are see, we are creative beings. We are God beings. What is God but pure creative energy, constantly creating, creating? We are constantly creating, and we have to be careful of our thoughts. If we create negative thoughts, we will manifest things negative negatively.
+Oh yeah, and I've seen Brazilians too. I go down to Brazil every year. I'm going in March, and I see them. They do this. They go right through the body and they pull the negative charges out. You see, it has to exist in a certain level. Here we talk about frequency again. The last frequency it exists on is the physical. First there is thought, and then you will manifest that thought. We are see, we are creative beings. We are God beings. What is God but pure creative energy, constantly creating, creating? We are constantly creating,
+
+[00:44:22] Art Bell:  
+Mhm.
+
+[00:44:22] James Van Praagh:  
+and we have to be careful of our thoughts. If we create negative thoughts, we will manifest things negative negatively.
 
 [00:44:27] Art Bell:  
 We'll cause negative things to happen.
@@ -1097,10 +1103,16 @@ And there were beings there, and I don't know if it was women or men or what it 
 So there are spirits then that remain at a lower physical level after they pass.
 
 [01:06:14] James Van Praagh:  
-I bet there are. Like I said earlier, there are many levels, many levels of consciousness.
+You bet there are. Like I said earlier, there are many levels, many levels of consciousness.
 
 [01:06:18] Art Bell:  
-And they're still seeking sexual pleasure, pleasures of the flesh.
+And they're still seeking sexual
+
+[01:06:22] James Van Praagh:  
+Yes.
+
+[01:06:23] Art Bell:  
+pleasure, pleasures of the flesh.
 
 [01:06:25] James Van Praagh:  
 Sure. And why not? You know, I often say that. You know, we go. There are some people that work at a job forever and ever and ever, and they have no sense of moving on, advancing.
@@ -1118,7 +1130,13 @@ Sorry, Bill. I couldn't resist.
 But, you know, everyone has a sense of moving on when they're going to move on. You know, each soul grows when they're ready to grow, and they might not have an awareness about growing. There are those beings on that level of consciousness, and maybe not aware of the growth. There are people that passed over that don't even know they passed over. You know.
 
 [01:07:04] Art Bell:  
-All right, here's another one for you. Again, from the UK news, they're a rich source for all kinds of good things. Terrifying accounts of gravely ill people who claim to have been dragged virtually to the gates of hell by demons are to be studied scientifically for the first time by a British psychologist. The existence of so-called NDEs, which dying people report having mystical sensations before being resuscitated, now, widely accepted by doctors and scientists, and people, of course, like you, James. Their cause is unknown, but they typically involve a feeling of peace, followed by a sensation of floating up through a tunnel towards a bright light into a beautiful kingdom. But it is now becoming clear that for many people, NDEs are far from blissful. Instead of feeling of having a feeling floating upwards, they report being pulled down toward a pit inhabited by demons. And they are going to study this. Now, of course, when people have this, they don't report it. You don't come back and say, "Guess what? I just went to hell and came back." So you don't get a lot of reports of that. But apparently, a lot of people are now coming forward and fessing up,
+All right, here's another one for you. Again, from the UK news, they're a rich source for all kinds of good things.
+
+[01:07:11] James Van Praagh:  
+Mhm.
+
+[01:07:12] Art Bell:  
+Terrifying accounts of gravely ill people who claim to have been dragged virtually to the gates of hell by demons are to be studied scientifically for the first time by a British psychologist. The existence of so-called NDEs, which dying people report having mystical sensations before being resuscitated, now, widely accepted by doctors and scientists, and people, of course, like you, James. Their cause is unknown, but they typically involve a feeling of peace, followed by a sensation of floating up through a tunnel towards a bright light into a beautiful kingdom. But it is now becoming clear that for many people, NDEs are far from blissful. Instead of feeling of having a feeling floating upwards, they report being pulled down toward a pit inhabited by demons. And they are going to study this. Now, of course, when people have this, they don't report it. You don't come back and say, "Guess what? I just went to hell and came back." So you don't get a lot of reports of that. But apparently, a lot of people are now coming forward and fessing up,
 
 [01:08:16] James Van Praagh:  
 And I would have to question that person's own belief system when you talk about demons and so forth. You know, I'd have to question that. I'd have to question who they were, what they were, what guilt they were carrying around with them, and it manifested possibly as that, demons, or they want to. I'd have to question their religious background. You know, I'd have to question all these things. You have to consider the source.
@@ -1388,7 +1406,13 @@ After that show, I like it. It's small. It's small. After that show. But I guess
 Oh, you're welcome. Bless you.
 
 [01:20:59] Caller 1 (Ryan):  
-Of course, do keep in mind. I think I tried to tell you this when you came in yesterday. That Americans seem to be impressed by things and get all into something.
+Of course, do keep in mind. I think I tried to tell you this when you came in yesterday.
+
+[01:21:03] James Van Praagh:  
+Uh-huh.
+
+[01:21:03] Caller 1 (Ryan):  
+That Americans seem to be impressed by things and get all into something.
 
 [01:21:08] James Van Praagh:  
 Yeah.
@@ -1694,10 +1718,19 @@ Oh, great.
 Okay, my question is, I'm wondering what effect the collective consciousness and negativity have on weather. For example, are tornadoes a big ball of negative energy?
 
 [01:32:16] James Van Praagh:  
-Well, as I pointed out there in the book, I wrote about the consciousness of humankind affects many, many things, and I you know I can't say it affects weather or not. I think there are many, many factors involved. It certainly could. I think a lot of the events that on our Earth are affected by the consciousness of human beings, and I certainly do believe that. You ever notice around Christmas time? There's always a nicer feeling in the air.
+Well, as I pointed out there in the book, I wrote about the consciousness of humankind affects many, many things, and I you know I can't say it affects weather or not. I think there are many, many factors involved. It certainly could. I think a lot of the events that on our Earth are affected by the consciousness of human beings,
+
+[01:32:38] Caller 5:  
+Mhm.
+
+[01:32:39] James Van Praagh:  
+and I certainly do believe that. You ever notice around Christmas time? There's always a nicer feeling in the air.
 
 [01:32:45] Caller 5:  
-Right. The holidays.
+Right.
+
+[01:32:46] James Van Praagh:  
+The holidays.
 
 [01:32:47] Art Bell:  
 Sure.
@@ -1736,7 +1769,13 @@ Interesting. It could be.
 Okay. Thank you.
 
 [01:33:04] Art Bell:  
-All right. Thank you very much. Yes, I've often thought the same thing, and so I struggle with myself because, as a talk show host, I deal with a lot of negativity. I mean, there's a lot of negativity in the world, and when you broadcast it and chew it over and talk about it, somehow it seems to manifest negative things.
+All right. Thank you very much. Yes, I've often thought the same thing, and so I struggle with myself because, as a talk show host, I deal with a lot of negativity. I mean, there's a lot of negativity in the world,
+
+[01:33:16] James Van Praagh:  
+Mhm.
+
+[01:33:16] Art Bell:  
+and when you broadcast it and chew it over and talk about it, somehow it seems to manifest negative things.
 
 [01:33:24] James Van Praagh:  
 Yeah, that's why being a broadcaster has the responsibility.
@@ -2390,7 +2429,13 @@ Well, look, I interview a lot of people very high in the church, and they affirm
 Sure, and you know even the their little the things they do with their, for instance, like the anointing of the dead, the anointing of the body. They will anoint certain areas of the body, and with special oils. And the areas that they're actually anointing are the seven main energy centers in Eastern philosophy, the chakras. And this is to help release the spirit out of the body, and in medieval, well, in olden days, medieval days, around the 17th century, they used to put a candle at the foot and at the head of the body after it was dead. The reason why they did that so the spirit would not return into the body.
 
 [02:00:14] Art Bell:  
-A lot of very interesting things that are very little known, James. For example, my wife is a Catholic. I had occasion within the last year to take her to the Vatican. We went to the Vatican and we walked into the Sistine Chapel. And the first thing you see as you walk into the Sistine Chapel is this gigantic globe, and in this glass case, and what's on the globe but the 12 signs of the zodiac, not exactly what you would expect to find in the Sistine Chapel.
+A lot of very interesting things that are very little known, James. For example, my wife is a Catholic.
+
+[02:00:20] James Van Praagh:  
+Mhm.
+
+[02:00:21] Art Bell:  
+I had occasion within the last year to take her to the Vatican. We went to the Vatican and we walked into the Sistine Chapel. And the first thing you see as you walk into the Sistine Chapel is this gigantic globe, and in this glass case, and what's on the globe but the 12 signs of the zodiac, not exactly what you would expect to find in the Sistine Chapel.
 
 [02:00:50] James Van Praagh:  
 Isn't that amazing?

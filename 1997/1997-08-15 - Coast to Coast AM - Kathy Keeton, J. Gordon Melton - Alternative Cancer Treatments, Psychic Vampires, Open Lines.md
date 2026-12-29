@@ -1127,13 +1127,13 @@ No. I just wanted to ask her if that vitamin K3 was available in Canada.
 No.
 
 [00:49:58] Caller 10:  
-No, it's
+No, it's not, eh?
 
 [00:49:59] Art Bell:  
 Italy. She said Italy.
 
 [00:50:00] Caller 10:  
-Italy, eh?
+Italy, eh? Okay.
 
 [00:50:01] Art Bell:  
 Only. Yes.
@@ -1812,14 +1812,26 @@ Reverse speech. You take. In other words, whatever you're saying forward, you re
 [01:21:28] Caller 21:  
 Oh, let's see. And what is an ascension computer?
 
+[01:21:33] Art Bell:  
+A what?
+
+[01:21:33] Caller 21:  
+Or ascension computer.
+
 [01:21:35] Art Bell:  
-A what? A what computer?
+A what computer?
 
 [01:21:35] Caller 21:  
 Ascension computer.
 
 [01:21:37] Art Bell:  
-Sentient computer. Oh, that would be artificial intelligence. In other words, a computer that becomes aware of its own existence.
+Sentient computer.
+
+[01:21:39] Caller 21:  
+Yeah.
+
+[01:21:39] Art Bell:  
+Oh, that would be artificial intelligence. In other words, a computer that becomes aware of its own existence.
 
 [01:21:46] Caller 21:  
 Let's see. Okay. And what does Paul Hoagland do?

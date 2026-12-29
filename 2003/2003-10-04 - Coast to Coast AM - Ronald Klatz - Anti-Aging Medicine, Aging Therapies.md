@@ -1030,13 +1030,7 @@ Boy, that's a tough one. You know, bristlecone pines live maybe 5,000 years.
 Yeah,
 
 [01:29:58] Ronald Klatz:  
-People lifespan for people, theoretically possible. I mean, let's talk about
-
-[01:30:05] Art Bell:  
-Okay.
-
-[01:30:06] Ronald Klatz:  
-Today, lifespan. You know, when I started in this thing in nineteen, I had the first anti-aging medicine practice, full-time medicine practice in America, I believe, in the year nineteen, in the early eighties, eighty-four.
+People lifespan for people, theoretically possible. I mean, let's talk about—okay. Today, lifespan. You know, when I started in this thing in nineteen, I had the first anti-aging medicine practice, full-time medicine practice in America, I believe, in the year nineteen, in the early eighties, eighty-four.
 
 [01:30:18] Art Bell:  
 Okay,
@@ -1735,7 +1729,13 @@ Really,
 And there's some research to suggest even diabetes.
 
 [02:06:08] Art Bell:  
-Really, all this from hyperactivity, stress.
+Really?
+
+[02:06:09] Ronald Klatz:  
+Mm-hmm.
+
+[02:06:09] Art Bell:  
+All this from hyperactivity, stress?
 
 [02:06:13] Ronald Klatz:  
 Well, from the stress and its negative effect on the body, on the physiologic system of the body, especially the hormonal system of the body. You see, stress raises cortisol, which is a hormone that, in high amounts, will lead to premature aging. And so we, you know, even though you need cortisol, too much of it is not a good thing.

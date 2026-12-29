@@ -412,7 +412,13 @@ Yeah, you think not?
 I don't think you have to be spiritual at all to believe that patients can hear through anesthesia. I think it's just a matter of understanding, you know, neurological chemistry. That there are some patients who do hear things, and perhaps anesthesia wasn't as deep as we thought it was.
 
 [00:45:08] Art Bell:  
-Sometimes not at all. In fact, aren't there these horror stories of people waking up in the middle of I don't know, heart bypasses and stuff like that?
+Sometimes not at all. In fact, aren't there these horror stories
+
+[00:45:12] Tess Gerritsen:  
+Oh, yes.
+
+[00:45:13] Art Bell:  
+of people waking up in the middle of I don't know, heart bypasses and stuff like that?
 
 [00:45:18] Tess Gerritsen:  
 Well, the worst stories I've heard have to do with kind of crooked anesthesiologists who are stealing, stealing drugs or stealing pain medications. There was one case of a gas man, as we call them, who would put them under lightly and then he would paralyze them, which is normal. You know, you get a form of curare to keep your muscles totally relaxed,
@@ -1276,7 +1282,13 @@ So once your immune system is gone, anything gets you virtually.
 Well, yeah, but in that particular case, it was actually the immune system causing damage to the lungs.
 
 [01:38:46] Art Bell:  
-Well, we know something, I guess, about the way the people are dying because there have been x number of victims of it already. If by direct, so that's the way they're dying, huh?
+Well, we know something, I guess, about the way the people are dying because there have been x number of victims of it already.
+
+[01:38:54] Tess Gerritsen:  
+Yes.
+
+[01:38:54] Art Bell:  
+If by direct- So that's the way they're dying, huh?
 
 [01:38:57] Tess Gerritsen:  
 And you know what?
@@ -1951,7 +1963,13 @@ First of all, mankind is not granted common sense automatically. And we do thing
 All right. All that said, the family plan still kicks in the moment you hear about human to human.
 
 [02:20:59] Tess Gerritsen:  
-Yes, it does, and you know the reason that this stuff all rises in Asia is simply the that they live with their livestock throughout mankind. The history of mankind, we've lived with our livestock, and think about in Europe, we slept with our pigs. It's interesting how many diseases we actually get from animals. You know, it's not just that we used to get TB from cows, for instance, tuberculosis from drinking infected milk. There is some question about whether or not multiple sclerosis comes from the animal world as well. So, but on the other hand, too much cleanliness is a bad thing. There has been some recent one little small piece of research that showed that people who have inflammatory bowel disease may actually be cured by giving them parasites, giving them the larvae of parasites, because the parasites hatch in your gut, and you get, say, a tapeworm, and that seems to calm down ulcerative colitis, for instance. Now, where does that come from? Well, it may be that the human gut has evolved so that we are used to having parasites. We're supposed to have parasites, but we've become so clean that we've gotten rid of that, and maybe inflammatory bowel disease is a result of too much cleanliness.
+Yes, it does, and you know the reason that this stuff all rises in Asia is simply the that they live with their livestock throughout mankind. The history of mankind, we've lived with our livestock, and think about in Europe, we slept with our pigs. It's interesting how many diseases we actually get from animals. You know, it's not just that we used to get TB from cows, for instance, tuberculosis from drinking infected milk. There is some question about whether or not multiple sclerosis comes from the animal world as well. So, but on the other hand, too much cleanliness is a bad thing. There has been some recent one little small piece of research that showed that people who have inflammatory bowel disease may actually be cured by giving them parasites, giving them the larvae of parasites, because the parasites hatch in your gut, and you get, say, a tapeworm, and that seems to calm down ulcerative colitis, for instance. Now, where does that come from? Well, it may be that the human gut has evolved so that we are used to having parasites. We're supposed to have parasites, but we've become so clean
+
+[02:22:11] Art Bell:  
+Yes.
+
+[02:22:12] Tess Gerritsen:  
+that we've gotten rid of that, and maybe inflammatory bowel disease is a result of too much cleanliness.
 
 [02:22:18] Art Bell:  
 If the bird flu in its worst form became spreading in the United States, how long, in your opinion, would our healthcare system stand up to it?

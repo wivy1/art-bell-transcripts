@@ -925,7 +925,13 @@ All right. "Hey, Art, I'm sorry I've got to be so cynical. However, I really get
 [01:25:09] Linda Moulton Howe:  
 Well, either this man was not listening in the first part of the program. I mean, we did hear directly from a rancher who has had 11 mutilated animals, describing his own reaction to them from the standpoint that they were not predator. So we've eliminated that.
 
-The idea that we would have now almost 45-some cases (that's hard evidence, it's not circumstantial, it's not speculative) of working with pathologists on tissue examination, where we have confirmed the tissue has been cut with high heat. That's a hard medical science. That's not speculation. That is not the work of somebody just going out in a prairie, being able to take down an animal and do this.
+The idea that we would have now almost 45-some cases (that's hard evidence, it's not circumstantial, it's not speculative) of working with pathologists on tissue examination, where we have confirmed the tissue has been cut with high heat. That's a hard medical science. That's not speculation.
+
+[01:25:51] Art Bell:  
+That's right.
+
+[01:25:51] Linda Moulton Howe:  
+That is not the work of somebody just going out in a prairie, being able to take down an animal and do this.
 
 And the caller is not addressing at all the history of phenomena that have been reported now for 30-some years worldwide. The photographs and the bodies and the medical evidence, the necropsies, necropsies in which it's on record. This man is apparently not reading my books or looking at the documentaries or studying the research. Seems to be more interested in making some kind of a sweeping statement about egos, which he doesn't know anything about because anybody who would have walked in my shoes for the last 14 years would know how difficult this is. It is just overwhelming to constantly be trying to deal with facts and present them to the public.
 

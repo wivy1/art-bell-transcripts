@@ -525,7 +525,13 @@ No, that's exactly right. Yes.
 Yeah. Yeah. So.
 
 [00:30:49] Art Bell:  
-All right, my friend. Anyway, listen. Thanks, and take care. In the middle of that monster.
+All right, my friend.
+
+[00:30:49] Caller 8 (Ken):  
+Anyway.
+
+[00:30:50] Art Bell:  
+Listen, thanks, and take care in the middle of that monster.
 
 [00:30:53] Caller 8 (Ken):  
 Okay. Thanks a lot, Art.
@@ -795,7 +801,7 @@ Can't you feel the quickening? Can't you feel it all quickening with what's goin
 Yeah.
 
 [00:50:15] Art Bell:  
-What's that all about? And how do you answer it? I mean, you. I'm sure you've read them. You keep up on that kind of stuff.
+What's- what's that all about? And how do you answer it? I mean, you- I'm sure you've read them. You- you keep up on that kind of stuff.
 
 [00:50:21] Sean David Morton:  
 Yeah. Well, it's a couple of. I mean, you know, I hate to talk about them in this show and kind of waste the time on them.

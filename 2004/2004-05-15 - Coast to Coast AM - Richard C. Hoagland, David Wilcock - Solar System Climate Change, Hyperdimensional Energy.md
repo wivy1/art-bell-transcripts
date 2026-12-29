@@ -1370,10 +1370,10 @@ Wait, wait, wait, wait, wait. We're not getting to the good stuff yet. If you lo
 All right, I'm going to try to ask again. What I want to know, Richard, is you both have indicated that these pyramids have the potential to save the planet from what otherwise is going to occur. To use this energy.
 
 [01:59:31] Richard C. Hoagland:  
-Okay, what's the most massive catastrophe you can imagine on Earth?
+Okay, what's the most massive catastrophe you can imagine on Earth? Bigger than-
 
 [01:59:38] Art Bell:  
-Bigger than an unaltered, continued course that we're on right now.
+An unaltered, continued course that we're on right now.
 
 [01:59:42] Richard C. Hoagland:  
 Okay, I'm not talking human-generated. I'm not talking social devolution or people fighting over resources or-
@@ -1391,13 +1391,16 @@ I can imagine a lot of them, Richard.
 The biggest one. Come on, the biggest.
 
 [01:59:58] Art Bell:  
-I won't say it.
+I don't -
+
+[01:59:58] David Wilcock:  
+I'll say it. Pole shift.
 
 [01:59:59] Richard C. Hoagland:  
-Pole shift. Exactly.
+Exactly.
 
 [02:00:00] Art Bell:  
-Okay.
+Okay, fine.
 
 [02:00:01] Richard C. Hoagland:  
 If the pole flips over, we are 78% area water. If you get what's called the slosh effect, and oceans slosh over the continents at 1,000 miles per hour, scouring everything down to bedrock. The atmosphere whistles across the plains at 1,000 miles an hour, scouring everything down to bedrock. There's almost nothing left if the planet physically flips over in space. I'm not talking a magnetic shift. I'm talking a physical flip from one obliquity orientation dramatically in a heartbeat to another obliquity orientation.
@@ -1733,7 +1736,13 @@ Well, Mars doesn't look like a warm Caribbean island, Richard. It doesn't look.
 Yeah, but if it's the only place you can go and not get blown to smithereens because the planet's going to tip over, it's kind of you know. Remember the old joke about where does an 800-pound gorilla sleep?
 
 [02:20:57] Art Bell:  
-Anywhere it wants to. Yes.
+Anywhere it wants to.
+
+[02:20:57] Richard C. Hoagland:  
+Anywhere it wants to.
+
+[02:20:58] Art Bell:  
+Yes.
 
 [02:20:59] Richard C. Hoagland:  
 Okay. We have people living tonight at the bottom of the world in frigid, absolutely minus 120 degree below temperatures and howling 60, 80 mile an hour gale winds, right?

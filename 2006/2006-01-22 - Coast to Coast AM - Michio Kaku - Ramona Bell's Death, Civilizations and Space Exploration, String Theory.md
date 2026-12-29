@@ -1353,7 +1353,13 @@ Okay, Pluto mission. We are, in fact, Pluto's in trouble. I think in danger of b
 Yeah, I'm all for exploring the solar system. I'm a great fan of the different missions that are taking gorgeous photographs of, you know, Jupiter and Saturn. However, you know, they're not going to go away. They're going to be there next year, the year after. There's no rush, so I think we should create a fleet of space probes that use solar ion, different kinds of energy generating methods without nuclear. I have my doubts as to whether we should send large quantities of nuclear materials into space, because what can go wrong eventually will go wrong. At a certain point, the odds catch up to you. We have booster rocket failure about 1% of the time, and it's sad to say, but the two shuttle disasters came in pretty much on time. That's the record for massive failures in outer space-about 1%.
 
 [02:17:44] Art Bell:  
-Or here on Earth, you know, I live very close to this neat little place called Yucca Mountain. So,
+Or here on Earth, you know, I live very close to this neat little place called Yucca Mountain.
+
+[02:17:49] Michio Kaku:  
+Mm-hmm.
+
+[02:17:50] Art Bell:  
+So,
 
 [02:17:51] Michio Kaku:  
 And they've had so many fiascos with regards to whether or not they can keep it buried for 10,000 years. And the latest federal judge says, well, the possibility maybe, for millions of years, because we physicists believe that this radiation could be, you know, dangerous for millions of years. The 10,000-year figure that they pulled out of a hat is quite arbitrary, actually. So, you know, that's my attitude. The sooner or later, the odds catch up to you. You know, we had a great shot just a few days ago with the New Horizons mission to Pluto, nine and a half year mission to Pluto. But my attitude is Pluto is not going to go away. It'll be there next year. It'll be the year after that. And we should think of more advanced systems that don't use nuclear, because that could be the end of the space program. If we have a misfire with plutonium in space and plutonium lands on Disney World, there are going to be a lot of angry people saying that we should shut down NASA, and I want to save the space program.

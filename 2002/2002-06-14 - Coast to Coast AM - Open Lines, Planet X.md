@@ -995,7 +995,19 @@ You're in there.
 I stay up every night listening to you, and I have responsibilities during the daytime, so I walk around half comatose. But at night, I'm addicted to you and your voice.
 
 [01:06:44] Art Bell:  
-Okay. Well, all right. So we're talking about Planet X, assuming assuming you survive my program for just say another year or even less. I know. Right? You're gonna be if this is all true, then you're gonna be hearing about Planet X. You're gonna know that's coming. So then, what? What would you do?
+Okay. Well, all right. So we're talking about Planet X, assuming-
+
+[01:06:47] Caller 12:  
+Right.
+
+[01:06:47] Art Bell:  
+Assuming you survive my program for just say another year or even less.
+
+[01:06:51] Caller 12:  
+I know.
+
+[01:06:52] Art Bell:  
+Right? You're gonna be if this is all true, then you're gonna be hearing about Planet X. You're gonna know that's coming. So then, what? What would you do?
 
 [01:06:59] Caller 12:  
 Okay, I've read Sitchin, and I've been listening to your program for almost five years, and I feel like it's almost like a college education in physics and all different.
@@ -1607,7 +1619,13 @@ That's true.
 They order evacuations, but inevitably there are stubborn people who say, "Go to hell." I've been through a lot of them. I don't care if it kills me; it kills me. I'm sitting right here and not moving. Get off my property.
 
 [01:29:22] Caller 20 (Trevor):  
-Yep. But the way I'm looking at it, though, is I'm up here in Saskatchewan. I'm two, three, wait, two provinces to the one ocean, so four or five to the other. I got the northwest, Northwest Territories, and everything else above me, and I got the states below me. Yeah. If there's a big tidal wave that comes in, I'll be fine. I'll have the beachfront property. I'm up on a hill.
+Yep. But the way I'm looking at it, though, is I'm up here in Saskatchewan. I'm two, three, wait, two provinces to the one ocean, so four or five to the other. I got the northwest, Northwest Territories, and everything else above me, and I got the states below me.
+
+[01:29:37] Art Bell:  
+Yeah.
+
+[01:29:38] Caller 20 (Trevor):  
+If there's a big tidal wave that comes in, I'll be fine. I'll have the beachfront property. I'm up on a hill.
 
 [01:29:45] Art Bell:  
 Oh, that's one way to look at it. So-
@@ -1718,7 +1736,22 @@ Well, it's already doing that under peacetime. So, what makes you think it would
 I have no good argument. I have no good argument for that.
 
 [01:33:32] Caller 22 (Steve):  
-Yeah, I have a suggestion for a show on another open lines. Oh, yeah. We can revisit Y2K, and everybody can look at their local news and their international CNN news and find out what really happened. Because when I read CNN on January 2nd, I find that they're reporting that there were a dozen nuclear power plants that had to shut down worldwide on Y2K night. Yeah, well, there was an emergency. Oh, yeah,
+Yeah, I have a suggestion for a show on another open lines.
+
+[01:33:35] Art Bell:  
+Yeah. Oh, yeah?
+
+[01:33:36] Caller 22 (Steve):  
+We can revisit Y2K, and everybody can look at their local news and their international CNN news and find out what really happened. Because when I read CNN on January 2nd, I find that they're reporting that there were a dozen nuclear power plants that had to shut down worldwide on Y2K night
+
+[01:33:54] Art Bell:  
+Yeah, well, they had-
+
+[01:33:55] Caller 22 (Steve):  
+because of an emergency.
+
+[01:33:55] Art Bell:  
+Oh, yeah. They had problems.
 
 [01:33:56] Caller 22 (Steve):  
 That never got reported.
@@ -2763,13 +2796,37 @@ Hey, all right. This is Frank from Selinsgrove.
 Yo, Frank.
 
 [02:17:36] Caller 32 (Frank):  
-Okay, and judging by the reports, everybody or the analysis, everybody was saying before about it tilting the Earth on its axis, off its axis. Right. All right. If that, if something, if a force was strong enough to do that, it'd probably push us way out. Yeah. Into outer space, give us a free voyage around the outer limits of the universe.
+Okay, and judging by the reports, everybody or the analysis, everybody was saying before about it tilting the Earth on its axis, off its axis.
+
+[02:17:44] Art Bell:  
+Right.
+
+[02:17:45] Caller 32 (Frank):  
+All right. If that, if something, if a force was strong enough to do that, it'd probably push us way out
+
+[02:17:51] Art Bell:  
+Yeah.
+
+[02:17:51] Caller 32 (Frank):  
+into outer space, give us a free voyage around the outer limits of the universe.
 
 [02:17:56] Art Bell:  
-I suppose it could actually take us out of orbit. Yeah. And depending.
+I suppose it could actually take us out of orbit. Yeah.
+
+[02:18:00] Caller 32 (Frank):  
+And-
+
+[02:18:00] Art Bell:  
+And depending.
 
 [02:18:01] Caller 32 (Frank):  
-And with that in mind, I would probably hop in my brother's '79 Caprice, make a beeline to your place, get your autograph, and then run over to England, get a hold of John Landis and some quick funding, make a movie with Neil Diamond and Jackson Browne, so we could have one last laugh before we all went.
+And with that in mind,
+
+[02:18:03] Art Bell:  
+Yes.
+
+[02:18:03] Caller 32 (Frank):  
+I would probably hop in my brother's '79 Caprice, make a beeline to your place, get your autograph, and then run over to England, get a hold of John Landis and some quick funding, make a movie with Neil Diamond and Jackson Browne, so we could have one last laugh before we all went.
 
 [02:18:18] Caller 32 (Frank):  
 And then possibly get Alexandra Paul and euthanasia back together.
@@ -3264,7 +3321,13 @@ All right. I'll tell you. I tell you what we'll do. We'll keep them on there thr
 Oh, that well, I'm not gonna be home till next week.
 
 [02:38:57] Art Bell:  
-Oh, really? I mean, I see. I was ready to stretch it. I said 24 hours. I could keep it through the weekend.
+Oh, really?
+
+[02:38:58] Caller 38 (Kathy):  
+Bummer.
+
+[02:38:58] Art Bell:  
+I mean, I see. I was ready to stretch it. I said 24 hours. I could keep it through the weekend.
 
 [02:39:04] Caller 38 (Kathy):  
 Yeah, I guess I'll just have to wait for another time then.

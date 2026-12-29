@@ -140,7 +140,13 @@ Excited, I'm sure.
 Yeah, but we had a. I had an unfair advantage over Tom. I work at home. My computer is here. I went inside and sent an email. I mean, it's pretty quick. Tom was in the desert, 90 miles away from anywhere, and had to hop into his car and drive home and send a telegram. So my report beat his by a few hours.
 
 [00:11:45] Art Bell:  
-Ah. So I take it at some point then, after they had come back to you and told you, oh yes, you found a comet. Guess what, folks? You found a comet. Then how do they arbitrate? What the comet is to be called, who, the namesake, how it all shakes out, who arbitrates that?
+Ah. So I take it at some point then, after they had come back to you and told you, oh yes, you found a comet. Guess what, folks? You found a comet.
+
+[00:11:55] Alan Hale:  
+Mm-hmm.
+
+[00:11:55] Art Bell:  
+Then how do they arbitrate? What the comet is to be called, who, the namesake, how it all shakes out, who arbitrates that?
 
 [00:12:05] Alan Hale:  
 Okay. Well, there's a long-standing tradition, goes back over two centuries now, that comets are named after the people who discover them.

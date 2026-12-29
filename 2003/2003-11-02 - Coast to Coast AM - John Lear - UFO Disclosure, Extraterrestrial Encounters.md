@@ -419,7 +419,19 @@ Oh, absolutely.
 To protect us from the truth?
 
 [00:55:07] John Lear:  
-They just have a hard time keeping up with, you know, keeping this information for the public. I mean, you know, every time we send something to Mars, something happens. It doesn't work. Oh, I know. Transmit everything we sent. Clementine to the moon took all these fabulous pictures and spun out of control. You know, yeah. I think the guys at NASA say, you know, how many times can we do this? You think the public's going to fall for this every single time, and I imagine some guys as well. They have so far. Let's keep it up.
+They just have a hard time keeping up with, you know, keeping this information for the public. I mean, you know, every time we send something to Mars, something happens. It doesn't work.
+
+[00:55:18] Art Bell:  
+Oh, I know.
+
+[00:55:18] John Lear:  
+It doesn't transmit everything. We sent Clementine to the moon.
+
+[00:55:22] Art Bell:  
+That's right.
+
+[00:55:22] John Lear:  
+Took all these fabulous pictures and spun out of control. You know, yeah. I think the guys at NASA say, you know, how many times can we do this? You think the public's going to fall for this every single time, and I imagine some guys as well. They have so far. Let's keep it up.
 
 [00:55:36] Art Bell:  
 Well, then you've been following Richard's career to some degree.
@@ -1679,7 +1691,13 @@ The where?
 The Tehachapi Ranch.
 
 [02:42:10] John Lear:  
-That's part of all this complex. Yeah. Part of everything that's going on.
+That's part of all this complex.
+
+[02:42:12] Caller 15 (John):  
+Yeah.
+
+[02:42:12] John Lear:  
+Part of everything that's going on.
 
 [02:42:15] Art Bell:  
 Is are all of these areas as many have? I mean, we did talk about underground a little while ago, John. But are all of these sensitive areas tied together underground?
