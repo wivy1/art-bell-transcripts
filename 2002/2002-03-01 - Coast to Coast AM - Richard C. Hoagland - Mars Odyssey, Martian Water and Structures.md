@@ -1523,7 +1523,13 @@ Well, I, Richard, you know, I believe what I hear. I listen to my callers, you k
 And there are times
 
 [01:45:20] Art Bell:  
-I just don't see how they are not listening, but how can they deny the geometric symmetry here?
+I just don't see how they are...
+
+[01:45:22] Richard C. Hoagland:  
+Not listening, but...
+
+[01:45:23] Art Bell:  
+How can they deny the geometric symmetry here?
 
 [01:45:27] Richard C. Hoagland:  
 Now go down to the third one. Follow the arrow down to the third one. I've done an enlargement. Look at that incredible parallelogram. Look at the crenellations on the right side. Look at the double walls on the left side. Look at the little doorways at the bottom.

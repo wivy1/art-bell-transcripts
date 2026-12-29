@@ -1483,7 +1483,13 @@ And you're on a cell phone.
 Yes, I am.
 
 [01:48:17] Art Bell:  
-Uh huh. All right. Bad thing. Yeah. Generally, I mean, you know, if you could hear it the way I'm hearing it, you sort of sound like you're from Mars and a very watery Mars at that. But yes, go ahead.
+Uh huh. All right.
+
+[01:48:18] Caller 19 (Darren):  
+Bad thing?
+
+[01:48:21] Art Bell:  
+Yeah. Generally, I mean, you know, if you could hear it the way I'm hearing it, you sort of sound like you're from Mars and a very watery Mars at that. But yes, go ahead.
 
 [01:48:33] Caller 19 (Darren):  
 Well, at least, well, water and Mars might be pretty good.
