@@ -2164,10 +2164,16 @@ Yes.
 As you know, I've been talking to some of these satellite operators now because of the Leonid meteor problem, and I got some information over the weekend from again another source, who tells me that people like Hughes and others are getting increasingly concerned with orbital anomalies showing up in the tracking of the Earth-orbiting geosynchronous satellites, which are not conforming to the standard gravitational theory.
 
 [02:22:08] Art Bell:  
-Yeah, I've been hearing some rumors about that. In-
+Yeah, I've been hearing some rumors about that in the industry.
 
 [02:22:11] Richard C. Hoagland:  
-And this will show up in antenna pointing and in your ability to stay on the air. If the gravity constants are changing like the lab data says it is, ultimately in an orbiting situation, it's more sensitive just because the baselines are much bigger, much longer.
+And this will show up in antenna pointing-
+
+[02:22:14] Art Bell:  
+Yep. Yep.
+
+[02:22:14] Richard C. Hoagland:  
+And in your ability to stay on the air. If the gravity constants are changing like the lab data says it is, ultimately in an orbiting situation, it's more sensitive just because the baselines are much bigger, much longer.
 
 [02:22:26] Art Bell:  
 I've been hearing rumors, Richard.

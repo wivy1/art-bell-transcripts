@@ -469,7 +469,7 @@ Oh no.
 Anyway, do you... have you ever seen anything you could not explain?
 
 [00:44:11] Caller 4 (Casey):  
-Well, yeah, I had about 20 years ago, me and my brother and sister got together and we decided we were going to get out the old Ouija board and have a séance.
+Well, yeah, I had a... Probably about 20 years ago, me and my brother and sister got together and we decided we were going to get out the old Ouija board and have a séance.
 
 [00:44:25] Art Bell:  
 Yes.

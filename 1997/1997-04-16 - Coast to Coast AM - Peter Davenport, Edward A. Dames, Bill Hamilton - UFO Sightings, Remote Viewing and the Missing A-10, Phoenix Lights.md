@@ -599,13 +599,25 @@ There has been an extreme amount of activity today. I don't know too much about 
 You're talking about military activity?
 
 [00:56:04] Caller 6 (Pete):  
-Yeah, yeah, yeah. Yeah, I live right on the flight. They land right here. It's
+Yeah, yeah, yeah. Yeah, I live right on the flight. They land right here. It's really loud.
 
 [00:56:09] Peter Davenport:  
-Really well. It would be Air Force Base. You bet. Yeah. Or would be Naval Air Station, I should say.
+At Whidbey Air Force Base. You bet.
 
-[00:56:13] Art Bell:  
-Yeah, yeah. Yeah. All right. So you get to observe the activity day after day after day after day. Yeah. And it. How much more was there today?
+[00:56:10] Caller 6 (Pete):  
+Yeah.
+
+[00:56:10] Peter Davenport:  
+Or Whidbey Naval Air Station, I should say.
+
+[00:56:13] Caller 6 (Pete):  
+Yeah, yeah.
+
+[00:56:13] Peter Davenport:  
+Yeah.
+
+[00:56:14] Art Bell:  
+All right. So you get to observe the activity day after day after day after day. Yeah. And it. How much more was there today?
 
 [00:56:22] Caller 6 (Pete):  
 Well, it was kind of like, you know, like when we're getting ready to go to war, and they upgrade around here ahead of time, and there's a lot of activity. Well, I would say that it's about the same as those types of movements. So it's tripled.
@@ -1079,7 +1091,13 @@ Really?
 Really?
 
 [01:16:50] Caller 15 (Frank):  
-And it's pretty like square type, but rectangular. Okay, I mean each side is you know is pretty much about the same. The sides are just a little bit smaller on the sides, right and left, and it's a little bit longer on the top and the bottom. But it's perfectly you know like square. It's not like different types of are perfectly rectangular. I guess should say. Wow. Okay, that's one of them. Now the other one, okay, it is it has got a little bit of a chunk taken out. It's not perfectly rectangular.
+And it's pretty like square type, but rectangular. Okay, I mean each side is you know is pretty much about the same. The sides are just a little bit smaller on the sides, right and left, and it's a little bit longer on the top and the bottom. But it's perfectly you know like square. It's not like different types of are perfectly rectangular. I guess should say.
+
+[01:17:13] Art Bell:  
+Wow.
+
+[01:17:14] Caller 15 (Frank):  
+Okay, that's one of them. Now the other one, okay, it is it has got a little bit of a chunk taken out. It's not perfectly rectangular.
 
 [01:17:22] Art Bell:  
 It appeared to me to be an inverted L shape when you enhanced it.
@@ -2383,7 +2401,13 @@ Oh, I didn't know that.
 Yes, he does.
 
 [02:34:03] Caller 27 (Francis):  
-Anyway, if you've read her books, you know how profound her works can be. Oh yes. And she readily admitted that she had help in producing these stories, mainly through automatic writing. And Stern questioned her one time, while she was under hypnosis about her book.
+Anyway, if you've read her books, you know how profound her works can be.
+
+[02:34:07] Art Bell:  
+Oh yes.
+
+[02:34:08] Caller 27 (Francis):  
+And she readily admitted that she had help in producing these stories, mainly through automatic writing. And Stern questioned her one time, while she was under hypnosis about her book.
 
 [02:34:19] Art Bell:  
 Well, I'm not sure how much difference there is between automatic writing and channeling.

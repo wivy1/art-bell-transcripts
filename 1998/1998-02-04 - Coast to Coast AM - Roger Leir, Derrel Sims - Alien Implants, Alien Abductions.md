@@ -203,7 +203,13 @@ Piece of shrapnel,
 Shrapnel or splatter effect, and people get pelted with stuff. And if it's too dangerous to say to take out, it's left in there, and then people get along okay. But at any time, if you biopsy these or you remove them, you would see evidence of a chronic inflammatory reaction.
 
 [00:18:24] Art Bell:  
-In other words, the body always rejects in some way or shows signs of rejection of foreign objects. Correct. Not by non-biological objects.
+In other words, the body always rejects in some way or shows signs of rejection of foreign objects.
+
+[00:18:30] Roger Leir:  
+Correct.
+
+[00:18:31] Art Bell:  
+Not by non-biological objects.
 
 [00:18:32] Roger Leir:  
 That's correct. If it doesn't belong there, the body recognizes it, and if it can't get rid of it, then it just walls it off.

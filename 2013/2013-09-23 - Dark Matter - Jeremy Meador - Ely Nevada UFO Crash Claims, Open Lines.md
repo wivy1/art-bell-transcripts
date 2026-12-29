@@ -1481,7 +1481,19 @@ Okay. All right. Yeah. So you were in a graveyard and you had a recorder with yo
 That's correct. Well, my friend had a recorder. It was actually from his cell phone, but you can actually hear it very well. Actually, I have uploaded it on the website a couple. I want to say sometime last week because I've always been very scared. Honestly, that's the way I felt. I've always been kind of very scared, kind of shy away to see if I could put out paranormal evidence out to my friends.
 
 [02:18:08] Art Bell:  
-Okay, what you're talking about is-okay. You're talking about an electronic voice phenomenon. You were in. Okay. Do actually do you have it with you right now?
+Okay, what you're talking about is-okay. You're talking about an electronic voice phenomenon.
+
+[02:18:13] Caller 7 (Tony):  
+That's correct.
+
+[02:18:14] Art Bell:  
+You were in- Okay.
+
+[02:18:15] Caller 7 (Tony):  
+Correct.
+
+[02:18:15] Art Bell:  
+Do- Actually, do you have it with you right now?
 
 [02:18:18] Caller 7 (Tony):  
 Yes, I do. I can actually email you the link. Whatever email I can send it to, or yeah, I can just play it.

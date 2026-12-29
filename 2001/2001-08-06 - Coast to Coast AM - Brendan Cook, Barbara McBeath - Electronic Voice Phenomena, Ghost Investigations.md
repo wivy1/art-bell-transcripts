@@ -1124,7 +1124,7 @@ Okay, on to number five. I'm afraid to ask about this one.
 All right. Well, actually, this next one is a little bit different from anything we've done on your show. On the last show, we had asked people to go out and try this for themselves and send us, you know, the results that they got.
 
 [01:15:26] Art Bell:  
-Yeah. Oh, yes. That's right.
+Yeah. Oh, yes. That's right. Yes.
 
 [01:15:27] Brendan Cook:  
 And this, you know, we got a wonderful response from it. And unfortunately, we could only put a few onto this CD. But this was from a man named Brian. He had lived in Maine, and he had heard us on the show and decided to go out and try it. And he had just went to his local cemetery, and picked up this voice, which it sounds to me like it's saying store, but there seems to be another word before that. But when he had edited the WAV file, he cut it off, so I don't know if that first part was a ghost voice or just the store was a ghost voice. But what you're going to be listening for is the word store.
@@ -1937,7 +1937,13 @@ All right. Well, this one goes back to not knowing what's being said, people are
 A growling.
 
 [01:57:56] Brendan Cook:  
-Yes. And the growling is anomalous. It is an EVP. It was. We didn't hear it at the time.
+Yes.
+
+[01:57:57] Art Bell:  
+Ooh.
+
+[01:57:57] Brendan Cook:  
+And the growling is anomalous. It is an EVP. It was. We didn't hear it at the time.
 
 [01:58:02] Art Bell:  
 Got you. All right. Here we go. Oh, that is strange. One more time, folks. Again, with a little of the low end missing, it's a little harder to tell about the growling, but some kind of deeper noise, obviously, and then it sounds like a female voice, but I don't know what it's saying.

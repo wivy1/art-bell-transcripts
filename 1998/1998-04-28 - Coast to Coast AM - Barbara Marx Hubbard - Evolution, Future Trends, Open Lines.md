@@ -1649,7 +1649,13 @@ And I've been having to do a lot of work over in Eastern Washington in the last 
 Right.
 
 [01:59:09] Caller 14 (Sam):  
-And I've been noticing lately as I've been going over the Snoqualmie Pass, which is I-90 Interstate, and a lot of military vehicles, big semi trucks, and a lot of Humvee styles military vehicles.
+And I've been noticing lately as I've been going over the Snoqualmie Pass, which is I-90 Interstate.
+
+[01:59:17] Art Bell:  
+Mm-hmm.
+
+[01:59:18] Caller 14 (Sam):  
+And there are a lot of military vehicles, big semi trucks, and a lot of Humvee styles military vehicles.
 
 [01:59:26] Art Bell:  
 What do you think's going on?

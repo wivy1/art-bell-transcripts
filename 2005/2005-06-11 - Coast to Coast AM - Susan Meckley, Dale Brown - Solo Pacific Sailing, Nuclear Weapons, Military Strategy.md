@@ -1408,7 +1408,25 @@ My heroes,
 Yes.
 
 [01:41:11] Dale Brown:  
-My heroes turn out to be bad guys. I get letters from readers all the time asking if Patrick McLanahan was in today's Air Force, not only would he be out of the Air Force, he'd be in prison. He'd be, and that's what I want. I want people to react to the characters, and I don't want them to be predictable. I want the readers to be shocked every time.
+My heroes turn out to be bad guys. I get letters from readers all the time asking if Patrick McLanahan was in today's Air Force,
+
+[01:41:20] Art Bell:  
+Yes.
+
+[01:41:20] Dale Brown:  
+Not only would he be out of the Air Force,
+
+[01:41:22] Art Bell:  
+That's right.
+
+[01:41:22] Dale Brown:  
+He'd be in prison. He'd be-
+
+[01:41:24] Art Bell:  
+That's right.
+
+[01:41:25] Dale Brown:  
+And that's what I want. I want people to react to the characters, and I don't want them to be predictable. I want the readers to be shocked every time.
 
 [01:41:35] Art Bell:  
 Oh well, you sure manage. I mean, it's like if I if I'm anywhere near, I and I'm always near. Every other day, when they renew- restock books down at the store, I'm there that day to look over the books. And if I see Dale Brown, that's like automatic. I just pick it up, no matter what else. I don't even. I can just look at your name and I just yeah, Dale Brown.
@@ -1939,7 +1957,13 @@ Well, I think that's more of a political decision. Ah. So the question is whethe
 So we need what about 20 minutes, Dale?
 
 [02:25:41] Dale Brown:  
-I think even less than that. Less than to retarget them.
+I think even less than that.
+
+[02:25:43] Art Bell:  
+Less than that.
+
+[02:25:43] Dale Brown:  
+To retarget them.
 
 [02:25:45] Art Bell:  
 All right, wildcard line. You're on the air with Dale Brown. Hello.

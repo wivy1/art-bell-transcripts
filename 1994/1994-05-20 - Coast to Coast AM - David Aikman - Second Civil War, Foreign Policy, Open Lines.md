@@ -3019,7 +3019,7 @@ Well, I didn't say that.
 Good, because it would have been just as laughable as you regard mine.
 
 [03:01:16] Caller 45 (The Conservative Nightmare):  
-Well, I mean, still, face it, your predictions always turn out incorrect. I mean, every time.
+Well, I mean, still, Art, face it, your predictions always turn out incorrect. I mean, every time.
 
 Also, I don't believe that Dan Rostenkowski should be pardoned because I think that if the president did this, he would very, very substantially weaken himself to charges of corruption and things like that. I don't think that he can pardon Rostenkowski unless he waits until the last day of his administration.
 

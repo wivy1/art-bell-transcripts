@@ -542,7 +542,13 @@ Oh yes, I mean actually, we've seen it on Peter Jennings already. He showed one 
 All right. I guess I'd love to be involved in what you're doing. Are you having fun?
 
 [00:55:14] Paul Moller:  
-Oh yes, I'm having fun. Other than the fact I spend so much of my time raising the capital to make this whole thing happen. Yes. You know, I'm a technologist. I love nothing better than either designing or actually doing something with my hands, and I end up so much involved in the financial world of necessity because this is not as something that you can do like I started out in my garage as not really a hobby, but certainly something relatively inexpensive. Today, I have to have really superb people working with me. Great, you know, great people of electronics, software, and hardware to make this happen. I can't do it on my own any longer.
+Oh yes, I'm having fun. Other than the fact I spend so much of my time raising the capital to make this whole thing happen.
+
+[00:55:22] Art Bell:  
+Yes.
+
+[00:55:22] Paul Moller:  
+Because, you know, I'm a technologist. I love nothing better than either designing or actually doing something with my hands, and I end up so much involved in the financial world of necessity because this is not as something that you can do like I started out in my garage as not really a hobby, but certainly something relatively inexpensive. Today, I have to have really superb people working with me. Great, you know, great people of electronics, software, and hardware to make this happen. I can't do it on my own any longer.
 
 [00:55:55] Art Bell:  
 Sure, with an operational Skycar in controlled airspace, would it be? Do you envision it being possible for the person in the driver's seat to disengage the computers, or would that not be allowed?
@@ -998,7 +1004,13 @@ All right. What if you? How about if you wanted to intentionally crash the vehic
 Well, you can't, as I said earlier. You don't have any control of the vehicle as long as it's programmed to operate within the controlled airspace. So, I don't think the blind person is going to choose to go off the airspace network because that's where he's got this great advantage. So, I think you can be absolutely certain that people will not be able to move because if they can move in any discretionary manner, they're going to get they're going to run into you, and that's very critical that each person be absolutely controlled by some central control network.
 
 [01:36:30] Art Bell:  
-And he volunteered to be a pilot for you. Oh yes, well, well, instead, I would like to ask you who's likely going to be the first pilot? Probably not Joe, I imagine.
+And he volunteered to be a pilot for you.
+
+[01:36:32] Paul Moller:  
+Oh yes, well-
+
+[01:36:33] Art Bell:  
+Well, instead, I would like to ask you who's likely going to be the first pilot? Probably not Joe, I imagine.
 
 [01:36:40] Paul Moller:  
 Well, you know, I'm probably the first pilot in the sense that I'm willing to fly and I'm allowed to fly it over the lake. It's probably not greater than 50 feet. Beyond that, I've already my stockholders have already told me that it's a no-no. So I guess that's my limit. And then we will find at that point we'll probably get ourselves a very qualified test pilot. And we have a number of offers, by the way, including even astronauts.
@@ -2522,7 +2534,13 @@ Hi, my name is Ingrid. I'm from Utah, Arizona.
 Ingrid. Ingrid, you're going to have to speak up, good and loud.
 
 [03:06:47] Caller 19 (Ingrid):  
-Okay, I actually had a couple questions. Oh yes. One is, I am very energy sensitive. I absorb any energy that surrounds me, bad or good, no matter. Earlier in the show, I heard you say that people, some people, are predisposition to vampism, born, if you might say, and I wanted to know how would you know if you are one of those people, and if you are, does that make you vulnerable, amazed if you don't understand yourself or?
+Okay, I actually had a couple questions.
+
+[03:06:50] Art Bell:  
+Oh yes.
+
+[03:06:51] Caller 19 (Ingrid):  
+One is, I am very energy sensitive. I absorb any energy that surrounds me, bad or good, no matter. Earlier in the show, I heard you say that people, some people, are predisposition to vampism, born, if you might say, and I wanted to know how would you know if you are one of those people, and if you are, does that make you vulnerable, amazed if you don't understand yourself or?
 
 [03:07:17] Art Bell:  
 Good question.

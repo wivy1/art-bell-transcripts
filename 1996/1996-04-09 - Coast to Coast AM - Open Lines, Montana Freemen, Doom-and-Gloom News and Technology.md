@@ -1196,7 +1196,13 @@ I'm just calling about this guy who says you never reported any good news. I'm s
 Okay.
 
 [01:13:47] Caller 16 (Rick):  
-Okay. Here's some good news that you've reported. How about this? Let's see. The Unabomber's been captured, possibly. Yes. There's some good news.
+Okay. Here's some good news that you've reported. How about this? Let's see. The Unabomber's been captured, possibly.
+
+[01:13:57] Art Bell:  
+Yes.
+
+[01:13:57] Caller 16 (Rick):  
+There's some good news.
 
 [01:13:58] Art Bell:  
 I thought so.
@@ -1343,7 +1349,13 @@ Where are you, sir?
 I am in Trenton, Michigan, at south of Detroit.
 
 [01:17:50] Art Bell:  
-All right. WJR Country. Thank you. Got it. Thank you very much. And yes, indeed. Thank you. I'm glad you enjoy. Well, I guess you will enjoy my book, and while I'm on it, I guess I should give you a number. You know, you can order my book now on the internet. On my web page, you can actually order it. Oh, technology! Or if you want to send in a check and get it, or you want to have a credit card and want to get it, I'm going to give you a number here to get a book called The Art of Talk. And you can get the hardcover edition, or you can get the audio book. And the number is 1-800-864-7991. Let me give it to you again: 1-800-864-7991. Back now to the phones east of the Rockies. You're on the air. Hello.
+All right. WJR Country. Thank you.
+
+[01:17:53] Caller 18:  
+You got it.
+
+[01:17:53] Art Bell:  
+Thank you very much. And yes, indeed. Thank you. I'm glad you enjoy. Well, I guess you will enjoy my book, and while I'm on it, I guess I should give you a number. You know, you can order my book now on the internet. On my web page, you can actually order it. Oh, technology! Or if you want to send in a check and get it, or you want to have a credit card and want to get it, I'm going to give you a number here to get a book called The Art of Talk. And you can get the hardcover edition, or you can get the audio book. And the number is 1-800-864-7991. Let me give it to you again: 1-800-864-7991. Back now to the phones east of the Rockies. You're on the air. Hello.
 
 [01:18:46] Caller 19:  
 Art.
@@ -2566,7 +2578,13 @@ Well, look, I don't mind.
 I mean, I really don't mind. This is an open program, and we need to hear all views, including those like his. I don't object to it.
 
 [02:31:45] Caller 42:  
-Oh, I agree with you, Art. And there's a lot of people out there that would, you know, just because they don't agree with the show or the topics on the on a show, they just they want to take it all off the air because they don't agree with it. I know. I think that that's bogus because you know there are people out there like me who enjoy tremendously both of your shows all week long, and you know every night I wake up about four o'clock as my girlfriend goes to work, and I listen to you for about two hours, and then I work. I listen. I work on Saturday, on Sunday evenings, I listen to your Dreamland show, and I enjoy it tremendously. And for he said something about men of faith don't believe in things like that. I tell you, I'll tell you a little story. When I was give me just a second. When I was growing up, I was when I was about eight years old. We were living in a an older house in a small town in Kansas. And oh, I'm calling from Oklahoma City.
+Oh, I agree with you, Art. And there's a lot of people out there that would, you know, just because they don't agree with the show or the topics on the on a show, they just they want to take it all off the air because they don't agree with it.
+
+[02:31:56] Art Bell:  
+I know.
+
+[02:31:56] Caller 42:  
+I think that that's bogus because you know there are people out there like me who enjoy tremendously both of your shows all week long, and you know every night I wake up about four o'clock as my girlfriend goes to work, and I listen to you for about two hours, and then I work. I listen. I work on Saturday, on Sunday evenings, I listen to your Dreamland show, and I enjoy it tremendously. And for he said something about men of faith don't believe in things like that. I tell you, I'll tell you a little story. When I was give me just a second. When I was growing up, I was when I was about eight years old. We were living in a an older house in a small town in Kansas. And oh, I'm calling from Oklahoma City.
 
 [02:32:43] Art Bell:  
 Oh yes, sir.
@@ -2659,7 +2677,13 @@ I've got a what if. A few days ago, someone called in and said, "What if we were
 Yeah.
 
 [02:37:19] Caller 43:  
-I've got a what if. What if? What if this is the toxic dumping ground of the rest of the universe?
+I've got a what if.
+
+[02:37:20] Art Bell:  
+What if?
+
+[02:37:21] Caller 43:  
+What if this is the toxic dumping ground of the rest of the universe?
 
 [02:37:27] Art Bell:  
 The high-level nuclear waste dump for the universe. Well, then we have turned out according to plan. Wildcard line, you're on the air. Hello.

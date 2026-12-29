@@ -685,7 +685,13 @@ Yeah. I'm afraid of that. Afraid it's the one. Afraid it's the one.
 Yeah. You know, speak for itself.
 
 [00:59:42] Art Bell:  
-Well, there is a lot of thinking, David, that the dinosaurs, the Israeli scientists right now believe the dinosaurs were made extinct not by some sort of KT event, you know, an asteroid crashing in, but rather some sort of radiation crashing into the earth. So I would understand if that's what he thinks. I'll leave it right there.
+Well, there is a lot of thinking, David, that the dinosaurs, the Israeli scientists right now believe the dinosaurs were made extinct not by some sort of KT event, you know, an asteroid crashing in, but rather some sort of radiation crashing into the earth.
+
+[01:00:00] David John Oates:  
+Huh.
+
+[01:00:00] Art Bell:  
+And so I would understand if that's what he thinks. I'll leave it right there.
 
 [01:00:08] David John Oates:  
 Yeah, well, it's clearly fear. He says fear twice. I'm afraid of that. Afraid it's the one, and the statement it's the one. Oh my gosh, is this the one going to do whatever it's going to do? And there was definite fear in the reversal, and it was you were presenting it as a rumor, but he obviously knew this was more than a rumor. It was real enough to be causing fear.

@@ -1067,10 +1067,10 @@ They never found him. Never. And he's never been seen again. But I've had instan
 I can't say that I blame you, Jim. Have you ever heard a story like that?
 
 [01:24:51] Jim Keith:  
-It sounds pretty classic. In fact, I've heard stories just like that.
+It sounds pretty classic. In fact, I've heard stories just like that relating to the-
 
 [01:24:56] Caller 10:  
-I thought I was going crazy.
+Yeah, I thought I was going crazy.
 
 [01:24:58] Jim Keith:  
 Yeah, I've heard stories just like that. Actually.
@@ -2050,7 +2050,7 @@ Breaking news. Everything around stops. We all sit down. We watch whatever's goi
 Absolutely.
 
 [02:31:49] Art Bell:  
-Well, we'll see. Okay. Probably in truth, we'll never know. It's another one of those things we'll never know. Like the Kennedy assassination, we'll never know. We'll hear stories. Tonight, we even heard stories about the men in black involved in the Kennedy assassination. Why not? Everything else has been. And this, everything else, strange stuff, and we'll never know the whole story. Somebody had to write a book. Somebody had to. Well, I guess you couldn't write a book about these things, could you? Or maybe you could collect and write a book about things that we will never. And write a book about West of the Rockies. You're on the air. Hello.
+Well, we'll see. Okay. Probably in truth, we'll never know. It's another one of those things we'll never know. Like the Kennedy assassination, we'll never know. We'll hear stories. Tonight, we even heard stories about the men in black involved in the Kennedy assassination. Why not? Everything else has been. And this, everything else, strange stuff, and we'll never know the whole story. Somebody ought to write a book. Somebody ought to- Well, I guess you couldn't write a book about these things, could you? Or maybe you could collect and write a book about things that we will never. And write a book about West of the Rockies. You're on the air. Hello.
 
 [02:32:34] Caller 24:  
 Well, good morning, Art.

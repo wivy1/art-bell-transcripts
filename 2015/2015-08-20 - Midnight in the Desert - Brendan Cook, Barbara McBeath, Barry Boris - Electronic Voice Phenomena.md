@@ -134,7 +134,13 @@ I think there's several different aspects. I think regret and remorse and guilt 
 Boy, that includes a lot of people, if not most.
 
 [00:11:10] Barbara McBeath:  
-Yes, it does. Yeah, and it's surprising how many places have haunting activity.
+Yes, it does.
+
+[00:11:12] Art Bell:  
+Yeah.
+
+[00:11:12] Barbara McBeath:  
+And it's surprising how many places have haunting activity.
 
 [00:11:18] Art Bell:  
 You know, when I read your bio, it said that you grew up in a house with ghosts, and so you kind of assumed that everybody did.

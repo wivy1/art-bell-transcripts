@@ -126,7 +126,13 @@ Thanks, Peter. Good night. I think, I think. See you later. That's Peter. CAUS's
 And now, from one of the places that monitors reports of this kind of thing, we've got Peter Davenport from the National UFO Reporting Center in Seattle. That's that place. And Peter is a well-known personality on the program. But just in case you don't know who he is, that's what he does. Peter, welcome to the show. Back to the show.
 
 [00:07:58] Peter Davenport:  
-Thank you. Thank you as always. Fantastic news coming from Peter Gersten tonight. Yes. I was listening to the program before I just came on here, and he's really to be congratulated. He's been pursuing that for years and decades, as he said. And as he was speaking, and you were talking with him, it occurred to me that we ufologists really have only three conduits to the proof of UFOs. With regard to the government's position with them, or with regard to the government's position on the subject, it occurs to me that the American public can always help us by feeding us reports and citing information and so on and so forth. But that's really not going to break down the walls of government. The other conduit we have is high elected officials, and I think in this case we're probably talking about the President of the United States. Nobody else seems to know anything about it, or at least they profess that.
+Thank you. Thank you as always. Fantastic news coming from Peter Gersten tonight.
+
+[00:08:03] Art Bell:  
+Yes.
+
+[00:08:04] Peter Davenport:  
+I was listening to the program before I just came on here, and he's really to be congratulated. He's been pursuing that for years and decades, as he said. And as he was speaking, and you were talking with him, it occurred to me that we ufologists really have only three conduits to the proof of UFOs. With regard to the government's position with them, or with regard to the government's position on the subject, it occurs to me that the American public can always help us by feeding us reports and citing information and so on and so forth. But that's really not going to break down the walls of government. The other conduit we have is high elected officials, and I think in this case we're probably talking about the President of the United States. Nobody else seems to know anything about it, or at least they profess that.
 
 [00:08:52] Art Bell:  
 Well, we're working on those who would be president.

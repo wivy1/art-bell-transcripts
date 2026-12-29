@@ -1800,7 +1800,25 @@ Which could affect. I mean, this woman is a genius. She has figured out another 
 Well, HAARP is using harmonics, subharmonics, to get to very, very low frequencies that would operate in exactly the range you're talking about. Tony in Las Vegas, you're on with Richard.
 
 [02:27:55] Caller 16 (Tony):  
-Art, Richard, it's an honor to speak to both of you, and great to hear you both together. It's like a Beatles reunion. I pray we get to hear this more often. The two of you, I've listened since 1990 to Art and Coast to Coast. In all those years, Richard, I think the former caller, I was going to say something about the two HAARP playing a possible ability in that. And, Art, you broke that huge interview a couple years back with the scientist from HAARP. I think that does play a role. But I wanted to ask you, Richard, in all the years I've listened, I don't recall that I happened to catch a program where you explained how did you make the connection between the sort of Egyptian mystery science religions, Masonic, in the year because you came from a secular background in news. How did you finally make that connection between the Egyptian sort of mystery Masonic 19.5 and connect that with NASA, the missions? Oh God! Please, if there's, I know it's not much time, but I would love to hear. I'll take that off the air. Your answer on that?
+Art, Richard, it's an honor to speak to both of you, and great to hear you both together. It's like a Beatles reunion. I pray we get to hear this more often. The two of you, I've listened since 1990 to Art and Coast to Coast. In all those years, Richard, I think the former caller, I was going to say something about the two HAARP playing a possible ability in that. And, Art, you broke that huge interview a couple years back with the scientist from HAARP. I think that does play a role. But I wanted to ask you, Richard, in all the years I've listened, I don't recall that I happened to catch a program where you explained how did you make the connection between the sort of Egyptian mystery science religions, Masonic, in the year because you came from a secular background in news. How did you finally make that connection between the Egyptian sort of mystery Masonic 19.5-
+
+[02:28:42] Richard C. Hoagland:  
+Oh my.
+
+[02:28:42] Caller 16 (Tony):  
+And connect that with NASA, the missions-
+
+[02:28:45] Richard C. Hoagland:  
+Oh God!
+
+[02:28:45] Caller 16 (Tony):  
+And please, if there's, I know it's not much time, but I would love to hear-
+
+[02:28:49] Richard C. Hoagland:  
+That's a whole other program.
+
+[02:28:49] Caller 16 (Tony):  
+I'll take that off the air. Your answer on that?
 
 [02:28:53] Richard C. Hoagland:  
 That's really a whole other program. It's basically the numbers. You start looking at these numbers, and you know that there's a physics behind the 19.5 business and the 33, and then you realize that these other ritual systems are a fossilized encoding of the numbers without knowledge of what the numbers mean. This happens over and over again to human societies where you start out with a body of knowledge and a bunch of people that know what they're doing, and then if you get too many generations down and you get things that are lost in between, and manuscripts get lost, and people die off, and you've got wars and you've got you know migrations, the survivors they have the outer form, but they lost the core of what the knowledge means. So they simply go through the motions, and that's what we found in that other area, which of course is a whole other program, and that would kind of divert us tonight. I hope that that answers the question.

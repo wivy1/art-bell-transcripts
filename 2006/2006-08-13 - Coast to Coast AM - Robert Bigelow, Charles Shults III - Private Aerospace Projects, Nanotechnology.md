@@ -181,7 +181,7 @@ Absolutely. We would have no motivation not to. A lot of our program has to do w
 Mm-hmm. All right. I will avoid any questions about NASA and UFOs because I know you're working to some degree with NASA, and I don't want to disrupt that relationship in any way. With respect to the fact that you had to launch in Russia and could not launch in the USA, is there liable to be any change in that launch structure as the program continues? Do you hope there'll be a change, or what?
 
 [00:22:56] Robert Bigelow:  
-Oh boy, yeah, we sure do hope there's going to be a change, and we're trying to we have been for some time trying to keep a foot in that domain in the transportation area, and another foot in the destination, and so on. But we can't fight two wars at one time. So we have a strategy, and we have been doing, and will continue to do different things to stimulate domestic transportation abilities and launch more economical launch abilities. But as of the moment, this country is in a terrible situation for anything that would be remotely economical. It's just that unless you were launching a high revenue producing commercial or communication satellite, there probably isn't anything else that would remotely pay for the launch.
+Oh boy, yeah, we sure do hope there's going to be a change, and we're trying to we have been for some time trying to keep a foot in that domain in the transportation area, and another foot in the destination, and so on. But we can't fight a two-front war at one time. So we have a strategy, and we have been doing, and will continue to do different things to stimulate domestic transportation abilities and launch more economical launch abilities. But as of the moment, this country is in a terrible situation for anything that would be remotely economical. It's just that unless you were launching a high revenue producing commercial or communication satellite, there probably isn't anything else that would remotely pay for the launch.
 
 [00:23:57] Art Bell:  
 How much difference is there in launch costs, for example, right now between Russia and the U.S.?
@@ -214,7 +214,7 @@ Ah yes, it is, Robert. I'd like to suggest, on behalf of all the amateur radio o
 No, no. That I would like to hear more about that.
 
 [00:29:22] Art Bell:  
-Well, it's a simple, small, weight-efficient little thing that would allow amateur radio operators to communicate worldwide, and certainly would bring an incredible amount of attention to your spacecraft. So it's just an idea I thought I'd toss out there and see.
+Well, it's a simple, small, weight-efficient little thing that would allow amateur radio operators to communicate worldwide, and certainly would bring an incredible amount of attention to your spacecraft. So it's just an idea I thought I'd toss out there and see if you would consider-
 
 [00:29:41] Robert Bigelow:  
 I am making a note as we speak, and I will bring this up Monday to my folks and see what we might be able to do.
@@ -366,10 +366,22 @@ So a lot of scientists would be well served to be reading science fiction.
 Well, this is true. I'll give you an example. Many people are familiar with a science fiction author by the name of Larry Niven, and one of the gadgets that he came up with in his future history stories that he writes is something called an impact armor. And essentially, it's a garment that looks very much like any other, but any time it's struck by a projectile over a certain speed, it hardens, so it protects the wearer from damage, just like a bulletproof vest. Recent developments in nanotechnology were made, and of all places, in the field of a lubricant. They were converting molecules into tiny nanoparticles to make a lubricant out of them, and they discovered that when they suspended this lubricant and some Kevlar and tiny particles of glass or ceramic, it became a type of impact armor. So that when something strikes it, the material, which is generally a liquid, becomes hard and it becomes five times stronger than steel. So you have a garment now that they're developing that weighs about as much as a thick T-shirt, and it has the ability to stop bullets. And to give you an example of the hardness of this material, they found that it can take an impact of up to 250 tons per square centimeter. That's like dropping four diesel locomotives on an area the size of your fingernail.
 
 [00:49:06] Art Bell:  
-My God! Now wait a minute, back up. You said this thing is about the thickness of a thick T-shirt, and it would resist. It would resist a bullet.
+My God! Now wait a minute, back up. You said this thing is about the thickness of a thick T-shirt, and it would resist-
+
+[00:49:13] Charles Shults III:  
+That's right.
+
+[00:49:14] Art Bell:  
+It would resist a bullet?
 
 [00:49:16] Charles Shults III:  
-That's correct because the material exists right now. They're working on it right now. What's happening is it was an Israeli company called ApNano, and they found that when they were working on their lubricant by suspending these particles in the lubricant, when you strike it, the particles stick together in clusters and make the lubricant become a solid momentarily. So it's an unusual material that becomes stiff when you apply a force to it, and then becomes liquid again when you remove the force.
+That's correct, because the material, even though it is-
+
+[00:49:17] Art Bell:  
+And this exists right now.
+
+[00:49:20] Charles Shults III:  
+They're working on it right now. What's happening is it was an Israeli company called ApNano, and they found that when they were working on their lubricant by suspending these particles in the lubricant, when you strike it, the particles stick together in clusters and make the lubricant become a solid momentarily. So it's an unusual material that becomes stiff when you apply a force to it, and then becomes liquid again when you remove the force.
 
 [00:49:44] Art Bell:  
 Okay, what I can't grasp in my mind is how this material. I mean, we're talking about a speeding bullet here, and obviously the nano material cannot decide that it's being impacted by something until it's actually impacted. So the decision made by the nano material has to be more than just instantaneous. I mean, it has to be virtually instant, right?

@@ -287,10 +287,10 @@ Yeah, he does. In a
 Tropical islander. No, I'm. Well, no, he's doing a lot of work. No, I was wondering, like, you know, Ed Dames.
 
 [00:21:18] Art Bell:  
-I know Ed Dames. Yes. Yeah,
+I know Ed Dames. Yes.
 
 [00:21:19] Caller 4 (Nathaniel):  
-Good. I just, you know, I think my view on that is like when he's talking about the Earth ending and all that, and how he's going to blow up and all that bad stuff.
+Yeah, good. Yeah, I just, you know, I think my view on that is like when he's talking about the Earth ending and all that, and how he's going to blow up and all that bad stuff.
 
 [00:21:27] Art Bell:  
 He didn't say the Earth. Oh no, but now you've got to pay close attention to what the man said. Now, what did he say? He said there would be a blast from the sun that would have the potential to end a lot of the life above ground.
@@ -1601,7 +1601,13 @@ And
 Like Pete said, he's seen the inside of how all this works. So have I.
 
 [01:47:26] Art Bell:  
-Huh. Yeah.
+Huh.
+
+[01:47:27] Disorder:  
+Yeah.
+
+[01:47:28] Art Bell:  
+All right.
 
 [01:47:28] Disorder:  
 I know that Pete has contracted for a multinational bank. I know that I've contracted for foreign banks before.
@@ -4298,7 +4304,13 @@ And actually, and I hope you don't mind, I'd like to elaborate on reasonably on 
 All right. Quickly. You favor Macintosh.
 
 [03:48:46] Caller 32 (Kevin):  
-I do. And I agree with the guys that Linuxes are superior to Mac OS. FreeBSD works too. Yes. Okay. BFD. Any Unix. But the hardware in the Mac. I mean, like the previous caller. I also have a 300 megahertz G3, and it will running Linux. It'll run a circle around any of your PCs any day.
+I do. And I agree with the guys that Linux is far superior to Mac OS.
+
+[03:48:53] Pete Shipley:  
+FreeBSD works too.
+
+[03:48:54] Caller 32 (Kevin):  
+Yes. Okay. BSD. Any Unix. But the hardware in the Mac. I mean, like the previous caller. I also have a 300 megahertz G3, and it will running Linux. It'll run a circle around any of your PCs any day.
 
 [03:49:10] Art Bell:  
 All right, but we're going to

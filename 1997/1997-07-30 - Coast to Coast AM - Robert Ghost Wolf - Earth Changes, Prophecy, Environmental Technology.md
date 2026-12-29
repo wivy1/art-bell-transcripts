@@ -250,7 +250,7 @@ Is that the same way? Is that like saying there has to be a change before the ne
 Yes, there has to be a change before the new beginning. Now the other stories about the ghost dance, and there are many. There are hundreds of stories, and it's not a well-known story. You could probably travel for 30 years, because I have, and find maybe one elder in one area who remembers, or was known, or was given the stories of the ghost dance. That was given a piece of the ghost dance. Maybe one elder was given an altar. Maybe another elder was given songs. Another elder knows the dances. Another elder knows the stories. Each one knows a part. Here's a wonderful situation that's created by that, in that it takes the gathering of all people together to create this. In this time, it was felt that we have. When you asked me the original question a little while ago, what are the elders saying? What the elders are saying is that we're at the end of the dream. The dream that we have dreamed thus far can go no farther. It is exhausted. There is nothing new. There is no life coming out of the dream. There's no creativity coming out of the dream. The children aren't being fed. The elders aren't being fed. The earth isn't being taken care of. We are going in a spiral where we are more and more with the passing of each moment and each day out of sync with ourselves and our relationships with the earth. It's reached the point now where we can't even drink the water that used to cure us because it's tainted. We can't even go collect the herbs because they're not there. In many places where we go to collect the healing herbs, They're not there anymore. They're simply not growing. So when you reach a point that everything and everyone's got cancer, and what is cancer, but the absolute rebellion of the human cells against life itself, and when your cells rebel against you, it's like that's the final warning. There's no place to go from here. So the what the ghost dance does. The word ghost is, I think, more or less the term that was put out of translation. It would my remembrances of what the elders spoke about in their languages. It would be more like the spirit dance, the dance with the beings beyond, where we literally connect to our inner spirits and bring out the strength of what that is, we change consciousness by will.
 
 [00:39:53] Art Bell:  
-It's strange that you should mention cancer, because the American Cancer Society has had a lot of money and a long time, and they've been making a lot of promises. But the fact of the matter is, if you really look at the statistics, for example, non-related cancers of the lungs and so forth, non-smoking-related cancers for men since World War II are up 300%. 300%. Now, this is not a battle that it sounds like we're winning, best, most optimistic statements of the American Cancer Society, you're quite right. Cancer is on the increase in many forms.
+It's strange that you should mention cancer, because the American Cancer Society has had a lot of money and a long time, and they've been making a lot of promises. But the fact of the matter is, if you really look at the statistics, for example, non-related cancers of the lungs and so forth, non-smoking-related cancers for men since World War II are up 300%. 300%. Now, this is not a battle that it sounds like we're winning, despite the best, most optimistic statements of the American Cancer Society. You're quite right. Cancer is on the increase in many forms.
 
 [00:40:39] Robert Ghost Wolf:  
 Isn't cancer? Isn't what's going on in the ocean cancer?
@@ -984,7 +984,7 @@ Interesting.
 It's not. It's not interesting. It's not. It's more than a coincidence. But also the spiritual leader of the Shoshone Gabrielino passed away in February, and the hereditary chief Yana Vera Roche is ill, and this was definitely associated with the destruction of some of these sacred sites that continue to happen.
 
 [02:42:21] Art Bell:  
-All right, get us that site, and we will we'll put up a link for you. All right, here's the facts. Sounds like Mother Earth has some pretty strong medicine going on. The parasite harming the Earth, us, must be stopped. So out comes this real strong antibiotic, the cell from hell, kills or really thins out what we the parasites feed on directly or indirectly. Thus, we the true parasites are forced to thin out one way or the other. We change our ways, or our ways are changed for us. Does that sound about right?
+All right, get us that site, and we will we'll put up a link for you. All right, here's the facts. Sounds like Mother Earth has some pretty strong medicine going on. The parasite harming the Earth, us, must be stopped. So out comes this real strong antibiotic, the cell from hell and more, kills or really thins out what we the parasites feed on directly or indirectly. Thus, we the true parasites are forced to thin out one way or the other. We change our ways, or our ways are changed for us. Does that sound about right?
 
 [02:43:00] Robert Ghost Wolf:  
 Sounds like what the Hopi say. The Hopi say that that which we do not take care of ourselves, the earth will take care of quickly.
@@ -1989,13 +1989,25 @@ I think that the information that No Eyes shared has to be paid a lot of attenti
 Okay, West of the Rockies. You're on the air with Robert Ghost Wolf. Hi.
 
 [04:40:13] Caller 18 (Steve):  
-All right, yes, Phoenix.
+Art!
+
+[04:40:14] Art Bell:  
+Yes.
+
+[04:40:14] Caller 18 (Steve):  
+Steve in Phoenix.
 
 [04:40:15] Art Bell:  
 Hi, Steve.
 
 [04:40:15] Caller 18 (Steve):  
-How are you? How are you, Robert? Hi. Listen, this has been all over the news lately. I was got heard again today about the skull they found. Apparently, it wasn't supposed to be where it was supposed to be with American Indians, I believe, and it was a Caucasian skull, and such. Apparently, it was confiscated. The scientists wanted to study it. I think it was the Indian authorities. I'm not sure if it was the government that took it away. Do you know about that?
+How are you? How are you, Robert?
+
+[04:40:17] Robert Ghost Wolf:  
+Hi.
+
+[04:40:18] Caller 18 (Steve):  
+Listen, this has been all over the news lately. I was got heard again today about the skull they found. Apparently, it wasn't supposed to be where it was supposed to be with the Native American Indians, I believe, and it was a Caucasian skull, and such. Apparently, it was confiscated. The scientists wanted to study it. I think it was the Indian authorities. I'm not sure if it was the government that took it away. Do you know about that?
 
 [04:40:47] Robert Ghost Wolf:  
 I haven't heard anything about that.

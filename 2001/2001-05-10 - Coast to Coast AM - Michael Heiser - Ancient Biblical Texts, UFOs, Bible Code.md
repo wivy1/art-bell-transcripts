@@ -2402,7 +2402,13 @@ I sent that to you.
 It's on my website.
 
 [03:15:34] Caller 20:  
-Okay, it is. Oh yes. It's the.
+Okay, it is.
+
+[03:15:35] Art Bell:  
+Oh yes.
+
+[03:15:36] Caller 20:  
+It's the-
 
 [03:15:37] Art Bell:  
 Go to the ghost photo section and keep going back through pages, and you're going to run into it.

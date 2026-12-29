@@ -682,7 +682,25 @@ She gets the ring on her finger, and I get one in my nose.
 We'll think of something later. I'm sure. I'm sure we'll think of something.
 
 [00:44:05] Sean David Morton:  
-But you do have some. I actually shipped them up to Premiere up in Oregon. I have some movies for you. I'm on the award nominating committee for the Academy for the Writers Guild and the Screen Actors Guild, so you've got a whole bunch of first run videos on their way to you. Wow! So I because they're shipping me all these movies. I mean, I got a stack of about 20 movies that I'm supposed to watch and then vote on. And what the heck, I
+But you do have some. I actually shipped them up to Premiere up in Oregon. I have some movies for you. I'm on the award nominating committee for the Academy for the Writers Guild and
+
+[00:44:18] Art Bell:  
+Oh yes?
+
+[00:44:19] Sean David Morton:  
+the Screen Actors Guild,
+
+[00:44:20] Art Bell:  
+Oh yeah.
+
+[00:44:20] Sean David Morton:  
+so you've got a whole bunch of first run videos on their way to you.
+
+[00:44:24] Art Bell:  
+Wow!
+
+[00:44:25] Sean David Morton:  
+So I, because they're shipping me all these movies. I mean, I got a stack of about 20 movies that I'm supposed to watch and then vote on. And what the heck, I
 
 [00:44:32] Art Bell:  
 Well, that's a big honor.
@@ -712,7 +730,19 @@ Indeed.
 Mm. How does one discern tomorrow's headlines?
 
 [00:45:05] Sean David Morton:  
-Well, the biggest thing about what I've been doing since 1993, and actually when I originally came on your show about 10 years ago, it was mostly when we were right at the cutting edge of Area 51, and of course this was about you know 2 years before X-Files and Sightings. That's before the whole genre. Oh yeah, and your program was so much the spur for so much of a of an awakening and enlightenment and an opening of consciousness, beginning in the 1990s and then going through the whole rest of the decade. Yeah, was the anchor for all of that. And then in I guess one of my first major national predictions that I made was the San Francisco earthquake on October 17th of 1989, and I'd actually taken a large group of people up to Mount Shasta to do a series of meditations to see if there was some way that we could avert the quake or literally drill energy into the planet to somehow soften the impact. And this is one of the first things that made national news because we were in Mount Shasta, and one of the reporters of the San Francisco Chronicle at that time.
+Well, the biggest thing about what I've been doing since 1993, and actually when I originally came on your show about 10 years ago, it was mostly when we were right at the cutting edge of Area 51, and
+
+[00:45:18] Art Bell:  
+That's right.
+
+[00:45:18] Sean David Morton:  
+of course this was about you know 2 years before X-Files and Sightings, and
+
+[00:45:22] Art Bell:  
+That's before the whole genre.
+
+[00:45:23] Sean David Morton:  
+Oh yeah, and your program was so much the spur for so much of a of an awakening and enlightenment and an opening of consciousness, beginning in the 1990s and then going through the whole rest of the decade. Yeah, was the anchor for all of that. And then in I guess one of my first major national predictions that I made was the San Francisco earthquake on October 17th of 1989, and I'd actually taken a large group of people up to Mount Shasta to do a series of meditations to see if there was some way that we could avert the quake or literally drill energy into the planet to somehow soften the impact. And this is one of the first things that made national news because we were in Mount Shasta, and one of the reporters of the San Francisco Chronicle at that time.
 
 [00:46:07] Art Bell:  
 Were you drilling?
@@ -1057,7 +1087,13 @@ No way it's going to. No argument. I remember. What I'm looking at is a lot of t
 Okay, so are you now making the case that martial law is effectively here now?
 
 [01:12:33] Sean David Morton:  
-When you actually look at the Patriot Act and you look at the military tribunals, absolutely yes, because we're talking about suspension of the Constitution, and we are now talking about an American president that has been given, shall I say, no British or American leader has been given this kind of power since Henry VIII or Oliver Cromwell. I mean, literally since the Magna Carta and King John. George Bush now has more power to basically to arrest people, to close down public demonstrations, to basically. I mean, the Patriot Act violates the first, the second, the fourth, the fifth. I mean, every amendment you can think of. So, I mean, even though yes, there's not tanks rolling down the streets, my psychic vision of the country being under martial law certainly. I mean, every single one of the airports is kind of fatigues, and I think that's what's coming down now. Will it get worse? Yes, will I think so. I think it's we're still looking at chemical attacks on the United States. I mean, I'm not looking at the dire predictions of, or should I say, yet in 2002. But I'm also a person that thinks that time and energy and the nature of the future actually pools into a series of probabilities and possibilities, and those are then triggered.
+When you actually look at the Patriot Act and you look at the military tribunals, absolutely yes, because we're talking about suspension of the Constitution, and we are now talking about an American president that has been given, shall I say, no British or American leader has been given this kind of power since Henry VIII or Oliver Cromwell. I mean, literally since the Magna Carta and King John. George Bush now has more power to basically to arrest people, to close down public demonstrations, to basically. I mean, the Patriot Act violates the first, the second, the fourth, the fifth. I mean, every amendment you can think of. So, I mean, even though yes, there's not tanks rolling down the streets, my psychic vision of the country being under martial law certainly. I mean, every single one of the airports is kind of fatigues, and I think that's what's coming down now. Will it get worse?
+
+[01:13:25] Art Bell:  
+Yes. Will it?
+
+[01:13:26] Sean David Morton:  
+Yeah, I think so. I think it's we're still looking at chemical attacks on the United States. I mean, I'm not looking at the dire predictions of, or should I say, yet in 2002. But I'm also a person that thinks that time and energy and the nature of the future actually pools into a series of probabilities and possibilities, and those are then triggered.
 
 [01:13:48] Art Bell:  
 All right, right.
@@ -1400,10 +1436,10 @@ They actually are above the law, aren't they?
 So there's going to be another big brouhaha in the central part of Nevada about, and I think what's going to happen is that the various states that the waste travels through are not going to allow them to actually use their roads to
 
 [01:44:24] Art Bell:  
-Well then good. How's it going to get here?
+Well then good. How's it going to get here? Ha ha ha ha.
 
-[01:44:26] Sean David Morton:  
-Ha ha ha. Exactly. So physical achievements: the 4-minute mile was broken 12 years ago. K2 was climbed for the first time. The first balloon crossing of the Atlantic. So lots of sports records this year at the Salt Lake City Olympics. I think lots of endurance records as well. Let's talk about the economy a little bit because I see the economy actually amping up in the next year. I think that also means the NFC wins the Super Bowl. So you can pretty much see that you know I think it's going to be the Rams and the Raiders with the Rams winning the Super Bowl, which is I think, a given now.
+[01:44:27] Sean David Morton:  
+Exactly. So physical achievements: the 4-minute mile was broken 12 years ago. K2 was climbed for the first time. The first balloon crossing of the Atlantic. So lots of sports records this year at the Salt Lake City Olympics. I think lots of endurance records as well. Let's talk about the economy a little bit because I see the economy actually amping up in the next year. I think that also means the NFC wins the Super Bowl. So you can pretty much see that you know I think it's going to be the Rams and the Raiders with the Rams winning the Super Bowl, which is I think, a given now.
 
 [01:45:01] Art Bell:  
 You're ignoring Pittsburgh and all of these other-

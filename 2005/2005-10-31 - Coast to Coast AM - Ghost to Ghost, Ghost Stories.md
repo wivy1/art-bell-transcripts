@@ -1039,7 +1039,13 @@ A hoof print.
 So we're talking about some kind of shape shifting creature.
 
 [00:56:14] Caller 10 (Debbie):  
-It ran across the lawn, the front lawn of the people across the street. They also have a concrete patio right after the lawn. At that point, it made no noise as it went across the patio. At that point, I could see that it was growing long black hair, and it was running, and it was flowing out behind it. Wow. Watched it until it got all the way past all their lights. The street was well lit.
+It ran across the lawn, the front lawn of the people across the street. They also have a concrete patio right after the lawn. At that point, it made no noise as it went across the patio. At that point, I could see that it was growing long black hair, and it was running, and it was flowing out behind it.
+
+[00:56:34] Art Bell:  
+Wow.
+
+[00:56:34] Caller 10 (Debbie):  
+Watched it until it got all the way past all their lights. The street was well lit.
 
 [00:56:40] Art Bell:  
 Just let me stop you long enough to ask you actually could visually see the hair growing?

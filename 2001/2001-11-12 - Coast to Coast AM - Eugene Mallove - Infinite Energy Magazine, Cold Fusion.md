@@ -1553,10 +1553,10 @@ Do I believe in God? Depends on how you define God. I would say I'm a religious 
 Announce your...
 
 [02:45:03] Eugene Mallove:  
-Worry about this, that, or the other transgression that I've made. I do worry about my transgressions, but I don't conceive of a wrathful intelligence beyond the universe.
+Worry about this, that, or the other transgression that I've made. I do worry about my transgressions, but I don't conceive of a wrathful intelligence beyond the universe, transcendent-
 
 [02:45:16] George Noory:  
-You have transgressions, you?
+You mean you have transgressions, you?
 
 [02:45:18] Eugene Mallove:  
 Yes, I have transgressions. Gee, I haven't treated my dog well. I haven't been as kind as I need to be to some of my friends. Who knows?

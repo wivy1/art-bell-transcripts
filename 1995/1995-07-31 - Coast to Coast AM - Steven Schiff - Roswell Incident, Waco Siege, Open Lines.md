@@ -651,13 +651,13 @@ So the witnesses confirm that the White House made an individual request to peop
 Now, the Attorney General will testify in person
 
 [00:47:45] Art Bell:  
-Later today?
+Later today, correct?
 
 [00:47:46] Steven Schiff:  
-Correct. 10 o'clock in the morning. That's right, before the Waco hearing, the Attorney General Reno's last witness.
+At 10 o'clock in the morning. That's right, before the Waco hearings. The Attorney General Janet Reno's the last witness.
 
-[00:47:50] Art Bell:  
-Yes. Let me just interrupt and say that over the weekend, on one of the weekend Sunday shows, Meet the Press, Representative Zeliff was asked what is the most important question she's going to be asked at the hearings. He responded, "Why did she approve the plan to gas almost 90 Americans? What information was she given? Who did she share the decision with?" These are going to be critical questions. Do you agree with that?
+[00:47:49] Art Bell:  
+All right. Yes. Yes, let me just interrupt and say that over the weekend, on one of the weekend Sunday shows, Meet the Press, Representative Zeliff was asked what is the most important question she's going to be asked at the hearings. He responded, "Why did she approve the plan to gas almost 90 Americans? What information was she given? Who did she share the decision with?" These are going to be critical questions. Do you agree with that?
 
 [00:48:17] Steven Schiff:  
 I think all of these are legitimate questions, and I think they've become the focus of where we are at the hearings at this point. And I assume, of course, I've heard the Attorney General in the past on this. Let me tell you where I think the crux is, as far as the Attorney General goes. The Attorney General will say that she believed that there was no chance that David Koresh and the people in the compound would come out voluntarily, and that she was informed that the FBI plan for a gradual insertion of this gas was the least menacing way to try to persuade people to come out of the compound. That's what the attorney general will say, I'm sure, because that's what she said in the past.
@@ -2633,7 +2633,7 @@ One thing that really bothers me, and I haven't heard anybody really comment on.
 I know, but even even whether you're talking about allegations of child abuse or you're talking about possible weapons violations, none of it, none of it justifies all the people killed.
 
 [03:01:27] Caller 27:  
-Not a thing. That's the point, and I do not agree with David Koresh. I don't know him well enough to disagree. All I know is the way our government handled it was, in my opinion, very improper. They're using cop-outs, very cheap cop-outs that the Republicans seem to be allowing them to get away with, which I don't understand. Being a Republican myself, a moderate to conservative person, I'm very disappointed in the whole process. I don't really truly understand what's going on here. If there was no intention of ever getting to the truth, they should not have put the American people through this, allowing them to believe that the truth was going to come out. Now I listened to you prior to the hearing starting, and you were a man that sounded very excited that now America is going to know the truth. I shared that same feeling, Art. I thought it's time, but as we've watched the hearings, it's one of the largest farces I've seen pulled on the American people. And even though I am a moderate conservative Republican, I am so disappoint- disappointed in the actions of most of the Republicans involved that I don't see what hopes they have for next year, as far as another sweep such as we had in-
+Not a thing. That's the point, and I do not agree with David Koresh. I don't know him well enough to disagree. All I know is the way our government handled it was, in my opinion, very improper. They're using cop-outs, very cheap cop-outs that the Republicans seem to be allowing them to get away with, which I don't understand. Being a Republican myself, a moderate to conservative person, I'm very disappointed in the whole process. I don't really truly understand what's going on here. If there was no intention of ever getting to the truth, they should not have put the American people through this, allowing them to believe that the truth was going to come out. Now I listened to you prior to the hearing starting, and you were a man that sounded very excited that now America is going to know the truth. I shared that same feeling, Art. I thought it's time, but as we've watched the hearings, it's one of the largest farces I've seen pulled on the American people. And even though I am a moderate conservative Republican, I am so disappoint- disappointed in the actions of most of the Republicans involved that I don't see what hopes they have for next year, as far as another sweep such as we had in November.
 
 [03:02:56] Art Bell:  
 You know, I'm starting- Thank you. I'm starting to care a lot less about them, the Republican hopes, the Democrat hopes, than I am for America. Is that a non-partisan expression for you, or what? I have hopes too, and I share a lot of conservative ideology, but I'm frankly scared to death of where we're headed right now. I really mean that. Scares the hell out of me.

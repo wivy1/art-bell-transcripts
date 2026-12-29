@@ -341,7 +341,13 @@ That would make you. That would make you an alien, yes.
 Yes.
 
 [00:38:28] Art Bell:  
-You're an alien. You're an alien.
+You're an alien.
+
+[00:38:28] Caller 7:  
+Genetically altered, though.
+
+[00:38:30] Art Bell:  
+You're an alien.
 
 [00:38:31] Caller 7:  
 Yes. I know that's hard. I know that's hard. Okay.
@@ -1124,7 +1130,7 @@ Is it a kind of self-healing?
 Anything you do to stop the chatter and connect with the quiet part of your own being will be good for your health and good for your body and good for your-
 
 [01:50:50] Art Bell:  
-But there's even an immediate. I mean, it's an immediate thing. You can do this in 30 seconds, a minute, and even less, and just sort of wash yourself over mentally with white light and push away everything that's negative, and it actually has an immediate effect. It's not like you have to wait for it and wonder; you can feel it right away. It's a daggone thing.
+But there's even an immediate. I mean, it's an immediate thing. You can do this in 30 seconds, a minute, and even less, and just sort of wash yourself over mentally with white light and push away everything that's negative, and it actually has an immediate effect. It's not like you have to wait for it and wonder; you can feel it right away. It's the daggondest thing.
 
 [01:51:12] Russell Targ:  
 The very desirable thing to learn to do, and the extent that you can learn to reside in that purified white light state. In the Vedas, they talk about residing in love. This is not this is beyond romance, and it's hard to believe.

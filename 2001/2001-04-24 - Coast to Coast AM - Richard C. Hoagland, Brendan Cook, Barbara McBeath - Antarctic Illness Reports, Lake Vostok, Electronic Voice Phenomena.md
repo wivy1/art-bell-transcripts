@@ -461,7 +461,13 @@ That's very important. You never tape over any tape. All the tapes you use are b
 That's right.
 
 [00:36:37] Art Bell:  
-You unwrap it, put it right in there. There's never been a thing on that tape ever, ever, ever. That's correct. Brand new production, so there can't be anything on that tape.
+You unwrap it, put it right in there. There's never been a thing on that tape ever, ever, ever.
+
+[00:36:43] Barbara McBeath:  
+That's correct.
+
+[00:36:43] Art Bell:  
+It's brand new production, so there can't be anything on that tape.
 
 [00:36:47] Barbara McBeath:  
 That's right.
@@ -1881,7 +1887,7 @@ Oh yeah, all right, here we go again.
 And this also gets into the question you asked earlier about what it's like where they're at. This was recorded in the Fort Douglas Military Museum that we've been called to investigate, and this child says, "It's dark in here." However, what's interesting is the light had just barely been turned on, but he says "It's dark in here" right after it was turned on.
 
 [02:44:54] Art Bell:  
-All right, let's hear it. Oh. Right, that was too clear. Let me give it to you one more time. This is obviously a child. That is sad, isn't it?
+All right, let's hear it. Oh. All right, that was too clear. Let me give it to you one more time. This is obviously a child. That is sad, isn't it?
 
 [02:45:14] Barbara McBeath:  
 Yeah, it is.

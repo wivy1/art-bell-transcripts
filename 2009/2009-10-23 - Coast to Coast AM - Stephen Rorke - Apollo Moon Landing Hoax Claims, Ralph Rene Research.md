@@ -196,10 +196,10 @@ You probably wouldn't. Yeah, I have every inkling that these astronauts believed
 Well, that is interesting. Either it's a hoax, or there's petrified wood on the moon, or it was replaced. Now, all right. What else do we know? While we're on the subject of the rocks, what do we know about the rocks? How much difference do you know is there between Earth rocks and moon rocks?
 
 [00:46:50] Stephen Rorke:  
-Well, a lot, but you know there are moon rocks in Antarctica, obviously from cataclysmic ejecta. However, the more interesting question is why is there a difference between moon rocks and moon rocks? It wasn't only our NASA's LCROSS, which was the latest impact study of the moon surface. There was also Australia's, I'm sorry, European Space Agency's SMART-1 space probe to the moon. And upon impact with the moon surface dust, just as our LCROSS did, lunar soil and moon rocks were dispersed and analyses performed. Well, it turned out that the moon rocks, the dust, and the like, upon dispersal when analyzed, were different than those collected by Apollo astronauts. So the real question is, why do those results differ? We can make all kinds of results.
+Well, a lot, but you know there are moon rocks in Antarctica, obviously from cataclysmic ejecta. However, the more interesting question is why is there a difference between moon rocks and moon rocks? It wasn't only our NASA's LCROSS, which was the latest impact study of the moon surface. There was also Australia's, I'm sorry, European Space Agency's SMART-1 space probe to the moon. And upon impact with the moon surface dust, just as our LCROSS did, lunar soil and moon rocks were dispersed and analyses performed. Well, it turned out that the moon rocks, the dust, and the like, upon dispersal when analyzed, were different than those collected by Apollo astronauts. So the real question is, why do those results differ? We can make up all kinds of excuses.
 
 [00:47:54] Art Bell:  
-Let me go backwards. Let me go a little backwards. Is there always a difference between moon rocks-a discernible, easily discernible difference between moon rocks and Earth rocks-or could you find rocks here on Earth that are identical to the moon rocks?
+All right. Again, let me go backwards. Let me go a little backwards. Is there always a difference between moon rocks-a discernible, easily discernible difference between moon rocks and Earth rocks-or could you find rocks here on Earth that are identical to the moon rocks?
 
 [00:48:08] Stephen Rorke:  
 No, you could not.
@@ -381,8 +381,8 @@ The January 20th proton storm was, by some measures, the biggest since 1989. It 
 [01:11:09] Art Bell:  
 Yeah, that makes sense. I'm convinced myself that a spacesuit would not offer much resistance and protection.
 
-[01:11:18] Stephen Rorke:  
-And then there's the other issue of the you know the LEM itself. We've got this people don't realize the construction of the LEM is quite deceiving. It looks sturdy, but I mean there's an issue of the fact that the skin is paper thin on the LEM. So if we listen to track 20, you'll have Harold Loden, Apollo 11 mission controller, and Gene Kranz, flight director, discussing this exact point from a 2006 documentary, Apollo 11: The Untold Story, and that's track 20.
+[01:11:17] Stephen Rorke:  
+Oh, yes. And then there's the other issue of the you know the LEM itself. We've got this people don't realize the construction of the LEM is quite deceiving. It looks sturdy, but I mean there's an issue of the fact that the skin is paper thin on the LEM. So if we listen to track 20, you'll have Harold Loden, Apollo 11 mission controller, and Gene Kranz, flight director, discussing this exact point from a 2006 documentary, Apollo 11: The Untold Story, and that's track 20.
 
 [01:11:51] Art Bell:  
 Go.
@@ -506,6 +506,9 @@ Sir, this is a perfect time. I have every intention of hearing what you say, but
 
 [01:25:55] Art Bell:  
 All right, let's do it.
+
+[01:25:55] Stephen Rorke:  
+Ready? Cut 30.
 
 [01:25:56] Art Bell:  
 Cut 30.
@@ -904,10 +907,16 @@ Yeah, to give credit where credit's due. You know, Sibrel and I are not exactly 
 I didn't know anything at all about that. I just all I did was watch the show.
 
 [02:02:57] Stephen Rorke:  
-Yes,
+Yes, I have watched-
 
-[02:02:57] Caller 9 (John):  
-I watched. Excuse me for cutting you off. A friend of mine gave me the movie, and I watched it on my computer. And it's just absolutely fantastic. 90% of the things that you're discussing tonight are shown in this video to back you up.
+[02:02:58] Caller 9 (John):  
+A friend of mine gave it- Excuse me for cutting you off.
+
+[02:03:00] Stephen Rorke:  
+Oh, no problem. Go-
+
+[02:03:00] Caller 9 (John):  
+A friend of mine gave- A friend of mine gave me the movie, and I watched it on my computer. And it's just absolutely fantastic. 90% of the things that you're discussing tonight are shown in this video to back you up.
 
 [02:03:13] Stephen Rorke:  
 Yeah, and in fact, well, yeah, to back Rene up, and to be clear, you know, Rene, this is why I stated if he was not the father of the modern day moon hoax conspiracy theory, he certainly was the prodigal son after Bill Kaysing. You know, but to be clear about the level of Ralph Rene's work, I can't put it over the top enough. He expanded what was rather elementary research about the moon hoax. He includes mathematical proofs, sources and citations, and not to mention the inclusion of full color lithographed glossy reproduction of actual NASA photos in his book. These photos in NASA Mooned America, by the way, they have since been difficult to obtain, which is a whole other story. And his publication is still widely popular today, obviously because there are there. I'm looking at the eBay availability of the book. It's gone from 53 to 31. I can't stress enough that once these are gone, I'm not reprinting these. I have no way to do that. Rene's instructions were to recoup the funds from the sales of his remaining stock and to reissue a book like a second edition. But that would take me years because I plan on confirming every citation and source and expanding the book.

@@ -154,10 +154,10 @@ I mean, if a Bigfoot was snowed on and in the ice, he'd probably be fairly white
 Yeah, and then there's of course there are some individuals that are born white, you know, have pink eyes and so forth. I suppose be one of those, but I think that what the Yeti or the Abominable Snowman is is an ape that lives in high-altitude mountains below the snow line. Most apes and other primates do not live in the snow. There's only one monkey I know that does, and the rest pretty much stay out of the snow. And so, I think it's an ape that has developed the ability to cross mountain passes through the snow by walking upright. And I picture a Yeti as putting his hands up as soon as he gets in the snow, walking upright until he's to the next valley on the other side of the ridge, and then as soon as he enters the forest again, he gets back down on all fours. And the reason for that is because the footprints, the archetypal footprint of the Abominable Snowman, has a big toe that sticks off to the side of the foot, accompanied by another semi-large toe, and then three normal-looking toes, kind of three side by side. Whereas Sasquatch tracks look more like giant flat-footed human tracks.
 
 [00:18:32] Art Bell:  
-All right. How about this? You said that at times he's on two feet and then back on all fours.
+All right. How about this? You said that at times he's on two feet and then back on all fours, yes?
 
-[00:18:38] Michael Rugg:  
-Yes. That's what I believe. Yes.
+[00:18:39] Michael Rugg:  
+That's what I believe. Yes.
 
 [00:18:40] Art Bell:  
 Okay. So a lot of people believe that man slowly came up in our evolution from, frankly, at one point all fours, and then we stood up straight and walked. Does that make Bigfoot or the Abominable Snowman? Does that make them? What's the right word? Some sort of ancestral relationship to us, maybe one that I don't know stopped or slowed down, and while we kept going, I don't know.
@@ -196,7 +196,13 @@ I'm sure. So, in fact, I'm sure there are people like that. And you know, we tal
 Yes, I would say so. You know, nine out of ten people, normal people, wouldn't think, wouldn't even cross their mind to take a shot at one of those. But there are people who-that's exactly what they want to do. They want to shoot first and ask questions later. And there are people who claim to have done so.
 
 [00:21:39] Art Bell:  
-Okay, let us- Oh, I know. I interviewed, yes, one of them. You remember that interview?
+Okay, let us- Oh, I know. I interviewed one of-
+
+[00:21:43] Michael Rugg:  
+Yes.
+
+[00:21:43] Art Bell:  
+One of them. You remember that interview?
 
 [00:21:45] Michael Rugg:  
 I remember Bugs.
@@ -577,7 +583,7 @@ Sure. Yeah. Well, that's why they come and visit people's camps in the middle of
 Well, we were about to get to that. So, I mean, we don't see many Bigfoot. There is an occasional report, even an occasional photograph. But otherwise, we don't see them, which means they must be smart, at least smart enough to hide.
 
 [00:49:06] Michael Rugg:  
-Uh huh. Yeah.
+Uh huh. Yeah. Well-
 
 [00:49:08] Art Bell:  
 Or we'd see them, right?

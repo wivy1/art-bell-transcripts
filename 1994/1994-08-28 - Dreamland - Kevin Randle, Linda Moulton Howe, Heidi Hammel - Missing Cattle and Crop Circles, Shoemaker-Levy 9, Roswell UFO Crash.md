@@ -1144,10 +1144,10 @@ But more importantly, the documentation available shows that they believe it was
 All right, back to the phones on the toll-free line. You're on the air with Kevin Randle. Good evening.
 
 [01:24:10] Caller 14:  
-Hello. Hello.
+Hello.
 
 [01:24:11] Art Bell:  
-Where are you, sir?
+Hello. Where are you, sir?
 
 [01:24:12] Caller 14:  
 Out of Seattle.

@@ -992,7 +992,25 @@ That would not be a change.
 Well, say it'll get even worse. History will not treat them kindly, and their esteem isn't going to get raised, and their image in the minds of the citizens. There is a heavy price to be paid by the government as a matter of convenience and as a matter of simply not wanting to take any chances and get out of your comfort zone.
 
 [01:59:22] Steven M. Greer:  
-But you know, what that price is? How quickly they respond. I mean, if the if this comes out in a privatized fashion, and then there's a quick response from Congress to have an investigation and get to the bottom of it. That would mitigate. I think that will be redeeming. Yes. You know, one of the things that the part of the conversation I had over almost three hours with the CIA director was, you know, if this is done outside of government support and cooperation, it will prove to be, in the short run at least, extremely embarrassing to the U.S. government because they're going to either look like they were complicit in the secrecy or that they were totally out of the loop and therefore the emperor had no clothes, as it were. So I think that you know we made that point and he took it to heart quite seriously. But ultimately, you know, there comes a point after, as I've said, four and a half years of intensive and diligent briefings for these sorts of people that I have had personally-it's been a historic journey. I know it's not happened before in the history of the UFO field, where this many meetings have happened so intensely. I think that the time has come for us really to step forward with what we have, with as many good witnesses as we can get together, who to me are the real heroes who are willing to step out there and tell the truth and let the chips fall where they may.
+But you know, what that price is? How quickly they respond. I mean, if the if this comes out in a privatized fashion, and then there's a quick response from Congress to have an investigation
+
+[01:59:32] Art Bell:  
+That's right.
+
+[01:59:33] Steven M. Greer:  
+and get to the bottom of it.
+
+[01:59:33] Stephen Bassett:  
+That would mitigate.
+
+[01:59:34] Steven M. Greer:  
+I think that will be redeeming.
+
+[01:59:36] Art Bell:  
+Yes.
+
+[01:59:36] Steven M. Greer:  
+But you know, one of the things that the part of the conversation I had over almost three hours with the CIA director was, you know, if this is done outside of government support and cooperation, it will prove to be, in the short run at least, extremely embarrassing to the U.S. government because they're going to either look like they were complicit in the secrecy or that they were totally out of the loop and therefore the emperor had no clothes, as it were. So I think that you know we made that point and he took it to heart quite seriously. But ultimately, you know, there comes a point after, as I've said, four and a half years of intensive and diligent briefings for these sorts of people that I have had personally-it's been a historic journey. I know it's not happened before in the history of the UFO field, where this many meetings have happened so intensely. I think that the time has come for us really to step forward with what we have, with as many good witnesses as we can get together, who to me are the real heroes who are willing to step out there and tell the truth and let the chips fall where they may.
 
 [02:00:43] Art Bell:  
 All right, Dr. Greer, I agree with you, and I will have some continuing discussions with Stephen Bassett here shortly. But I want to thank you for coming on the program. I think you're absolutely correct. I think that the only way to go now is the private sector, and that will force a public sector investigation. And toward that end, I will initiate some contacts and see what I can do for you. How's that? So, Doctor, again, thank you for being here. I know you've got to get up and go be a doctor tomorrow or this morning, really. Thank you so much.

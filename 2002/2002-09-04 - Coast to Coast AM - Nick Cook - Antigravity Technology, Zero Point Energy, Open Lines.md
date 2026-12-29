@@ -272,7 +272,13 @@ Well, I've always wanted to talk to somebody just like you, Nick. I've always wa
 Well, I've always been interested in aviation from a very early age. It was just something that fascinated me, and soon after I left university, I had a pretty bizarre degree in Arabic, of all things.
 
 [00:48:05] Art Bell:  
-Arabic. Actually, you know, in modern times now, a degree in Arabic, you're never going to be out of work.
+Arabic.
+
+[00:48:05] Nick Cook:  
+And I- I suddenly realized-
+
+[00:48:06] Art Bell:  
+Actually, you know, in modern times now, a degree in Arabic, you're never gonna be out of work.
 
 [00:48:12] Nick Cook:  
 Well, I suppose if I ever leave this business, there may be some call for my services.

@@ -542,7 +542,13 @@ And shortly after that, we noticed a very, very bright light off to our left, ab
 Right.
 
 [00:19:22] Caller 8 (Joe):  
-And at first, we thought it might be lightning. And I said, Well, I don't see how it could be. The storm's coming from behind us, from the north. But I said, "What are those lights?" They were these lights were randomly projecting themselves at various angles, and I've never seen anything like that. And I was trying to figure out, was it a beacon of some sort?
+And at first, we thought it might be lightning. And I said, Well, I don't see how it could be. The storm's coming from behind us, from the north. But I said, "What are those lights?" They were these lights were randomly projecting themselves at various angles.
+
+[00:19:41] Art Bell:  
+Oh, brother.
+
+[00:19:41] Caller 8 (Joe):  
+And I've never seen anything like that. And I was trying to figure out, was it a beacon of some sort?
 
 [00:19:45] Art Bell:  
 Sounds like a scene from a movie. That's how it always begins. My God, what are those lights?

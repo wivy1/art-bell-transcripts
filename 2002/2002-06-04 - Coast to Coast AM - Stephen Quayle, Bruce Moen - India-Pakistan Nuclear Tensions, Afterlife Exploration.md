@@ -1613,7 +1613,19 @@ Okay.
 And it was kind of an emotional reunion. Still skeptical, and then she asked me if I would just follow her somewhere. And all of a sudden, I'm in territory that you know this wasn't my plan. I didn't have the intention to follow anybody.
 
 [02:01:18] Art Bell:  
-Yeah, this is really the moment that Bruce was talking about when what you have created suddenly surprises you, and something happens that is not from your imagination, and it takes over. In other words, the unexpected, something unexpected that suddenly enters into the scene. That happened to you?
+Yeah, this is really the moment that Bruce was talking about when what you have created suddenly surprises you, and something happens that is not from your imagination, and it takes over. In other words-
+
+[02:01:33] Caller 1 (Jenny):  
+The unexpected-
+
+[02:01:34] Art Bell:  
+Y-
+
+[02:01:34] Caller 1 (Jenny):  
+Something unexpected that suddenly enters into the, the scene.
+
+[02:01:37] Art Bell:  
+It- That happened to you?
 
 [02:01:39] Caller 1 (Jenny):  
 Yes. And so I decided to follow her. Why not? My thinking was, well, if I am making this up, so what? Let's let's just follow.
