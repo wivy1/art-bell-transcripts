@@ -1691,7 +1691,13 @@ Once again, Dr. Katia and Lauri are on the air, and hi there, ladies. All right,
 Right.
 
 [01:42:55] Art Bell:  
-Right. Now, he did thousands and thousands of that series of Peanuts. It was all his adult life, and he died on the eve of his last one. He had announced his retirement, and he died on the eve of his last one. And the gentleman I spoke with last night thought that he regarded his mission as done, or his mission on Earth was done, and so it appropriately occurred to him. Or you know you can imagine a million different things. He brought it on himself mentally. It really was cosmically his time. God took him back at that moment. Think of it the way you will. I don't believe in that many coincidences. Although you know maybe sure it could have been a coincidence, but not very likely one in my opinion. So my attitude is that you're taken when you're done with what you're supposed to do. That's my attitude on death and dying. That you're kind of taken when you're done with what you're supposed to do, and who knows when that is. as I said to my wife during the break. Until the symbol of the mighty Dodge is bearing down on you, however it is you're going to go, and you might not even have any warning. So I think we have some sort of mission to accomplish in this life, and then when you're done, you're done.
+Right.
+
+[01:42:55] Katia Romanoff:  
+Mm-hmm.
+
+[01:42:57] Art Bell:  
+Now, he did thousands and thousands of that series of Peanuts. It was all his adult life, and he died on the eve of his last one. He had announced his retirement, and he died on the eve of his last one. And the gentleman I spoke with last night thought that he regarded his mission as done, or his mission on Earth was done, and so it appropriately occurred to him. Or you know you can imagine a million different things. He brought it on himself mentally. It really was cosmically his time. God took him back at that moment. Think of it the way you will. I don't believe in that many coincidences. Although you know maybe sure it could have been a coincidence, but not very likely one in my opinion. So my attitude is that you're taken when you're done with what you're supposed to do. That's my attitude on death and dying. That you're kind of taken when you're done with what you're supposed to do, and who knows when that is. as I said to my wife during the break. Until the symbol of the mighty Dodge is bearing down on you, however it is you're going to go, and you might not even have any warning. So I think we have some sort of mission to accomplish in this life, and then when you're done, you're done.
 
 [01:44:31] Katia Romanoff:  
 But are you recycled when you're finished?

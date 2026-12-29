@@ -419,7 +419,13 @@ Well, if you talk to people who've had near-death experiences, they will say tha
 Do you believe them?
 
 [00:48:14] J. Timothy Green:  
-Absolutely. Absolutely. I should point out that I first, the first person to coin the term near-death experience was Raymond Moody in a book called Life After Life in 1975. I read his book in 1977. In 1980, a psychologist named Kenneth Ring at the University of Connecticut followed up Raymond Moody's study with a more scientifically sound study. Now, I had read those two books, but I was still skeptical enough to want to go out and interview people personally and to hear their stories and to kind of do my own clinical interview. In doing so, I became completely convinced that these people have had a profound spiritual experience. And I should say this too: I don't, I do not know of any other researcher who has bothered to take the time to go out and talk to these people who has not come away with the conclusion that this is indeed a profound spiritual experience.
+Absolutely.
+
+[00:48:16] Art Bell:  
+Absolutely.
+
+[00:48:16] J. Timothy Green:  
+And I should point out that I first, the first person to coin the term near-death experience was Raymond Moody in a book called Life After Life in 1975. I read his book in 1977. In 1980, a psychologist named Kenneth Ring at the University of Connecticut followed up Raymond Moody's study with a more scientifically sound study. Now, I had read those two books, but I was still skeptical enough to want to go out and interview people personally and to hear their stories and to kind of do my own clinical interview. In doing so, I became completely convinced that these people have had a profound spiritual experience. And I should say this too: I don't, I do not know of any other researcher who has bothered to take the time to go out and talk to these people who has not come away with the conclusion that this is indeed a profound spiritual experience.
 
 [00:49:09] Art Bell:  
 I have to agree with you. I talked to Ray Moody, Doctor Moody, a couple of days ago. As a matter of fact, I'm going to have him on again shortly. So you believe it's real?
@@ -1058,7 +1064,13 @@ Yes,
 Don't have any problem. I've had numerous out-of-body experiences, never had a problem.
 
 [01:42:51] Art Bell:  
-You said you believe the phenomenon of possession is real, correct? What is it that is possessing somebody?
+You said you believe the phenomenon of possession is real.
+
+[01:42:55] J. Timothy Green:  
+Correct.
+
+[01:42:59] Art Bell:  
+What is it that is possessing somebody?
 
 [01:43:02] J. Timothy Green:  
 Well, I quite often what it is is kind of what are described as wandering souls who have not been able to leave the earth plane, for instance, people who have drug and alcohol problems,

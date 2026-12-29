@@ -2330,7 +2330,13 @@ Bye.
 Not the Lord.
 
 [02:32:32] Art Bell:  
-Bye. Oh my. Oh God, I love this show. All right.
+Bye.
+
+[02:32:36] Michael Rugg:  
+Oh my.
+
+[02:32:37] Art Bell:  
+Oh God, I love this show. All right.
 
 [02:32:39] Michael Rugg:  
 Well, the Bigfoot subject brings out this.

@@ -149,7 +149,13 @@ All right. Well, this will help everybody. You said that you drove at least thre
 Right.
 
 [00:07:10] Art Bell:  
-From picture one to picture seven. All right. So that means that if it been something relatively close to you, well, with respect to the clouds, it would have been. It would have been long gone. Right.
+From picture one to picture seven. All right. So that means that if it been something relatively close to you, well, with respect to the clouds-
+
+[00:07:19] Keith:  
+Right.
+
+[00:07:19] Art Bell:  
+It would have been- it would have been long gone, right?
 
 [00:07:20] Keith:  
 Right.
@@ -227,10 +233,10 @@ An ICBM, something like that. I don't think we were launching.
 You know what? I hope it was a dimensional porter portal rather than a rocket.
 
 [00:09:37] Art Bell:  
-Yeah, I'd rather have it be that too. So, anyway, you swear on your trucker's manual? I-
+Yeah, I'd rather have it be that too. So, anyway, you swear on your trucker's manual?
 
 [00:09:45] Keith:  
-I swear on Bible, on whatever you want me to swear on. These pictures are not faked. I saw this huge ring in the sky. It shocked me. Luckily, I had some count. I had a camera with me.
+I- I swear on Bible, on whatever you want me to swear on. These pictures are not faked. I saw this huge ring in the sky. It shocked me. Luckily, I had some count. I had a camera with me.
 
 [00:10:00] Art Bell:  
 And that was within a moment or two of you seeing the ring. You snapped the first photograph.
@@ -3533,7 +3539,7 @@ I'm in Ojai, California.
 Okay, you're going to have to speak up good and loud.
 
 [02:57:33] Caller 19:  
-Okay. She mentioned something about purgatory and saying that it was the time to give up all the things that were attached to-
+Okay. She mentioned something about purgatory and saying that it was the time to give up all the things that we're attached to.
 
 [02:57:42] Art Bell:  
 All the earthly things. Yes.

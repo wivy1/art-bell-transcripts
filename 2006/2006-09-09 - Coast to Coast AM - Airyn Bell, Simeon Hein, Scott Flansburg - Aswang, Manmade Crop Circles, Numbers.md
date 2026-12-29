@@ -423,10 +423,10 @@ No, I was not. Certainly, I was aware. Excuse me, sir. I was aware of the 93.
 I wasn't excusing you. You interrupted me, so I was continuing.
 
 [00:36:57] Art Bell:  
-No, I was not. I was not. I was telling you I was aware of the- Hello, sir.
+No, I was not. I was not. I was telling you I was aware of the- Hello, sir. You'll have your chance. Just -
 
 [00:37:02] Caller 7:  
-You don't have your chance. You don't want to talk about the issues, but you want to talk about flying saucers. I understand.
+You don't want to talk about the issues, but you want to talk about flying saucers. I understand.
 
 [00:37:11] Art Bell:  
 He hung up. See, I was giving him a perfect opportunity to speak, but he just hung up. You all heard it. That's an attempt to make me look rude. Well, I didn't hang up, sir. You hung up. I was simply saying I was aware of the bombing. Now, the bombing by the FBI. I was simply going to make the distinction that no, I certainly wasn't aware that the FBI did it. Well, sorry, Bud, that one didn't work. A wild card line. You're on the air. Hello. Hello. Hello.
@@ -773,7 +773,13 @@ I felt the same way, Art, for all these years. Ever since I was a little kid, an
 Okay, but wait, wait, wait, wait! How can your friends help you learn something that even they don't know?
 
 [01:07:30] Scott Flansburg:  
-Well, my buddy Andy McKay and we were just growing up, little kids. I wasn't even 11 years old yet, and I was already becoming known as a math person. You know, somebody that could do some pretty interesting things. And my teachers heard the rumors, and I had a great teacher in fifth grade. His name's Mister Potter, and he didn't shut me down because I wasn't following the curriculum. He would actually teach us how to do it, and then say, "Okay, Scott, have you come up with an easier way to do it?" And I would say, "Oh yeah, you know, if you go like this." So everything I learned, I would always figure out an easier way to get the answer. And so that's how that all started. And Andy had a calculator, and this was like, oh gosh, '70s. You know, I mean, calculators had really just become available. As his father was a pilot, and he said, "Scott, you know, I just did 28 plus 28, and I hit equals. What's that?" And I said 56, and he hit equals again. He said, "Well, what's that again?" I said 84, and he just started hitting equals, and it like awoke something within my brain because my mind was going faster than my mouth.
+Well, my buddy Andy McKay and we were just growing up, little kids. I wasn't even 11 years old yet, and I was already becoming known as a math person. You know, somebody that could do some pretty interesting things. And my teachers heard the rumors, and I had a great teacher in fifth grade. His name's Mister Potter, and he didn't shut me down because I wasn't following the curriculum. He would actually teach us how to do it, and then say, "Okay, Scott, have you come up with an easier way to do it?" And I would say, "Oh yeah, you know, if you go like this." So everything I learned, I would always figure out an easier way to get the answer. And so that's how that all started. And Andy had a calculator, and this was like, oh gosh, '70s. You know, I mean, calculators had really just become available. As his father was a pilot, and he said, "Scott, you know, I just did 28 plus 28, and I hit equals. What's that?" And I said 56, and he hit equals again. He said, "Well, what's that again?" I said 84, and he just started hitting equals, and it like awoke something within my brain because my mind -
+
+[01:08:30] Art Bell:  
+Oh, I see.
+
+[01:08:30] Scott Flansburg:  
+- was going faster than my mouth.
 
 [01:08:32] Art Bell:  
 Oh well, they helped you with a calculator.
@@ -1059,7 +1065,13 @@ But can't you take a series of numbers, as you have done with the number of pass
 Yeah. Yes, I believe you can interpret numbers. You can manage numbers to say what you want. People do it every day in business and statistics. And -
 
 [01:45:17] Art Bell:  
-Well, that what you just did. Isn't that what you just did?
+Well, isn't that what you just did?
+
+[01:45:20] Scott Flansburg:  
+Hmm?
+
+[01:45:21] Art Bell:  
+Isn't that what you just did?
 
 [01:45:22] Scott Flansburg:  
 Well, I don't know. I don't think so. I mean, it's not like I had to twist the numbers around or anything. I mean, they're all very simple addition facts. You know, there's so many of them, and the fact that New York City is the 11th state, and there's 11 letters in New York City, and all that. Sure, you know, you can call it coincidence if you want, but I try to find deeper meaning in things, and I really believe that we live in a time dimension that it just it's just a momentary lapse of reason, and we're in this time where we're going. It's like a lesson we're learning for some higher understanding that we're going to go through. You know, you talk about paradigm shifts and dimensions and things like that. And I think between Y2K, 9/11, and all the things that are happening in the world today, this is time for that.
@@ -1332,8 +1344,14 @@ Hello.
 [02:16:14] Art Bell:  
 Massachusetts, Richard. Going twice.
 
-[02:16:17] Caller 14 (Richard):  
+[02:16:16] Caller 14 (Richard):  
 Yes.
+
+[02:16:17] Art Bell:  
+Yes.
+
+[02:16:17] Caller 14 (Richard):  
+This is he.
 
 [02:16:18] Art Bell:  
 Yes. Speak.

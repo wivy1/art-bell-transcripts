@@ -417,13 +417,10 @@ And so and I and it's like I took off out the door and around the corner, and ju
 Doesn't sound like it to me.
 
 [00:37:17] Caller 6 (Craig):  
-I don't know. So what do you—how do you—what do—what do you take from that, Art?
+I don't know. So what do you—how do you—what do—what do you take from that, Art? That's a strange experience.
 
 [00:37:22] Art Bell:  
-That's a strange experience. I don't know. Are you? Are you going?
-
-[00:37:23] Art Bell:  
-Are you? Did you go to Alaska?
+I don't know. Are you? Are you going? Are you? Did you go to Alaska?
 
 [00:37:26] Caller 6 (Craig):  
 Ah, you know, the reason I'm calling is yesterday a proposal came across my desk for a project in Juneau for October.
@@ -1376,13 +1373,25 @@ I hope not. I'm a big supporter, but what happened? This is only the past 24 hou
 Well, make a posting. Maybe somebody will volunteer. Thank you for the call. You ever wonder if there's real vampires? I think you might have been one, Jason. Hello.
 
 [01:09:01] Caller 15 (Jason):  
-Oh, hey,
+Oh, hey.
 
 [01:09:02] Art Bell:  
-Hey, yes.
+Hey.
+
+[01:09:02] Caller 15 (Jason):  
+Art?
+
+[01:09:03] Art Bell:  
+Yes.
 
 [01:09:04] Caller 15 (Jason):  
-We haven't talked about since you've been back, and you've been fantastic, by the way. I haven't heard much about chupacabras, and I'm wondering if I've just missed it, or if there's sort of a chupacabra shortage.
+We haven't talked about since you've been back, and you've been fantastic, by the way.
+
+[01:09:09] Art Bell:  
+Well, thank-
+
+[01:09:09] Caller 15 (Jason):  
+I haven't heard much about chupacabras, and I'm wondering if I've just missed it, or if there's sort of a chupacabra shortage.
 
 [01:09:22] Art Bell:  
 Well, there hasn't been much about the chupacabra of late, but it tends to come in waves, you know.

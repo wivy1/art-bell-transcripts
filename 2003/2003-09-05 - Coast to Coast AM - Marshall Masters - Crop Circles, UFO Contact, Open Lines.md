@@ -1807,10 +1807,16 @@ Yeah.
 So you think they're really down there?
 
 [01:42:18] Caller 18:  
-Yeah,
+Yeah, they are.
 
 [01:42:18] Art Bell:  
-Lizard folk and all the rest of them. Yeah. It could be. We've never gone down to the center of the globe, have we? I. There was a movie recently called *The Core*, which I haven't seen yet. And I've always been fascinated by the inner Earth. We explore the depths of outer space, but what do we know about what's beneath our feet? So very little. Wildcard line, you're on the air. Hello. If I push the button, you're on the air. Hi, Wildcard Line. Now you're on the air. Hello.
+Lizard folk and all the rest of them?
+
+[01:42:20] Caller 18:  
+Yeah.
+
+[01:42:22] Art Bell:  
+It could be. We've never gone down to the center of the globe, have we? I. There was a movie recently called *The Core*, which I haven't seen yet. And I've always been fascinated by the inner Earth. We explore the depths of outer space, but what do we know about what's beneath our feet? So very little. Wildcard line, you're on the air. Hello. If I push the button, you're on the air. Hi, Wildcard Line. Now you're on the air. Hello.
 
 [01:42:48] Caller 19:  
 Hello, Art.
@@ -2173,7 +2179,13 @@ Thank you. Anyway, I wanted to get your take on maybe traveling to different dim
 How so?
 
 [02:03:21] Caller 23 (Teresa):  
-Okay, my husband and I camp a lot, and we were in Michigan City, Indiana, and we were actually outside of there at a park, and we used to have to go into Michigan City every day to get our food and stuff. And we would pass a nuclear power plant that was out there that had two reactors. They were always going every day, and we stayed there probably for about a week and a half or so, and we came back to the same area about eight months later, and there was only one. huh? And out of curiosity, we also ghost hunt, so you know we check out very weird things. But we asked the people in the city whatever happened to the other one, thinking maybe there was an accident or you know a leak or something that might have happened.
+Okay, my husband and I camp a lot, and we were in Michigan City, Indiana, and we were actually outside of there at a park, and we used to have to go into Michigan City every day to get our food and stuff. And we would pass a nuclear power plant that was out there that had two reactors. They were always going every day, and we stayed there probably for about a week and a half or so, and we came back to the same area about eight months later, and there was only one.
+
+[02:03:45] Art Bell:  
+Huh.
+
+[02:03:46] Caller 23 (Teresa):  
+And out of curiosity, we also ghost hunt, so you know we check out very weird things. But we asked the people in the city whatever happened to the other one, thinking maybe there was an accident or you know a leak or something that might have happened.
 
 [02:03:58] Art Bell:  
 Sure.

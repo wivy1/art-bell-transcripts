@@ -1233,10 +1233,16 @@ Well, ever since I was a kid, I would get this sensation in the middle of the ni
 And what happens?
 
 [01:38:02] Caller 9:  
-And I literally wake up from a sound sleep to the bed shaking violently, and I've had some people tell me that I'm actually-I don't know if I'm subconsciously or however it happens. I'm actually being taken to a different place and time. All right.
+And I literally wake up from a sound sleep to the bed shaking violently, and I've had some people tell me that I'm actually-I don't know if I'm subconsciously or however it happens. I'm actually being taken to a different place and time to view an upcoming event.
 
-[01:38:26] Art Bell:  
-Well, let me ask you this. Let me ask you this. When you wake up, number one, are you sure you're awake?
+[01:38:25] Art Bell:  
+All right. Well, let me ask you this. Let me ask you this. When you wake up,
+
+[01:38:31] Caller 9:  
+Yeah.
+
+[01:38:31] Art Bell:  
+Number one, are you sure you're awake?
 
 [01:38:34] Caller 9:  
 Yeah. My wife asked me that same question. I'm absolutely positive because-
@@ -1326,7 +1332,7 @@ That's me.
 Turn your radio off.
 
 [01:42:00] Caller 11 (Richie):  
-Are you?
+Are you-are you still talking?
 
 [01:42:01] Art Bell:  
 I'll wait while you turn it off.
@@ -1967,10 +1973,10 @@ All the way from Great Britain. I just kind of like the words. This thing. A fre
 Yeah, it was really kind of creepy. I keep having to kick my mother out, you know, because she wants to listen to the radio in here, and I tell her no.
 
 [02:09:23] Caller 16 (Debra):  
-So she's huddling in the back room, and she pointed out,
+So she's huddling in the back room, and she pointed out-
 
-[02:09:26] Art Bell:  
-Your mom also saw this.
+[02:09:25] Art Bell:  
+So your mom also saw this?
 
 [02:09:27] Caller 16 (Debra):  
 No, actually not, mom. She's the one that got me addicted to you. Say hi, mom.

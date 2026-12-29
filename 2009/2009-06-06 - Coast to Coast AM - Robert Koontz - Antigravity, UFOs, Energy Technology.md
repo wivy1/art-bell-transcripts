@@ -343,10 +343,16 @@ Well, Art, you know, I think you're right. There are lots of people that are jus
 Bob, Bob, I've got to hold you there. We're at a break point. Bob Koontz is my guest. I'm Art Bell. This is Coast to Coast AM. It is good afternoon from the other side of the world, everybody. The Southeast Asian capital city of the Philippines, Manila. I'm Art Bell. It's great to be here. Robert Koontz is my guest, and he's got some pretty impressive credentials for somebody saying what he's saying. PhD degree in experimental nuclear physics at the University of Maryland, staff scientist at Lawrence Berkeley Labs, and on and he worked with the NSA and on and on and on. He saw something he cannot explain, as so many millions of us have. It changes your life, and what you're going to hear is just not the sort of thing you would hear from somebody with these kinds of credentials normally. So listen closely. We'll be right back. Think that we may be back. We had a momentary glitch, and I think we're back with Bob Koontz. Bob, are you there?
 
 [00:59:18] Robert Koontz:  
-Yes, sir. I'm here. I was not yet. Yes,
+Yes, sir. I'm here. I was saying-
+
+[00:59:21] Art Bell:  
+Well, not yet.
+
+[00:59:22] Robert Koontz:  
+Yeah. Yes.
 
 [00:59:23] Art Bell:  
-I don't know if you can hear me.
+I don't know if you can hear me or not.
 
 [00:59:26] Robert Koontz:  
 I can hear you, Art.
@@ -847,7 +853,13 @@ Oh yeah.
 Well, you know the breakdown voltage of air is 30,000 volts per inch. So we're talking about a 30,000-volt signal there if we're using conventional analysis. 30,000 volts. That's quite a bit of voltage.
 
 [02:02:45] Art Bell:  
-Yeah, we've looked at it on a scope, and there are both AC and DC components to it, which is also very confusing. The AC components could conceivably be, I suppose, coupling. We didn't get an opportunity to do that kind of measurement, you know, when the electricity was off in the neighborhood, unfortunately. So the AC component could be coupling, I suppose. Anyway, let me leave that. It's time to turn it over to the audience. Let them ask you questions, and there, believe me, there are a lot of them. Samantha, in Alabama, you're on with Doctor Koontz. Hi,
+Yeah, we've looked at it on a scope, and there are both AC and DC components to it, which is also very confusing. The AC components could conceivably be, I suppose, coupling. We didn't get an opportunity to do that kind of measurement, you know, when the electricity was off in the neighborhood, unfortunately. So the AC component could be coupling, I suppose. Anyway, let me leave that. It's time to turn it over to the audience. Let them ask you questions, and there,
+
+[02:03:17] Robert Koontz:  
+Okay.
+
+[02:03:17] Art Bell:  
+Believe me, there are a lot of them. Samantha, in Alabama, you're on with Doctor Koontz. Hi,
 
 [02:03:25] Caller 7 (Samantha):  
 Hi. Can you hear me?
@@ -946,7 +958,13 @@ That's part of the problem. Science demands repeatability.
 Well, you know, I mean, even when you build integrated circuits, some percentage are going to fail. If I can get one, all I need is one instance of a device that can produce power, and that's all I need. For instance, one flying saucer. You know, one good
 
 [02:15:38] Art Bell:  
-One flying saucer. That's true. Yeah. You've got one device, though, that works. Is that correct?
+One flying saucer. That's true.
+
+[02:15:40] Robert Koontz:  
+Yeah.
+
+[02:15:40] Art Bell:  
+You've got one device, though, that works. Is that correct?
 
 [02:15:43] Robert Koontz:  
 I yeah, it was working, and I started fooling around with it and made it. I was going to prove it, you know.

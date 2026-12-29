@@ -1183,10 +1183,16 @@ Yes, sir.
 I was just wondering.
 
 [01:49:38] Art Bell:  
-Turn, turn your radio, sir. Turn your radio off, please. Everybody's got to do that when they get on the air. Otherwise, it's going to hopelessly confusing. Okay. All right. Go ahead.
+Turn, turn your radio, sir. Turn your radio off, please. Everybody's got to do that when they get on the air. Otherwise, it's going to hopelessly confusing.
+
+[01:49:46] Caller 5:  
+Okay.
+
+[01:49:47] Art Bell:  
+All right. Go ahead.
 
 [01:49:48] Caller 5:  
-To what effect would Pennsylvania be affected by all these abnormalities?
+Go ahead? To what effect would Pennsylvania be affected by all these abnormalities?
 
 [01:49:56] Art Bell:  
 All right. Thank you.
@@ -1256,7 +1262,13 @@ Hello, Alaska.
 Yeah, I'm looking at my National Geographic Atlas here, and I see that the Pacific Mid-Atlantic Ridge or Trench runs right smack into California at the Baja Peninsula and goes right into the continental United States. Why wouldn't that permit some kind of a very large earthquake?
 
 [01:54:37] Michael Lindemann:  
-Oh, you're asking for your answer. There's a - California is a sitting duck for an earthquake. There's going to be an earthquake. No question. Probably several. No question.
+Oh, you bet.
+
+[01:54:37] Caller 7:  
+I'll listen for your answer.
+
+[01:54:38] Michael Lindemann:  
+There's a - California is a sitting duck for an earthquake. There's going to be an earthquake. No question. Probably several. No question.
 
 [01:54:45] Art Bell:  
 All right, east of the Rockies, you're on the air with Michael Lindemann. Hello. Hello there. Going once, twice, three times. Wildcard line, you're on the air. Hello.

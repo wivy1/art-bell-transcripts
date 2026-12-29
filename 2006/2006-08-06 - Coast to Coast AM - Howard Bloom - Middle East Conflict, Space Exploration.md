@@ -1713,10 +1713,13 @@ And you can go on my website for one thing, and go down the - That's `howardbloo
 Okay, Wildcard line, your turn with Howard Bloom. Hi.
 
 [02:32:55] Caller 16:  
-Hi. How are you doing? Hi.
+Hi. How are you doing?
+
+[02:32:57] Howard Bloom:  
+Hi.
 
 [02:32:58] Art Bell:  
-Okay.
+Okay, sir.
 
 [02:32:58] Caller 16:  
 I've. My question is: First off, I'd like to say that, you know, listening to all the shows, Noory and yourself, Mister Bell, I don't particularly care for any of the ideas as far as cars, fuel, or getting electricity. But the one question I do have is: Whatever happened to non-resistant materials?

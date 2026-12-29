@@ -290,7 +290,7 @@ You know what?
 Technology has been. You know, my sources tell me that technology is better he discovered and it's been in use now for 30, 40 years.
 
 [00:38:51] Art Bell:  
-Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, "Oh, baloney! Who built the pyramids? Well, the built pyramids, and he will demonstrate how that was done. But then, when you get to the point where you ask him, well, then, Doctor, how did they actually build the pyramids? And he just goes silent, and he goes, ah, but that is the great mystery, isn't it? We we have no idea how they did it. Well,
+Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, "Oh, baloney! Who built the pyramids? Well, the Egyptian built pyramids, and he will demonstrate how that was done. But then, when you get to the point where you ask him, well, then, Doctor, how did they actually build the pyramids? And he just goes silent, and he goes, ah, but that is the great mystery, isn't it? We we have no idea how they did it. Well,
 
 [00:39:19] Gordon-Michael Scallion:  
 He is a politician. Yes, and I have had conversations with him, and he loves his country, and he loves what he does, and there is a very strong religious control over what he does. But regardless of that, this is all going to be coming out in the year 2000. We're gonna see short pieces of it because the entrance that they found under the Sphinx, and when they showed it on television, all you saw was nothing. Everything was removed. It was just a it was part of a sarcophagus there.
@@ -797,13 +797,13 @@ Yeah, here he was with giant fences and 24-hour day guards and all the rest of i
 So, so the most important thing, though, is that if you get locked into fear, then you're a goner because fear will take over, and you're no longer able to take advantage of your God-given abilities of intuition. And intuition is not something that you, you know, have to, you know, train for 10 years and do yoga. It's something that you have, and you just have to learn how to wake it up, and then learn how to trust it. But there's certain things that I believe, that at least what I did for my family. I did the first thing. I said, well, what if we, just like Y2K, you know, I
 
 [01:36:29] Gordon-Michael Scallion:  
-I have a preparedness kit. I have one in my car, I have one in our home. You know, we're moving towards a total off the grid, as I understand you are now. Yes,
+I have a preparedness kit. I have one in my car, I have one in our home. You know, we're, we're moving towards a total off the grid, as I understand you are now, because-
 
 [01:36:40] Art Bell:  
-Yes, I am.
+Yes. Yes, I am.
 
 [01:36:41] Gordon-Michael Scallion:  
-So we're moving towards that, you know that that point, and then haven't done that. You know I forget about it. I just don't. I don't deal with it anymore.
+So we're, we're moving towards that, you know, that, that point, and then having done that, you know I forget about it. I just don't. I don't deal with it anymore.
 
 It's done. I'm ready, and yeah, I've done what I can do.
 
@@ -1186,7 +1186,13 @@ Hey, Gordon.
 Hi, Karen.
 
 [02:15:48] Caller 2 (Karen):  
-I'm so glad you're on. Thank you. I really am. In a nutshell, you're putting so much together, but my question is, how do we pack our nutshell? I mean, all of this that you're telling us. How do we draw it all together, and kind of you know put together what we had before, what you said about the pyramid, in material, technology, spirit? How can we, in baby steps, like one, two, three, keep this going? Now that we have an understanding of it, we need to apply whatever we're made of to make this come about, and it may be baby steps, but we can kind of lay a better path for those children you're talking about. And I have witnessed some of these children that you're talking about. That's why I'm asking: How do we assist our future generations? So that nothing fizzes. We don't want to go backwards.
+I'm so glad you're on.
+
+[02:15:50] Gordon-Michael Scallion:  
+Thank you.
+
+[02:15:50] Caller 2 (Karen):  
+I really am. In a nutshell, you're putting so much together, but my question is, how do we pack our nutshell? I mean, all of this that you're telling us. How do we draw it all together, and kind of you know put together what we had before, what you said about the pyramid, in material, technology, spirit? How can we, in baby steps, like one, two, three, keep this going? Now that we have an understanding of it, we need to apply whatever we're made of to make this come about, and it may be baby steps, but we can kind of lay a better path for those children you're talking about. And I have witnessed some of these children that you're talking about. That's why I'm asking: How do we assist our future generations? So that nothing fizzes. We don't want to go backwards.
 
 [02:16:42] Gordon-Michael Scallion:  
 I don't think we will go backwards. I think it's a natural process. One of the things that I hear parents telling me is that that their children, ages you know three years old, four years old, are really becoming the parents.
@@ -1726,7 +1732,13 @@ And excuse me, I got to pull my headphone out.
 Yes, you do. Same radio thing. No feedback, but definitely brain confusing here. Okay. Well, thank you very much. Happy New Year. And you.
 
 [02:50:31] Caller 7 (Ron):  
-And I want to really praise you for hanging in there and giving us the truth as you see it throughout these times, or at least giving the people the opportunity present what they see. And it's just a big open forum. That's it. Yeah, and that's the only way we're going to find out the truth is if we're given the information to figure it all out with.
+And I want to really praise you for hanging in there and giving us the truth as you see it throughout these times, or at least giving the people the opportunity pre- present what they see, and-
+
+[02:50:42] Art Bell:  
+It's just a big open forum.
+
+[02:50:44] Caller 7 (Ron):  
+That's it. Yeah, and that's the only way we're going to find out the truth is if we're given the information to figure it all out with.
 
 [02:50:51] Art Bell:  
 Do you want to make a prediction?
@@ -3519,7 +3531,13 @@ Hey, Art.
 Hey there.
 
 [04:11:25] Caller 24:  
-Good to be on the show. We're out in New Mexico. Okay. And everything seems to be fine. But I just really think there's going to be a terrorist act out in Seattle.
+Good to be, be on your show. We're, we're out in New Mexico.
+
+[04:11:30] Art Bell:  
+Okay.
+
+[04:11:31] Caller 24:  
+And everything seems to be fine. But I just really think there's going to be a terrorist act out in Seattle.
 
 [04:11:38] Art Bell:  
 Oh, you do, huh? Well, apparently, apparently Seattle thought so too, because of course they called off the major celebration there.
@@ -6018,7 +6036,13 @@ Sways with a…
 Okay, that's "She sways with a wiggle, with a wiggle when she walks." I think it was the freshman, but I can't be certain about it.
 
 [05:22:47] Art Bell:  
-Well, I'm not going to require you to get the artist right. Okay. So, all right, here we go.
+Well, I'm not going to require you to get the, the artist right.
+
+[05:22:52] Caller 46 (Tom):  
+Okay.
+
+[05:22:53] Art Bell:  
+So, all right, here we go.
 
 [05:22:56] Caller 46 (Tom):  
 Oh, oh, that's the Four Seasons, Sherry Baby.

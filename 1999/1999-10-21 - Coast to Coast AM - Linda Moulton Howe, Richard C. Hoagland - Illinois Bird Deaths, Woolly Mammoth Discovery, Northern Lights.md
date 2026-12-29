@@ -44,10 +44,16 @@ Well, that's true.
 We had one on the other night.
 
 [00:05:06] Art Bell:  
-Tom Van Flandern. Yes. Tom Van Flandern. Absolutely. He said that.
+Tom Van Flandern. Yes.
 
-[00:05:10] Richard C. Hoagland:  
-College, you know, runs at warp nine from any hint of conspiracy.
+[00:05:07] Richard C. Hoagland:  
+You know, our friend Tom Van Flandern.
+
+[00:05:08] Art Bell:  
+Absolutely. He said that. Cover story.
+
+[00:05:09] Richard C. Hoagland:  
+Tom, as you know, runs at warp nine from any hint of conspiracy.
 
 [00:05:12] Art Bell:  
 Well, I didn't say whether you were right or wrong. I just said a lot of them don't like you.

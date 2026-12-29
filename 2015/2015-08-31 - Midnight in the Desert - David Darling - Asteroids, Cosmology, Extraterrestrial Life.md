@@ -1070,7 +1070,13 @@ I don't have a-
 Okay, Doctor. Wait. Well, there is the Brookings report, right? I mean, that was commissioned by government, and basically it said that if ET life was discovered, the disruption to institutions, to our basic everything, would be so great that it should not be disclosed.
 
 [01:53:13] David Darling:  
-Well, that's an opinion of that group or you know a few people that were involved in it and it's a valid thing. It would cause panic, but it's not the entire scientific consensus, and it's just one possibility.
+Well, that's an opinion of that group or you know a few people that were involved in it and it's a valid thing. It would cause panic, but it's not the entire scientific consensus, and it's-
+
+[01:53:28] Art Bell:  
+Right.
+
+[01:53:28] David Darling:  
+It's just one possibility, yeah.
 
 [01:53:31] Art Bell:  
 Well, you mentioned yourself. Governments cover things up, and that sounds like one they might want to cover up.

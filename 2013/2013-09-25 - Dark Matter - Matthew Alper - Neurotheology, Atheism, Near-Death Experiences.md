@@ -399,7 +399,13 @@ Okay. So essentially, let's take for instance with humans the fact that every hu
 The sun, the moon, something.
 
 [00:45:11] Matthew Alper:  
-Something, spirits, whatever, some form of a spiritual reality has prayed to something. Right. So suggesting that it must be built into us that somewhere in the human brain there must be parts of the brain, what I informally refer to as the God Part of the brain, that compels us to have these spiritual beliefs and to create religions around those beliefs. So again, so the universality is actually one of the proofs that there must be a part of the brain that generates these perceptions. Okay, so then there's the neurophysiological proof.
+Something, spirits, whatever, some form of a spiritual reality has prayed to something.
+
+[00:45:17] Art Bell:  
+Right.
+
+[00:45:19] Matthew Alper:  
+So suggesting that it must be built into us that somewhere in the human brain there must be parts of the brain, what I informally refer to as the God Part of the brain, that compels us to have these spiritual beliefs and to create religions around those beliefs. So again, so the universality is actually one of the proofs that there must be a part of the brain that generates these perceptions. Okay, so then there's the neurophysiological proof.
 
 [00:45:51] Art Bell:  
 I don't know if that. Listen, I don't know if that boils down to proof. That boils down to here's what Matthew thinks.
@@ -1023,7 +1029,13 @@ All right, Matthew. Here we are again. Here we are. Here we are.
 I thought you sell that antenna like someone who has faith in science. Makes me wonder.
 
 [01:38:43] Art Bell:  
-I do have faith in science, Matthew. Believe me, I do. I do. I'm so totally into science, but that doesn't. It isn't where it stops. I mean, for you, it's like there's a wall there. Science is science, and then there's a wall, and you don't even look on the other side of it.
+I do have faith in science, Matthew.
+
+[01:38:47] Matthew Alper:  
+Okay.
+
+[01:38:47] Art Bell:  
+Believe me, I do. I do. I'm so totally into science, but that doesn't. It isn't where it stops. I mean, for you, it's like there's a wall there. Science is science, and then there's a wall, and you don't even look on the other side of it.
 
 [01:39:03] Matthew Alper:  
 Believe me, I have looked. I have looked over that wall. It's just that there's nothing there. I spent a good portion of my life looking over the wall, looking through the wall, under the wall, into the wall.
@@ -1970,7 +1982,13 @@ All right, she said, "You'll never find true happiness."
 Right. Well, will anyone?
 
 [02:41:32] Art Bell:  
-Oh, and we were just on the subject of happiness. Yeah. You know, it's a pretty good question, actually, in a lot of ways. Do you think that you have found as much happiness as you can here on Earth, Matthew?
+Oh, and we were just on the subject of happiness.
+
+[02:41:36] Matthew Alper:  
+Yes.
+
+[02:41:36] Art Bell:  
+So, you know, it's a pretty good question, actually, in a lot of ways. Do you think that you have found as much happiness as you can here on Earth, Matthew?
 
 [02:41:48] Matthew Alper:  
 Well, I mean, it certainly wouldn't hurt if someone waved a magic wand and put $100 million in my bank account, for instance. Now, can I control that? No, but for the best of my ability, I have worked fairly hard on trying to make for a happy existence because I do believe that this is my only shot at it. So I might work extra hard at trying to seek out happiness, whatever that might mean to me. What it means to me might be different for you.

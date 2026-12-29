@@ -264,7 +264,13 @@ Here's a question for you to ponder. I've pondered it. Forget marijuana for a se
 We have laws right now that cover things that have never been invented yet. They have the designer drugs law, and so the way things are currently set up, any drug that is an alkaloid or a relation to an existing illegal drug is automatically illegal.
 
 [00:34:33] Art Bell:  
-Automatically illegal. Yeah. So in other words, the idea is they want no artificial euphoric states. Period.
+Automatically illegal.
+
+[00:34:34] Chris Conrad:  
+Yeah.
+
+[00:34:35] Art Bell:  
+So in other words, the idea is they want no artificial euphoric states. Period.
 
 [00:34:41] Chris Conrad:  
 Well, yeah, but in another sense, we have this scheduling process where drugs are scheduled according to their relative dangers.

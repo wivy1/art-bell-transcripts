@@ -1559,7 +1559,7 @@ I'm calling from Houston, Texas.
 All right, speak up, good and loud, like you're a Texan, so we can hear you.
 
 [02:37:14] Caller 6:  
-Friday.
+All righty.
 
 [02:37:15] Art Bell:  
 That's it. Get right up on that phone and kiss it.
@@ -1583,7 +1583,13 @@ And I've seen this several times in the last five years. And I always reason it 
 Well, maybe one explanation certainly might be that we are testing something, and I'm sure the wide open lands of Texas would be one possibility, the place to test such thing. I don't know. That's just a.
 
 [02:38:35] Nick Begich:  
-It's tough to put you know put labels on some of this. You know, we can look at the record and we can say, okay, here's a patent that would give you that same visual effect, which is what we were mentioning quite a while ago in this program this evening. You know, but again, to draw those clean conclusions, you can make the observations, but again, you've got to be a little slow to leap to conclusions about what you're seeing, because there could be lots of different explanations.
+It's tough to put, you know, put labels on some of this. You know, we can-
+
+[02:38:39] Art Bell:  
+Yeah.
+
+[02:38:39] Nick Begich:  
+We can look at the record and we can say, okay, here's a patent that would give you that same visual effect, which is what we were mentioning quite a while ago in this program this evening. You know, but again, to draw those clean conclusions, you can make the observations, but again, you've got to be a little slow to leap to conclusions about what you're seeing, because there could be lots of different explanations.
 
 [02:39:00] Art Bell:  
 Well, yeah. Just as a point of interest, a couple of days ago, there was a release that scientists just found out that aurora is occurring many hundreds of miles above the Earth's atmosphere. They had these, they were seeing this from the shuttle, and they're going, "What the hell?" And it turns out it's some kind of aurora that's occurring way beyond where we thought aurora could possibly occur.
@@ -1747,8 +1753,14 @@ Yes, they can.
 [02:45:54] Caller 9:  
 Here's the point, though. There's there are three BMEWS sites, which are ballistic missile early warning sites in the world. One's located in Alaska.
 
-[02:46:04] Art Bell:  
-Now, please, no, this is not classified. Okay, all right, all right, thank you.
+[02:46:03] Art Bell:  
+Don't, don't, now, now, please-
+
+[02:46:05] Caller 9:  
+No, this is not classified. It's all in the open.
+
+[02:46:06] Art Bell:  
+Okay, all right, all right, thank you.
 
 [02:46:08] Caller 9:  
 There are three of them. One's in Alaska, one's in Fylingdales Moors, Scotland, and one is at Orford Ness, which backs up to Rendlesham Forest, which backs up to Bentwaters and Woodbridge.
@@ -1769,7 +1781,13 @@ Sucked in energy.
 Oh,
 
 [02:46:51] Caller 9:  
-Just like your antenna. Oh, that's how the Air Force got the idea for HAARP, because when they built the beams, the things would practically glow in the dark because they were sucking in so much energy.
+Just like your antenna.
+
+[02:46:53] Art Bell:  
+Oh!
+
+[02:46:53] Caller 9:  
+That's how the Air Force got the idea for HAARP, because when they built the BMEWS, the things would practically glow in the dark because they were sucking in so much energy.
 
 [02:47:02] Art Bell:  
 Dr. Begich?

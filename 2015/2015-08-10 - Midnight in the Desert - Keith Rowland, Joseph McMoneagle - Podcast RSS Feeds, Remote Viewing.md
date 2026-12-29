@@ -77,7 +77,13 @@ Ah, correct. But it should launch it because it's got to pass that URL. If not, 
 And you're going to be saying bad words by then.
 
 [00:07:32] Keith Rowland:  
-Yep. But again, this is only the one time you have to do that. Okay. So then, once you enter it in, it'll say, "Do you want to subscribe?" Yes. What's your username and password? Da da da da da. Okay. Then give it about oh, 5, 10 seconds because now it's going off and going to grab a list of all the files that are in the RSS feed.
+Yep. But again, this is only the one time you have to do that.
+
+[00:07:35] Art Bell:  
+Okay.
+
+[00:07:35] Keith Rowland:  
+So then, once you enter it in, it'll say, "Do you want to subscribe?" Yes. What's your username and password? Da da da da da. Okay. Then give it about oh, 5, 10 seconds because now it's going off and going to grab a list of all the files that are in the RSS feed.
 
 [00:07:47] Art Bell:  
 All the shows that we've done.

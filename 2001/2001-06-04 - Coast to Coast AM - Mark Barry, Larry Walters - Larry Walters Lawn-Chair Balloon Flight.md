@@ -671,11 +671,23 @@ Roger, that's affirmative. Stand by this frequency.
 [00:33:55] Larry Walters (recording):  
 I'll stay on the frequency. Over.
 
-[00:34:01] Larry Walters (recording):  
+[00:33:58] Mark Barry:  
 Okay.
 
 [00:34:02] Art Bell:  
-So he just wanted everybody notified that he's an unauthorized balloon launch, right? And let him know I'm okay. And how long from that point until he drifted over this other fellow sitting in his lawn chair who looked up and saw Larry drifting along?
+So he just wanted everybody notified that-
+
+[00:34:05] Mark Barry:  
+Yeah.
+
+[00:34:05] Art Bell:  
+He's an unauthorized balloon launch.
+
+[00:34:07] Mark Barry:  
+Right.
+
+[00:34:07] Art Bell:  
+And let him know I'm okay. And how long from that point until he drifted over this other fellow sitting in his lawn chair who looked up and saw Larry drifting along?
 
 [00:34:16] Mark Barry:  
 Oh, I think it went on for another hour or more even. I don't know the exact time. But you know what amazes me is his calmness in the whole thing. Here, his ground crew is freaking out. Nothing is going right, and he's just enjoying the view.

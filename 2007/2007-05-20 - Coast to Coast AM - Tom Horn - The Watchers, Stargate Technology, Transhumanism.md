@@ -1116,7 +1116,13 @@ Anyway, I wanted to talk to you. You mentioned something about the Stargate, and
 Well, personally, I mean, I wouldn't know, but I do think that the explanations that we've been given so far, in my opinion, don't hold water.
 
 [02:00:22] Art Bell:  
-I think almost all of us agree on that, Tom. Yeah. The question was, though, could it be the Ark of the Covenant or could it be something?
+I think almost all of us agree on that, Tom.
+
+[02:00:24] Tom Horn:  
+Yeah, we-
+
+[02:00:24] Art Bell:  
+The question was, though, could it be the Ark of the Covenant or could it be something?
 
 [02:00:28] Tom Horn:  
 It's possible. I think we went there for something, and it could be that we had intelligence that told us that there were things in specific areas. It was you know it was interesting that all of the pre-invasion press all had to do with how we were going to go there. Not only would we be accepted with open arms, but we were going to make sure that infrastructure was taken care of. We were going to take care of the Iraqis.

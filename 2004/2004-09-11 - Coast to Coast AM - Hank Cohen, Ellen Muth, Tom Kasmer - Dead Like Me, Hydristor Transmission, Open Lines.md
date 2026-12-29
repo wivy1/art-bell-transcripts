@@ -2227,7 +2227,16 @@ Strong religious beliefs, I'll bet.
 Yes.
 
 [02:01:16] Art Bell:  
-Well, this could be somewhat traumatic for you. I mean, I sort of I don't know how I knew, but I guess I knew the second I heard your voice that you were a very religious young lady.
+Well, this could be somewhat traumatic for you. I mean, I sort of I don't know how I knew, but I guess I knew the second I heard your voice-
+
+[02:01:25] Caller 14:  
+Uh-huh.
+
+[02:01:25] Art Bell:  
+That you were a very religious young lady.
+
+[02:01:27] Caller 14:  
+Mm-hmm.
 
 [02:01:28] Art Bell:  
 And have you been told the story of what this supposedly is?
@@ -2236,7 +2245,19 @@ And have you been told the story of what this supposedly is?
 Not exactly, just a little bit. You know, something that I'm not too sure where it's at. Maybe I think Russia is that right, or am I wrong?
 
 [02:01:43] Art Bell:  
-Siberia is correct. You're correct the first time. And the story is it was carried by Reuters, and the story involves some scientists who were drilling the deepest hole that's ever been drilled, and in fact that is in Siberia. That's certainly true. That part of it is absolutely true.
+Siberia is correct.
+
+[02:01:45] Caller 14:  
+Okay.
+
+[02:01:45] Art Bell:  
+You're correct the first time.
+
+[02:01:46] Caller 14:  
+Oh.
+
+[02:01:46] Art Bell:  
+And the story is it was carried by Reuters, and the story involves some scientists who were drilling the deepest hole that's ever been drilled, and in fact that is in Siberia. That's certainly true. That part of it is absolutely true.
 
 [02:01:59] Caller 14:  
 Okay.
@@ -2387,8 +2408,11 @@ So then, do you think we ought to attack Iran? Do you feel that?
 [02:12:31] Caller 16:  
 They have the opportunity to come clean first.
 
+[02:12:35] Art Bell:  
+Uh-huh.
+
 [02:12:37] Caller 16:  
-Huh. Gaddafi in Libya.
+Gaddafi in Libya.
 
 [02:12:39] Art Bell:  
 And what about North Korea? They definitely. I mean, they. Who knows? They may be about to explode a nuke, or they might have just done it, or whatever. They don't like us at all.
@@ -2971,6 +2995,9 @@ Oh, okay.
 
 [02:38:20] Caller 26 (Joseph):  
 I read once where the ancient Chinese prescribed marijuana for their people with gout, and they gave a warning with this: "It said, don't take too much; you will see demons."
+
+[02:38:32] Art Bell:  
+Mm-hmm.
 
 [02:38:33] Caller 26 (Joseph):  
 And I'm willing to bet you that if a lot of your shadow people, I've experienced shadow people, and I have experimented, and I'm willing to bet you that a lot of your people who call in with shadow people, if they're honest with you, they have experimented as well.

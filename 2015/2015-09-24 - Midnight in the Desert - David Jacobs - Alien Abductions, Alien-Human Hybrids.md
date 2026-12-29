@@ -224,7 +224,7 @@ Well, I'm going to go for number two. That's my answer. The thing is, is that ba
 So
 
 [00:35:43] David Jacobs:  
-They have to be older adults by that time themselves, obviously. But they don't describe them as like being a 70-year-old hybrid.
+Now, they have to be older adults by that time themselves, obviously. But they don't describe them as like being a 70-year-old hybrid.
 
 [00:35:53] Art Bell:  
 Right.
@@ -898,7 +898,13 @@ I have a question.
 Yes.
 
 [01:42:35] Caller 2 (Chaz):  
-If there's really, we have no way of knowing whether we can defend ourselves against them. What were the medical conditions of the people that are actually being abducted? Did any of them have any type of diseases or you know ill health or anything like that? Or were they all just pretty fit?
+If there's really, we have no way of knowing whether we can defend ourselves against them. What were the medical conditions of the people that are actually being abducted? Did any of them have any type of diseases
+
+[01:42:49] Art Bell:  
+Uh-huh.
+
+[01:42:49] Caller 2 (Chaz):  
+Or, you know, ill health or anything like that? Or were they all just pretty fit?
 
 [01:42:53] Art Bell:  
 That's a pretty good question, actually.
@@ -1148,8 +1154,8 @@ All right, Tyrone. Anything else?
 [02:05:15] Caller 6 (Tyrone):  
 No, that's about it for now. But I appreciate the answer, Doctor Jacobs.
 
-[02:05:20] Caller 6 (Tyrone):  
-Thank you very much.
+[02:05:19] Art Bell:  
+Right. Thank you very much.
 
 [02:05:20] David Jacobs:  
 I wish I could give you a fully developed answer to why they're abducted over and over again over the course of a year, but I just I can't. It's-
@@ -1170,7 +1176,7 @@ And having people confabulate like crazy
 Yes.
 
 [02:06:08] David Jacobs:  
-This and the other thing, and learning that when somebody says something for the first time, you know, you it's not evidence. You gotta
+This, that and the other thing, and learning that when somebody says something for the first time, you know, you it's not evidence. You gotta
 
 [02:06:15] Art Bell:  
 Dig.

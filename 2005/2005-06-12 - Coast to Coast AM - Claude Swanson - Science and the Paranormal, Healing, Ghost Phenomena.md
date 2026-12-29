@@ -841,16 +841,22 @@ I think so. I think that the mind does it. But the subtle energy that Bill Tille
 Well, when Professor Tiller was on, he is just a wonderful individual. But he would launch into the mathematical, you know, the mathematical explanation, which I'm very grateful for, but don't begin to understand of the physics involved in what we're talking about right here. And can you reduce it to something other than numbers? Some way of our understanding how this can be done?
 
 [00:50:02] Claude Swanson:  
-I will try. We're just at the beginning of understanding this stuff, so we don't really have a well-developed theory yet. So I'll try to give - first of all, I mean, some of the ideas, the most important idea that Bill has presented that I think is really helpful. He calls it. He involves the words gauge and things like that. But basically, it's that when the subtle energy builds up to a certain level, the laws of electromagnetism start to become altered, and magnetic monopoles become possible.
+I will try. We're just at the beginning of understanding this stuff, so we don't really have a well-developed theory yet. So I'll try to give - first of all, I mean, some of the ideas, the most important idea that Bill has presented that I think is really helpful. He calls it. He involves the words gauge and things like that. But basically, it's that when the subtle energy builds up to a certain level, the laws of electromagnetism start to become altered.
+
+[00:50:33] Art Bell:  
+Hmm.
+
+[00:50:34] Claude Swanson:  
+And magnetic monopoles become possible.
 
 [00:50:38] Art Bell:  
 Right.
 
 [00:50:39] Claude Swanson:  
-And so that the basic Maxwell's equations become modified. That's part of it. The other part of it is that when this happens, when this charge of prana, if you want to call it, charge of subtle energy begins to build up, it couples in with the mind. When you form a thought in your mind, there's actually sort of a three-dimensional energy pattern in your mind that you're kind of holding there. And the way I think about it, the part of the theory that I've been developing is that that pattern really is resonating with the distant matter of the universe.
+And so that the basic Maxwell's equations become modified. That's part of it. The other part of it is that when this happens, when this charge of prana, if you want to call it, charge of subtle energy begins to build up, it couples in with the mind. When you form a thought in your mind, there's actually sort of a three-dimensional energy pattern in your mind that you're kind of holding there. And the way I think about it, the part of the theory that I've been developing is that that pattern really is resonating with the distant matter of the universe. Okay, that there's a - that-
 
 [00:51:21] Art Bell:  
-Okay, that there's a - that- Is that the source of the power for the energy field that is created?
+Is that the source of the power for the energy field that is created?
 
 [00:51:29] Claude Swanson:  
 I think what - okay, well, if I'm going to answer your question I probably need to give you a little quickie.

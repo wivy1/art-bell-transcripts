@@ -1137,7 +1137,13 @@ This guy, friend of mine, told me after he heard about it, couldn't get to sleep
 Yeah, the same one again and again and again. Dolly, Dolly, Dolly, Dolly, Dolly. Wildcard line, you're on the air. Hi. Hello there. Going once, going twice, gone. First-time caller line, you're on the air. Good morning.
 
 [00:50:35] Caller 15 (Tom):  
-Good morning, Art. Hi. Great to speak to you. This is Tom.
+Good morning, Art.
+
+[00:50:36] Art Bell:  
+Hi.
+
+[00:50:36] Caller 15 (Tom):  
+Great to speak to you. This is Tom.
 
 [00:50:38] Art Bell:  
 Yes, Tom.
@@ -1288,7 +1294,13 @@ Well, that's something I was thinking about, but that costs money, and I'm not a
 Well, it does, but you know, it's a pretty interesting case. So you might contact people, you know, like the guests that I have on Dreamland. Some of them do that kind of work pro bono, and do a little regressive hypnotherapy and see if you can dredge out what really occurred. West of the Rockies, you're on the air. Hi.
 
 [00:57:09] Caller 18 (James):  
-Hi. Hello. Bell.
+Hi.
+
+[00:57:10] Art Bell:  
+Hello.
+
+[00:57:10] Caller 18 (James):  
+Bell?
 
 [00:57:11] Art Bell:  
 Yes.
@@ -1297,10 +1309,10 @@ Yes.
 This is James from Central California.
 
 [00:57:14] Art Bell:  
-Hi. Hey.
+Hi.
 
-[00:57:16] Caller 18 (James):  
-I have a couple of questions for you, actually, and a statement.
+[00:57:15] Caller 18 (James):  
+Um, I have a couple of questions for you, actually, and a statement.
 
 [00:57:19] Art Bell:  
 All right.
@@ -1608,10 +1620,10 @@ That is godlessness, and a few other reasons is because our children they see th
 Well, there is that. Thank you. As a matter of fact, our children are going to be cursing us, and their children. I mean, we're doing all kinds of things that we're not quite thinking through clearly. Have you ever read the implications of storage of high-level nuclear materials, which they plan to store somewhere near me here at Yucca Mountain? We have very short lifespans-70, 80 years, if we're lucky. Some, a very few, longer, not much. That's about it. But we are proposing to store poisonous materials that will have to stay stored and safe for tens of thousands of years. Tens of thousands of years. Can you imagine that? I can barely imagine that these materials will have to stay safe from geologic disruption and trouble for tens of thousands of years. That, my friend, is quite an undertaking and somewhat egotistical. I know they show us containers that will hold this high-level nuclear stuff, and they drop them out of cars and out of airplanes and so forth and so on. Tens of thousands of years. Boy, a lot can happen in that kind of the Rockies, you're on the air. Hi.
 
 [01:23:18] Caller 25:  
-Hi,
+Hi, Art.
 
 [01:23:18] Art Bell:  
-Eric. Hello.
+Hello.
 
 [01:23:19] Caller 25:  
 Yes, about Mel's hole.
@@ -1809,7 +1821,7 @@ Okay. See you later.
 That was metaphoric, you twit. First-time caller line. You're on the air. Hello.
 
 [01:34:07] Caller 27 (Carl):  
-Yeah. Hi. Or how you doing?
+Yeah. Hi, Art. How you doing?
 
 [01:34:08] Art Bell:  
 I'm okay.
@@ -2373,7 +2385,13 @@ Well, was six hundred and three score and six talents of gold.
 Uh huh.
 
 [01:51:05] Caller 33 (Bob):  
-That's six sixty six. Right. And you know, see, as far as the beast himself, on the forehead could be the mark, or his name, or the number of his name. The six sixty six is a symbolic numerical representation of his name.
+That's six sixty six.
+
+[01:51:06] Art Bell:  
+Right.
+
+[01:51:07] Caller 33 (Bob):  
+And you know, see, as far as the beast himself, on the forehead could be the mark, or his name, or the number of his name. The six sixty six is a symbolic numerical representation of his name.
 
 [01:51:23] Art Bell:  
 Tell me something.
@@ -2646,16 +2664,16 @@ I'll bet. All right, well, you watch yourself down there, because there have bee
 Yeah, the other night you had on some rules for cats.
 
 [01:58:24] Art Bell:  
-Oh, rules for cats.
+Oh, rules for cats, yes.
 
 [01:58:25] Caller 37:  
-Yeah, can you read those on the air for me? Well,
+Yeah, can you read those on the air for me?
 
-[01:58:29] Art Bell:  
-I read them the other night,
+[01:58:28] Art Bell:  
+Well, I read them the other night.
 
 [01:58:30] Caller 37:  
-But my girlfriend didn't get to hear them, and she would love that. And she's listening now. Could you please?
+Right, but my girlfriend didn't get to hear them, and she would love that. And she's listening now. Could you please?
 
 [01:58:40] Art Bell:  
 I'll see what I can do. I can't make any absolute promises here, but.
@@ -2907,7 +2925,7 @@ Hail one world order, sir.
 Good night, Art.
 
 [02:05:31] Art Bell:  
-Good night. First-time caller line, you're on the air. Hello. What have been? Wild card line, you're on the air. Good morning.
+Good night. First-time caller line, you're on the air. Hello. Would've been. Wild card line, you're on the air. Good morning.
 
 [02:05:38] Caller 42:  
 Hi. Good morning, Art. I have a couple of questions about cloning, but first of all, I think it's pretty obvious how much the Trilateral Commission paid you.
@@ -2979,7 +2997,13 @@ Art?
 Yes.
 
 [02:10:56] Caller 43 (Helen):  
-Hi. How about that? How about? This is Helen from Milwaukee.
+Hi. How about that?
+
+[02:10:57] Art Bell:  
+How about-
+
+[02:10:58] Caller 43 (Helen):  
+This is Helen from Milwaukee.
 
 [02:11:00] Art Bell:  
 Hello, Helen.
@@ -3725,10 +3749,16 @@ Oh man, I was calling because I heard that chick on the air-the one that was the
 Yes.
 
 [02:33:10] Caller 51:  
-Yeah, and I think she was calling for me. You felt that? I heard
+Yeah, and I think she was calling for me.
 
-[02:33:16] Art Bell:  
-Hearing your soulmate.
+[02:33:13] Art Bell:  
+You felt that-
+
+[02:33:15] Caller 51:  
+I heard-
+
+[02:33:15] Art Bell:  
+You were hearing your soulmate?
 
 [02:33:17] Caller 51:  
 Yeah, I heard her before, and it was really like it was the first time I ever called you because
@@ -4948,12 +4978,11 @@ Is it really cold?
 [03:04:01] Caller 67:  
 It's cold, about 16 to 20 degrees below zero. And as we speak, I'm looking at Hale-Bopp.
 
+[03:04:07] Art Bell:  
+Ah, yeah.
+
 [03:04:08] Caller 67:  
-Ah,
-
-Yeah. What?
-
-The problem in North Dakota, you were saying. I'm driving east on Highway 15. Problem in North Dakota, you were saying. You know, look to the east and then kind of off to the north and up.
+What- The problem in North Dakota, you were saying. I'm driving east on Highway 15. Problem in North Dakota, you were saying. You know, look to the east and then kind of off to the north and up.
 
 [03:04:16] Art Bell:  
 Yes.

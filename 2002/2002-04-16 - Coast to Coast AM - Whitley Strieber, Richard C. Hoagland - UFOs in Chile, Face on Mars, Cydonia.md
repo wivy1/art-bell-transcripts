@@ -707,16 +707,10 @@ Right.
 And there are other scientists who are recording reduced flow in ocean currents in both the Atlantic and the Pacific now, which is of course one of a big part of our scenario.
 
 [00:46:27] Art Bell:  
-The one in the Atlantic they reported has slowed by 40%.
-
-[00:46:33] Art Bell:  
-40%?
+The one in the Atlantic they reported has slowed by 40%. 40%?
 
 [00:46:34] Whitley Strieber:  
-40%.
-
-[00:46:34] Whitley Strieber:  
-Well, see that could lead to the superstorm scenario appearing sometime quite soon.
+40%. Well, see that could lead to the superstorm scenario appearing sometime quite soon.
 
 [00:46:40] Art Bell:  
 Uh huh.
@@ -740,7 +734,13 @@ But I wish there were, Art, to be honest with you, because it would mean then we
 Oh, look, I know that obviously our government is well aware there are major changes going on right now. Meteorologists say it. Everybody's saying it now. It's just a matter of where it's headed and what this really is, but I mean the fact that we're underway with the change, I think that one's we're over the threshold on that one. It's changing and everybody knows it. So wouldn't you think at the very highest levels, Whit, that there would be meetings about? Well, gee, what can we do?
 
 [00:48:22] Whitley Strieber:  
-I wish I thought that. I don't think you don't think such thing going on. I don't think at the highest levels there's even an awareness, even the slightest awareness.
+I wish I thought that. I don't think
+
+[00:48:26] Art Bell:  
+You don't think so?
+
+[00:48:26] Whitley Strieber:  
+There's any such thing going on. I don't think at the highest levels there's even an awareness, even the slightest awareness.
 
 [00:48:33] Art Bell:  
 Oh, that's really comforting, Whit.
@@ -1015,11 +1015,14 @@ All right, now just so you know, Richard, I'm in Nevada, right?
 [01:08:54] Richard C. Hoagland:  
 Yep. You can hear the background anyway. So I.
 
-[01:08:57] Richard C. Hoagland:  
+[01:08:57] Art Bell:  
 You hear all that?
 
+[01:08:58] Richard C. Hoagland:  
+Yep.
+
 [01:08:58] Art Bell:  
-Yep. That's 770.
+That's 770.
 
 [01:09:00] Richard C. Hoagland:  
 Amazing.
@@ -1376,7 +1379,7 @@ We're spending like between three and five months, and then they come home.
 Right.
 
 [01:34:58] Richard C. Hoagland:  
-The they receive about what you'd get by going into a doctor's office and getting an X-ray.
+They receive about what you'd get by going into a doctor's office and getting an X-ray.
 
 [01:35:03] Art Bell:  
 So then, if you were to get twice that, which is what is
@@ -2368,8 +2371,11 @@ Yes, of course. I ruined many of them. I, yes.
 [02:34:10] Richard C. Hoagland:  
 Well, they came after image orthicon, so that shows how old I am.
 
+[02:34:14] Art Bell:  
+Uh huh.
+
 [02:34:14] Richard C. Hoagland:  
-Uh huh. Okay, the middle image is the one you didn't like.
+Okay, the middle image is the one you didn't like.
 
 [02:34:17] Art Bell:  
 Yeah, and I still don't. I call it the cat box, and
@@ -3251,13 +3257,13 @@ Right?
 And it's got a camera with exquisite color capability.
 
 [03:19:35] Art Bell:  
-Why aren't we
+Why aren't we getting
 
 [03:19:35] Richard C. Hoagland:  
 Why aren't we getting color?
 
 [03:19:37] Art Bell:  
-Well,
+Well, why?
 
 [03:19:37] Richard C. Hoagland:  
 Because it's not time. There is an fierce internal war. I was told by my Bush sources that there is this war going on between JPL and Arizona State and Johnson and headquarters and Ames, and someone is trying to get everybody on the same page, and there are fierce internal turf battles over who's going to control the dialogue. And so what we're seeing is little efforts here and there, like this Cydonia image from the THEMIS camera, the same afternoon that O'Keefe makes his big speech on pioneering the future where NASA is going. So we have to read between the lines. Now, if we're right, if the roosters are the ones putting out this new data, so we can all look at it and basically come to the assessments that you have tonight, Art, that there's something there to go for, then the next data point in this political war is going to be an infrared image taken at night, because if we got an infrared image of the Cydonia region, these structures, these putative structures that we've spent so many years studying, are going to stand out like a sore thumb.
@@ -3583,8 +3589,11 @@ Hello, Art. I'm calling from Norway.
 [03:42:58] Art Bell:  
 Norway.
 
+[03:42:59] Richard C. Hoagland:  
+Wow.
+
 [03:42:59] Caller 8 (Frode):  
-Wow, Norway.
+Norway.
 
 [03:43:00] Art Bell:  
 Yes, sir.

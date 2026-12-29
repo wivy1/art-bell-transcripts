@@ -260,7 +260,13 @@ That's the rate at which they spin. And we think that at the very center, the ey
 Yes.
 
 [00:25:50] Michio Kaku:  
-We think that's where the wormhole may be. And there's some debate about how stable they are. Some physicists believe that they open up, but they're not stable, so you can't use them to go across space and time, like in Contact. Right. Others believe they can be stabilized. Okay. And physicists are inventing different mechanisms by which to stabilize these things so that a human may be able to fall right through these things in the same way that Alice went through the looking glass.
+We think that's where the wormhole may be. And there's some debate about how stable they are. Some physicists believe that they open up, but they're not stable, so you can't use them to go across space and time, like in Contact.
+
+[00:26:04] Art Bell:  
+Right.
+
+[00:26:05] Michio Kaku:  
+Others believe they can be stabilized. Okay. And physicists are inventing different mechanisms by which to stabilize these things so that a human may be able to fall right through these things in the same way that Alice went through the looking glass.
 
 [00:26:19] Art Bell:  
 Oh, wait a minute now! You're working on ways to stabilize wormholes within black holes, or to create actually a black hole with a wormhole.
@@ -800,7 +806,13 @@ Well, that's type zero.
 Yeah. Oh, that's us.
 
 [00:59:37] Michio Kaku:  
-We burn dead plants. Right. Coal and oil. A type one civilization is truly planetary. They control the weather. They have cities on the ocean. They control earthquakes. They get their energy, for example, from the center of the earth if they feel like. They are truly planetary,
+We burn dead plants.
+
+[00:59:38] Art Bell:  
+Right.
+
+[00:59:38] Michio Kaku:  
+Coal and oil. A type one civilization is truly planetary. They control the weather. They have cities on the ocean. They control earthquakes. They get their energy, for example, from the center of the earth if they feel like. They are truly planetary,
 
 [00:59:54] Art Bell:  
 And so they have harnessed the energy of their own planet.
@@ -950,7 +962,13 @@ Yes, every 50 or so years, physics is turned upside down and backwards. However,
 Right.
 
 [01:11:21] Michio Kaku:  
-So Newton built on Aristotle, and Einstein built on Newton, and now we string theorists who work in ten dimensional hyperspace. Right. We build on Einstein and the quantum theory to create a new theory. We don't destroy the previous theory. We simply gobble up and use that as a foundation, like a house for the next stage that we're building. And each stage assumes that the more energy you have, the more distortions of space you could create. You can make.
+So Newton built on Aristotle, and Einstein built on Newton, and now we string theorists who work in ten dimensional hyperspace.
+
+[01:11:31] Art Bell:  
+Right.
+
+[01:11:31] Michio Kaku:  
+We build on Einstein and the quantum theory to create a new theory. We don't destroy the previous theory. We simply gobble up and use that as a foundation, like a house for the next stage that we're building. And each stage assumes that the more energy you have, the more distortions of space you could create. You can make.
 
 [01:11:52] Art Bell:  
 I understand.

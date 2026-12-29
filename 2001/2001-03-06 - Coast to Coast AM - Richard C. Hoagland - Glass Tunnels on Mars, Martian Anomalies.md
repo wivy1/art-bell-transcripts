@@ -16,10 +16,10 @@ Forever.
 [00:04:36] Art Bell:  
 Probably forever. So anyway,
 
-[00:04:38] Richard C. Hoagland:  
+[00:04:41] Richard C. Hoagland:  
 It's probably 10 years.
 
-[00:04:42] Art Bell:  
+[00:04:43] Art Bell:  
 10, yeah, at least a decade, maybe over a decade. I don't know, long, long, long time. Anyway, did you get what I was doing there at the top of the hour with fine wine, Frankie, and all the rest of it? And you know, as you get older, it's true. How old are you now?
 
 [00:05:00] Richard C. Hoagland:  
@@ -775,7 +775,7 @@ Sure.
 And the thing that struck me and has struck other observers is, in his projected budget, the president has set aside something like $1 trillion for contingencies. Now, what would you think a manned mission to Mars would fall under?
 
 [00:40:57] Art Bell:  
-Well, I don't know. I guess that might be a connection. At a time when they're actually cutting funds for earthquake assistance.
+Well, I don't know if- I guess that might be a conne- At a time when they're actually cutting funds for earthquake assistance.
 
 [00:41:03] Richard C. Hoagland:  
 Yes, you notice in Seattle the whole FEMA program,

@@ -160,10 +160,10 @@ You don't?
 I will get. I get the beginnings of a cold, but I get over it within about two days. And with each year, they get less and less. And nowadays, I'll just get a scratchy throat, and then I'll be over it with no other symptoms.
 
 [00:30:37] Art Bell:  
-I have suspected that there were people like you out there. Yes,
+I have suspected that there were people like you out there.
 
 [00:30:41] Caller 2:  
-I don't think I'm immortal, but I do think I have an extended lifespan. I'm 42 years old, but people routinely will mistake me for late 20s. I've had several near drowning experiences.
+Yes. I don't think I'm immortal, but I do think I have an extended lifespan. I'm 42 years old, but people routinely will mistake me for late 20s. I've had several near drowning experiences.
 
 [00:30:56] Art Bell:  
 If you were to find that, in fact, you do have some form of immortality, and of course you're really virtually unbreakable, it's a kind of immortality. How would you feel about that? I mean, I guess really in most ways, right now it's good.
@@ -823,7 +823,13 @@ Well, if you get rid of the thing, you probably are immortal.
 Oh, well. Oh, I said. Well, my mama popped lots of blackheads. I used to. She used to chase me around the house, pop my blackheads.
 
 [01:00:57] Caller 10 (Alan):  
-Well, and once you get, if you'll notice,
+Well-
+
+[01:00:58] Art Bell:  
+And-
+
+[01:00:58] Caller 10 (Alan):  
+Once you get, if you'll notice,
 
 [01:01:00] Art Bell:  
 So but you probably got to get rid of every last little one, huh?
@@ -1909,13 +1915,13 @@ And then I'm I like I break free somehow. I'm not sure.
 Probably just mumbling something like Mama, Mama.
 
 [01:46:00] Caller 22:  
-And I scream, and I go like Mom, and then yeah,
+Yeah, and I scream, and I just go like Mom, and then-
 
 [01:46:02] Art Bell:  
-I knew it.
+Yeah, I knew it. Yep.
 
 [01:46:03] Caller 22:  
-Yeah, yeah. My mom comes rushing in, what, what, and all of a sudden it just she turns on the light, and this thing goes away. Well, it happens again a second time about three months later.
+Yeah. My mom comes rushing in, what, what, and all of a sudden it just she turns on the light, and this thing goes away. Well, it happens again a second time about three months later.
 
 [01:46:16] Art Bell:  
 Oh yes.
@@ -1924,13 +1930,13 @@ Oh yes.
 But it's a different dream this time. It's like a dream. I'm like watching TV, and there's like this weird sound thing going on or something. But anyway, so I wake up and it's the same thing, and this has happened to like my friend's dad before. This happened to a couple other people I know, and it's very strange because like you're wide awake but you can't move at all, and so
 
 [01:46:41] Art Bell:  
-Yeah, it's called being paralyzed, and it's a state you reach prior to leaving your body. In other words, you could have an OBE if you continued with that and let yourself roll into it and let the experience continue. And most people don't. I'm one of them. It's just too scary to let go of that much control. That's when you have an OBE. Again, I call your attention. I'm really puzzling on this story tonight. The story is U.S. planes rain dollars on Afghanistan. Not just dollars, but $100 bills, along with a picture of George Bush. Now, I was thinking, wouldn't there be a number of locations here in the United States that could use $100 bills falling in envelopes with pictures of our president or any other president? We have many of them on bills falling down upon people. A lot of areas of the country where that'd go over really well. But instead, we're doing it to taxpayers spent in Afghanistan. I don't know about that.
+Yeah, it's called being paralyzed, and it's a state you reach prior to leaving your body. In other words, you could have an OBE if you continued with that and let yourself roll into it and let the experience continue. And most people don't. I'm one of them. It's just too scary to let go of that much control. That's when you have an OBE. Again, I call your attention. I'm really puzzling on this story tonight. The story is U.S. planes rain dollars on Afghanistan. Not just dollars, but $100 bills, along with a picture of George Bush. Now, I was thinking, wouldn't there be a number of locations here in the United States that could use $100 bills falling in envelopes with pictures of our president or any other president? We have many of them on bills falling down upon people. A lot of areas of the country where that'd go over really well. But instead, we're doing it at taxpayer expense in Afghanistan. I don't know about that.
 
 [01:50:12] Art Bell:  
 $100 bills raining down on Afghanistan with pictures of our president. This is new U.S. policy. I'm telling you, sometimes we really are out of our minds. We'll be right back.
 
 [01:51:27] Art Bell:  
-I'm really going to have to think more about this. In recent weeks, U.S. aircraft have dropped leaflets over the same area depicting Ammar Omar as a dog held on a leash by Bin Laden, and a crude cartoon we dropped also showed Taliban leaders as pawns in the hands of Bin Laden, playing on a checkered chessboard map of Afghanistan, so we drop that kind of stuff. Who are the guys anyway who sit and decide exactly what we're going to drop on the in quotes enemy, and just who exactly decided to drop the $100 bills? I mean, literally, probably hundreds or thousands of $100 bills in envelopes with pictures of our president. That's taxpayer money we're dropping, southern Afghanistan. There, I you know I watch the news. I've watched it for years, and I guess I'm to the point now where nothing, absolutely, well, almost nothing, will amaze me. West of the Rockies, you're on the air. Good morning.
+I'm really going to have to think more about this. In recent weeks, U.S. aircraft have dropped leaflets over the same area depicting Mullah Omar as a dog held on a leash by Bin Laden, and a crude cartoon we dropped also showed Taliban leaders as pawns in the hands of Bin Laden, playing on a checkered chessboard map of Afghanistan, so we drop that kind of stuff. Who are the guys anyway who sit and decide exactly what we're going to drop on the in quotes enemy, and just who exactly decided to drop the $100 bills? I mean, literally, probably hundreds or thousands of $100 bills in envelopes with pictures of our president. That's taxpayer money we're dropping, southern Afghanistan. There, I you know I watch the news. I've watched it for years, and I guess I'm to the point now where nothing, absolutely, well, almost nothing, will amaze me. West of the Rockies, you're on the air. Good morning.
 
 [01:52:30] Caller 23:  
 Good morning. Hi, Art.
@@ -2311,16 +2317,34 @@ And when you have the gift, you now that I'm older, and I've had some very bad p
 Yes,
 
 [02:16:49] Caller 27 (John):  
-And not put it to the test. I became bridge painter to just for the thrill of it,
+And not put it to the test. I became bridge painter to-
+
+[02:16:55] Art Bell:  
+You be-
+
+[02:16:55] Caller 27 (John):  
+Just for the thrill of it,
 
 [02:16:58] Art Bell:  
 Just for the fun of it,
 
 [02:16:59] Caller 27 (John):  
-For the fun of it, really, thrill seeking. You know, and I've seen a couple guys fall, and you know,
+For the fun of it.
 
-[02:17:06] Art Bell:  
-I think I get the picture. Yeah, I'm glad that you, with age, have begun to acquire some little bit of wisdom and have stopped taking such chances. Why, you know, I well, yes, I did do that. My thing, of course, was flying, and I always wanted to fly, and so I went hang gliding, and promptly proved to myself that there's nothing immortal or even semi-immortal about me. I promptly broke, had a compound fracture about 2 inches above the elbow. Trust me, that's a bad place to get a compound fracture. A couple inches above the elbow, very bad. West of the Rockies, you're on the air. Hello.
+[02:17:00] Art Bell:  
+Really?
+
+[02:17:01] Caller 27 (John):  
+For the thrill seeking. You know, and I've seen a couple guys fall, and you know,
+
+[02:17:09] Art Bell:  
+I think I get the picture.
+
+[02:17:11] Caller 27 (John):  
+Yeah.
+
+[02:17:11] Art Bell:  
+I'm glad that you, with age, have begun to acquire some little bit of wisdom and have stopped taking such chances. Why, you know, I well, yes, I did do that. My thing, of course, was flying, and I always wanted to fly, and so I went hang gliding, and promptly proved to myself that there's nothing immortal or even semi-immortal about me. I promptly broke, had a compound fracture about 2 inches above the elbow. Trust me, that's a bad place to get a compound fracture. A couple inches above the elbow, very bad. West of the Rockies, you're on the air. Hello.
 
 [02:17:48] Caller 28:  
 Hello.

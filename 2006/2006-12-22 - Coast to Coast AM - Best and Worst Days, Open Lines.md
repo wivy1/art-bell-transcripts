@@ -165,10 +165,13 @@ Yeah, but that's not even the worst part. That's not even the worst part.
 Maybe she was just trying to get you a raise.
 
 [00:28:38] Caller 3 (Robert):  
-Yeah, right. I could go somewhere that I'm not going to touch that one.
+Yeah, right. I could go somewhere there. I'm not going to touch that one.
 
 [00:28:43] Art Bell:  
-Yeah, don't. I'm not going to touch that one.
+Yeah, don't.
+
+[00:28:45] Caller 3 (Robert):  
+I'm not going to touch that one.
 
 [00:28:50] Art Bell:  
 So that was that, right?
@@ -898,10 +901,16 @@ And I, I had, I, I when I have a bad day, it just seems like several things happ
 Inevitably.
 
 [01:46:19] Caller 18 (Rick):  
-And
+And I've had several of them.
 
 [01:46:19] Art Bell:  
-Inevitably, in fact, that's the very nature of a bad day. It's going to be bad. A lot of bad things are going to happen. Not necessarily just one.
+Inevitably, in fact, that's the very nature of a bad day.
+
+[01:46:22] Caller 18 (Rick):  
+Yeah.
+
+[01:46:22] Art Bell:  
+It's going to be bad. A lot of bad things are going to happen. Not necessarily just one.
 
 [01:46:27] Caller 18 (Rick):  
 But this happened to me when I was still in radio, and it's kind of amusing, and it's amusing now. So it's kind of along the same line as what happened to the previous caller there. I was laughing; that was pretty good, I have to say. But anyway, I at the time I was living in Atchison, Atchison, Kansas, and I worked in Saint Joseph, Missouri, radio, which is 22 miles away. And I woke up, and I had this horrible pain in my neck, and my left-hand side was I don't know almost kind of numb, so it was pinching a nerve. Anyway, it took me a while to get up out of bed, and I finally got up, and I got on the phone, and I was trying to find a chiropractor or figure out what was wrong. So anyway, I found one in St. Joe, and I was in so much pain I had to wrap a towel around my neck to kind of support my head because it hurt so bad. Anyway, I got out to the car, drove all the way to St. Joe, went to a chiropractor, got my neck snapped back into place. He put gave me a little neck brace to hold it there. They gave you this massage with kind of an electro shock thing that tenses the muscles up to hold it into place. So anyway, I get this done, and I have a radio shift in the afternoon. So I was thinking, well, you know, I'll just get doctored up and I'll still go do my shift because I love radio. So anyway, I get all of that done, and on my way back, there's a small town you pass through on the way back to Atchison. I saw a deer running from the side of the road, so I slowed down almost to a stop. The deer still hit the side of the car anyway, ran right into the car. The head of the deer came through the window, hit me in my face.

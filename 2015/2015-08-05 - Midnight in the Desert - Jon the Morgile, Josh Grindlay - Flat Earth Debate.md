@@ -250,7 +250,16 @@ You're not, of course, you're not seeing the curvature of the earth. You're seei
 With all due respect, Doctor, I think it's high time that you apply some rational skepticism towards the model.
 
 [00:18:52] Josh Grindlay:  
-No, no, no, no. I'm perfectly rational. That's what science is all about. All right, sir. If you go back to the ocean, you and the mast disappearing last. You have precisely what we're talking about. Has nothing to do with perspective.
+No, no, no, no. I'm perfectly rational. That's what science is all about.
+
+[00:18:55] Art Bell:  
+All right.
+
+[00:18:55] Jon the Morgile:  
+Sir, if you-
+
+[00:18:55] Josh Grindlay:  
+If you go back to the ocean, you and the mast disappearing last. You have precisely what we're talking about. Has nothing to do with perspective.
 
 [00:19:03] Jon the Morgile:  
 You're actually, if you look at the videos, there's video evidence. There's plenty of it. You're wrong. That's a wives' tale. That's not what happens.
@@ -1334,16 +1343,28 @@ Jon, Polaris just happens to be lined up on our North Pole. You just so you just
 No, what you're talking about has to do with nothing to do with reality, sir.
 
 [01:11:12] Josh Grindlay:  
-Oh, I see. Well, it's just because you are living in a you're back in the age of.
+Oh, I see. Well, it's just because you are living in a you're back in the age of-
 
 [01:11:20] Jon the Morgile:  
-There's no way. There's no way that 4,000 years ago our Polaris could maintain any alignment with our
+There's no way.
+
+[01:11:20] Josh Grindlay:  
+Ptolemy.
+
+[01:11:21] Jon the Morgile:  
+There's no way that four-
+
+[01:11:22] Josh Grindlay:  
+Thousand years ago.
+
+[01:11:23] Jon the Morgile:  
+Our Polaris could maintain any alignment with our
 
 [01:11:25] Josh Grindlay:  
 Yes there is Jon
 
 [01:11:27] Jon the Morgile:  
-North Pole.
+North Pole. No, sir.
 
 [01:11:27] Josh Grindlay:  
 It's all something that is very simple physics. I guess I just can't say it to you because you've obviously never taken any basic science.
@@ -1945,7 +1966,13 @@ All right, thank you, thank you very much. And call me over there, and we'll tal
 Yes, sir.
 
 [01:54:45] Art Bell:  
-Okay, we'll hold while you turn off your radio. Thank you. And you're rustling around too. Hold good and still for me.
+Okay, we'll hold while you turn off your radio.
+
+[01:54:49] Caller 7 (Chris):  
+Thank you.
+
+[01:54:51] Art Bell:  
+And you're rustling around too. Hold good and still for me.
 
 [01:54:56] Caller 7 (Chris):  
 Hello, Art.

@@ -323,10 +323,10 @@ Mm-hmm. That will get my attention too. Now this discipline, remote viewing, was
 I started out that way.
 
 [00:51:40] Art Bell:  
-I was told you know
+I was told you're-
 
-[00:51:42] Ingo Swann:  
-I as Doctor Puthoff and I and others discovered, what could be trained and what should be trained, I got trained too. He was my trainer. So I'm a hybrid, a mixture of natural and trained.
+[00:51:41] Ingo Swann:  
+But you know, I, as Doctor Puthoff and I and others discovered, what could be trained and what should be trained, I got trained too. He was my trainer. So I'm a hybrid, a mixture of natural and trained.
 
 [00:52:00] Art Bell:  
 Do the two of you agree on the following? I know there's some controversy about this. Does an exceptional natural psychic like Ingo Swann make a better remote viewing candidate or a better person to be trained for remote viewing, or one that perhaps is not as good?
@@ -1235,10 +1235,16 @@ All right, now let's take a real species leap here for a moment. There have been
 Yeah, this
 
 [02:17:33] Ingo Swann:  
-For dogs are telepathic. Come on. In fact, dogs are telepathic.
+For dogs are telepathic. Come on.
 
-[02:17:39] Paul H. Smith:  
-I mean, you know, Ingo had mentioned Rupert Sheldrake, and in fact, this particular instance got notoriety from Rupert Sheldrake and a book he's written about animals that tend to know things that they really oughtn't to know, at least according to our current models. The dog, you know, would know when the owner is coming, even though it was out of, as you described, out of sync with the normal schedule and all that. And this is an interesting thing in terms of your 9/11 chart showing conscious focusing on this event that's about to happen. And it ties in this way. There are, of course, lots of stories and accounts of animals that seem to know when earthquakes are coming and things like that.
+[02:17:38] Paul H. Smith:  
+In fact-
+
+[02:17:38] Ingo Swann:  
+The dogs are telepathic. I mean-
+
+[02:17:40] Paul H. Smith:  
+You know, Ingo had mentioned Rupert Sheldrake, and in fact, this particular instance got notoriety from Rupert Sheldrake and a book he's written about animals that tend to know things that they really oughtn't to know, at least according to our current models. The dog, you know, would know when the owner is coming, even though it was out of, as you described, out of sync with the normal schedule and all that. And this is an interesting thing in terms of your 9/11 chart showing conscious focusing on this event that's about to happen. And it ties in this way. There are, of course, lots of stories and accounts of animals that seem to know when earthquakes are coming and things like that.
 
 [02:18:25] Art Bell:  
 Oh, yes.
@@ -1289,7 +1295,7 @@ There's nothing that's naturally dangerous along these lines. The only thing tha
 All right, that's one answer about machines. Now, what about genetics? We've unravelled the human genome. The next logical
 
 [02:23:06] Ingo Swann:  
-Completely yet.
+Not completely yet.
 
 [02:23:07] Art Bell:  
 Well, perhaps not completely, but close. And the next logical step is the beginning of the manipulation of the human genome.
@@ -1373,10 +1379,16 @@ Well, somebody's welcome to. I've not ever been able to do it myself, which is i
 I'm not sure anybody could bend a fork far enough for the Amazing Randi.
 
 [02:30:15] Paul H. Smith:  
-Well, I think you're probably right there. You know, there's more going on there than just evidence, you know,
+Well, I think you're probably right there. You know, there's more going on there than just evidence, you know, so-
 
 [02:30:21] Art Bell:  
-So yes. Yeah. By the way, Kreskin, you know this fellow Kreskin, has made this interesting prediction that there will be a sighting in the Nevada desert witnessed by hundreds or thousands of people of the you know the biggest UFO sighting ever in history or something. I believe it's in July. In fact, I'm going to have Kreskin on talk about this, but he's so sure of what he's saying that he's putting up $50,000 if it doesn't happen. Either one of you hear about that?
+Yes.
+
+[02:30:22] Paul H. Smith:  
+Yeah.
+
+[02:30:23] Art Bell:  
+By the way, Kreskin, you know this fellow Kreskin, has made this interesting prediction that there will be a sighting in the Nevada desert witnessed by hundreds or thousands of people of the you know the biggest UFO sighting ever in history or something. I believe it's in July. In fact, I'm going to have Kreskin on talk about this, but he's so sure of what he's saying that he's putting up $50,000 if it doesn't happen. Either one of you hear about that?
 
 [02:30:53] Ingo Swann:  
 Well, first I've heard of it. He was just here at the birthday party for Alex Imich in March. By the way, Doctor Imich was his ninety-ninth birthday, and he looked great. And Kreskin came as one of his guests. I can't bend forks either.

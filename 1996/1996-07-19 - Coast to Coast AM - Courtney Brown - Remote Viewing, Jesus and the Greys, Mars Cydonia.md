@@ -115,10 +115,22 @@ Oh yeah, because it's a very important. We found out that it was a very importan
 Holy mackerel!
 
 [00:16:40] Courtney Brown:  
-And that there was in fact a subspace and physical dimensional war, and that the sides did in fact have to take a take take sides, and they did in fact.
+And that there was in fact a subspace and physical dimensional war, and that the sides did in fact have to take a take take sides.
+
+[00:16:50] Art Bell:  
+Wait, wait.
+
+[00:16:50] Courtney Brown:  
+And they did in fact, you know, the-
 
 [00:16:51] Art Bell:  
-Doctor, go ahead, Doctor Wade. Boy, this is getting heavy fast. Let me stop you again just for a second so that I understand and the audience understands. A practiced professional remote viewer, how does he do it? Do you, in other words, go into a trance state? Hear my whole question, and then I would like to know, and the audience I'm sure wants to know, is it like, are you looking through somebody else's eyes? Are you physically and having an out-of-body experience and looking at it with your own eyes, as though you would stand up in the room? Or in other words, I want to know how you see, and what it is that you see.
+Doctor, Doctor-
+
+[00:16:51] Courtney Brown:  
+Go ahead.
+
+[00:16:52] Art Bell:  
+Doctor, wait. Boy, this is getting heavy fast. Let me stop you again just for a second so that I understand and the audience understands. A practiced professional remote viewer, how does he do it? Do you, in other words, go into a trance state? Hear my whole question, and then I would like to know, and the audience I'm sure wants to know, is it like, are you looking through somebody else's eyes? Are you physically and having an out-of-body experience and looking at it with your own eyes, as though you would stand up in the room? Or in other words, I want to know how you see, and what it is that you see.
 
 [00:17:34] Courtney Brown:  
 Okay, what these procedures are very simply, when you're sitting down, you're sitting down at your own desk, and the procedures for a remote viewing session, just the mechanical procedures themselves, take about an hour. There's prep time of about half an hour. There's a lot. There's some analysis and other things that are done afterwards. The total thing takes about three hours from start to finish before you're out of there. But the actual procedures themselves take about an hour. Now, the remote viewing itself, what it is, is the following. The best way I can tell you what the experience is like when someone is remote viewing during that hour of intensive orientation. It's not an out-of-body experience. That's something different. It is not a trance experience either. What it is is a shifting of awareness, a shifting of perception.

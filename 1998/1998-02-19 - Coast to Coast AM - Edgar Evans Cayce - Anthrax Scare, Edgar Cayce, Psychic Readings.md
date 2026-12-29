@@ -388,10 +388,16 @@ Well, what happened, Art? Normally, he would give one or two readings a day. Tha
 He was. I'm sorry. How old was he at his death?
 
 [00:36:10] Edgar Evans Cayce:  
-67\.
+67, I believe.
 
 [00:36:11] Art Bell:  
-67\. That's actually fairly long lived for those times. Right. Not a bad age. What is your current age, sir?
+67\. That's actually fairly long lived for those times.
+
+[00:36:17] Edgar Evans Cayce:  
+Right.
+
+[00:36:17] Art Bell:  
+Not a bad age. What is your current age, sir?
 
 [00:36:20] Edgar Evans Cayce:  
 I had my 80th birthday last week.
@@ -640,7 +646,10 @@ East Coast, near Washington.
 Washington, D.C. All right. By the way, there, Mr. Cayce, there is a website. Is that correct?
 
 [00:57:17] Edgar Evans Cayce:  
-I believe is. I don't have the email address of it now.
+I believe there is. I don't have the email address of it now.
+
+[00:57:19] Caller 2:  
+I got it for you.
 
 [00:57:21] Art Bell:  
 Okay. Well, I think my caller does. Caller?
@@ -799,7 +808,13 @@ I did. I surely did.
 Well, I hope you get the chance to read it sometime and enjoy it. And I've enjoyed being on your program. Thank you for having me.
 
 [01:04:07] Art Bell:  
-Good night, Mr. Cayce. Good night. That's Edgar E. Cayce. From the High Desert, this is Coast to Coast AM.
+Good night, Mr. Cayce.
+
+[01:04:08] Edgar Evans Cayce:  
+Good night.
+
+[01:04:09] Art Bell:  
+That's Edgar E. Cayce. From the High Desert, this is Coast to Coast AM.
 
 [04:59:42] Art Bell:  
 I am married to a brown-skinned Asian woman. What does that make me?

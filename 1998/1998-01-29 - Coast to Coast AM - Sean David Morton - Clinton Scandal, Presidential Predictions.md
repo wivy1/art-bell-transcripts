@@ -418,7 +418,13 @@ But it was not. It was not presented to the public that way in the previews.
 Well, as a matter of fact, they said during the program conclusively that this is real eight-millimeter footage.
 
 [00:40:43] Sean David Morton:  
-Yes. Over and over and over. Over and over and over again. That's right. And they said, "Here's our special effects expert." And at the same time, they then and I had a conversation with Derrel Sims. I called Derrel and said, "You know, did you see the video? You know, how why are you involved in this?" And I said, "Don't you realize that you're you know your credibility is probably just being blown out of the water because Derrel's one of the best people around as far as not only the working with abductees and the abduction scenario, but also working with people like Dr. Leo Sprinkle to actually remove implants from people.
+Yes. Over and over and over.
+
+[00:40:45] Art Bell:  
+Over and over and over again. That's right.
+
+[00:40:47] Sean David Morton:  
+And they said, "Here's our special effects expert." And at the same time, they then and I had a conversation with Derrel Sims. I called Derrel and said, "You know, did you see the video? You know, how why are you involved in this?" And I said, "Don't you realize that you're you know your credibility is probably just being blown out of the water because Derrel's one of the best people around as far as not only the working with abductees and the abduction scenario, but also working with people like Dr. Leo Sprinkle to actually remove implants from people.
 
 [00:41:20] Art Bell:  
 Sure.
@@ -1248,10 +1254,10 @@ John, who I've not heard from in so long.
 Yeah, he's been wow.
 
 [02:02:36] Art Bell:  
-He's getting active again,
+He's getting active again, and you-
 
 [02:02:37] Sean David Morton:  
-And oh, that's great.
+Oh, that's great.
 
 [02:02:38] Art Bell:  
 You know what he said? He said, "He said, Art, I talked to Bob Lazar, and I pointed all these things out on the moon that I'm seeing that I've documented, and Lazar said, 'Look, if there's stuff up there on the moon, the stuff you show you've got there, I'll kill myself.' And he wrote that down on piece of paper. Lazar did, and then he went and did research, and he found a whole bunch of stuff on the moon. Came back to John. Said, "Look, look what I've got." Of course, John said, "Well, then you've got to kill yourself." And Lazar said, "No, that's the stuff you found on the moon. This is the stuff I found on the moon."

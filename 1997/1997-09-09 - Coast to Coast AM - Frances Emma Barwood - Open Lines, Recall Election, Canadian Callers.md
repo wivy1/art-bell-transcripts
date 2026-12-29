@@ -479,10 +479,22 @@ But you know, there's one thing, and maybe some of your guests could call and sh
 Okay.
 
 [00:40:20] Caller 7 (Bill):  
-And this is what it is, is the word conformity, and Heaven's Gate comes to mind. All the people, we saw them on television. They all had kind of a mindless, a blank stare on their
+And this is what it is, is the word conformity, and Heaven's Gate comes to mind. All the people, we saw them on television. They all had kind of a mindless, a blank stare on their face.
 
 [00:40:36] Art Bell:  
-No, they no, no, no, no, no, they didn't. No, sir, they didn't. No, they did not. Well, I mean, look, I would like to say you're right, and that accounts for what they did. But you're not right. These people, no matter what else you say, they were happy. They were settled in their mind about what they were doing. They seemed very bright. Thank you. Every indication is they were very intelligent. They certainly are articulate. I've interviewed a number of one of the survivors, and I may interview another. He wants to get on the program. But the fact of the matter is, they. I found them to be articulate, bright, not typically what you would think of as Sort of black-eyed cult type people. No, I can't agree with that at all. All right, we've got a break. It's coming up toward the top of the hour, and we will continue with nothing but open lines. It's all yours tonight. I'm Art Bell. I'm yours tonight as well. This is Coast to Coast.
+No, they didn't. No, no, no, nope, nope, they didn't.
+
+[00:40:38] Caller 7 (Bill):  
+Well, they- They even looked alike.
+
+[00:40:40] Art Bell:  
+No, sir, they did- No, they did not.
+
+[00:40:42] Caller 7 (Bill):  
+Well, they-
+
+[00:40:42] Art Bell:  
+No, I mean, look, I would like to say you're right, and that accounts for what they did. But you're not right. These people, no matter what else you say, they were happy. They were settled in their mind about what they were doing. They seemed very bright. Thank you. Every indication is they were very intelligent. They certainly are articulate. I've interviewed a number of one of the survivors, and I may interview another. He wants to get on the program. But the fact of the matter is, they. I found them to be articulate, bright, not typically what you would think of as Sort of black-eyed cult type people. No, I can't agree with that at all. All right, we've got a break. It's coming up toward the top of the hour, and we will continue with nothing but open lines. It's all yours tonight. I'm Art Bell. I'm yours tonight as well. This is Coast to Coast.
 
 [00:43:36] Art Bell:  
 Good morning. Well, ask and ye shall receive. Guess who I've got on the telephone? Frances Emma Barwood in Phoenix. Frances, welcome.
@@ -995,7 +1007,13 @@ Yeah, I wish you would convey it to the people for me.
 Well,
 
 [01:12:07] Caller 12:  
-It sure would be nice, and it that's her wish, okay? Well, it's all in her words and none of my words.
+It sure would be nice, and that's her wish, okay?
+
+[01:12:11] Art Bell:  
+Well,
+
+[01:12:12] Caller 12:  
+It's all in her words and none of my words.
 
 [01:12:15] Art Bell:  
 Well, it just came to you, huh?
@@ -1346,7 +1364,7 @@ All right.
 It does all kinds of things for you, and you can look this up in herb books if you get a chance to go to your local health food store.
 
 [01:41:00] Art Bell:  
-All right. Thank you very much. Something for cancer and HIV. Well, that makes sense. I mean, anything that would your immune system, whether it was cancer, HIV, or anything else. Anything that would boost your immune system would obviously assist you in fighting either one of those.
+All right. Thank you very much. Something for cancer and HIV. Well, that makes sense. I mean, anything that would boost your immune system, whether it was cancer, HIV, or anything else. Anything that would boost your immune system would obviously assist you in fighting either one of those.
 
 [01:41:21] Art Bell:  
 East of the Rockies, you're on the air. Good morning. Well, he hung up. That was silly. After all that trouble. First-time caller line, you're on the air. Hi.
@@ -3923,13 +3941,13 @@ Yeah. Mass constipation.
 Yes.
 
 [03:11:52] Art Bell:  
-Brilliant, sir. We'll try to get you one as soon as possible. I think I spend too much time alone here.
+Brilliant, sir. We'll try to get you one as soon as possible.
+
+[03:11:56] Caller 42:  
+I think I spend too much time alone here.
 
 [03:11:58] Art Bell:  
-You think so too?
-
-[03:11:59] Art Bell:  
-Thank you. Yeah, we were with Baywatch the whole time, the whole Baywatch crew, and I won't. I won't give away the plot, but it was a big one. This was like a massive Baywatch special. I don't know, one or two hours or something. There were plenty of photo ops, believe me. West of the Rockies. You're on the air. Hello.
+You know, I think so too. Thank you. Yeah, we were with Baywatch the whole time, the whole Baywatch crew, and I won't. I won't give away the plot, but it was a big one. This was like a massive Baywatch special. I don't know, one or two hours or something. There were plenty of photo ops, believe me. West of the Rockies. You're on the air. Hello.
 
 [03:12:24] Caller 43 (Steve):  
 Hey, Art, how you doing? It's Steve.

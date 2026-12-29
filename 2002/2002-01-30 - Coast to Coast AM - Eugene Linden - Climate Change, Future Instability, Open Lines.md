@@ -554,13 +554,13 @@ You are now.
 Did I ask you? Did you hear me ask if Mel was concerned about whether or not he was given an implant?
 
 [00:35:26] Art Bell:  
-No, but what? Well, Mel didn't express any concern.
+No, but what? Well, Mel didn't express any concern
 
 [00:35:32] Caller 8:  
 Well, I listened,
 
-[00:35:34] Art Bell:  
-But you never know.
+[00:35:33] Art Bell:  
+about an implant, but you never know.
 
 [00:35:35] Caller 8:  
 I listened to the show last night, and I would, you know, it would. I mean, I'm not giving free advice because-

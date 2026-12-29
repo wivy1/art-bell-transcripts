@@ -231,7 +231,7 @@ And I did strange little things like playing marbles with seeds in little holes.
 Yeah. Anyway, you're you were tortured during that time.
 
 [00:29:02] Greg Williams:  
-Yeah. Yeah.
+Yeah. Yeah, um, after -
 
 [00:29:03] Art Bell:  
 In what way?
@@ -264,7 +264,7 @@ They beheaded your friend?
 Yeah. Well, after that, yeah. After that, when they couldn't get anything out of me, then they brought my friend up, who I hadn't seen in 11 days, and they brought him in front of me and just immediately lopped his head off right in front of me. And you know, obviously, it did have an effect on me. It scared the crap out of me. And
 
 [00:31:27] Art Bell:  
-I-I'm sure they chopped his head off.
+I'm sure. They chopped his head off?
 
 [00:31:29] Greg Williams:  
 Yeah. Yeah. Well, in the book, I made it sound like it was a clean, swift chop, and his head went rolling.
@@ -483,7 +483,7 @@ Could be, could very well be.
 How many animals like that?
 
 [00:50:14] Caller 1 (Kate):  
-My story is 18. I'm sure there's more than that.
+My story is 18. I'm sure there's more than that. I'm sure there's -
 
 [00:50:18] Art Bell:  
 18 animals in the area.
@@ -2352,7 +2352,7 @@ I don't believe it.
 Of all people don't believe it?
 
 [02:28:30] J.C.:  
-I do believe people do this. I do believe people do this, and I'm going to tell you what I believe also. I believe that you and your friends that are making deals with the devils, such as the activist judges that are throwing out the cases against pornographers, that we're trying to destroy, that are trying to destroy America. Those people all have made deals with the devil because the pornography industry. There is not enough people out there in this great nation of ours that want to consume this kind of product to even have an industry -
+You know what? I do believe people do this. I do believe people do this, and I'm going to tell you what I believe also. I believe that you and your friends that are making deals with the devils, such as the activist judges that are throwing out the cases against pornographers, that we're trying to destroy, that are trying to destroy America. Those people all have made deals with the devil because the pornography industry. There is not enough people out there in this great nation of ours that want to consume this kind of product to even have an industry -
 
 [02:28:59] Art Bell:  
 To have. How can you believe that judges have made deals with the devil? Why don't you instead believe that these judges have simply looked at the Constitution and the Bill of Rights -

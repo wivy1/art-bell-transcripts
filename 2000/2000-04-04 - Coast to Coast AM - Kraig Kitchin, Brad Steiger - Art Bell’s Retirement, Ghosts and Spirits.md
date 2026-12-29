@@ -479,10 +479,16 @@ Well, there again, it's I try to make it as general as possible, Art. Ghost, spi
 But not the spirit itself, the conscious remaining spirit or soul of that person.
 
 [00:39:43] Brad Steiger:  
-No, I don't think so because in the what I call a ghost, the entity repeats a physical act over and over again, like a strip of film. That's why I make that comparison.
+No, I don't think so because in the what I call a ghost, the entity repeats a physical act over and over again, like a strip of film. That's why I make that comparison. And...
 
 [00:39:56] Art Bell:  
-Okay, delineate then between that for me and what is called up when one uses a Ouija board. Well, I mean, what because we the Ouija board seems to, it seems to have a definite consciousness and purpose behind what it says.
+Okay, delineate then between that for me and what is called up when one uses a Ouija board.
+
+[00:40:03] Brad Steiger:  
+Well...
+
+[00:40:04] Art Bell:  
+I mean, what... because we... the Ouija board seems to, it seems to have a definite consciousness and purpose behind what it says.
 
 [00:40:18] Brad Steiger:  
 The Ouija board again. I generally launch into a little polemic at this point. If you feel, and I'm using the ubiquitous "you" here, if you feel that you have the proper discipline and training, and you've studied, a Ouija board can be of use. But I definitely am against it with teenage girls at slumber parties, doing it on Friday night type of thing. I've been called in far too often by parents to work with hysterical young women. At one time, a group of college girls came to see me in my office. They had been playing with a Ouija board. Now they had again an intelligence that was giving them all sorts of data. But it so often then we have so many what I call astral masqueraders out there, and you find that too often it ends up with obscenity. It ends up with outright filth. It ends up with having them do ridiculous and suggestive things. So you have to be very, very careful using a Ouija board. It is not. I'm just amazed that it's sold in catalogs as a game for children, like a Monopoly board. You know.

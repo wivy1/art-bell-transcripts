@@ -1646,7 +1646,7 @@ Hi, Art. It's an honor. I'm calling from Michigan.
 Yes, ma'am. Glad to have you.
 
 [01:42:21] Caller 3:  
-My question to Phillip is: During your time with them, did I have two questions exactly? Did they ever mention anything about a dimensional shift or a consciousness shift? Since they believe or they can prove the soul, you know, we've heard about this veil over our memory. So, did they mention anything to you about a dimensional shift for the for humans or anything like that?
+My question to Phillip is: During your time with them, did- I have two questions exactly. Did they ever mention anything about a dimensional shift or a consciousness shift? Since they believe or they can prove the soul, you know, we've heard about this veil over our memory. So, did they mention anything to you about a dimensional shift for the for humans or anything like that?
 
 [01:42:44] Phillip H. Krapf:  
 No, and I don't even understand the concept, quite frankly. No, they never mentioned anything like that.
@@ -1772,13 +1772,19 @@ I'm all right, sir. Where are you?
 I'm in Menlo Park.
 
 [01:51:21] Art Bell:  
-All right. California.
+All right.
 
 [01:51:22] Caller 5:  
-Right. I just wanted to say, Mr. Krapf, I admire your courage to speak about your experience.
+California.
 
-[01:51:30] Art Bell:  
-So do I.
+[01:51:22] Art Bell:  
+Right.
+
+[01:51:23] Caller 5:  
+I just wanted to say, Mr. Krapf, I admire your courage to speak about your experience.
+
+[01:51:29] Art Bell:  
+So do I. So do I.
 
 [01:51:30] Caller 5:  
 I primarily was wondering, do they have affairs too, like our president?
@@ -1925,16 +1931,16 @@ Yes, children.
 I did. I personally did not see any children. But there were well over 32,000 people aboard, and I came in contact with a handful.
 
 [01:55:34] Caller 8:  
-Second question, and I also have a comment or question for you, Art. Second question, Phillip. What did they describe as the undesirables you mentioned a second ago about certain power bases around the globe? Specifically, a couple names that I've mentioned to Art before on a previous call. I don't.
+Second question, and I also have a comment or question for you, Art. Second question, Phillip. What did they describe as the undesirables you mentioned a second ago about certain power bases around the globe? Specifically, a couple names that I've mentioned to Art before on a previous call.
 
 [01:56:04] Art Bell:  
-He wouldn't have heard that. So,
+I don't- He wouldn't have heard that. So,
 
 [01:56:06] Caller 8:  
-Okay, there are two. I don't know.
+Okay, there are two. I don't know if I'm-
 
 [01:56:11] Art Bell:  
-Look, we're almost out of time, so you're just going to have to change it.
+Look, we're almost out of time, so you're just going to have to cut to the chase here.
 
 [01:56:13] Caller 8:  
 Okay, there are two power bases: Pembroke and Lone Star. Did they mention anything? Pembroke is planetary. Lone Star is United States. Did they mention anything about that?

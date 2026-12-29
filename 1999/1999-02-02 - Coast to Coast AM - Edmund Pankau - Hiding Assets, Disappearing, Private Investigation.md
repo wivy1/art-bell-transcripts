@@ -1902,10 +1902,10 @@ Right?
 I don't know how the hell they do it, but I've been urged a million times to do it, and I just can't bring myself to do it. And that's no great self horn blowing on my part. I just can't bring myself to do it. I mean, I live here, I enjoy what I have here, and I frankly don't mind, even though I cringe, and it kills me to pay taxes, and I pay a bunch. I can't bring myself to do that kind of thing, but a lot of people do it, and it seems to me. Tell me if I'm wrong, but we talked about this briefly before the program, the other day, at the end of the day, at the end of the line, if you're going to put your money offshore, you're putting your money in somebody else's hand, and you have
 
 [01:40:40] Edmund Pankau:  
-Necessarily
+Not necessarily.
 
 [01:40:41] Art Bell:  
-No.
+No?
 
 [01:40:42] Edmund Pankau:  
 Oh no. First off, it's not illegal for you to have a foreign bank account.
@@ -3080,10 +3080,13 @@ Yeah, we have a lot of lumps out here like that. You can see them as you drive a
 Well, he was down southwest, so
 
 [02:31:00] Art Bell:  
-Outside of Las Vegas,
+Uh-huh. Outside of Las Vegas.
 
 [02:31:01] Caller 24 (Greg):  
-I heard lumps in the desert.
+Last time I, I heard.
+
+[02:31:02] Art Bell:  
+Lumps in the desert.
 
 [02:31:04] Art Bell:  
 All right, thank you very much, caller. Listen, Ed, I've got one more hour, and this is so totally, utterly fascinating. You are welcome to it. I know you have to be in court later today, but if you're good for another hour, I am too.
@@ -3873,7 +3876,19 @@ Well, there I'd have to disagree with you because even the credit the government
 Okay, so and then okay, second question. I see just ads in classified papers and the weeklies and stuff about getting a second social security number and that kind of thing. So how valid is that?
 
 [03:04:45] Edmund Pankau:  
-It's not valid. It's kind of a scam. What they do is they give you a tax ID number, and anybody that runs that can tell immediately it's not a social security number.
+It's not valid.
+
+[03:04:47] Caller 32:  
+It's kind of a scam then, maybe?
+
+[03:04:47] Edmund Pankau:  
+What they do is they give you a tax ID number,
+
+[03:04:51] Caller 32:  
+Mm-hmm.
+
+[03:04:51] Edmund Pankau:  
+And, and anybody that runs that can tell immediately it's not a social security number.
 
 [03:04:58] Caller 32:  
 Okay.
@@ -3971,17 +3986,17 @@ The question was this: Now that we're in the age of the internet, can the intern
 [03:08:25] Edmund Pankau:  
 Well, they can be traced. Private investigators can't just wander into them. But there was a strange individual that was sending our good president email bombs. They sent him the encyclopedia every morning in his email. And the Secret Service went to the information provider and said, "Bring me the head of Alfredo Garcia."
 
-[03:08:46] Caller 34 (Larry):  
-Yeah,
+[03:08:46] Art Bell:  
+Yeah, and they did, huh?
 
 [03:08:46] Edmund Pankau:  
-And they. And the next day, they pulled him through his keyhole. Right, they can get it.
+And the next day, they pulled him through his keyhole. Right, they can get it.
 
 [03:08:52] Caller 34 (Larry):  
-Well, what about like at the private level?
+Well, what about like at the private level? How is that today?
 
 [03:08:55] Edmund Pankau:  
-How would that be more difficult? But again, enough money buys just about anything. It you can't say it can't be done. I would tell you it's difficult, but if you know somebody who knows somebody, it's like the movie The Godfather. Someday you will come to me for a favor.
+It'd be more difficult. But again, enough money buys just about anything. It you can't say it can't be done. I would tell you it's difficult, but if you know somebody who knows somebody, it's like the movie The Godfather. Someday you will come to me for a favor.
 
 [03:09:14] Caller 34 (Larry):  
 Okay, thank you very much.

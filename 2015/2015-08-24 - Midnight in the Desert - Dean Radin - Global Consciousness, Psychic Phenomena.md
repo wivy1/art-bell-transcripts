@@ -1425,7 +1425,13 @@ No,
 That's why we know that these things are possible. And occasionally, you get something which is so overwhelmingly strong for the individual that it could, in fact, be a genuine effect.
 
 [01:51:33] Art Bell:  
-Oh, it was genuine. Yeah. Of course, that's easy for me to say. On Skype, Blake, you're on the air.
+Oh, it was genuine.
+
+[01:51:35] Dean Radin:  
+Yeah.
+
+[01:51:36] Art Bell:  
+Of course, that's easy for me to say. On Skype, Blake, you're on the air.
 
 [01:51:40] Caller 6 (Blake):  
 Ah, Art, I'm on the show, actually?

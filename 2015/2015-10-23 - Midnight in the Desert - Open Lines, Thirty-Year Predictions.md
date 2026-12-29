@@ -495,7 +495,13 @@ She got to my door. My door was locked, and she got to my door, right in front o
 Huh.
 
 [00:40:04] Caller 5 (Frank):  
-She walked over there and she done that smelling again with her nose. You know what I mean? Like breathing hard. And yeah, and this- and sorry, it's- and this woman-
+She walked over there and she done that smelling again with her nose. Smelling at me and like breathing hard. And-
+
+[00:40:12] Art Bell:  
+Yeah.
+
+[00:40:12] Caller 5 (Frank):  
+And this- and sorry, it's- and this woman-
 
 [00:40:18] Art Bell:  
 And then she, how? What happened to her? Did she just vaporize?

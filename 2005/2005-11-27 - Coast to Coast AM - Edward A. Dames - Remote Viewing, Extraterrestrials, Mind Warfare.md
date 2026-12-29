@@ -1880,11 +1880,8 @@ Could I submit some other names?
 [01:50:53] Edward A. Dames:  
 Offline, perhaps. Email me.
 
-[01:50:59] Art Bell:  
-Anybody I know,
-
-[01:51:02] Edward A. Dames:  
-I am afraid to ask.
+[01:50:59] Edward A. Dames:  
+Anybody I know? I am afraid to ask.
 
 [01:51:06] Art Bell:  
 We just drop it right there.
@@ -2577,7 +2574,13 @@ Is it part of the National Academy of Sciences network?
 I'm not sure. I know that Canada, and the University of Illinois, and China and Russia are involved in this network. And 155 million bytes per second is processed.
 
 [02:18:06] Art Bell:  
-All right, well that's very interesting. I don't know a thing about it, but boy, we live in the world in a world of networks and information, we don't we? So these things are, that's something you might look into. Are some simple guy? You know, we know the internet exists. What other networks?
+All right, well that's very interesting. I don't know a thing about it, but boy, we live in the world in a world of networks and information, we don't we? So these things are- Ed, that's something you might look into. Are some-
+
+[02:18:22] Edward A. Dames:  
+I'm just a simple guy.
+
+[02:18:23] Art Bell:  
+You know, we know the internet exists. What other networks might exist?
 
 [02:18:27] Edward A. Dames:  
 Well, there's a National Academy of Sciences a network too, and that is one that actually I can't get into this too much. It's one that was important to us in terms of costing us some information at one time. A leak.

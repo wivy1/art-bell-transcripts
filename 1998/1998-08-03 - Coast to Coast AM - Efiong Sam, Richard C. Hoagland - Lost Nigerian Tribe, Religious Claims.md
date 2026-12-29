@@ -1655,7 +1655,13 @@ I understand.
 There's also an interesting. It seems that there's a something on the wall there, a splash mark, not really graffiti. On I see, yeah, see the same color values as the.
 
 [02:06:19] Art Bell:  
-I know. I thought that this was some body or something that had fallen from a great height, but there would be blood.
+I know. I thought that this was some body or something that had fallen from a great height, but there would be-
+
+[02:06:28] Caller 9:  
+Mm-hmm.
+
+[02:06:28] Art Bell:  
+There would be blood.
 
 [02:06:30] Caller 9:  
 Yeah. No.
@@ -3674,10 +3680,10 @@ Hey, Judge.
 How are you? Doesn't sound like you, but everybody says that.
 
 [03:26:59] Art Bell:  
-Huh?
+Huh? They do.
 
 [03:26:59] Caller 37 (Judge):  
-They do. Yeah. I'm the guy with a halo, and I'm just getting off the air here. You're just getting ready to go off the air.
+Yeah. I'm the guy with a halo, and I'm just getting off the air here. You're just getting ready to go off the air.
 
 [03:27:04] Art Bell:  
 That's right.

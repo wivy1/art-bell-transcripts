@@ -436,10 +436,19 @@ Okay, and you're at four nineteen stretch.
 All right, we're going to hold that too.
 
 [00:29:53] Unknown Speaker 4 (recording):  
-Okay. Well, okay. Well, have somebody stop by and see you.
+Okay. Well, okay. We'll have somebody stop by and see you.
 
 [00:29:56] Troy Prince (recording):  
-Okay. Okay. Thank
+Okay.
+
+[00:29:57] Unknown Speaker 4 (recording):  
+Okay.
+
+[00:29:57] Troy Prince (recording):  
+Thanks a lot.
+
+[00:29:58] Unknown Speaker 4 (recording):  
+Thank you.
 
 [00:30:00] Art Bell:  
 By now he's wondering what's going on.
@@ -472,10 +481,10 @@ Yeah, we've got a car on the way over there. Let's see, right now. I got a coupl
 Really, I see them too.
 
 [00:30:39] Unknown Speaker 4 (recording):  
-Where are they now?
+Where are they now? I mean, are they-
 
 [00:30:40] Unknown Speaker 6 (recording):  
-I mean, they're just kind of hanging there. They came up as a group and they kind of split. I bet some kind of hot air balloon. Yeah, yeah, buddy.
+They're just kind of hanging there. They came up as a group and they kind of split. I bet some kind of hot air balloon. Yeah, yeah, buddy.
 
 [00:30:48] Unknown Speaker 6 (recording):  
 They ain't airplanes.
@@ -589,7 +598,16 @@ Okay. Okay. Yep. Took off real fast.
 Okay. Yeah, we'll let them know.
 
 [00:32:45] Unknown Speaker 8 (recording):  
-All right. Okay. Thank you. Bye bye.
+All right.
+
+[00:32:46] Unknown Speaker 4 (recording):  
+Okay, thank you.
+
+[00:32:46] Unknown Speaker 8 (recording):  
+Bye.
+
+[00:32:47] Unknown Speaker 4 (recording):  
+Bye.
 
 [00:32:47] Art Bell:  
 All right. By now, the 911 dispatcher is getting very, very curious about what's going on. And again, he's about to start to try to make calls to figure out what is going on, and now that's what you're going to hear. He's now dialing up what he thinks is the weather service. All right, so he decides that that is not a good number, and so he's going to call a number where he can reach a human being. That's what you're listening to. 911 dispatcher. Here we go.
@@ -850,13 +868,13 @@ All right. Now you've got a situation where the man at the National Weather Cent
 Kent County have reached an automated attendant. Our offices are currently closed.
 
 [00:50:20] Art Bell:  
-That was attempt number one. Now, listen,
+That was attempt number one. Now, listen carefully.
 
 [00:50:22] Unknown Speaker 14 (recording):  
 Captain. Dispatch.
 
 [00:50:24] Jack Bushong (recording):  
-Yeah, this is the National Weather Service in Muskegon. I was going to make sure that the person who called me was really a sheriff, not a county, not a ho.
+Yeah, this is the National Weather Service in Muskegon. I was calling to make sure that the person who called me was really a sheriff from out of Ottawa County and not a hoax.
 
 [00:50:33] Unknown Speaker 14 (recording):  
 He was one of our dispatchers.
@@ -1498,7 +1516,19 @@ I was driving my van east on route 313 in Bedminster Township, Pennsylvania.
 Mhm. Where is that roughly, east or west?
 
 [01:29:35] Unknown Speaker 30 (recording):  
-It's south southeast Pennsylvania. Okay. Doyle. It's near Doylestown, Pennsylvania. Okay. And it was approximately 2:30 a.m.
+It's south, southeast Pennsylvania.
+
+[01:29:37] Peter Davenport (recording):  
+Okay.
+
+[01:29:38] Unknown Speaker 30 (recording):  
+Doyle- It's near Doylestown, Pennsylvania.
+
+[01:29:40] Peter Davenport (recording):  
+Okay.
+
+[01:29:41] Unknown Speaker 30 (recording):  
+And it was approximately 2:30 a.m.
 
 [01:29:45] Peter Davenport (recording):  
 Yeah.
@@ -1516,7 +1546,13 @@ Like the brightest I'd seen.
 Mhm.
 
 [01:29:56] Unknown Speaker 30 (recording):  
-They were right in front of me. They were off in the sky in the distance. So I just thought, cool, you know, shooting stars. Yeah. Didn't think a whole lot of it.
+They were right in front of me. They were off in the sky in the distance. So I just thought, cool, you know, shooting stars.
+
+[01:30:01] Peter Davenport (recording):  
+Yeah.
+
+[01:30:02] Unknown Speaker 30 (recording):  
+Didn't think a whole lot of it.
 
 [01:30:03] Peter Davenport (recording):  
 Mm-hmm.

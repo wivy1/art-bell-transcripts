@@ -1639,7 +1639,25 @@ That's my statement.
 All right. Well, I'll just take it at face value. I know it has. East of the Rockies, you're on the air with William Thomas.
 
 [02:13:01] Caller 15:  
-Yes, Art. To put this whole encephalitis situation into context, I live in Westchester County. We were sprayed recently. Right. People should be aware of the fact that encephalitis outbreaks have occurred in the northeastern United States for as long as there's been, you know, Europeans here. Not this stuff, though. Well, you know, Art, diseases do mutate over time. The movie Awakenings, I believe it was called, with Robert De Niro and Robin Williams, was based on a real life story about the encephalitis outbreak in New York back, I believe, in the 1930s. Right. So it, you know, yellow fever, malaria have occurred even in the Northeast. So, you know, we should just place this all, I think, in a historical context.
+Yes, Art. To put this whole encephalitis situation into context, I live in Westchester County. We were sprayed recently.
+
+[02:13:08] Art Bell:  
+Right.
+
+[02:13:09] Caller 15:  
+People should be aware of the fact that encephalitis outbreaks have occurred in the northeastern United States for as long as there's been, you know, Europeans here.
+
+[02:13:17] Art Bell:  
+Not this stuff, though.
+
+[02:13:18] Caller 15:  
+Well, you know, Art, diseases do mutate over time. The movie The Awakening, I believe it was called, with Robert De Niro and Robin Williams, was based on a real life story about the encephalitis outbreak in New York back, I believe, in the 1930s.
+
+[02:13:31] Art Bell:  
+Right.
+
+[02:13:32] Caller 15:  
+So it, you know, yellow fever, malaria have occurred even in the Northeast. So, you know, we should just place this all, I think, in a historical context.
 
 [02:13:40] Art Bell:  
 Yes, but I have heard the scientists, you know, really well qualified scientists who are working on this say that they have no idea how West Nile could have showed up in this mutated form in North America. No idea at all. I mean, they're genuinely puzzled about this. It doesn't seem logical.

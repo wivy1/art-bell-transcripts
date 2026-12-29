@@ -627,7 +627,13 @@ Well, I think we'll usher in the designer gene era, which simply means we will b
 So, in other words, by the time we get to be say 60 or 70 years old, we could just more or less do a reboot.
 
 [00:45:58] Harry Braun:  
-Well, exactly. You could regenerate all of the tissue in your body and be biologically 18.
+Well, exactly. You could regenerate all of the tissue in your body.
+
+[00:46:03] Art Bell:  
+Uh-huh.
+
+[00:46:03] Harry Braun:  
+And be biologically 18.
 
 [00:46:07] Art Bell:  
 Be biologically 18 at 70?
@@ -1036,7 +1042,13 @@ Water vapor.
 Yeah, you get the water back out the exhaust.
 
 [01:06:37] Art Bell:  
-What about horsepower? Americans love horsepower. They do. Now, how would the hydrogen fuel compare in horsepower in the exact same car, let's say, to gasoline?
+What about horsepower? Americans love horsepower. Now-
+
+[01:06:42] Harry Braun:  
+They do.
+
+[01:06:42] Art Bell:  
+Now, how would the hydrogen fuel compare in horsepower in the exact same car, let's say, to gasoline?
 
 [01:06:50] Harry Braun:  
 Well, in the work that BMW has done, and they are the leader in the world in this area, since they've been modifying cars to use hydrogen fuel now for 25 years.
@@ -1415,7 +1427,13 @@ Well, it's in the accident report though. Those numbers, hydrogen. If you're goi
 Kind of on with.
 
 [01:22:23] Harry Braun:  
-In fact, if the airplanes that flew into the New York World Trade Center had been fueled with hydrogen, those buildings would still be standing today.
+In fact, if
+
+[01:22:24] Art Bell:  
+All right.
+
+[01:22:24] Harry Braun:  
+The airplanes that flew into the New York World Trade Center had been fueled with hydrogen, those buildings would still be standing today.
 
 [01:22:34] Art Bell:  
 Wow!
@@ -1882,10 +1900,16 @@ Yes, I understand, but using electric company power?
 Mm-hmm. Yes. Uh-huh. Good old electricity. And every gas station has electricity and water.
 
 [01:45:37] Art Bell:  
-And they would be able to turn out, for example, a gas station. There's a good example: a regular old neighborhood gas station. You're claiming could turn out enough hydrogen at night to service all the customers that would arrive probably in one day. The next thing.
+And they would be able to turn out, for example, a gas station. There's a good example: a regular old neighborhood gas station. You're claiming could turn out enough hydrogen at night to service all the customers that would arrive probably in one day.
 
-[01:45:55] Harry Braun:  
-Exactly. And the utility companies' shareholders benefit because they're part of now providing transportation fuel to you that produces zero pollution, and you don't have to send the money to the Middle East. Send it home instead.
+[01:45:54] Harry Braun:  
+The next day, yeah. Exactly.
+
+[01:45:57] Art Bell:  
+All right.
+
+[01:45:57] Harry Braun:  
+And the utility companies' shareholders benefit because they're part of now providing transportation fuel to you that produces zero pollution, and you don't have to send the money to the Middle East. Send it home instead.
 
 [01:46:13] Art Bell:  
 Where is this now being done? Even if in a microcosm, is it?

@@ -273,10 +273,10 @@ However, a lot of evidence is emerging that supports this view, and you know, th
 Yes,
 
 [00:41:27] Nassim Haramein:  
-Not one single prediction was made that could be verified in laboratory. Not one single prediction. Yet this theory, within months of being published, produced a very, very important prediction, and so it's very compelling and it's really simple. That's the crazy part about it, and that's one some of the criticism I get is that it seemed too simple.
+Not one single prediction was made that could be verified in laboratory. Not one single prediction. Yet this theory, within months of being published, produced a very, very important prediction, and so it's very compelling and it's really simple. That's the crazy part about it, and that's one some of the criticism I get is that it seemed too simple. And- but you know what?
 
-[00:41:55] Art Bell:  
-Well, some of what Einstein produced turned out to be pretty simple and short too, right?
+[00:41:57] Art Bell:  
+Well, I- some of what Einstein produced turned out to be pretty simple and short too, right?
 
 [00:42:03] Nassim Haramein:  
 Exactly, and it's commonly known that typically when a simple and beautiful solution is found, it's the correct one.
@@ -408,10 +408,16 @@ Well, let's say we have one. Let's say we have a pole flip. What do you believe 
 There could be significant disruption. You know, that as a result of a magnetic pole shift, many of our technologies would be disrupted. The way birds navigate, the way some of the marine mammals navigate, and so on, could be very much disrupted, and you know it could have some significant impact on our civilization, just because our civilization is technically and technologically very much tied into the expecting the electromagnetic field and magnetic field of the Earth to be stable and to be polarized in a certain way.
 
 [00:56:42] Art Bell:  
-We definitely depend on it.
+We definitely depend on it, yes.
 
-[00:56:43] Nassim Haramein:  
-Yes, that's right. You know, but I think overall we would survive the event quite well. You know, you can think of it as our Sun, for instance, which is some 99.8% the mass of our solar system. Every 11 years, our sun flips its poles. Some people may not be aware of that.
+[00:56:44] Nassim Haramein:  
+That's right. You know, but I think overall we would survive the event quite well. You know, you can think of it as our Sun, for instance, which is some 99.8% the mass of our solar system. Every 11 years, our sun flips its poles.
+
+[00:57:09] Art Bell:  
+Yes.
+
+[00:57:09] Nassim Haramein:  
+Some people may not be aware of that.
 
 [00:57:11] Art Bell:  
 Well, it's true,
@@ -792,7 +798,7 @@ You know, and so it really kind of starts to land that wow, we're really connect
 All right. Before we ever get phones here, I really want to ask you if you believe that time travel, travel in time, will actually ever become possible in either direction.
 
 [01:32:01] Nassim Haramein:  
-Well, that's a really good question, and it could take a long time to answer because we would, as well, like it. The concept of time might be erroneous the way we think about it, but just to give the standard answer, the standard answer would be that it's not precluded from Einstein field equation, meaning that even the standard model of physics predicts that time can be manipulated and that we should be able to travel in time. And it might sound a little mind boggling, but you know when we actually start to modulate gravity, we may end up modulating time at the same time.
+Mm-hmm. Well, that's a really good question, and it could take a long time to answer because we would, as well, like it. The concept of time might be erroneous the way we think about it, but just to give the standard answer, the standard answer would be that it's not precluded from Einstein field equation, meaning that even the standard model of physics predicts that time can be manipulated and that we should be able to travel in time. And it might sound a little mind boggling, but you know when we actually start to modulate gravity, we may end up modulating time at the same time.
 
 [01:32:52] Art Bell:  
 At the same time, yes,

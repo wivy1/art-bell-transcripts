@@ -260,7 +260,7 @@ All right. Well, thank you again.
 You're very welcome. Thank you for the call. I don't know how much time we have, but west of the Rockies, you're on the air.
 
 [00:39:00] Caller 6:  
-How dare you, Bill? How dare you?
+How dare you, Mr. Bell? How dare you?
 
 [00:39:04] Art Bell:  
 I dare.
@@ -276,6 +276,9 @@ This is not he. I just wanted to confirm, Art, that the F-89C Scorpion was armed
 
 [00:39:35] Art Bell:  
 Well, maybe not, but whatever it is, it's big, it's teardrop shaped, and it's the only thing next or anywhere near the aircraft, if you ask me.
+
+[00:39:43] Caller 6:  
+Sounds extraterrestrial to me.
 
 [00:39:46] Art Bell:  
 It kind of sounds that way to me too.

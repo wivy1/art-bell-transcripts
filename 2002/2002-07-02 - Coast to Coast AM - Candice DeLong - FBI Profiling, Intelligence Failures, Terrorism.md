@@ -1611,7 +1611,19 @@ Now, do you think that there could be a case made that non-U.S. citizens who are
 I
 
 [02:24:07] Art Bell:  
-I because as you know, the ACLU is going to go bonkers. Oh, I know. Everybody's going to go nuts if we do such thing.
+I because as you know, the ACLU is going to go bonkers.
+
+[02:24:10] Candice DeLong:  
+Oh, I know.
+
+[02:24:10] Art Bell:  
+Everybody's going to go nuts if
+
+[02:24:11] Candice DeLong:  
+Mm-hmm.
+
+[02:24:12] Art Bell:  
+we do such thing.
 
 [02:24:14] Candice DeLong:  
 Yes.
@@ -1998,7 +2010,13 @@ I noticed they were distributing gas masks or something in Washington.
 Oh.
 
 [02:52:25] Art Bell:  
-Yeah, something about gas masks in Washington, and of course everybody immediately thinks, well, if they're getting them there, why shouldn't I have one? Listen, our time is out. The show is over, and all that stuff. Oh, I know. What a absolute pleasure to have you, and we'll have you back again. And I hope everybody goes buy your book.
+Yeah, something about gas masks in Washington, and of course everybody immediately thinks, well, if they're getting them there, why shouldn't I have one? Listen, our time is out. The show is over, and all that stuff.
+
+[02:52:36] Candice DeLong:  
+That was a fast three.
+
+[02:52:37] Art Bell:  
+Oh, I know. What a absolute pleasure to have you, and we'll have you back again. And I hope everybody goes buy your book.
 
 [02:52:43] Candice DeLong:  
 Oh, thank you, Art.

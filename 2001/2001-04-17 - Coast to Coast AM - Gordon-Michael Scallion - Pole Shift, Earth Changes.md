@@ -539,7 +539,25 @@ But anyway, I was wondering, like-
 Well, it's gonna freak you out. Hold on a minute, it's gonna freak you out when you hear tonight how close what you just said is to what Gordon-Michael Scallion thinks is coming. I'm afraid that you're not going to receive this news very well, but go ahead.
 
 [00:37:20] Caller 6 (David):  
-Okay, so I was just thinking. Well, okay, well, I sure wouldn't want to be in a tall building near the coast for sure. Oh, if you were underground, or I mean, would a cow standing in the high plateau would it fall down? I don't know. I think bad weather. Sir, bad weather. Sir, if we didn't lose our atmosphere, we'd be okay.
+Okay, so I was just thinking. Well, okay, well, I sure wouldn't want to be in a tall building near the coast for sure. Oh, if you were underground, or I mean, would a cow standing in the high plateau would it fall down? I don't know. I think-
+
+[00:37:37] Art Bell:  
+Sir.
+
+[00:37:37] Caller 6 (David):  
+Bad weather.
+
+[00:37:38] Art Bell:  
+Sir.
+
+[00:37:38] Caller 6 (David):  
+You get bad weather.
+
+[00:37:39] Art Bell:  
+Sir.
+
+[00:37:39] Caller 6 (David):  
+If we didn't lose our atmosphere, we'd be okay.
 
 [00:37:41] Art Bell:  
 Sir?
@@ -572,7 +590,19 @@ Lots of earthquakes. Why? Originally, you see, originally, sir, if you look at i
 They might bump into each other.
 
 [00:38:05] Art Bell:  
-They actually fit together very well. You can fit them together, and you can see that at one time they were one large landmass. Right. And something you're describing could make them one large landmass again, or any other order of mishap.
+They actually fit together very well. You can fit them together, and you can see that at one time they were one large landmass.
+
+[00:38:14] Caller 6 (David):  
+Right.
+
+[00:38:14] Art Bell:  
+And something you're describing could make them one large landmass again,
+
+[00:38:18] Caller 6 (David):  
+And, well, I'm throwing in-
+
+[00:38:19] Art Bell:  
+Or any other order of mishap.
 
 [00:38:21] Caller 6 (David):  
 All your other predictions, Edgar Cayce was saying that the Pacific Northwest would be tropical, and Edmonton was going to be the capital of North America. No, that was Cayce. It's deep in the Cayce stuff. That stuff. So, kind of, I don't know. I would think that there'd be life after such a thing, and certainly the cockroaches and rats would make it. I mean, you gotta go for that.

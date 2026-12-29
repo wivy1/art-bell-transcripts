@@ -3349,10 +3349,10 @@ I'm fine.
 Good. All right. I've been trying to get in for a while here. There's a incident that apparently happened in Brazil, and I've never heard you talk about it. Of all the times I've listened.
 
 [02:49:41] Art Bell:  
-Ah, yes. In fact, I had Stanton Friedman on talking about that incident, sir. If I'm sure, it's the same one. Yeah.
+Ah, yes. In fact, I had Stanton Friedman on talking about that incident, sir. If it- I'm sure it's the same one.
 
 [02:49:49] Caller 45 (Doug):  
-Apparently, they've captured three aliens, and the fire department was involved.
+Yeah, apparently, they've captured three aliens, and the fire department was involved.
 
 [02:49:53] Art Bell:  
 That's right. That's what the claim is. Yes, I did a program on it.

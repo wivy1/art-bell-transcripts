@@ -103,10 +103,10 @@ But you must have been a bad six-year-old. A bad. You must have really done some
 No, I was a bad 20-year-old. I was a good six-year-old.
 
 [00:21:38] Art Bell:  
-All right, thank you very much for the call. Well, a bad twenty-year. Yeah, we were all bad 20-year-olds, weren't we? Know, just you know, there's some way somehow that I suppose I have to hope that God judges people at a later age, and that may want to be one of the bad things about dying at 20. I mean, think back to in your own life, you know, you'd have died at 20 and gone through a full life review, short as it would have been at that. At the age of 20, you would look a whole lot different than you would at 40, 50, 60, 70 years old. Think about it. Wild Card Line, you're on the air.
+All right, thank you very much for the call. Well, a bad twenty-year. Yeah, we were all bad 20-year-olds, weren't we? Know, just you know, there's some way somehow that I suppose I have to hope that God judges people at a later age, and that may want to be one of the bad things about dying at 20. I mean, think back to in your own life, you know, you'd have died at 20 and gone through a full life review, short as it would have been at that. At the age of 20, you would look a whole lot different than you would at 40, 50, 60, 70 years old. Think about it. Wild Card Line, you're on the air. Hi.
 
 [00:22:25] Caller 3:  
-Hi, how you doing?
+How you doing, Art?
 
 [00:22:26] Art Bell:  
 I'm doing all right. Where are you?
@@ -115,7 +115,13 @@ I'm doing all right. Where are you?
 It's in New Orleans.
 
 [00:22:29] Art Bell:  
-New Orleans, yes, sir. We're getting better too. I know New Orleans. New Orleans really is a place where this kind of stuff flourishes.
+New Orleans, yes, sir.
+
+[00:22:31] Caller 3:  
+We're getting better too.
+
+[00:22:32] Art Bell:  
+I know New Orleans. New Orleans really is a place where this kind of stuff flourishes.
 
 [00:22:41] Caller 3:  
 Yeah, and the one I'm going to tell you, it has something to do with Marie Laveau.
@@ -778,13 +784,7 @@ Okay, where are you?
 I am Waterloo, Illinois.
 
 [01:16:20] Art Bell:  
-Waterloo, Illinois.
-
-[01:16:21] Caller 8:  
-Ah,
-
-[01:16:22] Art Bell:  
-I just played Waterloo.
+Waterloo, Illinois. Aha! I just played Waterloo.
 
 [01:16:25] Caller 8:  
 Well, my buddy called last year. Okay, for your ghost stories.
@@ -895,7 +895,13 @@ Art Bell is taking your calls on the wildcard line at area code 702-727-1295. Th
 It is good morning. We are telling ghost stories this night as Coast to Coast AM continues in overtime because of the way Halloween is arrayed on a Friday going into a Saturday. It was absolutely irresistible. All right, back to the phones we go, and the ghost stories continue. First-time caller line, you're on the air. Good morning.
 
 [01:33:39] Caller 10 (Cindy):  
-Good morning, Art. Hi. Cindy, calling from Salt Lake.
+Good morning, Art.
+
+[01:33:40] Art Bell:  
+Hi.
+
+[01:33:41] Caller 10 (Cindy):  
+Cindy, calling from Salt Lake.
 
 [01:33:43] Art Bell:  
 It's interesting, Cindy. Apparently, you just had a snowstorm in Salt Lake. Is that correct?
@@ -2014,10 +2020,10 @@ Oh boy.
 And the woman.
 
 [03:13:31] Art Bell:  
-And there she was. There
+And there she was.
 
 [03:13:32] Caller 22:  
-She was. Now the story was completed the day before I was married. All my relatives were visiting the house, and my aunt from Wisconsin. I told her this exact same story, and she said, "Do you know why?" She didn't say anything, and I said, "No." She said, "She had a lot of grandchildren, great grandchildren, and she said she couldn't make any sound because she was dying at that point, and cancer had taken her throat. The only thing she could do was tickle her children, and she couldn't stand to hear her grandchildren cry.
+There she was. Now the story was completed the day before I was married. All my relatives were visiting the house, and my aunt from Wisconsin. I told her this exact same story, and she said, "Do you know why?" She didn't say anything, and I said, "No." She said, "She had a lot of grandchildren, great grandchildren, and she said she couldn't make any sound because she was dying at that point, and cancer had taken her throat. The only thing she could do was tickle her children, and she couldn't stand to hear her grandchildren cry.
 
 [03:14:02] Art Bell:  
 Oh boy!
@@ -2287,10 +2293,28 @@ Of course, moral of this story: never throw stones at ghosts.
 And it's true too, Art. Absolutely.
 
 [03:37:26] Art Bell:  
-I appreciate the story, sir. Thank you. What a remarkable story. And so the sheep only eating at night, fed by spirits, up on its hind legs, reaching as its. Oh man, what a story! That was great. Wildcard line, you're on the air. Hello. Hello. Hello.
+I appreciate the story, sir. Thank you. What a remarkable story. And so the sheep only eating at night, fed by spirits, up on its hind legs, reaching as its. Oh man, what a story! That was great. Wildcard line, you're on the air. Hello.
+
+[03:37:46] Caller 26:  
+Hello?
+
+[03:37:47] Art Bell:  
+Hello.
 
 [03:37:48] Caller 26:  
-Hi, Art. Hi. I have a ghost story from the journal of my great grandfather. All right. I thought you might find interesting. He was a leader in the early Mormon Church in Missouri before they even went out to Utah.
+Hi, Art.
+
+[03:37:48] Art Bell:  
+Hi.
+
+[03:37:49] Caller 26:  
+I have a ghost story from the journal of my great grandfather.
+
+[03:37:53] Art Bell:  
+All right.
+
+[03:37:54] Caller 26:  
+Which I thought you might find interesting. He was a leader in the early Mormon Church in Missouri before they even went out to Utah.
 
 [03:38:02] Art Bell:  
 Yes.
@@ -2563,10 +2587,10 @@ Call the Wild Card Lines, area 702-727-1295. Now you're hitting touch-tones. You
 Oh no no no! I accident.
 
 [03:49:10] Art Bell:  
-I understand. Okay.
+I understand.
 
-[03:49:13] Caller 28 (Anita):  
-It's called The Cremation of Sam McGee. There are strange things done in the midnight sun by the men who moil for gold. The Arctic trails have their secret tales that would make your blood run cold. The Northern Lights have seen queer sights, but the queerest they ever did see was the night on the margin of Lake Lebarge, I cremated Sam McGee. Now Sam McGee was from Tennessee, where the cotton blooms and blows. Where he left his home in the South to roam ' round the pole, God only knows. He was always cold, but the land of gold seemed to hold him like a spell. Though he'd often say, in his homely way, that he'd sooner live in the hell. On a Christmas day, we were mushing our way over the Dawson Trail. Talk of your cold through the parka's fold it stabbed like a driven nail. If our eyes were would close, then the lashes froze, so sometimes we couldn't see. It wasn't much fun, but the only one to whimper was Sam McGee. And that very night, as we lay packed tight in our robes beneath the snow, and the dogs were fed, the stars o'erhead were dancing heel and toe. He turns to me and Cap, he says, "I'll cash in this trip, I guess. And if I do, I'm asking that you won't refuse my last request." Well, he seemed so low that I couldn't say no. Then he says, with a sort of a moan, "It's a cursed cold, and it's got right hold till I'm chilled clean through to the bone. Yet being dead, it's my awful dread of the icy grave that pains. So I want you to swear that, foul or fair, you'll cremate my last remains. A pal's last need is a thing to heed, so I swore that I would not fail. And we started on at the streak of dawn. But God, he's ghastly pale. He crouched on the he crouched on the sleigh and he raved all day of his home in Tennessee. And before nightfall, a corpse was all that was left of Sam McGee. There wasn't a breath in that land of death, and I hurried, horror driven, where the corpse had hid that I couldn't get rid because of a promise given. It was lashed to a sleigh, and it seemed to say, "You may tax your brawn and brains, but you promise true, and it's up to you to cremate those last remains." That promise made is a debt unpaid, and the trail has its own stern code. In the days to come, though my lips were dumb, in my heart how I cursed that load. In the long, long night by the lone firelight, while the huskies round in a ring howled out their woes to the homeless snows, oh God, how I loathed that thing! And every day that quiet place seemed to heavy and heavier grow, and on I went though the dogs were spent and the grub was getting low. The trail was dead, and I felt half mad. But I swore I would not give in, and I did. And I often sang to that hateful thing, and it hearkened with a grin. Till I came to the margin of Lake Lebarge, and a derelict there lay. It was jammed in the ice, but I saw it twice. It was called the Alice May, and I looked at it, and I thought a bit. And I looked at my frozen chum. Then here said I, with a sudden cry, is my crematorium. Some plank I tore from the cabin floor, and I lit that boiler fire. Some coal I found that was lying around, and heaped that fuel up higher. The flames just soared, and the furnace roared such a blaze you seldom see. And I burrowed a hole in the glowing coal, and I stuffed in Sam McGee. Then I made a hike, for I didn't like to hear him sizzle so, and the heavens growled and the huskies howled and the wind began to blow. It was icy cold, but the hot sweat rolled down my cheeks and I don't know why.
+[03:49:11] Caller 28 (Anita):  
+Okay. It's called The Cremation of Sam McGee. There are strange things done in the midnight sun by the men who moil for gold. The Arctic trails have their secret tales that would make your blood run cold. The Northern Lights have seen queer sights, but the queerest they ever did see was the night on the margin of Lake Lebarge, I cremated Sam McGee. Now Sam McGee was from Tennessee, where the cotton blooms and blows. Where he left his home in the South to roam ' round the pole, God only knows. He was always cold, but the land of gold seemed to hold him like a spell. Though he'd often say, in his homely way, that he'd sooner live in the hell. On a Christmas day, we were mushing our way over the Dawson Trail. Talk of your cold through the parka's fold it stabbed like a driven nail. If our eyes were would close, then the lashes froze, so sometimes we couldn't see. It wasn't much fun, but the only one to whimper was Sam McGee. And that very night, as we lay packed tight in our robes beneath the snow, and the dogs were fed, the stars o'erhead were dancing heel and toe. He turns to me and Cap, he says, "I'll cash in this trip, I guess. And if I do, I'm asking that you won't refuse my last request." Well, he seemed so low that I couldn't say no. Then he says, with a sort of a moan, "It's a cursed cold, and it's got right hold till I'm chilled clean through to the bone. Yet being dead, it's my awful dread of the icy grave that pains. So I want you to swear that, foul or fair, you'll cremate my last remains. A pal's last need is a thing to heed, so I swore that I would not fail. And we started on at the streak of dawn. But God, he's ghastly pale. He crouched on the he crouched on the sleigh and he raved all day of his home in Tennessee. And before nightfall, a corpse was all that was left of Sam McGee. There wasn't a breath in that land of death, and I hurried, horror driven, where the corpse had hid that I couldn't get rid because of a promise given. It was lashed to a sleigh, and it seemed to say, "You may tax your brawn and brains, but you promise true, and it's up to you to cremate those last remains." That promise made is a debt unpaid, and the trail has its own stern code. In the days to come, though my lips were dumb, in my heart how I cursed that load. In the long, long night by the lone firelight, while the huskies round in a ring howled out their woes to the homeless snows, oh God, how I loathed that thing! And every day that quiet place seemed to heavy and heavier grow, and on I went though the dogs were spent and the grub was getting low. The trail was dead, and I felt half mad. But I swore I would not give in, and I did. And I often sang to that hateful thing, and it hearkened with a grin. Till I came to the margin of Lake Lebarge, and a derelict there lay. It was jammed in the ice, but I saw it twice. It was called the Alice May, and I looked at it, and I thought a bit. And I looked at my frozen chum. Then here said I, with a sudden cry, is my crematorium. Some plank I tore from the cabin floor, and I lit that boiler fire. Some coal I found that was lying around, and heaped that fuel up higher. The flames just soared, and the furnace roared such a blaze you seldom see. And I burrowed a hole in the glowing coal, and I stuffed in Sam McGee. Then I made a hike, for I didn't like to hear him sizzle so, and the heavens growled and the huskies howled and the wind began to blow. It was icy cold, but the hot sweat rolled down my cheeks and I don't know why.
 
 [03:52:40] Art Bell:  
 Hold it right there.

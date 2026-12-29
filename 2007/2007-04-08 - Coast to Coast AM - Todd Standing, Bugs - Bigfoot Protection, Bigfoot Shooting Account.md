@@ -763,7 +763,13 @@ That's right.
 I think as human beings, I mean, I would view us as just horrible serial killers. We haven't even like with the First Nations people who have had a relationship with these animals and have had knowledge of them. We never even most of us never really even developed a rapport with them to bridge the gap between us civilized people and these animals that are this, as the natives referred to them, boss or a wild master of the wilderness. So,
 
 [00:50:28] Art Bell:  
-All right. Well, have the First Nations people, the Native Americans, as it were, been able to give you their version of what they think the social structure and capabilities of Bigfoot are?
+Mm-hmm. All right. Well, have the First Nations people, the Native Americans, as it were,
+
+[00:50:34] Todd Standing:  
+Right.
+
+[00:50:35] Art Bell:  
+Been able to give you their version of what they think the social structure and capabilities of Bigfoot are?
 
 [00:50:43] Todd Standing:  
 I think for the most part, most of the First Nations people that I've dealt with, they have a very highly reverent spirituality associated with these species, and I think that they've just known well enough to that these animals are the boss. They are the wilderness master, and we just keep our distance. We allow them their space, and they give us our space, and we coexist that way peacefully. So, there's a spiritual connection, but I really don't have significant knowledge of that at this point. So,
@@ -1075,7 +1081,7 @@ Okay, well, I'm sure you've seen a lot of the other evidence, you know, the Patt
 There's even video evidence, and I just I can never 100% rule things out because there's always like when I see the Patterson film, the first thing I like to analyze is what were the circumstances. And Patterson was coming along a rocky area on horses, and now the most evasive animal on the planet is in an open space. He certainly or she certainly would have heard you coming, and she did nothing. She kind of had a drink out of the creek. This is again my very loosely based analysis of it, but then when you look at these experts, they're looking at the film and the detailed studies of you know there's no kinks in the suit. It's a brilliantly put together suit, and Patterson did that back in 1967. As much as I'd like to say it just seems like impossible for somebody to come along and fluke out like that, when you look at how strong the evidence of this, you know the animal is, it's very compelling. And I've even heard the gentleman speak who says he was in the suit, and a gentleman who said he sold the suit to Patterson. And again, it's just their testimony. They have no evidence to solidify their opinions, but the Patterson film is still tremendous evidence to me. If Patterson did hoax it, the reason hasn't come forth that it was a hoax because he got did more than get extremely lucky. It was just a brilliant fluke. So,
 
 [01:33:54] Art Bell:  
-Okay, Todd, what do you do? You work aside from the work you're doing on all of this. Are you in the working world, or is this now, however, you manage to do it, your income?
+Okay, Todd, what- Do you work aside from the work you're doing on all of this. Are you in the working world, or is this now, however, you manage to do it, your income?
 
 [01:34:09] Todd Standing:  
 I've taken a couple months off from work. I was formerly a pasteurizer. I killed pathogens in milk, and I'm just going to take probably the next three or four months. I worked very hard, saved my money, and I'm just going to devote myself to this for a time and see what transpires out of it. So,

@@ -242,10 +242,16 @@ Radiation. Well, that's it's the magnetic. It's magnetic on one frequency. Remem
 Correct.
 
 [00:13:53] Fred Bell:  
-There's different octaves of the same thing. So it starts out on a magnetic level and shifts up into light frequencies. For example, in order for the human by human eye to perceive light, the electrical impulses inside the body have to run at the same frequency as the outer world in order to perceive the same sound.
+There's different octaves of the same thing. So it starts out on a magnetic level and shifts up into light frequencies. For example, in order for the human bo- for the human eye to perceive light, the electrical impulses inside the body have to run at the same frequency as the outer world
+
+[00:14:07] Art Bell:  
+Right.
+
+[00:14:07] Fred Bell:  
+in order to perceive the same sound.
 
 [00:14:09] Art Bell:  
-I've got it.
+Right. I've got it.
 
 [00:14:10] Fred Bell:  
 Right. Right. So anyhow, that's the five senses. Then what happens is when you take an individual. If you had only one person in the world, only one individual living in the world, then that person would have no personality. But as soon as you bring two individuals together, you have interchange of the auras, the magnetic exchange between the two people, and now you have a personality.
@@ -2763,7 +2769,7 @@ And so they had studied, or they wanted to do a study to see if anyone in the co
 It is. It really is weird. Yeah.
 
 [02:14:52] Caller 17 (Kate):  
-You know, I have a tarantula, and I was kind of disappointed because
+It is. You know, I have a tarantula, and I was kind of disappointed because
 
 [02:14:56] Art Bell:  
 A pet tarantula.
@@ -2913,10 +2919,10 @@ All right.
 I don't know anybody that doesn't listen to you. To be honest with you.
 
 [02:22:08] Art Bell:  
-What about all these truckers' networks? Oh,
+What about all these truckers' networks? Like-
 
 [02:22:11] Caller 19:  
-The TRM. You know, some of the old fogies listen to that stuff. But, I'm, you know, I run down the road at night, and and I, somebody hollers on the CB and says, "Did you hear what he just said?" And they're always talking about, you know, whoever you have on tonight.
+Oh, the TRM. You know, some of the old fogies listen to that stuff. But, I'm, you know, I run down the road at night, and and I, somebody hollers on the CB and says, "Did you hear what he just said?" And they're always talking about, you know, whoever you have on tonight.
 
 [02:22:26] Art Bell:  
 Right. I'm trying to prove a point, and you're really helping me. I appreciate it, Thank you for the next 30 minutes, truckers only. From the High Desert, this is CBC.
@@ -4116,7 +4122,13 @@ You mean kind of like Robin Quivers?
 Ah, no, not like that. You know, she'd probably be pretty interesting on your show.
 
 [03:02:22] Art Bell:  
-I, you know, I will do that one night. All right.
+I, you know, I will do that one night.
+
+[03:02:24] Caller 51:  
+Mm-hmm.
+
+[03:02:24] Art Bell:  
+All right?
 
 [03:02:25] Caller 51:  
 Mm-hmm. There's one other thing I have to ask. Your trips to Mazatlán are they always during the summer or during the winter or do you do this?

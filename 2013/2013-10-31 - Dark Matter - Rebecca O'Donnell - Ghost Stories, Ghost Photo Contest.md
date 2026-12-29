@@ -496,7 +496,13 @@ Right.
 Who would you report this to? They didn't cover this at the academy.
 
 [00:36:00] Art Bell:  
-No. So local law enforcement? I don't know.
+No.
+
+[00:36:02] Caller 4 (Chris):  
+So-
+
+[00:36:04] Art Bell:  
+Local law enforcement? I don't know.
 
 [00:36:07] Caller 4 (Chris):  
 Well, we were out of town. We were in the county, and like I said, there was one deputy working, and he was way the heck out of town. And we discussed it the rest of the night. Who should we report this to? And we could not come to a conclusion.
@@ -1401,10 +1407,10 @@ I'm not over that last story. That thing was way over the top, way over the top.
 Vicky in Michigan. Hello. Vicky in Michigan, are you there? Oh, Vicky's going to miss her chance. Well, sorry about that, Vicky. We will move on. Let's see where to go.
 
 [01:44:28] Art Bell:  
-Let's go here to John in California. Hello, John.
+Let's go here to John in California. Hello.
 
-[01:44:33] Caller 16 (John):  
-Oh, hello. Come here.
+[01:44:33] Caller 16 (John's girlfriend):  
+John! Oh, hello. Come here.
 
 [01:44:36] Art Bell:  
 Hello.
@@ -1416,7 +1422,10 @@ Oh, Roswells, Art.
 Ah, thank you. Who was that?
 
 [01:44:44] Caller 16 (John):  
-That was my girlfriend. Hi.
+That was my girlfriend.
+
+[01:44:45] Caller 16 (John's girlfriend):  
+Sorry!
 
 [01:44:48] Art Bell:  
 Good. I don't know. We've got voices coming out all over the place here. Okay, go right ahead.
@@ -1452,13 +1461,13 @@ Came back in, turned everything off. We left scared. Scared, scared, scared, and
 Okay. Well, I appreciate it, and again, same house, I presume. These hauntings are real. Now, as you listen to these stories, it's not people out there making them up. These are real occurrences; they really do happen. So, ghosts or apparitions or whatever it is you want to call them have to be considered to have substance-not a word you would normally associate with something non-human, right? But substance-I think that's a fair way to put it. Here is somebody that's been waiting, Michael in Virginia. Hello.
 
 [01:48:00] Caller 17 (Michael):  
-Hi, Art.
+Hi, Art. This... in Virginia, right?
 
-[01:48:01] Art Bell:  
-This in Virginia, right?
+[01:48:03] Art Bell:  
+Yes.
 
 [01:48:03] Caller 17 (Michael):  
-Yes. This story-we're currently living in Virginia, but the story took place about a haunted home that we purchased in Ohio. And I'm convinced that the house actually picked us because we had spent weeks looking through these little realtor magazines. One evening, my wife said, "At about 2:30 in the morning, she said, 'I found a place.'" I said, "You know, funny, I found a place." She said, "Well, our spot-we'll look at in the morning." So that next morning, we had picked the same house. So, and we missed some of the early clues about you know this house, like the sage on the mantel when we moved in.
+And this story-we're currently living in Virginia, but the story took place about a haunted home that we purchased in Ohio. And I'm convinced that the house actually picked us because we had spent weeks looking through these little realtor magazines. One evening, my wife said, "At about 2:30 in the morning, she said, 'I found a place.'" I said, "You know, funny, I found a place." She said, "Well, our spot-we'll look at in the morning." So that next morning, we had picked the same house. So, and we missed some of the early clues about you know this house, like the sage on the mantel when we moved in.
 
 [01:48:43] Art Bell:  
 Right.
@@ -1502,11 +1511,8 @@ Not good.
 [01:49:52] Caller 17 (Michael):  
 I mean, it was the cat ran out of the room. I mean, that was kind of strange. But probably the oddest thing that happened, my wife was working on her doctorate, and she had gotten up early one morning to go do some research on the computer, and the computer room was just like maybe five paces from the bedroom. Well, so as not to disturb me, she closed the bedroom door, and I could hear typing away on the computer. And it was, you know, and then I'd be sleeping in, and all of a sudden you heard, bam, bam, bam, three loud knocks on the bedroom door. I thought, well, that's odd. She must have locked herself out. I get out of bed, I reach for the door, and open it, and my wife is reaching to open it from her side, and she said, "Why are you knocking on the door?"
 
-[01:50:51] Art Bell:  
-And
-
-[01:50:52] Caller 17 (Michael):  
-And I mean, it was just you talk about, gee, why don't you move out of this place?
+[01:50:53] Caller 17 (Michael):  
+And, and, and, I mean, it was just, you know, you talk about, gee, why don't you move out of this place?
 
 [01:50:58] Art Bell:  
 Yeah, you know, when you move in and you see sage, that's the big tip-off right there.
@@ -1878,13 +1884,13 @@ Yes, right.
 Well, okay. I understand. That's very comforting for you, and I don't know how to interpret that. And whether I do interpret that as a ghost, I might interpret that as your own mind doing something that provided the comfort that you had been wanting. And I don't mean to diminish your story in any way, but as told, that's kind of how I would interpret it. On Skype comes Lisa. Hello, Lisa.
 
 [02:18:26] Caller 23 (Lisa):  
-Hi. I'm first-time caller.
+Hi, Art. I'm first-time caller.
 
 [02:18:32] Art Bell:  
 Oh, where are you, Lisa? Where are you?
 
 [02:18:36] Caller 23 (Lisa):  
-I'm. I'm good.
+I'm. I'm good. Happy Halloween.
 
 [02:18:38] Art Bell:  
 No, no, no, no, no, no. Not how are you? Where are you?
@@ -2052,6 +2058,9 @@ Wow!
 And they told the story.
 
 [02:36:23] Art Bell:  
+Um.
+
+[02:36:24] Caller 26 (Bill):  
 Yes.
 
 [02:36:25] Art Bell:  

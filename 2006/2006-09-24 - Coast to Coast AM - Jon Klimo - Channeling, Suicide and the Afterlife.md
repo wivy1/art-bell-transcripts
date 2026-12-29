@@ -32,7 +32,13 @@ The new software, patched into a legal database is being used by judges on 100 d
 All right, let's take a few calls. See what awaits west of the Rockies. You are on the air. Hello.
 
 [00:15:18] Caller 1 (Chris):  
-Hello, Art. Yes, am I come? This is Chris from Sonoma.
+Hello, Art.
+
+[00:15:19] Art Bell:  
+Yes.
+
+[00:15:20] Caller 1 (Chris):  
+Am I com- This is Chris from Sonoma.
 
 [00:15:24] Art Bell:  
 Yes, Chris.
@@ -821,7 +827,13 @@ Okay. Well, I could think of no more rich place to get therapy, get healing, get
 All right, doctor, let's do it. First-time caller line, you're on the air with Doctor Jon Klimo.
 
 [02:00:09] Caller 9 (Kay Wilson):  
-Hi, Bell Art Bell.
+Hi.
+
+[02:00:10] Jon Klimo:  
+Hi.
+
+[02:00:10] Caller 9 (Kay Wilson):  
+Bell, Art Bell?
 
 [02:00:11] Art Bell:  
 Yes.
@@ -859,10 +871,10 @@ We're all disembodied to each other. We're all kind of acting like we're channel
 Right? And what great technology is out there?
 
 [02:05:33] Jon Klimo:  
-Yeah.
+Yeah, right.
 
 [02:05:35] Caller 10 (Eric):  
-Right. I listened to George's show on July 7th with guest Pamela Rae Heath with great interest. And the question I'm about to ask is one I fast blasted to you earlier, but I don't know if you had time to read it. And I'm sort of dying to know what would your guest advise to a person who, and actually, what happens to a person who commits suicide as a way of seeking revenge on a person who wrongs them. So, for example, a person says, "Oh, I'll show this person regret and bang."
+I listened to George's show on July 7th with guest Pamela Rae Heath with great interest. And the question I'm about to ask is one I fast blasted to you earlier, but I don't know if you had time to read it. And I'm sort of dying to know what would your guest advise to a person who, and actually, what happens to a person who commits suicide as a way of seeking revenge on a person who wrongs them. So, for example, a person says, "Oh, I'll show this person regret and bang."
 
 [02:06:07] Art Bell:  
 Oh, brother!
@@ -1136,19 +1148,25 @@ Yeah.
 [02:28:58] Caller 15:  
 And anyway, that like I said, that's a whole another long story. But I was really close to my grandma, and after she died, I contemplated the thought of killing myself. But the fear in me was that in the reincarnation thing, that I might miss getting to see her once I died.
 
-[02:29:21] Jon Klimo:  
-Okay.
+[02:29:20] Jon Klimo:  
+Yeah.
 
-[02:29:22] Caller 15:  
-You get what I'm trying to ask there?
+[02:29:20] Art Bell:  
+Mm-hmm.
 
-[02:29:24] Jon Klimo:  
-Very clearly.
+[02:29:21] Caller 15:  
+Okay, you get what I'm trying to ask there?
 
-[02:29:26] Caller 15:  
-If I killed myself, then
+[02:29:23] Jon Klimo:  
+Yeah, yeah, yeah.
 
-[02:29:31] Jon Klimo:  
+[02:29:24] Art Bell:  
+Very clearly, yes.
+
+[02:29:25] Caller 15:  
+If I killed myself, then she -
+
+[02:29:31] Art Bell:  
 Yes.
 
 [02:29:31] Caller 15:  

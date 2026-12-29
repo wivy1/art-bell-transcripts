@@ -241,8 +241,20 @@ How long a period of time? For how long a period of time did it actually go on?
 [00:16:05] Teresa Martino:  
 It took it one year.
 
+[00:16:06] Art Bell:  
+One year.
+
+[00:16:07] Teresa Martino:  
+Mm-hmm. You know, and-
+
 [00:16:08] Art Bell:  
-One year. One year. How in the world do you teach? Now I saw Born Free, and that was in its own way similar to what you did.
+One year. How in the world do you teach? Now I saw Born Free.
+
+[00:16:15] Teresa Martino:  
+Mm-hmm.
+
+[00:16:15] Art Bell:  
+And that was in its own way similar to what you did.
 
 [00:16:19] Teresa Martino:  
 Yeah, very much so. McKenzie started hunting small rodents around my cabin very, very early, and she actually followed my old dog Beanie around after small mice and stuff, and I fed her roadkill because I didn't want her to get a taste of domestic food. So she ate roadkill deer that we picked up on the island. And then what I started doing was taking her up with me into the wilderness areas and taking her to places where she would encounter the various game that she would normally encounter in the wild.
@@ -431,7 +443,13 @@ It's high tide. The crabs are working on the line.
 I see.
 
 [00:27:10] Teresa Martino:  
-Doug told me to say that to you. Okay. Anyway, what she did is when we saw that buck, she turned and looked up at me, and I could just tell in her expression and what she was thinking was, "That's what we've been eating-that big thing over there with horns." Yeah, she was very surprised.
+Doug told me to say that to you.
+
+[00:27:11] Art Bell:  
+Okay.
+
+[00:27:15] Teresa Martino:  
+Anyway, what she did is when we saw that buck, she turned and looked up at me, and I could just tell in her expression and what she was thinking was, "That's what we've been eating-that big thing over there with horns." Yeah, she was very surprised.
 
 [00:27:33] Art Bell:  
 In other words, up until this point, she had only had roadkill samples.
@@ -881,10 +899,7 @@ How big is your island?
 It takes about, oh, 15, 20 minutes to drive the length, and maybe 10, 12 minutes to drive the width.
 
 [00:54:30] Art Bell:  
-Mm-hmm.
-
-[00:54:32] Art Bell:  
-Not big?
+Mm-hmm. Not big?
 
 [00:54:33] Teresa Martino:  
 No, not too big.
@@ -902,7 +917,13 @@ Well, I understand that. Is there a chance that all of a sudden there are going 
 That's possible. I mean, you know, I don't know. I just kind of have to kind of trust that it'll work out. I wouldn't be on the island if the people here didn't want me here because I couldn't have stayed unless I could have bartered for my rent for the land. I've kind of chosen a very creative, artistic way to live, and there's not a lot of money in that.
 
 [00:55:35] Art Bell:  
-No, there isn't. But maybe there is in your book. It's a wonderful book. Okay. How do people get it?
+No, there isn't. But maybe there is in your book. It's a wonderful book.
+
+[00:55:40] Teresa Martino:  
+Thanks.
+
+[00:55:40] Art Bell:  
+How do people get it?
 
 [00:55:42] Teresa Martino:  
 Well, let me grab this thing that the wolf grabbed. Little teeth marks. They can call my publisher, which is New Sage Press, and that phone number is 503-695-2211.
@@ -1697,10 +1718,34 @@ Yes.
 With a key person who has witnessed some of these remarkable events. The interview is all in Arabic, and we're going to have to have it translated. And we're not going to reveal the name of the interviewee for obvious reasons because he is still in Egypt, and we want to protect his safety. He would be in immediate danger. He has been threatened, and it was only with great skill that Larry, with the aid of a friend or two in Egypt, was able to convince him, over the protestations of his own family, to eventually describe what occurred and the threats that he is under and things like that.
 
 [01:47:35] Art Bell:  
-Well, let us go back to what we thought we knew a couple of months ago, Richard, and let's tell people what it is, just flat out. Okay. Why don't you tell them? In other words, there have been parties, there have been people that have gone to Egypt, organizations have taken photographs, done X-ray work, have done a lot of groundwork, and inevitably, after they go over there and do the groundwork, they're kicked out. Zahi Hawass and company kick them out, and then there has been a suspicion that Zahi proceeds to do his own excavation. He lets them do the groundwork, spends money, and then takes over and goes for the glory.
+Well, let us go back to what we thought we knew a couple of months ago, Richard, and let's tell people what it is, just flat out.
+
+[01:47:42] Richard C. Hoagland:  
+Okay.
+
+[01:47:44] Art Bell:  
+Why don't you tell them? In other words-
+
+[01:47:48] Richard C. Hoagland:  
+Well, based on-
+
+[01:47:48] Art Bell:  
+There have been parties, there have been people that have gone to Egypt, organizations have taken photographs, done X-ray work, have done a lot of groundwork, and inevitably, after they go over there and do the groundwork, they're kicked out. Zahi Hawass and company kick them out, and then there has been a suspicion that Zahi proceeds to do his own excavation. He lets them do the groundwork, spends money, and then takes over and goes for the glory.
 
 [01:48:19] Richard C. Hoagland:  
-This is a pattern that I personally have observed with people that I know, like Lambert Dolphin and Sri, going back to the early '70s to 1973 and later seventy eight. More recently, in the early '80s, and Larry, interrupt me at any time when I make a statement here. There were French teams. There were Japanese teams brought in to use gravimeters, which are devices that are very sensitive to minute variations in gravity to find secret chambers inside. And as soon as they found something, they were given the heave ho. There were rumors of radioactive sand being found in one of those chambers. Really, of that could never say again, Larry.
+This is a pattern that I personally have observed with people that I know, like Lambert Dolphin and Sri, going back to the early '70s to 1973 and later seventy eight. More recently, in the early '80s, and Larry, interrupt me at any time when I make a statement here. There were French teams. There were Japanese teams brought in to use gravimeters, which are devices that are very sensitive to minute variations in gravity to find secret chambers inside. And as soon as they found something, they were given the heave ho. There were rumors of radioactive sand being found in one of those chambers.
+
+[01:49:01] Art Bell:  
+Really?
+
+[01:49:01] Richard C. Hoagland:  
+Of that could never-
+
+[01:49:01] Larry Hunter:  
+In the Queen Chamber.
+
+[01:49:03] Richard C. Hoagland:  
+Say again, Larry?
 
 [01:49:03] Larry Hunter:  
 The ones that were being bored on the west wall, coming in the passages to the Queen Chamber. That's correct.
@@ -2687,10 +2732,16 @@ Right.
 Recently, for some reason, his access through his normal tunnel or door has been closed off with a steel gate. Lock,
 
 [02:50:15] Larry Hunter:  
-Just bars, hard, just steel bars, which means politically somebody said no.
+Just bars, hard.
+
+[02:50:19] Richard C. Hoagland:  
+Just steel bars, which means politically somebody said no.
+
+[02:50:26] Larry Hunter:  
+That's the way I interpret it.
 
 [02:50:26] Richard C. Hoagland:  
-That's the way I interpret it.
+So it-
 
 [02:50:29] Larry Hunter:  
 Same way, Richard.

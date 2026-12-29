@@ -49,7 +49,7 @@ Okay. All right, so it passes over the U.S. How frequently?
 In a 24-hour period, it will acquire 15 orbits and roughly 100 minutes to circle the Earth. And so, in a 24-hour period, it's about 15 orbits, and it's in an irregular - the parabolic path is an irregular kind of path, and so Las Vegas, for example, is where our mission control facility is in North Las Vegas, and some passes might be too far to the north or the south, and we may miss those passes. We have two other antennas under construction, one in Hawaii and one in Fairbanks, Alaska, which should be online in about three or four months.
 
 [00:06:29] Art Bell:  
-Okay, well that'll certainly greatly expand your communication capability. With -
+Okay, well that'll certainly greatly expand your communication capability with it.
 
 [00:06:33] Robert Bigelow:  
 Indeed it will.
@@ -840,13 +840,25 @@ Well, it certainly could be. We could have particles in the atmosphere that were
 Well, how about the Arizona desert? Everybody always wants to go for Nevada, and-
 
 [01:45:50] Charles Shults III:  
-Well, that's right. We have a nuclear test site. You know, we have a number of nuclear test sites in the desert. It would be ideal.
+Well, that's right.
+
+[01:45:50] Art Bell:  
+Listen, let's -
+
+[01:45:51] Charles Shults III:  
+We have a nuclear test site. You know, we have a number of nuclear test sites in the desert.
+
+[01:45:54] Art Bell:  
+I know.
+
+[01:45:54] Charles Shults III:  
+It would be ideal. So -
 
 [01:45:56] Art Bell:  
-So I know.
+I know.
 
 [01:45:57] Charles Shults III:  
-The facilities are already in place. This could be done very easily.
+The facilities are already in place. This could be done very, very easily.
 
 [01:46:00] Art Bell:  
 All right, wild card line. You're on the air with Sir Charles Shults III.
@@ -1266,7 +1278,19 @@ I guess it depends on what your application for one is.
 Yeah, I guess it is. Wildcard line, you're on the air with Sir Charles Shults. Hello.
 
 [02:21:55] Caller 12 (Wade):  
-Hello. That was interesting. This is Wade, and I'm calling from Kansas. Yeah. I'm thinking that there's a good possibility that the developers of this technology would want to kind of keep this as a part of an elite society. They might be greedy and not let other people get hold of it. So you'd have utopia for some and not for others.
+Wow.
+
+[02:21:56] Art Bell:  
+Hello, hello.
+
+[02:21:57] Caller 12 (Wade):  
+That was interesting. This is, this is Wade, and I'm calling from Kansas.
+
+[02:22:01] Art Bell:  
+Yeah.
+
+[02:22:02] Caller 12 (Wade):  
+Uh, I'm thinking that there's a good possibility that the developers of this technology would want to kind of keep this as a part of an elite society. They might be greedy and not let other people get hold of it. So you'd have utopia for some and not for others.
 
 [02:22:31] Art Bell:  
 Uh huh. It really is a very good point, Sir Charles. I, you know, that would be an immediate thought of anybody who developed something like this or matured it. That they, you know, the complications of it getting out and out of your hands would probably cause you to not let it out.

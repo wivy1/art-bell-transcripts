@@ -217,10 +217,10 @@ Married with Children, interesting case. A lot of people think of it as extremel
 Hi. Is this Pahrump?
 
 [00:35:25] Art Bell:  
-Pahrump. Yes. Pahrump. Okay.
+Pahrump. Yes. Pahrump.
 
 [00:35:27] Caller 5 (the Anarchist):  
-May I ask you a few questions, sir?
+Okay. May I ask you a few questions, sir?
 
 [00:35:29] Art Bell:  
 Well, I don't know. How many do you have in mind?
@@ -1016,13 +1016,25 @@ I beg your pardon?
 Art! Yeah, I'm sorry. I was playing with the phone, and I thought you were part of it. Hey, and yeah, when you visit over into China, do they have all the controversies like they do here with their government, or because they're communist, they're just quiet about it?
 
 [01:18:01] Art Bell:  
-Well, they their attitude about dissent is a little different than ours. Yeah. They shoot people.
+Well, they their attitude about dissent is a little different than ours.
+
+[01:18:08] Caller 18:  
+Yeah.
+
+[01:18:09] Art Bell:  
+They shoot people.
 
 [01:18:10] Caller 18:  
-Well, that's not.
+Well, that's not fair.
 
 [01:18:12] Art Bell:  
-Don't don't laugh. No, I believe that. I mean, a few cracks about the leadership there, and you can be body points.
+Don't, don't, don't laugh. I mean-
+
+[01:18:14] Caller 18:  
+No, I believe that, you know.
+
+[01:18:15] Art Bell:  
+I mean, a few cracks about the leadership there, and you can be body points.
 
 [01:18:18] Caller 18:  
 Yeah. Yeah, I was just curious over that, you know, because we here in America having our freedom of free speech and all, with all the controversy over this new coming elections of the presidents and all that. I was just curious to hear what you'd recently found out over there.

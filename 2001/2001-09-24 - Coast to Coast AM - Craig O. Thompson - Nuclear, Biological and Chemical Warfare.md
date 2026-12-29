@@ -847,8 +847,8 @@ With regard to anthrax, what about animals? We know, I guess, what it would do t
 [01:09:20] Craig O. Thompson:  
 To my knowledge, it would. I'm not a I'm not particularly conversant in that particular area, but yes, I animals I'm sure would be affected as much as adults would.
 
-[01:09:31] Art Bell:  
-Is it possible that terrorists have laboratories hither and yon around the world where they're able to develop their own bio weapons?
+[01:09:30] Art Bell:  
+Mm-hmm. Is it possible that terrorists have laboratories hither and yon around the world where they're able to develop their own bio weapons?
 
 [01:09:41] Craig O. Thompson:  
 Well, we know the Aum Shinrikyo did in Japan, and yes, they're certainly doing everything they can to acquire the capability. Frankly, there are some very, very simple ways of doing it, and I hesitate to even mention them, quite frankly, because they are in the common in common usage.

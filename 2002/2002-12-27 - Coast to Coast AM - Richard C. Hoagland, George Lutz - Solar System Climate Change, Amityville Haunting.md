@@ -1187,7 +1187,13 @@ Where are you, Mary?
 I'm in Pennsylvania.
 
 [01:08:24] Art Bell:  
-In Pennsylvania. Yeah. So you've never been interviewed in this fashion before about what happened?
+In Pennsylvania.
+
+[01:08:25] Mary Pascarella:  
+Yeah.
+
+[01:08:25] Art Bell:  
+So you've never been interviewed in this fashion before about what happened?
 
 [01:08:31] Mary Pascarella:  
 No, we had a strange arrangement with that. I'm very private about things that I do, and it was just something that I wasn't comfortable doing.

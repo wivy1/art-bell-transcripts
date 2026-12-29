@@ -1049,7 +1049,7 @@ But John, the internet is so anarchistic. I would think you'd love it from that 
 Well, and it's actually free at this particular moment until everybody's wired into it, and yeah, you can get online and do all these things, and they're not going to. I mean, they're going to make some. They will have to be some positive features to get everybody into it, you know. And then it's then you might find it's too late to raise deeper questions, or it makes it harder once you get everybody lured in. But that's not the reason it was invented, so that we could email our friends or whatever our distant relatives.
 
 [01:46:55] Art Bell:  
-Do you know why
+Do you know why it was-
 
 [01:46:56] John Zerzan:  
 At all?
@@ -1208,13 +1208,19 @@ I wouldn't.
 Well, somebody's got to, or else you don't have it.
 
 [02:06:43] Art Bell:  
-But see,
+But, but see,
 
 [02:06:44] John Zerzan:  
-So that's what happens to the technology. But see that,
+So that's what happens to the technology.
+
+[02:06:46] Art Bell:  
+But, but see that-
+
+[02:06:46] John Zerzan:  
+People-
 
 [02:06:47] Art Bell:  
-But John, that technology.
+But, but John, that technology.
 
 [02:06:48] John Zerzan:  
 Or do it, then there wouldn't be none.
@@ -1427,7 +1433,13 @@ Well, I think it's going in a good direction so far. In other words, real resist
 You advocate property damage,
 
 [02:14:25] John Zerzan:  
-But not that's different from violence to people, personal violence, right, or other forms of life. It's very different.
+But not- That's different from violence to-
+
+[02:14:29] Art Bell:  
+People.
+
+[02:14:30] John Zerzan:  
+Personal violence, right, or other forms of life. It's very different.
 
 [02:14:33] Art Bell:  
 Yeah, but a lot of times, what's intended to be property damage, you know, when people go out and blow up abortion clinics or whatever their cause is, they end up killing people. You would consider those to be what innocent victims, collateral damage.
@@ -2129,7 +2141,7 @@ You'd take the advantage of all that technology, John.
 And just like I do every day. I mean, when I turn on the hot water and hot water comes out, I realize that I'm not creating the hot water. It's a whole system that people have to labor every day to maintain so that I have hot water.
 
 [03:21:25] Art Bell:  
-You're damn right. And so when you go to sleep at night, how do you sleep, John? I mean, you're sleeping on a bed of sharp contrarian nails. You just must kill you.
+You're damn right. And so when you go to sleep at night, how do you sleep, John? I mean, you're sleeping on a bed of sharp contrarian nails. You just must kill you. I mean-
 
 [03:21:38] John Zerzan:  
 I should buy one of those that you advertise.
@@ -2387,7 +2399,7 @@ Or any or the old sources or any sources, but for what? I mean, to run the same 
 We'll see.
 
 [03:48:25] John Zerzan:  
-We, but some people are scrambling to have the energy to keep them going.
+Not we, but some people are scrambling to have the energy to keep them going.
 
 [03:48:29] Art Bell:  
 Yep.

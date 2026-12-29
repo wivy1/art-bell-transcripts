@@ -482,7 +482,7 @@ In this case, apparently Mr. Rosenthal was satisfied because he was told that th
 But the question is, why would Mr. Rosenthal be satisfied with faxes sent to him with identities deleted?
 
 [00:55:43] Richard C. Hoagland:  
-Well, that's a good question.
+Well, that's a good question. Hopefully...
 
 [00:55:46] Art Bell:  
 It certainly is. Now, let's turn, Richard, for a second, to the one man who has talked to Harry Rosenthal. Now, yesterday, in most time zones, earlier in the day, his name is Lindsey Tackett. Lindsey.

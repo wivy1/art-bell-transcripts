@@ -617,7 +617,13 @@ Or you understand, of course, that the average, you know, person when they think
 Well, again, the frightening part is the fact that we are interacting every day through shapeshifters and half breeds, and you're not aware of it. And so far, the only way that I can nail one down, really nail one down, is having a photograph of that person. And especially in the shapeshifting end of it, a half breed.
 
 [01:19:07] Art Bell:  
-Okay, exactly. What would you look for? Well, if you had a photograph,
+Okay, exactly. What would you look for?
+
+[01:19:11] Red Elk:  
+Well-
+
+[01:19:13] Art Bell:  
+If you had a photograph,
 
 [01:19:14] Red Elk:  
 If I have a photograph, it looks like somebody cut out a cardboard cutting like they do in the movie houses, showing Burt Reynolds or God knows who, and they stick it there in the auditorium. But only a photograph reveals that.
@@ -725,10 +731,10 @@ The end of the world.
 Oh no, no! The end of civilization. The world won't end for another somewhere until around the year 4000.
 
 [01:34:44] Art Bell:  
-Well, the end of civilization-that's we know it,
+Well, the end of civilization, that's-
 
-[01:34:47] Red Elk:  
-Yes.
+[01:34:46] Red Elk:  
+As we know it, yes.
 
 [01:34:47] Art Bell:  
 That's big enough. And when all is said and done, and we'll get to whatever is going to do this here, I'm sure shortly. After Armageddon, what will the world be?
@@ -2450,10 +2456,10 @@ It says, "Ye are as little g gods." We cannot be God, but we can be godly. We ca
 I would really like to learn from you. I want to look around on the website when I get time to find out how to get in touch with you.
 
 [03:46:08] Red Elk:  
-Hey, I'm raising all kinds. I'm getting as controversial as Mister Bell. Yeah,
+Hey, I'm raising all kinds. I'm getting as controversial as Mister Bell.
 
 [03:46:13] Art Bell:  
-This man is really something in color.
+Yeah, this man is really something, isn't he, caller?
 
 [03:46:17] Caller 5 (Levi):  
 Yeah, yeah, he is really good. There's a lot of truth in what he has to say.

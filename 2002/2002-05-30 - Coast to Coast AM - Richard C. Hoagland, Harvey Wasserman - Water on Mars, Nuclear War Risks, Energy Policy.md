@@ -581,7 +581,25 @@ Yes.
 So their statement doesn't surprise me, but I think it's boast because they don't have the bucks.
 
 [00:27:43] Richard C. Hoagland:  
-No, no, no. Forget the money. They're talking technologically, because remember we have the money. No, I know. Eight hundred pound gorilla.
+No, no, no. Forget the money. They're talking technologically.
+
+[00:27:46] Art Bell:  
+Mm-hmm.
+
+[00:27:47] Richard C. Hoagland:  
+Because remember we have the money.
+
+[00:27:47] Art Bell:  
+Sure.
+
+[00:27:49] Richard C. Hoagland:  
+You know,
+
+[00:27:49] Art Bell:  
+No, I know.
+
+[00:27:49] Richard C. Hoagland:  
+We're the eight hundred pound gorilla.
 
 [00:27:51] Art Bell:  
 I know we have the technology as well.
@@ -2713,13 +2731,13 @@ Well, we're not yet, but things will change, and sooner or later, the big money-
 Okay, Wildcard Line, you're on the air with Harvey Wasserman. Good morning.
 
 [02:32:15] Caller 6:  
-Yeah, Harvey, you know it's fun to dream about this idealistic and perfect world, but we have to get realistic. I mean, there are so many rogue elements out there in the world, and there are so many weapons of mass destruction that it's inevitable that we will just have to slug it out with these creeps and pick up the pieces later. And there's no alternative. The genie is out of the bottle. See,
+Yeah, Harvey, you know it's fun to dream about this idealistic and perfect world, but we have to get realistic. I mean, there are so many rogue elements out there in the world, and there are so many weapons of mass destruction that it's inevitable that we will just have to slug it out with these creeps and pick up the pieces later. And there's no alternative. The genie is out of the bottle.
 
 [02:32:38] Art Bell:  
-He could be right, Harvey.
+See, he could be right, Harvey.
 
 [02:32:39] Harvey Wasserman:  
-Yeah, but who's gonna? Who? How do we slug it out with guys? We can't even find Osama bin Laden.
+Yeah, but who's gonna? Who? How do we slug it out with guys? We can't even find Osama bin Laden. Where is he?
 
 [02:32:44] Caller 6:  
 Hey, Harvey, wars escalate, and if we end up having to take out Baghdad and Damascus, that's what it's going to come down to. And if billions of people around the world have to die, that's the way it's going to be. That's realistic. That's reality, Harvey.

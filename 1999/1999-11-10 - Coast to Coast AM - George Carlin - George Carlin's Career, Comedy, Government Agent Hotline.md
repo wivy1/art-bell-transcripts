@@ -58,10 +58,16 @@ What was—can, can—might we inquire what was threatening your life?
 Well, the agency I was in, the CIA.
 
 [00:24:40] Art Bell:  
-Yes. And
+Yes.
 
 [00:24:41] Caller 2:  
-I had to get out. You. I found out the truth.
+And I had to get out.
+
+[00:24:43] Art Bell:  
+You-
+
+[00:24:43] Caller 2:  
+I found out the truth.
 
 [00:24:46] Art Bell:  
 You say you were in the CIA.
@@ -100,7 +106,13 @@ In other words, they would have hunted you down like a dog.
 Well, they wouldn't have had to hunt me down. They would have, you know, they would have found me. They would have found my family. And now, now I've got out, moved away, got a pseudonym.
 
 [00:26:15] Art Bell:  
-New World Order coming. Boy, listen to that static. This is really bad, but I want to hear this. Listen, sir, move a little bit. See if that's better. That's better. Now, when is this New World Order going to begin to manifest itself?
+New World Order coming. Boy, listen to that static. This is really bad, but I want to hear this. Listen, sir, move a little bit. See if you- That's better. That's better.
+
+[00:26:24] Caller 2:  
+Yeah.
+
+[00:26:25] Art Bell:  
+Now, when is this New World Order going to begin to manifest itself?
 
 [00:26:28] Caller 2:  
 The year 2000.
@@ -385,16 +397,22 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 And we're really going to rock tonight, all right? We've got George Carlin here next hour. He'll be wrapping up a performance at the, at Bally's in Las Vegas, and then he's going to come on the radio and talk to us. And it's got me a little scared. The president has said Y2K is going to amount to a hill of beans, and he says our savings and safety. Which comes first, by the way, our savings or our safety? Are okay, and it's going to be much nothing basically. Well, I don't know. At the same time, the president's own Y2K committee said that one fifty percent of the 911 systems are not compliant. So, I thought, doesn't that have something to do with safety? Teresa writes, dear Art Bell, I do not take comfort in the statements made by impeached President Clinton. Until she doesn't like him, right? She says there were not enough congressmen to define public safety. However, he used key words. Even answered one question with absolutely not, with the same intonations and hesitations used early in the questions about Monica. So, not to get political on you, but this man couldn't tell the truth to God himself. I take his absolute not problem statement to mean he knows that all hell is going to break loose, unless of course you still believe he did not inhale. That's Teresa. So I don't know, Teresa. I probably agreed to a great extent with you. And here's another little worrisome headline for you, just breaking today on CNN. The United States Army, our army, you know the one that protects us, right, has now rated two of its ten divisions as unprepared for a major war. This is serious. Two of our ten divisions are unprepared for a major war. Well, that's the only reason we've got them. Is in case we have a major war, and what do they attribute that to? Well, peacekeeping. We've got so many troops in Bosnia and elsewhere now that we don't have enough troops to fight a major war, if it comes along. That's a very serious headline, when you think about it. Very serious. We don't have enough to handle a major war. God, it's a very non-trivial thing, and people are not paying attention to it because you know you never know when there's going to be a major war. Well, I've got a special line open for government agents only, and everybody else stay off that line. Government agents, Area 51 people, that kind of stuff only. Area code 775-727-1222, and everybody else abandon that line and use the other numbers. Okay. Every time we open one of these lines, Steve gets through. Steve has made it through. Hello, Steve. Steve, where are you? Steve. Oh, I see what's happened. Let's see. Let's try. Maybe I lost him. Are you there, Steve?
 
 [00:45:53] Caller 4 (Steve):  
-Yes, I'm. I'm here. Can you hear me now?
+Yes, I'm, I'm here.
+
+[00:45:54] Art Bell:  
+You're there.
+
+[00:45:54] Caller 4 (Steve):  
+Can you hear me now?
 
 [00:45:55] Art Bell:  
-Yeah, I've got you. Okay.
+Yeah, I've got you. Sorry.
 
-[00:45:55] Caller 4 (Steve):  
-I was thinking.
+[00:45:56] Caller 4 (Steve):  
+Okay, I was thinking, uh-oh.
 
 [00:45:59] Art Bell:  
-Uh-oh. Well, what kind of government agent are you, Steve? I mean, I've wondered about you since you've been calling the program, frankly.
+Well, what kind of government agent are you, Steve? I mean, I've wondered about you since you've been calling the program, frankly.
 
 [00:46:05] Caller 4 (Steve):  
 This is my first call since January.
@@ -1159,7 +1177,13 @@ I-you might be. I've often thought that people-that it's all backwards. That we 
 Wouldn't it be great if you just wound up? Well, actually, you kind of do go downhill again, anyway. Some of us, you know.
 
 [01:25:54] Art Bell:  
-Well, you do, but it's not as though you're being enlightened more. No. You know, you might stare at a flower, but you don't get the same thing out of it. Child would.
+Well, you do, but it's not as though you're being enlightened more.
+
+[01:25:57] George Carlin:  
+No.
+
+[01:25:58] Art Bell:  
+You know, you might stare at a flower, but you don't get the same thing out of it. Child would.
 
 [01:26:00] George Carlin:  
 And concerning the five to ten pounds of toxic matter in my intestinal tract,
@@ -2368,7 +2392,13 @@ That's right.
 So it was a good station, and I had a very lucky childhood. I got to plan my own life and live it out, and I consider myself a very lucky man. And I've worked hard for it too, but that's genetic, you know. Working hard is not something you decide. It's something that comes to you because you kind of feel like you ought to do it.
 
 [02:33:49] Art Bell:  
-I always knew too exactly what I was going to do. Radio all the way, and it's been that all my life. And but there are so many people out there who are, I don't know, they're they have no idea what they want to do. Yeah. You talk to the kids, and like I don't know.
+I always knew too exactly what I was going to do. Radio all the way, and it's been that all my life. And but there are so many people out there who are, I don't know, they're they have no idea what they want to do.
+
+[02:34:00] George Carlin:  
+Yeah.
+
+[02:34:00] Art Bell:  
+You talk to the kids, and like I don't know.
 
 [02:34:03] George Carlin:  
 Well, they don't have an overriding interest, or an overriding talent, or an overriding goal, or art form that you know kind of drives them. Something that takes over.

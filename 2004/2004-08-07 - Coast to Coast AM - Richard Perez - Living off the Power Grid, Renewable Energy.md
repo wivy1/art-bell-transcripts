@@ -1125,7 +1125,13 @@ As I said, Richard, contractors and people who sell homes are always throwing ar
 Well, it's not really an absolute value, and in physics, R is really what they call one over U, which is thermal conductivity.
 
 [01:07:46] Art Bell:  
-You're not in the land that people will understand. All right, let me try this. Let me frame it differently. Let's take a ceiling for example. If I had an R20 ceiling, and I went to an R50 ceiling or R40 ceiling. In other words, what I'm trying to get at is,
+See, you're not in the land that people will understand. All right, let's-
+
+[01:07:49] Richard Perez:  
+All right, well-
+
+[01:07:50] Art Bell:  
+Let me try this. Let me frame it differently. Let's take a ceiling for example. If I had an R20 ceiling, and I went to an R50 ceiling or R40 ceiling. In other words, what I'm trying to get at is,
 
 [01:08:05] Richard Perez:  
 You have half the heat loss when you did that.
@@ -1770,7 +1776,7 @@ Yes,
 Of friction, and they. That's fascinating, and then they store that stopping energy in the batteries. Is that right?
 
 [01:45:43] Richard Perez:  
-Yes. Nickel metal hydride batteries. No cadmium, very low toxicity. All sealed up. About you know about thirty kilowatt hours of energy stored in the battery.
+Yes. Yes. Nickel metal hydride batteries. No cadmium, very low toxicity. All sealed up. About you know about thirty kilowatt hours of energy stored in the battery.
 
 [01:45:57] Art Bell:  
 That's really cool.
@@ -2037,7 +2043,7 @@ Yes. Matter of weeks. And you know, we're getting a lot of our oil from South Am
 And what would be the motivation of lulling us in this manner? Why?
 
 [02:07:24] Richard Perez:  
-Because the powers that be are closely business-linked, linked with the oil and energy industries. In other words, government and industry hand in hand picking our pockets.
+Because the powers that be are closely business-linked with the oil and energy industries. In other words, government and industry hand in hand picking our pockets.
 
 [02:07:39] Art Bell:  
 Uh-huh. Well, even that group, though, Richard, would have to foresee peak oil and then a declining availability and a sharply rising price, and what that would do. Even the people you just talked about have got to see that, and it would affect their pocketbooks as well. So there's going to come a time when they have to make the moves, don't they? And by they I mean our government, our leadership.
@@ -2073,10 +2079,10 @@ Yes, it's interwoven into it. It's the reason why we're not doing something else
 That's incredible.
 
 [02:14:06] Richard Perez:  
-You know, our government fosters energy technologies. It spurs research. And you know, just little things like, oh, let's not mandate a change in the miles per gallon for automobiles, let's just forget about that for a while. As a matter of fact, let's cut it back a little. Something like that
+You know, our government fosters energy technologies. It spurs research. And you know, just little things like, oh, let's not mandate a change in the miles per gallon for automobiles, let's just forget about that for a while. As a matter of fact, let's cut it back a little. Something like that is huge.
 
 [02:14:31] Art Bell:  
-Huge. All right, fine. Let, then, let's take that huge thing and talk about it for a second. I remember that there were mileage figures that were given to the major car companies in America, and they said, "By such and such, you will achieve such and such." Well, the automobile makers came back and said, "We can't do it. We can't make it. We can't do it." You remember that?
+Well, all right, and let's- All right, fine. Let, then, let's take that huge thing and talk about it for a second. I remember that there were mileage figures that were given to the major car companies in America, and they said, "By such and such, you will achieve such and such." Well, the automobile makers came back and said, "We can't do it. We can't make it. We can't do it." You remember that?
 
 [02:14:58] Richard Perez:  
 Yes, I do.

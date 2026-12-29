@@ -2942,10 +2942,10 @@ I use it for recording other talk shows that are on the air when I'm on the air.
 Okay.
 
 [02:10:48] Art Bell:  
-So I can listen to my competition. Right. Okay.
+So I can listen to my competition. Competition.
 
-[02:10:51] Caller 20 (Andy):  
-One suggestion for NASA, I love.
+[02:10:49] Caller 20 (Andy):  
+Right. Okay. One suggestion for NASA, I love.
 
 [02:10:53] Art Bell:  
 All right. Take care. Right. Bye. That's what I use it for. I generally run it when I'm on the air. West of the Rockies. You're on the air. Hi.
@@ -3647,16 +3647,31 @@ I have no idea where that is.
 Well, that's where they lit off the big bombs.
 
 [02:36:34] Caller 30:  
-Oh, okay. All right. Right. And your website is. What's the address for that?
+Oh, okay.
+
+[02:36:35] Art Bell:  
+All right?
+
+[02:36:35] Caller 30:  
+Right. And your website is- What's the address for that?
 
 [02:36:39] Art Bell:  
 It's `www.artbell.com`.
 
-[02:36:40] Caller 30:  
-Okay. All right.
+[02:36:41] Caller 30:  
+Right.
 
-[02:36:41] Art Bell:  
-All right. Thank you, sir. Take care. That's it. That is my website. And just during the outage, incredibly, what are the odds of that? It clicked over to 5 million, and I verified that too. Ooh, this is a very strange night on Coast to Coast AM.
+[02:36:43] Caller 30:  
+Okay.
+
+[02:36:44] Art Bell:  
+All right?
+
+[02:36:44] Caller 30:  
+All right. Thank you, sir.
+
+[02:36:45] Art Bell:  
+All right. Take care. That's it. That is my website. And just during the outage, incredibly, what are the odds of that? It clicked over to 5 million, and I verified that too. Ooh, this is a very strange night on Coast to Coast AM.
 
 [02:37:45] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell.

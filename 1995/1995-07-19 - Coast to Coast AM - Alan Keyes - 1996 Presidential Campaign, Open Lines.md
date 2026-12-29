@@ -211,7 +211,13 @@ That's not true. The only way they reach that figure is by including as pro-choi
 Okay, but
 
 [00:14:57] Alan Keyes:  
-They are pro-lifers who disagree with me on a couple of points, but they are still in principle pro-life Americans. Right. And when you count them as pro-life, over 50% of the American people are pro-life.
+They are pro-lifers who disagree with me on a couple of points, but they are still in principle pro-life Americans.
+
+[00:15:02] Art Bell:  
+Right. Right.
+
+[00:15:03] Alan Keyes:  
+And when you count them as pro-life, over 50% of the American people are pro-life.
 
 [00:15:10] Art Bell:  
 All right. But but would they not? Would that not, two, that full two-thirds number be realized when people looked at your very strict definition of pro-life?

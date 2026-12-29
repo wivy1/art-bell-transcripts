@@ -1494,10 +1494,28 @@ So have you ever thought about robbing a bank or doing something equally?
 I can't find a good getaway man. That's the problem.
 
 [01:56:59] Art Bell:  
-You see, you really never. This is an honest question. Yeah. Have you ever considered anything really nefarious, and and based on what you believe? I think you know everybody has fantasies like
+You see, you really never- This is an honest question.
 
-[01:57:14] Matthew Alper:  
-I could.
+[01:57:01] Matthew Alper:  
+Yeah.
+
+[01:57:01] Art Bell:  
+Have you ever considered anything really nefarious, and-
+
+[01:57:06] Matthew Alper:  
+Um.
+
+[01:57:06] Art Bell:  
+Based on what you believe?
+
+[01:57:12] Matthew Alper:  
+I think, you know, everybody-
+
+[01:57:13] Art Bell:  
+That's an awfully big pause.
+
+[01:57:13] Matthew Alper:  
+You know, has fantasies like I could-
 
 [01:57:15] Art Bell:  
 I could have driven a truck through that pause.

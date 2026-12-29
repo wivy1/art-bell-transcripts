@@ -552,7 +552,7 @@ Titled "Do LDEs Emanate from Alien Probes?" Remember, my model is this is a prob
 LDEs? LDEs?
 
 [00:28:29] Richard C. Hoagland:  
-LDE is long-delayed echoes. There is a phenomenon in radio history.
+LDE is long-delayed echoes. There is a phenomena in radio history.
 
 [00:28:34] Art Bell:  
 I know all about it.
@@ -1441,7 +1441,13 @@ Oh, Kim. Turn-
 Can I turn my radio down?
 
 [01:36:07] Art Bell:  
-Yes, turn it off all the way. Actually, Kim, and tell us where you are again.
+Yes, turn it off all the way, actually, Kim.
+
+[01:36:09] Caller 1 (Kim):  
+Okay.
+
+[01:36:10] Art Bell:  
+And tell us where you are again.
 
 [01:36:11] Caller 1 (Kim):  
 I'm from Sylmar.
@@ -2113,7 +2119,13 @@ All right, west of the Rockies, You're on the air. Hello there.
 Hello.
 
 [02:22:38] Art Bell:  
-Hi, Dr. Mishlove and Art Bell.
+Hi.
+
+[02:22:39] Caller 12:  
+Hi.
+
+[02:22:39] Art Bell:  
+Dr. Mishlove and Art Bell.
 
 [02:22:41] Caller 12:  
 Hi there. Glad to hear ya.
@@ -2905,7 +2917,7 @@ Yeah.
 That's amazing.
 
 [03:06:33] Beverly Jaegers:  
-I do.
+Now I do-
 
 [03:06:34] Art Bell:  
 How long have you been at this?

@@ -39,8 +39,11 @@ With me right now is George Wingfield, who is from England, was here and one hou
 
 Now, having set this up and that these black and white photos in the film are extremely controversial, I would like to now go to George Wingfield, who is with me right here and who talked with Ray Santilli in London, just last Tuesday, about this film and what Ray Santilli is trying to do to prove whether or not it is actually film of an autopsy of a non-human being taken from somewhere in New Mexico in '47. And with me now is George Wingfield.
 
-[00:06:41] Linda Moulton Howe:  
-Hi, George.
+[00:06:41] George Wingfield:  
+Hi.
+
+[00:06:42] Linda Moulton Howe:  
+George,
 
 [00:06:42] Art Bell:  
 Hi, George.
@@ -485,7 +488,11 @@ Where are you, sir?
 [01:00:05] Caller 1:  
 I'm in Lexington, Kentucky.
 
-All right. It's interesting that you happen to mention Bigfoot because that was what my question was about.
+[01:00:06] Art Bell:  
+All right.
+
+[01:00:07] Caller 1:  
+It's interesting that you happen to mention Bigfoot because that was what my question was about.
 
 [01:00:12] Art Bell:  
 Good.
@@ -863,7 +870,19 @@ That's really something. I suppose that ball lightning though would have a great
 Yes, it would.
 
 [01:31:45] Art Bell:  
-So, boy, who knows? East of the Rockies, you're on the air with Greg Long. Hi. All right, turn your radio off if you would for us, please, and tell us where you're calling from.
+So, boy, who knows? East of the Rockies, you're on the air with Greg Long. Hi.
+
+[01:31:51] Caller 7:  
+Hi.
+
+[01:31:51] Art Bell:  
+Turn your radio off if you would for us, please,
+
+[01:31:53] Caller 7:  
+It's off.
+
+[01:31:54] Art Bell:  
+and tell us where you're calling from.
 
 [01:31:56] Caller 7:  
 Columbia, Missouri.
@@ -997,8 +1016,17 @@ That's right. Do you have any memory of what the weather was like?
 [01:42:09] Caller 8:  
 It was clear.
 
+[01:42:10] Greg Long:  
+It was clear.
+
+[01:42:11] Caller 8:  
+Mm-hmm.
+
+[01:42:12] Greg Long:  
+Okay, that's interesting.
+
 [01:42:13] Art Bell:  
-It was clear. Okay, that's interesting. That's a good report. Thank you. We're so far out of time, Greg. But I guess the reports. You know, on the other hand, I do understand why you're studying this. It's such an incredible phenomenon, and it's so widespread. That story, I guess, is fairly typical. Ball lightning, clear weather, energy. What's your best guess?
+That's a good report. Thank you. We're so far out of time, Greg. But I guess the reports. You know, on the other hand, I do understand why you're studying this. It's such an incredible phenomenon, and it's so widespread. That story, I guess, is fairly typical. Ball lightning, clear weather, energy. What's your best guess?
 
 [01:42:39] Greg Long:  
 Well, you put me on the spot, Art.

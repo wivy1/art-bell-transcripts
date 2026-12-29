@@ -3163,7 +3163,19 @@ That's right.
 I was wondering what ever happened after that. Did anything ever come out in the news? Was that a hoax? Was that?
 
 [02:35:00] Art Bell:  
-We certainly don't know that it was a hoax at all. No, absolutely not. What came out of it? Let's see. We never heard from him again, which you would expect, and there are no numbers you can call up there at Area 51 to ask about such sure. Now there was his girlfriend or wife. I think it was wife, and she was on her way. Was going to Area 51 to try and find him. Nor have we ever heard from her again. So, you know, if it was a hoax, there's there was more than one involved. It was very worked out very well indeed. You can either imagine it was a hoax or it wasn't. I don't know.
+We certainly don't know that it was a hoax at all. No, absolutely not. What came out of it? Let's see. We never heard from him again.
+
+[02:35:09] Caller 35:  
+Mm-hmm.
+
+[02:35:09] Art Bell:  
+Which you would expect, and there are no numbers you can call up there at Area 51 to ask about such things.
+
+[02:35:14] Caller 35:  
+Sure.
+
+[02:35:15] Art Bell:  
+Now there was his girlfriend or wife. I think it was wife, and she was on her way. Was going to Area 51 to try and find him. Nor have we ever heard from her again. So, you know, if it was a hoax, there's there was more than one involved. It was very worked out very well indeed. You can either imagine it was a hoax or it wasn't. I don't know.
 
 [02:35:38] Caller 35:  
 I see.
