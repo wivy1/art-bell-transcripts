@@ -413,7 +413,13 @@ You've heard that officially.
 No, I've heard it over the radio.
 
 [00:53:19] Art Bell:  
-Same place I got it. Yeah. So you don't know that to be true from official sources or how much connection do you still have?
+Same place I got it. Yeah. So you don't, you don't know that to be true from official sources.
+
+[00:53:26] Candice DeLong:  
+No.
+
+[00:53:26] Art Bell:  
+Or, or how much connection do you still have?
 
 [00:53:28] Candice DeLong:  
 Well, I still have a lot of friends that are in the bureau, but I don't have a security clearance anymore, so they can't talk to me about anything classified or even confidential. And I certainly wouldn't even ask them; wouldn't want them to get in trouble.
@@ -968,7 +974,25 @@ Now you mentioned that there's a foreign terrorism office within the FBI.
 Well, there's two types of terrorism. When I left, two types of terrorism. There's domestic terrorism and international terrorism.
 
 [01:36:59] Art Bell:  
-Right. Well, my question goes to this. We always thought the FBI did not operate offshore. Correct. You know, that's what the CIA's job is. They operate offshore. Correct. Supposed to anyway. So, are they holding to that really, or do we see FBI all over the world now?
+Right. Well, my question goes to this. We always thought the FBI did not operate offshore.
+
+[01:37:06] Candice DeLong:  
+Correct.
+
+[01:37:06] Art Bell:  
+You know, that's what the CIA's job is.
+
+[01:37:08] Candice DeLong:  
+Mm-hmm.
+
+[01:37:08] Art Bell:  
+They operate offshore.
+
+[01:37:10] Candice DeLong:  
+Correct.
+
+[01:37:10] Art Bell:  
+Supposed to anyway. So, are they holding to that really, or do we see FBI all over the world now?
 
 [01:37:20] Candice DeLong:  
 Both. First of all, when I mean by international terrorism is, for example, this the Al Qaeda threat would be considered international terrorism on our shores.

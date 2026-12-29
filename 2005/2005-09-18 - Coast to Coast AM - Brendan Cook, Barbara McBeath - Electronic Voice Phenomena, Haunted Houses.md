@@ -2416,7 +2416,7 @@ We have been able to correlate EMF, for you know EMF with EVP, and there, especi
 [02:29:29] Art Bell:  
 Well, as always with you two, it's a pleasure to have you on the air. It's always a little disturbing to have you on the air, and I don't see how you two sleep well at night.
 
-[02:29:45] Brendan Cook:  
+[02:29:45] Barbara McBeath:  
 I sleep real good.
 
 [02:29:46] Art Bell:  

@@ -776,7 +776,13 @@ Yep. Now the other thing, remember that Gary Sinise's character, he and his wife
 Yes.
 
 [00:50:29] Richard C. Hoagland:  
-And what happens to this astronaut? And by you know metonymy to him, she dies.
+And what happens to this astronaut? And by you know metonymy to him.
+
+[00:50:35] Art Bell:  
+Mm-hmm.
+
+[00:50:36] Richard C. Hoagland:  
+She dies.
 
 [00:50:36] Art Bell:  
 Right.
@@ -1643,7 +1649,7 @@ What you would have to do is to adapt to the creature which already was here, an
 That's right. They would have to take the most nearly similar species already adapted to this biosphere and blend a bit of their DNA with the species own DNA to produce a hybrid that was adapted to this biosphere yet had the intelligence and dexterity of the original species.
 
 [02:05:11] Art Bell:  
-Tom, when you see Kynthia's to the face based on what little information there was available in the latest photographs. What does that do to the numerical probability that this is not a natural formation?
+Tom, when you see Kynthia's additions to the face based on what little information there was available in the latest photographs. What does that do to the numerical probability that this is not a natural formation?
 
 [02:05:33] Tom Van Flandern:  
 Well, we in fact have used some of Kynthia's work in our analysis because, as she said, she has simulated both the Viking images and the MGS images with the correct perspective angles and lighting angles.

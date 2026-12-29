@@ -1150,7 +1150,13 @@ Right.
 And over 400 people packed house. Wasn't one negative question. They came at me with money to buy copies of this Blue Book Special Report 14. My boss's boss, three levels up, was there.
 
 [01:47:37] Art Bell:  
-All right. Very quickly toward the bottom of the hour here, Stanton. For years and years, the MJ-12 documents have been circulating now on the internet, and many people have sort of had them and read a little bit of them. After all these years, can you tell all the people out there that what they're reading these MJ-12 documents are the real McCoy?
+All right. Very quickly toward the bottom of the hour here, Stanton. For years and years, the MJ-12 documents have been circulating now on the internet,
+
+[01:47:48] Stanton Friedman:  
+Oh yeah.
+
+[01:47:48] Art Bell:  
+and many people have sort of had them and read a little bit of them. After all these years, can you tell all the people out there that what they're reading these MJ-12 documents are the real McCoy?
 
 [01:47:59] Stanton Friedman:  
 Well, okay, I can tell you that the original MJ-12 documents-the briefing for President-elect Eisenhower, this Cutler-Twining memo that I mentioned, yes-and the Forrestal- Truman-Forrestal letter.

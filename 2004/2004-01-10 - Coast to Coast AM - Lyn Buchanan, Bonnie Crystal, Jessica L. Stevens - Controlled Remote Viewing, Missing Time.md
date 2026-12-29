@@ -374,7 +374,13 @@ I wanted to call about the debris field around the rover.
 Yes.
 
 [00:27:32] Caller 4 (Michael):  
-And you know, I don't have a computer. I haven't seen the latest pictures, but I've been listening every night and had heard everyone describe what's there in great detail.
+And you know, I don't have a computer. I haven't seen the latest pictures, but I've been listening every night and had heard everyone describe what's there in
+
+[00:27:41] Art Bell:  
+Right.
+
+[00:27:41] Caller 4 (Michael):  
+great detail.
 
 [00:27:42] Art Bell:  
 Oh yes.
@@ -1661,7 +1667,13 @@ So, I mean, the question's there. How could something so momentous be missed?
 I wish I had an answer. I keep kicking myself, you know. Why didn't I sit down and figure something out? I'm not sure that anybody would have done anything about it if I had. But at the same time, I keep kicking myself, thinking, you know, surely I could have gotten this. Surely I could have found something out.
 
 [01:49:35] Art Bell:  
-No, but there is no question, Lyn, that if you had gone ahead and remote viewed that with an eye toward your trip to New York, and then you had written it down, or you know, had witnesses that you said this was in our immediate future, you'd be well, I don't know what you'd be right now. You'd probably be behind a closed door somewhere in some government building or something. And you'd probably have been questioned a whole lot. A lot of things would have happened to you, I suppose.
+No, but there is no question, Lyn, that if you had gone ahead and remote viewed that with an eye toward your trip to New York, and then you had written it down, or you know, had witnesses that you said this was in our immediate future,
+
+[01:49:52] Lyn Buchanan:  
+Sure.
+
+[01:49:54] Art Bell:  
+you'd be - well, I don't know what you'd be right now. You'd probably be behind a closed door somewhere in some government building or something. And you'd probably have been questioned a whole lot. A lot of things would have happened to you, I suppose.
 
 [01:50:11] Lyn Buchanan:  
 However, to be fair about that, there have been other instances where we have been tasked and have come up with information that would show that something was about to happen, and we have turned it in. And as a result of taking action on it, the thing didn't happen. And it gets back to the problem, like you were talking about earlier.
@@ -1679,7 +1691,13 @@ Well, you know, I've heard the Chinese might be having a program.
 Oh yeah, well those governments. Yeah, I mean I'm talking here about the U.S. government.
 
 [01:51:35] Art Bell:  
-Oh, I realize that. Yeah, we're building though to a point. I mean, if our enemies have it, and if it really works, which you're assuring us tonight it does, and every night you've ever been on, then what the hell's wrong with us? I mean, if our enemies have it, that's too much of an advantage.
+Oh, I realize that. Yeah, we're building though to a point. I mean, if our enemies have it, and if it really works, which you're assuring us tonight it does,
+
+[01:51:44] Lyn Buchanan:  
+Yeah.
+
+[01:51:44] Art Bell:  
+and every night you've ever been on, then what the hell's wrong with us? I mean, if our enemies have it, that's too much of an advantage.
 
 [01:51:54] Lyn Buchanan:  
 Yeah, yeah, it's as though you know we suddenly stopped using radar and said we don't believe in radar, so we quit using it. But every other country in the world had it.

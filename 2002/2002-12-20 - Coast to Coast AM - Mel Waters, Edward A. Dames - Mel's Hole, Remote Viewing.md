@@ -59,7 +59,7 @@ Well, I'm going to talk to you about kind of where we left off in Nevada.
 All right.
 
 [00:02:33] Mel Waters:  
-That would be- is it Nevada or Nevada?
+I think that would be- is it Nevada or Nevada?
 
 [00:02:35] Art Bell:  
 Well, I say Nevada. You know, I don't.
@@ -1654,7 +1654,13 @@ And tweak them and get them to do what you want, or at least monitor them. You h
 Of course.
 
 [01:35:47] Edward A. Dames:  
-What rods are? Are technology. Oh. They're living technology. They have adaptive behavior by design.
+Mm-hmm. What rods are, are technology.
+
+[01:35:53] Art Bell:  
+Oh.
+
+[01:35:53] Edward A. Dames:  
+They're living technology. They have adaptive behavior by design.
 
 [01:35:59] Art Bell:  
 Huh.

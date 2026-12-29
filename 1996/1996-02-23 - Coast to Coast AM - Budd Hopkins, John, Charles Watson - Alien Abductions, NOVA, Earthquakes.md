@@ -225,7 +225,19 @@ What did they Ask of you? I know that you volunteered to do certain things for t
 Well,
 
 [00:33:58] John Velez:  
-I'll tell you what. Because it was NOVA, the first night that I went there that I knew, I had been invited to Budd's house, and the staff, the producer, and the assistant producer, and someone else, and all the staff was there that evening. And I had jotted down some notes on the way because I know, I mean, I know how incredulous this all sounds, and I figured whatever kind of test they can do in order to help substantiate the claims we're making, you know, would be so much the better. Sure. And I wrote on a piece of paper. on a piece of paper. The first one was I suggested a complete psychological evaluation. I figured that that would be the very best way to eliminate psychopathology as an explanation. Absolutely. You know I could. You know I'm willing to talk to any doctors they chose and take any kind of tests they want. You know in order to prove my sanity. I also suggested that they come to my home and interview my family members to take readings to look for magnetic anomalies or unusual radiation levels. I figured maybe these things leave some kind of physical trace evidence. I'm not a scientist. I don't pretend to know. But I was trying to come up with the most practical kind of testing that I thought would help to prove the reality of what we're saying.
+I'll tell you what. Because it was NOVA, the first night that I went there that I knew, I had been invited to Budd's house, and the staff, the producer, and the assistant producer, and someone else, and all the staff was there that evening. And I had jotted down some notes on the way because I know, I mean, I know how incredulous this all sounds, and I figured whatever kind of test they can do in order to help substantiate the claims we're making, you know, would be so much the better.
+
+[00:34:28] Art Bell:  
+Sure.
+
+[00:34:28] John Velez:  
+And I wrote on a piece of paper. The first one was I suggested a complete psychological evaluation. I figured that that would be the very best way to eliminate psychopathology as an explanation.
+
+[00:34:45] Art Bell:  
+Absolutely.
+
+[00:34:45] John Velez:  
+You know I could. You know I'm willing to talk to any doctors they chose and take any kind of tests they want. You know in order to prove my sanity. I also suggested that they come to my home and interview my family members to take readings to look for magnetic anomalies or unusual radiation levels. I figured maybe these things leave some kind of physical trace evidence. I'm not a scientist. I don't pretend to know. But I was trying to come up with the most practical kind of testing that I thought would help to prove the reality of what we're saying.
 
 [00:35:24] Art Bell:  
 You invited real investigation.
@@ -362,7 +374,19 @@ All right.
 I'm going to let me read this to you on the air, if you'll allow me, please. This letter is dated October 19th, 1995 of last year, I had written a letter to them complaining about their choice of title because I thought they were sensationalizing the topic and setting a tone that didn't you know just didn't engender open mindedness or seriousness. And also, again in writing, requesting that they do all these tests. This is the response letter I got, dear John. Thank you for your thoughtful fax of last week. As far as the title for our Nova program,
 
 [00:46:13] Art Bell:  
-Okay, hold on, hold on, everybody, hold on a moment. We had a big tone there. I'm sorry. That's right. Please begin again, John.
+Okay, hold on, hold on, everybody, hold on a moment.
+
+[00:46:18] John Velez:  
+Right.
+
+[00:46:18] Art Bell:  
+We had a big tone there.
+
+[00:46:20] John Velez:  
+I'm sorry.
+
+[00:46:21] Art Bell:  
+That's right. Please begin again, John.
 
 [00:46:22] John Velez:  
 Okay, dear John, thank you for your thoughtful fax of last week. As far as the title for our Nova program goes, titles like teasers and promo spots are designed here by individuals not associated with the production, in other words, their marketing department, with the goal of bringing viewers to our programs. Listen to the language carefully here. According to them, a more subtle title would not serve the end of igniting interest in our program and bringing the widest possible PBS audience to the subject matter. In other words, you know, the sensational title will bring them more higher ratings. There was also another concern about this title. title. Susan and I. Susan is the assistant producer here. Susan and I proposed alien encounters or abducted by aliens, and our market research department determined that many viewers misread "quote aliens" as "quote illegal immigrants." Ah, I will certainly forward your letter and one from Budd Hopkins to our series producer and to our director of national programming. You've also asked why Nova did not expend the resources to conduct independent scientific tests to marshal evidence for or against the literal interpretation of the abduction story. As far as your willingness to take a polygraph test, let me assure you that nowhere in our program do we suggest that you or any abductees are being deceptive or dishonest. As you know, polygraph tests cannot address external realities, but rather only the belief one has in the truth of a fact event, as far as psychological tests go, our research has convinced us that adequate psychological tests have been undertaken by Budd Hopkins, John Mack, and from another point of view, the late Nick Spanos of Carleton University. Since nowhere in our program do we suggest any psychopathology on the part of the abductees, there was no need to undertake more tests to prove or disprove such pathology. As far as MRI or other scanning tests, now mind you, Art, I volunteered to expose my body to radiation so that these people could determine the presence or the lack of any foreign objects in my body. What's the response I get here? As far as MRI or other scanning tests to confirm the presence of alien tracking devices go, in principle, I would be willing to participate in such a test if a qualified, licensed, and independent physician believed there was a reasonable medical indication for the test. To expose any individuals to medical procedures without medical indication seems to me irresponsible and something NOVA cannot participate in. Should you or other abductees have need of such a test, however, NOVA would be happy. Now listen to the wording. NOVA would be happy to bring in an independent radiologist to observe the test and to analyze the results. In other words, if I went out and got a doctor to say that I needed these tests and then I paid for them, they would be willing to send an expert down to observe and analyze the results. I told Denise DiIanni, hey, listen, I volunteered to take the test, not pay for them. She closes the letter by saying, I hope this addresses some of your concerns, and I thank you again for your participation in our program. Sincerely, Denise DiIanni, who's the producer of this thing.
@@ -926,7 +950,13 @@ Yeah, yeah. I feel like the well, the you know, I'm beginning to become a believ
 Well, how does a geologist come to seismic windows? That's the working lingo of Gordon-Michael and Company.
 
 [01:30:05] Charles Watson:  
-Well, seismic windows has been around for a long time, and but it's a as a scientist, I look at these and and I've looked at and well, they give about a 50% chance that an earthquake might occur. But when you put all the factors together, and there are about 25 to 30 physical factors which can influence an earthquake, the percentage actually increases. And Gordon uses not only those but his own perceptive abilities and others to do this and in order to kind of alert people. And I in Gordon's in many of the conversations I've had with Gordon, it's really a sincere. We need to help people. We need to. I know. We need to really tell them that that things like this could happen.
+Well, seismic windows has been around for a long time, and but it's a as a scientist, I look at these and and I've looked at and well, they give about a 50% chance that an earthquake might occur. But when you put all the factors together, and there are about 25 to 30 physical factors which can influence an earthquake, the percentage actually increases. And Gordon uses not only those but his own perceptive abilities and others to do this and in order to kind of alert people. And I in Gordon's in many of the conversations I've had with Gordon, it's really a sincere. We need to help people. We need to-
+
+[01:30:50] Art Bell:  
+I know.
+
+[01:30:51] Charles Watson:  
+We need to really tell them that that things like this could happen.
 
 [01:30:54] Art Bell:  
 I try to tell my audience, Charles, that I you know I too I'm a friend of Gordon's, and I've had as many off-air conversations with the man as I have on, and he's no different off the air than he is on. His sincerity, the reason he's doing this, the level of feeling that he has, his record of accuracy, all of this comes crashing through to me in a private conversation with him, and a lot of people I keep feeling the need to say that to people who hear him on the air because I have no way of knowing whether people can perceive earthquakes, but if anybody can, he can. And if anybody is sincere, it's Gordon-Michael.
@@ -1192,10 +1222,16 @@ It is a foggy place.
 Yeah. Listen, getting serious again, what Gordon is calling for is truly frightening. The magnitudes of earthquakes that he's calling for truly are frightening, and we're here at the bottom of the hour again. But do you tend to think that Gordon is going to be correct when he talks about near-term serious earth movement on the west coast?
 
 [01:48:07] Charles Watson:  
-I believe it. It can be possible, and I want to talk to you about that more. All right.
+I believe it. It can be possible, and I want to talk to you about that more.
 
 [01:48:12] Art Bell:  
-Deep quake. Yeah. Deep. Oh yeah. I want to talk about deep quakes, and we're going to take calls. Charles Watson, a consulting geologist, is my guest. You're listening to a Friday night, Saturday morning, Coast to Coast AM.
+All right.
+
+[01:48:13] Charles Watson:  
+Deep quakes.
+
+[01:48:15] Art Bell:  
+Yeah. Deep. Oh yeah. I want to talk about deep quakes, and we're going to take calls. Charles Watson, a consulting geologist, is my guest. You're listening to a Friday night, Saturday morning, Coast to Coast AM.
 
 [01:48:35] Art Bell:  
 Now to Charles Watson in Reno, Nevada. He is a consulting geologist who knows Gordon-Michael Scallion. Charles, yes, okay. Let's for a second talk deep earthquakes. I, when I talked to you the other day, I recalled a news story, and fortunately, the news organizations, or at least the radio news organizations, which are better than television, did cover the South American quake. I'm trying to remember where it was, Ecuador, possibly, where there was this incredibly deep earthquake. Now most quakes occur near the surface, or 33 kilometers down, or not very far from the surface, compared to what occurred. What was that quake? How deep was it? What was it?

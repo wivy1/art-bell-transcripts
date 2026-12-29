@@ -47,10 +47,10 @@ It seemed like it was about five miles away.
 Okay,
 
 [00:07:48] Ken Johnston:  
-Or they wandered around to
+Or they wandered around
 
 [00:07:49] Richard C. Hoagland:  
-Join the rest of our folks who were out there doing their demonstrating thing. When we pulled into the demonstration, there were only up to about 50 people. I think at a high, they had diminished. There had been some interesting rainstorms. Florida does this in the winter.
+To join the rest of our folks who were out there doing their demonstrating thing. When we pulled into the demonstration, there were only up to about 50 people. I think at a high, they had diminished. There had been some interesting rainstorms. Florida does this in the winter.
 
 [00:08:04] Art Bell:  
 Yes,
@@ -1369,16 +1369,16 @@ Durham, California.
 Oh, California. I'm sorry. West of the Rockies. I don't know that. All right, go ahead.
 
 [01:54:05] Caller 6 (Evelyn):  
-Okay. Well, I had two two points to make. The first one was I haven't gone to church lately because I'm bothered by the doctrine of the churches. But I used to be pretty fundamental, go three times a week and all. But you know, there's a verse in John that says, "Other sheep have I which are not of this flock." That very well could mean aliens. My other point was everyone keeps talking about evolution and the seven-day theory. But but in Peter we read that to the Lord a thousand years. All
+Okay. Well, I had two two points to make. The first one was I haven't gone to church lately because I'm bothered by the doctrine of the churches. But I used to be pretty fundamental, go three times a week and all. But you know, there's a verse in John that says, "Other sheep have I which are not of this flock." That very well could mean aliens. My other point was everyone keeps talking about evolution and the seven-day theory. But but in Peter we read that to the Lord a thousand years is-
 
 [01:54:38] Art Bell:  
-Right, listen, dear. Let us not get into Bible quoting.
+All right, listen, dear. Let us not get into Bible quoting.
 
 [01:54:41] Caller 6 (Evelyn):  
-Oh no, I'm not quoting. I'm just saying that that time. Actually, you
+Oh no, I'm not quoting. I'm just saying that that time is-
 
-[01:54:44] Art Bell:  
-Weirdo.
+[01:54:43] Art Bell:  
+Actually, you were, though.
 
 [01:54:45] Caller 6 (Evelyn):  
 Time is endless.

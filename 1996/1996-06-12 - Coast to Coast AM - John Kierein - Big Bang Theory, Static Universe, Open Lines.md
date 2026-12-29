@@ -59,7 +59,13 @@ Okay, good. And the what scientists have been measuring the spectral lines of th
 Now he did not believe, it turns out, that that was due to the Doppler effect. He said that, in fact, he he even though he's credited with having discovered the Big Bang, he wrote a book called The Observational Approach to Cosmology that was a summary of some of his lectures that he gave at Oxford. And in it, he said, you know, I don't think that this really is a Big Bang. He said it's the if you had two galaxies that were equidistant away from us, and one of them was moving away from us, but the other was just sitting there, and somehow or other its light was losing energy as it came towards us, you could tell the difference between the two, because one of them, the one that's moving away from us, not only is each photon that comes out would be stretched out over the distance during the time that it takes for it to generate its frequency of light, but the distance between each photon would also stretch out, and so you wouldn't receive quite as many photons per second from one that's moving away from you than one that's sitting still.
 
 [00:12:31] Art Bell:  
-All right, let me try this again. The redshift then conventional wisdom said objects were moving away from us, and blue shift would show they're moving toward us. Is that right? We are not thought to be the center, much as we would like to be, of what was the Big Bang, correct?
+All right, let me try this again. The redshift then conventional wisdom said objects were moving away from us, and blue shift would show they're moving toward us. Is that correct?
+
+[00:12:43] John Kierein:  
+Right.
+
+[00:12:45] Art Bell:  
+We are not thought to be the center, much as we would like to be, of what was the Big Bang, correct?
 
 [00:12:53] John Kierein:  
 That's right. I think Big Bang theory has it that all galaxies are moving away from each other, and no matter where you stood, it would look like all the galaxies are moving away from you.
@@ -188,7 +194,13 @@ Would a static universe embrace the theory that things go on forever?
 Well, it turns out that before Hubble discovered this red shift, there had been many theories of the static universe that had been undertaken. Probably the most famous and one of the very best ones, indeed, is the Einstein static universe, which was a description of what the universe was like. And what Einstein did was he began to think about what would happen to a what he called a test mass. He say just take a small test mass, and he says I'm going to shoot this out at a constant velocity and let just let it go in free fall. Just let it respond to only two forces. Let it respond to gravity and let it respond to radiation pressure from the stars. And he discovered that in his theory that he came up with that, if you did this, eventually this mass would come back to where it started from, and it would travel a distance that he decided to define as what he called the radius of the universe. So there was just sort of a finite size to a static universe like this. That
 
 [00:28:17] Art Bell:  
-So, if you travel, in other words, I've got to constantly trying to get bring you back to Earth here. Sure. If you traveled and traveled and traveled, it says you would come back to your point of origin. A circle.
+So, if you travel, in other words, I've got to constantly trying to get bring you back to Earth here.
+
+[00:28:23] John Kierein:  
+Sure.
+
+[00:28:23] Art Bell:  
+If you traveled and traveled and traveled, it says you would come back to your point of origin. A circle.
 
 [00:28:30] John Kierein:  
 Right. He described this phenomenon as being like on the surface of a sphere, except he defined it as like a four-dimensional space that he had invented, such that it was a curved space that was closed. This turns out to be the kind of a universe that is called a closed, finite, and unbounded because there's no edge to it. You don't fall off the edge. You just sort of stay like on a spherical surface. But there's only a finite amount of area, or in this case, volume, in the in this universe. And if you were off to the left a little bit, you'd have the same size sphere, but it may not be exactly the same sphere that you could observe. So that was sort of an observable universe, but that was what he defined it as. Now it turns out that there's an interesting phenomenon associated with this, and that is that the size of this static universe is dependent upon the total amount of mass or the total amount of gravity there is in there, plus the total amount of radiation pressure that's in there. So if you if and that would define the radius of the universe. And after they discovered the Big Bang, they said, you know, we should have thought that maybe we should have predicted that there'd be a Big Bang because the static universe that I've come up with here is not really stable to a process. And by that, what he meant was, suppose we change the amount mass in this universe by converting it to radiation, like you see the sun doing all the time. It's slowly burning up its mass and converting to radiation.
@@ -391,7 +403,13 @@ Okay.
 I appreciate that. Thank you. West of the Rockies, you're on the air with John Kierein. Hi.
 
 [00:51:43] Caller 2 (Jennifer):  
-Oh, great, Art. This is Jennifer from Sonora, California. Yes. And I have a degree in Eastern science, very similar to the Dalai Lama. And in that, in my studies, I studied ancient Hindu astronomy, and I'm wondering if John has looked into that and studied any of that because it's very fascinating and it gives the origin of the universe and how it started according to their teachings.
+Oh, great, Art. This is Jennifer from Sonora, California.
+
+[00:51:48] Art Bell:  
+Yes.
+
+[00:51:49] Caller 2 (Jennifer):  
+And I have a degree in Eastern science, very similar to the Dalai Lama. And in that, in my studies, I studied ancient Hindu astronomy, and I'm wondering if John has looked into that and studied any of that because it's very fascinating and it gives the origin of the universe and how it started according to their teachings.
 
 [00:52:17] Art Bell:  
 All right. Anything, John?
@@ -1005,7 +1023,13 @@ I get to talk with a man behind the curtain.
 Yeah, that's right. The Wizard of Ooze.
 
 [01:48:00] Caller 17:  
-Yes. This is fantastic. I just woke up a while ago and caught the last part of the conversation with the physicist. Yes. This is just amazing. I have been thinking this way since I was in the very youngest years of my life, and the physics that we have today is like it's like a mere slice out of the pie of entire existence.
+Yes. This is fantastic. I just woke up a while ago and caught the last part of the conversation with the physicist.
+
+[01:48:07] Art Bell:  
+Yes.
+
+[01:48:08] Caller 17:  
+This is just amazing. I have been thinking this way since I was in the very youngest years of my life, and the physics that we have today is like it's like a mere slice out of the pie of entire existence.
 
 [01:48:26] Art Bell:  
 Well, I've got to admit, it could easily be, and I don't immediately see any hole in his theory or any larger hole than have you know people have been knocking in the big bang theory. So you know it could be either way.
@@ -1299,16 +1323,16 @@ It is very. What do you think about that new movie Independence Day?
 Ah, you're talking to somebody who owns a copy of the script.
 
 [02:04:14] Caller 20:  
-Oh
-
-[02:04:15] Art Bell:  
-My!
-
-[02:04:15] Caller 20:  
-That movie, the previews itself, it scared the life out of me.
+Oh, my! That movie, the previews itself have scared the life out of me.
 
 [02:04:19] Art Bell:  
-Yes, well, I think that's exactly what it's intended to do. Wow. Okay. Thank you very much, and I'm going to have to. All right, this was it. I'm sorry, I had it right the first time. The San Diego Union Tribune: Shots kill driver and Spring Valley passenger heard as car crashes. And so you might want to look that up, sir. It's Friday, June 7th, 1996, San Diego Union Tribune. West of the Rockies, you're on the air.
+Yes, well, I think that's exactly what it's intended to do.
+
+[02:04:24] Caller 20:  
+Wow. Okay.
+
+[02:04:24] Art Bell:  
+Thank you very much, and I'm going to have to. All right, this was it. I'm sorry, I had it right the first time. The San Diego Union Tribune: Shots kill driver and Spring Valley passenger heard as car crashes. And so you might want to look that up, sir. It's Friday, June 7th, 1996, San Diego Union Tribune. West of the Rockies, you're on the air.
 
 [02:04:52] Caller 21 (Russell):  
 Yeah, Art.
@@ -2594,7 +2618,7 @@ But fine. But you don't like Clinton so much. But where's the alternative, Miste
 Well, we're just going to have to turn up the heat on whoever takes his place. But you know, like the crook that you do know is worse than the crook that has not yet a chance to be the crook, you know. I mean, Clinton has to go.
 
 [02:54:45] Art Bell:  
-That's that's great. That's just great. I sorry. I'd rather talk about the chupacabra any day. Now, I don't. I don't see the interest in this election. Yeah, I don't like. I don't much like Clinton either. A number of things about Bill Clinton, but frankly, I don't see much difference. I really don't. Any issues you named? No difference. None. So, I don't know. You're talking about the difference in devils. That's not much to talk about, there, Mister Meister. Not much.
+That's that's great. That's just great. I sorry. I'd rather talk about the chupacabra any day. Now, I don't. I don't see the interest in this election. Yeah, I don't like. I don't much like Clinton either. A number of things about Bill Clinton, but frankly, I don't see much difference. I really don't. And the issues you named? No difference. None. So, I don't know. You're talking about the difference in devils. That's not much to talk about, there, Mister Meister. Not much.
 
 [02:55:29] Art Bell:  
 West of the Rockies, West of the Rockies, you're on the air.

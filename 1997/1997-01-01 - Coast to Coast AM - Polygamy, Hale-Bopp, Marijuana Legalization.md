@@ -772,7 +772,13 @@ Okay.
 If we have you on as a guest, we would allow you to do that, but under normal circumstances,
 
 [00:53:19] Caller 13 (Thomas):  
-Huh. Okay. Well, let me let me go on then with some of the things that I felt very was very neat within your the predictions, and that is in 1997, someone called in saying that New York was thought to be bombed, and I also have those same feelings. I looked. I got my information from the Bible. In fact, in Psalms, if you coincide the yearly events due to some of the things that go on, I feel very strongly, and yeah, it was the ninety sixth caller, in fact, which is this year '96. That's right. So, so they all line up.
+Huh. Okay. Well, let me let me go on then with some of the things that I felt very was very neat within your the predictions, and that is in 1997, someone called in saying that New York was thought to be bombed, and I also have those same feelings. I looked. I got my information from the Bible. In fact, in Psalms, if you coincide the yearly events due to some of the things that go on, I feel very strongly, and yeah, it was the ninety sixth caller, in fact, which is this year '96.
+
+[00:54:21] Art Bell:  
+That's right.
+
+[00:54:21] Caller 13 (Thomas):  
+So, so they all line up.
 
 [00:54:25] Art Bell:  
 All right. Well, very interesting. I will review your materials, and you never know-you might be guest material. If you were a terrorist, what target would you go after? Unfortunately, we are now in the era of terrorism, and we are going to be hit. We have been hit, and we will be hit again. Now, the question is, what would you hit for maximum terror? That's what you're trying to create. When terrorism, by its very nature, tries to scare people, and there are many, many, many targets of opportunity in the U.S. New York City, Washington, D.C. What manner of bomb would you use? Well, short of a nuclear device, frankly, I would think, and I'm sorry to say, and I'm not giving anybody any ideas, but a biological thing would be much worse, much more effective in a crowded metropolitan area. There is no question about that. East of the Rockies, you're on the air. Hello.
@@ -2563,7 +2569,13 @@ Yes, I'm calling about a. Last night, I was. I heard you from talking to Madman 
 Madman Marcum, yes.
 
 [01:50:20] Caller 36:  
-Yes, and I heard you mention the Philadelphia project. Yes. I was wondering if you could talk a little more about that. And I didn't know. I never heard about that.
+Yes, and I heard you mention the Philadelphia project.
+
+[01:50:25] Art Bell:  
+Yes.
+
+[01:50:25] Caller 36:  
+I was wondering if you could talk a little more about that. And I didn't know. I never heard about that.
 
 [01:50:35] Art Bell:  
 All right. I'll tell you what you do. Go out to your local video store tomorrow and rent a movie called The Philadelphia Experiment.
@@ -4204,7 +4216,13 @@ I think we can expect more meteorological commotions as the ocean water heats up
 Yep,
 
 [02:36:28] Caller 51:  
-Resulting from the birth and death of stars. Sure. And also the displacement of stars due to solar collisions. Excuse me, which could send a rogue star system our way, impacting the Oort cloud as well, and displacing the jet stream. And if the system, and if the rogue system has an Oort cloud with up to 1,000 comets, could enter the solar system, according to the Astronomy Magazine of this month.
+Resulting from the birth and death of stars.
+
+[02:36:31] Art Bell:  
+Sure.
+
+[02:36:31] Caller 51:  
+And also the displacement of stars due to solar collisions. Excuse me, which could send a rogue star system our way, impacting the Oort cloud as well, and displacing the jet stream. And if the system, and if the rogue system has an Oort cloud with up to 1,000 comets, could enter the solar system, according to the Astronomy Magazine of this month.
 
 [02:37:07] Art Bell:  
 1,000 comets?

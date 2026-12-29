@@ -248,7 +248,13 @@ Yeah, and this was even prior, I believe, to Spielberg's movie.
 Close Encounters.
 
 [00:12:48] Caller 2 (Mark):  
-Close Encounters, when they had that little warm and fuzzy guy showing up on Halloween. I'm walking towards his house and I see what appeared to be a guy. He had a big, giant, a big bald head. He had his back to me, and it looked like someone in a costume. And this was up in the Los Angeles area, and I thought, you know, somebody got a costume from a Hollywood studio.
+Close Encounters, when they had that little warm and fuzzy guy showing up on Halloween.
+
+[00:12:53] Art Bell:  
+Uh-huh.
+
+[00:12:53] Caller 2 (Mark):  
+I'm walking towards his house and I see what appeared to be a guy. He had a big, giant, a big bald head. He had his back to me, and it looked like someone in a costume. And this was up in the Los Angeles area, and I thought, you know, somebody got a costume from a Hollywood studio.
 
 [00:13:13] Art Bell:  
 A really good one.
@@ -1064,7 +1070,7 @@ And you're right about the fax machine.
 Oh yeah. I mean, you know, you deal with him long enough, you know that's you don't send stuff like that. And that's true with anybody that's really handling this sort of information. You've got to be very, very cautious. And that would include emails to Father Malachi on anything specific.
 
 [00:53:51] Art Bell:  
-Does the other side have ways of monitoring? I mean, even our own government with Echelon monitors email and channels.
+Does the other side have ways of monitoring? I mean, even our own government with Echelon monitors email and telephone and faxes and-
 
 [00:54:00] Kathleen Keating:  
 Sure. The Internet's a big playground for the demonic forces. They use it quite extensively. I know as a fact that they have targeted television this year in order to get into your homes. And if you've noticed, a lot of people have written me saying, "Boy, people are getting more irritable lately."

@@ -1548,7 +1548,7 @@ No, I that's a very cogent description, and it's interesting you talk about the 
 Oh well, then the name of your book and even its subtitle really are misleading.
 
 [02:22:51] Peter Ward:  
-No, the Earth.
+No, the Earth, because Earth-
 
 [02:22:53] Art Bell:  
 Well, I mean, according to you, they are. Yes, you're saying that that that. Well, maybe it is pretty common.

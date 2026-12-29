@@ -743,7 +743,13 @@ Archangel Michael.
 Archangel Michael, Lord Michael, Lord Gabriel, Archangel Gabriel.
 
 [00:31:28] Art Bell:  
-What are you religious person? Are you a religious person?
+What- are you religious person?
+
+[00:31:31] Stan Johnson:  
+Huh?
+
+[00:31:32] Art Bell:  
+Are you a religious person?
 
 [00:31:35] Stan Johnson:  
 Ah, not exactly. I believe from my heart. I go from what my heart tells me. My Bible is my heart. My church is my heart. I don't go to church. I am an ordained minister, but I do spiritual healing. So rather, I'm an instrument of it. Jesus and God gives me the power to do that. I do that. I had to be ordained because they told me psychic healing was against the law. So it cost me $25 for five councilmen and ministers to sign the papers and hand them in.

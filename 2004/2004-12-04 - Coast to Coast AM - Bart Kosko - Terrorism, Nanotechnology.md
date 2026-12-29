@@ -456,7 +456,13 @@ Maybe a little off the subject, but we live here in Reno, Nevada, in a gated com
 No, there's no need.
 
 [00:39:28] Caller 7 (Axel):  
-Okay, we'll keep. There's not too many, but this is the one that we live in, and it seems that we have a group of people, homeowners association, you know, with CC&Rs and things like that.
+Okay, we'll keep. There's not too many, but this is the one that we live in.
+
+[00:39:32] Art Bell:  
+Mm-hmm.
+
+[00:39:33] Caller 7 (Axel):  
+And it seems that we have a group of people, homeowners association, you know, with CC&Rs and things like that.
 
 [00:39:40] Art Bell:  
 Yes.

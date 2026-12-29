@@ -695,7 +695,13 @@ Thank you. Before we even begin, there is something new or old or something diff
 That's right. I have a new website set up by my friend Michael Phillips. It's `www.mkaku.org`. That's M-K-A-K-U dot org. So it's a new website. It's revised every few months, and I think it's a fantastic website designed by my friend Michael Phillips. It's M-K-A-K-U dot org.
 
 [00:46:21] Art Bell:  
-All right, wonderful. My webmaster is putting up a link then as we speak. All right. Well, gosh, where are you even to begin, Doctor? What makes somebody like yourself even want to be a physicist? I mean, if you go back, a lot of parents will probably want to hear this. If you go back to your early life, what was it that sent you in the direction that you went?
+All right, wonderful. My webmaster is putting up a link then as we speak.
+
+[00:46:25] Michio Kaku:  
+Mm-hmm.
+
+[00:46:26] Art Bell:  
+All right. Well, gosh, where are you even to begin, Doctor? What makes somebody like yourself even want to be a physicist? I mean, if you go back, a lot of parents will probably want to hear this. If you go back to your early life, what was it that sent you in the direction that you went?
 
 [00:46:44] Michio Kaku:  
 Well, you know, I think when a kid is about 10, 11, 12, before they hit 13, that's when they're ripe to really have their eyes open to the wonders of physics and cosmology and science. By the time they hit 13, 14, puberty kicks in. The hormones kick in, right?
@@ -779,7 +785,13 @@ So the New York Times article headline was really full of it.
 That's right. However, this is very interesting for what is called quantum computers. One day we may be able to replace silicon with light beams, and if we can then stop a light beam by having it absorbed by a gas molecule, then we can use it to compute. You see, and so this may usher in something called the post-silicon era, an era 20, 30 years down the line when silicon power is exhausted and Silicon Valley becomes a rust belt. And so when Silicon Valley becomes a rust belt, we're going to have to go to the next generation beyond silicon, and that's where we may be able to use optical computers and quantum computers.
 
 [00:51:46] Art Bell:  
-How far? Do you have any idea how far they're going to be able to go with silicon? In other words, about every what is it? 6, 18 months they double. They double the speed, right?
+How far? Do you have any idea how far they're going to be able to go with silicon? In other words, about every what is it? six- 18 months they double.
+
+[00:51:56] Michio Kaku:  
+18 months.
+
+[00:51:57] Art Bell:  
+They double the speed, right?
 
 [00:51:57] Michio Kaku:  
 That's right. But Moore's law will collapse in about 20 years. I wrote an article for Time magazine about two months ago about this. In 20 years' time, we're going to see Silicon Valley turned into a rust belt, and you may see Bill Gates selling pencils and on the unemployment line down there. You may see a lot of Silicon Valley moguls bankrupt when we exhaust the power of silicon and we no longer have the doubling time of 18 months. At that point, we have to go to a new generation of computers, like quantum computers, optical computers, there's a whole generation of computers based on molecules, like DNA, for example.
@@ -1568,7 +1580,13 @@ When you are a Type One civilization, you have an operating moon base, in which 
 Is that right?
 
 [01:58:28] Michio Kaku:  
-That's right. That's why the movie became super mystical. It's actually the most scientifically correct encounter with a Type Three civilization. He cut the first 5 minutes of his own film, and so all these astrophysicists who were going to talk about encounters with alien life and explain this whole thing were cut.
+That's right. That's why the movie became super mystical. It's actually the most scientifically correct
+
+[01:58:33] Art Bell:  
+Huh.
+
+[01:58:34] Michio Kaku:  
+encounter with a Type Three civilization. He cut the first 5 minutes of his own film, and so all these astrophysicists who were going to talk about encounters with alien life and explain this whole thing were cut.
 
 [01:58:48] Art Bell:  
 I wonder if that footage exists somewhere.

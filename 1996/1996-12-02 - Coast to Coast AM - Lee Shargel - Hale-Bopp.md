@@ -233,7 +233,13 @@ Okay. Now, imagine the same thing happening in outer space. Giant waves of gravi
 That I can imagine that.
 
 [00:11:12] Lee Shargel:  
-Okay. Now, imagine if you say were you were a surfer, a galactic surfer, and you had a ship like a surfboard, and you got it into that wave on the crest of it, it would push you along much faster than if you were traveling under normal propulsion.
+Okay. Now, imagine if you say were you were a surfer, a galactic surfer, and you had a ship like a surfboard, and you got it into that wave on the crest of it-
+
+[00:11:24] Art Bell:  
+Mm-hmm.
+
+[00:11:25] Lee Shargel:  
+It would push you along much faster than if you were traveling under normal propulsion.
 
 [00:11:31] Art Bell:  
 Understandable.

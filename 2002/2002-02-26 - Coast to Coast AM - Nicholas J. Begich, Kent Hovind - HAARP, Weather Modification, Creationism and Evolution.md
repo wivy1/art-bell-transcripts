@@ -1154,7 +1154,13 @@ There's some evidence for that in the way we proceed down here.
 Well, yes, I would agree.
 
 [01:15:56] Art Bell:  
-There's not much anybody in charge, yeah, or at least effectively in charge.
+There's not much anybody in charge.
+
+[01:15:58] Kent Hovind:  
+Yeah.
+
+[01:15:58] Art Bell:  
+Or at least effectively in charge.
 
 [01:16:00] Kent Hovind:  
 Makes you wonder sometimes.

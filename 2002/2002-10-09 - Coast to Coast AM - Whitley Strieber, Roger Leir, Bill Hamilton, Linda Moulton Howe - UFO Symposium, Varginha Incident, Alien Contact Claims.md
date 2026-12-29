@@ -410,13 +410,31 @@ Well, I don't know. I keep looking for good news. I must tell you, I was delight
 And it's split in two,
 
 [00:46:42] Whitley Strieber:  
-And split in two, and it's and but that's not really our issue. Our problem is this: as you will recall, the thing that triggers ice ages is the stopping or collapsing down from the north and up from the extreme south of ocean currents, and this is caused by the flowing of a tremendous amount of fresh water into the ocean.
+And split in two, and it's and but that's not really our issue. Our problem is this: as you will recall, the thing that triggers ice ages is the stopping or collapsing down from the north and up from the extreme south of ocean currents, and this is caused by the flowing of a tremendous amount of fresh water
+
+[00:47:09] Art Bell:  
+Uh-huh.
+
+[00:47:10] Whitley Strieber:  
+into the ocean.
 
 [00:47:11] Art Bell:  
-And they're measuring 20% salinity changes right now.
+Yeah, and they're measuring 20% salinity changes right now.
 
 [00:47:14] Whitley Strieber:  
-Right now, the very kind of salinity changes that caused this to happen. 15%.
+Right now,
+
+[00:47:15] Art Bell:  
+Incredible.
+
+[00:47:15] Whitley Strieber:  
+the very kind of salinity changes
+
+[00:47:17] Art Bell:  
+I know.
+
+[00:47:17] Whitley Strieber:  
+that caused this to happen fifteen thousand years ago.
 
 [00:47:19] Art Bell:  
 They're also measuring a slowing of the currents. I mean, I like they're collapsing. All of this is incredible. And that being said, we have a movie coming out.
@@ -1343,7 +1361,13 @@ Well, I attempt to be conservative, but I'm sure that some people would say that
 Now, all perspective, I suppose. All right, Bill, tell us this story of Burisch.
 
 [01:49:53] Bill Hamilton:  
-Well, let me give a little background. Of course, I've been interested in the Nevada Test Site, Area 51, since 1984. Met John Lear in 1988. Went through the whole Bob Lazar story. Paid a lot of visits out there, and over the course of that time, several people, retired military, ex-military engineers, various types that I interviewed had a story to tell about some very firsthand personal involvement. However, their personal involvement ended, let's say, with their military career, whatever particular job they had at the time. And then I heard this story about 1996 from a retired mechanical engineer from Las Vegas, whose name was Bill Uhouse. And Bill Uhouse said that he worked on some very top-secret, compartmentalized type programs that involved engineering. What he called the simulator for flying discs.
+Well, let me give a little background. Of course, I've been interested in the Nevada Test Site, Area 51,
+
+[01:50:00] Art Bell:  
+Oh, yes.
+
+[01:50:01] Bill Hamilton:  
+since 1984. Met John Lear in 1988. Went through the whole Bob Lazar story. Paid a lot of visits out there, and over the course of that time, several people, retired military, ex-military engineers, various types that I interviewed had a story to tell about some very firsthand personal involvement. However, their personal involvement ended, let's say, with their military career, whatever particular job they had at the time. And then I heard this story about 1996 from a retired mechanical engineer from Las Vegas, whose name was Bill Uhouse. And Bill Uhouse said that he worked on some very top-secret, compartmentalized type programs that involved engineering. What he called the simulator for flying discs.
 
 [01:51:11] Art Bell:  
 Ha! Simulator.

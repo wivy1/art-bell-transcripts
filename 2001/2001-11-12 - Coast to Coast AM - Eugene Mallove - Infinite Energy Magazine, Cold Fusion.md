@@ -1315,7 +1315,13 @@ Get a photocopy and everything. Well, it's interesting. Howard Johnson was a mag
 Is this the hotel guy?
 
 [02:16:55] Eugene Mallove:  
-No, no, has nothing to do with that. Howard Johnson. He's actually still alive, I believe, in Virginia someplace. But he wants to be very quiet. He's not. He'll take this to the grave with him, I think. But he did get patents, and he almost didn't get a patent, the United States patent, except he did exhibit a linear motor. They say, which means that a linear demonstration, should I say, whereby a magnet pulled a magnet into a tunnel, a magnet was pulled from start from a starting stop from a stop right into a little tunnel configuration, and then it shot out at the other end with excess energy, and that's amazing.
+No, no.
+
+[02:16:56] George Noory:  
+It's a different Howard Johnson.
+
+[02:16:56] Eugene Mallove:  
+Has nothing to do with that Howard Johnson. He's actually still alive, I believe, in Virginia someplace. But he wants to be very quiet. He's not. He'll take this to the grave with him, I think. But he did get patents, and he almost didn't get a patent, the United States patent, except he did exhibit a linear motor. They say, which means that a linear demonstration, should I say, whereby a magnet pulled a magnet into a tunnel, a magnet was pulled from start from a starting stop from a stop right into a little tunnel configuration, and then it shot out at the other end with excess energy, and that's amazing.
 
 You're not supposed to be able to do that with magnets.
 
@@ -2118,7 +2124,7 @@ Yeah. We have just rediscovered the universe because the ether is the largest fr
 It to get the full physics of it requires in-depth building up of a theoretical framework to describe it. Just as we have
 
 [03:16:42] George Noory:  
-Now, tell me in layman's terms.
+Now, tell me in layman's terms here.
 
 [03:16:43] Eugene Mallove:  
 Okay, right now the way physicists view the universe is this: there's a vacuum, space time, and there's matter. Okay.
@@ -2540,10 +2546,19 @@ What is phenomenal this is more or less a comment, more than anything else. Alth
 Need heads to roll. I'd say that.
 
 [03:44:13] Caller 29 (Michael):  
-But also, I mean, we're living in a day and age where these guys, I believe, in Boston, across the nation, with French fry grease, and there's a multitude of things that are out there. My mind being totally coarsed by entities within our government and probably without, from without of our government. But we need to come to some consensus at some point that it'd be more advantageous for us to go ahead and get off of this fossil fuel addiction as soon as possible. Before I
+But also, I mean, we're living in a day and age where these guys, I believe, in Boston, across the nation, with French fry grease, and there's a multitude of things that are out there. My mind being totally coarsed by entities within our government and probably without, from without of our government. But we need to come to some consensus at some point that it'd be more advantageous for us to go ahead and get off of this fossil fuel addiction
+
+[03:44:45] George Noory:  
+Uh-huh.
+
+[03:44:45] Caller 29 (Michael):  
+as soon as possible, before it gets us all.
+
+[03:44:46] George Noory:  
+Absolutely.
 
 [03:44:47] Eugene Mallove:  
-Fully agree with it, and I'm working almost round the clock, you might say, for that very purpose.
+I fully agree with it, and I'm working almost round the clock, you might say, for that very purpose.
 
 [03:44:54] Caller 29 (Michael):  
 Well, I wish you all the luck, and hopefully, at some point here in the near future, these theories will come to some validative.

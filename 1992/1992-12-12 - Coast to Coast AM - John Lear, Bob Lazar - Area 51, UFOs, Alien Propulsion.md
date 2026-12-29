@@ -2580,10 +2580,16 @@ Hi, I have two questions.
 All right.
 
 [03:28:01] Caller 27:  
-The first was you said mentioned something about when you die, your soul goes to heaven, and aliens. No, I'm sorry. When you die, the aliens take your soul to another planet.
+The first was you said mentioned something about when you die, your soul goes to heaven, and aliens. No, I'm sorry. When you die, the aliens take your soul to another planet?
 
 [03:28:12] Art Bell:  
-No, is there not? No, see, how did you hear all that, John? Tell them what you know about souls and containers and such.
+No, I-
+
+[03:28:13] Caller 27:  
+Did you say that?
+
+[03:28:14] Art Bell:  
+No, see, how did you hear all that? John, tell them what you know about souls and containers and such.
 
 [03:28:21] John Lear:  
 You know, it's just theory that supposedly the aliens refer to us in containers. Now, if by saying containers they mean that we contain the soul, then obviously they are doing experiments with the soul. And when you die, supposedly they collect the soul and they put it in another container. And I don't know that to be true.
@@ -2859,8 +2865,8 @@ No.
 [03:37:32] Art Bell:  
 All right. Good morning, on the first-time caller line, you're on the air, Coast to Coast AM, with Art Bell, John Lear.
 
-[03:37:41] Caller 32 (Billy):  
-Is this Art Bell?
+[03:37:39] Caller 32 (Billy):  
+Is this, is this Art Bell?
 
 [03:37:42] Art Bell:  
 It is. Yes.

@@ -167,7 +167,7 @@ Right. He was just. It was shaking. So.
 Right out of *The Exorcist*, huh? Sure.
 
 [00:08:16] Stephanie:  
-Is it scary?
+It's scary, you know.
 
 [00:08:17] Art Bell:  
 All right, and so you went in there?
@@ -1700,7 +1700,7 @@ And-
 Yeah, well, we heard the 90s in Minnesota. So in other words, all of that heat is about to meet up with something.
 
 [01:31:32] Warren Faidley:  
-Absolutely, the moisture up there and the heat and those of the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `stormchaser.com` on the left-hand side. There's actually a little graphic there from the SPC, and you can click on there. It'll give you all the data.
+Absolutely, the moisture up there and the heat and those of the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `stormchaser.com` on the left-hand side. There's actually a little graphic there from the SPC, and you can click on there. It'll give you all the, all the data.
 
 [01:31:57] Art Bell:  
 Where is it? I'm on your page.
@@ -2135,10 +2135,10 @@ It would, it would completely stop, and the lightning would go off, and then it 
 Sir, you were in an extremely dangerous situation. The two-meter antenna Warren is a short antenna,
 
 [01:57:20] Warren Faidley:  
-Right? Yeah,
+Right. Yeah, we have-
 
-[01:57:20] Art Bell:  
-Maybe 19 inches, or maybe double that, but no bigger. And so for that to be picking up, that means that he was in the immediate electrical field, immediately under electrical field of a storm, yes?
+[01:57:21] Art Bell:  
+Maybe, maybe 19 inches, or maybe double that, but no bigger. And so for that to be picking up, that means that he was in the immediate electrical field, immediately under electrical field of a storm, yes?
 
 [01:57:33] Warren Faidley:  
 Oh, absolutely. Matter of fact, our chase vehicles we probably have four or five antennas on there for CBs and scanners and cell phones and all kinds, and also two-meter, 440 rigs we carry to communicate, and I

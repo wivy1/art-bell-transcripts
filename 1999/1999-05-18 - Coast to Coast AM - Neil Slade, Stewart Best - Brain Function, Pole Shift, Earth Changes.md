@@ -625,7 +625,13 @@ This changes everything. Some people, you know, some people listening to the rad
 Right.
 
 [00:35:25] Neil Slade:  
-Just amazing things. Most of us, it's more subtle. And you accumulate the effects of opening up the frontal lobes, and then you start, you know, after time and practice of clicking the amygdala forward as you go through your daily activities, you know, the ESP begins to happen spontaneously. The telepathy happens spontaneously without you even trying. You just notice these things start to happen.
+Just amazing things. Most of us, it's more subtle. And you accumulate the effects of opening up the frontal lobes, and then you start, you know, after time and practice of clicking the amygdala forward as you go through your daily activities, you know, the ESP begins to happen spontaneously. The telepathy happens spontaneously
+
+[00:35:54] Art Bell:  
+Gotcha.
+
+[00:35:55] Neil Slade:  
+Without you even trying. You just notice these things start to happen.
 
 [00:35:58] Art Bell:  
 Wow.
@@ -1504,7 +1510,19 @@ So Adam basically screwed it up for all of us.
 Everybody. Yes. Exactly. And the Lord came down, Jesus Christ came down to effect what He termed rebirth, in which the people of the world who would come to Him could be- through this rebirth, have their spirits resurrected in the love that they originally had. And of course, the world rejects that message, basically.
 
 [01:39:27] Art Bell:  
-Well, all right, let's look around at a few other things. Columbine, children killing children, apparently mindlessly, things that we absolutely can't understand. Columbine was just the worst and the biggest and the most recent, but it's been going on for several years now. This incredible problem with our young people. Now, now, adult crime is going down.
+Well, all right, let's look around at a few other things. Columbine, children killing children,
+
+[01:39:35] Stewart Best:  
+Mm-hmm.
+
+[01:39:35] Art Bell:  
+Apparently mindlessly,
+
+[01:39:38] Stewart Best:  
+Mm-hmm.
+
+[01:39:38] Art Bell:  
+Things that we absolutely can't understand. Columbine was just the worst and the biggest and the most recent, but it's been going on for several years now. This incredible problem with our young people. Now, now, adult crime is going down.
 
 [01:39:53] Stewart Best:  
 Yes.
@@ -2674,7 +2692,13 @@ That's music that kind of goes down into the middle of your soul. You know, it's
 Yes, I believe this.
 
 [02:44:43] Art Bell:  
-Whether you want to talk to the scientists who talk about the Big Bang and all that, or you want to talk to people like yourself who, no doubt believe in creation as described in the Bible, there was a beginning of everything, of what we are, who we are, what's here, and time. Could there be an end to time, Stewart?
+Whether you want to talk to the scientists who talk about the Big Bang and all that, or you want to talk to people like yourself who, no doubt believe in creation as described in the Bible, there was a beginning of everything, of what we are, who we are, what's here, and time.
+
+[02:45:02] Stewart Best:  
+Yes.
+
+[02:45:02] Art Bell:  
+Could there be an end to time, Stewart?
 
 [02:45:04] Stewart Best:  
 Oh, definitely. Eternity in the Scripture is not endless time; it's the absence of time. It's a whole new dimension.

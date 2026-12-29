@@ -91,11 +91,11 @@ Well, you don't have to wait for my show, sir. It's already on.
 [00:23:24] Caller 1:  
 Oh, I know, but I mean, I'm going to be waiting for Gordon-Michael Scallion.
 
-[00:23:29] Art Bell:  
-I know. Yeah, he's going to be good.
+[00:23:27] Art Bell:  
+Gordon-Michael Scallion, yeah, I know.
 
-[00:23:30] Caller 1:  
-I think. I've never heard him talk before. I've only heard rumors about him.
+[00:23:29] Caller 1:  
+Yeah. He's going to be good, I think. I've never heard him talk before. I've only heard rumors about him.
 
 [00:23:33] Art Bell:  
 All right. Well, the rumors end tonight, and you will hear Gordon. Thank you. West of the Rockies, you're on the air. Hello.

@@ -1608,7 +1608,22 @@ Yes.
 Good evening.
 
 [01:45:20] Caller 23:  
-And hey, fascinating subject. One thing I haven't heard of, though, in a long time is that I remember before when I used to hear UFO stories, I always heard stuff about Men in Black. Yep. Oh, yeah. And I don't hear that sort of thing associated with UFO stories anymore. I'm wondering if it still goes on.
+And hey, fascinating subject. One thing I haven't heard of, though, in a long time is that I remember before when I used to hear UFO stories, I always heard stuff about Men in Black.
+
+[01:45:34] Peter Davenport:  
+Yep.
+
+[01:45:34] Art Bell:  
+Oh, yes.
+
+[01:45:35] Caller 23:  
+And I don't hear that sort of thing associated with UFO stories anymore. I'm wondering-
+
+[01:45:38] Art Bell:  
+It's a- it's a-
+
+[01:45:39] Caller 23:  
+If it still goes on.
 
 [01:45:41] Art Bell:  
 All right. Good point. Good question. Men in Black. I remember that. Are you getting anything more about it, Peter?

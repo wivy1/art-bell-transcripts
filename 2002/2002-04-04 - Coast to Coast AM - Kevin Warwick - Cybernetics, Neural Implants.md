@@ -1289,7 +1289,13 @@ Okay, so the connections are not only melding themselves in the direction of you
 Exactly. Yeah. The nerves are a bit. It's a bit like a freeway to the brain, or in this case, from the brain down to the hand. That's exactly what it is. Very high-speed route.
 
 [01:28:11] Art Bell:  
-Now, do we know for a fact? We know so little about nerves. Do we know for a fact? And I know we touched on this in the last program, but it's so intriguing to me that the nerves that go or make their way from the brain to the hand and the arm are only pathways that have to do with the movement of the fingers and the arm and the articulation and all the rest of it, or is it somewhat possible that the neural connections that you're establishing that are going to your brain could deliver messages in a bidirectional manner that would have nothing at all to do with your hand or your arm?
+Now, do we know for a fact? We know so little about nerves. Do we know for a fact? And I know we touched on this in the last program, but it's so intriguing to me that the nerves that go or make their way from the brain to the hand and the arm
+
+[01:28:27] Kevin Warwick:  
+Yeah.
+
+[01:28:27] Art Bell:  
+Are only pathways that have to do with the movement of the fingers and the arm and the articulation and all the rest of it, or is it somewhat possible that the neural connections that you're establishing that are going to your brain could deliver messages in a bidirectional manner that would have nothing at all to do with your hand or your arm?
 
 [01:28:55] Kevin Warwick:  
 Ah, well, that's the thing, because as well as the movement, which is down from the brain to the fingers, you've got the route back as well. The touch and pain, all of those sensations, they're being delivered back up to the brain.
@@ -1655,7 +1661,31 @@ Which was coming from a computer which you plan to hook up to, I know. Would you
 Well, this is a big question. We've got a team of guys here ready, but it's dependent on my reaction, I guess. So if there is a something that's extremely painful, a big negative, then the hope is that I will still be mentally capable of either saying to someone, "Okay, switch it off," cut it off, or doing it myself, even if physically I can't actually operate something with my hand.
 
 [02:02:29] Art Bell:  
-But I mean, if you just suddenly realize, forget the pain. Let's say it's not pain. Let's just say that you're immediately, overwhelmingly immersed in a cyber world, a whole new world. Would you attempt to disconnect immediately, or do you think you're so much scientist you'd sit there and let it happen?
+But I mean, if you just suddenly realize, forget the pain.
+
+[02:02:32] Kevin Warwick:  
+Yeah.
+
+[02:02:32] Art Bell:  
+Let's say it's not pain. Let's just say
+
+[02:02:34] Kevin Warwick:  
+Oh, sure.
+
+[02:02:34] Art Bell:  
+That you're immediately, overwhelmingly immersed in a cyber world,
+
+[02:02:40] Kevin Warwick:  
+Yeah.
+
+[02:02:40] Art Bell:  
+A whole new world.
+
+[02:02:41] Kevin Warwick:  
+Yeah.
+
+[02:02:42] Art Bell:  
+Would you attempt to disconnect immediately, or do you think you're so much scientist you'd sit there and let it happen?
 
 [02:02:49] Kevin Warwick:  
 Oh, I'd go for it. Yeah, I'd go for it. If it was the experience would be absolutely incredible. And the thing is, you don't know. Could you repeat it? I mean, you might have through just a particular circumstance gained that experience, which would be fantastic. And it might not be something. If you switched it off, you could repeat immediately. So it would be to go for it.

@@ -86,7 +86,19 @@ I was a 911 dispatcher.
 I thought that was so cool.
 
 [00:08:03] Art Bell:  
-In Monterey County, I did it for one year, and then I thought I was going absolutely insane, and I decided it wasn't for me. You know, I took the job home. It's a very serious job. Oh yeah. At any given moment, I was keeping track of 20, 25 sometimes, police cars, what they were doing, where they were, whether or not they were in danger at any given moment, dispatching fires in the area, and handling a bank of 911 calls.
+In Monterey County, I did it for one year, and then I thought I was going absolutely insane, and I decided it wasn't for me.
+
+[00:08:10] Leland Gregory:  
+Mm-hmm.
+
+[00:08:11] Art Bell:  
+You know, I took the job home. It's a very serious job.
+
+[00:08:13] Leland Gregory:  
+Oh yeah.
+
+[00:08:14] Art Bell:  
+At any given moment, I was keeping track of 20, 25 sometimes, police cars, what they were doing, where they were, whether or not they were in danger at any given moment, dispatching fires in the area, and handling a bank of 911 calls.
 
 [00:08:28] Leland Gregory:  
 Right.
@@ -295,8 +307,14 @@ You know, if you're a genius, you don't usually hear things called genius-proof,
 [00:18:02] Art Bell:  
 No, that's true. The work you do is important, although I don't know why.
 
-[00:18:08] Leland Gregory:  
-Can I quote you on that? Art Bell says. Art Bell says.
+[00:18:10] Art Bell:  
+It's, it-
+
+[00:18:11] Leland Gregory:  
+Can I quote you on that? Art Bell says-
+
+[00:18:14] Art Bell:  
+Yeah, Art Bell says.
 
 [00:18:15] Art Bell:  
 But that's the only way I can think about it. It's important because it entertains and it's funny.
@@ -938,7 +956,13 @@ All right.
 But you'll have to call back on the business line. Thank you.
 
 [00:36:18] Leland Gregory:  
-See, there's that dark sense of humor. If I shoot him, would it be an emergency? Sure would. Sure would. Then you can call me back, but until then, call the business line.
+See, there's that dark sense of humor. If I shoot him, would it be an emergency? Sure would.
+
+[00:36:23] Art Bell:  
+It sure would.
+
+[00:36:25] Leland Gregory:  
+Then you can call me back, but until then, call the business line.
 
 [00:36:28] Art Bell:  
 I wonder if they would dispatch on that. You know, just the possibility of the threat that the guy might go over there and shoot somebody. They actually might dispatch on that.
@@ -1028,7 +1052,13 @@ The greatest call. The greatest call ever.
 That's got to be one of the greatest calls ever, ever made to any dispatch center anywhere.
 
 [00:40:51] Leland Gregory:  
-Right. And I'm hot on the trail of finding the actual dispatcher who took the call. I've got a lead from a detective agency in Poughkeepsie, New York. Really. Claims ownership of that call, and I'm tracking it down now. I've also got a dispatch center in Houston, Texas, that claims that the call came from there too. Ah.
+Right. And I'm hot on the trail of finding the actual dispatcher who took the call. I've got a lead from a detective agency in Poughkeepsie, New York.
+
+[00:41:01] Art Bell:  
+Really?
+
+[00:41:01] Leland Gregory:  
+Claims ownership of that call, and I'm tracking it down now. I've also got a dispatch center in Houston, Texas, that claims that the call came from there too. Ah.
 
 [00:41:12] Art Bell:  
 You know what I'd like to do? I'd like to interview Joe.
@@ -1790,7 +1820,13 @@ She was a cute little one, wasn't she?
 Yeah, it's just a really charming story, and it ends well, and it's just very funny. Well, and what's funny, as Homer Simpson would say, "It's funny because it's true."
 
 [01:00:13] Art Bell:  
-Yeah, because it's true. That's right, and that's why everybody can identify with these kinds of things.
+Yeah, because it's true. That's right.
+
+[01:00:13] Leland Gregory:  
+Yeah.
+
+[01:00:14] Art Bell:  
+And that's why everybody can identify with these kinds of things.
 
 [01:00:17] Leland Gregory:  
 Mm-hmm. And there's a lot of samples. When I wrote the book, "What's the Number for 911?" I came across just a ton of transcripts that I was unable to find the actual audio for. But I put the transcripts in the book. So "What's the Number for 911?" It has about 170 stories and transcripts, and the CD Wacky 911 has, like I said, about 44 tracks and is about an hour in length.
@@ -3875,7 +3911,13 @@ Go over the edge too. And it's stuff like this that you know the straw that brok
 Exactly. Yeah.
 
 [01:54:38] Art Bell:  
-All right. Let's see. Where are we? Where are we here? We were at.
+All right. Let's see. Where are we?
+
+[01:54:40] Leland Gregory:  
+Where are we here?
+
+[01:54:41] Art Bell:  
+We were at-
 
 [01:54:42] Leland Gregory:  
 See, there's a cute one. See, we're kind of running out of- "Escaped Cow" is kind of fun. That's about five or six dispatchers, several police officers chasing a black Angus cow through the streets.
@@ -4544,7 +4586,13 @@ And you can hear the frustration. What's your last name?
 It's like God. It's probably Stenzlowski or something like that.
 
 [02:07:51] Art Bell:  
-For God's sake, just get them over here. Oh man, that's funny. That is absolutely a riot. And of course, the other really, really funny one is Joe and the deer. Oh yeah. And you're not going to believe this, and one never knows. We'll see what we have here, but believe it or not, I have the man who claims that he's the dispatcher who took that call? Let's see if he really is. Hello there.
+For God's sake, just get them over here. Oh man, that's funny. That is absolutely a riot. And of course, the other really, really funny one is Joe and the deer.
+
+[02:08:00] Leland Gregory:  
+Oh yeah.
+
+[02:08:00] Art Bell:  
+And you're not going to believe this, and one never knows. We'll see what we have here, but believe it or not, I have the man who claims that he's the dispatcher who took that call? Let's see if he really is. Hello there.
 
 [02:08:19] Caller 1 (Don):  
 Hello and good evening. This is Don. Don from Houston, Texas.

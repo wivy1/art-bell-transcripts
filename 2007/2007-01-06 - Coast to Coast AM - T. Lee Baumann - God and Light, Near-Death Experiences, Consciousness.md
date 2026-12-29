@@ -583,7 +583,13 @@ Yes, yes.
 Exactly.
 
 [00:53:11] Art Bell:  
-Black holes can swallow light virtually or bend it. Yes. But I wasn't aware of a connection between light and consciousness, and I've been doing a great deal of talking and interviewing on the subject of consciousness. It's fascinating to me, but I've not heard anybody try to show a relationship between light and consciousness. So that's new for me, and I'd very much like to hear about it.
+Black holes can swallow light virtually or bend it.
+
+[00:53:14] T. Lee Baumann:  
+Yes.
+
+[00:53:15] Art Bell:  
+But I wasn't aware of a connection between light and consciousness, and I've been doing a great deal of talking and interviewing on the subject of consciousness. It's fascinating to me, but I've not heard anybody try to show a relationship between light and consciousness. So that's new for me, and I'd very much like to hear about it.
 
 [00:53:40] T. Lee Baumann:  
 I think using the actual word consciousness is something that can be argued, but let me tell you how physicists actually came to coin that term for light. There was a series of experiments in the early 1900s, known as the double slit series of experiments, and if you read about notables, including Nobel Prize winners like Richard Feynman, he discusses this experiment, the double slit experiment, which was the original experiment in the series. He describes it as being impossible. Those are his words, absolutely impossible.

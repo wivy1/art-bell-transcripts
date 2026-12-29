@@ -716,7 +716,7 @@ Minerals that you would find, for example, in a volcanic area or something like 
 Well, it still doesn't sound like water.
 
 [00:47:06] James McCanney:  
-No, and it doesn't sound like dust. And they know that this did not form in a cold environment of outer space.
+No, and it doesn't sound like dust. And they know that this did not form in a cold environment of outer space. So-
 
 [00:47:13] Art Bell:  
 So what did they say? Well, there was water there, but you know it evaporated.
@@ -1573,10 +1573,10 @@ Well, that's if that's true. It's extremely sad.
 And can we allow government agencies to be in control of these when they have political agendas? To not scare the people, or to you know say things that are politically correct. A volcano going off in the Western U.S. isn't exactly a politically correct statement.
 
 [01:42:52] Art Bell:  
-Well, I mean, for example, last night on 60 Minutes, they pointed out that one of the Democrat administrations tried to pressure Hansen into saying that it was actually worse than it was at that time, and he wouldn't do that either. I just thought I'd throw that in for balance. So, agendas, yes, they seem to carry the day, don't they? Right,
+Well, I mean, for example, last night on 60 Minutes, they pointed out that one of the Democrat administrations tried to pressure Hansen into saying that it was actually worse than it was at that time, and he wouldn't do that either. I just thought I'd throw that in for balance. So, agendas, yes, they seem to carry the day, don't they?
 
 [01:43:17] James McCanney:  
-And it's unfortunate when scientists. The other unfortunate thing is it's hard to get a group of scientists in a room and have them all agree.
+Right. And it's unfortunate when scientists. The other unfortunate thing is it's hard to get a group of scientists in a room and have them all agree.
 
 [01:43:27] Art Bell:  
 Yes, for sure,
@@ -2067,8 +2067,11 @@ I have a couple quick questions. One of them is: Have we ever got a manned vehic
 [02:04:57] James McCanney:  
 Well, I don't personally know. I have my doubts. Right. The that's a problem. It's a very serious problem, and NASA's one of their major two programs. They have two programs that are cover all programs within NASA. One is called Living with a Star, and that program. The other one is called Sun-Earth Connection. But the Living with the Star program is to learn how to deal with space radiation. And one of their they have hundreds of scientists right now trying to figure out how to safely maneuver through the Earth near Earth radiation belts, which are the Van Allen belts. So that is a huge ongoing issue, and a lot of people are working on it. But to answer your question, I don't. I can't personally say yes or no to that.
 
+[02:05:49] Art Bell:  
+Wow.
+
 [02:05:49] Caller 12 (Jean):  
-Wow! Right.
+Right.
 
 [02:05:50] Art Bell:  
 All right.

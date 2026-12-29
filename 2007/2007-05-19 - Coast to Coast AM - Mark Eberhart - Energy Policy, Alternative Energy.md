@@ -965,7 +965,7 @@ And it was horrible. I remember going through exactly the same thing, and it was
 Well, perhaps the Canadians, yes.
 
 [01:06:03] Mark Eberhart:  
-But nonetheless, yes, it's a frightening situation, particularly that the oil is sitting in the hands of people who are not countries that I think we should be dependent upon.
+But nonetheless, yes, it's a frightening situation, particularly that the oil is sitting in the hands of people who are not countries that I think we should be dependent upon. And-
 
 [01:06:20] Art Bell:  
 If you were the president of the United States, what would your directives be? What would you change right now?
@@ -1204,8 +1204,8 @@ Yeah. So that makes it very much a national security issue. If you're saying you
 [01:30:35] Mark Eberhart:  
 Yeah, absolutely. And the logic not to be doing something, I do not understand.
 
-[01:30:44] Art Bell:  
-Well, ah, I kind of don't know where to go from here. I mean, we obviously agree, and we're both frustrated at a lack of any real action moving us in a different direction. I just don't get it. I mean, here we are trying to take words out of scientists' mouths so we don't worry people as to protect the continuing use of fossil fuels from people we hate or hate us.
+[01:30:42] Art Bell:  
+Hmm. Well, ah, I kind of don't know where to go from here. I mean, we obviously agree, and we're both frustrated at a lack of any real action moving us in a different direction. I just don't get it. I mean, here we are trying to take words out of scientists' mouths so we don't worry people as to protect the continuing use of fossil fuels from people we hate or hate us.
 
 [01:31:14] Mark Eberhart:  
 Right.

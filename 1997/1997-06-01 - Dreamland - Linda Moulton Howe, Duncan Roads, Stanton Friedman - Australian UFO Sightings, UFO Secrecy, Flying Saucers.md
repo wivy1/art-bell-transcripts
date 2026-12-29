@@ -257,7 +257,13 @@ Yes, and not only that, he never reported seeing string holding these things tog
 All right. Well, this is very impressive and undeniable. If your soulmate Phil Klass were here, what would he say, confronted with what you just said?
 
 [00:53:45] Stanton Friedman:  
-Phil with Dither, he would say that well, the Major Marcel he lied all about his background because there's a guy named Robert Todd who's shown that his military record was a bunch of lies. He to say things. You can't sue for somebody who's dead, unfortunately. So Major Marcel's son, who himself handled wreckage and recognizes wreckage, he served the military aircraft accident investigative team. Yes. He cannot sue on behalf of his father because you can't libel a dead man.
+Phil with Dither, he would say that well, the Major Marcel he lied all about his background because there's a guy named Robert Todd who's shown that his military record was a bunch of lies. He to say things. You can't sue for somebody who's dead, unfortunately. So Major Marcel's son, who himself handled wreckage and recognizes wreckage, he served the military aircraft accident investigative team.
+
+[00:54:13] Art Bell:  
+Yes.
+
+[00:54:13] Stanton Friedman:  
+He cannot sue on behalf of his father because you can't libel a dead man.
 
 [00:54:18] Art Bell:  
 I talked to the major's son here on the air. I interviewed him extensively, and he remembers the symbols on the bars, for example.
@@ -527,7 +533,13 @@ And I must tell you that Richard C. Hoagland came to visit me within the last we
 Okay. I think we got to go out west.
 
 [01:21:49] Art Bell:  
-Yeah, looks like you've got to come out west. Well, I know you are coming to Roswell after all. Oh yeah. Yeah. So you'll be a hop, skip, and a jump and away, and you never know. Somebody may yet talk me to coming down to Roswell.
+Yeah, looks like you've got to come out west. Well, I know you are coming to Roswell after all.
+
+[01:21:53] Stanton Friedman:  
+Oh yeah. Yeah.
+
+[01:21:54] Art Bell:  
+So you'll be a hop, skip, and a jump and away, and you never know. Somebody may yet talk me to coming down to Roswell.
 
 [01:22:02] Stanton Friedman:  
 For the big event.

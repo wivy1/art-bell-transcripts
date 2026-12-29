@@ -434,7 +434,7 @@ And you know, not only that, it's at the same time. There's a lot. There's still
 You mean doing all those dumb basic things?
 
 [00:40:59] Caller 6 (Andy):  
-Yeah. Yeah. Really.
+Yeah. Yeah. Really. Really.
 
 [00:41:01] Art Bell:  
 All right. Thank you. Yeah, you're so exactly right. I mean, look around you. Come on, wake up and look around you and look at what's going on. And if basic survival protection, I mean, going crazy with it. Nobody has to jump into fatigues or anything. But if you don't have a little bit of food on hand, emergency supplies of some kind, and light and radio, blah blah blah, then you're crazy. In this day and age, you're absolutely crazy. You just don't care. And actually, you know what? I do understand that. There really are some people who don't want to think about it, don't care, and are basically saying to themselves, "If it happens, then I just might as well go." You know, they have that attitude. It is an attitude. East of the Rockies, you're on the air. Hi.
@@ -2888,7 +2888,7 @@ Tell your boyfriend to walk out of their building. NASA does not have the power 
 I know. It's already done with. They dropped the servers, but they have this computer in Washington D.C. We don't know.
 
 [02:47:23] Disorder:  
-Can you repeat that? I can't hear.
+Can you repeat that, Art? I can't hear.
 
 [02:47:25] Art Bell:  
 Well, she said the computer is in Washington D.C.

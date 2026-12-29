@@ -1375,7 +1375,7 @@ Okay.
 There was an experiment done at a Midwestern University back in the '70s, and it was grant money in reference to the possibility of a mind experiment, if you will, in reference to taking and just concentrating on the construction of a barn. And university students stood around in a circle, concentrated on all of the construction elements, be it the bolts and the
 
 [02:22:59] Art Bell:  
-In the old days they used to take a hammer and nails and help build it. Now you're saying they stand around and instructed to get.
+In the old days they used to take a hammer and nails and help build it. Now you're saying they stand around and instruct it to get done?
 
 [02:23:06] Caller 17:  
 They actually took an old barn that they went and studied carefully before they went and did this experiment with these university students, and they actually demolished the barn, and that was the end of the experiment.

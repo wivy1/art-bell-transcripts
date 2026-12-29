@@ -170,7 +170,13 @@ Right,
 And there's no way it could have been jet planes.
 
 [00:08:20] Jen:  
-No, no, they were flying much faster. Could you? They were very close together.
+No, no, they were flying much faster.
+
+[00:08:23] Art Bell:  
+Could you-
+
+[00:08:23] Jen:  
+They were very close together.
 
 [00:08:26] Art Bell:  
 All right. To you, were they? Obviously, there was enough of a light for you to discern some kind of shape.
@@ -980,7 +986,19 @@ I'm absolutely positive and without doubt, and I can tell you how.
 Please.
 
 [00:47:56] Caller 4 (Jean):  
-In 1957, my brother Jim was killed in an accident. He was only 23, and he had been in the army and a local police officer. And it was a very tragic thing, as you can well imagine. And as the years passed, you know, he was sadly missed. And more years passed, and my mother became very, very ill. And in 1983, we lost her to cancer. So the house was sold.
+In 1957, my brother Jim was killed in an accident. He was only 23, and he had been in the army and a local police officer.
+
+[00:48:06] Art Bell:  
+Mm-hmm.
+
+[00:48:07] Caller 4 (Jean):  
+And it was a very tragic thing, as you can well imagine.
+
+[00:48:10] Art Bell:  
+Of course.
+
+[00:48:10] Caller 4 (Jean):  
+And as the years passed, you know, he was sadly missed. And more years passed, and my mother became very, very ill. And in 1983, we lost her to cancer. So the house was sold.
 
 [00:48:24] Art Bell:  
 Right.
@@ -1382,7 +1400,19 @@ And you know that's strange anyway. But what had happened was the doors were loc
 Oh yes.
 
 [01:14:09] Caller 8:  
-And you know I've done that a thousand times, and I always just pass that off as just a glance of something, and you're not sure what it was and you know you jump to conclusions on it. I never listened to her. Yes. And but it got more and more and more, and finally one day I'm laying in bed. This is in the daytime. I worked third shift, so I had my windows all aluminum foiled, so it was good and dark in there, and I had a fan going, so I wouldn't hear the outside noise. Yeah. I've been in bed probably about I guess maybe 10 minutes, and I wasn't asleep yet, and my bed started trembling. Like what it would tremble is if a large truck had drove by.
+And you know I've done that a thousand times, and I always just pass that off as just a glance of something, and you're not sure what it was and you know you jump to conclusions on it.
+
+[01:14:17] Art Bell:  
+A lot of-
+
+[01:14:17] Caller 8:  
+So I never listened to her.
+
+[01:14:19] Art Bell:  
+Yes.
+
+[01:14:19] Caller 8:  
+And, uh, but it got more and more and more and more, and finally one day I'm laying in bed. This is in the daytime. I worked third shift, so I had my windows all aluminum foiled, so it was good and dark in there, and I had a fan going, so I wouldn't hear the outside noise. Yeah. I've been in bed probably about I guess maybe 10 minutes, and I wasn't asleep yet, and my bed started trembling. Like what it would tremble is if a large truck had drove by.
 
 [01:14:44] Art Bell:  
 Yes.
@@ -1394,7 +1424,13 @@ I sat up in my bed. I'm thinking this is weird, and it keeps on trembling. So I 
 Oh man.
 
 [01:15:22] Caller 8:  
-Set, and I'm being honest, and set on the bed. Yes. You know, when somebody sits on the bed, you can feel it.
+Set, and I'm being honest, and set on the bed.
+
+[01:15:24] Art Bell:  
+Yes.
+
+[01:15:24] Caller 8:  
+You know, when somebody sits on the bed, you can feel it.
 
 [01:15:26] Art Bell:  
 Oh yes.
@@ -1544,7 +1580,13 @@ Five or six is old enough never to forget that.
 Yeah, I always remember that.
 
 [01:24:20] Art Bell:  
-All right, thanks. All right, thank you. Take care. Oh, I don't know if I like that one at all. A giant hand moving this couch, sliding it fast across the floor, and then chasing you into the bedroom. And your already swollen bladder, you fling yourself into bed as you know you would, right? I would. And there is the hand above the bed. International line, you're on the air. Hello.
+All right, thanks.
+
+[01:24:21] Caller 9 (Everett):  
+All right, thank you.
+
+[01:24:22] Art Bell:  
+Take care. Oh, I don't know if I like that one at all. A giant hand moving this couch, sliding it fast across the floor, and then chasing you into the bedroom. And your already swollen bladder, you fling yourself into bed as you know you would, right? I would. And there is the hand above the bed. International line, you're on the air. Hello.
 
 [01:24:49] Caller 10 (Elizabeth):  
 Hi, Art. It's Elizabeth in Oshawa.
@@ -1631,7 +1673,13 @@ So during the service, a guest medium. It was a very nice elderly lady. She didn
 In the middle of the air.
 
 [01:28:06] Caller 10 (Elizabeth):  
-Yeah, like clairvoyant. It was just like a big TV screen, you know, superimposed. Yes. I see things like that quite often, but it always startles me. And there he is, hanging in the air, just from his arms up, and he had them folded, and he was smoking this big cigar, and which was usual for him. But I couldn't figure out. Well, what the heck am I seeing Uncle Jack for, you know? And so I puzzled all the way home, and that thought just stayed with me. I could actually still see it in my mind.
+Yeah, like clairvoyant. It was just like a big TV screen, you know, superimposed.
+
+[01:28:10] Art Bell:  
+Yes.
+
+[01:28:11] Caller 10 (Elizabeth):  
+I see things like that quite often, but it always startles me. And there he is, hanging in the air, just from his arms up, and he had them folded, and he was smoking this big cigar, and which was usual for him. But I couldn't figure out. Well, what the heck am I seeing Uncle Jack for, you know? And so I puzzled all the way home, and that thought just stayed with me. I could actually still see it in my mind.
 
 [01:28:36] Art Bell:  
 Sure.
@@ -1742,7 +1790,13 @@ At this point, I think that they didn't want to experience anything else that ev
 Great.
 
 [01:35:50] Caller 11 (Michael Coleman):  
-So as I ascended up this dark stairway up into the upper level, of course all the lights were off, and I proceeded to walk around, and about five minutes. I felt a cold spot in the middle of the dining room. Yes. At that point, I had heard footsteps coming up the stairway, only to find that it was my friend Scott, who has now become my administrative officer for the organization. And he joined me in trying to find this cold spot. Now, keep in mind, this was a July evening. Temperature outside was relatively about maybe 82, 83 degrees.
+So as I ascended up this dark stairway up into the upper level, of course all the lights were off, and I proceeded to walk around, and about five minutes. I felt a cold spot in the middle of the dining room.
+
+[01:36:04] Art Bell:  
+Yes.
+
+[01:36:04] Caller 11 (Michael Coleman):  
+At that point, I had heard footsteps coming up the stairway, only to find that it was my friend Scott, who has now become my administrative officer for the organization. And he joined me in trying to find this cold spot. Now, keep in mind, this was a July evening. Temperature outside was relatively about maybe 82, 83 degrees.
 
 [01:36:26] Art Bell:  
 Right.
@@ -1805,7 +1859,13 @@ You got on the damn thing?
 Oh yeah.
 
 [01:38:02] Art Bell:  
-Well, it's no wonder you're in the business now, because none of us would do any of that junk.
+Well, it's no wonder you're in the business now,
+
+[01:38:05] Caller 11 (Michael Coleman):  
+Yeah.
+
+[01:38:05] Art Bell:  
+because none of us would do any of that junk.
 
 [01:38:08] Caller 11 (Michael Coleman):  
 So, anyways, I followed it down and entered into the main floor area where everyone was away in a back room where no one was able to push the call, but my friend Scott had then met me downstairs, and we decided to call it an evening, and I would come back and do a full investigation later on. Well, as we were leaving, we noticed that the window on that second floor near that elevator had been frosted over.
@@ -1817,10 +1877,16 @@ Frosted over.
 Frosted over.
 
 [01:38:34] Art Bell:  
-So that's where the.
+So that's where the-
 
-[01:38:35] Caller 11 (Michael Coleman):  
-Those were fine. That's where the cold spot was. Yeah. And now, consequently, in an epilogue, I tried following up to see if I can get back in there. The night manager that I knew had consequently quit, claiming that lights turned on, off by themselves.
+[01:38:34] Caller 11 (Michael Coleman):  
+All the other windows were fine. Now keep in mind, this was a July evening.
+
+[01:38:35] Art Bell:  
+That's where the cold spot went. Yeah.
+
+[01:38:38] Caller 11 (Michael Coleman):  
+And now, consequently, in an epilogue, I tried following up to see if I can get back in there. The night manager that I knew had consequently quit, claiming that lights turned on, off by themselves.
 
 [01:38:48] Art Bell:  
 Don't blame them a bit. Yep.
@@ -1922,7 +1988,13 @@ Well, I felt that I, you wouldn't think that. That's what was kind of surprising
 I know, but nuns are supposed to go to heaven without passing go.
 
 [01:44:35] Caller 12 (Sandia):  
-Well, that's that. That was what was surprising to us. And the other thing that we thought was odd was that the nun who had invited us there, who was quite gifted psychically, actually didn't feel any of this, though she appeared uneasy to us. But she wasn't able to name it the way that we were. So we did this ceremony, and immediately to us the atmosphere appeared to change. It was kind of like on hold. Like we had permission to stay there, and shortly after we finished the ceremony, the nun who had invited us there came back from San Francisco, and the minute she stepped in the door, she looked around and said, "Oh my God, it feels so different here now." And so we proceeded with the workshop over the next several days, and though we felt much more comfortable there, strange things continued to happen, especially somehow with me, like I was some kind of conduit for energy or something, because every time I would go to turn on a lamp or a light switch for an overhead light, the bulb would pop. The glass wouldn't break, but the filament would pop, and the bulb would be useless. And eventually, I went through every single extra light bulb in the house, almost 50 light bulbs, and finally we decided that I was no longer allowed to operate any of the light switches, and other people had to do it for me. And for some time after that, even in other houses that I would stay, I would have similar experience with light switches, or like an earlier caller tonight, various appliances would turn themselves on and off, especially televisions and clothes dryers in the middle of the night. And then after a few weeks, it sort of dissipated.
+Well, that's that. That was what was surprising to us. And the other thing that we thought was odd was that the nun who had invited us there, who was quite gifted psychically, actually didn't feel any of this, though she appeared uneasy to us. But she wasn't able to name it the way that we were. So we did this ceremony, and immediately to us the atmosphere appeared to change. It was kind of like on hold. Like we had permission to stay there, and shortly after we finished the ceremony, the nun who had invited us there came back from San Francisco, and the minute she stepped in the door, she looked around and said, "Oh my God, it feels so different here now." And so we proceeded with the workshop over the next several days, and though we felt much more comfortable there, strange things continued to happen, especially somehow with me, like I was some kind of conduit for energy or something, because every time I would go to turn on a lamp or a light switch for an overhead light, the bulb would pop. The glass wouldn't break, but the filament would pop, and the bulb would be useless.
+
+[01:45:47] Art Bell:  
+Yep.
+
+[01:45:47] Caller 12 (Sandia):  
+And eventually, I went through every single extra light bulb in the house, almost 50 light bulbs, and finally we decided that I was no longer allowed to operate any of the light switches, and other people had to do it for me. And for some time after that, even in other houses that I would stay, I would have similar experience with light switches, or like an earlier caller tonight, various appliances would turn themselves on and off, especially televisions and clothes dryers in the middle of the night. And then after a few weeks, it sort of dissipated.
 
 [01:46:24] Art Bell:  
 Well, I've got a lot of electronics around here. I wouldn't let you anywhere near my house.
@@ -2063,7 +2135,19 @@ That's more like it.
 One of the only smart callers here, I guess.
 
 [01:50:57] Art Bell:  
-Well, you know, I understand the guy who was in the business. He would go investigate. Obviously, he was very curious. But for everybody else, I'd turn tail. I'm with you, and I'd run. And that's what you did.
+Well, you know, I understand the guy who was in the business. He would go investigate. Obviously, he was
+
+[01:51:03] Caller 13 (Stephen):  
+That's very true.
+
+[01:51:03] Art Bell:  
+very curious. But for everybody else, I'd turn tail.
+
+[01:51:06] Caller 13 (Stephen):  
+Right.
+
+[01:51:06] Art Bell:  
+I'm with you, and I'd run. And that's what you did.
 
 [01:51:09] Caller 13 (Stephen):  
 Right. And so, I get back into the classroom, and we're trying to tell the other guys, and they're all skeptical about it. And they're like, "Yeah, yeah, right." And my younger brother, who happens to be asleep across the room from me right now, I'm trying to keep quiet. He looks out the door and just points. His wife, his eyes wide as saucers, and we all look, and there's a huge, I mean, unhumanly huge arm.
@@ -2189,7 +2273,13 @@ And the funny thing that I didn't find out till later was they only showed we ki
 It was in the pictures.
 
 [02:02:58] Caller 14 (Sean):  
-Oh, it was in the pictures. Yeah, we're almost positive that what happened was this fire that had happened up there probably took this maid's life, and they were her pictures, and no one knew about it. But she was, I'm sure, worried about being found out through time. I understand. And they finally went away. That was the end of it. She was able to go off into peace.
+Oh, it was in the pictures. Yeah, we're almost positive that what happened was this fire that had happened up there probably took this maid's life, and they were her pictures, and no one knew about it. But she was, I'm sure, worried about being found out through time.
+
+[02:03:13] Art Bell:  
+I understand.
+
+[02:03:14] Caller 14 (Sean):  
+And they finally went away. That was the end of it. She was able to go off into peace.
 
 [02:03:19] Art Bell:  
 Whew. Well, the implication of that is that if there is something that strong in life that we're afraid of being found out, we can't be released in death. And you know, I've heard this again and again and again and again. And I would like to think, like an earlier caller, that the other side has no time, and you're in two places at once. But it sure you've got to imagine the other possibility, and that is that you really are trapped, like that nurse.
@@ -2483,7 +2573,13 @@ Oh well, we only lived there about I don't know, three or four months maybe. My 
 Thank you.
 
 [02:16:55] Caller 17 (Cheryl):  
-Uh huh. And she had bought the house from it was the estate of the people that sold the house of the old woman that lived there, and her husband had died in the house and the son. I guess the son had been found on the living room floor in that position, her husband had something wrong with his leg, and he'd walk funny. So I guess that's the sound we'd hear on the stairs. And the old woman, she went to the Catholic church, and she finally stopped going. And they came over to check on her, and she had become-I mean, she wouldn't even leave the house. And they finally had to drag her out of there and put her in a home. And she kept screaming and saying that no, she would die in her house, and she didn't want to leave it. Well, they would put her in a Posey, you know, in at the old folks' home, and she'd get out of that. And she was always trying to escape. Anyway, she finally passed away. So anyway, when we checked the records, what we came up with, we felt like there was some sort of an evil in the house, but the old woman was somehow I don't know, either the force or whatever was pulled her there, and her soul couldn't go to the light, and so she was like earthbound in this house. Gotcha. So then we went and got the priest over at the church, and he came to bless the house.
+Uh huh. And she had bought the house from it was the estate of the people that sold the house of the old woman that lived there, and her husband had died in the house and the son. I guess the son had been found on the living room floor in that position, her husband had something wrong with his leg, and he'd walk funny. So I guess that's the sound we'd hear on the stairs. And the old woman, she went to the Catholic church, and she finally stopped going. And they came over to check on her, and she had become-I mean, she wouldn't even leave the house. And they finally had to drag her out of there and put her in a home. And she kept screaming and saying that no, she would die in her house, and she didn't want to leave it. Well, they would put her in a Posey, you know, in at the old folks' home, and she'd get out of that. And she was always trying to escape. Anyway, she finally passed away. So anyway, when we checked the records, what we came up with, we felt like there was some sort of an evil in the house, but the old woman was somehow I don't know, either the force or whatever was pulled her there, and her soul couldn't go to the light, and so she was like earthbound in this house.
+
+[02:18:18] Art Bell:  
+Gotcha.
+
+[02:18:18] Caller 17 (Cheryl):  
+So then we went and got the priest over at the church, and he came to bless the house.
 
 [02:18:23] Art Bell:  
 Well, this really is Amityville.
@@ -2567,13 +2663,31 @@ How do you do?
 I do okay.
 
 [02:24:45] Caller 19:  
-Wonderful. This happened back when I had first gotten married back in 1976 to my first wife, and we had gotten up and routinely, you know, it was my turn to make the coffee. I guess so. I got it. I had one of those, you know, those old G percolators. Sure. You know.
+Wonderful. This happened back when I had first gotten married back in 1976 to my first wife, and we had gotten up and routinely, you know, it was my turn to make the coffee, I guess. So I got up and I had one of those, you know, those old G percolators.
+
+[02:25:07] Art Bell:  
+Sure.
+
+[02:25:07] Caller 19:  
+You know.
 
 [02:25:08] Art Bell:  
 I had one of those.
 
 [02:25:10] Caller 19:  
-You know how it is when you want to stand one of them things on end outside of itself. You know, the basket and all that. You betcha. Practically difficult. Okay. Yep. So, hence the story. I had gotten up. It was my turn to make it, et cetera. And I took the guts out and cleaned them and so forth, and set them aside, all in the rack to dry, while I went and proceeded to clean the pot itself. So I got the pot cleaned out and rinsed out, and I filled it full of cold water. And I grabbed the coffee, and I went over to, you know, pick up the basket and stem and so forth, and they were gone.
+You know how it is when you want to stand one of them things on end outside of itself. You know, the basket and all that, and it's
+
+[02:25:15] Art Bell:  
+You betcha.
+
+[02:25:16] Caller 19:  
+practically difficult, okay?
+
+[02:25:17] Art Bell:  
+Yep. Yep.
+
+[02:25:18] Caller 19:  
+So, hence the story. I had gotten up. It was my turn to make it, et cetera. And I took the guts out and cleaned them and so forth, and set them aside, all in the rack to dry, while I went and proceeded to clean the pot itself. So I got the pot cleaned out and rinsed out, and I filled it full of cold water. And I grabbed the coffee, and I went over to, you know, pick up the basket and stem and so forth, and they were gone.
 
 [02:25:51] Art Bell:  
 Gone.
@@ -2993,7 +3107,13 @@ And we go up there on the other side of Pahrump and go fishing up there at hay m
 Sure, we got a lot of test site workers, Area 51 workers. They live here.
 
 [02:57:28] Caller 24:  
-Yep. Yeah, all up in that little area and stuff. And we always go over to the Little A'Le'Inn and stuff. It's great listening to their stories. Sure. But a bunch of those guys had come in and some of them that worked down at by the Trinity site where they track the satellites up in orbit and stuff.
+Yep. Yeah, all up in that little area and stuff. And we always go over to the Little A'Le'Inn and stuff. It's great listening to their stories.
+
+[02:57:32] Art Bell:  
+Sure.
+
+[02:57:34] Caller 24:  
+But a bunch of those guys had come in and some of them that worked down at by the Trinity site where they track the satellites up in orbit and stuff.
 
 [02:57:43] Art Bell:  
 Yes.

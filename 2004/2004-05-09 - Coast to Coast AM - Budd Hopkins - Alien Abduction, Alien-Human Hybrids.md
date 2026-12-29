@@ -319,7 +319,13 @@ All right.
 And I don't know. I just hazarded a call. I'm not really an insomniac, but I go to bed whenever I'm tired.
 
 [00:27:31] Art Bell:  
-Well, let's see. Whenever that is. About 18 minutes before 11 here, or so. 12:02. So it's just before two in the morning. You're a pretty good insomniac, if you ask me. It's almost two in the morning.
+Well, let's see. This is-
+
+[00:27:32] Caller 5 (Marie):  
+Whenever that is.
+
+[00:27:32] Art Bell:  
+It's about 18 minutes before 11 here, or so. Twelve, one, two. So it's just before two in the morning. You're a pretty good insomniac, if you ask me. It's almost two in the morning.
 
 [00:27:41] Caller 5 (Marie):  
 Okay, good. Okay, then I qualify. Okay, thank you. You strike me as the kind of the Wizard of Oz out there.

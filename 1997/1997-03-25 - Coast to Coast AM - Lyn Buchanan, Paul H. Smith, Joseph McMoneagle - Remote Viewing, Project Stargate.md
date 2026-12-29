@@ -1118,7 +1118,7 @@ I had responded to that earlier, and there's an additional comment I can make in
 Well, there's a lot of talk going on now about influencing of a different sort by the Chinese with regard to our present administration, and one would have to imagine if there is a Chinese project, and remote influencing is possible, that would have been an obvious, a major project. Would you all agree? Go ahead,
 
 [01:48:53] Joseph McMoneagle:  
-Joe. I I would agree, except that I haven't seen any evidence that the Chinese are in fact doing that. So it's sort of a moot moot question, and I'm not sure how anyone would evaluate the results of that.
+This is Joe. I would agree, except that I haven't seen any evidence that the Chinese are in fact doing that. So it's sort of a moot moot question, and I'm not sure how anyone would evaluate the results of that.
 
 [01:49:09] Paul H. Smith:  
 There have been this is Paul. There have been a lot of reports about the Soviets having been involved in that in the past, but it's mostly kind of rumors and such. Again, no evidence. Of course, a thing of this nature would be hard to prove anyway. But there were some interesting and quite wild stories about what the Soviets could or might be doing.

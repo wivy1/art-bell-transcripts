@@ -187,7 +187,13 @@ Yes, sir.
 I was wondering. I was looking on the website yesterday, and I saw the transcript of the conversation with Hoagland, and I guess I think it's from an unidentified source in the military about some kind of a strategic strike that was going to come down.
 
 [00:25:21] Art Bell:  
-Oh no, no, no! It was a letter that I read. That's the transcript that you read. Yes.
+Oh no, no, no! It was a letter that I read.
+
+[00:25:24] Caller 3 (Greg):  
+Uh-huh.
+
+[00:25:24] Art Bell:  
+That's the transcript that you read. Yes. Mm-hmm.
 
 [00:25:27] Caller 3 (Greg):  
 Oh. Is there anything to that? Do you think?
@@ -196,7 +202,7 @@ Oh. Is there anything to that? Do you think?
 Yes, I think there is.
 
 [00:25:32] Caller 3 (Greg):  
-Mean a nuclear strike?
+Does he mean a nuclear strike?
 
 [00:25:35] Art Bell:  
 Ah, I don't think so. No.
@@ -1423,13 +1429,19 @@ No, it doesn't. No, it's a bunch of BS. As far as I'm concerned, I mean, it make
 Pepper spray?
 
 [01:07:57] Caller 16:  
-Yeah, I don't know the whole story about that, but apparently there were some protesters when President or Prime Minister Chrétien was doing some rally, and the police pepper sprayed them at his orders, apparently, at his alleged orders.
+Yeah, I don't know the whole story about that, but apparently there were some protesters when President or Prime Minister Chrétien was doing some rally, and the police pepper sprayed them at his orders, apparently,
+
+[01:08:10] Art Bell:  
+Really?
+
+[01:08:10] Caller 16:  
+At his alleged orders.
 
 [01:08:12] Art Bell:  
 Really?
 
 [01:08:12] Caller 16:  
-Really? Bit of a peppergate going on. I mean, these people were supposedly peaceful protesters, whatever. I mean, that's the extent of our scandal up here. And
+Bit of a peppergate going on. I mean, these people were supposedly peaceful protesters, whatever. I mean, that's the extent of our scandal up here. And
 
 [01:08:23] Art Bell:  
 Well, that's not much.
@@ -3520,7 +3532,19 @@ Yeah, but
 Would you, Art? Would you have got back in that car with him after the restaurant?
 
 [02:30:51] Art Bell:  
-After the restaurant? No, no, no. But Kathy, there is there's a certain law that applies here. It's the very same law that sends every woman in a low cut dress down to the basement where the evil noise is coming from. That's where they always go, down to the basement.
+After the restaurant?
+
+[02:30:52] Caller 37 (Kathy):  
+No.
+
+[02:30:52] Art Bell:  
+No, no.
+
+[02:30:54] Caller 37 (Kathy):  
+Maybe a seventeen-year-old.
+
+[02:30:54] Art Bell:  
+No. But Kathy, there is there's a certain law that applies here. It's the very same law that sends every woman in a low cut dress down to the basement where the evil noise is coming from. That's where they always go, down to the basement.
 
 [02:31:12] Caller 37 (Kathy):  
 Yeah, don't, don't touch that door. Whatever you do, don't go to that door.

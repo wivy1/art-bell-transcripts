@@ -547,7 +547,16 @@ And I sense that you know perhaps we maybe we're looking at this from the wrong 
 Well, that's right. In other words, as these random number generators become non random, something's up.
 
 [01:14:45] John Jay Harper:  
-Or something's down. You know, something might be zeroed out, like hitting a reset button.
+Or something's down.
+
+[01:14:46] Art Bell:  
+That simple.
+
+[01:14:47] John Jay Harper:  
+You know, something might be zeroed out, like hitting a reset button.
+
+[01:14:48] Art Bell:  
+Or something's down, yeah.
 
 [01:14:51] Art Bell:  
 Huh. All right. There's the Schumann resonance cavity frequency that Gregg Braden speaks to as linking the core of the Earth with the magnetosphere and our theta brainwave frequency, which is also about 7.8 cycles per second. Yes.

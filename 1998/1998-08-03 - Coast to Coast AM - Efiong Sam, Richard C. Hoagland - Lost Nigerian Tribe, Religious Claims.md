@@ -35,16 +35,40 @@ Yeah, the news reports are saying that it's possibly a rock fall, but then again
 A rock fall that kicks something up 9,000 feet?
 
 [00:30:26] Caller 1 (Rick):  
-Yep, that's what I thought too. They've been having some of the earthquakes there. You just begin to wonder.
+Yep, that's what I thought too. They've been having
+
+[00:30:29] Art Bell:  
+Pretty big rock.
+
+[00:30:29] Caller 1 (Rick):  
+some of the earthquakes there. You just begin to wonder.
 
 [00:30:30] Art Bell:  
-A rock fall? Mmm. Tectonic rock fall? I don't think that I buy it. Nope. I suppose if it was a like a landslide, a gigantic landslide, then that's
+A rock fall?
+
+[00:30:33] Caller 1 (Rick):  
+Mm-hmm. Gigantic rock fall.
+
+[00:30:33] Art Bell:  
+Mmm. I don't think that I buy it.
+
+[00:30:37] Caller 1 (Rick):  
+Nope.
+
+[00:30:38] Art Bell:  
+I suppose if it was a like a landslide, a gigantic landslide, then-
 
 [00:30:43] Caller 1 (Rick):  
-What they're saying.
+That's what they're saying.
 
 [00:30:44] Art Bell:  
-Well, yeah, but I've been getting an awful lot of reports saying that there's been a lot of small quake activity under St. Helens.
+Well-
+
+[00:30:47] Caller 1 (Rick):  
+Due to winds.
+
+[00:30:47] Art Bell:  
+Yeah, but I've also been getting an awful- due to winds. I've been getting an awful lot of reports saying that there's been a lot of small quake activity under St. Helens.
 
 [00:30:56] Caller 1 (Rick):  
 Yes, 2.0 and below. Yeah, that but swarming in the hundreds and hundreds of them.

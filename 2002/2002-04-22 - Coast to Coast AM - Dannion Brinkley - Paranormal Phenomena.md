@@ -675,10 +675,10 @@ I mean, everybody, the NIH is using using aura studies.
 Sure. Sure.
 
 [00:37:42] Dannion Brinkley:  
-And that Russian guy, I just saw a report on a guy who is taking aoric measurements with a Kirlian camera that is being built into Russian fighter planes.
+And that Russian guy, I just saw a report on a guy who is taking auric measurements with a Kirlian camera that is being built into Russian fighter planes.
 
 [00:37:53] Art Bell:  
-Oh, I know that, but back then, of course, no aorton.
+Oh, I- I know that, but back then, of course, no aura talk.
 
 [00:37:57] Dannion Brinkley:  
 Yeah, but I wouldn't have known what it was anyway. You know, there are a lot of records and you know mythology mythology about them, but I could see all these bodies. What I noticed most about me was I was blue and marked up with these lines all over me, but I didn't have one of these bodies. I did not have one of those swirling, beautiful energy that was going on. Even the plants had this, and I could see like the body would almost appear. The physical body was so much less dense, Art, when you looked at it from that point. And the energy bodies, that like there were two of them, there were eight different colors, but there was like two more bodies that we have in there, inside the physical body, and they were reacting. Her emotions and his emotions were reacting and creating these energy bodies. That even the plants were reacting to their emotion.
@@ -1560,7 +1560,7 @@ I mean, this is what I believe because I've watched it through three, and I've b
 All right, so then what came to you then?
 
 [01:36:27] Dannion Brinkley:  
-Then these 12 beings appeared, and I always have to start out by saying they are like colors. They were like honor and greatness and everything that you would think of if you could see a being, and they were spaced apart and they were animated, but they were beings that were different from the being that was with me. They were-
+Then these 12 beings appeared, and I always have to start out by saying they are like colors. They were like honor and greatness and everything that you would think of if you could see a being, and they were spaced apart and they were animated, but they were- they were beings that were different from the being that was with me. They were-
 
 [01:36:48] Art Bell:  
 With- with or without specific form?
@@ -2220,7 +2220,7 @@ Yeah.
 I could do. I could change and put my hand over watches and, like, LED watches, not like, you know, like making watches stop or start. It'd have to be electronic. But those things have subsided. But the intuitive thing is, since I focus so much in end of life care, I believe that I can teach people how to do what I do. That's what `dannion.com` is about, and that's what you allow me to talk about. I- because it-
 
 [02:20:51] Art Bell:  
-How do you think that you can really teach people to do what you do without them having had the profound experience that you-
+How do you- how do you think that you can really teach people to do what you do without them having had the profound experience that you-
 
 [02:21:01] Dannion Brinkley:  
 Compassion in Action. I mean, you know, just the foundation and the trainings. They really are the mat. They disguise. I want everybody to be Harry Potter. I want everybody to have and feel that place.
@@ -3786,7 +3786,7 @@ Coumadin is poison.
 Oh, it's rat poison.
 
 [03:47:53] Caller 26 (Ed):  
-It's a basic chemical in rat poison.
+It's a basic- it's a basic chemical in rat poison.
 
 [03:47:57] Art Bell:  
 Yeah.

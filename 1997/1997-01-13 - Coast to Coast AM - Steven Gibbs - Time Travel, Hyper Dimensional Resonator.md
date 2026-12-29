@@ -2137,10 +2137,16 @@ Well, I feel I get a lot of this information from the divine.
 And in other words, you think a lot of the entrepreneurship, the idea for this, the inspiration for it, is from God.
 
 [01:41:16] Steven Gibbs:  
-Yeah.
+Yes.
 
 [01:41:16] Art Bell:  
-Yeah. How big is this machine?
+Yeah.
+
+[01:41:16] Steven Gibbs:  
+Correct.
+
+[01:41:17] Art Bell:  
+How big is this machine?
 
 [01:41:20] Steven Gibbs:  
 Well, the box, the- I'd have to get out there.
@@ -3721,7 +3727,13 @@ Why do you ask?
 Well, the theme is one world government, is it not? In the end.
 
 [02:55:38] Art Bell:  
-Well, that's just a thought. Yeah, it is. Well, no, it really isn't. It's a one-world cause, but if you watch and listen very carefully, Washington instructed the other nations on how to destroy the craft.
+Well.
+
+[02:55:39] Caller 31 (Fred):  
+That's just a thought.
+
+[02:55:40] Art Bell:  
+Yeah, it is. Well, no, it really isn't. It's a one-world cause, but if you watch and listen very carefully, Washington instructed the other nations on how to destroy the craft.
 
 [02:55:54] Caller 31 (Fred):  
 Right.
@@ -3952,7 +3964,13 @@ Yeah. These things, all they do is they shoot weight up about 40 cycles per seco
 40, huh?
 
 [03:02:54] Caller 35 (T):  
-40 cycles upwards at an angle, and what it does is the weights hit the top, and then they cancel out all their G after that, but they cancel it out at the top of the oval rotation on the track.
+40 cycles upwards at an angle,
+
+[03:02:55] Art Bell:  
+Huh.
+
+[03:02:55] Caller 35 (T):  
+And what it does is the weights hit the top, and then they cancel out all their G after that, but they cancel it out at the top of the oval rotation on the track.
 
 [03:03:06] Art Bell:  
 Interesting.

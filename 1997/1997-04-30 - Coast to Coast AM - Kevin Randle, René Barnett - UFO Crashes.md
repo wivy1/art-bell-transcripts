@@ -92,7 +92,19 @@ Absolutely.
 So, in other words, that that could either it's going to be part of it.
 
 [00:03:49] Kevin Randle:  
-Yes. What I think my point of view has been, and I think is what we need to do in the UFO phenomena is elevate us from the amateur, if you will, as science in other realms have done. Move move ourselves up to the next level where we're looking at it with a more logical mind, looking at it more seriously than we have in the past. It's great to have the people out there chasing the lights in the sky, but after you've found 100,000 cases or 200,000 cases, there's not much more that we can add to our knowledge. And I think we need to attempt to move ufology from that realm to the next level, where we're doing conscious research and performing experimentation, if you will, looking for the hard physical evidence that the phenomenon actually exists. I mean, you know it exists. I know it exists. We've got to convince the journalistic community and the scientific community that this is something that deserves a good scientific look. And I don't think there's been a good scientific investigation of the UFO phenomenon since it began.
+Yes. What I think my point of view has been, and I think is what we need to do in the UFO phenomena is elevate us from the amateur, if you will, as science in other realms have done. Move move ourselves up to the next level where we're looking at it with a more logical mind, looking at it more seriously than we have in the past.
+
+[00:04:15] Art Bell:  
+I agree.
+
+[00:04:16] Kevin Randle:  
+It's great to have the people out there chasing the lights in the sky, but after you've found 100,000 cases-
+
+[00:04:22] Art Bell:  
+Right.
+
+[00:04:22] Kevin Randle:  
+Or 200,000 cases, there's not much more that we can add to our knowledge. And I think we need to attempt to move ufology from that realm to the next level, where we're doing conscious research and performing experimentation, if you will, looking for the hard physical evidence that the phenomenon actually exists. I mean, you know it exists. I know it exists. We've got to convince the journalistic community and the scientific community that this is something that deserves a good scientific look. And I don't think there's been a good scientific investigation of the UFO phenomenon since it began.
 
 [00:05:00] Art Bell:  
 Well, later we will talk of Dr. Steven Greer and his efforts and what you think of that and so forth. Let me turn for a second to René. René, you've got a segment coming up on the top ten UFO incidents, I guess, of all time.
@@ -1543,7 +1555,25 @@ Well, it's not technically accurate. They did not approve two proposals to go to
 So these might be some questions to ask him in regards to this, because I've got this quote from Doug Isabel that says exactly NASA is not cancelling any plans.
 
 [01:52:53] Art Bell:  
-Yeah, it's a matter. But sir, I'm telling you, it's a matter of phraseology. The way they put it, it didn't. The proposals didn't make the cut. We'll have Don Savage here tomorrow night. The man who said that. Okay. Okay. From NASA, so we don't have to wonder about that. West of the Rockies, you're on the air with Kevin Randle. Randle, hi. Hi. Where are you?
+Yeah, it's a matter. But sir, I'm telling you, it's a matter of phraseology.
+
+[01:52:58] Caller 12 (Frank):  
+Mm-hmm.
+
+[01:52:58] Art Bell:  
+The way they put it, it didn't. The proposals didn't make the cut. We'll have Don Savage here tomorrow night. The man who said that. Okay?
+
+[01:53:09] Caller 12 (Frank):  
+Okay.
+
+[01:53:09] Art Bell:  
+From NASA, so we don't have to wonder about that. West of the Rockies, you're on the air with Kevin Randle. Hi.
+
+[01:53:15] Caller 13:  
+Hi.
+
+[01:53:16] Art Bell:  
+Where are you?
 
 [01:53:17] Caller 13:  
 I am in Yorba Linda, California.

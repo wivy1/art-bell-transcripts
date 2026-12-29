@@ -155,7 +155,7 @@ Well, there's no doubt there is a positive feedback. The question is, why has it
 All right, so doctor, if I were to ask you why the temperature at the North Pole and even Alaska, for example, is disproportionately increasing compared to a lot of the rest of the world, your answer would be a natural cycle.
 
 [00:18:07] Roy Spencer:  
-Well, I would say that we really don't know. At this point, we really don't know how much of it's due to mankind versus natural cycles. Now, I agree that all this science stuff is interesting.
+Well, I would say that we really don't know. At this point, we really don't know how much of it's due to mankind versus natural cycles. Now, I agree that all this science stuff is interesting, but at some point you-
 
 [00:18:18] Art Bell:  
 No, no, no, no. I'm sorry. What I was asking about was the fact that it was so disproportionately higher there than it is, rising more than it is elsewhere.

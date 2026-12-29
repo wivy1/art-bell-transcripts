@@ -1972,7 +1972,7 @@ That'd really be- In other words, you could be several thousand feet below groun
 Right.
 
 [02:16:19] Art Bell:  
-I- All right.
+Ay yi yi. All right.
 
 [02:16:21] Bonnie Crystal:  
 And I look forward to talking with you, and hopefully maybe you can put some of that on the air there.

@@ -1449,10 +1449,10 @@ Okay. Basically, I pulled out a tape that I recorded back in the 1990s. She was 
 Oh yes.
 
 [01:34:06] Caller 18:  
-She said that at that time she did not feel that what Iraq was doing or what we were doing with Iraq was leading up to anything in particular. She said it would be about five or six years before Iraq would rise up again, and that would be the beginning of the end, as as she quoted it. And by God, you mean like of the
+She said that at that time she did not feel that what Iraq was doing or what we were doing with Iraq was leading up to anything in particular. She said it would be about five or six years before Iraq would rise up again, and that would be the beginning of the end, as as she quoted it. And by God, it-
 
-[01:34:30] Art Bell:  
-You mean of the world?
+[01:34:29] Art Bell:  
+You mean like of the- You mean of the world?
 
 [01:34:31] Caller 18:  
 Actually, the beginning of quote kind of like a world war three is what she puts it.
@@ -2904,16 +2904,22 @@ What don't you feel?
 Not really.
 
 [02:32:07] Caller 32 (Socialist from Kansas City):  
-Look,
+Well-
 
 [02:32:08] Caller 33 (Ben):  
-The right has always been more. I mean, family values. It's more founded in values. It's more founded in all those things. I mean, you take the Democratic Party. They suck up to Hollywood, who have basically no absolute no values.
+Lookit. The right has always been more. I mean, it's just more-
+
+[02:32:15] Caller 32 (Socialist from Kansas City):  
+Family values. They're for family values.
+
+[02:32:16] Caller 33 (Ben):  
+It's more solid. It's more founded in values. It's more founded in all those things. I mean, you take the Democratic Party. They suck up to Hollywood, who have basically no absolute no values.
 
 [02:32:26] Caller 32 (Socialist from Kansas City):  
-What do you mean they suck up to Hollywood? There's a lot of people in Hollywood that are outstanding people. Look at, look at Reeve. He just addressed the Democratic convention. He's a Hollywood man. How about Dean Martin? That fine man just died. He had bunches of children, raised a fine family. I can go on and on. There's a lot of people in Hollywood. One of the
+What do you mean they suck up to Hollywood? There's a lot of people in Hollywood that are outstanding people. Look at, look at Reeve. He just addressed the Democratic convention. He's a Hollywood man. How about Dean Martin? That fine man just died. He had bunches of children, raised a fine family. I can go on and on. There's a lot of people in Hollywood.
 
-[02:32:43] Caller 33 (Ben):  
-Theme songs the Democratic National Convention was the stupid Macarena song. Do you know what that song's about? It's about some girl that wants to cheat on her boyfriend, although he's gone away to war or whatever. I mean, the whole party is founded in like immorality.
+[02:32:42] Caller 33 (Ben):  
+One of the theme songs the Democratic National Convention was the stupid Macarena song. Do you know what that song's about? It's about some girl that wants to cheat on her boyfriend, although he's gone away to war or whatever. I mean, the whole party is founded in like immorality.
 
 [02:32:58] Caller 32 (Socialist from Kansas City):  
 Dad, I don't know. I don't even know what you're talking about.

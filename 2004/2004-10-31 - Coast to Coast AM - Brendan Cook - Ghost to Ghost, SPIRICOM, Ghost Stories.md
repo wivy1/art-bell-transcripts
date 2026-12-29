@@ -1055,7 +1055,19 @@ Welcome. I love your show. I'm an addict. You're wreaking havoc on my marriage b
 Sure.
 
 [01:41:22] Caller 10 (Valya):  
-And this one particular night, as I was, she was screaming, and as I rolled over to turn the light on, I saw something scurry between our beds, our twin beds, and go out the door, like on all fours. Oh. And I started talking to her, asking her what happened, and she said that the person was attacking her with a ski pole. And in the morning, when we woke up and we walked through our family room to go up the stairs, to the right was our laundry room, which is where we kept all our skis. And there were seven in our family. All our skis and ski poles were all strewn through the laundry room, and nobody heard any sounds at all that night.
+And this one particular night, as I was, she was screaming, and as I rolled over to turn the light on, I saw something scurry between our beds, our twin beds, and go out the door,
+
+[01:41:32] Art Bell:  
+Oh.
+
+[01:41:32] Caller 10 (Valya):  
+like on all fours.
+
+[01:41:34] Art Bell:  
+Oh.
+
+[01:41:34] Caller 10 (Valya):  
+And I started talking to her, asking her what happened, and she said that the person was attacking her with a ski pole. And in the morning, when we woke up and we walked through our family room to go up the stairs, to the right was our laundry room, which is where we kept all our skis. And there were seven in our family. All our skis and ski poles were all strewn through the laundry room, and nobody heard any sounds at all that night.
 
 [01:42:03] Art Bell:  
 Wow.

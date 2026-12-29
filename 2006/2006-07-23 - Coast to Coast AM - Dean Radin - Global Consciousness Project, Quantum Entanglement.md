@@ -1072,7 +1072,13 @@ Okay, a tipping point. Are we at some kind of tipping point, Dean?
 A tipping point.
 
 [02:04:47] Art Bell:  
-Yeah, I know. I didn't quite grasp that fully myself, but you know, some kind of turning point where we're. I guess that's almost fair to say. I mean, with what you've, for example, I note that it's been some time since you and I talked, and the first time we talked and the second time, Dean, you were very, very tentative about a lot of this. This time, I listened to you carefully, and you're not as tentative as you were.
+Yeah, I know. I didn't quite grasp that fully myself,
+
+[02:04:50] Dean Radin:  
+Yeah.
+
+[02:04:50] Art Bell:  
+But you know, some kind of turning point where we're- I guess that's almost fair to say. I mean, with what you've, for example, I note that it's been some time since you and I talked, and the first time we talked and the second time, Dean, you were very, very tentative about a lot of this. This time, I listened to you carefully, and you're not as tentative as you were.
 
 [02:05:10] Dean Radin:  
 Well, we have a lot more data.

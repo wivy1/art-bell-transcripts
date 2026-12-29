@@ -68,7 +68,13 @@ Correct?
 Okay.
 
 [00:07:38] Al Bielek:  
-And that was the early phase, and the radar, of course, was a laboratory plaything from 1931 until about '38, when the Navy had some of its first experimental radar systems aboard a few ships. And the radar wasn't very good then until about '41. In '41, there was a major quantum leap, and radar became a very useful and valuable tool. And the Germans also had their own developments about that time, which made it a very valuable tool to them also. But the original intent was more or less just a study to see if you could do it. It wasn't concerned particularly about whether the Navy wanted to make ships invisible. That came a little later, but it did become of interest to the navy from the beginning because the navy has always had money for research, and at that time they were looking at all kinds of new things. And well, is there anything here that's worth investing in? And of course, in '33, Franklin Delano Roosevelt came into office as the 32nd president of the U.S. He was an old friend of Nikola Tesla's because they had met during World War One in 1917 when Roosevelt was under secretary of the navy. So Tesla got invited to Washington, and usually exchange of amenities. Eventually, wound up being named director of this experimental project, which was not classified at that time, it was strictly a study program, and nobody gave a hoot particularly what went on at the Institute for Advanced Study in Princeton, because very few people knew about the place.
+And that was the early phase, and the radar, of course, was a laboratory plaything from 1931 until about '38, when the Navy had some of its first experimental radar systems aboard a few ships. And the radar wasn't very good then until about '41. In '41, there was a major quantum leap, and radar became a very useful and valuable tool. And the Germans also had their own developments about that time, which made it a very valuable tool to them also. But the original intent was more or less just a study to see if you could do it. It wasn't concerned particularly about whether the Navy wanted to make ships invisible. That came a little later, but it did become of interest to the navy from the beginning because the navy has always had money for research, and at that time they were looking at all kinds of new things. And well, is there anything here that's worth investing in? And of course, in '33, Franklin Delano Roosevelt came into office as the 32nd president of the U.S. He was an old friend of Nikola Tesla's because they had met during World War One in 1917 when Roosevelt was under secretary of the navy.
+
+[00:08:49] Art Bell:  
+Mm-hmm.
+
+[00:08:50] Al Bielek:  
+So Tesla got invited to Washington, and usual exchange of amenities, and eventually wound up being named director of this experimental project, which was not classified at that time, it was strictly a study program, and nobody gave a hoot particularly what went on at the Institute for Advanced Study in Princeton, because very few people knew about the place.
 
 [00:09:09] Art Bell:  
 So it was just a project to try to make something invisible.
@@ -703,7 +709,13 @@ Yes, actually of a very unusual design. It was a primary only, and it was tapere
 So that really was conical shaped.
 
 [00:47:40] Al Bielek:  
-It was. That was Tesla liked to design all of his transformers or his coils in a conical shape. He said they were more efficient that way. I don't think anybody's been able to prove it yet that he was right or wrong. But today, it's much more convenient to wind coils in the more linear fashion that lends itself to machinery. But that's beside the point. All of that stuff had to be put on the elevator control panel, the control room, and the basic master oscillator, the master pulse generator, a special piece of equipment called a zero time reference generator.
+It was. That was Tesla liked to design all of his transformers or his coils in a conical shape.
+
+[00:47:47] Art Bell:  
+Hmm.
+
+[00:47:47] Al Bielek:  
+He said they were more efficient that way. I don't think anybody's been able to prove it yet that he was right or wrong. But today, it's much more convenient to wind coils in the more linear fashion that lends itself to machinery. But that's beside the point. All of that stuff had to be put on the elevator control panel, the control room, and the basic master oscillator, the master pulse generator, a special piece of equipment called a zero time reference generator.
 
 [00:48:14] Art Bell:  
 Wait a minute. The master oscillator. Do you mean there for RF?
@@ -1024,7 +1036,7 @@ Were you scared for yourself, for the men?
 We were not at that point afraid of the consequences. We figured it was an engineering solution. But when we were hit with this drop dead date, then we did become concerned. In fact, I can say conclusively that three days before the final test of the twelfth, well, wasn't the final test, but the test of the 12th August, that many of the crew members had this gut feeling that something was drastically wrong. I did, Duncan did, and one of the other crew members, who, believe it or not, in a later incarnation wound up as my roommate in Atlanta, who's now dead also. But he, under a certain sort of peculiar circumstances, always revisiting the scene of the crime, so to speak, recalled the night of 9 August 1943 in a diner in Philadelphia where we happened to stop. This was about two years ago. The whole sequence, how terribly worried he was that night, and I was there with him.
 
 [01:08:59] Art Bell:  
-Well, as you were approaching this second, this final test, what changes were made from the first test?
+All right. Well, as you were approaching this second, this final test, what changes were made from the first test?
 
 [01:09:11] Al Bielek:  
 The only real change was made from the first test was that the Navy said we don't need optical invisibility. In fact, we don't even want it because in those days there were no computers, there was no LORAN, no SHORAN, there were no satellites, and if the ship was optically invisible, it was possible at night for one ship to ram another if you couldn't see where it was. Right. They were only concerned about blocking out the enemy radar.
@@ -1219,7 +1231,13 @@ Yes.
 And what? What did the air and the water and the? I mean, can you describe?
 
 [01:19:19] Al Bielek:  
-On deck of the ship, it was sort of hazy-a slightly hazy green look. And was I found out later that that color of green is characteristic of ozone or oxygen, particularly ozone. And beyond the railing of the ship, you could see quite clearly on the ship. But beyond the railing of the ship, you could see nothing. Solid gray haze.
+On deck of the ship, it was sort of hazy-a slightly hazy green look. And was I found out later that that color of green is characteristic of ozone or oxygen, particularly ozone.
+
+[01:19:33] Art Bell:  
+Uh-huh.
+
+[01:19:34] Al Bielek:  
+And beyond the railing of the ship, you could see quite clearly on the ship. But beyond the railing of the ship, you could see nothing. Solid gray haze.
 
 [01:19:41] Art Bell:  
 You couldn't see water.

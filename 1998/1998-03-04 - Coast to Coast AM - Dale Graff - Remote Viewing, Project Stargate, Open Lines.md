@@ -1280,13 +1280,25 @@ When this report somehow got out, were you surprised or shocked, or did you expe
 I was shocked. Let me qualify this. When it comes to reports being leaked in the Washington area, I should not be shocked because that stuff happens. But in this case, since I had this personal connection, it really was shocking. I was kind of surprised to see that this get out so quick. Yeah, I knew it was going on. I knew there was a report written. I wasn't exactly sure if it was classified or unclassified. But even if it was unclassified, I didn't think it would get out that quick.
 
 [01:39:04] Art Bell:  
-All right, I'm going to ask you something that I ask every remote viewer I have interviewed, and I've interviewed, I would guess, about a half dozen of some of the biggies. So here it comes, Dale. If remote viewing really worked, which you affirm that it really works
+All right, I'm going to ask you something that I ask every remote viewer I have interviewed, and I've interviewed, I would guess, about a half dozen now of some of the biggies. So here it comes, Dale.
+
+[01:39:13] Dale Graff:  
+Go ahead.
+
+[01:39:14] Art Bell:  
+If remote viewing really worked, which you affirm that it really works
 
 [01:39:18] Dale Graff:  
-At times,
+At times, yes.
 
 [01:39:19] Art Bell:  
-Yes, at time even at times, it would be a tool that our Defense Department or somebody in one of the alphabet agencies would absolutely consider to be indispensable. That's the word I would think of indispensable. And now, while they say all has officially ended, I don't believe it. And I isn't there every reason to be suspicious that at some level that we're not hearing about, just like we didn't hear about this program until Nightline, that something like this with a different name maybe is going on covertly.
+At time- even at times,
+
+[01:39:21] Dale Graff:  
+Right.
+
+[01:39:22] Art Bell:  
+it would be a tool that our Defense Department or somebody in one of the alphabet agencies would absolutely consider to be indispensable. That's the word I would think of indispensable. And now, while they say all has officially ended, I don't believe it. And I isn't there every reason to be suspicious that at some level that we're not hearing about, just like we didn't hear about this program until Nightline, that something like this with a different name maybe is going on covertly.
 
 [01:39:57] Dale Graff:  
 Oh, I suppose that's always possible. But after knowing and being through the mill like I've been through, I would say it's highly unlikely that something similar to Stargate is actually being done at an official level. Now, I think because of the Stargate activities and all the publicity, that a lot of people within government has got new interest in this, and I wouldn't be at all surprised if, at an independent private level, people aren't looking into this. But I think it's unofficial, and I'm pretty sure that there are a number of people that would be very interested. Like you said, it is a useful tool. You don't ever want to use this kind of stuff alone, and when you get right down to it, Art, many people already do use their intuitive remote viewing abilities in ordinary work. Talk about PIs and people that require this kind of basic talent. I think it's happening all the time.
@@ -2441,7 +2453,13 @@ Yeah.
 All right.
 
 [02:57:26] Dale Graff:  
-I wouldn't say grain of salt, but you have to be a little careful with it because you can find other people that have an optimistic outlook, and you're not going to get anything like that. So I would suggest, if anything, one would pool results from people that have a track record in precognitive stuff. That would be the best approach, not to rely on any single individual, but to go to other a variety of people and see what the consensus is.
+I wouldn't say grain of salt, but you have to be a little careful with it because you can find other people that have an optimistic outlook, and you're not going to get anything like that. So I would suggest, if anything, one would pool results from people that have a track record in precognitive stuff. That would be the best approach, not to rely on any single individual,
+
+[02:57:46] Art Bell:  
+All right.
+
+[02:57:46] Dale Graff:  
+but to go to other - a variety of people and see what the consensus is.
 
 [02:57:50] Art Bell:  
 All right. Grain of thought, folks. First-time caller line, you're on the air with Dale Graff. Top of the morning. Where are you, please?

@@ -1316,7 +1316,13 @@ Yes,
 They will feel an energy. They will feel their body revitalizing and rejuvenating.
 
 [01:19:11] Art Bell:  
-All right, everybody who doesn't want revitalizing energy, turn off your radios now. All right, they're gone. Okay, good.
+All right, everybody who doesn't want revitalizing energy, turn off your radios now.
+
+[01:19:16] Evelyn Paglini:  
+All right.
+
+[01:19:16] Art Bell:  
+All right, they're gone. Okay, good.
 
 [01:19:18] Evelyn Paglini:  
 Now, words of power, names, Astaroth, Belial, Benah, Tetragrammaton. I'm only going to give the four.
@@ -1361,13 +1367,19 @@ Let's do it
 Because this is where all the arguments come from. You know, all the people who are going to write me nasty emails and write you nasty emails are going to talk about where the power comes from, and that you know, I really did feel that. Anyway, they're going to talk about it being evil, or they're going to think that it's evil, and anything that doesn't come with verses from the Bible and or a Christian song or prayer is evil, and they really they certainly believe that, and I don't know that they ought not believe that. I mean,
 
 [01:21:54] Evelyn Paglini:  
-They're certainly entitled to that belief.
+They're certainly entitled to that belief. But what they have-
 
 [01:21:56] Art Bell:  
 So talk to me about the power. Where does this power come from?
 
 [01:21:59] Evelyn Paglini:  
-Power comes from the source that created us all, which we call God. It is the manifestation, and then the direction of that manifestation that you human beings must take responsibility for.
+Power comes from the source that created us all, which we call God. It is the manifestation,
+
+[01:22:09] Art Bell:  
+Mm-hmm.
+
+[01:22:09] Evelyn Paglini:  
+and then the direction of that manifestation that you human beings must take responsibility for.
 
 [01:22:17] Art Bell:  
 Okay.

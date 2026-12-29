@@ -115,7 +115,19 @@ It's just a gimmick. It's just a gimmick. That the government has control of all
 But now, wait a minute-the president, the president just said today that everything was going to be okay.
 
 [00:26:49] Caller 2:  
-Well, Bill Clinton-you know-I only want to talk about Bill Clinton. That's a whole different subject. I know. You're right. Bill Clinton's a traitor. He's been a traitor. He's disarming America. It's a lot of people just don't realize what the government is doing secretly to America to disarm it. They're going to.
+Well, Bill Clinton-you know-
+
+[00:26:52] Art Bell:  
+Yeah, I know.
+
+[00:26:52] Caller 2:  
+I only want to talk about Bill Clinton. That's a whole different subject.
+
+[00:26:55] Art Bell:  
+I know. You're right.
+
+[00:26:55] Caller 2:  
+Bill Clinton's a traitor. He's been a traitor. He's disarming America. It's a lot of people just don't realize what the government is doing secretly to America to disarm it. They're going to.
 
 [00:27:10] Art Bell:  
 Don't you think, though? Listen, even though you're a trucker and you're out in the middle of nowhere and you're on a cell phone, don't you think they could track you down?
@@ -559,7 +571,13 @@ Okay. This is a sure thing.
 Okay.
 
 [00:51:46] Caller 4 (Steve):  
-Within six months to a year from, well, I'll say during 2001, and it will be before the end of that year. Yes. There will be certain documents that will be released that will verify several of the things that I have already revealed in past shows.
+Within six months to a year from, well, I'll say during 2001, and it will be before the end of that year.
+
+[00:51:54] Art Bell:  
+Yes.
+
+[00:51:55] Caller 4 (Steve):  
+There will be certain documents that will be released that will verify several of the things that I have already revealed in past shows.
 
 [00:52:04] Art Bell:  
 Like what?
@@ -598,7 +616,13 @@ No, you're not supposed to. But if you do, it leaks out, and I can't do anything
 Okay, well, anyway, I was just calling about the November 7th date. What happened, or what was supposed to happen?
 
 [00:53:57] Art Bell:  
-We we died, Quincy. What happened is, some giant things impacted Earth, and we all died. Now, some extraterrestrial beings, knowing this was going to occur, have created something called the Matrix. Yes. And so, while we're all dead, we think we're alive, walking around just like we were before November 7th, when in fact we're all dead.
+We we died, Quincy. What happened is, some giant things impacted Earth, and we all died. Now, some extraterrestrial beings, knowing this was going to occur, have created something called the Matrix.
+
+[00:54:11] Caller 5 (Quincy):  
+Yes.
+
+[00:54:12] Art Bell:  
+And so, while we're all dead, we think we're alive, walking around just like we were before November 7th, when in fact we're all dead.
 
 [00:54:22] Caller 5 (Quincy):  
 Well, I feel pretty healthy for a dead guy, but I'll tell you.
@@ -1414,7 +1438,19 @@ Yeah.
 And I love that. I really don't like the entanglements because people are a lot of people are just they drag you down with their agendas and their things that are on their minds and what they're concerned with-they-they seem to have a lot of frivolous things they care about, and I don't care for all that worldly stuff.
 
 [01:40:23] Art Bell:  
-I know. Well, there's a problem with celebrity, and I've had a real problem dealing with that, George. Sure. You never really exactly know why people want to be your friend, and unfortunately, a lot of times it has to do with your celebrity, and
+I know. Well, there's a problem with celebrity,
+
+[01:40:27] George Carlin:  
+Yeah.
+
+[01:40:27] Art Bell:  
+and I've had a real problem dealing with that, George.
+
+[01:40:29] George Carlin:  
+Sure.
+
+[01:40:30] Art Bell:  
+You never really exactly know why people want to be your friend, and unfortunately, a lot of times it has to do with your celebrity, and
 
 [01:40:40] Art Bell:  
 So it's tough. It's really tough.
@@ -1474,7 +1510,13 @@ Well, it was a profound connection, but I lost the connection. What I think.
 Well, we'll see if we can get back to it. I note on your HBO specials that you now you do a lot of politics.
 
 [01:44:45] George Carlin:  
-Well, I call them social issues rather than because politics to me means Democrat Republican, and I don't do much of that. No. You know, I don't do a lot of topical stuff, but I do do things that are timely. You know, race and love and war and hate and those kind of things. But it's not partisan. I don't talk about you know specific people.
+Well, I call them social issues rather than because politics to me means Democrat Republican, and I don't do much of that.
+
+[01:44:51] Art Bell:  
+No.
+
+[01:44:53] George Carlin:  
+You know, I don't do a lot of topical stuff, but I do do things that are timely. You know, race and love and war and hate and those kind of things. But it's not partisan. I don't talk about you know specific people.
 
 [01:45:04] Art Bell:  
 Speaking of war, you know, there's a big headline today that the U.S. Army, two of its, it says two of our divisions, and we only have ten.
@@ -1855,10 +1897,22 @@ Indeed, so George Carlin is here and he'll be right back. So we'll get right to 
 All right.
 
 [02:09:04] Art Bell:  
-Somebody sends a fax and they're really right. They say even the most cynical person, frequently, and you're in that position now, would have some words to say about love. I mean, obviously you're newly in love. Yes. And you're plunging, tumbling right into it again, and so you must feel pretty positive about that.
+Somebody sends a fax and they're really right. They say even the most cynical person, frequently, and you're in that position now, would have some words to say about love. I mean, obviously you're newly in love.
+
+[02:09:16] George Carlin:  
+Yes.
+
+[02:09:17] Art Bell:  
+And you're plunging, tumbling right into it again, and so you must feel pretty positive about that.
 
 [02:09:25] George Carlin:  
-Well, the only things that I really believe in, because I don't believe in my country, I don't believe in religion and God and institutions that man has made. I don't believe in commerce, but I believe in friendship, romantic love, and family, of course, which is bound into friendship. Sure. Yes, I believe heartily, and that goes back to the my affection for individual existence and individuals and the life of the sole person. It's as I say when they begin to when they get into numbers larger than four or five. Even sometimes a group of two will alter how a person is. You know, you've heard a woman will say, "Well, Mike's not the same when he's with those guys," or the guys will say, "Well, now that he's got married, he's a different guy."
+Well, the only things that I really believe in, because I don't believe in my country, I don't believe in religion and God and institutions that man has made. I don't believe in commerce, but I believe in friendship, romantic love, and family, of course, which is bound into friendship.
+
+[02:09:44] Art Bell:  
+Sure.
+
+[02:09:46] George Carlin:  
+Yes, I believe heartily, and that goes back to the my affection for individual existence and individuals and the life of the sole person. It's as I say when they begin to when they get into numbers larger than four or five. Even sometimes a group of two will alter how a person is. You know, you've heard a woman will say, "Well, Mike's not the same when he's with those guys," or the guys will say, "Well, now that he's got married, he's a different guy."
 
 [02:10:17] Art Bell:  
 Right.

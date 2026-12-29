@@ -650,7 +650,13 @@ You mean like a- like one of those twisters?
 No, just like a heavy one.
 
 [00:52:09] Art Bell:  
-No, not a heavy one. No.
+No, not a heavy one.
+
+[00:52:10] Caller 9 (Eric):  
+No.
+
+[00:52:11] Art Bell:  
+No.
 
 [00:52:12] Caller 9 (Eric):  
 I was wondering if you ever heard of the fa fa fooey connection.
@@ -2038,7 +2044,13 @@ That's right. Wasn't she the one who refused to cut her hair?
 I think so. Yes.
 
 [01:51:11] Caller 29 (Janet):  
-Okay. Which really, really bothered me as far as her case is concerned, because I would imagine if she really wanted to fit in in a male-oriented institution, that she would be willing to do something as simple as that. She wants to make an issue out of her hair.
+Okay.
+
+[01:51:11] Art Bell:  
+Yeah?
+
+[01:51:12] Caller 29 (Janet):  
+Which really, really bothered me as far as her case is concerned, because I would imagine if she really wanted to fit in in a male-oriented institution, that she would be willing to do something as simple as that. She wants to make an issue out of her hair.
 
 [01:51:36] Art Bell:  
 I kind of tire of the whole thing. I tire of this whole battle of the sexes and women breaking into men's institutions and the whole thing. I'm tired of it.
@@ -3491,7 +3503,7 @@ Hi, Art. This is Marty in Oakland.
 Hi, Marty.
 
 [02:48:20] Caller 47 (Marty):  
-Hi. I was wondering. I'm a blind person, and I'm calling about the gentleman who said that we've gone too far with the Americans with Disabilities Act.
+Hi. I was wondering. I'm a blind person, and I'm calling about the gentleman who said that we've gone too far with the Americans with Disabled Act.
 
 [02:48:29] Art Bell:  
 ADA. Yeah.

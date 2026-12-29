@@ -886,7 +886,19 @@ Butchery. Butchery. Butchery. Yes, it's an act of butchery. Anyone would agree w
 It's an act of butchery, but I mean, we would like to believe. I think there's some intelligent motivation behind it. You know, environmental, environmental testing, something.
 
 [01:08:23] Edward A. Dames:  
-No, it's simply to demonstrate. It's show us butchery. To to the idea that we are butchers, we are butchers. Now the calf was destined to die anyway. Oh. It was going to go into a hamburger or something else like that. Oh. But the point is, and one of the other instances that Colm was talking about.
+No, it's simply to demonstrate. It's show us butchery. To to the idea that we are butchers, we are butchers. Now the calf was destined to die anyway.
+
+[01:08:32] Art Bell:  
+Oh.
+
+[01:08:33] Edward A. Dames:  
+It was going to go into a hamburger or something else like that.
+
+[01:08:35] Art Bell:  
+Oh.
+
+[01:08:35] Edward A. Dames:  
+But the point is, and one of the other instances that Colm was talking about.
 
 [01:08:40] Art Bell:  
 Oh well, that's not good at all, Ed. Just to show us that we are butchers. Yeah. Oh, that's not that's not good.
@@ -1155,7 +1167,13 @@ But I thought it was neat because you never know. You just don't know.
 Our brain is always, our brain always searches for an explanation. You know, it tries to take anything. It's like seeing images or faces in smoke. We try and make sense of it, and if we see something that vaguely makes sense to it, we assign it something. What's a face? Look at that face.
 
 [01:31:49] Edward A. Dames:  
-We need to bring closure, which is a big, it's a big problem in the classroom where I teach you. That's your egoic mind attempting to bring to suss out what you think is at the remote site. Yes. And we train students away from that, so they begin to recognize when they're doing that, and also when their imagination is kicking in. They can hold on to that target and describe only the raw data, just the facts, ma'am. 45 minutes straight.
+We need to bring closure, which is a big, it's a big problem in the classroom where I teach you. That's your egoic mind attempting to bring to suss out what you think is at the remote site.
+
+[01:32:01] Art Bell:  
+Yes.
+
+[01:32:01] Edward A. Dames:  
+And we train students away from that, so they begin to recognize when they're doing that, and also when their imagination is kicking in. They can hold on to that target and describe only the raw data, just the facts, ma'am. 45 minutes straight.
 
 [01:32:17] Art Bell:  
 Well, all right. Tell us a little bit about Mindazzle. I want to give you a chance to plug Mindazzle and about your training, Ed.

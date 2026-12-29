@@ -1295,7 +1295,13 @@ Exactly, but not always. But not necessarily. Well, not necessarily. Not exclusi
 Okay, that's fair. Yes, lots of governments, and actually, in cases where we've had relatively undiluted streams from something orbiting Earth, as in our space station or the shuttle, we've had a lot of very interesting video that's just simply inexplicable. I know they talk about ice crystals and things like that, but boy, I've seen some stuff that's just amazing.
 
 [01:53:32] Seth Shostak:  
-Well, the ones that come to mind are the ones made from the space shuttle, where you see something, yeah, you see a light, and then suddenly it takes off. But in fact, I've talked to guys who work in the space program. They say, "Oh, yeah, well, those are water droplets that are actually only five or ten feet away." So, but Art, what I would say is this: It's been 60 years since Roswell. Anyhow, even if no matter what you think of Roswell, you could say the sightings of UFOs really took off after the war, so did the presence of aircraft in the sky. Of course, but
+Well, the ones that come to mind are the ones made from the space shuttle, where you see something, yeah, you see a light, and then suddenly it takes off. But in fact, I've talked to guys who work in the space program. They say, "Oh, yeah, well, those are water droplets that are actually only five or ten feet away."
+
+[01:53:46] Art Bell:  
+Ah, yeah.
+
+[01:53:47] Seth Shostak:  
+So, but Art, what I would say is this: It's been 60 years since Roswell. Anyhow, even if no matter what you think of Roswell, you could say the sightings of UFOs really took off after the war, so did the presence of aircraft in the sky. Of course, but
 
 [01:54:03] Art Bell:  
 Actually, I would probably say that the sightings really took off after we exploded the first atomic bomb, and that's about right.

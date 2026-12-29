@@ -361,10 +361,16 @@ Just slightly larger than they would be proportioned for the body. The bodies we
 So, so some of the things that we have learned from our investigation were incorporated in it. But they also wanted to make the creatures look alien, more alien than, than it is-
 
 [00:28:54] Art Bell:  
-Than they probably were. All right, fine. Well, even, even so, Kevin, assuming that there were beings and they were recovered, we would not do autopsies and then cremate the remains. We would obviously retain for all time through some method or another these bodies. So someplace now today, those bodies must exist. I-
+Than they probably were. All right, fine. Well, even, even so, Kevin, assuming that there were beings and they were recovered, we would not do autopsies and then cremate the remains. We would obviously retain for all time through some method or another these bodies. So someplace now today, those bodies must exist.
 
 [00:29:18] Kevin Randle:  
-Would- yes, the best information we have, and again, this is very speculative based on just a couple of people, is that they are in Nevada, not at Greenland, not at Groom Lake or Area 51, but at a special location in the central areas of Nevada in the mountains.
+I would- yes, the best information we have, and again, this is very speculative based on just a couple of people, is that they are in Nevada.
+
+[00:29:28] Art Bell:  
+Nevada.
+
+[00:29:28] Kevin Randle:  
+Not at Greenland, not at Groom Lake or Area 51, but at a special location in the central areas of Nevada in the mountains.
 
 [00:29:35] Art Bell:  
 Really?
@@ -384,7 +390,13 @@ Gee, I feel honored. In the same state with the bodies, huh? Is- would that be s
 [00:30:20] Kevin Randle:  
 That certainly would be one way. I think one of the other things we need to do is, and I think Don Schmitt and I have done a fairly good job. And to give credit where credit was due- is due. I think that Stanton Friedman, I think that Bill Moore have pretty well explored what happened at Roswell back in 1947.
 
-What we need to do now is find out what happened at Wright-Patterson Air Force Base in 1947. Some of that work has been done, but there's a great deal more to be done, and learn what was going on in the UFO phenomenon from that point forward, and that may provide us the clues to get to where we want to go today. But we need to take the investigation out of New Mexico and move it into Ohio and other locations.
+What we need to do now is find out what happened at Wright-Patterson Air Force Base in 1947.
+
+[00:30:44] Art Bell:  
+That's right.
+
+[00:30:44] Kevin Randle:  
+Some of that work has been done, but there's a great deal more to be done, and learn what was going on in the UFO phenomenon from that point forward, and that may provide us the clues to get to where we want to go today. But we need to take the investigation out of New Mexico and move it into Ohio and other locations.
 
 [00:31:03] Art Bell:  
 Well, as there were witnesses with regard to what occurred in New Mexico, you would think there would also be witnesses, although probably more carefully warned from Ohio that you could interview and kind of track what's happened to these bodies and what happened in Ohio.

@@ -199,10 +199,10 @@ Oh no, it's open lines. Yeah.
 Okay. I'm in a cast, so I called you about a month ago.
 
 [00:29:09] Art Bell:  
-You were in a cast?
+You're in a cast?
 
 [00:29:10] Caller 3 (James):  
-Yeah. If I had to run out of room, you wouldn't hear the radio. I'm sorry.
+Yeah, so I had to run out of the room so that you wouldn't hear the radio. I'm sorry.
 
 [00:29:14] Art Bell:  
 What kind of cast are you in?
@@ -1522,10 +1522,16 @@ Well, you know, it's as you were saying earlier. A certain point, if we keep act
 And one can also imagine that we are not supposed to survive.
 
 [02:16:08] John Hogue:  
-Oh yeah, I mean it is you know evolution. It is a certain conceit that we have that just maybe that conceit has to be destroyed so that we can really survive. And the conceit is that well we're humans. We're of course we're God's chosen. You know we're the center of the universe. It wasn't very long ago that people thought the earth was the center of the universe. Just a few centuries ago, the universe. Yeah.
+Oh yeah, I mean it is you know evolution. It is a certain conceit that we have that just maybe that conceit has to be destroyed so that we can really survive. And the conceit is that well we're humans. We're of course we're God's chosen. You know we're the center of the universe. It wasn't very long ago that people thought the earth was the center of the universe. Just a few centuries ago.
+
+[02:16:31] Art Bell:  
+The universe.
+
+[02:16:32] John Hogue:  
+Yeah.
 
 [02:16:32] Art Bell:  
-Oh yes.
+Yeah. Oh yes.
 
 [02:16:33] John Hogue:  
 Yeah, that the sun moved around it, and Galileo got a lot of trouble.
@@ -2503,13 +2509,25 @@ Hello.
 Hello. I wanted to ask John about the actual religion area. It has to do with says according to the Bible, 2,000 years after the death of Christ, he would come back. Now I watched a documentary on TV. I don't know if it was the History Channel or what, but it was saying that that Jerusalem has to make a new temple in order for him to return. Now, obviously, the millennium, which is two thousand, that is 2,000 years after his death. And I'm just wondering if he has anything saying in his prophecies if when and where he's going to be at. And the other thing I wanted to tell you, Art, real quick, is you said to have us call if we saw anything weird. I work security over in San Diego area, and it's real dark where I'm at. But there's a star that's out here at night, every day, it kind of has a blue, reddish, white, like light to the east, east of me here.
 
 [03:27:55] Art Bell:  
-I've seen it too. I think it's a star. It's called Venus. Yeah.
+I've seen it too. I think it's a star.
+
+[03:27:58] John Hogue:  
+It's called Venus.
+
+[03:27:59] Art Bell:  
+Yeah.
 
 [03:28:00] Caller 20:  
 Is that what it is?
 
 [03:28:00] John Hogue:  
-And it's really bright this time. Oh man, it's beautiful.
+And it's really bright this time.
+
+[03:28:02] Art Bell:  
+Yeah.
+
+[03:28:02] John Hogue:  
+Man, it's beautiful.
 
 [03:28:03] Art Bell:  
 Yeah. If you sit there and stare at it, it'll look like it's going up and down and sideways and gyrating all over the place. Yeah, that's a trick your eyes play on you.

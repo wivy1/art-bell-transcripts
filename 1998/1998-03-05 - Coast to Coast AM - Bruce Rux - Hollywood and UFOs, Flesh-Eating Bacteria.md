@@ -56,7 +56,7 @@ Well, it's not suspect of so much. It's more just noticing that the actual facts
 Well, why not? We can talk about movies. Sure.
 
 [00:06:37] Bruce Rux:  
-Sure. Yeah. On the mind control front, for instance, I Was a Teenage Werewolf. It was 1957.
+Oh, sure. Yeah. On the mind control front, for instance, I Was a Teenage Werewolf. It was 1957.
 
 [00:06:44] Art Bell:  
 Oh yes.
@@ -1282,7 +1282,7 @@ Sure.
 All right.
 
 [01:14:15] Caller 3 (Colin):  
-Point, from what I can tell, after about 12 years in the industry, I've never been approached by anybody that seems suspicious regarding any connection of what Hollywood produces and what is perceived to be some type of conspiracy theory of the government influencing Hollywood. Hollywood is influenced by one thing, and that's money. Money. And saying now that aliens make money, regardless of what some special effects artists have said about the alien autopsy film, you know, most everybody else in the industry has said, you know, anybody could do that. It wasn't that good of a plot.
+At this point, from what I can tell, after about 12 years in the industry, I've never been approached by anybody that seems suspicious regarding any connection of what Hollywood produces and what is perceived to be some type of conspiracy theory of the government influencing Hollywood. Hollywood is influenced by one thing, and that's money. Money. And saying now that aliens make money, regardless of what some special effects artists have said about the alien autopsy film, you know, most everybody else in the industry has said, you know, anybody could do that. It wasn't that good of a plot.
 
 [01:14:54] Bruce Rux:  
 I agree with you. I think it was shoddy.
@@ -2125,13 +2125,22 @@ No, I have heard of very interesting and dark influences in the history of Holly
 Well, there are a few still today, but it's much less noticeable for one simple reason, which is as you say, due to Independence Day, Men in Black, and several movies before that, the genre just took off on its own.
 
 [01:49:17] Art Bell:  
-Yeah, in other words, once the snowball starts going downhill, you might not recall who pushed it, but it's getting real big now. Exactly.
+Yeah, in other words, once the snowball starts going downhill,
+
+[01:49:20] Bruce Rux:  
+Right.
+
+[01:49:20] Art Bell:  
+You might not recall who pushed it, but it's getting real big now.
+
+[01:49:23] Bruce Rux:  
+Exactly.
 
 [01:49:24] Caller 12 (Dusty Garza):  
-Yeah,
+Yeah, and it-
 
 [01:49:25] Bruce Rux:  
-And it was much more influential back in the 1950s and '60s and a little bit into the '70s, but it's kind of tapered off since then.
+It was much more influential back in the 1950s and '60s and a little bit into the '70s, but it's kind of tapered off since then.
 
 [01:49:30] Caller 12 (Dusty Garza):  
 Oh, I see. So you are talking strictly historically here.
@@ -2350,7 +2359,16 @@ Oh, certainly. Yeah.
 All right. Give the two titles.
 
 [01:57:38] Bruce Rux:  
-Architects of the Underworld, Unriddling Atlantis, Anomalies of Mars, and the Mystery of the Sphinx. That's the first book. Right. And Hollywood versus the Aliens: The Motion Picture Industry's Participation in UFO Disinformation is the second book. All right.
+Architects of the Underworld, Unriddling Atlantis, Anomalies of Mars, and the Mystery of the Sphinx. That's the first book.
+
+[01:57:44] Art Bell:  
+Right.
+
+[01:57:45] Bruce Rux:  
+And Hollywood versus the Aliens: The Motion Picture Industry's Participation in UFO Disinformation is the second book.
+
+[01:57:50] Art Bell:  
+Oof. All right.
 
 [01:57:52] Caller 15 (Mike):  
 Okay, and then the second question: Did you see that X-Files series where they had these Air Force pilots who were flying these triangular-shaped things, and they would come back? Their

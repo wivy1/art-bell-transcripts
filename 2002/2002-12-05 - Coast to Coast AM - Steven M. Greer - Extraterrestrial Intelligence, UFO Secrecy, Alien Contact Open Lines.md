@@ -24,7 +24,7 @@ I'm in Montana.
 Montana. Have you had some sort of contact?
 
 [00:10:29] Caller 1 (Ronald):  
-I a couple different times. The one time I had this gentleman from the Pleiades that stayed with me for two weeks.
+Yes, I... a couple different times. The one time I had this gentleman from the Pleiades that stayed with me for two weeks.
 
 [00:10:41] Art Bell:  
 How do you know that's where he was from?
@@ -880,8 +880,17 @@ Are you really? Are you when you go to see this device? Do you think you're actu
 [01:15:02] Steven M. Greer:  
 Oh no! I tell people I'm the stupidest person on two legs when it comes to electrical and mechanical systems. I'm the strategic guy. The people I bring with me are top drawer physicists and scientists who can do that vetting.
 
-[01:15:15] Steven M. Greer:  
-Because aside from... I'm not able to do that. I would never pretend to. The reason I never got sued in 10 years of a busy ER is because I know what I don't know. You know what I mean?
+[01:15:14] Art Bell:  
+Because aside from vir-
+
+[01:15:16] Steven M. Greer:  
+I'm not able to do that. I would never pretend to.
+
+[01:15:18] Art Bell:  
+Yeah.
+
+[01:15:18] Steven M. Greer:  
+The reason I never got sued in 10 years of a busy ER is because I know what I don't know. You know what I mean?
 
 [01:15:23] Art Bell:  
 Yes.
@@ -2631,7 +2640,13 @@ Well, it's already enough to get you a trip to Leavenworth. I mean, if they coul
 Hi, Mr. Bell. I do. I've listened to your show since that night, and I'm sure you've probably heard the wild, far-out story for which I've heard quite a few tonight, but I can assure you, this is the truth, and I wouldn't be risking my freedom if the public didn't have a right to know this.
 
 [02:42:10] Art Bell:  
-All right, one of the core question that I've been trying to answer through the night. You can take a crack at it too. I mean, it really is a doggone important question. Whatever these things are, wherever they're from, and for whatever reason they're here, I need to know, want to know whether you think you have a strong sense that they're benign or malevolent, or what do you think they are? What are their intentions toward us? Nothing is more important than that.
+All right, one of the- the core question that I've been trying to answer through the night.
+
+[02:42:15] Caller 22:  
+Okay.
+
+[02:42:15] Art Bell:  
+You can take a crack at it too. I mean, it really is a doggone important question. Whatever these things are, wherever they're from, and for whatever reason they're here, I need to know, want to know whether you think you have a strong sense that they're benign or malevolent, or what do you think they are? What are their intentions toward us? Nothing is more important than that.
 
 [02:42:39] Caller 22:  
 Well, to be strictly honest with you, the feeling I got was very ominous, very dark, foreboding.

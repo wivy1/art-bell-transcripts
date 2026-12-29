@@ -1894,7 +1894,10 @@ Is there anything illegal about that?
 Well, it is again in the realm of well, it may not be. It may not be. It may not fall on the line of embryonic tissue.
 
 [02:19:38] Art Bell:  
-So that might be something they can do now. It may be something that could be done right now.
+So that might be something they can do now?
+
+[02:19:42] Ronald Klatz:  
+It may be something that could be done right now.
 
 [02:19:45] Ronald Klatz:  
 See, this is all very gray and blurry areas. You know, I think that the line in the sand is again: if you're not implanting these cells into a womb, you have no chance of making a human being. You just have two cells there, or-
@@ -2209,10 +2212,16 @@ Okay. Well, it's 12 years later, 14 years later, I guess, since 1990. Anyway, an
 Yes, but if it if there's some really large breakthrough, then that's going to bring with it a really large price.
 
 [02:37:02] Ronald Klatz:  
-I suspect that you are correct. If it can be patented and withheld, it will be.
+I suspect that you are correct. If it can be patented and withheld, it will be. And that's why I'm-
 
 [02:37:11] Art Bell:  
-Is there any way at all that it could not be patented and withheld? That it could be declared some national or world treasure that's beyond petty petty little things like patents and money making.
+Is there any way at all that it could not be patented and withheld?
+
+[02:37:16] Ronald Klatz:  
+Well-
+
+[02:37:16] Art Bell:  
+That it could be declared some national or world treasure that's beyond petty petty little things like patents and money making.
 
 [02:37:28] Ronald Klatz:  
 Well, let's face it, Art. The world doesn't work that way.

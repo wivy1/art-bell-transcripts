@@ -824,10 +824,10 @@ But you know something? I'm just a little ticked the way they did it.
 I understand.
 
 [00:55:58] Caller 9:  
-If I was you, I think it was malicious.
+If I was you, I think it was malicious and slanderous.
 
 [00:56:01] Art Bell:  
-Oh, it wasn't. Oh no.
+Oh, it wasn't. Oh no, it wasn't.
 
 [00:56:02] Caller 9:  
 I'd pursue it.
@@ -2695,10 +2695,16 @@ Rosh Hashanah.
 Yom Kippur, actually.
 
 [04:48:52] Art Bell:  
-Yom Kippur. That's right.
+Yom Kippur.
+
+[04:48:52] Caller 17:  
+Yom Kippur.
+
+[04:48:52] Art Bell:  
+That's right.
 
 [04:48:52] Sean David Morton:  
-Happy Yom Kippur, everybody! Happy year.
+Happy Yom Kippur to everybody! Happy year.
 
 [04:48:55] Caller 17:  
 Yeah, at sundown.

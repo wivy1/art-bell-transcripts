@@ -1598,7 +1598,13 @@ Indeed, if the war is going on with the clouds over our heads, what good is it?
 I think the average person just following along with us this evening and looking at these images would have to agree. There's nothing at all natural about what we're seeing. There is nothing natural, and I guess that's what occurred to Scott. And I hope you have been following along. If not, then when you get home, you can find weatherwars.info and look through some of these photographs that we've been looking at. And what you're going to be looking for is what we've seen: these square, unnatural areas where obviously a weather pattern, in some cases a very violent one like a hurricane, has been subjected to something. In other words, there is something going on, and if it is a war, Scott, then what good is it? I mean, we have one group trying to do one thing, another group, as you put it, trying to do another, and in the end, you know,
 
 [01:52:47] Scott Stevens:  
-About the potential. If you had this technology and had had very nearly mastered it,
+Think about the potential. If you had this technology-
+
+[01:52:50] Art Bell:  
+Oh.
+
+[01:52:51] Scott Stevens:  
+And had had very nearly mastered it,
 
 [01:52:53] Art Bell:  
 Yes.

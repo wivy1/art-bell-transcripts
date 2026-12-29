@@ -146,7 +146,13 @@ I don't know if you know it, but that song has been dubbed the Ketchup Song.
 Oh, I'm well aware. Yes.
 
 [00:27:14] Caller 2 (George):  
-Okay, okay. Let's get into the new life. Yes. There's something that is so obvious that the scientists may not be recognizing if they create a form of life which they think has all the protection features that it gets out of the environment, that it'll self destruct, that it can reproduce, etc., etc.
+Okay, okay. Let's get into the new life.
+
+[00:27:17] Art Bell:  
+Yes.
+
+[00:27:18] Caller 2 (George):  
+There's something that is so obvious that the scientists may not be recognizing if they create a form of life which they think has all the protection features that it gets out of the environment, that it'll self destruct, that it can reproduce, etc., etc.
 
 [00:27:36] Art Bell:  
 Yeah.
@@ -950,7 +956,13 @@ I think that certainly will happen, and I think you know the cloning. There are 
 Something similar to cloning apparently has already been done years ago in Southern California. There was an entrepreneur who collected sperm from Nobel Prize winners, and then for price, why offered to fertilize women with the money with the sperm, so they could have really bright children. Now, is there basic underlying common sense to that? Would it work, or have a good probability of working?
 
 [01:52:30] Jon Beckwith:  
-We have no idea whether it would work, and I would love to know what became of those children. One never hears anything about them. Did it work? And does the do they still do this? And do they advertise great success rates, etc.? And what do the success rates mean? You know, it is quite conceivable that if a woman bears a child by this process, whom she knows carries genes from a Nobel Prize winner, that the way she deals with the child may help ensure that that child develops super skills, etc. Or maybe again a problem of expectations that if she expects too much from the child, the child may develop problems. I've never seen study that followed up on any of these children, so I have no idea whether the let's call it experiment worked or not, and we have no basis at the present time for knowing that it will work.
+We have no idea whether it would work, and I would love to know what became of those children. One never hears anything about them. Did it work? And-
+
+[01:52:38] Art Bell:  
+Mm-hmm.
+
+[01:52:39] Jon Beckwith:  
+Do they- does the- do they still do this? And do they advertise great success rates, etc.? And what do the success rates mean? You know, it is quite conceivable that if a woman bears a child by this process, whom she knows carries genes from a Nobel Prize winner, that the way she deals with the child may help ensure that that child develops super skills, etc. Or maybe again a problem of expectations that if she expects too much from the child, the child may develop problems. I've never seen study that followed up on any of these children, so I have no idea whether the let's call it experiment worked or not, and we have no basis at the present time for knowing that it will work.
 
 [01:53:26] Art Bell:  
 I notice you mentioned since I read the article, you've mentioned Venter a few times here, and he is doing something. I mean, it is very, very interesting what he's doing. It looks to me like he's creating life, and that does get into the sort of in the God business a little bit. If we actually create if we put together a unique genetic sequence, then have we not created life, or do I have that wrong?

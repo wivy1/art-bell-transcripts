@@ -874,8 +874,8 @@ Oh, really?
 [01:20:48] Daniel Pinchbeck:  
 That yeah, and it was like-I mean-it was very important just for my development. I mean, from that experience, I was able to kind of understand there that there's a kind of you know some level of truth to the Western occult tradition, and I got very fascinated with the ideas of Rudolf Steiner, who was an Austrian visionary who wrote in the you know early part of the 20th century. Started a whole movement called Anthroposophy, and he was trying to institute a kind of spiritual science, which would be a sort of systematic way that people could enter into these kind of other domains of consciousness through meditation techniques and developing waking you know clarity during the dream states and stuff. And a lot of the experiences I had, I found that he gave me a real context for understanding.
 
-[01:21:38] Art Bell:  
-But I know, but to have to go to the extreme of having an exorcism, Daniel. There must have been some pretty, pretty significant stuff going on. And for how long did it go on after you ingested this DPD?
+[01:21:37] Art Bell:  
+Uh-huh. But I know, but to have to go to the extreme of having an exorcism, Daniel. There must have been some pretty, pretty significant stuff going on. And for how long did it go on after you ingested this DPT?
 
 [01:21:55] Daniel Pinchbeck:  
 It was a, you know, maybe two or three weeks.
@@ -1220,7 +1220,13 @@ I have no clue. I think that the number has been wildly-
 Exaggerated.
 
 [01:56:17] Daniel Pinchbeck:  
-Correct. You know, but you know, I just keep insisting on it. And you know, I have a lot of friends who are psychonauts and trippers. And what sort of bums me out about the way they handle this stuff is that they don't go out of their way to try the indigenous shamanic traditional methods, which create a totally different context for these substances and give you an incredibly different sense of their meaning and possibility. And in November, I actually have an article out in Black Book Magazine. In November, I went down to Brazil and I went deep into the Amazon on a rickety boat that took like four days to get there, where we went to the center of this religion called Santo Daime, which uses ayahuasca as its sacrament. Kind of mixes Christian and indigenous elements.
+Correct. You know, but you know, I just keep insisting on it. And you know, I have a lot of friends who are psychonauts and trippers. And what sort of bums me out about the way they handle this stuff is that they don't go out of their way to try the indigenous shamanic traditional methods, which create a totally different context for these substances and give you an incredibly different sense of their meaning and possibility. And in November, I actually have an article out in Black Book Magazine. In November, I went down to Brazil and I went deep into the Amazon on a rickety boat that took like four days to get there, where we went to the center of this religion called Santo Daime,
+
+[01:57:05] Art Bell:  
+Yes.
+
+[01:57:05] Daniel Pinchbeck:  
+Which uses ayahuasca as its sacrament. Kind of mixes Christian and indigenous elements.
 
 [01:57:10] Art Bell:  
 Right.
@@ -1604,7 +1610,13 @@ Hello.
 Yes, hello.
 
 [02:19:19] Caller 7 (Jeremy):  
-Oh, hi, Art. This is Jeremy calling from Baton Rouge, listening at 1150 AM I have just been enthralled by this show so far.
+Oh, hi, Art. This is Jeremy calling from Baton Rouge, listening on 1150 AM.
+
+[02:19:23] Art Bell:  
+Hello.
+
+[02:19:23] Caller 7 (Jeremy):  
+I have just been enthralled by this show so far.
 
 [02:19:26] Art Bell:  
 Absolutely.

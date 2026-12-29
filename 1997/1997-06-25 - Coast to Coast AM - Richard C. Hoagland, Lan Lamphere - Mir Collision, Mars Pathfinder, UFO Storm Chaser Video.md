@@ -329,7 +329,13 @@ Yeah, we are. The camaraderie among us is very intense, to say the least.
 It's a compulsion. It's a passion, and there's no way that you can see cells building to 55 or 60 thousand feet without getting in a vehicle and moving.
 
 [00:50:22] Lan Lamphere:  
-I have to agree with that. That's correct. Yeah, it really is. It is a passion. It is a- it's something that I really enjoy doing. As a matter of fact, Build Magazine about a month and a half ago quoted me as saying that I would rather have a good storm than a woman. I don't know how true that is, but they did say that.
+I have to agree with that. That's correct.
+
+[00:50:24] Art Bell:  
+Yeah.
+
+[00:50:24] Lan Lamphere:  
+It really is. It is a passion. It is a- it's something that I really enjoy doing. As a matter of fact, Build Magazine about a month and a half ago quoted me as saying that I would rather have a good storm than a woman. I don't know how true that is, but they did say that.
 
 [00:50:44] Art Bell:  
 Do you stand by that too?
@@ -1478,7 +1484,19 @@ Okay.
 That's better.
 
 [02:18:12] Caller 12:  
-How's this? Is this okay? Who I'm talking to? That I'm like from New York. I talk to that. Oh. There's several points I wanted to make. Not only the religious, all of the major religions would be in jeopardy, but the monetary systems of the world as well, because these individuals would be able to provide gold, diamonds, some other places. I also wanted. You just made a comment that the Earth cannot be dis, would not be destroyed. Oh, I don't. I haven't read your book, The Quickening.
+How's this? Is this okay?
+
+[02:18:13] Art Bell:  
+Better.
+
+[02:18:13] Caller 12:  
+Maybe I'm talking too loud. I'm like from New York. I talk too loud.
+
+[02:18:16] Art Bell:  
+Oh.
+
+[02:18:18] Caller 12:  
+There's several points I wanted to make. Not only the religious, all of the major religions would be in jeopardy, but the monetary systems of the world as well, because these individuals would be able to provide gold, diamonds, some other places. I also wanted. You just made a comment that the Earth cannot be dis, would not be destroyed. Oh, I don't. I haven't read your book, The Quickening.
 
 [02:18:42] Art Bell:  
 Ah.
@@ -2243,7 +2261,13 @@ I could tell from your tone of voice,
 Sure,
 
 [02:50:16] Caller 21:  
-That she had no qualifications whatsoever to speak for ugly people. Well, she tried. No, no, no. She tried to foist it off that well, ugly people have to be beautiful from the inside. But let me tell you something. The CNN poll said that 56% of men slept with people they didn't even like. So what's inside doesn't mean diddly. Think about it. Think about it.
+That she had no qualifications whatsoever to speak for ugly people.
+
+[02:50:21] Art Bell:  
+Well, she, she-
+
+[02:50:21] Caller 21:  
+She tried to, she tried- no, no, no. She tried to foist it off that well, ugly people have to be beautiful from the inside. But let me tell you something. The CNN poll said that 56% of men slept with people they didn't even like. So what's inside doesn't mean diddly. Think about it. Think about it.
 
 [02:50:42] Art Bell:  
 Well, it is of course partially true.

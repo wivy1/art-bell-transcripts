@@ -1580,7 +1580,19 @@ Well, we're not going to get them all, sir.
 I see.
 
 [01:43:51] Art Bell:  
-It's you know we're not. I know we're not. Why know that? No, no, we're not. And when I keep saying this earlier, when you take the war dice, those are serious dice. Those war dice, and when you roll those, lots of things can happen. When you really go to war, a whole lot things can happen. My goodness, you can even end up trading nuclear weapons. You know, war is just what it sounds like, and you just never know who's going to get involved.
+It's you know we're not. I know we're not.
+
+[01:43:53] Caller 26 (John):  
+I know that.
+
+[01:43:53] Art Bell:  
+We all know we're not.
+
+[01:43:55] Caller 26 (John):  
+That's true.
+
+[01:43:55] Art Bell:  
+And when I keep saying this earlier, when you take the war dice, those are serious dice. Those war dice, and when you roll those, lots of things can happen. When you really go to war, a whole lot things can happen. My goodness, you can even end up trading nuclear weapons. You know, war is just what it sounds like, and you just never know who's going to get involved.
 
 [01:44:16] Caller 26 (John):  
 I'm just saying, if we take it to that mentality of where it could go to nuclear weapons, and we're done.
@@ -2234,7 +2246,7 @@ You probably from here. I'm just asking. What's the connection? Are you suggesti
 Ethiopia. I'm sure you're aware. There's a church in Ethiopia where they say they have the Ark of the Covenant.
 
 [02:22:57] Art Bell:  
-Yeah. Oh, yes. And they guard it. Yes. Sad.
+Yeah. Oh, yes. And they guard it. Yes. Sad. It is sad.
 
 [02:23:00] Caller 36:  
 And the Coptic Church celebrates New Year's on September of the 11th.
@@ -2531,7 +2543,13 @@ Well, it's disgusting. Say, I never had a cat, and I got a kitten in June. And I
 They also have really good hearing. Have you noticed, sir? The sound associated with their food can be heard from one end of the house to the other. In a way, a human could never hear it. You open a can just the right way, and you can bring a cat out of anywhere from a distance. Even sometimes cats that aren't yours.
 
 [02:40:27] Caller 40 (Andy):  
-Oh yeah, definitely. Well, she's gorgeous. She's a very beautiful cat, and I'm sorry you've had back problems. We've all been through a lot. And this far in reference to the New York City bombing or the trade towers thing, it's so shocking. It comes in waves. Art, you know, I'll be sitting here one minute. I'm fine. The next minute, it's just. I mean, did it really happen? And to close, I really think, Art, something's going to happen that's so big. I don't know what it is, but I've had a feeling ever since. Well, for a few years. I mean, your book is fascinating, and Evelyn Paglini and Ed Dames, and I'd like to hear all their opinions too.
+Oh yeah, definitely. Well, she's gorgeous. She's a very beautiful cat, and I'm sorry you've had back problems. We've all been through a lot. And this far in reference to the New York City bombing or the trade towers thing, it's so shocking. It comes in waves. Art, you know, I'll be sitting here one minute. I'm fine. The next minute, it's just-
+
+[02:40:47] Art Bell:  
+I know.
+
+[02:40:47] Caller 40 (Andy):  
+I mean, did it really happen? And to close, I really think, Art, something's going to happen that's so big. I don't know what it is, but I've had a feeling ever since. Well, for a few years. I mean, your book is fascinating, and Evelyn Paglini and Ed Dames, and I'd like to hear all their opinions too.
 
 [02:41:06] Art Bell:  
 Coming up, you'll get them. Thank you.

@@ -755,7 +755,7 @@ I think you're absolutely right on target.
 Because they also have to differentiate, crush the personal ego, so that their own imaginations don't interfere.
 
 [01:09:47] Sylvia Browne:  
-That I know that you're sitting in a chair, holding on. That I see your things around you. That know the clock. I mean, I have to know that. You see what I'm saying? I don't know if that's any different. The only thing that I do do is take it a step further. Because look, all time I'm convinced goes in a circle, and all I do is just push the circle a little farther. Okay, now he's in the chair. Now he's reclining. Then he'll get up. Then he'll go to bed. You see what I mean? I have to keep going.
+That I know that you're sitting in a chair, holding on. That I see your things around you. That, you know, the clock. I mean, I have to know that. You see what I'm saying? I don't know if that's any different. The only thing that I do do is take it a step further. Because look, all time I'm convinced goes in a circle, and all I do is just push the circle a little farther. Okay, now he's in the chair. Now he's reclining. Then he'll get up. Then he'll go to bed. You see what I mean? I have to keep going.
 
 [01:10:25] Art Bell:  
 Time is a circle.
@@ -1009,7 +1009,13 @@ Oh yes, they did indeed.
 You know, the mind reading, the mind manipulation. Of, I think that even if I could do it, which I can't, I wouldn't. I mean, I think you'd be interfering then with the whole charted learning process for God. I think then you start playing God. Then I think you almost then get into that occultism thing. You know, in other words, I'm going to manipulate your mind.
 
 [01:29:37] Art Bell:  
-Yes, yes. Ah, one could imagine. You believe remote healing to be possible? Now you described several things already where you told people, for example, about a past life in which something has occurred that's affecting their present life. Okay. Mm-hmm. I can certainly buy that. What about the jump from that psychological effect you might have on somebody by helping them to understand what happened to them, but jumping to actual remote healing? Other words, psychically healing at a distance, directly healing.
+Yes, yes. Ah, one could imagine. You believe remote healing to be possible? Now you described several things already where you told people, for example, about a past life in which something has occurred that's affecting their present life. Okay.
+
+[01:29:56] Sylvia Browne:  
+Mm-hmm.
+
+[01:29:57] Art Bell:  
+I can certainly buy that. What about the jump from that psychological effect you might have on somebody by helping them to understand what happened to them, but jumping to actual remote healing? Other words, psychically healing at a distance, directly healing.
 
 [01:30:16] Sylvia Browne:  
 Absolutely, and I think energy is energy, and I know that a great deal of my ministers do an awful lot of this work. In other words, energy is energy, and there, what to say? And we've seen this. I mean, what is prayer but energy sent out?
@@ -1309,7 +1315,13 @@ How much do we really know again about the nature of the other side when you fin
 No, it's not. It's and that's why I said that's why I began to write the book. That's in fact that's why I wrote the newest book, Past Lives, Future Healing, was because of all the people that I began to do regressions on and also readings began to be cured. And I said, hey, there's you know and then you know like I said, it's scientists who keeps. I'm sure that Salk, when he kept doing it and doing it and said, my God, this is something that's going to cure polio. Eventually, you start saying to yourself, why should you keep this secret? Why shouldn't you let people know, regardless of the criticism of their detractors? Who cares if people are healed by this? Who cares?
 
 [01:55:06] Art Bell:  
-Yeah, that's right. Who cares? Yeah. There are some out there, as you well know. You will never convert if that's even the right word.
+Yeah, that's right. Who cares?
+
+[01:55:09] Sylvia Browne:  
+Yeah.
+
+[01:55:11] Art Bell:  
+There are some out there, as you well know. You will never convert if that's even the right word.
 
 [01:55:15] Sylvia Browne:  
 Oh, and you know, Art, and that's fine because you know, wouldn't it be scary if everybody believed in everything that one person said? I think that would be horrifying. I think everyone, whether they're Christians, Buddhists, Shinto, follow their own way, and I think that's. I'm very ecumenical. All I say to people is, if you're going to do it, be a good one. You know, do it right. Because I don't think God is going to stand in a gate and say, "Now wait a minute, Art. Were you Presbyterian or Methodist? If you're Methodist, you can't come in." I mean, how stupid is that?

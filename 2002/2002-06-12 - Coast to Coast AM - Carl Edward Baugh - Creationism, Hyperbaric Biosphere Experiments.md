@@ -145,7 +145,7 @@ Morning, Art. How are you doing?
 Okay, sir.
 
 [00:29:32] Caller 3 (Willie):  
-This is Willie from San Antonio. Two calls in a row.
+This is Willie from San Antonio. Two calls in a row. How about that?
 
 [00:29:34] Art Bell:  
 Yeah, no kidding. How about that? All right.

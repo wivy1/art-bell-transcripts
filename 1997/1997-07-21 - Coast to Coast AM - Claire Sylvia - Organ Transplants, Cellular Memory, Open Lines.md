@@ -313,7 +313,13 @@ I got a guest I want to suggest for you.
 You want to suggest a guest?
 
 [00:31:58] Caller 6:  
-Yes, Dr. Michael Coffman, former employee of Champion Lumber Company, and also wrote "Saviors of the Earth." He can prove to you that the Earth is not warm, but is actually decreasing temperature 0.3335 degrees.
+Yes, Dr. Michael Coffman.
+
+[00:32:00] Art Bell:  
+All right.
+
+[00:32:01] Caller 6:  
+Former employee of Champion Lumber Company, and also wrote "Saviors of the Earth." He can prove to you that the Earth is not warm, but is actually decreasing temperature 0.3335 degrees.
 
 [00:32:13] Art Bell:  
 Uh huh.
@@ -1843,7 +1849,13 @@ Well, Claire said she was a dancer, so I thought this might work well. Good morn
 All right, back now to Claire Sylvia. Claire, one quick question: Did they tell you prior to your operation who was the donor?
 
 [01:41:00] Claire Sylvia:  
-Oh, absolutely not. You're sworn to secrecy on both sides. You're not allowed to know who the donor is, and they're not allowed to know who the organs go to.
+Oh, absolutely not.
+
+[01:41:01] Art Bell:  
+No?
+
+[01:41:02] Claire Sylvia:  
+You're sworn to secrecy on both sides. You're not allowed to know who the donor is, and they're not allowed to know who the organs go to.
 
 [01:41:12] Art Bell:  
 And the reasoning for that is what?

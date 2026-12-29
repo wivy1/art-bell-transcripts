@@ -2264,10 +2264,10 @@ Well, we have seven cats in the house.
 That's too many. Four, four, I think, is too many, and that's how many I've got four now.
 
 [03:08:01] Caller 19 (Lynn):  
-Well, we have the seven in the house, and we have five outdoors, and whoever brings in a friend, you know
+Well, we have the seven in the house, and we have five outdoors, and whoever brings in a friend, you know, that kind of thing.
 
 [03:08:08] Art Bell:  
-That kind of thing. Okay.
+Yikes. Okay.
 
 [03:08:10] Caller 19 (Lynn):  
 Well, two of my cats are polydactyl; they have the extra toes.

@@ -945,19 +945,19 @@ It's a very good analogy. Instead of using letters in a book, if you put that as
 Yeah, that was just my simplest way to explain it to people because I haven't told too many people because they think I'm a little screwy.
 
 [01:30:39] Bruce Goldberg:  
-Well, you know, I say I very much appreciate your call for two reasons. One, it was a beautiful experience, and secondly, since you're from Missouri and you like to be shown, I appreciate your mentality behind this. I really is
+Well, you know, I say I very much appreciate your call for two reasons. One, it was a beautiful experience, and secondly, since you're from Missouri and you like to be shown, I appreciate your mentality behind this. I really- it's very, very-
 
 [01:30:49] Art Bell:  
-Very thanks. Thank you very much, ma'am.
+Thanks. Thank you very much, ma'am.
 
 [01:30:51] Caller 4:  
 Okay, thanks. Bye
 
 [01:30:52] Art Bell:  
-Bye. That was a good one too. That was a very good one.
+Bye. That was a good one too.
 
 [01:30:54] Bruce Goldberg:  
-But I have something else to bring up too, just to show you where people are coming from. Because what she's describing is something that really is attainable. What I do when I work with my patients in Los Angeles here, what I do is I give them self-hypnotic tapes so they can go into both past lives, future lives, superconscious mind taps. They can go to the soul plane area to go in between the life to see how they choose their next life to access their higher self. These are things that are attainable by the average person even without seeing someone like myself. So this is a very natural experience, and you know it's something that they don't have to just be a specifically chosen person to do. Everybody can do this.
+That was a very good one. But I have something else to bring up too, just to show you where people are coming from. Because what she's describing is something that really is attainable. What I do when I work with my patients in Los Angeles here, what I do is I give them self-hypnotic tapes so they can go into both past lives, future lives, superconscious mind taps. They can go to the soul plane area to go in between the life to see how they choose their next life to access their higher self. These are things that are attainable by the average person even without seeing someone like myself. So this is a very natural experience, and you know it's something that they don't have to just be a specifically chosen person to do. Everybody can do this.
 
 [01:31:30] Art Bell:  
 All right. Why don't we go ahead and tell them, first of all, how do we get your book? How do we get your tapes?
