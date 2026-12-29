@@ -1058,7 +1058,13 @@ It all relates.
 All right.
 
 [01:12:43] Richard C. Hoagland:  
-Our trek, our effort for the last 15 years since I got into this, and realized that it was so much deeper and wider than I could have possibly imagined, and became determined I'm going to see it through till the bitter end. Wherever the truth leads, I'm going to be there. I'm going to follow. Right. And it has led in some stunning and astonishing and surprising directions. that being the cornerstone of the work that I and my colleagues are trying to do to the best of our ability. When we discover new stuff, I have to report it. If we can document, if we can support it, so other people can follow the same trail, so they can replicate it.
+Our trek, our effort for the last 15 years since I got into this, and realized that it was so much deeper and wider than I could have possibly imagined, and became determined I'm going to see it through till the bitter end. Wherever the truth leads, I'm going to be there. I'm going to follow.
+
+[01:13:02] Art Bell:  
+Right.
+
+[01:13:03] Richard C. Hoagland:  
+And it has led in some stunning and astonishing and surprising directions. that being the cornerstone of the work that I and my colleagues are trying to do to the best of our ability. When we discover new stuff, I have to report it. If we can document, if we can support it, so other people can follow the same trail, so they can replicate it.
 
 [01:13:24] Art Bell:  
 Right.
@@ -1724,7 +1730,13 @@ All right, Richard. Now, now I've got to stop you. Fine. All right. So in other 
 Well, that is a theory. That is a model.
 
 [01:55:53] Art Bell:  
-It's a theory, a model. Fine. All right. It may be true, and this may prove that, or go toward proving that. But it doesn't support the notion that intelligent something or another directed it.
+It's a theory, a model. Fine. All right. It may be true, and this may prove that, or go toward proving that. But it doesn't
+
+[01:55:58] Richard C. Hoagland:  
+Exactly.
+
+[01:55:59] Art Bell:  
+support the notion that intelligent something or another directed it.
 
 [01:56:03] Richard C. Hoagland:  
 No, no, no, no, no. The two are not necessarily linked at all. All right. The thing that would prove that this is not a random astronomical, astrophysical occurrence, which of course everybody thinks it is, except for that tiny handful that think that the spaceship from Alpha Centauri is guiding it here and hiding behind it. All right, would be if we can find singular, unique, unusual parameters about this comet that simply are statistically overwhelmingly improbable from any natural model.

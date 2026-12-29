@@ -1776,13 +1776,25 @@ Well, we're hoping so. I mean, I've I figure there they got to be somebody else 
 Somebody else in here, too.
 
 [02:50:00] Art Bell:  
-I really, Whitley, I just don't think that people are going to. No matter how we tell it, they're just going to be too uncomfortable to accept it, particularly in the way you've laid it out with the dead, that part really.
+I don't think- I really, Whitley, I just don't think that people are going to. No matter how we tell it, they're just going to be too uncomfortable to accept it, particularly in the way you've laid it out with the dead, that part really.
 
 [02:50:22] Whitley Strieber:  
 But that's what it's all about.
 
 [02:50:23] Art Bell:  
-Well, I guess so. But and thinking back on what somebody said here, John Lear really did reference all of this. It may not be quite the same thing, but it's the same track.
+Well, I guess so. But-
+
+[02:50:25] Whitley Strieber:  
+That's the whole center of the-
+
+[02:50:25] Art Bell:  
+And thinking back on what somebody said here, John Lear really did reference all of this. It may not be quite the same thing, but-
+
+[02:50:33] Whitley Strieber:  
+Yeah.
+
+[02:50:33] Art Bell:  
+It's the same track.
 
 [02:50:34] Whitley Strieber:  
 Yeah, it is sort of the same track, except it's a very negative reference to it. And I'm not so sure that it is all that negative. I mean, I think that if you've got heavy things on your soul, you should think carefully about that. You know, my wife's on our website. She's been really working on. She had a near-death experience in 2004 that taught her that you need to give up the burdens of life, the hates and the angers and all those things, and she's written some beautiful diaries in the Anne's Diary section of `unknowncountry.com` about forgiveness and that and how to forgive yourself and others, and I think that's a very important part of this whole experience of being human. And

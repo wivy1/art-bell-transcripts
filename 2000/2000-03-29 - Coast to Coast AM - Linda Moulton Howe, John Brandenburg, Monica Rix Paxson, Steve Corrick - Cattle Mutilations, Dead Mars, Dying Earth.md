@@ -326,7 +326,13 @@ In L.A.
 And I'm here for a meeting, so I have to I'll have to skip out a little bit later. But
 
 [00:44:07] Art Bell:  
-All right, have to go to a meeting, the more all day meeting tomorrow. Understood. And Monica.
+All right.
+
+[00:44:07] John Brandenburg:  
+Have to go to a meeting tomor- all-day meeting tomorrow.
+
+[00:44:09] Art Bell:  
+Understood. And Monica?
 
 [00:44:11] Monica Rix Paxson:  
 I'm in Chicago.
@@ -1472,7 +1478,19 @@ Well, not only that, I think they mean it too. At least the guys at NASA headqua
 But you don't think they mean it at JPL though?
 
 [01:49:59] John Brandenburg:  
-Well, I think JPL is a different. They have a different agenda, apparently. But I'll tell you, I talked to a senior astronaut. I showed him. In fact, I presented him with a copy of The Case for the Face, an earlier book. Yeah. I showed him the whole Cydonia site. He said, "Well-" I said, "well, do you think we'd get any volunteers to go land there?" And he said, "why, sure." He said, "I'll go." And he said, we'll sight in on the face and land right beside. There's a nice flat spot beside it. He said, into the moon.
+Well, I think JPL is a different. They have a different agenda, apparently. But I'll tell you, I talked to a senior astronaut. I showed him. In fact, I presented him with a copy of The Case for the Face.
+
+[01:50:09] Art Bell:  
+Yeah.
+
+[01:50:09] John Brandenburg:  
+An earlier book.
+
+[01:50:11] Art Bell:  
+Yeah.
+
+[01:50:11] John Brandenburg:  
+I showed him the whole Cydonia site. He said, "Well-" I said, "well, do you think we'd get any volunteers to go land there?" And he said, "why, sure." He said, "I'll go." And he said, we'll sight in on the face and land right beside. There's a nice flat spot beside it. He said, into the moon.
 
 [01:50:27] Art Bell:  
 Would there be any more interesting place on Mars to land than Cydonia?
@@ -1706,7 +1724,13 @@ And so we may have to be ready to make a change again.
 Absolutely.
 
 [02:01:01] Art Bell:  
-Pretty soon. Absolutely. All right, you two, hold on, stay right there. Coming up toward the top of the hour, my guests are the authors of Dead Mars, Dying Earth, Dr. John Brandenburg and Monica Rix Paxson. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+Pretty soon.
+
+[02:01:01] John Brandenburg:  
+Absolutely.
+
+[02:01:02] Art Bell:  
+All right, you two, hold on, stay right there. Coming up toward the top of the hour, my guests are the authors of Dead Mars, Dying Earth, Dr. John Brandenburg and Monica Rix Paxson. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [02:02:28] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -2150,7 +2174,13 @@ Yeah. Yeah, absolutely.
 You know.
 
 [02:31:01] Steve Corrick:  
-Of course, we offer another scenario, which is that the oceans may release massive amounts of carbon dioxide, which can do a couple things. One is it can cause an increased warming for a long, long time. Actually, after we published the book, when Monica and John were in England, there was a story that came out in Science News that said that 55 million years ago, what they described in this their headline is a global burp released enough methane into the atmosphere that it increased the temperatures on Earth by five to seven degrees centigrade for 140,000 years, just like that. Well, there you are. Methane released all of a sudden; it's 12 degrees Fahrenheit warmer on the planet than it was before the methane release.
+Of course, we offer another scenario, which is that the oceans may release massive amounts of carbon dioxide, which can do a couple things. One is it can cause an increased warming for a long, long time. Actually, after we published the book, when Monica and John were in England, there was a story that came out in Science News that said that 55 million years ago, what they described in this their headline is a global burp released enough methane into the atmosphere that it increased the temperatures on Earth by five to seven degrees centigrade for 140,000 years, just like that.
+
+[02:31:37] Art Bell:  
+Well, there, there you are.
+
+[02:31:37] Steve Corrick:  
+All of a sudden, methane released all of a sudden; it's 12 degrees Fahrenheit warmer on the planet than it was before the methane release.
 
 [02:31:45] Art Bell:  
 Well, there is the energy that Matt Lauer could not imagine.

@@ -2803,16 +2803,22 @@ Yeah.
 Oh, Peter, Peter emailed that to me. Peter, what was the date on that?
 
 [03:37:24] Peter von Puttkamer:  
-You mean the actual image?
+You mean the actual image or when it was taken?
 
 [03:37:26] Jason Walton:  
-Was it something that was kind of unearthed in the last few weeks?
+Was this something that was kind of unearthed in the last few weeks?
 
 [03:37:29] Peter von Puttkamer:  
 Well, no. Apparently, it's been around a long time, and the image that I've always seen was a sketch based on that photograph.
 
 [03:37:38] Art Bell:  
-No kidding. So now, for the first time, we've got an actual... And it does certainly, it obviously is a photograph. My God, and it's very, very old. Or if somebody went to the trouble to fake all this, I just don't know how they would have done it.
+No kidding.
+
+[03:37:39] Peter von Puttkamer:  
+Yeah.
+
+[03:37:39] Art Bell:  
+So now, for the first time, we've got an actual... And it does certainly, it obviously is a photograph. My God, and it's very, very old. Or if somebody went to the trouble to fake all this, I just don't know how they would have done it.
 
 [03:37:54] Jason Walton:  
 Photoshop four is quite good. I think a lot of these guys. There's actually another photograph of a pterodactyl I looked at. It turned out that someone had unearthed right after that a picture of some. It was back in the 1800s. I think they had shot some criminals, and they were displaying them and all standing around. And what the people had done is they had taken out the criminals and superimposed this giant pterodactyl-like carcass, and it was a different photograph, but very similar.
@@ -2857,7 +2863,13 @@ This is a guy who's seen big sea lions. He's seen killer whales. He knows marine
 Which most of these guys do. There's a lot of guys that run tours and things like that. And one fellow that was off in a local marina with a tour group. And the thing with the Cadborosaurus is that we do not really take seriously sightings with bumps unless it is someone quite knowledgeable, like a commercial fisherman. But some people report animals with 12-foot necks, horse-like head, and several loops behind.
 
 [03:41:26] Art Bell:  
-Okay. Well, again, I've got to ask this question of you, Jason. We covered it earlier, but I mean, even if we actually get a live specimen of one of these things, we live in such a-I don't know-a cynical Photoshop world that I don't care how live it is. You know, it's liable to go on tour, and everybody will view it as some sort of weird oddity or malformation of something, or you know, they'll call it a million things. But will they really scientifically admit? Here's what we've got. I don't know. I don't think that's too likely. How about you?
+Okay. Well, again, I've got to ask this question of you, Jason. We covered it earlier, but I mean, even if we actually get a live specimen of one of these things, we live in such a-I don't know-a cynical Photoshop world-
+
+[03:41:42] Jason Walton:  
+Yes.
+
+[03:41:42] Art Bell:  
+-that I don't care how live it is. You know, it's liable to go on tour, and everybody will view it as some sort of weird oddity or malformation of something, or you know, they'll call it a million things. But will they really scientifically admit? Here's what we've got. I don't know. I don't think that's too likely. How about you?
 
 [03:42:05] Jason Walton:  
 Well, I think Ed or Paul, being the scientists, they could better answer this question. A number of things could happen. I actually hope that if it happens, it is a dead specimen, so that we don't have to go through, you know, all the moral decisions of what's going to happen next. There's every possibility we might get a live one. We do have considerations for live marinas here on the island that are friends of theirs that will deal with this if this happens, because we have had a lot of reports of people walking down the beach and seeing what they describe as baby dragons.

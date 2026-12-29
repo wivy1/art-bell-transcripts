@@ -32,7 +32,13 @@ I had an experience a couple weeks ago. After staying up late listening to your 
 Ooh.
 
 [00:16:12] Caller 1 (Steve):  
-Which you know takes them half a day to do. Yeah. Look at my watch, and it's 6:30.
+Which you know takes them half a day to do.
+
+[00:16:16] Art Bell:  
+Yes.
+
+[00:16:16] Caller 1 (Steve):  
+Look, look at my watch, and it's 6:30.
 
 [00:16:19] Art Bell:  
 Time slip.

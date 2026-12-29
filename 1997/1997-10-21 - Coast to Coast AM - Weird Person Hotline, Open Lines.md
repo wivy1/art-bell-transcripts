@@ -481,7 +481,13 @@ In this working for the particular.
 Yeah yeah.
 
 [00:43:58] Caller 5:  
-Well, that's a good question. I was managing a nightclub in Chicago, and Chicago has some very unusual standards about gentlemen's clubs. The club was closed due to a parking. We had insufficient spaces for cars, if you can believe that that was the real reason. And simultaneous with that, a local newspaper, Chicago Reader, published an article about a fellow who had was the original engineer inventing the Venus II. And I called to congratulate him because the that particular issue had been picked up from the distribution points faster than any other issue in the 20-year history of that newspaper. And I had put in about 10 years in medical marketing, once for plastic surgeons, another time for a renowned eye doctor, and to make a long story short, what I do is not too dissimilar from medical marketing because, as you stated, we have to be professional.
+Well, that's a good question. I was managing a nightclub in Chicago, and Chicago has some very unusual standards about gentlemen's clubs. The club was closed due to a parking. We had insufficient spaces for cars, if you can believe that that was the real reason.
+
+[00:44:19] Art Bell:  
+Mm-hmm.
+
+[00:44:20] Caller 5:  
+And simultaneous with that, a local newspaper, Chicago Reader, published an article about a fellow who had was the original engineer inventing the Venus II. And I called to congratulate him because the that particular issue had been picked up from the distribution points faster than any other issue in the 20-year history of that newspaper. And I had put in about 10 years in medical marketing, once for plastic surgeons, another time for a renowned eye doctor, and to make a long story short, what I do is not too dissimilar from medical marketing because, as you stated, we have to be professional.
 
 [00:45:00] Art Bell:  
 I mean, I can certainly understand that. For example, there would be a definite use for that machine in, say, a sperm bank.
@@ -2344,13 +2350,31 @@ And I get money within a couple of days. It may not be money; most of the time i
 So, in other words, it is your theory that if you find money or even put money in your shoe, that will cause you to find money.
 
 [01:56:51] Caller 19:  
-Well, mostly when I put the money in my shoe and walk on it, it I've handed money. Money is given to me.
+Well,
+
+[01:56:52] Art Bell:  
+Is that it?
+
+[01:56:52] Caller 19:  
+Mostly when I put the money in my shoe and walk on it,
+
+[01:56:56] Art Bell:  
+Yeah.
+
+[01:56:56] Caller 19:  
+It- I'm handed money. Money is given to me.
 
 [01:57:00] Art Bell:  
 Wow.
 
 [01:57:01] Caller 19:  
-And one time I found a dime and a nickel, and that's mostly more than I find. Usually it's pennies, and I thought, well, I wonder what I'm gonna get for that. And I was given $300 within two days later. And people laugh at me because when I take my shoes off somewhere when I'm sitting around, there's always some change in my shoes. And every pair that I have, except my sandals or high heels, have money in it.
+And one time I found a dime and a nickel, and that's mostly more than I find. Usually it's pennies, and I thought, well, I wonder what I'm gonna get for that. And I was given $300 within two days later.
+
+[01:57:13] Art Bell:  
+Wow.
+
+[01:57:13] Caller 19:  
+And people laugh at me because when I take my shoes off somewhere when I'm sitting around, there's always some change in my shoes. And every pair that I have, except my sandals or high heels, have money in it.
 
 [01:57:26] Art Bell:  
 How did you discover that this works?
@@ -3532,7 +3556,7 @@ Yes.
 Well, how did you get them to implant it into you?
 
 [02:38:20] Caller 27:  
-I had one heck of a time, right? You cannot imagine talking to physicians as an aerospace type is like talking to a brick wall. I had a very devil of a time getting this thing in. Right now, I've got the secondary backup as I'm looking at a possible failure on the leads in the near future, and I just came out of hospital where they refused to replace the second backup unit.
+I had one heck of a time, Art. You cannot imagine talking to physicians as an aerospace type is like talking to a brick wall. I had a very devil of a time getting this thing in. Right now, I've got the secondary backup as I'm looking at a possible failure on the leads in the near future, and I just came out of hospital where they refused to replace the second backup unit.
 
 [02:38:45] Art Bell:  
 I understand.

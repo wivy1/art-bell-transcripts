@@ -1705,7 +1705,13 @@ That's total for the season.
 Well, what do you figure? How do you figure? Buffalo must have really ticked off somebody high up. I mean, 7 feet of snow, sir.
 
 [01:43:30] Caller 16 (Tim):  
-The wind, the winds went the entire length of Lake Erie. Usually, they come across Lake Erie, and I'm in a traditional snow belt area. And usually, we have more snow than Buffalo.
+The wind, the winds went the entire length of Lake Erie. Usually, they come across Lake Erie,
+
+[01:43:36] Art Bell:  
+Yeah.
+
+[01:43:37] Caller 16 (Tim):  
+And I'm in a traditional snow belt area. And usually, we have more snow than Buffalo.
 
 [01:43:44] Art Bell:  
 Well, can you imagine 7 feet?
@@ -2434,7 +2440,13 @@ Right.
 It just seems to me all human activity, more or less, ceases.
 
 [02:11:33] Caller 25:  
-For a few days here. You know, we got the National Guard here now.
+For a few days here.
+
+[02:11:34] Art Bell:  
+Wow.
+
+[02:11:36] Caller 25:  
+You know, we got the National Guard here now.
 
 [02:11:37] Art Bell:  
 Yeah, I heard that National Guard's around.

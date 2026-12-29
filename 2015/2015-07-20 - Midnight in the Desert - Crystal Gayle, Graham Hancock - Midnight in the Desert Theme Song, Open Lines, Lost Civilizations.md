@@ -303,7 +303,13 @@ Yeah, you know how an arrowhead is kind of shaped.
 Oh sure.
 
 [00:30:19] Caller 1 (Rose):  
-Well, it's kind of something like that. And it was just pitch. The whole bottom of it was pitch black until it took off. And then the multicolored lights at the bottom.
+Well, it's kind of something like that. And it was just pitch. The whole bottom of it was pitch black.
+
+[00:30:25] Art Bell:  
+All right.
+
+[00:30:25] Caller 1 (Rose):  
+Until it took off. And then the multicolored lights at the bottom.
 
 [00:30:32] Art Bell:  
 Multicolored lights at the bottom. So it isn't like it was, not like it was on a rainbow, firing itself off on a rainbow or something.
@@ -1414,7 +1420,13 @@ I wish I knew more about your work so I could discuss it with you.
 There are well, there, wait a minute now. There are books.
 
 [02:47:45] Graham Hancock:  
-You'll find out all about it. `grahamhancock.com`.
+You'll find out all about it.
+
+[02:47:47] Art Bell:  
+Right.
+
+[02:47:47] Graham Hancock:  
+`grahamhancock.com`.
 
 [02:47:48] Caller 5 (Keelan):  
 I'll have to have a look in.

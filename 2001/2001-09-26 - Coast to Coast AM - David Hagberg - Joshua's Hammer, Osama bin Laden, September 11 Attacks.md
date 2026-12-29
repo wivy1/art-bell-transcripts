@@ -1229,7 +1229,13 @@ If you like thrillers, you're going to love Joshua's Hammer. I'm telling you, I'
 Well, where was it? I think I was saying, David, that you're probably going to take up golf or something. It really must be unnerving. I mean, just one after another after another to write what almost appears to be prophecy.
 
 [01:52:17] David Hagberg:  
-Yeah, sometimes it is very weird. It's as you used the word surreal earlier. That's right, and it is surreal. And it's I hate to say it's not surprising, but I've been as we talked about earlier too. I've been reading about this stuff for so long, the Foreign Affairs Journal, just magazines and newspapers, New York Times, the Jane's Defence Weekly, and it doesn't take very long. It doesn't take a genius. I'm anything but, which is proof in the pudding. It doesn't take a genius to see trends. Now I see things maybe a little differently than let's say somebody in government, somebody with their button, their finger on a military button. I see things through the eyes of a storyteller, novels. I want to tell you a story. I want you to put your feet up, grab a glass of beer, glass of wine, or whatever, and suspend your disbelief and come along with me for a few hours. There's good guys, there's bad guys, and the good guys will always win. The only difference between my books and what's the other books is I'm using real world situations, the real McCoy out there. And so what if you got a thousand monkeys in a room with a thousand typewriters? Sooner or later, a given time, they'll write the Encyclopedia Britannica.
+Yeah, sometimes it is very weird. It's as you used the word surreal earlier.
+
+[01:52:25] Art Bell:  
+That's right.
+
+[01:52:26] David Hagberg:  
+And it is surreal. And it's I hate to say it's not surprising, but I've been as we talked about earlier too. I've been reading about this stuff for so long, the Foreign Affairs Journal, just magazines and newspapers, New York Times, the Jane's Defence Weekly, and it doesn't take very long. It doesn't take a genius. I'm anything but, which is proof in the pudding. It doesn't take a genius to see trends. Now I see things maybe a little differently than let's say somebody in government, somebody with their button, their finger on a military button. I see things through the eyes of a storyteller, novels. I want to tell you a story. I want you to put your feet up, grab a glass of beer, glass of wine, or whatever, and suspend your disbelief and come along with me for a few hours. There's good guys, there's bad guys, and the good guys will always win. The only difference between my books and what's the other books is I'm using real world situations, the real McCoy out there. And so what if you got a thousand monkeys in a room with a thousand typewriters? Sooner or later, a given time, they'll write the Encyclopedia Britannica.
 
 [01:53:38] Art Bell:  
 I know, but they rarely will do it twice in a row.

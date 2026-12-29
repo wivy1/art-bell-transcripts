@@ -200,10 +200,10 @@ Oh, I've also experienced it myself.
 Well, that's what I mean.
 
 [00:18:57] Caller 2 (Richard):  
-Yeah. Oh, I was just curious because I listen to your show all the time, and I have been interested for a while. One of my friends, he listens to it, and he showed it to me.
+Yeah. Oh, I was just curious because I listen to your show all the time, and I have been interested for a while. One of my friends, he listens to it, and he showed it to me. But, um-
 
-[00:19:08] Art Bell:  
-But he showed what to you?
+[00:19:09] Art Bell:  
+He showed what to you?
 
 [00:19:10] Caller 2 (Richard):  
 Oh, Coast to Coast.

@@ -734,7 +734,25 @@ Yeah, I hear you. All right, now before we get to that, on my site right now, pe
 Well, you know, And Yet They Fly, my book website. We already took some of the nice clear photos out of the book and a couple of the pages and put it in the gallery there. They will be able to jump around from there. They can go to the Billy Meier dot com website. There's an abundance. Even Jim Dilettoso's web. Pardon me, James Deardorff's website there has links to photos. So there's plenty of that. You know, Meier's taken hundreds of these things.
 
 [01:07:55] Art Bell:  
-Okay, now wait a minute. I'm on `andyettheyfly.com`. Right. Oh, where is oh photo gallery? Okay, what a dummy. Right below this, I see it. Photo gallery and oh yes, oh yes. Click on an image to enlarge. These are spectacular photographs, folks. And I of course it's bogging down because everybody in the world is going up there right now.
+Okay, now wait a minute. I'm on `andyettheyfly.com`.
+
+[01:07:57] Michael Horn:  
+Right. There's-
+
+[01:07:58] Art Bell:  
+Oh, where is- Oh, photo gallery.
+
+[01:08:01] Michael Horn:  
+Yeah.
+
+[01:08:01] Art Bell:  
+Okay, what a dummy. Right below this, I see it. Photo gallery and oh yes, oh yes. Click on an image to enlarge. These are spectacular photographs,
+
+[01:08:10] Michael Horn:  
+Yes!
+
+[01:08:11] Art Bell:  
+folks. And I of course it's bogging down because everybody in the world is going up there right now.
 
 [01:08:16] Michael Horn:  
 Well, there's over 70 in the book. These you can tell from the book you have in your hands. They're nice color plates. It's not a cheap production. They've got over 70 color photos in there, and not only do they have color photos of the ships, which are outstanding, some of the landing tracks, the beam weapon that they loaned him.
@@ -917,9 +935,15 @@ All of this is documented.
 Oh yeah, Paul. I had this in my hands in 1986.
 
 [01:21:38] Art Bell:  
-That Meier would have been warned about the ozone layer problem in 1975. Oh my God! All right,
+That Meier would have been warned about the ozone layer problem in 1975.
 
-[01:21:44] Michael Horn:  
+[01:21:43] Michael Horn:  
+Now-
+
+[01:21:43] Art Bell:  
+Oh my God! All right, so-
+
+[01:21:45] Michael Horn:  
 But quite specifically about the A-bomb. Now here is a headline. Just everybody catch this one because you can find this in archives. This was from the California Evening Outlook of November 29th, 1988. 13 years later, here was the new finding: atom bomb testing tied to nuclear to ozone depletion. That was the headline. 13 years later, after Meier had had the conversation and published it. Now that's not all.
 
 [01:22:14] Art Bell:  
@@ -1521,7 +1545,31 @@ Does it specify where this war begins?
 Well, I don't think exactly. Although in a previous prediction from Meier, I believe from '78, he talks about a chain of events that NATO and the UN will be powerless to stop. It will erupt out of a conventional war, one plus one plus one, and then there's a nuclear war. Now, what they're saying here is that this war should break out. Should we not collectively wake up and say, let's do something else? It's going to go on for three years and 11 months, and then end in October of the fourth year.
 
 [02:05:32] Art Bell:  
-I think that Americans don't understand how close to nuclear war we've been. CNN was running some very interesting quotes from just now released Nixon tapes earlier in the day, and Nixon had absolutely, he was absolutely ready to nuke North Vietnam. Yeah. Blow those bastards right off the face of the earth. And of all people who stopped him, Kissinger. Wasn't that weird? Stopped him, and then of course there was Cuba. People do not understand how close we've come. Of course, big concern there, not escalating Vietnam War with crazy Johnson.
+I think that Americans don't understand how close to nuclear war we've been. CNN was running some very interesting quotes from just now released Nixon tapes
+
+[02:05:45] Michael Horn:  
+Right.
+
+[02:05:46] Art Bell:  
+earlier in the day, and Nixon had absolutely, he was absolutely ready to nuke North Vietnam.
+
+[02:05:54] Michael Horn:  
+Yeah.
+
+[02:05:54] Art Bell:  
+Blow those bastards right off the face of the earth. And-
+
+[02:05:57] Michael Horn:  
+And who, of all people, who stopped him?
+
+[02:05:59] Art Bell:  
+Kissinger.
+
+[02:06:00] Michael Horn:  
+Wasn't that weird?
+
+[02:06:01] Art Bell:  
+Kissinger stopped him, and then of course there was Cuba. People do not understand how close we've come. Of course, big concern there, not escalating Vietnam War with crazy Johnson.
 
 [02:06:12] Michael Horn:  
 Yes,

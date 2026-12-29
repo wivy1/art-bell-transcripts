@@ -443,13 +443,13 @@ Yes, I know.
 I saw a lot of things that you wondered about, and then there was always the things going on at Area 51.
 
 [00:48:19] Art Bell:  
-Oh yes, yes. George, how much of what you learned at Nellis can you not talk about because of continued classified status? A lot, a little,
+Oh yes, yes. George, how much of what you learned at Nellis can you not talk about because of continued classified status? A lot, a little?
 
 [00:48:33] George Zeiler:  
-Probably a little, a little.
+Probably a little.
 
-[00:48:36] Art Bell:  
-Okay. We see a lot of things here in the Pahrump Valley. Do a lot of flyovers, and so we see a lot of strange objects here in the sky, things that simply cannot be explained. Certainly not by conventional science. I've seen one of them myself, so I don't know. Either we are generations beyond where we think we are, and we've invented anti-gravity, or we're being visited. One of the two.
+[00:48:34] Art Bell:  
+A little. Okay. We see a lot of things here in the Pahrump Valley. Do a lot of flyovers, and so we see a lot of strange objects here in the sky, things that simply cannot be explained. Certainly not by conventional science. I've seen one of them myself, so I don't know. Either we are generations beyond where we think we are, and we've invented anti-gravity, or we're being visited. One of the two.
 
 [00:49:08] George Zeiler:  
 Well, I think that it's not our government projects. None that I know of, and for the last three years, I've extensively been researching that. But that's a whole different that's a whole different.

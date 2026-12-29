@@ -722,7 +722,13 @@ I know, but there are also people. There's also people out there who think the M
 There's too much evidence. I mean, there's just there's a lot of photographic evidence, sir.
 
 [00:32:41] Art Bell:  
-Right. But there's a lot of people who think the whole Meier thing is a hoax, and there's web pages dedicated to the fact that Meier's a hoax. I'm not saying so. No. I'm just saying that every single thing in ufology is fought over like dogs over a scrap of meat.
+Right. But there's a lot of people who think the whole Meier thing is a hoax, and there's web pages dedicated to the fact that Meier's a hoax. I'm not saying so.
+
+[00:32:49] Caller 7:  
+No.
+
+[00:32:49] Art Bell:  
+I'm just saying that every single thing in ufology is fought over like dogs over a scrap of meat.
 
 [00:32:56] Caller 7:  
 Oh, right. But I know what I saw. I mean, I'll never forget it as long as I live.
@@ -1695,7 +1701,7 @@ Saved message.
 Stop prying into government matters or dire consequences will result.
 
 [01:50:08] Art Bell:  
-Well, there you are. But I guess you just keep going, huh? I'm Art Bell, and my guest is Doctor Steven Greer. We'll get right back to him. And once again, Doctor Steven Greer. It seems like in the beginning, Doctor Greer, it was more about UFOs, more about what's in our skies. But now it seems like it's more about energy, clear-cut energy. That's, in other words, the whole thing is pointing more toward energy, and it is whether or not they exist. Is that right?
+Well, there you are. But I guess you just keep going, huh? I'm Art Bell, and my guest is Doctor Steven Greer. We'll get right back to him. And once again, Doctor Steven Greer. It seems like in the beginning, Doctor Greer, it was more about UFOs, more about what's in our skies. But now it seems like it's more about energy, clear-cut energy. That's, in other words, the whole thing is pointing more toward energy than it is whether or not they exist. Is that right?
 
 [01:51:02] Steven M. Greer:  
 Well, actually, no. Because if you go all the way back to 1991, I was talking to people like Bruce DePalma and Dr. Brian O'Leary and others about the energy issue. To be honest with you, I was expecting other people to deal with the energy issue while we disclosed the existence of life in outer space that was here and the need to make a change from a militaristic approach to that phenomenon to a diplomatic and peaceful approach to it. But what I found was that people were not attending to that problem adequately, and that it was all part of the same crisis. It's a crisis in vision. It's a crisis in the way our society is being controlled and managed, and so, basically, if you understand that the secrecy around these advanced energy and propulsion systems, even the ones that are man-made, and the secrecy around the UFO issue, are identical, and they're managed by essentially the same group, then you understand that you have an integrated problem that needs to be resolved, and that's really our approach to it now. It's a very comprehensive approach, and we had that knowledge back in '90 and '91 and '92, but I was expecting other people to resolve the energy part of it. What I found is that they really can't and won't because the secrecy issues and the complex nature of the secrecy attendant to one is identical to the other, so the UFO secrecy and the energy secrecy are really identical.

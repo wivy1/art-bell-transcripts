@@ -197,10 +197,10 @@ Yes. Well, so far, but it seems that a thermodynamic law prevents you from doing
 But all right, what breaks down, Charles? In other words, let's say that I have an arrangement with you, and you're in Moscow with a particle, and I'm in here in the desert. And I say to you, look, when I flip the particle, that means throw the switch there in Moscow. Well, okay, so I flip the particle, and your particle moves in Moscow, and you throw the switch. Well, that's a form of communication, isn't it?
 
 [00:49:12] Charles Seife:  
-That is. But the trick is, how do you know that the particle has flipped or changed? You have to measure that particle, and in measuring that particle, you yourself are altering it. So you, if you happen to measure that particle before Moscow flipped it, you wouldn't be able to tell for sure. There's this weird loophole that prevents you from getting a bit of information. That people have been trying schemes, and one example is that in recent times, in the past few years, scientists have kind of made almost a time machine of sorts. They've created a cell of gas, special gas, this cesium gas, where you throw a pulse of laser light in, and in some sense, the pulse exits the chamber before it enters. It's mind blowing, but it's been seen. I mean, and big major publications, Nature, has had papers on the superluminal scheme, and a few years ago, scientists tried to stick a bit, just a one or a zero, on that pulse that comes out before it enters, and every time they tried, they failed.
+That is. But the trick is, how do you know that the particle has flipped or changed? You have to measure that particle, and in measuring that particle, you yourself are altering it. So you, if you happen to measure that particle before Moscow flipped it, you wouldn't be able to tell for sure. There's this weird loophole that prevents you from getting a bit of information. That people have been trying schemes, and one example is that in recent times, in the past few years, scientists have kind of made almost a time machine of sorts. They've created a cell of gas, special gas, this cesium gas, where you throw a pulse of laser light in, and in some sense, the pulse exits the chamber before it enters. It's mind blowing, but it's been seen. I mean, and big major publications, Nature, has had papers on the superluminal scheme, and a few years ago, scientists tried to stick a bit, just a one or a zero, on that pulse that comes out before it enters, and every time they tried, they failed. That-
 
 [00:50:26] Art Bell:  
-That so so so so.
+So, so, so, so.
 
 [00:50:28] Charles Seife:  
 It just-
@@ -546,10 +546,10 @@ Exactly. Steer clear. But so long as I mean, the reason we eat is to keep the in
 Yes, but that's in this according to the laws of this physical universe.
 
 [01:33:27] Charles Seife:  
-That's true. That's true. I mean, some theories, string theory, some variants of string theory believe that there are infinitude of different universes with different laws.
+That's true. That's true. I mean, some theories, string theory, some variants of string theory believe that there are infinitude of different universes with different laws. So-
 
 [01:33:42] Art Bell:  
-So, in fact, if there are other universes, almost for sure there would be different laws of physics, wouldn't there?
+In fact, if there are other universes, almost for sure there would be different laws of physics, wouldn't there?
 
 [01:33:51] Charles Seife:  
 It could well be, and it also could well be that you've got a plenitude of universes that all follow the same basic laws. We don't know what laws are conserved from universe to universe. I mean, we have no access into those universes.

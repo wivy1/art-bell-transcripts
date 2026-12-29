@@ -497,10 +497,10 @@ Well, that's a matter of a lot of debate whether they have a detectable malady. 
 Well, you know what? The American people mostly don't give a damn.
 
 [01:01:50] Drew Ross:  
-Right.
+Right. Right.
 
 [01:01:51] Art Bell:  
-Right. And frankly, I'm one of them.
+And frankly, I'm one of them.
 
 [01:01:53] Drew Ross:  
 Sure.

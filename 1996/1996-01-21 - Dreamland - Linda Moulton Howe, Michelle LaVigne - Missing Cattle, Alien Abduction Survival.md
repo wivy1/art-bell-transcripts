@@ -116,7 +116,13 @@ Now the local sheriff's office was contacted, and so was the National Weather Se
 And he said when the orange-glowing balls went away, so did the mutilation. I don't know if there's going to be a link this time, but I'm certainly hoping that our Dreamland listeners up in the West will keep an ear and eye out for any reports locally of any unusual phenomena, whether it's animal mutilations or anything else, because these clearly fall into the category of these very odd red, orange, or orange gold spheres that were reported definitely back in the '60s and the '70s when there were so many flaps back then too.
 
 [00:11:47] Art Bell:  
-All right. Well, this is going to seem weird to a lot of people, but I think the reason a lot of UFOs are not seen by people is because of a laughably simple reason: they don't look up. I'm really serious. You know, at night, if there's a light moving, then that might get your attention. But during the day, we mostly-if you think about it, Linda-look straight ahead.
+All right. Well, this is going to seem weird to a lot of people, but I think the reason a lot of UFOs are not seen by people is because of a laughably simple reason: they don't look up. I'm really serious.
+
+[00:12:01] Linda Moulton Howe:  
+Yeah.
+
+[00:12:01] Art Bell:  
+You know, at night, if there's a light moving, then that might get your attention. But during the day, we mostly-if you think about it, Linda-look straight ahead.
 
 [00:12:11] Linda Moulton Howe:  
 Yeah.
@@ -647,7 +653,13 @@ Okay, beings is great.
 So you've got to communicate with them. This is done. You obviously have done it. Is it done mentally, or I take it it is done with telepathy?
 
 [00:43:17] Michelle LaVigne:  
-It can be done either way. I mean, if you talk, they can hear you. You can think to them. Obviously, it usually starts with telepathy because when you wake up to find these beings standing in your room, if you don't startle, which is a common human response, is to startle, and this is pickup anxiety. Most people actually fear that moment of pickup. Do you know how many abductees say to me, "If they knocked on the door, maybe I go." You know, or but why do they have to take me like this? Okay, so when they get you in that position where they startle you, the best thing you're probably going to be able to do is to think to them, "Okay, let's talk," or open some use some sort of words to open a dialogue with them.
+It can be done either way.
+
+[00:43:19] Art Bell:  
+Oh, yeah.
+
+[00:43:19] Michelle LaVigne:  
+I mean, if you talk, they can hear you. You can think to them. Obviously, it usually starts with telepathy because when you wake up to find these beings standing in your room, if you don't startle, which is a common human response, is to startle, and this is pickup anxiety. Most people actually fear that moment of pickup. Do you know how many abductees say to me, "If they knocked on the door, maybe I go." You know, or but why do they have to take me like this? Okay, so when they get you in that position where they startle you, the best thing you're probably going to be able to do is to think to them, "Okay, let's talk," or open some use some sort of words to open a dialogue with them.
 
 [00:44:02] Art Bell:  
 Do they speak back to us in aloud?
@@ -1139,7 +1151,13 @@ Okay, I've had the experience. I wouldn't say it was an abduction. This is appro
 All right, I would say you're a candidate for regression.
 
 [01:12:21] Michelle LaVigne:  
-He's definitely a candidate for more study. I think he should document these things and write them down. He should, you know, I mean, regression isn't something you should rush into. You know, that's something you really should.
+He's definitely a candidate for more study. I think he should document these things and write them down. He should, you know, I mean, regression isn't something you should rush into.
+
+[01:12:32] Art Bell:  
+I see.
+
+[01:12:32] Michelle LaVigne:  
+You know, that's something you really should.
 
 [01:12:35] Art Bell:  
 Well, that's you know that brings us to another good point, Michelle. Is it good for all people to know what they've gone through, or would you say in a lot of cases, it's frankly better they don't know?
@@ -1406,7 +1424,13 @@ Well, generally, if you see the generally when the sex act happens in this envir
 Okay, I understand.
 
 [01:26:52] Michelle LaVigne:  
-All right, it's usually between a human and an ET. Sometimes it's forced. Other times, this is something people don't like to remember, but other times it's not. Okay.
+All right, it's usually between
+
+[01:26:54] Art Bell:  
+Human.
+
+[01:26:54] Michelle LaVigne:  
+a human and an ET. Sometimes it's forced. Other times, this is something people don't like to remember, but other times it's not. Okay.
 
 [01:27:03] Art Bell:  
 This is going to get into a very sensitive area, Michelle. But I'm going to presume that with all your experiences, and perhaps all your children, this has occurred to you. Certainly. What's your husband say about this?

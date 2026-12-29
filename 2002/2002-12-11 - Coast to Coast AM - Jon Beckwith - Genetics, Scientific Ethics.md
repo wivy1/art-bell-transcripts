@@ -101,10 +101,34 @@ Yes, yes, yes.
 Well, it triggers human activity.
 
 [00:24:43] Art Bell:  
-Okay. Well, so what? Okay. So what? If we're so what?
+Okay. Well, so what?
+
+[00:24:44] Caller 1 (Burl):  
+Okay.
+
+[00:24:45] Art Bell:  
+So what? If we're- so what?
 
 [00:24:46] Caller 1 (Burl):  
-Wait a minute. So three times. So I can predict it. So what? Anybody can. So what? So we can create solutions.
+Wait a minute.
+
+[00:24:47] Art Bell:  
+I say again. So what, three times.
+
+[00:24:47] Caller 1 (Burl):  
+So I can predict it.
+
+[00:24:50] Art Bell:  
+So what?
+
+[00:24:51] Caller 1 (Burl):  
+Anybody can.
+
+[00:24:52] Art Bell:  
+So what?
+
+[00:24:53] Caller 1 (Burl):  
+So we can create solutions.
 
 [00:24:56] Art Bell:  
 Ah, like what?

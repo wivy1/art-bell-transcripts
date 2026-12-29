@@ -1186,7 +1186,13 @@ But I was wrong. Thank God they actually were not planning to murder me, and the
 All right. At that point, now remembering they had your dad's address, they certainly know where knew where you lived. So you've got to think pretty hard before you pick up the phone, don't you?
 
 [01:49:29] Stanley Alpert:  
-You're absolutely right. I raced over to a pizza place in Park Slope, you know, the first place I could find open at that hour, and begged the guy to use the phone. And you know, New Yorkers are kind of a tough bunch, so he was looking at me like I was crazy, and he almost didn't want to let me use his phone. But the first phone call I made was to my dad because I wanted to see if he had been harmed.
+You're absolutely right. I raced over to a pizza place in Park Slope, you know, the first place I could find open at that hour,
+
+[01:49:39] Art Bell:  
+Sure.
+
+[01:49:40] Stanley Alpert:  
+and begged the guy to use the phone. And you know, New Yorkers are kind of a tough bunch, so he was looking at me like I was crazy, and he almost didn't want to let me use his phone. But the first phone call I made was to my dad because I wanted to see if he had been harmed.
 
 [01:49:53] Art Bell:  
 Right,

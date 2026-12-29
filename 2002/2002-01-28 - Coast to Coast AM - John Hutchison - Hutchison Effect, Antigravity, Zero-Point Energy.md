@@ -14,7 +14,13 @@ Well, it's a real nice honor to be on your program, Art.
 Where are you in Canada?
 
 [00:03:08] John Hutchison:  
-Well, I'm in New Westminster, British Columbia, and on the west coast.
+Well, I'm in New Westminster, British Columbia.
+
+[00:03:11] Art Bell:  
+Okay.
+
+[00:03:11] John Hutchison:  
+And on the west coast.
 
 [00:03:12] Art Bell:  
 All right. And how old are you now, John?
@@ -987,10 +993,16 @@ And he was using them in reverse to create very large amounts of voltage. And th
 Okay.
 
 [00:47:05] Art Bell:  
-And he was determined to walk into this field. And we've never heard from him since.
+And he was determined to walk into this field.
+
+[00:47:09] John Hutchison:  
+Mm-hmm.
+
+[00:47:09] Art Bell:  
+And we've never heard from him since. Now-
 
 [00:47:13] John Hutchison:  
-Now, did, by any chance, Art, he ever experiment with money, like shrinking money?
+Did, by any chance, Art, he ever experiment with money, like shrinking money?
 
 [00:47:18] Art Bell:  
 Shrinking money?
@@ -1247,7 +1259,19 @@ No, no, no.
 Again, I'm sorry. Back up. Under what authority did the police seize what you had or Boeing, for that matter,
 
 [01:00:02] John Hutchison:  
-And what authority they would have to seize that at that time? Basically, when the lab was in operation, I was president of my own company, Axon General Systems. So they got rid of me, fired me as the president, and this is getting kind of sticky, so that I couldn't even get into my own lab. So the German group, at the same time in Germany, were preparing for me to move there, and it was decided just to literally charge the place, get the stuff out, all this equipment, get it in shipping containers, and get it to Germany. Sure, but unfortunately that didn't transpire. So the lawyers filed in the B.C. Supreme Court for a trial on all this stuff.
+And what authority they would have to seize that at that time? Basically, when the lab was in operation, I was president of my own company, Axon General Systems. So they got rid of me, fired me as the president.
+
+[01:00:15] Art Bell:  
+Uh-huh.
+
+[01:00:16] John Hutchison:  
+And this is getting kind of sticky, so that I couldn't even get into my own lab. So the German group, at the same time in Germany, were preparing for me to move there, and it was decided just to literally charge the place, get the stuff out, all this equipment, get it in shipping containers, and get it to Germany.
+
+[01:00:36] Art Bell:  
+Sure.
+
+[01:00:37] John Hutchison:  
+But unfortunately that didn't transpire. So the lawyers filed in the B.C. Supreme Court for a trial on all this stuff.
 
 [01:00:47] Art Bell:  
 Holy smokes!

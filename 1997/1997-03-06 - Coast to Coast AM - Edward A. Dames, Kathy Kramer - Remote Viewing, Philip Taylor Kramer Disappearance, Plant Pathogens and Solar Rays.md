@@ -38,10 +38,10 @@ It's been well. February 12th this year was the second year anniversary, so it's
 Into the third year.
 
 [00:06:29] Kathy Kramer:  
-Yes.
+Yes, uh-huh.
 
 [00:06:30] Art Bell:  
-Huh. There was a recent flurry in the last few days when you thought perhaps, or the police thought perhaps, and I guess you that they may have located his remains, his body, but that has turned out to be a dead end. Is that correct?
+There was a recent flurry in the last few days when you thought perhaps, or the police thought perhaps, and I guess you that they may have located his remains, his body, but that has turned out to be a dead end. Is that correct?
 
 [00:06:48] Kathy Kramer:  
 Yeah, as far as we know, we don't have the official reports from the Los Angeles coroner. But as far as we know, it's not my brother because of dental discrepancies.

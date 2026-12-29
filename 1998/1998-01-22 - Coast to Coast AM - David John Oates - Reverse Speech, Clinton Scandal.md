@@ -425,7 +425,13 @@ And you want. What does that mean? Do you suppose?
 Well, the scab- it's actually a word I've never heard in reverse before. There's several ways I could I can approach this. The obvious one I immediately think of is there's a disease of some sort, and maybe there's an irritation somewhere. I know Paula Jones made some comment about. Well, I won't go into that further. But.
 
 [00:23:42] Art Bell:  
-No, that's all right. She made some comment about the genitals of the president that there was something. Something unusual. Yes.
+No, that's all right. She made some comment about the genitals of the president that there was something-
+
+[00:23:51] David John Oates:  
+Unusual.
+
+[00:23:51] Art Bell:  
+Something unusual, yes.
 
 [00:23:53] David John Oates:  
 Yes, and there and here you've got it. Or scab is literally a word for you know a low life.

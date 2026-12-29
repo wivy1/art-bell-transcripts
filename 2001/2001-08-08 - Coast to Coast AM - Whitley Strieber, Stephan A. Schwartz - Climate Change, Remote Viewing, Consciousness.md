@@ -154,7 +154,13 @@ Okay.
 For many years, there has been a mystery. Egypt is divided into two kingdoms, so-called the Old Kingdom and the New Kingdom, and there was about a 500-year period between them of chaos, and nobody ever knew why. There are a few inscriptions from that period, not many, but that would say like people or things like people are eating their children and awful stuff like that. Now, a climatologist has figured it out. A mini sudden climate change event took place then, and it destroyed the climate of Egypt. It dried up the Nile.
 
 [00:15:02] Art Bell:  
-Well, from mankind's perspective, what you call a mini change, doesn't have to be, you know, it doesn't have to be that big at all. No. Not from a total geologic full time perspective. I mean, 20, 30, 40 years.
+Well, from mankind's perspective, what you call a mini change, doesn't have to be, you know, it doesn't have to be that big at all.
+
+[00:15:13] Whitley Strieber:  
+No.
+
+[00:15:13] Art Bell:  
+Not from a total geologic full time perspective. I mean, 20, 30, 40 years.
 
 [00:15:18] Whitley Strieber:  
 Oh no, in terms of geologic time, I mean, these things go on for thousands of years.
@@ -1090,7 +1096,13 @@ Sounds romantic, but probably in practice isn't quite that nice.
 No, not at all. And we have the ability to live comfortably for everybody to live comfortably. We just have to live consciously,
 
 [01:48:14] Art Bell:  
-If we're smart. Yeah. But are we acting in a smart way now politically? Not even close.
+If we're smart.
+
+[01:48:15] Stephan A. Schwartz:  
+Yeah.
+
+[01:48:15] Art Bell:  
+But are we acting in a smart way now politically? Not even close.
 
 [01:48:21] Stephan A. Schwartz:  
 No.
@@ -1357,7 +1369,19 @@ Yes, I think yes. Would it be seems to me it'd be very threatening to say for us
 Well, it's going to make the world very different, but we are going to have an energy revolution just like we had an information revolution. I mean, if you look at if you just look at the whole course of history, it's globalizing, and so energy is going to globalize in another way too. We're going to have a some kind of energy breakthrough is going to take place, and I suspect that it will decentralize energy from its extreme centralization now. But that doesn't mean that people aren't going to own it. It's just that they're going to own a different part of the pipeline, different part of the process. Right now, the whole energy equation is focused on just a particular part of the whole process of getting and consuming energy, and it's just going to shift. Somebody else, maybe the same people, but they're just going to do something different. I think that the distribution of energy is actually going to be a good thing because what it's going to allow is people to move out of extreme concentrations. Because if you have energy freedom and you have informational freedom, and you increasingly have an economy that's predicated on energy. I mean, on information. Excuse me. Then it's what's going to happen is it's going to be possible for people to live all over the place, and to begin to rethink the way we use the earth and its resources. And one of the really good things would be not to have the intensity of globalization of concentration that we've got now. So I actually think that making energy freely available is going to be good. And the other part of your question, my sense is that wherever you promote democracy and private initiative, and sometimes you can promote it to a greater degree than others. That you have good things happen. I mean, if you look at the way the planet is structured now, we're actually in a very strange historical period. You really have to go back to the Middle Ages to find its equivalent. We have, for the first time, and it's happened in our lifetime, and perhaps like the frog who sits in the water, we didn't really quite see it. We have made a kind of global agreement that some ways of governing people work and others don't. And in the fall of communism, we saw a huge global human experiment that went on for 70 years, and it just proved that it didn't work. So we're in a new space, and releasing energy is going to allow this process. I think it's part of the good, and that we ought to encourage third world, even unpleasant countries, to have access to energy. I don't think that's where the threats are.
 
 [02:20:38] Art Bell:  
-All right. Well, we have cities in America, and we concentrate the populations in cities basically for the distribution of services. Yeah. At least that was the original reason that we could get a television and cable and water and sewer and all of the and power and all of the things that people want and need, and some of the luxuries that we now have to people easily and economically. Is that fair?
+All right. Well, we have cities in America, and we concentrate the populations in cities basically for the distribution of services.
+
+[02:20:48] Stephan A. Schwartz:  
+Yeah.
+
+[02:20:49] Art Bell:  
+At least that was the original reason
+
+[02:20:51] Stephan A. Schwartz:  
+Yes.
+
+[02:20:52] Art Bell:  
+that we could get a television and cable and water and sewer and all of the and power and all of the things that people want and need, and some of the luxuries that we now have to people easily and economically. Is that fair?
 
 [02:21:06] Stephan A. Schwartz:  
 Yeah, but suppose you could live in a small village that, and you could get those things that you needed. I mean, I like to live. I personally live in a rural area up toward at the foot of some mountains, but I'm within 45 minutes, 30 minutes of a city with a major university library. I mean, it's there are lots of people that are already doing this. We got together because the mechanisms for manufacturing and distribution and services that was the only way to do it. But imagine a world where you had a gadget that was about the size of the refrigerator, and this process is now going on. Companies are trying to develop this that you would give it, it would just be a sort of universal manufacturer of classes of things, and the orders would come down the pipeline of from the out of the satellite or down across the net, and this gadget would make whatever it was that. It's possible for communities to. We know.

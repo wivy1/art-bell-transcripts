@@ -1220,7 +1220,13 @@ I am in Mesa, Arizona.
 Mesa, Arizona. All right. How in the world, Bill, can you promise to take us on sort of a virtual tour of what you believe that craft was? How can you do that?
 
 [01:33:13] William McDonald:  
-It's actually a process of compositing of witness testimony, and I have to give credit to where credit is due. Kevin Randle and Don Schmitt, back when they were still partners before the big fallout, when they were writing the book together, allowed me to interview their witnesses to work the case from the inside out. In other words, they, Stan Friedman, Karl Pflock, Cliff Stone, and Kent Jeffrey were all working the case from the point of view of the witnesses, their backgrounds, the veracity of their statements, you know, the whole thing. Right. But nobody had focused on the spacecraft and the bodies, with the exception of Len Stringfield. Nobody had done that. More importantly, nobody had surveyed all the witnesses that were still alive and able to talk to see if their descriptions of the vehicles that they claimed to see and their descriptions of the bodies, whether they would match or whether they would be in conflict.
+It's actually a process of compositing of witness testimony, and I have to give credit to where credit is due. Kevin Randle and Don Schmitt, back when they were still partners before the big fallout, when they were writing the book together, allowed me to interview their witnesses to work the case from the inside out. In other words, they, Stan Friedman, Karl Pflock, Cliff Stone, and Kent Jeffrey were all working the case from the point of view of the witnesses, their backgrounds, the veracity of their statements, you know, the whole thing.
+
+[01:33:32] Art Bell:  
+Right.
+
+[01:33:33] William McDonald:  
+But nobody had focused on the spacecraft and the bodies, with the exception of Len Stringfield. Nobody had done that. More importantly, nobody had surveyed all the witnesses that were still alive and able to talk to see if their descriptions of the vehicles that they claimed to see and their descriptions of the bodies, whether they would match or whether they would be in conflict.
 
 [01:34:22] Art Bell:  
 Now you told me earlier that you only saw the first I don't know three quarters of the program because you had to do some work. In fact, I'm yanking you out of your normal work time tonight to be here, right?

@@ -761,7 +761,13 @@ Uh-huh. And that the remark to hell with the earth, the desert will answer. Wher
 Yeah.
 
 [01:27:33] Art Bell:  
-Oh, it is. Okay. Yes. All right. Very good.
+Oh, it is. Okay.
+
+[01:27:34] Jim Marrs:  
+Yes.
+
+[01:27:35] Art Bell:  
+All right. Very good.
 
 [01:27:35] Jim Marrs:  
 Yeah, I thought that was kind of an interesting interpretation of it. And of course, you have to know the background, and you have to understand the threats that's been made over the years, and it's simply an interpretation. I mean, you know, who knows?

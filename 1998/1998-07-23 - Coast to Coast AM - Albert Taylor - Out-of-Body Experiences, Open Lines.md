@@ -65,7 +65,13 @@ You mean processors? Microprocessors. Microprocessors mutating themselves.
 Well, the interesting thing about it was the report that you know they were extraneous to the design, but the microprocessors wouldn't work without them.
 
 [00:17:44] Art Bell:  
-You know, that's kind of like a human being ending up with one little extra piece of DNA. Yeah, something like that. Oh my God! All right, thank you very much. Would anybody with any information on that story beyond what he just said, please contact me. Could a microprocessor modify itself? Maybe. This is Coast to Coast AM.
+You know, that's kind of like a human being ending up with one little extra piece of DNA.
+
+[00:17:54] Caller 2 (Chuck):  
+Yeah, something like that.
+
+[00:17:55] Art Bell:  
+Oh my God! All right, thank you very much. Would anybody with any information on that story beyond what he just said, please contact me. Could a microprocessor modify itself? Maybe. This is Coast to Coast AM.
 
 [00:19:06] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -689,7 +695,19 @@ Right.
 No notice.
 
 [00:50:55] Albert Taylor:  
-Yeah, you just had a spontaneous out of body. It doesn't. You don't necessarily have to experience all the buzzing, the vibration, and the heaviness, and the shortness of breath, and all that. Sometimes you can transition that so quickly that you just accelerate to extreme distances. You know the wonderful thing about this whole thing, Art, is that since you've experienced this, like I said before, you've gone from a belief or trying to understand it to an actually an actual knowing. Yeah. Oh, yeah. No matter what anyone else says to you ever again in life, that's right. You can't look at it differently. You will look at it this way forever. And the most wonderful thing about the whole experience, Art, is that's as dead as you're ever going to get.
+Yeah, you just had a spontaneous out of body. It doesn't. You don't necessarily have to experience all the buzzing, the vibration, and the heaviness, and the shortness of breath, and all that. Sometimes you can transition that so quickly that you just accelerate to extreme distances. You know the wonderful thing about this whole thing, Art, is that since you've experienced this, like I said before, you've gone from a belief or trying to understand it to an actually an actual knowing.
+
+[00:51:22] Art Bell:  
+Yeah. Oh, yeah.
+
+[00:51:23] Albert Taylor:  
+No matter what anyone else says to you ever again in life,
+
+[00:51:26] Art Bell:  
+That's right.
+
+[00:51:26] Albert Taylor:  
+you can't look at it differently. You will look at it this way forever. And the most wonderful thing about the whole experience, Art, is that's as dead as you're ever going to get.
 
 [00:51:36] Art Bell:  
 So
@@ -746,7 +764,13 @@ That's it. Oh, there! Look, there's no question about my experience. Hold on, Al
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:56:33] Art Bell:  
-Hey hey hey. Good morning everybody. Albert Taylor is here. His book, Soul Traveler. You can't get it right now. It's sold out, but it'll be out soon, big time. Now we'll get back to him in a moment. All right. Here's an obvious question, Al, for you. I have when I'm working when I'm doing the program as I am now. I have an by necessity an extremely structured life. In other words, I'm on the air at a certain time. I've got to devote five hours to the program, x number of hours to preparing for the program, and business during the day. And I sleep in two segments-one in the morning, one in the afternoon. It's a very structured day. It has to be that way now, and it's not that I mind. It's just the way it is. Right. And so I've never had this experience, and so here I go off on vacation, other side of the world, and suddenly my entire schedule has changed.
+Hey hey hey. Good morning everybody. Albert Taylor is here. His book, Soul Traveler. You can't get it right now. It's sold out, but it'll be out soon, big time. Now we'll get back to him in a moment. All right. Here's an obvious question, Al, for you. I have when I'm working when I'm doing the program as I am now. I have an by necessity an extremely structured life. In other words, I'm on the air at a certain time. I've got to devote five hours to the program, x number of hours to preparing for the program, and business during the day. And I sleep in two segments-one in the morning, one in the afternoon. It's a very structured day. It has to be that way now, and it's not that I mind. It's just the way it is.
+
+[00:57:27] Albert Taylor:  
+Right.
+
+[00:57:27] Art Bell:  
+And so I've never had this experience, and so here I go off on vacation, other side of the world, and suddenly my entire schedule has changed.
 
 [00:57:39] Albert Taylor:  
 Right.
@@ -953,7 +977,7 @@ Oh yeah, do a far more extensive program. So, so here you are, and I, you know, 
 To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255 or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:17:44] Art Bell:  
-Well, good morning, everybody. What a morning it is in more ways than one. My guest is Al Taylor, Doctor Al Taylor. He has a book called Soul Traveler. Rest yourself. You can't get it right now. You'll be able to get it in August as he begins a, yeah, I don't know about a 15-city tour or so. And the reason I have Al on tonight is because it finally happened to me. I had a definite out-of-body experience. There was no warning. There was no humming. There was no paralysis. Is that a word? I wasn't paralyzed. None of that. Just Al and I went very short, very ecstatic, hard to describe, but the most joyful feeling I've ever felt in my whole life. That occurred in Paris. And I got hold of Al as soon as I could. So I'm going to take this next hour, and we're going to take calls for Al, and any of you who have any questions about this, I assure you, very real, probably phenomenon is not the right word. It's probably a very natural thing. How could it not be? But it seems like the phenomenon. Certainly, if you've never had it. Sally in Washington State writes the following: "Dear Art, now you know why people cultivate the OBE or out of body experience. That feeling accompanies each and every experience. Yes, the opportunity for exploration and growth is unlimited, but the feeling that's worth pursuing in and of itself." Albert, welcome back.
+Well, good morning, everybody. What a morning it is in more ways than one. My guest is Al Taylor, Doctor Al Taylor. He has a book called Soul Traveler. Rest yourself. You can't get it right now. You'll be able to get it in August as he begins a, gee, I don't know about a 15-city tour or so. And the reason I have Al on tonight is because it finally happened to me. I had a definite out-of-body experience. There was no warning. There was no humming. There was no paralysis. Is that a word? I wasn't paralyzed. None of that. Just Al and I went very short, very ecstatic, hard to describe, but the most joyful feeling I've ever felt in my whole life. That occurred in Paris. And I got hold of Al as soon as I could. So I'm going to take this next hour, and we're going to take calls for Al, and any of you who have any questions about this, I assure you, very real, probably phenomenon is not the right word. It's probably a very natural thing. How could it not be? But it seems like the phenomenon. Certainly, if you've never had it. Sally in Washington State writes the following: "Dear Art, now you know why people cultivate the OBE or out of body experience. That feeling accompanies each and every experience. Yes, the opportunity for exploration and growth is unlimited, but the feeling that's worth pursuing in and of itself." Albert, welcome back.
 
 [01:19:30] Albert Taylor:  
 Thank you, Art.

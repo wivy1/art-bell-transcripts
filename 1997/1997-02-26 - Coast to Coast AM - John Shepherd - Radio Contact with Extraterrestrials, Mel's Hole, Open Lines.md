@@ -125,7 +125,13 @@ During this time, I was glued to that radio. It was mysterious. I was hearing th
 Sure.
 
 [00:15:15] John Shepherd:  
-And one night I experienced something that to this day still remains pretty much unexplained in my mind. And I even ended up with a witness to it, which is even stranger. It was about 9 p.m. I'm thinking it's approximately 4 to 10 days after these first batch of sightings. And you know I was out there for night after night, nothing. And then this one night, I watched what looked like a star moving across the sky relatively slowly. It had no flashing lights on it or anything like that. But it was about first magnitude in brightness. It was quite bright. It almost looked like Venus, Venus, how bright Venus is. Right. Quite clearly visible and moving, and it was moving from the west basically to the east, from where I remember living in that sunset and all that. And I watched this thing. I put my back up to the house and lined it up between power lines that were running overhead to make sure I wasn't moving and making a mistake here with it.
+And one night I experienced something that to this day still remains pretty much unexplained in my mind. And I even ended up with a witness to it, which is even stranger. It was about 9 p.m. I'm thinking it's approximately 4 to 10 days after these first batch of sightings. And you know I was out there for night after night, nothing. And then this one night, I watched what looked like a star moving across the sky relatively slowly. It had no flashing lights on it or anything like that. But it was about first magnitude in brightness. It was quite bright. It almost looked like Venus, Venus, how bright Venus is.
+
+[00:15:59] Art Bell:  
+Right.
+
+[00:15:59] John Shepherd:  
+Quite clearly visible and moving, and it was moving from the west basically to the east, from where I remember living in that sunset and all that. And I watched this thing. I put my back up to the house and lined it up between power lines that were running overhead to make sure I wasn't moving and making a mistake here with it.
 
 [00:16:19] Art Bell:  
 Sure.
@@ -1912,7 +1918,7 @@ Yeah, yeah. So, I mean, why is it hard for you to imagine that there would be li
 Well, the only reason why I imagine, I mean, that I feel this way is because it... life. I mean, if you look at a human, like with computers and everything, it is so hard to even produce something that is even slightly intelligent. It would take... oh my gosh! It just is so hard to even...
 
 [02:33:38] Art Bell:  
-It happens here.
+It happened here.
 
 [02:33:39] Caller 23:  
 Yeah, that's what I'm saying. We're a fluke of nature, is what I'm saying. It would just be... it's so impossible for it to even happen anywhere else. It... God doesn't even know what happened here, is my opinion.

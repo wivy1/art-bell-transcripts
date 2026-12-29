@@ -1131,10 +1131,16 @@ And there's this huge, long history of shamanism, which most, much of which had 
 Well, part of what scared me, as I think you know, is I began to imagine all sorts of unintended consequences. In other words, at some point, I guess I started out sort of, "Gee, this would be fun. Let's do this." And then I started to realize, well, suppose, for example, we do either stall or redirect a hurricane in some manner that saves one city but puts it out at sea for a longer period of time and allows it to grow into a Category 5 that then slams into a city and kills a bunch of people. So, unintended consequences.
 
 [02:32:15] Dean Radin:  
-Yep, it's a very important point, and the whole point that we need to study these things in more detail is so we know what we're dealing with, so that we at least have some sense of what the consequences may be. Because you're - absolutely right.
+Yep, it's a very important point, and the whole point that we need to study these things in more detail is so we know what we're dealing with, so that we at least have some sense of what the consequences may be. Because you're absolutely right.
 
-[02:32:30] Art Bell:  
-Yeah. The consequence right now is we're completely out of time. The program just is ending that fast. My friend, it has been such a pleasure having you back on the show. Everybody, go out and grab the new paperback, "The Conscious Universe" by Dean Radin. Dean, thank you for being here.
+[02:32:28] Art Bell:  
+Dean, uh- yeah. The consequence right now is we're completely out of time.
+
+[02:32:34] Dean Radin:  
+Oh my.
+
+[02:32:34] Art Bell:  
+The program just is ending that fast. My friend, it has been such a pleasure having you back on the show. Everybody, go out and grab the new paperback, "The Conscious Universe" by Dean Radin. Dean, thank you for being here.
 
 [02:32:48] Dean Radin:  
 Thanks, Art, and I hope your cold gets better very quickly.

@@ -359,7 +359,19 @@ They don't understand it. I have two brothers in the military, both younger. One
 Ed. Here's what we could say. There have been world wars that have started over less.
 
 [00:25:37] Caller 8 (Ed):  
-Right. Exactly. And you know, my saying, you know, I the when the first week right after 9/11 and everything, I gave the analogy. You know, you had the old bully that lived on your block, and the only way you stop that bully was to finally take care of him.
+Right. Exactly.
+
+[00:25:38] Art Bell:  
+Mm-hmm.
+
+[00:25:39] Caller 8 (Ed):  
+And you know, my saying, you know, I the when the first week right after 9/11 and everything, I gave the analogy. You know, you had the old bully that lived on your block, and the only way you stop that bully was to finally take care of him.
+
+[00:25:56] Art Bell:  
+That's right.
+
+[00:25:56] Caller 8 (Ed):  
+You know what I mean?
 
 [00:25:57] Art Bell:  
 That's right.

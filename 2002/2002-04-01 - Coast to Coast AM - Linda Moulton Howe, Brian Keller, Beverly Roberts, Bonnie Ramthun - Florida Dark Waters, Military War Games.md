@@ -2912,7 +2912,13 @@ Why call it the hand of God?
 We created these weapons, and then in this scenario, they were being used against us to destroy us. It just seemed like an appropriate, appropriate symbol, the hand of God.
 
 [02:47:26] Art Bell:  
-Yes, yes, I guess. Your books are available nationwide. Your two books, Earthquake Games and Ground Zero, I assume in bookstores generally across America. Certainly on `Amazon.com`, where they almost, well, they give real good deals. Yeah. So, listen, what can I say? Thank you so very much for being here tonight. You've lived up to everything that I hoped that you would be.
+Yes, yes, I guess. Your books are available nationwide. Your two books, Earthquake Games and Ground Zero, I assume in bookstores generally across America. Certainly on `Amazon.com`, where they almost, well, they give real good deals.
+
+[02:47:43] Bonnie Ramthun:  
+Yeah.
+
+[02:47:44] Art Bell:  
+So, listen, what can I say? Thank you so very much for being here tonight. You've lived up to everything that I hoped that you would be.
 
 [02:47:54] Bonnie Ramthun:  
 Thanks so much, Art. It was great.

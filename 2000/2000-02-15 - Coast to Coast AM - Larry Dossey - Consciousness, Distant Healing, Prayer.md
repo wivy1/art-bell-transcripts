@@ -1175,10 +1175,10 @@ Well, I don't know where he's coming from religiously, but I must say that the r
 All right. You had. I still want to understand how you apply biofeedback specifically. You had terrible headaches, migraine headaches, stuff that makes you have wish you were dead. That really awful. And I understand that with biofeedback, you attach things to your skin. It measures, I guess, your pulse, your respiration, your perspiration, and on and on and on. And then you try and meditate in some manner.
 
 [01:49:27] Larry Dossey:  
-Yes,
+Yes, what one does-
 
 [01:49:27] Art Bell:  
-What does to affect these? Correct.
+To affect these, correct?
 
 [01:49:30] Larry Dossey:  
 Actually, the most popular way is to use images and visualizations that have to do with relaxed experiences and very pleasant experiences that you've had. For instance, if you want to warm your hands, you might imagine that you're sitting in front of a fire with people you love, and it's Christmas or something like that, and it's chilly outside. You know, build up a wonderfully colorful image for yourself, and enter that as totally as you can. And so, the first time or two you try this, you feel pretty silly, but then something amazing happens. Your body begins to come along and respond in the way that you image, and then you get so good at this so quickly. Most people do within five or six sessions, that it's like taking the training wheels off the bicycle. You don't need those gadgets anymore. You develop an inner sensitivity toward being relaxed or tense, so that you just do it automatically.

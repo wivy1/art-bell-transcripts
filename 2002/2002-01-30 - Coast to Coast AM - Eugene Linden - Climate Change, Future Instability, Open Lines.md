@@ -1378,7 +1378,13 @@ So if in fact some of these real prices were surfaced, so that we weren't subsid
 If a gallon of gasoline cost $5 tomorrow, or within five years, what do you think would happen to the economy?
 
 [01:44:42] Eugene Linden:  
-I think it would have a huge effect, but I don't think it would be catastrophic. Oh no! I think that the alternatives are getting close enough. I mean, some. I've kind of hoped that my next car would be a fuel cell car. It's not going to happen.
+I think it would have a huge effect, but I don't think it would be catastrophic. I think-
+
+[01:44:47] Art Bell:  
+Oh!
+
+[01:44:48] Eugene Linden:  
+No, I think that the alternatives are getting close enough. I mean, some. I've kind of hoped that my next car would be a fuel cell car. It's not going to happen.
 
 [01:44:56] Art Bell:  
 No.

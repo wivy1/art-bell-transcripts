@@ -1616,7 +1616,7 @@ Sure.
 Now, when we talk about cycles, we get back to the notion of time. It's very important. Again, we only have subjective sources, but they have a strong linkage, which David will bring up again, to a very real astronomical, astrophysical cycle of 25,000, 26,000 years. Many sources, including the Mayans, talk about a 25,000- to 26,000-year cycle. Astronomically, it's called the precession of the equinox, related to the solar system's movement around the 12 zodiac signs. Right.
 
 [01:53:58] Art Bell:  
-Right.
+Right. Right.
 
 [01:53:59] Scott Mandelker:  
 Now we're moving into a sign of Aquarius. Right, these are just 2,160-year cycles, each sign, not such a big deal. Many people say, "Oh, the Age of Aquarius." In my understanding, that doesn't explain quite what's really happening, according to Ra and according to many other sources, including the Mayans. Humanity is ending its final 25,000, 26,000-year cycle, which represents the end of third-dimensional life on Earth and the beginning of a new age. And when we vector in, you know, the Bible, Jesus, who was a very esoteric teacher, whether you're Christian or not, I think, said, "The meek shall inherit the earth."
@@ -1664,10 +1664,19 @@ All right. Is it too soon to ask either one of you, on the other side of this, 2
 It's not too soon at all.
 
 [01:58:14] Scott Mandelker:  
-It's not too far away. My... I mean, the quick answer is heaven on earth. If you read some science fiction books, they give one indication of this. There was a book, I forget the author, who was sort of... visions of the future, dreams... dreams of the future. I forget his name. Very sweet man. Some of these dreams of the future, they could be categorized into a few main types. That's Chet Snow, Mass Dreams of the Future.
+It's not too far away. My... I mean, the quick answer is heaven on earth. If you read some science fiction books, they give one indication of this. There was a book, I forget the author, who was sort of... visions of the future, dreams... dreams of the future. I forget his name. Very sweet man. Some of these dreams of the future, they could be categorized into a few main types.
+
+[01:58:42] David Wilcock:  
+That's Chet Snow, Mass Dreams of the Future.
+
+[01:58:43] Scott Mandelker:  
+Right.
 
 [01:58:43] Art Bell:  
-Doctor Chet Snow. Yeah.
+Doctor Chet Snow. Yes.
+
+[01:58:44] Scott Mandelker:  
+Right.
 
 [01:58:45] Scott Mandelker:  
 Doctor Chet Snow, a very aware, very kind man. One of the dreams was sort of the pastoral, idyllic, lush green earth. One of them was the high-tech UFOs flying all over the cities, everybody in harmony and crystal buildings vision. One of them was sort of the disaster, you know, *Escape from New York* vision. My sense is that the Earth will basically return. You know, again, we're talking to Earth's fourth-dimensional condition. I think it'll be quite idyllic, with both high technology, drawing on free energy and, you know, radionics and all sorts of very enlightened technologies in all fields, as well as a renaissance of spiritual values. And as well, which will lead us maybe later in the interview tonight to the discussion of ET souls. In the next civilization, there will be free interplay between Earth humanity and other-dimensional beings. And we can already see this happening with the continued increase of claims of ET contact.
@@ -1682,7 +1691,7 @@ This is the bleed-through between the physical dimension and other dimensions, a
 I believe those- Jose Escamilla's Roswell rods fall into that category too.
 
 [02:01:04] Art Bell:  
-Rods, they absolutely do fall in that category. Yes.
+Yes. Rods, they absolutely do fall in that category. Yes.
 
 [02:01:08] Scott Mandelker:  
 Yeah, and so it's a very magical time on the planet. But when we- maybe we'll have time later to talk about it- when we talk about human society, in my view, what we see is an extreme polarization of consciousness, both positive and negative. And this is another interesting point.

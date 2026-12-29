@@ -1992,11 +1992,11 @@ Do you have any idea when you might make this attempt?
 [01:58:30] Edward A. Dames:  
 Before summer. Before time ends.
 
-[01:58:33] Art Bell:  
-Before the
+[01:58:35] Art Bell:  
+Yeah.
 
 [01:58:35] Edward A. Dames:  
-Ends of time.
+Before the ends of time.
 
 [01:58:36] Art Bell:  
 That means soon. I mean, it means soon. If you.

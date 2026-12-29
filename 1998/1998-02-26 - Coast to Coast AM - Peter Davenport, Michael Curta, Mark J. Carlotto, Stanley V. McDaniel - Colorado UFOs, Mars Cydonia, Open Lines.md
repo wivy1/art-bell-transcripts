@@ -1886,7 +1886,19 @@ Oh, the one you start your program off with.
 Yes.
 
 [02:25:05] Caller 14 (Crow):  
-Is that from Midnight Run? Midnight Express. Midnight Express. That's right. Cool. That's the coolest song.
+Is that from Midnight Run?
+
+[02:25:08] Art Bell:  
+Midnight Express.
+
+[02:25:09] Caller 14 (Crow):  
+Midnight Express.
+
+[02:25:10] Art Bell:  
+That's right.
+
+[02:25:12] Caller 14 (Crow):  
+Cool. That's the coolest song.
 
 [02:25:13] Art Bell:  
 It's from. Midnight you got bounced off? Actually, it's from the motion picture. And so the way you get it is to order the soundtrack to Midnight Express, and you get that.

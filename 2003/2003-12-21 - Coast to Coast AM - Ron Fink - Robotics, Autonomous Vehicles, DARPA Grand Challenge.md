@@ -1875,7 +1875,13 @@ Well, then what the hell's the matter with DARPA? They should be looking at it t
 Well, I believe they think that the teams that they picked are the best qualified.
 
 [01:18:46] Art Bell:  
-Should have had a big gun, Ron. I'm telling you, should have had a big gun. Yeah. Anyway, so then, what about all the normal other stuff in a car, doors, windows, temperature control, I don't know, entertainment. Well, in your car, for example, you could just, I assume, get in, tell it where to go, and then watch your favorite TV show or something.
+Should have had a big gun, Ron. I'm telling you.
+
+[01:18:47] Ron Fink:  
+Should have had a big gun.
+
+[01:18:48] Art Bell:  
+Yeah. Anyway, so then, what about all the normal other stuff in a car, doors, windows, temperature control, I don't know, entertainment. Well, in your car, for example, you could just, I assume, get in, tell it where to go, and then watch your favorite TV show or something.
 
 [01:19:11] Ron Fink:  
 Well, the last system I worked on actually was that sort of a system. It basically had a voice interface, and the entertainment systems, the telephone, and just about every other entertainment or communication system on the vehicle would respond to voice commands,

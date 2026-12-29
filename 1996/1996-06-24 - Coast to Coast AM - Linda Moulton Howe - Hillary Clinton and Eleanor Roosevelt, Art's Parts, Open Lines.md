@@ -124,13 +124,25 @@ I appreciate it.
 All right, sir. Take care. No, I. That's right. I don't think anybody else has a chance. And Bob Dole, not much of one. That's who I will end up voting for. There is only one person that can beat Bill Clinton, and that is Bill Clinton. Right now, he's doing a very, very admirable job in that category. It is Bob Dole's best hope. First-time caller line, you're on the air. Hi.
 
 [00:27:17] Caller 2 (Mark):  
-Art Mark Mark in Los Angeles.
+Art.
+
+[00:27:17] Art Bell:  
+Yes.
+
+[00:27:17] Caller 2 (Mark):  
+Mark, Mark in Los Angeles.
 
 [00:27:19] Art Bell:  
 Hello, Mark.
 
 [00:27:20] Caller 2 (Mark):  
-Almost got my last name in there. Love your show. I can't wait for you to have Richard Hoagland back on.
+Almost got my last name in there. Love your show.
+
+[00:27:23] Art Bell:  
+Oh, thank you.
+
+[00:27:23] Caller 2 (Mark):  
+Can't wait for you to have Richard Hoagland back on.
 
 [00:27:25] Art Bell:  
 Uh huh. Well, I guess he's back now from Europe. I haven't talked to him.

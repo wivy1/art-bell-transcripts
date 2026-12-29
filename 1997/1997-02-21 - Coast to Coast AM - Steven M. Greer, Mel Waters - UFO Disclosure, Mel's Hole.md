@@ -892,14 +892,26 @@ You're absolutely right, sir. You certainly hit one on the head.
 [01:47:51] Caller 6:  
 Well, it was a toss up. So, so that one, I think he could record. But my other thing was, I also see like a hole in the earth somewhere, like a undiscovered cave or something like that.
 
-[01:48:01] Art Bell:  
+[01:48:02] Art Bell (recording):  
 Really?
 
-[01:48:02] Caller 6:  
-Just off the record, a portal possibly to the world below.
+[01:48:03] Caller 6 (recording):  
+Just off the record.
 
-[01:48:05] Art Bell:  
-But hey, by the way, did you hear about the Indonesian? There you go. Wow! Ding, ding, ding, ding, ding.
+[01:48:04] Art Bell (recording):  
+A portal possibly to the world below?
+
+[01:48:08] Caller 6 (recording):  
+But hey, by the way, did you hear about the Indonesian-
+
+[01:48:09] Art Bell:  
+Wow.
+
+[01:48:11] Caller 6:  
+There you go.
+
+[01:48:12] Art Bell:  
+Wow! Ding, ding, ding, ding, ding.
 
 [01:48:15] Art Bell:  
 Wow!
@@ -1921,10 +1933,16 @@ I believe it's a prophetic dream. It might happen later on down the road, but I 
 Like you were a king.
 
 [02:19:56] Caller 18 (Lou):  
-Yeah, you just say whatever you want. You know, your wish was their greatest desire.
+Yeah, you just say whatever you want. You know, your wish was their-
 
-[02:20:02] Art Bell:  
-Right. Got you. Yes.
+[02:20:00] Art Bell:  
+Command.
+
+[02:20:00] Caller 18 (Lou):  
+Their greatest desire, right?
+
+[02:20:01] Art Bell:  
+I've got you, yes.
 
 [02:20:02] Caller 18 (Lou):  
 And then towards the end of the night, you know, I was in this a line talking to all these people. Some of them were my old friends that I had in high school. You know, I hadn't seen for years, and I was just kind of wondering what was going on. You know, I was kind of like just an observer, you know, and not really had much control of what was going on, and everybody was just having this good old time, you know, and then we were taken to this room, and we were all these La-Z-Boys with these headphones, you know, and we were just like listening to this music, kicking back, and I asked these people, what were we doing here for? And they says, this one guy says, you don't know why you're doing here for? And he goes, this is a government sponsored suicide chamber.

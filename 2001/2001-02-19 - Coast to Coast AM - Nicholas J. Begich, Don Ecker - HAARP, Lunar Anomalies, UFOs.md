@@ -900,7 +900,19 @@ You see this blossoming light effect now, Oberg, when he was trying to explain t
 Right.
 
 [01:26:07] Don Ecker:  
-Well, I don't want to call Oberg a liar. Okay, I'll just say he was gravely mistaken. The gas that they use to position the shuttle around is an inert gas. Okay. Yes. It's like, for example, it's like blowing carbon dioxide. Anybody that's ever had a BB gun that has used the little cylinders of gas, you see no flash with that. It's just a puff of gas.
+Well, I don't want to call Oberg a liar. Okay, I'll just say he was gravely mistaken. The gas that they use to position the shuttle around is an inert gas. Okay?
+
+[01:26:22] Art Bell:  
+Yes.
+
+[01:26:22] Don Ecker:  
+It's like, for example, it's like blowing carbon dioxide. Anybody that's ever had a BB gun that has used the little cylinders of gas,
+
+[01:26:29] Art Bell:  
+Sure.
+
+[01:26:29] Don Ecker:  
+You see no flash with that. It's just a puff of gas.
 
 [01:26:30] Art Bell:  
 Right.
@@ -1565,7 +1577,13 @@ Which photograph?
 The it's a lunar O two. I think that's what it's called.
 
 [02:28:21] Don Ecker:  
-Okay. What does it say? I have the. I'm not at my computer terminal, but what's above that that picture? I have the photographs in front of me. What how is that picture identified?
+Okay. What does it say? I have the. I'm not at my computer terminal, but what's above that-
+
+[02:28:28] Caller 4:  
+One sec.
+
+[02:28:28] Don Ecker:  
+That picture? I have the photographs in front of me. What how is that picture identified?
 
 [02:28:34] Art Bell:  
 Yeah.
@@ -2223,7 +2241,13 @@ I will do that.
 All right.
 
 [03:10:34] Don Ecker:  
-So let me get back to the story. Now, the craft, according to the Russians, was struck by something. They ruled out being hit by a meteorite. The only thing left was this huge anomaly. Now, the Russians claimed at Glavkosmos, their unmanned space center, that this object was, are you ready for this, 25 kilometers in length and 1.5 kilometers in diameter. That computes to one mile in diameter, 15.5 miles long. This was just unbelievable. Now, after I showed that photo for the first time, as a matter of fact, it was on CNN again. I expected that we would get a lot of questions from news media around the country and around the world. It was basically virtually ignored, and this was an actual Soviet Russian photograph of a 15.5-mile anomaly. Now, what made this anomaly so unusual, Art? It was like a huge long cigar. I mean, it's obvious that it was not a rock or an asteroid or something like that. It was a very long cigar right off of the Phobos moon itself. Now, some of the skeptics later on tried to say that it was a computer glitch in the data stream is what caused this thing, but the photograph was taken in the infrared, and both the moonlet Phobos and this craft are virtually unmistakable. I'll be happy to send that to you tomorrow.
+So let me get back to the story. Now, the craft, according to the Russians, was struck by something. They ruled out being hit by a meteorite. The only thing left was this huge anomaly. Now, the Russians claimed at Glavkosmos, their unmanned space center, that this object was, are you ready for this, 25 kilometers in length and 1.5 kilometers in diameter. That computes to one mile in diameter, 15.5 miles long. This was just unbelievable. Now, after I showed that photo for the first time, as a matter of fact, it was on CNN again. I expected that we would get a lot of questions from news media around the country and around the world. It was basically virtually ignored.
+
+[03:11:30] Art Bell:  
+Mm-hmm.
+
+[03:11:30] Don Ecker:  
+And this was an actual Soviet Russian photograph of a 15.5-mile anomaly. Now, what made this anomaly so unusual, Art? It was like a huge long cigar. I mean, it's obvious that it was not a rock or an asteroid or something like that. It was a very long cigar right off of the Phobos moon itself. Now, some of the skeptics later on tried to say that it was a computer glitch in the data stream is what caused this thing, but the photograph was taken in the infrared, and both the moonlet Phobos and this craft are virtually unmistakable. I'll be happy to send that to you tomorrow.
 
 [03:12:13] Art Bell:  
 Thank you. I'll get it up on the website.

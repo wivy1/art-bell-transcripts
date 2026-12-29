@@ -863,7 +863,7 @@ Could this be a threshold kind of event, Doctor? In other words, that it sort of
 Yeah, I think your analogy for a threshold effect is very, very important. It may very well turn out that the climate system, which is controlled by a variety of things, every now and then gets to a threshold, and it could be something that is not even very large that pushes it over that threshold. If you get to that threshold, so that even the warming of the last few decades, perhaps relatively small compared to the natural shifts that can occur in climate, would be enough to push us over a threshold and to suddenly plummet us for a series of years, decades into a new climate regime. It wouldn't necessarily operate the same way all over the world, but we do know enough about the system to realize that that threshold effect could be very important.
 
 [01:15:36] Art Bell:  
-Okay, well you essentially admitted it yourself earlier, but natural cycles, well and good. Ice cores, of course, because the human part or equation of this is so new, don't take into account, I understand, about 2 billion pounds of greenhouse gases injected into the atmosphere every year. That's a lot. That's really a lot. Now,
+Okay, well you essentially admitted it yourself earlier, but natural cycles, well and good. Ice cores, of course, because the human part or equation of this is so new, don't take into account, I understand, about 2 billion pounds of greenhouse gases injected into the atmosphere every year. That's, that's a lot. That, that's really a lot. Now,
 
 [01:16:03] Paul Mayewski:  
 Yeah, your point is correct. We really don't have in the even in the ice core record an absolute analog for what's happened in the last 100 years. The levels of greenhouse gases, CO2 and methane, have risen far more rapidly in the last 100 years than they have in tens of thousands, if not a couple of million years. So our best bet for understanding what will happen in the future is to understand all of the natural patterns
@@ -1229,7 +1229,19 @@ Exactly.
 Those of us who tend to live in more of the middle climates, they'll be changed, but we may not notice it quite as dramatically. We may see changes in storm patterns, for example, which may not, which may prevent us from flying around as much. We may see changes in the amount of snow on ski slopes, but they won't be. They won't necessarily require that we have to leave where we live, but they may require, as do any storm patterns, a change at least temporarily in the way we live. People on the fringes are in the most serious conditions.
 
 [01:57:28] Art Bell:  
-Or, for example, a city like New Orleans, which is basically down below sea level now. Now, it wouldn't take a great deal of rise in sea level, for example, to make New Orleans a, well, basically a part of the ocean, the Gulf. Yep. So, so you know, but and climate is tied directly into that, isn't it? Somehow.
+Or, for example, a city like New Orleans, which is basically down below sea level now. Now, it wouldn't take a great deal of rise in sea level, for example, to make New Orleans a, well, basically a part of the ocean.
+
+[01:57:46] Paul Mayewski:  
+Mm-hmm.
+
+[01:57:46] Art Bell:  
+The Gulf.
+
+[01:57:48] Paul Mayewski:  
+Yep. And-
+
+[01:57:48] Art Bell:  
+So, so you know, but and climate is tied directly into that, isn't it? Somehow.
 
 [01:57:53] Paul Mayewski:  
 Yes, it is. Sea level has, in fact, been rising for the last few thousand years because of the fact that we have this gradual disappearance of ice sheets prior to the build-up in these 100,000-year cycles, and glaciers are melting more rapidly now, most likely because of greenhouse gas warming, and all of those things do contribute to sea level.
@@ -1694,7 +1706,13 @@ Oh, then you know all about that.
 I don't know all about it. I've probably told you about as much as I know.
 
 [02:48:32] Art Bell:  
-I see. But air traffic there was affected. It was very serious there. It certainly was serious here. It was, and then finally they figured it out. They began to talk about it, but was it was that dense? It was like a London fog, only it was yellow. It was really incredible. East of the Rockies, you're on the air with Doctor Mayewski. Hello.
+I see. But air traffic there was affected. It was very serious there. It certainly was serious here. It was, and then finally they figured it out. They began to talk about it, but was- it was that dense. It was like a London fog, only it was yellow. It was really incredible.
+
+[02:48:45] Paul Mayewski:  
+Yeah.
+
+[02:48:45] Art Bell:  
+East of the Rockies, you're on the air with Doctor Mayewski. Hello.
 
 [02:48:49] Caller 7:  
 Yeah, Doctor Mayewski.

@@ -80,13 +80,13 @@ The one that was lost in space.
 Lost in space. Yes, under curious circumstances, to say the least. It also carries a number of other instruments, you know, imaging in the infrared, measurements of global magnetic fields, measurements of electrified particles, but primarily we in the Enterprise Mission are concerned with the images because those are the data that can either confirm or deny the hypothesis that on the surface of Mars,
 
 [00:09:19] Art Bell:  
-At Cydonia, at
+Cydonia.
 
 [00:09:21] Richard C. Hoagland:  
-Cydonia and other places, there are potentially artificial structures built by someone, a hypothesis which can be resoundingly confirmed by this mission, and which just before his death, Carl Sagan, no less a personage than, called for the intensive reimage to settle the question once and for all.
+At Cydonia and other places, there are potentially artificial structures built by someone, a hypothesis which can be resoundingly confirmed by this mission, and which just before his death, Carl Sagan, no less a personage than, called for the intensive reimage to settle the question once and for all.
 
-[00:09:45] Art Bell:  
-Get a sense of how good the Surveyor is. The last photographs we took in orbit of Mars were taken how long ago?
+[00:09:43] Art Bell:  
+Mm-hmm. Let's get a sense of how good the Surveyor is. The last photographs we took in orbit of Mars were taken how long ago?
 
 [00:09:54] Richard C. Hoagland:  
 For 20 some years, 1976.
@@ -335,7 +335,13 @@ The spacecraft moves around that orbit every 19. It's almost 19.5 hours, right n
 Of course it is.
 
 [00:19:21] Richard C. Hoagland:  
-Of course, yes. Aren't these interesting coincidences? And it's now that that orbit is about to take it for the first since they got to Mars, up and over Cydonia, the latitude of Cydonia, at 41 degrees north latitude, again and again and again for a few weeks.
+Of course, yes. Aren't these interesting coincidences? And it's now that that orbit is about to take it for the first time since they got to Mars, up and over Cydonia.
+
+[00:19:34] Art Bell:  
+Now-
+
+[00:19:34] Richard C. Hoagland:  
+The latitude of Cydonia, at 41 degrees north latitude, again and again and again for a few weeks.
 
 [00:19:42] Art Bell:  
 You mean it's going to continue to pass over Cydonia?

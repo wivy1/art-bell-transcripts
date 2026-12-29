@@ -1442,7 +1442,7 @@ In Area 51, the Greys have been collaborating with the U.S. government for a ver
 All right. Well, thank you. Still no revelation for me, at least of hard evidence. There are many, many, many people, though, who believe as this man does, Doctor. It's not an unusual belief. In fact, according to the surveys that are run by major survey companies, an awful lot of people already believe we have been contacted. We are being visited. I believe a greater than 50% believe that.
 
 [02:18:32] Albert A. Harrison:  
-Yes, I think that's correct.
+Yes, I think that's correct. The, um-
 
 [02:18:35] Art Bell:  
 Is that one step along the way toward qualifying for real contact?

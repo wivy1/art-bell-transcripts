@@ -85,7 +85,13 @@ So the movie, the movie at least was pretty true in that area?
 Yeah, I was kind of into motorcycles at the time.
 
 [00:03:29] Art Bell:  
-All right, scene. I guess. Yeah. Scene shifts, and you guys are on the way up to the mountains to do the contract, and on the way up, Travis, you got into kind of a thing, a bit of a friction with Allen Dalis.
+All right, scene-
+
+[00:03:30] Travis Walton:  
+Still am, I guess.
+
+[00:03:30] Art Bell:  
+Yeah. Scene shifts, and you guys are on the way up to the mountains to do the contract, and on the way up, Travis, you got into kind of a thing, a bit of a friction with Allen Dalis.
 
 [00:03:42] Travis Walton:  
 Yeah, well, you know he was kind of a wild guy, and he'd had a little friction with probably several of the guys on the crew at various times.
@@ -2230,7 +2236,13 @@ Three less.
 Yeah. Far less.
 
 [02:16:52] Art Bell:  
-So everybody knows everybody's business. Pretty much. Yeah.
+So everybody knows everybody's business.
+
+[02:16:54] Mike Rogers:  
+Pretty much, yeah.
+
+[02:16:54] Art Bell:  
+Just about anyway, yeah.
 
 [02:16:55] Mike Rogers:  
 In that respect, it was your typical small town.
@@ -3288,7 +3300,13 @@ Yeah. You know, even now, I wish that they would redo certain parts of it and te
 Do you find there are many people, for example, in America now, after having seen JFK, the movie, who are absolutely convinced because it was in the movie that's the way it happened?
 
 [03:22:33] Travis Walton:  
-Well, you know, because of having a movie made about my own story, I paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to, you know, make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will. Right. Once I agreed to do this, you know, it was entirely their game.
+Well, you know, because of having a movie made about my own story, I paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to, you know, make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will.
+
+[03:22:59] Art Bell:  
+Right.
+
+[03:22:59] Travis Walton:  
+Once I agreed to do this, you know, it was entirely their game.
 
 [03:23:04] Mike Rogers:  
 You do have to give the movie credit for one thing. Above all, it did allow the audience, the viewing audience, to live what we lived, even though there were some departures. That it allowed the people to live what we lived through,

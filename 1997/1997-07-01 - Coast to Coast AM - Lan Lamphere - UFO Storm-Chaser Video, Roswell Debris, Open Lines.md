@@ -988,7 +988,25 @@ Arnie of Fairbanks, Alaska.
 Yes, sir.
 
 [00:51:16] Caller 13 (Arnie):  
-Regarding Mel's hole, when you first, when you initially interviewed Mel, right? You said that he had given you his phone number. In fact, you had contacted him at that number. That is correct. Could you give that number to the local authorities in Ellensburg area? And
+Hey, regarding Mel's hole,
+
+[00:51:18] Art Bell:  
+Yes.
+
+[00:51:18] Caller 13 (Arnie):  
+When you first- when you initially interviewed Mel,
+
+[00:51:20] Art Bell:  
+Right.
+
+[00:51:21] Caller 13 (Arnie):  
+You said that he had given you his phone number. In fact, you had contacted him at that number.
+
+[00:51:25] Art Bell:  
+That is correct.
+
+[00:51:26] Caller 13 (Arnie):  
+Could you give that number to the local authorities in Ellensburg area? And
 
 [00:51:31] Art Bell:  
 Well, I, sir, I certainly could have, but I promised Mel that I would not do that, and you know, a promise is a promise. I, without his permission, you know, we encountered that. I had all the media calling me, right? And I could have given Mel's number out, but I made a promise not to do that without his permission. And so I did.

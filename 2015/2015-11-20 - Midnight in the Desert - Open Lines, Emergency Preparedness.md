@@ -442,16 +442,16 @@ Some something, some huge debilitating thing that scares the tar out of people, 
 Like that.
 
 [00:37:29] Caller 5 (Glenn):  
-Yeah, exactly.
+Yeah, exactly. I, you know-
 
 [00:37:31] Art Bell:  
-I know.
+Signal for a fair catch.
 
-[00:37:32] Caller 5 (Glenn):  
-I got it. I got it.
+[00:37:33] Caller 5 (Glenn):  
+I got it! I got it! It's mine!
 
-[00:37:36] Art Bell:  
-It's mine. Ah, you guys are all right. Okay. Well, I guess that that makes sense.
+[00:37:39] Art Bell:  
+Ah, you guys are all right. Okay. Well, I guess that that makes sense.
 
 [00:37:45] Caller 5 (Glenn):  
 I also I am I am a believer in God, so I do believe at some point, you know, the Messiah Jesus is going to come back. But there's a lot of bad stuff. I think that has to happen before then. Don't actually don't figure I'll probably be living on this planet for another 15 years. You know, I figure-

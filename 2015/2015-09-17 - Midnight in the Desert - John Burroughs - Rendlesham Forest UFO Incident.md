@@ -1004,8 +1004,8 @@ I wonder what they would have been looking for.
 [01:26:10] John Burroughs:  
 Maybe whatever we encountered the first night-that's been some speculation.
 
-[01:26:20] Art Bell:  
-Did you ever come to terms in your own mind, John, with regard to what you encountered and where it was from, as well as what it wanted or what it was concerned with?
+[01:26:16] Art Bell:  
+Huh. Did you ever come to terms in your own mind, John, with regard to what you encountered and where it was from, as well as what it wanted or what it was concerned with?
 
 [01:26:33] John Burroughs:  
 That's part of why you ask me if there's things I haven't discussed.

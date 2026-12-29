@@ -1454,7 +1454,13 @@ Well, 39 May 1st.
 Yeah, the end of the world's coming one year away.
 
 [00:56:20] Art Bell:  
-Think so? 40. 40, huh? Well, look, you'll do all right. You'll make it. So, everything you've told me, is there anything that I've missed that was important or critical?
+Think so?
+
+[00:56:22] Deek Richards:  
+40!
+
+[00:56:22] Art Bell:  
+40, huh? Well, look, you'll do all right. You'll make it. So, everything you've told me, is there anything that I've missed that was important or critical?
 
 [00:56:36] Deek Richards:  
 No, no, no. Everything. I just wanted to remind you about the ammonia. I forgot to tell you about the gas masks and the ammonia.
@@ -1940,7 +1946,13 @@ Sorry, there's so much going on.
 There is a bit going on.
 
 [01:23:28] Art Bell:  
-My, my. And so based on what we know versus- some of your dots are lighter than other dots, right? Some of them are very heavy dots, and the heavy dots are what we know. The trouble is connecting them doesn't bring us anywhere. In other words, about the number of people who got sick, then the stories of people coming out for personal reasons too, and that one doesn't make any sense to me, frankly.
+My, my. And so based on what we know versus- some of your dots are lighter than other dots, right?
+
+[01:23:40] Richard C. Hoagland:  
+Agreed.
+
+[01:23:41] Art Bell:  
+Some of them are very heavy dots, and the heavy dots are what we know. The trouble is connecting them doesn't bring us anywhere. In other words, about the number of people who got sick, then the stories of people coming out for personal reasons too, and that one doesn't make any sense to me, frankly.
 
 [01:23:59] Richard C. Hoagland:  
 CNN was reporting two days ago when some reporter asked why the other seven came out in addition to the four that were ill-
@@ -2015,7 +2027,13 @@ He supposedly had very massive head trauma, except on camera-
 Head trauma.
 
 [01:25:10] Richard C. Hoagland:  
-He had no bandages. He had no bruises, no contusions. He spoke coherently, and he hadn't shaved his head. In other words, none of this fits together. So when things don't fit together, it's like, what's wrong with this picture? The most interesting thing to me, Art, is the call for salt, because as Linda has now corroborated, that says radiation emergency, and there are no nukes by treaty on the entire continent of Antarctica.
+He had no bandages. He had no bruises, no contusions. He spoke coherently, and he hadn't shaved his head. In other words, none of this fits together. So when things don't fit together, it's like, what's wrong with this picture? The most interesting thing to me, Art, is the call for salt, because as Linda has now corroborated, that says radiation emergency, and there are no nukes by treaty
+
+[01:25:39] Art Bell:  
+Of course.
+
+[01:25:39] Richard C. Hoagland:  
+on the entire continent of Antarctica.
 
 [01:25:41] Art Bell:  
 Right, of course.
@@ -2156,7 +2174,13 @@ Right.
 And so these people could be getting fried by just- there's just way too much energy and magnetic fluctuations.
 
 [01:34:31] Art Bell:  
-You know, it's interesting that you would mention that. By the way, I'm getting confirmation that all three main computers on the International Space Station have failed. We're trying to follow that story as it comes in. But I've got a story here which ran in the Wall Street Journal, and this has not been- I guess, sure, they're the mainstream press, but I had never heard about it until I got this Wall Street Journal copy of the story. And what it basically says is that airlines, like, for example, Northwest, which regularly flies over the pole on routes from Detroit to Beijing and Shanghai, they recently began doing these flights. They've all decided to stay south of the pole, and did so for about two weeks. United Airlines, with its Hong Kong-to-New York route, also avoided the established flight path, closest to the pole, on a few flights by taking another nearby route. Continental twice bypassed the pole on its Hong Kong flight. All of this because of solar flares. And I wonder what they told the passengers.
+You know, it's interesting that you would mention that. By the way, I'm getting confirmation that all three main computers on the International Space Station have failed.
+
+[01:34:39] James Gilliland:  
+Mm-hmm.
+
+[01:34:39] Art Bell:  
+We're trying to follow that story as it comes in. But I've got a story here which ran in the Wall Street Journal, and this has not been- I guess, sure, they're the mainstream press, but I had never heard about it until I got this Wall Street Journal copy of the story. And what it basically says is that airlines, like, for example, Northwest, which regularly flies over the pole on routes from Detroit to Beijing and Shanghai, they recently began doing these flights. They've all decided to stay south of the pole, and did so for about two weeks. United Airlines, with its Hong Kong-to-New York route, also avoided the established flight path, closest to the pole, on a few flights by taking another nearby route. Continental twice bypassed the pole on its Hong Kong flight. All of this because of solar flares. And I wonder what they told the passengers.
 
 [01:35:39] James Gilliland:  
 Who knows? I mean, these, you know, there's been some research too done at Stanford where they subjected monkeys to fluctuations in the magnetic fields, and very large fluctuations, and they exhibited behavior, everything from comatose to self-mutilation.
@@ -2675,7 +2699,13 @@ You're kind of an old hand at this by now.
 Yes. Uh huh.
 
 [02:02:18] Art Bell:  
-So I think you'd probably keep your camera in the right- in fact, I must say, you were doing an incredible job. On the video, folks, you could see, even though it was nighttime, it was clear enough, or there was enough light, or the camera was good enough, you could see Mount Adams quite clearly. In fact, when you were zoomed in, although it's a long zoom, you could see the trees, you could see the rocks above the tree line, that sort of thing, on Mount Adams. And when one landed, it kind of landed and moved around on the mountain for quite a period of time, didn't it?
+So I think you'd probably keep your camera in the right- in fact, I must say, you were doing an incredible job. On the video, folks, you could see, even though it was nighttime, it was clear enough, or there was enough light, or the camera was good enough, you could see Mount Adams quite clearly.
+
+[02:02:34] James Gilliland:  
+Mm-hmm.
+
+[02:02:35] Art Bell:  
+In fact, when you were zoomed in, although it's a long zoom, you could see the trees, you could see the rocks above the tree line, that sort of thing, on Mount Adams. And when one landed, it kind of landed and moved around on the mountain for quite a period of time, didn't it?
 
 [02:02:53] James Gilliland:  
 Yes. Yeah. We had two landings. One lasted about 45 minutes, and the other one lasted probably about an hour and 15 minutes.

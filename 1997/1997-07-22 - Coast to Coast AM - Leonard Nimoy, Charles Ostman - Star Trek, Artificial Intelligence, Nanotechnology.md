@@ -1682,7 +1682,13 @@ Anything can be cracked and anything can be examined if there's a desire to do s
 I agree.
 
 [01:50:28] Charles Ostman:  
-Furthermore, it has been the case for some time now that the IRS and other agencies with similar agendas use advanced neural net and in some cases genetic algorithms to determine behavioralistically what your activities might be in terms of should you be audited or not. In other words, it's no longer a matter of can I go to a court of law that saying and petition that my privacy has been violated by some single person or group of people who broke into my house, looked at my files, or tapped my telephone. No, a machine does this its own now, so this is merely a matter of scaling up. Let's say to a more universal or ubiquitous realm, but it's not like we're breaking new ground. It's merely the resolution's increasing and the capacity for making it more ubiquitous is becoming.
+Furthermore, it has been the case for some time now that the IRS and other agencies with similar agendas use advanced neural net and in some cases genetic algorithms to determine behavioralistically what your activities might be in terms of should you be audited or not?
+
+[01:50:46] Art Bell:  
+Yeah.
+
+[01:50:46] Charles Ostman:  
+In other words, it's no longer a matter of can I go to a court of law, let's say, and petition that my privacy has been violated by some single person or group of people who broke into my house, looked at my files, or tapped my telephone. No, a machine does this its own now, so this is merely a matter of scaling up. Let's say to a more universal or ubiquitous realm, but it's not like we're breaking new ground. It's merely the resolution's increasing and the capacity for making it more ubiquitous is becoming.
 
 [01:51:13] Art Bell:  
 All right, what are we hearing now that the internet is doubling in size every four months or something?
@@ -2492,13 +2498,19 @@ Well, it has skyrocketed, and I think that the diversity is one of the reasons.
 Yes, sir.
 
 [02:40:48] Art Bell:  
-And I'm not going to go back through the whole speech I just did, but I really think the whole industry has got to take a look at itself and grow up a little bit. Because you ask yourself, and I ask people this frequently: How many out of every day at home are you married?
+And I'm not going to go back through the whole speech I just did, but I really think the whole industry has got to take a look at itself and grow up a little bit.
+
+[02:40:56] Caller 19 (Roger):  
+Mm-hmm.
+
+[02:40:57] Art Bell:  
+Because you ask yourself, and I ask people this frequently: How many out of every day at home- Are you married?
 
 [02:41:05] Caller 19 (Roger):  
-Yes, sir.
+Yes, sir, I am.
 
 [02:41:05] Art Bell:  
-Okay, children.
+Okay. Children?
 
 [02:41:07] Caller 19 (Roger):  
 Three.

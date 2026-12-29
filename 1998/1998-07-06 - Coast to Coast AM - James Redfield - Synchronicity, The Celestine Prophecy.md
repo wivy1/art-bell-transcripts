@@ -524,7 +524,13 @@ All right. I understand somebody sent me some email and said that in your in a r
 Well, I definitely think that's true. You know, I think that earth changes are something that are seem imminent to some degree, and you know, we've got so many prophecies out there. You know, some of them very, very old. Nostradamus, Edgar Cayce, own now in the Scalia, and then we have the same range of, I mean, very old predictions from the Native Americans, especially the Hopi, and you had some of them on, I think.
 
 [00:41:08] Art Bell:  
-I did. Yes, that's right. Hopi elders.
+I did. Yes, indeed.
+
+[00:41:09] James Redfield:  
+A while back.
+
+[00:41:09] Art Bell:  
+That's right. Hopi elders.
 
 [00:41:11] James Redfield:  
 So, to me, I really felt like because there's so much about Earth changes in the air right now, and I do feel like perhaps we're going to see a lot of activity. I think as you do, but my take on it is that because almost every one of these prophets have said that we can do something about that. You know, if we turn around, I mean, all we have is these vague terms: turn around, repent, you know, get in touch with the sacred, stop abusing the Earth, and so forth.

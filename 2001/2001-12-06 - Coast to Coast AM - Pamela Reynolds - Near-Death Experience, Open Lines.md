@@ -128,7 +128,13 @@ No, it's not under the ice.
 Oh, have I heard it? Oh, oh, you mean a little strange area at the North Pole where there's like an oasis, that kind of thing?
 
 [00:15:15] Caller 3:  
-Yeah, like a. Yeah, you heard that?
+Yeah, like a-
+
+[00:15:16] Art Bell:  
+Uh-huh.
+
+[00:15:17] Caller 3:  
+Yeah, you heard that?
 
 [00:15:19] Art Bell:  
 Well, I've heard about it. I don't know if it's myth. Sounds like it would be myth because I don't know how you would have such a different climate in just one little spot at the pole near the pole.
@@ -2816,7 +2822,7 @@ Great.
 All right, done deal. Stay right where you are. Wow. Pam Reynolds is my guest. I'm Art Bell. This is Coast to Coast AM.
 
 [02:06:27] Art Bell:  
-It sure is. Good morning, everybody. An absolutely remarkable interview, simply remarkable, with Pamela Reynolds, who was dead for an hour. Really dead. No brain waves. No blood. No heartbeat. No anything. Dead by her own doctor's definition, really dead. And we're going to the phones. If you have questions for Pam, that's what's coming next. Once again, here's Pam Reynolds, all the way from Atlanta. Where? G in Atlanta. It must be getting to be real late. What is it? A little after four o'clock there, or something?
+It sure is. Good morning, everybody. An absolutely remarkable interview, simply remarkable, with Pamela Reynolds, who was dead for an hour. Really dead. No brain waves. No blood. No heartbeat. No anything. Dead by her own doctor's definition, really dead. And we're going to the phones. If you have questions for Pam, that's what's coming next. Once again, here's Pam Reynolds, all the way from Atlanta, where- gee, in Atlanta. It must be getting to be real late. What is it? A little after four o'clock there, or something?
 
 [02:07:10] Pamela Reynolds:  
 It's 4:10.

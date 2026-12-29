@@ -1664,7 +1664,13 @@ And how could you not be? All right, David. Hang tight. We're at the bottom of t
 I am and looking at that photo, that's pretty creepy. You know, and I got to tell you, I've had some. The last four weeks of my life have been absolutely bizarre, and I don't know whether that's connected with doing the reversals on this tape or not. But I've had tensions and chaos for no reason, just spring up out of nowhere. Strange odors in my house. Just it's been very bizarre. I'm very glad to be done with this harlot tape. I can.
 
 [01:37:37] Art Bell:  
-Yeah, I am too. I mean, look at the time. Look at the time of that. 1:26:21. Yeah. Pacific time. And how would you account for that?
+Yeah, I am too. I mean, look at the time. Look at the time of that. 1:26:21.
+
+[01:37:43] David John Oates:  
+Yeah.
+
+[01:37:44] Art Bell:  
+Pacific time. And how would you account for that?
 
 [01:37:48] David John Oates:  
 There is no way you can account for it that I can see. It's yeah. I've learned over the years to not underestimate. There is a whole other world out there that we have very little contact with. You know, and the deep and some of the deeper levels of reverse speech get down and explain that.
@@ -1724,7 +1730,13 @@ All right.
 Thank you for the opportunity to say that, Art.
 
 [01:42:58] Art Bell:  
-All right. You're welcome. I'm. I'm. I'm. Listen. I'm kind of shaken up actually by that stupid picture. Yeah. David, take up the rest of the time through the top of the hour with playing what you would consider just some of your classic all-time reversals.
+All right. You're welcome. I'm. I'm. I'm. Listen. I'm kind of shaken up actually by that stupid picture.
+
+[01:43:08] David John Oates:  
+Yeah.
+
+[01:43:10] Art Bell:  
+David, take up the rest of the time through the top of the hour with playing what you would consider just some of your classic all-time reversals.
 
 [01:43:21] David John Oates:  
 Well, I've got some of the NASA ones up on the site now. I'm up on my computer now to play next. So let's just play some of them. All right. So I'll just pick and choose and float around.
@@ -2162,10 +2174,10 @@ I have a question and a statement. The question is, do you think possibly revers
 You know what? I've got a client of mine who brings me tapes from her stockbroker to do reversals on it. She comes in once a week and based on the reversals I've found, she's made some extremely successful investments, and I'm moving in that direction.
 
 [02:06:50] Caller 6 (Brian):  
-Interesting, interesting. And I do have a statement. Also, I have a friend of mine that's probably listening here in Phoenix. By the way, my name is Brian. Make sure that she knows who I'm talking about. I'll use the first name. Her name is Madison, and I would like to say, hey, what are you doing? Are you listening? Are you enjoying the show? I told her all about the reversals with Harlot and David, and I hope she enjoyed the show.
+Interesting, interesting. And I do have a statement. Also, I have a friend of mine that's probably listening here in Phoenix. By the way, my name is Brian. Make sure that she knows who I'm talking about. I'll use the first name. Her name is Madison, and I would like to say, hey, what are you doing? Are you listening? Are you enjoying the show? I told her all about the reversals with Harlot and David, and I hope she enjoyed the show, and-
 
 [02:07:20] Art Bell:  
-And well, I hope you did too, caller. Thank you. And I trying to rack up points with a girl. I don't know. Cheesy. East of the Rockies, you're on the air with David Oates. Hello.
+Well, I hope you did too, caller. Thank you. And I trying to rack up points with a girl. I don't know. Cheesy. East of the Rockies, you're on the air with David Oates. Hello.
 
 [02:07:33] Caller 7 (Pam):  
 Well, Merry Christmas, Art, and Merry Christmas, Mr. Oates.

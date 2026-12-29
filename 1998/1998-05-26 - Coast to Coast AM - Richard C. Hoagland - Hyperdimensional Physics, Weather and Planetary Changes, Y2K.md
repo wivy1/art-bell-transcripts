@@ -638,7 +638,7 @@ Gravity is changing.
 Gravity is changing. All right. Hold tight. From the high desert, this is Coast to Coast AM.
 
 [00:39:12] Art Bell:  
-Okay except auto land very rough. Solution, auto land not installed on this aircraft. Oh, problem. The autopilot doesn't sign off. It does now. Problem, something loose in cockpit. Solution, something tightened in cockpit. Problem, evidence of hydraulic leak on right main landing gear. Solution, evidence removed. Problem: DME volume unbelievably loud. Solution: Volume set to more believable level. DME. I wonder what that is. DME volume level unbelievably loud. Solution: Volume set to more believable level. Problem: Dead bugs on windshield. Solution: Live bugs on order. Problem: Autopilot in attitude hold mode produces 200 fpm descent. That'd be feet per minute, I guess, huh? Autopilot. That problem again. Autopilot in attitude hold mode produces a 200 fpm reproduce problem on ground. That's a good point. Problem IFF inoperative. Solution IFF inoperative in off mode. Problem friction locks cause throttle levers to stick. Solution that's what they're there for. And finally, problem number three engine missing. Solution engine found on right wing after brief search. I enjoy some of those. Anyone who flies would. First-time caller line, you're on the air. Hello.
+Okay except auto land very rough. Solution, auto land not installed on this aircraft. Oh, problem. The autopilot doesn't sign off. It does now. Problem, something loose in cockpit. Solution, something tightened in cockpit. Problem, evidence of hydraulic leak on right main landing gear. Solution, evidence removed. Problem: DME volume unbelievably loud. Solution: Volume set to more believable level. DME. I wonder what that is. DME volume level unbelievably loud. Solution: Volume set to more believable level. Problem: Dead bugs on windshield. Solution: Live bugs on order. Problem: Autopilot in attitude hold mode produces 200 fpm descent. That'd be feet per minute, I guess, huh? Autopilot. That problem again. Autopilot in attitude hold mode produces a 200 fpm descent. Solution: Cannot reproduce problem on ground. That's a good point. Problem IFF inoperative. Solution IFF inoperative in off mode. Problem friction locks cause throttle levers to stick. Solution that's what they're there for. And finally, problem number three engine missing. Solution engine found on right wing after brief search. I enjoy some of those. Anyone who flies would. First-time caller line, you're on the air. Hello.
 
 [00:41:28] Caller 1:  
 Oh hi, Art.
@@ -896,19 +896,31 @@ I know it's going to get to be a lot of fun.
 Well, it's you know, it's like you. You'll be appreciated later, and maybe in 500 years there'll be a statue erected to Richard C. Hoagland, who the discoverer of hyperdimensional physics, the misunderstood scientist of
 
 [00:55:40] Richard C. Hoagland:  
-Rediscovered. Remember, it was Maxwell and Kelvin and those guys that really discovered it. So, dark matter-the way dark matter is proposed to exist-and this all has a point. We're going to get to the interesting point here: is that you observe distant galaxies and you see 100 billion stars orbiting, you know, a common center, and the model of gravity says that gravity decreases as the square of the distance. Sure. Meaning, if I'm twice as far away from a given mass,
+Rediscovered. Remember, it was Maxwell and Kelvin and those guys that really discovered it. So, dark matter-the way dark matter is proposed to exist-and this all has a point. We're going to get to the interesting point here: is that you observe distant galaxies and you see 100 billion stars orbiting, you know, a common center, and the model of gravity says that gravity decreases as the square of the distance.
+
+[00:56:06] Art Bell:  
+Sure.
+
+[00:56:07] Richard C. Hoagland:  
+Meaning, if I'm twice as far away from
+
+[00:56:08] Art Bell:  
+Right.
+
+[00:56:09] Richard C. Hoagland:  
+a given mass,
 
 [00:56:09] Art Bell:  
 Half the gravity.
 
 [00:56:10] Richard C. Hoagland:  
-Gravity is one quarter as great.
+Gravity is one quarter as great, that kind of thing.
 
 [00:56:11] Art Bell:  
-That kind of thing.
+Quarter. All right.
 
 [00:56:12] Richard C. Hoagland:  
-Quarter. All right. This results in inner guys orbiting a lot faster than outer guys.
+This results in inner guys orbiting a lot faster than outer guys.
 
 [00:56:17] Art Bell:  
 Right.
@@ -1778,7 +1790,13 @@ Not using rockets, using some kind of anti-gravity propulsion, and they say, "Ho
 Okay. Okay. I'm tempted to demonstrate something can be done. All right, I'm tempted to pull out bumper music for this. The question is, give me an example of what you imagine could be done to change where this cycle is going. What piece of science practically applied could we do here on Earth to change where this cycle is?
 
 [01:48:31] Richard C. Hoagland:  
-Okay. Yes. And if it is visible as these vehicles, you know, which I strongly suspect are ours, Black Project money.
+Okay. If we're dealing with this hyperdimensional model?
+
+[01:48:34] Art Bell:  
+Yes.
+
+[01:48:35] Richard C. Hoagland:  
+And if it is visible as these vehicles, you know, which I strongly suspect are ours, Black Project money.
 
 [01:48:39] Art Bell:  
 Maybe so.

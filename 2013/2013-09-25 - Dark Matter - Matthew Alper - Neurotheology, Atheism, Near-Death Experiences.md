@@ -794,10 +794,22 @@ Maybe if I were younger and it were out there, it didn't come out.
 What you said, I'm sorry.
 
 [01:19:34] Matthew Alper:  
-No, no. I was, I was done with my experimentation at age 19. I ended up having a very bad LSD trip that basically landed me in a mental hospital. So, you know, and I learned a lot about the chemistry of the brain while I was there.
+No, no. I was, I was done with my experimentation at age 19. I ended up having a very bad LSD trip that basically landed me in a mental hospital. So, you know-
+
+[01:19:45] Art Bell:  
+Oh.
+
+[01:19:45] Matthew Alper:  
+And I learned a lot about the chemistry of the brain while I was there.
 
 [01:19:49] Art Bell:  
-Well, now wait a minute. Wait a minute. Let's go back to an earlier segment. You said you had a bad LSD trip, landed you in a mental hospital.
+Well, now wait a minute. Wait a minute.
+
+[01:19:51] Matthew Alper:  
+Yeah.
+
+[01:19:51] Art Bell:  
+Let's go back to an earlier segment. You said you had a bad LSD trip, landed you in a mental hospital.
 
 [01:19:57] Matthew Alper:  
 Yeah.

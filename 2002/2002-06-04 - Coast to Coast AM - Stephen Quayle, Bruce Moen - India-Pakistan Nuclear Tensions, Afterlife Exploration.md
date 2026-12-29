@@ -1787,7 +1787,13 @@ I understand. I can't thank you enough for calling. We're gonna have to go, but 
 Thank you, Art.
 
 [02:10:00] Art Bell:  
-Right, that was just chance. That wasn't set up or anything else. That's amazing. So there's somebody who did it, Bruce. Bruce, I understand that you would like to have people attend your seminars, but have you told us enough in the program tonight so that people can try this with some hope of success based on what you've told us?
+Right, that was just chance. That wasn't set up or anything else. That's amazing. So there's somebody who did it, Bruce. Bruce?
+
+[02:10:10] Bruce Moen:  
+Yeah.
+
+[02:10:10] Art Bell:  
+I understand that you would like to have people attend your seminars, but have you told us enough in the program tonight so that people can try this with some hope of success based on what you've told us?
 
 [02:10:24] Bruce Moen:  
 Well, Art, there is quite a bit more to it. Certainly, as Jenny just described, she, you know, she hadn't been to the seminar when she attempted this, and she got her verification right away, which is, which is very good. But there are more things to know. Things like our beliefs can, can affect how we perceive over there and what we perceive over there.
@@ -2039,7 +2045,13 @@ Actually, the internet is pretty much full of viruses right now, all forms of vi
 Well, you know what Columbus did was dangerous.
 
 [02:25:37] Art Bell:  
-That's right. That's right. And if he hadn't if he hadn't sailed and he hadn't, well, we all know. Yeah. Bruce, thank you.
+That's right. That's right. And if he hadn't if he hadn't sailed and he hadn't, well, we all know.
+
+[02:25:43] Bruce Moen:  
+Yeah.
+
+[02:25:44] Art Bell:  
+Bruce, thank you.
 
 [02:25:45] Bruce Moen:  
 Thank you very much, Art.
@@ -2048,7 +2060,9 @@ Thank you very much, Art.
 Good night, my friend.
 
 [02:25:47] Bruce Moen:  
-Good night. Take care.
+Good night.
 
 [02:25:48] Art Bell:  
+Take care.
+
 Wow, that was something, wasn't it? There, somebody earlier said it, and they're right. There is no other program like this, as far as I know, anywhere. Certainly is enjoyable. From the high desert, I'm Art Bell. Night all.

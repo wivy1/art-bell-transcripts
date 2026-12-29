@@ -1679,10 +1679,10 @@ Okay, some view it though as sexist on the church's part, as you well know.
 That's a distortion. I think the church has always held women in the highest esteem because the Blessed Mother is the model of a perfect soul.
 
 [01:47:02] Art Bell:  
-Yes, but when you were describing why really only a man can be a priest, there was a moment there where I don't know. I heard that you know, as I listened to you, I heard that women cannot rise to the level of faith to be able to preach. Just because I didn't
+Yes, but when you were describing why really only a man can be a priest, there was a moment there where I don't know. I heard that you know, as I listened to you, I heard that women cannot rise to the level of faith to be able to preach. Just because-
 
-[01:47:28] Rama P. Coomaraswamy:  
-Say they cannot rise.
+[01:47:26] Rama P. Coomaraswamy:  
+No, I didn't say- I didn't say they cannot rise to that level.
 
 [01:47:29] Art Bell:  
 Because Christ was male.

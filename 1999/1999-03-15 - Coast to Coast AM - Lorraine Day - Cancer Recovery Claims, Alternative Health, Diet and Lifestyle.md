@@ -1747,7 +1747,13 @@ I'm not arguing with that. But when they come into the ER, the biggest thing you
 I think if I'm listening to the doctor correctly, what she's saying is, yeah, sure, predisposition may be true, but if you conduct your life in the manner that she's been describing, and you change your habits in the manner she's been describing, eating, exercise, sun, on and on and on, that you can change what otherwise might occur because of predisposition or anything else.
 
 [02:17:45] Lorraine Day:  
-That's correct. You see, these things are not necessarily genetic. What happens is we learn these patterns from our parents. Our parents teach us how to eat. They teach us how to handle anger or not handle it. They teach us how to handle stress or not handle it. They teach us whether we exercise or not by the what way by what they do we observe. So these things are handed down through families, but not in the genes.
+That's correct. You see, these things are not necessarily genetic. What happens is we learn these patterns from our parents. Our parents teach us how to eat. They teach us how to handle anger or not handle it. They teach us how to handle stress or not handle it.
+
+[02:17:58] Art Bell:  
+Mm-hmm.
+
+[02:17:58] Lorraine Day:  
+They teach us whether we exercise or not by what they do. We observe. So these things are handed down through families, but not in the genes.
 
 [02:18:11] Caller 16:  
 Well, I am so sorry, but you do have a lot of good things to say about eating and sleep and all that. But gosh, for the most part, you're not doing your profession any good by being on this show right now.
@@ -2830,10 +2836,16 @@ Yeah, I heard that.
 Now I've got William Thomas on contrails coming back up on the show Wednesday, because this is such a big story. My God, I'm getting thousands of photographs. People are talking about this. It's just really out of control.
 
 [03:15:06] Caller 31 (Jenny):  
-It's too creepy, though.
+It's too creepy, though. I don't know.
 
 [03:15:08] Art Bell:  
-It is creepy. It is creepy, and maybe by Wednesday we'll have some lab results to talk to you about, and so we'll creep you out even more.
+It is creepy. It is creepy, and maybe by Wednesday we'll have some lab results to talk to you about,
+
+[03:15:16] Caller 31 (Jenny):  
+Oh, yeah.
+
+[03:15:16] Art Bell:  
+and so we'll creep you out even more.
 
 [03:15:19] Caller 31 (Jenny):  
 Also, Hawaii is not connected to any grid, I don't think. So I think we might be all right for

@@ -854,7 +854,13 @@ Yeah, you know, when was the last time people even observed a nuclear weapon det
 So for even for an object that would end the world, we use a sports analogy.
 
 [01:37:48] Steven Starr:  
-Yeah, right. That's right. And the Russians have the same thing. They call it Cheget. But both, no matter where Obama goes or Putin goes, there's somebody in the background with a nuclear suitcase that allows them to give the permission order to launch a nuclear strike. And it only takes 15 to 30 seconds to give that order. And they call minute man missiles that for a reason because it only takes two or three minutes for them to launch.
+Yeah, right. That's right. And the Russians have the same thing. They call it Cheget. But both, no matter where Obama goes or Putin goes,
+
+[01:37:56] Art Bell:  
+Oh, yes.
+
+[01:37:56] Steven Starr:  
+there's somebody in the background with a nuclear suitcase that allows them to give the permission order to launch a nuclear strike. And it only takes 15 to 30 seconds to give that order. And they call minute man missiles that for a reason because it only takes two or three minutes for them to launch.
 
 [01:38:11] Art Bell:  
 All right, professor. Hang tight. Public number is area code 952-225-5278. That's 952-225-5278. Then we're going to do something a little different. If I can find it, we're going to initiate. We did this last night in the last hour of the show, and I want to do it again. I want to open a first-time caller line. If you have never called the show, I've got a new number for you. Only if you've never called the show. Area code 775-285-5800. Once again, 775-285-5800. Only if you have never called the show, and then of course, as you know, you can reach us on Skype as well. North America at MITD five one, and the rest of the world at MITD five five. But before we get to the phones, and they're coming up shortly, Professor, welcome back. A good question would be: if the Earth did endure a full exchange between the U.S. and Russia, how long might it take, or would it ever recover and be habitable again? And if so, how long?

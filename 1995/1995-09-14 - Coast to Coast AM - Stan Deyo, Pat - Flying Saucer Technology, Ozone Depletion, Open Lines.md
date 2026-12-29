@@ -1952,10 +1952,10 @@ The alien autopsy.
 Yes, sir.
 
 [02:41:51] Caller 25:  
-If you take a look at that brain, you know, it sounds awful ridiculous to me, but it kind of looks like a like a skin take a look at it, if you get a chance, it really does. I don't. I
+If you take a look at that brain, you know, it sounds awful ridiculous to me, but it kind of looks like a skin chicken, doesn't it? If you take a look at it, if you get a chance, it really does.
 
-[02:42:05] Art Bell:  
-Look. I've got a very good copy. When that ran, I got my copy directly off satellite, and it's excellent. And I couldn't say that it looked like a skin chicken.
+[02:42:04] Art Bell:  
+I don't- I- look. I've got a very good copy. When that ran, I got my copy directly off satellite, and it's excellent. And I couldn't say that it looked like a skin chicken.
 
 [02:42:15] Caller 25:  
 It does to me. It just looks like those are the legs. They're there. I don't know. It just looks.

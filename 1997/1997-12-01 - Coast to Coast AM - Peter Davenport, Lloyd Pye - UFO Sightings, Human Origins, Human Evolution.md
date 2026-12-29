@@ -1361,7 +1361,13 @@ Book one: Human Evolution. You need to add that because there are other things o
 Okay, Everything You Know Is Wrong. Book one: Evolution. Human Evolution. How do people get your book?
 
 [02:26:50] Lloyd Pye:  
-It will not be in bookstores probably until the middle of next year. So they have to order it by an eight hundred number or order it directly from the publisher. The 800 number is 1-800-444-2524. That's 1-800-444-2524. That is a company that specializes in doing this down in Sarasota, Florida. Right. And the mailing address for those who don't have a credit card is Adamu Press, A-D-A-M-U, Adamu Press, Box 8100, Box 8100, Madeira Beach, M-A-D-E-I-R-A, Madeira Beach, Florida, 33738, Madeira Beach, Florida, 33738. And that book is $20, $4 shipping and handling.
+It will not be in bookstores probably until the middle of next year. So they have to order it by an eight hundred number or order it directly from the publisher. The 800 number is 1-800-444-2524. That's 1-800-444-2524. That is a company that specializes in doing this down in Sarasota, Florida.
+
+[02:27:13] Art Bell:  
+Right.
+
+[02:27:14] Lloyd Pye:  
+And the mailing address for those who don't have a credit card is Adamu Press, A-D-A-M-U, Adamu Press, Box 8100, Box 8100, Madeira Beach, M-A-D-E-I-R-A, Madeira Beach, Florida, 33738, Madeira Beach, Florida, 33738. And that book is $20, $4 shipping and handling.
 
 [02:27:43] Art Bell:  
 Okay, give me the zip code again, please.
@@ -2327,7 +2333,13 @@ Yes.
 What would you find in Catholicism that would support what you've been suggesting?
 
 [03:30:08] Lloyd Pye:  
-I think I would find very little in Catholicism that would support what I've been suggesting at this point, because that that came much later in the game. I don't think Catholicism really began to take hold as a religion until what 200 BC. Excuse me, 200 AD. Right. So the Anunnaki were gone, and they weren't really a part of our lives past 2000 BC, and they were gone for good around 200 BC. So there's not a real connection there. By the time the Catholic Church began to be formed, by all religion began to be I said earlier. We had been out without our small g gods for some time, and we were looking for something to fill the gap. They had always been there. They had run things forever, as far as we knew. And so, when they went out of our lives, we attempted to replace them by looking. I think at first for replacement small g gods, and just over time it evolved. That magic word. It evolved into well, let's just go with the large G concept, and there it went because they had that knowledge was still with humanity at that point, so sort of took over the religion that they had had, and when they took away the religion that we worshiping them, we just went to what they did. That's what I think. All right, that's the sequence that I see.
+I think I would find very little in Catholicism that would support what I've been suggesting at this point, because that that came much later in the game. I don't think Catholicism really began to take hold as a religion until what 200 BC. Excuse me, 200 AD.
+
+[03:30:26] Art Bell:  
+Right.
+
+[03:30:27] Lloyd Pye:  
+So the Anunnaki were gone, and they weren't really a part of our lives past 2000 BC, and they were gone for good around 200 BC. So there's not a real connection there. By the time the Catholic Church began to be formed, by all religion began to be I said earlier. We had been out without our small g gods for some time, and we were looking for something to fill the gap. They had always been there. They had run things forever, as far as we knew. And so, when they went out of our lives, we attempted to replace them by looking. I think at first for replacement small g gods, and just over time it evolved. That magic word. It evolved into well, let's just go with the large G concept, and there it went because they had that knowledge was still with humanity at that point, so sort of took over the religion that they had had, and when they took away the religion that we worshiping them, we just went to what they did. That's what I think. All right, that's the sequence that I see.
 
 [03:31:34] Art Bell:  
 All right, east of the Rockies, you're on the air with Lloyd Pye. Hi.

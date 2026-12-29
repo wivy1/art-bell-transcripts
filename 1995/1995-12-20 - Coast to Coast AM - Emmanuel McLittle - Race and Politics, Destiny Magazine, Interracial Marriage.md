@@ -1435,10 +1435,10 @@ It answered your question.
 Well, it didn't to my satisfaction, or maybe I just need to rephrase it. In other words, you think that there should not be integration in the schools?
 
 [01:33:50] Emmanuel McLittle:  
-No, I didn't say that at all. I said integration didn't change,
+No, I didn't say that at all. I said integration didn't change, didn't help.
 
 [01:33:56] Art Bell:  
-Didn't help. Didn't help.
+Didn't help.
 
 [01:33:57] Emmanuel McLittle:  
 No, no, because
@@ -1621,13 +1621,13 @@ I loved her writing.
 All right, my friend. Thank you very much for the call. What about what about welfare, Emmanuel? If you were the welfare czar or the one who could change it in our lifetimes as we've known it, as the president has not yet done, which he promised he would do, what would you do with welfare?
 
 [01:41:13] Emmanuel McLittle:  
-I don't know how much time I would give individuals to get off of it, but I think that in a future world, it wouldn't exist.
+I don't know how much time I would give individuals to get off of it, but I think that in a future world, it wouldn't exist. I have-
 
-[01:41:24] Art Bell:  
-I have
+[01:41:26] Art Bell:  
+Well, that is, that is-
 
-[01:41:26] Emmanuel McLittle:  
-Well, that is, I've never had it.
+[01:41:27] Emmanuel McLittle:  
+I've never, I've never had it.
 
 [01:41:29] Art Bell:  
 That is now the debate: how much of the future world should we continue to devote to the welfare system?

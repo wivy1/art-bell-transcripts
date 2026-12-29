@@ -230,7 +230,13 @@ Levitron.
 Right, Levitron. Oh my word! I got mixed up. Anyway, I'm ordering one for my nephew for Christmas.
 
 [00:23:19] Art Bell:  
-Well, you'll enjoy it. It works. Yeah. Where are you calling from?
+Well, you'll enjoy it. It works.
+
+[00:23:20] Caller 4:  
+Yeah.
+
+[00:23:20] Art Bell:  
+Where are you calling from, sir?
 
 [00:23:21] Caller 4:  
 Warner Robins, Georgia.

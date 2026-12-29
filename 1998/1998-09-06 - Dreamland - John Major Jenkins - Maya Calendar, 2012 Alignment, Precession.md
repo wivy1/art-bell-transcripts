@@ -401,13 +401,25 @@ I've wondered the same thing about George Bush, actually. All right, I see getti
 Yeah, that's a scary thing to consider. This might, in fact, be a situation in which the Earth has to go through a dying, and whatever survives after that is where the long journey to spiritual unfolding picks up the game again. That's a little daunting.
 
 [00:42:25] Art Bell:  
-It's a little daunting. In fact, you can look at it as completely daunting. In other words, that in effect, the entire cycle ends. Life as we know it, our life, all life ends, and then at some point begins again. It could be that, couldn't it?
+It's a little daunting. In fact, you can look at it as completely daunting. In other words, that in effect, the entire cycle ends. Life as we know it, our life, all life ends, and then at some point begins again.
+
+[00:42:44] John Major Jenkins:  
+Right.
+
+[00:42:44] Art Bell:  
+It could be that, couldn't it?
 
 [00:42:46] John Major Jenkins:  
 Right, it could be. But I like to think of, you know, this basically boils down to the question of whether the world and the cosmos and life is malevolent or benevolent, or let's say, is God a wrathful deity or is is God? You know, it's those two kind of things.
 
 [00:43:12] Art Bell:  
-Well, maybe the creator is neither one. Maybe the whole process of creation and destruction is simply a process, neither good nor bad, but a process. I guess that's a little cold. That's kind of a cold way of looking at it, huh?
+Well, maybe the creator is neither one.
+
+[00:43:15] John Major Jenkins:  
+Yeah.
+
+[00:43:15] Art Bell:  
+Maybe the whole process of creation and destruction is simply a process, neither good nor bad, but a process. I guess that's a little cold. That's kind of a cold way of looking at it, huh?
 
 [00:43:33] John Major Jenkins:  
 Well, I have some more to say about the Maya interpretation of that.

@@ -1835,7 +1835,13 @@ Yeah, pretty much, you know, and that's before you even you know get to 10 a.m. 
 Well, you know, I once interviewed a very brilliant female lawyer, and she advocated, and not only advocated, but in fact slept her way to the top. And she said, "It's the only way to go."
 
 [01:39:58] Candice DeLong:  
-Wow. I never took that route, and I would vehemently disagree with that.
+Wow. I never took that route, and I would-
+
+[01:40:01] Art Bell:  
+I understand.
+
+[01:40:02] Candice DeLong:  
+I would vehemently disagree with that.
 
 [01:40:04] Art Bell:  
 Mm-hmm.

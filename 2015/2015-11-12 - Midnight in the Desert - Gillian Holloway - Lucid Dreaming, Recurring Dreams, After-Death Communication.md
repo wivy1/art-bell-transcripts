@@ -280,7 +280,13 @@ Okay.
 And last year I checked out.
 
 [00:22:26] Art Bell:  
-All right. This is just one quick question, please. If you've had an OBE, I've never had one. I want one, but I've had really cool people lately on talking about OBEs, and one of them said something that I thought was really cool. He said he can walk right through buildings, he can walk through walls, he can walk through doors, and he added something that when he walks through solid objects in an OBE state, you can kind of feel a little bit more resistance or resistance as you move through them, and you can kind of feel the texture of them as you move through them. Does that sound familiar?
+All right. This is just one quick question, please. If you've had an OBE, I've never had one. I want one, but I've had really cool people lately on talking about OBEs, and one of them said something that I thought was really cool. He said he can walk right through buildings, he can walk through walls, he can walk through doors, and he added something that when he walks through solid objects in an OBE state, you can kind of feel a little bit more resistance or resistance as you move through them, and you can kind of feel the texture of them as you move through them.
+
+[00:23:11] Gillian Holloway:  
+Mm-hmm.
+
+[00:23:11] Art Bell:  
+Does that sound familiar?
 
 [00:23:13] Gillian Holloway:  
 Oh yeah, that's exactly right. Yeah.
@@ -348,7 +354,13 @@ Yes.
 That's one way to think about it.
 
 [00:28:22] Art Bell:  
-Yes. I guess so. But sometimes you have a dream. And then later it comes true. But the problem with this is you can't. There's no little label that flashes as you're having the dream, saying precognitive, precognitive warning, precognitive. You can't know when you're having that dream until it actually happens.
+Yes. I guess so. But sometimes you have a dream. And then later it comes true.
+
+[00:28:36] Gillian Holloway:  
+Yes.
+
+[00:28:36] Art Bell:  
+But the problem with this is you can't. There's no little label that flashes as you're having the dream, saying precognitive, precognitive warning, precognitive. You can't know when you're having that dream until it actually happens.
 
 [00:28:54] Gillian Holloway:  
 Yeah, that is that's the rub, as we say. The more you know about your dreams, the more you pay attention in general, the more likely you are to have some kind of a gut reaction to the dream when you wake up that you can take forward that quickens your sense of recognition. But you're right. In very few instances, do we know that we're having a precognitive dream, unless it's a lucid dream, and then people have had the experience of being told or hearing a voice or saying, "Be sure to remember this tomorrow." So the more lucid, that's an argument for learning a little bit about how to be more lucid in your dreams, because you have a lot better shot at recognizing, especially any kind of a warning that you have in a dream.
@@ -447,7 +459,7 @@ No, I think, in fact, in Robert Monroe's book, which I later read after I went f
 Well, that's a gentler story. I like that. So.
 
 [00:34:20] Gillian Holloway:  
-So he wasn't lucid.
+So he wasn't lucid at that moment.
 
 [00:34:21] Art Bell:  
 Yeah, I get it. I would like to try this lucidity that you say is possible during a dream. And is there any trick when you're dreaming to switching yourself into a lucid state?
@@ -744,7 +756,7 @@ Well, so we think, but you may not be remembering all of your adventures. So,
 Actually, I am.
 
 [00:48:21] Gillian Holloway:  
-Are you okay?
+Are you? Okay.
 
 [00:48:23] Art Bell:  
 I think. Well, I mean, okay. Another thing about dreams, of course, is that generally, yeah, you have a dream and you go that was something in the morning when you wake up, and then even though it was something, unless you, I don't know, have a discussion with somebody about it or write it down or in some way memorialize it almost on the spot. It fades into oblivion and is gone.
@@ -777,7 +789,13 @@ In your opinion, are they actually speaking with these people?
 Well, visitation dreams or after death communication dreams are qualitatively very different from grief dreams, and so I believe that yes, those people who feel that they are connecting and making having a conversation with the dead, I've come to believe that they are.
 
 [00:51:03] Art Bell:  
-So that is almost a verified way of actually communicating with those who have passed away. And wow, yeah, what leads you down the path of authenticity makes you believe it's real?
+So that is almost a verified way of actually communicating with those who have passed away. And wow.
+
+[00:51:13] Gillian Holloway:  
+Yeah.
+
+[00:51:13] Art Bell:  
+What, what, what leads you down the path of authenticity makes you believe it's real?
 
 [00:51:20] Gillian Holloway:  
 Well, it's the number of regular dreams that I've been able to see and work with over the years. I mean, certainly 50,000 anyway. And after death communication dreams are very, very different on all points. Visually, they're different. The conversation is different. The lucidity is different. People usually know they're dreaming. Like I said at the start of our conversation, they're like, "But aren't you dead?" I mean, they know. "Am I dreaming?" They're asking. This is part of the conversation. So that's different.

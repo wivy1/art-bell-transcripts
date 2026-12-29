@@ -424,7 +424,13 @@ Well, the water is an ocean.
 Yeah, well, and I'm, and I guess what I mean is if it were all put into the immediate vicinity, you know, like into the harbor, then the thing is, it's like anything else. The more it's spread out, the wider you can see it, but the less dangerous it is. So, sort of, if I dumped a ton of dirt on somebody, it would kill them. But if I were to spread that ton of dirt all throughout New York City, it would annoy a lot of people, but it wouldn't hurt anybody. Yeah, it's sort of the same thing with the radioactivity. We don't want to see it go into the ocean. We certainly don't want to see any more than necessary. But really, the wider it spreads, the less there is available in any one cubic centimeter of ocean to cause harm.
 
 [00:47:02] Art Bell:  
-Uh huh. When the accident happened, I was in the Philippines, living in Manila, and we were really afraid that it was coming our way. However, it really didn't. Interestingly, the prevailing winds apparently always carry it, just like your airplane that went to Japan. The shortest route goes up near Alaska and then on down toward the American Northwest and the American Southwest. Even where I am here in the desert, yeah, it's a nice little. I mean, if you look at the maps of the distribution, the way it occurs, we're talking about airborne here. It does come here, right?
+Uh huh. When the accident happened, I was in the Philippines, living in Manila.
+
+[00:47:06] Andrew Karam:  
+Okay.
+
+[00:47:06] Art Bell:  
+And we were really afraid that it was coming our way. However, it really didn't. Interestingly, the prevailing winds apparently always carry it, just like your airplane that went to Japan. The shortest route goes up near Alaska and then on down toward the American Northwest and the American Southwest. Even where I am here in the desert, yeah, it's a nice little. I mean, if you look at the maps of the distribution, the way it occurs, we're talking about airborne here. It does come here, right?
 
 [00:47:40] Andrew Karam:  
 Yes.
@@ -717,8 +723,8 @@ Yeah.
 [01:10:48] Andrew Karam:  
 But they did test them with shaped charges. So hopefully that would be a little bit worse.
 
-[01:10:55] Art Bell:  
-Well, I've always heard that they've said, and you know, Senator Harry Reid is our senator here in Nevada, and he's always been dead set against this idea. I mean, really dead set. I interviewed him here on the air about it. He was absolutely adamant that no, sir, it's not coming to Nevada. Well, the trucks are rolling. It's not the high-level stuff, I guess yet. What is it that we're moving over there now?
+[01:10:54] Art Bell:  
+Mm-hmm. Well, I've always heard that they've said, and you know, Senator Harry Reid is our senator here in Nevada, and he's always been dead set against this idea. I mean, really dead set. I interviewed him here on the air about it. He was absolutely adamant that no, sir, it's not coming to Nevada. Well, the trucks are rolling. It's not the high-level stuff, I guess yet. What is it that we're moving over there now?
 
 [01:11:23] Andrew Karam:  
 To be honest with you, I don't know. I know what's happening with the high-level radioactive waste.
@@ -893,7 +899,13 @@ Well, using the term loosely.
 Very.
 
 [01:22:57] Andrew Karam:  
-Yeah. So that takes us to about 1,000 years or so. 10,000 years, we're getting to the point where a lifetime of exposure to the thing and you know like household level proximity to a single spent fuel rod is probably not going to give you that much risk, but you wouldn't want to have an entire spent fuel bundle underneath your house. When you get to 100,000 years, that's to the point at which basically the radioactivity decays away to the point where you probably could spend the better part of a lifetime in reasonably close proximity to a bunch of it, and the risk from that would probably be no greater than the risk of driving.
+Yeah. So that takes us to about 1,000 years or so. 10,000 years, we're getting to the point where a lifetime of exposure to the thing and you know like household level proximity to a single spent fuel rod is probably not going to give you that much risk, but you wouldn't want to have an entire spent fuel bundle underneath your house.
+
+[01:23:16] Art Bell:  
+I see.
+
+[01:23:16] Andrew Karam:  
+When you get to 100,000 years, that's to the point at which basically the radioactivity decays away to the point where you probably could spend the better part of a lifetime in reasonably close proximity to a bunch of it, and the risk from that would probably be no greater than the risk of driving.
 
 [01:23:33] Art Bell:  
 Alrighty, then let's use the 100,000-year figure. It's what 10 times less than what the EPA said. What the heck? Let's use 100,000 years. Kind of dangerous for 100,000 years. Agreed?
@@ -1063,10 +1075,16 @@ I had a geologist. He worked out on the oil rig, and I was just looking at my Bi
 Well, I know what wormwood is, and we've had nothing yet that has dispensed away with a third of everything, you know, even
 
 [01:38:10] Caller 1 (Billy):  
-Correct, correct. But what I was saying is, he was saying that nuclear power plant has the power of a star, the generation of the fuel.
+Correct, correct. But what I was saying is, he was saying that nuclear power plant has the power of a star.
+
+[01:38:21] Art Bell:  
+It does?
+
+[01:38:21] Caller 1 (Billy):  
+The generation of the fuel.
 
 [01:38:22] Art Bell:  
-All right, that hold it right there, and we'll deal with that. He said a nuclear power plant has the power of a star. Now there is a lot of power in a nuclear power plant, but it doesn't compete with a star, does it, Andy?
+No, I- All right, that- Hold it right there, and we'll deal with that. He said a nuclear power plant has the power of a star. Now there is a lot of power in a nuclear power plant, but it doesn't compete with a star, does it, Andy?
 
 [01:38:36] Andrew Karam:  
 No, I think or I think that might be mixing two things up. Nuclear fusion is what powers the sun, but we can't really do that yet. We're still doing.
@@ -1601,13 +1619,16 @@ Really?
 And the laser enrichment is actually kind of clever scientifically. And but what they're doing effectively is just picking out, almost sorting it atom by atom to enrich the fuel instead of kind of the gross approach. What we're doing now is more like putting it through a series of sifters. So that's one of those things that they have shown that it does work. They're just trying to figure out how to make it work on an industrial level instead of on a laboratory scale.
 
 [02:09:51] Art Bell:  
-Interesting. All right, to California and Mike, you're on the air with Andy.
+Interesting. All right, to California and Mike, you're on the air with Andy. Hi.
 
-[02:09:55] Caller 14 (Mike):  
-Hi, Andy.
+[02:09:56] Caller 14 (Mike):  
+Andy?
 
 [02:09:57] Andrew Karam:  
-Hello,
+Hello.
+
+[02:09:57] Art Bell:  
+Yes.
 
 [02:09:57] Caller 14 (Mike):  
 Andy. Question for you, and I know it jumps into the political realm. But what about building a mega reactor in Yucca out there by ourself?
@@ -1616,7 +1637,13 @@ Andy. Question for you, and I know it jumps into the political realm. But what a
 He'll love that.
 
 [02:10:13] Caller 14 (Mike):  
-So that everything would be contained in one spot, and as technology moves forward, maybe we could recycle this, and it's all in one spot.
+So that everything would be contained in one spot, and-
+
+[02:10:16] Art Bell:  
+Thanks, buddy.
+
+[02:10:17] Caller 14 (Mike):  
+As technology moves forward, maybe we could recycle this, and it's all in one spot.
 
 [02:10:24] Andrew Karam:  
 That's one of those where I'm going to have to kind of dodge it a little bit by saying, technologically, it makes an awful lot of sense, but I'm not quite sure how it would fly politically. Or
@@ -2097,7 +2124,13 @@ it's understandable. But like I said, just because it's understandable doesn't m
 Well, I was having a difficult time understanding why they invited you over there. I'm clearer on it now. Let's see Arkansas, all the way to Arkansas. Dale, you're on the air. Hi.
 
 [02:41:07] Caller 23 (Dale):  
-Hi, Roswells, Art. Nice to have you back. You and I have done a lot of miles together. Are either of you two gentlemen familiar with Greg Palast, the investigative reporter's book called Vultures' Picnic?
+Hi, Roswells, Art. Nice to have you back. You and I have done a lot of miles together.
+
+[02:41:13] Art Bell:  
+Thank you.
+
+[02:41:14] Caller 23 (Dale):  
+Are either of you two gentlemen familiar with Greg Palast, the investigative reporter's book called Vultures' Picnic?
 
 [02:41:20] Andrew Karam:  
 No,

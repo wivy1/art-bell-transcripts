@@ -1026,7 +1026,13 @@ And I think I figured it out. Now, some time after that, my younger brother fell
 Interesting. Again, typical, you two?
 
 [01:14:23] Dave Oester:  
-Yes, it is. Yes, it shows very much a protective. You know, when an older lady passes on, she still is very concerned about her possessions, her home, her things until they're resolved.
+Yes, it is.
+
+[01:14:24] Sharon Gill:  
+Yes.
+
+[01:14:25] Dave Oester:  
+It shows very much a protective- You know, when an older lady passes on, she still is very concerned about her possessions, her home, her things until they're resolved.
 
 [01:14:38] Art Bell:  
 In other words, in the near afterlife, our concerns are very much like they were here.

@@ -410,7 +410,13 @@ And then in the third half hour, give the variation on it that my book expounds.
 Well, let's just go where we go, professor. So go ahead.
 
 [00:49:32] M. R. Franks:  
-When I got to when I graduated from college, I moved to New Orleans, and New Orleans is kind of a strange city. If you think Voodoo is something of the past, think again. The religion is alive today, as it was in the days of Marie Laveau, and I'm aware that there are at least seven Voodoo or witchcraft shops in the French Quarter, and I took an interest in studying this, not from a standpoint of being a member of this, but just because I was wondering if spells and Voodoo and hexes work, and I can assure you, they do. If you put your mind to it, you can kill someone with it. I don't advocate that.
+When I got to when I graduated from college, I moved to New Orleans, and New Orleans is kind of a strange city. If you think Voodoo is something of the past, think again. The religion is alive today,
+
+[00:49:47] Art Bell:  
+Oh, yes.
+
+[00:49:48] M. R. Franks:  
+as it was in the days of Marie Laveau, and I'm aware that there are at least seven Voodoo or witchcraft shops in the French Quarter, and I took an interest in studying this, not from a standpoint of being a member of this, but just because I was wondering if spells and Voodoo and hexes work, and I can assure you, they do. If you put your mind to it, you can kill someone with it. I don't advocate that.
 
 [00:50:20] Art Bell:  
 All right, and I have a question for you, professor.
@@ -665,7 +671,19 @@ Okay.
 Which has been around. The concept was proposed by Hugh Everett back in 1957 and David Deutsch, another leader in quantum physics at the Department of Astrophysics, Oxford, says, let me quote him, "I think it's safe to say that there is a very large, probably infinite number of these universes. Many of them are very different from ours, but some of them differ only in some minute detail, like the position of a book on a table, and are identical in every other respect." In other words, there is an infinity of universes postulated or assumed to exist in the parallel universe or multiple realities theory.
 
 [01:08:13] Art Bell:  
-You say the parallel universes can explain miracles and paranormal events, like ESP, mental telepathy, the cold. Well, let's just get there. How does it do this? If there's another universe, how does it explain some lady's ability in New Orleans to cast a spell that kills somebody?
+You say the parallel universes can explain miracles and paranormal events,
+
+[01:08:17] M. R. Franks:  
+Oh, absolutely.
+
+[01:08:19] Art Bell:  
+like ESP, mental telepathy, the occult.
+
+[01:08:21] M. R. Franks:  
+We're gonna get there. Absolutely.
+
+[01:08:22] Art Bell:  
+Well, let's just get there. How does it do this? If there's another universe, how does it explain some lady's ability in New Orleans to cast a spell that kills somebody?
 
 [01:08:34] M. R. Franks:  
 Oh, very, very easily. The difference. The classic parallel universes theory postulates that each of these universes is alive and moving and has people and things in it. What I'm proposing as a hypothesis is that each universe is static. Each universe is frozen, like an ice palace, like a frozen frame in a picture of a motion picture footage, and that these universes, which are static and unchanging, can then be put in an order. They can be arranged so that we would define as contiguous or next to each other two universes that differ by only one quantum transition, meaning that differ only in the most minute detail, like the position of one electron on one atom, makes it a different universe. But it's a static, unchanging universe, and then you can put these universes in a framework or order, much like colors on a color wheel, or words in a thesaurus, and that consciousness is the reality that moves from universe to universe at high speed, literally not millions of frames a second, but millions of billions of trillions of frames a second, at the rate of one frame per jiffy. A jiffy is a defined unit of time. It's very tiny. There are more jiffies in one second than there have been seconds since the beginning of the universe.

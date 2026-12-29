@@ -1157,7 +1157,13 @@ It's not killing you.
 No, it's not killing me, and I haven't had a serious opportunistic infection in a number of years. So obviously there's a big shift, and I think I represent that shift.
 
 [01:37:56] Art Bell:  
-Well, then maybe Albert's message was specifically for you. Maybe he was looking down a timeline and saw that you could live a productive life. Bingo. And so, hence the words.
+Well, then maybe Albert's message was specifically for you. Maybe he was looking down a timeline and saw that you could live a productive life.
+
+[01:38:06] Joel Rothschild:  
+Bingo.
+
+[01:38:06] Art Bell:  
+And so, hence the words.
 
 [01:38:08] Joel Rothschild:  
 You got it, and there you have it. It wasn't meant to be a book, and it wasn't meant for other people. These messages and these signals were really specific to me. In the way that it came into being into a book and to sharing this, is that things would happen with friends, like a hummingbird landing on me, and friends said you got to write this. Everybody said you got to write this. You got to write this. So of course this is very personal experience. It wasn't meant to be shared. It wasn't meant for a radio show or a television show.
@@ -2127,7 +2133,13 @@ Comparing them.
 Well, it's a very brave thing you've done. In my opinion, coming forward, very, very brave, and I don't know. I guess as Spock would say, all I can say to you is I hope you sell a lot of books. I hope a lot of people read them because those who have responded said they got a lot out of it. It really helped them, and as Spock would say, live long and prosper.
 
 [02:42:04] Joel Rothschild:  
-And if Spock Spock had one thing that I always wanted to have that I couldn't do with my book, the mind probe. Yeah. Nothing would be a greater gift than to be able to hook up that way, let other people simultaneously know these experiences are real. That's it. I wish I would have had it.
+And if Spock Spock had one thing that I always wanted to have that I couldn't do with my book, the Vulcan mind probe.
+
+[02:42:11] Art Bell:  
+Yeah.
+
+[02:42:12] Joel Rothschild:  
+Nothing would be a greater gift than to be able to hook up that way, let other people simultaneously know these experiences are real. That's it. I wish I would have had it.
 
 [02:42:21] Art Bell:  
 Good night, my friend.
@@ -2307,7 +2319,19 @@ Yeah, I was calling. You were talking about. Oh, this is Tyrone from St. Louis.
 Yes, sir. Home of the world champion.
 
 [02:56:41] Caller 20 (Tyrone):  
-Yes. Oh, definitely. Yes. And my buddy and I were definitely ecstatic about that.
+Yes.
+
+[02:56:42] Art Bell:  
+St. Louis Rams.
+
+[02:56:42] Caller 20 (Tyrone):  
+Oh, definitely.
+
+[02:56:43] Art Bell:  
+Yes.
+
+[02:56:43] Caller 20 (Tyrone):  
+And my buddy and I were definitely ecstatic about that.
 
 [02:56:47] Art Bell:  
 Yeah. My God, what a game!
@@ -2487,7 +2511,25 @@ Well, she was—well, no—
 I asked her about that, and
 
 [03:04:28] Caller 22:  
-Yeah, I listened to the program, but then a caller asked about you know a tribe in Africa or something that. Yes. And she said, "Well, you know, God touches them in in his own his own way." Well, all right, so then okay, but how do you draw from that that they're all going to hell? No, I'm not saying that they're all going to hell at all. They could very well be going to heaven. I she, to me, it sounded like she was implying that they had to believe in a God in God, and they would go to heaven. But you know, which God? It just sounded to me like her opinion was that God is only one God. God is God.
+Yeah, I listened to the program, but then a caller asked about you know a tribe in Africa or something that-
+
+[03:04:35] Art Bell:  
+Yes.
+
+[03:04:36] Caller 22:  
+And she said, "Well, you know, God touches them in in his own his own way."
+
+[03:04:42] Art Bell:  
+Well, all right, so then-
+
+[03:04:44] Caller 22:  
+Okay, but-
+
+[03:04:45] Art Bell:  
+How do you draw from that that they're all going to hell?
+
+[03:04:48] Caller 22:  
+No, I didn't- I'm not saying that they're all going to hell at all. They could very well be going to heaven. I she, to me, it sounded like she was implying that they had to believe in a God in God, and they would go to heaven. But you know, which God? It just sounded to me like her opinion was that God is only one God. God is God.
 
 [03:05:12] Art Bell:  
 Well, to me, a rose by any other name. In other words, a creator.

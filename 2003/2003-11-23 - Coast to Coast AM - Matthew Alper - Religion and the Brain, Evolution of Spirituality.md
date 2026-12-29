@@ -1507,10 +1507,10 @@ Mm-hmm.
 Okay, then here we go. First-time caller line. You are on the air with Matthew Alper. Hello.
 
 [02:12:41] Caller 7:  
-Yes, Mr. Alper, I would like your best explanation for the phenomenon of memes and or jokes. There is a lengthy Google explanation.
+Yes, Mr. Alper, I would like your best explanation for the phenomenon of memes and or jokes. There is a lengthy Google explanation, but-
 
 [02:12:54] Art Bell:  
-But wait a minute, how does that form that question? So we can all get it. The meaning of jokes in what context, with regard to what he says?
+Wait a minute, how does that- form that question so we can all get it. The meaning of jokes in what context, with regard to what he says?
 
 [02:13:03] Caller 7:  
 Well, the context of our brains generating words that other people across the country, around the world, simultaneously generate within their own brains. Like I could give an example. Oh. It would sound ludicrous, but I wouldn't be surprised to hear it tomorrow. But this phenomenon of communal jokes or thoughts or

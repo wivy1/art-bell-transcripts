@@ -265,13 +265,19 @@ No, I think from their perspective that there are other frequencies, other dimen
 All right, you have another report, I believe.
 
 [00:33:02] Lucy Pringle:  
-That's how I go along too. I believe there is this consciousness in everything. There are degrees and levels of intelligence, just as there are degrees and levels of other dimensions, if you like. And I think the greatest mathematicians have all agreed that it would be absolutely impossible for us to be the only intelligence. But what is that intelligence? And yet it's unquantifiable.
+That's how I go along too. I believe there is this consciousness in everything. There are degrees and levels of intelligence, just as there are degrees and levels of other dimensions, if you like. And I think the greatest mathematicians have all agreed that it would be absolutely impossible for us to be the only intelligence. But what is that intelligence?
 
 [00:33:28] Art Bell:  
+So some sort of-
+
+[00:33:28] Lucy Pringle:  
+And yet it's unquantifiable.
+
+[00:33:30] Art Bell:  
 Some sort of disincarnate intelligence, right?
 
-[00:33:32] Lucy Pringle:  
-If I would say it would be a disincarnate intelligence, it certainly isn't little green men that people like to put around. We've grown long beyond that. Just like to start with, the maths were primary school maths. Now they're university school maths. We've grown beyond that too, in our understanding. I think of this phenomenon and understanding of the energy that we're talking about energy or intelligence frequency consciousness whatever you like to call it.
+[00:33:30] Lucy Pringle:  
+Right, and when- It's an- I would say it would be a disincarnate intelligence, it certainly isn't little green men that people like to put around. We've grown long beyond that. Just like to start with, the maths were primary school maths. Now they're university school maths. We've grown beyond that too, in our understanding. I think of this phenomenon and understanding of the energy that we're talking about energy or intelligence frequency consciousness whatever you like to call it.
 
 [00:34:04] Art Bell:  
 All right.
@@ -555,10 +561,10 @@ The simple answer is that you can't travel backwards in time according to these 
 So then, from the very moment then that a time machine is invented, that would go into the future, then from that moment we could expect to get visitors
 
 [01:10:55] John Gribbin:  
-Exactly
+Exactly, and-
 
-[01:10:55] Art Bell:  
-From the past.
+[01:10:56] Art Bell:  
+From- from the past.
 
 [01:10:57] John Gribbin:  
 No, only from the future of the machine. The machine can't open up the past of the machine.
@@ -654,7 +660,7 @@ Or perhaps you would plop down in an alternative universe and you would land in 
 Yeah, well, you might land in one where our form of life is impossible, and so you drop dead. You know, I mean, it could be as drastic as that.
 
 [01:24:30] Art Bell:  
-Oh my! So, if somebody were to develop such an ability to transfer, how would we ever know if it worked?
+Hmm. My. So, if somebody were to develop such an ability to transfer, how would we ever know if it worked?
 
 [01:24:46] John Gribbin:  
 Well, that's a very, very big question. You only know if it works if you get something back. I mean, if somebody, you know, it's like H.G. Wells. I mean, H.G. Wells' story, The Time Machine, the character in there builds what he says is a time machine, and the story is told from the point of view of his guests. Although obviously his first person story is there, and at the end of the story he just disappears. Now you know the story is telling us that he's built a time machine and he's disappeared into the distant future, but we don't know. You know, people disappear. We don't know where they've gone. You've got to come back. That's the key to the whole thing.

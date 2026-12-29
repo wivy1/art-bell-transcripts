@@ -128,13 +128,13 @@ Sure, it's about Bin Laden.
 Yeah, Bin La- Okay, there you are. Bin Laden. Fine. Is it really reasonable to assume that because you're an American and because you're a reporter, that information would not be processed and, if necessary used?
 
 [00:18:39] David Ruppe:  
-Well, it depends. I mean, see, here's the thing. One of the exceptions that they have to that allows them to use communications by U.S. citizen overseas is if it's necessary for understanding or assessing the foreign intelligence, basically.
+Well, it depends. I mean, see, here's the thing. One of the exceptions that they have to that allows them to use communications by U.S. citizen overseas is if it's necessary for understanding or assessing the foreign intelligence, basically, is what that-
 
 [00:18:59] Art Bell:  
-Well, so so
+Well, so, so-
 
 [00:19:01] David Ruppe:  
-That's a you know that's a very loose term, and you know if they feel like you know they need this document, if they feel like they need my name to be included in the document because they have procedures for erasing you know my name if they just want to keep the document, you know it's a judgment call. If they feel that you know they needed to understand the intelligence, then they'll keep my name in, or you know they have the ability to do that.
+And so that's a you know that's a very loose term, and you know if they feel like you know they need this document, if they feel like they need my name to be included in the document because they have procedures for erasing you know my name if they just want to keep the document, you know it's a judgment call. If they feel that you know they needed to understand the intelligence, then they'll keep my name in, or you know they have the ability to do that.
 
 [00:19:25] Art Bell:  
 Wow!
@@ -329,10 +329,22 @@ Well, yeah, there have been allegations in the press, or critics of Echelon have
 Well, that's better than we get out here at Area 51. They don't admit that exists.
 
 [00:40:11] David Ruppe:  
-Well, so it comes down to trust.
+Right.
+
+[00:40:12] Art Bell:  
+Well-
+
+[00:40:12] David Ruppe:  
+So, so it comes down to trust.
 
 [00:40:13] Art Bell:  
-But again, if we determined that there was wrongdoing with respect to the contract for the Airbus, then why couldn't the British also use the raw data to look? Is what I was asking at our companies here in America, doing exactly the same thing. Boeing and McDonnell Douglas, and you know, another one.
+But again, if we determined that there was wrongdoing with respect to the contract for the Airbus,
+
+[00:40:22] David Ruppe:  
+Right.
+
+[00:40:23] Art Bell:  
+then why couldn't the British also use the raw data to look? Is what I was asking at our companies here in America, doing exactly the same thing. Boeing and McDonnell Douglas, and you know, in other words-
 
 [00:40:40] David Ruppe:  
 Oh yeah, well.
@@ -386,7 +398,19 @@ My.
 FBI, NSA.
 
 [00:44:15] Art Bell:  
-Mm-hmm. Well, gee, I can understand the FBI, perhaps, but the NSA, gosh, they aren't they a little like? Well, I guess their territory. The FBI is national, right? And the CIA is international, and the NSA is without borders. Is that right?
+Mm-hmm. Well, gee, I can understand the FBI,
+
+[00:44:21] David Ruppe:  
+Right.
+
+[00:44:21] Art Bell:  
+perhaps, but the NSA, gosh, they aren't they a little like? Well, I guess their territory. The FBI is national.
+
+[00:44:30] David Ruppe:  
+Right.
+
+[00:44:30] Art Bell:  
+And the CIA is international, and the NSA is without borders. Is that right?
 
 [00:44:37] David Ruppe:  
 Well, it's supposed to work exactly like an intelligence agency, you know, just like the CIA. It's not supposed to be spying on U.S. citizens, and they say that they don't do it.
@@ -716,7 +740,13 @@ Billions to one.
 But it's more than that because if you're just dealing with a short word, especially if it's a four, five letters, you're more likely by accident to find that. The question is why would you find so many words all related historically to the events surrounding the cross in one specific place? But some of the researchers have recently discovered that there's actually some tests they've run where they found a particular one that says Yeshua is my name, and it goes. They've extended the code even further and discovered an actual long sentence that they say statistically. And again, I'm not a mathematician, but several of the mathematicians and a site on the internet called Bible Code Digest have made mathematical statistical claims that are quite astonishing and in the unlikelihood that these things could happen by random chance.
 
 [01:14:16] Art Bell:  
-May I ask this, Grant? It's what everybody asks. Why would God? Why would God write a code to us? What is the point? The Bible seems very direct in every way and every instruction and lesson. So why would God write a code? What's point?
+May I ask this, Grant? It's what everybody asks. Why would God? Why would God write a code to us? What is the point? The Bible seems very direct
+
+[01:14:30] Grant Jeffrey:  
+Yes.
+
+[01:14:30] Art Bell:  
+in every way and every instruction and lesson. So why would God write a code? What's point?
 
 [01:14:37] Grant Jeffrey:  
 Well, I think if there if the Bible code phenomena is real, and obviously many ELSs will simply be accidental. But if we do determine that these particular ELSs are purposeful and cannot be accounted for by random chance, right? I think the reason would be that God knew that this generation would be perhaps the most skeptical scientifically minded generation in history. We would have computers.
@@ -1461,10 +1491,16 @@ Right. But the point is, as you yourself pointed out at the beginning, you can e
 But not 22 letters. Well, that that that is what is is astonishing.
 
 [02:19:03] Michael Heiser:  
-When you throw the 63 letters in there, you are using a rabbinic text. If you want to say that the rabbis divinely produced this code, I mean I don't like.
+When you throw the 63 letters in there, you are using a rabbinic text. If you want to say that the rabbis divinely produced this code, I mean I don't like that-
 
 [02:19:12] Art Bell:  
-All right, gentlemen, I have a I have an important question. I think if we took the Webster's dictionary or one of my books or your book, Mike, The Bible Code Myth, that'd be a really good one to take. And we went searching. We went. We went a searching for meaningful phrases.
+All right, gentlemen, I have a I have an important question. I think if we took the Webster's dictionary or one of my books or your book, Mike, The Bible Code Myth, that'd be a really good one to take. And we went a-searching.
+
+[02:19:30] Michael Heiser:  
+Thanks a lot, Art.
+
+[02:19:31] Art Bell:  
+We went- We went a-searching for meaningful phrases.
 
 [02:19:36] Michael Heiser:  
 You'd probably get the-

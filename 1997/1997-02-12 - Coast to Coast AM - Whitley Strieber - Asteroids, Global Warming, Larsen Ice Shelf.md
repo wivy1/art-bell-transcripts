@@ -1018,7 +1018,7 @@ Are you a born-again Christian, sir?
 I am now.
 
 [01:40:16] Art Bell:  
-I sense that.
+Uh-huh. I sense that.
 
 [01:40:18] Caller 3:  
 Okay, very, very strong, and the reason why is because now, well, this is going to take me a long time. I don't want to take up much time, but-
@@ -1363,7 +1363,13 @@ Well, it says the waters and the ocean.
 And isn't that going to cause a big tidal wave? And isn't that going to lift the caps off both poles?
 
 [02:11:04] Whitley Strieber:  
-Well, it would have to be pretty big. If- let me put it this way: if an asteroid a couple of miles across hit in the middle of, say, the Atlantic, it would create tidal waves that would inundate Kansas City, and would certainly-
+Well, it would have to be pretty big. If- let me put it this way: if an asteroid a couple of miles across hit in the middle of, say, the Atlantic,
+
+[02:11:19] Art Bell:  
+Oh, my.
+
+[02:11:19] Whitley Strieber:  
+It would create tidal waves that would inundate Kansas City, and would certainly-
 
 [02:11:26] Art Bell:  
 Did you say Kansas City?

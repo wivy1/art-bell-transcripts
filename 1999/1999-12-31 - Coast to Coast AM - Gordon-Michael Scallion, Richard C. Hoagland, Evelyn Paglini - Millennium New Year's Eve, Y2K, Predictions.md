@@ -332,7 +332,13 @@ It is.
 And you know.
 
 [00:41:23] Art Bell:  
-The Japanese tried it. I mean, some of the best have tried it. They can't do it. Yeah. No, we know that. That's true. You said you intrigued me to bend time. Toward what end? Why were they doing that?
+The Japanese tried it. I mean, some of the best have tried it. They can't do it.
+
+[00:41:27] Gordon-Michael Scallion:  
+Yeah.
+
+[00:41:27] Art Bell:  
+No, we know that. That's true. You said you intrigued me to bend time. Toward what end? Why were they doing that?
 
 [00:41:36] Gordon-Michael Scallion:  
 It was a time. It was a time of a spiritual high. Atlantis was being destroyed. The last time it was destroyed, it was destroyed because the plate that supported the last remaining island, and that island would have been perhaps the size of maybe twice the size of and and it was on kind of a shelf, and there was an upheaval in the earth that caused it to be a huge sinkhole.
@@ -473,7 +479,13 @@ But what does explain it is something that both you and I know as ham radio oper
 Are you rea- You're seeing it in New England?
 
 [01:04:52] Gordon-Michael Scallion:  
-Yeah, it's not a very big one, but I was listening earlier on two meters, and I can hear that. Everyone familiar with that sound, that Russian white noise sound. Sure. And I said, "Oh, there's an aurora someplace." So we had, you know, somewhere we had something in the solar wind, a flare, something happened. Maybe not a big one. This wasn't a very well-developed one, but the key thing is that the cause of this, and this ties into the to the pyramids in Egypt as well as well as Earth changes, is the sun. The sun is the crucial instrument for all of this. When we were when I was on your show in February, we were talking about sunspots, and one of the things that I had said on that show was that I read the exact quote from: "This year we will see numbers that might hit 300, 400, or 500, not 150 or 200 as we recently experienced." And as you know, we've been tracking sunspots for 400 years.
+Yeah, it's not a very big one, but I was listening earlier on two meters, and I can hear that. Everyone familiar with that sound, that Russian white noise sound.
+
+[01:05:03] Art Bell:  
+Sure.
+
+[01:05:04] Gordon-Michael Scallion:  
+And I said, "Oh, there's an aurora someplace." So we had, you know, somewhere we had something in the solar wind, a flare, something happened. Maybe not a big one. This wasn't a very well-developed one, but the key thing is that the cause of this, and this ties into the to the pyramids in Egypt as well as well as Earth changes, is the sun. The sun is the crucial instrument for all of this. When we were when I was on your show in February, we were talking about sunspots, and one of the things that I had said on that show was that I read the exact quote from: "This year we will see numbers that might hit 300, 400, or 500, not 150 or 200 as we recently experienced." And as you know, we've been tracking sunspots for 400 years.
 
 [01:06:02] Art Bell:  
 Yes.
@@ -497,7 +509,13 @@ And we're not yet; it's the peak.
 In other words, as the sun turns, we keep coming into it again and again. And it's about; it will happen again shortly. They're talking about the month of January. And we should get a real whopper. There's no question about it. But even at your latitude tonight, you're getting a slight aurora.
 
 [01:06:39] Gordon-Michael Scallion:  
-Yep. Wow. A very, very slight one. It's, it isn't the well pronounced multiple color bands, but the blues are there at least, so it's a, it's a- I would say it's a very, very small one.
+Yep.
+
+[01:06:39] Art Bell:  
+Wow.
+
+[01:06:40] Gordon-Michael Scallion:  
+A very, very slight one. It's, it isn't the well pronounced multiple color bands, but the blues are there at least, so it's a, it's a- I would say it's a very, very small one.
 
 [01:06:48] Art Bell:  
 Well, surprisingly, even shockingly, I don't know if you caught this story the other day, but the chief U.S. meteorological person and the chief in the United Kingdom both sent out an unprecedented joint joint statement saying climate change has now entered a rapid stage. It's changing rapidly, and that's amazing for them to say.
@@ -722,7 +740,13 @@ So I think we're going to see volcanoes coming alive, especially after the sprin
 So then, to some degree, Gordon, have you changed your mind? You had a very strong vision of a series of earthquakes around the Ring of Fire, and I recall you said that if we had a series which damn near completed, you about got it.
 
 [01:31:17] Gordon-Michael Scallion:  
-Yeah. We had to go. It had to be four of them. Four of them. Yeah. It was like a 12-part prediction.
+Yeah. We had to go. It had to be four of them.
+
+[01:31:20] Art Bell:  
+Four of them, yeah.
+
+[01:31:21] Gordon-Michael Scallion:  
+It was like a 12-part prediction.
 
 [01:31:23] Art Bell:  
 And people say, "well, you know, it never happened." Well, most of it happened actually.
@@ -1030,10 +1054,16 @@ Same here.
 And I understand that even that class is going to be discontinued.
 
 [02:03:15] Art Bell:  
-Ah, that's right. It's all done by fellow hams now. Yeah. So things are rapidly changing, and they're trying to do this to draw people back into ham radio. And I hope they do it because we need a technical base in this country. People who know how to do things beyond pulling out one black box and putting in another black box to fix what's wrong. That's not a real technician. Right.
+Ah, that's right. It's all done by fellow hams now.
+
+[02:03:19] Gordon-Michael Scallion:  
+Yeah.
+
+[02:03:20] Art Bell:  
+So things are rapidly changing, and they're trying to do this to draw people back into ham radio. And I hope they do it because we need a technical base in this country. People who know how to do things beyond pulling out one black box and putting in another black box to fix what's wrong. That's not a real technician.
 
 [02:03:39] Gordon-Michael Scallion:  
-Well, although any time there's a hurricane, a flood, a cyclone, a natural disaster of any type, you will find a ham there with his radio relaying messages. That's one of the you know I've been involved with the civil defense for 30 years, and that's one of the parts of ham radio that I always felt very good about. I felt that was a contribution that I could make. You know, so my station is here for our town if they need it.
+Right. Well, also, any time there's a hurricane, a flood, a cyclone, a natural disaster of any type, you will find a ham there with his radio relaying messages. That's one of the you know I've been involved with the civil defense for 30 years, and that's one of the parts of ham radio that I always felt very good about. I felt that was a contribution that I could make. You know, so my station is here for our town if they need it.
 
 [02:04:05] Art Bell:  
 That's right, as is mine. A lot of hams are of course standing by tonight. All right, we're going to break here, and when we come back, I'm going to open up the phone lines for Gordon-Michael Scallion. So if you have a question for our nation's premier intuitive, that's what we're going to do when we come back. Gordon-Michael Scallion here tonight.
@@ -3906,10 +3936,22 @@ Yeah.
 Will it really be Milli Vanilli this time?
 
 [04:21:58] Caller 28:  
-I believe it will be. Yeah. Well, they have an alien-enhanced voice.
+I believe it will be. Yeah.
+
+[04:22:00] Art Bell:  
+Well, then-
+
+[04:22:00] Caller 28:  
+They'll have an alien-enhanced voice.
 
 [04:22:02] Art Bell:  
-Goodbye. First-time caller line, you're on the air. Hello.
+Well, goodbye.
+
+[04:22:05] Caller 28:  
+All right.
+
+[04:22:05] Art Bell:  
+First-time caller line, you're on the air. Hello.
 
 [04:22:08] Caller 29:  
 Hi, Art Bell.
@@ -4518,7 +4560,13 @@ Oh man, don't let that buzzer sound.
 Mom, all I can say is it was good talking to you. I've been trying to get through for a million years.
 
 [04:35:36] Art Bell:  
-Well, now I'm going to really make you sick because that's the one that I played going into the last. It's called Working My Way Back to You by the Four Seasons. Oh! I even named it, and that's the one you blew.
+Well, now I'm going to really make you sick because that's the one that I played going into the last. It's called Working My Way Back to You by the Four Seasons. I mean-
+
+[04:35:46] Caller 33:  
+Oh!
+
+[04:35:46] Art Bell:  
+I even named it, and that's the one you blew.
 
 [04:35:49] Caller 33:  
 I know. Well, what can I say?
@@ -5661,7 +5709,7 @@ I have some news and a prediction.
 News, huh? Okay, what is the news?
 
 [05:08:10] Caller 44:  
-First news, I'm in Santa Maria, Texas, which is
+First news, I'm in Santa Maria, Texas, which is right by Brownsville.
 
 [05:08:15] Art Bell:  
 Ah, you're in what? Where? What town?
@@ -5919,7 +5967,19 @@ Yes.
 Did you know that Jimmy Webb wrote that?
 
 [05:22:13] Art Bell:  
-I think I did. Yes. Yeah. Very unusual for him, I think. It's a very unusual song. Yeah. All right.
+I think I did. Yes.
+
+[05:22:15] Caller 46 (Tom):  
+Yeah, it's very unusual for him, I think, but-
+
+[05:22:16] Art Bell:  
+It's a very unusual song.
+
+[05:22:19] Caller 46 (Tom):  
+Yeah.
+
+[05:22:20] Art Bell:  
+All right.
 
 [05:22:21] Caller 46 (Tom):  
 So yeah, hit me with your rhythm stick.

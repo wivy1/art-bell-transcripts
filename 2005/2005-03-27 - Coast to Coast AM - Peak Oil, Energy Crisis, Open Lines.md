@@ -621,7 +621,7 @@ Yeah. So you know, we could go on and on about this, but I hope I've been able t
 Thanks for the call, sir.
 
 [00:54:54] Caller 7 (Jim):  
-You're welcome.
+You're welcome. Thank you.
 
 [00:54:54] Art Bell:  
 And take care. This is a pretty interesting study, isn't it? And people are obviously being very honest, which I very much appreciate. I really do. This is some crisis we face, and it's coming real quick. Not the part where we actually run out of oil. The point that Kunstler was trying to make with the whole article was that you know all of these things that are going to start happening that are not so pretty are going to start happening soon, much before we run out of oil. It's when it gets to an unsustainable point for y'all. That's when we're going to run into real trouble. East of the Rockies, you're on the air. Hello.

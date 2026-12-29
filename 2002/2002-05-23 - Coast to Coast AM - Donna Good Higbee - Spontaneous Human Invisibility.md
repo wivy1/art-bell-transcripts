@@ -842,7 +842,13 @@ Gregg Braden, who's the author of, I've got it here, Awakening to Zero Point: Th
 The North Pole is migrating right now to the degree that if it continues, it will be in Russia.
 
 [01:23:00] Donna Good Higbee:  
-Oh, I see. Well, so we've got that going, and we've got this human resonance going. And what's interesting to me is the rising human resonance has been confirmed by NASA because their recent readings of the Earth from space show a rise in the frequency hum emitted by the planet. So even NASA is verifying that our frequency is going up. Okay, so there we've got that.
+Oh, I see. Well, so we've got that going.
+
+[01:23:03] Art Bell:  
+Oh.
+
+[01:23:03] Donna Good Higbee:  
+And we've got this Schumann resonance going. And what's interesting to me is the rising Schumann resonance has been confirmed by NASA because their recent readings of the Earth from space show a rise in the frequency hum emitted by the planet. So even NASA is verifying that our frequency is going up. Okay, so there we've got that.
 
 [01:23:27] Art Bell:  
 All right, hold it right there. We're at the top of the hour, Donna. Now she is so right on in so many ways. First of all, her information is dead on the money. I'm getting a little more than I bargained for here. This one very smart lady, and I've got a couple of words about the sun and the changing emissions from the sun and emails that I've been getting that I'll bring up after the break and we will continue with Donna Good Higbee. I'm Art Bell and this is Coast.
@@ -1841,7 +1847,13 @@ Anyway, go ahead.
 And there's one more thing that I would like to throw out because I heard this when I was driving home my car from work and it was George Noory who was the host where he had a guest that did mention that the Greys were soul eaters.
 
 [02:31:40] Art Bell:  
-All right. We'll leave it right there. So now I think we are to imagine that those who are having these problems have had at least some portion of their soul ingested by a Grey. Yikes! I prefer to follow your scenario, Donna. Yeah. With regard to vibrational level,
+All right. We'll leave it right there. So now I think we are to imagine that those who are having these problems have had at least some portion of their soul ingested by a Grey. Yikes! I prefer to follow your scenario, Donna.
+
+[02:31:59] Donna Good Higbee:  
+Yeah.
+
+[02:31:59] Art Bell:  
+With regard to vibrational level,
 
 [02:32:02] Donna Good Higbee:  
 I think that's what it is. I really do. I don't think there's anything missing. In fact, if anything, I've for those that I've thoroughly researched, I've found them more intelligent, more grounded, able to handle the world. Definitely not the

@@ -640,7 +640,13 @@ Exactly that. And the big question is: should you stop the good ones because the
 Well, right, right, you are, a professor with this chip that you're about to attach to your nervous system, what are the range of possibilities from the low side to the high side?
 
 [00:48:54] Kevin Warwick:  
-Well, movement is one thing we want to look at: remote control movement and studying the signals that go with moving fingers and the wrist and so on. Extra sensory input: we want to look at ultrasonic input directly onto the sensory side of my nervous system, which feeds directly into my brain and hence.
+Well, movement is one thing we want to look at: remote control movement and studying the signals that go with moving fingers and the wrist and so on.
+
+[00:49:04] Art Bell:  
+Uh-huh.
+
+[00:49:05] Kevin Warwick:  
+Extra sensory input: we want to look at ultrasonic input directly onto the sensory side of my nervous system, which feeds directly into my brain and hence.
 
 [00:49:17] Art Bell:  
 Ultrasonic input. What do you mean?

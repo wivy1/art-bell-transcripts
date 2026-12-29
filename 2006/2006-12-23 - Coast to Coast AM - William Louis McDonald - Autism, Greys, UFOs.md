@@ -350,13 +350,13 @@ By what percentage can you tell me?
 I don't have those numbers yet, but I'm starting to think that this may be connected to the Y chromosome studies that Bryan Sykes is doing, and we need to contact him and see if he can't correlate some of his data with some of the autism data that's coming out of the University of Washington at Seattle and out of Harvard University.
 
 [00:54:48] Art Bell:  
-That's a reasonable scenario, certainly. And also is the question of evolution or de-evolution. When a prime, but your conclusion, your conclusion, Bill, that it is due to modern media, modern electronics, why and how, and the
+That's a reasonable scenario, certainly. And also is the question of evolution or de-evolution. When a prime, but your conclusion, your conclusion, Bill, that it is due to modern media, modern electronics, why and how-
 
-[00:55:10] William Louis McDonald:  
-Industrial revolution as a whole.
+[00:55:00] William Louis McDonald:  
+And the Industrial revolution as a whole.
 
-[00:55:13] Art Bell:  
-How did you come to that conclusion? And again, it's only your opinion, right? It doesn't have scientific.
+[00:55:00] Art Bell:  
+And I- How did you come to that conclusion? And again, it's only your opinion, right? It doesn't have scientific.
 
 [00:55:18] William Louis McDonald:  
 It's my opinion, but I have, as a parent of an autistic child and an older boy who has, you know, of course the hyperactivity, the ADHD, ADD. What is the word I'm looking for? Diagnosis. I have you know tried to immerse myself in this as much as possible because as a parent I wanted to know why. What did I do to create this problem?

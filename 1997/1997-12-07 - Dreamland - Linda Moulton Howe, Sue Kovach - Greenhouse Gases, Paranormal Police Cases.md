@@ -1196,7 +1196,10 @@ Oh, sure.
 All right then.
 
 [01:26:27] Caller 5:  
-And I call it a little miracle. I mean, I've got one more. That's a big miracle.
+And I called it a little miracle. I mean, I've got one more.
+
+[01:26:30] Sue Kovach:  
+That's a big miracle.
 
 [01:26:31] Art Bell:  
 Yeah, that's a big one. Yeah. I think what I would like to do is, if you wouldn't mind, Sue, is there a way? Let's see if there's a way that people can contact you. How can that be done? Do you have an email address or web page or?
@@ -1562,10 +1565,10 @@ And what I'd like to say was that in 1960 I was living in Topeka, Kansas, and I 
 Yeah, we're almost out of time here. So the so then they obviously had other reports.
 
 [01:48:19] Caller 9 (Dave):  
-Yeah. Oh, yeah. And then when I went down there in the morning, the Air Force was down there with the blue books. This is 1960. That's right. And they collaborated my story with two high level. Mr. Coleman,
+Yeah. Oh, yeah. And then when I went down there in the morning, the Air Force was down there with the blue books. This is 1960. That's right. And they collaborated my story with two highway patrolmen.
 
-[01:48:31] Art Bell:  
-Sir, I'm sorry. I hate to do this to you, but we are utterly out of time. Sue, we are out of time. It has been a pleasure, and I am amazed.
+[01:48:30] Art Bell:  
+Many others. Sir, I'm sorry. I hate to do this to you, but we are utterly out of time. Sue, we are out of time. It has been a pleasure, and I am amazed.
 
 [01:48:41] Sue Kovach:  
 Well, thanks, Art. I really enjoyed it.

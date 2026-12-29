@@ -1319,10 +1319,16 @@ Yeah. Basically, I had the property on the Manastash.
 You had said it was her property.
 
 [00:50:31] Mel Waters:  
-It was her property, and it was basically she had leased it to me in perpetuity as part of our divorce settlement. I had helped her go through school.
+It was her property, and it was basically she had leased it to me in perpetuity as part of our divorce settlement. I had helped her go through school. And...
 
 [00:50:41] Art Bell:  
-All right, Mel, Mel, Mel. Yeah. Hold on. We're at the bottom of the hour. Oh, it just gets worse and worse. Hope she didn't do that to him. Oh man, we'll be right back.
+All right, Mel, Mel, Mel.
+
+[00:50:43] Mel Waters:  
+Yeah.
+
+[00:50:43] Art Bell:  
+Hold on. We're at the bottom of the hour. Oh, it just gets worse and worse. Hope she didn't do that to him. Oh man, we'll be right back.
 
 [00:51:07] Mel Waters:  
 I was without my belt buckle, and that really, you know.

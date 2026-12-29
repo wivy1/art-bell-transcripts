@@ -208,8 +208,14 @@ Well, I'm suspicious.
 [00:23:01] Caller 2 (Twit):  
 What?
 
-[00:23:01] Art Bell:  
-I think your name is Twit. Yeah. Now I'm double. I'm doubly suspicious.
+[00:23:02] Art Bell:  
+I think you're-
+
+[00:23:03] Caller 2 (Twit):  
+My name is Twit.
+
+[00:23:04] Art Bell:  
+Yeah. Now I'm double. I'm doubly suspicious.
 
 [00:23:08] Caller 2 (Twit):  
 Well, anyway, you're keeping me up a lot of nights when I should be in sound sleep.

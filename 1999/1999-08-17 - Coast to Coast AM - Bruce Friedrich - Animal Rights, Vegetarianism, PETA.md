@@ -1918,9 +1918,9 @@ You spent two hours.
 Sure. Now, certainly, McDonald's is not the only one, but McDonald's claims to care about the treatment of animals on their farms and in slaughterhouses, and McDonald's lies about this, both on the website-
 
 [01:56:23] Art Bell:  
-Well, I'm not so sure about that because their Quarter Pounders are better, their hamburgers are better tasting. They have some formula that they use, or- Bruce-
+Well, I'm not so sure about that because their Quarter Pounders are better, their hamburgers are better tasting. They have some formula that they use, or, Bruce, the way they treat animals?
 
-[01:56:32] Bruce Friedrich:  
+[01:56:34] Bruce Friedrich:  
 The way they treat animals is abominable.
 
 [01:56:36] Art Bell:  
@@ -2874,8 +2874,8 @@ I would encourage people. Well, you're the one who's talking about the leanest c
 [02:44:14] Caller 11 (Larry):  
 I didn't say the leanest cut. I said that the extra lean is 10% fat, and you can get meat that has all the fat trimmed off of it and has virtually no marbling in the meat whatsoever, which is what has become very popular today because of the Limousin cattle that they're raising out there that don't put on a lot of fat the way the Herefords do and the Angus do. Now, as far as
 
-[02:44:40] Art Bell:  
-Here's where- see, caller, here's where Bruce goes over the line, because even that kind of beef he would be just as opposed to as whatever he really thinks is over the line. He would be opposed to both.
+[02:44:39] Art Bell:  
+But see, but see, here's where- see, caller, here's where Bruce goes over the line, because even that kind of beef he would be just as opposed to as whatever he really thinks is over the line. He would be opposed to both.
 
 [02:44:54] Bruce Friedrich:  
 I would encourage people to read labels and read the medical literature. The only nutritionist whose program is covered by the insurance companies is Dr. Dean Ornish. He's helping people lose weight. He's helping people unclog their arteries, he's doing it with a low-fat vegetarian diet. He's one of two people who have ever done that. The other person also requires a low-fat vegetarian diet. You can certainly be an unhealthy vegetarian, and we don't advocate that. But it's much easier to be an unhealthy meat eater because no matter how much meat you eat, you're not going to get one gram of fiber. You're not going to get one gram of carbohydrates. Those are the things we need to keep our bodies in good working order. Even the leanest cuts of meat, calorie for calorie, and go check it out. Even the leanest cuts of meat, calorie for calorie, are roughly 30% fat and still laden.
@@ -3024,8 +3024,8 @@ But the problem here, Bruce, is that even in that impossible perfect world where
 [02:51:52] Bruce Friedrich:  
 That's true. Yeah, we wouldn't want people eating other human beings, we wouldn't want people eating animals.
 
-[02:51:58] Art Bell:  
-Okay,
+[02:51:57] Art Bell:  
+Well, I don't want 'em- Okay. All right.
 
 [02:51:58] Bruce Friedrich:  
 Animals are not a means to an end any more than other human beings are a means to an end.

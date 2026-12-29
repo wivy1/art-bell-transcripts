@@ -536,13 +536,25 @@ Well, John, I can tell you this: I know some pretty powerful people who I'm not 
 Yeah,
 
 [00:50:54] Art Bell:  
-Yeah. It gets stopped every time. That's true. I know that for a fact.
+Yeah. It gets stopped every time.
+
+[00:50:56] John Lear:  
+Absolutely.
+
+[00:50:56] Art Bell:  
+That's true. I know that for a fact.
 
 [00:50:58] John Lear:  
 Absolutely, it's not going to happen.
 
 [00:51:01] Art Bell:  
-So they can have all the conferences they want. It's not going to change anything. No. I you know. But again, you know, like Richard, who I don't always agree with, Dr. Greer, for example, his intentions are awfully good, awfully good. But I honestly have concerns that he'll ever get anywhere with it. I guess just the same way you do. Do you think that if and by the way, Dr. Greer was one of the ones I played the Lear test for.
+So they can have all the conferences they want. It's not going to change anything.
+
+[00:51:06] John Lear:  
+No.
+
+[00:51:06] Art Bell:  
+I, you know, I, but again, you know, like Richard, who I don't always agree with, Dr. Greer, for example, his intentions are awfully good, awfully good. But I honestly have concerns that he'll ever get anywhere with it. I guess just the same way you do. Do you think that if and by the way, Dr. Greer was one of the ones I played the Lear test for.
 
 [00:51:36] John Lear:  
 Oh.
@@ -914,7 +926,13 @@ Doesn't seem like science understands gravity all that well at all.
 Yeah, they have a hard time with it, and they also have a hard time that it's instantaneous. But the story I told you that many years ago that once the time that Bob came back from S-4 and he told me about a gigantic weapon that we had, a weapon that was so powerful that it could destroy a continent half the size of South America, and he said that a message was sent to the owners of the Gray, and we'd established they lived more than 1,000 light years away. The people who made the Grays, the message was sent to them: either you help us get rid of the Grays, or nobody's going to have her. Meaning, we'd blow ourselves up. And I said, "Well, now, what good is that going to do? Because you know, if they're over 1,000 light years away, it's going to be 2,000 light years before we get an answer." And he said, "No, no, they use a gravity phone. Gravity is instantaneous, and if you hook up a phone to it, you know, you can call hundreds of light years away instantaneously."
 
 [01:20:16] Art Bell:  
-That's a fascinating concept. Gravity is instantaneous. Yes. We know the speed of light, but gravity is instantaneous.
+That's a fascinating concept. Gravity is instantaneous.
+
+[01:20:20] John Lear:  
+Yes.
+
+[01:20:21] Art Bell:  
+We know the speed of light, but gravity is instantaneous.
 
 [01:20:25] John Lear:  
 We'd have no way to measure that. That's why we don't know how fast gravity goes propagates.

@@ -625,7 +625,7 @@ Innocently?
 No-
 
 [00:53:40] Courtney Brown:  
-Let me finish.
+Now let me finish, let me finish.
 
 [00:53:41] Art Bell:  
 No, no, let Whitley say something. Whitley, you take this one.
@@ -1764,10 +1764,10 @@ To do it again to some other victim, and you know I'm well aware of the fact tha
 Yes.
 
 [01:50:08] Whitley Strieber:  
-And so he needs- he really needs to come to his own defense in this case, I think very, very much that he does.
+And so he needs- he really needs to come to his own defense in this case, I think very, very much that he does. And, uh-
 
 [01:50:20] Art Bell:  
-And by the way, Whitley, I know you're really dragging tired. You're in the middle of a gigantic book tour.
+By the way, Whitley, I know you're really dragging tired. You're in the middle of a gigantic book tour.
 
 [01:50:26] Whitley Strieber:  
 Yes, I am.

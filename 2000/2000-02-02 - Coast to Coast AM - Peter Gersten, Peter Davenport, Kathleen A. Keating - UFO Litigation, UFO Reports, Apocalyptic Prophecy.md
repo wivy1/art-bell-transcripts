@@ -1312,7 +1312,13 @@ Years later, just recently, I wrote another book with Whitley Strieber called Th
 How does it feel? Isn't that a scary feeling?
 
 [01:19:51] Art Bell:  
-Yeah, it is. Yeah. Because I'm not, I'm not even a Catholic.
+Yeah, it is.
+
+[01:19:52] Kathleen A. Keating:  
+Yeah.
+
+[01:19:52] Art Bell:  
+Because I'm not, I'm not even a Catholic.
 
 [01:19:55] Kathleen A. Keating:  
 I don't think you have to be.
@@ -1881,7 +1887,13 @@ Seven years?
 And it's like pushing a peanut up Mount Everest.
 
 [01:50:56] Art Bell:  
-Hold on. Who knows? I, I understand. Hold on, Kathleen. We'll be right back. What we're going to do is open the lines when we get back. Kathleen Keating is my guest. I'm Art Bell, and this is a fairly scary Coast to Coast AM.
+Hold on.
+
+[01:50:56] Kathleen A. Keating:  
+Who knows?
+
+[01:50:57] Art Bell:  
+I, I understand. Hold on, Kathleen. We'll be right back. What we're going to do is open the lines when we get back. Kathleen Keating is my guest. I'm Art Bell, and this is a fairly scary Coast to Coast AM.
 
 [01:51:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

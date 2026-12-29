@@ -188,7 +188,13 @@ I think this is the case with any dissident. Once you leave your country, your e
 Well, that is true. That's a big price to pay, Emily. Have you come to terms with yourself that you are prepared to pay that price?
 
 [00:24:56] Emily Lau Wai-hing:  
-Well, I have said, you know, quite often that I do not choose, I do not want to be locked up. But neither will I shut up, because those who don't want to be locked up will say, okay, fine, I will change my tune or I will sing China's praise, and then I hope for the best. But I'm not going to do that. So if I continue to speak out, like talking to you now and then through you to the American people, there may be consequences. I know that. And if the consequence should come, then I mean I understand it. Not that I would like it, but I know that that may happen to me.
+Well, I have said, you know, quite often that I do not choose, I do not want to be locked up. But neither will I shut up, because those who don't want to be locked up will say, okay, fine, I will change my tune or I will sing China's praise, and then I hope for the best. But I'm not going to do that. So if I continue to speak out, like talking to you now and then through you to the American people,
+
+[00:25:21] Art Bell:  
+Yes.
+
+[00:25:21] Emily Lau Wai-hing:  
+there may be consequences. I know that. And if the consequence should come, then I mean I understand it. Not that I would like it, but I know that that may happen to me.
 
 [00:25:32] Art Bell:  
 All right. In Washington, right now, there is, as you know, much trouble with scandals involving money from your part of the world that was apparently given to the Clinton administration's re-election effort. That is going to make it even doubly or more difficult for the Clinton administration to have any voice at all about Hong Kong. Would you agree?

@@ -107,7 +107,13 @@ At least I could run it by you and see what you think about it. You have nanotec
 No, I don't. There is such a thing as nanotechnology.
 
 [00:17:52] Caller 2 (Dave):  
-When you had the guy on to talk about nanotechnology, he said one of the things, the first thing you could do would be to redevelop the table of elements and metals, and that's why the aluminum weighs more than normal aluminum because it was assembled different.
+When you had the guy on to talk about nanotechnology, he said one of the things, the first thing you could do would be to redevelop the table of elements and metals,
+
+[00:18:03] Art Bell:  
+Yeah.
+
+[00:18:03] Caller 2 (Dave):  
+And that's why the aluminum weighs more than normal aluminum because it was assembled different.
 
 [00:18:09] Art Bell:  
 Well, that may be. I mean, that's as good a guess as any right now until we get. But you know, we're at the stage now with the testing where we've got a very serious mystery on our hands.
