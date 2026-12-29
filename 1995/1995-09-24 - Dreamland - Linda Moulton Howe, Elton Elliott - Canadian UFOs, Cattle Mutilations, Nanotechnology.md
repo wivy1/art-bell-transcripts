@@ -377,7 +377,13 @@ Uh huh. Yes, indeed. All right. Thank you very much for the call. And again, bec
 One of, as you say, from bulk to get something smaller and functional, a machine. Nanotechnology starts at the bottom at the molecular level and builds up and builds up. Kind of like as it's sort of like nature.
 
 [00:27:40] Elton Elliott:  
-Exactly. Exactly. Nanotechnology may not be. We may not do it exactly the way that nature does it. But we know that molecular technology, which is really what this is, another term for it, molecular nanotechnology. We know that it works because nature already does it. That's a key factor, and that's one of the things that a lot of people miss when they first hear about this technology. So therefore, once you get accustomed to the notion of shall we say operating from a program, for instance, you can for instance you could take and let's talk about a house. All right. Our houses today are remarkably inefficient. I mean, they're nice caves. They protect us from the elements, but at tremendous cost. How about the notion of smart bricks? Okay, the notion of bricks pre-programmed, for instance, to in the summertime in the coolness of the evening to let the cool air in to open their pores, in the middle of the day when it's hot to close their pores. Wow. Period.
+Exactly. Exactly. Nanotechnology may not be. We may not do it exactly the way that nature does it. But we know that molecular technology, which is really what this is, another term for it, molecular nanotechnology. We know that it works because nature already does it. That's a key factor, and that's one of the things that a lot of people miss when they first hear about this technology. So therefore, once you get accustomed to the notion of shall we say operating from a program, for instance, you can for instance you could take and let's talk about a house. All right. Our houses today are remarkably inefficient. I mean, they're nice caves. They protect us from the elements, but at tremendous cost. How about the notion of smart bricks? Okay, the notion of bricks pre-programmed, for instance, to in the summertime in the coolness of the evening to let the cool air in to open their pores, in the middle of the day when it's hot to close their pores.
+
+[00:28:46] Art Bell:  
+Wow.
+
+[00:28:48] Elton Elliott:  
+Period.
 
 [00:28:49] Art Bell:  
 Wow, that's incredible. In other words, well, all right. Let me try to understand.
@@ -731,10 +737,16 @@ Yeah, absolutely. It. It. If you know, I mean, I. I don't know. I don't profess 
 I really like the way you explained it in the beginning. Mankind, for all these years, has been taking big things and, in effect, whittling them down to make functional, smaller machines that work. Big to small, nanotechnology is the exact reverse. You say small to big. You take the molecular level and you build to big. It's creation, and that's what that's. I guess what freaks me out. To me, it's it smells like, tastes like, looks like creation.
 
 [00:56:14] Elton Elliott:  
-Well, it one of the things, and if you talk about big things, one of the things that you could make with nanotechnology ultimately is is let's say a a what I would term a large worldlet, okay? Which would be say something the size of North America. You go out under the asteroid belt, whether the one between Mars and Jupiter, the one between Jupiter and Saturn, and take several of the asteroids and essentially with a lot of nano machines and create a worldlet something the size of North America. Make it mobile with capabilities of taking large magnetic bottles with certain types of mass and forcing it down, you might be able to create an artificial sun, and then you know, essentially, travel places. That's one of the things that one of the things that the human species has has a desire for travel, a desire for expansion, particularly when you go from a culture of death to a culture of life. Exactly. A lot of people.
+Well, it one of the things, and if you talk about big things, one of the things that you could make with nanotechnology ultimately is is let's say a a what I would term a large worldlet, okay? Which would be say something the size of North America. You go out under the asteroid belt, whether the one between Mars and Jupiter, the one between Jupiter and Saturn, and take several of the asteroids and essentially with a lot of nano machines and create a worldlet something the size of North America. Make it mobile with capabilities of taking large magnetic bottles with certain types of mass and forcing it down, you might be able to create an artificial sun, and then you know, essentially, travel places. That's one of the things that one of the things that the human species has has a desire for travel, a desire for expansion, particularly when you go from a culture of death to a culture of life.
 
-[00:57:24] Art Bell:  
-So, Elton, you said earlier, and maybe some late audience joined. Do you really believe this? This is the last generation of human beings as we know them now.
+[00:57:23] Art Bell:  
+Exactly.
+
+[00:57:24] Elton Elliott:  
+A lot of people, so-
+
+[00:57:25] Art Bell:  
+Elton, you said earlier, and maybe some late audience joined. Do you really believe this? This is the last generation of human beings as we know them now.
 
 [00:57:34] Elton Elliott:  
 Absolutely, absolutely, absolutely. The last generation of the last generation of human. The way I put it was the last generation that will be recognizably human.

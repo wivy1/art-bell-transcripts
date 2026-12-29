@@ -176,10 +176,10 @@ All right, once again, PsiTech's Major Ed Dames. Ed, welcome back.
 Thank you.
 
 [00:15:23] Art Bell:  
-Where were we? We were meandering about, and you were talking about some bolides, possible other things.
+Where were we?
 
-[00:15:33] Edward A. Dames:  
-You know, when we remote view, we don't make any preconceived. We have no preconceived notions or assumptions about what a target, a person, a place, a thing, an event may be, even though the reports will state unequivocally that that this was such and such or so and so, we as remote viewers, as professionals, to never go into a target or problem set with any preconceived notions about what something may be. Okay.
+[00:15:25] Edward A. Dames:  
+We were meandering about, and you were talking about some bolides, possible other things. You know, when we remote view, we don't make any preconceived. We have no preconceived notions or assumptions about what a target, a person, a place, a thing, an event may be, even though the reports will state unequivocally that that this was such and such or so and so, we as remote viewers, as professionals, to never go into a target or problem set with any preconceived notions about what something may be. Okay.
 
 [00:16:05] Art Bell:  
 Are you an NFL fan?

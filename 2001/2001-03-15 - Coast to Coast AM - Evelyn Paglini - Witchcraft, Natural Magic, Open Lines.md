@@ -1946,7 +1946,13 @@ If they instruct me to do so, absolutely, and several have.
 All right, all right. Here we go. First-time caller line. You're on the air with Evelyn Paglini. Hello.
 
 [02:08:12] Caller 13:  
-Hello. I'm from Northern Illinois, and let me kind of explain what I've been doing lately. Sure. Pardon me. I've been kind of researching local satanic cult. I am not satanic, or I've not practiced satanic or anything. I do have a couple of friends that were into it and such, which is how I was able to.
+Hello. I'm from Northern Illinois, and let me kind of explain what I've been doing lately.
+
+[02:08:21] Art Bell:  
+Sure.
+
+[02:08:22] Caller 13:  
+Pardon me. I've been kind of researching local satanic cult. I am not satanic, or I've not practiced satanic or anything. I do have a couple of friends that were into it and such, which is how I was able to.
 
 [02:08:39] Art Bell:  
 Why? Why were you researching it?
@@ -2639,7 +2645,13 @@ Okay, well, this is a Zen Man in Alaska, and Art, as you well know, there's a lo
 I know that, yes.
 
 [02:48:02] Caller 21 (Zen Man):  
-Yeah, and I've known a couple of alcoholics intimately, and they have both been, I guess, possessed. I mean, there's bad smells of rot in cars and buildings wherever they go, and it requires spiritual means to remove it. And I've recorded them rant and rave at times when they're drunk, and later I've heard demon sounds on the tape. And they've always been, you know, manipulatively psychic. They use their knowledge against you. Yes. And later, if you confront the person when they're not having an episode, they're very confused and they cry and they don't understand what you're talking about. And I was wondering, what's this connection between psychic ability and possession, and what's the connection between alcoholism and possession? And can you drive out the alcoholism in somebody that just doesn't want it?
+Yeah, and I've known a couple of alcoholics intimately, and they have both been, I guess, possessed. I mean, there's bad smells of rot in cars and buildings wherever they go, and it requires spiritual means to remove it. And I've recorded them rant and rave at times when they're drunk, and later I've heard demon sounds on the tape. And they've always been, you know, manipulatively psychic. They use their knowledge against you.
+
+[02:48:33] Evelyn Paglini:  
+Yes.
+
+[02:48:34] Caller 21 (Zen Man):  
+And later, if you confront the person when they're not having an episode, they're very confused and they cry and they don't understand what you're talking about. And I was wondering, what's this connection between psychic ability and possession, and what's the connection between alcoholism and possession? And can you drive out the alcoholism in somebody that just doesn't want it?
 
 [02:48:58] Evelyn Paglini:  
 You can, but it would take an awful long time, and it would take a lot of psychological interpretation with the person, as well as ritual and a personal nature.

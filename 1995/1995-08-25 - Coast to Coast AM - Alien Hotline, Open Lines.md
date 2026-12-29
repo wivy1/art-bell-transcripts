@@ -194,10 +194,16 @@ Take care. East of the Rockies, you're on the air. Good morning.
 Hi, Art. This is Tom calling on WOAI here in Columbus, Ohio.
 
 [00:26:26] Art Bell:  
-You're listening to WOAI from Columbus. All right.
+You're listening to WOAI from Columbus.
+
+[00:26:27] Caller 3 (Tom):  
+OAI, yes, I am.
+
+[00:26:29] Art Bell:  
+All right.
 
 [00:26:29] Caller 3 (Tom):  
-Yeah, I- yeah, I called you a couple months ago. I've been trying to get a station down here that'll pick your show up, and I am having one heck of a time trying to do this.
+Yeah, I, uh, I called you a couple months ago. I've been trying to get a station down here that'll pick your show up, and I am having one heck of a time trying to do this.
 
 [00:26:38] Art Bell:  
 Well, the thing to do is find a good news talk station in your area.
@@ -772,10 +778,10 @@ East of the Rockies, you're on the air. Hello. Hello there. Going once, twice, g
 Hi, Art. That guy was pretty good.
 
 [00:50:25] Art Bell:  
-Yeah, he wasn't bad,
+Yeah, he wasn't bad, huh?
 
 [00:50:26] Caller 10 (Tanya):  
-Huh? Yeah, humorist too. That's good. I'd like to ask you an important question, but first, I would like to comment on what you said about the young lady on the MCI commercial.
+Yeah, humorous too. That's good. I'd like to ask you an important question, but first, I would like to comment on what you said about the young lady on the MCI commercial.
 
 [00:50:38] Art Bell:  
 She's cute.
@@ -1622,10 +1628,10 @@ But what we would be doing as capitalists, and I guess we might do it, is in eff
 Absolutely not! In fact, the entire idea would depend on third world people earning first world wages. Because if they can't earn, they can't consume. If they can't consume, we can't produce.
 
 [01:14:58] Art Bell:  
-Well, they would make an increasingly better wage, certainly as time went on. But trust me when I tell you, they wouldn't start at the top of union scale. Oh,
+Well, they would make an increasingly better wage, certainly as time went on. But trust me when I tell you, they wouldn't start at the top of union scale. Believe me.
 
 [01:15:09] Caller 20 (Gary):  
-They certainly- they certainly wouldn't. I mean, like anything, organizing this would take time. But
+Oh, they, they certainly- well, they certainly wouldn't. I mean, like anything, organizing this would take time. But
 
 [01:15:16] Art Bell:  
 Would that, sir? Wait a minute.

@@ -270,8 +270,8 @@ Good evening.
 [00:30:02] Caller 7:  
 I'd like to tell you. I'm not going to pull any punches. I'm going to get this out quick. Jesus is the Antichrist. That's right. Wounded to death as with a sword, yet he did live. He was given powers to do wonders in the sight of men from the dragon, the serpent of old. That's right. The God of the Bible Himself is the Devil.
 
-[00:30:28] Art Bell:  
-Well, I'm not sure I buy that. But on the other hand, I don't know. How can you have the recognition of good without the understanding of evil? I don't think you can have it. Everything has to have an opposite. So, in some sense, I guess God was responsible for the creation of both, for our benefit, in a sense, a kind of a sense. First-time caller line, you're on the air.
+[00:30:27] Art Bell:  
+Is the Antichrist. Mm-hmm. Well, I'm not sure I buy that. But on the other hand, I don't know. How can you have the recognition of good without the understanding of evil? I don't think you can have it. Everything has to have an opposite. So, in some sense, I guess God was responsible for the creation of both, for our benefit, in a sense, a kind of a sense. First-time caller line, you're on the air.
 
 [00:31:08] Caller 8 (Shane):  
 Yes, Art. I'm Shane, a truck driver out of Phoenix.

@@ -764,10 +764,16 @@ Precisely so. With a few minor examples, precisely so. We must turn the same way
 I've got you. All right. I hope everybody sort of files that information away so that they stop sending those kind of emails to me. All right. So there you have it. You formed a company. You brought it out of the military. When was that?
 
 [00:50:31] Edward A. Dames:  
-1989, December 1989. 89.
+1989,
 
-[00:50:34] Art Bell:  
-That's right. Okay. And it's been in the private sector ever since. We'll tell you more about remote viewing as the night proceeds. But right after this happened, Ed, obviously, the whole world is looking for Osama bin Laden. The whole world wants to know a lot of things. So what have you done? What have you looked at?
+[00:50:32] Art Bell:  
+'89.
+
+[00:50:32] Edward A. Dames:  
+December 1989.
+
+[00:50:33] Art Bell:  
+'89. That's right. Okay. And it's been in the private sector ever since. We'll tell you more about remote viewing as the night proceeds. But right after this happened, Ed, obviously, the whole world is looking for Osama bin Laden. The whole world wants to know a lot of things. So what have you done? What have you looked at?
 
 [00:50:54] Edward A. Dames:  
 That was not my agenda. My immediate agenda, and I made a decision. I'm the director of the Technical Remote Viewing Institute, and I have individuals on teams of individuals who work for me, and I turned our capability onto the funding source. I wanted to know who funded and controlled that operation, where they were actually located, and that is what we set up about to do. It took us 24 hour- I'm sorry, it took us 36 hours to do that.
@@ -1817,7 +1823,7 @@ Well-
 Capitalizing on other people's grief and catastrophe? Uh-uh.
 
 [02:08:45] Caller 18:  
-Well, as far as you know, this is going to be such a scale of an attack that you're talking about. I guess that would be kind of pointless at this point.
+Well, as far as, you know, if this is going to be such a scale of an attack that you're talking about. I guess that would be kind of pointless at this point.
 
 [02:08:53] Art Bell:  
 What would be pointless?

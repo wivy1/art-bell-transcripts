@@ -681,7 +681,13 @@ And that Russian guy, I just saw a report on a guy who is taking aoric measureme
 Oh, I know that, but back then, of course, no aorton.
 
 [00:37:57] Dannion Brinkley:  
-Yeah, but I wouldn't have known what it was anyway. You know, there are a lot of records and you know mythology mythology about them, but I could see all these bodies. What I noticed most about me was I was blue and marked up with these lines all over me, but I didn't have one of these bodies. I did not have one of those swirling, beautiful energy that was going on. Even the plants had this, and I could see like the body would almost appear. The physical body was so much less dense, Art, when you looked at it from that point. And the energy bodies, that like there were two of them, there were eight different colors, but there was like two more bodies that we have in there, inside the physical body, and they were reacting. Her emotions and his emotions were reacting and creating these energy bodies. That even the plants were reacting to their emotion. Wow, that always just amazed me.
+Yeah, but I wouldn't have known what it was anyway. You know, there are a lot of records and you know mythology mythology about them, but I could see all these bodies. What I noticed most about me was I was blue and marked up with these lines all over me, but I didn't have one of these bodies. I did not have one of those swirling, beautiful energy that was going on. Even the plants had this, and I could see like the body would almost appear. The physical body was so much less dense, Art, when you looked at it from that point. And the energy bodies, that like there were two of them, there were eight different colors, but there was like two more bodies that we have in there, inside the physical body, and they were reacting. Her emotions and his emotions were reacting and creating these energy bodies. That even the plants were reacting to their emotion.
+
+[00:38:50] Art Bell:  
+Wow.
+
+[00:38:50] Dannion Brinkley:  
+That always just amazed me.
 
 [00:38:52] Art Bell:  
 No, that's really interesting
@@ -2127,7 +2133,13 @@ It's in front of me.
 See, for the public and in for me, that's how and why this story all works.
 
 [02:15:30] Dannion Brinkley:  
-Yeah, I'm still doing it, and I don't click. Yeah. And no matter what else is going on, but you brought into it in the third near-death experience. See, I was looking at these devices, these machines, because the advancement of computers and the advancement of computer technology, What happens with this aura producing machine, which is a magnificent, and these voice, this transcommunication that I've studied since 1992, watch them every day, and watch the development of it, and watch how you can trap it and get caught as. And I've seen some of the most amazing stuff in the world. And as this comes out, and the veil begins to lift, because when people can sit at home, and this is a program, you know, what I wanted to do with you, and if it's true, what shall we do? Was to create a program where people can take their tape recorders and to follow the procedures of the places and the equipment that's being made, and the people that you know out there in Art Not Land, you know, like me, they'll try it, and we'll. You can have. We'll get a call in to let people call in and send their tapes in and information, and then we can get them analyzed by all those people that you know, and then maybe that Art Bell creates that system that people can communicate between it, and we do an experiment. It worked with prayer, Art.
+Yeah, I'm still doing it, and I don't-
+
+[02:15:31] Art Bell:  
+Yeah.
+
+[02:15:32] Dannion Brinkley:  
+Click. And no matter what else is going on, but you brought into it in the third near-death experience. See, I was looking at these devices, these machines, because the advancement of computers and the advancement of computer technology, What happens with this aura producing machine, which is a magnificent, and these voice, this transcommunication that I've studied since 1992, watch them every day, and watch the development of it, and watch how you can trap it and get caught as. And I've seen some of the most amazing stuff in the world. And as this comes out, and the veil begins to lift, because when people can sit at home, and this is a program, you know, what I wanted to do with you, and if it's true, what shall we do? Was to create a program where people can take their tape recorders and to follow the procedures of the places and the equipment that's being made, and the people that you know out there in Art Not Land, you know, like me, they'll try it, and we'll. You can have. We'll get a call in to let people call in and send their tapes in and information, and then we can get them analyzed by all those people that you know, and then maybe that Art Bell creates that system that people can communicate between it, and we do an experiment. It worked with prayer, Art.
 
 [02:16:41] Art Bell:  
 I know.
@@ -3660,7 +3672,13 @@ You know, but death. You are a chosen spiritual being, even in that damn gas sta
 Oh, yeah.
 
 [03:41:50] Dannion Brinkley:  
-And you chose to come here. Listen, you chose to come here, and you were chosen to come here. Yeah. And what is the greatness about us is we endure the style of character of the spiritual beings that we are, as we enter this earth plane, our style is we can endure, and maybe we were supposed to be gold miners, but we some hellacious, powerful, mighty spiritual gold miners. And as we sit here tonight, suicide is out of the question. But no one is condemned for it. Only the best of the best even got here to start with. And what really goes wrong with us is we're not going to fail what we came here for. We're not going to fail that. But we have failed to find a system that we can recognize this in which we would call religions. And then we have to figure out what we want to do. You choose to come, and are chosen to come. And all my lectures and what I'm right about, and what this next book and hope everybody waits for this next book. It'll be done. It's the last of the light books, and it's explaining all this stuff, Art, and then you know just `dannion.com`. But we have to get our job done, and not judge anyone in suicide because that person just couldn't hack it, or whatever it was that against them they chose to leave. They don't get condemned for that, and we don't have to worry about that. We're punishing ourselves because we're staying. This is our job, and we will get it done. And the time is now.
+And you chose to come here. Listen, you chose to come here, and you were chosen to come here.
+
+[03:41:55] Caller 24 (Dave):  
+Yeah.
+
+[03:41:55] Dannion Brinkley:  
+And what is the greatness about us is we endure the style of character of the spiritual beings that we are, as we enter this earth plane, our style is we can endure, and maybe we were supposed to be gold miners, but we some hellacious, powerful, mighty spiritual gold miners. And as we sit here tonight, suicide is out of the question. But no one is condemned for it. Only the best of the best even got here to start with. And what really goes wrong with us is we're not going to fail what we came here for. We're not going to fail that. But we have failed to find a system that we can recognize this in which we would call religions. And then we have to figure out what we want to do. You choose to come, and are chosen to come. And all my lectures and what I'm right about, and what this next book and hope everybody waits for this next book. It'll be done. It's the last of the light books, and it's explaining all this stuff, Art, and then you know just `dannion.com`. But we have to get our job done, and not judge anyone in suicide because that person just couldn't hack it, or whatever it was that against them they chose to leave. They don't get condemned for that, and we don't have to worry about that. We're punishing ourselves because we're staying. This is our job, and we will get it done. And the time is now.
 
 [03:43:16] Art Bell:  
 All right, about the machines.

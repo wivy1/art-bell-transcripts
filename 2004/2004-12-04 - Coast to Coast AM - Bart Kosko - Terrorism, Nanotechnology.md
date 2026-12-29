@@ -1008,7 +1008,13 @@ One thing I think you could do is if you could take a virus and make it really n
 Airborne.
 
 [01:31:10] Bart Kosko:  
-Could be carried, yeah, airborne or carried by mosquitoes, for example. Sure. And since we work so much with viruses now, and gene replacement therapy, and a variety of other places, in theory, you could do that. It might be a lot like what happened when the Spanish conquistadors arrived, a handful of them, and millions of Native American Indians, and it was the viruses and bacteria that really wiped them out.
+Could be carried, yeah, airborne or carried by mosquitoes, for example.
+
+[01:31:13] Art Bell:  
+Sure.
+
+[01:31:13] Bart Kosko:  
+And since we work so much with viruses now, and gene replacement therapy, and a variety of other places, in theory, you could do that. It might be a lot like what happened when the Spanish conquistadors arrived, a handful of them, and millions of Native American Indians, and it was the viruses and bacteria that really wiped them out.
 
 [01:31:30] Art Bell:  
 Yes.

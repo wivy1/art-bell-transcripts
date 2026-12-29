@@ -107,7 +107,13 @@ Mm-hmm.
 And I can't say anything about him. It was a very short meeting. Didn't see much of Hugh Hefner, either. When I was working for him,
 
 [00:12:06] Art Bell:  
-Is that right? I was. I was. I saw the movie on Larry Flynt here recently, and I thought it was quite good, really.
+Is that right?
+
+[00:12:07] Robert Anton Wilson:  
+Uh, uh.
+
+[00:12:08] Art Bell:  
+I was. I was. I saw the movie on Larry Flynt here recently, and I thought it was quite good, really.
 
 [00:12:14] Robert Anton Wilson:  
 I thought it was an excellent movie, and I'm glad it got at least one Academy Award. It got a couple of nominations. I think he's. I think he's the great hero of free speech. He managed to offend everybody, including me. I think that's a marvelous achievement to offend so many people and to get upheld by the Supreme Court.

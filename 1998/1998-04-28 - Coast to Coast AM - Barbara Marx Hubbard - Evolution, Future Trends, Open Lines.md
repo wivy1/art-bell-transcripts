@@ -170,10 +170,28 @@ Yep.
 We haven't had the leadership we need.
 
 [00:13:44] Art Bell:  
-We have. That's what I believe. That's right. We haven't had a goal. Oh. When Kennedy said it, said we're going to go to the moon, then we had a goal and we all pushed toward it, and by God, we did it. But I frequently wonder. A lot of conspiratorialists, Barbara, wonder, and I sometimes wonder with them. We did go to the moon, and I wonder if there's something that we know about the moon or Mars, or space travel in general, that is preventing us from continuing something we as common folk don't know about.
+We haven't-
+
+[00:13:44] Barbara Marx Hubbard:  
+That's what I believe.
+
+[00:13:45] Art Bell:  
+That's right. We haven't had a goal.
+
+[00:13:47] Barbara Marx Hubbard:  
+No.
+
+[00:13:47] Art Bell:  
+When Kennedy said it, said we're going to go to the moon, then we had a goal and we all pushed toward it, and by God, we did it. But I frequently wonder. A lot of conspiratorialists, Barbara, wonder, and I sometimes wonder with them. We did go to the moon, and I wonder if there's something that we know about the moon or Mars, or space travel in general, that is preventing us from continuing something we as common folk don't know about.
 
 [00:14:21] Barbara Marx Hubbard:  
-Well, I've heard a lot of rumors. I've heard rumors that there, you know, UFOs have been actually that you know extraterrestrials have been seen and examined. And I have many friends who believe that. I don't know, and it isn't a train of thought that I follow. I don't say it's true or not true because I actually don't know it. But I do know that there are many signs that we're still a very immature species. That's right. I agree with you. I don't know if we're going to make it, but I have along with the space program. You see, the environmental movement.
+Well, I've heard a lot of rumors. I've heard rumors that there, you know, UFOs have been actually that you know extraterrestrials have been seen and examined. And I have many friends who believe that. I don't know, and it isn't a train of thought that I follow. I don't say it's true or not true because I actually don't know it. But I do know that there are many signs that we're still a very immature species.
+
+[00:14:51] Art Bell:  
+That's right.
+
+[00:14:51] Barbara Marx Hubbard:  
+I agree with you. I don't know if we're going to make it, but I have along with the space program. You see, the environmental movement.
 
 [00:15:02] Art Bell:  
 Okay, we didn't talk about that. Boy, can I talk about that. The environmental movement certainly has awakened, but industry and governments are proceeding in the exact opposite direction. We have pieces of the Antarctic ice cap breaking off. Larsen B shelf is breaking up, unstable now, and expected to totally dump into the water.
@@ -1496,10 +1514,10 @@ These similarities in what he described would occur and what have what has just 
 It certainly seems like it. It never ceases to make the hair stand up on my arms when he would tell me something and then a few days later that it would actually happen.
 
 [01:51:33] Art Bell:  
-I do you think he is? If you make your best guess, do you suppose that he is? He is years escaped, or no?
+I- Do you think he is- If you make your best guess, do you suppose that he is- he has escaped, or that-
 
 [01:51:46] Caller 11 (Joe):  
-I think he has been either captured or unfortunately, I think he maybe has been killed. I know, or I feel that as close as he had gotten to my family, that he would have given us some information, just to say that he was safe, just to say that he wasn't going to be, as he called it, endangering us any longer. And if Martin, if you're out there, please contact somebody. Let me know. But I don't think he is, and that's why I've faxed you several times because he and I had talked in the last few weeks before he disappeared entirely about trying to write out a lot of his information and get it out into the public because he was starting to feel that he wasn't safe any longer and that he was endangering me and my family. And I told him I believe that, and I still believe that the only route to safety open to him was absolutely going public with everything he knew. And I'm afraid that might have been what caused these problems with him, his disappearance.
+No. I think he has been either captured or unfortunately, I think he maybe has been killed. I know, or I feel that as close as he had gotten to my family, that he would have given us some information, just to say that he was safe, just to say that he wasn't going to be, as he called it, endangering us any longer. And if Martin, if you're out there, please contact somebody. Let me know. But I don't think he is, and that's why I've faxed you several times because he and I had talked in the last few weeks before he disappeared entirely about trying to write out a lot of his information and get it out into the public because he was starting to feel that he wasn't safe any longer and that he was endangering me and my family. And I told him I believe that, and I still believe that the only route to safety open to him was absolutely going public with everything he knew. And I'm afraid that might have been what caused these problems with him, his disappearance.
 
 [01:53:02] Art Bell:  
 Anything else you want to get on the air?
@@ -1667,7 +1685,13 @@ And there are a lot of military vehicles, big semi trucks, and a lot of Humvee s
 What do you think's going on?
 
 [01:59:27] Caller 14 (Sam):  
-Well, none of them have any markings of any sort. That's the one thing I found real fishy about them. This last time, just this last week, I was over there, and this last Monday, oh yeah, just this following last Monday, I came across a good sized convoy in my return trip over this my friend's another convoy with a bunch of looked like armor personnel carriers on these big semis, and just today, coming out of Tacoma, Washington, I ran into another big convoy with no markings on it, and it was all field trucks.
+Well, none of them have any markings of any sort. That's the one thing I found real fishy about them. This last time, just this last week, I was over there, and this last Monday, oh yeah, just this following last Monday-
+
+[01:59:44] Art Bell:  
+Mm-hmm.
+
+[01:59:45] Caller 14 (Sam):  
+I came across a good sized convoy in my return trip over this my friend's another convoy with a bunch of looked like armor personnel carriers on these big semis, and just today, coming out of Tacoma, Washington, I ran into another big convoy with no markings on it, and it was all field trucks.
 
 [02:00:10] Art Bell:  
 What do you imagine that this all this military hardware moving about is for?

@@ -47,7 +47,13 @@ Well, let's do that. In other words, you said you wrote a paper describing a hid
 I titled my paper Terra, T E R R A, one of the old words for Mother Earth, Terra, the hidden history of planet Earth, and what I did was I simply took the documents from, for example, and I'm not picking on one religion, but for example, I took documents that were a matter of public record. They could be found in university stacks and libraries, and I examined what the original document said about that particular religion. And I found that what was being told to the public and what was being done in the back room, so to speak, were not the same thing. And I found, for example, every time that I examined one religion, not only was there an image that they were trying to portray and an underground reality designed to, you know, keep themselves in power, but I found that every religion seemed to be preceded by another religion. In other words, the roots of Christianity were found in an earlier religion. Yes, the roots of the Egyptian religions were found even earlier, and so I found myself having, because of my own desire, my own at this point passion, and having been branded a renegade with outrageous and blasphemous intent. And I have to actually at this point thank my professor for having done that because it was an inspiration or who knows what. But the impetus was that I was bound and determined to find the world's oldest religion, and so I had to take ancient languages. I had to learn how to read hieroglyphs, cuneiforms, and in fact, I found that the key to unlocking these mysteries was linguistics. So, in studying one religion, finding it's preceded by another one, I ultimately was brought to what I would suggest, and I say suggest because I believe there's even and a religion older than the one that I have uncovered. I have come to a place where I believe there is at least a common starting point for most of the religions on the planet. Now, that was my original intent. That was my passion in the university. However, I now find myself 30 years later, having pursued the world's oldest religion, having, to at least my satisfaction, having a relatively good foundation that I can, you know, establish my work with. I find myself suddenly caught up in phenomena like Hale-Bopp, the crop circles, and all the present-day phenomena from the Phoenix Lights, the phenomena that we had here just a week ago. The it's just amazing to me, and perhaps I shouldn't be surprised that the world's oldest religion, again, these are my terms, this is my description of the research we had done. The world's oldest religion was explaining the comet Hale-Bopp, crop circles, and the phenomena of today.
 
 [00:13:35] Art Bell:  
-All right. Well, let's take some of it on. Let me read this to you. On Robert's last appearance on your show, he was suggesting that comet Hale-Bopp may be the Blue Star Kachina and the Great White Comet combined. I believe he's correct. Hale-Bopp now has two tails. That's true. One white, one blue. That's correct. That's absolutely correct. So they would like to ask you if that reinforces what you thought.
+All right. Well, let's take some of it on. Let me read this to you. On Robert's last appearance on your show, he was suggesting that comet Hale-Bopp may be the Blue Star Kachina and the Great White Comet combined. I believe he's correct. Hale-Bopp now has two tails. That's true. One white, one blue.
+
+[00:13:55] Robert Morning Sky:  
+That's correct.
+
+[00:13:56] Art Bell:  
+That's absolutely correct. So they would like to ask you if that reinforces what you thought.
 
 [00:14:04] Robert Morning Sky:  
 Absolutely, because I have to tell you I was very fortunate. Just a couple of weeks ago, I was in Zurich, Switzerland. It's the only appearance I have made in over a year and a half since an accident that I had, but in Zurich I spoke to some astronomers and some individuals who are researchers in Europe, and there they were most interested in the Hopi prophecies, Native American stories, et cetera. And I presented a paper specifically for the Zurich conference. I had never released it in the states. I'm actually going to release it based on your program this evening here in the United States.
@@ -167,13 +173,19 @@ I know how, I know how that goes.
 Oh yeah.
 
 [00:30:05] Art Bell:  
-All right now listen, here we have this comet, this Kachina, this blue star, this whatever you know. Let's not play with names. Let's just talk about it. It has a blue tail and a white tail. What what would that imply to you? Nangasu, is that correct? Nangasu
+All right now listen, here we have this comet, this Kachina, this blue star, this whatever you know. Let's not play with names. Let's just talk about it. It has a blue tail and a white tail. What what would that imply to you? Nangasu, is that correct?
 
 [00:30:28] Robert Morning Sky:  
-Who?
+Nangasohu.
 
 [00:30:29] Art Bell:  
-Nangasu who? Thank you. Nangasu who? What would that imply if it has both a blue and white tail in the timeline of prophecy?
+Nangasohu. Thank you.
+
+[00:30:30] Robert Morning Sky:  
+Nangasohu, yes.
+
+[00:30:31] Art Bell:  
+What would that imply if it has both a blue and white tail in the timeline of prophecy?
 
 [00:30:39] Robert Morning Sky:  
 Okay.
@@ -290,7 +302,13 @@ It's going to fulfill one of the steps in the prophecy, absolutely. And so, you 
 No, I know that. Listen, Aaron just sent a fax, and it says it better than I've said it. Certainly, Art and Robert, Dr. Hale, is correct. The comet is just that. It's a comet. There's nothing magical about this ball of ice and dirt whatsoever. It's special in that it is a fantastic phenomenon, and is a reference point in time for predictions made long ago. Ancient prophets could have referenced this point in time with a supernova, a volcano, or a flock of purple geese, Hale-Bopp simply was the most prominent and unique. It should be not it should not be trivialized from either standpoint, science or spiritual, though the latter has yet to prove itself. Does that say it well?
 
 [00:46:03] Robert Morning Sky:  
-Oh, absolutely. I'm just that that's extremely well worded. I think it was Aaron. Yes. Thank you very much. That's exactly right. It doesn't matter what the signpost is made of. You know, it's just wood or just steel, etc. He's absolutely correct. What is important is that it is a signpost, and apparently, at least from the work that we have done, apparently the signpost has been seen before, and the prophecies are simply warnings from a very distant past, telling us: Look, when you encounter just this comet, it is a sign that you're going to see the next comet, et cetera, et cetera. So that that was remarkably well done.
+Oh, absolutely. I'm just that that's extremely well worded. I think it was Aaron.
+
+[00:46:08] Art Bell:  
+Yes.
+
+[00:46:08] Robert Morning Sky:  
+Thank you very much. That's exactly right. It doesn't matter what the signpost is made of. You know, it's just wood or just steel, etc. He's absolutely correct. What is important is that it is a signpost, and apparently, at least from the work that we have done, apparently the signpost has been seen before, and the prophecies are simply warnings from a very distant past, telling us: Look, when you encounter just this comet, it is a sign that you're going to see the next comet, et cetera, et cetera. So that that was remarkably well done.
 
 [00:46:44] Art Bell:  
 Yes, you remember that TV show called Twilight Zone? That signpost up ahead.
@@ -554,7 +572,13 @@ But you're absolutely right, and it is just astounding to me. And again, and I'm
 Well, I am honored.
 
 [01:19:59] Robert Morning Sky:  
-One must be cautious with what you're presented. That's right. And the crop circle phenomena, I think, are the key to what you are asking. What are we going to do when we are about to meet our makers? When we are about to meet extraterrestrials?
+One must be cautious with what you're presented.
+
+[01:20:02] Art Bell:  
+That's right.
+
+[01:20:03] Robert Morning Sky:  
+And the crop circle phenomena, I think, are the key to what you are asking. What are we going to do when we are about to meet our makers? When we are about to meet extraterrestrials?
 
 [01:20:13] Art Bell:  
 Hold tight on that point. We'll be right back. This, ladies and gentlemen, is CBC, the Independent CBC Radio Network. I'm Art Bell. Don't touch that dial. We'll be right back with your questions for Robert Morning Sky.
@@ -752,7 +776,13 @@ Right.
 That's coast to coast.
 
 [01:37:38] Caller 2:  
-Okay. Well, Art, Greta has been. We've been viewing. My son, his friends, my uncle, have been viewing Hale-Bopp tonight. We have spectacular view. We are. Yes. Oh, I'm sorry. We, I, we actually saw Hale-Bopp, and we saw a piece of it come off and angle down to the right, down into the sun.
+Okay. Well, Art, Greta has been. We've been viewing. My son, his friends, my uncle, have been viewing Hale-Bopp tonight. We have spectacular view. We, Art?
+
+[01:37:54] Art Bell:  
+Yes.
+
+[01:37:55] Caller 2:  
+Oh, I'm sorry. We, I, we actually saw Hale-Bopp, and we saw a piece of it come off and angle down to the right, down into the sun.
 
 [01:38:06] Art Bell:  
 Oh.
@@ -875,7 +905,13 @@ I see.
 And then the second Buffalo Camp was born May, and I'm sorry, the actual in May of '95, just prior to the announcement of the Hale-Bopp comet. So September, I believe. Yes, I'm sure it was '
 
 [01:44:28] Caller 4 (Mal):  
-95\. Because I want to relate it to crop circles, you see. Yes. And I thank you for giving that because I follow the crop circles. I lived in Europe until last summer, and the crop circles have expanded, and the signs have become more complex. My question is, have some of the more recent crop circle signs have any of them related, instead of mathematics, to any Hopi symbols?
+95\. Because I want to relate it to crop circles, you see.
+
+[01:44:32] Robert Morning Sky:  
+Yes.
+
+[01:44:32] Caller 4 (Mal):  
+And I thank you for giving that because I follow the crop circles. I lived in Europe until last summer, and the crop circles have expanded, and the signs have become more complex. My question is, have some of the more recent crop circle signs have any of them related, instead of mathematics, to any Hopi symbols?
 
 [01:44:52] Art Bell:  
 Alright.
@@ -1250,7 +1286,13 @@ I am only just familiar with. I will tell you that I have deliberately tried to 
 I know. Did you see any of these?
 
 [02:13:39] Robert Morning Sky:  
-We saw a video, and I got to tell you the explanation that the National Guard and the sheriffs are saying about flares. I know. I'm sorry, folks. I have seen military operations. I have seen flares at work. These were not flares.
+We saw a video, and I got to tell you the explanation that the National Guard and the sheriffs are saying about flares.
+
+[02:13:47] Art Bell:  
+I know.
+
+[02:13:47] Robert Morning Sky:  
+I'm sorry, folks. I have seen military operations. I have seen flares at work. These were not flares.
 
 [02:13:55] Art Bell:  
 Well, I think flares are the rough. You know, when you're down in Florida, it's swamp gas. When you're in the desert, it's got to be flares.

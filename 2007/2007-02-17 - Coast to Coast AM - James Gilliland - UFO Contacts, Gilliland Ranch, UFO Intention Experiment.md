@@ -676,7 +676,13 @@ So they like that better than the UFOs. UFOs are old hat to them.
 Exactly. You know, they're really more into the paranormal photos and the other things that
 
 [01:07:12] Art Bell:  
-The Mexicans have had so many sightings. The Mexicans have had collisions with their commercial aircraft. It's amazing what's happened in Mexico, and so it's no surprise that that's kind of their attitude, James.
+The Mexicans have had so many sightings. The Mexicans have had collisions with their commercial aircraft.
+
+[01:07:17] James Gilliland:  
+Uh-huh.
+
+[01:07:17] Art Bell:  
+It's amazing what's happened in Mexico, and so it's no surprise that that's kind of their attitude, James.
 
 [01:07:25] James Gilliland:  
 Oh yeah.

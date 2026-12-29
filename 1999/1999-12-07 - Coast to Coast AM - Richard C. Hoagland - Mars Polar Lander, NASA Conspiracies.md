@@ -164,7 +164,13 @@ High-powered information.
 That's right. It's even more critical when you're dealing with something that far away.
 
 [00:11:52] Richard C. Hoagland:  
-Now, in this case, the beam on the antenna on this Polar Lander is supposed to be about five degrees wide, which is pretty wide. And they call it not a high-gain antenna; They called it a medium gain antenna. Anyway, these spacecraft in the primitive good old days, when we didn't know what we were doing, carried two sets of antennas and two different radio systems that could be switched, you know, back and forth, so that you had backups and redundancy, and you could cross switch from transmitter B to antenna A and et cetera, et cetera. Sure. So you had lots of no single point failure.
+Now, in this case, the beam on the antenna on this Polar Lander is supposed to be about five degrees wide, which is pretty wide. And they call it not a high-gain antenna; They called it a medium gain antenna. Anyway, these spacecraft in the primitive good old days, when we didn't know what we were doing, carried two sets of antennas and two different radio systems that could be switched, you know, back and forth, so that you had backups and redundancy, and you could cross switch from transmitter B to antenna A and et cetera, et cetera.
+
+[00:12:20] Art Bell:  
+Sure.
+
+[00:12:20] Richard C. Hoagland:  
+So you had lots of no single point failure.
 
 [00:12:23] Art Bell:  
 Sure.
@@ -1397,7 +1403,19 @@ You know, you really are summarizing the last four hours very appropriately.
 You really are. You're almost saying exactly some some just very disturbing things. Things that I've heard on our Bell show. I've heard you guys talking about it a lot, and it's just all starting to tie together. This new world order.
 
 [01:46:59] Richard C. Hoagland:  
-The good news is that we have a forensic tool, which I've been talking about since '96. We've now got independent studies that demonstrate overwhelmingly it's real. I'm calling it our ritual fingerprint tool, and whenever you see a crime, the first thing that the cops or the FBI or whatever agency is in charge of investigating looks for is a modus operandi, a kind of a pattern of behavior. Sure. And when they see that pattern attached to a particular event, they say, "Oh, it's probable that so and so did it." We now have this extraordinary tool, and you don't have to believe what these guys believe to apply the tool.
+The good news is that we have a forensic tool, which I've been talking about since '96. We've now got independent studies that demonstrate overwhelmingly it's real. I'm calling it our ritual fingerprint tool, and whenever you see a crime, the first thing that the cops or the FBI or whatever agency is in charge of investigating looks for is a modus operandi,
+
+[01:47:24] Art Bell:  
+Sure.
+
+[01:47:24] Richard C. Hoagland:  
+a kind of a pattern of behavior.
+
+[01:47:26] Art Bell:  
+Sure.
+
+[01:47:26] Richard C. Hoagland:  
+And when they see that pattern attached to a particular event, they say, "Oh, it's probable that so and so did it." We now have this extraordinary tool, and you don't have to believe what these guys believe to apply the tool.
 
 [01:47:41] Caller 1:  
 Well,

@@ -2231,7 +2231,7 @@ Yeah, they got chemotherapy coming. Oh God, they're going to have a hard time. I
 No, it's true.
 
 [02:50:26] David Adair:  
-God, I ain't hearing that.
+God, I hate hearing that.
 
 [02:50:30] Art Bell:  
 Now you know. I'm not Mel Gibson, and I don't believe every conspiracy theory comes along. And I'm not saying this is one, but I'm saying the odds against that.

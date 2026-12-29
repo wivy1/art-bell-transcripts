@@ -1115,7 +1115,7 @@ Okay. I have one favor to ask. My wife is sitting here. After I get off the phon
 You want to hear that?
 
 [02:13:14] Caller 5 (Kevin):  
-Oh yeah, I want her to hear that. It's just an eerie feeling or eerie sound. She thinks I'm goofy because I listen to. Yeah. I run a loader at night on a crusher.
+Oh yeah, I want her to hear that. It's just an eerie feeling or eerie sound. She thinks I'm goofy because I listen to you. I run a loader at night on a crusher.
 
 [02:13:24] Art Bell:  
 Are you goofy? Are you goofy?
@@ -1346,16 +1346,22 @@ KHVH is the one-
 That's right.
 
 [02:21:24] Caller 10 (Chris):  
-And I got several items for you tonight. I wanted to report to you about the Friday night. You were asking people from south of the southern latitudes that were if there was any glow in the sky. That's right. Definitely that night. There certainly was.
+And I got several items for you tonight. I wanted to report to you about the Friday night. You were asking people from south of the southern latitudes that were if there was any glow in the sky.
+
+[02:21:38] Art Bell:  
+That's right.
+
+[02:21:38] Caller 10 (Chris):  
+And definitely that night there certainly was, and-
 
 [02:21:40] Art Bell:  
-You saw it out there in Hawaii.
+You saw it out there in Hawaii?
 
-[02:21:41] Caller 10 (Chris):  
-That's right. Wow!
+[02:21:42] Caller 10 (Chris):  
+That's right.
 
 [02:21:43] Art Bell:  
-I know that I got email from the Virgin Islands. I got it from Puerto Rico, saying they saw it there, which was astounding. But Hawaii,
+Wow! I know that I got email from the Virgin Islands. I got it from Puerto Rico, saying they saw it there, which was astounding. But Hawaii,
 
 [02:21:50] Caller 10 (Chris):  
 We weren't seeing- It was more of a- It was a glow in the northern part of the sky. It wasn't.

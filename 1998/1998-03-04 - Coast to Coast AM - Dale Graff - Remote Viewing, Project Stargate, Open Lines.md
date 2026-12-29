@@ -611,7 +611,13 @@ I'll call myself Diogenes because I'm looking for an honest man.
 All right. Where are you? You're leaving there because of what?
 
 [00:39:48] Caller 7 (Diogenes):  
-Well, I have maintained silence for 30 years. Oh. Under the agreements that I made with the United States government, I think now is the time to tell all. Speak if one has information.
+Well, I have maintained silence for 30 years. Oh. Under the agreements that I made with the United States government, I think now is the time-
+
+[00:40:02] Art Bell:  
+To tell all?
+
+[00:40:03] Caller 7 (Diogenes):  
+Speak if one has information.
 
 [00:40:05] Art Bell:  
 All right. What does this- what is this in reference to? Go ahead. Spill your guts.
@@ -2642,7 +2648,13 @@ Well, I want to be able to reach my full potential. I was thinking about going i
 Well, here would be my advice to you, Dale. See if you concur. If you were to go to law enforcement agency and say I want to go to the police academy and my qualifications are that I can predict when a crime is going to occur, you had better be sure you secure your present job before you try that. What do you think, Dale?
 
 [03:08:15] Dale Graff:  
-Yeah, because what's going to happen is you're going to end up being a suspect. Even if you are correct, that's happened. There was a case in Los Angeles some years ago where a woman was locked up because she perceived the details of a murder, which turned to be true. Really. Best approach, I think, is to keep a good track record and make sure you work with other people so you can verify the results, and prepare a track record. And when you get the stuff documented, then you might want to contact some other group. But it might be best initially for you to have some kind of buffer between you and the police officers until you get comfortable and have confidence in one another. So my recommendation is, yeah, proceed, but be very, very cautious, and also do other projects, not just the law enforcement type thing. Do some simple verification tasks too.
+Yeah, because what's going to happen is you're going to end up being a suspect. Even if you are correct, that's happened. There was a case in Los Angeles some years ago where a woman was locked up because she perceived the details of a murder, which turned to be true.
+
+[03:08:30] Art Bell:  
+Really?
+
+[03:08:31] Dale Graff:  
+Best approach, I think, is to keep a good track record and make sure you work with other people so you can verify the results, and prepare a track record. And when you get the stuff documented, then you might want to contact some other group. But it might be best initially for you to have some kind of buffer between you and the police officers until you get comfortable and have confidence in one another. So my recommendation is, yeah, proceed, but be very, very cautious, and also do other projects, not just the law enforcement type thing. Do some simple verification tasks too.
 
 [03:09:06] Art Bell:  
 All right, first-time caller line. You're on the air with Dale Graff and Art Bell. Hello.
@@ -2684,7 +2696,13 @@ Okay. I don't have a question for Mr. Graff, but I would like to relate an exper
 That's right.
 
 [03:09:44] Caller 19 (Andrea):  
-In order to make a prediction in the present time. Sure. Okay. Several years ago, my husband and I were interested in buying a home, and I went to a local psychic. She told me yes, we were going to purchase a home, and that it would be behind a garden center. Three years down the road, we did purchase a home. It was not behind a garden center, but the day of the closing at the lawyer's office, we were traveling back to our apartment, and we passed a garden center, which she had described in great detail. And at that moment, I was thinking of her making the prediction about buying a home, and I think there's some connection where, in the past, she had seen me in front of the garden center.
+In order to make a prediction in the present time.
+
+[03:09:47] Art Bell:  
+Sure.
+
+[03:09:48] Caller 19 (Andrea):  
+Okay. Several years ago, my husband and I were interested in buying a home, and I went to a local psychic. She told me yes, we were going to purchase a home, and that it would be behind a garden center. Three years down the road, we did purchase a home. It was not behind a garden center, but the day of the closing at the lawyer's office, we were traveling back to our apartment, and we passed a garden center, which she had described in great detail. And at that moment, I was thinking of her making the prediction about buying a home, and I think there's some connection where, in the past, she had seen me in front of the garden center.
 
 [03:10:40] Art Bell:  
 Ha ha ha! At the same moment in time, roughly.
@@ -2744,10 +2762,19 @@ Yeah. Well, luckily it was after my father was born, so I just kind of the reaso
 Well, okay, I'll answer that, and so will Dale. The name of the project was MK Ultra, and what were they trying to do? They were trying to learn how to, and if it was possible to control people. Remember, our agencies, intelligence agencies, and military, are in the business of controlling people. It's why there was MK Ultra. It's why there was Stargate. It's why there probably are lots of things, if not exactly like these, still going on because they're in the business of control. Dale, is that true?
 
 [03:18:48] Dale Graff:  
-No, I disagree with you. Stargate never had any anything to do with controlling people.
+No, I disagree with you.
+
+[03:18:49] Art Bell:  
+Oh, cool.
+
+[03:18:49] Dale Graff:  
+Stargate never had any anything to do with controlling people. Never.
 
 [03:18:54] Art Bell:  
-Never. What? No, but MK Ultra.
+Wh- no, but MK Ultra.
+
+[03:18:54] Dale Graff:  
+Never.
 
 [03:18:55] Dale Graff:  
 Yeah, right. Just don't mix Stargate with something like that. There's no correlation. MK Ultra, I know a little bit about. I'm not sure if that was the ultimate purpose, but it might be, and that was when back in the '60s.
@@ -2762,7 +2789,13 @@ Yeah.
 Right. That certainly would have been.
 
 [03:19:11] Dale Graff:  
-But remember back then too, there was so much uncertainty about what these effects of these drugs were before they were clamped down on. You know, remember Tim Leary and all that. Oh yes. So there's a lot of naivety going on. So a lot of that might have been just exploratory without knowing what the purpose was.
+But remember back then too, there was so much uncertainty about what these effects of these drugs were before they were clamped down on. You know, remember Tim Leary and all that.
+
+[03:19:21] Art Bell:  
+Oh yes.
+
+[03:19:21] Dale Graff:  
+So there was a lot of naivety going on. So a lot of that might have been just exploratory without knowing what the purpose was.
 
 [03:19:28] Art Bell:  
 Yes. Let me run this by you. We have touched briefly this morning on remote influencing. Yeah.
@@ -2986,11 +3019,23 @@ Oh, it is. I'm just waking up, Art.
 [03:32:17] Art Bell:  
 I want to warn you: when you go on ABC's Good Morning America this coming Tuesday, March 10th, right? They, you will not have four hours.
 
-[03:32:27] Dale Graff:  
+[03:32:25] Dale Graff:  
 I know that.
 
+[03:32:26] Art Bell:  
+And so you're going to have to-
+
+[03:32:27] Dale Graff:  
+I'm worried about that.
+
 [03:32:28] Art Bell:  
-I'm worried about that. Exactly. You're going to do it. You've got to do it in sound bites, or it doesn't get done.
+Exactly. You've got to do it in sound bites, or-
+
+[03:32:32] Dale Graff:  
+Right.
+
+[03:32:32] Art Bell:  
+Or it doesn't get done.
 
 [03:32:33] Dale Graff:  
 All right, gotcha.

@@ -1229,10 +1229,16 @@ However, there must have been some unusual level of interest, or you would not h
 A great deal of interest. They actually sat up and said, "What? You're able to detect UFOs with this system unambiguously, objectively, and without the aid of an eyewitness, a human eyewitness." Right. And that is what we are talking about tonight. And I said, "Yes, that is the case." And we need money. The money will go principally for some hardware. Although, if people would like to see how simple a passive radar receiver is, they can go to our website, `ufocenter.com`. I've posted my article there. It shows photographs of what a passive radar system, a simple one, looks like, and it's really no more complicated than a Bayan radio, for heaven's sake.
 
 [02:27:47] Art Bell:  
-Yeah, that part of it, right? It is very simple.
+Yeah, yeah, that, that part of it, right. But-
+
+[02:27:49] Peter Davenport:  
+It is very simple.
+
+[02:27:50] Art Bell:  
+But-
 
 [02:27:50] Peter Davenport:  
-But the cost is the bulk of the cost will be in the writing of the hardware, testing the system, things such as that. And I cannot, in this program, give a detailed analysis of what that's what that will all amount to. But it will be substantial. But the one thing that I find very unusual is that we have billionaires across this country who are pouring millions and tens of millions and hundreds of millions of dollars into the SETI project, search for extraterrestrial intelligence.
+The cost is the bulk of the cost will be in the writing of the hardware, testing the system, things such as that. And I cannot, in this program, give a detailed analysis of what that's what that will all amount to. But it will be substantial. But the one thing that I find very unusual is that we have billionaires across this country who are pouring millions and tens of millions and hundreds of millions of dollars into the SETI project, search for extraterrestrial intelligence.
 
 [02:28:27] Art Bell:  
 No, this makes sense as an investment. Do you think you're talking about tens of thousands of dollars, hundreds of thousands of dollars, millions? Just give me a ballpark.

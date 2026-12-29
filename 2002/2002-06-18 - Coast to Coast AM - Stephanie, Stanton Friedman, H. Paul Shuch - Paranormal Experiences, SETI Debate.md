@@ -535,7 +535,13 @@ Yeah. Anyway, I got two stories on why they're grounded. One because of the cras
 Even one of the, I think it was a pilot on TV who said fatigue. Yeah, we took a lot of airplanes out of service, airline service, because of fatigue. It just gets so much the, airplane the airplane can't take it anymore. You know. Yeah. They're taking all. They're you know so you look at some of those planes are DC-4s, DC-6s, all old Navy planes that took off the carriers 30 years ago.
 
 [00:26:16] Art Bell:  
-Yeah, but they all have to go through the same. Oh yeah, the same and the same. Sure, sure, sure, sure, sure. They all have to go through the same airworthiness checkups checkups all the time.
+Yeah, but they all have to go through the same. Oh yeah, the same and the same. Sure, sure, sure, sure, sure. They all have to go through the same airworthiness
+
+[00:26:25] Caller 2 (Don):  
+Oh, that's true.
+
+[00:26:25] Art Bell:  
+checkups, checkups all the time.
 
 [00:26:28] Caller 2 (Don):  
 That's true, but there's just not enough people to do all those functions.
@@ -1000,7 +1006,13 @@ Don't worry, we'll get there.
 Where either where both groups are in agreement is that no significant part of their resources are being devoted to the only data we have that clearly indicates that there is somebody out there. That is the UFO data. The presumption is that there's nobody coming here because if there were, they'd be looking at that evidence, which is far better than the evidence they have that There's anybody out there sending a signal?
 
 [00:54:47] Art Bell:  
-Well, that's what I was about to ask. Who's got the best evidence? I mean, SETI, both the amateurs and the pros alike, haven't found a damn thing yet. That's right. No big wows yet.
+Well, that's what I was about to ask. Who's got the best evidence? I mean, SETI, both the amateurs and the pros alike, haven't found a damn thing yet.
+
+[00:54:55] Stanton Friedman:  
+That's right.
+
+[00:54:56] Art Bell:  
+No big wows yet.
 
 [00:54:58] H. Paul Shuch:  
 Well, in that regard, Art, I've got to state that the SETI League, with its meager budget, has been just as successful as the professionals
@@ -1072,7 +1084,13 @@ It's highly likely, Art, that the period of electromagnetic pollution that Earth
 So then you're not looking for a needle in a haystack. You're looking for a needle in a mountain of hay.
 
 [00:59:39] H. Paul Shuch:  
-Oh, that's a wonderful analogy. I like that very much. Sure. If you take any one civilization, the odds of it being at the electromagnetic communicative stage right now are slim. On the other hand, if you take enough billions of civilizations, and I think Stan and I both agree that the opportunity is very great for there to be billions of technological civilizations. Sure. If you take enough of them, all at different points along their developmental continuum,
+Oh, that's a wonderful analogy. I like that very much. Sure. If you take any one civilization, the odds of it being at the electromagnetic communicative stage right now are slim. On the other hand, if you take enough billions of civilizations, and I think Stan and I both agree that the opportunity is very great for there to be billions of technological civilizations.
+
+[01:00:00] Stanton Friedman:  
+Sure.
+
+[01:00:00] H. Paul Shuch:  
+If you take enough of them, all at different points along their developmental continuum,
 
 [01:00:05] Art Bell:  
 Well, you're going to find one that's like us.
@@ -1111,7 +1129,13 @@ Let's hear that. Let's hear the challenges.
 Well, one of there's a whole bunch of them, but I'll keep them brief. First is why do the SETI specialists make proclamations about how much energy it would take for interstellar travel? When this is an area of technology completely outside their knowledge, it would appear.
 
 [01:04:41] H. Paul Shuch:  
-Oh, that's a wonderful question, Stan. I'd like to respond to that one. Go ahead. For one thing, the nice thing about radio astronomy is it doesn't take a rocket scientist. You don't have to be a rocket scientist to listen for signals. But the specific question was energy required for travel. I'm not qualified to quantify the amount of energy required to travel between the stars, but I am qualified as a knowledgeable layman to say, for any form of travel, there is some energy cost. It costs to commute. It always costs less to communicate. So there will be some people who will choose to communicate rather than commute.
+Oh, that's a wonderful question, Stan. I'd like to respond to that one.
+
+[01:04:44] Art Bell:  
+Go ahead.
+
+[01:04:46] H. Paul Shuch:  
+For one thing, the nice thing about radio astronomy is it doesn't take a rocket scientist. You don't have to be a rocket scientist to listen for signals. But the specific question was energy required for travel. I'm not qualified to quantify the amount of energy required to travel between the stars, but I am qualified as a knowledgeable layman to say, for any form of travel, there is some energy cost. It costs to commute. It always costs less to communicate. So there will be some people who will choose to communicate rather than commute.
 
 [01:05:20] Stanton Friedman:  
 It's the people who choose to commute that I'm concerned about,
@@ -1162,7 +1186,13 @@ It should indeed be. It should indeed be one of the stars on their candidate lis
 Yeah, but shouldn't the near neighbors we want? Shouldn't this be like on the top ten of the first ones you would look at?
 
 [01:08:24] H. Paul Shuch:  
-If I were doing a targeted search, it possibly would be on my list. But I'm not doing a targeted search. I'm using the other technique. I'm using the all sky survey, and I'll tell you why. I don't have an Arecibo in my backyard. I have a 12-foot satellite dish as my radio telescope. It's a broad beam antenna. Yep. It's very good for sweeping out the whole sky methodically, systematically, looking not preferentially in one particular direction or at a single star, but at whole sections of the sky. That's right. If the technology I'm seeking is advanced enough, its signals will be so strong that I don't need an Arecibo to detect it. And if I'm very lucky, I'll find a signal that Arecibo could easily have missed.
+If I were doing a targeted search, it possibly would be on my list. But I'm not doing a targeted search. I'm using the other technique. I'm using the all sky survey, and I'll tell you why. I don't have an Arecibo in my backyard. I have a 12-foot satellite dish as my radio telescope. It's a broad beam antenna. Yep. It's very good for sweeping out the whole sky methodically, systematically, looking not preferentially in one particular direction or at a single star, but at whole sections of the sky.
+
+[01:08:52] Art Bell:  
+That's right.
+
+[01:08:52] H. Paul Shuch:  
+If the technology I'm seeking is advanced enough, its signals will be so strong that I don't need an Arecibo to detect it. And if I'm very lucky, I'll find a signal that Arecibo could easily have missed.
 
 [01:09:05] Art Bell:  
 Well, all right, you heard what I said, didn't you? Coming out of the break, I said I've said exactly that. Absolutely. Smaller dish, and I compared you, Doctor. I compared you to amateur astronomers. In other words, who finds most of these comets? It's the amateurs.
@@ -1282,10 +1312,13 @@ Even before.
 Yeah, 1946 when Jimmy Doolittle talked to the Swedish Defense Department. Nobody's seen a report of that about all the sightings, over 1,000 sightings of what they called ghost rockets before flying saucer.
 
 [01:19:52] H. Paul Shuch:  
-Well, from where I sit, Stan, in the shadow of WABC 770, one of our network affiliates at the SETI League office, from where I sit, I see that an awful lot of misinformation has been presented. Oh yes, governance and that misinformation could very well be for the purposes of throwing us off the track. Now, yes,
+Well, from where I sit, Stan, in the shadow of WABC 770, one of our network affiliates at the SETI League office, from where I sit, I see that an awful lot of misinformation has been presented. Oh yes, governance and that misinformation could very well be for the purposes of throwing us off the track. Now,
 
 [01:20:09] Art Bell:  
-But doctor, you just said what we don't know.
+Yes, but doctor, you just said-
+
+[01:20:10] H. Paul Shuch:  
+Off the track of what, we don't know.
 
 [01:20:11] Art Bell:  
 Yes, but doctor, you just said such a long-term cover-up wouldn't be possible.
@@ -2082,10 +2115,16 @@ Oh, oh, no, no.
 And directly after that...
 
 [02:13:16] Art Bell:  
-Actually, actually, caller, let's add to that a little bit. There was an event here in the U.S. in which saucers were seen hovering above ICBM installations, and they shut those damn things down. Now we know that to be true. Then an event occurred in the Soviet Union, a similar event where actually they went into countdown. They ripped those panels apart trying to figure out how it happened, but there were saucers seen there as well. That's true. So yeah, guys.
+Actually, actually, caller, let's add to that a little bit. There was an event here in the U.S. in which saucers were seen hovering above ICBM installations, and they shut those damn things down. Now we know that to be true. Then an event occurred in the Soviet Union, a similar event where actually they went into countdown. They ripped those panels apart trying to figure out how it happened, but there were saucers seen there as well.
+
+[02:13:41] Caller 10 (Bob):  
+That's true.
+
+[02:13:41] Art Bell:  
+So yeah, guys.
 
 [02:13:44] Caller 10 (Bob):  
-Exactly. And guess what came of this? We got SDI, and the Russians are building it. We went together, it's a joint effort between the United States and the Soviet Union. So if we both built a system like SDI, who's the enemy? And I think it's those individuals who are in those craft making our nuclear weapons unable to be launched.
+Yeah, exactly. And guess what came of this? We got SDI, and the Russians are building it. We went together, it's a joint effort between the United States and the Soviet Union. So if we both built a system like SDI, who's the enemy? And I think it's those individuals who are in those craft making our nuclear weapons unable to be launched.
 
 [02:14:03] Art Bell:  
 Okay, Stan, you probably let me reset everything once again. Hold on, let's see reset. This is ridiculous that I have to go through this, but I'm willing to do it. Let's see. First, let's do that, and then let's do. See, I think we just we just lost every we lost everybody. Having to pull so many tricks with this telephone system has resulted in my losing both of my guests. I'll tell you what I'm going to do. I'm going to get hold of Stan first because I think he should be the first one to respond to this. It did happen, and we've heard this from all kinds of people. Okay, so let's first get Stan back, and this is going to make it very difficult to take calls because we're going to constantly lose people the way the setup is running right now. Stan, are you there?
@@ -2184,10 +2223,13 @@ Well, well,
 But you ought to be. But wait a minute, Stan. In a way, you ought to be with him because you're saying we do have levels and levels and levels of technology above what the American people know about right now.
 
 [02:22:24] Stanton Friedman:  
-Most of it's very expensive, Art. Oh yeah, problem.
+Most of it's very expensive, Art. That's the problem.
 
-[02:22:27] H. Paul Shuch:  
-Oh no, I understand. But well, where Dr. Greer and I part company is that he seems to attribute all of our advanced technology to extraterrestrial influences. And I don't. I think that's selling humankind short. I think we have tremendous ability to develop very good technology on our own. Witness our ability to destroy our planet should we choose to. We didn't get that from extraterrestrials. We did that ourselves.
+[02:22:26] Art Bell:  
+Oh yeah. Oh no, I understand, but-
+
+[02:22:28] H. Paul Shuch:  
+Well, where Dr. Greer and I part company is that he seems to attribute all of our advanced technology to extraterrestrial influences. And I don't. I think that's selling humankind short. I think we have tremendous ability to develop very good technology on our own. Witness our ability to destroy our planet should we choose to. We didn't get that from extraterrestrials. We did that ourselves.
 
 [02:22:47] Art Bell:  
 Well, we got that from people like Stan.
@@ -2298,10 +2340,22 @@ What about? I've had a number of conversations with a very lovely lady named Bet
 Well, I'll see what I can do. Remember, Betty's in her eighties now.
 
 [02:34:09] Art Bell:  
-I'm well aware.
+I'm well aware, yeah.
 
 [02:34:10] Stanton Friedman:  
-Yeah, not in great health. I know. But I was the first to publish about the star map work that leads us back to Zeta Reticuli, and I want to correct. I made a a boo boo earlier. I said that from a planet around one of the two Zeta One or Zeta Two Reticuli, looking at the other, I said it was 25 to 35 times brighter than Sirius. What I meant was 25 to 30 times what I should have said, brighter than Venus, and 350 times as bright as Sirius.
+Not in great health.
+
+[02:34:11] Art Bell:  
+I know.
+
+[02:34:11] Stanton Friedman:  
+But I was the first to publish about the star map work that leads us back to Zeta Reticuli, and I want to correct.
+
+[02:34:16] Art Bell:  
+Right.
+
+[02:34:17] Stanton Friedman:  
+I made a a boo boo earlier. I said that from a planet around one of the two Zeta One or Zeta Two Reticuli, looking at the other, I said it was 25 to 35 times brighter than Sirius. What I meant was 25 to 30 times what I should have said, brighter than Venus, and 350 times as bright as Sirius.
 
 [02:34:37] Art Bell:  
 All right. Well, let's ask Dr. Shuch. Doctor, Zeta Reticuli really does seem like a fertile ground, and since you're separate from the SETI Institute and you have your fellow ham operators and members of the SETI League who are down under, why not send out a message that we want that looked at, and could they please point that direction and do some real careful listening?

@@ -1097,7 +1097,13 @@ Okay. Well, I hope that's right. But it seems like we're facing an increasing am
 I yeah, it's a tough thing. You know, there's so many changes in our world, and people find change so threatening that they want to. Many people want to revert to fundamentalism on in many flavors, and that's fine. That's fine. Is if that's what you want, that's you have that freedom. But when that festers and becomes the desire to destroy those which are different from you. That's when you run into the real problems, and that's what we see bubbling up. Because there have been people who have made a great deal of profit by spouting hate, and that's a whole different thing than what we're doing.
 
 [01:32:38] Art Bell:  
-Okay, you say apparently that there is no such thing as the truth. Now, when you make that statement, what do you mean? No such thing as the truth.
+Okay, you say apparently that there is no such thing as the truth. Now,
+
+[01:32:45] Todd Robbins:  
+Yeah.
+
+[01:32:46] Art Bell:  
+When you make that statement, what do you mean? No such thing as the truth.
 
 [01:32:50] Todd Robbins:  
 Well, you know, when you hear someone say the truth is, or to tell, let me tell you the truth, I find more often than not what you're getting is one of two things that have been mislabeled as truth. You either get fact, or you get opinion, which is people's reaction to having experienced fact. Their interpretation of what fact is, and fact doesn't require any help from anyone else. The facts are facts, and they stand alone. An opinion is like I say, it people will try to put more weight behind it by saying it's the truth. And so, like I say, when someone says this is what the truth is, chances are you're hearing either fact being presented or opinion, and now having said this, the question is whether it is fact or opinion.

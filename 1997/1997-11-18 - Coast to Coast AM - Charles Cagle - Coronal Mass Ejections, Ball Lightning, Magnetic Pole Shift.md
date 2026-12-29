@@ -785,7 +785,7 @@ From Florida Today Space Online, if you will, are the following. Charles, this m
 Am I on?
 
 [01:00:58] Art Bell:  
-Yeah. Oh yeah.
+Yeah. Oh yeah, sure.
 
 [01:00:59] Charles Cagle:  
 Oh yeah. Well, well, that's true, and I think that's they're starting to wise up. And let me make a real quick correction. I said 54,000 to 1. If there was a CME that was 800,000 miles in diameter, the chances of it hitting the Earth are about 730 to 1.
@@ -1265,10 +1265,16 @@ Yeah, I don't know if Charles wants to answer that one, but it certainly would b
 Yeah, I can answer that.
 
 [01:35:45] Art Bell:  
-Oh, you can answer it.
+Oh, you can answer it. All right.
 
 [01:35:46] Charles Cagle:  
-Sure. Yeah. As a matter of fact, when the sun has a ring current, you know that ring current expands. When it expands way out, a cross section of that ring current can hit that Alfvén-Lawson limit, and when it does, it produces a very large toroidal structure out along the planetary plane. Now, this is the same structure, the archetype structure, and it's there. And it begins oscillating, producing mass in its core, and eventually that mass builds up and becomes planet. The same sort of thing produces moons from planets who already have an existing magnetotoroidal field. When its ring current expands out very large.
+Sure. Yeah.
+
+[01:35:46] Art Bell:  
+Fire away.
+
+[01:35:46] Charles Cagle:  
+As a matter of fact, when the sun has a ring current, you know that ring current expands. When it expands way out, a cross section of that ring current can hit that Alfvén-Lawson limit, and when it does, it produces a very large toroidal structure out along the planetary plane. Now, this is the same structure, the archetype structure, and it's there. And it begins oscillating, producing mass in its core, and eventually that mass builds up and becomes planet. The same sort of thing produces moons from planets who already have an existing magnetotoroidal field. When its ring current expands out very large.
 
 [01:36:26] Art Bell:  
 Charles, you've got to hold it there. We're at the bottom of the hour, and caller, I'll hold you. So what can create can also destroy. This is Coast to Coast AM. And Charles, we're about to go back to phones, but I'm going to hit you with a hard one here. You ready?

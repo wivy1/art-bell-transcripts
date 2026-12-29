@@ -45,7 +45,13 @@ Oh, we haven't named her yet.
 Well, I thought I'd suggest a name, Nevada Bell, with an E on the end, Bell with an E.
 
 [00:19:29] Art Bell:  
-Yeah, Belle, like the Memphis Belle. Yeah. That's you know a lot of people suggested the name Bell. Actually, she's doing really well. You know, we went out and we bought her a doghouse, a prefab doghouse. Oh boy. And what she's been doing, we've got some construction going on here in our yard, and we checked the doghouse earlier tonight. And she loves it. She stays in there when it's rainy or windy or you know at night. She goes into her doghouse, loves it. But we checked her doghouse, and there were there was every manner of construct. There was a hammer in there. There was a big ball of twine in there. There were just about you know there she's stealing things from these construction guys, and putting them in her doghouse as a cache of whatever mercy. So she's doing fine.
+Yeah, Belle, like the Memphis Belle. Yeah. That's you know a lot of people suggested the name Bell. Actually, she's doing really well. You know, we went out and we bought her a doghouse, a prefab doghouse.
+
+[00:19:45] Caller 1:  
+Oh boy.
+
+[00:19:46] Art Bell:  
+And what she's been doing, we've got some construction going on here in our yard, and we checked the doghouse earlier tonight. And she loves it. She stays in there when it's rainy or windy or you know at night. She goes into her doghouse, loves it. But we checked her doghouse, and there were there was every manner of construct. There was a hammer in there. There was a big ball of twine in there. There were just about you know there she's stealing things from these construction guys, and putting them in her doghouse as a cache of whatever mercy. So she's doing fine.
 
 [00:20:25] Caller 1:  
 Art, yes, you get that cassette I sent you?
@@ -323,7 +329,13 @@ Well, there shouldn't be a difference. In other words, reversals should be rever
 Most of the reversals are clear, like I'm faking it and hear me milk it and stuff. The thing I want to say is if you do read it and if you ever get to it, because I in that letter I openly challenge Mr. Oates on the air on your show. Have a group of friends and I, group of friends, that are willing to challenge Mr. Oates to a debate, and would you be the moderator?
 
 [00:33:56] Art Bell:  
-What's a debate? I mean, you have reversals. He has reversals, on the same subject. I know. And so then all you can do is get together and say, did you hear that one? Did you hear that one?
+What's a debate? I mean, you have reversals. He has reversals, on the same subject.
+
+[00:34:01] Caller 3 (Ken):  
+I know.
+
+[00:34:02] Art Bell:  
+And so then all you can do is get together and say, did you hear that one? Did you hear that one?
 
 [00:34:08] Caller 3 (Ken):  
 But the problem is, is that he took all the reversals out of context. It was not exactly what it was, and also the truth was, is that a group of people here in Las Vegas and other places went out of our way. We staked our reputation on the line by promoting Mr. Oates on the radio shows, on other radio shows.

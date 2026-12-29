@@ -1593,7 +1593,13 @@ Well, it is an area that, while as I said earlier, I don't allow scripture quoti
 Well, it's just something I can't talk about. I don't know. For example, to argue with that gentleman who was on the line, I think would be futile because he already has his ideas. I know. No real intellectual.
 
 [01:42:24] Art Bell:  
-I know. I know. I know. But I nevertheless, it's as good as anybody else's point of view. Sure. And I was just wondering, do you dismiss it or allow it as one of the possibilities, or?
+I know. I know. I know. But I nevertheless, it's as good as anybody else's point of view.
+
+[01:42:30] Glenn Campbell:  
+Sure.
+
+[01:42:30] Art Bell:  
+And I was just wondering, do you dismiss it or allow it as one of the possibilities, or?
 
 [01:42:36] Glenn Campbell:  
 I'm a nuts-and-bolts guy. I like to look for things that I can check.
@@ -1767,7 +1773,13 @@ Oh, these the sightings. I think the reason there are more sightings now, people
 And that certainly could be true, and better communication as well.
 
 [01:48:49] Caller 18:  
-Right. For the caller that called in, the last brought the attention to religious aspect. Yes. Of that, I think that was a feeble attempt to make a intellectual argument, and I think anybody that doesn't believe that there's other intelligent life in the universe is maybe very non-intellectual and egotistical.
+Right. For the caller that called in, the last brought the attention to religious aspect.
+
+[01:48:59] Art Bell:  
+Yes.
+
+[01:49:00] Caller 18:  
+Of that, I think that was a feeble attempt to make a intellectual argument, and I think anybody that doesn't believe that there's other intelligent life in the universe is maybe very non-intellectual and egotistical.
 
 [01:49:22] Art Bell:  
 All right. Well, I appreciate the opinion and the call, and I don't know where else we'd go with that. First-time caller line, you're on the air with Glenn Campbell. Hello.

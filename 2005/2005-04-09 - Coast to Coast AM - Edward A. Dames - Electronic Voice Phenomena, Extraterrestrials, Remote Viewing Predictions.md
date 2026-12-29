@@ -1498,7 +1498,13 @@ Well, you're right there, and it's going to be that soon, August.
 August. In fact, you know the way things are going, it better not be any later because it's not going to happen.
 
 [02:09:50] Art Bell:  
-In another word, well, in other words, those ominous events that lurk toward the end of the year would, in a way, supersede eclipse. Eclipse completely. Such contact.
+In another word, well, in other words, those ominous events that lurk toward the end of the year would, in a way, supersede...
+
+[02:10:03] Edward A. Dames:  
+Eclipse.
+
+[02:10:04] Art Bell:  
+Eclipse completely such contact.
 
 [02:10:08] Edward A. Dames:  
 Possibly, yes. And it's a funny set of coincidences, serendipitous.

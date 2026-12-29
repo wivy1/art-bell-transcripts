@@ -38,7 +38,13 @@ Right.
 Now this means that, as Einstein pointed out, that matter in space is just not a lump on a log just sitting there. It causes a disturbance. It causes a warping, a disturbance in the space-time around it. So that if I throw a rock into a pond, the ripples that form as a consequence are like gravity waves. Okay. However, if the stone rotates, then the stone can actually drag the water with it, and so space is not so empty as people once thought. Space is not nothing. Space is dynamic. Space and time changes according to how much matter you put into the system, and so this is once again a verification of Einstein's theory of general relativity.
 
 [00:08:29] Art Bell:  
-Okay, may I stop you and ask you? I don't quite grasp it. Space, space. When you're not talking about the mass that occupies certain portions of the space, what is? It may sound like a dumb question, but what really is in between? Is it sufficient to say space, or is there actually a mass to this apparent nothingness? Dumb question.
+Okay, may I stop you and ask you?
+
+[00:08:31] Michio Kaku:  
+Sure.
+
+[00:08:31] Art Bell:  
+I don't quite grasp it. Space, space. When you're not talking about the mass that occupies certain portions of the space, what is? It may sound like a dumb question, but what really is in between? Is it sufficient to say space, or is there actually a mass to this apparent nothingness? Dumb question.
 
 [00:08:54] Michio Kaku:  
 No, I think it's a very good question because you see the way Newton looked at it 300 years ago is like an actor on a stage. The actor can move on the stage, and space was basically empty and inert. It was just a stage on which matter then danced and did all its magic tricks. Okay. Now Einstein said, No, no, that's wrong. You can't simply say that the stage is empty and flat. The stage itself moves. Okay. So now think of the stage as being warped, bent. Okay. And as the actors dance along the stage, the stage itself begins to change. Now you begin to realize that it's much more complicated than originally thought. That the stage itself can begin to warp, change, bend as the dancers move along the stage. Okay. Now this may one day give us the ability, perhaps, to go to the stars. NASA, as you probably heard, had a rather unorthodox conference just a few months ago on advanced propulsion systems, systems that may one day take us to the stars. And so it was. Everyone was invited to this conference sponsored by NASA, and all sorts of well, some harebrained schemes were proposed to go to the stars. But some of the more serious physicists looked at the idea that perhaps we could one day bend the stage, so that we can one day perhaps drill a hole between point A to point B, one perhaps maybe make a wormhole or perhaps a warp drive system by which we could go to the stars. Okay, and so this is being seriously looked at by scientists, it doesn't mean that we can design a system like this because, of course, we're talking about the energy of a star.
@@ -1523,7 +1529,13 @@ You bet.
 One of these days, one of these designer germs may escape the laboratory, and all hell could break loose.
 
 [02:48:34] Art Bell:  
-Mm-hmm. You know, yeah, we've got a fellow working on that right now in Iraq.
+Mm-hmm.
+
+[02:48:35] Michio Kaku:  
+You know.
+
+[02:48:35] Art Bell:  
+Yeah, we've, we've, we've got a fellow working on that right now in Iraq.
 
 [02:48:38] Michio Kaku:  
 Right, but also on the question of time machines, you know, time
@@ -1770,6 +1782,9 @@ Yeah. Hi, Doctor. I read this book by Frank Tipler called The Physics of Immorta
 
 [03:10:46] Michio Kaku:  
 That's right. Yeah, he's a friend of mine.
+
+[03:10:47] Caller 8 (Jerry):  
+I didn't -
 
 [03:10:48] Caller 8 (Jerry):  
 Yeah, I didn't agree with a lot of it, but you know, when he talks about if you make an exact copy of something, it's the same thing. I didn't like that part, but that idea about the last moment of the Big Crunch in a closed universe, where the laws of physics break down and it might be possible, like resurrect everything that ever was, it seemed like really religious to me. I was thinking maybe that's like the Type Four civilization goal is to survive the death of the universe. You know, like you said, we're survival machines, and if maybe that's like the master plan that allows a Type Zero civilization to make it to Type One is to want to survive everything and maybe you know find out the big answer of creation and if there was an infinite intelligence that created us and everything. Right. Yeah. My other question. What my other question was: What happens when two black holes run into each other?

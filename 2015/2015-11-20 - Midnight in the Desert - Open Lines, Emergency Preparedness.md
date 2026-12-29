@@ -484,13 +484,25 @@ Before your eyes.
 Yeah, we've got an article about it on `artbell.com`.
 
 [00:39:16] Caller 6 (Mr. Smith):  
-Oh, really? I haven't read that, but I remember the MH370 thing. Yes, the Indonesian Airlines.
+Oh, really? I haven't read that, but I remember the MH370 thing.
+
+[00:39:21] Art Bell:  
+Yes.
+
+[00:39:21] Caller 6 (Mr. Smith):  
+The Indonesian Airlines.
 
 [00:39:22] Art Bell:  
 Yes,
 
 [00:39:23] Caller 6 (Mr. Smith):  
-Disappeared into thin air, literally into thin air.
+Disappeared into thin air,
+
+[00:39:24] Art Bell:  
+It did.
+
+[00:39:24] Caller 6 (Mr. Smith):  
+Literally into thin air.
 
 [00:39:25] Art Bell:  
 It did.
@@ -927,8 +939,14 @@ Okay.
 [01:04:26] Caller 11 (Michael):  
 Midnight in the desert dating.
 
-[01:04:29] Art Bell:  
-Huh? Yeah, I'm gonna double tap you and kick you off my line.
+[01:04:32] Art Bell:  
+Um.
+
+[01:04:32] Caller 11 (Michael):  
+Huh? Huh?
+
+[01:04:34] Art Bell:  
+Yeah, I'm gonna double tap you and kick you off my line.
 
 [01:04:37] Caller 11 (Michael):  
 Have a nice night.
@@ -2488,10 +2506,19 @@ Oh well, you're going to have to call me back on another show and tell me all ab
 Forced immunization. Senate bill just passed a bill making veterans mandatory for forced immunizations. Have you heard of that one?
 
 [02:20:37] Art Bell:  
-Forest immunizations? No, I haven't. Not for vets. Vancouver, you're on the air. Hi. Going once, going twice, gone. Yeah, no. Uh-oh, sorry. You got to be there when I come to the phone. Hello.
+Forced immunizations? No, I haven't. Not for vets. Vancouver, you're on the air. Hi. Going once, going twice, gone.
+
+[02:20:45] Caller 36:  
+Yeah, no. Hello, Art.
+
+[02:20:46] Art Bell:  
+Uh-oh, sorry. You got to be there when I come to the phone. Hello.
+
+[02:20:48] Caller 36:  
+Are you there?
 
 [02:20:50] Caller 36:  
-I'm trying to be.
+I'm- I'm trying to be.
 
 [02:20:51] Art Bell:  
 Go. Go. Talk.

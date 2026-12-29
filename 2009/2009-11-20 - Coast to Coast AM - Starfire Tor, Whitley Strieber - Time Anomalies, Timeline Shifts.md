@@ -65,7 +65,13 @@ Okay, you said you discovered the source and nature of time itself. The way I un
 Actually, there are two distinct ways that the brain understands the creation of everything, as you were discussing, and the Big Bang theory, and that actually works. However, there is another layer, a deeper one. You see, we are actually in a biological, what I call a core matrix, and that core matrix functions as a computer's hard drive. Except this hard drive, the core matrix, is life. It's not just a machine, and everything that we experience in our consciousness happens because there is a program running in this core matrix. And part of that program, which spawns the universe, the world, and everything we see, has its own physics. But the deeper physics is actually sourced through the core matrix. And what I do is I find a way to blend both worlds without interloping one into the other. So the Big Bang exists, all of quantum physics exists, but you have to know about the core matrix because if you don't, you're not going to understand the actual true nature of how the world works, and that includes the paranormal anomalies, ghosts, hauntings, time travel, the way that our world seems to slightly alter from time to time, odd things like that. All of these phenomena are explained from my research and my discovery. And it's really-
 
 [00:18:39] Art Bell:  
-Brad- Brad's. I'm sorry, Brad Steiger. There's a slight delay between this side of the world and that, so it causes us to collide every now and then. Brad Steiger and I wrote a book called "The Source," and it- I don't know if you ever had a chance to peruse it, but the basic tenet is that everything you described, all of these phenomena, are sourced in roughly the same place. It all comes from the same place, and I take it, though you may not, we may not agree on the place, that you feel the same way.
+Brad- Brad's-
+
+[00:18:40] Starfire Tor:  
+You know.
+
+[00:18:40] Art Bell:  
+Brad St- I'm sorry, Brad Steiger. There's a slight delay between this side of the world and that, so it causes us to collide every now and then. Brad Steiger and I wrote a book called "The Source," and it- I don't know if you ever had a chance to peruse it, but the basic tenet is that everything you described, all of these phenomena, are sourced in roughly the same place. It all comes from the same place, and I take it, though you may not, we may not agree on the place, that you feel the same way.
 
 [00:19:14] Starfire Tor:  
 All I can say because I have to research it from the position of being in this human body, using this human brain.
@@ -227,13 +233,19 @@ Yeah,
 Yeah, yeah. So, but your brain remembers, as is also documented, on my Inter-Dimension list. My brain remembers too that Nelson Mandela died. Now, let's check a memory marker for you, Art. Do you remember any of the circumstances surrounding his death?
 
 [00:37:59] Art Bell:  
-His death. No, I do not. No.
+His death.
+
+[00:38:00] Starfire Tor:  
+Tell me.
+
+[00:38:00] Art Bell:  
+No, I do not. No.
 
 [00:38:01] Starfire Tor:  
 Okay. Where did you hear about it? Did you read about it? Seeing on the TV news? Did somebody mention it to you?
 
-[00:38:07] Art Bell:  
-I don't know. I actually kind of remember that it was big news when he died. You know, all over the media. Obviously, if Nelson Mandela passed, it would be all over the media, right?
+[00:38:06] Art Bell:  
+Starfire, I- I don't know. I actually kind of remember that it was big news when he died. You know, all over the media. Obviously, if Nelson Mandela passed, it would be all over the media, right?
 
 [00:38:18] Whitley Strieber:  
 So, you know, it's interesting that you bring Nelson Mandela up in particular, Art, because she's got a lot of stuff about this particular person's being alive and dead on her website, as I recall.
@@ -426,7 +438,13 @@ So what you're saying is you had an establishing shot, June 29, 2001, of this pa
 And a huge parking lot.
 
 [01:07:13] Art Bell:  
-All right. And you're saying that the space that the Circuit City occupied today-
+All right. And you're saying that the space that the Circuit City occupied-
+
+[01:07:21] Starfire Tor:  
+Today.
+
+[01:07:22] Art Bell:  
+Today-
 
 [01:07:23] Starfire Tor:  
 Wasn't there then.

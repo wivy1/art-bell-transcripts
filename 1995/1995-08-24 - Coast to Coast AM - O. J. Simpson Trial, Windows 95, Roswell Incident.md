@@ -2025,11 +2025,14 @@ What if O.J. Simpson team bought off Mark Fuhrman? They knew about the tapes bef
 [02:16:02] Art Bell:  
 Well, then that would be a capital offense. Since this is a capital crime, that would be a capital offense, and so I don't believe it for a second. In other words, sir, they could get capital punishment for doing something like that.
 
-[02:16:18] Art Bell:  
-Huh.
+[02:16:18] Caller 27:  
+Uh-huh.
 
-[02:16:19] Caller 27:  
-Uh huh. Okay. Did you get a map today?
+[02:16:19] Art Bell:  
+Uh-huh.
+
+[02:16:20] Caller 27:  
+Okay. Did you get a map today?
 
 [02:16:24] Art Bell:  
 Did I?
@@ -2077,7 +2080,7 @@ Hello.
 Hello.
 
 [02:17:04] Caller 28:  
-This is Sioux Falls, Dakota.
+This is, this is Sioux Falls, South Dakota.
 
 [02:17:06] Art Bell:  
 KSOO. Yes.
@@ -2128,10 +2131,10 @@ I say, have you seen it demonstrated to work?
 No.
 
 [02:18:18] Art Bell:  
-No. Nope.
+No.
 
 [02:18:18] Caller 28:  
-I just read about that.
+Nope. I just read about that.
 
 [02:18:20] Art Bell:  
 Right. So then you should you should what I'm saying is you should doubt it too until you know.
@@ -2700,7 +2703,7 @@ Anyway, am I understandable, or am I much on your end?
 I understand you. Yes.
 
 [02:42:20] Caller 36:  
-Good, good. I'm glad to understand the. I think it sounds terrible too, but the receiver part sounds good. Anyway, I was wondering about the Monday night thing. What time is it going to be on?
+Good, good. I'm glad you understand me. I think it sounds terrible too, but the receiver part sounds good. Anyway, I was wondering about the Monday night thing. What time is it going to be on?
 
 [02:42:36] Art Bell:  
 8 o'clock Pacific.

@@ -266,7 +266,13 @@ You know, it's like for 144,000 Christians to become immortal, they have to have
 I see.
 
 [00:31:57] Caller 4 (Tom):  
-And the vampires themselves, they have to suck your life's blood away. Yeah. And then you have all these mythologies about how the black knights were always hunting down the immortals because they were bad people.
+And the vampires themselves, they have to suck your life's blood away.
+
+[00:32:01] Art Bell:  
+Yeah.
+
+[00:32:02] Caller 4 (Tom):  
+And then you have all these mythologies about how the black knights were always hunting down the immortals because they were bad people.
 
 [00:32:09] Art Bell:  
 Why is this on your mind, so, sir?
@@ -1223,7 +1229,13 @@ Right.
 And finally, I think the biggest problem is we still have in this country, even with 45-year low interest rates, excessive industrial and technological capacity, and we've never worked that off. And that is a major, major problem.
 
 [01:37:07] Art Bell:  
-Okay. Let's take savings for a second, since we discussed the amount of debt. Sure. What's going on with Americans that we don't save? I mean, that's just the truth. We don't save. Is it because people don't have the money to save? Do you think, Joseph? In other words, they don't have the disposable income to put away, or do you think it's just a matter of they don't want to save?
+Okay. Let's take savings for a second, since
+
+[01:37:11] Joseph Meyer:  
+Sure.
+
+[01:37:11] Art Bell:  
+we discussed the amount of debt. What's going on with Americans that we don't save? I mean, that's just the truth. We don't save. Is it because people don't have the money to save? Do you think, Joseph? In other words, they don't have the disposable income to put away, or do you think it's just a matter of they don't want to save?
 
 [01:37:33] Joseph Meyer:  
 Well, Art, the personal savings rate, which would be calculated as disposable income certainly minus spending, has continued to fall. It's currently now less than 3¢ on a dollar earned. That's what's being saved: 3¢ on a dollar.
@@ -1712,7 +1724,19 @@ Yeah, sure. I don't care. Give his name,
 Brian Appel, he started a recycling plant in Philadelphia, and he makes oil from water and trash. And he showed on the Science Channel. And I said, Art Bell's got to get this guy on. I think we can pull out of there, and we can start making our oil over here. They would be so busy figuring out what they're going to do, they would stop their fighting. And he's got two plants, one in, I think, Wilkes-Barre or Harrisburg, and one in Pittsburgh. And then the other question is on this NAFTA thing and GATT. I think that was a disgrace that we did because Seeds of Fire. He's a public figure, Gordon Thomas. I don't know if you've heard of him, Art. There's a book out called China Behind the Attack on America. I think eventually the Chinese or foreign countries are going to want to take this country over. I've heard they had a Chinese general on another show, but it was like an alternative radio, and you can't always get it. And he says those people want to take over this country. We can't change the Middle East. I'd like your comments. We just, I think we have to start taking care of our own. I am so glad Ted Koppel did what he did the other night, Art. I am proud of him for what he did. I don't care what people say.
 
 [02:17:37] Art Bell:  
-All right, sir. All right. Thank you very much. So I take it you agree with that, with regard to taking care of our own. Absolutely. And you would have it done, as I understand it, through basically taxation of things produced overseas. Yes. That would be a very delicate thing to bring on board and to reach some sort of equilibrium without upsetting the whole apple cart, wouldn't it?
+All right, sir. All right. Thank you very much. So I take it you agree with that, with regard to taking care of our own, Joseph?
+
+[02:17:45] Joseph Meyer:  
+Absolutely.
+
+[02:17:46] Art Bell:  
+And you would have it done, as I understand it, through basically taxation of things produced overseas.
+
+[02:17:53] Joseph Meyer:  
+Yes.
+
+[02:17:55] Art Bell:  
+That would be a very delicate thing to bring on board and to reach some sort of equilibrium without upsetting the whole apple cart, wouldn't it?
 
 [02:18:02] Joseph Meyer:  
 That's for sure.
@@ -1952,7 +1976,13 @@ Yeah, hi. So glad to have you on. I repeat what the other caller said. It's wond
 Yes.
 
 [02:35:24] Caller 15:  
-Is he shorting the dollar? How can rest of us have cash if we don't have the dollar? And also, I'd like to repeat something that I heard on either ABC or NBC News. There was this gentleman, an employer, he employed people as computer programmers, and he did not want to go overseas. He wanted to help the American economy, but he couldn't afford to pay the what they usually pay Americans for being computer programmers. Yes. So his solution was simply to pay people in the United States what he would have paid overseas. So instead of paying $80,000 a year, he paid $20,000 a year, and many many Americans just filled up those jobs, and I.
+Is he shorting the dollar? How can rest of us have cash if we don't have the dollar? And also, I'd like to repeat something that I heard on either ABC or NBC News. There was this gentleman, an employer, he employed people as computer programmers, and he did not want to go overseas. He wanted to help the American economy, but he couldn't afford to pay the what they usually pay Americans for being computer programmers.
+
+[02:35:49] Joseph Meyer:  
+Yes.
+
+[02:35:49] Caller 15:  
+So his solution was simply to pay people in the United States what he would have paid overseas. So instead of paying $80,000 a year, he paid $20,000 a year, and many many Americans just filled up those jobs, and I.
 
 [02:36:02] Art Bell:  
 Oh, that's very- Hold on a second. That's extremely interesting. Could that be the way it unfolds, Joseph? That people just say, as that man did, "Look, I, I, I just, I can't do it. Here's all I can pay. Here's what I can afford. Here's the same amount of money I'd pay in Malaysia or something. Take the job or leave it." And people are at such a stage now where they're taking it.
@@ -2051,7 +2081,13 @@ Right.
 Right after that, we slowly started to see gold move up. In 1976, it was the first time we had gold trade over $100 an ounce. And then, as we started to see the inflationary pressures from what the money was being put into circulation to pay for Vietnam, we started to see gold move significantly higher. I think there is probably more gold out there and more being mined than we'd like to believe. But I think when you talk about silver, silver being an industrial metal with industrial applications, I think there's shortages of silver.
 
 [02:43:50] Art Bell:  
-Does silver have as much industrial application as it once did? Now, photography, traditional photography, has utilized silver, I believe. Yes. And all of that is in the middle of a sea change with the world converting to digital photography.
+Does silver have as much industrial application as it once did? Now, photography, traditional photography, has utilized silver, I believe.
+
+[02:44:00] Joseph Meyer:  
+Yes.
+
+[02:44:00] Art Bell:  
+And all of that is in the middle of a sea change with the world converting to digital photography.
 
 [02:44:07] Joseph Meyer:  
 Well, you're absolutely right about photography. As you know, silver has always had a very pronounced application in automotive.

@@ -2229,11 +2229,11 @@ I do, because we're all working longer and harder than ever before. We're workin
 [02:47:15] Art Bell:  
 They can't go out and buy you know a nice golden parachute.
 
-[02:47:20] Gerald Celente:  
-No.
+[02:47:19] Gerald Celente:  
+No. No.
 
 [02:47:20] Art Bell:  
-No. No. They're literally week to week, and I've been there in my life.
+No. They're literally week to week, and I've been there in my life.
 
 [02:47:23] Gerald Celente:  
 I know. I have too.

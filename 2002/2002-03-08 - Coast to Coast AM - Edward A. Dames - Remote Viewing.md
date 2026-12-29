@@ -461,10 +461,22 @@ And it's aligned right.
 Yeah.
 
 [00:39:12] Caller 5:  
-And you take that glass of water out a day or two later, and then drink it. No.
+And you take that glass of water out
+
+[00:39:13] Art Bell:  
+And drink it?
+
+[00:39:13] Caller 5:  
+A day or two later.
+
+[00:39:14] Art Bell:  
+And then drink it?
+
+[00:39:15] Caller 5:  
+No.
 
 [00:39:17] Art Bell:  
-No.
+No?
 
 [00:39:17] Caller 5:  
 And you take and you got a handful of warts, and you dip your hand into it.
@@ -473,7 +485,7 @@ And you take and you got a handful of warts, and you dip your hand into it.
 Warts? So the warts just then go away?
 
 [00:39:24] Caller 5:  
-Wart survivors.
+Warts are a virus.
 
 [00:39:25] Art Bell:  
 In other words, I've got you. All right, so pyramid power, he's saying, used over a glass of water will, he said, cure warts, and or every other virus. Well, then, how come the Egyptians led such relatively short lives? I'm wondering if that is true. I mean, what was the average lifespan of a human being during the time that the Egyptians ran everything?

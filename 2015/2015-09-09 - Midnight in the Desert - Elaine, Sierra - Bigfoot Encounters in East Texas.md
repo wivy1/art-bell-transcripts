@@ -742,13 +742,19 @@ Well, I'm, I just kind of gave. I work so hard to try to see him and all this, a
 Okay, bingo. That's the next question. That's where I was going to go. A lot of people say there is a distinctive smell about Bigfoot. Many, many say that.
 
 [00:56:51] Elaine:  
-Sometimes there is, and sometimes there isn't. I think they do bathe. We have a lot of lakes around here, you know, and because that night I had the face-to-face encounter. No smell whatsoever. Really,
+Sometimes there is, and sometimes there isn't. I think they do bathe. We have a lot of lakes around here, you know, and because that night I had the face-to-face encounter. No smell whatsoever.
+
+[00:57:03] Art Bell:  
+Really?
+
+[00:57:03] Elaine:  
+Nothing.
 
 [00:57:04] Art Bell:  
-Really,
+Really?
 
 [00:57:04] Elaine:  
-Nothing.
+Nothing. Nothing.
 
 [00:57:06] Art Bell:  
 So you think they bathe?
@@ -1020,8 +1026,11 @@ That's quite all right. Again, I see no reason to make this stuff up at all. And
 [01:14:45] Elaine:  
 About the guy down the road who got beat up.
 
+[01:14:49] Art Bell:  
+Okay.
+
 [01:14:49] Sierra:  
-Okay. Yeah.
+Yeah.
 
 [01:14:50] Art Bell:  
 Yeah. Hi, Sierra.

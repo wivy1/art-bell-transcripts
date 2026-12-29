@@ -1992,7 +1992,7 @@ that have come in, and New Hampshire, if you will. Although I've got them to Pet
 Oh my.
 
 [01:50:44] Wayne Green:  
-And Peterboro, B-U-R-R-O-W, Vermont. It's and Peterbilt, New Hampshire.
+And Peterburrow, B-U-R-R-O-W, Vermont. It's and Peterbilt, New Hampshire.
 
 [01:50:54] Art Bell:  
 You're only causing yourself trouble, Wayne.
@@ -2678,7 +2678,7 @@ Well, but can we? Now we have that lethal force being used against us by the FDA
 Well, how would you characterize the explosion at the Murrah Federal Building?
 
 [02:17:36] Wayne Green:  
-I'm not sure. I think that we do have to take into consideration people that are not sane. Yeah.
+I'm not sure. I think that we do have to take into consideration people that are not sane.
 
 [02:17:51] Art Bell:  
 Yeah. Well, all right. The Unabomber.

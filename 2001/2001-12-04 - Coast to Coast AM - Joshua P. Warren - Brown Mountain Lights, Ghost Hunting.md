@@ -1823,10 +1823,10 @@ And I had a story a couple of years ago. I was going to a yard sale, and it was 
 Ah.
 
 [02:20:33] Caller 10 (Eric):  
-So anyway, he took me over to his house. He showed me to the backyard, and he showed me this pile of rocks by these bushes, and he says, "Oh, you know, my wife's very sensitive about things and refuses to go anywhere near this pile of rocks." Then he took me up to the third story of this old house, and he said, "My son, my little boy, comes downstairs terrified in the middle of the night, refuses to tell me or my wife what's frightening him." Then he took me to the front planter there in front of the house, and he showed me a bone. And I said, "Well, you know, back in the '80s, there was a lot of murders around here, and I think you should turn this in." Well, he told me, "Well, I'm deathly afraid of my property value; it was going down to nothing." So of course, I contacted the police department, the sheriff's department, and to no avail.
+So anyway, he took me over to his house. He showed me to the backyard, and he showed me this pile of rocks by these bushes, and he says, "Oh, you know, my wife's very sensitive about things and refuses to go anywhere near this pile of rocks." Then he took me up to the third story of this old house, and he said, "My son, my little boy, comes downstairs terrified in the middle of the night, refuses to tell me or my wife what's frightening him." Then he took me to the front planter there in front of the house, and he showed me a bone. And I said, "Well, you know, back in the '80s, there was a lot of murders around here, and I think you should turn this in." Well, he told me, "Well, I'm deathly afraid of my property value; it was going down to nothing." So of course, I contacted the police department, the sheriff's department, and to no avail. And-
 
-[02:21:30] Art Bell:  
-And what do you mean to no avail? I would think human remains would be of high interest.
+[02:21:31] Art Bell:  
+What do you mean to no avail? I would think human remains would, would be of high interest.
 
 [02:21:36] Caller 10 (Eric):  
 Well, I certainly would too. And the best thing I got out of him, I said, "Well, you know, I'm going to just go back and get that bone." He said, and one of the sheriff said, "No, no, you know, you don't want ramifications if you know, you have a human bone, blah, blah, blah."

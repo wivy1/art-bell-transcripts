@@ -1333,7 +1333,13 @@ I was in the Kremlin, you know.
 I know. Anyway, let me just say on this Bill Clinton thing on welfare.
 
 [01:47:50] Art Bell:  
-By the way, you know when I was there, you know there's a photograph of me right in front of the Kremlin wall. And I. That's right. And the only graffiti that I saw on that entire wall said something like "Charlie was here."
+By the way, you know when I was there, you know there's a photograph of me right in front of the Kremlin wall. And I-
+
+[01:47:58] Caller 19 (Charlie):  
+Is that right?
+
+[01:47:58] Art Bell:  
+That's right. And the only, the only graffiti that I saw on that entire wall said something like "Charlie was here."
 
 [01:48:05] Caller 19 (Charlie):  
 Yeah, right. Anyway, let me just say on this Clinton thing on the welfare thing, it goes to show you that Bill Clinton is a guy with a backbone who will stand up to his own party, as opposed to Bob Dole, who couldn't even stand up to his own party on abortion. It goes to show you that-
@@ -1432,7 +1438,19 @@ I'm doing. I was calling about the drug problem.
 Yes.
 
 [01:53:53] Caller 20:  
-I don't have the answer, but you were talking supply and demand. That's right. The only way to reduce the demand is all these eleven, twelve, thirteen through seventeen, or whatever. They got to start getting busted. Why? We got to catch them first.
+I don't have the answer, but you were talking supply and demand.
+
+[01:53:57] Art Bell:  
+That's right.
+
+[01:53:57] Caller 20:  
+The only way to reduce the demand is all these eleven, twelve, thirteen through seventeen, or whatever. They got to start getting busted.
+
+[01:54:07] Art Bell:  
+Well, I-
+
+[01:54:07] Caller 20:  
+You got to catch them first.
 
 [01:54:09] Art Bell:  
 And what do you do with them when you bust them?
@@ -2023,10 +2041,10 @@ Why?
 Because it's the risk. It's the risk of being alive. You know, people people live and die all the time, and things live and die all the time. That's part of being alive.
 
 [02:27:26] Art Bell:  
-Things live and die all the time as part of being alive, right? That's true. But I don't understand how that supports your argument. Okay.
+Things live and die all the time as part of being alive, right? That's true. But I don't understand how that supports your argument.
 
 [02:27:34] Caller 28:  
-Individual responsibility. You know, people should take responsibility for what their actions, what they do, and what they don't do.
+Okay. Individual responsibility. You know, people should take responsibility for what their actions, what they do, and what they don't do.
 
 [02:27:42] Art Bell:  
 Now it sounds like you're arguing for legalization.

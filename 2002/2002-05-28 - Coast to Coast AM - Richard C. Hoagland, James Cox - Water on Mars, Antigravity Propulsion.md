@@ -905,7 +905,13 @@ A Skilsaw motor.
 Yes.
 
 [00:44:50] Art Bell:  
-Really, to rotate these lead weights and produce apparently quite a bit of centrifugal force.
+Really, to rotate these lead weights-
+
+[00:44:57] James Cox:  
+Mm-hmm.
+
+[00:44:58] Art Bell:  
+And produce apparently quite a bit of centrifugal force, yes?
 
 [00:45:01] James Cox:  
 Yes, the force builds up quite rapidly with speed. It's if you double the RPM, the force increases as the square, or in other words, four times the amount.

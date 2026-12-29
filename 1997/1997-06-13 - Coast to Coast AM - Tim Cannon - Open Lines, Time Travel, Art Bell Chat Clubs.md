@@ -333,7 +333,13 @@ And I got my hand up on the door to push through the door, and I wanted to go th
 Right.
 
 [00:28:27] Caller 2 (Joyce):  
-And I ran down. Medical records is on the ground floor. Sure. Tried to run down two flights of stairs.
+And I ran down. Medical records is on the ground floor.
+
+[00:28:33] Art Bell:  
+Sure.
+
+[00:28:33] Caller 2 (Joyce):  
+Tried to run down two flights of stairs.
 
 [00:28:35] Art Bell:  
 Sure.
@@ -609,7 +615,13 @@ Okay. Okay.
 Yes.
 
 [00:39:34] Caller 5 (Darren):  
-My name is Darren. Yes. Calling from Kodiak, Alaska.
+My name is Darren.
+
+[00:39:38] Art Bell:  
+Yes.
+
+[00:39:38] Caller 5 (Darren):  
+I'm calling from Kodiak, Alaska.
 
 [00:39:40] Art Bell:  
 Okay.
@@ -693,7 +705,13 @@ Hi. On your Timothy McVeigh deal, a lot of people are talking about how he didn'
 Yeah.
 
 [00:56:12] Caller 6 (Herb):  
-And I think he knew what was coming, and he's going to take his punishment and stand up like a soldier would. Yeah. I don't agree with what he did. I think it was totally wrong.
+And I think he knew what was coming, and he's going to take his punishment and stand up like a soldier would.
+
+[00:56:20] Art Bell:  
+Yeah.
+
+[00:56:20] Caller 6 (Herb):  
+I don't agree with what he did. I think it was totally wrong.
 
 [00:56:23] Art Bell:  
 No, I actually agree with you. I think he took it in that way, didn't flinch, knew it was coming, knew he did it, is ready to stand and pay for his crime. I would bet almost that he's the kind of guy who might even not allow his attorneys to appeal, so that the death sentence might be carried out sooner.
@@ -1317,7 +1335,13 @@ Those are reused, yes.
 So what are you talking about?
 
 [01:24:41] Caller 14 (Mike):  
-The large main fuel tank. Yes. It is claimed that it burns up over the Indian Ocean right now.
+The large main fuel tank.
+
+[01:24:43] Art Bell:  
+Yes.
+
+[01:24:43] Caller 14 (Mike):  
+It is claimed that it burns up over the Indian Ocean right now.
 
 [01:24:46] Art Bell:  
 Yes.
@@ -1866,7 +1890,13 @@ Right.
 I mean, when I get somebody who sounds so good as that guy did, so credible, whether you want to believe it or not, and you know it's one of those believe it or not things, but to me he sounded really credible. I was so stunned that I couldn't think of cool questions.
 
 [01:47:55] Caller 20 (Andy):  
-Well, I do have a comment about wanting to believe it. Yeah. I think that one of the reasons that we want to believe it is because having people come back from the future gives us a positive outlook on the future. It makes us believe that because a lot of people are going around saying there isn't going to be a future, and when we see these people coming back from
+Well, I do have a comment about wanting to believe it.
+
+[01:47:58] Art Bell:  
+Yeah.
+
+[01:47:58] Caller 20 (Andy):  
+I think that one of the reasons that we want to believe it is because having people come back from the future gives us a positive outlook on the future. It makes us believe that because a lot of people are going around saying there isn't going to be a future, and when we see these people coming back from
 
 [01:48:13] Art Bell:  
 That's a good point. That's a very good point. In other words, obviously there is a future if they're coming back.
@@ -3406,7 +3436,13 @@ All right, and eventually you've got 200 mice.
 Right.
 
 [03:04:07] Caller 34:  
-And then all of a sudden, you know, you got 64,000 mice. Yep. Because you keep adding, you double the food every day, without fail. And then, quite simply, once you start taking the food away, all of a sudden the population stops, starts dropping back down.
+And then all of a sudden, you know, you got 64,000 mice.
+
+[03:04:12] Art Bell:  
+Yep.
+
+[03:04:12] Caller 34:  
+Because you keep adding, you double the food every day, without fail. And then, quite simply, once you start taking the food away, all of a sudden the population stops, starts dropping back down.
 
 [03:04:23] Art Bell:  
 Not to mention all that mice sex.

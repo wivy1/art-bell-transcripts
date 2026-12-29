@@ -158,7 +158,13 @@ And the first thing I turned around, I asked him, I asked the sergeant on duty, 
 So in other words, the resources you had were occupied sub hunting.
 
 [00:09:02] Chris:  
-Some about 2,000 miles away. Yes. Uh-huh. And next thing that what happened is I said to them, "Well, where is the F1 Mirage?" I don't know if you can explain to your audience what that is. That's a French built fighter jet.
+Some about 2,000 miles away. Yes.
+
+[00:09:05] Art Bell:  
+Uh-huh.
+
+[00:09:05] Chris:  
+And next thing that what happened is I said to them, "Well, where is the F1 Mirage?" I don't know if you can explain to your audience what that is. That's a French built fighter jet.
 
 [00:09:19] Art Bell:  
 I would imagine South Africa purchased them from France.
@@ -695,7 +701,13 @@ You did.
 Yes.
 
 [00:38:30] Art Bell:  
-All right. There is so much more to tell, General, but I've got a couple of questions I've got to get in. Sure. Number one, why have you decided to talk about this now?
+All right. There is so much more to tell, General, but I've got a couple of questions I've got to get in.
+
+[00:38:35] Chris:  
+Sure.
+
+[00:38:36] Art Bell:  
+Number one, why have you decided to talk about this now?
 
 [00:38:41] Chris:  
 A few, but I heard, I saw these television broadcasts about the person by the name of Bob Lazar. Is that correct?
@@ -1058,7 +1070,19 @@ I don't know if I'd say tortured. I think in a way they may be tortured, especia
 There is
 
 [00:59:32] Brendan Cook:  
-There and not be able to interact with your loved ones. Sure. Figure out why you know why you can't do that.
+Sit there and not be able to interact with your loved ones and-
+
+[00:59:34] Art Bell:  
+Sure.
+
+[00:59:34] Brendan Cook:  
+Figure out why, you know-
+
+[00:59:36] Art Bell:  
+Sure.
+
+[00:59:36] Brendan Cook:  
+Why you can't do that.
 
 [00:59:38] Art Bell:  
 There is the concept of purgatory, and then there's also the fact that many don't seem to be aware, or at least for some period of time, that they're dead, even dead.
@@ -2483,7 +2507,13 @@ Yes, but you run across that with living people every day.
 Yes. But they're living, and so you can un. Well, okay. Number sixteen.
 
 [02:20:26] Brendan Cook:  
-Okay. Well, on this one, this was in the mausoleum also, and this kind of could bring you back to what you were mentioning before about the power of suggestion. Yeah. Because when I heard this on the tape, well, first of all, I'll set it up. You're going to hear a guy saying- this was a guy that accompanied us to the mausoleum- saying, "Can you come out and talk to us, please?"
+Okay. Well, on this one, this was in the mausoleum also, and this kind of could bring you back to what you were mentioning before about the power of suggestion.
+
+[02:20:40] Art Bell:  
+Yeah.
+
+[02:20:40] Brendan Cook:  
+Because when I heard this on the tape, well, first of all, I'll set it up. You're going to hear a guy saying- this was a guy that accompanied us to the mausoleum- saying, "Can you come out and talk to us, please?"
 
 [02:20:55] Art Bell:  
 Uh-huh.

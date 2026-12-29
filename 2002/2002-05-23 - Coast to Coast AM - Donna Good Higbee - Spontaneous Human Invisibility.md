@@ -1775,10 +1775,22 @@ Oh, I see.
 You see where I'm going?
 
 [02:30:49] Art Bell:  
-Yeah. In other words, some missing important section of the soul would be a common feature in both. Yes.
+Yeah. In other words, some missing important section of the soul-
+
+[02:30:56] Caller 9 (Michael):  
+Uh-huh.
+
+[02:30:56] Art Bell:  
+Would be a common feature in both, yes?
 
 [02:30:58] Caller 9 (Michael):  
-Right. Okay. And when they don't, and that is why they do perceive nothing because they have something lacking.
+Right.
+
+[02:30:59] Art Bell:  
+Okay.
+
+[02:31:00] Caller 9 (Michael):  
+And when they- and when they don't, and that is why they do perceive nothing because they have something lacking.
 
 [02:31:07] Art Bell:  
 Well, one might argue there's a lot of soulless people walking around out there.

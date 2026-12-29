@@ -1472,7 +1472,7 @@ Well, and when the sun goes to 27 degrees Sagittarius on December 21st of 2012, 
 All right, you predicted a horrible event on the East Coast in the spring, May specifically, that would lead to the movement of hundreds of thousands, if not millions, of people, and of course, you coincide that with the low part in the market too. But what is it you're predicting specifically? Can you give us any more specifics? What are you talking about?
 
 [02:07:18] Sean David Morton:  
-I think that there is. This is one other kind of interesting piece of information that came from that I forgot to mention that came from this Pentagon colonel that there were. She said that there were 36 vials. They assumed that there were 36 vials of a deviant strain of smallpox, of which they recovered 30, 34 of the 36. She claims, and there were two more of these virals, deviant strain of smallpox. And I
+I think that there is. This is one other kind of interesting piece of information that came from that I forgot to mention that came from this Pentagon colonel that there were. She said that there were 36 vials. They assumed that there were 36 vials of a deviant strain of smallpox, of which they recovered 30, 34 of the 36. She claims, and there were two more of these virals, deviant strain of smallpox. And I think, why is it- why is it deviant?
 
 [02:07:44] Art Bell:  
 She didn't happen to mention where these deviant strains of smallpox came from, did she?
@@ -1694,10 +1694,10 @@ Yes, I do. Look at when the quake happened. It happened very early in the mornin
 Yeah, that's right.
 
 [02:22:49] Sean David Morton:  
-China Lake, always under the Naval Weapons Center, is that California is according to geologists quote spreading out nicely. Unfortunately, California is crushing Oregon and Washington, which is why you have these very big quakes, deep quakes underneath Seattle back in February, which I think will lead to the eruption of Mount Rainier, at least first Mount Baker anyway, and then Mount Rainier coming up in the spring of 2003 through 2004. I think that somebody somewhere has decided that they're willing to risk quakes in less populated areas like Oregon, Washington, or lose Oregon and Washington and not have the rupturing quakes in California, which would of course wipe out the fifth largest economy in the world, 60% of our computer industry, most of our defense, probably half of the agriculture in the United States. If California was a slide into the ocean tomorrow, that's it. I mean, bink goes the world. It's you would have
+China Lake, always under the Naval Weapons Center, is that California is according to geologists quote spreading out nicely. Unfortunately, California is crushing Oregon and Washington, which is why you have these very big quakes, deep quakes underneath Seattle back in February, which I think will lead to the eruption of Mount Rainier, at least first Mount Baker anyway, and then Mount Rainier coming up in the spring of 2003 through 2004. I think that somebody somewhere has decided that they're willing to risk quakes in less populated areas like Oregon, Washington, or lose Oregon and Washington and not have the rupturing quakes in California, which would of course wipe out the fifth largest economy in the world, 60% of our computer industry, most of our defense, probably half of the agriculture in the United States. If California was to slide into the ocean tomorrow, that's it. I mean, bink goes the world. It's- you would have-
 
 [02:23:43] Art Bell:  
-Only 20% of the economy, I believe.
+Fully 20% of the economy, I believe.
 
 [02:23:46] Sean David Morton:  
 Yeah, you know, you just you can't afford to lose it. So I think that there's a whole project that was developed from Shockwave to basically trigger these various explosions, and I think that that same military technology, which is very easy-you take three extra low frequency waves, you triangulate them, and you collapse things. You know, heck, they've got sonic drillers now that actually use sound that can virtually vaporize mountains. They just move into it, and most of that underground drilling technology has been moved to or has been used over the last 10 years. Is being used to build gigantic underground bases in Australia, Pine Gap in the outback, where you talked about all those UFOs there.

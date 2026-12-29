@@ -2402,7 +2402,7 @@ I would be just as depressed as my life would be over, just as you say. I love b
 It would literally destroy the quality of life in America.
 
 [02:31:06] Caller 17 (Steve):  
-It sure would. It sure. I would miss it terribly, and it's you know. But I think it's going to happen. I think that we're on the verge of releasing you know the fact that it's actually here in the United States because that they were talking about two cases in-
+It sure would. It sure. I would miss it terribly, and it's you know. But I think it's going to happen. I think that we're on the verge of releasing you know the fact that it's actually here in the United States because that they were talking about two cases in Denver.
 
 [02:31:21] Art Bell:  
 I know. Do you think that gorging yourself now on quarter pounders and such would help at all? I mean, really packing them in right now, before they lower the boom. Probably wouldn't help, would it?
@@ -2525,10 +2525,22 @@ Well, that's a pretty smug attitude, I'd say.
 I know that's an attitude.
 
 [02:38:32] Art Bell:  
-However, if you've really gone off grid, then you've earned it. All right, you can have that attitude. So, to Californians, you say-
+However, if you've really gone off grid, then you've earned it.
+
+[02:38:36] Caller 19 (Keith):  
+All right.
+
+[02:38:36] Art Bell:  
+You can have that attitude. So, to Californians, you say-
 
 [02:38:40] Caller 19 (Keith):  
-That's right. All right, they use it and they use it and they abuse it.
+That's right.
+
+[02:38:40] Art Bell:  
+All right.
+
+[02:38:41] Caller 19 (Keith):  
+They use it and they use it and they abuse it.
 
 [02:38:44] Art Bell:  
 Right.

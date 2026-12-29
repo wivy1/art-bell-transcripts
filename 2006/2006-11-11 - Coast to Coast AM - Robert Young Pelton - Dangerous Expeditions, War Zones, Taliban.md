@@ -324,10 +324,16 @@ Yes, Art. How you doing? I've talked to you in the past. I was wondering, do you
 I think to some degree I do.
 
 [00:27:06] Caller 6 (Chuck):  
-Yeah. Well, I was in a remote Eskimo village, and you posted my picture on your website years ago with some mammoth tusks, and I buy tusks and stuff from the.
+Yeah. Well, I was in a remote Eskimo village, and you posted my picture on your website years ago with some mammoth tusks, and I buy tusks and stuff from the-
 
 [00:27:16] Art Bell:  
-I remember you. Yeah. Oh yes.
+I remember you.
+
+[00:27:17] Caller 6 (Chuck):  
+Yeah.
+
+[00:27:17] Art Bell:  
+Oh yes.
 
 [00:27:18] Caller 6 (Chuck):  
 Yeah. Well, this village, and I was talking to a lady, and it used to be a wonderful village. Everybody hunted and got along, and I said, "What happened?" You know, because people are on drugs and they're not hunting anymore. And she called it the curse of the Ipiutak. Where in their yard they buried up an ancient, they dug up an ancient burial of this really strange culture that kind of seemed like it came from another planet or something. But they had elaborate. You know, death masks and all kinds of stuff. Where most the Eskimos used to put their dead out on the ice, and this culture didn't. But she said ever since then that all these weird things had happened. The village was fighting with each other. Nobody's hunting, and it just-it was an interesting story. I just was curious if you, you know, I heard some.

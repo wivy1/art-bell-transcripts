@@ -104,7 +104,13 @@ Now-
 Space is a good place for one of those.
 
 [00:10:43] Richard C. Hoagland:  
-Space is perfect. Sure. People looked at me in the last couple of days when I'm talking about this, and they say, "Are you out of your mind? We have to keep nuclear power out of space." And I said, "Have you forgotten that big bright thing up there called the sun?" I mean, the only place that nuclear power really belongs is in space.
+Space is perfect.
+
+[00:10:44] Art Bell:  
+Sure.
+
+[00:10:44] Richard C. Hoagland:  
+So people looked at me in the last couple of days when I'm talking about this, and they say, "Are you out of your mind? We have to keep nuclear power out of space." And I said, "Have you forgotten that big bright thing up there called the sun?" I mean, the only place that nuclear power really belongs is in space.
 
 [00:10:59] Art Bell:  
 The only, the only problem that I see is getting it from here to space.
@@ -907,7 +913,13 @@ No, he didn't promote it. All I'm saying is that he identified it.
 I see.
 
 [00:55:08] Edward Tenner:  
-He wrote about it in his report. I see. And they were published only recently.
+He wrote about it in his report.
+
+[00:55:10] Art Bell:  
+I see.
+
+[00:55:11] Edward Tenner:  
+And they were published only recently.
 
 [00:55:13] Art Bell:  
 Okay. Why did Rancho Santa Fe, now best known as the last home of the Heaven's Gate movement, and I remember them well, fail in its original existence as a eucalyptus farm for railroad ties?
@@ -1679,7 +1691,19 @@ Hi, Art. My name is Dennis. I'm from Reno.
 Yes, sir.
 
 [01:43:08] Caller 10 (Dennis):  
-And I'm going to talk to you about something I saw back in '79 and '80. But I wanted to mention first, it was interesting. You're talking about technological equipment breaking down on you. That's right. Took me several times to get through to you, and I tried to use my cell phone. And as soon as I would get on, put hold by your producer, it would go dead.
+And I'm going to talk to you about something I saw back in '79 and '80. But I wanted to mention first, it was interesting. You're talking about technological equipment breaking down on you.
+
+[01:43:19] Art Bell:  
+That's right.
+
+[01:43:20] Caller 10 (Dennis):  
+Took me several times to get through to you, and I tried to use my cell phone. And as soon as I would get on, put hold by your
+
+[01:43:26] Art Bell:  
+Ah, well, cell phones-
+
+[01:43:27] Caller 10 (Dennis):  
+producer, it would go dead.
 
 [01:43:29] Art Bell:  
 I don't have a producer, sir. I answer the phones myself. The cell phones are an example of technology gone in reverse.
@@ -2329,7 +2353,25 @@ I have seen things in time, but it's always in the past. I have these. I don't k
 What do you mean? You see things after they've occurred?
 
 [02:08:04] Caller 18 (Darren):  
-Kind of a waking dream, where you're somebody else and you're in a different time. Right. And you, like maybe a trolley car goes past at the same time as a truck goes past, and you flip back into reality. Does that? I don't. That sounds really weird. I know. But is it possible that people that cause this effect in machines, not just the static of walking across the floor and hitting a computer, because even if you have one of those little anti-static straps on, right? I can sit down and crash almost anyone's computer I know. And so I'm thinking, perhaps it's people that have certain. I guess it would be a psychic anomaly because I don't have any control over it. I don't think. I don't think that makes it an ability. Having no control over it, how can it be an ability? It's more of a side effect, I guess.
+Kind of a waking dream, where you're somebody else and you're in a different time.
+
+[02:08:09] Art Bell:  
+Right.
+
+[02:08:10] Caller 18 (Darren):  
+And you, like maybe a trolley car goes past at the same time as a truck goes past, and you flip back into reality.
+
+[02:08:19] Art Bell:  
+Hmm.
+
+[02:08:20] Caller 18 (Darren):  
+Does that- I don't- That sounds really weird. I know. But is it possible that people that cause this effect in machines, not just the static of walking across the floor and hitting a computer, because even if you have one of those little anti-static straps on,
+
+[02:08:37] Art Bell:  
+Right.
+
+[02:08:38] Caller 18 (Darren):  
+I can sit down and crash almost anyone's computer I know. And so I'm thinking, perhaps it's people that have certain. I guess it would be a psychic anomaly because I don't have any control over it. I don't think. I don't think that makes it an ability. Having no control over it, how can it be an ability? It's more of a side effect, I guess.
 
 [02:08:58] Art Bell:  
 Yeah, if you had control over you would obviously exercise it, and probably choose most times not to kill something, right?
@@ -2541,7 +2583,13 @@ How are you doing, Art?
 I'm doing all right, sir.
 
 [02:25:40] Caller 23:  
-You know, you talked earlier about technology biting us in the butt. Yeah. And you know what? I kind of have the opposite effect here, where it didn't work. September 11 changed all of that. Where we had all this technology, bomb-sniffing dogs, and the X-ray machines, and the metal detectors, and we didn't use them. Now all of a sudden we do. Doesn't seem to bother people now.
+You know, you talked earlier about technology biting us in the butt.
+
+[02:25:44] Art Bell:  
+Yeah.
+
+[02:25:44] Caller 23:  
+And you know what? I kind of have the opposite effect here, where it didn't work. September 11 changed all of that. Where we had all this technology, bomb-sniffing dogs, and the X-ray machines, and the metal detectors, and we didn't use them. Now all of a sudden we do. Doesn't seem to bother people now.
 
 [02:26:07] Art Bell:  
 Well, you're absolutely right.

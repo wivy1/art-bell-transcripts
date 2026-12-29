@@ -419,7 +419,13 @@ The problem is getting there.
 Richard, question: This 11-day mission, had it gone okay?
 
 [00:44:47] Richard C. Hoagland:  
-And it still might. We don't know all the answers. The engineers, I'm sure, are working overtime tonight. Sure. There is backup coolant. They may be able to close valves in the inhabited part of the shuttle. You know, the mid deck or the cabin, and you know the break may not be out by the radiators. It may be somewhere where they can get access to it and switch from one feed to another. And I mean, we I do not know the engineering that well, so we'll just have to wait and see. The fact that they're going to have meetings all night indicates to me that they think they've got a possible fix.
+And it still might. We don't know all the answers. The engineers, I'm sure, are working overtime tonight.
+
+[00:44:52] Art Bell:  
+I'm sure.
+
+[00:44:53] Richard C. Hoagland:  
+There is backup coolant. They may be able to close valves in the inhabited part of the shuttle. You know, the mid deck or the cabin, and you know the break may not be out by the radiators. It may be somewhere where they can get access to it and switch from one feed to another. And I mean, we I do not know the engineering that well, so we'll just have to wait and see. The fact that they're going to have meetings all night indicates to me that they think they've got a possible fix.
 
 [00:45:21] Art Bell:  
 They're going to work on it anyway. Yeah, NASA.
@@ -455,10 +461,16 @@ Yep.
 Wow.
 
 [00:45:51] Richard C. Hoagland:  
-King.
+Ching!
 
 [00:45:52] Art Bell:  
-$500 million each time. Wow. So they're going to be probably looking real hard at what went wrong.
+$500 million-
+
+[00:45:54] Richard C. Hoagland:  
+Yep.
+
+[00:45:54] Art Bell:  
+Each time. Wow. So they're going to be probably looking real hard at what went wrong.
 
 [00:46:00] Richard C. Hoagland:  
 Well, obviously, and if they can possibly fix, as I said, they may have backup coolant on board. I mean, it's like having antifreeze in the desert or water. If your radiator boils over, you want spare water so you can get limp home. They may have thought of this as a contingency because it's a mechanical system; it could break. They might have to refill it if they can find the leak and plug it. Then it's like filling your radiator. But the question is, where is the leak? Is it inside or outside? Could they get to it in spacesuits?
@@ -2513,7 +2525,13 @@ Man, I'm looking at these pictures too, and it's incredible.
 I know,
 
 [02:38:50] Caller 12:  
-And it's the fact that you could maybe look at what we have one set of parallel lines and say, okay, but you know, you've got parallel lines all over the place, going horizontally and vertically. I agree, and even to the point where you can see large courtyards in the middle of buildings.
+And it's the fact that you could maybe look at what we have one set of parallel lines and say, okay, but you know, you've got parallel lines all over the place, going horizontally and vertically.
+
+[02:39:00] Art Bell:  
+I agree.
+
+[02:39:01] Caller 12:  
+And even to the point where you can see large courtyards in the middle of buildings.
 
 [02:39:05] Art Bell:  
 So it would appear.
@@ -2741,7 +2759,13 @@ Yes, first time I've ever called.
 Well, okay.
 
 [02:48:32] Caller 15:  
-It's great. Look, I want to suggest a guest for you that would really be a good thing for you. He's an anti-drug prohibition warrior, Joseph McNamara. Yes. Know who he is?
+It's great. Look, I want to suggest a guest for you that would really be a good thing for you. He's an anti-drug prohibition warrior, Joseph McNamara.
+
+[02:48:43] Art Bell:  
+Yes.
+
+[02:48:43] Caller 15:  
+Know who he is?
 
 [02:48:44] Art Bell:  
 I've heard the name. Yes, of course.
@@ -3068,7 +3092,13 @@ It's nothing to do with UFOs. I guess in a way it is UFO sighting, but I was jus
 Well, lucky you.
 
 [03:17:23] Caller 20 (Joe):  
-Yes, and not too far from the airport, so I could see the traffic coming and going. So I see many planes and stuff like that. Sure. I was just changing on changing a CD, putting a CD on, and from my peripheral vision, there came- it was like a camera flash. And at first, I just looked, and I- it seemed kind of strange because it wasn't coming from the apartment across. It was like it seemed like to just be happening, like about eight or so feet from the window. And I just kind of forgot about it for about five. So I was thinking about. I was thinking, what was that? And my girlfriend was coming from the kitchen towards me, and it happened again. And she said, "What was that?" And all I really want to know is, we try. You know, we can't figure out what it is. We know it's not from the apartment across from us. It seems by triangulation where she was looking from, she sees the sky on the other side. She doesn't see the apartment building like I do. So it seems like it couldn't have come from there from her point of view either.
+Yes, and not too far from the airport, so I could see the traffic coming and going. So I see many planes and stuff like that.
+
+[03:17:31] Art Bell:  
+Sure.
+
+[03:17:32] Caller 20 (Joe):  
+I was just changing on the- changing a CD, putting a CD on, and from my peripheral vision, there came- it was like a camera flash. And at first, I just looked, and I- it seemed kind of strange because it wasn't coming from the apartment across. It was like it seemed like to just be happening, like about eight or so feet from the window. And I just kind of forgot about it for about five. So I was thinking about. I was thinking, what was that? And my girlfriend was coming from the kitchen towards me, and it happened again. And she said, "What was that?" And all I really want to know is, we try. You know, we can't figure out what it is. We know it's not from the apartment across from us. It seems by triangulation where she was looking from, she sees the sky on the other side. She doesn't see the apartment building like I do. So it seems like it couldn't have come from there from her point of view either.
 
 [03:18:38] Art Bell:  
 So it was just a gigantic flash of light, like
@@ -3384,6 +3414,12 @@ Okay. Like out of curiosity, exactly, how big is this vocal minority, as far as 
 
 [03:39:03] Art Bell:  
 Oh, they're big. They're big. Believe me,
+
+[03:39:06] Caller 24 (Richard):  
+No, but-
+
+[03:39:07] Art Bell:  
+They're big.
 
 [03:39:07] Caller 24 (Richard):  
 Like the percentage of the United States population. Exactly. What does that add up to, as far as how few million? You know.

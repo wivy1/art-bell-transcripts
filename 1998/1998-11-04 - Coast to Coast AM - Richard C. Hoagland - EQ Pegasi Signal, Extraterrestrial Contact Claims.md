@@ -540,7 +540,13 @@ Yes.
 Then the hair grows back, and what does he do? For his last act, his big finale, he pulls down the temple's towers, the pillars, which is a metaphor for shattering the current paradigm.
 
 [00:34:30] Art Bell:  
-Well, certainly, a spacecraft arriving in our vicinity and to our planet would shatter into little teeny pieces, just about everything.
+Well, certainly, a spacecraft arriving in our vicinity and to our planet would shatter-
+
+[00:34:39] Richard C. Hoagland:  
+Yep.
+
+[00:34:39] Art Bell:  
+Into little teeny pieces, just about everything.
 
 [00:34:44] Richard C. Hoagland:  
 Yep. Now, given that we know that there is hyperdimensional technology, that we can see it on the shuttle videos, that we have all kinds of reports that you get every single night from Peter Davenport going back to the '40s and before of weird things going bump in the night, you know, flitting around. The idea that a real interstellar spaceship has to crawl along at a mere 4,000 miles per second is ludicrous.

@@ -1213,10 +1213,40 @@ Yes.
 And that one, you can see the watermark on it if you go to the National Archives, and that tells you the name of the company, and it gives you the dictation onion skin, and you find out when it was made, and it fits. Everything's okay on that score. The security marking on it was top secret, restricted, and a whole bunch of people, including the government, said, "Oh, that wasn't in use at that time. Obviously, a fraud." Well, the General Accounting Office, when they were doing a search for Roswell stuff for Congressman Steven Schiff, noted that at one of the facilities they were visiting, several instances of the use of top secret restricted, even though they had been told, "Majestic 12" in quotes, in parentheses, that it was not in use at that time. Now, I tried to get copies of those. They said, "Stan, the stuff's classified. You can't get copies." We couldn't make copies.
 
 [01:55:05] Art Bell:  
-Well, as I recall, the congressman was woefully disappointed in that a great deal. How much of that information was? Who knows? I didn't know if it was the word, destroyed or lost or misplaced, or
+Well, as I recall, the congressman was woefully disappointed in that a great deal- How much of that information was-
+
+[01:55:14] Stanton Friedman:  
+Who knows?
+
+[01:55:17] Art Bell:  
+Destroy-
+
+[01:55:17] Stanton Friedman:  
+You mean-
+
+[01:55:17] Art Bell:  
+I didn't-
+
+[01:55:19] Stanton Friedman:  
+Made to disappear.
+
+[01:55:19] Art Bell:  
+I don't know, you use the word "destroy" or "lost" or-
+
+[01:55:23] Stanton Friedman:  
+Well-
+
+[01:55:24] Art Bell:  
+"Misplaced" or-
 
 [01:55:25] Stanton Friedman:  
-Who knows? You don't get to see a lot of very highly classified, top secret, code word stuff. It's very hard to find. And one of the things, one of the many mis, false notions that people have is that everything is automatically declassified after so many years. Well, the Eisenhower Library, as of two years ago, still had 300,000 pages of classified material.
+Who knows?
+
+[01:55:26] Art Bell:  
+What do you think?
+
+[01:55:26] Stanton Friedman:  
+You don't get to see a lot of very highly classified, top secret, code word stuff. It's very hard to find. And one of the things, one of the many mis, false notions that people have is that everything is automatically declassified after so many years. Well, the Eisenhower Library, as of two years ago, still had 300,000 pages of classified material.
 
 [01:55:48] Art Bell:  
 That's a lot.

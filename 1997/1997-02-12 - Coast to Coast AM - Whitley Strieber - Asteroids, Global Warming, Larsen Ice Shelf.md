@@ -919,7 +919,13 @@ I would have a lot of questions also. Thank you, caller. For example, Whitley, l
 We'd be in trouble. It would be in big trouble if it was that close.
 
 [01:36:50] Art Bell:  
-Wouldn't we irradiate all of that material? Some of which would still be pretty good size. Yes, and would come down radioactive.
+Wouldn't we irradiate all of that material, some of which would still be pretty good size,
+
+[01:36:58] Whitley Strieber:  
+Yes.
+
+[01:36:58] Art Bell:  
+and would come down radioactive?
 
 [01:37:00] Whitley Strieber:  
 We would. We could easily create a much worse situation doing that. That's correct. Quite correct.

@@ -531,7 +531,7 @@ I've listened to that, and I suppose the measured response I should give to it i
 Okay.
 
 [01:08:01] Malachi Martin:  
-In 1960, there are elements in it which belong in the text.
+In 1960. There are elements in it which belong in the text.
 
 [01:08:11] Art Bell:  
 So, in other words,
@@ -561,7 +561,7 @@ More so. Yeah.
 Much more.
 
 [01:08:58] Malachi Martin:  
-Much more so. The, without again, you know, are stepping very carefully.
+Much more so. The, without again, you know, Art, stepping very carefully.
 
 [01:09:06] Art Bell:  
 Yes, sir.
@@ -783,7 +783,13 @@ Oh, I do.
 Capacity of touch them, Princess. I am a citizen. I vote. You're a citizen. You vote. But we know you and I. But that by the time our vote, which we faithfully record each time there's an election, local, state, or federal, or presidential, that by the time it reaches those who make the laws which govern us, it is much diluted because of our political system. And we know that decisions are made, not at the will of the American people, for instance, or the will of the Canadian people, but at the will of people who govern the flow of capital and capital goods throughout the world each day, on which our world now depends, that is such a hazardous situation, as we've all learnt watching the Asian tigers crumble into puppies, and the biggest Asian tiger, Japan, faltering when 5 years ago it was threatening our economy. Remember that time? And now it's not. And we have this precarious balance of the European Union. Britain is in and is not in. Germany is the great power, but it isn't. France, by the way, France is the most economically sound member of Europe. France, and not because they won the soccer victory. But somebody said France didn't win. Brazil just lost.
 
 [01:29:59] Art Bell:  
-Well, as a matter of fact, it's interesting you should mention all this. Number one, I just got back from Paris. I was there during World Cup.
+Well, as a matter of fact, it's interesting you should mention all this. Number one, I just got back from Paris.
+
+[01:30:04] Malachi Martin:  
+Yes.
+
+[01:30:04] Art Bell:  
+I was there during World Cup.
 
 [01:30:05] Malachi Martin:  
 Oh, you were!
@@ -795,7 +801,7 @@ I saw the Brazilian loss.
 Oh, it was a loss. I mean, it is tear breaking.
 
 [01:30:18] Art Bell:  
-It was an amazing game, and I guess Brazil just didn't come to play.
+It was an amazing game, and I guess Brazil just didn't come to play. That's all I can-
 
 [01:30:23] Malachi Martin:  
 No, just didn't. It wasn't up to par.
@@ -1512,10 +1518,10 @@ Do you have any comments beyond that?
 But Al Crem and the Maitreya are fulfilling a certain function, pre-antichrist.
 
 [02:13:20] Art Bell:  
-Pre-antichrist. Yeah,
+Pre-antichrist.
 
-[02:13:22] Malachi Martin:  
-But they are not the Antichrist.
+[02:13:21] Malachi Martin:  
+Yeah, but they are not the Antichrist.
 
 [02:13:25] Art Bell:  
 All right, we'll leave it right there. And one other question today: certain prophetic scholars are very much interested in why Gorbachev and the present Pope John Paul are in discussions, or more clearly sharing the Russian language which they can speak and few understand around them. Why are they in talks?
@@ -2265,7 +2271,13 @@ Yes. Yes. If there was a total collapse at the center,
 And you anticipate that, don't you?
 
 [02:41:44] Malachi Martin:  
-I anticipate as a possibility, Art. I can't. You know, I can't predict, but I anticipate as a possibility. Certainly, yes. I do,
+I anticipate as a possibility, Art.
+
+[02:41:46] Art Bell:  
+Mm-hmm.
+
+[02:41:46] Malachi Martin:  
+I can't. You know, I can't predict, but I anticipate as a possibility. Certainly, yes. I do,
 
 [02:41:54] Art Bell:  
 Father Martin, as always, it has been tremendous, absolutely tremendous. Would you give your personal address after one more time, quickly?

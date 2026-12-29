@@ -970,14 +970,17 @@ Well, as we mentioned before, it - if you looked at it as sort of an investment 
 [01:51:19] Art Bell:  
 And the percentage that NASA is spending now?
 
-[01:51:21] John C. Mankins:  
-No, no, no. But I'm just saying that would make a - that'd be a kind of - well -
+[01:51:19] John C. Mankins:  
+I, I think -
 
-[01:51:24] Art Bell:  
-I understand. So I'm following up and asking, what is NASA spending in that department?
+[01:51:21] John C. Mankins:  
+No, no, no. But I'm just saying that would make a - that'd be a kind of reasonable -
+
+[01:51:23] Art Bell:  
+Well, I, I understand. So I'm following up and asking, what is NASA spending in that, in that department?
 
 [01:51:29] John C. Mankins:  
-These days, it's substantially less. I don't know the precise number, but it's substantially less. In the Apollo era, NASA spent about 10% of its budget on the farther-term future.
+These days, these days, it's, it's substantially less. I don't know the precise number, but it's substantially less. In the Apollo era, NASA spent about 10% of its budget on the farther-term future.
 
 [01:51:45] Art Bell:  
 So what happened? What happened?

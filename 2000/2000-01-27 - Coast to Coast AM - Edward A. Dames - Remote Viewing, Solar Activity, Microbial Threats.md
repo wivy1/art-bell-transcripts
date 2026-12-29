@@ -710,7 +710,7 @@ One. One assistant. One assistant. Or one lieutenant. Yes.
 I have wondered since you've done that, you have been different. I think that you have been different, and people I talk to that know you think that you have been different. Now, I said, could you have been possessed? And you said, no. You thought not. Could you have been affected, as you really search deeply within yourself, Ed? Do you think you came away from that in some manner affected?
 
 [00:51:31] Edward A. Dames:  
-Oh yes, affected. Yes, but knowledge always there's always a responsibility that knowledge imparts. I think and affected. Oh yes, I was affected. Here is the idea of Satan. We covered some of the reasons that I looked at that individual, children killing children. I wanted to look behind the scenes and see if there's something going on, on this planet in terms of a discontinuity,
+Oh yes, affected. Yes, but knowledge always- there's always a responsibility that knowledge imparts, I think. And affected? Oh yes, I was affected. Now here is this- the idea of Satan. We covered some of the reasons that I looked at that individual, children killing children. I wanted to look behind the scenes and see if there's something going on, on this planet in terms of a discontinuity,
 
 [00:52:00] Art Bell:  
 Right?
@@ -932,10 +932,16 @@ All right. There's a couple things I'd like to say here before we go on with thi
 100 years old. Happy birthday, Winterf.
 
 [01:15:23] Edward A. Dames:  
-And I noticed that the other night, unfortunately, I missed your program. Professor Paula Gunn Allen. Yes. Interview
+And I noticed that the other night, unfortunately, I missed your program. Professor Paula Gunn Allen.
+
+[01:15:32] Art Bell:  
+Yes.
+
+[01:15:32] Edward A. Dames:  
+Did you interview her?
 
 [01:15:33] Art Bell:  
-Her. Oh, I didn't need.
+Oh, I did indeed.
 
 [01:15:34] Edward A. Dames:  
 I had been looking for Paula's address and phone number for months. She's a close friend of mine. I was surprised to see that she was a guest on your show. Paula Gunn Allen, Professor Allen, was probably one of the best remote viewing graduates from my professional course.
@@ -1836,7 +1842,13 @@ Good morning. It's Missing Learjet Tim from the land of the snow-covered astrona
 Right.
 
 [02:25:16] Caller 12 (Missing Learjet Tim):  
-That was from last night. Yes. The they're heading out tomorrow morning. We're down in the it was wing night here on base tonight, and we're out and they're out for a meal, and then the CBC news crew that was here to film, do some filming, and a bit of documentary. I was talking to Rick Hunter, and I mentioned your name, Art. I said it's about time when we got some Canadian press on the Art Bell show, and he said he'd heard. He said, "Hey, that's that the UFO guy, the alien guy." I said, "Well, that and every other topic." But I said, "Yeah, it's about time that you did a documentary piece on him."
+That was from last night.
+
+[02:25:17] Art Bell:  
+Yes.
+
+[02:25:18] Caller 12 (Missing Learjet Tim):  
+The- they're heading out tomorrow morning. We're down in the- it was wing night here on base tonight, and we're out and they're out for a meal, and then the CBC news crew that was here to film, do some filming, and a bit of documentary. I was talking to Rick Hunter, and I mentioned your name, Art. I said it's about time when we got some Canadian press on the Art Bell show, and he said he'd heard. He said, "Hey, that's that the UFO guy, the alien guy." I said, "Well, that and every other topic." But I said, "Yeah, it's about time that you did a documentary piece on him."
 
 But reason why I'm calling that one fax that came in earlier, the guy was saying about Y2K in the comments.
 

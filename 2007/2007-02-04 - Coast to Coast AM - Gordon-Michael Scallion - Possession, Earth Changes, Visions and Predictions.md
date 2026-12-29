@@ -312,7 +312,13 @@ Cool.
 I enjoyed disco, and as much as people put it down, really, an awful lot of good came out of it. And I kind of wonder why it suddenly died. Why didn't it just sort of hang around the way other music does, and you know, have its little corner of the world?
 
 [00:30:06] Caller 7 (Roger):  
-Well, definitely, you got it in the evening. It's got its own little corner on your show with the opening there. Now, I give you a shout. Sorry to change the gears there. I wanted to talk to you about. Did you get a feel for the UN report that came out recently about global warming, and that basically they put it smack dab in the lap of humans in our action and inaction of that cause?
+Well, definitely, you got it in the evening. It's got its own little corner on your show with the opening there. Now, I give you a shout. Sorry to change the gears there. I wanted to talk to you about. Did you get a feel for the UN report that came out recently about global warming, and that basically they put it smack dab in the lap of humans in our action and inaction-
+
+[00:30:30] Art Bell:  
+Yes.
+
+[00:30:30] Caller 7 (Roger):  
+Of, of that cause?
 
 [00:30:32] Art Bell:  
 Yes, yes, I did.
@@ -749,10 +755,10 @@ But they're in different locations. It's not like it's one community or one city
 Well, if anybody knows, it would be Israel.
 
 [01:11:53] Gordon-Michael Scallion:  
-Yeah, but I see Israel as doing this, and then the next vision I saw was these carriers, U.S. carriers, and I see planes just in the air constantly just constantly landing and taking off, landing and taking off, but I don't see them doing anything. That was another surprising part of this. I just saw these I just saw massive amounts of planes in the air, U.S. planes going over and coming back. I mean, you know sortie after sortie after sortie but never firing. And I - so I clearly did not understand that part of the vision and then that vision ended.
+Yeah, but I see Israel as doing this, and then the next vision I saw was these carriers, U.S. carriers, and I see planes just in the air constantly just constantly landing and taking off, landing and taking off, but I don't see them doing anything. That was another surprising part of this. I just saw these I just saw massive amounts of planes in the air, U.S. planes going over and coming back. I mean, you know sortie after sortie after sortie but never firing. And I - so I clearly did not understand that part of the vision and then that vision ended. So-
 
 [01:12:33] Art Bell:  
-Isn't that odd? I can't I'm trying to think what would propel us to do something of that sort? Or do you think you just saw part of the vision and you didn't see the part where they were actually doing something?
+Isn't that odd? I can't, I can't, I'm trying to think what would propel us to do something of that sort? Or do you think you just saw part of the vision and you didn't see the part where they were actually doing something?
 
 [01:12:46] Gordon-Michael Scallion:  
 Yeah, I did not see part. The vision has occurred at least three times, and for me, it takes three times before I talk about anything.

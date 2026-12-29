@@ -485,13 +485,13 @@ Yeah, well, Terence, you know, talked a lot about that DMT. I think it was DMT h
 He talked a lot about DMT and a lot about psilocybin.
 
 [00:56:27] Art Bell:  
-Yeah, so on DMT,
+Yes. Uh-huh. DMT.
 
 [00:56:29] Daniel Pinchbeck:  
 He was famous for talking about the machine elves of hyperspace that appeared to him on DMT.
 
 [00:56:34] Art Bell:  
-Yes, yes. He, what an incredible man he was, and so what can you tell me about DMT?
+Yes, yes. He- God, what an incredible man he was, and so what can you tell me about DMT?
 
 [00:56:45] Daniel Pinchbeck:  
 Well, it's you know definitely one of the most extraordinary experiences you can have to take DMT.

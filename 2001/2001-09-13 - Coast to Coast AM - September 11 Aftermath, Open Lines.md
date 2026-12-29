@@ -612,7 +612,7 @@ I have an idea.
 All right. Where is this idea coming from? Where are you?
 
 [00:40:31] Caller 14:  
-Where am I? I am in Spokane, Washington.
+Where am I? I am in Spokane, Washington, sir.
 
 [00:40:33] Art Bell:  
 Spokane. Okay, KGA. What is this idea?
@@ -1118,13 +1118,13 @@ Am I connecting?
 Are you connecting? It sounds like you are.
 
 [01:14:56] Caller 22:  
-Well, I wasn't sure who you're talking to there, Art, because everybody can hear you when you're talking on the.
+Well, I wasn't sure who you're talking to there, Art, because everybody can hear you when you're talking on the- on the air.
 
 [01:15:00] Art Bell:  
-I see. Okay. Anyway, go ahead.
+I see. Well, I know. Okay. Anyway, go ahead.
 
 [01:15:03] Caller 22:  
-I believe there's a bigger picture here. To we need to concentrate our focus away from New York and look around the country and see what else is going on. Now, terrorism is a sneaky business, and you got to have some pals. And I think that old Bin Laden there and Mr. Saddam Hussein are sneaky pals. Now, if you all remember back there in the Gulf War, afterwards, we had a Marine captain in there, supposed to be in there kicking over cans and digging up weapons and biological agents and so forth.
+I believe there's a bigger, bigger picture here to- we need to concentrate our focus away from New York and look around the country and see what else is going on. Now, terrorism is a sneaky business, and you got to have some pals. And I think that old Bin Laden there and Mr. Saddam Hussein are sneaky pals. Now, if you all remember back there in the Gulf War, afterwards, we had a Marine captain in there, supposed to be in there kicking over cans and digging up weapons and biological agents and so forth.
 
 [01:15:45] Art Bell:  
 Yes.
@@ -1628,10 +1628,10 @@ Hi, RTI people. It's Johnny here from Winnipeg.
 Hi, Johnny.
 
 [01:52:03] Caller 34 (Johnny):  
-Hi. The other day, you had a father that had called in saying he was having some trouble communicating to his son due to the aggression he was harboring inside himself. Probably representing a lot of fathers and a lot of sons.
+Hi. The other day, you had a father that had called in saying he was having some trouble communicating to his son due to the aggression he was harboring inside himself from, from media coverage.
 
-[01:52:15] Art Bell:  
-Yeah.
+[01:52:12] Art Bell:  
+Probably representing a lot of fathers and a lot of sons. Yeah.
 
 [01:52:15] Caller 34 (Johnny):  
 Yeah. And really, I was hoping I could just make two points and hopefully alleviate some of that. What you know, what might be misplaced aggression or anger. Americans should be aware of Palestinians are Catholics, Muslims, and Jews, and comprise a population exceeding 3.5 million people, and to say a Palestinian is the same as saying an American, and if an American were to commit a crime, a horrendous, you know, some terrorist act, and committed suicide over it, nobody in their right mind, rationally, would advocate assassinating police officers. So that's one thing, and the other thing is, politicians are saying we should take a war on terrorism and get to the root cause, and I totally agree with that, and that's an excellent thing to do. It's understanding how these people are trained, and in all these terrorist organizations, there is certain modus operandi, if you will, of the IRA or any other terrorist organization. Essentially, what they do is they say, "You're a minority, okay," or they look, they classify themselves with the label of minority, and they say, you know, are you being denied justice, freedom, and liberty? And then they make that point, and they say, you know, in the case of some of the terrorist organizations around today, they say they are being denied justice by American foreign policy, and that's their opinion or whatever. Well, of course it is, and they're not being given the equal respect that all human beings should be granted. I mean, as a human being, you shouldn't have your brother killed just because he's breathing, or your house confiscated for no reason whatsoever. And so they and they live, and a lot of people they live these

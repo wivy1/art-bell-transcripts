@@ -456,10 +456,10 @@ Major, since you were flying a National Guard helicopter, would you have been aw
 Not necessarily.
 
 [01:03:23] Art Bell:  
-All right. The
+All right.
 
-[01:03:28] Fred Meyer:  
-Although it's a gray area. Now we were scheduled fly on an air refueling route. What this is is a direct course and speed and altitude. They're all predetermined. They're filed with the local air route traffic control of the Federal Aviation. They know that we're going to be flying approximately 2 miles south of the beach on a course parallel to the beach at an altitude, a preset altitude.
+[01:03:25] Fred Meyer:  
+The- although it's a gray area. Now we were scheduled to fly on an air refueling route. What this is is a direct course and speed and altitude. They're all predetermined. They're filed with the local air route traffic control of the Federal Aviation. They know that we're going to be flying approximately 2 miles south of the beach on a course parallel to the beach at an altitude, a preset altitude.
 
 [01:04:01] Art Bell:  
 So, in other words, had there been something going on, if they had not viewed it as a possible conflict to your flight plan, you might not have been notified.

@@ -1477,7 +1477,7 @@ Ah, indeed. So you're already really on this case.
 I have strong feelings about it. Absolutely.
 
 [02:29:42] Art Bell:  
-Huh. You obviously still have very strong feelings about all of this. So no matter what water went under the bridge during the years when you worked, it really hasn't changed at all the way you feel about all this, has it?
+Uh-huh. You obviously still have very strong feelings about all of this. So no matter what water went under the bridge during the years when you worked, it really hasn't changed at all the way you feel about all this, has it?
 
 [02:29:56] David Race Bannon:  
 It has not. When it comes to the victimization of innocent children, I personally believe that those individuals have sacrificed any rights they have to be part of the human experience.
