@@ -1124,10 +1124,10 @@ Willing to do that.
 Yeah, they're wanting to do that, and they're looking for people to help them. And I'm sure as hell not going to help them. But have you heard about that? Have you ever run into that? People who want to know about death door and really whether there is something on the other side, and intentionally stop their hearts.
 
 [01:19:51] Tess Gerritsen:  
-Not to that. I haven't met anybody who wanted it to that extent. And you know, they think they can be resuscitated.
+Not to that. I haven't met anybody who wanted it to that extent. And you know, they think they can be resuscitated, all right?
 
-[01:19:57] Art Bell:  
-All right. Let's have some real advice here.
+[01:19:58] Art Bell:  
+Let's have some real advice here for these people.
 
 [01:20:01] Tess Gerritsen:  
 The real advice is that if your heart stops and you are resuscitated, say 20, 30 seconds later, there's probably going to be some damage involved.

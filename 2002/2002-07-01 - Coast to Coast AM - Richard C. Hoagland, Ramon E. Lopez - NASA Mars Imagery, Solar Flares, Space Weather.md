@@ -101,10 +101,10 @@ So they're actually asking for suggestions of what to go photograph.
 That was a year plus ago.
 
 [00:13:07] Art Bell:  
-So naturally, you we put our heads
+So naturally, you, with a smile on your face?
 
-[00:13:10] Richard C. Hoagland:  
-Together collectively, and a lot of brain power went into it. And across a week or two, we created a list of 10 targets: five prime and five backup, which we submitted formally in June of 2001.
+[00:13:09] Richard C. Hoagland:  
+We put our heads together collectively, and a lot of brain power went into it. And across a week or two, we created a list of 10 targets: five prime and five backup, which we submitted formally in June of 2001.
 
 [00:13:22] Art Bell:  
 Right,

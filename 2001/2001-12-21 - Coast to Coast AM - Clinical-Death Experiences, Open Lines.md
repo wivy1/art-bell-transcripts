@@ -781,10 +781,10 @@ You know what? Well, look, I didn't mean to offend you. Are you 16?
 No, I'm 28 now.
 
 [01:23:51] Art Bell:  
-28\. But do you know what I mean?
+28\. But do you know what I mean? Do you remember?
 
 [01:23:54] Caller 10:  
-Do you remember? Yeah, because I was in a car accident when I was 16.
+Yeah, because I was in a car accident when I was 16.
 
 [01:23:57] Art Bell:  
 Oh.
@@ -1450,7 +1450,13 @@ I'm with you all the way.
 I mean, this is incredible information.
 
 [02:17:24] Art Bell:  
-I know, and we are scheduling the doctor on who I am told will back up her story, and that means her story of exactly what occurred during the linear hour that she was dead, of what went on in the operating room, the kind of tools they used, and what they did, and you know, the whole thing. Mm-hmm. So, yeah, this is a very, very profound story with profound implications, and I'm not done with it yet. Thank you.
+I know, and we are scheduling the doctor on who I am told will back up her story, and that means her story of exactly what occurred during the linear hour that she was dead, of what went on in the operating room, the kind of tools they used, and what they did, and you know, the whole thing.
+
+[02:17:43] Caller 15:  
+Mm-hmm.
+
+[02:17:44] Art Bell:  
+So, yeah, this is a very, very profound story with profound implications, and I'm not done with it yet. Thank you.
 
 [02:17:52] Caller 15:  
 Okay, thank you.
@@ -1899,8 +1905,14 @@ Ah, you're a little hard to hear, hon.
 [02:49:44] Caller 20:  
 Okay, I wanted to talk about the near-death experience.
 
+[02:49:48] Art Bell:  
+Near death?
+
+[02:49:49] Caller 20:  
+Uh-huh.
+
 [02:49:50] Art Bell:  
-Near death. Uh-huh. Uh-huh. Where are you?
+Uh-huh. Where are you?
 
 [02:49:52] Caller 20:  
 I'm in Salinas, California.
@@ -2316,7 +2328,13 @@ God. Oh God, you're beautiful, and I just kept repeating this. Oh God, beautiful
 As though there are no real words,
 
 [03:24:43] Caller 24 (John):  
-No real words, but it was words, my words in my head somehow or somewhere, and it was a golden light. And then from this golden light, I begin it began to diminish, and I saw a light coming forth from it, and it was sparkly, very sparkly, but separated. And then it began to condense into a form, and I said, "It's Jesus! Oh, Jesus, you're beautiful!" And then it faded away before it became a form that I could recognize exactly. It was more lights, like millions of lights. And then I was aware of people around me.
+No real words, but it was words, my words in my head somehow or somewhere, and it was a golden light. And then from this golden light, I begin it began to diminish, and I saw a light coming forth from it, and it was sparkly, very sparkly, but separated. And then it began to condense into a form, and I said, "It's Jesus! Oh, Jesus, you're beautiful!" And then it faded away before it became a form that I could recognize exactly. It was more lights.
+
+[03:25:14] Art Bell:  
+Right.
+
+[03:25:14] Caller 24 (John):  
+Like millions of lights. And then I was aware of people around me.
 
 [03:25:19] Art Bell:  
 At that point, you were back in your body.
@@ -2607,7 +2625,13 @@ Hi, Crystal.
 I haven't really had a near-death experience, but I almost did, kind of.
 
 [03:46:55] Art Bell:  
-Well, almost did, kind of. Yeah. This is an absolute line, Crystal. I mean, clinical death is clinical death.
+Well, almost did, kind of.
+
+[03:46:57] Caller 27 (Crystal):  
+Yeah.
+
+[03:46:58] Art Bell:  
+This is an absolute line, Crystal. I mean, clinical death is clinical death.
 
 [03:47:03] Caller 27 (Crystal):  
 Yeah. Well, I had a vision in front of me, and I screamed out a voice. I didn't know where it came from, and that's what happened, pretty much.

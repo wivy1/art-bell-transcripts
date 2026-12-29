@@ -2094,7 +2094,19 @@ Because when you die, what happens is the first thing you have, and you don't us
 Yeah, that's some hell for you.
 
 [02:11:12] Albert Taylor:  
-Yeah. Oh, tell me about it. Now, can you imagine Hitler's panoramic past life review, or Jeffrey Dahmer, or something like that? No. To me, that would be hell, because I don't know. Since there's no time, I don't know what the duration of experiencing that that level of you know of hostility and violence and...
+Yeah. Oh, tell me about it. Now, can you imagine Hitler's panoramic past life review?
+
+[02:11:17] Art Bell:  
+No.
+
+[02:11:17] Albert Taylor:  
+Or Jeffrey Dahmer, or something like that?
+
+[02:11:19] Art Bell:  
+No.
+
+[02:11:19] Albert Taylor:  
+To me, that would be hell, because I don't know. Since there's no time, I don't know what the duration of experiencing that that level of you know of hostility and violence and...
 
 [02:11:31] Art Bell:  
 Well, you don't honestly believe Dahmer sprouted wings, do you?
@@ -3110,10 +3122,10 @@ Sure about that?
 A lot of angels are fallen. What do you mean they come with the Holy Spirit? Not always.
 
 [03:05:58] Caller 14 (Andrew):  
-Yeah, there's two different kinds of Well,
+Well, there's- yeah, there's two different kinds of angels.
 
 [03:06:00] Art Bell:  
-Satan is a fallen angel.
+Well, Satan is a fallen angel.
 
 [03:06:02] Caller 14 (Andrew):  
 Exactly, and there's the angels that are fallen with him.

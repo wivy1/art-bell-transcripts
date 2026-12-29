@@ -2300,7 +2300,7 @@ And, of course, our nuclear station is an older station, so a lot of the equipme
 Right.
 
 [02:05:32] Caller 12:  
-So now, here in the last year and a half, they've been changing a lot of the older equipment to upgrading the electronics in it to make it comply with what y'all been talking about. Now, as a company as a whole, we have our company actually sends out a newsletter, comes out maybe once every two or three months on what the situation is with Y2000 is concerned,
+So now, here in the last year and a half, they've been changing a lot of the older equipment to upgrading the electronics in it to make it comply with what, you know, what we've been talk- what y'all been talking about. Now, as a company as a whole, we have our company actually sends out a newsletter, comes out maybe once every two or three months on what the situation is with Y2000 is concerned,
 
 [02:06:00] Art Bell:  
 Yes, sir.
@@ -2354,7 +2354,7 @@ And then plus you go up north and you look up there. I mean, you got a lot of yo
 I've heard that. I've heard that there are quite a number that are going to have to shut down. And speaking of shutting down, Stuart, it really has been a pleasure having you on the air with us, and we'll have you back. I think this is one of those things where during the year, as the year goes on, we're going to begin gathering information. It's like tonight, the calls you just heard. You're going to get a gazillion emails like that as a result of the broadcast, and you're going to collect a lot more information. And I'm sorry that we have to be collecting information on our own, and we can't necessarily depend on what we hear from others. But I'm all for doing that and getting out whatever the truth really is.
 
 [02:09:22] Stuart H. Rodman:  
-Well, Art, I certainly want to thank you very much for having me on the show tonight. And as I said at the beginning, I think that you provide a unique and very important forum for ideas that otherwise, and information which just doesn't seem to otherwise be getting out as quickly as it ought to. And I also would like to thank you for the opportunity to hear from we've been hearing from over the last few minutes,
+Well, Art, I certainly want to thank you very much for having me on the show tonight. And as I said at the beginning, I think that you provide a unique and very important forum for ideas that otherwise, and information which just doesn't seem to otherwise be getting out as quickly as it ought to. And I also would like to thank you for the opportunity to hear from the callers that we've been hearing from over the last few minutes,
 
 [02:09:48] Art Bell:  
 Yeah, a little disconcerting, huh?
@@ -2552,7 +2552,7 @@ Have you seen the surveys they've been running on CNN?
 No, haven't.
 
 [02:22:30] Art Bell:  
-Okay, well, let me pass this on to you and everybody else. And what I'm telling you is close to right, if not correct. CNN did a survey that they've been airing over the last several days, in which 53% of the American people, a slight majority, say they will not go to the bank and withdraw extra money. And I'm pretty sure I'm correct when I say 47% of the people will go and get extra money. And I'm not sure what that means in terms of what the banks face. But if 47% of the American people go to the bank to get cash, extra money to have on hand for whatever happens. 47%. What will that do? I suppose you could try and come up with some sort of average amount that people would withdraw, and then try and project whether the banks actually could handle that or not. But I think that's a worrisome figure. If that survey is accurate, I think 47% is a pretty worrisome figure. First-time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Hi. Good morning. Oh, I see. I'm sorry. I didn't push the button. East of the Rockies, you're on the air. Good morning.
+Okay, well, let me pass this on to you and everybody else. And what I'm telling you is close to right, if not correct. CNN did a survey that they've been airing over the last several days, in which 53% of the American people, a slight majority, say they will not go to the bank and withdraw extra money. And I'm pretty sure I'm correct when I say 47% of the people will go and get extra money. And I'm not sure what that means in terms of what the banks face. But if 47% of the American people go to the bank to get cash, extra money to have on hand for whatever may or may not happen. 47%. What will that do? I suppose you could try and come up with some sort of average amount that people would withdraw, and then try and project whether the banks actually could handle that or not. But I think that's a worrisome figure. If that survey is accurate, I think 47% is a pretty worrisome figure. First-time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Hi. Good morning. Oh, I see. I'm sorry. I didn't push the button. East of the Rockies, you're on the air. Good morning.
 
 [02:23:59] Caller 17 (Larry):  
 Good morning, Art. This is Larry in Fort Lauderdale. How you doing?

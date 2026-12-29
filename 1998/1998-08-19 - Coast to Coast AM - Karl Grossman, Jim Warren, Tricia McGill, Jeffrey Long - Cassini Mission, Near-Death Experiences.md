@@ -314,10 +314,10 @@ The project engineer,
 Project engineer,
 
 [00:34:18] Karl Grossman:  
-The U.S. Department of Energy. I mean, accidents happen. I mean, this isn't sky is falling kind of thing. This nukes and space issue. Out of the 27 space nuclear shots the U.S. has done, there have been three accidents, including in 1964, a military satellite with an RTG aboard, the SNAP-9A, came tumbling down into the atmosphere, disintegrated. Plutonium was spread all over the planet. And in my book, The Wrong Stuff, I cite a report of a grouping of European radiation agencies talking about how by 1970, debris, radioactive debris from the SNAP-9A was found at all latitudes on all continents. But the Soviets, now Russia, they've done now 41 of these states
+The U.S. Department of Energy. I mean, accidents happen. I mean, this isn't sky is falling kind of thing. This nukes and space issue. Out of the 27 space nuclear shots the U.S. has done, there have been three accidents, including in 1964, a military satellite with an RTG aboard, the SNAP-9A, came tumbling down into the atmosphere, disintegrated. Plutonium was spread all over the planet. And in my book, The Wrong Stuff, I cite a report of a grouping of European radiation agencies talking about how by 1970, debris, radioactive debris from the SNAP-9A was found at all latitudes on all continents. But the Soviets, now Russia, they've done now 41 of these space nuclear shots. Six accidents.
 
 [00:35:01] Art Bell:  
-Gentlemen, our hour is up. Look, is there? You would like them to contact their congressman and demand to know what was on this, Whether there was an RTG on this Titan.
+All right, gentlemen, our hour is up. Look, is there? You would like them to contact their congressman and demand to know what was on this, Whether there was an RTG on this Titan.
 
 [00:35:17] Karl Grossman:  
 Well, it's more than that. To get the U.S. Department of Energy, which has the equipment, to get out there, we can trust them. Give us readings. If the government is not going to do it, universities with physics departments with the proper equipment, people can be deployed. We got to find out.

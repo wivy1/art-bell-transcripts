@@ -1622,10 +1622,10 @@ Did it get press?
 I believe it did. Yes.
 
 [02:13:57] John A. Keel:  
-I think I know about that.
+I think I know about that, yeah.
 
 [02:13:59] Art Bell:  
-Yeah. Mm-hmm. He's found another hole, and you're telling me you've heard about holes that just suddenly appear.
+Mm-hmm. He's found another hole, and you're telling me you've heard about holes that just suddenly appear.
 
 [02:14:06] John A. Keel:  
 And in various parts of the world, I remember there was one in Switzerland, and again, plausible explanations don't work.

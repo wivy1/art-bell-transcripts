@@ -121,7 +121,19 @@ That's me knocking on wood. It's never happened. You know, we're going on 15, 18
 On wood. Now there is a theory that having this many towers and they're all grounded may protect me against lightning. I don't know that to be true, and I could well get hit by lightning, and the whole thing could, the whole theory could go up in smoke. Me knocking again, and I tremble every time we have a big lightning storm. But it's kind of interesting if you go out in the dark and there's a thunderstorm coming over. You can see a kind of a purplish ball of something like a plasma, little plasma ball at the top of these towers, and then there'll be a lightning strike and poof, the little purple balls are gone. So it may be protecting me, and every time I say that, I have to knock on wood because you know, as I mentioned, I tremble every time. So that's what I've got here. That's what it does, and you know, theories beyond that of what does it? You're welcome to contemplate. If anybody has serious equipment, wants to come out and test it, it is available to be tested. Call before digging. Hello there, you're on the air. Dark Matter.
 
 [00:18:15] Caller 3 (Dojo):  
-Hey, this is Dojo. Dojo. I wanted to ask. Yeah, how you doing? I wanted to ask a question. What is your belief on? Like, what is your take as far as like if we were to discover life out there? Would it change people's belief on this planet? Like, it would like shatter the beliefs of people.
+Hey, this is Dojo.
+
+[00:18:17] Art Bell:  
+Dojo.
+
+[00:18:17] Caller 3 (Dojo):  
+I wanted to ask- Yeah, how you doing?
+
+[00:18:20] Art Bell:  
+Good.
+
+[00:18:20] Caller 3 (Dojo):  
+I wanted to ask a question. What is your belief on? Like, what is your take as far as like if we were to discover life out there? Would it change people's belief on this planet? Like, it would like shatter the beliefs of people.
 
 [00:18:38] Art Bell:  
 I guess it would depend on. Well, let me turn it around on you. If we suddenly discovered aliens, and we simply had discovered that there is life elsewhere, would that bother you?
@@ -2104,7 +2116,13 @@ Yeah, they took me to some place. It was like. I don't know any other way to exp
 Well, that's quite a thing to have to explain to anybody. And it it, but again, getting back to this, you were elsewhere or elsewhen, I guess is the way to put it.
 
 [02:29:34] Caller 43 (John):  
-Yes, I have no idea how to explain where it was, other than the fact that I wasn't where I was prior to that. Yeah.
+Yes, I have no idea how to explain where it was, other than the fact that I wasn't where I was prior to that.
+
+[02:29:41] Art Bell:  
+Supposed to be.
+
+[02:29:42] Caller 43 (John):  
+Yeah.
 
 [02:29:44] Art Bell:  
 All right, got it. I think. Thank you. Thank you very much. And take care, time traveler. I hope you're a time traveler. Hello.
@@ -2185,10 +2203,16 @@ Okay, well, you know, I don't know what to say about that except to accept the s
 Yeah, I always wanted to tell you that story, so there you go.
 
 [02:34:28] Art Bell:  
-You have done so. Thank you very much. Hello. Yes. Hello.
+You have done so. Thank you very much. Going once.
 
-[02:34:32] Caller 46:  
-How are you, Art? I'm so happy that you're back on the air.
+[02:34:30] Caller 46:  
+Hello?
+
+[02:34:31] Art Bell:  
+Yes. Hello.
+
+[02:34:31] Caller 46:  
+Hello. How are you, Art? I'm so happy that you're back on the air.
 
 [02:34:37] Art Bell:  
 Thank you.
@@ -2446,10 +2470,10 @@ The Roswell Few.
 Thank you.
 
 [02:51:59] Caller 51 (Marianne):  
-I had a question about my cats. I have two lovely cats who are both Geminis, and they're large Maine Coon cats. And I asked George Noory about this recently, and he didn't know anything. And I said I want to find an astrologer who can do a reading for my cats.
+I had a question about my cats. I have two lovely cats who are both Geminis, and they're large Maine Coon cats. And I asked George Noory about this recently, and he didn't know anything. And I said I want to find an astrologer who can do a reading for my cats. And he didn't know!
 
 [02:52:32] Art Bell:  
-Well, George, I think he does know some astrologers. Actually,
+Well, George, George, I think he does know some, some astrologers, actually.
 
 [02:52:37] Caller 51 (Marianne):  
 He didn't sound like he knew much.

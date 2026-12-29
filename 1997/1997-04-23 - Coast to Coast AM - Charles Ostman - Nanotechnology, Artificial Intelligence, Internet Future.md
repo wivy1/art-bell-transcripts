@@ -844,10 +844,10 @@ Okay.
 Okay. I was just wondering if you could address some class issues, both in terms of this virtual reality and consumers, and in terms of nanotechnology. Who exactly do you envision having access to this, even in the last?
 
 [01:21:32] Charles Ostman:  
-This is extraordinary. I know precisely where you're going, and I've been through this loop many times. One of two ways: either homogenize access for everyone, that would be the utopian view, or you would end up with a benign dictatorship with the select few, the techno elite, who are cybernetically enhanced and who have the inner access that sort of dictate policy to the rest of the planetary population. Well, which
+This is extraordinary. I know precisely where you're going, and I've been through this loop many times. One of two ways: either homogenize access for everyone, that would be the utopian view, or you would end up with a benign dictatorship with the select few, the techno elite, who are cybernetically enhanced and who have the inner access that sort of dictate policy to the rest of the planetary population.
 
-[01:21:54] Art Bell:  
-Of those scenarios do you consider more likely?
+[01:21:53] Art Bell:  
+Well, of which of those scenarios do you consider more likely?
 
 [01:21:58] Charles Ostman:  
 That's a tough one. And today's unfortunate, not so pleasant or positive. I mean, if you look at the kind of the dark side of the quickening, and you see social degradation plummeting the way it is, you'd have to sort of lean towards the maybe the benevolent dictatorship only because it's the one that might work. I see much of humanity, and this is going to sound very rude, and I'm sorry, as being spoiled little brats. They're kind of, you know, they go to the bathroom in their own living rooms. They're poisoning the planet. They're acting stupidly and selfishly, and they just have no. They just don't get it. They don't comprehend that we're living inside of a living organism, the thing called Magaia. It should be cared for. That there should be some kind of.
@@ -943,10 +943,10 @@ No, actually, putting down the fact that we're most of us are pretty morally cor
 Well, this is what we had discussed Before the break, I do, you know, and Art had specifically said, "Well, Charles, what do you think the horizon line would be?" Worth point X for that. So stepping in and right. Okay, enough of this. I think, in my own personal opinion, we get to a certain point where, okay, we suddenly have nanotech right there. We're doing it. We're suddenly building devices and systems that really allow us to manipulate gravity and time space continually. We really can sort of hop around other sources. As if we were like, it's like watching Syria as they try to sneakily build a reactor, and then the Israelis send a jet and just like neutralize the reactor. I think if we were getting to the point where we were about to start building that kind of stuff, they would take a real serious look at this.
 
 [01:27:40] Art Bell:  
-You're almost giving us the first contact scenario. It could
+You're almost giving us the first contact scenario.
 
 [01:27:43] Charles Ostman:  
-Be, yeah.
+It could be, yeah. It could-
 
 [01:27:44] Art Bell:  
 In other words, in other words, the moment warp drive is achieved, oh, gee, look at that warp drive! We better stop here.
@@ -2755,10 +2755,16 @@ Bob in Las Vegas.
 Hello, Bob.
 
 [02:55:54] Caller 23 (Bob):  
-Charles, I've been interested in nanotechnology for four or five years now. And the one question that I don't think you've answered yet tonight, and I'm really curious about, is how do you go about manipulating the molecules and the atoms, you know, at that level that you can't see them? What kind of
+Charles, I've been interested in nanotechnology for four or five years now. And the one question that I don't think you've answered yet tonight, and I'm really curious about, is how do you go about manipulating the molecules and the atoms, you know, at that level that you can't see them? What kind of process do you use to put this together?
 
 [02:56:11] Charles Ostman:  
-This is a very good question, and I have an answer for you. All right, all right. This is Nanotech 101, and it's very understandable and it's answerable.
+Okay, now this is a very good question, and I have an answer for you.
+
+[02:56:13] Art Bell:  
+All right, all right, then-
+
+[02:56:14] Charles Ostman:  
+This is Nanotech 101, and it's very understandable and it's answerable.
 
 [02:56:18] Art Bell:  
 All right, hold on, hold on. Both of you, hold on. We will. I'm going to hold you both over until after the break. Is that satisfactory? Yeah,
@@ -2890,7 +2896,13 @@ Right.
 And there could be endless numbers of them in all different types. Well, well, that's the essence of how I see this being played out.
 
 [03:07:16] Caller 24:  
-I understand, and that makes sense. And I'll tell you, I and a lot of people that I know stand. I can speak for a lot of people listening right now. We stand very firmly with Art Bell as individuals, but also in step with Art Bell, and if you can prove to us the same thing that you will, you know, respect the rights or respect, you know, humanity and not be above it or below it, we'll stand by you too. Because it's an incredible science, and are you going in the greatest directions? I'm so glad that the way things are going, and I'm not going to ask you how you're doing either.
+I understand, and that makes sense. And I'll tell you, I and a lot of people that I know stand. I can speak for a lot of people listening right now. We stand very firmly with Art Bell as individuals, but also in step with Art Bell, and if you can prove to us the same thing that you will, you know, respect the rights or respect, you know, humanity and not be above it or below it, we'll stand by you too. Because it's an incredible science, and Art, you're going in the greatest directions.
+
+[03:07:48] Art Bell:  
+Ah, well-
+
+[03:07:48] Caller 24:  
+I'm so glad that the way things are going, and I'm not going to ask you how you're doing either.
 
 [03:07:52] Art Bell:  
 All right. Well, thank you, thank you very much for that. East of the Rockies, you're on the air with Charles Ostman. Hi.
@@ -3064,7 +3076,7 @@ Yes,
 And ethics that were common to all cultures. And interestingly enough, almost without exception, even the Mayan books and so forth, they talk about this test point we're about to come to, which happens to be right about now, as a matter of fact, where this enormous global scale change is about to occur. And I look at all this and I go, just as an empirical data set, it's interesting. There should be something to this. You know, what did they see? How did they see this? And under what context was the conclusion drawn?
 
 [03:17:11] Art Bell:  
-Well, I know that clearly you don't feel that you're the virus.
+Well, I know that clearly you don't feel that you're the virus and you're the cancer.
 
 [03:17:16] Charles Ostman:  
 Well, I try to be as benevolent in this process as possible. I could pretend it does not exist and simply exclude myself in this entire loop. I think it's my obligation, however, rather to be a participant in it, but try to be a positive person.

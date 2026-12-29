@@ -415,10 +415,10 @@ Sure.
 You know, that's the thing about it, and that's why I do believe that there's something to it. Until, and in fact, the very basis of the Montauk Project, which is the idea that you have a psychic in a specially built chair that's hooked up to exotic technology that allows the psychic to actually make a physical connection between his location and some location elsewhere. I mean, that is the. I mean, you're talking about the idea of consciousness creating reality.
 
 [00:38:52] Art Bell:  
-In fact, we know this work has been going on in the U.S. military. We know that the CIA funded a bunch of it. They've already admitted or well, they you're
+In fact, we know this work has been going on in the U.S. military. We know that the CIA funded a bunch of it. They've already admitted a lot of that.
 
 [00:39:01] Marshall Barnes:  
-Talking about the remote viewings,
+Well, they, they, you're talking about the remote viewing stuff,
 
 [00:39:02] Art Bell:  
 Absolutely.

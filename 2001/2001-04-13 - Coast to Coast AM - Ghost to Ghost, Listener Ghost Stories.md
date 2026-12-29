@@ -298,10 +298,16 @@ Anyways, my commanding officer's commanding officer, former commanding officer, 
 Why?
 
 [00:26:45] Caller 5 (Robert):  
-Because my commanding officer was friends with Yeager, and Yeager came to interview because he heard about it. Ah, come on. This about the time of the comet. This about time of the comet in 1973, and about the time Colonel Fox of-
+Because my commanding officer was friends with Yeager, and Yeager came to interview because he heard about it.
+
+[00:26:53] Art Bell:  
+Ah, come on.
+
+[00:26:53] Caller 5 (Robert):  
+This is about the time of the comet. This is about time of the comet in 1973, and about the time Colonel Fox of-
 
 [00:27:00] Art Bell:  
-Never got that weird, sir. Never. Chuck Yeager had a lot of things to do with his time, but interviewing people who had donned cheerleading uniforms in basic training, while getting fondled- that would not have been high on his list. I don't buy it, Bonk. East of the Rockies, you're on the air.
+It never, it never got that weird, sir. Never. Chuck Yeager had a lot of things to do with his time, but interviewing people who had donned cheerleading uniforms in basic training, while getting fondled- that would not have been high on his list. I don't buy it, Bonk. East of the Rockies, you're on the air.
 
 [00:27:19] Caller 6:  
 Hello, Mr. Bell.

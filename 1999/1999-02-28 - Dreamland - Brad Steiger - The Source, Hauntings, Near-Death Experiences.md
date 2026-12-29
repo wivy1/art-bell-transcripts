@@ -79,10 +79,10 @@ Well, the first thing that we're screening for is disease. I've gotten some resu
 So that sort of eliminates disease in that- in those birds.
 
 [00:16:00] Colleen Handel (recording):  
-Right, and I'm hoping that our tests will show us that we have some inkling as to what's going on. But right now it's
+Right, and I'm hoping that our tests will show us that we have some inkling as to what's going on.
 
-[00:16:09] Linda Moulton Howe (recording):  
-A complete mystery.
+[00:16:08] Linda Moulton Howe (recording):  
+But right now it's a complete mystery.
 
 [00:16:10] Colleen Handel (recording):  
 Right now it's complete mystery. All of these hypotheses are being considered with equal weight. I mean, we will not rule out anything until we have evidence to do so.

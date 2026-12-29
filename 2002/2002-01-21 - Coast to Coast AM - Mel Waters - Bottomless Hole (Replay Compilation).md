@@ -2227,10 +2227,10 @@ The Yakima Firing Center is where they did all of the training for Desert Storm.
 Hey, Mel, do we know how long that hole has actually been there? I mean,
 
 [01:21:48] Mel Waters:  
-I can probably trace this hole back, you know, from, you know, actual recollections, you know, to- for a solid 40 years before I got there. And the previous owner said it was there. The next owner back before that, I don't know if anyone owned the property. I suppose I could check on that to see, you know, from the records there, if there's been any, you know, ownership of it, or was, you know, whatever. But I can trace it back for a good solid 40 years at least, you know, from, you know, the verbatim accounts from the previous owner. You know, again, I don't really know. I would venture to say that, given the nature of it, that it's been there for a very, very long time. I'm talking, you know, not just decades there. I mean, how can this thing just be there? You know, has to be ancient.
+I can probably trace this hole back, you know, from, you know, actual recollections, you know, to- for a solid 40 years before I got there. And the previous owner said it was there. The next owner back before that, I don't know if anyone owned the property. I suppose I could check on that to see, you know, from the records there, if there's been any, you know, ownership of it, or was, you know, whatever. But I can trace it back for a good solid 40 years at least, you know, from, you know, the verbatim accounts from the previous owner. You know, again, I don't really know. I would venture to say that, given the nature of it, that it's been there for a very, very long time. I'm talking, you know, not just decades there. I mean, how can this thing just be there? You know, has to be ancient, is what I believe.
 
 [01:22:50] Caller 16 (Scott):  
-Well, we wish you the best in figuring out what it is, and we're just gonna- we're all of us local here. We're gonna keep tuned in to see if there's anything worth driving back across the mountains to hang out and see.
+Well, I wish you the best in figuring out what it is, and we're just gonna- we're all of us local here. We're gonna keep tuned in to see if there's anything worth driving back across the mountains to hang out and see.
 
 [01:23:00] Mel Waters:  
 Well, you know, I've just been out here for just a couple of years. I decided to retire out here and pursue, you know, my interest in alternative health, and you know, this is what I get.

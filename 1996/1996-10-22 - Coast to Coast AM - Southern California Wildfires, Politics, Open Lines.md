@@ -3714,10 +3714,28 @@ On 300 stations, ma'am.
 Well, I know I mean. Oh, I'm in Las Vegas.
 
 [02:34:30] Art Bell:  
-Okay, that helps. You mean KVEG? Yeah. Yeah. Maybe not since we've been on KVEG. That's right.
+Okay, that helps. You mean KVEG?
+
+[02:34:32] Caller 50:  
+Yeah.
+
+[02:34:33] Art Bell:  
+Yeah.
+
+[02:34:33] Caller 50:  
+Yeah.
+
+[02:34:34] Art Bell:  
+Maybe not since we've been on KVEG. That's right.
 
 [02:34:35] Caller 50:  
-Well, that's what I mean. You know, and I know you had him before that. Yes. Oh. Would you consider having him?
+Well, that's what I mean. You know, and I know you had him before that. Yes.
+
+[02:34:41] Art Bell:  
+Oh.
+
+[02:34:41] Caller 50:  
+Would you consider having him?
 
 [02:34:43] Art Bell:  
 Of course.

@@ -562,7 +562,13 @@ He came back.
 No, I mean he. You know.
 
 [00:37:45] Art Bell:  
-Oh, you mean he showed up and gave his little speech? Right, right. Uh-huh. All right. Well, I think I will choose not to submit that one. That's that is also pretty tough for a jury. Pretty tough. I mean, how can we really know? I guess that's almost going to be true of anything. But the Tinian one was it was a good example for you all. East of the Rockies, you're on the air. Hello. All right. Well, I think I'll. Hello. Well, would have been west of the Rockies. You're on the air. Hi.
+Oh, you mean he showed up and gave his little speech?
+
+[00:37:47] Caller 11:  
+Right, right.
+
+[00:37:48] Art Bell:  
+Uh-huh. All right. Well, I think I will choose not to submit that one. That's that is also pretty tough for a jury. Pretty tough. I mean, how can we really know? I guess that's almost going to be true of anything. But the Tinian one was it was a good example for you all. East of the Rockies, you're on the air. Hello. All right. Well, I think I'll. Hello. Well, would have been west of the Rockies. You're on the air. Hi.
 
 [00:38:13] Caller 12 (Steve):  
 Unbelievable.

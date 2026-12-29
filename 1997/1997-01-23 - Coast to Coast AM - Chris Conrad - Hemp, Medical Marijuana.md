@@ -1041,16 +1041,19 @@ A couple of questions for gentlemen. Is Chris Conrad?
 Chris Conrad.
 
 [01:49:01] Caller 9 (Monty):  
-Okay, Chris. Couple of questions for you here.
+Chris Conrad. Okay, Chris. Couple of questions for you here.
 
 [01:49:04] Chris Conrad:  
-Here, Monty.
+Sure, Monty.
 
 [01:49:06] Caller 9 (Monty):  
-You say that the DEA has classified marijuana as a narcotic. Now, as a Schedule One narcotic.
+You say that the DEA has classified marijuana as a narcotic. Now-
+
+[01:49:12] Chris Conrad:  
+As a Schedule One narcotic.
 
 [01:49:14] Caller 9 (Monty):  
-Schedule One narcotic. Okay. In all the seminars and training sessions and everything that I've gone to in Nebraska, I realize we're somewhat isolated from the rest of the country, but I've never read or heard it classified as a narcotic. It's considered a controlled substance, and I agree with you. A narcotic is a substance that does induce narcosis, and it's never been presented to me in that manner.
+A Schedule One narcotic. Okay. In all the seminars and training sessions and everything that I've gone to in Nebraska, I realize we're somewhat isolated from the rest of the country, but I've never read or heard it classified as a narcotic. It's considered a controlled substance, and I agree with you. A narcotic is a substance that does induce narcosis, and it's never been presented to me in that manner.
 
 [01:49:44] Chris Conrad:  
 Well, that's reassuring to me. One of the reasons that they classified it as a narcotic was because there was the Federal Bureau of Narcotics that was in charge of it. When they did the reclassifications in 1970 or '71, I believe it actually happened that they proved it. They changed it to a class of hallucinogens, and that's why they put it in Schedule One.

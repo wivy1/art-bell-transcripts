@@ -1241,10 +1241,10 @@ So in this case, that sort of some of the work that originally came out was moti
 So, in other words, these computer technicians used not only their knowledge of the computer, but a sort of symbiotic relationship with it to repair it, and they had a better record of repairing computers than somebody who would walk in with equal knowledge and that not that relationship.
 
 [01:48:04] John E. Haaland:  
-That was certainly my understanding of these individuals. Now, the individuals themselves, I think, were not even aware of the disability. They just had
+That was certainly my understanding of these individuals. Now, the individuals themselves, I think, were not even aware of the disability. They just-
 
 [01:48:11] Art Bell:  
-It.
+Had it.
 
 [01:48:12] John E. Haaland:  
 Had it.

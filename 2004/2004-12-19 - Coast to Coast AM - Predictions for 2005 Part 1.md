@@ -2388,10 +2388,10 @@ It'll either be a you know a dirty nuclear event or some kind of biological even
 Brother.
 
 [02:02:21] Caller 43 (Mike):  
-This comes to me as sort of a premonition, and you know, I've been evading terrorism most of my life. I spent like 25 years in the military. I narrowly missed with the IRA in Northern Ireland a couple times in the early '70s. I actually had a flight a ticket for Pan Am Flight 103 that fatally reached its demise over Scotland.
+This comes to me as sort of a premonition, and you know, I've been evading terrorism most of my life. I spent like 25 years in the military. I narrowly missed with the IRA in Northern Ireland a couple times in the early '70s. I actually had a flight a ticket for Pan Am Flight 103 that fatally reached its demise over Lockerbie, Scotland.
 
-[02:02:53] Art Bell:  
-You have been close, haven't you?
+[02:02:52] Art Bell:  
+Boy, you- you have been close, haven't you?
 
 [02:02:55] Caller 43 (Mike):  
 I have. I was at the Marine Barracks in Lebanon.

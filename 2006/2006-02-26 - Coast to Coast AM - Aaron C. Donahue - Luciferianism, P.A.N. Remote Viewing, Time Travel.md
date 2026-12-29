@@ -362,10 +362,10 @@ I'm calling about the young physicist who was on last night estimating the amoun
 Yes.
 
 [00:25:55] Caller 5 (Glenn):  
-Well, I ran a little thought experiment, and a
+Well, I ran a little thought experiment, and -
 
-[00:26:00] Art Bell:  
-Thought experiment.
+[00:26:01] Art Bell:  
+A thought experiment?
 
 [00:26:02] Caller 5 (Glenn):  
 Yeah, regarding the amount of biomass versus, let's say, in pre-Columbian times. Yes, that's not fair because we want to go worldwide. So they estimate the population of African elephants in pre-Columbian times at and/or up to 100 million.
@@ -875,7 +875,7 @@ I agree. These little aspects are very, very important because they're all clues
 All right.
 
 [01:05:44] Aaron C. Donahue:  
-You have to think of life as being this mixed up puzzle box, and you have all these clues, and you put this piece together here and there, and they add up to something grand. So these are little pieces of a grand clue about where we come from, what we need to do, why we're here. Now, Quetzalcoatl was told his people to travel, and to stay and live in this Four Corners area, and to live from the earth as it is dry as it would be in the future, to teach mankind how to survive in a hostile land, and that they had to connect with the earth to grow blue corn. If they didn't connect with the earth, they would die. Now I tell you, the life of a Hopi in Third Mesa is rather miraculous. They're very magical and spiritual people, even to this day, even though they're now driving cars and stuff, eating meat. But I can tell you that there's still some spirituality there, and what they know about Fatima would shock you. They're not going to tell archaeologists this because they don't trust the archaeologists. All the people writing books about the Hopi, uh huh. The Hopi are jokesters. They pulled pranks on all these archaeologists. How do I know? I spoke with the Hopi. I was with the Two-Armed Priest for a long time, and he told me things I had no idea he knew about South America, about alien contact, about Quetzalcoatl, and the story by which the Pahana would be there and prove who he was. Let's take you back real quick. My first session, my very first session with Ed Dames, way back in SciTech years ago. SciTech isn't isn't anymore.
+You have to think of life as being this mixed up puzzle box, and you have all these clues, and you put this piece together here and there, and they add up to something grand. So these are little pieces of a grand clue about where we come from, what we need to do, why we're here. Now, Quetzalcoatl was told his people to travel, and to stay and live in this Four Corners area, and to live from the earth as it is dry as it would be in the future, to teach mankind how to survive in a hostile land, and that they had to connect with the earth to grow blue corn. If they didn't connect with the earth, they would die. Now I tell you, the life of a Hopi in Third Mesa is rather miraculous. They're very magical and spiritual people, even to this day, even though they're now driving cars and stuff, eating meat. But I can tell you that there's still some spirituality there, and what they know about Fatima would shock you. They're not going to tell archaeologists this because they don't trust the archaeologists. All the people writing books about the Hopi? Uh-uh. The Hopi are jokesters. They pulled pranks on all these archaeologists. How do I know? I spoke with the Hopi. I was with the Two-Armed Priest for a long time, and he told me things I had no idea he knew about South America, about alien contact, about Quetzalcoatl, and the story by which the Pahana would be there and prove who he was. Let's take you back real quick. My first session, my very first session with Ed Dames, way back in SciTech years ago. SciTech isn't isn't anymore.
 
 [01:07:22] Art Bell:  
 Right.
@@ -2147,10 +2147,10 @@ That's for Aaron.
 Well, if you look at what has happened, is there's the idea that I've been left for dead, and there's a personal story here. I'd rather not go into because I love my parents.
 
 [02:22:52] Caller 20:  
-I'm really not into
+I'm really not into that.
 
 [02:22:53] Aaron C. Donahue:  
-That.
+And I, I certainly don't want to -
 
 [02:22:53] Caller 20:  
 I'll take that as a yes.
@@ -2213,7 +2213,13 @@ I always like when you have Aaron on the show. It's like I become a Luciferian f
 Oh, you have a real bad line, sir. Real bad line. The question was: Is Lucifer our father?
 
 [02:24:45] Caller 21:  
-Right. If Lucifer is our father, is Mother Earth Hell, and is this why we're Earthbound? That we all we can travel as far as we can travel is the Moon, and when we die or when we leave here on Earth, do we go to another dimension or, or what? Okay. Okay.
+Right. If Lucifer is our father, is Mother Earth Hell, and is this why we're Earthbound? That we all we can travel as far as we can travel is the Moon, and when we die or when we leave here on Earth, do we go to another dimension or, or what?
+
+[02:25:01] Art Bell:  
+Okay.
+
+[02:25:02] Caller 21:  
+Okay.
 
 [02:25:03] Aaron C. Donahue:  
 It's a wonderful question. And by the way, when you die, it's there are many, many dimensions, and I can tell you that you don't have to die right now. This is a unique time in human history. The subject of death is immaterial right now. It has, you know, pun intended. Right now, the subject of death makes no sense because you have a choice now. Every death from this point on, because of a certain type of knowledge that's happening and blossoming, is suicide. Every death is suicide. You make the choice to die now. Either you're going to become part of this and become part of a cycle for eternity, or you will choose to become as nothing. You, sir, are very lucky to be a Luciferian, and you know what I'm talking about. That question is wonderful because people need to know. A never should you ever fear death. There's nothing there to fear. This is Malkuth or Hell Earth, because it's a state of mind. Even the Catholic Church has admitted that this is a state of mind. We are in Hell here in Malkuth. This is Hell, and we can make it Heaven through our work, the great work. The thing about this is, you don't have to die. And again, that's for another show. And I have proof of this. Okay, all right. This comes directly from Lucifer. You don't have to die now. It's your choice. This has to do with some technology. It has to do with the time machine. It has to do with your genetic material, your cellular material, and DNA. And this time machine is essential to your permanence.
@@ -2258,13 +2264,13 @@ We are winning, and you're going to see a great spiritual change throughout the 
 All right, we are at the end of the program, so I hope that you feel like you got to say what you wanted to say in the hours we had.
 
 [02:30:01] Aaron C. Donahue:  
-Aren't you wonderful? Of course. There's so much more. Well...
+Aren't you wonderful? Of course. There's so much more!
 
-[02:30:05] Art Bell:  
-Excuse me.
+[02:30:04] Art Bell:  
+Well—
 
 [02:30:05] Aaron C. Donahue:  
-I could go on for another 10 hours.
+Excuse me, I could go on for another 10 hours.
 
 [02:30:07] Art Bell:  
 Well, it sounds like you could, and I'm sure we'll give you another opportunity to come back and do some more. Bless you. I appreciate it, and have a good night.

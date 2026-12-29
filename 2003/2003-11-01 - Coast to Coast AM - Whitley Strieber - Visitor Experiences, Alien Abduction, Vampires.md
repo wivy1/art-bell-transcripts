@@ -125,7 +125,13 @@ Are you? I guess maybe you're old enough then. So, I mean, who do you when you s
 The White House.
 
 [00:27:21] Art Bell:  
-Directly to the White House. They go, no intermediary. Just goes right to the White House.
+Directly to the White House.
+
+[00:27:22] Caller 2 (Dan):  
+They go-
+
+[00:27:23] Art Bell:  
+No intermediary. Just goes right to the White House.
 
 [00:27:26] Caller 2 (Dan):  
 It goes through the mail or through the fax to the White House.

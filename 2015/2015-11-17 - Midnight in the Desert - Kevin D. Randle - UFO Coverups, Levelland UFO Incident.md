@@ -783,8 +783,8 @@ But I'm thinking. I'm thinking if you're looking at the elements we have, you do
 [01:31:45] Art Bell:  
 Well, we don't know that.
 
-[01:31:47] Kevin D. Randle:  
-Comets that can provide you all the water you want.
+[01:31:46] Kevin D. Randle:  
+The Oort cloud is full of comets that can provide you all the water you want.
 
 [01:31:49] Art Bell:  
 Yes, yes.

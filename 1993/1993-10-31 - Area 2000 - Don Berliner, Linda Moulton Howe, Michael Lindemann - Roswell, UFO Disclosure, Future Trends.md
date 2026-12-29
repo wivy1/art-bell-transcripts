@@ -1424,10 +1424,10 @@ Okay, well, sorry about that other question.
 No problem.
 
 [01:43:29] Art Bell:  
-No problem. Thank you very much for the call. Line one, you're on the air with Don Berliner. Good evening,
+No problem. Thank you very much for the call. Line one, you're on the air with Don Berliner. Good evening.
 
 [01:43:33] Caller 17:  
-Harold. How you doing?
+Hi, Art. How you doing?
 
 [01:43:33] Art Bell:  
 Fine.

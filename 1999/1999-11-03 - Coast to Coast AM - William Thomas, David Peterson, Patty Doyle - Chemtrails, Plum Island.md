@@ -552,7 +552,7 @@ I'm in Stormville, New York.
 Stormville, New York. And how in the world did you get all involved in this story?
 
 [00:57:13] Patty Doyle:  
-Well, Art, it happened in June before the outbreak. I had a chance meeting of an acquaintance, and he had worked at Plum Island. He was an independent contractor, and we were just discussing the facility, and he was telling me a little bit about it. And he was concerned about safety issues. In fact, so concerned that he didn't stay there very long. He left it two weeks and walked off the job. And of this year, I heard there was a malaria outbreak on Long Island.
+Well, Art, it happened in June before the outbreak. I had a chance meeting of an acquaintance, and he had worked at Plum Island. He was an independent contractor, and we were just discussing the facility, and he was telling me a little bit about it. And he was concerned about safety issues. In fact, so concerned that he didn't stay there very long. He lasted two weeks and walked off the job. And then in August of this year, I heard there was a malaria outbreak on Long Island.
 
 [00:57:53] Art Bell:  
 Did he tell, did he tell you specifically what scared him enough to leave?

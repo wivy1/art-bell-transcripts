@@ -1434,10 +1434,16 @@ But even on the exterior of this planet, you know, one of the things that we lik
 Makes sense.
 
 [01:43:01] J.W. McGinnis:  
-But to give you the immensity of this lightning, at one inch of spark at sea level is equivalent to about 12,500 volts. Now, in excess of 100,000 feet, it's a humongous amount of power to get spark one inch. But our space shuttle observed a- Thank you.
+But to give you the immensity of this lightning, at one inch of spark at sea level is equivalent to about 12,500 volts. Now, in excess of 100,000 feet, it's a humongous amount of power to get spark one inch. But our space shuttle
 
-[01:43:24] Art Bell:  
-I was just about to ask you about this. Now, this was energy, was it not, that was actually shooting into space?
+[01:43:21] Art Bell:  
+Mm-hmm.
+
+[01:43:21] J.W. McGinnis:  
+Observed a-
+
+[01:43:23] Art Bell:  
+Thank you. I was just about to ask you about this. Now, this was energy, was it not, that was actually shooting into space?
 
 [01:43:32] J.W. McGinnis:  
 Well, right. This magnetic field of ours, it can go both ways. But it is an enormous amount of vital energy that we have all around us. But I was just talking about this one charge over 100 miles long. If you're figuring that at one inch in excess of 80,000 feet, being equivalent to maybe a half a million volts, imagine what 101-mile-long strike would be equivalent to.

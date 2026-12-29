@@ -1329,12 +1329,12 @@ No, wait a minute. Hold it.
 I'm sorry.
 
 [01:30:40] Art Bell:  
-I'm going to let you give out your phone number, but I want you to be aware that you're giving this number to a lot of people, so won't
+I'm going to let you give out your phone number, but I want you to be aware that you're giving this number to a lot of people, so-
 
 [01:30:48] Elaine Stevens:  
-That be fun?
+Won't that be fun?
 
-[01:30:49] Art Bell:  
+[01:30:50] Art Bell:  
 Go right ahead. The phone number is
 
 [01:30:53] Elaine Stevens:  

@@ -23,7 +23,7 @@ Whoosh, huh? All right. Well, here we are. Anyway, we're on the air, and it you 
 It has to do with Egypt, Mars, the Moon, NASA, an extraordinary connection between NASA and all of the above, and something that we haven't discussed on this show for quite a while, i.e. Atlantis. Atlantis. Atlantis. Have you ever wondered, Art, why we have a space shuttle named Atlantis?
 
 [00:02:42] Art Bell:  
-You know what I have. Atlantis is a mythical, supposedly land that once was. Well, there are arguments about where it was actually, but it sank into the ocean and disappeared. That was Atlantis. More, I always thought a myth than a reality.
+You know what I have. Atlantis is a mythical, supposedly land that once was, boy, well, there are arguments about where it was actually, but it sank into the ocean and disappeared. That was Atlantis. More, I always thought a myth than a reality.
 
 [00:03:01] Richard C. Hoagland:  
 Well, you know, you don't start thinking of these things until you get into the thicket, into the woods, and start lifting up the branches and the rocks, and things start crawling out from under. And then things that you completely ignored or took for granted or assumed on the basis of various authorities suddenly take on a totally different meaning. And the reason I'm starting with that rather tiny datum is because it's real. No one can contest tonight that NASA, you know, the uptight engineering enclave of modern late 20th century America, the personification of the right stuff, of go-get'em engineering. Of if we can go to the moon, why can't we? dot dot dot fill in the blanks?
@@ -1730,25 +1730,13 @@ Was that a point?
 This has to happen this year before the end of '96 because this geometry will not repeat. This is almost at the level of can I even use the word prophecy?
 
 [01:54:19] Art Bell:  
-Well, you can. So in other words, it
+Well, you can. So in other words, it can't wait.
 
 [01:54:23] Richard C. Hoagland:  
-Can't
-
-[01:54:23] Art Bell:  
-Wait.
-
-[01:54:23] Richard C. Hoagland:  
-Come off. It has
+It has to come off as planned.
 
 [01:54:24] Art Bell:  
-To come
-
-[01:54:25] Richard C. Hoagland:  
-Off
-
-[01:54:25] Art Bell:  
-Exactly.
+It has to come off exactly.
 
 [01:54:26] Richard C. Hoagland:  
 Which means we'll catch them. Now, of course, I really piss somebody off.

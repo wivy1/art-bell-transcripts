@@ -217,7 +217,13 @@ To me.
 Okay.
 
 [00:39:18] Caller 4 (Eric):  
-At the time, I was working at O'Hare Airport. I was working security there, my first job, and I was living in Chicago with four other roommates. Mm-hmm. All guys. That way, we didn't have to worry about you know doing laundry and stuff. You know, everybody's stuff was all over the place, and we didn't give a care. So, you know, I work late nights.
+At the time, I was working at O'Hare Airport. I was working security there, my first job, and I was living in Chicago with four other roommates.
+
+[00:39:31] Art Bell:  
+Mm-hmm.
+
+[00:39:32] Caller 4 (Eric):  
+All guys. That way, we didn't have to worry about you know doing laundry and stuff. You know, everybody's stuff was all over the place, and we didn't give a care. So, you know, I work late nights.
 
 [00:39:47] Art Bell:  
 Communal trash.
@@ -277,7 +283,13 @@ Oh yeah,
 And at any rate, the original sacrifice. Yeah, that's right. So none of that was true.
 
 [00:41:19] Caller 4 (Eric):  
-No, none of that, none of that. But I came home and I found that they had gone into the basement. Now this was a big, you know, long apartment building, you know, two blocks long. It was a zigzag architecture, sort of like an L shape pattern. Mm-hmm. And in our section of the building, we had exclusive use of the basement. And I came home and I looked around and I didn't see them anywhere. And I happened to notice that one of their books was out on the table. So I went down looking for him in the basement, and they'd gone ahead and made the protective circle of sanctified sand, and yes, they had the pentacle in on the inside of the circle of sand, and one of the guys was doing some sort of a summoning, attempting to summon a demon.
+No, none of that, none of that. But I came home and I found that they had gone into the basement. Now this was a big, you know, long apartment building, you know, two blocks long. It was a zigzag architecture, sort of like an L shape pattern.
+
+[00:41:40] Art Bell:  
+Mm-hmm.
+
+[00:41:41] Caller 4 (Eric):  
+And in our section of the building, we had exclusive use of the basement. And I came home and I looked around and I didn't see them anywhere. And I happened to notice that one of their books was out on the table. So I went down looking for him in the basement, and they'd gone ahead and made the protective circle of sanctified sand, and yes, they had the pentacle in on the inside of the circle of sand, and one of the guys was doing some sort of a summoning, attempting to summon a demon.
 
 [00:42:24] Art Bell:  
 Yes,
@@ -463,7 +475,13 @@ These two little girls that I knew that were teenagers. They worked at Burger Ki
 Is that when you changed your life?
 
 [00:50:19] Caller 5 (Lady of Knik):  
-No, I didn't get baptized till 1988. Uh-huh. Yeah, that's why I really wanted to talk to Harlot the other night.
+No, I didn't get baptized till 1988.
+
+[00:50:22] Art Bell:  
+Uh-huh.
+
+[00:50:22] Caller 5 (Lady of Knik):  
+Yeah, that's why I really wanted to talk to Harlot the other night.
 
 [00:50:26] Art Bell:  
 We're going to replay the show with Harlot tomorrow night, serving fair notice to my affiliates. That was one freaky show.
@@ -2254,7 +2272,13 @@ He might use it. Right. He might else might use it. Make.
 Particularly in a way the FCC would frown upon.
 
 [03:42:34] Caller 27:  
-That's right. Mm-hmm. Well, I come home from work every day, and I go to lie down on my day bed here, take a nap, and almost every day I would dream that I was down in my basement at my bench with my ham stuff, and somebody's on there using my call sign. And in the dream, I feel, you know, this time it's not a dream. This time it's really happening. But about two minutes later, I'd wake up and there I'd be on the bed, knowing darn well that it hadn't happened.
+That's right.
+
+[03:42:34] Art Bell:  
+Mm-hmm.
+
+[03:42:36] Caller 27:  
+Well, I come home from work every day, and I go to lie down on my day bed here, take a nap, and almost every day I would dream that I was down in my basement at my bench with my ham stuff, and somebody's on there using my call sign. And in the dream, I feel, you know, this time it's not a dream. This time it's really happening. But about two minutes later, I'd wake up and there I'd be on the bed, knowing darn well that it hadn't happened.
 
 [03:43:08] Art Bell:  
 Right.

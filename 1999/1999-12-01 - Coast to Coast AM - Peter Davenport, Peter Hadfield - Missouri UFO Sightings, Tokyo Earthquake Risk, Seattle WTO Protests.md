@@ -1174,13 +1174,13 @@ Anyway,
 We'll continue with our caller in a moment. Stay right where you are. All right, back now to my caller from Seattle, and sir, no, it's true. Even people who come here to visit this country basically are entitled to the same freedoms that we enjoy as citizens.
 
 [02:15:19] Caller 5:  
-Yeah, I just, to be honest with you, I've honestly never been confronted by people with machine guns, with, and there was no provocation. You know what I'm saying? For them to be standing there
+Yeah, I just, to be honest with you, I've honestly never been confronted by people with machine guns, with, and there was no provocation. You know what I'm saying? For them to be standing there like that.
 
 [02:15:32] Art Bell:  
-Like that. I know, I know exactly what you're saying. I went
+I know, I know exactly what you're saying. I've been in-
 
 [02:15:34] Caller 5:  
-Down there to march with labor. It's who I went down there to march with.
+And I went down there to march with labor. It's who I went down there to march with.
 
 [02:15:37] Art Bell:  
 Yes.

@@ -290,7 +290,7 @@ Yes, absolutely. What you said, I would concur with that. I know, I can imagine 
 Really?
 
 [00:30:29] Mike Castle:  
-Yes, because there are some real nasty environmental problems in this United States, especially around Superfunds that have been there for an awful, awful long time, and they've never gotten cleaned up. But when the political machine kicks guess as to what you may be living around. So, and I'm qualified to make that statement, Art.
+Yes, because there are some real nasty environmental problems in this United States, especially around Superfunds that have been there for an awful, awful long time, and they've never gotten cleaned up. But when the political machine kicks in, you know, hey, it's anybody's guess as to what you may be living around. So, and I'm qualified to make that statement, Art.
 
 [00:30:56] Art Bell:  
 I'm sure you are.
@@ -314,7 +314,19 @@ I think everyone would probably presume to know the answer to that question.
 Yeah, here's another question for you, then, Mike. If this were being done in the air, as in the scenario we're talking about right now, to repair the ozone, would you have to do it virtually almost everywhere, or would could you do it over mostly unpopulated areas? In other words, how can you imagine such a program would be deployed, or have to be deployed?
 
 [00:32:38] Mike Castle:  
-Well, the meteorological activity, Art, and let's just say that there is some credibility to what I've said so far, as far as a postulation. Right. Then the movement of the jet streams. You have a north and a south jet stream in this part of the world. To take into consideration because it continually moves in some fashion. Being able to predict the trajectory of that jet stream would be where you would want to, in fact, place some type of remedial technique.
+Well, the meteorological activity, Art, and let's just say that there is some credibility to what I've said so far,
+
+[00:32:48] Art Bell:  
+Right.
+
+[00:32:48] Mike Castle:  
+As far as a postulation.
+
+[00:32:51] Art Bell:  
+Right.
+
+[00:32:52] Mike Castle:  
+Then the movement of the jet streams. You have a north and a south jet stream in this part of the world. To take into consideration because it continually moves in some fashion. Being able to predict the trajectory of that jet stream would be where you would want to, in fact, place some type of remedial technique.
 
 [00:33:20] Art Bell:  
 Ah, in other words, you want the jet stream to grab it. Is the layman's way of putting it?
@@ -410,7 +422,7 @@ Okay. That is a relatively newcomer to the cleansing of water systems. It's amaz
 Oh yes,
 
 [00:44:02] Mike Castle:  
-And at the same time, as a different effect on a metallic ion that you may have and other contaminants or heavy metals, but it's essentially just destroying. It's same thing you would get if you would in fact take it through formaldehyde. It in fact is a bactericide. It's a very, very powerful bactericide.
+And at the same time, as a different effect on a metallic ion that you may have and other contaminants or heavy metals, but it's essentially just destroying. It's working as a- the same thing you would get if you would in fact take it through formaldehyde. It in fact is a bactericide. It's a very, very powerful bactericide.
 
 [00:44:28] Art Bell:  
 Huh.
@@ -769,7 +781,19 @@ Hello. This is William Clark from Williams, Oregon. How you doing, Mike?
 Hello. Good evening.
 
 [01:07:34] Caller 5 (William Clark):  
-Hey, hey. How you doing, Art? All right. I'll try to make this fast. You guys familiar with the Black Sun organization? No. No, it's kind of a situation that created the Red Army back before World War One, and the secret weapons that Hitler used that the Americans fought so hard against the KGB, and this is what you guys are all boiling down to. That the secret weapons was a new state-of-the-art electromagnetic pulse.
+Hey, hey. How you doing, Art?
+
+[01:07:37] Art Bell:  
+All right.
+
+[01:07:37] Caller 5 (William Clark):  
+I'll try to make this fast. You guys familiar with the Black Sun organization?
+
+[01:07:41] Art Bell:  
+No.
+
+[01:07:42] Caller 5 (William Clark):  
+No, it's kind of a situation that created the Red Army back before World War One, and the secret weapons that Hitler used that the Americans fought so hard against the KGB, and this is what you guys are all boiling down to. That the secret weapons was a new state-of-the-art electromagnetic pulse.
 
 [01:07:57] Art Bell:  
 Well, there's always secret weapons.
@@ -993,7 +1017,13 @@ I talked to Keith Rowland, my webmaster, during the break, and he had an interes
 And again, there's been quite a controversy about that, actually.
 
 [01:37:06] William Thomas:  
-Well, I think the science is in. Normal jet trail, jet trails do definitely increase cloud cover and affect the weather over heavy, heavily traveled air routes over the North Atlantic and other locations. Again, the chemtrail phenomena is quite different and separate from the contrail phenomena, and appears, Mike, I would agree, to be an emergency to some crisis. Some people have speculated biological attack and inoculation. I don't buy that. My report looks at that very thoroughly. It appears to be some kind of ecological crisis that is possibly addressed by this. And here's something for you, Mike. The spraying you mentioned would be aligned if it was weather modification along the jet stream. And I would simply note that jet stream is, as far as I know, above 30,000 feet, where airliners try to duck it or take advantage of it. That's right. The spray planes we're seeing are operating below 30,000 feet for the most part. Seem to be operating around 22,000 feet, according to pilots. I would suggest this to you that if you want to look for weather modification and chemtrails, check out where stratospheric folding is taking place and note aircraft spray activity along those lines. Now I'm in touch with a high-ranking military officer who's talking about this.
+Well, I think the science is in. Normal jet trail, jet trails do definitely increase cloud cover and affect the weather over heavy, heavily traveled air routes over the North Atlantic and other locations. Again, the chemtrail phenomena is quite different and separate from the contrail phenomena, and appears, Mike, I would agree, to be an emergency to some crisis. Some people have speculated biological attack and inoculation. I don't buy that. My report looks at that very thoroughly. It appears to be some kind of ecological crisis that is possibly addressed by this. And here's something for you, Mike. The spraying you mentioned would be aligned if it was weather modification along the jet stream. And I would simply note that jet stream is, as far as I know, above 30,000 feet, where airliners try to duck it or take advantage of it.
+
+[01:38:10] Art Bell:  
+That's right.
+
+[01:38:10] William Thomas:  
+The spray planes we're seeing are operating below 30,000 feet for the most part. Seem to be operating around 22,000 feet, according to pilots. I would suggest this to you that if you want to look for weather modification and chemtrails, check out where stratospheric folding is taking place and note aircraft spray activity along those lines. Now I'm in touch with a high-ranking military officer who's talking about this.
 
 [01:38:43] Art Bell:  
 Wait a minute. For the average folks here, stratospheric folding, please.

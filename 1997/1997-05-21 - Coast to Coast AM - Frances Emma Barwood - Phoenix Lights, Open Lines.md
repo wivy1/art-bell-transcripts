@@ -2577,13 +2577,13 @@ When they're the devil's when they're the devil's animals, it's okay to eviscera
 You really do love me, don't you?
 
 [02:42:24] Caller 25 (J.C.):  
-Well, as far as all your deals of diseases being made up by the government and and and roosted upon the population. That's just such that that's such idiotic. You you
+Well, as far as all your deals of diseases being made up by the government and and and roosted upon the population. That's just such that that's such idiotic.
 
-[02:42:36] Art Bell:  
-Embrace every word I say. You hang on every phrase, don't you?
+[02:42:35] Art Bell:  
+You em- you embrace every word I say. You hang on every phrase, don't you?
 
-[02:42:41] Caller 25 (J.C.):  
-Take away our guns so they can send us in like just like it happened in Tiananmen Square, and they can roll over us with the tanks and just destroy us. And you're just helping facilitate that.
+[02:42:40] Caller 25 (J.C.):  
+They have to take away our guns so they can send us in like just like it happened in Tiananmen Square, and they can roll over us with the tanks and just destroy us. And you're just helping facilitate that.
 
 [02:42:50] Art Bell:  
 Anybody who shoots cats with a pellet gun ought to have the gun taken away.

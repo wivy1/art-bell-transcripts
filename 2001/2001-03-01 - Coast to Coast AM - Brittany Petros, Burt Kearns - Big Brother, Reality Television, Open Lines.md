@@ -310,7 +310,7 @@ The old chicken bit the dust, and they substituted one, and who could ever know 
 Yeah. Well, the one that we got back, his eye was all funny and was closed, and we had to give it medicine and stuff. So did you guys see that? That we had to give the eye drops?
 
 [00:18:26] Art Bell:  
-Yeah, we- yes. Oh yes, yes, yes, yes.
+Yeah, oh yes. Oh yes, yes, yes, yes. Saw that.
 
 [00:18:28] Brittany Petros:  
 I think it was the same one.
@@ -580,7 +580,13 @@ Karen did some things on television that really surprised a lot of people in des
 Oh, I think she did lose it. I don't think it was close. I think she totally lost it. She outside of the house is much more stable. I mean, that house was not something that Karen should have been living in, and it's good that she got out when she did, because she is so much more stable, so much more. I mean, she's a completely different person outside of the house.
 
 [00:33:16] Art Bell:  
-She, yeah, you were looking at her, and particularly on the internet where you could see it all. Boy, you could just see from the expression on her face that she was not going to keep it together much longer.
+She-
+
+[00:33:16] Brittany Petros:  
+She lost it in there.
+
+[00:33:17] Art Bell:  
+Yeah, you were looking at her, and particularly on the internet where you could see it all. Boy, you could just see from the expression on her face that she was not going to keep it together much longer.
 
 [00:33:28] Brittany Petros:  
 Yeah, yeah, I'm glad. I'm glad she left when she did because it. I think it just would have gotten worse, and she's so happy now. She's moved out to California also, and three of her kids are already out here, and the fourth one's coming. And she just, you know.
@@ -1654,10 +1660,10 @@ They're everywhere.
 Yeah.
 
 [01:42:46] Art Bell:  
-All right. Well, thank you.
+All right. Well, thank-
 
 [01:42:47] Burt Kearns:  
-Know there's a lot of that going on out there now. The JenniCams, the dorm cams. You know, 24 hours a day, you can watch people live.
+Yeah, there's a lot of that going on out there now. The JenniCams, the dorm cams. You know, 24 hours a day, you can watch people live.
 
 [01:42:56] Art Bell:  
 Oh, the JenniCam. This is Jenny. Yes, Jenny is a housewife.
@@ -3825,13 +3831,25 @@ Combination.
 And, Art, you're one of the very few people in the world that I can actually feel a sense of kinship to, and I wanted to ask you that, you know, when you were you know I'm 28. When you were younger, did you feel a sense of purpose or a sense of greatness that you were going to do something important in your life? Did you ever feel that?
 
 [03:28:41] Art Bell:  
-No. No. No. I mean, I always thought that I should achieve something like that and hoped that I would, but I never felt you know. If you're asking me, did I feel destiny pulling on me? Yeah. Yeah.
+No. No. No. I mean, I always thought that I should achieve something like that and hoped that I would, but I never felt you know. If you're asking me, did I feel destiny pulling on me?
+
+[03:28:53] Caller 30:  
+Yeah.
+
+[03:28:54] Art Bell:  
+Yeah. Uh-uh.
 
 [03:28:55] Caller 30:  
-Okay. Because that's what I feel, and I don't. No, I just.
+Okay.
+
+[03:28:56] Art Bell:  
+No.
+
+[03:28:56] Caller 30:  
+Because that's what I feel, and I don't know where I'm going.
 
 [03:28:57] Art Bell:  
-You know what I did? I blindly devoted myself to what I loved, and it just came.
+No, I just- You know what I did? I blindly devoted myself to what I loved, and it just came.
 
 [03:29:05] Caller 30:  
 Okay. All right. Well, see, I pay my bills being a nurse, and I basically moonlight doing everything else. But one day I'm going to be famous, Art. I don't know exactly what I'm going to do and how I'm going to get there, but-

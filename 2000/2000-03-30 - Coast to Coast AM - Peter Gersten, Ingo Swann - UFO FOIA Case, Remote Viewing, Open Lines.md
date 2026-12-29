@@ -2647,8 +2647,14 @@ No. Okay. No. All right.
 [03:00:16] Caller 5 (Leslie):  
 Well, when I was dating Stephen, Mel said secretly that he was also in love with me too.
 
-[03:00:23] Art Bell:  
-Huh. Uh huh. All right.
+[03:00:22] Art Bell:  
+Huh.
+
+[03:00:23] Caller 5 (Leslie):  
+Uh-huh.
+
+[03:00:24] Art Bell:  
+Uh huh. All right.
 
 [03:00:25] Caller 5 (Leslie):  
 But someday I'm, you know, I'm considering calling you again. I'm also into psychic phenomena, as in the Whaley House.

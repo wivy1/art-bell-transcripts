@@ -1207,10 +1207,10 @@ I'm trying to find it here. I have a fast connection. I would love to see these 
 Okay, where it says go thousands of feet under the earth, Underground World of Bonnie Crystal, right below my picture there on the right side, click on go thousands of feet under the earth.
 
 [01:36:49] Art Bell:  
-Well, I see your picture, and
+Well, I see your picture.
 
 [01:36:51] Bonnie Crystal:  
-Then you will see as soon as you click on my picture.
+And then you'll see as soon as you click on my picture.
 
 [01:36:57] Art Bell:  
 On your picture?

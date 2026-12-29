@@ -398,7 +398,19 @@ All right.
 This is gonna die now.
 
 [00:36:57] Art Bell:  
-Okay. Off, off, Joe. There we go. Off. Okay, go ahead. All right. Okay, go.
+Okay. Off, off, Joe.
+
+[00:37:00] Caller 8 (Joe):  
+There we go.
+
+[00:37:00] Art Bell:  
+Off. Okay, go ahead.
+
+[00:37:03] Caller 8 (Joe):  
+All right.
+
+[00:37:04] Art Bell:  
+Okay, go.
 
 [00:37:05] Caller 8 (Joe):  
 Hello.

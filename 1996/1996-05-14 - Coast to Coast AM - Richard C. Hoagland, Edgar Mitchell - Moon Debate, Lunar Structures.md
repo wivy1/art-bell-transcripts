@@ -164,13 +164,7 @@ Yep, I see.
 You will...
 
 [00:15:58] Edgar Mitchell:  
-Quite
-
-[00:15:58] Richard C. Hoagland:  
-A
-
-[00:15:58] Edgar Mitchell:  
-Bit,
+I don't have it in front of me now, but I-
 
 [00:15:59] Richard C. Hoagland:  
 Right? You will see a series of dark, lighter, and in the model denser slanted structure impacting the horizon to the north of the lamp, coming down at the horizon, and it appears that this slanted buttress-like geometry is indicative of how this stuff reaches the surface. Well, but that is miles away, according to our numbers and pure text calculations,

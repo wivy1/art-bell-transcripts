@@ -1835,10 +1835,10 @@ Right. I was going to drive one mile an hour and find the metal of the craft and
 Do you think you would have actually, just out of curiosity, actually have gotten out of the car and knocked?
 
 [02:12:09] Ellen Crystall:  
-Yeah, I think at that point, I because I had made up my mind that this was my plan. So I mean, I might have like knocked with maybe a flashlight. I'm very reluctant to say that if I had the chance, would I put my hand on a working piece of alien equipment that is hovering that I know already has given people radiation poisoning in the past? I mean, I'm not going to put my hand on it. I'll take you know a flashlight or something and knock on it. But I was going to knock. It was still the plan I had. I mean, I never in a million years expected to see a being, and the whole thing didn't make sense. Unless the only way I could explain it was that they staged this, that it was deliberate, that this thing, they-
+Yeah, I think at that point, I because I had made up my mind that this was my plan. So I mean, I might have like knocked with maybe a flashlight. I'm very reluctant to say that if I had the chance, would I put my hand on a working piece of alien equipment that is hovering that I know already has given people radiation poisoning in the past? I mean, I'm not going to put my hand on it. I'll take you know a flashlight or something and knock on it. But I was going to knock. It was still the plan I had. I mean, I never in a million years expected to see a being, and the whole thing didn't make sense. Unless the only way I could explain it was that they staged this, that it was deliberate, that this thing-
 
 [02:12:57] Art Bell:  
-Wanted you to see this being.
+They wanted you to see this being.
 
 [02:13:00] Ellen Crystall:  
 Right.
@@ -1963,7 +1963,13 @@ What?
 Well,
 
 [02:28:38] Art Bell:  
-In other words, well, well, do you believe the stories of women? And believe me, I've had them on the air who claim to have had sex with lizards, lizard alien-like things, and all sorts of alien creatures, and been impregnated, and then later seen their offspring, and all this sort of thing on ships, all of that.
+In other words, well-
+
+[02:28:39] Ellen Crystall:  
+We can only guess.
+
+[02:28:40] Art Bell:  
+Well, do you believe the stories of women? And believe me, I've had them on the air who claim to have had sex with lizards, lizard alien-like things, and all sorts of alien creatures, and been impregnated, and then later seen their offspring, and all this sort of thing on ships, all of that.
 
 [02:29:02] Ellen Crystall:  
 Yes, but not a lot of people think it's glamorous to be abducted, and it's. I mean, that's. I don't know why they think it's glamorous to be abducted, but it's not glamorous. I mean, people that have been abducted have really had their lives ruined, and there are a lot of women that had these mystery pregnancies that disappeared. Not the women; the fetus disappeared, and the doctor couldn't explain it.
@@ -4175,7 +4181,13 @@ Well, this is way back in like a year and a half ago.
 And if the market keeps going the way it's going right now, the president will be saying that soon. The economy is sound.
 
 [04:35:17] Caller 22 (Jan):  
-Well, of course, it's all propaganda, but we won't. We're not getting into that. But anyhow, no, some things that you predict, the show has had your predictions that have been on. I have told people about, and they have come true, and they, you know, they believe you now. So you know they don't think they sometimes say you're a kook, and I say you don't listen to them, do you? No. Well, therefore, don't judge. Please do be judged.
+Well, of course, it's all propaganda, but we won't. We're not getting into that. But anyhow, no, some things that you predict, the show has had your predictions that have been on. I have told people about, and they have come true, and they, you know, they believe you now.
+
+[04:35:33] Art Bell:  
+Mm-hmm.
+
+[04:35:33] Caller 22 (Jan):  
+So, you know, they don't think- they sometimes say you're a kook, and I say, "You don't listen to him, do you?" No. Well, therefore, don't, don't judge, lest you be judged.
 
 [04:35:42] Art Bell:  
 That's right.

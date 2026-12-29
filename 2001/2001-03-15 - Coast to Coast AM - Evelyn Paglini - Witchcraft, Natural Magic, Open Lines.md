@@ -2546,7 +2546,10 @@ Well, that is an energy that goes into the body and takes possession, and once i
 Yeah, and they usually do God knows what. Exactly, I'm being kind. I've seen some very, very bizarre behavior out of these individuals.
 
 [02:50:07] Evelyn Paglini:  
-If you opened up my case history in my filing cabinet, you would not believe what you would find in there. And these are all testimonials from people who have lived it. Mm-hmm.
+If you opened up my case history in my filing cabinet, you would not believe what you would find in there. And these are all testimonials from people who have lived it.
+
+[02:50:16] Caller 21 (Zen Man):  
+Mm-hmm.
 
 [02:50:17] Art Bell:  
 All right, sir.

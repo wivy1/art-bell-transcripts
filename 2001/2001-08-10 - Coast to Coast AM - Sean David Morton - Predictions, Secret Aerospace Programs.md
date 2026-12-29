@@ -677,7 +677,7 @@ Like what? Ten guys that own everything now. My God, you know, all the radio sta
 Yeah, we call him Daddy.
 
 [01:52:29] Sean David Morton:  
-On Daddy, checks, Big Daddy. That controls the choke points of media, and you know there's very few free outlets. This program is one of the few major free outlets where there is a an intelligent, wondrous exchange of ideas on a nightly basis, and you are to be commended for that. You know, throughout the ages, I might say.
+On Daddy, yeah, right. Signs the checks, Big Daddy. That controls the choke points of media, and you know there's very few free outlets. This program is one of the few major free outlets where there is a an intelligent, wondrous exchange of ideas on a nightly basis, and you are to be commended for that. You know, throughout the ages, I might say.
 
 [01:52:52] Art Bell:  
 Well, that's because I am so stubborn and so probably in a way self-centered that I will not allow any interference whatsoever.

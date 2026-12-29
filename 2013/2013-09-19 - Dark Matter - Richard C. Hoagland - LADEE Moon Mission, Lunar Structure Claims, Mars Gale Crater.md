@@ -858,7 +858,7 @@ Okay, so you got plenty of time to get the robots up there and fix it. The key t
 Happily,
 
 [00:50:24] Richard C. Hoagland:  
-I'm going to be relentless about this because science is about data. I am sick to death of my stupid critics saying I'm nuts because they won't look at the data. It's like the cardinals who wouldn't look through Galileo's telescope, and they said he was nuts and violating God. Well, if you don't look at the evidence, you can't accuse someone of being whatever. So go.
+I'm going to be relentless about this because science is about data. I am sick to death of my stupid critics saying I'm nuts because they won't look at the data. It's like the cardinals who wouldn't look through Galileo's telescope, and they said he was nuts and violating God. Well, if you don't look at the evidence, you can't accuse someone of being whatever. So go to number three.
 
 [00:50:46] Art Bell:  
 Oh, sure you can. This it's the internet, Richard. You can accuse anybody of anything.
@@ -1599,7 +1599,13 @@ All right. I'll give you this, Richard. You'll have 3D. If there is a library, a
 Well, look, let's assume the worst case scenario, and something happens, and everything disappears tomorrow morning on Earth, right?
 
 [01:44:54] Art Bell:  
-Kaku's thing would have done that. W, what is it? WR 104. Yes.
+Kaku's thing would have done that. W, what is it? WR 104.
+
+[01:44:58] Richard C. Hoagland:  
+WR 104.
+
+[01:44:59] Art Bell:  
+Yes.
 
 [01:45:00] Richard C. Hoagland:  
 You know. Think of your channel and Sirius, huh? Yeah, and I'm not sure I agree with the astrophysics of that, but that's a whole other discussion. The point is that assume something terrible happens and everybody dies, but all
@@ -1842,7 +1848,7 @@ I've got more.
 Yeah, people
 
 [01:59:18] Richard C. Hoagland:  
-Stashed behind fences, people assassinated in a roadside rest in Maryland.
+Stashed behind fences, people assassinated in a roadside rest in Maryland. I could go on.
 
 [01:59:24] Art Bell:  
 So you're thinking this is so serious that NASA has had people.
@@ -1932,7 +1938,13 @@ We made news tonight.
 Oh.
 
 [02:05:37] Richard C. Hoagland:  
-Yeah. The reason I wanted this up there is because, given the implications of this mission, I thought it was very bizarre that out of all the NASA missions that I have covered over decades, I mean, I've been at the Cape for launches, I've been at the pads, I've seen where the cameras are. Do you know that Florida is a swamp? Do you know what swamps have in them overwhelmingly in abundance?
+Yeah. The reason I wanted this up there is because, given the implications of this mission, I thought it was very bizarre that out of all the NASA missions that I have covered over decades, I mean, I've been at the Cape for launches, I've been at the pads, I've seen where the cameras are. Do you know that Florida is a swamp?
+
+[02:05:58] Art Bell:  
+More or less.
+
+[02:05:58] Richard C. Hoagland:  
+Do you know what swamps have in them overwhelmingly in abundance?
 
 [02:06:03] Art Bell:  
 A lot of frogs.

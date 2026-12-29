@@ -602,7 +602,13 @@ All right, you too, sir. Take care. Yes. Well, we called it Pizza Punch because 
 Hi. How are you?
 
 [00:35:08] Art Bell:  
-Fine. Turn your radio off.
+Fine. Turn—
+
+[00:35:08] Caller 8:  
+Uh, I—
+
+[00:35:09] Art Bell:  
+Turn, turn your radio off.
 
 [00:35:10] Caller 8:  
 Oh yeah, Dawn, turn the radio off. I'm on. Hello?

@@ -950,10 +950,10 @@ Automatic writing.
 Yeah, that's reason that's on a slant and that doesn't look good.
 
 [01:12:35] Art Bell:  
-All right. Well, if
+All right. Well,
 
 [01:12:36] Caller 12:  
-You convey it to the people, she wanted that.
+But if you'd convey it to the people, she wanted that.
 
 [01:12:38] Art Bell:  
 All right. Well, I don't know. I don't know. How do I know that's really from Diana? Yeah, I'm sorry. I have a real problem with these kinds of things because how do I know it's really from Diana? Yeah, I read it. Kind of like the Houdini thing. He said he'd be back. Remember, and he gave code so that they would know if it was really him. As far as I know, nobody's cracked that code yet. And so, a message from Diana without a code. I don't know. West of the Rockies. You're on the air. Hello.
@@ -3809,7 +3809,13 @@ Yeah, the nukes.
 The Steves of America have got them. I rest my case.
 
 [03:13:21] Art Bell:  
-Yeah, well, all right. Thank you. I have been getting a disproportionate number of faxes about the bombs from Steves this morning, particularly with respect to their use. Here's another one. The important question is not how many city blocks could a one-kT suitcase nuke destroy, but how far would Art Bell get in disassembling one before the rest of the world learned the answer to the above question. Funny. Hello. Hello there. West of the Rockies. You're on the air.
+Yeah, well,
+
+[03:13:22] Caller 43 (Steve):  
+Thank you, sir.
+
+[03:13:22] Art Bell:  
+All right. Thank you. I have been getting a disproportionate number of faxes about the bombs from Steves this morning, particularly with respect to their use. Here's another one. The important question is not how many city blocks could a one-kT suitcase nuke destroy, but how far would Art Bell get in disassembling one before the rest of the world learned the answer to the above question. Funny. Hello. Hello there. West of the Rockies. You're on the air.
 
 [03:13:55] Caller 44 (Michael):  
 Yes. Hi, Art. This is Michael from Los Angeles.
@@ -4016,10 +4022,16 @@ Not at all.
 All right. Where do you think they would hit?
 
 [03:19:21] Caller 46 (Scott):  
-Not to scare anybody, I'd have to say New York or Los Angeles, the two big ones. Or Washington.
+Not to scare anybody, I'd have to say New York or Los Angeles, the two big ones.
 
-[03:19:27] Art Bell:  
-Or Washington. Easy. Yeah. New York or L.A. All right. Thank you very much. Yeah. Probably Wall Street. I've thought about that. Wall Street. That would be extremely disruptive. Los Angeles. I don't think L.A. It's too spread out. One kiloton's not enough. It would be disruptive. But L.A. is too spread out. You'd have more effect in New York. Or maybe the buildings, big and tall as they are, would shield things. I don't know. Political effect, Washington D.C. of course. They were interviewing me on our new affiliate, WWRC in Washington D.C. the other day, and we were talking about this. And I said, you know, if I was in Washington, I'd be worried. Not exactly a way to endear yourself to a new affiliate, but I really meant it. That's probably the target of the kind of target a terrorist would choose, or worse yet, and I really mean worse yet, some sort of nuclear facility. You know, like a major plant of some kind. West of the Rockies, you're on the air. Hi.
+[03:19:25] Art Bell:  
+Or, or Washington.
+
+[03:19:27] Caller 46 (Scott):  
+Or Washington.
+
+[03:19:28] Art Bell:  
+D.C. Yeah. New York or L.A. All right. Thank you very much. Yeah. Probably Wall Street. I've thought about that. Wall Street. That would be extremely disruptive. Los Angeles. I don't think L.A. It's too spread out. One kiloton's not enough. It would be disruptive. But L.A. is too spread out. You'd have more effect in New York. Or maybe the buildings, big and tall as they are, would shield things. I don't know. Political effect, Washington D.C. of course. They were interviewing me on our new affiliate, WWRC in Washington D.C. the other day, and we were talking about this. And I said, you know, if I was in Washington, I'd be worried. Not exactly a way to endear yourself to a new affiliate, but I really meant it. That's probably the target of the kind of target a terrorist would choose, or worse yet, and I really mean worse yet, some sort of nuclear facility. You know, like a major plant of some kind. West of the Rockies, you're on the air. Hi.
 
 [03:20:39] Caller 47 (Terry):  
 Hello, Mr. Bell.

@@ -2606,7 +2606,7 @@ We I went up there from the natives to the hole. I basically camped at that prop
 Right.
 
 [01:44:50] Mel Waters:  
-I didn't come and go. No one came and go. We had what we had over there. And so we didn't bring photographs. I personally I didn't want to, you know. I, you know, I thought to myself, look, this would be great. We get this all on film, on video, whatever. Right. Right. But I did not want to encroach upon what they had, you know. And if they came to me and said, look, Mel, why don't we go go to town, go home, get our stuff, you know, and try to video, you know, fine, I would have said that. But I was not going to broach the subject with them, you know. I mean, I did, you know, I mean, to me, it was an enormous privilege to go where I'd gone at that.
+I didn't come and go. No one came and go. We had what we had over there. And so we didn't bring photographs. I personally I didn't want to, you know. I, you know, I thought to myself, look, this would be great. We get this all on film, on video, whatever. Right. Right. But I did not want to encroach upon what they had, you know. And if they came to me and said, look, Mel, why don't we go go to town, go home, get our stuff, you know, and try to video, you know, fine, I would have said that. But I was not going to broach the subject with them, you know. I mean, I did, you know, I mean, to me, it was an enormous privilege to go where I'd gone at that time.
 
 [01:45:34] Art Bell:  
 Understood. Are you likely to go back to the hole?

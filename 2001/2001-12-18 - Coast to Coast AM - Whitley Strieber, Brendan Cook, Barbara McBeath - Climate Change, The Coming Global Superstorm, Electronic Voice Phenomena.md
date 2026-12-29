@@ -63,7 +63,13 @@ And of course DuPont being a chemical company, it has heavy-duty emissions. And 
 Well, emissions as a general rule, Whitley, when you're talking about energy emissions or significant emissions, absolutely equate to efficiency.
 
 [00:09:25] Whitley Strieber:  
-Exactly. I mean, setting up a smokestack is something that they're not selling.
+Exactly.
+
+[00:09:26] Art Bell:  
+I mean, after all, emissions-
+
+[00:09:26] Whitley Strieber:  
+Every- everything they're sending up a smokestack is something that they're not selling.
 
 [00:09:30] Art Bell:  
 It's waste. It's just a waste of- in other words, it's energy going up in smoke.
@@ -417,13 +423,19 @@ Well, of course, that's one of the things that the chemtrails people claim that 
 Over the Pahrump Valley earlier today. We had heavy all day type chemtrail activities. It's really starting up again in my area. But yeah, that's one of the things they say. Do you imagine it to be possible, Whitley, that whether it's chemtrails or something else, that there is an effort to somehow modify or lessen what may be coming?
 
 [00:36:24] Whitley Strieber:  
-I think that such an effort, yeah, I and I would think that there might be a lot of reasons to keep it secret too. Among them, the concerns about the economy, the insurance industry, which would take an unbelievable hit on its stock, on its shares, if anything like this was made public. The fear factor, people wanting to move away from seacoasts or away from areas that they feared might be vulnerable.
+I think that such an effort, yeah, I and I would think that there might be a lot of reasons to keep it secret too. Among them, the concerns about the economy, the insurance industry, which would take an unbelievable hit on its stock, on its shares, if anything like this was made public. The fear factor, people wanting to move away from seacoasts or away from areas that they feared might be vulnerable in some way.
 
 [00:37:00] Art Bell:  
 Oh, the implications are unbelievable.
 
 [00:37:02] Whitley Strieber:  
-Unbelievable, yeah. And so it's inevitable that if there is an effort to do something about this, like for example, trying to reduce the amount of light reaching the planet by the use of something like chemtrails,
+Unbelievable.
+
+[00:37:03] Art Bell:  
+Yeah.
+
+[00:37:04] Whitley Strieber:  
+And so it's inevitable that if there is an effort to do something about this, like for example, trying to reduce the amount of light reaching the planet by the use of something like chemtrails,
 
 [00:37:23] Art Bell:  
 Perhaps some sort of particles in the upper atmosphere that would either shade or reflect sunlight, not allowing as much heating to go on.
@@ -1800,7 +1812,13 @@ Yeah, I think kind of a whispering,
 And it almost sounds somewhat like a child's voice too.
 
 [02:09:54] Art Bell:  
-Female and child, female or young female or child. It's hard to make out. Let me hear one more time. Hold on. Yeah, clearly a young female or a child asking, "Are you scared?" Now, God, that one's clear. That one's too clear for me. And it also reflects really what you were saying, Brendan. After all, you were scared.
+Female and child, female or young female or child.
+
+[02:09:57] Brendan Cook:  
+Yeah, young.
+
+[02:09:58] Art Bell:  
+It's hard to make out. Let me hear one more, one more time. Hold on. Yeah, clearly a young female or a child asking, "Are you scared?" Now, God, that one's clear. That one's too clear for me. And it also reflects really what you were saying, Brendan. After all, you were scared.
 
 [02:10:28] Brendan Cook:  
 Yeah, you know, I wouldn't know if I'd call it scared, but it was definitely uneasy.
@@ -2016,7 +2034,7 @@ Yeah, I think there was Chlora something.
 Like a chicle, like a gum or something.
 
 [02:25:08] Art Bell:  
-Something like that, sure.
+Something like that, sure. I'm sure there was.
 
 [02:25:10] Barbara McBeath:  
 This voice, what I believe it is saying, it's kind of a singy voice, and it's it says cold, cold Chlorodent.

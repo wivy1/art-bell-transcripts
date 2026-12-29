@@ -967,10 +967,22 @@ At a time when few women were in it, and I also am the widow of a banker. Now, t
 Uh-huh.
 
 [01:35:15] Caller 8 (Val):  
-If anybody has been down the road with men, women, good women employees or counselors, advisors in university complexes where I became the most unusual person, an engineer, electrical, electronics engineer in universities where women- so most women can- they have ten thumbs.
+If anybody has been down the road with men, women, good women employees or counselors, advisors in university complexes where I became the most unusual person, an engineer, electrical, electronics engineer in universities where women-
 
-[01:35:41] Art Bell:  
-Did you- you're right. You're in a man's world in electronics for sure. Absolutely. Did you use your feminine wiles?
+[01:35:39] Art Bell:  
+So did-
+
+[01:35:39] Caller 8 (Val):  
+Most women can- they have ten thumbs. They don't have-
+
+[01:35:42] Art Bell:  
+Did you- you're right. You're in a man's world in electronics for sure.
+
+[01:35:46] Caller 8 (Val):  
+Absolutely.
+
+[01:35:47] Art Bell:  
+Did you use your feminine wiles?
 
 [01:35:49] Caller 8 (Val):  
 I had one fellow, one engineer, introduced to me one day, and my boss said to me, who is the director of the department, said, "You know, Val, you always wear these frocks. Frocks. Are you ready for that frock to work?" I said, "My job has nothing to do with my femininity." And it was dead silence there for a minute. Then they both gave a little chuckle. But I never, never dressed down at any time. And as far as wearing pants, if I wore pants, I wore something that was very feminine, for a blouse or a jacket or something like that.

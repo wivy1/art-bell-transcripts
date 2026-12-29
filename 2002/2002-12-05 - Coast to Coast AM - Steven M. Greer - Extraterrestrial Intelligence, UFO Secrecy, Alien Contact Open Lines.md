@@ -570,10 +570,10 @@ I think that he was like a. How can you say he was a-
 Friend or foe, sir?
 
 [00:37:38] Caller 6:  
-I think he was friendly.
+I think he was friendly. Yeah.
 
 [00:37:40] Art Bell:  
-Yeah. Friendly.
+Friendly.
 
 [00:37:42] Caller 6:  
 Yeah, I do. I think that he was in a lot of trouble.

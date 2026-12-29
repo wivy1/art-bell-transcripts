@@ -219,10 +219,16 @@ Hi. Yes.
 Hi. Where are you, ma'am?
 
 [00:26:27] Caller 2:  
-I'm San Diego.
+Um, San Diego.
 
 [00:26:28] Art Bell:  
-San Diego. Uh-huh. What is your question?
+San Diego.
+
+[00:26:29] Caller 2:  
+Uh-huh.
+
+[00:26:30] Art Bell:  
+What is your question?
 
 [00:26:31] Caller 2:  
 I wanted to ask him why it is impossible to somehow either audio or videotape record people's bedrooms that have repeat experiences and maybe get something on tape or film.

@@ -1187,13 +1187,19 @@ Those are loose descriptions, and that is this new generation of vehicles that t
 Well?
 
 [01:29:32] Art Bell:  
-I'll say this. I'll say this, Ed. If we don't have them, I would be more surprised than not. In other words, obviously stealth is now old news, really old news, as you pointed out. We not tested
+I'll say this. I'll say this, Ed. If we don't have them, I would be more surprised than not. In other words, obviously stealth is now old news, really old news, as you pointed out. We've got to be-
 
 [01:29:46] Edward A. Dames:  
-At night. Remember, stealth was one of the best protected secrets that this country had. All the flights were flown at night. Sure,
+Yes, it was tested at night. Remember? Stealth-
+
+[01:29:48] Art Bell:  
+Sure, we've-
+
+[01:29:49] Edward A. Dames:  
+Stealth was one of the best protected secrets that this country had. All the flights were flown at night.
 
 [01:29:53] Art Bell:  
-But we've got to be now generations, generations plural ahead of stealth. So what do you say?
+Sure, but we've got to be now generations, generations plural ahead of stealth. So what do you say?
 
 [01:30:00] Edward A. Dames:  
 This is prototype number three. This is an advanced prototype of what was called Aurora in the past. This is an advanced prototype. It's almost ready. It's probably a fielded version of a very fast attack bomber.

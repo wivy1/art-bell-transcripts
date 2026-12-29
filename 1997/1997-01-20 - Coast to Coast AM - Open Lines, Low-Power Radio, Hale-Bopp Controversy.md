@@ -3082,10 +3082,10 @@ That's what he said. Yes.
 Okay. Now, there seems to me that when he was on the radio with you Thursday night, and he acted as though he really didn't know what was going on, he was really covering up.
 
 [02:32:55] Art Bell:  
-Well, if he knows, he-
+Well, if he knows-
 
 [02:32:56] Caller 44 (David):  
-Was really lying.
+He was really- he was really lying.
 
 [02:32:57] Art Bell:  
 If he knows a thousand times more than he said, I don't know about lying, but certainly not telling us all he knew.

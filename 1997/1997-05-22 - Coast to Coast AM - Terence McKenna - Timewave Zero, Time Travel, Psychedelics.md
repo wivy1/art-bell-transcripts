@@ -743,7 +743,7 @@ Oh, absolutely, absolutely fascinating, Terence. Listen to me. We're at the top 
 Okay.
 
 [01:20:32] Art Bell:  
-All right, Terence McKenna. Terence McKenna. Wow, is my guest. Are you listening from the high desert? I'm Art Bell, and this is the independent and sometimes very strange but fascinating CBC Network.
+All right, Terence McKenna. Terence McKenna. Wow, is my guest. Are you listening? From the high desert, I'm Art Bell, and this is the independent and sometimes very strange but fascinating CBC Network.
 
 [01:21:29] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -862,7 +862,7 @@ Yes, sir. Terence, sir.
 Sure.
 
 [01:36:39] Caller 2 (Robert):  
-Fascinating, sir. I'm really enjoying listening to you. I have two quick questions. The first one, for most of my life, I heard people say that everyone has dreams. I never, ever remembered, never recalled a dream. And about eight years ago, there was a scientific report that stated that there is approximately 5% of the population of people that do not have dreams. When I go to sleep, it's like a rock. And I wanted to mention that, and then I'll give you my second question. I'll listen to you.
+Fascinating, sir. I'm really enjoying listening to you. I have two quick questions. The first one, for most of my life, I heard people say that everyone has dreams. I never, ever remembered, never recalled a dream. And about eight years ago, there was a scientific report that stated that there is approximately 5% of the population of people that do not have dreams. When I go to sleep, it's like a rock. And I wanted to mention that, and then I'll give you my second question. I'll listen to you off the air.
 
 [01:37:16] Art Bell:  
 The little slice of death.
@@ -1738,7 +1738,19 @@ Right.
 Are you not?
 
 [02:33:48] Caller 16 (Ten):  
-Mm-hmm. Listen, our pagan ancestors also used a 13-month lunar calendar.
+Mm-hmm.
+
+[02:33:49] Art Bell:  
+Okay.
+
+[02:33:49] Caller 16 (Ten):  
+Well, listen,
+
+[02:33:50] Art Bell:  
+I'll let it drop then.
+
+[02:33:50] Caller 16 (Ten):  
+Our pagan ancestors also used a 13-month lunar calendar.
 
 [02:33:57] Art Bell:  
 That's true.
@@ -1992,7 +2004,7 @@ Hi. All right. I have two things. First of all, the gentleman that called earlie
 Yeah.
 
 [02:47:58] Caller 22 (JJ):  
-But didn't say anything about the year. Well, most people in my mind know the year.
+But didn't say anything about the year. Well, most people in my mind know the year. You never know.
 
 [02:48:04] Art Bell:  
 Well, JJ, your feet are now dangling in the volcano. What? What? What's point number two?

@@ -1059,13 +1059,19 @@ All right.
 And that's why, though you and I both see the fire truck as red, you yourself and someone from another culture will not see God as the same thing, because you're not seeing God is like everyone's looking up at the throne in the sky and saying, "Yeah, I see him. He's got a long beard." We're all seeing him in a different way because we're really only just wired to perceive a greater force.
 
 [01:25:41] Art Bell:  
-Okay. Do you hear the interview I did the other night with a gay man, one of the longest surviving AIDS patients in the
+Okay. Do you hear the interview I did the other night with a gay man, one of the longest surviving AIDS patients in the U.S.?
 
 [01:25:46] Matthew Alper:  
-U.S.?
+No.
 
 [01:25:47] Art Bell:  
-No. No. Okay. Doesn't matter. This man was one of the first diagnosed cases of AIDS in the U.S. He's still alive. His partner died. He has now written a book called Signals. And one of the most provocative things that he said at the beginning of the program was that he and his partner, knowing what they might be facing, went to Mexico and they bought the suicide medicines that they would require at the right time. His friend jumped the gun, took the medicines for a no. He had no motive. He just committed suicide. He was the first to discover his friend's body. He was holding the body and shaking the body in anger at his friend for having done this. When his friend told him, if he would go out into the backyard and jump the fence and look in the trash can, at the house next door, he would find a suicide note. The police were there. He did it. They tried to stop him, but they couldn't stop him. He jumped the fence. He opened the can, and there was the suicide note.
+No. Okay. Doesn't matter.
+
+[01:25:48] Matthew Alper:  
+Okay.
+
+[01:25:49] Art Bell:  
+This man was one of the first diagnosed cases of AIDS in the U.S. He's still alive. His partner died. He has now written a book called Signals. And one of the most provocative things that he said at the beginning of the program was that he and his partner, knowing what they might be facing, went to Mexico and they bought the suicide medicines that they would require at the right time. His friend jumped the gun, took the medicines for a no. He had no motive. He just committed suicide. He was the first to discover his friend's body. He was holding the body and shaking the body in anger at his friend for having done this. When his friend told him, if he would go out into the backyard and jump the fence and look in the trash can, at the house next door, he would find a suicide note. The police were there. He did it. They tried to stop him, but they couldn't stop him. He jumped the fence. He opened the can, and there was the suicide note.
 
 [01:27:10] Matthew Alper:  
 Okay.

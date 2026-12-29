@@ -518,7 +518,13 @@ So if you go and study weather balloon footage, I don't know if you've ever look
 Oh, I know all about balloons, Jon. I launch them to 40 miles up.
 
 [00:39:30] Jon the Morgile:  
-Every time, yeah. Every time you see the sun in those, in that. Every time you see the sun in the weather balloon footage, it'll just be a few degrees above the horizon. Which and there's a few other.
+Every time, yeah. Every time you see the sun in those-
+
+[00:39:33] Josh Grindlay:  
+We have telescopes in balloons.
+
+[00:39:34] Jon the Morgile:  
+In that. Every time you see the sun in the weather balloon footage, it'll just be a few degrees above the horizon. Which and there's a few other.
 
 [00:39:42] Josh Grindlay:  
 No, untrue, Jon. Sun can be straight overhead. I can show you pictures from our own balloon-borne telescope. Okay, well then it's straight overhead.
@@ -1187,7 +1193,13 @@ No, you weren't listening. But okay, we'll agree to disagree on that too.
 All right. Well, listen. I want to thank you both. I think we've come unless we can discuss actual points here. We've come to a stop. Jon wonders how we can see the same stars overhead in the summer, but also in the winter.
 
 [01:08:07] Josh Grindlay:  
-And of course, the answer, Jon, is we don't. Do you think you see the star Vega overhead in the winter, which we see overhead in more or less June and July? No, we don't because it's on the opposite side of the sun, Jon. The sun's in the way.
+And of course, the answer, Jon, is we don't. Do you think you see the star Vega overhead in the winter, which we see overhead in more or less June and July? No, we don't.
+
+[01:08:18] Jon the Morgile:  
+There, there are-
+
+[01:08:19] Josh Grindlay:  
+Because it's on the opposite side of the sun, Jon. The sun's in the way.
 
 [01:08:22] Jon the Morgile:  
 There are stars that should be totally invisible during the entire winter that we can see overhead in the winter, and we can also see them overhead in the summer. There's no way. There's no way we could ever see the same stars in the winter in compared to the summer because the sun would be behind, you know, in between the other those stars in your eye.
@@ -1223,10 +1235,10 @@ It's a beautiful constellation that's visible in the in November and December.
 Of course.
 
 [01:09:18] Josh Grindlay:  
-All right. We don't see that in the spring. Okay. Precisely for the reason you're saying, the sun is in the way. It's true for every star in the sky, unless you're close to the poles. We see Polaris all through the year because it's not in the plane of the ecliptic, where the spin axis is pointing. So we get to see it as a miracle of
+All right. We don't see that in the spring. Okay. Precisely for the reason you're saying, the sun is in the way. It's true for every star in the sky, unless you're close to the poles. We see Polaris all through the year because it's not in the plane of the ecliptic, where the spin axis is pointing. So we get to see it as the North Star.
 
-[01:09:38] Jon the Morgile:  
-Science and pretty pictures, right?
+[01:09:36] Jon the Morgile:  
+Through the miracles of science and pretty pictures, right?
 
 [01:09:40] Josh Grindlay:  
 What's that?

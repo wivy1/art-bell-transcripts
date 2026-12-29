@@ -1250,7 +1250,13 @@ Right. If you run into something, or you lose total power, and you start falling
 Like you could run into a building, even
 
 [01:03:16] James Cox:  
-Right. This would you could have it manually triggered yourself, or you could have some kind of sensor that would explode this toroid bag. It would be a donut-shaped bag that would go around your waist, maybe 4 feet in diameter.
+Right. This would-
+
+[01:03:17] Art Bell:  
+Or a mountain.
+
+[01:03:19] James Cox:  
+You could have it manually triggered yourself, or you could have some kind of sensor that would explode this toroid bag. It would be a donut-shaped bag that would go around your waist, maybe 4 feet in diameter.
 
 [01:03:32] Art Bell:  
 Uh-huh.
@@ -1454,10 +1460,10 @@ Yes.
 I'm saying that using these terms, so people can understand what we're talking about.
 
 [01:09:56] James Cox:  
-That's exactly correct. Very similar to a leaf blower. In fact, one of the things that I was looking at, I went into the local home improvement store. There, they sell leaf blowers, and they
+That's exactly correct. Very similar to a leaf blower. In fact, one of the things that I was looking at, I went into the local home improvement store. There, they sell leaf blowers, and-
 
 [01:10:08] Art Bell:  
-Wouldn't be good.
+They wouldn't be good?
 
 [01:10:09] James Cox:  
 No, the biggest engine that they have is 59cc, so that's about four horsepower. It might do the trick, and it's almost ready to go. It's got a blower in there, but I pull the blower out and put in my rotor system.
@@ -1649,10 +1655,10 @@ All right, you've included a diagram of Dean's model here, right?
 Uh-huh.
 
 [01:23:36] Art Bell:  
-So essentially, that's the
+So essentially-
 
 [01:23:38] James Cox:  
-Original, his design.
+That's the original, his design.
 
 [01:23:40] Art Bell:  
 Yeah, I understand.

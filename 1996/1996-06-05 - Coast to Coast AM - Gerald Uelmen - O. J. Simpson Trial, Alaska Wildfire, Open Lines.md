@@ -664,10 +664,16 @@ You don't believe the polls?
 [01:25:26] Caller 7:  
 No, I don't. I'm going to tell you the truth. I don't.
 
-The people I talk to are, hey, I
+The people I talk to are, hey, every- every-
 
 [01:25:30] Art Bell:  
-Want to tell you the truth. I do. I do believe the poll. Yeah, I do.
+I'm going to tell you the truth. I do. I do believe the poll.
+
+[01:25:32] Caller 7:  
+You do?
+
+[01:25:33] Art Bell:  
+Yeah, I do.
 
 [01:25:33] Caller 7:  
 Okay. Well, we'll see.

@@ -134,7 +134,7 @@ And this might be very useful information to the scientists out there listening.
 Right. How?
 
 [00:19:21] Caller 2 (Russ):  
-Since frequency is what creates gravity, the larger the planets that it hit, This is a little bit more detailed, and I know I don't have time to go into it with you. But basically, the frequency that comes from the second dimension into our universe, as the frequency penetrates the third dimension,
+Since frequency is what creates gravity, the larger the planets that it hit, This is a little bit more detailed, and I know I don't have time to go into it with you. But basically, the frequency that comes from the second dimension into our universe, as the frequency penetrates the third dimension, which is our universe,
 
 [00:19:46] Art Bell:  
 We're almost out of time here. So almost out of time. So how do we get the energy?

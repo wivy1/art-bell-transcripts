@@ -2701,10 +2701,25 @@ You know, I've heard of the book, but I haven't read it.
 Okay. It was just about some of the planets and how they're being formed and stuff. Now, the book The Seer this was written back in the 1800s, and they said that you know we broke off. They said time and space is basically the universe is falling. Okay, the Earth spins. You know, the whole universe is falling, and that creates time.
 
 [03:11:03] Art Bell:  
-The universe is falling. I believe the universe is expanding. Yeah, well, that there's good, solid scientific evidence indicating the universe continues to expand, and surprisingly, at a faster and faster rate. So much so that eventually, we will be virtually neighborless.
+The universe is falling. I believe the universe is expanding.
+
+[03:11:08] Caller 20:  
+Yeah, well-
+
+[03:11:08] Art Bell:  
+And that, that there's good, solid scientific evidence indicating the universe continues to expand, and surprisingly, at a faster and faster rate.
+
+[03:11:16] Caller 20:  
+Right.
+
+[03:11:16] Art Bell:  
+So much, so much so that eventually, we will be virtually neighborless.
+
+[03:11:23] Art Bell:  
+Really.
 
 [03:11:23] Caller 20:  
-Really? Yeah, yeah, I believe you. Anyways, expanding and falling is, you know, kind of the same.
+Yeah, yeah, I believe you. Anyways, expanding and falling is, you know, kind of the same.
 
 [03:11:29] Art Bell:  
 In a way, it is. Yeah.

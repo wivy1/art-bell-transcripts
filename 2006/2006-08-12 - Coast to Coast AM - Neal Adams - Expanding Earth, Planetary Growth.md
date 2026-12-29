@@ -959,10 +959,22 @@ Neal. And I wish you a lot. I wish you a lot of luck. I hope that you're working
 Right.
 
 [02:09:44] Caller 9:  
-And of course, we know Ages in Chaos, etc. So I want to know, and I'll listen over the air because I can hear much better. But I want to know where and what you think of his work, and where his work factors in, in addition to people like Michael Cremo and his *Forbidden Archeology*, David Hatcher Childress, and I'll continue to listen. I'm enjoying the show. Thank you.
+And of course, we know Ages in Chaos, etc. So I want to know, and I'll listen over the air because I can hear much better. But I want to know where and what you think of his work, and where his work factors in, in addition to people like Michael Cremo and his *Forbidden Archeology*, David Hatcher Childress, and I'll continue to listen. I'm enjoying the show.
+
+[02:10:06] Neal Adams:  
+Thank you.
+
+[02:10:06] Caller 9:  
+Thank you, Art.
 
 [02:10:07] Art Bell:  
-Okay. All right. Thank you very much. All right. The genesis of all this.
+Okay.
+
+[02:10:07] Caller 9:  
+Thank you, Neal.
+
+[02:10:07] Art Bell:  
+All right. Thank you very much. All right. The genesis of all this.
 
 [02:10:12] Neal Adams:  
 The genesis of all this is, is first of all, of course, my interest in science. Second of all, this guy named Samuel Warren Carey, who is who died 2 years ago, and who was an honored geologist. Even though his theory was not accepted, he still was a very powerful and honored geologist. I didn't know when I first heard about this that it was quote Samuel Warren Carey. All I knew was that this guy had come up with this theory, and I had listened to the theory, and it made so much more sense than the common theory that I was stunned that no one was listening to it. I would try to imagine myself being Chinese and being told that the Pacific was this giant ocean, and somehow the Atlantic was together, and these Americans and European arrogant fools assume that this is where the Earth spread from, and not from the Pacific Ocean. So, and I thought about it. I thought, my goodness, you know, this is very one-sided science. Why don't why doesn't somebody step up and really try to prove the physics? So I thought, well, I can't actually think of anybody who would do it. I can't, in all honesty, who would do this. And I thought, well, somebody who loves science, somebody who has some time, somebody who doesn't have tenure at a college, somebody who can't easily be attacked, somebody who's really not afraid of expressing opinions that might be different from other people. Because in my field, I've been pretty much of a revolutionary, and I've learned not to be afraid. And somebody who can stay the course, and somebody who can shut up until he figures it out. So I shut up for 30 years, and I didn't.

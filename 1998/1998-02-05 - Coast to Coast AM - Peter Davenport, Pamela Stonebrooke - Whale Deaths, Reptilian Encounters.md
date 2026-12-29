@@ -107,10 +107,10 @@ All right, and clearly now, folks, I'm sitting here looking at it. You can see t
 It is quite a mystery, Art. And one thing I want to point out is that it appears to be at first blush, anyway, on the face of it, a civilian operation. At least it may have started that way, and I pose the question to my listeners: Have you ever tried to get a piece of military equipment for a civilian operation? It is almost impossible. And moreover, can you imagine what a general's response would be if you went to him and you said, General, I want to borrow three of your $12 million helicopters to deliver some sick fish?
 
 [00:17:31] Art Bell:  
-No, no way in hell. No, no way in hell. No way in hell. Cannot imagine. There's only one way, and that is if, in that 13 months, our military did some very, very serious. Well, I don't know what they were up to
+No, no way in hell. No, no way in hell. No way in hell. Cannot imagine. There's only one way, and that is if, in that 13 months, our military did some very, very serious. Well, I don't know what.
 
 [00:17:48] Peter Davenport:  
-This and their to their necks. I think, and the mystery is, it's the Air Force. The Navy does use shortfin pilot whales for a number of things. They're easy to train. For one thing, they're very, very intelligent animals.
+They were up to this in their- to their necks, I think, and the mystery is, it's the Air Force. The Navy does use shortfin pilot whales for a number of things. They're easy to train. For one thing, they're very, very intelligent animals.
 
 [00:18:00] Art Bell:  
 Oh, they were strapping forty-fives to their snouts. Maybe that was dolphins. I'm not. Peter, can you hold on? We're at the bottom of the hour.
@@ -557,7 +557,19 @@ Now, a lot of people, the first time you were on, probably doubted or scoffed at
 I had a lot of letters that ridiculed me, but I will suggest those that ridicule and use profane language to use spell check because inevitably they were the ones that I could barely read. The people that notified me that had real experiences were the most eloquent and articulate and sensitive and compassionate people, and I. So many people thanked me that I literally had tears in my eyes reading some of the letters, and I've helped a lot of people process these experiences because I've come into a place of being able to control them within the interaction.
 
 [00:58:06] Art Bell:  
-You of course have to understand that it's very difficult for the average person, not another experiencer, or not somebody who's born again and you know wants you unborn or something. And I, but I mean the average person out there to grasp the fact that there is an ongoing. I heard your aquarium.
+You of course have to understand that it's very difficult for the average person, not another experiencer, or not somebody who's born again and-
+
+[00:58:15] Pamela Stonebrooke:  
+Exactly.
+
+[00:58:15] Art Bell:  
+You know, wants you unborn or something.
+
+[00:58:17] Pamela Stonebrooke:  
+And I do understand.
+
+[00:58:17] Art Bell:  
+But I mean the average person out there to grasp the fact that there is an ongoing. I heard your aquarium.
 
 [00:58:26] Pamela Stonebrooke:  
 I'm sorry.
@@ -2642,7 +2654,13 @@ KOGO, of course. Diego. Yes, sir.
 And my question for Pam is, I had a really scary, similar experience, I think, and oh, and with all these things morphing into different things, some from a little silver ball in size into things like about 2 feet tall and 3 feet tall, and then these six footers that were had a skin that would be like a reptile, that but actually closer looking would be more like a weave and like a shirt, a body suit, like and that the eyes kind of looked like they were just kind of pasted on, like reptile or cat eyes, just kind of pasted on the outside of that. Does he think of anything along those lines?
 
 [02:21:57] Pamela Stonebrooke:  
-Well, I've seen many renderings, and I've seen many renderings of like Men in Black and all kinds of weird beings that are possibly cloned, possibly extraterrestrial in nature. That the government may even be in contact with and using. And it's so amazing, really, when you start to research this field. It's so wide open that to sit there and box things up is impossible. Everyone has their own experiences, and we really owe it to each other to get this stuff out and try to put the puzzle together. Well, I wish you'd write to me and
+Well, I've seen many renderings, and I've seen many renderings of like Men in Black and all kinds of weird beings that are possibly cloned, possibly extraterrestrial in nature. That the government may even be in contact with and using. And it's so amazing, really, when you start to research this field. It's so wide open that to sit there and box things up is impossible. Everyone has their own experiences, and we really owe it to each other to get this stuff out and try to put the puzzle together.
+
+[02:22:36] Art Bell:  
+Well, you're cer-
+
+[02:22:36] Pamela Stonebrooke:  
+You know, I wish you'd write to me and
 
 [02:22:38] Art Bell:  
 Oh, you also you've got an email address too, don't you?

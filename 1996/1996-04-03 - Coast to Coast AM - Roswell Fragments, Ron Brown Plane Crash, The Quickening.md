@@ -2232,10 +2232,16 @@ That's what I'd recommend if you can get it up. Yeah.
 Yeah. Well, on the top of a roof. What do you think about about a foot off the top of the roof or 2 feet or?
 
 [02:36:20] Art Bell:  
-Well, in general, the higher you can get, the better. But anything at all is better than say a whip antenna. Yeah. If
+Well, in general, the higher you can get, the better. But-
+
+[02:36:23] Caller 29 (Rod):  
+Okay.
+
+[02:36:24] Art Bell:  
+But anything at all is better than, say, a whip antenna. Yeah, if you-
 
 [02:36:29] Caller 29 (Rod):  
-You no, oh no, that's what I mean because right now I got Have you heard of ever heard of a Hallicrafters radio back in 1960?
+No, oh no, that's what I mean because right now I got- Have you heard of, ever heard of a Hallicrafters radio back in 1960?
 
 [02:36:38] Art Bell:  
 Sir, I've owned several. I had a Hallicrafters S-32, S-38.

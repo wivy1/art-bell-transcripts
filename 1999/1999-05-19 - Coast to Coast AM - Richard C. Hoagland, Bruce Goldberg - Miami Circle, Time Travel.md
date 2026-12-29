@@ -545,7 +545,13 @@ Right.
 You're so. I know the names always are sort of like hints, and I because these guys like to stimulate your mind. So he says, "Figure it out, Doctor." So I said, "Okay." If I looked very quickly, and being a kind of a cryptogram nut, I spelled his name backwards. If you spell his name backwards, it says "Ask Art."
 
 [00:30:33] Art Bell:  
-You're cute. R H A S S A. That's right. It would say that, wouldn't it?
+Are you kidding?
+
+[00:30:36] Bruce Goldberg:  
+T R A K-
+
+[00:30:36] Art Bell:  
+That's, that's right. It would say that, wouldn't it?
 
 [00:30:39] Bruce Goldberg:  
 Traksa's got a sense of humor too. That's not. Now let me just give a little introduction, which was kind of cutesy. I think this is for people who are listening on time travel. Of course, is I know it's your favorite topic. It's mine too, and maybe it's because I'm a time traveler. We'll find out. But anyway, this is my suggestion to the audience: put your Jedi Knight equipment away, fasten your seat belts, set your phasers on stun, adjust your clocks to the appropriate stardate, and be prepared for an E ride into the fifth dimension and time travel. And may the Force be with us tonight.

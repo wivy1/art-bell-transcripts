@@ -2365,7 +2365,13 @@ That's.
 Ignorant?
 
 [02:41:36] Caller 33 (Brandy):  
-No, it's not, and it's understandable that you're afraid of what people will do with something powerful, but that doesn't mean you shouldn't attempt to learn anyway. You know what I mean? And if you're only doing well, if you only if I ask you to do this again, and all you're doing is trying to affect their graphs, their meters, whatever, then maybe it wouldn't work, huh?
+No, it's not, and it's understandable that you're afraid of what people will do with something powerful, but that doesn't mean you shouldn't attempt to learn anyway. You know what I mean? And if you're only doing- well, if you only- if they ask you to do this again, and all you're doing is trying to affect their graphs, their meters, whatever,
+
+[02:41:56] Art Bell:  
+Then maybe it wouldn't work.
+
+[02:41:57] Caller 33 (Brandy):  
+You're not trying to- Huh?
 
 [02:41:58] Art Bell:  
 Maybe it wouldn't work if we.

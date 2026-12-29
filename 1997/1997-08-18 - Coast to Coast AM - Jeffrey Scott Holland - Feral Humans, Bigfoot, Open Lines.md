@@ -168,7 +168,13 @@ Well, maybe it will.
 Yeah, it could.
 
 [00:29:52] Art Bell:  
-Have you considered that possibility? Well, I know there is millennial madness out there, but there are indications going on all over the place, everywhere you care to look, that things are coming to some sort of crescendo. That may or may not be true. I think it is.
+I mean, have you considered that possibility?
+
+[00:29:54] Caller 2 (Paul):  
+Well-
+
+[00:29:54] Art Bell:  
+I know there is millennial madness out there, but there are indications going on all over the place, everywhere you care to look, that things are coming to some sort of crescendo. That may or may not be true. I think it is.
 
 [00:30:12] Caller 2 (Paul):  
 Oh, I think it's a matter of perception. For instance, if we all believed Harold Camping from Family Radio in Oakland, we would have believed that the world would have ended 11 months ago, back in September '96. But as we all know, it did not end.

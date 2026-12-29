@@ -1121,7 +1121,7 @@ You'll use things like case officer to describe those of us who go out and convi
 They're the spies, really-
 
 [01:24:29] John A. Nolan:  
-And they are the real spies. Yes, indeed. We're people who help them do what it is that they need to do by way of giving them training and those kinds of things, which of course is partly why I sat down and wrote the book Confidential was to allow other people to gain access to those same kinds of skills that we would.
+And they are the real spies. Yes, indeed. We're people who help them do what it is that they need to do by way of giving them training and those kinds of things, which of course is partly why we sat down and wrote the book Confidential was to allow other people to gain access to those same kinds of skills that we would.
 
 [01:24:54] Art Bell:  
 All right, you have taken your military experience, obviously,

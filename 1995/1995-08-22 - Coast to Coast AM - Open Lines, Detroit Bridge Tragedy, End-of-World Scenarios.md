@@ -979,15 +979,25 @@ No, I don't.
 Yes, you do.
 
 [01:21:54] Art Bell:  
-No, okay. I
+No-
+
+[01:21:55] Caller 12:  
+I really-
+
+[01:21:55] Art Bell:  
+You know-
 
 [01:21:56] Caller 12:  
-Get.
-
-I let's ask your audience.
+Okay, I get- I, I- let's ask your audience out there.
 
 [01:21:58] Art Bell:  
-How does that cut people down? Let's give them an honest answer.
+How does that cut people down?
+
+[01:22:00] Caller 12:  
+Let's ask your-
+
+[01:22:00] Art Bell:  
+Give them an honest answer.
 
 [01:22:02] Caller 12:  
 No, you have a way about you to where you put you put bad feelings to people. They want to explain something to you, and you're really negative about it. In fact, like what? You're just negative. Like
@@ -1413,7 +1423,19 @@ Yeah, yeah, the one with the probe. If it is not a big rock, a snowball rock, co
 Okay.
 
 [01:41:55] Art Bell:  
-All right. Mm-hmm. Feed the whales. Yeah. See you later, sir. Wild card line, you're on the air. Good morning.
+All right.
+
+[01:41:56] Caller 18 (Shiloh):  
+Mm-hmm.
+
+[01:41:56] Art Bell:  
+Feed the whales.
+
+[01:41:58] Caller 18 (Shiloh):  
+Yeah.
+
+[01:41:58] Art Bell:  
+See you later, sir. Wild card line, you're on the air. Good morning.
 
 [01:42:03] Caller 19:  
 Yeah, I get a question first. Your first-time caller line?

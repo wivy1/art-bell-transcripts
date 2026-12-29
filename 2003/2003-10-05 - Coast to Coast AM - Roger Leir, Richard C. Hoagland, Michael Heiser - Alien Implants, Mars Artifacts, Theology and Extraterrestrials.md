@@ -650,7 +650,13 @@ So the sun then that would put sun then just below
 Below the horizon, three-tenths of a degree below the horizon.
 
 [00:51:24] Art Bell:  
-All right, so then what in the hell is the story with this picture? I mean, obviously the entire eastern side of the face is lit up like it's made out of damned aluminum foil. I mean, it's impossible, or not? I guess. Has anybody toyed with this photograph in any way or so? In what way?
+All right, so then what in the hell is the story with this picture? I mean, obviously the entire eastern side of the face is lit up like it's made out of damned aluminum foil. I mean, it's impossible, or not? I guess. Has anybody, has anybody toyed with this photograph in any way, or,
+
+[00:51:42] Richard C. Hoagland:  
+No. No, this is,
+
+[00:51:42] Art Bell:  
+If so, in what way?
 
 [00:51:44] Richard C. Hoagland:  
 This is from what's called the official archive. You know, there's a whole procedure for putting things into the planetary data system, and when when they when things pop up on these websites, we're not supposed to believe the PR versions.
@@ -1196,10 +1202,16 @@ Yes.
 It looks like they were up there hammering shingles on this thing. That's why I say, Art, It's not rock. I never said it was rock. Everybody else has assumed it's Mount Rushmore. We never did. We said if this thing is manufactured, given the prevailing winds, which are going to blow dust storms from the west, the western side has been moth-eaten and bitten to hell by sandstorms. The eastern side has been more or less protected.
 
 [01:11:40] Art Bell:  
-No, I mean clearly, as you look at, for example, I'm looking at the photograph. I can't tell you which one it is. It doesn't matter. But it shows the face, and then it shows other large protruding object objects on the surface of Mars in the same area, and they have not even close to the same kind of reflectivity. I mean, it's like day and night. Right now, that's the
+No, I mean clearly, as you look at, for example, I'm looking at the photograph. I can't tell you which one it is. It doesn't matter. But it shows the face, and then it shows other large protruding object objects on the surface of Mars in the same area, and they have not even close to the same kind of reflectivity. I mean, it's like day and night.
 
-[01:12:07] Richard C. Hoagland:  
-Long skinny one, right?
+[01:12:05] Richard C. Hoagland:  
+That's right. Now,
+
+[01:12:05] Art Bell:  
+Good comparison. So,
+
+[01:12:06] Richard C. Hoagland:  
+That's, that's, that's the long skinny one, right?
 
 [01:12:08] Art Bell:  
 Yeah.
@@ -2093,7 +2105,7 @@ Which is the only work He did!
 And how is this any different than the Saganites, those people who think we're unique, or the nearest ETs are light years away and can never come here because they don't know how to build spaceships,
 
 [01:58:59] Michael Heiser:  
-Or anybody, or anybody who just would oppose even looking.
+Or anybody, or anybody who just would oppose even looking at Richard's data.
 
 [01:59:03] Richard C. Hoagland:  
 I have found that the most religious, dogmatic, knee-jerk reaction, to use the common cliches, have come not from religious people, but from sectarians, from so called scientists,
@@ -2183,7 +2195,19 @@ To basically study the impact of the space program on all different facets of Am
 A few what ifs.
 
 [02:04:07] Richard C. Hoagland:  
-Meteorology, meteorological satellites, seeding of hurricanes, urban development as monitored by satellites from space, Teflon, new materials, new energy sources-the whole gamut. It's a 400-page book, which I've got one copy of.
+Meteorology, meteorological satellites,
+
+[02:04:10] Art Bell:  
+Yep.
+
+[02:04:10] Richard C. Hoagland:  
+Seeding of hurricanes,
+
+[02:04:11] Art Bell:  
+Yep.
+
+[02:04:12] Richard C. Hoagland:  
+Urban development as monitored by satellites from space, Teflon, new materials, new energy sources-the whole gamut. It's a 400-page book, which I've got one copy of.
 
 [02:04:25] Art Bell:  
 But as part of it.

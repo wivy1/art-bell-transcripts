@@ -421,10 +421,10 @@ Well, and how about you, Doctor?
 How about you? Would you like to stay alive?
 
 [00:53:12] Steven Greer:  
-Well, look, I take care of folks who are, you know, 15-year-old kids who've been stabbed through the left ventricle of the heart because someone patted their girlfriend on the heinie. And yes, there are risks attendant to this, but I think they're minimal. I do want to correct one
+Well, look, I take care of folks who are, you know, 15-year-old kids who've been stabbed through the left ventricle of the heart because someone patted their girlfriend on the heinie. And yes, there are risks attendant to this, but I think they're minimal. I do want to correct one thing that happened while I was in Washington.
 
 [00:53:29] Art Bell:  
-Thing that happened while I was in Washington. They can't be minimal, doctor. Not after what you told me.
+They can't be minimal, doctor. Not after what you told me.
 
 [00:53:32] Steven Greer:  
 Well, there we have things in place to see that they're in check as well as anyone can, and that's all I can say on the air. But I'll tell you this: the stories that were circulating that my assistant Shariata Mack had her apartment burned down or attempted to burn down was not true. False story. We have had no, none, zero of our witnesses harassed or threatened. Okay, we have been monitored, but and we have and there have been taps and weird things with our phones and I had my entire hard drive of my computer erased last year. But we haven't had anything that I would consider a threat to our safety and I don't think we will have that because too many people of prestige and power know who we are, know what we're doing, and know the names of these witnesses. And we have done that on purpose because that's our protection.

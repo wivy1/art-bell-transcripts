@@ -1082,7 +1082,13 @@ Right.
 And I have a chance, like just getting to be on your show and talk to people who can listen to me know I'm not some scientist or anything. I'm just a person.
 
 [02:17:43] Art Bell:  
-Yeah, but Dannion, I'm close enough to you as you are to me. I've watched you, and you will push yourself to exhaustion and past it. Mm-hmm. You still do that, you know?
+Yeah, but Dannion, I'm close enough to you as you are to me. I've watched you, and you will push yourself to exhaustion and past it.
+
+[02:17:53] Dannion Brinkley:  
+Mm-hmm.
+
+[02:17:54] Art Bell:  
+You still do that, you know?
 
 [02:17:56] Dannion Brinkley:  
 Yeah. I realize that more and more at 47.

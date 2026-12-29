@@ -946,7 +946,7 @@ I have a question or a comment. First of all, great show. I listen to you every 
 Thank you.
 
 [01:08:41] Caller 10:  
-On this whole thing about abduction, what I don't understand, and I kind of fail to believe, is that if the government had a deal made with these aliens to kind of look the other way for an abduction, why would they go through abducting and keeping it as a hot topic? When would they be able to find volunteers to have them study or learn?
+On this whole thing about abduction, what I don't understand, and I kind of fail to believe, is that if the government had a deal made with these aliens to kind of look the other way for an abduction, why would they go through abducting and keeping it as a hot topic? When wouldn't they be able to find volunteers to have them study or learn?
 
 [01:09:05] Art Bell:  
 Well, would you volunteer?

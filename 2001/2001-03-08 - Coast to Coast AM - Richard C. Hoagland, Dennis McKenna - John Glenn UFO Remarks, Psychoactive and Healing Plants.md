@@ -185,7 +185,13 @@ Well, tomorrow night I'm going to be in Los Angeles, Richard.
 Oh, that's right, Friday.
 
 [00:15:17] Art Bell:  
-So it may well be Monday that we report, and frankly, it may take Monday before you get an answer. It's possible. Yeah.
+So it may well be Monday that we report, and frankly, it may take Monday before you get an answer. You never know.
+
+[00:15:22] Richard C. Hoagland:  
+It's possible.
+
+[00:15:23] Art Bell:  
+Yeah.
 
 [00:15:24] Richard C. Hoagland:  
 But the point is that this again has to be viewed in context. If we had not had Arthur Clarke raising the ante by claiming forthrightly there's life on Mars,

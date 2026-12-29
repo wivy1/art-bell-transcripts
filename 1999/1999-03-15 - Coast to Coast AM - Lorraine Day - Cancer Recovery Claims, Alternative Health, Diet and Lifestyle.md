@@ -2653,7 +2653,7 @@ No.
 And went by his regimen and everything, and got sicker and sicker by the day. You say, "Well, my doctor is right. I am dying." You know.
 
 [03:07:36] Art Bell:  
-No.
+Yeah.
 
 [03:07:37] Caller 28:  
 Anyway.

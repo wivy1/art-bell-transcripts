@@ -1781,7 +1781,13 @@ Yeah,
 We have to imagine the possibility that what we produce that is positive for one area might be negative for another area.
 
 [01:56:59] Neil Slade:  
-Yes, and I think that's the danger with weather manipulation. The real way to manipulate the weather is not this little band-aid patch work. The reason we're having trouble with the weather, in my opinion, is because we're cutting down forests, we're paving every square inch of grassland, we are multiplying like bacteria in a petri dish, uncontrolled. We're throwing pollutants into the air. We're destroying the ozone. We are concentrating too much on getting toys and goodies as opposed to having fun with each other in ways that don't destroy the environment.
+Yes, and I think that's the danger with weather manipulation. The real way to manipulate the weather is not this little band-aid patch work. The reason we're having trouble with the weather, in my opinion, is because we're cutting down forests, we're paving every square inch of grassland.
+
+[01:57:23] Art Bell:  
+I wouldn't disagree with that.
+
+[01:57:24] Neil Slade:  
+We are multiplying like bacteria in a petri dish, uncontrolled. We're throwing pollutants into the air. We're destroying the ozone. We are concentrating too much on getting toys and goodies as opposed to having fun with each other in ways that don't destroy the environment.
 
 [01:57:46] Art Bell:  
 All right, but having said all that, yes. Again, coming back to the experiment, obviously there are tremendous fires going on in Florida. There has been some rain relief; they've been able to catch up with it a little bit, but they could use a whole lot more rain.

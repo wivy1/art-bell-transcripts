@@ -322,8 +322,14 @@ Just doesn't matter.
 [00:35:48] Timothy O'Reilly:  
 They lose their job. Everything's going to be okay.
 
-[00:35:51] Art Bell:  
-So I can understand that because that there is that ultimate thing that they now know is there that we don't.
+[00:35:50] Art Bell:  
+Hmm.
+
+[00:35:51] Timothy O'Reilly:  
+So.
+
+[00:35:52] Art Bell:  
+I can understand that because that there is that ultimate thing that they now know is there that we don't.
 
 [00:35:59] Timothy O'Reilly:  
 Right. There's a- yeah, there's no separation anymore. They know they're going to be okay, no matter what happens on this plane. Of course, God forbid anybody loses a loved one, especially a child. I mean, of course they're going to react emotionally. But I think in the long run, and they do talk about that. They do talk about themselves, how they dealt with. Catherine talks about losing her father. She said if she didn't have her own near-death experience, she would have been devastated. So because she was very close to her father, because of her near-death experience, she felt, you know, she could handle. She said.
@@ -1105,7 +1111,13 @@ Yes.
 Did you ever hear any more about that, or get a picture of that?
 
 [01:53:31] Art Bell:  
-Well, I- no. I have not yet looked at the photographs on Richard's website, but you're welcome to go take a look.
+Well, I- no. I have not yet looked at the photographs on Richard's website,
+
+[01:53:37] Caller 11 (Steve):  
+Mm-hmm.
+
+[01:53:37] Art Bell:  
+But you're welcome to go take a look.
 
 [01:53:40] Caller 11 (Steve):  
 Okay. One more thing: Have you ever interviewed James Oberg, or plan on to?
@@ -1897,7 +1909,13 @@ It sure would be.
 Yeah, you know, Chuck Shramek said that, you know, the viewing time is pretty short, like a half hour. So you'd have to have a lot of different ones.
 
 [02:33:04] Art Bell:  
-Well, that is only at present. The viewing time is going to increase. The degree above the horizon is going to increase as we head toward April. Uh huh. So, oh no, it's going to get better and better.
+Well, that is only at present. The viewing time is going to increase. The degree above the horizon is going to increase as we head toward April.
+
+[02:33:15] Caller 22:  
+Uh-huh.
+
+[02:33:16] Art Bell:  
+So, oh no, it's going to get better and better.
 
 [02:33:19] Caller 22:  
 Well, I hope some amateur astronomers will do that because I'd sure love to watch it.

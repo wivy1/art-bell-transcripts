@@ -118,7 +118,13 @@ Can you do that all in one sentence or paragraph? All right. Anyway, sure. Colin
 Right. Am I talking to Art right now?
 
 [00:13:36] Art Bell:  
-Yes. Yes. We don't see. We don't screen. It's something you've got to understand back there in New York. We don't screen calls. When I say you're on the air.
+Yes. Yes.
+
+[00:13:37] Caller 2:  
+Oh, I'm sorry.
+
+[00:13:37] Art Bell:  
+We don't see. We don't screen. It's something you've got to understand back there in New York. We don't screen calls. When I say you're on the air.
 
 [00:13:44] Caller 2:  
 Oh, okay.

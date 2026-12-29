@@ -1867,7 +1867,13 @@ Well, first of all, I'm not looking to win any popularity contest with this book
 There, those are based on outside.
 
 [02:45:47] Matthew Alper:  
-I could say I could take I could point to like you know any religion. I could point to a Christian and say I don't. Your beliefs are limited. You've alienated yourself from Muslims and Jews and Hindus and Buddhists. We all at some point cling to some belief, and we've alienated ourselves therefore from everyone who doesn't.
+I could say I could take I could point to like you know any religion. I could point to a Christian and say, you know,
+
+[02:45:53] Caller 15 (Rick):  
+I don't submit to those.
+
+[02:45:54] Matthew Alper:  
+Your beliefs are limited. You've alienated yourself from Muslims and Jews and Hindus and Buddhists. We all at some point cling to some belief, and we've alienated ourselves therefore from everyone who doesn't.
 
 [02:46:06] Caller 15 (Rick):  
 Ah, but you use the word belief again. You're adopting. You're adapting. You're taking the side of a precept that you haven't verified for yourself. I'm not criticizing you. I'm also here to help you because

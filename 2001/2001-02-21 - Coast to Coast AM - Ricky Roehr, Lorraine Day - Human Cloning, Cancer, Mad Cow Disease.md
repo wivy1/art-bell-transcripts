@@ -1048,10 +1048,10 @@ All right, to mad cow once more. I mean, the statement you made about mad cow ma
 Well, I can't. I can't give you an exact timetable. However, I mean, you must have heard of. I don't know that that mad cow disease is a deliberate attempt on population control. I would not go that far. I think it's a bad experiment that's gone out of hand. And when I say experiment, I don't mean that the government is experimenting on its citizens. In this case, this is a result of corporate greed.
 
 [01:20:12] Art Bell:  
-Well, whatever it's a result of. When you look ahead and you see where it's going to go, if it becomes worldwide, what's that going to do to the world? How's that going to change things? It's-
+Well, whatever it's a result of. When you look ahead and you see where it's going to go, if it becomes worldwide, what's that going to do to the world? How's that going to change things?
 
 [01:20:22] Lorraine Day:  
-Going to change everything dramatically. There will be a tremendous decrease in the population. And but I can tell you this: the only people who will survive are the ones who are eating vegan, vegetarian. They will be the only ones who survive.
+It's going to change everything dramatically. There will be a tremendous decrease in the population. And but I can tell you this: the only people who will survive are the ones who are eating vegan, vegetarian. They will be the only ones who survive.
 
 [01:20:39] Art Bell:  
 Well, it said something about the meek inheriting.

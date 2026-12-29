@@ -1075,10 +1075,10 @@ He mentions a couple of things. If it's possible, I would like to know more abou
 Right. All right. Well, let's see if we can press on that. You have a map. I have it out in my hot tub room. It covers a whole wall. It's beautiful. It's a future map of the world. And is there anything that, since the publication of that map, Gordon, if you were to redo today, you would change?
 
 [02:11:34] Gordon-Michael Scallion:  
-No, it's remained the same. The some of the of the of the windows of things happening. Some of them are earlier than I thought will happen earlier. Some of them will happen later. So there's a little time fluctuation there. But the map remains the same. There's a I have seen no changes in it for the past three, four, five years, whatever.
+No, it's remained the same. The some of the of the of the windows of things happening. Some of them are earlier than I thought will happen earlier. Some of them will happen later. So there's a little time fluctuation there. But the map remains the same. There's a I have seen no changes in it for the past three, four, five years, whatever it was.
 
-[02:11:59] Art Bell:  
-Right, and the people. She's right. You mentioned they look a bit different. Any further clarification on that?
+[02:11:57] Art Bell:  
+That's some map. All right, and the people. She's right. You mentioned they look a bit different. Any further clarification on that?
 
 [02:12:08] Gordon-Michael Scallion:  
 Yes. Let me go back to the map for a second. In my book, I do describe the kind of changes that'll be going on. So there's a dialogue in there that you can see it, and if you go to my website, you can there's a map there that you can click on by continent, and it'll give you a general idea of what the changes are like. And that website is matrixinstitute.com.
@@ -3021,13 +3021,13 @@ Okay.
 I predict that we're going to see a
 
 [03:54:40] Art Bell:  
-Okay, you've got to turn your radio off, or you're
+Okay, you've got to turn your radio off, or you're gonna go off. Excuse me here.
 
-[03:54:43] Caller 19 (Lance):  
-Going to go off the California, California,
+[03:54:42] Caller 19 (Lance):  
+Oh, okay. A UFO going by California.
 
 [03:54:49] Art Bell:  
-All of California.
+California? All of California?
 
 [03:54:53] Caller 19 (Lance):  
 Yes, from the south to the north, all the way up to Oregon.
@@ -4074,19 +4074,16 @@ I was supposed to already be there, as a matter of fact.
 All right. Later.
 
 [04:26:48] Caller 30 (Damien):  
-Oh, what's that song you played? Do you remember it?
+Oh, what's that song you're playing?
 
-[04:26:52] Art Bell:  
-Can you name that song?
-
-[04:26:53] Caller 30 (Damien):  
-True love.
+[04:26:51] Art Bell:  
+Do you remember it? Can you name that song?
 
 [04:26:54] Caller 30 (Damien):  
-Let me see. It is.
+Let me see. It is a song I really like.
 
-[04:26:58] Art Bell:  
-Come on, you gotta do it now
+[04:26:59] Art Bell:  
+Come on, you gotta do it now.
 
 [04:27:05] Caller 30 (Damien):  
 Sounds like Roy Orbison.

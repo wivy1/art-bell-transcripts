@@ -194,7 +194,7 @@ Well, that's a great question. In fact, I'm going to tell you that it was my inv
 I have not heard you say that before.
 
 [00:21:54] Jim Marrs:  
-Well, and here's why. Prior to that, I've been keeping up with the UFO situation, studying it, reading everything. Came along since the '50s almost. And but like most everybody else, I just I was having trouble putting it all together, and I was having trouble, thanks to the maddening lack of physical evidence. I wasn't certain enough to write something for a wide audience and say this is it. And then yet that's what everybody wants to know. What is it? What's going on? It was the remote viewing that pushed me over the edge. It was the remote viewing that showed me that it's that it is real. And this why the government has tried to downplay and poo-poo the whole remote viewing thing. Art and your audience, listen to this: every single military-trained remote viewer had direct knowledge of the UFOs and the ETs. Every one of them, even Dave Morehouse, who doesn't put a lot of stock in it. Dave's attitude is, "So what? Yeah, they're all out there, but so what? We got problems enough here on this earth." And I think you could make a good argument for that. Others are very fascinated with the whole thing, but the point is, they all saw it. They all know it's real, and that's why the government had to clamp down on the distribution of information about remote viewing because they didn't want that these trained military intelligence officers who had been taught this technique by the United States Army, and it was being used by the Army and the CIA and the DIA, and that they were all seeing these ships flying around.
+Well, and here's why. Prior to that, I've been keeping up with the UFO situation, studying it, reading everything. Came along since the '50s almost. And but like most everybody else, I just I was having trouble putting it all together, and I was having trouble, thanks to the maddening lack of physical evidence. I wasn't certain enough to write something for a wide audience and say this is it. And then yet that's what everybody wants to know. What is it? What's going on? It was the remote viewing that pushed me over the edge. It was the remote viewing that showed me that it's that it is real. And this why the government has tried to downplay and poo-poo the whole remote viewing thing. Art and your audience, listen to this: every single military-trained remote viewer had direct knowledge of the UFOs and the ETs. Every one of them, even Dave Morehouse, who doesn't put a lot of stock in it. Dave's attitude is, "So what? Yeah, they're all out there, but so what? We got problems enough here on this earth." And I think you could make a good argument for that. Others are very fascinated with the whole thing, but the point is, they all saw it. They all know it's real, and that's why the government had to clamp down on the distribution of information about remote viewing because they didn't want everybody to know that these trained military intelligence officers who had been taught this technique by the United States Army, and it was being used by the Army and the CIA and the DIA, and that they were all seeing these ships flying around.
 
 [00:23:32] Art Bell:  
 Do you have any idea whether there is still an ongoing program?
@@ -248,7 +248,7 @@ There has, yeah, there has. But as far as the abduction phenomena goes, you've a
 Why are they taking people?
 
 [00:27:42] Jim Marrs:  
-That's a good question. The thing is, though, I don't think that it's anything to get overly fearful about because there is absolutely no hard documentation to show that people are being swapped and not brought back. There's a lot of claims to that, but most all the abductees they come back. Okay, they may have a little pinprick here, a little mark there, but they all come back now. And let me add this: in researching my book Alien Agenda, I was stupefied to find, and I'm still running into them more and more people who, once they know that you're taking this subject seriously and are not making any judgments towards anybody, they start telling you, "Well, look." And I'm running into more and more people who say, "Look, I have had a similar type experience, but I did not feel like that it was fearful or a negative experience. I thought it was kind of neat. I agreed to work with them, and I came back. I didn't say anything because I don't want the ridicule. I didn't go to see a psychologist because I didn't think it was any big thing." So what I'm learning is is that all of these abduction tales that we've been hearing about are people who have had a negative experience, and they want to know what's happened to them, and they seek professional help or they go on the talk shows. And yet, past them, there's apparently a significant number, maybe even an equal number of people who have had the same experience, but have that. Don't put that negative connotation on it, and they just say, "Hey, that's kind of neat," and they go on. Isn't that amazing?
+That's a good question. The thing is, though, I don't think that it's anything to get overly fearful about because there is absolutely no hard documentation to show that people are being swapped and not brought back. There's a lot of claims to that, but most all the abductees they come back. Okay, they may have a little pinprick here, a little mark there, but they all come back now. And let me add this: in researching my book Alien Agenda, I was stupefied to find, and I'm still running into them more and more people who, once they know that you're taking this subject seriously and are not making any judgments towards anybody, they start telling you, "Well, look." And I'm running into more and more people who say, "Look, I have had a similar type experience, but I did not feel like that it was fearful or a negative experience. I thought it was kind of neat. I agreed to work with them, and I came back. I didn't say anything because I don't want the ridicule. I didn't go to see a psychologist because I didn't think it was any big thing." So what I'm learning is is that all of these abduction tales that we've been hearing about are people who have had a negative experience, and they want to know what's happened to them, and they seek professional help or they go on the talk shows. And yet, past them, there's apparently a significant number, maybe even an equal number of people who have had the same experience, but don't have that. Don't put that negative connotation on it, and they just say, "Hey, that's kind of neat," and they go on. Isn't that amazing?
 
 [00:29:22] Art Bell:  
 Do you believe that there has been a deal between those that are visiting and our government with respect to abductions and human experimentation?
@@ -332,7 +332,7 @@ And like the Phoenix lights, except in the daytime, and everybody can see it, an
 All right. At a moment of crisis in the White House, like the one we've got right now, where everything, where this story is literally consuming everything that otherwise might be news. Right. Would something like this fit right in?
 
 [00:37:06] Jim Marrs:  
-Well, it would, and that's why. And again, you have to look at it from a balanced standpoint because it can work either way. First off, I really do believe that there are there's secret. Well, there's no question about it. I mean, Area 51 exists. There are things out there being tested. I mean, you can read about it in the aviation periodicals. You can read about it in Popular Science. I mean, very down-to-earth conservative type publication. It's some very exotic technology being tested out there. There's no question about that. The question is, where does it come from? Is it strictly us? Are we just really developing some really, you know, high-tech stuff, or is, as Bob Lazar and many other people have said, are we back engineering alien craft?
+Well, it would, and that's why. And again, you have to look at it from a balanced standpoint because it can work either way. First off, I really do believe that there are there's secret. Well, there's no question about it. I mean, Area 51 exists. There are things out there being tested. I mean, you can read about it in the aviation periodicals. You can read about it in Popular Science. I mean, very down-to-earth conservative type publication. They even say it's some very exotic technology being tested out there. There's no question about that. The question is, where does it come from? Is it strictly us? Are we just really developing some really, you know, high-tech stuff, or is, as Bob Lazar and many other people have said, are we back engineering alien craft?
 
 [00:37:50] Art Bell:  
 Well, what's happened with Colonel Corso? Where is that story?
@@ -482,7 +482,7 @@ Right. That would indicate sort of a propulsion system that's actually creating 
 I'm not aware of anything that's possible that could do that. Are you all?
 
 [00:51:16] Art Bell:  
-Well, it brings us to the subject of this fast walker business. Things traveling through the atmosphere at 25,000 miles an hour and more. A story, very interesting story about NORAD. Not very long ago, Jim, have you heard about that? Employees at NORAD about the fast walkers. Well, there were some employees at NORAD that apparently, for some reason, according to the stories that I got, left NORAD and took their families and went to South America, sort of knowledge they had.
+Well, it brings us to the subject of this fast walker business. Things traveling through the atmosphere at 25,000 miles an hour and more. A story, very interesting story about NORAD. Not very long ago, Jim, have you heard about that? Employees at NORAD about the fast walkers. Well, there were some employees at NORAD that apparently, for some reason, according to the stories that I got, left NORAD and took their families and went to South America, based on some sort of knowledge they had.
 
 [00:51:46] Jim Marrs:  
 It sounds like the Gulf Breeze Six, doesn't it?
@@ -1022,7 +1022,7 @@ Hi. Thank you very much for taking my call.
 You bet.
 
 [02:00:28] Caller 13:  
-Mr. Marrs. I got a question for you, and just bear with me so I can get my view across, and then I'll take your answer off the air. Now, the one caller kind of took my thunder a little bit there, but it led to another question: stating the government's doing a big cover-up with these aliens. Now, correct, not correct me if I'm wrong, but it's just a thought. Could it possibly be with all these preachings in the past and all that? I mean, a wheel within a wheel, et cetera, et cetera. That maybe the reason the government's covering up because these crashes. Let's say, hypothetically speaking, they could be of a god, what we call God, and yet the government don't want us to know that we're greater than God. And I'll take your answer off the air.
+Mr. Marrs. I got a question for you, and just bear with me so I can get my view across, and then I'll take your answer off the air. Now, the one caller kind of took my thunder a little bit there, but it led to another question. If the government's- We're stating the government's doing a big cover-up with these aliens. Now, correct, not correct me if I'm wrong, but it's just a thought. Could it possibly be with all these preachings in the past and all that? I mean, a wheel within a wheel, et cetera, et cetera. That maybe the reason the government's covering up because these crashes. Let's say, hypothetically speaking, they could be of a god, what we call God, and yet the government don't want us to know that we're greater than God. And I'll take your answer off the air.
 
 [02:01:22] Art Bell:  
 All right. Good luck with that one, Jim.
@@ -1154,10 +1154,16 @@ I have a question for Mister Marrs.
 All right.
 
 [02:09:36] Caller 16:  
-Do you know the definition for religion? To have a definition for religion. Do you know the true definition for religion? I'm religion?
+Do you know the definition for religion?
+
+[02:09:40] Jim Marrs:  
+Do I have a definition for religion?
+
+[02:09:42] Caller 16:  
+Do you know the true definition for religion? I'm reading from the-
 
 [02:09:45] Jim Marrs:  
-Are we talking religion or are we talking spirituality?
+Well, are we talking religion or are we talking spirituality?
 
 [02:09:48] Caller 16:  
 I'm reading from the Random House College Dictionary.
@@ -1337,7 +1343,13 @@ Thank you. This is Jen in Monterey.
 Yes.
 
 [02:27:50] Caller 21 (Jen):  
-And love you, Art. Jim, what you say is very altruistic and you know positive. How about the biological testing that allegedly goes on with the abductees? As early as '92, we had a you know problem like that with one of our kids, and we called John Mack's office when he was still at Cambridge, and they put us in touch with a network of three therapists on the West Coast who were very avant-garde in you know that specific kind of therapy. Mm-hmm. It didn't work, and she's now dying of a tumor, you know, in the site of the what she claims was a testing. She claims she was you know impregnated, and then the baby was taken and now you know now this is happening. Right. I wonder how many people who have claimed to have lost babies, you know, have had follow up cancer. I wonder, you know, if you say that they're trying to help us up the evolutionary ladder.
+And love you, Art. Jim, what you say is very altruistic and you know positive. How about the biological testing that allegedly goes on with the abductees? As early as '92, we had a you know problem like that with one of our kids, and we called John Mack's office when he was still at Cambridge, and they put us in touch with a network of three therapists on the West Coast who were very avant-garde in you know that specific kind of therapy.
+
+[02:28:18] Jim Marrs:  
+Mm-hmm.
+
+[02:28:18] Caller 21 (Jen):  
+It didn't work, and she's now dying of a tumor, you know, in the site of the what she claims was a testing. She claims she was you know impregnated, and then the baby was taken and now you know now this is happening. Right. I wonder how many people who have claimed to have lost babies, you know, have had follow up cancer. I wonder, you know, if you say that they're trying to help us up the evolutionary ladder.
 
 [02:28:46] Jim Marrs:  
 Now that's the overall alien agenda. If you've been listening to the whole program earlier, I said that I think that there seems to be some evidence that that our military and intelligence chiefs who are after who want to maintain power and who are after their own agendas, if a deal has been cut, it's been cut between them and a faction of an alien race. Who, in other words, is their hawks dealing with our hawks? If you understand what I'm saying,

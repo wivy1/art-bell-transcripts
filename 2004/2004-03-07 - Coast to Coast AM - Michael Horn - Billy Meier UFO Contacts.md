@@ -525,7 +525,7 @@ Into their nonprofit organization for printing. They print the photographs. They
 Fair enough. What? How does Billy Meier stay alive? How does he make his living?
 
 [00:52:30] Michael Horn:  
-You know, I don't know totally. He has some pension because he's partially disabled, having you know lost an arm, and he's worked over there. They have a cooperative living situation to a degree, but I don't want to avoid the question that you raised about me. I mean, I'll come back to that. I made a DVD, which I call a lectumentary, and basically I used PowerPoint and narrated it. I included film and video and sounds and documents. I scanned in the text from some of the copyrighted books and documents. We're going to get to what I call the higher standard of proof. People can argue all they want about photographs and films, even though there's nobody on the planet that has yet to duplicate the stuff. And I, you know, it's like we can have the discussion endlessly about photos and films and okay.
+You know, I don't know totally. He has some pension because he's partially disabled, having you know lost an arm, and he's worked over there. They have a cooperative living situation to a degree, but I don't want to avoid the question that you raised about me. I mean, I'll come back to that. I made a DVD, which I call a lectumentary, and basically I used PowerPoint and narrated it. I included film and video and sounds and documents. I screened- not screened, scanned in the text from some of the copyrighted books and documents. We're going to get to what I call the higher standard of proof. People can argue all they want about photographs and films, even though there's nobody on the planet that has yet to duplicate the stuff. And I, you know, it's like we can have the discussion endlessly about photos and films and okay.
 
 [00:53:17] Art Bell:  
 Should I presume, Michael, that you have a deal with Billy, and that some portion of your profits are then realized by the nonprofit organization around Billy Meier? Is it
@@ -1667,7 +1667,13 @@ Yes.
 Why didn't these people go with him in the woods to see it, along with these other 100 people? Saw at the time.
 
 [02:17:21] Art Bell:  
-That's all right. Good point. It's a good question. Thank you. Yeah, why not? Why not have group sightings?
+That's all right. Good point.
+
+[02:17:23] Michael Horn:  
+It's a good question.
+
+[02:17:24] Art Bell:  
+Thank you. Yeah, why not? Why not have group sightings?
 
 [02:17:27] Michael Horn:  
 Well, there were. It. The invest. You have to understand that by the time the investigative team was over there,

@@ -1419,13 +1419,13 @@ This story is bugging me. A pun, I guess, intended. This story is starting to bu
 or I guess once again, right now, Robert O. Dean is here, and Robert, I do want to begin asking a little bit about these abductions. First of all, there are there's a large group of people out there who believe that this cabal we talked about, this group we talked about earlier, made some kind of deal with some of them to be able to take some of us for genetic tomfoolery or some very good cause, who knows? But that a deal was made. Is that what you believe?
 
 [01:14:05] Robert O. Dean:  
-I've heard those rumors, Art, and I'm not sure I'm convinced of the reality of that.
+I've heard those rumors, Art, and I'm not sure I'm convinced of the reality of that. Ah, God, I hope not.
 
-[01:14:10] Art Bell:  
-Ah, God, I hope not.
+[01:14:13] Art Bell:  
+Yeah, I hope not too.
 
-[01:14:13] Robert O. Dean:  
-No, I hope not too. I hope that some of our people in government, whoever the hell they might be, are not stupid enough to have made a deal of that kind.
+[01:14:14] Robert O. Dean:  
+I hope that some of our people in government, whoever the hell they might be, are not stupid enough to have made a deal of that kind.
 
 [01:14:20] Art Bell:  
 Okay, let's say they didn't, just for the sake of the conversation. Then that means that they're snapping up people for nefarious reasons, and we ought to damn well be shooting at them.

@@ -565,7 +565,13 @@ And I wanted to get all this up tonight so people between now and tomorrow night
 Right.
 
 [00:42:20] Art Bell:  
-So all I can say is I want to thank you for coming on tonight. I'm looking forward to hearing both you and the good doctor, Dr. Reed, tomorrow night.
+So all I can say is I want to thank you for coming on tonight. I'm looking-
+
+[00:42:25] Robert Raith:  
+Very welcome, Art.
+
+[00:42:26] Art Bell:  
+And I'm looking forward to hearing both you and the good doctor, Dr. Reed, tomorrow night.
 
 [00:42:31] Robert Raith:  
 You will hear us both. As a matter of fact, when you have a chance, I have that location for you, the phone number where you will be able to reach him.

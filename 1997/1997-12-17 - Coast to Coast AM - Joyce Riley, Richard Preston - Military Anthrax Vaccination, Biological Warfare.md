@@ -535,7 +535,7 @@ The Cobra Event is a suspense thriller, and it's about a bioterror outbreak in N
 I do. Yes.
 
 [00:58:29] Richard Preston:  
-There is such a team in reality, and so I take this team and I populate it with fictional characters, and I go through a bioterror scenario. The book begins with a high school student, a girl, who dies in a classroom in New York City, and at first it appears that she has a common cold, but she ends up engaging in auto cannibalism or self cannibalism. She chews off her own face. There is, in fact, a natural human disease in which this occurs. I have imagined it as a biological weapon, which is possible.
+There is such a team in reality, and so I take this team and I populate it with fictional characters, and I go through a bioterror scenario. The book begins with a high school student, a girl, who dies in a classroom in New York City, and she is- she thinks it- at first it appears that she has a common cold, but she ends up engaging in auto cannibalism or self cannibalism. She chews off her own face. There is, in fact, a natural human disease in which this occurs. I have imagined it as a biological weapon, which is possible.
 
 [00:59:04] Art Bell:  
 Is this some variation of the flesh-eating disease?

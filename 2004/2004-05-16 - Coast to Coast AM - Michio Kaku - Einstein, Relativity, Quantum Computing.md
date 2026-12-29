@@ -803,10 +803,10 @@ Well, they do that now on a regular basis, about six months.
 Yeah, but that law is going to collapse. Moore's law.
 
 [01:19:07] Art Bell:  
-How close are we getting to that?
+How close are we getting to that, incidentally?
 
 [01:19:09] Michio Kaku:  
-We're getting very close now. 2020, Moore's law should collapse, and Silicon Valley could become a rust belt. Mass unemployment in Silicon Valley in 20 years.
+Well, we're getting very close now. 2020, Moore's law should collapse, and Silicon Valley could become a rust belt. Mass unemployment in Silicon Valley in 20 years.
 
 [01:19:19] Art Bell:  
 Well, yes, but then they'll be building the quantum computers, and where will they build those?

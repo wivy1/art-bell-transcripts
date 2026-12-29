@@ -1853,16 +1853,13 @@ Yes.
 Oh.
 
 [02:20:17] Edward A. Dames:  
-Yes, absolutely, absolutely.
-
-[02:20:19] Art Bell:  
-It's a—it's a physical phenomenon and
+Yes, absolutely, absolutely. It's a—it's a physical phenomenon and it causes—
 
 [02:20:21] Art Bell:  
-Associated generally with people who have psychic ability.
+Asso—associated generally with people who have psychic ability.
 
 [02:20:25] Edward A. Dames:  
-Oh, I have no idea. We have to investigate. It won't take us long.
+Oh, I have no idea, Art. We'd have to investigate. It won't take us long.
 
 [02:20:28] Art Bell:  
 All right. All right. Good. Go go for it. It's another one to put on your list then for the next program. I'm Art Bell. This is Coast to Coast AM.

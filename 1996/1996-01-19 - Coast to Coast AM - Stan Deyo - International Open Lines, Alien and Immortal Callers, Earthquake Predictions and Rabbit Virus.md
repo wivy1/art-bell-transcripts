@@ -959,7 +959,13 @@ Well, there were a number of people eaten. You know. There were. Oh yeah, in La 
 Oh yeah, oh geez, that would have been nice, eh?
 
 [01:12:49] Art Bell:  
-I'm kidding. I, you know, there were reports of widely across San Diego of a sonic boom, and then somebody who saw something that he described about as the size of a bus. Mm-hmm. So
+I'm kidding. I, you know, there were reports of widely across San Diego of a sonic boom, and then somebody who saw something that he described about as the size of a bus.
+
+[01:13:01] Caller 8:  
+Mm-hmm.
+
+[01:13:02] Art Bell:  
+So-
 
 [01:13:02] Caller 8:  
 I know I heard. Yeah, that's what I was listening to. See, our one of our affiliates in Winnipeg, we pick you up on Dreamland, and that's the only time we pick you up.
@@ -2866,10 +2872,22 @@ You asked him.
 Yeah.
 
 [02:32:23] Art Bell:  
-Back then. Mm-hmm. Well, that's suppose a reasonable answer. Is is it is it a burden or to be immortal or is it a blessing?
+Back then.
+
+[02:32:24] Caller 22 (John):  
+Mm-hmm.
+
+[02:32:27] Art Bell:  
+Hmm. Well, that's suppose a reasonable answer. Is is it is it a burden or to be immortal or is it a blessing?
 
 [02:32:37] Caller 22 (John):  
-It's a long time. Yeah, I know that. It is a blessing because I can I can do God's work. I can I can spread the word. But.
+It's a long time.
+
+[02:32:40] Art Bell:  
+Yeah, I know that.
+
+[02:32:44] Caller 22 (John):  
+It is a blessing because I can I can do God's work. I can I can spread the word. But.
 
 [02:32:53] Art Bell:  
 Well, what about this last guy with the voice? It sounded like was about to seize up. Who said that he was a devil?
@@ -3334,10 +3352,10 @@ Before before I ever call her and let her know, you know, from the emergency roo
 Well, it would be a lot more helpful if she could tell you beforehand, so that you didn't have to go to the emergency room.
 
 [02:47:52] Caller 29 (Matt):  
-Well, she does have some. In
+Well, she does have some-
 
 [02:47:53] Art Bell:  
-Other words, that'd be a good practical application, you would think.
+In other words, that'd be a good practical application, you would think.
 
 [02:47:56] Caller 29 (Matt):  
 Right, you know, and if she ever got it down to the point where she could tune it, I think she'd be able to do that. She does have bad feelings sometimes in visions. One time in particular, we were going to take a trip up to Portland to visit her grandparents.
@@ -4161,10 +4179,16 @@ Yes, but for us, it's rather, it's a
 Life and death.
 
 [03:13:41] Caller 35:  
-Wonderful scent.
+It's a wonderful scent.
 
 [03:13:44] Art Bell:  
-Blood? Well, does it have to be human, or will animal blood?
+Blood?
+
+[03:13:45] Caller 35:  
+Yes.
+
+[03:13:46] Art Bell:  
+Well, does it have to be human, or will animal blood?
 
 [03:13:49] Caller 35:  
 Only cattle. Only cattle, because the blood plasma is very similar to human.
@@ -4323,19 +4347,19 @@ But I can tell you this. Remember this phone call, because in a few years my mis
 Ah, oh, that will be ominous sounding to the religious people out there. We will remember your call, though, sir.
 
 [03:18:21] Caller 37 (Don):  
-I will say my name is Don. That's not my name.
+I will say my name is Don. That's not my name. That is not the name I'll use.
 
-[03:18:24] Art Bell:  
-That's not the
+[03:18:25] Art Bell:  
+All right.
 
-[03:18:24] Caller 37 (Don):  
-Name I'll use.
+[03:18:28] Caller 37 (Don):  
+But-
 
 [03:18:28] Art Bell:  
-All right. but all right. Well, listen, we gotta go.
+All right. Well, listen, we gotta go.
 
 [03:18:30] Caller 37 (Don):  
-Already.
+All righty, Art.
 
 [03:18:31] Art Bell:  
 We are limited in our time here. I'm sorry to say, east of the Rockies, you're on the air without a lot of time.

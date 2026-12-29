@@ -890,7 +890,7 @@ But you can't really.
 I mean, if you only have an opinion, you've never met a person. How in the hell can you form an opinion detrimentally or? It
 
 [01:19:03] Richard C. Hoagland:  
-Sounds to me like there's a really loaded thing here. It's more than merely an intellectual. You're not worth the oxygen you breathe. There there is there there's real animus. Now again, where does this animus come from? I would venture a speculation that Harry Rosenthal is reflecting the opinions and attitudes of people that he trusts and admires and adheres to, and those people are at NASA. So this is a personal reflection of the conversations and discussions in NASA regarding what we're trying to accomplish. If my question would be, if we're so inconsequential, why is there that animus at NASA?
+Sounds to me like there's a really loaded thing here. It's more than merely an intellectual. You're not worth the oxygen you breathe. There there is there there's real animus. Now again, where does this animus come from? I would venture a speculation that Harry Rosenthal is reflecting the opinions and attitudes of people that he trusts and admires and, shall we say, adheres to, and those people are at NASA. So this is a personal reflection of the conversations and discussions in NASA regarding what we're trying to accomplish. If my question would be, if we're so inconsequential, why is there that animus at NASA?
 
 [01:19:52] Art Bell:  
 Well, or for that matter, Richard, if the whole matter is so inconsequential, and you are not worth the air you breathe, why are you worth a two-page Associated Press national news article?

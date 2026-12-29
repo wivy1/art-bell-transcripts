@@ -2825,10 +2825,10 @@ And the thing is, is that what he wants to do with the Pakistanians now is what 
 Well, I'm not saying that our reaction being horrified is out of place. I'm horrified, but if you look at it from the Pakistani point of view, if I were Pakistani and I had the ability to demonstrate that I had nuclear devices as well, I'd damn well do it. To hell with Clinton.
 
 [03:32:27] Caller 30 (Mike):  
-I mean, it's
+I mean, it's a president-
 
 [03:32:27] Art Bell:  
-a president. But I understand our reaction because look, you've got to believe the Pakistanis blow one up, the Chinese get nervous, they blow one up, the Japanese get nervous, the North Koreans get nervous, and one day, real soon, we have a nuclear conflict on our hands. So I mean, getting upset about this is the right reaction. But
+But I understand our reaction because look, you've got to believe the Pakistanis blow one up, the Chinese get nervous, they blow one up, the Japanese get nervous, the North Koreans get nervous, and one day, real soon, we have a nuclear conflict on our hands. So I mean, getting upset about this is the right reaction. But
 
 [03:32:50] Caller 30 (Mike):  
 Well, I hope that I hope he's upset about the test and not the fact that he wasn't able sell them the technology to develop these.

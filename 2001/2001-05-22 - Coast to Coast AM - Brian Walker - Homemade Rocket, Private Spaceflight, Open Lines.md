@@ -212,7 +212,13 @@ Turn your radio off, please.
 Okay, it's down.
 
 [00:28:06] Art Bell:  
-Good. Where are you? I'm actually calling from Toronto, Ontario. All right, Toronto, Ontario, indeed. Go right ahead, sir.
+Good. Where are you?
+
+[00:28:08] Caller 3:  
+I'm actually calling from Toronto, Ontario.
+
+[00:28:11] Art Bell:  
+All right, Toronto, Ontario, indeed. Go right ahead, sir.
 
 [00:28:15] Caller 3:  
 I just want to say that I enjoy your program and have actually listened to it every night for the last couple weeks. And I can't say I agree with everything that gets talked about in this.
@@ -1463,9 +1469,15 @@ There's eight of those, and those are behind each one of those is a hole, and th
 Ah.
 
 [01:37:56] Brian Walker:  
-And then of course the end of this capsule is just part of the form. There's actually a very nice pointed nose cone, and up in the nose section is where the primary recovery gear is, and then also in the back of the capsule there's a secondary recovery gear. In case the first, what happens when I get up to the absolute highest point of the flight? I'm going to actually come to a dead stop and then immediately begin to fall. And at that altitude, there's no air, so deploying a parachute at that altitude doesn't do any good, and it actually can produce a lot of dangerous. You know, the parachute could come out, and since there's no air, as I'm tumbling,
+And then of course the end of this capsule is just part of the form. There's actually a very nice pointed nose cone, and up in the nose section is where the primary recovery gear is, and then also in the back of the capsule there's a secondary recovery gear. In case the first, what happens when I get up to the absolute highest point of the flight? I'm going to actually come to a dead stop and then immediately begin to fall. And at that altitude, there's no air, so deploying a parachute at that altitude doesn't do any good, and it
 
-[01:38:38] Art Bell:  
+[01:38:30] Art Bell:  
+Right.
+
+[01:38:30] Brian Walker:  
+actually can produce a lot of dangerous- You know, the parachute could come out, and since there's no air, as I'm tumbling at first-
+
+[01:38:40] Art Bell:  
 You could tumble right into it.
 
 [01:38:40] Brian Walker:  
@@ -1835,7 +1847,13 @@ Okay, those motors mount very similar to the way they're mounted there. That's j
 To show us,
 
 [02:01:32] Brian Walker:  
-Just to show you exactly. They would be mounted in there, and each one has a little servo connected to a valve, and that runs to a very simple little gyroscopic device with a small computer, and whenever the capsule is not pointed 90 degrees straight up, right, the corresponding rocket motor just gives a little bit of power to keep that nose pointed straight. So this is not the kind of guidance control system that would guide me to a specific destination,
+Just to show you, exactly.
+
+[02:01:33] Art Bell:  
+I understand.
+
+[02:01:34] Brian Walker:  
+They would be mounted in there, and each one has a little servo connected to a valve, and that runs to a very simple little gyroscopic device with a small computer, and whenever the capsule is not pointed 90 degrees straight up, right, the corresponding rocket motor just gives a little bit of power to keep that nose pointed straight. So this is not the kind of guidance control system that would guide me to a specific destination,
 
 [02:02:02] Art Bell:  
 Right?

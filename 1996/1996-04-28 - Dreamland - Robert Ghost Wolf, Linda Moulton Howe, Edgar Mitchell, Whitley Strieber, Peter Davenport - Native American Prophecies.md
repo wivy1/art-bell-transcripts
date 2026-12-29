@@ -14,7 +14,7 @@ This indeed is Dreamland.
 Good evening, everybody. I'm Art Bell, and it's going to be quite a program. We've got a lot to fit in. Linda Moulton Howe will be here. She's attending a conference in San Francisco, and we'll go to her in just a few moments. Following that, a quick report from Peter Davenport of the National UFO Reporting Center. A couple of very recent hot UFO sightings, big ones too. So we'll update on that, and then something very unusual: a Native American Métis. It'll be about Native American prophecy, and his name is Robert Ghost Wolf. So all of that coming up. The deadline for our newsletter, for ordering our newsletter to get the following issue, is midnight tonight. So I would jump on it now. In that particular issue, is going to be complete coverage of the book signing we did in Portland. That was an amazing, an amazing thing. The Roswell artifact, the one now being tested by a lab, a comprehensive and fascinating article on crop circles by guess who, Linda Moulton Howe, with eleven beautiful full color crop circle photographs and much more. All of that in the issue. You can get if you order our newsletter before midnight. The number to call is 1-800-917-4278. That's 1-800-917-4278. Well, all right. Let's try and begin to sandwich all of this in from the Bay Area, and we'll find out what exactly she's doing. Here comes Linda Howe. Linda, are you there?
 
 [00:02:20] Linda Moulton Howe:  
-Yes, I am. Art, can you hear me? Okay.
+Yes, I am. Art, can you hear me okay?
 
 [00:02:22] Art Bell:  
 I hear you. Yes. What are you doing in San Francisco?

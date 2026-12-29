@@ -1555,7 +1555,13 @@ Okay, so none of this stuff was videotaped.
 Unfortunately. No.
 
 [00:54:51] Art Bell:  
-No, this caller, hold on a second, because I can remember the original story when he was on the air. Uh huh. He got the screw through, but what was controlling this was this little laser that he had taken out of literally out of a
+No, this caller, hold on a second, because I can remember the original story when he was on the air.
+
+[00:54:57] Caller 1 (Tony):  
+Uh-huh.
+
+[00:54:58] Art Bell:  
+He got the screw through, but what was controlling this was this little laser that he had taken out of literally out of a
 
 [00:55:05] Mike Marcum:  
 CD player.
@@ -2696,10 +2702,10 @@ Or he could survive it wholly intact, or he could come out on the other side wit
 Well, what I'm referring to is the electromagnetic field effects on the human body. There's been a lot of study studies on that here, you know. Yeah, until it is pretty intense, and it does affect the iron in your blood, so you might end up, you know.
 
 [01:38:08] Mike Marcum:  
-I don't think it's well. It's intense enough to heck. I never have really bothered to guess like
+I don't think it's- Well, it's intense enough to- Heck, I never have really bothered to guess, like, how many gauss it is, but-
 
 [01:38:15] Art Bell:  
-Madman should be allowed to continue as an entrepreneur, since he has not taken anything, or B arrested, or C institutionalized?
+Mm-hmm. Caller, do you think that Madman should be allowed to continue as an entrepreneur, since he has not taken anything, or B arrested, or C institutionalized?
 
 [01:38:30] Caller 17 (Chris):  
 Well, personally, I think he should be allowed to go ahead and go through with this. I mean, he's not hurting anybody but himself. If anything does go wrong,

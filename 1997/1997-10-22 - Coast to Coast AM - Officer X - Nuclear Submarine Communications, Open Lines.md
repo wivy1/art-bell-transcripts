@@ -1851,7 +1851,13 @@ I know. I know. But what I'm saying is, if you're going to call a troop extensio
 Yes, yes, and but what's going on here with this global warming thing is what they want to do is impose an energy tax on us. They want to cut down and chop down our standard of living to those of some mud hut third world country.
 
 [02:19:02] Art Bell:  
-All right, all right, all right, all right. Hold it, hold it. You want to hold on through the break? Okay, fine. Because I do want to talk about this, and I'll hold you over. Stay right there.
+All right, all right, all right, all right. Hold it, hold it. You want to hold on through the break?
+
+[02:19:07] Caller 14 (Gerhard):  
+Okay.
+
+[02:19:08] Art Bell:  
+Fine. Because I do want to talk about this, and I'll hold you over. Stay right there.
 
 [02:21:39] Art Bell:  
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. All right, back now to my caller.

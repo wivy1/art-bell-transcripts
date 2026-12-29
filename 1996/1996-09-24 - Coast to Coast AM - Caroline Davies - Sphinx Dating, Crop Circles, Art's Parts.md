@@ -1919,7 +1919,13 @@ Yeah, but the young man that you described,
 Yeah,
 
 [01:49:16] Art Bell:  
-The not so nice guy, uh huh, he would fit into almost, I would think, that category. And yet he went in, and despite his best efforts to stay nasty, I'm sure he had some transformational experience in there.
+the not so nice guy,
+
+[01:49:18] Caroline Davies:  
+Uh-huh.
+
+[01:49:19] Art Bell:  
+he would fit into almost, I would think, that category. And yet he went in, and despite his best efforts to stay nasty, I'm sure he had some transformational experience in there.
 
 [01:49:31] Caroline Davies:  
 Well, he did. The difference between him and someone who may not feel that there is anything other than the physical, you know, this is rock. He had quite a background in expanded consciousness and so on and so forth. It's just that very often, even if someone has expanded, well, what I call expanded consciousness, you can figure out what that is. They may be able to say the correct words, but they're not quite able to act out.
@@ -2099,7 +2105,7 @@ Outstanding. Look forward to it. Do you know where that is going to be?
 And KABC shortly. So yes, 760 from San Diego, and then of course KABC will carry it soon.
 
 [02:00:33] Caller 27 (Kathy):  
-Wonderful. We've missed it very much. When she talked about the paralysis in the King's Chamber, I was wondering if she had any kind of mystical vision. If she saw anything. If she experienced, if experienced anything other than just that state of being.
+Wonderful. We've missed it very much. When she talked about the paralysis in the King's Chamber, I was wondering if she had any kind of mystical vision. If she saw anything. If she experienced, if experienced anything other than just that state of being, of not being able to move.
 
 [02:00:57] Art Bell:  
 All right, that's a good, fair question. Good fair question. Anything beyond apparent paralysis?
@@ -2573,7 +2579,31 @@ It's a great pleasure to speak to your guest, you know, tonight. I have a book h
 Yeah.
 
 [02:28:04] Caller 33 (Steve):  
-And I bought his book, The Traveler's Key to Ancient Egypt. Mhm. It's a marvelous book. It's about a 500-page book on all of the ancient sacred sites. Mhm. And he dedicates about 50 or 60 pages just to the Giza pyramids. Yeah. And there is some mention in here of some research by Erich von Däniken on the pyramids as headquarters for astronauts and the ET, some kind of an ET connection. Could you do you hold any credence to this at all?
+And I bought his book, The Traveler's Key to Ancient Egypt.
+
+[02:28:08] Caroline Davies:  
+Mhm.
+
+[02:28:09] Caller 33 (Steve):  
+It's a marvelous- It's about a 500-page book on the- all of the ancient sacred sites.
+
+[02:28:15] Caroline Davies:  
+Mhm.
+
+[02:28:16] Caller 33 (Steve):  
+And he dedicates about 50 or 60 pages just to the Giza pyramids.
+
+[02:28:21] Caroline Davies:  
+Yeah.
+
+[02:28:22] Caller 33 (Steve):  
+And there is some mention in here of some research by Erich von Däniken
+
+[02:28:29] Caroline Davies:  
+Mhm.
+
+[02:28:30] Caller 33 (Steve):  
+on the pyramid as headquarters for astronauts and the ET, some kind of an ET connection. Could you do you hold any credence to this at all?
 
 [02:28:42] Caroline Davies:  
 I think it's very possible.

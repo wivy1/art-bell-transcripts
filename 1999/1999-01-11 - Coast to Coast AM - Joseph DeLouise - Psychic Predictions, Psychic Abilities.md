@@ -245,7 +245,7 @@ Which also sounds very, very much like what Ed Dames was talking about as well, 
 You are not the first to have noted that.
 
 [00:31:26] Caller 4 (Dee):  
-Yeah, I know. Also, if that agent is currently around, and you introduce another one, the chances of those two pathogens
+Yeah, I know. Also, if that agent is currently around, and you introduce another one, the chances of those two pathogens combining-
 
 [00:31:38] Art Bell:  
 Some sort of unhappy mixture. Yeah, I know. That's what I was talking about. I mean, we are messing in areas where we ought not be messing. That's all there is to it. And if we really go after an entire species of plant, then something nasty is going to happen.

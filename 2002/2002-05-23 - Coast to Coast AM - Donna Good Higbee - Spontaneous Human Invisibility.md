@@ -527,13 +527,25 @@ Well, do you think that it's possible that her that that she actually put hersel
 Well, I think she was there. Now, I do think that she changed her vibrational frequency, her aura, her frequency, and I'll get into, I'll lay that out for the listeners. It's taken me a number of years to come to the point I'm at, and I'm sure I'm not there yet. I have a long ways to go, but the place where I'm at now, I've kind of laid out a progression of what I think is happening, and just kind of what has brought us there, and whether or not we really are still here or vibrating at a higher frequency and in another place or where we are, and I'd like to kind of get that when I can, maybe after a break where I have a span of time to really lay it out.
 
 [00:56:00] Art Bell:  
-No, I think you're on the right track, Donna, with regard to vibrational frequency. We see only, and here, and see only in a relatively, you know, when you look at the entire spectrum, we only see a little tiny piece of that spectrum, both above and below.
+No, I think you're on the right track, Donna, with regard to vibrational frequency. We see only, and hear, hear and see only in a relatively, you know, when you look at the entire spectrum, we only see a little tiny
+
+[00:56:14] Donna Good Higbee:  
+Tiny.
+
+[00:56:15] Art Bell:  
+piece of that spectrum,
+
+[00:56:17] Donna Good Higbee:  
+Yes.
+
+[00:56:17] Art Bell:  
+both above and below.
 
 [00:56:19] Donna Good Higbee:  
-Yes, it's
+Yes, it's very small.
 
 [00:56:20] Art Bell:  
-Very small in frequency, and above us, there's just a gigantic total world out there. And I went through this thing. I'm sure. Are you a sometimes listener to the program?
+In frequency, and above us, there's just a gigantic total world out there. And I went through this thing. I'm sure. Are you a sometimes listener to the program?
 
 [00:56:32] Donna Good Higbee:  
 Oh yes, sometimes when I can stay up that late.

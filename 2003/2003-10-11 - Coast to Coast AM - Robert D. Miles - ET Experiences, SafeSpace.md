@@ -792,7 +792,13 @@ Where did you pop out?
 LaGuardia Airport.
 
 [01:08:00] Art Bell:  
-LaGuardia. LaGuardia. Interesting. What do you need an airport for? All right, so you imagined New York, and there you are at LaGuardia. Do you remember anything of the process of this, I guess, teleportation? I don't know what else to call it.
+LaGuardia.
+
+[01:08:03] Robert D. Miles:  
+Yeah.
+
+[01:08:03] Art Bell:  
+LaGuardia. Interesting. What do you need an airport for? All right, so you imagined New York, and there you are at LaGuardia. Do you remember anything of the process of this, I guess, teleportation? I don't know what else to call it.
 
 [01:08:23] Robert D. Miles:  
 Well, that's what I call it because I remember a sensation, but it was almost you know instantaneous. There was there actually was a sense.
@@ -921,10 +927,22 @@ Yeah.
 Taken care of, all right.
 
 [01:13:20] Robert D. Miles:  
-And I then went over. I took a short, very short ride on a maybe three floors on an elevator. Stepped out into a walkway, which led into a large circular craft. Although it was more, I
+And I then went over. I took a short, very short ride on a maybe three floors on an elevator. Stepped out into a walkway,
 
-[01:13:41] Art Bell:  
-Wasn't. No, wait a minute. So you go in LaGuardia, you go to a boarding ramp. Is that accurate?
+[01:13:35] Art Bell:  
+Right.
+
+[01:13:36] Robert D. Miles:  
+which led into a large circular craft. Although it was more-
+
+[01:13:44] Art Bell:  
+Oh-
+
+[01:13:44] Robert D. Miles:  
+I wasn't-
+
+[01:13:45] Art Bell:  
+No, wait a minute. So you go in LaGuardia, you go to a boarding ramp. Is that accurate?
 
 [01:13:50] Robert D. Miles:  
 Well, it was more like a walkway. I guess we could call it a ramp, but you had this.

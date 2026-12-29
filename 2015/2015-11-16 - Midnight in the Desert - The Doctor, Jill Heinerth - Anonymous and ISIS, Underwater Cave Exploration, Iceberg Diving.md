@@ -1756,7 +1756,13 @@ No, and to go with it, the sun is only 3,000 miles above the Earth.
 Yeah.
 
 [01:57:19] Art Bell:  
-But you know, when I say they believe this, Jill, I mean with almost a religious fervor they believe this. So there you have it. Is there anything that in your dives, in your travels, confirms for you beyond any shadow of a doubt or need for a debate that the Earth is indeed basically a ball?
+But you know, when I say they believe this, Jill, I mean with almost a religious fervor
+
+[01:57:26] Jill Heinerth:  
+Mm-hmm.
+
+[01:57:26] Art Bell:  
+they believe this. So there you have it. I was just- Is there anything that in your dives, in your travels, confirms for you beyond any shadow of a doubt or need for a debate that the Earth is indeed basically a ball?
 
 [01:57:43] Jill Heinerth:  
 If- is there anything I've seen? Well, you know, Mammoth Cave. I've done some exploration in Mammoth Cave. We actually have to take into account the curvature of the Earth.
@@ -2133,7 +2139,13 @@ Yeah, so-
 It was spectacular, and I thought it was very interesting. The fellow that took us, I think his name was David, and his mother was tending the turtle sanctuary there, Xcacel, I think. We got to visit that.
 
 [02:23:57] Jill Heinerth:  
-That would have been Buddy Quattlebaum, and his- yeah, his mother used to do the- yeah, the turtle sanctuary. Yeah, Buddy ran Hidden Worlds Dive Center down there.
+That would have been Buddy Quattlebaum, and his- yeah, his mother used to do the-
+
+[02:24:02] Caller 9:  
+Yeah.
+
+[02:24:03] Jill Heinerth:  
+Yeah, the turtle sanctuary. Yeah, Buddy ran Hidden Worlds Dive Center down there.
 
 [02:24:08] Art Bell:  
 Wow.

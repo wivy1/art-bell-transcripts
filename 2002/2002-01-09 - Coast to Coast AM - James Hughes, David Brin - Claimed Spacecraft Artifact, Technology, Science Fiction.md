@@ -170,7 +170,13 @@ When did you notice these, time-wise?
 Two days ago.
 
 [00:13:06] Art Bell:  
-Two days ago? Yeah. You just you went down to your safety deposit box and just said to yourself, you know, I haven't seen that piece of that UFO in a long time. I'm just going to take it out and take a look, or what?
+Two days ago?
+
+[00:13:08] James Hughes:  
+Yeah.
+
+[00:13:08] Art Bell:  
+So you just- you went down to your safety deposit box and just said to yourself, you know, I haven't seen that piece of that UFO in a long time. I'm just going to take it out and take a look, or what?
 
 [00:13:20] James Hughes:  
 Well, no, we had a little meeting here. There was about six six people here who were interested in it, and we just haven't formed any formal group yet? But we wanted to see, and everybody we passed the piece around. Everybody looked at it and had an opinion. And as I say, my I have a theory that anti gravity gravity should have a layered structure. And when I saw that this piece actually actually had a layered structure, I was amazed. Now the layered structure was suggested by someone on the telephone because of the ad. Somebody on the telephone called and said, "Have Have you considered a layered structure?" And I said, "My God!" I I thought, "my God, here I am, 44 years with this thing,
@@ -1105,10 +1111,10 @@ To prepare for the fight, were taken by private individuals. Now, people do know
 Oh, United Airlines. I know. I understand. Oh, I want to talk about that. Flight ninety three, indeed. That was American ninety three, right?
 
 [00:59:01] David Brin:  
-No, I think it was the
+No, I think it was the United flight.
 
 [00:59:02] Art Bell:  
-United flight. Was it UAL? All right.
+Was it UAL? All right.
 
 [00:59:03] David Brin:  
 Yeah.

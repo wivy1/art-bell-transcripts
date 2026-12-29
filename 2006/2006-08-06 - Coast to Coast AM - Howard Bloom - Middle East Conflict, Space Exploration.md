@@ -373,7 +373,7 @@ Well, the heroic thing that he may have done, J.C., is to have made an actual ap
 And now they're making up apologies for him. He's not. He shouldn't be apologizing. He should be standing up before us and proclaiming his righteousness and his truthfulness. Why is it that-
 
 [00:34:15] Art Bell:  
-In that case you must be upset with him? Then you, J.C., slow down. You must be very upset with him in view of the sincere apology, and most people do view it that way that he made. I would think you'd be very upset with him.
+Well, in that case you must be upset with him? Then you, J.C., slow down. You must be very upset with him in view of the sincere apology, and most people do view it that way that he made. I would think you'd be very upset with him.
 
 [00:34:30] Caller 8 (J.C. Webster III):  
 I'd be upset with him if he's turning tail and running from the truth of his original words.

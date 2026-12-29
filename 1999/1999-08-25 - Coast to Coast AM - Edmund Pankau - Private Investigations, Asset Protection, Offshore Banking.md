@@ -448,7 +448,7 @@ All right.
 775.
 
 [00:31:29] Art Bell:  
-727.
+Five. 727.
 
 [00:31:31] Caller 4 (Joe):  
 727.

@@ -191,13 +191,13 @@ From Vancouver, Washington.
 Vancouver. All right. Thank you. One more time, huh? Dear Art, as you are aware, Japan's Kuril Kuril Islands were hit with a magnitude 8.0 earthquake this week. How the hell do you pronounce those? It ought to be Kuril Islands, I guess. there was an 8.0 earthquake. He goes on. This is the first of four events I have predicted for the time frame beginning December of '95, and he did predict it, and you can check it in the Earth Changes Report of March of '95. And it signals the beginning of my third four quake scenario for the year. Events will now progress quickly. On Friday, December 8, 1995, I'm going to be releasing a press and media update to this prophecy, including potential events I see occurring in the U.S. as part of this scenario. I promise to keep you informed on any updates, and I will send you the latest release on Friday the 8th at 9 a.m. Eastern Time. Means I'll get it at six o'clock in the morning. I regret my health is such; I cannot appear on your program due to its late airtime. Five years of visions has taken its toll. I can, if you wish, though, discuss the update for up to an hour with you by phone at 10 a.m. or 2 p.m. Eastern on the eighth. Which, if appropriate for you and your listeners, could then be rebroadcast on your Friday night Saturday morning show. I do not wish to alarm anyone, but I sense we are close to major geological events occurring in the U.S. and elsewhere. Since both of my earlier four quake scenarios have occurred in sequence and on time, I can only assume the potential now exists. The complete four quake scenario, which has just begun, may now occur. Even if the percentages of such an event occurring are were low, I would still feel that everyone in high risk areas should be prepared. No different than if a hurricane warning were posted. I pray that visions I am seeing are wrong, and if it should turn out to be so, those who prepared will be better prepared for when it does occur. The scientific community and myself are no longer so far apart in our predictions. The only difference between us is the time frame and extent of damage. Sincerely, Gordon Michael Scallion. So there you are. That's it. And I will do an interview with him in the morning. Hopefully, everything goes okay, and I will have that for you tomorrow night. And I may combine it with about a 13 or 14 minute talk I had with Stan Deyo last night. They go together. You will see very well indeed. All right, back to the phones east of the Rockies. You're on the air.
 
 [00:34:24] Caller 4:  
-I do, Art.
+How do you do, Art?
 
 [00:34:25] Art Bell:  
-I do.
+I do okay.
 
 [00:34:27] Caller 4:  
-Okay. Mm-hmm. You want to know a little bit about the Saturday Night Special stuff?
+Mm-hmm. You want to know a little bit about the Saturday Night Special stuff?
 
 [00:34:31] Art Bell:  
 Sure.
@@ -459,10 +459,10 @@ A number of things, not the least of which is that the taxpayers spent a lot of 
 Did- did we waste our money?
 
 [00:50:35] Edward A. Dames:  
-No, you did not waste your money. My company is now helping federal authorities find the Unabombers, and I will be very successful at doing that. That will be proof of the pudding. But that came about from a lot of hard work on the part of U.S. Army officers. That and a brilliant discovery in 1983 by a man Ingo Swann, a natural psychic who lives in New York City, who discovered a structured way of how the unconscious mind communicates with conscious awareness. How to tap into collective unconscious, if you will, sort of like an automated database, the same way one would search out a database. How to allow the unconscious mind to do that and communicate the conscious awareness, detailed, very accurate information, while suppressing imagination. Being able to train someone to distinguish between his or her imagination and the data that is associated with a target, a person, a place, a thing, or an event, and how to suppress one's propensity to analyze the data. So we're downloading from collective unconscious raw perceptual information in a very structured way, and when
+No, you did not waste your money. My company is now helping federal authorities find the Unabombers, and I will be very successful at doing that. That will be proof of the pudding. But that came about from a lot of hard work on the part of U.S. Army officers. That and a brilliant discovery in 1983 by a man Ingo Swann, a natural psychic who lives in New York City, who discovered a structured way of how the unconscious mind communicates with conscious awareness. How to tap into collective unconscious, if you will, sort of like an automated database, the same way one would search out a database. How to allow the unconscious mind to do that and communicate the conscious awareness, detailed, very accurate information, while suppressing imagination. Being able to train someone to distinguish between his or her imagination and the data that is associated with a target, a person, a place, a thing, or an event, and how to suppress one's propensity to analyze the data. So we're downloading from collective unconscious raw perceptual information in a very structured way.
 
 [00:51:51] Art Bell:  
-You say target, you mean a specific individual.
+And when you say target, you mean a specific individual.
 
 [00:51:56] Edward A. Dames:  
 What I mean is a person, a play, information about a person, a place, a thing, an object, or an event. We can reconstruct an event using these techniques. What happened in a place?
@@ -705,10 +705,10 @@ You know the name. Yes. He has predicted accurately weather cycles, volcanic act
 Yes, sir, we do.
 
 [01:15:14] Art Bell:  
-Can you tell me anything about what you found? In
+Can you tell me anything about what you found? Or will- will you-
 
-[01:15:19] Edward A. Dames:  
-A journal fashion, yes, in a journal way. It appears that over the years, we've looked at these just as an experiment as a military team and compiled results.
+[01:15:20] Edward A. Dames:  
+In a general fashion, yes, in a general way. It appears that over the years, we've looked at these just as an experiment as a military team and compiled results.
 
 We were able. We were. We perceived massive global weather changes that that preclude growing crops. The vicissitudes of these weather changes will preclude growing crops the way we normally do. Will no longer be in North America, at least. The crops will have to be grown in habitats that are controlled.
 
@@ -907,7 +907,7 @@ Mm-hmm. What in the world led you from that to this?
 Well, actually, of course, my background is virtually all research oriented. I did practice clinical dentistry for about 10 years, and I decided to take a one-year sabbatical to do some research and writing because I've always had a passion and a love for journalism, and I just kind of fell into this thing, and my life has never been the same since.
 
 [01:33:22] Art Bell:  
-Same since. Um, all right, you're right. He only, and very carefully, sort of confirmed between the lines a lot of what Gordon-Michael Scallion has been saying regarding Earth changes. He just rendered a simple yes, and to a great amount of pain before any gain for the human race, or even the an area where you apparently know more, or are willing to talk about more than he was. Is that correct?
+Same since. Um, all right, you're right. He only, and very carefully, sort of confirmed between the lines a lot of what Gordon-Michael Scallion has been saying regarding Earth changes. He just rendered a simple yes, and to a great amount of pain before any gain for the human race, or even the end. Um, this is an area where you apparently know more, or are willing to talk about more than he was. Is that correct?
 
 [01:33:56] Dr. Rod Lewis:  
 That's right.
@@ -1369,10 +1369,10 @@ Mm-hmm.
 And right around 1900 because of the introduction of antibiotics, particularly, we had that logarithmic growth spiral in human population, and now we're 5.5 billion people. Now, in and of itself, that's not necessarily bad, although you begin to place tremendous strains on the resources of Earth.
 
 [02:03:31] Art Bell:  
-That's correct, right now. At
+That's correct. Right now, here-
 
-[02:03:33] Dr. Rod Lewis:  
-That point, but we also have technology.
+[02:03:32] Dr. Rod Lewis:  
+At that point, but we also have technology.
 
 [02:03:34] Art Bell:  
 Listen, we're near the top of the hour. What I want to ask you is this: If the powers at be, whoever they are, who cares? If they concluded through remote viewing or psychic abilities or whatever that the end was coming, and the reason was because there are so many people on the planet, would they, in your estimation, take steps that would result in fewer people on the planet?
@@ -1429,13 +1429,7 @@ Well, let me tell you the story. Two years ago, there was a meeting in Crestone,
 What?
 
 [02:10:01] Dr. Rod Lewis:  
-And apparently, this was part of
-
-[02:10:03] Caller 10:  
-A genetics
-
-[02:10:04] Dr. Rod Lewis:  
-Ongoing a genetics experiment that was being done by the Russians under the auspices of the Russian government for approximately 50 years, and they had a whole locker full of these bodies, and they were selling them to raise hard currency for. I think the number that was quoted to me was $1 million.
+And apparently, this was part of a genetics- ongoing, uh, genetics experiment that was being done by the Russians under the auspices of the Russian government for approximately 50 years, and they had a whole locker full of these bodies, and they were selling them to raise hard currency for. I think the number that was quoted to me was $1 million.
 
 [02:10:24] Art Bell:  
 Holy mackerel!

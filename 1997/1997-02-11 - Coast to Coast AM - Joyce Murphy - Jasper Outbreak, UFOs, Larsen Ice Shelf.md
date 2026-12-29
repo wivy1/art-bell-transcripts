@@ -146,7 +146,13 @@ Military. And this is like an eco strip. They have done these biospheres, or the
 Are there any observed military on the ground?
 
 [00:10:29] Joyce Murphy:  
-Yes. Uh huh. That was my understanding. That now I'm only getting this from one person in the area, and then another one in Springfield who verifies most of these facts.
+Yes. Uh huh.
+
+[00:10:30] Art Bell:  
+Yes?
+
+[00:10:30] Joyce Murphy:  
+That was my understanding. That now I'm only getting this from one person in the area, and then another one in Springfield who verifies most of these facts.
 
 [00:10:39] Art Bell:  
 How far did the newspaper reports go in reporting the details that we've got here?
@@ -910,7 +916,7 @@ Well, the students reported seeing a jet fly over the school. That was said by s
 A jet.
 
 [00:54:18] Caller 5 (Alan):  
-Right. But there have not been any military, you know, there haven't been any ground troops or anything like that near. There hasn't been any military activity other than a jet.
+Right. But there have not been any military air-, you know, there haven't been any ground troops or anything like that in the area. There hasn't been any military activity other than a jet.
 
 [00:54:31] Art Bell:  
 All right. When did they see that jet? With respect to when they began to get sick.
@@ -3779,7 +3785,13 @@ Essentially a lizard.
 I mean, if this is happening quite a bit, we're all in danger, I suppose.
 
 [03:08:37] Art Bell:  
-Well, you know, I know it's an old twist. Uh huh. But frankly, any woman who would leave you for a lizard,
+Well, you know, I know it's an old twist.
+
+[03:08:41] Caller 44:  
+Uh huh.
+
+[03:08:42] Art Bell:  
+But frankly, any woman who would leave you for a lizard,
 
 [03:08:46] Caller 44:  
 Yeah,

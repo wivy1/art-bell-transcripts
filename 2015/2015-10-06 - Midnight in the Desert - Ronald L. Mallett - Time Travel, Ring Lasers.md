@@ -1022,10 +1022,10 @@ And Professor Mallett.
 Hi.
 
 [01:59:52] Caller 7 (Josh):  
-Josh in Utah. I have a few questions. My first question is: If time travel ever becomes possible, is it possible to completely miss the Earth when going back and forth because the universe is expanding?
+Josh in Utah. I have a few questions. My first question is: If time travel ever becomes possible, is it possible to completely miss the Earth when going back and forth because the universe is expanding and we are always moving?
 
-[02:00:06] Ronald L. Mallett:  
-I don't know if you heard the
+[02:00:05] Ronald L. Mallett:  
+No. I don't, I don't know if you heard the
 
 [02:00:09] Art Bell:  
 Previous call.

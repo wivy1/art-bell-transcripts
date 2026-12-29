@@ -1322,10 +1322,16 @@ Ray very well.
 Okay, Ray gave it as from a very trustworthy source, but unverified that it was from Friendly Fire, and a great deal of detail was given, though I didn't write it all down.
 
 [01:44:24] Art Bell:  
-Yes, I've got a number of faxes about that. You
+Mm-hmm. Yes, I've got a number of faxes
+
+[01:44:26] Caller 23 (Roberta):  
+Okay.
+
+[01:44:26] Art Bell:  
+About that, and-
 
 [01:44:27] Caller 23 (Roberta):  
-Have the information, but he said it did come from an extremely good source, and he doesn't normally give that unless give it out over the air unless he trusts the information at least somewhat, but he did say he didn't have it verified. Okay, the second thing that I wanted to ask you about, or to tell you about, Kennedy was a supply-sider. He did cut taxes, and it raised
+Then you have the information, but he said it did come from an extremely good source, and he doesn't normally give that unless give it out over the air unless he trusts the information at least somewhat, but he did say he didn't have it verified. Okay, the second thing that I wanted to ask you about, or to tell you about, Kennedy was a supply-sider. He did cut taxes, and it raised
 
 [01:44:55] Art Bell:  
 Revenues.
@@ -2034,10 +2040,16 @@ Well, when I answer the phone and say hi, east of the Rockies, you're on the air
 Well, I didn't know that.
 
 [02:28:17] Art Bell:  
-Well, now you do. So I mean, you're on the air. I mean, millions of people are listening to you. I mean,
+Well, now you do. So I mean, you're on the air. I mean, millions of people are listening to you.
 
 [02:28:23] Caller 35:  
-I've spent. I mean, I listened all night. Mm-hmm. And can't get through, and I didn't know whether you were live or not live.
+I mean, I've spent- I mean, I listen to you all night.
+
+[02:28:29] Art Bell:  
+Mm-hmm.
+
+[02:28:30] Caller 35:  
+And can't get through, and I didn't know whether you were live or not live.
 
 [02:28:36] Art Bell:  
 Well, I think I'm live.
@@ -2781,7 +2793,13 @@ Were you around? I'm forgiving. Were you around in the late '60s and early '70s?
 Well, yes, I watched both, and I've been a Trekkie, and I still am.
 
 [02:52:35] Caller 42 (Greg):  
-Do you recall a little bit of social shock at seeing, you know, Barney and Lieutenant Uhura being in positions of such power and being, you know, handsome and intelligent and educated and very noble beings? Sure. I think that did so much, and I'm personally going to miss, you know, Mr. Morris. I think he, I hope he's resting in peace with a smile on his face now, because I think he did well his time here on Earth.
+Do you recall a little bit of social shock at seeing, you know, Barney and Lieutenant Uhura being in positions of such power and being, you know, handsome and intelligent and educated and very noble beings?
+
+[02:52:47] Art Bell:  
+Sure.
+
+[02:52:48] Caller 42 (Greg):  
+I think that did so much, and I'm personally going to miss, you know, Mr. Morris. I think he, I hope he's resting in peace with a smile on his face now, because I think he did well his time here on Earth.
 
 [02:52:58] Art Bell:  
 Well, that's a very good thing to say of him, and I'm sure when if he's hearing it now, he's smiling.
@@ -3072,10 +3090,16 @@ But but why would you just go with the few and discount the many? You know, it s
 Well, maybe because you're trying to get something to come out the way you want the press. I don't know.
 
 [03:08:40] Caller 46 (Mike):  
-Well, I would. Yeah, I guess that would be it. I
+Well, I would. Yeah, I guess that would be it.
 
 [03:08:44] Art Bell:  
-Find it strange that the media, in the very beginning, interviewed zillions of people who claimed they saw a missile, and then all of a sudden, all of that just disappeared.
+I find it strange that the media, in the very beginning, interviewed zillions of people
+
+[03:08:51] Caller 46 (Mike):  
+Mm-hmm.
+
+[03:08:52] Art Bell:  
+Who claimed they saw a missile, and then all of a sudden, all of that just disappeared.
 
 [03:08:59] Caller 46 (Mike):  
 Just disappeared. Strange. Hopefully, we're going to get to the bottom of this eventually. I don't know that we will, but I think America wants the answers.
@@ -3240,10 +3264,10 @@ Well, we see that jobs are going out of the country, so we know what big busines
 So big and record. Wait a minute now, Mr. Clinton is claiming that he's created 10 million jobs. Where'd they come from?
 
 [03:15:53] Caller 48:  
-I don't know. Maybe they're service jobs. I don't know where those jobs are, where they came from, or anything like that. Maybe they're part-time jobs. I live near McDonnell Douglas. They want to turn full-time jobs into part-time jobs for the workers. It's I don't know. Why do I try to appeal to a right winger to have a heart to care about the country to stop wanting to have it all. I
+I don't know. Maybe they're service jobs. I don't know where those jobs are, where they came from, or anything like that. Maybe they're part-time jobs. I live near McDonnell Douglas. They want to turn full-time jobs into part-time jobs for the workers. It's I don't know. Why do I try to appeal to a right winger to have a heart to care about the country to stop wanting to have it all. I mean, why try?
 
 [03:16:22] Art Bell:  
-Have a heart. I have compassion for R. J. Reynolds.
+I have a heart. I have compassion for R. J. Reynolds.
 
 [03:16:26] Caller 48:  
 Yeah.

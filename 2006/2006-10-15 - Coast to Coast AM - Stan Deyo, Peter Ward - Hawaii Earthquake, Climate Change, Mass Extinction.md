@@ -1079,7 +1079,7 @@ Okay. The Earth expansion is really an old idea prior to plate tectonics. One of
 Okay, let's go west of the Rockies all the way to Hawaii, where it's rocking and rolling. And say, Ken, you're on the air.
 
 [02:04:25] Caller 11 (Ken):  
-Hi, guys. I got a question. It's not really an environmental question, but it is about the atmosphere, and is like at the sea level, we have 14.7 pounds of pressure per square inch. How tall would that cylinder be?
+Hi, guys. I got a question. It's not really an environmental question, but it is about the atmosphere, and is like at the sea level, you have 14.7 pounds of pressure per square inch. How tall would that cylinder be?
 
 [02:04:43] Art Bell:  
 What cylinder?

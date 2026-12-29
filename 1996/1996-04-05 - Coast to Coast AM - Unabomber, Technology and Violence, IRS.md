@@ -615,7 +615,13 @@ This is Ann calling from Scottsdale.
 Hi, Ann.
 
 [00:52:56] Caller 11 (Ann):  
-Hi. I know you're talking about this comment by Marlon Brando about developing the genetic way around violence. Yes, and you know so many things are connected to the aggressive instinct. In particular, I remember a study they had done a number of years ago on marijuana smokers.
+Hi. I know you're talking about this comment by Marlon Brando about developing the-
+
+[00:53:07] Art Bell:  
+Genetic way around violence.
+
+[00:53:09] Caller 11 (Ann):  
+Yes, and you know so many things are connected to the aggressive instinct in males in particular. Now I remember a study they had done a number of years ago on marijuana smokers.
 
 [00:53:26] Art Bell:  
 It is true; they are very sedate, generally very passive, and
@@ -3076,7 +3082,13 @@ Yeah, well, yeah, I've heard him.
 So why don't you ask him that question?
 
 [03:01:30] Caller 52:  
-Okay. See what he says. Yeah, I tried emailing you. I'm not sure if you got it or not. Let me see if I can get back to my what if. Oh yeah, what if the president? Have you seen Clear and Present Danger?
+Okay.
+
+[03:01:32] Art Bell:  
+See what he says.
+
+[03:01:33] Caller 52:  
+Yeah, I tried emailing you. I'm not sure if you got it or not. Let me see if I can get back to my what if. Oh yeah, what if the president? Have you seen Clear and Present Danger?
 
 [03:01:46] Art Bell:  
 Yes.
@@ -3187,16 +3199,10 @@ There you go.
 See, or you can say
 
 [03:05:42] Art Bell:  
-You might be able to get away with it then if you could watch it very carefully. But generally, if you make a Canadian say out, they say out, and then they're
-
-[03:05:50] Caller 53 (Brian):  
-Out.
-
-[03:05:51] Art Bell:  
-So it'd be very simple. We just well,
+You might be able to get away with it then if you could watch it very carefully. But generally, if you make a Canadian say out, they say out, and then they're out. So it'd be very simple. We just-
 
 [03:05:53] Caller 53 (Brian):  
-It depends too on whether you're Canadians from Newfoundland, from Quebec, or from British Columbia, because a lot of people from British Columbia sound like people from Oregon or Washington.
+Well, it depends too on whether you're Canadians from Newfoundland, from Quebec, or from British Columbia, because a lot of people from British Columbia sound like people from Oregon or Washington.
 
 [03:06:02] Art Bell:  
 Like that, that's true.
@@ -3334,10 +3340,10 @@ Because Louis Farrakhan is enemy of the white people. David Duke is a racial pat
 How about if we have them both on together?
 
 [03:10:59] Caller 54:  
-I am against that, but if you want to do that, why?
+I am against that, but if you want to do that, that's up to you.
 
 [03:11:03] Art Bell:  
-That way you'd hear both points of view. David Duke and Louis Farrakhan. Now, would that make a program or what? First-time caller line, you're on the air. Hello.
+Why? That way you'd hear both points of view. David Duke and Louis Farrakhan. Now, would that make a program or what? First-time caller line, you're on the air. Hello.
 
 [03:11:14] Caller 55 (Marilyn):  
 Well, hello.

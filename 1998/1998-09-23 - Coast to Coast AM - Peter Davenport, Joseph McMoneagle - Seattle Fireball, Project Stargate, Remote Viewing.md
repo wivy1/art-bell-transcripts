@@ -1228,7 +1228,7 @@ I don't want to be misconstrued. There is an inherent danger, and I think it com
 So, you could kill yourself.
 
 [01:48:17] Joseph McMoneagle:  
-You could essentially kill yourself. Exactly. I suspect that that's not just a predominant thing within the paranormal research area, but it's probably predominant throughout life. People actually find themselves in jobs or situations that they're not comfortable in, and they become so diseased with it that they actually die.
+You could essentially kill yourself. Exactly. I suspect that that's not just a predominant thing within the paranormal research area, but it's probably predominant throughout life. People actually find themselves in jobs or situations that they're not comfortable in, and they become so diseased with it that they actually die as a result.
 
 [01:48:38] Art Bell:  
 They decide to die.

@@ -343,7 +343,13 @@ While this is tremendous PR for the work being done, I somehow imagine, Professo
 Well, yeah, I mean, you know, we pay the government to win wars; we don't pay them to lose wars. And of course, they're going to try to, you know, see if this has any military applications. During the Cold War, we now know that the United States government engaged in all sorts of shenanigans, enlisting hypnotists and psychics and mind readers and all sorts of quackery schemes to beat the Russians in sci-tech warfare. All of that came to nothing. The government basically wasted hundreds of millions of dollars chasing down every single psychic they could get their hands on to locate Soviet submarines, to locate the position of the Soviet leadership, all of which came to nothing. But now we're talking about the real thing. With the connectome, we're actually now peering into the way in which the brain operates, and we can even extract pictures out of a living brain. And one day we'll photograph a dream. One day you'll wake up in the morning, push a button, and see a videotape of the dream that you had last night.
 
 [00:44:23] Art Bell:  
-Okay, there. I'm sorry. There is something else I just heard that scientists had just confirmed the ability of some people to do what's called lucid dreaming.
+Okay, there are-
+
+[00:44:24] Michio Kaku:  
+Another thing-
+
+[00:44:25] Art Bell:  
+I'm sorry. There is something else I just heard that scientists had just confirmed the ability of some people to do what's called lucid dreaming.
 
 [00:44:35] Michio Kaku:  
 That's right. Yeah, this is very interesting. Lucid dreaming was once considered to be Buddhist nonsense and psychobabble, and there are books about how to train yourself to control your dreams while you are dreaming. But we now prove that it's actually possible. This was done at Max Planck Institute in Germany, where they took a lucid dreamer who claims to be able to control the dream. They put him on an MRI scan, and they were able to communicate with him, and he was able to control the direction of his dream as he was dreaming, and they verified that with the MRI machine. So lucid dreaming is real. You can actually learn, reading these old Buddhist texts, how to control the direction of your dream. This is not fiction anymore.

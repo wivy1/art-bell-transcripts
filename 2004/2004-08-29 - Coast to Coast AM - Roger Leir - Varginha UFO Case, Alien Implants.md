@@ -866,10 +866,10 @@ When?
 When? Yes.
 
 [01:11:44] Roger Leir:  
-The surgery that we did in November of last year was one, and then we did these RF measurements.
+The surgery that we did in November of last year was one, and then we did-
 
-[01:11:53] Art Bell:  
-When?
+[01:11:52] Art Bell:  
+These RF measurements. When?
 
 [01:11:54] Roger Leir:  
 Yeah, in this in November of last year.

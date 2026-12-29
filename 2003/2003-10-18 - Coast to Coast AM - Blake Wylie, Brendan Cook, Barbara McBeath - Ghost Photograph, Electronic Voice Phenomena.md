@@ -1214,7 +1214,19 @@ All right. Now, what I want everybody to pay attention to in this, it's my own l
 See it? Oh, now it changes. See it?
 
 [01:42:11] Art Bell:  
-Do you hear the acoustics in that, you all? Yes. Well, it's well, maybe it's wonderful. I don't know, but it's as though to achieve. I'm trying to think about this. To achieve that, it would have to be allowed. However,
+Do you hear the acoustics in that, you all?
+
+[01:42:13] Barbara McBeath:  
+Yes.
+
+[01:42:15] Art Bell:  
+As-
+
+[01:42:15] Barbara McBeath:  
+Wonderful, isn't it?
+
+[01:42:16] Art Bell:  
+Well, it's - well, maybe it's wonderful. I don't know, but it's as though to achieve. I'm trying to think about this. To achieve that, it would have to be allowed. However,
 
 [01:42:32] Barbara McBeath:  
 We didn't hear it.

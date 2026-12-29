@@ -131,10 +131,10 @@ Right.
 That's very interesting.
 
 [00:17:50] David John Oates:  
-Right. Yeah. I please go to my website and download "Popeye the Sailor Man," and you'll hear a classic example of
+Right. Yeah. I please go to my website and download "Popeye the Sailor Man," and you'll hear a classic example of, of it.
 
 [00:18:00] Art Bell:  
-And we can reach that. You folks can reach it by, I'm sure, going to my website, and we've got a link, of course, to David Oates' reverse speech website. So if you have me bookmarked, go there and jump over. Otherwise, David, your website is `www.reversespeech.com`.
+All right, and, and we can reach that. You folks can reach it by, I'm sure, going to my website, and we've got a link, of course, to David Oates' reverse speech website. So if you have me bookmarked, go there and jump over. Otherwise, David, your website is `www.reversespeech.com`.
 
 [00:18:22] David John Oates:  
 Reverse speech in one word, all lowercase.
@@ -1069,10 +1069,16 @@ We're confident once the report is out and digested by the public, that this wil
 I don't think so. That's humorous forward. Oh yeah,
 
 [01:22:38] David John Oates:  
-And when he says it, we're confident once the report is out on those words. He says, and it's not true. It's not a particularly clear reversal. There's a tonal glitch on the not, but because it's significant, and I want to play it. It's not true. Can you hear that one? Okay. It's
+And when he says it, we're confident once the report is out on those words. He says, and it's not true. It's not a particularly clear reversal. There's a tonal glitch on the not, but because it's significant, and I want to play it. It's not true. Can you hear that one okay?
 
-[01:22:53] Art Bell:  
-Well. What I heard is it's not true.
+[01:22:54] Art Bell:  
+It's-
+
+[01:22:54] David John Oates:  
+Well-
+
+[01:22:54] Art Bell:  
+Well, what I heard is it's not true.
 
 [01:22:56] David John Oates:  
 Yeah, that's what it says.

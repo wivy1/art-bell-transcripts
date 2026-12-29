@@ -1409,13 +1409,25 @@ Yeah. It is. And the second day?
 Second day is $149.
 
 [01:46:27] Art Bell:  
-All right. So that's March 27th and- And you come away from that with a crude or at least some ability to remote view. Is that? Oh, you bet, huh?
+All right. So that's March 27th and- And you come away from that with a crude or at least some ability to remote view. Is that-
+
+[01:46:35] Edward A. Dames:  
+You bet. You bet.
+
+[01:46:36] Art Bell:  
+Oh, you bet, huh?
 
 [01:46:37] Edward A. Dames:  
 Yeah. The thing that I looked at on break was-
 
 [01:46:41] Art Bell:  
-Well, hold on. Yeah. Okay. Now you can hold on because we're at a break point here. Did I do that intentionally? Well, sort of. That's called the hook. Want to know what that thing is in the Martian sky? Well, you'll just have to hold on. From the high desert in the middle of the night, I'm Art Bell, and this is Coast to Coast AM. Nothing else in the airways even remotely like it.
+Well, hold on.
+
+[01:46:42] Edward A. Dames:  
+Yeah, okay.
+
+[01:46:42] Art Bell:  
+Now, now, now you can hold on because we're at a break point here. Did I do that intentionally? Well, sort of. That's called the hook. Want to know what that thing is in the Martian sky? Well, you'll just have to hold on. From the high desert in the middle of the night, I'm Art Bell, and this is Coast to Coast AM. Nothing else in the airways even remotely like it.
 
 [01:48:39] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

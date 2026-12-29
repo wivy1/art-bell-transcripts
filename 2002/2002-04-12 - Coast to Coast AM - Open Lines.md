@@ -2012,7 +2012,7 @@ All right. Well, I.
 Outstandingly distinct.
 
 [01:33:41] Art Bell:  
-Yep, I've got it. All right. Well, I really appreciate the call. There's another law enforcement officer with a very distinct story. Now, I don't know. What do you say about that? Sounded rational to me for sure. But that doesn't sound like a rational story, does it? Now, it does sound rational that he reported a bear. That's some story. I don't want to see anything like that ever. I don't like glowing red eyes. I never have. It's been, and everybody has their thing, right? For some, it's spiders and whatever all that scare people. For me, it's glowing red eyes. Uh huh. And that's probably exactly what I'll find. I'll pass over on the other side, and he'll be these eyes. Wildcard line, you're on the air. Hello.
+Yep, I've got it. All right. Well, I really appreciate the call. There's another law enforcement officer with a very distinct story. Now, I don't know. What do you say about that? Sounded rational to me for sure. But that doesn't sound like a rational story, does it? Now, it does sound rational that he reported a bear. That's some story. I don't want to see anything like that ever. I don't like glowing red eyes. I never have. It's been, and everybody has their thing, right? For some, it's spiders and whatever all that scare people. For me, it's glowing red eyes. Uh-uh. And that's probably exactly what I'll find. I'll pass over on the other side, and he'll be these eyes. Wildcard line, you're on the air. Hello.
 
 [01:34:28] Caller 16 (John):  
 Hello. My name is John. Hey, Art, how are you doing?

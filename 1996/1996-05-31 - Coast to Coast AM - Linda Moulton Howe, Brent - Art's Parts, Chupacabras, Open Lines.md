@@ -2325,7 +2325,13 @@ Art, this made me really angry to hear them talking about a fellow that called i
 Why did it make you angry? That that is an accurate report.
 
 [02:58:55] Caller 36 (Mike):  
-Well, it may very well be, and it may very well be substantially correct. But you know, if you just think about it a little bit, allegedly ozone take, or excuse me, allegedly the CFCs, hydrochlorofluorocarbons, take 20 years to reach the upper stratosphere and also the ozone, allegedly. not been reducing our use of them for that long a period. You know, for that long a period of time. So, hypothetically, the stuff that we supposedly purged into the atmosphere 20 years ago or 15 years ago isn't even up there yet. If you see where I'm coming from.
+Well, it may very well be, and it may very well be substantially correct. But you know, if you just think about it a little bit, allegedly ozone take, or excuse me, allegedly the CFCs, hydrochlorofluorocarbons, take 20 years to reach the upper stratosphere and also the ozone, allegedly.
+
+[02:59:14] Art Bell:  
+Mm-hmm.
+
+[02:59:15] Caller 36 (Mike):  
+Well, supposedly we have not been reducing our use of them for that long a period. You know, for that long a period of time. So, hypothetically, the stuff that we supposedly purged into the atmosphere 20 years ago or 15 years ago isn't even up there yet. If you see where I'm coming from.
 
 [02:59:34] Art Bell:  
 I do, and I believe that is correct. But they have projected that that soon we will, or that we have either now or will soon have reached a peak, and that they understand how much continuing CFC rise there will be, and they're seeing some regeneration of ozone at the moment at those levels. So I mean it's a positive report. I wouldn't get angry about it.

@@ -472,10 +472,10 @@ It would. It would be as secure as anything we know how to make, because I mean,
 Now you're talking directly to the minds at NSA, and if they wouldn't pony up some money for this, then they're just not paying attention, Dean.
 
 [01:09:10] Dean Radin:  
-Well, the Global Consciousness Project is probably related to entanglement because I think it's an important element of this. But we have spoken to people in the government who are interested in the predictive capability, but so far all of the munding, the funding has been from private individuals who are simply interested in the project. Yes, but if
+Well, the Global Consciousness Project is probably related to entanglement because I think it's an important element of this. But we have spoken to people in the government who are interested in the predictive capability, but so far all of the munding, the funding has been from private individuals who are simply interested in the project. So we-
 
-[01:09:32] Art Bell:  
-You're talking about a form of communication that, for example, has no key, nor does it require a key, you're talking about something that would be beyond mildly interesting to organizations like the NSA and the NRO and all the rest of them,
+[01:09:31] Art Bell:  
+Yes, but if you're talking about a form of communication that, for example, has no key, nor does it require a key, you're talking about something that would be beyond mildly interesting to organizations like the NSA and the NRO and all the rest of them,
 
 [01:09:48] Dean Radin:  
 But that level of research is getting an enormous amount of funding. That's getting government funding and industry funding. That's major and mainstream. What we're talking about is taking these ideas and pushing it a little bit to see what role does it play with consciousness, and that's when we start stepping on controversial ground.

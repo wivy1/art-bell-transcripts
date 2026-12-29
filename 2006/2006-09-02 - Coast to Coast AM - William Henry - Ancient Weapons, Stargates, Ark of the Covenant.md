@@ -226,7 +226,13 @@ Hello, this is Charlie from Pennsylvania. Have you read David Rockefeller's memo
 I have not.
 
 [00:30:31] Caller 3 (Charlie):  
-Well, on page 405, he is quoted saying, "Some even believe we are part of a secret cabal working against the best interests of the United States, characterizing my family and me as internationalists, and conspiring with others around the world to be able to integrate."
+Well, on page 405, he is quoted saying, "Some even believe we are part of a secret cabal working against the best interests of the United States,
+
+[00:30:46] Art Bell:  
+Oh, that's for sure.
+
+[00:30:46] Caller 3 (Charlie):  
+characterizing my family and me as internationalists, and conspiring with others around the world to be able to integrate."
 
 [00:30:53] Art Bell:  
 That's absolutely correct, sir. I mean, a lot of people believe that of the Rockefellers and others. One world, if you will.

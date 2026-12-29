@@ -4097,7 +4097,13 @@ Oh, let's talk about her. What about her? She is sort of the `www.sekurity.org` 
 How do you spell security?
 
 [03:43:55] Disorder:  
-S-E-K-U-R-I-T-Y. Sekurity with shame. Okay, all right. Yes.
+S-E-K-U-R-I-T-Y. Sekurity with shame.
+
+[03:44:00] Pete Shipley:  
+Okay, Art.
+
+[03:44:01] Art Bell:  
+Yes.
 
 [03:44:02] Pete Shipley:  
 Not start to cut this whole thing. Cut this whole thing off and explain what's going on here. There are people who will call in or people who will say that oh, being a car mechanic or being a hacker is trivial because well, if you think about it, any idiot can be a mechanic because, well, once the car was invented, it's easy to follow in other people's footsteps.

@@ -1429,16 +1429,16 @@ I have no other alternatives available,
 You're terminally ill,
 
 [01:37:40] Ralph Merkle:  
-And I would prefer to start the procedure a little bit before, a-
+And I would prefer to start the procedure a little bit before.
 
 [01:37:43] Art Bell:  
-Little early, right?
+A little early.
 
 [01:37:45] Ralph Merkle:  
-Exactly, because obviously, if you start early, then that makes things a whole lot easier and improves the your chance of the whole process.
+Right. Exactly, because obviously, if you start early, then that makes things a whole lot easier and improves the quality of the whole process.
 
-[01:37:53] Art Bell:  
-That's right. In other words, your brain doesn't go through oxygen deprivation as people scramble around, and you've got a much better chance if it all works
+[01:37:52] Art Bell:  
+Your chances. That's right. In other words, your brain doesn't go through oxygen deprivation as people scramble around, and you've got a much better chance if it all works
 
 [01:38:03] Ralph Merkle:  
 Precisely.

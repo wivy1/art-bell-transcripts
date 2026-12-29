@@ -818,7 +818,13 @@ You know, I've got a theory, Art, about liberal versus conservative. Conservativ
 Well, do you equate liberals with Democrats generally, and conservatives with Republicans generally?
 
 [01:13:28] Steve Shenk:  
-I would like to, Art. The only problem is that right now, I think we've got a bunch of Republicrats that are very strongly toward the liberal, socialist, big government versus small people, and I like big people versus small government.
+I would like to, Art. The only problem is that right now, I think we've got a bunch of Republicrats-
+
+[01:13:37] Art Bell:  
+So do I.
+
+[01:13:38] Steve Shenk:  
+That are very strongly toward the liberal, socialist, big government versus small people, and I like big people versus small government.
 
 [01:13:46] Art Bell:  
 I think there is virtually no difference in the way they govern. They talk the talk around election time, but there's no difference once they get into office. They govern the same way. But-

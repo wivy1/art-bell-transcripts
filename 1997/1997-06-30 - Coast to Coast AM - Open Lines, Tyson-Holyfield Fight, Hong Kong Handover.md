@@ -383,10 +383,22 @@ Yes.
 Yeah, I'm a retired aerospace design engineer, and I worked on maybe a dozen or more major programs: space probes, Venus, Mars landers, shuttle proposals, and advanced aircraft. And so have a lot of my friends, and we've worked for many major companies. And once in a while, we get together and compare notes. And what bothers me, the listening to this UFO stuff for maybe a year or more on your show, what bothers me, no aerospace design engineers that worked on programs have been talking. Just about everybody else has been talking, and it just sort of got me bugged to where I got a call.
 
 [00:33:25] Art Bell:  
-Well, you're retired now, so why don't you spill? Right. So why don't you spill the beans? And the Cold War is supposedly over, and a lot of the secrecy was due to the Cold War.
+Well, you're retired now, so why don't you spill-
 
-[00:33:38] Caller 5:  
-But some of my friends, when we compared notes and got talking, a lot of the things that have been questioned, people have been not sure of or wondering about. We've talked it over for years, and one of the things one of my friends was involved in development of secret craft. I guess you'd call spacecraft that were tested in the Nevada Test Range, Area 51. I don't know for sure. He wouldn't talk about the exact area, but he said that they had developed three configurations, and these are the things that are silent. They got a lot of lights on them, and they've been observed by including me. Yeah, in Nevada, and he also informed me recently that there were so darn many people with cameras and sneaking around some of these sites that they moved the whole thing down to Arizona.
+[00:33:27] Caller 5:  
+Yeah. And right.
+
+[00:33:28] Art Bell:  
+So why don't you spill the beans?
+
+[00:33:30] Caller 5:  
+And the Cold War is supposedly over,
+
+[00:33:33] Art Bell:  
+Mm-hmm.
+
+[00:33:33] Caller 5:  
+And a lot of the secrecy was due to the Cold War. But some of my friends, when we compared notes and got talking, a lot of the things that have been questioned, people have been not sure of or wondering about. We've talked it over for years, and one of the things one of my friends was involved in development of secret craft. I guess you'd call spacecraft that were tested in the Nevada Test Range, Area 51. I don't know for sure. He wouldn't talk about the exact area, but he said that they had developed three configurations, and these are the things that are silent. They got a lot of lights on them, and they've been observed by including me. Yeah, in Nevada, and he also informed me recently that there were so darn many people with cameras and sneaking around some of these sites that they moved the whole thing down to Arizona.
 
 [00:34:49] Art Bell:  
 I heard it went to Utah. Well, frankly, I think it's still right where it always was.

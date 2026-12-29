@@ -750,11 +750,30 @@ I have no idea what the latency of it, what what its capacity is for maintaining
 If all right, then let me try this little scenario on you. Since we apparently. this Marburg can be caught through aerosolized a device. If it were, if a little airplane flew over Chicago and sprayed Marburg, what are the likely results?
 
 [01:16:00] Ronald Klatz:  
-Oh, catastrophic! If this material can be spread by droplet, and I believe, you know, the chances are good that it can. If it was to be spread efficiently through aerosolization from a crop dusting plane or a spraying device,
+Oh, catastrophic! If this material can be spread by droplet, and I believe, you know, the chances are good that it can. If it was to be spread efficiently
+
+[01:16:15] Art Bell:  
+Yes.
+
+[01:16:15] Ronald Klatz:  
+Through aerosolization, you know, from a
+
+[01:16:18] Art Bell:  
+Yes.
+
+[01:16:18] Ronald Klatz:  
+You know, a crop dusting plane or a
+
+[01:16:20] Art Bell:  
+Precisely.
+
+[01:16:20] Ronald Klatz:  
+Some kind of spraying device,
 
 [01:16:22] Art Bell:  
-Exactly,
+Exactly.
 
+[01:16:22] Ronald Klatz:  
 You could potentially infect hundreds of thousands of people in the space of a day.
 
 [01:16:35] Art Bell:  

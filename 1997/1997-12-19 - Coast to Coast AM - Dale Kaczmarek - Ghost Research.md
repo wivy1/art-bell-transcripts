@@ -92,10 +92,16 @@ As of anybody's thoughts. That's you know one theory of what it could be. The ot
 You heard the context in which the moment that it was taken is actually time-stamped on there, thankfully. And we were talking about this end sequence with this gal I had interviewed, Harlot, the Satanist. And I wonder if so. That leads me to wonder two things. I'm so in the dark about all this. In other words, did this come from my mind because of the subject material being discussed, or did this come from perhaps Harlot? For all I know, or somebody capable of projecting this sort of thing. I don't know. I'm so lost, Dale. I'm so lost.
 
 [00:28:22] Dale Kaczmarek:  
-It could be either or. It's I'm basically kind of grasping at straws right now. Just having a few hours actually to look at this photograph, but it is very strange. I haven't seen actually seen the comparison photographs, but I've seen other you know other photographs generated you know through your website. Tens of thousands.
+It could be either or. It's I'm basically kind of grasping at straws right now. Just having a few hours actually to look at this photograph, but it is very strange. I haven't seen actually seen the comparison photographs, but I've seen other you know other photographs generated you know through your website.
 
-[00:28:44] Art Bell:  
-Yeah. Mm-hmm. From the same camera, same angle, same lighting, nothing changed, nothing. And the only thing that I thought earlier in the day, well, did my watch reflect on it? But you'll see my watch there, and if the watch was reflecting, there would be a flash from that in the lens itself.
+[00:28:41] Art Bell:  
+Tens of thousands.
+
+[00:28:44] Dale Kaczmarek:  
+Yeah. Mm-hmm.
+
+[00:28:45] Art Bell:  
+From the same camera, same angle, same lighting, nothing changed, nothing. And the only thing that I thought earlier in the day, well, did my watch reflect on it? But you'll see my watch there, and if the watch was reflecting, there would be a flash from that in the lens itself.
 
 [00:29:04] Dale Kaczmarek:  
 Correct.

@@ -698,10 +698,10 @@ And filming them with various different from various different angles with diffe
 Sure.
 
 [01:33:49] David Jacobs:  
-And there's ethical problems here. There's
+And there's ethical problems here. There's not ethical problems.
 
 [01:33:52] Art Bell:  
-Of course, I know that. I know.
+Of course, of course. I know that. I know.
 
 [01:33:55] David Jacobs:  
 The main thing is.

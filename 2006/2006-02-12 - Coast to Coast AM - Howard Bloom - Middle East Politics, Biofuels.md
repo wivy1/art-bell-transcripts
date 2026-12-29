@@ -1738,7 +1738,7 @@ Flex-fuel vehicles.
 Kim from where? Okada, USA, whatever that is, says biofuel and a horsepower increase is just false. It actually is about 2% less power. Now you can absolutely refute that.
 
 [01:53:26] Howard Bloom:  
-According to all of the research that I've done, not only is it a 20% horsepower increase, but I think what he's referring to is this: it takes more. If you fill your tank with gasoline,
+According to all of the research that I've done, not only is it a 20% horsepower increase, but I think what she's referring to is this: it takes more. If you fill your tank with gasoline,
 
 [01:53:40] Art Bell:  
 Yes.

@@ -2303,7 +2303,13 @@ But I'll do the. I want to do the funny one first because it. Maybe it'll make m
 Oh yes.
 
 [03:25:50] Caller 16:  
-And we were discussing all kinds of different kinds of things, like you do with Whitley, you know. Mm-hmm. Started with alien abduction type stuff, and then we went on to other things.
+And we were discussing all kinds of different kinds of things, like you do with Whitley, you know.
+
+[03:25:55] Art Bell:  
+Mm-hmm.
+
+[03:25:57] Caller 16:  
+Started with alien abduction type stuff, and then we went on to other things.
 
 [03:26:02] Art Bell:  
 Whitley knows a lot about that.

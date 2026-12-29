@@ -766,8 +766,8 @@ You are the highest-ranking military defector from an intelligence organization 
 [00:56:47] Stanislav Lunev:  
 In 1992, after about 4 years of staying in Washington D.C.
 
-[00:56:57] Art Bell:  
-Was that during the Cold War a great danger for the Soviet Union that people like yourself sent to America begin to turn native? Was that a big danger? Did that happen many others who were able to come to the West?
+[00:56:55] Art Bell:  
+Is that- has that been- was that during the Cold War a great danger for the Soviet Union that people like yourself sent to America begin to turn native? Was that a big danger? Did that happen many others who were able to come to the West?
 
 [00:57:18] Stanislav Lunev:  
 Yes, yes, it was really danger because my information really was valued and dangerous for former Soviet Union or for Russian Federation.

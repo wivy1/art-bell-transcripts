@@ -557,7 +557,13 @@ Yes, it was always telepathic. They never spoke.
 Okay, can you give me a couple of examples of questions and answers you got?
 
 [01:09:05] Jim Sparks:  
-Well, who are you? Uh huh. Who are you? And I asked that and screamed that and yelled that for months and months and months and months. And I, they would they would take these symbols of these letters, and then I would, they had a cursive way of doing it, and then I was starting to put together like a way to communicate with them through the symbols, and that's what they wanted me to do. Instead of the telepathic stuff, they wanted me to sketch and think the symbols to talk to them, and then that's how they would talk back to me with the symbols. You see what I'm saying?
+Well, who are you?
+
+[01:09:09] Art Bell:  
+Uh-huh.
+
+[01:09:10] Jim Sparks:  
+Who are you? And I asked that and screamed that and yelled that for months and months and months and months. And I, they would they would take these symbols of these letters, and then I would, they had a cursive way of doing it, and then I was starting to put together like a way to communicate with them through the symbols, and that's what they wanted me to do. Instead of the telepathic stuff, they wanted me to sketch and think the symbols to talk to them, and then that's how they would talk back to me with the symbols. You see what I'm saying?
 
 [01:09:43] Art Bell:  
 Sure.

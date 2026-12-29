@@ -129,10 +129,10 @@ All right, this is just an opinion question, so I think you can probably answer 
 I think that there was news that we have aimed our nuclear weapons at the ocean, and the Soviets. Now the Russians have aimed what they have at the ocean, and all this danger of a worldwide mess is done. In your opinion, is that true?
 
 [00:18:18] Andrew Karam:  
-Yeah, that's a
+Yeah, that's a tough one.
 
 [00:18:21] Art Bell:  
-Hard question.
+Yeah, it's a hard question.
 
 [00:18:22] Andrew Karam:  
 Yeah, no, I mean that one. First, things are not on the hair trigger that they were, but there's still a trigger there, and we could still end up. I think we're probably less likely to end up with an accidental nuclear war than we were in the past, but there's still the chance that something could happen. That you know, whether I want to say. Well, and let me back up a little bit. I think that the chance of a nuclear exchange between us and the Soviets or us and the Chinese is much less than it was in the past. Still a possibility, but much less. I think that the possibility of a nuclear war is still quite possible, but it would probably be between India and Pakistan or something like that. And I think that the possibility of a nuclear detonation, you know, whether a terrorist attack or again India, Pakistan, North Korea or whatever, I think that there's still a chance of that. But the civilization-ending all-out nuclear war that we used to think about, you know, back when I was a kid, and now from the sounds of it, probably when you were a kid too.

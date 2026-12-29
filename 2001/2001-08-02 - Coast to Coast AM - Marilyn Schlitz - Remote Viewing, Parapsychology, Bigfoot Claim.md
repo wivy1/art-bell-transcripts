@@ -362,13 +362,13 @@ I know it's not human. You know.
 Who would you normally report this to?
 
 [00:09:00] Caller 1 (Rob):  
-The state police in Ironwood.
+To the state police in Ironwood.
 
 [00:09:02] Art Bell:  
-If you hit a deer, you would do that.
+If you hit a deer, you would do that?
 
 [00:09:04] Caller 1 (Rob):  
-Yeah, you got a call right away.
+Yeah, you gotta call right away.
 
 [00:09:07] Art Bell:  
 And so you didn't call.

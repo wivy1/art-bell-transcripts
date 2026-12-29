@@ -703,7 +703,7 @@ We are very passionate about paranormal and this stuff. So, yes, I guess that's 
 Yes.
 
 [01:57:44] Caller 9 (Marian):  
-Along the history since ancient times, there's been lots of invasions which have formed new nations. What we are today is a result of countless invasions along the history. So-
+Along the history since ancient times, there's been lots of invasions which have formed new nations. What we are today is a result of countless invasions along the history. So, I don't know, maybe this-
 
 [01:57:59] Art Bell:  
 But Marian, it depends on their intentions. If their intentions are good, well, maybe. I still don't like losing control of my own mind, but maybe I admit we're a mess. You're suggesting their intentions are good.

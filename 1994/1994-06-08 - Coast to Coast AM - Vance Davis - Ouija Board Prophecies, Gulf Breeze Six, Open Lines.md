@@ -3269,7 +3269,7 @@ On the wild card line, you're on the air. Hello.
 That's Charlie, liberal in California.
 
 [02:11:37] Art Bell:  
-Totally ridiculous. Yes.
+Speaking of totally ridiculous. Yes.
 
 [02:11:39] Caller 25 (Charlie Liberal):  
 It's been a disgusting, despicable night all around. I have to say, first of all, for the you know, I really feel sorry for those Bible thumpers who continuously think that there's going to be some apocalypse and God is coming back. It's kind of like a guy waiting for a bus that you know is never going to come. You know, and I don't know why they can't get it through their thick.

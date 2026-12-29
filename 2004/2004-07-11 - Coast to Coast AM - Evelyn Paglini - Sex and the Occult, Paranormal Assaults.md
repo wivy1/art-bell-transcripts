@@ -1515,7 +1515,7 @@ Yes. Unless they run in a group or society that are, let's say, practitioners am
 Yes.
 
 [01:51:59] Evelyn Paglini:  
-Then they could single out an individual. But most of the people that I'm hearing from, no, Art. Uh-huh. It is if it is a woman, it is usually an incubus, and if it is a man, it is a succubus. And these are beings; these are demons, and what they are after is, like I said, the life force energy, and they need the sexual energy and the release of it to get it, and it turns very violent and incessant.
+Then they could single out an individual. But most of the people that I'm hearing from, no, Art. Uh-uh. It is if it is a woman, it is usually an incubus, and if it is a man, it is a succubus. And these are beings; these are demons, and what they are after is, like I said, the life force energy, and they need the sexual energy and the release of it to get it, and it turns very violent and incessant.
 
 [01:52:29] Art Bell:  
 Incessant, yeah.

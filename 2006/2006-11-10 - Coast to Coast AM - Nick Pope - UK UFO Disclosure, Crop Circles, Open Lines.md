@@ -64,7 +64,7 @@ And I went, and I pulled the metal grating shut to take a look, and I stood ther
 Oh my God!
 
 [00:27:29] Caller 1 (Brian):  
-And I heard the sound of the latch. I immediately dropped to my knees, and there was no one out there. There was no sound of footsteps. There was nothing. So I'm staying there. Now, this is also on Easter weekend, Art, and Easter weekend, Poland being a very Catholic country, the whole place shuts down.
+And I heard the sound of the latch. I immediately dropped to my knees, and there was no one out there. There was no sound of footsteps. There was nothing. So I'm staying there. Now, this is also on Easter weekend, Art, and Easter weekend, Poland being a very Catholic country, the whole place shuts down. Restaurants-
 
 [00:27:49] Art Bell:  
 So I'm sure you thought that's it. I'm here.

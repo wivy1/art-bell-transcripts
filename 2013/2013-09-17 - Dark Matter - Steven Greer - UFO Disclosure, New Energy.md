@@ -200,10 +200,10 @@ Okay, but there was- was there not an instance in which UFOs hovered above a ICB
 Oh yeah,
 
 [00:52:05] Art Bell:  
-And actually began a countdown, started a countdown here in the U.S. and then I believe shut one down in the USSR at that time. And if that's not a threat, well,
+And actually began a countdown, started a countdown here in the U.S. and then I believe shut one down in the USSR at that time. And if that's not a threat-
 
 [00:52:18] Steven Greer:  
-No. Actually, what happened is that they took 16, at least 16 intercontinental ballistic missiles at Minot, North Dakota, offline and rendered them non-launchable. Now the same thing was happening in the old Soviet Union, and the men we have several of these men who were at the facility in Minot, North Dakota, when this happened.
+Well, no. Actually, what happened is that they took 16, at least 16 intercontinental ballistic missiles at Minot, North Dakota, offline and rendered them non-launchable. Now the same thing was happening in the old Soviet Union, and the men we have several of these men who were at the facility in Minot, North Dakota, when this happened.
 
 [00:52:42] Art Bell:  
 Do you know? Do you know where I heard that, Doctor? It was on years ago, 20/20.

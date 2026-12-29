@@ -134,16 +134,16 @@ Okay. Well, the first one I'll play is my daughter at 10 months of age. She's in
 Right. Total baby gibberish.
 
 [00:14:54] David John Oates:  
-Absolutely. We run it backwards, and we hear three clear words. There is also faint word as well. The three clear words are David, which is obviously my name, followed by help me. And if you listen very hard, there's a very quick please just before the help me. So it's actually David, please help me. But the clear words are David, help me. And here it is. I will, forever tell you.
+Absolutely. We run it backwards, and we hear three clear words. There is also faint word as well. The three clear words are David, which is obviously my name, followed by help me. And if you listen very hard, there's a very quick please just before the help me. So it's actually David, please help me. But the clear words are David, help me. And here it is.
 
-[00:15:25] Art Bell:  
-She is saying David, help me, David.
+[00:15:21] David John Oates:  
+I mean, just-
 
-[00:15:29] Art Bell:  
-Oh, okay.
+[00:15:22] Art Bell:  
+I will, I will forever tell you she is saying David, help me, David.
 
-[00:15:30] David John Oates:  
-Well, let's run that again one more time.
+[00:15:29] David John Oates:  
+Oh, okay. Well, let's run that again one more time.
 
 [00:15:31] Art Bell:  
 Yeah, and listen to the ethereal sound here, folks. It's sort of as though it's coming from the ether, which I believe it is.

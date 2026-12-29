@@ -260,10 +260,16 @@ Six?
 Huh. And it's nineteen point five. But it's $25 at the door. So if you order through the eight hundred number, it's nineteen point five.
 
 [00:30:44] Art Bell:  
-You mean? Of course, $19.50.
+You mean-
 
-[00:30:49] Richard C. Hoagland:  
-Now, David Oates will be with me. David has, of course, been working furiously on the rest of our mysterious friend Kent, and we have a couple of surprises. And, Art, you know one of those cute little things that we discovered about Kent that we haven't told anybody on the air.
+[00:30:46] Richard C. Hoagland:  
+Of course.
+
+[00:30:47] Art Bell:  
+Nineteen dollars and-
+
+[00:30:48] Richard C. Hoagland:  
+And fifty cents. Now, David Oates will be with me. David has, of course, been working furiously on the rest of our mysterious friend Kent, and we have a couple of surprises. And, Art, you know one of those cute little things that we discovered about Kent that we haven't told anybody on the air.
 
 [00:31:02] Art Bell:  
 Yeah.
@@ -1010,7 +1016,19 @@ Also in this region, near this particular feature, this tetrahedron, are robots 
 Oh smokes! Yes, okay.
 
 [01:45:27] Edward A. Dames:  
-And in the last two years, these robots have been well. Let's call it shaking and baking these little spheres and waking up and bringing to life whatever is in them. And I'm going to leave it right there because we don't understand the rest. It's totally beyond you know there are many things in the universe out there. And we're only alive for a short period of time, and you know God only knows literally what's out there. So, I that's the raw data. It's the first time we've ever reported it publicly, and I don't know what you want to do with it, but I'm not going to do anything with it. Let the archaeologists on the first mission, if they make it, go under there and find out what's going on, or these things may arrive at our doorstep.
+And in the last two years, these robots have been well. Let's call it shaking and baking these little spheres and waking up and bringing to life whatever is in them. And I'm going to leave it right there because-
+
+[01:45:41] Art Bell:  
+Oh, great.
+
+[01:45:41] Edward A. Dames:  
+We don't understand the rest.
+
+[01:45:43] Art Bell:  
+Oh, my God.
+
+[01:45:43] Edward A. Dames:  
+It's totally beyond our ken, Art. And you know there are many things in the universe out there. And we're only alive for a short period of time, and you know God only knows literally what's out there. So, I that's the raw data. It's the first time we've ever reported it publicly, and I don't know what you want to do with it, but I'm not going to do anything with it. Let the archaeologists on the first mission, if they make it, go under there and find out what's going on, or these things may arrive at our doorstep.
 
 [01:46:16] Art Bell:  
 Would you think that a manned mission to Mars would be at this point with what we know, what we've seen, and or based on what you've said, be justified?
@@ -1094,7 +1112,7 @@ It had better bandwidth and better, better camera angles, those kind of things. 
 Really.
 
 [01:53:53] Edward A. Dames:  
-Which implies that an intent that whatever is out there knew what it was doing and changed its reflectivity so that we could see it. And somebody's messing with us.
+Which implies that an intent that whatever is out there knew, knew that exactly what it was doing and changed its reflectivity so that we could see it. And somebody's messing with us.
 
 [01:54:09] Art Bell:  
 In other words, somebody wants us to see them.
@@ -1415,7 +1433,7 @@ Oh. Hi. This is Cliff in Chicago.
 Yes. Hi, Cliff.
 
 [02:21:34] Caller 1 (Cliff):  
-So I've been sort of a spontaneous remote viewer. I wasn't trained or anything, you know, for some time. And while some years ago, I was made aware of orbit of Mars. This is not one of the moons. This is something else, something artificial. And this thing, whatever it is, sees everything that comes and goes in the area in the vicinity of the planet. And it was through that that I was made aware of some of the of our space shots. You know when they were by when they were sent was it to Mars? I predicted you know the exact date that they would show there. And it was through this thing. I don't know how whatever it is. Circling
+So I've been sort of a spontaneous remote viewer. I wasn't trained or anything, you know, for some time. And while some years ago, I was made aware of a large object in the orbit of Mars. This is not one of the moons. This is something else, something artificial. And this thing, whatever it is, sees everything that comes and goes in the area in the vicinity of the planet. And it was through that that I was made aware of some of the of our space shots. You know when they were by when they were sent was it to Mars? I predicted you know the exact date that they would show there. And it was through this thing. I don't know how whatever it is. Circling
 
 [02:22:27] Art Bell:  
 Ed, then let us ask you about spontaneous remote viewers. Whenever we do a show like this, there are people who call up and say, "I'm a spontaneous remote viewer." Can that really be? Can they really accurately, without the protocols and the disciplines, understand and interpret properly what they're seeing?

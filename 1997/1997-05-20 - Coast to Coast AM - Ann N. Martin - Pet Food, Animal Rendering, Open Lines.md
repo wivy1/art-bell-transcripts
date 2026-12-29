@@ -3301,7 +3301,13 @@ well, I let your conscience be your guide. I don't know what to tell you.
 I give it to the neighbors' dogs. They killed my cat.
 
 [03:15:50] Art Bell:  
-Ah, they killed your cat, huh? Yeah. Well, horrible as that is, dogs killing cats is not what we're talking about.
+Ah, they killed your cat, huh?
+
+[03:15:56] Caller 38 (Don):  
+Yeah.
+
+[03:15:58] Art Bell:  
+Well, horrible as that is, dogs killing cats is not what we're talking about.
 
 [03:16:03] Caller 38 (Don):  
 Yeah, I know. Well, you know, I looked at labels on several different brands of dog food. I got out some old bags and looked at them, and they all right before it says bone meal or meat byproducts, it always says ‘beef and’—

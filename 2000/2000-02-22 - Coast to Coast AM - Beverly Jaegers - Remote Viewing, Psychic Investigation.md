@@ -889,7 +889,13 @@ Yes, sir.
 But I mean, in some ways, it's a blessing. But in some ways, I'll bet it's a burden too.
 
 [00:49:04] Beverly Jaegers:  
-You have to learn to shut it off when you're not using it. Mm-hmm. It's like your radio. When you're done with your show, you shut it off and you go do the yum.
+You have to learn to shut it off when you're not using it.
+
+[00:49:06] Art Bell:  
+Mm-hmm.
+
+[00:49:07] Beverly Jaegers:  
+It's like your radio. When you're done with your show, you shut it off and you go do the yum.
 
 [00:49:11] Art Bell:  
 I've never been good at shutting things off. That's why I did not stay a dispatcher in Monterey County, because I kept taking it home with me. I couldn't stop thinking about it. If it, you know, if somebody was killed, no matter how good a job you do in getting the response there and the rest of it, it weighs so heavily on you, and you sit and you dissect whether you did the right thing, whether if you'd done something else you could have saved somebody's life. Too much responsibility, way too much responsibility, Beverly. That's how I reacted to it.

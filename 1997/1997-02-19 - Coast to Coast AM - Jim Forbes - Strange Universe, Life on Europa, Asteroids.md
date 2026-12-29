@@ -1617,13 +1617,19 @@ Okay.
 Well, now I was wondering. My question is: Is this a first encounter?
 
 [01:49:17] Art Bell:  
-Oh, I see. Is it a close encounter of the first? Right.
+Oh, I see. Is it a close encounter of the first? I think-
 
 [01:49:20] Caller 14 (Sam Spy):  
-It reminded me.
+Right. It reminded me.
 
 [01:49:21] Art Bell:  
-All right, hold on, ma'am. Hold on. Hold on. Okay. I think that would be the first kind, isn't it, Jim?
+All right, hold on, ma'am. Hold on. Hold on.
+
+[01:49:23] Caller 14 (Sam Spy):  
+Okay.
+
+[01:49:23] Art Bell:  
+I think that would be the first kind, isn't it, Jim?
 
 [01:49:27] Jim Forbes:  
 I believe so. And I have a question.

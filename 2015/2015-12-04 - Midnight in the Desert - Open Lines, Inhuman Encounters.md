@@ -2212,10 +2212,16 @@ Right.
 I had been by the ocean that evening. Decided I was going to go home. Stay at the nicest hotel there in Trivandrum called the Mascot Hotel. So I fall asleep with the lights on around 12:30 a.m. and approximately 2 in the morning, I wake up like someone had shoved me. And I thought, well, I just woke myself up. I kicked in my sleep, but I noticed I'd left the lights on and the television. So I sit up in bed and I reach over to turn the lamp off, and there starts to be this brownout. And India electricity sometimes is inconsistent.
 
 [01:59:23] Art Bell:  
-I understand.
+I understand. Yes.
 
 [01:59:24] Caller 18 (Larry):  
-Yes. But when I reach for the light, it didn't feel like the light was just dimming. It felt like the light was getting sucked out of the room, and I suddenly became aware of this presence above me and just to the right. And I looked up, and imagine if you're in a swimming pool wearing a snorkel mask where everything's crystal clear, and someone were to pour a 5-gallon bucket of India ink down on top of you, this dark cloud comes down, and out of this cloud, two cloud like tendrils drop out, and they seemed to touch my tongue. And at the moment they made contact, I was unable to move. And the closest thing I can describe this as is when I was a kid, I was five years old, and I stuck a key and into an electrical outlet, and that electric charge where you can't move for a moment. That's what it felt like.
+I've experienced that before.
+
+[01:59:25] Art Bell:  
+Mm-hmm.
+
+[01:59:27] Caller 18 (Larry):  
+But when I reached for the light, it didn't feel like the light was just dimming. It felt like the light was getting sucked out of the room, and I suddenly became aware of this presence above me and just to the right. And I looked up, and imagine if you're in a swimming pool wearing a snorkel mask where everything's crystal clear, and someone were to pour a 5-gallon bucket of India ink down on top of you, this dark cloud comes down, and out of this cloud, two cloud like tendrils drop out, and they seemed to touch my tongue. And at the moment they made contact, I was unable to move. And the closest thing I can describe this as is when I was a kid, I was five years old, and I stuck a key and into an electrical outlet, and that electric charge where you can't move for a moment. That's what it felt like.
 
 [02:00:17] Art Bell:  
 Right. Wow.

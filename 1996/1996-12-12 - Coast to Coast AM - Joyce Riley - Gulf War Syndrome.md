@@ -687,10 +687,10 @@ Well, they have to go to a private physician. The problem is, they go to a docto
 Well, there are two problems here. One is, and I found this out firsthand over the last many months and years. If Dan Rather doesn't say it, it ain't true. And if he does say it, unfortunately, it is true. So if Dan Rather says there is no Gulf War illness, that is the perception. Sure.
 
 [01:20:52] Joyce Riley:  
-And the problem right now is that we do not have a truthful media, and I'm sorry, but I have shown all of this information to all the major networks. They have declined to air it, and I'm not talking about opinions here, I'm talking about documentation. All right, I want to know about that.
+And the problem right now is that we do not have a truthful media, and I'm sorry, but I have shown all of this information to all the major networks. They have declined to air it, and I'm not talking about opinions here, I'm talking about documentation and everything I do.
 
 [01:21:09] Art Bell:  
-When you go to them and you've got some very serious stuff now, what do they say?
+All right, I want to know about that. When you go to them and you've got some very serious stuff now, what do they say?
 
 [01:21:12] Joyce Riley:  
 They say, "Thank you very much. I'll consider it." That's just what I've been told by all the major news networks and the programming, the major tabloid programs. Also, is that we'll consider it. I was told by one of the major programs on TV, we don't think that's a big enough story for us. I mean, my God, give me a break.
@@ -1737,10 +1737,10 @@ Hello. Good morning, Art.
 Good morning.
 
 [02:40:38] Caller 29:  
-I just had two kind of follow-up questions for you. I was curious if you ever heard anything back from the gentleman, I think in Arkansas?
+I just had two kind of follow-up questions for you. I was curious if you ever heard anything back from the gentleman, I think in Arkansas, who had, had-
 
 [02:40:51] Art Bell:  
-I have many times now said the same thing, sir. I got a fax from him indicating he had been attacked, physically attacked. The entity released, and then he gave me a number, and I've tried that number a gazillion times, and I can't get hold of him. That is as far as it has gone.
+No, I have many times now said the same thing, sir. I got a fax from him indicating he had been attacked, physically attacked. The entity released, and then he gave me a number, and I've tried that number a gazillion times, and I can't get hold of him. That is as far as it has gone.
 
 [02:41:09] Caller 29:  
 Okay, I remember you saying that you weren't going to be able to get a hold for him or a hold of him for about a week.

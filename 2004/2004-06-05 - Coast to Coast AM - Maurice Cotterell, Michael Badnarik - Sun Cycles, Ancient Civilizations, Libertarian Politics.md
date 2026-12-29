@@ -1087,10 +1087,10 @@ Yeah, go on.
 The idea is that God doesn't make mistakes unless you suggest that God is imperfect.
 
 [02:40:04] Maurice Cotterell:  
-God does not make mistakes.
+God does not make mistakes. I agree.
 
-[02:40:05] Caller 4:  
-I agree. He eternally creates spirits, right?
+[02:40:06] Caller 4:  
+He eternally creates spirits, right?
 
 [02:40:11] Maurice Cotterell:  
 Yes.

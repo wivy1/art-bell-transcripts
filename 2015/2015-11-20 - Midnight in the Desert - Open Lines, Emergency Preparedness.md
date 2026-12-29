@@ -100,7 +100,7 @@ Well, the thing is, is that even if you grant him the credibility that yeah, he 
 Yeah,
 
 [00:18:36] Caller 1 (Dave):  
-Is the thing is the ability to have that kind of perception is pretty rare, as far as that goes. And you would basically want a system that anyone could use, as far as that goes, and it's so it's a similar type of technique, but you're working with the idea of you want people to more consciously aware be aware of it, as far as that goes, instead of going into a hypnotic trance, as far as that goes. The other thing that he
+Is the thing is the ability to have that kind of perception is pretty rare, as far as that goes. And you would basically want a system that anyone could use, as far as that goes, and it's so it's a similar type of technique, but you're working with the idea of you want people to more consciously aware be aware of it, as far as that goes, instead of going into a hypnotic trance, as far as that goes. The other thing that he did not-
 
 [00:19:09] Art Bell:  
 You say that a lot, as far as that goes.
@@ -538,10 +538,16 @@ My brother was a programmer, and he advised me to you know prepare. Of course, a
 But you're still prepping?
 
 [00:44:05] Caller 7:  
-No, matter of fact, I've still got so much left of that that I purchased before. You know, I don't need anything else. I figure I'm ready for anything right now? I mean, I've been into the. I opened up a ten number ten can of that milk, and put it in the blender with some good water. Right, it's just like milk. It's great stuff. I you know, I figure you know you should be ready for anything. I mean, like EMP or if you needed it, if
+No, matter of fact, I've still got so much left of that that I purchased before. You know, I don't need anything else. I figure I'm ready for anything right now? I mean, I've been into the. I opened up a ten number ten can of that milk, and put it in the blender with some good water. Right, it's just like milk. It's great stuff. I you know, I figure you know you should be ready for anything. I mean, like EMP or
+
+[00:44:40] Art Bell:  
+If you needed it,
+
+[00:44:41] Caller 7:  
+solar flares, anything.
 
 [00:44:42] Art Bell:  
-You needed it, nothing else would do.
+if you needed it, nothing else would do.
 
 [00:44:45] Caller 7:  
 Absolutely. I mean, you have to have water. I mean, I live here in the desert. I live in Vegas, and you know, you got to have water. And even if you've got food, you still got to have water.
@@ -1456,16 +1462,16 @@ All right, and you also, please, you also get the live show?
 Yeah, in fact, I was listening to it live on the bus. I was using my data on my cell phone, and I just got home because I went. I did some grocery shopping, and I thought I'd call in. I just had I had one query for you. You know, I've been thinking about time traveling. Yes. And I just want to pose this question: if I could, I you know, I just wonder if I could time travel back to myself somehow mentally and give myself advice back when I was 20. Or
 
 [01:34:51] Art Bell:  
-If
+If you could,
 
 [01:34:51] Caller 17 (Tom):  
-You could,
+If I could,
 
 [01:34:52] Art Bell:  
 If you could do that,
 
 [01:34:53] Caller 17 (Tom):  
-I could go.
+If I could go-
 
 [01:34:53] Art Bell:  
 If you could do that, sorry, if you could do that, what would you tell your 20-year-old self?
@@ -1837,7 +1843,19 @@ Okay. Good.
 And but I did. I did do some looking around the internet, and I got thinking about you know if something happened, and you know the reactors didn't go, know, online you can look and you can find simple ways of making like hand crank generators. You know, with really cheap parts, and I really think-I mean, I'm-you know-I'm still trying to learn it. But I mean, I really think that would be a good thing for people to maybe look up on and study.
 
 [01:55:49] Art Bell:  
-I know it's not too much. I mean, really, generators are just motors operating in reverse. Do you know that? Yeah. Yeah, that's what they are. You can take a regular electric motor, operate it if you can make it run in reverse. You can generate electricity.
+I know it's not too much. I mean, really, generators are just motors operating in reverse. Do you know that?
+
+[01:55:57] Caller 23:  
+Yes. Yes.
+
+[01:55:59] Art Bell:  
+Yeah, that's what they are.
+
+[01:56:00] Caller 23:  
+Yes.
+
+[01:56:01] Art Bell:  
+You can take a regular electric motor, operate it if you can make it run in reverse. You can generate electricity.
 
 [01:56:08] Caller 23:  
 I have one other question I've wondered for 20 years.

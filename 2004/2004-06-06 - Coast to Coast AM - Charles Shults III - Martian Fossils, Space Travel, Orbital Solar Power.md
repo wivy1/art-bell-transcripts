@@ -335,10 +335,16 @@ With the stated purpose of what? Why are they doing it?
 See, that's what I'm confused about. I'm wondering if they have the same motives as the Egyptians and the Mayans.
 
 [00:28:49] Art Bell:  
-Well, you never know. Last night's program was really, really fascinating. Did you? Oh, you heard it, right?
+Well, you never know. Last night's program was really, really fascinating. Did you-
+
+[00:28:56] Caller 4:  
+Quite, quite.
+
+[00:28:57] Art Bell:  
+Oh, you heard it, right?
 
 [00:28:58] Caller 4:  
-Yes, yes.
+Yes, yeah.
 
 [00:28:59] Art Bell:  
 Well, you never know. I mean, depending on what you believe about pyramids and what other civilizations might have known and messages they might have left, I've been reeling since I heard last night's show or participated in it, I guess. And I thought it was incredibly well presented.

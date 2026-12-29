@@ -542,7 +542,19 @@ We are fixing to have five planets intersect at 13 degrees of Aquarius, and it s
 And what does that mean?
 
 [00:39:09] Caller 9:  
-And what that means is, well, I went back through my ephemeris and said, okay, well, let's statistically, logically look at this, and let's see if we can find any correlation to other periods in time. It could just be a anomaly. So, I start looking at September 11th. Well, I found something interesting on that day, and only that day, Mercury was at 13 degrees of Gemini. Interesting. I keep looking. Okay, it happens about once a month, and I looked again at September 11th, 2002, and you know, Mercury was somewhere else.
+And what that means is, well, I went back through my ephemeris and said, okay, well, let's statistically, logically look at this, and let's see if we can find any correlation to other periods in time. It could just be a anomaly. So, I start looking at September 11th. Well, I found something interesting on that day, and only that day, Mercury was at 13 degrees of Gemini.
+
+[00:39:32] Art Bell:  
+Hmm.
+
+[00:39:32] Caller 9:  
+I said, "Hmm, interesting."
+
+[00:39:34] Art Bell:  
+Hmm.
+
+[00:39:34] Caller 9:  
+I keep looking. Okay, it happens about once a month, and I looked again at September 11th, 2002, and you know, Mercury was somewhere else.
 
 [00:39:47] Art Bell:  
 All right. Now, see, not everybody understands what all this means. So, cut to the chase here and tell me what is this alignment you're talking about?

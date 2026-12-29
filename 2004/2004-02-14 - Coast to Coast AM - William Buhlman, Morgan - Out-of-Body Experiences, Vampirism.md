@@ -876,7 +876,13 @@ Wasn't there something about a silver bullet, and that
 Would kill me.
 
 [00:28:36] Art Bell:  
-Oh, a silver bullet would. Well, probably a lead one would too. Mm-hmm.
+Oh, a silver bullet would. Well, probably a lead one would too.
+
+[00:28:39] Morgan:  
+Mm-hmm.
+
+[00:28:41] Art Bell:  
+Hmm.
 
 [00:28:41] Morgan:  
 It would kill my human body, but my vampire soul
@@ -1486,7 +1492,13 @@ Well, on the off chance that somebody out there just realized the lust is theirs
 Well, there's nightclubs, and it's you know where to go. It's just an inner feeling. If you have it, they will find you.
 
 [00:41:34] Art Bell:  
-So, vampires have social lives. They go to nightclubs. Mm-hmm. They go up to chicks and give them lines like, "Well, I don't know."
+So, vampires have social lives. They go to nightclubs.
+
+[00:41:39] Morgan:  
+Mm-hmm.
+
+[00:41:40] Art Bell:  
+They go up to chicks and give them lines like, "Well, I don't know."
 
 [00:41:45] Morgan:  
 Mm-hmm.
@@ -2121,10 +2133,10 @@ Ghosts are nothing more than a. Remember, a ghost is nothing more than energy bo
 Put another way, you're saying we're surrounded by
 
 [01:24:25] William Buhlman:  
-The astral plane is here.
+The astral plane is here and now.
 
 [01:24:26] Art Bell:  
-It's all around us.
+Is all around us.
 
 [01:24:27] William Buhlman:  
 It's not separated.

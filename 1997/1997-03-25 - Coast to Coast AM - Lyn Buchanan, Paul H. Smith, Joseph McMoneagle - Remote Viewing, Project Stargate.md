@@ -833,19 +833,25 @@ Well, this is Joe again. This isn't a new issue. Art. This is. This has been aro
 All right. Are there aspects of Stargate that the three of you are still unable to discuss publicly?
 
 [01:21:56] Paul H. Smith:  
-Yes, of course.
+Yes.
+
+[01:21:57] Lyn Buchanan:  
+Of course.
 
 [01:21:58] Joseph McMoneagle:  
-I would have to say about
+I would have to say about 95% of it.
 
 [01:22:02] Art Bell:  
-95% of it. Oh my God, really?
+Oh my God, really?
 
 [01:22:03] Joseph McMoneagle:  
 Absolutely.
 
 [01:22:04] Art Bell:  
-So when they said Stargate is declassified, they only generally meant the fact that it existed. That's generally so. Yes.
+So when they said Stargate is declassified, they only generally meant the fact that it existed?
+
+[01:22:12] Lyn Buchanan:  
+That's generally so, yes. Uh-huh.
 
 [01:22:14] Paul H. Smith:  
 Well, here's Paul. The biggest body of material that's still classified and probably ought to remain classified deals with the actual projects themselves, and the reason for that is not the connection with remote viewing, but the connection with other intelligent sources and means. There is material in some of that, those projects that could potentially harm our intelligence collection capability, it might disclose the existence of some human source that we have, you know, and-

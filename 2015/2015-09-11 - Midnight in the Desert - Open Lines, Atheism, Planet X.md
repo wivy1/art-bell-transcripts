@@ -1512,7 +1512,13 @@ And the other thing that I wanted to tell you about is in 1963, when I was a you
 We haven't seen this thing coming in to squish us on the twenty third, have you?
 
 [01:08:25] Caller 18 (Lawrence):  
-No, no, no, no, no. This is my long, long gone memory. I saw. I lived in eastern Ohio in a little town called Lisbon. It's about 40 miles west of Pittsburgh.
+No, no, no, no, no. This is my long, long gone memory.
+
+[01:08:30] Art Bell:  
+Uh-huh.
+
+[01:08:30] Caller 18 (Lawrence):  
+I saw- I lived in eastern Ohio in a little town called Lisbon. It's about 40 miles west of Pittsburgh.
 
 [01:08:38] Art Bell:  
 Yeah,

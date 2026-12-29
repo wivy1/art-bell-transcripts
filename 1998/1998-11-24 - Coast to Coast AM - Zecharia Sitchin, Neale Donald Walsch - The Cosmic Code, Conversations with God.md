@@ -1916,7 +1916,7 @@ Right.
 Well, that's a little early.
 
 [03:11:18] Caller 20 (Bill):  
-With a T-133 message, which I'd have to be a phone person to understand, but it sounds like some kind of a computer traffic consideration.
+It gets cut off with a T-133 message, which I'd have to be a phone person to understand, but it sounds like some kind of a computer traffic consideration.
 
 [03:11:26] Art Bell:  
 That's NSA.
