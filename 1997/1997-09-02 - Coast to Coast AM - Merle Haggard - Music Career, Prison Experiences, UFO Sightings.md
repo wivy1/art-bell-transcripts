@@ -389,10 +389,10 @@ So he never talked to you about it. He never admitted the crime.
 Oh, he never admitted the crime to anybody. He wrote two books while he was there. One of them on carbon paper, and he wrote one book and got it out, and he stirred up so much problems for him that they didn't want him to write another one. So he wrote another one on carbon paper.
 
 [00:33:20] Art Bell:  
-Huh? So he was a very bright man,
+Huh.
 
-[00:33:27] Merle Haggard:  
-And just you know he all he became an attorney while he was there. He was on death row, I think, for 12 years, and he educated himself, self-educated himself, and defended himself, and he hired attorneys to represent him outside. He wrote two books while he was there. And when I got to talk to him, you know, my questions were simple to him. He had like three or four weeks before he was to be executed. And, of course, I heard him talking over there and I hollered over to the vet and I said, "My name is Haggard. I'm up in the yard doing seven days for drunk." And I said, "What's your chances?" And he said, "Oh, no problem." He said, "I'm going to make the stay." And he did. He made that stay. He got a 60-day stay, and then he died. I think one more 60-day stay after I talked to him, like 120 days after meeting him. Well, they went 1031 morning. They shot the gas to him. And, you know, that's quite an experience to be among someone and having haven't spoken to someone who actually was exterminated.
+[00:33:21] Merle Haggard:  
+So he was a very bright man, and just, you know, he- all he- he became an attorney while he was there. He was on death row, I think, for 12 years, and he educated himself, self-educated himself, and defended himself, and he hired attorneys to represent him outside. He wrote two books while he was there. And when I got to talk to him, you know, my questions were simple to him. He had like three or four weeks before he was to be executed. And, of course, I heard him talking over there and I hollered over to the vet and I said, "My name is Haggard. I'm up in the yard doing seven days for drunk." And I said, "What's your chances?" And he said, "Oh, no problem." He said, "I'm going to make the stay." And he did. He made that stay. He got a 60-day stay, and then he died. I think one more 60-day stay after I talked to him, like 120 days after meeting him. Well, they went 1031 morning. They shot the gas to him. And, you know, that's quite an experience to be among someone and having haven't spoken to someone who actually was exterminated.
 
 [00:34:56] Art Bell:  
 Exterminated, yeah. What do you feel about the death penalty?
@@ -626,7 +626,10 @@ So, and in my half slumber, half state of slumber, I saw this light begin to fil
 Yeah, it couldn't have been another aircraft conventional.
 
 [00:57:47] Merle Haggard:  
-No, we called the center there and the tower at the Air Force Base, Vandenberg, and said, "Hey, did you guys shoot something at us?" And they said, "We don't have anything working there." And I said, "Well, did you get anything on radar?" And they said, "You know, they said no, we didn't see anything." Huh.
+No, we called the center there and the tower at the Air Force Base, Vandenberg, and said, "Hey, did you guys shoot something at us?" And they said, "We don't have anything working there." And I said, "Well, did you get anything on radar?" And they said, "You know, they said no, we didn't see anything."
+
+[00:58:10] Art Bell:  
+Huh.
 
 [00:58:12] Merle Haggard:  
 But my wife saw during the Arizona skirmish down there with all the sightings. Well, she was on her way back to see me in Texas to join me on tour. She was parked at a RV camp on the Colorado River, and she watched five UFOs for about an hour and a half. Do their little dance back and forth like they're mapping out the Colorado River or something.
@@ -1808,13 +1811,13 @@ And there's a band member in my saxophone player that was actually there and act
 Well, I vacillate between several theories regarding our government and UFOs. One is that they know exactly what they are, and are somehow have made some sort of the technology. And then on the other hand, I sometimes think that the slightest idea either what these things are and what they cannot explain they deny. So I don't know what the truth is, but it's one of the above.
 
 [02:26:03] Merle Haggard:  
-What if I had a theory, a religious that the people, religious people will like, you know, just a theory. But what if the Christ was God in the flesh, and in the Bible it said he was going to reappear on this planet when we die? And what if nobody knows about Ron Ashfield and we do and from all over the universe they're coming here because it's nearing the time in which he said he might what about the biggest show in the universe might.
+What if I had a theory, a religious that the people, religious people will like, you know, just a theory. But what if the Christ was God in the flesh, and in the Bible it said he was going to reappear on this planet when we die? And what if nobody knows about Ron Ashfield and we do and from all over the universe they're coming here because it's nearing the time in which he said he might-
 
 [02:26:35] Art Bell:  
-Oh, I think.
+Oh, I think-
 
 [02:26:36] Merle Haggard:  
-About the biggest show of the universe.
+What about the biggest show of the universe?
 
 [02:26:38] Art Bell:  
 I think that's entirely possible. That's entirely possible, and I'm, you know, I don't know that to be true certainly, but I think that's possible. All the other explanations, sure, it is. Be getting ready for the big show.
@@ -1832,7 +1835,7 @@ I'm Rochester, New York.
 Rochester, New York. Okay, we hear you, so you have to yell at us a little bit. Do you have a question?
 
 [02:27:07] Caller 5:  
-Yeah, I have a question in regards to a show that was aired over last week before he came back, Eric.
+Yeah, I have a question in regards to a show that was aired over last week before he came back, Art Bell.
 
 [02:27:14] Art Bell:  
 Briefly, what?
