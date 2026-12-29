@@ -1436,7 +1436,7 @@ Well, we must have you divided up right then, 'cause you're on the right line. S
 A What I'm curious on these, when she got abducted, or Joy, when you first got abducted, was this like in your home, and if it was, did they materialize, did they manifest themselves physically, or was it a different connection or a spiritual remedy?
 
 [01:19:09] Art Bell:  
-No, that's a good question. Was there any... different dimension or spirituality? No, that's a good question. Was there any physical manifestation of their presence?
+No, that's a good question. Was there any physical manifestation of their presence?
 
 [01:19:14] Joy Gilbert:  
 Yes, yes, they literally materialized through the wall and sliding glass door. There were four beings, and they came. They moved in unison with one mind, and the one because these were like five, eight, five, nine beings who were dressed in dark blue body suits, so they definitely had physical form and content substance.

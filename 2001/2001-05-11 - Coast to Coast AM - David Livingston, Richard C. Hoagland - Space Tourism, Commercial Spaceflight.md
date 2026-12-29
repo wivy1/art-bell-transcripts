@@ -1805,7 +1805,13 @@ They had well, obviously the Kelly Air Mail Act in '25, but there were a lot of 
 Why did Lindbergh go to Paris?
 
 [02:29:23] David Livingston:  
-Well, he went to win some money and to do a prize. Exactly. And Amelia Earhart, and I mean, and they pushed the aviation envelope, you know, as far as they could push it each time. And the X Prize is attempting to do that in space travel.
+Well, he went to win some money and to do a prize.
+
+[02:29:25] Richard C. Hoagland:  
+Exactly.
+
+[02:29:26] David Livingston:  
+And Amelia Earhart, and I mean, and they pushed the aviation envelope, you know, as far as they could push it each time. And the X Prize is attempting to do that in space travel.
 
 [02:29:37] Richard C. Hoagland:  
 All right, tell them what the X Prize is.

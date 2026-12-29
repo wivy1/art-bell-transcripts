@@ -718,8 +718,8 @@ Give me a few pictures of that towards the mirror, but also all that.
 [01:16:43] Art Bell:  
 That time, that
 
-[01:16:44] Barbara McBeath:  
-Very young boy.
+[01:16:43] Barbara McBeath:  
+Sounds like a very young voice.
 
 [01:16:44] Art Bell:  
 I heard it that time. I heard it that time. Yes. So that could be. I hate to be flippant, but a mother ghost talking to a child ghost.
@@ -1085,10 +1085,10 @@ And he and I were over there. We're complaining it was cold, and then something 
 Oh, that's to even consider, even think that a child's voice would be present after an inmate of that sort was executed. Anybody want to explain to me what that?
 
 [01:36:14] Barbara McBeath:  
-Oh, I know they did have a young prisoner there that was probably about 14 or 15 at one time in the frontier days. But this voice sounds younger than that. Yeah,
+Oh, I know they did have a young prisoner there that was probably about 14 or 15 at one time in the frontier days. But this voice sounds younger than that.
 
 [01:36:27] Brendan Cook:  
-I don't believe it's that young.
+Yeah, I don't believe it's that young.
 
 [01:36:29] Art Bell:  
 Yeah, I don't. I don't either. I don't think I do. Oh, that's horrible. I you know that's so close to what you would have to think of as pure evil that maybe that. I mean, just hear the story of what he did. That's so close to pure evil. It's insanity, of course, but it's a pure evil kind of insanity. I don't know.
@@ -1622,7 +1622,13 @@ Right.
 And you hear me say, "I've still got it. I keep backups of all of them." And then this man comes in and says, "I have to go now. I'm dead."
 
 [02:05:19] Art Bell:  
-What? Really? Okay, let's take a listen to that. Here we go.
+What?
+
+[02:05:20] Brendan Cook:  
+Yeah.
+
+[02:05:20] Art Bell:  
+Really? Okay, let's take a listen to that. Here we go.
 
 [02:05:45] Brendan Cook (recording):  
 I still got it because I make backups of all of them.
