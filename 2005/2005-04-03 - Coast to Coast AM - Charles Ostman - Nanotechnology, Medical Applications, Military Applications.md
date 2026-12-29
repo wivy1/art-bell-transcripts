@@ -122,7 +122,13 @@ You gave him some good answers, but I was wondering. I didn't hear how long he'd
 Quite a while.
 
 [00:17:25] Caller 3:  
-Oh, he had that guy who was asking you the questions?
+Oh, he had that
+
+[00:17:25] Art Bell:  
+I guess.
+
+[00:17:25] Caller 3:  
+Guy was asking you the questions?
 
 [00:17:26] Art Bell:  
 Yes.
@@ -908,7 +914,13 @@ Less fuel to make it go from A to B.
 That's exactly right. And let me walk down the path a little further, since we did ask the question. Another concept is lubrication. The less friction you have, the more you gain. And there's a tremendous amount of opportunity in nanoscale materials that can be used as replacements for current lubricants.
 
 [01:10:55] Art Bell:  
-As a replacement for lubricants? Well, now we use oil now.
+As a replacement for lubricants?
+
+[01:10:57] Charles Ostman:  
+Correct.
+
+[01:10:57] Art Bell:  
+Well, now we use oil now.
 
 [01:10:59] Charles Ostman:  
 Well, yes, indeed. Which is actually a very sloppy and sort of inefficient way to loosen or lessen friction and reduce.

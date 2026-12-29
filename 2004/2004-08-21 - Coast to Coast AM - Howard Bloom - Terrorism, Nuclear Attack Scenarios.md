@@ -494,10 +494,16 @@ His buying the Elephant Man and all kinds of strange things.
 Yes,
 
 [00:55:32] Howard Bloom:  
-I think Michael was doing these things, frankly, to keep his audience on his toes, to keep his audience surprised. I think that things really got out of hand because back in 1986, Michael was the most powerful person in the record industry, and he represented more power than almost anybody else in entertainment. He had sold 36 million albums. The previous biggest selling performer of all time had only sold 14 million.
+I think Michael was doing these things, frankly, to keep his audience on his toes, to keep his audience surprised. I think that things really got out of hand because back in 1986, Michael was the most powerful person in the record industry, and he represented more power than almost anybody else in entertainment. He had sold 36 million albums. The previous biggest selling performer of all time had only sold 14 million. That was Peter Frampton.
 
 [00:55:56] Art Bell:  
-Well, all right, then. Then let me try and nail this down. Are you suggesting that Michael started by acting strangely for publicity or image reasons, and then slipped from acting strangely into that being his reality?
+Well, all right, then. Then let me try and nail this down.
+
+[00:55:58] Howard Bloom:  
+Okay.
+
+[00:55:58] Art Bell:  
+Are you suggesting that Michael started by acting strangely for publicity or image reasons, and then slipped from acting strangely into that being his reality?
 
 [00:56:16] Howard Bloom:  
 Art. That is exactly what I'm saying. And but Michael slipped into the hands of some of the smartest people in the entertainment business. However, those people are smart at doing things to increase their own power and their own profits, and they do not care who they hurt or how. And I believe that they have been manipulating Michael. This is a belief. This is a suspicion based on six months of researching within the Michael Jackson camp to try to find out why things were going so terribly wrong. And I think Michael's been in the hands of those people ever since then. And I think that every tendency that he has that did begin as an attempt to keep his public astonished has been used against him. He's been isolated and manipulated in so many ways. Even let's get down to the charges against him. You know, I mentioned when I was talking to Lisa, and I think she probably mentioned to you a Billy Joel situation that relates to Michael Jackson. Why would Michael Jackson be heaped with so many lawsuits that have to do?
@@ -761,7 +767,7 @@ That's right. So if they've got them, they've almost got to use them or lose the
 Well, because I'm not an expert on the suitcase nukes, I can't absolutely tell you this. And something else to be aware of: the Pakistani editor who made this claim is somewhat questionable. He's made a lot of claims that seem a little bit too far off base. So we don't know about the suitcase nukes, but we do know that Islam does have nukes that it is keeping in good repair. That it's cranking out constantly. It's cranking out new ones now.
 
 [01:21:02] Art Bell:  
-When you say nukes, if you don't mean suitcase bombs, then you mean nuclear devices.
+When you say nukes, if you don't mean suitcase bombs, then you mean nuclear devices capa-
 
 [01:21:07] Howard Bloom:  
 Nuclear devices and specifically nuclear warheads. Can we dive into the? Let's do some deep diving and go into the subs.
@@ -1262,10 +1268,22 @@ So people are afraid. People in the media are afraid. And you really are afraid 
 Yes,
 
 [02:03:21] Howard Bloom:  
-Said that they were purchased specifically for their nuclear capabilities, their second-strike deterrence capabilities. Right. What enemy with nuclear weapons was he talking about?
+Said that they were purchased specifically for their nuclear capabilities, their second-strike deterrence capabilities.
+
+[02:03:25] Art Bell:  
+Right.
+
+[02:03:26] Howard Bloom:  
+What enemy with nuclear weapons was he talking about?
 
 [02:03:31] Art Bell:  
-Well, well, I don't know. India. Well, all right.
+Well, well, I don't know.
+
+[02:03:36] Howard Bloom:  
+India.
+
+[02:03:37] Art Bell:  
+Well, all right.
 
 [02:03:38] Howard Bloom:  
 He was talking specifically about India, which is Pakistan's biggest enemy.

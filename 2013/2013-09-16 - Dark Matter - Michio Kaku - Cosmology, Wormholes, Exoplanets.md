@@ -23,7 +23,13 @@ Welcome. Well, I'm glad to be on your show, Art. It's been a while, huh?
 It's great to hear that voice. It's been a very long while, yes, sir. And it's been so many years, Professor. That do you remember? I said you're going to be the next Carl Sagan.
 
 [00:25:48] Michio Kaku:  
-Well, I remember. Yes, I remember you said that. And it wasn't so long ago.
+Well, I remember. Yes, I remember you said that.
+
+[00:25:52] Art Bell:  
+Yeah, well.
+
+[00:25:52] Michio Kaku:  
+And it wasn't, it wasn't so long ago.
 
 [00:25:55] Art Bell:  
 Well, you are. You've achieved that. I, you know, I can't turn on Discovery or any other science program and not see you.
@@ -1061,7 +1067,13 @@ All right, humor me then. Without giving me classified information, how many, ho
 Probably the sub-megaton region. I mean, probably in the order of well, Hiroshima bomb would be definitely possible. The order of maybe 20 kilotons of TNT.
 
 [02:04:20] Art Bell:  
-Wow. That's so. That's a whole city.
+Wow. That's-
+
+[02:04:22] Michio Kaku:  
+So-
+
+[02:04:22] Art Bell:  
+So that's a whole city.
 
 [02:04:24] Michio Kaku:  
 Right, and so again, people are worried about a nation's developing missile technology, but even without missiles, a suitcase bomb can do a lot of damage. Especially blackmail-you know-they put one in your sewer system and say, "Okay, give up," or else we'll blow up San Francisco or whatever. And so, you know, these are things to worry about with the proliferation of these nuclear weapons.

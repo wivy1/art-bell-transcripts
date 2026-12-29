@@ -1513,7 +1513,13 @@ Yes, Mr. Alper, I would like your best explanation for the phenomenon of memes a
 Wait a minute, how does that- form that question so we can all get it. The meaning of jokes in what context, with regard to what he says?
 
 [02:13:03] Caller 7:  
-Well, the context of our brains generating words that other people across the country, around the world, simultaneously generate within their own brains. Like I could give an example. Oh. It would sound ludicrous, but I wouldn't be surprised to hear it tomorrow. But this phenomenon of communal jokes or thoughts or
+Well, the context of our brains generating words that other people across the country, around the world, simultaneously generate within their own brains. Like I could give an example.
+
+[02:13:18] Art Bell:  
+Oh.
+
+[02:13:19] Caller 7:  
+It would sound ludicrous, but I wouldn't be surprised to hear it tomorrow. But this phenomenon of communal jokes or thoughts or
 
 [02:13:29] Art Bell:  
 Okay, all right, I see what you're getting at. In other words, Matthew, the fact that many people think of the same thing at the same time. He's reaching out, trying to say, well, here's an indication of some common commonality of consciousness or something, you know, which is a paranormal category.
@@ -1944,8 +1950,17 @@ Well, why doesn't evolution account for all these wonderful things around us tha
 [02:41:08] Caller 14:  
 Evolution. I would always think that evolution is just a it's a self organizing structure. You know, like with free will. I mean, we will it. We will our existence. I mean, we have the power to control our life. I mean, we could end the world, or we can continue and prosper. I mean, we can we have that ability. And I mean I really think like what God is is what has power, and you can't say that there's not a power out there. I mean, gravity. What goes up must come down. Who set that law? Why is that law? Why is that? I mean, there has to be a guy. I mean, not it doesn't have to be like a guy in a cloud with a beard. I mean, we gotta get beyond like our scientific knowledge.
 
+[02:41:52] Art Bell:  
+All right.
+
 [02:41:52] Matthew Alper:  
-All right, I'll try and put this in some kind of context. Yeah. A lot of people often ask me the essential question of, okay, you say there's no God. Obviously, things exist. How do you explain the existence of anything?
+I'll try and put this in some kind of context.
+
+[02:41:54] Art Bell:  
+Yeah.
+
+[02:41:55] Matthew Alper:  
+A lot of people often ask me the essential question of, okay, you say there's no God. Obviously, things exist. How do you explain the existence of anything?
 
 [02:42:04] Art Bell:  
 That's what he said.

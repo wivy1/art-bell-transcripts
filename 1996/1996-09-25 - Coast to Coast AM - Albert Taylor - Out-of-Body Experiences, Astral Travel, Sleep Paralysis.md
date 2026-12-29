@@ -1684,7 +1684,19 @@ Yes, sir.
 And that was about. See, a lot of people have this paralysis, and not everybody wants to have an OBE. Some people just want to get out of the paralysis. I have a cousin who I found. I was searching for people who were having paralysis.
 
 [02:17:45] Art Bell:  
-All right, good, good, good. Let me try that angle. Suppose I'm. I like that. Suppose I'm having paralysis and I want out. How do I come out?
+All right, good, good, good. Let me try that angle. Suppose I'm - I like that.
+
+[02:17:48] Albert Taylor:  
+Mm-hmm.
+
+[02:17:48] Art Bell:  
+Suppose I'm having paralysis and I want out.
+
+[02:17:52] Albert Taylor:  
+Mm-hmm.
+
+[02:17:53] Art Bell:  
+How do I come out?
 
 [02:17:54] Albert Taylor:  
 Okay, and that's what I was going to share. My cousin, I sat for hours and explained to her, "Wow, you can be off on your own jaunts, flying around and all that," and she looked at me and she said, "Why would I want to do that?" She says, "I just want to connect and get out of the paralysis." Yep. So this is what I tell people: if you find yourself in the paralysis and you dread it and you want to get out of it, first of all, just relax, calm down. There's nothing going to happen, but think about moving a part, a small part of your body. Don't try to move everything. Just think about maybe your hand, your little finger, your foot. Just think about moving that.
@@ -1941,11 +1953,20 @@ I understand. Just one other thing too about: Have you ever done anything about 
 [02:39:14] Albert Taylor:  
 You know that's interesting that you would say that because I am an artist.
 
+[02:39:17] Caller 5 (Peter):  
+Mm-hmm.
+
 [02:39:17] Albert Taylor:  
 And if you see my book, I drew the cover of the book.
 
+[02:39:20] Caller 5 (Peter):  
+Oh, I have not seen that.
+
+[02:39:21] Albert Taylor:  
+As a matter of fact.
+
 [02:39:22] Caller 5 (Peter):  
-Oh, I have not seen that. I'd like to. I'm going to buy that book.
+I'd like to. I'm going to buy that book.
 
 [02:39:23] Albert Taylor:  
 And my portfolio, I'd say 50% of the artwork in my portfolio came to me in dreams and altered states.
@@ -2938,7 +2959,16 @@ Good morning again. All right, this is Jake from Plantation, Florida.
 Hi, Jake.
 
 [03:40:29] Caller 12 (Jake):  
-I spoke to you before the show, so I figured that didn't count. I'd like to say that this, of all programs in the last three or four months, that my station down here, which went off the air at six, but I did want to speak to Al. This is the finest program that I've experienced. I haven't heard them all, but I've heard many. Well, I'm glad you did. Wonderful. There's almost an entire correspondence between what Al has been saying and what I have been learning in the past 20 years through my connection with a group based out of a town a little south of Flagstaff, Arizona. I would just caution Al. Well, it's not so much that I'm cautioning You had a guest last week, Art, who said Ouija boards throw them out of the house.
+I spoke to you before the show, so I figured that didn't count. I'd like to say that this, of all programs in the last three or four months, that my station down here, which went off the air at six, but I did want to speak to Al. This is the finest program that I've experienced. I haven't heard them all, but I've heard many.
+
+[03:40:52] Art Bell:  
+Well, I'm glad you enjoyed it.
+
+[03:40:53] Albert Taylor:  
+Wonderful.
+
+[03:40:53] Caller 12 (Jake):  
+There's almost an entire correspondence between what Al has been saying and what I have been learning in the past 20 years through my connection with a group based out of a town a little south of Flagstaff, Arizona. I would just caution Al. Well, it's not so much that I'm cautioning You had a guest last week, Art, who said Ouija boards throw them out of the house.
 
 [03:41:20] Art Bell:  
 That's right.

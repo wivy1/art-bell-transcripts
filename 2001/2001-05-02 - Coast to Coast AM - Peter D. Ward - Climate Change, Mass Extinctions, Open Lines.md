@@ -707,7 +707,13 @@ Sure.
 Why is this snail important, one way or the other?
 
 [01:09:49] Peter D. Ward:  
-Well, let's put it this way: If we were to go back 64 million years ago and see a little tiny rat-like creature that had survived the giant catastrophic death of the dinosaurs via impact, who would say that that little rat would someday be us? And who could say that that snail, that humble little snail itself, through odd evolutionary scenarios, does not also lead to intelligence?
+Well, let's put it this way: If we were to go back 64 million years ago and see a little tiny rat-like creature that had survived the giant catastrophic death of the dinosaurs via impact, who would say that that little rat would someday be us? And who could say that that snail, that humble little snail itself, through odd evolutionary scenarios,
+
+[01:10:13] Art Bell:  
+True.
+
+[01:10:13] Peter D. Ward:  
+Does not also lead to intelligence?
 
 [01:10:16] Art Bell:  
 Very true. But what about- I guess I was about to say the natural selection of nature, because extinctions do occur naturally, man around or not.
@@ -1112,10 +1118,10 @@ I bet.
 I've been loving it. I actually got to go on *Nightline* and debate them. And their case is that there are many civilizations out there. But you know they've spent a lot of money, about $200 million to date, and have found zip. And the SETI line is- see, they walk a very fine line- is that, "Look, you've got to give us money. We got to- we've just started looking." But the reality is they've searched about a quarter of the galaxy, and have found zip. So the first results are in: is that there isn't the million civilizations in our galaxy that Carl-
 
 [01:42:50] Art Bell:  
-Sagan?
+Carl Sagan, I imagine?
 
 [01:42:51] Peter D. Ward:  
-Carl Sagan has- because another Carl of my life, Carl Sagan suggested he thought there were 1 million civilizations in our Milky Way right now. Well, that- SETI has disproven that. Maybe there's 10.
+Carl Sagan, yeah, I was thinking of another Carl in my life. Carl Sagan suggested he thought there were 1 million civilizations in our Milky Way right now. Well, that- SETI has disproven that. Maybe there's 10.
 
 [01:43:05] Art Bell:  
 So intelligent life is rare.

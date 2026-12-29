@@ -83,8 +83,14 @@ That was in the King's Chamber?
 [00:09:14] Art Bell:  
 Yes, sir, yes, sir. Correct, yes.
 
+[00:09:16] Dennis William Hauck:  
+Uh-huh.
+
+[00:09:16] Art Bell:  
+Mm-hmm.
+
 [00:09:17] Dennis William Hauck:  
-Uh-huh. That's the chocolate marble sarcophagus, and that it was actually- that was the site of some Egyptian initiations. They don't know how it was achieved there. They speculate that perhaps a cover was placed over it, and people were actually starved for air and went into a, you know, near-death experience. Some have even said the Emerald Tablet was stored at the sarcophagus there. So that's amazing that, you know, that you picked up on that, and-
+That's the chocolate marble sarcophagus, and that it was actually- that was the site of some Egyptian initiations. They don't know how it was achieved there. They speculate that perhaps a cover was placed over it, and people were actually starved for air and went into a, you know, near-death experience. Some have even said the Emerald Tablet was stored at the sarcophagus there. So that's amazing that, you know, that you picked up on that, and-
 
 [00:09:44] Art Bell:  
 Well, it wasn't exactly that I picked up on anything. It's just that as I lay there, and I thought it was a cutesy thing to do, you know, I kind of crossed my arms like the dead guy in the sarcophagus, and I began to feel a sort of a- The only way I can really describe it, words don't come easily for this, but it was a total body feeling, and I sort of went in this, just, you know, posing for a picture, thinking, "This will be fun." But boy, was I fooled, and I came away very thoughtful about the whole thing, and I wonder what the pyramids really are. Now, since you've done a little work and looking at this, what do you think? What do you really think they are? They're not really burial grounds per se-

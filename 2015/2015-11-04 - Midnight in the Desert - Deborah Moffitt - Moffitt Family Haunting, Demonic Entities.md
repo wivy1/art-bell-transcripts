@@ -27,7 +27,7 @@ All right, now to Deborah Moffitt, and you're just not going to believe what you
 Thank you, Art. Thank you for having me on.
 
 [00:16:45] Art Bell:  
-Do you prefer Deborah or Debbie or-
+Do you prefer Deborah or Debbie or Miss-
 
 [00:16:49] Deborah Moffitt:  
 Debbie's fine.

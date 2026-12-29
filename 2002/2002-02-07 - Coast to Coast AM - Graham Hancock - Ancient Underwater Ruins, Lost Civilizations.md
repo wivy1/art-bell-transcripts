@@ -123,7 +123,13 @@ How would your son know about the concept of a third eye?
 I don't know.
 
 [00:36:30] Art Bell:  
-I mean, he just wouldn't. I know. Do you talk to him about the third eye?
+I mean, he just wouldn't.
+
+[00:36:32] Caller 2:  
+I know.
+
+[00:36:33] Art Bell:  
+Do you talk to him about the third eye?
 
 [00:36:36] Caller 2:  
 No, I don't.
@@ -1164,7 +1170,13 @@ Well, same deal with one in Cuba. The story is there if you have the right peopl
 Mm.
 
 [01:54:46] Art Bell:  
-But it's not hitting. Well, it did briefly hit CNN, just briefly, but you know, it's just not being embraced yet?
+But it's not hitting. Well, it did briefly hit CNN, just briefly, but you know, it's-
+
+[01:54:51] Graham Hancock:  
+It did.
+
+[01:54:51] Art Bell:  
+Just not being embraced yet?
 
 [01:54:55] Graham Hancock:  
 Yeah, that's right, and it's very difficult to embrace. See, what happens is if somebody wanting to run a news item on this on the TV rings up some academic expert and says, "Well, what do you think of this story?" He's going to say, "Ah, it's rubbish. Forget about it."

@@ -1327,10 +1327,16 @@ Will be wiped out. One third of the ships are destroyed.
 Well, I don't know about one third of mankind. You don't have to go through the whole thing.
 
 [00:56:22] Caller 21 (Peter Zajac):  
-One third of the creatures in the sea, one third of the ships are destroyed, and one third of the water is going to turn to blood. In other words, dirty. Right.
+One third of the creatures in the sea, one third of the ships are destroyed,
+
+[00:56:24] Art Bell:  
+Yeah, yeah.
+
+[00:56:25] Caller 21 (Peter Zajac):  
+And one third of the water is going to turn to blood. In other words, dirty.
 
 [00:56:29] Art Bell:  
-Right.
+Right. Right.
 
 [00:56:30] Caller 21 (Peter Zajac):  
 Basically, I don't know how many people will die, but I do know there are.
@@ -1975,7 +1981,7 @@ Yeah, that's true. But like, you know, it's just it's politically unpopular to s
 So you're just angry at political correctness.
 
 [01:20:30] Caller 28 (Randy):  
-Exactly.
+Exactly, but-
 
 [01:20:31] Art Bell:  
 Yeah. Well, okay, but that's not the same as God calling and our not answering and all that stuff.

@@ -100,8 +100,14 @@ Right? What you have described, particularly involving the personal object or ma
 [00:17:29] Michael Maginot:  
 Yes. So it is the sending of some demon to them. Now it's a demon that's already they are tied with, and that demon will bother them, you know, until they would have it be sent to someone else.
 
-[00:17:48] Art Bell:  
-So. Okay. We also have talked on this program about the next thing, and that is generational curses. People claim that they have generations of their family that have had curses laid on them. This happens; it is effective?
+[00:17:47] Art Bell:  
+Hmm.
+
+[00:17:48] Michael Maginot:  
+So-
+
+[00:17:50] Art Bell:  
+Okay. We also have talked on this program about the next thing, and that is generational curses. People claim that they have generations of their family that have had curses laid on them. This happens; it is effective?
 
 [00:18:09] Michael Maginot:  
 Yeah, that would be like from mother to daughter. Usually, that's the usual way, mother or mother to son. Occasionally, father, you know, to child as well. But it seems tends to be women more pass that on
@@ -346,7 +352,7 @@ And to see what's wrong.
 Family doctor, right?
 
 [00:50:27] Michael Maginot:  
-The family doctor, and so in that doctor's office, first of all, started with what would happen is this demon would jump from one child to the other, and so it would affect one child, and then do crazy things, and then jump to the next one, and continue probably to do about similar type of things. And
+The family doctor, and so in that doctor's office, first of all, started with what would happen is this demon would jump from one child to the other, and so it would affect one child, and then do crazy things, and then jump to the next one, and continue probably to do about similar type of things. And so-
 
 [00:50:53] Art Bell:  
 Walking up a wall backwards-that's movie stuff. I mean, do you have other people who saw this happen, witnesses?
@@ -746,7 +752,7 @@ But it was just the suggestion of it. So I said, oh, okay. So it looks like, yea
 Bad guy.
 
 [01:38:00] Michael Maginot:  
-The bad guy, you know, the one who brought-
+The bad guy, you know, the one who brought in the curse.
 
 [01:38:02] Art Bell:  
 The initiator. Yeah.
@@ -1037,7 +1043,13 @@ Whew! That one. Have there been others since?
 Yeah. So we kind of knew. Okay, we took care of the. Yeah, she never spoke, so we kind of knew. You know, the kids would do these rhyming type of things, and so there was a speaking demon with the kids, also the levitating one or the throwing one, you know. So we knew that one was still kind of there, and so, and since we had no other name, well, we did have another name. She kind of pointed it out.
 
 [02:01:54] Art Bell:  
-All right, now you're confusing me a little. You exorcised the demon in her, right? In ma, in mom. But even that done, you're saying the children still experienced.
+All right, now you're confusing me a little. You exorcised the demon in her.
+
+[02:02:01] Michael Maginot:  
+Mm-hmm.
+
+[02:02:01] Art Bell:  
+Right? In ma, in mom. But even that done, you're saying the children still experienced.
 
 [02:02:10] Michael Maginot:  
 Yeah, so the children were still experiencing, you know, these things in their where they were at in the foster care and such.

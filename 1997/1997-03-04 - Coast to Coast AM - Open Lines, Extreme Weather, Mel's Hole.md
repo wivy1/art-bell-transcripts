@@ -249,7 +249,13 @@ Yeah, so that's why I was thinking maybe that's what it is.
 Well, what does it look like?
 
 [00:18:04] Caller 3:  
-Just looks like a rock, big rock. Oh. Should I call somebody or what do I do with it?
+Just looks like a rock, big rock.
+
+[00:18:10] Art Bell:  
+Oh.
+
+[00:18:10] Caller 3:  
+Should I call somebody or what do I do with it?
 
 [00:18:12] Art Bell:  
 What do you do with it?
@@ -759,10 +765,16 @@ No, because our type of volcanoes don't-they're not explosive like in Dante's Pe
 Well, I really appreciate the information, and if anything crawls ashore-or maybe I ought to say walks ashore-call me right away.
 
 [00:35:10] Caller 8:  
-Oh, I'll call you right away.
+Oh, I'll call you right away, Art. Yeah.
 
 [00:35:13] Art Bell:  
-All right. Yeah. All right. Take care. Loihi. That will be the new Hawaiian island one day. But there's a lot of volcanic action going on under there, and it apparently is spawning some pretty weird creatures. And I know you think this sounds like my usual stuff, and it is. But they've got photographs of four-legged fish down near this new island, and they've got video, so we'll see. Wildcard line, you're on the air. Hi.
+All right.
+
+[00:35:13] Caller 8:  
+Yeah.
+
+[00:35:14] Art Bell:  
+Take care. Loihi. That will be the new Hawaiian island one day. But there's a lot of volcanic action going on under there, and it apparently is spawning some pretty weird creatures. And I know you think this sounds like my usual stuff, and it is. But they've got photographs of four-legged fish down near this new island, and they've got video, so we'll see. Wildcard line, you're on the air. Hi.
 
 [00:35:45] Caller 9 (James):  
 Hi.
@@ -783,7 +795,13 @@ In hopes to get through.
 All right.
 
 [00:35:53] Caller 9 (James):  
-Miracles do happen. Yes. My name's James. Calling from Port Huron.
+Miracles do happen.
+
+[00:35:55] Art Bell:  
+Yes.
+
+[00:35:57] Caller 9 (James):  
+My name's James. Calling from Port Huron.
 
 [00:36:00] Art Bell:  
 All right.
@@ -2283,7 +2301,19 @@ Ah, that's right. That's what's getting me to say, yeah.
 Not only that, but they're mostly plastic.
 
 [01:49:17] Caller 32 (Hobner):  
-That's right, and they also like I had a '77 Chevy van, got 15 to 18 miles a gallon. Yeah. It didn't have a computer in it. Right. But the new ones only get 15 to 18 miles a gallon.
+That's right, and they also like I had a '77 Chevy van, got 15 to 18 miles a gallon.
+
+[01:49:23] Art Bell:  
+Yeah.
+
+[01:49:24] Caller 32 (Hobner):  
+It didn't have a computer in it.
+
+[01:49:25] Art Bell:  
+Right.
+
+[01:49:25] Caller 32 (Hobner):  
+But the new ones only get 15 to 18 miles a gallon.
 
 [01:49:29] Art Bell:  
 And they've got computers.
@@ -2928,7 +2958,7 @@ Now, with an intelligent clone, does it have my thoughts and my feelings or just
 Well, I'm not sure about that part, but I guess we'll know soon the way things are going. Sir, I got to run.
 
 [02:06:52] Caller 42:  
-Thanks, sir.
+Thanks, Art.
 
 [02:06:53] Art Bell:  
 Right, thank you. From a member. We'll be right back. Here's a little song about the devil. That's right, is.
@@ -5163,7 +5193,13 @@ Well, they've been reported down in Puerto Rico for years now.
 That's correct.
 
 [03:11:58] Caller 69 (Scott):  
-Okay, it's always warm down there. Yep. Now as they're migrating further north into Mexico, the United States, and everything else, their northern migration is stopped. You know there haven't been many reports since what September, October, and then all of a sudden, boom, we have this one here last week.
+Okay, it's always warm down there.
+
+[03:12:00] Art Bell:  
+Yep.
+
+[03:12:01] Caller 69 (Scott):  
+Now as they're migrating further north into Mexico, the United States, and everything else, their northern migration is stopped. You know there haven't been many reports since what September, October, and then all of a sudden, boom, we have this one here last week.
 
 [03:12:12] Art Bell:  
 True.
@@ -5642,7 +5678,13 @@ Don't really know.
 [03:25:22] Art Bell:  
 Yeah, that's typical. In country, rarely do you know. That's true.
 
-How's it? How's the weather there? It's pretty cold, I imagine.
+How's it?
+
+[03:25:26] Caller 75 (Heavy Barrel):  
+No, we don't.
+
+[03:25:27] Art Bell:  
+How's the weather there? It's pretty cold, I imagine.
 
 [03:25:30] Caller 75 (Heavy Barrel):  
 Not bad. It's about like Arizona was in the early morning. It's about forties, fifties.

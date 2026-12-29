@@ -326,7 +326,13 @@ So that's that puts you in a good mood right away, just being there.
 Right away.
 
 [00:22:51] Art Bell:  
-Right away. Absolutely. Hold on, we're here at the bottom of the hour. Just incredible stuff. I'm Art Bell. Nancy Sinatra is here. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on `artbell.com`. Hit the library link to a secure server to order. Call now 1-888-727-5505.
+Right away. All right.
+
+[00:22:52] Nancy Sinatra:  
+Absolutely.
+
+[00:22:53] Art Bell:  
+Hold on, we're here at the bottom of the hour. Just incredible stuff. I'm Art Bell. Nancy Sinatra is here. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on `artbell.com`. Hit the library link to a secure server to order. Call now 1-888-727-5505.
 
 [00:28:38] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -905,7 +911,13 @@ If this is so, if all of these signs which seem so strong right now, and they ar
 Well, the way it will really unfold, the event that will trigger this last great war will be a dispute over Jerusalem, and it's it was predicted by the prophet Zechariah, chapter 12, verses 2 and 3 of his prophecies, where he said, "I will make Jerusalem a burdensome stone to all nations," and that because of this dispute between the returned Israelites and the surrounding nations, who are all Muslim, he said, because of this, all nations would eventually gather for war, and that war would break out over this issue. And he even gives the battle plan. It talks about the fact that this leader from the extreme north of reborn Israel will lead a confederacy of all of the surrounding nations, which are all Muslim. So this, you go to the extreme north of Israel. There's only one nation there. It's Russia. It says that this great northern power, Russia, would arm all of these surrounding nations with lethal weapons, and then lead them great war, where they will come down on Israel, and then that will trigger the West to be brought in, and they will bring a great army in there to fight and decimate the Russian-led Muslim confederacy, and then there will be met by another power who will come into the Middle East, which is the Asians. Will bring 200 million soldiers into war there.
 
 [01:37:56] Art Bell:  
-That would be the last great war, all right. Oh yeah, and it would become nuclear very quickly.
+That would be the last great war, all right.
+
+[01:37:58] Hal Lindsey:  
+Oh yeah.
+
+[01:37:59] Art Bell:  
+And it would become nuclear very quickly.
 
 [01:38:02] Hal Lindsey:  
 It sure talks about things that sound like nuclear because what it calls fire and brimstone, and it talks about a third of the population of the Earth being killed by fire and brimstone, and by what looks like a shower of asteroids hitting the Earth, it says that a shower of these asteroid-looking things hit the Earth, and then the atmosphere is rolled back on itself, and things begin to disintegrate. So I think he's describing a nuclear war.
@@ -965,16 +977,40 @@ That's correct.
 There are physical abnormalities. We have yet remains to be seen, you know, whether they will live natural lives or what. We've talked a lot about this on my website, `hallindsey.com`, where we've gone into this at great length. And I think man is playing with fire.
 
 [01:44:46] Art Bell:  
-Well, you know, an interesting thing. I mean, just to speculate, the first cloned a child apparently is the clone of a very rich Arab man, and so, it's kind of interesting that it would be a rich Arab man. Yep. With what we may have ahead of us,
+Well, you know, an interesting thing. I mean, just to speculate, the first cloned a child apparently is the clone of a very rich Arab man, and so, it's kind of interesting that it would be a rich Arab man.
 
-[01:45:14] Hal Lindsey:  
-It could be. Could prove to be very interesting. Here is another. You remember the movie, The Boys from Brazil?
+[01:45:09] Hal Lindsey:  
+Yep.
 
-[01:45:22] Art Bell:  
-I sure do. It was way ahead of its time, wasn't it?
+[01:45:10] Art Bell:  
+With what we may have ahead of us.
+
+[01:45:12] Hal Lindsey:  
+It could be.
+
+[01:45:13] Art Bell:  
+Mm-hmm.
+
+[01:45:13] Hal Lindsey:  
+Could prove to be very interesting.
+
+[01:45:15] Art Bell:  
+Here's another.
+
+[01:45:16] Hal Lindsey:  
+You know, you remember the movie, The Boys from Brazil?
+
+[01:45:21] Art Bell:  
+I sure do.
+
+[01:45:22] Hal Lindsey:  
+That was way ahead of its time, wasn't it?
+
+[01:45:23] Art Bell:  
+It sure was.
 
 [01:45:24] Hal Lindsey:  
-It sure was. And that's frightening. What can be produced? I mean, you just never know. I mean, even in that movie, which you know, it wasn't based on just imagination. They were Mengele was definitely trying to reproduce an Adolf Hitler.
+And that's frightening. What can be produced? I mean, you just never know. I mean, even in that movie, which you know, it wasn't based on just imagination. They were Mengele was definitely trying to reproduce an Adolf Hitler.
 
 [01:45:44] Art Bell:  
 But well, you're going to love this. The doctor doing this said that two of the three pregnancies were developing in Russia and one in a in quotes Islamic state, and that they were six to nine weeks along.
@@ -1196,7 +1232,7 @@ I did a series of videos on the prophetic development, and the first one is call
 Okay.
 
 [02:15:23] Hal Lindsey:  
-1-800-TITUS-35. And you know what I did in the late twentieth century? I was astounded because it just kind of gathers up all the things that began to happen in the twentieth century. Like we rode into the twentieth century on horseback, we rode out on space vehicles.
+1-800-TITUS-35. And you know what I did in the late great twentieth century? I was astounded because it just kind of gathers up all the things that began to happen in the twentieth century. Like we rode into the twentieth century on horseback, we rode out on space vehicles.
 
 [02:15:43] Art Bell:  
 Yeah.

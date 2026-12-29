@@ -1974,10 +1974,22 @@ You know, but we have good magnets nowadays.
 Uh huh.
 
 [01:38:39] Caller 33:  
-That is considered an explosion. Now, when you put those two wheels, one larger than the other, together with a good drive shaft and the teeth.
+That is considered an explosion. Now, when you put those two wheels, one larger than the other, together with a good drive shaft -
+
+[01:38:50] Art Bell:  
+Yep.
+
+[01:38:50] Caller 33:  
+And that -
+
+[01:38:50] Art Bell:  
+Yep, yep.
+
+[01:38:51] Caller 33:  
+And the teeth.
 
 [01:38:52] Art Bell:  
-Yeah, I got all that. But what is it? What is it?
+Yep, I got all that. But what is it? What is it?
 
 [01:38:55] Caller 33:  
 What?

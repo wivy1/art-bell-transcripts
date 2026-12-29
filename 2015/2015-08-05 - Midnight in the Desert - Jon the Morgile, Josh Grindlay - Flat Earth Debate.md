@@ -1094,10 +1094,16 @@ Jon, Jon, Jon, you weren't- Jon.
 Read history and understand what Newton did. Read the Principia and understand. Newton was trying to explain acceleration, force, and mass, and gravity was his way of understanding and explaining why we are bound to the ground that we're standing on.
 
 [01:02:00] Jon the Morgile:  
-That's a theory,
+That's a theory.
 
 [01:02:01] Josh Grindlay:  
-Uh huh. And with a certain acceleration, the very simple laws of motion that Newton so brilliantly derived explain to umpteen decimal places why objects move as they do. It's all because of a force, the gravitational force, acting on them. That objects are accelerated when they fall at 32 feet per second per second.
+And why objects fall,
+
+[01:02:01] Jon the Morgile:  
+Uh huh.
+
+[01:02:02] Josh Grindlay:  
+and, and with a certain acceleration, the very simple laws of motion that Newton so brilliantly derived explain to umpteen decimal places why objects move as they do. It's all because of a force, the gravitational force, acting on them. That objects are accelerated when they fall at 32 feet per second per second.
 
 [01:02:25] Jon the Morgile:  
 So, do you agree that inertia is possibly an electromagnetic force?

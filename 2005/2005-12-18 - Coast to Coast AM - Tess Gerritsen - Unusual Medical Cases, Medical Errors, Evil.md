@@ -787,7 +787,13 @@ Yes, I did. My mother lived in a demon haunted world. Let's put it that way. She
 No kidding.
 
 [01:07:36] Tess Gerritsen:  
-I grew up with mediums, psychic mediums, sitting around our dinner table, and we had we people would go into trances over dessert in our house. What? And I just I was surrounded by this. My mother would always oh tell me stories about ghosts that she had seen in China, and she was she firmly believes in ghosts because she has seen them herself.
+I grew up with mediums, psychic mediums, sitting around our dinner table, and we had we people would go into trances over dessert in our house.
+
+[01:07:50] Art Bell:  
+What?
+
+[01:07:51] Tess Gerritsen:  
+And I just I was surrounded by this. My mother would always oh tell me stories about ghosts that she had seen in China, and she was she firmly believes in ghosts because she has seen them herself.
 
 [01:08:01] Art Bell:  
 And so have many of my listeners. I mean, yeah, it's another area of interest. You know, obviously there cannot be ghosts if there are not spirits who live beyond death. So I have a great interest in these ghost stories, and there are millions and millions of them. Again,

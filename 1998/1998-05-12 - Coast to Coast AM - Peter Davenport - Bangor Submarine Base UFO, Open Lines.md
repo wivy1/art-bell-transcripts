@@ -662,7 +662,13 @@ Oh my, oh my, oh my! All right. So there we are, and that's where we sit now. Bu
 Yeah, that would be great. I know they're working on it. They did mention it last night when I interviewed in their studios for the news clip last night, and I know that late last night they were still trying to get the rights to use it for their news.
 
 [01:01:56] Art Bell:  
-Well, in more ways than one, this is a very strange day because, as you know, India lit off three and caught our security people, intelligence people, napping. They were all home in bed asleep, even with the hours of notice that we had. And there's just some pretty strange times, Peter. Yeah. Pretty strange times, and I would think the reason I mention that is I would think that these, whatever they are, these objects that we see, have a disproportionate interest in our nuclear facilities.
+Well, in more ways than one, this is a very strange day because, as you know, India lit off three and caught our security people, intelligence people, napping. They were all home in bed asleep, even with the hours of notice that we had. And there's just some pretty strange times, Peter.
+
+[01:02:17] Peter Davenport:  
+Yeah.
+
+[01:02:17] Art Bell:  
+Pretty strange times, and I would think the reason I mention that is I would think that these, whatever they are, these objects that we see, have a disproportionate interest in our nuclear facilities.
 
 [01:02:34] Peter Davenport:  
 That could be. I wouldn't be surprised if that were the case. There is a story circulating about Chernobyl in 1986 when it blew up. April '86, I think it was when it blew its top.

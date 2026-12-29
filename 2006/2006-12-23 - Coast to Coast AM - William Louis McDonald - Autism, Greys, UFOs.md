@@ -761,7 +761,13 @@ Yeah, but autistics are well able to reproduce. I mean, I'm barely touched by it
 Autism is genetically passed on. We know that for certain, or not?
 
 [01:57:51] William Louis McDonald:  
-Well, again, all the research indicates that there is a parental heritage or heritage along the patrilineal line in many families. However, autism also occurs spontaneously in families where there is no known history. Now,
+Well, again, all the research indicates that there is a parental heritage or heritage along the patrilineal line in many families. However, autism also occurs spontaneously in families where there is no known history.
+
+[01:58:12] Art Bell:  
+Hmm.
+
+[01:58:13] William Louis McDonald:  
+Now, both of those statements are fa-
 
 [01:58:13] Art Bell:  
 It would have to with those kinds of numbers that you've cited, and you are correct about it. Would have to

@@ -391,7 +391,7 @@ And the guy is still living.
 No, you mean like Wile E. Coyote, man? Boom! Plastered against the train.
 
 [00:39:57] Caller 5:  
-Oh, he's the only person. Matter of fact, when I seen that Bruce Willis movie, I was thinking of that guy because I was like, he's the only person I've ever known that's had those type of things happen. Ah. Kind of strange, you know.
+Oh, he's the only person. Matter of fact, when I seen that Bruce Willis movie, I was thinking of that guy because I was like, he's the only person I've ever known that's had those type of things happen. Kind of strange, you know.
 
 [00:40:08] Art Bell:  
 Ah, that's not only strange. That may be exactly what we're talking about here. Do you know what became of him?
@@ -958,7 +958,13 @@ And we were talking about CC.
 Yes. The beautiful, actually beautiful little kid. Yes.
 
 [01:08:49] Caller 11 (Susan):  
-Just adorable. Yes. But I don't believe that the hair coat difference is not. Okay, let me start that over. I think hair coat is genetic, and they wrote in the article that it's not genetically linked.
+Just adorable.
+
+[01:08:50] Art Bell:  
+Yes.
+
+[01:08:52] Caller 11 (Susan):  
+But I don't believe that the hair coat difference is not. Okay, let me start that over. I think hair coat is genetic, and they wrote in the article that it's not genetically linked.
 
 [01:09:06] Art Bell:  
 Right.

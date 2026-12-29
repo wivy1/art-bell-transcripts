@@ -2030,7 +2030,13 @@ That's the only only way I can put it. I'm being honest with you. I can't, you k
 All right, Art.
 
 [02:49:36] Art Bell:  
-All right. Talk to you later. Now. Thank you. Now, you know, before you screw up your face and go, Yeah, right, sure. I want you to think about something. The CIA, the other day, was a subject on Nightline. Just announced, they have been doing working with psychics for 20 years, to the tune of $20 million. Moreover, they continue to do so right now. Now you think about that. If the CIA is willing to indulge a 20-year project, if they believe that remote viewing can be done, then to doubt there are powers of the mind that we have not yet explored or developed is very naive indeed. So I am a skeptic, but I am also very, very curious. East of the Rockies, you're on the air. Hi.
+All right.
+
+[02:49:36] Caller 23 (Kevin):  
+Talk to you later now.
+
+[02:49:37] Art Bell:  
+Thank you. Now, you know, before you screw up your face and go, Yeah, right, sure. I want you to think about something. The CIA, the other day, was a subject on Nightline. Just announced, they have been doing working with psychics for 20 years, to the tune of $20 million. Moreover, they continue to do so right now. Now you think about that. If the CIA is willing to indulge a 20-year project, if they believe that remote viewing can be done, then to doubt there are powers of the mind that we have not yet explored or developed is very naive indeed. So I am a skeptic, but I am also very, very curious. East of the Rockies, you're on the air. Hi.
 
 [02:50:37] Caller 24:  
 Good morning, Art.

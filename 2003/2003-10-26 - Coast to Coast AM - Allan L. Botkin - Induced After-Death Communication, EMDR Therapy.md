@@ -869,7 +869,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Hi there, Dr. Allan Botkin is my guest. We're talking about communications across the veil, not just across street, city, or the world, but across the veil that separates life and death. And we'll be right back. I recall a 60 Minutes story about a woman who had an aneurysm in her brain. I'm sure you recall this, and they killed her. They iced down her body until all vital signs stopped, and for 40 or 45 minutes they operated on this woman. Went in, clipped out the aneurysm because she had no blood pressure, because she had no beating heart. Sewed her up, warmed her up, returned her to life. She had a near-death experience, and I recall they interviewed some. And of course, everybody, you know, it was a 60-minute. But maybe she didn't have an NDE. I can't, just really can't remember. But they interviewed a doctor about the whole affair, and the guy from 60 Minutes at the end of the piece was like shaking his head. He was going, "Where was she for that 40 minutes?" And then they interviewed some doctor, and the doctor said something like, "Well, you know, here's what happened: the brain is dying from the outside in, and as that process occurs, dopamine is released, so that the person's having a pleasant experience. And what they're seeing is indeed a center light, the center of the brain, as their brain shrinks toward complete death." That's what doctors like to say. And you suggest, doctor, that they ought to come have this experience before they say too much, huh?
 
 [01:07:14] Allan L. Botkin:  
-Yeah, I. Whether it's an NDE or ADC or induced ADC, there's something like I said that's very convincing about it. And whether you begin as a skeptic or a believer. It's very, very convincing.
+Yeah, I. Whether it's an NDE or ADC or induced ADC, there's something like I said that's very convincing about it.
+
+[01:07:25] Art Bell:  
+Mm-hmm.
+
+[01:07:25] Allan L. Botkin:  
+And whether you begin as a skeptic or a believer. It's very, very convincing.
 
 [01:07:33] Art Bell:  
 All right, let's try again. How specifically do you induce an ADC?
@@ -1445,7 +1451,7 @@ Thank you.
 Ah, all right. You were about to talk to us about the. You said you had 98%, and then you had 2% that you couldn't move, couldn't get to have this experience.
 
 [01:48:43] Allan L. Botkin:  
-Yeah. When that was happening, I actually considered the idea of offering this to people and actually guaranteeing the results. If you don't have an ADC, you don't owe me anything, kind of. Which of course would be unheard of in the field of psychology or even medicine, for that matter.
+Yeah. Yeah. When that was happening, I actually considered the idea of offering this to people and actually guaranteeing the results. If you don't have an ADC, you don't owe me anything, kind of. Which of course would be unheard of in the field of psychology or even medicine, for that matter.
 
 [01:49:05] Art Bell:  
 Certainly would.
@@ -2120,7 +2126,13 @@ Matter of fact, one way of looking at this is by giving a person eye movement. Y
 Well, right. I suppose so.
 
 [02:27:57] Allan L. Botkin:  
-I suppose that's true. Now I realize now, and I want to hedge a little bit and say what I'm talking about now is very speculative.
+Right.
+
+[02:27:58] Art Bell:  
+I suppose that's true.
+
+[02:27:59] Allan L. Botkin:  
+Now I realize now, and I want to hedge a little bit and say what I'm talking about now is very speculative.
 
 [02:28:07] Art Bell:  
 Oh well, I'm guessing many will suggest the whole subject is awfully speculative. But that's all right. An awful lot of other people understand that what they're hearing is of great value. Thank you. Hold on, Doctor Botkin. We'll get back to you shortly. A quick break. And yes, we are taking phone calls for Dr. Botkin, and if you have questions, and I bet you do, from the high desert, this is Coast to Coast AM.

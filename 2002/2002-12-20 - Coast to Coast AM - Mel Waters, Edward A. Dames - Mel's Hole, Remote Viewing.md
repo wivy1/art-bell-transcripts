@@ -1795,7 +1795,13 @@ Well, yeah, actually, sometimes they truly are. Yes, it's true. Sometimes cats a
 Let's talk about this Roswell event.
 
 [01:40:43] Art Bell:  
-Yeah, let's. You say you've got the definitive word on Roswell, the final word. Oh, you do, huh?
+Yeah, let's. You say you've got the definitive word on Roswell, the final word.
+
+[01:40:48] Edward A. Dames:  
+Far as I'm concerned.
+
+[01:40:49] Art Bell:  
+Oh, you do, huh?
 
 [01:40:50] Edward A. Dames:  
 The final word.
@@ -1861,7 +1867,13 @@ A little bit like The Matrix when you think about it, the creation of something 
 I'm saying there's a physical mass accumulation at the point of projection, and that you can the projecting at the projection booth, you can program the projector to transmit anything you want, and you can imagine the effect down here. We know what the effects are. There's a good analogy when British explorers and earlier in the last century, anthropologists took motion picture projectors into the into Africa.
 
 [01:48:03] Art Bell:  
-Yes. Yes. Is it like, Ed, is it like teleportation? In other words, are the original materials, let's say, on Mars?
+Yes. Yes. Is it like, Ed, is it like teleportation? In other words, are the original materials,
+
+[01:48:11] Edward A. Dames:  
+Negative.
+
+[01:48:11] Art Bell:  
+Let's say, on Mars?
 
 [01:48:13] Edward A. Dames:  
 Negative.
@@ -2179,7 +2191,13 @@ Thank you. I'll miss you too. Although I think we've just arranged to probably s
 Probably two. Come, come, come to the islands, and then we'll go to this other place too.
 
 [02:04:10] Art Bell:  
-The islands? That's a lock, Ed. Okay, good. No problem. We'll come to the islands. However, I still have the same personal reluctance, believe it or not, to engage in remote viewing myself, and I've never really been able to put my finger on why, Ed.
+The islands? That's a lock, Ed.
+
+[02:04:12] Edward A. Dames:  
+Okay, good.
+
+[02:04:13] Art Bell:  
+No problem. We'll come to the islands. However, I still have the same personal reluctance, believe it or not, to engage in remote viewing myself, and I've never really been able to put my finger on why, Ed.
 
 [02:04:29] Edward A. Dames:  
 I respect that. Many of my students have asked me, "Why do you think Art is like that?" We've all war game that sat around at lunches and said, "You know, maybe it's this, maybe it's that." You know,

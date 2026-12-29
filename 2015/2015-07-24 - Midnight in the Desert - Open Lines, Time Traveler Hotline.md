@@ -435,11 +435,14 @@ Ah, my headset is not working. Damn it.
 [00:41:03] Art Bell:  
 I see.
 
-[00:41:04] Caller 4 (Dobie):  
-I think
+[00:41:04] Art Bell:  
+I think it's-
+
+[00:41:05] Caller 4 (Dobie):  
+Well-
 
 [00:41:05] Art Bell:  
-It's same problem the first caller had.
+Same, same problem the first caller had.
 
 [00:41:07] Caller 4 (Dobie):  
 Yeah, I'll call back, man.

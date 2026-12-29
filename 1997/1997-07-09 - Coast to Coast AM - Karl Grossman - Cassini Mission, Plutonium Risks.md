@@ -2198,7 +2198,19 @@ I was introduced to it by a woman.
 Figures.
 
 [02:16:09] Caller 20:  
-14 years old. Seduced. You could call it that. I did. Many many female vampires are also sucky by.
+I was 14 years old.
+
+[02:16:10] Art Bell:  
+Seduced.
+
+[02:16:13] Caller 20:  
+Hmm. It- you could call it that.
+
+[02:16:15] Art Bell:  
+I did.
+
+[02:16:15] Caller 20:  
+Many, many female vampires are also succubi.
 
 [02:16:20] Art Bell:  
 Yeah, I'm sure.
@@ -2534,7 +2546,13 @@ In the signature.
 Yes.
 
 [02:30:20] Art Bell:  
-There is a Dr. Levengood. Yes. I'm sure you know him. Have they sent samples to Dr. Levengood?
+There is a Dr. Levengood.
+
+[02:30:22] Caller 21 (Marianne Koch):  
+Yes.
+
+[02:30:22] Art Bell:  
+I'm sure you know of him. Have they sent samples to Dr. Levengood?
 
 [02:30:26] Caller 21 (Marianne Koch):  
 Well, that's why it surprised me that Skip didn't say a word. Skip's the one that's supposed to. I mean, Skip's the one that's supposed to have taken the samples and sent them there.
@@ -2948,7 +2966,13 @@ Oh man!
 And I screamed her name. I can see this like a movie in my head all my life, and I'm 41.
 
 [02:44:55] Art Bell:  
-Men in black with needles. Yes. That's horrible.
+Men in black with needles.
+
+[02:44:56] Caller 25:  
+Yes.
+
+[02:44:56] Art Bell:  
+That's horrible.
 
 [02:44:57] Caller 25:  
 I know, and I remember it to this day.

@@ -1457,6 +1457,9 @@ Hi, hi.
 [01:52:08] Art Bell:  
 Yeah, I don't know about "funny." "That was"... I can hear "that was" and then something.
 
+[01:52:12] Barbara McBeath:  
+Mm-hmm.
+
 [01:52:12] Brendan Cook:  
 Mm-hmm.
 

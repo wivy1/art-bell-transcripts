@@ -284,7 +284,19 @@ So I'm telling you, the advice I'm giving you is not necessarily what a real man
 Out of trouble. All right. There are a lot of people wandering about with concealed permits. Suppose you see some guy backing out of a bank. He's just robbed a bank, and by happenstance, you're there. What are your options? Can you try and stop this man? Can you use any sort of force?
 
 [00:24:16] Alexander Jason:  
-Let's clearly define that. You let's say you hear the bank alarm, the big bell going off, and he's running out with a money bag, and someone's running after, and the people in the bank are coming to say, "Stop, thief! Thief! Robbed the bank!"
+Let's clearly define that. You- let's say you hear the bank alarm, the-
+
+[00:24:21] Art Bell:  
+That's right.
+
+[00:24:22] Alexander Jason:  
+Big bell going off, and he's running out with a money bag, and-
+
+[00:24:25] Art Bell:  
+Right.
+
+[00:24:25] Alexander Jason:  
+And someone's running after, and the people in the bank are coming to say, "Stop, thief! Thief! Robbed the bank!"
 
 [00:24:29] Art Bell:  
 Right.
@@ -1684,7 +1696,13 @@ Because the reason if someone asks you, well, why did you shoot him? You say, I'
 Suppose you were saying. Suppose you said, "Well, I thought she was being raped."
 
 [02:09:07] Alexander Jason:  
-Well, good luck. Good luck. Yeah, I mean, if you can convince the police of that, and then perhaps the DA and perhaps a jury, then you know, fine. I mean, that's probably happened.
+Well, you know, good luck.
+
+[02:09:10] Art Bell:  
+Good luck.
+
+[02:09:10] Alexander Jason:  
+You know, I mean, if you can convince the police of that, and then perhaps the DA and perhaps a jury, then you know, fine. I mean, that's probably happened.
 
 [02:09:19] Art Bell:  
 That would be a certainly a better line than I was jealous and angry.

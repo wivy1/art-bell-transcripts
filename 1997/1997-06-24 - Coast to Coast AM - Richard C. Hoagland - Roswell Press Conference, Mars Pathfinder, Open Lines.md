@@ -1319,7 +1319,13 @@ I second that emotion. All right,
 My fax number. Hey, CNN, are you listening? My fax number is area code 702-727-8499, and I will call then when I get the fax and confirm that in fact they have sent it.
 
 [01:42:06] Caller 17:  
-I hope they do send it. I do too. I'm one of those many, many minions who called the was it Arizona Republic.
+I hope they do send it.
+
+[01:42:08] Art Bell:  
+I do too.
+
+[01:42:09] Caller 17:  
+I'm one of those many, many minions who called the, was it Arizona Republic?
 
 [01:42:14] Art Bell:  
 Yes,

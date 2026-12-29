@@ -1691,10 +1691,16 @@ Deep, deep canyons, like in Switzerland, the Lake Valley region of British Colum
 Pahrumpians.
 
 [02:01:52] Edward A. Dames:  
-Why not? I've never been there. I heard they're pretty nice. Something like that.
+Why not? I've never been there. I heard they're pretty nice.
+
+[02:01:55] Art Bell:  
+They are.
+
+[02:01:56] Edward A. Dames:  
+Something like that, yeah.
 
 [02:01:57] Art Bell:  
-Yeah. Yes. Well, okay. That's something people always ask about, and of course, they always want to know. Well, okay, when? And you're now saying close soon, 2005, 2007. That span.
+Yes. Well, okay. That's something people always ask about, and of course, they always want to know. Well, okay, when? And you're now saying close soon, 2005, 2007. That span.
 
 [02:02:12] Edward A. Dames:  
 That's just a guess, and it's going to be coincident with the beginning with the popping when you see the North Koreans pop a nuclear weapon, which is the madness par excellence. Nuclear weapons are madness to begin with. When that happens, all bets are off. I have nothing more to say.

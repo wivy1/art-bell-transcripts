@@ -77,7 +77,13 @@ Yes, yes.
 Do you have? Do you think that has something to do with what they're doing in Iraq? Or I mean, Iran?
 
 [00:14:09] Art Bell:  
-No, I well only in a loose sense. It may be related to terrorism. My guesses about what these so-called chemtrails are range pretty much from a mass inoculation because they know you know something's happening. That's one possibility. Yeah. The other that I strongly consider is whether an attempt at weather modification. I believe it's one of those two. That's my best guess.
+No, I well only in a loose sense. It may be related to terrorism. My guesses about what these so-called chemtrails are range pretty much from a mass inoculation because they know you know something's happening. That's one possibility.
+
+[00:14:30] Caller 2:  
+Yeah, you know—
+
+[00:14:30] Art Bell:  
+And the other that I strongly consider is whether an attempt at weather modification. I believe it's one of those two. That's my best guess.
 
 [00:14:39] Caller 2:  
 Because you know with Saddam Hussein over there, and they say they're going to him next, you know, for the terrorists.
@@ -1301,7 +1307,19 @@ It just wasn't. It wasn't possible for me. I couldn't do it. I couldn't do it. I
 Yeah.
 
 [00:57:51] Art Bell:  
-I know I did. That's what I was doing. That's all I was doing all day long, and right up until airtime. And it put me in a sort of a state of shock, and it happened in the whole country. Yeah. Weird things. I mean, our economy got slammed, and look what's happening to the airlines, and people aren't flying, and it's just it's still very weird.
+I know I did. That's what I was doing. That's all I was doing all day long, and right up until airtime. And it put me in a sort of a state of shock, and it happened in the whole country.
+
+[00:58:01] Leland Gregory:  
+Yeah.
+
+[00:58:02] Art Bell:  
+Weird things. I mean, our economy got slammed, and look what's happening to the airlines, and people
+
+[00:58:07] Leland Gregory:  
+Mm-hmm.
+
+[00:58:07] Art Bell:  
+aren't flying, and it's just it's still very weird.
 
 [00:58:10] Leland Gregory:  
 It was devastating, and you know, for me personally, I had the I had all my eggs in the basket of that one day of publicity.
@@ -4413,7 +4431,13 @@ Hello, Art. This is Wade. Calling you from Louisville, Kentucky. Listening to yo
 Yes, sir.
 
 [02:20:27] Caller 12 (Wade):  
-Yeah, I heard on the Cleveland radio about 3:30 about George Harrison dying. Right. And you know, I'm kind of young. I'm 27, and but I was deeply appreciative of George Harrison's music. I still mostly listen to older style music, you know, from Zeppelin and on. But Harrison had a really deep, deep passion about his music.
+Yeah, I heard on the Cleveland radio about 3:30 about George Harrison dying.
+
+[02:20:32] Art Bell:  
+Right.
+
+[02:20:33] Caller 12 (Wade):  
+And you know, I'm kind of young. I'm 27, and but I was deeply appreciative of George Harrison's music. I still mostly listen to older style music, you know, from Zeppelin and on. But Harrison had a really deep, deep passion about his music.
 
 [02:20:48] Art Bell:  
 Sure, he did.

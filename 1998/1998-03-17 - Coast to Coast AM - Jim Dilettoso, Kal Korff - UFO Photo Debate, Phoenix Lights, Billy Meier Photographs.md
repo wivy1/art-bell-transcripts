@@ -1190,7 +1190,7 @@ Data that's over a year old.
 Hey, that's fair. Do you recall how you came upon this video?
 
 [01:35:43] Kal Korff:  
-Yeah. What happened? And I posted. And I told Peter Davenport this. Does this upset me, Art? There are some people out there that seem to enjoy. Bed wrong.
+Yeah. What happened? And I posted. And I told Peter Davenport this, 'cause this upset me, Art. There are some people out there that seem to enjoy. Bed wrong.
 
 [01:35:55] Art Bell:  
 All right. I told Peter Davenport this.

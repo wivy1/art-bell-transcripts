@@ -1809,7 +1809,13 @@ That's right.
 And I was just wondering if
 
 [02:27:13] Art Bell:  
-Those three objects might be the same three objects that were the subject of the fax.
+Those three objects might be the same three objects that were-
+
+[02:27:17] Caller 4 (Dan):  
+Yep.
+
+[02:27:17] Art Bell:  
+The subject of the fax.
 
 [02:27:18] Caller 4 (Dan):  
 Right.

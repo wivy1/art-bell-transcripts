@@ -1984,7 +1984,13 @@ Okay, now I know who you are.
 My name is Lady Pythia.
 
 [02:15:26] Art Bell:  
-Yes, yes. I have your email. Yeah. You know, I guess it's proper to ask Albert about people who are disabled. Obviously, this is a way to leave an unfortunate physical reality and be free.
+Yes, yes. I have your email.
+
+[02:15:29] Caller 5 (Lady Pythia):  
+Yeah.
+
+[02:15:30] Art Bell:  
+And, you know, I guess it's proper to ask Albert about people who are disabled. Obviously, this is a way to leave an unfortunate physical reality and be free.
 
 [02:15:44] Albert Taylor:  
 Right.

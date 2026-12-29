@@ -344,7 +344,7 @@ To comment finally about two things: the UFO video in space that was captured du
 Oh yes, of course I've seen it. Yes.
 
 [00:33:15] Robert Kiviat:  
-Now, so you know the shape and the structure.
+Now, so you know the shape and the structure of the whole thing.
 
 [00:33:17] Art Bell:  
 Oh sure. Hey, listen, it's a match for this baby. There's no question about it. It's the same thing.
@@ -1207,10 +1207,10 @@ Disturbing. What a shadow form is, Art, is just that. It is a shadow, nothing mo
 No, that's the big question. What is it a shadow of?
 
 [01:50:25] Ed Dames:  
-Well, in order to have a shadow, you have to have backlighting. That's right.
+Well, in order to have a shadow, you have to have backlighting, right?
 
 [01:50:28] Art Bell:  
-Yes, of course.
+That's right. Yes, of course.
 
 [01:50:29] Ed Dames:  
 It's a shadow of a ghost.
@@ -1771,7 +1771,19 @@ All right. If this false prophet comes and begins to deliver mankind, or apparen
 More than that, a miracle worker in addition to a prophet. Yes.
 
 [02:25:17] Art Bell:  
-So, I mean, after all, 2,500 years ago, if we were all, Ed, if we were all facing death, then there is no way we would not regard such person for working miracles that would head off extinction, death-the worst-case scenario-not just for us, but for all of mankind. At least when we pass, we have some idea that mankind shall continue. Somebody of that magnitude would indeed be considered a god.
+So, I mean, after all, if-
+
+[02:25:20] Ed Dames:  
+2,500 years ago, a warning-
+
+[02:25:22] Art Bell:  
+If we were all, Ed, if we were all facing death,
+
+[02:25:25] Ed Dames:  
+Mm-hmm.
+
+[02:25:26] Art Bell:  
+then there is no way we would not regard such person for working miracles that would head off extinction, death-the worst-case scenario-not just for us, but for all of mankind. At least when we pass, we have some idea that mankind shall continue. Somebody of that magnitude would indeed be considered a god.
 
 [02:25:46] Ed Dames:  
 That's correct. I agree with you fully. But there's a cost. There's a cost to be paid, and I need not say what that cost is. Scripture says what it is. There's a cost. You must receive the mark of the beast.

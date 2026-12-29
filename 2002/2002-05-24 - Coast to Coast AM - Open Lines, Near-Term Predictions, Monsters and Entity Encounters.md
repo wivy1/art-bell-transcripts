@@ -400,7 +400,19 @@ What do you think? Hold it. Hold it. Slow down. What? What? What video footage?
 I have video footage of someone being brought back through a closed window, and they were not in solid form. And I need to get this to you. I need an address as well before we hang up. I need an address.
 
 [00:46:48] Art Bell:  
-No, we do not. We're not accepting mail like that. Here's what you've got to do. Oh. Listen to me very carefully. All right. Find a friend who owns a computer.
+No, we do not. We're not accepting mail like that. Here's what you've got to do.
+
+[00:46:52] Caller 5 (Terry):  
+Oh.
+
+[00:46:53] Art Bell:  
+You listen to me very carefully, all right?
+
+[00:46:54] Caller 5 (Terry):  
+Yes.
+
+[00:46:55] Art Bell:  
+Find a friend who owns a computer.
 
 [00:46:57] Caller 5 (Terry):  
 Oh yes.
@@ -712,16 +724,22 @@ Hi.
 Oh, it's me.
 
 [00:56:48] Art Bell:  
-It's you. Yes. Where are you?
+It's you.
+
+[00:56:48] Caller 8:  
+Hi.
+
+[00:56:49] Art Bell:  
+Yes. Where are you?
 
 [00:56:50] Caller 8:  
 I'm in Portland, Oregon.
 
 [00:56:52] Art Bell:  
-Portland? Okay. Yeah,
+Portland? Okay.
 
 [00:56:52] Caller 8:  
-I'm not going to give my name.
+Yeah, I'm not going to give my name.
 
 [00:56:54] Art Bell:  
 That's fine.
@@ -733,7 +751,7 @@ Don't mind.
 No, I don't mind.
 
 [00:56:55] Caller 8:  
-This one has to rape.
+This one has to... um, rape.
 
 [00:56:59] Art Bell:  
 Oh, rape!
@@ -1240,7 +1258,13 @@ Yeah, I'd put that in the category of monster. All right.
 I would. Yeah. It was more like a monster than anything else, but it's always
 
 [01:20:17] Art Bell:  
-If you hadn't snapped out of it, right? What do you think would have happened?
+If you hadn't snapped out of it...
+
+[01:20:20] Caller 12:  
+Right.
+
+[01:20:20] Art Bell:  
+What do you think would have happened?
 
 [01:20:21] Caller 12:  
 Oh my God, I don't know. It was just about to touch me. It was just.

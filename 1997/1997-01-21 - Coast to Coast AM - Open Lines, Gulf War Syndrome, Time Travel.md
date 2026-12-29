@@ -292,7 +292,25 @@ Yes.
 And I realized yesterday what the situation probably was, because if you go through a photographic film, you know he's going to put it out. Somebody's going to put it on film, and somebody else is going to take it off film, and the probability of getting the same resolution back off is tremendously small.
 
 [00:22:32] Art Bell:  
-Sir. Yes. Here's, unless that is you happen to pull the photograph off the website. But that issue completely aside, that photograph had to be taken from Hawaii. I know. Within minutes of when it was taken. I know. That photograph, without any ability to argue, is the same photograph as the one that I received from Courtney Brown.
+All right, sir.
+
+[00:22:33] Caller 7:  
+Yes.
+
+[00:22:33] Art Bell:  
+Here's, unless that is you happen to pull the photograph off the website. But that issue completely aside, that photograph had to be taken from Hawaii
+
+[00:22:45] Caller 7:  
+I know.
+
+[00:22:45] Art Bell:  
+within minutes of when it was taken.
+
+[00:22:49] Caller 7:  
+I know.
+
+[00:22:49] Art Bell:  
+That photograph, without any ability to argue, is the same photograph as the one that I received from Courtney Brown.
 
 [00:22:57] Caller 7:  
 I know, but here's the second point. Here's my big point. What I'm really going to get to is saying that this was never went through the intermediary of film. This was a digital transmission from the original digital signal from his CCD display to - through Courtney Brown to your website because the reason I'm saying that is the film size is the same on the two.
@@ -348,7 +366,13 @@ No, I will have anybody with any point of view on the program, and if you've bee
 Oh yeah, yeah, yeah. I've been doing a reversal, reverse speech on the conversation with Courtney Brown and all that. I know that very well.
 
 [00:25:25] Art Bell:  
-Well, so there you are. No, it's not. No, it's not counterproductive. Counter views are never counterproductive.
+Well, so there you are.
+
+[00:25:26] Caller 8:  
+Oh, yeah.
+
+[00:25:26] Art Bell:  
+No, it's not. No, it's not counterproductive. Counter views are never counterproductive.
 
 [00:25:31] Caller 8:  
 Oh, okay. Because you know, I thought, you know, we were making a lot of progress as far as bringing them out into the light, so everybody could see they're not this big scary thing.
@@ -879,10 +903,22 @@ Are you kidding?
 Yes.
 
 [00:35:39] Caller 14:  
-No. Well, then what really happened? Well, it was something about some guys with dark glasses showing up at his house.
+No. Well, then what really happened?
+
+[00:35:41] Art Bell:  
+Well-
+
+[00:35:42] Caller 14:  
+It was something about some guys with dark glasses showing up at his house.
 
 [00:35:45] Art Bell:  
-Dark suits. Yeah.
+Dark suits.
+
+[00:35:46] Caller 14:  
+Yeah.
+
+[00:35:47] Art Bell:  
+I think.
 
 [00:35:47] Caller 14:  
 What was that all about?
@@ -4152,7 +4188,19 @@ Okay, okay. Is long- it's a long phone number and everything, and it ends up a n
 Israel.
 
 [02:40:36] Caller 57:  
-Yeah. So you. Yeah. And I call a phone company and everything. I got on that and everything. I get, you know, I went through all that with them and says, "Well, you're calling Israel," and says, "Well, okay, that's a, you know, interesting." And I realized what was going on. I got back on. Well, that's sir. I kept trying to get a hold of you,
+Yeah.
+
+[02:40:37] Art Bell:  
+So you're-
+
+[02:40:37] Caller 57:  
+Okay, and I call a phone company and everything. I got on that and everything. I get, you know, I went through all that with them and says, "Well, you're calling Israel," and says, "Well, okay, that's a, you know, interesting." And I realized what was going on. I got
+
+[02:40:51] Art Bell:  
+Well, that's, sir-
+
+[02:40:51] Caller 57:  
+back on. I kept trying to get a hold of you,
 
 [02:40:53] Art Bell:  
 Sir. All right. Well, now we're out of time at the top of the hour here, so give us another call, all right?
@@ -4251,7 +4299,13 @@ A methane bubble?
 Yes, sir. Venting from the ocean floor. He gave a sighting of a recent explosion in Australia, and I was wondering if maybe the picture that was taken with Jose Escamilla's rod next to it may have been, in fact, a methane bubble. I was wondering what you thought about it.
 
 [02:44:27] Art Bell:  
-That is an interesting theory. I will think about it and I will talk to others about it. Basically, the ocean having gas. Yep. All right. Thank you very much. I would suppose scientifically something like that is possible. I don't know. I have been doing a lot of thinking about that. What about that object that traversed the upper atmosphere at one, one hundredth the speed of light. What if something like that were to connect with an airplane in flight? I don't know. I suppose the NTSB is beginning to embrace some pretty wild theories because they have no absolute evidence yet. West of the Rockies, you're on the air. Hi.
+That is an interesting theory. I will think about it and I will talk to others about it. Basically, the ocean having gas.
+
+[02:44:37] Caller 59:  
+Yep.
+
+[02:44:39] Art Bell:  
+All right. Thank you very much. I would suppose scientifically something like that is possible. I don't know. I have been doing a lot of thinking about that. What about that object that traversed the upper atmosphere at one, one hundredth the speed of light. What if something like that were to connect with an airplane in flight? I don't know. I suppose the NTSB is beginning to embrace some pretty wild theories because they have no absolute evidence yet. West of the Rockies, you're on the air. Hi.
 
 [02:45:23] Caller 60 (Leo):  
 Hi, Uncle Art.

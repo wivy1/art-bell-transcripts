@@ -110,7 +110,13 @@ No, and if anyone ever asked me of that, I wouldn't do it for this kind of thing
 Well, then, what form of bad manners are you being accused of?
 
 [00:15:40] Steven M. Greer:  
-By writing in this introduction an account of the meeting, they think that that is somehow terrible. I think what's terrible. They don't deny it. Oh no! In fact, this letter confirms that the meeting took place. That's the other significant thing about the letter. But here's the rub, Art. There is an attempt, I think, to spin this in some direction that tries to take credibility away from what happened.
+By writing in this introduction an account of the meeting, they think that that is somehow terrible. I think what's terrible-
+
+[00:15:49] Art Bell:  
+They don't deny it.
+
+[00:15:51] Steven M. Greer:  
+Oh no! In fact, this letter confirms that the meeting took place. That's the other significant thing about the letter. But here's the rub, Art. There is an attempt, I think, to spin this in some direction that tries to take credibility away from what happened.
 
 [00:16:07] Art Bell:  
 Sure.
@@ -1068,7 +1074,13 @@ They could fetch it up en masse.
 I know.
 
 [01:50:31] Charles Ostman:  
-We have a somewhat different approach. We take a particular molecule, shave it here, add it there, and then say, "Aha! We can deliver this molecule with this particular kind of X virus or whatever it is." And there's of course this whole other thing, range of things called hybrids. And I won't even go into that. But let's just say that anything that can multiply, or attach, or in some way connect to the physiology of living system, at this point, it's like building blocks. You look at the proteins in question, you figure out a structure that works in that context, and you sort of build the thing to suit. However, what I'm trying to get at is, until we have an effective way, and you actually hit the nail very carefully in the head, you said we cannot really reveal how well this can be done because it would, in a sense, expose us to even more aggressive bio threats in the future. Correct. It's a kind of a strange argument, and I'm not saying I like this. I'm just saying this is the way. It's reality.
+We have a somewhat different approach. We take a particular molecule, shave it here, add it there, and then say, "Aha! We can deliver this molecule with this particular kind of X virus or whatever it is." And there's of course this whole other thing, range of things called hybrids. And I won't even go into that. But let's just say that anything that can multiply, or attach, or in some way connect to the physiology of living system, at this point, it's like building blocks. You look at the proteins in question, you figure out a structure that works in that context, and you sort of build the thing to suit. However, what I'm trying to get at is, until we have an effective way, and you actually hit the nail very carefully in the head, you said we cannot really reveal how well this can be done because it would, in a sense, expose us to even more aggressive bio threats in the future.
+
+[01:51:19] Art Bell:  
+That's right.
+
+[01:51:19] Charles Ostman:  
+It's a kind of a strange argument, and I'm not saying I like this. I'm just saying this is the way. It's reality.
 
 [01:51:24] Art Bell:  
 It is reality. And

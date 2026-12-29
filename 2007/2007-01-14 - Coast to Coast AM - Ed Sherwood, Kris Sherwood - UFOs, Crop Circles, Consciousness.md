@@ -992,7 +992,13 @@ Tried to channel it toward more positive ends.
 Well, I agree with you both on that. And I'll tell you what, we're going to end the interview at this point, and I'm going to say thank you both very, very much. Hopefully, we can do another interview short of this hum that we've got with us, and we'll schedule another date and do yet another interview with you. And I would like to get a collection of the MPEGs that you've got and actually get those up on the website. That'll take a little work, but it's going to be worth it. Okay.
 
 [01:55:33] Ed Sherwood:  
-Thank you. We'd love to. Thank you so much. Let's come back, and the images that we've posted on the pages, you know, we can keep, and we can always come back to them and talk more because there's a lot we didn't say about some of the more impressive psychic photography images we have.
+Thank you. We'd love, we'd love to.
+
+[01:55:33] Kris Sherwood:  
+Okay. Thank you so much, Art.
+
+[01:55:34] Ed Sherwood:  
+Let's come back, and the images that we've posted on the pages, you know, we can keep, and we can always come back to them and talk more because there's a lot we didn't say about some of the more impressive psychic photography images we have.
 
 [01:55:48] Art Bell:  
 All right. All right. We'll do that. So for now, Ed and Kris Sherwood, thank you very, very much for being here.
@@ -1274,7 +1280,13 @@ Yeah, you got me following JC there. He knows "insultated" is not a word, right?
 I'm not. I'm not certain of that.
 
 [02:09:28] Caller 14 (Mark):  
-Anyways, I don't want to talk about that. I have an interesting theory about the formation of the moon. Oh. Okay. Actually, I believe that the moon was created at the same time that, or the same event that brought life to Earth. Actually.
+Anyways, I don't want to talk about that. I have an interesting theory about the formation of the moon.
+
+[02:09:35] Art Bell:  
+Oh. Okay.
+
+[02:09:35] Caller 14 (Mark):  
+Actually, I believe that the moon was created at the same time that, or the same event that brought life to Earth. Actually.
 
 [02:09:47] Art Bell:  
 Well, that's entirely possible. Are you referring to the original act of creation, or what?

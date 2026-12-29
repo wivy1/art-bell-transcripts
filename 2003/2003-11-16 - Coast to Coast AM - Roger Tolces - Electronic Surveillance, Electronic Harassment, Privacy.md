@@ -1309,7 +1309,13 @@ He said, you know, you're going to like working for these people because they're
 Right.
 
 [01:38:45] Roger Tolces:  
-He said, just don't say to these people that you can do something that you can't do. Because you're going to end up out. He pointed out in the desert. You know. Yeah. Back in those days, it was pretty barren. He said you're going to end up out there face down. It was good advice.
+He said, just don't say to these people that you can do something that you can't do. Because you're going to end up out. He pointed out in the desert, you know.
+
+[01:38:54] Art Bell:  
+Yeah.
+
+[01:38:54] Roger Tolces:  
+Back in those days, it was pretty barren. He said you're going to end up out there face down. It was good advice.
 
 [01:39:00] Art Bell:  
 Oh, it was. Yeah, there was a lot of lumps out there in the desert, and they don't all just have dirt under them. Yeah.

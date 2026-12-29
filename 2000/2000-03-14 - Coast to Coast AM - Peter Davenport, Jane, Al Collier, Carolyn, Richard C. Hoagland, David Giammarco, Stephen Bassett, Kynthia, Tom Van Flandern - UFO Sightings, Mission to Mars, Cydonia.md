@@ -20,7 +20,13 @@ You're in Austin, Texas now. Okay. Do you want to give us your first name or no 
 Oh, it's Carolyn.
 
 [00:03:14] Art Bell:  
-Carolyn. Yep. So, you're a stewardess.
+Carolyn.
+
+[00:03:14] Carolyn:  
+Yes.
+
+[00:03:14] Art Bell:  
+So, you're a stewardess.
 
 [00:03:15] Carolyn:  
 Ah yes, sir.
@@ -533,7 +539,13 @@ And after seeing it for a second time, your impressions were what?
 It was an okay movie. You know, I was intrigued by the story, but you know, and De Palma certainly is a very technically proficient director and knows how to put a lot of style into his, you know, his work on screen. But as I mentioned last week, I just found you know the character development really shallow and a lot of the lines pretty clunky and it was the writing. I you know by the end of the film, you know I was pretty intrigued with it. I thought the ending was the strongest part of the film.
 
 [00:34:02] Art Bell:  
-Sure. Oh, I agree. Yeah. I certainly agree. But I it was not to me as Contact was. It was not a memorable film that indelibly is imprinted on my brain for all time. Not that level of movie.
+Sure. Oh, I agree.
+
+[00:34:04] David Giammarco:  
+Yeah.
+
+[00:34:05] Art Bell:  
+I certainly agree. But I it was not to me as Contact was. It was not a memorable film that indelibly is imprinted on my brain for all time. Not that level of movie.
 
 [00:34:17] Richard C. Hoagland:  
 Well, but remember, you deal with this subject matter almost every night. For most Americans, this will come as a startling revelation that Mars somehow reached into the nursery and affected, created, managed the origin and evolution of life on Earth, up to doing and including Homo sapiens. That is going to be a stunner for a lot of people. In fact, I said the other night when I was doing a show in Canada that it's going to make the evolutionists and the creationists pissed off at De Palma because he hits them both over the head. Well, for most people, that is a pretty amazing piece of film.
@@ -1877,10 +1889,19 @@ Well, interestingly, there have there's been quite a bit of work done just in th
 Now, of course, I have a slightly different take. I think that the untapped potentials of the hyperdimensional model not only will explain planets blowing up, but also supernova and you know nova and other extraordinary energetic events that we just don't have enough. I mean, we got interesting models, but the models are more and more have to be tweaked and pushed and pulled and pummeled to make them fit the evidence coming in, particularly from things like Hubble and some of the high energy, you know, observatories in orbit. So I don't think the jury is anywhere near in yet on what will cause planets to explode. But the very fact that they can, and the evidence now supports it, should give one great pause before dismissing that it could happen again.
 
 [02:26:33] Art Bell:  
-Richard, I'd like to let you know that probably as a result of the movie, the shows we've been doing, and all the interest, your book, The Monuments of Mars: A City on the Edge of Forever, is now ranked 877 at `amazon.com`. Amazing. 877. So congratulations. Thank you guys.
+Richard, I'd like to let you know that probably as a result of the movie, the shows we've been doing, and all the interest, your book, The Monuments of Mars: A City on the Edge of Forever, is now ranked 877 at `amazon.com`.
 
-[02:26:52] Richard C. Hoagland:  
-Well, it doesn't hurt for Time Magazine to say that it's an echo. You know, my book is an echo of what De Palma has put on the screen.
+[02:26:48] Richard C. Hoagland:  
+Amazing.
+
+[02:26:49] Art Bell:  
+877. So-
+
+[02:26:50] Tom Van Flandern:  
+Congratulations.
+
+[02:26:51] Richard C. Hoagland:  
+Thank you guys. Well, it doesn't hurt for Time Magazine to say that it's an echo. You know, my book is an echo of what De Palma has put on the screen.
 
 [02:26:59] Art Bell:  
 Another sign that it's hot, Richard. You save only 20%, not 30. Okay. So, gentlemen, we're about out of time here. Final words, either one of you. Tom,

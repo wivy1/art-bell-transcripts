@@ -173,7 +173,19 @@ Wonderful. Wonderful.
 You could appreciate my nightmares.
 
 [00:35:11] Art Bell:  
-I can appreciate your nightmares, and John Keel is, I understand, the one guy to talk to about this. So I'm really honored to have him on.
+I can appreciate your nightmares, and John Keel is, I understand, the one guy to talk to about this.
+
+[00:35:20] Caller 2 (George):  
+Mm-hmm.
+
+[00:35:21] Art Bell:  
+So I'm-
+
+[00:35:21] Caller 2 (George):  
+Well, uh-
+
+[00:35:22] Art Bell:  
+I'm really honored to have him on.
 
 [00:35:23] Caller 2 (George):  
 Well, I've I put everything aside. All my work is at halt while you're going to be interviewing this gentleman because I'm really looking forward to it.

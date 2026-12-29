@@ -1252,10 +1252,16 @@ Well, I think you know they've said that there's a huge. I mean, one of the reas
 All of that said, Lynne, are you familiar with a project called HAARP?
 
 [02:07:26] Lynne McTaggart:  
-Yes, yes, yes. And the big worry is whether or not this is going to have a lot more effect on the geomagnetic shield.
+Yes, yes.
+
+[02:07:27] Art Bell:  
+Mm-hmm.
+
+[02:07:28] Lynne McTaggart:  
+Yes. And the big worry is whether or not this is going to have a lot more effect on the geomagnetic shield, from what I understand.
 
 [02:07:36] Art Bell:  
-From my understanding, there are many of us. One of the stated purposes of HAARP is to, for example, be able to affect the ionosphere and cause a reflection to occur and actually, for example, depress an attacking army or an army that's about to attack. Have a mass effect on human beings, and one has to wonder if the government through HAARP has not begun to experiment in exactly these areas, toy around in these areas. What do you think?
+There are many of us. One of the stated purposes of HAARP is to, for example, be able to affect the ionosphere and cause a reflection to occur and actually, for example, depress an attacking army or an army that's about to attack. Have a mass effect on human beings, and one has to wonder if the government through HAARP has not begun to experiment in exactly these areas, toy around in these areas. What do you think?
 
 [02:08:10] Lynne McTaggart:  
 Well, you know, again, we talked a bit about before what the government does without people knowing, and you know it's not beyond. I have no evidence of it, but it's not beyond. You know, it's not beyond the realm of possibility, and I think it's very frightening because the more I look at this, that again we talked about us being this kind of little ecosystem with our plants and our animals, et cetera, in this kind of delicate harmony, and the same thing goes for us in relation to all the other planets because there seems to be enormous effects from the sun and the moon and the other planets on us on our energetic frequencies.

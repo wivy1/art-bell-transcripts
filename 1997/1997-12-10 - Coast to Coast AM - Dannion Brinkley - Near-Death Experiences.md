@@ -242,16 +242,46 @@ Yes. That was Tommy. He sent Sandy to go next door to call the people to call th
 They're probably rolling you to put out the fire.
 
 [00:21:06] Dannion Brinkley:  
-Well, what happened was I didn't catch on fire. It was as though I was drinking battery acid. I was burning from the inside out. And when that is occurring in the early part of it, and in the early stages, I didn't know what to think about it. I didn't know what had happened to me. I couldn't stop it. I couldn't move. I was paralyzed. You know, I was dead for 28 minutes. I was completely paralyzed for six days and partially paralyzed for seven. Dead, dead, dead for 28 minutes. Now 17 and 11.
+Well, what happened was I didn't catch on fire. It was as though I was drinking battery acid. I was burning from the inside out. And when that is occurring in the early part of it, and in the early stages, I didn't know what to think about it. I didn't know what had happened to me. I couldn't stop it. I couldn't move. I was paralyzed. You know, I was dead for 28 minutes. I was completely paralyzed for six days and partially paralyzed for seven m-
+
+[00:21:34] Art Bell:  
+Dead, dead, dead for 28 minutes. Now-
+
+[00:21:36] Dannion Brinkley:  
+17 and 11.
 
 [00:21:38] Art Bell:  
-That means no heartbeat, no brain waves, nothing, no breathing, none of that. Gone, gone, flat, gone. When I finally met you in person, how long ago was that? When we first met, when you came to the house, that was how long?
+That means no heartbeat, no brain waves-
+
+[00:21:43] Dannion Brinkley:  
+Nothing.
+
+[00:21:43] Art Bell:  
+No breathing.
+
+[00:21:44] Dannion Brinkley:  
+Mm.
+
+[00:21:45] Art Bell:  
+None of that.
+
+[00:21:46] Dannion Brinkley:  
+None of that.
+
+[00:21:46] Art Bell:  
+Gone, gone, flat, gone. When I finally met you in person, how long ago was that? When we first met, when you came to the house, that was how long?
 
 [00:21:58] Dannion Brinkley:  
-Probably six or eight months. Maybe even longer. A year. Yeah, maybe a year.
+Probably six or eight months.
 
-[00:22:04] Art Bell:  
-There's no hair on your body.
+[00:22:01] Art Bell:  
+Maybe even longer.
+
+[00:22:02] Dannion Brinkley:  
+A year.
+
+[00:22:03] Art Bell:  
+Yeah, maybe a year. There's no hair on your body.
 
 [00:22:06] Dannion Brinkley:  
 Well, I have little to no hair because when that lightning got me, it burnt most of that away. It burned it away.
@@ -436,13 +466,13 @@ Yeah, I go through that.
 So some of the people close to me have told me some of the most bizarre stories about you and that IV.
 
 [00:40:02] Dannion Brinkley:  
-You're so funny. Anyway,
+You're so funny. Well-
 
 [00:40:06] Art Bell:  
-Anyway, so that is basically your condition since
+Anyway, anyway, so that is basically your condition since 1978.
 
-[00:40:11] Dannion Brinkley:  
-1978\. Did they tell you the one about the one in the airport and Delta Airlines in Chicago?
+[00:40:12] Dannion Brinkley:  
+Did they tell you the one about the one in the airport and Delta Airlines in Chicago?
 
 [00:40:20] Art Bell:  
 No. What happens?

@@ -101,7 +101,13 @@ They survive in spite of it, and that just tells you the tremendous resiliency o
 That's right. We used to bleed people too, huh?
 
 [00:09:22] Lorraine Day:  
-That's right. That's right.
+That's right.
+
+[00:09:23] Art Bell:  
+Yeah.
+
+[00:09:24] Lorraine Day:  
+That's right.
 
 [00:09:25] Art Bell:  
 Well, we are here mostly to talk about mad cow tonight. You know what? Let us begin at the beginning because even though I think I understand some things about mad cow, frankly, I don't even really know what mad cow disease is. What is it?
@@ -131,10 +137,10 @@ Well, think about this. If you go back to the very beginning, even if you feed d
 Right. Case zero.
 
 [00:11:36] Lorraine Day:  
-All right. So how does case zero start? We prions, which are the supposedly the infective agent in mad cow disease, are thought to cause the disease.
+All right. So how does case zero start? We- Prions, which are the supposedly the infective agent in mad cow disease, are thought to cause the disease. Now-
 
 [00:11:49] Art Bell:  
-What is a prion?
+What is a prion, please?
 
 [00:11:50] Lorraine Day:  
 A prion is a protein molecule. You can have normal prions in your body, or you can have Creutzfeldt-Jakob protein prions, which mean they cause this disease, they are felt to, which are a distorted folding of a normal prion. Now, a prion is a protein molecule, and they are quite astounded because they say this is the first time that you have a molecule that causes disease that can replicate itself, which does not contain any DNA or RNA. And so, they're all astounded by this. But let me tell you this, right up front, I'll tell you, this molecule that has been named a prion by Dr. Stan Prusiner, who won the Nobel Prize for discovering it, he won the Nobel Prize in 1997.

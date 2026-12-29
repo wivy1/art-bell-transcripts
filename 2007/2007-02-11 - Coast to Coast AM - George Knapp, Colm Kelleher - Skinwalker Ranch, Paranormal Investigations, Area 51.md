@@ -375,11 +375,14 @@ Here I am, indeed. Steve in Portland, Oregon, brings up something that Kathy sai
 
 Coming up now this hour, Colm Kelleher. He's a PhD, so's Dr. Kelleher. Really, he is a research scientist and author currently in the biotechnology sector. Dr. Kelleher is a biochemist with a 20-year research career in cell and molecular biology, following his Ph.D. in biochemistry from the University of Dublin, Trinity College in 1983, Dr. Kelleher worked at the Ontario Cancer Institute, the Terry Fox Cancer Research Laboratory, and the National Jewish Center for Immunology and Respiratory Medicine. Before moving to the biotechnology sector as a senior research scientist, Dr. Kelleher worked as project manager and team leader at a private research institute from 1996 through 2004, using forensic science methodology to unravel scientific anomalies. So, in a moment, Colm Kelleher, also with us this hour, is the legendary George Knapp, who's an eight-time Emmy award-winning journalist, whose reporting on Nevada's infamous Area 51 military base, was selected by UPI, United Press International, as best individual achievement by a reporter in 1989. Other awards include the Associated Press's Mark Twain Award for news writing and the Edward R. Murrow Award for investigative reporting. George is an anchor and reporter just over the hill for the CBS affiliate KLAS-TV, and he also writes a weekly column for a Las Vegas newspaper. So, George Knapp and Colm Kelleher, welcome to the program.
 
-[00:42:45] Colm Kelleher:  
-Hey, Art.
+[00:42:45] George Knapp:  
+Hey, Art. How you doing?
 
-[00:42:46] Art Bell:  
-How you doing? Ah ha! Both at the same time. George, quickly for you. I billed you as the legendary George Knapp because people have been doing that to me, calling me legendary, and it feels so. I don't know.
+[00:42:45] Colm Kelleher:  
+Good evening, Art.
+
+[00:42:47] Art Bell:  
+Ah ha! Both at the same time. George, quickly for you. I billed you as the legendary George Knapp because people have been doing that to me, calling me legendary, and it feels so. I don't know.
 
 [00:43:00] George Knapp:  
 It makes me feel old. I think.

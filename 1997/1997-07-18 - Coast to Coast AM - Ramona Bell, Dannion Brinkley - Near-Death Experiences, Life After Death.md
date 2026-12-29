@@ -1022,10 +1022,16 @@ That's like half price, I think.
 It's a little less than that.
 
 [01:49:30] Art Bell:  
-Yeah, I was going to say probably less than that. Yeah. You really want to do that?
+Yeah, I was going to say probably less than that.
+
+[01:49:33] Dannion Brinkley:  
+Yeah.
+
+[01:49:34] Art Bell:  
+You really want to do that?
 
 [01:49:35] Dannion Brinkley:  
-Sure thing. Absolutely. Just it's because no one's going to know about it but us. I mean, and it's the people who listen at night. These are my friends, Art. They're worrying about the same things. They're worrying about how to take care of their children and how to handle their moms-in-laws and how to handle their parents and how to handle their life as they face their mortality. And they learn a lot from listening to Art Bell. And I'm really thankful that they do because I'm one of us. I just happen to have had my experience. And when people ask me why I travel so much and I work so tirelessly in the hospice program because I think about them. I'm 47 years old. My dad, I see where my dad is and my family are, and there's a lot of people thinking about the same things I'm thinking about. Of course, and if I've been through two of these, and I've gone through it, and I've been with you know hundreds of people who've gone, who are losing their moms and dads, and I've watched all the inter-reactions, and I wasn't out here trying to help my peers deal with theirs. Then what good is it? It's just some crappy story, a fool that talks on the telephone, but when I and had his heart cut out, collapsing, having to have open heart surgery. You know, I didn't come across this by contemplating my navel. I got struck by lightning, and then 14 years later, because of being struck by lightning, I collapsed from heart failure and had to have emergency open heart surgery. And I'm still making those payments. I'm still-
+Sure I do. Absolutely. Just it's because no one's going to know about it but us. I mean, and it's the people who listen at night. These are my friends, Art. They're worrying about the same things. They're worrying about how to take care of their children and how to handle their moms-in-laws and how to handle their parents and how to handle their life as they face their mortality. And they learn a lot from listening to Art Bell. And I'm really thankful that they do because I'm one of us. I just happen to have had my experience. And when people ask me why I travel so much and I work so tirelessly in the hospice program because I think about them. I'm 47 years old. My dad, I see where my dad is and my family are, and there's a lot of people thinking about the same things I'm thinking about. Of course, and if I've been through two of these, and I've gone through it, and I've been with you know hundreds of people who've gone, who are losing their moms and dads, and I've watched all the inter-reactions, and I wasn't out here trying to help my peers deal with theirs. Then what good is it? It's just some crappy story, a fool that talks on the telephone, but when I and had his heart cut out, collapsing, having to have open heart surgery. You know, I didn't come across this by contemplating my navel. I got struck by lightning, and then 14 years later, because of being struck by lightning, I collapsed from heart failure and had to have emergency open heart surgery. And I'm still making those payments. I'm still-
 
 [01:51:02] Art Bell:  
 Really. I'll tell you what. I'm going to advise the audience. Hold tight, Dannion. We're at the top of the hour. I'm going to advise the audience. Like get a piece of paper or something. This is going to be a really good deal. So we'll get you the details on this. Both books. These are two monstrous books. Saved by Light, millions and millions. At Peace in the Light, and he's talking about both books. So we'll get to the details on that. Go get a pencil and a piece of paper. Dannion Brinkley is my guest. There's more to come. This is CBC.
@@ -1561,10 +1567,10 @@ That's a reasonable conclusion. That for some reason, Dannion was chosen, and I 
 I never can put that in a context. I really think this. What's this? What's your name, sir?
 
 [03:11:19] Art Bell:  
-Ah, he's already gone. Ah. Well,
+Ah, he's already gone. Ah.
 
-[03:11:22] Dannion Brinkley:  
-I really appreciate what he says because what I look at is I'm just a. And if you have something that you see happen that happens to you, and it changes your life and alters your life in such a way that you find a whole new sense of values, the fact that I'm not going to die and that I didn't go to hell and that not only is there endless opportunities to feel and perceive, there's also a system by which he leaves this world, which makes me really comfortable with my mortality. And when I often think about you know being 47 like we've talked about tonight, being 47 and I guess I would have persevered that no matter what would have happened somewhere along the line, I would have stayed the course because I see the end of an era and so many of the things that I saw in 1975 coming to pass and it means that we're truly in transition from this world to the next new era. Much like the quickening, it's amazing how much stuff I see you see that I would have never seen that if I hadn't have gone through these future events. And I think that if people would just understand that when you have an experience like this, it changes forever, and to draw from that experience without having it is the way can most help yourself, because we're all chosen. I don't see me any different from my friends next door. I don't see me any more important than them. I'm just one guy living in his life, doing with what's happened to him the best that he knows how, and trying to help other people to be able to do with this information to better help their lives and the people who they love. And so, you know, I don't have a way to look at myself like that. This lady asked me the other day, how in the world, after selling millions of books and TV, every television show in the world, and documentaries and TV movies and then, she said, how in the world do you remain just this person that you are? And I thought to myself, "What do you mean, just still a jackass?" Well, you know, that's the first thing I think of, and she said, "The fact that you're the same guy-you can walk up to you and you can talk to you, and people come around you all the time, and you know they're always listening to you." And I said, "You know, think of this, lady. What they tell me is, Dannion, thank you for writing your book because by you being so honest and the way that you are, it's helped me deal with the loss of my child."
+[03:11:21] Dannion Brinkley:  
+Well, I really appreciate what he says because what I look at is I'm just a. And if you have something that you see happen that happens to you, and it changes your life and alters your life in such a way that you find a whole new sense of values, the fact that I'm not going to die and that I didn't go to hell and that not only is there endless opportunities to feel and perceive, there's also a system by which he leaves this world, which makes me really comfortable with my mortality. And when I often think about you know being 47 like we've talked about tonight, being 47 and I guess I would have persevered that no matter what would have happened somewhere along the line, I would have stayed the course because I see the end of an era and so many of the things that I saw in 1975 coming to pass and it means that we're truly in transition from this world to the next new era. Much like the quickening, it's amazing how much stuff I see you see that I would have never seen that if I hadn't have gone through these future events. And I think that if people would just understand that when you have an experience like this, it changes forever, and to draw from that experience without having it is the way can most help yourself, because we're all chosen. I don't see me any different from my friends next door. I don't see me any more important than them. I'm just one guy living in his life, doing with what's happened to him the best that he knows how, and trying to help other people to be able to do with this information to better help their lives and the people who they love. And so, you know, I don't have a way to look at myself like that. This lady asked me the other day, how in the world, after selling millions of books and TV, every television show in the world, and documentaries and TV movies and then, she said, how in the world do you remain just this person that you are? And I thought to myself, "What do you mean, just still a jackass?" Well, you know, that's the first thing I think of, and she said, "The fact that you're the same guy-you can walk up to you and you can talk to you, and people come around you all the time, and you know they're always listening to you." And I said, "You know, think of this, lady. What they tell me is, Dannion, thank you for writing your book because by you being so honest and the way that you are, it's helped me deal with the loss of my child."
 
 [03:13:57] Art Bell:  
 All right, I want to ask you about that, Dannion. You, as an adult, had two experiences with death, with afterlife, and with coming and then came back. What about? Do you have any answer for this? And don't, you don't. But a small child, even an infant, Dannion, who dies, what kind of panorama and life review is offered there? How's that handled? Any in some different way than you?
@@ -1669,7 +1675,13 @@ Well, the organizations still exist.
 Uh-huh.
 
 [03:20:28] Dannion Brinkley:  
-And since they're, you know, the Fischbachs are Germans and there, a lot of German technology's been going into it. You got the chance, John. From I've heard of this, and I even went to the conference and I watched it. I don't understand it, but I've watched it and seen it from pretty credible perspectives of science. Yeah. What I enjoy most about having this life that I have, that I get a chance to be around so many people to ask and watch so many possibilities.
+And since they're, you know, the Fischbachs are Germans and there, a lot of German technology's been going into it. You got the chance, John. From I've heard of this, and I even went to the conference and I watched it. I don't understand it, but I've watched it and seen it from pretty credible perspectives of science.
+
+[03:20:45] Art Bell:  
+Yeah.
+
+[03:20:46] Dannion Brinkley:  
+What I enjoy most about having this life that I have, that I get a chance to be around so many people to ask and watch so many possibilities.
 
 [03:20:53] Art Bell:  
 Do either one or both of you actually believe that one day, through spiritualism or science or a combination thereof, we actually might break down the barrier between that side and this side, or is that a forever barrier?
@@ -2383,12 +2395,24 @@ From outside pressure from other Arab countries in the Arab League, the United S
 So you know Zahi was well enough that if you were laying down a story for you, you'd know it.
 
 [04:46:37] Dannion Brinkley:  
-Wait a minute, I wouldn't even have to know him well enough, Art. I'm really famous for being able to tell the difference. I can hear it in a person's voice. But remember this: I can also talk to 15 other people that work around that site, and I can piece the story together no matter what. And Zahi's story is always-he's a little abrupt. I mean, you know, he doesn't carry on long, lingering conversations. Yes, I know. He's a little sharp-witted. Yeah. Get to the point very fast.
+Wait a minute, I wouldn't even have to know him well enough, Art. I'm really famous for being able to tell the difference. I can hear it in a person's voice. But remember this: I can also talk to 15 other people that work around that site, and I can piece the story together no matter what. And Zahi's story is always-he's a little abrupt. I mean, you know, he doesn't carry on long, lingering conversations.
 
-[04:47:07] Art Bell:  
-Yeah.
+[04:47:03] Art Bell:  
+Yes, I know.
+
+[04:47:04] Dannion Brinkley:  
+He's a little sharp-witted.
+
+[04:47:06] Art Bell:  
+Yes.
 
 [04:47:07] Dannion Brinkley:  
+Gets to the point very fast.
+
+[04:47:08] Art Bell:  
+Yes.
+
+[04:47:09] Dannion Brinkley:  
 And he's an Egyptian, you know. And when you take all that cultural nature and perspective and put it into place, you find a really great man. I like being around him. I like talking to him, and I like being able to go. If I need to know something, I'm really wondering about it. I'm not a researcher. It's just that I want to keep a very level head about what's going on. I've had a guy take me there, and him give me a little path and let me go and look.
 
 [04:47:35] Art Bell:  

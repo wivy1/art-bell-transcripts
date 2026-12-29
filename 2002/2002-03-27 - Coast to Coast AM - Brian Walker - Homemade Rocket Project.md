@@ -1262,10 +1262,16 @@ Oh, and looking at the edge of the Earth, you'd see the thin blue atmosphere, an
 Yes.
 
 [01:36:07] Brian Walker:  
-So that is going to be exacerbated considerably. It'll be quite a bit more defined at 30 miles up. And so,
+So that is going to be exacerbated considerably. It'll be quite a bit more defined at 30 miles up. And so, you know-
 
 [01:36:15] Art Bell:  
-Quite a bit is an understatement, I think. Yeah. Big, big understatement. At 30 miles, you'll be looking down on all the atmosphere.
+Quite a bit is an understatement, I think.
+
+[01:36:18] Brian Walker:  
+Yeah.
+
+[01:36:19] Art Bell:  
+Big, big understatement. At 30 miles, you'll be looking down on all the atmosphere.
 
 [01:36:28] Brian Walker:  
 Right. 99.99% of it

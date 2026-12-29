@@ -321,7 +321,19 @@ All right. Now, we- mouths, like they did with Cuba, in the Antarctic, mouths sn
 Right.
 
 [00:28:40] Art Bell:  
-I think there was a fight down in the Arctic. I mean, a real knockdown fistfight, kind of brawl that went on down there. That's what I think. There are other intriguing stories going around right now about perhaps a find they've made down in the Arctic, but those are rumors. The photographs that I've got, and I do have photographs, would seem to bear out the probability of a serious fight, and that's why nobody wanted to talk about
+I think there was a fight down in the Antarctic. I mean, a real knockdown fistfight, kind of brawl that went on down there.
+
+[00:28:51] Caller 5:  
+Uh-huh.
+
+[00:28:51] Art Bell:  
+That's what I think. There are other intriguing stories going around right now about perhaps a find they've made down in the Antarctic, but those are rumors. The photographs that I've got, and I do have photographs,
+
+[00:29:07] Caller 5:  
+Uh-huh.
+
+[00:29:07] Art Bell:  
+would seem to bear out the probability of a serious fight, and that's why nobody wanted to talk about
 
 [00:29:15] Caller 5:  
 Now, this would involve the nuclear radiation.
@@ -1202,10 +1214,22 @@ Plus shipping and handling.
 Okay, and I don't have all the information, so I hope you do. Phone numbers?
 
 [01:35:47] Edward A. Dames:  
-It's our remote viewing training kit, and it is an extremely high quality, very effective. Certainly is. There are live operators at 1-866-800-MIND.
+It's our remote viewing training kit, and it is an extremely high quality, very effective.
+
+[01:35:52] Art Bell:  
+Certainly is.
+
+[01:35:53] Edward A. Dames:  
+There are live operators at 1-866-800-MIND.
 
 [01:36:01] Art Bell:  
-800-MIND. 800-MIND. I hadn't heard it that way before. 1-866. Is that right?
+800-MIND.
+
+[01:36:02] Edward A. Dames:  
+That's-
+
+[01:36:02] Art Bell:  
+I hadn't heard it that way before. 1-866. Is that right?
 
 [01:36:07] Edward A. Dames:  
 That's correct. Toll free.
@@ -1334,7 +1358,37 @@ A trick or the Great Wall of China being made to disappear. You know, remote vie
 Well, I would imagine that working with Mindazzle shifts you into the same gear.
 
 [01:44:08] Edward A. Dames:  
-No, no, it does. It does. But since there's no software, what you're doing is you're being for you're not looking at any- there's no feedback until you open the envelope. You're being trained to remote view, that's true, with a quick start guide that trains you. Then you open the envelope to see how you are. There's no feedback whatsoever, that's true. Your unconscious is doing all the work.
+No.
+
+[01:44:09] Art Bell:  
+No?
+
+[01:44:09] Edward A. Dames:  
+It does. It does. But since there's no software, what you're doing is you're being for you're not looking at any- there's no feedback until you open the envelope. You're being trained
+
+[01:44:20] Art Bell:  
+That's true.
+
+[01:44:21] Edward A. Dames:  
+to remote view
+
+[01:44:22] Art Bell:  
+That's true.
+
+[01:44:22] Edward A. Dames:  
+with a quick start guide
+
+[01:44:23] Art Bell:  
+Right.
+
+[01:44:23] Edward A. Dames:  
+that trains you. Then you open the envelope to see how you are. There's no feedback whatsoever.
+
+[01:44:27] Art Bell:  
+That's true.
+
+[01:44:28] Edward A. Dames:  
+Your unconscious is doing all the work.
 
 [01:44:30] Art Bell:  
 This is almost- the computer screen is almost like biofeedback. It's instant.
@@ -1610,7 +1664,13 @@ Stick it in the water so the dolphin can see it.
 Right.
 
 [02:04:31] Edward A. Dames:  
-So the dolphin can look at the two-dimensional image of yourself, and then look at you on the board, on board the, on deck of the ship, a boat. Right. And compare the two. Then take a frame of the dolphins of dolphins themselves. Stick that in the water so they can look at that, and they can begin to learn what this two-dimensional flat form is that is actually a visual image that's two-dimensional instead of three. And then start lowering frames of yourself with somebody in another position. They already have recognized when they learn to recognize you in a two-dimensional flat surface. Now put in other pictures of yourself in other areas away from the boat, and in this way, you can teach dolphins a lot faster than you can by using acoustic signals.
+So the dolphin can look at the two-dimensional image of yourself, and then look at you on the board, on board the, on deck of the ship, a boat.
+
+[02:04:41] Art Bell:  
+Right.
+
+[02:04:41] Edward A. Dames:  
+And compare the two. Then take a frame of the dolphins of dolphins themselves. Stick that in the water so they can look at that, and they can begin to learn what this two-dimensional flat form is that is actually a visual image that's two-dimensional instead of three. And then start lowering frames of yourself with somebody in another position. They already have recognized when they learn to recognize you in a two-dimensional flat surface. Now put in other pictures of yourself in other areas away from the boat, and in this way, you can teach dolphins a lot faster than you can by using acoustic signals.
 
 [02:05:22] Art Bell:  
 Oh, sure, you're teaching them in their world in the way they perceive everything, two dimensions.

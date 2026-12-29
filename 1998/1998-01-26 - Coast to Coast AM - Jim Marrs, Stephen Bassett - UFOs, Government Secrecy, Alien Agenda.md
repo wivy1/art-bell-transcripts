@@ -134,10 +134,10 @@ And I got to tell you that I tend to agree with him. But here's where Peter and 
 Yeah. Oh, yes.
 
 [00:17:11] Jim Marrs:  
-And you've got that, and that it was a it was not an optical illusion or a natural feature.
+And you've got that, and that it was a it was not an optical illusion or a natural feature. Okay?
 
 [00:17:16] Art Bell:  
-That's right.
+That's, that's, that's right.
 
 [00:17:16] Jim Marrs:  
 So I would like to echo his admonition to these astronomers. He said, "I suggest, in view of these test results, we prepare ourselves for a cultural shock, certainly unrivaled in recent times, and we all need to start preparing ourselves for some shocks because we need to start changing the way that we do business."
@@ -179,10 +179,16 @@ Oh, very vividly.
 And nobody could seem to figure out what the heck does that mean, right? Well, let me give you one little interpretation that was has been suggested that's really intriguing to me, and it goes along with what we were speaking about. One of the things that they have used, they meaning the people who are in control of the UFO issue, have used very successfully over the years to keep leadership quiet about this is the threat that if the people learn about the UFO situation, if it's openly discussed, it could lead to an open invasion, okay, and perhaps even the destruction of the Earth. I mean, that's the bottom line.
 
 [00:19:27] Art Bell:  
-Oh, okay. Oh, yes.
+Oh.
+
+[00:19:28] Jim Marrs:  
+Okay?
+
+[00:19:28] Art Bell:  
+Oh, yes. Okay, indeed.
 
 [00:19:29] Jim Marrs:  
-Okay. The first line, when he says "to hell with the earth," has been interpreted to be saying that, well, hell with this destruction of the earth.
+So, the first line, when he says "to hell with the earth," has been interpreted to be saying that, well, hell with this destruction of the earth.
 
 [00:19:39] Art Bell:  
 Sorry, sorry, got a break. All right, hold on, Jim. We'll be right back to you. Jim Marrs is my guest. This is Coast to Coast AM.
@@ -1319,12 +1325,18 @@ That's true. And again, I happen to believe that there is a universal creator Go
 I wonder sometimes about their presence, whether they're really not here, whether we just want and we're reaching out and hoping for somebody who will come and save our butts, and they really won't. That that we have free will, and they're going to sit back there and just sort of watch us destroy ourselves.
 
 [02:12:19] Jim Marrs:  
-Well, are you saying that that perhaps there's nothing there? That it's just our imagination? Hopes?
+Well, are you saying that that perhaps there's nothing there? That it's just our imagination?
+
+[02:12:24] Art Bell:  
+It's occurred to me.
+
+[02:12:25] Jim Marrs:  
+Hopes?
 
 [02:12:26] Art Bell:  
 It's occurred to me.
 
-[02:12:26] Jim Marrs:  
+[02:12:27] Jim Marrs:  
 It's occurred to me too. So I seriously considered that for years. But I'll tell you what the two things that convince me otherwise are: number one, the advent of the camcorder. You know, there's hardly a week goes by that somebody doesn't get a good picture of UFO. Well, obviously, you can't take a picture of a hallucination or a dream or whatever. So they represent some sort of tangible, objective reality. The second thing, of course, again was the military, scientific studied and used remote unit. They've seen them. They've been there. Let me tell you a story that's pretty spooky, but this helps convince me that this is all very real. Back in the back, some time back, when that program Stargate was in operation, you had Mel Riley, who was one of the original. I call them the psi spies. Psi spies, sure, and he is very very good, and became a very very good remote viewer. And he told me the story one time. In fact, gave me a copy of the report they did. They realized after looking at all this stuff that it was not just willy nilly in happenstance. In other words, these craft are coming from somewhere. They're going somewhere. They've got some agenda, and they realize that for all of this to be somehow in concert, for certain things to be going on, for instance, it's obvious that they all have one rule, which is to don't give away their presence in an obvious manner. Here, they that there is some sort of concerted effort going on. There is, and so that means there is some sort of a overall authority behind all this. In other words, what they were seeing was not just happenstance. There was some sort of rhyme and reason going on to it, and so they decided they were going to take a remote viewing session and try to find the central authority. They said, "Why we keep seeing this and this, and we can't. We're having a hard time putting it all together and trying to understand it. Let's just go to the source. Let's go to the authority and find out what's going on." And so they targeted Mel Riley to go to for. And keep in mind, this was just a description. They had no other way to describe it other than to call it galactic headquarters. Okay, right. So he takes off, and in his mind's eye, he visits this place. It's a very definite place. It's on another world. It. He saw a ziggurat, a pyramid type building with a long runway running up to it, and two big obelisks on each side. And it was up on a high mountain plateau with huge mountains all around and a very still, quiet lake, which reminded him of pictures he had seen of Lake Titicaca. Okay, and he goes inside this place mentally, and he sees a very high domed ceiling, and in the center of this big room was like a raised platform, a dais, or maybe even an altar. And he got the very different impression that there's something very spiritual about this whole place. Okay, and he described it in some detail. Now, this was a report that was done back in the late '80s, I guess, maybe around '87, something like that. In the mid-'90s, I happened to run across a fellow who had no connection with the military program, but had been doing remote viewing for about 20 years, and had was more or less self taught, but had been practicing for a long time, and he turned out to be a very good remote viewer too. And one day in a conversation with him, we got off into some stuff, and he said, "Well, yeah, I think there is some controlling points within the galaxy. There's like six or seven of these places." And I said, "Oh, kind of galactic headquarters." He kind of laughed. He said, "Yeah, I guess you'd have to call it that." He said, "I called it the Federation headquarters, whatever." And I said, "So you've gone to this place?" And he said, "Yes." And I said, "Well, you know, describe it. You know, what is it?" Art, he gives me the exact same description as Mel Riley had years before. He says it's on a plain. There's a lake. There's a pyramid-type building with a long ramp, two obelisks on either side. Inside's a huge dome room with this raised platform in the center. The exact same description. Now, you know what's that all about? Either these fellows did not know each other. This was years apart. I don't see any way that they could have colluded on their story. So that means they're either both dreaming the same dream or coming up with the same thing, or this is a reality and they both went and were and went to the same place, and both were describing the same place.
 
 [02:17:19] Art Bell:  

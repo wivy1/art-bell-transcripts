@@ -101,7 +101,13 @@ That's right. They're probably made out of hydrogen gas, and they're probably ei
 Worse than the worst day in L.A.
 
 [00:16:20] Michio Kaku:  
-That's right. However, within the next 10-15 years, now we will be fielding a new generation of satellites, like the Kepler, which will be able to detect Earth-like planets, tiny planets like the Earth that have liquid water on them, and liquid water is the universal solvent. It allows you to dissolve amino acids that will, when they create proteins and perhaps even DNA molecules out there in outer space. And once we find the first Earth-like planet in outer space, there's going to be a huge clamor to build starships. Okay, not just to go to the Moon or Mars, but once we know that they're out there, once we know that there's a twin of the Earth that is hospitable to life just as we know it, there's going to be a clamor among scientists to begin the process of seriously looking at what it would take to reach the nearby stars at sub-light speed velocity.
+That's right.
+
+[00:16:21] Art Bell:  
+Mm-hmm.
+
+[00:16:22] Michio Kaku:  
+However, within the next 10-15 years, now we will be fielding a new generation of satellites, like the Kepler, which will be able to detect Earth-like planets, tiny planets like the Earth that have liquid water on them, and liquid water is the universal solvent. It allows you to dissolve amino acids that will, when they create proteins and perhaps even DNA molecules out there in outer space. And once we find the first Earth-like planet in outer space, there's going to be a huge clamor to build starships. Okay, not just to go to the Moon or Mars, but once we know that they're out there, once we know that there's a twin of the Earth that is hospitable to life just as we know it, there's going to be a clamor among scientists to begin the process of seriously looking at what it would take to reach the nearby stars at sub-light speed velocity.
 
 [00:17:18] Art Bell:  
 All right. Well, here seems like a relevant question at sub-light. If there was another Earth-like planet out there, and we can imagine that it has developed, we have been listening for it. SETI has been listening for any signals from space. Now, I don't know how far we've really searched. I don't know how much listening we've really done. Whether we've listened in the right place, but so far nobody's knocking on the door. Now, now radio signals would be coming at the speed or near the speed of light. So, in effect, if there is life out there, we've had little spaceships of electromagnetic energy aimed at us for some time now, and yet nothing.
@@ -251,7 +257,7 @@ So a flying saucer with a magnet in it would simply flop over and roll over like
 Okay.
 
 [00:28:31] Michio Kaku:  
-Now we physicists believe that at the instant of creation, that the universe was full of monopoles, and there may be some relic monopoles left over from the Big Bang. In which case, an advanced civilization may use these monopoles to glide on the magnetic fields of galaxies and planets and what have.
+Now we physicists believe that at the instant of creation, that the universe was full of monopoles, and there may be some relic monopoles left over from the Big Bang. In which case, an advanced civilization may use these monopoles to glide on the magnetic fields of galaxies and planets and what have you.
 
 [00:28:49] Art Bell:  
 In what form would you find that? It would be drifting in space.
@@ -494,7 +500,7 @@ Yeah, other star systems out there are going to have technologies hundreds, if n
 Exactly.
 
 [00:50:07] Michio Kaku:  
-And once again, let me invoke the Nikolai Kardashev system of classifications of civilizations.
+And once again, let me invoke the Nikolai Kardashev system of classifications of civilizations. We have-
 
 [00:50:14] Art Bell:  
 Please do. Yes.
@@ -668,9 +674,9 @@ Mm-hmm.
 Actually, I'm not sure that's quite an accurate statement, but one form or another, Buddha, God, whatever. Do you believe in such a God?
 
 [01:08:31] Michio Kaku:  
-Well, when Jodie Foster was asked that question before that congressional committee, "Do you believe in God?" that was the most embarrassing two minutes of cinema that I've ever sat through. You squirmed for two minutes as she hemmed and hawed, and then finally said, "I answered that. I would have answered it differently. I would have said God by whatever symbols or words you describe the deity, by whatever concepts you ascribe to the deity, this machine, this wormhole machine to the planet Vega, would take you as close as humanly possible to that conception of God. So, God, by whatever symbols, signs, conventions, and mythologies we ascribe to the deity, these machines that we scientists are building are going to take us as close as possible to the deity. Now, let me give you an example. But-
+Well, when Jodie Foster was asked that question before that congressional committee, "Do you believe in God?" that was the most embarrassing two minutes of cinema that I've ever sat through. You squirmed for two minutes as she hemmed and hawed, and then finally said, "I answered that. I would have answered it differently. I would have said God by whatever symbols or words you describe the deity, by whatever concepts you ascribe to the deity, this machine, this wormhole machine to the planet Vega, would take you as close as humanly possible to that conception of God. So, God, by whatever symbols, signs, conventions, and mythologies we ascribe to the deity, these machines that we scientists are building are going to take us as close as possible to the deity. Now, let me give you an example. We physicists-
 
-[01:09:27] Art Bell:  
+[01:09:28] Art Bell:  
 But the specific question was, and I understand that's a very careful answer. But they would have pressed you, and they said, "do you?" They would have said, "do you believe in that deity, the one described in the Bible?"
 
 [01:09:42] Michio Kaku:  

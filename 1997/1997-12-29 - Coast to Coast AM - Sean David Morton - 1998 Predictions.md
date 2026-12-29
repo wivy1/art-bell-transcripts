@@ -428,7 +428,13 @@ Yeah, sure do.
 Have you been up to the top of the Stratosphere?
 
 [00:31:15] Caller 6 (Cheryl):  
-No, Vegas. No. To tell you the truth, I'm afraid to get up there.
+No.
+
+[00:31:15] Art Bell:  
+Las Vegas? No?
+
+[00:31:16] Caller 6 (Cheryl):  
+To tell you the truth, I'm afraid to get up there.
 
 [00:31:21] Art Bell:  
 I too have something of a fear of high buildings. There's something untrustworthy about them.

@@ -2443,11 +2443,17 @@ Sixteen hundred Ike.
 [02:11:45] Caller 32 (Justin):  
 No idea what that means. Almost looked like a date with the one six zero zero.
 
-[02:11:52] Art Bell:  
-Maybe I maybe you missed a little of it and said I like Ike.
+[02:11:51] Art Bell:  
+Hmm. Maybe-
 
-[02:11:58] Caller 32 (Justin):  
-I don't know. I am confused. I don't know. I will. I'll keep you posted if I see anything. As far as the show for Halloween, I'm loving Dead Air. I think that that is that's the spot. And I got to tell you, Art, for as far as mysteries go, I've got a suggestion for a show topic.
+[02:11:53] Caller 32 (Justin):  
+I am-
+
+[02:11:53] Art Bell:  
+Maybe you missed a little of it and said I like Ike. I don't know.
+
+[02:12:00] Caller 32 (Justin):  
+I am confused. I don't know. I will. I'll keep you posted if I see anything. As far as the show for Halloween, I'm loving Dead Air. I think that that is that's the spot. And I got to tell you, Art, for as far as mysteries go, I've got a suggestion for a show topic.
 
 [02:12:21] Art Bell:  
 Yes, sir.
@@ -2696,7 +2702,13 @@ What if they are?
 And so you know, I've just wondered about that, and it'd be kind of interesting to see how this plays out if it is, in fact, a structure.
 
 [02:24:56] Art Bell:  
-It sure will. All right, sir. I'm. You know what? It's unbelievable to me. But the show is ending. Yeah. I thank you for the call.
+It sure will. All right, sir. I'm. You know what? It's unbelievable to me. But the show is ending. Um.
+
+[02:25:02] Caller 37:  
+Yep. Yep.
+
+[02:25:04] Art Bell:  
+Yeah. I thank you for the call.
 
 [02:25:06] Caller 37:  
 All right. Thank you.

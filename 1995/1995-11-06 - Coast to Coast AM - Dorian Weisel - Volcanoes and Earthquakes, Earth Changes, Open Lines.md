@@ -1906,7 +1906,19 @@ Hi. This is Jude from Santa Barbara.
 Welcome.
 
 [02:15:12] Caller 17 (Jude):  
-And I just want to say I'm enjoying the show very much. Thank you. And I plan to visit the Big Island very soon. And I was recently given a gift of one of your books, Fire on the Mountain, and it's beautiful. Thank you. And your company, Volcanic Resources,
+And I just want to say I'm enjoying the show very much.
+
+[02:15:15] Art Bell:  
+Thank you.
+
+[02:15:16] Caller 17 (Jude):  
+And I plan to visit the Big Island very soon. And I was recently given a gift of one of your books, Fire on the Mountain, and it's beautiful.
+
+[02:15:25] Dorian Weisel:  
+Thank you.
+
+[02:15:26] Caller 17 (Jude):  
+And your company, Volcanic Resources,
 
 [02:15:29] Dorian Weisel:  
 Yeah,

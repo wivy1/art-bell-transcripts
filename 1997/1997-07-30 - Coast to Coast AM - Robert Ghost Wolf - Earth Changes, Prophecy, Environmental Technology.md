@@ -52,10 +52,16 @@ I do. It is one of the most beautiful things I've ever seen. I'm almost sorry. I
 No, it'll be. It's going to be in a paperback next month.
 
 [00:08:05] Art Bell:  
-Next month.
+Next month. Oh, well.
 
 [00:08:06] Robert Ghost Wolf:  
-Oh, well. Next month it's going to be released. The distributors are releasing it in paperback. Oh. We still have a few of the manuscripts left.
+Next month it's going to be released. The distributors are releasing it in paperback.
+
+[00:08:10] Art Bell:  
+Oh.
+
+[00:08:10] Robert Ghost Wolf:  
+We still have a few of the manuscripts left.
 
 [00:08:14] Art Bell:  
 Oh, those. Let me tell you, it's one of the most beautiful manuscripts I've ever seen. The paperback is never going to live up to it. I'm sure it'll sell well, but it'll never live up to this.
@@ -406,7 +412,13 @@ So, like, you know, how can you complain about what you're getting from the supe
 Could it be that people? I what's the right word? What's the right way to put this? People have accepted the fact that the change is going to occur, and they're simply apathetic about it in their hearts. I mean, I wrote a book, as you know, called The Quickening, and I know that's going on, and most of my audience knows it's going on. It documents what's happening. It doesn't say what's going to happen because I don't know. You more likely would have knowledge about that. I just know what's happening. But I wonder if people have sort of just accepted this as one of those things that's so far beyond the realm of their personal ability to create change that they just throw up their hands and they're just going to sit back and become spectators.
 
 [01:12:05] Robert Ghost Wolf:  
-I think it's a syndrome of the communication age. We're being so over inundated right now with information that we almost feel powerless to do anything. It can almost put us in a paralytic situation. It's like you're hearing about all of these things going on. So what happens is that the human being tends to just shut off. They shut down. Yeah. It's like, well, what can I possibly do? What effect could I? How can I get this letter to Bruce Babbitt?
+I think it's a syndrome of the communication age. We're being so over inundated right now with information that we almost feel powerless to do anything. It can almost put us in a paralytic situation. It's like you're hearing about all of these things going on. So what happens is that the human being tends to just shut off. They shut down.
+
+[01:12:26] Art Bell:  
+Yeah.
+
+[01:12:27] Robert Ghost Wolf:  
+It's like, well, what can I possibly do? What effect could I? How can I get this letter to Bruce Babbitt?
 
 [01:12:32] Art Bell:  
 Yeah.
@@ -1954,7 +1966,13 @@ And we are now bringing all those pieces together. That's part of like, in the c
 I do believe that, and I do believe what you say that there are many pieces, and I kind of wonder if maybe the Native Americans aren't the ones that that have the gift to bring it all together. I mean, I know there's a lot of people, but I kind of have a special place in my heart for them. Also, I just wanted to mention that in our religion, we also have and I say my religion because that's what I know. I'm sure a lot of people have the same kind of description, but we have a belief that at the second coming, that the earth will become a crystal sphere in the millennium, and it and that seems to kind of go along with what you're saying, and your words are much more articulate than what I was.
 
 [04:20:05] Robert Ghost Wolf:  
-When we move through the shift to the other side of the shift, we will essentially be in the world of light, and when we are in the world of light, we will be in a crystal universe, this is the true nature of the universe. Right now, we're looking at things through a warped eye of third-dimensional reality, which is really very narrow. And we're looking at ourselves and declaring the whole universe. It's sort of like some little guy sitting in the middle of France in the 12th century trying to tell you what the world was like. Right. And now we're looking at the world through like the same eye, you know. And we're going back, reading a lot of documents, especially through European history, where it's so new and it was such a naive world that they were afraid to look out and talk to everybody else to see what the commonalities were. And now what's happening is in this information age that we're in, we're exploding with the knowledge, and this is again where we have to trust within that inner guidance within ourselves. You know that lets us know that when your heart tells you this is what it is, you know that's what it is. The mind can play tricks; the intellect cannot have complete information, but the heart is always true.
+When we move through the shift to the other side of the shift, we will essentially be in the world of light, and when we are in the world of light, we will be in a crystal universe, this is the true nature of the universe. Right now, we're looking at things through a warped eye of third-dimensional reality, which is really very narrow. And we're looking at ourselves and declaring the whole universe. It's sort of like some little guy sitting in the middle of France in the 12th century trying to tell you what the world was like.
+
+[04:20:36] Art Bell:  
+Right.
+
+[04:20:37] Robert Ghost Wolf:  
+And now we're looking at the world through like the same eye, you know. And we're going back, reading a lot of documents, especially through European history, where it's so new and it was such a naive world that they were afraid to look out and talk to everybody else to see what the commonalities were. And now what's happening is in this information age that we're in, we're exploding with the knowledge, and this is again where we have to trust within that inner guidance within ourselves. You know that lets us know that when your heart tells you this is what it is, you know that's what it is. The mind can play tricks; the intellect cannot have complete information, but the heart is always true.
 
 [04:21:21] Art Bell:  
 I'd like to know more about your next book. I know it's probably just in planning stages, or maybe just in your head right now, or beginning to be in your head.

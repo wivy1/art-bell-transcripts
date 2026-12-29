@@ -599,7 +599,13 @@ Yeah. Well, the
 Nothing can go wrong.
 
 [00:54:12] Roy Spencer:  
-Yeah. Okay. Well, I will predict quite firmly that we will never have that technology. Oh, that's my prediction.
+Yeah. Okay. Well, I will predict quite firmly that we will never have that technology.
+
+[00:54:20] Art Bell:  
+Oh, really?
+
+[00:54:20] Roy Spencer:  
+That's my prediction.
 
 [00:54:21] Art Bell:  
 Really?
@@ -608,10 +614,16 @@ Really?
 Yes.
 
 [00:54:22] Art Bell:  
-And you base that on what the expense to get it there, or the danger?
+And you base that on what, the expense to get it there, or the danger?
+
+[00:54:25] Roy Spencer:  
+The expense and the danger.
+
+[00:54:27] Art Bell:  
+The danger.
 
 [00:54:27] Roy Spencer:  
-The danger. Maybe they can get around the danger, but they can't get around the expense. You know, maybe someday they'll put up some test thing. You know, that only covers you know a few hundred square yards or something like that of collector area. I mean, face it, you need to have huge areas covered to get any amount of energy, you know the amount of sunlight falling on a square foot of area, even out in outer space, isn't that big. You know you got to have huge areas of collectors to make a dent in our energy needs. I just attended an annual briefing by ExxonMobil, and this is done by all of the petroleum companies, where they predict where they think energy use is going to go in the next 25 years, what countries are going to be growing in their needs, and where that energy is going to come from. And basically, petroleum, coal is are the two major things. The renewables are going to be increasing rapidly. You know, like solar and wind.
+Maybe they can get around the danger, but they can't get around the expense. You know, maybe someday they'll put up some test thing. You know, that only covers you know a few hundred square yards or something like that of collector area. I mean, face it, you need to have huge areas covered to get any amount of energy, you know the amount of sunlight falling on a square foot of area, even out in outer space, isn't that big. You know you got to have huge areas of collectors to make a dent in our energy needs. I just attended an annual briefing by ExxonMobil, and this is done by all of the petroleum companies, where they predict where they think energy use is going to go in the next 25 years, what countries are going to be growing in their needs, and where that energy is going to come from. And basically, petroleum, coal is are the two major things. The renewables are going to be increasing rapidly. You know, like solar and wind.
 
 [00:55:31] Art Bell:  
 Yes,

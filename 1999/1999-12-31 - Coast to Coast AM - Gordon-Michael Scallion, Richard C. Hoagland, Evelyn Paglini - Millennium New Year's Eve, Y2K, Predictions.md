@@ -5283,10 +5283,10 @@ Do I understand what?
 You ever spend New Year's out here?
 
 [04:58:37] Art Bell:  
-I have never been there at New Year's. No. Oh,
+I have never been there at New Year's. No, I-
 
 [04:58:39] Caller 40:  
-It's like a war zone. Everyone, everyone has fireworks.
+Oh, it's like a war zone. Everyone, everyone has fireworks.
 
 [04:58:44] Art Bell:  
 Really?

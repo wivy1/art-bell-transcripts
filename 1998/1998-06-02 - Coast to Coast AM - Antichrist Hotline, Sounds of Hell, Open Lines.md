@@ -58,7 +58,13 @@ All right, yeah, PETA crowd.
 Two PETA people who want to come on and debate him, and I lost his number. Oh gosh! So when I get it, I'm going to set up that debate.
 
 [00:10:39] Caller 1 (Frenchie):  
-Listen. Yes. He had the ferrets eating faces.
+Listen.
+
+[00:10:40] Art Bell:  
+Yes.
+
+[00:10:41] Caller 1 (Frenchie):  
+He had the ferrets eating faces.
 
 [00:10:46] Art Bell:  
 Yeah, ferret eating face. Face eating ferrets.
@@ -982,13 +988,25 @@ Well, I know, but well, I know.
 And I agree with one of your callers. I don't believe that he really realizes who he is because when he comes into power, he's going to be a mighty person. He's going to do a lot of good, and it's not until that first three and a half years, then I think the power will go to his head and he becomes pure evil.
 
 [00:56:05] Art Bell:  
-Well, I'm not ruling out the possibility it's a woman. I beg your pardon. I'm not ruling out the possibility it's a woman.
+Well, I'm not ruling out the possibility it's a woman.
+
+[00:56:07] Caller 13:  
+I beg your pardon?
+
+[00:56:08] Art Bell:  
+I'm not ruling out the possibility it's a woman.
 
 [00:56:10] Caller 13:  
 Oh, you're not.
 
 [00:56:11] Art Bell:  
-No, I'm not. Well, okay. And besides, tonight we'll tell the story. I mean, we'll see. It's entirely possible the antichrist could be a woman, and that the references to he just could have been a sort of a sign of the times, where anything significant would have been a he. When you think about it, the antichrist could easily be a woman out there, maybe working in an office, a housewife, your bus driver, your school teacher, your Sunday school teacher. Anybody. Wildcard line, you're on the air. Hi.
+No, I'm not.
+
+[00:56:12] Caller 13:  
+Well, okay. To each his own.
+
+[00:56:13] Art Bell:  
+And besides, tonight we'll tell the story. I mean, we'll see. It's entirely possible the antichrist could be a woman, and that the references to he just could have been a sort of a sign of the times, where anything significant would have been a he. When you think about it, the antichrist could easily be a woman out there, maybe working in an office, a housewife, your bus driver, your school teacher, your Sunday school teacher. Anybody. Wildcard line, you're on the air. Hi.
 
 [00:56:55] Caller 14:  
 Hey, Art, how you doing?
@@ -2077,13 +2095,25 @@ And were you?
 No, because the whole idea of a six six six is a silly, anecdotal phrase. It comes from some part of the Bible. It has no validity in truth.
 
 [01:38:03] Art Bell:  
-Well, now you're sounding. Really, you're sounding more like him now.
+Well, now you're sounding-
+
+[01:38:03] Caller 25:  
+I'm really, I'm really-
+
+[01:38:04] Art Bell:  
+You're sounding more like him now.
 
 [01:38:06] Caller 25:  
-I'm a nice guy. Yeah. I have great love for the world. In fact, I have more respect for animals than I do most human beings.
+I'm a nice guy.
+
+[01:38:07] Art Bell:  
+Yeah. Yeah.
+
+[01:38:07] Caller 25:  
+I have great love for the world. In fact, I have more respect for animals than I do most human beings.
 
 [01:38:13] Art Bell:  
-Yeah, you come out at a little like Christopher Walken. You're now a little more believable. You're a nice guy, huh?
+Yeah, you come at it a little like Christopher Walken. You're now a little more believable. You're a nice guy, huh?
 
 [01:38:19] Caller 25:  
 I'm a nice guy. I see the future. And at this time, you know what the cardinal sin is of this world, and I don't mean to sound cliched, but God is very upset about abortion. Not just because we have chosen to abort little babies.
@@ -4345,7 +4375,13 @@ I was thinking, you know, the Papa Smurf.
 The what?
 
 [02:46:48] Caller 43:  
-Papa Smurf from the Smurfs. The Smurfs. Yeah. I mean, the Papa Smurf. He kind of had like control over the whole group. I was thinking maybe the people behind that show, maybe they have something to do with the Antichrist.
+Papa Smurf from the Smurfs.
+
+[02:46:51] Art Bell:  
+The Smurfs?
+
+[02:46:51] Caller 43:  
+Yeah. I mean, the Papa Smurf. He kind of had like control over the whole group. I was thinking maybe the people behind that show, maybe they have something to do with the Antichrist.
 
 [02:47:07] Art Bell:  
 May well be. Who knows? Thank you. The Antichrist line. You're on the air. Hello there.
@@ -4840,7 +4876,13 @@ Any child-
 It's a mixed-up world, I'll tell you. But I don't have to tell you.
 
 [03:03:57] Caller 48:  
-Not good or evil goes to him. Yeah. If that child has no chance to know good or evil, just like Adam and Eve had no choice until they bit into the fruit of good or evil.
+Not good or evil goes to him.
+
+[03:03:59] Art Bell:  
+Yeah.
+
+[03:04:02] Caller 48:  
+If that child has no chance to know good or evil, just like Adam and Eve had no choice until they bit into the fruit of good or evil.
 
 [03:04:11] Art Bell:  
 See now, that's the way I always figured it. But you know, you hear different stories. What's a person to believe?
@@ -5221,13 +5263,25 @@ See, those are all signs of the end of time. Those are God signs. Those aren't t
 I don't know. I guess it depends on how you read the signs. That signpost up ahead. East of the Rockies, you're on the air. Hello.
 
 [03:17:10] Caller 53:  
-Hello, Art. Good show. Interesting program. Yes, I'd like to clarify something for you.
+Hello, Art. Good show.
+
+[03:17:12] Art Bell:  
+Interesting program.
+
+[03:17:13] Caller 53:  
+Yes, I'd like to clarify something for you. You referred-
 
 [03:17:14] Art Bell:  
-How often do you actually get call-in shows with the Antichrist?
+How often do you actually get call-in shows with the Antichrist? Never.
 
-[03:17:16] Caller 53:  
-Never. That's true. I'd like to clarify something. You mentioned the Immaculate Conception as a Roman Catholic. I'd like to clarify this. You made a mistake. The Immaculate Conception refers to the birth of the Blessed Mother, not the birth of Christ. The Blessed Mother was conceived without sin, and the Immaculate Conception is another name for the Blessed Mother. She stated when she appeared in a visitation of Fatima, "I am the Immaculate Conception." She's the only human being that was ever conceived in the womb of her mother, Saint Anne, without inheriting sin from Adam and Eve.
+[03:17:17] Caller 53:  
+That's true.
+
+[03:17:18] Art Bell:  
+Yeah.
+
+[03:17:18] Caller 53:  
+I'd like to clarify something. You mentioned the Immaculate Conception. As a Roman Catholic, I'd like to clarify this. You made a mistake. The Immaculate Conception refers to the birth of the Blessed Mother, not the birth of Christ. The Blessed Mother was conceived without sin, and the Immaculate Conception is another name for the Blessed Mother. She stated when she appeared in a visitation of Fatima, "I am the Immaculate Conception." She's the only human being that was ever conceived in the womb of her mother, Saint Anne, without inheriting sin from Adam and Eve.
 
 [03:17:48] Art Bell:  
 Well, tell me this: Would the Antichrist have a belly button?

@@ -1830,7 +1830,13 @@ Yeah, but if it's ice, they'll find it. If it's liquid, they'll find it. Remembe
 Yes, which we have shown clearly on previous programs.
 
 [02:40:10] Richard C. Hoagland:  
-And Efrain Palermo and Jill England and others have published a very neat paper on that at the Mars conference this summer.
+And Efrain Palermo and Jill England and others have published a very neat paper on that at the
+
+[02:40:14] Art Bell:  
+Right.
+
+[02:40:15] Richard C. Hoagland:  
+Mars conference this summer.
 
 [02:40:17] Art Bell:  
 Right.
@@ -2142,10 +2148,10 @@ My other favorite places.
 Where are you? You're in Seattle, of course.
 
 [02:59:19] Caller 7 (Gary):  
-I'm in Seattle.
+I'm in Seattle, yeah.
 
 [02:59:19] Art Bell:  
-Yeah. I'm sorry. What's your first name?
+Dumb question. I'm sorry. What's your first name?
 
 [02:59:21] Caller 7 (Gary):  
 Gary.

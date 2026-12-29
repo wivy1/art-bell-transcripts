@@ -41,7 +41,13 @@ You're very welcome.
 Give a lot of good information.
 
 [00:26:08] Art Bell:  
-And some of it bogus. In other words, look. Yeah. In the world we deal in, you're going to get some real stuff, and you're going to get some BS, and it's up to you to kind of decide which it is. We just bring you the out on the edge stuff, but I'll tell you what, I've noticed that over half the time, this so-called out on the edge stuff, when we read about it, two months later, it's in the, you know, the major media as the real thing. So,
+And some of it bogus. In other words, look.
+
+[00:26:10] Caller 1 (Rio):  
+Yeah, there- there-
+
+[00:26:11] Art Bell:  
+In the world we deal in, you're going to get some real stuff, and you're going to get some BS, and it's up to you to kind of decide which it is. We just bring you the out on the edge stuff, but I'll tell you what, I've noticed that over half the time, this so-called out on the edge stuff, when we read about it, two months later, it's in the, you know, the major media as the real thing. So,
 
 [00:26:32] Caller 1 (Rio):  
 Yep. I got two things I'd like to tell you about. First, about a week ago, I think it was George had somebody on about, and they were talking about military aircraft that could just go invisible. How you were just saying, and me and my wife were we just picked up my son from school, and we were heading back home, and all of a sudden, a plane came over the mountain. I mean, like really close over the mountain.
@@ -137,7 +143,13 @@ You would like to do some time traveling right now?
 Yes. Let's go back to 1974.
 
 [00:29:40] Art Bell:  
-Okay. Ah, wait now. I see myself. I'm standing in a line. Yeah. Oh, I'm standing in a line. Yes, and there. Oh, I can see it in the distance. That gas station I'm trying to get to.
+Okay. Ah, wait now. I see myself. I'm standing in a line.
+
+[00:29:47] Caller 3:  
+Yeah.
+
+[00:29:48] Art Bell:  
+Oh, I'm standing in a- Yes, and there. Oh, I can see it in the distance. That gas station I'm trying to get to.
 
 [00:29:53] Caller 3:  
 And it's taking forever to get there.
@@ -359,7 +371,19 @@ And yes, you think, and then devised some of what they did based on the observed
 Well, to them it looked real, so that must have been to them how things were going to be. But then also too, you could maybe even surmise that when those movies come out, and Nostradamus says in the year 2000-something that you know the world's going to end. Well, that movie came out then, and maybe perhaps it does end, even though maybe not like in the movies, but in another way.
 
 [00:40:43] Art Bell:  
-Well, here's something to think about. All of our television programs at the speed of light are zooming into space. At some point, some alien civilization out there is going to begin receiving American television. Milton Berle is going to be on their screens. Oh yeah, I Love Lucy is going to be scorching across their little alien screens, and you just got to wonder. White screen. Yeah, there you go. And as time goes on, and they observe our society through the eyes only of television, what do you suppose they would conclude about us?
+Well, here's something to think about. All of our television programs at the speed of light are zooming into space. At some point, some alien civilization out there is going to begin receiving American television. Milton Berle is going to be on their screens.
+
+[00:40:59] Caller 7 (Louis):  
+Oh yeah.
+
+[00:41:00] Art Bell:  
+I Love Lucy is going to be scorching across their little alien screens, and you just got to wonder.
+
+[00:41:07] Caller 7 (Louis):  
+Widescreen.
+
+[00:41:07] Art Bell:  
+Yeah, there you go. And as time goes on, and they observe our society through the eyes only of television, what do you suppose they would conclude about us?
 
 [00:41:22] Caller 7 (Louis):  
 Oh my God!
@@ -1308,7 +1332,13 @@ Okay.
 That's a must. We have a six or seven second delay here, and it's horrendously confusing. Okay.
 
 [02:19:43] Caller 9 (Eric):  
-All right, the radio's off now. This is such an honor for me to be able to talk to some professor as esteemed as Dr. Kaku. Thanks for the opportunity for me to be able to do this, Dr. Bell.
+All right, the radio's off now. This is such an honor for me to be able to talk to some professor as esteemed as Dr. Kaku. Thanks for the opportunity
+
+[02:19:51] Art Bell:  
+Sure.
+
+[02:19:51] Caller 9 (Eric):  
+for me to be able to do this, Dr. Bell. I mean, Art.
 
 [02:19:54] Art Bell:  
 I'm not. I'm not a doctor. I'm just Art. Anyway, go ahead. Go ahead, sir.
@@ -1422,7 +1452,13 @@ The snows of Kilimanjaro will not be the snows of Kilimanjaro in another generat
 There was a chief scientist in Britain who just said that rapid climate change is a bigger issue and should be to the world than the threat of terrorism or anything else. That the possibility of a rapid climate change should be looked at as one of the biggest national security risks we face.
 
 [02:35:14] Michio Kaku:  
-Yeah, I think it's an insurance policy. With just a few more million dollars extra funding, you can get a hell of a lot more information about what could plunge the entire Earth into a deadly, absolutely devastating era of climate change. And like I said, it's happened before. It's not science fiction. It's happened before. We see it in the geological records. Right. And right now, for example, the very fact that we're speaking to each other is because we're in an interglacial period. By accident, 10,000 years ago, the ice melted, and that spawned modern civilization. We don't know why, by the way. We physicists and meteorologists are totally stumped as to the reason why the ice age ended 10,000 years ago. Perhaps small perturbations in the Earth's spin. That's the leading theory.
+Yeah, I think it's an insurance policy. With just a few more million dollars extra funding, you can get a hell of a lot more information about what could plunge the entire Earth into a deadly, absolutely devastating era of climate change. And like I said, it's happened before. It's not science fiction. It's happened before. We see it in the geological records.
+
+[02:35:37] Art Bell:  
+Right.
+
+[02:35:37] Michio Kaku:  
+And right now, for example, the very fact that we're speaking to each other is because we're in an interglacial period. By accident, 10,000 years ago, the ice melted, and that spawned modern civilization. We don't know why, by the way. We physicists and meteorologists are totally stumped as to the reason why the ice age ended 10,000 years ago. Perhaps small perturbations in the Earth's spin. That's the leading theory.
 
 [02:36:06] Art Bell:  
 There was a story the other day that indicated that the great Dust Bowl, which must have been something incredible to experience in this country, was created by a couple of degrees of ocean temperature change.

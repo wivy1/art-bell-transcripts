@@ -511,10 +511,16 @@ Vividly.
 Of biblical scholars and theologians and all that.
 
 [00:42:43] Art Bell:  
-Yes, oh,
+Yes, oh, vividly, yes.
 
 [00:42:44] Richard C. Hoagland:  
-Vividly, yes, it, but where the pedal meets the you know the metal, or where the rubber meets the road, we had a bizarre thing happen. Instead of using the occasion to open the door and go to the hill and get a lot of money to go and do neat stuff, Dan Goldin and others simply said, "Oh, but this doesn't mean there's life there now, or there ever was anything more interesting, or it evolved into anything. It's just a little bunch of guys in a rock, and maybe we can go and find some fossils." Well, who the hell gets interested in finding fossils, unless you're a paleontologist? And what was really interesting is that JPL, the center that would stand to make the money and would stand to get the missions and the robots to go and look for more fossils, and would obviously be in the queue to send unmanned missions to bring samples back to Earth. They started doing papers and studies and all that, saying that the guys from Johnson were out to lunch and there was no stuff in the rock. There were no little living or one time living beings fossilized now, and then in fact the whole thing had been a big mistake.
+Was held late that year.
+
+[00:42:45] Art Bell:  
+Of course.
+
+[00:42:46] Richard C. Hoagland:  
+But where the pedal meets the you know the metal, or where the rubber meets the road, we had a bizarre thing happen. Instead of using the occasion to open the door and go to the hill and get a lot of money to go and do neat stuff, Dan Goldin and others simply said, "Oh, but this doesn't mean there's life there now, or there ever was anything more interesting, or it evolved into anything. It's just a little bunch of guys in a rock, and maybe we can go and find some fossils." Well, who the hell gets interested in finding fossils, unless you're a paleontologist? And what was really interesting is that JPL, the center that would stand to make the money and would stand to get the missions and the robots to go and look for more fossils, and would obviously be in the queue to send unmanned missions to bring samples back to Earth. They started doing papers and studies and all that, saying that the guys from Johnson were out to lunch and there was no stuff in the rock. There were no little living or one time living beings fossilized now, and then in fact the whole thing had been a big mistake.
 
 [00:43:56] Art Bell:  
 Richard-
@@ -1550,13 +1556,19 @@ This is the nexus that we have had to be very careful about approaching until we
 Richard, you mentioned nine ninety, and I want to let the program get by before asking you about flight nine ninety. What do you know?
 
 [01:54:37] Richard C. Hoagland:  
-That is so complicated. In my opinion, based on our research for the last month, nine ninety was deliberately killed. It had too many of these key numbers, including 33 military officers, 33 passengers from Los Angeles, 33
+That is so complicated. In my opinion, based on our research for the last month, nine ninety was deliberately killed. It had too many of these key numbers, including 33 military officers, 33 passengers from Los Angeles, flying at 33,000 feet.
 
-[01:54:54] Art Bell:  
-Egyptian military officers.
+[01:54:53] Art Bell:  
+That is true. 33 Egyptian military officers.
 
 [01:54:57] Richard C. Hoagland:  
-You got it. It was cut down 33 minutes after leaving JFK. But the actual physics of what happened to it, which we have been publishing in increments on the website, is most remarkable. The most remarkable thing of all, I tested this on Saturday with I'm sorry Sunday with a commercial 767 captain in my audience. He agreed with me. There is no way that aircraft could have magically climbed without engines over 2 miles from below 16,400 feet up to 24,000 feet. Something incredibly interesting happened to that vehicle, and unfortunately, all those people died because of it. And in a future program, when we have a few more facts, and we have the offer of a 767 simulator to Enterprise to actually check out some of our ideas,
+You got it.
+
+[01:54:58] Art Bell:  
+Yep.
+
+[01:54:58] Richard C. Hoagland:  
+It was cut down 33 minutes after leaving JFK. But the actual physics of what happened to it, which we have been publishing in increments on the website, is most remarkable. The most remarkable thing of all, I tested this on Saturday with I'm sorry Sunday with a commercial 767 captain in my audience. He agreed with me. There is no way that aircraft could have magically climbed without engines over 2 miles from below 16,400 feet up to 24,000 feet. Something incredibly interesting happened to that vehicle, and unfortunately, all those people died because of it. And in a future program, when we have a few more facts, and we have the offer of a 767 simulator to Enterprise to actually check out some of our ideas,
 
 [01:55:45] Art Bell:  
 Yes,

@@ -86,7 +86,13 @@ Well, it's not quite that far, but that's pretty impressive.
 At least you didn't hear me when you were nine. All right, let's get started. I want to talk about ufology. I mean, did you hear the first story that I read about the Roswell? Have you heard these rumors?
 
 [00:23:34] Michael Heiser:  
-Oh yeah, I've heard them and I've read the shall I'll be charitable here the conflicting accounts of the story of the photos surfacing and boy, this is just gonna this is gonna be a big fight. I mean, it's already been a big fight, but it's gonna be a big fight.
+Oh yeah, I've heard them and I've read the shall I'll be charitable here the conflicting accounts
+
+[00:23:42] Art Bell:  
+Hmm.
+
+[00:23:42] Michael Heiser:  
+of the story of the, the photos surfacing and boy, this is just gonna this is gonna be a big fight. I mean, it's already been a big fight, but it's gonna be a big fight.
 
 [00:23:58] Art Bell:  
 What would you say, Mike? This is just a sort of a what if, but if they released these Roswell photographs, they were authenticated, and it was proven that we were visited by these creatures. That you know, who knows? Probably were at Area 51 for a while, or disposed of in some manner, or are still alive. Whatever. In other words, real creatures. If it's proven, what will you say?
@@ -164,10 +170,16 @@ Yeah, I mean, see that that is an issue because if I were to say that to again t
 All right. So with regard to extraterrestrials, you're not married to the idea.
 
 [00:36:30] Michael Heiser:  
-No, I.
+No, I, I-
 
-[00:36:32] Art Bell:  
-Nor are you that distant from it that you can't embrace the possibility.
+[00:36:31] Art Bell:  
+Nor, nor are you
+
+[00:36:33] Michael Heiser:  
+Yeah.
+
+[00:36:33] Art Bell:  
+that distant from it that you can't embrace the possibility.
 
 [00:36:37] Michael Heiser:  
 No, like I said, I'd love I have this again this romantic spasm in me that boy wouldn't it be nice if Star Trek were real, you know, minus the Klingons and the Romulans, I guess, but you know that that would be really interesting. It'd be fascinating. It's sort of on my short list of boy, wouldn't I like to see this before I die? You know, that kind of thing.
@@ -362,7 +374,13 @@ And you did this why?
 So that people could watch it and do it themselves, because I don't like arguments from authority. Yeah, here's Mike with the PhD in ancient Semitic languages and all this stuff. Big deal. Okay, you should not have to depend on what Mike says about this. Go to the site, run the search, click the translation, and you will see that I'm correct here. Okay, none of these ideas about the Anunnaki that Sitchin really depends on to roll out his extraterrestrial narrative, the texts don't say anything about the Anunnaki in regard to these items at all. It literally doesn't even exist. It's not a question of well, Mike would translate it this way, but someone else would translate it that way. I'm saying the material doesn't even exist. Now, if I made a crazy claim like that without knowing that it was real, I mean, I'd have to have my head examined. Okay, but I got so tired of trying to explain to people this is not a translation issue, at least in regard to the Anunnaki.
 
 [01:15:38] Art Bell:  
-Are you suggesting? Are you suggesting by implication that Zecharia needs his head examined?
+Are, are you-
+
+[01:15:39] Michael Heiser:  
+Go look for yourself.
+
+[01:15:39] Art Bell:  
+Are you suggesting- are you suggesting by implication that Zecharia needs his head examined?
 
 [01:15:46] Michael Heiser:  
 No, the late Zecharia Sitchin did not need his head examined. What I think, and I've heard really, I've heard people say really nasty things about Sitchin that I just think are nutty. Okay, I do not think Zecharia Sitchin is a reptilian. Okay, I do not think he was an Illuminati agent.
@@ -470,10 +488,22 @@ Do you believe in intelligent design, one way or the other? Whether you say God 
 I do believe that there is a creator.
 
 [01:27:04] Art Bell:  
-Creator. A creator. Okay.
+Creator.
+
+[01:27:05] Michael Heiser:  
+Okay.
+
+[01:27:05] Art Bell:  
+A creator.
+
+[01:27:06] Michael Heiser:  
+Right.
+
+[01:27:06] Art Bell:  
+Okay.
 
 [01:27:07] Michael Heiser:  
-And what right? What I mean by that is I see a philosophical necessity to have a distinction between creation and the causation. You know, some causation. Whether that's an impersonal thing like Big Bang or whatever, you know that that's you're at a different level of questioning there. But I don't see all as one. I'm not a monist. I would be a dualist. That there's a distinction between creation and then its causation. And so because I hold that position, yeah, I think that there are some things that do speak to intelligent design. But in terms of an honest philosophical argument. Winning that particular argument does not link that argument to a specific creator. I mean, that's just being honest, you know, with the philosophical argument. And most intelligent design theorists themselves will tell you that. I mean, when this kind of stuff filters down into the lay community and in the internet, then it starts to become more of a religious argument.
+And what- right. What I mean by that is I see a philosophical necessity to have a distinction between creation and the causation. You know, some causation. Whether that's an impersonal thing like Big Bang or whatever, you know that that's you're at a different level of questioning there. But I don't see all as one. I'm not a monist. I would be a dualist. That there's a distinction between creation and then its causation. And so because I hold that position, yeah, I think that there are some things that do speak to intelligent design. But in terms of an honest philosophical argument. Winning that particular argument does not link that argument to a specific creator. I mean, that's just being honest, you know, with the philosophical argument. And most intelligent design theorists themselves will tell you that. I mean, when this kind of stuff filters down into the lay community and in the internet, then it starts to become more of a religious argument.
 
 [01:28:13] Art Bell:  
 So you believe you do believe, to boil it down, in intelligent design that there was a creator. Is that creator the one of the Bible?
@@ -563,7 +593,19 @@ If people want to go, if you're interested in this question for your listeners, 
 Well, if genetics comes along and begins to say things that are, I don't know, in direct contrast to what you believe, and I know you do have faith, Mike, and you know some of what you say has got to be influenced by that faith. It would be an uneven world if it was not so. So would you admit that that is to some degree true?
 
 [01:45:03] Michael Heiser:  
-Well, here's my secret, Art. Your listeners can get the alert here. I don't believe at all that Genesis and the Bible, for that matter, is was written was inspired to teach us science. Okay, we talk a lot about the need to interpret the Bible in context. Especially
+Well, here's my secret, Art. Your, your-
+
+[01:45:05] Art Bell:  
+Okay.
+
+[01:45:06] Michael Heiser:  
+Your listeners can, can, can get the alert here.
+
+[01:45:08] Art Bell:  
+Okay.
+
+[01:45:09] Michael Heiser:  
+I don't believe at all that Genesis and the Bible, for that matter, is was written was inspired to teach us science. Okay, we talk a lot about the need to interpret the Bible in context. Especially
 
 [01:45:26] Art Bell:  
 Again, you think it was metaphorical, really?

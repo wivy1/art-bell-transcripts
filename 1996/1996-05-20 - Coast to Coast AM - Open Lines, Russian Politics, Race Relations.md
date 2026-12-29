@@ -586,7 +586,19 @@ Regarding your last caller, the specific gravity of the aluminum should not vary
 Well, you would think so, and you would think the elements would be identical.
 
 [00:51:38] Caller 11 (Dave):  
-So on Earth, it should be identical to aluminum 1100, like you're saying. But when you go to Russia, regarding another topic, don't go near Chernobyl. Oh no! Yeah, there's 200 tons of uranium reactor fuel that's been melted into glass, and it's just like a heart of a monster, man. If you go near there, and that sarcophagus collapses, yeah.
+So on Earth, it should be identical to aluminum 1100, like you're saying. But when you go to Russia, regarding another topic, don't go near Chernobyl.
+
+[00:51:46] Art Bell:  
+Oh no!
+
+[00:51:47] Caller 11 (Dave):  
+Yeah, there's 200 tons of uranium reactor fuel that's been melted into glass,
+
+[00:51:52] Art Bell:  
+Mm-hmm.
+
+[00:51:53] Caller 11 (Dave):  
+and it's just like a heart of a monster, man. If you go near there, and that sarcophagus collapses, yeah.
 
 [00:51:58] Art Bell:  
 Did you happen to see the coverage on this last Sunday of Russia?

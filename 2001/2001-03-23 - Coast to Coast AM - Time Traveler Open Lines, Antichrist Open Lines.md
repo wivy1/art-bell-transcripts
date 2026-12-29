@@ -1393,7 +1393,13 @@ Yes, hello.
 Hi, I'm Jason. I'm in Tampa, Florida. I'm actually on vacation here from the year 2008, and I've got some information for you.
 
 [01:10:24] Art Bell:  
-All right, on vacation from 2008. Yeah. Well, let's begin with this. When was time travel invented? I'm really curious about that.
+All right, on vacation from 2008.
+
+[01:10:27] Caller 10 (Jason):  
+Yep.
+
+[01:10:27] Art Bell:  
+Well, let's begin with this. When was time travel invented? I'm really curious about that.
 
 [01:10:35] Caller 10 (Jason):  
 Well, actually, you know, within the next couple of years, some serious advances in nanotechnology comes along.
@@ -1630,7 +1636,13 @@ No.
 No. Oh well, it postulated a complete, false reality going on for everybody, and the idea was to break through the matrix to the reality, which frankly was kind of depressing.
 
 [01:19:57] Caller 11:  
-That's so much like now. That's incredible. Yeah. I mean, it's just you know, it's what people are talking about now. Really doing.
+That's so much like now. That's incredible.
+
+[01:20:00] Art Bell:  
+Yeah.
+
+[01:20:01] Caller 11:  
+I mean, it's just you know, it's what people are talking about now. Really doing.
 
 [01:20:07] Art Bell:  
 Now I have an Antichrist line open. Does it? Would it bother you to know that it's ringing off the hook? I mean, doesn't that alone suggest something about society?
@@ -1840,16 +1852,34 @@ Well, I have some very. I have a message that I need to give to your audience, i
 That's what we're here for.
 
 [01:26:54] Caller 13:  
-Okay. Well, the main thing I need to say is that there is no continuance after life. In other words, when you die, you are dead. Lights out. That's it. Worms in,
+Okay. Well, the main thing I need to say is that there is no continuance after life.
+
+[01:27:01] Art Bell:  
+In other words-
+
+[01:27:01] Caller 13:  
+When you die, you are dead.
+
+[01:27:03] Art Bell:  
+Lights out.
+
+[01:27:04] Caller 13:  
+That's it. Worms in, worms out.
 
 [01:27:06] Art Bell:  
-Worms out. Worms in, worms out. Yes. That's why a lot of us choose a quick fiery end.
+Worms in, worms out.
+
+[01:27:07] Caller 13:  
+Yes.
+
+[01:27:07] Art Bell:  
+That's why a lot of us choose a quick fiery end.
 
 [01:27:12] Caller 13:  
-Yes. For the physical body.
+Yes.
 
-[01:27:14] Art Bell:  
-But you're saying it's the big sleep.
+[01:27:12] Art Bell:  
+For the physical body. But, but you're saying it's the big sleep.
 
 [01:27:16] Caller 13:  
 That's it. It's the true message of the true Antichrist.
@@ -2854,7 +2884,13 @@ Gotcha. All right. Well, I really appreciate your call, time traveler from 2050.
 Oh, hi. Is this Art Bell?
 
 [02:03:48] Art Bell:  
-It is. Yes. Are you? Are you a normal person?
+It is. Yes. Are you a nor-
+
+[02:03:49] Caller 19:  
+Oh my-
+
+[02:03:50] Art Bell:  
+Are you a normal person?
 
 [02:03:51] Caller 19:  
 Well, I hope I'm normal.
@@ -4297,7 +4333,13 @@ No, I didn't.
 Well, I'm glad to be able to bring you some news then.
 
 [02:47:57] Caller 29:  
-Well, what if now? Follow me on this one. What if the Roswell incident wasn't actually aliens? It was computers in the future that made a body to look like an alien through cloning and genome projecting, right? Could have been. So they make it look like aliens, and they use the fact of our movies and the ways that we view them, so that we think, yeah, this must be an alien. So it shovels this technology to us in a way, and it you know it leaves messages with the government some kind of cryptic coding.
+Well, what if now? Follow me on this one. What if the Roswell incident wasn't actually aliens? It was computers in the future that made a body to look like an alien through cloning and genome projecting, right?
+
+[02:48:08] Art Bell:  
+Could have been.
+
+[02:48:08] Caller 29:  
+So they make it look like aliens, and they use the fact of our movies and the ways that we view them, so that we think, yeah, this must be an alien. So it shovels this technology to us in a way, and it you know it leaves messages with the government some kind of cryptic coding.
 
 [02:48:19] Art Bell:  
 Brother, let me tell you something. Do you know that Ed Dames said that the Roswell incident was not an alien? He said it was time travel.
@@ -4975,7 +5017,13 @@ Why did you think?
 I thought I was in because I didn't know.
 
 [03:06:24] Art Bell:  
-Oh, you were so far out of your frame of reference that yes, I see. Yes, okay.
+Oh, you were so far out of your frame of reference that-
+
+[03:06:27] Caller 37:  
+Yes.
+
+[03:06:27] Art Bell:  
+I see. Yes, okay.
 
 [03:06:28] Caller 37:  
 It's completely unlike anything else. I went to the last baseball game.
@@ -5314,7 +5362,13 @@ I have to be what God is not.
 Oh, you sound like it. You really do. I mean, you sound it. You definitely sound it. But I mean, it must be an abysmal life.
 
 [03:18:21] Caller 38:  
-Please allow me to introduce myself. Please. I am a man of wealth and taste.
+Please allow me to introduce myself.
+
+[03:18:24] Art Bell:  
+Please.
+
+[03:18:25] Caller 38:  
+I am a man of wealth and taste.
 
 [03:18:27] Art Bell:  
 Wealth and taste.

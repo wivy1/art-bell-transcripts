@@ -817,10 +817,10 @@ Well, I remember fevers as a youngster. Most young people go through that, 103, 
 Well, well, no, I'm saying that they, I believe that it's possible for people to have near-death experiences that they don't remember consciously, but yet it's been noted by many researchers that near-death experiences tend to change a person's attitude, a person's behavior, a person's perspective on life, and even if I think there's a lot of people in culture, in our culture, that even though they don't recognize that they've had near-death experiences, you still seem to see the effects of them as if they had had some. So you have to question: maybe they did and don't remember it.
 
 [01:01:04] Art Bell:  
-In other words, they straighten out their act; they become more a more moral person. More,
+In other words, they straighten out their act; they become more a more moral person.
 
 [01:01:11] Peter Novak:  
-More spiritual, more looking at the big picture.
+More, more spiritual, more looking at the big picture.
 
 [01:01:18] Art Bell:  
 All right. How many of these do you suppose might be false reports, concocted stories?
@@ -1419,11 +1419,11 @@ But rather that their minds lived that long.
 [02:00:02] Art Bell:  
 They remained whole. They remained whole that whole time.
 
-[02:00:04] Peter Novak:  
-They incarnated again and again and again as the same person.
+[02:00:03] Peter Novak:  
+They remained whole. They incarnated again and again and again as the same person.
 
-[02:00:08] Art Bell:  
-I absolutely understand. Well, wouldn't that mean then? And I don't want to lead you down a path that's going to get you into any trouble here, but trouble is my middle name. Doesn't it mean that modern America, Peter, modern America is pretty much a country of very separated souls?
+[02:00:05] Art Bell:  
+Yes, got it. I absolutely understand. Well, wouldn't that mean then? And I don't want to lead you down a path that's going to get you into any trouble here, but trouble is my middle name. Doesn't it mean that modern America, Peter, modern America is pretty much a country of very separated souls?
 
 [02:00:33] Peter Novak:  
 I'm afraid so. I think that probably most of the world is right now, but that's not necessarily something that should surprise us. If you look at the different religious traditions-they say this. You know, the Bible says, "Oh, we had the fall from grace in Eden, and now you know mankind is basically screwed. You know, we're in deep trouble."

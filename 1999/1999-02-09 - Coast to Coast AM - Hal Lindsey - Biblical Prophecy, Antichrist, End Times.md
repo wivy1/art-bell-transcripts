@@ -1583,10 +1583,10 @@ I know what I'm facing.
 Exactly. You know what you're facing.
 
 [01:45:05] Hal Lindsey:  
-I'm not at all, you know, not at all thinking that it's going to be a picnic because I can just imagine how quickly we could go to the law of the jungle if there's no food left on the shelves of the supermarket, and
+I'm not at all, you know, not at all thinking that it's going to be a picnic because I can just imagine how quickly we could go to the law of the jungle if there's no food left on the shelves of the supermarket, and if-
 
 [01:45:28] Art Bell:  
-It would be about two days here where I live.
+Be about two days here where I live.
 
 [01:45:31] Hal Lindsey:  
 Yeah,
@@ -3002,7 +3002,13 @@ Oh yeah. You see, this is something that I will agree with totally, and that is 
 I'm one of them.
 
 [02:53:18] Hal Lindsey:  
-Yeah, and I've seen it too. I've seen on two or three occasions. But I believe the phenomena is real. The source is what I'm questioning.
+Yeah, and I've seen it too. I've seen on two or three occasions.
+
+[02:53:24] Art Bell:  
+Mm-hmm.
+
+[02:53:24] Hal Lindsey:  
+But I believe the phenomena is real. The source is what I'm questioning.
 
 [02:53:34] Art Bell:  
 You think it could obviously you lean toward the possibility of it being demonic,
@@ -3056,7 +3062,13 @@ I mean, we are just now discovering galaxies we didn't know exist.
 That's right. New discoveries every day. You watch CNN, and every day science is saying, "Well, gee, we used to think this, but look, look, look at this. Here's what we now know," and it's always something different. How do you feel generally about science? Are you concerned about the direction that science is going, or generally pleased?
 
 [02:55:52] Hal Lindsey:  
-Well, I'm concerned. You know, I'm not one that thinks we should try to go backwards. But my greatest concern is with the ethics of the scientists involved. I still like for them to really consider the question: Should we do it?
+Well, I'm concerned. You know, I'm not one that thinks we should try to go backwards. But my greatest concern is with the ethics
+
+[02:56:06] Art Bell:  
+Mm-hmm.
+
+[02:56:06] Hal Lindsey:  
+of the scientists involved. I still like for them to really consider the question: Should we do it?
 
 [02:56:15] Art Bell:  
 Well, you know, they did ask that question when they tested the first A bomb, and they thought there was a distinct possibility, the entire atmosphere would go into a chain reaction and blow up and destroy us all. But you know what? They pushed the button anyway.

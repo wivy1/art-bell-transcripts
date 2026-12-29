@@ -247,7 +247,7 @@ I understand you're also a Native American dancer. Is that correct?
 That's my profession. Yes, I'm actually called a powwow bum. I attend quite a few powwows, but I am a professional dancer. That's correct.
 
 [00:24:53] Art Bell:  
-Before we move on, I take it you are or have become familiar with the autopsies that we just talked about.
+Mm-hmm. Before we move on, I take it you are or have become familiar with the autopsies that we just talked about.
 
 [00:25:03] Robert Morning Sky:  
 Actually, yes, and I am absolutely fascinated because if you'll allow me a moment to describe where I have just returned from, which I think may surprise you and some of your listeners.
@@ -256,7 +256,13 @@ Let me first correct a misinterpretation here. I am not an elder of the Hopi Nat
 
 I have just returned from an area called the Canyonlands in Utah. And actually, what has happened is that approximately two years ago, while on a vision quest with some individuals, I was instructing them and guiding them through the process. We entered the Canyonlands of Utah. I don't want to get real specific, but while we were there, we discovered some walls with some ancient glyphs attributed to the Anasazi, and one of the most remarkable walls is one that in fact shows footprints, and it tells a story about six-toed ancient ones. And the implication, obviously, if they have six toes, is if they that they have six fingers on their hand. Yes. Yes. And so, obviously, this ties in quite well with what is happening with this tape.
 
-These ancient stories told not only in Utah but in Arizona and New Mexico, and the glyph says that these very ancient ones, the six-toed people, have been here and have guided man's evolution and his development certainly, I think several of your listeners who are familiar with some of the ancient cultures, the Babylonian, the Mesopotamian, also realize that the numerical system was a base twelve. And certainly, the inference is that if we contemporary human beings use a base ten, based on ten digits of our hands, then certainly we can infer that the base twelve may very well have come from six-toed, six-fingered beings from the past. So I find this report absolutely, absolutely confirming some of our research, which actually deals with ancient cultures, but now uncovering in this film that we have some video evidence of twelve-fingered, twelve-toed individuals. I'm fascinated. I loved it. It is remarkable. Yeah.
+These ancient stories told not only in Utah but in Arizona and New Mexico, and the glyph says that these very ancient ones, the six-toed people, have been here and have guided man's evolution and his development certainly, I think several of your listeners who are familiar with some of the ancient cultures, the Babylonian, the Mesopotamian, also realize that the numerical system was a base twelve. And certainly, the inference is that if we contemporary human beings use a base ten, based on ten digits of our hands, then certainly we can infer that the base twelve may very well have come from six-toed, six-fingered beings from the past. So I find this report absolutely, absolutely confirming some of our research, which actually deals with ancient cultures, but now uncovering in this film that we have some video evidence of twelve-fingered, twelve-toed individuals. So I'm fascinated. I love this.
+
+[00:27:53] Art Bell:  
+It is remarkable.
+
+[00:27:54] Robert Morning Sky:  
+Yeah.
 
 [00:27:54] Art Bell:  
 One other area that I know that you've looked into is crop circles. Now Linda Moulton Howe is generally considered to be the world's expert on crop circles, and crop circles seem to be almost hieroglyphic in nature, or at least as indecipherable in many cases. And I wonder what you would have to say about crop circles. What have you discerned from what you have seen?

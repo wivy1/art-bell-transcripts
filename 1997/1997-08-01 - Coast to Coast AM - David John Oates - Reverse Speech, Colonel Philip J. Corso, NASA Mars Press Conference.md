@@ -2206,10 +2206,10 @@ You know, that's another twist-
 What a wonderful application for the capitalists.
 
 [02:21:29] David John Oates:  
-Oh, absolutely! Just another twist on the used car sales.
+Oh, absolutely! Just another twist on the used car salesman, yes.
 
-[02:21:32] Art Bell:  
-And yes, yeah, actually, that's about right. All right. Well, this NASA stuff is important, so whatever you've got left, let's cover it.
+[02:21:33] Art Bell:  
+Yeah, actually, that's about right. All right. Well, this NASA stuff is important, so whatever you've got left, let's cover it.
 
 [02:21:40] David John Oates:  
 Okay. Well, let me. The alpha searching the hill, and they shake the loose dirt. There's a couple of reversals in that thread. So let's run it. The next one says with our seeds.

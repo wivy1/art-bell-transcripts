@@ -1990,7 +1990,13 @@ And other civilizations nearer to the galactic core might have evolved more rapi
 Nevertheless, how would it affect you personally, Doctor, if you did conclude, at some point, that that's it? We've had our look. There is no signals. We must reluctantly conclude there are none.
 
 [02:40:17] H. Paul Shuch:  
-That would turn me and you and everybody else into concerned environmentalists. I think we would be inclined to protect our fragile planet a little more vigorously.
+That would turn me and you and everybody else into concerned environmentalists. I think-
+
+[02:40:23] Art Bell:  
+Sure would.
+
+[02:40:23] H. Paul Shuch:  
+We would be inclined to protect our fragile planet a little more vigorously.
 
 [02:40:28] Art Bell:  
 Good answer. East of the Rockies, you're on the air with Doctor Shuch. Where are you, please?

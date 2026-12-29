@@ -221,7 +221,13 @@ And if we do it that way, then we know that this is a physical dream about a pot
 I know, I've heard of.
 
 [00:38:32] Pat Fregia:  
-It is a natural. It's a natural way of removing the blockage of wax from your ears, and it's a spiraling circular motion that you put this tubular type of paper in your ears. You set fire to the end of this paper. I'm serious.
+It is a natural. It's a natural way of removing the blockage of wax from your ears, and it's a spiraling circular motion that you put this tubular type of paper in your ears. You set fire to the end of this paper.
+
+[00:38:48] Art Bell:  
+What?
+
+[00:38:49] Pat Fregia:  
+I'm serious.
 
 [00:38:50] Jim Fregia:  
 The paper is about a foot long.

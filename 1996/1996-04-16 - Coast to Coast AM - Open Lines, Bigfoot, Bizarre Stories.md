@@ -1439,7 +1439,7 @@ Yeah, but but but that is not the issue. The issue is whether or not.
 Well, I mean that's that's what's putting doubt in my mind that these all are the hunters they claim to be. I don't believe they would have shot something without identifying it first. So that throws the.
 
 [01:19:54] Art Bell:  
-But but but wait a minute now. He's he did identify it to the degree that it was in a crouch. It had a totally hairy body, and didn't look fully human. Now. That's that that's pretty animal-like.
+But but but wait a minute now. He's he did identify it to the degree that it was in a crouch. It had a totally hairy body, and didn't look fully human. Now. That's that that's pretty animal-like to me.
 
 [01:20:08] Caller 19:  
 Okay. Well, I came into the story late, so if you could maybe.
@@ -3519,7 +3519,25 @@ Uh huh. Well, you may have me on that. Yeah, I tend to believe him. He sounds ve
 I know where it happened, and I know where he is, but I have given my word, so.
 
 [03:18:59] Caller 53 (Larry):  
-Yeah, that can't be revealed. The only other problem I have, and like I say, I tend to believe him, but there's always that element of suspicion. Of course. 20-plus years, what, '73? So that's what, 26 years, 23 years. No, six now. Why did it wait this long to come out? Is that a viable question?
+Yeah, that can't be revealed. The only other problem I have, and like I say, I tend to believe him, but there's always that element of suspicion.
+
+[03:19:07] Art Bell:  
+Of course.
+
+[03:19:08] Caller 53 (Larry):  
+20-plus years, what, '73? So that's what, 26 years, 23 years.
+
+[03:19:13] Art Bell:  
+'96 now, yeah.
+
+[03:19:14] Caller 53 (Larry):  
+Why did it wait this long to come out?
+
+[03:19:15] Art Bell:  
+23 years.
+
+[03:19:17] Caller 53 (Larry):  
+Is that a viable question?
 
 [03:19:19] Art Bell:  
 Yeah. Well, it's a viable question, but it has a viable answer. Huh. And for me, that would be. I know that at my age, I'm 50.

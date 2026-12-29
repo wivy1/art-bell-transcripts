@@ -1256,7 +1256,13 @@ He's a very stubborn guy.
 Stubborn.
 
 [01:03:16] Bob Lazar:  
-Yeah, and it's a feeling you get speaking to most of the older scientists and physicists at almost every lab I've seen. You can't present them with anything new that they didn't think of first.
+Yeah, and it's a feeling you get speaking to most of the older scientists and physicists at almost every lab I've seen. You can't present them with anything new
+
+[01:03:32] Art Bell:  
+Yeah.
+
+[01:03:32] Bob Lazar:  
+That they didn't think of first.
 
 [01:03:34] Art Bell:  
 Yeah.
@@ -1337,7 +1343,13 @@ Did you know that, by the way, at the time? Did you-
 I think I found that out after, if I recall.
 
 [01:07:18] Art Bell:  
-Okay. So in this interview, what were they- What did they want? What were they after? What were they curious- What did they want to know?
+Okay.
+
+[01:07:19] Bob Lazar:  
+Um.
+
+[01:07:20] Art Bell:  
+So in this interview, what were they- What did they want? What were they after? What were they curious- What did they want to know?
 
 [01:07:30] Bob Lazar:  
 The initial interview was for a lesser position, and I was interviewed by a board of people over a span of about an hour and a half, and-

@@ -158,10 +158,22 @@ Oh, Dateline, Dateline, Dateline. And they said, "You know, there's not one shre
 Well, now wait a minute, wait a minute, wait a minute. It is true that Roswell has a couple of museums, but so what? The museums did not predate the crash.
 
 [00:22:46] Caller 2:  
-Well, and they never talked to one of the bona fide people who had anything really to do with it. Just a couple of farmers that said, "Well, you know, I think I know what happened." And they said, "There's no witnesses. There's no evidence that anything actually happened." And we did talk to the government, and the government's last word was that it wasn't a weather balloon, but it was some sort of other testing device. It was called
+Well, and they never talked to one of the bona fide people who had anything really to do with it. Just a couple of farmers that said, "Well, you know, I think I know what happened." And they said, "There's no witnesses. There's no evidence that anything actually happened." And we did talk to the government, and the government's last word was that it wasn't a weather balloon, but it was some sort of other testing device, and they did-
 
-[00:23:09] Art Bell:  
-A balloon train. Yeah. It wasn't a balloon. It was a different kind of balloon. That's what they're saying. All right, sir, I've got to wander along here. Thank you.
+[00:23:08] Art Bell:  
+It was called a balloon train.
+
+[00:23:10] Caller 2:  
+Yeah.
+
+[00:23:10] Art Bell:  
+It wasn't a balloon. It was a different kind of balloon.
+
+[00:23:12] Caller 2:  
+Yeah.
+
+[00:23:13] Art Bell:  
+That's what they're saying. All right, sir, I've got to wander along here. Thank you.
 
 [00:23:16] Caller 2:  
 Thanks.
@@ -2274,7 +2286,13 @@ And I can't remember the author's name. I'm very sorry, but it was named Stinger
 Well, now let's be clear here. We still, even though I'm leaning toward the stinger theory and have been, there's no proof, absolute proof yet, that it was a stinger.
 
 [02:13:52] Caller 32:  
-Well, the similarity is what struck me, and I didn't you know I think I heard stinger on your show first. Yes. But it's that the book was called stinger, and it was a blackmail plot, and we you know the government in the book the government did not take it seriously, and until you know when Arizona was was until something was brought down, you know, and then there were two more. And the eventual target was indeed eventually Air Force One, or rather, Army One, a helicopter.
+Well, the similarity is what struck me, and I didn't you know I think I heard stinger on your show first.
+
+[02:13:59] Art Bell:  
+Yes.
+
+[02:13:59] Caller 32:  
+But it's that the book was called Stinger. I mean, it was a blackmail plot, and we you know the government in the book the government did not take it seriously, and until you know when Arizona was was until something was brought down, you know, and then there were two more. And the eventual target was indeed eventually Air Force One, or rather, Army One, a helicopter.
 
 [02:14:21] Art Bell:  
 Air Force One. Well, you know, I'm not past believing that one at all. I thank you for the call and echoes of the lady who called last night. Well, you see, the first day that all of this occurred, I thought about a Stinger before we even had the reports. Oh, I think at that point we had a flare report. Somebody was talking about a flare, so I called my network and I thought, you know, somebody on a boat off the shore of Long Island could fire a Stinger and bring down an aircraft. And so I called my network and they did a bit of quick research for me, and determined that, as a matter of fact, a Stinger has between a 1 and 8 mile range, depending on the type, and that would be well within the range of somebody out on a boat just waiting for an aircraft. And all they would have to do, according to our sources, is acquire visual, have visual acquisition of the aircraft, get a signal from the Stinger that it was locked, and fire. Unfortunately, it would be that simple if they had the right model of Stinger. So that's why. Then you'll recall the military ruled it out, said no, couldn't be a Stinger. Now they're coming back again, re-interviewing people. Two military pilots, according to ABC, saw the whole thing. Said it was a missile that hit that aircraft. Yeah, we're in the middle of a deep one here. East of the Rockies, you're on the air. Hi.

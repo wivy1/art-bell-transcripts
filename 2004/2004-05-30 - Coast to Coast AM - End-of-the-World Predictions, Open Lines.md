@@ -2293,7 +2293,13 @@ It seems like we're like an ant farm, you know. I mean, and somebody can overvie
 Do you feel like an ant in an ant farm?
 
 [01:51:07] Caller 30 (Keith):  
-Sort of, you know. Yeah, there's like this overlord. Yeah.
+Sort of.
+
+[01:51:08] Art Bell:  
+Yeah.
+
+[01:51:09] Caller 30 (Keith):  
+Yeah, there's like this overlord. Yeah.
 
 [01:51:12] Art Bell:  
 Yeah.

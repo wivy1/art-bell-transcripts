@@ -639,7 +639,13 @@ Well, and not only that, but the collective of people that we have on this. I me
 Yeah.
 
 [01:45:05] Tobias McGriff:  
-So they popped through all the Pelican cases, and they took my passport. That was the only thing missing out of my house. So, and this is just as we're getting started. So, what do I think would be the motivation to kill someone? I didn't start having problems when I'm talking about the paranormal. No problem. When I start talking about this and putting an eye on it, all of a sudden the house is getting broken into, TSA flyers put inside my folder of documents about you know things because they were calling according to Clifford they were calling these UFOs enemy helicopters and they have them recorded at moving at speeds of up to 1,200 miles an hour. Helicopters in Vietnam don't do that.
+So they popped through all the Pelican cases, and they took my passport. That was the only thing missing out of my house. So, and this is just as we're getting started. So, what do I think would be the motivation to kill someone? I didn't start having problems when I'm talking about the paranormal. No problem. When I start talking about this and putting an eye on it, all of a sudden the house is getting broken into,
+
+[01:45:28] Art Bell:  
+Mm-hmm.
+
+[01:45:28] Tobias McGriff:  
+TSA flyers put inside my folder of documents about you know things because they were calling according to Clifford they were calling these UFOs enemy helicopters and they have them recorded at moving at speeds of up to 1,200 miles an hour. Helicopters in Vietnam don't do that.
 
 [01:45:44] Art Bell:  
 Well, no helicopters do that.
@@ -1484,7 +1490,7 @@ I won't bore people with it again tonight. Georgia has been big state tonight. K
 Hey, Art, this is Kenneth. I just want to let you know I'm a big fan, new listener. I have a question. Back in I guess '93, I was wondering if Tobias had any reports of like, I guess they were they look like stars. I was working in Valdosta, Georgia, on a construction site. It was like 1 o'clock in the morning, and I looked up in the sky, and there's like three dots that look like stars up in the sky, in the stars, but they would move really, really fast from like one to the east, to the west, you know, zigzag, just back and forth, and it would be like stars.
 
 [03:02:20] Art Bell:  
-Stars don't do that, sir.
+Oh yeah. Stars, stars don't do that, sir.
 
 [03:02:22] Caller 11 (Kenneth):  
 Yes, sir. I know. I was just wondering if he had heard anything. And as far as paranormal, I've seen paranormal things my whole life. As far as spirits, and I'm a big believer in that.

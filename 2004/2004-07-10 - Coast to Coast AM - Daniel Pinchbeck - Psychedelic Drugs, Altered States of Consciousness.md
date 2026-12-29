@@ -209,7 +209,25 @@ Hey.
 And I'm calling. I enjoyed the discourse this evening, and I have a couple comments. One, I can remember when Carl Sagan talked about his theoretical postulate that there are billions of stars, and then billions and billions of planets and things. But I would assume now, in the last 20 years, with the space telescopes, we've been able to chart and at least understand the distribution of light matter to dark matter.
 
 [00:31:26] Art Bell:  
-Well, when Sagan was first saying that, sir, yes, we really didn't have the confirmation of the planet part of his equation. Yes. Since then, though, we have been getting confirmation of that, and it turns out planets are going to be common. So, as I said in my dissertation, it- life ought to be common.
+Well, when Sagan was first saying that, sir,
+
+[00:31:28] Caller 3 (Frank):  
+Yes.
+
+[00:31:29] Art Bell:  
+we really didn't have the confirmation of the planet part of his equation. Now,
+
+[00:31:34] Caller 3 (Frank):  
+Yes.
+
+[00:31:34] Art Bell:  
+since then, though, we have been getting confirmation of that, and it turns out planets are going to be common. So,
+
+[00:31:40] Caller 3 (Frank):  
+Correct.
+
+[00:31:40] Art Bell:  
+as I said in my dissertation, it- life ought to be common.
 
 [00:31:44] Caller 3 (Frank):  
 Absolutely. And another question. You mentioned SETI, and years ago I had done some research on the program and also the radio telescopes that were used to, I guess, interpret and to send out radio signals and things, and to map, in the sense, parts of the universe. What I found interesting was the fact that they only focus on a very small, small area, and I would assume that maybe if they shifted their focus many degrees, there would be a lot more interesting information to be had, and probably we'll be doing that in the future.
@@ -1310,7 +1328,19 @@ Anyway, so I was sort of with that for a little bit, and then I was like, you kn
 Then you're saying elves are passe.
 
 [02:01:33] Daniel Pinchbeck:  
-I think elves are passe. Passe. Yeah. Well, I think we have to move into a different level of engagement with this material.
+I think elves are passe.
+
+[02:01:34] Art Bell:  
+Passe.
+
+[02:01:35] Daniel Pinchbeck:  
+Yeah.
+
+[02:01:35] Art Bell:  
+Uh-huh.
+
+[02:01:36] Daniel Pinchbeck:  
+I think we have to move into a different level of engagement with this material.
 
 [02:01:41] Art Bell:  
 Which is the ceremony.

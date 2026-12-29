@@ -1451,7 +1451,7 @@ Yep, yep. Obviously referring to there's something else going on.
 Obviously.
 
 [01:16:30] David John Oates:  
-What starship is he talking about? Gee, I'm glad to get off the Clinton sex.
+What starship is he talking about? Gee, I'm glad to get off the Clinton sex stuff.
 
 [01:16:34] Art Bell:  
 All right, now David John Oates had his own UFO sighting. You told me about this earlier in the day today.

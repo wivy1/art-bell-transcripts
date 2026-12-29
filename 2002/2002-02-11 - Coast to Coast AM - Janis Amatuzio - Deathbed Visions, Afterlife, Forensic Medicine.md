@@ -457,10 +457,16 @@ All right. Is it really cold up there?
 Well, it's really windy, and it's kind of warm. It's about 33 degrees. We're lucky; it's not below zero.
 
 [00:41:57] Art Bell:  
-Boy, that is warm. Yeah. That area.
+Boy, that is warm.
+
+[00:41:58] Janis Amatuzio:  
+Yeah.
+
+[00:41:58] Art Bell:  
+For that area.
 
 [00:41:59] Janis Amatuzio:  
-Yes.
+Yeah.
 
 [00:41:59] Art Bell:  
 Is that an unfair phrase? I said "speaker for the dead." I once read a book. It's one of my favorite books called "Speaker for the Dead." Doesn't relate exactly to forensic anything, but it just works so well. It seems to me for what you do.
@@ -727,7 +733,13 @@ Oh, that's great. Oh, my.
 Well, I was pretty astonished by that story, and I remember thinking, hmm. I wrote it all down.
 
 [01:07:08] Art Bell:  
-Well, you know, Doctor, I do serious ghost shows, in which all we do is tell ghost stories. And if I tell you, I have heard so many that approximate that story. Yeah. You just can't believe it, or maybe you can. I just it is getting to the point where it's no longer possible to ignore, and the meaning of it. Well, as we said at the bottom of the hour, it's the biggest story in the world.
+Well, you know, Doctor, I do serious ghost shows, in which all we do is tell ghost stories. And if I tell you, I have heard so many that approximate that story.
+
+[01:07:24] Janis Amatuzio:  
+Yeah.
+
+[01:07:24] Art Bell:  
+You just can't believe it, or maybe you can. I just it is getting to the point where it's no longer possible to ignore, and the meaning of it. Well, as we said at the bottom of the hour, it's the biggest story in the world.
 
 [01:07:40] Janis Amatuzio:  
 Yes, it is.
@@ -954,7 +966,13 @@ He says so.
 Here they are both floating.
 
 [01:31:09] Janis Amatuzio:  
-They're both floating. He says they're both looking down. And he said you should have seen the confusion in that PAR. He said they had only one crash cart. They used up all the medications on me. They were rushing to get another crash cart. Wow. And he said I gotta tell you. He said I could hear everybody's thoughts. He said there was even one nurse that was really irritated that all of this had happened because she had a hot date right after work.
+They're both floating. He says they're both looking down. And he said you should have seen the confusion in that PAR. He said they had only one crash cart. They used up all the medications on me. They were rushing to get another crash cart.
+
+[01:31:22] Art Bell:  
+Wow.
+
+[01:31:22] Janis Amatuzio:  
+And he said I gotta tell you. He said I could hear everybody's thoughts. He said there was even one nurse that was really irritated that all of this had happened because she had a hot date right after work.
 
 [01:31:35] Art Bell:  
 Oh, I hear. See, that's the same thing I went through with Pam. She could, in infinite detail, describe what people were thinking and doing with tools, and medical instruments, and what was moved around, and what was said during his hour when she was dead. There simply is no. I mean, this is not anecdotal stuff.
@@ -1179,7 +1197,13 @@ But it does really happen, doesn't it?
 It does really happen. It happens sometimes. I wished I could tell you why it happens sometimes and not others, or why these out-of-body experiences happen to some and not others. I-
 
 [01:50:26] Art Bell:  
-It almost seems unfair in a way. You know, I can't really calculate how I'm living my life. Probably not all that well. And if I had a review, I'd probably change some things. I'm sure. And that's kind of like a second chance that some very few people seem to get, and that most don't.
+It almost seems unfair in a way. You know, I can't really calculate how I'm living my life. Probably not all that well. And if I had a review, I'd probably change some things. I'm sure. And that's kind of like a second chance that
+
+[01:50:41] Janis Amatuzio:  
+Hmm.
+
+[01:50:42] Art Bell:  
+some very few people seem to get, and that most don't.
 
 [01:50:46] Janis Amatuzio:  
 And you know, I think we are so lucky to even hear about these.
@@ -1530,7 +1554,7 @@ And see a different place. Hold on, Doctor. We're at the bottom of the hour. A v
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:19:04] Art Bell:  
-It certainly is. Doctor Janis Amatuzio is my guest. She's an ME from the Upper Midwest, and she's told some pretty interesting stories. Should help you think about what may be coming. No correction. What is coming? I'm Art Bell. Stay right where you are. Doctor, somebody Fast Blasted me that they've been checking Amazon cannot find your book. Is it not available there?
+It certainly is. Doctor Janis Amatuzio is my guest. She's an ME from the Upper Midwest, and she's told some pretty interesting stories. Should help you think about what may be coming. No, correction. What is coming. I'm Art Bell. Stay right where you are. Doctor, somebody Fast Blasted me that they've been checking Amazon cannot find your book. Is it not available there?
 
 [02:19:47] Janis Amatuzio:  
 It's not quite yet on Amazon. We hope it'll be on in the next week or so. Right now, you can get it through our website or by calling our office.

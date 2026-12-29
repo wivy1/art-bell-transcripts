@@ -1826,7 +1826,7 @@ And what a program it has been! Brad Steiger is my guest. He'll be back with you
 Weird.
 
 [02:32:01] Art Bell:  
-This has been an unusual show all the way around. Unusual night. Maybe there is. Do you suppose, Brad, there is something to this All Hallows Eve business?
+This has been an unusual show all the way around. Unusual night. Maybe, maybe there is. Do you suppose, Brad, there is something to this All Hallows Eve business?
 
 [02:32:15] Brad Steiger:  
 Oh, most definitely.

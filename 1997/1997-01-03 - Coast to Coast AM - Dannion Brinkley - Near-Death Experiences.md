@@ -424,7 +424,19 @@ Well, that shows you have as much sense as the entire rest of the world.
 When did you decide to go to Egypt?
 
 [00:57:30] Dannion Brinkley:  
-Well, I was in the '73 war in the Sinai, so that was the first time I ever went to Egypt. And no, I went there because America needed a political settlement.
+Well, I was in the '73 war in the Sinai, so that was the first time I ever went to Egypt.
+
+[00:57:37] Art Bell:  
+Mm-hmm.
+
+[00:57:39] Dannion Brinkley:  
+And-
+
+[00:57:40] Art Bell:  
+No, I meant-
+
+[00:57:40] Dannion Brinkley:  
+I was over there because America needed a political settlement.
 
 [00:57:45] Art Bell:  
 That's right.

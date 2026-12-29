@@ -145,7 +145,7 @@ A lot. The-
 I- and yeah. Well, look. Would that be a legal defense? In other words, could you go into court, Douglas, and argue that this man is a prisoner of war? And would you try to argue that war began with Waco? Is that the defense?
 
 [00:13:53] Douglas Palaschak:  
-Well, one man's terrorist is another man's freedom fighter. There, there are- this sort of thing happens in most of the countries around the world at one time or another. Somebody disagrees with the established power. In fact, that's how this country got started. So- and rebellion is nothing new.
+Well, one man's terrorist is another man's freedom fighter. There, there are- this sort of thing happens in most of the countries around the world at one time or another. Somebody disagrees with the established power. In fact, that's how this country got started. So war and rebellion is nothing new.
 
 [00:14:18] Art Bell:  
 All right. What I'm going to do is, is turn you over to the audience. You up for that?
@@ -1316,13 +1316,19 @@ Yes, sir.
 I want to ask Douglas, conceptually, if if I was to shoot Mr. McVeigh in the courtroom, would that then make me a prisoner of war? I'm trying to get into your.
 
 [01:13:53] Art Bell:  
-It's no. That's a really good question. What about it? And also,
+It's no. That's a really good question. What about it?
 
-[01:13:57] Caller 21:  
-Yes.
+[01:13:56] Caller 21:  
+And also-
+
+[01:13:57] Douglas Palaschak:  
+Ah, yes.
 
 [01:13:57] Art Bell:  
-Let him answer that one. Okay.
+Let him answer that one.
+
+[01:13:58] Caller 21:  
+Okay.
 
 [01:13:59] Douglas Palaschak:  
 Well, if you were on the other side, I guess that would. But I don't think that you're in on this war. You're neither. From what I am informed so far, you're neither on the patriot movement nor are you on their enemy's side, the BATF, or the and the?
@@ -1583,7 +1589,7 @@ All right. Here are a couple of faxes that have come in. Then we'll go back to t
 Yes, I do. My comment at the very beginning was nobody's proved McVeigh did anything. As far as legally, he is innocent until somebody brings in some evidence. So that of course is the first defense.
 
 [01:24:47] Art Bell:  
-I'll give you that. All right, Art. I heard the attorney state that, quote, each side got one in, end quote. He seems to be supporting the wacky right urban legend that the U.S. government killed people in Waco. I submit the paranoid people who believe this need to face the fact that the fire that killed everyone in Waco was as a result of David Koresh's death wish and the firebomb booby traps that he had built. Jim Jones had his followers killed with Kool-Aid. Koresh used gasoline and kerosene.
+I'll give you that. I'll give you that. All right. Art, I heard the attorney state that, quote, each side got one in, end quote. He seems to be supporting the wacky right urban legend that the U.S. government killed people in Waco. I submit the paranoid people who believe this need to face the fact that the fire that killed everyone in Waco was as a result of David Koresh's death wish and the firebomb booby traps that he had built. Jim Jones had his followers killed with Kool-Aid. Koresh used gasoline and kerosene.
 
 For your attorney, your statements make me believe you are not looking at the defense, but rather an appeal. Do you think an appeal based on an incompetent defense will really work? I hadn't pre-read that. That's quite a shot. You want to respond to that?
 

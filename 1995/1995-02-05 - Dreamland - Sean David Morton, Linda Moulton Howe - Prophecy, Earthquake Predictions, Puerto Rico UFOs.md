@@ -255,7 +255,13 @@ You're telling me then the SOSUS system, for all intents and purposes, is not ev
 Correct.
 
 [00:30:07] Art Bell:  
-And again, that is a system that detects underwater submarine activity. It's how we track Russian submarines, submarines in general. Do you have any idea where this attack will come from? What nation?
+And again, that is a system that detects underwater submarine activity. It's how we track Russian submarines.
+
+[00:30:16] Sean David Morton:  
+Exactly.
+
+[00:30:16] Art Bell:  
+Submarines in general. Do you have any idea where this attack will come from? What nation?
 
 [00:30:23] Sean David Morton:  
 It'll be Iran.

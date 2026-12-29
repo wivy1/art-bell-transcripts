@@ -794,10 +794,10 @@ Yeah.
 Right. Harry was going to come over on Friday, couldn't make it until the following day on Saturday, so he came over with his dog, which the dog did an alert out by the tree, but it was a real mild one, but it wasn't in the same spot. It was about 3 feet away.
 
 [00:42:36] Art Bell:  
-From where you had to. Right
+From where you had -
 
-[00:42:38] Ken:  
-From where I had dug. It did it.
+[00:42:37] Ken:  
+Right, from where I had dug. It did it.
 
 [00:42:39] Art Bell:  
 Ken, hold on. We're at the top of the hour. Just stay right where you are. Oh, this is one for the books. One from Oregon, Ken and Sherry. I'm Art Bell. This is Coast to Coast AM in the nighttime.

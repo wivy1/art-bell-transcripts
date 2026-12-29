@@ -1328,7 +1328,13 @@ And I would hope that we would get calls like that. I'm sure we will. In fact, a
 Very much so.
 
 [01:27:36] Art Bell:  
-Then again, there's you mentioned Death Valley and evidence of beings with spine of tails. Did you know that there are occasionally, and this is not much talked about, Brad, but occasionally there are human beings born with tails, or part, parts of tails, or entire tails. And do you know what? They're surgically removed very quietly. Nobody talks about it. Nobody wants to talk about it. It's the way cancer used to be non-talked about. You know, you just cancer. Oh my God! You didn't talk about that in the family. Well, you certainly don't talk about tails. Definitely, but they're surgically removed even today.
+Then again, there's you mentioned Death Valley and evidence of beings with spine of tails. Did you know that there are occasionally, and this is not much talked about, Brad, but occasionally there are human beings born with tails, or part, parts of tails, or entire tails. And do you know what? They're surgically removed
+
+[01:28:06] Brad Steiger:  
+Yeah.
+
+[01:28:06] Art Bell:  
+very quietly. Nobody talks about it. Nobody wants to talk about it. It's the way cancer used to be non-talked about. You know, you just cancer. Oh my God! You didn't talk about that in the family. Well, you certainly don't talk about tails. Definitely, but they're surgically removed even today.
 
 [01:28:23] Brad Steiger:  
 And not always all of it. We had a hired man who worked for us who was born with a residual tail.

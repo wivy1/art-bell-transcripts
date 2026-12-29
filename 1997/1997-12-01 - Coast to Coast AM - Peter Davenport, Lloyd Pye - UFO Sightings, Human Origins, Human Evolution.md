@@ -86,7 +86,13 @@ All right, I would like to know something. This week we're having a very interes
 Yeah.
 
 [00:16:10] Art Bell:  
-And so what that is going to mean is that a lot of people who normally are not looking at the sky are going to be out trying to observe the lineup of planets. Yep. And my guess would be you're going to get a whole bunch of reports, but just mark me down as guessing that.
+And so what that is going to mean is that a lot of people who normally are not looking at the sky are going to be out trying to observe the lineup of planets.
+
+[00:16:20] Peter Davenport:  
+Yep.
+
+[00:16:21] Art Bell:  
+And my guess would be you're going to get a whole bunch of reports, but just mark me down as guessing that.
 
 [00:16:28] Peter Davenport:  
 Yep. That's a good point. You know, the best thing that ever happened to UFO observations was banning smoking in buildings, hot tubs, skinny dipping, and comets. They're our best, sure that's right, our best assistants. Yes, we should pay them a salary. A lot of people are outside. That's exactly correct, Art. People when they're outside, they obviously they dramatically increase their chances of seeing something unusual, and that has been happening. I remember when Hale-Bopp was here. We have a lot of really dramatic sightings, particularly Utah and Colorado. The night when Hale-Bopp was at its brightest, and we had that lunar eclipse. I think it was a Sunday night, about the twenty fourth. We had some really dramatic events take place over just north of Denver, also near Layton, Utah.
@@ -521,10 +527,10 @@ Or maybe what you know, remote viewing is an interesting discipline, and it migh
 Yeah.
 
 [00:42:31] Art Bell:  
-So I don't know. We would have to ask him.
+So I don't know. We would have to ask him. All right?
 
-[00:42:34] Caller 6 (John):  
-All right. Yeah. Sure. Are you going to have him back so you can ask him that or sometime?
+[00:42:35] Caller 6 (John):  
+Yeah. Sure. Are you going to have him back so you can ask him that or sometime?
 
 [00:42:40] Art Bell:  
 Well, he promises to do one more show.
@@ -1163,7 +1169,13 @@ When I speak, that's one of the questions that always comes up when I give my sl
 And lots of defects.
 
 [02:05:24] Lloyd Pye:  
-They obviously had clean genes because they would marry their inner marry with their close. I've got you. And so for them, they have what we are on our way to achieving. So yes, we're going to stand toe to toe with them at some day in the future. And the question is, what happens when we get to that day? And I don't have an answer for that. I have certain answers that I can tell you. I can tell you we didn't evolve here; that they created us; that the hominoids did. But I can't tell where we began, and I can't tell where we're headed. I don't think anybody.
+They obviously had clean genes because they would marry their- intermarry with their close-
+
+[02:05:30] Art Bell:  
+I've got you.
+
+[02:05:31] Lloyd Pye:  
+And so for them, they have what we are on our way to achieving. So yes, we're going to stand toe to toe with them at some day in the future. And the question is, what happens when we get to that day? And I don't have an answer for that. I have certain answers that I can tell you. I can tell you we didn't evolve here; that they created us; that the hominoids did. But I can't tell where we began, and I can't tell where we're headed. I don't think anybody.
 
 [02:05:54] Art Bell:  
 All right, I think we have now told the story. So we're near the top of the hour, and what I want to do is open lines and let them have at you. Okay. Now are you up to that?

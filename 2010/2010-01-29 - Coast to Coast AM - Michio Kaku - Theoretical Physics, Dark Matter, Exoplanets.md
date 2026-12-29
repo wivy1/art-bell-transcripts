@@ -142,7 +142,13 @@ And you really think the Hadron Collider is going to yield up some dark matter?
 That's right. That's the hope. Another theory says that it's another higher vibration of the string. We are the lowest vibration, like the lowest octave of tiny little rubber bands vibrating everywhere. All the neutrons and protons are nothing but the lowest octave. But a string can twang. You could have higher octaves of a rubber band, and we think these higher octaves are dark matter. And so, we think that the Large Hadron Collider may actually prove the existence of dark matter. String theory predicts what are called sparticles. Sparticles are super particles, and if you do the math, it works out. We think that dark matter is sparticles; they're the same thing.
 
 [00:24:15] Art Bell:  
-Is there any great danger in pursuing this? In other words, you know, Einstein gave us the theory that gave us the atomic bomb, and once we get dark matter and or figure out how to manipulate dark matter or whatever, is there another bigger atomic bomb in the mix somewhere?
+Is there any great danger in pursuing this? In other words, you know, Einstein gave us the theory that gave us the atomic bomb-
+
+[00:24:27] Michio Kaku:  
+Mm-hmm.
+
+[00:24:28] Art Bell:  
+And once we, once we get dark matter and or figure out how to manipulate dark matter or whatever, is there another bigger atomic bomb in the mix somewhere?
 
 [00:24:43] Michio Kaku:  
 We don't think so. First of all, matter like uranium is stable, and therefore you can create atomic bombs out of it. Most of the subatomic particles that the Large Hadron Collider produces are unstable. They last for a fraction of a second, and they just disappear. Even if they were like tiny microscopic black holes, a micro black hole as we call them, they just evaporate so quickly that you can't make anything out of it. Now, dark matter is a little bit different. Dark matter is stable. We think that that's why the Milky Way galaxy is here because it clumped because dark matter clumped first, and we came second. However, dark matter is - you cannot make a bomb out of it because you cannot get enough of it in one place. The density today of dark matter is very, very thin, and it holds the galaxy together. It was the nucleus that created the Milky Way galaxy. In fact, out of dark matter, but it's simply too rare; it's too rarefied to bring it together. So we have no known way of clumping it ourselves, other than gravity. You can't build a collector to collect dark matter because dark matter will go right through your collector. It's very ghost-like; it'll just penetrate any object known to science. So that's why dark matter is stable, but is unusable for a bomb.

@@ -918,10 +918,10 @@ A hundred times.
 Oh my God.
 
 [01:17:51] Douglas Mulhall:  
-And I should say by price, by price, it doesn't shrink the amount of space needed by a hundredfold, but what it does is it shrinks the amount of material by a hundredfold, and it also, because of this three-dimensional capability, increases the efficiency. And I'm going to.
+And I should say by price, by price, it doesn't shrink the amount of space needed by a hundredfold, but what it does is it shrinks the amount of material by a hundredfold, and it also, because of this three-dimensional capability, increases the efficiency. And I'm going to get-
 
 [01:18:13] Art Bell:  
-Right. Well, that really was my question. In other words, for a given amount of area, as compared to a standard solar panel, how efficient in gathering energy is this new material?
+All right. Well, that was my- it really was my question. In other words, for a given amount of area, as compared to a standard solar panel, how efficient in gathering energy is this new material?
 
 [01:18:27] Douglas Mulhall:  
 Well, the numbers that are being thrown out, and again, because this hasn't been formally released, I don't want to get myself into trouble by giving precise numbers and then having someone come back on me on it. But I would say, from what I've read, and also from what's being said at the University of Toronto, that it's anywhere from three to seven times more efficient. But the main thing is not so much that because you can have low efficiency if you have low price, and that's the thing because what they've done at the University of Toronto is they've actually incorporated this into something known as organic plastics, and the reason organic plastics are important, Art, is because they can conduct electricity, and there's a whole new generation of plastics that are coming out that can conduct electricity, and when you combine those with crystals, nanocrystals, what you can do is you can have paint, solar paint, basically that you can paint onto a surface because they don't lose their properties in liquid form. Now, there's a big debate on right now as to whether or not solar paint is actually feasible. But these guys at the University of Toronto are definitely using the term solar paint.
@@ -974,10 +974,10 @@ That's right. And so what you want to do is you want to have a grid that takes a
 Right.
 
 [01:23:52] Douglas Mulhall:  
-The grid just can't handle that. But now that we have an internet-based economy, you can have these millions and millions and millions of computer chips simply managing that supply and demand automatically? When you combine it again with artificially intelligent systems that can sense all of this incoming and outgoing power and manage it,
+The grid just can't handle that. But now that we have an internet-based economy, you can have these millions and millions and millions of computer chips simply managing that supply and demand automatically? When you combine it again with artificially intelligent systems that can sense all of this incoming and outgoing power and manage it. So-
 
 [01:24:18] Art Bell:  
-So. But are you saying this could be done with the existing grid, or no?
+But are you saying this could be done with the existing grid, or no?
 
 [01:24:23] Douglas Mulhall:  
 It could be done with the existing grid if you upgrade it with the type of internet based technology that we're talking about here. So the current grid, the current electricity generating grid, and the current transmission grid could be used if you allow these upgrades to it.

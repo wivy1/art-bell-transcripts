@@ -702,10 +702,10 @@ Yes. He said that the aircraft was a craft that was in trouble, that had to land
 Did they infer in any way to you that these craft are not ours?
 
 [01:15:45] General A:  
-That's a question I really cannot answer, because the restricted nature of it.
+That's a question I really cannot answer, because the restricted nature of it, but I would say yes.
 
 [01:15:56] Art Bell:  
-I would say yes. Doctor Leir, can you, without question, confirm that the man we're listening to as General A is in fact a general class officer? Is in fact who he says he is?
+Doctor Leir, can you, without question, confirm that the man we're listening to as General A is in fact a general class officer? Is in fact who he says he is?
 
 [01:16:11] Roger Leir:  
 Yes, sir. I've seen. I've not only known him for over 30 years, but I've seen his military paperwork, and certainly as much as I've seen Derrel, and he's a very credible person. He's shown me things that I'm not at liberty to talk about, but are really quite amazing. Also, he has agreed to impart some brand new information tonight, which I did not hear until he arrived here to do the show, and I'm sure that's going to be very interesting, and it'll also coincidentally tie in with what happened here. Now, if you want to go on,
@@ -1005,10 +1005,16 @@ All right. Let me try this question on the general. General, would you imagine, 
 Yes. There's two signs up on that property. The first sign, as you go up the hill, says Boeing Energy and Research. There's another sign as you go further up the hill to the site where the object landed. Vehicle, U.S. Department of Energy Research Division.
 
 [01:52:51] Art Bell:  
-Uh huh. What does that tell you?
+Uh huh.
 
-[01:52:53] General A:  
-It tells me that it probably that they're monitoring or doing something which might be nuclear. And you're going back to the implants. The implants are what? Could they be a monitoring device? Is there a reason to monitor certain people?
+[01:52:51] General A:  
+What does that tell you?
+
+[01:52:53] Art Bell:  
+It tells me that it probably that they're monitoring or doing something which might be nuclear.
+
+[01:53:01] General A:  
+And you're going back to the implants. The implants are what? Could they be a monitoring device? Is there a reason to monitor certain people?
 
 [01:53:14] Art Bell:  
 Apparently so.

@@ -1670,10 +1670,22 @@ But my overall question is not being answered. Why would we want to block a tech
 We don't, Art. We are not in charge.
 
 [02:17:00] Art Bell:  
-Well, no, I'm not. I don't. I don't mean you, Richard. No, no, no. I mean us collectively. We, the collective-
+Well, no, I'm not. I don't. I don't mean you, Richard, you, David.
 
-[02:17:04] Richard C. Hoagland:  
-Body of Americans, yes, the collective body of citizens of Italy or France or Germany or Soviet Union. Yes. We're not in charge. Somebody else is, and they dictate our reality. They dictate the rules. They dictate the funding, and those who do not go along pay awful prices, up to and maybe including the ultimate price.
+[02:17:02] Richard C. Hoagland:  
+No, no, no. We, we, the collective body of Americans-
+
+[02:17:03] Art Bell:  
+I mean us collectively. Yes.
+
+[02:17:06] Richard C. Hoagland:  
+The collective body of citizens of Italy or France or Germany or Soviet Union.
+
+[02:17:11] Art Bell:  
+Yes.
+
+[02:17:11] Richard C. Hoagland:  
+We're not in charge. Somebody else is, and they dictate our reality. They dictate the rules. They dictate the funding, and those who do not go along pay awful prices, up to and maybe including the ultimate price.
 
 [02:17:26] Art Bell:  
 If they, in quotes, whoever in the hell they are, understood the magnitude of what's going to occur around 2012.

@@ -501,10 +501,10 @@ Not mystical, smoky, disappearing people and creatures, but real physical beings
 Right, and they I've come to understand that they represent a group of men and women who we would call saints, who have organized worldwide into a series of brotherhoods.
 
 [00:55:24] Art Bell:  
-Brotherhoods, right?
+Brotherhoods.
 
 [00:55:25] Richard Kieninger:  
-That's probably a term you've heard before.
+Right. That's probably a term you've heard before.
 
 [00:55:28] Art Bell:  
 I've heard it, but not exactly in this connotation. In other words, secret. We were. Let's face it. We're talking. You're talking about secret societies here, right?

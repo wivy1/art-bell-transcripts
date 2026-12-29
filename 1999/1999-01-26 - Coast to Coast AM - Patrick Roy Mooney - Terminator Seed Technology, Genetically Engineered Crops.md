@@ -558,7 +558,13 @@ Yes,
 It's also a patent held by a UK company. But there are now, in fact, 34 other patents that are either granted or pending, and they're being held by each one of the major sort of multinational agricultural chemical companies.
 
 [00:56:36] Art Bell:  
-Now, they must, Pat, have some argument, some defense against the greed allegation.
+Now, they-
+
+[00:56:37] Patrick Roy Mooney:  
+All of them are moving ... direction.
+
+[00:56:37] Art Bell:  
+They must, they, they must, they must, Pat, have some argument, some defense against the greed allegation.
 
 [00:56:47] Patrick Roy Mooney:  
 Sure.
@@ -948,7 +954,13 @@ I see.
 I think this is rather similar to sort of blows off our food security. So,
 
 [01:22:48] Art Bell:  
-I mean, the possibility of this going wrong, particularly if there are, if it's not just the U.S. or Canada involved, but if it's 20 different countries, doesn't that raise the odds of something going wrong and this thing being beginning to spread? Somebody making one mistake,
+I mean, the possibility of this going wrong, particularly if there are, if it's not just the U.S. or Canada involved, but if it's 20 different countries, doesn't that raise the odds of something going wrong
+
+[01:23:06] Patrick Roy Mooney:  
+Yeah.
+
+[01:23:06] Art Bell:  
+and this thing being- beginning to spread? Somebody making one mistake,
 
 [01:23:11] Patrick Roy Mooney:  
 It certainly does. We estimate this past year around the world, there were something like 28 million hectares, or about 75 million acres of land, that were sown to transgenic seeds around the world. These are seeds, again, that have a foreign gene put into them that wouldn't be there otherwise. All of that land will be turned over to Terminator technology the moment that this technology gets into the marketplace. Every company that develops transgenic crops will be developing it with the Terminator platform attached to it, and that's spreading like wildfire. I mean, the estimates are that about 80% of all commercial seed will be Terminator seed by about the year 2010.

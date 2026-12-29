@@ -1678,7 +1678,7 @@ Of Mount Rainier, yeah. My feeling is more towards, if we do have an earthquake,
 When you say collective, literally? I mean, everybody doing predictions? Almost all the soothsayers, everybody collectively saying, "Goodbye, California"?
 
 [02:22:17] John Hogue:  
-It's pretty much kind of gone beyond the interpretation, almost become part of the myth.
+It's pretty much kind of gone beyond the interpretation, almost become part of the myth, you know, in prophecy.
 
 [02:22:23] Art Bell:  
 Not so much a matter of if, but when.
@@ -2139,7 +2139,13 @@ Well, that's- if I were to answer that, I would be taking on the responsibility,
 Well, you've already answered it.
 
 [02:58:23] John Hogue:  
-Yeah, it's not my place to tell you what to do. My my place is to provide you data, and it's your place to make your decisions in your life.
+Yeah.
+
+[02:58:24] Art Bell:  
+Without, without doing so.
+
+[02:58:24] John Hogue:  
+It's not my place to tell you what to do. My my place is to provide you data, and it's your place to make your decisions in your life.
 
 [02:58:32] Art Bell:  
 Mm-hmm. On the toll-free line, you're on the air with John Hogue. Good morning.

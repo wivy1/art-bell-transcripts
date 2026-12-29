@@ -350,7 +350,13 @@ And that's no jet plane.
 That's what I see too, and what I played this at the UFO Congress in Laughlin. That's what everybody else sees, and it is truly bizarre.
 
 [00:16:32] Art Bell:  
-Whew! And this is on the original footage, right? My, Amy, you've got one of the better pieces of evidence that I've ever seen, big time nuts and bolts.
+Whew! And this is on the original footage?
+
+[00:16:36] Amy Hebert:  
+Right.
+
+[00:16:37] Art Bell:  
+My, my, Amy, you've got one of the better pieces of evidence that I've ever seen, big time nuts and bolts.
 
 [00:16:45] Amy Hebert:  
 Well, it's not really mine. It was out there. People just didn't catch it.

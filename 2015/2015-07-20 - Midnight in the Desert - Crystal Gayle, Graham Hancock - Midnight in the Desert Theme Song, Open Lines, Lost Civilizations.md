@@ -83,7 +83,7 @@ That's right. I listened. Love it and it inspired that song.
 Somehow I can imagine you all listening as you're on a bus or on something going from you know one gig to another.
 
 [00:08:26] Crystal Gayle:  
-Definitely that, at home as well. Yeah. You know when you enjoy something, and I enjoy what you talk about, so all those interesting things.
+Definitely that, at home as well. You know when you enjoy something, and I enjoy what you talk about, so all those interesting things.
 
 [00:08:37] Art Bell:  
 Well, when I played this, you know, I'm married again. I played it for my wife, and she just absolutely fell in love with it. And then I told her that I actually met you, and I showed her your picture, and she about fell over herself. I've got to ask you about your hair. You're world famous for your hair. You're there was some rumor or something. I don't know. I heard from somebody that you were at one time thinking of cutting it.
@@ -249,7 +249,7 @@ My husband paid for a subscription to your show.
 There you go. There you go. Because you've got to hear your voice, Rose. You've got to hear your voice when you figured out it was me.
 
 [00:28:14] Caller 1 (Rose):  
-I just can't believe it. Oh my God! Oh, I love you and your family and your daughters and your wife are just beautiful.
+I just can't believe it. Oh my God! Oh, Art, I love you and your family and your daughters and your wife are just beautiful.
 
 [00:28:24] Art Bell:  
 Thank you, thank you, thank you.

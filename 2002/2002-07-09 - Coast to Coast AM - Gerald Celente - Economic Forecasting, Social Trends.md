@@ -1100,10 +1100,16 @@ That's true. But they want ratings.
 And they want ratings.
 
 [01:15:40] Art Bell:  
-Most of all, they want ratings. Right.
+Most of all, they want ratings.
+
+[01:15:42] Gerald Celente:  
+Right.
+
+[01:15:43] Art Bell:  
+So everything -
 
 [01:15:43] Gerald Celente:  
-So they don't care about what's going on in Argentina? That country is in a revolution. It's a revolution there. There's a coup attempt that happened in Venezuela. They're on the verge of a civil war. Remember Mexico? That was going to thrive from NAFTA. Well, without us buying all their products, there's a severe recession going on there, and that place is going to unravel next, along with Brazil. The real, their currency, is at all time lows.
+They don't care about what's going on in Argentina? That country is in a revolution. It's a revolution there. There's a coup attempt that happened in Venezuela. They're on the verge of a civil war. Remember Mexico? That was going to thrive from NAFTA. Well, without us buying all their products, there's a severe recession going on there, and that place is going to unravel next, along with Brazil. The real, their currency, is at all time lows.
 
 [01:16:13] Art Bell:  
 How would you expect Mexico? And I've been a frequent visitor to Mexico. I like Mexico, and you ask Mexicans when you're there about the state of things, and they say there's going to be a revolution. That's what I've heard. You know, the cab drivers will tell you there's going to be a revolution in Mexico. The common people think one is coming. What form do you suppose it will take?
@@ -1960,10 +1966,16 @@ You didn't know that. Isn't that amazing?
 Yeah, that is.
 
 [02:22:32] Art Bell:  
-$500 billion. Wow!
+$500 billion.
+
+[02:22:34] Gerald Celente:  
+Wow!
+
+[02:22:35] Art Bell:  
+Of course -
 
 [02:22:35] Gerald Celente:  
-Of course, this is in the Wall Street Journal.
+And this is in the Wall Street Journal?
 
 [02:22:37] Art Bell:  
 It was, yes. Of course, that would be. How that would be all the various uses of hemp, and there are many other than the production of marijuana. Many, many, in fact. In fact, once I think early in the war, Second World War, there was a hemp for victory thing, right? Where we had to really start manufacturing hemp. We really needed it. First-time caller line, you're on the air with Gerald Celente. Hello.
@@ -2292,8 +2304,8 @@ Yep. All right, Gerald. I very, very, very much appreciate your being here tonig
 [02:48:04] Gerald Celente:  
 Honeyboy. Honeyboy from the South Bronx.
 
-[02:48:04] Art Bell:  
-That's right. True story about love, wisdom, and the soul of America. Honeyboy. Well, Honeyboy, gotta go, and we'll do this again because it's been a blast.
+[02:48:05] Art Bell:  
+Homeboy - Homeboy, that's right. True story about love, wisdom, and the soul of America. Honeyboy. Well, Honeyboy, gotta go, and we'll do this again because it's been a blast.
 
 [02:48:15] Gerald Celente:  
 Thank you so much.

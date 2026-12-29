@@ -42,14 +42,32 @@ When I was in Egypt, I first met with Doctor Zahi Hawass. Doctor Hawass is the d
 
 Now I'm going to let you hear a couple of things. It's really a shame, and I only very occasionally wish I had television because I have video to go with what you're about to hear. What I did was dub the following down from my video camcorder. So let me sort of give you an idea of what you're going to hear. The first is yesterday. You may recall I told you there was a five-ton piece of granite that I saw one man, one man with a sledgehammer, break very precisely in half. I mean it was unbelievable. A guy took a sledgehammer and went to work on a five-ton piece of a granite, pure granite, and split that sucker right in half, like he had, you know, like a knife going through butter. It was amazing. Now I've got the audio from that, and then Zahi comments afterwards. You guys, listen, you know, listen very carefully. But here is just a few days ago, in Egypt. Here's a man going to work on a five-ton piece of granite. Listen carefully to the following. Oh my gosh. He's pounding away on that granite. I didn't think he was going to do it. He's getting ready to split that. Then you'll hear Zahi Hawass.
 
-[00:37:13] Zahi Hawass (recording):  
-Wow! Wow! That's exactly what I want to show to you. Wow! People always say how the Egyptians can cut stones.
+[00:37:20] Art Bell (recording):  
+Wow!
+
+[00:37:21] Woman (recording):  
+Wow!
+
+[00:37:22] Zahi Hawass (recording):  
+That's exactly what I want to show to you.
+
+[00:37:23] Art Bell (recording):  
+Wow!
+
+[00:37:24] Zahi Hawass (recording):  
+People always say how the Egyptians can cut stones.
 
 [00:37:27] Art Bell (recording):  
 Yes.
 
 [00:37:28] Zahi Hawass (recording):  
-That's exactly what they just are the descendants of the ancient Egyptians. And this is what I tell people: if you want to understand how the pyramid was built, come to me and I will show you how it's built. This man cut five tons and it's done in two minutes. How they hold it, we have the same method of the ancient Egyptians to move the stone, and it's you know we have many things to do with it.
+That's exactly what they just are the descendants of the ancient Egyptians. And this is what I tell people: if you want to understand how the pyramid was built, come to me and I will show you how it's built. This man cut five tons and it's done in two minutes. How they hold it, we have the same method of the ancient Egyptians to move the stone.
+
+[00:37:49] Woman (recording):  
+Incredible.
+
+[00:37:50] Zahi Hawass (recording):  
+And it's, you know, we have many things to do with it.
 
 [00:37:55] Art Bell:  
 All right, there was the first segment I wanted to play you. Now, obviously the video attendant with that audio shows this guy with a sledgehammer splitting precisely down the middle a five-ton piece of granite. One man, five tons, two minutes. It was a mind blower, and you should see the video. The rock simply parts in the middle, and it was a total mind blower.
@@ -64,6 +82,9 @@ I'm the director of this. I need everyone to take a side, a line, and go!
 
 [00:41:08] Zahi Hawass (recording):  
 I'm the director of this place.
+
+[00:41:15] Woman (recording):  
+You're not alone here.
 
 [00:41:22] Art Bell:  
 Well, anyway, that was it. That was Zahi directly in front of me, and you could hear me huffing and puffing. That was a real, very serious climb. But as Zahi climbed in front of me, he was getting very annoyed, very annoyed with the people in front of him. So I thought I would play that little audio clip, and here is one more. This particular clip, again with everybody huffing and puffing as we're marching all over the place, is right at the side of the Sphinx. At the side of the Sphinx, there is a large hole, which has gone down X number of meters that Bauval and Hancock. In fact, you will hear Zahi mention Bauval and Hancock, who think that Zahi is hiding something, and he mentions Bauval and Hancock, and this claim says there's absolutely, absolutely nothing down here. So here's that audio clip.
