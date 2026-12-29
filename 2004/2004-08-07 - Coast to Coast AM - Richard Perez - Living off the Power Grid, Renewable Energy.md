@@ -903,7 +903,13 @@ Oh, about 4.2 kilowatts of photovoltaic panels.
 Excellent.
 
 [00:54:16] Richard Perez:  
-1,500-watt wind generator, and then the court of last resort, which is a 6,000-watt gasoline-powered generator. I'd rather eat a bug than turn it on, but if all else fails, I will turn it on. Yeah. And we run it about 150 hours yearly.
+1,500-watt wind generator, and then the court of last resort, which is a 6,000-watt gasoline-powered generator. I'd rather eat a bug than turn it on, but if all else fails, I will turn it on.
+
+[00:54:30] Art Bell:  
+Yeah.
+
+[00:54:30] Richard Perez:  
+And we run it about 150 hours yearly.
 
 [00:54:33] Art Bell:  
 Uh-huh. How often do you have to turn it on?
@@ -1257,7 +1263,13 @@ Right.
 So we went energy shopping for a refrigerator on the internet, and we paid very close attention to the Energy Star labels and the tests on these refrigerators, we wound up with a 27 cubic foot refrigerator that, in our application, uses 1.5 to 1.6 kilowatt hours of electricity a day. And this is a, you know, in terms of solar electricity, it's about four modules' worth of electricity.
 
 [01:19:06] Art Bell:  
-1.5 kilowatts per day. Can you compare that then to the one you had? Well, no, not the one you had, but let's say one that's 15 or 20 years old.
+1.5 kilowatts per day.
+
+[01:19:08] Richard Perez:  
+Yes.
+
+[01:19:08] Art Bell:  
+Can you compare that then to the one you had? Well, no, not the one you had, but let's say one that's 15 or 20 years old.
 
 [01:19:15] Richard Perez:  
 It would be using roughly 15 to 20 years old, roughly four times that amount of energy.
@@ -1479,7 +1491,13 @@ Yeah, they would just no, no, no, no. I mean, they've got this century-long para
 Yeah, yeah.
 
 [01:32:18] Richard Perez:  
-And all of a sudden, we're going. Hey, wait a minute! We can make electricity any place we can put up a solar panel, and with the modern utility intertie inverters, we can shove this energy right back at you. Yes. Grid.
+And all of a sudden, we're going. Hey, wait a minute! We can make electricity any place we can put up a solar panel, and with the modern utility intertie inverters, we can shove this energy right back at you.
+
+[01:32:30] Art Bell:  
+Yes.
+
+[01:32:30] Richard Perez:  
+On grid.
 
 [01:32:31] Art Bell:  
 Yes.
@@ -1692,7 +1710,13 @@ The transmission doesn't shift. There are no gears. It's got a constantly variab
 Wow! Wow!
 
 [01:44:21] Richard Perez:  
-And it took some training on jackrabbit starts and jackrabbit stops. We don't do that in it anymore. We plan ahead. Oh yeah, the light's turning red up there. I think I'll take my foot off the gas and kind of coast and whatever. And then it's got a wonderful display on the dash that says, "Oh, you've just hit 99 plus miles to the gallon because you're not honking it." And so I mean, it's got feedback.
+And it took some training on jackrabbit starts and jackrabbit stops. We don't do that in it anymore. We plan ahead. Oh yeah, the light's turning red up there. I think I'll take my foot off the gas and-
+
+[01:44:39] Art Bell:  
+Uh-huh.
+
+[01:44:39] Richard Perez:  
+-kind of coast and whatever. And then it's got a wonderful display on the dash that says, "Oh, you've just hit 99 plus miles to the gallon because you're not honking it." And so I mean, it's got feedback.
 
 [01:44:55] Art Bell:  
 So it's giving you feedback all the time about how many miles per gallon you're. Yes. Oh, that's pretty cool.
@@ -2583,7 +2607,13 @@ And if we were to use the electricity that did that from solar, wind, then hey, 
 Well, is it? Wait a minute. Is that realistic to create hydrogen from water using, let's say, solar cells as the electrical source? Is that absolutely?
 
 [02:48:16] Richard Perez:  
-It is absolutely, absolutely. It's been done before. It's been done a number of places in universities experimentally by Home Power readers in their backyards. Wow! It's doable.
+It is absolutely, absolutely. It's been done before. It's been done a number of places in universities experimentally by Home Power readers in their backyards.
+
+[02:48:28] Art Bell:  
+Wow!
+
+[02:48:28] Richard Perez:  
+It's doable.
 
 [02:48:31] Art Bell:  
 And you run stories, do you not, about people who do exactly that? The story of how they do it, how the mechanism is put together, and how they end up with a hydrogen, and how they use it. It includes all that. And how they use the hydrogen?

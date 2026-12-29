@@ -280,10 +280,10 @@ But when you see a big juicy burger.
 No, no, no, no. That's the that's like.
 
 [00:16:12] Art Bell:  
-When you see an inch and a half thick steak. No.
+When you see an inch and a half thick steak.
 
-[00:16:17] Caller 4 (Melissa):  
-No. No. I like I've forgotten how meat tastes.
+[00:16:15] Caller 4 (Melissa):  
+No. No. No. I like I've forgotten how meat tastes.
 
 [00:16:20] Art Bell:  
 Well, you've forgotten.
@@ -1459,7 +1459,13 @@ Because I mean, if there wasn't, then I'd be saying what everybody else is sayin
 Well, then take into consideration the fact that they seem to be, in other words, at least like 90% of the people are definitely on the negative side. Why do you think that is?
 
 [01:00:00] Caller 22 (Michael):  
-Why do I think that is? Well, again, I don't want to ruffle any feathers or anything, but I think to put it bluntly, I think 9/11 served its purpose.
+Why do I think that is?
+
+[01:00:01] Art Bell:  
+Yes.
+
+[01:00:01] Caller 22 (Michael):  
+Well, again, I don't want to ruffle any feathers or anything, but I think to put it bluntly, I think 9/11 served its purpose.
 
 [01:00:11] Art Bell:  
 And scared the hell out of everybody right now. Okay, I got you. Because we've been terrorized. That's how terrorism works, right?  Yeah, but Mama didn't say anything about years.

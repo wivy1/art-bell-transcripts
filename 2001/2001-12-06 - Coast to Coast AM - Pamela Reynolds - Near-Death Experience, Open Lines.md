@@ -2564,10 +2564,22 @@ Oh well, precisely, and the way that that was documented was, as I came back int
 You actually remember seeing the paddles?
 
 [01:54:00] Pamela Reynolds:  
-Oh sure. I saw the body jump.
+Oh sure.
+
+[01:54:01] Art Bell:  
+Ay yi yi.
+
+[01:54:02] Pamela Reynolds:  
+And I saw the body jump.
 
 [01:54:03] Art Bell:  
-Now I know. Oh my! I know that in some cases, like yours, when they put the blood back in the body, the heart will start spontaneously. Obviously, that didn't occur in your case.
+Now I know. Oh my!
+
+[01:54:04] Pamela Reynolds:  
+Mm-hmm.
+
+[01:54:04] Art Bell:  
+I know that in some cases, like yours, when they put the blood back in the body, the heart will start spontaneously. Obviously, that didn't occur in your case.
 
 [01:54:13] Pamela Reynolds:  
 Well, it did, but I had fibrillation.
@@ -2687,7 +2699,13 @@ Any activity.
 Both brains, upper and lower brain, were completely flatlined. There was simply nothing there.
 
 [01:58:46] Art Bell:  
-I. Mm-hmm. Did you prior to the operation agree to have 48 Hours, or how did 48 Hours get involved in covering what happened to you?
+Ay yi yi.
+
+[01:58:47] Pamela Reynolds:  
+Mm-hmm.
+
+[01:58:47] Art Bell:  
+Did you prior to the operation agree to have 48 Hours, or how did 48 Hours get involved in covering what happened to you?
 
 [01:58:58] Pamela Reynolds:  
 Well, Dr. Michael Sabom, who has been on your show, and I'm sure you're familiar with him.
@@ -2795,7 +2813,7 @@ It's true. There's been a lot of that, Pam. Listen, if you'll stick around one m
 Great.
 
 [02:04:19] Art Bell:  
-All right, done deal. Stay right where you are. Wow. Pamela Reynolds is my guest. I'm Art Bell. This is Coast to Coast AM.
+All right, done deal. Stay right where you are. Wow. Pam Reynolds is my guest. I'm Art Bell. This is Coast to Coast AM.
 
 [02:06:27] Art Bell:  
 It sure is. Good morning, everybody. An absolutely remarkable interview, simply remarkable, with Pamela Reynolds, who was dead for an hour. Really dead. No brain waves. No blood. No heartbeat. No anything. Dead by her own doctor's definition, really dead. And we're going to the phones. If you have questions for Pam, that's what's coming next. Once again, here's Pam Reynolds, all the way from Atlanta. Where? G in Atlanta. It must be getting to be real late. What is it? A little after four o'clock there, or something?

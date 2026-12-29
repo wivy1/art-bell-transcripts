@@ -1600,7 +1600,13 @@ Yeah. Okay.
 Prison.
 
 [01:28:47] Art Bell:  
-Yeah, that's right. It's a prison. Yeah, I had to call an extension to get through to you. That's right.
+Yeah, that's right. It's a prison. Yeah, I had to call an extension to get through to you.
+
+[01:28:51] Caller 14 (Bill):  
+That's right.
+
+[01:28:51] Art Bell:  
+Okay.
 
 [01:28:52] Caller 14 (Bill):  
 We've had a busy night too. Interesting thing happened to me about 20 years ago at a nursing home when I was a night supervisor, like you, I'm a night hawk. And nursing homes, for some reason, seem to attract this kind of activity. Maybe it's because there's internment places for folks who don't want to be there, and there's a lot of sad experiences.
@@ -2488,7 +2494,7 @@ So he goes back and he's talking to the woman, and she looks up in the air and s
 Okay, we don't have a lot of time here.
 
 [02:22:28] Caller 24 (Michael):  
-Okay. Well, what happens is I wind up getting on the plane, and I head off into the Pacific. I get off of this plane, and the spirit that had been talking to me through my dreams, it kind of leads me up into this valley. I'm walking through this valley, and I'm going through where all of the orchards are.
+Okay. Well, what happens is I wind up getting on the plane, and I head off into the Pacific. I get off of this plane, and the spirit that had been talking to me through my dreams, it kind of leads me up into this valley. I'm walking through this valley, and I'm going through where all of the orchards are, picking up fruit.
 
 [02:22:51] Art Bell:  
 So you went, in other words, you went to the place of your dreams.
@@ -2497,10 +2503,10 @@ So you went, in other words, you went to the place of your dreams.
 Yeah.
 
 [02:22:55] Art Bell:  
-Yeah. Okay. Well,
+Yeah. Okay.
 
 [02:22:55] Caller 24 (Michael):  
-I thought it was my dream, and I was thinking I would come to this place. I'm walking through the orchard, it's a full moon, and all of a sudden I hear footsteps behind me. And I turn around just briefly to look, and there's nothing there. So I thought maybe it was a piece of fruit falling or something, so I walk into this open area, and I hear more footsteps. And then I look around and make sure, and there's nothing behind me. So I head up to the end of this valley, and I'm thinking, "Well, this dream- I'm going to come to it, and maybe these people that I'm seeing in this dream are going to be there, and I'll be safe." I get up to the top of the valley, and I realize something's wrong. And I go to turn around, and all of a sudden, this black net comes over top of me.
+Well, I thought it was my dream, and I was thinking I would come to this place. I'm walking through the orchard, it's a full moon, and all of a sudden I hear footsteps behind me. And I turn around just briefly to look, and there's nothing there. So I thought maybe it was a piece of fruit falling or something, so I walk into this open area, and I hear more footsteps. And then I look around and make sure, and there's nothing behind me. So I head up to the end of this valley, and I'm thinking, "Well, this dream- I'm going to come to it, and maybe these people that I'm seeing in this dream are going to be there, and I'll be safe." I get up to the top of the valley, and I realize something's wrong. And I go to turn around, and all of a sudden, this black net comes over top of me.
 
 [02:23:48] Art Bell:  
 A black net.
@@ -3406,7 +3412,7 @@ Inscribed on the post, and so I don't wonder if maybe my great grandfather came 
 My God, the power, though. That's really a cool story. Really a cool story. Thank you.
 
 [03:03:58] Caller 31 (Steve):  
-Thank you.
+Thank you, Art.
 
 [03:03:58] Art Bell:  
 Right. Right. Take care. That's really a cool story. What if the entity on the other side, the relative, has enough power to not just manifest himself, but manifest an entire setting that this man would see- a home, an old ranch house that's not there anymore. That wasn't really there in the first place. Along with himself in period dress and all the rest of it, taking him right to the gold. That's quite a bit of power. That's a lot of power. East of the Rockies, you're on the air. Hello. Hello.
@@ -3472,10 +3478,10 @@ And suddenly he just jackknifes around and slams into us.
 Oh my God!
 
 [03:08:17] Caller 32 (Terry):  
-It was horrible. And anyway, he throws us he into that center median that those cement block things that those dividers. Right.
+It was horrible. And anyway, he throws us he into that center median that those cement block things that they- those dividers.
 
-[03:08:26] Art Bell:  
-Sure.
+[03:08:27] Art Bell:  
+Right. Sure.
 
 [03:08:27] Caller 32 (Terry):  
 He throws us into it, and then we go into a spin end to end, and then we hit one of the openings down the road a little ways. And when we hit it, it throws us back out into the front of his truck.

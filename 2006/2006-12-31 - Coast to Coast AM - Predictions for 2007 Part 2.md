@@ -440,7 +440,13 @@ I think it's imminent.
 Oh, what makes you believe that?
 
 [00:35:32] Caller 11 (Mel):  
-Well, for one thing, it's predicted in the scriptures. Of course. And with the Mayan calendar thing, and with the increase of earthquakes and all these catastrophes, I think it's all tying together, and it's-I think it's the time.
+Well, for one thing, it's predicted in the scriptures.
+
+[00:35:35] Art Bell:  
+Of course.
+
+[00:35:37] Caller 11 (Mel):  
+And with the Mayan calendar thing, and with the increase of earthquakes and all these catastrophes, I think it's all tying together, and it's-I think it's the time.
 
 [00:35:50] Art Bell:  
 All right. So this is a psychic prediction, or is it sort of a religious wish?
@@ -1270,7 +1276,19 @@ Okay.
 A prediction is that we will go either into North Korea or Tehran this year, or Iran. I'm not saying it right. I hope we don't. And so does your screener. I hope we don't, because it's a terrible thing. We get mixed up in that. George Bush, I know, wants to go into that country. Those countries. I think we might start a war with them.
 
 [01:30:47] Art Bell:  
-Well, I would suspect probably more Iran than North Korea, but either one might is possible. Sure. Okay, and a question?
+Well, I would suspect probably more Iran than North Korea.
+
+[01:30:52] Caller 31 (Joe):  
+Yeah.
+
+[01:30:52] Art Bell:  
+But either one might - is possible. Sure.
+
+[01:30:55] Caller 31 (Joe):  
+Art.
+
+[01:30:56] Art Bell:  
+Okay, and a question?
 
 [01:30:57] Caller 31 (Joe):  
 Yes. Will you play the Area 51 tape for us sometime on vacation? Remember where the guy? Come on, you got to play that. The guy tried to fly in there. We haven't Heard.

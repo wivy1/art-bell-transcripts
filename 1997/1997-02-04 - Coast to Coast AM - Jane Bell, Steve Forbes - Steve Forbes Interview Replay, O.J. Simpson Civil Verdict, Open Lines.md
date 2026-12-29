@@ -4920,7 +4920,19 @@ It's all right.
 Yeah, I guess it just had to do with all the reminiscing that you were doing earlier in the show with your mother. I was wondering how you came to settle in a place called Pahrump, Nevada, and what it's like to live there. What's the topography? What- how big is it?
 
 [03:07:13] Art Bell:  
-It's about 23,000 population now, so it's grown tremendously. It is very serious desert. It's not far from Death Valley. I came to live here because I originally lived for almost a decade in Las Vegas, which is about 65 miles from here, and Las Vegas got to be too big for me. It was well over. It's now well over 1 million people, and that's a big city. Yeah, it is. Yeah. So this looked like the closest, and I commuted for a long time between here and Las Vegas.
+It's about 23,000 population now, so it's grown tremendously. It is very serious desert. It's not far from Death Valley. I came to live here because I originally lived for almost a decade in Las Vegas, which is about 65 miles from here, and Las Vegas got to be too big for me. It was well over. It's now well over 1 million people.
+
+[03:07:41] Caller 74 (John):  
+Yeah.
+
+[03:07:42] Art Bell:  
+And that's a big city.
+
+[03:07:44] Caller 74 (John):  
+Yeah, it is. It is.
+
+[03:07:45] Art Bell:  
+So this looked like the closest, and I commuted for a long time between here and Las Vegas.
 
 [03:07:52] Caller 74 (John):  
 Do you have a high unemployment rate in Pahrump or?
@@ -5064,7 +5076,13 @@ And that's my major fear. The environmental movement has gotten has been so mali
 Well, some of it is the fault of the environmentalists themselves because they have many times gone off the deep end. I agree with you. We have a severe environmental problem, but some of the criticism is justified because they've gone too far and they've many times picked up causes that were frankly asinine, and that does their cause harm because there is a real environmental problem.
 
 [03:15:10] Caller 76:  
-There is a real environmental problem. Paul Ehrlich, who is the- who is a professor at Stanford University, has recently written a book. I'm trying to remember what the name of it is. But anyway, it's about the rash of anti-environmental supposed science that's out there saying well, there's really nothing going on, there's nothing wrong. I know. These scientists are paid and bought for by big business to make everybody feel well, there's really no crisis at all. And just consider this, we have almost 6 billion people on the planet. They say in 30 years the population is going to double. Now right now we're cutting down forests for the 6 billion people. We're extincting species. What's it going to be like in 30 years when we double the population?
+There is a real environmental problem. Paul Ehrlich, who is the- who is a professor at Stanford University, has recently written a book. I'm trying to remember what the name of it is. But anyway, it's about the rash of anti-environmental supposed science that's out there saying well, there's really nothing going on, there's nothing wrong.
+
+[03:15:34] Art Bell:  
+I know.
+
+[03:15:34] Caller 76:  
+These scientists are paid and bought for by big business to make everybody feel well, there's really no crisis at all. And just consider this, we have almost 6 billion people on the planet. They say in 30 years the population is going to double. Now right now we're cutting down forests for the 6 billion people. We're extincting species. What's it going to be like in 30 years when we double the population?
 
 [03:16:02] Art Bell:  
 Well, we're like the frog. Thank you. In the slowly boiling pot of water, and because we have such a mortal life, we're it's so short. We don't think in great leaps ahead. But this caller is absolutely right. In another 30 years, if you could jump out suddenly, time travel, and look at 30 or 50 years from now, I think you'd be very disappointed indeed, but a lot of people don't care because they're not going to be around. It's the nature of the human being to do that, to not care. That's just the way it is. East of the Rockies, you're on the air. Hi.

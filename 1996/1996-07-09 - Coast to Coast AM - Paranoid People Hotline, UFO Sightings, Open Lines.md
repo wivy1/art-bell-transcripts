@@ -1939,15 +1939,27 @@ Well, let's take one. I'm going to take a one step back. If we want to do any us
 Wait a minute. Wait a minute. You take nothing. You take nothing. How can you separate nothing into two parts?
 
 [01:30:33] Caller 25:  
-Well, for example, you take electrons at rest. You use magnets and wires, and that is not
+Well, for example, you take electrons at rest. You use magnets and wires, and-
 
-[01:30:39] Art Bell:  
-That is not nothing.
+[01:30:38] Art Bell:  
+That is not, that is not nothing.
 
 [01:30:41] Caller 25:  
-Well, we start with something that's not happening, and so really do have something. You're right. That we are separating.
+Well, we start with something that's not happening, and-
 
-[01:30:49] Art Bell:  
+[01:30:44] Art Bell:  
+So then we really do have something.
+
+[01:30:46] Caller 25:  
+You're right.
+
+[01:30:47] Art Bell:  
+That we are separating.
+
+[01:30:48] Caller 25:  
+Right.
+
+[01:30:48] Art Bell:  
 All right, fine. All right.
 
 [01:30:50] Caller 25:  
@@ -3886,10 +3898,10 @@ But anyway, I wanted to mention Saddam Hussein. What happened to him? He's kind 
 Yep, he's building his army back again.
 
 [02:36:59] Caller 47 (Italian Stallion):  
-Yeah, and I just think that it's going to be a mess there over there in the Middle East. You know
+Yeah, and I just think that it's going to be a mess there over there in the Middle East.
 
-[02:37:05] Art Bell:  
-What we really need? We need a good war between Iran and Iraq. Is what we really need.
+[02:37:04] Art Bell:  
+You know what we really need? We need a good war between Iran and Iraq. Is what we really need.
 
 [02:37:10] Caller 47 (Italian Stallion):  
 Yeah, and I really believe the war is going to be all over oil because we still haven't resorted to electric cars, and I mean we do have them, but I think our technology needs to zoom in on it because oil is not going to be here in the next ten. You look at the gas prices and the gas pumps.
@@ -4398,10 +4410,10 @@ No, no, no. Good night, America.
 Pardon.
 
 [02:54:40] Art Bell:  
-Say good night,
+Say good-
 
 [02:54:40] Caller 54 (Valerie):  
-America.
+Night, America.
 
 [02:54:41] Art Bell:  
 Thank you. Good night, America.

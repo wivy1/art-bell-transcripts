@@ -194,10 +194,10 @@ Well, the kicker here is that it's like I'm more accustomed, I guess, to dealing
 But you at least have to hold out the possibility, I suppose, that his claim would be accurate and somehow was erased, virtually erased.
 
 [00:23:37] Stanton Friedman:  
-I don't see how they could erase him outside of the government archive. That they would lie, that governments can keep secrets about what he might have done for them anywhere at any time.
+I don't see how they could erase him outside of the government archive. That they would lie, that governments can keep secrets about what he might have done for them anywhere at any time? Sure.
 
-[00:23:49] Art Bell:  
-Sure. Do you hold out, Mr. Friedman, that the government is covering up the UFO reality?
+[00:23:50] Art Bell:  
+Do you hold out, Mr. Friedman, that the government is covering up the UFO reality?
 
 [00:23:54] Stanton Friedman:  
 Well, you see, there's no question about that, and in every lecture, and the one that I'll give there in Vegas on, what is it, October 2 at the West Charleston branch of the library, and I gather the tickets are all gone.

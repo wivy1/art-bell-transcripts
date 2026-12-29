@@ -1722,13 +1722,31 @@ So my ghost story starts in 2006. I went to a really small private college in No
 Right.
 
 [01:43:18] Caller 8 (Daniel):  
-And I experienced little things with Jesse, but he really got me one night when it was my first date with the woman who would become my wife, oh, we set up a little TV to watch a movie, and I dragged a couch in, and I was one of like three people who had a key to this place after hours. So we watched our movie, and the thing you have to understand about this black box is, in the middle, it's a wide open space for two floors. So when you're in the middle of it, you can see not only the hallway around you, but you can see the hallway up above you with perfect clarity. So we're sitting there talking on the couch. Movie's over. It's dark except for one single light on, ironically called the ghost light, and we're sitting there, and all of a sudden we hear footsteps up above us, and so we look at each other and we're really freaked out. And we sit there and, Art, I kid you not, up above us, we hear these footsteps go running from one side to the other side, and they sound like bootsteps, very, very loud. Obviously, someone there, and, Art, we can see it. We can look up there and see every bit of that, and no one is there.
+And I experienced little things with Jesse, but he really got me one night when it was my first date with the woman who would become my wife, oh, we set up a little TV to watch a movie, and I dragged a couch in, and I was one of like three people who had a key to this place after hours.
+
+[01:43:39] Art Bell:  
+Mm-hmm.
+
+[01:43:39] Caller 8 (Daniel):  
+So we watched our movie, and the thing you have to understand about this black box is, in the middle, it's a wide open space for two floors. So when you're in the middle of it, you can see not only the hallway around you, but you can see the hallway up above you with perfect clarity. So we're sitting there talking on the couch. Movie's over. It's dark except for one single light on, ironically called the ghost light, and we're sitting there, and all of a sudden we hear footsteps up above us, and so we look at each other and we're really freaked out. And we sit there and, Art, I kid you not, up above us, we hear these footsteps go running from one side to the other side.
+
+[01:44:23] Art Bell:  
+Mm-hmm.
+
+[01:44:24] Caller 8 (Daniel):  
+And they sound like bootsteps, very, very loud. Obviously, someone there, and, Art, we can see it. We can look up there and see every bit of that, and no one is there.
 
 [01:44:33] Art Bell:  
 Nobody is there. So as the footsteps go, there's nobody there.
 
 [01:44:38] Caller 8 (Daniel):  
-Yeah. So they do this, and we sort of pass it off at first. We go back to talking. So then it happens two, three more times until, I kid you not, we're done. We are so we're in two college kids in the middle of a dark theater, and we say we're out of here. Screw this. I mean we're out.
+Yeah. So they do this, and we sort of pass it off at first. We go back to talking. So then it happens two, three more times until, I kid you not, we're done.
+
+[01:44:48] Art Bell:  
+Mm-hmm.
+
+[01:44:48] Caller 8 (Daniel):  
+We are so we're in two college kids in the middle of a dark theater, and we say we're out of here. Screw this. I mean we're out.
 
 [01:44:55] Art Bell:  
 I'd have been out the first time, maybe the second time. First time, I guess you could put it off to something, but when there are footsteps going right past you that you should be seeing something attached to them, and you don't, twice would be not nice.

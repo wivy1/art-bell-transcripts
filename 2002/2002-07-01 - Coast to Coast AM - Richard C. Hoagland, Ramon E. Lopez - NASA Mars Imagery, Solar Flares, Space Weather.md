@@ -839,10 +839,16 @@ Everything. Yeah, well, everything except the hydrogen, and the helium, basicall
 Dr. Lopez, our scientists, and you're one of them, have always thought that our sun was sort of a middle or small, relatively smaller sun that was extremely stable. In other words, that we didn't have to worry about it going one day berserk, in one form or another. But then a couple, few years ago, I began to hear That scientists were finding other suns that they thought were stable, just like ours, that suddenly would go kind of berserk and belch at belch out into space, and obviously, if there were planets, they would be consumed, destroyed. Well, suns just like ours.
 
 [01:00:20] Ramon E. Lopez:  
-Sun-like stars. Actually, people have been studying them for about 30 or so years, looking at stars of similar mass and luminosity as our sun, and there are variation in behaviors, and we do know that some are more variable than our own star. Our star is a fairly stable star, but even our own sun is variable. I mean, it does change over time. It does have these eruptions, like that prominence and the coronal mass ejections that go out into space. They're not powerful enough to cause any serious damage to planets, unless you, of course, you got humans with technology that could be damaged. That's a different story. But we do know that other stars, like our sun, do have variable outputs, and our own sun has a variable output. But
+Sun-like stars. Actually, people have been studying them for about 30 or so years, looking at stars of similar mass and luminosity as our sun, and there are variation in behaviors, and we do know that some are more variable than our own star. Our star is a fairly stable star, but even our own sun is variable. I mean, it does change over time. It does have these eruptions, like that prominence and the coronal mass ejections that go out into space. They're not powerful enough to cause any serious damage to planets, unless you, of course, you got humans with technology that could be damaged. That's a different story. But we do know that other stars, like our sun, do have variable outputs, and our own sun has a variable output. But-
 
 [01:01:12] Art Bell:  
-But is our sun fairly stable? Right, but fairly stable. Right, but I read the story about fairly stable suns that suddenly really do something from our point of view that would be really awful. That it it does has been observed. Is that true?
+But is there any-
+
+[01:01:12] Ramon E. Lopez:  
+Our sun is fairly stable.
+
+[01:01:13] Art Bell:  
+Right, but it- fairly stable. Right, but I read the story about fairly stable suns that suddenly really do something from our point of view that would be really awful. That it it does has been observed. Is that true?
 
 [01:01:27] Ramon E. Lopez:  
 There are observations of stars that are not too dissimilar from our sun that that do have more variability than our sun, but we're not sure if you know they're dissimilar enough that that's really the cause. We also don't know about any other companions for some of these stars. Some of them we do know about companions, and that that has something to do with stellar evolution as well.
@@ -1811,7 +1817,13 @@ Yeah, probably somebody's done that kind of a calculation, but I'm not aware wha
 Is the ozone above North America still thinning as we speak, or has it begun to cyclically get better?
 
 [02:22:52] Ramon E. Lopez:  
-Sorry, Art, you're outside of my expertise. I had read some stuff about the Antarctic ozone hole, but I really don't know about the Northern Hemisphere observations, so I can't really answer that.
+Sorry, Art, you're outside of my expertise.
+
+[02:22:55] Art Bell:  
+Okay.
+
+[02:22:55] Ramon E. Lopez:  
+I had read some stuff about the Antarctic ozone hole, but I really don't know about the Northern Hemisphere observations, so I can't really answer that, unfortunately.
 
 [02:23:03] Art Bell:  
 I see. Well, yes, there has been a depletion, I know, across North America, but I'll ask around about that one. And again, going back to we were discussing. Remember, Gravity and magnetic field. There's no relationship, as far as you know, between gravity and the magnetic field of a given planet.

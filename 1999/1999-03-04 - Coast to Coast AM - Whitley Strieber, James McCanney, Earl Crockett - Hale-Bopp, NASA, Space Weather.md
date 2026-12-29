@@ -1493,10 +1493,10 @@ Well, all I can do is speculate over here, but looking from the outside in, I th
 That would be true.
 
 [01:06:41] Earl Crockett:  
-They had to do a disinformation coup that was just incredibly timed from looking from the outside in, because how did all of those stories suddenly wind up in every major newspaper the morning after it was announced, when there hadn't been a story about Hale-Bopp for six months, maybe?
+They had to do a disinformation coup that was just incredibly timed from looking from the outside in, because how did all of those stories suddenly wind up in every major newspaper the morning after it was announced, when there hadn't been a story about Hale-Bopp for six months, maybe? How did that-
 
 [01:06:58] Whitley Strieber:  
-How did that? Well, that was what was so amazing to me, that there was no question about the companion until suddenly, it the thing blew up like a prairie fire and all the media jumped on it, and there was no companion when it had been on prestigious the websites of at least one very prestigious observatory as a non-controversial entity.
+Yeah, well, that was what was so amazing to me, that there was no question about the companion until suddenly, it the thing blew up like a prairie fire and all the media jumped on it, and there was no companion when it had been on prestigious the websites of at least one very prestigious observatory as a non-controversial entity.
 
 [01:07:25] James McCanney:  
 Yeah, well, the thing is, little snowballs are not supposed to have enough gravity to harbor something at a 25,000-mile radius.

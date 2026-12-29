@@ -1886,7 +1886,7 @@ Welcome back, huh?
 Yeah, welcome back. Since you had that original encounter with the Antichrist, that scary, scary, scary encounter, has there been anything else?
 
 [01:47:06] Kathleen A. Keating:  
-We've had a lot of anomalous activity in the house. A lot of damage to the animals outside. Things like that. Nothing, no personal meeting with him.
+We've had a lot of anomalous activity in the house. A lot of damage to the animals outside. Things like that. Nothing, no personal meeting with him. Thank God.
 
 [01:47:18] Art Bell:  
 Good. Good.

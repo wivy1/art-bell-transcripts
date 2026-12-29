@@ -462,13 +462,13 @@ More likely than not.
 Well, it's-
 
 [00:37:24] Art Bell:  
-God. That's annoying.
+My God, that's annoying.
 
 [00:37:25] Gillian Holloway:  
-Yeah. Yeah.
+Yeah. Yeah. Yep.
 
 [00:37:28] Art Bell:  
-Yep. Just making a complaint. That's all.
+Just making a complaint. That's all.
 
 [00:37:31] Gillian Holloway:  
 That's our yeah. Well, it's a problem, and in fact, it seems to be the same thing that wakes us up if we're falling off a cliff before we get to the bottom.

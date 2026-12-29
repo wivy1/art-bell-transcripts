@@ -186,13 +186,19 @@ Okay, what it was an electrolysis unit, and another part of it, which I don't ow
 Well, what does it do?
 
 [00:29:13] Caller 2:  
-Okay, it would take distilled or deionized water and separate it into hydrogen and oxygen, and somehow he could utilize the hydrogen.
+Okay, it would take distilled or deionized water and separate it into hydrogen and oxygen.
+
+[00:29:21] Art Bell:  
+Okay.
+
+[00:29:21] Caller 2:  
+And somehow he could- he could utilize the hydrogen.
 
 [00:29:25] Art Bell:  
 Oh yes.
 
 [00:29:26] Caller 2:  
-Okay.
+Okay. And-
 
 [00:29:27] Art Bell:  
 Oh yes. Well, this is a fairly common method, sir. There's nothing unusual about this electrolysis method of separating hydrogen.
@@ -1458,7 +1464,7 @@ Yeah, you talk about like these Pioneer anomalies?
 That's right. Yes.
 
 [02:09:52] Brian Greene:  
-I don't. I don't know much about that, so I don't know how seriously those anomalies are taken, or to what extent people have found explanations for it. I would doubt that dark matter has anything to do with it, simply because while a great amount of the total mass of the universe is in this dark stuff, the amount of gravity that it exerts in a local environment is pretty small. It's really only on the large scales of the universe, scales of galaxies and clusters of galaxies, that the dark stuff really exerts a force that we can measure.
+You know, I don't. I don't know much about that, so I don't know how seriously those anomalies are taken, or to what extent people have found explanations for it. I would doubt that dark matter has anything to do with it, simply because while a great amount of the total mass of the universe is in this dark stuff, the amount of gravity that it exerts in a local environment is pretty small. It's really only on the large scales of the universe, scales of galaxies and clusters of galaxies, that the dark stuff really exerts a force that we can measure.
 
 [02:10:26] Art Bell:  
 All right-

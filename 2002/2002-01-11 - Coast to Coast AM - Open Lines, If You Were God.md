@@ -2124,13 +2124,13 @@ But this person has, and I want to give a website has revealed.
 Oh no no no! We just want to see it. Now, that's another rule you break. We don't give websites. Besides, 37, 16, 5, and 1, and you damn well ought to know what that means. Wildcard line, you're on the air.
 
 [01:48:32] Caller 36 (George):  
-Good evening, Art. It's a pleasure to talk to you today. I'm George from Queens. Talk, listen to you on WABC.
+Good evening, Art. It's a pleasure to talk to you today. I'm George from Queens. Talk- listening to you on WABC.
 
 [01:48:38] Art Bell:  
 WABC again? Yes, yes, sir.
 
 [01:48:41] Caller 36 (George):  
-I'd like to talk about Seth Shostak, and what brought that up in my mind in recent days is that you were talking about Sam Donaldson making a prediction on This Week with Cokie Roberts and Sam Donaldson.
+Yes, I'd like to talk about Seth Shostak, and what brought that up in my mind in recent days is that you were talking about Sam Donaldson making a prediction on This Week with Cokie Roberts and Sam Donaldson.
 
 [01:48:57] Art Bell:  
 That's right.

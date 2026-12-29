@@ -1384,10 +1384,10 @@ Really?
 Yep.
 
 [02:03:54] Art Bell:  
-That sounds like more than just a prediction. I think so.
+That sounds like more than just a prediction.
 
-[02:03:59] Caller 22 (Garrett):  
-I'd like to say good night to all to everyone. Farewell to you and all your listeners from around the world and across the internet. And, Art, thanks for the ride.
+[02:03:57] Caller 22 (Garrett):  
+I think so. I'd like to say good night to all to everyone. Farewell to you and all your listeners from around the world and across the internet. And, Art, thanks for the ride.
 
 [02:04:08] Art Bell:  
 Take care, my friend.
@@ -1683,8 +1683,8 @@ Yeah.
 [02:17:47] Caller 26 (Karen):  
 I think they're real. It was just kind of a funny revelation for the kids.
 
-[02:17:52] Art Bell:  
-All right, college students pranking it up with crop circles. You got it.
+[02:17:51] Art Bell:  
+All right. All right, college students pranking it up with crop circles. You got it.
 
 [02:17:57] Caller 26 (Karen):  
 Thanks.

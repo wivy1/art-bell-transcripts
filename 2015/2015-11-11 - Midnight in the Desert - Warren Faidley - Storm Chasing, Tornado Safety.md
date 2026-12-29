@@ -406,7 +406,7 @@ A lot of damage.
 And again, the country I lived in for quite a number of years, the Philippines. They are getting typhoons now that are said. In fact, they also said it of the one off Baja not long ago, right? Or down further in Mexico, the one that blew up in virtually one day to a Cat 5, and then right then the opposite occurred, and it virtually dissipated in a day.
 
 [00:59:55] Warren Faidley:  
-You're talking about the one that hit Mexico. I believe that was it Patricia? Yeah,
+You're talking about the one that hit Mexico. I believe that was- was it Patricia? Yeah,
 
 [00:59:59] Art Bell:  
 Yeah, I think that's right. That's I think that's correct. Very weird storm.
@@ -481,7 +481,13 @@ Except you don't know that right at the coast, of course, you get that, I guess.
 Core punching is when you go into the core of a supercell storm, and the core is where you find the largest hail and the heaviest precipitation, and it's generally the area in a storm that's moving to the northeast. It's generally an area that would be to the front side of a, or I should say, the east side of where a tornado may form. So if you're in that area and you wait too long, there may be a tornado somewhere in there behind you. Most people don't do that. There are some chasers who enjoy doing that. I mean, if you don't like your vehicle and you want to go in there and enjoy, you know, nice hail beating your car to pieces. That's where you want to go. It's but it is very dangerous because when you get in that area, you're getting very close to where the interface is, where you could have a tornado, and you can have a tornado even embedded in those areas with some storms.
 
 [01:07:43] Art Bell:  
-Well, I have never intentionally driven into that. Have you? You have. I can hear it. I can hear it.
+Well, I have never intentionally driven into that. Have you?
+
+[01:07:49] Warren Faidley:  
+Uh...
+
+[01:07:50] Art Bell:  
+You have. I can hear it. I can hear it.
 
 [01:07:53] Warren Faidley:  
 Well, not intentionally, I wouldn't say.

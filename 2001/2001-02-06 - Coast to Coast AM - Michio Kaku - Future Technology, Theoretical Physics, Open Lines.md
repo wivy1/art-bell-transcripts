@@ -2645,10 +2645,16 @@ That's good advice for everybody, and we are just about totally out of time. So,
 `mkaku.org`. `www.mkaku.org`.
 
 [03:30:59] Art Bell:  
-And your email address is `mkaku@aol.com`.
+And your email address is M-K-A-K-U dot-
 
-[03:31:06] Michio Kaku:  
-Right.
+[03:31:04] Michio Kaku:  
+At.
+
+[03:31:04] Art Bell:  
+At AOL dot com.
+
+[03:31:05] Michio Kaku:  
+AOL dot com, right.
 
 [03:31:06] Art Bell:  
 Right. All right. Well, as always, an incredible program, just absolutely incredible. And I want to thank you for being here.

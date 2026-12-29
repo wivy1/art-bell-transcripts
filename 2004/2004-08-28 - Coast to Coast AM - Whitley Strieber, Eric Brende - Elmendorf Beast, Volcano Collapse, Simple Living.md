@@ -2090,7 +2090,13 @@ I think there's always room for us to do less than the powers that be would have
 What would happen to a Minimite who snuck out and went to a computer cafe and was seen by a neighbor going into a computer cafe?
 
 [02:49:53] Eric Brende:  
-Well, I don't even know if they have a rule against going into a computer cafe because it never happens. Well, but if there were a rule against that, and they had vigilant people watching around to make sure people weren't doing it, then they would get reported and then get in trouble.
+Well, I don't even know if they have a rule against going into a computer cafe because it never happens.
+
+[02:50:01] Art Bell:  
+Well.
+
+[02:50:02] Eric Brende:  
+But if there were a rule against that, and they had vigilant people watching around to make sure people weren't doing it, then they would get reported and then get in trouble.
 
 [02:50:13] Art Bell:  
 Do they have vigilant people watching?

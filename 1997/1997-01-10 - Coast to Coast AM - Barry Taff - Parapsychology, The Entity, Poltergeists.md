@@ -1744,7 +1744,13 @@ Yes, I've had a lot of experience with photography, and the only one picture I w
 Right.
 
 [02:17:28] Caller 8 (Tom):  
-I've seen that in the magazine. That picture is so easily faked that I really can't see that that would be.
+I've seen that in the magazine.
+
+[02:17:30] Barry Taff:  
+Mm-hmm.
+
+[02:17:30] Caller 8 (Tom):  
+That picture is so easily faked that I really can't see that that would be.
 
 [02:17:38] Barry Taff:  
 You think it was fake?

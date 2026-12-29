@@ -2952,7 +2952,13 @@ Anyway, it would be kind of a moot point unless you were one of the 10%. And oh 
 Right. The thing I'm thinking is if it did come next year, and you're looking at the six to seven years, you are looking at about 2012.
 
 [02:24:23] Art Bell:  
-That's right. And the Mayans stopped their calendar there for some reason, eh?
+That's right.
+
+[02:24:23] Caller 34 (Ray):  
+And the Mayans...
+
+[02:24:24] Art Bell:  
+And the Mayans stopped their calendar there for some reason, eh?
 
 [02:24:27] Caller 34 (Ray):  
 Well, it was interesting. They just said it would be the emergence of a new world, and world meaning a new awareness, a new existence, a rising of a new culture, kind of thing.

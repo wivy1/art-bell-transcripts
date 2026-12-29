@@ -230,7 +230,13 @@ You know, I don't think so because we know we've had them every 750,000 years, a
 But a real bad day for the pole.
 
 [00:24:38] Nicholas J. Begich:  
-Yeah, a real bad day for everyone. You know, the thing about all of this too is this: we don't know when exactly that is, and certainly we're in the frame of time where it can occur, given the geologic record, full reversal. But we absolutely know there's a pole shift taking place at an accelerating rate, and there's no disputing it. The science proves it. The implications of that, you know, everyone wants to argue about. It's like arguing climate change: is it man or is it nature? Well, at this point, it's not as relevant as the fact that it's changing, and those changes are going to have profound implications for every living thing on the planet.
+Yeah, a real bad day for everyone. You know, the thing about all of this too is this: we don't know when exactly that is, and certainly we're in the frame of time where it can occur, given the geologic record, full reversal. But we absolutely know there's a pole shift taking place at an accelerating rate, and there's no disputing it. The science proves it. The implications of that, you know, everyone wants to argue about. It's like arguing climate change.
+
+[00:25:03] Art Bell:  
+Yes.
+
+[00:25:03] Nicholas J. Begich:  
+Is it man or is it nature? Well, at this point, it's not as relevant as the fact that it's changing, and those changes are going to have profound implications for every living thing on the planet.
 
 [00:25:14] Art Bell:  
 All right. Well, almost every living thing on the planet, human-wise, knows what happened this last year with hurricanes, Doctor. Now, I'm afraid I view that as just a warm-up. No pun intended, just a warm-up, and I think that in the next several years, we're going to see a lot worse than we saw, and it was terrifying.

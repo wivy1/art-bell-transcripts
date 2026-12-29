@@ -964,7 +964,13 @@ Well, if.
 All right. That's not against the rules.
 
 [00:50:25] Caller 18:  
-It's a good thing. All right. I see. I see in the upcoming year, a lot of joy in your life. Something's going to happen. I don't see what it is, but I do see a lot of joy in your face and a lot of contentment in your heart. And it's going. Whatever it is, is going to bring a lot of joy to your family.
+It's a good thing.
+
+[00:50:26] Art Bell:  
+All right.
+
+[00:50:26] Caller 18:  
+I see. I see in the upcoming year, a lot of joy in your life. Something's going to happen. I don't see what it is, but I do see a lot of joy in your face and a lot of contentment in your heart. And it's going. Whatever it is, is going to bring a lot of joy to your family.
 
 [00:50:41] Art Bell:  
 Well, that's certainly cool, and I appreciate the prediction.

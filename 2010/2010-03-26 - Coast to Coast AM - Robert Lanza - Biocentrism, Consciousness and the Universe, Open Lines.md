@@ -492,7 +492,13 @@ Okay. Yeah, I'm calling from Hawaii.
 Okay. Do me a favor and pick your phone up, rather than being on a speakerphone. Talk to us directly.
 
 [01:29:36] Caller 1:  
-Oh, okay. Yeah, I have to plug a mic in because I'm calling you from my computer. Is it any better?
+Oh, okay. Yeah, I have to plug a mic in because I'm calling you from my computer.
+
+[01:29:42] Art Bell:  
+Okay.
+
+[01:29:42] Caller 1:  
+Is this any better?
 
 [01:29:43] Art Bell:  
 Well, that's cool. It's a little better. Yeah.
@@ -1009,7 +1015,7 @@ Very quickly. We're- we're now- well-
 About 15 or 20 seconds, and
 
 [02:16:16] Art Bell:  
-Actually we don't even have 15 or 20 seconds. I'm sorry, I've got to go, but that's one of a million stories of the kind that we were really talking about things that are completely inexplicable, things that get put up on the shelf that they can't explain, so they don't try. They just put them away. We'll be right back.
+Actually we don't even have 15 or 20 seconds. I'm sorry, we have- I've got to go, but that's one of a million stories of the kind that we were really talking about things that are completely inexplicable, things that get put up on the shelf that they can't explain, so they don't try. They just put them away. We'll be right back.
 
 [02:16:36] Art Bell:  
 Don't forget, you can also go to the website `coasttocoastam.com`, and there you can send what's called a fast blast, and I receive it on the computer. Magic, all the way to the other side of the world, just like that. And I've received many, many fast blasts. So if you have a question, go ahead and fire away, and I'll see if I can get to it before the end of the program. All right, we're going to take a break, and back with unscreened open lines from the capital city of the Philippines, Manila. I'm Art Bell, and this is Coast to Coast AM, and I guarantee you, we own the night. There's no question about that. By the way, coming next week back to New York and the grand WOR that just has a signal that will not quit. So hopefully I'll be with you next week to sort of celebrate that fact. I'm Art Bell, and we'll be going right.

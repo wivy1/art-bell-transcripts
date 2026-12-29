@@ -972,7 +972,13 @@ I sure did.
 I guess they really can't take a joke, huh?
 
 [01:10:04] Caller 14 (Tim):  
-No, they sure can't. And if I can, Lyn Buchanan and his staff, the Remote Viewer. Yes. I want to thank them for contacting me about his presentation, he's going to be in Denver in July, and we're working on possibly getting together with Mr. Buchanan and also the people at Llewellyn Press and Publications up in St. Paul. Maynard Frees up there has been giving me lists and lists of speakers that are just absolutely very interested in coming.
+No, they sure can't. And if I can, Lyn Buchanan and his staff, the Remote Viewer.
+
+[01:10:09] Art Bell:  
+Yes.
+
+[01:10:09] Caller 14 (Tim):  
+I want to thank them for contacting me about his presentation, he's going to be in Denver in July, and we're working on possibly getting together with Mr. Buchanan and also the people at Llewellyn Press and Publications up in St. Paul. Maynard Frees up there has been giving me lists and lists of speakers that are just absolutely very interested in coming.
 
 [01:10:32] Art Bell:  
 Well, this is actually why I support what you're doing, Tim. As I've told you on the air before, I don't want Art Bell fan clubs to hold that. I don't need them. But you know, the way you're doing it is the right way. You're forming these clubs, and then you're having people come and talk to you about the things we talk about on the air. Now, to me, that makes sense, and I really like it. So I hope it continues to grow. All right. So the 800 number?
@@ -1074,7 +1080,13 @@ Like I say, normally I'm electronics buff and I build kinds of stuff, and I usua
 Well, pun intended, sir. Whatever gets you through the night.
 
 [01:14:29] Caller 16:  
-There you go. I wanted to ask you about something that I think was pretty. Oh, the flower deal. Yes. And not to divert from that, I went to see a band called the Jazz Passengers here about. All three months ago, right. This being a group that they're a jazz group from New York, and they make a long story short, they got Deborah Harry singing with them nowadays.
+There you go. I wanted to ask you about something that I think was pretty. Oh, the flower deal.
+
+[01:14:34] Art Bell:  
+Yes.
+
+[01:14:35] Caller 16:  
+And not to divert from that, I went to see a band called the Jazz Passengers here about. All three months ago, right. This being a group that they're a jazz group from New York, and they make a long story short, they got Deborah Harry singing with them nowadays.
 
 [01:14:51] Art Bell:  
 Really?
@@ -1275,7 +1287,13 @@ Yes, yes.
 On behalf of my father, who wants to know about Rod. If you have any information on Rod, he hasn't heard about it in quite a while.
 
 [01:24:21] Art Bell:  
-Jose Escamilla is the Rod guy, and we'll have him back on the air pretty soon. Is there any new information on Rods? Yeah. Yes, there is, and Jose has it. And I will have Jose Escamilla back on the air in due time, and there will be more on Rods.
+Jose Escamilla is the Rod guy, and we'll have him back on the air pretty soon. Is there any new information on Rods?
+
+[01:24:28] Caller 18:  
+Yeah.
+
+[01:24:29] Art Bell:  
+Yes, there is, and Jose has it. And I will have Jose Escamilla back on the air in due time, and there will be more on Rods.
 
 [01:24:38] Caller 18:  
 Okay. One more question.
@@ -2488,7 +2506,13 @@ Well, yeah.
 Cool. What's on your mind?
 
 [02:12:28] Caller 30:  
-I last time I called, I didn't really get the full aspect because I've only listened to the show twice. Yes. Kind of like a newcomer.
+I last time I called, I didn't really get the full aspect because I've only listened to the show twice.
+
+[02:12:32] Art Bell:  
+Yes.
+
+[02:12:33] Caller 30:  
+Kind of like a newcomer.
 
 [02:12:34] Art Bell:  
 It takes actually months to get full. Actually, there is no full aspect to this program because it's always different.

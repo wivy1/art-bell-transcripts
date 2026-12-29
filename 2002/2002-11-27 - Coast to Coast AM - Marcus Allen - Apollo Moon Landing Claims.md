@@ -689,7 +689,13 @@ And we do it in a spacesuit.
 Okay.
 
 [00:55:17] Marcus Allen:  
-Now, if you're going to have a spacesuit which is going to withstand an internal pressure of five pound per square inch, five pound per square inch is 750 pounds per square foot. That is a lot of weight, so a spacesuit has to be very strong. And we all think of spacesuits as being sort of rather like
+Now, if you're going to have a spacesuit which is going to withstand an internal pressure of five pound per square inch, five pound per square inch is 750 pounds per square foot.
+
+[00:55:29] Art Bell:  
+Mm-hmm.
+
+[00:55:30] Marcus Allen:  
+That is a lot of weight, so a spacesuit has to be very strong. And we all think of spacesuits as being sort of rather like
 
 [00:55:39] Art Bell:  
 Balloon-like,
@@ -767,7 +773,13 @@ On Earth, we survive very comfortably. Of course, if we go and lie in the sun fo
 Right.
 
 [00:59:49] Marcus Allen:  
-But if we're stupid enough to do it, we deserve all that we get. We also know that there are far more dangerous types of radiation; those which we can experience from a nuclear explosion, for instance, correct that will kill us. Above the Earth's surface are what's called the Van Allen radiation belts. These are named after Professor James Van Allen, who was the first scientist to identify them. This was done in the late 1950s, where he took the very simple expedient of strapping a Geiger counter onto Explorer 1, one of the very first satellites the USA launched, and sending it up. And he found that it didn't work.
+But if we're stupid enough to do it, we deserve all that we get. We also know that there are far more dangerous types of radiation; those which we can experience from a nuclear explosion, for instance, correct that will kill us. Above the Earth's surface are what's called the Van Allen radiation belts. These are named after Professor James Van Allen, who was the first scientist to identify them.
+
+[01:00:16] Art Bell:  
+Yes.
+
+[01:00:16] Marcus Allen:  
+This was done in the late 1950s, where he took the very simple expedient of strapping a Geiger counter onto Explorer 1, one of the very first satellites the USA launched, and sending it up. And he found that it didn't work.
 
 [01:00:34] Art Bell:  
 How far above or out from Earth or above is the Van Allen belt?
@@ -1298,7 +1310,13 @@ What will you need?
 Solar flares are unpredictable. They cannot be known about in advance. We know they exist because there was a very recent demonstration of the power of a solar flare in California a few days ago,
 
 [01:22:30] Art Bell:  
-I'm extremely well aware of what a solar flare can do, Marcus. Very well aware of what it can do. I'm a ham operator, you know, and I've followed solar flares for a long time. What happened? What happened in California?
+I'm extremely well aware of what a solar flare can do, Marcus. Very well aware of what it can do. I'm a ham operator, you know, and I've followed-
+
+[01:22:38] Marcus Allen:  
+Oh, right.
+
+[01:22:39] Art Bell:  
+Followed solar flares for a long time. What happened? What happened in California?
 
 [01:22:44] Marcus Allen:  
 There was a major spike. There was a major solar flare, which started to seriously affect the Earth's magnetic field, because it's the Earth's magnetic field which holds the Van Allen radiation belts in place.
@@ -2326,7 +2344,19 @@ It is a possibility. It is certainly true that they have had a disproportionate 
 Yes,
 
 [02:19:43] Marcus Allen:  
-A marriage is ending are a tragedy. Yes, taking excessive amounts of stimulants is a tragedy. And these are men who basically are the best of the best. They are. They were chosen from thousands. They were trained within an inch of their lives.
+Marriages ending are a tragedy.
+
+[02:19:46] Art Bell:  
+Yes.
+
+[02:19:47] Marcus Allen:  
+Taking excessive amounts of stimulants is a tragedy.
+
+[02:19:51] Art Bell:  
+Yeah.
+
+[02:19:52] Marcus Allen:  
+And these are men who basically are the best of the best. They are. They were chosen from thousands. They were trained within an inch of their lives.
 
 [02:20:02] Art Bell:  
 Psychologically profiled within an inch of their lives.

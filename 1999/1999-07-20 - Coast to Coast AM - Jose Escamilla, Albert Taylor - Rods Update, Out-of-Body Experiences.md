@@ -253,7 +253,13 @@ That's very true.
 And how many degrees of temperature difference would determine that? I wonder.
 
 [00:40:09] Albert Taylor:  
-Well, we have certain parameters that we as humans can exist within. Plants and some insects have parameters that are beyond what we can.
+Well, we have certain parameters that we as humans can exist within.
+
+[00:40:13] Art Bell:  
+Yes.
+
+[00:40:14] Albert Taylor:  
+Plants and some insects have parameters that are beyond what we can.
 
 [00:40:18] Art Bell:  
 Yes.
@@ -328,7 +334,13 @@ Well, one of those astronauts is Edgar Mitchell, Apollo 14, right? And I've inte
 Right.
 
 [00:48:13] Art Bell:  
-And there was something really, really strange that manifested during those interviews, and that was when Edgar was asked to comment about his emotions, feelings, and recollections when he was actually walking on the moon. He became suddenly very vague and sort of launched into a, you know, "Art, here's something I really haven't understood myself in all these years that my recollections of it all are kind of surrealistic," and that's always puzzled me a little bit.
+And there was something really, really strange that manifested during those interviews, and that was when Edgar was asked to comment about his emotions, feelings, and recollections when he was actually walking on the moon. He became suddenly very vague and sort of launched into a, you know, "Art, here's something I really haven't understood myself in all these years that my recollections of it all are kind of surrealistic."
+
+[00:48:47] Albert Taylor:  
+Mm-hmm.
+
+[00:48:48] Art Bell:  
+And that's always puzzled me a little bit.
 
 [00:48:52] Albert Taylor:  
 Right.
@@ -376,7 +388,13 @@ I'm open-minded about all of this.
 I can't say for sure what happened and what Neil and Michael Collins and Buzz and everybody else actually know that they haven't shared with the public. But I can tell you this: I was- I have had a secret clearance since I was 17 years old. I'm 43 now. I have worked on things that probably no one will even talk about, and if they do, you won't see it for another 20 to 30 years.
 
 [00:50:56] Art Bell:  
-Let me lay this on you. I've got a friend in Hawaii who is a television reporter, and though it's not for me, God bless TV. I have nothing against television except where I'm part of it. But he went and covered a speech, a discussion with Buzz Aldrin, and at the end of the presentation, Buzz Aldrin unveiled a big picture of a gray, a gray alien, you know, typical gray. And his final comment to the audience was, "They are out there." And there was this sort of nervous little chuckle that went through the audience, and nobody, because it was the end, nobody got to really ask him what he meant by that or whether it was supposed to be some kind of joke, or-
+Let me lay this on you. I've got a friend in Hawaii who is a television reporter.
+
+[00:51:02] Albert Taylor:  
+Mm-hmm.
+
+[00:51:04] Art Bell:  
+And though it's not for me, God bless TV. I have nothing against television except where I'm part of it. But he went and covered a speech, a discussion with Buzz Aldrin, and at the end of the presentation, Buzz Aldrin unveiled a big picture of a gray, a gray alien, you know, typical gray. And his final comment to the audience was, "They are out there." And there was this sort of nervous little chuckle that went through the audience, and nobody, because it was the end, nobody got to really ask him what he meant by that or whether it was supposed to be some kind of joke, or-
 
 [00:51:46] Albert Taylor:  
 Ah.
@@ -979,10 +997,28 @@ I cannot-
 I'm very curious about it.
 
 [01:33:00] Art Bell:  
-I have a question for you, which I really probably should be asking my wife, but I'll ask you, since you do research on the subject. I know that men have these dreams. Personally, I know, but do women, as frequently as men, have these type of dreams?
+I have a question for you, which I really probably should be asking my wife, but I'll ask you, since you do research on the subject.
+
+[01:33:08] Albert Taylor:  
+Uh-huh.
+
+[01:33:09] Art Bell:  
+I know that men have these dreams.
+
+[01:33:11] Albert Taylor:  
+Mm-hmm.
+
+[01:33:12] Art Bell:  
+Personally, I know, but do women, as frequently as men-
 
 [01:33:18] Albert Taylor:  
-Or are we saying dreams?
+Have these type of dreams, or-
+
+[01:33:19] Art Bell:  
+Yeah.
+
+[01:33:20] Albert Taylor:  
+Or are we saying dreams, or are we talking about out-of-body-
 
 [01:33:21] Art Bell:  
 I heard a scream in the other room. I don't know what that meant.
@@ -1804,7 +1840,7 @@ Fantastic. Fantastic.
 Now I've done that. But my God, that, Albert, that really brings a question to mind.
 
 [02:11:13] Albert Taylor:  
-And I've heard that exact same thing happening before too.
+Mm-hmm. And I've heard that exact same thing happening before too.
 
 [02:11:17] Art Bell:  
 In other words,
@@ -2479,7 +2515,13 @@ Right.
 You said the key word. I mean, you said the key phrase: a little nap. It's a little piece of time to sleep, and that's when it usually happens. When we sleep eight hours very heavily, we generally don't remember anything.
 
 [02:41:01] Art Bell:  
-Well, this is the only place you and I differ, as you well know. What about the 18-wheeler that suddenly veers off the road and there's a head-on collision? Now, maybe sometimes it's a little nap, and maybe sometimes it's a little more than a nap. And you know, while I know that you say that all of this is safe, I'm not utterly convinced, having talked to some people who have had bad experiences,
+Well, this is the only place you and I differ, as you well know.
+
+[02:41:05] Albert Taylor:  
+Mm-hmm.
+
+[02:41:07] Art Bell:  
+What about the 18-wheeler that suddenly veers off the road and there's a head-on collision? Now, maybe sometimes it's a little nap, and maybe sometimes it's a little more than a nap. And you know, while I know that you say that all of this is safe, I'm not utterly convinced, having talked to some people who have had bad experiences,
 
 [02:41:33] Albert Taylor:  
 Right.
@@ -2872,7 +2914,19 @@ All three of you are wrong. I'm the master of the New World Order.
 Okay, well then.
 
 [02:55:53] Caller 15:  
-Okay, I'm sorry. Anyway, Albert, I've been having the- I'm 41 years old. I've been having these experiences since I was just a little kid. But I've noticed lately, or whatever, that this plane doesn't seem to be the be-all and end-all that some people think it is. It's not like the pinnacle of spiritual experience. As a matter of fact, it seems that there's an emptiness about it. And I'm not trying to push an agenda. I have a question for Art, if I could. I'm not trying to push an agenda, or but when you are- become lucid, or when I become lucid to where I am in this plane, and if my thoughts or my mouth says Jesus Christ or something, that's not very well accepted on that plane. Am I missing something here, or as an experiment, have you ever mentioned his name on that plane and saw the reaction? Because it's really not that pleasant.
+Okay, I'm sorry. Anyway, Albert, I've been having the- I'm 41 years old.
+
+[02:55:58] Albert Taylor:  
+Uh-huh.
+
+[02:55:58] Caller 15:  
+I've been having these experiences since I was just a little kid.
+
+[02:56:02] Albert Taylor:  
+Uh-huh.
+
+[02:56:02] Caller 15:  
+But I've noticed lately, or whatever, that this plane doesn't seem to be the be-all and end-all that some people think it is. It's not like the pinnacle of spiritual experience. As a matter of fact, it seems that there's an emptiness about it. And I'm not trying to push an agenda. I have a question for Art, if I could. I'm not trying to push an agenda, or but when you are- become lucid, or when I become lucid to where I am in this plane, and if my thoughts or my mouth says Jesus Christ or something, that's not very well accepted on that plane. Am I missing something here, or as an experiment, have you ever mentioned his name on that plane and saw the reaction? Because it's really not that pleasant.
 
 [02:56:55] Albert Taylor:  
 Well, no, I haven't mentioned it, but having done a lot of reconnaissance missions, I call them.
@@ -3055,10 +3109,16 @@ Ah, oh yeah.
 If you can see the astral form, you can see ghosts and have other talents too.
 
 [03:00:45] Caller 16:  
-Well, she was definitely not looking for this. She found it.
+Well, she was definitely not looking for this.
+
+[03:00:47] Albert Taylor:  
+Mm-hmm.
+
+[03:00:48] Caller 16:  
+But she found it.
 
 [03:00:49] Albert Taylor:  
-That's generally how it happens, and most of us aren't looking for it. It kind of leaps up and surprises us.
+Right. That's generally how it happens, and most of us aren't looking for it. It kind of leaps up and surprises us.
 
 [03:00:55] Art Bell:  
 That would do it. I got to tell you folks, that would do it for me. If I thought I was having an OBE, and my wife said, "Oh my God," and screamed, "I see you in two places."

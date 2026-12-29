@@ -1482,13 +1482,25 @@ Okay, I've got another hard one for you now.
 Oh, goody!
 
 [01:33:52] Art Bell:  
-Yeah, I bet. Most of us on the planet lead fairly mundane lives. I mean, very few of us are President Nixon or-
+Yeah, I bet. Most of us on the planet lead fairly mundane lives.
+
+[01:34:00] Elaine Stevens:  
+Mm-hmm.
+
+[01:34:00] Art Bell:  
+I mean, very few of us are President Nixon or-
 
 [01:34:05] Elaine Stevens:  
 Thank God.
 
 [01:34:06] Art Bell:  
-Or President Clinton. Maybe we just learned about your politics. I didn't hear no God after that. Or, for that matter, any other.
+Or President Clinton.
+
+[01:34:07] Elaine Stevens:  
+Mm-hmm.
+
+[01:34:10] Art Bell:  
+Maybe we just learned about your politics. I didn't hear no God after that. Or, for that matter, any other.
 
 [01:34:15] Elaine Stevens:  
 I thought I better shut up.

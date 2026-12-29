@@ -407,7 +407,13 @@ Because they will keep hammering on the man mission question, that's the key thi
 Well, I can imagine the president would want to be the one to announce that.
 
 [00:22:38] Richard C. Hoagland:  
-You know, as Kennedy was the one to announce the moon thing. Let me give you a parallel. You remember a couple three years ago? It was actually '96 when NASA held the press conference to announce the rock, the Martian meteorite that contained the little wiggly worms and fossilized
+You know, as Kennedy was the one to announce the moon thing.
+
+[00:22:41] Art Bell:  
+Yeah.
+
+[00:22:41] Richard C. Hoagland:  
+Let me give you a parallel. You remember a couple three years ago? It was actually '96 when NASA held the press conference to announce the rock, the Martian meteorite that contained the little wiggly worms and fossilized
 
 [00:22:54] Art Bell:  
 Forms. Yes, yes.
@@ -1036,7 +1042,13 @@ Well, they've got several hundred square miles of area around Chernobyl that peo
 How long, how long is it going to remain a dead zone?
 
 [00:51:34] Harvey Wasserman:  
-Well, hundreds of years until people forget. You know, somehow we'll lose track of it, and people will wander back in. But the reality is that it's too dangerous, too hot for people to live in. The water, the soil, the plant life. You know, they had a fire there a couple of years ago in '96, 10 years after the accident. Yes. The fire burned lots of you know scrub and trees that had come back and sent lots more radiation into the atmosphere because they had that stuff had been taken up by the plants. And you know, how long was it before people go back into Hiroshima and Nagasaki? The bombs there did not hit the ground, by the way.
+Well, hundreds of years until people forget. You know, somehow we'll lose track of it, and people will wander back in. But the reality is that it's too dangerous, too hot for people to live in. The water, the soil, the plant life. You know, they had a fire there a couple of years ago in '96, 10 years after the accident.
+
+[00:51:54] Art Bell:  
+Yes.
+
+[00:51:54] Harvey Wasserman:  
+The fire burned lots of you know scrub and trees that had come back and sent lots more radiation into the atmosphere because they had that stuff had been taken up by the plants. And you know, how long was it before people go back into Hiroshima and Nagasaki? The bombs there did not hit the ground, by the way.
 
 [00:52:13] Art Bell:  
 Oh right, airburst. I know. So then, so then, if you look at what could potentially happen between India and Pakistan on a scale of looking at Nagasaki, Hiroshima, and or Chernobyl, where is this on the scale?
@@ -1405,7 +1417,19 @@ It might, but what it could also do, unfortunately, is hit the control room or t
 How much power? If we were to shut down all of the nuclear power plants operating within the within U.S. borders tomorrow, how much? What percentage of our power nationwide would suddenly not be there?
 
 [01:18:21] Harvey Wasserman:  
-We lose about 18% of our electricity. 18%. About 8% of our energy. Wow. In other words, electricity is not all our energy, but we have a cushion. There are only three areas of the country that will be potentially seriously impacted.
+We lose about 18% of our electricity.
+
+[01:18:23] Art Bell:  
+18%.
+
+[01:18:24] Harvey Wasserman:  
+About 8% of our energy.
+
+[01:18:27] Art Bell:  
+Wow.
+
+[01:18:27] Harvey Wasserman:  
+In other words, electricity is not all our energy, but we have a cushion. There are only three areas of the country that will be potentially seriously impacted.
 
 [01:18:36] Art Bell:  
 And those would be
@@ -2775,10 +2799,16 @@ It was fun.
 It was fun. So we had a great group of people, and I was lucky enough. They held there was overflow in the jail, so I was held in the exercise room outdoors. It was cold at night, but in the daytime it was fine.
 
 [02:40:51] Art Bell:  
-In other words, there were so many of you. That's right. Got how how many were arrested with
+In other words, there were so many of you that-
+
+[02:40:54] Harvey Wasserman:  
+That's right.
+
+[02:40:54] Art Bell:  
+Got- how how many were arrested with you?
 
 [02:40:56] Harvey Wasserman:  
-You? A couple hundred, I think, and that was at the kind of the end. You know, there were over 3,000 people arrested at the Diablo Canyon, which, by the way, is only two and a half miles from a major earthquake fault. We may not need terrorists to cause a disaster, though. But at any rate, Art, you know, as we say, you will soon be having advertisements for the booming solar power industry. It's a trillion dollar industry.
+A couple hundred, I think, and that was at the kind of the end. You know, there were over 3,000 people arrested at the Diablo Canyon, which, by the way, is only two and a half miles from a major earthquake fault. We may not need terrorists to cause a disaster, though. But at any rate, Art, you know, as we say, you will soon be having advertisements for the booming solar power industry. It's a trillion dollar industry.
 
 [02:41:19] Art Bell:  
 I would really, I would really like that, Harvey.

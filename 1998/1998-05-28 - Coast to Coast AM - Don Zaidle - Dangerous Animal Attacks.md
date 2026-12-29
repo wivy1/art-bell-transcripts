@@ -167,7 +167,13 @@ A cougar kills the basic way in which a cougar kills most of its prey is by crus
 Great.
 
 [00:14:56] Don Zaidle:  
-And if you're lucky and you've got a lion that's big enough and he's been around long enough that he knows what he's doing. Chances are, you may get a quick, merciful, relatively painless death out of the deal. If, on the other hand, if he's having a bad day, if you happen to flinch at just the wrong moment as he's leaping on you from the back, and cougars always attack from behind, by the way,
+And if you're lucky and you've got a lion that's big enough and he's been around long enough that he knows what he's doing. Chances are, you may get a quick, merciful, relatively painless death out of the deal.
+
+[00:15:06] Art Bell:  
+Uh-huh.
+
+[00:15:07] Don Zaidle:  
+If, on the other hand, if he's having a bad day, if you happen to flinch at just the wrong moment as he's leaping on you from the back, and cougars always attack from behind, by the way,
 
 [00:15:16] Art Bell:  
 Great.
@@ -1227,22 +1233,43 @@ Nashville wolf hybrids. Yeah, it's really an interesting topic. Go ahead.
 Well, from what I understand, all I don't know where I read it, but I've heard it several places. That you know, basically, all house pet dogs are direct descendants from wolves. And you know, I'm sure that there's some genetic variation in behavior and stuff. But I've heard of people having wolf hybrids as pets, and some of them, you know, acting virtually like a regular house pet, and others I've heard of getting extremely aggressive. I was just going to ask Don if he, what he knew about wolf hybrids, and you know, if there's any myths or.
 
 [01:15:40] Don Zaidle:  
-I know. I wish I didn't know as much about wolf hybrids as I do because one of the things I know is how easily they can take your arm off. Because I very nearly lost mine to a wolf hybrid. Well, wolf hybrids are, in my experience with them, one of the most adaptable predators I've ever had an experience with. Adaptable.
+I know. I wish I didn't know as much about wolf hybrids as I do because one of the things I know is how easily they can take your arm off. Because I very nearly lost mine to a wolf hybrid.
 
-[01:16:03] Caller 3:  
-Very human.
+[01:15:52] Caller 3:  
+Wow.
+
+[01:15:53] Don Zaidle:  
+Wolf hybrids are, in my experience with them, one of the most adaptable predators I've ever had an experience with.
+
+[01:16:02] Art Bell:  
+Adaptable?
+
+[01:16:02] Caller 3:  
+Because they're not afraid of humans.
 
 [01:16:03] Art Bell:  
 What do you mean adaptable?
 
 [01:16:05] Don Zaidle:  
-Adaptable in the sense that they can quickly adapt their behavior to different and changing circumstances. Very quickly, very effectively, adapt their behavior. People might want to characterize it as intellect or learning ability or whatever, but you know we professionals don't like to use those terms. At any rate, the point is they are very adaptable animals. They are also the most unpredictable. Very unpredictable. They have a very, very high propensity to act what is actually normal for them, and that is to be predators. And what that means in many cases is usurping the pack leadership position from their owners by killing them, by preying on the neighbors' children, etc., so on and so forth.
+Adaptable in the sense that they can quickly adapt their behavior to different and changing circumstances. Very quickly, very effectively, adapt their behavior. People might want to characterize it as intellect or learning ability or whatever, but you know we professionals don't like to use those terms. At any rate, the point is they are very adaptable animals. They are also the most unpredictable.
+
+[01:16:37] Caller 3:  
+Mm-hmm.
+
+[01:16:38] Don Zaidle:  
+Very unpredictable. They have a very, very high propensity to act what is actually normal for them, and that is to be predators. And what that means in many cases is usurping the pack leadership position from their owners by killing them, by preying on the neighbors' children, etc., so on and so forth.
 
 [01:17:03] Caller 3:  
 So they're trying to be top dog all the time.
 
 [01:17:05] Don Zaidle:  
-Well, yeah, then that's I mean that is just that is normal natural pack predator behavior. You know, everybody wants to be the leader. You know, and the only reason that they are not the leader is because some stronger animal dominates them in the pack hierarchy in the wild. Of course, that's going to be the you know the alpha male. He's the biggest, the baddest, the strongest, or whatever he is capable of keeping that leadership position. In the case of a domesticated animal or an attempted domesticated animal, the pack leader is you. And so, when he decides to make a bid for the pack leadership position,
+Well, yeah, then that's I mean that is just that is normal natural pack predator behavior. You know, everybody wants to be the leader. You know, and the only reason that they are not the leader is because some stronger animal dominates them
+
+[01:17:21] Caller 3:  
+Mm-hmm.
+
+[01:17:22] Don Zaidle:  
+in the pack hierarchy in the wild. Of course, that's going to be the you know the alpha male. He's the biggest, the baddest, the strongest, or whatever he is capable of keeping that leadership position. In the case of a domesticated animal or an attempted domesticated animal, the pack leader is you. And so, when he decides to make a bid for the pack leadership position,
 
 [01:17:44] Art Bell:  
 You're in the way.
@@ -1266,7 +1293,13 @@ We got into a fight, but when I tell you that I got into a fight with this cat, 
 Yep.
 
 [01:18:28] Art Bell:  
-And I ended up giving Yaesu a boot in the can, finally, and booted him out the door. And this was an inside cat normally, and this cat went away for like several hours. And when he came back, he was all of a sudden himself again, and it was like he was sorry about what he did. He was cuddling up to me. He was purring. He was back to Mister. I love you. I love you. I'm sorry for what I did. It was almost like that. Now, it may have been some kind of challenge.
+And I ended up giving Yaesu a boot in the can, finally, and booted him out the door. And this was an inside cat normally,
+
+[01:18:34] Don Zaidle:  
+Mm-hmm.
+
+[01:18:35] Art Bell:  
+and this cat went away for like several hours. And when he came back, he was all of a sudden himself again, and it was like he was sorry about what he did. He was cuddling up to me. He was purring. He was back to Mister. I love you. I love you. I'm sorry for what I did. It was almost like that. Now, it may have been some kind of challenge.
 
 [01:18:55] Don Zaidle:  
 Well, with cats, it's not going to be a pack leadership type of move there. Cats ordinarily are solitary. You know, in the in a natural environment, they're going to be solitary. They do, however, have territories which they are highly defensive of, and so it may be that your cat's instinct to possess and protect a territory was elicited by the roughhouse playing.
@@ -1634,7 +1667,13 @@ How's your back, Art?
 Well, it's all right.
 
 [01:48:48] Caller 7:  
-Okay. Hey, we're picking you up here on Oklahoma City's Talk Radio, 930 AM, WKY.
+Okay.
+
+[01:48:49] Art Bell:  
+At the moment.
+
+[01:48:49] Caller 7:  
+Hey, we're picking you up here on Oklahoma City's Talk Radio, 930 AM, WKY.
 
 [01:48:54] Art Bell:  
 Now that is the way you do a promo, yes, sir.
@@ -2191,11 +2230,17 @@ When we do them, because we have the ability to rationalize and to reason, not a
 [02:26:03] Art Bell:  
 A lot of mothers, unless they're held back, will rush into a flaming house to save their child.
 
-[02:26:10] Don Zaidle:  
-Certainly, instinctually.
+[02:26:09] Don Zaidle:  
+Mm-hmm. Certainly.
 
-[02:26:12] Art Bell:  
-You agree that's instinct in many cases.
+[02:26:11] Art Bell:  
+Instinctually.
+
+[02:26:12] Don Zaidle:  
+Mm-hmm.
+
+[02:26:13] Art Bell:  
+You agree that's instinct in many cases?
 
 [02:26:16] Don Zaidle:  
 I think that in many cases it is instinctive, yes. But in other cases, I think it's a case of a conscious decision and a willingness to sacrifice self, knowing not you know not knowing that it's possible, but knowing absolutely that their own life or limb will be lost in the endeavor. They still make a conscious decision to do it.

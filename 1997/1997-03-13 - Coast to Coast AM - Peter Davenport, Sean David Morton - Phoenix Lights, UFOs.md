@@ -700,10 +700,16 @@ Sean, what could break a diamond tip drill?
 Something harder than a diamond tip drill, obviously. Probably carbonite. I don't think it could be granite or any red granite that we know of. It would have to be some kind of material that would be.
 
 [01:00:35] Art Bell:  
-What do we know about the geology of that area? Should that kind of material be present there? No,
+What do we know about the geology of that area? Should that kind of material be present there?
 
 [01:00:40] Sean David Morton:  
-It's all primarily limestone. Exactly. And as a matter of fact, they were sort of shocked when they found that the dead areas underneath the Sphinx might in fact be made out of a red granite substance. These you know these stone boxes that they that they found the one that's sort of back towards the back of the Sphinx it's sounding as though it's a very, very hard red granite. Of course red granite has to be shipped in from Aswan, but it's what the whole interior of the King's Chamber inside Giza is made up of the red granite. I my prediction on this is that there Zahi Hawass and the various Egyptian officials the one biggest problem has been that I don't think anybody has gone about this right. We have the ARE the Edgar Cayce Institute has for many years wanted to prove the Edgar Cayce predictions about the lost library of Atlantis in the Hall of Records. Yes. Zahi Hawass has said that this is just American hallucinations.
+No, it's all primarily limestone, you know.
+
+[01:00:42] Art Bell:  
+Exactly.
+
+[01:00:43] Sean David Morton:  
+And as a matter of fact, they were sort of shocked when they found that the dead areas underneath the Sphinx might in fact be made out of a red granite substance. These you know these stone boxes that they that they found the one that's sort of back towards the back of the Sphinx it's sounding as though it's a very, very hard red granite. Of course red granite has to be shipped in from Aswan, but it's what the whole interior of the King's Chamber inside Giza is made up of the red granite. I my prediction on this is that there Zahi Hawass and the various Egyptian officials the one biggest problem has been that I don't think anybody has gone about this right. We have the ARE the Edgar Cayce Institute has for many years wanted to prove the Edgar Cayce predictions about the lost library of Atlantis in the Hall of Records. Yes. Zahi Hawass has said that this is just American hallucinations.
 
 [01:01:40] Art Bell:  
 Well, Zahi, let me stop you there. He says a lot of things. Yes. Now, I know that you've got to maintain some sort of relationship, so you probably have to be careful of what you're saying. And if you do tell me that, so I know. Okay. Your what? What is your impression of Zahi Hawass, the man?
@@ -1102,7 +1108,13 @@ I just I did a big piece on it actually in the newsletter just this month about 
 That's right.
 
 [01:53:12] Sean David Morton:  
-The one that was the 8.4 that was actually ringing bells in Toronto that went all the way up that crack and then went all the way up the center part of the United States. I think that is going to be where the biggest catastrophe in the U.S. is going to be, is the fracturing of that fault. And at that point, with the climate changing, you're going to actually see areas like Alaska and Canada are going to start to get warmer, whereas areas like Michigan and the central part of the United States are already starting to suffer Siberian-style winters. True. But very, very severe winters and then very, very hot summers at the same time, which of course is that's hitting us right in the breadbasket, so to speak, because that's where all the food is grown.
+The one that was the 8.4 that was actually ringing bells in Toronto that went all the way up that crack and then went all the way up the center part of the United States. I think that is going to be where the biggest catastrophe in the U.S. is going to be, is the fracturing of that fault. And at that point, with the climate changing, you're going to actually see areas like Alaska and Canada are going to start to get warmer, whereas areas like Michigan and the central part of the United States are already starting to suffer Siberian-style winters.
+
+[01:53:41] Art Bell:  
+True.
+
+[01:53:42] Sean David Morton:  
+But very, very severe winters and then very, very hot summers at the same time, which of course is that's hitting us right in the breadbasket, so to speak, because that's where all the food is grown.
 
 [01:53:51] Art Bell:  
 All right, I got a fax that I'm not going to reference what has been said by other guests on this program. I'm just going to read it. The email actually says babies are dying. Art today's press enterprise had the following article. This morning, a mysterious disease has killed two babies, left three more seriously ill at an orphanage in Brazil, according to doctors. A three-month-old died Saturday, an eleven-month-old Sunday, according to the head of pediatrics at Lagoa. That's L A G O A Hospital. The disease, which broke out two weeks ago at an orphanage, attacks babies' intestines and is caused, quote, by an unknown bacteria. I'll go ahead and say it. I said I wouldn't, but I will. Ed Dames, remote viewer Ed Dames, predicted babies would begin to die. The person who sent me this email says, "Art, I don't like it when Dames' predictions appear to come true." Do you see anything like this? A lot of disease. Sean,

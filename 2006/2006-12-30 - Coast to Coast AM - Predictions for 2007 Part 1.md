@@ -421,7 +421,7 @@ With Bush coming out of office, the timeline that they want to start setting up 
 All right. Prediction number eleven is now officially recorded. The government gets or announces that they have got Osama. My feeling would be that if we got Osama, believe me, they'd be screaming it from the rooftops. There we are. All right, let's go to. I'll try and go down the line so I don't leave anybody out here. Another wild card line. This would be Linda in our to the north Canada.
 
 [00:46:05] Caller 12 (Linda):  
-Am I 12?
+Am I 12, Art?
 
 [00:46:07] Art Bell:  
 You will be number twelve. Yes.
@@ -1467,19 +1467,25 @@ Okay, I'll listen.
 But if they did that, we would turn them to ash with the help of the Russians.
 
 [01:52:53] Caller 33 (Ron):  
-Well, I believe it's going to happen. That's all you asked for predictions, and I'm no, I'm recording this for many, many years, and I just believe that 07 is the year that that's going to happen. And very well, Sadr disappears from Iraq, reappears in Iran. Well, he disappears from Iraq. He'll be in Iran, and then he reappears in France with his whole militia. All this, I believe, begins to happen.
+Well, I believe it's going to happen. That's all you asked for predictions, and I'm no, I'm recording this for many, many years, and I just believe that 07 is the year that that's going to happen. And very well, Sadr disappears from Iraq, reappears in Iran. Well, he disappears from Iraq. He'll be in Iran, and then he reappears in France with his whole militia. All this, I believe, begins to happen in '07.
+
+[01:53:17] Art Bell:  
+Ron, I'm going to make a deal-
 
 [01:53:19] Art Bell:  
-Ron,
-
-[01:53:20] Art Bell:  
-Ron,
+Ron? Ron?
 
 [01:53:20] Caller 33 (Ron):  
-Yeah,
+Yeah?
 
 [01:53:20] Art Bell:  
-I'm going to make a deal with you. You hit this prediction, and I will have you on for a whole show.
+I'm going to make a deal with you.
+
+[01:53:22] Caller 33 (Ron):  
+Sure.
+
+[01:53:22] Art Bell:  
+You hit this prediction, and I will have you on for a whole show.
 
 [01:53:26] Caller 33 (Ron):  
 I hope I'm wrong.
@@ -1566,7 +1572,13 @@ And to your wife.
 Thank you.
 
 [01:59:12] Caller 35 (Chris):  
-My prediction: United States will get the Panama Canal back from China. Not it'll be on kind terms. Nothing bad.
+My prediction: United States will get the Panama Canal back from China.
+
+[01:59:19] Art Bell:  
+Hmm.
+
+[01:59:22] Caller 35 (Chris):  
+Not- it'll be on kind terms. Nothing bad.
 
 [01:59:27] Art Bell:  
 Well, if I understand it correctly, I think Panama actually owns the canal, but China sort of runs it under contract or something.

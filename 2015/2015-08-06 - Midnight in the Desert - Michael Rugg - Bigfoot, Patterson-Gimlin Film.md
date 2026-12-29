@@ -2345,7 +2345,13 @@ Okay. So what happened was I went there one night and there were several of us t
 I wouldn't miss it for the world, man. Go ahead.
 
 [02:34:16] Caller 20 (Danny):  
-Okay. Now if you I may wake up my wife doing this. So if you hear what sounds like a baseball bat, I'm not responsible.
+Okay. Now if you- I may wake up my wife doing this. So if you hear what sounds like a baseball bat making contact with a skull,
+
+[02:34:22] Art Bell:  
+I'm not responsible.
+
+[02:34:23] Caller 20 (Danny):  
+It's just me.
 
 [02:34:23] Art Bell:  
 Yeah, I'm not responsible for what happens to you. Go.

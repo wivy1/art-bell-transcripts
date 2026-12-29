@@ -1471,7 +1471,13 @@ You don't know what happiness is until you get married, and then it's too late. 
 Well, so you're sort of a little down on the 900 people.
 
 [01:41:57] Joseph DeLouise:  
-I'm not really down on it. I feel like people need it. They wake up in the middle of the night, listening to this, and we call that this guy's hypnosis, you know. So they get up and they call up and hey, I got a problem. The first 5 minutes is free. Well, they give you the first 5 minutes, and then the rest you got to pay, you know. Because I had my son do that once, and he ran up a bill. He says, Dad, this is great. Really? He didn't tell me about it until they turned off his phone.
+I'm not really down on it. I feel like people need it. They wake up in the middle of the night, listening to this, and we call that this guy's hypnosis, you know. So they get up and they call up and hey, I got a problem. The first 5 minutes is free. Well, they give you the first 5 minutes, and then the rest you got to pay, you know. Because I had my son do that once, and he ran up a bill. He says, Dad, this is great.
+
+[01:42:25] Art Bell:  
+Really?
+
+[01:42:25] Joseph DeLouise:  
+He didn't tell me about it until they turned off his phone.
 
 [01:42:32] Art Bell:  
 So you never did that though.
@@ -1864,7 +1870,7 @@ I was wondering if you'd been blacklisted. No, huh?
 No, not yet, and I'll never be blacklisted because I don't gamble that much. I have a little fun. 15, 20, 25 minutes, a half hour at most. As soon as the dice gets cold, forget it. Goodbye.
 
 [02:00:02] Art Bell:  
-What about lotteries? Now there's some.
+What about lotteries? Now there's a- there's something where you-
 
 [02:00:05] Joseph DeLouise:  
 Oh, let me just say one thing about. Was it about was six seven months ago? I did a radio show, and the man asked me. You know, the announcer said, "Joseph, do you have any lottery numbers?" I said, "Sure," and I gave three numbers. That evening it came in. I had hundreds of calls of people calling me up wanted lottery numbers. So all day long I'm giving lottery numbers.

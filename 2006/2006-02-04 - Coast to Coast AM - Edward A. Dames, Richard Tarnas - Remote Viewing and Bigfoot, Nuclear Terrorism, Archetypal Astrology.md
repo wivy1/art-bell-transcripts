@@ -923,10 +923,10 @@ And he also not only treated them as, you know, worthy of being listened to, but
 Learning from. In other words, put it another way, Richard, he bought it.
 
 [01:07:37] Richard Tarnas:  
-That's right.
+That's right. Yeah.
 
 [01:07:38] Art Bell:  
-Yeah. You believe he bought it, right?
+You believe he bought it, right?
 
 [01:07:40] Richard Tarnas:  
 I do. Yes.
@@ -1718,7 +1718,13 @@ Okay, you're almost going to get electrocuted, but yeah, go ahead and answer it 
 I don't put a lot of credence in that. No.
 
 [02:12:06] Art Bell:  
-All right. Well, I almost pushed the button too.
+All right.
+
+[02:12:07] Richard Tarnas:  
+It-
+
+[02:12:07] Art Bell:  
+Well, I almost pushed the button too.
 
 [02:12:09] Richard Tarnas:  
 If I could compare it to, or let's see, that's like modern medicine's relationship to a snake oil salesman is the relationship of true astrology to your average sun sign horoscope column in a newspaper.
@@ -1769,19 +1775,19 @@ Oh, thank you. I was fortunate enough 12 years ago to analyze 4.2 million birth 
 Really? Wow.
 
 [02:13:54] Caller 6:  
-Yeah, I was on a voter fraud analysis, but - and -
+Yeah, I was on a voter fraud analysis, but -
 
 [02:13:57] Art Bell:  
-Anyway, you came up with?
+And, and anyway, you came up with?
 
 [02:13:59] Caller 6:  
 With a tremendous correlation between a lack of divorces and domestic violence. And I'm going to throw out some astrology terms. You can explain them. There's just three. When the woman's moon sign was either conjunct or trine with the husband's sun sign, there was very little domestic violence or divorce. And the same with the husband; it's very important in a relationship. You wonder why so many celebrities and your relationships don't work out because you can be sleeping with literally a toxic vibration. But it's more important to have the woman's moon sign compatible with the husband's sun sign, and vice versa, than it is to have their sun signs compatible. And that's and you have 144, 12 sun signs, 12 moon signs times 144 arch personality types. You're only going to get along with 36 of them.
 
 [02:14:54] Art Bell:  
-All of that was just on the tip of my tongue. Thank you very much. That's a -
+All of that was just on the tip of my tongue. Thank you very much.
 
 [02:15:00] Richard Tarnas:  
-That's a pretty massive study. It would be nice to see it printed up.
+That's a - that's a pretty massive study. It would be nice to see it printed up.
 
 [02:15:06] Art Bell:  
 I bet you would. Do you collect that kind of thing? I mean, those underpinning studies that at least move you in the right direction.

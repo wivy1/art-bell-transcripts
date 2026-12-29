@@ -1330,19 +1330,13 @@ Yep.
 Eight hundred pound gorillas.
 
 [01:16:00] Art Bell:  
-All right. They certainly are.
+All right. They certainly are. And-
 
 [01:16:03] Beverly Jaegers:  
-They're going to love that.
-
-[01:16:07] Art Bell:  
-I know.
-
-[01:16:08] Beverly Jaegers:  
-These are serious people doing serious work.
+They're going to love that, I know. These are serious people doing serious work.
 
 [01:16:10] Art Bell:  
-Huh.
+Uh-huh.
 
 [01:16:11] Beverly Jaegers:  
 Which is what we're doing, but you see, first time they didn't know where I was coming from, and because what I learned was older, it came from the original Soviet source.

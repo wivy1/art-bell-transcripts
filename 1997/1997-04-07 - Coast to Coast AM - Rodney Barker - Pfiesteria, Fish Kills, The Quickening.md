@@ -461,7 +461,13 @@ All right. You have discovered, or that's not right.
 Yeah.
 
 [00:42:04] Art Bell:  
-You have written a story about a botanist who has discovered a new organism in North Carolina. Now you just heard what I read about in Africa. Does that sound the same?
+You have written a story about a botanist who has discovered a new organism in North Carolina. Now you just heard what I read about in Africa.
+
+[00:42:13] Rodney Barker:  
+Mm-hmm.
+
+[00:42:14] Art Bell:  
+Does that sound the same?
 
 [00:42:16] Rodney Barker:  
 It sounds very similar. In fact, before they discovered what this organism was that was causing marine animals to behave so strangely, they were having what they called crab walks in North Carolina waters, where crabs were climbing out of the water, trying to climb pilings and posts, and going on shore to get out of the water, like there was something harmful in there, and they just didn't know what it was.
@@ -539,7 +545,13 @@ It can it can live in freshwater.
 Yeah, it can live in it, but it seems to like the best a mixture of the salt and the fresh.
 
 [00:46:37] Art Bell:  
-All right. Now, the thinking is, the theory, ladies and gentlemen, is that this horrible thing has been waiting like a time bomb for millions of years in the water at the bottom. Yeah, yeah, in sediment. In sediment, and that all of the pollution that we've been putting into our waters, particularly in North Carolina, has caused this thing to suddenly come alive. Right. Is is that a?
+All right. Now, the thinking is, the theory, ladies and gentlemen, is that this horrible thing has been waiting like a time bomb for millions of years in the water at the, at the bottom? Is that, is that correct?
+
+[00:46:53] Rodney Barker:  
+Yeah, yeah, in sediment.
+
+[00:46:54] Art Bell:  
+In sediment, and that all of the pollution that we've been putting into our waters, particularly in North Carolina, has caused this thing to suddenly come alive. Right. Is is that a?
 
 [00:47:10] Rodney Barker:  
 No. Yeah. Altered environmental conditions have allowed it to emerge in numbers and with a ferocity that was unknown before.

@@ -286,9 +286,13 @@ So I would sit on the edge of my bed, and in those days we didn't have electric 
 Right.
 
 [00:22:05] Brad Steiger:  
-Being pulled over under the window. Now I'm wondering why our massive collie dog isn't just raising all kinds of Cain because a stranger. And remember, now I live in the country. I lived way out in the country. It's not like you live in town and you hear the neighbors next door. There are no neighbors next door. So when you hear someone at night, you know. Not good. No.
+Being pulled over under the window. Now I'm wondering why our massive collie dog isn't just raising all kinds of Cain because a stranger. And remember, now I live in the country. I lived way out in the country. It's not like you live in town and you hear the neighbors next door. There are no neighbors next door. So when you hear someone at night, you know.
 
-So I hear the tub being drawn over, and then I see this smallish man. What I first thought was a kind of a helmet on, a very large helmet, and then I saw that that was his head. I mean, he had a very large head, and he was standing, looking at my parents in the kitchen through the kitchen window. And then it's one of those things we've all done it, you know, stared at the back of somebody's head, and they finally turn around.
+[00:22:25] Art Bell:  
+Not good.
+
+[00:22:26] Brad Steiger:  
+No. So I hear the tub being drawn over, and then I see this smallish man. What I first thought was a kind of a helmet on, a very large helmet, and then I saw that that was his head. I mean, he had a very large head, and he was standing, looking at my parents in the kitchen through the kitchen window. And then it's one of those things we've all done it, you know, stared at the back of somebody's head, and they finally turn around.
 
 [00:22:54] Art Bell:  
 Sure.
@@ -578,7 +582,13 @@ Yes.
 [00:41:39] Brad Steiger:  
 And the basement, you know, the floor was unlevel, so it had to move uphill, and then it had to part of the cement kind of stopped it. So it normally, even if it did blow in the wind, it would be stopped by this little raising part segment of the floor. But this would move itself and try to close and lock me in to the room.
 
-Now I had a friend of mine, a husky former Green Beret, whose buddy always goes with me. Used to go in these cases. There are some other good-sized men there. So I said, hold the door open. You know, don't let it close because we're trying to pick up impressions here. Sure. When I finally, then when we finished, I said, okay, the darn door wants to be locked or closed. Close it and lock it. Well, that was the wrong thing to say, and I said it with a little too much of an attitude.
+Now I had a friend of mine, a husky former Green Beret, whose buddy always goes with me. Used to go in these cases. There are some other good-sized men there. So I said, hold the door open. You know, don't let it close because we're trying to pick up impressions here.
+
+[00:42:16] Art Bell:  
+Sure.
+
+[00:42:17] Brad Steiger:  
+When I finally, then when we finished, I said, okay, the darn door wants to be locked or closed. Close it and lock it. Well, that was the wrong thing to say, and I said it with a little too much of an attitude.
 
 [00:42:29] Art Bell:  
 I see.
@@ -630,7 +640,19 @@ Ah, so you had insulted this entity.
 [00:45:12] Brad Steiger:  
 Yes, I had. Yes, I had, and I have learned to be circumspect since I was young. Then I was much younger then. Well, then the explorations of different houses, different areas. Again, you were talking. You know how to. We said. I said I don't try to convince people anymore.
 
-There was this one, the house again. Originally, the police asked us to investigate at the time, because so many phenomena. This was a marvelous home, beautiful home in which a former local politician had lived, and when he passed away, his two maiden daughters lived there until their death. But several people had seen every night from the field in which the old stables had been, Papa would materialize, walk across the lawn and into the house, and then you could hear the daughters talking to Papa. I mean, he would come back each night to them who now were getting up in years themselves. I suppose to them they simply went back in time, and it was Papa coming in from checking the horses and having a normal evening with them. So we investigated. The caretaker was very cooperative. The police officer who had put me onto the case, you know, was a good friend. He'd taken crop circle pictures for me. He'd taken from. He was the eye in the sky. Sure. The traffic airplane cop.
+There was this one, the house again. Originally, the police asked us to investigate at the time, because so many phenomena. This was a marvelous home, beautiful home in which a former local politician had lived, and when he passed away, his two maiden daughters lived there until their death. But several people had seen every night from the field in which the old stables had been, Papa would materialize, walk across the lawn and into the house, and then you could hear the daughters talking to Papa. I mean, he would come back each night to them who now were getting up in years themselves. I suppose to them they simply went back in time, and it was Papa coming in from checking the horses and having a normal evening with them. So we investigated. The caretaker was very cooperative. The police officer who had put me onto the case, you know, was a good friend. He'd taken crop circle pictures for me. He'd taken
+
+[00:46:38] Art Bell:  
+Mm-hmm.
+
+[00:46:38] Brad Steiger:  
+from - he was the eye in the sky.
+
+[00:46:40] Art Bell:  
+Sure.
+
+[00:46:40] Brad Steiger:  
+You know, the traffic airplane cop.
 
 [00:46:43] Art Bell:  
 Yes, of course.
@@ -826,7 +848,13 @@ Oh, that's so hard. And to be frank, I can't do it the way I used to. And I I do
 It's gruesome, isn't it?
 
 [01:01:26] Brad Steiger:  
-Well, not to say that we won't do it again, Art. But you know, we were gone two three weeks out of the month. We love people. We love people, and we love the seminar and lecture situation. But we really thought we kind of have to retreat. We kind of have to really focus on some of the books that we think are important to get out and really work our ministry that way. We still do work individually when the occasion arises. But I can't go to as many houses haunted houses as I used to. Though I mean, even if I'm sitting in the dental chair, someone will come in. Sure. I have this incredible thing happening in my house. You have to help me, and, you know, I - we will always be and always always want to be suckers for humanity. I mean, we love people. We want to work with people as much as we can. But I'll just be frank. You know, I've had to limit it in recent years with other demands on our time.
+Well, not to say that we won't do it again, Art. But you know, we were gone two three weeks out of the month. We love people. We love people, and we love the seminar and lecture situation. But we really thought we kind of have to retreat. We kind of have to really focus on some of the books that we think are important to get out and really work our ministry that way. We still do work individually when the occasion arises. But I can't go to as many houses haunted houses as I used to. Though I mean, even if I'm sitting in the dental chair, someone will come in.
+
+[01:01:59] Art Bell:  
+Sure.
+
+[01:01:59] Brad Steiger:  
+I have this incredible thing happening in my house. You have to help me, and, you know, I - we will always be and always always want to be suckers for humanity. I mean, we love people. We want to work with people as much as we can. But I'll just be frank. You know, I've had to limit it in recent years with other demands on our time.
 
 [01:02:20] Art Bell:  
 All right. Segue again. This is an area that I'm recently very curious about, and I used to laugh about a kind of, you know, all these tales about Bigfoot. You heard Linda Moulton Howe on Dreamland when you were our guest this last week. She has a tape of a scream of a creature, allegedly Bigfoot, Brad. And I have never, I mean, I've heard it four or five times now because I keep making her play it. It is the most blood-curdling, horrible, anti-human.

@@ -3142,7 +3142,13 @@ Thank you very much.
 Thanks for the call. Whew! Somebody asked here: What organizations do you imagine, or think, or might even know, were threatening you? Do you have any idea?
 
 [03:52:24] Jonathan Reed:  
-No, I have no idea other than the typical MIB statement, but these were human beings.
+No, I have no idea other than the typical MIB statement.
+
+[03:52:31] Art Bell:  
+Mm-hmm.
+
+[03:52:32] Jonathan Reed:  
+But these were human beings.
 
 [03:52:36] Art Bell:  
 In suits, those kinds of people, dark suits.

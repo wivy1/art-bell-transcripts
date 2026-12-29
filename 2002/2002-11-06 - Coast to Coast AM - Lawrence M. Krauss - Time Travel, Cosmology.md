@@ -695,7 +695,13 @@ Okay.
 And stop again. Every time we wanted to start, go to half the speed of light and stop.
 
 [01:02:08] Art Bell:  
-Stopping is as much trouble as starting. Exactly. Yeah.
+Stopping is as much trouble as starting, right?
+
+[01:02:09] Lawrence M. Krauss:  
+Exactly.
+
+[01:02:10] Art Bell:  
+Yeah.
 
 [01:02:11] Lawrence M. Krauss:  
 Every time you did that, you would need to find 7,000 times the mass of the spacecraft in fuel, and that's if you had a fusion reactor. Okay, if you used conventional rocket fuel, I did a calculation which even amazed me. To take a single atom and accelerate it using conventional rocket fuel to half the speed of light would require more fuel than there is mass in the entire visible universe. So it's not—I mean, while we like to talk about this, it's really it's not easy because even if we had fusion, you'd have to take 7,000 times the mass of the ship every time you want to start and stop if you powered the ship with fuel on board. And we can talk about that later. One of the ways around this may be not to carry the fuel with you, but be powered from somewhere else. Even if you use matter and antimatter, which are the which give you the most bang for the buck in the universe, when matter, antimatter, anti, antimatter exists in nature, and when a particle of matter encounters a particle of antimatter, the two annihilate, producing pure radiation, and that turns mass into energy with 100% efficiency, and you can never do better than that. Well, even if you did that, the amount of fuel required would be amazing.
@@ -782,7 +788,13 @@ So one good example of a time machine is something called a wormhole, which is s
 A la Jodie Foster.
 
 [01:10:21] Lawrence M. Krauss:  
-A la Jodie Foster in Contact. Exactly. But the idea is, general relativity says, well, space can be curved, right? So imagine a curved balloon, and if you were an ant living on that curved balloon, if you wanted to go from one end of the balloon to the other, you'd have to walk around the balloon, right?
+A la Jodie Foster in Contact. Exactly.
+
+[01:10:24] Art Bell:  
+Yeah.
+
+[01:10:24] Lawrence M. Krauss:  
+But the idea is, general relativity says, well, space can be curved, right? So imagine a curved balloon, and if you were an ant living on that curved balloon, if you wanted to go from one end of the balloon to the other, you'd have to walk around the balloon, right?
 
 [01:10:35] Art Bell:  
 Right.
@@ -956,7 +968,13 @@ Well, no. You see, the problem is let's step back and think. What does it mean t
 Well, how do we measure time? The way the sun goes around the earth goes around sun, rather, or the moon goes around the earth, or whatever.
 
 [01:22:19] Lawrence M. Krauss:  
-Exactly. Motion. Motion is the way we measure it. Exactly. But motion requires moving through space.
+Exactly. Motion. Motion is the way we measure it.
+
+[01:22:20] Art Bell:  
+Motion. Yes.
+
+[01:22:21] Lawrence M. Krauss:  
+Exactly. But motion requires moving through space.
 
 [01:22:23] Art Bell:  
 Yes.

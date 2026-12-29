@@ -35,7 +35,19 @@ Oh, yes, yes, yes. Covers a lot of territory. I, I'm not. My background, doctor,
 I doubt that you could stumble and bumble in anything, but anyway, we'll take that as a simple statement.
 
 [00:08:50] Art Bell:  
-And take this also as a simple statement. Many years ago, many years ago now, I, I, you can tell me how many. The movie The Exorcist came out. Yeah, it was the first of its kind, really. Major movies, and it scared it scared it scared the hell out of me. Be honest with you, and as no movie, even with all their horrible little monsters, ever has since. And I'm not sure why.
+And take this also as a simple statement. Many years ago, many years ago now, I, I, you can tell me how many.
+
+[00:08:58] Malachi Martin:  
+Yes.
+
+[00:08:58] Art Bell:  
+The movie The Exorcist came out.
+
+[00:09:00] Malachi Martin:  
+Yes.
+
+[00:09:01] Art Bell:  
+It was the first of its kind, really. Major movies, and it scared it scared it scared the hell out of me. Be honest with you, and as no movie, even with all their horrible little monsters, ever has since. And I'm not sure why.
 
 [00:09:20] Malachi Martin:  
 It's not funny. It's not interesting. That's I find that very curious. I really do, even more than any of the Dracula and the Frankenstein films.
@@ -1336,7 +1348,13 @@ You open a door.
 You open the door and say, "Come in." And the same thing with the Ouija board. And the same thing with many channeling activities.
 
 [02:21:13] Art Bell:  
-It is not necessarily the board itself; that's just cardboard. But when you use it in that manner, you're issuing an invitation.
+It is not necessarily the board itself; that's just cardboard.
+
+[02:21:17] Malachi Martin:  
+That's right.
+
+[02:21:17] Art Bell:  
+But when you use it in that manner, you're issuing an invitation.
 
 [02:21:21] Malachi Martin:  
 That's right, and you're saying, "The door is open. Please come in, whoever you are." You can't do that with impunity. You can't do that with impunity. And many a case we're dealing with today started with a simple thing as the Ouija board, used as a plaything, but it got serious.
@@ -2227,10 +2245,10 @@ Yes.
 It's such a difficult thing to attain. But if you do attain it, boy, people find it so useful, so practical, so helpful.
 
 [03:22:59] Art Bell:  
-And some of those who don't end up perhaps as pedophiles or other,
+And some of those who don't end up perhaps as pedophiles or other-
 
-[03:23:06] Malachi Martin:  
-And as abrasive characters, because they're frustrated beyond belief.
+[03:23:05] Malachi Martin:  
+That's right. And as abrasive characters, because they're frustrated beyond belief.
 
 [03:23:11] Art Bell:  
 All right, you answered that in a very straightforward way, Doctor. Stand by. We'll be back to you shortly. Doctor Malachi Martin is in Manhattan. Wherever you are, don't move. We'll be right back from the high desert. I'm Art Bell, and this is CBC.
@@ -2938,7 +2956,13 @@ Both Bartholomew and Alexy of Moscow, but talking about Bartholomew as the head 
 Uh-huh.
 
 [03:59:59] Malachi Martin:  
-I think we will have. De facto, at the present moment there are Greek Orthodox that share Catholic communion and Catholics that share Greek Orthodox communion, with the connivance and the agreement of local priests and local bishops too.
+I think we will have. De facto, at the present moment there are Greek Orthodox that share Catholic communion and Catholics that share Greek Orthodox communion,
+
+[04:00:08] Caller 11 (Father Seraphim):  
+Correct.
+
+[04:00:09] Malachi Martin:  
+With the, the, with the connivance and the agreement of local priests and local bishops too.
 
 [04:00:14] Caller 11 (Father Seraphim):  
 Right.

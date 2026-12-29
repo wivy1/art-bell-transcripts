@@ -139,10 +139,10 @@ Well, you know, I think that one of the things that we would see if this were go
 Well, if I was an alien, or I was part of a secret government that was trying to deal with this, in way or another, and I encountered Professor Jacobs, who's written a book called The Threat, detailing all of this: what they want, what it's really all about, the whole thing. I would say your life wouldn't be worth two cents. Had you thought about that?
 
 [00:15:15] David Jacobs:  
-Well, perhaps academically, it may not be worth two cents anyway. Now, but you know, I just never had personally any government involvement or government intervention or government interest or government knowledge in since 1966 when I first started looking into the subject, and neither is my friend Budd Hopkins, as far as I know, or most other of the abduction researchers, anyway.
+Well, perhaps academically, it may not be worth two cents anyway. Now, but you know, I just never had personally any government involvement or government intervention or government interest or government knowledge in since 1966 when I first started looking into the subject, and neither is my friend Budd Hopkins, as far as I know, or most other of the abduction researchers, anyway. And-
 
 [00:15:43] Art Bell:  
-And I take it that your fellow academics don't regard The Threat as satisfying the publish or perish.
+I take it that your fellow academics don't regard The Threat as satisfying the publish or perish scenario.
 
 [00:15:56] David Jacobs:  
 Yeah, right. You're right.

@@ -82,7 +82,13 @@ Oh, you do. Where are you?
 Yeah, I'm actually at a rest stop in Arkansas. My husband and I drive truck, and I'm the night driver.
 
 [00:28:07] Art Bell:  
-That must be kind of cool. Two of you getting together. I love it. Yeah, that's kind of neat. Anyway, go ahead.
+That must be kind of cool. Two of you getting together.
+
+[00:28:10] Caller 2:  
+I love it.
+
+[00:28:11] Art Bell:  
+Yeah, that's kind of neat. Anyway, go ahead.
 
 [00:28:13] Caller 2:  
 Yeah, so I'm sitting under the moon right here, which I'm thinking it's just like the same night that I'm talking about. This is about nine years ago. California. I like to walk around in the woods a lot by myself, and I was playing a little flute and I was singing along, and I've been out there for a couple hours a night. I exercise, and I sat on a ridge, and it's kind of a horseshoe ridge. I'm on the highest part of the ridge, and across the ridge, I'm just sitting there looking. Well, I'm sorry, back up just slightly. I look about halfway around this horseshoe, and there's someone coming up over the ridge. So I'm thinking, oh, it's somebody that I know.
@@ -1507,7 +1513,13 @@ Yes. I've had actually three encounters with the unknown. The third one quite di
 Sexual encounters?
 
 [01:35:23] Caller 14:  
-Yes, sexual encounters. The first two were in college that disturbed me quite greatly, but at the time not like the third one. But anyway, it was an all-girl dorm, all-girl school. It was a finishing school, and one night, you know, I was I had two roommates that had the bedroom, and I was sleeping in the living area on a one of the beds, you know, provided by college dorm. Anyway, I felt something on me during my sleep, and I could not wake up, and it was groping me and heading for the area that.
+Yes, sexual encounters. The first two were in college that disturbed me quite greatly, but at the time not like the third one. But anyway, it was an all-girl dorm, all-girl school. It was a finishing school.
+
+[01:35:38] Art Bell:  
+Oh, yeah.
+
+[01:35:38] Caller 14:  
+And one night, you know, I was I had two roommates that had the bedroom, and I was sleeping in the living area on a one of the beds, you know, provided by college dorm. Anyway, I felt something on me during my sleep, and I could not wake up, and it was groping me and heading for the area that.
 
 [01:36:08] Art Bell:  
 Okay. Well, before you go on, you say in your sleep. In other words, you were asleep. You knew.

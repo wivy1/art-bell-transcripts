@@ -281,7 +281,13 @@ Poltergeists. The footsteps in the hallways, the cupboards that open and closes,
 Spirits with too much time on their hands.
 
 [00:22:42] Sharon Gill:  
-Right, right. They seem to be content where they are, as are the people they're with.
+Right, right.
+
+[00:22:43] Dave Oester:  
+Idleness.
+
+[00:22:45] Sharon Gill:  
+They seem to be content where they are, as are the people they're with.
 
 [00:22:51] Art Bell:  
 Ah, that's very odd. Well, I know what you've done for your book is to collect a grand number of true ghost stories, or said to be true. And I guess the thing, do would be to have you give some of the best. I know. Do you actually go and investigate them?

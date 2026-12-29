@@ -751,10 +751,10 @@ Okay? Freeman now.
 Freeman.
 
 [01:00:24] Caller 13:  
-Over to the Freeman. I was wondering. You said, I believe you said, either last night or night before. That excuse me. The way to change this, and the time you want to tell the government what you think, is to go through the court or the law, right? No,
+Over to the Freeman. I was wondering. You said, I believe you said, either last night or night before. That excuse me. The way to change this, and the time you want to tell the government what you think, is to go through the court or the law, right? Didn't you say that, so many words, you know?
 
 [01:00:47] Art Bell:  
-I don't. Don't recall saying that. I mean, I certainly feel that the proper place for this to be adjudicated is a court. Yes,
+No, I, I don't, don't recall saying that. I mean, I certainly feel that the proper place for this to be adjudicated is a court. Yes,
 
 [01:00:57] Caller 13:  
 Is in a courtroom. All right. Well, if the courtroom won't listen to you, this is how the Freemen are trying to get our attention because they did try at first. This started several years ago. They did try at first to get somebody to listen to them, and no one listened to them. So, like the Unabomber, at least they didn't kill anybody so far. They have tried to get somebody to listen to them.
@@ -880,10 +880,10 @@ And.
 And haven't gotten anything.
 
 [01:08:06] Art Bell:  
-Yeah. Well. So
+Yeah. Well. So how do I-
 
 [01:08:08] Caller 14:  
-How do I
+Okay.
 
 [01:08:08] Art Bell:  
 How do I talk to them? I would love to. Sure.
@@ -2126,10 +2126,16 @@ Yeah, very clear. Listen, I want to talk about the chupacabra.
 Yes.
 
 [02:24:49] Caller 37 (David):  
-I hear a lot of information from the States, and I believe that I have some input that may be interesting. The same phenomena. One of the callers, I believe it was one of you, caller, who mentioned that when they shot at the chupacabra, it emitted a very high-pitched noise and then just disappeared. The same phenomena happened with Bigfoot and a few other creatures, and most people don't understand it. But scientifically, it's been documented very well by Professor Targ and Puthoff in Stanford Research Institute in Menlo Park, in California. When they tested the psychic Uri Geller, a watch materialized in midair and fell to the ground. And they have a few cameras from different angle on Uri Geller all the time because they're afraid that he will cheat them. And when they developed the film later, they found that one frame they could see the watch fully, and the next frame there was nothing. So scientifically, the phenomenon of switching dimension, either.
+I hear a lot of information from the States, and I believe that I have some input that may be interesting. The same phenomena. One of the callers, I believe it was one of you, caller, who mentioned that when they shot at the chupacabra, it emitted a very high-pitched noise and then just disappeared. The same phenomena happened with Bigfoot and a few other creatures, and most people don't understand it. But scientifically, it's been documented very well by Professor Targ and Puthoff in Stanford Research Institute in Menlo Park, in California. When they tested the psychic Uri Geller, a watch materialized in midair and fell to the ground. And they have a few cameras from different angle on Uri Geller all the time because they're afraid that he will cheat them. And when they developed the film later, they found that one frame they could see the watch fully, and the next frame there was nothing. So scientifically, the phenomenon of switching dimension is a-
 
 [02:25:44] Art Bell:  
-Well, tell me, do you? Yes, tell me, do you have any sort of creatures that are similar to this in New Zealand?
+Well, tell me, do you-
+
+[02:25:45] Caller 37 (David):  
+Excuse me, a fact.
+
+[02:25:46] Art Bell:  
+Yes, tell me, do you have any sort of creatures that are similar to this in New Zealand?
 
 [02:25:53] Caller 37 (David):  
 I'm an American. I'm not in New Zealand.

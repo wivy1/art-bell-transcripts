@@ -156,7 +156,7 @@ Otherwise, we reincarnate.
 Do you know how many people may have driven in stakes over the years and forgotten the head part? Because I had not heard that. So the head has to go too, huh? All right. Well, is being a vampire, is it just something that you have adopted, it sounds like, from the culture? I was going to ask you if it was genetic, but it sounds like you decided in this life to be a vampire.
 
 [00:07:53] Morgan:  
-Well, pretty much so. But I was born with the bloodlust, and when you have the bloodlust, the first time you taste human blood, it unlocks the higher senses.
+Well, pretty much so. But I was born with the bloodlust, and when you have the bloodlust, the first time you taste human blood, it unlocks the higher senses in your brain.
 
 [00:08:05] Art Bell:  
 Can you remember the very first taste you had?
@@ -279,10 +279,16 @@ Holy mack! Holy smokes!
 Yes, and that's all ages. I want to say ages 21 through 50 and 56.
 
 [00:10:30] Art Bell:  
-How in the world would you know? Even if you thought maybe you were a vampire or leaning that that way, it's not like you can go to the Yellow Pages under V. So how to? I mean, you're very hidden, obviously. Is that true?
+How in the world would you know? Even if you thought maybe you were a vampire or leaning that that way, it's not like you can go to the Yellow Pages under V. So how to? I mean, you're very hidden, obviously.
+
+[00:10:44] Morgan:  
+Mm-hmm.
+
+[00:10:45] Art Bell:  
+Is that true? Very secret?
 
 [00:10:46] Morgan:  
-Very secret. Very true. People are invited to share in the vampire experience with us, and through time and meeting with them and getting to know them, we know if the person is correct to join us.
+That's very true. People are invited to share in the vampire experience with us, and through time and meeting with them and getting to know them, we know if the person is correct to join us.
 
 [00:11:01] Art Bell:  
 You know them when you see them.
@@ -651,10 +657,16 @@ You've considered the dangers involved. How far down are you going to be buried?
 Roughly, we're going to dig a hole that's going to be 5 feet deep.
 
 [00:20:13] Art Bell:  
-That's pretty deep. Mm not the traditional six, but pretty deep.
+That's pretty deep.
+
+[00:20:14] Morgan:  
+Mm-hmm.
+
+[00:20:15] Art Bell:  
+Not the traditional six, but pretty deep.
 
 [00:20:17] Morgan:  
-And I'll be prepared for that time.
+Mm-hmm. And I'll be prepared for that time.
 
 [00:20:20] Art Bell:  
 Are you going to take your normal casket with you, or is it going to be a special affair?
@@ -969,7 +981,13 @@ Mm-hmm. And we worship our undead gods.
 Undead gods.
 
 [00:29:17] Morgan:  
-The people, the vampires that have been here before, that have passed on.
+Mm-hmm. The people, the vampires that have been here before,
+
+[00:29:20] Art Bell:  
+Mm-hmm.
+
+[00:29:21] Morgan:  
+that have passed on.
 
 [00:29:22] Art Bell:  
 Yes.
@@ -1245,23 +1263,27 @@ That would that be? Is this the dark side, the deadly side that you also include
 For us, it would be the law.
 
 [00:34:00] Art Bell:  
-Yeah, well, for many, but
+Yeah, well, for many.
 
 [00:34:03] Morgan:  
-We really try not to break any laws.
+Mm-hmm. But we really try not to break any laws.
 
 [00:34:05] Art Bell:  
-But
+Mm-hmm.
 
 [00:34:06] Morgan:  
-There are a few sometimes that do.
+But there are a few sometimes that do.
 
 [00:34:09] Art Bell:  
-So, and
+So...
 
 [00:34:10] Morgan:  
-We've read about those in the newspaper.
+And we've read about those in the newspaper.
 
+[00:34:12] Art Bell:  
+I see...
+
+[00:34:12] Morgan:  
 They give us all a bad name.
 
 [00:34:14] Art Bell:  
@@ -3400,7 +3422,13 @@ Then certainly, this would have applications. She said she had a disabling degen
 Oh, absolutely. And I, what I would also suggest is that you can again, it's there's karma involved, but you can request healing also during an OBE. And I have, I had, I had an entire chapter in my latest book devoted to that, but the book was getting too long, so I had to cut it. But I had an entire chapter with 15 experiences with people that had healed themselves and other people.
 
 [02:40:24] Art Bell:  
-All right, your website is up and linked to ours at the moment, but that won't be there forever. So go ahead and tell people what is your website, please.
+All right, your website is up and linked to ours at the moment,
+
+[02:40:29] William Buhlman:  
+Yes.
+
+[02:40:29] Art Bell:  
+but that won't be there forever. So go ahead and tell people what is your website, please.
 
 [02:40:35] William Buhlman:  
 It's `astralinfo.org`, and I also have two websites actually.

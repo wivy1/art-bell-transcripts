@@ -1235,7 +1235,19 @@ But was there anything physical?
 Not to her, but to her mother. Yeah.
 
 [01:21:55] Budd Hopkins:  
-More to her mother than to her. Yeah. Well, let's hope she wasn't taken. No. But well, thanks very much, Tim. I'm, you know, sorry this happened. These have been extremely difficult situations to handle for a family, but I think you're doing a fine job.
+More to her mother than to her. Yeah.
+
+[01:21:56] Caller 9 (Tim):  
+Yeah.
+
+[01:21:57] Budd Hopkins:  
+Well, let's hope she wasn't taken.
+
+[01:21:59] Caller 9 (Tim):  
+No.
+
+[01:22:00] Budd Hopkins:  
+But well, thanks very much, Tim. I'm, you know, sorry this happened. These have been extremely difficult situations to handle for a family, but I think you're doing a fine job.
 
 [01:22:12] Art Bell:  
 Would you recommend somebody like that, Budd, investigate further, contact somebody, find out if, in fact, the child or the mother are both were taken?
