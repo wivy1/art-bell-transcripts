@@ -595,7 +595,13 @@ Barium, of course, was identified along with the aluminum by two scientists at W
 You think that's absolute proof then that somebody is absolutely injecting materials in what jet fuel or spraying them through with external tanks or what?
 
 [01:13:41] William Thomas:  
-The patent called for it to be put into jet fuel. In fact, using airliners to do this, you just switch to your main tank at altitude, and then emit these 10 micron particles. Now, a human hair is 100 microns across, so these are absolutely microscopic. Sure. They said the airlines might not go for it, and they said people on the ground might get upset over the visual whitening of the sky, which is exactly what so many people have been seeing here in North America since '98.
+The patent called for it to be put into jet fuel. In fact, using airliners to do this, you just switch to your main tank at altitude, and then emit these 10 micron particles. Now, a human hair is 100 microns across, so these are absolutely microscopic.
+
+[01:14:00] Art Bell:  
+Sure.
+
+[01:14:00] William Thomas:  
+They said the airlines might not go for it, and they said people on the ground might get upset over the visual whitening of the sky, which is exactly what so many people have been seeing here in North America since '98.
 
 [01:14:16] Art Bell:  
 Well, again, the fellow who wrote the little critical bit that I read, you know, suggested that if what you say is going on is going on, it would be so logistically a nightmare that it would stick out like a sore thumb. What are you? How do you answer that?
@@ -1018,7 +1024,19 @@ He's not available right now, is he?
 No, he's flying.
 
 [01:57:16] Art Bell:  
-Oh, he's flying right now. All right. Well, then we don't want to know who he flies for. Don't tell us. Yeah. Does he have any inside information, or do you about any of this other than observationally, as you've given us already, which is very valuable? But I mean, do you know anything?
+Oh, he's flying right now. All right.
+
+[01:57:18] Caller 2 (Margaret):  
+Yeah.
+
+[01:57:18] Art Bell:  
+Well, then we don't want to know who he flies for. Don't tell us.
+
+[01:57:22] Caller 2 (Margaret):  
+Yeah.
+
+[01:57:23] Art Bell:  
+Does he have any inside information, or do you about any of this other than observationally, as you've given us already, which is very valuable? But I mean, do you know anything?
 
 [01:57:35] Caller 2 (Margaret):  
 I know some things that I just can't say because of implications to the person that it might implicate. But he has talked to a couple air traffic controller friends of his that said that they have actually complained because they feel that it is clouding the radar and almost becoming an unsafe situation at times.
@@ -1681,7 +1699,13 @@ I think because we were the best city to be hit.
 I think that yes, he was implying that correct. He was yes.
 
 [02:38:05] Caller 10:  
-Yeah. Well, you know, I think that if the government could move a storm, I would assume they would move it away from the United States. Period. I would think. I would assume. Am I wrong? Right?
+Yeah. Well, you know, I think that if the government could move a storm, I would assume they would move it away from the United States. Period. I would think. I would assume.
+
+[02:38:16] Art Bell:  
+Well...
+
+[02:38:17] Caller 10:  
+Am I wrong? Right?
 
 [02:38:17] Art Bell:  
 Well, we don't know. That's the problem. In other words, do they have a little bit of control over storms?

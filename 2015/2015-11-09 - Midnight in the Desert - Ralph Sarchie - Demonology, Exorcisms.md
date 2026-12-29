@@ -752,7 +752,13 @@ Can't just go around and kill any human being that it wants to kill, which is ev
 It seems to me that you're right about that, Ralph. That that demons have a rule that they cannot kill humans. However, that doesn't mean humans don't die as a result of what demons do. And by that I mean, it seems like demons are always trying to talk somebody into killing somebody else, or they're talking people into trying to kill themselves.
 
 [01:19:31] Ralph Sarchie:  
-Well, it's a. They want to end with a death, and that that was the final stage that I was trying to get to. You know, with the three stages of diabolical activity: with the infestation, the oppression, and the possession. Right. And you know, the invitation being one of the stages that's needed, and the end result of all of the stages would be a death, preferably at one's own hands.
+Well, it's a. They want to end with a death, and that that was the final stage that I was trying to get to. You know, with the three stages of diabolical activity: with the infestation, the oppression, and the possession.
+
+[01:19:42] Art Bell:  
+Right.
+
+[01:19:42] Ralph Sarchie:  
+And you know, the invitation being one of the stages that's needed, and the end result of all of the stages would be a death, preferably at one's own hands.
 
 [01:20:01] Art Bell:  
 Ralph, that's why I'm asking whether you've ever been harmed while investigating a case. It seems to me somebody trying to move in and change the otherwise case that's being made by this demon, whatever it might be, would be a prime candidate for getting hurt.
@@ -1550,10 +1556,16 @@ See, I've got to be honest with you, Ralph. That's another problem I've had with
 Well, I could try.
 
 [02:11:43] Art Bell:  
-Really? All right. Well, go ahead. Try. I'll call her. Hold on a second.
+Really? All right. Well, go ahead. Try.
+
+[02:11:45] Ralph Sarchie:  
+You know...
+
+[02:11:45] Art Bell:  
+Caller, hold on a second.
 
 [02:11:46] Ralph Sarchie:  
-Just because we commit a sin, Jesus tells us, "Come to me and ask for my forgiveness, and truly be sorry, and I'll forgive you for your sins." That happens. We receive absolution as far as Catholics are concerned. We do penance to atone for that sin, but at the end, there is still a temporal punishment that goes along with that sin. You still have to pay for that. It's not as simple as you might think. That I could just say these words and say, "Hey, listen, yeah, I want to be forgiven." There is a lot more to it than that. You know, that's about all I could tell you.
+You know, just because we commit a sin, Jesus tells us, "Come to me and ask for my forgiveness, and truly be sorry, and I'll forgive you for your sins." That happens. We receive absolution as far as Catholics are concerned. We do penance to atone for that sin, but at the end, there is still a temporal punishment that goes along with that sin. You still have to pay for that. It's not as simple as you might think. That I could just say these words and say, "Hey, listen, yeah, I want to be forgiven." There is a lot more to it than that. You know, that's about all I could tell you.
 
 [02:12:24] Art Bell:  
 All right, caller, first-time caller line, you're on the air.
