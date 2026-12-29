@@ -1826,10 +1826,16 @@ John Wayne.
 John Wayne. Listen to this. Otto I mean Otto Preminger and Sammy Davis Jr. are in my dreams tonight. They woke me up. You know, from the afterworld.
 
 [02:27:03] Art Bell:  
-Well, all right. I think we're going to leave it right there. All right, I can't deal with that one. Not exactly sure where he was headed, but I
+Well, all right. I think we're going to leave it right there.
+
+[02:27:05] Craig Winn:  
+All right, I can't deal with that one.
+
+[02:27:06] Art Bell:  
+'Cause I'm not exactly sure where he was headed, but
 
 [02:27:10] Craig Winn:  
-Want to tell you. All right, there's. This is really important. There's only five books that were written about Muhammad, who's Islam's lone prophet, and the creation of Islam within 250 years of the prophet's death. Only five books. Four of them are Sunnah, collections of hadith. The other one is the Quran. Everything that I have said comes directly out of those books, and that's what I want more than anything else. I want all of the peaceful, loving, wonderful Muslims in the world to read those books, and I want every American to read those books.
+No, I want to tell you, Art, there's- This is really important. There's only five books that were written about Muhammad, who's Islam's lone prophet, and the creation of Islam within 250 years of the prophet's death. Only five books. Four of them are Sunnah, collections of hadith. The other one is the Quran. Everything that I have said comes directly out of those books, and that's what I want more than anything else. I want all of the peaceful, loving, wonderful Muslims in the world to read those books, and I want every American to read those books.
 
 [02:27:42] Art Bell:  
 Well, if you said any half truths, I'd like to know what they are. I don't think I've heard any I can identify that way yet. I appreciate anybody else who really thinks that's true and can actually name one. Otherwise, I defy you to suggest what Craig has said isn't so. Be right back.

@@ -461,16 +461,22 @@ You were you were you you were on a learning curve. You wanted to learn about th
 Correct.
 
 [00:37:22] Art Bell:  
-But it was possible, by the way, for you. Just
+But it was possible, by the way, for you to-
 
 [00:37:24] John Draper:  
-A second. Yes. Come in here.
+Excuse me just a second.
 
 [00:37:25] Art Bell:  
-All right, sure. You're listening to John Draper, A.K.A. Captain Crunch, and we're doing a radio interview. Okay, I'm
+Yes.
+
+[00:37:25] John Draper:  
+There's somebody here.
+
+[00:37:25] Art Bell:  
+All right, sure. You're listening to John Draper, A.K.A. Captain Crunch, and we're doing a radio interview.
 
 [00:37:36] John Draper:  
-Back.
+Okay, I'm back.
 
 [00:37:36] Art Bell:  
 And he's a you're like out in the middle of nowhere, huh?
@@ -1421,16 +1427,16 @@ Lompoc. Lompoc.
 And that was where.
 
 [01:07:12] Art Bell:  
-Lompoc is regarded as
+Lompoc is regarded as a-
 
 [01:07:14] John Draper:  
-A. A minimum security.
+It's a minimum security-
 
 [01:07:16] Art Bell:  
-Minimum
+Minimum security.
 
 [01:07:17] John Draper:  
-Security
+Camp.
 
 [01:07:18] Art Bell:  
 Camp. So.
@@ -1445,19 +1451,19 @@ No walls.
 Very clearly marked areas that you could not go.
 
 [01:07:27] Art Bell:  
-And of course, at this point, the nation's you know publicity was all over the place. So I guess everybody in jail knew who you were, and naturally wanted to know how
+And of course, at this point, the nation's you know publicity was all over the place. So I guess everybody in jail knew who you were, and naturally wanted to know how-
 
 [01:07:36] John Draper:  
-How
+Oh.
 
 [01:07:36] Art Bell:  
-To do what you do.
+How to do what you do.
 
 [01:07:37] John Draper:  
-I was approached by many people in jail. Yes,
+I was approached by many people in jail. Yes, indeed.
 
 [01:07:41] Art Bell:  
-Indeed. Did you give up information freely?
+Did you give up information freely?
 
 [01:07:44] John Draper:  
 Initially, not because it was. I was- I was really unsure of what was going on. But when it became very clear what would happen to me if I didn't, I changed my mind.
@@ -1684,10 +1690,10 @@ But is this so good that even the government could not listen?
 I'm told that it is.
 
 [01:15:17] Art Bell:  
-Oh, they're not going to like that. Well, the
+Oh, they're not going to like that.
 
 [01:15:19] John Draper:  
-Government for a long time has been cringing on the on the on program PGP. I mean, it's a very good it's a very good encryption mechanism. Uses the it uses an encryption that's designed and developed in Europe. In fact, a lot of the PGP code is written from programmers in Sweden and
+Well, the government for a long time has been cringing on the on the on program PGP. I mean, it's a very good it's a very good encryption mechanism. Uses the it uses an encryption that's designed and developed in Europe. In fact, a lot of the PGP code is written from programmers in Sweden and
 
 [01:15:43] Art Bell:  
 Actually it's actually they're joking. It's called PGP, Pretty Good Privacy, but it really is very good privacy, isn't it?

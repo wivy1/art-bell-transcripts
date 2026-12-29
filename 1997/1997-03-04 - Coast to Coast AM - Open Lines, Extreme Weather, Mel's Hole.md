@@ -1113,7 +1113,13 @@ I wonder if I could take you back a little bit more than a year ago, or possibly
 Going back, going back.
 
 [00:50:48] Caller 15 (Tom):  
-You remember the discussion about people who had seen geographic shapes? Several people who were calling in, and also I think some of your guests talked about that.
+You remember the discussion about people who had seen geographic shapes? Several people who were calling in, and also I think some of your-
+
+[00:51:02] Art Bell:  
+Yes.
+
+[00:51:03] Caller 15 (Tom):  
+Guests talked about that.
 
 [00:51:05] Art Bell:  
 Yes, I do recall. Uh huh.
@@ -4093,6 +4099,12 @@ This is an apparent endless hole.
 Well, actually, we don't. We've never found a bottom, and this one's full of water. And it's next to a lake.
 
 [02:46:11] Art Bell:  
+Well, what could-
+
+[02:46:11] Caller 59 (Peerless):  
+And the water level in the hole is about-
+
+[02:46:14] Art Bell:  
 What could possibly have motivated you to go down?
 
 [02:46:18] Caller 59 (Peerless):  
@@ -4669,10 +4681,10 @@ Like I look at it, it's just a photocopy, but no personality. It would have to b
 You do. And I, you know, we were talking about that Sunday on Dreamland, how the human mind can affect complex mechanisms and random number generators and that sort of thing.
 
 [03:01:37] Caller 65:  
-I'm thinking yeah that, but here here's a
+I'm thinking yeah that, but here here's a couple points of view.
 
 [03:01:39] Art Bell:  
-Couple points of view. In other words, treat your car well, talk nicely to it, send it good vibes, it will not break down as much.
+So, in other words, treat your car well, talk nicely to it, send it good vibes, it will not break down as much.
 
 [03:01:47] Caller 65:  
 No, it won't, not at all.
@@ -4802,10 +4814,10 @@ Really?
 Yes. I'm driving. I mean, I'm driving due dead east, and I couldn't see it. I'm sitting and looking at it. I'm thinking, Art Bell is an idiot. There is no Hale-Bopp out there. I couldn't see it because of my rearview mirror, and as I made a southerly turn and then went on Highway 15, I looked and dead straight in front of me there it was. So now as I turn back to the east, it's off to the south, about 20 degrees up, and it's just a bright fuzzy little light in the sky.
 
 [03:04:47] Art Bell:  
-Yeah, but yeah, but I'm telling you, I know my directions from where I am, and for me, I
+Yeah, but yeah, but I'm telling you, I know my directions from where I am, and for me-
 
 [03:04:53] Caller 67:  
-Understand. But we're so much further north. See the sun, you know, the sun comes up probably directly. If you're driving east on one of your roads, the sun right now is probably coming up directly in your eyes, correct?
+I understand. But we're so much further north. See the sun, you know, the sun comes up probably directly. If you're driving east on one of your roads, the sun right now is probably coming up directly in your eyes, correct?
 
 [03:05:03] Art Bell:  
 Well, if I were driving, well, the sun isn't coming up at all yet.

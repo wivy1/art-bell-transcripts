@@ -1144,6 +1144,9 @@ Hi.
 [02:55:04] Caller 10:  
 Hi. Good evening, gentlemen.
 
+[02:55:06] Albert Taylor:  
+Hello.
+
 [02:55:06] Art Bell:  
 Good evening. Where are you? I'm curious.
 

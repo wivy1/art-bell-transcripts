@@ -673,7 +673,7 @@ Yeah, a fire door. And
 I would did an alarm go off? I would think it would.
 
 [00:49:30] Caller 6 (Larry):  
-No alarms. This building was built about 1910.
+No, there's no alarms. This building was built about 1910.
 
 [00:49:34] Art Bell:  
 Okay, gotcha.
@@ -2277,13 +2277,13 @@ Yeah.
 Anyway, your story.
 
 [03:16:31] Caller 34 (Joe):  
-Well, the story is, is that 10 years later, almost 10 years later, after that, after the death of my father, I come home, and I'm married. I have a you know 1-year-old kid, and then two years after that, I get a divorce. Don't want to get
+Well, the story is, is that 10 years later, almost 10 years later, after that, after the death of my father, I come home, and I'm married. I have a you know 1-year-old kid, and then two years after that, I get a divorce. Don't want to get into that.
 
 [03:16:57] Art Bell:  
 Sorry for all that, sir. But your story,
 
 [03:16:59] Caller 34 (Joe):  
-Of course, of course. I what happens is I'm sitting there one night with my mother, and she's telling me the story. She says I'm sitting in my house. Basically, what happened was, a man from down the street said that he had seen my father walk into his house, and then he came down to tell my mom that she needs to look into his shirt pocket for a note. She looks into his shirt pocket for a note. She finds the note. My brother goes to college based on the note. It takes more than-
+Well, of course, of course, of course. I what happens is I'm sitting there one night with my mother, and she's telling me the story. She says I'm sitting in my house. Basically, what happened was, a man from down the street said that he had seen my father walk into his house, and then he came down to tell my mom that she needs to look into his shirt pocket for a note. She looks into his shirt pocket for a note. She finds the note. My brother goes to college based on the note. It takes more than-
 
 [03:17:49] Art Bell:  
 He's gone. Well, there is a lesson in it for you. You have to get to the point, to your point, to your story before the phones give out. Adam in Canada, you're on the air. Hello.

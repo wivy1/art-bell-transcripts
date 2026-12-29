@@ -692,10 +692,16 @@ Most fascinating,
 Isn't it? It is indeed, and to consider that there was life millions of years ago at the microbial level says to me: had there been a different atmosphere, life of course could have come and gone and left monuments that we now see, and for all we know, we could be ancestors of that life.
 
 [00:38:58] Jesse Marcel Jr.:  
-Well, you know, actually, I think Mars-the conditions right for life-died too soon for any advanced civilization to have developed. If those monuments on Mars are really what we think they might be, they have to be put there by extraterrestrials.
+Well, you know, actually, I think Mars-the conditions right for life-died too soon for any advanced civilization to have developed. If those monuments on Mars are really what we think they might be, they have to be put there by extraterrestrial-
 
 [00:39:14] Art Bell:  
-So you're really almost a firm believer then, aren't you?
+So you're-
+
+[00:39:14] Jesse Marcel Jr.:  
+People from outside of the solar system.
+
+[00:39:16] Art Bell:  
+You're really almost a firm believer then, aren't you?
 
 [00:39:18] Jesse Marcel Jr.:  
 I am absolutely a firm believer.
@@ -758,10 +764,10 @@ All right, that's good. Did anybody get ill, or any any anything at all unusual 
 Yeah, people asked about this, but no, there was no no unusual events there. Yeah, they asked me, "Did it have any strange odors?" No, I don't recall anything like that, and certainly no sickness that I could attribute to that. No strange viruses, I guess.
 
 [00:41:00] Art Bell:  
-The again going back to that material, the anomalous material that seemed to snap back into shape. If you didn't do that and you didn't note that, the movie I'm trying to recall had some young lady, I think, who did that, and the details are kind of foggy right now. But did you hear anything at all about that? Yeah,
+The again going back to that material, the anomalous material that seemed to snap back into shape. If you didn't do that and you didn't note that, the movie I'm trying to recall had some young lady, I think, who did that, and the details are kind of foggy right now. But did you hear anything at all about that?
 
-[00:41:25] Jesse Marcel Jr.:  
-Not at the time. You know, this only years later when they started, you know, when people started coming out talking about this, did that attribute become known to me? Oh, I did do remember that my dad saying that he had one of his men take a sledgehammer and try to indent a larger piece of the metal and couldn't even scratch it.
+[00:41:24] Jesse Marcel Jr.:  
+Yeah, not at the time. You know, this only years later when they started, you know, when people started coming out talking about this, did that attribute become known to me? Oh, I did do remember that my dad saying that he had one of his men take a sledgehammer and try to indent a larger piece of the metal and couldn't even scratch it.
 
 [00:41:46] Art Bell:  
 Of the of the very light aluminum, line. Yes,
@@ -3174,13 +3180,13 @@ I see, I see. Well, I really appreciate that. Yes, I remember the report, and I 
 And well, a MUFON representative has been there. He was there the next day.
 
 [02:44:00] Art Bell:  
-If anybody out there,
+If anybody out there-
 
-[02:44:02] Caller 31 (Corky):  
-Anybody
+[02:44:01] Caller 31 (Corky):  
+He's not named.
 
-[02:44:03] Art Bell:  
-Out there has got a copy of the original newspaper article, I'd love to have it.
+[02:44:02] Art Bell:  
+Anybody out there has got a copy of the original newspaper article, I'd love to have it.
 
 [02:44:07] Caller 31 (Corky):  
 I'll send it to you. I just this fell into my hands. My sister rounded it up for me. She lives very near where this happened, and she picked up old copy of the newspaper.

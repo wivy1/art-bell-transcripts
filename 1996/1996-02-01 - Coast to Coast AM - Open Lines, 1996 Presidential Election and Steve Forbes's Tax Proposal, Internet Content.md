@@ -1785,7 +1785,13 @@ Why?
 Well, because it discourages people.
 
 [01:34:02] Caller 18:  
-No, no, I'm happy to talk to you. You're such an interesting man, and you're right. We are quickening.
+No, no, I'm happy to talk to you. You're such an interesting man.
+
+[01:34:09] Art Bell:  
+Well, thank you.
+
+[01:34:09] Caller 18:  
+And you're right. We are quickening.
 
 [01:34:11] Art Bell:  
 Oh yes, we are.

@@ -2347,10 +2347,16 @@ Emmanuel, what if his first wife had been Nicole?
 His first wife wasn't Nicole.
 
 [02:28:05] Art Bell:  
-I understand that, but you're saying if he had never left his first wife, this never would have occurred. That's fine in hindsight. And I'm asking you,
+I understand that, but you're saying if he had never left his first wife, this never would have occurred. That's fine in hindsight.
+
+[02:28:13] Emmanuel McLittle:  
+No, more than leave
+
+[02:28:13] Art Bell:  
+And I'm asking you what
 
 [02:28:14] Emmanuel McLittle:  
-What? I'm trying to get something across. More than leave his first wife, work, understand, persevere through that time that's difficult for every couple. That's what needs to have happened with O.J., Emmanuel, and many millions of us. Something happens, and I characterize that. I marked the time when I said, "When the sex gets customary," and I was no different than most other people. I married my wife at a very young age because simply she was a beautiful woman, an 18-year-old beautiful woman, and that was the one reason. She was also a very very nice person inside, but I didn't discover that for 10 years.
+I'm trying to get something across. More than leave his first wife, work, understand, persevere through that time that's difficult for every couple. That's what needs to have happened with O.J., Emmanuel, and many millions of us. Something happens, and I characterize that. I marked the time when I said, "When the sex gets customary," and I was no different than most other people. I married my wife at a very young age because simply she was a beautiful woman, an 18-year-old beautiful woman, and that was the one reason. She was also a very very nice person inside, but I didn't discover that for 10 years.
 
 [02:29:08] Art Bell:  
 Well, that's no different than many other people, and what my argument with you has been all night, is that that can be the very same situation with a black man and a white woman, white woman black man, or brown or any other color, Asian, whatever. These same forces come to bear, and same reasons for initial marriage, and then same same.

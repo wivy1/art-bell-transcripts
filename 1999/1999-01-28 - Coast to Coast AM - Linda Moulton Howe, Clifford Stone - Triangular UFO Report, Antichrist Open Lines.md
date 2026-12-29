@@ -1408,10 +1408,16 @@ Reward, schmaward. What is this word, reward? What do you? Why do people think t
 I didn't say you'll get a reward. That's metaphorical.
 
 [01:34:03] Caller 9 (Mike):  
-What does Christians think we're going to get a reward or a punishment?
+Most Christians think we're going to get a reward or a punishment.
 
-[01:34:07] Art Bell:  
-That was metaphorical. When I said reward, I meant to. When you move on to whatever afterlife you're going to, in view of what you worship now, what do you think you're going to be doing?
+[01:34:06] Art Bell:  
+Damn it. That was metaphorical. When I said reward, I meant to-
+
+[01:34:09] Caller 9 (Mike):  
+It doesn't happen.
+
+[01:34:10] Art Bell:  
+When you move on to whatever afterlife you're going to, in view of what you worship now, what do you think you're going to be doing?
 
 [01:34:18] Caller 9 (Mike):  
 Well, probably I'll be picking daisies. I'll probably be picking weeds out in the North Forty of the celestial afterlife. I don't know. I don't know, but you know, right now in the here and now, I'm pretty sure that I'm on the right path.
@@ -1456,10 +1462,10 @@ A few, yeah.
 So, do you? Wouldn't they be considered false idols?
 
 [01:35:38] Caller 10:  
-That is, if
+That is, if you-
 
 [01:35:39] Art Bell:  
-You false idol thing, you remember that.
+False idol thing, you remember that?
 
 [01:35:42] Caller 10:  
 That is, if you believe the Christian vernacular, yeah. But then I believe that.
@@ -2464,10 +2470,22 @@ What would you do? Out of curiosity, let's say that you had the power, and you c
 What would I do?
 
 [02:04:34] Art Bell:  
-How would you? Yeah, how would you do? I mean, earthquakes. I mean,
+How would you- yeah, how would you do it? I mean, earthquakes.
 
 [02:04:38] Caller 19:  
-You name it. Terrible hurricanes. So many things. I mean, a comet, a comet big enough to wipe all wipe off the face of the Earth. An asteroid. I mean, nuclear war. I mean, there's so many.
+I mean, you name it.
+
+[02:04:39] Art Bell:  
+Terrible hurricanes.
+
+[02:04:39] Caller 19:  
+There's so many things. I mean, a comet-
+
+[02:04:40] Art Bell:  
+Locusts.
+
+[02:04:41] Caller 19:  
+A comet big enough to wipe all life off the face of the Earth. An asteroid. I mean, nuclear war. I mean, there's so many.
 
 [02:04:53] Art Bell:  
 There's hardly anything you would do, huh?

@@ -464,10 +464,28 @@ Correct. Machines made by another race. Oh. And they're essentially robots, sent
 All right, Ed. Hold it there. We'll be right back. We're at the top of the hour. PsiTech Major Ed Dames Dames is my guest, so there is something on Mars, and there's a forbidden no-fly zone. We're talking about so many remote viewers being out there. Somebody sent me this. Says I've got a question Ed may not wish to answer, but I think it's a good one. Ed, would it be possible for someone to technically remote view another's TRV session? For example, could one remote view your secret information regarding contrails or the spiritual evolution that you hinted at during the last program?
 
 [00:33:37] Edward A. Dames:  
-I noticed on my bulletin board on our website that somebody asked. That must be the same person that asked that question on our bulletin board. We teach for free advanced training on the Bolton board. Right. We have a chat room. My vice president is in there right now in case anybody wishes to. Oh no kidding! She's in there live. Yes, Johnny Duref is in there live, and there's a lot of
+I noticed on my bulletin board on our website that somebody asked. That must be the same person that asked that question on our bulletin board. We teach for free advanced training on the bulletin board.
+
+[00:33:49] Art Bell:  
+Right.
+
+[00:33:50] Edward A. Dames:  
+We have a chat room. My vice president is in there right now in case anybody wishes to-
+
+[00:33:55] Art Bell:  
+Oh, no kidding! She's in there live?
+
+[00:33:57] Edward A. Dames:  
+Yes, Johnny Duref is in there live, and there's a lot of people on the- in our own chat room.
 
 [00:34:01] Art Bell:  
-People in our own chat room. Okay, we've got a link up. You do the. Let's see the. It's `www.psitech.net` that's p s i t e c h dot net.
+Okay, we've got a link up.
+
+[00:34:02] Edward A. Dames:  
+You do.
+
+[00:34:03] Art Bell:  
+But the- let's see, the- It's `www.psitech.net` that's p s i t e c h dot net.
 
 [00:34:11] Edward A. Dames:  
 And we have a wealth of information background on technical remote views. Anybody wants to investigate the background, but you
@@ -482,16 +500,16 @@ Unequivocally, yes. There are no secrets. No secrets. Using this very powerful t
 Katie, bar the door. Yeah, I like that one.
 
 [00:35:07] Edward A. Dames:  
-Ed, I use it to look at myself after all these years. I'm going to talk about some things I have to talk about tonight that are of interest. But I turn this tool inward now. I want to know who and what I am. I mentioned before that you know I walked out to the end of my own life and looked back. That's when I discovered what I could have
+Ed, I use it to look at myself after all these years. I'm going to talk about some things I have to talk about tonight that are of interest. But I turn this tool inward now. I want to know who and what I am. I mentioned before that you know I walked out to the end of my own life and looked back. That's when I discovered what I could have been.
 
 [00:35:29] Art Bell:  
-Been. You look at your own death.
+You looked at your own death.
 
 [00:35:31] Edward A. Dames:  
-Yes, I walked to that point and looked back at my life to get a perspective on my life from that point of view. No pun intended. And that's what I discovered. What I could have
+Yes, I walked to that point and looked back at my life to get a perspective on my life from that point of view. No pun intended. And that's what I discovered, what I could have been.
 
 [00:35:45] Art Bell:  
-Been. Were you disappointed in what you have become versus what you could have been?
+Were you disappointed in what you have become versus what you could have been?
 
 [00:35:50] Edward A. Dames:  
 Well, I want very much what I to be what I saw from that perspective. And so it has changed my life as much as learning remote viewing did. It was worth learning remote viewing and mastering the skills to have seen what I saw.
@@ -938,10 +956,10 @@ You are
 Pinpoint the location of what is arguably one of the greatest treasures and spiritual symbols of antiquity. That it was a material symbol of God's covenant with man, the Ark of the Covenant.
 
 [01:11:31] Art Bell:  
-I darn it! I had finally gotten there. I was about to say that you're going to locate the Ark of the Covenant. We're
+I darn it! I had finally gotten there. I was about to say that you're going to locate the Ark of the Covenant?
 
 [01:11:36] Edward A. Dames:  
-Going to pinpoint it. We're going to put an X right on the location, and we're going to put the map on our website. I'll keep you posted.
+We're going to pinpoint it. We're going to put an X right on the location, and we're going to put the map on our website. I'll keep you posted.
 
 [01:11:42] Art Bell:  
 And when you do,
@@ -1217,10 +1235,10 @@ No.
 No.
 
 [01:30:43] Edward A. Dames:  
-I've been
+I've been catching some Z's, actually.
 
-[01:30:45] Art Bell:  
-Actually, maybe before we're done, if you get an opportunity. If not, then next time. Listen, one more thing. Someone just sent a message that says, "Hey, Art, tell Ed this. Some people say that the Antichrist will use the Ark, the Ark of the Covenant, as a footstool. I don't think it is such a good idea to find it. Scott in Dayton, Ohio. Any sense of that, Ed?
+[01:30:48] Art Bell:  
+Maybe before we're done, if you get an opportunity. If not, then next time. Listen, one more thing. Someone just sent a message that says, "Hey, Art, tell Ed this. Some people say that the Antichrist will use the Ark, the Ark of the Covenant, as a footstool. I don't think it is such a good idea to find it. Scott in Dayton, Ohio. Any sense of that, Ed?
 
 [01:31:21] Edward A. Dames:  
 No, no.
@@ -1262,10 +1280,10 @@ All right, all right, Ed. That is an interesting question. Will the nature of hu
 At first, it'll be barbarism, and then after the real changes, it'll be a better age.
 
 [01:33:44] Art Bell:  
-Better times coming, but it's going to get worse before it gets better. Yeah. Another fact. Please ask Ed when the ice, the Arctic and/or Antarctic melts. Will we find evidence? Do you suppose of a lost civilization there, Atlantis, whatever else might have been before? Will it suddenly appear? I
+Better times coming, but it's going to get worse before it gets better. Yeah. Another fact. Please ask Ed when the ice, the Arctic and/or Antarctic melts. Will we find evidence? Do you suppose of a lost civilization there, Atlantis, whatever else might have been before? Will it suddenly appear?
 
 [01:34:10] Edward A. Dames:  
-Have not remote viewed, nor have any of my students or graduates that I know of remote viewed that art. So I don't.
+I have not remote viewed, nor have any of my students or graduates that I know of remote viewed that art. So I don't.
 
 [01:34:17] Art Bell:  
 Be an interesting project, though, wouldn't it?
@@ -1823,10 +1841,10 @@ Yeah, I really am enjoying the show. I'm Kay from Oklahoma.
 Hi, Kay.
 
 [02:00:48] Caller 11 (Kay):  
-Hi, Ed. Every time you come on the show, it seems like a blind person calls or some blind person calls, and you have said, like on your last show, that a blind person could learn to remote view. And what I'm curious to know is if I would buy the tapes, would I be able to do learn? I'm also totally blind. Would I be able to learn how to remote view, or do I need somebody that already knows, you know, the ropes, so to speak? You have
+Hi, Ed. Every time you come on the show, it seems like a blind person calls or some blind person calls, and you have said, like on your last show, that a blind person could learn to remote view. And what I'm curious to know is if I would buy the tapes, would I be able to do learn? I'm also totally blind. Would I be able to learn how to remote view, or do I need somebody that already knows, you know, the ropes, so to speak?
 
 [02:01:19] Edward A. Dames:  
-To have somebody, a sighted person who has viewed the tapes, help hold your hand through stage one. There's four stages that are important in remote viewing. You have to have a sighted person do that in stage one, and again in stage three. And that would take you about oh maybe four days to learn. After that, you're on your own.
+You have to have somebody, a sighted person who has viewed the tapes, help hold your hand through stage one. There's four stages that are important in remote viewing. You have to have a sighted person do that in stage one, and again in stage three. And that would take you about oh maybe four days to learn. After that, you're on your own.
 
 [02:01:43] Caller 11 (Kay):  
 You can do it on your own. Does it have to be a sighted person that knows about remote viewing, or do they just need to tell me what?

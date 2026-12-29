@@ -751,7 +751,13 @@ So in other words, it's likely this is a regular occurrence, nothing specific to
 Right, and I, I although I don't believe anyone's detected X-rays in Hale-Bopp yet, I don't think anyone's looked for it yet. I know there are proposals out there and plans to look for X-rays from Hale-Bopp when it gets a little bit closer.
 
 [00:54:30] Art Bell:  
-All right, this may be out on a limb time here, but I'll ask you about it. Uh huh. There are a lot of people who have theories about an energy that is in space, here, all around us. They call it zero point energy, and that an object traveling through space, a mass traveling through space, would interact with this energy, and could that be one explanation for a source of energy to produce the emission of X-rays?
+All right, this may be out on a limb time here, but I'll ask you about it.
+
+[00:54:34] Alan Hale:  
+Mm-hmm.
+
+[00:54:35] Art Bell:  
+There are a lot of people who have theories about an energy that is in space, here, all around us. They call it zero point energy, and that an object traveling through space, a mass traveling through space, would interact with this energy, and could that be one explanation for a source of energy to produce the emission of X-rays?
 
 [00:55:00] Alan Hale:  
 Well, I'm not really sure I can comment on that because I'm not really familiar with the idea. I kind of tend to discount it. Would not the Earth do the same thing?

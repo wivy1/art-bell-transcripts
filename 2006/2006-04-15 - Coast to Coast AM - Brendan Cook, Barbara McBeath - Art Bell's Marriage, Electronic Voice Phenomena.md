@@ -2536,13 +2536,19 @@ And I have one question. Okay, now you said you can do it yourself earlier. Now,
 All right. Good time to make a recommendation, if you would, folks.
 
 [02:15:04] Brendan Cook:  
-Any anything that records sound will
+Anything that records sound will work.
 
 [02:15:08] Caller 14 (Tracy):  
-Work. Okay, so I could just get like a regular tape recorder and put it in like in a room or something.
+Okay, so I could just get like a regular tape recorder and put it in like in a room or go and put
 
 [02:15:13] Brendan Cook:  
-If you do that, though, make sure you always use a brand new tape. Never reuse tapes.
+If you do that, though, make sure you always use a brand new tape.
+
+[02:15:18] Caller 14 (Tracy):  
+A brand new tape.
+
+[02:15:18] Brendan Cook:  
+Never reuse tapes.
 
 [02:15:20] Caller 14 (Tracy):  
 Okay, and I agree with the last. I was going to ask another question about the suicide. Now, like when people do commit suicide, can they get? Can I get in touch with them or, like, you know, do they say anything? I mean, I was just wondering.

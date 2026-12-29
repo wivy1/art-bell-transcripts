@@ -107,10 +107,22 @@ It it well, you'll be able to mine asteroids for precious metals, for water in s
 Right equals fuel, also. Yeah, I know water is very important, but in terms of actually mining from an asteroid, I'm kind of curious. Unless you've got a giant diamond, for example, or something much more, I don't know, worthy than what would it be? What would be worth mining it?
 
 [00:21:43] Richard C. Hoagland:  
-Well, it all depends on where. Remember, every single pound to support the ISS space station is taken up from the Earth. The cost, which is why we're looking at Musk and Branson and others for private space activities, is in the order of $10,000 per pound. It's more expensive to ship a pound of water to the space station than it is to take diamonds. Water.
+Well, it all depends on where. Remember, every single pound to support the ISS space station is taken up from the Earth. The cost, which is why we're looking at Musk and Branson and others for private space activities, is in the order of $10,000 per pound. It's more expensive to ship a pound of water to the space station than it is to take diamonds.
+
+[00:22:08] Art Bell:  
+Hmm.
+
+[00:22:09] Richard C. Hoagland:  
+Water in space-
 
 [00:22:09] Art Bell:  
 So what would be on an asteroid that would be worth enough to be doing it?
+
+[00:22:12] Richard C. Hoagland:  
+Water.
+
+[00:22:13] Art Bell:  
+Water?
 
 [00:22:13] Richard C. Hoagland:  
 If it's the right asteroid, if it's a carbonaceous chondrite, water is about 20% by weight of a whole class of asteroids, and we don't know. I mean, they're going to do spectral surveys and try to pick the right one. The problem with this little plan is you've got to get one that's around 500 tons. That's not a small boat.
@@ -1110,13 +1122,13 @@ Yeah,
 When you start combining it with the kind of experience you had, and then dead folks,
 
 [01:55:37] Whitley Strieber:  
-I can go beyond this. I can go farther out and still be telling the truth.
+I can go beyond this. I can go farther out and still be telling the truth. I could do that.
 
 [01:55:42] Art Bell:  
-Well, go where you need to go. Go where you want.
+Well, go where you need to go. Go, go where you want.
 
-[01:55:46] Whitley Strieber:  
-Let's go back to Lorie Barnes then. Tell her, tell you another experience she had. This was in 1954. She's now at this point in her life. She's a young woman. She's pregnant. She's at home alone one night. Her husband is an entertainer. He works at night. And all of a sudden, she hears a noise and looks up, and to her horror, these little dark blue figures are standing in a row in a line beside her bed, horrible creatures like frog-like. You know what they remind me of? Remember the movie Ghost.
+[01:55:45] Whitley Strieber:  
+All right. Let's go back to Lorie Barnes then. Tell her, tell you another experience she had. This was in 1954. She's now at this point in her life. She's a young woman. She's pregnant. She's at home alone one night. Her husband is an entertainer. He works at night. And all of a sudden, she hears a noise and looks up, and to her horror, these little dark blue figures are standing in a row in a line beside her bed, horrible creatures like frog-like. You know what they remind me of? Remember the movie Ghost.
 
 [01:56:26] Art Bell:  
 Ah yes.
@@ -1338,10 +1350,10 @@ Doctor John Lerman was his name.
 Okay, fine. And they both came on together and said, "Look, we opened up Whitley his ear, and we went after this thing." And I I'm not I know that I'm not exaggerating when I say the surgeon told us on air that as they approached this item, when they had you open, and he took the scalpel and went to actually cut where this thing was and remove it, and the damn thing moved.
 
 [02:24:58] Whitley Strieber:  
-Down. It moved.
+Down into-
 
-[02:25:00] Art Bell:  
-Yeah, that's right. Into an area where they said they didn't want to keep going because it was getting, I guess, near something very sensitive.
+[02:24:59] Art Bell:  
+It moved. Yeah, that's right. Into an area where they said they didn't want to keep going because it was getting, I guess, near something very sensitive.
 
 [02:25:09] Whitley Strieber:  
 No, it wasn't sensitive. It moved from the top of my ear all the way down into my earlobe, and the doctor said I'd have to cut your whole ear off to get
@@ -1638,10 +1650,10 @@ I think that we are all involved in this. I don't think it's just certain people
 And I think so. And I think it goes back since well, when people were writing on rocks, carving on rocks,
 
 [02:48:12] Whitley Strieber:  
-Absolutely from time immemorial, and we are part of. Well, you know, we're caterpillars, and they're butterflies. And I guess if you were a caterpillar and saw a butterfly, you might find it very disturbing looking. And we find these guys pretty hideous. But what that fellow said to Lorie Barnes one day, my dear, you will look just like us. I think is the future of many of us. I
+Absolutely from time immemorial, and we are part of. Well, you know, we're caterpillars, and they're butterflies. And I guess if you were a caterpillar and saw a butterfly, you might find it very disturbing looking. And we find these guys pretty hideous. But what that fellow said to Lorie Barnes one day, my dear, you will look just like us. I think is the future of many of us. I think that-
 
 [02:48:41] Art Bell:  
-Also very disturbing from my point of view. You're on the air with Whitley Strieber. Hello.
+Also very disturbing from my point of view. You're, you're on the air with Whitley Strieber. Hello.
 
 [02:48:47] Caller 5:  
 Hello.
@@ -1893,7 +1905,13 @@ What's that?
 Yes. What were they?
 
 [03:11:18] Whitley Strieber:  
-Why do you call them doctors? I'm curious.
+Why do you call them doctors?
+
+[03:11:20] Art Bell:  
+Yeah.
+
+[03:11:20] Whitley Strieber:  
+I'm curious.
 
 [03:11:26] Caller 8:  
 The book. Were they doctors or?

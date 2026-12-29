@@ -1111,10 +1111,10 @@ Well, you know, you hear it everywhere. Scientists seem to agree we only use a v
 That's right. They're exactly right, and it is tied to not only consciousness, but also to the our scientists call junk DNA. What they need to do is they need to re look at that and try to figure out a sequence to realign what they call junk DNA. Now, oh, this is such a huge subject, and I didn't think we'd get into this so quickly.
 
 [01:30:46] Art Bell:  
-Well, I
+Well, I just jump right in.
 
-[01:30:47] Alex Collier:  
-Just jump right in. Hey, it's okay. You know, I'm here to do it. We human beings have lived on this planet Earth for 22 million years. I want you to know that every person on this planet has a soul. Well, virtually every person on this planet has a soul.
+[01:30:48] Alex Collier:  
+But it's okay. Hey, it's okay. You know, I'm here to do it. We human beings have lived on this planet Earth for 22 million years. I want you to know that every person on this planet has a soul. Well, virtually every person on this planet has a soul.
 
 [01:31:10] Art Bell:  
 Can you define soul?
@@ -1303,7 +1303,13 @@ Yes.
 Okay. There's a whole other element to us, and that's our multi-dimensional souls. That they did not create. And in fact, the Andromedans themselves don't know exactly where the archetype of the original soul actually comes from.
 
 [01:47:51] Art Bell:  
-Aha! That's where I was. That's what I was going to. Okay. Next. In other words, do they worship a deity, or do they simply puzzle at creation that precedes them?
+Aha! That's where I was. That's what I was going to ask next.
+
+[01:47:55] Alex Collier:  
+Okay.
+
+[01:47:56] Art Bell:  
+In other words, do they worship a deity, or do they simply puzzle at creation that precedes them?
 
 [01:48:04] Alex Collier:  
 They puzzle after creation that precedes them, and they refer to it as the isness.
@@ -2182,7 +2188,13 @@ Yes, ma'am. By many different races.
 Okay. How does one know when they're being contacted?
 
 [02:46:16] Alex Collier:  
-I can't speak for the others. Mm-hmm. But my understanding is that they're physical.
+Well, I can't speak for the others.
+
+[02:46:17] Caller 13 (Cynthia):  
+Mm-hmm.
+
+[02:46:18] Alex Collier:  
+But my understanding is that they're physical.
 
 [02:46:21] Caller 13 (Cynthia):  
 Okay.
@@ -2305,7 +2317,13 @@ There's nothing we can do.
 Oh, that's
 
 [02:51:55] Alex Collier:  
-To hurt them. That's what they. What the purpose for doing this is to expose the fact that all the governments have been lying. Uh huh. That's the purpose is to expose them so that the people will finally see what has really been going on. And the governments will panic. They will totally panic.
+To hurt them. That's what they. What the purpose for doing this is to expose the fact that all the governments have been lying.
+
+[02:52:04] Caller 15 (Bob):  
+Uh huh.
+
+[02:52:05] Alex Collier:  
+That's the purpose is to expose them so that the people will finally see what has really been going on. And the governments will panic. They will totally panic.
 
 [02:52:15] Caller 15 (Bob):  
 Mm-hmm.

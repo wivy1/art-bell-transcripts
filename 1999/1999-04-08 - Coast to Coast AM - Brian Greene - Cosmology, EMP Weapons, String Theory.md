@@ -2030,10 +2030,19 @@ Straight-
 Down into the Earth.
 
 [02:46:42] Caller 7:  
-Straight down into the Earth, and I got sort of figured out I'd come out in Pakistan. Now, what point would gravity from Pakistan take and pull- Well, would you end up in the middle of the Earth if you jumped in the hole? Yeah, if you jumped in the hole, what would happen?
+Straight down into the Earth, and I got sort of figured out I'd come out in Pakistan. Now, what point would gravity from Pakistan take and pull- Well, would you end up in the middle of the Earth if you jumped in the hole?
+
+[02:47:00] Brian Greene:  
+Yeah, if you jumped in the hole, what would happen?
 
 [02:47:01] Art Bell:  
-Yeah, right. Good question.
+Yeah.
+
+[02:47:02] Caller 7:  
+Right.
+
+[02:47:02] Art Bell:  
+Good question.
 
 [02:47:03] Brian Greene:  
 It's a good question. What would happen is you'd actually start to oscillate up and down through the hole because you have the right idea.

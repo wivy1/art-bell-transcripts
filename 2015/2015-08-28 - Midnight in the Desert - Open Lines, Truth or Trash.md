@@ -2244,7 +2244,13 @@ All I can say is you're going to have to get.
 Okay.
 
 [01:17:16] Art Bell:  
-It's all a big mess when we're on speakerphone.  It just doesn't work.  Okay, sorry, can't do that. See, that's a lesson, everybody. Do not put it on speakerphone. Talk directly into your phone. Hello, Mike. Trying for Mike.
+It's all a big mess when we're on speakerphone.  It just doesn't work.
+
+[01:17:19] Caller 34 (Peter):  
+No, I got you on Skype right now.
+
+[01:17:21] Art Bell:  
+Okay, sorry, can't do that. See, that's a lesson, everybody. Do not put it on speakerphone. Talk directly into your phone. Hello, Mike. Trying for Mike.
 
 [01:17:34] Caller 35 (Mike):  
 Yes, can you hear me, Art?
@@ -3117,7 +3123,13 @@ Art, I've been wanting to tell you this story on the air for close to 20 years n
 Wow. Wow. All right. Well, no matter how you look at it, it's a cool story. You were doing that in your mind, and what a story. Excellent. All right. Let's go to. I think it's Jim. If he's there. Are you there, Jim? No, he's not. Let's go to Rob. Hello, Rob.
 
 [01:49:22] Caller 44 (Rob):  
-Hi. Hi. I'm calling from the land of the midnight sun in Anchorage, Alaska.
+Hi.
+
+[01:49:23] Art Bell:  
+Hi.
+
+[01:49:23] Caller 44 (Rob):  
+I'm calling from the land of the midnight sun in Anchorage, Alaska.
 
 [01:49:26] Art Bell:  
 Way up north.
@@ -3812,7 +3824,7 @@ This happened in 1974.
 Okay. Well, Boris Karloff died in 1969, so it's trash.
 
 [02:13:33] Art Bell:  
-Okay. Okay. Well, I'm afraid you lost that one, buddy. But we appreciate your attempt anyway. That was good, and that was a good catch there. Very good catch, jury. All right. Do we have time for more? I think we do.
+Okay. There you go. Okay. Well, I'm afraid you lost that one, buddy. But we appreciate your attempt anyway. That was good, and that was a good catch there. Very good catch, jury. All right. Do we have time for more? I think we do.
 
 [02:13:51] Art Bell:  
 Let's try Andy. Hello there, Andy, from somewhere. Yeah.

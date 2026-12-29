@@ -107,10 +107,10 @@ That's right. And well, and one thing that's really interesting is that NEAR Sho
 What a great memorial to Dr. Shoemaker, huh?
 
 [00:14:30] Linda Moulton Howe:  
-Oh, she and I, Dr. McFadden and I, were talking about this. I had interviewed him when those 21 objects slammed into Jupiter. I was at the Space Telescope Institute, and he was thrilled with being able to explore in the solar system from a geologist's point of view. And she had known Dr. Shoemaker, and she said that what we accomplished in the last five years, culminating this week on Eros, would have thrilled him. And that to have his name on this orbiter that has been so successful is a wonderful tribute.
+Oh, she and I, Dr. McFadden and I, were talking about this. I had interviewed him when those 21 objects slammed into Jupiter. I was at the Space Telescope Institute, and he was thrilled with being able to explore in the solar system from a geologist's point of view. And she had known Dr. Shoemaker, and she said that what we accomplished in the last five years, culminating this week on Eros, would have thrilled him. And that to have his name on this orbiter that has been so successful is a wonderful tribute to this man.
 
-[00:15:10] Art Bell:  
-You said it took photographs right until it impacted, right?
+[00:15:09] Art Bell:  
+Yes, it is. You said it took photographs right until it impacted, right?
 
 [00:15:14] Linda Moulton Howe:  
 That's right, the very last one.
@@ -1013,7 +1013,19 @@ And I have noticed because I'm a maintenance electrician, and one of the things 
 Right.
 
 [02:01:21] Caller 5:  
-And just something to do on the not quite so busy time, you can tie a 12-volt automotive wire light bulb across the two ends of this. Walk up on the field, up near the induction melting field, and boosh! There it is. If you get too close, pop.
+And just something to do on the not quite so busy time, you can tie a 12-volt automotive wire light bulb across the two ends of this. Walk up on the field, up near the induction melting field.
+
+[02:01:35] Art Bell:  
+And on-
+
+[02:01:36] Caller 5:  
+Boom!
+
+[02:01:36] Art Bell:  
+And ba-woosh!
+
+[02:01:38] Caller 5:  
+There it is. If you get too close, pop.
 
 [02:01:41] Art Bell:  
 That's really high power.

@@ -1102,10 +1102,16 @@ Oh, yes, yes, yes.
 Did you hear about the new quarters?
 
 [01:12:09] Art Bell:  
-Yes, they will carry individual state symbols. Symbols of what? What? Right, like Texas,
+Yes, they will carry individual state
 
-[01:12:18] Caller 15 (Ralph):  
-The Lone Star, and the California, the bear. Kind of scary stuff, isn't it?
+[01:12:15] Caller 15 (Ralph):  
+Symbols.
+
+[01:12:15] Art Bell:  
+Symbols of one kind or another.
+
+[01:12:17] Caller 15 (Ralph):  
+Right, like Texas, the Lone Star, and California, the bear. Kind of scary stuff, isn't it?
 
 [01:12:22] Art Bell:  
 Ah, I don't know. You know what I think we ought to have on ours here in Nevada? A flying saucer.
@@ -2985,19 +2991,34 @@ Well, then I'm not sure. I'm not sure they'd get the number right. I'll tell you
 Okay.
 
 [02:21:02] Art Bell:  
-Call my network during the day. Ah. At area code. Are you ready?
+Call my network during the day.
+
+[02:21:05] Caller 39 (Kay):  
+Ah.
+
+[02:21:05] Art Bell:  
+At area code. Are you ready?
 
 [02:21:07] Caller 39 (Kay):  
 Yep.
 
 [02:21:08] Art Bell:  
-541. Mm-hmm. 664-8829.
+541.
+
+[02:21:09] Caller 39 (Kay):  
+Mm-hmm.
+
+[02:21:09] Art Bell:  
+664-8829.
 
 [02:21:13] Caller 39 (Kay):  
 Good deal.
 
+[02:21:14] Art Bell:  
+Okay?
+
 [02:21:14] Caller 39 (Kay):  
-Okay. Thanks a lot.
+Thanks a lot.
 
 [02:21:15] Art Bell:  
 All right, you're welcome. Take care. They will have that info for you. In fact, call my network for any trivial reason, even to ask how the weather is in Oregon. Just kidding. West of the Rockies, you're on the air. Hello.

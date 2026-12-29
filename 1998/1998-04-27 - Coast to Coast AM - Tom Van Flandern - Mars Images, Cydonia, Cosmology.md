@@ -20,7 +20,13 @@ Would you mind giving the audience kind of a rundown on your background so they 
 Well, I'm a professional astronomer. I studied at Yale in the '60s. Have a doctorate in the specialty of celestial mechanics, which basically means computing orbits. But I've worked most of my career on the studies of the moon and planets of the solar system, the origins of those bodies and the small bodies of the solar system, such as comets and asteroids and meteors. And then some work on cosmology, the origin of the whole universe.
 
 [00:05:50] Art Bell:  
-Ah, your doctorate came from Yale University. Yeah. Oh, Yale. All right. Yale. Wow. And you have done this all your life. You are now retired?
+Ah, your doctorate came from
+
+[00:05:53] Tom Van Flandern:  
+Yale University.
+
+[00:05:54] Art Bell:  
+Yeah. Oh, Yale. All right. Yale. Wow. And you have done this all your life. You are now retired?
 
 [00:06:01] Tom Van Flandern:  
 Not quite retired yet. I'm still a consultant on global positioning system problems and that sort of thing. But I'm currently active in astronomy research and edit a journal that reports on research results every quarter. Also, of course, authored one book that you mentioned before the book Dark Matter, Missing Planets, and New Comets.

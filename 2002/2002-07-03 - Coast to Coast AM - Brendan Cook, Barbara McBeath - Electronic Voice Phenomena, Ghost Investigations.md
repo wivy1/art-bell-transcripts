@@ -949,11 +949,14 @@ Yeah, I've had a lot of stories from my callers and emailers about blankets bein
 [01:05:35] Jenny Nielsen (recording):  
 Did you just pull down the blanket?
 
-[01:05:36] Barbara McBeath (recording):  
-No,
+[01:05:37] Barbara McBeath (recording):  
+No.
 
-[01:05:36] Unknown Speaker 4 (recording):  
+[01:05:38] Unknown Speaker 4 (recording):  
 I did.
+
+[01:05:39] Art Bell:  
+Ooh.
 
 [01:05:39] Jenny Nielsen (recording):  
 Did you feel like a tug?

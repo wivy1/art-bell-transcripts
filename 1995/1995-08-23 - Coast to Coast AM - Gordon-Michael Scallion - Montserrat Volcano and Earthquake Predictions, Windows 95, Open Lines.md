@@ -223,13 +223,19 @@ When they were testing this and when the bombs went off in Hiroshima and Nagasak
 Yes. And where, where, where was your mother?
 
 [00:34:08] Caller 4 (Marcia):  
-My mother was in Milwaukee, Wisconsin. But if you recall, when they tested an atomic bomb in China, we were told that a nuclear cloud could come over the United States and that we would be exposed to radiation. It was above ground. I
+My mother was in Milwaukee, Wisconsin. But if you recall, when they tested an atomic bomb in China, we were told that a nuclear cloud could come over the United States and that we would be exposed to radiation. It was above ground.
 
 [00:34:28] Art Bell:  
-Recall. Yes.
+I recall. Yes.
 
 [00:34:29] Caller 4 (Marcia):  
-Yes. And I was seriously wondering how many other women in the country were affected during these years in 1945.
+Yes.
+
+[00:34:30] Art Bell:  
+Yes. Mm-hmm.
+
+[00:34:30] Caller 4 (Marcia):  
+And I was seriously wondering how many other women in the country were affected during these years in 1945.
 
 [00:34:39] Art Bell:  
 Well, it's hard to know. Actually, thank you. That was the year of my birth, 1945. Thank you very much. And I, boy, I'll tell you, that's a bit of a reach. There was atomic testing. Arguably, there was, there were higher levels of radioactivity in the atmosphere, and some of them, no doubt, reached Earth. But how on Earth you would conclude that this affected you or your mom? I'm not sure, and I'm not sure how you would ever ever make such a connection. West of the Rockies, you're on the air. Hi.
@@ -1030,10 +1036,16 @@ I'll say it right now because Louis Farrakhan represents a conservative black vi
 Well, I think you're I think you're you may be half right. Now I'm willing to suspend my opinion until I interview him. In other words, you're certainly right about his preaching blacks taking responsibility for themselves. You're right about that, but I'm not sure you're right that he doesn't blame whites. He's done some pretty big blaming of whites,
 
 [01:45:32] Caller 18:  
-But just but just to end up a black conservative that's conservative like you and conservative like you know the conservative wing of whatever the Republican Party is is just a puppet that's because my brother's conservative and he's black. It's just a puppet that's serving the existing power structure, I guess, for his but isn't going to get anything out of it himself or for his people. And so and so to me, there's no there's a there's an old joke about when the house catches on fire, all the field slaves are out in the field going really really slow, and then the house Negro, which I will use the N word, the house.
+But just but just to end up a black conservative that's conservative like you and conservative like you know the conservative wing of whatever the Republican Party is is just a puppet that's because my brother's conservative and he's black. It's just a puppet that's serving the existing power structure, I guess, for his but isn't going to get anything out of it himself or for his people. And so and so to me, there's no there's a there's an old joke about when the house catches on fire, all the field slaves are out in the field going really really slow, and then the house Negro, which I won't use the N word, the house Negro-
 
 [01:46:14] Art Bell:  
-All right, look, we look, sir. Hold it. We're out of time. at the bottom of the hour. I want you to hold on. Okay. All right, stay where you are. We'll come back to you after the break. We have a couple of questions.
+All right, look, we- look, sir. Hold it. We're out of time at the bottom of the hour. I want you to hold on.
+
+[01:46:19] Caller 18:  
+Okay.
+
+[01:46:19] Art Bell:  
+All right, stay where you are. We'll come back to you after the break. I have a couple of questions.
 
 [01:47:39] Art Bell:  
 From the high desert to the nation, here we are again. Hi, everybody. It is a beautiful, warm, star studded night in the desert, absolutely beautiful out here. As a matter of fact, when I get off the air at about four o'clock, it's a good time to go out take a walk. Oh, it is beautiful. West of the Rockies, you're back on the air again, sir. I was curious before you go on, as you described yourself, a black liberal. Why are you a listener to my program? Just curious.

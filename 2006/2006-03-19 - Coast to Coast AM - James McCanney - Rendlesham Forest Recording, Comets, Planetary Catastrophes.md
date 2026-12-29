@@ -258,16 +258,22 @@ What do they call it up there? Three minutes, maybe four.
 Maybe.
 
 [00:14:42] Art Bell:  
-Thank you very much. East of the Rockies, you're on the air.
+Thank you very much. East of the Rockies, you're on the air. Hello.
 
 [00:14:47] Caller 7:  
-Hello. Hi. Hi. East of the Rockies?
+Hi.
+
+[00:14:47] Art Bell:  
+Hi.
+
+[00:14:47] Caller 7:  
+Is this East of the Rockies?
 
 [00:14:48] Art Bell:  
-That be you? Yes.
+That'd be you, yes.
 
 [00:14:49] Caller 7:  
-Yes, I'm calling from Duluth.
+Yes, I'm calling from Duluth, Minnesota.
 
 [00:14:51] Art Bell:  
 Duluth, Minnesota.
@@ -342,10 +348,10 @@ Right.
 So same thing.
 
 [00:17:06] Art Bell:  
-I kind of agree with Honey here, who wrote to me. Uh huh.
+I kind of agree with Honey here, who wrote to me.
 
-[00:17:09] Caller 7:  
-What did Honey say?
+[00:17:08] Caller 7:  
+Uh-huh. What did Honey say?
 
 [00:17:10] Art Bell:  
 Honey said, you know, basically we need a woman in the White House, and I, you know, that's kind of a good idea.
@@ -375,10 +381,22 @@ Ah, hello, Art.
 Yes, yes, yes.
 
 [00:17:43] Caller 8 (Ricardo):  
-Good to speak with you, and finally speak with you after about three and a half years or more. My name is Ricardo from San Francisco. Yes. To speak with you about your back all the time and other things. Oh,
+Good to speak with you, and finally speak with you after about three and a half years or more.
+
+[00:17:48] Art Bell:  
+That long?
+
+[00:17:48] Caller 8 (Ricardo):  
+My name is Ricardo from San Francisco.
+
+[00:17:50] Art Bell:  
+Yes.
+
+[00:17:50] Caller 8 (Ricardo):  
+I used to speak with you about your back all the time and other things.
 
 [00:17:53] Art Bell:  
-Yes. Uh-huh.
+Oh, yes. Uh-huh.
 
 [00:17:54] Caller 8 (Ricardo):  
 Yeah, and you told me I should be in front of Congress answering questions once about UFOs and actually giving an answer to their questions.
@@ -2059,7 +2077,13 @@ All right, hold it right there.
 Once again, James McCanney. Welcome back, James. Been a wild show, huh?
 
 [02:11:03] James McCanney:  
-Oh, this is great. Yeah, we've covered a lot of territory.
+Oh, this is great.
+
+[02:11:04] Art Bell:  
+Yeah.
+
+[02:11:05] James McCanney:  
+We've covered a lot of territory, Art.
 
 [02:11:06] Art Bell:  
 You sure have. First-time caller line. Your turn to cover some territory with James. Hi.

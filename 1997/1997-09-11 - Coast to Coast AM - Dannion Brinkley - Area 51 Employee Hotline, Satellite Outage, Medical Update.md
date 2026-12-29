@@ -704,7 +704,13 @@ All right, but right now I want to know what's going to happen on July 20th, 199
 Okay, right, right on. In 1998, on that date, everything is going to be revealed about what happened on July 20th, 1986 to July 26, 1986, and how that relates to what is going on right now with the Mars material.
 
 [00:51:38] Art Bell:  
-All right, then if we must, let us back up. July of 1986. What occurred? Correct. What occurred then, please?
+All right, then if we must, let us back up. July of 1986. What occurred?
+
+[00:51:44] Caller 1 (Steve):  
+Correct.
+
+[00:51:44] Art Bell:  
+What occurred then, please?
 
 [00:51:46] Caller 1 (Steve):  
 The culmination of the original plan, and we are currently in the twelfth year of the new plan now.

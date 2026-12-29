@@ -605,7 +605,7 @@ And she would, I think, find what you've had to say here very helpful to her cau
 Oh, absolutely.
 
 [00:51:20] Art Bell:  
-Uh huh. All right, stand by. We're at the bottom of the hour. We'll be right back. William Henry is my guest. Stateline, Nevada, says, you know, Art, I'll bet J.C.'s dialing finger is raw by now. Good morning. It seems your guest is suggesting that there is one God, creator of everything, and then a sub God assigned to each universe, can it also be assumed that these lesser gods, were once mortal beings elevated through good deeds to the position they now occupy? Does that fit in, William?
+Uh huh. All right, stand by. We're at the bottom of the hour. We'll be right back. William Henry is my guest. Stateline, Nevada, says, you know, Art, I'll bet J.C.'s dialing finger is raw by now. Good morning. It seems your guest is suggesting that there is one God, creator of everything, and then a sub God assigned to each universe, can it also be assumed that these lesser gods, all in quotes, were once mortal beings elevated through good deeds to the position they now occupy? Does that fit in, William?
 
 [00:52:05] William Henry:  
 That works for me.

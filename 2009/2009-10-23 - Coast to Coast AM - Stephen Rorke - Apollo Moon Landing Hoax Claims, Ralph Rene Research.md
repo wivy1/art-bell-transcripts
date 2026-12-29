@@ -152,10 +152,16 @@ Well, if you look at the history of our own country, there are some secrets, let
 Yeah, I'm sure that's fair. Okay, now a big one, another big one, and that is, hasn't the whole issue been settled by the moon hoax theory debunkers? In other words, we've sent up satellites that have done a lot of high definition meandering about the moon since that time, and have there or have there not been photographs showing? I don't know the American flag or the footsteps or pieces and parts that were left from the moon landing. Do we or do we not have that evidence?
 
 [00:38:16] Stephen Rorke:  
-Well, yes, there have been, in fact, Lunar Reconnaissance Orbiter photos taken, photographing the Apollo sites. If we look to NASA launching the LRO to take pictures with a resolution of 0.5 meters per pixel, this LRO took photos of the landing sites, but the artifacts imaged are only a few pixels in size, and here's where the difficulty comes in: they are indistinguishable from boulders. Now, of course, people often look for confirmation, not information. So, as you stated, when people who absolutely believe we did not go, they'll look at this and they'll see smudges and blurs and say that's not the landing sites. For people who absolutely believe we did go, they'll say, "Look, it's the landing site." But if we look directly,
+Well, yes, there have been, in fact, Lunar Reconnaissance Orbiter photos taken, photographing the Apollo sites. If we look to NASA launching the LRO to take pictures with a resolution of 0.5 meters per pixel, this LRO took photos of the landing sites, but the artifacts imaged are only a few pixels in size, and here's where the difficulty comes in: they are indistinguishable from boulders. Now, of course, people often look for confirmation, not information. So, as you stated, when people who absolutely believe we did not go, they'll look at this and they'll see smudges and blurs and say that's not the landing sites. For people who absolutely believe we did go, they'll say, "Look, it's the landing site."
+
+[00:39:14] Art Bell:  
+Mm-hmm.
+
+[00:39:15] Stephen Rorke:  
+But if we look directly at the evidence
 
 [00:39:16] Art Bell:  
-Interestingly though, Doctor, when we see some stuff on Mars, for example, we say, "My God, there's Mickey Mouse!" Look, or there's a human hand or a skull, and people see that, but they're so right.
+But interestingly though, Doctor, when we see some stuff on Mars, for example, we say, "My God, there's Mickey Mouse!" Look, or there's a human hand or a skull, and people see that, but they're so right.
 
 [00:39:31] Stephen Rorke:  
 You're right. But if I could continue on this path because it's quite interesting to consider that when quite ironically the LRO photos new discrepancies that I'm discussing, where it appears these are only a few pixels in size. It was promoted that the space probes SELENE and Clementine photographed a soil disturbance, supposedly caused by Apollo 15's engine plume spreading out across the descent path.

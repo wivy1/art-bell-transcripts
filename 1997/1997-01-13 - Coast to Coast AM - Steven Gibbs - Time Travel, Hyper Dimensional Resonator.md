@@ -76,10 +76,10 @@ Yeah, from the future. And it was really strange because as soon as I started re
 Start work.
 
 [00:05:09] Steven Gibbs:  
-And to start to do research on this time travel stuff. And from that-
+And to start to do research on this time travel stuff. And from that, from that point on-
 
 [00:05:15] Art Bell:  
-Man, how totally weird! I mean, when you read this letter, did it reference enough things about you so that you knew whoever it was had to know you?
+Oh man, how, how totally weird! I mean, when you read this letter, did it reference enough things about you so that you knew whoever it was had to know you?
 
 [00:05:29] Steven Gibbs:  
 And yes, it did. Well, it said stuff about oh, about pyramids and stuff like that. But it was enough to let me know that it was my other self. Yeah, it was no question about it.
@@ -707,7 +707,7 @@ Oh yeah, yeah, I've run into some people who have wanted to see what the 21st ce
 Really?
 
 [00:34:49] Steven Gibbs:  
-He- yeah, this guy had bought a unit from me back in, I think it was '92 or '93, and he had bought a ton of crystals from me to use in connection with it. I mean, he bought something like, oh gee, $50 or $60 worth of double-terminated quartz crystals to use in connection with it because he wanted to be guaranteed the assurance that he was going to go physically.
+He- yeah, this guy had bought a unit from me back in, I think it was '92 or '93, and he had bought a ton of crystals from me to use in connection with it. I mean, he bought something like, oh geez, must have been $50 or $60 worth of double-terminated quartz crystals to use in connection with it because he wanted to be guaranteed the assurance that he was going to go physically.
 
 [00:35:23] Art Bell:  
 All right. Well, all right. Look, we will get to that. We're at the top of the hour. Relax. You've got several minutes. Grab a cup of coffee. We'll come back and continue with this time travel. This is a man who manufactures, has built, and now manufactures time machines, real physical time machines. His name is Steven Gibbs. I'm Art Bell, and this is CBC.
@@ -3622,7 +3622,13 @@ How are you tonight?
 I am fine.
 
 [02:54:45] Caller 31 (Fred):  
-Man, are you hard to get a hold of? Well, I've heard that so many times with so many people. I've been keeping a list. I've been listening to you for about a month. A good friend of mine told me about you, and I've got four things, if I might.
+Man, are you hard to get a hold of!
+
+[02:54:49] Art Bell:  
+Well, you're-
+
+[02:54:49] Caller 31 (Fred):  
+I've heard that so many times with so many people. I've been keeping a list. I've been listening to you for about a month. A good friend of mine told me about you, and I've got four things, if I might.
 
 [02:55:04] Art Bell:  
 All right.

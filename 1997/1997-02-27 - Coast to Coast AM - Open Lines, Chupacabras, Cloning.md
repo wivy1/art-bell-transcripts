@@ -352,10 +352,16 @@ Okay. My name is Derek from L.A.
 Yes, sir.
 
 [00:36:34] Caller 6 (Derek):  
-I would want to talk a little bit about the whole Gulf War syndrome thing. I'm curious, why would it be that they would cover up something so? I mean, that there's so much documentation, there's so much information, and there are so many people that are sick, and it's obviously communicable. Why would they be covering it up instead of
+I would want to talk a little bit about the whole Gulf War syndrome thing. I'm curious, why would it be that they would cover up something so? I mean, that there's so much documentation, there's so much information, and there are so many people that are sick, and it's obviously communicable. Why would they be covering it up instead of...
+
+[00:36:58] Art Bell:  
+Money.
+
+[00:36:58] Caller 6 (Derek):  
+Hmm?
 
 [00:36:59] Art Bell:  
-Money?
+Money.
 
 [00:37:00] Caller 6 (Derek):  
 Do you think it's only money?
@@ -1257,7 +1263,13 @@ Well, I'm revolted because I'm alone, and Shannen Doherty.
 Ah, yes.
 
 [01:29:50] Caller 15:  
-She's ugly. Well, she's has an ugly personality. Otherwise, she would be very good looking.
+She's ugly.
+
+[01:29:52] Art Bell:  
+Well, she's had a...
+
+[01:29:53] Caller 15:  
+She has an ugly personality. Otherwise, she would be very good looking.
 
 [01:29:59] Art Bell:  
 Well, yeah, that's the way I look at it. I've got a photograph of her here. It never talks. It never gives me lip. It never says anything to me. It just sits there, looking really nice. And you know, this was, I think, when she was like about 19 or 20. Boy, did she have a baby, beautiful face. Oh, very beautiful, man or man. But yeah, I, you know, I know. I talk to a lot of industry inside people, and they say that she's got, she's really foul-tempered. you know, a brat. That's what they say. I don't. I don't know. Maybe. I mean, maybe she's all right.
@@ -1971,7 +1983,13 @@ Oh God.
 Exactly. Exactly.
 
 [01:59:23] Caller 43:  
-He would push the button immediately. Uh huh. Oh Lord.
+He would push the button immediately.
+
+[01:59:25] Art Bell:  
+Uh-huh.
+
+[01:59:26] Caller 43:  
+Oh Lord.
 
 [01:59:27] Art Bell:  
 Love God or die.

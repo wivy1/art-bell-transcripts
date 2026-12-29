@@ -1538,13 +1538,19 @@ Hi there. You know, you just connected when I was speaking into the phone while 
 That's how we do it here. We just pick up lines, sir. So
 
 [01:56:31] Caller 16:  
-Yes, I did turn off my radio. So
+Yes, I did shut off my radio, so won't have that in the background.
 
 [01:56:34] Art Bell:  
 Good for you. Go ahead. Ed's listening. So go ahead.
 
 [01:56:38] Caller 16:  
-Well, I'd like to talk about something, and do you have a question? I want to ask Ed about it.
+Well, I'd like to talk about something, and
+
+[01:56:44] Art Bell:  
+Do you have a question?
+
+[01:56:45] Caller 16:  
+I want to ask Ed about it.
 
 [01:56:46] Art Bell:  
 Good. Go ahead.

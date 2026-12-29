@@ -1550,25 +1550,25 @@ To run a pump. And he's correct. And that's where I... You almost have to have a
 Well, there's many ways to have a serious problem. You're just mentioning one.
 
 [01:53:38] Art Bell:  
-Okay. All right. Thank you very much, caller. Wildcard line, you're on. Whoops, would have been on the air. East of the Rockies, you're on the air with Scott Portzline. Hello. Oh,
+Okay. All right. Thank you very much, caller. Wildcard line, you're on. Whoops, would have been on the air. East of the Rockies, you're on the air with Scott Portzline. Hello.
 
-[01:53:48] Caller 19 (Nate):  
-Let me turn off the
+[01:53:47] Caller 19 (Nate):  
+Oh, let me turn off the radio. Hello?
 
 [01:53:50] Art Bell:  
-Radio. That's good. Yes, hello.
+That's good. Yes, hello.
 
 [01:53:52] Caller 19 (Nate):  
-Yeah, this is Nate in Centennial.
+Yeah, this is Nate in San Antonio.
 
 [01:53:55] Art Bell:  
 Centennial, where is that?
 
 [01:53:56] Caller 19 (Nate):  
-San Antonio, Texas. Oh,
+San Antonio, Texas.
 
 [01:53:58] Art Bell:  
-Okay. Oh, San Antonio.
+Oh, okay. Oh, San Antonio.
 
 [01:53:59] Caller 19 (Nate):  
 Yeah, sorry. I'm sorry. Oh, that this isn't what I was calling about, but that thing that fell from the sky.

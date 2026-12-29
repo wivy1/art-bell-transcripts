@@ -863,7 +863,13 @@ Yes, Cat.
 First of all, congratulations to Mr. Koontz for coming up with a probable answer to the infamous mystery of the lost sock. The question: Have you ever considered, sir, the possibility that the human body is nothing but a mass of sensors? The brain is nothing but a loosely programmed microprocessor, and that the memory is the soul, or whatever you wish to call it. And there's a very good reason for that question.
 
 [02:24:12] Dean Koontz:  
-Have I ever considered that? Yes, certainly. And I mean, you can take it one step further. And well, no, I won't take it that one step further. What was the reason you asked that question?
+Have I ever considered that?
+
+[02:24:14] Caller 1 (Cat):  
+Yes.
+
+[02:24:15] Dean Koontz:  
+Certainly. And I mean, you can take it one step further. And well, no, I won't take it that one step further. What was the reason you asked that question?
 
 [02:24:25] Caller 1 (Cat):  
 Well, there are people who have great mass losses of brain due to water on the brain, and they still function normally.

@@ -620,7 +620,13 @@ By the way, most of those that you trained, Ed, were they? A lot of them were-th
 They were mixed bag. There were senior noncommissioned officers. They were army civilian intelligence operators, and they were officers.
 
 [00:36:29] Art Bell:  
-Got it. All right, it's a short hour, Ed. It's almost over, and as always, I want to give you a chance to plug whatever you want to plug right now.
+Got it.
+
+[00:36:29] Edward A. Dames:  
+All-
+
+[00:36:30] Art Bell:  
+All right, it's a short hour, Ed. It's almost over, and as always, I want to give you a chance to plug whatever you want to plug right now.
 
 [00:36:37] Edward A. Dames:  
 I'm a teacher, a professional educator. I teach on the web at `learnrv.com`, and if you're interested in the products themselves, there's a toll-free number to dial, and you can buy those products, and you will learn remote viewing.

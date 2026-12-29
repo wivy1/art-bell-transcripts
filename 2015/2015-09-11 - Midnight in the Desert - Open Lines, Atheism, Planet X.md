@@ -1410,7 +1410,7 @@ Well, they exist.
 Let's
 
 [01:03:34] Caller 16 (Johnny):  
-I think
+I think the FEMA camps are out there.
 
 [01:03:34] Art Bell:  
 Let's talk about it. FEMA FEMA camps, right?
@@ -2143,7 +2143,13 @@ I'm not on anybody's side. I'm waiting for you to take up your side.
 I'm waiting to hear what what is your religion? What is your belief? Let's have a discussion about that.
 
 [01:32:16] Caller 23 (His Holy Eminence Junior):  
-We do not put a name on our Creator. It is the God of love, the God of light. It is not the God of darkness. It is not Satan. It is not the devil.
+We do not put a name on our Creator. It is the God of love, the God of light. It is not the God of darkness.
+
+[01:32:23] Caller 15 (Matt):  
+God of love. Hey.
+
+[01:32:24] Caller 23 (His Holy Eminence Junior):  
+It is not Satan. It is not the devil.
 
 [01:32:27] Caller 15 (Matt):  
 Hey, where was your love that we really needed when John F. Kennedy was assassinated? Where was that? If that can go ahead and move mountains and whatnot,
@@ -2158,7 +2164,13 @@ If really any of that?
 It's natural as life.
 
 [01:32:42] Caller 15 (Matt):  
-I never said I was a materialistic person. I'm actually a very giving person. Think you can be a nice person and do good things, and you don't have to go ahead and tout because Jesus told me so. I think that just
+I never said I was a materialistic person. I'm actually a very giving person.
+
+[01:32:45] Caller 23 (His Holy Eminence Junior):  
+An atheist is a materialist.
+
+[01:32:46] Caller 15 (Matt):  
+I think you can be a nice person and do good things, and you don't have to go ahead and tout because Jesus told me so. I think that just
 
 [01:32:55] Caller 23 (His Holy Eminence Junior):  
 You're the person using names and labels, sir.

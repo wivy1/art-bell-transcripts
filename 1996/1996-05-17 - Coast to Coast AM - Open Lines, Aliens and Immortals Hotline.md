@@ -415,7 +415,19 @@ A vampire bat suck all the blood out of a goat?
 I don't know. They don't.
 
 [00:37:09] Art Bell:  
-Yeah, no, they don't. So see, it's not that, and there are. It's not just one or two or ten. It's hundreds of animals, and I have seen endless pictures, video from Mexico. Yeah, it's true. There's really something out there. Oh, Gary. And it wants you.
+Yeah, no, they don't. So see, it's not that, and there are. It's not just one or two or ten. It's hundreds of animals, and I have seen endless pictures, video from Mexico.
+
+[00:37:20] Caller 6 (Barbie):  
+It's true, huh? It's real.
+
+[00:37:21] Art Bell:  
+Yeah, it's true. There's really something out there.
+
+[00:37:23] Caller 6 (Barbie):  
+Oh, it's scary.
+
+[00:37:24] Art Bell:  
+Yeah, you bet. And it wants you.
 
 [00:37:27] Caller 6 (Barbie):  
 No, not me.
@@ -595,10 +607,16 @@ Yes, Art. This is your first caller 14 years ago down in Las Vegas. How are you 
 I'm doing great, thank you.
 
 [00:42:23] Caller 9:  
-Well, you certainly developed a lot of things since we chatted over in the Union Plaza. Yes, morning. It was called the
+Well, you certainly developed a lot of things since we chatted over in the Union Plaza.
 
-[00:42:30] Art Bell:  
-Union Plaza then.
+[00:42:28] Art Bell:  
+Yes.
+
+[00:42:29] Caller 9:  
+Mornings.
+
+[00:42:29] Art Bell:  
+It was called the Union Plaza then.
 
 [00:42:32] Caller 9:  
 That's right. Well, that was in those days. Now it's the new plaza.
@@ -2220,10 +2238,10 @@ Well, we-I work with a large telecommunications company, and they have been impl
 Other words, you're trying to suggest that a machine may be making decisions on its own.
 
 [01:54:07] Caller 31:  
-It's actually getting consciousness. They think the best they can figure out. It's just okay. Where is where
+It's actually getting consciousness, they think, the best they can figure out. It's just-
 
-[01:54:14] Art Bell:  
-Is no? This is fascinating. Where is this again, please?
+[01:54:13] Art Bell:  
+Okay, where is- where is- no, this is fascinating. Where is this again, please?
 
 [01:54:17] Caller 31:  
 Well, it's happened at several places. The lab guys that come from well, it used to be AT&T. It's Lucent now.

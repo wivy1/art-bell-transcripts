@@ -1926,7 +1926,7 @@ It's not a last name. It's my - it's two names. First and middle. I go by my two
 Got it. Yeah, got it.
 
 [02:21:02] Caller 6:  
-Okay, I have some extremely intense information that is like it's gonna set all of what you're saying just like at another level. And it's phenomenal stuff.
+Okay, I have some extremely intense information that is like it's gonna set all of what you're saying just like at another level. And it's phenomenal stuff, I have to say.
 
 [02:21:19] Art Bell:  
 All right, well, we don't have a lot of time, so you're going to have to lay it on us.

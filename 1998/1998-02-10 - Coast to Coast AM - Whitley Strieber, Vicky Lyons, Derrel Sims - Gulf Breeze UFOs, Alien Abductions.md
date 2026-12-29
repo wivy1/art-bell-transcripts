@@ -1535,7 +1535,13 @@ All right. I do. Thank you very much, and good luck to you. Here's the fax, Derr
 Well, that's entirely possible. I'm. I have to. I have to address this two ways. Number one, I'm a Christian, and I am. I hope a pretty good Bible student have been for many years, and am very interested in that and fascinated with it. The second area I have to address is fact. I'm also an investigator. Investigator does just that. They find evidence. They don't come to conclusions and then go looking for it. They find evidence.
 
 [02:08:10] Art Bell:  
-They find evidence. Right. All right. But along that line, then from Hawaii, the following: With the aliens possessing such advanced technical capabilities, wouldn't it be rather easy for them to create a false memory that we would be unable to unlock, even with hypnosis and regression, and that in fact the information Mr. Sims is bringing forth might just as likely be planted?
+They find evidence.
+
+[02:08:10] Derrel Sims:  
+That's what I'm doing.
+
+[02:08:11] Art Bell:  
+Right. All right. But along that line, then from Hawaii, the following: With the aliens possessing such advanced technical capabilities, wouldn't it be rather easy for them to create a false memory that we would be unable to unlock, even with hypnosis and regression, and that in fact the information Mr. Sims is bringing forth might just as likely be planted?
 
 [02:08:37] Derrel Sims:  
 Well, this is entirely possible. One of the things that was rather amusing in the mass abduction event is I had given Dale a posthypnotic suggestion as well that if he ever came into contact with these beings, to take control of him the same way they do us, and he did. And it was amazing to me that the beings that were present giving the being instructions to get Dale out of the area, the being couldn't do it, and the being was just shaking because Dale was giving it commands mentally, the same way that they give them to us. That suggests to me that the neurology of the beings, especially the smaller ones, seems to be very simplistic and very easy to maneuver. The beings themselves, in my opinion, just based on what I'm finding, seems to have an enormous hierarchy. The ones that we normally come into contact with and see are really low end of the food chain. There's no question of that. But to address back in the other direction for this other guy's question and for this person, there are a few cases where angelic beings apparently, or at least reportedly, and I have to use that term "reported" because we don't know. Reportedly, show up on occasion. This is usually pretty rare when you hear these stories. But in cases where that has occurred, the alien presence, regardless of their rank or ability or whatever they are, they hightail it. Now that, to me, signals some real interesting things. If the story is true, it does.
@@ -2027,13 +2033,19 @@ Alien Encounters.
 I believe I know the book.
 
 [02:45:11] Caller 7 (Jeff):  
-And one of his claims was that a Christian cannot be abducted, which that is
+And one of his claims was that a Christian cannot be abducted, which-
 
 [02:45:15] Derrel Sims:  
-Not true.
+That is not true.
 
 [02:45:16] Caller 7 (Jeff):  
-Okay. That is not. I thought the same thing too, and I've recently had some experiences in my dreams, and I am a Christian, which led me to believe that perhaps he was wrong. I'm not going to go into that, but-
+Okay.
+
+[02:45:16] Derrel Sims:  
+That is not an accurate statement.
+
+[02:45:17] Caller 7 (Jeff):  
+And I thought the same thing too, and I've recently had some experiences in my dreams, and I am a Christian, which led me to believe that perhaps he was wrong. I'm not going to go into that, but-
 
 [02:45:33] Derrel Sims:  
 Of course, it's not the place to argue it.
@@ -2138,7 +2150,7 @@ And I was abducted when I was five years old. That I remember, I didn't remember
 Right.
 
 [02:52:00] Caller 11 (George):  
-For a UFO, it'd be a stone throw from Area 51. And I was told to keep my mouth shut. And I said no. I wanted it on record. And it was put on record with my knowledge that if I didn't keep my mouth shut, I'd go the psycho ward, which I did. And then I was drummed out of the service. But anyway, when I was on this thing, there was five. Encountered what I took to be an angel or a deity of some type or sort because of the way I was just overwhelmed with abundant love, and this thing was just so radiant; it was a light source. And I've heard that's the way angels come sometimes as an energy source or a form of energy. And I just wondered what your guest, if he's heard anything about these things, and if he'd like to contact me later, he can do so.
+For a UFO, it'd be a stone throw from Area 51. And I was told to keep my mouth shut. And I said no. I wanted it on record. And it was put on record with my knowledge that if I didn't keep my mouth shut, I'd go the psycho ward, which I did. And then I was drummed out of the service. But anyway, when I was on this thing, there was five of them. I encountered what I took to be an angel or a deity of some type or sort because of the way I was just overwhelmed with abundant love, and this thing was just so radiant; it was a light source. And I've heard that's the way angels come sometimes as an energy source or a form of energy. And I just wondered what your guest, if he's heard anything about these things, and if he'd like to contact me later, he can do so.
 
 [02:53:08] Art Bell:  
 Well, actually, the other way around-you can contact him. We're hearing a lot of that, and I'm still pretty mixed up internally, Derrel. I've got to tell you, with regard to the spiritual side of this, very mixed up about this.

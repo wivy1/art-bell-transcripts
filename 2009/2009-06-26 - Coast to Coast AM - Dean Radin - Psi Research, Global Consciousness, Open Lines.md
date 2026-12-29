@@ -455,7 +455,13 @@ That's true.
 So from the casino's point of view, it was great. It was like a good reason to attract people: "Come for full moon madness," and that sort of thing.
 
 [01:05:00] Art Bell:  
-Ah, all right. I want to ask you about this. It's fascinating to me. I don't know a thing about it, but it's on the little sheet that they give me before the show, and it says if somebody wants to experiment with a FieldREG system, like the eggs used in the Global Consciousness Project, somebody now apparently is making some kind of device that you can buy. I hadn't heard a word about this. What? Tell me about it.
+Ah, all right. I want to ask you about this. It's fascinating to me. I don't know a thing about it, but it's on the little sheet that they give me before the show, and it says if somebody wants to experiment with a field, a FieldREG system,
+
+[01:05:15] Dean Radin:  
+Mm-hmm.
+
+[01:05:16] Art Bell:  
+Like the eggs used in the Global Consciousness Project, somebody now apparently is making some kind of device that you can buy. I hadn't heard a word about this. What? Tell me about it.
 
 [01:05:32] Dean Radin:  
 As you know, the program, the research program at Princeton, closed a few years ago when the primary professor retired.
