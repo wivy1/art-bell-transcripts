@@ -215,7 +215,13 @@ Well, the military likes to have lots of toys, and of course, the corporations l
 Yes.
 
 [00:14:18] Michio Kaku:  
-And the military talks about escalation dominance, world dominance, you know, dominating the world from outer space. Yes. As the generals would like. There's a military document called Vision for 2020. It's on the web. Type Vision for 2020 on your computer, and you'll see they're talking about world domination, dominate the world from outer space to protect the haves from the have-nots.
+And the military talks about escalation dominance, world dominance, you know, dominating the world from outer space.
+
+[00:14:25] Art Bell:  
+Yes.
+
+[00:14:25] Michio Kaku:  
+As the generals would like. There's a military document called Vision for 2020. It's on the web. Type Vision for 2020 on your computer, and you'll see they're talking about world domination, dominate the world from outer space to protect the haves from the have-nots.
 
 [00:14:41] Art Bell:  
 Uh-huh.

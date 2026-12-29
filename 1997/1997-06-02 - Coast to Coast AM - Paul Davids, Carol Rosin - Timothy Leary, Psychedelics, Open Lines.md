@@ -1253,10 +1253,16 @@ Well, you know it would be no good anymore. You know the shelf life of this stuf
 How do you think this movie is going to be received?
 
 [01:50:43] Paul Davids:  
-With conflict, controversy, differences of opinion, arguments, much as Roswell was, actually, Art. I mean, you've been at the forefront of the UFO controversy in America here,
+With conflict, controversy, differences of opinion, arguments, much as Roswell was, actually, Art. I mean, you've been at the forefront of
 
-[01:51:00] Art Bell:  
-Oh yes,
+[01:50:57] Art Bell:  
+Oh yes.
+
+[01:50:58] Paul Davids:  
+Of the UFO controversy in America here,
+
+[01:50:59] Art Bell:  
+Yes. Oh yes,
 
 [01:51:01] Paul Davids:  
 And I had tremendous opposition in trying to get Roswell made. It took me four years of struggle to finally get the picture made.

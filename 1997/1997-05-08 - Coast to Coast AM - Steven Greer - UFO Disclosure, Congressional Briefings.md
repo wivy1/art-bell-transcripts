@@ -640,10 +640,40 @@ Right.
 What's been going on there lately, Doctor? Phoenix has seemed a lot like Mexico City.
 
 [01:17:41] Steven Greer:  
-I know it. Well, you know, the event that started to kick that off on April 13th, we haven't talked about this. It was a CE5 in the sense that we just arrived there. Our team had just arrived there-a man from England, or people from Denver, and myself-to do a composite video of UFO images, which we gave to these members of Congress, and we landed and were doing some of our protocols when this huge wave kicked off and ended up being filmed and was on all the major news stations. Now that may be a coincidence, I don't know. But what's strange about it is that for a long, it was epicentered was over South Mountain area where our hotel was, and it was quite an interesting event. We were actually in Phoenix when that happened. Now that may just be a coincidence, but it seems a little strange by twice. And that's the kinds of things that we're doing and are doing all over the world. You know, we were in Mexico and had one of these two to three football field in diameter or triangular things silently come over, vectored in, signaled to us, circled us, and descended as if it were going to land. It did not land, but it came within about four or five hundred feet. And all the while, we had three of our members of our team simultaneously, while we were looking at this thing visually, remote viewing the man who was pretty much the commander on this craft. And we all got the same information
+I know it. Well, you know, the event that started to kick that off on April 13th, we haven't talked about this. It was a CE5 in the sense that we just arrived there. Our team had just arrived there-a man from England, or people from Denver, and myself-to do a composite video of UFO images, which we gave to these members of Congress, and we landed and were doing some of our protocols when this huge wave kicked off and ended up being filmed and was on all the major news stations. Now that may be a coincidence, I don't know. But what's strange about it is that for a long, it was epicentered was over South Mountain area where our hotel was, and it was quite an interesting event. We were actually in Phoenix when that happened. Now that may just be a coincidence, but it seems a little strange by twice. And that's the kinds of things that we're doing and are doing all over the world. You know, we were in Mexico and had one of these two to three football field in diameter or triangular things silently come over, vectored in, signaled to us, circled us, and descended as if it were going to land. It did not land, but it came within about four or five hundred feet. And all the while, we had three of our members of our team simultaneously, while we were looking at this thing visually, remote viewing the man who was pretty much the commander on this craft. And we all got the same information about that.
 
 [01:19:08] Art Bell:  
-About that, Doctor. I have had one UFO incident in my life: triangular craft, silent, floating, not flying. Right. It came directly over me. My wife was with me at the time. There's no question about it. It was 150 feet above me, and it was massive. They are. I mean, massive. It could absolutely classic stars and moon disappear. This thing floats above me, and I stood there for five minutes and watched it go out across my valley. Now I live near Area 51. Right. So I guess I would ask you, when I'm seeing that, am I seeing something probably, piloted by a human being, or am I seeing something else?
+Doctor, I have had one UFO incident in my life: triangular craft, silent, floating, not flying.
+
+[01:19:13] Steven Greer:  
+Yes. Right.
+
+[01:19:14] Art Bell:  
+It came directly over me. My wife was with me at the time. There's no question about it. It was 150 feet above me, and it was massive.
+
+[01:19:22] Steven Greer:  
+They are massive.
+
+[01:19:22] Art Bell:  
+I mean, massive. It could- Absolutely classic. Stars and moon disappear. This thing
+
+[01:19:26] Steven Greer:  
+Right.
+
+[01:19:27] Art Bell:  
+floats above me, and I stood there for five minutes and watched it go out across my valley.
+
+[01:19:32] Steven Greer:  
+Right.
+
+[01:19:32] Art Bell:  
+Now I live near Area 51.
+
+[01:19:33] Steven Greer:  
+Right.
+
+[01:19:34] Art Bell:  
+So I guess I would ask you, when I'm seeing that, am I seeing something probably, piloted by a human being, or am I seeing something else?
 
 [01:19:48] Steven Greer:  
 Could be either. And I'll tell you, you'd really have to. I'd have to be there to know. And this is one of the problems: is that if you're in an area where there are a lot of ARVs or alien reproduction vehicles going about, you may be seeing our stuff, or you may be seeing an extraterrestrial object that's been retrieved, that's being test flown, or you may be seeing the real ET craft is doing reconnaissance of what we're doing. And it's very different. It's a confusing and I think, quite frankly, the situation, the picture has been intentionally obfuscated and muddied, so that people really don't know what the hell's going on. And it's, I think that it takes a tremendous amount of patience and research. One of the reasons we do a lot of the work that we're doing outside of areas such as Area 51 is so, for example, we go to the backside of these remote areas of volcanoes in Latin America and Mexico and what have you. Right. Is because we feel there's a higher likelihood that the encounters we'll have there will be extraterrestrial in origin rather than a test operation from something flying out of Edwards or Nellis or what have you. And that's one of the reasons why you often see our reports originate out of these third world countries. Okay,

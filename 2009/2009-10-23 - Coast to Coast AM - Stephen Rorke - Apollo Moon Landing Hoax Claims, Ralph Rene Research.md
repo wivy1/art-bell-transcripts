@@ -253,7 +253,7 @@ Oh, for that, yes. Let's do it. What is it? Cut nine.
 Cut nine. Yep.
 
 [00:54:27] Art Bell:  
-Cut nine. All right. At the studio, if they're quick and nimble, let's have cut nine.
+Cut nine. All right. At the studio, if they're quick and nimble, let's have- let's have cut nine.
 
 [00:54:35] Patrick Moore (recording):  
 When you looked up at the sky, could you actually see the stars and the solar corona in spite of the glare?
@@ -412,16 +412,16 @@ I've been involved in image analysis for 25 years now. I did my PhD developing h
 So it's important to note here, in the interest of time, we have many from Groves, but in the interest of time, I'll summarize the many inconsistencies he refers to in the photographic record of Apollo are: one, converging shadows from a single light source, two, what appears to be backfill and what's called hot spots in the Apollo astronaut lunar photos, what he believes is due to an additional light source. Now, this is perplexing because no additional light sources were brought on any of the Apollo missions. Just to be clear, in case folks didn't know, and equally perplexing for Groves was the absence of any fogging in the film due to radiation, or even film cracking and warping as a result of the temperature extremes. Groves took the trouble to take the type of film used and did an exposure experiment using the same camera, using Hasselblad specs. And in fact, fogging occurred with minimal radiation exposure, basically like the radiation exposure in proximity to an X-ray device, maximum 25 rem. This was exceeded easily, traveling through to Van Allen and on the Moon itself. And I know the film was protected to some extent, but it was protected a lot less than people would think if they looked into the Hasselblad camera specifications. Not to mention that the shutter has to open to take the picture.
 
 [01:15:49] Art Bell:  
-Yeah,
+Mm-hmm.
 
 [01:15:50] Stephen Rorke:  
-Allowing exposure to this.
+Yeah, allowing exposure to this, uh, this-
 
 [01:15:51] Art Bell:  
-Of course.
+Of course, yeah.
 
 [01:15:52] Stephen Rorke:  
-Yeah. Yeah. So these are questions like, what effect would these temperature differentials have? You know, the temperature is 240 to 280 degrees Fahrenheit on the bright side of the moon, and it's below zero in the shadow of the moon, and so it could be expected that these types of temperature extremes could not be compensated for by what NASA defender Brian Welch, again, then acting director of media services for NASA, claimed was a very special film designed with thin and I quote, "designed with thin gels and special emulsions." Well, you know this business of thin gels and special emulsions really doesn't wave away the questions we've just brought up.
+Yeah. So these are questions like, what effect would these temperature differentials have? You know, the temperature is 240 to 280 degrees Fahrenheit on the bright side of the moon, and it's below zero in the shadow of the moon, and so it could be expected that these types of temperature extremes could not be compensated for by what NASA defender Brian Welch, again, then acting director of media services for NASA, claimed was a very special film designed with thin and I quote, "designed with thin gels and special emulsions." Well, you know this business of thin gels and special emulsions really doesn't wave away the questions we've just brought up.
 
 [01:16:41] Art Bell:  
 No, it doesn't. No, only protection or a description of the protection provided could do that. And I just I understand that they might be able to store the film on the way to the moon and protect it to some degree anyway, but certainly not while they're out walking around on the moon.

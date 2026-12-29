@@ -406,10 +406,10 @@ Is is gas and not chemical.
 They never talk about biologicals.
 
 [00:37:51] Caller 6 (Derek):  
-Your mention of virus is exactly what I'm afraid of. If they're covering it up, and they're not letting the people know, and it is it it is not money. The only other reason that I can think of besides liability is something was released that they don't want to let the public know because it's too late. If
+Your mention of virus is exactly what I'm afraid of. If they're covering it up, and they're not letting the people know, and it is it it is not money. The only other reason that I can think of besides liability is something was released that they don't want to let the public know because it's too late. If it's something-
 
 [00:38:09] Art Bell:  
-It's well, that too is a good point. I mean, once it's too late, it's too late. Particularly if they have nothing, they can do about it.
+Well, that too is a good point. I mean, once it's too late, it's too late. Particularly if they have nothing, they can do about it.
 
 [00:38:16] Caller 6 (Derek):  
 Right. I mean, we were supposed to have won the war, or we're still in, we're still technically at war. But we left Saddam Hussein there. We backed out. We, you know, we went in there and then we backed out and we left him. One of the main things the United States was saying is we're going to take Saddam out. We're going to take him out. We're going to take him out. You know, we were adamant about it.
@@ -3436,7 +3436,13 @@ Thank you.
 That's why I say that because I want you to know that I don't think you're dead. I don't even think you're lukewarm. So, hey, you know how when you feed your fish, and you go over and like you tap on the
 
 [02:54:24] Art Bell:  
-I don't have any fish. I'm not. I'm not a fish kind of person. I but I did. I'll tell you. I saw the funniest cartoon I've ever seen in my whole life the other day.
+I don't have any fish. I'm not-
+
+[02:54:26] Caller 71:  
+Well, me neither.
+
+[02:54:26] Art Bell:  
+I'm not a fish kind of person. I but I did. I'll tell you. I saw the funniest cartoon I've ever seen in my whole life the other day.
 
 [02:54:33] Caller 71:  
 Huh.

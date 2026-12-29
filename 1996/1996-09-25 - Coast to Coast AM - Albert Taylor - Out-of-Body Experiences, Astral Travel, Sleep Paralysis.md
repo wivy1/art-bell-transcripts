@@ -472,13 +472,25 @@ Do you perceive that you have a body?
 You perceive that you have what's called in some cases an astral body, or like Robert Monroe used to call it the second body, and you actually can see hands, but they do not look exactly like the hands of your physical body. They're kind of transparent. The hand is a little bit larger than your normal hand. It glows slightly, luminescent, and you can use these hands. This body that you're in, it is just as maneuverable, and you can feel and touch fabric just like you could in the physical. Only thing is, you can touch it or you can penetrate through it, like walls, fabric, anything. You can touch it or you can penetrate, actually penetrate through it.
 
 [00:40:06] Art Bell:  
-Well, when you say you can touch it, let's say I were to go over to my couch and touch my couch. Now, in the physical world, I will see a depression in the couch when I touch it. Yes,
+Well, when you say you can touch it, let's say I were to go over to my couch and touch my couch. Now, in the physical world,
+
+[00:40:13] Albert Taylor:  
+Mm-hmm.
+
+[00:40:14] Art Bell:  
+I will see a depression in the couch when I touch it. Yes?
 
 [00:40:18] Albert Taylor:  
 You're right. Correct.
 
 [00:40:19] Art Bell:  
-All right. In astral travel, if I touch, you say I can touch things. If I were to touch that couch, would I see a depression?
+All right. In astral travel, if I touch, you say I can touch things.
+
+[00:40:23] Albert Taylor:  
+Mm-hmm.
+
+[00:40:23] Art Bell:  
+If I were to touch that couch, would I see a depression?
 
 [00:40:28] Albert Taylor:  
 I would say no, but you would feel almost every fiber of the couch more than you would if with your physical hand.
@@ -2431,10 +2443,10 @@ The question was, though, have you been harmed ever?
 I have never, ever. I've never had anybody do anything or threaten me in any way. Actually, I kind of tend to stay in my own little world.
 
 [03:14:00] Albert Taylor:  
-And what are you afraid of?
+Then what are you afraid of?
 
 [03:14:01] Caller 8:  
-Not a darn thing. I'm afraid of not a darn thing.
+Not a darn thing I'm afraid of. Not a darn thing.
 
 [03:14:04] Albert Taylor:  
 There you go.
@@ -2449,7 +2461,7 @@ So you have- nothing has happened.
 I've never felt scared about not being able to come back.
 
 [03:14:07] Albert Taylor:  
-You've survived it numerous times.
+You had the experience and you survived it numerous times.
 
 [03:14:08] Art Bell:  
 All right. Well, there you are. All right. Well, so thus far, and it's true, I have yet to talk to one person who has said they are harmed in any way. Listen, I let it slide a little earlier, and I think the fellow dropped off the line. But
@@ -2670,14 +2682,17 @@ Yeah, and it came to you in an image, like I mentioned before, in something that
 [03:21:56] Art Bell:  
 You mean something like you get you get back in that body right now?
 
-[03:21:59] Albert Taylor:  
-Precisely,
+[03:21:59] Caller 10 (Don):  
+Precisely, precisely.
+
+[03:22:00] Art Bell:  
+Really?
 
 [03:22:00] Caller 10 (Don):  
-Precisely.
+That was it.
 
-[03:22:00] Albert Taylor:  
-Really? Sometimes they govern our experiences because you're not ready, and sometimes they limit. They'll hold you in. As a matter of fact, they'll keep you in the body to keep you from getting out because you're not quite ready to experience something, or maybe you'll have an experience that may terrify you to the point where you'll never want to attempt it again.
+[03:22:01] Albert Taylor:  
+Sometimes they govern our experiences because you're not ready, and sometimes they limit. They'll hold you in. As a matter of fact, they'll keep you in the body to keep you from getting out because you're not quite ready to experience something, or maybe you'll have an experience that may terrify you to the point where you'll never want to attempt it again.
 
 [03:22:20] Caller 10 (Don):  
 Well, it's the strangest thing. I after that one time, I am still interested in the subject, but I've never had the desire to do it again.

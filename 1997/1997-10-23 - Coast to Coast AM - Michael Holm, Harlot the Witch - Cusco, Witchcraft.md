@@ -1214,7 +1214,13 @@ I'm not talking about God here,
 But sir, I hope in the end that you don't. In a way.
 
 [01:57:01] Art Bell:  
-Well, let me understand. Go ahead. You have accused her of being a fake. You say you're a Wiccan. What are you?
+Well, let me understand.
+
+[01:57:03] Harlot the Witch:  
+Go ahead.
+
+[01:57:03] Art Bell:  
+You have accused her of being a fake. You say you're a Wiccan. What are you?
 
 [01:57:11] Caller 11:  
 We practice a sort of nature worship, sir.

@@ -470,10 +470,10 @@ You were told that by the individual.
 I was not told that. The shadow issue is something that I have proposed.
 
 [00:48:42] Art Bell:  
-I think would be
+I see. All right.
 
 [00:48:42] Peter Davenport:  
-Interesting to analyze the photo or the image and find out whether it is casting a shadow, since the sun is coming up in the east at the time of the photograph. It seems to me that a shadow should be evident if it's as high as this individual proposed. He it appears to be
+It would be interesting to analyze the photo or the image and find out whether it is casting a shadow, since the sun is coming up in the east at the time of the photograph. It seems to me that a shadow should be evident if it's as high as this individual proposed. He it appears to be
 
 [00:49:02] Art Bell:  
 Troposphere.
@@ -983,13 +983,7 @@ Yes,
 You know if you're interested in that,
 
 [01:14:43] Peter Davenport:  
-That's where
-
-[01:14:43] Caller 13 (Chuck):  
-We got
-
-[01:14:44] Peter Davenport:  
-That photo this morning, sir.
+That's where we got that photo this morning, sir.
 
 [01:14:45] Caller 13 (Chuck):  
 Oh, okay.
@@ -1343,10 +1337,10 @@ Right.
 And those kinds of things, if they were implemented, would be very secret and might look very, very different than anything one might think an SDI system would look like. Might not be an anti-ballistic missile system that used anti-ballistic missiles.
 
 [01:32:03] Art Bell:  
-There may be
+Okay. There-
 
 [01:32:03] Edward A. Dames:  
-Other things out there.
+May be other things out there.
 
 [01:32:05] Art Bell:  
 Now there have been reports over the last several days of a lot of active work going on in Russia digging very deep bunkers. I mean that that work is still going on actively right now, despite their financial hardships. And you've got to scratch your head about that one a little bit too. Why would they be spending precious money, rubles, on digging hardened bunkers when all the war is supposed to be over?

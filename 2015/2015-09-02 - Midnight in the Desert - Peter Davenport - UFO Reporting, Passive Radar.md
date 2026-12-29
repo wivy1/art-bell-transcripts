@@ -401,10 +401,19 @@ Oh, I'm sure there are many skeptics that would like to have a lot of Americans 
 Well, my recollection is the military said something or another about a few flares for some operation they were doing at the time. Right? Am I right?
 
 [00:54:00] Peter Davenport:  
-Yeah. Yeah. Yeah.
+Yeah.
+
+[00:54:00] Art Bell:  
+Yeah.
 
 [00:54:01] Peter Davenport:  
-Exactly correct. Yeah.
+Yeah. Exactly correct.
+
+[00:54:01] Art Bell:  
+Flares. Uh-huh.
+
+[00:54:02] Peter Davenport:  
+Yeah.
 
 [00:54:03] Art Bell:  
 All right. So that that brings us to the U.S. military. I mean, obviously, what happened in Phoenix, you know, was as you point out, not of this earth. So is that still the explanation that would we would get from any official source that it was flares?
@@ -1193,7 +1202,13 @@ Hi, this is Ben from California.
 Howdy.
 
 [02:16:04] Caller 5 (Ben):  
-Hey, I just had a question for your caller. I mean, I'm sorry, your guest. Yeah. Yep. Right.
+Hey, I just had a question for your caller. I mean, I'm sorry, your guest.
+
+[02:16:09] Art Bell:  
+My guest. Yeah.
+
+[02:16:10] Caller 5 (Ben):  
+Yep. Right.
 
 [02:16:12] Art Bell:  
 Sure.

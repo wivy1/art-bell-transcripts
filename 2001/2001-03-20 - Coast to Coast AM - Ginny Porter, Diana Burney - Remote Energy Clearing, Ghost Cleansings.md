@@ -2150,7 +2150,13 @@ In what way?
 Can you affect their actions? In other words, could you cause somebody to begin to think something was a good idea, for example?
 
 [01:59:17] Diana Burney:  
-No, no, because everybody has free will. We can't influence anybody's thinking.
+No.
+
+[01:59:19] Art Bell:  
+So there's no way-
+
+[01:59:19] Diana Burney:  
+No, because everybody has free will. We can't influence anybody's thinking.
 
 [01:59:25] Art Bell:  
 Well, there goes my idea with the politicians.

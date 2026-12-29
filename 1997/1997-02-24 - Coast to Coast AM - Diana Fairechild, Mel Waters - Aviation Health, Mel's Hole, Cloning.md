@@ -418,13 +418,19 @@ Flu and things that you're suffering from. It's always frightening. I think when
 Well, that's just where I was going. Inevitably, I'm on a plane, and either behind me, usually behind me, or even in front of me, somebody is coughing, sneezing, snorting, absolutely, totally sick. It's obvious. Why is it, Diana, that airlines don't station somebody at some point screening passengers who are obviously sick?
 
 [00:34:53] Diana Fairechild:  
-Because they're not thinking about healthy flying. They're thinking about getting us, you know, getting a takeoff slot and all that stuff.
+Because they're not thinking about healthy flying. They're thinking about getting us, you know, getting a takeoff slot and all the other stuff.
 
-[00:35:03] Art Bell:  
-Profitable flying.
+[00:35:01] Art Bell:  
+Thinking about profitable flying.
 
 [00:35:04] Diana Fairechild:  
 Yeah, right. Exactly.
+
+[00:35:09] Art Bell:  
+But-
+
+[00:35:09] Diana Fairechild:  
+Yep.
 
 [00:35:09] Art Bell:  
 But I mean, doesn't it make some sense that if somebody is obviously sick, that the airline could say, "Sir or ma'am, we're going to require that you see a physician or something before boarding," or, you know, something like that?

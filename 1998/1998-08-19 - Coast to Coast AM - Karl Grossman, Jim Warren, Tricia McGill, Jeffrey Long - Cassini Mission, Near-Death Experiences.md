@@ -953,7 +953,13 @@ So that when she, every time he had a problem, she knew about it. Any time he wa
 All right. I have heard. Certainly, it was true with Dannion Brinkley and so many others who have had NDEs. When they come back, they seem to have acquired powers of psychic powers of one sort or another. Very strong at the beginning and according to Dannion, I don't know if this is typical, but over the years, then beginning to fade. Either one of you is that typical?
 
 [01:13:40] Tricia McGill:  
-Yes. Now, this lady had said to me that in the beginning she had a lot of visionary dreams of things that were going to happen to her and her loved ones. Yes. And they came true.
+Yes. Now, this lady had said to me that in the beginning she had a lot of visionary dreams of things that were going to happen to her and her loved ones.
+
+[01:13:50] Art Bell:  
+Yes.
+
+[01:13:50] Tricia McGill:  
+And they came true.
 
 [01:13:52] Art Bell:  
 Yes.
@@ -1628,7 +1634,13 @@ Yes.
 Yes.
 
 [02:00:43] Tricia McGill:  
-Agnostics and- what would you call it? Absolutely atheists have the same exact NDEs that everybody else has.
+Agnostics and- what would you call it? Absolutely atheists
+
+[02:00:48] Art Bell:  
+Yeah.
+
+[02:00:49] Tricia McGill:  
+Have the same exact NDEs that everybody else has.
 
 [02:00:52] Art Bell:  
 Do they now?
@@ -2282,7 +2294,13 @@ And she had to be hospitalized to adjust her PCA pump, which is a pump that's gi
 Yes.
 
 [02:34:08] Caller 1 (Judy):  
-And my husband was at the hospital with her at the time, and I was speaking on the phone with him, and I heard this blood curdling a scream, and of course he dropped the phone, and I could hear people, you know, rushing around. Yeah. And she'd had a horrible pain in her chest.
+And my husband was at the hospital with her at the time, and I was speaking on the phone with him, and I heard this blood curdling a scream, and of course he dropped the phone, and I could hear people, you know, rushing around.
+
+[02:34:21] Art Bell:  
+Yeah.
+
+[02:34:21] Caller 1 (Judy):  
+And she'd had a horrible pain in her chest.
 
 [02:34:25] Art Bell:  
 Yes.
@@ -2372,7 +2390,13 @@ Oh yeah, way more than we're even vaguely aware of.
 Even so, a believer in what I've experienced, heck yeah! But does that cross over to creating a belief in you know an existence after death?
 
 [02:40:47] Tricia McGill:  
-Let me say one thing, Art. I was trying to say this, but we cut to break. Sure. NDE experience cures NDE disbelief.
+Let me say one thing, Art. I was trying to say this, but we cut to break.
+
+[02:40:51] Art Bell:  
+Sure.
+
+[02:40:51] Tricia McGill:  
+NDE experience cures NDE disbelief.
 
 [02:40:54] Art Bell:  
 Oh, I'm sure it does.

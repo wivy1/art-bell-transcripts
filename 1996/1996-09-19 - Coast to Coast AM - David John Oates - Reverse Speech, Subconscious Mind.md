@@ -35,7 +35,7 @@ VK5ADO.
 Well, I'm W6OBB. Glad to meet you. Ah,
 
 [00:07:32] David John Oates:  
-Well there you go. Well, I well well quite seriously, Reverse Beach was born in my ham shack, and that's where it began. Yeah.
+Well there you go. Well, I well well quite seriously, Reverse Speech was born in my ham shack, and that's where it - and that's where it began. Yeah.
 
 [00:07:44] Art Bell:  
 I see.

@@ -119,22 +119,22 @@ Right?
 During the daytime, it operates on 10493 kilohertz.
 
 [00:12:43] Art Bell:  
-10493? No kidding.
+Ten four ninety-th- No kidding. Ten-
 
 [00:12:45] Harry Helms:  
 And at night, 5211 kilohertz, and the call sign they use is WGY 912.
 
 [00:12:55] Art Bell:  
-WGY 912?
+WGY?
 
 [00:12:58] Harry Helms:  
 912.
 
 [00:12:58] Art Bell:  
-And that's that's Mount. At Mount Weather,
+912. And that's Mount-
 
 [00:13:02] Harry Helms:  
-Yes, sir.
+At Mount Weather, yes, sir.
 
 [00:13:03] Art Bell:  
 No kidding. And is that those two frequencies? Are are those? Is that a kind of a just a system check transmission or what?
@@ -1212,7 +1212,7 @@ I wanted to show you what it's like to have a world without secrets.
 Okay.
 
 [01:30:22] Edward A. Dames:  
-Remember a few years ago when Dean Kamen was coming out with this secret project called It or Ginger, and everybody was speculating on what that might be. And on your show, I elaborated point by point what this machine would be. That would be something that you ride like a scooter.
+Remember a few years ago when Dean Kamen was coming out with this secret project called It or Ginger, and everybody was speculating on what that might be. And on your show, I elaborated point by point what this machine would be. That it would be something that you ride like a scooter that's gyro-stabilized.
 
 [01:30:39] Art Bell:  
 You sure did. Yeah, you really did. That's right.

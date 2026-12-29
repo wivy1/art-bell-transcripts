@@ -908,13 +908,13 @@ I hate to say that. I don't not hate to say, but the people who are around me wh
 And what's it? What may I? Dannion. Dannion. What's the address?
 
 [02:17:30] Dannion Brinkley:  
-Okay, it's post office box nineteen.
+Okay, it's post office box nineteen nineteen.
 
 [02:17:33] Art Bell:  
-Your box one nine. Aiken.
+P.O. Box one nine one nine.
 
-[02:17:36] Dannion Brinkley:  
-A I k e n. South Carolina two nine eight o two. And please put Art Bell is wonderful on the envelope. And everybody puts it in big, broad letters. Art.
+[02:17:35] Dannion Brinkley:  
+Aiken. A I k e n. South Carolina two nine eight o two. And please put Art Bell is wonderful on the envelope. And everybody puts it in big, broad letters. Art.
 
 [02:17:52] Art Bell:  
 Really.

@@ -2509,10 +2509,10 @@ Absolutely.
 Who's Jim Baker?
 
 [01:39:50] Caller 15:  
-I don't know. I'm not exactly sure. But anyway, the then the
+I don't know. I'm not exactly sure. But anyway, the- then the- then the letter-
 
 [01:39:55] Art Bell:  
-This sounds a little too strange.
+This sounds- this sounds a little too strange.
 
 [01:39:57] Caller 15:  
 Why is that?
@@ -2544,8 +2544,8 @@ And you know, and that's all straightforward and stuff, and that they want my co
 [01:40:53] Art Bell:  
 I disagree with you. I get I get
 
-[01:40:55] Caller 15:  
-Their Second Amendment right.
+[01:40:53] Caller 15:  
+responsible adults defending their Second Amendment rights.
 
 [01:40:56] Art Bell:  
 All right, I get. Look, I get letters from the NRA all the time.

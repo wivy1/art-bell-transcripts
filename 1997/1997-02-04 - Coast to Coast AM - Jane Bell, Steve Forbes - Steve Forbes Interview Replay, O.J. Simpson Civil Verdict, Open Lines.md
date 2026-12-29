@@ -3153,7 +3153,7 @@ I've been listening to your program. It's very, very interesting. I do have to s
 That's big.
 
 [02:08:05] Caller 48 (Sam):  
-Yes, that big. And about 350 feet up in the air.
+Yes, that big. And about 350 feet up in the air. And-
 
 [02:08:11] Art Bell:  
 So what did you do?
@@ -4062,7 +4062,13 @@ Good morning, Will, WLS, Madison, Wisconsin.
 Hello, Will.
 
 [02:39:46] Caller 60 (Will):  
-How are you, sir? I do hope you have a very enjoyable vacation.
+How are you, sir?
+
+[02:39:47] Art Bell:  
+Fine.
+
+[02:39:47] Caller 60 (Will):  
+And I do hope you have a very enjoyable vacation.
 
 [02:39:50] Art Bell:  
 Thank you.

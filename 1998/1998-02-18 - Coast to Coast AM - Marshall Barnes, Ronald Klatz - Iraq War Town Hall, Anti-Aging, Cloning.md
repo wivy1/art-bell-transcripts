@@ -68,7 +68,13 @@ Exactly, exactly. Now, and this is let me give you an idea of what was what the 
 Who said we better not do this? Are we going to do it another half-assed way?
 
 [00:10:56] Marshall Barnes:  
-Exactly. And the thing about it is that is exactly what the three dignitaries were telling the audience that there was another that we're not going to take out Saddam Hussein. We're just going to try to take away his weapons. Well, everyone from the pacifists to the people who like yeah let's go to war, they were saying well that means we're just going to go back again. That's right. So as a result, regardless of how they express themselves, the audience as a whole was against the, you know, the presentation or the message. They were not satisfied with it, and that's why Clinton administration has a major problem.
+Exactly. And the thing about it is that is exactly what the three dignitaries were telling the audience that there was another that we're not going to take out Saddam Hussein. We're just going to try to take away his weapons. Well, everyone from the pacifists to the people who like yeah let's go to war, they were saying well that means we just have to go back again.
+
+[00:11:16] Art Bell:  
+That's right.
+
+[00:11:16] Marshall Barnes:  
+And so as a result, regardless of how they express themselves, the audience as a whole was against the, you know, the presentation or the message. They were not satisfied with it, and that's why Clinton administration has a major problem.
 
 [00:11:31] Art Bell:  
 Who was providing security for the event?
@@ -473,7 +479,13 @@ Yes. So it's worth living. I mean, the future is really a pretty exciting time, 
 How would that manifest itself? In other words, I'm trying to close my eyes and imagine me at 72, which I can. I can project my wrinkles.
 
 [00:50:32] Ronald Klatz:  
-Well, then just open your eyes and look in the mirror, and you're back to where you are now. So in other words, a little bit better shape than you are now.
+Well, then just open your eyes and look in the mirror, and you're back to where you are now.
+
+[00:50:36] Art Bell:  
+So in other words-
+
+[00:50:37] Ronald Klatz:  
+A little bit better shape than you are now.
 
 [00:50:38] Art Bell:  
 Really? What medically could accomplish that? Possibly. I mean, what can you imagine that would be done that would do that?
@@ -743,7 +755,13 @@ Possibly.
 Yeah. How common a practice is that on the QT, on the quiet, between physicians and patients in America today?
 
 [01:14:23] Ronald Klatz:  
-Well, 20 years ago, or perhaps even less, it was a very common practice, and I believe that that was probably, I personally believe that was probably one of the major responsibilities of your personal physician to guarantee that you would not suffer needlessly, especially in the very last hours of life. Yes. However, because of the drug paranoia that has been foisted upon the American public by our government.
+Well, 20 years ago, or perhaps even less, it was a very common practice, and I believe that that was probably, I personally believe that was probably one of the major responsibilities of your personal physician to guarantee that you would not suffer needlessly, especially in the very last hours of life.
+
+[01:14:43] Art Bell:  
+Yes.
+
+[01:14:44] Ronald Klatz:  
+However, because of the drug paranoia that has been foisted upon the American public by our government.
 
 [01:14:55] Art Bell:  
 Well, you've got that right.
@@ -863,7 +881,19 @@ Probably not, though it's possible.
 I mean, I don't want to grow appendages.
 
 [01:27:55] Ronald Klatz:  
-No, but if you're a woman and you're postmenopausal, just this last year in the Journal of the American Medical Association was a really a landmark study that showed that women who are postmenopausal who take estrogen replacement therapy have 50% less incidence of degenerative diseases of aging across the board. Wow, less osteoporosis, less heart disease, less wrinkling of the skin, less problems with dryness of the mucous membranes, and even less Alzheimer's disease.
+No, but if you're a woman and you're postmenopausal, just this last year in the Journal of the American Medical Association was a really a landmark study that showed that women who are postmenopausal who take estrogen replacement therapy-
+
+[01:28:08] Art Bell:  
+Right.
+
+[01:28:08] Ronald Klatz:  
+-have 50% less incidence of degenerative diseases of aging across the board.
+
+[01:28:14] Art Bell:  
+Wow.
+
+[01:28:14] Ronald Klatz:  
+Less osteoporosis, less heart disease, less wrinkling of the skin, less problems with dryness of the mucous membranes, and even less Alzheimer's disease.
 
 [01:28:23] Art Bell:  
 Wow!
@@ -1484,7 +1514,13 @@ The brain probably has, under optimal conditions, has a lifespan well in excess 
 Sure, we do.
 
 [02:17:21] Ronald Klatz:  
-Probably something over 200 years. But we are working on technologies now where we can actually do brain transplants, where we can actually transplant little pieces of brain tissue into our own. Yes. Don't you recall the work done in people with Parkinson's disease?
+Probably something over 200 years. But we are working on technologies now where we can actually do brain transplants, where we can actually transplant little pieces of brain tissue-
+
+[02:17:34] Art Bell:  
+What?
+
+[02:17:35] Ronald Klatz:  
+-into our own. Yes. Don't you recall the work done in people with Parkinson's disease?
 
 [02:17:39] Art Bell:  
 I do, and that that was using, I believe, fetal material, wasn't it?

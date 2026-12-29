@@ -1475,7 +1475,7 @@ Well, I think you did the wise thing when dealing with powerful forces. At minim
 And that was my concern.
 
 [01:37:31] Dean Radin:  
-Yeah, if you deflect a hurricane from one place, it's going to end up somewhere else, and unless you have perfect clairvoyance or perfect precognition, you really can't know what the consequences of that change.
+Yeah, if you deflect a hurricane from one place, it's going to end up somewhere else, and unless you have perfect clairvoyance or perfect precognition, you really can't know what the consequences of that change is.
 
 [01:37:45] Art Bell:  
 Or if you have created rain, you have taken moisture from another location. Sure.
@@ -1832,7 +1832,7 @@ Right.
 I'm much less impressed if somebody does a remote viewing of the interior of Venus, which we have never seen.
 
 [02:13:36] Art Bell:  
-Which you can't.
+Which you can't- Right.
 
 [02:13:37] Dean Radin:  
 Which we have no way of verifying.
@@ -1853,10 +1853,16 @@ It's not simply that they have a track record, but that the trial just previous 
 Now, many remote viewers would argue with you. They would make statements like, "Given you know a full bore project with all the remote viewers involved, the accuracy can be up as high as 100%."
 
 [02:14:48] Dean Radin:  
-There is no good laboratory evidence that that is true. The laboratory evidence strongly suggests that even the best in the world are really hot about 30% of the time. And the interesting thing is that they don't know when they're not hot. Obviously, if they knew when they weren't hot, they can just not do the- they just skip it that day.
+There is no good laboratory evidence that that is true. The laboratory evidence strongly suggests that even the best in the world are really hot about 30% of the time. And the interesting thing is that they don't know when they're not hot. Obviously, if they knew when they weren't hot, they can just not do the- they can just skip it that day.
 
 [02:15:08] Art Bell:  
-Just discard that information. Right. Uh huh.
+Just discard that information.
+
+[02:15:10] Dean Radin:  
+Right.
+
+[02:15:11] Art Bell:  
+Uh huh.
 
 [02:15:11] Dean Radin:  
 The information to them subjectively feels the same. It's the same kind of stuff, but sometimes they're cold. This is why one of the reasons why I and my colleagues are interested in environmental modulators and other forms of modulation in performance because we might be able to create a recipe that says, well,

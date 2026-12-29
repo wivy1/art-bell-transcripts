@@ -530,7 +530,13 @@ Yes, very much, sir. There was the crop circle, which I think Linda Moulton Howe
 What do you think crop circles are, Stuart?
 
 [01:02:54] Stuart Wilde:  
-Well, I don't know. I've been going there now for several years, and the best theory that anybody's come up with, and you've spoken to all the great experts, and I haven't. But you know there are so many films of these lights moving in the fields. Oh yeah. They're not vortices of wind. They're not. They're not people wandering around with planks and pieces of string and so on. Although there are certainly fake crop circles, they are definitely some kind of energy force that is pushing upon the crop. And if you walk in the crop circles, they're just bent over. They're not broken.
+Well, I don't know. I've been going there now for several years, and the best theory that anybody's come up with, and you've spoken to all the great experts, and I haven't. But you know there are so many films of these lights moving in the fields.
+
+[01:03:09] Art Bell:  
+Oh yeah.
+
+[01:03:09] Stuart Wilde:  
+They're not vortices of wind. They're not. They're not people wandering around with planks and pieces of string and so on. Although there are certainly fake crop circles, they are definitely some kind of energy force that is pushing upon the crop. And if you walk in the crop circles, they're just bent over. They're not broken.
 
 [01:03:27] Art Bell:  
 Mm
@@ -947,7 +953,19 @@ But you can stay awake, and say for example, you can get a theta metronome any p
 You are familiar with the work of Mister Monroe, the late.
 
 [01:35:35] Stuart Wilde:  
-Yes, I knew Robert, and I hung out with him a little bit before he died, and that's what he uses. Precisely. And then he has this Hemi-Sync thing where he balances both sides of the brain and so on.
+Yes, I knew Robert, and I hung out with him a little bit before he died, and that's what he uses.
+
+[01:35:41] Art Bell:  
+Precisely.
+
+[01:35:41] Stuart Wilde:  
+And then he has this Hemi-Sync thing where he -
+
+[01:35:43] Art Bell:  
+Yes.
+
+[01:35:43] Stuart Wilde:  
+balances both sides of the brain and so on.
 
 [01:35:45] Art Bell:  
 Yes.
@@ -989,7 +1007,13 @@ Yes. Well, this there's a tube, and then what happened to me was that when I fin
 Towards you.
 
 [01:37:43] Stuart Wilde:  
-Yeah. Then it worked, and it worked instantly. And I saw grey worlds, I saw hellish worlds, I saw miserable worlds, I saw celestial worlds. Oh. But you got to suck. You got to pull it, not push. But that's a bit how it is in life. If you're going for something in life, and you push very emotionally for it, it hops up the road in front of you.
+Yeah. Then it worked, and it worked instantly. And I saw grey worlds, I saw hellish worlds, I saw miserable worlds, I saw celestial worlds.
+
+[01:37:51] Art Bell:  
+Oh. Oh.
+
+[01:37:53] Stuart Wilde:  
+But you got to suck. You got to pull it, not push. But that's a bit how it is in life. If you're going for something in life, and you push very emotionally for it, it hops up the road in front of you.
 
 [01:38:05] Art Bell:  
 Well, Stuart, there are some things that have impressed me incredibly on my own program. A young lady named Sarah described a near-death experience, I've been puzzling over this ever since. And she was a church volunteer. You know, this was when she was very young. And she was in doing church volunteer work. She left the church. She was on her way home on her bicycle, and she was hit by one of those big eighteen-wheelers and thrown. God, I forgot 150 feet. She was clinically dead. And she said she went through a series of worlds, a series of doorways through worlds, and some of them were hellish. Some of them seemed to be people in you know millions of heads in agony, that kind of thing. And then she encountered a light being as well, but she went through this hellish thing first, and I thought it puzzling for such an angelic person to have to do. But it was a remarkable description. I'm not doing it justice, but it parallels kind of what you were just saying.
@@ -1592,7 +1616,13 @@ I'll agree with you on that. If I may just ask one more quick question, you know
 Well, I think so. I mean, Art and I were talking earlier on. You know, there's this trans-dimensional perception that is becoming more and more normal, and writers like myself that talk about it and that explain techniques are bringing people along to that place. I've got a feeling that the ancient knowledge isn't that far away from us, but perhaps we need more experimentation, a longer time to appraise what we already know, and then, of course, there are organisations that, you know, Art's in touch with that specialise in this transdimensional power source knowledge and so forth. And this secret knowledge is being uncovered; it isn't that secret anymore.
 
 [02:24:35] Caller 3:  
-Do you think there's any way that we can, like, maybe force the Egyptian government to you know? I mean, is there? I agree. Want to say, if it wasn't for your show, people like us wouldn't be able to come out and ask these questions. And I want to thank you for the format. This is a great show.
+Do you think there's any way that we can, like, maybe force the Egyptian government to, you know? I mean, is there -
+
+[02:24:43] Stuart Wilde:  
+No, dream on.
+
+[02:24:44] Caller 3:  
+Art, Art, just want to say, if it wasn't for your show, people like us wouldn't be able to come out and ask these questions. And I want to thank you for the format. This is a great show.
 
 [02:24:54] Art Bell:  
 Okay, sir. Thank you. Is there some way we can force the Egyptian government to cough these secrets up? I think you wanted to know.
@@ -1745,7 +1775,13 @@ Well, I just I respect everybody else, you know. I sort of I'm famous for not ma
 So you actually don't belong to it, then?
 
 [02:31:38] Stuart Wilde:  
-No, no, no, no. I do not belong to the office. There you are. The office.
+No, no, no, no. I do not belong to the Theosophists.
+
+[02:31:41] Art Bell:  
+There you are.
+
+[02:31:41] Stuart Wilde:  
+And the Theosophists -
 
 [02:31:42] Caller 5 (Nathan):  
 Well, we're just sort of interested, Stuart. That most of your excuse me for a minute, sir. That most of your the things that you talk about as far as your trans those transcendental states of mind and hello.
@@ -1928,7 +1964,7 @@ Yes. With respect, well, first of all, to the pyramids, I understand that there 
 Right. And we're kind of in a hurry here. We don't have a lot of time.
 
 [02:46:05] Caller 7 (Mike):  
-Okay. Well, with respect to the grid lines and the Earth slowing, I was told that as the circumferential pressure on the grid lines relaxes due to our slowing, that the Earth is backing off the grid lines and causing the earthquakes. And you'll notice that the earthquakes are more severe at the equator than they are in the northern latitudes, would say, then, wow, is this whole Earth encompassed in a grid, as some people have stated?
+Okay. Well, with respect to the grid lines and the Earth slowing, I was told that as the circumferential pressure on the grid lines relaxes due to our slowing, that the Earth is backing off the grid lines and causing the earthquakes. And you'll notice that the earthquakes are more severe at the equator than they are in the northern latitudes, which would say, then, wow, is this whole Earth encompassed in a grid, as some people have stated?
 
 [02:46:40] Art Bell:  
 All right, Stuart.

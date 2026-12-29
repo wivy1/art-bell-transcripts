@@ -2969,7 +2969,13 @@ Oh, really?
 It was just a matter of being worried about it. Of course, we never got approached the whole time we were in there. But it was just a matter of being worried about it. So, I mean, I have never gone to the restroom with a guy in my life.
 
 [03:13:01] Art Bell:  
-All right, well, all right, sir. Thanks. Exactly. See, most guys haven't.
+All right, well, look-
+
+[03:13:02] Caller 41:  
+But-
+
+[03:13:02] Art Bell:  
+All right, sir. Thanks. Exactly. See, most guys haven't.
 
 So I give up on this issue. I give up. It's obvious to me that nobody has a good answer. Maybe nobody's ever talked about it before. Maybe nobody's even ever brought this up before. So there is no good answer. Nobody knows the answer. There would have to be a study by a battery of psychiatrists, psychologists, something funded by the government, perhaps, long-term surveys done, women questioned, and even then we probably wouldn't know.
 

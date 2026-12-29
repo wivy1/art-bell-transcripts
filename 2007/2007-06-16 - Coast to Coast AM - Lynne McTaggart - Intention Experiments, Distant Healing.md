@@ -818,7 +818,13 @@ Could be.
 This is another scientific question to ask, and this is what I'm learning from working with these guys. You know, you can't assume anything. You just have to put it forward as a hypothesis and test it. And it may well be we don't need it, which would solve a lot of technological stuff.
 
 [01:14:37] Art Bell:  
-It would. Yes. Is there any indication that positive intention is any different than negative intention? Is it easier to? Pardon.
+It would. Yes. Is there any indication that positive intention is any different than negative intention?
+
+[01:14:44] Lynne McTaggart:  
+No.
+
+[01:14:44] Art Bell:  
+Is it easier to pr- Pardon?
 
 [01:14:45] Lynne McTaggart:  
 No, believe it or not, that's the thing that's really amazing. I look at that a lot in my book. I wish there were, and I wish I could sort of say yes. It's more powerful because that would make us all feel a lot better, but certainly there's been a lot of studies of negative intention using things like negative intention sent to things like bacteria or E. coli, you know, bacteria or yeast or things things like that. Because you know it's difficult to do a study of somebody sending negative intention to another person, you know, or an animal, a big animal or something. But what they found is that negative intention usually, when sent by a master like a qigong master, has just as powerful effect as positive intention.

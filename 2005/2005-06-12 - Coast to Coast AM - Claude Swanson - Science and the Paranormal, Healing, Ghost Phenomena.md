@@ -1003,7 +1003,13 @@ Well, either way, the problem is still incredible.
 Yeah. Oh, I know. I know.
 
 [01:02:07] Art Bell:  
-Incredible. Yes, and if you look at the North and South Pole, and you look at pictures 10 years ago and pictures today, and you don't go, "Oh my God!" then you're blind.
+Just incredible. Yes, and if you look at the North and South Pole, and you look at pictures 10 years ago and pictures today, and you don't go, "Oh my God!"
+
+[01:02:15] Claude Swanson:  
+Mm-hmm.
+
+[01:02:16] Art Bell:  
+Then you're blind.
 
 [01:02:17] Claude Swanson:  
 Exactly.
@@ -1303,7 +1309,19 @@ Now, what is your theory, if you have one, about why flashes are illuminating wh
 Yeah.
 
 [01:28:35] Art Bell:  
-Energy. That is what. Do you believe that to be true of orbs? That they're souls? You do.
+Energy.
+
+[01:28:36] Claude Swanson:  
+Yeah.
+
+[01:28:36] Art Bell:  
+That is what. Do you believe that to be true of orbs? That they're souls?
+
+[01:28:39] Claude Swanson:  
+I do.
+
+[01:28:40] Art Bell:  
+You do.
 
 [01:28:40] Claude Swanson:  
 I do. I think there's a variety of different kinds of experiences, like in out-of-body experiences, for example. Keith Harary was doing an out-of-body experiment, trying to visit his doctor's office. While he was doing it, his doctor, who did not know this was happening, just happened to see this small little reddish orb flitting around in the office.

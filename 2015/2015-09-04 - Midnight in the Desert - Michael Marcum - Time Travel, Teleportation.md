@@ -593,7 +593,13 @@ Thanks for having me, Art.
 All right, so here we are. Some somebody with a BB gun committing vandalism. Somebody calls the cops. The cops come, look at the vandalism, and then how do they get you?
 
 [00:40:15] Michael Marcum:  
-Well, these transformers-they're-I mean-they're pretty big. They're about the size of a trash can. So, oh yeah, they're they're kind of. I mean, I guess I don't know if the local utility already reported the transformers stolen or whatever, but not as not just everybody has a transformer like a utility pole transformer sitting in their living room, so they're wondering. They're probably wondering what the heck is going on here.
+Well, these transformers-they're-I mean-they're pretty big. They're about the size of a trash can. So-
+
+[00:40:21] Art Bell:  
+Oh yeah.
+
+[00:40:22] Michael Marcum:  
+They were, they were kind of- I mean, I guess I don't know if the local utility already reported the transformers stolen or whatever, but not as not just everybody has a transformer like a utility pole transformer sitting in their living room, so they're wondering. They're probably wondering what the heck is going on here.
 
 [00:40:41] Art Bell:  
 So they were able to look into. What did they do? Knock on your door. I mean, yeah,
@@ -1959,7 +1965,7 @@ Yeah, pretty much. I mean, it was kind of depressing, but I'm more. I was at tha
 I completely understand. All right, I believe it's Trey from Atlanta. Hi, Trey.
 
 [02:03:51] Caller 6 (Trey):  
-Hey, Art. I'm sort of reticent to say this, but you know, I feel like with Madman here, and it is a huge honor to talk to you. I do. You feel like even if you haven't personally, in perhaps this reality, have hit time travel, do you think an alternate version of you has?
+Hey, Art. I'm sort of reticent to say this, but you know, I feel like with Madman here, and it is a huge honor to talk to you. I- Do you feel like even if you haven't personally, in perhaps this reality, have hit time travel, do you think an alternate version of you has?
 
 [02:04:11] Art Bell:  
 Ooh, that's a pretty cool question. A lot of...
@@ -2325,7 +2331,13 @@ Yeah, but the thing is, though, as far as you know, actually that question was a
 Right.
 
 [02:25:05] Michael Marcum:  
-But yeah, basically what happened was, well, the other end of the wormhole, so to speak. I got-I don't know what else to call it. Yes. Basically, it more or less rides. Well, it's riding riding the center of the gravity of the Earth, so I don't have to worry about ending up in space. So.
+But yeah, basically what happened was, well, the other end of the wormhole, so to speak. I got-I don't know what else to call it.
+
+[02:25:13] Art Bell:  
+Yes.
+
+[02:25:15] Michael Marcum:  
+Basically, it more or less rides. Well, it's riding riding the center of the gravity of the Earth, so I don't have to worry about ending up in space. So.
 
 [02:25:24] Art Bell:  
 Wow. Wow, this whole thing is so incredible.

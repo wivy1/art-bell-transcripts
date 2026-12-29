@@ -730,10 +730,10 @@ Hi, Art. I just wanted to say that when I was in boot camp at Fort Knox, Kentuck
 All right, thank you. Well, any technology that we don't understand is as magic to us, whether it comes from our own government or it comes from elsewhere. If we don't understand it, it appears to be magic. If something blinks out or appears to disappear to us, that is as magic, right?
 
 [00:59:04] Marshall Barnes:  
-Yeah, I mean, you know, that's the typical response to it. You know, so I'm
+Yeah, I mean, you know, that's the typical response to it. You know, so-
 
 [00:59:09] Art Bell:  
-Sure some of the optical cloaking that you talked about earlier, if somebody were to observe it, to them, it would be, as you said, a ghost ship or magic. It would appear as magic.
+And I'm sure some of the optical cloaking that you talked about earlier, if somebody were to observe it, to them, it would be, as you said, a ghost ship or magic. It would appear as magic.
 
 [00:59:19] Marshall Barnes:  
 Well, actually, I'll tell you a little quick, funny story about that. When we first started messing around with this invisibility stuff, we actually start to we could when we would see things start to look transparent that we knew were there and we knew were solid. We actually start to feel like you know get a sick feeling in our stomach. You know, it was strange. It actually had a physical effect on us.
@@ -4030,10 +4030,10 @@ Yes, sir.
 The gentleman that was just on, I agree with him. That's what we need to do.
 
 [03:15:54] Art Bell:  
-There's no question
+There's no question about it.
 
 [03:15:55] Caller 54 (Bob):  
-About this thing.
+See, there's two sides to this thing.
 
 [03:15:56] Art Bell:  
 There's no question about it.

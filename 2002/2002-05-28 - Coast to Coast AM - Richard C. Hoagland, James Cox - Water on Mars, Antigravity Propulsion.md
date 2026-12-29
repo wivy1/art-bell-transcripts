@@ -134,10 +134,10 @@ Yeah.
 They would have rushed down to the lower regions of the planet,
 
 [00:04:14] Art Bell:  
-Flooding the
+Well, there-
 
 [00:04:15] Richard C. Hoagland:  
-Lower region.
+Flooding the lower region.
 
 [00:04:16] Art Bell:  
 There it is.
@@ -989,10 +989,10 @@ Wow. Can you tell me a little bit about what you think at 3,000 RPM? The rough e
 Basically, in a practical application, the thing is pulsating in force. The thrust is not continuous. The thrust actually only lasts for about 60 degrees of rotation. Okay, and actually I have two rotors that are opposed to one another. Each one produces 60 degrees, so the combined duration of thrust is 120 degrees, or about one-third of a cycle.
 
 [00:48:15] Art Bell:  
-That's
+That's still-
 
 [00:48:15] James Cox:  
-Still being 360 degrees.
+Cycle being 360 degrees.
 
 [00:48:17] Art Bell:  
 That's still pretty good.
@@ -1553,10 +1553,10 @@ This is absolutely incredible. And you've been working on this, you say? How lon
 Well, actually, it started as a hobby back in Colorado Springs. I started out rocket building rockets, model rockets, and everything. And then the June issue of Analog magazine came out, 1960, and had an article about the Dean Drive. And I was hooked. I gave up rockets and got hooked on this the Dean Drive. I think you got a photograph there.
 
 [01:11:57] Art Bell:  
-So then really it was
+So then really, uh, uh-
 
 [01:11:59] James Cox:  
-Really was the guy that really got it started, one of the pioneering geniuses. But unfortunately, he was ahead of his time.
+It was really the- he's the guy that really got it started, one of the pioneering geniuses. But unfortunately, he was ahead of his time.
 
 [01:12:06] Art Bell:  
 Yeah, as a matter of fact, we've got a photograph of Dean right here with his contraption.

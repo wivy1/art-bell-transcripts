@@ -53,16 +53,22 @@ Well, I'm not sure. I consider myself a Christian, but I think it's a military o
 Well, I know, but there's this Christian thing about getting sucked up, and what is that now? I mean, you never heard of that? Well, what does- Don't Christians suddenly get sucked up?
 
 [00:27:26] Caller 1 (Tim):  
-Oh, you're talking about the rapture.
+Oh, you're talking about the rapture. I don't believe in that.
 
 [00:27:28] Art Bell:  
-I don't believe that. Supreme Commander's got to know about these things.
+Supreme Commander's got to know about these things.
 
 [00:27:30] Caller 1 (Tim):  
-No, I know that's the rapture.
+No, I know that's the rapture. I don't-
 
 [00:27:32] Art Bell:  
-Even if- yeah, but even if he doesn't necessarily subscribe to them, the Supreme Commander would have to deal with things like this. He should be informed.
+Even if he- yeah, but even if he doesn't necessarily subscribe to them, the Supreme Commander would have to deal with things like this.
+
+[00:27:38] Caller 1 (Tim):  
+Well, well, sir, I, I-
+
+[00:27:38] Art Bell:  
+You gotta be informed.
 
 [00:27:39] Caller 1 (Tim):  
 Absolutely, I'm always on the lookout. I know it. I know certain preachers talk about that.
@@ -1505,10 +1511,10 @@ Sure.
 All right.
 
 [02:09:57] Peter D. Ward:  
-I don't have to work tomorrow. I just have to lecture undergraduates, and they'll laugh at me anyway.
+I don't have to work tomorrow. I just have to lecture undergraduates, and they'll laugh at me anyway, so-
 
-[02:10:01] Art Bell:  
-So. All right. Hold on. Oh my. Oh, we forgot Egypt. We'll get to that. And we're going to get to your calls too. What a fascinating man! I'm Art Bell.
+[02:10:05] Art Bell:  
+All right. Hold on. Oh my. Oh, we forgot Egypt. We'll get to that. And we're going to get to your calls too. What a fascinating man! I'm Art Bell.
 
 [02:12:16] Art Bell:  
 And we're honored this morning with the presence of Professor Peter D. Ward, professor of geological sciences at the University of Washington, Seattle, and also an adjunct professor in zoology, eminently qualified to comment on the things he's talking about tonight. Are you listening carefully? We're about to open the phone lines and let you ask questions, and I'm sure you have many by now. If you don't, you haven't been listening. That's all I can say. So, if you're ready, here we come. All right. Once again, Professor Ward, Professor, your books. I guess your new book, your newest book, is Rivers in Time. Is that correct?

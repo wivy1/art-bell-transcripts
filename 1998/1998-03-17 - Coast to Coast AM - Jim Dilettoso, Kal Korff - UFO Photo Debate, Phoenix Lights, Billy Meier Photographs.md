@@ -377,10 +377,10 @@ But all I want to do, all I want to do right now, Kal, is determine which photog
 We're talking about the photo on page 144.
 
 [00:37:46] Art Bell:  
-144\. Okay, that would be then the second photograph in chapter 4. Correct.
+144\. Okay, that would be then the second photograph in chapter 4, correct?
 
 [00:37:52] Kal Korff:  
-That's the second photo. Yeah.
+That's the second photo, yes.
 
 [00:37:54] Art Bell:  
 Yeah. Okay. And that that shows a disc against some clouds with what appears to be a truck or something in the lower right-hand corner.
@@ -1727,16 +1727,22 @@ Yeah, I'm sorry. It is with a feeling of mixed emotions that I must announce to 
 All right, you can hold it there. You've already covered. Let us begin by asking. To be fair, Kal, are those your words?
 
 [02:04:00] Kal Korff:  
-I think you know they are my words. Are okay? Good. I doubt. I doubt Jim would fake something like that.
+I think you know they are my words, Art.
+
+[02:04:02] Art Bell:  
+Okay, good.
+
+[02:04:03] Kal Korff:  
+Because I doubt, I doubt Jim would fake something like that.
 
 [02:04:05] Art Bell:  
 Okay, swindling. Swindling is pretty strong, severe allegation.
 
 [02:04:12] Kal Korff:  
-What was Ortega's adjective for it? I don't recall the exact word because I don't have that article in front of me.
+What was Ortega's adjective for it? I don't recall the exact word because I don't have that article in front of me. But what did Ortega say?
 
 [02:04:17] Art Bell:  
-But what did Ortega say? Let's just settle for what you said. Now, swindle. In what way did he swindle?
+Let's just settle for what you said. Now, swindle. In what way did he swindle?
 
 [02:04:25] Jim Dilettoso:  
 Is that stated in the article?

@@ -2070,7 +2070,19 @@ And the reversal says the sign of the sheep that serve you. We know. The sign of
 Oh, that's very clear. But I don't think I'm that metaphoric and deep, am I really?
 
 [01:29:43] David John Oates:  
-Well, we all are. And you're referring to reverse speech. Reverse speech actually describes itself as being the tool of the sheep or the sign of a sheep. I've actually heard that reversal before, and the sheep referring to us, the human race. Oh sure. So sure. Yeah, the sign of the sheep. That is what reverse speech is. It is how we are really communicating and really thinking, and it is our way. Eventually, when mankind begins to embrace this technology, that I think we are going to come back home to ourselves. And then, so here Steve continues.
+Well, we all are. And you're referring to reverse speech. Reverse speech actually describes itself as being the tool of the sheep or the sign of a sheep. I've actually heard that reversal before, and the sheep referring to us, the human race.
+
+[01:30:00] Art Bell:  
+Oh sure.
+
+[01:30:02] David John Oates:  
+Sorry?
+
+[01:30:03] Art Bell:  
+Sure.
+
+[01:30:03] David John Oates:  
+Yeah, the sign of the sheep. That is what reverse speech is. It is how we are really communicating and really thinking, and it is our way. Eventually, when mankind begins to embrace this technology, that I think we are going to come back home to ourselves. And then, so here Steve continues.
 
 [01:30:19] Steve (recording):  
 They remember all that comes from what they were thinking subconsciously, more or less, and they it could get jumbled together. I'm not very familiar with that. I just heard it in passing at the time.
@@ -2376,7 +2388,13 @@ Okay.
 Make a man free. Make a man free. I think he's saying make a man free.
 
 [01:49:00] David John Oates:  
-Okay. Once again, I've got Karen here next to me who's saying that's what I said. It says David. You know, as people get better trained, they become more vocal. All right, let's move on with a man who claimed he was a cleaner for Area 51. Oh yes, about acid in the holes in the desert and stuff.
+Okay. Once again, I've got Karen here next to me who's saying that's what I said. It says David. You know, as people get better trained, they become more vocal. All right, let's move on with a man who claimed he was a cleaner for Area 51.
+
+[01:49:21] Art Bell:  
+Oh yes.
+
+[01:49:21] David John Oates:  
+About acid in the holes in the desert and stuff.
 
 [01:49:24] Art Bell (recording):  
 Any idea why I was tossed off the air like that?
@@ -3201,7 +3219,13 @@ Yeah.
 But this particular reversal had a tremendous amount of echo on the forward portion of it, and yet you did not get the ethereal sound in reverse.
 
 [02:32:44] David John Oates:  
-Ah, very good point. Yeah, very good point. Yeah, and I really don't know why that is so. I really don't. And a lot of my work is still in researching. Of course. Document what I find.
+Ah, very good point. Yeah, very good point. Yeah, and I really don't know why that is so. I really don't. And a lot of my work is still in researching.
+
+[02:32:55] Art Bell:  
+Of course.
+
+[02:32:55] David John Oates:  
+I document what I find.
 
 [02:32:56] Art Bell:  
 Sure.

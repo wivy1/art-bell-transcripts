@@ -338,10 +338,10 @@ That's true.
 But if you do understand the nature of gravity, then you can certainly design machines that would overcome that, and that gets us into a whole other-
 
 [00:26:39] Art Bell:  
-Oh, it- sure, I sure would. It certainly would. But-
+Oh, it- sure, I sure would. It certainly would.
 
 [00:26:44] David Wilcock:  
-I'd like to say there's this Russian astrophysicist named Dr. Alexey Dmitriev, and he reports that, and I can quote this: "As a whole, all of the reporting and observation facilities give evidence to a growth in the velocity, the quality, the quantity, and the energetic power of our solar system's heliospheric properties," and the heliosphere, of course, is the name of the magnetic field around the sun. So, what's actually happening? One of the things that I don't hear people talk about too much is that the time that it takes a solar emission to travel to the Earth is increasing, sometimes by as much as 400%. Now, tell me, what do you think that means?
+But I'd like to say there's this Russian astrophysicist named Dr. Alexey Dmitriev, and he reports that, and I can quote this: "As a whole, all of the reporting and observation facilities give evidence to a growth in the velocity, the quality, the quantity, and the energetic power of our solar system's heliospheric properties," and the heliosphere, of course, is the name of the magnetic field around the sun. So, what's actually happening? One of the things that I don't hear people talk about too much is that the time that it takes a solar emission to travel to the Earth is increasing, sometimes by as much as 400%. Now, tell me, what do you think that means?
 
 [00:27:26] Art Bell:  
 I don't have the slightest idea. I know some particles get here very quickly after a flare or a CME. Other particles arrive, they say, typically 12 to 36 hours later.
@@ -782,10 +782,16 @@ Anyway,
 Anyway, you're saying in Canada they might legalize cell phone blockers.
 
 [00:52:34] Harold Ort:  
-Yeah, Industry Canada is looking at it. They've got a- well, of course, a study. You know, it's the government. It's their equivalent of the FCC. They've got a three-month public hearing study into that technology that could block the signals only in restaurants. You know, restaurants and theaters, public places. I say they're seriously looking at it. And I- why not? It's an etiquette issue, and it's a jamming technology. But- and of course, few people realize, even as we've talked about this before, but few people realize cell phones and cordless phones are radios. Oh, yeah.
+Yeah, Industry Canada is looking at it. They've got a- well, of course, a study. You know, it's the government. It's their equivalent of the FCC. They've got a three-month public hearing study into that technology that could block the signals only in restaurants. You know, restaurants and theaters, public places. I say they're seriously looking at it. And I- why not? It's an etiquette issue, and it's a jamming technology. But- and of course, few people realize, even as we've talked about this before, but few people realize cell phones and cordless phones are radios.
+
+[00:53:08] Art Bell:  
+Oh, yes.
+
+[00:53:08] Harold Ort:  
+They can be jammed.
 
 [00:53:09] Art Bell:  
-They can be jammed. Oh, and they can be monitored.
+Oh, and they can be monitored.
 
 [00:53:11] Harold Ort:  
 And they can be heard, of course, sure. But you know, it is. It's extremely irritating when I go out to dinner or lunch, even if it is with my mother-in-law. You know, you do want to hear something she says, so you don't want to hear all the cell phones ringing. And to me, would- what- I'd be in heaven if I could stop that. You know, maybe someday I can.
@@ -818,10 +824,16 @@ Clueless.
 Might be in your pocket, right? Or-
 
 [00:54:18] Harold Ort:  
-They're clueless anyway, so they're going to be certainly clueless that their cell- They'll think the system-
+Right, well, they're clueless anyway, so they're going to be certainly clueless that their cell- They'll think the system-
 
 [00:54:23] Art Bell:  
-You know, I honestly don't want to come down that hard on the users of cell phones. I want to come down on the technology itself. It stinks.
+You know, I honestly don't want to come down that hard on the users of cell phones.
+
+[00:54:28] Harold Ort:  
+Right.
+
+[00:54:28] Art Bell:  
+I want to come down on the technology itself. It stinks.
 
 [00:54:32] Harold Ort:  
 It does stink, but I don't want to say I don't want to come down on the users.
@@ -1181,10 +1193,10 @@ Yeah.
 Yeah, wouldn't I? Yeah, yeah. I'd like to see a lot of things leave 20 meters, but-
 
 [01:12:48] Art Bell:  
-Even some hams,
+Even some of the stuff that belongs there.
 
-[01:12:50] Harold Ort:  
-Even some licensed hams.
+[01:12:49] Harold Ort:  
+Even some hams. Even some licensed hams.
 
 [01:12:52] Art Bell:  
 Yes, no, no doubt,
@@ -2780,7 +2792,13 @@ I didn't realize you clicked on my line.
 Yes.
 
 [02:37:36] Caller 8:  
-Well, any rate, I'm from Alameda, California, San Francisco Bay. Yes. I'm a CBer regarding to the gentleman that was Popular Science Communications. I'm sorry.
+Well, any rate, I'm from Alameda, California, San Francisco Bay.
+
+[02:37:40] Art Bell:  
+Yes.
+
+[02:37:40] Caller 8:  
+I'm a CBer regarding to the gentleman that was Popular Science? Or Communications, I'm sorry.
 
 [02:37:47] Art Bell:  
 Popular Communications, Harold Ort. Yes.
@@ -3209,7 +3227,13 @@ And you don't- you know, it's not hard to read between those lines at all. I mea
 Maybe a glimmer of truth behind that curtain.
 
 [02:57:38] Art Bell:  
-That's right. Right. Right. Thank you very much. Yes, for those who haven't heard it, Vice President Dick Cheney was taken aback the other day by the first question posed by a caller- God bless talk radio- to Diane Rehm's, is it R-E-H-M-S, national radio show. I've never heard her. Anyway, the caller asked whether the administration has a policy on UFOs. Raising an eyebrow- now that must be an in-studio report because you wouldn't hear it on the radio. Raising an eyebrow, Cheney, no doubt, made the caller's day by replying that if he had attended such a meeting, it would be classified and therefore he'd be unable to discuss it. Isn't that an odd answer? That's a really odd answer. Think about it, first-time caller line. You're on the air. Hi.
+That's right.
+
+[02:57:40] Caller 12 (Lee):  
+All right.
+
+[02:57:40] Art Bell:  
+Right. Thank you very much. Yes, for those who haven't heard it, Vice President Dick Cheney was taken aback the other day by the first question posed by a caller- God bless talk radio- to Diane Rehm's, is it R-E-H-M-S, national radio show. I've never heard her. Anyway, the caller asked whether the administration has a policy on UFOs. Raising an eyebrow- now that must be an in-studio report because you wouldn't hear it on the radio. Raising an eyebrow, Cheney, no doubt, made the caller's day by replying that if he had attended such a meeting, it would be classified and therefore he'd be unable to discuss it. Isn't that an odd answer? That's a really odd answer. Think about it, first-time caller line. You're on the air. Hi.
 
 [02:58:35] Caller 13 (Lloyd):  
 Good morning, Art.
@@ -3542,10 +3566,10 @@ Well, basically, no, I'm just-
 Yeah, but you're- you are, though. You're saying we will never make it.
 
 [03:10:17] Caller 16 (Jim):  
-Yeah, but I'd hate to say that I have that kind of power. You know, I just- I'd be betting with somebody else, not- But-
+Yeah, but I'd hate to say that I have that kind of power. You know, I just- I'd be betting with somebody else, not-
 
 [03:10:25] Art Bell:  
-But I mean, you're saying mankind will never get to live long enough to have that much technological development. That is what you're saying.
+But, but, but I mean, you're saying mankind will never get to live long enough to have that much technological development. That is what you're saying.
 
 [03:10:34] Caller 16 (Jim):  
 Yeah, that's true. That's true.
@@ -4103,13 +4127,19 @@ Yes, sir. I see. And when do you think that- when do you think he died?
 Oh, a good two to three years ago.
 
 [03:32:35] Art Bell:  
-And when, in fact, did he die? I don't even know the- ah-
+And when, in fact, did he die? I don't even know the fellow.
 
 [03:32:38] Caller 24:  
 End of last week, I believe. Might have been Friday. Might have been Thursday.
 
+[03:32:42] Art Bell:  
+Really?
+
+[03:32:42] Caller 24:  
+Uh-huh.
+
 [03:32:43] Art Bell:  
-Uh-huh. Really?
+Really?
 
 [03:32:44] Caller 24:  
 Oh yes.

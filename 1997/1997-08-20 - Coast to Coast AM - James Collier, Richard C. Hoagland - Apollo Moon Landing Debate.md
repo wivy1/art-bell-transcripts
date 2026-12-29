@@ -112,7 +112,13 @@ All right. Well, after I received all this from Skipp Porteous, I called you, an
 That's right. I remember him saying not only saying that, but at the time I was in the studio when he was transcribing a book that I actually helped him write at the time, In which he says that people will be assigned to watch over a planet or two, will be God's messenger or agents in ordering and running the universe. Well, if he believes that we are going to be sort of ruling over planets throughout the universe, who are we ruling over? And if he believes that any intelligent life out there is demonic, are we? Is he then saying that we're ruling over demons, or or that we are demons, or that we are demons that we're ruling over ourselves? I mean, it sounds like a very contradictory thing to say. In other words, we could be the intelligent life out there.
 
 [00:12:39] Art Bell:  
-Exactly. So when you told me that all that, I thought right, and so I laid it back. Then I thought, no, wait a minute. I'm getting a million messages here, so I called Skipp and I got the actual audio from the broadcast. And I called you back, and I played it to you, and you just about dropped my teeth. Yeah, dropped your teeth. And so he did indeed say those things.
+Exactly. So when you told me that all that, I thought right, and so I laid it back. Then I thought, no, wait a minute. I'm getting a million messages here, so I called Skipp and I got the actual audio from the broadcast. And I called you back, and I played it to you, and you just about-
+
+[00:12:59] Danuta Soderman:  
+Dropped my teeth!
+
+[00:12:59] Art Bell:  
+Yeah, dropped your teeth. And so he did indeed say those things.
 
 [00:13:06] Danuta Soderman:  
 But listen, Art. I am no apologist for Pat Robertson. First of all, that let's make that real clear. But I also want to be fair. And from what I heard in the transcript, he was also saying that Deuteronomy calls for the stoning of adulterers.
@@ -121,7 +127,7 @@ But listen, Art. I am no apologist for Pat Robertson. First of all, that let's m
 Yes. Oh yes.
 
 [00:13:23] Danuta Soderman:  
-We do not hear Pat Robertson advocating that we should stone adulterers to death. And I think in the same he was quoting the Old Testament rules of stoning to death to show the severity of how God feels about worshiping false gods. Somehow, Pat Robertson has made false gods out of planets and extraterrestrial life or intelligent life somewhere in space, and it's all speculation. I mean, we don't know what's out there. He doesn't know what's out there.
+And yet we do not hear Pat Robertson advocating that we should stone adulterers to death. And I think in the same vein he was quoting the Old Testament rules of stoning to death to show the severity of how God feels about worshiping false gods. Somehow, Pat Robertson has made false gods out of planets and extraterrestrial life or intelligent life somewhere in space, and it's all speculation. I mean, we don't know what's out there. He doesn't know what's out there.
 
 [00:13:56] Art Bell:  
 Well, it sounds like he thinks he knows what's out there.
@@ -687,13 +693,19 @@ Roughly, I mean that's
 Two and a half times brighter than it is here without atmosphere and with no diffused light.
 
 [01:00:47] Richard C. Hoagland:  
-Well, I'm talking direct radiation. I'm you know we're talking perception by the human eye. We're not talking perception by the human eye,
+Well, I'm talking direct radiation. I'm you know we're talking perception by the human eye. We're not talking actual ra-
 
-[01:00:53] James Collier:  
-Right? Perception by the human eye with no atmosphere.
+[01:00:52] James Collier:  
+Perception by the human eye, right. Perception by the human eye with no atmosphere.
+
+[01:00:56] Richard C. Hoagland:  
+All right.
+
+[01:00:57] James Collier:  
+How bright was that sun?
 
 [01:00:59] Richard C. Hoagland:  
-How bright was that sun? Well, the absolute magnitude of the sun is 27.6 minus 27.6.
+Well, the absolute magnitude of the sun is 27.6 minus 27.6.
 
 [01:01:02] James Collier:  
 All right, so it would have been horrendously bright.

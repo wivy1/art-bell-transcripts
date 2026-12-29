@@ -3380,7 +3380,13 @@ What do you think? What do you think Hillary Clinton's America would be like?
 Well, it'd be pretty scary.
 
 [02:18:14] Art Bell:  
-All right, thank you very much for the call. Sure. It'd be a strange place. Close your eyes and try and imagine America after, say, seven years of Hillary Clinton. Wildcard line, you're on the air. Hello.
+All right, thank you very much for the call.
+
+[02:18:16] Caller 42 (Kurt):  
+Sure. Bye.
+
+[02:18:16] Art Bell:  
+It'd be a strange place. Close your eyes and try and imagine America after, say, seven years of Hillary Clinton. Wildcard line, you're on the air. Hello.
 
 [02:18:28] Caller 43:  
 Hello, Art, and I'm calling from Reno.

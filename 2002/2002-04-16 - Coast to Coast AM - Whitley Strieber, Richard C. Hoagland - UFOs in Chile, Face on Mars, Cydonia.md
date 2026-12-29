@@ -41,7 +41,13 @@ Yeah, it's real interesting.
 What's happening?
 
 [00:07:48] Whitley Strieber:  
-Well, on in late March, there was a UFO Congress in the Cipreses River National Reserve in Rancagua, Chile. Huh. Now that's quite a mouthful. Sixto Paz.
+Well, on in late March, there was a UFO Congress in the Cipreses River National Reservoir in Rancagua, Chile.
+
+[00:07:59] Art Bell:  
+Huh.
+
+[00:08:00] Whitley Strieber:  
+Now that's quite a mouthful. Sixto Paz.
 
 [00:08:04] Art Bell:  
 I wouldn't have tried it. I'd have said down in Chile.

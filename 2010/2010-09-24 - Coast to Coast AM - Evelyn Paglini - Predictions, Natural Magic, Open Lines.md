@@ -800,10 +800,28 @@ And so a lot of this goes back to the time of Christ or well before.
 Oh, well before.
 
 [01:29:24] Art Bell:  
-Well before. All right, I have a lot of emails and messages, Evelyn, and you're going to hear it because we always do when we open the lines from people who have just had nothing but the most atrocious bad luck in their lives. I mean, like one thing, one disaster, personal disaster after another, and it gets to the point where they think that they've been attacked or are being attacked. So a lot of times that can be absolutely true?
+Well before. All right, I have a lot of emails and messages, Evelyn, and you're going to hear it because we always do when we open the lines from people who have just had nothing but the most atrocious bad luck in their lives. I mean, like one thing, one disaster, personal disaster after another, and it gets to the point where they think that they've been attacked-
+
+[01:29:50] Evelyn Paglini:  
+Mm-hmm.
+
+[01:29:50] Art Bell:  
+Or are being attacked.
+
+[01:29:52] Evelyn Paglini:  
+Mm-hmm.
+
+[01:29:53] Art Bell:  
+So a lot of times that can be absolutely true?
 
 [01:29:57] Evelyn Paglini:  
-Yes, it really can. Very much so. You can be under psychic attack. There are people out there that have the ability to place a curse or a spell upon you, and they can stop business, destroy your health, relationships.
+Yes, it can.
+
+[01:29:57] Art Bell:  
+Real?
+
+[01:29:58] Evelyn Paglini:  
+Very much so. You can be under psychic attack. There are people out there that have the ability to place a curse or a spell upon you, and they can stop business, destroy your health, relationships.
 
 [01:30:22] Art Bell:  
 Wow!

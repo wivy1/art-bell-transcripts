@@ -1834,7 +1834,19 @@ Yes, I've begun that again.
 Have you? I haven't heard that.
 
 [02:18:23] Art Bell:  
-I have, and if it was a little bit later, I'll tell you what I'm going to do. Yeah. I'm going to put you on hold, and I'll come back to you at the end of the show. And what you want to say is good night, world.
+I have, and if it was a little bit later, I'll tell you what I'm going to do.
+
+[02:18:30] Caller 25 (Laura):  
+Yeah?
+
+[02:18:30] Art Bell:  
+I'm going to put you on hold.
+
+[02:18:32] Caller 25 (Laura):  
+Okay.
+
+[02:18:32] Art Bell:  
+And I'll come back to you at the end of the show. And what you want to say is good night, world.
 
 [02:18:38] Caller 25 (Laura):  
 I can't say good night, America.

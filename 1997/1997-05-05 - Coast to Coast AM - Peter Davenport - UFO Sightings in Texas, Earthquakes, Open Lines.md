@@ -50,7 +50,13 @@ Now you're talking about a professional man.
 Yeah, professional or amateur, I'm not sure. But this man is qualified to look at the night sky and distinguish celestial bodies from other objects. He was very bright. He knew what he was talking about. He knew the location of stars and planets in the night sky, and he said, I believe I could almost quote what he said. He said he's never seen anything like it in his entire life. He's a grown, married man. So we got three solid reports from Central Texas. There are a couple interesting observations to all of this. Of course, one of the things we're always struggling with up here is: are we dealing with hoaxes? Are we dealing with mistaken identity, or something like that?
 
 [00:09:43] Art Bell:  
-Well, harken back to the Phoenix sightings because these sound a lot like the Phoenix sightings to me. Exactly. Has there been any resolution? There were. There, there was an object or lights, depending on who you listen to, seen over Phoenix by what would you say thousands of people?
+Well, harken back to the Phoenix sightings because these sound a lot like the Phoenix sightings to me.
+
+[00:09:49] Peter Davenport:  
+Exactly.
+
+[00:09:50] Art Bell:  
+Has there been any resolution? There were. There, there was an object or lights, depending on who you listen to, seen over Phoenix by what would you say thousands of people?
 
 [00:10:03] Peter Davenport:  
 At least thousands, and the only remaining question is whether it may have been tens of thousands of people.
@@ -1222,7 +1228,13 @@ Oh yeah.
 Any idea why they don't make mouse flavored cat food?
 
 [01:09:33] Caller 19 (Carol):  
-Well, yes, I was thinking about that after you talked about it. Really? Seriously, I think the dogs actually probably don't, or the mice, or the cats probably don't like the taste of a mouse, they just like to play with them.
+Well, yes, I was thinking about that after you talked about it.
+
+[01:09:37] Art Bell:  
+Really?
+
+[01:09:38] Caller 19 (Carol):  
+Seriously, I think the dogs actually probably don't, or the mice, or the cats probably don't like the taste of a mouse, they just like to play with them.
 
 [01:09:47] Art Bell:  
 Well, there's a lot to be said for that point of view. I appreciate your call, and she's really right because when my cat chases a mouse, and he's found a couple for me. The only thing he does is like he chases it, and then he lays on it to keep it in one place, and it finally wiggles out, runs, and he runs and lays down on it again. But he didn't kill it. He never kills him. He never eats him. He just chases him. So that lady may have a very good point. East of the Rockies, you're on the air. Good morning.
@@ -2278,7 +2290,13 @@ Of course, I've been listening to your earlier 890 and 1100 and all that. The si
 They come into Dover, Delaware fairly well,
 
 [02:02:43] Caller 37 (Jeff):  
-Especially well lately at night. Philly stations usually don't come down here because of the you know. I'm sure you know about the E skip, the E layer, and all that. Oh yes, and it just doesn't really you know it's it it fades more than it's steady, for some reason 1210 tonight is coming in like really really big time. No fading at all. No no no not much noise.
+Especially well lately at night. Philly stations usually don't come down here because of the you know. I'm sure you know about the E skip, the E layer, and all that.
+
+[02:02:54] Art Bell:  
+Oh yes.
+
+[02:02:54] Caller 37 (Jeff):  
+And it just doesn't really you know it's it it fades more than it's steady, for some reason 1210 tonight is coming in like really really big time. No fading at all. No no no not much noise.
 
 [02:03:10] Art Bell:  
 Well, it is an amazing thing to me that so many people who have called tonight, listening now to 1210, have you know previously been listening to us at a great distance somewhere else, and boom, all of a sudden there we are.

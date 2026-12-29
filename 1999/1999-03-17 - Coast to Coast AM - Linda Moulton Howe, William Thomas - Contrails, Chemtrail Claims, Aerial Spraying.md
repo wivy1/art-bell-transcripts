@@ -1972,7 +1972,7 @@ I think from I think that some of them are probably listening to us right now, a
 Well, that I agree with
 
 [03:30:07] Caller 16 (Larry):  
-because of the grid patterns. I mean, you've seen contrails all your life, but you've never really seen
+because of the grid patterns. I mean, you've seen contrails all your life, but you've never really seen grid patterns.
 
 [03:30:12] Art Bell:  
 Look. Look, let's say that you're a pilot. All right, okay, sir.

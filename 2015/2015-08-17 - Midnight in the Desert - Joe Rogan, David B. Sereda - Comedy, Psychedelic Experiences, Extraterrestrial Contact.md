@@ -1436,10 +1436,28 @@ Oh well, tonally and frequency, they have a far greater frequency capacity than 
 I've heard that,
 
 [01:51:52] David B. Sereda:  
-And that means that through living magnetic field inductance, you're transferring consciousness from one being to another.
+And that means that through living magnetic field inductance-
+
+[01:52:00] Art Bell:  
+Mm-hmm.
+
+[01:52:01] David B. Sereda:  
+You're transferring consciousness from one being to another.
 
 [01:52:04] Art Bell:  
-Okay, that I might be willing to buy. Actually, let's go take a couple of calls, David.
+Okay, that I might be willing to buy. Actually-
+
+[01:52:08] David B. Sereda:  
+Now-
+
+[01:52:08] Art Bell:  
+Let's go-
+
+[01:52:09] David B. Sereda:  
+Okay.
+
+[01:52:09] Art Bell:  
+Take a couple of calls, David.
 
 [01:52:10] David B. Sereda:  
 Yeah,

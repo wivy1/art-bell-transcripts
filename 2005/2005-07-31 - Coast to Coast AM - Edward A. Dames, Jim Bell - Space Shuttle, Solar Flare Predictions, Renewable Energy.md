@@ -1052,7 +1052,13 @@ Well, to me, this is about our children and future generations. It's about us. I
 I'll be darned. I'm 60. So
 
 [01:08:53] Jim Bell:  
-Yeah. So yeah. So you know, we're you know, and it's like, well, gee, you look around, and I see little children, and I think, wow, what a world we're creating for them. And-
+Yeah. So yeah. So you know, we're you know, and it's like, well, gee, you look around, and I see little children, and I think, wow, what a world we're creating for them.
+
+[01:09:01] Art Bell:  
+Hmm.
+
+[01:09:02] Jim Bell:  
+And, and, and-
 
 [01:09:02] Art Bell:  
 But when I say the implications of giving away your book, I'm saying a lot of people are going to go for a free offer like that. And can you handle it?

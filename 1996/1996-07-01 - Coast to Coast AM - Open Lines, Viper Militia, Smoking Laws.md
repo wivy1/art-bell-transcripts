@@ -3194,13 +3194,19 @@ Oh yeah.
 Well, you mean you're so far up? How far up are you?
 
 [02:42:42] Caller 51:  
-I'll probably about oh 700 miles north of the forty ninth, I believe.
+Oh, probably about, oh, 700 miles north of the forty ninth, I believe.
 
 [02:42:46] Art Bell:  
 I see. Oh, that's way up. Yeah.
 
 [02:42:48] Caller 51:  
-Yeah, yeah. We're doing pretty good. Listen, now I'd really like to address, you know, the people that are beefing about smoking and all that. I mean, we get forest fires, we get a lot of things that contaminate, you know, one's body. Yeah. I really have a hard time understanding how they would actually care about that when we got by, you know, the antibiotics are not working as good anymore. There are so many more things coming up. Are they bored? Are they that bored?
+Yeah, yeah. We're doing pretty good. Listen, uh, I'd really like to address, you know, the people that are beefing about smoking and all that. I mean, we get forest fires, we get a lot of things that contaminate, you know, one's body.
+
+[02:43:04] Art Bell:  
+Yeah.
+
+[02:43:04] Caller 51:  
+I really have a hard time understanding how they would actually care about that when we got by, you know, the antibiotics are not working as good anymore. There are so many more things coming up. Are they bored? Are they that bored?
 
 [02:43:19] Art Bell:  
 Maybe that

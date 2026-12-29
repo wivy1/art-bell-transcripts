@@ -1343,10 +1343,22 @@ Okay. I'm asking where are you calling from?
 Oh, Art. This is so crucial. Please let me remain anonymous, just for
 
 [01:30:46] Art Bell:  
-You can remain anonymous and still tell us what where.
+You can remain anonymous and still tell us what part of the country.
 
-[01:30:49] Caller 1:  
-Okay, Salt Lake City. That'll identify me in some quarters. So all right. Okay, I have crucial additional information for Mr. Krapf, including the answer for you and Mr. Hoagland. Art to why Phoenix. I have a data bank that I've been collecting for a number of years and am operating. You've been told the truth, Mr. Krapf. This is very real. So I need to connect with you, or if we can, you know, protect my identity for the time being until I can tell you my story.
+[01:30:48] Caller 1:  
+Where? Okay, Salt- Salt Lake City.
+
+[01:30:50] Art Bell:  
+Okay.
+
+[01:30:50] Caller 1:  
+That'll identify me in some quarters, though.
+
+[01:30:52] Art Bell:  
+All right.
+
+[01:30:53] Caller 1:  
+Okay, I have crucial additional information for Mr. Krapf, including the answer for you and Mr. Hoagland. Art to why Phoenix. I have a data bank that I've been collecting for a number of years and am operating. You've been told the truth, Mr. Krapf. This is very real. So I need to connect with you, or if we can, you know, protect my identity for the time being until I can tell you my story.
 
 [01:31:22] Phillip H. Krapf:  
 You can get hold of my publisher. You can contact me through my publisher-

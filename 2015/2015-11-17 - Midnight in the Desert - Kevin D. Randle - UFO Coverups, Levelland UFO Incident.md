@@ -344,13 +344,13 @@ To tell the truth?
 Yes.
 
 [00:34:11] Art Bell:  
-But that is Philip Klass's truth.
+But that is-
 
-[00:34:14] Kevin D. Randle:  
-Yes,
+[00:34:12] Kevin D. Randle:  
+Philip Klass's truth.
 
-[00:34:14] Art Bell:  
-Philip Klass's truth. Just let's come out and say it-a lie to tell a lie because he passed a lie detector test, saying the whole thing was real, right?
+[00:34:13] Art Bell:  
+That- Yes, Philip Klass's truth. Just let's come out and say it-a lie to tell a lie because he passed a lie detector test, saying the whole thing was real, right?
 
 [00:34:25] Kevin D. Randle:  
 Yes.

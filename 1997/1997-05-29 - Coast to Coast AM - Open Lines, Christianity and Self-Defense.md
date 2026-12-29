@@ -1296,7 +1296,7 @@ Taking any requests? You have to get permission for that.
 Well, I mean, I'm always willing to consider, but pretty much what I do is just I play stuff that I like.
 
 [01:24:52] Caller 18:  
-Really? Well, that's the best. I guess that's the best bet then.
+Really? Well, that's the best. I guess that's the best bet then. But, you know-
 
 [01:24:56] Art Bell:  
 Well, I mean, what are you talking about here?
@@ -1434,16 +1434,22 @@ You could say I didn't ask for the anal probe or something.
 Please. This conversation is going downhill now. Right. Thank you for the call. All right. Take care. I could make a comment about pretentiousness, but I won't.
 
 [01:29:02] Art Bell:  
-East of the Rockies, you're on the air.
+East of the Rockies, you're on the air. Hello.
 
-[01:29:02] Caller 20 (Dean):  
-Hello, Art Bell.
+[01:29:03] Caller 20 (Dean):  
+Art Bell?
 
 [01:29:04] Art Bell:  
 Yes.
 
 [01:29:04] Caller 20 (Dean):  
-Yes. I guess persistence pays off. My name is Dean.
+Yes. I guess persistence pays off.
+
+[01:29:08] Art Bell:  
+It does.
+
+[01:29:08] Caller 20 (Dean):  
+My name is Dean.
 
 [01:29:09] Art Bell:  
 Hi, Dean.
@@ -1815,7 +1821,13 @@ Well, but you know, once a pimple bursts, it heals.
 Well, that's true. That's true.
 
 [01:45:02] Caller 23:  
-That's true. That's true. And I just wanted to lend you a little bit of moral support from the viewpoint of one who has reason to believe that we should all be willing to see this through, because when we get to the other side, I think there's going to be something wonderful.
+That's true.
+
+[01:45:03] Art Bell:  
+That's true.
+
+[01:45:03] Caller 23:  
+And I just wanted to lend you a little bit of moral support from the viewpoint of one who has reason to believe that we should all be willing to see this through, because when we get to the other side, I think there's going to be something wonderful.
 
 [01:45:23] Art Bell:  
 Well, what is going to happen is supposed to happen.

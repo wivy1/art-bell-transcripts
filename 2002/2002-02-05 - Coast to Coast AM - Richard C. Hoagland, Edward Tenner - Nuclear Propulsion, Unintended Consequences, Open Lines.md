@@ -557,10 +557,16 @@ All right, let's get it and ask him to come on and answer some questions.
 Sounds democratic to me.
 
 [00:31:32] Art Bell:  
-Okay, democratic. All right. So we will see, but and I can understand. I suppose about chemtrails not being part of anything space based or in space, and I suppose makes sense. All right. Well, anyway, Richard. So you think we're going to the moon or going to go to the moon? And well, Mars.
+Okay, democratic. All right. So we will see, but and I can understand. I suppose about chemtrails not being part of anything space based or in space, and I suppose makes sense. All right. Well, anyway, Richard. So you think we're going to the moon or going to go to the moon, and-
 
 [00:31:53] Richard C. Hoagland:  
-When the moon will definitely be part of the larger program, but Mars seems
+Well, Mars.
+
+[00:31:53] Art Bell:  
+When? When?
+
+[00:31:54] Richard C. Hoagland:  
+The moon will definitely be part of the larger program, but Mars seems
 
 [00:31:58] Art Bell:  
 A lot of people say you've got to go to the moon to go to Mars.

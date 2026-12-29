@@ -2596,7 +2596,7 @@ I can't see that happening because I'm sure the secrets that he could reveal are
 You really think so?
 
 [01:58:26] Caller 33:  
-I
+I truly believe that.
 
 [01:58:26] Art Bell:  
 What are- all right then. Fine, let's dig a little bit. What is it you think Bin Laden could say that would be worse than something Saddam probably will say if he lives?

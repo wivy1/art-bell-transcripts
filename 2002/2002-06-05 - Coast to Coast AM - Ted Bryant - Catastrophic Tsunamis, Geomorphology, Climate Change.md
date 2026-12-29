@@ -58,7 +58,13 @@ I might do that. That's good. That's a pretty good idea. I have one. I have a- i
 You did that one before, didn't you?
 
 [00:22:29] Art Bell:  
-That's right. I'll do it. I'll do it. Sure. I've got. In fact, I've got a night vision.
+That's right.
+
+[00:22:30] Caller 1:  
+Yeah.
+
+[00:22:30] Art Bell:  
+I'll do it. I'll do it. Sure. I've got. In fact, I've got a night vision, uh, camera.
 
 [00:22:33] Caller 1:  
 Yeah, there you go. That'd be even better.
@@ -67,7 +73,13 @@ Yeah, there you go. That'd be even better.
 Okay, you got it.
 
 [00:22:36] Caller 1:  
-Sure thing. All right. See you later.
+Sure thing.
+
+[00:22:36] Art Bell:  
+All right. See you later.
+
+[00:22:37] Caller 1:  
+Bye.
 
 [00:22:37] Art Bell:  
 I'll do that. Sure. And then I'll let the webcam run, and take a picture every. What does it take? It every minute or something? Sure. Why not? I'll crank up the night vision camera tomorrow. I pointed at Vegas. I can do that. Very good thought, sir. I don't understand the psychology of this. I mean, yeah, sure. You can figure the fifty grand in a lot of ways. You know, Kreskin. I'm sure has fifty grand to burn. So I'm not looking at it from that point of view. You know, if you're coming at it from a skeptical point of view, which I am. Then the it doesn't make sense because it's too short term, and the downside is too big. If you're wrong, sure, yeah, you can stand out there in the middle of the desert at midnight and say, "Well, I was wrong." See you guys, you know. But the guy from Sydney, Australia, he's probably not going to be too happy about that. So, I mean, there's got to be a big downside to this if you're wrong in such a short term, and the psychology of it, as I tried to play it out in my own head, doesn't make sense unless you really know something. Again, my listeners are a pretty damn sophisticated bunch of people. They would even know a launch from Vandenberg. They know what that looks like. They've seen it out here. See them all the time. Satellites, please. We've seen those. Space station is pretty spectacular when it comes across, but it's got to be a little closer to sunset to be really spectacular. But still, you know what that is-moving at a steady rate across the sky. He's talking about craft. You know, three or four craft, and the biggest UFO sighting in a century. So I don't know. I can't. I can't figure it out myself. And I've really tried to think about it from his point of view. East of the Rockies, you're on the air.
@@ -493,7 +505,7 @@ Oh.
 So the east coast of the U.S. I would tend to think would be more susceptible from these volcanic islands that every once in a while just become unstable and collapse.
 
 [00:51:49] Art Bell:  
-How much are we talking about? Again, I'm right back into that area. I understand, but gee, when they showed it on the news, they depicted you know cities getting washed over. Not going to.
+How much are we talking about? Again, I'm right back into that area. I understand, but gee, when they showed it on the news, they depicted you know cities getting washed over, that kind of thing.
 
 [00:52:03] Ted Bryant:  
 Probably exaggerated. Again, the modeling results are in conflict, but you would maybe have a wave 4 meters, 5 meters coming in along the U.S. East Coast. That would sort of be a minimum. And you got to be careful with these waves. There are locations that are completely safe near the coastline, or almost completely safe, and then there are areas that you just don't want to be near when a tsunami wave comes. Any tsunami.
@@ -586,7 +598,13 @@ And the two effects: the tsunami for a one kilometer, 0.6 mile diameter object w
 What would it do? What would it do to the atmosphere? I mean, the atmosphere would receive a tremendous amount of water all at once.
 
 [01:03:28] Ted Bryant:  
-It would rain, and would rain over the next few weeks. And it could rain globally, but would probably rain in the immediately adjacent areas. And it would rain like you've never seen rain before. Take the biggest flood you've ever witnessed, or biggest flood in historical records, and we think you just crank it up by you know double it, triple it, and we think we've got in Australia evidence of these type of flood events. Oh. But well, we've got in the Northern Territory, that's getting towards the tropics around Darwin. We've got waterfalls, and the waterfalls are very spectacular. But when you look at them, you can see evidence of waterfalls that are both three, four times wider, and you can do some theoretical calculations of how much rain must fall in a half hour to an hour to two hours in order to fill up a river channel. And when we do these theoretical calculations at the maximum level for the atmosphere at present, we can't get enough water to go over these waterfalls, so we're looking for. I think, or not looking for. I think we're seeing evidence that we've had enormous amounts of precipitation, and we can't generate that by climatic processes like hurricanes or enormous thunderstorms. But we can generate it by putting billions of tons of vapor into the atmosphere, and eventually it must come out, and it comes out as enormous amounts of rain.
+It would rain, and would rain over the next few weeks. And it could rain globally, but would probably rain in the immediately adjacent areas. And it would rain like you've never seen rain before. Take the biggest flood you've ever witnessed, or biggest flood in historical records, and we think you just crank it up by you know double it, triple it, and we think we've got in Australia evidence of these type of flood events.
+
+[01:03:55] Art Bell:  
+Oh.
+
+[01:03:56] Ted Bryant:  
+Um, but well, we've got in the Northern Territory, that's getting towards the tropics around Darwin. We've got waterfalls, and the waterfalls are very spectacular. But when you look at them, you can see evidence of waterfalls that are both three, four times wider, and you can do some theoretical calculations of how much rain must fall in a half hour to an hour to two hours in order to fill up a river channel. And when we do these theoretical calculations at the maximum level for the atmosphere at present, we can't get enough water to go over these waterfalls, so we're looking for. I think, or not looking for. I think we're seeing evidence that we've had enormous amounts of precipitation, and we can't generate that by climatic processes like hurricanes or enormous thunderstorms. But we can generate it by putting billions of tons of vapor into the atmosphere, and eventually it must come out, and it comes out as enormous amounts of rain.
 
 [01:04:56] Art Bell:  
 I wonder that would obviously affect temperatures immediately too, just like when a volcano goes off and throws all this stuff into the atmosphere. That affects temperatures, right?
@@ -880,7 +898,19 @@ Now in Australia, to my knowledge, we didn't have any fallout from Chernobyl. If
 I'm sure. I'm sure there are people staying up very late right now, thinking about exactly those things, aren't there?
 
 [01:46:30] Ted Bryant:  
-It's a scary scenario because the one thing about mutually assured destruction, or it's called MAD, in the Cold War, you knew that if you attacked the other Cold War person, that you couldn't get everything before they could attack you. And so, when you went to war, you knew that you were going to cop it as well. You couldn't do a sneak attack first. You couldn't wipe out them before they could wipe out you. Yeah. And that sort of kept both USA and USSR in line. Now India and Pakistan don't have that mentality. They have a few bombs, and now they've got more. And do they think that they could wipe out India? Think they could wipe out all of Pakistan, or Pakistan think they could wipe out all of India? And there is probably in the rationale that there is possibility of a first strike that would have a very good effect-
+It's a scary scenario because the one thing about mutually assured destruction, or it's called MAD, in the Cold War, you knew that if you attacked the other Cold War person, that you couldn't get everything before they could attack you. And so, when you went to war, you knew that you were going to cop it as well. You couldn't do a sneak attack first. You couldn't-
+
+[01:46:59] Art Bell:  
+Yeah.
+
+[01:47:00] Ted Bryant:  
+Wipe out them before they could wipe out you.
+
+[01:47:01] Art Bell:  
+Yeah.
+
+[01:47:02] Ted Bryant:  
+And that sort of kept both USA and USSR in line. Now India and Pakistan don't have that mentality. They have a few bombs, and now they've got more. And do they think that they could wipe out India? Think they could wipe out all of Pakistan, or Pakistan think they could wipe out all of India? And there is probably in the rationale that there is possibility of a first strike that would have a very good effect-
 
 [01:47:33] Art Bell:  
 Decapitating effect.

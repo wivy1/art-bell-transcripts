@@ -716,10 +716,16 @@ Yeah, it is what it is. I matter of fact, when I show it, when I have shown it t
 No, of course not.
 
 [02:08:12] Albert Taylor:  
-So this is
+So this is still-
 
 [02:08:13] Art Bell:  
-It is what it is. It is what right, all right. That's going to get people really frantic trying to get to the right place on the website. But it is a recent saucer photograph, and it's framed by these windjennies, these monster windjennies in California. So you can decide its size for yourself. Of course, you can't know exactly the distance from that object, but it's a good yeah, it's a very good photograph. You are on the air with Dr. Albert Taylor. Hello,
+It is what it is.
+
+[02:08:14] Albert Taylor:  
+It is what it is.
+
+[02:08:14] Art Bell:  
+Yeah, okay, all right. All right. That's going to get people really frantic trying to get to the right place on the website. But it is a recent saucer photograph, and it's framed by these windjennies, these monster windjennies in California. So you can decide its size for yourself. Of course, you can't know exactly the distance from that object, but it's a good yeah, it's a very good photograph. You are on the air with Dr. Albert Taylor. Hello,
 
 [02:08:46] Caller 1:  
 Hello, hi, Art. Mega Roswell.

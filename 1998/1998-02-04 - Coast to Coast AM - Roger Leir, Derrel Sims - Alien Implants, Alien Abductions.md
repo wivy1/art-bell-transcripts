@@ -477,10 +477,10 @@ All right. Is that the one at the top?
 It's the one at the bottom. It's the second picture.
 
 [00:41:58] Art Bell:  
-All right. All the way at the bottom. All right, then there's
+All right. All the way at the bottom. All right. I've gone-
 
 [00:42:02] Roger Leir:  
-Three smaller pictures underneath.
+Then there's three smaller pictures underneath.
 
 [00:42:04] Art Bell:  
 Underneath. All right, so I've gone all the way to the bottom, and I see it says A, B, and C.
@@ -1179,10 +1179,10 @@ Oh, I think that's absolutely truthful on Stan's part. I don't think Yvonne, mys
 Blindsided.
 
 [01:42:07] Derrel Sims:  
-Lied to. They there are some complications with the way that program was done, and we're looking into that. You may be assured. But I think
+Lied to. They there are some complications with the way that program was done, and we're looking into that. You may be assured. But I think that was exactly right.
 
 [01:42:19] Art Bell:  
-So many steps. It's so many steps backward for the whole abduction thing, for something like that to have been done.
+It's so many steps. It's so many steps backward for the whole abduction thing, for something like that to have been done.
 
 [01:42:27] Derrel Sims:  
 Well, we did something that we had a suspicion because sometimes these segment programs do this sort of thing, do something a little shady. That's happened before on a number of these programs. So what we did was weave our answers so tight and so succinct. The interviewer wasn't even skilled asking the proper questions, so we would direct those questions and kept it online as much as possible, so they couldn't hardly be taken out of context. And it seems to me that what they did with when they couldn't obviously couldn't get anything out of Roger's to fit into this nightmare of a ridiculous program they had that they were going to put all this in, and there's very little they could take out of mine that they just finally just started asking questions of other people in our realm, so to speak, and to try to get them to make statements. And I think the whole thing was just taken out of context and blindsided everybody. And I think it's just absolutely reprehensible that these people do this. I mean, it has brought them enormous problems.

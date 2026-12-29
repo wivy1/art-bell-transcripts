@@ -346,10 +346,10 @@ No, unless a bale of it fell on him or something.
 If it were legalized, wouldn't that do an awful lot for the small farmer?
 
 [00:27:43] Willie Nelson:  
-It absolutely would. It would open up so many new ways for this guy to to make to make it. I mean, they've done nothing but take ways away from him. Now, Kentucky used to be the greatest hemp growing state that we had, and when you took that away from the farmers, what did they? Now that you know, they started growing tobacco, but but if they were allowed to grow hemp, they could make so much more
+It absolutely would. It would open up so many new ways for this guy to to make to make it. I mean, they've done nothing but take ways away from him. Now, Kentucky used to be the greatest hemp growing state that we had, and when you took that away from the farmers, what did they? Now that you know, they started growing tobacco, but but if they were allowed to grow hemp, they could make so much more money.
 
-[00:28:10] Art Bell:  
-Money. Well, as I said, there were a number of Republican administrations, and I kind of figured, and I think a lot other people figured, first time we got a Democrat in office, probably he would legalize or decriminalize pot. But then we've got this President Clinton, who I think puffed but didn't inhale or whatever it is, and it seems like he got himself stuck in a position where he can't make any moves politically.
+[00:28:08] Art Bell:  
+Mm-hmm. Well, as I said, there were a number of Republican administrations, and I kind of figured, and I think a lot other people figured, first time we got a Democrat in office, probably he would legalize or decriminalize pot. But then we've got this President Clinton, who I think puffed but didn't inhale or whatever it is, and it seems like he got himself stuck in a position where he can't make any moves politically.
 
 [00:28:38] Willie Nelson:  
 I'd give anything if he'd inhale.
@@ -469,13 +469,13 @@ Texas. Figure she's listening to you?
 Probably not. She runs a Montessori school there in Texas, and you know she's probably in bed sleeping.
 
 [00:33:50] Art Bell:  
-In bed sleeping, yeah. My wife is, you know, I believe in the soulmate thing. Me
+In bed sleeping, yeah. My wife is, you know, I believe in the soulmate thing.
 
-[00:33:59] Willie Nelson:  
-Too.
+[00:33:56] Willie Nelson:  
+Mm-hmm. I do too.
 
-[00:33:59] Art Bell:  
-And and boy, is she my soulmate? But she understands the way I feel about women. And when there's a pretty woman around, she points her out to me. That's an understanding woman. Yeah. Most women would say, "You don't look there."
+[00:33:58] Art Bell:  
+And, uh, and boy, is she my soulmate? But she understands the way I feel about women. And when there's a pretty woman around, she points her out to me. That's an understanding woman. Yeah. Most women would say, "You don't look there."
 
 [00:34:14] Willie Nelson:  
 Yeah.
@@ -484,10 +484,10 @@ Yeah.
 Don't look there.
 
 [00:34:15] Willie Nelson:  
-Well, you know, there are some understanding women out there. God bless
+Well, you know, there are some understanding women out there. God bless them.
 
-[00:34:20] Art Bell:  
-Them. Yeah, indeed, God bless them. Listen, country music in general. What's happening is is country music becoming more popular? Is it waning? What do you sense is happening? Not just with you, I mean the whole industry.
+[00:34:19] Art Bell:  
+Yeah, indeed, God bless them. Listen, country music in general. What's happening is is country music becoming more popular? Is it waning? What do you sense is happening? Not just with you, I mean the whole industry.
 
 [00:34:36] Willie Nelson:  
 Oh, it's growing. It's there. I have never yet met anybody who became a country music fan and then left it. So anybody who was one 50 years ago is still one today. He may not be able to turn on the radio and hear his kind of country music, but he's still a fan. And then there's the new fans who have picked up their heroes along the way. You know, from Alan Jackson, Garth Brooks, all these guys. There's millions and millions of new fans out there. So I see the country music is healthy as ever been, or healthier.
@@ -1997,10 +1997,10 @@ It's really different from your from what you've done before, but recently my hu
 Well, you know, let me tell you a story about where reggae music came from, and this is a story that the reggae musicians that I recorded this album with told me that many years ago, when they first listened to music over the radio out of Jamaica, they would listen to these different stations, and they would hear this country music, and they couldn't hear the rhythms because there weren't any drums back in those days anyway. So they put their own rhythms to the country music, and that's where the original Jamaica songs came from. The original reggae songs come from. They were getting the messages, the spiritual messages of the country music songs that are not there today. What you're what you've been looking for in country music today is the reason you went to reggae is because you're looking for that one thing that you don't hear in country music anymore.
 
 [01:35:51] Caller 17 (Marsha):  
-Yeah, yeah, and you're totally right on that aspect, Willie. I think
+Yeah, yeah, and you're totally right on that aspect, Willie. Um, if you-
 
 [01:35:57] Willie Nelson:  
-It's funny. I think it's funny that the that country music and reggae sort of make the big circle.
+But I think it's funny. I think it's funny that the that country music and reggae sort of make the big circle.
 
 [01:36:05] Art Bell:  
 We're at the top of the hour again. Choice point. You got a choice. I've got the hours. You know.

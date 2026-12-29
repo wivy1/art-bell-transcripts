@@ -842,7 +842,13 @@ Yeah.
 And and but what's what what we have here, what we have going on here in the Western Hemisphere, which for numerous conditions and world circumstances can't be executed on the other hemisphere, is that all many of these ancient writings, this knowledge, it's literally a library. And why we don't treat our sacred sites here with the validity that they do there is a crime, because much of that knowledge is still intact. We actually have the capability of putting some of the missing pieces together to the puzzle.
 
 [01:21:08] Art Bell:  
-All right, the second stone. There's stone A and stone B on the website. The second stone. I'm sitting here looking at it, trying to figure out what I'm seeing. And again, it sure looks like it looks like some kind of. You know, I'm just going to give you my off-the-cuff impression. Sure. But it looks like a being, a flying being of some sort. Clearly a flying being. Those must be wings, or perhaps a crude rendition of what somebody else might call an angel.
+All right, the second stone. There's stone A and stone B on the website. The second stone. I'm sitting here looking at it, trying to figure out what I'm seeing. And again, it sure looks like it looks like some kind of. You know, I'm just going to give you my off-the-cuff impression.
+
+[01:21:27] Robert Ghost Wolf:  
+Sure.
+
+[01:21:27] Art Bell:  
+But it looks like a being, a flying being of some sort. Clearly a flying being. Those must be wings, or perhaps a crude rendition of what somebody else might call an angel.
 
 [01:21:42] Robert Ghost Wolf:  
 It could be an angel.
@@ -1046,7 +1052,13 @@ You know, it's not as difficult as it looks.
 Okay, help me out.
 
 [01:49:45] Robert Ghost Wolf:  
-It's if you understand certain ancient symbols, if we can look at some of the petroglyphs, or we can look at some of these carvings and these crop circles. I'm going to bring out a few points that people could start to look at and play with, because the way we learn knowledge we play with toys. We've been given certain machines to work with technology that eventually we'll be working with with our minds, which was a real interesting thing on your show the other night with the new technology. Oh yes, which could be considered, you know, very shamanistic. But what we're dealing with is some of the ancient writings refer to druid symbols. Some of them refer to the ancient astrological symbols, which is an ancient language. We're dealing with certain symbols, which, if we look at our architectural drawings, symbols for electronics, which before for positive and negative poles, describing energy and frequencies, we will see all of this in the crop circles.
+It's if you understand certain ancient symbols, if we can look at some of the petroglyphs, or we can look at some of these carvings and these crop circles. I'm going to bring out a few points that people could start to look at and play with, because the way we learn knowledge we play with toys. We've been given certain machines to work with technology that eventually we'll be working with with our minds, which was a real interesting thing on your show the other night with the nanotechnology.
+
+[01:50:15] Art Bell:  
+Oh yes.
+
+[01:50:16] Robert Ghost Wolf:  
+Which could be considered, you know, very shamanistic. But what we're dealing with is some of the ancient writings refer to druid symbols. Some of them refer to the ancient astrological symbols, which is an ancient language. We're dealing with certain symbols, which, if we look at our architectural drawings, symbols for electronics, which before for positive and negative poles, describing energy and frequencies, we will see all of this in the crop circles.
 
 And sometimes we see combinations of them.
 
@@ -1310,7 +1322,13 @@ But this is the first time that we have chronicled a modification of DNA from ch
 [02:49:37] Robert Ghost Wolf:  
 Well, yeah, we're mutating, and again, we are responsible for a lot of those frequencies.
 
-There's a lot more connection between the way we think and the way we feel and the way the Earth reacts to us. We feel earthquakes. Oh yeah, and we're dealing with a population now where the youth of the world, for the most part, at least from what I've seen from America, is malaise is one word, but what I see is a feeling of hopelessness. It's like many of them sort of feel like, well, we're already dead. So what matters? It's like you know the world's going to end. We can't possibly afford to live in your society. There's no room in your society for us.
+There's a lot more connection between the way we think and the way we feel and the way the Earth reacts to us. We feel earthquakes.
+
+[02:49:55] Art Bell:  
+Oh yeah.
+
+[02:49:55] Robert Ghost Wolf:  
+And, and, and we're dealing with a population now where the youth of the world, for the most part, at least from what I've seen from America, is malaise is one word, but what I see is a feeling of hopelessness. It's like many of them sort of feel like, well, we're already dead. So what matters? It's like you know the world's going to end. We can't possibly afford to live in your society. There's no room in your society for us.
 
 [02:50:25] Art Bell:  
 Oh, I don't think the world is going to end, but I think that our place here on it is far more tenuous.

@@ -359,7 +359,7 @@ Well, I didn't specifically hear that. What I heard was not. I didn't hear about
 Yeah, I'm sure it is.
 
 [00:26:03] Art Bell:  
-And they're not all that ready at all. So, yeah, you bet I'll ask him. Sure.
+And they're not all that ready at all. So, yeah, you bet I'll ask him. Sure I'll ask him.
 
 [00:26:08] Caller 1:  
 Well, yeah, they, you know, it was on there for like I don't know, 15 seconds. He just said something about they had caught somebody falsifying reports that this missile setup was compliant, and here it turns out it's not. And it's like, excuse me, what about the consequences of this?
@@ -1420,7 +1420,13 @@ When something goes wrong, for example, in I have a very complicated broadcast s
 Yeah.
 
 [01:27:34] Art Bell:  
-Yeah. Yeah. So if things begin to go wrong with power, with any other of a myriad, the myriad of things that we're going to talk about, are we going to be able to pick up the phone and you know call the vendor?
+Yeah.
+
+[01:27:35] Gary North:  
+Yeah.
+
+[01:27:35] Art Bell:  
+So if things begin to go wrong with power, with any other of a myriad, the myriad of things that we're going to talk about, are we going to be able to pick up the phone and you know call the vendor?
 
 [01:27:49] Gary North:  
 The phone companies are probably better prepared than anybody else. That may not mean a lot, but they have written better code. AT&T has written better code. Motorola's written better code than most any other industry because they have been geared to digital switching for a long time.

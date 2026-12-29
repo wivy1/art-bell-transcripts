@@ -2063,7 +2063,7 @@ This was recorded by Roger. We were at a cemetery, and he had said something fun
 She sings so long.
 
 [01:58:43] Brendan Cook:  
-It sounds like
+It sounds like she's singing.
 
 [01:58:44] Barbara McBeath:  
 It sounds like she's singing, and she says so long.

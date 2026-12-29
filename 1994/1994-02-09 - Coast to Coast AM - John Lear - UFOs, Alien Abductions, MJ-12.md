@@ -1364,9 +1364,9 @@ Okay.
 [01:40:21] Art Bell:  
 All right, relax for a few minutes. You're listening to Coast to Coast AM on the CBC Radio Network.
 
-If this kind of information disturbs you, and it does many, reach over and turn your radio off. For everybody else, there will be more
+If this kind of information disturbs you, and it does many, reach over and turn your radio off. For everybody else, there will be more.
 
-[01:40:35] Caller 16 (Bob):  
+[01:40:41] Caller 16 (Bob):  
 People, not phony-baloney type people. And of course, I lost touch with them then.
 
 But I wonder if he's familiar. John, are you familiar with Gurdjieff's book All and Everything, where he talks about Karnak, Gurdjieff Karnak?

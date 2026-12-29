@@ -1394,13 +1394,19 @@ Good… with you again.
 Oh, I'm glad you're here, Paul. Paul, this is coming up. We're going to be leaving most of us about August 3rd. Is that correct?
 
 [01:30:04] Paul Niskanen:  
-We'll actually leave August 2nd. Second, the United States, and we'll arrive in Copenhagen, Denmark, August 3rd.
+We'll actually leave August 2nd.
+
+[01:30:06] Art Bell:  
+Second.
+
+[01:30:06] Paul Niskanen:  
+We'll leave the United States, and we'll arrive in Copenhagen, Denmark, August 3rd.
 
 [01:30:11] Art Bell:  
-There,
+Mmm.
 
 [01:30:12] Paul Niskanen:  
-we've got a day in that city that was made famous by Hans Christian Andersen with the Little Mermaid, Tivoli Gardens, and we'll board one of the most beautiful ships in the world, the Maasdam.
+There we've got a day in that city that was made famous by Hans Christian Andersen with the Little Mermaid, Tivoli Gardens, and we'll board one of the most beautiful ships in the world, the Maasdam.
 
 [01:30:26] Art Bell:  
 The Maasdam. I saw, Paul. I, as you know, you sent me a videotape, and there's no way of conveying how beautiful this ship really is. And I've been on some pretty good ones of top lines before, but I've never in my life seen anything like the luxury on this thing.
@@ -1574,13 +1580,19 @@ That's right.
 And we leave again then on the ship.
 
 [01:38:36] Paul Niskanen:  
-We leave again, and it's interesting to note that we sail right past a fortress called Kronstadt, where, which is a completely fortified military island, and there you're going to see the darndest array of military ships that you've ever seen in your lifetime. That'll be a very interesting sail out.
+We leave again, and it's interesting to note that we sail right past a fortress called Kronstadt, where, which is a completely fortified military island, and there you're going to see the darndest array of military ships that you've ever seen in your lifetime.
+
+[01:38:54] Art Bell:  
+Oh!
+
+[01:38:54] Paul Niskanen:  
+That'll be a very interesting sail out.
 
 [01:38:57] Art Bell:  
-I should say, and
+I should say.
 
 [01:38:58] Paul Niskanen:  
-there, and then we're bound for Helsinki, Finland.
+And there, and then we're bound for Helsinki, Finland.
 
 [01:39:01] Art Bell:  
 Helsinki, Finland.

@@ -608,10 +608,22 @@ Seattle. Then this is great timing for this newsflash. My God, you're going to w
 Which aliens are those?
 
 [00:47:31] Art Bell:  
-Huh. Well, so much for that. No, folks, it's a ruse. I wanted to see how Peter Ward would react. Now you did very well, Peter. You just chuckled. Which ones would those be? Yeah, I know those guys. So you know, so that kind of - I don't know - that kind of tells me something. I'm trying to figure out what. I just thought I'd use you as a test case and see what you said. Well, I laughed. You laughed, Peter.
+Huh. Well, so much for that. No, folks, it's a ruse. I wanted to see how Peter Ward would react. Now you did very well, Peter. You just chuckled. Which ones would those be?
+
+[00:47:43] Peter Ward:  
+Yeah, I know those guys pretty well.
+
+[00:47:43] Art Bell:  
+So, you know, so that kind of - I don't know - that kind of tells me something. I'm trying to figure out what. I just thought I'd use you as a test case and see what you said.
+
+[00:47:54] Peter Ward:  
+Well, I-
+
+[00:47:54] Art Bell:  
+You laughed! You laughed, Peter.
 
 [00:47:56] Peter Ward:  
-Yes, I'd be delighted.
+I guess I'd be delighted.
 
 [00:47:58] Art Bell:  
 You, you, well, would you really?

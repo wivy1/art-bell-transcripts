@@ -1827,13 +1827,25 @@ Well, she's with the governor, isn't she?
 It's very, it's almost a dead heat right now. I think.
 
 [01:32:43] Caller 36 (Kelly):  
-Oh, it is okay.
+Oh, it is? Okay.
 
 [01:32:44] Art Bell:  
-Obama. Yeah.
+Obama.
+
+[01:32:44] Caller 36 (Kelly):  
+I was just watching-
+
+[01:32:45] Art Bell:  
+Yeah.
 
 [01:32:46] Caller 36 (Kelly):  
-Yeah, dead heat. Okay. I think she'll do. I think she'll do well in Ohio.
+Yeah, dead heat.
+
+[01:32:48] Art Bell:  
+Okay.
+
+[01:32:48] Caller 36 (Kelly):  
+I think she'll do. I think she'll do well in Ohio.
 
 [01:32:51] Art Bell:  
 And then on to Maine.
@@ -3059,7 +3071,7 @@ Hello, Tony.
 I had a dream or a vision last night, actually, and I heard the show on the air. And first time, I'm really calling here, but I wanted to share it with you. Is that all right?
 
 [02:28:29] Art Bell:  
-Absolutely. That's what we're here for. Yes.
+Abs- that's what we're here for. Yes.
 
 [02:28:31] Caller 63 (Tony):  
 Okay. Good. Well, my vision is a little bit specific. I see a severe problem in the coming year for the American school system due to a Airbus or something similar falling onto a factory where they make pencils for the students and causing a massive disaster in a major American pencil factory.

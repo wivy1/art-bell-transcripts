@@ -418,10 +418,22 @@ Through my readings in PACE and other alternative media outlets, it seems to me 
 Now, that is certainly going to change the circulation of winds, for example, in the upper atmosphere, which manifestly does influence climate. So, I'm inclined to say that, with my own informed lay reading, that it is every likelihood of altering the climate.
 
 [00:52:29] Art Bell:  
-All right. Well, you wouldn't, it seems to me, intentionally try and screw up the climate. So what about the-
+All right. Well, you wouldn't, it seems to me, intentionally try and screw up the climate.
+
+[00:52:33] Richard Sauder:  
+One-
+
+[00:52:33] Art Bell:  
+So what about the-
 
 [00:52:34] Richard Sauder:  
-One wouldn't- one wouldn't think that. But I don't know what we're dealing with.
+One wouldn't- one wouldn't think so.
+
+[00:52:35] Art Bell:  
+One wouldn't think so.
+
+[00:52:36] Richard Sauder:  
+But I don't know what we're dealing with here.
 
 [00:52:37] Art Bell:  
 But what about the possibility that they recognize they that there is something wrong with the weather, as you suggested there was with this magnetic portion of the atmosphere?

@@ -281,7 +281,13 @@ Ah. All right, so you could, I guess, whatever you could come up with in your im
 In other words, anything?
 
 [00:48:23] Peter Ward:  
-No, I think there's still going to be laws, and there will do everything's ruled by chemistry. Now the question is, it's so cold. Would that life, because chemical reactions are so slow in the cold, would that life be moving so slowly that we fast life wouldn't even know it's alive? I mean, you're talking about. Ah. Do you see a big tree grow? You know, maybe the trees are moving at different speeds than we are, and it's just that this could be like millennial life with an atom moving here and atom moving there over millennia, and we just would miss it entirely.
+No, I think there's still going to be laws, and there will do everything's ruled by chemistry. Now the question is, it's so cold. Would that life, because chemical reactions are so slow in the cold, would that life be moving so slowly that we fast life wouldn't even know it's alive? I mean, you're talking about-
+
+[00:48:40] Art Bell:  
+Ah.
+
+[00:48:41] Peter Ward:  
+Do you see a big tree grow? You know, maybe the trees are moving at different speeds than we are, and it's just that this could be like millennial life with an atom moving here and atom moving there over millennia, and we just would miss it entirely.
 
 [00:48:55] Art Bell:  
 And it would miss us as well.
@@ -730,7 +736,7 @@ Yep, it would work. But even a crazier idea has been put forward by Paul Crutzen
 Could we actually do that? Do we actually have the? We do?
 
 [01:45:45] Peter Ward:  
-Yes, all it can be done. Sure. The trouble is, what it does, it yes, it cools the earth because the air becomes less transparent. But it also reduces your crops because you don't have as much light hitting the crops, and it causes the oceans to get even more acid, and they're already very acid. This is a crazy, crazy crackpot solution.
+Yes. Oh, it can be done. Sure. The trouble is, what it does, it yes, it cools the earth because the air becomes less transparent. But it also reduces your crops because you don't have as much light hitting the crops, and it causes the oceans to get even more acid, and they're already very acid. This is a crazy, crazy crackpot solution.
 
 [01:46:07] Art Bell:  
 I see. And then, what if you wanted to remove the sulfur from the upper atmosphere at some point? Could you do that?

@@ -671,10 +671,16 @@ Oh,
 And Internet Explorer is like riddled with security vulnerabilities. That's why. That's why, like a lot of people of the I think even Gartner advise people to switch to Firefox, a different browser, because what happens if your browser, your Internet Explorer browser, is vulnerable? If you are persuaded or influenced to go to a particular website, or somebody sends you an email with a hyperlink and you click on it, right? And you go to a website that has certain code to exploit that vulnerability, the bad guy could take complete control over your computer by simply installing software like a like like you know common piece of software would be like a keystroke logger, or a piece of spyware that monitors everything you do on your computer.
 
 [00:59:26] Art Bell:  
-No, let's stop it. Keystroke logger means that every key you hit, whether you're typing an email or doing anything else on your computer, is preserved and then transmitted to somebody else. Yes,
+No, let's stop it. Keystroke logger means that every key you hit, whether you're typing an email or doing anything else on your computer, is preserved and then transmitted to somebody else. Yes?
 
 [00:59:38] Kevin Mitnick:  
-Absolutely. It's like a wiretap. So every every keystroke you do, if you're an AOL instant messenger, if you're sending an email, signing on to your online bank, every keystroke you type is simply captured and it's emailed to a drop email address, a dead drop as they call it, and you know it could be a free Yahoo or Hotmail account or a Gmail account.
+Yeah, absolutely. It's like a- it's like a wiretap. So every every keystroke you do, if you're an AOL instant messenger,
+
+[00:59:44] Art Bell:  
+Yeah.
+
+[00:59:44] Kevin Mitnick:  
+If you're sending an email, signing on to your online bank, every keystroke you type is simply captured and it's emailed to a drop email address, a dead drop as they call it, and you know it could be a free Yahoo or Hotmail account or a Gmail account.
 
 [01:00:01] Art Bell:  
 All right. Would you differentiate for me, please? Somebody Harold sends an email that says, "Hey Art, I've noticed just about everything on the web nowadays installs what's called a data miner to slow down our computers by running in the background, even logging offline. Some are even breaking my AdAware remover that is hardened against such attacks. I wonder, is there ever going to be a cure?" Now, is a data miner like a key-

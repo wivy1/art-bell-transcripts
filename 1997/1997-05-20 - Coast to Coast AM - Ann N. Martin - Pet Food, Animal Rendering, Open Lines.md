@@ -760,7 +760,13 @@ Not. But if they don't have an incinerator on that premise, you can almost guara
 Does it bother you, sir, that we are feeding dogs and cats to dogs and cats?
 
 [00:51:11] Caller 1 (Ruel):  
-No. What do dogs and cats eat in the wild? Ah. What do dogs and cats eat right around your house? Have you ever seen the rats and voles and everything else they drag in?
+No. What do dogs and cats eat in the wild?
+
+[00:51:18] Art Bell:  
+Ah.
+
+[00:51:19] Caller 1 (Ruel):  
+What do dogs and cats eat right around your house? Have you ever seen the rats and voles and everything else they drag in?
 
 [00:51:25] Art Bell:  
 Yep, they eat that stuff. But we've got this little problem, this mad cow disease thing, where cows being fed to cows or cow product being fed to cows has caused a disease that has now jumped to humans. Shouldn't we be concerned?

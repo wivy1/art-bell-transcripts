@@ -2346,7 +2346,13 @@ The assassin, the woman, assassin with the FBI.
 Oh, a redhead, huh?
 
 [02:33:19] Caller 15 (Rosini):  
-Yeah, I think because they're pretty hot headed. I think redhead had to have been the color of her hair. How is Richard doing tonight? I haven't heard anything yet.
+Yeah, I think because they're pretty hot headed. I think redhead had to have been the color of her hair.
+
+[02:33:26] Art Bell:  
+Well-
+
+[02:33:27] Caller 15 (Rosini):  
+How is Richard doing tonight? I haven't heard anything yet.
 
 [02:33:29] Art Bell:  
 Oh, I'm sorry. I did report at the beginning of the program. He is doing much better. He is now sitting up. As a matter of fact, we've got a photograph of Richard with a fluorescent finger tilted at about 19.5 degrees, with all kinds of tubes attached to it in the hospital.
@@ -3269,7 +3275,13 @@ There was a couple of things that you know was kind of striking. You know, I too
 Right.
 
 [03:09:15] Caller 24 (Greg):  
-Okay. And there was circle lights, you know, like white lights as a V, and it was incomplete. Okay. So this thing went by, and I'm saying, what the hell is that? I'm looking at it, and it disappeared. You know, it just went further. You know, east. And then, well, just saying, wow, that was pretty cool. So then, all of a sudden, I hear this sound again. It never stopped. It never stopped. Okay. I looked out of the east bedroom. Flying very slowly overhead was a V-shaped object, and it was more like a triangle, right?
+Okay. And there was circle lights, you know, like white lights as a V, and it was incomplete. Okay. So this thing went by, and I'm saying, what the hell is that? I'm looking at it, and it disappeared. You know, it just went further. You know, east. And then, well, just saying, wow, that was pretty cool. So then, all of a sudden, I hear this sound again. It never stopped. It never stopped.
+
+[03:09:40] Art Bell:  
+Mm-hmm.
+
+[03:09:41] Caller 24 (Greg):  
+Okay. I looked out of the east bedroom. Flying very slowly overhead was a V-shaped object, and it was more like a triangle, right?
 
 [03:09:50] Art Bell:  
 Right.

@@ -987,16 +987,28 @@ Yes, if you're forcing somebody, then you've got to reinforce it. How? How often
 It depends on the strength of the practitioner. If they're a practitioner that's got at least 15 years under their belt, I would have to say it would last possibly years. If they are a person that's a neophyte, a chela, an initiate, six months.
 
 [01:16:11] Art Bell:  
-Is doing such a thing to a person for your own satisfaction? Whatever. Yeah,
+Is doing such a thing to a person for your own satisfaction? Whatever.
 
 [01:16:22] Evelyn Paglini:  
-Your desire,
+Yeah, your desire,
 
-[01:16:23] Art Bell:  
+[01:16:22] Art Bell:  
+Does-
+
+[01:16:23] Evelyn Paglini:  
 Your desire
 
+[01:16:23] Art Bell:  
+Does-
+
 [01:16:24] Evelyn Paglini:  
-For control. It may not necessarily be love; it may be just lust.
+For control. It may not
+
+[01:16:25] Art Bell:  
+Yes.
+
+[01:16:25] Evelyn Paglini:  
+Necessarily be love; it may be just lust.
 
 [01:16:28] Art Bell:  
 Maybe. And so do the majority of people who do this kind of thing to another. Evelyn, in your experience, find it satisfying or ultimately shallow because they're forcing an event which ain't natural. And you know, after a while, they must start to feel the other person is not sexually turned on. They have a conscience.
@@ -1434,7 +1446,13 @@ It's a battle of wills, absolutely. They need this energy to sustain, and they w
 How often do you have to become personally involved in a case like this?
 
 [01:44:54] Evelyn Paglini:  
-Depending what I'm up against, many times I have to get involved personally. The individual that is the victim just doesn't have the knowledge, and I couldn't teach him fast enough. Yeah, I can give them certain rituals to abate it or to have it lessen. But if the attack increases, then I've got to pull out the big guns.
+Depending what I'm up against, many times I have to get involved personally. The individual that is the victim just doesn't have the knowledge, and I couldn't teach him fast enough.
+
+[01:45:05] Art Bell:  
+Yeah.
+
+[01:45:06] Evelyn Paglini:  
+I can give them certain rituals to abate it or to have it lessen. But if the attack increases, then I've got to pull out the big guns.
 
 [01:45:15] Art Bell:  
 Is it normally these attacks that occur in the middle of the night, Evelyn? Are they normally somebody who's astrally projecting, or would there be more spirits doing this, or

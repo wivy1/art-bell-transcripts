@@ -247,7 +247,7 @@ Twin Cities.
 Yes, sir.
 
 [00:19:25] Caller 6 (Gary):  
-How you doing tonight?
+How you doing tonight, Art?
 
 [00:19:26] Art Bell:  
 I'm fine.
@@ -768,7 +768,13 @@ I do believe I do. Yes.
 Yes. So I was kind of reminiscing, ever wondering whatever happened to him. He enlightened me that night.
 
 [00:34:20] Art Bell:  
-Well, John is not investigating UFOs to the degree that he was. I think that John came to the conclusions he came to, that was for him closure. And if he were to come on today, which it would be fun to have him on-
+Well, John is-
+
+[00:34:20] Caller 13:  
+At least.
+
+[00:34:21] Art Bell:  
+John is not investigating UFOs to the degree that he was. I think that John came to the conclusions he came to, that was for him closure. And if he were to come on today, which it would be fun to have him on-
 
 [00:34:38] Caller 13:  
 Right?
@@ -1049,7 +1055,13 @@ And your radio, your ratings go up.
 Well, that's good too. So then you can tell us otherwise what will occur between now and next year?
 
 [00:42:01] Caller 16:  
-Yeah, but we don't want to ruin anything for you, sir. Ah. But ratings go up, and you get a raise.
+Yeah, but we don't want to ruin anything for you, sir.
+
+[00:42:05] Art Bell:  
+Ah.
+
+[00:42:06] Caller 16:  
+But ratings go up, and you get a raise.
 
 [00:42:10] Art Bell:  
 All right, all right. Thank you very much. Too bad. God, I am so fascinated with time travel. And I mean seriously so. So if you have or know anybody who has built or is building what would classically be called a time machine, email me, or write to me, or call me, or get hold of me somehow, and I will pursue it. West of the Rockies, you're on the air. Hi.
@@ -1348,8 +1360,14 @@ Not necessarily, because these other people see they put somebody in a room and 
 [00:50:49] Art Bell:  
 Well, again, if one is real, though, if Travis Walton was abducted, and there were many witnesses, two sets of lie detector tests. I mean,
 
+[00:50:57] Caller 20:  
+Yeah.
+
+[00:50:58] Art Bell:  
+How much-
+
 [00:50:58] Caller 20:  
-How much? No, I'm not. I'm not debating that that wasn't real. I'm just saying that these other people-
+No, I'm not. I'm not debating that that wasn't real. I'm just saying that these other people-
 
 [00:51:03] Art Bell:  
 Okay, but what I'm saying is, yeah, I understand. No, I understand what you're saying. You're saying that a lot of them may be attributed to other things, and I think you're exactly right. But if one, or five, or ten, or a hundred, out of thousands are real, then there is something real going on. Was, I guess, my point. First-time caller line, you're on the air.
@@ -1664,16 +1682,16 @@ Which I don't think it's going to happen, but-
 Not to worry. As long as I'm honest, I don't have a thing to worry about.
 
 [01:03:35] Caller 23 (Dave):  
-Yeah. Well, that's true. You are. The other thing is, did you get my email? It's- well, since I don't-
+Yeah. Well, that's true. You are. The other thing is, did you get my email? It's a living dream.
 
-[01:03:42] Art Bell:  
-I beg pardon?
+[01:03:41] Art Bell:  
+Well, since I don't- I beg pardon?
 
 [01:03:43] Caller 23 (Dave):  
 It was about a living dream.
 
 [01:03:45] Art Bell:  
-Living dream.
+A living dream.
 
 [01:03:46] Caller 23 (Dave):  
 Yeah.
@@ -1902,7 +1920,13 @@ But if you plug it in the wall, once you have to be like at your house or somepl
 Yeah, but yes, but you would not be immersed in some solid. And what I was concerned about when I asked the question was, when you came back in 1500 or whatever year, that you not come back in the middle of a wall or a floor, right, or something like that. So I presume you could be inside, but it would avoid putting you in something solid.
 
 [01:10:47] Caller 25:  
-And another thing was on the UFOs. Yes. People spotting UFOs. I've never seen one. I'm not saying that they're not out there. I believe that they are because you're saying like it's just like saying everybody on Earth lives on North America. You know, none of the other continents can have life. You know, and it's just like happens to be Earth is the only planet in the whole solar system, and our solar system that is that consists of life forms.
+And another thing was on the UFOs.
+
+[01:10:49] Art Bell:  
+Yes.
+
+[01:10:49] Caller 25:  
+About people spotting UFOs. I've never seen one. I'm not saying that they're not out there. I believe that they are because you're saying like it's just like saying everybody on Earth lives on North America. You know, none of the other continents can have life. You know, and it's just like happens to be Earth is the only planet in the whole solar system, and our solar system that is that consists of life forms.
 
 So I mean, I'm sure that there'll be UFOs out there. Just I haven't seen one, and I would like to see one before you know I die. You know, I think that'll be pretty wild.
 
@@ -2297,7 +2321,13 @@ Hey. You've been talking on and off about the effects of marijuana and the decri
 Yes.
 
 [01:26:29] Caller 32 (Don):  
-I just wanted to put my two cents in. I used to smoke pot. I don't anymore. But I sort of got a list together of the side effects that I remember from those days. Yes. And would you like to hear them?
+I just wanted to put my two cents in. I used to smoke pot. I don't anymore. But I sort of got a list together of the side effects that I remember from those days.
+
+[01:26:43] Art Bell:  
+Yes.
+
+[01:26:44] Caller 32 (Don):  
+And would you like to hear them?
 
 [01:26:45] Art Bell:  
 Sure.

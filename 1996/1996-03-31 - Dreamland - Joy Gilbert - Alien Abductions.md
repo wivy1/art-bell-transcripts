@@ -365,13 +365,13 @@ As long as we're on the subject, isn't it a little like rape?
 Great. I'll tell you, those were some of the feelings that I had. And but the reality is, Art, is that we live in a culture where we perceive that we are alone and that we are intelligent and that we are the masters of ourselves and you know we are the individual, all-powerful, all-knowing and the reality is is we are only an aspect of creation. I mean, particularly Westerners have this perception that you know we create our own destiny and that everything that happens to us you know we're responsible for and we can change it and it's true. I mean, in reality, a part of that is also true, but we are also a part of a vast creation which we are integrated into. We are an integral part of that, and the will of creation is going to be sustained over what you want.
 
 [00:24:43] Art Bell:  
-Sort of the way
+Sort of a-
 
 [00:24:44] Joy Gilbert:  
-It
+It's just the way it is.
 
 [00:24:45] Art Bell:  
-Of an independent marionette.
+Sort of an independent marionette.
 
 [00:24:47] Joy Gilbert:  
 Yeah, you got. So like, no, would I have in my little mind as Joy wanted to have an experience like that, or thought that that was happening to my life? No, but as the person I am now, it was a part. It was an integral part of what made me who I am at this moment, and who I am at this moment is absolutely magnificent, just like you are.
@@ -886,10 +886,16 @@ Well, I do too.
 Well, you are. It's this fellow and myself that I, as I said, you know, anybody comes at me with a needle, and they're going you know, I'm gonna find out how, how quickly that, that, that, that gray skin will go down.
 
 [00:48:50] Joy Gilbert:  
-Right. So. See, I don't see a separation between me and them, and I don't see a separation between you and me. So when you see everything as one thing, you know, it's
+Right. So. See, I don't see a separation between me and them, and I don't see a separation between you and me. So when you see everything as one thing,
 
 [00:49:02] Art Bell:  
-All you. Yeah, that's the reason she's on here, sir. She has seen something in a way that you haven't, and I sure haven't.
+Yeah, that's-
+
+[00:49:02] Joy Gilbert:  
+You know, it's all you.
+
+[00:49:03] Art Bell:  
+Yeah, that's the reason she's on here, sir. She has seen something in a way that you haven't, and I sure haven't.
 
 [00:49:10] Caller 3:  
 You're right, I sure haven't.
@@ -1397,10 +1403,8 @@ And your address is is
 [01:14:42] Joy Gilbert:  
 Joy Gilbert, P.O. Box four zero seven eight eight, Eugene, Oregon nine seven four zero four.
 
-One
-
 [01:14:52] Art Bell:  
-More time.
+One more time.
 
 [01:14:53] Joy Gilbert:  
 J. That's Joy Gilbert, P.O. Box four zero seven zero seven eight eight, Eugene, Oregon, nine seven four zero four.

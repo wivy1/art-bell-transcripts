@@ -133,7 +133,7 @@ I was just wondering, will Dr. Kaku ever be on again?
 Sure. How's that for a fast answer? Sure.
 
 [00:26:07] Caller 2:  
-Okay, because I know he hadn't been on a couple years, and I was just wondering if everything was still in good standing with him.
+Okay, because I noticed he hadn't been on a couple years, and I was just wondering if everything was still in good standing with him.
 
 [00:26:13] Art Bell:  
 Oh, absolutely. Sure. Yes, we will have him on again. I have done so many interviews with Dr. Kaku that we have covered pretty much of the material that he has. But and so we're exploring other theoretical physicists to see what else is out there in the world. But we'll get around to Dr. Kaku again. Sure.

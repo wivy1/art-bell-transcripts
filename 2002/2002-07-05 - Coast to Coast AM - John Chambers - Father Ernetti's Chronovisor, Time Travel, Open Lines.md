@@ -1023,13 +1023,13 @@ Yeah, and I wanted to say, with reference to a previous caller and your comment,
 You know, though.
 
 [01:26:21] Caller 6:  
-In an incident.
+And an incident-
 
 [01:26:22] Art Bell:  
-Going back
+I-
 
-[01:26:23] Caller 6:  
-In time.
+[01:26:22] Caller 6:  
+Going back in time.
 
 [01:26:23] Art Bell:  
 All right, but I want to just stop you long enough to say, look, I consider the possibility of both the physical and the metaphysical. I'm a hands-on kind of person. I've been in electronics all my life, and so I tend to think in terms of machines. And it may well be that there are ways to look through this same medium, time, or whatever we want to call it, with a machine, as it is to do it metaphysically. So, it it it it. What I'm saying is, both may be possible. Just to understand the kind of person I am and why I look at it the way I do, but I understand that what you're saying may be absolutely valid.
@@ -1452,10 +1452,10 @@ It was life. Yes, this would happen. I would feel a tingling, almost a feverish 
 Huh.
 
 [01:47:53] Caller 12 (Gilbert):  
-And I don't know what. And how
+And I don't know what- I don't know what-
 
 [01:47:56] Art Bell:  
-Frequently would that happen to you?
+And how freque- how frequently would that happen to you?
 
 [01:47:59] Caller 12 (Gilbert):  
 Two three times a week, and I tried to explain it to a few people. And the only person that ever ever came close to somewhat describing it was a Korean doctor I once went to for migraines. And he said, "Have you ever had any weird symptoms other than this? Because we can't explain your migraines."
