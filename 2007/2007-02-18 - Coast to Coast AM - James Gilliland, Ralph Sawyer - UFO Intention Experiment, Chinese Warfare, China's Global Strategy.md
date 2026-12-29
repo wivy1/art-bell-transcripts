@@ -267,10 +267,7 @@ Oh my gosh, you really are going back.
 Yes.
 
 [00:28:41] Art Bell:  
-Yes. Well, that was a great controversy that remains one.
-
-[00:28:48] Art Bell:  
-Hello?
+Yes. Well, that was a great controversy that remains one. Hello?
 
 [00:28:49] Caller 5 (Mike):  
 Yeah. You go ahead, Art.

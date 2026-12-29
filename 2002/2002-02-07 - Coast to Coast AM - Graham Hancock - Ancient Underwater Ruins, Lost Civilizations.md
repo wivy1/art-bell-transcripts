@@ -342,10 +342,10 @@ Hello.
 Yes, sir. Turn your radio off, please.
 
 [00:45:59] Caller 7 (Walter):  
-Yes, sir.
+Yes, sir. I'm here.
 
-[00:46:00] Art Bell:  
-I'm here. Yes. Good. What is your name?
+[00:46:01] Art Bell:  
+Yes. Good. What is your name?
 
 [00:46:03] Caller 7 (Walter):  
 My name is Walter. I'm calling from Winnipeg.
@@ -1898,13 +1898,19 @@ Hi, David.
 We all know that South America is like ripped away from Africa. We can put together like puzzle pieces.
 
 [03:02:08] Graham Hancock:  
-Long time ago.
+Long time ago, yeah.
+
+[03:02:08] Art Bell:  
+Oh, yes.
 
 [03:02:08] Caller 27 (David):  
-Yes. And the Mid-Atlantic Ridge rips from North Pole to South Pole, basically.
+And the Mid-Atlantic Ridge rips from North Pole to South Pole, basically.
 
-[03:02:11] Graham Hancock:  
-Sure. Yeah.
+[03:02:11] Art Bell:  
+Sure.
+
+[03:02:12] Graham Hancock:  
+Yeah.
 
 [03:02:12] Caller 27 (David):  
 I've been looking at a globe, and just a theory: if Ayers Rock was a meteor, and you know how when like a meteor hits, the center of it will bubble back up.

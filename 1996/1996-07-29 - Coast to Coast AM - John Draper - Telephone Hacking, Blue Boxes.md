@@ -26,7 +26,13 @@ I don't care. It's John Draper.
 John Draper. John Draper, the infamous. Well, John, a lot of the audience here is young, and they will not remember you, nor will they know you from coast to coast. John, let me first ask you: How long ago was it that I interviewed you in? In I think it was Monterey, wasn't it?
 
 [00:22:45] John Draper:  
-Oh, is that where you interviewed me in Monterey? Don't you remember that? I remember that. Yeah.
+Oh, is that where you interviewed me in Monterey?
+
+[00:22:47] Art Bell:  
+Don't you remember that?
+
+[00:22:48] John Draper:  
+I remember that. Yeah.
 
 [00:22:50] Art Bell:  
 Okay, that was.
@@ -1714,7 +1720,13 @@ And
 Use a use a very large key. It's going to keep those government Cray computers cranking for many millions of years
 
 [01:16:01] Art Bell:  
-Before they decode it. Really? Yeah. Well, I guess the government does not like the idea that its citizens, and frankly, John, I understand a little of it. In other words, we got nutball cases, not like you who's just having fun with the phone company, but nutball cases out there. You know, it's become a very serious. John, it's become a very serious world.
+Before they decode it. Really?
+
+[01:16:02] John Draper:  
+Yeah.
+
+[01:16:03] Art Bell:  
+Well, I guess the government does not like the idea that its citizens, and frankly, John, I understand a little of it. In other words, we got nutball cases, not like you who's just having fun with the phone company, but nutball cases out there. You know, it's become a very serious. John, it's become a very serious world.
 
 [01:16:22] John Draper:  
 It's a double-edged sword.
@@ -2656,7 +2668,13 @@ It's like it's like a death wish or something.
 Death wish. Yeah. Wildcard line, you're on the air with Captain Crunch. Hi.
 
 [01:48:28] Caller 7 (Doctor Don):  
-Hello. Hello. This is the Doctor Don from Oregon.
+Hello.
+
+[01:48:29] Art Bell:  
+Hello.
+
+[01:48:29] Caller 7 (Doctor Don):  
+This is the Doctor Don from Oregon.
 
 [01:48:33] Art Bell:  
 Yes, sir.
@@ -3974,13 +3992,19 @@ Yeah, no problem.
 All right. Peace, peace, gentlemen, peace. Okay. All right. Take care, Seven. Thank you. Bye. The famous or infamous-I'm not sure which-Seven. East of the Rockies, you're on the air with Captain Crunch. Hello.
 
 [02:28:01] Caller 23:  
-Hello, Mr. Bell. Hi. Yes. I had a couple questions for Mr. Crunch.
+Hello, Mr. Bell.
+
+[02:28:02] Art Bell:  
+Hi.
+
+[02:28:03] Caller 23:  
+Yes. I had a couple questions for Mr. Crunch.
 
 [02:28:06] Art Bell:  
 Oh, fine. That's Captain.
 
 [02:28:08] Caller 23:  
-Oh, I'm Captain Crunch.
+Oh, I'm sorry, Captain Crunch.
 
 [02:28:10] Art Bell:  
 Where Where are you?
@@ -4862,7 +4886,16 @@ Absolutely totally.
 Yeah.
 
 [02:51:54] Caller 33:  
-Yeah. Well, I'm curious as well. The device I have with a flashlight. All right, come on, or go ahead. Well, you know, if the power grid shuts down and nobody can operate their computer equipment or whatever, are they going to look like my 12-year-old when I take his Nintendo away for a week, kind of dazed and
+Yeah. Well, I'm curious as well.
+
+[02:51:56] John Draper:  
+The highest tech device I had was a flashlight.
+
+[02:51:59] Art Bell:  
+All right, caller, go ahead.
+
+[02:52:01] Caller 33:  
+Well, you know, if the power grid shuts down and nobody can operate their computer equipment or whatever, are they going to look like my 12-year-old when I take his Nintendo away for a week, kind of dazed and
 
 [02:52:13] Art Bell:  
 Feeling
@@ -4877,7 +4910,25 @@ It's going to be a hell of a lot worse than that. And I'll tell you something. I
 EMP would wipe out just about every computer system.
 
 [02:52:30] Art Bell:  
-Lot more than computers. Oh, anything transistors. ATR machines. It would all go down. It and stay down. And people have no idea that the precarious edge we are perched on with technology-it really is true, isn't it? Oh yeah. You almost sound like a captain. You almost sound like a bit of a convert. Are you? I mean, have you have you hugged a tree? Come on. Have you really, Captain?
+Lot more than computers. Oh, anything transistors.
+
+[02:52:34] John Draper:  
+ATM machines.
+
+[02:52:35] Art Bell:  
+It would all go down. It and stay down. And people have no idea that the precarious edge we are perched on with technology-it really is true, isn't it?
+
+[02:52:45] John Draper:  
+Oh yeah.
+
+[02:52:46] Art Bell:  
+You almost sound like a- Captain, you almost sound like a bit of a convert. Are you?
+
+[02:52:53] John Draper:  
+I mean...
+
+[02:52:56] Art Bell:  
+Have you have you hugged a tree? Come on. Have you really, Captain?
 
 [02:53:04] John Draper:  
 Well, what do you mean? What do you know

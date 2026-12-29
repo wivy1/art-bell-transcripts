@@ -1498,7 +1498,7 @@ I'd like to go back. I'd like to go back to one. I think one of the first shows 
 And it was '96, yes. And there was the TWA disaster.
 
 [01:32:34] Jose Escamilla:  
-I know.
+I know. I remember that.
 
 [01:32:35] Art Bell:  
 And then there was a still photograph taken by somebody at a party of what appeared to be, or seemed to be, a missile. But it also looked exactly, exactly like a rod. It was on NBC, and I had it posted for a while. And I said, "Man, you got to go look at that. It sure looks like a rod to me."
@@ -1570,7 +1570,13 @@ Okay, I'm gonna give you guys, and I've been very careful in presenting rods bec
 All right, well, just tell us what do you have in that gray basket?
 
 [01:35:34] Jose Escamilla:  
-Well, like things in there that I can't explain. I'll put it that way. There's rod shots that totally just blow me away. I've shown them to Jim Peters, who's a very, very scrutinizing type of individual. You can't BS him. And we just
+Well-
+
+[01:35:35] Art Bell:  
+Like Stan Friedman's.
+
+[01:35:35] Jose Escamilla:  
+There's things in there that I can't explain. I'll put it that way. There's rod shots that totally just blow me away. I've shown them to Jim Peters, who's a very, very scrutinizing type of individual. You can't BS him. And we just
 
 [01:35:50] Caller 10:  
 From -

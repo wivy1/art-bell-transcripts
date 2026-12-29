@@ -351,7 +351,13 @@ Well, I'm an average guy, Art, and it's actually quite simple once you get rid o
 Okay.
 
 [00:44:54] Maurice Cotterell:  
-It's basically we've got to say to ourselves, how can one body attract another? And it seems to me that Isaac Newton, in giving us a definition of gravity, which says that gravity is the force between two bodies, he actually painted himself into a corner, because it raises the question about what happened when the universe began. Well, when the universe began and we had the Big Bang, the first particle appeared before all of the other particles. So we must assume, if we're going to take any notice of Isaac Newton's definition, that there was no gravity at that time, because there's only one particle, and he was saying that gravity is the force between two particles.
+It's basically we've got to say to ourselves, how can one body attract another? And it seems to me that Isaac Newton, in giving us a definition of gravity, which says that gravity is the force between two bodies, he actually painted himself into a corner, because it raises the question about what happened when the universe began. Well, when the universe began and we had the Big Bang, the first particle appeared before all of the other particles. So we must assume, if we're going to take any notice of Isaac Newton's definition, that there was no gravity at that time, because there's only one particle,
+
+[00:45:33] Art Bell:  
+Right. Right.
+
+[00:45:34] Maurice Cotterell:  
+and he was saying that gravity is the force between two particles.
 
 [00:45:37] Art Bell:  
 Well, no, no, no. Wait a minute. We don't actually know, Maurice, do we? What happened at the Big Bang? Most legitimate scientists now will straightforward tell you they don't know what happened at the Big Bang. They know, you know, within seconds or parts of seconds, what happened. But you know the big explosion. But they don't really know about prior to the Big Bang or the Big Bang itself.

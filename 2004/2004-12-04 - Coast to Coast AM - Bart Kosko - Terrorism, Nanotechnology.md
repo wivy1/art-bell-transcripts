@@ -81,10 +81,10 @@ Yes.
 They're between two to three times the size they were when I was a kid.
 
 [00:25:54] Art Bell:  
-You ought to see the ones we've got out here in Pahrump. These are monsters. These I've never seen big black birds as big as I have in Pahrump. In fact, one was used for a movie, motion picture, because it was so black and evil looking. A George in Austin, Texas, writes, "Hey Art, why does something have to be wrong just because it appears to be different from what you've become accustomed to? Maybe this is the first time these conditions have occurred since the invention of radio. History is long; human recollection short." George, you're absolutely right, and again, let me stress: I'm only a talk show host, and so I make no expert claim that anything is wrong. I'm giving you an opinion based on my experience only, and it may turn out to be completely wrong, but I don't think so. Once again, though, it's only my opinion based on observation. Wildcard line, you're on the air.
+You ought to see the ones we've got out here in Pahrump. These are monsters. These I've never seen big black birds as big as I have in Pahrump. In fact, one was used for a movie, motion picture, because it was so black and evil looking. A George in Austin, Texas, writes, "Hey Art, why does something have to be wrong just because it appears to be different from what you've become accustomed to? Maybe this is the first time these conditions have occurred since the invention of radio. History is long; human recollection short." George, you're absolutely right, and again, let me stress: I'm only a talk show host, and so I make no expert claim that anything is wrong. I'm giving you an opinion based on my experience only, and it may turn out to be completely wrong, but I don't think so. Once again, though, it's only my opinion based on observation. Wildcard line, you're on the air. Hi.
 
 [00:26:56] Caller 2 (Bill):  
-Hi. Hi, Art. This is Bill calling you from North Carolina.
+Hi, Art. This is Bill calling you from North Carolina.
 
 [00:26:59] Art Bell:  
 Did you know those things blow up sometimes, Bill?
@@ -2189,7 +2189,13 @@ I mean, sorry, it's just not intense enough to trigger.
 Got it. Oh, Wildcard line. You're on the air with Professor Kosko. Hello.
 
 [02:50:54] Caller 15 (Thomas):  
-Hello. Hello. Oh, this is Thomas from San Diego.
+Hello.
+
+[02:50:55] Art Bell:  
+Hello.
+
+[02:50:56] Caller 15 (Thomas):  
+Oh, this is Thomas from San Diego.
 
 [02:50:58] Art Bell:  
 Yes, Thomas.

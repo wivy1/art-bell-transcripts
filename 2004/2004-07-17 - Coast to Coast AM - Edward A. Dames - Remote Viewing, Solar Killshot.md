@@ -527,7 +527,13 @@ Of course.
 You know that that term was actually lifted by Hollywood line producers from our radio interviews years ago.
 
 [00:49:35] Art Bell:  
-Is that so? They admitted that to you in the process, I presume, of the movie making.
+Is that so?
+
+[00:49:36] Edward A. Dames:  
+Mm-hmm.
+
+[00:49:37] Art Bell:  
+They admitted that to you in the process, I presume, of the movie making.
 
 [00:49:41] Edward A. Dames:  
 I was hinted at, yeah, and she was a few of other books. Major books were actually line producers and authors actually took ideas from our radio interviews.

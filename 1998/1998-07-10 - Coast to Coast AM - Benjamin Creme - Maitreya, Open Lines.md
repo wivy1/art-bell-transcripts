@@ -2195,10 +2195,16 @@ Yeah, that kind of stuff happens. All right. Now, first of all, aside from the f
 Okay, I will give you the truth in five paragraphs of my own writing. How about that?
 
 [02:28:50] Art Bell:  
-Well, well,
+Well,
 
 [02:28:51] Caller 22 (Eric):  
-It's quite frankly, I know what you mean about people reading stuff over the air. Yeah. Trust me on this one, Art.
+Well, it's quite frankly, I know what you mean about people reading stuff over the air.
+
+[02:28:59] Art Bell:  
+Yeah.
+
+[02:29:00] Caller 22 (Eric):  
+Trust me on this one, Art.
 
 [02:29:01] Art Bell:  
 All right. Well, here's the deal.

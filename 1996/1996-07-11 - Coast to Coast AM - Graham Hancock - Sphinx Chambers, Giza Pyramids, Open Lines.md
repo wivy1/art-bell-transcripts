@@ -1568,7 +1568,13 @@ Hey, what I originally called in for while Graham was there, I know we don't quo
 You can talk about it. Yes, you can.
 
 [02:29:23] Caller 24 (Kansas Corn-servative):  
-There's a passage, I believe it's in Isaiah, that's rather interesting. It says, depending upon what translation you read, it says there is a pillar and a monument, or some of the others say an altar, to God Almighty in the center of and at the border of Egypt. Now, most people assume they're talking about a pillar on one border and a monument over in the center someplace. But interestingly enough, there's upper and lower Egypt, and the Great Pyramid of Giza sits right at the boundary between upper and lower Egypt. It also sits smack dab in the middle of both of them. So I think they're talking about one thing.
+There's a passage, I believe it's in Isaiah, that's rather interesting. It says, depending upon what translation you read, it says there is a pillar and a monument, or some of the others say an altar, to God Almighty in the center of and at the border of Egypt.
+
+[02:29:43] Art Bell:  
+Mm-hmm.
+
+[02:29:44] Caller 24 (Kansas Corn-servative):  
+Now, most people assume they're talking about a pillar on one border and a monument over in the center someplace. But interestingly enough, there's upper and lower Egypt, and the Great Pyramid of Giza sits right at the boundary between upper and lower Egypt. It also sits smack dab in the middle of both of them. So I think they're talking about one thing.
 
 [02:30:10] Art Bell:  
 One of the things that struck me during that whole interview was his belief in reincarnation, followed by his statement with regard to the way he feels about the Sphinx and the whole Giza area of the pyramids, that it is in effect an alarm clock for mankind, that we are meant to be at about this time to learn the knowledge that is within, but that when we do, it will reveal to us that we've been doing it all the wrong way.

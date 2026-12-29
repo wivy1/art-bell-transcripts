@@ -1794,7 +1794,7 @@ Spokane, Washington.
 Spokane.
 
 [02:15:36] Caller 30:  
-This is back in the '50s. Oh, guys, would you like to turn the stern heater down? I'll be right back.
+This is back in the '50s. Oh gosh, wait till I turn this darn heater down. I'll be right back.
 
 [02:15:41] Art Bell:  
 Oh, that's quite all right. Go ahead. We have no open lines right now. When we do, you know the numbers. Pick one and call it.

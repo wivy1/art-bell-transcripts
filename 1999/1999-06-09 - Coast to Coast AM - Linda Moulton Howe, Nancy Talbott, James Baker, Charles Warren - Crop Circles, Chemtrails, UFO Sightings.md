@@ -478,7 +478,13 @@ That's a good theory. They do it during the daytime when people are out in publi
 That's right.
 
 [00:44:27] Charles Warren:  
-The only thing I have a problem with that, Art, is the repeat spraying that's going on. This has got to be a multi-billion-dollar operation, and I would think that if they were going to inoculate people via the air, that they would do it as a one-time shot rather than come back once or twice a month for many months.
+The only thing I have a problem with that, Art, is the repeat spraying that's going on.
+
+[00:44:32] Art Bell:  
+Yes.
+
+[00:44:32] Charles Warren:  
+This has got to be a multi-billion-dollar operation, and I would think that if they were going to inoculate people via the air, that they would do it as a one-time shot rather than come back once or twice a month for many months.
 
 [00:44:50] Art Bell:  
 Well, when I got my polio series, I had to have three.

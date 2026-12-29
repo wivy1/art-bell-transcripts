@@ -292,13 +292,19 @@ To what extent a person would sort of become immersed and sort of establish them
 Right.
 
 [00:29:53] Charles Ostman:  
-Imagine if you magnify that by an order of magnitude. I can see some very serious, you know, there's cause for trepidation, and as a person who develops this kind of stuff, I understand what's at stake. And so this is like one very small sliver, however, of a much larger arena of functionality. So I'm going to take the next step, which is, as life becomes ever more quickened, as you would say it, and as functional complexity goes up, the ability for a single human being to render mission critical decisions on the fly and meet those temporal and functional requirements simply goes beyond human capacity. This was the military's interest. They want to be able to provide decision rendering under duress as an enhancement to a human being's ability to recognize and perceive threats and respond. Yeah. Well, the
+Imagine if you magnify that by an order of magnitude. I can see some very serious, you know, there's cause for trepidation, and as a person who develops this kind of stuff, I understand what's at stake. And so this is like one very small sliver, however, of a much larger arena of functionality. So I'm going to take the next step, which is, as life becomes ever more quickened, as you would say it, and as functional complexity goes up, the ability for a single human being to render mission critical decisions on the fly and meet those temporal and functional requirements simply goes beyond human capacity. This was the military's interest. They want to be able to provide
 
-[00:30:43] Art Bell:  
-Trouble with the military is though they'd want to influence that decision.
+[00:30:35] Art Bell:  
+Of course.
+
+[00:30:36] Charles Ostman:  
+Decision rendering under duress as, as an enhancement to a human being's ability to recognize and perceive threats and respond accordingly.
+
+[00:30:42] Art Bell:  
+Yeah, well, the trouble with the military is though they'd want to influence that decision.
 
 [00:30:46] Charles Ostman:  
-Oh, of course, and I'm not. I'm not. I'm just explaining the logic of how we're getting to where we're going.
+Oh, of course, and I'm not. I'm not. Believe me, I'm just explaining the, the logic of how we're getting to where we're going.
 
 [00:30:51] Art Bell:  
 I understand.
@@ -313,13 +319,13 @@ I understand the fascination. Doesn't this scare the hell out of you?
 Well, it's one of those things where the risk gain ratio magnifies at every new run on this ladder, and that's why I wanted to go down the ladder run by run.
 
 [00:33:20] Art Bell:  
-But once you all right, I'm going to ask again. How far away do you think we might be from the first sentient entities created or self creation on the internet? On on this on
+But once you all right, I'm going to ask again. How far away do you think we might be from the first sentient entities created or self creation on the internet? On, on this-
 
 [00:33:37] Charles Ostman:  
-The net, it's probably happening now, but very quietly. In terms of, if you go to any conferences, there's like a dividing line. You have the autonomous robot world where they try to cram a bunch of intelligence into an actual physical thing that walks around and senses things and does, you know, the R two D two model. Physical
+On the net, it's probably happening now, but very quietly. In terms of, if you go to any conferences, there's like a dividing line. You have the autonomous robot world where they try to cram a bunch of intelligence into an actual physical thing that walks around and senses things and does, you know, the R two D two model.
 
 [00:33:53] Art Bell:  
-World, yes.
+Physical world, yes.
 
 [00:33:53] Charles Ostman:  
 Physical world, but that's still we still have some very specific engineering limitations. Which, by the way, nanotechnology solves. I mean, that's the segue I'm going to go to next. But as far as where we're at now and how to engineer this kind of stuff, I wrote a paper about a year and a half ago where I recited the requirements like a laundry list. I said if I had such and such, we could build a sentient thing with these behavioral qualities. Over the course of about 18 months, sure enough, different individuals or groups would appear magically out of the fabric of the outer realm and say, Charles, you read this paper. Guess what we have. And so over these course of these months, we've been able to assemble, in my belief, the pieces of the puzzle. And we're not alone. There's a whole collection of those out there.
@@ -2934,14 +2940,17 @@ Yeah, that's right.
 [03:04:37] Caller 24:  
 But if you're to say there are no absolutes, well, that's one absolute that there's no absolutes.
 
-[03:04:42] Charles Ostman:  
-And then
-
-[03:04:43] Caller 24:  
-You're
+[03:04:42] Caller 24:  
+And then you're using-
 
 [03:04:43] Charles Ostman:  
-Using. Okay, well, it's a little. I've been on the phone for almost five hours. All grand. I understand. Had it been sharper, I would have probably caught onto that.
+Okay, well, it's a little. I've been on the phone for almost five hours. I'll grant you-
+
+[03:04:46] Caller 24:  
+I understand.
+
+[03:04:47] Charles Ostman:  
+Had I been sharper, I would have probably caught onto that, but yeah.
 
 [03:04:49] Caller 24:  
 Yeah, but also, you know, it's like there, there's. It's. I can't figure out how, and it's not a personal thing at all. But I don't understand how you can use reality to disprove reality. You know, just and and, I guess in a sense, I'm just trying to understand: is is this technology? The people who are in charge or in control of this technology are they going to be respectful of the individual's rights on the earth, or is it, going to be dropped away for the better of the science?

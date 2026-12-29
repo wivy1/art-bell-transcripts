@@ -922,7 +922,7 @@ I think and I think that Richard mentioned this the other night too when he was 
 That's my view. You know, Richard and I differed a little bit on that. I said, Richard, look, I think it is just a power, and that it could be used anyway at all, as you point out, for good or evil. And I may turn out wrong about that, but I think it is like everything else in the world of power, and every other power that we know of, as far as I know in the world, can be used either way, right? And I don't think this would be an exception.
 
 [01:21:44] Caller 10 (Glenn):  
-Yeah, I wonder if there's any significance to the date. I mean, Richard is up on dates as well. Any significance that, for instance, you had to delay because you were originally going to plan this experiment for the week before?
+Yeah, I wonder if there's any significance to the date. I mean, Richard is up, he's up on dates as well. Any significance that, for instance, you had to delay because you were originally going to plan this experiment for the week before?
 
 [01:21:56] Art Bell:  
 Isn't that the truth?
@@ -1396,10 +1396,10 @@ Did what?
 This grand experiment we're talking about tonight.
 
 [01:47:57] Caller 18 (JC):  
-What grand experiment are you talking about? I haven't even been listening.
+What grand experiment are you talking about?
 
-[01:48:00] Art Bell:  
-What an insult! You haven't even been listening to the radio. You don't even know what we're talking about, do you? Typical.
+[01:47:58] Art Bell:  
+Oh, see, see, you haven't even been listening. What an insult! You haven't even been listening to the radio. You don't even know what we're talking about, do you? Typical.
 
 [01:48:05] Caller 18 (JC):  
 I'm not going to listen to your program anymore. You insult me.

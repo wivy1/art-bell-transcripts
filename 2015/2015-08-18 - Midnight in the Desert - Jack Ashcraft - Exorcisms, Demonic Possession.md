@@ -1250,7 +1250,13 @@ Yeah, we have had cases of possession that were caused directly by people experi
 All right, I'm going to remember this forever because I have a lot of people who talk about OBEs. Oh, they're wonderful. They say there is a silver cord attached to you that will always bring you back to your body when anything threatening occurs at all. And generally, people and I had somebody really who was good with OBEs on recently, and he started out by saying there is absolutely not a thing in the world dangerous about leaving your body about doing OBEs. And then a little later in the interview, he proceeded to tell me about two or three dangerous things that actually did happen to him when he left his body. So you're saying it is dangerous?
 
 [01:53:01] Jack Ashcraft:  
-Oh, absolutely. You know, when you leave your body like that, you create a space that something can fill, and so the demonic can certainly fill that space.
+Oh, absolutely. You know, when you leave your body like that,
+
+[01:53:07] Art Bell:  
+Yes, sir.
+
+[01:53:08] Jack Ashcraft:  
+You create a space that something can fill, and so the demonic can certainly fill that space.
 
 [01:53:18] Art Bell:  
 Okay, let's go to Skype. Jeff, you're on the air with Father Ashcraft. Hi.

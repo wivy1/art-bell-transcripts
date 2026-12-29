@@ -587,7 +587,13 @@ I hear a phone ringing.
 No, that was more mail coming in.
 
 [00:28:39] Art Bell:  
-Oh, there's mail coming in. I see. For some odd reason, I've got an internet connection. I have no idea how because everything else between here and Las Vegas, hardwire's down. So, I have no idea how I'm achieving an internet connection.
+Oh, that's mail coming in.
+
+[00:28:41] Caller 6:  
+Yeah.
+
+[00:28:41] Art Bell:  
+I see. For some odd reason, I've got an internet connection. I have no idea how because everything else between here and Las Vegas, hardwire's down. So, I have no idea how I'm achieving an internet connection.
 
 [00:28:55] Caller 6:  
 Well, somehow this local provider we won't mention its name is getting through, but it's the one that's parked over at the power company.

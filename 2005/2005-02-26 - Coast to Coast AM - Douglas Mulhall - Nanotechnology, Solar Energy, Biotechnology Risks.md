@@ -202,7 +202,7 @@ Yeah, yeah. It was not. It was not something for the hardcore UFO experts who kn
 No, this is the program for them.
 
 [00:26:33] Caller 5:  
-Yeah.
+Yeah, exactly.
 
 [00:26:33] Art Bell:  
 And programs like it that are dedicated to this kind of thing. Sure. No, you've hit it exactly.
@@ -316,7 +316,7 @@ Hi, Art. This is Andrew from Wichita, and I had a little bit of information on B
 Oh, what do you know?
 
 [00:32:04] Caller 7 (Andrew):  
-Well, it turns out that his daughter had suspicions of her father being BTK, so she went to the police with her DNA, and they back traced it to match, and then they surveilled him for a week, and then they went in.
+Well, it turns out that his daughter had suspicions of her father being BTK, so she went to the police with her DNA, and they back traced it to match, and then they surveilled him for a week, and then they went in and arrested him.
 
 [00:32:19] Art Bell:  
 Oh my God! That is big news. Where did you get that?
@@ -450,17 +450,17 @@ We'll shorten it and call it the pound.
 [00:37:33] Caller 9 (Dane):  
 Okay. All right.
 
-[00:37:35] Art Bell:  
-Well -
+[00:37:34] Art Bell:  
+All right, thanks.
 
 [00:37:35] Caller 9 (Dane):  
-You got cats.
+Well, you got cats.
 
 [00:37:36] Art Bell:  
-Yeah, that's right. Right.
+Yeah, that's right.
 
-[00:37:38] Caller 9 (Dane):  
-Okay. Thank.
+[00:37:37] Caller 9 (Dane):  
+Right. Okay. Thanks.
 
 [00:37:39] Art Bell:  
 Thank you. West of the Rockies, you're on the air. Hello.

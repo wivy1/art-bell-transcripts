@@ -2466,7 +2466,13 @@ Yes, I think you're absolutely correct.
 And it's just that intuitive whatever. West of the Rockies, you're on the air with Dr. Garland Landrith. Hello.
 
 [02:39:05] Caller 20:  
-Hi. Hi. You two were talking the last hour about something that's close to what I've had a theory about for a long time.
+Hi.
+
+[02:39:06] Art Bell:  
+Hi.
+
+[02:39:07] Caller 20:  
+You two were talking the last hour about something that's close to what I've had a theory about for a long time.
 
 [02:39:13] Art Bell:  
 And that would be

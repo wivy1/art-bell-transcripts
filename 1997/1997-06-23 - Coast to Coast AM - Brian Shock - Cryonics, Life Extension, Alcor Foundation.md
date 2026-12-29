@@ -395,7 +395,13 @@ It's pretty much a prerequisite. Yes.
 Okay, Louis in Sioux Falls, Idaho, asks: Do you refer to your clients in quotes as corpsicles?
 
 [00:50:17] Brian Shock:  
-Well, no, we don't. It's that's actually a term I believe invented by a science fiction writer named Larry Niven. There's a good reason, though, we don't do that, and it's because we are really working hard to create the idea that these are people who are potentially alive.
+Well, no, we don't.
+
+[00:50:20] Art Bell:  
+I didn't think so.
+
+[00:50:21] Brian Shock:  
+It's- that's actually a term I believe invented by a science fiction writer named Larry Niven. There's a good reason, though, we don't do that, and it's because we are really working hard to create the idea that these are people who are potentially alive.
 
 [00:50:38] Art Bell:  
 Yes,
@@ -1825,8 +1831,14 @@ Yeah, but the temptation to find them and meet them would be irresistible, I wou
 [02:31:43] Art Bell:  
 Uh, wild card line. You're on the air with Brian Shock. Hi.
 
-[02:31:44] Caller 17:  
-Yes, Brian. Have you tried to bring back anything like an animal to see? Well, I had understood that it was not successful to thaw a person.
+[02:31:45] Caller 17:  
+Yes, Brian.
+
+[02:31:47] Brian Shock:  
+Mm-hmm.
+
+[02:31:48] Caller 17:  
+Have you tried to bring back anything like an animal to see? Well, I had understood that it was not successful to thaw a person.
 
 [02:31:56] Art Bell:  
 Yeah. So far, from cryogenic temperatures, the answer is nobody has ever been revived. Correct, Brian?
@@ -2060,7 +2072,13 @@ I you. Let's take you.
 Okay.
 
 [02:42:26] Art Bell:  
-All right. Let's say that tomorrow you go to the doctor and you've got a headache, and the doctor tells you've got a brain tumor, and you've only got two months to live. Uh huh. Well, you sound middle-aged, maybe or younger.
+All right. Let's say that tomorrow you go to the doctor and you've got a headache, and the doctor tells you you've got a brain tumor, and you've only got two months to live.
+
+[02:42:35] Caller 20 (Chris):  
+Uh-huh.
+
+[02:42:36] Art Bell:  
+Well, you sound middle-aged, maybe, or younger. Right?
 
 [02:42:40] Caller 20 (Chris):  
 I'll take the younger.

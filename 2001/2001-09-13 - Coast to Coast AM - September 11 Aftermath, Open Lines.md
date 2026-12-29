@@ -189,10 +189,10 @@ Do you know, sir? Do you know? You remember those scenes of the Palestinians cel
 Oh, I absolutely.
 
 [00:13:20] Art Bell:  
-A lot of the people who showed those scenes are receiving death threats by the bucketful. You know, they say either stop showing that, or you're dead. I appreciate the call. That's a whole other issue. Arab Americans are having a rough day and days ahead. There's a lot of nasty stuff going on out there, and I don't know how to curb it. I don't know how we can curb it. I think that most of you intelligent adults, my listeners, would not be the sort to do that. I would like to think that anyway. Though I must say, I don't know that to be true for sure. I think the majority of you certainly would feel that way, would harbor no ill will toward somebody who is here as a citizen or even a soon-to-be citizen. You wouldn't take out your anger and frustration at those people, would you? But apparently, there are a lot of people across the nation that are doing that. A wild card line, you're on the air.
+A lot of the people who showed those scenes are receiving death threats by the bucketful. You know, they say either stop showing that, or you're dead. I appreciate the call. That's a whole other issue. Arab Americans are having a rough day and days ahead. There's a lot of nasty stuff going on out there, and I don't know how to curb it. I don't know how we can curb it. I think that most of you intelligent adults, my listeners, would not be the sort to do that. I would like to think that anyway. Though I must say, I don't know that to be true for sure. I think the majority of you certainly would feel that way, would harbor no ill will toward somebody who is here as a citizen or even a soon-to-be citizen. You wouldn't take out your anger and frustration at those people, would you? But apparently, there are a lot of people across the nation that are doing that. A wild card line, you're on the air. Hi.
 
 [00:14:24] Caller 4:  
-Hi. Hi. How are you?
+Hi, Art. How are you?
 
 [00:14:26] Art Bell:  
 Everybody asks.
@@ -998,10 +998,16 @@ I want it. Yeah, give it to me. Now that's a big air horn. Thank you very much, 
 Thank you, Art. It's great talking to you, and much, much good health and good things for you in the future. Thank you and good night.
 
 [01:09:15] Art Bell:  
-Yeah, that's a big air horn. I like those air horns. I don't know why. I've always enjoyed those air horns. Wildcard line, you're on the air. Big kid, you're on the air.
+Yeah, that's a big air horn. I like those air horns. I don't know why. I've always enjoyed those air horns. Wildcard line, you're on the air. Big kid, you're on the air. Hi.
 
 [01:09:27] Caller 20:  
-Hi. Hi, Art. Terrible times. Yes, really terrible times. You know, I hope I'm wrong, but I actually believe that the what happened the other day was not initiated by the terrorist group itself. I believe that it was an error, and that it was should have been much larger, and that perhaps some of our people, who our intelligence agency has always talked down like they don't know what's really happening, and I believe they probably got wind of it, and shortstopped what could have been much, much worse, and I hope I'm wrong.
+Hi, Art. Terrible times.
+
+[01:09:29] Art Bell:  
+Yes, really terrible times.
+
+[01:09:31] Caller 20:  
+You know, I hope I'm wrong, but I actually believe that the what happened the other day was not initiated by the terrorist group itself. I believe that it was an error, and that it was should have been much larger, and that perhaps some of our people, who our intelligence agency has always talked down like they don't know what's really happening, and I believe they probably got wind of it, and shortstopped what could have been much, much worse, and I hope I'm wrong.
 
 [01:10:14] Art Bell:  
 Well, I think you're wrong, but nevertheless, I'm here to allow you to say what you want to say, and I know there's a there are groups that think as that gentleman does, and there are even groups that think we have done this to ourselves, as many groups did with respect to Oklahoma City, I know. I know there's a lot of sentiment out there like that, and I've seen it on the internet, across the internet. So I know it's there. But I don't think so. I have, and I'm sure many of you have, been expecting this for years. I'm frankly surprised it took as long as it did. I think the FBI has stopped many of them before they happen. We don't hear about those too frequently. Most times, we don't at all. So I think what happened is real, and as awful as it seems to be, and probably if you could get close to where it's happening, even worse. All have told the television people and so forth that have actually come near the center of destruction. Have come away either crying, or almost unable to talk. West of the Rockies, you're on the air. Hello. Hello. Going once.

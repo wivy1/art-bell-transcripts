@@ -484,7 +484,13 @@ I know.
 Hey, what I wanted to talk about, you know, that fire on the ship.
 
 [00:32:54] Art Bell:  
-Ah, the Carnival lines. Right. Yes.
+Ah, the Carnival lines.
+
+[00:32:55] Caller 8 (John):  
+Right.
+
+[00:32:56] Art Bell:  
+Yes.
 
 [00:32:56] Caller 8 (John):  
 You know, I read something a while back on the Titanic, and I'm going to see if you can figure out what do you think they used. Maybe you do know it, but way back then for checking on, you know, fire detection. You got any clues to it? Ah, because I'll tell you what it is. I just I figure you probably can figure it out.
@@ -892,7 +898,13 @@ Well, based on our concept of where energy and power comes from, yes. You know, 
 When you're talking about densities, are you talking about dimensions?
 
 [01:10:23] Alex Collier:  
-Yes, sir. Yes, sir. Okay. We're saying the same thing, but we use different expressions.
+Yes, sir. Yes, sir.
+
+[01:10:25] Art Bell:  
+Okay.
+
+[01:10:26] Alex Collier:  
+We're saying the same thing, but we use different expressions.
 
 [01:10:29] Art Bell:  
 Okay, I just want to be sure. Doctor Kaku theorizes 10 or 11 dimensions or more.
@@ -952,10 +964,10 @@ Yes.
 And your mom was really angry.
 
 [01:20:52] Alex Collier:  
-Well, she was happy in the beginning, and then she was pissed.
+Well, she was happy in the beginning, and then she was pissed. Yes.
 
-[01:20:54] Art Bell:  
-Yes. Yeah. Okay. So, you ended up in a ship, lying on a table in an oval room with two beings.
+[01:20:57] Art Bell:  
+Yeah. Okay. So, you ended up in a ship, lying on a table in an oval room with two beings.
 
 [01:21:04] Alex Collier:  
 Yes. Morenae and Vissaeus.
@@ -2401,7 +2413,13 @@ Okay. I just want to say this. To me, the real issue is not whether or not there
 I hope so too. All right, first-time caller line, you're on the air with Alex Collier. Hi.
 
 [02:55:57] Caller 17 (Ben):  
-Hello. Hello. Hi. This is Ben in Las Vegas.
+Hello.
+
+[02:55:58] Art Bell:  
+Hello.
+
+[02:55:59] Caller 17 (Ben):  
+Hi. This is Ben in Las Vegas.
 
 [02:56:01] Art Bell:  
 Yes, Ben.

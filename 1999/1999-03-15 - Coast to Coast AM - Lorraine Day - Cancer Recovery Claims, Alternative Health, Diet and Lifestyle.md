@@ -973,7 +973,19 @@ Well, we were talking also about vegetables and if you start. Oh, I was telling 
 I couldn't remember because I'm sure I blocked that out.
 
 [01:25:22] Lorraine Day:  
-When you're eating meat, you see, not only do you have the stimulation of all the hormones that are given to the animals to make them grow bigger, faster, and that is very stimulating to your body. But when the animal is killed, it knows it's going to die, and so it's terrified, and so it pours out huge amounts of stress hormones, which are very stimulating. And so when you eat that flesh food, you eat those stimulating hormones.
+When you're eating meat, you see, not only do you have the stimulation of all the hormones that are given to the animals to make them grow bigger,
+
+[01:25:34] Art Bell:  
+Yes.
+
+[01:25:34] Lorraine Day:  
+faster,
+
+[01:25:35] Art Bell:  
+Yeah.
+
+[01:25:35] Lorraine Day:  
+and that is very stimulating to your body. But when the animal is killed, it knows it's going to die, and so it's terrified, and so it pours out huge amounts of stress hormones, which are very stimulating. And so when you eat that flesh food, you eat those stimulating hormones.
 
 [01:25:57] Art Bell:  
 So are you saying that if we were to sneak up on a cow and hit it over the head with a pan when it wasn't looking, we'd be better off?
@@ -2392,7 +2404,13 @@ Yeah, I agree with you, and I believe you, except that I don't think it was alon
 Huh.
 
 [02:52:55] Caller 24 (John):  
-And that it rotates at like 60,000 revolutions. I don't know if it was per minute or what, but it was pressurized at 250,000 atmospheres, which is quite I guess dense or whatever. And that it was at 250 degrees Kelvin. So it was at a certain temperature, and it was rotating quite quickly, and I guess that's the way it was powered. But I just wanted to let you know that.
+And that it rotates at like 60,000 revolutions. I don't know if it was per minute or what,
+
+[02:53:00] Art Bell:  
+Right.
+
+[02:53:00] Caller 24 (John):  
+but it was pressurized at 250,000 atmospheres, which is quite I guess dense or whatever. And that it was at 250 degrees Kelvin. So it was at a certain temperature, and it was rotating quite quickly, and I guess that's the way it was powered. But I just wanted to let you know that.
 
 [02:53:24] Art Bell:  
 Well, I appreciate it. Thank you. Information. I've definitely appreciated, sir. Thank you.
@@ -2413,7 +2431,13 @@ I've been slammed more times lately than I can count. Yeah. It might have. Yes.
 That you know they should really have some kind of laws or something.
 
 [02:53:58] Art Bell:  
-No kidding. No kidding. Thank you very much. The whole phone company slamming thing is so outrageous that if I could find, see this is the kind of anger that Dr. Day was talking about. But if I could find out who slammed my phones, I would. Well, to quote H. L. Mencken, and I love this quote: Every normal man must be tempted at times to spit on his hands, hoist the black flag, and begin slitting throats. And I couldn't agree with that more. And one of the throats that deserves to be slit ear to ear is whoever it is out there doing this phone company slamming? I mean, boom, you're just cut off, and you're in some other phone company. And I, there really need to be controls. The Federal Communications Commission has got to get active in this area. I mean, that's not right. It's just simply not right, and there need to be very stiff fines, very, very stiff fines, for any phone company that would do that to you. West of the Rockies, you're on the air. Hi.
+No kidding.
+
+[02:53:59] Caller 24 (John):  
+You know?
+
+[02:54:00] Art Bell:  
+No kidding. Thank you very much. The whole phone company slamming thing is so outrageous that if I could find, see this is the kind of anger that Dr. Day was talking about. But if I could find out who slammed my phones, I would. Well, to quote H. L. Mencken, and I love this quote: Every normal man must be tempted at times to spit on his hands, hoist the black flag, and begin slitting throats. And I couldn't agree with that more. And one of the throats that deserves to be slit ear to ear is whoever it is out there doing this phone company slamming? I mean, boom, you're just cut off, and you're in some other phone company. And I, there really need to be controls. The Federal Communications Commission has got to get active in this area. I mean, that's not right. It's just simply not right, and there need to be very stiff fines, very, very stiff fines, for any phone company that would do that to you. West of the Rockies, you're on the air. Hi.
 
 [02:55:17] Caller 25 (Robert):  
 Hi, this is Robert from Everett, Washington.

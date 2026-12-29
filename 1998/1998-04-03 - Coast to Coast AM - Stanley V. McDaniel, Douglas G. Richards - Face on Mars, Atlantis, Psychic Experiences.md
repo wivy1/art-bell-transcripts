@@ -1748,7 +1748,13 @@ All righty. Well, I appreciate you taking my call. People in Memphis love you, a
 Thank you, my friend. Take care. West of the Rockies, you're on the air. Good morning. Hello there. Oh, east of the Rockies. I'm sorry. Oh, I didn't even hang up the phone. What an idiot. West of the Rockies. Now you're on the air. Hi.
 
 [03:04:51] Caller 8:  
-Hello. Hello. Oh my goodness! I can't believe I got on.
+Hello.
+
+[03:04:52] Art Bell:  
+Hello.
+
+[03:04:53] Caller 8:  
+Oh my goodness! I can't believe I got on.
 
 [03:04:55] Art Bell:  
 If one more person says that, I'm going to throw chunks.

@@ -614,10 +614,10 @@ Yeah, it's pretty serious. No doubt about that. All right, I've got it, and it i
 Okay, you have a good one.
 
 [00:49:23] Art Bell:  
-Take care. The whole financial thing is really, really scary. Now, I think a lot of people have the impression that the financial recession slash depression, whatever it is, is worldwide. It's not here. It's not here in the Philippines. Now, I'm sure there's been some effect, but the banks here are as solid as a rock. Real estate prices continue to rise here, and that sort of thing. So, it's not worldwide. It depends on the country and the region. But here in the Philippines, it's relatively stable financially. In fact, there's GNP growth in the positive direction. Not a lot of it, but a little bit in positive direction as opposed to negative. So, Americans sort of get the impression, I think, that this is worldwide, and it is affecting a lot of the world. Certainly, America, North America, Europe, to some degree, South America. But Asia has not escaped. Certainly, Japan has its problems. China is booming, and a number of other areas in Southeast Asia are doing rather well. So it's not the entire world. And sometimes when you're in the U.S., you don't sort of get news from the rest of the world. Wildcard line, you're on the air. Good morning.
+Take care. The whole financial thing is really, really scary. Now, I think a lot of people have the impression that the financial recession slash depression, whatever it is, is worldwide. It's not here. It's not here in the Philippines. Now, I'm sure there's been some effect, but the banks here are as solid as a rock. Real estate prices continue to rise here, and that sort of thing. So, it's not worldwide. It depends on the country and the region. But here in the Philippines, it's relatively stable financially. In fact, there's GNP growth in the positive direction. Not a lot of it, but a little bit in positive direction as opposed to negative. So, Americans sort of get the impression, I think, that this is worldwide, and it is affecting a lot of the world. Certainly, America, North America, Europe, to some degree, South America. But Asia has not escaped. Certainly, Japan has its problems. China is booming, and a number of other areas in Southeast Asia are doing rather well. So it's not the entire world. And sometimes when you're in the U.S., you don't sort of get news from the rest of the world. Wildcard line, you're on the air. Good morning. Hello.
 
-[00:50:47] Caller 13 (Josie):  
-Hello. Hi.
+[00:50:49] Caller 13 (Josie):  
+Hi.
 
 [00:50:50] Art Bell:  
 Hi. Where from? Where dost thou call?
@@ -1650,8 +1650,8 @@ Oh wow! I'm on already.
 [01:45:34] Art Bell:  
 You're on the air. Yes.
 
-[01:45:35] Caller 34:  
-Wow! This is amazing. I can't believe I'm talking to you. Okay, let me turn on my radio. Okay, my prediction is that I think within a few weeks of the new year that there's going to be chaos in the United States. I think there's going to be, I would I'm predicting a major, either terrorist or war is going to unfold and oil's go up and it's going to totally shut down our economy and it's going to happen really, really quickly within the next month.
+[01:45:34] Caller 34:  
+Okay. Wow! This is amazing. I can't believe I'm talking to you. Okay, let me turn on my radio. Okay, my prediction is that I think within a few weeks of the new year that there's going to be chaos in the United States. I think there's going to be, I would I'm predicting a major, either terrorist or war is going to unfold and oil's go up and it's going to totally shut down our economy and it's going to happen really, really quickly within the next month.
 
 [01:46:16] Art Bell:  
 Wow, that's pretty severe.

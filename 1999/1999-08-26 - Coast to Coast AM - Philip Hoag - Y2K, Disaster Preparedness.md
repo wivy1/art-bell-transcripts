@@ -408,7 +408,13 @@ Could we respond? Could we punish whoever did it? No, because we wouldn't know w
 But if we left a paper trail a year before saying that bin Laden did it and it was some Arab extremist, and say we're white Russians anyhow, and we can't stand the Arabs anyhow because they're a major threat to our territorial integrity. Well, we get two birds with one stone. In other words, I don't know. I can't tell you whether or not bin Laden has these purported 20 nuclear devices. It is possible that he has them, and it may be that he has them by blessing and intent. Nonetheless, there are a lot of third world countries which hate the United States for very good reasons.
 
 [00:29:05] Art Bell:  
-These, by the way, are mostly countries we have given great deals of money to. It really is true.
+These, by the way, are mostly countries we have given great deals of money to.
+
+[00:29:10] Philip Hoag:  
+Right.
+
+[00:29:12] Art Bell:  
+It really is true.
 
 [00:29:12] Philip Hoag:  
 But nonetheless, there are groups out there who have major beefs with U.S. foreign policy, and they feel that they cannot fight by conventional means. And this is also an attitude which Red China has adopted. And we can talk about this later when we talk about Red China.

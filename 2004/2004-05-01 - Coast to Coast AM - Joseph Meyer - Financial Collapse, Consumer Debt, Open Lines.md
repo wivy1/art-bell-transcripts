@@ -719,7 +719,13 @@ Right.
 I think there are pockets around the country now that are starting to weaken. I think this job market is certainly getting tougher, and I think we're looking at situations now where if we lose one of the wage earners in a family, these families at this point are unable to come ahead and service any kind of a mortgage payment. Can't do it on one income.
 
 [01:00:20] Art Bell:  
-Oh, okay. You just mentioned jobs outsourcing, companies outsourcing jobs again. Let's talk about that for a second. What would you see done about that? In other words, this is America, land of the free, home of the brave, and the free part's really important. If you own a company making widgets and you can you find you can get your widgets made for I don't know 25% of what it would cost for that widget here, and you can get it done in China for you know a quarter or less of what it would cost here. You're going to do it, and of course they are doing it. And what do you do to prevent that?
+Oh, okay. You just mentioned jobs outsourcing, companies outsourcing jobs again.
+
+[01:00:26] Joseph Meyer:  
+Yes.
+
+[01:00:26] Art Bell:  
+Let's talk about that for a second. What would you see done about that? In other words, this is America, land of the free, home of the brave, and the free part's really important. If you own a company making widgets and you can you find you can get your widgets made for I don't know 25% of what it would cost for that widget here, and you can get it done in China for you know a quarter or less of what it would cost here. You're going to do it, and of course they are doing it. And what do you do to prevent that?
 
 [01:01:02] Joseph Meyer:  
 Well, again, I think you have to look at the big picture. And if you go back since 1986, we've lost 15 million manufacturing jobs in the U.S. We've lost 2.7 million manufacturing jobs just in the last 3 years, and that's against the backdrop of interest rates being the lowest in 45 years. So companies are continuing to move offshore. When I was young, 25% of the workforce worked in manufacturing. Now we have approximately 10% of the workforce working in manufacturing. So we have literally dismantled our manufacturing base in this country.
@@ -1193,7 +1199,13 @@ The story that you get from those who support the current economic situation is 
 Yes,
 
 [01:35:26] Art Bell:  
-And of course the question is, can we, as an information nation, ultimately win economically? Is that going to be enough in our armor minus the you know manufacturing we used to do to keep us afloat, Joseph?
+And of course the question is, can we, as an information nation, ultimately win economically? Is that going to be enough in our armor minus the you know manufacturing we used to do
+
+[01:35:40] Joseph Meyer:  
+Yes.
+
+[01:35:40] Art Bell:  
+to keep us afloat, Joseph?
 
 [01:35:43] Joseph Meyer:  
 Well, I have to question now that we've dismantled our manufacturing capacity, and as you know, one of the biggest industries we have now is the military, continuing to build up and certainly produce the weapons that we need to keep our superiority around the world, but I'm looking at our five major economic problems that I believe are very significant as we move forward. One would be the record consumer debt, and you and I have talked about that. I think very thoroughly on this show. Number two is the very low consumer savings rate. We now have one of the lowest consumer savings rates in the world. Number three, which concerns me, is a very massive trade imbalance, and this imbalance, as I'm sure you agree, has been going on for a number of years. Number four, we now have a very large federal budget deficit. This is a major problem now. Whether John Kerry would be elected in November or President Bush would win reelection.
@@ -1898,7 +1910,13 @@ Yes, I'm calling from Galveston, Texas, and I just wanted to say thank you for h
 You're very welcome.
 
 [02:34:11] Caller 14:  
-He has opened my eyes to a lot of things, and I've been very paranoid over the past six months or so about the economic situation of the United States and of myself, and all my friends just laugh at me and go on buying their SUVs and their homes at their low interest rates, and I just want to say thank you for bringing this information out and letting more people know about this.
+He has opened my eyes to a lot of things, and I've been very paranoid over the past six months or so about the economic situation of the United States and of myself, and all my friends just laugh at me and go on buying their SUVs and their homes at their low interest rates,
+
+[02:34:35] Art Bell:  
+Mm-hmm.
+
+[02:34:35] Caller 14:  
+and I just want to say thank you for bringing this information out and letting more people know about this.
 
 [02:34:42] Art Bell:  
 You're very welcome, and take care. So just a big thank you, I guess, Joseph.

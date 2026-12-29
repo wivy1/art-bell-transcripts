@@ -71,10 +71,10 @@ No, I well only in a loose sense. It may be related to terrorism. My guesses abo
 Because you know with Saddam Hussein over there, and they say they're going to him next, you know, for the terrorists. Right. Well, I was wondering, do you think that this has something to do with that chemical weapons that they say that he has?
 
 [00:14:54] Art Bell:  
-I would not have immediately made that connection, sir. But you know, anything is possible. I gave you what. What are my two best guesses? I don't see how his. You know, unless they're aware of something that they have a mass inoculation for, that's really what's going on in the air. Or it might be weather modification. But when you consider the scale of what's going on, what is allegedly in these chemtrails, I think one of my guesses would make the most sense. But you know, it's anybody's game. Who knows what it is? West of the Rockies, you're on the air.
+I would not have immediately made that connection, sir. But you know, anything is possible. I gave you what. What are my two best guesses? I don't see how his. You know, unless they're aware of something that they have a mass inoculation for, that's really what's going on in the air. Or it might be weather modification. But when you consider the scale of what's going on, what is allegedly in these chemtrails, I think one of my guesses would make the most sense. But you know, it's anybody's game. Who knows what it is? West of the Rockies, you're on the air. Hi.
 
 [00:15:34] Caller 3:  
-Hi. Hi, is that me?
+Hi, is that me?
 
 [00:15:35] Art Bell:  
 That's you.

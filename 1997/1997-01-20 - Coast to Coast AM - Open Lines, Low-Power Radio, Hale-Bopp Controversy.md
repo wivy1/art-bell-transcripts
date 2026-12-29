@@ -2582,10 +2582,10 @@ All right, well, we're happy to hear it, and we thank the AudioNet people in Dal
 You bet. And hey, don't forget the United States is still the best country in the world, even though I may not like policies and some of the living conditions there. As far as freedom, it is a free, a very free place, I think.
 
 [02:11:35] Art Bell:  
-You better believe it. Thank you very much. You better believe it. You do a little traveling and you find that out. The years I spent in the Orient were very strange years indeed. First in the Air Force, then as a civilian. And you really do reach a kind of a breaking point. And I thought this over very, very carefully, and I knew that if I didn't come back pretty soon, despite the reacclimation problems I was going to have, that I would never come back. It was that close. You know, I was beginning. They use the term going native. Well, you do, and you get so used to the way things are there. When I first came back to the United States, I, I wanted to leave. I wanted to leave. I missed Okinawa. It was home. I said, boy, I did a dumb thing. I never should have left. And it took a while. And I was right. You know, if I had stayed there very much longer, I would have completely gone native, and that would have been that. I'd still be there right now. That was kind of nice to hear from Okinawa. All right, back to it we go. East of the Rockies, you're on the air.
+You better believe it. Thank you very much. You better believe it. You do a little traveling and you find that out. The years I spent in the Orient were very strange years indeed. First in the Air Force, then as a civilian. And you really do reach a kind of a breaking point. And I thought this over very, very carefully, and I knew that if I didn't come back pretty soon, despite the reacclimation problems I was going to have, that I would never come back. It was that close. You know, I was beginning. They use the term going native. Well, you do, and you get so used to the way things are there. When I first came back to the United States, I, I wanted to leave. I wanted to leave. I missed Okinawa. It was home. I said, boy, I did a dumb thing. I never should have left. And it took a while. And I was right. You know, if I had stayed there very much longer, I would have completely gone native, and that would have been that. I'd still be there right now. That was kind of nice to hear from Okinawa. All right, back to it we go. East of the Rockies, you're on the air. Hi.
 
 [02:12:48] Caller 37 (Don):  
-Hi. Good morning, Art. This is Don from Westmore. How you doing?
+Morning, Art. This is Don from Westmore. How you doing?
 
 [02:12:50] Art Bell:  
 Ah, just fine.
@@ -3070,10 +3070,10 @@ I know.
 Yeah, I'm not quite done yet, but so far, damn, it's a barn burner.
 
 [02:31:56] Art Bell:  
-Yeah, it's a good book. I it's thank you. It's very neat to be included in books. Yeah, I knew I was in that book. Oh boy. I'm beginning to be included in a lot of things these days, then there was Mars Attacks. Well, you know, why do you think they attacked Pahrump? Anyway, I can take a joke. East of the Rockies, you're on the air.
+Yeah, it's a good book. I it's thank you. It's very neat to be included in books. Yeah, I knew I was in that book. Oh boy. I'm beginning to be included in a lot of things these days, then there was Mars Attacks. Well, you know, why do you think they attacked Pahrump? Anyway, I can take a joke. East of the Rockies, you're on the air. Hello.
 
 [02:32:27] Caller 44 (David):  
-Hello. Good morning, Art. This is David from Chicago.
+Good morning, Art. This is David from Chicago.
 
 [02:32:29] Art Bell:  
 Hi, David.

@@ -784,16 +784,22 @@ Electricity, radio. The fact that you and I are talking on the airwaves.
 No. Nope. Not miracles.
 
 [01:15:17] John Hogue:  
-Yes, I know because now we're used to it. Now we know it. But if you were the first man before the radio era, they'd hear this.
+Yes, I know because now we're used to it. Now we know it. But if you were the first man before the radio era, they'd hear this. It would be a miracle, wouldn't it?
 
-[01:15:25] Art Bell:  
-It would be a miracle, wouldn't it?
+[01:15:26] Art Bell:  
+Oh, it'd be magic. Magic.
 
-[01:15:26] John Hogue:  
-Oh, it'd be magic. Electricity, another magic. Contrails in the sky, another magic.
+[01:15:29] John Hogue:  
+Electricity, another magic.
 
-[01:15:34] Art Bell:  
+[01:15:31] Art Bell:  
 Absolutely.
+
+[01:15:31] John Hogue:  
+Contrails in the sky, another magic.
+
+[01:15:33] Art Bell:  
+Yep. Yep. Absolutely.
 
 [01:15:34] John Hogue:  
 We take these things for granted, and that is the one thing a prophet scholar has to see: is how we perceive a prophecy depends on our era and history, and it constantly changes. And we take for granted as soon as we get used to things the miracles of medicine, the fact that in the 1920s most kids were you know half your family of kids died before the age of five. Now you know if they if I were to tell you that that would end in America, people think it's a miracle. It is a miracle, but it's a miracle that also can be explained. And I would say that eventually everything that we currently call miracles

@@ -29,10 +29,10 @@ Yeah, as we'll ever know. That's right. So thank you. Yeah, I'm very excited abo
 Well, thanks for asking. I my home is Santa Fe, New Mexico, but I am a former newspaper editor, magazine writer, and nonfiction author of four books, who really goes where my stories take me. And the first book took me to Japan. Second book was set me in the Southwest. The third book took me to Moscow. And if you're interested, I can tell you how it led to my fourth book, which is "And the Waters Turn to Blood."
 
 [00:08:45] Art Bell:  
-Well, I am. I was in Moscow not long ago. It's a strange. It certainly
+Well, I am. I was in Moscow not long ago. It's a strange place.
 
-[00:08:50] Rodney Barker:  
-Is.
+[00:08:49] Rodney Barker:  
+It certainly is.
 
 [00:08:50] Art Bell:  
 Anyway, you were how? What's the Moscow connection?
@@ -254,13 +254,13 @@ I'm talking about open sores that don't heal. I'm talking about cognitive impair
 Really?
 
 [00:24:31] Rodney Barker:  
-We're talking into a whole-the very insidious thing about this organism is we don't fully understand all the health effects, and that is a-that is really disgraceful because health officials were informed a number of years ago about the potential, and they have delayed investigating them. But I would say the fourth area, possible a possible infection for people. Infection is probably the poor word, but puffer contamination has to do with seafood. This thing, this toxin, can not only kill fish by boring holes in them and by paralyzing it, but it can contaminate seafood. And they haven't even done studies to be absolutely sure that a lot of the seafood coming out of North Carolina is not infected with this. So
+We're talking into a whole-the very insidious thing about this organism is we don't fully understand all the health effects, and that is a-that is really disgraceful because health officials were informed a number of years ago about the potential, and they have delayed investigating them. But I would say the fourth area, possible a possible infection for people. Infection is probably the poor word, but puffer contamination has to do with seafood. This thing, this toxin, can not only kill fish by boring holes in them and by paralyzing it, but it can contaminate seafood. And they haven't even done studies to be absolutely sure that a lot of the seafood coming out of North Carolina is not infected with this.
 
 [00:25:16] Art Bell:  
-You mean not just fish, but other seafood that would be harvested in shellfish.
+So you mean not just fish, but other seafood that would be harvested in-
 
-[00:25:24] Rodney Barker:  
-We're talking fin fish and shellfish being marketed nationally, coming out of North Carolina. Now let me say, all right, because we don't want to scare people unnecessarily.
+[00:25:22] Rodney Barker:  
+Shellfish. So we're talking fin fish and shellfish being marketed nationally, coming out of North Carolina. Now let me say, all right, because we don't want to scare people unnecessarily.
 
 [00:25:32] Art Bell:  
 You're scaring me.
@@ -1247,7 +1247,7 @@ Yeah,
 I mean, it's difficult to answer that because you think this is their job, and it's a complex mix of motives. But one of the things that I think that that is I've I encountered in this book, and I think it's part of one of the in fact, it is one of the themes of the book, and that is how much information is enough. And I mean, I think that a lot of our health departments, you know, their demand for scientific certainty is beyond reason, beyond common sense. They want absolute scientific consensus-they want perfect information-and you're never going to get that. And I understand, you know, to run the engines of environmental protection cost money. You need to have information because industries can bring lawsuits unless you can back up regulations. But nevertheless, I mean, there reaches a point where if you're going to err, you're going to err on the side of protecting public health. And I find that a lot of these public health agencies are just so conservative in their demand for more and more science just to avoid those tough political and economic consequences.
 
 [01:38:46] Art Bell:  
-You nevertheless have a lot of science behind what you have written.
+You nevertheless have a lot of science behind what you have written, don't you?
 
 [01:38:52] Rodney Barker:  
 I issued a challenge to that public health department, to the environmental agency there, the Division of Environmental Management, If you have any disagreement with the contentions in my book, let's sit down and let's select a major newspaper. I chose the News and Observer from Raleigh, but I said anyone you want, and I'll present my data and my information and my sources, and you present yours, and let's have the public decide. And I have had nobody take me up on that challenge. And I know someone from the governor's office went to the health department to say, "What are your problems with this?" And they tried to nickel dime me, but little things had no consequence to the serious challenges there. And she was completely, I mean, appalled. And went back and actually reported that to the governor.

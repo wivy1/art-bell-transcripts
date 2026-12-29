@@ -1081,13 +1081,7 @@ Yeah. I think that actually I think did happen. That was a landing that probably
 Okay, all I can go by is what it says on the phone. North Hollywood, I think you're on the air.
 
 [02:19:17] Caller 8 (Ronald):  
-Yes, sir. Hi, Art.
-
-[02:19:18] Art Bell:  
-Yep.
-
-[02:19:18] Caller 8 (Ronald):  
-My name's Ronald, and I'm actually in Los Angeles. I'm in Malibu right now.
+Yes, sir. Hi, Art. Yep. My name's Ronald, and I'm actually in Los Angeles. I'm in Malibu right now.
 
 [02:19:22] Art Bell:  
 Okay.

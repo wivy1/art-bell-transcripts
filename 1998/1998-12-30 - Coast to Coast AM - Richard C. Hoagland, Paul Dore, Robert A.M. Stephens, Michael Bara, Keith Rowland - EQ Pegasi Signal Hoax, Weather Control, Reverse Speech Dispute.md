@@ -1508,13 +1508,13 @@ Well, the hoax
 That's beneficial.
 
 [01:03:47] Art Bell:  
-But Paul, the hoax is a big deal. In fact, if you look at the people who are listing the top ten ufology events of the year 1998, this Pegasus hoax is right up there.
+But Paul, the hoax is a big deal. In fact, if you look at the people who are listing the top ten ufology events of the year 1998, this Pegasus hoax is right up there. So-
 
 [01:04:00] Paul Dore:  
-Yeah, it's a lot, isn't it?
+Yeah, says a lot, doesn't it, really?
 
 [01:04:02] Art Bell:  
-Really? Yeah, I guess. Anyway, here's what I see. You both have backed off from earlier statements. I would like to know who perpetrated this hoax, and I want to know why. The difference between you two seems to be, Paul, you think it was done just for a lark or just for fun, and Richard seems to think there's more to it.
+Yeah, I guess. Anyway, here's what I see. You both have backed off from earlier statements. I would like to know who perpetrated this hoax, and I want to know why. The difference between you two seems to be, Paul, you think it was done just for a lark or just for fun, and Richard seems to think there's more to it.
 
 [01:04:23] Paul Dore:  
 Yeah, there is another difference. The other difference is I'm quite prepared to put questions etc. on my website and have an open debate. Richard's not.
@@ -2372,14 +2372,20 @@ I have employed him as an archivist, he spent a lot of time, months and months, 
 [01:49:07] Robert A.M. Stephens:  
 Because he called me up and told me that I sounded like a drunk-
 
-[01:49:09] Richard C. Hoagland:  
-On the email, no one knows you're a dog.
+[01:49:08] Richard C. Hoagland:  
+On the email- on the email, no one knows you're a dog.
 
 [01:49:13] Robert A.M. Stephens:  
-Pardon me. Yeah.
+Pardon me?
+
+[01:49:14] Art Bell:  
+Yeah, I-
 
 [01:49:14] Richard C. Hoagland:  
-On the internet, nobody knows you're a dog. In other words, this person is just taking representation at email value.
+On the internet, nobody knows you're a dog. In other words, Mr. Stephens, you seem to be taking his representations at email value.
+
+[01:49:17] Robert A.M. Stephens:  
+No, no, no, no, no, that's not true. We have telephones. He called me.
 
 [01:49:23] Robert A.M. Stephens:  
 He called me. He called me. I traced his phone call to his house.

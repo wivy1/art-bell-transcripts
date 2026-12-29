@@ -380,7 +380,7 @@ Yes, yes. I know it sounds strange.
 Well, now
 
 [00:39:37] Caller 7:  
-Take up your time.
+I won't take up your time, but-
 
 [00:39:38] Art Bell:  
 It does sound strange. You're right. But how about proof? Do you have any proof all of this is true?

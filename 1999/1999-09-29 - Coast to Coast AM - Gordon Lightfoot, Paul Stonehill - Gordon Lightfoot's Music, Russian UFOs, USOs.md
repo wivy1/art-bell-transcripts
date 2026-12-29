@@ -1455,7 +1455,13 @@ Yes.
 Wouldn't you try to put it out in kind of a coded way by giving really stupid explanations? And my question to Paul is, having come from the Soviet Union, they may be a little more familiar with passive resistance to direct governmental authority. And Paul, if you were going to resist something where you knew you spoke out directly, you could be bodily harmed. Would it seem reasonable to put out explanations through management that might slide through, or some other kind of passive resistance things? And do you know of any other incidents, either in the U.S. or Russia, where really silly explanations come out from very intelligent people that would kind of like make claims that would make you very skeptical of what you just heard?
 
 [02:09:30] Paul Stonehill:  
-Excellent. Actually, it's a very good idea. I think it's quite possible there may be people who are fed up and need to find a way to express themselves, and maybe that's the way. I maybe there are other ways. I once met here, a former U.S. top gun flyer, and I hope he's still alive. He had flown a lot of aircraft during the 1950s. He doesn't believe in God and devil and UFOs, but he did tell me that in back in 1955, I think, he was called to chase something that was speeding through the sky at incredible speed. And he said, "Not us, not the Russians. We did not have such technology." And he chased it over two states. Couldn't catch up.
+Excellent. Actually, it's a very good idea. I think it's quite possible there may be people who are fed up and need to find a way to express themselves, and maybe that's the way. I maybe there are other ways. I once met here, a former U.S. top gun flyer, and I hope he's still alive. He had flown a lot of aircraft during the 1950s. He doesn't believe in God and devil and UFOs, but he did tell me that in back in 1955, I think, he was called to chase something that was speeding through the sky at incredible speed. And he said, "Not us, not the Russians. We did not have such technology." And he chased it over two states.
+
+[02:10:17] Art Bell:  
+Mm-hmm.
+
+[02:10:18] Paul Stonehill:  
+Couldn't catch up.
 
 [02:10:19] Art Bell:  
 I interviewed Gordon Cooper, U.S. astronaut Gordon Cooper, not more than about two weeks ago, Paul, and he talked to me about chasing discs over Germany. No question about it. I mean, he was in a high-performance jet, and he was chasing things that he had absolutely no explanation for. And I know your cosmonauts also. Your cosmonauts. I'm sorry, you're here now. That Russian cosmonauts also have seen a lot of things, not just the angelic presence, but they've seen other things as well, haven't they?

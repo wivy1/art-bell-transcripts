@@ -2513,10 +2513,10 @@ Father, I should ask you now, while I have a moment, all my guests, all guests I
 I am?
 
 [02:35:59] Art Bell:  
-Oh, you are?
+Oh, you are. Yes.
 
 [02:35:59] Charles L. Moore:  
-Yes. Oh well, I'd be happy to.
+Oh well, I'd be happy to.
 
 [02:36:01] Art Bell:  
 All right. In that case, let's try and squeeze one more in. West of the Rockies. You're on air with Father Moore. Hi.

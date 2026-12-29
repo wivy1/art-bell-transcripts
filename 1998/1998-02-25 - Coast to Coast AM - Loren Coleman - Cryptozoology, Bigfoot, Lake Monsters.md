@@ -317,10 +317,10 @@ No, I'm much more in the telebiology school, where I think that I don't want to 
 Sure. Okay. So then, if you wouldn't pull the trigger and you wouldn't even have a gun,
 
 [00:26:11] Loren Coleman:  
-I'd pull the trigger on a tranquilizer gun.
+I'd pull the trigger on a tranquilizer gun. Okay, I'll go that way.
 
-[00:26:13] Art Bell:  
-Okay, I'll go that. I've got you. All right. What then? Assuming you were just out in the woods, what would you do?
+[00:26:14] Art Bell:  
+I've got you. All right. What then? Assuming you were just out in the woods, what would you do?
 
 [00:26:21] Loren Coleman:  
 I yeah I would hopefully have some photographic equipment. So I'd want to take pictures. I'd want to notice. I'd want to be very quiet. I wouldn't want to approach it. I'd want to become part of the environment. And I think that what often happens when Bigfoots are encountered is that people run away. They're scared, frightened, and they leave behind lots of evidence. You know where the footprints are, or hair samples, or whatever. And they come back, and all they have is a sighting. And then immediately the ridicule factor gets thrown at them.
@@ -392,7 +392,13 @@ You have a plaster cast
 Of a chupacabra, supposedly.
 
 [00:30:26] Art Bell:  
-You do. Yeah. Where did you get that?
+You do?
+
+[00:30:27] Loren Coleman:  
+Yeah.
+
+[00:30:27] Art Bell:  
+Where did you get that?
 
 [00:30:29] Loren Coleman:  
 Oh, from a researcher from another investigator in Miami.
@@ -1594,13 +1600,22 @@ Yeah, Wolverines would eat a cat.
 They'd eat a cat. Yeah. Yeah. So do coyotes. That's why mine stay inside. West of the Rockies, you're on the air with Loren Coleman. Hi.
 
 [01:42:32] Caller 15 (Graham):  
-Hello. Hello. How you doing?
+Hello.
+
+[01:42:33] Art Bell:  
+Hello.
+
+[01:42:33] Caller 15 (Graham):  
+How you doing?
 
 [01:42:34] Art Bell:  
 Okay.
 
 [01:42:34] Caller 15 (Graham):  
 Art, Loren. Good morning, gentlemen.
+
+[01:42:35] Loren Coleman:  
+Hi.
 
 [01:42:36] Art Bell:  
 Where are you?

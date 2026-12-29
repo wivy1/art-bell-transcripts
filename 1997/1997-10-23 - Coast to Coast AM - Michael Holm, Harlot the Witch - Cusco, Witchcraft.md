@@ -1106,10 +1106,10 @@ I believe that we're all descendants from beings of a higher power.
 Okay, one more.
 
 [01:52:11] Harlot the Witch:  
-They are alien in essence.
+And they are alien in essence. Yes, sir.
 
-[01:52:12] Caller 10 (Kazuki):  
-Yes, sir. Okay, one more question: Do you believe Clinton is the Antichrist?
+[01:52:13] Caller 10 (Kazuki):  
+Okay, one more question: Do you believe Clinton is the Antichrist?
 
 [01:52:17] Harlot the Witch:  
 I believe that President Clinton is doing what President Clinton should be doing at this time, sir. Exactly. I think that destiny lives itself out, and I believe that Clinton and all the presidents, as far as you can go back, has done their little deeds. Have done their little part in establishing what we have today and what's coming in the future.

@@ -2027,7 +2027,7 @@ Yes, my real name is Princess Zivia.
 You're a princess.
 
 [02:04:15] Caller 19 (Zivia):  
-Well, there are many that are princesses. It's kind of like the titles that you have for in your armed forces. When you get up to rank, so it is genetic, and also you are trained in this way from birth.
+Well, there are many that are princesses. It's kind of like the titles that you have for in your armed forces. When you get up to rank, so it is genetic, and also you are trained in this way from birth, many, many years.
 
 [02:04:40] Art Bell:  
 Remarkable. Remarkable. Why do you think that with the time traveler line, I have heard from so many men compared to women? I mean, one would think that with present trends and women's rights and all the rest of it, that there would be as many, if not more, women than men.

@@ -2435,7 +2435,13 @@ Ah, in British Columbia, yes, sir.
 You know, how do you know about this town?
 
 [02:26:22] Art Bell:  
-Well, I'm beginning to learn about Canada. I'm talking to Canadians all over the place now, and I'm beginning to learn. What do you know about Nanaimo? Well, I know that you've got a very strange newspaper that writes bad things about me all the time.
+Well, I'm beginning to learn about Canada. I'm talking to Canadians all over the place now, and I'm beginning to learn.
+
+[02:26:27] Caller 22 (Nathaniel):  
+What do you know about Nanaimo?
+
+[02:26:29] Art Bell:  
+Well, I know that you've got a very strange newspaper that writes bad things about me all the time.
 
 [02:26:35] Caller 22 (Nathaniel):  
 Is that the Bulletin? They put all kinds of crap in. I work on a youth newspaper in Nanaimo. I co-edit. Well, I help edit it, and

@@ -479,7 +479,13 @@ More than that, perhaps there are intimations of a somewhat structured effort to
 If you were to take this is going to try and get you to answer a question you may not want to answer, but if you were to take 100 average U.S. citizens right now and subject them to the seeming reality of an alien presence, whether it was landing or however you did it, what by percentage reactions do you think in a modern group you might expect to get?
 
 [00:41:03] Michael Lindemann:  
-It will depend on several things. I ask that question just about myself, Art. As much information as I have on this subject, I say to myself, if I'm truly honest, what would happen if I were sitting in my living room and a gray walked through the door or through the wall, as they sometimes do? I think I would be extremely alarmed, quite frankly, and that's despite all my information.
+It will depend on several things. I ask that question just about myself, Art. As much information as I have on this subject, I say to myself, if I'm truly honest, what would happen if I were sitting in my living room and a gray walked through the door or through the wall, as they sometimes do?
+
+[00:41:25] Art Bell:  
+Yes.
+
+[00:41:26] Michael Lindemann:  
+I think I would be extremely alarmed, quite frankly, and that's despite all my information.
 
 I think that we have a very low tolerance for strangeness. Now, that's not true of everybody, but I don't think I'm, you know, I don't think I'm particularly wimpy. Really, don't.
 

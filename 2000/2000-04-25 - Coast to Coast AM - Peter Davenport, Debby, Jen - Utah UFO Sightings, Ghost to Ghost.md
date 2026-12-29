@@ -1760,7 +1760,13 @@ Type of a feeling, but you would feel it, and then it would almost pass through 
 I understand.
 
 [01:37:12] Caller 11 (Michael Coleman):  
-So we followed it back, and I was on one side of it. My friend Scott was on the other, and we had- I had stopped against it, pushed me. Well, not pushed, but had backed us up to a wall. My back was facing the wall. My friend Scott was facing me. Then I see my friend Scott's eyes just light up and look behind me, and I'm thinking, "Well, what could possibly be behind me?" There's a wall behind me. Turns out, I had backed up against the elevator doors, and the elevator doors were now opening.
+So we followed it back, and I was on one side of it. My friend Scott was on the other, and we had- I had stopped against it, pushed me. Well, not pushed, but had backed us up to a wall. My back was facing the wall. My friend Scott was facing me.
+
+[01:37:25] Art Bell:  
+Yes.
+
+[01:37:26] Caller 11 (Michael Coleman):  
+Then I see my friend Scott's eyes just light up and look behind me, and I'm thinking, "Well, what could possibly be behind me?" There's a wall behind me. Turns out, I had backed up against the elevator doors, and the elevator doors were now opening.
 
 [01:37:40] Art Bell:  
 And oh my God, you were about to walk backwards into the- Oh my. Well, the elevator was there.
@@ -1802,7 +1808,25 @@ Those were fine. That's where the cold spot was. Yeah. And now, consequently, in
 Don't blame them a bit. Yep.
 
 [01:38:52] Caller 11 (Michael Coleman):  
-And I tried to see if I can get in there with the owners, and the owners had moved out of there, and another business had moved in, and two months later they moved out. And currently, that property is on the market. I contacted the local realtor that was selling that property. You want to buy it? It's actually haunted.
+And I tried to see if I can get in there with the owners, and the owners had moved out of there,
+
+[01:38:58] Art Bell:  
+Uh-huh.
+
+[01:38:59] Caller 11 (Michael Coleman):  
+and another business had moved in,
+
+[01:39:00] Art Bell:  
+Uh-huh.
+
+[01:39:00] Caller 11 (Michael Coleman):  
+and two months later they moved out.
+
+[01:39:02] Art Bell:  
+Huh.
+
+[01:39:02] Caller 11 (Michael Coleman):  
+And currently, that property is on the market. I contacted the local realtor that was selling that property. You want to buy it? It's actually haunted.
 
 [01:39:10] Art Bell:  
 You want to buy it?

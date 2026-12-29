@@ -203,10 +203,10 @@ No, he missed on as far as I know. The A ten. The A ten. He missed on that one, 
 And I think he's going to miss at the one coming up in springtime of next year.
 
 [00:26:16] Art Bell:  
-Well, that remains to be seen. I mean, thank you. To be fair, you can call them when they're missed, but don't call them before they're missed. And that also applies to Richard Hoagland. Now, Pathfinder may come down as scheduled on the fourth, but there is a tremendous storm raging on Mars, and I wonder. I'm assuming that's true. I mean, that's from the Hubble telescope, and if that is true, and Cornell University, if that is true, and I presume it is, I have no reason to believe it isn't. A, I wonder why the press is not talking about it, and B, I cannot help but wonder if it will not affect NASA's schedule to bring Pathfinder down. Pathfinder has a great deal more fuel on it than is required, and they still have time to certainly change when it will come down and where it will come down. So you may be right, and he may be wrong. It'll just be a few more days, and we'll all know. West of the Rockies, you're on the air.
+Well, that remains to be seen. I mean, thank you. To be fair, you can call them when they're missed, but don't call them before they're missed. And that also applies to Richard Hoagland. Now, Pathfinder may come down as scheduled on the fourth, but there is a tremendous storm raging on Mars, and I wonder. I'm assuming that's true. I mean, that's from the Hubble telescope, and if that is true, and Cornell University, if that is true, and I presume it is, I have no reason to believe it isn't. A, I wonder why the press is not talking about it, and B, I cannot help but wonder if it will not affect NASA's schedule to bring Pathfinder down. Pathfinder has a great deal more fuel on it than is required, and they still have time to certainly change when it will come down and where it will come down. So you may be right, and he may be wrong. It'll just be a few more days, and we'll all know. West of the Rockies, you're on the air. Hi.
 
 [00:27:30] Caller 3 (Jeff):  
-Hi. Hello, Art. This is Jeff from Northern California.
+Hello, Art. This is Jeff from Northern California.
 
 [00:27:32] Art Bell:  
 Yes, sir.
@@ -443,10 +443,10 @@ What NASA conspiracy?
 It talks about different subjects about NASA, and I've seen one of the books.
 
 [00:37:45] Art Bell:  
-Look, if they were going to censor or stop information that questioned anything that NASA was doing, Richard Hoagland would have been at room temperature a long time ago. So I don't know that I buy that. I don't know of any book that really got censored in this country. A lot of times people will say things that don't sell well or are dropped because of popularity. That it's censorship? Well, not necessarily. It just means the marketplace was not interested. Well, the people who are interested say, "Oh my God, censorship!" East of the Rockies, you're on the air.
+Look, if they were going to censor or stop information that questioned anything that NASA was doing, Richard Hoagland would have been at room temperature a long time ago. So I don't know that I buy that. I don't know of any book that really got censored in this country. A lot of times people will say things that don't sell well or are dropped because of popularity. That it's censorship? Well, not necessarily. It just means the marketplace was not interested. Well, the people who are interested say, "Oh my God, censorship!" East of the Rockies, you're on the air. Hello.
 
 [00:38:25] Caller 7 (Marcelo):  
-Hello. Hello, Art Bell.
+Hello, Art Bell.
 
 [00:38:25] Art Bell:  
 Yes, sir.

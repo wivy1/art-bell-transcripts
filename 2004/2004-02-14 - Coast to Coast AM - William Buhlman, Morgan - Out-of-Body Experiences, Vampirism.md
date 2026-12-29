@@ -1501,13 +1501,13 @@ Absolutely, there's a whole culture. They have rules. I mean, they have like a w
 Yes, and if we can help those people who have that werewolf feeling by donating blood to them to stop them from hurting someone, we'll be more than happy to do that.
 
 [00:40:47] Art Bell:  
-Okay, are you saying that werewolves, from the public's point of view, might be more of a danger than vampires?
+Okay, are you saying that werewolves, from the public's point of view, might be more of a danger than, than vampires?
 
 [00:40:56] Morgan:  
-I would think so. Yes.
+I would think so. Yes. Yes.
 
 [00:40:57] Art Bell:  
-Yes. Oh, really?
+Oh, really?
 
 [00:40:58] Morgan:  
 Mm-hmm. Vampirism is becoming very organized and very structured. It's coming together in a very good way.

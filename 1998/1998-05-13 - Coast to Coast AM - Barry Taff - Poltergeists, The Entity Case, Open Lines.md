@@ -110,7 +110,13 @@ I gave it to him,
 Or gave or whatever.
 
 [00:29:42] Art Bell:  
-Maybe that was my mistake, you know. Uh huh. I don't know. I've got a Trans Am Firebird. How about that?
+Maybe that was my mistake, you know.
+
+[00:29:44] Caller 2:  
+Uh-huh.
+
+[00:29:45] Art Bell:  
+I don't know. I've got a Trans Am Firebird. How about that?
 
 [00:29:48] Caller 2:  
 Wow! One of the new ones.
@@ -2174,7 +2180,7 @@ Whatever they are, whoever they are, I would do something real qu—
 Call us toll-free at 1-800-618-8255.
 
 [03:11:21] Art Bell:  
-Let me rephrase that. I would not, for one second, put up with anything grabbing my ankles. I sure as hell wouldn't put up with anybody spraying the back of my head and stuffing a needle in there. I would take some sort of very drastic, direct action. She's used to it? She's getting used to it, did you say? That these things sleep in the bed with her, did you say? Not for me. Not in this lifetime. Uh huh. Before that needle ever sunk into the back of my head, I'd be dead of a heart attack. International line, you're on the air. Hello.
+Let me rephrase that. I would not, for one second, put up with anything grabbing my ankles. I sure as hell wouldn't put up with anybody spraying the back of my head and stuffing a needle in there. I would take some sort of very drastic, direct action. She's used to it? She's getting used to it, did you say? That these things sleep in the bed with her, did you say? Not for me. Not in this lifetime. Uh-uh. Before that needle ever sunk into the back of my head, I'd be dead of a heart attack. International line, you're on the air. Hello.
 
 [03:12:05] Caller 22 (Chad):  
 Yes. Yes. This is Chad from Biloxi, Mississippi.

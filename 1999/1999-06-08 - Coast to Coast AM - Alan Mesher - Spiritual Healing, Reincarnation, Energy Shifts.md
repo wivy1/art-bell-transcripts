@@ -1906,7 +1906,13 @@ Uh, do you think I could just do that real quick then?
 Do it.
 
 [02:45:28] Caller 13:  
-Okay, Art. When you go on leave and stuff, do you ever listen to your own program? I'm just curious.
+Okay, Art. When you go on leave and stuff, do you ever listen to your own program?
+
+[02:45:33] Art Bell:  
+Um.
+
+[02:45:35] Caller 13:  
+I'm just curious.
 
 [02:45:37] Art Bell:  
 Actually, the answer to that is almost no.

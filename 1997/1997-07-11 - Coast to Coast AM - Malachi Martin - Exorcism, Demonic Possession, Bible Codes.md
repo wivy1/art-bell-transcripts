@@ -722,13 +722,19 @@ I'll tell you. Somebody has said, and it's a way of entry into this. Somebody ha
 Mm-hmm.
 
 [01:08:37] Malachi Martin:  
-It's the beginning of belief. In fact, in there's no Jewish theologian or Christian theologian who would dispute the fact that if you say that, it means that it's a grace in itself. Just
+It's the beginning of belief. In fact, in there's no Jewish theologian or Christian theologian who would dispute the fact that if you say that, it means that it's a grace in itself. It's a grace in itself.
 
 [01:08:51] Art Bell:  
-To say the words.
+Just- just to say the words.
 
-[01:08:52] Malachi Martin:  
-Just to say the words, you'd be setless. You wouldn't bother. You wouldn't bother your head. You regard it all as pitfall, as nonsense, as garbage. And there's this about it too, Art. There's this about it also. That you can be drawn along for decades by the wish that one could get grace, and one doesn't apparently, consciously, mentally, rationally. And all the while, you're getting grace because grace is something of which you're not conscious at all.
+[01:08:54] Malachi Martin:  
+Just to say the words.
+
+[01:08:54] Art Bell:  
+Or, or, or-
+
+[01:08:55] Malachi Martin:  
+Because otherwise you'd be feckless. You wouldn't bother. You wouldn't bother your head. You regard it all as pitfall, as nonsense, as garbage. And there's this about it too, Art. There's this about it also. That you can be drawn along for decades by the wish that one could get grace, and one doesn't apparently, consciously, mentally, rationally. And all the while, you're getting grace because grace is something of which you're not conscious at all.
 
 [01:09:34] Art Bell:  
 Does it come upon you as a slow stage possession would?

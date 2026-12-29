@@ -772,14 +772,23 @@ Alive. Alive. Alive.
 [01:18:57] Art Bell:  
 I can just about picture somebody in an 18-wheeler hanging about 75 miles an hour down one of the freeways here in the West, listening to this, and totally creeping out in the middle of the night. Now, you know, not alive. That seemed to be an answer. We were talking about that a minute ago. He seemed to be responding directly to you, didn't he?
 
+[01:19:21] Barbara McBeath:  
+Yes.
+
 [01:19:21] Brendan Cook:  
-Yes. Yeah. There's that, and also, I mean, knows how much he's almost got personality in his answer.
+Well, yeah. There's that, and also, I mean, knows how much he's almost got personality in his answer.
 
 [01:19:27] Art Bell:  
 Exactly.
 
 [01:19:28] Brendan Cook:  
-I mean, it's almost very sarcastic. Sarcastic.
+I mean, it's almost
+
+[01:19:29] Art Bell:  
+Exac-
+
+[01:19:29] Brendan Cook:  
+very sarcastic.
 
 [01:19:30] Art Bell:  
 Exactly. Yeah, we're here, but not alive.

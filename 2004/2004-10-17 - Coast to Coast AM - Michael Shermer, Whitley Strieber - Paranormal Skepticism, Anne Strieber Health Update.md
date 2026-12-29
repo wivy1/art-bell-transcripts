@@ -698,7 +698,13 @@ Yes.
 And I remember seeing articles by about him by experimental psychologists, PhDs, who had tested him, and these were people that you know were really smart and well educated. And I wanted to be a PhD psychologist, and I thought, well, they say there's something to it. There must be something to it. And there was a paranormal lab set up at UCLA by Thelma Moss, and I thought, wow, okay, those people are they're really smart and educated, so there must be something to this. And then I saw the Amazing Randi, James Randi, on the Tonight Show with Johnny Carson, and he was doing all the same so-called paranormal tricks that the psychics were doing. And I thought, oh, well, there's something going on here. And Randi made an interesting point that I'll never forget, and that is that scientists are not trained to look for intentional deception. They're looking for unintentional deception by nature, camouflage and hidden patterns, and things like that. But sometimes people just cheat and lie, sometimes make stuff up, and scientists are no better than anybody else at detecting that. So that told me that we can all be fooled. And then the study of illusion and magic showed me how easy it is actually, and for any of us to be fooled. And then, when you get into the study of self-deception, it becomes even more powerful and obvious.
 
 [00:51:09] Art Bell:  
-I know a number of witches, doctor, and they fully believe their power is absolutely real. That the magic they do is very, very real. Have you ever encountered a witch? Looked into witchcraft at all? And what have you found?
+I know a number of witches, doctor, and they fully believe their power is absolutely real. That the magic they do is very, very real. Have you ever encountered a witch? Looked into witchcraft at all?
+
+[00:51:26] Michael Shermer:  
+Mm-hmm.
+
+[00:51:27] Art Bell:  
+And what have you found?
 
 [00:51:29] Michael Shermer:  
 I think there's a similar effect as with the psychics. That there's a lot of self-deception going on there. They get a lot of reinforcement from their followers that that they're doing something very effective, and that makes them think that they are effective, and so what kicks in then is something called the confirmation bias, where we look for and find confirmatory evidence for what we already believe, and we ignore disconfirmatory evidence. And so this is what fuels conspiracy theories. Once you have the conspiracy theory in place, it's easy to find evidence to support it and just ignore all the evidence that doesn't fit. And you don't need much evidence to reinforce something you really want to believe. So, for example, people that go to psychics, we've tape recorded the readings, and you can count the number of hits and misses just based on the people nodding yes or no, and the hit rate is pretty low. It's like 10% to 15% correct. And in that context, you think, well, why would anybody believe that? But in fact, what you see is them saying, well, it's incredible that he got this to take the way back to.
@@ -743,7 +749,13 @@ I taped the whole show on it and so on. Okay, the first part of your statement w
 Yes,
 
 [00:54:57] Michael Shermer:  
-But to go from that to and therefore, isn't it possible that some people have developed some part of their brain? Well, no, that's not a conclusion you can draw from not a simple unknown fact.
+But to go from that to and therefore, isn't it possible that some people have developed some part of their brain? Well, no, that's not a conclusion you can draw from
+
+[00:55:05] Art Bell:  
+Why not?
+
+[00:55:06] Michael Shermer:  
+A simple unknown fact.
 
 [00:55:08] Art Bell:  
 Why not?
@@ -1402,7 +1414,31 @@ But the more serious problem methodologically is this is pointed out in several 
 But your own personal view would be that prayer is just a waste of time.
 
 [01:39:56] Michael Shermer:  
-So, well, intercessory prayer-that is where you're, where the person doesn't know they're being prayed for, and you're asking something or someone out there to intercede, on some higher spiritual plane or dimension or some such thing.
+So, well, intercessory prayer-that is where you're, where the person
+
+[01:40:01] Art Bell:  
+Yes.
+
+[01:40:01] Michael Shermer:  
+Doesn't know they're being prayed for,
+
+[01:40:03] Art Bell:  
+Yes.
+
+[01:40:03] Michael Shermer:  
+And you're asking something or someone out there to intercede,
+
+[01:40:08] Art Bell:  
+Yes.
+
+[01:40:09] Michael Shermer:  
+On some higher spiritual plane or
+
+[01:40:12] Art Bell:  
+Yes.
+
+[01:40:12] Michael Shermer:  
+Dimension or some such thing.
 
 [01:40:13] Art Bell:  
 Indeed, yes.

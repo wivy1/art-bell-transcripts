@@ -1534,7 +1534,13 @@ Oh, a rating?
 Not an... Right.
 
 [01:43:22] Caller 22 (Joe):  
-A rating. I would give it a 9 on a scale of 10. I could see this being very huge with families and children. Although there's a little bit of salty language.
+A rating. I would give it a 9 on a scale of 10.
+
+[01:43:26] Art Bell:  
+Hmm.
+
+[01:43:26] Caller 22 (Joe):  
+I could see this being very huge with families and children. Although there's a little bit of salty language.
 
 [01:43:34] Art Bell:  
 Would you say? Would you say the movie of the year?
@@ -2452,6 +2458,9 @@ Yeah.
 
 [02:36:12] Caller 36 (Karen):  
 And it can't be destroyed. And supposedly, like NASA offered him like 16 million for the copyright on it.
+
+[02:36:22] Art Bell:  
+Hmm!
 
 [02:36:23] Caller 36 (Karen):  
 It's kind of interesting. I don't know. I've never heard of anything since then.

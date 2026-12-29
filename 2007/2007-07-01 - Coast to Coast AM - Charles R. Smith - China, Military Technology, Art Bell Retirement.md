@@ -107,10 +107,10 @@ Yes.
 And it really worries me. Is this Ouija board experiment on a mass scale? And I hate to say it, but I'm almost considering just not even listening, just because I don't know, I've got this bad feeling about this. This is like a mass consciousness experiment that could go. Who knows?
 
 [00:27:08] Art Bell:  
-Okay, well, I'm not following it. I'm aware of it, but I'm not. I haven't been following. You want to get that
+Okay, well, I'm not following it. I'm aware of it, but I'm not. I haven't been following it. My-
 
-[00:27:14] Caller 3 (Rick):  
-Out there? Thanks, sir.
+[00:27:13] Caller 3 (Rick):  
+Just wanted to get that out there. Thanks, Art.
 
 [00:27:15] Art Bell:  
 You're very welcome. My advice would be not to do it. But you know, George is doing the weekday show, and he will do as he will do, and that's as it should be. But a Ouija board is something that look. A Ouija board is only there's nothing magical about a Ouija board. It could be anything. In my opinion, it doesn't matter. Ouija board is just cardboard. That's all it is. It's the intent, and you don't want to be opening doors. In other words, you're sitting down with an intent to communicate with something. You don't know what you're communicating with. That's the whole problem. That's the reason I'm not doing the consciousness experiments because I don't know what I'm doing. And when you go to a Ouija board, and you're projecting an intent to be in contact with who the hell knows what. And I intentionally use that word because it could very well be the source of what you find yourself connected with. So there you are. My advice would be, and my action would be, not to do it. Wildcard line, you're on the air. Hello.

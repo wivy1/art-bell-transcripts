@@ -504,7 +504,13 @@ And when you swallow your tongue, you can't breathe.
 Right.
 
 [00:42:18] Joseph McMoneagle:  
-So it's only a matter of time until your heart stops. And I was in Austria when this occurred. I was in Braunau, Austria, right across the Elbe River from Germany. And my friend came out with my wife, and he tried to revive me and couldn't. So they put me in a car and drove me 38 kilometers to the hospital in Passau, Germany.
+So it's only a matter of time until your heart stops.
+
+[00:42:22] Art Bell:  
+Mm-hmm.
+
+[00:42:23] Joseph McMoneagle:  
+And I was in Austria when this occurred. I was in Braunau, Austria, right across the Elbe River from Germany. And my friend came out with my wife, and he tried to revive me and couldn't. So they put me in a car and drove me 38 kilometers to the hospital in Passau, Germany.
 
 [00:42:42] Art Bell:  
 Right.
@@ -546,7 +552,13 @@ I know it's argumentative for a lot of people. You know, my best friend, he's al
 Wouldn't want you to. I just want to ask you about it. You were gone a long time, so I am exceptionally curious about your near death. It really should be called death. You were on the other side. What happened?
 
 [00:44:43] Joseph McMoneagle:  
-Well, the I don't. It was a classic near-death experience. I mean, I found myself out of body watching everything, and when I followed the car and my body to the emergency room, and when they got there, I watched them cart me in and throw me on the table and cut my clothing off and stick things in my body and whatnot. And I floated up near the ceiling, and I felt heat on the back of my neck, and I thought, oh, I must be up against that you know that really bright light they have in the ceilings of emergency rooms, right? And so I turned around to look at it, and found myself falling through a tunnel, and the tunnel walls were made up of people. And I closed my eyes to shut them out and reviewed my whole life, basically in an instant, and popped out of the end of the tunnel and was enveloped in a very intense white light.
+Well, the I don't. It was a classic near-death experience. I mean, I found myself out of body watching everything, and when I followed the car and my body to the emergency room, and when they got there, I watched them cart me in and throw me on the table and cut my clothing off and stick things in my body and whatnot. And I floated up near the ceiling, and I felt heat on the back of my neck, and I thought, oh, I must be up against that you know that really bright light they have in the ceilings of emergency rooms, right? And so I turned around to look at it, and found myself falling through a tunnel, and the tunnel walls were made up of people. And
+
+[00:45:32] Art Bell:  
+Wow.
+
+[00:45:33] Joseph McMoneagle:  
+I closed my eyes to shut them out and reviewed my whole life, basically in an instant, and popped out of the end of the tunnel and was enveloped in a very intense white light.
 
 [00:45:46] Art Bell:  
 Was it when you were in review? Was it judgmental?

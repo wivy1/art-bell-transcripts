@@ -1369,10 +1369,10 @@ Right, and that is what causes people to conclude that they're going to come and
 Yeah, I think that's right. I think that my impression of the visitors, as I understand them, is that it would be a very hard thing for us if that happened, if something like that happened, to be saved under those circumstances. I think you might be better off being left behind.
 
 [01:16:34] Art Bell:  
-Yeah, exactly. We've got to remember it could go either way. Now there are two alien types to think about. One is that depicted, you recall in Close Encounters of the Third Kind, a warm, fuzzy little guy that you'd want to take home and put in your closet with your stuffed animals, right? And the other was in ID4, Independence Day.
+Yeah, exactly. We've got to remember it could go either way. Now there are two alien types to think about. One is that depicted, you recall in Close Encounters of the Third Kind, a warm, fuzzy little guy that you'd want to take home and put in your closet with your stuffed animals, right? And the other was in ID4, Independence Day. And then—
 
-[01:17:00] Whitley Strieber:  
-And I've never encountered visitors that weren't tough as nails.
+[01:17:01] Whitley Strieber:  
+I've never met a— I've never encountered visitors that weren't tough as nails.
 
 [01:17:04] Art Bell:  
 Yeah, well, what I liked about that movie was the hard bit, hard bitten beginning. You remember those aliens? They didn't want to make deals with us. They didn't want to. No. They didn't want our minerals. They didn't want Earth women. They wanted us dead. That's all they wanted.
@@ -1500,13 +1500,13 @@ Whitley Strieber is my guest. He had an encounter with some visitors on June 6th
 Here once again is Whitley Strieber. Whitley, welcome back. Hi. All right, you had a significant encounter on June 6. Actually, I guess of all the encounters you have had, this must be the most significant.
 
 [01:27:46] Whitley Strieber:  
-Yeah, it was.
+Yeah, it was. It was.
 
-[01:27:47] Art Bell:  
+[01:27:48] Art Bell:  
 It was.
 
-[01:27:48] Whitley Strieber:  
-It was. Absolutely. It was the first one where it was. I've had I had another encounter where I was in normal state of consciousness a year ago, last October, and but it was only lasted a few seconds, not even half a minute. But this might have lasted as much as a half hour.
+[01:27:49] Whitley Strieber:  
+Absolutely. It was the first one where it was. I've had I had another encounter where I was in normal state of consciousness a year ago, last October, and but it was only lasted a few seconds, not even half a minute. But this might have lasted as much as a half hour.
 
 [01:28:11] Art Bell:  
 A half hour.
@@ -1623,7 +1623,7 @@ You know what he talked about? He talked about. Do you swear to me on a stack of
 Well, you know, I'm a very faithful person, and I swear to you by the religion in which I believe that I did not.
 
 [01:36:48] Art Bell:  
-He said—let me tell you what he said, and let's see if it is synchronistic to you. He said that there are things now that have been found that are carbon dated to over 200,000 years ago. Found metal discs that have been carbon dated to 200,000 years ago. Now, these are, and I asked him at the time. I said, "Couldn't these be some from some prior civilization?" And he said, "No, these are things that are from the future that have been left in the past." And he referred to Forbidden Archeology.
+He said—let me tell you what he said, and let's see if it is synchronistic to you. He said that there are things now that have been found that are carbon dated to over 200,000 years ago. They have found metal discs that have been carbon dated to 200,000 years ago. Now, these are, and I asked him at the time. I said, "Couldn't these be some from some prior civilization?" And he said, "No, these are things that are from the future that have been left in the past." And he referred to Forbidden Archeology.
 
 [01:37:24] Whitley Strieber:  
 Anyway, on page 811 of Forbidden Archeology, which, by the way, I have here and is by Michael Cremo and Richard Thompson.
@@ -2627,7 +2627,19 @@ There's simply no way, and people are getting too good. The programs are getting
 That's exactly one of the things we did do for the special, is we went to the past for verification, and we came up with a real surprise about a certain UFO photo from the past, which is quite amazing. I think we've proved something about it that's been in question for 40 or 50 years.
 
 [02:55:35] Art Bell:  
-Well, I know there are good reasons why I shouldn't ask you any more about that, so I'm not going to. Thank you. We'll leave that one for the special, and what a surprise it's going to be for everybody.
+Well, I know there are good reasons why I shouldn't ask you any more about that, so I'm not going to.
+
+[02:55:41] Whitley Strieber:  
+Thank you.
+
+[02:55:42] Art Bell:  
+We'll leave that one for the special.
+
+[02:55:44] Whitley Strieber:  
+All right.
+
+[02:55:45] Art Bell:  
+And what a surprise it's going to be for everybody.
 
 [02:55:47] Whitley Strieber:  
 I hope so.

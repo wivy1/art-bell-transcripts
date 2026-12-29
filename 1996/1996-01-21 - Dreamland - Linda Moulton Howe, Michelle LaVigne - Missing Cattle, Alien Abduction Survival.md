@@ -419,15 +419,19 @@ To.
 Maybe they think that's human bed etiquette.
 
 [00:28:12] Michelle LaVigne:  
-Who knows? You know, but the people who it's happening to, if they don't realize that it's a joke, you know, they wake up the next morning like, "My God, what did they do that to me for?"
+Who knows? You know, but the people who it's happening to, if they don't realize that it's a joke, you know, they wake up the next morning-
 
-[00:28:21] Art Bell:  
+[00:28:19] Art Bell:  
 Sure.
 
-All right, Michelle. Oh.
+[00:28:19] Michelle LaVigne:  
+Like, "My God, what did they do that to me for?"
+
+[00:28:21] Art Bell:  
+Sure. All right, Michelle, hol-
 
 [00:28:22] Michelle LaVigne:  
-They have this wonderful thing they like to do with me. They wake me up in the middle of the middle of the night, and I find out I have my head in a pillowcase.
+You know, I mean, they have this wonderful thing they like to do with me. They wake me up in the middle of the middle of the night, and I find out I have my head in a pillowcase.
 
 [00:28:29] Art Bell:  
 All right, Michelle, hold tight. When we come back, I want you to describe the beings themselves. That's very valuable, and as descriptive as you can be about them. We'll be right back. Aren't you?

@@ -688,7 +688,13 @@ It's like an insect tugging on a spider's web.
 You think we sent a big signal?
 
 [01:02:51] William Louis McDonald:  
-Oh, absolutely, absolutely. But it's not the first time they were here. The evidence that I have is that you know there's been waves and expeditionary, you know, trips to Earth going back 450,000 years, but that the technology that I'm seeing is probably less than 10,000 years old. But that's still very significant, Art.
+Oh, absolutely, absolutely. But it's not the first time they were here. The evidence that I have is that you know there's been waves and expeditionary, you know, trips to Earth going back 450,000 years, but that the technology that I'm seeing is probably less than 10,000 years old.
+
+[01:03:14] Art Bell:  
+Huh.
+
+[01:03:14] William Louis McDonald:  
+But that's still very significant, Art.
 
 [01:03:17] Art Bell:  
 I'll say.
@@ -874,7 +880,13 @@ I can state that I have ongoing dialogue with former NIDS research physicist Dr.
 Well, those are all the right names, but again, the question was, why do you think NIDS said nothing much has been going on for two and a half years, and we're going to suspend major operations?
 
 [01:20:45] William Louis McDonald:  
-Well, a lot of that had to do with funding. A lot of that had to do with a change in direction. Mr. Bigelow's interests were being diverted in other directions, and it's really not my place to say a lot more than that, but I suspect that when you buy two Russian rocket boosters from the Russians, and when you start the process of purchasing space technology from the Chinese, that you have to have government permission to do so.
+Well, a lot of that had to do with funding. A lot of that had to do with a change in direction. Mr. Bigelow's interests were being diverted in other directions.
+
+[01:20:58] Art Bell:  
+Okay.
+
+[01:20:59] William Louis McDonald:  
+And it's really not my place to say a lot more than that, but I suspect that when you buy two Russian rocket boosters from the Russians, and when you start the process of purchasing space technology from the Chinese, that you have to have government permission to do so.
 
 [01:21:21] Art Bell:  
 I'm not sure about that. Although it sounds like you ought to have to have- Well, I don't know about the Russians.
@@ -1702,7 +1714,13 @@ Okay, caller. I had a very dear friendship with a female researcher by the name 
 Right.
 
 [02:29:44] William Louis McDonald:  
-For others, they felt like they were bettered in some way or uplifted in some way. And I acknowledge that in a small percentage of my abductee people that have come to me with their stories and experiences. That some people, whether it's manufactured by themselves or whether the aliens gave it to them, they feel bettered or improved in some way. I'm willing to, you know, concede that in some cases individuals benefit in some way, at least by their own perception. But that doesn't change the fact that the overwhelming number of abductions worldwide, especially in places like Mexico and Brazil and Malaysia, where the gene pool is deep because of all the racial mixing that has gone on for the last three to four hundred years, they're treated like cattle on the assembly line.
+For others, they felt like they were bettered in some way or uplifted in some way. And I acknowledge that in a small percentage of my abductee people that have come to me with their stories and experiences. That some people, whether it's manufactured by themselves or whether the aliens gave it to them, they feel bettered or improved in some way. I'm willing to, you know, concede that in some cases individuals benefit in some way, at least by their own perception.
+
+[02:30:21] Caller 14:  
+Right.
+
+[02:30:21] William Louis McDonald:  
+But that doesn't change the fact that the overwhelming number of abductions worldwide, especially in places like Mexico and Brazil and Malaysia, where the gene pool is deep because of all the racial mixing that has gone on for the last three to four hundred years, they're treated like cattle on the assembly line.
 
 [02:30:45] Art Bell:  
 30-second warning, gentlemen. Caller, any other comment?

@@ -174,7 +174,13 @@ You know the old-fashioned flashlights.
 Yeah. Yeah.
 
 [00:12:00] Art Bell:  
-So it kind of covers a lot. Okay, listen. Thank you very, very much. I just I wanted to be sure we were getting into Canada. All right, there we go.
+So it kind of covers a lot. Okay, listen. Thank you very, very much.
+
+[00:12:04] Caller 3:  
+Nice to hear you.
+
+[00:12:04] Art Bell:  
+I just I wanted to be sure we were getting into Canada. All right, there we go.
 
 [00:12:08] Caller 3:  
 Yeah, I'm listening to you on the other side.

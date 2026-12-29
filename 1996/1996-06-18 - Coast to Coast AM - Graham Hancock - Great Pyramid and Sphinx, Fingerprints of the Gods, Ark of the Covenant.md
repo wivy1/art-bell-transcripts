@@ -157,7 +157,13 @@ We were in the three stars of Orion's Belt.
 Yes, we were.
 
 [00:20:03] Graham Hancock:  
-We were talking about the majestic plan that is transcribed on the ground of the Giza Plateau in Egypt. The plan that Egyptologists, the self-appointed academic interpreters of this site have never noticed, and still, to this day, regard as a coincidence if they even accept that it exists at all. To explain this plan, let me first of all preface it with a remark about a huge piece of architecture in the United States. I don't know whether I correctly refer to it as the Boulder Dam or the Hoover Dam.
+We were talking about the majestic plan that is transcribed on the ground of the Giza Plateau in Egypt. The plan that Egyptologists, the self-appointed academic interpreters of this site have never noticed,
+
+[00:20:16] Art Bell:  
+Yes.
+
+[00:20:17] Graham Hancock:  
+and still, to this day, regard as a coincidence if they even accept that it exists at all. To explain this plan, let me first of all preface it with a remark about a huge piece of architecture in the United States. I don't know whether I correctly refer to it as the Boulder Dam or the Hoover Dam.
 
 [00:20:35] Art Bell:  
 Well, Boulder Dam, I think.

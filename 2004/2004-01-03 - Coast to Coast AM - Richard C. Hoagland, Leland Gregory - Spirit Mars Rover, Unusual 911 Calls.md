@@ -2969,10 +2969,25 @@ I don't know how.
 Ma'am, is he just on the arm? The snake? It's not on any other part of his body.
 
 [01:50:46] Caller 14 (recording):  
-On his finger.
+It's on his finger.
 
 [01:50:47] Unknown Speaker 18 (recording):  
-On his finger, and it's wrapped around his arm. Uh huh. Okay, we do have them on the way. Okay.
+It's on his finger.
+
+[01:50:48] Caller 14 (recording):  
+Yes.
+
+[01:50:48] Unknown Speaker 18 (recording):  
+And it's wrapped around his arm?
+
+[01:50:49] Caller 14 (recording):  
+Uh-huh.
+
+[01:50:50] Unknown Speaker 18 (recording):  
+Okay, we do have them on the way.
+
+[01:50:51] Caller 14 (recording):  
+Okay.
 
 [01:50:52] Unknown Speaker 19 (recording):  
 He's swallowing my finger.

@@ -302,10 +302,10 @@ I would hope so.
 Or will this come just boom out of you know the way?
 
 [00:31:59] Sean David Morton:  
-Well, I think with the advancements of the advancements in techniques, when you know, remember when Rainier erupted in 1811, it covered the entire city of Seattle in a flume, if you will, of mud and soot. That I mean, most of the city of Seattle today is built upon the ruins of what happened to the city when it erupted in 1811. It's also interesting too that when you run this in the code and you actually get an equidistant letter sequence that shows when the mountain erupted before, and then gives you a future date as to when the mountain is going to erupt again. It obviously gives you something to go by. Another classic example of this was the New Madrid fault in the central part of the United States, because the New Madrid fault also erupted in the early part of the 1800s. And the Bible code once again, and this is what was interesting about it: it said that the New Madrid faults ruptured, and I believe it was the same year that Mount Rainier went, because the New Madrid fault was either I think the New Madrid fault was 1811. I'm just off the top of my head. I think it's 1811 or 1812. Then it said that there was going to be a shifting of the fault in 2006, and then double eruptions of the New Madrid fault or of the New Madrid fault in 2010, and then again in 2011. So here with Mount Rainier, we got two specific dates, and here with the eruption of the New Madrid fault, we got one, two, three. We got four dates as to when possible things were specifically going to occur. Now the New Madrid fault has been between myself and Edgar Cayce, and you know every one of the major intuitives out there have talked about the New Madrid fault being the center point for specifically the United States of America, the dividing point of America. It was one of the original predictions that Cayce talked about back in the 1930s that the Mississippi River would become 100 miles wide that you would then have the Great Lakes actually then emptying into the Gulf of Mexico. So once again, here's something that's gotten that comes from the psychic realm or the intuitive realm, and we plug it into this computer program, if you will, and it comes up with a coherent sentence that then gives you very specific information about what's going on. The rest of this, as far as I mean, just talking about things that we
+Well, I think with the advancements of the advancements in techniques, when you know, remember when Rainier erupted in 1811, it covered the entire city of Seattle in a flume, if you will, of mud and soot. That I mean, most of the city of Seattle today is built upon the ruins of what happened to the city when it erupted in 1811. It's also interesting too that when you run this in the code and you actually get an equidistant letter sequence that shows when the mountain erupted before, and then gives you a future date as to when the mountain is going to erupt again. It obviously gives you something to go by. Another classic example of this was the New Madrid fault in the central part of the United States, because the New Madrid fault also erupted in the early part of the 1800s. And the Bible code once again, and this is what was interesting about it: it said that the New Madrid faults ruptured, and I believe it was the same year that Mount Rainier went, because the New Madrid fault was either I think the New Madrid fault was 1811. I'm just off the top of my head. I think it's 1811 or 1812. Then it said that there was going to be a shifting of the fault in 2006, and then double eruptions of the New Madrid fault or of the New Madrid fault in 2010, and then again in 2011. So here with Mount Rainier, we got two specific dates, and here with the eruption of the New Madrid fault, we got one, two, three. We got four dates as to when possible things were specifically going to occur. Now the New Madrid fault has been between myself and Edgar Cayce, and you know every one of the major intuitives out there have talked about the New Madrid fault being the center point for specifically the United States of America, the dividing point of America. It was one of the original predictions that Cayce talked about back in the 1930s that the Mississippi River would become 100 miles wide that you would then have the Great Lakes actually then emptying into the Gulf of Mexico. So once again, here's something that's gotten that comes from the psychic realm or the intuitive realm, and we plug it into this computer program, if you will, and it comes up with a coherent sentence that then gives you very specific information about what's going on. The rest of this, as far as I mean, just talking about things that we've spoken about before.
 
-[00:34:14] Art Bell:  
-Just stick with politics for a second, or stick with or move to for just a second. You think the 2004 election is going to be special, huh?
+[00:34:12] Art Bell:  
+Well, let's just stick with politics for a second, or stick with or move to for just a second. You think the 2004 election is going to be special, huh?
 
 [00:34:24] Sean David Morton:  
 It's going to be a huge choice. Once again, if you're looking at 2004 specifically November, You have November of 2004 as being the beginning of the great warning for mankind, given by the Great Pyramid of Giza, however many thousands of years ago. You have 2004. Remember, and things always seem to happen in the fall, because it seems to follow the Hebrew Jewish calendar for some reason. After September, October, the next the fiscal year sort of begins. That at that time, I think it's going to be a great choice for humanity. This is what's going to happen next month with the Harmonic Concordance, which happens November 8th through the 11th.
@@ -808,8 +808,14 @@ Is it? It is conceivable to you, if not probable, isn't it, that there is life e
 [01:20:13] Michio Kaku:  
 Well, as Jodie Foster said in that movie, Contact, "What a waste!"
 
-[01:20:17] Art Bell:  
-So then, it's possible then that life in various locations comes and goes in instants, in flashes, in when a hypernova goes kaboom. That's it for who knows how many life forms.
+[01:20:15] Art Bell:  
+Waste of space, yeah. If there isn't-
+
+[01:20:16] Michio Kaku:  
+If there's nothing out there except us.
+
+[01:20:18] Art Bell:  
+So, so then, it's possible then that life in various locations comes and goes in instants, in flashes, in when a hypernova goes kaboom. That's it for who knows how many life forms.
 
 [01:20:35] Michio Kaku:  
 Yeah, it's conceivable. It's rather depressing, but we have to realize that you know the universe giveth and the universe taketh away.
@@ -889,8 +895,8 @@ And so, and now we have these satellites. We have these satellites in orbit, and
 [01:24:35] Art Bell:  
 Well, science is working so quickly that there's always something new for you to talk to us about when you get on the program. I mean, just literally.
 
-[01:24:42] Michio Kaku:  
-Always something new to worry about.
+[01:24:41] Michio Kaku:  
+That's right. There's always something new to worry about.
 
 [01:24:44] Art Bell:  
 New discovery. You have to worry about. That's right. All right, doctor, hold on. Professor Michio Kaku is our guest. Lots and lots to talk about as the night wears on and moving through it, we are Coast to Coast AM.
@@ -1697,10 +1703,10 @@ Well, watching the present trends and seeing what's going on around the world wi
 That's right. Every single glacier on the planet Earth is being affected by this.
 
 [02:20:26] Art Bell:  
-So somewhere in the visible future, there is a point where that'll be it. I mean, it's going to be runaway. Day of reckoning.
+So somewhere in the visible future, there is a point where that'll be it. I mean, it's going to be runaway from then on.
 
-[02:20:34] Michio Kaku:  
-Yeah, we're approaching a day of reckoning, a point of no return, past which even the nations of the Earth will not be able to reverse much of the environmental damage. And like I said, it's very, it's a very sad statement to make. But most people vote their pocketbook; they don't vote long term. Most people in the United States are not aware of what's happening, and it is the United States which is producing most of these gases, 25% of these gases are coming from the United States, for example.
+[02:20:33] Michio Kaku:  
+Day of reckoning, yeah, we're approaching a day of reckoning, a point of no return, past which even the nations of the Earth will not be able to reverse much of the environmental damage. And like I said, it's very, it's a very sad statement to make. But most people vote their pocketbook; they don't vote long term. Most people in the United States are not aware of what's happening, and it is the United States which is producing most of these gases, 25% of these gases are coming from the United States, for example.
 
 [02:21:03] Art Bell:  
 Which is why we're not that aware, because we're the perpetrators.

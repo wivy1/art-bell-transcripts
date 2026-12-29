@@ -476,7 +476,7 @@ Right. I would say, hey, let's present the facts. We're going to learn biology. 
 So when young Johnny said, "Doctor Hovind, please, I need, I want to know where did I come from," you would have to say, "We can't discuss that. We can't talk about that here in school. Ask your mom."
 
 [00:39:35] Kent Hovind:  
-Yeah, which schools do on all sorts of other topics, and they should with this one really. If we're going to have public schools, which I think is a very big if, and I would strongly recommend we not have them. But if we're going to have them, then certainly there are certain topics that they simply should not be allowed to be. If they promote evolution, they are promoting a religion. If they promote creation, they're promoting a religion.
+Yeah, which schools do on all sorts of other topics, and they should with this one really. If we're going to have public schools, which I think is a very big if, and I would strongly recommend we not have them at all. But if we're going to have them, then certainly there are certain topics that they simply should not be allowed to be. If they promote evolution, they are promoting a religion. If they promote creation, they're promoting a religion.
 
 [00:39:58] Art Bell:  
 So evolution, in your view, then is a religion itself, and

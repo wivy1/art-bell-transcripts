@@ -446,7 +446,13 @@ So this object, and this was only like I said last week.
 Did you get them to do a drawing?
 
 [00:40:30] Colm A. Kelleher:  
-Yeah, we're still working the case. We just got it, and we're working it. But it's the kind of thing that this object was you know at reasonable altitude, and then it seemed it turned and seemed to notice these two people and came right down for a look, and it went right over them. These two girls. Right. Great. The idea that an object of this size could have escaped detection seems ludicrous.
+Yeah, we're still working the case. We just got it,
+
+[00:40:35] Art Bell:  
+Okay.
+
+[00:40:35] Colm A. Kelleher:  
+and we're working it. But it's the kind of thing that this object was you know at reasonable altitude, and then it seemed it turned and seemed to notice these two people and came right down for a look, and it went right over them. These two girls. Right. Great. The idea that an object of this size could have escaped detection seems ludicrous.
 
 [00:41:02] Art Bell:  
 Seems ludicrous. No, Colm, we're out of time. We need a lot more time. We need to have you on more frequently.

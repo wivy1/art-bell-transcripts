@@ -734,7 +734,13 @@ I had a comment about the video that was on Fox tonight. When you get a chance t
 What were your impressions? Was it really good, undeniable evidence?
 
 [00:55:56] Caller 13 (Bill):  
-I think it was. I mean, I really do. They did a good job of portraying many of the things they were showing. There was one in particular that had caught my attention because earlier in the day I was listening to a program, an earlier program of yours from June when you were talking to Doug Ruby about crop circles.
+I think it was. I mean, I really do. They did a good job of portraying many of the things they were showing. There was one in particular that had caught my attention because earlier in the day I was listening to a program, an earlier program of yours from June when you were talking to Doug Ruby
+
+[00:56:14] Art Bell:  
+Oh, yes.
+
+[00:56:15] Caller 13 (Bill):  
+about crop circles.
 
 [00:56:16] Art Bell:  
 Yes, yes.
@@ -1289,22 +1295,28 @@ Oh, the last thing I'll tell you, I do have I don't have it on tape, but I do ha
 Ah, the only ones that count are the ones they can prove here.
 
 [01:15:56] Caller 22:  
-I didn't call you on the animal line.
+I didn't call you on the animal line. I just meant my-
 
-[01:15:58] Art Bell:  
-I just that's true.
+[01:15:59] Art Bell:  
+No, that's true.
 
 [01:16:00] Caller 22:  
 My dog does say I love Howard Stern.
 
 [01:16:02] Art Bell:  
-Does he? Mm-hmm.
+Does he?
+
+[01:16:03] Caller 22:  
+Mm-hmm.
+
+[01:16:04] Art Bell:  
+Uh-
 
 [01:16:04] Caller 22:  
-My cat says Baba Booey.
+My cat says Baba Booey. Have a nice night, Art.
 
-[01:16:05] Art Bell:  
-Have a nice night, everybody. Yeah. Goodbye. I bet. West of the Rockies, you're on the air. Hello. Hello. Hello. Goodbye. Goodbye. East of the Rockies, you're on the air. Hello.
+[01:16:07] Art Bell:  
+Yeah. Goodbye. I bet. West of the Rockies, you're on the air. Hello. Hello. Hello. Goodbye. Goodbye. East of the Rockies, you're on the air. Hello.
 
 [01:16:21] Caller 23 (Tim):  
 Yeah. Hi. This is Tim from Omaha, Nebraska.
@@ -1826,7 +1838,7 @@ Can I cover one other question with you, Jim?
 Yes.
 
 [01:42:35] Art Bell:  
-Barry Young, who's a talk show host there in Phoenix,
+Barry Young, who's a talk show host there in Phoenix during the day,
 
 [01:42:38] Jim Dilettoso:  
 Never met him, but I've heard he talks about me.
@@ -1985,7 +1997,19 @@ They looked vaguely familiar, and they were comfortable enough without being agg
 Okay.
 
 [01:53:55] Jim Dilettoso:  
-I can tell people that know how to not trip over the wires. Lighthearted but very precise, and I dealt with it like someone telling me that you know the Moody Blues are getting back together again, and I need to pay attention for the show. In any case, I said okay. What is it about? And he said it would be to my advantage to listen.
+I can tell people that know how to not trip over the wires.
+
+[01:53:59] Art Bell:  
+Mm-hmm.
+
+[01:54:00] Jim Dilettoso:  
+So, uh, it was lighthearted but very precise.
+
+[01:54:06] Art Bell:  
+Mm-hmm.
+
+[01:54:07] Jim Dilettoso:  
+And I dealt with it like someone telling me that you know the Moody Blues are getting back together again, and I need to pay attention for the show. In any case, I said okay. What is it about? And he said it would be to my advantage to listen.
 
 [01:54:26] Art Bell:  
 All right.

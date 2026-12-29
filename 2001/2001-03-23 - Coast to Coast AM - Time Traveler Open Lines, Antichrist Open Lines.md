@@ -3469,16 +3469,16 @@ Oh yes, that's beautiful.
 What? Beautiful?
 
 [02:32:24] Caller 25:  
-Yes, that is just.
+Yes, that is just-
 
 [02:32:25] Art Bell:  
-You think-
+You think of it as-
 
 [02:32:26] Caller 25:  
-Of it as a picture of what is about to become.
+A beautiful picture of what is about to become. It is.
 
 [02:32:33] Art Bell:  
-It is. It was a glimpse into our future.
+It was a glimpse into our future.
 
 [02:32:36] Caller 25:  
 Yes, it was. Yes, it was.
@@ -3849,8 +3849,20 @@ Yes.
 [02:41:04] Caller 28 (Esther):  
 And I told myself, how can somebody have some form of it? It's like some kind of being dead. I've seen pictures of people with mad cow disease. They look like people from the last stages of AIDS. I thought, how is it possible to have some kind of it?
 
+[02:41:17] Art Bell:  
+Oh, yeah.
+
+[02:41:20] Caller 28 (Esther):  
+And then I-
+
 [02:41:20] Art Bell:  
-It's very fast. It's very deadly. It's just and you're gone. I mean, it's fast.
+It's very fast. It's very deadly.
+
+[02:41:23] Caller 28 (Esther):  
+Mm-hmm.
+
+[02:41:23] Art Bell:  
+It's just- and you're gone. I mean, it's fast.
 
 [02:41:26] Caller 28 (Esther):  
 Yeah. So I thought to myself, how is it possible? Then I thought to myself, why can't you find a solution for this? And this may sound crazy. It may not be true, but I've heard of this product all over the place. You advertised it even once, and I don't know if I can give the full name of it, but it's the detox formula. And maybe if people started taking that, it would detoxify their bodies. It's worth a try.

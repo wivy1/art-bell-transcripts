@@ -353,7 +353,13 @@ Yeah, Art.
 Hello.
 
 [00:32:19] Caller 2:  
-Yes. Yeah, I was thinking we ought to have a call-in line for meteorologists that are fed up with lying about this high clouds, partially cloudy sky today. When obviously these aren't high clouds, and they were just unbelievable today up in the northern California, just all day long, day in day out, from the early morning and then on to the late night, and they're still at nighttime. They're up there right now, coming up across the sky, covering the sky.
+Yes. Yeah, I was thinking we ought to have a call-in line for meteorologists that are fed up with lying about this high clouds, partially cloudy sky today. When obviously these aren't high clouds, and they were just unbelievable today up in the northern California, just all day long, day in day out,
+
+[00:32:43] Art Bell:  
+Uh-huh.
+
+[00:32:43] Caller 2:  
+from the early morning and then on to the late night, and they're still at nighttime. They're up there right now, coming up across the sky, covering the sky.
 
 [00:32:54] Art Bell:  
 What's your guess? What do you think they're doing?
@@ -929,7 +935,13 @@ Do you think there's a chance he would come on?
 He would not talk to me. He handed the phone to his wife, and his wife said, "Mr. Hovind, this was thirty, forty years ago, and he became a drug addict and alcoholic after this happened. And right now, he's a recovering drug addict. He does not want to talk about it." But I was speaking at a church in Fort Walton, Florida, and a lady came to me and she said, "Mr. Hovind, my son was one of the kids who was eaten by this creature." She said, "This story you are telling is exactly correct."
 
 [01:05:26] Art Bell:  
-First time callers, area code seven. No, I don't want you to give out her name on the air. I'm going to exorcise that he gave her name. I will get together with you privately, and I will inquire about her and the survivor of this. God, this thing really does look like. Yeah, it's definitely dinosaur size. No question about that.
+First time callers, area code seven. No, I don't want you to give out her name on the air. I'm going to exorcise that he gave her name. I will get together with you privately,
+
+[01:05:41] Kent Hovind:  
+Okay.
+
+[01:05:41] Art Bell:  
+and I will inquire about her and the survivor of this. God, this thing really does look like. Yeah, it's definitely dinosaur size. No question about that.
 
 [01:05:55] Kent Hovind:  
 Well, see, here's the problem. There's a basic world view. People, some people have decided the Earth is billions of years old and dinosaurs lived millions of years ago, and the whole concept of some still being alive just is foreign to their brain.
@@ -1016,7 +1028,13 @@ That was the Miller-Urey experiment.
 Right.
 
 [01:08:47] Kent Hovind:  
-What happened with the Miller-Urey experiment? What he made was 98% poisonous to life, and 2% amino acids. And amino acids are a far cry from life. It's like a letter of the alphabet would be to Webster's dictionary, you know. An amino acid is a building block that is necessary for life, right? Just like letters are necessary to build a dictionary.
+What happened with the Miller-Urey experiment? What he made was 98% poisonous to life, and 2% amino acids.
+
+[01:08:55] Art Bell:  
+Hmm.
+
+[01:08:56] Kent Hovind:  
+And amino acids are a far cry from life. It's like a letter of the alphabet would be to Webster's dictionary, you know. An amino acid is a building block that is necessary for life, right? Just like letters are necessary to build a dictionary.
 
 [01:09:09] Art Bell:  
 You bet.

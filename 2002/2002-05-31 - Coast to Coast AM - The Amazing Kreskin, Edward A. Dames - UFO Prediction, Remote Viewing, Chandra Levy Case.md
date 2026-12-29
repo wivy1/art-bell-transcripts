@@ -2105,13 +2105,13 @@ Yeah.
 Yeah. You too. Sounds like a great future. I would think that Americans would make truly lousy slaves.
 
 [02:25:34] Edward A. Dames:  
-All right. Before we leave tonight, I did want to point something out. I hope that picture on your website in your gallery is a hoax. I hope to God it is because it is one
+Art, before we leave tonight, I did want to point something out. I hope that picture on your website in your gallery is a hoax. I hope to God it is because it is one of-
 
 [02:25:43] Art Bell:  
-Of. Which picture?
+What, which picture?
 
 [02:25:44] Edward A. Dames:  
-The half. I think that Amani Ibrahim sent you.
+That half thing that Amani Ibrahim sent you.
 
 [02:25:49] Art Bell:  
 Oh. Oh, the half human, half alligator.

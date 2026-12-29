@@ -1688,7 +1688,7 @@ Yeah. Are you a religious person?
 I am. I was raised Catholic. I still believe you know in you know Catholic religion, but I'm not overly demonstrative in the Catholic faith, although I believe in it. But you know I know I'm a good person, and I you know I believe what I believe.
 
 [02:14:12] Art Bell:  
-Yeah. And what do you believe about why you know? You said it. I mean, a lot of them were doing everything absolutely right, and they died, and so few lived. But and you lived. You're one of those. One of those 14 people that lived. And I, you question your own faith. You ask yourself, you know, why God would let it happen this way, or is that answered in your faith?
+Yeah. And what do you believe about why you know? You said it. I mean, a lot of them were doing everything absolutely right, and they died, and so few lived. But and you lived. You're one of those. One of those 14 people that lived. And I... Do you question your own faith? Do you ask yourself, you know, why God would have let it happen this way, or is that answered in your faith?
 
 [02:14:42] Richard Picciotto:  
 It's kind of answered in my faith. It has to be. You know. You know. I mean, if it was up to me, you know, if I made the rules, you know, I wouldn't have innocent people die. But you know, that's free will. That's part of how you know how the human race works, and it's not always nice. We have to realize that there are people who want to destroy our way of life, and we have to defend it.

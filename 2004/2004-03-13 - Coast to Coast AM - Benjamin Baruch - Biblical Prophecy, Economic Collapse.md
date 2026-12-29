@@ -715,7 +715,13 @@ It's written just exactly like that.
 Well, to be more precise, in late ’96, I knew we were ultimately going to face a major bear market because that's how Wall Street works, and I did begin to pray, seeking to hear from God on when to sell the stocks. But what I began to pray, and I actually did this every morning about 5:00 a.m. when I would get to work, I began to pray, "Lord, show me the end of this matter."
 
 [00:53:43] Art Bell:  
-Why, if I can be so bold, why would you imagine that God would respond to a prayer drifting up His way about whether or not to sell a stock? Now, I'm not saying that such prayer might not be okay, but you know. On the other hand, there might be others that you'd think might surge ahead of it. You know, like somebody's dying wife or something, and
+Why, if I can be so bold, why would you imagine that God would respond to a prayer drifting up His way about whether or not to sell a stock? Now, I'm not saying that such prayer
+
+[00:53:59] Benjamin Baruch:  
+A fair question.
+
+[00:54:00] Art Bell:  
+Might not be okay, but you know. On the other hand, there might be others that you'd think might surge ahead of it. You know, like somebody's dying wife or something, and
 
 [00:54:13] Benjamin Baruch:  
 Well, I think God's capable of addressing all of the different issues.
@@ -1380,10 +1386,16 @@ Well, it's simple.
 But wait, Benjamin. According to every Christian I've ever talked to, Christianity is the only true religion. Period, and the others are not true. They have to be false, according to strict doctrine, right?
 
 [01:31:55] Benjamin Baruch:  
-I would agree with that. Yes,
+I would agree with that. Yes.
 
 [01:31:57] Art Bell:  
-You would. Absolutely. Then then
+You would?
+
+[01:31:58] Benjamin Baruch:  
+Absolutely.
+
+[01:31:58] Art Bell:  
+Then then
 
 [01:31:59] Benjamin Baruch:  
 There's only one way.
@@ -1644,13 +1656,13 @@ Yeah. Yeah. Okay. Well, as I mentioned, I went back to my committee and I said, 
 Really.
 
 [01:42:22] Benjamin Baruch:  
-And I thought, "Well, that's a good idea. Okay, fine. Let's pray about it."
+And I thought, "Well, that's a good idea. Okay, fine. Let's pray about it." And-
 
 [01:42:28] Art Bell:  
-And the message again, being folks, if you just tuned in, God was
+The message again being, folks, if you just tuned in, that-
 
 [01:42:31] Benjamin Baruch:  
-About to judge the church in America.
+God was about to judge the church in America.
 
 [01:42:35] Art Bell:  
 And you told them they should just go ahead and sell because it's basically

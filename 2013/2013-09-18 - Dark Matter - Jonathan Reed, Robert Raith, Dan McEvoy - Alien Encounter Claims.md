@@ -163,13 +163,13 @@ God, my memory is awful-and you know, I don't remember this from the first story
 No, no, it was solid. It was solid, but the darkness of the area, and it and at the moment I saw it, it was shaking. It was vibrating like a paint shaker, so you could not really accurately see the outline, the exact outline.
 
 [00:24:54] Art Bell:  
-Now that that I remember, shaking like a paint shaker, kind of vibrating,
+Now that that I remember, shaking like a paint shaker, kind of...
 
-[00:24:59] Jonathan Reed:  
-So that-
+[00:24:58] Jonathan Reed:  
+Vibrating, so that the outer-
 
 [00:25:00] Art Bell:  
-Very quickly,
+Very, very quickly?
 
 [00:25:01] Jonathan Reed:  
 Yeah, extremely quickly, so that all I could barely see was the outline. But my dog, it appeared to me at first that my dog had this thing by the arm, and I yelled, "Susie, let go!" And then I realized, and this is what everyone needs to try to remember: from the second that I first stepped down to see this scene, it was approximately 10 seconds.
@@ -1252,7 +1252,13 @@ Well, I later found out that is exactly what happened. Somebody had basically wa
 Okay, so your phone now is so totally tapped.
 
 [01:46:41] Jonathan Reed:  
-Right, right. Simple as that. We're even talking cryptically when we're on the phone. We're not even saying anything specific. But anyway, I was angry. I was angry that he didn't come. You know, here's a friend that I needed, and he didn't come. So I decided, okay, I'm going to go back out to the garage. I had taken out a table and a big light to let this guy examine Freddie. You know, which we took to calling this alien Freddie because Gary said it reminded him of one of his old bosses.
+Right, right.
+
+[01:46:42] Art Bell:  
+Simple as that.
+
+[01:46:42] Jonathan Reed:  
+So we're, we're even talking cryptically when we're on the phone. We're not even saying anything specific. But anyway, I was angry. I was angry that he didn't come. You know, here's a friend that I needed, and he didn't come. So I decided, okay, I'm going to go back out to the garage. I had taken out a table and a big light to let this guy examine Freddie. You know, which we took to calling this alien Freddie because Gary said it reminded him of one of his old bosses.
 
 [01:47:15] Art Bell:  
 So Gary named. I don't mean to laugh.

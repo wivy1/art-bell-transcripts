@@ -298,13 +298,25 @@ Yeah. All right, Art. Oh, I got a real quick space joke for you. If you want to 
 A space joke?
 
 [00:33:43] Caller 5 (Mark):  
-Yeah, space joke. Yes. This was-
+Yeah, space joke. Yes.
+
+[00:33:45] Art Bell:  
+Mm.
+
+[00:33:45] Caller 5 (Mark):  
+This was-
 
 [00:33:46] Art Bell:  
 A clean space joke?
 
 [00:33:48] Caller 5 (Mark):  
-Yes, this was one of those late night characters. You know, you're aware of. This was a couple years ago. I think they had predicted that the psychic prediction that the Pope and the former Senator John Glenn, you know, would be shot into space together. The mission would be a failure, but they would both come back to Earth with a full head of hair. They regrow their hair somehow. Yeah. Anyway, yeah, yeah. The comment I wanted to make about climate change was that what we need to keep in mind with climate change is that I think we may be staving off. I'm not an expert in this area. I took marine geology and I was studying oceanography at Texas A&M. But I had took environmental chemistry, which was a very interesting course. That was my graduate level, though. But anyway, the gist of it is that we were that the natural forcings were putting more greenhouse gases into the atmosphere far more than man was. That's what I was taught at that time. But that's been rescinded completely now. An article I read in Scientific American magazine by James Hansen, you know, a researcher at NASA's Goddard Space Science Institute, they're talking that they're saying the anthropogenic forcings, you know, man-made forcings, far exceed the natural forcings, and particularly, of course, CO2, and I mean the methane that's thrown in there. CFCs certainly, CFCs.
+Yes, this was one of those late night characters. You know, you're aware of. This was a couple years ago. I think they had predicted that the psychic prediction that the Pope and the former Senator John Glenn, you know, would be shot into space together. The mission would be a failure, but they would both come back to Earth with a full head of hair. They regrow their hair.
+
+[00:34:12] Art Bell:  
+Yeah.
+
+[00:34:12] Caller 5 (Mark):  
+Somehow. Yeah. Anyway, yeah, yeah. The comment I wanted to make about climate change was that what we need to keep in mind with climate change is that I think we may be staving off. I'm not an expert in this area. I took marine geology and I was studying oceanography at Texas A&M. But I had took environmental chemistry, which was a very interesting course. That was my graduate level, though. But anyway, the gist of it is that we were that the natural forcings were putting more greenhouse gases into the atmosphere far more than man was. That's what I was taught at that time. But that's been rescinded completely now. An article I read in Scientific American magazine by James Hansen, you know, a researcher at NASA's Goddard Space Science Institute, they're talking that they're saying the anthropogenic forcings, you know, man-made forcings, far exceed the natural forcings, and particularly, of course, CO2, and I mean the methane that's thrown in there. CFCs certainly, CFCs.
 
 [00:35:27] Art Bell:  
 Yes, and it's probably going to lead to a massive and very swift climate change. That's what I think. That's what both Whitley Strieber, and myself think. One day, perhaps far into the distant future, when the sun is not as bright, but rather a yellow smudge in the sky, maybe that far into the future, they'll dig into the ice somewhere, and they'll find a nearly perfectly preserved twentieth or twenty-first century human being with something in their mouth, something undigested, and then perhaps they'll bring in an ancient language expert, and after months of careful examination and translation, they'll determine it says something like Quarter Pounder with Cheese. East of the Rockies, you're on the air. Hello.

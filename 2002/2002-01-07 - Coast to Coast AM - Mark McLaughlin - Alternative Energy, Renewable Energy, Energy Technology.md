@@ -2564,7 +2564,13 @@ Listening to KNYE.
 KNYE. All right. Now proceed.
 
 [02:27:18] Caller 21 (Brian):  
-Okay. My main gripe is with jet aircraft. I work in Las Vegas. I drive a taxi. And we depend on airplanes. And I would say that the aircraft landing at McCarran International Airport far outweigh the exhaust produced by vehicles, by particularly cars.
+Okay. My main gripe is with jet aircraft. I work in Las Vegas. I drive a taxi.
+
+[02:27:28] Art Bell:  
+Mm-hmm.
+
+[02:27:29] Caller 21 (Brian):  
+And we depend on airplanes. And I would say that the aircraft landing at McCarran International Airport far outweigh the exhaust produced by vehicles, by particularly cars.
 
 [02:27:45] Art Bell:  
 Well, I mean it's a good point. Airplanes really do use a lot of that jet fuel. Yeah, they do, and they're lined up all day and all night long. They're landing at

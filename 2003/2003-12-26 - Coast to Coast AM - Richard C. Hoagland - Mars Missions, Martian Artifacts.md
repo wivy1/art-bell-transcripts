@@ -2336,7 +2336,13 @@ Well, what does it say in the Bible about the Nephilim? It says they saw that th
 Exactly.
 
 [02:18:03] Richard C. Hoagland:  
-Now the only way that you can have a family is if you're genetically related. Art, right? Which means the Nephilim are somehow a part of the human species.
+Now the only way that you can have a family is if you're genetically related, Art.
+
+[02:18:10] Art Bell:  
+Right.
+
+[02:18:11] Richard C. Hoagland:  
+Which means the Nephilim are somehow a part of the human species.
 
 [02:18:16] Art Bell:  
 Yes.
@@ -2462,7 +2468,13 @@ Well, remember, our thesis is that some people know more than the rest of us. Th
 Yes,
 
 [02:24:34] Richard C. Hoagland:  
-That he knew something, and that he made those maps so that someday that knowledge would come full circle.
+That he knew something,
+
+[02:24:35] Caller 4:  
+Right.
+
+[02:24:35] Richard C. Hoagland:  
+and that he made those maps so that someday that knowledge would come full circle.
 
 [02:24:41] Art Bell:  
 Well, the lady's right. I mean, if they were to discover that Mars was Eden, the Garden of Eden, for example. It would validate a great deal.

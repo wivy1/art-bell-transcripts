@@ -428,7 +428,7 @@ I do actually. It seems like I mean more so this year than last year, but I've f
 Oh, they say that.
 
 [00:29:52] Ellen Muth:  
-If my father's with me, he'll always be like, "It is her. Don't you wonder, Dad?" And if I'm by myself or with a friend, I say, "Oh, really?"
+If my father's with me, he'll always be like, "It is her. Don't you want her autograph?" And if I'm by myself or with a friend, I say, "Oh, really?"
 
 [00:30:02] Hank Cohen:  
 Do any of them ask you if you could really reap them?
@@ -707,7 +707,13 @@ Well, again, you know, I see her as, as I said, a sort of pouty, reluctantly reb
 Yeah, well, she was, you know, pouty and had trouble with authority before she died. You know, look at her family dynamics. She didn't get along with her mother or her father, and she never wanted to be told what to do. And I guess that's one thing I can relate to.
 
 [00:38:53] Art Bell:  
-That's what I thought. You talk about it in the third person because, of course, it's a character, but there really has to be a lot of that in your life, you, or can you be such a good actress that you could be something totally different? I it doesn't seem like it to me.
+That's what I thought. You talk about it in the third person because, of course, it's a character, but there really has to be a lot of that in your life, you-
+
+[00:39:00] Ellen Muth:  
+Well-
+
+[00:39:00] Art Bell:  
+Or can you be such a good actress that you could be something totally different? I it doesn't seem like it to me.
 
 [00:39:08] Ellen Muth:  
 No, absolutely you can. I mean, as long as you're aware of your surroundings and you can make sense of things that other people are going through, I think that's one of the unique talents that an actor can have. You know, being able to analyze and see how other people live, and that's why I'm really fortunate that I didn't grow up in Hollywood or in New York with people in my family who are in the business. You know, because nobody in my family is in the business, so I grew up you know in a normal high school, not a performing arts. It was just a local high school.
@@ -1369,10 +1375,10 @@ You have thoughts in your head.
 But I mean, it's not it's actually my own thoughts. I can program it.
 
 [01:22:30] Art Bell:  
-Well, we're all allowed to have our own thoughts, sir. If you didn't have thoughts, who would you be? Right,
+Well, we're all allowed to have our own thoughts, sir. If you didn't have thoughts, who would you be?
 
-[01:22:35] Caller 5:  
-Right. I understand that, but I mean, it's audible.
+[01:22:37] Caller 5:  
+Right. Right. I understand that, but I mean, it's audible.
 
 [01:22:39] Art Bell:  
 You mean out loud?

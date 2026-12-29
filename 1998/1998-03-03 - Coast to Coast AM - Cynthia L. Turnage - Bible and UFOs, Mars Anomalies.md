@@ -95,7 +95,13 @@ I remember. But I never had to resort to lizards. Cynthia.
 Well, they're not resorting to lizards; they're resorting to humans.
 
 [00:03:47] Art Bell:  
-Well, I know, but step up, you know. Yeah, but in the case of Pamela, when you interview Pamela and you really drag the truth from her, she preferred lizards.
+Well, I know, but in the-
+
+[00:03:48] Cynthia L. Turnage:  
+Step up, you know.
+
+[00:03:50] Art Bell:  
+Yeah, but in the case of Pamela, when you interview Pamela and you really drag the truth from her, she preferred lizards.
 
 [00:03:58] Cynthia L. Turnage:  
 Well, this girl, this truck stop waitress, she also preferred this guy, and when he got killed, she just went totally crazy. She loved him.
@@ -1058,19 +1064,13 @@ It's a series of mathematically coded transmissions. We've already talked about 
 Right.
 
 [00:55:49] Cynthia L. Turnage:  
-And we know that Abraham had this covenant with God, and then it's extended through Jesus Christ to the Gentiles of Earth. That's what the New Testament means. We also know that in the Book of Revelation there was a special book that was sealed with seven seals, and the Mesopotamian deities sealed contracts with seven seals. And when that first seal was broken in Revelation, it signified the opening or the execution of this legal agreement. And if you know anything about Michael Drosnin's book, The Bible Code, that's that mathematics.
+And we know that Abraham had this covenant with God, and then it's extended through Jesus Christ to the Gentiles of Earth. That's what the New Testament means. We also know that in the Book of Revelation there was a special book that was sealed with seven seals, and the Mesopotamian deities sealed contracts with seven seals. And when that first seal was broken in Revelation, it signified the opening or the execution of this legal agreement. And if you know anything about Michael Drosnin's book, The Bible Code, that's that mathematics computer code?
 
 [00:56:22] Art Bell:  
-Oh, I do.
-
-[00:56:23] Cynthia L. Turnage:  
-Yeah, I do.
-
-[00:56:24] Art Bell:  
-Yes. Okay.
+Oh, I do. Yeah, I do. Yes. Uh-huh.
 
 [00:56:24] Cynthia L. Turnage:  
-Well, that computer code is what I'm talking about as far as those mathematically coded parts of the transmissions. Once that was opened, that signified the beginning of the end times, and it also signified that one of the seven seals was broken. In other words, the legal contract was being executed, and that this is phase one of the legal contract. This is like Jesus Christ is not back yet from Nibiru. He went back to prepare a place for us to get reinforcements to come back to put down the serpent faction, and in his interim, while he's gone, this Bible Code was given to us to save us. If you interviewed Michael Drosnin, he probably pointed that out.
+Okay. Well, that computer code is what I'm talking about as far as those mathematically coded parts of the transmissions. Once that was opened, that signified the beginning of the end times, and it also signified that one of the seven seals was broken. In other words, the legal contract was being executed, and that this is phase one of the legal contract. This is like Jesus Christ is not back yet from Nibiru. He went back to prepare a place for us to get reinforcements to come back to put down the serpent faction, and in his interim, while he's gone, this Bible Code was given to us to save us. If you interviewed Michael Drosnin, he probably pointed that out.
 
 [00:57:08] Art Bell:  
 I have not yet. I would love to interview him, though.
@@ -2723,10 +2723,16 @@ Oh, you're full of it. You're full of it. That's all.
 That's fine.
 
 [02:12:38] Art Bell:  
-All right. Well, that was polite. Wildcard line. You're on the air with Cynthia Turnage. Hi. Hi. Turn your radio off, please.
+All right. Well, that was polite. Wildcard line. You're on the air with Cynthia Turnage. Hi.
+
+[02:12:43] Caller 29:  
+Hi.
+
+[02:12:44] Art Bell:  
+Turn your radio off, please.
 
 [02:12:45] Caller 29:  
-Oh, okay. It's Art Bell.
+Oh, okay. It's Art Bell?
 
 [02:12:47] Art Bell:  
 Yep.

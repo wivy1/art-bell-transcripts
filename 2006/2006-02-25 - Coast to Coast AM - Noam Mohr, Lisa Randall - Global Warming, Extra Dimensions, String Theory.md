@@ -1970,10 +1970,10 @@ Okay. First-time caller line. You're on the air with Doctor Randall. Hi.
 Hello.
 
 [02:23:56] Art Bell:  
-Hello. Yes, sir.
+Hello.
 
-[02:23:58] Caller 12:  
-I was just having a question for the doctor there.
+[02:23:57] Caller 12:  
+Yes, sir. I was just having a question for the doctor there.
 
 [02:24:00] Art Bell:  
 Go ahead.

@@ -1799,13 +1799,13 @@ Yeah.
 Okay. Because of the economy, the way that it's going, and once they cease to exist, the stock market will go up.
 
 [01:43:16] Art Bell:  
-Well, the money the car companies have received is generally thought to be good until about March,
+Well, the money the car companies have received is generally thought to be good until about March, and-
 
-[01:43:24] Caller 32:  
-And. Oh, I didn't know that.
+[01:43:25] Caller 32:  
+Oh, I didn't know that. Okay.
 
 [01:43:26] Art Bell:  
-Okay. Yeah, and then after that, they're either going to get more money because they're showing they can be viable, or with that money that they get in March or in that area around March, they would have to show, you know, to show viability they might have to show the end of you know union contracts for example.
+Yeah, and then, and then after that, they're either going to get more money because they're showing they can be viable, or with that money that they get in March or in that area around March, they would have to show, you know, to show viability they might have to show the end of you know union contracts for example.
 
 [01:43:46] Caller 32:  
 Right. Well, I did hear the thing on the news where they were talking about building electric cars. I just can't see how they can build an electric car because your electric bill will be twice as much as your gas bill to put gas in the car. I just don't see any logic behind it. But anyhow.

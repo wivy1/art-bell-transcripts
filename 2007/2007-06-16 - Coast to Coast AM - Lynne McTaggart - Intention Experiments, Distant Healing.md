@@ -1605,7 +1605,13 @@ No, that is a worldwide effort to send peace, and it's just something I really e
 Well, I'm a little concerned that it's so broad. You know, it's just so broad that it's going to be so difficult to measure.
 
 [02:26:16] Lynne McTaggart:  
-That's, I mean, that's my own concern as well, Art, in the sense that we could measure some general things about whether there's a change in the ambient field using REG machines, you know, in their measurements with the Global Consciousness Project. One of the things we try to do with our intention experiments is make them highly specific. This is why we're trying to do things like, you know, create one variable in like a little ecosphere or with a leaf or whatever, and measure that change because then we get a lot of information about whether or not and how intention works.
+That's, I mean, that's my own concern as well, Art, in the sense that we could measure some general things about whether there's a change in the ambient field using REG machines, you know, in their measurements with the Global Consciousness Project. One of the things we try to do with our intention experiments is make them highly specific.
+
+[02:26:36] Art Bell:  
+Exactly.
+
+[02:26:36] Lynne McTaggart:  
+This is why we're trying to do things like, you know, create one variable in like a little ecosphere or with a leaf or whatever, and measure that change because then we get a lot of information about whether or not and how intention works.
 
 [02:26:51] Art Bell:  
 Well, I'm definitely up for that experiment. So see if you can arrange it, and away we'll go, Sean in Hawaii. You're on with Lynne McTaggart.

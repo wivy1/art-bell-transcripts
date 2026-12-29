@@ -176,13 +176,25 @@ Yeah, no chips here either.
 No chips there either. You would starve to death.
 
 [00:32:47] Caller 4:  
-I pretty much so.
+I- pretty much so.
 
 [00:32:48] Art Bell:  
-Good evening. Good evening.
+All right.
+
+[00:32:48] Caller 4:  
+Good evening.
+
+[00:32:49] Art Bell:  
+Good evening.
 
 [00:32:50] Caller 4:  
-I just wanted to bring up one thing about the pole shift that there that's been going on here. Yes. You know, Edgar Cayce brought that up a long time ago, and he also said that there would be, along with the pole shift, that there would be a change in consciousness, kind of at the same time.
+I just wanted to bring up one thing about the pole shift that there that's been going on here.
+
+[00:32:56] Art Bell:  
+Yes.
+
+[00:32:57] Caller 4:  
+You know, Edgar Cayce brought that up a long time ago, and he also said that there would be, along with the pole shift, that there would be a change in consciousness, kind of at the same time.
 
 [00:33:10] Art Bell:  
 I can believe that.

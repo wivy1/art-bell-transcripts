@@ -685,13 +685,13 @@ Huh? Okay.
 Migratory fowl. That's mainly how we can account for deposition of different species in lakes and propagation of different fish species, etc., through the migratory fowl, the droppings.
 
 [00:57:23] Art Bell:  
-So, it's
+So, it's their way -
 
 [00:57:24] Joseph A. Resnick:  
 So it figures if they drop fish eggs, they can drop spores.
 
-[00:57:30] Art Bell:  
-So
+[00:57:29] Art Bell:  
+Hmm. So it's -
 
 [00:57:30] Joseph A. Resnick:  
 That's a possibility.
@@ -2044,7 +2044,7 @@ And you had mentioned something about the red skies, Guy. Let's go into that are
 Well, I mentioned a story I had about the Columbia crew prior to their burning up in the atmosphere, having actually captured on video one particular frame of a portion, a big portion of our sky lighting up red, not associated with a sprite or an elf or anything like that. This was some new phenomena of the atmosphere just turning red. Hello.
 
 [02:09:05] Guy Cramer:  
-I think your -
+Yes, I think your guest -
 
 [02:09:06] Joseph A. Resnick:  
 Guy, I think you need to -

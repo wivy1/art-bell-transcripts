@@ -140,7 +140,13 @@ Oh well, all right. Listen, something really big has happened on Mars. Yes. We h
 Well, actually, above Mars.
 
 [00:14:02] Art Bell:  
-Above Mars. Right. Although I hate to even suggest it, but after all, Richard, there's been a lot of bad luck with Mars probes over the years, and so it would appear as though what has happened, and when did it happen?
+Above Mars. Right. Although I hate to even suggest it, but after all, Richard, there's been a lot of bad luck with Mars probes over the years,
+
+[00:14:12] Richard C. Hoagland:  
+Tell me about it.
+
+[00:14:13] Art Bell:  
+and so it would appear as though what has happened, and when did it happen?
 
 [00:14:19] Richard C. Hoagland:  
 Well, remember the old cliche: third time's a charm.
@@ -1579,7 +1585,19 @@ I act like a madman.
 Huh.
 
 [02:14:21] Howard Bloom:  
-They absolutely cannot interpret what is going on. All they know is this madman is coming at them with a frenzy that they cannot believe, and they have no way of interpreting it. And they have no automatic response. Now, our military is a group that's been trained in automatic responses. Absolutely. And what Bin Laden has done is he's bypassed our automatic responses. Now the question is, do we have some brains in the Bush cabinet and the Bush think tank who can think crazy, who can think maniacal?
+They absolutely cannot interpret what is going on. All they know is this madman is coming at them with a frenzy that they cannot believe, and they have no way of interpreting it.
+
+[02:14:32] Art Bell:  
+Uh-huh.
+
+[02:14:32] Howard Bloom:  
+And they have no automatic response. Now, our military is a group that's been trained in automatic responses.
+
+[02:14:40] Art Bell:  
+That's true.
+
+[02:14:40] Howard Bloom:  
+And what Bin Laden has done is he's bypassed our automatic responses. Now the question is, do we have some brains in the Bush cabinet and the Bush think tank who can think crazy, who can think maniacal?
 
 [02:14:53] Art Bell:  
 Oh, I think we have those people.

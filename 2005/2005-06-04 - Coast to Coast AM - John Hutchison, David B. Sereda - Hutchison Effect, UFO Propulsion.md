@@ -275,7 +275,19 @@ Hi, where are you?
 Miami, Florida.
 
 [00:32:13] Art Bell:  
-Miami. All right. And your first name?
+Miami. All right.
+
+[00:32:14] Caller 8 (Brian):  
+Yeah.
+
+[00:32:15] Art Bell:  
+And your-
+
+[00:32:15] Caller 8 (Brian):  
+Hi.
+
+[00:32:16] Art Bell:  
+Your first name?
 
 [00:32:17] Caller 8 (Brian):  
 Oh, Brian.
@@ -560,7 +572,13 @@ And it's a good paper. It's a well-written presentation.
 All right, John. In your opinion, does his theory conform, do you believe, to what it is you've observed in the effect?
 
 [00:52:14] John Hutchison:  
-Yes, it really closely follows it. I found it actually a very interesting paper, and I was reflecting when I was reading it. I was reflecting the aerospace firm's ideas of putting around toroidal shape around the lab. They had ideas that they could focus the energy, and like I'm very visual when it comes to this kind of thing. And well, reading the documentation, I was reflecting back. I always seem to do that to different times in history. Where McDonnell Douglas Aerospace had ideas of getting major funding and putting the lab into a environment with a large toroid around it.
+Yes, it really closely follows it. I found it actually a very interesting paper, and I was reflecting when I was reading it. I was reflecting the aerospace firm's ideas of putting around toroidal shape around the lab. They had ideas that they could focus the energy, and like I'm very visual when it comes to this kind of thing.
+
+[00:52:37] Art Bell:  
+Mm-hmm.
+
+[00:52:38] John Hutchison:  
+And well, reading the documentation, I was reflecting back. I always seem to do that to different times in history. Where McDonnell Douglas Aerospace had ideas of getting major funding and putting the lab into a environment with a large toroid around it.
 
 [00:52:55] Art Bell:  
 With a large toroid, doing what? What do you think?
@@ -1133,7 +1151,13 @@ What do you mean they don't exist?
 They just-you cannot contact them. They deny they were ever here, and I'm trying to go through the Freedom of Information Act to the Canadian government.
 
 [01:32:31] Art Bell:  
-These would be people who observed your experiments. Suddenly, well, no, we weren't-
+These would be people who observed your experiments.
+
+[01:32:34] John Hutchison:  
+Yeah.
+
+[01:32:35] Art Bell:  
+Suddenly, well, no, we weren't-
 
 [01:32:37] John Hutchison:  
 Vanished,
@@ -1624,11 +1648,11 @@ Really. I mean, it's when it gets into the mathematics. Don't forget that I'm ve
 [02:13:04] Art Bell:  
 Why it's happening?
 
-[02:13:05] John Hutchison:  
-Yeah.
+[02:13:04] John Hutchison:  
+I can visualize the atomics.
 
 [02:13:05] Art Bell:  
-I understand, John. You're a - I don't know, you're a tinkerer, an experimenter, a man hands-on, real machine kind of guy, and not a theoretical physicist. David, do you agree with this?
+Yeah, I understand, John. You're a - I don't know, you're a tinkerer, an experimenter, a man hands-on, real machine kind of guy, and not a theoretical physicist. David, do you agree with this?
 
 [02:13:22] David B. Sereda:  
 Yeah, the way I look at John is he's like an intuitive genius. I mean, he intuited this stuff, and that's why you know I've worked for major physicists my whole life and been a fly on the wall and have read everything under this - everything I can get my hands on, and I believe Dirac's equation in the sea of negative energy is probably the most profound quantum physics paper of our time.

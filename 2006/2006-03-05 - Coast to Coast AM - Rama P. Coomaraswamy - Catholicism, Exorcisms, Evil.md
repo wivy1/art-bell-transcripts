@@ -458,7 +458,19 @@ I haven't spoken with you for about a year now, but oh, by the way, I live with 
 I wouldn't have done this, sir, except I don't know. I'm just a soft touch.
 
 [00:31:10] Caller 8 (Jeff):  
-Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with you a rather extraordinary, mysterious murder that took place either two weeks ago tonight or tomorrow morning in Mexico, in the Yucatan Peninsula. There was a couple who had gone down to a resort from a small town north of Toronto for to celebrate their daughter's upcoming wedding, which was going to be taking place on the 22nd of February, and on the Monday morning they were everybody had congregated for breakfast. The parents weren't there. The staff went up and found the two people had had their throats slit. Wow. Yes. Why are you? Well, it has now turned into a rather international incident.
+Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with you a rather extraordinary, mysterious murder that took place either two weeks ago tonight or tomorrow morning in Mexico, in the Yucatan Peninsula. There was a couple who had gone down to a resort from a small town north of Toronto for to celebrate their daughter's upcoming wedding, which was going to be taking place on the 22nd of February, and on the Monday morning they were everybody had congregated for breakfast. The parents weren't there. The staff went up and found the two people had had their throats slit.
+
+[00:32:00] Art Bell:  
+Wow.
+
+[00:32:01] Caller 8 (Jeff):  
+Yes.
+
+[00:32:01] Art Bell:  
+Why are you telling me this?
+
+[00:32:02] Caller 8 (Jeff):  
+And- well, it is now turned into a rather international incident.
 
 [00:32:06] Art Bell:  
 I would imagine.

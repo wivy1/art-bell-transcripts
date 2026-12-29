@@ -778,10 +778,10 @@ So you either straighten out our act, or we will one day be a mythological memor
 You got it. That's it. People 5,000 years from now are going to be saying, "Oh, America and Europe, all those are just myths." You know, there's going to be just because we have refrigerators and airplanes. It, believe me, has no claim on immortality.
 
 [01:16:47] Art Bell:  
-Maybe there won't even be the Empire State Building sticking up out of the sand and water washing ashore, as in that movie once. West of the Rockies, you're on the air with Frank Joseph and Art Bell.
+Maybe there won't even be the Empire State Building sticking up out of the sand and water washing ashore, as in that movie once. West of the Rockies, you're on the air with Frank Joseph and Art Bell. Hi.
 
 [01:16:58] Caller 6:  
-Hi. Hi. I'm calling from Palm Springs.
+Hi. I'm calling from Palm Springs.
 
 [01:16:59] Art Bell:  
 Yes.

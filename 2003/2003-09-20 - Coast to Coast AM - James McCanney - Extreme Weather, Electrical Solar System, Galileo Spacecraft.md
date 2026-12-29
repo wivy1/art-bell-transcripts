@@ -80,8 +80,12 @@ And plus, there could be other tragic effects, not just this turning into a sun,
 I'll do it again. Thank you very much. Actually, tonight's guest will shed, I'm sure, some light on that. My initial pass or guess would be, unless the spacecraft with the plutonium on board were to set off a chain reaction, which is I'm sure what fear is, you know, a chain nuclear type reaction that would envelop the entire planet, which is now on the edge of becoming a sun, and suddenly cause it to erupt into a sun on the 2010. Well, probably not. I mean, the amount of plutonium we're going to crash into Jupiter is not really that significant, unless you know, unless Jupiter's right there on the edge and it's about to become a sun. In which case, probably any sort of event like something crashing into it or whatever all else could also cause the same thing. Wouldn't it be weird to look up in the sky and see two suns? There are certainly systems that have two or even three suns that would be visible from the surface of the planet. Now, talk about a weather change! That'd do it. Wildcard line, you are on the air. Hello there.
 
 [00:30:35] Caller 2 (Lisa):  
-Hi. Hi.
+Hi.
 
+[00:30:35] Art Bell:  
+Hi.
+
+[00:30:36] Caller 2 (Lisa):  
 This is Lisa from Norwalk, California.
 
 [00:30:37] Art Bell:  

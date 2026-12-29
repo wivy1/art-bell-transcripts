@@ -527,7 +527,7 @@ Yes, yes, yes, yes.
 People. Yes.
 
 [00:59:03] Art Bell:  
-They do. They kidnap people and kill them on a somewhat regular basis. So what? I mean, you must have some few moments of reflection before you did this, about the fact that you might die.
+They do. They kidnap people and kill them on a somewhat regular basis. So what? I mean, you must have had some, some few moments of reflection before you did this, about the fact that you might die.
 
 [00:59:15] Craig Winn:  
 Yes. In fact, the last words that the Mossad agent, who I came to really respect a great deal, said to me as I turned towards the door of the van that I was in was, "If you lift the latch of that door and walk across that border, you're a dead man. If you're not on God's mission."

@@ -2010,7 +2010,13 @@ This is John in Nashville.
 Yes, sir.
 
 [02:02:48] Caller 26 (John):  
-I was about 40 miles west on I-40 a quarter after three this morning. Yes, sir.
+I was about 40 miles west on I-40 at a quarter after three.
+
+[02:02:54] Art Bell:  
+This morning?
+
+[02:02:55] Caller 26 (John):  
+Yes, sir.
 
 [02:02:56] Art Bell:  
 Okay.

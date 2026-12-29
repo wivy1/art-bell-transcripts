@@ -443,7 +443,7 @@ There's more.
 Or is that the wrong word for it?
 
 [00:30:18] Wendy Lockwood:  
-No, there's more being. There are more. There's more population of humanoids that live underground that live on the surface of the Earth. The Earth is honeycombed with great caverns and underground highways, and these caverns and underground highways are full of cities and they're teeming with life. And I guarantee you, 100%, you will learn this soon. I guarantee a lot of the things I'm saying. I don't build. I don't build my teachings on anything but what I've proven is truth. No theory with me. Little scary, but
+No, there's more being. There are more. There's more population of humanoids that live underground that live on the surface of the Earth. The Earth is honeycombed with great caverns and underground highways, and these caverns and underground highways are full of cities and they're teeming with life. And I guarantee you, 100%, you will learn this soon. I guarantee a lot of the things I'm saying. I don't build. I don't build my teachings on anything but what I've proven is truth. No theory with me. Little scary, but exciting.
 
 [00:31:02] Art Bell:  
 How do you? Okay, no, interesting. How do you? How do you present it to me, in such an assured fashion? How do you know? How do you know so surely what you're saying?
@@ -1427,7 +1427,7 @@ Well, on the other day, on Tuesday, when I was on, I was on at the end of the se
 Well, I don't. I didn't. I wasn't listening, so I don't know.
 
 [01:32:30] Mr. Fidget:  
-I thought maybe it was very controversial, and
+I thought maybe it was very controversial, and I was curious.
 
 [01:32:33] Art Bell:  
 No, no, no, no, no. Nothing is too controversial.
@@ -2538,7 +2538,7 @@ Yeah.
 Well, and the Theosophical Research Society has as its symbol a serpent swallowing its tail, and right above that is the serpent.
 
 [02:17:42] Art Bell:  
-Sure. Hold on. Hold slow up. The Fidget guy wants to ask you.
+Sir, sir, hold on. Hold, slow up. The Fidget guy wants to ask you.
 
 [02:17:45] Mr. Fidget:  
 I'd like to ask you a question.
@@ -2712,10 +2712,16 @@ Thank you, Art.
 All right, look.
 
 [02:21:14] Mr. Fidget:  
-I got a little emotional there.
+Sorry, I got a little emotional there.
 
 [02:21:15] Art Bell:  
-Well, it's all right. Stay right where you are, and we'll come back after the bottom of the hour, and maybe we'll find some people have fidgets. All right, sir. All right. We'll be back.
+Well, it's all right. Stay right where you are, and we'll come back after the bottom of the hour, and maybe we'll find some people have fidgets. All right?
+
+[02:21:25] Mr. Fidget:  
+Yes, sir.
+
+[02:21:26] Art Bell:  
+All right. All right. We'll be back.
 
 [02:23:12] Art Bell:  
 Well, I guess this sometimes is what happens when you just do radio. Good morning, everybody. We're actually talking with the Fidget guy, and I still have on my studio cam site pictures of five fidgets that I have received. That I received actually yesterday, and there is a story that goes with what occurred yesterday that I'm not prepared to tell at the moment. Thank you. But for some reason, the Fidget guy is really interesting, and I'll let you continue to interact with him as long as there seems to be a reason to do it. If there is, and somehow I feel there is, and I, you know what? I think that he answered the last caller pretty well too, as a matter of fact. Well, I just realized that I don't know exactly what to call you. So what about?
@@ -3777,7 +3783,7 @@ How you doing?
 Well, I have to tell you, I've been better and I've been worse, but I've never been quite the same.
 
 [03:00:40] Caller 24 (Zach):  
-Okay, that's a good answer, and that's what I expected from you. Seriously, that was the answer I expected, which is you know, cool.
+Okay, that's a good answer, and that's what I expected from you. Seriously, that was the answer I expected, which is, you know, cool. I like that.
 
 [03:00:48] Mr. Fidget:  
 Let me ask you a question.
@@ -4011,10 +4017,10 @@ Well, well, from a manufacturer's perspective, Art, it would be very imprudent f
 Yeah, I'll tell you one thing for sure, though, it's a damn sight easier to drop a fidget in your lap than it is a cigarette.
 
 [03:09:47] Mr. Fidget:  
-That's for sure. Can we do something? Would you be willing to like hold open the first-time caller line for somebody that's already met me and has a fidget? And we already did that. And look,
+That's for sure. Can we do something? Would you be willing to like hold open the first-time caller line for somebody that's already met me and has a fidget? And we already did that. And-
 
-[03:09:59] Art Bell:  
-I know they're out there because I got a million emails from them.
+[03:10:00] Art Bell:  
+Look, I know they're out there because I got a million emails from them.
 
 [03:10:03] Mr. Fidget:  
 So I'd like to talk to somebody that hasn't seen me for a few years or at least a few months. That's not in Santa Cruz.
@@ -4209,7 +4215,19 @@ So that's not like part of the DEA manual, huh?
 Yeah, holy moly! Well, Danbo, thank you for calling in.
 
 [03:15:29] Caller 30 (Dan Bull):  
-My pleasure. All right, good to hear that you're doing well. And I haven't seen you in a while. Now I know why. You're in Santa Cruz.
+My pleasure.
+
+[03:15:30] Art Bell:  
+All right, you-
+
+[03:15:30] Caller 30 (Dan Bull):  
+Good to hear that you're doing well. And-
+
+[03:15:33] Art Bell:  
+Do you have a f-
+
+[03:15:33] Caller 30 (Dan Bull):  
+I hadn't seen you in a while. Now I know why. You're in Santa Cruz.
 
 [03:15:36] Art Bell:  
 Do you have a fidget?
@@ -4347,10 +4365,10 @@ Okay.
 Like that, but he just has trouble.
 
 [03:17:18] Mr. Fidget:  
-Well, let me share a story. I have a friend that is a head of social work at one of the agencies in Denver, and she's been using my fidgets to give to kids when she's interviewing them, and it allows them something that breaks that fidgety cycle. I have no pun intended. That that by a kid having one of these fidgets, that it's at least something to focus on, and then after you play with a little bit, you end up just holding on to it, and then you're focused on whatever it is you're doing or putting it in your pocket. It may be a benefit, but here's the fact of the matter: the devices need to be studied. And as long as these philanthropy organizations are busy throwing money down a toilet to go put some sort of advertising on the moon or whatever the heck they're doing, and they're not looking at common sense solutions to common sense problems, it's causing us all trouble because our philanthropy dollars are not serving people. There are hundreds of thousands of people that have now seen these fidgets and might want one and could maybe benefit from them. But because nobody's taken the time at MIT and Stanford and Harvard and all these places to look at the simplest thing that could possibly ever come across and study it to see how it could benefit all the people that might need it haven't had it and it's been available now for over five years. You know, it's
+Well, let me share a story. I have a friend that is a head of social work at one of the agencies in Denver, and she's been using my fidgets to give to kids when she's interviewing them, and it allows them something that breaks that fidgety cycle. I have no pun intended. That that by a kid having one of these fidgets, that it's at least something to focus on, and then after you play with a little bit, you end up just holding on to it, and then you're focused on whatever it is you're doing or putting it in your pocket. It may be a benefit, but here's the fact of the matter: the devices need to be studied. And as long as these philanthropy organizations are busy throwing money down a toilet to go put some sort of advertising on the moon or whatever the heck they're doing, and they're not looking at common sense solutions to common sense problems, it's causing us all trouble because our philanthropy dollars are not serving people. There are hundreds of thousands of people that have now seen these fidgets and might want one and could maybe benefit from them. But because nobody's taken the time at MIT and Stanford and Harvard and all these places to look at the simplest thing that could possibly ever come across and study it to see how it could benefit all the people that might need it haven't had it and it's been available now for over five years. You know, so, so-
 
 [03:18:34] Caller 31 (Susan):  
-Always like that.
+Oh, but isn't that the way? It's always like that.
 
 [03:18:36] Mr. Fidget:  
 It needs to be studied, and I put the call out there. Hey, I'm available to provide the devices to be studied. I'm available to show you the progress that I've made with the devices, and I can put in front of you people who've recovered from burn injuries with these devices. People have quit smoking. People have recovered from physical therapy who could never their therapist said they could never play music again, and then six months later, after fidgeting with my little devices, they're able to recoup their hands. So, I mean, it's going to happen. There is no doubt. It's just a matter of when.

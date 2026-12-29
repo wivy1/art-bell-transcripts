@@ -2173,13 +2173,25 @@ I was talking about a protester.
 Oh, yeah,
 
 [02:20:00] Caller 30:  
-The protesters that broke into the Trump thing and had them take their coats and toss them out.
+The protesters that broke into the Trump thing and -
+
+[02:20:04] Art Bell:  
+Right.
+
+[02:20:04] Caller 30:  
+Had them take their coats and toss them out in the snow.
 
 [02:20:06] Art Bell:  
-Yeah, I know, I know, I know. But
+Yeah, I know, I know, I know.
 
-[02:20:08] Caller 30:  
-Anyhow, now as for what would I do if I were fearless? No, I still remember. I believe it was an April 1st show of yours where a guy supposedly flew and landed in Area 51.
+[02:20:07] Caller 30:  
+But anyhow, now as for what would I do if I were fearless?
+
+[02:20:12] Art Bell:  
+Yeah.
+
+[02:20:13] Caller 30:  
+I still remember. I believe it was an April 1st show of yours where a guy supposedly flew and landed in Area 51.
 
 [02:20:20] Art Bell:  
 Well, I don't know about landing. He flew in. We don't know.

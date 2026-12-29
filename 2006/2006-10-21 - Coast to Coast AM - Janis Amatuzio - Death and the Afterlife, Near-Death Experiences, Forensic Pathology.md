@@ -279,7 +279,7 @@ Hi, Art. How are you?
 Okay, sir.
 
 [00:26:58] Caller 7 (Robert):  
-Do you remember that old '50s movie called The Man with the X-Ray Eyes? I'm sure you did.
+Do you remember that old '50s movie called The Man with the X-Ray Eyes? I'm sure you have.
 
 [00:27:03] Art Bell:  
 I do, of course, yes.

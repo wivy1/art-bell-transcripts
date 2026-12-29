@@ -798,10 +798,16 @@ But that's what happened.
 Well, they probably did have 50 people the size of Arnold to do it. And this by the way, this is an account I've heard hundreds and hundreds of times. It is not a conspiracy theory. It's what is done, and this is it's really criminal. It's criminal that these sort of people, I, you know, I unfortunately view them as sort of petro-Nazis that have a goose step around and suppress these wondrous breakthroughs that would unshackle our civilization and not only get us out of these entanglements in the Middle East, but also would lift the entirety of the human race out of poverty. You know, if everyone on Earth lived as we do in America with air conditioning and cars, we would run out of petroleum very quickly, and never mind what would happen to the environment. And so, I think that we're in a system that is in sort of this death strangle, and unless we can find enough people to come forward with courage, and I point out to people that this is why we have to do it publicly. We have to have a lot of people aware of it, and we need to have the support of the masses of people as we bring this sort of information and these technologies forward. Because really, the front line of defense for any inventor or scientist or researcher, such as myself, doing this work, are the people interested in it who would notice if something were to disappear. That one of the tragedies of this account that you share is that I would be willing to bet that this scientist was developing this and had not gotten it into enough redundant places of storage and safekeeping. Never mind having it disclosed properly to a large number of people. And I think that this is a counterintuitive. Most inventors are very secretive. Most scientific breakthroughs are held very tightly. People think they're going to beat this group at their own game, or they may not know this group even exists. And this is one of the things that I think we have to make clear is that we need a new strategy for getting these incredibly important technologies out to the public.
 
 [02:30:21] Art Bell:  
-All right, Wildcard Line, your turn with Dr. Greer. Hello. Yes, go ahead.
+All right, Wildcard Line, your turn with Dr. Greer. Hello.
+
+[02:30:27] Caller 15:  
+Hello.
+
+[02:30:28] Art Bell:  
+Yes, go ahead.
 
 [02:30:30] Caller 15:  
-Yeah, I wanted to say, great show, guys. It's been a blast. My question was regarding Neil Armstrong landing on the moon. I was curious if I heard in the past that when he said "one small step for man," that speech, he was really supposed to say something else.
+Yeah, I, I wanted to say, great show, guys. It's been a blast. My question was regarding Neil Armstrong landing on the moon. I was curious if I heard in the past that when he said "one small step for man," that speech, he was really supposed to say something else.
 
 [02:30:55] Art Bell:  
 Actually, that's right. I've heard the very same thing. Is there anything to that, Dr. Greer?

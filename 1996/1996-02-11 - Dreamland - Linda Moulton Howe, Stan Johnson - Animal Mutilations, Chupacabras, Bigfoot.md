@@ -859,10 +859,10 @@ Wait a minute, wait a minute, wait a minute. You said they blew up their planet.
 They blew up their planet. It just burned practically burned up.
 
 [00:37:25] Art Bell:  
-Well, because they
+Well, I mean -
 
-[00:37:27] Stan Johnson:  
-Made such a laser bomb of some kind, I don't know what that was.
+[00:37:26] Stan Johnson:  
+'Cause they made such a laser bomb of some kind, I don't know what that was.
 
 [00:37:29] Art Bell:  
 Laser bomb. Okay, but wait a minute, Stan. You said that their name means big gentle people.
@@ -1073,10 +1073,10 @@ No, he won't. All he's got to do is go back under the fifth dimension.
 Stan, Stan, don't you quit? Don't you know when it's time to quit?
 
 [00:43:36] Stan Johnson:  
-No, I'll never quit till I go over
+No, I'll never quit till I go over the hill.
 
 [00:43:39] Caller 1 (Fritz):  
-The hill. Well, Stan, they're waiting for you. Goodbye, Stan.
+Well, Stan, they're waiting for you. Goodbye, Stan.
 
 [00:43:43] Stan Johnson:  
 Yeah, thank you, sir.
@@ -1635,10 +1635,10 @@ Well, I think there is a scientific explanation for what dreams are. We don't fu
 But you can, you anybody can leave their body if they just try it hard enough, and you got to concentrate and completely go relaxed and meditate and do it.
 
 [01:07:52] Art Bell:  
-Well, I'm as close as I ever have been. See, I can
+Well, I'm as close as I ever have been.
 
 [01:07:54] Stan Johnson:  
-Tell you right now, I don't take drugs, never have. I don't drink. I'm not a drinker, or I don't even smoke or nothing.
+See, I can tell you right now, I don't take drugs, never have. I don't drink. I'm not a drinker, or I don't even smoke or nothing.
 
 [01:08:01] Art Bell:  
 All right, east of the Rockies, you're on the air with Stan Johnson. Hello,

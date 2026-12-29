@@ -299,10 +299,10 @@ The area where Bob Lazar said hangars were. That black buses are parked outside,
 George, I've heard a lot about photographic analysis. I've had some experts say that in this day of digital technology, just about anything can be faked. How well do you suppose are they going to be able to nail down the authenticity of this photograph?
 
 [00:34:47] George Knapp:  
-Well, the people who I've been told are working on this are just about as good as you get. And if it's a fake, they should be able to tell it because again, there's a company that bought the photos. It's other people, independent people, and I'll
+Well, the people who I've been told are working on this are just about as good as you get. And if it's a fake, they should be able to tell it because again, there's a company that bought the photos. It's other people, independent people, and I'll see if-
 
 [00:35:00] Art Bell:  
-See if- So the origin of the photos is well known. They're Russian, and I guess the Russians sell just about anything these days.
+So the origin of the photos is well known. They're Russian, and I guess the Russians sell just about anything these days.
 
 [00:35:08] George Knapp:  
 Exactly right, and I suspect that if the photos had been touched up and somebody wanted to prove that, it's a very simple matter because I know the date of the photo was taken, and anybody could go to the Russians if they want to pony up the bucks and get their own copy and see if it was phony. It's interesting to note also, Art, that
@@ -1240,10 +1240,10 @@ Yes.
 You have. What do you- How accurate is it, do you think?
 
 [01:37:28] George Knapp:  
-Well, again, that's put together by some people here in Nevada that I had some brief contact with. There's a lot of stuff in there. It's a big book and it's very
+Well, again, that's put together by some people here in Nevada that I had some brief contact with. There's a lot of stuff in there. It's a big book and-
 
 [01:37:38] Caller 15:  
-Very lengthy. Yes,
+It's very, very lengthy, yes.
 
 [01:37:39] George Knapp:  
 I think it's like a lot of other things in the UFO field that there's- it's a mixture of stuff that can be supported and stuff that's a lot of speculation and it's important for the reader to know the difference between the two. It's- I can't tell you page for page what's true and what's not because I don't know I have access to all that information. But

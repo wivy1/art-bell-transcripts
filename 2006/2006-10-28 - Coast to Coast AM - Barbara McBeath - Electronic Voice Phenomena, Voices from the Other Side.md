@@ -1071,7 +1071,7 @@ Dealing with the dead.
 Dealing with the dead. His wife, however, she was a new bride to him, and she was not used to this type of thing.
 
 [01:35:48] Art Bell:  
-Sure. All right. From Manila in the Philippines, I'm Art Bell. We'll be right back.
+I'm sure. All right. From Manila in the Philippines, I'm Art Bell. We'll be right back.
 
 [01:35:54] Art Bell:  
 Here, indeed, I am, and we're about to go to a mortician's home, and we'll hear the EVPs gathered there. We're also here in the Philippines on Luzon, waiting for a big, scary monster of a storm. And if you go to the `coasttocoastam.com` website, right at the very top, you can click on the latest tracking information for that storm. In a moment, more EVPs. By the way, I don't know how many of you. I'm sure many of you have relatives and friends here in the Philippines. This storm is going to cut through just about above the middle of the island of Luzon. I think that it's not going to be all that bad. I hope it's not going to be all that bad in the Manila area, we're quite a distance away. Knock on pressed wood. Welcome back, Barbara.
@@ -1979,8 +1979,11 @@ I agree with you.
 [02:33:29] Caller 21:  
 And a question for Barbara: Have you ever heard any other languages than English?
 
+[02:33:33] Barbara McBeath:  
+Yes.
+
 [02:33:33] Art Bell:  
-Yes. Oh, that's a good one. Yes.
+Oh, that's a good one. Yes.
 
 [02:33:35] Barbara McBeath:  
 Yes, we have. We've recorded Spanish. Other recordings we've recorded what sounds like German or derivative of German,

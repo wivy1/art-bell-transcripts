@@ -245,7 +245,13 @@ Well, it's kind of hard to say at the moment. The data I've been getting has had
 Yes,
 
 [00:29:06] Stan Deyo:  
-Is that there are a number of thermal increases north and west of the Great Lakes, up near Canada, which are huge thermal increases, and one that seems to just keep going and keep going down in the Baja Bay area. I don't know what is causing that, but certainly the changes are reaching out from there west to Hawaii. And as you are aware, I'm sure Hawaii has had 1,500 earthquakes in the last week south of the main island.
+Is that there are a number of thermal increases north and west of the Great Lakes, up near Canada, which are huge thermal increases,
+
+[00:29:14] Art Bell:  
+Really?
+
+[00:29:15] Stan Deyo:  
+And one that seems to just keep going and keep going down in the Baja Bay area. I don't know what is causing that, but certainly the changes are reaching out from there west to Hawaii. And as you are aware, I'm sure Hawaii has had 1,500 earthquakes in the last week south of the main island.
 
 [00:29:34] Art Bell:  
 I am aware. Yes, does that that that would be volcanic related stuff, wouldn't it?

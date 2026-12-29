@@ -769,10 +769,16 @@ I'm not saying that. I'd say the notion just struck me that, wow, what if there 
 Yes.
 
 [01:59:09] David Grinspoon:  
-No. No. I don't think I would want to hide that. I think that you're right. It would upset almost everybody. More-
+No. No. I don't think I would want to hide that. I think that you're right. It would upset the apple cart.
+
+[01:59:17] Art Bell:  
+Almost everybody.
+
+[01:59:18] David Grinspoon:  
+More-
 
 [01:59:18] Art Bell:  
-Professor, hold tight.
+Yes, that's right. All right. Professor, hold tight.
 
 [01:59:21] David Grinspoon:  
 It would be more upsetting than just contact by itself. But I still don't think that everyone-

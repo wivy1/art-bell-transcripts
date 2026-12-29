@@ -1934,13 +1934,19 @@ Well, maybe we'll rig it so that only you can levitate. How would that be?
 Safer.
 
 [02:39:17] Art Bell:  
-Wildcard line, you're on the air with Wil McCarthy. Hello. Hello. Hello. Yes.
+Wildcard line, you're on the air with Wil McCarthy. Hello. Hello.
+
+[02:39:23] Caller 6 (Tom):  
+Hello.
+
+[02:39:24] Art Bell:  
+Yes.
 
 [02:39:25] Caller 6 (Tom):  
-Art, great to hear your voice. This is Tom from Cherry Hill, New Jersey. Glad to be applying it.
+Art, great to hear your voice. This is Tom from Cherry Hill, New Jersey.
 
-[02:39:29] Art Bell:  
-What's up?
+[02:39:28] Art Bell:  
+Glad to be applying it. What's up?
 
 [02:39:29] Caller 6 (Tom):  
 Well, I'd like to get your take on Laurence Gardner. I'll be buying your book tomorrow, by the way. Okay. *Hacking Matter*, but Laurence Gardner was on recently with his *Lost Secrets of the Sacred Ark*, and I'm still awestruck by this book, I'm going to be constantly rereading it. I want your take on what he refers to as ORMEs, orbitally rearranged monatomic elements that have to do with monatomic gold and other platinum group metals that have been proven by Bristol-Myers Squibb, Merck, National Cancer Institute, all kinds of universities to cure cancer and AIDS and all kinds of diseases, applications to bending space-time, resonance in a different dimension, perpetual motion.

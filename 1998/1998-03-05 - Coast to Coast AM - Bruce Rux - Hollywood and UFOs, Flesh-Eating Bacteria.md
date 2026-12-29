@@ -561,7 +561,13 @@ Yes.
 Ongoing.
 
 [00:34:06] Bruce Rux:  
-Yes. I'm reasonably certain of it.
+Yes.
+
+[00:34:07] Art Bell:  
+Uh-huh.
+
+[00:34:08] Bruce Rux:  
+I'm reasonably certain of it.
 
 [00:34:10] Art Bell:  
 You don't have any absolute proof, but you think?
@@ -569,8 +575,8 @@ You don't have any absolute proof, but you think?
 [00:34:12] Bruce Rux:  
 No, I don't have any absolute proof, but I'm reasonably certain of it.
 
-[00:34:17] Art Bell:  
-What would be, in your opinion, the outstanding motion pictures that that make your point?
+[00:34:15] Art Bell:  
+Mm-hmm. What would be, in your opinion, the outstanding motion pictures that that make your point?
 
 [00:34:25] Bruce Rux:  
 Well, I'll start by saying when you can notice certain transitions taking place, like you brought up Independence Day.
@@ -916,7 +922,13 @@ All right. Jason in Michigan says, I would be just as interested to know what th
 They would probably not tell him the more favorable aspects. Like I was saying, if you go to the actual written documents, the original cases of abductions, like Antonio Villas Boas, Betty and Barney Hill, Travis Walton. If you read their original accounts, you won't find anything threatening, menacing, hostile, evil, nasty, any of that stuff. You don't find evil space reptiles eating the human race, or vivisecting them, or anything like that. My guess is that they downplay all of that as much as they possibly can and emphasize the potential threat aspect. I mean, you know, all they have to do is say, Mrs. Clinton, they're going to pick up your daughter. They're going to be surgically opening her up. God knows what they'll be doing to her, and you know, she's just going to be quaking in her boots. And they can do the same thing with just about any president that goes in there. They can slant it any way they want to.
 
 [00:58:18] Art Bell:  
-Do you remember? Do you remember a program called To Serve Humanity?
+Do you remember?
+
+[00:58:19] Bruce Rux:  
+They've got the information.
+
+[00:58:20] Art Bell:  
+Do you remember a program called To Serve Humanity?
 
 [00:58:24] Bruce Rux:  
 Oh yeah, I talked about that one.

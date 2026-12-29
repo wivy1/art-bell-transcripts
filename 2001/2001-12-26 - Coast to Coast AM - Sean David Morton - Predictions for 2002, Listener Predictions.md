@@ -95,10 +95,16 @@ No, you couldn't be named Twit.
 That's my first name. My last name. It wasn't an accident, no.
 
 [00:21:23] Art Bell:  
-It wasn't an accident. I mean, I've got to know how this
+It wasn't an accident?
+
+[00:21:26] Caller 2 (Twit):  
+No, it was-
+
+[00:21:26] Art Bell:  
+I mean, I've got to know how this-
 
 [00:21:27] Caller 2 (Twit):  
-Was well planned.
+I think it was well planned.
 
 [00:21:29] Art Bell:  
 I've got to know exactly how this happened. I mean, being named Twit, sir, you've led an obviously difficult life.

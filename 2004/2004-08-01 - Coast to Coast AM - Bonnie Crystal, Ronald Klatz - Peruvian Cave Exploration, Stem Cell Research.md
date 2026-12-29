@@ -2281,7 +2281,13 @@ That's for sure. At least listen to the Art Bell show.
 Wildcard line, you're on the air with Dr. Ronald Klatz. Hello.
 
 [02:40:56] Caller 6 (Hondo):  
-Hi. Hi. This is Hondo in Canyon Country, Palm Springs.
+Hi.
+
+[02:40:57] Art Bell:  
+Hi.
+
+[02:40:57] Caller 6 (Hondo):  
+This is Hondo in KNews country, Palm Springs.
 
 [02:41:00] Art Bell:  
 Yes, sir.

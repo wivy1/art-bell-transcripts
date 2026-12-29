@@ -182,13 +182,19 @@ Okay, I just wanted to say that listening to your program has made three years o
 You're going to be a lawyer, huh?
 
 [00:25:28] Caller 4 (Jeff):  
-Well, an environmental lawyer trying to protect the nation's treasures out there, but
+Well, an environmental lawyer trying to protect the nation's treasures out there.
+
+[00:25:33] Art Bell:  
+Mm-hmm.
+
+[00:25:34] Caller 4 (Jeff):  
+But-
 
 [00:25:35] Art Bell:  
-So you're going to be
+So you're going to be a poor lawyer.
 
-[00:25:36] Caller 4 (Jeff):  
-A poor lawyer, extremely extremely poor, but hopefully happy.
+[00:25:38] Caller 4 (Jeff):  
+Extremely extremely poor, but hopefully happy.
 
 [00:25:42] Art Bell:  
 Good for you.
@@ -440,7 +446,13 @@ It's all illusionism, but I don't know how.
 But how do you know that for sure, ma'am?
 
 [00:37:00] Caller 6 (Barb):  
-Oh, I know. I'm a realist. I'm in my right mind, Art.
+Oh, I know.
+
+[00:37:02] Art Bell:  
+How do you know?
+
+[00:37:02] Caller 6 (Barb):  
+I'm a realist. I'm in my right mind, Art.
 
 [00:37:05] Art Bell:  
 Oh, ma'am, there is.
@@ -1795,10 +1807,22 @@ Well, listen, you two, we're out of show. We're out of time. Boy, that went fast
 Well, we've got to do it again sometime. And, Art, if I can convince you to come to New York City, I'd love to have you on my show. And I've got to get out to the high desert because I need a good dose of that pure, beautiful air and that great, endless sky.
 
 [02:46:33] Art Bell:  
-Dan, thank you. Thank you, my friend. David, good night.
+Dan, thank you.
+
+[02:46:34] Dan Aykroyd:  
+Thank you for having us.
+
+[02:46:34] Art Bell:  
+Thank you, my friend. David, good night.
 
 [02:46:36] David B. Sereda:  
-Good night. Good night, Art.
+Good night.
+
+[02:46:37] Dan Aykroyd:  
+Good night. Thank you.
+
+[02:46:37] David B. Sereda:  
+Thank you, Art.
 
 [02:46:38] Art Bell:  
 Yep. Good night, all. All right, there you have it. David Sereda, Dan Aykroyd. I'm Art Bell from the High Desert. It is really happening, you know.

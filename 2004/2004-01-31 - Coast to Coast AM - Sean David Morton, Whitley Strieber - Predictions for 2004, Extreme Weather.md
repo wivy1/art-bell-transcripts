@@ -41,10 +41,10 @@ Yeah, I know.
 It is, and what's so shocking is it's 2004, not like 2025, which is what we sort of thought. Maybe we'd be kind of beginning to worry about this then, and this is so out of hand.
 
 [00:12:18] Art Bell:  
-Well, right now, maybe it's so big. I don't know. Maybe it's so big the networks don't know how to handle it. Maybe the honest God, maybe they don't know how to handle it, Whitley. I, it's that big. How can they not?
+Well, right now, maybe it's so big. I don't know. Maybe it's so big the networks don't know how to handle it. Maybe, maybe they- honest to God, maybe they don't know how to handle it, Whitley. I, it's that big. How can they not be-
 
 [00:12:32] Whitley Strieber:  
-No, no, there is. Well, you know, there's a resistance to talking about these issues. The environment is a dirty word. It's a liberal plot.
+No, no, there, there's, there is. Well, you know, there's a resistance to talking about these issues. The environment is a dirty word. It's a liberal plot.
 
 [00:12:45] Art Bell:  
 I guess.
@@ -706,7 +706,7 @@ Usually, and it's kind of a weird thing because you know you've got the Cats and
 Yes,
 
 [01:12:30] Sean David Morton:  
-Which is which sort of offsets the table just a little bit. But if the NFC wins, usually it's felt that because the NFC is more established because they were the respectable league because they've been around for 50 years or so. That if the NFC wins the Super Bowl, that you actually have positive economic indicators.
+Which is which sort of offsets the table just a little bit. But if the NFC wins, usually it's felt that because the NFC is more established because they were the respectable league because they've been around for 50 years or so. That if the NFC wins the Super Bowl, that you actually have positive economic indicators for the year.
 
 [01:12:47] Art Bell:  
 Why should anybody believe any of this?

@@ -1224,10 +1224,10 @@ No kidding.
 Yeah.
 
 [01:05:35] Art Bell:  
-All right. Wildcard line. You're on the air with Doctor Fred Bell.
+All right. Wildcard line. You're on the air with Doctor Fred Bell. Hi.
 
 [01:05:39] Caller 2 (Dan):  
-Hi. Hi. My name's Dan, and I'm from Virginia.
+Hi. My name's Dan, and I'm from Virginia.
 
 [01:05:42] Art Bell:  
 Hello, Dan.
@@ -2433,10 +2433,7 @@ Thank. Where are you, by the way?
 I'm actually in Denver.
 
 [02:06:05] Art Bell:  
-Denver. All right. Thank you very much. East of the Rockies, you're on the air.
-
-[02:06:09] Art Bell:  
-Hi.
+Denver. All right. Thank you very much. East of the Rockies, you're on the air. Hi.
 
 [02:06:10] Caller 15:  
 Hi, Art. Good to talk to you. I hope you're going to be on Mike Murphy's program sometime soon.
@@ -3387,10 +3384,16 @@ But I'm not on duty tonight. Okay.
 You know, okay. One question is, on Doctor. Oh, have you ever had Doctor. J. Allen Hynek on your show?
 
 [02:38:26] Art Bell:  
-No, I haven't. But I'll see what I can do about that. East of the Rockies, you're on the air. Hello,
+No, I haven't. But I'll see what I can do about that. East of the Rockies, you're on the air.
 
-[02:38:31] Caller 36:  
-Art. Hello. Hey, good to talk to you.
+[02:38:29] Caller 36:  
+Hello, Art.
+
+[02:38:29] Art Bell:  
+Hello.
+
+[02:38:30] Caller 36:  
+Hey, good to talk to you.
 
 [02:38:33] Art Bell:  
 Where are you?
@@ -3441,10 +3444,10 @@ I understand. It's not easy to get.
 Yeah. Just wanted to say too that the trucker networks are always so boring. It's you know road conditions and trucker stuff. You know like motors and transmissions. Who cares? You know I just want to drive my truck and listen to you. You know, I can keep my mind going.
 
 [02:39:48] Art Bell:  
-All right, my friend, I appreciate the support. Thank you very much. First-time caller line, you're on the air.
+All right, my friend, I appreciate the support. Thank you very much. First-time caller line, you're on the air. Hi.
 
 [02:39:54] Caller 38 (John):  
-Hi. Hey, Art.
+Hey, Art.
 
 [02:39:54] Art Bell:  
 Hey.
@@ -3477,10 +3480,10 @@ The truckers network, so called.
 No, no, no, no, no. There's nothing on there that'll keep you awake. At least with your show, you know, we have something to think about, keep us awake all night, get us to our terminals.
 
 [02:40:30] Art Bell:  
-I appreciate the call, my friend. Thank you. And you truckers might call the broadcasters, the stations, you know that you listen to, and let them know what I'm proving right now. Wildcard line, you're on the air.
+I appreciate the call, my friend. Thank you. And you truckers might call the broadcasters, the stations, you know that you listen to, and let them know what I'm proving right now. Wildcard line, you're on the air. Hi.
 
 [02:40:42] Caller 39 (Mike):  
-Hi. Hello, Art.
+Hello, Art.
 
 [02:40:43] Art Bell:  
 Yes, sir.
@@ -4269,13 +4272,16 @@ All right,
 Keep up good work, Art.
 
 [03:11:23] Art Bell:  
-Thank you.
-
-[03:11:24] Art Bell:  
-Take care. Six thirty, Western Rockies. You're on the air. Hi.
+Thank you. Take care. Six thirty, West of the Rockies. You're on the air. Hi.
 
 [03:11:29] Caller 54:  
-Hi. I just wondered if you ever realized that, or has anybody ever realized that all the predictions, all these people make, the scientists and everything, the poll, the polls shifting, all that. Yep. It's being generated through the media and it's like building in everybody's head and it's reality is being created right before everybody's eyes and it's the blind truth that nobody knows.
+Hi. I just wondered if you ever realized that, or has anybody ever realized that all the predictions, all these people make, the scientists and everything, the poles shifting, all that.
+
+[03:11:40] Art Bell:  
+Yep.
+
+[03:11:41] Caller 54:  
+It's being generated through the media and it's like building in everybody's head and it's reality is being created right before everybody's eyes and it's the blind truth that nobody knows.
 
 [03:11:54] Art Bell:  
 You know what? I've wondered about the same thing myself, sir. In other words, are we, in effect, creating our own reality? Are we creating it? Are we observing it? Or are we, in effect, creating it? That is a topic unto itself, and we'll spend a lot of time on that one night. I'm not sure myself. I don't have all those answers. First-time caller line, you're on the air, huh?

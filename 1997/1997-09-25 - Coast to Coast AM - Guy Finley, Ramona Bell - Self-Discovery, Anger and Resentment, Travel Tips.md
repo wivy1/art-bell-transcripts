@@ -2334,10 +2334,10 @@ All right. Well, thanks for the call, and you call me again, please.
 Okay. Thank you.
 
 [02:51:40] Art Bell:  
-Take care. That's the island of Okinawa, where the day is different, and believe me, the life is very different. First-time caller line, you're on the air.
+Take care. That's the island of Okinawa, where the day is different, and believe me, the life is very different. First-time caller line, you're on the air. Hi.
 
 [02:51:52] Caller 16:  
-Hi. Hello, Mr. Bell. Yes, all in Fresno, California.
+Hello, Mr. Bell. Yes, all in Fresno, California.
 
 [02:51:55] Art Bell:  
 Hi there.

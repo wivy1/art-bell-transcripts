@@ -506,7 +506,7 @@ Natural magic is not godless?
 All things come from God, and when I try to get people into the oneness of nature and the elements, it is the God force that they are tapping into beside the divine spike within themselves.
 
 [00:47:26] Art Bell:  
-Well, it is a force that's for sure. That much I believe. It's certainly a force, and you really think it's connected to God?
+Well, it is a force that's for sure. That much I believe. It's certainly a force, and you really think it's connected to God in some way?
 
 [00:47:34] Evelyn Paglini:  
 I know it is.
@@ -761,7 +761,19 @@ I'm here.
 Okay. Good. Evelyn. I'm sitting here, contemplating actually walking into a mirror or walking into several. Would you have to set up, in order to actually get to this point? Assuming that you could that it's you've got it in you, would that require multiple mirrors? Would that be of assistance, or could it be done with one?
 
 [01:05:38] Evelyn Paglini:  
-It can be done with one. And what I would prefer is a person using either a full-length mirror or one that is, either 30 to 36 inches. They should do it in a darkened room. They should have a white large candle that is reflected in the mirror, and they should be sitting where they are not reflected in the mirror. Also, another technique, Art, that can be used is, let's say you find a painting or a drawing or a picture that you find a scene or a temple or something that you would like to use as the scene that you want to go into. Yes. You can have that reflected in the mirror, and then you can walk into that scene. Now that scene, once you walk into it, is going to come alive, and that's just one aspect.
+It can be done with one. And what I would prefer is a person using either a full-length mirror or one that is, either 30 to 36 inches. They should do it in a darkened room. They should have a white large candle that is reflected in the mirror, and they should be sitting where they are not reflected in the mirror. Also, another technique, Art, that can be used is, let's say you find a painting or a drawing or a picture-
+
+[01:06:12] Art Bell:  
+Yes.
+
+[01:06:12] Evelyn Paglini:  
+That you find a scene or a temple or something that you would like to use as the scene that you want to go into.
+
+[01:06:19] Art Bell:  
+Yes.
+
+[01:06:19] Evelyn Paglini:  
+You can have that reflected in the mirror, and then you can walk into that scene. Now that scene, once you walk into it, is going to come alive, and that's just one aspect.
 
 [01:06:33] Art Bell:  
 Like Christopher Reeves in Somewhere in Time.
@@ -1955,13 +1967,19 @@ I can send my essence anywhere.
 But that's almost the claim of a deity.
 
 [02:23:35] Evelyn Paglini:  
-No, it is not. Believe me, most practitioners and shamans out there have that ability, Art. They just don't tell you that because you want to talk about fear. That's what's going to happen immediately. People fear me because they say, "If I can do that, my God."
+No, it is not. Believe me, most practitioners and shamans out there have that ability, Art. They just don't tell you that because you want to talk about fear. That's what's going to happen immediately. People fear me-
+
+[02:23:51] Art Bell:  
+What an incredible-
+
+[02:23:51] Evelyn Paglini:  
+Because they say, "If I can do that, my God."
 
 [02:23:54] Art Bell:  
-Yeah, and line me up among those.
+Yeah, and line me up among those. I mean, in a way, because-
 
-[02:23:57] Evelyn Paglini:  
-I mean, in a way, because that's why I said you get more out of me than I have ever said to anyone because I don't want to instill fear. I want to show people how they can use it on a positive manner, but I also want to let them know there is a sinister side. There is this, and it can happen, and people will use it against you. So, for goodness' sake, protect yourself.
+[02:23:59] Evelyn Paglini:  
+That's why I said you get more out of me than I have ever said to anyone because I don't want to instill fear. I want to show people how they can use it on a positive manner, but I also want to let them know there is a sinister side. There is this, and it can happen, and people will use it against you. So, for goodness' sake, protect yourself.
 
 [02:24:20] Art Bell:  
 Learn. All right, quickly. First-time caller line. You're on the air with Dr. Evelyn Paglini. Hello.

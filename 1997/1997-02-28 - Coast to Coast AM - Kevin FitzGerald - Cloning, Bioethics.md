@@ -1350,10 +1350,10 @@ Right. Right. All right. I'll Is it worth seeing?
 I would see it.
 
 [02:35:56] Art Bell:  
-All right, all right, done deal. I will see it, and you look for the good doctor on the show next week. I think. So many important people to interview in so little time. Ah, yeah, the interview we just did was a very rare one with Doctor FitzGerald. Rarely will you ever find an academic with the kind of background this man brought to us-that of a serious genetic scientist, a Jesuit priest, and a bioethicist. Somebody who must constantly be running into himself. It was a fascinating interview. And again, if you would like a and that's one I really would archive. First-time caller line, you're on the air.
+All right, all right, done deal. I will see it, and you look for the good doctor on the show next week. I think. So many important people to interview in so little time. Ah, yeah, the interview we just did was a very rare one with Doctor FitzGerald. Rarely will you ever find an academic with the kind of background this man brought to us-that of a serious genetic scientist, a Jesuit priest, and a bioethicist. Somebody who must constantly be running into himself. It was a fascinating interview. And again, if you would like a and that's one I really would archive. First-time caller line, you're on the air. Hi.
 
 [02:36:43] Caller 12:  
-Hi. Hi, Art.
+Hi, Art.
 
 [02:36:44] Art Bell:  
 Yes, sir.
@@ -1716,10 +1716,10 @@ Again, you're mixing apples and oranges here, sir. Why do you assume that anybod
 Reverence for the piano.
 
 [02:51:02] Art Bell:  
-Back to the lines we go. Wildcard line, you're on the air.
+Back to the lines we go. Wildcard line, you're on the air. Hi.
 
 [02:51:05] Caller 18 (J.J.):  
-Hi. Hi, Art. This is JJ from Austin.
+Hi, Art. This is JJ from Austin.
 
 [02:51:08] Art Bell:  
 Yes, J.J., Austin.
@@ -1752,10 +1752,16 @@ And then we'll get the photograph up, and everybody can go. Oh wow, a chuppy. Wh
 Huh. Well, I am looking forward to getting that information. I one last quick question. Do you have any plans in the nearby future to do anything with the Steven Gibbs saga?
 
 [02:52:12] Art Bell:  
-Well, I don't know what I. I may do a follow-up. In other words, thank you. In other words, Steven Gibbs is a fellow who claims to have the time machine. I've got his copy of his catalog, by the way. So that part certainly exists, and I will, yeah, I'll probably do a follow-up with Mr. Gibbs, given enough time for you know he manufactured time machines, and I don't know if anybody out there got one. I presume some probably did, probably many got the catalog. I said, what a cool, I mean, imagine how cool it would be to have a time travel catalog sitting on your coffee table. You know, it's not like having a Radio Shack catalog or whatever else kind of catalog sitting on your table, or even a National Geographic, but it gets-it's like a conversation piece. Oh, a time travel catalog-you don't see those every day. So we'll probably do some kind of follow-up with Steven Gibbs. I-I don't know what that would be, but sure, something. First-time caller line, you're on the air.
+Well, I don't know what I. I may do a follow-up. In other words, thank you. In other words, Steven Gibbs is a fellow who claims to have the time machine. I've got his copy of his catalog, by the way. So that part certainly exists, and I will, yeah, I'll probably do a follow-up with Mr. Gibbs, given enough time for you know he manufactured time machines, and I don't know if anybody out there got one. I presume some probably did, probably many got the catalog. I said, what a cool, I mean, imagine how cool it would be to have a time travel catalog sitting on your coffee table. You know, it's not like having a Radio Shack catalog or whatever else kind of catalog sitting on your table, or even a National Geographic, but it gets-it's like a conversation piece. Oh, a time travel catalog-you don't see those every day. So we'll probably do some kind of follow-up with Steven Gibbs. I-I don't know what that would be, but sure, something. First-time caller line, you're on the air. Hi.
 
 [02:53:28] Caller 19:  
-Hi. Hi. Hello. Hi. How are you?
+Hi.
+
+[02:53:29] Art Bell:  
+Hello.
+
+[02:53:29] Caller 19:  
+Hi. How are you?
 
 [02:53:31] Art Bell:  
 I'm very well, thank you.
@@ -2280,10 +2286,7 @@ Yeah, good for you. Good for you. And that's it. Good for you.
 Well, thank you, Art. That's all I had to say.
 
 [03:13:33] Art Bell:  
-Thank you, my friend. Take care. I don't want to get angry all over again. So, hi, Art. Perhaps you shouldn't take the rumors of your demise so hard. Of course, you remember the same thing happened to Mark Twain. Yeah, it did, huh? There. Also, there was a rumor a couple years ago Rush had passed away. Oh, I remember that. Said he had a heart attack or something. Given these two examples, seems you're in good company. Well, you know, maybe in retrospect I can look at it that way. But you know, when it's happening, it's really-I can't even describe the feeling. You know, when everybody's calling you up saying we thought you were dead. I mean, it's a really, really weird feeling. First-time caller line, you're on the air.
-
-[03:14:23] Art Bell:  
-Hi.
+Thank you, my friend. Take care. I don't want to get angry all over again. So, hi, Art. Perhaps you shouldn't take the rumors of your demise so hard. Of course, you remember the same thing happened to Mark Twain. Yeah, it did, huh? There. Also, there was a rumor a couple years ago Rush had passed away. Oh, I remember that. Said he had a heart attack or something. Given these two examples, seems you're in good company. Well, you know, maybe in retrospect I can look at it that way. But you know, when it's happening, it's really-I can't even describe the feeling. You know, when everybody's calling you up saying we thought you were dead. I mean, it's a really, really weird feeling. First-time caller line, you're on the air. Hi.
 
 [03:14:23] Caller 28 (Keith):  
 Hello. This is Keith in Fairbanks, the Golden Heart City of the Last Frontier.
@@ -2460,10 +2463,7 @@ Well, please do. I mean, refer to the reading.
 Andes Mountains, the Hopi.
 
 [03:20:28] Art Bell:  
-Yeah. All right. Thanks. Look, they don't. The point is that there were things described in the heavens by these various groups that you named, but that we have no way of knowing specific. As a matter of fact, there is a great argument raging about whether Hale-Bopp's even been around before, and that's evidenced by the early outgassing it was doing before there was apparent sufficient energy from the sun cause that much outgassing. Something else we'll ask Alan Hale about. West of the Rockies, you're on the air.
-
-[03:21:01] Art Bell:  
-Hi.
+Yeah. All right. Thanks. Look, they don't. The point is that there were things described in the heavens by these various groups that you named, but that we have no way of knowing specific. As a matter of fact, there is a great argument raging about whether Hale-Bopp's even been around before, and that's evidenced by the early outgassing it was doing before there was apparent sufficient energy from the sun cause that much outgassing. Something else we'll ask Alan Hale about. West of the Rockies, you're on the air. Hi.
 
 [03:21:01] Caller 30 (Mary):  
 Hey, Art. This is Mary from Honolulu.

@@ -1343,10 +1343,10 @@ And obviously, humor doesn't dilapidate with age, does it? All right, listen. I 
 Hi. How's it going? Hi, Ingo.
 
 [02:32:51] Ingo Swann:  
-Hello. Hi.
+Hello.
 
 [02:32:52] Caller 1:  
-Yeah, I've been. Some of us are blessed, and some are not so blessed. That sort of I have that weird thing that runs in the family where you can actually, you know, you see little weird things happening here and there, and you start getting after a while, you start not wanting to tell anybody about it because you actually start thinking you're making these things happen. Have you had that feeling?
+Hi. Yeah, I've- Some of us are blessed, and some are not so blessed. That sort of I have that weird thing that runs in the family where you can actually, you know, you see little weird things happening here and there, and you start getting after a while, you start not wanting to tell anybody about it because you actually start thinking you're making these things happen. Have you had that feeling?
 
 [02:33:12] Art Bell:  
 Oh, actually, there's a really, really good question. Hold on here while I get rid of this apparent echo I have. Let's see if I can get rid of it. There we go. Trying to get a million people on the air at once here is tough. I wonder how many people are either blessed or, depending on your point of view, cursed with the kind of abilities that man is talking about, and just never say a doggone thing to anybody, or else do maybe they do once or twice and then decide telling people's not such a good idea.

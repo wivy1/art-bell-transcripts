@@ -1855,10 +1855,10 @@ All right. Well, it's a reasonable question, actually. There obviously is very m
 Well, it's just what the Bible talks about in Genesis 6, and also what Jesus warned us of. In fact, in warning us about them, he said he emphasized the role of deception. He both opens and closes his remarks to be careful that you're not deceived, and the whole UFO thing is very real, but it's also very much involved in attempting to see this. The Bible says a great deal. It anticipates every major scientific discovery we've made. The whole point, the whole relevance of the Bible, is its ability to describe history in advance before it happens. And so, it shouldn't surprise us that our very scenarios today, geopolitical as well as scientific, are very much the subject of the biblical focus.
 
 [02:28:10] Art Bell:  
-By the way, are the two of you aware of the Michael Drosnin effort? Yes,
+By the way, are the two of you aware of the Michael Drosnin effort?
 
 [02:28:14] Chuck Missler:  
-Very much so. In fact, I've got a manuscript in publication should be out this summer called Cosmic Codes: Hidden Messages from the Edge of Eternity, which is an attempt to deal with the confusion that Drosnin's book has created.
+Yes, very much so. In fact, I've got a manuscript in publication should be out this summer called Cosmic Codes: Hidden Messages from the Edge of Eternity, which is an attempt to deal with the confusion that Drosnin's book has created.
 
 [02:28:28] Art Bell:  
 Well, is Drosnin right or wrong? Is it there or isn't it? I mean, it's mathematical or it's not.

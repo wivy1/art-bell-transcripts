@@ -1291,7 +1291,17 @@ I run in my living room. I get out of eyesight, and my heart's pounding. And I, 
 [01:11:42] Caller 1 (Doug):  
 Uh huh. So I'm there for a couple minutes. I, I look. I go back. I look. Peek around the corner. They're gone. About three days later, it's about the same time, about an hour before sunrise. I'm sound asleep again, and I wake up, and there's someone illuminated in white light, standing on the side of my bed, my the left side of my bed, and my bed was against the wall. There shouldn't have been enough room for him to stand there.
 
-So I go to jump out of bed, and something slams me back on the bed. And my I'm on my knees on the bed, and I'm about a foot and a half away from this thing. And something starts guiding my eyes. My eyes go up to up his body from like the thigh up,
+[01:12:10] Art Bell:  
+Uh-huh.
+
+[01:12:11] Caller 1 (Doug):  
+So I go to jump out of bed, and something slams me back on the bed.
+
+[01:12:15] Art Bell:  
+Ah.
+
+[01:12:16] Caller 1 (Doug):  
+And my I'm on my knees on the bed, and I'm about a foot and a half away from this thing. And something starts guiding my eyes. My eyes go up to up his body from like the thigh up,
 
 [01:12:30] Art Bell:  
 Right,

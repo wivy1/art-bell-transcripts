@@ -533,7 +533,19 @@ Well, again, for thousands, for hundreds at least, if not thousands of years, th
 Well, look, America has taken a lot of humanity out of medicine. Period. There's no question about it.
 
 [00:48:52] Mark Smith:  
-Oh gosh, incredible. That's basically what my next book is about: is trying to get some of the humanity back into it. Although I got it, I got to give them credit. You know, you hit them over the head with a two by four often enough, and they start to pay attention. You know, right here where I'm calling from, Falls Church, Virginia. I mean, I'm right next door to the National Institutes of Health in Bethesda, Maryland. Your tax dollars at work. Yep. A lot of mainline medical schools and even government medical government institutions have devoted millions of dollars in just the last couple of years to research these alternative medical therapies, and it's amazing what they're finding. For instance, here's you know your tax dollars at work at the National Institute of Health Alternative Medical Center. They have found that if you pray, and for want of a better term, but if you send this loving energy, if you will, to petri dishes filled with slime molds, the slime mold that gets prayed for or loved, if you will, grows three to four times faster than petri dishes that don't get prayed.
+Oh gosh, incredible. That's basically what my next book is about: is trying to get some of the humanity back into it. Although I got it, I got to give them credit. You know, you hit them over the head with a two by four often enough, and they start to pay attention. You know, right here where I'm calling from, Falls Church, Virginia. I mean, I'm right next door to the National Institutes of Health in Bethesda, Maryland.
+
+[00:49:15] Art Bell:  
+That's right.
+
+[00:49:15] Mark Smith:  
+Your tax dollars at work.
+
+[00:49:17] Art Bell:  
+Yep.
+
+[00:49:18] Mark Smith:  
+A lot of mainline medical schools and even government medical government institutions have devoted millions of dollars in just the last couple of years to research these alternative medical therapies, and it's amazing what they're finding. For instance, here's you know your tax dollars at work at the National Institute of Health Alternative Medical Center. They have found that if you pray, and for want of a better term, but if you send this loving energy, if you will, to petri dishes filled with slime molds, the slime mold that gets prayed for or loved, if you will, grows three to four times faster than petri dishes that don't get prayed.
 
 [00:50:09] Art Bell:  
 Wow, that's amazing.

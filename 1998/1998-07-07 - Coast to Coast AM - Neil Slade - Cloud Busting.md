@@ -218,7 +218,13 @@ Nelson J in Santa Ana writes, "Dateline Santa Ana. Art, welcome back to the Unit
 Hi.
 
 [00:22:20] Art Bell:  
-Hi there. Hi. Hi. We got that out of the way. Where are you?
+Hi there.
+
+[00:22:21] Caller 4 (Arianne):  
+Hi.
+
+[00:22:22] Art Bell:  
+Hi. We got that out of the way. Where are you?
 
 [00:22:25] Caller 4 (Arianne):  
 I am in Seattle, Washington.
@@ -1900,8 +1906,11 @@ We're very gently condensing water vapor over the northeast corner of Florida. W
 [02:02:28] Art Bell:  
 All right, all right, we've got to hold it right there. Everybody, do that right now. I mean that. Face toward Florida, whatever direction it is from you, and do as Neil instructed. Let's try it now.
 
-[02:02:53] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network. From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[02:02:53] Announcer (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+
+[02:04:19] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:04:57] Art Bell:  
 Once again, here I am. All right, listen to me very carefully. I there are not that many times that I really want to jump into an experiment, but let us try it. No guarantee of success, but your cooperation might make it happen. It's a worthwhile experiment. You've listened to Neil tell you how you can click your now amygdala. Is that correct, Neil?

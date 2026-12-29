@@ -239,10 +239,10 @@ Right. Yeah. Yes. For you know the graveyard shift. Oh, you're very popular. Ver
 If you had an opportunity to vote today to stay out and wait for all this to come true, how would you vote?
 
 [00:31:42] Caller 2 (Jeff):  
-How would I vote?
+How would I vote? Well-
 
 [00:31:43] Art Bell:  
-Well, how would you vote? Yeah, if you were given that opportunity.
+How would you vote? Yeah, if you were given that opportunity.
 
 [00:31:46] Caller 2 (Jeff):  
 Okay. Well, I just received today, as a matter of fact, a big package from UPS, overnighted. No, Priority Mail from the post office, from the postal service.

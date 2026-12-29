@@ -3617,10 +3617,10 @@ All right, that's 1-800-350-4639. 1-800-350-4639. And yeah, obviously.
 And we have plenty of time, sir.
 
 [03:49:17] Art Bell:  
-If it's jammed, just give it a try later today. You know, when you wake up or whatever. East of the Rockies, you're on the air with Richard C. Hoagland. Not a lot of time.
+If it's jammed, just give it a try later today. You know, when you wake up or whatever. East of the Rockies, you're on the air with Richard C. Hoagland. Not a lot of time. Hello.
 
 [03:49:26] Caller 11:  
-Hello. Good morning, Art. Richard, thanks a lot for squeezing the call in.
+Good morning, Art. Richard, thanks a lot for squeezing the call in.
 
 [03:49:29] Art Bell:  
 Sure.

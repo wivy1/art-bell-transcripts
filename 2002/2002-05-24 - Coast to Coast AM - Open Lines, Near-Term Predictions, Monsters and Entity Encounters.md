@@ -1183,7 +1183,19 @@ And it started moving towards me. It was totally three-dimensional. It was so cl
 In other words, it had as much substance as somebody you would normally see in a room.
 
 [01:18:13] Caller 12:  
-Exactly. But it had a little bit of a glow around it. That was the only difference. Oh. And it started moving towards me, and we had eye contact. And I couldn't move. I was totally fascinated by it. I was more fascinated than I was frightened at the time. But I knew this thing could get me if it wanted to because it was right beside me. And its face, as it moved towards me, it was opening its mouth, and I could see these jagged, sharp teeth.
+Exactly. But it had a little bit of a glow around it. That was the only difference.
+
+[01:18:18] Art Bell:  
+Oh.
+
+[01:18:19] Caller 12:  
+And it started moving towards me, and we had eye contact. And I couldn't move. I was totally fascinated by it. I was more fascinated than I was frightened at the time.
+
+[01:18:31] Art Bell:  
+Huh.
+
+[01:18:32] Caller 12:  
+But I knew this thing could get me if it wanted to because it was right beside me. And its face, as it moved towards me, it was opening its mouth, and I could see these jagged, sharp teeth.
 
 [01:18:44] Art Bell:  
 Oh.
@@ -1513,7 +1525,13 @@ And I finally let out a little.
 You knew you were asleep, though.
 
 [01:36:21] Caller 14:  
-Yes, but this is, but it was so dark, and I was like a dream within a dream. You wake up and you're still in a dream, and I so I let out a little yelp or something, and it went away. But just a short time later, within the month, it happened again. But this time, I couldn't wake up, and it had gone all the way. And when I woke up, I smelled funny smell like ether. Okay, and then I checked all the doors and windows and everything, and there was no way nobody could have gotten in or anything like that.
+Yes, but this is, but it was so dark, and I was like a dream within a dream. You wake up and you're still in a dream, and I so I let out a little yelp or something, and it went away. But just a short time later, within the month, it happened again. But this time, I couldn't wake up, and it had gone all the way.
+
+[01:36:45] Art Bell:  
+Okay.
+
+[01:36:45] Caller 14:  
+And when I woke up, I smelled funny smell like ether. Okay, and then I checked all the doors and windows and everything, and there was no way nobody could have gotten in or anything like that.
 
 [01:36:57] Art Bell:  
 And you said there was a third.

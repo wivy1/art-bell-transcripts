@@ -702,10 +702,10 @@ Well I think you've stated it well when we go in like that we do make mistakes w
 It's more for my benefit. In that process of obeying God to take His message to the outermost parts of the Earth, that gives God the opportunity to transform my character. And if necessary, I think God's going to tolerate a few mistakes, kind of like how we raise our children. You have to let them fail a few times before they really get the training that's necessary. So I think if we realize that we're going, not so much to save those souls, not so much to make ourselves look good in God's eyes, but to realize that this is going to benefit me in terms of transforming my character into that of Jesus Christ, then we'll have a less likelihood to make some of the catastrophic errors that you're reporting.
 
 [01:26:29] Art Bell:  
-All right, let's go to the phones. I've monopolized your time long enough. First-time caller line, you're on the air with doctors Ross and Rana.
+All right, let's go to the phones. I've monopolized your time long enough. First-time caller line, you're on the air with doctors Ross and Rana. Hello.
 
 [01:26:38] Caller 1 (Mark):  
-Hello. Hello.
+Hello.
 
 [01:26:38] Art Bell:  
 Hi. Where are you?

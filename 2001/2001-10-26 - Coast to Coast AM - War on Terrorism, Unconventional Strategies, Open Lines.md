@@ -835,10 +835,16 @@ It will certainly encourage many volunteers. I can tell you that.
 That will be interesting to see.
 
 [00:49:54] Art Bell:  
-Yes. All right, sir. Thank you very much. Yes, many volunteers. Many will say that they have the power to do this or that, but then again, I, you know, you could argue, well, if they do, then why aren't they doing it now? Well, maybe they don't want to use their power for that. So I don't know. There may be people walking around like that out there. If a human being had a truly superior, important power, the odds are, you know, they would not tell other human beings about it, because surely somebody would then want to dissect them and find out exactly why they can do what they can do, or worse yet, even kill them because of envy or, you know, whatever. Wildcard line, you're on the air.
+Yes. All right, sir. Thank you very much. Yes, many volunteers. Many will say that they have the power to do this or that, but then again, I, you know, you could argue, well, if they do, then why aren't they doing it now? Well, maybe they don't want to use their power for that. So I don't know. There may be people walking around like that out there. If a human being had a truly superior, important power, the odds are, you know, they would not tell other human beings about it, because surely somebody would then want to dissect them and find out exactly why they can do what they can do, or worse yet, even kill them because of envy or, you know, whatever. Wildcard line, you're on the air. Hello.
 
 [00:50:40] Caller 14 (Stu):  
-Hello. Hello. Hello. Art.
+Hello?
+
+[00:50:40] Art Bell:  
+Hello.
+
+[00:50:41] Caller 14 (Stu):  
+Art?
 
 [00:50:42] Art Bell:  
 Yes.
@@ -1243,16 +1249,22 @@ All right, sir. Thank you, and thank you for calling. No, he's right. In fact, t
 This is positive music for you. Think out of the box. That's your job tonight. The Pentagon even wants you to do it. And tell us all, how do we win this war?
 
 [01:08:01] Art Bell:  
-All right, out of the box thinking continues. First-time caller line, you're on the air.
+All right, out of the box thinking continues. First-time caller line, you're on the air. Hi.
 
 [01:08:07] Caller 19 (John):  
-Hi. Hi, this is John, Peoria, Illinois.
+Hi, this is John, Peoria, Illinois.
 
 [01:08:09] Art Bell:  
 Hello, John. How are you doing?
 
 [01:08:10] Caller 19 (John):  
-Not too bad, yourself. Okay. I've got a, it's kind of in depth, but a way to get rid of Osama and all his buddies.
+Not too bad, yourself?
+
+[01:08:11] Art Bell:  
+Okay.
+
+[01:08:12] Caller 19 (John):  
+I've got a, it's kind of in depth, but a way to get rid of Osama and all his buddies.
 
 [01:08:17] Art Bell:  
 Well, give it to us as briefly as possible.
@@ -1879,13 +1891,19 @@ Yes.
 About the violence. Now we didn't meet violence with violence in the past when we had these attacks taken upon us, and that's what I believe led to September 11th because they have no respect for us. There's a saying, "Fear is respect," and they don't have respect for us because they do not fear us. We haven't responded the way we should have in the past.
 
 [01:34:41] Art Bell:  
-No, you're right. No, I've got it. I've got it, sir. Thank you very much. We should instill fear in them. I really don't have a problem with that. They are certainly doing that with us, aren't they? They are terrorizing us, and so I'm not beyond terrorizing them. I would rather restrict my terror to those responsible or those extremists. But the right kind of message in the sky would go directly to that group because they're the ones who would grasp it. Right. Allah. Look at him; he's in the sky. Maybe. Wildcard line, you're on the air. Hello,
+No, you're right. No, I've got it. I've got it, sir. Thank you very much. We should instill fear in them. I really don't have a problem with that. They are certainly doing that with us, aren't they? They are terrorizing us, and so I'm not beyond terrorizing them. I would rather restrict my terror to those responsible or those extremists. But the right kind of message in the sky would go directly to that group because they're the ones who would grasp it. Right. Allah. Look at him; he's in the sky. Maybe. Wildcard line, you're on the air. Hello. Hello?
 
 [01:35:25] Caller 27 (Janet):  
-Hello. Hello, are you talking to me?
+Hello, are you talking to me?
 
 [01:35:27] Art Bell:  
-I am talking to you. Yes. Okay. Where are you?
+I am talking to you. Yes.
+
+[01:35:29] Caller 27 (Janet):  
+Okay.
+
+[01:35:29] Art Bell:  
+Where are you?
 
 [01:35:30] Caller 27 (Janet):  
 I'm in Minneapolis.
@@ -3037,10 +3055,10 @@ Yeah, see you later.
 Right next here.
 
 [02:25:01] Art Bell:  
-Right, that's a good one. She really is right about that. Bats would seek out caves, and if you put locator beacons, and we've got plenty of satellites that could tell you where that bat is going, the signal might disappear at that point, but it would be obvious, or at least highly probable, that they went into a cave. God, that's a good idea. First-time caller line, you're on the air.
+Right, that's a good one. She really is right about that. Bats would seek out caves, and if you put locator beacons, and we've got plenty of satellites that could tell you where that bat is going, the signal might disappear at that point, but it would be obvious, or at least highly probable, that they went into a cave. God, that's a good idea. First-time caller line, you're on the air. Hi.
 
 [02:25:31] Caller 43 (Stuart):  
-Hi. Hi, this is Stuart from Talkeetna, Alaska.
+Hi, this is Stuart from Talkeetna, Alaska.
 
 [02:25:35] Art Bell:  
 Hi, Stuart.
