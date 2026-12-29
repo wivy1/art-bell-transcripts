@@ -1751,7 +1751,13 @@ Okay, do it again.
 That's CAUS, C-A-U-S, 8624 East San Bruno Drive, Scottsdale, Arizona 85258. So whether you're online or offline, you can be kept aware of what CAUS is doing.
 
 [01:43:52] Art Bell:  
-All right, I didn't get the zip code. Eight-
+All right, I didn't-
+
+[01:43:53] Peter Gersten:  
+Go ahead.
+
+[01:43:53] Art Bell:  
+I didn't get the zip code. Eight-
 
 [01:43:54] Peter Gersten:  
 Eight five two five eight.

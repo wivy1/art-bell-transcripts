@@ -254,10 +254,10 @@ Well, I mean, noticing it enough ahead of time, you know, allows you to get to d
 You're right. I suppose you're right.
 
 [00:24:26] Art Bell:  
-You're
+Yeah.
 
 [00:24:26] Caller 1:  
-Right.
+You're right.
 
 [00:24:26] Art Bell:  
 All right. Well, thank you, and have a good morning. Maybe I've seen too many movies, you know, but I have this vision in my mind of this, and I think the movies have put it there. Even NASA's put it there, of this giant tumbling black rock about the size of Manhattan. That's what the movies have done to me. Of course, they've got that new new little thing in an orbit around one of these black rocks, and that's what it looks like: is a giant black rock tumbling through space, coming head on for Earth. Since we've now recognized, they say, what about 1 out of 10 of these things that would potentially be headed for Earth, identified their orbits and so forth. What are the odds? Well, they're not in our favor. If there is one tumbling in our direction, the first we'd probably know of it would be when we looked up and saw a bright flash in the sky, a really bright flash in the sky. That's what I think, but that's me. West of the Rockies, you're on the air. Good morning.
@@ -392,10 +392,10 @@ Yeah, I know.
 You know this?
 
 [00:29:22] Art Bell:  
-Oh yeah, I know that. But it doesn't change a thing. In other words, it's so clearly there. You can call it an accident of the stars combined with the background and the lighting, and you'd be correct. But you'd also be correct if you stood back and looked at it and said, "Hey, man, look at the demon." But that's the
+Oh yeah, I know that. But it doesn't change a thing. In other words, it's so clearly there. You can call it an accident of the stars combined with the background and the lighting, and you'd be correct. But you'd also be correct if you stood back and looked at it and said, "Hey, man, look at the demon."
 
 [00:29:49] Caller 3 (Mike):  
-Beauty. That's not the beauty of it. But that's the irony of it. Is that although it is comprised of physical stars on a flag,
+But that's the beau- That's not the beauty of it. But that's the irony of it. Is that although it is comprised of physical stars on a flag,
 
 [00:29:59] Art Bell:  
 Yes,
@@ -1343,19 +1343,19 @@ We're not quite in the boondocks. We're near the edges of the city, as it were, 
 Right, but fewer though. Many, many fewer.
 
 [01:32:52] Seth Shostak:  
-Well, sure, but there's still billions. So you know billions
+Well, sure, but there's still billions. So, you know-
 
 [01:32:55] Art Bell:  
-And billions
+Okay.
 
-[01:32:56] Seth Shostak:  
-Even.
+[01:32:55] Seth Shostak:  
+Billions and billions even.
 
 [01:32:56] Art Bell:  
-All right,
+All right, all right.
 
 [01:32:57] Seth Shostak:  
-All right. So that's you know not such a small number. Now, the thing is that there are going to be, you know, astronomers on some of those planets who are going to be interested in studying the center of our Milky Way galaxy because it's a very interesting place.
+So that's you know not such a small number. Now, the thing is that there are going to be, you know, astronomers on some of those planets who are going to be interested in studying the center of our Milky Way galaxy because it's a very interesting place.
 
 [01:33:10] Art Bell:  
 Oh, oh!
@@ -2059,7 +2059,7 @@ Well, actually, I wasn't inside.
 Now,
 
 [02:15:34] Seth Shostak:  
-Some people were. But the interesting thing was, about six or eight hours into this, I got a call from one of the science writers at the New York Times, and he said, "Hi, Seth. I understand you guys are following an interesting signal. You want to tell me about it?" Now, I think that's interesting because, although the feds never showed any interest in this, the New York Times sure did.
+But some people were. But the interesting thing was, about six or eight hours into this, I got a call from one of the science writers at the New York Times, and he said, "Hi, Seth. I understand you guys are following an interesting signal. You want to tell me about it?" Now, I think that's interesting because, although the feds never showed any interest in this, the New York Times sure did.
 
 [02:15:56] Seth Shostak:  
 And what we told them was, "Well, look, you know, everything we found so far has been interference. So, you know, we'll call you back in a couple of hours." And as it turned out, within a couple of hours, we began to get suspicious that this was the SOHO satellite, which it turned out to be. But the bottom line are two two lessons came out of this. One, you can be sure that the media will know about this before anybody else. And two, when you find a signal, it isn't like in Contact or any of the other movies where suddenly from one moment to the next, it's an aha, we got it.

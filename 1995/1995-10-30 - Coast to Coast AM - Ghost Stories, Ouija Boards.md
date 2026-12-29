@@ -294,7 +294,13 @@ We started down the road and it just got real foggy, just like it just set down,
 And it just lays down, yeah.
 
 [00:36:04] Caller 3 (Tony):  
-And it just laid down on the road. Sure. Well, while we're going down through there, got to go on and talking about people that pick up hitchhikers, and the next thing you know, they'll turn over, be talking to them, turn around, and they won't be there in the car.
+And it just laid down on the road.
+
+[00:36:06] Art Bell:  
+Sure.
+
+[00:36:07] Caller 3 (Tony):  
+Well, while we're going down through there, got to go on and talking about people that pick up hitchhikers, and the next thing you know, they'll turn over, be talking to them, turn around, and they won't be there in the car.
 
 [00:36:22] Art Bell:  
 Many stories like that.
@@ -481,7 +487,19 @@ And of course, you know, the first person you call up from the dead is George Wa
 Oh, really poor idea.
 
 [00:44:44] Caller 4 (Casey):  
-Yeah. And next thing you know, we heard a gust of wind, and the front door. We had a vestibule at the front of the house, and just a flimsy door, and that swung shut, so it would have taken a taken an action of somebody pulling it or suction, you know, a really strong breeze or something to shut the door. Sure. And we got startled and we ran over there and didn't see anything, and we flicked on the light and the light didn't work, so
+Yeah. And next thing you know, we heard a gust of wind, and the front door. We had a vestibule at the front of the house, and just a flimsy door, and that swung shut, so it would have taken a taken an action of somebody pulling it or suction, you know, a really strong breeze or something
+
+[00:45:09] Art Bell:  
+Sure.
+
+[00:45:10] Caller 4 (Casey):  
+to shut the door.
+
+[00:45:11] Art Bell:  
+Sure.
+
+[00:45:12] Caller 4 (Casey):  
+And we got startled and we ran over there and didn't see anything, and we flicked on the light and the light didn't work, so
 
 [00:45:22] Caller 4 (Casey):  
 We went to get a light bulb. We put it in, and we had like a two-by-four carpet in the vestibule, and the impression left on the carpet was the trident, the devil's spear, you know, the pitchfork.
@@ -842,7 +860,13 @@ Right, right, yeah. Once it's done its full transformation, crossover, yeah. But
 So, how? What would you advise people out there about Ouija boards?
 
 [01:05:02] Caller 7 (Dennis):  
-Well, first of all, there are several good books out there. If you're really determined to use one, read the books on it first. The best thing to do is to, you know, one of the most common questions, if you get a negative-oriented spirit, one of the most common questions that it will ask is, "Can I come in?" And never think that it's referring to coming into the room or into your home or whatever. When it's asking that question, it's wanting to come into you. Oh. And you always say no. And if you get a question like that, I would suggest that you stop and don't mess with it anymore.
+Well, first of all, there are several good books out there. If you're really determined to use one, read the books on it first. The best thing to do is to, you know, one of the most common questions, if you get a negative-oriented spirit, one of the most common questions that it will ask is, "Can I come in?" And never think that it's referring to coming into the room or into your home or whatever. When it's asking that question, it's wanting to come into you.
+
+[01:05:37] Art Bell:  
+Oh.
+
+[01:05:38] Caller 7 (Dennis):  
+And you always say no. And if you get a question like that, I would suggest that you stop and don't mess with it anymore.
 
 [01:05:46] Art Bell:  
 Okay, okay. Thank you very much for the call. There are many out there who probably ought not mess around with this kind of thing at all. It's very serious. It's not a joke. A Ouija board is simply an instrument. My opinion now, it may be a particularly powerful instrument, but you can invite these sorts of forces in with or without a Ouija board. And my advice to you is, don't do it. Like an unwelcome in-law coming to visit, it might not leave.
@@ -1549,9 +1573,13 @@ Ouija board. The servant said he would talk to the corpse every night and have c
 Some other voice. The corpse, I presume. Oh, my God.
 
 [01:50:31] Caller 16:  
-And so, as I say, no one would go into this room for many years. Eventually, the glass coffin did arrive. They did bury her in Metairie Cemetery in New Orleans. She's still there to this day in the crypt.
+And so, as I say, no one would go into this room for many years. Eventually, the glass coffin did arrive. They did bury her in Metairie Cemetery in New Orleans. She's still there to this day in the crypt. And -
 
-And did that? Did that end it? No, because for up till this, up until the 1970s, all my relatives who would go to visit this house would not visit that room. They still said that cold area was still there. They could still feel the presence. I remember going there as a child with my aunt. My aunt had shaky legs; she wouldn't even walk up the stairs. They could hear the squeaky wheels of the wheelbarrow at night of the wheelbarrow that was supposed to air out the corpse. They could still hear that in the 1960s and '70s. And there was a portrait that they couldn't photograph.
+[01:50:47] Art Bell:  
+Did that - did that end it?
+
+[01:50:49] Caller 16:  
+No, because for up till this, up until the 1970s, all my relatives who would go to visit this house would not visit that room. They still said that cold area was still there. They could still feel the presence. I remember going there as a child with my aunt. My aunt had shaky legs; she wouldn't even walk up the stairs. They could hear the squeaky wheels of the wheelbarrow at night of the wheelbarrow that was supposed to air out the corpse. They could still hear that in the 1960s and '70s. And there was a portrait that they couldn't photograph.
 
 [01:51:29] Art Bell:  
 Is this something that your family will not talk about?
@@ -1751,7 +1779,13 @@ Oh, not that bizarre actually. We were up in the mountains, probably 20 miles fr
 Yes.
 
 [02:01:39] Caller 18:  
-Way out on a logging road, up in a clear cut, someplace we used to go, you know, just for the weekend or something, where nobody'd be around. Sure. We're up there, and me and my me and this girl went walking down the road, and my friend was sitting up by the campfire, and we come back about 10, 15 minutes later, and he's in the car hiding. Huh. I know he's probably got tired and went to sleep.
+Way out on a logging road, up in a clear cut, someplace we used to go, you know, just for the weekend or something, where nobody'd be around.
+
+[02:01:46] Art Bell:  
+Sure.
+
+[02:01:47] Caller 18:  
+We're up there, and me and my me and this girl went walking down the road, and my friend was sitting up by the campfire, and we come back about 10, 15 minutes later, and he's in the car hiding. Huh. I know he's probably got tired and went to sleep.
 
 [02:02:00] Art Bell:  
 Yeah.
@@ -2116,7 +2150,13 @@ During the night, oh, maybe 5:00 a.m., I'm not sure exactly. The fire alarm went
 Sure.
 
 [02:15:04] Caller 21:  
-The next morning. Sure. So I, you know, threw on my raincoat. We always kept a raincoat and shoes handy because the alarm went off so frequently, and headed out the front door.
+The next morning.
+
+[02:15:05] Art Bell:  
+Sure.
+
+[02:15:05] Caller 21:  
+So I, you know, threw on my raincoat. We always kept a raincoat and shoes handy because the alarm went off so frequently, and headed out the front door.
 
 Coming, I was watching for them as I went out, and I saw them coming back in, and they were ahead of me, and I tried to you know push through the crowd and catch up to them, and as they were getting, they had gotten on the elevator, and just before the elevator closed, I got close enough to see them, and they were looking you know facing forward, and they just they were white as a sheet. They looked like you know some of the shock victims that you see sometimes on Red Cross disaster films.
 
@@ -2386,23 +2426,25 @@ In, I'm sorry. Into a what?
 A pizza.
 
 [02:29:43] Art Bell:  
-Oh, a pizza.
+Oh, a pi-
 
-[02:29:44] Caller 24:  
-A restaurant.
+[02:29:43] Caller 24:  
+Pizza, a restaurant.
 
 [02:29:44] Art Bell:  
-I understand. Okay. Into a restaurant.
+Oh, I understand. Okay.
 
-Interesting
+[02:29:45] Caller 24:  
+Into a restaurant.
+
+[02:29:47] Art Bell:  
+Interesting number.
 
 [02:29:47] Caller 24:  
-Number.
-
 And I worked there.
 
 [02:29:48] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:29:48] Caller 24:  
 And there was this huge fireplace close to the kitchen, but it hadn't been used for years. There was no reason to, but you could. you could hear the flames crackling in it and feel heat from it, but there wasn't anything there.

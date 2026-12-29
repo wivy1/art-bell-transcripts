@@ -465,10 +465,10 @@ Yes.
 And how it could have been built, but first I want to give you an update about my cow.
 
 [00:34:02] Art Bell:  
-Your
+Your... Excuse me.
 
 [00:34:02] Caller 6 (Undead Quake Guy):  
-Excuse me. I called in a week or two ago when you had the witch on.
+I called in a week or two ago when you had the witch on.
 
 [00:34:09] Art Bell:  
 Okay.
@@ -1026,7 +1026,13 @@ Good. Good morning, Art. It's New Jersey. How are you tonight, sir?
 I'm okay.
 
 [00:54:44] Caller 14:  
-Wanted to touch on a few things with you. One great Dead Air show last Friday night
+Wanted to touch on a few things with you.
+
+[00:54:46] Art Bell:  
+Yeah.
+
+[00:54:46] Caller 14:  
+One, great Dead Air show last Friday night for Halloween.
 
 [00:54:50] Art Bell:  
 Was a lot of fun.
@@ -1741,7 +1747,7 @@ Wow.
 Also, yeah, exactly, and I went wow, and all of a sudden I had a download, and that's the only way I can describe it-a
 
 [01:32:09] Art Bell:  
-Rush of information.
+A rush of information.
 
 [01:32:12] Caller 24 (Sheila):  
 Correct. And what I knew was that I was in Chicago. Now I've never been in Chicago in this life, and I knew we were going to a hotel.

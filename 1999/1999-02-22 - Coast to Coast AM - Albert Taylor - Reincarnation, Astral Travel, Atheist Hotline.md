@@ -550,7 +550,7 @@ And I've heard the evidence, but still, in all, wouldn't you think that almost e
 Well, I don't. I haven't studied every case or read about every case, but there are people who have spoken different languages. There are people who all of a sudden developed French accents or English or Irish accents. There are a lot of people who've written languages that in Arabic that they be previous to the experience had no knowledge of.
 
 [00:31:24] Art Bell:  
-That-
+That would-
 
 [00:31:24] Albert Taylor:  
 So there are some cases.
@@ -1264,7 +1264,7 @@ That's exactly what happened.
 Is it?
 
 [00:59:41] Albert Taylor:  
-It was exactly what happened, and it was a marvelous experience. And I hope that
+It was exactly what happened, and it was a marvelous experience. And I hope that they-
 
 [00:59:45] Art Bell:  
 For you maybe.

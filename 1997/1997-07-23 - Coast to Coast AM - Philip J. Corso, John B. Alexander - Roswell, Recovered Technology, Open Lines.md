@@ -200,10 +200,10 @@ I saw a body at Fort Riley, Kansas, but I put that out of my mind until I could 
 I guess that we'd better back up. Then, if you saw a body at Fort Riley, Texas, tell my audience.
 
 [00:26:40] Philip J. Corso:  
-Kansas, it was in
+Kansas, it was in Kansas.
 
-[00:26:40] Art Bell:  
-Kansas. Kansas, I'm sorry, Kansas. Tell my audience that story.
+[00:26:41] Art Bell:  
+Kansas, I'm sorry, Kansas. Tell my audience that story.
 
 [00:26:44] Philip J. Corso:  
 Well, what it was, I was appointed one night post duty officer. Actually, lately there have been some criticisms. They said that the security was lax at Fort Riley. If I did that, but I was the security officer that night, or the post duty officer, and people know the army know that when you're appointing post duty officer, you're responsible for all the guards and security all that night, and the post.

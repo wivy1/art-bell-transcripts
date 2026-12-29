@@ -1622,22 +1622,28 @@ Not in so many words. Didn't ask me. I asked me what type of software I used to 
 Right.
 
 [01:00:21] Keith Laney:  
-You have to clean them up, and I have software that does this, provided by my good friend Robert Shepard.
-
-[01:00:26] Richard C. Hoagland:  
-Okay,
-
-[01:00:26] Keith Laney:  
-And he made
+You have to clean them up, and I have software that does this, provided by my good friend Robert Shepard. Okay, and he made-
 
 [01:00:27] Richard C. Hoagland:  
-You know what a MOC image is, don't you?
+You know what a MOC image is, don't you, Art? M-O-C.
 
-[01:00:28] Art Bell:  
+[01:00:29] Keith Laney:  
+Mars Global Surveyor images.
+
+[01:00:32] Richard C. Hoagland:  
+It's Malin's camera, the Mars-
+
+[01:00:33] Art Bell:  
 Right.
 
-[01:00:29] Richard C. Hoagland:  
-Mars Global Surveyor images. It's Malin's camera, the Mars Orbiter Camera of Mars Global Surveyor, MOC, "mock."
+[01:00:33] Richard C. Hoagland:  
+Orbital Camera-
+
+[01:00:34] Art Bell:  
+Okay.
+
+[01:00:34] Richard C. Hoagland:  
+On Mars Global Surveyor, M-O-C, "mock."
 
 [01:00:37] Art Bell:  
 Right.
@@ -3722,7 +3728,13 @@ Did we try what?
 Did you try to talk to one of these individuals in person?
 
 [02:38:48] Richard C. Hoagland:  
-They won't talk to me. Don't you understand? I'm persona non grata. They won't even take. They won't even take calls from me. No, no. That's why we are reduced to email, the modern mode of communications. Now you can check, you know, whether an email is coming from Christensen's office or not.
+They won't talk to me. Don't you understand? I'm persona non grata with these people.
+
+[02:38:52] Art Bell:  
+They won't even take, they won't even take calls from you.
+
+[02:38:54] Richard C. Hoagland:  
+No, no. That's why we are reduced to email, the modern mode of communications. Now you can check, you know, whether an email is coming from Christensen's office or not.
 
 [02:39:05] Art Bell:  
 Well,

@@ -995,7 +995,7 @@ Well, Katharina, it's a bless- it's a pleasure to hear how well adjusted you are
 Oh, thank you.
 
 [01:19:17] Caller 5 (Fitz):  
-And I would say this on your next journey, tell them that you want something in return for your cooperation. Tell them you want some knowledge about the coming Earth changes, or any information about- concerning a-
+And I would say this on your next journey, tell them that you want something in return for your cooperation. Tell them you want some knowledge about the coming Earth changes, or any information about a- concerning a planet.
 
 [01:19:31] Katharina Wilson:  
 I think you have a good point. Maybe I am a little too obedient, and I, you know, could probably incubate some questions if I feel or sense their presence again. I think that's probably a good step for me to take.

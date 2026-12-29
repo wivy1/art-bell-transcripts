@@ -1240,7 +1240,13 @@ They're not as common now as they were in the 1970s and 1980s, but we still get 
 Oh, I understand. I just, you know, you like in any crime, you look at means and opportunity and motive, and you look for motive. And I just cannot imagine a scenario where our military needs to pluck cows from farmers' fields or cut them up in the fields. It just doesn't make sense. If they want a farm, they can buy a farm. Bob can do- they can do it. If they need a farm, if they need cows, they can get cows. It just it doesn't make sense, Colm.
 
 [01:45:06] Colm A. Kelleher:  
-Well, we've heard the theory that maybe there's a squad of where military people are trained to kill. You know, in other words, assassination training, where the object of the exercise is to train people to carry out silent assassinations that are close to you know houses, and that these animals are victims of training exercises. But again, that's far-fetched. In other words, that's breaking the law. That's a- that's outside the normal procedure that we know about in terms of military operations, but that's certainly one theory. And we've heard any number of wild theories, but we do know that there's sufficient evidence and sufficient documentation to implicate that the military is at least extremely interested. At the very least, it's monitoring the animal mutilation phenomenon.
+Well, we've heard the theory that maybe there's a squad of where military people are trained to kill. You know, in other words, assassination training, where the object of the exercise is to train people to carry out silent assassinations that are close to you know houses, and that these animals are victims of training exercises. But again, that's far-fetched. In other words,
+
+[01:45:42] Art Bell:  
+Boy, I'll say.
+
+[01:45:43] Colm A. Kelleher:  
+that's breaking the law. That's a- that's outside the normal procedure that we know about in terms of military operations, but that's certainly one theory. And we've heard any number of wild theories, but we do know that there's sufficient evidence and sufficient documentation to implicate that the military is at least extremely interested. At the very least, it's monitoring the animal mutilation phenomenon.
 
 [01:46:12] Art Bell:  
 Well, call me wild and crazy, but the one that I always bought into was aliens, and the reason environmental monitoring. In other words, when you begin looking at the reproductive systems and organs of cows, you're looking at perhaps a pretty good read on the state of the environment in any given area, and I always imagined that one.
@@ -1998,7 +2004,13 @@ Ooh!
 It's been on CNN, and if I'm seeing it correctly, I believe it is in exactly the area and above ground, just the way Ed Dames said it would be. We'll nail that down further, but my jaw dropped when I saw that on CNN.
 
 [02:39:17] Caller 9 (Len):  
-Well, that'd be interesting. Yes. Yep. Okay, but there's a couple things that I'd like to clear up or clarify. What he explained was the it doesn't make sense to me of being the ghost. Where he said something about if you put the a light source between the shadow people and the light source, that's what causes the ghost image or whatever. There.
+Well, that'd be interesting. Yes.
+
+[02:39:19] Art Bell:  
+Yep.
+
+[02:39:20] Caller 9 (Len):  
+Okay, but there's a couple things that I'd like to clear up or clarify. What he explained was the it doesn't make sense to me of being the ghost. Where he said something about if you put the a light source between the shadow people and the light source, that's what causes the ghost image or whatever. There.
 
 [02:39:43] Art Bell:  
 That's correct.
@@ -2022,7 +2034,13 @@ So you know, it's like I have questions about that.
 And whatever you believe a ghost to be, if you make eye contact with it, or its shadow, if you will, and it does a recognition and splits, that's not really ghostlike as I have had a ghost explain to me.
 
 [02:40:22] Caller 9 (Len):  
-Right. Well, that was going to be my next thing here was that these what I have experienced, are very, very passive beings. When they are being recognized as being seen, oh yeah, they hightail it out of Dodge.
+Right. Well, that was going to be my next thing here was that these what I have experienced, are very, very passive beings.
+
+[02:40:34] Art Bell:  
+Mm-hmm.
+
+[02:40:34] Caller 9 (Len):  
+When they are being recognized as being seen, oh yeah, they hightail it out of Dodge.
 
 [02:40:38] Art Bell:  
 That's right.
@@ -2656,7 +2674,13 @@ Yeah, I don't put anything past any. I'm not surprised by anything anymore.
 And I doubt a little Alcoa is going to stop them.
 
 [03:03:17] Caller 15:  
-Well, it stops the letters. Yeah. So it's the only thing I can think of. You know, if I think of something else, I'll try to call.
+Well, it stops the letters.
+
+[03:03:21] Art Bell:  
+Yeah.
+
+[03:03:21] Caller 15:  
+So it's the only thing I can think of. You know, if I think of something else, I'll try to call.
 
 [03:03:25] Art Bell:  
 I know, but it seems so antisocial. Now, if you could put it in a coating, if you were like wearing a hat or a cap or something, yeah. Put it in coating, have another cap over that, so nobody can see the foil. Because when they see the foil, right away, you know.

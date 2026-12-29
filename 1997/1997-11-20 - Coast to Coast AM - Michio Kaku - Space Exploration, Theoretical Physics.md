@@ -875,10 +875,10 @@ Short of a war that would threaten the existence of America, we're not going to 
 That's why I say that maybe we have a 10% chance of negotiating the barrier between Type Zero and Type One. Maybe a 10% chance, because humanity, as you pointed out, is very short-sighted, and the oil companies are very powerful. They control a lot of the media in this country.
 
 [01:37:11] Art Bell:  
-Now, if we are going to
+Now, if we, if we, if-
 
 [01:37:12] Michio Kaku:  
-Roll over.
+The oil companies aren't gonna roll over.
 
 [01:37:13] Art Bell:  
 Exactly. If we lived a longer span of time, if we lived three or four hundred years, or became ageless, our view would certainly begin to change, wouldn't it?

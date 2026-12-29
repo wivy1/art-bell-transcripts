@@ -881,10 +881,16 @@ It will be a lot of fun, actually, and I just think he just might be inclined to
 What percentage of what he knows would you guess he'd be able to talk about?
 
 [01:35:21] Nicholas J. Begich:  
-Quite a bit, actually. You know, because his agreements were corporate agreements, which had expirations, and you know, I mean, the things he did with military projects, he certainly can't get into. And Ben Eastlund, Doctor Eastlund has a you know big background in working in military projects going back you know Department of Energy days in the 1950s. So he's been around a long time. But I know he's been working on some applications in the area of weather modification that he thinks are interesting and things that
+Quite a bit, actually. You know, because his agreements were corporate agreements, which had expirations, and you know, I mean, the things he did with military projects, he certainly can't get into. And Ben Eastlund, Doctor Eastlund has a you know big background in working in military projects going back you know Department of Energy days in the 1950s. So he's been around a long time. But I know he's been working on some applications in the area of weather modification that he thinks are interesting and things that might be worth talking about.
 
 [01:35:48] Art Bell:  
-Can you tell us anything? I mean, obviously he's told you something. Yeah,
+Can you tell us anything? I mean, obviously he's told you something.
+
+[01:35:52] Nicholas J. Begich:  
+Yeah.
+
+[01:35:52] Art Bell:  
+Right?
 
 [01:35:53] Nicholas J. Begich:  
 Yeah, yeah. His you know the big concerns are I can tell you is from my conversations with him and then and with others is that as they get up to the energy levels are now starting to delve into, you know, you can really create some pretty dramatic effects. And you know the concern he has also is you know his work was done 20 years ago in antenna design and efficiency, and software design and efficiency, and all of that has changed, you know, dramatically since then. So when you know kind of couple all this together,

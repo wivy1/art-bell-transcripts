@@ -751,7 +751,13 @@ Of course.
 Now, if I made it safely way ahead of time and the little arms had not come down yet, you bet I'd go across.
 
 [00:55:45] Richard C. Hoagland:  
-Okay, but here's what I'm setting up. What we're seeing in this video is analogous to seeing a train, and we're moving and it's moving toward the crossing. The crossing is November 5th to 15th of this year. Now, just eyeballing it, I haven't had time because this literally erupted. You know, we all came together in the last couple, three hours, so I haven't had time to sit down to do the numbers
+Okay, but here's what I'm setting up. What we're seeing in this video is analogous to seeing a train, and we're moving and it's moving toward the crossing. The crossing is November 5th to 15th of this year. Now, just eyeballing it, I haven't had time because this literally erupted. You know, we all came together in the last couple, three hours, so I haven't had time to sit down
+
+[00:56:08] Art Bell:  
+Yep.
+
+[00:56:08] Richard C. Hoagland:  
+To do the numbers
 
 [00:56:09] Art Bell:  
 To see if there's a problem at the crossing.
@@ -2783,7 +2789,7 @@ And also, I work at the Crisis and Information Center, where I do many crisis ca
 Right.
 
 [02:37:12] Caller 5:  
-And I can tell you that what you heard was par for the course. That is what we usually encounter here in Ohio. The reason why he would let him go basically is here in Ohio we cannot keep somebody
+And I can tell you that what you heard was par for the course. That is what we usually encounter here in Ohio. The reason why he would let him go basically is here in Ohio we cannot keep somebody if there are -
 
 [02:37:31] Art Bell:  
 Who really hasn't broken a law. I mean, it did say in here the sheriff arrested him based on the concept that he was a danger he thought to himself.

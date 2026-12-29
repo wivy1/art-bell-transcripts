@@ -67,13 +67,19 @@ There were some shots fired at it, but because of its attitude, they let it come
 Broken neck.
 
 [00:20:17] Caller 1:  
-He had a broken neck. No bullet wounds. Nothing. How did he land the aircraft? There was no crack up at all.
+He had a broken neck. No bullet wounds. Nothing. How did he land the aircraft? There was no crack up at all. Plane was in perfect condition.
 
-[00:20:30] Art Bell:  
-Plane was in perfect condition. Plane landed normally.
+[00:20:31] Art Bell:  
+Plane landed normally.
 
 [00:20:32] Caller 1:  
-Plane landed normally. Well, taxied, stopped, engine stopped.
+Plane landed normally.
+
+[00:20:37] Art Bell:  
+Um, well.
+
+[00:20:39] Caller 1:  
+Taxied, stopped, engine stopped.
 
 [00:20:43] Art Bell:  
 And -
@@ -883,10 +889,10 @@ Hysterics.
 And I was told by some kids as we were leaving that that was a great act I did, a great show I put on.
 
 [00:47:38] Art Bell:  
-You put on a great show. Right.
+You put on a great show.
 
 [00:47:39] Caller 13 (Bob):  
-I didn't have a nerve to say what did I do because I didn't. I wanted them to think that I knew what I was doing, you know. So I just kept my mouth shut about it. So years later, I told a friend about this. He said, "Well, look, maybe we've got something here." He said, "I could give you a good swift kick in the ass. You go into your act. Maybe we can book the thing. Nobody has to know, you know." So we did this, and I would come out from I would be behind a partition of some sort, a curtain or something. You mean it? Nobody would see that I was getting kicked, and then I would pass out from the pain, and I would go into this act.
+Right. I didn't have a nerve- the nerve to say, "Well, what did I do?" because I didn't. I wanted them to think that I knew what I was doing, you know. So I just kept my mouth shut about it. So years later, I told a friend about this. He said, "Well, look, maybe we've got something here." He said, "I could give you a good swift kick in the ass. You go into your act. Maybe we can book the thing. Nobody has to know, you know." So we did this, and I would come out from I would be behind a partition of some sort, a curtain or something. You mean it? Nobody would see that I was getting kicked, and then I would pass out from the pain, and I would go into this act.
 
 [00:48:08] Art Bell:  
 And you would do this act, what on a weekly, nightly?
@@ -904,13 +910,19 @@ Right, and we made a lot of money, and he would never tell me what I did because
 I would imagine that there was probably permanent damage to your posterior.
 
 [00:48:46] Caller 13 (Bob):  
-I would think so. It hurts. It's still hurts.
+I would think so. It hurts. It still hurts.
 
 [00:48:48] Art Bell:  
-Where did they have to kick you? Right where the butt meets the spine. There.
+Where did they have to kick you? Right where the butt meets the spine there?
 
 [00:48:51] Caller 13 (Bob):  
-It was right in that wherever that spot was. We had to experiment a little bit. We found the right spot. It was wherever that the edge of that seat had hit me when I was in the fifth or sixth grade. He found that spot.
+Right. It was right in that wherever that spot was. We had to experiment a little bit.
+
+[00:48:56] Art Bell:  
+Be like a sweet spot.
+
+[00:48:56] Caller 13 (Bob):  
+We found the right spot. It was wherever that the edge of that seat had hit me when I was in the fifth or sixth grade. He found that spot.
 
 [00:49:00] Art Bell:  
 Yeah, it'd probably be just right there at the bottom of the spine.
@@ -4276,7 +4288,13 @@ The judge here is going to handle this himself, and I'm going to say true.
 You're absolutely right.
 
 [02:40:31] Art Bell:  
-Am I right? It was true. That's really a true story.
+Am I right?
+
+[02:40:32] Caller 84:  
+Yeah, you're right.
+
+[02:40:32] Art Bell:  
+It was really- That's really a true story.
 
 [02:40:34] Caller 84:  
 Yeah, that's a true story. I got to meet up with her someday, you know, and say, "Hey, I'm sorry about that." Just, you know, I was pissed off at women. I guess my girlfriends did look like her because I really didn't like her.
@@ -4666,10 +4684,16 @@ Hi. Hello. Steve in Phoenix.
 Yes, hi, Steve.
 
 [02:55:32] Caller 37 (Steve):  
-The X-43A breaks the sound barrier. Excuse me, Mach 7 today. Mach 7. Mach 7. You believe it? We're up that high already. Wow.
+The X-43A breaks the sound barrier. Excuse me, Mach 7 today.
 
-[02:55:41] Art Bell:  
-You know you're going to blackouts this summer. You know.
+[02:55:37] Art Bell:  
+Mach 7.
+
+[02:55:37] Caller 37 (Steve):  
+And- Mach 7. You believe it? We're up that high already.
+
+[02:55:40] Art Bell:  
+Wow. You know you're going to blackouts this summer. You know.
 
 [02:55:44] Caller 37 (Steve):  
 Yeah. Like I said earlier, 160 hours are scheduled.

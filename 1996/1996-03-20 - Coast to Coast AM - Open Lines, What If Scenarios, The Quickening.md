@@ -491,10 +491,10 @@ Yeah, I got a comment and a question for you on the situation up in New Jersey. 
 Well, then maybe she could have saved her own life.
 
 [00:53:21] Caller 7 (Bob):  
-Yeah, I read. I don't know if you've seen it before. There's an essay that came out about two or three years ago called "A Nation of Cowards," and it's the most eloquent thing I've read since Thomas Paine or Jefferson. The guy postulates that the reason society is degenerated to the point it has now-how
+Yeah, I read. I don't know if you've seen it before. There's an essay that came out about two or three years ago called "A Nation of Cowards," and it's the most eloquent thing I've read since Thomas Paine or Jefferson. The guy postulates that the reason society is degenerated to the point it has now-
 
 [00:53:37] Art Bell:  
-Can you possibly, though, possibly suggest that her not having a gun blowed the 17-year-old away would be an act of cowardice?
+How can you possibly, though, possibly suggest that her not having a gun to blow the 17-year-old away would be an act of cowardice?
 
 [00:53:49] Caller 7 (Bob):  
 Because one of the fundamental human impetus and human rights is that of self-defense.
@@ -1333,13 +1333,13 @@ Jeff from Anchorage, Alaska.
 Yes, sir.
 
 [01:46:48] Caller 20 (Jeff):  
-Ah, what if,
+Ah, what if-
 
 [01:46:51] Art Bell:  
-boy, people
+Boy, people like-
 
 [01:46:51] Caller 20 (Jeff):  
-like what if if we all originally came from Mars?
+We all- What if, if we all originally came from Mars?
 
 [01:46:59] Art Bell:  
 Oh well, then, then there should be more red dust around.
@@ -2449,13 +2449,19 @@ All right.
 Not something maybe to read over the radio.
 
 [02:41:43] Art Bell:  
-No, that's
+No, that's fine.
 
 [02:41:44] Caller 36 (Bill):  
-Fine. And you can run with it from there. All right.
+But-
+
+[02:41:44] Art Bell:  
+That's fine.
+
+[02:41:45] Caller 36 (Bill):  
+And, and you can run with it from there.
 
 [02:41:47] Art Bell:  
-Thank you very much, and by all means, do that. Yeah, it's really important that we get some little ditty on FDR's name in political arguments. That is what they're supposed to run instead of Hoagland's news conference. C-SPAN was on the fence for the last two or three days, and so we don't know. The answer is we don't know. It may be covered. It may not. The news conference will occur at 9:00 a.m. Eastern time. That is 6 o'clock in the morning here in the West. Check your channels. East of the Rockies, you're on the air. Hello.
+All right. Thank you very much, and by all means, do that. Yeah, it's really important that we get some little ditty on FDR's name in political arguments. That is what they're supposed to run instead of Hoagland's news conference. C-SPAN was on the fence for the last two or three days, and so we don't know. The answer is we don't know. It may be covered. It may not. The news conference will occur at 9:00 a.m. Eastern time. That is 6 o'clock in the morning here in the West. Check your channels. East of the Rockies, you're on the air. Hello.
 
 [02:42:29] Caller 37:  
 Hello, Art Bell.
@@ -3342,13 +3348,7 @@ What do you think is doing that?
 The media, society, liberals-lots, lots of different things you can lay blame to. But I basically, I mean, it comes down to parents taking the spending the time with the kids with the kids. That's perhaps the biggest thing, and setting setting them on the right path, and giving them good good you know a good family, good good home to come from.
 
 [03:08:27] Art Bell:  
-There you are. Well, I absolutely agree with you. I'm afraid.
-
-[03:08:30] Caller 45 (Sandman):  
-Thank you
-
-[03:08:31] Art Bell:  
-Very much.
+There you are. Well, I absolutely agree with you. I'm afraid. Thank you very much.
 
 [03:08:31] Caller 45 (Sandman):  
 Hey, one more thing.

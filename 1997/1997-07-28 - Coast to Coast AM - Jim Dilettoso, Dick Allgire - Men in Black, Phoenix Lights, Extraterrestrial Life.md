@@ -446,15 +446,27 @@ I understand.
 Ah,
 
 [00:38:20] Art Bell:  
-But surely you did not just call to be on for the first time. You had something to say, right?
+But surely
+
+[00:38:20] Caller 7:  
+No.
+
+[00:38:20] Art Bell:  
+you did not just call to be on for the first time. You had something
+
+[00:38:23] Caller 7:  
+No.
+
+[00:38:24] Art Bell:  
+to say, right?
 
 [00:38:25] Caller 7:  
 No.
 
 [00:38:25] Art Bell:  
-No. Okay.
+Okay.
 
-[00:38:25] Caller 7:  
+[00:38:26] Caller 7:  
 I called about Richard Hoagland. He's any idea on what his special event that's going to be happening this week will be?
 
 [00:38:33] Art Bell:  

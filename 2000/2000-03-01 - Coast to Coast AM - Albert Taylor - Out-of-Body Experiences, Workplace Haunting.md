@@ -1399,10 +1399,16 @@ I want to ask you something. While I've got you here, we're coming to the top of
 Mm-hmm.
 
 [01:21:03] Art Bell:  
-And it's about the origin of human beings, right? And a face on Mars,
+And it's about the origin of human beings.
+
+[01:21:07] Albert Taylor:  
+Right.
+
+[01:21:08] Art Bell:  
+And a face on Mars.
 
 [01:21:11] Albert Taylor:  
-right?
+Right.
 
 [01:21:12] Art Bell:  
 Now you know what NASA's attitude has been like about the Face on Mars, right?

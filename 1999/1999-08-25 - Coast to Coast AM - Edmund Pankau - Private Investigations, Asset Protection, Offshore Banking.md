@@ -415,7 +415,7 @@ Photographs or if they got it at the moment of explosion, like.
 Well, you know what? It-who I would be the last person to say that that could not be-to take a photograph of the instant of a nuclear detonation and to observe a portal to another dimension. Wow.
 
 [00:30:50] Caller 4 (Joe):  
-That's
+That's what the-
 
 [00:30:50] Art Bell:  
 Listen. Do me a favor and talk to your friend, will you?

@@ -1190,10 +1190,22 @@ If - yes, I believe that's where she heard. She either heard it or saw it on the
 Okay.
 
 [01:50:37] Caller 4 (Topher):  
-It has been covered here before. I mean, I remember it coming up, and I watched the news at least every other night, and I thought that was very strange. But my other reason for calling was for something I consider a little more ominous, and that is about six weeks ago or so, maybe as much as two months ago. We had, oh, um, on a weekday morning, some kind of a cloud, or I don't know exactly how to describe it, but some kind of smell slash cloud came hovering into the city, and there were actually people hospitalized, and this made all the news dozens of times, papers, TV, everything. And I thought that was very strange. But then it got weirder that it seemed to leave and then return, and it seemed to do that two or three times, if I recall. And there were hazmat-type environment teams taped up at the Capitol doing air sampling and everything. Yeah, it was really interesting.
+It has been covered here before. I mean, I remember it coming up, and I watched the news at least every other night, and I thought that was very strange. But my other reason for calling was for something I consider a little more ominous, and that is about six weeks ago or so, maybe as much as two months ago. We had, oh, um, on a weekday morning, some kind of a cloud, or I don't know exactly how to describe it, but some kind of smell slash cloud came hovering into the city, and there were actually people hospitalized, and this made all the news dozens of times, papers, TV, everything. And I thought that was very strange. But then it got weirder that it seemed to leave and then return, and it seemed to do that two or three times, if I recall. And there were hazmat-type environment teams taped up at the Capitol doing
+
+[01:51:29] Art Bell:  
+Really?
+
+[01:51:29] Caller 4 (Topher):  
+air sampling and everything. Yeah, it was
+
+[01:51:31] Art Bell:  
+Really?
+
+[01:51:31] Caller 4 (Topher):  
+quite interesting.
 
 [01:51:33] Art Bell:  
-Really? And I see that's incredibly suspicious.
+Really? And see, that's incredibly suspicious.
 
 [01:51:37] Caller 4 (Topher):  
 It is. They did all kinds of testing with the local petroleum right near the area where it apparently originated. Is quite a petroleum area, and there were some people that said, "Oh, maybe it's just the smell they put in natural gas," and you know, and I seem to remember many reports saying that they didn't think it was. They couldn't find any of that in it. But like I said, it came back and left two or three times.

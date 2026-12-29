@@ -728,7 +728,7 @@ But as my old friend Joe Campbell said about myths and all of these fantastic st
 Velcro experience
 
 [01:19:19] Phil Cousineau:  
-To you, and you've got to do something with it. Can't leave it behind.
+They stick to you, and you've got to do something with it. Can't leave it behind.
 
 [01:19:24] Art Bell:  
 That's great. All right, here we go. First-time caller line. You're on the air with Phil Cousineau. Hi.

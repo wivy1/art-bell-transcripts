@@ -385,11 +385,11 @@ Generally, and she's had cardiologists who have written to her and who have call
 [00:30:16] Art Bell:  
 I hear it now.
 
-[00:30:18] Caller 5 (Daphne):  
-No. Yeah.
+[00:30:19] Caller 5 (Daphne):  
+Nuh-uh.
 
-[00:30:22] Art Bell:  
-Now
+[00:30:20] Art Bell:  
+Yeah. Now-
 
 [00:30:22] Caller 5 (Daphne):  
 You're hearing it.

@@ -786,10 +786,10 @@ Yeah, I was like overloading the power grid because I was drawing more power tha
 Well, what got you caught? Was that what got you caught?
 
 [00:29:27] Michael Marcum:  
-No. In a nutshell, a friend of mine was at my house.
+No. In a nutshell, a friend of mine was at my house. Well-
 
 [00:29:41] Art Bell:  
-Well, somebody squealed on you.
+Somebody squealed on you.
 
 [00:29:43] Michael Marcum:  
 I don't know. I don't know what happened, but exactly, and I'll probably never know. That's in the past. I ain't really worried about that now. But what happened was a friend of mine, like from my house, shot a BB gun, like shot at my next-door neighbor's sliding glass door window.
@@ -973,8 +973,8 @@ By the way, what everybody think of you when you were in jail? I assume you told
 [00:35:01] Michael Marcum:  
 No. Until the media started taking it seriously, everybody thought I was a nutcase.
 
-[00:35:04] Art Bell:  
-You sound sane to me.
+[00:35:06] Art Bell:  
+Mm-hmm. You sound sane to me.
 
 [00:35:11] Michael Marcum:  
 Yeah, pretty much.

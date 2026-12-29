@@ -2123,10 +2123,10 @@ Oh, now I had not heard that.
 That's what that was what on our news. I don't know if it's true or not, but that's what they said. You know, you know the news.
 
 [02:24:17] Art Bell:  
-I know. So that's
+I know. So that's, that's interesting.
 
-[02:24:19] Caller 28 (George):  
-That would be a pretty good reason, I would think.
+[02:24:18] Caller 28 (George):  
+And that would be a pretty good reason, I would think.
 
 [02:24:20] Art Bell:  
 Well, I wouldn't. I mean, life goes on with a school lesser than Yale or Princeton or something.

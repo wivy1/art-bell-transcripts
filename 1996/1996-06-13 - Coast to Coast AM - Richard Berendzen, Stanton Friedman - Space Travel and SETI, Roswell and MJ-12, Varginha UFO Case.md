@@ -884,13 +884,7 @@ Well, he was a brand new young assistant professor at Harvard University, and I 
 Well, he's a fascinating individual. He must have been, as you said, it must have been an interesting coupling the two of you. You're both very dynamic.
 
 [01:26:28] Richard Berendzen:  
-Well, he's thank you. He, you know, he has a wonderful ability to explain science in a very understandable, engaging way. And then I was professor and head of the astronomy department at Boston University for a time, and Isaac Asimov was on the faculty at BU in the biology and medical school, and Isaac and I used to give a number of lectures together, and so a few times we invited Sagan to join us. And now that was a interesting experience. I couldn't get a word wedged in there,
-
-[01:26:59] Art Bell:  
-But
-
-[01:27:00] Richard Berendzen:  
-We would try.
+Well, he's thank you. He, you know, he has a wonderful ability to explain science in a very understandable, engaging way. And then I was professor and head of the astronomy department at Boston University for a time, and Isaac Asimov was on the faculty at BU in the biology and medical school, and Isaac and I used to give a number of lectures together, and so a few times we invited Sagan to join us. And now that was a interesting experience. I couldn't get a word wedged in there, but we would try.
 
 [01:27:01] Art Bell:  
 Uh huh. He has been, and I will ask you about yourself, Mr. Sagan, Doctor Sagan has been at times seemingly rather unfriendly to the UFO crowd.

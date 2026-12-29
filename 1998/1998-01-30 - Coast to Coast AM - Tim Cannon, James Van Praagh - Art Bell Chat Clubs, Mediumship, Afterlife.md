@@ -185,10 +185,10 @@ You know, Dannion Brinkley.
 Yes, very well.
 
 [00:13:55] Art Bell:  
-Matter of fact, Dannion recommended some time ago that I get, I must get you on. He just
+Matter of fact, Dannion recommended some time ago that I get, I must get you on here.
 
 [00:14:00] James Van Praagh:  
-Called me today. I just sent a message.
+He just called me today. I just sent a message.
 
 [00:14:01] Art Bell:  
 Oh, did he really?

@@ -1014,7 +1014,13 @@ Yes, sir. Turn your radio off, please.
 Sorry, I pushed the button by mistake. One thing I like to bring up- it's- I've been noticing about the quickening. It seems like every generation, I think 10 years or so, every generation of youth or people tend to be soft. I mean, they can't take things as much. They, you know, even in aspects of like the NFL or any aspect of life, you know, you can't tackle the quarterback as hard. You can't, you can't, you know, different rules for different people. It's just not, just not the same. I wonder if every generation going back until like biblical times has gotten softer from the previous generation.
 
 [01:46:17] Art Bell:  
-We have become progressively softer, sir, since World War II. We are now to the point where if we had a full national need to defend our country, more people than not would turn away. We're at the point where, if there was a depression at the level of the Great Depression, the suicides now would make the suicides then look like nothing. We are soft. There's no question.
+We have become progressively softer, sir, since World War II. We are now to the point where if we had a full national need to defend our country, more people than not would turn away. We're at the point where, if there was a depression at the level of the Great Depression, the suicides now would make the suicides then look like nothing. We are soft.
+
+[01:46:47] Caller 12 (PJ):  
+What do you think-
+
+[01:46:47] Art Bell:  
+There's no question.
 
 [01:46:48] Caller 12 (PJ):  
 What do you think? We are getting softer, and what do you think? Generations are getting softer. Is it just because things are easier for us?
@@ -1585,7 +1591,19 @@ Yep.
 I know. Now the Hale-Bopp was on TV tonight. Did you see that?
 
 [02:12:18] Art Bell:  
-No, I- no.
+No, I-
+
+[02:12:18] Caller 22:  
+Channel 13?
+
+[02:12:19] Art Bell:  
+No, I didn't-
+
+[02:12:20] Caller 22:  
+KCOP?
+
+[02:12:21] Art Bell:  
+No.
 
 [02:12:21] Caller 22:  
 Oh yeah, they did a whole segment on it on the news.

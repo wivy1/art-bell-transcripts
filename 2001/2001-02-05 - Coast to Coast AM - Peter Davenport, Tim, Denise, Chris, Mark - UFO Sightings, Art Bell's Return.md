@@ -242,10 +242,10 @@ You know what they might be?
 I have no idea.
 
 [00:39:57] Art Bell:  
-Souls.
+Souls. Really.
 
-[00:39:59] Caller 3 (Hannah):  
-Really? That's true. That's what the book said. The book said that when people die, or if you knew somebody that was
+[00:40:01] Caller 3 (Hannah):  
+That's true. That's what the book said. The book said that when people die, or if you knew somebody that was
 
 [00:40:09] Art Bell:  
 Listen, I talked to a lady very, very seriously who actually was in a room with a dying relative and lay when the relative was actually passing away, she laid over his body and she felt his soul move right through him.
@@ -818,7 +818,13 @@ I can understand in a way because your mind automatically rejects what is not kn
 That's right. That's right. Sure, it does.
 
 [01:28:41] Denise:  
-It does, and I find myself as when I even when I turned, you know, it's like, oh well, that was a spaceship. What are you know, what are you talking about? I think I was sort of in shock because your mind, when you see something that you don't know how to describe it because you've never seen anything like it, your mind sort of gets numb. I know. But you know what you saw, and my doctor said, "well, it could have been anything."
+It does, and I find myself as when I even when I turned, you know, it's like, oh well, that was a spaceship. What are you know, what are you talking about? I think I was sort of in shock because your mind, when you see something that you don't know how to describe it because you've never seen anything like it, your mind sort of gets numb.
+
+[01:29:01] Art Bell:  
+I know.
+
+[01:29:01] Denise:  
+But, but you know what you saw, and my doctor said, "well, it could have been anything."
 
 [01:29:07] Art Bell:  
 Oh, you told your doctor.
@@ -1504,7 +1510,19 @@ That's right. Thank you. And Peter, that's the only way. I mean, we have to have
 Clearly, that object should not have been there by any classical standard on this planet, and I bring these gentlemen on as often as I can to programs because they tell their story very well. In my opinion, there's no mistaking the fact that these gentlemen are deadly serious. Sure, they saw something that should not have been there, and they have sufficient experience on this planet to be able to describe it in detail and rule out some obvious possibilities. Aircraft, meteorological conditions. As Chris said, I believe it's Chris who is the pilot. 20 years' experience as a pilot, he's able to rule out a lot of things in a hurry, and he's not been able to ascribe this to any kind of conventional aircraft we have on this planet. Moreover, I think it's worth saying that the Air Force, it appears to us, was clearly interested in this event enough so to crank up two fighters and send them off across that mountain and across that camp. Why did they do it? Those fighters are very expensive to operate and maintain, you don't send two of them out on a lark, in my opinion, from my experience. And our Air Force was interested in this event, interested enough to send out those two aircraft.
 
 [02:22:42] Art Bell:  
-He was obviously a rational, is a rational professional, Peter. Yes. And so people can make of this what they will, but I mean, what he said stands on its own. Yes. And as well as the other witnesses we've had on this morning so far live, I know that we've got a number of really important clips to get to yet this morning, don't we?
+He was obviously a rational, is a rational professional, Peter.
+
+[02:22:46] Peter Davenport:  
+Yes.
+
+[02:22:46] Art Bell:  
+And so people can make of this what they will, but I mean, what he said stands on its own.
+
+[02:22:52] Peter Davenport:  
+Yes.
+
+[02:22:52] Art Bell:  
+And, and as well as the other witnesses we've had on this morning so far live, I know that we've got a number of really important clips to get to yet this morning, don't we?
 
 [02:23:03] Peter Davenport:  
 Oh, we have a lot of things to talk about. This is just the prelude to some of the things I want to talk about, and most of all, government and other cases that have come to us that are equally dramatic as what we've heard over the last hour, hour and a half. That I think will shock some of our listeners because there have been many cases that have come in the last nine months. We have a case that an audio clip I'm going to play. My conversation with a commercial pilot who, the 22nd of June last year, had a black egg-shaped object very similar to what Denise and Tim described, pass within 50 vertical feet of the right wing of his aircraft. He had passengers. He was right over the Rhode Island shoreline, and we're going to talk about that case because in that instance, not only did we get the audio from the FAA of his radio communication with the FAA with Providence Approach Control. Oh, we got the radar tapes on this one.

@@ -710,7 +710,7 @@ Okay, if this is true, then I would think other diligent, and I don't mean rip-a
 I- Yes.
 
 [01:00:36] Art Bell:  
-A lot of rip-and-read weathermen too.
+A lot of rip-and-read newsmen too, but-
 
 [01:00:38] Scott Stevens:  
 I don't want to hear it, but yes, there are.
@@ -1637,10 +1637,10 @@ I mean, whatever.
 Or coffee.
 
 [01:53:23] Art Bell:  
-That's true. Oh, that's all true, isn't it?
+That's true. Oh, that's all true, isn't it? So-
 
 [01:53:25] Scott Stevens:  
-So and petroleum and natural gas distillates. Think of that.
+And- and petroleum and natural gas distillates. Think of that.
 
 [01:53:30] Art Bell:  
 Yeah.

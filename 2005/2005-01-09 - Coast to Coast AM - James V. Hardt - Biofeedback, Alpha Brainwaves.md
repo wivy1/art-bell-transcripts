@@ -2174,7 +2174,13 @@ Have you seen the cartoon Baba Re Bop?
 I have not.
 
 [01:57:02] James V. Hardt:  
-In the newspaper? Four frames.
+In the newspaper?
+
+[01:57:03] Art Bell:  
+No.
+
+[01:57:03] James V. Hardt:  
+Four frames.
 
 [01:57:04] Art Bell:  
 No.

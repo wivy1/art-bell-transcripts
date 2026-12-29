@@ -107,7 +107,19 @@ Really, what would we detect first, Doctor?
 Well, I've heard various stories. My teacher, my guru, told me that the first thing that would rise would be the 20 miles square pyramid that's on the island of Unal. That would be the first to rise, and that will be would be a sight to behold in itself.
 
 [00:12:42] Art Bell:  
-It certainly would. Atlantis was then a real place. What I hardly even know where to go here. What sank Atlantis? Was it as I suggested?
+It certainly would. Atlantis was then a real place. What I hardly even know where to go here.
+
+[00:12:52] Wendy Lockwood:  
+Mm-hmm.
+
+[00:12:52] Art Bell:  
+What, what sank Atlantis? Was it as I suggested,
+
+[00:12:55] Wendy Lockwood:  
+Okay.
+
+[00:12:55] Art Bell:  
+great-
 
 [00:12:55] Wendy Lockwood:  
 That's a good question. That's a very good question because there's a fascinating story behind it. Atlantis was invaded by the Lemurians. At one time, both continents were holy continents, you might say, or in a state, an Eden state. And both continents, well, first of all, Lemuria was invaded by the serpent race or the Draconians. And they were totally taken over by the Draconians. And then the Draconians had had the desire to take over the entire world, and so they invaded Atlantis, and Atlantis began to fall. The great spiritual ones, who you want to call them spiritual, I don't really use that word too often. Advanced people, advanced minds and souls, left Atlantis. They foresaw what was happening. They left Atlantis and built colonies around the world, and so Atlantis went into war with Lemuria, and between the two continents, they devastated the world. It was all right. Cosmic war.
@@ -1899,13 +1911,13 @@ Yeah, they're tearing apart a bridge right now.
 And you swear on all that's holy that you don't know this guy. You just came down there.
 
 [01:47:49] Caller 12:  
-I'm listening to you on the radio. I'm wondering, are you going to have another repeat tonight? I think. Well, is this a repeat? I just kind of came into it. Now wait a minute. The day before yesterday, you were talking about these things. Now the guy, I walk up to the guy. He says, "Yeah, I'm the guy," and he hands me one. He made it in front of my eyes. He hands me one. There's another guy who came about 8 miles. He was handed another one. So this is for real.
+I'm listening to you on the radio. I'm wondering, are you going to have another repeat tonight? I think. Well, is this a repeat? I just kind of came into it. Now wait a minute. The day before yesterday, you were talking about these things. Now the guy, I walk up to the guy. He says, "Yeah, I'm the guy," and he hands me one. He made it in front of my eyes. He hands me one. There's another guy who came about 8 miles. He was handed another one. So this is surreal.
 
 [01:48:14] Art Bell:  
-All right. It's strange.
+All right.
 
 [01:48:14] Caller 12:  
-I mean, I kiddingly asked him if this is a repeat tonight.
+It's strange. I mean, I kiddingly asked him if this is a repeat tonight.
 
 [01:48:18] Art Bell:  
 It's more than strange. No, it's not a repeat. You know, you're sitting here talking to me.

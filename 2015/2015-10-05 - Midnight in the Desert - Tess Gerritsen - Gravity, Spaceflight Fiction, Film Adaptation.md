@@ -175,7 +175,19 @@ And the world is deteriorating. Russia is looking more like the USSR every day, 
 Well, that's because they're all deteriorating. All our missile silos are pretty much. They're probably have vines growing down into them right now.
 
 [00:20:01] Art Bell:  
-You got it. That's right. All right, back to Gravity now, and again, you know, I just when I heard that the movie Gravity was coming, I really did jump up and down for you. No kidding, Tess. I really did. I thought, God, it's going to happen. Is-
+You got it. That's right.
+
+[00:20:02] Tess Gerritsen:  
+Yeah.
+
+[00:20:02] Art Bell:  
+All right, back to Gravity now, and
+
+[00:20:04] Tess Gerritsen:  
+Okay.
+
+[00:20:05] Art Bell:  
+Again, you know, I just when I heard that the movie Gravity was coming, I really did jump up and down for you. No kidding, Tess. I really did. I thought, God, it's going to happen. Is-
 
 [00:20:20] Tess Gerritsen:  
 A lot of readers did. I got a lot of emails. But let's backtrack a little bit
@@ -560,10 +572,10 @@ Attorneys are about to lose big as well. So this, there's something.
 So that's kind of like a shot across the bow to the attorney, saying, "Hey, don't take these cases."
 
 [00:43:22] Tess Gerritsen:  
-That's right.
+That's right. That's right.
 
 [00:43:24] Art Bell:  
-That's right. We don't want to see these cases. We don't want to see you in our courtroom.
+We don't want to see these cases. We don't want to see you in our courtroom.
 
 [00:43:27] Tess Gerritsen:  
 So, getting back to my case, here's what the chilling part was. Okay, so mine was a breach of contract case because I had a contract. I could not sue for copyright infringement because New Line owned the copyright. But since I can't sue for breach of contract, here is the upshot of this: even if the movie had copied my book word for word, I cannot sue in any way. I can't sue for copyright infringement, and I can't sue for breach of contract
@@ -1568,10 +1580,10 @@ No, no, no, no, no, no. That was the only instance of that ever happening to me.
 Well, that's one of those instances where I can just say I have no idea how that happened, and isn't it wonderful that we still have these unexplained mysteries?
 
 [01:57:07] Art Bell:  
-Yes, it's wonderful, I guess, that we have them. But it's indicative of something beyond, something beyond what we've-
+Yes, it's wonderful, I guess, that we have them. But it's indicative of something beyond.
 
-[01:57:15] Tess Gerritsen:  
-Yes. Well, you know what? As a doctor, I saw a lot of things I could not explain. When I was working in the hospital, I had a patient who was getting ready. You know, he was recovered. He was about to be discharged the next day.
+[01:57:14] Tess Gerritsen:  
+Something beyond what we've- Yes. Well, you know what? As a doctor, I saw a lot of things I could not explain. When I was working in the hospital, I had a patient who was getting ready. You know, he was recovered. He was about to be discharged the next day.
 
 [01:57:32] Art Bell:  
 Yes.
@@ -1814,8 +1826,20 @@ So I have a little something for Tess. I just want to say thank you for being on
 [02:10:19] Tess Gerritsen:  
 That's probably the best thing that a scientist could learn to say. I mean, because there's so many things we don't know, and to be honest about it, instead of saying, "Well, I have a theory."
 
-[02:10:29] Art Bell:  
-Is that it, caller? Okay, well, that was enough. Thank you. Thank you. That's right. Saying I don't know sometimes is so the right thing to do, the right thing to say. If you don't know, just say it.
+[02:10:32] Art Bell:  
+Is that it, caller?
+
+[02:10:32] Caller 9 (Ray):  
+Well, that's all I have for this evening.
+
+[02:10:34] Art Bell:  
+Okay, well, that was enough. Thank you.
+
+[02:10:36] Tess Gerritsen:  
+Thank you.
+
+[02:10:36] Art Bell:  
+That's right. Saying I don't know sometimes is so the right thing to do, the right thing to say. If you don't know, just say it.
 
 [02:10:46] Tess Gerritsen:  
 Yeah, and but always say I don't know, but it's possible.

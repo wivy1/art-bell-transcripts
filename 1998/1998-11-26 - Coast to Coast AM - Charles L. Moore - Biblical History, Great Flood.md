@@ -835,10 +835,10 @@ And as you walk through the front of the main entrance to the Sistine Chapel, he
 Yeah.
 
 [00:48:26] Art Bell:  
-And I stood there and my jaw dropped and I went, what? The Sistine Chapel. This is what I'm greeted with when I walk into the Sistine Chapel. Huh?
+And I stood there and my jaw dropped and I went, what? The Sistine Chapel. This is what I'm greeted with when I walk into the Sistine Chapel?
 
-[00:48:39] Charles L. Moore:  
-Exactly.
+[00:48:37] Charles L. Moore:  
+Uh-huh. Exactly.
 
 [00:48:41] Art Bell:  
 Perhaps you could explain that seemingly impossible vision.

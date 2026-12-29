@@ -674,7 +674,13 @@ That's right. He would have been found. That's really the truth of it.
 Well, all right. So they didn't find him. Were you up there during the entire time of the search?
 
 [00:38:02] Mike Rogers:  
-Not every single hour of it. Yep. Almost.
+Not every single hour of it, but
+
+[00:38:04] Art Bell:  
+Yep.
+
+[00:38:04] Mike Rogers:  
+almost.
 
 [00:38:05] Art Bell:  
 All right. Meanwhile, back in town at this point, how many people started thinking that you had you or the wild one? They called him. I think Allen Dalis had dispatched Travis.
@@ -2755,13 +2761,19 @@ Yes, he appeared on television saying that.
 All right, what were the key questions asked of each of you? That would be important to know.
 
 [02:52:12] Travis Walton:  
-Well, Allen was asked, "Did you see this object? You know, did you see the UFO?
+Well, Allen was asked, "Did you see this object? You know, did you see the UFO?"
 
-[02:52:20] Art Bell:  
-Did you?
+[02:52:19] Art Bell:  
+Mm-hmm.
 
-[02:52:23] Travis Walton:  
-Let me let me find this. Yeah. Did you did you? did you see the UFO? Did you conspire with anyone to perpetrate a hoax about this? Did you during the time Travis was missing? Did you have any contact in any form with him? And his last question was: In the past 17 years, has anything occurred to you to cause you now believe that the incident was a hoax? And answered no.
+[02:52:21] Travis Walton:  
+Did you - let me let me find this. Yeah. Did you did you? did you see the UFO? Did you conspire with anyone to perpetrate a hoax about this?
+
+[02:52:35] Art Bell:  
+Uh-huh.
+
+[02:52:37] Travis Walton:  
+Did you - during the time Travis was missing? Did you have any contact in any form with him? And his last question was: In the past 17 years, has anything occurred to you to cause you now believe that the incident was a hoax? And answered no.
 
 [02:52:53] Mike Rogers:  
 And my questions were a little different. They asked me the first couple. They asked me, for instance, after seeing the bright flash of light that hit Travis, did I see Travis Walton propelled backwards through the air between November 5th and 10th of 1975, and Travis Walton was reported missing? Did you have any verbal or personal contact with him, and did you conspire with the Walton brothers or anyone else to perpetrate hopes about that UFO sighting in 1975?

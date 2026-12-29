@@ -1087,7 +1087,7 @@ Yeah. No, I'm asking the caller, Frank. Is that-
 Oh, I'm sorry.
 
 [01:40:57] Art Bell:  
-Caller, is-
+Is- caller, is-
 
 [01:40:57] Caller 9 (Mark):  
 Yes, sir.

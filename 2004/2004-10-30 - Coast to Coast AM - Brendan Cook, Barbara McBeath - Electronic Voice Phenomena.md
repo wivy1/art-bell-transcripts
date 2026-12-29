@@ -857,7 +857,10 @@ No. No, I don't think she is.
 Well then, Barbara, my dear, let me teach you a little about signal to noise.
 
 [00:53:51] Barbara McBeath:  
-Okay. Thank you, Art. Thank you very much.
+Okay.
+
+[00:53:53] Brendan Cook:  
+Thank you, Art. Thank you very much.
 
 [00:53:55] Art Bell:  
 You've tried this speech, have you, Brendan?
@@ -866,9 +869,15 @@ You've tried this speech, have you, Brendan?
 Yeah, he has.
 
 [00:53:59] Brendan Cook:  
-I have tried everything and
+I have tried everything and-
 
 [00:54:01] Art Bell:  
+A tape machine-
+
+[00:54:01] Brendan Cook:  
+It just doesn't work.
+
+[00:54:02] Art Bell:  
 A tape machine, Barbara, has a normal amount of hiss because of the tape passing over the heads. It's just a sort of a part of that older technology that you know the newer stuff, the digital stuff, is not burdened with, and so you don't have to pick the signal so far out of the noise to try and understand what it's saying. When Brendan gets something, on say a MiniDisc player, the noise factor is almost not even worth considering. So obviously it's going to be a much clearer, more understandable, recording.
 
 [00:54:37] Barbara McBeath:  

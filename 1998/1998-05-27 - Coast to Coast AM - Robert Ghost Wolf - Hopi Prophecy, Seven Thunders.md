@@ -1376,10 +1376,10 @@ Okay, I wanted to read this to you. This comes from Ken. Email, it says, "Art, t
 Well, what happens now in the fourth is we begin to see the breakdown of the cosmology of the planet that literally holds the consciousness together. But we also start to see, as this starts to break down, we start to see the discovery of many things that have been kept hidden until this time, if we want to use that terminology, such as ancient cities start to appear. We start to find out about the secrets of the pyramid and the Sphinx. We start to find ancient texts that have been buried for hundreds of years. We start to find, and that goes for all sides. We are seeing that with the Mayan. We're seeing that with the Egyptian, and we're also seeing that in the Judeo-Christian faiths. We're seeing that there's an incredible, incredible book out, "Bloodline of the Holy Grail" by Sir Laurence Gardner, who is head of the Celtic Church over in Ireland, and he has put out from actual documents. He's not writing a story; he's simply recording his events of the bloodlines and the events that happened that were basically removed from the Bibles that we're reading today. The Bible itself is an incredible work if you can find one that's whole, and all of these things are coming up to the surface now. Sphinx that I discovered.
 
 [01:48:48] Art Bell:  
-So far, everything you've said regarding the fifth thunder, it's already happening. It's
+So far, everything you've said regarding the fifth thunder, it's already happening.
 
 [01:48:56] Robert Ghost Wolf:  
-Already happening. Now, as we go into the fifth thunder itself, this is where we are now working with, again, the cosmology of the Earth is collapsing. The consciousness...
+It's already happening. Now, as we go into the fifth thunder itself, this is where we are now working with, again, the cosmology of the Earth is collapsing. The consciousness...
 
 [01:49:10] Art Bell:  
 Okay, I want to stop you there. You said consciousness is beginning to collapse. How does that manifest itself? I mean, what are we looking for?

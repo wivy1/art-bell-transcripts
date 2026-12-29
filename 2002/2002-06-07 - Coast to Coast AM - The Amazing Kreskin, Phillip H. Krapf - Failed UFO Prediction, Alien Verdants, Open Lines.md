@@ -413,7 +413,13 @@ Do you regard this information, as we have it here, to be probably accurate?
 Oh, I think it's authorized. Yeah.
 
 [00:25:23] Art Bell:  
-Yeah. Okay. Why don't I would rather have you read this than read it again myself. Why don't you just go ahead and read what the Verdants have said?
+Yeah. Okay.
+
+[00:25:24] Phillip H. Krapf:  
+Sure.
+
+[00:25:24] Art Bell:  
+Why don't- I would rather have you read this than read it again myself. Why don't you just go ahead and read what the Verdants have said?
 
 [00:25:32] Phillip H. Krapf:  
 Okay. Well, let's see.

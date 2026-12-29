@@ -176,10 +176,10 @@ That's right. And so I started publishing articles on how to build those and how
 Why were they afraid of repeaters, Wayne? Why, why were hams scared of repeaters?
 
 [00:22:49] Wayne Green:  
-Well, it wasn't so much scared as, "Oh, that's just baloney," and they weren't used to it, and it's out of the ordinary for them. So, hams
+Well, it wasn't so much scared as, "Oh, that's just baloney," and they weren't used to it, and it's out of the ordinary for them. So-
 
-[00:23:00] Art Bell:  
-Had
+[00:22:59] Art Bell:  
+Hams had been meant to have-
 
 [00:23:00] Wayne Green:  
 Therefore, I'm crazy.
@@ -1454,10 +1454,10 @@ Oh, Wayne.
 And I used a checker as the with a rubber stamp and so forth
 
 [01:30:18] Art Bell:  
-Where
+Oh, jeez.
 
 [01:30:19] Wayne Green:  
-I needed it.
+Where I needed it.
 
 [01:30:20] Art Bell:  
 Yes. Oh, Wayne. Ah.
@@ -3266,10 +3266,10 @@ I was just curious. They, you used to advertise a an air filter that used ozone,
 No, it's it was not an air filter, dear. It was something that intro introduced ozone into the air, ozone and ions, and it takes particulate matter out of the air, and it works very well. Thank you.
 
 [02:19:11] Caller 14:  
-Well, I wondered, you know, they talk about ozone damaging the atmosphere and so on. So, I just wondered if Mr. Green had heard of this and if he had an opinion
+Well, I wondered, you know, they talk about ozone damaging the atmosphere and so on. So, I just wondered if Mr. Green had heard of this and if he had an opinion on it.
 
 [02:19:22] Art Bell:  
-On it. All right, Wayne, are you aware of the machines that introduce ozone and ions into the air?
+All right, Wayne, are you aware of the machines that introduce ozone and ions into the air?
 
 [02:19:27] Wayne Green:  
 Oh yes. As a matter of fact, I think the problem that they're worrying about is a lack of ozone, not a not too much of it.

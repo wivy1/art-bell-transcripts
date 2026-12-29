@@ -2058,10 +2058,10 @@ Right, and the reason that I feel comfortable saying both of those things is tha
 
 Now, let me give one specific example. In the last 100 years, how much has our exposure to medical radiation gone up? You know, 100 years ago, you might get one X-ray in a lifetime, and now every time we turn around, we're getting dental X-rays or CT scans or fluoroscopy or whatever. It's true. Our exposure to medical radiation has skyrocketed in the last century, and so you would expect that if we were really exquisitely sensitive to radiation, that we'd see cancer rates going up. But if you look at the National Cancer Institute and American Cancer Society websites, you find out that a 70-year-old today is less likely to get cancer than a 70-year-old was 100 years ago.
 
-Another thing that's kind of interesting is if you look at radiation levels from nature in different parts of the U.S. and compare that to cancer rates in different parts of the U.S., you find out that the places with the highest radiation levels have lower cancer rates, and places with lower radiation levels. And so, what I'm trying to get at with this is not to say that radiation is completely safe or that there's no risk, because obviously there is. It's just that the risk is a lot less than what we normally think. It's not it's not as extraordinarily dangerous as it doesn't have the power that a lot of people ascribe to it. Right.
+Another thing that's kind of interesting is if you look at radiation levels from nature in different parts of the U.S. and compare that to cancer rates in different parts of the U.S., you find out that the places with the highest radiation levels have lower cancer rates, and places with lower radiation levels. And so, what I'm trying to get at with this is not to say that radiation is completely safe or that there's no risk, because obviously there is. It's just that the risk is a lot less than what we normally think. It's not it's not as extraordinarily dangerous as it doesn't have the power that a lot of people ascribe to it.
 
-[02:40:31] Art Bell:  
-Okay. Does that answer it for you?
+[02:40:28] Art Bell:  
+Right. Okay. Does that answer it for you?
 
 [02:40:32] Caller 22 (John):  
 Yes. Thank you so much.

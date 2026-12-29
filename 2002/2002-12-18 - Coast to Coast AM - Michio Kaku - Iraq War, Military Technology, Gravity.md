@@ -1674,13 +1674,25 @@ Not good at all. It could be that the pole caps could move as the Earth begins t
 Would the passage of another planetary body of equal or greater mass than the Earth itself, a nearby passage, also cause this kind of wobble? I mean, just theoretically.
 
 [02:39:32] Michio Kaku:  
-Theoretical, yes, it could definitely tug on the Earth. We do know that when stars explode or what have you, there's a possibility the planets could be set adrift, and we wouldn't see them. They would be dark planets, just drifting in outer space, because they are no longer tugged by their own star's gravity. And this is purely hypothetical.
+Well, theoretically, yes, it could definitely tug on the Earth. We do know that when stars explode or what have you, there's a possibility the planets could be set adrift, and we wouldn't see them. They would be dark planets, just drifting in outer space,
+
+[02:39:50] Art Bell:  
+Huh.
+
+[02:39:50] Michio Kaku:  
+because they are no longer tugged by their own star's gravity. And this is purely hypothetical.
 
 [02:39:56] Art Bell:  
 They would become rogue planets.
 
 [02:39:58] Michio Kaku:  
-They would become rogue planets, right? And if they came by the Earth, yes, definitely, it would cause the Earth to wobble out of its orbit, and it would create huge catastrophes on the Earth. Flooding, the weather would go berserk. Earthquakes. Large portions of the Earth's crust would gradually begin to shatter. It would not be very pleasant if a nearby planet came close to the Earth.
+They would become rogue planets, right? And if they came by the Earth, yes, definitely, it would cause the Earth to wobble
+
+[02:40:03] Art Bell:  
+Wobble.
+
+[02:40:03] Michio Kaku:  
+out of its orbit, and it would create huge catastrophes on the Earth. Flooding, the weather would go berserk. Earthquakes. Large portions of the Earth's crust would gradually begin to shatter. It would not be very pleasant if a nearby planet came close to the Earth.
 
 [02:40:22] Art Bell:  
 And these nearby plan or these planets, excuse me, these rogue planets do indeed theoretically exist. In other words, they're not under a major influence of any particular body at all. They simply are

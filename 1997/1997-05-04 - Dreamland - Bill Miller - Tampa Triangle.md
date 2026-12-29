@@ -125,7 +125,13 @@ Wow. Do you have? Was there anything at all that you can recall that occurred be
 Well, there was one stretch there for about a three or four hours that I just felt strange.
 
 [00:04:44] Art Bell:  
-You just felt strange, yeah. in all the time, how long ago did that occur now?
+You just felt strange.
+
+[00:04:45] Robert Bodell:  
+Yeah.
+
+[00:04:47] Art Bell:  
+In all the time, how long ago did that occur now?
 
 [00:04:52] Robert Bodell:  
 This has been probably oh, I'd say about 10, 12 years ago.
@@ -183,10 +189,10 @@ Perhaps. But also, we hear about this mist and the compass business in the Bermu
 Yes, in fact, I've seen the green mist off of Key Biscayne.
 
 [00:10:29] Art Bell:  
-Green,
+Green mist?
 
 [00:10:30] Bill Miller:  
-Mist. It was a green cloud. I can't explain what exactly it was. I was out there for several months. I was doing a survey of the Gulf Stream, and every day we'd go out and throw a buoy overboard and track it. We were in the same area twice a day for months, and one day there was a green fog just off of Key Biscayne. And of course, right away we turned on all our electronics, our radar, and everything we had, and I sure fired up the engines quick because I didn't want to get caught in it. And then it was there, and and and it was gone just suddenly. And I had a civil engineer with me aboard the boat, and he's a real skeptical guy, and I said, "Well, how do you explain that one?" And he didn't have an explanation for that one.
+It was a green cloud. I can't explain what exactly it was. I was out there for several months. I was doing a survey of the Gulf Stream, and every day we'd go out and throw a buoy overboard and track it. We were in the same area twice a day for months, and one day there was a green fog just off of Key Biscayne. And of course, right away we turned on all our electronics, our radar, and everything we had, and I sure fired up the engines quick because I didn't want to get caught in it. And then it was there, and and and it was gone just suddenly. And I had a civil engineer with me aboard the boat, and he's a real skeptical guy, and I said, "Well, how do you explain that one?" And he didn't have an explanation for that one.
 
 [00:11:14] Art Bell:  
 All right. What about all your electronics? Did anything tell you that something was going crackers? I mean, what about the compass? Any other magnetic or heading equipment that would tell you something weird is going on?

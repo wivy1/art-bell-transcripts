@@ -1639,7 +1639,25 @@ Well, memory is stored in a different part of the brain. So if one's frontal lob
 Okay, then what specifically goes?
 
 [01:19:48] Neil Slade:  
-What goes? And I call the CICIL behaviors, the frontal lobe computes CICIL behaviors. C-I-C-I-L. We'll call this cooperation, imagination, creativity, intuition, and logic.
+What goes? And I call the CICIL behaviors, the frontal lobe computes CICIL behaviors. C-I-C-I-L. We'll call this cooperation,
+
+[01:19:58] Art Bell:  
+Uh-huh.
+
+[01:19:59] Neil Slade:  
+Imagination,
+
+[01:20:00] Art Bell:  
+Uh-huh.
+
+[01:20:01] Neil Slade:  
+Creativity,
+
+[01:20:02] Art Bell:  
+Uh-huh.
+
+[01:20:02] Neil Slade:  
+Intuition and logic.
 
 [01:20:05] Art Bell:  
 That's a lot to lose.

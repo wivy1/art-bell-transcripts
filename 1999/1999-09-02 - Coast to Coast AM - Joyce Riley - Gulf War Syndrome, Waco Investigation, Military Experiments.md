@@ -263,10 +263,10 @@ It is. What happened last night and the reports following on today? All very fru
 May I say something from last night? What's happening?
 
 [00:33:29] Art Bell:  
-Sure.
+Sure. Sure.
 
 [00:33:29] Caller 3 (Fritz):  
-Sure. Okay, we had November 14, 1997. Now we had September 1, 1999. We had space junk reentry. Now you have to think the way the aliens think. They fly their missions daily. It gets boring, so they say. What can we do to awaken the earthlings? Or what else can we do? You know, so what they do is they know by the minute, just like our scientists know, when the space junk comes in. So when the space chunks come in, they parallel and synchronize their flights. They fly them with them. They're maybe above or below.
+Okay, we had November 14, 1997. Now we had September 1, 1999. We had space junk reentry. Now you have to think the way the aliens think. They fly their missions daily. It gets boring, so they say. What can we do to awaken the earthlings? Or what else can we do? You know, so what they do is they know by the minute, just like our scientists know, when the space junk comes in. So when the space chunks come in, they parallel and synchronize their flights. They fly them with them. They're maybe above or below.
 
 [00:33:58] Art Bell:  
 Yeah, I guess you could think that.
@@ -1098,13 +1098,19 @@ Yes.
 Uh-huh.
 
 [02:06:05] Caller 5 (Mark):  
-And when Joyce is talking about the Gulf War syndrome, and I also recommend a Popular Science magazine did a thing about mycoplasma specifically in Gulf War syndrome in their April issue.
+And when Joyce is talking about the Gulf War syndrome, and I also recommend a Popular Science magazine did a thing about mycoplasma specifically in Gulf War syndrome
+
+[02:06:14] Art Bell:  
+Yes.
+
+[02:06:14] Caller 5 (Mark):  
+In their April issue.
 
 [02:06:16] Art Bell:  
 Yes.
 
 [02:06:16] Caller 5 (Mark):  
-Yes. It was quite informative.
+It was quite informative.
 
 [02:06:18] Art Bell:  
 Yes, you're correct. Thank you very much for the call. You know, I hear people paint things that way, as though anti-government talk or talk about what the government may have done at Waco or what they may have done with regard to the Gulf War will push people over the edge and cause them to blow up buildings. Well, if all of the worst that we imagine is true, then are and I said this at the time that the Oklahoma building blew up. One way to destroy this nation finally and forever is to step outside the bounds ourselves of the Constitution, and take extra-constitutional, illegal acts, and then it's all over. Joyce, what we have to do is get to the truth, and constitutionally pursue it.
@@ -1436,11 +1442,11 @@ How much hope do you have that the renewed investigation, well, in fact, is goin
 [02:28:40] Joyce Riley:  
 Any Senate or congressional investigation? No.
 
-[02:28:43] Art Bell:  
-That's right.
+[02:28:42] Art Bell:  
+Yes, that's right. No?
 
 [02:28:43] Joyce Riley:  
-No, I have not seen one.
+No, I have not seen one congressional investigation.
 
 [02:28:45] Art Bell:  
 All right. With regard to the revelation of these canisters that they said they did not use and now they are saying they used that could have started a fire, were you surprised at the revelation? Do you think, in fact, these may have started the fire? Do you think it might have been the Apaches and or all or any of the above?

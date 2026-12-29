@@ -656,7 +656,13 @@ How many? By the way, how many men are in your command? Were in your command?
 I have seven firehouses on the Upper West Side. Each one of them has approximately six guys on duty, you know, at any given time, and so approximately you know 42, 45 people on duty.
 
 [00:58:23] Art Bell:  
-Wow, that's a lot that were on duty. That's a lot of responsibility that were on duty at that moment.
+Wow, that's a lot-
+
+[00:58:24] Richard Picciotto:  
+That were on duty.
+
+[00:58:25] Art Bell:  
+That's a lot of responsibility that were on duty at that moment.
 
 [00:58:28] Richard Picciotto:  
 Right.
@@ -665,7 +671,7 @@ Right.
 Yeah.
 
 [00:58:30] Richard Picciotto:  
-And plus, what happened? It was to change a shift, so we had guys getting off duty too. And when they saw it, they jumped on the fire trucks and went down too. So we had a lot of off duty guys that were just getting off, go down there. Like one of my companies lost one of the guys that was just getting off duty, and he went down anyway. So the whole fire department that day, we lost 343 guys, I believe, approximately 70 of them were off duty.
+And plus, what happened? It was the change of shift, so we had guys getting off duty too. And when they saw it, they jumped on the fire trucks and went down too. So we had a lot of off duty guys that were just getting off, go down there. Like one of my companies lost one of the guys that was just getting off duty, and he went down anyway. So the whole fire department that day, we lost 343 guys, I believe, approximately 70 of them were off duty.
 
 [00:59:00] Art Bell:  
 My God,

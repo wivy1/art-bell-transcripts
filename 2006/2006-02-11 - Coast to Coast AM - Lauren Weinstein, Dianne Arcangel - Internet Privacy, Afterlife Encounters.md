@@ -1515,7 +1515,13 @@ That would be great.
 Yeah, that would be great. I'd really like to know what they were looking at the spectrum, what they were seeing, and then what they did not see. What was Mr. Anderson's intent?
 
 [01:57:16] Dianne Arcangel:  
-Our intent with the entire research program, especially that study, was just to see in this environment could we record any anomalies? Could we record any kind of spirit? Could we capture on film an apparition?
+Our intent with the entire research program, especially that study, was just to see in this environment could we record any anomalies? Could we record any kind of spirit? Could we capture on film
+
+[01:57:36] Art Bell:  
+Right.
+
+[01:57:36] Dianne Arcangel:  
+An apparition?
 
 [01:57:37] Art Bell:  
 Right.

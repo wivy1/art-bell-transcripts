@@ -2390,7 +2390,7 @@ Okay.
 It will, for a short time, become the God of the human race. It will replace all the other gods-
 
 [02:49:30] Caller 20 (Barb):  
-But-
+But if-
 
 [02:49:30] Aaron C. Donahue:  
 until we understand more about it.

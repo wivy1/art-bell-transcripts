@@ -273,10 +273,10 @@ Why do you think that beings that operate at a spiritual level need anything to 
 Oh, beautiful question.
 
 [00:15:43] Art Bell:  
-Physical bodies.
+Our physical bodies, yeah.
 
-[00:15:44] Joy Gilbert:  
-Yeah. Our like cars, and a car has the ability to take you somewhere.
+[00:15:45] Joy Gilbert:  
+Our bodies are like cars, and a car has the ability to take you somewhere.
 
 [00:15:55] Art Bell:  
 Yes.
@@ -544,16 +544,28 @@ Yeah. Yeah, I have.
 Hybrids? Hybrids, Joy?
 
 [00:34:43] Joy Gilbert:  
-Well, I've also had children that are, look like you and me.
+Well, I've also had children that are, look like you and me. Art?
 
-[00:34:50] Art Bell:  
-Are both?
+[00:34:51] Art Bell:  
+Both?
 
 [00:34:52] Joy Gilbert:  
 Yeah. Oh. My genetic material has been used to manufacture other bodies.
 
 [00:35:03] Art Bell:  
-Those that are not human, as you and I are, Joy, those children that you've had in that category. What was the manner of impregnation? Was it clinical?
+Those that are not human, as you and I are, Joy,
+
+[00:35:07] Joy Gilbert:  
+Uh-huh.
+
+[00:35:07] Art Bell:  
+those children that you've had in that category.
+
+[00:35:10] Joy Gilbert:  
+Uh-huh.
+
+[00:35:10] Art Bell:  
+What was the manner of impregnation? Was it clinical?
 
 [00:35:12] Joy Gilbert:  
 Yes, it was all clinical.

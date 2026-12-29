@@ -1097,10 +1097,10 @@ Absolutely, if it's a standard use of the English language, at least in the King
 Is there any other plausible explanation for the Big Bang? I mean, I'm told the Big Bang came from something smaller than a quark, which even I cannot imagine, and then became all that is now.
 
 [01:23:06] Brian Greene:  
-Yeah.
+Yeah. Yeah.
 
 [01:23:06] Art Bell:  
-Yeah. And that's unimaginable for most people, including me.
+And that's unimaginable for most people, including me.
 
 [01:23:09] Brian Greene:  
 Yeah. No, it's a key question to ask. In fact, you know, I spend four chapters in The Fabric of the Cosmos, carefully going through the cosmological theories that we have developed, and one of the main points that I stress there is that even though the Big Bang is sometimes portrayed as the creation of the universe,
@@ -1392,10 +1392,10 @@ Okay,
 I can't ever talk about green people because I don't know how to build green people. I don't know the laws of green people, and so it's too complex.
 
 [01:43:14] Art Bell:  
-Would I find wood wood tables, houses, trees, and earth? I'm trying to get a sense of
+Would I find wood wood tables, houses, trees, and earth? I'm trying to get a sense of-
 
 [01:43:24] Brian Greene:  
-Yes. There may not be there. There may not be planets, for instance. There may not be stars, for instance. Many people are not aware of the fact that the existence of stars relies upon a coincidence of a number of constants. We call them constants of nature, such as the mass of the electron, the strength of the electromagnetic field, and so forth. And if those numbers were a little bit different in our world, stars would never light up.
+Yes. They may not be there. There may not be planets, for instance. There may not be stars, for instance. Many people are not aware of the fact that the existence of stars relies upon a coincidence of a number of constants. We call them constants of nature, such as the mass of the electron, the strength of the electromagnetic field, and so forth. And if those numbers were a little bit different in our world, stars would never light up.
 
 [01:43:50] Art Bell:  
 Then I might even go to a place where the Big Bang had not occurred.

@@ -1649,10 +1649,22 @@ With earthquake-
 With earthquake technology.
 
 [02:20:51] Art Bell:  
-God, that's what they're doing. I'm surprised. I'm surprised.
+God.
+
+[02:20:52] Sean David Morton:  
+That's what they're doing. I'm surprised. I'm surprised.
+
+[02:20:53] Art Bell:  
+Do you- do you believe-
 
 [02:20:54] Sean David Morton:  
-Here's a prediction for you. Okay. I think they'll be. You watch if there's not an earthquake near Khost like really soon, within maybe the next four weeks. That if they can actually induce a whole series of quakes along the Pak along the Pakistan-Afghanistan border, near Khost, which is where I think that they think that Bin Laden's hiding.
+Here's a prediction for you.
+
+[02:20:55] Art Bell:  
+Okay.
+
+[02:20:55] Sean David Morton:  
+I think they'll be- You watch if there's not an earthquake near Khost like really soon, within maybe the next four weeks. That if they can actually induce a whole series of quakes along the Pak along the Pakistan-Afghanistan border, near Khost, which is where I think that they think that Bin Laden's hiding.
 
 [02:21:13] Art Bell:  
 Right.
@@ -2165,10 +2177,19 @@ So I think that's a yes.
 Yeah, yes, yes, yes, it is. But if enough people listen and enough people take action, that yes, any anything can be averted. And with the caveat that there are certain very specific lessons that we are here to learn, and that the Earth is a college or a school, and that we have to go through certain amounts of group experience and classes.
 
 [02:49:55] Art Bell:  
-Well, Sean, there's also something called the law of unintended consequences, and when you are tampering with things as big as the timeline of man, you know, with regard to war and pestilence and disease and good times and bad times, and you begin tampering with all of that, you're then really, really, really tampering with Mother Nature, and I'm not saying I said this early in the program. It's interesting. It should come back now. That under the most dire of circumstances, I'm sure I'd be driven to that. But short of those dire circumstances, which peer around the corner, I would not engage in such experiments because I don't know what would happen. Do you? No.
+Well, Sean, there's also something called the law of unintended consequences, and when you are tampering with things as big as the timeline of man, you know, with regard to war and pestilence and disease and good times and bad times, and you begin tampering with all of that, you're then really, really, really tampering with Mother Nature, and I'm not saying I said this early in the program. It's interesting. It should come back now. That under the most dire of circumstances, I'm sure I'd be driven to that. But short of those dire circumstances, which peer around the corner, I would not engage in such experiments because I don't know what would happen.
 
-[02:50:39] Art Bell:  
-Wildcard line, you're on the air with Sean David Morton. Hello.
+[02:50:35] Sean David Morton:  
+Hmm.
+
+[02:50:37] Art Bell:  
+Do you?
+
+[02:50:37] Sean David Morton:  
+No.
+
+[02:50:38] Art Bell:  
+No. Hmm. Wildcard line, you're on the air with Sean David Morton. Hello.
 
 [02:50:42] Caller 12:  
 How are you doing, Art?

@@ -1831,10 +1831,10 @@ Meaning that life ceases absolutely.
 Yes, that the energy does not is not destroyed. Of course, it is not, but that it is simply dispersed.
 
 [02:17:11] Uri Geller:  
-Yes, but, Art, you just said a few minutes ago, that sometimes these forces or these visitations come from inside us.
+Yes, but, Art, you just said a few minutes ago, that sometimes these forces or these visitations come from inside us. Correct?
 
 [02:17:24] Art Bell:  
-Correct. That it may be, yes.
+I said it may be, yes. Mm-hmm.
 
 [02:17:25] Uri Geller:  
 Now, how much can you disperse energy? There will be a molecular, tiny little, minuscule little energy going somewhere. Where is it going to travel to? Now, it is possible that within that little molecular, minuscule point of energy, there is memory that has been embedded into the framework.

@@ -1489,7 +1489,13 @@ And that is that to balance the budget in seven years, the numbers have got to c
 That's right. And wait a minute now. And when our president has to tell the country the way the Republicans already had the guts to do, where he's going to get the money, then there's going to be a problem.
 
 [01:49:11] Caller 24 (Doctor Democrat):  
-Well, no, no, there isn't. Oh yes, there is. For instance, the Republicans propose 270 billion in Medicare cuts. He's proposing 124. The way he's going to pay for that is less tax cuts.
+Well, no, no, there isn't. Because last night on the news,
+
+[01:49:13] Art Bell:  
+Oh yes, there is.
+
+[01:49:14] Caller 24 (Doctor Democrat):  
+for instance, the Republicans propose 270 billion in Medicare cuts. He's proposing 124. The way he's going to pay for that is less tax cuts.
 
 [01:49:22] Art Bell:  
 Uh huh. All right. All right.

@@ -1069,7 +1069,13 @@ What is that number?
 1-800-888-5509. That's Sebastian Demon. He's kind of coordinating all that kind of stuff. Where we go, what we're doing, and what we're trying to figure out about that.
 
 [01:18:36] Art Bell:  
-Yeah, that's the number I've got. 1-800-888-5509. That's right. People can still come along on the cruise in May if they wish, with us and plan for next year also. And if you're in California, you've got to call area code 310-568-0138. Love to have you come along. It's going to be wild, absolutely wild. Doctor Zahi Hawass is going to be there.
+Yeah, that's the number I've got. 1-800-888-5509. That's right. People can still come along on the cruise in May if they wish, with us.
+
+[01:18:46] Dannion Brinkley:  
+And plan for next year also.
+
+[01:18:48] Art Bell:  
+And if you're in California, you've got to call 310, area code 310-568-0138. Love to have you come along. It's going to be wild, absolutely wild. Doctor Zahi Hawass is going to be there.
 
 [01:19:03] Dannion Brinkley:  
 And Graham and Robert.

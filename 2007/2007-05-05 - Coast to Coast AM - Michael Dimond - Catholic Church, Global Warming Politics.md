@@ -1372,7 +1372,7 @@ Have you seen the movie or read the book? Da Vinci Code. We don't do we don't pl
 But the problem is, if you accept him as a prophet, you have to accept-
 
 [02:20:34] Art Bell:  
-Okay, only one person can talk at a time.
+Okay, only one, only one person can talk at a time.
 
 [02:20:38] Michael Dimond:  
 If he's a prophet, then what he said was true, obviously, according to you. And he said that he was God, therefore he is God.

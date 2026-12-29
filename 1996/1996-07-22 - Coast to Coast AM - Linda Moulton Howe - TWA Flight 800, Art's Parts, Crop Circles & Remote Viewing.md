@@ -1663,8 +1663,17 @@ Uh huh.
 [01:31:22] Art Bell:  
 And bang the mouthpiece on a table like that. Go ahead, do it right now.
 
+[01:31:26] Caller 21:  
+No!
+
 [01:31:27] Art Bell:  
-No, really, I'm serious. Yeah.
+No, really, I'm serious.
+
+[01:31:27] Caller 21:  
+Really?
+
+[01:31:28] Art Bell:  
+Yeah.
 
 [01:31:29] Caller 21:  
 Okay.
@@ -1877,10 +1886,16 @@ And I said, "Well, what's the meaning to life?" And it was so simple. He said, "
 But it took a bathroom experience. Strange place to meet God, isn't it?
 
 [01:37:17] Caller 23 (Ken):  
-But after this, Art, I sat on the stool, and when I got up, there was blood and mucus that left my body. Wow! And there was no trace.
+But after this, Art, I sat on the stool, and when I got up, there was blood and mucus that left my body.
+
+[01:37:25] Art Bell:  
+Wow!
+
+[01:37:26] Caller 23 (Ken):  
+And there was no trace after that.
 
 [01:37:27] Art Bell:  
-And that's and then your cancer was gone.
+And that's- and then your cancer was gone?
 
 [01:37:29] Caller 23 (Ken):  
 It was gone. It was gone. And I found out who I am, as the Scripture says, "Christ in you, the hope of glory."
@@ -2683,7 +2698,13 @@ Sure.
 The people that are gone, they're gone.
 
 [02:07:33] Caller 33:  
-Yeah, well, you know, and the other thing is, is he was having a news conference and they broadcasted on CNN, and he was just being so thankful to the governor and appreciative for all he had done. And then someone was there from the Port Authority, and I was just amazed at what he said. He said, first of all, you know, the Port Authority is great. No airport in the world has ever had to deal with something this major. That's right. I think of the folks at Dallas Fort Worth Airport that in the late '80s had two crashes on their airport within a year or so. But then he said he was just complimenting them on the wonderful job they have done, and I think that may be a little premature because certainly a bomb may have been on an airplane that left a Port Authority-controlled airport. I just think that he needs to quiet down a little bit on the issue.
+Yeah, well, you know, and the other thing is, is he was having a news conference and they broadcasted on CNN, and he was just being so thankful to the governor and appreciative for all he had done. And then someone was there from the Port Authority, and I was just amazed at what he said. He said, first of all, you know, the Port Authority is great. No airport in the world has ever had to deal with something this major. And-
+
+[02:07:58] Art Bell:  
+That's right.
+
+[02:07:59] Caller 33:  
+I think of the folks at Dallas Fort Worth Airport that in the late '80s had two crashes on their airport within a year or so. But then he said he was just complimenting them on the wonderful job they have done, and I think that may be a little premature because certainly a bomb may have been on an airplane that left a Port Authority-controlled airport. I just think that he needs to quiet down a little bit on the issue.
 
 [02:08:24] Art Bell:  
 Chill out a little bit, huh?
@@ -4023,7 +4044,19 @@ Really? You just just had the premonition?
 Yeah.
 
 [02:59:37] Art Bell:  
-Well, I'd say you could be correct. You know, you could always be correct. I mean, California has earthquakes. 7.0. This would probably be on the what? Is your Inglewood fault? Yeah, that'd be a rough one. All right. Yeah. That'd be a rough one. All right, my friend. Thank you. We will register your prediction. East of the Rockies, you're on the air.
+Well, I'd say you could be correct. You know, you could always be correct. I mean, California has earthquakes. 7.0.
+
+[02:59:43] Caller 50 (Felix):  
+Well, this would- this would probably be on the Whittier-Inglewood fault.
+
+[02:59:48] Art Bell:  
+Yeah, that'd be a rough one, all right.
+
+[02:59:49] Caller 50 (Felix):  
+Yeah.
+
+[02:59:51] Art Bell:  
+That'd be a rough one. All right, my friend. Thank you. We will register your prediction. East of the Rockies, you're on the air.
 
 [02:59:57] Caller 51:  
 Good morning, Art.
@@ -4167,10 +4200,10 @@ I told you we don't give-
 My father and I are having a real disagreement, and I'm so tactful that I don't tell him how I disagree. He flies a great deal. He was in New York, and he was playing concerts on the beach in Long Island for five days, and he had a lot of time he and the artist to think about it. He said that the flight left late, eight hundred, and that it it went into L.L. had a flight that was supposed to leave at the time when it was leaving.
 
 [03:03:40] Art Bell:  
-It left one hour late. That's right. So
+It left one hour late. That's right.
 
 [03:03:43] Caller 53:  
-My dad says that it was. They thought it was an LL.
+So my dad says that it was. They thought it was an LL.
 
 [03:03:47] Art Bell:  
 It was one hour delayed, I guess. So

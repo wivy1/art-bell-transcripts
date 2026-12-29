@@ -249,7 +249,7 @@ Oh boy!
 And I guess a visitor from another world or dimension when I was five, and put all those together, and I guess I had an
 
 [00:19:29] Art Bell:  
-Early interest.
+An early interest.
 
 [00:19:30] Brad Steiger:  
 An early interest. An early interest. People think I am 112 years old, but you have to remember I began writing when I was 15. So people, even my contemporaries, would say, "Gee, I read your book in high school." Well, that's true, but I'm not that much older. I'll be 60 now in February.

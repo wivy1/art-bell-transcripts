@@ -881,10 +881,10 @@ Definitely. I mean, it's definitely there's a transdimensional reality out there
 Are you aware, Stuart? There are people out there experimenting with drugs, which I will not name, that actually induce near death. Well, did you know about that?
 
 [01:25:55] Stuart Wilde:  
-Yes, I don't know what which sort of transcendental drugs you're talking about, but there certainly are there are certain drugs that they're
+Yes, I don't know what which sort of transcendental drugs you're talking about, but there certainly are there are certain drugs that...
 
 [01:26:05] Art Bell:  
-Dangerous.
+They're dangerous.
 
 [01:26:06] Stuart Wilde:  
 Yeah, I would think they're extremely dangerous, but you can do it naturally, and if you can treat if you can teach yourself to entrance yourself and not fall asleep, and we all entrance ourselves every night, you know?

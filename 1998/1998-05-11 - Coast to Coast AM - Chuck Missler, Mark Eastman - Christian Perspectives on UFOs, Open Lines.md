@@ -1855,10 +1855,10 @@ All right, stay right where you are. Then this, of course, is Coast to Coast AM.
 My guests are Chuck Missler and Dr. Mark Eastman. This is going to be your opportunity with them, and I know you want it because the lines are absolutely raging. And maybe that'll be a good, maybe that's a good word actually, raging lines. We'll see. Back to my guests now. In your turn with them, Chuck Missler and Dr. Mark Eastman. Gentlemen, are you there?
 
 [02:26:33] Mark Eastman:  
-Yes,
+Yes.
 
 [02:26:34] Chuck Missler:  
-we are.
+Yes, we are.
 
 [02:26:34] Art Bell:  
 All right. Here comes the public. First-time caller line, you're on the air with Chuck Missler and Dr. Mark Eastman. Hi.
@@ -2136,7 +2136,7 @@ Oh, okay. Well, true. That's true. Is there anything that you're doing that you 
 [02:38:21] Art Bell:  
 There are many things in my life that I know I did incorrectly or that were wrong, and I thank you for the call. But I don't exactly understand what she meant by all of that. Do you guys?
 
-[02:38:36] Unidentified guest:  
+[02:38:36] Mark Eastman:  
 Nope.
 
 [02:38:37] Chuck Missler:  

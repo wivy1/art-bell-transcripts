@@ -632,10 +632,13 @@ Now you call it-
 Is this possibly at a grid point on the planet?
 
 [00:20:35] Mel Waters:  
-I wouldn't know about grid points. Other than I know they.
+I wouldn't know about grid points. Other than I know they exist.
 
-[00:20:40] Art Bell:  
-Do you know anything about the grid points, sir? Well, I well I know I've yes, thank you, sir, from Austin. I've heard about grid points, but I would have no way of knowing where they are and whether this is one of them. I wouldn't know. Now this is just a hole, and he's right. There was something a little paranormal about it when you consider the dog story. I tell you, Mel, hold on, all right?
+[00:20:39] Caller 4:  
+Art, would you know anything about the grid points in that area?
+
+[00:20:41] Art Bell:  
+I, well, I- Well, I know I've- Yes, thank you, sir, from Austin. I've heard about grid points, but I would have no way of knowing where they are and whether this is one of them. I wouldn't know. Now this is just a hole, and he's right. There was something a little paranormal about it when you consider the dog story. I tell you, Mel, hold on, all right?
 
 [00:21:02] Mel Waters:  
 Mm-hmm.

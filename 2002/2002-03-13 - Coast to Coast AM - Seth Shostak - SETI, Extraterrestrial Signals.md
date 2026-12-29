@@ -915,7 +915,13 @@ He's a nuclear physicist up in way up in Canada. Same time zone you're in, as a 
 Well, I have heard rumors to this effect.
 
 [01:19:38] Art Bell:  
-Have you now? Yes, he brought it up the other night on the program. He's an interesting fellow, an advocate of the 1947 Roswell crash. He's done a very great deal of investigation into that and a lot of other things that have occurred here on Earth. And basically, his bone of contention with you is, look, we have plenty of evidence, albeit I'll add somewhat anecdotal, I suppose, but eyewitness testimony from pilots and policemen and people who are trained to observe who have seen craft here on Earth, thousands and thousands and thousands and tens of thousands of sightings. Now, he would like to essentially say to you and to Jill and everybody there, why are we searching the distant heavens for what's here right now? That's what it comes down to.
+Have you now?
+
+[01:19:39] Seth Shostak:  
+Yeah.
+
+[01:19:39] Art Bell:  
+Yes, he brought it up the other night on the program. He's an interesting fellow, an advocate of the 1947 Roswell crash. He's done a very great deal of investigation into that and a lot of other things that have occurred here on Earth. And basically, his bone of contention with you is, look, we have plenty of evidence, albeit I'll add somewhat anecdotal, I suppose, but eyewitness testimony from pilots and policemen and people who are trained to observe who have seen craft here on Earth, thousands and thousands and thousands and tens of thousands of sightings. Now, he would like to essentially say to you and to Jill and everybody there, why are we searching the distant heavens for what's here right now? That's what it comes down to.
 
 [01:20:35] Seth Shostak:  
 Yeah. Well, I would grant him that that's a good point if he would simply produce good evidence that they are here.
@@ -960,10 +966,10 @@ No, I'm not an advocate of that at all. I'm not at all. I think that what you're
 Well, let me just answer that last one first. No.
 
 [01:23:37] Art Bell:  
-No,
+No? Not discouraged?
 
 [01:23:38] Seth Shostak:  
-Not discouraged. So no, no, it's early days, early days. This project, which is of course as we've discussed, Project Phoenix, was begun 1995. So that's six or seven years ago now, and we've looked at about 600 star systems since then in quite some detail. In other words, over a wide part of the radio dial,
+I don't think so. No, no, Art, early days, early days. This project, which is of course as we've discussed, Project Phoenix, was begun 1995. So that's six or seven years ago now, and we've looked at about 600 star systems since then in quite some detail. In other words, over a wide part of the radio dial,
 
 [01:24:00] Art Bell:  
 Right?
@@ -1224,7 +1230,7 @@ The idea is really quite simple. I mean, if you have a telecommunications satell
 Right.
 
 [01:42:24] Seth Shostak:  
-Right. I mean, if you're a ham radio operator, you know this.
+Right. I mean, if you're a ham radio operator, you know this, that, you know-
 
 [01:42:27] Art Bell:  
 Oh, particularly if it's a terrestrial signal. Sure.

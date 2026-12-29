@@ -1547,8 +1547,14 @@ As far as your water that you purchase from the store, you need to look at the e
 [02:17:00] Caller 2 (Jessica):  
 They don't have one.
 
-[02:17:02] Holly Deyo:  
-Okay. And it's all over. Well, I guess my first question is, why are you buying water when you can get it free?
+[02:17:02] Stan Deyo:  
+Okay.
+
+[02:17:03] Caller 2 (Jessica):  
+I've looked all over.
+
+[02:17:06] Holly Deyo:  
+Well, I guess my first question is, why are you buying water when you can get it free?
 
 [02:17:12] Caller 2 (Jessica):  
 Well, I didn't know. I didn't know.

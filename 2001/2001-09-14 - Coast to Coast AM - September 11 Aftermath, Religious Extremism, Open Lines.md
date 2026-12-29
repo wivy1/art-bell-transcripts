@@ -1376,10 +1376,16 @@ Yep. Okay. Well, listen. That also is going on all across the country. Airports 
 Right. I just thought that you. I didn't know if you were aware of that particular incident. I thought it was pretty.
 
 [01:33:45] Art Bell:  
-Not that particular one, but many like it. Yeah, yeah.
+No, not that particular one, but many like it.
+
+[01:33:46] Caller 22 (Barb):  
+Okay.
+
+[01:33:47] Art Bell:  
+Many like it.
 
 [01:33:47] Caller 22 (Barb):  
-The other thing is, is that NBC News Tonight had a segment about the Jeremy Glick hero from the United Flight 93, and it interviewed his family, and it was quite a gut-wrenching program, and it was pretty awesome, and it reflected the fact that
+Yeah, yeah. The other thing is, is that NBC News Tonight had a segment about the Jeremy Glick hero from the United Flight 93, and it interviewed his family, and it was quite a gut-wrenching program, and it was pretty awesome, and it reflected the fact that
 
 [01:34:07] Art Bell:  
 You agree with me. These people should be receiving the equivalent of the Medal of Honor. It should be underway right now.

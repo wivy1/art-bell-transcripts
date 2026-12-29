@@ -1220,12 +1220,18 @@ And satanic phrases started coming out of this thing, and I took my hands off it
 Well, all right. I had no idea you had that kind of background. Interesting. The world, Christianity is not the majority belief in the world, right?
 
 [01:34:53] John Milor:  
-Well, as far as religion would go, I would say it is. I'm-
+Well, as far as religion would go,
 
-[01:35:00] Art Bell:  
-No.
+[01:34:57] Art Bell:  
+Yes.
 
-[01:35:00] John Milor:  
+[01:34:57] John Milor:  
+I would say it is.
+
+[01:34:59] Art Bell:  
+I'm- Now-
+
+[01:35:01] John Milor:  
 Now, how many people actually believe? Well, the Bible itself says it's the straight and narrow, so therefore, not very many people.
 
 [01:35:07] Art Bell:  
@@ -2474,16 +2480,22 @@ Okay. Well, I'm presently in Calgary. Do I? Which line would I be using? That's 
 Well, that you just answered your question.
 
 [02:51:46] Caller 9 (Mike):  
-Okay. All right. I wanted to know then.
+Okay.
+
+[02:51:47] Art Bell:  
+All right?
+
+[02:51:47] Caller 9 (Mike):  
+I wanted to know then.
 
 [02:51:48] Art Bell:  
 All right, take care.
 
-[02:51:50] Caller 9 (Mike):  
-Thank you very much, my friend. Right.
+[02:51:49] Caller 9 (Mike):  
+Thank you very much, my friend.
 
 [02:51:50] Art Bell:  
-One of the neatest trips I ever had was on the Canadian National Railroad. If you ever get a chance to do it, God, it's incredible. And I went from Vancouver to virtually Niagara Falls, Canadian side, and it was up, it was right up through the Canadian Rockies, and oh my, what a trip by rail! First-time caller line, you're on the air. Hi.
+Right. One of the neatest trips I ever had was on the Canadian National Railroad. If you ever get a chance to do it, God, it's incredible. And I went from Vancouver to virtually Niagara Falls, Canadian side, and it was up, it was right up through the Canadian Rockies, and oh my, what a trip by rail! First-time caller line, you're on the air. Hi.
 
 [02:52:16] Caller 10 (Charlene):  
 Yes, Mr. Bell.

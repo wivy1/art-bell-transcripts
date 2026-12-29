@@ -86,22 +86,22 @@ Okay, well, even winking out for a bit gets my attention. How about you?
 Exactly true, but it's not like they evaporated and didn't come back.
 
 [00:34:24] Art Bell:  
-I got you.
+I got you. Okay.
 
 [00:34:25] Caller 1 (John):  
-Okay, but they when they were communicating, it's like so.
+But they, when they were communicating, it's like they-
 
 [00:34:27] Art Bell:  
-You're fluent in Spanish.
+So you're fluent in Spanish.
 
 [00:34:28] Caller 1 (John):  
 I'm pretty good.
 
 [00:34:29] Art Bell:  
-All
+All right.
 
 [00:34:30] Caller 1 (John):  
-You'll put out a little poco español.
+Yo puedo hablar un poco de español.
 
 [00:34:32] Art Bell:  
 Boy, you better not have just done something bad to me.

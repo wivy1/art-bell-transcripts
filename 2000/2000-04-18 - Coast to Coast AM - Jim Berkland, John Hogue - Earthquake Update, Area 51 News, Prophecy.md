@@ -1037,13 +1037,19 @@ Oh yes.
 Is that maybe some genetic memory way back in the Cretaceous era is collectively coming back through our genes and our cells about the big slam that happened in the Yucatan that ended the age of the dinosaurs?
 
 [02:07:24] Art Bell:  
-Exactly. We may have a little bit of dinosaur memory left. Well, the dinosaurs looked up and they saw a very bright comet and or something with a tail and-
+Exactly. We may have a little bit of dinosaur memory left. Well, the dinosaurs looked up and they saw a very bright comet and or something with a tail and sure enough.
 
-[02:07:37] John Hogue:  
-Sure enough and in their dinosaur way of saying it they didn't say, "Oh, shift."
+[02:07:38] John Hogue:  
+And in their dinosaur way of saying it they didn't say, "Oh, shift."
 
 [02:07:49] Art Bell:  
-It's good my- It's good. It's my last day, sir. I thought I'd make it special for you. "Oh, shift."
+It's good my- It's good. It's my last day, sir.
+
+[02:07:53] John Hogue:  
+I thought I'd make it special for you.
+
+[02:07:54] Art Bell:  
+"Oh, shift."
 
 [02:07:55] John Hogue:  
 Yes. So yeah, it is. It there's a lot of factors more than just simply looking at tomorrow's events that are coloring tomorrow's events and-

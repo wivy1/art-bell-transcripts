@@ -1329,7 +1329,13 @@ Good morning, Art.
 Good morning.
 
 [02:15:00] Caller 18 (Cat):  
-This is Cat from your San Francisco. Yes. I think I've got a theoretical explanation for your dead zone.
+This is Cat from near San Francisco.
+
+[02:15:02] Art Bell:  
+Yes.
+
+[02:15:03] Caller 18 (Cat):  
+I think I've got a theoretical explanation for your dead zone.
 
 [02:15:07] Art Bell:  
 Okay.
@@ -1529,7 +1535,13 @@ I was reading something a few months back in Popular Science, something I wanted
 Okay.
 
 [02:23:53] Caller 22 (Jeremy):  
-And what they were doing with new technologies was that they were taking the speed of light and slowing it down in a vacuum chamber. Yes. Anyways, they were slowing it down to a crawl. It was supposed to be used for upcoming computer technology. And my question to the physicist was if they were able to do that, space is a vacuum in itself, and the temperatures get real close to absolute zero. I would think, and the speed of light would be slowed down. And in essence, in essence, the galaxies wouldn't be as far away as they were.
+And what they were doing with new technologies was that they were taking the speed of light and slowing it down in a vacuum chamber.
+
+[02:24:03] Art Bell:  
+Yes.
+
+[02:24:05] Caller 22 (Jeremy):  
+Anyways, they were slowing it down to a crawl. It was supposed to be used for upcoming computer technology. And my question to the physicist was if they were able to do that, space is a vacuum in itself, and the temperatures get real close to absolute zero. I would think, and the speed of light would be slowed down. And in essence, in essence, the galaxies wouldn't be as far away as they were.
 
 [02:24:39] Art Bell:  
 I see, sir. No, I don't think they were slowing down the speed of light a in a vacuum. Moreover, when explained by those who participated in the experiment, it was sort of a trick. I mean, in a way, they slowed it down, but they didn't actually truly slow down the speed of light. They sort of, more accurately, diverted it, but it kept going at the same speed. It just arrived at point B at a slightly different time, which gave the effect of slowing the speed of light, but they did not actually slow the speed of light.

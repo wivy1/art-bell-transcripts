@@ -887,7 +887,13 @@ Sure. I don't claim to know that demons do not exist for certain, but I am quite
 Define demon.
 
 [01:13:11] Morgan Spence:  
-Well, demon meaning, you know, in the biblical sense of evil spirits or something like that.
+Well, demon meaning, you know, in the biblical sense of evil
+
+[01:13:14] Art Bell:  
+Okay.
+
+[01:13:14] Morgan Spence:  
+spirits or something like that.
 
 [01:13:15] Art Bell:  
 All right. Representative of the forked one.

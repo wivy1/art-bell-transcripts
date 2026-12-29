@@ -136,7 +136,13 @@ Isn't that what you said? It was a restaurant.
 People there.
 
 [00:28:41] Art Bell:  
-Yeah, but it was a restaurant, right? Right, right. Everybody was there eating. So maybe it was sort of like the after look, you know, like she was thanking you for the meal.
+Yeah, but it was a restaurant, right?
+
+[00:28:42] Caller 3:  
+Right, right.
+
+[00:28:43] Art Bell:  
+Everybody was there eating. So maybe it was sort of like the after look, you know, like she was thanking you for the meal.
 
 [00:28:51] Caller 3:  
 Well, yeah, well, actually, that's kind of what I thought about.

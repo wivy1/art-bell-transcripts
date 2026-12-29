@@ -92,7 +92,13 @@ I actually remember those sightings. Yes,
 I was there. I mean, I was. That was where I was living up in Cherry Crest, up above Bellevue, when it was mostly all forest, and you could see Mount Rainier in the distance on a clear day, very, very well. And when I was living up there, I decided I wanted to find out what beer tasted like because my parents drank like most everybody did back then.
 
 [00:23:21] Art Bell:  
-How old were you? I'm sorry. How old at this point?
+Now, how old were you?
+
+[00:23:21] R. Scott Lemriel:  
+So I snuck into my-
+
+[00:23:22] Art Bell:  
+I'm sorry. How old at this point?
 
 [00:23:24] R. Scott Lemriel:  
 I would be around 11.
@@ -2027,7 +2033,13 @@ I have no problem with why I'm on the show, Art.
 But why not go to them and try and get it?
 
 [02:20:22] R. Scott Lemriel:  
-We've been talking about that the whole show, haven't we? They've been listening. They hear.
+We've been talking about that the whole show, haven't we?
+
+[02:20:25] Art Bell:  
+Um.
+
+[02:20:26] R. Scott Lemriel:  
+They've been listening. They hear.
 
 [02:20:30] Art Bell:  
 Okay.
@@ -2036,12 +2048,18 @@ Okay.
 They want to give you the proof you're looking for. That's up to them.
 
 [02:20:34] Art Bell:  
-Well, Steve, what would Steve- Okay, Steve.
+Well, Steve, what would- Steve-
 
 [02:20:34] R. Scott Lemriel:  
+I don't command them.
+
+[02:20:36] Art Bell:  
+Okay, Steve.
+
+[02:20:36] R. Scott Lemriel:  
 I don't pretend to command them.
 
-[02:20:34] Art Bell:  
+[02:20:37] Art Bell:  
 Out of curiosity, Steve, what would satisfy you?
 
 [02:20:41] Caller 8 (Steve):  

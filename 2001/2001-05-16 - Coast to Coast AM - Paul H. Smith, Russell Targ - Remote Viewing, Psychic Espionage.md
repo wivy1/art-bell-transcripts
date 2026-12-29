@@ -720,13 +720,25 @@ Well, it's interesting. In fact, there was a report on NPR while back. Well, let
 See, now that's why I'm suspicious. There's still something going on.
 
 [01:04:54] Paul H. Smith:  
-Well, there is. There is. There are two things to think about. One thing is that many of the operations that we ran involve what they call other sources and methods. We're dealing in projects that, if what the project was or the content of the project was known, it would reveal something about other collection, intelligence collection capabilities we have, and so those still have to be protected. So human-
+Well, there is. There is. There are two things to think about. One thing is that many of the operations that we ran involve what they call other sources and methods. We're dealing in projects that, if what the project was or the content of the project was known, it would reveal something about other collection, intelligence collection capabilities we have, and so those still have to be protected. So they have to be careful.
 
 [01:05:19] Art Bell:  
-Human assets, satellites.
+Human assets, satellites, et cetera.
 
 [01:05:20] Paul H. Smith:  
-Exactly. Yeah, exactly. So they have to be careful how they release that kind of information. The other problem is now I'm making some excuses for the CIA even though I'm mad at them. The other problem is that during the Clinton years there was a huge effort to declassify government projects.
+Exactly.
+
+[01:05:21] Art Bell:  
+I see.
+
+[01:05:21] Paul H. Smith:  
+Yeah, yeah, exactly.
+
+[01:05:22] Art Bell:  
+Mm-hmm.
+
+[01:05:23] Paul H. Smith:  
+So they have to be careful how they release that kind of information. The other problem is now I'm making some excuses for the CIA even though I'm mad at them. The other problem is that during the Clinton years there was a huge effort to declassify government projects.
 
 [01:05:39] Art Bell:  
 Yes.

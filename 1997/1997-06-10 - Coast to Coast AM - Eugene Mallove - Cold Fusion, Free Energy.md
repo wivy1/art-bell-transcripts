@@ -79,7 +79,13 @@ Well, in the case of a cold fusion cell, it doesn't go out. It goes for weeks or
 All right, I'm old enough to remember the announcement, and what I remember following it was a whole group of institutions across the country trying to replicate, which is science, the experiment they did with very mixed results. Some institutions came back and said, "Yes, we've done it." Others have said, "It's failed. It didn't. It doesn't work." And there was a great controversy that ensued.
 
 [00:19:04] Eugene Mallove:  
-Yes, indeed, that is exactly what happened. There was a tremendous controversy Because the claim that nuclear reactions, potentially nuclear reactions, occurring on a tabletop, was a very shocking claim to be making. Sure. If they had not been, by the way, the world-class chemists that they were, Dr. Fleischmann is a fellow of the Royal Society, Stanley Pons was head of the University of Utah Chemistry Department, they wouldn't even been listened to. I mean, it would be the usual crank business, unsupported by evidence, and that would be the end of it. Now, unfortunately, fortunately, they triggered a worldwide frenzy of activity, indeed, to replicate them. They sure did. Many did. Many people rather quickly did replicate their claims.
+Yes, indeed, that is exactly what happened. There was a tremendous controversy Because the claim that nuclear reactions, potentially nuclear reactions, occurring on a tabletop, was a very shocking claim to be making.
+
+[00:19:21] Art Bell:  
+Sure.
+
+[00:19:21] Eugene Mallove:  
+If they had not been, by the way, the world-class chemists that they were, Dr. Fleischmann is a fellow of the Royal Society, Stanley Pons was head of the University of Utah Chemistry Department, they wouldn't even been listened to. I mean, it would be the usual crank business, unsupported by evidence, and that would be the end of it. Now, unfortunately, fortunately, they triggered a worldwide frenzy of activity, indeed, to replicate them. They sure did. Many did. Many people rather quickly did replicate their claims.
 
 [00:19:53] Art Bell:  
 All right, Doctor, hold it right there, and we'll come back and have more time to get in this into this in great deal detail. So if you really want to understand what's going on with cold fusion, keep it right where it is. I'm Art Bell, and this is CBC.
@@ -1229,7 +1235,13 @@ You'll take it. You've got it then. All right, Doctor Eugene Mallove is my guest
 It's possible. The most let's just take the facts as the listener presented them. Let's take those facts as a given for the sake of argument. If a very unexpected voltage and current appeared, it would my understanding. Now that I've seen how the cold fusion controversy emerged, I would expect a similar thing. A controversy would erupt within NASA over what happened, and there would be blame assigned and so forth. There would be various attempts to cover responsibility, etc., and stupidity and an incompetence, and not so much greed or desire to conceal a new discovery would come into play, but an attempt to basically cover their behinds as to why this failed. You see, when conventional scientists observe some new phenomenon, unlike what they normally pronounce, they normally say, "Oh, we want to see new things because anomalies are what energizes science and expands the frontiers." That's not true. Most scientists do not want to see new things because it upsets them.
 
 [02:01:48] Art Bell:  
-Nothing that would explode their little theory. Exactly. Yes.
+Nothing that would explode their little theory.
+
+[02:01:50] Eugene Mallove:  
+Exactly.
+
+[02:01:51] Art Bell:  
+Yes. Mm-hmm.
 
 [02:01:52] Eugene Mallove:  
 Well, for example, the classic example is Professor Herman Feshbach at MIT. Back in 1991, shortly before I resigned from MIT over various matters, including the fudging of the anti-cold fusion data. I had an article that was going to appear in MIT Technology Review. It was going to be on the cold fusion evidence as it existed back then. It was approved by one of the former editors of the Technology Review magazine.
@@ -1343,7 +1355,19 @@ Yep, I know, but I don't think the people are going to stand for that, frankly. 
 I hope. And by the way, may I stop you there? You have looked into such things, Doctor. I am convinced that our weather is in the process of a change that I'm not particularly pleased with. Environmentally, I see a lot of things going on that I'm not pleased with. The ozone hole, holes, I guess plural now. A lot of things are beginning to go on that are adding up to trouble for us if we continue on our present course. Do you agree with that?
 
 [02:09:46] Eugene Mallove:  
-I have a limited agreement with that. Let me just state: I've studied, for example, the CO2 controversy. It's quite an interesting controversy, sort of the opposite of the cold fusion controversy. Yes. In my opinion, we humans living in the latter part of the 20th century have a very limited range of experience vis-a-vis weather and climate. Sure, there have been huge changes in climate over the eons that the planet has been around.
+I have a limited agreement with that. Let me just state: I've studied, for example, the CO2 controversy. It's quite an interesting controversy,
+
+[02:09:56] Art Bell:  
+Uh-huh.
+
+[02:09:56] Eugene Mallove:  
+sort of the opposite of the cold fusion controversy.
+
+[02:09:59] Art Bell:  
+Yes.
+
+[02:09:59] Eugene Mallove:  
+In my opinion, we humans living in the latter part of the 20th century have a very limited range of experience vis-a-vis weather and climate. Sure, there have been huge changes in climate over the eons that the planet has been around.
 
 [02:10:16] Art Bell:  
 We know that.
@@ -1355,7 +1379,13 @@ Yeah, and you know, I'm very fond of talking with people like Professor Richard 
 Exactly.
 
 [02:11:07] Eugene Mallove:  
-Now we have the rug pulled out completely from that scenario. Yes. We have the very, very real opportunity to eliminate that inexorable climb of the CO2 concentration in the atmosphere.
+Now we have the rug pulled out completely from that scenario.
+
+[02:11:11] Art Bell:  
+Yes.
+
+[02:11:11] Eugene Mallove:  
+We have the very, very real opportunity to eliminate that inexorable climb of the CO2 concentration in the atmosphere.
 
 [02:11:21] Art Bell:  
 Well, it's somewhat academic anyway, since it is my understanding that in about 40 years we will exhaust present supplies of readily available petroleum.
@@ -1370,7 +1400,13 @@ Right.
 So, in some sense, that might not be true. But certainly, we all have to agree: as the population of the Earth expands, we cannot realistically continue to burn fossil fuels. You can just see it in the cities. Numerous tens of thousands of deaths every year occur. We believe due to small particulates in the atmosphere.
 
 [02:12:34] Art Bell:  
-Oh, look, there's no question about. I was in Bangkok a couple of years ago. Yeah. If you think our air pollution is bad, try Bangkok for a day. And about 40% or more of the traffic cops have fatal lung disease. Wow. So I don't believe it anymore. Well, you can believe it. It's true. Wildcard line, you're on the air with Dr. Eugene Mallove. Hi.
+Oh, look, there's no question about. I was in Bangkok a couple of years ago.
+
+[02:12:38] Eugene Mallove:  
+Yeah.
+
+[02:12:39] Art Bell:  
+If you think our air pollution is bad, try Bangkok for a day. And about 40% or more of the traffic cops have fatal lung disease. Wow. So I don't believe it anymore. Well, you can believe it. It's true. Wildcard line, you're on the air with Dr. Eugene Mallove. Hi.
 
 [02:12:58] Caller 8 (Ethan):  
 Yes, Ethan, San Diego. Yeah, I just call about the. I sent a paper about the reverse concept of gravity. No push, but a pull. Basically, gravity be created by every other mass on any two masses, rather than the two masses creating a force that curves around and comes back with a stronger force. So, space wouldn't be just a big vacuum where the universe wouldn't be; it'd be huge masses of forces.
@@ -1580,7 +1616,13 @@ And the reason why I'm calling is my husband and I have been using a corn burnin
 Okay.
 
 [02:31:46] Caller 11 (Stephanie):  
-And we think this is a great idea that about the cold fusion and the heating. Would that also work on air conditioning? Oh sure. You know, I'm sorry.
+And we think this is a great idea that about the cold fusion and the heating. Would that also work on air conditioning?
+
+[02:31:55] Eugene Mallove:  
+Oh sure.
+
+[02:31:55] Caller 11 (Stephanie):  
+You know, I'm sorry.
 
 [02:31:57] Eugene Mallove:  
 Absolutely. Any energy source, you see, any energy source is capable of doing, ultimately, of course, what any other one is doing, except, of course, solar power and wind power are very weak in many respects and have to obey the rotation of the Earth and whether the sun is out and the weather and so forth. But cold fusion is very compact. Now, you bring up corn burning. We have encountered some rather interesting new work on biomass that was used in underwater arcs. That is a company out in Colorado is quite literally dissolving organic materials in water, and they are creating electric arcs underwater with this and producing a gas. Now the gas has very unusual properties. It appears from our testing, from their testing so far, that more energy is coming out of that process in the gas than is going in the form of electricity. That's a preliminary assessment. So, you know, as strange as it sounds, the since cold fusion we know is real, it is not out of the question that some of these very simple systems like carbon arcs underwater themselves are producing anomalous energy. We have seen excellent evidence that the carbon arcs are producing transmuted elements. So we have to watch them very carefully.
@@ -1589,7 +1631,13 @@ Absolutely. Any energy source, you see, any energy source is capable of doing, u
 These all sound is very similar. In other words, you have a process. You have more energy than you should have. Nobody can figure out where it comes from. If I had to make a bet, I'd be betting that it's all coming from the same source, which of course I have no idea what it is. But perhaps Richard C. Hoagland does.
 
 [02:33:45] Eugene Mallove:  
-Well, it might be related. Richard C. Hoagland, I know, good friend of mine, is of the opinion that it is some kind of hyperdimensional, or I would call it zero point energy. Exactly. It may be. My own feeling is that it could well be that the zero point energy is somehow mediating these nuclear reactions. It may be the case.
+Well, it might be related. Richard C. Hoagland, I know, good friend of mine, is of the opinion that it is some kind of hyperdimensional, or I would call it zero point energy source.
+
+[02:33:54] Art Bell:  
+Exactly.
+
+[02:33:55] Eugene Mallove:  
+It may be. My own feeling is that it could well be that the zero point energy is somehow mediating these nuclear reactions. It may be the case.
 
 [02:34:05] Art Bell:  
 Exactly.
@@ -1946,7 +1994,19 @@ I had several just quick points on the cold fusion guest that you had tonight.
 Yes.
 
 [02:48:10] Caller 18 (Dan):  
-The radioactive material. There are other nuclear reactions that go on besides just the fast nuclear reaction. That's what you get in fission. And they've had several incidences of nuclear fizzles, where you almost have a critical mass, and all you're doing when you have fission is you get enough of the material together that it dissolves itself from its own radiations. Yes. It's a chain reaction within it, and it's entirely likely that at the subatomic level, there's other, there's a lot of things that make up the atom. There's the strange number and all kinds of things that we don't.
+The radioactive material. There are other nuclear reactions that go on besides just the fast nuclear reaction. That's what you get in fission. And they've had several incidences of nuclear fizzles, where you almost have a critical mass, and all you're doing when you have fission is you get enough of the material together that it dissolves itself from its own radiations.
+
+[02:48:34] Art Bell:  
+Yes.
+
+[02:48:35] Caller 18 (Dan):  
+It's a chain reaction within it, and
+
+[02:48:36] Art Bell:  
+Yes.
+
+[02:48:37] Caller 18 (Dan):  
+it's entirely likely that at the subatomic level, there's other, there's a lot of things that make up the atom. There's the strange number and all kinds of things that we don't.
 
 [02:48:46] Art Bell:  
 Things that
@@ -1961,7 +2021,13 @@ In other words, reactions taking place between elements that we just simply don'
 And what you may have there is it's changing because of some reaction that we don't know.
 
 [02:49:00] Art Bell:  
-Right. Right. Having said all that, at the end of the day, if they found something that is practical and can be used and can replace this fossil fuel we're burning now, and we don't investigate it. We're out of our minds. Absolutely. Moreover, if they can prove that high-level nuclear waste can be the literally eaten alive, and we don't pursue it, we're out of our minds.
+Right. Right. Having said all that, at the end of the day, if they found something that is practical and can be used and can replace this fossil fuel we're burning now, and we don't investigate it. We're out of our minds.
+
+[02:49:13] Caller 18 (Dan):  
+Absolutely.
+
+[02:49:14] Art Bell:  
+Moreover, if they can prove that high-level nuclear waste can be the literally eaten alive, and we don't pursue it, we're out of our minds.
 
 [02:49:26] Caller 18 (Dan):  
 One thing I'd like to know from the guest, though, sorry I didn't get on while he was still there, was what are they finding that it's turning into? Because when radiation- when a nuclear-
@@ -2528,7 +2594,19 @@ Yes.
 *The Quickening*. Good.
 
 [03:11:42] Caller 31 (Dan):  
-Yeah, it was a real easy book to read. Good. I have to thank you for turning me on to several good authors. I've probably only read half a dozen books or less in my lifetime, and I've probably read that many in the last year. Oh my! All of them were guests of yours, and all of the books I've read have been very interesting. So I just want to say thanks for having people on that make it interesting to listen to and to read their information.
+Yeah, it was a real easy book to read.
+
+[03:11:45] Art Bell:  
+Good.
+
+[03:11:46] Caller 31 (Dan):  
+I have to thank you for turning me on to several good authors. I've probably only read half a dozen books or less in my lifetime, and I've probably read that many in the last year.
+
+[03:11:59] Art Bell:  
+Oh my!
+
+[03:12:01] Caller 31 (Dan):  
+All of them were guests of yours, and all of the books I've read have been very interesting. So I just want to say thanks for having people on that make it interesting to listen to and to read their information.
 
 [03:12:16] Art Bell:  
 Well, thank you. That's what makes it worth doing, and that is why I continue to do Sometimes it is trivial. Sometimes it's fun. Sometimes it's entertaining. Sometimes it's serious. But it's always different. I try not to do the same thing again and again and again. It would be harder for me, in fact, than you. You can turn off the radio, turn the dial, go listen to something else. Me, I've got to be here five hours every night. It would be tedious indeed if I always knew what was going to happen. I'm glad I don't. East of the Rockies, you're on the air. Hi.

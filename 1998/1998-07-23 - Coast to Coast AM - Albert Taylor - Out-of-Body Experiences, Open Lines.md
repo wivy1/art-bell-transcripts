@@ -233,10 +233,10 @@ I hear you.
 And I just
 
 [00:24:39] Art Bell:  
-This man obviously is well aware of it. He's got other P38s.
+This man obviously is well aware of it. He's got other P38s, so-
 
 [00:24:43] Caller 4 (Justine):  
-So some of it did ring true, like that thing about not being able to hit the broadside of a barn. Now I think that pretty well stands for most collectors. That's why we get to be collectors. But the thing is, I'd really like for this guy to come up with the firearm for examination.
+Some of it did ring true, like that thing about not being able to hit the broadside of a barn. Now I think that pretty well stands for most collectors. That's why we get to be collectors. But the thing is, I'd really like for this guy to come up with the firearm for examination.
 
 [00:24:59] Art Bell:  
 Well, I think there are two steps. Step one would be to interview this gentleman on the air, and step two would be then to get some photographs and have an examination of the gun. Yeah, sure, I'm with you.

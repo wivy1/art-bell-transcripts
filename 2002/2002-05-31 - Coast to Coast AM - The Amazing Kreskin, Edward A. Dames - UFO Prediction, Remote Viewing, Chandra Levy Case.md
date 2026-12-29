@@ -74,15 +74,19 @@ Well, they can meet meet here. I'm not going to give out the location or the tim
 Okay. Do you stick by your original prediction regarding the magnitude of the event? The biggest UFO sightings ever.
 
 [00:06:18] The Amazing Kreskin:  
-The biggest or the near biggest, and yes, and the amount, the the the amount again. And I, I please no more astronomers calling me. I understand. No, no. I'm not talking about shooting stars, Art. I'm not talking about shooting stars. I'm talking about three or four, most four. That's all. No more. No more craft.
+The biggest or the near biggest, and yes, and the amount, the the the amount again. And I, I please no more astronomers calling me. I understand. No, no. I'm not talking about shooting stars, Art. I'm not talking about shooting stars.
 
-Correct.
+[00:06:31] Art Bell:  
+Oh.
 
-[00:06:38] Art Bell:  
-That's what.
+[00:06:31] The Amazing Kreskin:  
+I'm talking about three or four, most four. That's all. No more. No more.
 
-[00:06:38] The Amazing Kreskin:  
-That's it.
+[00:06:36] Art Bell:  
+Craft.
+
+[00:06:37] The Amazing Kreskin:  
+Correct. That's what. That's it.
 
 [00:06:39] Art Bell:  
 Okay. I mean, all right. All right.
@@ -314,7 +318,13 @@ Yeah, it's really sad. I mean, we came so far. I mean, look at our technology. I
 The way it's going right now, sir, as I said to Richard last night, we better go to Mars pretty soon because, you know, there there may not be a here. Right. Maybe it's the grand cycle. You see, maybe we originally came from Mars to Earth because Mars got flattened, and now maybe the cycle continues and we go back to Mars, and you know while they're sitting up there on Mars, they start to see these mushrooms blooming.
 
 [00:26:42] Caller 2:  
-Ping pong, yeah, back and forth. It's really sad. I mean, I like technology how how you know advances and it's a lot of fun for me because I'm in the radio like you and computers are a blast. Oh yeah. You blow all this up, God, we're going to be back in the dirt again. I mean, who knows how many times this has happened throughout history? You know, we we you know the pyramids were built. We still don't know how they did that, and they were wiped out somehow. That is just there's no evidence of how they put these things together. We're finding pyramids at the bottom of the ocean, all sorts of artifacts, and we don't know what happened at that point. If it was a natural event that flooded the world and wiped out people, and we start over and over again, but we just have to you know progress forward and try to be at a point where we could protect ourselves from ourselves, and we're not at that point yet. We can't protect the whole world yet, and it's just ready all to go hell in a handbasket, and there's nothing we could do about it. That's what's so scary about it.
+Ping pong, yeah, back and forth. It's really sad. I mean, I like technology how how you know advances and it's a lot of fun for me because I'm into radio like you, and, and computers are a blast.
+
+[00:26:53] Art Bell:  
+Oh yeah.
+
+[00:26:54] Caller 2:  
+You blow all this up, God, we're going to be back in the dirt again. I mean, who knows how many times this has happened throughout history? You know, we we you know the pyramids were built. We still don't know how they did that, and they were wiped out somehow. That is just there's no evidence of how they put these things together. We're finding pyramids at the bottom of the ocean, all sorts of artifacts, and we don't know what happened at that point. If it was a natural event that flooded the world and wiped out people, and we start over and over again, but we just have to you know progress forward and try to be at a point where we could protect ourselves from ourselves, and we're not at that point yet. We can't protect the whole world yet, and it's just ready all to go hell in a handbasket, and there's nothing we could do about it. That's what's so scary about it.
 
 [00:27:31] Art Bell:  
 Yeah, we're just observers. Very interesting point, sir. That's all we can be here, I guess, right now, particularly in this situation, is observers. Now, I've asked for, but I don't know that I've received. In fact, last night's guest, Greenpeace guy, right, said that it would be absolutely catastrophic. You know that the amount of radiation that would get into the jet stream and be deposited around the world. I would like some realistic estimates by somebody who really knows. If there were to be a full exchange between India and Pakistan, and assuming they were mostly ground bursts, knowing the rough megatonnage, a scientist could certainly, it seems to me, do some pretty good projections. Not only on how many would die; they've certainly done that in the immediate area, but on what would be lifted into the upper atmosphere, the jet stream, and deposited right on our doorstep. I would think that would be one critical thing we would want to know right now. And I haven't heard anybody yet with a really good estimate of what would happen. Maybe they just don't know. East of the Rockies, you're on the air. Hello. Hello.
@@ -691,7 +701,19 @@ Far from the madding crowd, and there are very few terrain features that allow u
 If we assume that Chandra Levy's body was and has always been exactly where they found it, there in the park, how would you get a miss that would show the Potomac and a bridge and water, as opposed to greenery and solid earth and park?
 
 [00:54:54] Edward A. Dames:  
-I think my guess, Art, is that the killer. We were working pretty fast. We were working really fast, and I was throwing a lot at my team too fast. I take I'm going to have to take the hit on this. It's not my team members. It's a bad call, analytical call in my case. However, I have to say we did get the Potomac River, which leads me to suspect that this guy, has this person is a man, a young man, did put somebody else in the river, and the collective unconscious may have latched on for some reason. I see. For some reason, this is speculation on my part.
+I think my guess, Art, is that the killer. We were working pretty fast. We were working really fast, and I was throwing a lot at my team too fast. I take I'm going to have to take the hit on this. It's not my team members. It's a bad call, analytical call in my case. However, I have to say we did get the Potomac River, which leads me to suspect that this guy, has this person is a man, a young man, did put somebody else in the river, and the collective unconscious may have latched on for some reason.
+
+[00:55:31] Art Bell:  
+I see.
+
+[00:55:32] Edward A. Dames:  
+For some reason, this is speculation on my part.
+
+[00:55:33] Art Bell:  
+Well, they, they certainly are.
+
+[00:55:35] Edward A. Dames:  
+Yeah.
 
 [00:55:35] Art Bell:  
 Yeah, and they're speculating back there now to some degree that it could be a serial killer. That there were some other, I guess, similar M O S. Then the family came out and said, "We really wish you wouldn't talk about a suspect. We actually have one, and you know, it's been an interesting ride, to be sure. But but that that's how it could happen. In other words, the same man, for example, could have killed at a prime time and put the body in the Potomac.
@@ -1111,7 +1133,19 @@ Okay, I'll give it to you. The guy was an absolute genius. He was ingenious. He 
 Yes.
 
 [01:22:54] Edward A. Dames:  
-They're electric pumps. He used water as counterweights. He had oh. He used hydraulics and he used water. So when the block and tackle that he had and all of the gear but there are gearboxes and electric pumps. Yes. Pump water up into holding tanks to use as counterweights until he could lift no matter how heavy a block was until he had enough water just to move this thing. Then he positioned it, locked it, and braked it using fulcrums and locking devices to align and position it. And then he just let the water out slowly till it was in place, the place that he wanted. And he released, and then let the rest of the water go. So those are electric pumps that you see in gearboxes.
+They're electric pumps. He used water as counterweights. He had -
+
+[01:23:01] Art Bell:  
+Oh.
+
+[01:23:02] Edward A. Dames:  
+He used hydraulics and he used water. So when the block and tackle that he had and all of the gear but there are gearboxes and electric pumps.
+
+[01:23:12] Art Bell:  
+Yes.
+
+[01:23:12] Edward A. Dames:  
+Pump water up into holding tanks to use as counterweights until he could lift no matter how heavy a block was until he had enough water just to move this thing. Then he positioned it, locked it, and braked it using fulcrums and locking devices to align and position it. And then he just let the water out slowly till it was in place, the place that he wanted. And he released, and then let the rest of the water go. So those are electric pumps that you see in gearboxes.
 
 [01:23:46] Art Bell:  
 That's amazing. It is amazing. How do you think that relates to the way the possibility of the way the pyramids were constructed?
@@ -1999,10 +2033,10 @@ Yeah, it. We don't know how far, how long, and I'm after this. The stuff to the 
 Yes.
 
 [02:17:52] Edward A. Dames:  
-We think it refers to this. Yeah. The seventh seal, the seventh sun, the seventh thunder, and some Native American Indian really. That's
+We think it refers to this. Yeah. The seventh seal, the seventh sun, the seventh thunder, and some Native American Indian really.
 
 [02:18:01] Art Bell:  
-Right.
+That's right.
 
 [02:18:03] Edward A. Dames:  
 End of the fourth world of the Hopis, that kind of thing.

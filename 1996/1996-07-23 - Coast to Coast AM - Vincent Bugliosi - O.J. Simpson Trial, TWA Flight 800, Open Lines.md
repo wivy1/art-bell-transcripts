@@ -622,10 +622,25 @@ I don't want to believe that. I know a lot of people. There's even people out th
 Hello.
 
 [01:15:41] Art Bell:  
-Yes, sir. Turn your radio off, please. Yeah. Okay. Tell us where you're calling from.
+Yes, sir. Turn your radio off, please.
 
-[01:15:46] Caller 3:  
-I'm calling from Galveston Island in the Gulf of Mexico. Mexico, at Galveston, Texas.
+[01:15:44] Caller 3:  
+Yeah.
+
+[01:15:45] Art Bell:  
+That's good.
+
+[01:15:45] Caller 3:  
+Okay.
+
+[01:15:46] Art Bell:  
+Tell us where you're calling from.
+
+[01:15:47] Caller 3:  
+I'm calling from Galveston Island in the Gulf of Mexico. That's Galveston, Texas.
+
+[01:15:50] Art Bell:  
+Yeah.
 
 [01:15:50] Art Bell:  
 Yes, sir. Of course. Now go ahead.

@@ -599,7 +599,13 @@ That's right.
 It had it's something that was even you know that's why we called it that's nasty thinking or get your mind out of the gutter or all these.
 
 [00:58:59] Art Bell:  
-Well, I mean, a priest will after all take a vow of chastity, right? So that his spiritual life may be pure.
+Well, I mean, a priest will after all take a vow of chastity.
+
+[00:59:02] Albert Taylor:  
+Right. Right.
+
+[00:59:03] Art Bell:  
+So that his spiritual life may be pure.
 
 [00:59:06] Albert Taylor:  
 Right. Exactly. But what I think is is that it depends on your perception. There's some you know there's something good about a lot of things, but you can use good things wrong and wrongly. You can abuse things. You can be selfish about certain things. I think it and the thing that God gave it gave this experience to us for some reason. I think depends on what your frame of mind and if you have a healthy frame of mind regarding the subject and are not out to hurt or manipulate or use or abuse anyone. Then I don't think it's as negative or a bad thing or an ungodly like thing as you might think.
@@ -1474,8 +1480,14 @@ I understand your fear, also.
 [02:06:08] Caller 2 (Dwight):  
 Yeah, I'm really afraid of it. I mean, it goes against my religious beliefs and everything.
 
-[02:06:16] Art Bell:  
-Oh, why? Why? Uh huh.
+[02:06:13] Art Bell:  
+Oh, why?
+
+[02:06:16] Caller 2 (Dwight):  
+Why?
+
+[02:06:17] Art Bell:  
+Uh huh.
 
 [02:06:18] Caller 2 (Dwight):  
 Because I don't think the Holy Spirit wants this.
@@ -1705,6 +1717,9 @@ Good evening. This is Chris in Houston.
 [02:21:11] Art Bell:  
 Hi, Chris.
 
+[02:21:11] Albert Taylor:  
+Hello, Chris.
+
 [02:21:12] Caller 5 (Chris):  
 How you doing? I have a question. I experienced sleep paralysis for one period of my life, but never since then. I was just wondering if I can get an answer on why not. It happened when I was in seventh grade. I would wake up for school, get ready, and then while waiting for the bus, I would lie down on the couch and watch The Flintstones. And then I'd fall asleep sometimes. And while I was asleep, I could sometimes hear the bus, and I think, "Okay, I have to wake up and get outside to catch the bus." But sometimes I would, you know, wake up and experience the paralysis, and I couldn't move, and it actually caused me to miss the bus a few times.
 
@@ -1868,10 +1883,10 @@ No, no, it was pretty much a location I worked at for gosh, probably six to nine
 Maybe being in an aircraft hangar helped you take off.
 
 [02:33:39] Caller 8 (Todd):  
-Yeah, it was kind of like a pre-flight. Well, you know, I was thinking at first St. Mary's out there. There's a lot of history out there, and I was thinking just the place was haunted at first because I was talking to another guy that I flew with once I moved into Anchorage, and he was based out there as well, and we both, you know, slept in that same location, and it just kind of conversation brought up in one of our flights one day, and I told him about it, and he says, yeah, the same thing has happened to him out there, and he thought the place was haunted, but he didn't want to tell anybody, so we kind of kept it between the two of us. But it was a very scary situation when it happened. You know, I was definitely I was on my back, like what you said earlier, and that's when it worked. I was definitely on my back, and I could see the room, but I couldn't move, and it seemed like there was something there, something about ready to get me, and so I started moving the hand or finger a little bit, and, you know, trying to get out of this thing the best I could, and finally I jerked myself awake. But it was a pretty alarming experience. Right.
+Yeah, it was kind of like a pre-flight. Well, you know, I was thinking at first St. Mary's out there. There's a lot of history out there, and I was thinking just the place was haunted at first because I was talking to another guy that I flew with once I moved into Anchorage, and he was based out there as well, and we both, you know, slept in that same location, and it just kind of conversation brought up in one of our flights one day, and I told him about it, and he says, yeah, the same thing has happened to him out there, and he thought the place was haunted, but he didn't want to tell anybody, so we kind of kept it between the two of us. But it was a very scary situation when it happened. You know, I was definitely I was on my back, like what you said earlier, and that's when it worked. I was definitely on my back, and I could see the room, but I couldn't move, and it seemed like there was something there, something about ready to get me, and so I started moving the hand or finger a little bit, and, you know, trying to get out of this thing the best I could, and finally I jerked myself awake. But it was a pretty alarming experience.
 
-[02:34:48] Albert Taylor:  
-I understand that totally now, whether a geographical location has an effect on your capability to exit the body or any other thing, that may very well be. I mean, a lot of people talk about Sedona, Mexico, and how that's an energy vortex. I don't know, because all I know is that I am not affected by any location. I went on my way to Crete, I had to end up stopping in New York, and I had one in New York. And my students that I've had, they don't seem to be affected.
+[02:34:47] Albert Taylor:  
+Right. I understand that totally. Now, whether a geographical location has an effect on your capability to exit the body or any other thing, that may very well be. I mean, a lot of people talk about Sedona, Mexico, and how that's an energy vortex. I don't know, because all I know is that I am not affected by any location. I went on my way to Crete, I had to end up stopping in New York, and I had one in New York. And my students that I've had, they don't seem to be affected.
 
 [02:35:20] Art Bell:  
 I think you meant Sedona, Arizona.

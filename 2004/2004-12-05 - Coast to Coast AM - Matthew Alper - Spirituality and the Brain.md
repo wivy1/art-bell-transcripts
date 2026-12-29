@@ -1038,7 +1038,13 @@ Address it here.
 And it does stand as a certain to a certain degree as an anomaly. There are other parts of the brain that actually compel us toward denial, toward blocking out certain realities. There are certain parts, for instance, that compel us to have phantom limbs. So we're actually perceiving things that are not real, but believing them to be real. So it's not a total anomaly. But for us to have evolved with this particular sensibility does make it unique, or you know, and I can't definitively with all the research in the world. If they come out with you know all the genetic and neurophysiological evidence out there, and they pretty much already have, I'm not suggesting that any of this is proof positive that there is no God.
 
 [01:19:10] Art Bell:  
-Well, why is it even slightly proof of that? I guess that's what she's asking. Well, why isn't it equal proof that there is a God? I mean, indeed, everybody's or she's accepting that the God part of the brain is real. It's absolutely okay. Probably genetically ordered. Fine, all of that. Fine. But her last line: Why have a God part of the brain? Why have a receptor without stimuli, without a reason, without a reason?
+Well, why is it even slightly proof of that? I guess that's what she's asking. Well, why isn't it equal proof that there is a God? I mean, indeed, everybody's or she's accepting that the God part of the brain is real. It's absolutely okay. Probably genetically ordered. Fine, all of that. Fine. But her last line: Why have a God part of the brain? Why have a receptor without stimuli, without-
+
+[01:19:34] Matthew Alper:  
+Right. Well, it's not a re-
+
+[01:19:34] Art Bell:  
+Without a reason, without a reason for it?
 
 [01:19:36] Matthew Alper:  
 Right, I understand, and I'm saying that the reason is as a coping mechanism that it does have a reason. But in you know to answer that also, and some people have suggested the same thing. Well, maybe if we do have these parts, maybe God put them there. Maybe this is all part of His master plan. To which,

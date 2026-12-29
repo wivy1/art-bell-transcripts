@@ -372,7 +372,7 @@ Yeah.
 From who?
 
 [00:28:40] Caller 5 (Shama):  
-I-
+I sent-
 
 [00:28:40] Art Bell:  
 From you?

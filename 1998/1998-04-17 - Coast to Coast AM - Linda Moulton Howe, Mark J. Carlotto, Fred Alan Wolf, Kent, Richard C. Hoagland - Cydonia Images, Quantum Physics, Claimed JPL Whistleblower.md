@@ -662,7 +662,13 @@ The speed of light is known to be a certain number, and when it travels in a med
 What would happen to light as it would approach a black hole?
 
 [01:17:51] Fred Alan Wolf:  
-Well, there are a couple of ideas here. The classic idea is that the black hole would, like a voracious shark, eat it, just suck that light up, and that light would be vanished forever.
+Well, there are a couple of ideas here. The classic idea is that the black hole would, like a voracious shark, eat it,
+
+[01:18:05] Art Bell:  
+Mm-hmm.
+
+[01:18:06] Fred Alan Wolf:  
+just suck that light up, and that light would be vanished forever.
 
 [01:18:09] Art Bell:  
 Vanish, but in the process of vanishing, wouldn't it exceed, or conceivably,

@@ -588,7 +588,13 @@ That's right, an ultracapacitor, much more dense than the supercapacitor, and it
 Again, other aspects of science seem to be roundly ignoring nanotechnology, or they don't believe that it can live up to the kind of billing that you're giving it here tonight. But I mean, here you are telling me that we've already got these supercaps. Now, normally, a capacitor, the kind of capacitors we have and use in radio and television and electronics, they charge and then they very rapidly discharge, and it's hard to see how there would be an application to use one as a battery, except for perhaps an extremely low current application of some sort.
 
 [01:17:22] Charles Shults III:  
-Yeah, most capacitors typically charge and discharge on the order of thousandths or millionths of a second, and this is one of the reasons they're very useful in circuits, oscillators, tuned circuits, time delays, that sort of thing.
+Yeah, most capacitors typically charge and discharge on the order of thousandths or millionths of a second,
+
+[01:17:28] Art Bell:  
+Right.
+
+[01:17:28] Charles Shults III:  
+And this is one of the reasons they're very useful in circuits, oscillators, tuned circuits, time delays, that sort of thing.
 
 [01:17:33] Art Bell:  
 Sure. Sure.
@@ -735,10 +741,16 @@ It would be the ultimate welfare trip.
 That's right. And of course, a lot of people have talked about the nanotubes that are now reality, becoming this space elevator. Now, I just finished talking to Bob Bigelow, who's launched his first private sector spacecraft, and I know there are plans on the table for this space elevator made of nanotubes that would allow us to literally take an elevator into space. Is that idea now dead? Still on the table? Underway? What's going on?
 
 [01:34:48] Charles Shults III:  
-Actually, it's still under development, and there's even one company called LiftPort that is making hardware that will allow them to test out some of the systems that will be necessary for a space elevator. They have a balloon system with a cable that can be climbed by something that is effectively just like the climber on a space elevator that can carry hardware for communications, and they're even working on contracts to do wireless internet service. So they'll be using their systems to do research on the space elevator hardware at the same time making money by selling wireless internet systems where you don't have satellites. So they'll - And then -
+Actually, it's still under development, and there's even one company called LiftPort that is making hardware that will allow them to test out some of the systems that will be necessary for a space elevator. They have a balloon system with a cable that can be climbed by something that is effectively just like the climber on a space elevator that can carry hardware for communications, and they're even working on contracts to do wireless internet service. So they'll be using their systems to do research on the space elevator hardware at the same time making money by selling wireless internet systems where you don't have satellites. So they'll hang a communication-
 
 [01:35:23] Art Bell:  
-Wait a minute. I cannot picture this in my mind. Describe to me how the wireless internet aspect of this would work.
+And then wait a minute. I cannot picture this in my mind.
+
+[01:35:26] Charles Shults III:  
+Okay.
+
+[01:35:26] Art Bell:  
+Describe to me how the wireless internet aspect of this would work.
 
 [01:35:31] Charles Shults III:  
 You put a balloon with a very high tensile strength cable anchored to the ground, up into the atmosphere, and then you put a cable climber on that cable, and this cable climber is the same design as you would use on a space elevator, and it carries your wireless internet communication links up to whatever altitude you need, and provides your wireless service to a nearby city.

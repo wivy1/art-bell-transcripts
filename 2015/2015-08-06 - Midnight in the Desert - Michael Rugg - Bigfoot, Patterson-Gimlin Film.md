@@ -2066,13 +2066,19 @@ Okay. Duke from Dayton. I'd like to ask Mike a question. Mike, you talked earlie
 Well, caller, I think we're way past the time when you can even talk about that. I mean, they can do anything they want with CGI now. CGI now, it's just impossible. It's too good.
 
 [02:25:42] Caller 18 (Duke):  
-No, no, no, Art. No, no. But remember that film was made.
+No, no, no, Art. No, no. But remember, but remember that film was made-
 
 [02:25:46] Art Bell:  
 Yes.
 
 [02:25:46] Caller 18 (Duke):  
-What 40 years ago? I'm talking about based on the events that occurred when the Patterson film was made.
+What, 40 years ago?
+
+[02:25:48] Art Bell:  
+Right.
+
+[02:25:48] Caller 18 (Duke):  
+I'm talking about based on the, on the events that occurred when the Patterson film was made.
 
 [02:25:52] Art Bell:  
 Okay. All right. So, can the Patterson film be nailed down as absolutely authentic? Is the question because of its age?

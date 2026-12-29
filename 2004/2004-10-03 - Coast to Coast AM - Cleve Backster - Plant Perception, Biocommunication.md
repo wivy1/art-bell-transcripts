@@ -434,10 +434,22 @@ I had this problem for months, and April 15th of this year, a little after midni
 Yeah, you wouldn't think that a ghost would have to urinate mostly, but I suppose it could be a ghostly stream. I don't know. You just wouldn't think that that'd be something a ghost would have to do.
 
 [00:36:53] Caller 11 (Dale):  
-Is there a way I could find a local person to find out what's here? Get somebody with a ouija board or something. I'm tired of it. Doors slam. Three years ago, doors slam in another apartment in the daytime, at night, taking showers. Doors slam. What can I do?
+Is there a way I could find a local person to find out what's here? Get somebody with a ouija board or something. I'm tired of it. Doors slam. Three years ago, doors slam in another apartment in the daytime, at night, taking showers. Doors slam. What-
+
+[00:37:12] Art Bell:  
+Well-
+
+[00:37:12] Caller 11 (Dale):  
+What can I do?
 
 [00:37:14] Art Bell:  
-What can you do? Well, I don't know. I don't know honestly. Yeah. I mean, there are perhaps some people you could contact. I don't-
+What can you do? Well, I don't know. I don't know honestly.
+
+[00:37:21] Caller 11 (Dale):  
+Yeah.
+
+[00:37:21] Art Bell:  
+I mean, there are perhaps some people you could contact. I don't-
 
 [00:37:24] Caller 11 (Dale):  
 All right. I'll listen through and maybe somebody can give some suggestions on your program. I appreciate it.
@@ -2338,8 +2350,11 @@ Well, I hadn't heard of it in conjunction with that particular publication, but 
 [02:38:45] Art Bell:  
 Okay.
 
-[02:38:46] Art Bell:  
-It should work. Good job if you can get it. Wildcard line, you're on the air with Cleve Backster. Hi,
+[02:38:46] Cleve Backster:  
+It should work.
+
+[02:38:47] Art Bell:  
+Good job if you can get it. Wildcard line, you're on the air with Cleve Backster. Hi,
 
 [02:38:52] Caller 21 (Robert):  
 Hello, my name is Robert. I'd like to share two comments.

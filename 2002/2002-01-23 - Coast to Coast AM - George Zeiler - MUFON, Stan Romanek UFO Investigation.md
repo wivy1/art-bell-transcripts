@@ -73,7 +73,19 @@ Especially,
 And you interviewed her prior to that. And I wonder how much he, you know, how many other September 11ths she foiled.
 
 [00:23:43] Art Bell:  
-You know, the trouble is they can never really tell you that. That's true. Occasionally it hits the news, but things that they do stop for the most part you never hear about. Yeah. So you know, as a result of that, the agencies get a black eye. Sometimes deserved, I might add, but mostly not because they are doing their job. And when you when they do it, you don't hear about it. When they don't do their job, then of course you hear about it a lot.
+You know, the trouble is they can never really tell you that.
+
+[00:23:46] Caller 2 (Etha):  
+That's true.
+
+[00:23:47] Art Bell:  
+Occasionally it hits the news, but things that they do stop for the most part you never hear about.
+
+[00:23:54] Caller 2 (Etha):  
+Yeah.
+
+[00:23:55] Art Bell:  
+So you know, as a result of that, the agencies get a black eye. Sometimes deserved, I might add, but mostly not because they are doing their job. And when you when they do it, you don't hear about it. When they don't do their job, then of course you hear about it a lot.
 
 [00:24:10] Caller 2 (Etha):  
 True. Okay. Just a suggestion for your great show.
@@ -160,10 +172,16 @@ Yeah. Hey, Art. Hey. Got me on that mold. I have no idea. I know dry rot on boat
 Yeah, but a boat.
 
 [00:27:53] Caller 4:  
-Yeah, I know. Even though it's dry, it still keeps working itself. You know, once it gets started. Sure. Yeah, I've seen a couple UFOs, and I know it's kind of boring, but one was like that monolith. UFOs are-
+Yeah, I know. Even though it's dry, it still keeps working itself. You know, once it gets started.
 
-[00:28:07] Art Bell:  
-They're anything but boring.
+[00:27:58] Art Bell:  
+Sure.
+
+[00:27:59] Caller 4:  
+Yeah, I've seen a couple UFOs, and I know it's kind of boring, but one was like that monolith UFO.
+
+[00:28:06] Art Bell:  
+UFOs are any- they're anything but boring.
 
 [00:28:08] Caller 4:  
 I know, but it's you get so many calls about them and everything.
@@ -650,7 +668,13 @@ It's like a spike. It's like a laser spike is what it looks like to me. But it's
 And some said it looked like a black hole in the bottom.
 
 [01:00:48] George Zeiler:  
-That's correct. Like it was open. A couple of the witnesses actually were able to give us some of the structural detail. There appeared to be some sort of framing, like rails of some kind. Yes. That crisscrossed either in like double inverted triangles or a star. But it was hollow, and the light was coming from the core inside.
+That's correct. Like it was open. A couple of the witnesses actually were able to give us some of the structural detail. There appeared to be some sort of framing, like rails of some kind.
+
+[01:01:04] Art Bell:  
+Yes.
+
+[01:01:05] George Zeiler:  
+That crisscrossed either in like double inverted triangles or a star. But it was hollow, and the light was coming from the core inside.
 
 [01:01:17] Art Bell:  
 From that black core.
@@ -906,7 +930,13 @@ Thank you, Art.
 Let's see, where were we? We were talking about the bomb at Nagasaki and Hiroshima and all we've done, and you know what they might be doing, whether they might be observing us for some reason and not contacting us directly for some reason, but sort of giving us the slowly dispersing medicine that will eventually come to some sort of crescendo of realization. That as I was pointing out, even presidents have been unable to get information on what's going on.
 
 [01:23:05] George Zeiler:  
-You know, I had to laugh about that because you know Barry Goldwater when he was the chairman of the Armed Services Committee and he was running for president, right? 1960. And on top of that, he was, you know, an Air Force general. Oh yes. And I have discovered copies of his memorandums, which were numerous. But of particular interest, when he went to Wright-Patterson Air Force Base, and you know, General LeMay told him, "Look, don't even go there. You don't have a high enough clearance. We're not going to tell you."
+You know, I had to laugh about that because you know Barry Goldwater when he was the chairman of the Armed Services Committee and he was running for president, right? 1960. And on top of that, he was, you know, an Air Force general.
+
+[01:23:20] Art Bell:  
+Oh yes.
+
+[01:23:21] George Zeiler:  
+And I have discovered copies of his memorandums, which were numerous. But of particular interest, when he went to Wright-Patterson Air Force Base, and you know, General LeMay told him, "Look, don't even go there. You don't have a high enough clearance. We're not going to tell you."
 
 [01:23:43] Art Bell:  
 I have audio tape of his saying that. By the way.
@@ -1169,7 +1199,13 @@ I just want to relate a story you guys might find interesting.
 Sure.
 
 [01:46:04] Caller 10:  
-In 1959, my dad was in Logan, Utah, with about 100 other guys. They were building a church. My mom was there as well. And lo and behold, they saw something flying in the sky coming their way, and it was the classic saucer-shaped craft. But it was wobbling, and it went right over their heads and towards some hills, of course the guys had some binoculars and stuff, so they started passing around. Well, the craft crashed into the side of the mountain. Oh. And they could only see it with the binoculars at first. They thought it went behind the mountain. Then when they got in the binoculars, they're like, no, it wrecked there. And they saw it roll down the mountain and into the reservoir there in Logan, Utah.
+In 1959, my dad was in Logan, Utah, with about 100 other guys. They were building a church. My mom was there as well. And lo and behold, they saw something flying in the sky coming their way, and it was the classic saucer-shaped craft. But it was wobbling, and it went right over their heads and towards some hills, of course the guys had some binoculars and stuff, so they started passing around. Well, the craft crashed into the side of the mountain.
+
+[01:46:39] Art Bell:  
+Oh.
+
+[01:46:40] Caller 10:  
+And they could only see it with the binoculars. At first they thought it went behind the mountain. Then when they got in the binoculars, they're like, no, it wrecked there. And they saw it roll down the mountain and into the reservoir there in Logan, Utah.
 
 [01:46:54] Art Bell:  
 Wow.
@@ -1310,10 +1346,16 @@ A UFO for you. Is that F-O-R or the number four?
 The number four. For you, at `aol.com`. And you know, I'd certainly like to have that. You know, the phenomena of the why do they have to do that? You know, the energy that's lost of talented people like John Mack and all of our consultants could be working toward solving the problem and working together in concert with our government rather than trying to discover what they know. And
 
 [01:54:34] Art Bell:  
-Well, that's a big question. Why do they do that? I mean, if there are 13 reports made, I guess it's irresistible. I without boring my audience to death with my sighting. I had a very close encounter sighting along with my wife. We contacted Nellis Air Force Base, not we, but the newspaper because it was seen by many other people here in the area where I live, George. We contacted Nellis, and Nellis's response was, "Yes, there was a secret mission," quoting them, "that may have overflown the Pahrump Valley on the night and time in question. However, the aircraft was a C-130." Now, that was an insulting response, in my opinion, to the reports of this silent triangle that flew over everybody here. It was a C-130. Well, I flew in the Air Force as well in C-130s, in fact, and I can tell you, that's an insult. You know, whatever agency it is, and there are many, from the police all the way. Although the police, some of them are getting better, to official government agencies, they simply are in total denial mode. Sometimes, to the ludicrous point, to the point where it's funny, and it is funny. You know, kind of like the, if you remember the Air Force news conference trying to explain away Roswell. I don't know if you happened to catch that. That was high humor. It was camp.
+Well, that's a big question. Why do they do that? I mean, if there are 13 reports made, I guess it's irresistible. I without boring my audience to death with my sighting. I had a very close encounter sighting along with my wife. We contacted Nellis Air Force Base, not we, but the newspaper because it was seen by many other people here in the area where I live, George. We contacted Nellis, and Nellis's response was, "Yes, there was a secret mission," quoting them, "that may have overflown the Pahrump Valley on the night and time in question. However, the aircraft was a C-130." Now, that was an insulting response, in my opinion, to the reports of this silent triangle that flew over everybody here. It was a C-130. Well, I flew in the Air Force as well in C-130s, in fact, and I can tell you, that's an insult. You know, whatever agency it is, and there are many, from the police all the way. Although the police, some of them are getting better, to official government agencies, they simply are in total denial mode. Sometimes, to the ludicrous point, to the point where it's funny, and it is funny. You know, kind of like the, if you remember the Air Force news conference trying to explain away Roswell. I don't know if you happened to catch that. That was high humor. It was camp. It was so bad.
 
-[01:56:02] George Zeiler:  
-It was so bad. I was at the time that that took place. I was only about three months old. Really? Oh yeah.
+[01:56:03] George Zeiler:  
+I was- at the time that that took place, I was only about three months old.
+
+[01:56:08] Art Bell:  
+Really?
+
+[01:56:09] George Zeiler:  
+Oh yeah.
 
 [01:56:11] Art Bell:  
 Are you sure about how old are you now?
@@ -1337,7 +1379,13 @@ Oh, yes.
 I mean that was high camp humor. As far as I'm concerned, it was so awful.
 
 [01:56:38] George Zeiler:  
-Well, you know, I'll relate another one to you that just happened recently here in our own city that I live in. Yes. Again, Buckley called the police department because they had a radar sighting of something hovering over the southwest end of their installation, and they requested the police department to go out and see if they could see it, which they couldn't because of the light clutter. But on the instructions that they gave to the police department, they indicated that if anybody calls from the media or from civilians wondering what that is, just tell them that it's a supernova.
+Well, you know, I'll relate another one to you that just happened recently here in our own city that I live in.
+
+[01:56:45] Art Bell:  
+Yes.
+
+[01:56:49] George Zeiler:  
+Again, Buckley called the police department because they had a radar sighting of something hovering over the southwest end of their installation, and they requested the police department to go out and see if they could see it, which they couldn't because of the light clutter. But on the instructions that they gave to the police department, they indicated that if anybody calls from the media or from civilians wondering what that is, just tell them that it's a supernova.
 
 [01:57:23] Art Bell:  
 What? Are you serious?

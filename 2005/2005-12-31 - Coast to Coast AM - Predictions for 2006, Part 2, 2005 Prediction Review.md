@@ -2091,10 +2091,10 @@ And I'm calling because once in a while I have psychic dreams.
 Right.
 
 [01:32:25] Caller 38 (Joyce):  
-And I had one very powerful one where I kind of have felt my whole life, and I'm kind of young. I'm 28, but I felt my whole life when I look into the future, I can see a sort of decimated population here, and I went to bed thinking what could cause that. And in the dream, this woman in a white lab coat told me AIDS mutation, and then she said she saw red in the sky, and she said I didn't know what it was, and then she saw nuclear missiles, and she knew what that was. And then the dream ended. And I've had dreams that have come true, and I
+And I had one very powerful one where I kind of have felt my whole life, and I'm kind of young. I'm 28, but I felt my whole life when I look into the future, I can see a sort of decimated population here, and I went to bed thinking what could cause that. And in the dream, this woman in a white lab coat told me AIDS mutation, and then she said she saw red in the sky, and she said I didn't know what it was, and then she saw nuclear missiles, and she knew what that was. And then the dream ended. And I've had dreams that have come true, and I really think it was a message.
 
 [01:33:08] Art Bell:  
-Really so let me get. I want to get this straight. It's number one hundred two. There will be an AIDS mutation. Is that correct?
+So let me get- I want to get this straight. It's number one hundred two. There will be an AIDS mutation. Is that correct?
 
 [01:33:14] Caller 38 (Joyce):  
 AIDS mutation, and I don't know the time frame.

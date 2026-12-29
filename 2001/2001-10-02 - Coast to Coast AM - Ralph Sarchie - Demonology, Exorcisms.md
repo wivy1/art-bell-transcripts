@@ -722,13 +722,31 @@ So we would talk about a whole array of other things, and faith just happened to
 Well, were all of the exorcisms that you were involved in sanctioned by the Catholic Church?
 
 [00:55:46] Ralph Sarchie:  
-Well, they were all basically done by Bishop McKenna, like I said. Oh, I've worked on official church cases, but not in an official capacity. They wouldn't really come to a layman, you know, basically outside the realm, or speak
+Well, they were all basically done by Bishop McKenna, like I said.
+
+[00:55:54] Art Bell:  
+Oh.
+
+[00:55:54] Ralph Sarchie:  
+I've worked on official church cases, but not in an official capacity.
+
+[00:56:00] Art Bell:  
+Mm-hmm.
+
+[00:56:01] Ralph Sarchie:  
+They wouldn't really come to a layman, you know, basically outside the realm, or speak
 
 [00:56:11] Art Bell:  
-The very inner circle.
+The very inner circle. Sure.
 
 [00:56:12] Ralph Sarchie:  
-Yeah, pretty much. It's a matter of trust. You know, the Catholic Church doesn't really trust a lot of people outside that inner circle. And you know, whichever way it works, I've gotten a lot of cases from Catholic priests who knew about the work that I was involved in, and I would get a lot of referrals that way. But basically, my area of work is with Bishop McKenna.
+Yeah, pretty much.
+
+[00:56:13] Art Bell:  
+Sure.
+
+[00:56:14] Ralph Sarchie:  
+It's a matter of trust. You know, the Catholic Church doesn't really trust a lot of people outside that inner circle. And you know, whichever way it works, I've gotten a lot of cases from Catholic priests who knew about the work that I was involved in, and I would get a lot of referrals that way. But basically, my area of work is with Bishop McKenna.
 
 [00:56:43] Art Bell:  
 Why do you think you were selected to be present at exorcisms?
@@ -1231,10 +1249,22 @@ Well, from my point of view, I wish I had the faith you have and many others hav
 Well, yeah, I would say that you're correct in that matter. But see, God doesn't want us to come to Him like that.
 
 [01:37:45] Art Bell:  
-Yeah, I know.
+Yeah.
 
-[01:37:49] Ralph Sarchie:  
-To have proof without a doubt. Basically, you're letting that proof that you're seeing take over your free will.
+[01:37:45] Ralph Sarchie:  
+He-
+
+[01:37:46] Art Bell:  
+I know.
+
+[01:37:47] Ralph Sarchie:  
+To have proof, proof without a doubt. Basically, you're letting that proof that you're seeing
+
+[01:37:56] Art Bell:  
+I know.
+
+[01:37:57] Ralph Sarchie:  
+take over your free will.
 
 [01:37:58] Art Bell:  
 I understand.

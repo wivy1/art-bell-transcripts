@@ -2045,7 +2045,13 @@ Madam. Hang on a second. Now, you say you'd go even if it was expensive. Our pre
 That's right.
 
 [02:13:23] Richard C. Hoagland:  
-If we want to, it's all about what we want to do. And we Americans have lost control. We Americans have lost control. I mean, the most astonishing honesty coming out of Washington in the last 40 hours was the revelation of the shadow government.
+If we want to, it's all about what we want to do.
+
+[02:13:27] Caller 3:  
+Look at what we spent on this little war already.
+
+[02:13:27] Richard C. Hoagland:  
+And we Americans have lost control. We Americans have lost control. I mean, the most astonishing honesty coming out of Washington in the last 40 hours was the revelation of the shadow government.
 
 [02:13:39] Art Bell:  
 Shadow government.

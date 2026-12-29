@@ -1045,10 +1045,19 @@ That was great. I think the caller before the break had a lot a lot of very good
 Yeah, I do too.
 
 [01:06:01] Caller 12:  
-But you know, we're living in very different times right now, so I don't think a lot of scientists would get the same respect as back in the in in those days that what what he was talking about. And well,
+But you know, we're living in very different times right now, so I don't think a lot of scientists would get the same respect as back in the in in those days that what what he was talking about. And-
 
 [01:06:16] Art Bell:  
-History is replete with scientific jumps with discoveries. Yeah, that have been made indeed, but it's also replete with crucifixions.
+Well, look, history is replete with scientific jumps, with discoveries.
+
+[01:06:21] Caller 12:  
+Yeah.
+
+[01:06:21] Whitley Strieber:  
+Yes.
+
+[01:06:21] Art Bell:  
+That have been made indeed, but it's also replete with crucifixions.
 
 [01:06:28] Whitley Strieber:  
 Yes.

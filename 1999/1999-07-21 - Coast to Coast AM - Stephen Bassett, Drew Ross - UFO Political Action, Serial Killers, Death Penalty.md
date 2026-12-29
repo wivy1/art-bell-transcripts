@@ -1099,6 +1099,9 @@ And so that's done, concluded, and all finished at the time of the crime, becaus
 [02:00:47] Drew Ross:  
 I'm sorry, I was talking about the copycatters more than I was talking about the original people.
 
+[02:00:50] Art Bell:  
+Oh, I see.
+
 [02:00:52] Art Bell:  
 I see. All right, well let's go to the originals for a moment. I take it that that is your take, in other words, that they will get some retribution for their underdog position. They'll get some notoriety. Why did they do it?
 

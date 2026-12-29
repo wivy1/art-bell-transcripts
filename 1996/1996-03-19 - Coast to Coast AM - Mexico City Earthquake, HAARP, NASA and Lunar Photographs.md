@@ -2000,13 +2000,19 @@ Furball.
 [02:00:40] Art Bell:  
 Furball.
 
-[02:00:41] Caller 32 (Tiara):  
-That that or Figaro.
+[02:00:45] Art Bell:  
+Um-
+
+[02:00:45] Caller 32 (Tiara):  
+Either that or Figaro.
 
 [02:00:46] Art Bell:  
 Figaro.
 
-[02:00:47] Art Bell:  
+[02:00:47] Caller 32 (Tiara):  
+Mm-hmm.
+
+[02:00:49] Art Bell:  
 Well, I don't know about furball. Cats, you know, barf fairly frequently, and I we split our responsibilities. I am responsible for the cat box, and barf. She is responsible for the food dish and water. Now, does that seem fair to you?
 
 [02:01:05] Caller 32 (Tiara):  

@@ -2649,10 +2649,19 @@ You get a little deferral down there.
 But no, you tell her what a Starchild is.
 
 [03:08:42] Caller 8 (Al):  
-Very good. A Starchild is the skeletal remains of an infant that was well, a five or six year old child that was found in a mine shaft in Mexico with the remains of an adult woman, apparently, and the Starchild skull had. Well, the Starchild skull has very unusual anatomical features. At least a very deformed human skull, or possibly an alien human hybrid skull.
+Very good. A Starchild is the skeletal remains of an infant that was well, a five or six year old child that was found in a mine shaft in Mexico with the remains of an adult woman, apparently, and the Starchild skull had. Well, the Starchild skull has very unusual anatomical features.
+
+[03:09:03] Art Bell:  
+Right.
+
+[03:09:03] Caller 8 (Al):  
+At least a very deformed human skull, or possibly an alien human hybrid skull.
 
 [03:09:10] Art Bell:  
-Similar eyes to what you have described, Dr.
+Similar eyes to what you have described, Doctor.
+
+[03:09:13] Ellen Crystall:  
+Uh-huh.
 
 [03:09:13] Caller 8 (Al):  
 Well, that's what the bone evidence would indicate. Basically, eyes that don't need extra ocular muscles to move. They have panorama. It would have panoramic vision simply by the size of the eye.

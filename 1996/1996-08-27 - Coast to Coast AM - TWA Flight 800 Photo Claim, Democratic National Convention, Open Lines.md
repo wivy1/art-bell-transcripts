@@ -2628,7 +2628,7 @@ Uh-huh.
 So.
 
 [02:46:08] Caller 40 (Jeff):  
-It was arranged for, but is it? It is interesting that it happens now that he asked permission from the government after the downing.
+It was arranged for, but is it? It is interesting that it, that it happens now that he asked permission from the government after the downing.
 
 [02:46:15] Art Bell:  
 Bring in the $1 billion. Yeah.
@@ -2829,7 +2829,7 @@ To me, did more to improve race relations than you know anyone I can think of. N
 To me, the best way to improve race relations is not to dwell on them, and the people that hurt us most are the ones on the radio and elsewhere that do nothing but dwell on racism. Period. And at any turn of an argument, will accuse somebody of being a racist.
 
 [02:52:23] Caller 42 (Greg):  
-Were you around? I'm forgiving. Were you around in the late '60s and early '70s? Were you a fan of Mission Impossible and Star Trek?
+Were you around? I'm, I'm- forgive me. Were you around in the late '60s and early '70s? Were you a fan of Mission Impossible and Star Trek?
 
 [02:52:30] Art Bell:  
 Well, yes, I watched both, and I've been a Trekkie, and I still am.
@@ -3318,10 +3318,10 @@ Hello. Corporate welfare is five times a year more than helping the poor. It cos
 What is corporate welfare?
 
 [03:15:16] Caller 48:  
-What is corporate well? I don't. It helps to big business. To
+What is corporate wel- I don't- help to big business. Um.
 
 [03:15:20] Art Bell:  
-Big business.
+Help to big business.
 
 [03:15:21] Caller 48:  
 Financial help, taxpayers' dollars that go to support and prop up and pull out of hot water big businesses.

@@ -405,7 +405,13 @@ Yeah, yeah, I know it would be by percentage of certainly as well.
 Well, I mean, right? I mean, maybe he should have thought of this. Who knows when he started thinking about becoming president?
 
 [00:29:39] Art Bell:  
-Well, Al Sharpton is, you know, his name fits, right? Yeah, he's a real sharp.
+Well, Al Sharpton is, you know, his name fits, right?
+
+[00:29:44] Caller 6:  
+Yeah.
+
+[00:29:44] Art Bell:  
+I mean, he's a real sharp.
 
 [00:29:46] Caller 6:  
 Yeah.
@@ -1553,13 +1559,25 @@ In other words, I've learned that recently. You know, I've done it with live peo
 So the implication is, and that that energy is able to be captured by the photographic process.
 
 [02:21:49] Richard Boylan:  
-Yes, you know the shamans, the so-called primitive peoples, North American Indians, African tribes, so forth. The shamans know that you have to be careful with photographic images because they're so like the way the person looks.
+Yes, you know the shamans, the so-called primitive peoples, North American Indians, African tribes, so forth. The shamans know that you have to be careful with photographic images because they're so like
+
+[02:22:03] Art Bell:  
+That's true.
+
+[02:22:03] Richard Boylan:  
+the way the person looks.
 
 [02:22:05] Art Bell:  
 That's true.
 
 [02:22:05] Richard Boylan:  
-That's true. People say, well, that's just superstition. Oh no, American natives. You put a pin in a photograph; it shouldn't matter at all.
+People say, well, that's just superstition.
+
+[02:22:07] Art Bell:  
+Oh no, American natives.
+
+[02:22:08] Richard Boylan:  
+You put a pin in a photograph; it shouldn't matter at all.
 
 [02:22:11] Art Bell:  
 Yeah.

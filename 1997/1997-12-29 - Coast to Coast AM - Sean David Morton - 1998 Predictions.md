@@ -638,7 +638,13 @@ But absolutely the best and the worst. I mean, it has been a year of extremes fo
 Now, the first thing that anybody wants to know about a prophet, Sean, is the prophet's record? In other words, how have you done? Before we begin, obviously discussing what is going to occur, it would be valuable to lay the groundwork and know what you have done. Maybe tell us more about the Delphi Associates, how you come up with your predictive material, and what your success rate is.
 
 [00:43:03] Sean David Morton:  
-Okay, well let's open with that. First off, just let me just define the word very, very, very briefly. When people, it seems to you know, the word prophet seems to push everybody's buttons. I know. You know, they you know people jump up and down and they get all crazy and say, well, you know, if you're not right 100% of the time, then you'll be struck down by God and you should be taken out of town and stoned and et cetera, et cetera. It was originally a word which just meant teacher of righteousness.
+Okay, well let's open with that. First off, just let me just define the word very, very, very briefly. When people, it seems to you know, the word prophet seems to push everybody's buttons.
+
+[00:43:15] Art Bell:  
+I know.
+
+[00:43:16] Sean David Morton:  
+You know, they you know people jump up and down and they get all crazy and say, well, you know, if you're not right 100% of the time, then you'll be struck down by God and you should be taken out of town and stoned and et cetera, et cetera. It was originally a word which just meant teacher of righteousness.
 
 [00:43:31] Art Bell:  
 Has anybody ever thrown a stone at you, by the way?
@@ -911,7 +917,13 @@ All right,
 All right. One another miss. I want one other miss that I think that you had. All right. You called for a gigantic series of hurricanes on the east coast.
 
 [01:13:51] Sean David Morton:  
-Oh, okay. We're actually going to get into that. Oh, yeah. There's very interesting stuff about that because I've. Oh, that's a major change, and we're going to talk all about that when we talk about El Nino. You want to start up on that now?
+Oh, okay. We're actually going to get into that.
+
+[01:13:54] Art Bell:  
+Oh, yeah.
+
+[01:13:54] Sean David Morton:  
+There's very interesting stuff about that because I've. Oh, that's a major change, and we're going to talk all about that when we talk about El Nino. You want to start up on that now?
 
 [01:14:04] Art Bell:  
 Well, if it involves the reason that you missed, okay. In other words, yes, indeed, you talked about a lot of hurricanes on the east coast.

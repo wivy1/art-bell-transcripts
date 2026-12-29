@@ -183,10 +183,10 @@ I was present at that.
 Of course.
 
 [00:24:47] Peter Davenport:  
-And I wish I could tell you in all honesty that when this UFO report came through the hotel, everybody sat in that meeting. But that room was empty in about three microseconds, everybody heading outside to see an object. Indeed, indeed, we did see an object, a very, very small black stationary object. Again, to the east of our position, we will never know what that object was. It could easily have been a black balloon or anything. But it was an interesting thing.
+And I wish I could tell you in all honesty that when this UFO report came through the hotel, everybody sat in that meeting. But that room was empty in about three microseconds, everybody heading outside to see an object. Indeed, indeed, we did see an object, a very, very small black stationary object. Again, to the east of our position, we will never know what that object was. It could easily have been a black balloon or anything. But it was an interesting thing. Earlier-
 
-[00:25:20] Art Bell:  
-Earlier, you know what, Peter? I don't think these things are that tough to see. I think it simply requires looking, and most of the American public doesn't look. They're driving. They're walking, they're doing a lot of things, but they're not looking up in the sky. And if you go outside every night, spend a half hour, 45 minutes, you'll see something you cannot explain. Soon.
+[00:25:21] Art Bell:  
+You know what, Peter? I don't think these things are that tough to see. I think it simply requires looking, and most of the American public doesn't look. They're driving. They're walking, they're doing a lot of things, but they're not looking up in the sky. And if you go outside every night, spend a half hour, 45 minutes, you'll see something you cannot explain. Soon.
 
 [00:25:41] Peter Davenport:  
 That's my impression too. And as Roger and I have both pointed out here, we had some 40, maybe even more than 40 people standing there, awed by these things, and the quality of motion was very, very unusual. I think it's the strangest thing that I've seen, oh, in the last 7, maybe 9 or 10 years even. And it left no doubt in my mind that what we were looking at was extraordinarily bizarre, just because of the quality of the movement of these things.

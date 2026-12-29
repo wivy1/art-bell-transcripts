@@ -529,13 +529,13 @@ Well,
 But I'm not sure if I agree with that.
 
 [00:58:42] Art Bell:  
-How many former witnesses? I'm sorry, jurors, have we heard from?
+How many former witnesses? I'm sorry, jurors, have we heard from? Quite a few?
 
 [00:58:47] Caller 8 (Dennis):  
-Quite a few. Four, four, five, four, five.
+Four, four or five.
 
-[00:58:50] Art Bell:  
-And what would you say the scorecard's been?
+[00:58:49] Art Bell:  
+Four or five. And what would you say the scorecard's been?
 
 [00:58:54] Caller 8 (Dennis):  
 Mixed.
@@ -1123,7 +1123,7 @@ And that was taken place in 1992. And I was just thought maybe you might be inte
 I'll put it on the list.
 
 [01:52:38] Caller 18 (Arthur):  
-Okay.
+Okay. And-
 
 [01:52:39] Art Bell:  
 Let me- before you go, I want to ask Maine. You're way, way, way up there in the northeast corner. Has your weather this year been what you would call normal or weird?
@@ -2648,10 +2648,10 @@ Well, all right. Where are you?
 This is Carol from Decatur, Alabama.
 
 [03:04:25] Art Bell:  
-Decatur. Yes, sir. Yeah.
+Decatur. Yes, sir.
 
-[03:04:27] Caller 38 (Carol):  
-It's come up, you know, in the Waco investigation about, you know, the child molestation and stuff like that.
+[03:04:26] Caller 38 (Carol):  
+Yeah. It's come up, you know, in the Waco investigation about, you know, the child molestation and stuff like that.
 
 [03:04:34] Art Bell:  
 Yes.

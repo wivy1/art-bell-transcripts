@@ -470,10 +470,10 @@ Okay. I think that's probably on your phone, Bart.
 And it's probably from a power source.
 
 [00:50:48] Art Bell:  
-From some sort of power source. Yes, probably
+From some sort of power source. Yes, could be.
 
-[00:50:51] Bart Kosko:  
-A classic thing to noise cancel.
+[00:50:50] Bart Kosko:  
+And that's, by the way, a classic thing to noise cancel.
 
 [00:50:53] Art Bell:  
 Ah, it would be. Yes, it would be. Unfortunately, in the radio business, you know, we've got a lot of devices that take background noise and amplify it.
@@ -635,7 +635,13 @@ You're welcome.
 Okay, have you done that in your own home?
 
 [01:03:41] Bart Kosko:  
-I've done some of that, and always doing more of it. But I put up a lot of layers on the windows to block out sound and light. I think you also sleep better that way. And I go further. I like to sleep with a fan. I like to approximate that white noise sound of a stream or fountain. And when it goes off, you know, they're much more likely to hear the other sounds. But it tends to mask sounds. One of the big health problems with noise is lack of sleep or lower quality sleep. Yes. Another symptom of modern society.
+I've done some of that, and always doing more of it. But I put up a lot of layers on the windows to block out sound and light. I think you also sleep better that way. And I go further. I like to sleep with a fan. I like to approximate that white noise sound of a stream or fountain. And when it goes off, you know, they're much more likely to hear the other sounds. But it tends to mask sounds. One of the big health problems with noise is lack of sleep or lower quality sleep.
+
+[01:04:11] Art Bell:  
+Yes.
+
+[01:04:11] Bart Kosko:  
+Another symptom of modern society.
 
 [01:04:13] Art Bell:  
 What is white noise, Bart?
@@ -1252,7 +1258,13 @@ I think that's an issue. I mean, for example, what goes on in the White House? E
 Mm-hmm. Wow. John in Wyoming, you're on the air with Bart Kosko. Hi.
 
 [02:14:02] Caller 3 (John):  
-Hello, gentlemen. Art, Bart, fascinating subjects tonight. Yes. Just one question, but you were talking about the music and the volume levels. First, on that, it's not just hearing it; it's feeling the music, and I think some people like that effect. What I called in about was you were talking about nano computers, and I was just wondering how this would apply to virtual technology or virtual reality. The other thing is in the same realm, you were talking about bringing this into the courts. Your memories. How would somebody actually distinguish between an actual event and a dream?
+Hello, gentlemen. Art, Bart, fascinating subjects tonight.
+
+[02:14:07] Art Bell:  
+Yes.
+
+[02:14:07] Caller 3 (John):  
+Just one question, but you were talking about the music and the volume levels. First, on that, it's not just hearing it; it's feeling the music, and I think some people like that effect. What I called in about was you were talking about nano computers, and I was just wondering how this would apply to virtual technology or virtual reality. The other thing is in the same realm, you were talking about bringing this into the courts. Your memories. How would somebody actually distinguish between an actual event and a dream?
 
 [02:14:48] Bart Kosko:  
 The authentication of evidence is always a tough question. Whether it's today, with you know, did you is that white powder really what the police found in the back seat of your car, or what would be in the future that so-called chain of custody; those are hard problems of evidence, and we'll always, we'll always wrestle with them. So, I don't think that'll go away. Again, in each case, there is such a high demand, though, for privacy, even though the technology undermines it. That I think we can count on, in some unforeseen way, novel solutions, likely patented or copyrighted, to help alleviate that to some extent. But it's definitely going to be a scarce good. That's not a bad thing, in a sense, though, because the more scarce privacy becomes, the more it tends to spur innovation to protect it.

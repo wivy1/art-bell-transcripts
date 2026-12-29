@@ -728,10 +728,10 @@ Well, because I was thinking about it, and the sac around the heart isn't that y
 I believe so. Yes.
 
 [00:37:25] Caller 9 (Tweety):  
-Okay. Well, doesn't isn't it rheumatic fever that infects that? I think it also
+Okay. Well, doesn't isn't it rheumatic fever that infects that? I think it also- rheumatic fever's caused by the chicken droppings?
 
 [00:37:30] Art Bell:  
-Could impact by the chicken droppings, but that is not what they're saying. We're gonna have to wait and see what they say.
+Well, it could infect it, but that is not what they're saying. We're gonna have to wait and see what they say.
 
 [00:37:37] Caller 9 (Tweety):  
 But
@@ -2888,7 +2888,7 @@ All right, take care. East of the Rockies, you're on the air. Good morning.
 Good morning, Art, Tom in Duluth. Surprise! I got through. It was the first time calling a lark. I had to respond to an earlier caller regarding representing the African American community.
 
 [02:37:00] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:37:01] Caller 54 (Tom):  
 How do we know? I don't really recall you ever asking the ethnic origin of any of your guests. How do we know you're not getting? We're not getting a good representation of it. Follow my thought. I think the person may be just assuming that he's because you're not being politically outspoken and banging a drum per se. He's not being represented, which I kind of take offense to that. I think you've got a very broad spectrum of guests.
@@ -3206,7 +3206,13 @@ The loss of your life is the ultimate punishment. It depends on how you view or 
 Yeah, once they're alive, if they're still alive, there is recognition, or shall we say, consciousness.
 
 [02:52:20] Art Bell:  
-But well, if you're talking about punishment, in other words, keeping somebody alive who has taken another life to torture them for the remainder of their life by either putting them in a small cell, cooping them up, or driving bamboo up their nails-you know, whatever it is-I'm not into that.
+But well, if you're talking about punishment, in other words, keeping somebody alive who has taken another life to torture them for the remainder of their life by either putting them in a small cell, cooping them up, or driving bamboo up their nails-
+
+[02:52:35] Caller 60 (Abe):  
+Yeah.
+
+[02:52:36] Art Bell:  
+You know, whatever it is-I'm not into that.
 
 [02:52:38] Caller 60 (Abe):  
 I know. No, that's a different ball game altogether. Torture is something else. But punishment for a crime of passion or a crime, perhaps that was not really intended, but it just happened to come about.
@@ -3245,7 +3251,13 @@ No.
 It certainly does not occur from that particular individual again, does
 
 [02:54:01] Caller 60 (Abe):  
-Well. We don't know that because if there is life after death, that individual can reincarnate and commit that crime at some other time. Huh.
+Well. We don't know that because if there is life after death, that individual can reincarnate and commit that crime at some other time.
+
+[02:54:10] Art Bell:  
+Uh-huh.
+
+[02:54:11] Caller 60 (Abe):  
+If you believe in reincarnation.
 
 [02:54:11] Art Bell:  
 If you study reincarnation, sir, I think you'll find that the view of reincarnation is that if you have committed a terrible crime of some sort and reincarnate, something called karma will catch up with you, and something awful will happen to you. So, I'm not sure that one holds up either. Wildcard line, you're on the air. Hi.

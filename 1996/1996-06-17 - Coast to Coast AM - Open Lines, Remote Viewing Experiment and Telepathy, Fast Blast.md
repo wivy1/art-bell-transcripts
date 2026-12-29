@@ -1732,10 +1732,16 @@ That's super.
 And thank you very much for your program. We really need something like this. I love the format.
 
 [01:18:51] Art Bell:  
-Take care. It is an open, different kind of format, and we don't concentrate on any single thing here, as you must well know. You've been listening for a while now. First-time caller line, you're on the air. Hello.
+Take care. It is an open, different kind of format, and we don't concentrate on any single thing here, as you must well know. You've been listening for a while now. First-time caller line, you're on the air.
 
 [01:19:04] Caller 20 (Vern):  
-Hello. Yeah, Art.
+Hello.
+
+[01:19:04] Art Bell:  
+Hello.
+
+[01:19:05] Caller 20 (Vern):  
+Yeah, Art?
 
 [01:19:06] Art Bell:  
 Yes.
@@ -3812,7 +3818,13 @@ You're welcome. First-time caller line, you're on the air.
 Is John from Illinois?
 
 [02:30:29] Art Bell:  
-Hi, John. And? And?
+Hi, John.
+
+[02:30:30] Caller 106 (John):  
+And...
+
+[02:30:31] Art Bell:  
+And?
 
 [02:30:31] Caller 106 (John):  
 Say?

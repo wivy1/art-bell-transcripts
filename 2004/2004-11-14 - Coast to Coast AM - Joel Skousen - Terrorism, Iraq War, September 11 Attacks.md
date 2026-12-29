@@ -547,7 +547,13 @@ Fire away, Christine.
 I- oh, I'm so happy to talk to you, Art. Last time I talked to you was around O.J.'s trial.
 
 [00:39:47] Art Bell:  
-That's a long time ago. Yes.
+That's a long time ago.
+
+[00:39:47] Caller 12 (Christine):  
+Many moons ago.
+
+[00:39:48] Art Bell:  
+Yes.
 
 [00:39:49] Caller 12 (Christine):  
 I do believe we are in a religious war. I think that's been happening since '93 when they've been attacking our ships, the World Trade Center the first time.

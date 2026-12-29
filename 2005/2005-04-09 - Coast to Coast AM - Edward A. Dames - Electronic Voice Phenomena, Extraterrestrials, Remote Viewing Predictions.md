@@ -68,7 +68,13 @@ This is Daniel calling from the Socialist Idiocy State, formerly known as Califo
 Well, I meant no real insult tonight. That's true. Simply, you guys, you know, got to pass an awful lot of laws. I mean, laws about this, laws about that, and here we're doing something stupid on our own over here. So.
 
 [00:31:06] Caller 2 (Daniel):  
-Okay. Scientifically burrowing into the Earth's core. Yes. Is undoubtedly a cover story for a doomsday device similar to a cobalt missile pointed at the ionosphere, but in the opposite direction. Because according to published reports, insiders like former President George Herbert Walker Bush and others are aware that the Earth's core is inhabited by intra-terrestrial beings who are regularly visited by extraterrestrial spacecraft through two portals of entry, a volcanic island on the North Pole, and first discovered by Admiral Byrd, and an underground cooperative base in Antarctica built by the Nazis. Therefore, boring into the territory, also known as Hell, would mean war on Hell and Hell for us.
+Okay. Scientifically burrowing into the Earth's core
+
+[00:31:09] Art Bell:  
+Yes.
+
+[00:31:10] Caller 2 (Daniel):  
+is undoubtedly a cover story for a doomsday device similar to a cobalt missile pointed at the ionosphere, but in the opposite direction. Because according to published reports, insiders like former President George Herbert Walker Bush and others are aware that the Earth's core is inhabited by intra-terrestrial beings who are regularly visited by extraterrestrial spacecraft through two portals of entry, a volcanic island on the North Pole, and first discovered by Admiral Byrd, and an underground cooperative base in Antarctica built by the Nazis. Therefore, boring into the territory, also known as Hell, would mean war on Hell and Hell for us.
 
 [00:31:49] Art Bell:  
 Could be bad. I don't know about all you just said, but well, of course, nor can I deny it because we know so very little about what's really in the Earth. Right? I heard all the stories about the Nazis and you know the whole the North Pole and all the rest of it, and I have no idea whether that's myth or reality. But truth is, we certainly don't know very much about what we walk on, what's inside, what really is way down there. Is it what they think? Is it what they imagine? Or could there be a world? Could there literally be a world beneath our feet? First-time caller line, you're on the air. Hello.
@@ -1060,7 +1066,13 @@ Yeah, actually coming down to the deck, some of them. But more seriously, is tha
 But the thing again to watch for is that's very specific. The space shuttle being forced down. When you see that happen, you know that then events are going to unfold very quickly.
 
 [01:40:28] Edward A. Dames:  
-Very quickly. Yes. Very quickly indeed. What that will mean in terms of survival is make sure you're in an area where there's a lot of fresh water, or at least glaciers that will melt fast and not too fast, but there. And you're going to have to have protection that will be underground during these periods of these very serious flares, because the earth, some parts of the earth, will be like a rotisserie.
+Very quickly. Yes. Very quickly indeed.
+
+[01:40:31] Art Bell:  
+Well, I, I -
+
+[01:40:31] Edward A. Dames:  
+What that will mean in terms of survival is make sure you're in an area where there's a lot of fresh water, or at least glaciers that will melt fast and not too fast, but there. And you're going to have to have protection that will be underground during these periods of these very serious flares, because the earth, some parts of the earth, will be like a rotisserie.
 
 [01:40:51] Art Bell:  
 What about? I mean, you have chosen your little paradise there in Hawaii.

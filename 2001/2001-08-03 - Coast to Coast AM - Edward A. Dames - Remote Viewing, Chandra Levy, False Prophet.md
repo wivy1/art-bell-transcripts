@@ -1808,19 +1808,31 @@ Oh, I didn't hear it click.
 Well, yeah, we have a very silent system now. Where are you, sir?
 
 [02:15:48] Caller 13 (Ron):  
-I'm in Paso Robles, California. Okay, it's Ron.
+High-tech. Paso Robles, California.
+
+[02:15:50] Art Bell:  
+Okay.
+
+[02:15:50] Caller 13 (Ron):  
+My name's Ron.
 
 [02:15:51] Art Bell:  
 Very good.
 
 [02:15:51] Caller 13 (Ron):  
-Heavy about the TV?
+Heavy about the TV.
 
 [02:15:53] Art Bell:  
-Yeah, heavy is right. Stop and think about that for a couple minutes.
+Yeah, heavy is right.
+
+[02:15:55] Caller 13 (Ron):  
+Stop and think about that for a couple minutes.
+
+[02:15:57] Art Bell:  
+Yeah.
 
 [02:15:57] Caller 13 (Ron):  
-Yeah, I'm wondering, is it possible to remote view the rapture when supposedly millions of people disappear? Approximate time, maybe?
+I'm wondering, is it possible to remote view the rapture when supposedly millions of people disappear? Approximate time, maybe?
 
 [02:16:09] Art Bell:  
 Christians, indeed, the rapture, Ed.

@@ -883,7 +883,7 @@ Yeah, I'm not a politico. I'm an intelligence officer, so that's not my job, and
 Got it. So,
 
 [00:53:16] Edward A. Dames:  
-But the people in the country were extremely friendly, extremely warm, extremely accepting. Very poor. Their education very educated, much more so than most Americans. But there are no jobs for college graduates. It's a new democracy, which is exciting, as you know. And as I got closer to the Russian border, however, and talked to Russians, I found that the Russians were very sarcastic in terms of the way they referred to Ukraine. I mean, most people in Ukraine speak Russian and not Ukrainian until you get over to near Moldova and the Carpathians. So and the Russian people were pretty bitter about giving up the breadbasket of the former.
+But the people in the country were extremely friendly, extremely warm, extremely accepting. Very poor. Their education very educated, much more so than most Americans. But there are no jobs for college graduates. It's a new democracy, which is exciting, as you know. And as I got closer to the Russian border, however, and talked to Russians, I found that the Russians were very sarcastic in terms of the way they referred to Ukraine. I mean, most people in Ukraine speak Russian and not Ukrainian until you get over to near Moldova and the Carpathians. So and the Russian people were pretty bitter about giving up the breadbasket of the former Soviet Union.
 
 [00:54:03] Art Bell:  
 I bet. Yes, I bet. I well, I made a visit in many years earlier, Ed, to Russia. In fact, I had lunch in the Kremlin, and at that time, Russia was just in terrible condition. And I'm not sure that it's much better off now. You should have some word on that. But when I was there, it was pathetic.
@@ -1393,7 +1393,7 @@ That spot was part of the old Cleve Backster psi switch experiment.
 That's right. Yes.
 
 [01:27:19] Edward A. Dames:  
-Yeah, that's it's because of symmetry, Art, symmetry. That's why twins are they have identical DNA and DNA. Think of DNA as a crystal in your any radio oscillator or transmitter that you have. The crystal is cut for to vibrate at a specific frequency.
+Yeah, that's it's because of symmetry, Art, symmetry. That's why twins are they have identical DNA and DNA. Think of DNA as a crystal in your any radio oscillator or transmitter that you have. The crystal is cut for to vibrate at a specific frequency, correct?
 
 [01:27:35] Art Bell:  
 Correct. Yes. Yes.
@@ -1588,19 +1588,37 @@ Yes,
 And he just run in to pay him a visit and sign his name, autograph soccer balls, and give those to the kids.
 
 [01:38:20] Art Bell:  
-Right, right, right. Sure.
+Right.
+
+[01:38:20] Edward A. Dames:  
+Walked out.
+
+[01:38:20] Art Bell:  
+Right, right. Sure.
 
 [01:38:22] Edward A. Dames:  
 Kids were walking out of the hospital a couple of weeks later, and these were incurable cancers, leukemias, and things like that. And the press found out about it, and they approached him. He said, "Yeah, it's true." And he said, "The only-" They - and the press asked him, "Why? How? How is this happening?" And his response was, "I don't know. The only thing I can attribute it to is the fact that I have more time to be with God now that I've retired."
 
 [01:38:47] Art Bell:  
-Well, that's remarkable, Ed. Pelé, Sure, he is the world star all time of soccer. There, absolutely no question about it. And but
+Well, that's remarkable, Ed. Pelé, Sure, he is the world star all time of soccer. There, absolutely no question about it. And-
 
 [01:39:00] Edward A. Dames:  
-This was not just a one-time thing. It happened over and over again.
+But this was not just a one-time thing.
+
+[01:39:01] Art Bell:  
+And-
+
+[01:39:01] Edward A. Dames:  
+It happened over and over again.
 
 [01:39:02] Art Bell:  
-When did this? Yeah, when did this news break?
+When did this news-
+
+[01:39:02] Edward A. Dames:  
+Kids are walking out of the hospital.
+
+[01:39:03] Art Bell:  
+Yeah, when did this news break?
 
 [01:39:05] Edward A. Dames:  
 About four years ago.
@@ -1987,7 +2005,7 @@ So I just happen to have a laptop here right next to me. Would you be able to ta
 Oh, you're offering your laptop up as a sacrificial lamb, sir. Is that correct?
 
 [01:58:49] Caller 12:  
-Yes, I am. Yep.
+Yes, uh-huh. Yep.
 
 [01:58:50] Art Bell:  
 I see. What kind of laptop is it?

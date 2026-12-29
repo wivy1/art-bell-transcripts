@@ -753,10 +753,10 @@ Physically, there are about-if I'm trying to count these right-they're one, two,
 Five? What you call vaults?
 
 [00:57:36] Robert Collins:  
-Well, anywhere from the size of 100 by 100 feet, which is a thousand square feet, all the way up to-or I should say, all the way down to some little small vault area, which is down by by the by the what we call the med used to be the medical center, or the biological medical study center, which is down the hill from where the main vaults are at, and that's that's where I understand that's where they brought a they used to roll these these tunnels are are you could you could drive a pickup truck through. They probably
+Well, anywhere from the size of 100 by 100 feet, which is a thousand square feet, all the way up to-or I should say, all the way down to some little small vault area, which is down by by the by the what we call the med used to be the medical center, or the biological medical study center, which is down the hill from where the main vaults are at, and that's that's where I understand that's where they brought a they used to roll these these tunnels are are you could you could drive a pickup truck through. And they're carpeted.
 
 [00:58:10] Art Bell:  
-Do.
+They probably do.
 
 [00:58:11] Robert Collins:  
 Yeah, they're big tunnels, and you can drive you could drive a Ford pickup truck through them.
@@ -849,10 +849,10 @@ As a direct result of what he gave you?
 Right. As soon as the what I let me back up on that. As of 1996, he had his clearance pulled.
 
 [01:02:50] Art Bell:  
-Okay, it's
+Okay.
 
 [01:02:52] Robert Collins:  
-Because when I first posted a preliminary report on the vaults at Wright-Patterson, the Air Force just went ballistic.
+It's because when I first posted a preliminary report on the vaults at Wright-Patterson, the Air Force just went ballistic.
 
 [01:03:00] Art Bell:  
 Were you contacted?

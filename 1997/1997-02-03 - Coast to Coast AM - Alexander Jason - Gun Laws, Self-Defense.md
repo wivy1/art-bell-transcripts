@@ -2214,13 +2214,13 @@ And this I feel is fundamental. He's, by the way, he's been excellent all night,
 Oh yeah.
 
 [02:39:00] Caller 18:  
-He is not going to face it, and if he does, you better shoot him immediately.
+He is not going to face it, and if he does, you better shoot him immediately, because he's gotta be crazy!
 
 [02:39:05] Art Bell:  
-Well, that's going to be crazy. He's nuts. Oh, yeah.
+Well, that's- Yeah, 'cause he's nuts.
 
 [02:39:08] Alexander Jason:  
-It's a good point. Yeah, it's another sort of small thing in your favor. But yeah, sure, you could make sense.
+Oh, yeah, it's a good point. Yeah, it's another sort of small thing in your favor. But yeah, sure, you could make sense.
 
 [02:39:13] Art Bell:  
 Big holes are good.

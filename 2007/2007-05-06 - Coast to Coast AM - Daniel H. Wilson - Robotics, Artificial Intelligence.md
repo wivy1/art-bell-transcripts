@@ -550,7 +550,13 @@ Who gets blamed? You know, when somebody gets hurt. This year, they're going to 
 And I imagine DARPA imagines weapons of all kinds on these vehicles.
 
 [00:54:29] Daniel H. Wilson:  
-So actually, well, this is all really publicly available stuff. So it's called the Future Combat Systems. Yes. And so if you look in there and you look and see what UGVs are called for, they're not primarily weapons platforms. One of them is a mobile ambulance that actually, you know, so there's no place for a human to sit in these things. It makes them much more efficient. They can go further with less fuel. And so what this thing's supposed to do is go out on a battlefield, find a hurt soldier, open, you know, a little door opens, and it drags the guy in there. And while the person is in this little, basically a mobile coffin, there are robotic arms that are being teleoperated by surgeons, you know, back in the states. And so you have someone ideally doing surgery, doing you know, whatever has to be done on this poor soldier, you know, while he's getting taken out of danger.
+So actually, well, this is all really publicly available stuff. So it's called the Future Combat Systems.
+
+[00:54:36] Art Bell:  
+Yes.
+
+[00:54:36] Daniel H. Wilson:  
+And so if you look in there and you look and see what UGVs are called for, they're not primarily weapons platforms. One of them is a mobile ambulance that actually, you know, so there's no place for a human to sit in these things. It makes them much more efficient. They can go further with less fuel. And so what this thing's supposed to do is go out on a battlefield, find a hurt soldier, open, you know, a little door opens, and it drags the guy in there. And while the person is in this little, basically a mobile coffin, there are robotic arms that are being teleoperated by surgeons, you know, back in the states. And so you have someone ideally doing surgery, doing you know, whatever has to be done on this poor soldier, you know, while he's getting taken out of danger.
 
 [00:55:27] Art Bell:  
 Better to think of it as a mobile ambulance; "coffin" is a little-
@@ -820,7 +826,19 @@ That is possible. A humanoid robot could. There's no theoretical reason why a hu
 Yes, but it might not have to.
 
 [01:20:26] Daniel H. Wilson:  
-Really, what you want to do is escape, though. Well, that's right. Yes. So really, it's all about fooling the sensors because that's a robot's weak spot. They're not really good general purpose thinkers. So Terminator might be good at tracking you down. So what you want to do, for instance, is it'll be looking for skin colors. So you might want to cover up your skin or put on some kind of camouflage. Well, another thing is it'll actually lock on to the trackers. Will generally lock onto the clothing that you're wearing in order to disambiguate you from the background. So, if you can't actually get something, some kind of cover, like something substantial between you and the robot, then get some clutter in between yourself and the robot, and that's just anything visually that's gonna make it harder for the robot to see you and figure out.
+Really, what you want to do is escape, though.
+
+[01:20:29] Art Bell:  
+Well, that's right.
+
+[01:20:29] Daniel H. Wilson:  
+You don't want to stand up and fight.
+
+[01:20:30] Art Bell:  
+Yes.
+
+[01:20:31] Daniel H. Wilson:  
+So really, it's all about fooling the sensors because that's a robot's weak spot. They're not really good general purpose thinkers. So Terminator might be good at tracking you down. So what you want to do, for instance, is it'll be looking for skin colors. So you might want to cover up your skin or put on some kind of camouflage. Well, another thing is it'll actually lock on to the trackers. Will generally lock onto the clothing that you're wearing in order to disambiguate you from the background. So, if you can't actually get something, some kind of cover, like something substantial between you and the robot, then get some clutter in between yourself and the robot, and that's just anything visually that's gonna make it harder for the robot to see you and figure out.
 
 [01:21:21] Art Bell:  
 Like visual chaff.
@@ -1118,7 +1136,13 @@ Yeah, I think if you want to see it, it appeared in an Ovaltine commercial. So t
 I see. Now, well, what? Look, how's back when we did all this, and we thought it was coming because we had the science fiction telling us it was. It wasn't moving quickly. We thought it was, but it wasn't. Is it now?
 
 [01:47:48] Daniel H. Wilson:  
-Science is moving faster than ever. Yeah, and I think you know what I look at really is how optimistic are we about science, right? It seemed like in the '50s everything was great. You know, I mean, technology is going to solve every problem you can think of. Yeah, there's a technological solution, and you know, then it seemed like there were a lot more dystopian scenarios of the future for a while. You know, the Cold War. You know, we're going to wipe ourselves out. And now I'm looking around, and I'm really happy to see. You know, I think that we're returning to an optimistic outlook now. There's this the situation where we have these wealthy benefactors who are offering you know huge cash rewards for anybody who can do these great things. Like, you know, there's the X Prize and America's Space Prize, and a lot of other prizes. And this is kind of you know reminiscent of all the great prizes that were offered for people who can you know cross-
+Science is moving faster than ever. Yeah, and I think you know what I look at really is how optimistic are we about science, right? It seemed like in the '50s everything was great. You know, I mean, technology is going to solve every problem you can think of.
+
+[01:48:02] Art Bell:  
+Yes.
+
+[01:48:02] Daniel H. Wilson:  
+There's a technological solution, and you know, then it seemed like there were a lot more dystopian scenarios of the future for a while. You know, the Cold War. You know, we're going to wipe ourselves out. And now I'm looking around, and I'm really happy to see. You know, I think that we're returning to an optimistic outlook now. There's this the situation where we have these wealthy benefactors who are offering you know huge cash rewards for anybody who can do these great things. Like, you know, there's the X Prize and America's Space Prize, and a lot of other prizes. And this is kind of you know reminiscent of all the great prizes that were offered for people who can you know cross-
 
 [01:48:43] Art Bell:  
 Transatlantic flight.
@@ -1476,7 +1500,7 @@ I have not heard of any research like that, although I mean I have spent a fair 
 All right, Andy in Manhattan, you're on with Doctor Wilson. Hi.
 
 [02:16:24] Caller 14 (Andy):  
-Hi, Doctor Wilson.
+Hi, Art. Doctor Wilson?
 
 [02:16:26] Daniel H. Wilson:  
 Hi.
@@ -1488,7 +1512,13 @@ I guess you can't talk about this because it's got a military application, okay.
 Okay.
 
 [02:16:33] Caller 14 (Andy):  
-It's about the ability of machines to follow us around on the ground, and not only read our lips, but read the structural changes in our skulls and so forth. That creates words, and can actually read our thoughts. Yes. Send it up to a computer bank, and then can send voices down to that individual and make him think he's hearing voices around him. Huh? Are you aware of that?
+It's about the ability of machines to follow us around on the ground, and not only read our lips, but read the structural changes in our skulls and so forth. That creates words, and can actually read our thoughts. Yes. Send it up to a computer bank, and then can send voices down to that individual and make him think he's hearing voices around him.
+
+[02:16:58] Daniel H. Wilson:  
+Uh-huh.
+
+[02:16:58] Caller 14 (Andy):  
+Are you aware of that?
 
 [02:17:00] Daniel H. Wilson:  
 Yeah. So all the everything you just described is yeah. There is a technological basis for all of that. First of all, following humans.

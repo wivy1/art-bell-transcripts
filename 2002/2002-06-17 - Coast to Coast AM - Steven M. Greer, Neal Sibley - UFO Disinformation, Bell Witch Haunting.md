@@ -1388,10 +1388,10 @@ Huh. So and then told me what I need to get. I, you know, went across the street
 What town were you in?
 
 [01:48:35] Neal Sibley:  
-I was in Knoxville, back home in Knoxville,
+I was in Knoxville, back home in Knoxville, Tennessee.
 
 [01:48:37] Art Bell:  
-Tennessee. Okay, all right.
+Okay, all right.
 
 [01:48:38] Neal Sibley:  
 Where I'm, where I'm from.
@@ -1784,12 +1784,12 @@ You already told me. Okay, but I want to say something though. Be sure and give 
 Yeah. Oh, yeah, both. If you don't, I'll like I said, I'm coming through the phone at you. So, so go ahead.
 
 [02:10:06] Neal Sibley:  
-Okay. So we were at the point to where this ratchet extension had gone through the car, the tire. Like
+Okay. So we were at the point to where this ratchet extension had gone through the car, the tire.
 
-[02:10:14] Art Bell:  
-It was fired out of a cannon.
+[02:10:11] Art Bell:  
+Like it was fired out of a cannon.
 
-[02:10:15] Neal Sibley:  
+[02:10:13] Neal Sibley:  
 Yeah. After I was warned by, evidently the Lord, you know, to not change the title to Touched by a Demon because I was trivializing the demon. So anyhow, lesson learned. So it starts getting even stranger, but at this point I realize that this is really, you know, I'm on dangerous ground here, and I have to get the biblical elements of the script, or you know, in my script I've got a preacher who's giving you the backstory and then explaining all this for the, you know, because obviously, you know, we wouldn't know. The average churchgoer today doesn't read the Bible, so they wouldn't know, and I don't know anything about the Bible, so I'm in trouble right here. So I couldn't quote you a single verse at that time. Anyhow, I realized though that I was going to have to get help. Well, one night I get ready to go to bed, and I don't usually go to bed like 2 o'clock in the morning, and a little voice just said, "Go in and turn on this Christian radio station. There's a program on you need to hear." And I'm thinking, I'm tired. Again, I'm arguing with God. Evidently, I'm tired. I don't want to go. You know, I want to go to bed. Nope. So anyhow, I get up and go do it eventually because it will not let me sleep if I don't go. You know, turn on the radio, the station. As soon as I did, they had this. I guess he was a theologian with a PhD, and he was a very brilliant man, and he was explaining from a biblical perspective, ghosts and demons and all of that, clarifying all that. Okay, and he had just written a book, and I was able to go get his book the next day at a Christian bookstore, and it told me everything I need to know. So so right there, I had everything I need to know as far as to get, you know, that aspect of it right. Well, anyhow, it it starts getting a little stranger here when, as I get deeper and deeper into the script, and then I'm warned by the preacher. Now he really liked what I was doing, but he said he warned me that Satan is not going to tolerate this because if this movie gets made, this, if you reveal all this, you know, even though it's a the movie's a, you know, entertainment, these these true facts will be revealed, and it could have a profound effect. I mean, it could start a revival or something, and Satan just isn't going to stand for that. And he warned me said, now as long as you stay on, you know, you don't sell out and compromise the biblical integrity. You'll be okay. Now you'll see some weird stuff, but you'll be okay. Just you know, stay close to the Lord.
 
 [02:12:53] Art Bell:  

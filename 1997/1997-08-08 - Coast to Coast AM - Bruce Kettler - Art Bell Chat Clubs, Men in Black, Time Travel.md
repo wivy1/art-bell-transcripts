@@ -2927,10 +2927,10 @@ That's interesting. That's very interesting. In other words, you were far taller
 That's correct.
 
 [02:10:18] Art Bell:  
-I was going to suggest perhaps they would put you on the rack and stretch you. They did those things in those days. And
+I was going to suggest perhaps they would put you on the rack and stretch you. They did those things in those days. And-
 
-[02:10:24] Caller 20 (Christopher):  
-as a matter of fact, the rack probably, a tool of the Inquisition, wouldn't have been built for 1,000 years or more.
+[02:10:23] Caller 20 (Christopher):  
+Well, as- as a matter of fact, the rack probably, a tool of the Inquisition, wouldn't have been built for 1,000 years or more.
 
 [02:10:33] Art Bell:  
 I'm sorry, my timeline was off. All right, so there you were, tall and out of place.
@@ -3241,11 +3241,11 @@ Now, does a mortician's assistant-you do more than just transport the bodies; yo
 [02:25:49] Caller 22 (Dave):  
 Yes, and
 
-[02:25:51] Art Bell:  
-you know
+[02:25:50] Art Bell:  
+Oh.
 
 [02:25:51] Caller 22 (Dave):  
-the way things are handled-it's a very, it's a very touchy field. I mean, when you're preparing somebody for their final resting place, it's-you really. Some people kind of joked with me and said, "You know, how his work was kind of boring. You know, was everybody in the office a real stiff?" And
+You know, the way things are handled-it's a very, it's a very touchy field. I mean, when you're preparing somebody for their final resting place, it's-you really. Some people kind of joked with me and said, "You know, how his work was kind of boring. You know, was everybody in the office a real stiff?" And
 
 [02:26:12] Art Bell:  
 I'm sure he took a lot of that sort of thing. Yeah.

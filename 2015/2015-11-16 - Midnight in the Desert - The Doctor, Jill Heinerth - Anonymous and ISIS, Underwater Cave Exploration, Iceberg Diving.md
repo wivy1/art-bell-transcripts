@@ -1124,7 +1124,13 @@ But even you know, even a brief delay in getting someone to a chamber-I mean, it
 Okay. You have- you've done dives in other parts of the world, right?
 
 [01:14:16] Jill Heinerth:  
-Oh yeah, everywhere from underneath the Egyptian desert to Siberia, Mexico, Bahamas, Australia, all over the place.
+Oh yeah. Mm-hmm. Everywhere from underneath the Egyptian desert to Siberia, Mexico, Bahamas, Australia,
+
+[01:14:26] Art Bell:  
+Wow.
+
+[01:14:27] Jill Heinerth:  
+all over the place. Yeah.
 
 [01:14:29] Art Bell:  
 Yucatan Peninsula, Mexico.

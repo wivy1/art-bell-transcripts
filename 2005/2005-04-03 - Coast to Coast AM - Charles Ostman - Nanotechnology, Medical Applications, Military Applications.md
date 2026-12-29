@@ -1586,10 +1586,10 @@ That's right.
 And this kind of stuff could spread almost overnight. And the problem is that if you don't know what you're looking for, if there's no genetic signature to say this is the bad microbe and therefore we need to come up with a vaccine or some way to kill it, then you don't know what you're dealing with until it's already too late. That's that's the real.
 
 [01:46:21] Art Bell:  
-Well, that's what I was concerned about. Yeah, that's
+Well, that's what I was concerned about.
 
 [01:46:23] Charles Ostman:  
-That's the question mark that nobody has an answer for.
+Yeah, that's the question mark that nobody has an answer for.
 
 [01:46:29] Art Bell:  
 And and how do you? I understand that you want to build protections against these things, but they're going to be so specific, specifically technologically detailed that it's going to be all over by the time we come up with the defense. Or is there some sort of general antibiotic for this sort of thing?

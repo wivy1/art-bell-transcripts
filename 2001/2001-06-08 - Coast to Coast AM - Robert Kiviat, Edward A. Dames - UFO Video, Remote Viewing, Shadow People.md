@@ -1042,13 +1042,13 @@ Now, a poltergeist is this: the classic poltergeist, Art, is a prepubescent chil
 Right.
 
 [01:37:37] Ed Dames:  
-If you want to guarantee poltergeist activity where you'll see a tremendous amount of energy that is projected out from the child, then that child would be a 13-year-old epileptic girl who is undergoing a seizure. At that moment, there is a tremendous amount of energy, and this is recorded and documented by people in
+If you want to guarantee poltergeist activity where you'll see a tremendous amount of energy that is projected out from the child, then that child would be a 13-year-old epileptic girl who is undergoing a seizure. At that moment, there is a tremendous amount of energy, and this is recorded and documented by people in paranormal.
 
 [01:38:00] Art Bell:  
-Paranormal.
+Yes, I'm well, well aware.
 
-[01:38:00] Ed Dames:  
-Yes, I'm well. That amount of energy is tremendous, and you can actually see a black form. It takes the eye visually. Humans can pick up a black form, and this is a poltergeist. This is energy, so to speak. And I won't go into all the details in parapsychology. This is energy that belongs to that child. It's an extension of themselves.
+[01:38:01] Ed Dames:  
+That amount of energy is tremendous, and you can actually see a black form. It takes the eye visually. Humans can pick up a black form, and this is a poltergeist. This is energy, so to speak. And I won't go into all the details in parapsychology. This is energy that belongs to that child. It's an extension of themselves.
 
 [01:38:21] Art Bell:  
 You're saying this energy that we see is actually coming from the mind of this child.

@@ -381,7 +381,13 @@ Of a cameraman.
 Of a cameraman who was quite involved. You know the background situation.
 
 [00:32:05] Art Bell:  
-Everybody does, but this man has information nobody has ever heard, doesn't he?
+Everybody does, but this-
+
+[00:32:07] James Napier:  
+Right.
+
+[00:32:08] Art Bell:  
+This man has information nobody has ever heard, doesn't he?
 
 [00:32:10] James Napier:  
 Yes, he does.

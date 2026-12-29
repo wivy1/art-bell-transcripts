@@ -158,7 +158,13 @@ All right. So then, what in the world? How did you get interested in something t
 Funny story. I was actually doing another radio program back in 2008, and somebody had come on the lines and asked me a story because it was actually a ghost show I was doing, and somebody had called and asked if I'd heard about a UFO crash in northern Nevada, and I had never heard of it. So I went online and I searched it, and I found that basically the only thing you find online is the date and the location, which is Ely. And I got intrigued. I went down to UNLV, which is the big college down here for your listeners that are far away. I went to the microfilm collections down at UNLV, and the more I started researching, I was finding things that were very strange or didn't exactly add up. Like the crash date didn't make any sense because I found basically nothing for the date that they have listed on the internet. Well, I start getting really, really sneaky, and I actually found the original author who posted it in an old magazine called the New Atlantean Journal back in the, I think it was the '70s, 1974 or so. And they had actually directed me, the author of that magazine, directed me towards the original researcher that had found it. And we got to talking, and based on his facts, I actually went to the town of Ely and found there are tons of first hand witnesses, tons of stories, been to the crash sites and all that. It's interesting. I mean, I don't really know, have any words to describe how weird the whole situation turned out to be
 
 [00:29:18] Art Bell:  
-With this purported crash. Is there actual? I mean, there's amazing stories to go with it. For example, they say there were 16 bodies. Is that correct?
+With this purported crash...
+
+[00:29:23] Jeremy Meador:  
+Mm-hmm.
+
+[00:29:23] Art Bell:  
+Is there actual? I mean, there's amazing stories to go with it. For example, they say there were 16 bodies. Is that correct?
 
 [00:29:35] Jeremy Meador:  
 I know of pretty close number. I know of at least six or eight of them. There's probably more, but I only know about six that six or eight. So, I actually-

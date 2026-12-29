@@ -1007,7 +1007,7 @@ He bought the gaming commission.
 He bought everybody. Now, and I mean lock, stock, and barrel. Now there he is, thinking, finally, I am safe. And one day, his penthouse begins to sway.
 
 [01:47:01] Art Bell:  
-That's right. That's absolutely.
+That's right. That's absolutely correct.
 
 [01:47:04] Michael Drosnin:  
 And what is it? It is a nuclear test out in Nevada Desert. And Howard Hughes at a time when no one understood how dangerous these tests really were. He was dead right. They were very dangerous. Saw the danger.

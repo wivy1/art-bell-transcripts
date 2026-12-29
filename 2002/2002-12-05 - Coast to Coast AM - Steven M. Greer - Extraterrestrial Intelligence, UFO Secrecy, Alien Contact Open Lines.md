@@ -830,7 +830,13 @@ And I'm hinting at something here that I have some personal knowledge about, and
 Do you see any signs of that occurring? I mean, for all the hope that people like yourself might have had about the current administration, this has got to be the most secretive. It's generally regarded as the most secretive administration that we've had in our adult memories.
 
 [01:10:39] Steven M. Greer:  
-I agree. Yes, it is. You do think that it was like that prior to 9/11, and has only gotten worse. However, I will say that there are competing views within the current administration on this, and again, I have some personal knowledge of this. And I had a meeting earlier this year with one of W's friends about this issue and about the whole disclosure effort. And there's some sympathy there. Now, one of my concerns is that any disclosure that could be forthcoming from the U.S. government could be again spun in the direction of another threat that we need to all become, you know, hiding in our bunkers and spending trillions of dollars in weapons. I think that this is a trajectory that some of the retrograde factions that may surround the current administration would like to see happen. And what we have to hope for is that there are some higher angels there that will guide us to a path of greater wisdom than that.
+I agree. Yes, it is.
+
+[01:10:40] Art Bell:  
+You do.
+
+[01:10:40] Steven M. Greer:  
+I think that it was like that prior to 9/11, and has only gotten worse. However, I will say that there are competing views within the current administration on this, and again, I have some personal knowledge of this. And I had a meeting earlier this year with one of W's friends about this issue and about the whole disclosure effort. And there's some sympathy there. Now, one of my concerns is that any disclosure that could be forthcoming from the U.S. government could be again spun in the direction of another threat that we need to all become, you know, hiding in our bunkers and spending trillions of dollars in weapons. I think that this is a trajectory that some of the retrograde factions that may surround the current administration would like to see happen. And what we have to hope for is that there are some higher angels there that will guide us to a path of greater wisdom than that.
 
 [01:11:39] Art Bell:  
 Perhaps, but the power would seem to be on the side of secrecy.
@@ -914,10 +920,10 @@ And how can people help you?
 Well, I think that if people know of someone who actually has one of these systems they should contact us at `seaspower.com`, `seaspower.com`. And there is a contest of sorts. It's just a way of really supporting people to do this it's a $1 million guaranteed prize in the form of licensing fees and royalties that we will guarantee to anyone who proves they have this and allows us to test it, they should network those people to us and contact us as soon as possible. We are in the process of either fabricating or testing a number of these systems. I also want to point out that you know people have heard for years, whatever happened to that 100 mile per gallon fuel injection system or vehicle?
 
 [01:21:22] Art Bell:  
-Right.
+Right. Right.
 
-[01:21:22] Steven M. Greer:  
-Right. Those are also have actually exist, and we've done the research on that. Now that's another. It's not as sexy as anti-gravity or zero point energy, but remember, we got a couple hundred million cars on the road in this country and around the world more than that.
+[01:21:23] Steven M. Greer:  
+Those are also have actually exist, and we've done the research on that. Now that's another. It's not as sexy as anti-gravity or zero point energy, but remember, we got a couple hundred million cars on the road in this country and around the world more than that.
 
 [01:21:35] Art Bell:  
 Oh yes.

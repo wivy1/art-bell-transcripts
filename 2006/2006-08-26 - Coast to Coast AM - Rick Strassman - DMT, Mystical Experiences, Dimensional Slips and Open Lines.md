@@ -460,10 +460,10 @@ Oh, it was discovered in the 1930s, and a few years after that, it was discovere
 I take it then somebody in the jungle somewhere ate something with DMT content in it and found out they were suddenly having some sort of unusual experience, something like that.
 
 [00:52:10] Rick Strassman:  
-Correct. Yes. Oh, well, so there's a combination of plants which are consumed in
+Correct. Yes. Oh, well, so there's a combination of plants which are consumed in, I mean-
 
 [00:52:23] Art Bell:  
-I mean, boy, it sounds like you're having a rough time of it tonight, Rick.
+Boy, it sounds like you're having a rough time of it tonight, Rick.
 
 [00:52:31] Rick Strassman:  
 Well, here, let me get a drink of water here.

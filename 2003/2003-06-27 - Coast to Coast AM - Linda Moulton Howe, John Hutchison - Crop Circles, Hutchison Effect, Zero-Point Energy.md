@@ -221,7 +221,13 @@ Well, maybe this is the monster from the id. Maybe our own consciousnesses are s
 Yeah.
 
 [00:37:15] Art Bell:  
-Right. Yeah. And a lot of minds concentrating on the same thing. And I'm just grasping the some possibility here that might account for these things.
+Right?
+
+[00:37:15] Linda Moulton Howe:  
+Yeah.
+
+[00:37:15] Art Bell:  
+And a lot of minds concentrating on the same thing. And I- I'm just grasping the pos- some possibility here that- that might account for these things.
 
 [00:37:27] Linda Moulton Howe:  
 Well, I'm curious what you think people are so afraid of when it comes to crop formations.
@@ -1882,16 +1888,16 @@ Let's see, headline: "John Hutchison raided at gunpoint by Canadian police." I h
 2000. Okay, about that. I then had some antique weapons here.
 
 [01:57:35] Art Bell:  
-Saturday, March 18th.
+Satur- Saturday, March 18th.
 
 [01:57:37] John Hutchison:  
-That's right.
+That's right, yeah.
 
 [01:57:38] Art Bell:  
-Yeah. 2000.
+2000, yeah.
 
 [01:57:38] John Hutchison:  
-Yeah. Mark A. Solis there wrote that up. It was actually during a film crew. I actually was out here from Miramax Motion Pictures. Still, there's a lot of people who want to do my whole life story.
+Mark- Mark A. Solis there wrote that up. It was actually during a film crew. I actually was out here from Miramax Motion Pictures. Still, there's a lot of people who want to do my whole life story.
 
 [01:57:50] Art Bell:  
 I bet there are.

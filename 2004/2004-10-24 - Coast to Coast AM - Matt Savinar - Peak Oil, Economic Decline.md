@@ -1580,7 +1580,13 @@ Yes,
 And which is now getting to the point where you almost can't even deny it. And you look at the extreme, or I should say, global climate change is a more accurate term. So there, I wouldn't be surprised if there's some type of connection between pulling that out and creating some type of destabilization. But I can't say for sure one way or the other.
 
 [02:02:46] Art Bell:  
-All right, wildcard line, you're on the air with Matt Savinar. Hi. Hello. Hello.
+All right, wildcard line, you're on the air with Matt Savinar. Hi.
+
+[02:02:49] Caller 10:  
+Hello.
+
+[02:02:49] Art Bell:  
+Hello.
 
 [02:02:50] Caller 10:  
 Hello. I wanted to ask him what he thinks of biofuel as a substitute.
@@ -2168,7 +2174,7 @@ Pretty harsh.
 Pretty harsh. I know, but that's what's going to happen. You're going to see because we you've already see it happening where you know the amount of health the level of healthcare we can provide to our elderly.
 
 [02:44:46] Art Bell:  
-Do you hear that? No IV for you. No oxygen for you.
+All right, sir. Do you hear that? No IV for you. No oxygen for you.
 
 [02:44:49] Caller 17:  
 Yes, I certainly heard that. I actually have a question for him.
@@ -2177,7 +2183,13 @@ Yes, I certainly heard that. I actually have a question for him.
 Yes.
 
 [02:44:53] Caller 17:  
-At least we're finally starting to see in the mainstream media, even we're beginning to see on radio stations like this. Yes, that people are starting to actually discuss that there isn't so much oil that it'll last for a million years.
+At least we're finally starting to see in the mainstream media, even we're beginning to see on radio stations like this.
+
+[02:45:00] Art Bell:  
+Yes.
+
+[02:45:00] Caller 17:  
+That people are starting to actually discuss that there isn't so much oil that it'll last for a million years.
 
 [02:45:04] Art Bell:  
 That's true.

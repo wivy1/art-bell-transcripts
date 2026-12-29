@@ -256,10 +256,28 @@ Yes. Oh, yes.
 But not all life on Earth, not totally and completely.
 
 [00:20:33] Art Bell:  
-And you think we'll go those billions of years without getting hit by an asteroid? Enough to.
+And you think we'll go those billions of years without getting hit by an asteroid
+
+[00:20:37] Caller 3 (Bruce):  
+Oh, no.
+
+[00:20:37] Art Bell:  
+big enough to-
 
 [00:20:38] Caller 3 (Bruce):  
-No, no. I think we'll probably get hit by an asteroid before the sun finally goes into red giant mode.
+No, no. I think we'll probably get hit by an asteroid
+
+[00:20:41] Art Bell:  
+All right.
+
+[00:20:41] Caller 3 (Bruce):  
+before the sun finally goes
+
+[00:20:43] Art Bell:  
+Gotcha.
+
+[00:20:43] Caller 3 (Bruce):  
+into red giant mode.
 
 [00:20:45] Art Bell:  
 Gotcha. All right. So we're asking tonight, you folks, how you think the world will end if you think it will. From the high desert, the middle of the night. I'm Art Bell.

@@ -1826,7 +1826,7 @@ That's right, and you've got to be very fine tuned and know when your BS detecto
 Okay, we agree on that.
 
 [02:27:44] Richard C. Hoagland:  
-Apart from that, I don't-
+Apart from that-
 
 [02:27:45] David Wilcock:  
 Yeah, I don't disagree either.

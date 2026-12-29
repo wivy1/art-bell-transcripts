@@ -1130,10 +1130,10 @@ What was the nickname you used for that interview?
 Dennis.
 
 [01:19:43] Art Bell:  
-Dennis, yeah, that's right. Called Dennis. It's a long time ago now. That must have taken great big ones to sit in that chair and see that on television. Yeah,
+Dennis, yeah, that's right. Called Dennis. It's a long time ago now. That must have taken great big ones to sit in that chair and say that on television. Now-
 
 [01:19:54] Bob Lazar:  
-Dennis Mariani was my supervisor at that time.
+Yeah, Dennis Mariani was my supervisor at that time.
 
 [01:19:57] Art Bell:  
 I see. Okay, so after that story broke, I mean, you must have you and John probably just sat back and watched the world explode around you.

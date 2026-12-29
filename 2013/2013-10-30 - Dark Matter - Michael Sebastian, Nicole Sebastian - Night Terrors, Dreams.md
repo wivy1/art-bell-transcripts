@@ -745,7 +745,16 @@ You got it, and it's because it occurred in a different state of consciousness. 
 All right, you're telling me that occasionally we have past life dreams. Now that means you're dreaming the dream of somebody who lived before you, but whose soul still resides within, right?
 
 [01:27:24] Nicole Sebastian:  
-Eloquent, yes, yes, exactly.
+Eloquent, yes.
+
+[01:27:25] Michael Sebastian:  
+Yes.
+
+[01:27:25] Nicole Sebastian:  
+Yes.
+
+[01:27:26] Michael Sebastian:  
+Exactly.
 
 [01:27:29] Art Bell:  
 Okay, and how do we recognize? I mean, dreams can be pretty esoteric, right? How do we recognize it's one of our predecessors?
@@ -1150,7 +1159,13 @@ Yeah, and what is truth, really? Well, truth is a knowingness that we've experie
 What is it that makes you know that, Michael?
 
 [01:58:23] Michael Sebastian:  
-The experience itself by going there and experiencing it inwardly and bringing it back to this life, it was interesting. Many years ago, I many years ago I had a paint and body shop, and a local minister dropped his car off to have it painted, and he came to pick it up, and it was the end of the day. And I had a bottle of wine there, and I started drinking before he got there, so by the time he got there, I was just a half a sheet to the wind, and he asked me the question. He said, "Hey, do you go to church, or are you going to be coming to church on Sunday?" And I said, "Why?" And he said, "Well, you know, so that basically, how do you know where you're going after death? You need to cover your options here." And I said, "Oh, I know where I'm going." And he said, "What?" He said, "You know where you're going." And I said, "Oh, absolutely." He said, "How do you know that?" I said, "Because I've been there." And then I launched, and he could not get out of there fast enough. He grabbed his car and drove away, and never wanted me again.
+The experience itself by going there and experiencing it inwardly and bringing it back to this life, it was interesting. Many years ago, I many years ago I had a paint and body shop, and a local minister dropped his car off to have it painted, and he came to pick it up, and it was the end of the day. And I had a bottle of wine there, and I started drinking before he got there, so by the time he got there, I was just a half a sheet to the wind, and he asked me the question. He said, "Hey, do you go to church, or are you going to be coming to church on Sunday?" And I said, "Why?" And he said, "Well, you know, so that basically, how do you know where you're going after death? You need to cover your options here." And I said, "Oh, I know where I'm going." And he said, "What?" He said, "You know where you're going." And I said, "Oh, absolutely." He said, "How do you know that?" I said, "Because I've been there." And then I launched, and he could not get out of there fast enough. He grabbed his car and drove away, and
+
+[01:59:29] Art Bell:  
+Really?
+
+[01:59:29] Michael Sebastian:  
+Never wanted me again. Yes.
 
 [01:59:30] Nicole Sebastian:  
 I hope he paid you first.

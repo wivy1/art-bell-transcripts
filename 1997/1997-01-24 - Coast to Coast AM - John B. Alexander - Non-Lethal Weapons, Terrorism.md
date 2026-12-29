@@ -1125,8 +1125,8 @@ But I think in most cases you'd say, "well, I knew that all along."
 [02:10:15] Art Bell:  
 All right. If our government here's another question for you. If our government had something, some technology, it could use in case we had a national crisis, anarchy of some sort, and that information was classified, would you feel that people had a right to know that, or would you feel the government would rightfully keep that information to itself?
 
-[02:10:41] John B. Alexander:  
-That's quite a hypothetical question.
+[02:10:46] John B. Alexander:  
+Boy, that's quite a hypothetical question.
 
 [02:10:48] Art Bell:  
 Yes, it is.

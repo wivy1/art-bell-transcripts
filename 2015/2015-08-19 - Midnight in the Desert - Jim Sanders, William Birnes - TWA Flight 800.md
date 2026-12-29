@@ -1223,13 +1223,19 @@ No, we really you really can't because if you just release it, then it has a lit
 Well, that's sure frightening. All right, you're on the air on the phone with Bill and Jim. Hi.
 
 [01:25:52] Caller 5:  
-Hi. Sorry. Turn
+Hi. Sorry.
 
 [01:25:55] Art Bell:  
-It off, please.
+Turn it off, please.
 
 [01:25:57] Caller 5:  
-Okay. Okay. Sorry. Anyway, so I was working as a jet engine assembler a few years before that happened. I knew a guy who was a guy that I worked around was a his wife and two children were on the KAL 007
+Okay.
+
+[01:25:59] Art Bell:  
+Okay.
+
+[01:26:01] Caller 5:  
+Sorry. Anyway, so I was working as a jet engine assembler a few years before that happened. I knew a guy who was a guy that I worked around was a his wife and two children were on the KAL 007
 
 [01:26:21] Art Bell:  
 Right.
@@ -1592,16 +1598,10 @@ I didn't realize you were saying my name. It sounded so different.
 Well, it's A G U N A J U N A, right?
 
 [01:48:00] Caller 14 (Arjuna):  
-Yeah,
+Yeah. It's Arjuna, just like the classic Indian myth.
 
 [01:48:00] Art Bell:  
-It's Arjuna, just like the
-
-[01:48:02] Caller 14 (Arjuna):  
-Classic Indian myth.
-
-[01:48:03] Art Bell:  
-I thought that might have been pronounced with an H. Sorry,
+Sorry. Sorry about that. I thought that might have been pronounced with an H. Sorry,
 
 [01:48:07] Caller 14 (Arjuna):  
 That's all right.
@@ -1667,10 +1667,10 @@ You're
 Right. That's because he's panning the camera back and forth. Yeah, that's because he's panning the camera. Yeah, because I know it's also been cut so many times, and that's where I thought is kind of funny to actually show that.
 
 [01:53:25] William Birnes:  
-Well, well,
+Well, well, that's why it looks that way.
 
 [01:53:25] Caller 15:  
-That's why it looks that way.
+In that type of order.
 
 [01:53:26] William Birnes:  
 Because on the one horizon, it's black; on the other horizon, you see the sun setting. It's in its glow.

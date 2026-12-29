@@ -47,10 +47,10 @@ Yeah, but I don't think it's unreasonable because again the thing is is that in 
 Yeah,
 
 [00:08:24] Stephen Quayle:  
-And you know, look at all the I don't you know Fox and MSNBC they're carrying nuclear terror stuff every single
+And you know, look at all the I don't you know Fox and MSNBC they're carrying nuclear terror stuff every single hour on the hour.
 
 [00:08:31] Art Bell:  
-Hour on the hour. I know. Answer this for me, Stephen. If the balloon went up with India and Pakistan, what do you think China's readiness condition would turn to? What do you think the Russians' readiness condition would turn to? And here in the U.S., do you think that Putin and President got that straightened out when they last talked? I mean, they had to see this conceivably coming, so it had to be like one of the topics.
+I know. Answer this for me, Stephen. If the balloon went up with India and Pakistan, what do you think China's readiness condition would turn to? What do you think the Russians' readiness condition would turn to? And here in the U.S., do you think that Putin and President got that straightened out when they last talked? I mean, they had to see this conceivably coming, so it had to be like one of the topics.
 
 [00:09:00] Stephen Quayle:  
 Absolutely. Russia, Russia is on India's side. Russia a week ago stated that they would provide an uninterrupted flow of arms and materials into India. China is backing Pakistan. And see, that's the other wild card.
@@ -188,10 +188,10 @@ Well, India doesn't believe it's mutual assured destruction. And for the record,
 Do you think that if there was a war between India and Pakistan that didn't escalate beyond that point, and 100 million died, would that be enough for the world to say, "Okay, we can see, we learned our lesson. This is something we've all got to get rid of." Bring on!
 
 [00:16:52] Stephen Quayle:  
-I'll tell you why. Because you still have the guy with 10 sheep, and the guy with five sheep, and the guy with 10 sheep still going to want the other guy's five sheep. In other words, you're not going to get Russia and China lay down their arms. I doubt you're going to get the United States to lay down its arms. You know, it's kind of funny because it's like the old adage: once the genie's out of the bottle, and boy, the genies plural are out of the bottle. You know, you can't put them back in. And I think that the point that people-that's
+I'll tell you why. Because you still have the guy with 10 sheep, and the guy with five sheep, and the guy with 10 sheep still going to want the other guy's five sheep. In other words, you're not going to get Russia and China lay down their arms. I doubt you're going to get the United States to lay down its arms. You know, it's kind of funny because it's like the old adage: once the genie's out of the bottle, and boy, the genies plural are out of the bottle. You know, you can't put them back in. And I think that the point that people-
 
 [00:17:16] Art Bell:  
-Some-that's some serious sheep.
+That's some-that's some serious sheep.
 
 [00:17:18] Stephen Quayle:  
 Yeah, and you know the point is is that you're talking about reasonable people. I would assume that having read the Pakistani war doctrine in the last 48 hours and listening to their biggest generals, both retired and active, and they basically say, "Hey, it's a given. We'll have to go this way." And India saying, "It's a given. We're going to go in, boys, and we're going to basically ask you to make the supreme sacrifice in a decisive war."

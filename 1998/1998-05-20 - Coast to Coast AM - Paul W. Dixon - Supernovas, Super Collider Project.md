@@ -710,7 +710,13 @@ And this outshone the entire universe for those few seconds.
 And they actually are saying it was competitive with the power of the Big Bang itself.
 
 [00:57:17] Paul W. Dixon:  
-Yes, that's so. Again, the article I think was quite clear in indicating that none of the standard models within black hole understanding. That's right. None of these kinds of models then had a hope of explaining it. But my notion that you could occasionally have this sort of transition to the de Sitter space would easily explain that.
+Yes, that's so. Again, the article I think was quite clear in indicating that none of the standard models within black hole understanding.
+
+[00:57:32] Art Bell:  
+That's right.
+
+[00:57:33] Paul W. Dixon:  
+None of these kinds of models then had a hope of explaining it. But my notion that you could occasionally have this sort of transition to the de Sitter space would easily explain that.
 
 [00:57:45] Art Bell:  
 Ah, Professor. All right, stand by. We are at the bottom of the hour. My guest is Professor Paul W. Dixon, and he is very, very serious. Chicago, huh? Right in the middle of the country. Not that it would matter, because one little mistake in one equation could actually produce here on Earth in the Chicago area a supernova that would more or less vaporize us and most things out to about 50 light years. How warm and fuzzy does it make you feel? I'm Art Bell, and this is Coast to Coast AM.
@@ -1037,7 +1043,13 @@ Well, I do remember months ago you had a caller call in and said something about
 That's actually an awfully good question, Professor. If they are aware of this, why would they be plunging ahead? Nobel prizes are nice, but not if you're not around to collect them.
 
 [01:44:14] Paul W. Dixon:  
-Well, this is again. I have an article here which I always mail to everyone. It's called "Quantum Tunneling Towards an Exploding Universe." Quantum tunneling towards an exploding universe. It's from the journal Theoretical, from the journal Nature Theoretical Physics, April 24th, 1986. April 24th, 1986. The journal Nature, the most respected journal then in the area of science. Absolutely. Then is quantum tunneling towards an exploding universe. So this is part of the everyday knowledge of people in physics. But the people in physics then are, I think, prone into the human qualities of denial. They sort of deny what may be happening, what could happen, and they want to just plunge ahead and look at their research. It's to them, as I talked with them out in front of Fermilab, it's a kind of holy quest. They're looking for these kinds of truths in nature, and so they're willing to take the risk. But they may be willing to take the risk, but I don't think the average public,
+Well, this is again. I have an article here which I always mail to everyone. It's called "Quantum Tunneling Towards an Exploding Universe." Quantum tunneling towards an exploding universe. It's from the journal Theoretical, from the journal Nature Theoretical Physics, April 24th, 1986. April 24th, 1986. The journal Nature, the most respected journal then in the area of science.
+
+[01:44:48] Art Bell:  
+Absolutely.
+
+[01:44:48] Paul W. Dixon:  
+The title then is quantum tunneling towards an exploding universe. So this is part of the everyday knowledge of people in physics. But the people in physics then are, I think, prone into the human qualities of denial. They sort of deny what may be happening, what could happen, and they want to just plunge ahead and look at their research. It's to them, as I talked with them out in front of Fermilab, it's a kind of holy quest. They're looking for these kinds of truths in nature, and so they're willing to take the risk. But they may be willing to take the risk, but I don't think the average public,
 
 [01:45:29] Art Bell:  
 I don't either,
