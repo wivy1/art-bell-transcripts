@@ -1025,7 +1025,13 @@ A manned Mars mission.
 You said that.
 
 [01:10:32] Richard C. Hoagland:  
-Yes, there is a mainstream website tonight that has put up the identical data, claiming there are rumors rife in Washington of this, and they are coming. I've now identified they're coming from sources other than our own. So there is separate confirmation. It's called `marsnews.com`, I believe, and it's not Enterprise friendly. In fact, at the bottom of their page, they basically cite that Enterprise. You have to watch out because there's fringe science involved. No. So they're not taking their cue from us.
+Yes, there is a mainstream website tonight that has put up the identical data, claiming there are rumors rife in Washington of this, and they are coming. I've now identified they're coming from sources other than our own. So there is separate confirmation. It's called `marsnews.com`, I believe, and it's not Enterprise friendly. In fact, at the bottom of their page, they basically cite that Enterprise. You have to watch out because there's fringe science involved.
+
+[01:11:04] Art Bell:  
+No.
+
+[01:11:05] Richard C. Hoagland:  
+So they're not taking their cue from us.
 
 [01:11:07] Art Bell:  
 Right, obviously.
@@ -1592,7 +1598,13 @@ Correct,
 From a satellite, and then we'd have exactly what you wanted, or pretty close. Even though those items look horizontal as well, we would be able to make some judgments. I agree with you. It'd be great.
 
 [01:47:03] Caller 4 (Joe):  
-One more real quick thing, if I can. Sure. Richard mentioned something about the city off of Cuba, and tied that in with the face and everything else.
+One more real quick thing, Art, if I can.
+
+[01:47:05] Art Bell:  
+Sure.
+
+[01:47:05] Caller 4 (Joe):  
+Richard mentioned something about the city off of Cuba, and tied that in with the face and everything else.
 
 [01:47:11] Art Bell:  
 Sure.
@@ -1670,7 +1682,19 @@ Interesting tidbit I picked up on mad cow disease.
 Oh.
 
 [01:49:04] Caller 5 (Andy):  
-From a Little League mom at one of my son's Little League games. Yes. She happens to work at a nearby medical facility. Right. And told me, much to my dismay, that in the last two to three years, they had treated two cases of mad cow disease.
+From a Little League mom at one of my son's Little League games.
+
+[01:49:08] Art Bell:  
+Yes.
+
+[01:49:08] Caller 5 (Andy):  
+She happens to work at a nearby medical facility.
+
+[01:49:11] Art Bell:  
+Right.
+
+[01:49:12] Caller 5 (Andy):  
+And told me, much to my dismay, that in the last two to three years, they had treated two cases of mad cow disease.
 
 [01:49:20] Art Bell:  
 You know, listen. I'm hearing this from all over.
@@ -2216,10 +2240,10 @@ I wonder why they didn't give us the full 3D.
 Now let me tell you why. Now, if you were to take that image and do what Richard does by taking that little part and reverting it and say piecing it together, well, you're not going to get exactly the image that's on the high resolution, but you're going to see more of an actual image of something that will look like, whether how Richard puts it, a humanoid or a feline animal, depending on how you look at it. You can flip the image around. I mean, in fact, if you turn the image all the way around upside down, it looks like something else. So it's kind of a trick with the lighting and.
 
 [02:15:48] Art Bell:  
-Well, all they've given us in this 3D view is sort of a slice of the left. That's right, but they don't want you to.
+Well, all they've given us in this 3D view is sort of a slice of the left-hand part of the face.
 
-[02:15:53] Caller 11:  
-If you look at the two images, the image is a little different. The resolution's a little different.
+[02:15:52] Caller 11:  
+That's right, but they don't want you to. If you look at the two images, the image is a little different. The resolution's a little different.
 
 [02:15:59] Art Bell:  
 Well, no, the resolution's a lot different in the 3D view, and it's a lot less according to Richard.

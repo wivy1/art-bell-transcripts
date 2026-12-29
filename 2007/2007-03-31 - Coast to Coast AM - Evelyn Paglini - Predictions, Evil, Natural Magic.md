@@ -1032,7 +1032,7 @@ And there's nothing unnatural or ungodly about using these forces, is there?
 No. They were created by God.
 
 [01:36:36] Art Bell:  
-Well, of course, I guess anything can be used for good or bad. Yeah, they can be used for, I guess, good or bad. So
+Well, of course, I guess anything can be used for good or bad. Yeah, they can be used for, I guess, good or bad. So it's a matter of-
 
 [01:36:42] Evelyn Paglini:  
 Right, they have a double-edged sword. Naturally, there is always a positive and a negative. And can I take a moment? I want to congratulate you, Mr. Bell, on the Lifetime Achievement Award you received.

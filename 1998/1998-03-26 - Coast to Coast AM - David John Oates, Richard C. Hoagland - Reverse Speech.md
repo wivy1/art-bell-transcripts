@@ -515,7 +515,13 @@ Well, I was ready. I was going to play it in succession. Okay, here we go. This 
 Yes, I can see.
 
 [00:25:05] Caller 1 (Ken):  
-Okay, here we go. Here we go. Okay, well, what we're thinking of as aliens are they're extra-dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim Okay, now if you play it backwards, it is so clear and you can't miss it. There were four reversals in there. Okay, and I'll play only one of them. I'll play one of them. Here in reverse, he says, "I hear me milk it, and now I add it." Here we go. Huh? Okay, here we go. Did you hear that?
+Okay, here we go. Here we go.
+
+[00:25:09] Unknown Speaker 1 (recording):  
+Okay, well, what we're thinking of as aliens are, they're extra-dimensional beings that an earlier precursor of the space program made contact with. They are not what they claimed to be.
+
+[00:25:31] Caller 1 (Ken):  
+Okay, now if you play it backwards, it is so clear and you can't miss it. There were four reversals in there. Okay, and I'll play only one of them. I'll play one of them. Here in reverse, he says, "I hear me milk it, and now I add it." Here we go. Huh? Okay, here we go. Did you hear that?
 
 [00:25:59] Art Bell:  
 I sort of heard it, but it wasn't clear to me.

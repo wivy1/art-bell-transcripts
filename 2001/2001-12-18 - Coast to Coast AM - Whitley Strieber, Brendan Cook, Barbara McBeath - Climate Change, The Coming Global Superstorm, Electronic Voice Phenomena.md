@@ -2436,7 +2436,13 @@ Really?
 Yeah, it was just an enormous price.
 
 [02:39:54] Art Bell:  
-Good, good thinking, anyway, sir. You would have to have it couldn't be allowed. You'd have to have headphones on, or it would foul, but it would get into a loop. But what he's saying would work, and I suppose that might be the next step if somebody could help you out electronically. Listen, you two, we're at the end of a program. Boy, it just goes whoosh like that. Flew. Is there a way for people to contact you?
+Good, good thinking, anyway, sir. You would have to have- It couldn't be out loud. You'd have to have headphones on, or it would foul, but it would get into a loop. But what he's saying would work, and I suppose that might be the next step if somebody could help you out electronically. Listen, you two, we're at the end of a program. Boy, it just goes whoosh like that.
+
+[02:40:17] Barbara McBeath:  
+It just flew.
+
+[02:40:18] Art Bell:  
+Is there a way for people to contact you?
 
 [02:40:20] Brendan Cook:  
 Yeah, anyone who wants to contact us can write to `gis@ghostpix.com`, or they can go to the website at `ghostpix.com` and contact any one of the members individually.

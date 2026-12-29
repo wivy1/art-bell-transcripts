@@ -2204,7 +2204,13 @@ Yes, sir.
 Okay.
 
 [02:06:43] Caller 22 (Marco):  
-I always listen to your show, Art, and it's a very great show. Two questions or two comments. One about the haze. It is imminent, and what I've heard is that they're burning land to make way for farmland, in Mexico.
+I always listen to your show, Art, and it's a very great show. Two questions or two comments. One about the haze. It is imminent, and what I've heard is that they're burning land to make way for farmland.
+
+[02:07:00] Art Bell:  
+In-
+
+[02:07:01] Caller 22 (Marco):  
+In Mexico.
 
 [02:07:02] Art Bell:  
 In Mexico?

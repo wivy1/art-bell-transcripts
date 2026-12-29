@@ -332,13 +332,31 @@ Thanks.
 Take care. West of the Rockies, you're on the air. Good morning. Good morning.
 
 [00:23:30] Caller 5:  
-Hello.
+Morning. Hello.
 
 [00:23:30] Art Bell:  
-Hello. Hello. Hello.
+Hello.
+
+[00:23:32] Caller 5:  
+Hello.
+
+[00:23:33] Art Bell:  
+Hello.
 
 [00:23:36] Caller 5:  
-Is this Art? I'm the only one here. Oh, sorry. I didn't recognize your voice. Ah. I appreciate you taking my call, and again, congratulations on your fourth place standings. That's
+Is this Art?
+
+[00:23:38] Art Bell:  
+I'm the only one here.
+
+[00:23:39] Caller 5:  
+Oh, sorry. I didn't recognize your voice.
+
+[00:23:42] Art Bell:  
+Ah.
+
+[00:23:44] Caller 5:  
+I appreciate you taking my call, and again, congratulations on your fourth place standings. That's
 
 [00:23:50] Art Bell:  
 Oh, that's right. Yes, isn't that cool? We are the fourth largest talk show for any time of day or night in the nation, and that's up on my website now. You can take a look at that too.
@@ -362,7 +380,19 @@ Well.
 What have you sent me?
 
 [00:24:46] Caller 5:  
-I was I went to a website called Black Vault and blackvault dot com. Blackvault dot com. Yes, and it's quite a quite an interesting UFO site. And one of the things that the gentleman there mentioned was that they had actually just set a VCR up outside. Yes. And just simply let it run.
+I was I went to a website called Black Vault and blackvault dot com.
+
+[00:24:53] Art Bell:  
+Blackvault dot com?
+
+[00:24:54] Caller 5:  
+Yes. Yes, and it's quite a quite an interesting UFO site. And one of the things that the gentleman there mentioned was that they had actually just set a VCR up outside.
+
+[00:25:07] Art Bell:  
+Yes.
+
+[00:25:08] Caller 5:  
+And just simply let it run.
 
 [00:25:09] Art Bell:  
 Yeah. No. Now there is a good idea with a camera, obviously.
@@ -788,7 +818,13 @@ Yes. Well, I only mentioned that because at the time, you know, that's where the
 Right, not India, yes.
 
 [00:46:17] Keith Rowland:  
-And so what I had done is I had taken basically the layout of another FBI press release and just kind of copied the layout of their press release, so it looked very much like theirs. Sure. And I took their logo off their website, and I doctored it up a little bit, kind of blurred it up and kind of obscured it a little bit, so it wasn't an exact copy, but it looked like an official-looking seal, kind of a generic-looking seal.
+And so what I had done is I had taken basically the layout of another FBI press release and just kind of copied the layout of their press release, so it looked very much like theirs.
+
+[00:46:27] Art Bell:  
+Sure.
+
+[00:46:28] Keith Rowland:  
+And I took their logo off their website, and I doctored it up a little bit, kind of blurred it up and kind of obscured it a little bit, so it wasn't an exact copy, but it looked like an official-looking seal, kind of a generic-looking seal.
 
 [00:46:41] Art Bell:  
 Yes.
@@ -875,7 +911,19 @@ Yes, I was very impressed with it. I've looked at it at the local stores down he
 Yeah. I mean, before, of course, I advertised anything, they sent it to me, so I've got WebTV here, and gosh, it's using a 33.6 modem. It connects incredibly quickly. It allows me RealAudio, so you can listen to archive shows, that kind of thing, and it's really all there. Now, obviously, you do get more with a computer, with storage, but WebTV is extremely impressive.
 
 [00:53:40] Keith Rowland:  
-Mm-hmm. And you know, even as a secondary access to the net, it would still be worthwhile to have it, even if you had a computer. That's right. It does work. It does work very well. The pictures come up nice. The all the links get highlighted in a square box. You sequence down. You know exactly where you're going. Yeah. You click a button. When you click on the images, it automatically centers them up on the screen. I think they've done a real nice job with it.
+Mm-hmm. And you know, even as a secondary access to the net, it would still be worthwhile to have it, even if you had a computer.
+
+[00:53:46] Art Bell:  
+That's right.
+
+[00:53:46] Keith Rowland:  
+It does work. It does work very well. The pictures come up nice. The all the links get highlighted in a square box. You sequence down. You know exactly where you're going.
+
+[00:53:55] Art Bell:  
+Yeah.
+
+[00:53:55] Keith Rowland:  
+You click a button. When you click on the images, it automatically centers them up on the screen. I think they've done a real nice job with it.
 
 [00:54:02] Art Bell:  
 So do I. I'm very impressed. And for somebody who's not into computers, and that takes a little while. There's a real love hate relationship between computers and human beings. At least for me, WebTV is so simple.
@@ -1028,7 +1076,19 @@ That's about right. There are plenty of other places on the internet that you ca
 Put simply, we're trying to make it a reflection of what we do on the program, pretty much.
 
 [01:10:44] Keith Rowland:  
-Sure. Now a lot of people will say, "Well, Art lets anything go on the air, and then why don't you let anything go?" And I tell them that's correct. Nobody's going to get on the radio and just start personally cutting down somebody, or start throwing around swear words, or going ad nauseam. That's right. Topic. That's right. There is some filtering that goes on, and so it's just you know it's just simply mind your manners, and you're welcome.
+Sure. Now a lot of people will say, "Well, Art lets anything go on the air, and then why don't you let anything go?" And I tell them that's correct. Nobody's going to get on the radio and just start personally cutting down somebody, or start throwing around swear words, or going ad nauseam
+
+[01:10:58] Art Bell:  
+That's right.
+
+[01:10:58] Keith Rowland:  
+on some topic.
+
+[01:10:59] Art Bell:  
+That's right.
+
+[01:10:59] Keith Rowland:  
+There is some filtering that goes on, and so it's just you know it's just simply mind your manners, and you're welcome.
 
 [01:11:05] Art Bell:  
 Yeah, that's it. Good. Wildcard line, you're on the air with Keith Rowland. Where are you calling from, please?
@@ -1553,10 +1613,16 @@ Oh, that is a good question, and I'm not sure of the answer. Do you know, Keith?
 I have a lot of blind people that are using text-based web browsers. One in particular is called Lynx, and they appreciate the fact that my web page is well compatible with that, so they'll have their normal text to speech processor on their computer, and they can go to the website and browse through there and read all the material, and it's very compatible for them. So it can be done if the web page is done right, and I choose to make sure that it is done right to handle that.
 
 [01:33:18] Art Bell:  
-Good. West of the Rockies, you're on the air with Keith Rowland. Hi. No, you're not. East of the Rockies, you're on the air with Keith Rowland. Good morning. Oh, Keith is still on.
+Good. West of the Rockies, you're on the air with Keith Rowland. Hi. No, you're not. East of the Rockies, you're on the air with Keith Rowland. Good morning.
 
-[01:33:29] Caller 26:  
-Ah, yes, he is. I'm all right. I just wanted an update on Bob Dylan.
+[01:33:26] Caller 26:  
+Oh, Keith is still on.
+
+[01:33:29] Art Bell:  
+Ah, yes, he is.
+
+[01:33:30] Caller 26:  
+I'm... All right. I just wanted an update on Bob Dylan.
 
 [01:33:34] Art Bell:  
 All right. Well, you'll have to call after Keith is off. The update is he's, as far as I know, he's still alive. It is a fungal infection, not a virus. But as far as I know, he is still alive. First-time caller line. You're on the air with Keith Rowland. Hi.
@@ -1577,7 +1643,19 @@ Well, you got me, and you've got Keith.
 Well, I just need you.
 
 [01:33:58] Art Bell:  
-Well, then you'll have to call. I'm afraid after Keith is off, which will be about 10 minutes. West of the Rockies. You're on the air with Keith Rowland. And another eight weeks. Yeah, that's right. West of the Rockies. You're on the air with Keith Rowland. Hi. Ah, good evening. How you doing? Fine.
+Well, then you'll have to call. I'm afraid after Keith is off, which will be about 10 minutes. West of the Rockies. You're on the air with Keith Rowland.
+
+[01:34:05] Keith Rowland:  
+And another eight weeks.
+
+[01:34:06] Art Bell:  
+Yeah, that's right. West of the Rockies. You're on the air with Keith Rowland. Hi.
+
+[01:34:10] Caller 28:  
+Ah, good evening. How you doing?
+
+[01:34:12] Art Bell:  
+Fine.
 
 [01:34:13] Caller 28:  
 Ah, had an answer first of all for the guest that called regarding getting a hold of a password, although she doesn't have an email account.
@@ -1853,10 +1931,22 @@ So I should not call then, and besides, and you know, and kind of hassle them a 
 No, don't hassle them, don't bug them. There is something in the works, and we'll have some sort of announcement, I'm sure. I would guess, I would hope, maybe next week. I would guess, I would hope. I'm couching that. I don't know. Maybe next week.
 
 [01:48:58] Caller 33 (Uncle Leo):  
-Well, that's great. That's really soon. Okay. Okay. And then the next thing, question I have for you. I know you say you'll interview anybody. Sure. Not anybody, you know.
+Well, that's great. That's really soon. Okay. Okay. And then the next thing, question I have for you. I know you say you'll interview anybody.
+
+[01:49:05] Art Bell:  
+Sure.
+
+[01:49:05] Caller 33 (Uncle Leo):  
+Well, not anybody, you know.
 
 [01:49:07] Art Bell:  
-Well, I mean, pretty much anybody who's really interesting. I will. Yes.
+Well, I mean,
+
+[01:49:07] Caller 33 (Uncle Leo):  
+Yes.
+
+[01:49:07] Art Bell:  
+pretty much anybody who's really interesting. I will. Yes.
 
 [01:49:10] Caller 33 (Uncle Leo):  
 Well, have you ever heard of a doctor Leonard Peikoff?
@@ -2246,10 +2336,46 @@ All right. Well, we'll see if anybody else heard it. 1 in 15. Those are, dependi
 Yes. Good morning, Art.
 
 [02:07:21] Art Bell:  
-Good morning. How are you?
+Good morning.
 
 [02:07:21] Caller 42 (Brian):  
-I am well. This is Brian calling from the Space Center. Ah, yes, sir. Space City. Excuse me. I've got a couple topics I'd like to discuss. One, dealing with national security. All right, let's change gears here. What were to happen? You know, you've heard a lot of talk about the Russians redirecting their missiles away from targets in Western Europe and the United States. That's correct. What would stop them from simply having pundits from the Iranian forces simply load them up into a suitcase, transfer them overseas to say Mexico or Cuba, and basically have them come up through our borders. Nothing. Have them basically disguise themselves. You know, have them speak very fluent Spanish, and come up with you know.
+How are you?
+
+[02:07:22] Art Bell:  
+I am well.
+
+[02:07:23] Caller 42 (Brian):  
+This is Brian calling from the Space Center.
+
+[02:07:26] Art Bell:  
+Ah, yes, sir.
+
+[02:07:27] Caller 42 (Brian):  
+Space City. Excuse me. I've got a couple topics I'd like to discuss.
+
+[02:07:33] Art Bell:  
+Okay.
+
+[02:07:33] Caller 42 (Brian):  
+One, dealing with national security.
+
+[02:07:36] Art Bell:  
+All right.
+
+[02:07:37] Caller 42 (Brian):  
+Let's change gears here. What were to happen? You know, you've heard a lot of talk about the Russians redirecting their missiles away from targets in Western Europe and the United States.
+
+[02:07:54] Art Bell:  
+That's correct.
+
+[02:07:56] Caller 42 (Brian):  
+What would stop them from simply having pundits from the Iranian forces simply load them up into a suitcase, transfer them overseas to say Mexico or Cuba, and basically have them come up through our borders?
+
+[02:08:18] Art Bell:  
+Nothing.
+
+[02:08:18] Caller 42 (Brian):  
+Have them basically disguise themselves. You know, have them speak very fluent Spanish, and come up with you know.
 
 [02:08:30] Art Bell:  
 The answer is nothing. Nothing would stop it.
@@ -2504,7 +2630,13 @@ He's listening, let's make it simple. What would you have asked?
 I would have asked. You know, considering I wonder first of all how many blind people are actually using the web. I don't know if she's. I know she uses it, but I think she goes through her husband. I don't think she actually does.
 
 [02:25:14] Art Bell:  
-Well, you heard Keith. All right. Well, you. Oh, thank you. You heard Keith mention the name of a program, and it doesn't come immediately to mind. That does vocal enunciations of text, and we have specifically Keith has specifically. Made our website so it is friendly to those programs, and that's about all I know to tell you. But that indeed you can read the text or have it read to you by one of these programs. Wildcard line, you're on the air. Hi.
+Well, you heard Keith.
+
+[02:25:14] Caller 47:  
+Visual part.
+
+[02:25:15] Art Bell:  
+All right. Well, you. Oh, thank you. You heard Keith mention the name of a program, and it doesn't come immediately to mind. That does vocal enunciations of text, and we have specifically Keith has specifically. Made our website so it is friendly to those programs, and that's about all I know to tell you. But that indeed you can read the text or have it read to you by one of these programs. Wildcard line, you're on the air. Hi.
 
 [02:25:47] Caller 48 (Clark):  
 Yes, hi, Art.
@@ -2573,7 +2705,13 @@ And real really enjoying everything. Also, I'm a ham. Ah. Insects. No, no, no, n
 Okay.
 
 [02:27:15] Caller 49 (Rich):  
-And also, real good friends of astronaut Steve Smith. Really. Here in San Jose, yeah, he was the last one to work on the Hubble there.
+And also, real good friends of astronaut Steve Smith.
+
+[02:27:20] Art Bell:  
+Really?
+
+[02:27:20] Caller 49 (Rich):  
+Here in San Jose, yeah, he was the last one to work on the Hubble there.
 
 [02:27:25] Art Bell:  
 Ah, connect me to him if you can. I would love to interview him.
@@ -3524,7 +3662,13 @@ All right. Well, if you have sent it or you send anybody who's sending email in 
 Yeah, Art. When you change over from America Online, will that affect your website in any way, as far as?
 
 [03:14:09] Art Bell:  
-No. No. Absolutely not. Oh yeah. They're completely separate.
+No. No. Absolutely not.
+
+[03:14:11] Caller 73 (Jerry):  
+Oh yeah.
+
+[03:14:12] Art Bell:  
+They're completely separate.
 
 [03:14:14] Caller 73 (Jerry):  
 Okay. This is Jerry in St. Louis. Just calling to say hi, and wanted to find that out.

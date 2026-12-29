@@ -1148,7 +1148,13 @@ Let me tell you that the hippies of old with the long hair. Now you have hippies
 What do you think would happen if I took your blood pressure right now?
 
 [01:34:26] J.C.:  
-I took my blood pressure. That's right. Right. My blood pressure would probably be through the roof as it should be because I'm angry. Not enough Americans are angry to defend us against satanic onslaught of evil.
+Took my blood pressure?
+
+[01:34:29] Art Bell:  
+That's right.
+
+[01:34:29] J.C.:  
+My blood pressure would probably be through the roof as it should be because I'm angry. Not enough Americans are angry to defend us against satanic onslaught of evil.
 
 [01:34:40] Art Bell:  
 All right, Los Angeles and Patrick, you're on with J.C.

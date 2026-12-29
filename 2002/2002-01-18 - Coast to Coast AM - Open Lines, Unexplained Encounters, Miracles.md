@@ -400,7 +400,13 @@ I mean the big ones, but not necessarily the biggest ones. Not necessarily the g
 Okay. The only apparent problem, though, is you know we had an astronomer on the other night. What he did say is that the one that's coming at directly at Earth, the one that's going to hit, is probably the one we are least likely to see.
 
 [00:44:02] Caller 7 (Lloyd):  
-Yeah. That one is going to be unfortunate. It's going to be very unfortunate. Yes. And I wonder. My thought is can we do anything about it? Can we do anything by working, by looking, and by reaching up there?
+Yeah. That one is going to be unfortunate. It's going to be very unfortunate.
+
+[00:44:10] Art Bell:  
+Yes.
+
+[00:44:10] Caller 7 (Lloyd):  
+And I wonder. My thought is can we do anything about it? Can we do anything by working, by looking, and by reaching up there? And my thought is yes.
 
 [00:44:21] Art Bell:  
 You know, here's what I think. I mean, they are the ones that you've got to worry about because they are the ones that are going to hit you. Yes. Now catalog cataloging orbits-that's a good idea, but they only have a certain percentage of those done. It seems to me a satellite out at a point where it would see something coming directly at Earth would be a really, really good idea. What do you think?
@@ -691,7 +697,7 @@ A finite object can just evaporate.
 Yes, it can. And you know, it's happened all over the world, and it's reported in various ways. And people just it just sort of gets it. Eventually, you know, it falls through the cracks. I mean, somebody can just disappear, and they do. They vanish, and you're. It's a perfect case you're telling us about.
 
 [01:01:12] Caller 12 (Paul):  
-Yeah, and the car went to a tow yard, and no one ever claimed it, and he never went home, to wherever he came from. And I did have I did get the address.
+Yeah, and the car went to a tow yard, and no one ever claimed it, and he never went home, to wherever he came from. And I did have I did get the address by running the registration.
 
 [01:01:22] Art Bell:  
 Was it a broken down wreck or was it a fairly new car?
@@ -1660,7 +1666,7 @@ Technique for human error rate prediction, and it was developed by Alan Swain at
 I've never heard the term THERP,
 
 [01:56:27] Caller 29 (Jerry):  
-And it says right here, its enduring contributions have been to analysis and design of human-machine interactions, and it's supposed to be useful in the robustness of a design, and so I typed in a `google.com` just in the last couple months. I've been listening to your show more since September 11th, and feel kind of I guess the word convergence, just the topics you cover and the possibilities. Well, if you type Therp Beam in on `google.com`, the fourth link you'll come information that a PhD could probably interpret? It's related to nuclear astrophysics. Now,
+And it says right here, its enduring contributions have been to analysis and design of human-machine interactions, and it's supposed to be useful in the robustness of a design, and so I typed in a `google.com` just in the last couple months. I've been listening to your show more since September 11th, and feel kind of I guess the word convergence, just the topics you cover and the possibilities. Well, if you type Therp Beam in on `google.com`, the fourth link you'll come to is, it's information that a PhD could probably interpret. It's related to nuclear astrophysics. Now,
 
 [01:57:08] Art Bell:  
 All right. All I can do is offer you the opportunity to have some people call in or send me email on about the Therp beam, and I'll get it on.
@@ -3001,7 +3007,13 @@ This Art.
 Yes. Turn your radio off.
 
 [02:56:00] Caller 49 (Eileen):  
-I am. I am. I'm turning off right now, Art. Okay. I'm Eileen. I'm calling from New York.
+I am. I am. I'm turning off right now, Art.
+
+[02:56:02] Art Bell:  
+Okay.
+
+[02:56:03] Caller 49 (Eileen):  
+I'm Eileen. I'm calling from New York.
 
 [02:56:05] Art Bell:  
 Yes.
@@ -3010,10 +3022,10 @@ Yes.
 And I'm a cat rescue person.
 
 [02:56:07] Art Bell:  
-Ah,
+Ah, bless you.
 
 [02:56:08] Caller 49 (Eileen):  
-Bless. I have no stories, really, but right now I have. It's been doing five litter boxes. I napped. I wake up to hear you. I think you're just wonderful.
+I have no res- I have no stories, really, but right now I have. It's been doing five litter boxes. I napped. I wake up to hear you. I think you're just wonderful.
 
 [02:56:17] Art Bell:  
 You have five litter boxes.

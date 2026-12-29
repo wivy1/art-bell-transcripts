@@ -518,7 +518,13 @@ Oh yes, I did. I am, you know, one of the older generation, so I remember my fat
 Oh, Roswell.
 
 [00:48:43] Roger Leir:  
-Yes, and then he went on, on a long dissertation, telling her that you see, honey, I told you we're not the only living creatures in the vastness of this universe. And he was a bit irate when, after a day or so, he read the headline that said it wasn't a saucer; it was a balloon. That he was one of these old-fashioned people that thought, you know, if whatever you did, if you were professional and you would be an expert in whatever you do, you know, if you were, if it was radio, then you better know everything about radio.
+Yes, and then he went on, on a long dissertation, telling her that you see, honey, I told you we're not the only living creatures in the vastness of this universe. And he was a bit irate when, after a day or so, he read the headline that said it wasn't a saucer; it was a balloon.
+
+[00:49:01] Art Bell:  
+Uh-huh.
+
+[00:49:02] Roger Leir:  
+He was one of these old-fashioned people, Art, that thought, you know, if whatever you did, if you were professional and you would be an expert in whatever you do, you know, if you were, if it was radio, then you better know everything about radio.
 
 [00:49:16] Art Bell:  
 Sure.

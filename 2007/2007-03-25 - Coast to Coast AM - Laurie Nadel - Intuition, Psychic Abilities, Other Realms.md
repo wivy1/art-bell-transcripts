@@ -1129,7 +1129,19 @@ Well, I wasn't sick, but my little girl came down with leukemia, and she died wi
 Right, but I mean, did it relate in some way to this woman?
 
 [02:26:03] Caller 20 (Jan):  
-Yes, it did. My husband ran off with this woman right after my daughter. Well, when my daughter was in the hospital and everything, they were having this mad affair, and she used my daughter, and all right, I think she did. I'm sure she did, and they're still together, believe it or not. But anyway, I just knew all of this, and I had that dream, and I woke up, and I said, "You cheated on me." And this one night, he came home, and I knew, I knew, and there was nothing out of the ordinary that he did except for his footfalls were different. And I said, "Where did you go?" "Nowhere, you know." And I just knew. I just went on to bed, but I knew right then and there. So I did, and it's just, and that dream was so vivid and real that I nobody could tell me anything different.
+Yes, it did. My husband ran off with this woman right after my daughter. Well, when my daughter was in the hospital and everything, they were having this mad affair.
+
+[02:26:12] Laurie Nadel:  
+Oh my.
+
+[02:26:13] Caller 20 (Jan):  
+And she used my daughter, and all right, I think she did. I'm sure she did, and they're still together, believe it or not. But anyway-
+
+[02:26:25] Art Bell:  
+Okay.
+
+[02:26:25] Caller 20 (Jan):  
+I just knew all of this, and I had that dream, and I woke up, and I said, "You cheated on me." And this one night, he came home, and I knew, I knew, and there was nothing out of the ordinary that he did except for his footfalls were different. And I said, "Where did you go?" "Nowhere, you know." And I just knew. I just went on to bed, but I knew right then and there. So I did, and it's just, and that dream was so vivid and real that I nobody could tell me anything different.
 
 [02:26:57] Art Bell:  
 No,

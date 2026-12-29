@@ -1409,7 +1409,13 @@ Have talked to one other individual who researches this type of thing, but I rea
 Of course not.
 
 [02:02:31] Caller 7:  
-And the specific reason I'm calling this morning is, there was an individual military at that time, I believe, individual, in cover letters to that document, that is still alive today. And I think has an obligation to come forward with what he knows. I won't name them specifically, but I'll give a clue, and the clue is that individual turned down a very high-level military nomination or post. Get nominated by the president or named by the president, take a post, and he very abruptly, and many say without reason stepped down from that post and did not take the post.
+And the specific reason I'm calling this morning is, there was an individual military at that time, I believe, individual, in cover letters to that document, that is still alive today. And I think has an obligation to come forward with what he knows. I won't name them specifically, but I'll give a clue, and the clue is that individual turned down a very high-level military nomination or post. He'd been nominated by the president or named by the president,
+
+[02:03:12] Art Bell:  
+Mm-hmm.
+
+[02:03:12] Caller 7:  
+Take a post, and he very abruptly, and many say without reason stepped down from that post and did not take the post.
 
 [02:03:24] Art Bell:  
 Well, that's a hell of a story you've just told.

@@ -587,7 +587,7 @@ Oh yeah.
 Yeah, that's the idea. All right, sir.
 
 [00:29:53] Caller 4 (Seamus):  
-Keep up the good work.
+Keep up the good work, Art.
 
 [00:29:54] Art Bell:  
 Thank you very much. Sure. That's why when they had a scientist on, it stopped me cold. He said, "Almost theological." Well, almost theological indeed. If there's anything, if there is some relic, if it was spotted by the probe that we just landed, fair to call it a probe, right? If they verify that there were large amounts of water on Mars, rivers of water, then they're well on their way. I mean, where there's air and where there is water, there is probably life. So it becomes almost immediately theological, or nearly so. First-time caller line, you're on the air. Hi.
@@ -1343,10 +1343,16 @@ Know, you know what's really sad. I know people like that.
 Yeah, I'm actually related to a few of them.
 
 [00:54:08] Art Bell:  
-Really do. I mean, no matter what. I mean, God, how could they? Yeah,
+Really do. I mean, no matter what. I mean, God, how could they?
 
 [00:54:12] Leland Gregory:  
-It's like spell a c d c. Like,
+Yeah, no, it's like spell A C D C.
+
+[00:54:14] Art Bell:  
+C D C.
+
+[00:54:15] Leland Gregory:  
+Like,
 
 [00:54:16] Leland Gregory:  
 No, you know, it's not like it's a word.

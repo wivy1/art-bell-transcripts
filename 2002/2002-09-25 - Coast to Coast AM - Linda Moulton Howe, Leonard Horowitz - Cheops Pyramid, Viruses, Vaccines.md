@@ -92,7 +92,13 @@ All right, let's back up a little bit to West Nile virus itself. What is what th
 Well, it's technically it's called an arbovirus. It's a tree-like virus. It looks kind of like a tree. It has little branches. It's related to St. Louis encephalitis, Japanese encephalitis, and the earliest one in record is 1937 in the discovered in the West Nile region of northwest Uganda, and then shipped to Rockefeller University very quickly around 1938. There in those labs, it was used. It was sent from there to the Yale University Culture, Viral Culture Service at Yale. This is also related and funded largely by Rockefeller monies, and that from there apparently there's a fair amount of evidence that suggests it was sent to Plum Island Labs for experimentation there and that there was
 
 [00:15:10] Art Bell:  
-For use, for what reason? In other words, experimentation for biological warfare. Well, was it that or would they say if I were to interview the right person? Oh no, not biological warfare. This was something that we knew existed on Earth and we had to find a way or were trying to find a way to find it.
+For, for use, for use, for what reason? In other words, experimentation -
+
+[00:15:13] Leonard Horowitz:  
+For biological warfare.
+
+[00:15:15] Art Bell:  
+Well, was it that or would they say if I were to interview the right person? Oh no, not biological warfare. This was something that we knew existed on Earth and we had to find a way or were trying to find a way to find it.
 
 [00:15:27] Leonard Horowitz:  
 Well, again, that's always what can be claimed. For example, when Nixon took over the Fort Detrick facilities in 1972 and said that we're turning swords into plowshares by making this the new home of the National Cancer Institute and we're no longer going to have this act as biological weapons research and development here. Essentially, what he did was a cover, sending all of biological weapons research and development under the guise of cancer research. And again, the every time you read a statement in the press, and you frequently see it that we're only doing this for defense. Well, in order to have a vaccine or defense, and I don't trust vaccines in the least to deliver defense. But I mean, there's many alternatives that we could talk about in terms of boosting immunity against infectious diseases. But the sacred cow of public health and government is vaccines because these are the vaccine industrials that are largely behind the scam. It's a profit-making entity, and so what they're telling us is that where we have to prevention. We have to do defensive research. But in order to do defensive research, you have to have the biological weapon first.

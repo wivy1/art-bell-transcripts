@@ -129,7 +129,13 @@ Well, if that were the reason, though, to go to war, you know, to put no, if tha
 Oh, I understand. My father was in Cambodia. You know, for years and years they said they weren't there, but my father served, and he was drafted and he went over, and he served in Cambodia. You know, another thing is.
 
 [00:18:32] Art Bell:  
-But the fact of the matter is, we are now in Iraq. So again, instead of even getting in arguments about it all, question is, what should we do now? I mean, right now, yeah, yeah, that's right. We're just sort of moving targets for the terrorists. The way it is right now, we've got to change the dynamic going on over there.
+But the fact of the matter is, we are now in Iraq. So again, instead of even getting in arguments about it all, question is, what should we do now? I mean, right now-
+
+[00:18:41] Caller 2 (Chris):  
+What should we do now?
+
+[00:18:42] Art Bell:  
+Yeah, yeah, that's right. We're just sort of moving targets for the terrorists. The way it is right now, we've got to change the dynamic going on over there.
 
 [00:18:51] Caller 2 (Chris):  
 Well, we've been moving targets for the targets for years. That was stated back when Carter's administration was in office, dealing with the hijackings and things like that. The fact of the matter is, nor Carter, even Reagan, or Bush Senior, have ever really done anything. They never quelled. They never quelled it when it first started. September 11th is a great tragedy.
@@ -790,7 +796,7 @@ That's right.
 So what I'm curious about though is, have you ever been on the other side of the fence planting the bugs?
 
 [01:02:15] Roger Tolces:  
-Yeah, it's unlawful to do that in America. In other words, they passed the 1968 Omnibus Act, and there's a $10,000 or 10 years fine for wiretapping. And matter of fact, we got a private eye out here who's who looks like he's in a pretty big stew. Without it, I know whether you looked at the papers the past week or so, but there was a private eye out here, and it looks like he's going to be accused of wiretapping some of the people in Hollywood that are the movers and shakers.
+Yeah, it's unlawful to do that in America. In other words, they passed the 1968 Omnibus Act, and there's a $10,000 or 10 years fine for wiretapping. And matter of fact, we got a private eye out here who looks like he's in a pretty big stew with that. I don't know whether you looked at the papers the past week or so, but there was a private eye out here, and it looks like he's going to be accused of wiretapping some of the people in Hollywood that are the movers and shakers.
 
 [01:02:41] Art Bell:  
 That's interesting.
@@ -1222,10 +1228,16 @@ Sure.
 And the Department of Defense, I've got a copy. The letter wrote back, "Oh, we don't do that."
 
 [01:35:43] Art Bell:  
-They said, "We don't do that." We don't do that. We don't do that. Right.
+They said, "We don't do that."
+
+[01:35:43] Roger Tolces:  
+We don't do that.
+
+[01:35:44] Art Bell:  
+We don't do that.
 
 [01:35:45] Roger Tolces:  
-So the interesting part is that law was repealed. 1520 was repealed, and we said, "Wow, we really did something here." Then, in the 1997 military appropriations bill, a new one was passed. Then they put through 1520A, which says that they can't do it to any civilian population without getting their permission, with the exception of any law enforcement purpose.
+Right. So the interesting part is that law was repealed. 1520 was repealed, and we said, "Wow, we really did something here." Then, in the 1997 military appropriations bill, a new one was passed. Then they put through 1520A, which says that they can't do it to any civilian population without getting their permission, with the exception of any law enforcement purpose.
 
 [01:36:10] Art Bell:  
 Oh, gee. Well, that includes about everything,
@@ -1641,7 +1653,13 @@ That's it. And nobody asked your permission. It's a, it's the law. Safe Medical 
 Boy, there's an awful lot of secrets that are told to breasts.
 
 [02:01:41] Roger Tolces:  
-Well, that's right. Breast implants. It's like the old olive in the martini. That famous bug. Do you remember that famous bug? That's on my website as well.
+Well, that's right. That's right.
+
+[02:01:43] Art Bell:  
+Breast implants. Oh my God.
+
+[02:01:45] Roger Tolces:  
+It's like the old olive in the martini. That famous bug. Do you remember that famous bug? That's on my website as well.
 
 [02:01:50] Art Bell:  
 Is it really?
@@ -1818,7 +1836,13 @@ No kidding. Well, that is how the world works, isn't it?
 Yeah.
 
 [02:13:45] Art Bell:  
-All right. Well, obviously, a lot of people are going to have questions for you, and I've got them gathered up in a row here. One never knows when one goes to the phone. But here we go. Wildcard line. You're on the air with Roger. Hello. Yes. Hello.
+All right. Well, obviously, a lot of people are going to have questions for you, and I've got them gathered up in a row here. One never knows when one goes to the phone. But here we go. Wildcard line. You're on the air with Roger. Hello.
+
+[02:14:01] Caller 9:  
+Hello.
+
+[02:14:01] Art Bell:  
+Yes. Hello.
 
 [02:14:02] Caller 9:  
 Yes, I'd like to make a comment. I think that what Roger had to say tonight was very, very important. A lot of people don't realize how important. Several months back, I went to two lectures, and one was by former LAPD investigator whose whole family was CIA, FBI-they totally had clearance. The other one was a man who was for nine years the head of the FBI offices in Los Angeles, and for seven years the head of the FBI offices in Dallas. And what Roger had to say is totally true. It is so important for us to not give up our Bill of Rights, and a lot of these laws being put in place, similar to the way they happened in Nazi Germany, the population gets behind it because they are propagandized into believing that there's a terrible threat, and you have to give up your personal freedoms in order to protect yourself, and then in moves a totalitarian regime. And what these gentlemen brought out was that it is a plan to segregate wealth and have total power in order to continue doing it.
@@ -2139,7 +2163,13 @@ Uh huh. Percentage wise, how much work is done for individuals versus corporatio
 Fifty-fifty.
 
 [02:33:26] Art Bell:  
-Really? Yeah. Really. That's very interesting. All right. Let's go back to it. First-time caller line. You're on the air with Roger Tolces. Hi.
+Oh, really?
+
+[02:33:26] Roger Tolces:  
+Yeah.
+
+[02:33:27] Art Bell:  
+Really. That's very interesting. All right. Let's go back to it. First-time caller line. You're on the air with Roger Tolces. Hi.
 
 [02:33:35] Caller 13:  
 Hi. Hello, Roger and Art. Pleasure to chat with you too.
@@ -2415,7 +2445,13 @@ Well, this would be for neighbors next door to an apartment, and it would just b
 Well, he's right. If it's beyond 18 gig, I'm not seeing it.
 
 [02:44:29] Art Bell:  
-Really? Yep. Is that, in other words, eventually will you have to go out and get a new spectrum analyzer, or?
+Really?
+
+[02:44:30] Roger Tolces:  
+Yep.
+
+[02:44:30] Art Bell:  
+Is that, in other words, eventually will you have to go out and get a new spectrum analyzer, or?
 
 [02:44:37] Roger Tolces:  
 Yeah, if I end up determining that the threat goes beyond my range, I will do that.

@@ -844,7 +844,7 @@ Peoria, Art.
 Peoria, Illinois. Yes, sir.
 
 [00:47:45] Caller 3:  
-Oh, this is lunacy. You've got to start doing some homework before you put these people on the air. This is reminiscent of the Bigfoot character a few weeks back.
+Art, this is lunacy. You've got to start doing some homework before you put these people on the air. This is reminiscent of the Bigfoot character a few weeks back.
 
 [00:47:55] Art Bell:  
 Oh, we're gonna have Bigfoot on again?
@@ -1412,14 +1412,24 @@ Yeah, there is. There certainly is a change underway, isn't there?
 Yeah, yeah. You can feel it. You can see it. There's a lot more people like me coming forward and saying that you know this is not you know what we've thought it was for this period. Look at John Mack. Even his view. You know, I've read some his material; is promising. I mean, he's understanding that this is moving towards, you know, the human development, the natural development of the human being, and that people are becoming more aware of what's happening. And yeah, there are people having really joyful, knowledgeable awareness, you know, occur as a result of their contact with these beings. There's also a lot of miracles associated with these beings and the contact with the human beings and the ships and things that go unnoticed and untalked about. So
 
 [01:17:53] Art Bell:  
-Miracles. There was a show on earlier tonight about that, about miracles and about angels that sort of thing. More and more, it's true. The public is becoming more conscious of all of this, and the media is beginning to treat it. I won't say totally objectively, but more objectively than it has in the past, and more frequently. East of the Rockies, you're on the air with Joy Gilbert. Hi. Hi. All right, where are you?
+Miracles. There was a show on earlier tonight about that, about miracles and about angels that sort of thing. More and more, it's true. The public is becoming more conscious of all of this, and the media is beginning to treat it. I won't say totally objectively, but more objectively than it has in the past, and more frequently. East of the Rockies, you're on the air with Joy Gilbert. Hi.
+
+[01:18:19] Caller 9:  
+Hi.
+
+[01:18:21] Art Bell:  
+All right, where are you?
 
 [01:18:22] Caller 9:  
 I'm in El Paso, Texas, and I'm calling from the east side of town. I'm east side. Okay. Yeah, 'cause we got the you know we got the last of the Mohicans of the Rockies running through El Paso.
 
 [01:18:35] Art Bell:  
-Yes, sir. And if you're on the west side of town, well, obviously you're in the west side of town.
+Yes, sir.
 
+[01:18:35] Caller 9:  
+And if you're on the west side of town, well, obviously you're on the west side of the Rockies.
+
+[01:18:39] Art Bell:  
 Well, we must have you divided up right then, 'cause you're on the right line. So go ahead, sir.
 
 [01:18:44] Caller 9:  

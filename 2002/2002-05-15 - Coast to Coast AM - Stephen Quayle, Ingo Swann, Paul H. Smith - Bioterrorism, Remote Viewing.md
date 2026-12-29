@@ -1496,16 +1496,22 @@ It's his. You know, he's America's leading expert in mental imagery, and that's 
 I mean, we do have yogis that can modify their heartbeat, do all kinds of interesting things.
 
 [02:45:29] Ingo Swann:  
-That's biofeedback,
+That's biofeedback, yes.
 
 [02:45:30] Art Bell:  
-Yes.
+Yeah.
 
 [02:45:30] Ingo Swann:  
-Yeah, Elmer Green.
+Elmer Green.
 
 [02:45:31] Art Bell:  
-Yeah, talk about that. Yes.
+Yeah. Oh yeah.
+
+[02:45:32] Ingo Swann:  
+Talk about that.
+
+[02:45:33] Art Bell:  
+Yes.
 
 [02:45:34] Ingo Swann:  
 Well, I like to step outside of the prescribed categories about how to think of things. You know, there's an old adage now in Hollywood that says you've got to think outside the box in order to get bigger and better movies, and the Economist just ran an advertisement on sides of buses here in New York saying, "Think outside the duodecahedron."

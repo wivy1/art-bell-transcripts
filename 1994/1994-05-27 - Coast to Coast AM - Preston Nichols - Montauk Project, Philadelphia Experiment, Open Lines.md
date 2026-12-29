@@ -214,7 +214,13 @@ Yes, it goes from frequency to frequency to frequency. If you tune it in on a ra
 Well, that's the HF.
 
 [00:13:25] Art Bell:  
-That's HF, is correct. Right. But so it's not.
+That's HF, is correct.
+
+[00:13:26] Preston Nichols:  
+Right.
+
+[00:13:26] Art Bell:  
+But so it's not.
 
 [00:13:27] Preston Nichols:  
 And that's the same, similar type of modulation scheme

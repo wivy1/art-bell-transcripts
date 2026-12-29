@@ -2016,10 +2016,16 @@ Hey, Sharon.
 It seems like it's a reunion of the Truth and Trash people. You had a call earlier. Was it from Rob?
 
 [01:39:21] Art Bell:  
-Do you know I had a lot of people email me and say, you know, I really liked Sharon as a judge for Truth or Trash.
+Do you know I had a lot of people email me and say, you know, I really liked Sharon as a judge
+
+[01:39:28] Caller 24 (Sharon):  
+Oh!
+
+[01:39:28] Art Bell:  
+for Truth or Trash. Really.
 
 [01:39:30] Caller 24 (Sharon):  
-Really? Oh, well, that's very nice.
+Oh! Well, that's very nice.
 
 [01:39:33] Art Bell:  
 Yeah, you were popular.

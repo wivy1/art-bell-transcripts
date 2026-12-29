@@ -268,7 +268,13 @@ I called three of my friends who are, you know, pretty smart. I mean, I'm six fe
 Well, that's what I'm going to lay my money on. All right.
 
 [00:27:41] Caller 5 (Waldron):  
-Well, thanks, Art. All right. We're about ready to wash away here in California.
+Well, thanks, Art.
+
+[00:27:42] Art Bell:  
+All right.
+
+[00:27:42] Caller 5 (Waldron):  
+We're about ready to wash away here in California.
 
 [00:27:45] Art Bell:  
 All right, I know. How bad is it where you are?
@@ -2071,7 +2077,13 @@ No, no, no, no. 541.
 You dyslexic thing, you. Ah. Five four one six six four eight eight eight two nine.
 
 [01:36:12] Caller 30 (Val):  
-Yes. All right. Okay. Thank you very much.
+Yes.
+
+[01:36:12] Art Bell:  
+All right.
+
+[01:36:13] Caller 30 (Val):  
+Okay. Thank you very much.
 
 [01:36:13] Art Bell:  
 You bet. Take care. And that's the way to get that done. A wild card line. You're on the air. Hi.

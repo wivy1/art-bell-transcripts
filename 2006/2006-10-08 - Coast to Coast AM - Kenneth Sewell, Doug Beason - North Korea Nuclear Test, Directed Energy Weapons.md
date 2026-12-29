@@ -59,7 +59,7 @@ Okay, Kenneth. Well, whether it's blockade or any other action that comes from t
 Well, they, you're 100% correct on that, and they're probably rethinking their position right now. China has a lot to lose with North Korea having the bomb, and I think we may start to see a change in their position.
 
 [00:14:49] Art Bell:  
-Well, let's try this tactic. How crazy is North Korea? How crazy is Kim? How crazy is that government? Really, are they crazy enough now that they have the bomb, to, for example, use it either on Seoul or perhaps Japan or worse yet, get it as you point out in a submarine to the U.S. and try and destroy one of our cities. My God, if they did that, Kenneth, it would be suicidal for them because, of course, the United States would utterly destroy North Korea. There would be no living things left in North Korea.
+Well, let's try this tack. How crazy is North Korea? How crazy is Kim? How crazy is that government? Really, are they crazy enough now that they have the bomb, to, for example, use it either on Seoul or perhaps Japan or worse yet, get it as you point out in a submarine to the U.S. and try and destroy one of our cities. My God, if they did that, Kenneth, it would be suicidal for them because, of course, the United States would utterly destroy North Korea. There would be no living things left in North Korea.
 
 [00:15:26] Kenneth Sewell:  
 I don't think they would attack the United States first. I think they would. They're going to probably throw their weight around. Let's say they did, set off a bomb at Pusan, and destroy a city in North Korea, and then, Kim tells the United States, "We have a bomb near one of your cities. If you attack us, we attack you."
@@ -83,10 +83,10 @@ Maybe you can. You'd be the right one to answer that. If they had a nuclear weap
 There's the possibility. Let me. They've been doing some modifications to our SOSUS system to detect silent, diesel electric submarines. And we have people that have been complaining about some of the distress it's causing whales, and there may be holes. You know, the communists have been probing our, you know, our systems for decades. We're not 100%, you know, sure. We may not be 100% covered. We don't know what they know or what they don't know. The question comes, you know, right down to: Are you willing to take the chance?
 
 [00:16:52] Art Bell:  
-Yeah. Are we as well covered in the extreme northern Pacific, Kenneth, as we should be? And I don't want you to give away anything that's classified.
+Yeah. Are we as well covered in the extreme northern Pacific, Kenneth, as we should be? And I don't want you to give away anything that's classified, so-
 
 [00:17:04] Kenneth Sewell:  
-Well, here's a story that's true. In Seattle, there was a Foxtrot submarine on display. They called it the Cobra. I think was down by Pier 22. When they brought that submarine over and they were refurbishing it, they found logbooks in the sub in Russian, and they had them translated. And they came to find out that that submarine had actually been in the Puget Sound.
+Well, I won't. Here's a story that's true. In Seattle, there was a Foxtrot submarine on display. They called it the Cobra. I think was down by Pier 22. When they brought that submarine over and they were refurbishing it, they found logbooks in the sub in Russian, and they had them translated. And they came to find out that that submarine had actually been in the Puget Sound.
 
 [00:17:28] Art Bell:  
 Oh my God!
@@ -178,10 +178,10 @@ You know.
 Yeah, that's entirely it's entirely possible. It's entirely possible. And again, putting you in the on the hot spot here, if our president was presented with a deal of that sort, if you were president and the Chinese said, "All right, look, we're with you basically on North Korea. We'll help you if you want to do a blockade. We'll live with that. But we want Taiwan, and we want you to sit back while we take it." What would you say?
 
 [00:29:44] Kenneth Sewell:  
-Well, that'd be a tough call. First off, president is going to do what he thinks is best for our country. May not you know history may judge it differently, but you know I can only hope he does what's best for our country.
+Well, that'd be a tough call. First off, president is going to do what he thinks is best for our country. May not you know history may judge it differently, but you know I can only hope he does what's best for our country. I don't think-
 
 [00:30:01] Art Bell:  
-Your opinion is a blockade right now?
+Which in your opinion is a blockade right now?
 
 [00:30:04] Kenneth Sewell:  
 Right now, I think that should be the first thing he orders. I, you know, I wouldn't even wait. I would start sending the ships over there now as a show of force and transferring the materials and the units over. Right now, we can be ready. Go to the United Nations if he gets it fine. If he doesn't get their approval, start dropping the mines in the harbors and Incheon and Wonsan and take the ships and subs and put blockade in place.
@@ -433,7 +433,19 @@ Well, the typical scenario of the airborne laser is to stand off a few, at least
 Doctor Beason, how much difference in effectiveness is there using a weapon of that sort from ground level to let's say 35 or 40 thousand feet?
 
 [01:11:17] Doug Beason:  
-Actually, it's more effective the higher the laser is up in the air. Yes, and the reason for that is that you have less atmosphere to go through. The atmosphere is less dense when you're higher, and so that's the whole idea of putting this weapon class laser on a 747 size aircraft and trying to get up as high as you can so that you don't have to punch through the atmosphere.
+Actually, it's more effective the higher the laser is up in the air.
+
+[01:11:21] Art Bell:  
+I understand. Yes.
+
+[01:11:22] Doug Beason:  
+And the reason for that is that you have less atmosphere to go through.
+
+[01:11:26] Art Bell:  
+Right.
+
+[01:11:26] Doug Beason:  
+The atmosphere is less dense when you're higher, and so that's the whole idea of putting this weapon class laser on a 747 size aircraft and trying to get up as high as you can so that you don't have to punch through the atmosphere.
 
 [01:11:45] Art Bell:  
 Okay, so
@@ -936,10 +948,28 @@ In North Korea, in the United States, or even India and Pakistan. North Korea, o
 No, I disagree.
 
 [02:26:42] Art Bell:  
-You do?
+You do? Oh, okay.
 
 [02:26:42] Caller 5 (Lynn):  
-Because historically, we're the only country on earth that has split the atom and used it against the civilian population. Not once, but twice. That would make us historically the most dangerous population on the earth.
+Because historically, we're the only country on earth that has split the atom
+
+[02:26:45] Art Bell:  
+Ever.
+
+[02:26:46] Caller 5 (Lynn):  
+and used it against
+
+[02:26:47] Art Bell:  
+Right.
+
+[02:26:47] Caller 5 (Lynn):  
+the civilian population. Not once, but twice.
+
+[02:26:49] Art Bell:  
+Uh-huh.
+
+[02:26:49] Caller 5 (Lynn):  
+That would make us historically the most dangerous population on the earth, wouldn't it?
 
 [02:26:54] Art Bell:  
 Okay. Well, all right, Doctor, respond to that.
@@ -948,7 +978,7 @@ Okay. Well, all right, Doctor, respond to that.
 I'm here to be interviewed about a book on The E-Bomb.
 
 [02:27:02] Art Bell:  
-That's true. I don't respond to it. That's fine. Hey, by the way, I let's go ahead and plug your. You're absolutely right. I mean, that's what you were here for, and so your book is available at a very reasonable price right now, isn't it?
+That's true. All right, don't respond to it. That's fine. Hey, by the way, I let's go ahead and plug your. You're absolutely right. I mean, that's what you were here for, and so your book is available at a very reasonable price right now, isn't it?
 
 [02:27:17] Doug Beason:  
 Yes, it is. In fact, `amazon.com`, or even through my own website, `dougbeason.com`, you can learn about not only how to obtain the book, but also more about directed energy. I try to give you not only information about that, but to also get you to other sites that talk about lasers, high power microwaves, some of the advances. In fact, there are even some educational websites that are out there. There's the Center for Directed Energy in Dayton, Ohio, for example, that is involved with looking at the effects of directed energy weapons.
@@ -957,7 +987,13 @@ Yes, it is. In fact, `amazon.com`, or even through my own website, `dougbeason.c
 And again, it's called The E-Bomb: How America's New Directed Energy Weapons Will Change the Way Wars Will Be Fought in the Future. And I guess the way it's going right now, we better hope the very near future. Let's try. Well, let's see. First-time caller line. You're on the air with Dr. Beason. Hello.
 
 [02:28:15] Caller 6:  
-From Columbus, Ohio. Yes, please. New energy weapons. I've understood for years that we have a bomb called the neutron bomb, known as the real estate weapon. Neutron explodes at the speed of light, hits a human being, explodes, and leaves the real estate intact. Nobody ever talks about this weapon. As I understand it, we have it. This is the perfect weapon for a situation like Korea or anyone else. Also, my observation is what we do here with Korea will also tell what Iran is going to do next. But could you talk a little bit about the neutron bomb and how it works, and maybe have a little information on that?
+Chris from Columbus, Ohio.
+
+[02:28:16] Art Bell:  
+Yes, Chris.
+
+[02:28:16] Caller 6:  
+New energy weapons. I've understood for years that we have a bomb called the neutron bomb, known as the real estate weapon. Neutron explodes at the speed of light, hits a human being, explodes, and leaves the real estate intact. Nobody ever talks about this weapon. As I understand it, we have it. This is the perfect weapon for a situation like Korea or anyone else. Also, my observation is what we do here with Korea will also tell what Iran is going to do next. But could you talk a little bit about the neutron bomb and how it works, and maybe have a little information on that?
 
 [02:28:54] Art Bell:  
 Sure, we can ask anyway, Doctor Beason. The neutron bomb.

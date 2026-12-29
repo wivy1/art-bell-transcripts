@@ -44,7 +44,7 @@ I would use them both interchangeably. I think it would be important for us to s
 So okay, Blanche. Well, then here comes a big question. All right. If all of that is so, then why would you even bother to have a church with his name?
 
 [00:07:55] Blanche Barton:  
-That is a very good question. And Anton LaVey was asked that very question when he started the Church of Satan, and people said, you know, if you would just call it something else, you know, if you called it humanism, he talks about this in the Satanic Bible, which he published in 1969. You know, if you called it humanism or even typhonism or something, maybe you'd get more followers. But his point was that he didn't want more followers. The point of calling it Satanism is there's always a Satan in every culture. There's always the accuser. There's always the other. There's always the one outside, and he's the scapegoat. And it's dangerous. It's dangerous to have scapegoats. Christianity has scapegoats. Muslim beliefs have scapegoats. And to demonize others, when you say I'm a good guy, and those people over there are bad guys, we can kill them. We can shoot them. We can torture them, because they're the bad guys. And you know that Satan is evil, right? Because you've been told that all your life.
+That is a very good question. And Anton LaVey was asked that very question when he started the Church of Satan, and people said, you know, if you would just call it something else, you know, if you called it humanism, he talks about this in the Satanic Bible, which he published in 1969. You know, if you called it humanism or even typhonism or something, maybe you'd get more followers. But his point was that he didn't want more followers. The point of calling it Satanism is there's always a Satan in every culture. There's always the accuser. There's always the other. There's always the one outside, and he's the scapegoat. And it's dangerous. It's dangerous to have scapegoats. Christianity has scapegoats. Muslim beliefs have scapegoats. And to demonize others, when you say I'm a good guy, and those people over there are bad guys, we can kill them. We can shoot them. We can torture them, because they're the bad guys. And you know that Satan is evil, right? Because you've been told that all your life, right?
 
 [00:08:53] Art Bell:  
 Yes. Yes.
@@ -233,13 +233,19 @@ Yes. Well, I love the fact that you can bring up the rosiest metaphor possible w
 Well, you could have asked me about a lust ritual. You want to talk about that?
 
 [00:22:29] Art Bell:  
-You. We'll get to that. Sure. You are. I don't know if you want to know. You're an attorney, right?
+We'll get to that. Sure. You are, I don't know if you want it known, you're an attorney, right?
 
 [00:22:35] Blanche Barton:  
 No.
 
 [00:22:35] Art Bell:  
-You're not an attorney. Well, you certainly sound like one.
+You're not an attorney? Well, you-
+
+[00:22:36] Blanche Barton:  
+No.
+
+[00:22:37] Art Bell:  
+You certainly sound like one.
 
 [00:22:38] Blanche Barton:  
 Ah, well, I argue a lot. Thank you.

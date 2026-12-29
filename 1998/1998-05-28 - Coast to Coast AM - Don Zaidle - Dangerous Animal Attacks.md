@@ -846,7 +846,7 @@ Well, I certainly would. I would try to pet a deer. I have tried to pet a deer. 
 No, Art. You're going to wind up in one of my books. If you keep this to stuff up, you know, Art Bell gets rung by deer.
 
 [01:00:10] Art Bell:  
-It's possible. It's well, it's true. We're stupid about not you. The majority of us are stupid about that sort of thing. I mean, we have been raised with Disney, yes, of which I'm part of, I might add. To think of deer as extremely gentle, frail, beautiful creatures, and the last thing you'd want to assume.
+It's possible. It's well, it's true. We're stupid about not you. The majority of us are stupid about that sort of thing. I mean, we have been raised with Disney, yes, of which I'm part of, I might add. To think of deer as extremely gentle, frail, beautiful creatures, and the last thing you'd want to do is shoot them.
 
 [01:00:35] Don Zaidle:  
 Art, it's hard to know where to start addressing something like that. The point is simply this: well, there's several points. One, Mother Nature, contrary to what you saw last week on the Discovery Channel, is a cruel, calculating old bitch who will kill you given half the chance. The nature we all love is a mistress of the finest black widow tradition. She'll draw you close with her charms, then kill you if she can. And if she can't suffocate you under Mount St. Helens ash, crush you in an earthquake, drown, burn, poison, infect, or electrocute you with other weapons of mass destruction, she may just send one of her minions to quietly eat you.
@@ -1412,7 +1412,13 @@ Of shaking something that's almost the same size as itself?
 Yes.
 
 [01:39:15] Caller 5 (Joe):  
-I just-I find that strictly hard to believe. Well, I have here-I, not within reach, but fairly close-was one of the tabloids had a big two-page spread of an eagle that carried off a child, and it made the headlines, and it was on the front page, and then it was in the middle. That must have been in the World Weekly Globe or something. Yeah, it was one of those.
+I just-I find that strictly hard to believe. Well, I have here-I, not within reach, but fairly close-was one of the tabloids had a big two-page spread of an eagle that carried off a child, and it made the headlines, and it was on the front page, and then it was in the middle spread.
+
+[01:39:34] Don Zaidle:  
+That must have been in the World Weekly Globe or something.
+
+[01:39:39] Caller 5 (Joe):  
+Yeah, it was one of those.
 
 [01:39:40] Don Zaidle:  
 Yeah.

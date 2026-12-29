@@ -1525,7 +1525,13 @@ Yeah, because the drive has a rather strong magnetic motor.
 Yeah, that's true.
 
 [01:35:53] Edward A. Dames:  
-And there's it's a harder target. In fact, I'm not sure at this juncture if that could be done, but certainly the magnetic fields around the transistors in your operating system chip are a very nice target indeed. In fact, I could do that myself. Want to see? No, just kidding.
+And there's it's a harder target. In fact, I'm not sure at this juncture if that could be done, but certainly the magnetic fields around the transistors in your operating system chip are a very nice target indeed.
+
+[01:36:08] Art Bell:  
+Uh-huh.
+
+[01:36:08] Edward A. Dames:  
+In fact, I could do that myself. Want to see? No, just kidding.
 
 [01:36:12] Art Bell:  
 No, I don't. No, I don't. I've already had enough grief and heartache this week with the little hard drive. Thank you very much.
@@ -1696,7 +1702,13 @@ That's fine. That's what we - people want to know when, Ed. The hardest thing in
 What the closest we can get is, as I mentioned before, and I mention in the Killshot DVD itself is when a space shuttle, a U.S. space shuttle, is forced down by a meteor shower. That is as close as that's the beginning of the end, in terms of.
 
 [01:44:16] Art Bell:  
-You have no idea how many people have taken this to heart. I mean, a lot of them talk about this, Ed. It's strangely so. In fact, so many have called and reminded me of what you said about that, as if they're anticipating it, as though they believe that will occur-that a space shuttle will come down because of meteors, not necessarily hit by one, but perhaps afraid of a forecast.
+You have no idea how many people have taken this to heart. I mean, a lot of them talk about this, Ed. It's strangely so. In fact, so many have called and reminded me of what you said about that, as if they're anticipating it, as though they believe that will occur-that a space shuttle will come down because of meteors, not necessarily hit by one, but perhaps
+
+[01:44:41] Edward A. Dames:  
+Correct.
+
+[01:44:41] Art Bell:  
+afraid of a forecast.
 
 [01:44:43] Edward A. Dames:  
 Correct.
@@ -2437,7 +2449,7 @@ It's we were under such pressure to find him. Well, the first thing we did at 9/
 Ed, are you familiar with the NBC show Medium?
 
 [02:20:54] Edward A. Dames:  
-I don't watch television.
+I don't watch television, Art.
 
 [02:20:55] Art Bell:  
 You don't watch TV. It's about a real person, Ed, named Allison DuBois, and she, in real life, works with both local and federal agencies. And quietly, for example, works for a prosecutor, Ed, and is able to discern the truth about an alleged incident, for example. And you can see the use to a prosecutor of somebody of those talents. Anyway, this TV show is based on what she does, and I wonder, do you have any sense, Ed, of how many Allison DuBois? I'm dying to interview the lady, the real Allison DuBois. But do you have any idea how many of these Allison DuBois-quality people are scattered across the U.S. that we don't know about?

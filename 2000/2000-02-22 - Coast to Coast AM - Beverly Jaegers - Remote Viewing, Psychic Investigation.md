@@ -922,7 +922,13 @@ Yeah, yeah. Well, I guess that's what I mean. That's a pretty heavy endeavor to 
 Yes.
 
 [00:50:26] Art Bell:  
-To learn if they want to. Yes. To do what you do.
+To learn if they want to.
+
+[00:50:28] Beverly Jaegers:  
+Yes.
+
+[00:50:29] Art Bell:  
+To do what you do.
 
 [00:50:30] Beverly Jaegers:  
 Yes.
@@ -2763,7 +2769,7 @@ Well, it passes the hours, doesn't it?
 Oh, it surely does. Yeah, it's a great spot in my insomnia.
 
 [02:21:57] Art Bell:  
-All right, my friend. Thank you very much. A high spot in your insomnia, huh? Sure, I'd love to have on. I had no idea about that additional background, but I've saved a bunch of Jimmy Buffett videos that I got years and years ago. I taped from MTV. Really good stuff. Wildcard line, you're on the air. Hi.
+All right, my friend. Thank you very much. A high spot in your insomnia, huh? Sure, I'd love to have him on. I had no idea about that additional background, but I've saved a bunch of Jimmy Buffett videos that I got years and years ago. I taped from MTV. Really good stuff. Wildcard line, you're on the air. Hi.
 
 [02:22:21] Caller 16:  
 Hi, Art.

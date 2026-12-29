@@ -1331,10 +1331,10 @@ Of course, you that was the work you had done.
 Yes.
 
 [01:35:08] Art Bell:  
-And so that would have reflected immediately on you. So I see why you were concerned.
+And so that would have reflected immediately on you. So I see why you were concerned. Yes.
 
 [01:35:13] Ted Twietmeyer:  
-Yes. Yeah, that was truly my major focus, and you know, at the time, my view of the space program was not as enlightened as it's become over the last 12 years, especially in the last few years. From what I have seen myself, as I'm sure you probably talked about on your show at one point, how after one or two incidences of payload bay cameras picking up some very unusual high atmospheric and suborbital, how shall we say anomalies?
+Yeah, that was truly my major focus, and you know, at the time, my view of the space program was not as enlightened as it's become over the last 12 years, especially in the last few years. From what I have seen myself, as I'm sure you probably talked about on your show at one point, how after one or two incidences of payload bay cameras picking up some very unusual high atmospheric and suborbital, how shall we say anomalies?
 
 [01:35:47] Art Bell:  
 Anomalous objects.
@@ -2048,10 +2048,16 @@ Oh, absolutely, promise.
 We are in the process of pillorying a president for lying. All right, not for doing something, but for lying. If what's good for the president means you can't ever tell a lie, then Mr. Goldin may be caught in the biggest lie of all, which is far more significant than what Mr. Clinton is going through, and Mr. Goldin deserves to be held to the same standard.
 
 [02:36:46] Art Bell:  
-I agree. And the insurance policy is Koppel and Holliman. All right. Wildcard line, you're on the air with Richard C. Hoagland. Hello. Hello.
+I agree. And the insurance policy is Koppel and Holliman. All right. Wildcard line, you're on the air with Richard C. Hoagland. Hello.
 
 [02:36:54] Caller 9 (Denise):  
-Hi. Hi. This is Denise from Livermore, California.
+Hello.
+
+[02:36:55] Art Bell:  
+Hi.
+
+[02:36:55] Caller 9 (Denise):  
+Hi. This is Denise from Livermore, California.
 
 [02:36:59] Art Bell:  
 Welcome.
@@ -2093,7 +2099,13 @@ Sure.
 The fact that the pad monitoring system, which includes those explosive bolt firings at liftoff, was deliberately disabled, raises profound and serious questions about everything we've been told about Challenger. Everything.
 
 [02:38:35] Caller 9 (Denise):  
-And the other quick comment I want to make is I don't I'm not able to turn in until like 1 in the morning, California time. And I you had mentioned a friend of yours having a stroke or something. Yes. And this kind of goes back to something I'd heard on a rebroadcast of your show. In fact, it was November 2nd about I don't remember what it was specifically magnetic changes and you had had a prior guest I think it was Sean David Morton talked about more brain injuries coming about.
+And the other quick comment I want to make is I don't I'm not able to turn in until like 1 in the morning, California time. And I you had mentioned a friend of yours having a stroke or something?
+
+[02:38:46] Richard C. Hoagland:  
+Yes.
+
+[02:38:46] Caller 9 (Denise):  
+Okay, and Art, this kind of goes back to something I'd heard on a rebroadcast of your show. In fact, it was November 2nd about I don't remember what it was specifically magnetic changes and you had had a prior guest I think it was Sean David Morton talked about more brain injuries coming about.
 
 [02:39:03] Art Bell:  
 Yeah, oh yes.

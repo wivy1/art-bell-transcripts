@@ -731,7 +731,13 @@ How long were you down in that at that point?
 Ah, you know, on that dive, it was probably only about two hours in the water, but it you know it was long enough. It was pretty cold.
 
 [00:54:29] Art Bell:  
-Well, I've certainly heard icebergs calve in Alaska, and it sounds like a gunshot going off or a loud kaboom. I can't imagine what it sounds like underwater.
+Well, I've certainly heard icebergs calve in Alaska, and it sounds like a gunshot going off,
+
+[00:54:36] Jill Heinerth:  
+It does.
+
+[00:54:37] Art Bell:  
+Or a loud kaboom. I can't imagine what it sounds like underwater.
 
 [00:54:41] Jill Heinerth:  
 It reverberates like in your chest. You can feel it, you know, in your sternum just as something like that breaks.

@@ -887,10 +887,10 @@ The UFO sightings seem to be on the upswing right now.
 We've been saying for some time that look up rather than look down. Look more up for the signs of our times than look down for them, because we had them for more than 20 years in the fields. Communication was very clear, very repeatedly stated.
 
 [01:49:53] Art Bell:  
-Why do you think they've stopped? Essentially stopped, not completely. Perhaps
+Why do you think they've stopped? Essentially stopped, not completely, perhaps.
 
-[01:49:57] Ed Sherwood:  
-Several. Well, more than one reason, but one of them is we feel because it has been understood, and you can analogize the global poltergeist, if you like, that has been manifesting formations co-created by us our psychokinetic energy, in this special time we're in. Sorry, I've lost my thread.
+[01:49:56] Ed Sherwood:  
+Well, there's- there's several. Well, more than one reason, but one of them is we feel because it has been understood, and you can analogize the global poltergeist, if you like, that has been manifesting formations co-created by us our psychokinetic energy, in this special time we're in. Sorry, I've lost my thread.
 
 [01:50:25] Art Bell:  
 That's quite all right. I'm waiting to get one up.
@@ -1172,13 +1172,13 @@ I would welcome the chance to minister to your filthy listeners. All your listen
 You think so?
 
 [02:07:26] Caller 13 (J.C.):  
-Yes.
+Yes. I know so.
 
 [02:07:27] Art Bell:  
 You're one of my listeners, JC. I doubt you miss a word.
 
 [02:07:32] Caller 13 (J.C.):  
-Excuse me, sir.
+Excuse me, sir. I am exempt because-
 
 [02:07:33] Art Bell:  
 I doubt you miss a word.

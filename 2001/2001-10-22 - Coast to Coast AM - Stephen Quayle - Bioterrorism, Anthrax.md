@@ -158,7 +158,13 @@ First I'd like to say I've been listening since I was 11 years old. I am 17 now.
 Thanks for reminding me.
 
 [00:26:49] Caller 4 (Jesse):  
-My view on this anthrax thing is the media has been talking about it for some time, way before cases ever sprung up. And I picture U.S. side of the terrorism. The guys inside the U.S. are sitting on the couch watching CNN and saying, "Anthrax. That's a good idea."
+My view on this anthrax thing is the media has been talking about it for some time, way before cases ever sprung up.
+
+[00:26:58] Art Bell:  
+Mm-hmm.
+
+[00:26:59] Caller 4 (Jesse):  
+And I picture U.S. side of the terrorism. The guys inside the U.S. are sitting on the couch watching CNN and saying, "Anthrax. That's a good idea."
 
 [00:27:13] Art Bell:  
 You think so, huh?
@@ -275,7 +281,7 @@ Well, you're sure not suffering for any material now, are you?
 No, sir. In fact, ironically, each day it writes the ending because I moved down here to Tampa, Florida, 10 days before the election. The whole election situation that was one thing that whole totally started writing in. Now with this situation, I'll make this short by saying the media. If you watch the Gulf War, in fact, I've got a lot of the Gulf War live. The way the media was handled by George Bush Sr., they literally were put in buses and the censors and everything. In fact, the first 10 days they used to show cleared by Iraqi censors, cleared by British censors, cleared by United States. All right. Suddenly that disappeared 10 days later. Everything changed. Part of the way the media is the son is learning from the father how to control the media.
 
 [00:32:38] Art Bell:  
-You're dead on the money. Thank you very much. There, in the first hours, I don't know if any of you remember of the Gulf War, there were some incredibly graphic pictures which were taken from an Apache helicopter which was attacking the front lines. They very quickly censored those and removed those from CNN. And so it just goes to show that we are, of course, propagandized. Don't interpret that to mean that I think that we're wrong or on the wrong moral side of the argument because I think we're squarely on the right side. All I'm suggesting to you is it is a natural course of events that we propagandize our own people. And I suppose it's easy to forget that. You know, when you're watching CNN or you're watching one of the other network nightly newscasts or whatever your news source is, it's easy to forget. And we've got a free press, but that doesn't mean that we don't have a propagandized press because we do. East of the Rockies, you're on the air. Hello.
+You're dead on the money. Thank you very much. There, in the first hours, I don't know if any of you remember of the Gulf War, there were some incredibly graphic pictures which were taken from an Apache helicopter which was attacking the front lines. They very quickly censored those and removed those from CNN. And so it just goes to show that we are, of course, propagandized. That doesn't- Don't interpret that to mean that I think that we're wrong or on the wrong moral side of the argument because I think we're squarely on the right side. All I'm suggesting to you is it is a natural course of events that we propagandize our own people. And I suppose it's easy to forget that. You know, when you're watching CNN or you're watching one of the other network nightly newscasts or whatever your news source is, it's easy to forget. And we've got a free press, but that doesn't mean that we don't have a propagandized press because we do. East of the Rockies, you're on the air. Hello.
 
 [00:33:48] Caller 6:  
 Hello, Art. Hi.
@@ -647,7 +653,7 @@ That is stupid. But here's the deal: you can get, and by the way, there are othe
 Yeah, very, very expensive.
 
 [01:07:01] Stephen Quayle:  
-No, very expensive. And here's what I recommend. I recommend people get a hold their doctors, lay out their concerns, and get you know an inexpensive, a viable antibiotic, not to be taken until the event or until, for instance, you know, people in Florida who were close to the American Media Building, there were people in California started popping antibiotics because they were concerned with a major attack. Well, that's not the right thing to do. The thing to do, though, excuse me.
+No, very expensive. And here's what I recommend. I recommend people get a hold their doctors, lay out their concerns, and get you know an inexpensive, a viable antibiotic, not to be taken until the event or until, for instance, you know, people in Florida who were close to the American Media Building, there were people in California started popping antibiotics because they were concerned with a major attack. Well, that's not the right thing to do. The thing to do, though, excuse me, is to have-
 
 [01:07:30] Art Bell:  
 If you think you've been exposed, right?

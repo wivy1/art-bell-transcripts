@@ -2165,7 +2165,7 @@ And I just say what they look like. I don't know what they are, but there's more
 Ron. For the audience, because of what you're because what you're saying is so important. Would you be willing to go over, please, Ron, some of your background? I know you were with Parsons Engineering,
 
 [02:33:58] Ron Nicks:  
-Right? Well, I'm a registered geologist in the state of California and registered geologist and engineering geologist in Oregon. I'm a member in good standing of the American Institute of Professional Geologists. I've spent 30 years doing geologic and photo interpretation work, geologic mapping, as well as the trench logging and borehole logging, and all the things geologists do all over the continental United States. About 15 years in the Southwest in arid environments, and for about 10 years with the high-level nuclear waste problem and trying to find a place to deeply bury that geologic disposal. And yes, I hear you growling. There's a place called NTS, not too far from Pahrump.
+Right? Well, I'm a registered geologist in the state of California and registered geologist and engineering geologist in Oregon. I'm a member in good standing of the American Institute of Professional Geologists. I've spent 30 years doing geologic and photo interpretation work, geologic mapping, as well as the trench logging and borehole logging, and all the things geologists do all over the continental United States. About 15 years in the Southwest in arid environments, and for about 10 years I worked with the high-level nuclear waste problem and trying to find a place to deeply bury that geologic disposal. And yes, I hear you growling. There's a place called NTS, not too far from Pahrump.
 
 [02:34:43] Art Bell:  
 Yes,
@@ -2222,10 +2222,22 @@ Have you ever seen the abominable job of stitching images together that's on the
 Yeah, it's it is a little surprising. It's surprising that it isn't higher quality.
 
 [02:38:26] Richard C. Hoagland:  
-You're being very kind. Yes. Tell us what you really think.
+You're being very kind.
+
+[02:38:28] Ron Nicks:  
+Yes.
+
+[02:38:28] Richard C. Hoagland:  
+Come on, tell us what you really think.
 
 [02:38:32] Ron Nicks:  
-Well, actually, I'm used to seeing, you know, mosaics are not what I spend my time looking at. I spend my time looking at stereo pairs, if you can get them. Sure. And be, you know, for geologic interpretation and photos that are not mosaics. Now the mosaics you put together to look at were obviously different scale of geologic mapping. But I do agree the quality of these photos. It's paradoxical. Some of the quality is very good, and some of the things you can see, and yet when they go to put them together, it's just like I used a brownie to do a panorama of the family. You know.
+Well, actually, I'm used to seeing, you know, mosaics are not what I spend my time looking at. I spend my time looking at stereo pairs, if you can get them.
+
+[02:38:40] Art Bell:  
+Sure.
+
+[02:38:40] Ron Nicks:  
+And be, you know, for geologic interpretation and photos that are not mosaics. Now the mosaics you put together to look at were obviously different scale of geologic mapping. But I do agree the quality of these photos. It's paradoxical. Some of the quality is very good, and some of the things you can see, and yet when they go to put them together, it's just like I used a brownie to do a panorama of the family. You know.
 
 [02:39:07] Art Bell:  
 So this is not a result of cheaper, faster, quicker, whatever.

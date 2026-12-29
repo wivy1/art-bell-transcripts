@@ -498,13 +498,13 @@ Chocolate to Morphine. Oh, From Chocolate to Morphine. Now there is a pretty goo
 
 I'm Art Bell. This is Coast to Coast AM. Good morning. All right, this is kind of interesting, and I think maybe we'll give it a try and see what happens. I have no idea what's going to happen. Actually, that's usually the case on this program.
 
-Somebody sent me an email. Roberta sent me an email by Paul Harvey. Now I don't know if it's the Paul Harvey. It's entitled "If I Were the Devil." If I were the devil, and then of course it's a, you know, it's a thing about how I would corrupt the morals of the children, and I would you know ruin America, and I would do this and that to the world, and it's quite long, and I'm not going to burden you by reading it. But I am considering asking you that question. In other words, what would you do if you were the devil? If I were to ask you to put yourself in the shoes of the horned one, the devil, what would you do? Now, don't call up and say, "I'd fall on my knees and ask God to take me back," because that's not you know, it's not happening. The devil does what the devil does. And I'm not exactly even sure what the devil does. You know, there are those who say that he is responsible for all the evil, horrible things that happen in the world. But I'm not even sure about that one. So I don't know what the devil's job is. I suppose he goes out there and makes deals for souls. If you listen to Father Martin when he was on the program, he talked about people having made perfect deals with the devil and all the rest of that. But you know, other than perhaps striking those deals up with living souls, because we are supposedly quite a valuable commodity to be fought over, I thought it might be interesting, but also rather dangerous, to ask you what you would do if you were the devil. Now, if you want to try to answer that question, again I say before you answer it, put yourself in the shoes of the devil. Now, he's not wanting God's forgiveness. He's not wanting to hop up to heaven or anything else. He got booted out and really has it in for the big guy. And he's just you know he's the devil. So if you're going to try and answer the question, it is a very interesting question. First, try to put yourself in the shoes of the cast-off one, the cast-down one, who has nothing but real vengeance on his mind and competes for souls. So, if you were the devil, if you were the devil, what would you do? Anybody out there want to try and answer that for me? I would be very interested in listening to what you have to say. West of the Rockies, you are on the air. Hello.
+Somebody sent me an email. Roberta sent me an email by Paul Harvey. Now I don't know if it's the Paul Harvey. It's entitled "If I Were the Devil." If I were the devil, and then of course it's a, you know, it's a thing about how I would corrupt the morals of the children, and I would you know ruin America, and I would do this and that to the world, and it's quite long, and I'm not going to burden you by reading it. But I am considering asking you that question. In other words, what would you do if you were the devil? If I were to ask you to put yourself in the shoes of the horned one, the devil, what would you do? Now, don't call up and say, "I'd fall on my knees and ask God to take me back," because that's not you know, it's not happening. The devil does what the devil does. And I'm not exactly even sure what the devil does. You know, there are those who say that he is responsible for all the evil, horrible things that happen in the world. But I'm not even sure about that one. So I don't know what the devil's job is. I suppose he goes out there and makes deals for souls. If you listen to Father Martin when he was on the program, he talked about people having made perfect deals with the devil and all the rest of that. But you know, other than perhaps striking those deals up with living souls, because we are supposedly quite a valuable commodity to be fought over, I thought it might be interesting, but also rather dangerous, to ask you what you would do if you were the devil. Now, if you want to try to answer that question, again I say before you answer it, put yourself in the shoes of the devil. Now, he's not wanting God's forgiveness. He's not wanting to hop up to heaven or anything else. He got booted out and really has it in for the big guy. And he's just you know he's the devil. So if you're going to try and answer the question, it is a very interesting question. First, try to put yourself in the shoes of the cast-off one, the cast-down one, who has nothing but real vengeance on his mind and competes for souls. So, if you were the devil, if you were the devil, what would you do? Anybody out there want to try and answer that for me? I would be very interested in listening to what you have to say. West of the Rockies, you are on the air. Hello. Hello?
 
 [00:58:59] Caller 4:  
 Hello.
 
-[00:58:59] Art Bell:  
-Hello. Hello.
+[00:59:00] Art Bell:  
+Hello.
 
 [00:59:01] Caller 4:  
 Art.
@@ -531,7 +531,13 @@ I don't believe in the devil, so it's hard for me to answer that.
 Well, just be a good actor and put yourself in his shoes. You've seen enough movies with the devil, right? So you know a little bit about the devil. If you were the devil, what would you do?
 
 [00:59:29] Caller 4:  
-I would. I'll tell you what I do. Okay. Yeah. I would take control of the most powerful force in the world and use it to manipulate the minds of the masses.
+I would. I'll tell you what I do. Okay.
+
+[00:59:33] Art Bell:  
+Yeah.
+
+[00:59:34] Caller 4:  
+I would take control of the most powerful force in the world and use it to manipulate the minds of the masses.
 
 [00:59:47] Art Bell:  
 You'd take control of my show.
@@ -1138,10 +1144,10 @@ Well, no, not really. But here's the deal, Art. Your fundamentalist Christians a
 That's somewhat of an interpretation. That's a bit of- that's a bit of- Wait a minute. That's kind of an interpretation on your part. You know, if I was in court, I'd say you don't have firsthand knowledge here. That that testimony will not stand. You're presuming the mind of God.
 
 [01:34:35] Caller 11 (Paul Reddy):  
-Yeah. See, Christ taught that we're to be victorious in spiritual warfare. You know. Okay.
+Yeah. See, Christ taught that we're to be victorious in spiritual warfare. You know, the-
 
 [01:34:41] Art Bell:  
-Well, I'll ask for somebody to presume the mind of God in yet another program, but not this one. This one is presuming the mind of the devil. The devil. The horned one. The one who lives in the heat, in the fire, in the coal, in the burning, in the eternal damnation of souls. That one. If you were that one, what would you do? Wildcard line, you're on the air. Hello.
+Okay. Well, I'll ask for somebody to presume the mind of God in yet another program, but not this one. This one is presuming the mind of the devil. The devil. The horned one. The one who lives in the heat, in the fire, in the coal, in the burning, in the eternal damnation of souls. That one. If you were that one, what would you do? Wildcard line, you're on the air. Hello.
 
 [01:35:08] Caller 12:  
 Hello.
@@ -1779,8 +1785,14 @@ Well, it's happening today, and you're right about what everybody would think.
 [01:57:19] Art Bell:  
 I know. Okay, I appreciate the call. Here's somebody who says they'd get him at grade school. Right, I guess get him while they're young. Right, wild card line. You're on the air. Hello.
 
+[01:57:32] Caller 24:  
+Hello.
+
+[01:57:34] Art Bell:  
+Hello.
+
 [01:57:37] Caller 24:  
-Hello. Hello. Well, Art, if I were the devil,
+Well, Art, if I were the devil,
 
 [01:57:40] Art Bell:  
 Yes,
@@ -2647,7 +2659,13 @@ I just watch CNN.
 That's a major possibility.
 
 [02:32:04] Art Bell:  
-I appreciate your call, sir. Okay, thank you very much. Take care. Gonna get in trouble. First-time caller line. You're on the air. Hello.
+I appreciate your call, sir.
+
+[02:32:06] Caller 38:  
+Okay, thank you much.
+
+[02:32:06] Art Bell:  
+Thank you very much. Take care. Gonna get in trouble. First-time caller line. You're on the air. Hello.
 
 [02:32:13] Caller 39:  
 Yes. If I was the devil, I would be a writer.

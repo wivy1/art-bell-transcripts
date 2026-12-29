@@ -597,7 +597,13 @@ Point being that it is an extreme example, but should serve as a wake-up call fo
 All right. Now, having said all that, you at the beginning of the program made a very provocative statement. You said that it is scientific, a scientifically induced nervous breakdown that they're trying to achieve. Now, first of all, who is they?
 
 [00:54:41] Steven Jacobson:  
-Well, they are the powers that be. They are the government. It's the well, money is the engine that moves society.
+Well, they are the powers that be. They are the-
+
+[00:54:46] Art Bell:  
+Government?
+
+[00:54:47] Steven Jacobson:  
+It's the- Well, money is the engine that moves society.
 
 [00:54:52] Art Bell:  
 Agreed.

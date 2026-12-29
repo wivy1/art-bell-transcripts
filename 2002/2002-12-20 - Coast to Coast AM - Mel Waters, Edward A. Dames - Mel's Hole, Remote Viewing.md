@@ -1906,7 +1906,13 @@ We, my team knows that minimally there's at least one artificial structure there
 It's not.
 
 [01:56:17] Edward A. Dames:  
-It is. It is. Perhaps their progenitors too. So I think the only way. I don't. I don't know if we'll ever figure this out. But let's meet them on their own terms, no expectations, and instead of what- let's see what they can do, let's hear what they have to say. I use that term figuratively and allegorically, perhaps. But let's do it. You're pretty sure. Contact and let's film it.
+It is. It is. Perhaps their progenitors too. So I think the only way. I don't. I don't know if we'll ever figure this out. But let's meet them on their own terms, no expectations, and instead of what- let's see what they can do, let's hear what they have to say. I use that term figuratively and allegorically, perhaps. But let's do it.
+
+[01:56:41] Art Bell:  
+You're pretty sure-
+
+[01:56:41] Edward A. Dames:  
+We've got contact and let's film it.
 
 [01:56:43] Art Bell:  
 You're pretty sure about the clear aspect of the one message that we did get regarding our own future, if nothing changes, or I guess our own future.

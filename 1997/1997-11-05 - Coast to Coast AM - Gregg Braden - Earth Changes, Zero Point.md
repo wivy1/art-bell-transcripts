@@ -128,7 +128,13 @@ And I believe for the first time now, our own science is actually validating tha
 All right, hold that point. We're at the bottom of the hour. You're speaking my language, believe me. This is Coast to Coast AM.
 
 [00:08:24] Ross Mitchell (recording):  
-This is Coast to Coast AM with Art Bell from the Kingdom of Nye. It is. Now again, here's Art.
+This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+
+[00:08:28] Art Bell:  
+It is.
+
+[00:08:29] Ross Mitchell (recording):  
+Now again, here's Art.
 
 [00:08:30] Art Bell:  
 Yeah, thank you. I'm always interrupting my own announcer. Great, huh? My guest is Gregg Braden, and I think you're going to definitely want to stick around to hear what he has to say. He's a degree geologist, and so he looks at what's going on with the earth. Now I should tell you that Gregg Braden is in an area of northern New Mexico where, no doubt, unless he had a very good radio, he really hasn't heard the show, so he really has no idea what we have discussed on this program, and I have not yet unraveled The Quickening upon him, because he's unraveling it on me. So we'll get back to Gregg in a moment. Gregg, welcome back.

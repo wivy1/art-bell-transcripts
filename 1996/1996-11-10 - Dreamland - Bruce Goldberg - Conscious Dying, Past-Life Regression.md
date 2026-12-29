@@ -366,10 +366,16 @@ Well, but you could. Oh, there are people who do feel that you don't have to hav
 Well, I didn't say I believe that. I, but that is what you're saying, correct?
 
 [00:26:02] Bruce Goldberg:  
-Right. What I'm saying that hell is the negativity that you have on the earth plane that you create yourself, and as a result of your own karmic actions and and this and that. So so that's what what I'm what I'm referring at the same time, if there was a hell, so to speak, you see, then there would be a real problem with the soul plane and ascending, because what about the people who go to hell? Does that mean they're off the ticket here? They're off the team, and they think
+Right. What I'm saying that hell is the negativity that you have on the earth plane that you create yourself, and as a result of your own karmic actions and and this and that. So so that's what what I'm what I'm referring at the same time, if there was a hell, so to speak, you see, then there would be a real problem with the soul plane and ascending, because what about the people who go to hell? Does that mean they're off the ticket here? They're off the team, and they simply-
 
 [00:26:26] Art Bell:  
-So. Yeah, that was always what I heard. They're off the ticket, off the team.
+I think so. Yeah, that was always what I heard.
+
+[00:26:28] Bruce Goldberg:  
+Right.
+
+[00:26:28] Art Bell:  
+They're off the ticket, off the team.
 
 [00:26:29] Bruce Goldberg:  
 And that's not what any of my patients have told me. That's not what any of the literature that I know of, other than the theological literature, which I won't count. There's none of the psychological or metaphysical or parapsychological literature.

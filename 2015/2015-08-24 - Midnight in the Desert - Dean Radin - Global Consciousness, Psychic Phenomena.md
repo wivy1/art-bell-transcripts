@@ -1263,7 +1263,19 @@ Yeah, well, not just remote viewing, but all psi experience suggests that the un
 Uh huh.
 
 [01:40:10] Dean Radin:  
-Quantum mechanics certainly tells us that the physical world is actually better thought of as relational and as holistic. And from that perspective, it actually makes a lot of sense that the reason that you're able to just as easily tell what's on the other side of a card as the other side of Pluto is because they're not really separate. Separation is an illusion, and by the way, that is one of the core principles in most Eastern philosophies as well.
+Quantum mechanics certainly tells us that the physical world is actually better thought of as relational and as holistic. And from that perspective, it actually makes a lot of sense that the reason that you're able to just as easily tell what's on the other side of a card as the other side of Pluto is because they're not really separate.
+
+[01:40:32] Art Bell:  
+All one.
+
+[01:40:32] Dean Radin:  
+Separation is an illusion,
+
+[01:40:33] Art Bell:  
+Right.
+
+[01:40:34] Dean Radin:  
+and by the way, that is one of the core principles in most Eastern philosophies as well.
 
 [01:40:40] Art Bell:  
 Right. I understand what he said. Just how he was trying to get us there was tough.

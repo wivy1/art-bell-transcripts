@@ -431,7 +431,13 @@ Well, then you know, it seems to me we need to begin to give some thought to the
 When it does occur.
 
 [00:32:36] Art Bell:  
-When it does occur. Not if it's going to. I believe it's going to. So, how do we do that, and how do we prevent first contact from being with the U.S. military?
+When it does occur. Not if it's going to. I believe it's going to.
+
+[00:32:39] Whitley Strieber:  
+It will.
+
+[00:32:40] Art Bell:  
+So, how do we do that, and how do we prevent first contact from being with the U.S. military?
 
 [00:32:47] Whitley Strieber:  
 I think the first thing, from my own personal experience and all the letters I've read, is no matter how much we expect it, it's going to be a surprise because it always seems to come that way. The last thing I ever expected to happen was to actually see a UFO.
@@ -1685,7 +1691,7 @@ I did not encounter anything directly. What I did encounter, what I did do while
 Good luck,
 
 [02:16:38] Derrel Sims:  
-Because I think that it will tie into it. But I didn't have direct contact myself. What did happen in the Houston UFO Network meeting several years ago is a gentleman came and visited the meeting. There were three of us speaking. I was speaking that night on implants. This was years before when no one even knew what an implant was at that point, as far as aliens were concerned. And I was speaking on implants that night. What I thought we would find, and this gentleman wrote me a letter afterward, and he identified himself as being in Central Intelligence. He identified himself in an area very similar to where you're at. He watched traffic come across his desk, and he saw something one day that absolutely frightened him. And he told me about it. Now, I didn't particularly necessarily believe his story, nor him claiming this ability or this having this information, until he identified certain things that I knew that only agency people would know. One of the things I found rather interesting is he told me about something that was going to occur, and two things he said. Number one, he said the area you're in and the area of implants. He said you need to exploit as quickly as you can. He said you're there, and I thought that was rather interesting. This was years before we did any surgeries. Number two, he told me of an event that was going to occur, involving a zombie-like person, and I thought, well, this is this has got to be the farthest out thing I've ever heard. And shortly after that, he sent me a an article. Shortly after he predicted this, and he just said, "It begins." And it showed an article from the FBI of a person in a zombie-like state robbing banks. He used no gun. He didn't do anything. He just walks in, tells you give money, and everybody does. They don't know why they do it.
+Because I think that it will tie into it. But I didn't have direct contact myself. What did happen in the Houston UFO Network meeting several years ago is a gentleman came and visited the meeting. There were three of us speaking. I was speaking that night on implants. This was years before when no one even knew what an implant was at that point, as far as aliens were concerned. And I was speaking on implants that night. What I thought we would find, and this gentleman wrote me a letter afterward, and he identified himself as being in Central Intelligence Agency. He identified himself in an area very similar to where you're at. He watched traffic come across his desk, and he saw something one day that absolutely frightened him. And he told me about it. Now, I didn't particularly necessarily believe his story, nor him claiming this ability or this having this information, until he identified certain things that I knew that only agency people would know. One of the things I found rather interesting is he told me about something that was going to occur, and two things he said. Number one, he said the area you're in and the area of implants. He said you need to exploit as quickly as you can. He said you're there, and I thought that was rather interesting. This was years before we did any surgeries. Number two, he told me of an event that was going to occur, involving a zombie-like person, and I thought, well, this is this has got to be the farthest out thing I've ever heard. And shortly after that, he sent me a an article. Shortly after he predicted this, and he just said, "It begins." And it showed an article from the FBI of a person in a zombie-like state robbing banks. He used no gun. He didn't do anything. He just walks in, tells you give money, and everybody does. They don't know why they do it.
 
 [02:18:33] Art Bell:  
 Back to the Manchurian Candidate.

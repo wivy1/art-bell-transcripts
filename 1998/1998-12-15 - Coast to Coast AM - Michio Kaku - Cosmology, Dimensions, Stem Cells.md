@@ -705,7 +705,7 @@ But if you overload it, then they in turn borrow power from the next, borrow pow
 No. What I'm asking is, why are the doors not designed to slam shut at some point?
 
 [01:06:54] Michio Kaku:  
-They could. They could. But however, you know they hesitate to do that because then it means thousands of people will be inconvenienced. But what happens is millions of people.
+They could. They could. But however, you know they hesitate to do that because then it means thousands of people will be inconvenienced. But what happens is millions of people become inconvenienced
 
 [01:07:03] Art Bell:  
 That's exactly right. Yes.
@@ -801,7 +801,7 @@ Well, I think there's going to be a lot of responsible people. You know, I live 
 Yes.
 
 [01:11:16] Michio Kaku:  
-But every mayor of New York says, well, the bridges are not going to fall during my watch. Let me just put a little Band-Aid on it and let the next poor mayor, the next poor jerk worry about it, and that's how we get into these problems. There's no responsibility. No one is responsible for the Y2K problem.
+But every mayor of New York says, well, they're not- the bridges are not going to fall during my watch. Let me just put a little Band-Aid on it and let the next poor mayor, the next poor jerk worry about it, and that's how we get into these problems. There's no responsibility. No one is responsible for the Y2K problem.
 
 [01:11:33] Art Bell:  
 All right, you said earlier that a lot of the things that we imagine for thousands of years, hundreds or thousands of years into the future, right? We can't do now because we don't have the computer power for it or the brain power. And yet, computer power and speed is, I forget, doubling every 18 months or something.
@@ -1301,16 +1301,10 @@ Yes, but I also realize that I have the weight of scientific evidence behind me.
 Oh, I know, but I never said politics had a thing to do with science.
 
 [01:47:08] Michio Kaku:  
-Right.
-
-[01:47:08] Art Bell:  
-Like oil and water.
-
-[01:47:11] Michio Kaku:  
-Right, they sometimes don't-
+Right. Like oil and water, right? They sometimes don't mix.
 
 [01:47:12] Art Bell:  
-Correct. Yes. All right. Anyway, wherever we're going with that, we're going. I just wonder again, playing the odds, even though you're an optimist, you've got to be honest with people. It's less than 10%, and maybe only a very few percent that will ever go from Type 0 to Type I.
+That's correct. Yes. All right. Anyway, wherever we're going with that, we're going. I just wonder again, playing the odds, even though you're an optimist, you've got to be honest with people. It's less than 10%, and maybe only a very few percent that will ever go from Type 0 to Type I.
 
 [01:47:33] Michio Kaku:  
 Yeah, and the shame is that right before our eyes, we can see the beginnings of a Type I civilization.

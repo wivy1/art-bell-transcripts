@@ -1702,10 +1702,10 @@ Yes, sir.
 Yeah, I'd like to thank you for all the time that you spent with us overnight. Lost a lot of sleep, but we enjoyed it.
 
 [02:19:49] Art Bell:  
-Thank you. All right.
+Thank you.
 
-[02:19:50] Caller 28 (Bob):  
-Yeah, my prediction.
+[02:19:49] Caller 28 (Bob):  
+All right. Yeah, my prediction.
 
 [02:19:51] Art Bell:  
 Yes, sir.
@@ -2092,7 +2092,13 @@ Thank you, sir.
 This is Richard calling from Las Vegas at KDWN.
 
 [02:40:26] Art Bell:  
-That's the way to do it. Yes, sir. That's my old alma mater.
+That's the way to do it. Yes, sir. That's-
+
+[02:40:27] Caller 37 (Richard):  
+Yep.
+
+[02:40:28] Art Bell:  
+That's my old alma mater.
 
 [02:40:29] Caller 37 (Richard):  
 Absolutely, I have a prediction, and my prediction is that, as you probably know, we're going to be going outside of the country for gold in the next year, and I guess my prediction is that outside countries, specifically the ROC, Republic of China, will put the squeeze on us manufacturing-wise, and that we will have to, in order to remain a superpower, bring that kind of manufacturing back to the United States.

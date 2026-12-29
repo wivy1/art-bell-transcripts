@@ -344,10 +344,10 @@ Oh my God! Now, now you see, Bob has never admitted to having seen either bodies
 Now this is part of my memory that I would like clearer, sir, because I have been. What happened is they did something to my memory. I don't have all the details.
 
 [00:14:00] Art Bell:  
-Well, what keeps bringing all this back? I mean, you just
+Well, what keeps bringing all this back? I mean, you just suddenly-
 
-[00:14:04] Caller 1 (Paulette):  
-Hearing things.
+[00:14:03] Caller 1 (Paulette):  
+Just hearing things.
 
 [00:14:05] Art Bell:  
 Just hearing another. Oh, okay. Well, yeah.
@@ -356,7 +356,13 @@ Just hearing another. Oh, okay. Well, yeah.
 Bob Lazar's interview.
 
 [00:14:09] Art Bell:  
-Hearing the sports model and so forth. The sports model. Click it off. All right, gotcha.
+Hearing the sports model and so forth.
+
+[00:14:11] Caller 1 (Paulette):  
+The sports model, it clicked it off.
+
+[00:14:11] Art Bell:  
+That was like- keyed it off. That's when it began. All right, gotcha.
 
 [00:14:13] Caller 1 (Paulette):  
 So let me say this: I will not swear that at that point I saw a body there, but this is the images that came from my thoughts of that time. So I'm not going to swear at that moment.
@@ -1891,11 +1897,14 @@ One of it wasn't Survivor, but it was an offshoot of Survivor, and they a man on
 [01:50:48] Chuck Barris:  
 Yeah, I wouldn't doubt it in a million years, and I don't know whether that would have been a cause of jubilation in the networks. I mean, this sounds awful, but maybe it's because I'm tired, but I still think that networks, in their race for ratings and their greed for ratings are pushing shows to the point where, and it would be acceptable. There are certain acceptable reasons for a death to happen on television.
 
-[01:51:20] Chuck Barris:  
+[01:51:20] Art Bell:  
 That's incredible.
 
-[01:51:21] Art Bell:  
-You know. Yeah, yeah, no, that's incredible. I and was it like that? Was the politics? I mean, I watched Quiz Show, fascinated with the politics of the network. Was that depicted reasonably? Do you think?
+[01:51:21] Chuck Barris:  
+You know.
+
+[01:51:22] Art Bell:  
+Yeah, yeah, no, that's incredible. I- and was it- was it like that? Was the politics? I mean, I watched Quiz Show, fascinated with the politics of the network. Was that depicted reasonably? Do you think?
 
 [01:51:36] Chuck Barris:  
 Oh, oh, it's always been that way. It's just that it's the same thing with me back in the '60s where I couldn't say toilet seat or making love. Yeah. The politics of language and of objectivity. What are you trying to accomplish? How are you going to get the biggest number of ratings? The $64,000 Question got enormous ratings, and so they cheated to get to keep those ratings going. This is this old shoe for network television.
@@ -1949,7 +1958,13 @@ Yeah, that's right.
 Okay, thank you very much. You know, this is something that I've wondered about, Chuck, with like 30 Seconds to Fame, which is sort of modern version of the Gong Show. There, it has to be true that some of those acts, and so I'll ask you about your show in the Gong Show. Some of those acts you knew well beforehand, absolutely flat out, were going to be gongs.
 
 [01:53:53] Chuck Barris:  
-Oh, no question about it. Right. Absolutely. We remember the premise of the Gong Show was, you know, we went, I went out to do a show of really good talent. I couldn't find any. All I found was bad talent, so I decided, why waste it? We'll do it the reverse. We'll put bad talent on with a couple of good acts. But we knew we would program acts that we were sure would be gonged, but you know something, Art? It didn't always work out that way. Some acts that we were sure would be gonged, they let go, and it amazed me. But we certainly programmed them to be gonged.
+Oh, no question about it.
+
+[01:53:54] Art Bell:  
+Right?
+
+[01:53:55] Chuck Barris:  
+Absolutely. We, we- remember the premise of the Gong Show was, you know, we went, I went out to do a show of really good talent. I couldn't find any. All I found was bad talent, so I decided, why waste it? We'll do it the reverse. We'll put bad talent on with a couple of good acts. But we knew we would program acts that we were sure would be gonged, but you know something, Art? It didn't always work out that way. Some acts that we were sure would be gonged, they let go, and it amazed me. But we certainly programmed them to be gonged.
 
 [01:54:28] Art Bell:  
 So every now and then they surprised you?

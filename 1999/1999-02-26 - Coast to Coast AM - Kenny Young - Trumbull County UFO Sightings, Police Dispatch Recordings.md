@@ -2431,6 +2431,12 @@ Well, we're thinking. Yeah, we're thinking from our perspective. Of course, we y
 [01:41:00] Art Bell:  
 Our silly perspective as normal people.
 
+[01:41:00] Kenny Young:  
+Tried to get details.
+
+[01:41:02] Art Bell:  
+Mm-hmm.
+
 [01:41:02] Kenny Young:  
 Yeah.
 
@@ -3647,7 +3653,13 @@ Yeah, I don't buy any of that. West of the Rockies, you're on the air with Kenny
 I'm in Hollywood, California.
 
 [02:28:48] Art Bell:  
-Hollywood. Hollywood. Yes, sir.
+Hollywood.
+
+[02:28:49] Caller 8:  
+Yep.
+
+[02:28:49] Art Bell:  
+Hollywood. Yes, sir.
 
 [02:28:50] Caller 8:  
 Yep, where the movies are done. This is incredible. It just sounds like some off a movie here, and-

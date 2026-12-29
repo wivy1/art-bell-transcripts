@@ -1543,7 +1543,7 @@ Oh, without question. I agree. It is clueless. I'm not disputing this. I mean, i
 No, we don't. Wildcard line, you're on the air with Robert Zimmerman. Good morning.
 
 [02:00:43] Caller 7 (Wally):  
-Yes, I hope I'm on the air.
+Yes, I hope I'm on, on, on the air.
 
 [02:00:45] Art Bell:  
 That's what I said. On the air has meaning.

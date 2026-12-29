@@ -318,10 +318,10 @@ World War Z.
 Okay, World War Z. Everything about that movie. When we hear about a movie that we've seen before, we know it. We know the emotions behind the movie. We know the storyline. We know who the actors are. We knew what they, what everything was going through. So that entire movie, since you've seen it, is in there in your mind, right? The feeling.
 
 [00:59:22] Art Bell:  
-Yes, that is.
+Yes, that is. Yes.
 
 [00:59:24] Jim Sparks:  
-Yes. Okay. Now they can flash a symbol, and you can get a two-hour movie, but it wouldn't be a movie. You can take, they can take a two-hour event and put it in front of you quickly, and you'll have the whole movie, if it were a movie, which they don't do movies, but any kind of an event in your mind. So that was a very positive thing. So that that was something that I noticed for us down the road, and that's something that took you know years of me resisting them in the beginning and trying to run away from them to even learn anything. So I couldn't have been a worse pupil because I didn't want anything to do with them. In fact, I was hell bent on. You know, I actually wanted to kill one if I had the opportunity to, which I did. And then you'll see.
+Okay. Now they can flash a symbol, and you can get a two-hour movie, but it wouldn't be a movie. You can take, they can take a two-hour event and put it in front of you quickly, and you'll have the whole movie, if it were a movie, which they don't do movies, but any kind of an event in your mind. So that was a very positive thing. So that that was something that I noticed for us down the road, and that's something that took you know years of me resisting them in the beginning and trying to run away from them to even learn anything. So I couldn't have been a worse pupil because I didn't want anything to do with them. In fact, I was hell bent on. You know, I actually wanted to kill one if I had the opportunity to, which I did. And then you'll see.
 
 [01:00:11] Art Bell:  
 Trust me, I understand the feeling. You know, you. It is such a violation of any human being to be abducted like that. That feelings of wanting to kill. Oh yes, I understand that very well indeed, Jim.
@@ -450,7 +450,13 @@ No, but these were other human beings. So did you run to any of them to check th
 Yeah, exactly. There was - some of them were moaning. There was this one particular girl, woman. She had blonde hair. She was in the fetal position, and she was rocking back and forth, so she was able to do that. And she was crying. She was scared. And then this telepathic voice from the alien said, "Calm her." And the first thing that came to my mind was, "What is it? I got a job? What are you giving me a job here?" I got a job.
 
 [01:30:36] Art Bell:  
-Sounds like it. Yes. Yeah.
+Sounds like it. Yes.
+
+[01:30:37] Jim Sparks:  
+Okay.
+
+[01:30:37] Art Bell:  
+Yeah.
 
 [01:30:38] Jim Sparks:  
 Yeah. Yeah. You know, I wrote this again. If they, a lot of these things are much more detailed. And you know, I guess it's a plug for the Keepers, but you know they can go on to `jim-sparks.com`, and I put a lot more detail in between, you know, from here to where we are, and I committed all of this to memory, and I did it for that reason. But anyway,

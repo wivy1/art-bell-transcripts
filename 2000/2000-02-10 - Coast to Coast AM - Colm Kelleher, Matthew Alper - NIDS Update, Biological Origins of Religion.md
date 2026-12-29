@@ -1896,7 +1896,7 @@ Okay, that's the answer, and here's the break. All right, Matthew, I have a frie
 Okay.
 
 [02:24:17] Art Bell:  
-All right, here it comes. From my perspective, I would propose that we are wired to worship. Whether it is God, an entertainment celebrity, a sports figure, an idol, and so forth, our neurophysiology predicates and potentiates this process of adoration. In other words, atheists still engage in this, but it is generally expressed in a secular manner, the global dominance of the concept of God, I believe, reflects in part the commonly shared human need for answers to questions for which we can find no other explanation. However, this in no way negates the existence of the soul, of God, of ETS, or anything else that we cannot measure with our three-dimensional yardstick. Absence of evidence is not evidence for absence.
+All right, here it comes. From my perspective, I would propose that we are wired to worship. Whether it is God, an entertainment celebrity, a sports figure, an idol, and so forth, our neurophysiology predicates and potentiates this process of adoration. In other words, atheists still engage in this, but it is generally expressed in a secular manner. The global dominance of the concept of God, in quotes, I believe, reflects in part the commonly shared human need for answers to questions for which we can find no other explanation. However, this in no way negates the existence of the soul, of God, of ETS, or anything else that we cannot measure with our three-dimensional yardstick. Absence of evidence is not evidence for absence.
 
 [02:25:21] Matthew Alper:  
 Okay, is that the end of the letter?

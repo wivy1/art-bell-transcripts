@@ -26,10 +26,10 @@ Well, and that sounds pretty bogus to me to begin with, because the Secret Servi
 And so they'd be very unlikely to ever do anything like this,
 
 [00:05:12] Jim Marrs:  
-Unless it was part of some hidden
+Unless it was part of some hidden plan.
 
 [00:05:16] Art Bell:  
-Here we go. Is there more to all of this than is apparent on the surface, Jim? Give us your reading.
+Well, here we go. Is there more to all of this than is apparent on the surface, Jim? Give us your reading.
 
 [00:05:27] Jim Marrs:  
 Well, I'll just quote President Franklin Roosevelt, who was quoted as saying, "When it comes to politics, nothing just happens. There's always some plan." Somebody's got an objective behind anything that goes on. And when these things start coming out, I mean, the idea of President Clinton having an affair, you know, I don't know. Just right off the top of my head, I want to say, so what? Ike Eisenhower had an affair, you know. Winston Churchill had an affair. So what? The question is, can he do the job? You know, and what is going on? Now, of course, this one has an added problem because now they've really got a legal hook. If they can prove that he suborned testimony, then you know they've got something that they can really come at him with.

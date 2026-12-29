@@ -37,13 +37,13 @@ And the weather's been really bad here. We've had lots of snow, like everyone el
 How cold up there?
 
 [00:16:31] Caller 1:  
-Well, do you know your Celsius and Fahrenheit?
+Well, do you know your Celsius and Fahrenheits? It's-
 
 [00:16:35] Art Bell:  
-Not real well. And please don't send me scales, everybody. I've tried to resist learning, but well,
+No, not real well. And please don't send me scales, everybody. I've tried to resist learning, but-
 
 [00:16:41] Caller 1:  
-In American it's 25 degrees, and I live near it's near Buffalo, and so you know.
+It- well, in American it's 25 degrees, and I live near it's near Buffalo, and so you know.
 
 [00:16:48] Art Bell:  
 You mean 25 degrees below zero?

@@ -950,7 +950,13 @@ Oh, I don't know what year. It's illegal. Can't listen to cordless phones.
 Surely you jest, right?
 
 [00:58:52] Harold Ort:  
-No, I'm not. No, no, you can't listen to cordless phones. Wow. Bad news, right?
+No, I'm not. No, no, you can't listen to cordless phones.
+
+[00:58:56] Art Bell:  
+Wow.
+
+[00:58:56] Harold Ort:  
+Bad news, right?
 
 [00:58:57] Art Bell:  
 Wow.
@@ -1373,10 +1379,16 @@ A lot of it and a lot of backup batteries and a lot of you know, but that is it 
 Yeah,
 
 [01:20:20] Art Bell:  
-Yeah. We certainly don't want to move the other way. This nation runs by emergency. I mean, when we have an emergency, then we do something. And I know it's going to be the cost of gasoline going through the roof and oil, heating oil and all you know, gas and natural gas and all the rest of it is going to go through the roof. Oh yeah. And then we'll begin to do something about it. But then, are only temporarily.
+Yeah. We certainly don't want to move the other way. This nation runs by emergency. I mean, when we have an emergency, then we do something. And I know it's going to be the cost of gasoline going through the roof and oil, heating oil and all you know, gas and natural gas and all the rest of it is going to go through the roof.
 
-[01:20:45] Harold Ort:  
-It's like my Saudi thing. I could have sold a million radios over there, but that was a glitch on the radar screen, a little anomaly, if you will, you know. And now it's in a downturn. You know, now you know you have a major emergency in ham radios. Oh my God! Everybody, all the media in the world wants to visit your ham shack.
+[01:20:42] Harold Ort:  
+Oh yeah.
+
+[01:20:42] Art Bell:  
+And then we'll begin to do something about it. But not until-
+
+[01:20:44] Harold Ort:  
+But then, Art, only temporarily. It's like my Saudi thing. I could have sold a million radios over there, but that was a glitch on the radar screen, a little anomaly, if you will, you know. And now it's in a downturn. You know, now you know you have a major emergency in ham radios. Oh my God! Everybody, all the media in the world wants to visit your ham shack.
 
 [01:21:02] Art Bell:  
 I know.
@@ -1859,7 +1871,13 @@ Certainly is. Good morning, everybody. Harold Ort, Popular Communications editor
 All right, we're going to do one more segment with Harold Ort, and then we are going to do open line. So stand by for that. Have you ever wondered about listening to space? Well, guess what? You can, can't you, Harold?
 
 [01:47:38] Harold Ort:  
-Oh yes, you can. A brand new column in the magazine, the Space Monitor. Keith Stein has been writing, my God, for years, and he knows more about monitoring space stations and shuttles and those high flying secret aircraft than Bill Clinton does. A lot of other things. We, matter of fact, the frequency. I'm going to give folks a frequency tip. The frequency tip of the day, Even if you have a scanner, International Space Station, you know, have the hams up there. Oh yes. Downlink, a downlink frequency. If you want to hear some of the hams up there, 145.8. And if you are a ham, you can uplink at 144.49 in the U.S. In Australia, what was it? 145.20 for Europe.
+Oh yes, you can. A brand new column in the magazine, the Space Monitor. Keith Stein has been writing, my God, for years, and he knows more about monitoring space stations and shuttles and those high flying secret aircraft than Bill Clinton does. A lot of other things. We, matter of fact, the frequency. I'm going to give folks a frequency tip. The frequency tip of the day, Even if you have a scanner, International Space Station, you know, have the hams up there.
+
+[01:48:06] Art Bell:  
+Oh yes.
+
+[01:48:06] Harold Ort:  
+Downlink, a downlink frequency. If you want to hear some of the hams up there, 145.8. And if you are a ham, you can uplink at 144.49 in the U.S. In Australia, what was it? 145.20 for Europe.
 
 [01:48:21] Art Bell:  
 And talk to them.
@@ -2129,7 +2147,13 @@ The ultimate DX, right? The ultimate 50 kilowatts.
 Yeah, the ultimate jail sentence and license loss and fired from job and you name it, but I came that close, Harold.
 
 [02:05:17] Harold Ort:  
-And, Art, we wouldn't be able to get a job tuning a radio, let alone working on it. You couldn't install a radio in a car for GM. No? I know. I've known folks that did that at a small daytimer. It was 250 at night, a kilowatt day, graveyard, and they would forget for oh for an hour or two after sunset, maybe conveniently forget to. And you know, you get a call from 500 miles away.
+And, Art, we wouldn't be able to get a job tuning a radio, let alone working on it. You couldn't install a radio in a car for GM. You know?
+
+[02:05:28] Art Bell:  
+I know.
+
+[02:05:29] Harold Ort:  
+I've known folks that did that at a small daytimer. It was 250 at night, a kilowatt day, graveyard, and they would forget for oh for an hour or two after sunset, maybe conveniently forget to. And you know, you get a call from 500 miles away.
 
 [02:05:46] Art Bell:  
 Oh, I know. I know, but imagine doing that with 50 kW. You bet. Man, well, listen, Harold, tell everybody how they can get your magazine. Of course, on the internet, we have a- on my website we have a link right now, so they could get it that way. Otherwise, if they want to get Popular Communications and start to get informed, the easy way, how do they do it?
@@ -3398,7 +3422,13 @@ Okay, but first, did you see the Discovery Channel's UFO over Illinois?
 I saw quite a bit of it.
 
 [03:06:27] Caller 15 (Glenn):  
-Yes, I just thought you may have been interested in that since it was very similar to the to your sighting.
+Yes, I just thought you may have been interested in that since it was
+
+[03:06:31] Art Bell:  
+Absolutely.
+
+[03:06:31] Caller 15 (Glenn):  
+Very similar to your sighting.
 
 [03:06:33] Art Bell:  
 Yep. What? Yes. Oh, I know. I know all about it. Anyway, what did you see?
@@ -3920,7 +3950,13 @@ Yes, sir. I am. Hope you can hear me well.
 Well, I hear you fairly well. You go right ahead.
 
 [03:29:04] Caller 23:  
-Yes, sir. I was- I'm a truck driver also, and the other day it was middle of the day, probably around noon, and I was driving down a back road, well, kind of a highway, just not with a lot of traffic or anything. But just kind of staring out at the road in front of me, and I kind of see a clear object come over across the front of my truck. Oh. And all of a sudden, I see it just kind of explode, kind of, and I get a mist on my windshield. And I started thinking that it must have been one of your rods that your friend talked about.
+Yes, sir. I was- I'm a truck driver also, and the other day it was middle of the day, probably around noon, and I was driving down a back road, well, kind of a highway, just not with a lot of traffic or anything. But just kind of staring out at the road in front of me, and I kind of see a clear object come over across the front of my truck.
+
+[03:29:30] Art Bell:  
+Oh.
+
+[03:29:30] Caller 23:  
+And all of a sudden, I see it just kind of explode, kind of, and I get a mist on my windshield. And I started thinking that it must have been one of your rods that your friend talked about.
 
 [03:29:45] Art Bell:  
 Oh, you think you saw an exploding rod?

@@ -1858,7 +1858,13 @@ Hey, I have two things. One about Russia. This first one about: Have you read th
 No.
 
 [02:29:30] Caller 18:  
-Oh, okay. Well, the first one, maybe if I get a chance, I can fax them over. The first one broke on the 2nd of January, and that came out that there was, you know, rumors that were circulating in the Vatican that there's been pressure on the Pope because of his age, obviously, to step down. Yeah. Then the next week, what happened was, or actually this week, was this bishop in Germany came out publicly. Now this is unheard of, and you know, he questioned the Pope's, you know, ability to run the Vatican, and there was a big, huge uproar. Well, today another article. It's like you know they're kind of setting up the pace, and today they came out with an article that said you know most likely after his he does his jubilee two thousand ceremonies, that it looks like he's going to just step down. It reminded me of Father Malachi Martin because I could just can you just imagine the machinations and the political maneuvering going around in the Vatican?
+Oh, okay. Well, the first one, maybe if I get a chance, I can fax them over. The first one broke on the 2nd of January, and that came out that there was, you know, rumors that were circulating in the Vatican that there's been pressure on the Pope because of his age, obviously, you know, to step down.
+
+[02:29:44] Art Bell:  
+Yes.
+
+[02:29:44] Caller 18:  
+Then the next week, what happened was, or actually this week, was this bishop in Germany came out publicly. Now this is unheard of, and you know, he questioned the Pope's, you know, ability to run the Vatican, and there was a big, huge uproar. Well, today another article. It's like you know they're kind of setting up the pace, and today they came out with an article that said you know most likely after his he does his jubilee two thousand ceremonies, that it looks like he's going to just step down. It reminded me of Father Malachi Martin because I could just can you just imagine the machinations and the political maneuvering going around in the Vatican?
 
 [02:30:22] Art Bell:  
 Yes, I can. It could be.
@@ -1885,10 +1891,16 @@ Well, now that's in this doctrine. That's a fact now. And the new president, who
 Yeah.
 
 [02:31:25] Caller 18:  
-You know, you can't read it any other way. Yeah,
+You know, you can't read it any other way.
 
 [02:31:26] Art Bell:  
-There's a change underway in Russia right now, and they're it's moving in reverse, and we're probably going to have another cold war.
+Yeah, there's a change underway in Russia right now, and they're
+
+[02:31:29] Caller 18:  
+It's huge.
+
+[02:31:29] Art Bell:  
+Moving in reverse, and we're probably going to have another cold war.
 
 [02:31:34] Caller 18:  
 Yeah, I think you're. I mean, when you get a chance to read the fax, it's right there in black and white.

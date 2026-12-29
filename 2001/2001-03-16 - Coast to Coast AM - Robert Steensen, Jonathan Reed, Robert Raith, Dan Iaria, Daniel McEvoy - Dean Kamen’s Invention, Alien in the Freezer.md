@@ -647,10 +647,10 @@ He goes, "How do you do that?" You know, I really don't know. And he tried. He s
 And somehow you managed to actually speak to the president-
 
 [01:04:42] Robert Steensen:  
-Face to face.
+Face to face, yes.
 
-[01:04:42] Art Bell:  
-Yes. Yeah. There's a you know there's a religious fellow who does that at every inauguration. CNN covered that. Somehow he always gets to the president, despite the Secret Service's best efforts. He gets right up and shakes hands with the president. Incidentally, folks, the picture of Dean Kamen that we've got a link to, assuming that link is still up and they don't yank it. We've saved the photograph if they do. The picture is of Dean Kamen himself sitting in it next to President Clinton. Correct, Robert?
+[01:04:43] Art Bell:  
+Yeah. There's a you know there's a religious fellow who does that at every inauguration. CNN covered that. Somehow he always gets to the president, despite the Secret Service's best efforts. He gets right up and shakes hands with the president. Incidentally, folks, the picture of Dean Kamen that we've got a link to, assuming that link is still up and they don't yank it. We've saved the photograph if they do. The picture is of Dean Kamen himself sitting in it next to President Clinton. Correct, Robert?
 
 [01:05:12] Robert Steensen:  
 That is absolutely correct.

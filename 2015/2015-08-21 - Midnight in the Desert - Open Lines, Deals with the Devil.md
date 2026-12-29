@@ -652,7 +652,7 @@ Well, you know what I think. Here's what I think. Right now, we're going through
 Yeah, that's, and there could be a yeah. I'm just going back to the whole like people experiencing also humanoid.
 
 [00:35:21] Art Bell:  
-I think we'll all be grays, sir, with somewhat Asian eyes. Think about it. Yeah. I mean, if we continue intermarrying the way we're doing, we will be grays with somewhat Asian eyes, and I'll leave that thought with you.
+I think, I think we'll all be grays, sir, with somewhat Asian eyes. Think about it. Yeah. I mean, if we continue intermarrying the way we're doing, we will be grays with somewhat Asian eyes, and I'll leave that thought with you.
 
 [00:35:38] Caller 7 (Tom):  
 Yeah, and the atmosphere of the Earth could have changed. Could change by then that you know. Yeah, I mean that's evolution.
@@ -2066,7 +2066,7 @@ And she actually told me that she lived in that house.
 And everything is fine.
 
 [01:24:18] Caller 23 (Mike):  
-Everything is fine now, but the weird thing is, is that when she lived there, because I asked her tonight, I go, "When you lived in that house, did you see anything weird?" And she goes, "Yeah." She goes, "We could see Jesus in the wall in the paint, and everybody that come over could see Jesus in the paint too."
+Everything is fine now, but the weird thing is, is that when she lived there, because I asked her tonight, I go, "When you lived in that house, did you see anything weird?" And she goes, "Yeah." She goes, "We could see Jesus in the wall in the paint, and everybody that come up- come over could see Jesus in the paint too."
 
 [01:24:37] Art Bell:  
 Well, maybe somebody had a picture of Jesus up and tried to paint over it and didn't succeed.

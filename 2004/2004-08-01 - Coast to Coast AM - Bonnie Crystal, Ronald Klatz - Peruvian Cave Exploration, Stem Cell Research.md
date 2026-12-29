@@ -1975,7 +1975,13 @@ In France, right now, they are doing work in animals that have the equivalent of
 Yes.
 
 [02:22:14] Ronald Klatz:  
-And they've taken these animals and injected stem cells into the knee joints, and been able to grow new cartilage, new chondral cartilage in the knee joint, and essentially repair the knee with stem cells. Not perfect yet, but very encouraging.
+And they've taken these animals and injected stem cells into the knee joints, and been able to grow new cartilage, new chondral cartilage in the knee joint, and essentially repair the knee with stem cells. Not perfect yet,
+
+[02:22:33] Art Bell:  
+That's so amazing.
+
+[02:22:33] Ronald Klatz:  
+But very encouraging.
 
 [02:22:37] Art Bell:  
 It sure is.

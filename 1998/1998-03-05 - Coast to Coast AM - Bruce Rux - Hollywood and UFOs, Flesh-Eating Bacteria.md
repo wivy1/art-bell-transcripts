@@ -68,7 +68,13 @@ This has accurate mind control information in it concerning hypnosis, suppressio
 I had last night on this program. I don't know whether you heard him, a DoD DIA veteran who was here talking about this kind of thing and actually remote viewing. But we were talking about MKUltra and mind control experiments, and he assured me, assured me, that our government, though they might have at one time done something like that with MKUltra, which he had to cop to, that we are doing nothing of the sort now. Not a chance.
 
 [00:07:27] Bruce Rux:  
-Well, personally, that's probably not true. It was a very successful project. What more than likely happened? I mean, theoretically, they stopped it with MKUltra in what was it, 1963? I think. Right. But we were hearing about it in the Church Committee hearings in the 1970s, and George Bush was shredding all the documents on that at the time. So you know that they're hiding some stuff concerning that, and I'm pretty sure that, like the remote viewing program, it might have been officially terminated at some level. But when they officially terminate any successful project, all they do is shuffle it over to some other department, give it a new name.
+Well, personally, that's probably not true. It was a very successful project. What more than likely happened? I mean, theoretically, they stopped it with MKUltra in what was it, 1963? I think.
+
+[00:07:38] Art Bell:  
+Right.
+
+[00:07:39] Bruce Rux:  
+But we were hearing about it in the Church Committee hearings in the 1970s, and George Bush was shredding all the documents on that at the time. So you know that they're hiding some stuff concerning that, and I'm pretty sure that, like the remote viewing program, it might have been officially terminated at some level. But when they officially terminate any successful project, all they do is shuffle it over to some other department, give it a new name.
 
 [00:07:59] Art Bell:  
 That's right. That's exactly right, Bruce, and I happen to believe that firmly. In other words, with respect to remote viewing, if it worked, despite the politics and whatever else might have officially killed it, If it worked, there is no way that our CIA, NSA types are not still doing it. I mean, if it's effective, they'd never drop it. They'd never drop it, and I'm sure the same goes for mind control. How much do you know about mind control?
@@ -474,7 +480,13 @@ That's right.
 We have increased bureaucracy. We have increased security, and we have these people studying UFOs. We have Project Blue Book. Yes, exactly. Oh, by the way, I did some quick checking. Project Twinkle was not 1953-54. They had a recurrence then. Originally, it was 1948.
 
 [00:28:46] Art Bell:  
-It was a recurrence. Right. All right. Now, what about the modern genre of films? For example, Men in Black, Independence Day. I could go on and on. Let us talk about Independence Day now. More evil space invaders, right? The one really cool thing that I enjoyed about that movie more than any other was there was no messing around, other than the baloney about the president going to Area 51 at the end and not having any idea about it. The aliens came down, their spaceships, size of cities, hovering over cities. Right. And they had no agenda other than to kill us. Right. That's all. They didn't want anything from us. They didn't issue any ultimatums. They didn't. The best scene in the movie, Reetha, is what do you want from us? They didn't want you to die. That's exactly right. They didn't snap up Earth girls. None of that. Just boom, we're going to kill you. Mm-hmm. And I thought, you know, that was pretty realistic. That part of the movie. But I bet you see that too as exactly just more of that agenda thing.
+It was a recurrence. Right. All right. Now, what about the modern genre of films? For example, Men in Black, Independence Day. I could go on and on. Let us talk about Independence Day now. More evil space invaders, right? The one really cool thing that I enjoyed about that movie more than any other was there was no messing around, other than the baloney about the president going to Area 51 at the end and not having any idea about it. The aliens came down, their spaceships, size of cities, hovering over cities. Right. And they had no agenda other than to kill us. Right. That's all. They didn't want anything from us. They didn't issue any ultimatums. They didn't. The best scene in the movie, Reetha, is what do you want from us? They didn't want you to die. That's exactly right. They didn't snap up Earth girls. None of that. Just boom, we're going to kill you.
+
+[00:29:40] Bruce Rux:  
+Mm-hmm.
+
+[00:29:41] Art Bell:  
+And I thought, you know, that was pretty realistic. That part of the movie. But I bet you see that too as exactly just more of that agenda thing.
 
 [00:29:53] Bruce Rux:  
 Well, see, there's a conflict here. You get differing reports, and they're strongly differing reports. You either get a bunch of people who kind of throw out the same practically rehearsed line that says we're just lab rats to them, and in fact there was a National Geographic's topic they did an abduction thing which was not very thoroughly researched, and every single person that got up would say, oh we're just lab rats to them, we're just lab rats to them, we're just lab rats, and every single one of them said it. It was like they'd rehearsed it, and I thought, you know, look, there are other people with different reports out there. Antonio Villas Boas, the first recorded abduction in the modern age, didn't feel at all like that, and neither did Travis Walton, neither did Betty and Barney Hill. They were scared, but once they got things in perspective, they adjusted to it and they were all right.
@@ -626,7 +638,13 @@ All right, Bruce. Imagine for me that there is a new president. He takes the oat
 That would be his first real private National Security Council meeting when they actually sit him down and say, "Guess what? We've all been privy to this for a while, and we don't tell all of our elected officials this because they don't need to know." But you do. This is exactly what happened with the Manhattan Project when FDR died. His vice president didn't know anything about it, and suddenly there's Truman taking office, and they took him into their confidence immediately and said, "Guess what? We have this thing in development. It's just about ready, and we need to know whether to drop it or not." So I'm sure it's pretty much the same thing when our new elected official comes in. They sit him down and explain to him that yes, UFOs are real. You may or may not have suspected that they are visiting us on a regular basis. They sabotage our military bases on a regular basis. They abduct, hypnotize, and mind control a substantial number of the population for reasons not entirely clear, but probably toward purposes of continuance of sabotage activity against our nuclear and defense sites. There are people who think that.
 
 [00:38:30] Art Bell:  
-All right, all right. Okay. Make me the president. I'm the president, and I'm going to look at you and I'm going to say, Look here, son. I was just elected by 43% of the people out there. Mm-hmm. That's a mandate, son. Now, I'm an elected official. The I represent the American people. They have a right to know this. Why can't I tell them?
+All right, all right. Okay. Make me the president. I'm the president, and I'm going to look at you and I'm going to say, Look here, son. I was just elected by 43% of the people out there.
+
+[00:38:41] Bruce Rux:  
+Mm-hmm.
+
+[00:38:42] Art Bell:  
+That's a mandate, son. Now, I'm an elected official. The I represent the American people. They have a right to know this. Why can't I tell them?
 
 [00:38:51] Bruce Rux:  
 You'll look like a stupid ass if you do. Not a single one of us will defend you. We will all will laugh at you. Our people in the press are going to laugh at you, and we're just going to make a real circus out of it. You'll lose your credibility overnight.
@@ -1483,10 +1501,10 @@ Oh no, I know that. I'm just saying. I'm just saying in real life, it isn't goin
 All right.
 
 [01:25:01] Caller 5:  
-What I'm saying. All right.
+What I'm saying is-
 
-[01:25:03] Art Bell:  
-Listen, listen. Let Bruce respond, Bruce.
+[01:25:02] Art Bell:  
+All right. Listen, listen. Let Bruce respond, Bruce.
 
 [01:25:06] Bruce Rux:  
 Well, the point is, Les. He was trying to tell you under a period of conditioning. If you combine that with narcosynthesis, when the CIA did have success with this kind of project, what's in their records? What they did was convince someone that a friend of hers was actually an enemy, and at that point, she did actually fire on that person with blanks and did not have any memory of it later. At least according to the official CIA documents on it. And I did that with every single person in the population.
@@ -1600,7 +1618,13 @@ He's the guest.
 Sorry. Right.
 
 [01:28:56] Caller 6:  
-He was talking about how Hollywood's been portraying a lot of different things about aliens and us accepting them and things like that. Yes. We get people talking about hybrids too, and I was just wondering what he thought. Maybe there might be people hybrids already in the Hollywood scene, preparing us for what might be coming.
+He was talking about how Hollywood's been portraying a lot of different things about aliens and us accepting them and things like that.
+
+[01:29:06] Art Bell:  
+Yes.
+
+[01:29:06] Caller 6:  
+And we get people talking about hybrids too, and I was just wondering what he thought. Maybe there might be people hybrids already in the Hollywood scene, preparing us for what might be coming.
 
 [01:29:21] Art Bell:  
 Another words, are there actually aliens in Hollywood?

@@ -179,10 +179,10 @@ And the assumption is that we'll be able to ask those questions and they'll educ
 Well, recalling the Prime Directive, if you look at what we have done here on Earth, you know, reality when we have met people who have been isolated from the world until one sudden day when they're found in the middle of a jungle somewhere, we destroy them.
 
 [00:17:55] Leonard Nimoy:  
-Yeah. Right.
+Yeah. Right. Right.
 
 [00:17:58] Art Bell:  
-Right. So I don't know. Listen, on a lighter note, you did some music stuff, didn't you?
+So I don't know. Listen, on a lighter note, you did some music stuff, didn't you?
 
 [00:18:04] Leonard Nimoy:  
 Yeah, I have dabbled with music in my time. Where are you going with this?
@@ -791,7 +791,13 @@ Well, I know I'm definitely one of your Warp Nine fans out here. Your show is on
 Thank you. Well, anyway, as a result of all that, Dreamland is now written in concrete for Chicago, so it's on the way.
 
 [00:58:56] Caller 7 (Gary):  
-Oh, that's most excellent. Yes. Yeah, I just wanted to cover a couple things about that new artificial intelligence out there. That sounds like to me, it might scare your audience out there a little bit. It sounds like maybe the beginning of a Terminator kind of movie deal. If you hook that guy up with the internet, look up.
+Oh, that's most excellent.
+
+[00:58:57] Art Bell:  
+Yes.
+
+[00:58:58] Caller 7 (Gary):  
+Yeah, I just wanted to cover a couple things about that new artificial intelligence out there. That sounds like to me, it might scare your audience out there a little bit. It sounds like maybe the beginning of a Terminator kind of movie deal. If you hook that guy up with the internet, look up.
 
 [00:59:17] Art Bell:  
 Well, here's a question for you. All right, if we allow an artificial intelligence, in other words, this is a machine that will begin to grow itself. It will begin to literally rewrite it and develop its own neural pathways, and it will begin to grow up. Now, it's a bad. We don't know yet. It's a machine. It's it will eventually have our capabilities minus.
@@ -1073,7 +1079,13 @@ Well, I think we'd have a very definite decrease in crime. I'm one of these peop
 Well, it may be you see that an artificial intelligence without compassion would feel just exactly the same way. So things would change. It might be all right, or it might be a disaster. I'm not sure.
 
 [01:12:11] Caller 10 (Floyd):  
-Yeah, we're not sure. I have one question for you. Yes, sir. Before we get off, before you cut me off.
+Yeah, we're not sure. I have one question for you.
+
+[01:12:14] Art Bell:  
+Yes, sir.
+
+[01:12:15] Caller 10 (Floyd):  
+Before we get off, before you cut me off.
 
 [01:12:17] Art Bell:  
 Sure.
@@ -1808,13 +1820,19 @@ Thank you so much.
 Thank you, Charles. Charles Ostman, expert on nanotechnology, and the kind of thing they're actually-I was going to say-getting getting ready to turn on the kind of thing they just turned on. Artificial intelligence. What do you think?
 
 [02:05:44] Art Bell:  
-Well, I've got an interesting fax here from Clint in Bismarck, North Dakota. We'll get to it here in a second. Now we'll get to it now. "Hi, Art, I've called in a few times, even emailed you a couple of tidbits, but nothing like this. We recently installed a weather camera on the roof of the TV station that I work for. We named the camera Steve. Overnight, I was zooming in on a shot of the moon with Steve when all of a sudden I witnessed an object, a bright glowing dot, traveling just above the moon in the night sky. I had a tape rolling at the time and captured the object on videotape. I dismiss and still do the object as a man-made satellite because I think its motion appears linear. The way the light reflects from the object, however, does not make sense. I've shown it to a couple of guys from our engineering department, and they both argue its apparent placement in the sky is much higher than a satellite. They maintain it is instead much closer to the moon than it is to Earth, based on the way its brightness is affected as it nears and passes the moon. Since I work overnight at a TV station, I have the capability to put the whole thing, just a few seconds really, at normal and slow speed into a QuickTime or AVI file for you. If you would like them for inspection, please email me." Well, yes, of course. Clint, what I would advise you to do is to put it in an AVI file and send it to my webmaster. He is. His email address is Keith R. That's K. It's all lowercase stuff here. K E I T H, Keith R, as in radio, at `primenet.com`. In fact, everybody out there should send Keith R at `primenet.com` a message and say hi. He loves it when that happens. But you particularly should do that, Clint. And sure, we'll put it up there for everybody to see. Now, generally, satellites, polar satellites, can only be viewed about an hour before sunrise, something like that. They're low in orbit, two, three hundred miles typically, and of course they see the sun before we do, and it reflects at that point, and you're able to see them. Try it, go out about an hour before sunrise and watch the north south directions and clear across the top of the sky, and you will find any number, actually a large number of satellites moving in a very linear fashion, traversing the sky, and they generally can be seen when they see the sun and we don't, and that's about an hour before it comes up. If you would like the feeling of never being the same again, you're going to want to listen tomorrow night. I have booked. I told you there would be some surprises coming this week. Tomorrow night, I held open because booked is Dr. John Alexander and Colonel Philip J. Corso, who wrote The Day After Roswell. And when I tell you that after listening to Colonel Corso, you will not be the same, I really mean it. You will believe him Because he is believable, and he will tell you things that will change the way you look at everything around you, including the technology that's racing ahead, at the pace it is. I'm telling you, don't miss it tomorrow night. Colonel Corso's book, The Day After Roswell, I believe, will debut at about number twelve on the bestseller list. So he'll be here tomorrow night, along with Dr. Alexander. And then to fill you in on what's coming for the balance of the week, Thursday night, Friday morning, Jim Keith will be here, who will be talking to you about the Men in Black. It's a serious book. In fact, it's a casebook on the Men in Black. What does that mean? A casebook? That means actual instances of appearances of and documented presence of the Men in Black. Should be very interesting. Friday night, Saturday morning, for at least a period of time. Richard C. Hoagland. That will be the 26th, and it will be the concluding day of his forecast of interesting events to occur between the 20th and the 26th. So, kind of what we're into for this week. West of the Rockies, you're on the air.
+Well, I've got an interesting fax here from Clint in Bismarck, North Dakota. We'll get to it here in a second. Now we'll get to it now. "Hi, Art, I've called in a few times, even emailed you a couple of tidbits, but nothing like this. We recently installed a weather camera on the roof of the TV station that I work for. We named the camera Steve. Overnight, I was zooming in on a shot of the moon with Steve when all of a sudden I witnessed an object, a bright glowing dot, traveling just above the moon in the night sky. I had a tape rolling at the time and captured the object on videotape. I dismiss and still do the object as a man-made satellite because I think its motion appears linear. The way the light reflects from the object, however, does not make sense. I've shown it to a couple of guys from our engineering department, and they both argue its apparent placement in the sky is much higher than a satellite. They maintain it is instead much closer to the moon than it is to Earth, based on the way its brightness is affected as it nears and passes the moon. Since I work overnight at a TV station, I have the capability to put the whole thing, just a few seconds really, at normal and slow speed into a QuickTime or AVI file for you. If you would like them for inspection, please email me." Well, yes, of course. Clint, what I would advise you to do is to put it in an AVI file and send it to my webmaster. He is. His email address is Keith R. That's K. It's all lowercase stuff here. K E I T H, Keith R, as in radio, at `primenet.com`. In fact, everybody out there should send Keith R at `primenet.com` a message and say hi. He loves it when that happens. But you particularly should do that, Clint. And sure, we'll put it up there for everybody to see. Now, generally, satellites, polar satellites, can only be viewed about an hour before sunrise, something like that. They're low in orbit, two, three hundred miles typically, and of course they see the sun before we do, and it reflects at that point, and you're able to see them. Try it, go out about an hour before sunrise and watch the north south directions and clear across the top of the sky, and you will find any number, actually a large number of satellites moving in a very linear fashion, traversing the sky, and they generally can be seen when they see the sun and we don't, and that's about an hour before it comes up. If you would like the feeling of never being the same again, you're going to want to listen tomorrow night. I have booked. I told you there would be some surprises coming this week. Tomorrow night, I held open because booked is Dr. John Alexander and Colonel Philip J. Corso, who wrote The Day After Roswell. And when I tell you that after listening to Colonel Corso, you will not be the same, I really mean it. You will believe him Because he is believable, and he will tell you things that will change the way you look at everything around you, including the technology that's racing ahead, at the pace it is. I'm telling you, don't miss it tomorrow night. Colonel Corso's book, The Day After Roswell, I believe, will debut at about number twelve on the bestseller list. So he'll be here tomorrow night, along with Dr. Alexander. And then to fill you in on what's coming for the balance of the week, Thursday night, Friday morning, Jim Keith will be here, who will be talking to you about the Men in Black. It's a serious book. In fact, it's a casebook on the Men in Black. What does that mean? A casebook? That means actual instances of appearances of and documented presence of the Men in Black. Should be very interesting. Friday night, Saturday morning, for at least a period of time. Richard C. Hoagland. That will be the 26th, and it will be the concluding day of his forecast of interesting events to occur between the 20th and the 26th. So, kind of what we're into for this week. West of the Rockies, you're on the air. Hi.
 
 [02:11:10] Caller 14 (Brian):  
-Hi, Art. Yes. How you doing? This is Brian once again.
+Art!
+
+[02:11:11] Art Bell:  
+Yes.
+
+[02:11:12] Caller 14 (Brian):  
+How you doing? This is Brian once again from the -
 
 [02:11:14] Art Bell:  
-Brian, extinguish your radio, please.
+Brian - Brian, extinguish your radio, please.
 
 [02:11:17] Caller 14 (Brian):  
 I just turned it off.

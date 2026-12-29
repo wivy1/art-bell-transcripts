@@ -2339,7 +2339,13 @@ Yes, sir.
 Would you care to tell us roughly where you're calling from, or not?
 
 [02:19:59] Caller 19:  
-The state of Nevada. The state of Nevada. Yes.
+The state of Nevada.
+
+[02:20:00] Art Bell:  
+The state of Nevada.
+
+[02:20:01] Caller 19:  
+Yes.
 
 [02:20:01] Art Bell:  
 Here in the same state I'm in.
@@ -4098,7 +4104,13 @@ Set it loose. Mass. Set it loose. Mass death.
 Let it go.
 
 [03:10:47] Art Bell:  
-All right. Well, I appreciate the call, and all I guess I can say is, aren't we all glad he's not sitting there? And on that note, to our alien line, I think we've got an alien here. Hello. Hello. Yes, you are an alien, eh?
+All right. Well, I appreciate the call, and all I guess I can say is, aren't we all glad he's not sitting there? And on that note, to our alien line, I think we've got an alien here. Hello.
+
+[03:11:06] Caller 35:  
+Hello.
+
+[03:11:07] Art Bell:  
+Yes, you are an alien, eh?
 
 [03:11:09] Caller 35:  
 Yes, I am. I am from Star System Zero Nine Point Zero Two, Universe Ninety Eight, Galaxy Seven. I'm Commander.

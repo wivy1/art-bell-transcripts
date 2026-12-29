@@ -1223,7 +1223,19 @@ Yep. I just like to make a correction about the J.P. Morgan dying on the Titanic
 Oh, okay. Actually, there was some benefactor of Tesla's that did die on the Titanic, I know that, but it may not have been J.P. Morgan.
 
 [02:16:33] Caller 8 (Mike):  
-Yeah, he actually J.P. Morgan actually had plans to go on the Titanic in 1912, but he was too ill to do it. So he actually died in Rome in 1913, the next year. Okay, so that's what happened.
+Yeah, he actually J.P. Morgan actually had plans to go on the Titanic in 1912, but he was too ill to do it. So he actually died in Rome in 1913.
+
+[02:16:44] Mark McCandlish:  
+Aha.
+
+[02:16:44] Caller 8 (Mike):  
+The next year, so-
+
+[02:16:45] Mark McCandlish:  
+Okay.
+
+[02:16:46] Caller 8 (Mike):  
+So that's what happened to J.P. Morgan.
 
 [02:16:47] Art Bell:  
 All right. Well, we appreciate the correction. Thanks. Thanks. Thank you. But there was a benefactor on the Titanic.

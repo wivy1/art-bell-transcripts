@@ -1840,10 +1840,10 @@ Does your company, Sustainable Partners Inc., is I mean, what do you do? Are you
 Well, we have actually a number of projects. One, we have a major 185-megawatt wind project we're developing in New Mexico with a major utility company. We are also doing research. Some of the more exciting areas are of hydrogen production have to do with making it from algae. The kind of pond scum, kind of little organism.
 
 [01:48:12] Art Bell:  
-Scum.
+Pond scum? Really?
 
-[01:48:15] Harry Braun:  
-Really? Oh, this is exciting stuff because these little algae have an enzyme in them called hydrogenase, which is hydrogen with an A-S-E at the end of it. That makes it an enzyme.
+[01:48:16] Harry Braun:  
+Oh, this is exciting stuff because these little algae have an enzyme in them called hydrogenase, which is hydrogen with an A-S-E at the end of it. That makes it an enzyme.
 
 [01:48:27] Art Bell:  
 Okay.

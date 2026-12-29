@@ -275,10 +275,10 @@ Would it be possible, David, for me using reverse speech, if I had an agenda and
 That's a very good question, of course, and I will give you a very emphatic answer on that one. No, you will not. They aren't there. They don't exist. You cannot find what is not there. I have done tapes in the past where I've gone in with one agenda, thinking something to be true, and come out with exactly the opposite. It's you. What you could probably do is to manipulate the interpretation of the reversals. The reversals themselves are there. How you want to interpret them, maybe is open to some conjecture. That is a-
 
 [00:16:57] Art Bell:  
-When you get to the metaphoric ones, certainly so.
+When you get to the metaphoric ones, certainly so, yes.
 
 [00:16:59] David John Oates:  
-Yes, yeah, but no, you could not go in and find a different outcome. And I would, and I challenge anyone to go and do exactly that.
+Sure, yeah, but no, you could not go in and find a different outcome. And I would, and I challenge anyone to go and do exactly that.
 
 [00:17:09] Art Bell:  
 Well, I can assure you, they will. I'm sure they will. All right, then let's see what you've got.

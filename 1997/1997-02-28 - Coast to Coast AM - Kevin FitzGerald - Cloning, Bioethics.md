@@ -696,10 +696,10 @@ Yeah, I think we've got it. In other words, some agent in the blood.
 Yeah.
 
 [01:22:56] Kevin FitzGerald:  
-Right. Right. That's
+Right. Right. That's being secreted.
 
 [01:22:58] Caller 2 (Steve):  
-Being secreted. Does the blood control aging?
+Does the blood control aging?
 
 [01:23:01] Kevin FitzGerald:  
 Right. No. No. But there, there, there are factors in the blood, as you just mentioned. Yeah. But you see, again, that those factors have to be provided to go into the bloodstream constantly. Those factors are constantly broken down and cleaned out of the body, and
@@ -795,10 +795,28 @@ Well, all right. Having said that, with respect to research going on in the priv
 You mean when you say that, I'm getting the impression that you mean something more secretive or whatever.
 
 [01:35:02] Art Bell:  
-Oh well, indeed I do. Yeah. Okay. Our government's main interest is national security, and that, of course, means right weapons applications. Right,
+Oh well, indeed I do.
+
+[01:35:04] Kevin FitzGerald:  
+Yeah. Okay.
+
+[01:35:04] Art Bell:  
+Our government's main interest is national security,
+
+[01:35:07] Kevin FitzGerald:  
+Mm-hmm.
+
+[01:35:08] Art Bell:  
+And that, of course, means-
+
+[01:35:10] Kevin FitzGerald:  
+Right.
+
+[01:35:10] Art Bell:  
+Weapons applications, usually.
 
 [01:35:12] Kevin FitzGerald:  
-Right. And under that rubric, you know, right, much has been done in the past, which, of course, once it came out into the light, is Something that you know, I think we look at and realize that this was wrong. One of the big issues now, of course, in ethics, has been some of the use of soldiers in nuclear testing that was done somewhat in a way that they were not informed as they should have been about what was going on.
+Right. Right. And under that rubric, you know, right, much has been done in the past, which, of course, once it came out into the light, is Something that you know, I think we look at and realize that this was wrong. One of the big issues now, of course, in ethics, has been some of the use of soldiers in nuclear testing that was done somewhat in a way that they were not informed as they should have been about what was going on.
 
 [01:35:41] Art Bell:  
 Or even more horrifically, when Hazel O'Leary, the Energy Secretary, has to come forward to admit that we fed plutonium to children and pregnant women-that sort of thing. To imagine we did that then, and to project forward to what might be going on in government labs now-that's why I asked you your statement as a generalization in the private sector. Could you, if you project that into what might be going on within government now, are you comfortable?
@@ -843,16 +861,22 @@ Yes,
 And well, it's you know, it just happened to come along. The other thing that was thinking about, as far as death goes, now if they can clone someone, you know, if they can take a single cell, now where does death come from? You know, if you can take a cell, does that person still keep on living?
 
 [01:38:46] Art Bell:  
-Well, yes. The answer is an obvious yes. Correct, doctor. In other words, the removal of one cell or even a number of cells for the purpose of cloning is going to be a rather insignificant event for the person making the donation.
+Well, yes. The answer is an obvious yes. Correct, doctor. In other words, the removal of one cell or even a number of cells for the purpose of cloning is going to be a rather insignificant event for the person making the donation, correct?
 
-[01:39:03] Kevin FitzGerald:  
-Correct. Right. Is your question more along line? Are you thinking that the next person then is a continuation of the first person?
+[01:39:04] Kevin FitzGerald:  
+Right. Is your question more along line? Are you thinking that the next person then is a continuation of the first person?
 
 [01:39:09] Art Bell:  
-Well, he's gone now. Oh,
+Well, he's gone now.
 
 [01:39:11] Kevin FitzGerald:  
-Okay. He was. If that's what he was thinking, I mean, again, we have to stress the point that sure, taking a cell from one person is not going to be something that you're going to really even perhaps notice. But the second person, of course, then is not a continuation of the first. The second is like, as we say, a delayed identical twin, which, of course, is a person in and of his or her own right.
+Oh, okay.
+
+[01:39:11] Art Bell:  
+He was asking-
+
+[01:39:12] Kevin FitzGerald:  
+If that's what he was thinking, I mean, again, we have to stress the point that sure, taking a cell from one person is not going to be something that you're going to really even perhaps notice. But the second person, of course, then is not a continuation of the first. The second is like, as we say, a delayed identical twin, which, of course, is a person in and of his or her own right.
 
 [01:39:34] Art Bell:  
 All right. East of the Rockies, you're on the air with Dr. FitzGerald. Where are you, please?
@@ -1590,7 +1614,13 @@ I know not.
 Well, it was just a thought. You know, I want to say one more thing. Remember a long, a long time ago? Well, no, not a long time ago. Maybe a couple months. A guy called you up, and he said that he was signing the whole show to his deaf friends.
 
 [02:44:40] Art Bell:  
-Oh, signing the show? Yes, I recall that.
+Oh, signing the show?
+
+[02:44:41] Caller 15:  
+Signing, yeah.
+
+[02:44:41] Art Bell:  
+Yes, I recall that. Yes.
 
 [02:44:42] Caller 15:  
 Remember that?
@@ -1611,7 +1641,7 @@ Why don't they hook that piece of equipment onto the internet that show that how
 You want to ask that again?
 
 [02:45:02] Caller 15:  
-Okay, listen. Deaf people have a special phone so they can have phone calls.
+Okay, listen. Deaf people have a special phone so they can have phone calls, right?
 
 [02:45:07] Art Bell:  
 Right. Right.
@@ -1653,10 +1683,16 @@ Huh. Interesting.
 Well, I don't. You know, in a lot of ways, I don't blame him. Whether or not you believe the whole story, faced with what he was and possibly going to jail, charged with a drug lab, losing his property, and all the rest of it, as opposed to an offer, I might have done the same thing. I know it's cowardly. People will say, but that's easy to say from an easy chair sitting by your radio. You know what a coward.
 
 [02:46:59] Caller 16 (John):  
-Right. Right.
+Right.
 
 [02:46:59] Art Bell:  
-Was a good story anyway. Yeah, it was.
+Right?
+
+[02:46:59] Caller 16 (John):  
+Was a good story anyway.
+
+[02:47:01] Art Bell:  
+Yeah, it was.
 
 [02:47:01] Caller 16 (John):  
 My wife's a skeptic, and you know, I go home every weekend and tell her what I, you know, listen to on Friday nights, and she was interested in this one.

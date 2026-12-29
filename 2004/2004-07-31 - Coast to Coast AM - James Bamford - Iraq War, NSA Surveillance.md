@@ -857,7 +857,7 @@ Well, the president has given a particular version of how he found out about Sep
 A lot of course, a lot of people assumed it was an accident when they first saw it. Until the second plane hit,
 
 [01:09:05] James Bamford:  
-Sure. But the problem was he couldn't possibly have seen the first plane hit the World Trade Center because that was never on television until at least that night. The only image of a plane hitting the World Trade Center was the second plane hitting the World Trade Center. There was no video of the first plane hitting the World Trade Center available at that time because it was only taken by these a French camera crew that was working on the streets below, and they took that video. And that video was not available. Certainly,
+Sure. But the problem was he couldn't possibly have seen the first plane hit the World Trade Center because that was never on television until at least that night. The only image of a plane hitting the World Trade Center was the second plane hitting the World Trade Center. There was no video of the first plane hitting the World Trade Center available at that time because it was only taken by these a French camera crew that was working on the streets below, and they took that video. And that video was not available. Certainly it wasn't-
 
 [01:09:37] Art Bell:  
 Why do you think the White House would misrepresent how the president found out about 9/11?
@@ -1790,7 +1790,7 @@ Oh, okay. You guys. Now, I, now I've got it.
 I'm sorry. Like, why isn't the American like government, not the people of America, but why, why, why isn't your government being held responsible for going in and starting a war under false pretenses? You know, James.
 
 [02:49:05] James Bamford:  
-Well, I think it's a good question. I think it's a good question, and I compare it to some degree to if you're living in a neighborhood and you think that your neighbor has a shotgun and he's going to come over and blow your head off, and you call the police and the police go over there and they search the house and they don't find anything, which is like the inspectors going over to Iraq, and then they leave, and then you decide to go over there and blow your neighbor's head off, preemptively, and then the police come and they search the house and they still don't find any weapons. You go to jail. I mean, you go to jail for manslaughter.
+Well, I think it's a good question. I think it's a good question, and I compare it to some degree to if you're living in a neighborhood and you think that your neighbor has a shotgun and he's going to come over and blow your head off, and you call the police and the police go over there and they search the house and they don't find anything, which is like the inspectors going over to Iraq, and then they leave, and then you decide to go over there and blow your neighbor's head off, preemptively, and then the police come and they search the house and they still don't find any weapons. You go to jail. I mean, you go to jail for manslaughter or, or-
 
 [02:49:41] Art Bell:  
 Now, while that happens to individuals, to be sure, James, that doesn't happen to countries, does it? Particularly if they win.

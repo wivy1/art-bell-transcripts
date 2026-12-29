@@ -91,7 +91,13 @@ God, that just scares the hell out of me, and I'll tell you why. Have you heard 
 Yes, I have.
 
 [00:07:08] Art Bell:  
-Yeah, fantastic. Yeah, I know, and so many of them appear to be small children. You know, and as you're considering life after death, man, the last thing you want to imagine is that a child remains on this earth as it was after something, for example, like that. I mean, that's to me, that's horrifying, and even to the EVP people, it's horrifying. And so there you go. And so you think that what was heard was a ghost, and it was a child.
+Yeah, fantastic. Yeah, I know, and so many of them appear to be small children. You know, and as you're considering life after death, man, the last thing you want to imagine is that a child remains on this earth as it was after something, for example, like that.
+
+[00:07:25] Caller 1 (Dave):  
+Right.
+
+[00:07:25] Art Bell:  
+I mean, that's to me, that's horrifying, and even to the EVP people, it's horrifying. And so there you go. And so you think that what was heard was a ghost, and it was a child.
 
 [00:07:40] Caller 1 (Dave):  
 Well, I know when I heard it was there was no mistaking it when I heard it. And like I said, Joe said he heard the same thing. I didn't have to ask him, "Did you hear the kid laugh?" He just said, "I heard what sounded like a kid laughing."
@@ -1246,7 +1252,13 @@ Mm-hmm.
 And when I was young, when I was little, I slept, of course, downstairs close to my mother. But then as I got older, and as the brothers and sisters grew out of the home, I finally got my own upstairs room.
 
 [01:08:59] Art Bell:  
-Boy, there's nothing like that, huh? If you've got brothers and sisters to finally get your own room, that's hot stuff.
+Boy, there's nothing like that, huh?
+
+[01:09:01] Caller 13 (Kela):  
+I tell you.
+
+[01:09:01] Art Bell:  
+If you've got brothers and sisters to finally get your own room, that's hot stuff.
 
 [01:09:06] Caller 13 (Kela):  
 Especially out of six other brothers and sisters.

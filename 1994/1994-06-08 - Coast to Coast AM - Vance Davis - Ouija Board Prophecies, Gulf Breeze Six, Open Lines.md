@@ -1566,7 +1566,7 @@ Okay.
 All right. Everybody has interest in predictions and knowing the future, right?
 
 [01:01:33] Vance Davis:  
-Right. Well, I know the government does dabble in it. Yes.
+Right. Well, I know the government does dabble in it, so yes.
 
 [01:01:36] Art Bell:  
 All right. Listen on the air. We're coming to a break time. Stay right there, Vance. Suppose the government already knew from other sources that these things were predicted to occur, and suppose all you did, Vance and your friends, was confirm what they had already heard. They'd let you go, wouldn't they?
@@ -2625,7 +2625,7 @@ All right, sir. Thank you. Well, God, that'd be an awful thing to have happen. E
 [01:44:54] Art Bell:  
 Whether it's flesh-eating bacteria that munch on your face, or earthquakes 400 miles under the ground in Bolivia registering up to 8.1 on the Richter scale, or Gabriel raising the horn to his lips. That's about the shape of this morning, along with some dire predictions and all the rest of it. Otherwise, it's just another day.
 
-These are strange times, aren't they? Yes, it was his name I called. Hello there on the toll-free line. You're on the air. Hello.
+God, these are strange times, aren't they? Yes, it was his name I called. Hello there on the toll-free line. You're on the air. Hello.
 
 [01:45:31] Caller 17:  
 Hello.
@@ -3598,7 +3598,13 @@ Good morning. Well, this has been a lot of fun this morning. Here's a fax from J
 
 So from me to Charlie, drop dead, pal, or put another way, I suppose, have an NDE on us.
 
-Back to Denver. Thank you for holding. Hello there. Hi. Hi. What about the chip in the ear idea?
+Back to Denver. Thank you for holding. Hello there.
+
+[02:27:02] Caller 29:  
+Hi.
+
+[02:27:02] Art Bell:  
+Hi. What about the chip in the ear idea?
 
 [02:27:09] Caller 29:  
 I don't. I don't know that it would. I hadn't heard about it being implanted in the ear. I'd heard about.
