@@ -3157,8 +3157,26 @@ Ah yes, ah yes.
 [03:18:52] Caller 37 (Katie):  
 Well, what Martin is thinking is it's kind of like a time machine, type situation.
 
-[03:19:00] Art Bell:  
-Well, I'll tell you what. Al Bielek's on the phone. I'll tell you what. I'll tell you what. If you listen while I go on vacation, we have pulled what I consider to be, and many people consider to be, the definitive interview ever done, ever with Al Bielek.
+[03:19:01] Art Bell:  
+Well, I'll tell you what.
+
+[03:19:02] Caller 37 (Katie):  
+And he had Al Bielek on the phone.
+
+[03:19:03] Art Bell:  
+I'll tell you what.
+
+[03:19:04] Caller 37 (Katie):  
+And it's like the only thing that makes sense to me.
+
+[03:19:06] Art Bell:  
+I'll tell you what. If you listen while I go on vacation,
+
+[03:19:11] Caller 37 (Katie):  
+Uh-huh.
+
+[03:19:11] Art Bell:  
+We have pulled what I consider to be, and many people consider to be, the definitive interview ever done, ever with Al Bielek.
 
 [03:19:18] Caller 37 (Katie):  
 Uh huh.

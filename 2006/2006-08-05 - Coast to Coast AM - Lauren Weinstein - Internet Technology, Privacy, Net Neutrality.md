@@ -1083,13 +1083,19 @@ Crawling is when a search engine or any internet site sends out probes that look
 All right, robots.
 
 [02:13:27] Lauren Weinstein:  
-Right, robots. In fact, the method for controlling these things is -
+Right, robots. In fact -
+
+[02:13:28] Art Bell:  
+Basically.
+
+[02:13:29] Lauren Weinstein:  
+In fact, the method for controlling these things -
 
 [02:13:31] Caller 9:  
 robots.txt.
 
 [02:13:32] Lauren Weinstein:  
-And you can say, "Google, stay away," if that's what you want to do.
+Is robots.txt. And you can say, "Google, stay away," if that's what you want to do.
 
 [02:13:37] Caller 9:  
 But most people aren't informed of that, especially, you know, most of your average public that's buying websites and first-time hosters and even long-time hosters. They don't - you know, they don't understand these methods and they're still getting - incurring the cost.

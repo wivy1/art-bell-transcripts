@@ -131,7 +131,13 @@ Yes.
 Before Malin said over my dead body, and then NASA had to kind of use some leverage and some money to grease the skids, and they didn't do that until we got all those faxes. So the politics of this are complicated. When they had that meeting, it was very clear that they felt that they were going to be in clover, and that Cydonia research would then proceed apace. When it didn't. When after those three pictures, Malin said, "Never, ever again." And nobody ever saw anything decent from Cydonia, even on those three pictures. They felt they've been snookered, but they've been looking. I believe strongly, and we have some evidence tonight to back up, you know, this pretty major assertion that they've been snookered because they think it's economics. They think it's simply a competition between JPL and Houston. JPL wanting unmanned probes, Houston wanting to go with men and women and guys, and you know, missions and all that.
 
 [00:10:14] Art Bell:  
-Yeah, but I'm not sure competition does any sort of justice to the allegation that Brandenburg laid down the other night. It's more than that.
+Yeah, but I'm not sure competition does any sort of justice to the allegation that Brandenburg laid down the other night.
+
+[00:10:24] Richard C. Hoagland:  
+It doesn't. It doesn't.
+
+[00:10:25] Art Bell:  
+It's more than that.
 
 [00:10:25] Richard C. Hoagland:  
 It's a fig leaf. It's for people desperately trying to stay on the paper with some mainstream excuse when in fact they don't want to look at the real excuse, which is they don't want us to know. Period. And you know the SPSR folks bought the economic excuse, and that's what Brandenburg was telling you that JPL people were feeding him this. Well, it's really all about competition and money and funding. And if Johnson got the money, we wouldn't get the money. Look, the lie to this excuse is the following: it's called history. When we were getting ready to go to the moon in a little project called Apollo, which I sat in on every single day because I was Walter Cronkite's right-hand guy for science and space science in those years, so I was paying attention. We had to proceed going to the moon with what? With robots,

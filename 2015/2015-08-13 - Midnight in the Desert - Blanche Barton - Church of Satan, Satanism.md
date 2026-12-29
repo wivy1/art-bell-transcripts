@@ -44,7 +44,13 @@ I would use them both interchangeably. I think it would be important for us to s
 So okay, Blanche. Well, then here comes a big question. All right. If all of that is so, then why would you even bother to have a church with his name?
 
 [00:07:55] Blanche Barton:  
-That is a very good question. And Anton LaVey was asked that very question when he started the Church of Satan, and people said, you know, if you would just call it something else, you know, if you called it humanism, he talks about this in the Satanic Bible, which he published in 1969. You know, if you called it humanism or even typhonism or something, maybe you'd get more followers. But his point was that he didn't want more followers. The point of calling it Satanism is there's always a Satan in every culture. There's always the accuser. There's always the other. There's always the one outside, and he's the scapegoat. And it's dangerous. It's dangerous to have scapegoats. Christianity has scapegoats. Muslim beliefs have scapegoats. And to demonize others, when you say I'm a good guy, and those people over there are bad guys, we can kill them. We can shoot them. We can torture them, because they're the bad guys. And you know that Satan is evil, right? Because you've been told that all your life, right?
+That is a very good question.
+
+[00:07:57] Art Bell:  
+I hope.
+
+[00:07:57] Blanche Barton:  
+And Anton LaVey was asked that very question when he started the Church of Satan, and people said, you know, if you would just call it something else, you know, if you called it humanism, he talks about this in the Satanic Bible, which he published in 1969. You know, if you called it humanism or even typhonism or something, maybe you'd get more followers. But his point was that he didn't want more followers. The point of calling it Satanism is there's always a Satan in every culture. There's always the accuser. There's always the other. There's always the one outside, and he's the scapegoat. And it's dangerous. It's dangerous to have scapegoats. Christianity has scapegoats. Muslim beliefs have scapegoats. And to demonize others, when you say I'm a good guy, and those people over there are bad guys, we can kill them. We can shoot them. We can torture them, because they're the bad guys. And you know that Satan is evil, right? Because you've been told that all your life, right?
 
 [00:08:53] Art Bell:  
 Yes. Yes.

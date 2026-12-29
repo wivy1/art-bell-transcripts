@@ -3832,7 +3832,7 @@ No, any truck crossing a border.
 Yes.
 
 [02:48:41] Caller 52:  
-Even in any boat, any Saudi oil tanker, international waters. We could also try to export that law to the countries in the area that could help us out with that.
+Even in any boat, any Saudi oil tanker, anything in international waters. We could also try to export that law to the countries in the area that could help us out with that.
 
 [02:48:57] Art Bell:  
 So, in effect, fighting the drug war and the terrorist war together.

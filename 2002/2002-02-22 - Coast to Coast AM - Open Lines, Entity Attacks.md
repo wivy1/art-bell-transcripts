@@ -349,10 +349,10 @@ Oh yes, definitely, and she started to like I don't know, just go into this craz
 When you hold it, slow down, slow down. When you say shaking, define that. What do you mean by shaking? You mean really fast back and forth?
 
 [00:35:38] Caller 5 (Dustin):  
-Yeah, just like I don't know how to describe it. Like started moving backwards, and like the visage of her actually started to I don't know into like a glitch. I don't know
+Yeah, just like I don't know how to describe it. Like started moving backwards, and like the visage of her actually started to, I don't know, go into like a glitch. I don't know, like-
 
 [00:35:50] Art Bell:  
-Like no, no, I've heard this story before you wouldn't believe where but continue what happened.
+No, no, I've heard this story before you wouldn't believe where but continue what happened.
 
 [00:35:58] Caller 5 (Dustin):  
 Well, actually, you know, I'd come to a complete stop, and she, you know, I sat there for like a few seconds, what seemed like, you know, a longer period of time, and watched her, you know, go back and look. And I actually, you know, broke contact with her to actually like look at my mirrors.

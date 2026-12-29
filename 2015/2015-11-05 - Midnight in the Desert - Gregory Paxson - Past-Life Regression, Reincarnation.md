@@ -531,16 +531,16 @@ Do a family diagram, look at their astrological chart, get to know them, and fin
 Well, you've got to have a relationship with a person.
 
 [00:41:30] Gregory Paxson:  
-Absolutely. I understand that
+Well, absolutely. I mean-
 
-[00:41:31] Art Bell:  
-Before you're going to trust them to do that.
+[00:41:30] Art Bell:  
+And I understand that before you're going to trust them to do that.
 
 [00:41:33] Gregory Paxson:  
 Doing hypnosis with people without having a decent relationship is a bad idea for everybody involved.
 
-[00:41:40] Art Bell:  
-Got it.
+[00:41:39] Art Bell:  
+Right. Got it.
 
 [00:41:41] Gregory Paxson:  
 And I don't want them to be sorry, and I don't want to be sorry. So I, you know, I will sort those things out.

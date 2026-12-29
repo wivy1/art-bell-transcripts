@@ -188,16 +188,16 @@ Well, then you mentioned the 1986 explosion of the tea- where the teacher was on
 And the Challenger, yes.
 
 [00:33:29] Caller 3 (Caleb):  
-Yeah, I was only two when that happened. But a few years ago, I finally, you know, I learned a little bit about it. I don't know too much about it, but what this is- I'm not trying to be paranoid or anything here, but what do you think the possibilities of that maybe someone at NASA or some heads of NASA maybe has staged that explosion because of a civilian?
+Yeah, I was only two when that happened. But a few years ago, I finally, you know, I learned a little bit about it. I don't know too much about it, but what this is- I'm not trying to be paranoid or anything here, but what do you think the possibilities of that maybe someone at NASA or some heads of NASA maybe has staged that explosion because of a civilian going?
 
 [00:33:49] Art Bell:  
-No.
+No. I don't- nah.
 
-[00:33:50] Caller 3 (Caleb):  
-Yeah. Yeah.
+[00:33:51] Caller 3 (Caleb):  
+Yeah, that's-
 
 [00:33:51] Art Bell:  
-I don't buy into that.
+Nah, I don't buy into that.
 
 [00:33:52] Caller 3 (Caleb):  
 Yeah, but that was just a thought that came to mind. I mean, you know, you can't-
@@ -3425,7 +3425,13 @@ Yes.
 But you know, I've invested. I live in Southern California, and I've considered that as an option myself. But the return is so small compared to the expenditure that I'd have to put out.
 
 [03:36:25] Art Bell:  
-Well, I wish I- the show is ending. What I would suggest is you call and we'll have a more extensive conversation about this on another night, okay? And do me a favor. Next time, call on a real phone.
+Well, I wish I- the show is ending. What I would suggest is you call and we'll have a more extensive conversation about this on another night, okay? And do-
+
+[03:36:35] Caller 39:  
+Okay, Art.
+
+[03:36:36] Art Bell:  
+And do me a favor. Next time, call on a real phone.
 
 [03:36:38] Caller 39:  
 Well, I'm sorry, I'm a truck driver.

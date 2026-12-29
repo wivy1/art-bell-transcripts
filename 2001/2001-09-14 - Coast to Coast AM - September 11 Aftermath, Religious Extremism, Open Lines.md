@@ -1730,7 +1730,7 @@ You still call yourself that after they left your city?
 No, actually, yeah, that's my real name.
 
 [01:52:22] Art Bell:  
-Oh, I see. Sorry.
+Oh, I see. I'm sorry.
 
 [01:52:23] Caller 28 (Raider):  
 No, that's fine. What I want to talk about tonight is a little bit about what Bin Laden is about and what he's after, and not that I'm for him. Don't get me wrong, but this is really about Jerusalem, and why they can't find a mesh between what they're going to do with the temple site there, and the fact that why the Judaism and the Palestinians or the Muslims they don't want to get along, and so how the United States is getting pulled into this.

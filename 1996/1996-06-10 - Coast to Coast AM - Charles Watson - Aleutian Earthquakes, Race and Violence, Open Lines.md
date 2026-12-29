@@ -201,10 +201,16 @@ What I you know that that's really hard to say. You know, you look at some where
 And that's this moment. Ah, when will we get to the point? Do you think we'll ever get to the point, Charles? Where you know, as we get a weather forecast, as problematic as it might be regarding correctness for any given time, we'll get an earthquake forecast.
 
 [00:13:16] Charles Watson:  
-I hope so. I'm looking for that. I think that there's a real good potential. There's some cutting-edge scientists working on a lot of different avenues for doing this. I think that the larger database we can put together, the more frequency. I mean, people are right on my tails. I mean, I'm well.
+I hope so. I'm looking for that. I think that there's a real good potential. There's some cutting-edge scientists working on a lot of different avenues for doing this. I think that the larger database we can put together, the more frequency. I mean, people are right on my tails. I mean, I'm -
 
 [00:13:33] Art Bell:  
-Let me compare it, Charles, to the weather. You know, when you watch the weather at night and they've got a tornado box, you know, they've computed where the hot and cold weather are going to clash, where conditions are going to be right, and they put a box in there and talk about violent weather, maybe with damaging hail, high winds, tornadoes. Couldn't we get to the point where a box like that could be drawn for earthquake probability?
+Well, let me compare it, Charles, to -
+
+[00:13:35] Charles Watson:  
+Yeah.
+
+[00:13:36] Art Bell:  
+The weather. You know, when you watch the weather at night and they've got a tornado box, you know, they've computed where the hot and cold weather are going to clash, where conditions are going to be right, and they put a box in there and talk about violent weather, maybe with damaging hail, high winds, tornadoes. Couldn't we get to the point where a box like that could be drawn for earthquake probability?
 
 [00:13:57] Charles Watson:  
 I hope that sometime in the future we can get to that point. I really do. I think that you can see seismic gaps right now for certain areas, notably like the Hayward Fault. Oh

@@ -1556,10 +1556,10 @@ Yes, sir. Hi, Reverend Father Martin. Mr. Art Bell.
 Yes, sir.
 
 [02:18:59] Caller 2:  
-Yes, I wish I could send a nice continental breakfast over there. I bet the sun's going to be coming up over the East River. I would
+Yes, I wish I could send a nice continental breakfast over there. I bet the sun's going to be coming up over the East River.
 
-[02:19:07] Malachi Martin:  
-Please send continental breakfast just right now.
+[02:19:06] Malachi Martin:  
+I would appreciate continental breakfast just right now.
 
 [02:19:09] Caller 2:  
 Well, Reverend Martin, your allegiance to Jesus Christ is inspiring, and I hope I'm not being objectionable to your years of learning and study, or unaware of your help to those in need, sir. This has to do with the cunning and sometimes extremely subtle influence of Lucifer, Satan.

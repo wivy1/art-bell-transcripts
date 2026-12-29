@@ -17,10 +17,10 @@ Thank you very much, Art.
 Boy, it's great to have you, Doctor. I don't have a bio from you. All of this was done so quickly, and I was so lucky to find you. Perhaps you could tell us a little bit, give us a brief biological sketch of yourself.
 
 [00:06:24] Kevin FitzGerald:  
-Okay, biological sketch. Well, I'm presently at Loyola University Medical Center. It is in Maywood, which was just outside of Chicago, just west of Chicago. I do work there as a research associate in cancer genetics, and also work in medical ethics. And it's true. I am a Jesuit priest at the same time. The Jesuits have long been known, I think, for being involved in education and also being involved in just about everything that there is available to be involved in. It
+Okay, biological sketch. Well, I'm presently at Loyola University Medical Center. It is in Maywood, which was just outside of Chicago, just west of Chicago. I do work there as a research associate in cancer genetics, and also work in medical ethics. And it's true. I am a Jesuit priest at the same time. The Jesuits have long been known, I think, for being involved in education and also being involved in just about everything that there is available to be involved in.
 
-[00:06:58] Art Bell:  
-Seems it does seem an unusual combination to the layman: a geneticist, a Jesuit priest, a bioethicist. I guess in a way they do go together, or I guess they do. I've never never talked to anybody with these particular disciplines. What led you? What what came first in your life?
+[00:07:00] Art Bell:  
+It seem- it does seem an unusual combination to the layman: a geneticist, a Jesuit priest, a bioethicist. I guess in a way they do go together, or I guess they do. I've never never talked to anybody with these particular disciplines. What led you? What what came first in your life?
 
 [00:07:20] Kevin FitzGerald:  
 The genetics came first. That's what I studied: undergraduate genetics at Cornell University in New York. And then it was after I graduated from Cornell that I entered the Jesuits, the Society of Jesus is its official name. And as I was progressing in training in the Jesuits, I kept up my interest in genetics and picked up an interest also in philosophy and in ethics.

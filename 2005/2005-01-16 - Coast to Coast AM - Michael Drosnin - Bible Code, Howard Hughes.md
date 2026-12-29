@@ -1997,7 +1997,13 @@ Chester Davis was Howard Hughes's lawyer. But like the others, he didn't meet Ho
 Indisputable. Listen, I walk on my front porch right now. I see the lights of Las Vegas invading the eastern sky, and I can go any time of day or night, and well, night and see the lights of Las Vegas. That's how close I am. How in control of Las Vegas was Howard Hughes? Really?
 
 [02:41:47] Michael Drosnin:  
-Well, he said, "When anyone thinks of gambling, I want them to think of Hughes. I want the name Hughes to be as synonymous with gambling as sterling is with silver." This is a direct quote. Now, he owned practically every major resort casino in Las Vegas.
+Well, he said, "When anyone thinks of gambling, I want them to think of Hughes. I want the name Hughes to be as synonymous with gambling -"
+
+[02:41:59] Art Bell:  
+Huh.
+
+[02:42:00] Michael Drosnin:  
+"As sterling is with silver." This is a direct quote. Now, he owned practically every major resort casino in Las Vegas.
 
 [02:42:12] Art Bell:  
 Yes.

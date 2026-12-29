@@ -2999,13 +2999,7 @@ I really think that these idiots in Montana are just making a big mess over noth
 Well, yeah, yeah, you might say that a big mess over nothing.
 
 [02:57:38] Caller 26 (Randy):  
-I really do. I just know that, just from previous experience, or just I don't know how to say this, that the authorities up there are asking the FBI for their help. They're,
-
-[02:57:54] Art Bell:  
-you know,
-
-[02:57:55] Caller 26 (Randy):  
-the FBI is really not getting involved And until they were called in, and you know they should just surrender, just give up.
+I really do. I just know that, just from previous experience, or just I don't know how to say this, that the authorities up there are asking the FBI for their help. They're, you know, the FBI is really not getting involved in this, and until they were called in, and you know they should just surrender, just give up.
 
 [02:58:06] Art Bell:  
 All right, sir. Thank you. Well, they're not going to do that. And you're right about one thing: the local people beg them to come in, beg them to come in. When you begin to have lawlessness, to the degree that it's been demonstrated, that went on in this little area of Montana, where you're issuing warrants, you're going to try a public official for treason. You know, Charlie was absolutely right about it this time. Issue $1 million rewards, which you can't pay anyway unless you wrote a $1 million bad check against a $1 million lien of judgment that you yourself created against the U.S. government, or some what a bunch of baloney. West of the Rockies, you're on the air. Hello.

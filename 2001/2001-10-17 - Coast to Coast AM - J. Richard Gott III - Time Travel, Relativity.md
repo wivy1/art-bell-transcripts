@@ -563,7 +563,7 @@ Okay, that's what. What would you think that it would be a terrorist? I mean, so
 It's a possibility.
 
 [00:37:56] Caller 9:  
-Well, I guess of course it's a possibility, but that just seemed to be the strangest thing to me. And then I was thinking, well, what if? I mean, if they weren't using biological suits and so forth, and they would come down with it, and then they would either be found dead or in a hospital.
+Well, I guess of course it's a possibility, but that just seemed to be the strangest thing to me. And then I was thinking, well, what if? I mean, if they weren't using biological suits and so forth, then they would come down with it, and then they would either be found dead or in a hospital somewhere.
 
 [00:38:15] Art Bell:  
 Well, if you were working on a pure strain of anthrax, ma'am, just saying you were for a second, would you demand a suit before you went and mixed?

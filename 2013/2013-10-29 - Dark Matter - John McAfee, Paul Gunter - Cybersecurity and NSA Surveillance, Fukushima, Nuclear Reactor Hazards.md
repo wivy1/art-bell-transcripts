@@ -1441,7 +1441,13 @@ Let me just point out though that Fort Calhoun isn't expanding the spent fuel po
 Oh, all right. Let's go to Bill in Ohio. Hi, Bill.
 
 [03:04:17] Caller 11 (Bill):  
-Yeah. Hey, Art. Hey, Paul. Hey, there was a study out recently, and it was about global climate change. But it was talking about how the climate change is seriously imperiling phytoplankton in the world's oceans, or how you know it will eventually imperil phytoplankton. Will the contaminated runoff from Fukushima will it further imperil phytoplankton?
+Yeah. Hey, Art. Hey, Paul. Hey, there was a study out recently, and it was about global climate change. But it was talking about how the climate change is seriously imperiling phytoplankton in the world's oceans, or how you know it will eventually imperil phytoplankton.
+
+[03:04:35] Art Bell:  
+Right.
+
+[03:04:36] Caller 11 (Bill):  
+Will the contaminated runoff from Fukushima will it further imperil phytoplankton?
 
 [03:04:44] Paul Gunter:  
 We've seen studies that show that phyto that the plankton being you know the single cell and fundamental building block of the biology the marine biology they concentrate radioactive isotopes like cesium-137. The study I saw was a thousand times the phytoplankton itself can become a thousand times more radioactive gram than per gram of water that surrounds it. So this is just an illustration of how you begin to reverse the dilution of pollution, which then begins this concentration then back up through the food chain.

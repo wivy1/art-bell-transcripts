@@ -2443,7 +2443,7 @@ Top of the morning, everybody. It's great to be here. Lyn Buchanan is my guest. 
 All right, well here's a question from Russ in California, and it's a neat one. Please ask Lyn if he has ever targeted the period of time in which the dinosaurs roamed Earth.
 
 [03:15:23] Lyn Buchanan:  
-Not personally. That is good training target, and in fact, I think maybe I have in my early training. You know, just as a as another session to see if you're on target, because we have feedback on that.
+Not personally. That is a fairly good training target, and in fact, I think maybe I have in my early training. You know, just as a as another session to see if you're on target, because we have feedback on that.
 
 [03:15:48] Art Bell:  
 Well, there was a- there's a second part to the question.

@@ -899,7 +899,13 @@ Well, because you got to understand the flat Earth is sort of like the globe mod
 I'm just talking mileage here.
 
 [00:51:18] Jon the Morgile:  
-Mileage, okay. Well, then how can you explain that you can fit the Canada twice into the length of Russia on the standard maps?
+Mileage, okay.
+
+[00:51:19] Art Bell:  
+Yeah.
+
+[00:51:20] Jon the Morgile:  
+Well, then how can you explain that you can fit the Canada twice into the length of Russia on the standard maps?
 
 [00:51:28] Art Bell:  
 I don't know. I'm asking you a question, and you're responding with another question.

@@ -636,10 +636,10 @@ Yeah. Second of all, I also think that the government is like, they have a lot o
 Yes.
 
 [00:39:51] Caller 8:  
-I think that they're doing that. They're releasing that out to you know mislead us. I think they're doing everything that they can
+I think that they're doing that. They're releasing that out to you know mislead us. I think they're doing everything that they can to get us off-
 
 [00:40:02] Art Bell:  
-Now. Wait a minute. What you're referring to, taking off from Edwards in hours now, is a private sector thing by Burt Rutan. Doesn't have anything to do with the government.
+Now, wait a minute. What you're referring to, taking off from Edwards in hours now, is a private sector thing by Burt Rutan. Doesn't have anything to do with the government.
 
 [00:40:12] Caller 8:  
 Oh well, but still though, I think that they're trying to do everything they can to get us off of the real problem, which is Iraq.

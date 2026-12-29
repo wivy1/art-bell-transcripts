@@ -1094,11 +1094,15 @@ Yeah, that's induction. Induction is transferring energy from one coil to anothe
 That's right.
 
 [01:21:53] David B. Sereda:  
-But this is even a different function of induction. Is I get two coils in the house,
+But this is even a different function of induction. Is I get two coils in the house.
 
-[01:21:58] Art Bell:  
-Right.
+[01:21:57] Art Bell:  
+Same idea, though.
 
+[01:21:58] David B. Sereda:  
+Right?
+
+[01:21:59] Art Bell:  
 Same idea.
 
 [01:22:00] David B. Sereda:  

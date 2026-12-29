@@ -341,7 +341,7 @@ Right?
 Tangent to a long path. That indicates that the flight angle was up from somewhere over Santiago into space at a tangent angle to the atmosphere. The Santiago was about 1,500 miles from the camera when this all took place, so that shows you how far away and what the zoom angle was kind of roughly what it had to be. Again, the improbability of that being a random meteor, where the operator zoomed in, set the shot, and it appears.
 
 [00:31:01] Art Bell:  
-No, no, no, no. No, I'm not buying it. So, if have you been able to conclude yet, Richard, what the speed of that object would have been? Is there any reference, any way to determine what the speed?
+No, no, no, no. No, I'm not buying it. So, if have you been able to conclude yet, Richard, what the speed of that object would have been? Is there any reference, any way to determine what the speed would have been?
 
 [00:31:16] Richard C. Hoagland:  
 Well, yeah, I mean, we can do that. We just need to have time to sit down and do the numbers. And because the primary focus of tonight's program is going to be a couple of other breakthroughs that have hit us between the eyes, we will do that when we do the integrated STS-80, we're in the process of putting all these data bits together. Let me tell you one other thing that is going to blow everybody's mind when the main event begins. This is only a precursor. This is like prologue. A few minutes later, in real time, you're still on the night side of the Earth. The spacecraft, the shuttle, at 220 miles altitude over the Amazon jungle, enters sunlight. Dawn breaks for the shuttle.

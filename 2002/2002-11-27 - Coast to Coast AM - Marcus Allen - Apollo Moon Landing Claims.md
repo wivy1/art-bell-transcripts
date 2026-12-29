@@ -2692,10 +2692,10 @@ The radiation.
 Yes.
 
 [02:36:10] Caller 10 (Dr. Bishop):  
-It's probably his biggest argument. All of these satellites, I think. I just, I think you've got my blast. I can keep in sent two of them. The big thing. I don't know if he's aware of it or not, but the capsules or the modules all had a thin lead foil lining, and even the suits, the spacesuits had lead foil linings, and all of the computers, everything that would be electrically have any electrical problem from a sun flare, including the cameras, all had lead-
+It's probably his biggest argument. All of these satellites, I think. I just, I think you've got my blast. I can keep in sent two of them. The big thing. I don't know if he's aware of it or not, but the capsules or the modules all had a thin lead foil lining, and even the suits, the spacesuits had lead foil linings, and all of the computers, everything that would be electrically have any electrical problem from a sun flare, including the cameras, all had lead foil linings.
 
 [02:36:52] Art Bell:  
-Lead foil linings.
+All lead foil linings.
 
 [02:36:54] Caller 10 (Dr. Bishop):  
 Yes, and that it just takes a little bit. It can't stop gamma rays, but it can stop everything else.

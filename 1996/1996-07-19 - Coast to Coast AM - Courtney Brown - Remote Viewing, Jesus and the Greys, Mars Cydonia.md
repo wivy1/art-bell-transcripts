@@ -2059,10 +2059,10 @@ Yeah, I tuned in a little bit late, so I apologize if this has already been answ
 Go out and buy the book Cosmic Voyage. I put my whole reputation on the line with that. The point is, it's printed, it's in print, and it's either true or it's not true. You don't have to argue about it. In sense of someone can say across the street, you can talk to them and say, "Well, what do you think?" And they can want to get into an argument with you about it. And you know what you can say? They say, "Hey, there's no reason to argue. Let's just wait a little while. Patience is a virtue. And if it turns out to be true, you'll know it. The book is the proof. If it turns out that that there are no Martians, that there are no greys, then you know I'm ruined. I'm not a gambler, and I'm not going to be ruined. But the point is, the book is the proof. It's the biggest proof that'll ever be needed. In fact, it's written precisely to be that way, so that the question of of whether we actually have a composite a composite nature, whether remote viewing actually works, that will be totally and irrevocably removed from our setting, from our agenda, forever. When the ET stuff finally happens.
 
 [03:22:51] Art Bell:  
-Well, Doctor, we're running out of time.
+Well, Doctor, we're running out of time. We've-
 
 [03:22:54] Courtney Brown:  
-It's been a joy.
+It's been a joy. It's been a joy, Art, to be here.
 
 [03:22:55] Art Bell:  
 It has been a joy. It really has been a pleasure to have you, and we will obviously. There's so much untouched ground that we will have you back again.

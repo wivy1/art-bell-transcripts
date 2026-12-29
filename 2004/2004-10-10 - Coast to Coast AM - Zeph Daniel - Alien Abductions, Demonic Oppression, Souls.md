@@ -2242,7 +2242,19 @@ Okay.
 Okay. So he's had some issues with satanic abuse. Does he think that he's been hypnotized in any way? Does he think that he's been replaying this idea of abuse in his mind like a movie, trying to correct it, but at the same time he's still giving out the same information that's been programmed into him?
 
 [02:43:29] Art Bell:  
-There's a snaggler of a question. That's a good question. What about it, Zeph?
+Hoo-hoo!
+
+[02:43:30] Zeph Daniel:  
+Hmm.
+
+[02:43:31] Art Bell:  
+There's a snaggler of a question, all right.
+
+[02:43:33] Zeph Daniel:  
+That's a good question.
+
+[02:43:34] Art Bell:  
+What about it, Zeph?
 
 [02:43:35] Zeph Daniel:  
 Well, when I was in you know denial about all this stuff, and I had memory, no memory, because when you it's three and four and five years old, you know the memories are overcome, but there was a trauma there, and I think I had to keep filling in this nice little that it never happened. You know, I kept having to do that, but I had some real psychological problems.
