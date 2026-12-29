@@ -338,7 +338,7 @@ Well, one question I do have is if Saddam Hussein is found not guilty.
 Not much of a chance of that, Marvin.
 
 [00:32:09] Caller 6 (Marvin):  
-Let's just say it does happen.
+Let's just say it does happen tomorrow.
 
 [00:32:11] Art Bell:  
 Okay, let's say it happened.
@@ -725,16 +725,16 @@ Oh yes, and he knew about them. Yes, indeed. I so I said, you know, I'm just won
 Yes, I'm sure not. Boy, isn't that fascinating? So he admitted he virtually admitted it to you.
 
 [01:19:46] Roger Leir:  
-Oh yeah, yeah. Well, that's all true. The stories you hear are all true.
+Oh yeah, yeah. Without giving anything away-
 
-[01:19:50] Art Bell:  
-Oh my God,
+[01:19:48] Art Bell:  
+They're all true. The stories you hear are all true. Oh my God.
 
 [01:19:51] Roger Leir:  
-They're all true. He says.
+"They're all true," he says.
 
 [01:19:54] Art Bell:  
-I would so love to know about this. I really would. Well, so congratulations. You had the experience. I'm sure what you just told is going to cause a lot of people to go camp out by that mailbox. Listen, while we're at it, why don't you tell them? A lot of people want to know if you want to try and observe for yourself. Where exactly do you go?
+God, I would so love to know about this. I really would. Well, so congratulations. You had the experience. I'm sure what you just told is going to cause a lot of people to go camp out by that mailbox. Listen, while we're at it, why don't you tell them? A lot of people want to know if you want to try and observe for yourself. Where exactly do you go?
 
 [01:20:18] Roger Leir:  
 Well, Extraterrestrial Highway, easy to find. Little A'Le'Inn. You get on the Extraterrestrial Highway, and you can go in either direction. There are dirt roads that head off towards the base. Don't go too far, because you'll come to a gate. Don't go past the gate, or you won't be around anymore. So, if you want to take a chance and go down that road, you can see really good from there, or you can go in the opposite direction. Now, there's one more thing I got to tell you. The following day, during the day, we took off on that road because the day that we saw this saucer-shaped thing, we wanted to see. You know what kind of a weird hill is this? Anyway, you know what's behind it? Where could that thing have gone?
@@ -1182,7 +1182,7 @@ And I touched it, and it moved about an inch away.
 Wow.
 
 [01:59:14] Roger Leir:  
-And but that didn't say good old me because the way my mind has been trained, you know, if something is occurrence physiologically, there's an answer. So I had made up my mind. Well, she probably got an infection, and sometimes bacteria make a tract subcutaneously, which we call a sinus tract. So obviously she had an infection, and she developed a cyst, and this thing just moves in the sinus tract. So therefore, if I put my finger where it started, and then touch it again, it'll just move back to the same spot, and that'll be the answer to the whole thing. So I did that, and instead of going back to where it was, it went 90 degrees in the other direction. And now, believe me, I didn't get up, didn't give up. This, you know, this is all logical. She's got two sinus tracts, right?
+And but that didn't faze good old me because the way my mind has been trained, you know, if something is occurrence physiologically, there's an answer. So I had made up my mind. Well, she probably got an infection, and sometimes bacteria make a tract subcutaneously, which we call a sinus tract. So obviously she had an infection, and she developed a cyst, and this thing just moves in the sinus tract. So therefore, if I put my finger where it started, and then touch it again, it'll just move back to the same spot, and that'll be the answer to the whole thing. So I did that, and instead of going back to where it was, it went 90 degrees in the other direction. And now, believe me, I didn't get up, didn't give up. This, you know, this is all logical. She's got two sinus tracts, right?
 
 [02:00:07] Art Bell:  
 Why not?

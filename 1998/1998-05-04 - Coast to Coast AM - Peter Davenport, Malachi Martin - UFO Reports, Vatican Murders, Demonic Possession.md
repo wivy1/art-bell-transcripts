@@ -494,7 +494,7 @@ No, I'm suggesting that he has drawn on himself a demonic attention which he cou
 All right, Father Malachi Martin, hold it right there. That's plenty, thank you, to digest for the moment. From the high desert, this is Coast to Coast AM.
 
 [00:39:26] Art Bell:  
-His wife shot another man. Who shot them? Committed suicide. All of this inside the walls of the Vatican. The killing, the first inside the walls of the Vatican in our living memory. I guess there may have been 150 years ago something may have happened, and we were talking about that before the break. Just an incredible occurrence. And Father Martin began to say that Pope John Paul. I think this bears repeating, and some and trying to understand, Father Pope John Paul has been in some way affected himself.
+His wife, shot. Another man who shot them committed suicide. All of this inside the walls of the Vatican. The killing, the first inside the walls of the Vatican in our living memory. I guess there may have been 150 years ago something may have happened, and we were talking about that before the break. Just an incredible occurrence. And Father Martin began to say that Pope John Paul. I think this bears repeating, and some and trying to understand, Father Pope John Paul has been in some way affected himself.
 
 [00:40:09] Malachi Martin:  
 It must be a cause of great anguish for him.
@@ -551,7 +551,7 @@ That's right. That's right. And in his famous encyclical, which has become so po
 Do you think? Do you think he's, of course, very frail now, very old?
 
 [00:46:42] Malachi Martin:  
-He's very frail. He's very frail, and it makes you cry to see his face. He is his left eye is or calspatrent. He can't keep it open or shut. His hand, his left hand, is jigging continuously.
+He's very frail. He's very frail, and it makes you cry to see his face. He is- his left eye is recalcitrant. He can't keep it open or shut. His hand, his left hand, is jigging continuously.
 
 [00:46:56] Art Bell:  
 Yes.
@@ -1049,22 +1049,22 @@ Yes,
 Logos. He is the Word, and what we mean by that, these Catholics mean by it, is that Christ is God's expression of Himself. Because, see, Michael, in God in Himself is unknowable. I can never know God in Himself. I can only know Him in Christ.
 
 [01:25:41] Caller 1 (Michael):  
-Yes,
+Yes, that is-
 
 [01:25:41] Malachi Martin:  
-That is. He is the Logos. Now he is the Word, the Verbum.
+He's the Logos. Now he is the Word, the Verbum.
 
 [01:25:44] Caller 1 (Michael):  
 Right.
 
 [01:25:45] Malachi Martin:  
-But the-
+He- But-
 
 [01:25:46] Caller 1 (Michael):  
-Mediator.
+He's the mediator.
 
-[01:25:48] Malachi Martin:  
-Yes, he is everything, and he is the only friend we have in time and in eternity. You know, he is the only one who finally can give me light and give me consolation, and finally give me immortal life, which I yearn for and I lust after, but I can't get by my own self.
+[01:25:47] Malachi Martin:  
+The- Yes, he is everything, and he is the only friend we have in time and in eternity. You know, he is the only one who finally can give me light and give me consolation, and finally give me immortal life, which I yearn for and I lust after, but I can't get by my own self.
 
 [01:26:05] Caller 1 (Michael):  
 Right.
@@ -1505,7 +1505,7 @@ Cultural difference doesn't make a difference.
 All right, thank you, caller, and take care. "Dear Art, Father Martin has made several references to a different government in the United States in the coming years or so. Can he explain what he refers to?"
 
 [01:41:06] Malachi Martin:  
-Well, here's what I mean. I think that the tendency, in spite of the Congress, by the way, they were a calcutress of our Congress. I think that the whole concept of national sovereignty, is changing, and that laws will have to be passed, will have to be observed and accepted in the states not made by Americans, but made by greater bodies to which we will be bound by treaty and pact and agreement. Number one, number two, you and I have made various references tonight to the Y2K problem.
+Well, here's what I mean. I think that the tendency, in spite of the Congress, by the way, the recalcitrance of our Congress. I think that the whole concept of national sovereignty, is changing, and that laws will have to be passed, will have to be observed and accepted in the states not made by Americans, but made by greater bodies to which we will be bound by treaty and pact and agreement. Number one, number two, you and I have made various references tonight to the Y2K problem.
 
 [01:41:55] Art Bell:  
 Yes,
@@ -2471,13 +2471,7 @@ No, no, I didn't.
 You didn't?
 
 [02:23:57] Malachi Martin:  
-No, no, I got a lot of mail,
-
-[02:23:58] Art Bell:  
-But
-
-[02:23:59] Malachi Martin:  
-We're getting through it all. And you see, it's unfair if people can't write at least a short letter explaining what's on their minds, provided they all realize that sometimes it takes a long time to get out answers, even short answers. But there's a desire to answer every problem, every question put.
+No, no, I got a lot of mail, but we're getting through it all. And you see, it's unfair if people can't write at least a short letter explaining what's on their minds, provided they all realize that sometimes it takes a long time to get out answers, even short answers. But there's a desire to answer every problem, every question put.
 
 [02:24:17] Art Bell:  
 All right, Father Malachi Martin. Obviously, what is the address?

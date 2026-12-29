@@ -381,7 +381,13 @@ Well,
 So I think it's a very real possibility that we're being observed. Yes.
 
 [00:56:47] Art Bell:  
-Doctor, I don't rule out ufology. I mean, I have seen things that you know. I most people that you talk to have now. Sure, a lot of them are balloons. Some of them are experimental aircraft and what have you. But I don't rule out the possibility that we're being observed. That some of what we see doing impossible things in our atmosphere may be from elsewhere.
+Doctor, I don't rule out ufology. I mean, I have seen things that-
+
+[00:56:54] David Darling:  
+Mm.
+
+[00:56:54] Art Bell:  
+You know, I- most people that you talk to have. Now, sure, a lot of them are balloons. Some of them are experimental aircraft and what have you. But I don't rule out the possibility that we're being observed. That some of what we see doing impossible things in our atmosphere may be from elsewhere.
 
 [00:57:15] David Darling:  
 Neither do I. I mean, just from a sort of theoretical point of view, there's nothing unreasonable about that. It's a perfectly fine scientific hypothesis
@@ -1127,7 +1133,7 @@ Yes, like the good doctor here, because he is basically he wants to know. He's n
 Why do you make the assumption that governments will be trying to cover this up? I don't follow that line of thought at all. Why would they cover it up?
 
 [01:55:54] Caller 11:  
-The government, United States government, covers up everything. They cover Roswell, Area 51.
+The government, United States government, covers up everything. They try to cover- look at Roswell, Area 51.
 
 [01:56:00] Art Bell:  
 Yeah,
@@ -1229,7 +1235,13 @@ Is it?
 But this thing was not, doctor. It was not flying. At 30, 35 miles an hour, 40 at best, it was not flying. It was either floating or defying gravity.
 
 [02:04:29] David Darling:  
-Okay. Okay. Well, you know, again, I have no explanation. I have no explanation for it. Literally, no explanation for it. So, you know, I would have to look into it more. I'd have to talk to you. I'd have to talk to other eyewitnesses. Is there some explanation we can come up with that is feasible from what we know? I don't know. I have nothing to say on that except that I simply don't know. It's one of these personal experiences or group experiences that you hear about, but until you start digging around, looking at more evidence and the basic evidence, you can't even come up with a theory. All you can say is that I simply don't know, and that's an honest answer.
+Okay. Okay. Well, you know, again, I have no explanation. I have no explanation for it. Literally, no explanation for it. So, you know, I would have to look into it more. I'd have to talk to you. I'd have to talk to other eyewitnesses. Is there some explanation we can come up with that is feasible from what we know? I don't know. I have nothing to say on that except that I simply don't know. It's one of these personal experiences or group experiences that you hear about, but until you start digging around, looking at more evidence and the basic evidence, you can't even come up with a theory. All you can say is that I simply don't know, and that's-
+
+[02:05:09] Art Bell:  
+Okay.
+
+[02:05:09] David Darling:  
+an honest answer.
 
 [02:05:09] Art Bell:  
 All right, and I can't expect more. Woodlands, California, is it?

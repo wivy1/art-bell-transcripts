@@ -806,13 +806,25 @@ They would seem to have pretty solid evidence for that now.
 That doesn't surprise me at all. From what I've been finding out in my with my sources and in the Bible code and what the visionaries are saying. And that's sad. It's disgusting. If it is domestic.
 
 [00:46:47] Art Bell:  
-All right. I certainly agree. Now, with regard to what's coming up really soon.
+All right. I certainly agree. Now, with regard to what's coming up-
+
+[00:46:50] Kathleen Keating:  
+Mhm.
+
+[00:46:50] Art Bell:  
+Really soon.
 
 [00:46:51] Kathleen Keating:  
 Mhm.
 
 [00:46:52] Art Bell:  
-Mhm. If you got that much specific information from the Bible codes, you should be able to tell us with equals.
+If you got that much specific information-
+
+[00:46:56] Kathleen Keating:  
+Mhm.
+
+[00:46:56] Art Bell:  
+From the Bible codes, you should be able to tell us with equal s- detail.
 
 [00:47:00] Kathleen Keating:  
 There are so many targets that we have seen so far that have not been hit,
@@ -1178,7 +1190,13 @@ I know, and they have suffered. You have very good Jesuits, and then you have th
 I think the Sandinistas slaughtered a lot of them.
 
 [01:07:34] Kathleen Keating:  
-Oh yeah, hung them from trees and just yep. Yes.
+Oh yeah, hung them from trees and just-
+
+[01:07:36] Art Bell:  
+Yep. Yep.
+
+[01:07:37] Kathleen Keating:  
+Yes.
 
 [01:07:38] Art Bell:  
 So, on the one hand, I understand their need.
@@ -1253,7 +1271,13 @@ Well, I heard rumors that he was pushed.
 Well, and I have uncovered some information that maybe he was working on an exorcism of a little girl, and took that little girl into his home, and that may have been part of the problem.
 
 [01:10:48] Art Bell:  
-Really? None of that's made it to me.
+Really?
+
+[01:10:49] Kathleen Keating:  
+Mhm.
+
+[01:10:50] Art Bell:  
+None of that's made it to me.
 
 [01:10:53] Kathleen Keating:  
 That comes from a good friend of his.
@@ -2540,10 +2564,10 @@ Well, that's the scientific method. Atheism is without a belief. It's atheism me
 A lack of belief. That means you don't believe in God and you don't believe in the devil, right?
 
 [02:05:43] Caller 26 (Bill):  
-That's right. That's correct.
+That's r- That's correct, but I-
 
 [02:05:44] Art Bell:  
-But absolutely, every bit as illogical as belief.
+That's absolutely, every bit as illogical as belief.
 
 [02:05:48] Caller 26 (Bill):  
 Well, let me get to what I wanted to say. Mohamed Atta and the people who flew the planes into the World Trade Centers because of religion. In this case, Islamic fundamentalist religion and their irrational beliefs in an afterlife. Their Islamic Falhala, Valhalla, Islamic Heaven, with 72 virgins, as Howard Bloom pointed out in your show not too long ago. Religion is the core cause of this whole thing to begin with. If they didn't have their so-called irrational beliefs in an afterlife with virgins,

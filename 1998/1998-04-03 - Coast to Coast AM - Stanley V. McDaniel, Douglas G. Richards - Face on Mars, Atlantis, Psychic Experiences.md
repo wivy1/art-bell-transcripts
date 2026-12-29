@@ -92,7 +92,7 @@ My God! Dr. Van Flandern has been running around, even on my program, telling th
 Well, Dr. Crater and I performed that study I was just talking about. Dr. Crater did the complex mathematical work, and I did some other aspects of it. And our conclusion is is that we either have something artificial, or we have a geological anomaly that no one's ever seen before. We're not willing to say that that proves it's artificial yet, because mere non-random distribution could indicate some kind of geological process. But it's none that anyone can account for. We don't know of anything on the earth that's like that, so we're just going to say it'll either be artificial or it'll be something so bizarre and so strange that we'll want to go up there and take a good look anyway.
 
 [00:09:59] Art Bell:  
-Well, my again, would you say that? I mean, it is going to, after all, rock institutions, scientific, religious society in general is going to be rocked back if the verdict is that this is not natural.
+Well, my. Again, though, would you say that- I mean, it is going to, after all, rock institutions, scientific, religious society in general is going to be rocked back if the verdict is that this is not natural.
 
 [00:10:18] Stanley V. McDaniel:  
 Yeah, that's true. There have been, of course, a lot of preparations going on in the public media. We find that on polls and other things, people are a lot more accepting of the idea, religious people are now saying, "Well, God takes care of things everywhere, not just on the earth, and so on." And I think, at least in the United States or the Western world generally, there's a fair amount of public acceptance of the concepts. Nevertheless, it's still radical enough that it would create a revolution in our thinking.
@@ -518,7 +518,7 @@ Mm-hmm. As a matter of fact, I think it's Princeton. Princeton has done an awful
 It's very good research. In fact, the person doing the research in charge of the lab is Dr. Robert Jahn, who was the dean of the School of Engineering at Princeton. It's hard to get much more prestigious in this country than the dean of the School of Engineering at Princeton, and they've done some very rigorous work on both psychokinesis and also remote viewing, extrasensory perception.
 
 [01:03:07] Art Bell:  
-Boy, we've got so much territory we can cover here. Back for a second with OBEs, out-of-body experiences. Could I ask you whether you believe that the human being is? Your belief, we have a soul.
+Boy, we've got so much territory we can cover here. Back for a second with OBEs, out-of-body experiences. Could I ask you whether you believe that the human being- is it your belief we have a soul?
 
 [01:03:25] Douglas G. Richards:  
 A soul.

@@ -980,7 +980,13 @@ Now you drop that on magma, which is 1,600 degrees Fahrenheit, or to 1,800 degre
 Yeah.
 
 [01:34:15] John Cogan:  
-The volume of steam created by that one gallon of seawater is 1,672 gallons of steam in volume. So, in other words, you've multiplied that by 1,672 times. That's a lot. Now you can get an idea then of the magnitude of this cloud that was created by the asteroid impact.
+The volume of steam created by that one gallon of seawater is 1,672 gallons of steam in volume. So, in other words, you've multiplied that by 1,672 times.
+
+[01:34:33] Art Bell:  
+That's a lot of steam.
+
+[01:34:33] John Cogan:  
+Now you can get an idea then of the magnitude of this cloud that was created by the asteroid impact.
 
 [01:34:41] Art Bell:  
 All right, here's Rob in Toronto, Canada. We're heard all across Canada, and he's saying, "Art, I've been researching mass extinctions for three years now, and your guest is full of it."
@@ -1121,7 +1127,13 @@ That's because the ice in that part of Alaska that you're talking about is very 
 Yes,
 
 [01:41:26] Art Bell:  
-It's that simple. Yeah. So they notice it first in a temperate climate like Los Angeles.
+It's that simple.
+
+[01:41:27] John Cogan:  
+Yeah.
+
+[01:41:27] Art Bell:  
+So they notice it first in a temperate climate like Los Angeles.
 
 [01:41:31] John Cogan:  
 I see.

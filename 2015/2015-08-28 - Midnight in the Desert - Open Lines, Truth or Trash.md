@@ -3207,7 +3207,13 @@ Yep. The speaker system was about. Yeah, it was crazy. The speaker system was ab
 Good thing you didn't have surround sound. So that's a true story. You're telling me that's a true story, right? How do you think the jury will see that? A 20-foot jump is like superhuman. Is there?
 
 [01:50:52] Caller 44 (Rob):  
-I have to say that that story is actually not true. It is. It was only 10 feet, but it was pretty impressive.
+I have to say that that story is actually not true.
+
+[01:50:55] Art Bell:  
+Oh no.
+
+[01:50:55] Caller 44 (Rob):  
+It is on- it was only 10 feet, but it was pretty impressive.
 
 [01:51:00] Art Bell:  
 You shouldn't have told me that. You just spoiled. We didn't even check with the jury yet.

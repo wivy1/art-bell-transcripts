@@ -347,7 +347,19 @@ Well, we don't know because we've never had an operating fusion reactor before. 
 Reactors, let me try this. Yes, if a fusion reactor goes wrong, what do we have?
 
 [00:58:50] Michio Kaku:  
-Well, nothing because it shuts itself off. Good. A fusion reactor has to attain what is called Lawson's criterion. Lawson's criterion: you have to have the right density, the right temperature to get fusion off the ground. The sun does it. Hydrogen bombs do it, and a fusion plant also has to attain Lawson's criterion. But if you have a leak, then Lawson's criterion is no longer satisfied, and it shuts off. So the fusion plant basically shuts off. It doesn't melt like a conventional nuclear fission plant because it has no nuclear waste.
+Well, nothing because it shuts itself off.
+
+[00:58:53] Art Bell:  
+Oh, good.
+
+[00:58:54] Michio Kaku:  
+A fusion reactor has to attain what is called Lawson's criterion.
+
+[00:58:57] Art Bell:  
+Mm-hmm.
+
+[00:58:58] Michio Kaku:  
+Lawson's criterion: you have to have the right density, the right temperature to get fusion off the ground. The sun does it. Hydrogen bombs do it, and a fusion plant also has to attain Lawson's criterion. But if you have a leak, then Lawson's criterion is no longer satisfied, and it shuts off. So the fusion plant basically shuts off. It doesn't melt like a conventional nuclear fission plant because it has no nuclear waste.
 
 [00:59:25] Art Bell:  
 Dare I ask? So nothing can go wrong.
@@ -1496,7 +1508,13 @@ First of all, my radio is off.
 Okay, thank you.
 
 [02:40:13] Caller 5 (Mike):  
-My late grandmother introduced me to your show back in the '90s, and been listening ever since your few retirements there. Was thrilled to hear you're coming back on the air, and I've been doing a countdown on Facebook every day till you get back on here. You're also the reason I got into ham radio and got my license. You. I was gonna ask me, Michio, a question, but he's gone. I was just wondering about the suitcase nukes. If you really believe that all those Cold War nuclear materials have been destroyed, and if any of those out there could be turned into any type of small, portable suitcase type weapons.
+My late grandmother introduced me to your show back in the '90s, and been listening ever since your few retirements there. Was thrilled to hear you're coming back on the air, and I've been doing a countdown on Facebook every day till you get back on here. You're also the reason I got into ham radio and got my license.
+
+[02:40:29] Art Bell:  
+Good for you.
+
+[02:40:30] Caller 5 (Mike):  
+I was gonna ask Kaku a question, but he's gone. I was just wondering about the suitcase nukes. If you really believe that all those Cold War nuclear materials have been destroyed, and if any of those out there could be turned into any type of small, portable suitcase type weapons.
 
 [02:40:52] Art Bell:  
 Okay, I'll sort of answer that. The answer is no, they haven't all been destroyed. Yes, there are suitcase nukes out there. That's what he said. They do exist, and we need to fear them because one of them is enough to destroy an entire city. Boom, gone.
@@ -1799,7 +1817,19 @@ Well, in the sense that Jeremy Coleman found me on Facebook and paid 5 bucks to 
 Yeah.
 
 [03:07:04] Art Bell:  
-So in that sense, that's right. Facebook is the reason I'm here.
+Yeah.
+
+[03:07:05] Caller 12:  
+Pretty cool.
+
+[03:07:05] Art Bell:  
+So in that sense, that's right.
+
+[03:07:07] Caller 12:  
+Exactly.
+
+[03:07:07] Art Bell:  
+Facebook is the reason I'm here.
 
 [03:07:09] Caller 12:  
 A few things I wanted to kind of go over with you since you seem to be very open. I just kind of would like to kind of get your. You've talked about George a little bit on Facebook, and I mean, are you at odds with him, or is it all Premiere?
@@ -1856,7 +1886,13 @@ Finding you on internet radio, I've got a squeeze box in my bedroom that I go to
 Now none of this has caused you to contemplate the irrational use of a gun, has it?
 
 [03:10:22] Caller 13:  
-No, absolutely not. Absolutely not. Good. The sound difference between the AM side and XM is traumatic.
+No, absolutely not. Absolutely not.
+
+[03:10:24] Art Bell:  
+Good. Good.
+
+[03:10:25] Caller 13:  
+The sound difference between the AM side and XM is traumatic.
 
 [03:10:32] Art Bell:  
 Oh, I bet it is.

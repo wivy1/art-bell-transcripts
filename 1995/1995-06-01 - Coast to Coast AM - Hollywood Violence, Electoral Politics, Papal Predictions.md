@@ -556,10 +556,28 @@ Americans love them.
 Yes. Well, I happen to have some information about a conspiracy fact about the.
 
 [00:49:55] Art Bell:  
-That that can't be. I mean, if it is fact, then it is not a conspiracy. It's fact. Oh well, I mean, a conspiracy. Conspiracy by its very nature is a theory, right? Well, well, wait a minute. I guess here you could be convicted of conspiracy. Okay, I see. All right, okay. Two Birds. Let's get to it. What is it? Okay,
+That that can't be. I mean, if it is fact, then it is not a conspiracy. It's fact.
 
-[00:50:14] Caller 10 (Two Birds):  
-I don't know if you're familiar about the original, the true Thirteenth Amendment to the Constitution.
+[00:50:02] Caller 10 (Two Birds):  
+Oh, well, then it is a fact.
+
+[00:50:03] Art Bell:  
+I mean, a conspiracy. Conspiracy by its very nature is a theory, right? Well, I-
+
+[00:50:08] Caller 10 (Two Birds):  
+Well, no.
+
+[00:50:08] Art Bell:  
+Well, wait a minute. I guess here you could be convicted of conspiracy.
+
+[00:50:10] Caller 10 (Two Birds):  
+Sure.
+
+[00:50:11] Art Bell:  
+Okay, I see. All right, okay. Two Birds. Let's get to it. What is it?
+
+[00:50:16] Caller 10 (Two Birds):  
+Okay, I don't know if you're familiar about the original, the true Thirteenth Amendment to the Constitution.
 
 [00:50:26] Art Bell:  
 You mean an amendment that's not there now?
@@ -807,13 +825,19 @@ Okay. Yeah. That I. You know, I wasn't too sure people were clear on that, but m
 Look, the guy has an intellect.
 
 [01:00:42] Caller 13 (Eric):  
-He is
+He is.
 
 [01:00:43] Art Bell:  
-Absolutely no deny. Love the guy or hate his guts, you've got to admit he's an intellect.
+There's absolutely no denying it. Love the guy or hate his guts, you've got to admit he's an intellect.
 
 [01:00:47] Caller 13 (Eric):  
-Yeah, he's brilliant. And when this thing was over with, I couldn't believe that I wanted to hear more. You know, and he's talking about you know the economy and raising or lowering interest rates for you know houses and whatnot. But he was able to go on about some of the other political aspects. I aspects. I thought it was quite fascinating, actually.
+Yeah, he's brilliant.
+
+[01:00:48] Art Bell:  
+Sure.
+
+[01:00:48] Caller 13 (Eric):  
+And when this thing was over with, I couldn't believe that I wanted to hear more. You know, and he's talking about you know the economy and raising or lowering interest rates for you know houses and whatnot. But he was able to go on about some of the other political aspects. I aspects. I thought it was quite fascinating, actually.
 
 [01:01:07] Art Bell:  
 Well, I'm sure it was, and he certainly is, sir. And I hope, you know, I've got my fingers crossed. He has said no Shermanesque-like statements, and that always leaves the door open. In the last couple days, he's made some statements indicating he might be beginning to think about it again. Well, he should.
@@ -2137,13 +2161,13 @@ Because he's written several nonfiction science books and whatnot.
 And
 
 [02:22:31] Caller 34 (Robert):  
-A PhD.
+He's a PhD.
 
 [02:22:32] Art Bell:  
 Yes.
 
 [02:22:33] Caller 34 (Robert):  
-And was and well, in one of them, in the very back, there was a graph that he had found that a guy had plotted out. This goes to the quickening sort of that in all business troughs, major wars had occurred. In
+And, or was, and well, in one of them, in the very back, there was a graph that he had found that a guy had plotted out. This goes to the quickening sort of that in all business troughs, major wars had occurred. In
 
 [02:22:51] Art Bell:  
 All, I'm sorry. In in all business, what?
@@ -2973,7 +2997,7 @@ I'm calling from Bakersfield.
 Bakersfield. Thank you. That's KNZR. This is CBC.
 
 [03:00:37] Art Bell:  
-Yes, it is. There are a lot of Star Trek fans out there, and this is a good fact. Get ready for this.
+Yes, it is. There are a lot of Star Trek fans out there, and this is a good fax. Get ready for this.
 
 [03:00:54] Art Bell:  
 This is my desert music. “Hey, Art. One Star Trek episode theme, which resounds through to this day, is the one in which the Enterprise returns to a planet where a younger Kirk had served and made friends with one of the villagers. On his return, he finds his friend as a chieftain and engaged in struggle with another village whose inhabitants are being supplied superior weapons by other visitors from space. Kirk must decide whether or not to violate the Prime Directive and assist his friend so that his village and people are not wiped out. Doesn't this sound like the situation in Bosnia, Herzegovina? And is this not a prime political message by the writers? Thanks for being on and welcome back. Dave, KKOH, Reno.” Right on, Dave. You're exactly right. It does. It sounds exactly like the situation in Bosnia, and you know I could go back and watch that episode, and I bet the parallels would be very striking. West of the Rockies, you're on the air. Hi.

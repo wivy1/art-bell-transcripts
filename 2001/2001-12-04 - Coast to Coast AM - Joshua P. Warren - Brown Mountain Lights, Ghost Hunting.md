@@ -32,7 +32,13 @@ I'm the one that Linda Howe interviewed on Dreamland about 1998. That worked at 
 Oh no, you know what? I don't. I'm sorry, not yet.
 
 [00:13:50] Caller 1:  
-It was she played the interview on the Dreamland show with you. Okay. When I worked out at Area Nine and had been in Area 51.
+It was she played the interview on the Dreamland show with you.
+
+[00:13:55] Art Bell:  
+Okay.
+
+[00:13:55] Caller 1:  
+It was when I worked out at Area Nine and had been in Area 51.
 
 [00:13:59] Art Bell:  
 Oh, I remember something about Area Nine.
@@ -353,10 +359,10 @@ Well, this would not surprise me, and it wouldn't surprise me to see Korea, Nort
 Yeah, yeah, and he made a statement. April and December was the eight-month minimum. So here we are, and they've been. And the Japanese cut off these laundering money operations that was laundering billions to the North Koreans, kind of like what Bush did today with Hamas. And Kim Il Sung's just been going nuts ever since we sent these additional fighter aircraft over. But the reason we sent them over is because the Kitty Hawk is off Pakistan.
 
 [00:28:12] Art Bell:  
-You're exactly right, sir. And let me follow up with something somebody sent me earlier. A fax somebody sent me. Art, looking at the language of Israel's declaration of the PLO as a terror sponsoring entity, it looks as if Israel is going to topple the whole regime. Today in the U.S. we froze Hamas foundation money, which makes the U.S. and Israel look like blood brothers in the eyes of the Muslim world, and will give the terrorist organization Hamas reason to launch attacks in the U.S. The entire Middle East is well on its way to a regional war, and this is not even taking into consideration our own war on terror, with fugitive targets including Iraq, possibly Syria, and Iran. The war dice are rolling ominously, and the atomic clock is about five till the top of the hour. And I could not agree with that more. The war dice indeed are rolling ominously, and there is a lot going on. Could something suddenly pop in Korea? You bet. East of the Rockies, you're on the air.
+You're exactly right, sir. And let me follow up with something somebody sent me earlier. A fax somebody sent me. Art, looking at the language of Israel's declaration of the PLO as a terror sponsoring entity, it looks as if Israel is going to topple the whole regime. Today in the U.S. we froze Hamas foundation money, which makes the U.S. and Israel look like blood brothers in the eyes of the Muslim world, and will give the terrorist organization Hamas reason to launch attacks in the U.S. The entire Middle East is well on its way to a regional war, and this is not even taking into consideration our own war on terror, with fugitive targets including Iraq, possibly Syria, and Iran. The war dice are rolling ominously, and the atomic clock is about five till the top of the hour. And I could not agree with that more. The war dice indeed are rolling ominously, and there is a lot going on. Could something suddenly pop in Korea? You bet. East of the Rockies, you're on the air. Hello.
 
-[00:29:28] Caller 3:  
-Hello. How are you, Madar?
+[00:29:30] Caller 3:  
+How are you tonight, Art?
 
 [00:29:31] Art Bell:  
 Hello. I can barely hear you, sir. You're on a cell phone, apparently.

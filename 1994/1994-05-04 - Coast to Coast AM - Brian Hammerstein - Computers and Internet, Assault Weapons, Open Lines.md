@@ -1364,12 +1364,15 @@ Yes.
 I'm involved in financial services. He's done. They're not issuing 30-year Treasury bonds right now. They're running all of our debt on short-term paper. Right. Basically, they've taken out a adjustable rate mortgage on our national debt, and we're going to see higher interest rates.
 
 [01:24:45] Art Bell:  
-Well, that's why every time Greenspan nudges at a notch, the market goes kaboom.
+Well, that's why every time Greenspan nudges it a notch, the market goes kaboom.
 
 [01:24:51] Caller 15:  
 Oh, it's that that's exactly right.
 
-[01:24:54] Caller 15:  
+[01:24:54] Art Bell:  
+Mm-hmm.
+
+[01:24:55] Caller 15:  
 And the United States is asleep. People are, you know, it's like the 7 out of 10 people that are concerned about assault weapons when our country financially is in enormous trouble.
 
 [01:25:05] Art Bell:  
@@ -1489,7 +1492,10 @@ I wish I had the money right now to do that.
 Well, I really don't have the money, but I'm going to go ahead and buy one.
 
 [01:32:40] Art Bell:  
-Well, I've been doing that right along. That's why I don't have the money now. Okay.
+Well, I've been doing that right along. That's why I don't have the money now.
+
+[01:32:43] Caller 16 (Clint):  
+Okay.
 
 [01:32:43] Art Bell:  
 All right. Thank you very much. I'd love to have an AR-15. I've wanted one for a long time. That would complete, you know, kind of round out my collection. Probably ought to buy one. My wife would flip out. She'd totally wig out. That's been my response to these gun bans is to go and buy one of what they want to ban. And I'd like to do it this time too. I feel the pressure. On the first-time caller line, you're on the air. Hello.
@@ -1532,6 +1538,9 @@ Doing something to our reservoirs. Who knows?
 
 [01:33:39] Caller 17:  
 Okay. There was a friend of mine that I went to school with that lives in Indianapolis. I went to law school with him.
+
+[01:33:49] Art Bell:  
+Mm.
 
 [01:33:50] Caller 17:  
 About Linda Thompson.
@@ -3651,9 +3660,9 @@ Oh no.
 Oh come on, it's your big.
 
 [02:57:55] Caller 49:  
-Listen, I'm looking for a nice gentleman, but I don't think Charlie and I'd hit it off as much as we like Art Bell. But.
+Listen, I'm looking for a nice gentleman, but I don't think Charlie and I'd hit it off as much as we like Art Bell. But no.
 
-[02:58:00] Art Bell:  
+[02:58:02] Art Bell:  
 All right, all right. Thank you.
 
 [02:58:03] Caller 49:  
@@ -3759,7 +3768,13 @@ Well, again, again, this is about taking a stand. You know something? You could 
 Let me ask you a question, Charlie. Do you believe people have a right to bear arms?
 
 [03:02:37] Caller 51 (Charlie):  
-I'm. Do I believe? I believe that the individual. And so I believe that individual states have a right to restrict the ownership of guns. As
+I'm. Do I believe? I believe that the individual.
+
+[03:02:40] Caller 50 (Doctor Democrat):  
+And if so,
+
+[03:02:41] Caller 51 (Charlie):  
+I believe that individual states have a right to restrict the ownership of guns. As
 
 [03:02:46] Caller 50 (Doctor Democrat):  
 Wait a minute, the bill of rights affects everybody. Come on now, this is a federal government. The bill of rights, our constitution, affects all states.
@@ -3923,8 +3938,11 @@ All right. Well, you've drifted. You started off with gun control, and now you'r
 [03:10:09] Caller 53:  
 Well, hi, Art. Boy, I've been trying to get you since midnight.
 
+[03:10:13] Art Bell:  
+Well,
+
 [03:10:13] Caller 53:  
-Well, anyway, my thumb's wore out, but I've got something to tell you.
+Anyway, my thumb's wore out, but I've got something to tell you.
 
 [03:10:17] Art Bell:  
 All right.
@@ -3938,7 +3956,7 @@ Yes.
 [03:10:28] Caller 53:  
 They had a fellow on that was talking about the fact that Clinton has made a deal with China to import 900,000 assault weapons.
 
-[03:10:43] Art Bell:  
+[03:10:48] Art Bell:  
 900,000 assault weapons
 
 [03:10:50] Caller 53:  

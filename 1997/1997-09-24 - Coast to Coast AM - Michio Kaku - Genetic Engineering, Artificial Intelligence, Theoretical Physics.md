@@ -122,10 +122,16 @@ In other words, they use something like the cold or flu virus as a vector to get
 That's right, exactly. You got it. Okay. So in other words, you take an ordinary flu virus, for example, disarm it so it doesn't cause the flu, inject the correct gene into it, and then inject it into your body, and it becomes like a Trojan horse. A Trojan horse. It works its way into your cells and injects the correct gene and repairs the incorrect gene. Now, of course, this has enormous implications because, of course, parents would like to meddle with the heritage of their children. You know, they give them violin lessons, they give them sports lessons, and think of what you could do if you could manipulate the genome of your kids a bit, make them taller, perhaps a little bit handsomer,
 
 [00:12:24] Art Bell:  
-Order up a basketball player,
+Order up a basketball player, a musician,
 
 [00:12:26] Michio Kaku:  
-A musician, a physicist, or maybe even a physicist, right? If that's your inclination. So I'm not saying that we're going to have it. All I'm saying is that I've interviewed the top directors of these laboratories, and they're confident that in about 20 years or so, this will become commonplace. You know, it'll be something that is part of going to the doctor's office.
+Basketball player.
+
+[00:12:28] Art Bell:  
+A physicist.
+
+[00:12:29] Michio Kaku:  
+Or maybe even a physicist, right? If that's your inclination. So I'm not saying that we're going to have it. All I'm saying is that I've interviewed the top directors of these laboratories, and they're confident that in about 20 years or so, this will become commonplace. You know, it'll be something that is part of going to the doctor's office.
 
 [00:12:48] Art Bell:  
 Well, let me ask you a very selfish question. Now, I'm 52 years old. In another 20 years, I'll be 72. And so, what might I look forward to at 72? Arresting my continuing aging, or is it even possible that within 20 years, everybody's ears going to perk up at this one? We could begin to even reverse the aging process.
@@ -1034,7 +1040,7 @@ That's right. Landing on the moon. Now there is some debate among scientists. I'
 2001\. Here we are again.
 
 [01:38:38] Michio Kaku:  
-That's just been sitting there for thousands of years, monitoring our solar system, and the there would be an alarm clock on this device which signals the transition between type zero to type one. Okay. It's a type zero civilization. It's not that interesting. They're like barbarians, like we are, right? Not much energy to speak of. But a type one is quite interesting. Type one civilization is planetary, quite mature, has planetary energy, and can have space probes go around the solar system. So that's the trigger. The this alarm clock on the moon would trigger when the natives are smart enough to reach the moon, and that of course is what happens in the movie 2001 when they touch the monolith. The monolith is in fact this von Neumann probe. So that's the most efficient way to explore the system with robotic self-replicating probes that land on the moon. And when the natives are smart enough to reach the moon and make contact with the probe, the probe sends a signal to the mother planet saying the natives have now made the transition from type zero to type one. So let's talk to these people. These people are not very interesting. We can learn from them and have a dialogue with them. And so that's why there's some debate. I've interviewed several physicists that believe that when we colonize the moon, we may pick up remnants of previous visitations. And again, it's the simplest thing to do because it's easy to land, easy to leave. The Earth has higher gravity; it's harder to leave the Earth. Plus, there's erosion. You leave a probe on the Earth, it rusts after a while, right? And over 1 million years, even the crust of the Earth begins to change. But the moon is quite stable, and that's why lunar probes are probably the way in which the type two civilizations actually probe most of the galaxy.
+That's just been sitting there for thousands of years, monitoring our solar system, and there will be an alarm clock on this device which signals the transition between type zero to type one. Okay. It's a type zero civilization. It's not that interesting. They're like barbarians, like we are, right? Not much energy to speak of. But a type one is quite interesting. Type one civilization is planetary, quite mature, has planetary energy, and can have space probes go around the solar system. So that's the trigger. The this alarm clock on the moon would trigger when the natives are smart enough to reach the moon, and that of course is what happens in the movie 2001 when they touch the monolith. The monolith is in fact this von Neumann probe. So that's the most efficient way to explore the system with robotic self-replicating probes that land on the moon. And when the natives are smart enough to reach the moon and make contact with the probe, the probe sends a signal to the mother planet saying the natives have now made the transition from type zero to type one. So let's talk to these people. These people are not very interesting. We can learn from them and have a dialogue with them. And so that's why there's some debate. I've interviewed several physicists that believe that when we colonize the moon, we may pick up remnants of previous visitations. And again, it's the simplest thing to do because it's easy to land, easy to leave. The Earth has higher gravity; it's harder to leave the Earth. Plus, there's erosion. You leave a probe on the Earth, it rusts after a while, right? And over 1 million years, even the crust of the Earth begins to change. But the moon is quite stable, and that's why lunar probes are probably the way in which the type two civilizations actually probe most of the galaxy.
 
 [01:40:26] Art Bell:  
 How would we, as a matter of interest, discern the difference between a probe found on the moon and an artifact that might have been left over in some way from whatever the moon once was?
@@ -1177,8 +1183,8 @@ The ant would walk on the sheet of paper, saying there's a force tugging on me. 
 [01:54:49] Art Bell:  
 All right, I'll tell you what. We're entering an area that I really want to talk about, and we're at the top of the hour, and we're going to start to take calls, but I want to finish this up with you, so hang tight. Good long break here, and we'll be right back to you, Doctor. Doctor Michio Kaku, Professor Kaku, is my guest. He is a theoretical physicist, and we've been all over the place, but oh my, what a ride, huh? So when we come back, we'll talk a bit about gravity, and then I'll get the phone lines open and let you all ask questions. And by now, you should have quite a few. From the high desert, threatened now with a hurricane, a hurricane. This is Coast to Coast AM.
 
-[01:55:29] Ross Mitchell:  
-Is Coast to Coast AM with Art Bell.
+[01:55:37] Ross Mitchell (recording):  
+This is Coast to Coast AM with Art Bell.
 
 [01:55:40] Art Bell:  
 It is. All right. Here once again is Dr. Kaku from New York. Doctor, we were talking about an ant crawling around a crumpled piece of paper, discerning that he's having a hard time.
@@ -1832,7 +1838,7 @@ All right. That's `mkaku@aol.com`.
 That's right.
 
 [02:30:44] Art Bell:  
-All right. There? Do you have a website?
+All right. Is there- Do you have a website?
 
 [02:30:47] Michio Kaku:  
 That's right. `www.dorsai`, D-O-R-S-A-I, dot org. Slash. And then it's twiddle mkaku.

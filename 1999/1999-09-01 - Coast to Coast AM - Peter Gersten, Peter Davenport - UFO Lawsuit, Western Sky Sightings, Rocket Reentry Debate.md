@@ -1199,7 +1199,13 @@ All right.
 You've got the RedShift program.
 
 [01:23:16] Art Bell:  
-All right, all right. Well, you don't need RedShift to verify that those planets became stars. Thank you very much. West of the Rockies, you are on the air with Peter Gersten and Art Bell, who are not members of the Galactic Federation. Hello.
+All right, all right.
+
+[01:23:17] Caller 2 (Dan):  
+To find it in your sky.
+
+[01:23:17] Art Bell:  
+Well, you don't need RedShift to verify that those planets became stars. Thank you very much. West of the Rockies, you are on the air with Peter Gersten and Art Bell, who are not members of the Galactic Federation. Hello.
 
 [01:23:30] Caller 3:  
 Hello.
@@ -1303,8 +1309,11 @@ Yeah, I don't think there's any doubt about it. They're in control.
 [01:28:51] Art Bell:  
 All right, hold tight for the bottom of the hour. We'll be right back. And again, let me restrict the lines out there to people who saw something, if we could, please.
 
-[01:29:04] Art Bell:  
+[01:29:08] Art Bell:  
 Once again, Peter Davenport-
+
+[01:29:12] Art Bell:  
+Not quite.
 
 [01:29:15] Art Bell:  
 Actually, that sounds pretty interesting, and so does what Peter Davenport has to say. I was so much in a hurry to get on the air, I didn't even see `RateTheMusic.com` coming. I'm telling you, folks, it's getting weirder by the minute. Peter Davenport, once again, Peter?
@@ -1946,7 +1955,13 @@ It was just faxed to me.
 By an individual?
 
 [01:55:40] Art Bell:  
-Yes. Well, no, no. There's no fax return other than a date. There is it. Let me see. I've got page 1 of 1, Wednesday, September 1, 1999, 11:42:08 p.m. So that was some time ago. I don't know if it's real or not.
+Yes.
+
+[01:55:41] Peter Gersten:  
+Well-
+
+[01:55:41] Art Bell:  
+Well, no, no. There's no fax return other than a date. There is it. Let me see. I've got page 1 of 1, Wednesday, September 1, 1999, 11:42:08 p.m. So that was some time ago. I don't know if it's real or not.
 
 [01:56:03] Peter Gersten:  
 It just doesn't sound real. It's too good to be true, but it's too early in the whole episode, in the whole scenario to be coming out. Why would Edwards Air Force Base release you know some kind of information and at night, no less? It just doesn't make sense, and there are too many admissions in it. But it might be like some type of information that's being leaked in this format because whenever we get information like that the messenger is always tainted. Question is whether the message is valid.

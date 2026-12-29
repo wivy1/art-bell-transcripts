@@ -737,7 +737,13 @@ I, you know, it's on the World Wide Web, so they could get to it. But I doubt th
 Well, that's what I don't like to hear.
 
 [00:50:03] Art Bell:  
-Appreciate your call, sir. Thanks. Thank you. Yeah. They probably are thinking more about causing that sort of thing. We talked about this, I don't know, a couple of weekends ago, and it is the opinion of most who study North Korea that they are crazy-not just aggressive, not just fascist or communist, but crazy, crazy, as in willing to die for what they believe, and they believe they are at war with us. First-time caller line, you're on the air. Hi.
+Appreciate your call, sir. Thanks.
+
+[00:50:04] Caller 1 (Richard):  
+Thank you.
+
+[00:50:05] Art Bell:  
+Yeah. They probably are thinking more about causing that sort of thing. We talked about this, I don't know, a couple of weekends ago, and it is the opinion of most who study North Korea that they are crazy-not just aggressive, not just fascist or communist, but crazy, crazy, as in willing to die for what they believe, and they believe they are at war with us. First-time caller line, you're on the air. Hi.
 
 [00:50:39] Caller 2 (Mary):  
 Hi. This is Mary from Bonners Ferry, Idaho.
@@ -1241,7 +1247,13 @@ Well, no, there's four fingers and one thumb. I mean,
 I know, but a person with six fingers.
 
 [01:14:32] Art Bell:  
-Oh, I see. Yes. Where's the sixth finger? Well, I guess the sixth finger would be. Well, let's see. Where would it best be? Well, it could be in between the thumb and the first finger. There, there's plenty of space in there. Or it could be off the side of the fifth pinky. You know, I mean, that's harder. No, I'd rather go for the area between the thumb and first finger. I mean, there's a natural area there. What do you think?
+Oh, I see. Yes.
+
+[01:14:32] Caller 6:  
+Where's the sixth finger?
+
+[01:14:33] Art Bell:  
+Well, I guess the sixth finger would be. Well, let's see. Where would it best be? Well, it could be in between the thumb and the first finger. There, there's plenty of space in there. Or it could be off the side of the fifth pinky. You know, I mean, that's harder. No, I'd rather go for the area between the thumb and first finger. I mean, there's a natural area there. What do you think?
 
 [01:14:55] Caller 6:  
 Yeah, I guess I just wanted to comment on that. I just wanted to share that with your audience.

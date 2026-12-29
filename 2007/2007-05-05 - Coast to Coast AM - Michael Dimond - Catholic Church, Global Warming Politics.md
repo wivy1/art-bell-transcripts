@@ -102,10 +102,16 @@ Okay, well, that's the argument, same argument the scientists make, and to me, i
 Oh yes, I'm well aware that anything from the Russian press could be pure bunk, and of course, that's why I added the word alleged when I read that story. And so there may not be plans to immediately move half of Australia's people anywhere at all. However, what's not bunk is the horrid drought that's going on there. And in fact, they may actually be reduced down to drinking water, and not able to irrigate the farming portion of their country, and that's information generally available anywhere on the internet. Take a look at the plight of Australia with respect to water and the drought situation going on right now. That part of it is absolutely accurate, as far as the rest of it is concerned. The Russian press tends to exaggerate and print rumors as reality, and that's why I added that. I was very careful to add that word because I didn't particularly believe it either. At any rate, we will continue with your calls. Anything you want to talk about in a moment? Well, all right, back to the lines, and let's see what's up. East of the Rockies, you're on the air. East of the Rockies. Yes, hello.
 
 [00:21:43] Caller 3 (Spencer):  
-Hi, Art. It's great to- Is Spencer calling you from Rome, Georgia. Sorry to give my last name, but I didn't realize I just called. I didn't realize I was going to get on the air that quickly.
+Hi, Art. It's great to- This is Spencer calling you from Rome, Georgia. Sorry to give my last name, but I didn't realize I just called. I didn't realize I was going to get on the air that quickly.
 
 [00:21:51] Art Bell:  
-Well, that's right. You didn't give your last name. I just had to hit the button and eliminate it. So let's have your first name only, please.
+Well, that's right. You didn't give your last name. I just had to hit the button and eliminate it. So let's have your-
+
+[00:21:56] Caller 3 (Spencer):  
+All right, thank-
+
+[00:21:56] Art Bell:  
+Have your first name only, please.
 
 [00:21:58] Caller 3 (Spencer):  
 Okay. I'm sorry about that.
@@ -787,7 +793,13 @@ Caller again.
 Who are you to say what's what, brother?
 
 [01:35:24] Michael Dimond:  
-Who am I to say that? Because I follow a person who's a Catholic follows the teachings of true valid popes. A person who's not a Catholic rejects the teaching of true valid popes. You can't have it both ways. You can't follow what's been taught over the last 50 or 60 years, saying that it's Catholic teaching, and not follow what the church has taught throughout almost 2,000 years.
+Who am I to say that? Because I follow-
+
+[01:35:26] Caller 11 (Jim):  
+Yes.
+
+[01:35:27] Michael Dimond:  
+A person who's a Catholic follows the teachings of true valid popes. A person who's not a Catholic rejects the teaching of true valid popes. You can't have it both ways. You can't follow what's been taught over the last 50 or 60 years, saying that it's Catholic teaching, and not follow what the church has taught throughout almost 2,000 years.
 
 [01:35:48] Caller 11 (Jim):  
 You can't hear me, sir. Do you believe you speak for God, brother?
@@ -1519,16 +1531,22 @@ Today, today, how long did slavery go on?
 No, the Catholic Church, Pope Pius XI, for example, just most recently condemned slavery. It's a mortal sin.
 
 [02:30:21] Caller 24 (John):  
-Yeah. So most recently, yeah.
+Yeah.
+
+[02:30:22] Michael Dimond:  
+So-
+
+[02:30:22] Caller 24 (John):  
+Most recently, yeah.
 
 [02:30:24] Michael Dimond:  
 No, no, no. He's just the most recent pope to condemn slavery.
 
 [02:30:27] Caller 24 (John):  
-I see. Now it's
+I see.
 
 [02:30:29] Michael Dimond:  
-It's a condemned thing.
+Now it's a condemned thing.
 
 [02:30:30] Caller 24 (John):  
 And what about these gospels that are you claim to be the word of God when they were written by men?

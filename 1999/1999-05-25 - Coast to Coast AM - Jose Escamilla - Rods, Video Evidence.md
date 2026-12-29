@@ -1696,7 +1696,13 @@ Ah, wait a minute. What do you mean you don't want to go there? Go where?
 Well, no, no, no, no. I'm sure there's videos. No, no, Art. I'm just - it's my nastiness coming out here. I don't even want to go there.
 
 [01:38:19] Art Bell:  
-All right, all right. Wild card line, you're on the air. Okay, wait a minute. Let's start again. I prefer you not give your last name on the air. So we're going to start afresh. Your first name is?
+All right, all right. Wild card line, you're on the air. Okay, wait a minute. Let's start again. I prefer you not give your last name on the air. So
+
+[01:38:32] Caller 11 (Bobby):  
+Oh, yeah.
+
+[01:38:33] Art Bell:  
+we're going to start afresh. Your first name is?
 
 [01:38:35] Caller 11 (Bobby):  
 Bobby.
@@ -1806,7 +1812,7 @@ Right. And you know, if there's a few inches long to a couple miles, you know, t
 [01:45:27] Art Bell:  
 No, you're absolutely right, caller. But is - look, is there any doubt in your mind after seeing the video that we are dealing with a phenomenon that we don't begin to understand?
 
-[01:45:36] Art Bell:  
+[01:45:36] Caller 12 (Dennis):  
 Oh, absolutely.
 
 [01:45:37] Art Bell:  

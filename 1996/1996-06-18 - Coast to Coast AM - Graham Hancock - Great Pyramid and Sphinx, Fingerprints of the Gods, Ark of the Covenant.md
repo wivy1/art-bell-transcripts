@@ -379,10 +379,22 @@ That's right.
 And then they did a long interview with me. That was about the theme of my book, Fingerprints of the Gods.
 
 [00:46:05] Art Bell:  
-Yes, yes.
+Yes, yes. Well, as-
 
 [00:46:06] Graham Hancock:  
-Well, as we explored the possibility of a lost civilization all around the world. Yes, it was an excellent program. And interestingly enough, Bill Cote, who made that program, was deluged with hate mail by established academics. In fact, there was a campaign to try to get that program pulled off the air. I mean, America. I was always told was supposed to be the home of freedom of speech. But when I read this ream of hate mail, which piles up about 3 feet tall, I suddenly realised that there's a whole movement in this country that does not want people to speak out.
+Which explored the possibility of a lost civilization all around the world. Yes, it was an excellent program. And interestingly enough, Bill Cote, who made that program, was deluged with hate mail
+
+[00:46:16] Art Bell:  
+Oh, sure.
+
+[00:46:16] Graham Hancock:  
+by established academics.
+
+[00:46:19] Art Bell:  
+Sure.
+
+[00:46:19] Graham Hancock:  
+In fact, there was a campaign to try to get that program pulled off the air. I mean, America. I was always told was supposed to be the home of freedom of speech. But when I read this ream of hate mail, which piles up about 3 feet tall, I suddenly realised that there's a whole movement in this country that does not want people to speak out.
 
 [00:46:37] Art Bell:  
 Was it aired in Britain?
@@ -558,7 +570,7 @@ I really hate those stories.
 [01:18:58] Caller 1 (recording):  
 Yeah, and they pulled the covers back and sprayed the back of her head and stuck a needle in her head.
 
-[01:19:04] Caller 1 (recording):  
+[01:19:04] Unknown Speaker 2 (recording):  
 Then she ran to get her brother to help.
 
 [01:19:07] Caller 1 (recording):  
@@ -698,13 +710,19 @@ Yes, indeed, I saw Stargate.
 Good.
 
 [01:33:12] Graham Hancock:  
-And I saw the first 12 minutes of Stargate, and I which are about the only minutes of the film that are really any good.
+And I saw the first 12 minutes of Stargate, and I- which are about the only minutes of the film that are really any good.
 
-[01:33:18] Art Bell:  
-And
+[01:33:17] Art Bell:  
+Uh-huh.
 
-[01:33:19] Graham Hancock:  
-In those 12 minutes, the researchers of that film had clearly got into the latest work because they spoke of the connection with the Orion Correlation exactly, exactly, and they spoke of the geological weathering of the Sphinx. So that film, in a way, was up to date, and we find it interesting that they called the film Stargate because not many people know that Rostau, the ancient name for Giza, does literally mean gateway to the stars.
+[01:33:17] Graham Hancock:  
+And in those 12 minutes, the researchers of that film had clearly got into the latest work because they spoke of the connection with the Orion Correlation.
+
+[01:33:27] Art Bell:  
+Exactly, exactly.
+
+[01:33:28] Graham Hancock:  
+And they spoke of the geological weathering of the Sphinx. So that film, in a way, was up to date, and we find it interesting that they called the film Stargate because not many people know that Rostau, the ancient name for Giza, does literally mean gateway to the stars.
 
 [01:33:46] Art Bell:  
 That was going to be my question, Graham, might along with whatever else may be there, might there in effect be a gateway?

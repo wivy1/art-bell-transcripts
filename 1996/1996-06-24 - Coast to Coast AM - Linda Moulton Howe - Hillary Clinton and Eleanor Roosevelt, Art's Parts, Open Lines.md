@@ -392,7 +392,7 @@ Only worse.
 Yep. Is that it?
 
 [00:37:17] Caller 6:  
-I guess I don't understand the line of thought. Why we subsidize one bunch of drug lords and throw the rest of them in jail? And
+I guess I don't understand the- I don't understand the line of thought. Why we subsidize one bunch of drug lords and throw the rest of them in jail? And
 
 [00:37:24] Art Bell:  
 All right, well, that's right. You don't understand. Why don't we legalize drugs because we would have a bunch of people hooked on very nasty drugs? Want to legalize PCP, heroin, crack? Have you lost your mind? Don't you know what kind of America you would have if you did that? So your arguments fall down like so many tenpins with a well placed strike. I'm sorry, it just doesn't work. Talk about the decriminalization of marijuana, separating it from the other drugs. Yes, maybe. Legalizing all hard drugs? No, I'm sorry. East of the Rockies, you're on the air.
@@ -1903,10 +1903,16 @@ Yes.
 So you've actually seen this happen?
 
 [01:42:24] Art Bell:  
-Several times, yes. Really. Mostly on the interstate.
+Several times, yes.
 
-[01:42:32] Caller 30 (Tony):  
-I guess they were driving a beige Volvo, right?
+[01:42:26] Caller 30 (Tony):  
+Really?
+
+[01:42:27] Art Bell:  
+Mm-hmm. Mostly on the interstate.
+
+[01:42:30] Caller 30 (Tony):  
+Hmm. I guess they were driving a beige Volvo, right?
 
 [01:42:35] Art Bell:  
 It wouldn't matter.
@@ -1963,7 +1969,7 @@ Oh, I see.
 And
 
 [01:43:25] Art Bell:  
-What were you watching for? Foreign airplanes and
+What were you- what were you watching for? Foreign airplanes and
 
 [01:43:28] Caller 31 (Gloria):  
 Yeah,
@@ -1971,8 +1977,8 @@ Yeah,
 [01:43:28] Art Bell:  
 Invaders and stuff like that.
 
-[01:43:30] Caller 31 (Gloria):  
-We had to learn the names of all of our planes, and my son was doing this. And when he graduated from high school, he went into the Air Force, and I took over his post. And we had a little building on top of the old courthouse in Santa Rosa, California. And one day, while we were watching for planes and UFOs and whatever, we-
+[01:43:29] Caller 31 (Gloria):  
+UFOs. We had to learn the names of all of our planes, and my son was doing this. And when he graduated from high school, he went into the Air Force, and I took over his post. And we had a little building on top of the old courthouse in Santa Rosa, California. And one day, while we were watching for planes and UFOs and whatever, we-
 
 [01:44:09] Art Bell:  
 You mean you just sat up there and?

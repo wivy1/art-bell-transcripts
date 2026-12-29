@@ -1096,7 +1096,19 @@ And Aimée then opened an envelope, and looked at the picture in it for two minu
 Well,
 
 [02:00:32] Rupert Sheldrake:  
-There were twenty different words, and we did 72 trials with in which the parrot said one of these key words. The success rate was about 35%. I mean, it was way, way above chance. Oh yes, hugely significant. So, we well, we had all the videotapes independently transcribed. We had a professor of statistics independently do the statistics. It's hugely significant. This was published recently in the Journal of Scientific Exploration. So, it's also described in my book, The Sense of Being Stared At. So, these experiments worked in the sense they gave dramatically good evidence for telepathy. This parrot was much better than most human subjects in telepathy tests. And you know, the whole thing's on film, so we've got the entire experiment objectively recorded. So, I think that the evidence for this parrot being telepathic is overwhelmingly strong, and it's probably the most remarkable case of animal telepathy I've ever come across.
+There were twenty different words, and we did 72 trials with in which the parrot said one of these key words. The success rate was about 35%.
+
+[02:00:38] Art Bell:  
+Yikes.
+
+[02:00:38] Rupert Sheldrake:  
+I mean, it was way, way above chance.
+
+[02:00:41] Art Bell:  
+Oh yes.
+
+[02:00:41] Rupert Sheldrake:  
+Hugely significant. So, we well, we had all the videotapes independently transcribed. We had a professor of statistics independently do the statistics. It's hugely significant. This was published recently in the Journal of Scientific Exploration. So, it's also described in my book, The Sense of Being Stared At. So, these experiments worked in the sense they gave dramatically good evidence for telepathy. This parrot was much better than most human subjects in telepathy tests. And you know, the whole thing's on film, so we've got the entire experiment objectively recorded. So, I think that the evidence for this parrot being telepathic is overwhelmingly strong, and it's probably the most remarkable case of animal telepathy I've ever come across.
 
 [02:01:37] Art Bell:  
 Whew! And then, of course, there would be dolphins, for example. I'm sure experiments could be done there. I've got this email that I'd like to read, dear. Please ask Dr. Sheldrake about his other works. He has fascinating stuff on reaching critical mass in the mass consciousness of any species. For example, they showed monkeys how to wash their fruit at a beach on one island, and soon they were all doing it. But then it spread to other islands through apparently mass consciousness once critical mass had been reached, that's pretty incredible. Is that true, Professor?
@@ -1184,6 +1196,9 @@ Yeah, I've followed some of them, and also ones of pigeons on pigeon races getti
 
 [02:17:51] Art Bell:  
 Ah, oh yes, indeed, yes.
+
+[02:17:53] Rupert Sheldrake:  
+Hmm.
 
 [02:17:53] Art Bell:  
 And I wonder how you considered them when you heard them.

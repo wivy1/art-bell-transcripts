@@ -338,19 +338,19 @@ Hey, Dan.
 In the Book of Revelation, it says that I have a crown, and I discovered what that crown is. It's a drug called a crown ester, and it can pull people back from death, maybe even recently dead.
 
 [00:30:17] Art Bell:  
-Oh, all right.
+Oh, all right. What, what is, what is this drug?
 
-[00:30:19] Caller 5 (Dan):  
-What is this drug? It's a well. The chemical book says the name is either 10-crown-5 or 15-crown-5. The nomenclature is a little.
+[00:30:23] Caller 5 (Dan):  
+It's a- well, the chemical book says the name is either 10-crown-5 or 15-crown-5. The nomenclature is a little-
 
 [00:30:33] Art Bell:  
-What book are you referring to, please?
+What, what, what book are you referring to, please?
 
 [00:30:36] Caller 5 (Dan):  
-An organic chemistry book. You see, there's a series of these crown esters, and the one that's missing is the crown of life. Ten
+An organic chemistry book. You see, there's a series of these crown esters, and the one that's missing is the crown of life.
 
 [00:30:44] Art Bell:  
-10-crown-5 or 15-crown-5.
+Ten, 10-crown-5 or 15-crown-5.
 
 [00:30:47] Caller 5 (Dan):  
 Yes, is that right? And it has a molecular weight of 210.19.
@@ -404,10 +404,10 @@ So, so even the recently dead and departed, how would you give them the drug? I 
 I don't know. Maybe injection.
 
 [00:32:14] Art Bell:  
-Well, yeah, but well, see that then I begin to have a problem with it because you can't injecting something into a dead person is useless because well,
+Well, yeah, but well, see that then I begin to have a problem with it because you can't- injecting something into a dead person is useless because-
 
 [00:32:23] Caller 5 (Dan):  
-You get diffusion.
+Well, you get diffusion.
 
 [00:32:25] Art Bell:  
 Well, a little diffusion maybe, but not you. You have no working system to carry it around and do whatever it is this wonder drug does.
@@ -1042,7 +1042,13 @@ Yeah.
 And there may be new blood on the way with regard to a manned mission to Mars. What do you think?
 
 [01:01:02] Michael C. Luckman:  
-I think it's very possible, and you know, it would have it would do a number of things. I mean, I think there is obviously there's legitimate interest in it. As a matter of fact, it was just a poll that was done, a survey conducted by NASA, that found that it seems the majority of Americans support a manned mission to Mars. Yes, isn't that it? Like 54,000 people.
+I think it's very possible, and you know, it would have it would do a number of things. I mean, I think there is obviously there's legitimate interest in it. As a matter of fact, it was just a poll that was done, a survey conducted by NASA, that found that it seems the majority of Americans support a manned mission to Mars.
+
+[01:01:21] Art Bell:  
+Yes, isn't that it?
+
+[01:01:22] Michael C. Luckman:  
+Like 54,000 people.
 
 [01:01:24] Art Bell:  
 Isn't that interesting? Now hold that thought. We'll come right back to it. That is interesting. The poll numbers are going up, and I think that's what they want.
@@ -2112,10 +2118,10 @@ It's anyone's guess at this point.
 Why do you feel compelled to take this information to the masses the way you're doing right now?
 
 [02:01:08] Michael C. Luckman:  
-I think we're living in very unique times. My background is in journalism. I, you know, I when I see a good story, I just can't ignore it. I've always been like that. I was 18 years old when I was in college. I edited a. I was the youngest college newspaper editor in the country, and I do have a knack for uncovering some unique things, such as the I was the first person to go on record as expressing opposition to the alien autopsy as being you know flat out that it was a fake, and I was criticized by some people in the UFO movement as saying that you know it's jumping the conclusions. I said, my God, all you have to do is look at the thing. I mean, what's the debate? And as a result, I had a lot more than just the look of it. But so I, you know, I'm willing to take chances and go out on a limb if necessary. But I think we're living in a very unique time, and I think that in the relatively perhaps in the relatively short time that we have, I mean, life's relatively short anyway. But in perhaps a more curtailed life, we should try to, at the very least, seek answers to some of these, you know, incredible questions that have to do with who we are and where we come from. And
+I think we're living in very unique times. My background is in journalism. I, you know, I when I see a good story, I just can't ignore it. I've always been like that. I was 18 years old when I was in college. I edited a. I was the youngest college newspaper editor in the country, and I do have a knack for uncovering some unique things, such as the I was the first person to go on record as expressing opposition to the alien autopsy as being you know flat out that it was a fake, and I was criticized by some people in the UFO movement as saying that you know it's jumping the conclusions. I said, my God, all you have to do is look at the thing. I mean, what's the debate? And as a result, I had a lot more than just the look of it. But so I, you know, I'm willing to take chances and go out on a limb if necessary. But I think we're living in a very unique time, and I think that in the relatively perhaps in the relatively short time that we have, I mean, life's relatively short anyway. But in perhaps a more curtailed life, we should try to, at the very least, seek answers to some of these, you know, incredible questions that have to do with who we are and where we come from.
 
 [02:02:29] Art Bell:  
-Be prepared to accept the answers for what they are.
+And be prepared to accept the answers for what they are.
 
 [02:02:33] Michael C. Luckman:  
 Yes.
@@ -2585,13 +2591,13 @@ Good morning, Mr. Bell.
 Morning, sir.
 
 [02:31:15] Caller 16 (Dave):  
-Good morning, Michael.
+And good morning, Michael.
 
-[02:31:16] Art Bell:  
+[02:31:16] Michael C. Luckman:  
 Hi.
 
 [02:31:16] Caller 16 (Dave):  
-I don't know if you've touched on this at all tonight. I only catch the last two hours of your show where I am. My name is Dave. I'm originally from Mars, and I listen to you guys on the radio.
+I don't know if you, if you've touched on this at all tonight. I only catch the last two hours of your show where I am. My name is Dave. I'm originally from Mars, and I listen to you guys on the radio.
 
 [02:31:25] Art Bell:  
 You're originally from where?

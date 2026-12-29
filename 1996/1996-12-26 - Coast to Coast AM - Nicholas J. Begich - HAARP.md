@@ -815,7 +815,19 @@ All right. There are a lot of scientists in the audience listening. We've got a 
 I think there's enough to trigger some serious looking. But we don't we give we don't give as many footnotes on the website as we probably do in our book, and I think that's really where you have to go, if you want the data, the detail, look at our site, look at the military site. We're linked to them too, so that you can see both sides. There's a good overview. If a scientist is reasonably and and willing to take a look at the data, we can provide any of our footnoted source material and have done so. You know, to folks that are in opposition to this project, and the evidence is there. I mean, there's enough in the literature to lead any prudent person to similar conclusions.
 
 [02:03:35] Art Bell:  
-Well, I'm going to be honest with you, doctor. If I was a high official in the government, and I examined behavior as it appears to be developing in the civilian population right now, and there was a possibility that I could embrace a technology that might modify human behavior. I might be tempted. I guess I would be tempted to pursue it at the very least experimentally, to try and determine if I could control human behavior. And I suppose that makes me sound like a Nazi. I'm not. I'm not saying that I absolutely would do it, but I certainly would pursue experimentation. And I just can't help but believe they are that that's exactly what they're doing. You betcha. They are. Doctor, hold on. We'll be back to you in a moment. Good rest here at the top of the hour. My guest is Doctor Nick Begich from near Anchorage, Alaska. And we're talking about HAARP. That's H A A R P, and it's a pretty wild technology. Stay right where you are.
+Well, I'm going to be honest with you, doctor. If I was a high official in the government, and I examined behavior as it appears to be developing in the civilian population right now, and there was a possibility that I could embrace a technology that might modify human behavior. I might be tempted. I guess I would be tempted to pursue it at the very least experimentally, to try and determine if I could control human behavior. And I suppose that makes me sound like a Nazi. I'm not. I'm not saying that I absolutely would do it, but I certainly would pursue experimentation. And I just can't help but believe
+
+[02:04:16] Nicholas J. Begich:  
+They are.
+
+[02:04:17] Art Bell:  
+That that's exactly what they're doing. You betcha.
+
+[02:04:20] Nicholas J. Begich:  
+They are.
+
+[02:04:21] Art Bell:  
+Doctor, hold on. We'll be back to you in a moment. Good rest here at the top of the hour. My guest is Doctor Nick Begich from near Anchorage, Alaska. And we're talking about HAARP. That's H A A R P, and it's a pretty wild technology. Stay right where you are.
 
 [02:06:23] Art Bell:  
 In a moment, back to Dr. Nick Begich, who is my guest. We are discussing, among other things, the HAARP project in Alaska, which is where Dr. Begich is coming right up. All right, Doctor. Earlier in the year, I had an interesting gentleman on the show. Just recently, repeated a fellow named Ed Dames, a remote viewer. He predicted that the jet stream would literally come down on deck, causing tremendous winds. And then, surprisingly, or maybe not, here recently, I've heard people on the Weather Channel talk about. I'll be doggone. They're talking about the jet stream coming down, and we've been getting 100, 125 mile an hour winds in some parts of the western coastal areas, Oregon and California, with the jet stream literally dipping down-is this also a possible effect of HAARP?

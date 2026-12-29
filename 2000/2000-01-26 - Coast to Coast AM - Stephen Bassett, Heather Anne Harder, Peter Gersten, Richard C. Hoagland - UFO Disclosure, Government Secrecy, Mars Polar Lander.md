@@ -1352,7 +1352,19 @@ Isn't that interesting?
 Yeah, well, it's a question. I'm serious. Why does it have to leak out? Why wouldn't they just announce it?
 
 [02:01:37] Richard C. Hoagland:  
-It's a question to ask the candidates. All right, keep let's keep thinking what questions you're going to ask these guys who run NASA who want to run NASA. Right. All right.
+It's a question to ask the candidates. All right, keep let's keep thinking what questions you're going to ask these guys who run NASA.
+
+[02:01:44] Art Bell:  
+Right. Right.
+
+[02:01:45] Richard C. Hoagland:  
+Who want to run NASA.
+
+[02:01:46] Art Bell:  
+Right.
+
+[02:01:46] Richard C. Hoagland:  
+All right.
 
 So it leaked out, and Cook, who was the official project manager, confirmed that in fact they were going. He did this in a written statement, not at a press conference. He said the signal the Stanford team detected. I'm quoting now from the MSNBC story this afternoon is definitely artificial, but there are any number of places it could have originated on or near Earth, which is true. Still, we need to conduct this test, the one they ran this afternoon, to rule out the possibility that the signal could be coming from Polar Lander. I'll have to lop over into the next half hour if I don't get to the.
 
@@ -1937,7 +1949,16 @@ I had a couple questions. First of all, these guys are obviously they're rocket 
 Yeah, I already asked that question. The answer is no, because there was a very narrow place that it could have come down.
 
 [02:30:15] Richard C. Hoagland:  
-Okay. And another thing, if you're on an airplane, which is headed between New York and Los Angeles, and you suddenly are missing, the search and rescue people are not going to look in Saskatchewan or in Tierra del Fuego. They're going to look somewhere between New York and Los Angeles. Right. This is the situation here. This spacecraft, unless somebody deliberately sent it radically someplace else, they would assume, the honest guys, that it's somewhere where it was supposed to be, and that's a very tiny location, almost exactly opposite where I think it is. Next question.
+Okay. And another thing, if you're on an airplane, which is headed between New York and Los Angeles, and you suddenly are missing, the search and rescue people are not going to look in Saskatchewan or in Tierra del Fuego. They're going to look somewhere between New York and Los Angeles.
+
+[02:30:31] Art Bell:  
+Right.
+
+[02:30:32] Richard C. Hoagland:  
+This is the situation here. This spacecraft, unless somebody deliberately sent it radically someplace else, they would assume, the honest guys, that it's somewhere where it was supposed to be, and that's a very tiny location, almost exactly opposite where I think it is.
+
+[02:30:44] Art Bell:  
+Next question.
 
 [02:30:45] Caller 1:  
 Okay, so another you said like with the honest guys. I mean, who? There seems to be a lot of government like cover up conspiracy going on with this whole Mars thing. With like the face on the Mars, and then you're kind of you know the way you're kind of talking with this like the honest people. Why would the government spend so much money going to Mars that they're just going to keep everything so secretive? I mean, why even go or why publicize it?
@@ -2381,13 +2402,13 @@ Right.
 And as soon as you, and particularly we, on your show, raise again and again the suspicion, it doesn't take much to begin to look around and ask questions. It's only when you don't even know you're being hornswoggled that you can be hornswoggled. So what I think has happened between December and now is that the good guys, the honest guys, are beginning to reassert control.
 
 [02:51:38] Art Bell:  
-Right.
+All right.
 
 [02:51:39] Richard C. Hoagland:  
-And the covert guys are on the retreat. Okay.
+And the covert guys are on the retreat.
 
 [02:51:42] Art Bell:  
-Well, here is a clincher. If Mars Polar Lander were under active control by a covert group under X band communications, it would seem the spacecraft would not be listening to any UHF commands from Earth, or could easily be commanded to ignore any such commands. Under all scenarios, it seems that if covert control were assumed, it was subsequently lost, as indicated by the reversion to UHF communications. Unless the covert group is intentionally using UHF to mask more obvious communications, even though bandwidth is sacrificed.
+Okay, well, here's a clincher. If Mars Polar Lander were under active control by a covert group under X band communications, it would seem the spacecraft would not be listening to any UHF commands from Earth, or could easily be commanded to ignore any such commands. Under all scenarios, it seems that if covert control were assumed, it was subsequently lost, as indicated by the reversion to UHF communications. Unless the covert group is intentionally using UHF to mask more obvious communications, even though bandwidth is sacrificed.
 
 [02:52:15] Richard C. Hoagland:  
 There are a lot of potential scenarios. We don't know exactly which scenario to look at, but just looking at the technology, we know that this thing can receive X band. We know it can also receive UHF, and there are uplink frequencies which are 401.5 and 405.6 megahertz for reception by a UHF receiver on the spacecraft. In our prime scenario, the only way they could get the data from the surface of Mars up to Surveyor was UHF.

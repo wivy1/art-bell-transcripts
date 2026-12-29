@@ -1792,10 +1792,10 @@ Well, what are you seeing? Where is it? You're seeing it.
 Okay.
 
 [04:09:51] Art Bell:  
-Do you actually have coordinates?
+If you actually have coordinates, sure.
 
-[04:09:52] Caller 13 (Kathy):  
-Sure. Well, well, I've got the coordinates as best I can. You know, from sitting here at my home in Reno. It's and we've been watching it since 10 o'clock.
+[04:09:53] Caller 13 (Kathy):  
+Oh, well, I've got the coordinates as best I can. You know, from sitting here at my home in Reno. It's and we've been watching it since 10 o'clock.
 
 [04:10:02] Robert Ghost Wolf:  
 Has it been stationary?
@@ -1900,10 +1900,10 @@ Thank you, my friend. Take care. West of the Rockies, you're on the air. Hello.
 Yes. Hello. How are you?
 
 [04:16:47] Art Bell:  
-Fine. We're both fine. Good,
+Fine. We're both fine.
 
 [04:16:49] Caller 16:  
-Robert. You're precious. Thank you very much, and Art. I you're so in tune. I really appreciate it.
+Good. Robert, you're precious. Thank you very much, and Art, you're so in tune. I really appreciate it.
 
 [04:16:56] Art Bell:  
 Thank you.
@@ -2190,7 +2190,7 @@ I'll share one thing with you.
 Okay.
 
 [04:47:42] Robert Ghost Wolf:  
-One of the thing of the ghost dance is that when the ghost dance was performed, it was believed that the buffalo would return. And one of the other prophecies that I speak about a lot, and it's in my book and it's up on my website, is about the white buffalo calf woman, and something that I can't disclose where, but I've got it now from 12 different sources that the fourth white buffalo calf has been born.
+Part of the thing of the ghost dance is that when the ghost dance was performed, it was believed that the buffalo would return. And one of the other prophecies that I speak about a lot, and it's in my book and it's up on my website, is about the white buffalo calf woman, and something that I can't disclose where, but I've got it now from 12 different sources that the fourth white buffalo calf has been born.
 
 [04:48:08] Caller 21:  
 Really? So there was one that happened just south of where I live currently, which is in Madison, Wisconsin. I think it was in Beloit or Janesville about two years ago. There was a white buffalo calf born, and it was a popular news item among the novelty journalists and the Native Americans who truly felt the meaning of the prophecy.

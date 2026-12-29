@@ -1856,7 +1856,19 @@ I'm very interested in your topic tonight because I've had these kind of encount
 The other thing, formulate that into a question. In other words, how do you document them, or how do you collate them, or what?
 
 [02:39:05] Caller 6 (Megan):  
-And what I'm doing is writing each experience down in as much detail as possible. Right. And I want to compile all of that, and there's been so many that it didn't start out to be a book, but it's sort of becoming one.
+And what I'm doing is writing each experience down
+
+[02:39:09] Art Bell:  
+Right.
+
+[02:39:09] Caller 6 (Megan):  
+In as much detail as possible.
+
+[02:39:11] Art Bell:  
+Right.
+
+[02:39:12] Caller 6 (Megan):  
+And I want to compile all of that, and there's been so many that it didn't start out to be a book, but it's sort of becoming one.
 
 [02:39:21] Art Bell:  
 Okay, that's still not a question.

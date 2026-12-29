@@ -1787,10 +1787,10 @@ Good. I'm fairly young, and I've you know, obviously, my first time caller, and 
 Well, how long have you been listening tonight?
 
 [02:33:53] Caller 14:  
-Pretty much the whole time. Pretty much the whole time.
+Pretty much the whole time.
 
 [02:33:54] Art Bell:  
-All right. Well, remote viewing. We gave a brief explanation at the beginning of the program, but as far as the future is concerned, here's the facts that might help you out. "Art, we are going to convert our little bakery up here in Seattle to a worm farm, and we're going to be your next sponsor. Absolutely fresh worms, hand plucked from our dirt to your door overnight for one low price." Fred and Mike listening to KOMO. Now, I was just kidding. Your question is quite serious, Ed. For the young people out there, if there are any up listening and worrying, how old are you?
+Pretty much the whole time. All right. Well, remote viewing. We gave a brief explanation at the beginning of the program, but as far as the future is concerned, here's the facts that might help you out. "Art, we are going to convert our little bakery up here in Seattle to a worm farm, and we're going to be your next sponsor. Absolutely fresh worms, hand plucked from our dirt to your door overnight for one low price." Fred and Mike listening to KOMO. Now, I was just kidding. Your question is quite serious, Ed. For the young people out there, if there are any up listening and worrying, how old are you?
 
 [02:34:32] Caller 14:  
 I'm 26.
@@ -2204,10 +2204,10 @@ Ah, mine or Ed's?
 Oh, I'm sorry, I meant to say Ed's.
 
 [02:54:59] Art Bell:  
-Okay, well, we will do that. But if you'll go to my website and just go down to the scheduled guests, you'll see Ed's name there. Just
+Okay, well, we will do that. But if you'll go to my website and just go down to the scheduled guests, you'll see Ed's name there. Just click.
 
-[02:55:06] Caller 20:  
-I'll be there for a few days.
+[02:55:05] Caller 20:  
+Will it be there for a few days?
 
 [02:55:07] Art Bell:  
 Okay.
@@ -2216,7 +2216,7 @@ Okay.
 I won't be able to get hold of it tonight.
 
 [02:55:10] Art Bell:  
-All right, all right. Well, it's there as an internal link, I'm sure. Nevertheless, Ed, what is the address?
+All right, all right. Well, it's there as an eternal link, I'm sure. Nevertheless, Ed, what is the address?
 
 [02:55:16] Edward A. Dames:  
 `www.trv-psitech.com`. Otherwise, we do have it as a regular link, so
@@ -2375,7 +2375,7 @@ I just had a couple quick questions. So the first one was the pulse that Major D
 We just call it discontinuity. It doesn't appear to. It's a break in a number of things. It appears to be a geophysical moment in time, and it appears to affect all humans at the same time. Other than that, I don't know what we're dealing with. And again, we pulled our attention away from it on to the next 14 months or so.
 
 [03:03:13] Caller 23:  
-And then I want to ask you also, fasting. Do you have any experience with fasting?
+And then I want to ask you also, fasting. Do you have any experience with fasting? Not eating?
 
 [03:03:19] Edward A. Dames:  
 A little, a little.
@@ -2429,10 +2429,10 @@ Okay, because that's pretty interesting that you just talked about a discontinui
 I've seen chart similar charts. I think a guy named Gregg Braden, if I'm not mistaken, something to zero point has talks along those lines. Okay, Awakening to Zero Point, I think is his book.
 
 [03:05:40] Caller 24 (Kip):  
-Okay, and then my other question. Let's see. I'm surprised no one's brought it up. You've talked about before that if you don't tell someone about the remote viewing, then it works. But if you do tell them, then they can kind of change it.
+Okay, and then my other question. Let's see. I'm surprised no one's brought it up. You've talked about before that if you don't tell someone about the remote viewing, then it works. But if you do tell them, then they can kind of change it. You know, what about-
 
-[03:06:00] Art Bell:  
-You know what? That there would be a paradox created.
+[03:06:02] Art Bell:  
+That there would be a paradox created.
 
 [03:06:04] Edward A. Dames:  
 Except for massive events, events that have a large momentum, particularly things like geophysical events, then it's then the individual has a choice whether or not to participate in the event. There's free will choice involved. If the event is solely connected with an one individual, then we run into the paradox problem.

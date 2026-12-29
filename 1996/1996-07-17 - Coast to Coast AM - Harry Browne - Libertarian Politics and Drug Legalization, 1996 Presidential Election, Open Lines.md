@@ -526,7 +526,7 @@ Yes.
 And as with any other kind of land or property, those individuals should claim property.
 
 [01:26:36] Art Bell:  
-They are parcelled out with the public good in mind, and those who apply and get licenses must prove they serve the public interest as a matter of interest.
+They are parcelled out with the public good in mind, and those who apply and get licenses must prove they serve the public interest, as a matter of fact-
 
 [01:26:46] Harry Browne:  
 As defined by the politicians. And you know who they are.
@@ -1030,13 +1030,19 @@ Yes. You kind of addressed this earlier, but I have another question about it. M
 I understand what you're saying. I think that there's a better, more direct way, and that's simply to have a runoff, to have a popular vote, and then decide the popular vote by a runoff if if somebody doesn't get a majority the first time around. That way, if you voted for me and Clinton wound up with 48% and Dole got whatever 38% and I got 14% or however it played out, you would have your chance to vote for Dole the second time around. I would feel sorry for you having to vote for somebody you disagreed with so much, but that's another question. I haven't had a lot of time to think about electoral reform because I've been focused on the system the way it is now and what I need to do to get elected, but I think that a runoff is probably the best way to end once and for all the idea of the spoiler, the wasted vote, and all of these other things.
 
 [02:08:30] Caller 9 (Tim):  
-Why would that be better than what I just suggested? It seems well because it's
+Why would that be better than what I just suggested? It seems to me more simple.
 
-[02:08:33] Harry Browne:  
-Less complicated for one thing. It's hard for people to understand a scoring system in which you give a second choice, a third choice, and so on. Okay, I think it's more simple the other way, but either way is better than what we have now. I understand what you're saying, and I'm certainly not going to argue the point with you.
+[02:08:32] Harry Browne:  
+Well, because it's less complicated for one thing. It's hard for people to understand a scoring system in which you give a second choice, a third choice, and so on.
+
+[02:08:42] Caller 9 (Tim):  
+Mm-hmm. Okay, I think it's more simple the other way, but either way is better than what we have now.
+
+[02:08:48] Harry Browne:  
+I understand what you're saying, and I'm certainly not going to argue the point with you.
 
 [02:08:51] Caller 9 (Tim):  
-Right, one more question. You were talking about the marijuana and the cig, and I was thinking, I was, I mean, do you think really believe that cigarettes, if they, I mean that that seems everybody's. I mean, there's a lot of people using cigarettes, and I can't imagine.
+Right, one more question. You were talking about the heroin and the cig-, and I was thinking, how is- I mean, do you think, really believe that cigarettes, if they, I mean that that seems everybody's. I mean, there's a lot of people using cigarettes, and I can't imagine.
 
 [02:09:07] Art Bell:  
 All right, well that'll be that's a no-brainer. I'm sure for Harry, Bob Dole got in a great deal of trouble with Katie Couric over this, and now human cigarettes are going to be following the Dole campaign everywhere.
@@ -1875,7 +1881,13 @@ Mm.
 Now $3,500 for six months of you know major surgery and six months of outpatient care, and then seven X-rays, an IV, no dope, no drugs, nothing like that, and it's going to cost me $5,000. You know, I mean, go figure. I mean, these hospitals jack up these prices. I hate I didn't get a chance to ask Mister Browne this, but what is? I mean, he wants to do something about illegals and aliens and stuff, but why doesn't he do something about these hospitals' price gouge? You know, that's a bigger, more important question.
 
 [03:20:55] Art Bell:  
-Well, his answer. All right. Well, all right, sir. His answer would be, if you get government out of the business of medical care and providing medical care, that the process of competition would lower the price, and he might be right. When it comes down to basic ideology, I really agree a lot more with Harry Browne than I do with anybody else that's running. Period. The only question that I have in my mind about Harry Browne is with regard to whether what he wants to do can still be done, 40 years ago in America, yes. Today, problematic. I'm not sure. That doesn't change the fact that I agree with a very great deal of what he had to say. Wildcard line, you're on the air. Hi.
+Well, his answer-
+
+[03:20:56] Caller 20:  
+And why is the hospital-
+
+[03:20:56] Art Bell:  
+All right. All right. Well, all right, sir. His answer would be, if you get government out of the business of medical care and providing medical care, that the process of competition would lower the price, and he might be right. When it comes down to basic ideology, I really agree a lot more with Harry Browne than I do with anybody else that's running. Period. The only question that I have in my mind about Harry Browne is with regard to whether what he wants to do can still be done, 40 years ago in America, yes. Today, problematic. I'm not sure. That doesn't change the fact that I agree with a very great deal of what he had to say. Wildcard line, you're on the air. Hi.
 
 [03:21:53] Caller 21:  
 Yes, I'm calling from Tucson.

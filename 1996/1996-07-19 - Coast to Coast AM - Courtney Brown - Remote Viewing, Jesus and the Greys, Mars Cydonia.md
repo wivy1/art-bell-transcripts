@@ -1365,10 +1365,10 @@ You start entering a Mad Max scenario, and you start. It's quite clear at this p
 Anarch underground shelters.
 
 [02:05:05] Courtney Brown:  
-Yeah, the population comes apart. The political systems fall apart. There are roving gangs on the surface. The population basically survives in underground bunkers, very large encampments, and it's not everybody that gets to go in the bunkers. Most people slug it out on the surface, and if you go out to 250 years, you find the only inhabitants are the people in the underground bunkers, and the best of the world is barren, basically. And if you go out as far as 300 years, you start seeing that the earth is being terraformed again by humans slowly coming out of the bunkers, and if you go out 400 years, you see it's sort of a Garden of Eden. The humans are much wiser, much smarter, much more careful about their environment, and very carefully putting greenhouses all over the place in the sense of re-terraforming and bursting the whole planet into life. I have not gone out further than 400 years. Robert Monroe at the Monroe Institute. When he was still alive, he and some others had gone out as far as 1,000 years, and they found a completely reborn planet. I mean, completely reborn, robust, and very wise humans that are completely reoriented with regard to their role as not users and abusers of the planet, but caretakers. So we are going through a shift. Humanity does not get wiped out, but we have some hard times
+Yeah, the population comes apart. The political systems fall apart. There are roving gangs on the surface. The population basically survives in underground bunkers, very large encampments, and it's not everybody that gets to go in the bunkers. Most people slug it out on the surface, and if you go out to 250 years, you find the only inhabitants are the people in the underground bunkers, and the best of the world is barren, basically. And if you go out as far as 300 years, you start seeing that the earth is being terraformed again by humans slowly coming out of the bunkers, and if you go out 400 years, you see it's sort of a Garden of Eden. The humans are much wiser, much smarter, much more careful about their environment, and very carefully putting greenhouses all over the place in the sense of re-terraforming and bursting the whole planet into life. I have not gone out further than 400 years. Robert Monroe at the Monroe Institute. When he was still alive, he and some others had gone out as far as 1,000 years, and they found a completely reborn planet. I mean, completely reborn, robust, and very wise humans that are completely reoriented with regard to their role as not users and abusers of the planet, but caretakers. So we are going through a shift. Humanity does not get wiped out, but we have some hard times ahead.
 
 [02:06:26] Art Bell:  
-Ahead. Excuse me if I say, "Holy smokes, Doctor!" Hold on, we need to get to the phones, and we'll do that next hour if you're up for it.
+Well, excuse me if I say, "Holy smokes, Doctor!" Hold on, we need to get to the phones, and we'll do that next hour if you're up for it.
 
 [02:06:35] Courtney Brown:  
 I'm up for it, and we should also get to the E.T.s. The book Cosmic Voyage is all about those, and that's the bottom line of the whole thing.
@@ -1853,7 +1853,13 @@ And when you go to this planet and look at them, and do a mind probe and perceiv
 Good neighbors, you know.
 
 [03:11:17] Courtney Brown:  
-Now the other time, the second time that I almost lost it in a remote viewing session, and what that means is I almost had to just break off the session. The emotions, the emotions were so overwhelming. Is the emotions of the target were so overwhelming to me? Was when I remote viewed the Martian flotilla leaving Mars finally, when the day of exodus, like the Israelis, Israelites leaving Egypt, the day of exodus when they leave their prison planet and come here, that flotilla, it almost chokes me up when I just think about it. The emotions of those people, the euphoria of coming to the promised land, Earth, coming out of their imprisonment to the promised land. It's the emotions inside that flotilla when it comes in our not distant future, is just one of the most remarkable states of emotional awareness that has ever been experienced by anybody.
+Now the other time, the second time that I almost lost it in a remote viewing session, and what that means is I almost had to just break off the session. The emotions,
+
+[03:11:25] Art Bell:  
+Right, right.
+
+[03:11:25] Courtney Brown:  
+The emotions were so overwhelming, is, uh, the emotions of the target were so overwhelming to me, was when I remote viewed the Martian flotilla leaving Mars finally, when the day of exodus, like the Israelis, Israelites leaving Egypt, the day of exodus when they leave their prison planet and come here, that flotilla, it almost chokes me up when I just think about it. The emotions of those people, the euphoria of coming to the promised land, Earth, coming out of their imprisonment to the promised land. It's the emotions inside that flotilla when it comes in our not distant future, is just one of the most remarkable states of emotional awareness that has ever been experienced by anybody.
 
 [03:12:18] Art Bell:  
 All right.

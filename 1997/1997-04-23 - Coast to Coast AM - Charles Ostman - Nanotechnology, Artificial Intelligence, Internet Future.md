@@ -2688,6 +2688,9 @@ Right, but when we get really down to manipulation at the molecular level,
 [02:48:08] Charles Ostman:  
 Oh, then that's a whole different story. Absolutely.
 
+[02:48:09] Art Bell:  
+Would, would it not-
+
 [02:48:10] Art Bell:  
 Then, then, for example,
 
@@ -2695,7 +2698,13 @@ Then, then, for example,
 Sure,
 
 [02:48:13] Art Bell:  
-If somebody were to lose an arm, could we grow an arm?
+If somebody were to lose an arm,
+
+[02:48:15] Charles Ostman:  
+Mm-hmm.
+
+[02:48:15] Art Bell:  
+Could we grow an arm?
 
 [02:48:16] Charles Ostman:  
 Theoretically, that would be the thought. Yes.
@@ -3034,19 +3043,22 @@ I understand.
 Had I been sharper, I would have probably caught onto that, but yeah.
 
 [03:04:49] Caller 24:  
-Yeah, but also, you know, it's like there, there's. It's. I can't figure out how, and it's not a personal thing at all. But I don't understand how you can use reality to disprove reality. You know, just and and, I guess in a sense, I'm just trying to understand: is is this technology? The people who are in charge or in control of this technology are they going to be respectful of the individual's rights on the earth, or is it, going to be dropped away for the better of the science?
+Yeah, but also, you know, it's like there, there's. It's. I can't figure out how, and it's not a personal thing at all. But I don't understand how you can use reality to disprove reality. You know, just and and, I guess in a sense, I'm just trying to understand: is is this technology? The people who are in charge or in control of this technology are they going to be respectful of the individual's rights on the earth, or is it, going to be dropped away for the better of the science? Which is more important?
 
 [03:05:18] Charles Ostman:  
-Which is nothing like a quick, simple question, do you think?
+Nothing, nothing like a quick, simple question. Wink, wink. No.
 
 [03:05:23] Caller 24:  
-Yeah,
+Yeah, I know.
 
 [03:05:23] Charles Ostman:  
-Because because and and again, we're both
+Because, because, and, and again, I-
 
 [03:05:25] Caller 24:  
-Tired. We're all tired. Yeah.
+We're both tired. We're all tired.
+
+[03:05:27] Art Bell:  
+Yeah.
 
 [03:05:27] Charles Ostman:  
 And again, this is sort of like the obvious question of questions because again, we're not talking about a single thing or a single, you know, like one company made this gadget suddenly changed the world. It's not like that at all. It's the extreme opposite. It's an incredibly diverse plethora of different technologies which converge. Hence, that's why I'm writing the book Agent Convergence, because that's the process I'm trying to describe. And the rate of convergence is an acceleration factor, just like as as harks harks upon the time factor. I hark upon the conversions factor, and the two interdigitate, interact. By the way, the way, but the point is that it's the synergy grid that allows a bunch of different laboratories using 12 different types of technology to like invent a technology matrix that could not have existed even say five years ago. There is no single authority or body. Now, what may come out of this potentially is certain classes of technologies which have unusually far-reaching implications may end up being you know sort of taken over by some you know entity that says we want to now control such. But the way that this is evolving, as I see it, to be the internet is kind of like a model in it's like a training session if you will, or being trained because of the fact they're being charged with internet security essence of the human species, and it is such a decentralized, interconnected series of functionalities that the nano domain is kind of like that as well. In other words, you're not going to see, as in the case of oil, these giant, you know, huge multi-billion-dollar facilities that have to drain oil out of the ground and refine it. No, it's the exact opposite. I could have a nano foundry sitting here in my living room, the size of a shoebox or less.
@@ -3123,8 +3135,11 @@ For instance, wouldn't that make a lot of things obsolete?
 [03:11:13] Art Bell:  
 Yes.
 
+[03:11:13] Caller 26 (Chris):  
+I mean-
+
 [03:11:14] Charles Ostman:  
-I mean, we had discussed that earlier. That's true.
+Yeah, we had discussed that earlier. That's true.
 
 [03:11:15] Art Bell:  
 Yes, it would make. Actually, it would make eventually, at its ultimate, the entire industrialized society.

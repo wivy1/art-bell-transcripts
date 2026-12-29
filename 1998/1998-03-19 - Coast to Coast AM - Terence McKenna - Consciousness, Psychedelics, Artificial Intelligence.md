@@ -106,10 +106,16 @@ That's correct.
 Okay. So we need, all we need is two stars to collide tonight and make it the third.
 
 [00:37:56] Art Bell:  
-Not tonight. Not.
+Not tonight.
+
+[00:37:56] Caller 1:  
+That'll be it.
+
+[00:37:57] Art Bell:  
+Not tonight.
 
 [00:37:58] Caller 1:  
-But it happens in threes, or it never. I'm a pessimist at heart.
+But it happens in threes, Art. It never- I'm a pessimist at heart.
 
 [00:38:02] Art Bell:  
 Well, I know, but why jump from submarines, which are going back to port and are you know are basically all right, to two small airplanes, tragic but not gigantic, to two suns? Now that's quite a leap,
@@ -675,10 +681,10 @@ That's true. Although this computer may recognize things in us that we do not se
 Yeah.
 
 [01:37:14] Terence McKenna:  
-You know, a slight a different angle on this, but equally down your alley, I think that I have been thinking about is the idea that extraterrestrials and this penetration of the popular mind by images of extraterrestrials is something that we may not get a hold on until we accept the possibility that the aliens only can exist as information, and therefore the internet is the natural landing zone for these alien minds. There, there, there,
+You know, a slight a different angle on this, but equally down your alley, I think that I have been thinking about is the idea that extraterrestrials and this penetration of the popular mind by images of extraterrestrials is something that we may not get a hold on until we accept the possibility that the aliens only can exist as information, and therefore the internet is the natural landing zone for these alien minds. Uh, in-
 
-[01:37:55] Art Bell:  
-Terence, end my program.
+[01:37:54] Art Bell:  
+There, there, there, Terence, and my program.
 
 [01:37:58] Terence McKenna:  
 No, I don't think so. You're not saddled to the nuts and bolts school at all. I think you're broader, deeper, higher, wider than that.
@@ -1828,8 +1834,8 @@ Here you are,
 [04:44:57] Caller 18:  
 And here I am, and also to Terence, and I used to subscribe to High Times, and they had a pictorial back in the '70s of over 150 different varieties of indica from Hawaii. Do you believe that to be true? And also, I have another question.
 
-[04:45:19] Terence McKenna:  
-If they have been true, then they fly hard out here and have driven the pot growers pretty far underground. I mean, there's definitely still premium pakalolo, but it's not like it was in the roaring 70s.
+[04:45:17] Terence McKenna:  
+It may have been true then. They fly hard out here and have driven the pot growers pretty far underground. I mean, there's definitely still premium pakalolo, but it's not like it was in the roaring 70s.
 
 [04:45:34] Caller 18:  
 Yeah. So, but there are. I used to live in Northern California, and I experienced red hair and purple hair sinsemilla, and it's probably is you know the Dom Perignon of you know that region, in my experiences, and also have one other statement that between your two minds, I'm just wondering if you know this is could be possible that I had surgery, major surgery over a year and a half ago, and kind of saw it coming in that you know my I was slowing down and my life was coming to an end, and now after recovery that I'm getting this feeling that other than just an act of kindness, which is possible, and I'm a nice individual, but I just seem to be looking for my age. I look young, and I just keep to myself, and I'm kind to other people, but lately over the past week to 10 days, people that I normally wouldn't have contact with are smiling at me, and it just seems to me like I have this image of the look of death, but it's channeling through these people, and you know they recognize me in that certain way. I'm just wondering if that's as crazy, if that could be true.
@@ -1889,7 +1895,7 @@ Being a addiction interrupter.
 Well, ibogaine was made was put in that Schedule One in that week of hysteria back in. This was put in, including compounds later found not even to be active in human beings. I think it is a tremendous detriment and an indictment of the scientific establishment that it doesn't fight back more against medic against government. You know, in the Middle Ages, medical students would steal corpses off the gallows in order to get bodies to do dissections, which the church had forbidden. And where is the courage of science now, big science even, that it allows government to set the agenda in the area of exploring substances which affect the human mind?
 
 [04:50:58] Art Bell:  
-The answer, Terence, is they're McKenna is their chicken. Now we're out of time. I want to ask you one quick question. One of our network employees just came back from Hawaii, Honolulu, and elsewhere, and said the island is like a crispy critter. It's so dry. It's they. She had never seen Hawaii in the state it's in right now. Is that true?
+The answer, the answer, Terence, is they're chicken. Now we're out of time. I want to ask you one quick question. One of our network employees just came back from Hawaii, Honolulu, and elsewhere, and said the island is like a crispy critter. It's so dry. It's they. She had never seen Hawaii in the state it's in right now. Is that true?
 
 [04:51:21] Terence McKenna:  
 Yeah, the way the El Nino works is these huge storms in California. That's all our winter water, and we until a week ago had not seen them since before Halloween.

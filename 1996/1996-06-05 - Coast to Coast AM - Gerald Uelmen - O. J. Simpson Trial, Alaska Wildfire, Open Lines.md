@@ -2714,10 +2714,10 @@ That's horrible. That's really frightening.
 We're up to this morning when we left to go on our day trip. It was about 11,000 acres involved. When we got back tonight, it was up to as far as I heard on the radio, 35,000 acres or more.
 
 [02:53:46] Art Bell:  
-All right, it's a break. I've got to go. I thank you, my friend. Okay,
+All right, it's a break. I've got to go. I thank you, my friend, and-
 
 [02:53:49] Caller 39 (Carl):  
-Thank you.
+Okay, thank you.
 
 [02:53:49] Art Bell:  
 Our prayers really are with you up there. That's horrible, absolutely horrible, and you're getting the news as it occurs.

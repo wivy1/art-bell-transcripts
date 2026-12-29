@@ -498,7 +498,7 @@ Art.
 Yes.
 
 [00:41:36] Caller 7 (Sean):  
-I don't know what is on here.
+Oh, didn't know I was on here.
 
 [00:41:37] Art Bell:  
 Yes, you are.
@@ -993,7 +993,13 @@ All right, sir.
 So far, everyone over here. Well, I had one negative comment, but everyone has been very supportive. Filipinos are typically very pro-American, and like I say, I've only had one really negative comment that you know was kind of out of left field.
 
 [01:13:23] Art Bell:  
-Are you? Might I ask? Are you an American in the Philippines as a civilian or military? You're a civilian.
+Are you? Might I ask? Are you an American in the Philippines as a civilian or military?
+
+[01:13:30] Caller 14:  
+Civilian.
+
+[01:13:31] Art Bell:  
+You're a civilian.
 
 [01:13:32] Caller 14:  
 Yes.
@@ -1387,10 +1393,16 @@ Are you referring to the one that crashed in Pennsylvania?
 Actually, well, the one they thought was still up there, and then that never, never turned out.
 
 [01:48:12] Art Bell:  
-Yes, huh.
+Yes, uh-huh.
 
 [01:48:13] Caller 20 (TJ):  
-At the Pentagon, I guess. Yes. And I was thinking, even with that coming up and everything, I mean, they, what would they have done if that built or it was coming towards the Pentagon? Would they have gunned it down in midair? Because I mean, there's still a lot of civilian lives on it, and they couldn't take that chance.
+At the Pentagon, I guess.
+
+[01:48:14] Art Bell:  
+Yes.
+
+[01:48:14] Caller 20 (TJ):  
+And I was thinking, even with that coming up and everything, I mean, they, what would they have done if that built or it was coming towards the Pentagon? Would they have gunned it down in midair? Because I mean, there's still a lot of civilian lives on it, and they couldn't take that chance.
 
 [01:48:27] Art Bell:  
 Well, you're right, and you bring up an interesting point. And there's something I want to add here. I'm not going to comment beyond just saying that. Have you noticed that there's very little comment on the Pennsylvania crash? You're seeing and hearing almost nothing about it. I wonder why.

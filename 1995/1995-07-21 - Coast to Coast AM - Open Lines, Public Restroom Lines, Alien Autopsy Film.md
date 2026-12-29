@@ -2597,7 +2597,13 @@ Right, and I had a something that happened to me in a men's room at a medical fa
 I was just turning around from the urinal, and there was about a 10-year-old girl in there with her dad and her brother. And I tell you, that was kind of disheartening there.
 
 [02:57:07] Art Bell:  
-Yeah, that that might be something like that. Well, right, but that that occurs. That's disheartening, perhaps. But this new custom-that's why we're talking about this-because there is this threat now, not even so subtle, that women are going to begin actually invading men's rooms. In order to get what God knows what, probably an increase in facilities, whatever it is they're after, they're going to invade men's rooms. Now that's not just unsettling. That's just uncivilized. And I don't know what I'd do if I saw some woman come bursting into a men's room.
+Yeah, that, that might be-
+
+[02:57:07] Caller 36 (Don):  
+'Cause you don't expect something like that.
+
+[02:57:09] Art Bell:  
+Well, right, but that that occurs. That's disheartening, perhaps. But this new custom-that's why we're talking about this-because there is this threat now, not even so subtle, that women are going to begin actually invading men's rooms. In order to get what God knows what, probably an increase in facilities, whatever it is they're after, they're going to invade men's rooms. Now that's not just unsettling. That's just uncivilized. And I don't know what I'd do if I saw some woman come bursting into a men's room.
 
 So I guess it's getting pretty serious. I mean they're running pieces. 20/20 ran a piece. Was it 20/20 or Dateline last night? I don't know. But a whole piece on this very problem.
 

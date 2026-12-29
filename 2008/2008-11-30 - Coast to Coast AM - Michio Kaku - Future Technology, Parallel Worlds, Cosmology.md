@@ -65,13 +65,25 @@ And there's a large chunk of money gone somewhere, and nobody can account for it
 All right. No, I know. And there's going to be a lot of voices that are going to be asking exactly where the money went. And as you point out, and every penny, and there are pieces of it that we don't know about. And I guess you can do that when you've got such a dire emergency, you can just throw money where you think it needs to go. I don't know. He's got that authority,
 
 [00:26:56] Caller 2 (Nick):  
-But without any, I mean, without any accountability. I know kind of-that's pretty scary. By the way, it is awfully nice to hear you again, sir.
+But without any re- I mean, without any accountability. That's kind of-
+
+[00:26:59] Art Bell:  
+I know.
+
+[00:27:00] Caller 2 (Nick):  
+That's pretty scary. By the way, it is awfully nice to hear you again, sir.
 
 [00:27:04] Art Bell:  
 Well, it's nice to be here. Thank you very, very much for calling, and take care. Every day, like clockwork, I am so intrigued with what's going on. Thank God, it wasn't in the market. Got out of the market some time ago, so I wasn't in the market. Oh, thank goodness! And I have a lot of sympathy for those who are in the market. I talked to friends who were you know losing $40,000 and $50,000 a day. Can you imagine that? Can you imagine that $40,000 and $50,000 a day just gone? So much wealth gone. And Airyn, my wife, kept asking me a question that I really, really couldn't answer, and it was, "Well, where does the money go?" You know, you'll hear on, for example, Fox Financial, which I do enjoy. You know, $700 billion in wealth disappeared today. Where'd it go? You know, of course, it did, in effect, disappear. If a stock, if the various stocks on the market dropped that much, then those people have simply lost that money, and that that money has that wealth has virtually disappeared. But it's very difficult to explain to somebody not familiar with the system, or maybe I'm not sufficiently familiar with it to explain it myself. But that money is just gone; it's invisible. Let's go to the first wild card line and say, "Top of the morning." You might be on the air. Hello,
 
 [00:28:50] Caller 3:  
-I've got an answer. Hello, hi, hi. I've got an answer for your last caller and for you. The money went straight down Mel's hole and it's capped off, and we'll never see it again.
+I've got an answer. Hello.
+
+[00:28:51] Art Bell:  
+Hi.
+
+[00:28:52] Caller 3:  
+Hi. I've got an answer for your last caller and for you. The money went straight down Mel's hole and it's capped off, and we'll never see it again.
 
 [00:29:00] Art Bell:  
 Well, you know, it is kind of like it went down Mel's hole, really.
@@ -566,16 +578,22 @@ Well, you know, in hindsight, things are very predictable, in the sense that eve
 Let me ask you about nanotechnology. Good, you went exactly where I was hoping you would go, and I bet that is the next wave, the next bubble, if you will, and it's going to be very exciting. Is it at this point, Professor, living up to its billing, or is it going to be like the you know the robots, which never quite materialized as we wanted them to, or forecast they would?
 
 [01:24:35] Michio Kaku:  
-Well, it turned out that robots are much more difficult than we expected because the human brain is really not a computer. There's no Windows in our brain. There's no Pentium chip. There's no software. There's no programming. Our brain is not an adding machine. Our brain is a learning machine. It's a neural network. It rewires itself every time it learns something. And a computer can't do that. A computer cannot rewire itself. That's beyond the capability of any computer.
+Well, it turned out that robots are much more difficult than we expected because the human brain is really not a computer. There's no Windows in our brain. There's no Pentium chip. There's no software. There's no programming. Our brain is not an adding machine. Our brain is a learning machine. It's a neural network.
+
+[01:24:56] Art Bell:  
+Right.
+
+[01:24:56] Michio Kaku:  
+It rewires itself every time it learns something. And a computer can't do that. A computer cannot rewire itself. That's beyond the capability of any computer.
 
 [01:25:05] Michio Kaku:  
 That's why our brain requires no Pentium chip or requires no programming. Nanotechnology, however, is somewhat similar in the sense that it's been overhyped, but the potential is there. Many people are worried that nanotechnology will destroy the world. Prince Charles has railed against nanotechnology.
 
 [01:25:25] Art Bell:  
-Great
+Gray goo.
 
 [01:25:26] Michio Kaku:  
-Goose. Nanotechnology is very primitive at the present time. Commercially, it's only used to make coatings on different materials and nano sensors. Your airbag in your car uses nanotechnology. There's an accelerometer that's very tiny, the width of a hair, that detects sudden abrupt motion, and that's what saves people's lives inside your airbag.
+Nanotechnology is very primitive at the present time. Commercially, it's only used to make coatings on different materials and nano sensors. Your airbag in your car uses nanotechnology. There's an accelerometer that's very tiny, the width of a hair, that detects sudden abrupt motion, and that's what saves people's lives inside your airbag.
 
 [01:25:48] Art Bell:  
 How does an airbag just since you brought it up know the difference between slamming on the brake, which is very abrupt, and actually hitting another vehicle or crashing into a tree or something like that? In other words, how does it discern the difference between those two, or doesn't it?

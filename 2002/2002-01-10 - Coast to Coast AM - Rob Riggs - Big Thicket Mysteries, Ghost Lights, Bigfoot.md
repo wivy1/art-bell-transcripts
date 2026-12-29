@@ -188,7 +188,19 @@ Well, for example,
 Radio shows.
 
 [00:09:57] Art Bell:  
-Good. How then? How hairy? I mean, they. I've seen Bigfoot, and it's really hairy, like animal hair. Right. Now, Wildman is apparently sometimes described as just really hairy, and there are really hairy humans, and there are really feral humans. People don't know about that. They don't believe it, but there are feral humans, wild humans, like wild animals.
+Good. How then? How hairy? I mean, they. I've seen Bigfoot, and it's really hairy, like
+
+[00:10:04] Rob Riggs:  
+Mm-hmm.
+
+[00:10:05] Art Bell:  
+animal hair.
+
+[00:10:06] Rob Riggs:  
+Right.
+
+[00:10:07] Art Bell:  
+Now, Wildman is apparently sometimes described as just really hairy, and there are really hairy humans, and there are really feral humans. People don't know about that. They don't believe it, but there are feral humans, wild humans, like wild animals.
 
 [00:10:21] Rob Riggs:  
 Well, that's one possibility of what we may be dealing with here, but the it I to tell you the truth, there are two categories of sightings that I have run across in the Big Thicket. One is like a typical Bigfoot. It is described as an ape-like creature, covered with hair.
@@ -1016,7 +1028,10 @@ And that if it had wanted me, it could have had me right there.
 Well, now that is an interesting point you bring up. I, you know, I think I've talked to most of the biggest Bigfoot researchers in the world, and inevitably they say that really, even they say the same thing you did. If it had wanted me or wants somebody, believe me, it's got 'em. But it really doesn't. That these are really friendly creatures. These are creatures that mean us no harm.
 
 [00:57:13] Rob Riggs:  
-Yes, and you know, and I think there's a possibility that they may need. That the I think the places where these creatures can exist are dwindling. And I think that I think there may be somewhat in their interest for us to know more about them, and or and hopefully to protect some of the areas where they exist, because I think that they need the energetic conditions that produce those ghost lights to exist.
+Yes, and you know, and I think there's a possibility that they may need. That the I think the places where these creatures can exist are dwindling. And I think that I think there may be somewhat in their interest for us to know more about them, and or and hopefully to protect some of the areas where they exist, because I think that they need the energetic conditions that produce those ghost lights.
+
+[00:57:45] Art Bell:  
+Mm-hmm. To exist.
 
 [00:57:47] Rob Riggs:  
 To exist in order for them to be able to manifest in this space time.
@@ -1319,7 +1334,19 @@ Mm-hmm.
 Well, the idea of the Riemann surfaces is that you have three-dimensional universes that are parallel, as it were, but that have what they call multiple connectivity, and that is that these parallel three-dimensional universes can actually have places where they connect.
 
 [01:14:32] Art Bell:  
-Ah, portals. Yeah. Points of power and yeah, connection points. The exact thing that we've been talking about that Mr. Bigelow documented in well in the ranch at the ranch. I didn't want to say this.
+Ah, portals.
+
+[01:14:34] Rob Riggs:  
+Yeah.
+
+[01:14:34] Art Bell:  
+Points of power and
+
+[01:14:36] Rob Riggs:  
+Yeah, connection points.
+
+[01:14:37] Art Bell:  
+The exact thing that we've been talking about that Mr. Bigelow documented in well in the ranch at the ranch. I didn't want to say this.
 
 [01:14:47] Rob Riggs:  
 Now I think it's possible, Art, that the ghostlight, the standing ghostlight locations, may be the places
@@ -1676,7 +1703,13 @@ Okay, C-R Riggs, R-I-G-G-S, at Austin T-X, as in Texas, dot net.
 Yeah, A-U-S-T-I-N-T-X dot net.
 
 [01:33:25] Art Bell:  
-Well, you'll get plenty of email, all right. Yeah. Okay, Wildcard line, you're on the air with Rob Riggs. Hello.
+Well, you'll get plenty of email, all right.
+
+[01:33:27] Rob Riggs:  
+Yeah.
+
+[01:33:27] Art Bell:  
+Okay, Wildcard line, you're on the air with Rob Riggs. Hello.
 
 [01:33:33] Caller 2:  
 Hi, Art. Hi, Rob. How you doing?
@@ -1997,10 +2030,40 @@ And actually, if you were receiving a telepathic message, it might be very diffi
 Yeah. Yeah, that's true. I was being facetious, but I think you're right. Yeah.
 
 [01:43:34] Art Bell:  
-All right. Thank you very much, caller, and take care. First-time caller, you're on the air with Rob Riggs, close to the bottom of the hour. Hello.
+All right. Thank you very much, caller, and take care. First-time caller, you're on the air with Rob Riggs, close to the
+
+[01:43:40] Caller 5:  
+Hi.
+
+[01:43:40] Art Bell:  
+bottom of the hour. Hello.
 
 [01:43:41] Caller 5:  
-Hi, gentlemen. Hi. I'm from Madison, Wisconsin, and we had heard of ghost light. I guess is what you'd call it. When I was growing up in Upper Michigan, and a couple years ago, I had the chance to go up with some friends. I wanted them to show it to me, and we went and saw it. And the interesting thing about it is, just based on what you've been talking about, is this light appears over an abandoned railroad bed. And you know, a railroad bed, of course, are long and straight. Right. Oh, that's. And I have I haven't heard of any other sightings of creatures or anything like that. But this light has been known to move, and when I thought it seemed pretty stationary, right. It was changing colors and stuff.
+Hi, gentlemen.
+
+[01:43:42] Art Bell:  
+Hi.
+
+[01:43:43] Rob Riggs:  
+Hi.
+
+[01:43:43] Caller 5:  
+I'm from Madison, Wisconsin, and we had heard of ghost light. I guess is what you'd call it. When I was growing up in Upper Michigan, and a couple years ago, I had the chance to go up with some friends. I wanted them to show it to me, and we went and saw it. And the interesting thing about it is, just based on what you've been talking about, is this light appears over an abandoned railroad bed.
+
+[01:44:14] Rob Riggs:  
+Mm-hmm.
+
+[01:44:15] Caller 5:  
+And you know, railroad beds, of course, are long and straight.
+
+[01:44:18] Rob Riggs:  
+Right.
+
+[01:44:19] Art Bell:  
+Oh, that's-
+
+[01:44:19] Caller 5:  
+And I have I haven't heard of any other sightings of creatures or anything like that. But this light has been known to move, and when I thought it seemed pretty stationary, right. It was changing colors and stuff.
 
 [01:44:34] Art Bell:  
 Oh, that's. But the fact that it occurred on something straight like a railroad track, that's absolutely fascinating.
@@ -2221,7 +2284,13 @@ Where are you, sir?
 I'm calling from Saskatoon, Saskatchewan.
 
 [01:54:00] Art Bell:  
-Saskatchewan, way up there. Okay, good.
+Saskatchewan, way up there.
+
+[01:54:02] Caller 8:  
+Yeah.
+
+[01:54:02] Art Bell:  
+Okay, good.
 
 [01:54:03] Caller 8:  
 I've actually, I just got to say one thing, Art. I've listened to your show since about '94, and I love your show, man. This is the coolest stuff I've heard ever.

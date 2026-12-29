@@ -146,7 +146,13 @@ Since we did an interview, I don't know how long. It seems like a couple of year
 Well, over a year at least.
 
 [00:08:10] Art Bell:  
-I guess we better go back to the beginning when all of this began. A lot of people. You know, my audience is probably twice as size it was last time you and I talked. So, a lot of the audiences never heard a word from you. Now, when and how did you get involved in what became the Philadelphia Experiment? I mean, if you go back to the first moment when somebody said something to you about it, or when you knew about it, when was that?
+I guess we better go back to the beginning when all of this began. A lot of people. You know, my audience is probably twice as size it was last time you and I talked. So, a lot of the audience has never heard a word from you.
+
+[00:08:22] Al Bielek:  
+Uh-huh.
+
+[00:08:23] Art Bell:  
+Now, when and how did you get involved in what became the Philadelphia Experiment? I mean, if you go back to the first moment when somebody said something to you about it, or when you knew about it, when was that?
 
 [00:08:38] Al Bielek:  
 Well, when I knew what I was being involved in, along with my brother Duncan, was after we were on the project. We both finished our schooling. We both had PhDs in physics. I from Harvard, and he from University of Edinburgh, Scotland. We enlisted in the Navy in September of 1939. Went through a 90-day wonder school. Didn't know what we were to be assigned to, but this 90-day wonder school was for those who are selected for special programs. We were given commissions as we joined the Navy.
@@ -425,10 +431,10 @@ I've seen Philadelphia Experiment II, and while it is, in a sense, a story takeo
 Yeah, that was an intriguing storyline, but in terms of truth,
 
 [00:24:41] Al Bielek:  
-It didn't happen that way, and there was no connection. Yeah.
+It didn't happen that way, and there was no connection.
 
-[00:24:45] Art Bell:  
-All right, so here we are in the Philadelphia Naval Yard, in 1943. Correct?
+[00:24:44] Art Bell:  
+Yeah. All right, so here we are in the Philadelphia Naval Yard, in 1943. Correct?
 
 [00:24:50] Al Bielek:  
 Yes.
@@ -551,7 +557,13 @@ They were basically the same coils, except they were slightly larger. They were 
 Oh my God, the amount of energy!
 
 [00:28:59] Al Bielek:  
-Oh yeah, there was tons of energy. How did it? Incorrect term, but you had two 75 kVA alternators feeding the four coils, with two outputs from each alternator, and the problem there was when you're pulsing it, you are driving the output power beyond the, shall we say, the analog normal rated limit. Way beyond. Now what you're doing in this case is you're converting rotating mass into electrical energy. This is a well-known system. It's been used years since. I worked on a sonar system where a particular company's approach. They were literally pulsing the energy out of generators, and because of the rotating mass, you could get power output far beyond the normal electrical readings. Sure.
+Oh yeah, there was tons of energy.
+
+[00:29:01] Art Bell:  
+How did it-
+
+[00:29:01] Al Bielek:  
+Tons is the incorrect term, but you had two 75 kVA alternators feeding the four coils, with two outputs from each alternator, and the problem there was when you're pulsing it, you are driving the output power beyond the, shall we say, the analog normal rated limit. Way beyond. Now what you're doing in this case is you're converting rotating mass into electrical energy. This is a well-known system. It's been used years since. I worked on a sonar system where a particular company's approach. They were literally pulsing the energy out of generators, and because of the rotating mass, you could get power output far beyond the normal electrical readings. Sure.
 
 [00:29:46] Art Bell:  
 All right.
@@ -761,7 +773,7 @@ The big test, the Eldridge. Here you went out to sea with how many sailors altog
 Well, on the second test, the big one, we didn't really go to sea. We were still in the harbor.
 
 [00:44:34] Art Bell:  
-Right, you were in the.
+All right, you're in the har-
 
 [00:44:35] Al Bielek:  
 We had a total personnel of about 30 on board. There was something like 25. It was about 20 sailors and 10 officers, including Duncan and myself.
@@ -1226,10 +1238,22 @@ No, they didn't stop. Too powerful.
 There's always problems. Von Neumann did solve the problems in 1953, and he had, of course, have as part of the solution the computer, the new one which he had designed. He delivered a new system to the Navy. They tested it on the carrier Midway, and was fully successful with no operational side effects. And of course, I was no longer part of that project. I was long since out of the Navy, said Cameron, and out of Ed Cameron, if you will. And I only know that they did solve the problem and was fully successful. Part of the solution was a reduction in the power level, and from that point on, of course, for many generations, it's now on all of our fighter aircraft. It's on the large carriers. The Israelis have it on their fighter aircraft. There's even been public demonstrations over Hawaii.
 
 [01:16:35] Art Bell:  
-People have seen a lot of craft come and go. Believe me, Al. Listen, we're at the end of this hour, and I did only promise to keep you three hours. Right. But we started a half hour late. Now, I know you've got a date later today, and you've got to get some sleep. So, shall we cut it off here, or do you have any more time, or how do you feel?
+People have seen a lot of craft come and go. Believe me, Al. Listen, we're at the end of this hour, and I, I did only promise to keep you three hours.
+
+[01:16:45] Al Bielek:  
+Right.
+
+[01:16:46] Art Bell:  
+But we started a half hour late. Now, I know you've got a date later today, and you've-
+
+[01:16:50] Al Bielek:  
+Yes.
+
+[01:16:50] Art Bell:  
+got to get some sleep. So, shall we cut it off here, or do you have any more time, or how do you feel?
 
 [01:16:58] Al Bielek:  
-If I wanted to run about another half hour, we could do that.
+If you want to run about another half hour, we could do that.
 
 [01:17:00] Art Bell:  
 Sounds good to me. Just about exactly right. In fact, all right, stay right where you are. My guest is Al Bielek, a survivor of the Philadelphia Experiment. Now, once Al is gone, in fact, we'll ask when we come back. I don't think there will be anybody else to tell the story you're hearing tonight. To get a copy of this tape, you can call 1-800-917-4278. That's 1-800-917-4278. Die? Who will be left to tell this story?
@@ -1376,7 +1400,7 @@ Yes, this has been a great week of shows, Art. Thank you, Mr. Bielek. I'm gonna 
 Well, to me, it's obvious, and that's what caused me to do what I did. Just keep reading the news, sir. You'll be with me shortly. Al, what is your attitude now? It's a fair question about our government. I mean, your guinea pig experience and that of those soldiers who died, sailors who died, is not unlike. I'm sorry to say, years of history since there have been many guinea pigs, many experiments. GIs standing in front of exploding, detonating atomic weapons. You name it.
 
 [01:27:13] Al Bielek:  
-Exactly. There's all sorts of problems, not problem, etc. There's so many. The problem is this: we have a legitimate elected government, though in my belief structure, many of them are sold out. But that is not the problem. The problem is a secret government, and nobody has ever been able to determine precisely who constitutes the secret government, who gives the orders to whom. Does anybody really sit on top dictating the orders? My inputs and my information indicates that we have a complicated problem involving aliens who are attempting to control our earthly governments and giving various inputs, instructions, and orders. And we have a group here which was loosely called the New World Order, trying to set up a whole new regime, which is nothing new. It's as old as history and very despotic. But the question is, and I don't think there is an answer: Who is really running show? Nobody knows the answer to that, that I know of.
+Exactly. The Gulf War syndrome and that problem, etc. There's so many. The problem is this: we have a legitimate elected government, though in my belief structure, many of them are sold out. But that is not the problem. The problem is a secret government, and nobody has ever been able to determine precisely who constitutes the secret government, who gives the orders to whom. Does anybody really sit on top dictating the orders? My inputs and my information indicates that we have a complicated problem involving aliens who are attempting to control our earthly governments and giving various inputs, instructions, and orders. And we have a group here which was loosely called the New World Order, trying to set up a whole new regime, which is nothing new. It's as old as history and very despotic. But the question is, and I don't think there is an answer: Who is really running show? Nobody knows the answer to that, that I know of.
 
 [01:28:14] Art Bell:  
 So without the answer to that, you can't have an attitude about it, I guess. First-time caller line, you're on the air with Al Bielek. Hi.
@@ -2312,7 +2336,7 @@ Good evening, Art.
 Good evening, Peter. Well, there's a lot going on, I guess, huh?
 
 [02:04:32] Peter Davenport:  
-Why is there ever?
+Boy, is there ever!
 
 [02:04:34] Art Bell:  
 Have you heard the? For some reason, you're not coming in too strongly.
@@ -2321,7 +2345,13 @@ Have you heard the? For some reason, you're not coming in too strongly.
 Hear me better now?
 
 [02:04:39] Art Bell:  
-That's better. Okay. There, I want to alert everybody. There has been a very serious X-class flare and coronal mass ejection on the sun. And if they would like to see it, they can. I suggest they go to my website and go to the links down at the bottom where it says links. And the first link will take you to actual photographs of what's going on on the sun. And you can go see a prediction. But we are having one hell of a magnetic storm right now that may even affect electrical grids. It's we're actually having that storm as I speak. Just wanted to get that in, Peter.
+That's better. Yes.
+
+[02:04:40] Peter Davenport:  
+Okay.
+
+[02:04:41] Art Bell:  
+There, I want to alert everybody. There has been a very serious X-class flare and coronal mass ejection on the sun. And if they would like to see it, they can. I suggest they go to my website and go to the links down at the bottom where it says links. And the first link will take you to actual photographs of what's going on on the sun. And you can go see a prediction. But we are having one hell of a magnetic storm right now that may even affect electrical grids. It's we're actually having that storm as I speak. Just wanted to get that in, Peter.
 
 [02:05:21] Peter Davenport:  
 Yeah.

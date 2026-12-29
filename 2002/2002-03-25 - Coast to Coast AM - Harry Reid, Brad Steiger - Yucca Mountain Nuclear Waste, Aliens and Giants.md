@@ -149,7 +149,7 @@ Yes.
 They were promised all kinds of things. They've gotten nothing, and you know there's nothing to give. I mean, we're last year we had a surplus of over $4 trillion. Where now we now have a deficit of zero zip nothing. Where is the money going to come from? Nevada is going to get nothing for this, and that's why we shouldn't get nuclear waste.
 
 [00:16:21] Art Bell:  
-So you don't even entertain that discussion. If all finally became lost, would you at that point work for Nevada to receive something for what it has to, what is going to be put through?
+So you don't even entertain that discussion. If all finally became lost, would you at that point work for Nevada to receive something for what it has to, what it's going to be put through?
 
 [00:16:33] Harry Reid:  
 I'm a realist, and my realism tells me there is nothing there. What there's nothing to give us. Why in the world would who would give it to us? I mean, the president already has told us how he feels about Nevada. He's got problems with education and all kinds of things. He's not going to give any money for Nevada. We get, I mean, it just is a question without an answer that makes any sense. The answer is
@@ -542,7 +542,7 @@ But you took a swing at this thing.
 Oh, I took a swing. I was gonna cold cock it.
 
 [01:02:14] Art Bell:  
-Well, Steiger. Well, yeah, Brad, hold on, hold it right there. That's a great place to break. You have to ask yourself if you were confronted with a being from somewhere else or somewhere else, whatever would be, a dead flat in front of you. Would you rear back, clench your fist, and give it a good one, or would you turn around and haul butt, or would you be frozen? I suppose any of the above reactions are possible. I'm Art Bell. This is Coast to Coast AM.
+Well, well, yeah, Brad, hold on, hold it right there. That's a great place to break. You have to ask yourself if you were confronted with a being from somewhere else or somewhen else, whatever it would be, a dead flat in front of you. Would you rear back, clench your fist, and give it a good one, or would you turn around and haul butt, or would you be frozen? I suppose any of the above reactions are possible. I'm Art Bell. This is Coast to Coast AM.
 
 [01:05:06] Art Bell:  
 Well, we obviously go through flaps. We go through flaps regarding UFOs and other paranormal activity. All kinds of flaps. But what you're about to have an opportunity to hear is somebody who's dealt with this sort of thing for many years, and then finally, is not just telling a secondhand story. What you're about to hear is the firsthand account of Brad Steiger encountering one of the things that we're talking about. Whatever these are, and I don't think any of us understand what they really are. All I believe for sure is, whatever they are, they are here. Now there's thunder and here's Brad. All right, Brad. Rarely do we get a firsthand account like the officer gave and like you're about to give. I mean, you actually went through this yourself. So
@@ -2255,7 +2255,13 @@ Sure, sure, sure.
 All right. Thank you very much. Keith, I know you're listening. Hope you're listening. I just sent the photograph to you. I had to send it separate from his email. Please get it up on the site ASAP. Wildcard line, you're on the air with Brad Steiger. Good morning.
 
 [02:33:09] Caller 6:  
-Good morning, sir. Hi. I'm just fascinated by what you're talking about, and I believe in. I have seen certain things since I was young. UFOs, what I call the black people, or certain little things that were mysterious to me. But I'm with you as far as all of this, some sort of way being connected. And I don't understand and know how, but a lot of the principles that I believe that are into that Coral Castle thing you guys were talking about is a some sort of reverse polarity or something using the Earth's polarity to make things magnetism to come against. Same with the small UFO I saw as an 18-year-old that made no sound and was so small that no one could be inside of it that I could figure you know three foot high and but the ability to move from dead zero to blinding zigzaggy speed is just to me, smacks of magnetism.
+Good morning, sir.
+
+[02:33:10] Art Bell:  
+Hi.
+
+[02:33:11] Caller 6:  
+I'm just fascinated by what you're talking about, and I believe in. I have seen certain things since I was young. UFOs, what I call the black people, or certain little things that were mysterious to me. But I'm with you as far as all of this, some sort of way being connected. And I don't understand and know how, but a lot of the principles that I believe that are into that Coral Castle thing you guys were talking about is a some sort of reverse polarity or something using the Earth's polarity to make things magnetism to come against. Same with the small UFO I saw as an 18-year-old that made no sound and was so small that no one could be inside of it that I could figure you know three foot high and but the ability to move from dead zero to blinding zigzaggy speed is just to me, smacks of magnetism.
 
 [02:34:17] Brad Steiger:  
 Where did you see this? Where were you?

@@ -1005,10 +1005,13 @@ Interestingly enough, the sightings of the resurrected Jesus were continued unti
 Well, it's slightly irreverent, but I cannot help but suggest that we're still getting sightings of Elvis today.
 
 [01:41:54] Caller 3:  
-Art, you're so bad. You made him do, huh, Art?
+Art, you're so bad.
 
-[01:41:58] Glenn Kimball:  
-I thought that was you, Art.
+[01:41:56] Glenn Kimball:  
+You met him too, huh, Art? I thought that was you, Art.
+
+[01:42:01] Art Bell:  
+Yeah, well-
 
 [01:42:01] Caller 3:  
 You know, it's been great talking to you guys. Thank you so much.
@@ -1035,7 +1038,7 @@ That was a treat. It was a picnic. It was a delicacy of food, and I'm sure she h
 Again, I'm still focusing a little bit on the resurrection, not just of Jesus, but of other dead. How many? How widespread? What reaction was there? I mean, this must, aside from the resurrection of Jesus, this had to have been such an event that there must have been so many recordings of this event because people just don't come back to life like that.
 
 [01:44:22] Glenn Kimball:  
-There were 500 recorded witnesses of the dead rising in Jerusalem alone that are recorded in history. That it wasn't just one account of Nicodemus. There were 500 of them. In addition, there were many, many similar numbers of recordings in Rome and, in fact, in other places around the world at that time. So the dead rising and roaming the streets was not a popular topic. It was actually a spooky topic for these people and was buried because they didn't have any traditions to account for this phenomenon.
+There were 500 recorded witnesses of the dead rising in Jerusalem alone that are recorded in history. That it wasn't just one account of Nicodemus. There were 500 of them. In addition, there were many, many similar numbers of recordings in Rome and, in fact, in other places around the world at that time. So the dead rising and roaming the streets was not a popular topic. It was actually a spooky topic for these people and was buried because they didn't have any traditions to account for this phenomena.
 
 [01:44:53] Art Bell:  
 It's always been a spooky topic for me ever since the movies, the Living Dead movies when I was a child; those were scary, scary movies.
@@ -1389,10 +1392,10 @@ It is indeed.
 Sure beats AM.
 
 [02:04:55] Art Bell:  
-Hey.
+Mm.
 
 [02:04:56] Caller 9:  
-I got just a couple of points I want to make, but then I want to leave with a question, and then hang up and listen to the answer.
+Hey, I got just a couple of points I want to make, but then I want to leave with a question, and then hang up and listen to the answer.
 
 [02:05:02] Art Bell:  
 Okay.

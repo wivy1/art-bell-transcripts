@@ -912,7 +912,13 @@ Yeah, for real. I mean, I'll give you a list of people you can call them, and th
 Wow.
 
 [00:51:14] Tish Owen:  
-Yeah. So whatever you think or don't think or believe or don't believe, those guys have been out there tromping around. They had picked up whatever this is, whatever this entity, whatever it is, this energy, this whatever does not particularly like to be dealt with or revealed. Or the light shined upon it. Right. Okay. Because Adams, Tennessee is a little bitty town in Tennessee, and obviously, and there's not a lot of commerce there. There's not a lot of industry there. It has a very adorable little square. You would think for something as phenomenal and as wide-reaching, there's two or three shows on right now about the Bell Witch. That they would have, they'd have Bell Witch Day. They'd have, they would rebuild the old John Bell place and give tours. They would have shops on the square that would sell witch stuff. They don't.
+Yeah. So whatever you think or don't think or believe or don't believe, those guys have been out there tromping around. They had picked up whatever this is, whatever this entity, whatever it is, this energy, this whatever does not particularly like to be dealt with or revealed. Or the light shined upon it.
+
+[00:51:39] Art Bell:  
+Right.
+
+[00:51:40] Tish Owen:  
+Okay. Because Adams, Tennessee is a little bitty town in Tennessee, and obviously, and there's not a lot of commerce there. There's not a lot of industry there. It has a very adorable little square. You would think for something as phenomenal and as wide-reaching, there's two or three shows on right now about the Bell Witch. That they would have, they'd have Bell Witch Day. They'd have, they would rebuild the old John Bell place and give tours. They would have shops on the square that would sell witch stuff. They don't.
 
 [00:52:19] Art Bell:  
 And there's a good reason because
@@ -2153,9 +2159,12 @@ Oh, okay.
 And it wakes you up, and you're like, "Oh my gosh! Okay, what just happened?"
 
 [01:51:33] Art Bell:  
-That's very interesting. I didn't know that. Thank you very much, caller. Yeah. Okay.
+That's very interesting. I didn't know that. Thank you very much, caller.
 
-[01:51:39] Tish Owen:  
+[01:51:37] Caller 8 (Josh):  
+Yeah, didn't either. Yeah. Okay.
+
+[01:51:39] Art Bell:  
 Next time, push through it and see if you can actually get out because that's when the fun starts.
 
 [01:51:45] Caller 8 (Josh):  
@@ -2688,7 +2697,19 @@ Yeah, I think that a lot of times with spells, hexes, curses, it's really helpfu
 Okay, that's a big one. So in other words, whether or not the person, yeah, it's helpful if they believe in it, but it's not an absolute must,
 
 [02:16:09] Tish Owen:  
-Right? Or that they know it's coming, or they're intimidated by it, or whatever. But no, it's not an absolute must. As far as the hypnosis, though, I got to tell you, the more open and receptive you are, you have to feel safe in this process. Right. And if you go in going, I don't know about that. I don't like this. Makes me whatever. It's going to be really tough to put you under. So
+Right? Or that they know it's coming, or they're intimidated by it, or whatever. But no, it's not an absolute must. As far as the hypnosis, though, I got to tell you, the more open and receptive you are, you have to feel safe in this process.
+
+[02:16:23] Caller 13:  
+Right.
+
+[02:16:24] Tish Owen:  
+And if you go in going, I don't know about that. I don't like this. Makes me whatever. It's going to be really tough to put you under.
+
+[02:16:30] Art Bell:  
+Mm-hmm.
+
+[02:16:31] Tish Owen:  
+So
 
 [02:16:32] Caller 13:  
 Very good, I thought so. I have one more question.

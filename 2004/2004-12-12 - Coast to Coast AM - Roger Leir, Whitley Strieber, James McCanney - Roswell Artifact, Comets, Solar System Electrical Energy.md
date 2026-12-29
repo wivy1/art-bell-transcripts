@@ -862,13 +862,13 @@ Uh huh. Well-
 And so-
 
 [01:04:29] Art Bell:  
-Or thrown.
+Or, or thrown.
 
 [01:04:31] James McCanney:  
-Right.
+Right. Right.
 
 [01:04:32] Art Bell:  
-Right. All right, Professor. Hold on. Professor James McCanney is my guest, and right now we're talking about comets, their effect on the sun, and of course, when the sun gets affected, or well, let's see, how could we put this? When the sun sneezes, that's a pretty good analogy, actually, to a full halo. Achoo! When the sun sneezes, we definitely catch cold here on Earth.
+All right, Professor. Hold on. Professor James McCanney is my guest, and right now we're talking about comets, their effect on the sun, and of course, when the sun gets affected, or well, let's see, how could we put this? When the sun sneezes, that's a pretty good analogy, actually, to a full halo. Achoo! When the sun sneezes, we definitely catch cold here on Earth.
 
 [01:06:09] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

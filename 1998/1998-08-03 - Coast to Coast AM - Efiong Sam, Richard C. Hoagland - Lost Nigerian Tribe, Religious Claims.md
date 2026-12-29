@@ -734,10 +734,28 @@ Alright, I'm here to make a write a script. You know, sometimes we see what is g
 All right. Look, let me ask you this: Are you saying, so that I understand, that you are one of the lost tribes of Israel?
 
 [01:07:50] Efiong Sam:  
-Yes, that is correct. Yes.
+Yes.
+
+[01:07:50] Art Bell:  
+Is that—that is correct?
+
+[01:07:52] Efiong Sam:  
+Yes.
 
 [01:07:52] Art Bell:  
-And you're saying Israel sent a delegation in November of last year. Of last year. And you're saying God is alive and God is with your people.
+And you're saying Israel sent a delegation in November
+
+[01:07:56] Efiong Sam:  
+of last year.
+
+[01:07:56] Art Bell:  
+Of last year.
+
+[01:07:57] Efiong Sam:  
+Mm-hmm.
+
+[01:07:58] Art Bell:  
+And you're saying God is alive and God is with your people.
 
 [01:08:02] Efiong Sam:  
 Yes.
@@ -1907,7 +1925,19 @@ Well, going by the program that I've been watching and listening tonight, I woul
 Ah, fascinating. I, I, I don't. You know, I don't even. As I said earlier, I don't even know why I put him on the air. I mean, I, I would. I, I get. You wouldn't believe the number of people who claim to be messiahs or no messiahs or so on and so on. But there was something about this man.
 
 [02:18:26] Caller 12:  
-Well, I didn't hear the whole hour. I heard most of the hour. Right. Not until you. I said. I said this sounds familiar, and it's not until you actually said when you asked him what is his name. Right. That's that same cable program. I heard you. And I said, if you get in touch with Cox Cable, Cox Communications in Omaha, Nebraska, they'll put you in touch with what they call the Information and Service Network. It's a minority-run channel.
+Well, I didn't hear the whole hour. I heard most of the hour.
+
+[02:18:29] Art Bell:  
+Right.
+
+[02:18:29] Caller 12:  
+Not until you. I said. I said this sounds familiar, and it's not until you actually said when you asked him what is his name.
+
+[02:18:35] Art Bell:  
+Right.
+
+[02:18:35] Caller 12:  
+That's that same cable program. And I said, if you get in touch with Cox Cable, Cox Communications in Omaha, Nebraska, they'll put you in touch with what they call the Information and Service Network. It's a minority-run channel.
 
 [02:18:48] Art Bell:  
 I hear you
@@ -2999,7 +3029,13 @@ No, pages of the book.
 Pages of the book. Well, you're welcome to do that if you would like.
 
 [03:03:13] Caller 26 (Felicia):  
-And I have a favor to ask of you. Okay. I'm probably like your biggest fan. That's under the age of 12. You know. I'm not an average kid.
+And I have a favor to ask of you.
+
+[03:03:16] Art Bell:  
+Okay.
+
+[03:03:16] Caller 26 (Felicia):  
+I'm probably like your biggest fan that's under, under the age of 12. You know. I'm not an average kid.
 
 [03:03:23] Art Bell:  
 I can tell. Not up at this hour.
@@ -3626,7 +3662,13 @@ Oh, that's cool.
 I thought that was good, and I know he's got to his ego's got to be seething on that one.
 
 [03:25:52] Art Bell:  
-Well, listen, first of all, you mentioned names, Ray Taliaferro. Right. I've been listening to Ray for
+Well, listen, first of all, you mentioned names, Ray Taliaferro.
+
+[03:25:57] Caller 36:  
+Right.
+
+[03:25:57] Art Bell:  
+I've been listening to Ray for
 
 [03:25:59] Caller 36:  
 Right

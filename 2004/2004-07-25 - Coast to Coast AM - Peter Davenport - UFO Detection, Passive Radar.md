@@ -407,7 +407,13 @@ Eyewitness reports?
 Eyewitness reports. Now, a skeptic, of course, would say, "Oh, well, Fourth of July fireworks," and brush his hands off and leave it at that. But-
 
 [00:49:22] Art Bell:  
-No, I wouldn't say that. The first hour, I was commenting on that. We've talked about it before. I know people don't look up. Yeah. Well, except maybe on the fourth of July when that's what they're supposed to do.
+No, I wouldn't say that. The first hour, I was commenting on that. We've talked about it before. I know people don't look up.
+
+[00:49:29] Peter Davenport:  
+Yeah.
+
+[00:49:29] Art Bell:  
+Well, except maybe on the fourth of July when that's what they're supposed to do.
 
 [00:49:33] Peter Davenport:  
 Yeah, that's a very good point. They're outside. They're looking. They're expecting something to hit, to take place in the night sky. So the conditions are good for a sighting of anything that might be anomalous.

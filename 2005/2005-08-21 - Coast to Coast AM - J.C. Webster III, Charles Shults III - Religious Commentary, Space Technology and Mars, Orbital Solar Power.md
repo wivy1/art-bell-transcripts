@@ -618,7 +618,13 @@ Make my point about again.
 Yo, what? Make a point. Any point?
 
 [00:25:17] J.C. Webster III:  
-This is where the satanic Soviet Empire has this elaborate plan, and what they are trying to do is pornography and indulgence. That it's more than just dirty, naked pictures of people doing dirty, naked things. It is. It is also food because listen, people like they say, "I was born gay." That's what they say. I'm gay. I'm born gay, and that's the way I am. So I have to be that way.
+This is where the satanic Soviet Empire has this elaborate plan, and what they are trying to do is pornography and indulgence. That it's more than just dirty, naked pictures of people doing dirty, naked things. It is.
+
+[00:25:30] Art Bell:  
+It is?
+
+[00:25:30] J.C. Webster III:  
+It is also food because listen, people like they say, "I was born gay." That's what they say. I'm gay. I'm born gay, and that's the way I am. So I have to be that way.
 
 [00:25:39] Art Bell:  
 You don't believe that?
@@ -3188,7 +3194,19 @@ I've got to get out more.
 Last month, and that's the only thing they can buy into because there's so many companies buying up around the world here that they just can't get their foot in the door anywhere else. So just letting you know, Sir Charles, they're already up here.
 
 [02:24:32] Art Bell:  
-Okay, we appreciate the information. That's amazing. So it's already occurring. West of the Rockies, you're on the air with Sir Charles. Good morning.
+Okay, we appreciate the information.
+
+[02:24:33] Charles Shults III:  
+Well, I appreciate that.
+
+[02:24:34] Art Bell:  
+That's amazing. So it's already occurring.
+
+[02:24:36] Charles Shults III:  
+Oh.
+
+[02:24:37] Art Bell:  
+West of the Rockies, you're on the air with Sir Charles. Good morning.
 
 [02:24:41] Caller 17:  
 Edna, if you're still listening, J.C. is a madman. Make a run for it while you can.

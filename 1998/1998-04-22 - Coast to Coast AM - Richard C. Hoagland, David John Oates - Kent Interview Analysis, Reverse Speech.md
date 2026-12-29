@@ -464,10 +464,10 @@ Sure.
 The old idea that if you throw enough spaghetti on the wall, somehow it will stick. I think more than destroy, it was an effort to distract.
 
 [00:32:03] Art Bell:  
-And
+Mm.
 
 [00:32:03] Richard C. Hoagland:  
-The real essence of this mission is what's on those images. And there's astonishingly powerful confirmatory evidence of extraterrestrial ruins tonight on Mars that are up on the website that can be reached through your website or going directly to Enterprise. And if people don't lose focus and they keep looking at those images and the new analyses, and we're going to put some very important things up there in the next few days, that's where we should be following the trail. This political hanky panky, this kind of grown-up men playing kid games in a sandbox, running around the country on phone cards, calling us anonymously from various phone booths in the middle of the night.
+And the real essence of this mission is what's on those images. And there's astonishingly powerful confirmatory evidence of extraterrestrial ruins tonight on Mars that are up on the website that can be reached through your website or going directly to Enterprise. And if people don't lose focus and they keep looking at those images and the new analyses, and we're going to put some very important things up there in the next few days, that's where we should be following the trail. This political hanky panky, this kind of grown-up men playing kid games in a sandbox, running around the country on phone cards, calling us anonymously from various phone booths in the middle of the night.
 
 [00:32:45] Art Bell:  
 You know, this had to be a pretty well laid out plan on somebody's part. I mean, here was this guy hopping all over geography, making calls and trying to convince Linda Moulton Howe and myself, that he's legit. So this had to be a pretty complicated disinformation plan. But if it is again, I say, if they were coming after me, they're off their rockers. They must be awfully angry at some of what we have done to do this.
@@ -839,10 +839,16 @@ Yes,
 And I think that this is reference to some group of some description. I think Richard was looking up. What were you looking for, Richard, on this one?
 
 [00:52:52] Richard C. Hoagland:  
-Well, it appears to be a title or something. Yeah, like Caliph, except it's not Caliph.
+Well, it appears to be a title or something.
 
-[00:52:57] David John Oates:  
-You'll hear it in the reversal. Now listen carefully out there and fax. If you know what this group is referring to, he's describing the pictures for it.
+[00:52:55] David John Oates:  
+Yeah.
+
+[00:52:55] Richard C. Hoagland:  
+Like Caliph, except it's not Caliph. You'll hear it in the reversal.
+
+[00:52:58] David John Oates:  
+Now listen carefully out there and fax. If you know what this group is referring to, he's describing the pictures for it.
 
 [00:53:06] Kent (recording):  
 You got the eyebrows there, and then you got two eye sockets there. You got the nose. You got the two holes there where the nostrils go, and then you got the mouth.
@@ -946,8 +952,17 @@ All right.
 [00:56:31] David John Oates:  
 The transcript does never go to the reality of these supposed photographs at all. Not what I've done so far. I'll have the whole transcript finished in time for Richard and my presentation at San Diego on Saturday night. But there's nothing in here about the reality of the photos. But there are reversals, like I say, that a lowly courier should not have knowledge of. A clear plan, and I think a disinformation campaign.
 
+[00:56:57] Art Bell:  
+All right.
+
 [00:56:57] Richard C. Hoagland:  
-All right, David. Do you have the one before that one you just played, yeah, the question mark will. Yeah, the question mark one.
+David, do you have the one before that one you just played?
+
+[00:57:01] David John Oates:  
+Uh, yeah, the question mark, we'll see this?
+
+[00:57:03] Richard C. Hoagland:  
+Yeah, the question mark one.
 
 [00:57:04] David John Oates:  
 Okay, well I didn't play that one because there was a word I was unsure of. But maybe if someone can listen to the reversal, they can pick that word out. I actually think it's a he's mentioning someone's name. So let's run that. I'm picking and choosing what I play, Richard.
@@ -1205,7 +1220,13 @@ I got the perfect guy you need to talk to, and I says, Well, who's that? I said,
 Please be sure and thank him for me.
 
 [01:10:16] David John Oates:  
-Okay. Now there's two reversal here. The first one is not a. Once again, I didn't get that one dumped. It's on my website, but it says I will, and it's a word for set you up or do you harm. Okay, and couldn't play it on the air anyway. And then the next one after that is well, you could play it on Tool Time, huh?
+Okay. Now there's two reversal here. The first one is not a. Once again, I didn't get that one dumped. It's on my website, but it says I will, and it's a word for set you up or do you harm. Okay, and, well, I couldn't play it on the air anyway. And then the next one after that is-
+
+[01:10:34] Richard C. Hoagland:  
+Well, you could play it on Tool Time.
+
+[01:10:36] David John Oates:  
+Huh?
 
 [01:10:37] Richard C. Hoagland:  
 You could play it on Tool Time.
@@ -1385,7 +1406,13 @@ Take care.
 There you have it, folks. There is the unraveling of Kent. When we come back, we're going to be in open lines throughout the remainder of this night. If you want to react to what you've heard, fine. If you want to react towards, oh, by the way, I do have something on Area 51. Reference an early caller in the show, and I'll get that on, and we'll talk about anything else you like. So that's it. You heard it here from the High Desert. This is Coast to Coast AM.
 
 [01:21:13] Art Bell:  
-Well, how about that? During the break, my phone rang. There was a message on my machine which said, "I think you know who this is," and then gave me a phone number. And yes, I thought I recognized that voice. And indeed, it is that man that we thought we knew as and here is that man we thought we knew as Kent. Kent, are you? I'll call you Kent for lack of a better name. Lack of a better name because I don't have one.
+Well, how about that? During the break, my phone rang. There was a message on my machine which said, "I think you know who this is," and then gave me a phone number. And yes, I thought I recognized that voice. And indeed, it is that man that we thought we knew as Kent. And here is that man we thought we knew as Kent. Kent, are you the- I'll call you Kent for lack of a better name.
+
+[01:21:52] Kent:  
+For lack of a better name.
+
+[01:21:53] Art Bell:  
+Because I don't have one.
 
 [01:21:55] Kent:  
 No, I can't give it to you.

@@ -197,7 +197,13 @@ And for those who missed it says, "What's that?"
 Yeah, what's that? Give it to me at regular speed again. Okay.
 
 [00:17:01] David John Oates:  
-And listen, let me do something interesting just to illustrate a point here. I'm going to run it forwards and backwards, and I want you to notice the forward. She says, "Uga," a definite G, but when you reverse it, where's a G gone? When you're looking into a, see, lot of people will sometimes they will try to analyze the letters and the words phonetically and try to reverse that. Right. It doesn't work that way. We're reversing sounds, not words.
+And listen, let me do something interesting just to illustrate a point here. I'm going to run it forwards and backwards, and I want you to notice the forward. She says, "Uga," a definite G, but when you reverse it, where's a G gone? When you're looking into a, see, lot of people will sometimes they will try to analyze the letters and the words phonetically and try to reverse that.
+
+[00:17:21] Art Bell:  
+Right.
+
+[00:17:21] David John Oates:  
+It doesn't work that way. We're reversing sounds, not words.
 
 [00:17:25] Art Bell:  
 Exactly.
@@ -926,7 +932,13 @@ Six presidents have come before you to warn of the damage deficits pose to our n
 Yeah, I won't play the rest of it, but let's just.
 
 [00:50:17] Art Bell:  
-No, I got it. Yeah, no question about it. That's amazing. That's
+No, I got it.
+
+[00:50:18] David John Oates:  
+Yeah.
+
+[00:50:18] Art Bell:  
+There's no question about it. That's amazing. That's
 
 [00:50:21] David John Oates:  
 Reversal again. The fire note. I mean, you know, this is the thing that really convinced me about reverse speech when I first began was this incredible contextual relationship, and you know I'm as probably as skeptical as most people. It took me years.
@@ -1361,10 +1373,16 @@ Well, I'm not talking about a church. I'm a practicing Wiccan.
 Oh, oh goodness! Would you please come visit me? Can I give you my address? I would like to see you, sir.
 
 [01:12:13] David John Oates:  
-And oops, okay, backwards. She says, "Begin to serve my grief with defended warlock." Very quick. Yeah. Warlock.
+And oops, okay, backwards. She says, "Begin to serve my grief with defended warlock." Very quick.
+
+[01:12:26] Art Bell:  
+Yeah.
+
+[01:12:28] David John Oates:  
+Little bit hard to hear.
 
 [01:12:28] Art Bell:  
-Warlock is very clear.
+Warlock. Warlock is very clear.
 
 [01:12:30] David John Oates:  
 Yeah. Oh yeah. The whole reversal a little bit hard to hear though. Let me see. What else have we got here? Oh, you know, here's one that some people disagree with me on, but I remember this one, and this was quite clear. This was a soft side of what I saw as the soft side of Harlot that she didn't want to portray.

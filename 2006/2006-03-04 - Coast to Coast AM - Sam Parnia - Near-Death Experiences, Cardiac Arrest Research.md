@@ -1103,10 +1103,16 @@ I've spoken to a few people who've said that, but I have to point something out 
 Yes,
 
 [01:30:58] Sam Parnia:  
-Can't say for everybody, obviously. Where we've had accounts given by people who suggest that they've had negative near-death experiences, so they've described, for example, maybe coming across demon-like figures, maybe coming across rats, snakes, things like that.
+Can't say for everybody, obviously. Where we've had accounts given by people who suggest that they've had negative near-death experiences, so they've described, for example, maybe coming across demon-like figures, maybe coming across rats,
+
+[01:31:14] Art Bell:  
+Yes.
+
+[01:31:14] Sam Parnia:  
+Snakes, things like that.
 
 [01:31:15] Art Bell:  
-Yes,
+Yes.
 
 [01:31:16] Sam Parnia:  
 The difficulty with that is, first of all, they're very rare. Secondly, we know that certainly when people are critically, or for example, let's say when carbon dioxide levels in the blood go up, people can start to have visions or paranoid type of visions, where they start to see things that are coming to get them. So it's very difficult to know whether that really was what we would call a true near-death experience, or whether it's simply the person person was very ill. And it goes back to the definition that I gave earlier that we need to be able to define clearly what we mean by near death. It has to be people who are at the point of death.

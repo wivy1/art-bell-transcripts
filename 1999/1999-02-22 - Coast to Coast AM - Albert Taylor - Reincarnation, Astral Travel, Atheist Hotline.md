@@ -511,7 +511,13 @@ Here's the real problem I've got with reincarnation. What the hell good is it?
 What the hell good is it?
 
 [00:26:46] Art Bell:  
-Yeah. In other words, you know, bear with me here. If Art Bell can't remember a previous life experience, if Art Bell doesn't remember another consciousness, if Art Bell doesn't remember anything at all about any former life, then what is what does it mean?
+Yeah. In other words, in other words, you know, bear with me here.
+
+[00:26:50] Albert Taylor:  
+Uh-huh.
+
+[00:26:51] Art Bell:  
+If Art Bell can't remember a previous life experience, if Art Bell doesn't remember another consciousness, if Art Bell doesn't remember anything at all about any former life, then what is what does it mean?
 
 [00:27:10] Albert Taylor:  
 Okay. In the context that you put it in, I would say that it would mean very little. But this is how I see reincarnation. I see it, and let me simplify it like this: You were raised with your whatever your parents or whatever, and they raised you certain ways, and there's probably a lot of things that they did to you or taught you during that period of time that influences your behavior today.

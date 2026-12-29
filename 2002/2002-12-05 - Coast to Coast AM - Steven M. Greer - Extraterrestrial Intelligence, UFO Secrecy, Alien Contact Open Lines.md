@@ -845,7 +845,7 @@ You do.
 I think that it was like that prior to 9/11, and has only gotten worse. However, I will say that there are competing views within the current administration on this, and again, I have some personal knowledge of this. And I had a meeting earlier this year with one of W's friends about this issue and about the whole disclosure effort. And there's some sympathy there. Now, one of my concerns is that any disclosure that could be forthcoming from the U.S. government could be again spun in the direction of another threat that we need to all become, you know, hiding in our bunkers and spending trillions of dollars in weapons. I think that this is a trajectory that some of the retrograde factions that may surround the current administration would like to see happen. And what we have to hope for is that there are some higher angels there that will guide us to a path of greater wisdom than that.
 
 [01:11:39] Art Bell:  
-Perhaps, but the power would seem to be on the side of secrecy.
+Perhaps, but the power would be- seem to be on the side of secrecy.
 
 [01:11:45] Steven M. Greer:  
 At this point, yes. And however, it's ironic. You know, it took Bill Clinton to put through some things to reform the welfare situation. It took Nixon, a staunch anti-communist, to go to China because if a Democrat had done it, people would have howled.

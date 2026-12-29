@@ -359,7 +359,13 @@ I believe with the use of the internet, the use of extensive media, talk shows l
 That's okay.
 
 [00:38:38] Stephen Bassett:  
-All right. It's very very simple. Donations, which can be no greater than $760 by Arizona state law, need to be sent to Barwood Election Committee. That's kind of a standard name there, the Barwood Election Committee. Right. And it's a PO box. It's 86189. That's PO box 86189, Phoenix, Arizona, of course, and the zip code is 85080, 85080, and then an additional four number is 6189, 85080-6189. And by law, any donation to a candidate in Arizona must be accompanied by not only the name, but also the address, the individual's employer, who they work for, and their occupation.
+All right. It's very very simple. Donations, which can be no greater than $760 by Arizona state law, need to be sent to Barwood Election Committee. That's kind of a standard name there, the Barwood Election Committee.
+
+[00:38:52] Art Bell:  
+Right.
+
+[00:38:53] Stephen Bassett:  
+And it's a PO box. It's 86189. That's PO box 86189, Phoenix, Arizona, of course, and the zip code is 85080, 85080, and then an additional four number is 6189, 85080-6189. And by law, any donation to a candidate in Arizona must be accompanied by not only the name, but also the address, the individual's employer, who they work for, and their occupation.
 
 [00:39:29] Art Bell:  
 Really?

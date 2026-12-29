@@ -1607,7 +1607,13 @@ No, that's not going to happen, Art.
 Yeah, see.
 
 [02:38:16] Patrick Heron:  
-And the proof of the pudding is in the eating. Yeah. As I said earlier, the difference between the writings of these various religions or any other book, either secular or profane, like James Joyce's Ulysses or War and Peace or the Bhagavad Gita or whatever it's called, none of them are prophetic. The only book that's prophetic is the Bible, is the Word of God. And He said things are going to get worse. People, I believe in the humanity of people and the basic love of people. But you're talking about evil, hatred forces, spiritual forces that working through people. And no matter how much you know, we might go up to somebody who hates us and you know give them money or make good deeds. You know, a lot of them just want to slit our throat, and the world is going to end up in the Valley of Megiddo and Armageddon.
+And the proof of the pudding is in the eating.
+
+[02:38:18] Art Bell:  
+Yeah.
+
+[02:38:19] Patrick Heron:  
+As I said earlier, the difference between the writings of these various religions or any other book, either secular or profane, like James Joyce's Ulysses or War and Peace or the Bhagavad Gita or whatever it's called, none of them are prophetic. The only book that's prophetic is the Bible, is the Word of God. And He said things are going to get worse. People, I believe in the humanity of people and the basic love of people. But you're talking about evil, hatred forces, spiritual forces that working through people. And no matter how much you know, we might go up to somebody who hates us and you know give them money or make good deeds. You know, a lot of them just want to slit our throat, and the world is going to end up in the Valley of Megiddo and Armageddon.
 
 [02:39:05] Art Bell:  
 Got it.

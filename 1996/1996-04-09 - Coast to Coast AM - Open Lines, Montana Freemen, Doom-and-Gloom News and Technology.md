@@ -202,7 +202,13 @@ Yeah.
 You know, I think every one of those apply to me.
 
 [00:28:24] Art Bell:  
-Well, that's what I. Everyone. Yeah. Okay. Well.
+Well, that's what I-
+
+[00:28:26] Caller 4:  
+Every one.
+
+[00:28:27] Art Bell:  
+Yeah. Okay. Well.
 
 [00:28:28] Caller 4:  
 Hey, let's. You aren't going to get off the hook about this. This is the way you right wingers obfuscate the issues.
@@ -406,7 +412,13 @@ That's good. That'll rest my heart since he said it. I'll believe him before I b
 There you go.
 
 [00:38:17] Caller 7:  
-Got another thing here. You know about the mad cow disease? Then it's you know Creutzfeldt-Jakob being humans. Well, up here in Oregon, we just had a case of Creutzfeldt-Jakob, and I know. Well, yeah, it was. Well, actually, it was about five years ago, and it's come out, and the man ate a lot of lamb, and it turns out that Oregon was. I don't know if it's our forensic deal down there for catching poachers or whatever, but we're set up to where we can test for this, and so Oregon's going to kind of start testing, and I think we're going to be the testers for the country. But yeah, guaranteed Creutzfeldt-Jakob. You know, it was proven, and they say it's about a one in a million chance of catching it. You know, if I would get those odds, I'd be playing the lottery every day.
+Got another thing here. You know about the mad cow disease? Then it's you know Creutzfeldt-Jakob being humans. Well, up here in Oregon, we just had a case of Creutzfeldt-Jakob, and-
+
+[00:38:27] Art Bell:  
+I know. I know.
+
+[00:38:29] Caller 7:  
+The- Well, yeah, it was. Well, actually, it was about five years ago, and it's come out, and the man ate a lot of lamb, and it turns out that Oregon was. I don't know if it's our forensic deal down there for catching poachers or whatever, but we're set up to where we can test for this, and so Oregon's going to kind of start testing, and I think we're going to be the testers for the country. But yeah, guaranteed Creutzfeldt-Jakob. You know, it was proven, and they say it's about a one in a million chance of catching it. You know, if I would get those odds, I'd be playing the lottery every day.
 
 [00:39:01] Art Bell:  
 Well,
@@ -1697,10 +1709,10 @@ Yes. Turn your radio off, Sir.
 Okay, hold on.
 
 [01:45:50] Art Bell:  
-That's first thing you got to do is get your radio turned off, or it will totally and utterly confuse you. So have it closed. Yeah,
+That's first thing you got to do is get your radio turned off, or it will totally and utterly confuse you. So have it close.
 
 [01:45:57] Caller 25:  
-Art.
+Yeah, Art.
 
 [01:45:57] Art Bell:  
 Sounds like you hit your radio with a sledgehammer.
@@ -1709,9 +1721,18 @@ Sounds like you hit your radio with a sledgehammer.
 No.
 
 [01:46:00] Art Bell:  
-Okay, good. Close.
+Okay, good.
+
+[01:46:01] Caller 25:  
+Close.
 
 [01:46:01] Art Bell:  
+Where are-
+
+[01:46:02] Caller 25:  
+Close, though.
+
+[01:46:02] Art Bell:  
 Where are you?
 
 [01:46:03] Caller 25:  
@@ -2408,7 +2429,7 @@ And they fade real bad. But I wanted to mention a couple of things about the cat
 Sure.
 
 [02:20:51] Caller 39 (Jim):  
-And also had another. You remember those country western songs you had last week? I had one that my girlfriend told me about. That's really interesting, and I'll tell that and laugh. But as far as the dogs, do you remember True Magazine?
+And also had another. You remember those country western songs you had last week? I had one that my girlfriend told me about. That's a really interesting one, and I'll tell that one last. But as far as the dogs, do you remember True Magazine?
 
 [02:21:07] Art Bell:  
 I do indeed.
@@ -2525,10 +2546,10 @@ Conspiracy against Christianity and the American people. You are the talking boy
 Really?
 
 [02:26:11] Caller 40:  
-I did. How can you justify bringing up subjects that don't exist? None of this stuff exists. People, people, people can talk about
+I did. How can you justify bringing up subjects that don't exist? None of this stuff exists, and you-
 
-[02:26:20] Art Bell:  
-Anything they want on this program. Anything.
+[02:26:18] Art Bell:  
+People, people, people can talk about anything they want on this program. Anything.
 
 [02:26:22] Caller 40:  
 You give full credence to the fact that there might be people from outer space.

@@ -213,13 +213,19 @@ Well, they're both big stories, but you're right; it's a big story.
 I got news for you: This is a bigger story because this is what's going on on planet Earth with the chicanery of these goose-stepping fools.
 
 [00:35:49] Art Bell:  
-Goose-stepping fools. Yeah. Yeah.
+Goose-stepping fools?
+
+[00:35:51] Steven M. Greer:  
+Yeah.
+
+[00:35:51] Art Bell:  
+Ooh.
 
 [00:35:53] Steven M. Greer:  
-I mean, it's ridiculous. The kind of lies. I mean, I think people need to say enough of this.
+Yeah. I mean, it's ridiculous. The kind of lies. I mean, I think people need to say enough of this.
 
-[00:35:58] Art Bell:  
-Wow.
+[00:35:56] Art Bell:  
+Goose-stepping fools. Wow.
 
 [00:35:59] Steven M. Greer:  
 You know, I mean, whose water are they carrying?
@@ -1063,7 +1069,7 @@ Yeah, that was very interesting. Yeah, my grandfather actually claimed that he o
 Okay. All right. Well, thank you very much for the call. Many, many people make that claim.
 
 [02:11:49] Steven M. Greer:  
-Well, the New Mexico that's another whole concept.
+Right, yeah. Well, the New Mexico that's another whole concept.
 
 [02:11:51] Art Bell:  
 Yeah, it sure is.

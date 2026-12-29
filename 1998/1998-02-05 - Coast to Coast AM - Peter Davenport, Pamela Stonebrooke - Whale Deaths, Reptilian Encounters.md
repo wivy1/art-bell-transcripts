@@ -362,7 +362,7 @@ Mm-hmm. And I remember them showing up at different times, and I.
 So this was before puberty, then.
 
 [00:49:18] Pamela Stonebrooke:  
-Oh yeah, and I'm starting to make some connections. I lost a job actually from coming from going public about six months ago, and from going public with my experiences.
+Oh yeah, and I'm starting to make some connections. I lost a job actually from coming from going public about six months ago, and from going public with my experiences, and I-
 
 [00:49:32] Art Bell:  
 What kind of going public?
@@ -794,10 +794,16 @@ Big turnoff.
 It would be a turnoff.
 
 [01:06:05] Art Bell:  
-A female version of this creature would be nothing you'd want to tangle with in any way at all, much less sexual. That's for sure.
+A female version of this creature would be nothing you'd want to tangle with in any way at all, much less sexual.
+
+[01:06:14] Pamela Stonebrooke:  
+Exactly.
+
+[01:06:14] Art Bell:  
+That's for sure.
 
 [01:06:15] Pamela Stonebrooke:  
-But for women, if you appeal to us on an emotional level, on a spiritual level, generally it doesn't really matter. You know what the package is. We seem to move from a different place.
+But for women, if you appeal to us on an emotional level, on a spiritual level, generally it doesn't really matter, you know, what the package is. We seem to move from a different place.
 
 [01:06:31] Art Bell:  
 Yeah, but there's packages and packages, and this is not even remotely human.

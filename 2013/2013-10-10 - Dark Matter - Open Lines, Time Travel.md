@@ -616,7 +616,7 @@ And the door frame shook.
 Hoo hoo hoo hoo! Ha ha ha ha! I, you know, it would have been so cool to see that. Thank you very much. You know, on video or something. Usually, it's a person in the throes of being occupied by an evil entity of some sort, and it's usually sort of tossed by the priest, right? When it touches somebody with the devil in there, you're on the air. This is Dark Matter. Hello, hello, hello. No, you're not. They got shy, and we just missed them, is what happened. Hello, you're on the air, Dark Matter.
 
 [00:45:11] Caller 12:  
-Hi, Art. Mr. Roswell, see you.
+Hi, Art. Many Roswells to you.
 
 [00:45:13] Art Bell:  
 Thank you.
@@ -757,10 +757,10 @@ Hi, Art. Todd here, phoning from Canada.
 Hi, Todd.
 
 [00:50:59] Caller 15 (Todd):  
-I just want to say the other night that you had on a guest that was talking about little blue guys and they were bringing people back from the spirits and stuff like that.
+I just want to say the other night that you had on a guest that was talking about little blue guys and they were bringing people back from the spirits and stuff like that. They're saying everybody-
 
-[00:51:13] Art Bell:  
-They're saying Whitley Strieber, yes.
+[00:51:12] Art Bell:  
+Whit- Whitley Strieber, yes.
 
 [00:51:14] Caller 15 (Todd):  
 Yeah. Well, that that got me thinking back to when I was younger. A friend of mine he died, and the day that we buried him, that night he came to me in my sleep, and he says, "Same thing. I'm fine. Everything is good. Don't worry about me." And
@@ -1170,13 +1170,25 @@ We're running on electronic logbooks, and they're really neat because most of th
 All right. Thank you very much. Yeah, of course. You know, this is a cool deal for truckers because you know you're sailing through the night. You're working a lot of hours, and you can only listen to music so long before. And it's good for a while, actually. But then after a while, to stay awake, you really need something like this talk radio, and it will keep you awake. You're on the air on Dark Matter. Hi.
 
 [01:14:45] Caller 21:  
-Hello.
+Roswell.
 
-[01:14:47] Art Bell:  
-Yes, thank you. Turn, turn, please.
+[01:14:45] Art Bell:  
+Hello. Yes, thank you.
+
+[01:14:49] Caller 21:  
+I have two words.
+
+[01:14:49] Art Bell:  
+Turn, turn, turn, please.
 
 [01:14:51] Caller 21:  
-It's off. I have yours, John Titor.
+It's, it's off. I have two words.
+
+[01:14:52] Art Bell:  
+Okay, thank you.
+
+[01:14:54] Caller 21:  
+John Titor.
 
 [01:14:57] Art Bell:  
 Sorry.
@@ -1329,7 +1341,13 @@ Hello.
 Yes, sir.
 
 [01:21:00] Caller 23:  
-Yes, Roswell T.R. Yeah, I'm just asking about a former guest you used to have, and if you're going to still have him, Ed Dames.
+Yes, Roswells to you, Art.
+
+[01:21:02] Art Bell:  
+Thank you.
+
+[01:21:02] Caller 23:  
+Yeah, I just, I'm just asking about a former guest you used to have, and if you're going to still have him, Ed Dames.
 
 [01:21:10] Art Bell:  
 Sure, I'd have Ed Dames back on.
@@ -1611,7 +1629,7 @@ I had the privilege to interact with him back on your old Post to Post AM forum 
 You mean Coast to Coast?
 
 [01:41:18] Caller 30 (Florida Jim):  
-Well, yeah. You guys had a forum up with the post post name.
+Well, yeah. You guys had a forum up with the Post to Post name.
 
 [01:41:22] Art Bell:  
 Oh, I see.
@@ -2674,7 +2692,7 @@ Yes, I was talking to someone today about that very thing, about how much wide o
 It was, sir. Yes, thank you very much. I've got to run. I've got to do a break now. If I don't do a break, we're going to be at the end of the show. So, yes, the answer to that is yes. If I find the opportunity to do a show on feral humans,
 
 [02:55:57] Caller 53:  
-Commander Roswell, to you.
+Many Roswells to you.
 
 [02:55:59] Art Bell:  
 Thank you.

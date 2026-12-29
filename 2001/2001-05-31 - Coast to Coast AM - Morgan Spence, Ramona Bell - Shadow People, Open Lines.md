@@ -554,7 +554,19 @@ What about it?
 Why don't they use the Hubble telescope to focus in on the moon landing?
 
 [00:42:32] Art Bell:  
-Yeah. Well, they say the moon is too close and too bright. Does the sensitive electronics on the Hubble will not work with the moon? I never liked that explanation. I think that's a facade. Well, if they're trying to be. All right, listen, I gotta go. The hour's over. Say goodbye.
+Yeah. Well, they say the moon is too close and too bright. That the sensitive electronics on the Hubble will not work with the moon. I never liked that explanation.
+
+[00:42:45] Caller 6 (Iron Mike):  
+I think, I think that's a facade.
+
+[00:42:48] Art Bell:  
+Well, if you-
+
+[00:42:48] Caller 6 (Iron Mike):  
+You know, they're, they're trying to, you know-
+
+[00:42:49] Art Bell:  
+Could be. All right, listen, I gotta go. The hour's over. Say goodbye.
 
 [00:42:53] Caller 6 (Iron Mike):  
 Thanks, Art.
@@ -2297,10 +2309,10 @@ Well, you get serious points as my first caller ever from Scotland. That's well,
 Art Bell, you get serious points with me for being the best guy on the internet and the radio when I am back in the-
 
 [03:00:38] Art Bell:  
-Ah, thank you. Tell me something. How were you able to get through? What hoops did you have to jump through to call? Okay,
+Ah, thank you. Tell me something. How were you able to get through? What hoops did you have to jump through to call?
 
 [03:00:43] Caller 14:  
-I did the AT&T thing.
+Okay, I did the AT&T thing.
 
 [03:00:46] Art Bell:  
 You call the AT&T operator.
@@ -2858,13 +2870,13 @@ Yeah, I think that perhaps they're a little more open-minded down there. It's a 
 Well, that would account for it then. That'll suppress anybody. May I ask how you got through? What hoops did you have to jump through to get through?
 
 [03:28:49] Caller 18 (George):  
-Actually, it was it was for me it was extremely easy because for our university phone line. We just have to dial an external number, and then I dialed the AT&T, or sorry, the AT&T access code, which is strictly the eight hundred number, and then the eight hundred number that you have the 893-0903, and bang, I was there. It was. It was a dream come true. Really, it was great. Well,
+Actually, it was it was for me it was extremely easy because for our university phone line. We just have to dial an external number, and then I dialed the AT&T, or sorry, the AT&T access code, which is strictly the eight hundred number, and then the eight hundred number that you have the 893-0903, and bang, I was there. It was. It was a dream come true. Really, it was great.
 
 [03:29:16] Art Bell:  
-you sound like you're next door.
+Well, you sound like you're next door.
 
 [03:29:18] Caller 18 (George):  
-Well, are you sound like I'm talking to somebody just down the hall? It's just fabulous.
+Well, Art, you sound like I'm talking to somebody just down the hall. It's just fabulous.
 
 [03:29:23] Art Bell:  
 Precisely. I get calls that are much, much worse than this in quality that come from 25 miles away.

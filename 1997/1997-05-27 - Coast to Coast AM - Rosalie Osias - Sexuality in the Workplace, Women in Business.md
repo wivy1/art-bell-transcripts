@@ -1246,7 +1246,13 @@ Oh, I know that I admire that, and I think it's the best way to go.
 We're talking about the latter experience here.
 
 [01:41:20] Caller 10:  
-Yes, we are. What about the aftermath of that for the boss? What about it? Well, his home life, his wife, his children.
+Yes, we are. What about the aftermath of that for the boss?
+
+[01:41:26] Rosalie Osias:  
+What about it?
+
+[01:41:27] Caller 10:  
+Well, his home life, his wife, his children.
 
 [01:41:30] Art Bell:  
 Oh yeah.
@@ -1558,10 +1564,10 @@ I'm not. I am not concerned with any male, like because you know why? It's the w
 Now she got you politically as well.
 
 [02:00:22] Caller 12 (Catherine):  
-Yeah, oh yeah, you got the Democrat in me.
+Yeah, oh yeah, you got the Democrat in me, but-
 
 [02:00:24] Rosalie Osias:  
-But well, you know, the bottom line is that women are lower than men.
+Well, you know, the bottom line is that women are lower than men.
 
 [02:00:30] Caller 12 (Catherine):  
 Well, see, I don't know about else. I'm lucky enough to know men that don't treat me that way, and I've always been nurtured and had mentors and have good male friends. And I just think maybe you've had some bad experiences with males in business because I think it's insulting to men. It's insulting to women.

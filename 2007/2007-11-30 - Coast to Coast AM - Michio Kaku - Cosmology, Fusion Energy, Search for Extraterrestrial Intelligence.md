@@ -50,7 +50,13 @@ That he would argue.
 No, no, I'm asking you.
 
 [00:22:47] Ian Punnett:  
-Oh, not me. No, I. Not you. No, but what he says is that we may get to a place where wives will want their husband to have a robot, a love robot,
+Oh, not me. No, I, I-
+
+[00:22:49] Art Bell:  
+Not you.
+
+[00:22:50] Ian Punnett:  
+No, but what he says is that we may get to a place where wives will want their husband to have a robot, a love robot,
 
 [00:23:01] Art Bell:  
 Stepford robots.

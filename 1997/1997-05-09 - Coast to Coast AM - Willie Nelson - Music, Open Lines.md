@@ -391,7 +391,13 @@ Yeah, that is in fact that's almost worth asking about too. I used to talk about
 Yeah, if the government acted and worked the way that we all thought it was doing, well, then it would be a good thing. But the way it is working is that it's working for its own selfish interests and has doesn't have the people's interests at heart, and it doesn't take a real smart guy to figure that one out.
 
 [00:30:56] Art Bell:  
-Tell me something. This place you live in, this bus. Yeah. What's it like? I mean, it's home. It's home most of the year, right?
+Tell me something. This place you live in, this bus.
+
+[00:30:58] Willie Nelson:  
+Yeah.
+
+[00:30:58] Art Bell:  
+What's it like? I mean, it's home. It's home most of the year, right?
 
 [00:31:04] Willie Nelson:  
 Yeah, it's got everything I need. We're parked outside the motel now, but I'm not going inside. I stay here. I live on the bus. I'll go in maybe.
@@ -1569,7 +1575,13 @@ Oh yes, yes, yes. Yeah,
 You know the stuff that's been getting into the groundwater, poisoning the water and stuff.
 
 [01:15:57] Art Bell:  
-Yeah, this caller Willie's talking about some stuff in California. It's getting into the groundwater. They're getting wells closed down. Yeah. I, you know, Willie, I was pretty much political conservative in a lot of ways. I economically still very conservative, but boy, I'm telling you, Willie, I'm becoming really conscious of our ecology. Have you you travel around a lot? It seems to me like our weather's getting worse.
+Yeah, this caller Willie's talking about some stuff in California. It's getting into the groundwater. They're getting wells closed down.
+
+[01:16:03] Willie Nelson:  
+Yeah.
+
+[01:16:03] Art Bell:  
+I, you know, Willie, I was pretty much political conservative in a lot of ways. I economically still very conservative, but boy, I'm telling you, Willie, I'm becoming really conscious of our ecology. Have you you travel around a lot? It seems to me like our weather's getting worse.
 
 [01:16:25] Willie Nelson:  
 Oh yeah, and I'm sure you've read books that predicted it. It's, you know, supposedly that time when the Earth is going through some changes. So it's important that everybody know that this is the natural progression.

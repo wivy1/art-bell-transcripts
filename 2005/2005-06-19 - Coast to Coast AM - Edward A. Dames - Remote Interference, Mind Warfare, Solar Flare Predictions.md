@@ -1366,10 +1366,10 @@ Probably 15 years, unfortunately.
 Yes.
 
 [01:24:23] Art Bell:  
-All right.
+All right. Let me-
 
 [01:24:24] Edward A. Dames:  
-In terms of remote interference, but they're 15 years behind MIA in terms of expert remote viewing. So, you know, there's some cards on the table here.
+In terms of, in terms of remote interference, but they're 15 years behind MIA in terms of expert remote viewing. So, you know, there's some cards on the table here.
 
 [01:24:37] Art Bell:  
 What I'm going to ask again: What would be a typical current capability of the Chinese team to interfere with something? Give me an example of what could actually be done. You said a navigation system.
@@ -1798,10 +1798,10 @@ A mega flare, yes, of a size they didn't think could even happen. So you're righ
 But when, as remote viewers, if you do turn your attention to things that are not as mundane as the Chinese psychic warfare program or what herbs to eat to ameliorate the conditions of, let's say, rheumatoid arthritis. If you look further ahead and you look big and strategic, there's some really grim things on the horizon. And I, you know, even Doctor Doom here doesn't want to go into those tonight.
 
 [01:47:26] Art Bell:  
-Well, why? Well, grim before the big event that's going to take out so many people on Earth, so much that one.
+Well, why? Well, grim before the big event that's going to take out so many people on Earth, so much-
 
-[01:47:36] Edward A. Dames:  
-That's what I'm talking about. This series of atmosphere-heating flares that we've been seeing.
+[01:47:35] Edward A. Dames:  
+That one. That's what I'm talking about. This series of atmosphere-heating flares that we've been seeing.
 
 [01:47:44] Art Bell:  
 That's such a worrisome forecast.
@@ -2647,10 +2647,10 @@ This one was far worse. Art, far worse.
 Far worse.
 
 [02:28:48] Edward A. Dames:  
-Far worse. Yeah, yeah,
+Far worse. Yeah, yeah. Yeah.
 
 [02:28:51] Art Bell:  
-Yeah. I did. I heard those stories that they actually did air and then got yanked. So-
+I did. I heard those stories that they actually did air and then got yanked. So-
 
 [02:28:57] Edward A. Dames:  
 This one, nobody was there to see this one.

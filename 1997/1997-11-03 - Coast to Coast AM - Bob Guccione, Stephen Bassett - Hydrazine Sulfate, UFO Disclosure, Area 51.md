@@ -120,7 +120,7 @@ Right.
 And even.
 
 [00:13:15] Bob Guccione:  
-Who would believe that? I mean, it's such an incredible thing. When you say, when you tell this to people, they say, "You mean to tell me that our government would do something that would endanger the lives of millions of people?" And I said, "Absolutely," but it's not the government. You know, the government is an amorphous structure run by individual people, many of whom have their own private agenda. So, what has happened here is not the government that's colluding with another government department. It is individuals colluding with other individuals for their own purposes, their own end.
+Now who would believe that? I mean, it's such an incredible thing. When you say, when you tell this to people, they say, "You mean to tell me that our government would do something that would endanger the lives of millions of people?" And I said, "Absolutely," but it's not the government. You know, the government is an amorphous structure run by individual people, many of whom have their own private agenda. So, what has happened here is not the government that's colluding with another government department. It is individuals colluding with other individuals for their own purposes, their own end.
 
 [00:13:50] Art Bell:  
 Well, if you look back, Bob, if you look back for example at the Tuskegee experiments, horrible as they were, there was at least an arguable motivation, scientific motivation for why they did what they did. Now, in the case of the hydrazine sulfate tests, the only conclusion, unless you can come up with some other, that I can imagine is that they don't want a cheap, easy cure for cancer, and it's money. So it's money.
@@ -1838,10 +1838,16 @@ What's that?
 Basically, I've been listening for a while, and I just picked up that I think it would almost be better if the government did keep it from us.
 
 [02:55:58] Art Bell:  
-Oh no, there, now there is a very interesting perspective. Why? Government perspective. Yeah, why?
+Oh now, there, now there is a very interesting perspective. Why? Why?
+
+[02:56:04] Stephen Bassett:  
+Legitimate perspective.
+
+[02:56:05] Art Bell:  
+Yeah, why?
 
 [02:56:06] Caller 4 (Ann):  
-Basically, I think that if the government let the general public know about it, there would be widespread chaos. And if we have any hopes to make any form of communication with other life, we can't have people going around. And I mean, we're gonna have to. Yeah, we're gonna have to control it.
+Well, basically, I think that if the government let the general public know about it, there would be widespread chaos. And if we have any hopes to make any form of communication with other life, we can't have people going around. And I mean, we're gonna have to. Yeah, we're gonna have to control it.
 
 [02:56:28] Art Bell:  
 Actually, that's a very, very interesting perspective, and one worthy of your comment, Steve. There might be a social religious disruption. The Brookings report suggested that scientists would perhaps be a group, the group most disrupted by it, it would change a lot of things very quickly. Steve,
@@ -1957,10 +1963,16 @@ Right. So this same kind of plane that John Denver had just purchased, and appar
 All right, listen to me. So I'm stop- I'm stopping you cold here. What I want you to do is to contact Steve Bassett privately. And anyway, we're toward the end of the show. So Steve, how do people contact you again, please?
 
 [03:06:30] Stephen Bassett:  
-The most straightforward way would be email, which is. But let me give you two. Email would be paradigmrg at aol dot com, and they can call me. Okay. Can I give out a number? Is this a bad idea?
+The most straightforward way would be email, which is. But let me give you two. Email would be paradigmrg at aol dot com, and they can call me.
+
+[03:06:43] Art Bell:  
+Okay.
+
+[03:06:44] Stephen Bassett:  
+Three- Should I give out a number, Art? Is this a bad idea?
 
 [03:06:47] Art Bell:  
-It depends. What kind of number you? I wouldn't give out my home number if I were you.
+It depends. What kind of number are you- I wouldn't give out my home number if I were you.
 
 [03:06:50] Stephen Bassett:  
 Well, no, it'd be the main business number. Let me give out. Well, actually, my number is listed if you want to go to the trouble. Address 4938 Hampden Lane, Number 161, Bethesda, MD 20814.
@@ -2039,7 +2051,13 @@ Yes, indeed, and they have as much right to get into this full bore as we do.
 All right, every light is lit, Stephen. But the program, she's over.
 
 [03:13:26] Stephen Bassett:  
-Okay. Does that mean I get to come back while the lights are lit? I wish the program.
+Okay.
+
+[03:13:28] Art Bell:  
+So-
+
+[03:13:28] Stephen Bassett:  
+Does that mean I get to come back if all the lights are lit? What's the protocol?
 
 [03:13:30] Art Bell:  
 Well, yeah, that means you get to come back. It also means that you get to go to bed.
@@ -2057,7 +2075,7 @@ I'll do my best, but you can count on me archiving it on RealAudio.
 All right, my friend.
 
 [03:13:53] Stephen Bassett:  
-Already.
+All righty.
 
 [03:13:53] Art Bell:  
 Take care. That's it, folks. Sorry, we're out of time. From the High Desert, I'm Art Bell. Good night.
