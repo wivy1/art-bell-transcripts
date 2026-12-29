@@ -308,10 +308,10 @@ Yeah,
 Or a wing of an airplane, or anything sticking out of the mud.
 
 [00:16:03] Art Bell:  
-I have a high confidence level that if we start getting pictures back, you'll be calling me up saying, Art, it's a hammer!
+I have a high confidence level that if we start getting pictures back, you'll be calling me up saying, Art, it's a hammer! Look, a hammer!
 
 [00:16:10] Richard C. Hoagland:  
-Look, a hammer! And the cool thing is that since these guys don't even expect that, I mean, it's so far down on their radar that I'm sure it is. You know, there will be no a priori censorship because the neat part is we're supposed to get these pictures live.
+And the cool thing is that since these guys don't even expect that, I mean, it's so far down on their radar that I'm sure it is. You know, there will be no a priori censorship because the neat part is we're supposed to get these pictures live.
 
 [00:16:24] Art Bell:  
 Yes.
@@ -929,10 +929,10 @@ They're very fundamentalist. They believe that they're earth centric and human c
 Hey, I was the other night when you were doing the predictions. I like got through and got cut off.
 
 [00:39:20] Art Bell:  
-Nah, won't work. They're already locked up and sealed. But if you want to mention what you would have said, you're welcome to. I simply cannot record it.
+Nah, won't work. They're already locked up and sealed. But if you want to mention what you would have said, you're welcome to. I simply cannot record it officially.
 
 [00:39:31] Caller 6:  
-I know.
+I know. I know.
 
 [00:39:31] Art Bell:  
 All right, all right. Real quick, then, what would you-
@@ -1444,7 +1444,7 @@ A minor appliance. How long is this?
 [00:59:25] Leland Gregory:  
 You know, probably two or three minutes.
 
-[00:59:27] Art Bell:  
+[00:59:27] Leland Gregory:  
 Want to take a break?
 
 [00:59:28] Art Bell:  
@@ -1808,13 +1808,10 @@ But right at the end, I heard where. I mean, she. Well, maybe it was God help us
 It's frightening.
 
 [01:14:28] Art Bell:  
-Yeah, and it's
+Yeah, it is.
 
 [01:14:29] Leland Gregory:  
-Such a bizarre question. You kind of think, well, usually those prank callers aren't so clever.
-
-[01:14:35] Art Bell:  
-You know what I mean?
+And it's such a bizarre question. You kind of think, well, usually those prank callers aren't so clever. You know what I mean?
 
 [01:14:36] Art Bell:  
 Yeah, she sounded.
@@ -2081,22 +2078,22 @@ That was so sad, but
 But true. You know, you kind of feel sorry for the guy, but then it's a little bizarre.
 
 [01:27:05] Art Bell:  
-Well, and yet, you know, it's understandable. I mean, it's actually understandable when you realize not only how stupid you just were, but what the big right-hand turn your life just took. And little regret there, yeah, maybe a little
+Well, and yet, you know, it's understandable. I mean, it's actually understandable when you realize not only how stupid you just were, but what the big right-hand turn your life just took. And little regret there? Yeah, maybe.
 
 [01:27:25] Leland Gregory:  
-Bit, yeah.
+A little bit, yeah.
 
 [01:27:26] Art Bell:  
-See, so as you can see, I saved.
+See, so as you can see, I saved the CDs you sent.
 
 [01:27:27] Leland Gregory:  
-See, you are an amazing guy.
+You are an amazing guy.
 
 [01:27:30] Art Bell:  
-That was
+Yeah.
 
 [01:27:31] Leland Gregory:  
-Great because I sent that to you a while ago.
+That was great because I sent that to you a while ago.
 
 [01:27:33] Art Bell:  
 Oh, months and months and months and months months ago.
@@ -2534,7 +2531,19 @@ Oh my God, sir!
 This time I'm going to include this video. Just remain there for a second, please.
 
 [01:38:00] Art Bell:  
-You got to love it. Ah, I guess you do. Oh, geez! And you know, other than the fact that the one cop couldn't keep a straight face, exactly. He sounded young. He sounded new on the job, and like he was trying. He was trying so hard. Yeah, he really was trying hard. Yeah.
+You got to love it. Ah, I guess you do. Oh, geez! And you know, other than the fact that the one cop couldn't keep a straight face-
+
+[01:38:16] Leland Gregory:  
+Yeah, exactly.
+
+[01:38:18] Art Bell:  
+He sounded young. He sounded new on the job, and like he was trying to do something-
+
+[01:38:23] Leland Gregory:  
+He was trying so hard, yeah.
+
+[01:38:24] Art Bell:  
+Yeah, he really was trying hard. Yeah.
 
 [01:38:27] Leland Gregory:  
 And it's true. It is funny. That one is on the video "Stupid Crooks Caught on Tape," so you get to see the young officer reading, you know, his little pamphlet, trying to keep a straight face.
@@ -2576,7 +2585,13 @@ Here it goes.
 911 emergency.
 
 [01:40:23] Caller 12 (recording):  
-Hello. Hello. Yeah. Oh. I'm I need a taxi cab. I'm with the carnival.
+Hello.
+
+[01:40:24] Unknown Speaker 16 (recording):  
+Hello.
+
+[01:40:25] Caller 12 (recording):  
+Yeah. Oh. I'm I need a taxi cab. I'm with the carnival.
 
 [01:40:35] Unknown Speaker 16 (recording):  
 Sir, this is the 911 emergency line.
@@ -3020,13 +3035,25 @@ You know, short of sawing off an arm. I don't know.
 It reminds me there's another 911 call audio from the original CD, Wacky 911, that we're you were talking about playing later, where the man gets his private parts caught in the pump in the intake pump of a pool, and eventually someone who works there calls 911 on his behalf because he'd been in the pool three hours.
 
 [01:53:02] Art Bell:  
-That's that's
+That's- you see-
 
 [01:53:03] Leland Gregory:  
-When you would think, you know, just drown.
+That's when you would think, you know, just drown.
 
 [01:53:05] Art Bell:  
-That's just drown yourself. Understandable. I mean, you would wait three hours, maybe even six hours. Who knows? Yeah. But you'd really hesitate before you called. And so I get just a guy just breaking in. Oh well.
+That's-
+
+[01:53:06] Leland Gregory:  
+Just drown yourself.
+
+[01:53:07] Art Bell:  
+That's understandable. I mean, you would wait three hours, maybe even six hours. Who knows?
+
+[01:53:11] Leland Gregory:  
+Yeah.
+
+[01:53:11] Art Bell:  
+But you'd really hesitate before you called. And so I get just a guy just breaking in. Oh well.
 
 [01:53:16] Leland Gregory:  
 Yeah. Well, I
@@ -3227,7 +3254,13 @@ No, it's not part of the computer. Are you not sure what a paperclip is? No. Thi
 Let me see. Because it can eat a lot of paper.
 
 [02:01:07] Unknown Speaker 22 (recording):  
-Okay. No, it's not part of the computer. No, it's just something that you would have laying around the house that you take a stack of papers and use a paperclip to hold three or four pieces of paper together. Mhm. Do you know what I'm talking about?
+Okay. No, it's not part of the computer. No, it's just something that you would have laying around the house that you take a stack of papers and use a paperclip to hold three or four pieces of paper together.
+
+[02:01:19] Caller 17 (recording):  
+Mhm.
+
+[02:01:20] Unknown Speaker 22 (recording):  
+Do you know what I'm talking about?
 
 [02:01:22] Caller 17 (recording):  
 Like a bed, but bed. Like a bed paper?

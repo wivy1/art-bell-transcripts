@@ -1528,7 +1528,7 @@ And she was referring, I guess, to the Republicans. You know, kind of like well,
 Well, I think he's dead, and I've said that over. I said on this show over and over and over again that if they manage to pull him out of a hat somewhere, I'll be the most surprised person. Let me go over very briefly on this program in 2001, December 23rd, I think it was. In 2001, I said that Osama bin Laden would be traveling from place to place, and that the time of danger for him, where I believed that the United States was going to kill him, was going to be between January 25th and approximately February 5th. On February 5th, there was a group of Afghans, if you will, traveling, which they believed to be Osama bin Laden and his entourage, traveling in an open space that night, he was spotted via satellite, and we then sent a Global Hawk missile to blow up this caravan of individuals.
 
 [02:05:29] Art Bell:  
-But has Al Jazeera been airing things purportedly to be, you know, being Osama bin Laden?
+But hasn't Al Jazeera been airing things purportedly to be, you know, being Osama bin Laden?
 
 [02:05:36] Sean David Morton:  
 Did you see Donald Rumsfeld on the TV five days ago saying specific? He got Osama bin Laden and Saddam Hussein messed up, but it was actually Donald Rumsfeld who was saying we haven't had a single video nor verified sighting of Osama bin Laden since 2001. And actually, he said Saddam Hussein, like you know, like Saddam Hussein was the one that they couldn't find, which I thought was kind of weird.

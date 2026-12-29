@@ -814,10 +814,10 @@ And I guess we could sift through your millions of listeners until we find at le
 What would you? Let's assume this person exists and that we could find him or her. What would you have them do?
 
 [00:49:05] Caller 13:  
-Well, I guess it would depend on what they were able to do. I mean, if
+Well, I guess it would depend on what they were able to do. I mean, if we had, like -
 
 [00:49:09] Art Bell:  
-We had, let's say, they had a full range of superpowers, as defined by the old Superman series, or even something more recent. What would you have them do?
+Let's say they had a full range of superpowers, as defined by the old Superman series, or even something more recent. What would you have them do?
 
 [00:49:19] Caller 13:  
 Well, for one thing, we could, you know, we could help them protect, you know, people like on the front lines in Afghanistan, or say if there were another, you know, similar terrorist attack. Anyone who could fly or have super strength or anything like that could have, you know, helped to at least prevent some of the things that happened. You know, and you know, it's not the most serious suggestion you've heard all night, but you know, I thought it was an idea that it would at least make an interesting show topic.

@@ -470,10 +470,16 @@ Yeah.
 Well, let them take a good look at this. All right. All right. One more item I want to get out, and then we'll fill up the to the top of the hour here. It is as follows: a question to you, Art. Please ask Stanton. And if you can't answer this, don't, Stanton. But if you've heard anything about the United States working on an antimatter bomb,
 
 [01:17:00] Stanton Friedman:  
-No. I mean everybody should be aware by now that in the universe there seems to be antimatter. Each of the major particles, neutrons, protons, etc., are charged particles anyway. The proton, antiparticle, roughly the same mass but opposite charge, and it is certainly true that if you combine somehow matter and antimatter, you get a release of a lot of energy. All the mass is converted
+No. I mean everybody should be aware by now that in the universe there seems to be antimatter. Each of the major particles, neutrons, protons, etc., are charged particles anyway. The proton, the electron, has an antiparticle, roughly the same mass but opposite charge.
+
+[01:17:19] Art Bell:  
+Mm-hmm.
+
+[01:17:20] Stanton Friedman:  
+And it is certainly true that if you combine somehow matter and antimatter, you get a release of a lot of energy. All the mass is converted to energy.
 
 [01:17:30] Art Bell:  
-To energy. So, so that we might understand theoretically, Stan, how does the release of energy per an equal amount of material equate to what we build now, either as atomic or hydrogen bombs? What is much more efficient?
+So, so that we might understand theoretically, Stan, how does the release of energy per an equal amount of material equate to what we build now, either as atomic or hydrogen bombs? What is much more efficient?
 
 [01:17:47] Stanton Friedman:  
 Neither one of those atomic or hydrogen bombs uses the potential energy that's available in most of the material. You only get a small percentage. What we're working with here is nuclear reactions involved. Let's say, 200 million electron volts, and don't worry what an electron volt is. Chemical reactions, say hydrogen and oxygen, burners involve a few electron volts. So there's an enormous difference. Matter-antimatter would be even more than that. The problem is, since antimatter immediately annihilates when it runs into matter, how do you store the darns? In a bottle, you know, magnetically, etc.
@@ -551,7 +557,7 @@ All right, look, I'm trying. I'm going to lead you away from your field of exper
 Sure.
 
 [01:27:34] Art Bell:  
-The weather clearly seems to be changing. The ozone problems we're having in the Antarctic. There's now reports of simple single cells multicelled organisms that are undergoing actual genetic change. There's an ice field that's about to slip into the ocean. They say shortly. In other words, things in the environment seem to be on the move, Stan.
+The weather clearly seems to be changing. The ozone problems we're having in the Antarctic. There's now reports of simple single-celled or multicelled organisms that are undergoing actual genetic change. There's an ice field that's about to slip into the ocean. They say shortly. In other words, things in the environment seem to be on the move, Stan.
 
 [01:28:05] Stanton Friedman:  
 That flood that was in the Red River Valley, the Canadian side of that-that's a 500-year flood.

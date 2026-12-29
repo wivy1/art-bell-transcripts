@@ -2417,7 +2417,7 @@ Because I'm ready to go to sleep.
 I'll bet you are. Look, you've got a number one New York Times bestseller right now, Talking to Heaven. What do you advise people who are out there desperately searching for it? I guess in some parts of the country it may be available, other parts not.
 
 [02:06:22] James Van Praagh:  
-You can get it from my website. I have plenty of copies. I'd be more than happy to. And the bookstore should be having it this week because it's number one, they put another printing in, so they will be able to get it. If not, order it at the bookstore. That's the best way.
+They can get it from my website. I have plenty of copies. I'd be more than happy to. And the bookstore should be having it this week because it's number one, they put another printing in, so they will be able to get it. If not, order it at the bookstore. That's the best way.
 
 [02:06:36] Art Bell:  
 All right, and again, it's called Talking to Heaven. Is it a long book?

@@ -1273,7 +1273,7 @@ Ah, yeah, I enjoy your show, there, Art. Very interesting. I tried to get throug
 Yes.
 
 [02:25:39] Caller 10 (Pete):  
-But I think I brokered a better source tonight. Ah, I used to work at a shipyard. And I worked on a naval barge called the Empress or Empress II. And the words that come out since then, it was a simulator, or actually a radiator. It radiated electromagnetic pulse. Now I've never seen the thing operated. The only feedback I've heard about is something about killing fish in the Gulf of Mexico one time. I don't know what was about that. What I would like to ask Dr. Alexander is: Does this electromagnetic pulse, as far as it harms electronics or polarizes the conductive materials in it, is vacuum tube or analog electronics more susceptible than digital CMOS TTL?
+But I think I brokered a better source tonight. Ah, I used to work at a shipyard. And I worked on a naval barge called the Empress or Empress II. And the words that come out since then, it was a simulator, or actually a radiator. It radiated electromagnetic pulse. Now I've never seen the thing operated. The only feedback I've heard about is something about killing fish in the Gulf of Mexico one time. I don't know what was about that. What I would like to ask Dr. Alexander is: Does this electromagnetic pulse, as far as it harms electronics or polarizes the conductive materials in it, is vacuum tube or analog electronics more susceptible than digital CMOS TTL, or anything like that?
 
 [02:26:33] Art Bell:  
 Oh, I can answer that. The answer is no.
@@ -1605,7 +1605,13 @@ All right, Doctor, we're at the end of the show here, and I want to thank you fo
 Institute.
 
 [02:48:14] Art Bell:  
-Yes, at the institute and the council. Okay. Take care, Dr. John Alexander. A pleasure. That is Dr. John Alexander from Las Vegas, Nevada. God, I love doing it.
+Yes, mm-hmm, at the institute and the council.
+
+[02:48:20] John B. Alexander:  
+Okay.
+
+[02:48:22] Art Bell:  
+Take care, Dr. John Alexander. A pleasure. That is Dr. John Alexander from Las Vegas, Nevada. God, I love doing it.
 
 [02:48:35] Art Bell:  
 We're going to break here at the top of the hour, and we'll come back and do one hour of utterly open lines. Anything anybody wants to do is fair game. I'm Art Bell, and you, of course, are listening to the CBC Radio Network, and I'll give you a little outline of what's coming up next week. It's going to be very interesting.

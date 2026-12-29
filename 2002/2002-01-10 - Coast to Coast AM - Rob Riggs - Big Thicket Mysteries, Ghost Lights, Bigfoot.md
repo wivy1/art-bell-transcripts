@@ -782,7 +782,13 @@ I have since interviewed a number of witnesses who have had similar experiences 
 Well, maybe it was alive.
 
 [00:49:03] Rob Riggs:  
-Yeah. Now, here's the thing, though. In many ghost light locations, people make that observation that the lights seem to be alive, to play with them, to be inquisitive, to be conscious of their presence. Now, I do not have a photograph of the basketball size, you know, phase of the manifestation. I do have a photograph of another phase, which is called the firefly phase.
+Yeah. Now, here's the thing, though. In many ghost light locations, people make that observation that the lights seem to be alive,
+
+[00:49:14] Art Bell:  
+Yes.
+
+[00:49:14] Rob Riggs:  
+To play with them, to be inquisitive, to be conscious of their presence. Now, so those are... Now, I have... I do not have a photograph of the basketball size, you know, phase of the manifestation. I do have a photograph of another phase, which is called the firefly phase.
 
 [00:49:34] Art Bell:  
 Okay.
@@ -1484,7 +1490,10 @@ It's a Texas accent, huh?
 Yeah. Well, yeah, but it's the deer blind talk and all the rest of it.
 
 [01:30:54] Rob Riggs:  
-Yeah. Uh-huh. Okay.
+Yeah. Yeah. Uh-huh.
+
+[01:30:55] Art Bell:  
+Okay.
 
 [01:30:56] Caller 1:  
 Well, it's a Texas thing, I guess.
@@ -1790,7 +1799,13 @@ I hear those stories over and over again.
 Well, a guide spent three months. He's seen it several times, and he spent three months back in this area trying to find it, and he never could.
 
 [01:43:10] Rob Riggs:  
-Yeah. But you know, you're talking about communicating. I don't know if they speak our language, but I do think they may have kind of telepathic powers. Mm-hmm. Yeah.
+Yeah. But you know, you're talking about communicating. I don't know if they speak our language, but I do think they may have kind of telepathic powers.
+
+[01:43:20] Caller 4:  
+Mm-hmm.
+
+[01:43:21] Rob Riggs:  
+Yeah.
 
 [01:43:22] Art Bell:  
 And actually, if you were receiving a telepathic message, it might be very difficult to tell the difference between that and speech.

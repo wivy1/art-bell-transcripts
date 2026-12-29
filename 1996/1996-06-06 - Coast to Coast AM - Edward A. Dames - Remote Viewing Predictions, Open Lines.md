@@ -2771,10 +2771,10 @@ Uh, people do talk about it.
 Well, we love our monsters, as I said earlier. We really like our monsters, and Americans like their monsters. And I must admit that I'm no different. I'm fascinated by monsters, and so we talk about monsters. And now, all of a sudden, in modern day America, figures along with everything else, we appear to have a monster.
 
 [02:30:44] Art Bell:  
-Now, hopefully, you heard the earlier part of the show and all that made sense to you. If not, well, west of the Rockies, you're on the air.
+Now, hopefully, you heard the earlier part of the show and all that made sense to you. If not, well, west of the Rockies, you're on the air. Hi.
 
 [02:30:52] Caller 39 (Scotty):  
-Hi. Hi. This is Scotty from Fairbanks.
+Hi. This is Scotty from Fairbanks.
 
 [02:30:54] Art Bell:  
 Hello, Scotty. How's Fairbanks?

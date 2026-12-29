@@ -1090,7 +1090,13 @@ Well, there's Coral Castle, but a cannonball is pretty good. Anything bigger tha
 Well, I haven't been able to check this out yet. Okay, very well. But Professor Searl S E R L is has said that he was able to produce anti-gravitic effects on a larger scale. I don't know if that's true or not. It could be true. I'm not saying it isn't true. I'm not saying it is true. But that is has been reported. Other than that, I know of no antigravitic effects on a larger scale.
 
 [02:27:05] Art Bell:  
-Well, a cannonball satisfies me. Actually, Brad in Syracuse, New York, you're on with Dr. Koontz.
+Well, a cannonball satisfies me, actually.
+
+[02:27:07] Robert Koontz:  
+Oh, yeah.
+
+[02:27:09] Art Bell:  
+All right. Brad in Syracuse, New York, you're on with Dr. Koontz.
 
 [02:27:13] Caller 13 (Brad):  
 Hello, Art. It's an honor, Dr. Koontz and Art. Getting back to your antenna towers, I don't know if you remember the cars of the '50s with the vinyl seats. I remember my mom would slide out of them and touch the body of the car and get a shock and come up.

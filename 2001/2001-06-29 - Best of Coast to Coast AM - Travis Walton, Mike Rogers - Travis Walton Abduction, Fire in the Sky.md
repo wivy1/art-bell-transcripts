@@ -404,10 +404,10 @@ Oh my God! Well, now see, they missed that one in the movie too, really.
 Huh?
 
 [00:20:09] Art Bell:  
-So you're saying the craft, and you were how far from it? Still a quarter? Quarter of a-
+So you're saying the craft, and you were how far from it? Still a quarter mile?
 
 [00:20:13] Mike Rogers:  
-Mile away.
+Quarter of a mile away.
 
 [00:20:14] Art Bell:  
 Quarter of a mile away, and you saw it lift up and streak away at this point?
@@ -2713,10 +2713,10 @@ Yeah, in the scoring system he was using, he had both a percentile sort of a sca
 Right,
 
 [02:51:17] Travis Walton:  
-And a point scale. You know, one was the computer and one was the examiner. And to
+And a point scale. You know, one was the computer and one was the examiner. And, uh-
 
 [02:51:26] Mike Rogers:  
-Put it more in perspective, there's actually a 200 point spread, especially on the computer analysis readout. It goes 100 points in the positive and 100 points in the negative, and all three of us passed these tests at 90-something plus, 96 to 90-something.
+To put it more in perspective, there's actually a 200 point spread, especially on the computer analysis readout. It goes 100 points in the positive and 100 points in the negative, and all three of us passed these tests at 90-something plus, 96 to 90-something.
 
 [02:51:45] Travis Walton:  
 Mine was .964 and .961. Mike's was .99, and Allen's was .993. You know, these are up near the absolute theoretical maximums that you can have.

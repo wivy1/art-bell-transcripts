@@ -1655,13 +1655,19 @@ I'm not.
 Hello. Is she?
 
 [02:35:27] Harlot the Witch:  
-I'm here.
+I'm here. I'm the-
 
 [02:35:28] Caller 14 (Soror S.D.):  
-I'm the. Are you familiar with that order?
+Are you familiar with that order?
 
 [02:35:30] Harlot the Witch:  
-Vaguely, vaguely. Can I ask you first what part of Hawaii that you're in?
+Vaguely, vaguely.
+
+[02:35:31] Caller 14 (Soror S.D.):  
+Vaguely, okay.
+
+[02:35:31] Harlot the Witch:  
+Can I ask you first what part of Hawaii that you're in?
 
 [02:35:34] Caller 14 (Soror S.D.):  
 No, well, the order is in Fontana, California, actually. The temple is.
@@ -1832,7 +1838,28 @@ Hi, my name is Naomi, and I'm 29 years old.
 Where are you, Naomi?
 
 [02:46:55] Caller 15 (Naomi):  
-I'm Birmingham, Alabama. Hi. Hi. Hi. What I wanted to ask you is, you know, you're no different than a lot of Baptist preachers right here in Alabama, and you know, why can't you believe that God comes to different people in different cultures all over the world?
+Um, Birmingham, Alabama.
+
+[02:46:57] Harlot the Witch:  
+Oh, hi!
+
+[02:46:57] Art Bell:  
+Okay.
+
+[02:46:58] Caller 15 (Naomi):  
+Hi.
+
+[02:46:59] Harlot the Witch:  
+Hi!
+
+[02:47:00] Caller 15 (Naomi):  
+What I wanted to ask you is, you know, you're no different than a lot of Baptist preachers right here in Alabama, and-
+
+[02:47:10] Art Bell:  
+Really?
+
+[02:47:10] Caller 15 (Naomi):  
+You know, why can't you believe that God comes to different people in different cultures all over the world?
 
 [02:47:17] Harlot the Witch:  
 I didn't say that. I did not proclaim that. God approaches himself how he wishes to be approached. What I meant, and what I'm going to say, is that any faith, period, I don't care what it is, that proclaims God, is offset immediately themselves as my enemy. The people in the middle, not so much.

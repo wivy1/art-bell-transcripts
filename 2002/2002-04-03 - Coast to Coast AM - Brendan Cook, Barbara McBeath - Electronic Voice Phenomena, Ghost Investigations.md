@@ -83,7 +83,13 @@ No. Well, no. Yeah. Go ahead. What the hell?
 It's your favorite song, Phaedra.
 
 [00:24:32] Art Bell:  
-Phaedra. Uh huh. Ha ha ha ha! What a what an interesting secret word. Phaedra was a very very unlucky Greek goddess, you know. I'm not just saying. Where are you, Mark?
+Phaedra.
+
+[00:24:33] Caller 1 (Mark):  
+Uh huh.
+
+[00:24:33] Art Bell:  
+Ha ha ha ha! What an interesting secret word. Phaedra was a very very unlucky Greek goddess, you know. I'm not just saying. Where are you, Mark?
 
 [00:24:45] Caller 1 (Mark):  
 I'm in Madera, California, which is about 20 miles north of Fresno.
@@ -665,7 +671,13 @@ Why are graveyards better places to go?
 I believe that any place that's associated with the dead has activity.
 
 [00:58:48] Art Bell:  
-But for some reason, my- yes, my concept of consciousness surviving physical death is you know the physical body rots away, worms crawl in, worms crawl out, and the consciousness, as was explained by my distinguished guest last night, continues in a stream just as surely as the light from the stars that we see continues in a stream. An elegant explanation of how it all occurs. I thought, and interaction back this way. Yes, indeed, he said. Certainly would be possible for an organized system. It was quite elegant what he had to say about all of this last night. Quite convincing, but somehow you two, it's worried me a lot that these dead entities, consciousnesses, whatever you want to call them, associate with their old rotting or perhaps even a burned physical body. That part I don't like.
+But-
+
+[00:58:49] Barbara McBeath:  
+For some reason, I can't explain it why.
+
+[00:58:50] Art Bell:  
+My con- my- yes, my concept of consciousness surviving physical death is you know the physical body rots away, worms crawl in, worms crawl out, and the consciousness, as was explained by my distinguished guest last night, continues in a stream just as surely as the light from the stars that we see continues in a stream. An elegant explanation of how it all occurs. I thought, and interaction back this way. Yes, indeed, he said. Certainly would be possible for an organized system. It was quite elegant what he had to say about all of this last night. Quite convincing, but somehow you two, it's worried me a lot that these dead entities, consciousnesses, whatever you want to call them, associate with their old rotting or perhaps even a burned physical body. That part I don't like.
 
 [00:59:52] Brendan Cook:  
 You know, there are some religions, Art, and we've brought this up before. They believe that once you die, for a certain period of time, you stay by your body. They believe that the body might be resurrected, and they're supposed to stay by their body until that happens.
@@ -1106,7 +1118,7 @@ Yeah. To be honest, we were actually really worried about that. We were debating
 Whether you even ought to air it.
 
 [01:30:44] Brendan Cook:  
-Yeah. If it was even worth playing, knowing that it might disturb people, and so we really had to wrestle with that.
+Yeah. If it was even worth playing, knowing that it might disturb people, and so we really had to wrestle with that for a while.
 
 [01:30:50] Art Bell:  
 Yeah, well, I can see why it disturbed them. All right, you know, what does it mean to you? I mean, to me, I think of the Robin Williams movie, you know, What Dreams May Come, and I think, well, maybe not all relatives are there. Maybe there are different places, and maybe there, like here, not all really is perfect. You know, the people who haven't led good lives might not be the same place as those who have, and I don't know.
@@ -1493,7 +1505,13 @@ Yes, they do.
 One night we'll have to do a show on EVPs sent in. In other words, when you finally get enough of some really good ones.
 
 [01:55:55] Brendan Cook:  
-Oh, we could easily. We could easily do that by now.
+Oh, we could easily-
+
+[01:55:56] Barbara McBeath:  
+We could easily do a show.
+
+[01:55:56] Brendan Cook:  
+We could do that by now.
 
 [01:55:57] Art Bell:  
 Oh, could we? All right. Well, listen. So people are going to go out and try this themselves. What is your email address? Do you want to give it out?
@@ -1906,8 +1924,17 @@ Oh, so then somebody might yield, let's say, then they might yield 10 in three d
 [02:26:48] Brendan Cook:  
 Yeah, that sounds correct.
 
+[02:26:48] Barbara McBeath:  
+Mhm.
+
+[02:26:48] Art Bell:  
+Working?
+
+[02:26:49] Barbara McBeath:  
+Yeah.
+
 [02:26:49] Art Bell:  
-Yeah. Uh huh. Well, even that's pretty good for somebody who would like to start out an experiment to expect to get as many as say 10 in three days of hard work. That would be enough to start you thinking. If you want to prove this to yourself, and an awful lot of you have, because I get all these emails saying, "Oh my God, Art, I tried it and it worked." You can't imagine how many of those I get.
+Uh huh. Well, even that's pretty good for somebody who would like to start out an experiment to expect to get as many as say 10 in three days of hard work. That would be enough to start you thinking. If you want to prove this to yourself, and an awful lot of you have, because I get all these emails saying, "Oh my God, Art, I tried it and it worked." You can't imagine how many of those I get.
 
 [02:27:14] Barbara McBeath:  
 Yes, I. I we get a lot of those too, where they've you know written to us and told us that.

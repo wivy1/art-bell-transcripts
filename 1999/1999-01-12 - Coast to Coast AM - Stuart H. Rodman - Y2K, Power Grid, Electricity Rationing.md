@@ -30,8 +30,14 @@ Hello, Kathy.
 [00:13:41] Caller 1 (Kathy):  
 Speaking to you on WABC.
 
-[00:13:44] Art Bell:  
-76 in New York. Yes.
+[00:13:43] Art Bell:  
+77.
+
+[00:13:44] Caller 1 (Kathy):  
+In New York.
+
+[00:13:45] Art Bell:  
+Yes.
 
 [00:13:45] Caller 1 (Kathy):  
 Now I got to tell you something.
@@ -1469,7 +1475,13 @@ Okay, I'll start with that. I had another piece of information I wanted to pass 
 A lot of people sleep through my show.
 
 [01:18:22] Stuart H. Rodman:  
-Well, something you have to. I hope that's not true, and I'm not usually one of them myself. We have to. We should take a moment to mention, in fact, what a tremendous public service you and your guests have provided for your listeners and the public.
+Well -
+
+[01:18:23] Art Bell:  
+Something you have to -
+
+[01:18:24] Stuart H. Rodman:  
+I hope that's not true, and I'm not usually one of them myself. We have to. We should take a moment to mention, in fact, what a tremendous public service you and your guests have provided for your listeners and the public.
 
 [01:18:37] Art Bell:  
 Well, it's an alternative source of information that really isn't much elsewhere.

@@ -1611,7 +1611,7 @@ Well, I work for the McCarran Airport, and I don't think we're Y2K compliant the
 I'll tell you what you do. Since you're here in Pahrump, you have somebody on that committee call me.
 
 [02:24:00] Caller 8 (Dave):  
-May I do that? May
+May I do that? May I-
 
 [02:24:03] Art Bell:  
 Yes, you may.

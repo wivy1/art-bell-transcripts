@@ -863,10 +863,10 @@ Oh, it was. You know, I was in debt. I was in hock. I had borrowed money to put 
 Out of control.
 
 [00:49:42] Chuck Barris:  
-And I wasn't, you know, the
+And I wasn't, you know, the vice versa.
 
 [00:49:44] Art Bell:  
-Five shows. That's a lot of shows. Five shows. How long did you do those like in five consecutive days, or even in one day?
+I mean, five shows. That's a lot of shows. Five shows. How long did you do those like in five consecutive days, or even in one day?
 
 [00:49:50] Chuck Barris:  
 You mean that when we had 27 half hours?
@@ -1721,7 +1721,19 @@ Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8
 It is indeed. My guest is Chuck Barris. Dangerous mind. What do you think? You've had quite a chance to listen to it tonight. Do you detect in the edges of what Chuck is saying that that just might be true? I do. What do you think? Well, first of all, you've seen the movie yourself, so give me your impressions of the movie. So that would be great.
 
 [01:42:07] Chuck Barris:  
-I mean, it's really good. Really? It's hard for me to be really objective because all I'm really concerned about is how's the audience perceiving me. Yeah. You know, but that, but it, you know, Sam Rockwell plays me. He's a young new actor, and he's remarkable. I think he's great. And George Clooney directed it and stars in it, and I think George did in just a marvelous job. It tells a good story. The bottom line for me is when the picture's over, I'm proud of it. I'm not, you know, there's nothing about it that I'm ashamed over anything like that. And I think that I think it's just plain outright entertaining. That's all there is. I mean, it's been getting great critical reviews from the early critics, and I think everybody's going to enjoy it.
+I mean, it's really good.
+
+[01:42:09] Art Bell:  
+Really?
+
+[01:42:09] Chuck Barris:  
+It's hard for me to be really objective because all I'm really concerned about is how's the audience perceiving me.
+
+[01:42:17] Art Bell:  
+Yep.
+
+[01:42:17] Chuck Barris:  
+You know, but that, but it, you know, Sam Rockwell plays me. He's a young new actor, and he's remarkable. I think he's great. And George Clooney directed it and stars in it, and I think George did in just a marvelous job. It tells a good story. The bottom line for me is when the picture's over, I'm proud of it. I'm not, you know, there's nothing about it that I'm ashamed over anything like that. And I think that I think it's just plain outright entertaining. That's all there is. I mean, it's been getting great critical reviews from the early critics, and I think everybody's going to enjoy it.
 
 [01:42:54] Art Bell:  
 Gee, the critics are being nice to you?

@@ -2159,14 +2159,23 @@ You take care. She sounded cute. You think she may have looked like the, like th
 
 West of the Rockies, you're on the air. Good morning.
 
-[01:39:31] Art Bell:  
-Turn off. Turn off that radio. That's right.
+[01:39:31] Caller 25 (Kim):  
+Turn off-
+
+[01:39:33] Art Bell:  
+Turn off that radio. That's right.
 
 [01:39:34] Caller 25 (Kim):  
 Turn off the radio.
 
 [01:39:35] Art Bell:  
-Turn off the radio. Now make them turn off the radio now, or I gotta go.
+Turn off the radio.
+
+[01:39:36] Caller 25 (Kim):  
+Uh-huh.
+
+[01:39:37] Art Bell:  
+Now make them turn off the radio now, or I gotta go.
 
 [01:39:40] Caller 25 (Kim):  
 Hello.

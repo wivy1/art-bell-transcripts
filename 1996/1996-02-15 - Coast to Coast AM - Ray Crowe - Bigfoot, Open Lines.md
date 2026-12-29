@@ -39,7 +39,13 @@ Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they l
 Who chose? They chose the location, right?
 
 [00:08:26] Ray Crowe:  
-Yes, uh huh. And it was a little campsite, and it was way back up in the hills, and we'd stayed overnight there. This is up near Yale Reservoir in Washington. Incidentally, you're talking to Portland, Oregon.
+Yes, uh huh.
+
+[00:08:27] Art Bell:  
+So, so-
+
+[00:08:28] Ray Crowe:  
+And it was a little campsite, and it was way back up in the hills, and we'd stayed overnight there. This is up near Yale Reservoir in Washington. Incidentally, you're talking to Portland, Oregon.
 
 [00:08:37] Art Bell:  
 Oh, okay, good.
@@ -183,10 +189,10 @@ Yes, it's something that they were disappeared from our scene half a million yea
 Are you talking now about an earlier version of man?
 
 [00:18:22] Ray Crowe:  
-Yeah, well, Java Ape Man or Peking Man was a Homo erectus. I think most people are familiar with those terms, although we have half a million years of evolution to account for. That's why I say a relic. One of the main reasons I think this is that the Patterson creature that we were talking about earlier is a female and has breast. Humans have breast. Apes do not. Dr. Krantz believes the thing is a relic ape called Gigantopithecus that supposedly went extinct about the same time. I don't agree with him. A lot of other people do agree with him. I get into a lot of good arguments from time to time. There will be no way of proving that until that dart actually gets into one
+Yeah, well, Java Ape Man or Peking Man was a Homo erectus. I think most people are familiar with those terms, although we have half a million years of evolution to account for. That's why I say a relic. One of the main reasons I think this is that the Patterson creature that we were talking about earlier is a female and has breast. Humans have breast. Apes do not. Dr. Krantz believes the thing is a relic ape called Gigantopithecus that supposedly went extinct about the same time. I don't agree with him. A lot of other people do agree with him. I get into a lot of good arguments from time to time. There will be no way of proving that until that dart actually gets into one of them.
 
 [00:19:11] Art Bell:  
-Of them. Would that one moving video we have lend itself toward one theory or the other?
+Would that one moving video we have lend itself toward one theory or the other?
 
 [00:19:20] Ray Crowe:  
 The Patterson
@@ -342,10 +348,22 @@ But anyway, on the Molalla River south of town, there's one of the residents dow
 Consequently, well, they're not really tame, but we get an awful lot of reports out of that area, and they seem to be good reports. We're getting them from responsible people who seem to know what they're doing, and they're going out there. At any rate, most recently, just well, it'd be December now. Was the last report? And the thing it was pouring rain in the campground. And the thing was standing behind the tree, just staring at some campers, and stayed there for quite a while until one of the campers got up and walked towards it, and it faded back into the woods again.
 
 [00:34:49] Art Bell:  
-There was also Ray, wasn't there a recent? I can't remember. Was it Hard Copy or one of those shows? They were doing a Hollywood shoot. Yes. And they were inside the car, and they filmed this creature which walked across. You know what we saw on the screen. They were shooting through the car window. Uh huh. Are you familiar with that? Yeah,
+There was also Ray, wasn't there a recent? I can't remember. Was it Hard Copy or one of those shows? They were doing a Hollywood shoot.
 
-[00:35:09] Ray Crowe:  
-It's very familiar. As a matter of fact, we've studied that tape very closely. We had the original, quite a bit of different language than what they had on TV, on Hard Copy.
+[00:34:56] Ray Crowe:  
+Yes.
+
+[00:34:57] Art Bell:  
+And they were inside the car, and they filmed this creature which walked across. You know what we saw on the screen. They were shooting through the car window.
+
+[00:35:06] Ray Crowe:  
+Uh huh.
+
+[00:35:07] Art Bell:  
+Are you familiar with that?
+
+[00:35:08] Ray Crowe:  
+Yes, very familiar. As a matter of fact, we've studied that tape very closely. We had the original, quite a bit of different language than what they had on TV, on Hard Copy.
 
 [00:35:16] Art Bell:  
 I can imagine.
@@ -1904,7 +1922,13 @@ Yeah. Okay. Okay. I was going to suggest a domestic partnership change in the la
 Right now, right now, with our present tax code the way it is, there's actually a penalty to the partnership that we have that we call marriage, heterosexual marriage.
 
 [02:37:06] Caller 22 (Mike):  
-Right. So what I'm proposing is that all domestic partnerships be treated the same way from a legal and economic standpoint, whether it is homosexual or heterosexual, provided there are no children and obviously no third party involved. In other words, bigamy is not permitted. As soon as someone decides to have a child, an entirely different contractual relationship.
+Right. So what I'm proposing is that all domestic partnerships be treated the same way.
+
+[02:37:13] Art Bell:  
+Be awarded the same, yeah.
+
+[02:37:14] Caller 22 (Mike):  
+From a legal and economic standpoint, whether it is homosexual or heterosexual, provided there are no children and obviously no third party involved. In other words, bigamy is not permitted. As soon as someone decides to have a child, an entirely different contractual relationship.
 
 [02:37:32] Art Bell:  
 Well, all right. Let me ask you this: Once we give up on the traditional relationship that we support or penalize, however it may be at the time, with tax manipulation, then why don't we give up on it all? In other words, why would bigamy under such a circumstance remain a taboo? Why would any

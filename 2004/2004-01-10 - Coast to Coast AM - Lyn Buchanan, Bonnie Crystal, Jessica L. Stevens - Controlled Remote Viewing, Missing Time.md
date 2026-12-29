@@ -536,7 +536,13 @@ I like the gears behind that little snake-like thing.
 I appreciate the call, sir. Thank you. I know. I looked at the snake-like thing and I don't know. Rocks. East of the Rockies, you're on the air. Hello.
 
 [00:35:38] Caller 8:  
-Hey. Hey. About lost time.
+Hey.
+
+[00:35:39] Art Bell:  
+Hey.
+
+[00:35:39] Caller 8:  
+About lost time.
 
 [00:35:40] Art Bell:  
 Yes, sir.
@@ -1229,7 +1235,13 @@ That's really generous. Okay, where?
 It's at `secretsofremoteviewing.com`, and that's all one word.
 
 [01:25:32] Art Bell:  
-`secretsofremoteviewing.com`. Well, I think people can get there, and I'm sure we probably have a link or something like that. Cool, one whole chapter. Okay, this is sensitive stuff. I guess it's all sensitive stuff we're talking about, but it long ago occurred to me, Lyn, that if you could remote view, then maybe you could also remotely affect the mind of another person.
+`secretsofremoteviewing.com`.
+
+[01:25:35] Lyn Buchanan:  
+That's right.
+
+[01:25:35] Art Bell:  
+Well, I think people can get there, and I'm sure we probably have a link or something like that. Cool, one whole chapter. Okay, this is sensitive stuff. I guess it's all sensitive stuff we're talking about, but it long ago occurred to me, Lyn, that if you could remote view, then maybe you could also remotely affect the mind of another person.
 
 [01:26:02] Lyn Buchanan:  
 This is true.
@@ -1673,13 +1685,19 @@ Well, there is a lot of controversy. I mean, there really is. And you know, I've
 Yeah.
 
 [01:56:06] Art Bell:  
-And it's kind of like Mars. Now, it really is a pretty good parallel. I mean, gosh, you know, you look at a million different images. You do close-ups on rocks, and I don't have to repeat all this, but they do look like pretty much like rocks to me. Sure. But you've done some work on Mars, haven't you?
+And it's kind of like Mars. Now, it really is a pretty good parallel. I mean, gosh, you know, you look at a million different images. You do close-ups on rocks, and I don't have to repeat all this, but they do look like pretty much like rocks to me.
+
+[01:56:24] Lyn Buchanan:  
+Sure.
+
+[01:56:25] Art Bell:  
+But you've done some work on Mars, haven't you?
 
 [01:56:27] Lyn Buchanan:  
-That's right.
+That's right. Yeah.
 
 [01:56:29] Art Bell:  
-Yeah. Uh huh. It is. It is, after all, pretty fascinating. Gee whiz, water on Mars! It looks like for sure now. Water and at one time an atmosphere. That's the stuff of life, and so there's. It seems like there's some possibility that there might be an ancient civilization, or that life of some form might have been, or might be now on Mars. What do you know?
+Uh huh. It is. It is, after all, pretty fascinating. Gee whiz, water on Mars! It looks like for sure now. Water and at one time an atmosphere. That's the stuff of life, and so there's. It seems like there's some possibility that there might be an ancient civilization, or that life of some form might have been, or might be now on Mars. What do you know?
 
 [01:56:56] Lyn Buchanan:  
 That's what we found as a collective group in the unit. Now, this was not officially tasked to us, but that's what we found, that there had been an ancient civilization there.
@@ -1943,7 +1961,13 @@ The target person, you mean?
 Yes.
 
 [02:20:31] Lyn Buchanan:  
-The thing about controlled remote viewing is that if it's done correctly, there is no way the target person ever sense you or be aware of you being there.
+The thing about controlled remote viewing is that if it's done correctly, there is no way the target person-
+
+[02:20:40] Art Bell:  
+Would be aware.
+
+[02:20:41] Lyn Buchanan:  
+Ever sense you or be aware of you being there.
 
 [02:20:46] Art Bell:  
 I'm sure that would be the motive in you know military applications or whatever. Sure.
@@ -2276,7 +2300,13 @@ Boy, was it ever! It was like ocean waves washing over me. Someone's going to hi
 Yeah. Mhm.
 
 [02:42:03] Art Bell:  
-And I actually fell to my knees. It scared me so badly. Nothing like that's ever happened again. But it sure did happen once.
+And I actually fell to my knees. It scared me so badly. Nothing like that's ever happened again.
+
+[02:42:09] Lyn Buchanan:  
+Oh, really?
+
+[02:42:09] Art Bell:  
+But it sure did happen once.
 
 [02:42:11] Lyn Buchanan:  
 I'm surprised that it never happened again. It's a much more common experience than most people realize, and a lot of times it happens simply as a life preservation type thing.

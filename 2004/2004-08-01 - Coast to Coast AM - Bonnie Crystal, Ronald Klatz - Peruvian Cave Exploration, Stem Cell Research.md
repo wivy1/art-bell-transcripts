@@ -1732,7 +1732,7 @@ Well, we've taken our lumps. We've you know there's been there've been people wh
 But I mean, how do they give you a lump? I mean, do they say, "Don't you dare! Don't you dare cure that disease?"
 
 [02:14:39] Ronald Klatz:  
-Well, no, they do things like they fund people of spurious credentials who say that anti-aging is fraud and that anti-aging medicine is has no basis in science and that the doctors who are behind it don't know what they're talking about and that there's no such thing as anti-aging and nothing can be done to slow the aging process.
+Well, no, they do things like they fund people of spurious credentials who say that anti-aging is fraud and that anti-aging medicine is has no basis in science and that the doctors who are behind it don't know what they're talking about and that there's no such thing as anti-aging and nothing can be done to slow the aging process or to reverse human aging.
 
 [02:15:00] Art Bell:  
 Well, that's like the UFO thing. I mean, there's been Doctor Feelgood's elixirs since the beginning of time, right?
@@ -2062,7 +2062,7 @@ Yes.
 But other people have mental illness because they have chemical imbalances in their brain, which is due to poor rate, which is poor neuro regulation, chemical regulation of
 
 [02:29:08] Art Bell:  
-That group?
+Right, that group?
 
 [02:29:09] Ronald Klatz:  
 Yes, stem cells could quite probably help that very much because they find their way to damage tissue and help to regenerate those tissues.

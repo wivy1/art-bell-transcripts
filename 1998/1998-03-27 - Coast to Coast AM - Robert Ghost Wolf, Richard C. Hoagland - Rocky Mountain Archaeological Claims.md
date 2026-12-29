@@ -319,7 +319,13 @@ It gets real thin. I you can just barely
 Tired real quick.
 
 [00:40:35] Art Bell:  
-Yeah, barely get away with it at 14,000. Barely. As a matter of fact, when I used to fly, we were required to take oxygen at about 12,500. So I'm sure you begin to get very lightheaded.
+Yeah, barely get away with it at 14,000. Barely. As a matter of fact, when I used to fly, we were required to take oxygen at about 12,500.
+
+[00:40:47] Robert Ghost Wolf:  
+Mm-hmm.
+
+[00:40:48] Art Bell:  
+So I'm sure you begin to get very lightheaded.
 
 [00:40:51] Robert Ghost Wolf:  
 You can get lightheaded if you don't pace yourself. But I'll tell you one thing: when I was up at the top, I could look straight across at the horizon, and I could see just about the very peaks of the Continental Divide.

@@ -614,13 +614,10 @@ Good question.
 And is there any truth to the stories about Majestic 12? And also, are you going to involve Art's Parts?
 
 [01:19:17] Art Bell:  
-All right.
-
-[01:19:18] Art Bell:  
-All right.
+All right. All right.
 
 [01:19:19] Steven M. Greer:  
-I should say that there are members of our team, close members of our team, who do know Representative Schiff, and and we we have there are about 60 members of Congress who are personal friends of various people in the CSETI network, and we have an extensive network of people, and those we've been doing these backdoor briefings and meetings with quite a few of these. I mean, I have personally met with senators and congressmen from Democratic and Republican aisles in the last year, and I do believe, of course, Representative Schiff is one of the people we'll be inviting to this briefing in Washington. As far as you know, does Majestic 12 exist? Yes, it does. I don't know that it's called that right now. The last known acronym for this entity that I know was PI 40. I don't know what it stands for, but the letters P and I, and then the number forty. But it really doesn't matter what it's called. The fact of matter, we know it exists, and we've developed some pretty good contacts into it. It's not what people think it is, though. I can tell you that most of it is in the private sector. If you really want to know where the balance of power is on this issue in terms of policy making and what have you, it's not even in the government. It's in the private sector.
+Well, I should say that there are members of our team, close members of our team, who do know Representative Schiff, and and we we have there are about 60 members of Congress who are personal friends of various people in the CSETI network, and we have an extensive network of people, and those we've been doing these backdoor briefings and meetings with quite a few of these. I mean, I have personally met with senators and congressmen from Democratic and Republican aisles in the last year, and I do believe, of course, Representative Schiff is one of the people we'll be inviting to this briefing in Washington. As far as you know, does Majestic 12 exist? Yes, it does. I don't know that it's called that right now. The last known acronym for this entity that I know was PI 40. I don't know what it stands for, but the letters P and I, and then the number forty. But it really doesn't matter what it's called. The fact of matter, we know it exists, and we've developed some pretty good contacts into it. It's not what people think it is, though. I can tell you that most of it is in the private sector. If you really want to know where the balance of power is on this issue in terms of policy making and what have you, it's not even in the government. It's in the private sector.
 
 [01:20:33] Art Bell:  
 All right. I know that it's getting very late back east.
@@ -1549,13 +1546,19 @@ I said lips grow back, right?
 Yes, hopefully. Yeah. Yes, sir. I really enjoy your program. I just got the BayGen radio.
 
 [02:10:18] Art Bell:  
-Oh, you got the BayGen? Yeah.
+Oh, you got the BayGen?
 
-[02:10:20] Caller 14:  
-Fantastic.
+[02:10:19] Caller 14:  
+Yeah, fantastic.
 
 [02:10:21] Art Bell:  
-Tell everybody, is it or is it not absolutely amazing?
+Tell everybody, is it-
+
+[02:10:23] Caller 14:  
+It is.
+
+[02:10:23] Art Bell:  
+Or is it not absolutely amazing?
 
 [02:10:25] Caller 14:  
 It is great. I'll tell you, I've got a couple of other shortwave radios in that price range, but they can't hold a candle to this, Art.
@@ -1684,7 +1687,13 @@ Yeah, it is. The other thing is, I faxed you about Ed Dames.
 Yes.
 
 [02:15:02] Caller 16:  
-Appearing the other day at MUFON. Mm-hmm. And I went to that, and he was very evasive in answering questions about ETs and stuff, which I thought was interesting. And he said there was no such branch as MJ-12.
+Appearing the other day at MUFON.
+
+[02:15:05] Art Bell:  
+Mm-hmm.
+
+[02:15:06] Caller 16:  
+And I went to that, and he was very evasive in answering questions about ETs and stuff, which I thought was interesting. And he said there was no such branch as MJ-12.
 
 [02:15:24] Art Bell:  
 Well, Doctor Greer said yes, there is, but it's not called MJ-12. And as he points out, what you know, what's in a name? MJ-12, magic, whatever it is. It is the idea of what it is, not what it's called. Who cares what it's called? If there is a group that possesses this information, in effect, government within a government. I'm not saying there is, as is what Dr. Greer said. Then its name is not particularly important. Its existence certainly is. Speaking of Ed Dames, you should see what I've got here from the Electronic Telegraph. Headline: "Japan milk fears as Australian anthrax spreads." Australia's worst anthrax outbreak for a century spread to sheep yesterday, as authorities tried to reassure milk and beef customers in Asia, that they were not in the middle of a in quotes mad cow type of crisis. The deputy prime minister told Asian trading partners there was no threat to human health, as a large vaccination program was stepped up to cover 32,000 cattle and sheep in Victoria. So far, more than 130 cattle, and at least one sheep have died since the outbreak was reported January 26. Wow. Milk. Remember what Ed Dames had to say about milk. West of the Rockies, you're on the air. Hi.
@@ -2204,13 +2213,17 @@ Cle Elum.
 [02:38:41] Caller 24 (Joe):  
 Cle Elum.
 
-Do you know where Manastash? Yeah, it's pronounced Manastash.
+[02:38:42] Art Bell:  
+Do you know where Manastash-
+
+[02:38:44] Caller 24 (Joe):  
+Yeah, it's pronounced Manastash.
 
 [02:38:46] Art Bell:  
 Figures. Manastash. All right.
 
 [02:38:48] Caller 24 (Joe):  
-Oh, it's not too far. About 5 miles.
+It's about- Oh, it's not too far. About 5 miles.
 
 [02:38:51] Art Bell:  
 About 5 miles?
@@ -3569,10 +3582,16 @@ Mel has not found any water, any water at all. He lowered Life Savers in, and th
 Oh yeah, they were absolutely dry. They weren't dissolved. They were just perfect.
 
 [03:22:01] Art Bell:  
-That's pretty definitive. First-time caller line, you're on the air with Mel.
+That's pretty definitive. First-time caller line, you're on the air with Mel. Hi.
 
-[03:22:04] Caller 38 (Conrad):  
-Hi. Mel. Hi. Hi. This is Conrad in Grass Valley, and I've got some thoughts about this whole well problem.
+[03:22:05] Caller 38 (Conrad):  
+Mel?
+
+[03:22:06] Mel Waters:  
+Hi.
+
+[03:22:07] Caller 38 (Conrad):  
+Hi. This is Conrad in Grass Valley, and I've got some thoughts about this whole well problem.
 
 [03:22:13] Art Bell:  
 Sure.

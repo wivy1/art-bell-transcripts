@@ -35,16 +35,22 @@ You had spoke of the possible beacon on Jupiter.
 Well, now beacon was their word. All right.
 
 [00:25:46] Caller 1 (Dean):  
-I think it opens up a whole yet another again a imagination and also maybe even speculation on what could possibly happen, sir. I've always well,
+I think it opens up a whole yet another again a imagination and also maybe even speculation on what could possibly happen, sir. I've always thought-
 
 [00:25:56] Art Bell:  
-You did see you did see 2001, didn't you?
+Well, you did see, you did see 2001, didn't you?
 
 [00:26:00] Caller 1 (Dean):  
-Yes, sir. Yeah.
+Yes, sir.
 
 [00:26:00] Art Bell:  
-Are you? exactly. So, what if all this time the beacon, the obelisk, the whatever you want to call it, emitting these X-rays, really is just right there on Jupiter? I mean, what a hell of a question for Seth Shostak.
+Yeah.
+
+[00:26:01] Caller 1 (Dean):  
+Dave?
+
+[00:26:02] Art Bell:  
+Exactly. So, what if all this time the beacon, the obelisk, the whatever you want to call it, emitting these X-rays, really is just right there on Jupiter? I mean, what a hell of a question for Seth Shostak.
 
 [00:26:16] Caller 1 (Dean):  
 Well, you know, be ironic because we actually go there and discover what it is, and it turns out to be a television antenna that was somebody. We're just, you know, actually sending our signal to some other planet, you know, far off, and we're just winding up to be an idiot on another network.
@@ -1817,7 +1823,7 @@ Right. What happens to a lot of people?
 Happens to a lot of people actually.
 
 [02:18:54] Caller 9:  
-Well, I'm turning them off and turning them on. Sometimes whole banks of them.
+Well, I'm turning them off and turning them on. Sometimes whole banks of them at a time.
 
 [02:19:00] Edward A. Dames:  
 Yeah, it's actually a fairly common phenomenon.
@@ -1886,7 +1892,7 @@ For both the weekend workshops in the City of Angels and the information about t
 Okay, 1-800-441-8547.
 
 [02:22:44] Edward A. Dames:  
-Or any other information you need about what we do, except for stopping clocks, is at or speeding them up. Remoteviewing. La. A lot of people ask, you know, what are you doing in LA? I'm asked to teach all over the world, but I don't want to travel that much. I pick Los Angeles because some of the most creative minds, some of them are warped, but the most creative minds I have ever run into, you know, on the planet are in LA.
+Or any other information you need about what we do, except for stopping clocks, is at or speeding them up. Remoteviewing.la. A lot of people ask, you know, "What are you doing in LA, Ed?" I'm asked to teach all over the world, but I don't want to travel that much. I pick Los Angeles because some of the most creative minds, some of them are warped, but the most creative minds I have ever run into, you know, on the planet are in LA.
 
 [02:23:10] Art Bell:  
 Yeah, well, that's frequently the case with creative minds. Frequently, they are warped.

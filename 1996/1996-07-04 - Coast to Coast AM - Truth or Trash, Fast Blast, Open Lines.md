@@ -538,12 +538,12 @@ And there were two switches by the door. And I said, "Now, when I lift this blin
 Gotcha.
 
 [00:33:37] Caller 12 (Beth):  
-So I did, and there was a young man, I'd say 22, 23. He had gotten the screen door open with a knife, I thought, in his hand. He was working on the lock on the door,
+So I did, and there was a young man, I'd say 22, 23. He had gotten the screen door open with a knife, I thought, in his hand. He was working on the lock on the door.
 
 [00:33:50] Art Bell:  
-Right?
+Right. Right.
 
-[00:33:50] Caller 12 (Beth):  
+[00:33:52] Caller 12 (Beth):  
 And I screamed at him, "Get out of here now, or I'll kill you!"
 
 [00:33:57] Art Bell:  

@@ -1438,7 +1438,13 @@ So, very little mouth, no particular nose, no, no, nothing that you considered, 
 Was he absolutely convinced at this point that he was looking at a non-human, or did he have some imagine in some way he was looking at a deformed human?
 
 [02:05:43] Roger Leir:  
-No, I asked him that specifically, and after we saw the face and neck, no doubt, he had no doubt in his mind that this was not a human being. Then he went on to again. He described how the fingers worked, and he didn't know whether they were multi-jointed fingers or whether they were composed of some kind of a soft cartilage that could bend. But he said the hand could do anything that we could do with our hand without the use of the thumb. He said there was no navel, there was no umbilicus, no belly button. There was no external genitalia seen. The legs, he said, were quite muscular and short, and there was a normal-looking knee without a visible patella, the kneecap. He didn't really see a kneecap. We got down to the foot. The legs just sort of went into the foot without the normal appearance of a human ankle. He talked about the toes; there being three large, very fleshy toes with no toenails. But he described another appendage which came off the center portion, like if you're looking at your foot, the mid-arch area, the side of the arch, and there was an appendage that he called a vestigial appendage. Now I don't know where he got that idea, but he said it hung down in a relaxed position so that it was 90 degrees to the long axis of the foot.
+No, I asked him that specifically, and after we saw the face and neck-
+
+[02:05:49] Art Bell:  
+No doubt?
+
+[02:05:50] Roger Leir:  
+He had no doubts in his mind that this was not a human being. Then he went on to again. He described how the fingers worked, and he didn't know whether they were multi-jointed fingers or whether they were composed of some kind of a soft cartilage that could bend. But he said the hand could do anything that we could do with our hand without the use of the thumb. He said there was no navel, there was no umbilicus, no belly button. There was no external genitalia seen. The legs, he said, were quite muscular and short, and there was a normal-looking knee without a visible patella, the kneecap. He didn't really see a kneecap. We got down to the foot. The legs just sort of went into the foot without the normal appearance of a human ankle. He talked about the toes; there being three large, very fleshy toes with no toenails. But he described another appendage which came off the center portion, like if you're looking at your foot, the mid-arch area, the side of the arch, and there was an appendage that he called a vestigial appendage. Now I don't know where he got that idea, but he said it hung down in a relaxed position so that it was 90 degrees to the long axis of the foot.
 
 [02:07:26] Art Bell:  
 Huh.

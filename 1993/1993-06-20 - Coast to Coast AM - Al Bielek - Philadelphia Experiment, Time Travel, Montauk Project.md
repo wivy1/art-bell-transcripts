@@ -1081,7 +1081,7 @@ Yes, good morning. Very interesting. I hope your guests can hear me. Three quick
 All right, you better slow down here, and we'd better get some answers.
 
 [01:48:39] Caller 8:  
-Let me get down to the chase here. What kind of models did you use for this? And what is the contemporary electromagnetic buff from making his own model at home?
+Let me get down to the chase here. What kind of models did you use for this? And what is to keep a contemporary electromagnetic buff from making his own model at home?
 
 [01:48:50] Art Bell:  
 All right, all right, stay on the line, please. Al.

@@ -623,16 +623,40 @@ And
 In fact, it's gotten to the point now where you can actually dial up on the internet. I'm not sure what the web address is, but he's done this before from public demonstration, and mainly for you know school kids and that kind of thing. You can actually go on the website and move atoms around. Now, that kind of a process is great science, but it's not really practical. You're not going to make large objects or lots of objects that way. It's just too slow. But as a research instrument, it's a wonderful way to demonstrate the process. What we're looking for now, in a commercial sense, is how to do this on a much larger basis. is to, like for instance, computer chips or integrated devices, or like you were saying earlier, the paint that can be a solar.
 
 [00:53:22] Art Bell:  
-All right. Now I hear that this is already being sold. Yeah, it is. Can you you can verify that?
+All right. Now I hear that this is already being sold.
+
+[00:53:25] Charles Ostman:  
+Yeah, it is.
+
+[00:53:25] Art Bell:  
+Can you-you can verify that?
 
 [00:53:27] Charles Ostman:  
 Absolutely.
 
 [00:53:27] Art Bell:  
-Right now, let's get this straight. Sure. This is a paint that you can paint your house with. Sure. And then you, do you know anything about it? Yeah, of course. And is that for example? Yes, I'm
+Right now, let's get this straight.
 
-[00:53:38] Charles Ostman:  
-Sure I can go into great detail. In fact, I chair twice a year the Nano Electronics Photonics Forum conference. Our next event is going to be in July 14th, and Nanosolar, one of the companies that's doing this, will be one of our presenters.
+[00:53:29] Charles Ostman:  
+Sure.
+
+[00:53:29] Art Bell:  
+This is a paint that you can paint your house with.
+
+[00:53:32] Charles Ostman:  
+Sure.
+
+[00:53:32] Art Bell:  
+And then you-do you know anything about it?
+
+[00:53:35] Charles Ostman:  
+Yeah, of course. In fact-
+
+[00:53:35] Art Bell:  
+Do you know any of the specifics? For example-
+
+[00:53:37] Charles Ostman:  
+Yeah, no, sure. I can go into great detail. In fact, I chair twice a year the Nano Electronics Photonics Forum conference. Our next event is going to be in July 14th, and Nanosolar, one of the companies that's doing this, will be one of our presenters.
 
 [00:53:49] Art Bell:  
 All right, then get specific with me. What can be done?
@@ -2438,16 +2462,13 @@ So, let's try to do the best we can to understand what is, apply it in a good wa
 Oh wait a minute! It's not oil. It was weapons of mass destruction. Well, okay, we all know
 
 [02:39:33] Charles Ostman:  
-It was weapons of mass destruction. Wink, wink, nudge, nudge. Okay, fine. But the point is, what if suddenly, or over a handful of years, we could alleviate much of the problems that are? I mean, if we think we're in trouble now, wait till China really gets online. I know what
+It was weapons of mass destruction. Wink, wink, nudge, nudge. Okay, fine. But the point is, what if suddenly, or over a handful of years, we could alleviate much of the problems that are? I mean, if we think we're in trouble now, wait till China really gets online.
 
-[02:39:47] Art Bell:  
-Happened to those weapons.
+[02:39:46] Art Bell:  
+I know what happened to those weapons!
 
-[02:39:48] Charles Ostman:  
-Selective
-
-[02:39:50] Art Bell:  
-Disassembly.
+[02:39:49] Art Bell:  
+Selective disassembly!
 
 [02:39:51] Charles Ostman:  
 Yeah, well, there we go. But the point being, I'm just trying to hopefully point in the direction here that if we could use nanotechnology to sort of alleviate a lot of the stress that we are now in country because of access to energy and also things like food and water access and climate and a whole variety of things, which I think could have at least the possibility of being affected in a positive way. Then the need for things like aggressive warfare-oriented you know policies would not be so much prevalent. That's just a guess, but it's a one to consider.
@@ -2491,7 +2512,7 @@ And they're available now.
 And they're available now. Nanosolar is one of the companies in existence that I know personally.
 
 [02:42:26] Art Bell:  
-All right, but as far as paint is concerned, sir, I'm pretty sure it's available now. I'm sorry, I don't have the information.
+All right, but as far as paint is concerned, sir, I'm pretty sure it's available now. I'm sorry, I don't have the information to give you, but-
 
 [02:42:32] Charles Ostman:  
 Yeah, I don't have the name of the company.

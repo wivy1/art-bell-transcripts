@@ -502,10 +502,10 @@ Well, a million ninety four thousand. That's not bad anyway, under any circumsta
 Let me start with a little one, a tiny one. I mentioned several of your shows ago that I've done that anything in the developmental stages that are in shallow water, particularly eggs, fish eggs, frog eggs, and things like that, is are mutating and dying. In fact, dying off because of increased ultraviolet levels.
 
 [00:50:00] Art Bell:  
-Bugs, fish, frogs. You're
+Bugs, fish, frogs. You're exactly right.
 
 [00:50:03] Edward A. Dames:  
-Talking about mostly frogs and things that are a lot of sessile things. Insects are much more viable, and we can get to those later. But Particularly fish and amphibians, and I think that it was only last week that a scientific community announced that sea urchin embryos were dying in Antarctica due to increased ozone.
+Mostly frogs and things that are a lot of sessile things. Insects are much more viable, and we can get to those later. But Particularly fish and amphibians, and I think that it was only last week that a scientific community announced that sea urchin embryos were dying in Antarctica due to increased ozone.
 
 [00:50:32] Art Bell:  
 Huh.
@@ -769,10 +769,10 @@ Sure.
 So we have to qualify the search term. Our intent must be: what do we mean by major? And major, we mean loss of life and/or destruction of property, heavy destruction of property. Once we qualify those search terms, we write these search terms down on a folder. We simply write the word down, and that's the same thing you would do if you were searching a database. You would go in from the general to the specific.
 
 [01:25:42] Art Bell:  
-Actually, if you go to the internet and say go to Yahoo or one of the big search engines and enter a word, it will give you a listing of responses in confidence levels. In other words, 98% says this is your response, and then on down in probability from there. So kind of like that. In
+Actually, if you go to the internet and say go to Yahoo or one of the big search engines and enter a word, it will give you a listing of responses in confidence levels. In other words, 98% says this is your response, and then on down in probability from there. So kind of like that.
 
 [01:26:03] Edward A. Dames:  
-A similar fashion, and remember the that started the internet was started by in in the old days when when I was there was a Department of Defense tool. So way that it's set up now very much mirrors its original structure. You search from the general to the specific.
+In a similar fashion, and remember the that started the internet was started by in in the old days when when I was there was a Department of Defense tool. So way that it's set up now very much mirrors its original structure. You search from the general to the specific.
 
 [01:26:21] Art Bell:  
 Right.
@@ -994,10 +994,10 @@ I had a feeling that's where it was, somewhere out there, and I have a feeling t
 I'm heading that direction.
 
 [01:45:00] Art Bell:  
-Mm-hmm. So I. I mean, you've got your cards, as far as I can see, out on the table, and you've been awfully specific tonight. I
+Mm-hmm. So I. I mean, you've got your cards, as far as I can see, out on the table, and you've been awfully specific tonight. I would like-
 
 [01:45:11] Edward A. Dames:  
-Would like. I do. Before the night is over, I really do want to inform people about this food.
+I do. Before the night is over, I really do want to inform people about this food.
 
 [01:45:18] Art Bell:  
 Oh yes. By the way, Ed, I'm a hamburger and steak and potato kind of guy.
@@ -1207,10 +1207,10 @@ That's correct. Witness arts part.
 Yeah, Art's Parts. All right, Ed. What I would like to do is take about an hour, if you're willing, and I think we've covered an awful lot of territory, and allow the audience to begin asking you some questions. Would you be up for that?
 
 [01:59:14] Edward A. Dames:  
-I'd be glad to, as long as before your show is finished, I can have about 10 minutes to to really I specifically tell your listeners exactly which what survival food that I'm talking
+I'd be glad to, as long as before your show is finished, I can have about 10 minutes to to really I specifically tell your listeners exactly which what survival food that I'm talking about.
 
 [01:59:30] Art Bell:  
-About. Would you like it at the beginning of this next hour or at the end of the session? Your choice.
+Would you like it at the beginning of this next hour or at the end of the session? Your choice.
 
 [01:59:40] Edward A. Dames:  
 We can do it at the end.

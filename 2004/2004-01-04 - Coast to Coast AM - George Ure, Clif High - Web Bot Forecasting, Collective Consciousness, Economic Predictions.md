@@ -1223,7 +1223,13 @@ And so it becomes hard to pick out a specific, if you will.
 Okay. But even a general. I mean, how did you first discern-
 
 [01:11:47] Clif High:  
-The scary part was the very first thing I saw when I went on into the data set was that the core of it was the set of words that I had chosen previously to represent basically the moneyed interests of the planet-that is to say, how currency flows, et cetera-because that, of course, is an element of confidence, which is an element of economic indications.
+The scary part was the very first thing I saw when I went on into the data set was that the core of it was the set of words that I had chosen previously to represent basically the moneyed interests of the planet-that is to say, how currency flows, et cetera-
+
+[01:12:07] Art Bell:  
+Mm-hmm.
+
+[01:12:08] Clif High:  
+Because that, of course, is an element of confidence, which is an element of economic indications, et cetera.
 
 [01:12:14] Art Bell:  
 Absolutely, yes.

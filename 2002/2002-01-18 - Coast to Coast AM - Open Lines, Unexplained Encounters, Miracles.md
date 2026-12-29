@@ -2458,7 +2458,7 @@ And is he in California or where?
 Harvard.
 
 [02:35:17] Caller 41 (Kate):  
-Oh, okay. But if I call there, then he could.
+Oh, okay. But if I call there, then he could figure something out.
 
 [02:35:20] Art Bell:  
 Yeah, you can communicate with Professor Mack. You bet.

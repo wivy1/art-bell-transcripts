@@ -731,10 +731,16 @@ Okay.
 And they may well be in that universe. Their consciousnesses.
 
 [01:15:03] Art Bell:  
-So, no matter what, your consciousness survives. It survives physical death.
+So, no matter what, your consciousness survives. It survives physical death. As we -
 
 [01:15:10] M. R. Franks:  
-As we proceed to the paradox of Schrödinger's cat, there's always an edition of the box in which the cat survives.
+That is the necessary conclusion, in my opinion,
+
+[01:15:14] Art Bell:  
+As we perceive it.
+
+[01:15:15] M. R. Franks:  
+To the paradox of Schrödinger's cat, there's always an edition of the box in which the cat survives.
 
 [01:15:24] Art Bell:  
 Do you believe time travel is possible?

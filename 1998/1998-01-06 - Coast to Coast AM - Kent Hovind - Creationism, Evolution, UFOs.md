@@ -905,7 +905,7 @@ So you don't have those photos up there yet?
 I don't have them up there yet, but I do have all of my. I use over 2,000 slides in my seminar as I speak, and I have it all in PowerPoint program. It includes all those pictures and documentation.
 
 [01:11:07] Art Bell:  
-All right, listen, listen. I've got a big website, millions of hits. I will have a link up in about five minutes if you give me the words, what is the address of your website?
+All right, listen, listen. I've got a big website, millions of hits. I will have a link up in about five minutes if you give me the URL. In other words, what is the address of your website?
 
 [01:11:20] Kent Hovind:  
 My web is `drdino.com`. But none of those pictures are on there yet. But we have them all in PowerPoint program, and I use them for my presentation.

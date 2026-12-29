@@ -413,10 +413,10 @@ Okay, Al.
 And basically, two things bother me: the presence of so many foreign soldiers, a whole lot more than are really highlighted on our soil, training for whatever they don't have enough room to train for in their countries, like the little tiny republics of Japan and well, not Japan so much, although they have a huge navy. I mean, it's they like China and Russia.
 
 [00:24:04] Art Bell:  
-We have always had foreign military training with us. I was in the Air Force, and we always had people from the Far East, people from the Middle East, people from South America.
+We have always had foreign military training with us. I was in the Air Force, and we always had people from the Far East, people from the Middle East, people from South America, all over the world.
 
-[00:24:15] Caller 3 (Al):  
-What are all these underground bases? And what happens if they decide? Well, when our soldiers are over there, who knows? Maybe they get anthraxed, and maybe the mass working, maybe they won't. And they say, "Hey, we just happen to all be here training, and we're all United Nations, and we've kind of got United Nations legally kind of through the Bretton Woods Agreement Act has the final say on everything." Anyway, but here's another thing about something that happened to me. I was living with an Israeli Mossad officer for about seven years. I guess I was just an assignment. She had a doctorate in psychology.
+[00:24:13] Caller 3 (Al):  
+What are all these underground- What are all these underground bases? And what happens if they decide? Well, when our soldiers are over there, who knows? Maybe they get anthraxed, and maybe the mass working, maybe they won't. And they say, "Hey, we just happen to all be here training, and we're all United Nations, and we've kind of got United Nations legally kind of through the Bretton Woods Agreement Act has the final say on everything." Anyway, but here's another thing about something that happened to me. I was living with an Israeli Mossad officer for about seven years. I guess I was just an assignment. She had a doctorate in psychology.
 
 [00:24:50] Art Bell:  
 You were an assignment?
@@ -1021,10 +1021,16 @@ Right.
 Because frankly, we've taken enough crap.
 
 [00:50:14] Art Bell:  
-I don't think "pro-war" is the right phrase, anyway.
+I don't think "pro-war" is the right phrase, anyway. I think it's just that-
 
-[00:50:17] Caller 9 (Ashley):  
-I think it's just that it's just something that has to be done. Because I'm frankly tired of sitting here and turning on the news and hearing everybody calling us the great white Satan or whatever it is they call us now.
+[00:50:18] Caller 9 (Ashley):  
+No, I don't either. It's just something that has to be done.
+
+[00:50:21] Art Bell:  
+Mm-hmm.
+
+[00:50:22] Caller 9 (Ashley):  
+Because I'm frankly tired of sitting here and turning on the news and hearing everybody calling us the great white Satan or whatever it is they call us now.
 
 [00:50:30] Art Bell:  
 You mean like my callers for an hour and a half now?
@@ -1414,7 +1420,13 @@ You know, Islam was once a real beautiful culture on this world, and a lot of ou
 I mean, when I say they, I mean the fanatics. I don't mean Islam.
 
 [01:05:35] Caller 11 (Tony):  
-Well, well, okay, they. The fanat- there's fanatics on the Christian side too. There's fanatics everywhere. Sure. You know, I mean, what benefit? All right, I don't want World War III.
+Well, well, okay, they. The fanat- there's fanatics on the Christian side too. There's fanatics everywhere.
+
+[01:05:40] Caller 10 (Brian):  
+Sure.
+
+[01:05:42] Caller 11 (Tony):  
+You know, I mean, what benefit? All right, I don't want World War III.
 
 [01:05:47] Caller 10 (Brian):  
 Neither do I.

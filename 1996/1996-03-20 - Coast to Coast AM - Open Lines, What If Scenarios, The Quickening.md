@@ -697,7 +697,7 @@ Yeah, I got it off.
 Okay. Good.
 
 [01:13:13] Caller 10:  
-Well, I was just wondering, what if every time we kill somebody, that they go to a place of unknowns and come back to the earth and hang out with the people that killed them? Kind of is like a hunting thing, and so by killing people and even in wars and everything, we just make more trouble for ourselves than we know.
+Well, I was just wondering, what if every time we kill somebody, that they go to a place of unknowns and come back to the earth and hang out with the people that killed them? Kind of it's like a haunting thing, and so by killing people and even in wars and everything, we just make more trouble for ourselves than we know.
 
 [01:13:45] Art Bell:  
 Well, all right. Thank you. If every killing engendered a haunting, well, we don't know that it does not. And people have long toyed with the concept of karma. You do something bad, and maybe not today, maybe not tomorrow, but eventually it comes back and bites you in the butt. So it may be that that's not such a wild theory. Who knows? I generally agree with that, and I generally kind of believe in karma. Things come back to you, good things or bad things. They eventually come back to you. Anyway, we're going to pause here, and We'll be right back. What ifs? The quickening list. We're going to build it over the next couple of days. Dear Art, here are a couple of what ifs for you. What if Einstein was wrong about the energy, the theory of general relativity? Instead of things appearing smaller as they travel away from you, they actually do get smaller. What if our perception of size or mass is skewed by distance, so so much so that 90% of the universe appears to be missing?

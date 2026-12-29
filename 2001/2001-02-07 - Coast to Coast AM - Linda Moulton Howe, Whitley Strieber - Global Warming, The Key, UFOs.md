@@ -59,7 +59,7 @@ There are white crystals between the cells that suggest some kind of biological 
 Indeed, sounds like something right out of a horror movie, and I can't remember the name of it, but there was a horror movie in which the creature was a damned vegetable. Now, let me remember what it was.
 
 [00:06:56] Whitley Strieber:  
-But get into this a little bit because there's some profound weirdness here and some strange sense. Quite a few years ago, my uncle, Colonel Edward Strieber, a wonderful guy, Air Force officer all of his life, whole career, distinguished career, most of his work classified. After I wrote Communion, he called me and said, "I want you to come have lunch with me." I flew down from New York to San Antonio to do that because it sounded important. And he told me during the lunch that he had personally been involved with handling the debris from Roswell at Wright Field in 1947. He further told me that his commanding officer, General Art Exon, who had been involved in it longer and knew much more than he did. I was able to talk to General Exon. I introduced him to Stanton Friedman, and he subsequently gave some interviews that appear in various books, in the Randle and Schmitt, first Randle and Schmitt book about the Roswell incident, there is an interview with General Exon. General Exon told me he had worked on this in an official capacity until 1963, and still at that time in 1988 was consulting with the Air Force on an ongoing basis with the committee that was involved. I used his descriptions of what happened and my uncle's as the basis for my book, Majestic, my fiction book, because they offered me no documentation. However, one of the things that was mentioned was there was another officer who my uncle and General Exon both knew well. They would not give me his name, who was at Wright Field, who had examined the biological material. And he had said to them, "It was vegetative matter." That is the precise phrase.
+But get into this a little bit because there's some profound weirdness here and some strange sense. Quite a few years ago, my uncle, Colonel Edward Strieber, a wonderful guy, Air Force officer all of his life, whole career, distinguished career, most of his work classified. After I wrote Communion, he called me and said, "I want you to come have lunch with me." I flew down from New York to San Antonio to do that because it sounded important. And he told me during the lunch that he had personally been involved with handling the debris from Roswell at Wright Field in 1947. He further told me that his commanding officer, General Art Exon, who had been involved in it longer and knew much more than he did. I was able to talk to General Exon. I introduced him to Stanton Friedman, and he subsequently gave some interviews that appear in various books, in the Randle and Schmitt, first Randle and Schmitt book about the Roswell incident, there is an interview with General Exon. General Exon told me he had worked on this in an official capacity until 1963, and still at that time in 1988 was consulting with the Air Force on an ongoing basis with the committee that was involved. I used his descriptions of what happened and my uncle's as the basis for my book, Majestic, my fiction book, because they offered me no documentation. However, one of the things that was mentioned was there was another officer who my uncle and General Exon both knew well. They would not give me his name, who was at Wright Field, who had examined the biological material. And he had said to them, "It was vegetative matter." That is the precise phrase they would use.
 
 [00:09:18] Art Bell:  
 Fascinating. And so we may well have a claw made of to some degree vegetative matter, not a human claw.
@@ -419,7 +419,13 @@ It's just as if I don't know if you've ever been on the under anesthesia in surg
 I have. Yes.
 
 [00:40:19] Whitley Strieber:  
-Okay. When they put you under anesthesia, the world just goes black. That's what it was like. I mean, I remember just blackness and then waking up and feeling quite good, by the way, and at the time I was excited because I had all these notes, and I thought, "How wonderful! I'm going to go home. I'm going to write a new book. I'm going to be out there with a new book in here. It's going to be a stench because this is fabulous. I'm going to call this guy up. I'm going to talk to him more about it. It's going to be great." I was actually on my way to the airport before it hit me. How can I call him? I don't have his phone number. So I called friends in Toronto. I called the publicist who had been with me from the publisher. I had telephoned people from some of the places I had been, and also personal friends there. Nothing. Nobody. That was just the beginning of the mystery of who this man was.
+Okay. When they put you under anesthesia, the world just goes black. That's what it was like. I mean, I remember just blackness and then waking up and feeling quite good, by the way, and at the time I was excited because I had all these notes, and I thought, "How wonderful! I'm going to go home. I'm going to write a new book. I'm going to be out there with a new book in here. It's going to be a stench because this is fabulous. I'm going to call this guy up. I'm going to talk to him more about it. It's going to be great." I was actually on my way to the airport before it hit me. How can I call him? I don't have his phone number. So I called friends in Toronto. I called the publicist who had been with me from the publisher. I had telephoned people from some of the places I had been, and also personal friends there. Nothing.
+
+[00:41:14] Art Bell:  
+Nothing.
+
+[00:41:14] Whitley Strieber:  
+Nobody. But that was just the beginning of the mystery of who this man was.
 
 [00:41:19] Art Bell:  
 And what he said, for that matter.
@@ -806,13 +812,34 @@ What's your technique? Is he using what I would like to take?
 I think I would like to respond, in my own way. First of all, I have no idea exactly what you're talking about with regard to this technique of whatever it may be. None. I mean, I just.
 
 [01:30:32] Art Bell:  
-Well, I do. I know it like it lays. I know what he's saying. Are you another? Yeah, it's just great. What are you saying? Are you dribbling information?
+Well, I do. I know it like it lays. I know what he's saying. Are you another? Yeah, it's just great. What he's saying, are you dribbling information-
 
-[01:30:39] Caller 2:  
-Yeah, in sort of the dramatic soap opera fashion.
+[01:30:40] Caller 2:  
+Yeah.
+
+[01:30:40] Art Bell:  
+In sort of the-
+
+[01:30:41] Whitley Strieber:  
+No!
+
+[01:30:41] Art Bell:  
+Dramatic soap opera fashion-
+
+[01:30:42] Whitley Strieber:  
+Who, me? That I have-
+
+[01:30:44] Art Bell:  
+To sell books?
 
 [01:30:45] Whitley Strieber:  
-That I have some sort of, that I actually have that final answer and that I'm holding back. I'm not holding anything back, believe me, Mister. You get what I got, and if I don't, if I can't offer you closure, if I can only offer you questions, right? It's what I have.
+That I have some sort of, that I actually have that-
+
+[01:30:48] Caller 2:  
+Absolutely.
+
+[01:30:48] Whitley Strieber:  
+Final answer and that I'm holding back. I'm not holding anything back, believe me, Mister. You get what I got, and if I don't, if I can't offer you closure, if I can only offer you questions, right? It's what I have.
 
 [01:31:03] Caller 2:  
 Okay, fair enough. Fair enough, Whitley. That's all I was asking. I was just.

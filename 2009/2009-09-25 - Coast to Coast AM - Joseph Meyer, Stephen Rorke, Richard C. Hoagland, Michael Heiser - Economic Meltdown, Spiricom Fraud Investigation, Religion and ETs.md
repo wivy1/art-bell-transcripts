@@ -1534,7 +1534,13 @@ I mean, it's a non-negotiable.
 As far as God,
 
 [02:15:18] Art Bell (recording):  
-As far as our creation, yes, our creation is concerned, that's not negotiable. So that if we were to go to
+As far as our creation, yes, our creation is concerned,
+
+[02:15:21] Michael Heiser (recording):  
+Right.
+
+[02:15:21] Art Bell (recording):  
+That's not negotiable. So that if we were to go to
 
 [02:15:25] Michael Heiser (recording):  
 The mechanism is negotiable.

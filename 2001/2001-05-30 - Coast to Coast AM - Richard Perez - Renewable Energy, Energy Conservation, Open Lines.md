@@ -377,7 +377,13 @@ West of the Rockies, you're on the air. Good morning. Turn your radio off, pleas
 Hello.
 
 [00:29:11] Art Bell:  
-Hello. Turn off your radio, please. Uh-huh. There you go. Where are you?
+Hello. Turn off your radio, please.
+
+[00:29:13] Caller 5:  
+Uh-huh.
+
+[00:29:14] Art Bell:  
+There you go. Where are you?
 
 [00:29:16] Caller 5:  
 Phoenix.

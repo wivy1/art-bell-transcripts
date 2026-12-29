@@ -284,12 +284,18 @@ You hear about all kinds of things in the media, the popular media. I mean, peop
 You never hear about it. At the best, you'll hear about it on a local level, but very little of it gets national attention. Reason for this is number one, it is not politically correct to report on this kind of stuff, unless of course you take great pains to say, oh, but the animal was just you know being true to its nature and yada yada yada yada, which is true, but it's this type of explanation is always couched in a defensive tone of the animals and saying, well, it's all man's fault and yada yada yada. The second reason is officials tend to want to downplay and gloss over and obfuscate and even in some cases deny that these sort of things happen. For and you know there's lot of reasons, but the two simplest ones are: one, it's difficult to attract tourists with the enticement "Come vacation amongst our scenic vistas and killer wildlife." You know. And secondly, you know, when you've got a financial axe to grind with regard to the animals in your particular state or bailiwick, whatever it is, it's difficult to generate support if the animal you're trying to generate the support for is known to kill and eat its supporters.
 
 [00:25:14] Art Bell:  
-That's true. Let's talk for a second about Bambi. We mentioned Bambi. Oh, Bambi. And he said Bambi'd kill you in a flash of an eye. Now there have been several times where I've seen deer along the street. Now bear in mind, Don, I'm not a hunter. All right. You're talking to a non-hunter here. I have a lot of guns, but I don't hunt with them. Anyway, I pull the car off to the side of the road, and I'll get out of the car and go and start talking. Nice deer, good deer. You know, trying to get him to sort of interact with me in some way. What do you know?
+That's true. Let's talk for a second about Bambi. We mentioned Bambi. Oh, Bambi. And he said Bambi'd kill you in a flash of an eye. Now there have been several times where I've seen deer along the street. Now bear in mind, Don, I'm not a hunter. All right. You're talking to a non-hunter here. I have a lot of guns, but I don't hunt with them. Anyway, I pull the car off to the side of the road, and I'll get out of the car and go and start talking. Nice deer, good deer. You know, trying to get him to sort of interact with me in some way. What do you mean?
 
 [00:25:51] Don Zaidle:  
 You know what you're courting there, Art?
 
 [00:25:53] Art Bell:  
+What?
+
+[00:25:53] Don Zaidle:  
+Don't you?
+
+[00:25:54] Art Bell:  
 What?
 
 [00:25:54] Don Zaidle:  

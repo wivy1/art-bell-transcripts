@@ -1169,7 +1169,7 @@ So, do you think you would do it, or are you going to go out and look for?
 Oh, I, you bet, I would do it. You bet.
 
 [01:00:49] Art Bell:  
-Even at 50 years,
+Even at 58 years?
 
 [01:00:50] James Cox:  
 I believe in my own workmanship, so I would, I'd be the first to do it.
@@ -2900,13 +2900,13 @@ Yes, sir.
 And hey, James, did you say you worked at let's see, TRW?
 
 [02:20:31] James Cox:  
-Yes, yes, in Redondo Beach for 20 years.
+Yes, yes, in Redondo Beach for 12 years.
 
 [02:20:33] Caller 5 (Robert):  
 When was the last time you were there? I know people worked there.
 
 [02:20:36] James Cox:  
-Again.
+Say again?
 
 [02:20:36] Caller 5 (Robert):  
 When was the last time you were there?

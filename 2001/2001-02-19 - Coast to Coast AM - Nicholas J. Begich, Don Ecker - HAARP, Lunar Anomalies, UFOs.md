@@ -2310,10 +2310,10 @@ Almost three quarters of a million dollars now, as a matter of fact. No, I'm kid
 Okay, I mean, is there something I could? Is there a document or something I could purchase that would I could give to my father? He's a big UFO.
 
 [03:23:19] Art Bell:  
-You want abduction insurance? One? I've heard of this.
+You want, you want abduction insurance for him?
 
-[03:23:23] Caller 11:  
-It's not a serious pursuit, but it is a wonderful-
+[03:23:22] Caller 11:  
+I, I've heard of this. It, it's not a serious pursuit, but it, it is a wonderful-
 
 [03:23:27] Art Bell:  
 No, no, no, no. It's real. I'm sorry. I'm not exactly sure who's doing it, but Lloyd's will do anything. So you can always talk to Lloyd's.

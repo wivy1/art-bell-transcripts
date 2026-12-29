@@ -29,10 +29,16 @@ Yeah. In fact, they have been. In fact, now SciComp is after them today. There y
 Yeah, we sent two people out there for several days and interviewed a bunch of eyewitnesses, and we think we've been able to construct a flight path for this very large, low flying black triangle that that came in off the Lake Michigan, just north of Chicago, traveling in a southwesterly direction. It was first picked up about 10 p.m. on the night of the fourth, and then
 
 [00:04:27] Art Bell:  
-Picked up. When you say picked up, you mean by an eyewitness? Picked
+Picked up. When you say picked up, you mean by an eyewitness?
 
 [00:04:30] Colm Kelleher:  
-Up by an eyewitness just north of Chicago, just on the border of Lake Michigan, and it was traveling in a southwesterly direction. Heading southwest, the next eyewitness that has it was just north of Highland, Illinois, which is a couple of hundred miles southwest. But it was picked up northeast of Highland, traveling at exactly the same altitude in the same direction at about 4:00 a.m. So, it was traveling very, very slowly. Now this thing was festooned with bright and even blinding lights, traveling at approximately 1,000 feet. It was then picked up by the first police police officer in Lebanon, again traveling southwest, coming from the northeast. The dispatch is very, very interesting because essentially we have not only do we have four different police officers as eyewitnesses, but we have police officers who are waiting to see something. In other words, they were in observe mode; they didn't walk into something and have a total surprise. So, because of that, we think it's a high quality eyewitness event. So the thing was traveling in a southwesterly direction.
+Picked up by an eyewitness
+
+[00:04:31] Art Bell:  
+All right.
+
+[00:04:31] Colm Kelleher:  
+just north of Chicago, just on the border of Lake Michigan, and it was traveling in a southwesterly direction. Heading southwest, the next eyewitness that has it was just north of Highland, Illinois, which is a couple of hundred miles southwest. But it was picked up northeast of Highland, traveling at exactly the same altitude in the same direction at about 4:00 a.m. So, it was traveling very, very slowly. Now this thing was festooned with bright and even blinding lights, traveling at approximately 1,000 feet. It was then picked up by the first police police officer in Lebanon, again traveling southwest, coming from the northeast. The dispatch is very, very interesting because essentially we have not only do we have four different police officers as eyewitnesses, but we have police officers who are waiting to see something. In other words, they were in observe mode; they didn't walk into something and have a total surprise. So, because of that, we think it's a high quality eyewitness event. So the thing was traveling in a southwesterly direction.
 
 [00:05:52] Art Bell:  
 Let's see what the eyewitnesses obviously agree on the configuration of it and the direction of it. But what did the eyewitnesses say about the size of it?
@@ -328,10 +334,10 @@ Sure.
 But the bigger the database that we have and the more experience that we have from the calls that we get,
 
 [00:36:43] Art Bell:  
-The closer. Better
+The closer we-
 
 [00:36:44] Colm Kelleher:  
-Job we can do, and we think that we're heading in the direction, hopefully, of being able to at least scientifically analyze what we're getting.
+better job we can do, and we think that we're heading in the direction, hopefully, of being able to at least scientifically analyze what we're getting.
 
 [00:36:56] Art Bell:  
 You also interviewed the pilots, I believe, in Texas, didn't you?
@@ -648,10 +654,10 @@ In other words, can they wire a person, wire a person's brain, and then the pers
 Well, it's not like they've ever done a spiritual function transplant. They've never taken like the spiritual function, that site in the brain, out of like a priest and stuck it in an atheist.
 
 [01:07:47] Art Bell:  
-No, I didn't mean anything. Although that's an idea. It is an idea. What I meant was, what I meant was, can they wire the brain so that they can actually identify the specific part of the brain that begins to get active as you consider spiritual things? Okay, what
+No, I didn't mean anything. Although that's an idea. It is an idea. What I meant was, what I meant was, can they wire the brain so that they can actually identify the specific part of the brain that begins to get active as you consider spiritual things?
 
 [01:08:03] Matthew Alper:  
-You confused me was when you said wire the brain. They have what are called spec scans. It's kind of like an MRI for the brain. We've all seen those, you know, those images. They look like sort of a colorful X-ray. X-ray and that's right, right, okay. That's called a spec scan, and what it does is, let's say you went into the spec scan, and they played you music. They would be locating the musical parts of the brain, the parts being neurally activated, and they'd be able to. If they took 10 people from 10 cultures, stuck them in a spec scan, and played them music, the same part of their brain would be lit up.
+Well, okay, what you confused me was when you said wire the brain. They have what are called spec scans. It's kind of like an MRI for the brain. We've all seen those, you know, those images. They look like sort of a colorful X-ray. X-ray and that's right, right, okay. That's called a spec scan, and what it does is, let's say you went into the spec scan, and they played you music. They would be locating the musical parts of the brain, the parts being neurally activated, and they'd be able to. If they took 10 people from 10 cultures, stuck them in a spec scan, and played them music, the same part of their brain would be lit up.
 
 [01:08:37] Art Bell:  
 Now that's really interesting. So it is a specific part of the brain that responds to music.
@@ -1086,10 +1092,10 @@ I'm not sure. I think I might have missed something. His friend was in his arms,
 No, no, no, no, no. His friend was dead when he found him. D E A D, dead, dirt, in your your terms.
 
 [01:27:28] Matthew Alper:  
-Okay. I mean, everybody who's spiritual has some kind of story for you know to support their belief. That's
+Okay. I mean, everybody who's spiritual has some kind of story for you know to support their belief.
 
 [01:27:36] Art Bell:  
-A pretty serious story, though.
+That's a pretty serious story, though. I mean-
 
 [01:27:38] Matthew Alper:  
 Sure. Most people's are. I mean, I've had you know people who were communicated with by the dead. I've heard it, you know, thousands of times. Everyone who's spiritual, who's religious, has perceived reality in some way that they've believed that they've had contact with the dead, and they to them it's as real as the color red. And I'm suggesting because we're wired that way that the brain plays tricks on us. We play tricks on ourselves, and it's not even that. It's just again our wiring. We don't necessarily perceive the world as an exact mirror of what the world represents. We see it as human beings. We see it through the human lens, and part of the human lens is to see the world spiritually, and we can interpret different things. We interpret our realities in a spiritual way, and people tend to be led, therefore, to believe things that ordinarily they wouldn't.

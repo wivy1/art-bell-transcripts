@@ -442,7 +442,7 @@ May be back. I just finally found a what appears to have been a loose connection
 I hope so.
 
 [00:49:00] Art Bell:  
-Can you hear me? Okay.
+Can you hear me okay?
 
 [00:49:02] Caller 8:  
 I can hear you.
@@ -571,7 +571,13 @@ Okay, yeah, the entity story. I had an entity actually impersonate one of my doc
 Really?
 
 [00:54:10] Caller 9:  
-Yeah, I was in the hospital. I had surgery on my leg, and after the surgery, I was in my hospital room, and I had like a huge splint on my leg to like immobilize it. I guess I wouldn't bend it and open up the stitches. Mm-hmm. And so my doctor came in the room, and I was talking to him, and it was real brief. And I said, "Well, doc, you know, what do I have to do with this leg? I mean, can I walk on it? Do I need to walk on crutches? I mean, what's the deal with the splint?" And he said, "Oh no, you could get up and walk on it. It's not a problem." And I said, "Really? Okay, great." Well, he left, and a little while later, I had to go to the bathroom, and the nurse came in, and she was saying, "Well, you know, let's take care of this." And I said, "No, no, no." The doctor was just here. You know, he said it's okay. Get up and go to the bathroom if you have to. So she said, "Well, okay, fine." If the doctor said it, so I got up and I kind of hobbled over, and she kind of helped me, and I went in there and I did my thing, and I came out walking on this splinted leg. Got back in bed, and I don't know, like a half hour, 45 minutes later, the doctor came into the room again, and I said, "I told him what happened." He said, "I wasn't here." You said, "I haven't talked to you at all today."
+Yeah, I was in the hospital. I had surgery on my leg, and after the surgery, I was in my hospital room, and I had like a huge splint on my leg to like immobilize it. I guess I wouldn't bend it and open up the stitches.
+
+[00:54:25] Art Bell:  
+Mm-hmm.
+
+[00:54:25] Caller 9:  
+And so my doctor came in the room, and I was talking to him, and it was real brief. And I said, "Well, doc, you know, what do I have to do with this leg? I mean, can I walk on it? Do I need to walk on crutches? I mean, what's the deal with the splint?" And he said, "Oh no, you could get up and walk on it. It's not a problem." And I said, "Really? Okay, great." Well, he left, and a little while later, I had to go to the bathroom, and the nurse came in, and she was saying, "Well, you know, let's take care of this." And I said, "No, no, no." The doctor was just here. You know, he said it's okay. Get up and go to the bathroom if you have to. So she said, "Well, okay, fine." If the doctor said it, so I got up and I kind of hobbled over, and she kind of helped me, and I went in there and I did my thing, and I came out walking on this splinted leg. Got back in bed, and I don't know, like a half hour, 45 minutes later, the doctor came into the room again, and I said, "I told him what happened." He said, "I wasn't here." You said, "I haven't talked to you at all today."
 
 [00:55:19] Art Bell:  
 Same exact guy, right?
@@ -1693,7 +1699,13 @@ Has a couple days ago, you had a caller that said that he supposedly saw a chemt
 Yep.
 
 [01:36:17] Caller 19:  
-And then, right that night, it snowed all of a sudden, got cold, and all this. That's right. Now, has anyone bothered to analyze chemically the precipitation that's supposedly caused by these chemtrails?
+And then, right that night, it snowed all of a sudden, got cold, and all this.
+
+[01:36:23] Art Bell:  
+That's right.
+
+[01:36:24] Caller 19:  
+Now, has anyone bothered to analyze chemically the precipitation that's supposedly caused by these chemtrails?
 
 [01:36:30] Art Bell:  
 They certainly have.

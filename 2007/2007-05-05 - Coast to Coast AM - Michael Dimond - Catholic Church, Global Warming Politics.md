@@ -1459,7 +1459,13 @@ No, I don't. I don't go to it. What I'm telling you in true charity, because I w
 All right, all right. John in Illinois, you're on with Brother Dimond.
 
 [02:29:30] Caller 24 (John):  
-Hi. Hi. You know, it seems to me that the true aberration of the word of Jesus came about with the Romanization of this church, which was never an intent of Jesus. And after Romanization, it became a European institution that was responsible for every kind of miscreant, sinful behavior that imaginable, from the killing of tens of millions of people to the degradation of women, to the expansion of slavery.
+Hi.
+
+[02:29:31] Art Bell:  
+Hi.
+
+[02:29:31] Caller 24 (John):  
+You know, it seems to me that the true aberration of the word of Jesus came about with the Romanization of this church, which was never an intent of Jesus. And after Romanization, it became a European institution that was responsible for every kind of miscreant, sinful behavior that imaginable, from the killing of tens of millions of people to the degradation of women, to the expansion of slavery.
 
 [02:30:07] Michael Dimond:  
 No, the church condemns slavery. Need to learn what the Catholic Church teaches.

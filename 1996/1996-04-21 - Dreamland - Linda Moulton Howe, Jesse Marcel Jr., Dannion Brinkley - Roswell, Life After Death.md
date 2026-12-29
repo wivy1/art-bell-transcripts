@@ -1157,10 +1157,10 @@ Calls. I've had the calls.
 What is? Do you get them to write me letters and tell them to, you know, tell me letters? Oh, I'm post office box nineteen nineteen Aiken Seventy. Someone wants to write me. You write me good or bad. If you want the book, you give me a little mail order cashier's check, and I'll put you on my mail list. Start putting out my newsletter when I quit this tour, and I'm not afraid of any of that. It's government and religions and institutions who have held us, not us, allowing us to turn the first that we are, that we're powerful spiritual beings, and we're not even without it. But it shakes them; they can't become gods, and can't. When you get all in here in six months of life to extend life 19 days, and if you can beat up death, you don't like I read them. Doctors are getting a 20% increase in the start fees that they can charge. They're also listing the band on if a doctor has a vested interest in a laboratory.
 
 [01:43:20] Art Bell:  
-Yes, I
+Yes, I knew.
 
 [01:43:21] Dannion Brinkley:  
-Knew. Then he can go ahead and just ruin your access to medical freedom. He couldn't pay more money, and they're charging you a hundred.
+Then he can go ahead and just ruin your access to medical freedom. He couldn't pay more money, and they're charging you a hundred.
 
 [01:43:28] Art Bell:  
 East of the Rockies, Dannion Brinkley. Hello, where are you, please? Who there?

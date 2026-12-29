@@ -1547,7 +1547,13 @@ Yeah, I remember that. That was a long time ago, didn't it?
 Yes, yes. Well, I knew exactly who was. I'm here to tell you the guy is you know speaking the gospel there when he contacted you, but this thing was like dead silent and was really weird. Well, I talked to this guy's son because he's kind of close with my nephew, and we got you know we got talking. Says you know it was interesting about this. I don't know what my dad told me, and you know when you know we were talking about it, and he kind of demonstrated for him is that he would set the gun down like near the radio, and it would pick up signals from all over the place, like from the past, from the present, from any type of radio signals, and you could change the channels on the radio.
 
 [00:59:59] Art Bell:  
-This is really weird, Mel. Look, everything that comes out of the area of that hole is weird.
+This is really weird, Mel. You're-
+
+[01:00:00] Mel Waters:  
+Well, look, this, this is what I'm telling-
+
+[01:00:01] Art Bell:  
+Everything that comes out of the area of that hole is weird.
 
 [01:00:04] Mel Waters:  
 Well, this is what I'm telling you here is that he would do that if he would, just like about a foot away from, wave his hand near the gun.

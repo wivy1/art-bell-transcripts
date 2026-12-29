@@ -1928,7 +1928,13 @@ Professor?
 So the heat builds up. A sixth grade physics book will disprove.
 
 [02:26:18] Art Bell:  
-Okay, caller, hold on. Go ahead. Sorry, professor.
+Okay, caller, hold on for a second.
+
+[02:26:19] Caller 15:  
+Go ahead. I'm sorry.
+
+[02:26:20] Art Bell:  
+Professor?
 
 [02:26:21] James McCanney:  
 Okay, the cooling of spacecraft is a whole science unto itself, and obviously we have people in like spacewalking in spacesuits who deal with the same problem.

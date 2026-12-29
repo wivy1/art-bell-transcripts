@@ -2350,15 +2350,21 @@ Yeah.
 Happy evening.
 
 [03:27:14] Art Bell:  
-Yeah. Thank you. Same to you. Of all the people to be having a problem, you know, we expected private sector problems, but good Lord, the Pentagon was the one that you would expect they would have down cold, and it's the first source of a big report of a problem. huh. Well. It may be an interesting evening. Why would they report it? Why would the Pentagon report that? You think? That's the kind of thing you think they would not report. I sure hope it's not a problem in communication with the new setup they've got going to Russia. They're showing scenes now on CNN of Boise, Idaho. Kaboom, kaboom! As the Mountain States, the Mountain Time Zone states, celebrate like crazy. East of the Rockies, you're on the air.
+Yeah. Thank you. Same to you. Of all the people to be having a problem, you know, we expected private sector problems, but good Lord, the Pentagon was the one that you would expect they would have down cold, and it's the first source of a big report of a problem. huh. Well. It may be an interesting evening. Why would they report it? Why would the Pentagon report that? You think? That's the kind of thing you think they would not report. I sure hope it's not a problem in communication with the new setup they've got going to Russia. They're showing scenes now on CNN of Boise, Idaho. Kaboom, kaboom! As the Mountain States, the Mountain Time Zone states, celebrate like crazy. East of the Rockies, you're on the air. Hello.
 
 [03:28:16] Caller 12:  
-Hello. Hello. Hi. Is this Art Bell?
+Hello.
 
-[03:28:16] Art Bell:  
+[03:28:17] Art Bell:  
+Hi.
+
+[03:28:17] Caller 12:  
+Is this Art Bell?
+
+[03:28:18] Art Bell:  
 It is.
 
-[03:28:16] Caller 12:  
+[03:28:19] Caller 12:  
 Good morning. I'm a long-time listener. I've only called once or twice. How are you today?
 
 [03:28:23] Art Bell:  
@@ -3567,22 +3573,28 @@ Thank you.
 Thank you, sir.
 
 [04:15:18] Art Bell:  
-And a happy New Year to you. Well, now Hawaii and our Alaskan friends await. I understand that finally, it is so cold in some parts of Alaska with ice fog that they're not going to be able to fire off the fireworks. Is that true? Remember, on our international line, if you would like to reach us from somewhere else in the world, simply get hold of the AT&T operator, and have her call 800-893-0903. And on the first-time caller line, you're on the air.
+And a happy New Year to you. Well, now Hawaii and our Alaskan friends await. I understand that finally, it is so cold in some parts of Alaska with ice fog that they're not going to be able to fire off the fireworks. Is that true? Remember, on our international line, if you would like to reach us from somewhere else in the world, simply get hold of the AT&T operator, and have her call 800-893-0903. And on the first-time caller line, you're on the air. Hi.
 
-[04:15:56] Caller 26 (Chris):  
-Hi. Hi, Art.
+[04:15:57] Caller 26 (Chris):  
+Hi, Art. How are you doing?
 
-[04:15:59] Art Bell:  
-How are you doing?
+[04:15:58] Art Bell:  
+All right.
 
 [04:15:59] Caller 26 (Chris):  
-All right. Great. This is Chris from Orlando, Florida. WDBO 580.
+Great. This is Chris from Orlando, Florida. WDBO 580.
 
 [04:16:03] Art Bell:  
 Hi, Chris.
 
 [04:16:05] Caller 26 (Chris):  
-Hi. How are you? Okay. Let's see. My prediction is that Ramona will have a spiritual experience this year that will be life changing. In my opinion. That's what I think. And I love your show. And here's a Y2K update from Central Florida.
+Hi. How are you? Okay. Let's see. My prediction is that Ramona will have a spiritual experience this year that will be life changing.
+
+[04:16:13] Art Bell:  
+Really?
+
+[04:16:15] Caller 26 (Chris):  
+In my opinion. That's what I think. And I love your show. And here's a Y2K update from Central Florida.
 
 [04:16:22] Art Bell:  
 All right.
@@ -5016,10 +5028,7 @@ Yeah. Yeah. So. We know their names. Yeah, we know their. We have their names. I
 Right.
 
 [04:48:41] Art Bell:  
-All right.
-
-[04:48:42] Art Bell:  
-See you later.
+All right. See you later.
 
 [04:48:45] Ramona Bell:  
 We're going to be running up on the year 2000 in Anchorage, Fairbanks, Nome and...
@@ -5721,10 +5730,10 @@ It does do that. I hear a little tutoring in the background there.
 Yes, yes. We have a friend of ours in New Year's Eve with us, and she has all your books, and even the newest one. Even the newest one. Matter of fact, that's what she gave me for Christmas this year and last year she gave me the BayGen and gave my wife the light. All right, sponsors provide.
 
 [05:20:25] Art Bell:  
-Well, I thank you for the call and all that obvious support. Thanks so much. Thank you, sir. Take care. All right, that's Anchorage, Alaska. Well, I guess then they did have a bomb threat. Shame. So many cities down here in what they call the Lower 48. They say they call it other things down here too. We went through it without being scathed, basically. Keith tells me the Naval Observatory clock screwed up. Now that would be something. That, apparently a report on a website about the Naval Observatory clock. So there's you know there's going to be a lot that's going to happen over the next few days. East of the Rockies, you're on the air.
+Well, I thank you for the call and all that obvious support. Thanks so much. Thank you, sir. Take care. All right, that's Anchorage, Alaska. Well, I guess then they did have a bomb threat. Shame. So many cities down here in what they call the Lower 48. They say they call it other things down here too. We went through it without being scathed, basically. Keith tells me the Naval Observatory clock screwed up. Now that would be something. That, apparently a report on a website about the Naval Observatory clock. So there's you know there's going to be a lot that's going to happen over the next few days. East of the Rockies, you're on the air. Hi.
 
 [05:21:09] Caller 46 (Tom):  
-Hi. Hello, Art. How are you?
+Hello, Art. How are you?
 
 [05:21:10] Art Bell:  
 Fine.
@@ -6193,8 +6202,20 @@ So we've kind of taken it all the way around. Well, not all the way around, but 
 [05:39:51] Art Bell:  
 Must have been Curtis, but short now, so I'm going to have to give that a bonk. On number 86, Microsoft will be broken up. Well, the fight is on, but it hasn't happened yet that I'm aware of. Bonk. Let's see, number 87. I'm not going to give that any airplay. Number 88, liberals will get guns before Y2K, and the UN takes over. Bonk. Number 89, implant revelations. Oh yes, ding, ding, ding, ding. Lot going on in that area. Number 90, bioterrorism. Bonk, not yet, thank God. Number 91, three days of darkness. Bonk, not yet. Except up in Fairbanks where they've had even more than that. Number 92, New Year's postponed in August. New Year's postponed in August. I don't know what that means, but it's bonk. Number 93, first overunity device demonstrated. I give that an absolute bonk, and I know I will get all kinds of mail on that, but I have yet to see one demonstrated to me. Number 94. Title? He didn't, did he? No. Didn't. Or did he? I really don't know. No, it's a no, a bonk. Right? I heard a no from the other room. Number 96. U.S. Constitution suspended. I get a lot of those. Bonk. A number 97. First contact with Earth. Bonk. At least nothing official. Number 98. Several 7.0 or larger earthquakes. There have been. Ding, ding, ding, ding. Including one close to me. Number 99. Al Gore becomes president. Well, not yet, Bonk. Number 100, Al Gore not elected president. Well, you got to give that a ding. An opportunity for there to be an election. Yeah. Coming to the end of them here. Number 101. Year of the Angels. I'm going to give that a ding. I mean, angels have been really big this year. And then number 102. Oh, would you look at the last one on my list? Weather record breaking. Record breaking weather in 1999. Ding ding ding. Ding ding ding ding. All right, that's it. That completes the list of predictions made in 1998 for 1999. Now, to get on my list, you have only 45 minutes to register your prediction for next year. West of the Rockies, you're on the air.
 
-[05:43:06] Caller 48 (Sandra):  
-Hello. Hello. All right, it's great to talk to you. And oh, hello, Ramona. You know what? What? I just thought it'd be great to call you and tell you that. Well, in a way, I'm kind of bummed that nothing happened here in Portland, Oregon. My name is Sandra.
+[05:43:05] Caller 48 (Sandra):  
+Hello.
+
+[05:43:06] Art Bell:  
+Hello.
+
+[05:43:07] Caller 48 (Sandra):  
+Art, it's great to talk to you. And oh, hello, Ramona. You know what?
+
+[05:43:16] Art Bell:  
+What?
+
+[05:43:17] Caller 48 (Sandra):  
+I just thought it'd be great to call you and tell you that. Well, in a way, I'm kind of bummed that nothing happened here in Portland, Oregon. My name is Sandra.
 
 [05:43:26] Art Bell:  
 You're bummed about it?
@@ -6600,10 +6621,7 @@ And I think I'll take a bit of a break, as we all will, and then we'll see what 
 Actually, we want to hope not, but I know some of that is coming for small business, so it could be a bit of a bumpy ride as we all try to resume business next week. But that's still a long way away.
 
 [05:59:48] Art Bell:  
-All right, here we go. The final segment and the millennium racing toward its final destination on Earth, Samoa. First-time caller line, you're on the air.
-
-[05:59:59] Art Bell:  
-Hi.
+All right, here we go. The final segment and the millennium racing toward its final destination on Earth, Samoa. First-time caller line, you're on the air. Hi.
 
 [06:00:00] Caller 51 (Chris):  
 Hi, the impeccable Art Bell. How are you, sir?

@@ -1963,10 +1963,10 @@ It was. I was asking if you're familiar with Stephen King's book The Stand.
 Oh, of course.
 
 [02:49:28] Caller 24 (Steve):  
-I
+Um.
 
 [02:49:28] Art Bell:  
-Read The Stand several times.
+I read The Stand several times.
 
 [02:49:31] Caller 24 (Steve):  
 Okay.

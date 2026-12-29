@@ -456,7 +456,7 @@ Of course.
 Because the subtitle that you gave - the main title is right, Underworld, but the subtitle is actually The Mysterious Origins of Civilization.
 
 [01:02:32] Art Bell:  
-It changed then.
+It changed then, in the-
 
 [01:02:33] Graham Hancock:  
 It changed. Yeah, that took me back. But yeah, that's the subtitle. And TLC are running the TV series with yet another name, which is Flooded Kingdoms of the Ice Age.

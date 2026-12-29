@@ -785,7 +785,13 @@ Yeah, they're good.
 And the actual hull of Mir II is what they used for the habitation modules, Zvezda, that's in orbit right now. And their half of the International Space Station is going to be Mir II. And the original plans with Mir II, and they haven't changed from those plans, was to upgrade Mir II to a level where you could add the engines and use it as an interplanetary spaceship. That's their plan, and they have said they are going to complete their half of the International Space Station by 2010, and they are making it self-contained. Their half, they could detach it from our half, and it would still function. So, 2014 for them to do a flyby, it's possible. It might not happen, but it is definitely a possibility. And in that grand picture of this great, the larger picture of the grand adventure, that's exciting. Plus, you have Japan is reassessing its space program because it wants to compete with China. You have the Indian India is aggressively in the last year decided it wants to have its own very successful space program, and they have a good space program right now.
 
 [00:51:43] Art Bell:  
-You know, upgrading that seems to get us to do things in space is competitiveness. That got us to the moon. We were competitive then, and now maybe there's a little more competition building, as you just articulated, and maybe that'll get someone somewhere. Otherwise, we don't seem to go unless it's like we're going to beat the other guy.
+You know, Robert,
+
+[00:51:43] Robert Zimmerman:  
+But they're upgrading it.
+
+[00:51:44] Art Bell:  
+The only thing that seems to get us to do things in space is competitiveness. That got us to the moon. We were competitive then, and now maybe there's a little more competition building, as you just articulated, and maybe that'll get someone somewhere. Otherwise, we don't seem to go unless it's like we're going to beat the other guy.
 
 [00:52:06] Robert Zimmerman:  
 It's the only way it works. Cooperation doesn't do anything. It slows things down. And things become bloated and not very effective, as is in the International Space Station. And you actually end up building up friction between people and hostilities and resentments because people are trying to work together and neither is getting anything accomplished. But competition, peaceful competition, such as capitalism, really gets the engines fired, and you could see that with the X Prize last year, and -
@@ -1031,7 +1037,7 @@ That's right.
 And what Burt Rutan and Scaled Composites and the X Prize proved is that Americans there are Americans that have that, and there are Americans that are enthused by it, and it can happen very fast in other places. Now NASA might get its act together. I'm not going to say they won't, but there are questions in my mind. Now we've been talking about the next generation, the shuttle's replacement. We haven't talked about the shuttle itself.
 
 [01:15:15] Art Bell:  
-Let-
+Let's.
 
 [01:15:15] Robert Zimmerman:  
 The shuttle will fly. It's scheduled now and May 15th for a return to flight. And I think it's very, it's really short-sighted to just dismiss this technology. It is available. It is a very useful spacecraft. It even if you retire it around 2010, that doesn't mean you. The worst thing they could do is decide, okay, we're now going to store it at the Air and Space Museum for people to stare at. It's absurd. These space vehicles should be used either as a heavy lift module that goes into orbit and is permanently there for use, or as the engines and the solid rocket boosters and the external tank can be combined to create a completely new module that can go up to the International Space Station or even be used. And we'll talk about Hubble later. Be used as a way to make a mission to Hubble safer.

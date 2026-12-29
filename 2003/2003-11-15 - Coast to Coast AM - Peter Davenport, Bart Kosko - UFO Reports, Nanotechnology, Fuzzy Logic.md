@@ -650,7 +650,13 @@ Something like that. And so it can become different things. The same mass of nan
 It could. That's a tougher proposition, but by controlling how you create these things, you can get different things. We're not at the level where we can take one tube and change the molecular structure to get a different type of tube. In other words, you've either got a metallic tube or you've got a semiconducting tube. That may very well change in precisely the way in which you say that we shoot it with a little bit of electrical energy or a light pulse, and it transforms. And that's getting at the heart of the old dream of nanotechnology and really of the ancient Greeks, and that is to master matter.
 
 [01:32:44] Art Bell:  
-How far might we be from? Let's back away from the space elevator for a moment and just assume that nanotubes begin to produce an extremely strong a material, stronger than steel, stronger than would it be lightweight? Would you make airplanes and jet fighters out of it? That kind of thing.
+How far might we be from? Let's back away from the space elevator for a moment and just assume that nanotubes begin to produce an extremely strong a material, stronger than steel, stronger than would it be lightweight? Would you make airplanes and jet fighters-
+
+[01:33:04] Bart Kosko:  
+Great question.
+
+[01:33:04] Art Bell:  
+out of it? That kind of thing.
 
 [01:33:05] Bart Kosko:  
 Great question. There's many proposed usages. For example, we might have automobile skins that are nanotube-like. In which case, when you have an accident, you're more likely to bounce off the other guy than to have a crushing deformation. On the other hand, you might bounce a lot longer because of the elastic nature of the collision. There are patents and prototypes underway for nanotube-based screens for your computer and for billboard signs, perhaps. They compare. They seem to compare favorably in theory with liquid crystal displays for flat panels, things like that. Yes, they can be light. On the other hand, there was an attempt to use them for bulletproof vests, and they couldn't really. The carbon tubes stand up well to the impact of a bullet. The tubes fractured and created little nano diamonds.

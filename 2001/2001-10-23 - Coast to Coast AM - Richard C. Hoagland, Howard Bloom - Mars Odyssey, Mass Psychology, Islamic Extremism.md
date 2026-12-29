@@ -1127,7 +1127,25 @@ You get 70 virgins.
 Now this is the first time I've had any understanding at all for their attitude.
 
 [01:43:23] Howard Bloom:  
-Well, you know that in these strict fundamentalist Islamic societies, men are segregated from women, and you know what happens to young men at the age of 13 when their hormones kick in? Yes, they become horny as all hell, and it's one of the greatest-it's one of the greatest tortures men ever go through.
+Well, you know that in these strict fundamentalist Islamic societies, men are segregated from women,
+
+[01:43:31] Art Bell:  
+Yeah.
+
+[01:43:31] Howard Bloom:  
+And you know what happens to young men at the age of 13 when their hormones kick in?
+
+[01:43:35] Art Bell:  
+Yes.
+
+[01:43:35] Howard Bloom:  
+They become horny as all hell,
+
+[01:43:37] Art Bell:  
+Yes.
+
+[01:43:37] Howard Bloom:  
+And it's one of the greatest-it's one of the greatest tortures men ever go through.
 
 [01:43:38] Art Bell:  
 Oh yeah.
@@ -1157,16 +1175,22 @@ That's right.
 I'm going to look into this.
 
 [01:44:16] Howard Bloom:  
-It's instant, and it's quite amazing. At any rate, it is. This is a major motivator. What we're talking about is again ineffable things. We're talking about things you can't hold in your fingers, you can't see, but are all around us. And these are the powers of beliefs, the powers of Weltanschauung, the powers of worldviews, the powers of memes, whatever you want to call them. This is a war of memes. It's a war of ideas. It's a
-
-[01:44:44] Art Bell:  
-War of
-
-[01:44:44] Howard Bloom:  
-Well, it's a war of.
+It's instant, and it's quite amazing. At any rate, it is. This is a major motivator. What we're talking about is again ineffable things. We're talking about things you can't hold in your fingers, you can't see, but are all around us. And these are the powers of beliefs, the powers of Weltanschauung, the powers of worldviews, the powers of memes, whatever you want to call them. This is a war of memes. It's a war of ideas. It's a war of-
 
 [01:44:46] Art Bell:  
-I read. Yeah, but I read your bio, Howard. I mean, you, how were you brought up? Look, you were a nerd kid. You were a scientist. You did. You're a brain. You've lived in society's sheltered world of communications and electronics and science all your life. Right now, how would somebody like you be developing an attitude like the one you're describing is going to be necessary to win this war?
+Well-
+
+[01:44:46] Howard Bloom:  
+It's a war of the degree to which we-
+
+[01:44:47] Art Bell:  
+I read- yeah, but I read your bio, Howard.
+
+[01:44:50] Howard Bloom:  
+Yeah.
+
+[01:44:51] Art Bell:  
+I mean, you, how were you brought up? Look, you were a nerd kid. You were a scientist. You did. You're a brain. You've lived in society's sheltered world of communications and electronics and science all your life. Right now, how would somebody like you be developing an attitude like the one you're describing is going to be necessary to win this war?
 
 [01:45:12] Howard Bloom:  
 I'm writing anthems. I am writing pieces like that say things like the following: New York is not just a city of concrete. It is not just a city of glass. It is not just a city with ribs of steel. It is not a city of mourning. It is a city of burning. New York is a spirit, a flicker, a flame. New York is a city whose brilliance is born in the strange. It's a mega nest for those who were too bright, too adventurous, too pregnant with imaginings. It's a giant hive for those who did not fit Wilmington or Waterbury or New York is a place for those who cannot squeeze themselves into the America of the everyday. It's a gathering place for those who cannot just be normal, joke around, party and play. Those who cannot be content with a life of nothing but beer and football games. New York is a city of those who find that something out of kilter with the ordinary, something odd, unnameable, teases and tickles their brains. Those who had no one to understand them come here and find they suddenly have a home.
@@ -1402,10 +1426,10 @@ You know that could damn near do that.
 With lasers.
 
 [02:06:00] Art Bell:  
-Exactly. Mm-hmm.
+Exactly.
 
 [02:06:00] Howard Bloom:  
-It would be very neat, especially. Well, see, we do have. We are trying to line up, and we have lined up the cooperation of those governments that are scared to death of their own fundamentalist populations. The prime minister of Pakistan is sitting on a powder keg.
+Mm-hmm. It would be very neat, especially. Well, see, we do have. We are trying to line up, and we have lined up the cooperation of those governments that are scared to death of their own fundamentalist populations. The prime minister of Pakistan is sitting on a powder keg.
 
 [02:06:20] Art Bell:  
 Oh yeah.
@@ -2127,7 +2151,7 @@ Would you do that? I mean, for your country, for freedom, for the American way? 
 You betcha.
 
 [02:59:15] Art Bell:  
-Just on that desk,
+Just thought I'd ask.
 
 [02:59:16] Caller 5 (Sharon):  
 Because my body is so out of whack that it would just throw them guys into hibernation forever, and we'd never see the caveman again.
@@ -2187,10 +2211,10 @@ What's that?
 Use the women that are there.
 
 [03:02:52] Howard Bloom:  
-Yes, exactly. Use the women that are there and the Afghani women from the outside who are continually conversing with the
+Yes, exactly. Use the women that are there and the Afghani women from the outside who are continually conversing with the women inside.
 
 [03:03:00] Art Bell:  
-Yeah, but they would at least need advisors, and we have those,
+But- But- But they would- Yeah, but they would at least need advisors, and we have those,
 
 [03:03:03] Howard Bloom:  
 Right?

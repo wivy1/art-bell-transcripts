@@ -757,13 +757,19 @@ I hope so too.
 West of the Rockies? No, I think East. You're on with John Anthony West. Hi.
 
 [01:20:42] Caller 6 (Mark):  
-Hello. We're Mark from Collinsville on satellite.
+Hello.
+
+[01:20:43] Art Bell:  
+Where-
+
+[01:20:43] Caller 6 (Mark):  
+Mark from Collinsville on satellite.
 
 [01:20:44] Art Bell:  
-Collinsville, Illinois.
+Collinsville, Illinois. All right.
 
 [01:20:46] Caller 6 (Mark):  
-All right. Yes. Great guest. John, I've had your book for a couple years.
+Yes. Great guest. John, I've had your book for a couple years.
 
 [01:20:50] John Anthony West:  
 Thanks.

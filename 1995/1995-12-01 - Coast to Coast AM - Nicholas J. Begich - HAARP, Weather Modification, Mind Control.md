@@ -364,7 +364,7 @@ God.
 Is 1,000 times antenna gain. So a megawatt in is a gigawatt out. That's a phase one. That's where this first phase is headed. Right now, it's running at about a third of that power, headed for a gigawatt within the next 12 months or so.
 
 [00:42:15] Art Bell:  
-All right. Question: We had all these reports of magnetic anomalies, tons of it went on for the whole night. Could the HAARP project cause such an anomaly?
+All right. Question: We had all these reports of magnetic anomalies, tons and tons of them. It went on for the whole night. Could the HAARP project cause such an anomaly?
 
 [00:42:28] Nicholas J. Begich:  
 You know that I've heard the same speculation, and it's possible. It would take some, you know, you know, at this power level, it would take probably a number of unique circumstances. Things would already have to be at a threshold. But let's talk about that because this is where the root of our concern really lies with HAARP. And if you look back historically, when you're talking magnetic anomalies,

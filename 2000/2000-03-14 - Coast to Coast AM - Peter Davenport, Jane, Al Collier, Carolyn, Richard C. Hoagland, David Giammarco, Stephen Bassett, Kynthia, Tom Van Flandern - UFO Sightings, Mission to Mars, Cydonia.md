@@ -1229,10 +1229,10 @@ So I think they just slipped that name in there, and I think that the trailer th
 You know, one of the interesting synchronicities of all this. Has anybody been following the news today, Art, Kynthia, Tom? What's been the biggest story all day, including a major presentation at the White House, no less?
 
 [01:34:13] Art Bell:  
-I don't know. I-
+I don't know.
 
 [01:34:13] Richard C. Hoagland:  
-Can see I was sitting here, but my
+I can see I was sitting here, but my-
 
 [01:34:15] Art Bell:  
 I mean, it depends on when you watch the news. They were talking about how you know the political candidates are mopping up and getting delegates. So,

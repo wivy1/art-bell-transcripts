@@ -991,10 +991,10 @@ Actually we don't even have 15 or 20 seconds. I'm sorry, I've got to go, but tha
 Don't forget, you can also go to the website `coasttocoastam.com`, and there you can send what's called a fast blast, and I receive it on the computer. Magic, all the way to the other side of the world, just like that. And I've received many, many fast blasts. So if you have a question, go ahead and fire away, and I'll see if I can get to it before the end of the program. All right, we're going to take a break, and back with unscreened open lines from the capital city of the Philippines, Manila. I'm Art Bell, and this is Coast to Coast AM, and I guarantee you, we own the night. There's no question about that. By the way, coming next week back to New York and the grand WOR that just has a signal that will not quit. So hopefully I'll be with you next week to sort of celebrate that fact. I'm Art Bell, and we'll be going right.
 
 [02:17:33] Art Bell:  
-Well, let's just go straight back to the line, shall we? I think this would be the international line. Let me give it a try. You're on the air.
+Well, let's just go straight back to the line, shall we? I think this would be the international line. Let me give it a try. You're on the air. Hi.
 
 [02:17:42] Caller 13 (Philip):  
-Hi. Hi, Art. My name is Philip. I'm calling from Montreal. We spoke 3 years ago. As a matter of fact, you approved my appearance on your show to reveal I'm an independent quantum gravity researcher, and you gave a go-ahead for me to appear on your show. However, I had to postpone due to a cancer in the family. But if you'll allow me, I'd like to perhaps clarify a few things your guest was trying to say.
+Hi, Art. My name is Philip. I'm calling from Montreal. We spoke 3 years ago. As a matter of fact, you approved my appearance on your show to reveal I'm an independent quantum gravity researcher, and you gave a go-ahead for me to appear on your show. However, I had to postpone due to a cancer in the family. But if you'll allow me, I'd like to perhaps clarify a few things your guest was trying to say.
 
 [02:18:09] Art Bell:  
 Well, go ahead and try.

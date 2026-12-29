@@ -738,7 +738,13 @@ Okay. Well, let me be him for a second. All right.
 Okay.
 
 [00:45:17] Art Bell:  
-I'll be him. Well, you say it's how many million years? Five. About 5 million. 5 million years. Okay. Well, you say that, but you know how the hell do you really know? I mean, what what is it? You're carbon dating. We don't trust carbon dating. Carbon dating is really wrong. That's how I'd come back at you.
+I'll be him. Well, you say it's how many million years? Five?
+
+[00:45:22] Hank Wesselman:  
+Oh, it's about five million years old.
+
+[00:45:23] Art Bell:  
+Five million years. Okay. Well, you say that, but you know how the hell do you really know? I mean, what what is it? You're carbon dating. We don't trust carbon dating. Carbon dating is really wrong. That's how I'd come back at you.
 
 [00:45:35] Hank Wesselman:  
 Really. Well, this I actually explained to him the fine points of potassium-argon dating, and this is a very interesting way of dating fossil rocks where you have these fossils, which are interred between volcanic layers of sediment, ashes that have been belched out of a volcano sometime in the remote past.

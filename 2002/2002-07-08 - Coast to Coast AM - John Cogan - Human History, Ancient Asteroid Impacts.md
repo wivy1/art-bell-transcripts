@@ -932,7 +932,7 @@ I agree with you, 100%. I actually don't know where we're headed, but boy, I'll 
 Okay, so you agree with the direction, just not the destination. I don't know what it is either.
 
 [01:31:38] John Cogan:  
-Right, I don't know. You know, Art, think back just a little bit to the people of the world when the Sahara dried up and they had to move out of there, and they didn't know where to go. Some went to Europe and started the art caves. That's how we know they got there. Some went to South America and reed boats and stuff. They probably thought the world was ending, and their
+Right, I don't know. You know, Art, think back just a little bit to the people of the world when the Sahara dried up and they had to move out of there, and they didn't know where to go. Some went to Europe and started the art caves. That's how we know they got there. Some went to South America on reed boats and stuff. They probably thought the world was ending, and their
 
 [01:32:03] Art Bell:  
 Their world was.

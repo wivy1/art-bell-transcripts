@@ -1578,10 +1578,10 @@ Well, in that case, you'll have a chance to be a guest here many more times.
 I look forward to it.
 
 [01:45:06] Art Bell:  
-West, west of the Rockies, with almost no time, you're on the air with Peter Davenport. Hi.
+West, west of the Rockies, with almost no time, you're on the air with Peter Davenport. Hi. Hello.
 
 [01:45:11] Caller 23:  
-Hello. Hello, Art.
+Hello, Art.
 
 [01:45:13] Art Bell:  
 Yes.

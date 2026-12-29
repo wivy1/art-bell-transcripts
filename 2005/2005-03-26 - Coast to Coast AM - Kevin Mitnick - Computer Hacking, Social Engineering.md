@@ -497,7 +497,13 @@ What do you think would happen to you in China if you did something like that?
 You'd probably get the death penalty in China for anything these days.
 
 [00:53:44] Art Bell:  
-Absolutely, yeah. For anything, straight into your head. Stole the source code, that'd be it. You'd be dead.
+Absolutely.
+
+[00:53:45] Kevin Mitnick:  
+Yeah, for anything.
+
+[00:53:45] Art Bell:  
+They would put a bullet straight into your head. Stole the source code, that'd be it. You'd be dead.
 
 [00:53:51] Kevin Mitnick:  
 Yeah. Yeah. So that's what I did. So so what I did is I stole the copy of the source code for different operating systems and cell phones for the purpose of identifying vulnerabilities, and then that's what led me into a lot of hot water. And then because of, I had a case in 1988 where a federal prosecutor had told a judge that that I could start a nuclear war by simply whistling into the telephone. I think the guy was watching too many reruns of WarGames.
@@ -692,7 +698,7 @@ Yeah, that's AdAware.
 Yeah, AdAware or something like that. The bot stuff, whatever. You know, different removal programs. But man, there's a ton of it in there. So it's usually just what for advertising to figure out what you're interested in. Is it that, you know?
 
 [01:01:38] Kevin Mitnick:  
-Yeah, where you're going on the internet, basically, you know, looking at your cookies, or basically, you know, you've heard of double, DoubleClick, which is a which they a lot of these e-commerce sites are affiliates, so basically through cookies they can kind of keep track to what sites that you visit on the internet and report that data back so they could target you for marketing. You know, and you know, it's just like if you go to Amazon and you start clicking on like computer books, and Amazon remembers by storing a cookie of what your interests were, so when you go back on to their site and do some shopping, it's going
+Yeah, where you're going on the internet, basically, you know, looking at your cookies, or basically, you know, you've heard of double, DoubleClick, which is a which they a lot of these e-commerce sites are affiliates, so basically through cookies they can kind of keep track to what sites that you visit on the internet and report that data back so they could target you for marketing. You know, and you know, it's just like if you go to Amazon and you start clicking on like computer books, and Amazon remembers by storing a cookie of what your interests were, so when you go back on to their site and do some shopping, it's going to-
 
 [01:02:18] Art Bell:  
 Ah. No kidding! It puts up ads that are relevant to you.
@@ -1037,13 +1043,13 @@ Well, I think the definitions are different. This social engineering is where th
 A rose by any other name, it's still a grift. All right. So anyway, I get the picture. I get how it's done, and that's pretty awful.
 
 [01:23:57] Kevin Mitnick:  
-I mean, you know, a quick other story is imagine you're at a Premiere Radio Networks in Sherman Oaks, and that's a quite a building
+I mean, you know, a quick other story is imagine you're at a Premiere Radio Networks in Sherman Oaks, and that's a quite a building.
 
 [01:24:05] Art Bell:  
-If you
+Yeah, oh yeah.
 
 [01:24:06] Kevin Mitnick:  
-Ever been there. And imagine that you're on the elevator.
+If you ever been there. And imagine that you're on the elevator.
 
 [01:24:09] Art Bell:  
 I have never been there.
@@ -1361,13 +1367,13 @@ You wouldn't, yeah, you wouldn't believe it. In fact, in in in the in our new bo
 Right?
 
 [01:40:24] Kevin Mitnick:  
-And it's about these two kids, one in Canada and one in Florida, very young hacker, you know, hacker kids that are interested in hacking, and they spent a lot of time on IRC, which is Internet Relay Chat,
+And it's about these two kids, one in Canada and one in Florida, very young hacker, you know, hacker kids that are interested in hacking, and they spent a lot of time on IRC, which is Internet Relay Chat.
 
 [01:40:38] Art Bell:  
-Kind of
+Right.
 
 [01:40:38] Kevin Mitnick:  
-Like a chat room.
+Kind of like a chat room.
 
 [01:40:39] Art Bell:  
 Sure.
@@ -1562,10 +1568,10 @@ A dime.
 Yeah, please deposit a dime. Right.
 
 [01:56:01] Art Bell:  
-That must have been a pretty old phone. Yeah, that was an old phone. Like I
+That must have been a pretty old phone. Yeah, that was an old phone.
 
 [01:56:05] Kevin Mitnick:  
-Said, this yeah, this was 15 years ago.
+Yeah, like I said, this- yeah, this was back, you know, 15 years ago.
 
 [01:56:09] Art Bell:  
 Deposit a dime.

@@ -429,7 +429,19 @@ I'm not gonna. We're not gonna have time for you to answer this completely right
 I think there are ascended masters who walk among us. I think this striving for immortality or reversing the aging process. I think at this point, I think I know who you're, who to whom you're referring. I don't think it's happened yet. Time will tell, but I don't think we're going to see these people being able to demonstrate what they hope to.
 
 [00:35:21] Art Bell:  
-A lot of them are not interested in demonstrating anything at all. Figure that they'll end up being guinea pigs if they. So I've been approached anonymously. I was just curious.
+A lot of them are not interested in demonstrating anything at all.
+
+[00:35:25] Brad Steiger:  
+Mm-hmm.
+
+[00:35:26] Art Bell:  
+Figure that they'll end up being guinea pigs if they-
+
+[00:35:29] Brad Steiger:  
+Mm-hmm.
+
+[00:35:30] Art Bell:  
+So I've been approached anonymously. I was just curious.
 
 [00:35:33] Brad Steiger:  
 Well, I think. Okay, maybe. I would say that I think there may be such timeless beings walking among us.

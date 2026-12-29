@@ -135,10 +135,10 @@ Yeah.
 I heard someone say that the man that owns the house now is conducting tours through it, and I guess pretty wild stuff happens, you know, while you're in there. So. I don't know if there's any truth to that, but maybe we'll find out there on the 7th, huh?
 
 [00:28:14] Art Bell:  
-Well, I don't know about that. I think there was some reference to the current owners, but the show, the real Amityville Horror, you know, the movie is out again. It's a big deal. I had the good fortune to interview George Lutz, the guy right in the middle of the real McCoy, the real Amityville horror, and so we are going to re-air that show next Saturday. That's something you want to make note of. East of the Rockies, you're on the air.
+Well, I don't know about that. I think there was some reference to the current owners, but the show, the real Amityville Horror, you know, the movie is out again. It's a big deal. I had the good fortune to interview George Lutz, the guy right in the middle of the real McCoy, the real Amityville horror, and so we are going to re-air that show next Saturday. That's something you want to make note of. East of the Rockies, you're on the air. Hi.
 
 [00:28:40] Caller 3 (Joe):  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:28:40] Art Bell:  
 Yes, hello.
@@ -219,7 +219,7 @@ Well, we didn't ask about that part, so that's the answer to your question. But 
 Oh my gosh, Art Bell. It's so good to talk to you. I've been a listener for the last 11 years, and I'm finally getting to talk to the man.
 
 [00:32:20] Art Bell:  
-Well, here we are.
+Well, here you are.
 
 [00:32:21] Caller 5:  
 So I just wanted to-I caught a little of the show last night, and it's kind of funny because I started to get interested in ham radio, and I set foot into a ham radio store yesterday. And -

@@ -2792,10 +2792,7 @@ Oh, just Jim smiling up at me from the hole.
 [03:02:11] Art Bell:  
 All right, nobody else smiling up. All right. “Art, boo! Happy Halloween from Kinko’s, Portland. The Graveyard Crew.” And I’ve got a lot of similar greetings, and I've got stacks now of ghost stories that I'm never going to have time to tell you all about. From Linda in New Orleans: “Art, thanks for a great show. Maybe next year you could call the show ‘Things That Go Prrump in the Night.’”
 
-Wild card line, you're on the air.
-
-[03:02:45] Art Bell:  
-Hello.
+Wild card line, you're on the air. Hello.
 
 [03:02:46] Caller 43 (Lucky):  
 Art?

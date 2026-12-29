@@ -236,7 +236,13 @@ I would. I always love to talk to the fans because they keep us honest.
 A lot of them are just absolutely heartbroken. Now, one more question: If you're selling 20 shares in Great Britain, what's the possibility of, in effect, turning around and producing it in Great Britain, having talks over there?
 
 [00:20:08] Bryce Zabel:  
-Oh boy, you know, I think that that is highly unlikely because I think people want it to be American television that was certainly the premise, and then the other thing is they just don't have the money. In other words, and this is certainly something that speaks to the, I guess, the cultural power of America. But people around the world will watch American programming, but basically Americans don't want to watch somebody else's program.
+Oh boy, you know, I think that that is highly unlikely because I think people want it to be American television product. That was certainly the premise, and then the other thing is they just don't have the money.
+
+[00:20:19] Art Bell:  
+Mm-hmm.
+
+[00:20:20] Bryce Zabel:  
+In other words, and this is certainly something that speaks to the, I guess, the cultural power of America. But people around the world will watch American programming, but basically Americans don't want to watch somebody else's program.
 
 [00:20:33] Art Bell:  
 You know, it's very interesting. You know, it is, I think, one of our largest, if not the largest, export our entertainment industry. All right, Bryce, hold on. We'll be back to you after the bottom of the hour. Okay, very good.
@@ -515,13 +521,22 @@ You know what I would have loved had it been on the air long enough that the tim
 And you would have. You would have been the prophet of doom in the desert.
 
 [00:34:44] Art Bell:  
-Ah, the prophet of doom. Well, that'd be just right on west of the Rockies. You're on the air with Bryce Zabel.
+Ah, the prophet of doom. Well, that'd be just right on.
 
-[00:34:49] Art Bell:  
-Hi.
+[00:34:47] Bryce Zabel:  
+Yeah.
+
+[00:34:47] Art Bell:  
+West of the Rockies, you're on the air with Bryce Zabel. Hi.
 
 [00:34:50] Caller 4 (Ed):  
-Hi. Yeah, this is Ed in Altadena, California. Yeah, about the Star Trek. Of course, everybody got together. Was sort of a that was the '60s, and people you know got together and protested. That's right. MIT and Caltech got together, and all kinds of people got together and wrote the network. But also, if you, I'm sure you're going to get back on someplace. But you know, Art had a fellow who supposedly flew into Fifty One. I think that would make a good show. And by the way, where did you get the name Dark Skies?
+Hi. Yeah, this is Ed in Altadena, California. Yeah, about the Star Trek. Of course, everybody got together. Was sort of a that was the '60s, and people you know got together and protested, and
+
+[00:35:01] Art Bell:  
+That's right.
+
+[00:35:02] Caller 4 (Ed):  
+MIT and Caltech got together, and all kinds of people got together and wrote the network. But also, if you, I'm sure you're going to get back on someplace. But you know, Art had a fellow who supposedly flew into Fifty One. I think that would make a good show. And by the way, where did you get the name Dark Skies?
 
 [00:35:21] Bryce Zabel:  
 Dark Skies actually came out of the mouth of my partner Brent Friedman one day. Who we it just we both kind of like two-word titles, and Dark Skies just seemed to say what we were saying. That when you looked up, they were there was reason to be fearful. Ah, the Dark Skies.

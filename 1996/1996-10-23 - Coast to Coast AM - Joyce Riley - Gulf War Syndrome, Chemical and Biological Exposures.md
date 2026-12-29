@@ -437,7 +437,13 @@ They did, yes, sir. They did. It did not work, and he died about three weeks lat
 Oh my God!
 
 [00:48:43] Joyce Riley:  
-They literally put that in a letter. This is the tragedy: is these men have been brought back here and told the following. You have PTSD, post-traumatic stress disorder. You must have had a cocaine problem, which many of these troops absolutely were staunch about the fact they don't even drink and don't even smoke. That because they were bleeding, and here again we have hemorrhagic disorders. The
+They literally-
+
+[00:48:45] Art Bell:  
+Really?
+
+[00:48:45] Joyce Riley:  
+put that in a letter. This is the tragedy: is these men have been brought back here and told the following. You have PTSD, post-traumatic stress disorder. You must have had a cocaine problem, which many of these troops absolutely were staunch about the fact they don't even drink and don't even smoke. That because they were bleeding, and here again we have hemorrhagic disorders. The
 
 [00:49:09] Art Bell:  
 Military, the military is tested for drugs.
@@ -533,7 +539,7 @@ First of all, there is an antibiotic that has been proven effective. It is calle
 All right, Joyce. Let Let me stop you because I need to understand something here. Doxycycline, an antibiotic, I could understand that could be used to treat symptoms of some sort of chemical agent, but it would not be used to treat a virus, would it?
 
 [00:55:01] Joyce Riley:  
-Well, it treats the biological agent. In effect, it is it will treat the Mycoplasma incognita. Now, the Mycoplasma incognita we find to be the biggest offender. Is it the cure-all? No. Is it a treatment for everything? Absolutely no. But it appears that about 65% of all Gulf War veterans are positive for Mycoplasma incognita, which, by the way, the test can only be done outside the DoD facilities, they are not allowing that test to be done. So we are finding Gulf War veterans that are positive for Mycoplasma incognitus that could have been treated by doxycycline. I just learned tonight in talking with a sergeant from Phoenix that they are now allowing Gulf War veterans to be treated with doxycycline if they demand it. And I've been getting out a lot of information. We've been passing out from the American Gulf War Veterans Association the information on the treatment of the disease to where Gulf War veterans all over the country are demanding this antibiotic be given.
+Well, it treats the biological agent. In effect, it is it will treat the Mycoplasma incognita. Now, the Mycoplasma incognita we find to be the biggest offender. Is it the cure-all? No. Is it a treatment for everything? Absolutely no. But it appears that about 65% of all Gulf War veterans are positive for Mycoplasma incognitus, which, by the way, the test can only be done outside the DoD facilities, they are not allowing that test to be done. So we are finding Gulf War veterans that are positive for Mycoplasma incognitus that could have been treated by doxycycline. I just learned tonight in talking with a sergeant from Phoenix that they are now allowing Gulf War veterans to be treated with doxycycline if they demand it. And I've been getting out a lot of information. We've been passing out from the American Gulf War Veterans Association the information on the treatment of the disease to where Gulf War veterans all over the country are demanding this antibiotic be given.
 
 [00:56:01] Art Bell:  
 How late is too late?
@@ -869,7 +875,7 @@ I'm afraid the unfortunate answer is yes. For whatever reason, we are finding a 
 No, no, not not not yet.
 
 [01:20:15] Joyce Riley:  
-That's one thing we're finding among the females. At least about 50% of them. But yes, the swollen painful joints. Yes, that definitely is a symptom of the stasis.
+That's one thing we're finding among the females. At least about 50% of them. But yes, the swollen painful joints. Yes, that definitely is a symptom of the spouses.
 
 [01:20:25] Art Bell:  
 All right, Joyce. I hate to bring this up, but I keep seeing these parallels to AIDS to the HIV virus because it's now thought that people can carry the HIV virus, infecting others, and yet not come down with AIDS themselves.

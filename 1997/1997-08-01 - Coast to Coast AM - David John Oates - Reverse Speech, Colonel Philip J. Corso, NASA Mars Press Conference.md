@@ -119,10 +119,10 @@ That was the first one in speech I ever found. I'd spent quite some time on musi
 Sure.
 
 [00:13:24] David John Oates:  
-The history of music, and I was down the local record store and saw this record, you know, famous radio broadcast, and there were some songs in it, and that's where I began. And then, ah, straight after the Neil Armstrong example, I found the one on the live commentary of JFK. It says in reverse, he shot bad. Except, you know, shot bad. Hold to try and look up. And then the next significant aha moment from that is a little bit embarrassing. I had some friends over, a married couple, over in my apartment back then. And this was back in Australia, you know, back in the mid-'80s. And we were just chatting and recording. And I ran the tape back, and the very first thing I heard was reversal on the right, which expressed intense sexual interest towards me. And she went bright red with embarrassment. The this
+The history of music, and I was down the local record store and saw this record, you know, famous radio broadcast, and there were some songs in it, and that's where I began. And then, ah, straight after the Neil Armstrong example, I found the one on the live commentary of JFK. It says in reverse, he shot bad. Except, you know, shot bad. Hold to try and look up. And then the next significant aha moment from that is a little bit embarrassing. I had some friends over, a married couple, over in my apartment back then. And this was back in Australia, you know, back in the mid-'80s. And we were just chatting and recording. And I ran the tape back, and the very first thing I heard was reversal on the right, which expressed intense sexual interest towards me. And she went bright red with embarrassment. The husband-
 
 [00:14:18] Art Bell:  
-Was the this was the wife of a guest in your home.
+Ah, this was the- this was the wife of a guest in your home?
 
 [00:14:22] David John Oates:  
 This was the wife of a guest in my home.
@@ -314,10 +314,10 @@ Agreement.
 The yeah, the agreement about this historic balanced budget that they had finally passed. So let's. I have three fairly good reversals on this. All right. Then let us begin.
 
 [00:27:54] Bill Clinton (recording):  
-The budget agreement that we announced today would not be possible had it not been for the tough vote taken in 1993. Okay,
+The budget agreement that we announced today would not be possible had it not been for the tough vote taken in 1993.
 
 [00:28:03] David John Oates:  
-We're going to run this reversal. I'm going to start off by telling some people. I mean, I don't mind not telling, you know, and seeing if people can hear it by themselves. But let's just lead into it slowly. All right. This first reversal says we had to sign it.
+Okay, we're going to run this reversal. I'm going to start off by telling some people. I mean, I don't mind not telling, you know, and seeing if people can hear it by themselves. But let's just lead into it slowly. All right. This first reversal says we had to sign it.
 
 [00:28:18] Bill Clinton (recording):  
 We had to sign it.
@@ -1714,13 +1714,19 @@ Hi, I'm a little bit shaken here.
 So am I, because I had no idea you have been nominated for a Nobel Prize.
 
 [02:01:55] David John Oates:  
-Well, there's a lot of stuff around reverse speech that I don't like talking about. I mean, I really don't. Reverse speech really does have a lot more acceptance than what I even let on on the program. I've got many, many professional people who back me in my work. Well, this
+Well, there's a lot of stuff around reverse speech that I don't like talking about. I mean, I really don't. Reverse speech really does have a lot more acceptance than what I even let on on the program. I've got many, many professional people who back me in my work.
 
-[02:02:14] Art Bell:  
-Was very this was very impressive.
+[02:02:13] Art Bell:  
+Well, this was very- this was very impressive.
 
 [02:02:15] David John Oates:  
-Yeah, I've submitted a lot of my articles and notes to many organisations. So you got to realise that I've been doing this for 14 years, you know, and you know I'm not playing around with this. It's not a toy. I understand. It's not something you know. I thought, oh, gee, was let's go and do this and play a few tapes backwards and make some money, or which is something I'm accused of all the time. I know. And you know, I mean, I did this for you know at least 12 or 13 years before I even went public with it. It was like I had to be sure that this was real, and I really adopted a very, very logical approach to it. Validated all my work, verified it. I've done blind tests. I've cross checked. I've got all my 14 years of notes. I've got every single tape I've ever recorded. They're cross-checked. I've got endorsements like you wouldn't believe. It's just I've got a massive pile of information. I can anyone who wants to take the time I can validate this. I can validate it empirically. I can validate it scientifically. I can then validate it metaphorically. This is real. It works. It will change our society. I'm still a little bit embarrassed by Dennis coming on the program. My heart's pounding.
+Yeah, I've submitted a lot of my articles and notes to many organisations. So you got to realise that I've been doing this for 14 years, you know, and you know I'm not playing around with this. It's not a toy.
+
+[02:02:27] Art Bell:  
+I understand.
+
+[02:02:28] David John Oates:  
+It's not something, you know, I thought, oh, gee whiz, let's go and do this and play a few tapes backwards and make some money, or which is something I'm accused of all the time. I know. And you know, I mean, I did this for you know at least 12 or 13 years before I even went public with it. It was like I had to be sure that this was real, and I really adopted a very, very logical approach to it. Validated all my work, verified it. I've done blind tests. I've cross checked. I've got all my 14 years of notes. I've got every single tape I've ever recorded. They're cross-checked. I've got endorsements like you wouldn't believe. It's just I've got a massive pile of information. I can anyone who wants to take the time I can validate this. I can validate it empirically. I can validate it scientifically. I can then validate it metaphorically. This is real. It works. It will change our society. I'm still a little bit embarrassed by Dennis coming on the program. My heart's pounding.
 
 [02:03:30] Art Bell:  
 Well, I'm glad we were able to do it, David. Let us try by the top of the hour. Let's race through whatever's left of Colonel Corso, and then turn our attention to our friends at NASA.
@@ -2131,10 +2137,16 @@ This one is just really speaks for itself. It says, "Now we thank you, made this
 Very clear. Very clear.
 
 [02:25:21] David John Oates:  
-Just thanking someone for doing that for him. We got. We're almost down to the last one here now. All right. This There's three more to play. Here we go on this one. This
+Just thanking someone for doing that for him. We got. We're almost down to the last one here now.
+
+[02:25:28] Art Bell:  
+All right.
+
+[02:25:29] David John Oates:  
+This is- actually, there's three more to play. Here we go on this one.
 
 [02:25:35] Dan Goldin (recording):  
-Is exciting. We are now really in the electronic age, and I'm so proud that we could get this information to everyone who wants to see it.
+This is exciting. We are now really in the electronic age, and I'm so proud that we could get this information to everyone who wants to see it.
 
 [02:25:43] David John Oates:  
 Reverse says this is snow. We know, and I think he's talking about a snow job. It's something's not quite right. This is no no. This is no no. Hearing that one okay?

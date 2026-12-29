@@ -91,13 +91,19 @@ Yeah, I'll be kind of interested because basically you've got two things from th
 I agree.
 
 [00:26:31] Caller 1:  
-You know, I
+You know-
 
-[00:26:32] Art Bell:  
-Agree, and I'm willing to submit this photograph for testing. Believe me.
+[00:26:31] Art Bell:  
+I, I agree, and I'm willing to submit this photograph for testing. Believe me.
 
 [00:26:35] Caller 1:  
-Yeah. So I would be kind of interested to see.
+Yeah.
+
+[00:26:35] Art Bell:  
+So-
+
+[00:26:36] Caller 1:  
+I would be kind of interested to see.
 
 [00:26:38] Art Bell:  
 So would I. Although, let me tell you, sir, the parts are not as difficult to prove as you might imagine. We've come a long way. Okay. So thank you very much for the call. I appreciate it, and listen through the night. I'm sure you're going to hear more. Okay. All right. Thank you very much. Take care. You know what I think I'm going to do. How can I do that? Let me think. I'm tempted. This guy's way back in New York, so it's almost 3 o'clock in the morning. But you know, I'm tempted on the on this tinsel he just sent me. I'm tempted to call the guy. So John, back there in New York, get ready if you're listening. I think I'm going to call you. God, I want to know what this stuff is. If it killed chickens, then it's potentially dangerous, and I'm not sure that I want to have it around. So let me see. Let me get some work done here, and maybe I'll pick up the phone and try to call him. Probably wake him up, and he'll be angry.

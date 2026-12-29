@@ -2397,7 +2397,13 @@ Now I don't know whether they have WebTV over there, but that's really cheap.
 Right.
 
 [02:56:35] Art Bell:  
-Short of that, a computer. I mean, you can buy computers that'll do this now for around $300 or $400. Mm-hmm. And, you know, they're not top of the line, but they will accomplish the task. And you can sit over there for whatever charge it is and sit and listen to the show, worldwide, including Germany.
+Short of that, a computer. I mean, you can buy computers that'll do this now for around three or four hundred bucks.
+
+[02:56:40] Caller 18 (Dean):  
+Mm-hmm.
+
+[02:56:41] Art Bell:  
+And, you know, they're, they're not top of the line, but they will accomplish the task. And you can sit over there for whatever charge it is and sit and listen to the show, worldwide, including Germany.
 
 [02:56:55] Caller 18 (Dean):  
 You're not on shortwave or anything.

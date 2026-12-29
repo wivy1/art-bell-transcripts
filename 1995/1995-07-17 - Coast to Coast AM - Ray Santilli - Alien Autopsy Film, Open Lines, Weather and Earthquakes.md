@@ -2583,7 +2583,7 @@ Yes, he is.
 And maybe you can tell me this without giving away his identity, Ray. What was his motivation in getting the film out now? I mean, is it because he's older and he wants the story out, or what?
 
 [02:24:56] Ray Santilli:  
-No, I don't think he really cares too much about the story. I mean, we found him by accident in 1993, and we originally met him and discussed a completely different subject with him because this guy spends his life as a freelance cameraman after he left the military. And we purchased some other footage from him, which was strictly on a cash basis.
+No, I don't think he really cares too much about the story. I mean, we found him by accident in 1993, and we originally met him and discussed a completely different subject with him because this guy had spent his life as a freelance cameraman after he'd left the military. And we purchased some other footage from him, which was strictly on a cash basis.
 
 [02:25:20] Art Bell:  
 I heard you were originally after some Elvis Presley early footage or something, and then stumbled into this. Is that what you're saying?
@@ -2624,7 +2624,19 @@ Well, let me tell you this, Ray, and maybe it hit you the same way. I guess you 
 I've never seen a UFO or a ghost in my life.
 
 [02:28:23] Art Bell:  
-So when I first saw the stills, Ray, I was shocked, and I was-I guess-I was very impressed because, frankly, it is my idea. You know, you hear of the little Greys, and you hear the light people, and the big beings, and the Nordics, and all the rest of it. And this is sort of almost human, but to me, obviously not human. And I thought it was all the more impressive because of that.
+So when I first saw the stills, Ray, I was shocked, and I was-I guess-I was very impressed because, frankly, it is my idea.
+
+[02:28:37] Ray Santilli:  
+Mm.
+
+[02:28:38] Art Bell:  
+You know, you hear of the little Greys, and you hear
+
+[02:28:40] Ray Santilli:  
+Yeah.
+
+[02:28:40] Art Bell:  
+the light people, and the big beings, and the Nordics, and all the rest of it. And this is sort of almost human, but to me, obviously not human. And I thought it was all the more impressive because of that.
 
 [02:28:51] Ray Santilli:  
 Yeah, maybe. I mean, you know, it's an interesting thing because you know you look at these creatures, and they are obviously very, very muscly. I mean, they've got very well-developed muscle tone. And you know, if these creatures are out there abducting people or whatever, you can-you'd understand why people wouldn't be able to move once they're in the grip of one of these people. I mean, you know, it's a very, it's just a very curious looking creature. Yeah, I don't know. I mean, there are many descriptions about what these creatures should look like, and I just don't know where this sits amongst them all because I'm not an expert on the subject. It's just a, it just is a very strange piece of film.

@@ -923,10 +923,10 @@ No, I didn't.
 Machines use the internet almost as much as human beings, and very shortly, they will be the largest user of the internet. And that was something I just found out the other day; it was rather surprising.
 
 [01:01:54] Art Bell:  
-Let's think about that one. Machines will be numerically - are we talking - How are we measuring this? The amount of data moved, or the amount -
+Let's think about that one. Machines will be numerically - are we talking - How are we measuring this? The amount of data moved, or-
 
 [01:02:04] Charles Shults III:  
-Of connections and the amount of data being moved by machinery as opposed to human beings?
+The amount of connections and the amount of data being moved by machinery as opposed to human beings.
 
 [01:02:08] Art Bell:  
 Yikes!

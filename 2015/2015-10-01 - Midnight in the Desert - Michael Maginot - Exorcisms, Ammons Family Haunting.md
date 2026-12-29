@@ -866,7 +866,13 @@ No, it was kind of surprising. You know, now she could you know, so we thought, 
 Right.
 
 [01:45:59] Michael Maginot:  
-And we gave, and my one of my assistants gave her what's known as a Benedictine rosary, which is Benedictine medals like a rosary, and so it's a big, huge rosary here. And so she took that, and she got in her car and drove away. And he said, you know, so we were kind of walking across the parking lot, thinking, "Well, that was easy." And then all of a sudden, we see something shiny on the ground on the parking lot asphalt, and it was a couple pieces of the rosary, that Benedictine rosary. And then we saw another piece of it, and another piece. So it was like two spreads. So it was like five, six different pieces, and so we picked them all up, made sure we had the whole thing.
+And we gave, and my one of my assistants gave her what's known as a Benedictine rosary, which is Benedictine medals like a rosary, and so it's a big, huge rosary here. And so she took that, and she got in her car and drove away. And he said, you know, so we were kind of walking across the parking lot, thinking, "Well, that was easy." And then all of a sudden, we see something shiny on the ground on the parking lot asphalt, and it was a couple pieces of the rosary, that Benedictine rosary. And then we saw another piece of it, and another piece. So it was like two spreads.
+
+[01:46:38] Art Bell:  
+Oh, wow.
+
+[01:46:40] Michael Maginot:  
+So it was like five, six different pieces, and so we picked them all up, made sure we had the whole thing.
 
 [01:46:46] Art Bell:  
 Yes.

@@ -1277,10 +1277,16 @@ Well, that was most recently before I moved to New Mexico. What had happened was
 I see, and you maintain that none of this is true.
 
 [01:31:06] Bob Lazar:  
-No, of course not. All right, but it's just amazing the stories that get started.
+No, of course not.
+
+[01:31:09] Art Bell:  
+All right.
+
+[01:31:10] Bob Lazar:  
+But it's just amazing the stories that get started out of nowhere.
 
 [01:31:12] Art Bell:  
-Well, of course you are Bob Lazar. There is a certain aura around you, and when you connect that with buying a missile silo, people's imaginations naturally go berserk.
+Well, I'll tell you, of course you are Bob Lazar. There is a certain aura around you, and when you connect that with buying a missile silo, people's imaginations naturally go berserk.
 
 [01:31:24] Bob Lazar:  
 Well, berserk is a good word.
@@ -2036,10 +2042,16 @@ Right, that's I know that's crazy, and maybe it makes me a hypocrite for saying 
 Martin in San Rafael says, and I think this is accurate, and why I love interviewing you. It says Lazar continues to be the most credible witness of all. Straightforward, direct, not self-serving. No books, tapes, no website, nothing to sell. He just describes what he saw. Reluctantly, at that, he makes a believer of this skeptic. So, in that way, you really do sell your story. I mean, you're so damn low profile about all of this, like you don't want to.
 
 [02:16:43] Bob Lazar:  
-Well, it's not a business. I'm just relaying, you know, what happened to me at the time, and that's it. You know, that's the end of the story, and you know, where it's gone and why. The you know how all the stuff came about is beyond my scope of knowledge, and I don't profess to know anything that I, you know, haven't been exposed to. But you know, I will stand on what I have seen and I
+Well, it's not a business. I'm just relaying, you know, what happened to me at the time, and that's it. You know, that's the end of the story, and you know, where it's gone and why. The you know how all the stuff came about is beyond my scope of knowledge, and I don't profess to know anything that I, you know, haven't been exposed to. But you know, I will stand on-
 
 [02:17:11] Art Bell:  
-Got that. But I mean, as incredulous as it sounds, why not believe other incredulous things? I mean, if there are saucers here, if there were bodies recovered, if we actually have aliens, then certainly some of the stories about aliens could easily be true.
+On what you know.
+
+[02:17:11] Bob Lazar:  
+-what I have seen and, and know.
+
+[02:17:13] Art Bell:  
+I got that. But I mean, as incredulous as it sounds, why not believe other incredulous things? I mean, if there are saucers here, if there were bodies recovered, if we actually have aliens, then certainly some of the stories about aliens could easily be true.
 
 [02:17:33] Bob Lazar:  
 Well, and maybe so, but you don't know. Art, I'm spoiled.

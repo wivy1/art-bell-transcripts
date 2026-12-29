@@ -731,7 +731,7 @@ No, they didn't. Okay.
 No, they have no evidence that I was doing anything. You know, they had no concrete evidence.
 
 [00:53:20] Art Bell:  
-All right, but after FBI doings, they hated your guts even more.
+All right, but after FBI donuts, they hated your guts even more.
 
 [00:53:24] Kevin Mitnick:  
 I think so.
@@ -914,10 +914,16 @@ And then I was, you know, pretty much on this long road of dealing with the fede
 And that is so you spent how long in jail second time?
 
 [01:05:17] Kevin Mitnick:  
-Five years,
+Five years.
 
 [01:05:18] Art Bell:  
-About five years. Five years. God, was it in general population this time, or again were you?
+Five years!
+
+[01:05:18] Kevin Mitnick:  
+About 68 months, five years and eight months.
+
+[01:05:20] Art Bell:  
+My God. Was it in general population this time, or again were you?
 
 [01:05:24] Kevin Mitnick:  
 Again, I was in solitary initially until we agreed to certain requests of the government. One of them was to go through a CIA debriefing because the government had thought again that I somehow hacked into CIA systems and when I agreed to do the debriefing, basically on my own activities, they basically never did it. What I learned is the CIA used to have computers supplied by Digital Equipment Corporation, and since I had thoroughly compromised DEC's internal network and had access to everything, they were afraid that I was going to put some code into the operating system to gain access to intelligence computer systems. So I never did that. Never was planning on it. But that was the fear. So basically, I ended up, you know, in custody. You know, I was hacking. I was breaking the law. I thought it was a little bit overboard. Some of the, you know, like holding me in solitary confinement for, you know, potentially launching nuclear weapons. But you know, but I'm so happy that I'm able to put all this stuff behind me. I mean, you know, this was like, you know, I look at this as that all this is behind me, and I get to kind of do the same thing.

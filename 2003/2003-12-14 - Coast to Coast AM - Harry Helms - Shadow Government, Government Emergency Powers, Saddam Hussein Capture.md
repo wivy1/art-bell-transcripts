@@ -209,10 +209,22 @@ Probably not. What do you think is most likely in reality? Some kind of internat
 No, actually, I see probably France and a couple of them other guys trying to ride in and probably try and scoop them up and probably try and put them away somewhere. He's gonna where they're gonna just like separate them from everywhere and put them in some little soft little cushy place where they can wrap them up in mothballs. Yeah, if they ever want to bring them back out, they can't.
 
 [00:14:10] Art Bell:  
-All right, thank you. Well, that might be France, all right. But do you know how far down the list France is, in terms of who's going to get possession of Saddam, I would say dead last. Actually, a wild card line. You're on the air.
+All right, thank you. Well, that might be France, all right. But do you know how far down the list France is, in terms of who's going to get possession of Saddam, I would say dead last. Actually, a wild card line. You're on the air. Hi.
 
 [00:14:24] Caller 6:  
-Hi. Hi, Art. As far as where to try Saddam, I just think that tribunal is probably the best way to go. Why? Well, because if you know, I agree that Iraqi people probably should, but I think it's just going to be too far down the road before they're in control enough. It'll still look like we're manipulating them. I'm afraid.
+Hi, Art. As far as where to try Saddam, I just think that tribunal is probably the best
+
+[00:14:33] Art Bell:  
+Why?
+
+[00:14:33] Caller 6:  
+Way to go.
+
+[00:14:34] Art Bell:  
+Why?
+
+[00:14:34] Caller 6:  
+Well, because if you know, I agree that Iraqi people probably should, but I think it's just going to be too far down the road before they're in control enough. It'll still look like we're manipulating them. I'm afraid.
 
 [00:14:48] Art Bell:  
 But couldn't we keep him sequestered until the right moment arrives, until Iraq stabilizes enough that he could be tried there?

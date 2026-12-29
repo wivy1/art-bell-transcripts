@@ -1359,7 +1359,7 @@ All right.
 The same type of sound that comes into these ultrasonic cleaners, you know, the things that clean jewelry and so forth.
 
 [02:30:37] George Noory:  
-Yeah, you can just see them waving a little bit.
+Okay. Yeah, you can just see them waving a little bit.
 
 [02:30:40] Eugene Mallove:  
 Right, but you have to do it properly. So we've made a reactor based on his system. We are working with them, but we've developed it to the point now where we're nearing the ability to put it into a reliable system that we can sell as a demonstration. So, something the size of your fist, as an example, I'll give you a result that we had a few weeks ago, and we hope that we'll be able to keep results like that coming. We had about 19 watts of electrical power going into this reactor.
@@ -2733,7 +2733,13 @@ Okay. Thanks for your call. Let's go to our final caller, if we can, Doctor. Eas
 [03:52:31] Caller 33 (Ruth):  
 I've been fascinated with this subject ever since I came across a statement in a book that says, since the time of Tesla, governments have not allowed the knowledge of zero point to come forth because at this time Tesla wanted to give free, unlimited energy to the world, which he knew would come forth from zero point technology. But they said at that time J.P. Morgan, who owned the copper mines, did not want free electricity to come forth, and so they decided to pass it to the copper wires. And so I think just recently they showed that these machines, once running, could give off more electricity than it would take to run them.
 
-They showed that batteries that never needed charging, and the scientists showed that how an ordinary gasoline motor could be converted to run on ordinary water with more power than gas. And they put together a little video, and they said that the
+They showed that batteries that never needed charging, and the scientists showed that how an ordinary gasoline motor could be converted to run on ordinary water with more power than gas. And they put together a little video.
+
+[03:53:37] Eugene Mallove:  
+Yeah.
+
+[03:53:37] Caller 33 (Ruth):  
+And they said that the
 
 [03:53:40] Eugene Mallove:  
 The search for Free Energy: The Race to Zero Point.

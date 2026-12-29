@@ -740,10 +740,10 @@ I appreciate the report, but I'm not astonished. That's an incredible report, bu
 Jane and I got together when I was diagnosed with cancer 10 years ago. They were getting ready to do chemotherapy, and my friendly HMO rolled me out on a gurney cart, delivered me to this healer that I knew slightly, and asked her if she would help me get ready for chemotherapy.
 
 [01:13:39] Art Bell:  
-And
+Uh-huh.
 
 [01:13:39] Russell Targ:  
-Jane said, "Well, from what I see, I don't even think he's sick." So we had this wonderful moment of truth between the spiritual healer looking at the oncologist and the radiologist, who had just told me to get my affairs in order, called my two doctor children to help their old man get ready to die, and this healer says he may not be sick. And of course, it's now 10 years later, and I'm fatter and sassier than ever, and seem to be doing okay.
+And Jane said, "Well, from what I see, I don't even think he's sick." So you had this wonderful moment of truth between the spiritual healer looking at the oncologist and the radiologist, who had just told me to get my affairs in order, called my two doctor children to help their old man get ready to die, and this healer says he may not be sick. And of course, it's now 10 years later, and I'm fatter and sassier than ever, and seem to be doing okay.
 
 [01:14:12] Art Bell:  
 He may not be sick. That's an interesting statement. He may not be sick.
@@ -815,7 +815,13 @@ Well, I don't know that the government has mounted a effort to use remote viewer
 I would bet they have.
 
 [01:20:07] Russell Targ:  
-Remote viewers can't read the street address, generally. So you can only describe a remote viewer can tell you what it looks like where the person is. If the person's in a cave, he can say, "I see exactly where he is. He's inside a cave. It's pretty dark where he is. There are lots of rocks, and it's bright on the outside." And that may be a perfectly accurate description, but it's not very helpful.
+Remote viewers can't read the street address, generally. So you can only describe a remote viewer can tell you what it looks like where the person is.
+
+[01:20:17] Art Bell:  
+Uh-huh.
+
+[01:20:18] Russell Targ:  
+If the person's in a cave, he can say, "I see exactly where he is. He's inside a cave. It's pretty dark where he is. There are lots of rocks, and it's bright on the outside." And that may be a perfectly accurate description, but it's not very helpful.
 
 [01:20:36] Art Bell:  
 So that would answer why those who've been contacted might not have been able to find him.

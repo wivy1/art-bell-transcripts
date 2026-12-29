@@ -1592,7 +1592,7 @@ Is it a non-profit organization? I assume you mean chartered under the IRS code.
 Exactly.
 
 [02:16:07] Andrew Gause:  
-I don't believe you can buy gold with that, but I couldn't pretend to give you tax advice. I would urge you to consult an accountant. That 501c, I think, is what that falls under, and I don't believe you can buy gold, but I could be wrong on that count.
+I don't believe you can buy gold with that, but I couldn't pretend to give you tax advice. I would urge you to consult an accountant. That 503c, I think, is what that falls under, and I don't believe you can buy gold, but I could be wrong on that count.
 
 [02:16:21] Caller 4 (Steve):  
 Okay. All right.

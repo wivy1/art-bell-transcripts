@@ -2200,10 +2200,10 @@ You can, you know, go to a shelter if you have to leave because
 I, I could swear I'm listening to you. I could almost hear the wind.
 
 [02:15:23] Caller 17 (Roy):  
-Oh, yes. Oh, yes. And I'm indoors. I'm
+Oh, yes. Oh, yes. And I'm indoors. I'm in-
 
 [02:15:26] Art Bell:  
-In. And you're indoors.
+And you're indoors.
 
 [02:15:27] Caller 17 (Roy):  
 I'm indoors. That's right. The winds are blowing from the north at this present time, north, northeast, and there it's [unclear: a present breeze] compared to the heat we've been feeling. And you know, a lot of times we say when it was, everybody was saying it's so hot, something's going to happen.

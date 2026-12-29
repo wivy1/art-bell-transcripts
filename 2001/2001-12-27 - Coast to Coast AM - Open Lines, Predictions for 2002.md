@@ -502,7 +502,7 @@ Thanks, Art.
 Take care. Don't run for office. So China, but that's a pretty good prediction, actually. When you think about it, China probably is going to make some moves to begin consolidating a number of territories, not just the Spratlys, and boy, we've had a lot of trouble over that, but never know. Could be the year for Taiwan. Maybe they'd be satisfied with that, and even at that, we'd probably get involved with that. We said we would, right? Wild card line. You are on the air. Good morning.
 
 [00:49:25] Caller 8:  
-Yeah, he just took my prediction almost. I'm going to go ahead.
+Yeah, he just took my prediction almost. I'm going to go a step-
 
 [00:49:29] Art Bell:  
 That man took your prediction?

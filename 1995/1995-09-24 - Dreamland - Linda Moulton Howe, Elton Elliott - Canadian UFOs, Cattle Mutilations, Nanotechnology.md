@@ -719,7 +719,7 @@ No, and let's get to that in just one second. I do want to welcome again because
 You don't have to put up with it. What am I talking about? Hard, foul water. That's right. Hard water gets into everything, fouls it up. You know what I mean? The white, scaly stuff. The
 
 [00:54:32] Caller 6:  
-Statement. Our society, the way we see it, is so dysfunctional as it is. We're overwhelmed with information. Now comes nanoscience. I mean, we challenge in creation, and I have a feeling we're going to lose six time now, Elliott. I'm going to throw you something. You may reject it or catch it. For over 40 years now, upstartees and various key people have taken space rides with we call UFOs. It has been reported from many sources, that's global wide, that the hull of the spacecraft totally become transparent, totally invisible. Now, remember the smart bricks with the sunset. Yes, looks like ET is already working with nanoscience.
+Statement. Our society, the way we see it, is so dysfunctional as it is. We're overwhelmed with information. Now comes nanoscience. I mean, we challenge in creation, and I have a feeling we're going to lose six time now, Elliott. I'm going to throw you something. You may reject it or catch it. For over 40 years now, abductees and various key people have taken space rides with we call UFOs. It has been reported from many sources, that's global wide, that the hull of the spacecraft totally become transparent, totally invisible. Now, remember the smart bricks with the sunset. Yes, looks like ET is already working with nanoscience.
 
 [00:55:13] Art Bell:  
 All right. Well, there you are. Yes, it's a good point he makes.

@@ -155,7 +155,7 @@ A type of crinkly thing that would regain its shape.
 And and he said he told me in that interview that he never personally crinkled them up. His father told him that. He never did it himself, but he said that he did handle the material. He saw for himself those fuchsia-colored symbols in these little three-eighths of an inch wide, little beams that were so light and have been compared in other research to balsa wood, looking like sort of a silvery, coppery color, but being compared to balsa wood. Again, all of that is quite different from this aluminum, aluminum, aluminum.
 
 [00:15:21] Linda Moulton Howe:  
-Okay, for round two, one of the packages that I received was from Mr. Edward Stork of Denver, Pennsylvania, who has studied on his own a lot about metallurgy, and he called me to say that a piece of 99% pure aluminum, exactly 6 millimeters by 6 millimeters by 1 millimeter, would have to weigh 97 milligrams, not the 160 milligrams that the university scientists found for each of the five little squares.
+Okay, for round two, one of the faxes that I received was from Mr. Edward Stork of Denver, Pennsylvania, who has studied on his own a lot about metallurgy, and he called me to say that a piece of 99% pure aluminum, exactly 6 millimeters by 6 millimeters by 1 millimeter, would have to weigh 97 milligrams, not the 160 milligrams that the university scientists found for each of the five little squares.
 
 [00:15:55] Art Bell:  
 No, they did photography. They did the electron scanning microscope and all the rest on the little piece on the outside of it, and found nothing. As you said, aluminum, aluminum, aluminum. Right. And so that should weigh a 97. And instead,

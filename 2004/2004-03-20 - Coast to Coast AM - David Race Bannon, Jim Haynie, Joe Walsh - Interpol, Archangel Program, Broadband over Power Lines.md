@@ -980,10 +980,10 @@ Oh sure, and we had cover jobs, complete cover identities, known as legends. How
 Of course,
 
 [01:51:22] David Race Bannon:  
-And particularly even my daughter would notice. I disappear for three weeks and come back with bandages and new scars, and a
+And particularly even my daughter would notice. I disappear for three weeks and come back with bandages and new scars, and-
 
 [01:51:32] Art Bell:  
-Big tip-off.
+A big tip-off.
 
 [01:51:33] David Race Bannon:  
 Yeah, a big tip-off. And as much as I hate to say it, there's just scars all over my body from the many occasions where, as effective as I tried to be, those we were tracking were also effective. I've spent much more time in the hospital than I care to admit.

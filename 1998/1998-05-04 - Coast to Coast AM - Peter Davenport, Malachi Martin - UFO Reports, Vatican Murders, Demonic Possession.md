@@ -125,7 +125,7 @@ That's right.
 Just started shooting.
 
 [00:11:24] Malachi Martin:  
-That's right. I wish I knew the details of that case, but again, the police are stingy mum, as they say. They're saying nothing about the details, and there's a great protectiveness web woven around those young, you know,
+That's right. I wish I knew the details of that case, but again, the police are singing mum, as they say. They're saying nothing about the details, and there's a great protectiveness web woven around those young, you know,
 
 [00:11:42] Art Bell:  
 Of course, yes, juveniles, yes,
@@ -1019,7 +1019,7 @@ And I'm sure they're cloning people.
 I'm sure. Are you aware that there are stories now suggesting that blood has been recovered from the Shroud of Turin?
 
 [01:26:40] Malachi Martin:  
-Yes, I know. They say that. I don't know. I want to ask Captain Jackson. Isn't that his name? Is the army the airport man who has gone into all that? I should talk with him one of these days. They say they have recovered that blood.
+Yes, I know. They say that. I don't know. I want to ask Captain Jackson. Isn't that his name? Is the Army Air- the Air Force man who has gone into all that? I should talk with him one of these days. They say they have recovered that blood.
 
 [01:26:55] Art Bell:  
 Yes. With blood, there would be DNA.
@@ -2318,7 +2318,7 @@ All right, Father Malachi Martin. Obviously, what is the address?
 217 East 66th Street, New York, New York, 10021.
 
 [02:24:33] Art Bell:  
-Okay, I'll miss if I've got that straight, Father Malachi Martin, 217 East 66th Street, New York, New York, 10021.
+Okay, let me see if I've got that straight. Father Malachi Martin, 217 East 66th Street, New York, New York, 10021.
 
 [02:24:45] Malachi Martin:  
 That's right.

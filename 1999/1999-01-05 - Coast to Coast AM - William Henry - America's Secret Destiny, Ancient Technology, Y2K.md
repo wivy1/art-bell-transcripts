@@ -653,8 +653,14 @@ Now, by that you mean, when a baby is born and spanked and takes that first brea
 [00:51:23] William Henry:  
 Originally, it was yes, and then they would use this device during special circumstances to channel very specific, in particular, the Christ soul to the earth plane.
 
+[00:51:36] Art Bell:  
+Whew!
+
+[00:51:37] William Henry:  
+Yeah.
+
 [00:51:37] Art Bell:  
-That's some device, but the implication of that,
+That's, that's some device, but, but the implication of that, whew!
 
 [00:51:42] William Henry:  
 It's huge.

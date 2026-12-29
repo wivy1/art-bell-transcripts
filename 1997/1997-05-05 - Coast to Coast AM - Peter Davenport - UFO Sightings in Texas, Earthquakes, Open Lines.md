@@ -382,13 +382,25 @@ I am in Ventura, California.
 All right. Well, this is the home of the unbelievable. So.
 
 [00:31:31] Caller 5:  
-It was on Channel Four News, NBC.
+Well, no, it was on Channel Four News, NBC.
 
 [00:31:35] Art Bell:  
 Right.
 
 [00:31:37] Caller 5:  
-There was a lady that went into surgery and had some chips removed from her body. Really? There were no scars. There were. They cannot completely identify the metal. There was no entry of any sort that they could prove through the. And the doctor's name, I couldn't get it. All you have to bear with.
+Um-
+
+[00:31:39] Art Bell:  
+What was-
+
+[00:31:39] Caller 5:  
+There was a lady that went into surgery and had some chips removed from her body.
+
+[00:31:48] Art Bell:  
+Really?
+
+[00:31:48] Caller 5:  
+There were no scars. There were. They cannot completely identify the metal. There was no entry of any sort that they could prove through the. And the doctor's name, I couldn't get it. All you have to bear with.
 
 [00:32:01] Art Bell:  
 Was this Channel Four in Los Angeles?

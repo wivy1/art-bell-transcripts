@@ -2245,7 +2245,7 @@ I don't believe that. I really don't believe that paradox. And the reason why I 
 But are you able to help me out at all with that? In other words, if you could travel back, why, what would prevent you from causing all this time havoc?
 
 [02:25:10] David Anderson:  
-Actually, technically, nothing. Technically, nothing would prevent you from having that time to create havoc.
+Actually, technically, nothing. Technically, nothing would create you from having that time- creating that time havoc.
 
 [02:25:17] Art Bell:  
 So in other words, as you can take a revolver and put it to your head and blow yourself away and cease to exist in all practical ways.

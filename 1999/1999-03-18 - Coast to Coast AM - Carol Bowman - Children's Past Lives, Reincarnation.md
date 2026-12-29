@@ -2330,10 +2330,10 @@ it might be
 you know to manipulate the weather. Everybody says it gets overcast, and forget about Y2K. Right? It's like the solar activity.
 
 [03:12:20] Art Bell:  
-Well, there's a number of articles that are suggesting that right around the year 2000, right around the millennium, we are going to be at the solar high. Now, of course, that's kind of a calculated guess because nobody really knows when the solar high is going to come, or how high it's going to be, or whether this is going to be a record. You know, some are saying it's going to be a record cycle, cycle 23, and others are suggesting that it won't be even a little lump compared to cycle twenty one and twenty two. So we'll just have to wait and see. First-time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wild card line, you're on the air.
+Well, there's a number of articles that are suggesting that right around the year 2000, right around the millennium, we are going to be at the solar high. Now, of course, that's kind of a calculated guess because nobody really knows when the solar high is going to come, or how high it's going to be, or whether this is going to be a record. You know, some are saying it's going to be a record cycle, cycle 23, and others are suggesting that it won't be even a little lump compared to cycle twenty one and twenty two. So we'll just have to wait and see. First-time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wild card line, you're on the air. Hi.
 
 [03:13:03] Caller 22 (Mike):  
-Hi. Hi, Art. This is Mike in Seward, Alaska.
+Hi, Art. This is Mike in Seward, Alaska.
 
 [03:13:06] Art Bell:  
 Hi, Mike.
@@ -2438,10 +2438,10 @@ Okay,
 That's very simple, and then we'll transfer that into our major system and then make it automate the whole thing. Okay, we'll try to keep you informed. I mean, we don't know what sort of woman this is, and we're just following it as it happens.
 
 [03:21:19] Art Bell:  
-Good enough. All right, that's ippoz at hotmail.com, and I guess you can get updates on what occurs in Oz. That's probably the Oz part. Oz, west of the Rockies. You're on the air.
+Good enough. All right, that's ippoz at hotmail.com, and I guess you can get updates on what occurs in Oz. That's probably the Oz part. Oz, west of the Rockies. You're on the air. Hi.
 
 [03:21:31] Caller 24:  
-Hi. Hi, Art. How you doing?
+Hi, Art. How you doing?
 
 [03:21:33] Art Bell:  
 Ah, lousy. My back hurts. I'm all curled over, and I'm on drugs.

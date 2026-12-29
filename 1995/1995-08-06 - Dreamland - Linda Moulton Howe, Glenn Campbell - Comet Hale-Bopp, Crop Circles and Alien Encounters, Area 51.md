@@ -931,7 +931,13 @@ It really it really brushes up against almost for some being a religion, doesn't
 Absolutely, this is no different than humans have been all through the generations. They want to believe certain things, and they will believe those things regardless of what the evidence is.
 
 [01:13:49] Art Bell:  
-An article of faith, and that's just like a religion, and that's not far from a cult. Indeed. And there are some out there who say they are ufologists, who might almost be thought of as cult leaders.
+An article of faith, and that's just like a religion, and that's not far from a cult.
+
+[01:13:54] Glenn Campbell:  
+Indeed.
+
+[01:13:56] Art Bell:  
+And there are some out there who say they are ufologists, who might almost be thought of as cult leaders.
 
 [01:14:06] Glenn Campbell:  
 That's right, but a cult leader can only can only work if there are willing followers, and there certainly are plenty of willing followers. This is something that Area 51 has taught me, that there are people, there are certainly skeptics out there, people who will disbelieve no matter what. But there's also the true believers who will believe no matter what, and they will believe anything connected with UFOs.

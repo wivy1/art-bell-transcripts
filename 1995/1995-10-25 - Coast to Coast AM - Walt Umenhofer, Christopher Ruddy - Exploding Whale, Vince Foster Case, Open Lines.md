@@ -736,7 +736,13 @@ That's that's I that's what he told the guy from Sports Illustrated.
 Huh. West of the Rockies, running out of time. You're on the air with Walt Umenhofer. Hi.
 
 [00:41:32] Caller 10:  
-Hello. Hello, Art Bell.
+Hello.
+
+[00:41:33] Art Bell:  
+Hello.
+
+[00:41:33] Caller 10:  
+Art Bell?
 
 [00:41:33] Art Bell:  
 Yes, where are you?

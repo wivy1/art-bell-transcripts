@@ -783,13 +783,13 @@ Well, of course they do. Of course they do. Now, again, that story-a skeptic wou
 Yes.
 
 [01:18:42] Art Bell:  
-And what that was holding up. Mm-hmm.
+And what that was holding up. Um, hmm.
 
-[01:18:46] Janis Amatuzio:  
-Mm
+[01:18:45] Janis Amatuzio:  
+Mm-hmm. Mm-hmm. Mm-hmm.
 
-[01:18:46] Art Bell:  
-All right. When we get back, I have a study which I would like to discuss with you a little bit. Done back in the late 1800s, I think, or early 1900s. We're at a break point, so relax and we'll be right back.
+[01:18:47] Art Bell:  
+Um, all right. When we get back, I have a study which I would like to discuss with you a little bit. Done back in the late 1800s, I think, or early 1900s. We're at a break point, so relax and we'll be right back.
 
 [01:18:59] Janis Amatuzio:  
 All right. Thank you.

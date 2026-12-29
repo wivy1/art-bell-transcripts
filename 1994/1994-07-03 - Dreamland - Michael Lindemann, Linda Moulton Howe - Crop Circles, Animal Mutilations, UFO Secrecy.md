@@ -1423,7 +1423,7 @@ Hi. And Michael, It's been a few months since I've talked to you, but I was the 
 Yes, in fact, we had an interesting exchange on this very show a couple of months ago.
 
 [01:51:40] Caller 12 (Dan):  
-I must have missed it then, because I was very -
+I must have missed it then, because I was very fascinated by what he-
 
 [01:51:43] Art Bell:  
 Well, actually, caller, that's what led to the McCandlish appearance on this program.

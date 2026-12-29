@@ -203,10 +203,10 @@ I don't know, but I can tell you that when we get winds here in Southern Nevada,
 Now I'm in the middle of the valley, about say 70 miles southwest of Fresno, and we don't normally get them here, but by golly, we've got them today. All right, and we had them yesterday, and they're terrible.
 
 [00:26:34] Art Bell:  
-I know. All right, ma'am. I appreciate your call. Thank you. Yes, I know about the winds. We've been having them here in the desert now for two, or is it going on three days? As they do in the desert, they came up from 0 to 40 miles an hour. That's the way it happens. One moment, one second, you're at 0, and the next, you're at 40 miles an hour, and it's been blowing that way for two days, and of course, it rips into Southern California, and that continues to go on at this hour. East of the Rockies, you're on the air.
+I know. All right, ma'am. I appreciate your call. Thank you. Yes, I know about the winds. We've been having them here in the desert now for two, or is it going on three days? As they do in the desert, they came up from 0 to 40 miles an hour. That's the way it happens. One moment, one second, you're at 0, and the next, you're at 40 miles an hour, and it's been blowing that way for two days, and of course, it rips into Southern California, and that continues to go on at this hour. East of the Rockies, you're on the air. Hi.
 
 [00:27:07] Caller 3 (Brian):  
-Hi. Hi. How are you doing?
+Hi. How are you doing?
 
 [00:27:07] Art Bell:  
 I'm doing okay. Turn your radio off, please.
@@ -473,13 +473,19 @@ Well, that might or might not be right. I don't know. That's another question we
 Yes, definitely. Well, we keep looking forward to the answers on your show.
 
 [00:39:11] Art Bell:  
-All right. Thank you very much for the call and take care. First-time caller line, you're on the air.
+All right. Thank you very much for the call and take care. First-time caller line, you're on the air. Hi.
 
 [00:39:17] Caller 9 (Arun):  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:39:18] Art Bell:  
-Yes. Yes. Sir, turn your radio off, please.
+Yes.
+
+[00:39:19] Caller 9 (Arun):  
+Yes, um-
+
+[00:39:20] Art Bell:  
+Sir, turn your radio off, please.
 
 [00:39:22] Caller 9 (Arun):  
 Okay.

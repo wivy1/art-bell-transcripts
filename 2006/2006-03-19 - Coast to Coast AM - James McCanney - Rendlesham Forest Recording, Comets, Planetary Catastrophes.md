@@ -1591,10 +1591,16 @@ I hope not. That would be some mad science.
 Well, now there's some guys at NASA who were talking about changing the Earth's orbit. Had you heard that one?
 
 [01:48:09] James McCanney:  
-Well, I did not hear that one. I
+Well, I did not hear that one. I heard that they were -
 
 [01:48:12] Art Bell:  
-Heard. On, I told you not. They were going to move the Earth further away from the Sun temporarily to deal with global warming, and then at the end of that time, they were going to move it back. And the way they were going to move it was to take something like a giant - I don't know, maybe a comet, some planetary something that's headed in our direction, but not close enough - and then insert it in exactly the right passage of Earth to just bump us out of the current orbit by a little bit. And then the idea was to get another rock and put us back in orbit after we had cooled off.
+Oh, and I kid you not. They were going to move the Earth further away from the Sun temporarily
+
+[01:48:17] James McCanney:  
+Right.
+
+[01:48:18] Art Bell:  
+To deal with global warming, and then at the end of that time, they were going to move it back. And the way they were going to move it was to take something like a giant - I don't know, maybe a comet, some planetary something that's headed in our direction, but not close enough - and then insert it in exactly the right passage of Earth to just bump us out of the current orbit by a little bit. And then the idea was to get another rock and put us back in orbit after we had cooled off.
 
 [01:48:49] James McCanney:  
 The only problem with that that I see is probably what would happen. It wouldn't go out into a farther circular orbit. We would go into an elliptical orbit, so we'd go farther and then closer.

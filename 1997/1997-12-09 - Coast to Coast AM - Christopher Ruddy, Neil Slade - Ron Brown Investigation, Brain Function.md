@@ -2450,13 +2450,19 @@ Okay. This is Art Bell now?
 I'm the only one here. Yeah, it's me.
 
 [02:54:44] Caller 14:  
-Okay. Well, can I get for live?
+Okay. Well, then I guess we're live.
 
 [02:54:46] Art Bell:  
 All right. Now, now we've got all that established. What can I do for you, sir?
 
 [02:54:51] Caller 14:  
-Sorry about that. Well, anyways, I was listening to the show. Yes. And what I was like noticing is that there's a little a thought of mine that about pieces missing in the whole concept that you were talking about on making things like occur with your thoughts and stuff. And that is the doubts that we have programmed in our minds throughout our entire lives are the things that that kind of creep in.
+Sorry about that. Well, anyways, I was listening to the show.
+
+[02:54:55] Art Bell:  
+Yes.
+
+[02:54:55] Caller 14:  
+And what I was like noticing is that there's a little a thought of mine that about pieces missing in the whole concept that you were talking about on making things like occur with your thoughts and stuff. And that is the doubts that we have programmed in our minds throughout our entire lives are the things that that kind of creep in.
 
 [02:55:28] Art Bell:  
 Oh yeah. Destroy what we're working on. That's okay. Thank you. That's exactly what Neil Slade was talking about. That we are conditioned with the noise and the demands of modern society: work, marriages, families, things that go wrong, pipes to fix, the everyday things of life. That we rarely move into a mode where we can begin to develop these things. So you are exactly right. A wildcard line. You're on the air. Hello.

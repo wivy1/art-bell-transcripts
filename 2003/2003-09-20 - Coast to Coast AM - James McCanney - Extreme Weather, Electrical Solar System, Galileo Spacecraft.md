@@ -814,10 +814,16 @@ I'm sorry, balloons that that would be in the air. That would be tethered to buo
 Yes.
 
 [01:17:57] Art Bell:  
-That would be grounded. What to the ocean or to the ocean floor, or to
+That would be grounded. What to the ocean or to the ocean floor, or-
 
-[01:18:01] James McCanney:  
-The ocean floor on that ridge that runs right down from Andros Island. So you're only, you're not the the buoys would not be anchored very deeply.
+[01:18:04] James McCanney:  
+To, to the ocean floor on that ridge that-
+
+[01:18:05] Art Bell:  
+To the ocean floor.
+
+[01:18:06] James McCanney:  
+Runs right down from Andros Island. So you're only, you're not the the buoys would not be anchored very deeply.
 
 [01:18:10] Art Bell:  
 So you would contend then that the storm, as it approached, would be electrically discharged and thusly weakened, and so you have a way of not of either weakening or turning a hurricane.
@@ -1501,7 +1507,13 @@ Well, the situation is, and that was JD, is that it's happening all the time, al
 So you don't see any possible negative effects. I mean, you certainly at one time somebody made a case for hey, all that oil's in the ground. We might as well use it.
 
 [02:11:50] James McCanney:  
-Well, in a sense, it's the same. In that, if you took the energy in Hurricane Isabel, we could probably run our country for about a year off that one hurricane. So you know, would you rather have a year's worth of electrical power or Hurricane Isabel?
+Well, in a sense, it's the same. In that, if you took the energy in Hurricane Isabel, we could probably run our country for about a year off that one hurricane.
+
+[02:12:03] Art Bell:  
+Huh. That's something to think about, isn't it?
+
+[02:12:05] James McCanney:  
+So you know, would you rather have a year's worth of electrical power or Hurricane Isabel?
 
 [02:12:09] Art Bell:  
 Can't argue with that. All right, to the phones we go. Let's see what we get. You never know. First-time caller line, you're on the air with James McCanney and Art Bell. Hi.

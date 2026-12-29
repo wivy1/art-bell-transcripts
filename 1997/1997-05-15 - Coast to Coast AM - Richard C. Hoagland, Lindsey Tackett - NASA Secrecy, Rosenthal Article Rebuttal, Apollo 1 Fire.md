@@ -380,7 +380,7 @@ Remember what I've been saying on our show for some time. If this physics that w
 Correct.
 
 [00:42:54] Richard C. Hoagland:  
-Now this is astonishing news. This is absolutely you know front page. Stop the presses.
+Now this is astonishing news. This is absolutely you know front page. Stop the presses kind of news.
 
 [00:43:02] Art Bell:  
 Well, it may be. Now, are are you know fingerprints can be wiped off. Ah, so it is possible, Mr. McVeigh wiped off the fingerprints. You've got to imagine that to be possible. But you are correct. They reported today, and they had to admit that they had found no fingerprints whatsoever. However, there is a lot of other evidence, Richard, pointing to Mr. McVeigh that has been unveiled very So anyway, listen. Stand by. The top of the hour is coming. We are going. Richard, get out the. I think the way to do it is get out the article by Rosenthal, and we'll read it at the top of the hour and go from there. Okay. All right. We'll be right back. This is CBC.
@@ -566,10 +566,16 @@ He was telling me things, Richard, that I my jaw was dropping. I couldn't believ
 Well, all right, relate those things.
 
 [00:58:21] Lindsey Tackett:  
-All right. Well, it first started out. I was I wanted to have some clarification with regard to what he had said or one of the faxes. That's how it got started. I asked Harry, why would you, why did you have, to me the worst faxes that you could possibly have, against number one, against Richard C. Hoagland, and against the Hale-Bopp comet and NASA, whatever the heck they're doing. And then it came to that one at the very bottom, you know, the last fax, the
+All right. Well, it first started out. I was I wanted to have some clarification with regard to what he had said or one of the faxes. That's how it got started. I asked Harry, why would you, why did you have, to me the worst faxes that you could possibly have, against number one, against Richard C. Hoagland, and against the Hale-Bopp comet and NASA, whatever the heck they're doing. And then it came to that one at the very bottom, you know, the last fax.
 
 [00:58:55] Richard C. Hoagland:  
-One about me wanting. Oh, exactly. To get images of Applewhite arriving.
+The one about me wanting-
+
+[00:58:57] Lindsey Tackett:  
+Oh, exactly.
+
+[00:58:57] Richard C. Hoagland:  
+-to get images of Applewhite arriving at the comet.
 
 [00:58:59] Lindsey Tackett:  
 That's right, that one. And then he said, well, it's I got what I asked for. Those were his exact words.
@@ -590,7 +596,7 @@ That you. That's right. He asked. His exact words were, I wanted, I wanted the a
 His language translating to the most irate.
 
 [00:59:38] Lindsey Tackett:  
-Right. And and then I said you got you mean to tell me that you got twenty four but you only printed six or have a mini? And he said, well maybe it was about twenty. And those were his exact words. And I mean, as the 30 minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the screaming wackos and all that stuff he didn't word it in that way, but he- those were his, in essence, what he was saying. He wanted-
+Right. And and then I said you got you mean to tell me that you got twenty four but you only printed six or however many? And he said, well maybe it was about twenty. And those were his exact words. And I mean, as the 30 minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the screaming wackos and all that stuff he didn't word it in that way, but he- those were his, in essence, what he was saying. He wanted-
 
 [01:00:27] Richard C. Hoagland:  
 Well, what were his precise words, if you can remember?
@@ -860,7 +866,7 @@ A story written to tell tell it to the American people in a certain way. Frankly
 Well, you know what the really odd and Richard? Do you know what the really depressing thing is? Is that those people, those men, those fair journalists we all trust and believe in, those people were laughing about something that was important. A man whose career was nearly impeccable. And did you know that he would not? And I kept asking him for about 10, 15 minutes at different points. Tell me one thing that Dr. Mitchell should be called a nutcase for, Mr. Rosenthal, and he refused to do it. That man served our nation aught and Richard, and for him to say, for him to degrade that man who risked his life in us.
 
 [01:17:04] Richard C. Hoagland:  
-Well, I mean, it sounds like Harry is an equal opportunity destroyer.
+Well, I mean, it sounds like Harry is an equal opportunity destroyer, among other things.
 
 [01:17:09] Lindsey Tackett:  
 You're right. You're absolutely right, Richard. And and I, I...
@@ -1992,10 +1998,16 @@ Well, if people want to know,
 And even if McVeigh is convicted, there are going to be people like yourself asking these questions for generations to come.
 
 [02:30:29] Richard C. Hoagland:  
-Well, I hope that we could short circuit that time factor. The point I'm trying to make. I
+Well, I hope that we could short circuit that time factor. The point I'm trying to make-
 
 [02:30:34] Art Bell:  
-Would hope so too. Look how long has been going on with Kennedy.
+Well, I would hope so too, but-
+
+[02:30:34] Richard C. Hoagland:  
+The point I'm trying to make is-
+
+[02:30:35] Art Bell:  
+Look how long it's been going on with Kennedy.
 
 [02:30:37] Richard C. Hoagland:  
 The problem with Kennedy is that the murder of John Kennedy, and it was murder, right? No one argues about that.

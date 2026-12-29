@@ -1244,10 +1244,10 @@ And that's the way he's got to sell them, right?
 Right, and there's another jack in there that comes out with a couple of silver wires that you put into distilled water with a little bit of salt in it to make your own silver colloids. And you want to learn about that because that is almost a magical solution that you can make yourself in a few minutes, just with a couple batteries and two silver wires.
 
 [01:20:19] Art Bell:  
-This is amazing. You want to
+This is amazing stuff.
 
-[01:20:20] Wayne Green:  
-Learn more about? I'll be writing more about that as I report on these things.
+[01:20:19] Wayne Green:  
+So you want to learn more about- I'll be writing more about that as I report on these things.
 
 [01:20:26] Art Bell:  
 What kind of reaction you get to this kind of thing? Both the cold fusion and this. Do you make people angry with this stuff, Wayne?
@@ -2153,10 +2153,10 @@ But on the other hand, you don't think we went either.
 No.
 
 [01:50:39] Art Bell:  
-Okay. No, if
+Okay. Well-
 
-[01:50:40] Wayne Green:  
-There's any pictures like that, they were probably taken somewhere in the, you know, in the out west.
+[01:50:39] Wayne Green:  
+No, if there's any pictures like that, they were probably taken somewhere in the, you know, in the out west.
 
 [01:50:47] Art Bell:  
 All right, then. If that's the case, what the hell are they doing with big glass structures out west?
@@ -2405,22 +2405,46 @@ It's a strange love, and I'm gonna. I have a couple of things to go over with Wa
 All right.
 
 [01:56:21] Caller 9:  
-I did these experiments in the late '80s when I was a doctoral student in nuclear engineering at Rensselaer. And you're from Brooklyn,
+I did these experiments in the late '80s when I was a doctoral student in nuclear engineering at Rensselaer. And you're from Brooklyn, so you know-
 
 [01:56:29] Wayne Green:  
-So you know. I'm familiar. I'm an RPI graduate. RPI '44. I have
+Yep, I'm familiar. I'm an RPI graduate. RPI '44.
 
 [01:56:34] Caller 9:  
-A doctorate from RPI and two master's degrees from RPI. Okay. And we
+I have a doctorate from RPI and two master's degrees from RPI.
+
+[01:56:38] Wayne Green:  
+Okay.
+
+[01:56:39] Caller 9:  
+And we all-
 
 [01:56:39] Wayne Green:  
-All. I was the first executive in residence at RPI.
+I was the first executive in residence at RPI.
 
 [01:56:42] Caller 9:  
-Well, I have in my hot little hands the original article from Pons and Fleischmann. Right. I understand. You said you're getting power out, but is this chemical power or nuclear power? Heat power. That's chemical. If you got nuclear,
+Well, I have in my hot little hands the original article from Pons and Fleischmann, and-
 
-[01:56:58] Wayne Green:  
-It's not chemical. No,
+[01:56:49] Wayne Green:  
+Right.
+
+[01:56:50] Caller 9:  
+I understand you said you're getting power out, but is this chemical power or nuclear power?
+
+[01:56:55] Wayne Green:  
+Heat power.
+
+[01:56:56] Caller 9:  
+That's chemical.
+
+[01:56:56] Wayne Green:  
+Heat.
+
+[01:56:57] Caller 9:  
+If you got nuclear power-
+
+[01:56:57] Wayne Green:  
+It's not chemical, no.
 
 [01:56:59] Caller 9:  
 It's not fusion because then you'd be dead. Because if you got one watt of fusion power, you'd have ten to the ninth neutrons.
@@ -3724,10 +3748,16 @@ No. It was all regarding UFO conspiracy and a whole bunch of other things. They 
 No, but I've read enough about UFOs over the years to be quite convinced that they're real. I've had experiences myself. I've had close friends with experiences, and I don't believe that thousands of people are concocting them.
 
 [02:37:52] Art Bell:  
-No, nor do I. Nor do I. No, there is something to it. There's certainly something. There's
+No, nor do I.
+
+[02:37:52] Wayne Green:  
+Or millions.
+
+[02:37:53] Art Bell:  
+Nor do I. No, there is something to it. There's certainly something to it.
 
 [02:37:56] Wayne Green:  
-A lot to it.
+There's a lot to it.
 
 [02:37:57] Art Bell:  
 Yep.
@@ -4159,7 +4189,13 @@ Hey, cool. Yeah, I was. I think I heard that show, and I had to comment on. I've
 And you saw big footprints.
 
 [02:55:11] Caller 30:  
-Yes. Mm-hmm. I mean, they were so real that I see the bunch of people's, you know, tennis shoe prints.
+Yes.
+
+[02:55:12] Art Bell:  
+Mm-hmm.
+
+[02:55:12] Caller 30:  
+I mean, they were so real that I see the bunch of people's, you know, tennis shoe prints.
 
 [02:55:18] Art Bell:  
 Yes.

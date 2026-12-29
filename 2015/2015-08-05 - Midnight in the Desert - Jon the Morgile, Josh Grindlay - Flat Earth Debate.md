@@ -986,7 +986,7 @@ Your view of nature-
 Gravity was a. Sir, gravity was a theory designed or theorized to explain the globe model and why we're not flung from the face.
 
 [00:58:50] Josh Grindlay:  
-No, no, that's not what gravity was designed to do at all. It was designed to explain the fact that objects fall. It has nothing to do with the globe model.
+No, no. No, that's not what gravity was designed to do at all. It was designed to explain the fact that objects fall. It has nothing to do with the globe model.
 
 [00:58:59] Jon the Morgile:  
 Okay, then what is keeping us pinned to the earth while we're spinning 1,000 miles per hour?

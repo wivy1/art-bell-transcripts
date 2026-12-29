@@ -1105,7 +1105,13 @@ That starts somewhere.
 You've been doing this for a while now, Ed. I mean, years and years and years and years and years. So, are there any good statistics on what your actual track record is of public pronouncements, ones that can be tracked?
 
 [01:09:49] Edward A. Dames:  
-No, I think other than Coast to Coast shows, which is not a systematic approach, and other than that X45 flare last year that I predicted, we it's not systematic enough. This time it has to be. I have to go on record in terms of predicting these catastrophes, which are not difficult for remote viewers to do because unconscious is geared toward survival. So the strongest signals, and I use that term just allegorically, the strongest signals per se are those that say get out of the way or this is what's coming. Whether they occur at night when you're sleeping, of course, in dreams. But dreams get all garbled up.
+No, I think other than Coast to Coast shows, which is not a systematic approach, and other than that X45 flare last year that I predicted, we it's not systematic enough. This time it has to be. I have to go on record in terms of predicting these catastrophes, which are not difficult for remote viewers to do because unconscious is geared toward survival. So the strongest signals, and I use that term just allegorically, the strongest signals per se are those that say get out of the way or this is what's coming.
+
+[01:10:28] Art Bell:  
+Mm-hmm.
+
+[01:10:29] Edward A. Dames:  
+Whether they occur at night when you're sleeping, of course, in dreams. But dreams get all garbled up by the-
 
 [01:10:34] Art Bell:  
 Well, maybe you'd like to comment on- you know, I also read and we discussed in the first hour this remarkable story, and it is remarkable, Ed. 150,000 two-legged human beings and counting, but not one animal, not one animal.

@@ -1450,7 +1450,13 @@ You're a writ writer?
 [01:56:18] Caller 12 (Mark):  
 Yes, sir. This country is based on law. Is that correct?
 
-[01:56:24] Art Bell:  
+[01:56:25] Art Bell:  
+Well -
+
+[01:56:25] Caller 12 (Mark):  
+So the only way to fight -
+
+[01:56:25] Art Bell:  
 No, no, no, no, no. The laws are supposed to be based on the Constitution.
 
 [01:56:30] Caller 12 (Mark):  

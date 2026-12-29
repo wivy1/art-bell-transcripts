@@ -868,7 +868,7 @@ Oh, I'd lay money on it.
 Well, yeah, related specifically to the nanotech, but they might be trying it with something that is similar to try to test wind pattern dispersion. And I would be very-
 
 [01:12:16] Art Bell:  
-Well. Here you go. All right, here's a fax, Linda, from a doctor who faxes my show. I know him personally. He says, "Art, my guess is that this would be part of a massive inoculation effort. I would further guess that the actual immunization may not have begun yet, and what we're experiencing now are preliminary efforts to test a variety of factors involved in the delivery of same and response, perhaps by utilizing mild pathogens of the population. Anthrax apparently may be a very real and very major threat. It is not a fun disease."
+All right, well, here you go. All right, here's a fax, Linda, from a doctor who faxes my show. I know him personally. He says, "Art, my guess is that this would be part of a massive inoculation effort. I would further guess that the actual immunization may not have begun yet, and what we're experiencing now are preliminary efforts to test a variety of factors involved in the delivery of same and response, perhaps by utilizing mild pathogens of the population. Anthrax apparently may be a very real and very major threat. It is not a fun disease."
 
 [01:12:55] Linda Moulton Howe:  
 Oh, it's quite lethal.

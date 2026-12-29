@@ -428,10 +428,10 @@ So I know there's problems with it, but what can you do?
 Really, thanks a lot.
 
 [00:33:36] Art Bell:  
-Yep, you're welcome. First-time caller line, you're on the air.
+Yep, you're welcome. First-time caller line, you're on the air. Hi.
 
 [00:33:39] Caller 6:  
-Hi. Hi, Art. You know, I'm so glad that you brought up the dream thing.
+Hi, Art. You know, I'm so glad that you brought up the dream thing.
 
 [00:33:43] Art Bell:  
 Really?

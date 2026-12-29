@@ -586,16 +586,16 @@ Well, you know, they have consultants. You would well know, you're an attorney, 
 Well, you know something. You might have something. I may just expand into that new arena. I don't mind making a few more dollars.
 
 [01:15:04] Art Bell:  
-I understand. First-time caller line. You're on the air with Rosalie Osias.
+I understand. First-time caller line. You're on the air with Rosalie Osias. Hi.
 
 [01:15:09] Caller 4:  
-Hi. Hi. How you doing?
+Hi. How you doing?
 
 [01:15:10] Art Bell:  
-Oh well, I'm doing quite well. Turn your radio off. That's the first thing. Okay.
+Oh well, I'm doing quite well. Turn your radio off. That's the first thing.
 
 [01:15:14] Caller 4:  
-Hold on a sec.
+Okay. Hold on a sec.
 
 [01:15:15] Art Bell:  
 By the way, we're taking these calls unscreened, Rosalie. They come in as I punch them up. I don't even know who's coming up. Go ahead. Where are you, sir?
@@ -1975,7 +1975,7 @@ No, no, I'm saying that she's not really in the big leagues, and in the big leag
 You know something? The big leagues is the big leagues- is how much money you make-
 
 [02:27:21] Caller 15:  
-And how much respect the way that she overrides everybody that tries to talk to her.
+And I really object to the way that she overrides everybody that tries to talk to her.
 
 [02:27:25] Rosalie Osias:  
 Well, you know, let me ask you this: What do you do for a living?

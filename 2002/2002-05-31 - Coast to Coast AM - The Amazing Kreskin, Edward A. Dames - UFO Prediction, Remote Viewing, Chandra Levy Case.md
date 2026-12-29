@@ -473,10 +473,10 @@ You know, I didn't. I, I, a million people told me what you're telling me, and s
 Okay.
 
 [00:35:54] Art Bell:  
-I went out and did all those measurements. Believe me, just like people said to
+I went out and did all those measurements. Believe me, just like people said to do.
 
-[00:35:59] Caller 6:  
-I've just been wanting to bring that up to you ever since you mentioned it.
+[00:36:00] Caller 6:  
+Okay. Well, I've just been wanting to bring that up to you ever since you mentioned it.
 
 [00:36:06] Art Bell:  
 All right, I appreciate it. Thank you. East of the Rockies, you might have a little time. Hello.
@@ -778,10 +778,10 @@ That's right. Yes.
 Okay, it's very hard, very, very difficult, as you might know, to stop warheads from after after they're slung out from a bus, a reentry vehicle, to stop the warheads.
 
 [01:02:44] Art Bell:  
-Well, once they're starting to reenter, then you got a
+Well, once they're starting to reenter, then, oh boy-
 
-[01:02:47] Edward A. Dames:  
-Big problem.
+[01:02:46] Edward A. Dames:  
+You got a big problem.
 
 [01:02:47] Art Bell:  
 Forget it. Yeah.
@@ -937,13 +937,13 @@ There'll still be a war.
 Yeah. Do you think it's possible that they could have a conventional war that wouldn't go nuclear? Now, there are what three wars are so deep now? If they have another war now, both sides have nuclear weapons. Could they have a war, and on both sides they'd restrain from using nuclear weapons? It doesn't seem likely, does it?
 
 [01:11:44] Edward A. Dames:  
-It doesn't seem likely, but who knows? Yes, it's possible. But we would still be watching. We would still be watching, especially the Pakistanis. We would in a moment they started. In fact, we wouldn't wait. We would not wait under those circumstances. We would probably preempt the Pakistanis. That's my guess. We have to choose sides, and the Indians are the winners. They're
+It doesn't seem likely, but who knows? Yes, it's possible. But we would still be watching. We would still be watching, especially the Pakistanis. We would in a moment they started. In fact, we wouldn't wait. We would not wait under those circumstances. We would probably preempt the Pakistanis. That's my guess. We have to choose sides, and the Indians are the winners. They're going to be-
 
 [01:12:06] Art Bell:  
-Going to be. But we would preempt using the kind of technology you just talked about. We
+But, but we would preempt using the kind of technology you just talked about, not-
 
 [01:12:12] Edward A. Dames:  
-Would use the technology. If there was a conventional war, full-scale conventional war, then probably the odds that the Pakistanis would revert because eventually they would start to lose. They have good troops, but not as many as India. They would start to lose a war, and then you know what would happen. And so we would stop that. The scenario that I just posed to you would probably go down pretty quickly, and we would preempt the use of those. We would allow them every time they fueled a rocket or every time they prepared one for launch. We'd take it out.
+We would use the technology. If there was a conventional war, full-scale conventional war, then probably the odds that the Pakistanis would revert because eventually they would start to lose. They have good troops, but not as many as India. They would start to lose a war, and then you know what would happen. And so we would stop that. The scenario that I just posed to you would probably go down pretty quickly, and we would preempt the use of those. We would allow them every time they fueled a rocket or every time they prepared one for launch. We'd take it out.
 
 [01:12:45] Art Bell:  
 Could you say that you have enough personal knowledge of this technology being in place to be comfortable that this ain't going to happen?
@@ -1396,13 +1396,13 @@ Have. There have been a lot of astronomers who have observed strange anomalous s
 Oh yes. You know
 
 [01:42:04] Edward A. Dames:  
-I've heard this before too, so that sort of fits in with what we're getting in terms. If you have a very large thing, planet size, let's say nominally the size of Pluto, that is soaring by Earth and causes it to wobble, that shortly after a month of several months, when we pass through this wake, we get these kind of effects. Now, now we also speculate and have over the years that remote viewers who have looked at Mars. Why did Mars lose its atmosphere? Is that this particular something like this, either a Nibiru or or Nibiru itself, Marduk, Planet X, Nemesis,
+I've heard this before too, so that sort of fits in with what we're getting in terms. If you have a very large thing, planet size, let's say nominally the size of Pluto, that is soaring by Earth and causes it to wobble, that shortly after a month of several months, when we pass through this wake, we get these kind of effects. Now, now we also speculate and have over the years that remote viewers who have looked at Mars. Why did Mars lose its atmosphere? Is that this particular something like this, either a Nibiru or or Nibiru itself, Marduk, Planet X, Nemesis, the planet-
 
 [01:42:41] Art Bell:  
-Something of that magnitude? Something
+Something of that magnitude?
 
-[01:42:43] Edward A. Dames:  
-Of that magnitude actually came so close to the planet Mars that the gravitational pull sucked vacuum cleaner a lot of the atmosphere away from the planet and caused it not to be able to re achieve equilibrium.
+[01:42:42] Edward A. Dames:  
+Something of that magnitude actually came so close to the planet Mars that the gravitational pull sucked vacuum cleaner a lot of the atmosphere away from the planet and caused it not to be able to re achieve equilibrium.
 
 [01:42:56] Art Bell:  
 Well, we now certainly know something we didn't know before. The amount of water on Mars is incredible, enough to cover the planet 1,500 feet deep all the way around. Serious amounts of water. So there was once an atmosphere there that got ripped away by something. You know, there are astronomers who say, well, there was an exploded planet or something, but it would have to be something of that magnitude. Planet X would fit the bill, huh?

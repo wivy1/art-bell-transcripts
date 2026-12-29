@@ -2036,12 +2036,18 @@ Yeah, we pull it up out of the Earth and then we put it. Well, we know what it d
 Yeah, and you not only that, but you know what it does in the ocean. Look what it does. When it's let loose in the ocean, the oil. Look what it does. It kills all the wildlife.
 
 [02:28:13] Art Bell:  
-Wildcard line, you're on the air with Sylvia Browne.
+Wildcard line, you're on the air with Sylvia Browne. Hello.
 
 [02:28:17] Caller 7:  
-Hello. Hello. Hello, Sylvia.
+Hello.
 
-[02:28:19] Art Bell:  
+[02:28:18] Art Bell:  
+Hello.
+
+[02:28:18] Caller 7:  
+Hi, Sylvia.
+
+[02:28:19] Sylvia Browne:  
 Yes.
 
 [02:28:20] Caller 7:  

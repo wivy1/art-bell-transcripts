@@ -1695,13 +1695,19 @@ You are afraid that she will do as well, if not better, than some of the men do.
 It's not true. And before it's over, they'll probably be making videotapes and calling it Faulkner's Follies.
 
 [01:34:43] Caller 23:  
-Ah, no. I just wish people wouldn't be so hard on the woman, because you
+Ah.
+
+[01:34:45] Art Bell:  
+No.
+
+[01:34:45] Caller 23:  
+I just wish people wouldn't be so hard on the woman, because-
 
 [01:34:48] Art Bell:  
-Know what is the matter with an all-man institution? They've got all-women places, right? Are guys crashing into those?
+You know, what is the matter with an all-man institution? They've got all-women places, right? Are guys crashing into those? No.
 
-[01:34:57] Caller 23:  
-No. But this is not. This is. I think it's funny because the guys like to say, you know, that a woman couldn't make it here, and they will say that as long as they don't give a woman a chance to make it there. That's the same thing they did with me. I had to go. I went on a 100-mile march, and when I was in the army, and it was volunteer thing, and a couple of my male friends there signed me up for it for a joke. So I said, "Okay, I'll go ahead and go through with it," and I did, and I did better than a lot of the men did, and they quit talking after that. You know, they and a lot of them were a little distant from me because they could no longer say, you know, you could never do it, you know. And I thought it was pretty funny, but I'd like to see her make it. I really would, and I just called to say that I love your show.
+[01:34:59] Caller 23:  
+But this is not- This is. I think it's funny because the guys like to say, you know, that a woman couldn't make it here, and they will say that as long as they don't give a woman a chance to make it there. That's the same thing they did with me. I had to go. I went on a 100-mile march, and when I was in the army, and it was volunteer thing, and a couple of my male friends there signed me up for it for a joke. So I said, "Okay, I'll go ahead and go through with it," and I did, and I did better than a lot of the men did, and they quit talking after that. You know, they and a lot of them were a little distant from me because they could no longer say, you know, you could never do it, you know. And I thought it was pretty funny, but I'd like to see her make it. I really would, and I just called to say that I love your show.
 
 [01:35:47] Art Bell:  
 All right, well, thank you very much for the call, and I don't have anything against Shannon Faulkner. I just- I guess I'm sorry to see some of the traditional all-male bastions fall. That's all. And I have no joy really in seeing her fail, or seeing her get in trouble or anything else. But what's the matter with having some places that are all male or all female? And they've got plenty of those. And do you see guys crashing into those schools trying to get in? No, you don't. East of the Rockies, you're on the air.
@@ -3011,7 +3017,7 @@ With the ionosphere itself, from the particles from it, and go into outer space.
 [02:34:04] Art Bell:  
 Well, I guess you can expect some guys knocking on your door. Thanks for the call. I don't know if I believe that. I mean, refuel what? Ionospheric what? I don't know. You hear all the people like this say these things, but you know who really knows?
 
-Art, our local baseball team here in Seattle is giving the voters of our county an ultimatum. Either give us $268 million, a 1% tax increase, for a new outdoor stadium with a retractable top, or we'll sell the team next season. Nobody likes being pushed around up here when it comes to our sports teams, especially since none of them seem to go very far, if at all, in the postseason. Tell Nintendo of Japan to go ahead and sell them. Matt in Washington.
+Art, our local baseball team here in Seattle is giving the voters of our country an ultimatum. Either give us $268 million, a 1% tax increase, for a new outdoor stadium with a retractable top, or we'll sell the team next season. Nobody likes being pushed around up here when it comes to our sports teams, especially since none of them seem to go very far, if at all, in the postseason. Tell Nintendo of Japan to go ahead and sell them. Matt in Washington.
 
 East of the Rockies, you're on the air. Hello.
 

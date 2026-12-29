@@ -1196,13 +1196,19 @@ Well, yeah, it was a cardiac arrest, and so of course, when you have a cardiac a
 How old are you, Jan?
 
 [02:08:24] Caller 4 (Jan):  
-At the time, I was 43. I'm 42.
+At the time, I was 43. I'm 44 now.
 
-[02:08:28] Brad Steiger:  
+[02:08:26] Brad Steiger:  
 So very young, then.
 
+[02:08:28] Caller 4 (Jan):  
+Yeah.
+
+[02:08:28] Brad Steiger:  
+To have that.
+
 [02:08:29] Caller 4 (Jan):  
-Yeah. To have that. Yeah. And so apparently, I think they took the time from when the 911 call came in to the time that the medics arrived, and it was like over nine minutes, and your brain dead after six or something like that.
+Yeah. And so apparently, I think they took the time from when the 911 call came in to the time that the medics arrived, and it was like over nine minutes, and your brain dead after six or something like that.
 
 [02:08:46] Brad Steiger:  
 Yeah.

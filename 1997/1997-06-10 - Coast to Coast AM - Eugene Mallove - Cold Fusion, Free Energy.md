@@ -197,7 +197,13 @@ Absolutely the hot fusion program? Gets got then from the federal government ove
 Well, it'll probably get the money.
 
 [00:36:21] Eugene Mallove:  
-It will. But back then, the hot fusion people at MIT and Princeton and elsewhere were deathly afraid that the federal government was going to shift just a little bit of that money. Maybe $25 million was being talked about in Congress to investigate cold fusion, and they didn't want that to happen. They were terrified that their thesis, which they've been working on for decades, would collapse. You have to understand, Art.
+It will. But back then, the hot fusion people at MIT and Princeton and elsewhere were deathly afraid that the federal government was going to shift just a little bit of that money. Maybe $25 million was being talked about in Congress-
+
+[00:36:36] Art Bell:  
+Toward cold fusion.
+
+[00:36:36] Eugene Mallove:  
+-to investigate cold fusion, and they didn't want that to happen. They were terrified that their fiefdom, which they've been working on for decades, would collapse. You have to understand, Art.
 
 [00:36:48] Art Bell:  
 But I mean, we're talking about scientists who are supposed to be dedicated to the truth and finding out what's real and what's not, what's possible, what's not, what can be replicated and what cannot. And you use the word fudge. There's lots of other words I could think of that would be more appropriate.

@@ -452,7 +452,7 @@ NASA?
 Yeah, that's going to be one of the primary focuses of my attention in the next few months.
 
 [00:31:42] Art Bell:  
-Is it now? What exactly are you interested in?
+Is it now? What exactly are you interested in with respect to NASA?
 
 [00:31:46] Peter Gersten:  
 Well, several areas of interest. My primary focus initially will be the re-imaging of Cydonia, since we have that opportunity with Voyager
@@ -1214,7 +1214,7 @@ Well, it is, yes.
 People interpret reality from with their personal frames of reference, and if they don't have frames of reference that can incorporate this kind of thing, then that's how they function, you know. And if, for instance, you know, if they use the parapsychology frame of reference to try to understand these things, this is the wrong frame of reference. You have to use frames of reference that involve perception and receptors on the human body that receive different kinds of information and things like that. So this is a problem in perceptual information processing, and it has nothing to do with these few terms that have become popular, but actually don't mean anything because they're the wrong frames of reference. So people that say these things, I'm very appreciative of the American genius that occupies a great part of these chains of command. You know, I mean, there are really some really smart people that are around. There are a lot of idiots too, but there's lots of smart people working on these things. And I mean, you know, this is an area to be investigated. But the discoveries in it are so sensitive that the general public has to become convinced that there's nothing to it,
 
 [01:30:48] Art Bell:  
-But it's the exact opposite, isn't it? I've got a lot of messages here saying, you know, Art, I've really always wanted to know. I'm just not 100% convinced there is even such a phenomena as remote viewing. Is there any question whatsoever in your mind, but that remote viewing is an absolutely true discipline that it is real?
+But it's the exact opposite, isn't it? I've got a lot of faxes here saying, you know, Art, I've really always wanted to know. I'm just not 100% convinced there is even such a phenomena as remote viewing. Is there any question whatsoever in your mind, but that remote viewing is an absolutely true discipline that it is real?
 
 [01:31:11] Ingo Swann:  
 Well, I mean that could be my personal opinion, but the evidence is that the SRI program was funded for 20 years, well, actually 18 years, and if there was no reality here, then that funding would have stopped the second year, right?
@@ -1574,7 +1574,13 @@ All right, you good for one more hour?
 I guess so.
 
 [01:56:23] Art Bell:  
-Oh, good. All right then, take a break. You are? Are you? Oh, I'm. Hey, I'm always good for another hour.
+Oh, good. All right then, take a break.
+
+[01:56:25] Ingo Swann:  
+If you are. Are you?
+
+[01:56:26] Art Bell:  
+Oh, I- Oh, I'm- Hey, I'm always good for another hour.
 
 [01:56:29] Ingo Swann:  
 Okay.
@@ -2000,7 +2006,13 @@ Yeah, I did the introduction to that.
 I'm very interested in the apparitions of Mary. What work did you do on that, and what can you tell us about that?
 
 [02:30:14] Ingo Swann:  
-Well, early on at SRI, part of our mandate was to assess this whole general field of everything, you know. And I got it. I said, well, you know, the apparitions of Mary are paranormal. We were supposed to assess the paranormal, okay? And the client wasn't interested in that, but I got interested in it, and I started accumulating information about these things. And these are tremendous stories. And actually, it took a long time to sell that book or this version of it because publishers said, "Well, nobody's really interested in those things." But these are tremendous stories. So I wrote it from the societal historical point of view, and just sort of reported what I could find went on at these times. And these are some of them. I mean, these are really amazing events. So that's what that book's about.
+Well, early on at SRI, part of our mandate was to assess this whole general field of everything, you know. And I got it. I said, well, you know, the apparitions of Mary are paranormal. We were supposed to assess the paranormal, okay? And the client wasn't interested in that, but I got interested in it, and I started accumulating information about these things. And these are tremendous stories. And actually, it took a long time to sell that book or this version of it because publishers said, "Well, nobody's really interested in those things."
+
+[02:30:52] Art Bell:  
+Oh, I don't know.
+
+[02:30:53] Ingo Swann:  
+But these are tremendous stories. So I wrote it from the societal historical point of view, and just sort of reported what I could find went on at these times. And these are some of them. I mean, these are really amazing events. So that's what that book's about.
 
 [02:31:13] Art Bell:  
 Were they real events?
@@ -2276,10 +2288,10 @@ Oh, it was. It was just you know, just like it was like the truth. All these thi
 Yeah.
 
 [02:44:59] Caller 2 (Tim):  
-And what's going on globally with more things being seen in our sky? You know, I got the feeling tonight, but I wanted to call Ingo Swann back to active duty. You know, to have probably one of the best people we have on this planet when it comes to everything from you know intuition to remote viewing to sensory perception to like really look into this. Well, well, I mean,
+And what's going on globally with more things being seen in our sky? You know, I got the feeling tonight, but I wanted to call Ingo Swann back to active duty. You know, to have probably one of the best people we have on this planet when it comes to everything from you know intuition to remote viewing to sensory perception to like really look into this. Unless you already know.
 
-[02:45:24] Art Bell:  
-He's already looked into it. I mean, he wasn't pussyfooting around the whole ET question.
+[02:45:22] Art Bell:  
+Well, well, I, I mean, he's already looked into it. I mean, he wasn't pussyfooting around the whole ET question.
 
 [02:45:31] Caller 2 (Tim):  
 No, he doesn't.

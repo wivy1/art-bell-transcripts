@@ -1298,6 +1298,9 @@ Hello.
 [01:31:45] Art Bell:  
 Hello.
 
+[01:31:46] Caller 18:  
+Uh-
+
 [01:31:47] Art Bell:  
 Hello. Nope, guess not. East of the Rockies. You're on the air with Stan Deyo. Hello.
 

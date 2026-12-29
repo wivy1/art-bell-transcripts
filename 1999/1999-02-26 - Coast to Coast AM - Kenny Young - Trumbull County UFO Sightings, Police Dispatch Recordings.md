@@ -1904,7 +1904,13 @@ Well, there was about ten other people in Liberty who were just swearing up and 
 I heard the police.
 
 [01:26:08] Roy Ann Rudolph (recording):  
-Oh, they'll have a ball with it because I mean they called already. Well, what did they? Did you guys locate anything? Yeah. Well, they're like, you know, they're like. People are serious. They're very upset. I'm like, well, it's got to be a weather balloon or something. And I knew it wasn't a weather balloon because it, you know,
+Oh, they'll have a ball with it because I mean they called already.
+
+[01:26:12] Toby Meloro (recording):  
+Well, what did they- Did you guys locate anything?
+
+[01:26:14] Roy Ann Rudolph (recording):  
+Yeah. Well, they're like, you know, they're like. People are serious. They're very upset. I'm like, well, it's got to be a weather balloon or something. And I knew it wasn't a weather balloon because it, you know,
 
 [01:26:24] Toby Meloro (recording):  
 Well, FAA would know about it. Faust said it was green and blue lights.

@@ -1482,6 +1482,9 @@ Yeah, there's usually about four to six of them.
 [01:32:02] Art Bell:  
 Yeah, but do I know? Do I know what they're doing? No.
 
+[01:32:06] Caller 14:  
+Hmm.
+
 [01:32:07] Art Bell:  
 I don't.
 

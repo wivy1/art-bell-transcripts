@@ -1535,10 +1535,10 @@ Yes.
 Well, yes, you go backwards in time. You save Abraham Lincoln from being shot, but you're Abraham Lincoln. The Abraham Lincoln that existed in your universe, that Abraham Lincoln died. And what happens is the universe bifurcates, splits in half, creates two universes. The river of time forks into two rivers, not just one, and in one river, of course, is your old universe where Abraham Lincoln did, in fact, die. But you've opened up another universe where, in fact, time will permit an Abraham Lincoln that will not die at Ford's Theater. So the quantum theory allows a resolution, but the price you pay, of course, is you have a quantum leap. You have a parallel universe that then opens up, and therefore there are really no paradoxes in time travel stories. All paradoxes are resolved once you allow for the quantum principle to take over.
 
 [02:51:36] Art Bell:  
-Okay, back to our lines. First-time caller line. You're on the air with Dr. Kaku.
+Okay, back to our lines. First-time caller line. You're on the air with Dr. Kaku. Good morning.
 
 [02:51:43] Caller 6:  
-Good morning. Good morning, gentlemen.
+Good morning, gentlemen.
 
 [02:51:44] Art Bell:  
 Where are you, sir?

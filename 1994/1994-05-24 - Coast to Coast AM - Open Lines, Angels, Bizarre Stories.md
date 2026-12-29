@@ -85,10 +85,10 @@ Well, how about a very long, skinny needle in the ear?
 Nothing.
 
 [00:22:13] Art Bell:  
-No, you're not going to
+No, you're not going for that either.
 
 [00:22:14] Caller 1:  
-That. The mark will be so close on your right hand or forehead.
+They're not putting anything on me. The mark of the beast, though, goes on your right hand or forehead.
 
 [00:22:17] Art Bell:  
 Mm-hmm.
@@ -1861,7 +1861,13 @@ Well, hello.
 I didn't expect to get a direct shot in.
 
 [01:51:43] Art Bell:  
-Well, then why did you call? Oh, I see. We don't screen calls. We just, you know, we just put you on the air.
+Well, then why did you call? Oh, I see. We don't screen calls. We just-
+
+[01:51:47] Caller 23:  
+Oh.
+
+[01:51:47] Art Bell:  
+You know, we just put you on the air.
 
 [01:51:49] Caller 23:  
 Okay. Well, great. I just received a fax from a friend of mine on the Hawaiian legislature has voted, or I think the legislative committee has said that if the national debt gets to $6 trillion, or if the president of the Congress does something to subvert the Congress,

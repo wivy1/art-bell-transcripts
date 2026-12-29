@@ -330,7 +330,13 @@ Well, in this particular house, we had smelt this woman's perfume, and it was li
 Right.
 
 [00:27:09] Caller 5:  
-And I stopped, and it hit me, and it just-it was from the inside out. I just turned like to an iceberg, and it moved through me, and when it left me, you just there was the hair stood up all over my body. It was something else.
+And I stopped, and it hit me, and it just-it was from the inside out. I just turned like to an iceberg.
+
+[00:27:18] Art Bell:  
+Huh. Cold as ice.
+
+[00:27:19] Caller 5:  
+And it moved through me, and when it left me, you just there was the hair stood up all over my body. It was something else.
 
 [00:27:30] Art Bell:  
 Oh, better you than me. I very much appreciate the story, sir. I don't know. Entities moving through you. I don't know for sure that represents exactly what we just heard. It could be he walked into a room and there were entities there, and he could have hit a cold room. That you know, there are cold rooms, but I'm not sure how you would really know an entity had moved through you unless you had some visualization of it. Otherwise, how can you be sure of the effect? It could have been an effect on you that did not involve something moving through you. The idea of an entity moving through me gives me the GBS. East of the Rockies, you're on the air. Hello. Hello.
@@ -2082,10 +2088,19 @@ Well, I know you don't think so, but I'm saying you might find that would be tru
 Okay, it might, but I mean, just my whole view about life and things like that.
 
 [02:04:06] Harry Braun:  
-Well, let me ask you a question. Yes. If you have a tooth cavity, do you let the tooth run its natural course, or do you go to the dentist?
+Well, let me ask you a question.
+
+[02:04:07] Caller 11:  
+Yes.
+
+[02:04:08] Harry Braun:  
+If you have a tooth cavity, do you let the tooth run its natural course, or do you go to the dentist?
 
 [02:04:15] Caller 11:  
 I go to the dentist.
+
+[02:04:16] Harry Braun:  
+Ah, why do you do that?
 
 [02:04:16] Art Bell:  
 Me, I've let mine run naturally.

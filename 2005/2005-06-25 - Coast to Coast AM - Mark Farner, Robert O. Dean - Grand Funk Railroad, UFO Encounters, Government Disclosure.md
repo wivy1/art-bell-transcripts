@@ -131,7 +131,13 @@ You know, the average station has like 40 or 50 records they play. Man, that's i
 I know.
 
 [00:09:35] Art Bell:  
-We've got your stuff all over the place. You know, how could we not? Of course, we're an oldies station, and you and I are both now oldies.
+We've got your stuff all over the place. You know, how could we not?
+
+[00:09:38] Mark Farner:  
+Yeah.
+
+[00:09:39] Art Bell:  
+Of course, we're an oldies station, and you and I are both now oldies.
 
 [00:09:44] Mark Farner:  
 Yeah, we are.
@@ -1132,8 +1138,8 @@ And flew away.
 [01:04:11] Art Bell:  
 Yes. Now they did that here.
 
-[01:04:13] Robert O. Dean:  
-Get attention,
+[01:04:12] Robert O. Dean:  
+Think that didn't get attention in-
 
 [01:04:14] Art Bell:  
 And they did it in Russia, Robert. What do you think the message was?
@@ -1250,10 +1256,10 @@ Yes, I've had the same talk with Steven.
 But he's a bit naive. He doesn't realize what he's up against.
 
 [01:11:05] Art Bell:  
-Well, think of this way, Robert. He's you at an earlier stage. He's you at an earlier stage. I mean, there's a certain cycle to all of this discovery. Then you want to tell the world. He's still in the "I want to tell the world" sort of -
+Well, think of this way, Robert. He's you at an earlier stage. He's you at an earlier stage. I mean, there's a certain cycle to all of this discovery. Then you want to tell the world. He's still in the "I want to tell the world" sort of stage.
 
 [01:11:22] Robert O. Dean:  
-The learning curve, Art.
+It's a learning curve, Art.
 
 [01:11:26] Art Bell:  
 So you've chatted with him, but it doesn't go anywhere exactly, right?
@@ -1568,7 +1574,7 @@ Oh yes, I was in on that from the very beginning.
 That was real, Art. But look what people did with it. You know, oh, it couldn't be real. Now that was all set up. That was phony.
 
 [01:31:10] Art Bell:  
-You know, interestingly, I never heard anything that actually trashed that. That actually, in my mind, anyway, proved that wasn't true. I never.
+You know, interestingly, I never heard anything that actually trashed that. That actually, in my mind, anyway, proved that wasn't true. I never heard a thing.
 
 [01:31:22] Robert O. Dean:  
 No, no, they've never come out with any kind of proof that it wasn't true. Because the fact is, it was true.

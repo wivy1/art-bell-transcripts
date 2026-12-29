@@ -1033,7 +1033,13 @@ It was in Paris. It was only a few blocks away, actually.
 And so, what's striking me is that the measures that were not taking, given the fact that those armed radicals were with a weapon and at the show, I believe the American band metal band was playing at that time, and they had those AK-47 in inside of that club. That was just kind of a really strange and inconsistent with the previous events that happened. So I would back in Russia when that unfortunate event happened, I knew that things were much more tighter in a sense of security because you can't turn the corner, but there was security all over the place.
 
 [01:35:39] Art Bell:  
-All right, listen, I'm sorry, I've got to run on you. I very, very much appreciate your point of view and your call. All right, we're in open lines. Anything is fair game. The story in Paris, the sad story. God, there's a lot of people to be killed in one terrorist strike. It's a Mumbai like strike, right? Just go in with guns, explosives, and kill as many people as you can. That was the entire goal. Whether they still have anybody loose over there or not is entirely another question. Let us go to let's go to Phantom, I guess. Hello there on Skype. Hi.
+All right, listen, I'm sorry, I've got to run on you. I very, very much appreciate your point of view and your call. All right, we're in open lines. Anything is fair game. The story in Paris, the sad story. God, there's a lot of people to be killed in one terrorist strike. It's a Mumbai like strike, right? Just go in with guns, explosives, and kill as many people as you can. That was the entire goal. Whether they still have anybody loose over there or not is entirely another question. Let us go to let's go to Phantom, I guess. Hello there.
+
+[01:36:20] Caller 12 (Phantom):  
+Hello there.
+
+[01:36:20] Art Bell:  
+On Skype. Hi.
 
 [01:36:22] Caller 12 (Phantom):  
 How are you? Very all right.
@@ -1201,7 +1207,7 @@ More than going on his show, I would like to try that tank out. So, I'm toying s
 Yes, excellent. In relation to the French attacks, I only wanted to mention one thing, and that's just meditation-just taking 15 minutes out of the day to just sit down, notice your breath. I think it's important to not be reactive in this time, but rather to observe our thoughts and to notice our impulses. I think that may help in some way.
 
 [01:42:41] Art Bell:  
-It may. Thank you. I'm not against that at all. I think that intent is extremely important. Whether it's expressed through religious belief in prayer, or just simple concentration, or whatever you want to call it, I think it can have an effect. I am hesitant to direct many people in one, you know, toward one thing or another. Ever since the experiments I did, as you know, but should it be important enough, I definitely can get behind it. William on Skype below.
+It may. Thank you. I'm not against that at all. I think that intent is extremely important. Whether it's expressed through religious belief in prayer, or just simple concentration, or whatever you want to call it, I think it can have an effect. I am hesitant to direct many people in one, you know, toward one thing or another. Ever since the experiments I did, as you know, but should it be important enough, I definitely can get behind it. William on Skype, hello.
 
 [01:43:18] Caller 14 (William):  
 Yeah, Art, I've listened to you for I don't know quite a while. I remember as a kid, you know, used to get yelled at by my parents. You know, turn the radio off. You got school tomorrow. That was always kind of funny.

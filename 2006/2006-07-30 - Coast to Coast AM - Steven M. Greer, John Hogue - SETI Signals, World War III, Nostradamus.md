@@ -173,8 +173,8 @@ Oh yes, I'm sure it's not disinformation. Whether or not it can be used to discr
 [00:33:45] Art Bell:  
 Okay, R.J. from San Bernardino, California, says, "Art, it's not surprising that this story has not yet broken. I mean, look at what happened with the Phoenix Lights." Now, that one I can personally confirm, Doctor, because I was on the air the night the Phoenix Lights situation occurred. I took call after call after call after call. It was one wild night on radio. Believe me.
 
-[00:34:09] Steven M. Greer:  
-When it happened, I don't know if you know that, Art.
+[00:34:07] Steven M. Greer:  
+I was there underneath the thing when it happened, I don't know if you know that, Art.
 
 [00:34:11] Art Bell:  
 I do know that. So I took the calls.

@@ -809,7 +809,7 @@ Why did you defect?
 It's very long story, Art. Very long story, but if very briefly, I can tell you that I could not provide any more my very special services for absolutely irresponsible people, corrupted from top to bottom,
 
 [01:01:15] Art Bell:  
-Corrupted,
+Corrupted. Corrupted. That's-
 
 [01:01:17] Stanislav Lunev:  
 Corrupted people, and with direct links with organized crime groups in Russia.
@@ -1058,7 +1058,7 @@ Just now, he is one of the most prominent politician leaders in Russian Federati
 All right. So he has been saying Alexander Lebed has been saying that he believes Boris Yeltsin is pushing Russia into civil war.
 
 [01:22:10] Stanislav Lunev:  
-He took him too much, and sometimes he doesn't follow his own views. He said only few days before. But these views that Yeltsin government pushing Russia to the civil war, yes, it's correct because all what is going on just now in Russian Federation clearly demonstrating that in this country any other day it could be social explosion of people who cannot afford to be in the same very, very bad position and situation as there just now, and if this social explosion would be in place, it would be in the country with tens of thousands of nuclear weapons and hundreds of metric tons of chemical and biological weapons.
+He took him too much, and sometimes he doesn't follow his own words he said only few days before. But these words that Yeltsin government pushing Russia to the civil war, yes, it's correct because all what is going on just now in Russian Federation clearly demonstrating that in this country any other day it could be social explosion of people who cannot afford to be in the same very, very bad position and situation as there just now, and if this social explosion would be in place, it would be in the country with tens of thousands of nuclear weapons and hundreds of metric tons of chemical and biological weapons.
 
 [01:23:11] Art Bell:  
 Yes, we see pictures now of Russian civilians trying to get into their banks. I'm sure you've seen the pictures, and there is no money. The ruble now is about 17 to 1 against the dollar. Russia economically is completely melting down, and when that happens, usually you have governments that change or you have civil wars,

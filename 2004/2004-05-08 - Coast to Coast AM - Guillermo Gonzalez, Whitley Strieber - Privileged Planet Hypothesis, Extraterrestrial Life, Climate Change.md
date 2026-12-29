@@ -1887,7 +1887,19 @@ Well, okay. So scientifically, as we understand it right now, we could never get
 Yeah, I think.
 
 [02:27:39] Art Bell:  
-So it's silly to ask you, professor, what's in the mind of a creator who would create all of that? Right? And if we are to be the sole point of Genesis, he has not given us a way to get to it.
+So it's silly to ask you, professor, what's in the mind of a creator who would create all of that?
+
+[02:27:45] Guillermo Gonzalez:  
+Right.
+
+[02:27:45] Art Bell:  
+And if we are to be the sole
+
+[02:27:47] Guillermo Gonzalez:  
+Right.
+
+[02:27:47] Art Bell:  
+point of Genesis, he has not given us a way to get to it.
 
 [02:27:52] Guillermo Gonzalez:  
 Well, if that was his intent, which we don't know.

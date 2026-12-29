@@ -1052,7 +1052,7 @@ Okay, and three?
 And three, on a more frivolous note, supposing you had a three-year-long yearning or knowing that you are going to meet this certain person, he doesn't know you exist. Is there any way to see if what kind of odds there are in these two people?
 
 [01:17:56] Art Bell:  
-That'd be your soulmate. All right, I've got him, Ed. Let's take them in order. Is there any sort of personality trait or type of person who is better suited to remote viewing?
+That'd be your soulmate. All right, I've got 'em. Ed, let's take them in order. Is there any sort of personality trait or type of person who is better suited to remote viewing?
 
 [01:18:09] Edward A. Dames:  
 The general answer is no, except the people that that do the best in training are the ones that work the hardest and have a lot of patience with themselves. So we found the people like high school and college professors, people like that who, for instance, who grade papers, stay up all night, and plug away at the same thing. They seem to do quite well in remote viewing because you have to hang in there for 45 minutes in a remote viewing session. They do well. People that work with a lot of details, like auto mechanics, or contractors who have to read blueprints and work on this detail work all day long, they do exceedingly well because they have a lot of patience. They know that they can't take any shortcuts. They've got to do the detail work bit by bit by bit. They do exceedingly well. There are no shortcuts in this work. So those personalities work well. As far as question two, no, I have never looked for, nor do I intend upon looking for the golden plate. I think as you mentioned.

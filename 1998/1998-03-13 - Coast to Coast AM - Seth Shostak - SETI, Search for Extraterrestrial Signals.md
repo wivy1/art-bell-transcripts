@@ -1355,10 +1355,10 @@ Well, there may be something to that. I think the caller's point is that doggone
 Kind of like a radar sweep.
 
 [01:37:08] Seth Shostak:  
-Yeah, he could do that too.
+Yeah, he could do that too. So, you know, I think-
 
 [01:37:11] Caller 2:  
-So that would be so quick that it probably wouldn't be noticeable.
+Yeah, but that would be so quick that it probably wouldn't be noticeable.
 
 [01:37:15] Art Bell:  
 Yes, but it would be repetitive.

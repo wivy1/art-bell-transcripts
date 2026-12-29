@@ -976,10 +976,16 @@ Well, as I said before, when I answer the question where I said in my book there
 Yes, but bearing the numbers in mind, why is it not at least reasonable to contemplate the possibility that you are, by your own definition, brain damaged?
 
 [01:50:01] Matthew Alper:  
-Well, it's true. There, you know, one could, for instance, have that part of the brain removed or damaged and lose their capacity for spirituality. And at the same time, there are people been hit in the head. It's called an organic psychosyndrome where you're banged in the head and you become hyperreligious, where it actually stimulates that part of the brain.
+Well, it's true. There, you know, one could, for instance, have that part of the brain removed or damaged and lose their capacity for spirituality. And at the same time, there are people been hit in the head. It's called an organic psychosyndrome where you're banged in the head and you become hyperreligious.
+
+[01:50:21] Art Bell:  
+Right.
+
+[01:50:21] Matthew Alper:  
+Where it actually stimulates that part of the brain.
 
 [01:50:23] Art Bell:  
-Right. That's correct. Yes.
+Right, right. That's correct. Yes.
 
 [01:50:25] Matthew Alper:  
 Yeah. In those cases, one could say technically either one is brain damaged, the atheist or the hyperreligious person. But in regard to just the way, if you're born that way, and then brought up in society that way, you represent a healthy part of a cross section by which every animal contains diversity in its species, and diversity is healthy. Because as environments shift and fluctuate, it means that there's more possibilities that will there'll be you know a member of that species that will have an adaptive, you know, value to a new environment. So if we reach a place where, you know, it's advantageous to be atheistic, there's a part of our species that will be able to then populate the world with that adaptive value. You know.

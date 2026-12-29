@@ -26,7 +26,7 @@ Yes, Mike.
 Okay, the first thing I wanted to make a comment, Art, about the Egyptian program and how much any comparison has been done to the pyramids in, like, Central and South America, and then also.
 
 [00:15:55] Art Bell:  
-Well, the Egyptian program-I don't think compared at all to Central and South America. I saw the project program on Egypt.
+Well, the Egyptian program-I don't think compared at all to Central and South America. I saw the project program on Egypt, if that's-
 
 [00:16:02] Caller 1 (Mike):  
 Oh yes, so did I. This past week,
@@ -1082,7 +1082,7 @@ I believe that because of people having been pronounced clinically dead and bein
 But a child,
 
 [01:11:33] Barbara McBeath:  
-And so a child, I would imagine, does not realize they are dead when.
+And so a child, I would imagine, does not realize they are dead when they do die.
 
 [01:11:37] Art Bell:  
 I mean, an adult, for example, that is ill, might have an expectation that they could die. An adult who is very old might just have a general expectation their time is short, but a child would not have such an expectation.
@@ -1247,7 +1247,7 @@ Yes.
 Well, then that rules that out. Could it be the property?
 
 [01:19:13] Brendan Cook:  
-I honestly don't think it has anything to do with the property or the home. I really believe it's him. I believe that being a funeral director, he has contacted the spirits.
+I honestly don't think it has anything to do with the property or the home. I really believe it's him. I believe that being a funeral director, he has contacted the spirits somehow.
 
 [01:19:26] Art Bell:  
 Okay. Well, then you had to go to him, I'm sure, and ask how many children in recent years he's
@@ -2273,10 +2273,10 @@ Yes.
 And we got absolutely nothing.
 
 [02:12:00] Art Bell:  
-Really? Huh. That's really interesting. So that it's
+Really? Huh. That's really interesting. So that-
 
 [02:12:05] Barbara McBeath:  
-Like you know, if you don't talk to people, more than likely they're not going to talk to you.
+It's like you know, if you don't talk to people, more than likely they're not going to talk to you.
 
 [02:12:11] Art Bell:  
 Gotcha. Number 18.
@@ -2498,7 +2498,7 @@ And we've got a link up, of course, for that as always.
 Yes. Or you can email us at `thegis@ghostpix.com`, or you can actually go to the homepage and email each individual member personally.
 
 [02:19:30] Art Bell:  
-The GIS at Ghostpix. That's G-H-O-S-T-P-I-X.
+Wait a minute. The GIS at Ghostpix. That's G-H-O-S-T-P-I-X.
 
 [02:19:36] Brendan Cook:  
 That's correct.

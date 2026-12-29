@@ -372,10 +372,10 @@ Nor am I.
 But I just wanted to go ahead and give a report of that, and I'm not sure if anybody else went ahead in the Charlotte area actually noticed what was going on in the uptown area.
 
 [00:31:22] Art Bell:  
-All right. Well, let's ask anybody else in Charlotte notice guys in suits with earpieces, sort of wandering around in the middle of Charlotte for who knows what reason. Interesting. Wildcard line, you're on the air.
+All right. Well, let's ask anybody else in Charlotte notice guys in suits with earpieces, sort of wandering around in the middle of Charlotte for who knows what reason. Interesting. Wildcard line, you're on the air. Hello.
 
 [00:31:39] Caller 7 (George):  
-Hello. Hi, Art.
+Hi, Art.
 
 [00:31:40] Art Bell:  
 Hello.
@@ -2224,13 +2224,16 @@ Mm-hmm.
 Is a man whose spirit is going to live on for a long time to come. And Osama has established that mark on history. And again, this is a 1,400-year-long global war, world war, and the one religious system that is set up for global governance and has been from the very beginning is Islam. I'll leave that dangling without explaining it because we're-
 
 [02:16:32] Art Bell:  
-Short on time. Wildcard line, you're on the air with Howard Bloom.
+Short on time. Wildcard line, you're on the air with Howard Bloom. Hi.
 
 [02:16:35] Caller 14 (Vince):  
-Hi. Good morning, Art and Howard.
+Good morning, Art and Howard.
 
 [02:16:37] Art Bell:  
 Yes.
+
+[02:16:37] Howard Bloom:  
+Hi.
 
 [02:16:38] Caller 14 (Vince):  
 This is Vince from Denver, and my question is this: We, I've heard it said that there's more oil shale reserves in Colorado than there is oil reserves in Saudi Arabia. My question to you would be: If we could find a way to bring it out as cheaply as we could buy Middle East oil, would you, and thereby making the U.S. independent of foreign sources, well, would you still be against the use of oil?

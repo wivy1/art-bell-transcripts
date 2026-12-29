@@ -1213,7 +1213,13 @@ Yes.
 So you sling beer around all day.
 
 [01:28:32] Caller 10 (Stu):  
-I well, I used to drive for him, but now I load beer.
+I-well, I used to
+
+[01:28:33] Art Bell:  
+All night?
+
+[01:28:33] Caller 10 (Stu):  
+drive for him, but now I load beer.
 
 [01:28:37] Art Bell:  
 What's that like? Loading that much beer?

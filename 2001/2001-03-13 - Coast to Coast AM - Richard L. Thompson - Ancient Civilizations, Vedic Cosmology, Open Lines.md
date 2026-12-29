@@ -1322,6 +1322,9 @@ No, let's ask the doctor. It's a very good question.
 [01:52:24] Richard L. Thompson:  
 Well, of course, I haven't really done any extensive research into astrology. I know there's some controversial points there. People will argue that if you calculate the gravitational effect of, say, the planet Jupiter on a human body, you get a very, very tiny quantity. Of course, even if there is some effect, it doesn't necessarily have to be gravitational. It could be something else. So it's really an empirical question. First of all, is there some effect to be explained? And then secondly, then what is the explanation? Just like in this whole discussion, the argument has been there is evidence for a more advanced ancient civilization. But then one has to explain, well, okay, what became of, say, the physical evidence for it? And so forth.
 
+[01:53:17] Art Bell:  
+All this stuff. Yes.
+
 [01:53:18] Caller 4 (Christopher):  
 Doctor, in fact, that's exactly the point, the second point I wanted to touch on. And I'll try to make it real brief, and then I'll get off and listen. You know, if we've had so many earth upheavals, okay, and I can tell you right now, you mentioned earlier about, you know, the big iron beams or, you know, steel beams and girders from the skyscrapers and whatnot. You know, they wouldn't last very long if an ice age came along and giant glaciers ground them into nothing. But even if you leave girders, steel girders out in 20 or 30 years, they're already rusting away to nothingness. The only thing that would be left would be the big concrete foundations, and that's what we see of these ancient civilizations. We see huge, like the big block of Baalbek and these giant inexplicable foundations of what we assume were pyramids, or maybe they were skyscrapers for all we know. But the fact of the matter is, there's not much left.
 

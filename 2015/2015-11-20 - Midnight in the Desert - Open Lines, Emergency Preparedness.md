@@ -436,7 +436,13 @@ I got it. I got it.
 It's mine. Ah, you guys are all right. Okay. Well, I guess that that makes sense.
 
 [00:37:45] Caller 5 (Glenn):  
-I also I am I am a believer in God, so I do believe at some point, you know, the Messiah Jesus is going to come back. But there's a lot of bad stuff. I think that has to happen before then. Don't actually don't figure I'll probably be living on this planet for another 15 years. You know, you might be. I could be.
+I also I am I am a believer in God, so I do believe at some point, you know, the Messiah Jesus is going to come back. But there's a lot of bad stuff. I think that has to happen before then. Don't actually don't figure I'll probably be living on this planet for another 15 years. You know, I figure-
+
+[00:38:03] Art Bell:  
+You might be.
+
+[00:38:05] Caller 5 (Glenn):  
+I could be.
 
 [00:38:05] Art Bell:  
 I frequently surprise myself. You know, every day I wake up and go, "Really again?"

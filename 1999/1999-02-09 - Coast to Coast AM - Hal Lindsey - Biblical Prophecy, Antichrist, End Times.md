@@ -41,10 +41,10 @@ I think he really would. I responded to him too and asked him a couple questions
 Well, he's the one. Look, he put it he put it in the message that he sent to me. I posted the message. He invited people to email him. So if the Antichrist has email problems, join the club.
 
 [00:23:02] Caller 1 (Sean):  
-Yeah, well, you see, the thing, the only thing, I'm a little skeptical with regards to him because with the way that he speaks, and I think that that if he were to come on your show, I don't think he would last even three hours speaking the way that he did in that fax because people don't speak that way now, you know. I think
+Yeah, well, you see, the thing, the only thing, I'm a little skeptical with regards to him because with the way that he speaks, and I think that that if he were to come on your show, I don't think he would last even three hours speaking the way that he did in that fax because people don't speak that way now, you know. I think that-
 
 [00:23:19] Art Bell:  
-that yeah. For anybody who wants to know what we're talking about, go to my website, read the, now, the text form. We have a nice text forum up there now. From somebody claiming to be the Antichrist, and then you will understand what we're talking about. You can even begin a dialogue, your own personal dialogue with Antichrist, if you wish. Boy, I wonder what Hal Lindsey is going to think about this.
+Yeah. For anybody who wants to know what we're talking about, go to my website, read the, now, the text form. We have a nice text forum up there now. From somebody claiming to be the Antichrist, and then you will understand what we're talking about. You can even begin a dialogue, your own personal dialogue with Antichrist, if you wish. Boy, I wonder what Hal Lindsey is going to think about this.
 
 [00:23:40] Caller 1 (Sean):  
 Well, well, that fax was even in a really freaky font when it was up there yesterday in three separate parts. I mean, it was just it seemed a little bit too what people were expecting. I'm not sure. What do you think?
@@ -2069,10 +2069,10 @@ And it's difficult, Art, but we try.
 You know, I remember the day when I was on one radio station, and I personally would always reply to every single person. But it's so far out of my control now.
 
 [02:16:20] Hal Lindsey:  
-Oh yeah, yeah. You've got people from all over the world tuned into your stuff.
+Oh yeah, yeah. You've got people from all over the world tuned into your stuff. You couldn't possibly do it all.
 
 [02:16:27] Art Bell:  
-You must have exactly the same problem.
+And so, right, so you- you must have exactly the same problem.
 
 [02:16:31] Hal Lindsey:  
 We somewhat, yeah, somewhat. But I'll tell you what's generating the greatest response for us right now. Cliff Ford and I do a news show on KTBN television,
@@ -2570,13 +2570,19 @@ Well, I know that Christians have visions, and I think that they just simply nee
 Right. All right. Stand right there.
 
 [02:37:54] Hal Lindsey:  
-I think there are true visions, and I think there can be visions that are deceptive, and you have to prove them one
+I think there are true visions, and I think there can be visions that are deceptive, and you have to prove them-
 
 [02:38:02] Art Bell:  
-Way or the other.
+One way or the other.
 
 [02:38:02] Hal Lindsey:  
-One way or the other, as the Scripture says, "Try the spirits to see if they be of God."
+One way or the other, as the Scripture says, "Try the spirits-
+
+[02:38:06] Art Bell:  
+All right.
+
+[02:38:06] Hal Lindsey:  
+-to see if they be of God."
 
 [02:38:07] Art Bell:  
 A few minutes of rest. We'll be right back.
@@ -2630,7 +2636,13 @@ That's the nice thing about being able to do it yourself. Not to have it. I don'
 Really?
 
 [02:41:00] Art Bell:  
-Yeah. Mm-hmm. And I do it from home too.
+Yeah.
+
+[02:41:01] Hal Lindsey:  
+Mm-hmm.
+
+[02:41:01] Art Bell:  
+And I do it from home too.
 
 [02:41:02] Hal Lindsey:  
 That's terrific.

@@ -561,7 +561,7 @@ Quite a lot. We have a huge chapter in that book, UFO USSR, dedicated to the und
 Croakers, you called them croakers?
 
 [01:10:20] Paul Stonehill:  
-Because they emitted sounds like croaking of like a frog would do, you know, similar, and the Soviet submariners were able to record such, and they were so apprehensive about it that they had created a special program to study it. They wanted to know what danger such objects would, you know, make for Soviet submarines. But that was not the only incident.
+Croakers, because they emitted sounds like croaking of like a frog would do, you know, similar, and the Soviet submariners were able to record such, and they were so apprehensive about it that they had created a special program to study it. They wanted to know what danger such objects would, you know, make for Soviet submarines. But that was not the only incident.
 
 [01:10:47] Art Bell:  
 Paul, are you sure these croakers were not biologicals of some sort?

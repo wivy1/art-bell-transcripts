@@ -587,13 +587,13 @@ Exactly.
 Never changes. He never enlarges. He never embellishes. He just tells it like it was.
 
 [00:32:37] Caller 9 (Andy):  
-Especially when you hear him talk about annihilation reactors and gravity amplifiers and the propulsion techniques.
+Especially when you hear him talk about annihilation reactors and gravity amplifiers and the propulsion techniques that allowed-
 
 [00:32:46] Art Bell:  
-That's correct.
+That's correct. That's correct.
 
 [00:32:48] Caller 9 (Andy):  
-That's correct. Fascinating. Well, listen, Art. I'm glad you're back, and it's nice talking to you again.
+Fascinating. Well, listen, Art. I'm glad you're back, and it's nice talking to you again.
 
 [00:32:51] Art Bell:  
 Good talking to you. Thank you very much. Exactly. So his story has remained very constant, and when you listen to Bob, he's a very, very credible individual. That has always been my assessment. I interviewed him as long as what, 10 years ago, 12 years ago. East of the Rockies, you're on air. Hi.
@@ -2612,13 +2612,19 @@ All the possibilities, right? The one who can come into that reptilian sport wit
 All right, but let's not talk about the quarterback. I see where you're driving there, and you're absolutely right. Let's talk about the guy who is sitting up on the line, and his job is to crush and possibly break the bones of the guy on the other side. The minute the ball is snapped, what about that guy?
 
 [02:54:13] Neil Slade:  
-Well, I probably, you know, what's going to, if you're talking about someone who has a less thinking kind of,
+Well, I probably, you know, what's going to, if you're talking about someone who has a less thinking kind of-
 
 [02:54:20] Art Bell:  
-More, I do, I am,
+Job.
+
+[02:54:20] Neil Slade:  
+More-
+
+[02:54:21] Art Bell:  
+I do, I am, yes.
 
 [02:54:22] Neil Slade:  
-Yes, yeah. His performance is probably going to be related very much so to things that he does mentally while he's doing that.
+Yeah. His performance is probably going to be related very much so to things that he does mentally while he's doing that.
 
 [02:54:34] Art Bell:  
 Well, generally mentally, he's sitting there thinking, kill, kill, kill, gritting his teeth, staring at the other guy, thinking, your mother wears combat boots and worse.
@@ -3065,7 +3071,13 @@ Yes, that's right. That's right. That was a very good example.
 Yes, but I also wanted to comment that cloud busting. When you sent emails out about that, I said, "By gosh, I forgot all about that. I first started doing that 30 years ago, and darn if it doesn't work."
 
 [03:16:29] Neil Slade:  
-Dang! Isn't it? Doesn't it blow your mind? Absolutely. You think this is impossible, right?
+Dang! Isn't it? Doesn't it blow your mind?
+
+[03:16:32] Caller 25 (Mary):  
+Absolutely.
+
+[03:16:32] Neil Slade:  
+You think this is impossible, right?
 
 [03:16:34] Caller 25 (Mary):  
 Oh yeah.

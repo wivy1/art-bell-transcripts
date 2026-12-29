@@ -105,10 +105,10 @@ There's none that really will work, not to replace what we're losing.
 Right?
 
 [00:27:50] Art Bell:  
-It'll be a different world. All right, thank you very much for your responses. I appreciate it. It would be a very different world. You know, he's sort of. I'm not sure that I'm as pessimistic as Kunstler is in this article. He is pretty pessimistic, and you know me, I can be very pessimistic and cynical and all the rest of it. And I don't think it's going to get. I hope it's not going to get down to that. But one can see that if anything could do it, this would be what could do it. Wildcard line, you're on the air.
+It'll be a different world. All right, thank you very much for your responses. I appreciate it. It would be a very different world. You know, he's sort of. I'm not sure that I'm as pessimistic as Kunstler is in this article. He is pretty pessimistic, and you know me, I can be very pessimistic and cynical and all the rest of it. And I don't think it's going to get. I hope it's not going to get down to that. But one can see that if anything could do it, this would be what could do it. Wildcard line, you're on the air. Hi.
 
 [00:28:21] Caller 2 (Robert):  
-Hi. Hi. Excellent topic you have tonight. Art, it's Robert from Los Angeles.
+Hi. Excellent topic you have tonight. Art, it's Robert from Los Angeles.
 
 [00:28:24] Art Bell:  
 Yes, sir.
@@ -1153,7 +1153,13 @@ No, that sounds good to me.
 Yeah, seems wise. It seems wise. I had heard, for example, that long before we would hit $55 per barrel, that you know the pumping in California and all around the nation would be going full tilt boogie, but it's not yet, really, is it? I mean, we're already at $55 a barrel, and they're not crank. You don't see them cranking up yet, so maybe that's the wrong price. Maybe it's going to be $75 a barrel, $100 a barrel before it becomes interesting and productive to start our own wells up again to get what's left. I don't know. First-time caller line, you're on the air.
 
 [01:23:35] Caller 16 (Stephanie):  
-This is Stephanie from Del Mar, California. Hello. Hello. I'm also an organic farmer.
+This is Stephanie from Del Mar, California.
+
+[01:23:37] Art Bell:  
+Hello.
+
+[01:23:38] Caller 16 (Stephanie):  
+Hello. I'm also an organic farmer.
 
 [01:23:40] Art Bell:  
 Oh, really?
@@ -1351,10 +1357,10 @@ Yeah, but you heard her attitude, though. I mean, her attitude was she's already
 Smart. Oh yeah, that's what we have to do. But if people are going to sit in their suburban homes and depend on the two boxes of water that they buy from King Soopers every month, and they think they're doing good and stocking up and everything, if they're depending on that, they are going to live in the Mad Max scenario.
 
 [01:39:00] Art Bell:  
-Appreciate your call, sir. Thank you very much. Most people are going to stick it out in their suburban homes, right? One of the points made in the article was about suburbia. I forget exactly what he said, but he said it's going to be regarded as one of the biggest tragic things that America ever did. Was build suburbia? I forget the exact. Let's see. He said suburbia will come to be regarded as the greatest misallocation of resources in the history of the world. It has a tragic destiny. East of the Rockies, you're on the air.
+Appreciate your call, sir. Thank you very much. Most people are going to stick it out in their suburban homes, right? One of the points made in the article was about suburbia. I forget exactly what he said, but he said it's going to be regarded as one of the biggest tragic things that America ever did. Was build suburbia? I forget the exact. Let's see. He said suburbia will come to be regarded as the greatest misallocation of resources in the history of the world. It has a tragic destiny. East of the Rockies, you're on the air. Hi.
 
 [01:39:39] Caller 18 (Larry):  
-Hi. Hi, Art.
+Hi, Art.
 
 It's Larry from Schenectady, New York.
 
@@ -2313,10 +2319,10 @@ Yes, sir.
 90 miles north of St. Louis, listening on the good old KTRS, Big 550.
 
 [02:23:50] Art Bell:  
-It's big.
+It's big, all right.
 
-[02:23:51] Caller 26 (Ron):  
-Art, fantastic program, and I'm in the middle of farm country here.
+[02:23:53] Caller 26 (Ron):  
+Fantastic program, and I'm in the middle of farm country here.
 
 [02:23:58] Art Bell:  
 Right.
@@ -2606,10 +2612,10 @@ Oh, well.
 The Germans at Mercedes, for example, as you know, are developing hybrid cars that may be going into that possibility, and
 
 [02:39:36] Art Bell:  
-That's another. Well, that's really getting out on a limb. I thank you for the call all the way from Europe. I do appreciate it, but that's zero point maybe. But there's no zero point riding around on our roads right now or yours in France. So that's pretty far out on a limb. As for the rest of it, sure, Europe has adapted to higher prices. But look, the traffic clogs in Paris are pretty bad. I was there and I remember pretty bad indeed. So this is a worldwide problem, and I'm not suggesting we ought not. In fact, I'm sort of pleading with the powers that be to yes, go ahead and let us begin doing all of these things that will mitigate this and may push it a few years further away if we start doing them now. But I'm pointing out that we're not. We're not doing these things, and we have got to start, and we have got to start soon, and it's got to be done. This is one thing that, one place where I think the federal government does have a responsibility for all the things they get their fingers into where they ought not. This is one area where they should be very, very, very much involved because it is a national security issue. Our national security is at stake, so it is an appropriate place for our government to be. And where are they? First-time caller line, you're on the air.
+That's another. Well, that's really getting out on a limb. I thank you for the call all the way from Europe. I do appreciate it, but that's zero point maybe. But there's no zero point riding around on our roads right now or yours in France. So that's pretty far out on a limb. As for the rest of it, sure, Europe has adapted to higher prices. But look, the traffic clogs in Paris are pretty bad. I was there and I remember pretty bad indeed. So this is a worldwide problem, and I'm not suggesting we ought not. In fact, I'm sort of pleading with the powers that be to yes, go ahead and let us begin doing all of these things that will mitigate this and may push it a few years further away if we start doing them now. But I'm pointing out that we're not. We're not doing these things, and we have got to start, and we have got to start soon, and it's got to be done. This is one thing that, one place where I think the federal government does have a responsibility for all the things they get their fingers into where they ought not. This is one area where they should be very, very, very much involved because it is a national security issue. Our national security is at stake, so it is an appropriate place for our government to be. And where are they? First-time caller line, you're on the air. Hello.
 
 [02:41:02] Caller 31:  
-Hello. Hello.
+Hello.
 
 [02:41:02] Art Bell:  
 Hi.

@@ -1183,6 +1183,9 @@ I have the original papers.
 [01:56:52] Art Bell:  
 Oh, you still have them?
 
+[01:56:54] Art Bell:  
+I don't know if that's good.
+
 [01:56:54] Michael Drosnin:  
 I took a certain number of them in order to make sure they were fully authenticated by document experts.
 

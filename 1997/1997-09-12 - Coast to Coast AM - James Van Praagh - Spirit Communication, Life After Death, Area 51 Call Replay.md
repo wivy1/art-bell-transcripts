@@ -2949,10 +2949,10 @@ Yes.
 This man feels as though he's been over there for a long time. He's very well adjusted over there, and he's been with family members. I also see sisters. I don't know what that means.
 
 [02:16:59] Caller 12 (Roberta):  
-Yeah, he was very close to his sister. Okay,
+Yeah, he was very close to his sister.
 
 [02:17:01] James Van Praagh:  
-Because he's with her now. He talks about his sister. Mm-hmm. He loves you very, very much.
+Okay, because he's with her now. He talks about his sister. Mm-hmm. He loves you very, very much.
 
 [02:17:10] Caller 12 (Roberta):  
 Oh, thanks.

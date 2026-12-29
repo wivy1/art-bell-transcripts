@@ -1591,10 +1591,16 @@ As I said, I talk to myself in plural, and I was originally both male and female
 So, boy, talk about being in touch with your feminine side.
 
 [02:07:24] Caller 15:  
-Huh. Yeah, that's what you're talking about. I am a human man at this point.
+Huh. Yeah, that's what you're talking about. I am a- I am a human man at this point.
 
 [02:07:29] Art Bell:  
-By the way, since you have been both, uh-huh, which do you prefer?
+By the way, since you have been both,
+
+[02:07:32] Caller 15:  
+Uh-huh.
+
+[02:07:32] Art Bell:  
+which do you prefer?
 
 [02:07:35] Caller 15:  
 Well, at this point, I believe that it's more beneficial for me to be the human man. At one point, it was more beneficial for me to be the human woman because at that point, I was giving birth to offspring and was actually going to be the creation of all offspring. Everyone would have been born through me, but that through us. But that did not happen. There was a problem came up, and that the godlike man who had been created to actually till the soil and take care of the earth decided he was going to have a child of his own, and which they did, and that child murdered me.
@@ -2059,10 +2065,16 @@ There had been a nuclear Holocaust.
 Oh, let's see, that's horrific.
 
 [02:37:49] Caller 20 (Francis):  
-I do not know those.
+I do not know, though, if it was accidental.
 
 [02:37:50] Art Bell:  
-Hold on, hold on. Yes, stay right there. We'll be right back.
+Hold on, hold on.
+
+[02:37:52] Caller 20 (Francis):  
+Yes.
+
+[02:37:52] Art Bell:  
+Stay right there. We'll be right back.
 
 [02:40:12] Unknown Speaker 2 (recording):  
 The news now from KOMO News Talk 1000 KOMO, Seattle's news, traffic, and weather station.
@@ -2128,7 +2140,13 @@ Ah, I do not remember that now. Or she said it was something deliberate or somet
 Right.
 
 [02:47:02] Caller 20 (Francis):  
-And something had gone astray. Like I said, I don't know if it was accidental or on purpose. And it set off like a nuclear fission. She was describing to me, and the fires that came about and the air was even burning. People had to go. They used they had things underground where they grew things and so on. Here and there, that people that could leave left as many ships or whatever that they had at the time. They tried to get as many people out of here as they could, but others had to be left behind because time ran out. They do did go underground into caves, into tunnels, into anything that they could possibly get into, where they had to remain for some time. Many of the old people had died out. There were children being born, you know, underground, right? Because they couldn't come out. Everything was burnt, and she says that is what has left the desert in Egypt. It was in places that had been lush green places. She said that back when she talked about the Sphinx, that was built at the time. It was a lush green place. Tell me about the library under the Sphinx, and that someday I would see it. Anyway, people left, but they have come back and visited. The people that went underground, there were mutations had taken place from this nuclear stuff. Mhm. The old people had died out, and when they finally were able to emerge. Everything was gone. Their technology, whatever, memories of things, yes. But trying to put their life back together and so on. She said many things that we have found in like the caves in France, for instance, which we have called cavemen or Neanderthal men, type of people. These were mutations, and these were not what we would call. They were not some primitive kind of people. They were people that were had been left and had to start over again.
+And something had gone astray. Like I said, I don't know if it was accidental or on purpose. And it set off like a nuclear fission. She was describing to me, and the fires that came about and the air was even burning. People had to go. They used they had things underground where they grew things and so on. Here and there, that people that could leave left as many ships or whatever that they had at the time. They tried to get as many people out of here as they could, but others had to be left behind because time ran out. They do did go underground into caves, into tunnels, into anything that they could possibly get into, where they had to remain for some time. Many of the old people had died out. There were children being born, you know, underground, right? Because they couldn't come out. Everything was burnt, and she says that is what has left the desert in Egypt. It was in places that had been lush green places. She said that back when she talked about the Sphinx, that was built at the time. It was a lush green place. Tell me about the library under the Sphinx, and that someday I would see it. Anyway, people left, but they have come back and visited. The people that went underground, there were mutations had taken place from this nuclear stuff.
+
+[02:48:39] Art Bell:  
+Mhm.
+
+[02:48:40] Caller 20 (Francis):  
+The old people had died out, and when they finally were able to emerge. Everything was gone. Their technology, whatever, memories of things, yes. But trying to put their life back together and so on. She said many things that we have found in like the caves in France, for instance, which we have called cavemen or Neanderthal men, type of people. These were mutations, and these were not what we would call. They were not some primitive kind of people. They were people that were had been left and had to start over again.
 
 [02:49:19] Art Bell:  
 You sound like a very rational lady, but to some people, you're saying very irrational things. You know that.

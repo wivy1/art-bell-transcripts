@@ -544,7 +544,13 @@ Well, it's extremely common. You know, I didn't even realize myself how common i
 Now, there's a new one. Is it your belief, Joshua, that animals have a greater propensity to come back from the other side than do humans?
 
 [01:13:38] Joshua P. Warren:  
-I don't think there's anything greater about it. I think it's about equal. And you know, it kind of goes back to what we were talking about earlier, looking at the connection between animate and inanimate objects and their relationship to ghosts. You know, I'm criticized sometimes by people of faith who say, "Well, you know, only humans have souls, and animals don't." For you to make that claim is an insult to humans. And I say, well, you know, when you look at humans and animals under the microscope, I mean, at the smallest levels, there is nothing really there that you can use to tell the difference between us.
+I don't think there's anything greater about it. I think it's about equal. And you know, it kind of goes back to what we were talking about earlier, looking at the connection between animate and inanimate objects and their relationship to ghosts. You know, I'm criticized sometimes by people of faith who say, "Well, you know, only humans have souls, and animals don't.
+
+[01:13:59] Art Bell:  
+I know. I know.
+
+[01:13:59] Joshua P. Warren:  
+And for you to make that claim is an insult to humans." And I say, well, you know, when you look at humans and animals under the microscope, I mean, at the smallest levels, there is nothing really there that you can use to tell the difference between us.
 
 [01:14:16] Art Bell:  
 Not as far as I'm concerned, Joshua. If you live with an animal, inside dog or, in my case, inside cats, and you look at every aspect of that animal, there is nothing, in my opinion, that separates them, and us, other than the ability to vocally communicate. Everything else: oh, jealousy, anger, happiness, depression, playfulness, even self-awareness, curiosity. I could go on and on and on and on with the list. But the people who live with pets know that I'm right. They have all of these things. So, other than the ability to vocalize, as far as I'm concerned, my cats and cats and dogs and probably other mammals have souls. Now that's going to engender a lot of criticism, as you mentioned, because well, it's not supposed to be. We're supposed to be the only ones with souls, but I don't believe that, Joshua.

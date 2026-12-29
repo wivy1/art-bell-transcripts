@@ -1538,7 +1538,7 @@ And that ran over about 20 years.
 Yeah, but here's what I just can't digest, and this is like a rewind to a little while ago, Stephan, and that is that if the message could be, for example, man bomb flight 1125.
 
 [01:42:43] Stephan A. Schwartz:  
-Well, you wouldn't get flight 11.
+Well, you wouldn't get flight 1125.
 
 [01:42:45] Art Bell:  
 All right. Well, whatever. Get close enough so that it would be useful information for the FBI or whoever else would stop this kind of thing. Then this would be in use today. And the fact that it's not in official use seems beyond all reason to me.

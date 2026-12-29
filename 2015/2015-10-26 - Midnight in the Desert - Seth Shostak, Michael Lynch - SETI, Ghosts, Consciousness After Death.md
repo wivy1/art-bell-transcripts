@@ -427,10 +427,10 @@ I did a series of eerie looking pictures and several things. So I sent Heather a
 I see. All right. Well, I like it too, by the way. And a lot of people thought it was over the top serious, but I think it's cool. All right. So these are really serious photographs. Again, go to `artbell.com`. Click on his picture. This will take you to a series of, what is it, four photographs? One, two, three.
 
 [00:45:42] Michael Lynch:  
-Four or five? Yeah, four,
+Four or five? Yeah.
 
 [00:45:43] Art Bell:  
-Five, five. All right. I want to give them a chance to get there before we get the story behind this.
+Four, five, five. All right. I want to give them a chance to get there before we get the story behind this.
 
 [00:45:50] Michael Lynch:  
 Right.

@@ -1192,10 +1192,10 @@ I don't listen well because frankly, I mean, I always thought the people that ca
 Well, know, it's not that your story is. I mean, I would rate you mid to upper scale in terms of you know, as I look at all my stories.
 
 [01:07:38] Caller 11:  
-Well, I know, but
+Well, I know, but that's what I'm saying.
 
 [01:07:40] Art Bell:  
-That's you ought not cast stones.
+Ought not, you ought not cast stones.
 
 [01:07:41] Caller 11:  
 That's why I'm saying that when I heard this stuff, I'm like, wow, other people are dealing with this. Well, my friends had told me, you know what? There are other people out there, but

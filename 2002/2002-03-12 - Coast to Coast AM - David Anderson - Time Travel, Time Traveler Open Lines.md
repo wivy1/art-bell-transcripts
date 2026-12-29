@@ -214,6 +214,9 @@ Yes.
 [00:09:42] Art Bell:  
 Hello.
 
+[00:09:43] Caller 2 (Robert):  
+Yes. Hello?
+
 [00:09:43] Art Bell:  
 Yes, yes, yes, yes. We're here.
 

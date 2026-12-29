@@ -1226,10 +1226,10 @@ That's the only thing you can do.
 Right. My responsibility is to help them as much as possible. That's first and foremost, and if I get to the point where they get sick of it and they don't ever want to see me again, I figure that's great. That's exactly what I want.
 
 [02:02:22] Art Bell:  
-All right, west of the Rockies, you're on the air with Professor Jacobs.
+All right, west of the Rockies, you're on the air with Professor Jacobs. Hello.
 
 [02:02:25] Caller 5:  
-Hello. Good morning, gentlemen. How are you?
+Good morning, gentlemen. How are you?
 
 [02:02:27] Art Bell:  
 Fine. Where are you, sir?

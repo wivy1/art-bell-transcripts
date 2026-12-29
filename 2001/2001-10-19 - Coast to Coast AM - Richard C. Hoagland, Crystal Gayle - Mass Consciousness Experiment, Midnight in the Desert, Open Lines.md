@@ -1750,7 +1750,7 @@ Well, let me put it to you this way, you know what biofeedback is, right?
 Just vaguely.
 
 [02:09:44] Art Bell:  
-Okay, it's kind of like when they up your fingers and you feel a certain way, and the tone will go up, or you will cause a change to occur, and you practice that change. You practice causing the tone to go up, or the meter to go up, or whatever. You practice that.
+Okay, it's kind of like when they hook something up to your fingers and you feel a certain way, and the tone will go up, or you will cause a change to occur, and you practice that change. You practice causing the tone to go up, or the meter to go up, or whatever. You practice that.
 
 [02:10:02] Caller 25:  
 Right.

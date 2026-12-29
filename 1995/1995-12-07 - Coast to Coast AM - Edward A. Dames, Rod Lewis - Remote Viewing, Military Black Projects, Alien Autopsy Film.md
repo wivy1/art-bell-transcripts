@@ -754,7 +754,7 @@ Many of my students who are scientists and doctors do subscribe to that. I'm mor
 All right. As you look into the collective unconscious, I too share that half-empty glass of water view with you, by the way, but I'm not sure what lies upon the other side. I simply know that, like the airplane halfway across the Pacific in the old days, the little red light saying "point of no return." That's already on for humanity. We are going to go on to whatever is next. I just don't know what is next. Maybe you do.
 
 [01:19:59] Edward A. Dames:  
-I really don't. I don't think that this is necessarily the forum to discuss that. It involves things that we perceive in the out ears, and they're fairly esoteric. And I don't want to really, as president of Psi Tech, talk about those things now because they are sort of off the wall, let's say.
+I really don't. I don't think that this is necessarily the forum to discuss that. It involves things that we perceive in the out years, and they're fairly esoteric. And I don't want to really, as president of Psi Tech, talk about those things now because they are sort of off the wall, let's say.
 
 [01:20:29] Art Bell:  
 Off the wall.

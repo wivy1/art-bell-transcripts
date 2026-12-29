@@ -970,7 +970,7 @@ Of 1993 on.
 All right, this may seem a silly question for you, Victor, but I want to ask it. When for however long you were in these areas, yes, were you fed? Did they give you meals?
 
 [01:35:13] Victor:  
-I Actually, I have an interesting story about meals, but as a matter of fact, I can't tell you. That would be another case of me identifying myself. The all I will say about meals is that at S-4 level three and four have no cafeteria facilities, and the personnel who work on those levels do not come up to feed. There's sounds ridiculous, but there's a dumbwaiter system which has a somewhat amusing visual acts as somewhat amusing metaphor for the transportation of the saucers to the surface. And the plates are coming down these dumbwaiters into the security office as these officers are being elevated to the surface, and I've often found this to be obscurely amusing.
+I Actually, I have an interesting story about meals, but as a matter of fact, I can't tell you. That would be another case of me identifying myself. The all I will say about meals is that at S-4 level three and four have no cafeteria facilities, and the personnel who work on those levels do not come up to feed. There's sounds ridiculous, but there's a dumbwaiter system which has a somewhat amusing visual acts as somewhat amusing metaphor for the transportation of the saucers to the surface. And the plates are coming down these dumbwaiters into the security office as the saucers are being elevated to the surface, and I've often found this to be obscurely amusing.
 
 [01:35:59] Art Bell:  
 Would you describe this alien as a prisoner or a guest?

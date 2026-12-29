@@ -601,9 +601,10 @@ Do you know anything about the nature of the radio signal?
 [00:59:45] Prudence Calabrese:  
 Now all that I know is that it had some type of complicated pattern to it, and that would lend one to think that it is some type of intelligence signal. Now there are some astronomical objects that do give off patterned radio signals, pulsars, quasars, that kind of thing.
 
-[01:00:07] Prudence Calabrese:  
+[01:00:07] Art Bell:  
 Sure.
 
+[01:00:08] Prudence Calabrese:  
 But this pattern apparently is very complex, and so it seems to rule out some type of natural natural means. And they're working on decoding it. They don't know what it means.
 
 [01:00:20] Art Bell:  

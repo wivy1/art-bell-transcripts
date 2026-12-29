@@ -2153,7 +2153,13 @@ It has a very long history of UFO activity and sightings. Doctor J. Allen Hynek,
 About sightings near Mount Adams.
 
 [01:37:59] James Gilliland:  
-Yes. Uh huh. They would be on the east side of Mount Adams is where they were seeing these, and it's all well documented on our website at `eceti.org`.
+Yes. Uh huh. They would be on the east side of Mount Adams
+
+[01:38:02] Art Bell:  
+All right.
+
+[01:38:03] James Gilliland:  
+is where they were seeing these, and it's all well documented on our website at `eceti.org`.
 
 [01:38:09] Art Bell:  
 All right. What is ECETI?

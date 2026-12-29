@@ -886,7 +886,7 @@ It is. It is indeed. That's what.
 But that's where errors can occur because oh, for example, I can go to Google and be searching for something, and if I don't put in just the right word, I get scattered, meaningless results.
 
 [01:37:31] Edward A. Dames:  
-That's correct, and that's why we're so. This is called cueing in our business. Remote cueing is a three-part process. The first, the skill itself is fairly easy to teach, but setting up the search terms requires a lot of thought, and this requires advanced training. The workshops that I do, the second workshop that I do concentrates upon that. And you better get the search terms right, or you'll waste a lot of time, and you're not, and you won't be able to analyze the data because you it'll be junk, junk in, junk out. It'll be all equivocal, all ambiguous because your search term was not tight.
+That's correct, and that's why we're so. This is called cueing in our business. Remote viewing is a three-part process. The first, the skill itself is fairly easy to teach, but setting up the search terms requires a lot of thought, and this requires advanced training. The workshops that I do, the second workshop that I do concentrates upon that. And you better get the search terms right, or you'll waste a lot of time, and you're not, and you won't be able to analyze the data because you it'll be junk, junk in, junk out. It'll be all equivocal, all ambiguous because your search term was not tight.
 
 [01:38:05] Art Bell:  
 Okay, and you've got a well. After the break, we'll tell everybody about it. But you've got a workshop. Is that what you would call it coming up in Las Vegas?

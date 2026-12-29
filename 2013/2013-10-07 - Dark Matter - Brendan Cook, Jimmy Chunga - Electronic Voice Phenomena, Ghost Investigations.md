@@ -965,7 +965,7 @@ Can you describe what it's like where you're at?
 I saw something move. Something move.
 
 [01:16:00] Art Bell:  
-What did you? What did you? Okay, the first part where the child says, "I saw something move," that's kind of hard to hear.
+Okay, the first part where the child says, "I saw something move," that's kind of hard to hear.
 
 [01:16:07] Brendan Cook:  
 Yeah, it's a little tough. That part is. I mean, that's again. This goes back to what we said. It's a consensus between everybody that listens to this, you know, a hundred times and says, "Okay, that's what it says." But the last part
@@ -1027,8 +1027,8 @@ Well, you know, you think about child mortality through history in America, chil
 [01:18:49] Art Bell:  
 It's true. The ghost phenomena, gentlemen, is it local? I ask this because what we're hearing, obviously, is English. One would imagine that you know children and adults are dying all over the world. You don't have to imagine that. You know that. So we're not hearing French, German, Spanish, Chinese.
 
-[01:19:11] Brendan Cook:  
-We're not simply because we're not putting it on the radio. There are, if you go to our site, there are, I would say, at least 30 voices that are in other languages. I mean, we've got everything from Polish to Native American to American to German to Spanish. I mean, and it's just.
+[01:19:10] Brendan Cook:  
+And here's the thing. We're not simply because we're not putting it on the radio. There are, if you go to our site, there are, I would say, at least 30 voices that are in other languages. I mean, we've got everything from Polish to Native American to American to German to Spanish. I mean, and it's just.
 
 [01:19:34] Art Bell:  
 Do you wonder if these are foreign people who passed on here, or they're foreign people who came here after passing on?
@@ -2026,8 +2026,11 @@ You know, as the years have gone on, Art, we've found ways to kind of streamline
 [02:11:23] Art Bell:  
 Would the two of you, you know, earlier in the program, I suggested people try this for themselves. Is there any danger in doing this?
 
-[02:11:34] Brendan Cook:  
-Yes, there is. I mean, danger as far as are you going to be killed? No, but danger in the fact that could something follow you home. That's certainly a possibility.
+[02:11:34] Jimmy Chunga:  
+Yes.
+
+[02:11:35] Brendan Cook:  
+There is. I mean, danger as far as are you going to be killed? No, but danger in the fact that could something follow you home. That's certainly a possibility.
 
 [02:11:49] Art Bell:  
 Has something ever followed you home?
@@ -2821,7 +2824,13 @@ How could they? Yeah, that's
 How I that's how I started this. Was
 
 [03:05:12] Jimmy Chunga:  
-You know one thing that I've worked really hard on, Art, is teaching Brendan. You know, it's you know to answer this guy's question. Yes, you can get it back. You can get it back very, very easily. And one of the things that I want to try and just kind of really, really impress upon people is that you know if you think that you don't have the ability to do this, first of all, everybody does. Some people have more ability, or they're more in tune and can do it easier. But you know, go back to Marlon Perkins' Wild Kingdom, or watching you know animals in the wild on National Geographic or something. Have you ever noticed how you'll have a pack of you know impala or antelope and they'll all bolt and dart at the same time? Sure. And you know as mammals we're on this earth as mammals as animals, just like you know everything else in the kingdom, and we're blessed, or we are genetically imbued, whatever you want to call it, with certain sensitivities and certain instincts that we arrogantly devolve as we age. And those sensitivities can very easily come back. And I have found that the more investigating you do, the more in tune you become with the spirit world, and the easier it becomes over time to feel this stuff. And even Brendan, you know, the guy who I've seen objects thrown at him, I've seen things hit him in the head, lights, and you know, I've seen attacks on this man, and Brendan will dismiss it as though it's nothing. Even he, the eternal skeptic, is starting to come around and come to me and say, "You know what? I'm really feeling uncomfortable. You know, what is this that I'm feeling?"
+You know one thing that I've worked really hard on, Art, is teaching Brendan. You know, it's you know to answer this guy's question. Yes, you can get it back. You can get it back very, very easily. And one of the things that I want to try and just kind of really, really impress upon people is that you know if you think that you don't have the ability to do this, first of all, everybody does. Some people have more ability, or they're more in tune and can do it easier. But you know, go back to Marlon Perkins' Wild Kingdom, or watching you know animals in the wild on National Geographic or something. Have you ever noticed how you'll have a pack of you know impala or antelope and they'll all bolt and dart at the same time?
+
+[03:05:55] Art Bell:  
+Sure.
+
+[03:05:56] Jimmy Chunga:  
+And you know as mammals we're on this earth as mammals as animals, just like you know everything else in the kingdom, and we're blessed, or we are genetically imbued, whatever you want to call it, with certain sensitivities and certain instincts that we arrogantly devolve as we age. And those sensitivities can very easily come back. And I have found that the more investigating you do, the more in tune you become with the spirit world, and the easier it becomes over time to feel this stuff. And even Brendan, you know, the guy who I've seen objects thrown at him, I've seen things hit him in the head, lights, and you know, I've seen attacks on this man, and Brendan will dismiss it as though it's nothing. Even he, the eternal skeptic, is starting to come around and come to me and say, "You know what? I'm really feeling uncomfortable. You know, what is this that I'm feeling?"
 
 [03:06:57] Art Bell:  
 We've got people to talk to. Dark Matter, you're on the air with the GIS. Hi.
@@ -2893,7 +2902,13 @@ Oh, I you know 20, 25 degrees.
 Oh my God.
 
 [03:09:55] Jimmy Chunga:  
-Yeah, hot and cold, both directions, up and down. We found that usually the more dark and the more malevolent the entity is, the hotter it gets.
+Yeah, hot and cold, both directions.
+
+[03:09:57] Brendan Cook:  
+Yeah, it's been up and down.
+
+[03:10:00] Jimmy Chunga:  
+We found that usually the more dark and the more malevolent the entity is, the hotter it gets.
 
 [03:10:07] Caller 6:  
 Really?

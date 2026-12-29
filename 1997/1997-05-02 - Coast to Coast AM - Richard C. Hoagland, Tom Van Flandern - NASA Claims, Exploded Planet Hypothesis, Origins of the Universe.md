@@ -362,10 +362,10 @@ Currently, the last time around was about 4,000 years ago. The period is now a l
 Are there any comets out there with return times in excess of 3.2 million years?
 
 [00:35:58] Tom Van Flandern:  
-The short answer is no. There are some with additional scatter. You can't always determine the period accurately. So there are some raw numbers that look a little bit larger than that. But the uncertainty point two million years as
+The short answer is no. There are some with additional scatter. You can't always determine the period accurately. So there are some raw numbers that look a little bit larger than that. But the uncertainty point two million years as a possibility.
 
 [00:36:14] Richard C. Hoagland:  
-A possibility. Well, for instance, Kohoutek I believe, was a 1.5 million year period. Am I not correct on that, Tom?
+Well, for instance, Kohoutek I believe, was a 1.5 million year period. Am I not correct on that, Tom?
 
 [00:36:22] Tom Van Flandern:  
 I don't even remember what the formal number was, but the uncertainty included.

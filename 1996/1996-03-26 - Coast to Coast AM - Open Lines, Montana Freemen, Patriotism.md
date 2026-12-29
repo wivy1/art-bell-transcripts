@@ -796,12 +796,10 @@ So you'll have to fax it to me.
 Okay, that I will.
 
 [01:05:48] Art Bell:  
-All right. My fax number is area code 702-727-8499. 702-727-8499. And I will entertain having anybody on, whether I agree with them or not. And it so happens that I really don't agree with, generally, with tax protesters, people who say, I don't agree with what's being done with my money, so I refuse. Or they take the tack that various taxes, that income tax is voluntary, or that the 16th Amendment was never properly ratified, and so I'm not paying tax. I don't join those people. I pay my tax. And though I complain, like many of you, about a lot of what's done with it, I support the concept of it. First-time caller line, you're on the air. Hello,
+All right. My fax number is area code 702-727-8499. 702-727-8499. And I will entertain having anybody on, whether I agree with them or not. And it so happens that I really don't agree with, generally, with tax protesters, people who say, I don't agree with what's being done with my money, so I refuse. Or they take the tack that various taxes, that income tax is voluntary, or that the 16th Amendment was never properly ratified, and so I'm not paying tax. I don't join those people. I pay my tax. And though I complain, like many of you, about a lot of what's done with it, I support the concept of it. First-time caller line, you're on the air. Hello.
 
 [01:06:46] Caller 12 (Kevin):  
-Hello.
-
-I'm Eternal from Radio.
+Hello. Let me turn off my radio.
 
 [01:06:48] Art Bell:  
 Ah, yes, thank you.

@@ -668,10 +668,10 @@ Yes.
 In life and in love and in human goodness and in all that. And I wanted to tell you that you're absolutely right to have that faith, and that little girl is going to have a wonderful quality life, and I know that because I can just feel it in my bones.
 
 [01:17:32] Art Bell:  
-I'm going to do everything I can to ensure that. Well, listen, I'm sorry, I'm going to do everything in humanly in my power to ensure that is the case. And yes, that's exactly right. I, how can I bring a youngster into the world now, a new life into the world now, with all that is around us, with all that seems to be going so wrong in the world right now, our environment, our social behavior, everything that we spend so much time on Coast to Coast talking about-how can I possibly bring a young life into the world, knowing all of this? And the answer is, I guess, faith. I have to believe in the basic goodness of man. I certainly believe in love as the most important force in the world, and those are the things that allow me to do it. Otherwise, what is there? Might as well just give up, and I'm not prepared to do that. Are you? I hope not. So, belief in all that is good is what keeps me going, and I do believe in love as the most powerful force in the world now. As far as an intent experiment is concerned, I'll consider it, but that's a rough one. From the high desert in the great American Southwest, I'm Art Bell. You know, the gun lobby always says guns don't kill people; people kill people, and they're absolutely right. But the big question should be: Why are people so willing to kill people? Why has life lost so much value in the eyes of so many? We'll be right back. All right, back to unscreened open lines. Anything you want to talk about is fair game. Now we've been sort of focusing, I guess, on the state of society. You know, with this Virginia Tech thing, and now the NASA thing yesterday and it seems like an awful lot all at once, doesn't it? West of the Rockies, you're on the air.
+I'm going to do everything I can to ensure that. Well, listen, I'm sorry, I'm going to do everything in humanly in my power to ensure that is the case. And yes, that's exactly right. I, how can I bring a youngster into the world now, a new life into the world now, with all that is around us, with all that seems to be going so wrong in the world right now, our environment, our social behavior, everything that we spend so much time on Coast to Coast talking about-how can I possibly bring a young life into the world, knowing all of this? And the answer is, I guess, faith. I have to believe in the basic goodness of man. I certainly believe in love as the most important force in the world, and those are the things that allow me to do it. Otherwise, what is there? Might as well just give up, and I'm not prepared to do that. Are you? I hope not. So, belief in all that is good is what keeps me going, and I do believe in love as the most powerful force in the world now. As far as an intent experiment is concerned, I'll consider it, but that's a rough one. From the high desert in the great American Southwest, I'm Art Bell. You know, the gun lobby always says guns don't kill people; people kill people, and they're absolutely right. But the big question should be: Why are people so willing to kill people? Why has life lost so much value in the eyes of so many? We'll be right back. All right, back to unscreened open lines. Anything you want to talk about is fair game. Now we've been sort of focusing, I guess, on the state of society. You know, with this Virginia Tech thing, and now the NASA thing yesterday and it seems like an awful lot all at once, doesn't it? West of the Rockies, you're on the air. Hi.
 
 [01:19:37] Caller 11:  
-Hi. Hi. I was very pleased to hear tonight. I don't know if you follow Bill Maher, the comic.
+Hi. I was very pleased to hear tonight. I don't know if you follow Bill Maher, the comic.
 
 [01:19:45] Art Bell:  
 I don't. But go ahead.
@@ -1301,7 +1301,13 @@ Right.
 I exactly. Listen, I truly appreciate your call, and I don't know how many crimes have been committed by people who are licensed to carry weapons, and I'm not really suggesting I don't think that people should be licensed to carry weapons in school, or am I? Maybe teachers should be licensed to carry weapons. Perhaps school guards. It's my understanding they did not have weapons; they were not allowed. The guards, that is, at Virginia Tech were not allowed to carry weapons. I believe that is correct. Is it proper? As I said earlier, we can sit here, I suppose, in 20/20 hindsight and think of all kinds of things, but really, when somebody's willing to give up their own life to take yours, they're probably going to get it. West of the Rockies, you're on the air.
 
 [02:12:46] Caller 29 (Pete):  
-Hello. Hello. Is this Art Bell?
+Hello.
+
+[02:12:47] Art Bell:  
+Hello.
+
+[02:12:48] Caller 29 (Pete):  
+Is this Art Bell?
 
 [02:12:50] Art Bell:  
 It is.

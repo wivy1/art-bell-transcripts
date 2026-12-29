@@ -1657,10 +1657,10 @@ Getting back to this cloning, though, there's an aspect of this cloning that mos
 Sure.
 
 [01:38:41] Caller 23 (Scott):  
-And it's if we are successful at creating clones, and if it becomes legal to own clones, even if they're only capable of menial work such as washing dishes or making your bed or whatever, right? We must assume that they will be capable eventually of reproduction, and if we assume that these clones have no soul, then we must also assume that their offspring will have no soul. But we, as Americans, also must grant them the benefit of the doubt and assign rights to these clones, so that we won't be just creating just a race of slaves. But these clones must also be differentiated from the humans. So perhaps they'll be engineered with a certain visible defect, perhaps a birthmark on the arm or forehead, so that. And
+And it's if we are successful at creating clones, and if it becomes legal to own clones, even if they're only capable of menial work such as washing dishes or making your bed or whatever, right? We must assume that they will be capable eventually of reproduction, and if we assume that these clones have no soul, then we must also assume that their offspring will have no soul. But we, as Americans, also must grant them the benefit of the doubt and assign rights to these clones, so that we won't be just creating just a race of slaves. But these clones must also be differentiated from the humans. So perhaps they'll be engineered with a certain visible defect, perhaps a birthmark on the arm or forehead, so that we'll be able to-
 
-[01:39:28] Art Bell:  
-Mark, would you, if you could have one of these relatively brainless, hardworking virtual slaves, and you could buy one, would you?
+[01:39:27] Art Bell:  
+And mark, a mark. Would you, if you could have one of these relatively brainless, hardworking virtual slaves, and you could buy one, would you?
 
 [01:39:41] Caller 23 (Scott):  
 I think I'd wait for the robots. I'd much rather. I'd feel much more comfortable with a machine.
@@ -1711,13 +1711,19 @@ Well, I appreciate it, Art.
 I appreciate the call. Thank you. We're going to have the opportunity, I guess, if we wanted to play God. But we all might remember the lesson of the Nephilim, right? If we were to begin creating these beings for our pleasure and our leisure, we might well remember the Nephilim. I'm not saying there's a direct correlation, but there might be, and if there is a God looking down, that might be the final straw. West of the Rockies, you're on the air. Hello.
 
 [01:42:05] Caller 24 (Kurt):  
-Yeah, this is Kurt in Grover Beach.
+Hey, Art, this is Kurt in Grover Beach.
 
 [01:42:06] Art Bell:  
 Yes, sir.
 
 [01:42:07] Caller 24 (Kurt):  
-How you doing? Okay. Curious, why the David Blaine photograph on the website?
+How you doing?
+
+[01:42:07] Art Bell:  
+Okay.
+
+[01:42:08] Caller 24 (Kurt):  
+Curious, why the David Blaine photograph on the website?
 
 [01:42:12] Art Bell:  
 Well, because someone sent it to me, and I looked at it, and I said, "Well, he's levitating." Oh, that's why. I just it blew me away. I can't see where he's standing on a toe. Can you?
@@ -2314,7 +2320,7 @@ Up to about what percent? Do you know?
 Okay, in your area, it's going to probably run around 20%.
 
 [02:16:29] Art Bell:  
-Uh-huh. Uh-huh.
+Uh-huh.
 
 [02:16:30] Caller 33:  
 As you get up towards Canada, I think the northern limit. It's just over the border into Canada. Probably be down around, oh, say, for northern Montana and the Dakotas, 10%. Well, here in Oklahoma, it'll run about 30%.

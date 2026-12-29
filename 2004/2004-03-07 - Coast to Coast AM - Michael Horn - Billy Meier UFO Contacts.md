@@ -941,10 +941,10 @@ Sure. Well, they were in your hands before your hands.
 No, that's true. It's it is true.
 
 [01:24:15] Michael Horn:  
-Yeah, and I downloaded the predictions from the internet in 1998, but they're in that book with a published date of 2001, and each of these things happened after that date. For those people that want to argue about hubcap photos and that they can duplicate this and duplicate that, can you figure out how he hoax that? And let me jump to one more thing. People have said, you know, he must be a good guesser, and so they're figuring that well, he must have a whole bunch of a
+Yeah, and I downloaded the predictions from the internet in 1998, but they're in that book with a published date of 2001, and each of these things happened after that date. For those people that want to argue about hubcap photos and that they can duplicate this and duplicate that, can you figure out how he hoax that? And let me jump to one more thing. People have said, you know, he must be a good guesser, and so they're figuring that well, he must have a whole bunch of-
 
 [01:24:46] Art Bell:  
-Good guesser.
+A good guesser?
 
 [01:24:48] Michael Horn:  
 Yeah, you know he's lucky. And I said, you know, the funny thing about this, if Meier was faking it somehow, or he was a good guesser, you'd have to have literally hundreds of erroneous, wild, you know, 10,000 monkeys in a typewriter situation.
@@ -2168,10 +2168,10 @@ All right. My name is Colin of Kansas City, KCMO. 710 is how I'm connected. Mich
 That's a very good question.
 
 [02:46:55] Michael Horn:  
-Yes, it is. Hi to Mike Murphy over there too. What I've been able to gather is they have said you must. The U.S. has to reverse its. It has to pull out of Iraq and cease to inflict on other countries. That's number one. If
+Yes, it is. Hi to Mike Murphy over there too. What I've been able to gather is they have said you must. The U.S. has to reverse its. It has to pull out of Iraq and cease to inflict on other countries. That's number one. If we don't-
 
 [02:47:09] Art Bell:  
-He was searching for a time frame, where would the?
+Well, yeah, he was searching for a time frame, where would the?
 
 [02:47:12] Michael Horn:  
 They are saying that if we don't change it now, and they have said Bush. If you return Bush to office and you don't pull out of Iraq by 2006, the probability of a third world war that takes two thirds of humanity out, makes the northern hemisphere uninhabitable for decades if not centuries. That's what you get if you don't change it. You may not like it. Called a guy an American. Call me an American. Anything else? That's what they're saying. There's even a peace meditation that these there's they say there are 3.2 billion people extraterrestrial humans that do it on our behalf with several thousand people around the globe. You can check into it. The peace symbol itself that we use is an inverted symbol as far as they're concerned.

@@ -740,13 +740,19 @@ You're right about there being plenty of work.
 There's plenty of work out there.
 
 [00:57:35] Art Bell:  
-I read a story last hour. The U.S. government is spending $20 million to develop a fungal agent that will kill all the marijuana in the world
+I read a story last hour. The U.S. government is spending $20 million to develop a fungal agent that will kill all the marijuana in the world.
 
 [00:57:47] Joseph DeLouise:  
-Won't drive people crazy.
+Won't drive people crazy now.
 
-[00:57:48] Art Bell:  
-Now I'm serious. I'm really serious. They're doing it, right? And I've got this feeling that, well, I don't know. Maybe we can talk about it. To me, marijuana, along with other plants and trees and stuff that's here on Earth, was put here, depending on your point of view, by a creator or as a matter of nature. In other words, it's for some reason or another, it's supposed to be here. And I'm not sure it's our job as human beings to completely eradicate any particular plant or animal from the face of the Earth because we decide to.
+[00:57:49] Art Bell:  
+I'm serious. I'm really serious. They're doing it.
+
+[00:57:53] Joseph DeLouise:  
+Right.
+
+[00:57:53] Art Bell:  
+And I've got this feeling that, well, I don't know. Maybe we can talk about it. To me, marijuana, along with other plants and trees and stuff that's here on Earth, was put here, depending on your point of view, by a creator or as a matter of nature. In other words, it's for some reason or another, it's supposed to be here. And I'm not sure it's our job as human beings to completely eradicate any particular plant or animal from the face of the Earth because we decide to.
 
 [00:58:25] Joseph DeLouise:  
 Well, I agree. In other words, if you get rid of the marijuana, the weed, or whatever you want to call it, it'll kill something else also.
@@ -1199,7 +1205,7 @@ Yeah, I was asked that once. I was doing a show for a college group, and I had a
 All right, the original question was about Manson.
 
 [01:22:49] Joseph DeLouise:  
-Oh, Manson, okay. What happened? I was doing, I was flown to Chappaquiddick by private jet.
+Oh, Manson, okay. Do you really- What happened? I was doing, I was flown to Chappaquiddick by private jet.
 
 [01:22:57] Art Bell:  
 Oh, really?
@@ -1879,7 +1885,13 @@ No, it's.
 I mean, are there a lot of times that you see something that you don't want to see?
 
 [02:01:43] Joseph DeLouise:  
-No. See, I accept everything. In other words, I don't believe that we die. I believe we go to sleep, and I believe we create our own heaven and hell. In other words, if a person is good when they're laying there dying, they get good things. They see the light. They see this or whatever. And of course, if they're not, they create the negativeness that happens. There's too many people involved now in so-called witchcraft, demonology, and everything else, I think these people are going to suffer. They're not going to see the light, but they would do anything to be successful. They'll get anything.
+No. See, I accept everything. In other words, I don't believe that we die. I believe we go to sleep, and I believe we create our own heaven and hell. In other words, if a person is good when they're laying there dying, they get good things. They see the light. They see this or whatever. And of course, if they're not, they create the negativeness that happens. There's too many people involved now in so-called witchcraft, demonology, and everything else, I think these people are going to suffer. They're not going to see the light.
+
+[02:02:21] Art Bell:  
+You don't think so?
+
+[02:02:21] Joseph DeLouise:  
+But they would do anything to be successful. They'll get anything.
 
 [02:02:26] Art Bell:  
 I'm sure you've been asked this before, but I mean, do you believe in God, Big G, Creator type God?
@@ -3013,10 +3025,22 @@ Just like when you have an experience and you know it's real for you.
 Right, it's your reality.
 
 [02:52:16] Caller 20:  
-It's definitely reality. And I always wonder because I've heard different things about UFOs that they're actually not solid. They're not tangible objects. They're actually thought vibrations sent to this. They're actually thought vibrations that we're picking
+It's definitely reality. And I always wonder because I've heard different things about UFOs that they're actually not solid. They're not tangible objects. They're actually thought vibrations sent to this. They're actually thought vibrations
+
+[02:52:29] Art Bell:  
+Well, what Joseph-
+
+[02:52:29] Caller 20:  
+that we're picking up on the-
 
 [02:52:30] Art Bell:  
-Yeah, what he said earlier was that some people are wired to see them, and I thought that was a very interesting comment. Wired to see them; other people don't see them.
+Yeah, what he said earlier was that some people are wired
+
+[02:52:34] Caller 20:  
+Yeah.
+
+[02:52:34] Art Bell:  
+to see them, and I thought that was a very interesting comment. Wired to see them; other people don't see them.
 
 [02:52:38] Caller 20:  
 Yeah, I don't know. That's what I wanted to ask. I don't know if it's wired for me. I think it's more like you've grown into your, evolving into your awareness to be able to pick up and finally tune into that vibration. It's almost like the psychics that become finely tuned and they can pick up that thought wave or that pattern, and get the premonition.

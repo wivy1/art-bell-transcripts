@@ -2623,7 +2623,7 @@ Ah, the way it will all end. Yes.
 I think you're kind of on the right point where you know where you said about the diseases. My opinion is it's all in the hands of mankind. Meaning, I think we're going to end the earth by terrorist attacks, violent hate crimes, that kind of thing, long before any meteor hits the earth or aliens attack us. That's my opinion on the end of the earth.
 
 [02:03:55] Art Bell:  
-Okay, well you at least at first agree with me, and I do think that a germ, an indefensible little designer germ, would do the trick. They just flat couldn't stop it, and it would be a very fast killer. And only the mind of man, because nature does not design, at least up until now, the perfect organism. It always misses some. It there are always some with unnatural immunities. So nature doesn't create the perfect killing organism, but man, oh man, might. East of the Rockies, you're on the air. Hi.
+Okay, well you at least at first agree with me, and I do think that a germ, an indefensible little designer germ, would do the trick. They just flat couldn't stop it, and it would be a very fast killer. And only the mind of man, because nature does not design, at least up until now, the perfect organism. It always misses some. There are always some with a natural immunity. So nature doesn't create the perfect killing organism, but man, oh man, might. East of the Rockies, you're on the air. Hi.
 
 [02:04:34] Caller 34 (Tom):  
 Hi, Art.

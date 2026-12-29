@@ -2102,7 +2102,13 @@ How much fun was this film then to do?
 Well, it was a lot of fun, you know, because I got to play with all these guys.
 
 [01:52:24] David John Oates:  
-And back was a long sentence. She says, "See all the wealth that I got. I sucked the money." Okay. And what's that? Suck the money. Uh huh. These are some classic ones that I don't think I've done on your program before.
+And back was a long sentence. She says, "See all the wealth that I got. I sucked the money." Okay. And once more.
+
+[01:52:37] Art Bell:  
+Ah, suck the money. Uh-huh.
+
+[01:52:42] David John Oates:  
+These are some classic ones that I don't think I've done on your program before.
 
 [01:52:46] Art Bell:  
 Right.

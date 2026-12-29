@@ -1957,7 +1957,7 @@ Hello.
 [02:29:51] Art Bell:  
 Hello.
 
-[02:29:51] Caller 6:  
+[02:29:51] John Milor:  
 Hello.
 
 [02:29:52] Caller 6:  
@@ -2471,10 +2471,10 @@ No, I don't allow a lot of Bible quoting here.
 Anyway, well, what I was going to tell you, he Jesus tells the disciples that Elijah's returned. Now, I wanted to put it out to your guests or to you, if there's no such thing as reincarnation in his religion, how does that work?
 
 [02:53:31] Art Bell:  
-How did he get back? How did he get back? Yeah, that would have been an excellent question. Thank you very much. I don't have the slightest idea. I imagine he would have said that would not be reincarnation. That would be a direct act of God who can eventually resurrect all the dead. But I shouldn't try and answer for him. East of the Rockies, you're on the air.
+How did he get back? How did he get back? Yeah, that would have been an excellent question. Thank you very much. I don't have the slightest idea. I imagine he would have said that would not be reincarnation. That would be a direct act of God who can eventually resurrect all the dead. But I shouldn't try and answer for him. East of the Rockies, you're on the air. Hello.
 
 [02:53:53] Caller 11 (Art):  
-Hello. Hello, Mr. Bell. How are you?
+Hello, Mr. Bell. How are you?
 
 [02:53:54] Art Bell:  
 I'm okay.
@@ -2882,10 +2882,7 @@ Now if there weren't people out there screaming that a big problem was on the wa
 Well, I think probably the same thing happened in China and Russia and every place else where they didn't do anything. It worked.
 
 [03:10:44] Art Bell:  
-Well, you know, their computers are pretty backward compared to what we've got here, and I guess you can say that Y2K was a non-event. And certainly, in some respects, it was. But it would have been an event in this country, believe me, had they not spent the money. So, I guess you could say Gary should call and apologize for scaring people, but if it hadn't been for the Gary Norths, the Ed Yourdons, and frankly, people even at the Senate level, you may recall, screaming and yelling about what was coming if we don't move fast, something would have occurred. So there's several ways of looking at it, and I really don't think Gary feels apologetic about warning people about what would have happened. He was on that very early. West of the Rockies, you're on the air.
-
-[03:11:45] Art Bell:  
-Hi.
+Well, you know, their computers are pretty backward compared to what we've got here, and I guess you can say that Y2K was a non-event. And certainly, in some respects, it was. But it would have been an event in this country, believe me, had they not spent the money. So, I guess you could say Gary should call and apologize for scaring people, but if it hadn't been for the Gary Norths, the Ed Yourdons, and frankly, people even at the Senate level, you may recall, screaming and yelling about what was coming if we don't move fast, something would have occurred. So there's several ways of looking at it, and I really don't think Gary feels apologetic about warning people about what would have happened. He was on that very early. West of the Rockies, you're on the air. Hi.
 
 [03:11:46] Caller 16:  
 Hi.

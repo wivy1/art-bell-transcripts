@@ -1851,7 +1851,7 @@ Yes, I am.
 All right.
 
 [02:17:24] Caller 13 (Rick):  
-I have first a favor, a couple of quick comments, and then a question. The favor is, I watched your feed at 5 o'clock, so if you could keep me on, so I could hear his answer.
+I have first a favor, a couple of quick comments, and then a question. The favor is, I lost your feed at 5 o'clock, so if you could keep me on, so I could hear his answer.
 
 [02:17:33] Art Bell:  
 All right.
@@ -2013,7 +2013,19 @@ Yes.
 Yeah, we're here.
 
 [02:27:27] Caller 14 (Ron):  
-Well, what we got, what we had going on is I had this gentleman getting in the front seat of my car, uninvited, and a good lesson to be learned here. Always lock your doors, but never let. He had jumped in and he wouldn't get out, and he wanted a ride, but actually he wanted more than that. He wanted some money. After I told him to get out of the car, and he wouldn't, it came down to give him some money, and he'd leave. And you know, basically, I couldn't. I just couldn't get him out of the car. And yeah, and you know, what I did is I just drove right to a police officer, hopped out, walked up to him, and told him the situation. They arrested him, but you know they couldn't hold him. And it was a real funny thing, you know, because he didn't pull a weapon out on me or anything. But you know, he gave me three choices. He told me either give me some money, or you call somebody who can get some money. And he didn't give me the third choice. Isn't that? I'm thinking. Well, it was obviously to me bodily harm, and what I'm getting at is, is there, is there, is people's perception of their life being endangered different to different people? I mean, I'm
+Well, what we got, what we had going on is I had this gentleman getting in the front seat of my car, uninvited, and a good lesson to be learned here. Always lock your doors, but never let. He had jumped in and he wouldn't get out, and he wanted a ride, but actually he wanted more than that. He wanted some money. After I told him to get out of the car, and he wouldn't, it came down to give him some money, and he'd leave. And you know, basically, I couldn't. I just couldn't get him out of the car. And yeah, and you know, what I did is I just drove right to a police officer, hopped out, walked up to him, and told him the situation. They arrested him, but you know they couldn't hold him. And it was a real funny thing, you know, because he didn't pull a weapon out on me or anything. But you know, he gave me three choices. He told me either give me some money, or you call somebody who can get some money. And he didn't give me the third choice.
+
+[02:28:27] Art Bell:  
+Isn't that-
+
+[02:28:27] Caller 14 (Ron):  
+I'm thinking, well, it was obviously to me bodily harm, and what I'm getting at is, is there-
+
+[02:28:33] Alexander Jason:  
+Could you have shot him?
+
+[02:28:33] Caller 14 (Ron):  
+Is there, is people's perception of their life being endangered different to different people? I mean, I'm
 
 [02:28:39] Art Bell:  
 No, no, it's a very good point. Yeah, I can imagine he would perceive his life was in danger if he didn't comply in one way or the other.

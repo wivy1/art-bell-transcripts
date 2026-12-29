@@ -893,10 +893,10 @@ I see.
 And Woz said, "And sort of got in his car and left." So back then, you know, the police weren't really aware of what the blue boxes could do,
 
 [00:50:35] Art Bell:  
-Even
+Yes.
 
-[00:50:36] John Draper:  
-Though maybe the Esquire magazine article did come out at that point.
+[00:50:35] John Draper:  
+Even though maybe the Esquire magazine article did come out at that point.
 
 [00:50:40] Art Bell:  
 Still, there was not full awareness yet.
@@ -2287,7 +2287,13 @@ Yeah. Can you? Can I just finish this one? Okay. One thing I wanted to say.
 Yes.
 
 [01:38:24] John Draper:  
-Was that I traveled a lot and I went to Australia. Mm-hmm. And the phone infrastructure there is amazing. A lot of the phones there have data jacks. You can plug your laptop in and get your email.
+Was that I traveled a lot and I went to Australia.
+
+[01:38:27] Art Bell:  
+Mm-hmm.
+
+[01:38:28] John Draper:  
+And the phone infrastructure there is amazing. A lot of the phones there have data jacks. You can plug your laptop in and get your email.
 
 [01:38:35] Art Bell:  
 Sure.
@@ -3286,19 +3292,13 @@ Yeah. If if we if it sounds like it's legitimate and we really can't prove it to
 Yeah, but then
 
 [02:05:56] Caller 16 (Linda):  
-There's no
+There's no way to really know.
 
 [02:05:57] John Draper:  
-Way
-
-[02:05:57] Caller 16 (Linda):  
-To
-
-[02:05:57] John Draper:  
-Really know. If you suspect it, you just
+But if you suspect it, you just punch in that-
 
 [02:05:58] Caller 16 (Linda):  
-Pass it. We suspect it. We have a way. We do it, and I don't want to say it, but
+We suspect it. We have a way. We do it, and I don't want to say it, but
 
 [02:06:02] John Draper:  
 Yeah, yeah, yeah. You punch in a code.
@@ -3699,19 +3699,19 @@ Well, we were-I was at a party with about three other people, and one of the per
 Now,
 
 [02:16:02] John Draper:  
-I-I was in the other room at the time, and one guy ran in and brought me into the room. He said, "Listen to this." And just as I was walking in, he was saying, "He was saying, 'Sir, we're in the middle of a national crisis.' Sir," he said, "the president." He says, "What's the national crisis?" He says, "Sir, we're out of toilet paper," and he hung up. I put that on the website, so you'll read
+I-I was in the other room at the time, and one guy ran in and brought me into the room. He said, "Listen to this." And just as I was walking in, he was saying, "He was saying, 'Sir, we're in the middle of a national crisis.' Sir," he said, "the president." He says, "What's the national crisis?" He says, "Sir, we're out of toilet paper," and he hung up. I put that on the website, so you'll read it in there.
 
 [02:16:29] Art Bell:  
-It in there. You tell me. got Richard Nixon on the phone.
+You're telling me they actually got Richard Nixon on the phone?
 
 [02:16:33] John Draper:  
-Well, it sounded like
+Well, it sounded like him.
 
 [02:16:35] Art Bell:  
-Him.
+Yeah.
 
 [02:16:36] John Draper:  
-Yeah. And although I didn't catch all the dialogue. This was with a bunch of us.
+And although I didn't catch all the dialogue. This was with a bunch of us.
 
 [02:16:41] Art Bell:  
 Yeah.
@@ -4534,13 +4534,13 @@ Yeah. Talked about the movie.
 What you have seen?
 
 [02:43:26] John Draper:  
-And I mentioned on this, I was actually I mentioned to the host of this morning, America, I said, you know, you should check out my story. It's a lot more interesting. Anybody out there who wants to do a good movie deal, I'm
+And I mentioned on this, I was actually I mentioned to the host of this morning, America, I said, you know, you should check out my story. It's a lot more interesting. Anybody out there who wants to do a good movie deal, I'm available.
 
-[02:43:40] Art Bell:  
-Available. You're available generally from the phone company to Hollywood. Well, you're being heard in Hollywood, right? I'm on KBC in Los Angeles, so maybe somebody would, you know, somebody really ought to do your life, Captain. That would make a hell of a movie. I
+[02:43:41] Art Bell:  
+You're available generally from the phone company to Hollywood. Well, you're being heard in Hollywood, right? I'm on KBC in Los Angeles, so maybe somebody would, you know, somebody really ought to do your life, Captain. That would make a hell of a movie.
 
 [02:43:52] John Draper:  
-Would say cooperate.
+Well, I would certainly cooperate.
 
 [02:43:53] Art Bell:  
 Would you?

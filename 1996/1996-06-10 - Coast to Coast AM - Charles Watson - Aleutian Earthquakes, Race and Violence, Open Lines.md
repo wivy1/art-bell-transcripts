@@ -1426,22 +1426,28 @@ Hi. Do you want some information about the identity Christian?
 Well, I okay. We just had some. Well, what I would really like to know, Jeff, if you know something about them.
 
 [01:25:40] Caller 12 (Jeff):  
-Well,
+Well, I-
 
 [01:25:40] Art Bell:  
-I
+is-
 
 [01:25:40] Caller 12 (Jeff):  
-Myself am an identity Christian.
+I myself am an identity Christian.
 
 [01:25:42] Art Bell:  
 I see.
 
 [01:25:42] Caller 12 (Jeff):  
-You're National Socialist.
+I'm your National Socialist-
 
 [01:25:44] Art Bell:  
-Are you in Houston? Oh, you're a National Nationalist Socialist skinhead.
+Are you-
+
+[01:25:44] Caller 12 (Jeff):  
+skinhead in Houston.
+
+[01:25:46] Art Bell:  
+Oh, you're a National Nationalist Socialist skinhead.
 
 [01:25:49] Caller 12 (Jeff):  
 Yeah, I'm also an identity Christian.
@@ -1858,10 +1864,10 @@ I recall it. Yes.
 Okay. Afterwards, we had a severe smell of sulfur that had come up for a few days, and we were all wondering what it was. And they, the authorities, said it was from the Salton Sea, and it had come over the up into the upper desert up here, and it had dissipated after a couple of days. But we had, you know,
 
 [01:44:25] Art Bell:  
-Well, a lot of
+Well, it's better-
 
 [01:44:25] Caller 17 (Ralph):  
-Us knew about it.
+a lot of us knew about it and smelled-
 
 [01:44:27] Art Bell:  
 Yeah, it's better than thinking you're about to become a volcano.
@@ -3263,13 +3269,13 @@ The Oriental does not score higher on the English part of the SAT.
 On the English part of the SAT, well, I doubt that we score higher on the Japanese part of the SAT.
 
 [02:54:51] Caller 38 (Steve):  
-Yeah. I
+Yeah.
 
 [02:54:53] Art Bell:  
-Just I I can't
+I just, I, I can't-
 
 [02:54:54] Caller 38 (Steve):  
-Study Japanese.
+We don't study Japanese.
 
 [02:54:55] Art Bell:  
 Then too, well, nor do the Japanese study English. You missed my point entirely. My point is, in general intelligence tests, the Orientals as a group score higher than whites.
@@ -3706,10 +3712,10 @@ Right, right. I think that has a lot to do with people just hiding hate behind r
 Okay, to hate and be racist as long as you do it in God's name.
 
 [03:18:12] Caller 44 (Gary):  
-Yeah, that's what that's what it's looking like. Okay, I
+Yeah, that's what that's what it's looking like.
 
 [03:18:15] Art Bell:  
-Appreciate your call.
+Okay, I appreciate your call.
 
 [03:18:18] Caller 44 (Gary):  
 Enjoy your show.

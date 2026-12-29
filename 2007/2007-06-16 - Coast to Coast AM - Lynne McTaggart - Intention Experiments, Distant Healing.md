@@ -1192,7 +1192,7 @@ And to some degree the other planets.
 All right, intention. What does it have to do with Muhammad Ali?
 
 [01:57:23] Lynne McTaggart:  
-I wanted to look at intention and you know how it's used in real life and whether it's used in real life. And this, my investigation, really brought me to sport because sports elite athletes these days are using mental rehearsal to great effect. There, you know, any professional athlete worth his salt realizes that physically he's completely equivalent to you know the people he's going to be against. But what he has to do is have the mental edge, and so they tend to go through exquisite intentions, sending intentions, and go through exquisite mental rehearsal.
+I wanted to look at intention and you know how it's used in real life and whether it's used in real life. And this, my investigation, really brought me to sport because sports- at least athletes these days are using mental rehearsal to great effect. There, you know, any professional athlete worth his salt realizes that physically he's completely equivalent to you know the people he's going to be against. But what he has to do is have the mental edge, and so they tend to go through exquisite intentions, sending intentions, and go through exquisite mental rehearsal.
 
 [01:58:07] Art Bell:  
 Oh, Muhammad did that,

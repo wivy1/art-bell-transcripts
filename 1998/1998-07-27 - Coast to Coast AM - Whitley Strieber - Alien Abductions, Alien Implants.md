@@ -1641,7 +1641,7 @@ Years old.
 Uh-huh. There was even a hole in the shoe. The stitching around the edges of this shoe is visible in the fossil print.
 
 [01:38:22] Art Bell:  
-No. Well, you know what I asked him? I asked him, "Couldn't this be from some previous civilization, as opposed to being from the future?" And he argued strongly against it. What do you think?
+Yep. Well, you know what I asked him? I asked him, "Couldn't this be from some previous civilization, as opposed to being from the future?" And he argued strongly against it. What do you think?
 
 [01:38:38] Whitley Strieber:  
 From a previous civilization?
@@ -2018,7 +2018,13 @@ I stood up and said, "Well, that's a strange combination. Wonder what that's for
 Anything's possible.
 
 [02:10:52] Caller 11 (Dina):  
-Oh yeah. Well, Whitley, I had encounters with these beings in the '70s, and now they are staying at my sister's house. She has had them. They're constantly. Mine was intermittent. They have been living with her constantly since March. She can't make out what they're there for.
+Oh yeah. Well, Whitley, I had encounters with these beings in the '70s, and now they are staying at my sister's house. She has had them. They're constantly. Mine was intermittent. They have been living with her constantly since March.
+
+[02:11:09] Whitley Strieber:  
+I had a-
+
+[02:11:10] Caller 11 (Dina):  
+She can't make out what they're there for.
 
 [02:11:12] Whitley Strieber:  
 I had a period of time at my cabin in upstate New York when they were there constantly.

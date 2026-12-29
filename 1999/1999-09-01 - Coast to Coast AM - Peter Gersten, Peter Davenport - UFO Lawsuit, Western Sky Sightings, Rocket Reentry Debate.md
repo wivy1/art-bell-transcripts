@@ -458,7 +458,13 @@ Yeah.
 What did that person tell you? That-
 
 [00:35:26] Peter Davenport:  
-He called from Beaverton, Oregon, and he said that he lives under the major north-south route for commercial traffic. If you take off from Seattle and go south, you go essentially right over Beaverton. He said they're very familiar with traditional commercial traffic, and they can tell they can distinguish between military and commercial. And the objects, the aircraft rather, they heard tonight were distinctly military. They thought, and they were going to the south. So it appears they may have been out of either the Portland area. I think they have Air National Guard. They may fly F-15s out of Portland. They also could have been out of Tacoma, McChord Air Force Base, which is not too far north of there. It wouldn't take them very long at all to get from Tacoma down to Portland.
+He called from Beaverton, Oregon, and he said that he lives under the major north-south route for commercial traffic. If you take off from Seattle and go south, you go essentially right over Beaverton. He said they're very familiar with traditional commercial traffic, and they can tell they can distinguish between military and commercial. And the objects, the aircraft rather, they heard tonight were distinctly military, they thought. And they were going to the south. So it appears that the mil- they may have been out of either the Portland area.
+
+[00:36:03] Art Bell:  
+Mm-hmm.
+
+[00:36:04] Peter Davenport:  
+I think they have Air National Guard. They may fly F-15s out of Portland. They also could have been out of Tacoma, McChord Air Force Base, which is not too far north of there. It wouldn't take them very long at all to get from Tacoma down to Portland.
 
 [00:36:16] Art Bell:  
 Do you have any reports at all of any impact?

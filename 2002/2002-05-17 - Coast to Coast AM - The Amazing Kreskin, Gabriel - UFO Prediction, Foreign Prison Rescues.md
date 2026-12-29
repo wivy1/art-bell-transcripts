@@ -1388,7 +1388,7 @@ I do. I do in the sense that it's a it is the a cross between Murphy's Law and t
 Yeah, I know about those.
 
 [01:22:45] Gabriel:  
-Yes, I do, and I know you know. And it's I've been one of those people that when my luck runs good, it runs great, and when it doesn't, it doesn't. And I guess the pendulum swung the other way on me eight hours ago.
+Yes, I do, and I know you know. And it's I've been one of those people that when my luck runs good, it runs great, and when it doesn't, it doesn't. And I guess the pendulum swung the other way on me 48 hours ago.
 
 [01:22:57] Art Bell:  
 Couldn't you consider this perhaps a message that if you keep doing whatever it is that just got you in trouble, you're going to die?
@@ -2591,7 +2591,19 @@ You're not even close. Well, you so you oh God. So you're saying Saudis are scum
 No, not all Saudis. Saudi people are a wonderful, warm people, and I know them personally. I have done high risk protection work for some families in Saudi Arabia, so I know the intimately the Saudi people, the leadership is a pain.
 
 [02:19:00] Art Bell:  
-All right, all right. The leadership is a pain in the ass. You know what? You're right about that. They are, and actually, the American people don't know a lot about it because they're not told. But the Saudi leadership more or less hates our guts. Now, on the surface, they you know they're selling us oil and they're doing business with us, but they really hate our guts. That's the truth, and the truth might hurt. But and I know Washington smooths it over. But the fact of the matter is, the Saudis don't much want us over there at all, and don't like our presidents, don't like our women, don't like anything about us- not a bit. That's the truth. Wildcard line, you're on the air with Gabriel.
+All right, all right. The leadership is a pain in the ass. You know what? You're right about that. They are, and actually, the American people don't know a lot about it because they're not told. But the Saudi leadership more or less hates our guts. Now, on the surface, they you know they're selling us oil and they're doing business with us, but they really hate our guts. That's the truth, and the truth might hurt. But and I know Washington smooths it over. But the fact of the matter is, the Saudis don't much want us over there at all, and-
+
+[02:19:29] Gabriel:  
+Mm-hmm.
+
+[02:19:29] Art Bell:  
+Don't like our presence, don't like our women, don't like anything about us.
+
+[02:19:32] Gabriel:  
+Not a bit.
+
+[02:19:33] Art Bell:  
+That's the truth. Wildcard line, you're on the air with Gabriel.
 
 [02:19:38] Caller 2 (Paunch):  
 How are you this evening?

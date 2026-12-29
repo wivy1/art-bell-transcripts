@@ -445,10 +445,10 @@ Yeah. Right. Well, there would take a lot of things to prove that you'd have to 
 No, he didn't go into detail. But, Art, isn't it funny how they buried at sea John F. Kennedy Jr. and his wife and his sister-in-law within 24 hours after they found their bodies? That's kind of strange.
 
 [00:37:45] Art Bell:  
-Well, I guess it goes. I appreciate your call by the wishes of the family. I think that's what they wanted to have done. No, I think it was a plane crash. I think he was a young student with some experience, but you know, there's a lot of indication that this was nothing more than a you don't just a pilot error. Pilot error. But if the name Kennedy is attached to it, it can never. You know Occam's Razor, right? About Occam's Razor. Usually, the simplest, most apparent solution is the correct one. But if the name is Kennedy, you never reach for Occam's Razor. You reach way beyond. West of the Rockies, you're on the air.
+Well, I guess it goes. I appreciate your call by the wishes of the family. I think that's what they wanted to have done. No, I think it was a plane crash. I think he was a young student with some experience, but you know, there's a lot of indication that this was nothing more than a you don't just a pilot error. Pilot error. But if the name Kennedy is attached to it, it can never. You know Occam's Razor, right? About Occam's Razor. Usually, the simplest, most apparent solution is the correct one. But if the name is Kennedy, you never reach for Occam's Razor. You reach way beyond. West of the Rockies, you're on the air. Hi.
 
 [00:38:43] Caller 4 (Wade):  
-Hi. Hi, Art. Yeah, this is Wade in Tacoma.
+Hi, Art. Yeah, this is Wade in Tacoma.
 
 [00:38:45] Art Bell:  
 Yes, sir.
@@ -457,10 +457,10 @@ Yes, sir.
 Yeah. How you doing?
 
 [00:38:48] Art Bell:  
-I'm doing good.
+I'm doing.
 
 [00:38:50] Caller 4 (Wade):  
-Glad to hear it. I was wondering if you've ever heard back from
+Good. Glad to hear it. I was wondering if you've ever heard back from
 
 [00:38:53] Art Bell:  
 Who's the alternative? What's that? I said it beats the alternative.

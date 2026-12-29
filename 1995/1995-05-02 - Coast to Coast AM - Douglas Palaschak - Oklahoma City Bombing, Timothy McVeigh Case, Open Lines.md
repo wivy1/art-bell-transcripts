@@ -490,10 +490,10 @@ Good evening. I guess I kind of feel like the previous caller that said he was s
 Hi, Kathy.
 
 [00:30:41] Caller 6 (Kathy):  
-Pennsylvania. I- Of course, it goes without saying that Mr. McVeigh deserves a fair trial, and I don't think anyone disagrees with that. But, and I just can't believe this gentleman is talking about how could these people take the- What about the people who work for Social Security? I know lots of people who work for the federal government. They're everyday people like like you are, sir. I
+From Pennsylvania. I- Of course, it goes without saying that Mr. McVeigh deserves a fair trial, and I don't think anyone disagrees with that. But, and I just can't believe this gentleman is talking about how could these people take the- What about the people who work for Social Security? I know lots of people who work for the federal government. They're everyday people like like you are, sir.
 
 [00:31:11] Douglas Palaschak:  
-Have an answer for that.
+I have an answer for that.
 
 [00:31:12] Caller 6 (Kathy):  
 And what about the older people who were going to the Social Security office? Do you think they thought they were going to a dangerous place?

@@ -572,7 +572,7 @@ I thought the first example shown on your videotape of the young lady was quite 
 What we wanted to do was to show people right off the bat that what we do when we remote view: do we stand on our head? Do we immerse ourselves in a sensory deprivation tank? Those kind of things. No, we don't do that. We sit at a table and go through the process that you saw on the video.
 
 [00:52:10] Art Bell:  
-All right, and what I saw was I saw Ed Dames give two series of numbers to this young lady, and then she began putting on paper the images that she got as a result of those numbers. And I won't give it away because I don't want to give away the tape. But she nailed even as new as she was, she nailed the target, and we got to see what the target was. You'll have to watch the tape to see it all. But she did it, and I guess so. I guess it's absolutely real, and it's the end of secrets. Now you've let all. Now you're putting out how many modules you've got? Module one out. Module two is about
+All right, and what I saw was I saw Ed Dames give two series of numbers to this young lady, and then she began putting on paper the images that she got as a result of those numbers. And I won't give it away because I don't want to give away the tape. But she nailed even as new as she was, she nailed the target, and we got to see what the target was. You'll have to watch the tape to see it all. But she did it, and I guess so. I guess it's absolutely real, and it's the end of secrets. Now you've let all. Now you're putting out how many modules? You've got Module one out. Module two is about to come out.
 
 [00:52:57] Ed Dames:  
 Two is out in September.
@@ -596,10 +596,10 @@ Well, what kind of thought process did you go through before you decided to rele
 Well, I was. We have a technical support site that is that's free to all the purchasers of the tape. That's our Psi Tech website. When people come in there, we answer their questions and provide tutorials for them. And I've been watching the site and interacting with the people over the last couple of weeks, and I've almost been sitting back and biting my fingernails. It's like, what have I, you know, what have I created here?
 
 [00:54:32] Art Bell:  
-What have I done here? Yeah.
+What have I done here?
 
 [00:54:34] Ed Dames:  
-I'm beginning to wonder because this thing is growing much faster and more quickly than I had ever envisioned in terms of accuracy rates and the hundredth monkey effect. Yeah, there's a real. I think that very soon, a threshold number of people that can that have these skills is going to be reached, and then Katie barred the door. I don't know what. Even I don't know what will happen.
+Yeah, I'm beginning to wonder because this thing is growing much faster and more quickly than I had ever envisioned in terms of accuracy rates and the hundredth monkey effect. Yeah, there's a real. I think that very soon, a threshold number of people that can that have these skills is going to be reached, and then Katie barred the door. I don't know what. Even I don't know what will happen.
 
 [00:54:59] Art Bell:  
 So it's an experiment.
@@ -1136,7 +1136,7 @@ All right. Let me cut through it all here. You have released Module One of the t
 And we're FedExing that. By the way,
 
 [01:53:31] Art Bell:  
-FedExing, and I take it you've moved to FedExing. Were you using UPS?
+FedExing, and I take it you've moved to FedExing. Were you using UPS until-
 
 [01:53:36] Ed Dames:  
 Yes, we were until this morning.
@@ -2168,7 +2168,7 @@ Yes,
 That specific feature, and that is it's a manmade feature, and we look at it extensively.
 
 [02:52:34] Art Bell:  
-Do you really? I want to say manmade, or do you want to say artificial?
+Do you really want to say manmade, or do you want to say artificial?
 
 [02:52:41] Ed Dames:  
 There was another race on Mars a long, long time ago, and they were, for all intents and purposes, like us. They breathe different gases and they were different genetically, but they were men and women.
@@ -2405,12 +2405,27 @@ I'd rather sit down with them, and have a tête-à-tête and ask them those ques
 So Ed, oh so so Ed, you're using technical remote viewing to assemble the mechanical aspects of a way to initiate communication.
 
 [03:05:14] Ed Dames:  
-A signal beacon. That's correct. Okay, that we can ask those questions.
+A signal beacon. That's correct.
+
+[03:05:16] Art Bell:  
+Okay.
+
+[03:05:16] Caller 16 (Kathy):  
+Okay.
+
+[03:05:16] Ed Dames:  
+So that we can ask those questions.
 
 [03:05:19] Art Bell:  
+Makes-
+
+[03:05:19] Caller 16 (Kathy):  
 Oh, very good.
 
-[03:05:20] Ed Dames:  
+[03:05:20] Art Bell:  
+All right.
+
+[03:05:20] Caller 16 (Kathy):  
 Okay.
 
 [03:05:21] Art Bell:  

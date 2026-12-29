@@ -837,10 +837,13 @@ But there is no training program going on. I know that. the only there is no tra
 Right.
 
 [01:39:37] Courtney Brown:  
-And the government's not happy with that, and the military itself is not not looking well. then, how come all this information coming out from its trusted spies?
+And the government's not happy with that, and the military itself is not not looking favorably on all this information coming out from its trusted spies.
+
+[01:39:45] Art Bell:  
+Well then, how come-
 
 [01:39:48] Art Bell:  
-Then, how come Ingles and all the others, major names, whoever? Why are these guys still walking around? Why aren't they?
+Then, how come Ingles and all the others, Major Dames, whoever? Why are these guys still walking around? Why aren't they?
 
 [01:39:56] Courtney Brown:  
 Well, to actually clamp down on all of these people, they have their own. They have a few internet outlets. One of them is a almost become what you might consider the former military's homepage. You can get to it by going under Yahoo and looking under remote viewing. Just search remote viewing under Yahoo on the internet,
@@ -1218,10 +1221,10 @@ So what I'm going to say is, I we have seen some dramatic changes on the planet 
 Like- All right. Like what?
 
 [02:04:14] Courtney Brown:  
-Well, if you go out 30, 40 years, you start seeing population problems really being very severe, and as in as in
+Well, if you go out 30, 40 years, you start seeing population problems really being very severe, and we start-
 
-[02:04:27] Art Bell:  
-Diminishing.
+[02:04:26] Art Bell:  
+As in, as in diminishing?
 
 [02:04:28] Courtney Brown:  
 No, in the in the population's still growing, but you're running out of food. You're getting starvation in various places. By the time you get to the year 2075, which is less than 100 years away, I mean you're not talking very far, actually.

@@ -402,13 +402,13 @@ And I called the best lawyer in the Bay Area who specializes in bank check fraud
 Oh boy.
 
 [00:52:18] Patrick Combs:  
-It's interesting why they legally lost the money. And you
+It's interesting why they legally lost the money. And you know, let me remind people,
 
 [00:52:21] Art Bell:  
-Know, well, the check. I'm not
+Well, the check-
 
-[00:52:23] Patrick Combs:  
-A lawyer.
+[00:52:22] Patrick Combs:  
+I'm not a lawyer.
 
 [00:52:23] Art Bell:  
 The check said non-negotiable, right?
@@ -1155,10 +1155,16 @@ You haven't messed with banks before.
 Never ever ever.
 
 [01:26:26] Art Bell:  
-You haven't hacked your way in. No, no hacking. No, no hacking.
+You haven't hacked your way into any of their-
+
+[01:26:28] Patrick Combs:  
+No, I said no hacking.
+
+[01:26:30] Art Bell:  
+No, no hacking.
 
 [01:26:31] Patrick Combs:  
-No.
+Nope. Nothing.
 
 [01:26:32] Art Bell:  
 You want to hang on for a while, Patrick?
@@ -2413,7 +2419,13 @@ Now, see, depend depend on you to ask a question that I can't deal with. All rig
 Oh, you know what? The guy with the check. I am so jealous that I did not think of that first.
 
 [02:32:47] Art Bell:  
-Well, I appreciate your honesty. You know what? I know. And I'm not saying that the people who came down on this case really hard were jealous, but I'll bet you, I'll bet you some of them were, huh?
+Well, I appreciate your honesty. You know what?
+
+[02:32:50] Caller 25:  
+I know.
+
+[02:32:51] Art Bell:  
+And I'm not saying that the people who came down on this case really hard were jealous, but I'll bet you, I'll bet you some of them were, huh?
 
 [02:32:59] Caller 25:  
 I know. Bloomingdale's. Look out. That's all I'd have to say.
@@ -2678,7 +2690,13 @@ Well, that I believe was a teller's mistake because they're really the only ones
 Can you imagine? All right, are you a teller?
 
 [02:46:42] Caller 29 (Milton):  
-No, I'm not. I'm in the operations center.
+No, I'm not.
+
+[02:46:43] Art Bell:  
+All right.
+
+[02:46:43] Caller 29 (Milton):  
+I'm in the operations center.
 
 [02:46:44] Art Bell:  
 Is it possible to understand how a teller? I mean, $95,000, that's a big check.

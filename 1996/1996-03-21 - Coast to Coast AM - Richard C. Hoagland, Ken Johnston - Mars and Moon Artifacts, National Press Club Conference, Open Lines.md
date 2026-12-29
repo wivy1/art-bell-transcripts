@@ -2198,13 +2198,31 @@ Hi, Art. This is John in Pasadena, California, KABC country.
 Hi, John.
 
 [02:47:56] Caller 20 (John):  
-I need to find out something real quick from you. Sure. I'm what what you would call an American native. What I call an American Indian.
+I need to find out something real quick from you.
+
+[02:47:59] Art Bell:  
+Sure.
+
+[02:48:00] Caller 20 (John):  
+I'm what what you would call an American native. What I call an American Indian.
 
 [02:48:06] Art Bell:  
 All right.
 
 [02:48:06] Caller 20 (John):  
-And I do American Indian craft work. Well, I know where to send letters, but where would I send a package if I wanted to send you a gift or say a piece of beadwork to the most simplest box? Absolutely. Okay, fine. I want to ask you something. I've been a parapsychologist for 35 years now, and I've read practically everything Brad Steiger has done, and something's starting to bother me. And his in one of his latest books, The Rainbow Conspiracy.
+And I do American Indian craft work. Well, I know where to send letters, but where would I send a package if I wanted to send you a gift or say a piece of beadwork? To, to the-
+
+[02:48:17] Art Bell:  
+Same place.
+
+[02:48:17] Caller 20 (John):  
+Post office box?
+
+[02:48:18] Art Bell:  
+Absolutely.
+
+[02:48:19] Caller 20 (John):  
+Okay, fine. I want to ask you something. I've been a parapsychologist for 35 years now, and I've read practically everything Brad Steiger has done, and something's starting to bother me. And his in one of his latest books, The Rainbow Conspiracy.
 
 [02:48:34] Art Bell:  
 Yes.
@@ -2954,13 +2972,13 @@ Well, a lot of drugs are very evil, sir.
 No, we approach them evilly. No, we approach them evilly.
 
 [03:24:42] Art Bell:  
-We don't have a context for them. I don't care whether you want to attribute the evil part of it to that which is within us that causes us to use them, but as substances, their use is evil. No,
+We don't have a context for them. I don't care whether you want to attribute the evil part of it to that which is within us that causes us to use them, but as substances, their use is, is evil. And-
 
 [03:24:57] Caller 31 (Amson):  
-Now you have drugs every day. I'm
+No, now there, you have drugs every day.
 
 [03:24:59] Art Bell:  
-Not talking necessarily now about pot or hemp. I'm talking about cocaine. Sir, people have sold their children to get more of it. Women consistently sell their bodies to get it. Lots of people have said that cocaine, when shot with a needle, is a bigger rush, a bigger high, than a sexual climax. And if you think that that doesn't lead to evil in its pursuit, then you're just not thinking. Everything is in degrees, sir. And I'm not going to sit here and agree with you that drugs are not evil, or their use is not evil, because it is. Well, I'm almost out of time. East of the Rockies, you're on the air. Hello.
+I'm, I'm not talking necessarily now about pot or hemp. I'm talking about cocaine. Sir, people have sold their children to get more of it. Women consistently sell their bodies to get it. Lots of people have said that cocaine, when shot with a needle, is a bigger rush, a bigger high, than a sexual climax. And if you think that that doesn't lead to evil in its pursuit, then you're just not thinking. Everything is in degrees, sir. And I'm not going to sit here and agree with you that drugs are not evil, or their use is not evil, because it is. Well, I'm almost out of time. East of the Rockies, you're on the air. Hello.
 
 [03:25:39] Caller 32 (Clint):  
 Hello, Art.

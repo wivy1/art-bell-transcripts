@@ -1840,10 +1840,16 @@ Yeah, this is Herb from Nelchina, Alaska.
 Boy, all of a sudden Alaska is in here, hot and heavy. Yes, sir.
 
 [01:47:24] Caller 28 (Herb):  
-Well, you know, I've been listening to this thing on Bigfoot all night, and it's really intriguing. And I'm a retired big game hunting guide, and lived in Alaska a long time. And I find a few things wrong with Bugs' story as he as he as you related it over the air tonight, but I think that the passage of time, you know, a hassling over these different bullet weights and everything. Well, I
+Well, you know, I've been listening to this thing on Bigfoot all night, and it's really intriguing. And I'm a retired big game hunting guide, and lived in Alaska a long time. And I find a few things wrong with Bugs' story as he as he as you related it over the air tonight, but I think that the passage of time, you know, a hassling over these different bullet weights
 
 [01:48:00] Art Bell:  
-Thought that was
+Yeah.
+
+[01:48:00] Caller 28 (Herb):  
+and everything.
+
+[01:48:01] Art Bell:  
+Well, I thought that was-
 
 [01:48:02] Caller 28 (Herb):  
 You know anybody in 20 years can get turned around on that, especially if they're not real experts at reloading and things that. My only question with the whole deal is that, you know, over the past thirty years or so thirty thirty five years, there's been a number of sightings and a lot of publicity on these Bigfoot and Abominable Snowman and all this other thing. I think that it's ironic that the fact that Bugs went into details about the calibers and everything, he didn't mention The smell or the stench of these animals, and that's the only question I have in the old in the whole thing. Because one, I do believe there are such critters, whatever they may be, in existence. Because there's just been too many sightings, and yeah, there's something to it, obvious, sure. But the key to the thing, and I just heard where Bugs re-faxed him; he's withdrawing.

@@ -930,7 +930,7 @@ I would say within 72 hours, Art.
 I really want to thank you for calling, Howard, for getting in touch with me, and I'm glad I put you on the air.
 
 [01:12:40] Howard Weinstein:  
-Well, Art, thank you very much, and we'll be standing by here. In God's be.
+Well, Art, thank you very much, and we'll be standing by here, and Godspeed.
 
 [01:12:46] Art Bell:  
 Take care. On my international line, you're on the air. Where are you, please? Hello. Hello. Are you there? No, I can't hear you. Hold on. Maybe you're over here. Okay, go ahead.
@@ -939,7 +939,13 @@ Take care. On my international line, you're on the air. Where are you, please? H
 I am in the Philippines.
 
 [01:13:01] Art Bell:  
-Okay. Oh, now I've got you in the Philippines. All right. Yes. All right, sir.
+Okay. Oh, now I've got you in the Philippines. All right.
+
+[01:13:04] Caller 14:  
+Yes.
+
+[01:13:04] Art Bell:  
+All right, sir.
 
 [01:13:05] Caller 14:  
 So far, everyone over here. Well, I had one negative comment, but everyone has been very supportive. Filipinos are typically very pro-American, and like I say, I've only had one really negative comment that you know was kind of out of left field.

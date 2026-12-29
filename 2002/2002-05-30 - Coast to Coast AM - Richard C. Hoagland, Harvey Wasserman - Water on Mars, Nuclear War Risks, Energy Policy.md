@@ -701,10 +701,10 @@ Well, because it's underlapdog journalism. Look, when you have special beats, wh
 Right.
 
 [00:34:10] Richard C. Hoagland:  
-So you've got a a catch twenty two, and the only
+So you've got a a catch twenty two, and the only way-
 
 [00:34:13] Art Bell:  
-Way yeah, but you do have the mainstream British press on the story, Richard. There's no question about it.
+Yeah, but you do have the mainstream British press on the story, Richard. There's no question about it.
 
 [00:34:19] Richard C. Hoagland:  
 Well, David Whitehouse apparently is a lot more independent. And remember, I talked to him back during the '98 flap over. Remember the weird SETI signal, the fake signal coming from the engineer Paul. What was his name?
@@ -722,13 +722,25 @@ Yeah, and then there's the Russians.
 Yes, the Russians. I still say that this thing in Pravda, which appeared by the way on the 27th of May, right, was a telling little jab at NASA and George Bush about what this really means, and what the Russians know it really means, and what they're going to be lobbying for in terms of what it really means. Remember, there are Russians on the GRS team. There are Russians on the Odyssey team that found the water.
 
 [00:35:32] Art Bell:  
-Well, there's the Russian space team, and then there's the Russian political hierarchy. Now, anything
+Well, there's the Russian space team, and then there's the Russian political hierarchy. Now-
+
+[00:35:39] Richard C. Hoagland:  
+Yep.
+
+[00:35:39] Art Bell:  
+Anything that's-
 
 [00:35:40] Richard C. Hoagland:  
-That's going to really happen is going to
+Pravda does not move without the-
 
-[00:35:42] Art Bell:  
-Happen between Putin and Bush, who are dinner buddies.
+[00:35:41] Art Bell:  
+Yeah, that's right. So anything that's going to really happen is going to happen between Putin and Bush, who are-
+
+[00:35:45] Richard C. Hoagland:  
+That's-
+
+[00:35:46] Art Bell:  
+Dinner buddies.
 
 [00:35:47] Richard C. Hoagland:  
 Now, what the Pravda piece goes on to say, and I didn't read it, but let me let me you know this is the rest of the story, as Paul Harvey would say. However, the organization of the expedition could cost 600 billion, a sum hardly available to NASA, Russia's Aerospace Agency, or any other organization. At the same time, NASA has more of a chance than any other organization to launch such an expedition to Mars. This is not because the USA is the world's richest country. Hint, hint, wink, wink. America would like to organize the mission for the sake of its prestige.
@@ -1072,10 +1084,10 @@ If any individual, you know, military or political, that launches a nuclear atta
 That's the message you'd send then.
 
 [00:54:21] Harvey Wasserman:  
-Absolutely, I mean these you know these
+Absolutely. I mean, these, you know, these people-
 
 [00:54:23] Art Bell:  
-People on this trip that he says you shouldn't attach much importance to.
+On this trip that he says you shouldn't attach much importance to.
 
 [00:54:28] Harvey Wasserman:  
 Yeah, right. Well, you know these guys have got somebody has got to be made accountable. There is no just because they won't kill just Indians and Pakistanis. You know, if they want to engage in a conventional war, that's ghastly. It's horrible. It's not the same as lifting radioactive materials into the atmosphere that will kill people worldwide. That is a crime against humanity, and these people have got to be made personally accountable. There is no excuse. There should be nowhere to hide. The use of a nuclear weapon under any circumstances has got to be completely verboten.
@@ -2290,16 +2302,16 @@ All right.
 One reactor in this country can withstand the crash of the jet that hit the World Trade Center on September 11th. Not one. Every reactor in this country that's operating now, lies 102 since Davis-Besse went down, was designed prior to 1974. There were no commercial jets. You know, B-52s, but there were no commercial jets of the size that crashed into the World Trade Center. And the idea that a jet would crash into a nuclear plant was not considered a credible event, and therefore the containment domes were not required to be built to withstand the crash of a commercial jetliner when they were designed prior to 1974. When the jets, the size of the one that hit the World Trade Center, did not exist. There is not a single containment dome in the United States at 102 operating reactors that could withstand what happened on September 11th.
 
 [02:11:44] Art Bell:  
-Well, I think the answer to a conflict between India and Pakistan is somewhere in between what you're suggesting and what he was saying. It seems to me it would be catastrophic in many ways, not not the end of the world. And well, be
+Well, I think the answer to a conflict between India and Pakistan is somewhere in between what you're suggesting and what he was saying. It seems to me it would be catastrophic in many ways, not not the end of the world. And, however-
 
 [02:12:00] Harvey Wasserman:  
-The end of the world for some people. Let me tell
+Well, it'd be the end of the world for some people. Let me tell you.
 
 [02:12:01] Art Bell:  
-You. For some people, it certainly would. Yes,
+For some people, it certainly would, but-
 
 [02:12:03] Harvey Wasserman:  
-And let me say one thing. We went through this debate in 1950s and '60s when the U.S. and USSR were testing weapons in the atmosphere. There was a tremendous movement that came up in the scientific community, actually among the people who designed the atomic bombs, in particular, Linus Pauling in the United States and Andre Sakharov in the Soviet Union, and they led a scientific movement that turned into a popular movement that demanded that nuclear weapons testing be put underground.
+Yes. And, Art, let me say one thing. We went through this debate in 1950s and '60s when the U.S. and USSR were testing weapons in the atmosphere. There was a tremendous movement that came up in the scientific community, actually among the people who designed the atomic bombs, in particular, Linus Pauling in the United States and Andre Sakharov in the Soviet Union, and they led a scientific movement that turned into a popular movement that demanded that nuclear weapons testing be put underground.
 
 [02:12:34] Art Bell:  
 That's right.
@@ -2635,10 +2647,10 @@ No, it's not reality. We can shut these reactors. It's not reality,
 Harvey. You know better. You know it's not going to happen
 
 [02:34:58] Harvey Wasserman:  
-Eighty nine and ninety two, we said shut six reactors in this
+Between eighty-nine and ninety-two, we shut six reactors in this country.
 
 [02:35:01] Caller 6:  
-Country. Well, you keep holding your breath, and you hope that those rogue elements out there don't come after us, because they will. People just better get ready for it. That's all I can say.
+Well, you keep holding your breath, and you hope that those rogue elements out there don't come after us, because they will. People just better get ready for it. That's all I can say.
 
 [02:35:08] Harvey Wasserman:  
 All right. My way of getting ready for it is to shut the nuclear power plants. That's what I work for. That's what I'm arguing for, and that is clearly the sane and rational thing to do. And it's a good start.

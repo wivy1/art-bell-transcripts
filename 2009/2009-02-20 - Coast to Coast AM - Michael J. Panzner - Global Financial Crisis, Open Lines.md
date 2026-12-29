@@ -151,7 +151,13 @@ They may be a little too far under. But say a lot of corporations that are teete
 Okay, well, okay, thank you very much. It's certainly an idea worth considering. Whatever would do it is worth considering, and that basically is what our government is doing right now. Now, they may be making the wrong decisions, and that'll manifest itself in a very ugly way, indeed. So that's a very good question from Mr. Panzner. I think this would be the international line. You're on the air. Good morning.
 
 [00:26:50] Caller 3:  
-Hi. Hi. But I'm not from overseas. I'm on first-time caller.
+Hi.
+
+[00:26:50] Art Bell:  
+Hi.
+
+[00:26:51] Caller 3:  
+But I'm not from overseas. I'm on first-time caller.
 
 [00:26:54] Art Bell:  
 Oh, you are? Okay.

@@ -1835,9 +1835,15 @@ Person one time, atheist the next time.
 Well, I bumped into atheists in past lives. Yeah, I bumped into atheists. All religious.
 
 [01:55:10] Art Bell:  
-Have you, really? Now that's interesting. Have you ever taken a relatively religious person and then found them to be an atheist? Oh, really?
+Have you, really? Now that's interesting. Have you ever taken a relatively religious person and then found them to be an atheist?
 
-[01:55:22] Bryan Jameison:  
+[01:55:19] Bryan Jameison:  
+Yes.
+
+[01:55:20] Art Bell:  
+Oh, really?
+
+[01:55:21] Bryan Jameison:  
 Yeah. Yeah, or not caring one way or the other. Not caring at all, one way or the other. That's very common. But see, I don't, I, you know, the thing that, you know, this is a satanic work. I don't know what is evil about living. I don't know how that's evil.
 
 [01:55:44] Art Bell:  

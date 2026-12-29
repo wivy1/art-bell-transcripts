@@ -1060,10 +1060,10 @@ Yeah. Well, the downside that a lot of newscasters would have egg on their face,
 That would be if our government has been hiding all of this, and in fact, if at any point the government cooperated with them and allowed them to take, you know, citizens, randomly and experiment on them, the repercussions of that would be politically horrible, James. Just absolutely horrible.
 
 [01:46:20] James Gilliland:  
-Well, you know, we have to just move on. You know that they had their reasons for doing it, and at the time we were, you know, on a war footing, and it was very dangerous times, and
+Well, you know, we have to just move on. You know that they had their reasons for doing it, and at the time we were, you know, on a war footage, and it was very dangerous times, and
 
 [01:46:30] Art Bell:  
-We're always on a war footing.
+We're always on a war footage.
 
 [01:46:32] James Gilliland:  
 Yeah, yeah, unfortunately, but you know, hopefully, we've evolved far enough to where you know we can greet this with a little higher consciousness and civility, and you know, not be so primitive this time.

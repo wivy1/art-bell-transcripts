@@ -1127,7 +1127,13 @@ Oh, I don't. I don't think you do come out of it. I think you are changed. That'
 All right. Well, look, I would like to let some people ask questions. So let's do it. You're on the air with Todd Robbins. Hi,
 
 [01:37:31] Caller 1 (John):  
-Hi. Good evening, Art. I just wanted to say welcome back. We missed you.
+Hi. Good evening, Art.
+
+[01:37:32] Art Bell:  
+Good- good eve-
+
+[01:37:32] Caller 1 (John):  
+I just wanted to say welcome back. We missed you.
 
 [01:37:35] Art Bell:  
 Thank you.

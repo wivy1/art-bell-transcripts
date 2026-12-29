@@ -200,7 +200,13 @@ Let's see. Did they? That's right. They never sent a man.
 No, they never sent a man. And they wanted to be there first, and they discovered that you couldn't do it. So why can't you put NASA in that position? And now they allow pictures of Mars to show artifacts. The pressure is going to be on. We've got to send somebody to Mars. How are they going to explain the people?
 
 [00:13:52] Art Bell:  
-Convince me, convince me, Wayne. How did we not? How did we fake the moon thing? Most of all, I guess. Tell me why it's impossible.
+Convince me, convince me, Wayne.
+
+[00:13:54] Wayne Green:  
+We can't do it.
+
+[00:13:54] Art Bell:  
+How did we not? How did we fake the moon thing? Most of all, I guess. Tell me why it's impossible.
 
 [00:14:04] Wayne Green:  
 Okay. Well, first of all, you look at some of the pictures. Now, I have looked over every available picture that I could find of this, and supposed to be thousands of them, and it turns out that there's about a dozen pictures that you can get, and that's all. And when you look at those, number one, you'll see that not one picture shows any stars. And there's a good reason for that.
@@ -1100,7 +1106,13 @@ Afford a good alternative.
 Now there goes your picture down off the wall at the ARRL.
 
 [00:52:39] Wayne Green:  
-Oh, my picture has always been behind a dartboard. I'm a 60-year member this year.
+Oh, my picture has always been behind a dartboard.
+
+[00:52:49] Art Bell:  
+I, um, I-
+
+[00:52:50] Wayne Green:  
+And I'm a 60-year member this year.
 
 [00:52:52] Art Bell:  
 I think though that there is some truth to the fact the internet and computers are killing ham radio. Well, if you're look, if you're 12 or 13 years old, Wayne,
@@ -1374,10 +1386,16 @@ Now wait, do you believe that the Earth goes around the Sun?
 Yes.
 
 [01:07:51] Wayne Green:  
-Have you seen any proof of this in your own eyes?
+Have you seen any proof of this in your own eyes? So you're taking this-
 
 [01:08:03] Art Bell:  
-First person proof. First person proof. No, I can't say that I have. Okay. Are you telling me it doesn't?
+First person proof. First person proof. No, I can't say that I have.
+
+[01:08:08] Wayne Green:  
+Okay.
+
+[01:08:10] Art Bell:  
+Are you telling me it doesn't?
 
 [01:08:12] Wayne Green:  
 No. But I'm saying that we have to accept other people's research on things, on some things, we can't personally see and feel everything ourselves.
@@ -1806,10 +1824,10 @@ The point of my question is, reincarnation is in severe contrast to what I get f
 Well, that's because it's not in there.
 
 [01:26:28] Art Bell:  
-But actually, it used to be. Wayne really is right about that? It used to be in there, and it was by man voted out. Did you know that? No,
+But actually, it used to be. Wayne really is right about that. It used to be in there, and it was by man voted out. Did you know that?
 
 [01:26:39] Caller 1:  
-I was not aware of that.
+No, I was not aware of that.
 
 [01:26:41] Wayne Green:  
 Good for you, Art.
@@ -2940,10 +2958,16 @@ Right?
 And that sucker'd go dead.
 
 [02:17:24] Wayne Green:  
-It could, yeah. Oh, by the way, Art, I want to send you. Have you ever heard Scott Joplin's Solace? I want to send you a copy of that.
+It could, yeah.
+
+[02:17:27] Art Bell:  
+All right.
+
+[02:17:28] Wayne Green:  
+Oh, by the way, Art, I want to send you. Have you ever heard Scott Joplin's Solace? I want to send you a copy of that.
 
 [02:17:35] Art Bell:  
-Well, go right ahead.
+Well, go right ahead. I'll listen.
 
 [02:17:36] Wayne Green:  
 Because I think you're going to fall in love when you hear it. Now, from my in my experience, Scott Joplin was the greatest American musical genius ever. And I've listened to everything. I don't think I've missed anybody. And wait till you hear Solace as played by Scott.

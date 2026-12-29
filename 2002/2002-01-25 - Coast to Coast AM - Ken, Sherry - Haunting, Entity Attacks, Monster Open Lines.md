@@ -246,10 +246,10 @@ Right.
 No, and it wasn't until after we were out of there that we were able to really start putting the pieces together.
 
 [00:25:17] Art Bell:  
-Well, after this business with the radio, what then? How bad did it get? I mean, last night you mentioned that Sherry was physically attacked by something. She
+Well, after this business with the radio, what then? How bad did it get? I mean, last night you mentioned that Sherry was physically attacked by something.
 
 [00:25:26] Ken:  
-Was, and actually, the first time was just prior to Greg's attack. It was just before he came. It was like a week earlier, and so I kind of screwed up on my timeline there. But that she was attacked, and we just thought that well, we won't say nothing to him.
+Yes, she-she was, and actually, the first time was just prior to Greg's attack. It was just before he came. It was like a week earlier, and so I kind of screwed up on my timeline there. But that she was attacked, and we just thought that well, we won't say nothing to him.
 
 [00:25:43] Art Bell:  
 She was attacked how?
@@ -1477,7 +1477,7 @@ I think it's going to happen. I don't know about humans. I think these, these, t
 Yes, sir.
 
 [01:22:12] Caller 2 (Chuck):  
-Are the probably the way it will be done, and this stuff hasn't even come out yet. But as far as finding that guy, the Japanese guy that went to Russia and all that, the way they were going about it is not going to work. But they'll come up with a method. They'll be.
+Are the probably the way it will be done, and this stuff hasn't even come out yet. But as far as finding that guy, the Japanese guy that went to Russia and all that, the way they were going about it is not going to work. But they'll come up with a method. They'll be, they'll be-
 
 [01:22:27] Art Bell:  
 I know the advisability of bringing into the modern world an ancient animal that really doesn't belong here.
@@ -1839,10 +1839,10 @@ This is Cat from near
 San Francisco. Yes, sir.
 
 [01:38:39] Caller 6 (Cat):  
-Back in the late '60s, got out of the military, went to work for one of the big companies in the San Francisco area, and I had a bunch of women working for me. Nineteen of
+Back in the late '60s, got out of the military, went to work for one of the big companies in the San Francisco area, and I had a bunch of women working for me. Nineteen of them.
 
 [01:38:53] Art Bell:  
-Them. 19 women.
+19 women.
 
 [01:38:54] Caller 6 (Cat):  
 Yeah, they were a pretty good crew, like a little family. They were good. They really did really efficient work. Everything was going fine. Added this one new gal, and all of a sudden things started going to hell. Sick leaves went up, and people started making a lot of mistakes. I started getting a little concerned. Started really paying attention to my flock.
@@ -3047,7 +3047,19 @@ Oh,
 Sheesh! She fell down the stairs, crawled over to the chair, got in the chair, and died.
 
 [02:39:18] Art Bell:  
-And died there. Uh huh. Aye aye aye aye aye. Yeah. So, so you don't live there anymore, right?
+And died there.
+
+[02:39:19] Caller 15:  
+Uh-huh.
+
+[02:39:20] Art Bell:  
+Aye aye aye aye aye.
+
+[02:39:21] Caller 15:  
+Yeah. So, uh-
+
+[02:39:23] Art Bell:  
+So, you don't live there anymore, right?
 
 [02:39:25] Caller 15:  
 Actually, I moved out about three four months ago. Just recently got married, moved

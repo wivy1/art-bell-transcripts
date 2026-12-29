@@ -1010,7 +1010,13 @@ Uh huh. Okay, we'll reconnect with that at the bottom of the hour. Okay. In the 
 Uh-huh.
 
 [01:24:20] Art Bell:  
-Have you interfaced with anybody who has actually done work on brain cell death and on the death of the brain? I mean, there's some pretty on this program. We've discussed some pretty outrageous stuff, and one of the outrageous things we've discussed is long ago they used to lop people's heads off. Uh huh. They would just you know the guillotine, and there is some substantial reason to believe. I think that people actually, there were some very gory, macabre experiments done by some people who were given the guillotine, in which they would blink as their head was in the basket and that sort of thing. I mean, that would indicate that even with a complete cessation of blood flow, some seconds, at least some seconds, of consciousness would remain.
+Have you interfaced with anybody who has actually done work on brain cell death and on the death of the brain? I mean, there's some pretty on this program. We've discussed some pretty outrageous stuff, and one of the outrageous things we've discussed is long ago they used to lop people's heads off.
+
+[01:24:42] Jeffrey Long:  
+Uh-huh.
+
+[01:24:43] Art Bell:  
+They would just you know the guillotine, and there is some substantial reason to believe. I think that people actually, there were some very gory, macabre experiments done by some people who were given the guillotine, in which they would blink as their head was in the basket and that sort of thing. I mean, that would indicate that even with a complete cessation of blood flow, some seconds, at least some seconds, of consciousness would remain.
 
 [01:25:17] Jeffrey Long:  
 Yes, absolutely. Yeah, that certainly. Yes, it sounds like that's what's going on.
@@ -2141,7 +2147,13 @@ And so I went in and I saw the doctor. He said, "Oh boy, it's a big lump. We're 
 Uh-huh.
 
 [02:31:39] Art Bell:  
-And I had to wait several days to find out. Mhm. And he brought me in his office, and sat me down when he got the report, stared at me stone cold, and said, "Well, you got about six months."
+And I had to wait several days to find out.
+
+[02:31:42] Jeffrey Long:  
+Mhm.
+
+[02:31:43] Art Bell:  
+And he brought me in his office, and sat me down when he got the report, stared at me stone cold, and said, "Well, you got about six months."
 
 [02:31:52] Jeffrey Long:  
 No, you're kidding, no.

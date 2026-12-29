@@ -643,13 +643,19 @@ I don't know to be all right. Bare land, yeah.
 Barely and barely, they barely have enough area. Barely have enough. So it's going to be interesting to see what happens. Now they may not test one. They you know they may just want they may test it on us. In other words, if they're going to prevent our preemptive attack and use one of their weapons. They might want to test it on us, see if it works against, let's say, a missile cruiser.
 
 [00:57:56] Art Bell:  
-But that would be an
+But that would be-
 
 [00:57:58] Ed Dames:  
-Act of war.
+An act of war.
 
 [00:57:59] Art Bell:  
-It would be an absolute act of war. Period.
+It would be an absolute act of war.
+
+[00:58:02] Ed Dames:  
+Mm-hmm.
+
+[00:58:03] Art Bell:  
+Period.
 
 [00:58:03] Ed Dames:  
 We're going to go to war on the Korean Peninsula. We are. That's as much a fait accompli as the Israelis neutralizing the Iranian nascent nuclear program.
@@ -745,13 +751,13 @@ And you believe that the first of this series might begin as soon as?
 I know that this is true. When wars really begin to flare up on several continents, these wars, remember the comment that I made in the past is that all the warring parties all of a sudden look up, literally look into the sky, and then disperse because their priorities change. So, that, in other words, this would preclude the idea of a nuclear slugfest, a world nuclear war. That doesn't happen. It might happen. It might be one of those things that would happen, but this kill shot precludes that from happening.
 
 [01:04:06] Art Bell:  
-Wow. So the kill shot precludes it from happening because-
+Wow. So the kill shot precludes it from happening.
 
 [01:04:13] Ed Dames:  
-Of our distance. The geophysical impacts.
+Because priorities change. The geophys- the impact geophysically.
 
-[01:04:15] Art Bell:  
-Geophysical. Yeah, obviously, if the sun spit at us and people died, then wars would seem immediately rather insignificant compared to the entire planet being in peril. There's no question about that. But we've got to talk a lot more about it because people have said, you know, the kill shot. Ah, see, it never happened. Well, look, a lot of things that this man has said have happened. Some haven't, not 100%, but an awful lot of them really have happened. I'm a witness to that. So you got to listen and you know be careful. This is all worrisome stuff. And if this kind of thing, if you can't digest it, you're going to want to turn the radio off and not torture yourself. From the high desert in the middle of the night. Major Ed Dames is my guest, and this is Coast to Coast AM.
+[01:04:16] Art Bell:  
+Yeah, obviously, if the sun spit at us and people died, then wars would seem immediately rather insignificant compared to the entire planet being in peril. There's no question about that. But we've got to talk a lot more about it because people have said, you know, the kill shot. Ah, see, it never happened. Well, look, a lot of things that this man has said have happened. Some haven't, not 100%, but an awful lot of them really have happened. I'm a witness to that. So you got to listen and you know be careful. This is all worrisome stuff. And if this kind of thing, if you can't digest it, you're going to want to turn the radio off and not torture yourself. From the high desert in the middle of the night. Major Ed Dames is my guest, and this is Coast to Coast AM.
 
 [01:06:43] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1132,10 +1138,10 @@ Not that close. No. Not that far away.
 All right.
 
 [01:37:45] Ed Dames:  
-Okay. So it's in homogeneous terrain, which means that our traditional orthodox means of locating or describing something would really be almost impossible to use to attack this particular target. It's in a very homogeneous area. Let's say desert. Okay. Okay.
+Okay. So it's in homogeneous terrain, which means that our traditional orthodox means of locating or describing something would really be almost impossible to use to attack this particular target. It's in a very homogeneous area. Let's say desert. Okay, for lack of-
 
-[01:38:04] Art Bell:  
-Let's say desert. So you're saying you're going to lead again? Probably what? The press?
+[01:38:03] Art Bell:  
+So, okay, let's say desert. So you're saying you're going to lead again? Probably what? The press?
 
 [01:38:10] Ed Dames:  
 No, no, no, no. Not this time.
@@ -1720,7 +1726,19 @@ Yeah, you can get it on the web in several different places too. Now the remote 
 Yeah, it's been going for a long time. Wildcard line, you're on the air with Major Ed Dames. Good morning.
 
 [02:19:21] Caller 2:  
-Good morning, Art. Great show, and I'll be looking forward to the ABC presentation. A couple of questions for Ed, specifically earthquake forecasts and the possibility of what people should do with the stock market in California. Here, the 1857 event on the San Andreas was preceded by an earthquake at Parkfield. We know that from geological evidence. Do you have any remote viewing of any possibility of a large quake in California or anywhere else in the country? And also, what would you do with stocks? Thank you.
+Good morning, Art. Great show, and I'll be looking forward to the ABC presentation. A couple of questions for Ed, specifically earthquake forecasts and the possibility of what people should do with the stock market in California. Here, the 1857 event on the San Andreas was preceded by an earthquake at Parkfield. We know that from geological evidence. Do you have any remote viewing of any possibility of a large quake in California or anywhere else in the country?
+
+[02:19:49] Ed Dames:  
+No, only Japan.
+
+[02:19:49] Caller 2:  
+And also, what would you do with stocks? Thank you.
+
+[02:19:52] Art Bell:  
+All right.
+
+[02:19:52] Ed Dames:  
+Yeah.
 
 [02:19:52] Art Bell:  
 All right. Earthquakes, and he also asked about stocks. Everybody always wants to know about the market.
@@ -1912,10 +1930,10 @@ It was a female, and she was saying similar things that you know someone's tryin
 Yeah, I've got okay. I've got the idea, sir. Now he, in other words, he had a thought laid into his brain, much the way those children did. Do you think, Ed, that this is a frequent occurrence, or more frequent than we imagine that people, you know, on the Earth right now, are getting these messages and probably not talking about it? I mean, you know, if you go out in public and say, "Look, I just, you know, I heard from aliens in my head or God in my head," you're not going to get a lot of action.
 
 [02:30:09] Ed Dames:  
-Yeah, I don't know of-
+Yeah, I don't know-
 
 [02:30:10] Art Bell:  
-The kind you'll like.
+Of the kind you'll like.
 
 [02:30:11] Ed Dames:  
 Yeah, all I know is that the popular, the ones that have made it, that one Raymond Fowler's interview Betty Andreasson-

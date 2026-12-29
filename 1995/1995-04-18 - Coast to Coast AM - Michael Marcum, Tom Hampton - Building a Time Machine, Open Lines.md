@@ -1251,13 +1251,19 @@ Sure you do, too.
 Yeah.
 
 [00:49:13] Art Bell:  
-These are always things, though, that you think about later. Let's keep perusing the phone lines here and see what people have to say about- It's really interesting. East of the Rockies, you're on the air with Michael Marcum. Hi. Hi.
+These are always things, though, that you think about later. Let's keep perusing the phone lines here and see what people have to say about- It's really interesting. East of the Rockies, you're on the air with Michael Marcum. Hi.
 
 [00:49:24] Caller 2 (Tom Hampton):  
-This is Stanberry, Missouri.
+Hi. This is Stanberry, Missouri.
 
 [00:49:27] Art Bell:  
-Are you arresting officer? Oh, you are the-
+Are you-
+
+[00:49:28] Caller 2 (Tom Hampton):  
+Arresting officer.
+
+[00:49:29] Art Bell:  
+Oh, you are the-
 
 [00:49:30] Caller 2 (Tom Hampton):  
 I'm Tom Hampton. Hi, Mike. How you doing, boy?

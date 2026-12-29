@@ -557,7 +557,13 @@ But it sounds like the same creature to me.
 Would you say not linguistic, surely, but is that indicative of excitement, pain, mating?
 
 [00:49:54] Scott Nelson:  
-Oh, what? Of course. Well, you never know. You never know. It could even be indicative of some ritual.
+Oh-
+
+[00:49:55] Art Bell:  
+What?
+
+[00:49:55] Scott Nelson:  
+That, of course. Well, you never know. You never know. It could even be indicative of some ritual.
 
 [00:50:02] Art Bell:  
 A ritual.

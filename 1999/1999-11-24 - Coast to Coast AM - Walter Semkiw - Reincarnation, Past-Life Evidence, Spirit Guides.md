@@ -1689,19 +1689,40 @@ Hi. How are you? My name is Robert. I'm an amateur radio operator. I'm not going
 I would have to do that because I would need your address.
 
 [02:20:57] Caller 8 (Robert):  
-Okay, I have a liberal arts degree and a theater degree from a community college, and I'm working on a psychology degree. And I wanted to ask him about the biological process involved in reincarnation. Now I've experienced things where I've actually had a woman come up to me and tell me that she has been searching for me her whole life that I was her. That she came to America just to find me.
+Okay, I have a liberal arts degree and a theater degree from a community college, and I'm working on a psychology degree. And I wanted to ask him about the biological process involved in reincarnation. Now I've experienced things where I've actually had a woman come up to me and tell me that she has been searching for me her whole life that I was her. That she came to America
+
+[02:21:25] Art Bell:  
+Holy moly.
+
+[02:21:25] Caller 8 (Robert):  
+Just to find me.
 
 [02:21:26] Art Bell:  
 Oh, my.
 
-[02:21:27] Caller 8 (Robert):  
-Yeah,
+[02:21:28] Caller 8 (Robert):  
+Yeah, yeah. This was on the pier in Redondo Beach.
 
-[02:21:29] Caller 8 (Robert):  
-Yeah. This was on the pier in Redondo Beach. I was at a restaurant about 12 years ago. And
+[02:21:30] Art Bell:  
+And how did- how-
+
+[02:21:30] Caller 8 (Robert):  
+I was at a restaurant
+
+[02:21:31] Art Bell:  
+Yeah.
+
+[02:21:31] Caller 8 (Robert):  
+And it was about 12 years ago, and-
 
 [02:21:33] Art Bell:  
-I, sir, how did you handle that?
+How did you-
+
+[02:21:33] Caller 8 (Robert):  
+And I, uh-
+
+[02:21:34] Art Bell:  
+Sir, how did you handle that?
 
 [02:21:36] Caller 8 (Robert):  
 I didn't quite know what to think about it. I just said, "Excuse me, miss. I have to go."
@@ -2127,7 +2148,7 @@ Yeah.
 I'm not even sure he's still alive.
 
 [02:41:12] Caller 14:  
-God.
+Gosh.
 
 [02:41:13] Art Bell:  
 Are you?

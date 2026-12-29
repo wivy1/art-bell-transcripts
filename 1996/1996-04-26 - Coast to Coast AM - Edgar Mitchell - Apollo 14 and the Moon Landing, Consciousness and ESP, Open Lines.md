@@ -1480,7 +1480,13 @@ Oh, I see. Okay.
 Down to within feet or so. We knew where we were within 10, 15 yards, but not within 10 or 15 feet. Sometimes, like the geologist wanted us to.
 
 [01:40:13] Art Bell:  
-A lot of people thought the early Apollo missions might, you know, when the LM came down, might go sinking into the moon dust, and there was going to be a great deal of moon dust there. Yeah. A lot of people thought that.
+A lot of people thought the early Apollo missions might, you know, when the LM came down, might go sinking into the moon dust, and there was going to be a great deal of moon dust there.
+
+[01:40:21] Edgar Mitchell:  
+Yep.
+
+[01:40:21] Art Bell:  
+A lot of people thought that.
 
 [01:40:23] Edgar Mitchell:  
 Well, there was a great deal of moon dust. It just turned out it was, it compacted very nicely, and the big pads we had on the bottom of the struts cushioned it very nicely, and we didn't sink in.

@@ -2160,13 +2160,10 @@ Anacortes, Washington. Right. I got a weird question for you, and you sort of hi
 Well,
 
 [01:53:42] Art Bell:  
-I guess we could put it another way. How bad will the environmental degradation get? How bad will the climate change?
+I guess we could put it another way. How bad will the environmental degradation get? How bad will the climate change, uh, get?
 
 [01:53:52] Caller 8 (Donald):  
-Yeah,
-
-[01:53:53] Caller 8 (Donald):  
-That's not hard to answer.
+That's- Yeah, that's what I'm trying to ask, sir.
 
 [01:53:54] Art Bell:  
 All right, Beverly. Any.
@@ -2742,10 +2739,10 @@ Well, it passes the hours, doesn't it?
 Oh, it surely does. Yeah, it's a great spot in my insomnia.
 
 [02:21:57] Art Bell:  
-All right, my friend. Thank you very much. A high spot in your insomnia, huh? Sure, I'd love to have on. I had no idea about that additional background, but I've saved a bunch of Jimmy Buffett videos that I got years and years ago. I taped from MTV. Really good stuff. Wildcard line, you're on the air.
+All right, my friend. Thank you very much. A high spot in your insomnia, huh? Sure, I'd love to have on. I had no idea about that additional background, but I've saved a bunch of Jimmy Buffett videos that I got years and years ago. I taped from MTV. Really good stuff. Wildcard line, you're on the air. Hi.
 
 [02:22:21] Caller 16:  
-Hi. Hi, Art.
+Hi, Art.
 
 [02:22:22] Art Bell:  
 Hello.

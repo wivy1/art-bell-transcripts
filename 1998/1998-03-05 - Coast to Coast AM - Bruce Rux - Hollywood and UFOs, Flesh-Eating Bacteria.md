@@ -316,10 +316,10 @@ You're kidding!
 No, I'm not.
 
 [00:19:34] Art Bell:  
-Boy, you are full of information. So The Day the Earth Stood Still, they had to
+Boy, you are full of information. So The Day the Earth Stood Still...
 
 [00:19:39] Bruce Rux:  
-Use National Guard stuff for that.
+They had to use National Guard stuff for that.
 
 [00:19:41] Art Bell:  
 And the Army would not participate because the alien was friendly.
@@ -477,10 +477,10 @@ He would know probably a little bit more about that than I would. I trust his re
 Men in Black.
 
 [00:31:14] Bruce Rux:  
-What you have in Men in Black is probably what's been going on with the National Security Agency from the beginning. Technically, if you look at it, what have you got? You've got your basic nameless government stooges who monitor aliens, quote unquote. Well, if you substitute the word aliens for people who have had alien contact, then you would probably have the National Security Agency. They were, I'm pretty sure they were probably formed in the beginning for a number of reasons. But one of those would be to monitor anyone who was suspected of having any kind of contact with UFOs.
+What you have in Men in Black is probably what's been going on with the National Security Agency from the beginning. Technically, if you look at it, what have you got? You've got your basic nameless government stooges who monitor aliens, quote unquote. Well, if you substitute the word aliens for people who have had alien contact, then you would probably have the National Security Agency. They were, I'm pretty sure they were probably formed in the beginning for a number of reasons. But one of those would be to monitor anyone who was suspected of having any kind of contact with UFOs, particularly abductees.
 
 [00:31:46] Art Bell:  
-So do you believe there are real Men in Black?
+So you do, do you believe there are real Men in Black?
 
 [00:31:50] Bruce Rux:  
 Oh sure. You mean will actual Men in Black show up and start harassing you or something like that?
@@ -1141,13 +1141,19 @@ What?
 You might be a disinformation government agent trying to
 
 [01:12:05] Caller 2:  
-Wait, wait. It gets worse.
+Well, wait, wait. It gets worse.
 
 [01:12:06] Art Bell:  
-Trying to fight us now.
+Trying to spike...
+
+[01:12:07] Caller 2:  
+You think I'm one now.
+
+[01:12:09] Art Bell:  
+It gets worse.
 
 [01:12:09] Caller 2:  
-It gets worse. Wait till you hear the rest of this.
+Wait till you hear the rest of this.
 
 [01:12:11] Art Bell:  
 All right, please.
@@ -1441,7 +1447,13 @@ All right, look, look, look, hold it, hold it, hold it, hold it. Both of you, ho
 That's a great idea.
 
 [01:26:06] Art Bell:  
-You like it? Okay, good. I'm glad. Here's our caller. Caller, you're back on the air again. Thank you for holding.
+You like it?
+
+[01:26:07] Bruce Rux:  
+Love it.
+
+[01:26:07] Art Bell:  
+Okay, good. I'm glad. Here's our caller. Caller, you're back on the air again. Thank you for holding.
 
 [01:26:14] Caller 5:  
 Yeah. The point that I was just trying to make is I was going to say under kind of extreme stress you could get somebody to do anything. And the point that I was trying to make was like during the Second World War, when the Nazis were going and they were trying to learn human behavior, they realized that sleep deprivation and stuff like that you could get someone to virtually go crazy.
@@ -1537,10 +1549,10 @@ Another words, are there actually aliens in Hollywood?
 Well, that goes a bit farther than my research would be able to cover. My belief is that the only "quote unquote" aliens we're actually dealing with are people just like ourselves. They just live on another planet. So I really couldn't say.
 
 [01:29:40] Art Bell:  
-Well, if that was the case, they could walk among
+Well, if that was the case and they were here...
 
-[01:29:42] Bruce Rux:  
-Us and be undetected.
+[01:29:41] Bruce Rux:  
+They could walk among us and be undetected, right.
 
 [01:29:43] Art Bell:  
 Precisely.
@@ -2176,7 +2188,13 @@ You don't. You wouldn't have any way of knowing. That's for any more than anyone
 Yeah, that's right. East of the Rockies, you're on the air with Bruce Rux. Hello.
 
 [01:57:06] Caller 15 (Mike):  
-Hello, gentlemen. How are you doing tonight? Okay. I have three questions I'd like to ask him.
+Hello, gentlemen. How are you doing tonight?
+
+[01:57:08] Art Bell:  
+Okay.
+
+[01:57:09] Caller 15 (Mike):  
+I have three questions I'd like to ask him.
 
 [01:57:12] Art Bell:  
 Three. Where are you?
@@ -2293,7 +2311,7 @@ I've drawn a lot of ideas just from things I've heard on your show, and you know
 Are you saying in effect that maybe my own stuff is coming back at me?
 
 [02:00:53] Caller 17:  
-Exactly. I'm in Hollywood here. I'm listening to your show. I know you've been on Dark Skies, which is about what we're talking about. People accuse you of being in on the conspiracy, but you know you're not. I'm sitting here pondering writing a script about aliens, greys, maybe. But am I going to have Men in Black coming to my door? Am I just going to have people accusing me that I?
+Exactly. I'm in Hollywood here. I'm listening to your show. I know you've been on Dark Skies, which is about what we're talking about. People accuse you of being in on the conspiracy, but you know you're not. I'm sitting here pondering writing a script about aliens, greys, maybe. But am I going to have Men in Black coming to my door? Am I just going to have people accusing me that I am?
 
 [02:01:15] Art Bell:  
 Well, now that you've decided to write it means they've probably already been there.

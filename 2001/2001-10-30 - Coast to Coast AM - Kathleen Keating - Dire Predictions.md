@@ -2609,7 +2609,13 @@ And I guess you didn't see the end of that movie.
 No, unfortunately, I'm going to have to rent it.
 
 [02:11:51] Art Bell:  
-Oh well, then I guess I won't give it away to you because it's awfully, awfully good. But it dealt with the possibility. Suffice it to say that for one reason or another, we start actually running out of new souls to incarnate in born babies.
+Oh well, then I guess I won't give it away to you because
+
+[02:11:53] Kathleen Keating:  
+Okay.
+
+[02:11:54] Art Bell:  
+it's awfully, awfully good. But it dealt with the possibility. Suffice it to say that for one reason or another, we start actually running out of new souls to incarnate in born babies.
 
 [02:12:09] Kathleen Keating:  
 That must mean we're running out of time.

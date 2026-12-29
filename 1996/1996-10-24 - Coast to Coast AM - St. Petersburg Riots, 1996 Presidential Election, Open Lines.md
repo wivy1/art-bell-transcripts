@@ -756,8 +756,8 @@ A lot of what Ed Dames says is scary, Steve.
 [00:42:34] Caller 10 (Steve):  
 Yeah, it is. Now, I'm not going to venture a guess about what my favorite guest will talk about tomorrow night. Whatever he talks about seems to relate so well to science. So I'm just going to tell you that I can hardly wait.
 
-[00:42:48] Art Bell:  
-He's on to something big, Steve. That's all I can tell you, and he won't tell me what it is. So
+[00:42:47] Art Bell:  
+Hardly wait. He's on to something big, Steve. That's all I can tell you, and he won't tell me what it is. So
 
 [00:42:53] Caller 10 (Steve):  
 I'll sure be listening.
@@ -2943,10 +2943,10 @@ You don't know? He didn't tell you?
 No, he just gave the riddle.
 
 [02:25:13] Caller 42 (Chris):  
-I
+Oh.
 
 [02:25:13] Art Bell:  
-Made my guess and wasn't right, and so that's it.
+I made my guess and wasn't right, and so that's it.
 
 [02:25:16] Caller 42 (Chris):  
 And then about the frogs?
@@ -3081,7 +3081,7 @@ Oh, definitely. I definitely agree with you there, but it's just terrible. I mea
 Serious.
 
 [02:28:29] Caller 44 (Nate):  
-It's pretty a serious.
+It's pretty a serious thing.
 
 [02:28:30] Art Bell:  
 Well, running over somebody and killing them is serious too. And if that's what the cop thought was happening, then I understand why he did what he did. But to the person watching from the sidewalk, it probably looked like an assassination.

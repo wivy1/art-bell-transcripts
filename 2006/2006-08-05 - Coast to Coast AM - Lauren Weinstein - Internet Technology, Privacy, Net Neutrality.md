@@ -816,10 +816,10 @@ Hey, it damn near got me, buddy. Listen, we're at the top of the hour, and I wan
 I am ready and willing here.
 
 [02:01:10] Art Bell:  
-All right, well, here they come. Wildcard line, you're on the air with Lauren Weinstein and Art Bell.
+All right, well, here they come. Wildcard line, you're on the air with Lauren Weinstein and Art Bell. Hi.
 
 [02:01:16] Caller 6 (Andy):  
-Hi. Hi, Art, Lauren, and listeners. I'm Andy in Columbia, South Carolina.
+Hi, Art, Lauren, and listeners. I'm Andy in Columbia, South Carolina.
 
 [02:01:20] Lauren Weinstein:  
 Hi, Andy.
@@ -1293,7 +1293,7 @@ And that actually, I plead guilty for kind of getting that one out there because
 Well, all right, let's talk about the insidious. All right, the insidious stuff. Why is that simply not illegal, like hacking?
 
 [02:37:28] Lauren Weinstein:  
-I have a lot of powerful forces in play. There has been there have been moves now. Much of that is now becoming illegal. But there are definitional problems, and part of what's made this difficult is that we could easily agree that a program that goes into your computer and steals your banking account information that's illegal, right? That should be illegal.
+I - you have a lot of powerful forces in play. There has been there have been moves now. Much of that is now becoming illegal. But there are definitional problems, and part of what's made this difficult is that we could easily agree that a program that goes into your computer and steals your banking account information that's illegal, right? That should be illegal.
 
 [02:37:53] Art Bell:  
 Yeah.

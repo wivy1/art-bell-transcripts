@@ -128,7 +128,13 @@ Exactly. I found there were both physical sensations and shortly thereafter psyc
 You'll re-experience that over the next few days, wondering if you've just had another quake.
 
 [00:08:15] Peter Davenport:  
-Yeah, I've sensed that already, Jim. Uh huh. At 11:34 this morning, just about 40 minutes after the original event, I was sitting on my couch watching the news, and I had the sensation of another shock. But apparently, the seismology lab here at the University of Washington, not 15 or 20 minutes' walk from where I'm sitting, recorded that there were no aftershocks. So I would chalk that up to a psychological reaction.
+Yeah, I've sensed that already, Jim.
+
+[00:08:18] Jim Berkland:  
+Uh-huh.
+
+[00:08:18] Peter Davenport:  
+At 11:34 this morning, just about 40 minutes after the original event, I was sitting on my couch watching the news, and I had the sensation of another shock. But apparently, the seismology lab here at the University of Washington, not 15 or 20 minutes' walk from where I'm sitting, recorded that there were no aftershocks. So I would chalk that up to a psychological reaction.
 
 [00:08:41] Jim Berkland:  
 Oh yeah, that's very natural.
@@ -455,7 +461,13 @@ Okay, so there's one out there, and all of a sudden it just goes off like the fl
 Right.
 
 [00:29:10] Mark Schwab:  
-That's why it's dark now. Uh huh. I still can't figure out why every once in a while I'm hearing footsteps. And then there's a sliding door next to the bed, and leading out to the pool. And I hear this next to the sliding door, and the porch isn't closed. I knew it couldn't have been anybody in there.
+That's why it's dark now.
+
+[00:29:12] Art Bell:  
+Mm-hmm.
+
+[00:29:12] Mark Schwab:  
+I still can't figure out why every once in a while I'm hearing footsteps. And then there's a sliding door next to the bed, and leading out to the pool. And I hear this next to the sliding door, and the porch isn't closed. I knew it couldn't have been anybody in there.
 
 [00:29:29] Art Bell:  
 Uh huh.
@@ -2355,7 +2367,13 @@ Well, I thought it was poltergeist activity because I had two young ladies in th
 Mm-hmm.
 
 [02:34:00] Caller 18:  
-Well, when the couch started rocking back and forth, mm-hmm. I came slightly awake, and I said, "No, it's my imagination. I'm asleep." Nice write-off, right?
+Well, when the couch started rocking back and forth,
+
+[02:34:04] Art Bell:  
+Mm-hmm.
+
+[02:34:05] Caller 18:  
+I came slightly awake, and I said, "No, it's my imagination. I'm asleep." Nice write-off, right?
 
 [02:34:12] Art Bell:  
 Yeah, sure.

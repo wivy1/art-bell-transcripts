@@ -924,7 +924,7 @@ No, I hadn't. I plead ignorance.
 Telstar 401 is dead meat. It's just gone, and that occurred about a month ago, I think overnight.
 
 [01:12:01] Jim Forbes:  
-Oh, I'm sorry. This is the AT&T, is it?
+Oh, I'm sorry. This is the AT&T, is it not?
 
 [01:12:03] Art Bell:  
 Yeah.
@@ -3767,7 +3767,13 @@ What?
 For the cold.
 
 [03:20:57] Art Bell:  
-You- Look. You've got your radio on. That's one serious violation right there.
+You- Look. You've got your radio on. That's one serious
+
+[03:21:00] Caller 47:  
+I'm sorry.
+
+[03:21:00] Art Bell:  
+violation right there.
 
 [03:21:01] Caller 47:  
 I did turn that off. I'm sorry. I've got the TV on.

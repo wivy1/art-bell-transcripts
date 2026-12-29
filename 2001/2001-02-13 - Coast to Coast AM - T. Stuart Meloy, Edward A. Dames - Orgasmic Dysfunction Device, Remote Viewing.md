@@ -158,10 +158,10 @@ Well, we can successfully stimulate the arms and legs. There's some people with 
 Wow.
 
 [00:11:46] T. Stuart Meloy:  
-And it's not just a matter of masking the pain in that setting. The studies from that application indicate better blood flow to the heart muscle itself.
+And it's not just a matter of masking the pain in that setting. The studies from that application indicate better blood flow to the heart muscle itself. But there's-
 
 [00:12:01] Art Bell:  
-Remarkable.
+Wow. That's remarkable. That's really remarkable.
 
 [00:12:03] T. Stuart Meloy:  
 Yeah, it's pretty neat. There's some application for headaches that involve the back of the head, occipital headaches.

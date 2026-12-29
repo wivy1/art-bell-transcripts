@@ -475,13 +475,19 @@ This lady appears in a beautiful gown, and a gentleman came up to her. These wer
 Yeah, I was going to ask. Completely visible.
 
 [00:37:48] Caller 9 (Chris):  
-Almost solid. Almost solid.
+Almost solid.
 
 [00:37:50] Art Bell:  
-All right.
+Almost solid. All right.
 
 [00:37:51] Caller 9 (Chris):  
-Yeah, I mean they were very close to it. Uh huh. Anyway, he was wearing a blue uniform, so obviously I think we have an idea of what side he was on.
+Yeah, I mean they were very close to it.
+
+[00:37:54] Art Bell:  
+Uh-huh.
+
+[00:37:55] Caller 9 (Chris):  
+Anyway, he was wearing a blue uniform, so obviously I think we have an idea of what side he was on.
 
 [00:38:02] Art Bell:  
 Yes.

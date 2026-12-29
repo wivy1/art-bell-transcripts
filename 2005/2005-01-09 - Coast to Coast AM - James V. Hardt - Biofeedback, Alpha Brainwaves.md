@@ -167,10 +167,10 @@ Okay. What I mean is though, you do need power to generate white noise. You say 
 Yeah, the energy comes from heat. It's one of the parts of heat. Just like if you have a liquid solution with small particles in it, they will move around at random too. The electrons will do the same thing in a circuit. So you'll turn heat into electricity if you rectify them.
 
 [00:17:59] Art Bell:  
-All right. Well, if you get an opportunity, email me a copy of whatever it is you're doing, and I'll. If I can help you out, I'd be glad to. I don't understand the concept exactly of what you're doing, but interesting. First-time caller line, you're on the air.
+All right. Well, if you get an opportunity, email me a copy of whatever it is you're doing, and I'll. If I can help you out, I'd be glad to. I don't understand the concept exactly of what you're doing, but interesting. First-time caller line, you're on the air. Hello.
 
 [00:18:13] Caller 4:  
-Hello. Hello.
+Hello.
 
 [00:18:14] Art Bell:  
 Hello. Turn your radio off, please.
@@ -2993,10 +2993,10 @@ No, that's quite right.
 Single parents with small children need not apply.
 
 [02:40:38] Art Bell:  
-Let's go offshore. International line, you're on the air.
+Let's go offshore. International line, you're on the air. Hello.
 
 [02:40:42] Caller 23:  
-Hello. Good morning or late evening, whatever it is, gentlemen.
+Good morning or late evening, whatever it is, gentlemen.
 
 [02:40:44] Art Bell:  
 Whatever it is. Yes. Where are you, by the way?

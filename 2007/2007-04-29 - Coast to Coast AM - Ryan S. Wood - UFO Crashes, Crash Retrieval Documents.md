@@ -805,7 +805,13 @@ Yeah,
 There's parts, there's evidence left, and he showed countless pieces of stealth fighter crash materials that he got when it was still classified. And it was very reassuring to know that they can't pick it up. I mean, they really could if they tried. You know, scrape the earth a meter thick. You know, and cart it all off. Spend a week or two there with lots and lots of people, but they don't do that because it draws too much attention. And so now it's just a question of finding these crashes and pulling up parts, and all it takes is one, as you say. But I like four or five.
 
 [01:50:23] Art Bell:  
-Yeah. Again, going back to people who might come forward. If you were in your late fifties, mid sixties, you're about to retire, you had signed a secrecy agreement, you at this point are beginning to get perhaps your retirement benefits, you've got a family, Ryan. You know what is likelihood that you're going to come forward? Risk everything you've got, risk your family, risk going to jail, and risk your livelihood between now and when you pass-it's not high, Ryan.
+Yeah. Again, going back to people who might come forward. If you were in your late fifties, mid sixties, you're about to retire, you had signed a secrecy agreement, you at this point are beginning to get perhaps your retirement benefits, you've got a family, Ryan.
+
+[01:50:43] Ryan S. Wood:  
+Mm-hmm.
+
+[01:50:44] Art Bell:  
+You know, what is your - what is likelihood that you're going to come forward? Risk everything you've got, risk your family, risk going to jail, and risk your livelihood between now and when you pass-it's not high, Ryan.
 
 [01:51:04] Ryan S. Wood:  
 No, it's not high.

@@ -50,16 +50,13 @@ And yes, I am the mother.
 Hi, Julie.
 
 [00:05:52] Ramona Bell:  
-And my sister who abandoned us all and went into the bathroom. And we're all sitting right now. We just went in having dinner, and we all raised a ruckus down in the restaurant. So they threw us out. They threw us out of the lounge, and now here we are up in our room saying, "Hello, baby. How are you?"
+And my sister who abandoned us all and went into the bathroom. And we're all sitting right now. We just went in having dinner, and we all raised a ruckus down in the restaurant. So they threw us out. They threw us out of the lounge, and now here we are up in my room saying, "Hello, baby. How are you?"
 
 [00:06:14] Art Bell:  
 I am just fine.
 
 [00:06:16] Ramona Bell:  
-Well, I'm glad.
-
-[00:06:18] Ramona Bell:  
-You know, you know, I'll be home at 12:30 tomorrow afternoon.
+Oh, I'm glad. You know, you know, I'll be home at 12:30 tomorrow afternoon.
 
 [00:06:20] Art Bell:  
 All right.
@@ -857,7 +854,7 @@ Yeah. Well, I mean, if they weren't judging me. They were just, they were there.
 Okay. Now here's again where I stopped you. They were going to inform you, or did inform you about events. Would it be Dannion at that moment that it was already predestined that you were going back? Whatever was going to happen, you weren't going forward, Dannion. You were going back, so you were shown all of this for a really specific reason. Yeah. Is that what you conclude?
 
 [01:46:22] Dannion Brinkley:  
-Yes. But remember, there I wasn't smart enough to realize that it was, Art. If I had caught on to the fact that they were sending me back at any time, I would have had a tough time. I would have been trying to figure out a way to keep from it happening. This is the part about being over there.
+Yes. But remember, there I wasn't smart enough to realize that it was, Art. If I had caught on to the fact that they were sending me back at any time, they would have had a tough time. I would have been trying to figure out a way to keep from it happening. This is the part about being over there.
 
 [01:46:40] Art Bell:  
 No, you didn't want to come back.
@@ -2305,7 +2302,7 @@ I'm telling you.
 Man, oh man, big story.
 
 [04:47:48] Dannion Brinkley:  
-Wait till it comes. All right, what happened? Think of this. They're not only clearing away all that rubble. That's what the guy is seeing that they're moving because they want to get up and see what the writings are because I never knew about it before, you know. And I may not have it 100% accurate, but I'm far more accurate than the story that I heard that you were putting out, because I don't have to listen to it second or third hand. It
+Wait till it comes. All right, what happened? Think of this. They're not only clearing away all that rubble. That's what the guy is seeing that they're moving because they want to get up and see what the writings are because they never knew about it before, you know. And I may not have it 100% accurate, but I'm far more accurate than the story that I heard that you were putting out, because I don't have to listen to it second or third hand. It
 
 [04:48:15] Art Bell:  
 Well, we have photographs of certain things. Now, what that means is where the difference is. They conclude they're digging down. You're saying the exact opposite. They're going above the King's Chamber. Either they've discovered something above. But either way, it's a big story.

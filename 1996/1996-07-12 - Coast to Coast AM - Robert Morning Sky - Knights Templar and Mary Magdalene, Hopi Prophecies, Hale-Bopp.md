@@ -1210,10 +1210,10 @@ But my question was, have you read any of the Dead Sea Scrolls and the reference
 Our resources come from all over the United States. I do have a source coming out of Australia that has provided, as best as is possible, ancient interpretations, the linguistic interpretations of the Dead Sea Scrolls, and so I'm familiar with it. Again, you know, you're subject to the researcher and their interpretation of our particular phrase or a word. So I am familiar with it. I am very fortunate in that I have Native American background. I've worked with the Aborigines, the Maoris, other Native people throughout the planet, and that has played a very, very big part in one assisting me in unraveling a lot of the prophecies that we find around the planet, but the prophecies and the work that I had been doing up to less than two months ago supports dramatically what is in the Dead Sea Scrolls and what is occurring now. So I find myself overwhelmed with what is coming out of all of this.
 
 [01:40:08] Art Bell:  
-All right, east of the Rockies, you're on the air with Robert Morning Sky. Hello.
+All right, east of the Rockies, you're on the air with Robert Morning Sky. Hello. Hello there.
 
-[01:40:13] Caller 16 (Jason):  
-Hello there. Yes.
+[01:40:14] Caller 16 (Jason):  
+Yes.
 
 [01:40:15] Art Bell:  
 Where are you, please?
@@ -1669,7 +1669,13 @@ Yeah.
 Yeah.
 
 [02:09:51] Caller 27 (Zeb):  
-This is Zeb. Zeb. Living in Minnesota.
+This is Zeb.
+
+[02:09:52] Art Bell:  
+Zeb.
+
+[02:09:52] Caller 27 (Zeb):  
+Living in Minnesota.
 
 [02:09:55] Art Bell:  
 Okay, Zeb.
@@ -1819,7 +1825,13 @@ No, I agree with you. Whether it's religion, faith, discipline, whatever you wan
 Sure. West of the Rockies. You're on the air with Robert Morning Sky. Hello. Going once. Going twice. Gone. First-time caller line. You're on the air.
 
 [02:19:03] Caller 31:  
-Good morning, Sky. Hello. Good morning. Good morning. Hello.
+Good morning, Sky.
+
+[02:19:05] Art Bell:  
+Hello.
+
+[02:19:05] Caller 31:  
+Good morning, good mor- uh, hello.
 
 [02:19:07] Art Bell:  
 Hello.
@@ -1930,10 +1942,7 @@ Well, that's obvious. He has not read him. He admitted that. So,
 Well, a lot of people out there with a lot of questions. I think that if they do want to find out the answers to their questions, a lot of questions that I've heard asked are answered in his books.
 
 [02:28:13] Art Bell:  
-All right. Well, there's another reference for everybody then. First-time caller line. You're on the air with Robert Morning Sky.
-
-[02:28:21] Art Bell:  
-Hi.
+All right. Well, there's another reference for everybody then. First-time caller line. You're on the air with Robert Morning Sky. Hi.
 
 [02:28:22] Caller 35 (Joyce):  
 Hi.

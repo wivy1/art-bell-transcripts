@@ -590,7 +590,13 @@ Nine one seven.
 42\.
 
 [00:26:21] Art Bell:  
-78\. Uh huh. That's it. Thank you. West of the Rockies, you're on the air with Art Bell and Kathy Keeton. Good morning. Do the wild thing. It's 702-727-1295. Paul, that's one thing we don't let you do is put your last name on the air.
+78\.
+
+[00:26:22] Caller 1:  
+78\.
+
+[00:26:23] Art Bell:  
+Uh huh. That's it. Thank you. West of the Rockies, you're on the air with Art Bell and Kathy Keeton. Good morning. Do the wild thing. It's 702-727-1295. Paul, that's one thing we don't let you do is put your last name on the air.
 
 [00:26:37] Caller 2 (Paul):  
 Oh, I'm sorry.
@@ -911,7 +917,13 @@ Yes, off and on.
 What type of diet are you on?
 
 [00:38:32] Kathy Keeton:  
-Well, I'm on a diet that excludes anything with the amino acid taurine in it. It excludes alcohol. It excludes sleeping pills. Uh huh. But you know, it's worth it. It's really worth it compared to what people with chemo go through. I never got sick. I never got nauseous. I never felt bad from the stuff. I've had no side effects from it.
+Well, I'm on a diet that excludes anything with the amino acid tyramine in it. It excludes alcohol. It excludes sleeping pills.
+
+[00:38:42] Caller 8 (Dennis):  
+Uh huh.
+
+[00:38:42] Kathy Keeton:  
+But you know, it's worth it. It's really worth it compared to what people with chemo go through. I never got sick. I never got nauseous. I never felt bad from the stuff. I've had no side effects from it.
 
 [00:38:54] Caller 8 (Dennis):  
 As I understand, when your husband was on the show, it shouldn't run but maybe $150 a year.

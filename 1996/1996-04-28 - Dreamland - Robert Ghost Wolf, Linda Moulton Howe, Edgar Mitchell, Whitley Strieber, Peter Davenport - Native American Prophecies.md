@@ -708,10 +708,10 @@ Okay, very good. That's 360.
 Correct.
 
 [01:12:18] Art Bell:  
-All right, west of the Rockies, you're on the air with Robert Ghost Wolf.
+All right, west of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [01:12:21] Caller 4 (Patrick):  
-Hi. Hi.
+Hi.
 
 [01:12:22] Art Bell:  
 Where are you, sir?
@@ -723,10 +723,16 @@ I'm in Port Orchard, Washington.
 All right.
 
 [01:12:25] Caller 4 (Patrick):  
-This is Patrick, and Art, I actually called you last week, and I'll try to make it quick because I know that you don't have much time for each caller. But I wanted to talk to Ghost Wolf. I actually am the guy who called and went to the Amazon and with the Hopi medicine man about a year and a half ago, and we went down there and did some work with plants with the Peruvian shaman deep in the jungle. And once many of the things that Ghost Wolf has been talking about tonight, under the use with the work of the plants, if you connect everything and the earth and being created by the creator in total balance and harmony for every illness, emotional, physical, mental, there is a plant cure. And they found ways. They live in the fourth world constantly, finding ways to use the plants to heal these different kind of problems. And one thing I'll offer to people with the closing of or the coming of what's happening is that one thing to keep in mind is that everything that has been created by the Creator was created in the essence of love, not out of fear. The
+This is Patrick, and Art, I actually called you last week, and I'll try to make it quick because I know that you don't have much time for each caller. But I wanted to talk to Ghost Wolf. I actually am the guy who called and went to the Amazon and with the Hopi medicine man about a year and a half ago, and we went down there and did some work with plants with the Peruvian shaman deep in the jungle. And once many of the things that Ghost Wolf has been talking about tonight, under the use with the work of the plants, if you connect everything and the earth and being created by the creator in total balance and harmony for every illness, emotional, physical, mental, there is a plant cure. And they found ways. They live in the fourth world constantly, finding ways to use the plants to heal these different kind of problems. And one thing I'll offer to people with the closing of or the coming of what's happening is that one thing to keep in mind is that everything that has been created by the Creator was created in the essence of love,
+
+[01:13:33] Art Bell:  
+Well,
+
+[01:13:33] Caller 4 (Patrick):  
+and not out of fear.
 
 [01:13:35] Art Bell:  
-Only the only thing I would add to that is that we are rapidly burning down those areas. I, as a matter of fact, there'll be a repeat of the Edgar Mitchell interview, Apollo 14 astronaut Edgar Mitchell, and he specifically said you can look down from space, and the one thing he noted was the burning of the rainforests. So those areas with those answers and those plants rapidly are shrinking. Isn't that correct, Robert?
+The only, the only thing I would add to that is that we are rapidly burning down those areas. I, as a matter of fact, there'll be a repeat of the Edgar Mitchell interview, Apollo 14 astronaut Edgar Mitchell, and he specifically said you can look down from space, and the one thing he noted was the burning of the rainforests. So those areas with those answers and those plants rapidly are shrinking. Isn't that correct, Robert?
 
 [01:14:00] Robert Ghost Wolf:  
 Yes, it is correct, Art. But understand something else beyond the principle we're talking about here. Meaning, in every area, the plants that grow where you are are the plants that you take. If you take herbal medicine from another part of the globe, it is not necessarily going to affect you, or are you going to utilize all the elements in that herb the way you would if you took things that grew right where you are?
@@ -1300,10 +1306,10 @@ Yes, it is. Okay.
 I'll call back later.
 
 [01:46:31] Art Bell:  
-Not while we're here. First time, first-time caller line. You're on the air with Robert Ghost Wolf.
+Not while we're here. First time, first-time caller line. You're on the air with Robert Ghost Wolf. Hello.
 
 [01:46:36] Caller 14:  
-Hello. Hello.
+Hello.
 
 [01:46:36] Art Bell:  
 Yes. Hi. Where are you?
@@ -1321,9 +1327,12 @@ Can I go ahead?
 I hope so.
 
 [01:46:43] Caller 14:  
-Okay. I have two questions. My first question is, as far as the beings that are the negative beings, my question is, I've heard that our DNA, we originally had something like I don't know something the helixes were, we had more than we do now or something like that. I don't know if it about that. something like they had altered our DNA so where our consciousness is now at a lower level. know
+Okay. I have two questions. My first question is, as far as the beings that are the negative beings, my question is, I've heard that our DNA, we originally had something like I don't know something the helixes were, we had more than we do now or something like that. I don't know if it about that. something like they had altered our DNA so where our consciousness is now at a lower level?
 
-[01:47:15] Robert Ghost Wolf:  
+[01:47:16] Art Bell:  
+Robert, you know anything about-
+
+[01:47:17] Robert Ghost Wolf:  
 Yeah they did alter your DNA. The extraterrestrials have altered your DNA. They also caused the split between the hemispheres of the brain, which is why we can't work with the whole entirety of the brain. Which is why we use meditation, and we've been given the gift the breath to help put those hemispheres together, so we can see things through the dimensional level. So so we can see things through our spirit eye, which is our third eye. This all has to do with the body. It's real. It's not a metaphor. You you you have within you the strains of 22 different beings within your DNA, but right now you're probably most people are probably using less than 8.
 
 [01:47:56] Caller 14:  

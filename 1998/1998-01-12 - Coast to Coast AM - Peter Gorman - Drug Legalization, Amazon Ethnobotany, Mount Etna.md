@@ -1508,16 +1508,25 @@ Turn it off. Okay. Yep. I had a couple questions for Mr. Gorman.
 Okay.
 
 [02:08:11] Caller 19:  
-The first is I've read some books about Indian tribes in South America that drink a type of tea- I'm not sure how to pronounce it. I've only read it in books. Ayahuasca. Yeah, I've wondered if he's ever heard of that when he's down there or experienced it. Sure.
+The first is I've read some books about Indian tribes in South America that drink a type of tea- I'm not sure how to pronounce it. I've only read it in books. It's aya-
+
+[02:08:21] Peter Gorman:  
+Ayahuasca.
+
+[02:08:22] Caller 19:  
+Yeah, I've wondered if he's ever heard of that when he's down there or experienced it?
+
+[02:08:26] Peter Gorman:  
+Sure.
 
 [02:08:26] Art Bell:  
-Well, he's certainly heard of it. What do you know about it? That is a
+Well, he's certainly heard of it. What do you know about it?
 
-[02:08:29] Peter Gorman:  
-Number of times.
+[02:08:28] Peter Gorman:  
+Had it a number of times. It's-
 
-[02:08:29] Caller 19:  
-It's give them like an empathic shapeshifting experience.
+[02:08:30] Caller 19:  
+Give them like an empathic shapeshifting experience?
 
 [02:08:35] Peter Gorman:  
 Ayahuasca, made by the right person at the right time in the right place, is is a. On the one hand, it's a purgative, a physical purgative, so it's a curative. On another hand, it is the shortest distance between here and any other planes that you need to access.

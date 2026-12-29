@@ -133,7 +133,7 @@ Well, that's the problem. You see, when Pat talks, he tends to ramble and he say
 All right. So you sat across from him now. If this statement, the one that I played for you on the phone that he made, had been made with you sitting across from him, what would you have said?
 
 [00:14:49] Danuta Soderman:  
-Oh, I would have challenged him. My role there was to challenge him, and unfortunately, there's nobody that challenges Pat Robertson today, and he's in Where everybody around him worships him, they nobody challenges him, nobody questions him, no one challenges him in his own circle of friends. This is a man who is not questioned. He is that is he is very powerful in his own little kingdom out there. He's not used to being asked questions. He's not used to being challenged. So nobody there said, "Wait a minute, Pat, how could you say that? You don't certainly mean that you want people to go out stoning UFO believers." Right, and I really don't think he meant that. But he is trying to show how severe God feels about it by quoting the Old Testament.
+Oh, I would have challenged him. My role there was to challenge him, and unfortunately, there's nobody that challenges Pat Robertson today, and he's in a- he's in a tower where everybody around him worships him, they nobody challenges him, nobody questions him, no one challenges him in his own circle of friends. This is a man who is not questioned. He is that is he is very powerful in his own little kingdom out there. He's not used to being asked questions. He's not used to being challenged. So nobody there said, "Wait a minute, Pat, how could you say that? You don't certainly mean that you want people to go out stoning UFO believers." Right, and I really don't think he meant that. But he is trying to show how severe God feels about it by quoting the Old Testament.
 
 [00:15:39] Art Bell:  
 Well, Danuta, for those of us who investigate this sort of thing, it's a little scary, even when he's saying here's what God said, and saying then applying it to the UFO business, because there are a lot of people you ought to know better than anybody else, Danuta, who hang on every single word Pat Robertson said as though God uttered it.
@@ -519,10 +519,10 @@ You're getting ahead of the story. All right?
 Okay.
 
 [00:51:31] Richard C. Hoagland:  
-What he would do was to go to Rochester and basically say because it was a very you know what the old boy network is before we got so bureaucratized and so rigid and we had fifteen thousand copies in triplicate. It basically was a guy of Charlie's reputation will walk into Kodak where everybody knew him and say, look, I've got this contract for NASA. I need a film that will do such and such. And they would go down the hall. He would sit down. They'd scribble a few notes. And a few weeks later, in the mail would come X number of rolls of this film that they had literally hand produced. And you're telling
+What he would do was to go to Rochester and basically say because it was a very you know what the old boy network is before we got so bureaucratized and so rigid and we had fifteen thousand copies in triplicate. It basically was a guy of Charlie's reputation will walk into Kodak where everybody knew him and say, look, I've got this contract for NASA. I need a film that will do such and such. And they would go down the hall. He would sit down. They'd scribble a few notes. And a few weeks later, in the mail would come X number of rolls of this film that they had literally hand produced. It wasn't mass produced.
 
 [00:52:04] James Collier:  
-Me that Kodak produced a film that wouldn't melt at 250 degrees? And there's no documentation.
+And you're telling me that Kodak produced a film that wouldn't melt at 250 degrees? And there's no documentation.
 
 [00:52:10] Richard C. Hoagland:  
 You're not letting me finish the story, James. Well, you go on. I'm not under interrogation. All right. This is not a cross examination. I'm trying to tell you.
@@ -1209,10 +1209,10 @@ If you're claiming that the moon, that in other words, you're claiming they were
 It is so obviously done in atmosphere that the physics of it is quite obvious.
 
 [01:21:25] Richard C. Hoagland:  
-Then why not compare dune buggies on sand dunes with fine particulate matter and the lunar rover stuff side by side? It'll come out exactly the same.
+Then why not compare dune buggies on sand dunes with fine particulate matter and the lunar rover stuff side by side?
 
-[01:21:35] James Collier:  
-I've seen it myself in life. I know many times. I told you, I got a jeep. I've done it.
+[01:21:33] James Collier:  
+It'll come out exactly the same. I've seen it myself in life. I know many times. I told you, I got a jeep. I've done it.
 
 [01:21:39] Richard C. Hoagland:  
 To play fair, you have to show your pure.
@@ -1972,7 +1972,13 @@ Am I on?
 You're on.
 
 [02:06:58] James Collier:  
-Okay. The radiation belt goes around the Earth, and what it is basically is the Earth is a magnet, and if you put a magnet in a bowl with iron filings, one half will attract the filings, the other half will repel. So the Earth repels its magnetic force out at about 400 miles up, and then it just has this incredible, up to 100,000 miles of magnetic field, and it traps the solar radiation from the sun. And now, what do you think of James
+Okay. The radiation belt goes around the Earth, and what it is basically is the Earth is a magnet, and if you put a magnet in a bowl with iron filings, one half will attract the filings, the other half will repel. So the Earth repels its magnetic force out at about 400 miles up, and then it just has this incredible, up to 100,000 miles of magnetic field, and it traps the solar radiation from the sun. And now, what do you think of James Van Allen? Richard?
+
+[02:07:31] Richard C. Hoagland:  
+Are you asking me?
+
+[02:07:32] James Collier:  
+Yeah.
 
 [02:07:33] Richard C. Hoagland:  
 Well, we call the Van Allen belts the Van Allen belts after James Van Allen, who was a physicist at the University of Iowa, who put a Geiger counter on the first Explorer spacecraft, lofted by von Braun into orbit after the Sputnik debacle, and the meter was pegged off scale, and we found that there was trapped radiation in the magnetic field, and Van Allen was the guy who did the experiment, so the belts are called after his name.
@@ -2015,10 +2021,19 @@ Now, 1965 in Aerospace Medicine Magazine, there is a report in March of 1965, an
 So I called James Van Allen at Iowa, and I interviewed him. He's 83 years old, a professor emeritus, and I said they trashed your report in a Scientific American magazine that you wrote in 1959, and they named the belt after you. And he said, "Well, I didn't write the report." I said, "What do you mean you didn't write the report?" And he said, "My students wrote it." I said, "Then why did they name it after you?" He says, "Well, actually, I did write it." So he right there, I know I'm dealing with some problems. So then I said, "Dealing with what?" Problems. There's a man reversed himself right there on me.
 
 [02:13:45] Art Bell:  
-Now, well, allow for the fact that he's how old? 82, 83, 83.
+Now, well, allow for the fact that he's how old? 82?
+
+[02:13:48] James Collier:  
+83.
+
+[02:13:49] Art Bell:  
+83.
 
 [02:13:49] Richard C. Hoagland:  
-Okay, I'll allow for the fact. Professors is done by graduate students. Jim, you know that.
+And a lot of work by distinguished professors is done by graduate students. Jim, you know that.
+
+[02:13:49] James Collier:  
+Okay, I'll allow for the fact.
 
 [02:13:54] James Collier:  
 All right. So wait. Well, wait. We're going to go a little further now. So I said in your first paragraph in that in fifty nine, in your last paragraph in sixty one, you said that even though astronauts would travel have to travel through it very quickly to not die, and that they needed extraordinary protection in order to do it, meaning lead, and that there was a booster problem, and that NASA has not been able to find a way to boost a craft that had lead protection. Like when you go to the dentist's office and you need a lead vest when you do X-rays, they're going to have a real problem going to outer space. And he said it must have been a sloppy statement. I said what sloppy statement? He says, well, it was written in a popular magazine, and the Scientific American's been around since 1845, and it's hardly popular magazine, and it was a popular statement. So I said, you mean you're telling you this is junk science you're dealing with? If it was written in another magazine, you would have told us the real truth. And basically, I said, Doctor Van Allen, your belt is a paper tiger, or you're yielding to NASA and you've been told to keep your mouth shut. He says, "I stand by my original statement. They would have been killed." And so I got a mercurial man, and anybody can call him over there, and you can interview him, Richard. And he reversed himself for NASA in order to get through the belt that is in the textbook saying it'll kill you to go through. And the only place that it doesn't say that is in this Aerospace Magazine of 1965, and in December 1969, that Aerospace Medicine Magazine, so that NASA could have an excuse to go through the belt.

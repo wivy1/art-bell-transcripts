@@ -680,7 +680,13 @@ I don't mind a bit. You go right ahead.
 Just a second.
 
 [00:50:26] Art Bell:  
-All right. We're talking to a current Area 51 employee. He says, and there is a book that lays out what's going to occur. And he's talking about 1990. Okay, I got it. All right, and then in 1998, you said you've got a date. Here, the page is turning.
+All right. We're talking to a current Area 51 employee. He says, and there is a book that lays out what's going to occur. And he's talking about 1990-
+
+[00:50:36] Caller 1 (Steve):  
+Okay, I got it.
+
+[00:50:37] Art Bell:  
+All right, and then in 1998, you said you've got a date. Hear the pages turning.
 
 [00:50:47] Caller 1 (Steve):  
 Yep, got it. July 20th, 1998.

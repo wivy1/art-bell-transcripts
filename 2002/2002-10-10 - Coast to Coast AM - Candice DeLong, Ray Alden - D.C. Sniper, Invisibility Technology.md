@@ -557,7 +557,13 @@ They don't let go of it, and so stories that used to be regional, such as Samant
 Yes.
 
 [00:39:38] Candice DeLong:  
-Even though the population has gone up 30 or 40% in the last, well, I don't know, I have it's gone up 40%, but it's gone up a good 25 to 30% since 1980. The number of children being abducted by strangers and murdered has not gone up, but reporting of it has gone up. So you're always going to have people in society who have issues, who have problems, who are misfits and are monsters, whatever you want to call them. But because of our TV, our cable, our news media, it's called infotainment now, and we're just much, much more aware of it.
+Even though the population has gone up 30 or 40% in the last, well, I don't know, I have it's gone up 40%, but it's gone up a good 25 to 35% since 1980.
+
+[00:39:46] Art Bell:  
+Mm-hmm.
+
+[00:39:47] Candice DeLong:  
+The number of children being abducted by strangers and murdered has not gone up, but reporting of it has gone up. So you're always going to have people in society who have issues, who have problems, who are misfits and are monsters, whatever you want to call them. But because of our TV, our cable, our news media, it's called infotainment now, and we're just much, much more aware of it.
 
 [00:40:16] Art Bell:  
 Infotainment.
@@ -1726,7 +1732,7 @@ Okay,
 I think it depends on the application, and it depends on the time of day and the angle of the sun.
 
 [02:09:48] Caller 1:  
-But in that application, you'd actually get rid of your thermal load on your building, as well as have a large photovoltaic cell to generate power.
+But in that application, you'd actually get rid of your thermal load on your building, as well as have a large photocell to generate power.
 
 [02:09:55] Ray Alden:  
 Well, not really, because the thermal energy that's absorbed by the photodiode would still be there. There would still be radiant energy. There would still be heat. And then, in addition to that, you'd have to generate additional radiant energy on the other side when you're powering an emitter. So the thermal equation winds up being hotter, and there would be more thermal net heat generated.

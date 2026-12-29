@@ -542,7 +542,19 @@ Wow. Wow. So, are any of these things do you think that you see legitimate? I me
 No, no.
 
 [00:56:51] Art Bell:  
-Then what are they doing? I mean, if they, you know, in the ads that you'll see on TV, they'll say, "Oh, oh my God, your husband's cheating on you. I know. But you knew that. Well, yes, I did."
+Then what are they doing? I mean, if they, you know, in the ads that you'll see on TV, they'll say, "Oh, oh my God, your-"
+
+[00:57:00] Sylvia Browne:  
+Oh, I know.
+
+[00:57:00] Art Bell:  
+"Your husband's cheating on you."
+
+[00:57:02] Sylvia Browne:  
+I know.
+
+[00:57:03] Art Bell:  
+"But you knew that." "Well, yes, I did."
 
 [00:57:05] Sylvia Browne:  
 Yes.
@@ -851,7 +863,19 @@ I was using a walker here in the house during the worst of this. A wheelie walke
 I know. And see, people don't realize unless they've had their back go out. If you sneeze, if you cough, if you laugh, I mean, people do not realize what a part of the back. I mean, what it does to you. And he said, please don't make me laugh. Don't make me cough. Don't make me do anything.
 
 [01:19:26] Art Bell:  
-No, listen. No, I could go on and on. No turning over. Uh-huh. No moving around. No quick moves. No. And even sometimes, if you don't do anything at all, and you're in the best position you've been able to find, it would still go.
+No, listen. No, I could go on and on. No turning over.
+
+[01:19:33] Sylvia Browne:  
+Uh-uh.
+
+[01:19:33] Art Bell:  
+No moving around. No quick moves.
+
+[01:19:36] Sylvia Browne:  
+No.
+
+[01:19:36] Art Bell:  
+And even sometimes, if you don't do anything at all, and you're in the best position you've been able to find, it would still go.
 
 [01:19:40] Sylvia Browne:  
 Yeah.
@@ -892,7 +916,7 @@ Now detractors will say this is a healing story for the mind. I heard them all. 
 Well, that's really interesting. So this information about another's past life comes to you, I would think, as easily as
 
 [01:22:59] Sylvia Browne:  
-The future,
+As the future.
 
 [01:23:00] Art Bell:  
 As the future.

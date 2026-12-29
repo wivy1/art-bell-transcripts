@@ -412,13 +412,31 @@ They're watching all these stations and everything. Cannot keep tracks of them.
 I know. I thank you. I've. It's not just LA. It's here too. Watching the local Las Vegas coverage. You've got to wade through the murders at the beginning of the show each day. And it's quite a wade. Yet they say crime is down. Does it feel like crime is down to you? Maybe it's just the media. East of the Rockies, you're on the air.
 
 [00:45:01] Caller 9:  
-Hello. Hello. Yes. Hi. Hi.
+Hello.
+
+[00:45:01] Art Bell:  
+Hello.
+
+[00:45:02] Caller 9:  
+Yes.
+
+[00:45:03] Art Bell:  
+Hi.
+
+[00:45:03] Caller 9:  
+Hi.
 
 [00:45:06] Art Bell:  
 Turn your radio off.
 
 [00:45:08] Caller 9:  
-Okay. God. I have a comment about the Chupacabra.
+Okay.
+
+[00:45:09] Art Bell:  
+God.
+
+[00:45:10] Caller 9:  
+I have a comment about the Chupacabra.
 
 [00:45:14] Art Bell:  
 Yes.
@@ -526,11 +544,9 @@ And so you could come up with the Same aluminum, but different atomic structure,
 Right. Right.
 
 [00:50:19] Art Bell:  
-Yeah, anything's possible. I appreciate the call, sir. Linda Moulton Howe called me up this last weekend, all excited. She said it just can't be. She said the scientists went back and measured the pieces again to be very sure of what he was saying with regard to their size, because of the relationship to the weight. And he came back puzzled. So now more tests must be done, and it may be that although it's unlikely that it would be just a bad alloy, but there was not even one little Molecular piece of an alloy detected in all the testing done on the outside. So we've got a real mystery here. We'll see, and I'll let you know. But the story continues and the plot thickens. West of the Rockies, you're on the air.
+Yeah, anything's possible. I appreciate the call, sir. Linda Moulton Howe called me up this last weekend, all excited. She said it just can't be. She said the scientists went back and measured the pieces again to be very sure of what he was saying with regard to their size, because of the relationship to the weight. And he came back puzzled. So now more tests must be done, and it may be that although it's unlikely that it would be just a bad alloy, but there was not even one little Molecular piece of an alloy detected in all the testing done on the outside. So we've got a real mystery here. We'll see, and I'll let you know. But the story continues and the plot thickens. West of the Rockies, you're on the air. Hi.
 
 [00:51:18] Caller 11 (Dave):  
-Hi.
-
 Hi, this is Monterey Dave, the Economist.
 
 [00:51:20] Art Bell:  

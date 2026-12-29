@@ -520,8 +520,11 @@ That something could be done. That they that
 [00:41:55] James Redfield:  
 Something could be done, and I think that's certainly my belief, and one of the things that I'm interested, I think, in getting out there equally with the prophecies, and that is that what I think now is that we do have a framework of understanding for what it is that we have to do in terms of re-entering the sacred, turning it around, repenting, that sort of thing.
 
+[00:42:23] Art Bell:  
+All right. Have-
+
 [00:42:24] James Redfield:  
-We have a framework for that. I think we now know where we have to go.
+I think we have a framework for that. I think we now know where we have to go.
 
 [00:42:28] Art Bell:  
 I do too. But on a slightly more pessimistic note, if I look at whether, while I do see a large, relatively large percentage-wise move toward the spiritual, I see a larger percentage, I'm afraid, going in the exact opposite direction. Would that be your view?
@@ -1022,7 +1025,7 @@ Well, all right, back now to James Redfield. And James, I've got a tough one for
 Well, you know, I really don't. I mean, I think I must travel in circles now, where it's pretty much among people who are open, you know, and may not have a frame of reference, but they truly are open to the possibility of spiritual reality that they can explore. And but you know, I get some letters, and you know, I know I hear other stories, especially in various professions of people running into which into people who really are just paradigm bound. You know, it's not even really a healthy skepticism. It's just a reliance on well, that's on common sense when the common sense is behind the times.
 
 [01:40:26] Art Bell:  
-All right. Well, here's I see he doesn't say where he's writing this from. Getting a million faxes. This one says, "Dear Art, I have a copy of Celestine Prophecy near my night reading stand and bookcase. I read it and I find it to be New Age gobbledygook. Several friends think it's great and want everybody to read it. This is not my feeling at all. It is a perversion of what is and what will be. Why it has appeal is a mystery to me. It takes the new and unknowing in the wrong direction and provides a fluff foundation." They wrote this with a lot of anger. It goes on. I won't go on. But that's the kind of reaction I'm talking about.
+All right. Well, here's I see he doesn't say where he's writing this from. A fax. I'm getting a million faxes. This one says, "Dear Art, I have a copy of Celestine Prophecy near my night reading stand and bookcase. I read it and I find it to be New Age gobbledygook. Several friends think it's great and want everybody to read it. This is not my feeling at all. It is a perversion of what is and what will be. Why it has appeal is a mystery to me. It takes the new and unknowing in the wrong direction and provides a fluff foundation." They wrote this with a lot of anger. It goes on. I won't go on. But that's the kind of reaction I'm talking about.
 
 [01:41:09] James Redfield:  
 Well, yeah, just to a person like that, I would just say, hey, you know, just leave it on the shelf, and maybe later on look it over again, and it may sound a lot different.
@@ -1526,10 +1529,16 @@ Oh yeah.
 Well, I'm half deaf anyway, so it makes no difference to me. The one thing I wanted to kind of point out, they were talking about that. I can't remember the name of it. The program that detects a lie in a person's voice.
 
 [02:24:23] Art Bell:  
-Oh yes, the oh, isn't it Truster?
+Oh yes, the- oh, isn't it-
 
 [02:24:27] Caller 14 (Jesse):  
-Is that Truster? Thank you. You know, you hear a lot of discussion about whether it works or not, and blah blah blah.
+Truster? Is that-
+
+[02:24:28] Art Bell:  
+Truster, thank you.
+
+[02:24:30] Caller 14 (Jesse):  
+You know, you hear a lot of discussion about whether it works or not, and blah blah blah.
 
 [02:24:34] Art Bell:  
 Mm-hmm.
@@ -2681,7 +2690,7 @@ Yes, sir.
 I was wanting to wish Mr. Bell, you know, glad that he's back from Europe.
 
 [03:08:02] Art Bell:  
-Well, this is me.
+Well, I'm- this is me.
 
 [03:08:03] Caller 35 (Pierce):  
 Oh, is it? Okay. Well, let me see. I had a couple of questions, some follow-ups.

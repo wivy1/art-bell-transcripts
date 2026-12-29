@@ -364,7 +364,7 @@ Right.
 Okay. So, I reluctantly agreed to it. Find out later on, Bob Emenegger was behind this, and that whole group of that, and actually ended up getting shopped around to intelligence agencies to include some other people in SRI. But ultimately, I go under hypnosis, and I remember going into it, that it was actually the life form itself
 
 [00:36:34] Art Bell:  
-Going into it? You mean-
+Going into it? You mean the craft?
 
 [00:36:36] John Burroughs:  
 Going into the life form, whatever it is,
@@ -373,7 +373,25 @@ Going into the life form, whatever it is,
 Going into the life form.
 
 [00:36:40] John Burroughs:  
-Yes, the actual energy field or whatever it was that we got close to was the life form.
+Yes.
+
+[00:36:40] Art Bell:  
+Would you-
+
+[00:36:40] John Burroughs:  
+The actual energy field or whatever it was
+
+[00:36:43] Art Bell:  
+Okay.
+
+[00:36:43] John Burroughs:  
+that we got close to
+
+[00:36:45] Art Bell:  
+All right.
+
+[00:36:45] John Burroughs:  
+was the life form itself.
 
 [00:36:46] Art Bell:  
 Okay, got you.
@@ -658,7 +676,7 @@ Because they're classified. I mean, McCain's office said it. Kyl's office said i
 What about the-
 
 [00:59:13] John Burroughs:  
-They have to move me up to a higher level doctor.
+They have to move me up to a higher level doctor when my heart was involved.
 
 [00:59:15] Art Bell:  
 All right. What about the others that were subjected to the same radiation?

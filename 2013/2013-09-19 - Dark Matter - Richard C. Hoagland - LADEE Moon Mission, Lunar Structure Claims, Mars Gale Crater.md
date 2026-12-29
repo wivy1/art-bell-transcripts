@@ -516,7 +516,13 @@ Oh, I'm up in the high 90s. Yes,
 High 90s.
 
 [00:32:48] Richard C. Hoagland:  
-Yeah, this is wow. This is not the only data we got. We've got data from unmanned missions. We've got the data from the manned missions. We have data from the U.S. space program. We've got data from the Russian program. We've got data from the Indian space program. We've got data from the Japanese mission SELENE from the Chinese mission Chang'e 2. I think was its name.
+Yeah, this is not-
+
+[00:32:49] Art Bell:  
+Wow.
+
+[00:32:49] Richard C. Hoagland:  
+This is not the only data we got. We've got data from unmanned missions. We've got the data from the manned missions. We have data from the U.S. space program. We've got data from the Russian program. We've got data from the Indian space program. We've got data from the Japanese mission SELENE from the Chinese mission Chang'e 2. I think was its name.
 
 [00:33:14] Art Bell:  
 Yeah, yeah. All this data corroborating, not this photograph, but no.

@@ -1123,10 +1123,7 @@ All right. In other words, stuff fit for human consumption.
 Oh, definitely. I mean, what I feed my dogs and cats, I could eat myself.
 
 [01:08:42] Art Bell:  
-East of the Rockies, you're on the air with Ann Martin.
-
-[01:08:44] Art Bell:  
-Hi.
+East of the Rockies, you're on the air with Ann Martin. Hi.
 
 [01:08:45] Caller 7 (Kathy):  
 Hi, Art. Hi, Ann. Thank you for taking my call.

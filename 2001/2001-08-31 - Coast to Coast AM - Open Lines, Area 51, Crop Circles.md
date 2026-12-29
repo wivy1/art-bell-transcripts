@@ -2590,10 +2590,10 @@ I mean, it's just part of the disclosure that's that Richard Hoagland has been t
 Yeah, but for such a you know a large story, something they would take away 10 minutes of airtime for even in the middle of the day to not repeat it, I thought a little odd. On my Area 51 government worker line, you are on the air. Hello.
 
 [02:03:10] Caller 37:  
-Hi. How are you? I'm.
+Hi. How are you?
 
 [02:03:12] Art Bell:  
-I'm all right, sir.
+I'm- I'm all right, sir.
 
 [02:03:13] Caller 37:  
 Very good. I have a tape of well, I just turned CNN, and it is a spaceship making those crop circles, and I have it on tape.

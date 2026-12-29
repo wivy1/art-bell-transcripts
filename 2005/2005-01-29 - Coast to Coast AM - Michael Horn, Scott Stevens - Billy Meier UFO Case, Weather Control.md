@@ -2321,7 +2321,7 @@ If it was not the truth, then there would be problems. But it's the truth, and s
 Oh, I bet.
 
 [02:32:20] Scott Stevens:  
-You know because they're aware of it. You know, and the photos come back. Hey, Scott, I saw this and that and, you know.
+You know because they're aware of it. You know, and the photogs come back, "Hey, Scott, I saw this and, and that," and, you know.
 
 [02:32:27] Art Bell:  
 Scott, hold tight.

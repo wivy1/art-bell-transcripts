@@ -1874,7 +1874,7 @@ And I work for a major U.S. carrier. I've been with a carrier for 18 years. Airc
 Sure.
 
 [03:17:38] Caller 2:  
-Um, had an extensive world itinerary, global. At that time, we took the call and helped him. It was about a 30-minute call involved, and it was very extensive, very detailed. At the time, I saw that this gentleman worked for Department of Defense. Okay, and we developed a rapport on the phone. I helped him. Cordial. I asked him a question. I don't know why, but I asked him the question. Can you tell me anything about? Hesitated. There was about a five-second pause. Now I know this gentleman. He knows me. He does not know me, and I don't know him.
+Um, had an extensive world itinerary, global. At that time, we- I took the call and helped him. It was about a 30-minute call involved, and it was very extensive, very detailed. At the time, I saw that this gentleman worked for Department of Defense. Okay, and we developed a rapport on the phone. I helped him. Cordial. I asked him a question. I don't know why, but I asked him the question. Can you tell me anything about? Hesitated. There was about a five-second pause. Now I know this gentleman. He knows me. He does not know me, and I don't know him.
 
 [03:18:31] Art Bell:  
 Mm-hmm.

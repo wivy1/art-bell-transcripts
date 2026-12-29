@@ -692,13 +692,13 @@ Okay. So here we go.
 The law enforcement team disengagement at this time from the TWA investigation is based solely on the overwhelming absence of evidence indicating a crime.
 
 [00:44:36] David John Oates:  
-Okay, that's the official statement. We have a very significant reversal. He says nervous. They're spying in my war. Nervous spying in my war. Nervous spying in my war. You hear that one? Okay.
+Okay, that's the official statement. We have a very significant reversal. He says nervous. They're spying in my war. Nervous spying in my war. Nervous spying in my war. You hear that one okay?
 
 [00:44:49] Art Bell:  
-Yes, I did.
+Yes, I did. Yes.
 
 [00:44:49] David John Oates:  
-Yes. And once more. Nervous spying in my war. So he's obviously nervous. The word spying is very significant. What it means by in my war, I really don't know. I believe that some future broadcast with Richard C. Hoagland. He's going to be talking about a secret war that he believes is transpiring. All right, that's just leaving it for future reference. And now we have the next one coming up. Now I've just got a slight delay on my computer bringing this up just a touch here. All right,
+And once more. Nervous spying in my war. So he's obviously nervous. The word spying is very significant. What it means by in my war, I really don't know. I believe that some future broadcast with Richard C. Hoagland. He's going to be talking about a secret war that he believes is transpiring. All right, that's just leaving it for future reference. And now we have the next one coming up. Now I've just got a slight delay on my computer bringing this up just a touch here. All right,
 
 [00:45:25] Art Bell:  
 While you're doing that, one quick question.
@@ -2105,13 +2105,31 @@ Right, and again, your email address is backwards at `reversespeech.com`. All ri
 For that or the software, we also have a new machine out, fully enclosed, speaker enclosed, speakers enclosed.
 
 [02:11:43] Caller 8:  
-I'm on the air.
+I'm on the air?
 
 [02:11:44] Art Bell:  
 You're on the air.
 
-[02:11:44] Caller 8:  
-Hello, Art. Hello. And David John. Hi. How are you? I'm very good. Good. And I don't know. I'm a little nervous here, but I want to say that the first time I first heard your first interview, it's changed my life. It's changed. I've. I. really believe in it, and oh, let's see. I want to ask you, David. You mentioned something about Portland. I believe this weekend.
+[02:11:45] Caller 8:  
+Hello, Art.
+
+[02:11:45] Art Bell:  
+Hello.
+
+[02:11:46] Caller 8:  
+And David John.
+
+[02:11:47] David John Oates:  
+Hi. How are you?
+
+[02:11:48] Caller 8:  
+I'm very good.
+
+[02:11:49] David John Oates:  
+Good.
+
+[02:11:49] Caller 8:  
+And I don't know. I'm a little nervous here, but I want to say that the first time I first heard your first interview, it's changed my life. It's changed. I've. I. really believe in it, and oh, let's see. I want to ask you, David. You mentioned something about Portland. I believe this weekend.
 
 [02:12:11] David John Oates:  
 Yes, I'm lecturing in Portland on Saturday night at seven o'clock. That's actually located at the Portland Conference Center. There's a number to call. That's area code 503.

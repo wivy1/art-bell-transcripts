@@ -250,13 +250,13 @@ I've never said that. Never.
 Maybe if we took a vote of the majority of the people in the world, if we ask them to name their a terrorist state in the world.
 
 [00:30:07] Art Bell:  
-Oh, don't you
+Oh, you're back-
 
-[00:30:08] Caller 4:  
-Think the U.S. lead
+[00:30:07] Caller 4:  
+Don't you think the U.S.'d lead that?
 
 [00:30:09] Art Bell:  
-That? You're back to the U.S. being a terrorist state. You know, it just makes me think that you haven't seen any terrorist states for you to say that.
+You're back to the U.S. being a terrorist state? You know, it just makes me think that you haven't seen any terrorist states for you to say that.
 
 [00:30:18] Caller 4:  
 You know, I think that we do have ideals in this country. You know, they're real noble ideals, but we don't always live up to them. You know, that war down there wasn't about in in our our lack wasn't about principles. It was played to be principles, but it was about money and oil and power.
@@ -1011,10 +1011,10 @@ Well, you see, that's see, that's one place where you could use your brain and j
 Well, that's later, later, quiet academic thought. But if I saw it and it was happening at the time, I make no guarantees.
 
 [01:06:58] Caller 14:  
-You know what does it say? It what does it say about the human animal when you have, you know, this guy that just called before he wanted a warm fuzzy story. You know what about that cat that went into the burning building and brought out its five kittens?
+You know what does it say? It what does it say about the human animal when you have, you know, this guy that just called before he wanted a warm fuzzy story. You know what about that cat that went into the burning building and-
 
-[01:07:10] Art Bell:  
-Yeah, you could have brought that up.
+[01:07:09] Art Bell:  
+Brought out its five kittens. Yeah, you could have brought that up.
 
 [01:07:11] Caller 14:  
 You know,

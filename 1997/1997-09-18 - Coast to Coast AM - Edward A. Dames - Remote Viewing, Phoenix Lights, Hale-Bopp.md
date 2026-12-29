@@ -1931,10 +1931,10 @@ Okay. Well, we'll see. I believe it's going to be New York, and it's going to pr
 All right. Thank you very much. There is an old there is another remote viewer who's been saying this for some time. Ed, as you well know, I don't need to name him. You know who he is. That New York would be the target, and that it would be fairly soon.
 
 [02:46:44] Edward A. Dames:  
-That was one of my errant students.
+That was one of my errant students. Uh huh. I know about this.
 
-[02:46:47] Art Bell:  
-I know about this. Uh huh. East of the Rockies, you're on the air with Major Ed Dames. Hi.
+[02:46:48] Art Bell:  
+Uh huh. East of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:46:52] Caller 18:  
 Good morning, Art, Ed. How are you?

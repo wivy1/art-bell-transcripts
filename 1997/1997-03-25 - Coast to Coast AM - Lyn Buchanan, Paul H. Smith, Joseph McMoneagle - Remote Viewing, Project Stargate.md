@@ -2503,10 +2503,16 @@ Through normal means.
 Future events, actually.
 
 [03:25:20] Lyn Buchanan:  
-Yes, uh-huh. If you see the future and it's not what you want it to be, then I have no qualms in
+Yes, uh-huh. If you see the future and it's not what you want it to be, then I have no qualms in changing it.
 
-[03:25:30] Art Bell:  
-Changing it. One obvious question for a remote viewer is: Have you ever thought of, or in fact, have you remote viewed your own time of death?
+[03:25:31] Art Bell:  
+One obvious question for a remote viewer
+
+[03:25:33] Lyn Buchanan:  
+Mm-hmm.
+
+[03:25:34] Art Bell:  
+is: Have you ever thought of, or in fact, have you remote viewed your own time of death?
 
 [03:25:41] Lyn Buchanan:  
 Yes, I have. Uh-huh. I find it to be fairly peaceful death. I don't know how much that is wishful thinking, but that's you know the impression I got. Now this was in a sealed envelope, so that I didn't know what I was viewing, what the target was, and basically what I got was an old fat man with you know in a bed with people around him that cared.

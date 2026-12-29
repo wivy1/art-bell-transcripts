@@ -1424,10 +1424,16 @@ Yeah, I have never seen a shadow person, but I've seen spirits. But I would imag
 Well, I'd like to keep my dial set below S for shadow person. Go ahead, caller.
 
 [02:16:22] Albert Taylor:  
-Sometimes you're born turned on. I call it, and you're just able for these things to happen. And that I think that's probably one of the more scarier positions is when it's just on and you don't know what's going on, and you see these non-physical beings around you.
+Sometimes you're born turned on. I call it, and you're just able for these things to happen. And that I think that's probably one of the more scarier positions is when it's just on and you don't know what's going on.
+
+[02:16:34] Art Bell:  
+Right.
+
+[02:16:34] Albert Taylor:  
+And you see these non-physical beings around you. That'll be terrifying.
 
 [02:16:37] Art Bell:  
-Yeah, this is from a person who hit the jackpot genetically for all this. Yes, go ahead, caller.
+Yeah, this, this from a person who hit the jackpot genetically for all this. Yes, go ahead, caller.
 
 [02:16:44] Caller 9 (Master Lex):  
 Oh, I was going to say as well. I've had an astral, or I guess, an out-of-body experience where I remember it extremely vividly, and what stuck out most, which some people might find shocking, was that I didn't have a body. I was this little blue orb, this light in my bedroom, and as I looked around my room, it was like a three sixty view. I could see all around me, but I could direct my focus on certain things in the room, and I noticed particularly electronics. They had like this little aura around them, and I could like move around my room. And I thought, well, you know, I don't have a body. How do I move something or how do I touch something?

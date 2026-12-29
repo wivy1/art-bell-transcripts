@@ -1612,7 +1612,13 @@ There's more.
 All right.
 
 [02:13:21] Alex Collier:  
-Okay. Between 2007 and 2012, we are supposed to see the birth of a galaxy in Vega. Just before we move into fifth invader, and we'll get to that. Between 2007 and 2009, if it is allowed to happen. We are supposed to have a 17-degree pole shift. Saudi Arabia is to become the new North Pole.
+Okay. Between 2007 and 2012, we are supposed to see the birth of a galaxy in Vega. Just before we move into fifth density.
+
+[02:13:34] Art Bell:  
+In Vega.
+
+[02:13:35] Alex Collier:  
+And we'll get to that. Between 2007 and 2009, if it is allowed to happen. We are supposed to have a 17-degree pole shift. Saudi Arabia is to become the new North Pole.
 
 [02:13:50] Art Bell:  
 Well, that'll be different for them.
