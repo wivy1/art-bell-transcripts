@@ -149,13 +149,19 @@ Just random.
 Just sort of random thoughts.
 
 [00:12:20] Art Bell:  
-Indecipherable. How about a nightmare versus lately? I've been having funny dreams. I've actually been having funny dreams for a change.
+Indecipherable. How about a nightmare versus- Lately I've been having funny dreams. I've actually been having funny dreams for a change.
 
 [00:12:31] Charles T. Tart:  
+Mm-hmm.
+
+[00:12:31] Art Bell:  
 You can wake up laughing.
 
-[00:12:33] Art Bell:  
-Oh yeah. But what would cause a nightmare versus say a good dream or a funny dream or a flying dream or a cool dream?
+[00:12:33] Charles T. Tart:  
+Oh yeah.
+
+[00:12:34] Art Bell:  
+But what would cause a nightmare versus say a good dream or a funny dream or a flying dream or a cool dream?
 
 [00:12:42] Charles T. Tart:  
 If you want to talk about the content of dreams, you can only answer that question in terms of a particular individual and their particular mind. Ah, you know, we don't like it that way. We want the universal codebook. You know, where if you dream about a cat, it means so and so. But research has shown pretty conclusively there's no universal symbolism like that.
@@ -635,13 +641,25 @@ Doctor, we're having a little problem with our audio now.
 I noticed that on this end too.
 
 [00:39:28] Art Bell:  
-Is there any way to pick up the phone? Do you have one handy there? Do you have the problem now?
+Is there any way to pick up the phone? Do you have one handy there?
 
-[00:39:33] Charles T. Tart:  
+[00:39:32] Charles T. Tart:  
+Do you have the problem now?
+
+[00:39:34] Art Bell:  
 No, it's a little better.
 
-[00:39:35] Art Bell:  
-Okay, that's better. Whatever happened, it's better. All right. Anyway, let us continue.
+[00:39:35] Charles T. Tart:  
+Okay.
+
+[00:39:36] Art Bell:  
+That's better. Whatever happened, it's better.
+
+[00:39:39] Charles T. Tart:  
+All right.
+
+[00:39:40] Art Bell:  
+Anyway, let us continue.
 
 [00:39:42] Charles T. Tart:  
 Okay. So as I said, this was experiments with a hidden agenda, where if you were unconsciously using some kind of ESP to keep track of your environment to look for good contingencies, right? You would make a response which otherwise would seem random, and people showed those things. Now that says that it may be that a lot of us are using telepathy unconsciously without even knowing it, and so we just happen to be at the right place at the right time.

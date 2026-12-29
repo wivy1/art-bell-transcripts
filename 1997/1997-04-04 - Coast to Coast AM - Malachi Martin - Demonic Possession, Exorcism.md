@@ -2159,7 +2159,13 @@ Crisis that would make us welcome him.
 Yes, and we say, My God, you are our Savior. You are God. You must be God.
 
 [02:47:22] Art Bell:  
-Yes, indeed. I am. Indeed. Well, I don't know what to say about that, except that I'm. I guess I'm concerned that it will occur in our lifetimes.
+Yes, indeed.
+
+[02:47:23] Malachi Martin:  
+Yes, I am.
+
+[02:47:24] Art Bell:  
+Indeed. Well, I don't know what to say about that, except that I'm. I guess I'm concerned that it will occur in our lifetimes.
 
 [02:47:34] Malachi Martin:  
 I wish I could say yea or nay to that, Art. I can't.
@@ -3443,7 +3449,13 @@ How do you handle all your mail, Father?
 I have a helper, but I dictate always over every letter. I read every letter and make notes on it. And the ones which are acute, somebody with a real problem pressing, I answer myself by hand. Myself by hand.
 
 [03:25:52] Art Bell:  
-Then please, very, very slowly, give your address again. A lot of people are slow. Indeed. You know they're reaching for a pen at this time of the morning. It's hard.
+Then please, very, very slowly, give your address again. A lot of people are slow.
+
+[03:25:56] Malachi Martin:  
+I will indeed.
+
+[03:25:57] Art Bell:  
+You know they're reaching for a pen at this time of the morning. It's hard.
 
 [03:26:00] Malachi Martin:  
 Yes. The address is two one seven. Two hundred and seventeen. In other words, East sixty sixth Street, six sixth. New York. New York, one zero zero two one.

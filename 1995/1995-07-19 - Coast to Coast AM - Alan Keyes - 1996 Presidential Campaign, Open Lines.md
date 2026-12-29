@@ -380,8 +380,11 @@ Well, sure. I think that a person can be elected president in America if what th
 [00:28:15] Art Bell:  
 All right. There are two big hearings going on right now: Waco and the Whitewater hearings, looking into the death of Vince Foster. If you want to give me your take on either one, that's fine. But my question is instead sort of political.
 
+[00:28:28] Alan Keyes:  
+Hmm.
+
 [00:28:28] Art Bell:  
-Let's for second, imagine that something turns up in Whitewater that creates a bigger vacuum than anybody expected. In other words, it gets the president. Would you rather run against President Clinton or whoever else the Democrats might come up with?
+Let's for a second, imagine that something turns up in Whitewater that creates a bigger vacuum than anybody expected. In other words, it gets the president. Would you rather run against President Clinton or whoever else the Democrats might come up with?
 
 [00:28:46] Alan Keyes:  
 Well, you know, I think that most Republicans would certainly prefer that you have a malingering Bill Clinton-
@@ -651,13 +654,13 @@ Briefly, oh God, that was incredible. On Waco, there was a lot of sound and fury
 First-time caller line. You're on the air. Good morning.
 
 [01:09:38] Caller 2:  
-My mom said that. Is she sorry about your Ghost?
+My mom said that she's sorry about your Ghost.
 
 [01:09:44] Art Bell:  
 Ghost?
 
 [01:09:44] Caller 2:  
-It made her cry.
+And it made her cry.
 
 [01:09:46] Art Bell:  
 Made me cry too, dear.
@@ -1343,8 +1346,29 @@ No, no, no, no. I love this. I love this part about when somebody else is being 
 [01:47:07] Caller 9 (DJ):  
 Nobody promised everything would be hunky-dory and peachy keen.
 
+[01:47:11] Caller 8 (Charles):  
+No, nobody promised-
+
 [01:47:11] Caller 9 (DJ):  
-No, you have the right to pursue happiness. No one guaranteed happiness. They guaranteed you the right to pursue it. And if you don't make it, that's your problem.
+You have the right to pursue happiness.
+
+[01:47:13] Caller 8 (Charles):  
+Nobody promised-
+
+[01:47:14] Caller 9 (DJ):  
+No one guaranteed happiness.
+
+[01:47:14] Caller 8 (Charles):  
+But let me tell you what- Let me tell you what-
+
+[01:47:16] Caller 9 (DJ):  
+They guaranteed you the right to pursue it.
+
+[01:47:18] Caller 8 (Charles):  
+Our society-
+
+[01:47:19] Caller 9 (DJ):  
+And if you don't make it, that's your tough luck, pal.
 
 [01:47:20] Caller 8 (Charles):  
 Let me tell you what our society did promise. It did promise that you're not going to be denied a job because of the color of your skin. It is wrong in this society, and we still need to do something about it. You guys might want to turn your back on racism and let people be denied jobs because of the color of their skin. But we're not going to do it. We believe that everybody in society should have an opportunity, not just certain people.
@@ -2186,6 +2210,9 @@ So you... So you say.
 [02:30:15] Caller 21 (Doctor Bob):  
 I do this.
 
+[02:30:16] Art Bell:  
+Mm-hmm.
+
 [02:30:16] Caller 21 (Doctor Bob):  
 Anyway, one of the interesting characteristics that we found in molecular clouds, we've actually found amino acids,
 
@@ -2618,7 +2645,13 @@ Is this Art?
 Yes.
 
 [02:48:43] Caller 28 (George):  
-Okay. We're over here in Carmel, California. This is George.
+Okay.
+
+[02:48:44] Art Bell:  
+Ab- absolutely.
+
+[02:48:44] Caller 28 (George):  
+Hey, we're over here in Carmel, California. This is George.
 
 [02:48:47] Art Bell:  
 Hi, George.

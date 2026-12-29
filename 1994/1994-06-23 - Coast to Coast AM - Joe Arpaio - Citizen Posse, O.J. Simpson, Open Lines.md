@@ -558,7 +558,7 @@ Phoenix.
 Phoenix again, bingo. Wow.
 
 [00:33:39] Caller 5 (Debbie):  
-Yeah, my name's Debbie. I got to tell you, I'm addicted to your show.
+Yeah, my name's Debbie. Art, I got to tell you, I'm addicted to your show.
 
 [00:33:44] Art Bell:  
 Thank you.
@@ -1703,14 +1703,18 @@ We're going to have to wait and see what's going to happen with that. It's reall
 On the wild card line, you are on the air. Good morning.
 
 [01:45:30] Caller 24:  
-Art, at the midnight news, they broadcast the chaplain of the United States Senate offering a prayer for O.J. Now, I don't know what his forum was, and I'm not questioning his right to pray for whoever he wants. Billy Graham can do what he wants, and he has already done that.
+Art, at the midnight news, they broadcast the chaplain of the United States Senate offering a prayer for O.J. Now, I don't know what his forum was, and I'm not questioning his right to pray for whoever he wants. Billy Graham can do what he wants.
+
+[01:45:49] Art Bell:  
+Sure.
+
+[01:45:49] Caller 24:  
+And he's already done that.
 
 [01:45:50] Art Bell:  
 Sure.
 
 [01:45:51] Caller 24:  
-Sure.
-
 But I think that must follow prayers for the victims. Would you tell me what's going on when the chaplain of the United States Senate offers a prayer for O.J.?
 
 [01:46:02] Art Bell:  
@@ -1793,10 +1797,10 @@ Good morning.
 Greetings and salutations from Nebraska.
 
 [01:51:17] Art Bell:  
-Nebraska. Oh-
+Nebraska. Oh, Nebraska!
 
-[01:51:18] Caller 25 (Tim):  
-Nebraska. Have you been here?
+[01:51:19] Caller 25 (Tim):  
+Have you been here?
 
 [01:51:20] Art Bell:  
 We just got to Nebraska. You're my first caller from KLIN, right?
@@ -2040,13 +2044,13 @@ Hi. I'm just sensing things. I kind of think that the L.A. Police Department has
 Either that, or they don't have as much as they want us to think they have.
 
 [01:59:14] Caller 28:  
-Well, I don't know. I think it's really peculiar to begin with that Simpson got on a plane to Chicago at 11:45 and got to Chicago in three hours.
+Well, I don't know. I think it's really peculiar to begin with that Simpson got on a plane to Chicago at 11:45 and got to Chicago in three hours, right?
 
-[01:59:26] Art Bell:  
+[01:59:27] Art Bell:  
 Right.
 
 [01:59:28] Caller 28:  
-Right. You say about three hours.
+You say about three hours.
 
 [01:59:29] Art Bell:  
 About three hours, I would think, yeah.
@@ -3048,10 +3052,10 @@ Robert Ricks.
 Right.
 
 [02:42:06] Caller 41:  
-Dick-
+Dick Rogers.
 
 [02:42:06] Art Bell:  
-Rogers, man. Yep.
+The spokesman. Yep.
 
 [02:42:07] Caller 41:  
 And the guy for the ATF Houston director out there. So they got the right people. I mean, they're suing the right people.

@@ -2237,10 +2237,10 @@ And launch first.
 Really?
 
 [02:20:23] Bonnie Ramthun:  
-And yeah, you always win those wars, but who wants to be the first one? You know. In fact,
+And yeah, you always win those wars, but who wants to be the first one? You know. In fact, best way to win is not to play.
 
 [02:20:28] Art Bell:  
-Yeah, but you said you always win those wars. So when you the first strike, and I don't know. I've heard different rumors that we have sworn off first strike.
+Yeah, but you said you- Yeah, but you said you always win those wars. So when you the first strike, and I don't know. I've heard different rumors that we have sworn off first strike.
 
 [02:20:44] Bonnie Ramthun:  
 Yes.
@@ -2456,10 +2456,10 @@ Indeed.
 It's good to have both women and men fighting a battle because they have. Although I'm not a big believer of having them on the battlefield carrying the guns, for example, because it's a it's sort of physical strength requirement out there in the field. But as far as the mental capabilities go, you need that dichotomy. You need both men and women looking at the same problem together.
 
 [02:30:07] Art Bell:  
-So then you
+So then you-
 
 [02:30:08] Bonnie Ramthun:  
-You parenting is a whole.
+In fact, that's what parenting is all about, right?
 
 [02:30:09] Art Bell:  
 So then would you or would you not be comfortable with a woman president in charge of the football?
@@ -2615,13 +2615,19 @@ Well, as a matter,
 How do you know that?
 
 [02:35:12] Caller 6:  
-As a matter of fact, they hate each other. Does anyone who knows that they absolutely hate each other, and Osama bin Laden has been involved in anti.
+As a matter of fact, they hate each other.
+
+[02:35:13] Art Bell:  
+How? How?
+
+[02:35:13] Caller 6:  
+Does anyone who knows that they absolutely hate each other, and Osama bin Laden has been involved in anti.
 
 [02:35:19] Art Bell:  
-Well, whether or not they, I don't know whether they hate each other, but the fact of the matter is they have common goals. That would be our eradication. There is, they're building weapons of mass destruction in Iraq as fast as they can. They're underground. We all know it. So, I'm sorry, but I just I don't buy into that man's line of reasoning. However, and
+Well, whether or not they, I don't know whether they hate each other, but the fact of the matter is they have common goals. That would be our eradication. There is, they're building weapons of mass destruction in Iraq as fast as they can. They're underground. We all know it. So, I'm sorry, but I just I don't buy into that man's line of reasoning. However-
 
 [02:35:43] Bonnie Ramthun:  
-I'm not a disinformation plant or anything. I don't get paid by the government. I'm, you know, I have trouble buying facts. If I were disinformation, wouldn't I be getting lots of money? I am I'm a independent citizen, and in fact, I worked as a war gamer with the idea in mind that I would face whatever I had to face if there was something evil going on, you know, I got those clearances, and if they were going to show me something that was harmful to America, I would- I was going to expose it. So I'm on the side of the good guys here.
+Yeah, and I'm not a disinformation plant or anything. I don't get paid by the government. I'm, you know, I have trouble buying socks. If I were disinformation, wouldn't I be getting lots of money? I am I'm a independent citizen, and in fact, I worked as a war gamer with the idea in mind that I would face whatever I had to face if there was something evil going on, you know, I got those clearances, and if they were going to show me something that was harmful to America, I would- I was going to expose it. So I'm on the side of the good guys here.
 
 [02:36:16] Art Bell:  
 Yeah, I- you know, I mean, some of what he says in some ways is true. We are an aggressive country in a lot of ways. I mean, we have been involved in a lot of wars. I like to think on the good side, but we indeed have been involved, and we are sort of a warrior-like people here in the U.S. Would you agree with that?
@@ -2732,10 +2738,22 @@ Right, and really disrupt commerce.
 Sure, absolutely.
 
 [02:40:14] Bonnie Ramthun:  
-If you could take it out. Now, the question is, how did they get the tanks there so quickly? They got the tanks there so quickly because they'd already thought of it. They dreamed it already.
+If you could take it out. Now, the question is, how did they get the tanks there so quickly? They got the tanks there so quickly because they'd already thought of it. They gamed it already.
 
 [02:40:23] Caller 8:  
-All right, one plug. Yes, the CCRadio Plus. Sure, only got two words. Totally complete.
+Art, one plug?
+
+[02:40:24] Art Bell:  
+Yes.
+
+[02:40:24] Caller 8:  
+The CCRadio Plus?
+
+[02:40:25] Art Bell:  
+Sure.
+
+[02:40:26] Caller 8:  
+Only got two words. Totally complete.
 
 [02:40:28] Art Bell:  
 I know.
@@ -2744,7 +2762,13 @@ I know.
 It's a whale of a machine.
 
 [02:40:30] Art Bell:  
-Morning, sir. Thank you very much. Take care. It certainly is. West of the Rockies, you're on the air with Bonnie Ramthun. Hi. No, I didn't press button. Now you're on the air, I think. Hello.
+I know.
+
+[02:40:30] Caller 8:  
+Have a good morning. 73, Art.
+
+[02:40:31] Art Bell:  
+Thank you very much. Take care. Yeah, it certainly is. West of the Rockies, you're on the air with Bonnie Ramthun. Hi. No, I didn't press button. Now you're on the air, I think. Hello.
 
 [02:40:42] Caller 9 (Ron):  
 Art?

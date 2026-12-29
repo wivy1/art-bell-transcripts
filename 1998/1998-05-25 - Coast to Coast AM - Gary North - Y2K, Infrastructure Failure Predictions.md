@@ -302,13 +302,13 @@ And at the same time, you will get exactly the credit card effect that you're de
 Absolutely. So the wise people will go out and borrow at 7% first, right?
 
 [00:29:53] Gary North:  
-First.
+First. That's correct.
 
-[00:29:54] Art Bell:  
-First.
+[00:29:56] Art Bell:  
+Is this real-
 
-[00:29:54] Gary North:  
-That's correct. This is what I think is going to happen. I think interest rates will go double digit, and towards the end of next year, triple digit.
+[00:29:56] Gary North:  
+That's what I think is going to happen. I think interest rates will go double digit, and towards the end of next year, triple digit.
 
 [00:30:06] Art Bell:  
 My God! I mean, this is Armageddon, virtually you're describing. Now let me-

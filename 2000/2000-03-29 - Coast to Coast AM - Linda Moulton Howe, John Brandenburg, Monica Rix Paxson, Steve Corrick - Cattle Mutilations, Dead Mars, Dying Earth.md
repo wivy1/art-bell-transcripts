@@ -1541,16 +1541,16 @@ No, not this is the time to straighten a few things out. NASA is in a kind of st
 A Mars Czar?
 
 [01:51:28] John Brandenburg:  
-Yes, at NASA headquarters.
+Yes, at NASA headquarters. Wouldn't that be something?
 
-[01:51:29] Art Bell:  
-Wouldn't that be something? Well, it'd be a cool title to have.
+[01:51:32] Art Bell:  
+Well, it'd be a cool title to have. That's-
 
-[01:51:33] John Brandenburg:  
-That's yeah, it would be a cool title. I want to be warlord of Mars.
+[01:51:32] John Brandenburg:  
+Now, uh- Yeah, it would be a cool title. I want to be warlord of Mars, actually.
 
 [01:51:36] Monica Rix Paxson:  
-Actually, he's also been involved in the recent Pathfinder and the Sojourner missions, and he has a background in exobiology, so we have, you know, I say that what we've been experiencing is that you know a group of troglodytes who have managed Mars, and now we have at least the possibility of really getting a new, generating a new era of Mars exploration.
+he's also been involved in the recent Pathfinder and the Sojourner missions, and he has a background in exobiology, so we have, you know, I say that what we've been experiencing is that you know a group of troglodytes who have managed Mars, and now we have at least the possibility of really getting a new, generating a new era of Mars exploration.
 
 [01:52:08] John Brandenburg:  
 To give you an example, are the people who discovered life on Mars and the meteorites, they weren't from JPL; they were from NASA, Houston.

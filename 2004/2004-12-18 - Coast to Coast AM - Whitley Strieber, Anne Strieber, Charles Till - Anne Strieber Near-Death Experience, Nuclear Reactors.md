@@ -1208,10 +1208,16 @@ Actually.
 Because that's what we tried to do with the IFR, and each of the things I mentioned. But let me state of the waste. The waste we wanted to have simply fission product, simply the fission product, and what that meant was, as I said, in perhaps 300 years, or depending on one or two things, but in a few hundred years, 300, 500, 200, whatever, that the activity would have dropped to the same level as the original uranium when it was mined, which was just a criterion we used to say, well, that's pretty good.
 
 [01:44:26] Art Bell:  
-Yeah, that's pretty good. Yeah. Can IFR be restarted? Can it? I mean, today, for example, could that whole process begin and we could start building reactors? We are.
+Yeah, that's pretty good.
 
-[01:44:40] Charles Till:  
-The answer. The short answer is no. The longer answer. The short answer is no, because, as I said, the facilities, the people, have been scattered to the winds since.
+[01:44:27] Charles Till:  
+Yeah.
+
+[01:44:28] Art Bell:  
+Can IFR be restarted? Can it? I mean, today, for example, could that whole process begin and we could start building reactors?
+
+[01:44:39] Charles Till:  
+We are. The answer. The short answer is no. The longer answer. The short answer is no, because, as I said, the facilities, the people, have been scattered to the winds since.
 
 [01:44:53] Art Bell:  
 But ideas.

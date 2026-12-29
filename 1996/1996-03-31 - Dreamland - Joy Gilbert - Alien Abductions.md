@@ -792,14 +792,14 @@ Three days.
 [00:45:11] Joy Gilbert:  
 Three of these days of our days. Yeah, it went in in this body.
 
-[00:45:16] Art Bell:  
+[00:45:16] Caller 2 (West):  
 During that time, were you fed?
 
 [00:45:19] Joy Gilbert:  
 Yes.
 
-[00:45:22] Art Bell:  
-Are no shifts? Do they have kitchen, bathroom, bed?
+[00:45:22] Caller 2 (West):  
+On those ships, do they have kitchen, bathroom, bed, that sort of thing?
 
 [00:45:27] Joy Gilbert:  
 No, no.

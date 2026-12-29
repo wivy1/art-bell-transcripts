@@ -505,7 +505,13 @@ She freaked out with her big Hawaiian eyes and looked at me and said, "I saw it 
 Maybe she didn't close her eyes.
 
 [00:37:59] Caller 5 (Mike):  
-I sure did. My wife says that she saw a very large Hawaiian float in through the window and stand at the foot of our bed. It was, to her - she said it was very pissed off. It was-
+I sure did. My wife says that she saw a very large Hawaiian float in through the window and stand at the foot of our bed. And it was, to her - she said it was very pissed off.
+
+[00:38:19] Art Bell:  
+Mm.
+
+[00:38:20] Caller 5 (Mike):  
+It was-
 
 [00:38:21] Art Bell:  
 A pissed-off Hawaiian.

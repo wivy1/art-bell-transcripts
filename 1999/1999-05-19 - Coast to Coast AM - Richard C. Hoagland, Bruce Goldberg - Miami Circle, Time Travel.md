@@ -281,7 +281,7 @@ Yes, I noticed you posted your bills.
 I posted the bills. Come on. I mean, this is America, right?
 
 [00:14:39] Art Bell:  
-It is.
+It is, yeah.
 
 [00:14:40] Richard C. Hoagland:  
 Money talks, and everybody- I mean, if there's such idiocy out there that I faked my heart attack, the quickest, simplest way is to simply put the bills and, you know, challenge these people to put up or shut up. If this is fake, fine. Then you pay the bill.
@@ -794,13 +794,13 @@ Yes.
 Well, doctor, I've really got to ask you about the classic paradox question. In other words, how can you change what is going to be without changing what's going to be?
 
 [00:45:17] Bruce Goldberg:  
-Okay, the classic analogy is killing the grandfather.
+Okay, the classic analogy is killing the grandfather and what happens to you.
 
 [00:45:20] Art Bell:  
-That's right. Yes, yes.
+That's right. That's right. Yes, yes.
 
 [00:45:22] Bruce Goldberg:  
-Here's what happens. Remember the concept of parallel universes. Hugh Everett III, Princeton University. You know, Princeton University is where Einstein worked for 30 years.
+And here's what happens. Remember the concept of parallel universes. Hugh Everett III, Princeton University. You know, Princeton University is where Einstein worked for 30 years.
 
 [00:45:29] Art Bell:  
 Yes.
@@ -1055,10 +1055,10 @@ If it's in the universe's plan, and if it's not going to be used against the com
 Well, isn't there that danger anyway?
 
 [01:04:18] Bruce Goldberg:  
-No, it's not a danger. I mean, you can get obsessed with anything. You can be compulsive shopping and watch the Home Shopping Network if you want. You know, I mean, people will do that. But I don't deal with people. I don't have- I treat obsessions, but I've never treated a patient who was obsessed with alpha levels and couldn't go to work or couldn't get on with their lives. If anything, these techniques allow them to get on with their lives because it removes a lot of the problems, the habits, the phobias, the procrastinations.
+No, it's not a danger. I mean, you can get obsessed with anything. You can be compulsive shopping and watch the Home Shopping Network if you want. You know, I mean, people will do that. But I don't deal with people. I don't have- I treat obsessions, but I've never treated a patient who was obsessed with alpha levels and couldn't go to work or couldn't get on with their lives. If anything, these techniques allow them to get on with their lives because it removes a lot of the problems, the habits, the phobias, the procrastinations, the-
 
 [01:04:40] Art Bell:  
-Watching the Home Shopping Channel? Oh, I'd rather be tossed into the Victorian age.
+Watching the Home Shopping Channel all d- I'd rather be tossed into the Victorian age.
 
 [01:04:46] Bruce Goldberg:  
 Have you any idea how many women out there? These are usually with all due respect, mostly housewives. Have you any idea how many women are compulsively spending $20,000, $30,000 a year on the Home Shopping Network?
@@ -2009,10 +2009,22 @@ Speak up, good and loud. Where are you?
 Sorry, I'm Andy. I'm from Indianapolis.
 
 [01:52:27] Art Bell:  
-Indianapolis. Okay.
+Indianapolis.
+
+[01:52:27] Caller 7 (Andy):  
+Okay.
+
+[01:52:28] Art Bell:  
+Yes.
 
 [01:52:28] Caller 7 (Andy):  
-Yes. I had a couple areas I wanted to look at. And I think they've been answered before. Mental illnesses as an alternate universe person.
+I had a couple areas I wanted to look at.
+
+[01:52:30] Art Bell:  
+All right.
+
+[01:52:31] Caller 7 (Andy):  
+And I think they've been answered before. Mental illnesses as an alternate universe person.
 
 [01:52:36] Bruce Goldberg:  
 Mm-hmm.

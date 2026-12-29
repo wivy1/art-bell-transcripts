@@ -2767,7 +2767,19 @@ Oh, big time. I'm pretty shocked to get on here, but I don't exactly want to be 
 You mean God
 
 [01:56:27] Caller 29:  
-Experiences. Yes, yes, sir. Based on experiences that I personally have had, within doing psychedelics.
+Experiences. Yes.
+
+[01:56:29] Art Bell:  
+Uh-huh.
+
+[01:56:29] Caller 29:  
+Yes, sir.
+
+[01:56:30] Art Bell:  
+Right.
+
+[01:56:31] Caller 29:  
+Based on experiences that I personally have had, within doing psychedelics.
 
 [01:56:40] Art Bell:  
 Wait a minute. Okay, so you're saying you believe in God based on the drugs you've done, or the experience? To be fair, the experience you had while on drugs.

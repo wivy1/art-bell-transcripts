@@ -752,7 +752,7 @@ That's right.
 It's hard to put a number, but you know, a gut feeling I would have is maybe you know 1 in 10 type zero civilizations fully make it to type one. And at that point, as type one, we're interesting. You know, other type two civilizations would want to make contact with us. We're mature. We're planetary. We're interesting to talk to.
 
 [01:15:44] Art Bell:  
-Would be possible that, in your opinion, that type zeros practically never make it to type ones without intervention?
+Would it be possible that, in your opinion, that type zeros practically never make it to type ones without intervention?
 
 [01:15:55] Michio Kaku:  
 Well, I'm not sure about intervention. You know, in my book, *Visions*, in... the last chapter talks about this transition. You know, because in the book I talk about DNA, I talk about computers, robots, artificial intelligence, and all the good things that could come out of technology.
@@ -1760,10 +1760,10 @@ Let me ask this for Sean in Yucca Valley: What happens to the paradigm of scient
 Well, a similar situation is happening with cold fusion.
 
 [03:05:54] Art Bell:  
-Yes.
+Yes. Yes.
 
 [03:05:55] Michio Kaku:  
-Yes. As you know, many scientists have said that they have found it. They can generate energy in a laboratory, and they're reputable scientists with long credentials. Other scientists have tried to reproduce that result, and they say they can't do it with equally strong credentials.
+As you know, many scientists have said that they have found it. They can generate energy in a laboratory, and they're reputable scientists with long credentials. Other scientists have tried to reproduce that result, and they say they can't do it with equally strong credentials.
 
 [03:06:11] Art Bell:  
 Producing almost fistfights in some areas.
@@ -1856,7 +1856,13 @@ Doctor, you work with the physics of time and space, and we talk about time trav
 No, I didn't.
 
 [03:13:20] Art Bell:  
-It involves this man who became enamored with a woman who had lived a century previous. And-
+It involves this man who became enamored with a woman who had lived a century previous.
+
+[03:13:29] Michio Kaku:  
+Uh-huh.
+
+[03:13:30] Art Bell:  
+And-
 
 [03:13:30] Michio Kaku:  
 Oh, was that with Christopher Reeve?
@@ -1868,7 +1874,13 @@ You got it.
 Ah, I saw that.
 
 [03:13:33] Art Bell:  
-All right, then you know where I'm going. Is it possible? And I know I probably ought not ask a hard scientist this question, but is it not possible that we know so little about our brains that, in fact, travel in time might ultimately be possible, not with a machine, not with enormous amounts of current that we can barely imagining imagine now that we could generate, but within our own brains?
+All right, then you know where I'm going.
+
+[03:13:36] Michio Kaku:  
+Mm-hmm. Right.
+
+[03:13:37] Art Bell:  
+Is it possible? And I know I probably ought not ask a hard scientist this question, but is it not possible that we know so little about our brains that, in fact, travel in time might ultimately be possible, not with a machine, not with enormous amounts of current that we can barely imagining imagine now that we could generate, but within our own brains?
 
 [03:14:02] Michio Kaku:  
 Well, the laws of physics on this question may be incomplete. The laws of physics that we do have, Einstein's theory, the quantum theory,

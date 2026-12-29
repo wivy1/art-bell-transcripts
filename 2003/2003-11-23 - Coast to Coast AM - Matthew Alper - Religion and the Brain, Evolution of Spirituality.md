@@ -461,7 +461,7 @@ What is it you're saying? Again, slowly.
 I borrowed my mom's car one night.
 
 [00:41:05] Art Bell:  
-Borrowed your mom's car.
+Borrowed your mom's car. Got it!
 
 [00:41:07] Caller 6 (James):  
 Oh, it's the car you're picking on the car.
@@ -1000,7 +1000,19 @@ You, your basis of a God, it's not founded in anything. All you can point to as 
 Indeed.
 
 [01:31:53] Matthew Alper:  
-You know. Indeed, but since you and we're all coming from this relative perspective that we take for granted as like the Bible.
+You know.
+
+[01:31:53] Art Bell:  
+Indeed, but since you-
+
+[01:31:54] Matthew Alper:  
+And we're all coming from this relative perspective
+
+[01:31:56] Art Bell:  
+Uh-huh.
+
+[01:31:57] Matthew Alper:  
+That we take for granted as like the Bible.
 
 [01:31:59] Art Bell:  
 Yes, but Matthew, since you brought up the book, then deal with the book. I mean, as much as you might want to believe, and I do, frankly, that I'm sure that it was changed, modified, rehashed, retranslated, whatever, and it may not have come to us word for word. But
@@ -1087,10 +1099,10 @@ Yes.
 And I discuss the unfortunate historical consequences of us being a religious animal, of having been wired with this religious impulse. Now, see, the thing is, maybe at the dawn of the emergence of man, when we were a small nomadic species that wandered the earth in these, you know, isolated nomadic communities, having these belief systems gave them a sense of hope, gave them a sense of relief from their anxieties, from this perpetual fear of death, of imminent death. It bonded communities by giving them a common belief system, a common set of values and customs and rituals that bonded them.
 
 [01:37:21] Art Bell:  
-And so, what's changed?
+And so, what's changed? I mean, I-
 
 [01:37:21] Matthew Alper:  
-I mean, therefore, brought us strength in numbers.
+Therefore brought us strength in numbers.
 
 [01:37:23] Art Bell:  
 Yeah. What's so then? What's changed? I mean, are you saying that the God part of the brain today is like the appendix of no use?
@@ -1171,13 +1183,13 @@ Science would write the rules.
 Right. So I believe. I believe, for instance, that the United States Constitution is probably one of the closest documents to based purely in social science.
 
 [01:42:33] Art Bell:  
-One little problem here, though, Matthew. Great on science, and I'm a firm believer. But too many times, Matthew, I pick up a story from the Associated Press, or I don't know whatever your favorite magazine is, or Nature, some scientific journal, and it starts out, scientists thought so and so. It has been thought by science for thousands of years that so and so.
+One little problem here, though, Matthew. Great on science, and I'm a firm believer. But too many times, Matthew, I pick up a story from the Associated Press, or I don't know whatever your favorite magazine is, or Nature, some scientific journal, and it starts out, scientists thought so and so. It has been thought by science for thousands of years that so and so. However-
 
 [01:42:59] Matthew Alper:  
-However, for thousands.
+Well, for thousands of years-
 
 [01:43:00] Art Bell:  
-However, now it has just been discovered that. I mean, that's the story of science.
+However, however now it has just been discovered that. I mean, that's the story of science.
 
 [01:43:06] Matthew Alper:  
 Okay. Okay. Well, first of all, the fundamentals of science don't get broken on a daily level. I mean, I think the last time that science took a fall was when it had to realize that the you know it had to embrace Copernicus's you know heliocentric vision.
@@ -1452,6 +1464,9 @@ Well, if evolution is no authority, then yeah, if evolution then has, if we've a
 [02:02:25] Matthew Alper:  
 Well, I can't say definitively whether we need it anymore. I know that it is part of our wiring. I know that therefore I believe that probably a large number of the species-I couldn't pinpoint a statistic-but I'm sure that a very large number of people will always need God. Will always need religion.
 
+[02:02:47] Art Bell:  
+But-
+
 [02:02:47] Matthew Alper:  
 It gives them a sense of hope. It gives them a sense of community. All of these things, which are essential to their mental survival, to their mental health.
 
@@ -1585,7 +1600,7 @@ I just like to pose three things, and I'll make them as concise and as speedily 
 Okay, but Matthew.
 
 [02:16:05] Matthew Alper:  
-Well, first of all, I mean, to me, that in itself is a ridiculous presumption. Watches don't make themselves, but there are things inherent in the molecular makeup, in the positive and negative charges that are inherent in all matter, that are also inherent in organic matter, in the macromolecules that make up life, that do link things together. All of a sudden, one molecule will, like glue, start to pull to the other one. The spring does not necessarily magnetically pull itself to the coil of a watchpiece. So to compare the two, to say if you shake up a chain of amino acids and all of a sudden have a one-celled organism doesn't necessarily mean that if you shake up the parts of a watch that you're going to end up having a functional timepiece.
+Well, first of all, I mean, to me, that in itself is a ridiculous presumption. Watches don't make themselves, but there are things inherent in the molecular makeup, in the positive and negative charges that are inherent in all matter, that are also inherent in organic matter, in the macromolecules that make up life, that do link things together. All of a sudden, one molecule will, like glue, start to pull to the other one. The spring does not necessarily magnetically pull itself to the coil of a watchpiece. So to compare the two, to say if you shake up a chain of amino acids and all of a sudden have a one-celled organism doesn't necessarily mean that if you shake up the parts of a watch that you're going to end up having a functional Timex.
 
 [02:16:49] Art Bell:  
 Caller,
@@ -1606,10 +1621,10 @@ Well, it's not really because they would take your phone card in hell. You know,
 Heaven gives you a phone card. You have communal privileges.
 
 [02:18:03] Art Bell:  
-I'm going to have to introduce you to some of the EVP people. East of the Rockies, you're on the air with Matthew Alper.
+I'm going to have to introduce you to some of the EVP people. East of the Rockies, you're on the air with Matthew Alper. Hi.
 
 [02:18:10] Caller 9 (Ben):  
-Hi. Howdy. Ben from Brookline.
+Howdy. Ben from Brookline.
 
 [02:18:13] Art Bell:  
 Brookline, Mass.
@@ -1801,13 +1816,13 @@ Well, first of all, I'd have to know all the variables involved, such as at what
 And the moment the master started coming home, the dog would react. And they
 
 [02:32:47] Matthew Alper:  
-Coming home from where?
+Coming home from where? From, from-
 
 [02:32:48] Art Bell:  
 From work.
 
 [02:32:49] Matthew Alper:  
-Feet away?
+Ten feet away?
 
 [02:32:50] Art Bell:  
 From work. No, from work. From work. In other words, they conducted a study in which they just suddenly sent somebody home to work while they were filming their dog, and they did it at a totally random time, and every time, Matthew, the dog reacted, it knew.

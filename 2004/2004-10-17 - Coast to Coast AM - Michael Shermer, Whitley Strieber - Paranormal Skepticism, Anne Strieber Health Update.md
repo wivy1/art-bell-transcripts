@@ -164,7 +164,13 @@ And those are the phone numbers. You know, I'm going to rely very heavily tonigh
 Hi. How you doing?
 
 [00:25:04] Art Bell:  
-I'm doing quite well, actually. Thank you. Who are you, and where are you?
+I'm doing quite well, actually.
+
+[00:25:05] Caller 4 (Linda):  
+Good.
+
+[00:25:06] Art Bell:  
+Thank you. Who are you, and where are you?
 
 [00:25:08] Caller 4 (Linda):  
 My name is Linda.
@@ -2026,13 +2032,13 @@ Well, no, there's more humane ways to handle it and deal with it. And cancers do
 I mean, but what if a doctor believes that, and for good reason, I might add, maybe even verifiable reason, that a patient who believes that they will get better by a giant percentage will, and a patient who thinks they're going to die is damn well going to die. And if there's a difference in belief, then it's on the doctor's side.
 
 [02:08:22] Michael Shermer:  
-Okay, I see your point. It's a good point. However, what about the patients who are told this by the doctors and they die anyway? So what are they supposed to think?
+Okay, I see your point. It's a good point. However, what about the patients who are told this by the doctors and they die anyway? So what are they supposed to think as they're dying?
 
 [02:08:31] Art Bell:  
-Well, one thing they don't complain.
+Well, for one thing, they don't complain.
 
 [02:08:32] Michael Shermer:  
-They don't have any bad thoughts.
+That I had bad thoughts?
 
 [02:08:33] Art Bell:  
 They don't bitch about it.
@@ -2320,7 +2326,19 @@ Well, I think there's something to it.
 I think it's fascinating as all get out that people are having these experiences, but I don't think they're any different than the demon haunted experiences.
 
 [02:25:07] Art Bell:  
-Well, you know, I've interviewed people like Travis Walton. You probably know that case. Yeah. Remarkable. And I interviewed Travis's boss, and there were others who, you know, they all saw this happen. They've taken lie detector tests. The story is pretty detailed, very specific, and backed up by everybody who was there. Do you look into that?
+Well, you know, I've interviewed people like Travis Walton.
+
+[02:25:10] Michael Shermer:  
+Uh-huh.
+
+[02:25:11] Art Bell:  
+You probably know that case.
+
+[02:25:12] Michael Shermer:  
+Yeah.
+
+[02:25:13] Art Bell:  
+Remarkable. And I interviewed Travis's boss, and there were others who, you know, they all saw this happen. They've taken lie detector tests. The story is pretty detailed, very specific, and backed up by everybody who was there. Do you look into that?
 
 [02:25:29] Michael Shermer:  
 I don't know that much about the Walton case. I mean, I saw the movie and I've read a few bits and pieces about it. You know, I'm skeptical of the lie detector test also. People can-it's really easy to beat the lie detector test.

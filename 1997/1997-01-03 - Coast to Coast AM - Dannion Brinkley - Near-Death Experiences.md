@@ -305,10 +305,13 @@ Your mom always tells you don't do that.
 Yeah, so they're talking and listening to someone who's just like them. This is what I went through. This is very stupid to talk on the phone during this thunder and lightning. And maybe I'm a little more. I was probably a little worse than most people because this is the way I grew up. I grew up fighting in the South. I grew up with machismo and who you could torture and how much you could torture them was a symbol of power or being a man. And then I entered the Vietnam era. I went off to war, and it appears as the more damage I did, the more patting on the back I got. The more the behavior pattern was reinforced, and so that my whole life was centered around how much damage I could do and what I could destroy, and in the course of that, I began to realize that that was the way the world really works. As you talk about politics and those kinds of issues, the way the world truly works is we're spiritual beings. We have a destiny set for us in a spiritual manner and in a spiritual way, and that that is the key and the center and focus of what we're doing. And as to heaven and hell, it's not that cut and dry. The most important issue that I can tell anyone listening to this part of our program is that number one, you don't die. Number two, you will lift out of your body. You will move down a tunnel. You will come into a place of light. You will be surrounded by light. You will be met by a relative or friends, and more importantly than anything, Art, you will have what's called the panoramic life review. That means that you will not only have a 360-degree panoramic life review. You will see and feel everything that you've ever done. You will witness it from a second person perspective, as though you were an empathetic friend watching yourself go through whatever you're going through. And then you will literally become every person that you've ever encountered, and you will feel the direct results of your interaction between you and that person. A lot of times, that can be hell.
 
 [00:33:02] Art Bell:  
-Boy, I was going to say I might rather go to the dentist. Hey, I wrote-
+Boy, I was going to say I might rather go to the dentist.
+
+[00:33:06] Dannion Brinkley:  
+Hey.
 
 [00:33:09] Art Bell:  
-You know, Dannion, I wrote a book about my life, and I had a whole chapter that I wrote on my regrets. And I'm telling you, partner, I probably don't have to tell you because you've done it. But when you sit down to write about the bad things that you've done in your life and the people you've hurt, it's- It is undescribably difficult, undescribably difficult.
+I wrote- You know, Dannion, I wrote a book about my life, and I had a whole chapter that I wrote on my regrets. And I'm telling you, partner, I probably don't have to tell you because you've done it. But when you sit down to write about the bad things that you've done in your life and the people you've hurt, it's- It is undescribably difficult, undescribably difficult.
 
 [00:33:34] Dannion Brinkley:  
 But also, too, this, Art-
@@ -345,6 +348,9 @@ This is how it works. What was so amazing to me is that you know I expected to g
 
 [00:42:14] Art Bell:  
 Of those, Dannion, who do you think is really on the right track?
+
+[00:42:20] Dannion Brinkley:  
+You.
 
 [00:42:21] Art Bell:  
 Well, thanks. But there are others. There certainly are others. Many who are into this research. Is there anybody that you would particularly cite other than me?
@@ -473,15 +479,22 @@ While you were there, you met with Zahi Hawass.
 Yes.
 
 [01:00:04] Art Bell:  
-And a bunch of other players, and you know the big battles, political battles that are going on between Hawass and so many Egyptologists here, that's right,
+And a bunch of other players, and you know the big battles, political battles that are going on between Hawass and so many Egyptologists here.
+
+[01:00:12] Dannion Brinkley:  
+John Anthony West and Graham Hancock and Robert Bauval and-
+
+[01:00:15] Art Bell:  
+That's right. Right.
+
+[01:00:17] Dannion Brinkley:  
+Yeah.
 
 [01:00:17] Art Bell:  
-Right,
-
-Exactly. And you sort of, in a way, got into the middle of that.
+Right. Exactly. And you sort of, in a way, got into the middle of that?
 
 [01:00:23] Dannion Brinkley:  
-I didn't sort of, in a way, you know me better than that. When I listened to all the conversations that went on, and in just one brief moment, I listened to a conversation, and someone started talking about the Edgar Cayce predictions,
+I didn't sort of, in a way, Art. You know me better than that. When I listened to all the conversations that went on, and in just one brief moment, I listened to a conversation, and someone started talking about the Edgar Cayce predictions,
 
 [01:00:38] Art Bell:  
 Right.
@@ -2329,13 +2342,10 @@ Hi. And like you, one of the most wonderful things about being able to come back
 And have as much fun here as you can possibly have.
 
 [03:05:49] Caller 14 (Beth):  
-Aho.
+Aho. Yeah.
 
 [03:05:49] Dannion Brinkley:  
-Yeah. Yeah.
-
-[03:05:50] Dannion Brinkley:  
-I mean, I know a lot of that, the Art Bell show, but the part I enjoy the most is that we are living in the most wondrous times.
+Yeah. I mean, I know a lot of that, the Art Bell show, but the part I enjoy the most is that we are living in the most wondrous times.
 
 [03:06:00] Dannion Brinkley:  
 The most wondrous, most interesting times.
@@ -2536,10 +2546,7 @@ No.
 No?
 
 [03:21:21] Caller 16 (Phil):  
-No.
-
-[03:21:22] Caller 16 (Phil):  
-I just think that Dannion's concerned with the middle class in America, the most affluent group probably in the whole world.
+No. I just think that Dannion's concerned with the middle class in America, the most affluent group probably in the whole world.
 
 [03:21:29] Dannion Brinkley:  
 Baby boomers, not the middle class.
@@ -2767,10 +2774,19 @@ Sure.
 And it's not some horrendous drug that causes you to go blind and make you rape and rob. It's not heroin or stuff like that. They know how big an illusion it is.
 
 [03:39:07] Art Bell:  
-What I'm an advocate of is the truth, and they're not telling the truth about marijuana, and they're not, in fact, generally telling the truth about anything.
+What I'm an advocate of is the truth, and they're not telling the truth about marijuana, and they're not, in fact, generally telling the truth. Let's go-
 
-[03:39:15] Art Bell:  
-I know. First-time caller line. You're on the air with Dannion Brinkley. Hello.
+[03:39:15] Dannion Brinkley:  
+About anything.
+
+[03:39:16] Art Bell:  
+I know. Well, first-time-
+
+[03:39:17] Dannion Brinkley:  
+Hey.
+
+[03:39:17] Art Bell:  
+First-time caller line. You're on the air with Dannion Brinkley. Hello.
 
 [03:39:20] Caller 17 (Deanne):  
 Hi, this is Deanne from San Diego.

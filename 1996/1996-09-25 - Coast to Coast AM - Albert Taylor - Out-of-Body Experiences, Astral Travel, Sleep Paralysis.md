@@ -1054,7 +1054,13 @@ Oh yeah. If you hear yourself snoring and you're conscious, I would say there's 
 Definitely, definitely.
 
 [01:18:27] Art Bell:  
-But you're still not really at that point out of your body. No. You're just sort of separated from your physical self. And
+But you're still not really at that point out of your body.
+
+[01:18:30] Albert Taylor:  
+No.
+
+[01:18:31] Art Bell:  
+You're just sort of separated from your physical self. And
 
 [01:18:34] Albert Taylor:  
 Correct, correct. And you're occupying. You're still occupying the same space as your physical body. But now it's time. Once you disconnect from the physical, then it's time to switch over your thinking and focus your thoughts on moving the astral form or the second body, as Robert Monroe will call it.
@@ -2368,7 +2374,19 @@ Never, never.
 All right. Anyway, you're on the air with Al.
 
 [03:07:42] Caller 8:  
-Great. Good evening, gentlemen. I was so excited to turn on the show tonight and find out what the topic is. It's something that I've been experiencing since I was about 16 years old, and you can't really talk to your friends about it. You know, I've spoken to my husband several times, and sometimes he raises an eyebrow, and I've kind of cut that a little bit. Right. But I've been having OBEs since I was about 16. Like I said, a couple times a month, and I wasn't quite sure what to do with them. And sometimes you get scared, and I didn't know a lot about it. And I want to say to I do have a couple questions, but I do want to tell people that many times I've had the dreaded paralysis, also scared the bejesus out of me. And sometimes I'd go straight through, and sometimes, you know, I would just be caught in that paralysis, and I really didn't know how they were connected. And then I started reading about astral projection, and you know, trying to get some answers. And I read the most important thing. I read that when the paralysis happens, calm down. Instead of trying to fight it, and you get frantic, and you want to wake up, and you want to move something, and it gets crazy. Right. Relax.
+Great. Good evening, gentlemen. I was so excited to turn on the show tonight and find out what the topic is. It's something that I've been experiencing since I was about 16 years old, and you can't really talk to your friends about it. You know, I've spoken to my husband several times, and sometimes he raises an eyebrow, and I've kind of cut that a little bit.
+
+[03:08:00] Albert Taylor:  
+Right.
+
+[03:08:00] Caller 8:  
+But I've been having OBEs since I was about 16. Like I said, a couple times a month.
+
+[03:08:07] Albert Taylor:  
+Mm-hmm.
+
+[03:08:07] Caller 8:  
+And I wasn't quite sure what to do with them. And sometimes you get scared, and I didn't know a lot about it. And I want to say to I do have a couple questions, but I do want to tell people that many times I've had the dreaded paralysis, also scared the bejesus out of me. And sometimes I'd go straight through, and sometimes, you know, I would just be caught in that paralysis, and I really didn't know how they were connected. And then I started reading about astral projection, and you know, trying to get some answers. And I read the most important thing. I read that when the paralysis happens, calm down. Instead of trying to fight it, and you get frantic, and you want to wake up, and you want to move something, and it gets crazy. Right. Relax.
 
 [03:08:49] Art Bell:  
 Right.
@@ -2386,7 +2404,22 @@ Well, Art, I can say this: before we spoke today or had this program, you didn't
 If I can trust you, how?
 
 [03:09:18] Caller 8:  
-Do you know how important that is? What you just said. I swear, I it's like magic. Okay, I tried to remember that before I went to bed, and I have them spontaneously so often. And you try to remember it, but you can't. You're too scared. Right. And about six months ago, the first time it was like I said, just like magic. I was paralyzed, and someone was coming towards me. That happens sometimes. I was so damn scared. I was panicking, and all of a sudden, I remembered what I read.
+Do you know how important that is? What you just said. I swear, I it's like magic. Okay, I tried to remember that before I went to bed, and I have them spontaneously so often.
+
+[03:09:30] Albert Taylor:  
+Mm-hmm.
+
+[03:09:31] Caller 8:  
+And you try to remember it, but you can't. You're too scared.
+
+[03:09:33] Albert Taylor:  
+Right.
+
+[03:09:33] Caller 8:  
+And about six months ago, the first time it was like I said, just like magic. I was paralyzed, and someone was coming towards me. That happens sometimes. I was so damn scared. I was panicking, and all of a sudden, I remembered what I read.
+
+[03:09:49] Albert Taylor:  
+Mm-hmm.
 
 [03:09:49] Caller 8:  
 Just, you know, just all of a sudden, I said, "Calm down, just calm down."

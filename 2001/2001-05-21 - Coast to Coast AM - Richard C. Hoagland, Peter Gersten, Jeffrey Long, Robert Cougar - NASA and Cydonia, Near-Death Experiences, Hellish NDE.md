@@ -269,10 +269,10 @@ Holy smokes!
 But we can't find it.
 
 [00:15:50] Art Bell:  
-But it's like-
+But-
 
 [00:15:53] Richard C. Hoagland:  
-Remember the story of the guy with the pony.
+It's like, remember the story of the guy with the pony?
 
 [00:15:56] Art Bell:  
 No. The guy with the pony.
@@ -1091,7 +1091,13 @@ Right, I understand. Oh, a pod house. It sounded like you were saying pot.
 One-room house.
 
 [01:20:08] Art Bell:  
-Pod house. I've got you. All right, but just to make that clear. Okay.
+Pod house. I've got you. All right.
+
+[01:20:11] Robert Cougar:  
+But just to make that clear.
+
+[01:20:15] Art Bell:  
+Okay.
 
 [01:20:15] Robert Cougar:  
 So he was. He what he was essentially looking at was keeping if it was an evil force he wanted to keep it trapped in the pod house, he had me go out and he sealed my pathway from this thing to not follow me as I went out, and that was the work he was doing from that level.

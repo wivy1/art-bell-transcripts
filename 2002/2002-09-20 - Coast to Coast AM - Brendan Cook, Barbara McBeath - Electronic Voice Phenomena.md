@@ -2072,7 +2072,13 @@ I think that house probably should have...
 For what? I just named him. No,
 
 [01:58:06] Art Bell:  
-I know. I can't say that I hear a lot of speed there, and I can't make out what I do hear. So I'll just put a big question mark by that one. But that is a child's voice. That's about all I can say. Yeah. Number 15.
+I know. I can't say that I hear a lot of speed there, and I can't make out what I do hear. So I'll just put a big question mark by that one. But that is a child's voice. That's about all I can say.
+
+[01:58:16] Barbara McBeath:  
+Mm-hmm.
+
+[01:58:17] Art Bell:  
+Yeah. Number 15.
 
 [01:58:20] Barbara McBeath:  
 This was recorded by Roger. We were at a cemetery, and he had said something funny. You'll hear Jenny laughing, and she's saying, "I think I'm going to go sit it back in the car because the mosquitoes were so bad." And this one is quite comical. You'll hear a woman. It's she sings so long.
@@ -2162,7 +2168,19 @@ Hold on, we're here at the top of the hour. There is no way that I understand it
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:05:46] Art Bell:  
-There is one particular cut I'm not going to identify right now, but I will before the hour's out that just is going to haunt me until the day I die that I've heard tonight. I guess it's different, you know, for everybody. We will allow GIS members Barbara and Brendan to answer your questions this hour. As soon as we go through the balance of what we've got to do, and that's a little bit here, so we'll get to it as quickly as we can. I know a lot of you have questions. How can you not after what you've heard? Creepy, creepy, creepy stuff. Once again, back to the Ghost Investigators Society, the GIS. Barbara McBeath and of course Brendan. And I don't know what to say. There really was one earlier that just will haunt me forever, and we'll come back to it this hour, but I guess we've got to get through what we can here. Number 16. Is that where we are? Number 16. All right. What can you tell me about it?
+There is one particular cut I'm not going to identify right now, but I will before the hour's out that just is going to haunt me until the day I die that I've heard tonight. I guess it's different, you know, for everybody. We will allow GIS members Barbara and Brendan to answer your questions this hour. As soon as we go through the balance of what we've got to do, and that's a little bit here, so we'll get to it as quickly as we can. I know a lot of you have questions. How can you not after what you've heard? Creepy, creepy, creepy stuff. Once again, back to the Ghost Investigators Society, the GIS. Barbara McBeath and of course Brendan. And I don't know what to say. There really was one earlier that just will haunt me forever, and we'll come back to it this hour, but I guess we've got to get through what we can here. Number...
+
+[02:06:49] Barbara McBeath:  
+Sixteen.
+
+[02:06:50] Art Bell:  
+Is that where we are? Number 16?
+
+[02:06:51] Barbara McBeath:  
+Yeah.
+
+[02:06:52] Art Bell:  
+All right. What can you tell me about it?
 
 [02:06:54] Brendan Cook:  
 All right. Well, this one was recorded in the cemetery, and it was recorded by GIS member Roger. And in this clip, you'll hear me say about every cemetery in northern Utah, and I'm referring to that we've probably been to every cemetery in northern Utah.

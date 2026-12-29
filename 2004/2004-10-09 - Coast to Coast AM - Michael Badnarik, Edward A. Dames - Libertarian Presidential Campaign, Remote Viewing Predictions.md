@@ -470,10 +470,10 @@ Well, absolutely. Those are the people who perpetrated the crime, and if they ar
 Yeah, that's right.
 
 [00:38:04] Michael Badnarik:  
-You know-
+You know, I, I-
 
 [00:38:04] Art Bell:  
-Speaking of that, neighboring fat lips. There's Iran and there's North Korea. Now, while we went after this country and now occupied at a high cost, which didn't have weapons of mass destruction. Iran is well on the way. I think North Korea is now said to have maybe six or seven atomic bombs. Michael, what's your expectation? Do you think that the United States, as represented by either one of the political parties, is going to go after these nations soon and next?
+Speaking of that, speaking of that, neighboring fat lips. There's Iran and there's North Korea. Now, while we went after this country and now occupied at a high cost, which didn't have weapons of mass destruction. Iran is well on the way. I think North Korea is now said to have maybe six or seven atomic bombs. Michael, what's your expectation? Do you think that the United States, as represented by either one of the political parties, is going to go after these nations soon and next?
 
 [00:38:36] Michael Badnarik:  
 I again, I don't have enough political savvy to know what the Democrats and Republicans are going to do. And I do recognize that there are other countries out there that have nuclear weapons, and it's not possible. It's not possible to prevent them from getting nuclear weapons. The only thing that we can do is to proceed with a foreign policy that's not going to trigger them into using it on us,
@@ -901,10 +901,10 @@ Uh huh. Well, nevertheless, I thought about you when I heard that. You know, I m
 Our sketches were specifically of the space shuttle.
 
 [01:17:26] Art Bell:  
-Well, we can do-
+Well-
 
-[01:17:27] Ed Dames:  
-Precision expert.
+[01:17:26] Ed Dames:  
+We can do precision expert sketches.
 
 [01:17:28] Art Bell:  
 Yeah, a shuttle would be involved in any evacuation of the ISS, right?
@@ -1078,7 +1078,13 @@ Or something like that. We picked up the target, and then we determine which one
 Is this done by, for example, assigning numbers to indexed points, increasingly magnified on a map? Is that what we're talking about?
 
 [01:32:04] Ed Dames:  
-Yes, I can see where you're going. I mean, I can be inside your head when you're talking like that, and I can see what you're thinking about. Essentially, that's not difficult to do. Yes, it's like that. With ever increasing magnification, this process does not take long. One viewer can do it and be 100% correct, and I mean 100% correct. But it is a good idea, even though you can get it right down to a natch stereoir position.
+Yes, I can see where you're going. I mean, I can be inside your head when you're talking like that, and I can see what you're thinking about. Essentially, that's not difficult to do. Yes, it's like that. With ever increasing magnification, this process does not take long. One viewer can do it and be 100% correct, and I mean 100% correct.
+
+[01:32:23] Art Bell:  
+Huh.
+
+[01:32:24] Ed Dames:  
+But it is a good idea, even though you can get it right down to a gnat's derriere position.
 
 [01:32:31] Art Bell:  
 Yes.
@@ -1378,7 +1384,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Many things are said after any Ed Dames appearance on this program, but there's one word that's never used. Whatever they say, and they say a lot, but they never say boring. All right, we're on to something obviously very big. What you're about to hear involves something these children said to John Mack in the video that Ed has seen of that, and it all winds into Project Starman. So, here we go. Set the set us up again with the children. John Mack was where, and how many children, and when was this? And
 
 [01:51:18] Ed Dames:  
-This was this particular event. This incident took place at a school, the Ariel School, near the capital of Zimbabwe, Harare. Right. Capital in- on September 16, 1994.
+This was this particular event. This incident took place at a school, the Ariel School, near the capital of Zimbabwe, Harare.
+
+[01:51:28] Art Bell:  
+Right.
+
+[01:51:29] Ed Dames:  
+Capital in- on Aug- on September 16, 1994.
 
 [01:51:33] Art Bell:  
 All right.
@@ -1639,7 +1651,7 @@ Huh. So is it your intent to locate and then walk through this stargate?
 My intent to present myself there. I don't- I think walk through is probably a misnomer. I don't think that kind of technology operates that way. I think just presenting oneself there. What I was going to do is just borrow one of your cats and kind of push it through. And if it doesn't come out, I'm going to run like hell.
 
 [02:09:41] Art Bell:  
-You leave my cat alone. My cat. My cats!
+You leave my cats alone. My cats. My cats!
 
 [02:09:45] Ed Dames:  
 You.
@@ -2071,10 +2083,10 @@ Yes, sir. Good morning. Where are you?
 This is George in St. Petersburg, Florida. I'm one of those many in support of Major Dames, having had the privilege of attending his remote viewing classes. How are you doing, Ed?
 
 [02:36:25] Ed Dames:  
-I'm doing fine. Hello, George.
+I'm doing fine. Hello, George. Are you wet?
 
 [02:36:27] Caller 5 (George):  
-Are you? I just had a question sitting here on my little artificial island, watching Earth changes come whipping by here in Florida.
+I just had a question sitting here on my little artificial island, watching Earth changes come whipping by here in Florida.
 
 [02:36:34] Art Bell:  
 Oh yeah.

@@ -964,7 +964,13 @@ You know, I recently moved, but when I was doing my research, I did live and I d
 How smart!
 
 [01:28:11] Daniel H. Wilson:  
-So what? What my house specialized in was really using non-invasive sensors, so sensors that don't bother people. And what I stuck to was anything that you can find in a public restroom. So when you stick your hand under the you know under the faucet and the water comes out. That's a sensor, you know. That's detecting your presence. So motion detectors, contact switches. I filled my house up with those, and then I put in a learning algorithm that could learn to spot when it was me, when it was my roommates, when it was just the dog. We tended to find that the dog would place itself equidistant between all the people in the house and just create this noisy data that was just awful because it was systematically noisy. It's pretty easy to get rid of noise if it's random, you know.
+So what? What my house specialized in was really using non-invasive sensors, so sensors that don't bother people. And what I stuck to was anything that you can find in a public restroom. So when you stick your hand under the you know under the faucet and the water comes out. That's a sensor, you know. That's detecting your presence.
+
+[01:28:34] Art Bell:  
+Sure.
+
+[01:28:35] Daniel H. Wilson:  
+So motion detectors, contact switches. I filled my house up with those, and then I put in a learning algorithm that could learn to spot when it was me, when it was my roommates, when it was just the dog. We tended to find that the dog would place itself equidistant between all the people in the house and just create this noisy data that was just awful because it was systematically noisy. It's pretty easy to get rid of noise if it's random, you know.
 
 [01:29:00] Art Bell:  
 Right.
