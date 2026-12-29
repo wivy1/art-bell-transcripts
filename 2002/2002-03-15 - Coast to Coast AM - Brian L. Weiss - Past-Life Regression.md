@@ -2092,7 +2092,13 @@ You get some into some like I don't know if it's Australopithecus or that kind o
 Maybe, maybe as human beings, we have no reference for memories of that sort.
 
 [02:49:09] Brian L. Weiss:  
-Exactly, but it's not. It's not through the genetic line. These regressions and past life memories are through the spiritual or soul line. So it doesn't go through the chromosomes. That's why you don't necessarily get chimps or dinosaur memories or wherever we evolved from.
+Exactly.
+
+[02:49:10] Art Bell:  
+Yeah.
+
+[02:49:10] Brian L. Weiss:  
+But it's not. It's not through the genetic line. These regressions and past life memories are through the spiritual or soul line. So it doesn't go through the chromosomes. That's why you don't necessarily get chimps or dinosaur memories or wherever we evolved from.
 
 [02:49:26] Art Bell:  
 Good. I wouldn't want to remember being a T. rex or something. Anyway, Wildcard Line, you're on the air with Doctor Weiss. Hello.

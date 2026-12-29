@@ -677,7 +677,13 @@ That's what I think.
 Clacking of rocks or something, something besides a vocalization.
 
 [00:57:00] Art Bell:  
-What about emotion or tone of that?
+What about emotion or-
+
+[00:57:05] Scott Nelson:  
+Oh.
+
+[00:57:05] Art Bell:  
+Tone of that?
 
 [00:57:07] Scott Nelson:  
 Sure, there's always that.

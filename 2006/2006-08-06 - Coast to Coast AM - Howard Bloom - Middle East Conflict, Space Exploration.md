@@ -1169,16 +1169,19 @@ You, of course, refer to manned access.
 Yes, manned access. That's like slicing my tendons. There was serious consideration of not repairing Hubble. That's like taking out my eye, for God's sake! And I'm speaking not just about me and my selfish desires. I'm speaking about hundreds of millions of other people. There is an insensitivity to our dreams right now in NASA that is chilling and killing, and it is driving people out. And it cannot do that for $17 billion. Give me vision.
 
 [01:50:01] Art Bell:  
-Well, I think it's a job of our leaders to provide vision, to provide actual leadership. I don't blame them entirely because the American public, Howard, has itself been lacking vision, and I'm not referring, for the most part, to listeners to this program because obviously they've got a lot of vision. You know, they're into this kind of subject matter and they have that vision. But by and large, the American public sort of gave up on space and said, "Look, let's spend the money at home. We need it at home." And that, you know, that politicians heard that, and it made it easy for them to do it. Now -
+Well, I think it's a job of our leaders to provide vision, to provide actual leadership. I don't blame them entirely because the American public, Howard, has itself been lacking vision, and I'm not referring, for the most part, to listeners to this program because obviously they've got a lot of vision. You know, they're into this kind of subject matter and they have that vision. But by and large, the American public sort of gave up on space and said, "Look, let's spend the money at home. We need it at home." And that, you know, that politicians heard that, and it made it easy for them to do it. Now, I-
 
 [01:50:39] Howard Bloom:  
-What caused that? The Challenger disaster, the two -
+What do you think caused that? The Challenger disaster, the two -
 
 [01:50:42] Art Bell:  
 That was part of it.
 
 [01:50:44] Howard Bloom:  
 Because you don't give up in the face of failure.
+
+[01:50:44] Art Bell:  
+That was part of it.
 
 [01:50:47] Art Bell:  
 I think that we have insufficiently explained to the American people the benefits of a robust space program.

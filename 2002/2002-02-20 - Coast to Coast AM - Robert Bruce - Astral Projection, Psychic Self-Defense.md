@@ -1292,10 +1292,10 @@ Really?
 Now, here the problem is: most people only have like a minute or two after they do a wake-induced OBE into the real time zone, which is the area of the astral, which is very close to the physical dimension, it's like a reflection of physical reality as it happens. Most people, that, that reality starts to erode. It's a very fluid, subjective environment. Now, so after most people get out a minute or two later, the doors were in the wrong places, and they leave their lounge room and they find they're in a park somewhere, and everything gets very confusing. It's what I call the Alice in Wonderland effect. But with training, and if you have enough energy, you can increase that time, the objective part of the OBE, to 10, 15, even 20 minutes. It's very difficult to go beyond that, but you could do some tests. I would have to set them up myself, because I know a lot of people have done tests on this in sleep labs. I think even Robert Monroe took part in a set of experiments on this in a sleep lab.
 
 [02:03:09] Art Bell:  
-That's correct. That's correct.
+That's correct. That's correct. Yes.
 
 [02:03:10] Robert Bruce:  
-Yes. Yes, where he was, and he had some success. And they had a young girl, there, a twelve-year-old, who had like ten times out of ten, 100% success. She would project. She's rigged up to monitors and meters, and she would project out and go through the door into the room opposite and read the numbers on the meters, and she got it ten times out of ten.
+Yes, where he was, and he had some success. And they had a young girl, there, a twelve-year-old, who had like ten times out of ten, 100% success. She would project. She's rigged up to monitors and meters, and she would project out and go through the door into the room opposite and read the numbers on the meters, and she got it ten times out of ten.
 
 [02:03:31] Art Bell:  
 Yes, I was honoured to be able to interview Robert Monroe before he passed, and boy, he was doing some very important work, wasn't he?

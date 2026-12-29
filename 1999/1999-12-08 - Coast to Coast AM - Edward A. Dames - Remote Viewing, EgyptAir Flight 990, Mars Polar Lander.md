@@ -671,7 +671,19 @@ Absolutely true. All right, hold on, Ed. We're at the bottom of the hour. My gue
 Oh, Whitley Strieber and myself have a co-authored book that is about to. Well, it's breaking all over the place. It's called The Coming Global Superstorm, and it has as its central theme, although it is, it's a researched work of fiction that's going to scare the hell out of you. And the scenario is a change, rapid, very rapid change in the North Atlantic current, which would produce storms at a level that you can't even imagine, and it's all told in this book in a dramatic form. And that's going to be hitting the newsstands, the bookstores, and you know Amazon. In fact, some people are actually beginning to see it now. The reason I mention this is because I have it in front of me, and I mentioned it yesterday. I'm going to mention it again right now. It's from the New York Times. It's called "Freezing Future," and it's from the New York Times News, Science and Technology, a section. And it reads: "There is now alarming evidence that Europe is facing an ice age. The ocean currents that give Europe its mild climate are changing. Scientists have found evidence that global warming may cause a big freeze by switching off a current called the North Atlantic Drift. Several teams have found signs that the current that brings warm water to the northwest of Europe from the Gulf Stream is being disrupted by a growing amount of fresh water entering the Arctic Ocean. This increase is a result of changes attributed to global warming, melting ice, increased rainfall, and changing wind patterns. The North Atlantic Drift is part of a global conveyor belt that, in effect, brings warm surface water from the Gulf of Mexico to Northwest Europe, and then sends cold deep water back." Now, without getting too technical on you, it's because of all the new fresh water. A scientist recently announced that measurements made of the Arctic ice cap reveal that over the last two decades, we now have 20%. I repeat, 20%, no, correction, 40% less ice than we had two decades ago. Now, what does that mean? That means all of that fresh water is now part of the Arctic Ocean, and coming down, and coming down, and coming down. We know in the Antarctic, the ice sheets are melting. A couple have already broken off. There is danger to the remaining ones. There is some extremely serious environmental. What's the right word? A potentially catastrophic events underway. underway right under our very noses, and so I want to ask Ed about this, and I know that it kind of goes to his Millennium Project, and it looks at what's going to happen environmentally to us. And Ed, these are pretty serious things that are going on. To imagine 40% of the Arctic ice is gone, gone, gone. To imagine the ozone is thinning now at an extremely alarming rate over Europe presently. Things on Earth are changing rapidly, and obviously remote viewing would have a place trying to tell us what's going to happen.
 
 [00:50:16] Edward A. Dames:  
-I think that anybody that masters technology and multilingual skills is at a great advantage, has a great leg up on others. That or that masters this and looks at health, survival, one's one spirituality, spends the time doing that rather than than Las Vegas is is has a great advantage in terms of quality of life. I'm sure. And life is pretty short, so sure is. But our Millennium Project, PsiTech's New Millennium Project, has nothing to do with what I'm about to talk about, which is just which follows what you were just saying about the upcoming geophysical events, and I'll cover that. But there's no need to really discourse on it too much more in the future because we've reached the point where it's here already. So I'll talk about that.
+I think that anybody that masters technology and multilingual skills is at a great advantage, has a great leg up on others. That or that masters this and looks at health, survival, one's one spirituality, spends the time doing that rather than than Las Vegas is is has a great advantage in terms of quality of life.
+
+[00:50:45] Art Bell:  
+I'm sure.
+
+[00:50:46] Edward A. Dames:  
+And life is pretty short, so-
+
+[00:50:48] Art Bell:  
+Sure is.
+
+[00:50:49] Edward A. Dames:  
+But our Millennium Project, PsiTech's New Millennium Project, has nothing to do with what I'm about to talk about, which is just which follows what you were just saying about the upcoming geophysical events, and I'll cover that. But there's no need to really discourse on it too much more in the future because we've reached the point where it's here already. So I'll talk about that.
 
 [00:51:17] Art Bell:  
 Yeah, you're really right. It is here. It's happening now.
@@ -749,7 +761,7 @@ As a system, as a system itself, as a living system. Yes. Now I wish I didn't ha
 Well, the American native says and knows this, so I'm not surprised to hear you say it, Ed. Hold on, we'll be right back. Make a great holiday gift, and yes, we have Ed Dames in the newsletter as well, and the Somewhere in Time photographs. The brand new newsletter just got to me. Really cool, Ed. Welcome back, and I've got several questions that I know you're not going to be able to answer, but I want to finish up on the geophysical changes that we face in the very, very near term. A lot of people, Ed, are going to freak out about this kind of thing, and so what do you say to them?
 
 [01:02:58] Edward A. Dames:  
-I say to them reassess the priorities in their lives.
+I say to them to reassess the priorities in their lives.
 
 [01:03:04] Art Bell:  
 Yeah, that's a good thing to say to them.

@@ -334,10 +334,16 @@ Like a really nice guy.
 Are you without a soul? Are you a person without a soul?
 
 [00:22:38] Caller 3:  
-Oh no, we got a soul. We got a soul. You got a soul. I got a soul.
+Oh no, we got a soul.
+
+[00:22:39] Art Bell:  
+Uh-huh.
+
+[00:22:39] Caller 3:  
+We got a soul. You got a soul. I got a soul.
 
 [00:22:41] Art Bell:  
-Good. All right. Good. Do you occasionally shape shift into something else?
+Uh-huh. Good. All right. Good. Do you occasionally shape shift into something else?
 
 [00:22:47] Caller 3:  
 I, you know, I thought about it, and then I just thought that's just insane.

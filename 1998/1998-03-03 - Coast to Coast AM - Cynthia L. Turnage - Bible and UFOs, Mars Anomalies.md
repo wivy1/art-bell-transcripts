@@ -302,7 +302,13 @@ Well, most of the people liked it. Alvin definitely liked it. The tall Nordic fe
 What happened?
 
 [00:13:51] Cynthia L. Turnage:  
-And well, he was abducted. First, he began to see these UFOs around his house, and he was just a Brazilian farmer, and he'd be out working on his tractor and everything, and then he'd see these UFOs. Eventually, he got abducted and taken aboard a spacecraft, and these beings that abducted him, they appeared to be manlike, but they were wearing spacesuits, and all he could see was their eyes. There were about five of them. They were about five feet tall. They took him on board the ship. They gave him a medical examination. They stripped his clothes off. They sponged him down with like a purple liquid. They took him to a little round circular room and they threw him naked inside the room. The door shut and then this gas came in there and it made Antonio real sick and he threw up. And then after he threw up, he felt better. Well, a few minutes later, this beautiful alien woman comes striding in the door and she's about four and a half feet tall. She had real pure white skin, pure white hair. He said she had blood red pubic hair. Her eyes were real exotic and they kind of slanted upward and she. After she came in, she began to make sexual advances to Antonio.
+And well, he was abducted. First, he began to see these UFOs around his house, and he was just a Brazilian farmer, and he'd be out working on his tractor and everything, and then he'd see these UFOs. Eventually, he got abducted and taken aboard a spacecraft, and these beings that abducted him, they appeared to be manlike, but they were wearing spacesuits, and all he could see was their eyes. There were about five of them. They were about five feet tall. They took him on board the ship. They gave him a medical examination. They stripped his clothes off. They sponged him down with like a purple liquid. They took him to a little round circular room and they threw him naked inside the room. The door shut and then this gas came in there and it made Antonio real sick and he threw up. And then after he threw up, he felt better. Well, a few minutes later, this beautiful alien woman comes striding in the door and she's about four and a half feet tall. She had real pure white skin, pure white hair. He said she had blood red pubic hair. Her eyes
+
+[00:14:57] Art Bell:  
+Wow.
+
+[00:14:57] Cynthia L. Turnage:  
+were real exotic and they kind of slanted upward and she. After she came in, she began to make sexual advances to Antonio.
 
 [00:15:05] Art Bell:  
 But he had just thrown chunks. I mean, how?
@@ -470,7 +476,13 @@ It's on its way back. I've calculated when it'll be here, 2060 AD. That's based 
 Well, I won't be here. Well, I might be. Actually, you know, I had a doctor on the other night who said if we can all hang in there another 30 years, and he's a scientist, full M.D., that we will be immortal, virtually immortal.
 
 [00:22:49] Cynthia L. Turnage:  
-Well, I believe that because you know they've been talking about the immortality gene and cancer and trying to use that to immortalize cells. I can tell you one even better than that though. A guy here in Texas went over to Iraq before things got too hot to go over there. He dug up a clay tablet. The clay tablet had a little vial in it, and it said on it, "From the abode of a god or house of a god." He took the little vial and brought it back to the United States and tested this liquid that was in it, and he had to use a dark field microscope. But it had these little cross-like, tiny little things. I call them nanobots. They were so tiny; they're little machines.
+Well, I believe that because you know they've been talking about the immortality gene and cancer and trying to use that to immortalize cells.
+
+[00:22:57] Art Bell:  
+That's right.
+
+[00:22:57] Cynthia L. Turnage:  
+I can tell you one even better than that though. A guy here in Texas went over to Iraq before things got too hot to go over there. He dug up a clay tablet. The clay tablet had a little vial in it, and it said on it, "From the abode of a god or house of a god." He took the little vial and brought it back to the United States and tested this liquid that was in it, and he had to use a dark field microscope. But it had these little cross-like, tiny little things. I call them nanobots. They were so tiny; they're little machines.
 
 [00:23:29] Art Bell:  
 Yes.
@@ -1373,7 +1385,19 @@ The Holy Bible Is an Extraterrestrial Transmission.
 Lots of guts for that.
 
 [01:07:52] Cynthia L. Turnage:  
-I'm not scared of anybody, and I'm not. I don't care what anybody thinks about me. All I'm saying is that I put all this evidence together. This is what it appears to be to me. I document everything with footnotes, and I show you exactly which books I got my information out of, so that I can present my argument like an attorney would who's trying a case. And then a person can look at it, and the people that have all read my books so far, they love them. I haven't had a single complaint.
+I'm not scared of anybody, and I'm not. I don't care what anybody thinks about me. All I'm saying is that I put all this evidence together. This is what it appears to be to me. I document everything with footnotes, and I show you exactly which books I got my information out of,
+
+[01:08:07] Art Bell:  
+Mm-hmm.
+
+[01:08:07] Cynthia L. Turnage:  
+so that I can present my argument like an attorney would who's trying a case.
+
+[01:08:12] Art Bell:  
+Nope.
+
+[01:08:12] Cynthia L. Turnage:  
+And then a person can look at it, and the people that have all read my books so far, they love them. I haven't had a single complaint.
 
 [01:08:20] Art Bell:  
 All right, west of the Rockies, you're on the air with Cynthia Turnage, under siege. Wait a minute, I didn't push the button. There you go, west of the Rockies. Now you're on the air with Cynthia Turnage. Hi.
@@ -2456,10 +2480,22 @@ What is it? In Mesa, Arizona, you don't change your clocks.
 Nope.
 
 [01:57:11] Art Bell:  
-Oh, that's right. All of Arizona, you don't change your clocks. Yeah. That's right. You guys are the correct ones, and we're all out to lunch. We should join you.
+Oh, that's right. All of Arizona, you don't change your clocks.
+
+[01:57:14] Caller 22 (Herb):  
+Yeah.
+
+[01:57:14] Art Bell:  
+That's right. You guys are the correct ones, and we're all out to lunch. We should join you.
 
 [01:57:19] Caller 22 (Herb):  
-Well, when the sun doesn't, you know, go drastically one way or the other. Anyway, well, it could be, you know, you say that these people that all the ones that are different, it could be that they, you know, they come out at night.
+Well, when the sun doesn't, you know, go drastically one way or the other.
+
+[01:57:24] Art Bell:  
+Anyway.
+
+[01:57:25] Caller 22 (Herb):  
+Well, it could be, you know, you say that these people that all the ones that are different, it could be that they, you know, they come out at night.
 
 [01:57:38] Art Bell:  
 Nocturnal.

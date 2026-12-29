@@ -1938,7 +1938,13 @@ I know, and unfortunately, it gives some credence to what part of what at least 
 Yeah, yeah, I could sort of buy that. It just wasn't clearly, you know,
 
 [01:21:20] Art Bell:  
-Succinctly succinctly laid out for you. Yes. All right. Thank you very much. On the other hand, folks, Stan, as I said, is 80 years old, and is from the backwoods in Oregon. Has lived there all his life. Is not a complicated person. Is not a well-to-do person. And I think believes every word of what he was saying. much I will give him. But the way it was laid out, with just literally every aspect of the metaphysical and alien world, and we didn't even get to the Socorro crash and the six-fingered creatures, but he reached into sort of every metaphysical bucket that's sitting out there right now, and I guess that's what did it for me. 
+Succinctly succinctly laid out for you.
+
+[01:21:22] Caller 16:  
+Yeah.
+
+[01:21:23] Art Bell:  
+Yes. All right. Thank you very much. On the other hand, folks, Stan, as I said, is 80 years old, and is from the backwoods in Oregon. Has lived there all his life. Is not a complicated person. Is not a well-to-do person. And I think believes every word of what he was saying. much I will give him. But the way it was laid out, with just literally every aspect of the metaphysical and alien world, and we didn't even get to the Socorro crash and the six-fingered creatures, but he reached into sort of every metaphysical bucket that's sitting out there right now, and I guess that's what did it for me. 
 
 First-time caller line, you're on the air. Hello. Hello there. Wild card line, you're on the air. Good morning. Evening.
 
@@ -2142,13 +2148,19 @@ Could you?
 Mm-hmm.
 
 [01:30:29] Art Bell:  
-Well, we just tried real hard.
+Well, we just tried real hard for the last couple hours.
 
-[01:30:30] Caller 19:  
+[01:30:32] Caller 19:  
 I'm just pulling your leg.
 
 [01:30:33] Art Bell:  
-Yeah, I know. That was great. I know. Actually, in its own way, it was classic.
+Yeah, I know.
+
+[01:30:34] Caller 19:  
+That was great.
+
+[01:30:34] Art Bell:  
+I know. Actually, in its own way, it was classic.
 
 [01:30:39] Caller 19:  
 I think a lot of his problem, like you said, he only has a seventh degree or seventh degree, seventh grade education, and I think that gave him a lot of trouble. He wasn't very

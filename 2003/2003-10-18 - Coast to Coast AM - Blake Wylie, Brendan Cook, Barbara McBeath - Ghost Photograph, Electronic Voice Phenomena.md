@@ -560,7 +560,13 @@ Well, I mean, the actual photo almost looks like the entity suspended from the c
 Yes. Yes, it does, doesn't it? And so it again it brings up the question of, you know, what form or perhaps many forms. I mean, these may have previously been human beings, these shadow people. They may be interdimensional creatures of some sort. Those that share the world with us now, who knows? But one thing's for sure, it seems to point toward something more than we understand as human beings. Something more than we can prove. You know, religion is all faith-based, and you have to have faith, and that means believing in something that really isn't. Well, I believe that we have some existence after we die, but I don't know what kind. Your work seems to point toward one possibility, a shadow photograph, another. Did you see the ghost photograph?
 
 [01:07:56] Barbara McBeath:  
-Yes, that's a great photograph, also.
+Yes.
+
+[01:07:57] Art Bell:  
+Yeah.
+
+[01:07:57] Barbara McBeath:  
+That's a great photograph, also.
 
 [01:07:59] Art Bell:  
 Indeed, it is. Yes. All right. Well, back to what you do, recording the voices of those who may take those sort of apparitional appearances. So, so number three here again, done in a funeral director's home, huh?

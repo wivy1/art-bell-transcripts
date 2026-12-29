@@ -201,7 +201,13 @@ Power test equipment that they use to test the big pole.
 Gotcha.
 
 [00:34:58] Caller 3 (Kurt):  
-Right, but the lady in the office I was talking to her, and there was another lady that I didn't know that was like a temporary employee. And I asked her what's what the deal was. And said, Well, she's been here for the last six months working on Y2K stuff. And I said, Well, what do y'all think about this Y2K thing? And I was in an office of about 20 people with open cubicles, and it was just like the E. F. Hutton commercial. When E. F. Hutton speaks, everyone listens. Yeah. Even the birds quit singing on the commercial.
+Right, but the lady in the office I was talking to her, and there was another lady that I didn't know that was like a temporary employee. And I asked her what's what the deal was. And said, Well, she's been here for the last six months working on Y2K stuff. And I said, Well, what do y'all think about this Y2K thing? And I was in an office of about 20 people with open cubicles, and it was just like the E. F. Hutton commercial. When E. F. Hutton speaks, everyone listens.
+
+[00:35:24] Art Bell:  
+Yes.
+
+[00:35:24] Caller 3 (Kurt):  
+Even the birds quit singing on the commercial.
 
 [00:35:26] Art Bell:  
 Yeah, yeah, yeah.
@@ -579,7 +585,13 @@ Jack, Jack, Jack, hold this story. It's too good. We're at the bottom of the hou
 Yes, indeed. My guest is Jack Anderson, the columnist, Jack Anderson, the troublemaker, Jack Anderson. It's a real honor to have him here. He'll be right back. This is part of the song that I like. Isn't that nice? Anyhow, we'll be right back. I cannot resist this, and therefore I'm going to read it. It's in the prologue to Jack's book, which is called, by the way, Peace, War, and Politics: An Eyewitness Account. I got to read a little of this. I just have to. I looked up from my desk one day in December of '71. Was confronted by the ashen face of Jeb Stuart Magruder, special assistant to President Nixon. It was not often that any of this president's men darkened my doorway. This is Jack speaking. Magruder fidgeted a moment, and then, in measured words, explained his mission. He'd come about a possible misunderstanding at the White House. Gordon Liddy, now a talk show host, one of the notorious White House plumbers might be under the mistaken impression that Richard Nixon wanted me, Jack Anderson, dead. Magruder explained that he had complained at a staff meeting about some columns that I had written that were somewhat embarrassing to the president. Unappreciative White House reviews were common enough in those days, but following this particular review session, Magruder had added, "Quote: Listen to this now. The president sure would like to get rid of that guy." End quote. Liddy, at that point, had abruptly stood up and walked out of the meeting. Now Magruder thought nothing of the characteristic Liddy exit-no explanations, no goodbyes. That's Liddy, all right. But moments later, his assistant Bob Reisner rushed breathlessly into the office with a look of humor on his face and said, "Did you tell Liddy to kill Jack Anderson?" Reisner blurted out, "Liddy just walked by my desk and said you told him to rub out Jack Anderson, rub out Jack Anderson." My God, Magruder gasped. Get him back in here. So they stopped Liddy before he got out of the building, and Magruder told him that "quote get rid of" had simply been a figure of speech. Liddy sniffed with contempt. "Where I come from," he said, "that means a rub out." With Liddy, it was best to be specific. Is that that for real, huh?
 
 [01:03:07] Jack Anderson:  
-I was amazed to see Magruder. The White House staff people had been ordered to keep away from me. As you said, I was always in trouble. At least I tried to be. I worked at it and had some success at keeping in trouble. And Magruder told me this story, and I did. The way I protected myself, frankly, would be to go to another government agency that didn't like the White House and get them to conduct an investigation of the White House. So I went up on the hill, and I got Frank Church, Democratic Senator from Idaho, to conduct an investigation of G. Gordon Liddy, and he brought witnesses in, took more testimony, found that G. Gordon Liddy and E. Howard Hunt, these are the two guys who were in the White House basement. Yep. They had a sign on their wall, my name on their wall, to inspire them on against the foe in their basement hideout. And according to Frank Church's investigation, they had gone to a CIA doctor by the name of Edward Gunn.
+I was amazed to see Magruder. The White House staff people had been ordered to keep away from me. As you said, I was always in trouble. At least I tried to be. I worked at it and had some success at keeping in trouble. And Magruder told me this story, and I did. The way I protected myself, frankly, would be to go to another government agency that didn't like the White House and get them to conduct an investigation of the White House. So I went up on the hill, and I got Frank Church, Democratic Senator from Idaho, to conduct an investigation of G. Gordon Liddy, and he brought witnesses in, took more testimony, found that G. Gordon Liddy and E. Howard Hunt, these are the two guys who were in the White House basement.
+
+[01:04:08] Art Bell:  
+Yep.
+
+[01:04:08] Jack Anderson:  
+They had a sign on their wall, my name on their wall, to inspire them on against the foe in their basement hideout. And according to Frank Church's investigation, they had gone to a CIA doctor by the name of Edward Gunn.
 
 [01:04:31] Art Bell:  
 That's a great name. CIA man.
@@ -1053,7 +1065,19 @@ Art, history has got to report because it's true that Ronald Reagan ended World 
 Now I believe that
 
 [01:31:27] Jack Anderson:  
-that has got to be the biggest event in human history. They ended he ended the 45-year Cold War, which was really World War III, and he did it without firing a shot. And I know about it because I worked with him. He founded, at my suggestion, the Young Astronauts. We got about 2 million young astronauts around the world, and he told me that he had deliberately. Any time I wanted to get information, I would just tell him. He loved the young astronauts, and I'd tell him I had young astronaut business, and I'd get into the White House, and we'd chat. And he told me that he had. You of course know about Star Wars. Well, the purpose of Star Wars, the real purpose of Star Wars, was not to build a missile that could shoot down missiles, though they hoped to do that. But that was not the real purpose. No. The real purpose was to bankrupt the Soviet Union.
+that has got to be the biggest event in human history. They ended he ended the 45-year Cold War, which was really World War III, and he did it without firing a shot. And I know about it because I worked with him. He founded, at my suggestion, the Young Astronauts. We got about 2 million young astronauts around the world, and he told me that he had deliberately. Any time I wanted to get information, I would just tell him. He loved the young astronauts, and I'd tell him I had young astronaut business, and I'd get into the White House, and we'd chat. And he told me that he had. You of course know about Star Wars. Well, the purpose of Star Wars, the real purpose of Star Wars, was not to build a missile that could shoot down missiles, though they hoped to do that.
+
+[01:32:29] Art Bell:  
+Yes.
+
+[01:32:29] Jack Anderson:  
+But that was not the real purpose.
+
+[01:32:30] Art Bell:  
+No.
+
+[01:32:30] Jack Anderson:  
+The real purpose was to bankrupt the Soviet Union.
 
 [01:32:36] Art Bell:  
 And it did.
@@ -1665,7 +1689,13 @@ TV series. We were sort of a Washington M\*A\*S\*H, an irreverent group of repor
 Why I'm asking because that sitcom was very, very blunt.
 
 [02:09:19] Art Bell:  
-Yeah. Well, all right. If there is a movie done on your life, inevitably, you know, just like Winchell, they'll do one on your life. They may. Would you? Can you imagine what kind of movie that would be?
+Yeah. Well, all right. If there is a movie done on your life, inevitably, you know, just like Winchell, they'll do one on your life.
+
+[02:09:27] Jack Anderson:  
+They may.
+
+[02:09:30] Art Bell:  
+Would you- can you imagine what kind of movie that would be?
 
 [02:09:34] Jack Anderson:  
 Well, it depends on who does it. We had a great operation.
@@ -1767,7 +1797,13 @@ Came over. He visited with my grandkids.
 Absolutely.
 
 [02:14:30] Jack Anderson:  
-My 12-year-old Chris gave him a golf ball and said, "Mr. President, would you accept this?" He didn't charge him 50 cents. He figured this is the president. I'm not going to charge him 50 cents. And so Clinton took the golf ball and said, "Yes, I'll take it. If you'll accept these from me," and he gave him two back. Typical Democrat, I should add. But he gave him two golf balls. This is also Clinton. Yeah. This is. I have talked to Republicans who were who hated the very sight of Bill Clinton, who have gone to the White House and met him, and been completely charmed. He's a charmer.
+My 12-year-old Chris gave him a golf ball and said, "Mr. President, would you accept this?" He didn't charge him 50 cents. He figured this is the president. I'm not going to charge him 50 cents. And so Clinton took the golf ball and said, "Yes, I'll take it. If you'll accept these from me," and he gave him two back. Typical Democrat, I should add. But he gave him two golf balls. This is also Clinton.
+
+[02:15:05] Art Bell:  
+Yeah.
+
+[02:15:05] Jack Anderson:  
+This is- I have talked to Republicans who were who hated the very sight of Bill Clinton, who have gone to the White House and met him, and been completely charmed. He's a charmer.
 
 [02:15:22] Art Bell:  
 Well, do you really think that in America today we could elect a president who was bluntly honest, told the truth? Would such a person be electable, or is lying a prerequisite to becoming president of the United States?
@@ -2001,13 +2037,19 @@ Or it will lose us,
 Or we're going to lose. What do you think about the UFOs?
 
 [02:33:52] Art Bell:  
-Well, Jack, I've seen two of them, and
+Well, Jack, I've seen two of them, and that-
 
 [02:33:56] Jack Anderson:  
-That you have actually seen them? I've never seen any.
+You have actually seen them? I've never seen any.
 
 [02:33:59] Art Bell:  
-Directly above my head, Jack. I live out here in the desert, about actually 20 miles from Death Valley, and near Area 51.
+Directly above my head, Jack. I live out here in the desert, about actually 20 miles from Death Valley, and near-
+
+[02:34:06] Jack Anderson:  
+Oh.
+
+[02:34:07] Art Bell:  
+Near Area 51.
 
 [02:34:08] Jack Anderson:  
 Oh, that in that kind of area, you are more likely to see them.
@@ -2310,7 +2352,7 @@ Any chance?
 Slow down.
 
 [02:58:41] Jack Anderson:  
-I can only conclude that there. Yeah. One of my problems is that there are so darn many Jack Andersons. He's got somebody else because the things that he is saying have nothing to do with me. I have not done the things that he says that I have done. I did go see Garrison during my investigation of the Kennedy assassination.
+I can only conclude that there- You know, one of my problems is that there are so doggone many Jack Andersons. He's got somebody else because the things that he is saying have nothing to do with me. I have not done the things that he says that I have done. I did go see Garrison during my investigation of the Kennedy assassination.
 
 [02:59:06] Art Bell:  
 And your conclusion?

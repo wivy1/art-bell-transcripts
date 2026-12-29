@@ -722,13 +722,25 @@ Yes, sir.
 Every one of these aircraft that the U.S. has ever built, these airliners, all are basically have the same fuel design that the 747 Flight 800 had, and they all use empty or near empty center wing tanks at one point or another, depending on what routes they fly.
 
 [01:27:17] Art Bell:  
-Why? Maybe you can help me out right now. This was an aircraft headed from New York to Paris.
+Why? Maybe you can help me out right now. This was an aircraft headed from New York-
+
+[01:27:23] William S. Donaldson:  
+Right.
+
+[01:27:23] Art Bell:  
+To Paris.
 
 [01:27:24] William S. Donaldson:  
 Right.
 
 [01:27:25] Art Bell:  
-Right. That's a 3,000 mile, roughly journey, I think, across the Atlantic.
+That's a 3,000 mile, roughly journey,
+
+[01:27:28] William S. Donaldson:  
+Right.
+
+[01:27:29] Art Bell:  
+I think, across the Atlantic.
 
 [01:27:31] William S. Donaldson:  
 Right.

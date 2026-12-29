@@ -674,7 +674,7 @@ Oh yes, yes indeed, yes.
 And don't we eat veal?
 
 [01:40:59] Art Bell:  
-Well, yes.
+Well, yes. Of course.
 
 [01:41:01] Roger Leir:  
 So a cow is not necessarily going to make it through a lifetime where he's going to be or she is going to be leisurely grazing in the pasture. He may be eaten by the time he's a kid.
@@ -737,7 +737,7 @@ Not the greatest thing in the world.
 I know. All right. So anyway, again, this question: Have you talked to people who have had the implants and have they had anything to say about the way it is seemingly apparent, you know, apparently affecting their lives, or maybe it isn't at all?
 
 [01:42:54] Roger Leir:  
-Well, that's my point. It isn't.
+Well, that's my point. It isn't at all.
 
 [01:42:56] Art Bell:  
 Okay, you're hitting, Doctor. You're hitting touch tones once in a while by mistake.

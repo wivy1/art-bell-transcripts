@@ -110,7 +110,13 @@ Well, you know, are you aware of the bullwhip lightning shot that just was prett
 I think I've seen a bullwhip lightning shot.
 
 [00:16:37] Caller 1:  
-Yeah, like a bullwhip lightning. But we broke the news on that. We interviewed the guy that shot it.
+Yeah, like a bullwhip lightning.
+
+[00:16:39] Art Bell:  
+But-
+
+[00:16:39] Caller 1:  
+We broke the news on that. We interviewed the guy that shot it.
 
 [00:16:42] Art Bell:  
 Wait a minute! Wait, wait, who's we?
@@ -697,10 +703,22 @@ And actually, you know what? And you've been talking about time travelers. Well,
 See, that's not a line you toss out like that. "Hey, I kind of got a time machine in my backyard."
 
 [00:41:41] Caller 6 (Peter):  
-Well, I can't time travel, but I can look back through time. I've got a 10-inch telescope.
+Well,
+
+[00:41:41] Art Bell:  
+All right.
+
+[00:41:41] Caller 6 (Peter):  
+I can't time travel, but I can look back through time. I've got a 10-inch telescope.
 
 [00:41:47] Art Bell:  
-Oh, okay. Yeah.
+Oh.
+
+[00:41:49] Caller 6 (Peter):  
+Okay?
+
+[00:41:49] Art Bell:  
+Yeah.
 
 [00:41:50] Caller 6 (Peter):  
 Qualifies, right?

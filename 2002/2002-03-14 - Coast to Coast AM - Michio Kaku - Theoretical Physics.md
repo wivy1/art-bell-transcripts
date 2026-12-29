@@ -296,10 +296,10 @@ If it is down on the left, it is up on the right. Okay, the opposites.
 Sure.
 
 [00:21:42] Michio Kaku:  
-Now let's wait 10 years. Okay. After 10 years, these beams are separated by 20 light years. We're talking about the distance between stars now. Right.
+Now let's wait 10 years. Okay. After 10 years, these beams are separated by 20 light years. We're talking about the distance between stars now. Okay?
 
 [00:21:52] Art Bell:  
-Right.
+Right. Right.
 
 [00:21:52] Michio Kaku:  
 And if you make a measurement on the left-hand beam, and the measurement says it is now pointing up, that means that 20 light years away, on a distant star, instantly, you now know that the other beam is pointing down. Okay, polarized down.
@@ -722,10 +722,10 @@ That's why your email has all these headers at the beginning explaining to you w
 That's right. Yes.
 
 [00:45:17] Michio Kaku:  
-Now then the question is if the internet becomes like a membrane, a membrane, a spherical membrane surrounding the earth, okay, and this membrane has billions of computers. I mean every human would have maybe a few hundred computers on their bodies and their glasses and their jewelry hooked up to the internet. We're talking about literally billions of cells basically hooked up on this membrane. This membrane called the surface of the planet Earth. Right.
+Now then the question is if the internet becomes like a membrane, a membrane, a spherical membrane surrounding the earth, okay, and this membrane has billions of computers. I mean every human would have maybe a few hundred computers on their bodies and their glasses and their jewelry hooked up to the internet. We're talking about literally billions of cells basically hooked up on this membrane. This membrane called the surface of the planet Earth. Right?
 
-[00:45:44] Art Bell:  
-Right.
+[00:45:43] Art Bell:  
+Right. Right.
 
 [00:45:45] Michio Kaku:  
 Then could an emergent phenomenon occur in that scenario? Well, if it's a learning machine, then the answer is potentially yes. Okay. If it's a learning machine, right now the internet does not learn. The internet does not get smarter just because you're on it. It doesn't learn anything. It doesn't accumulate anything. Okay. Tomorrow the internet is just as stupid as it was yesterday. It didn't learn anything. However, one of these days, a computer programmer will put in chips that make it learn, so that it is really smarter tomorrow than it was yesterday. It learns something. Right. It learns that when you ask for George Washington, you don't mean a billion George Washington hotels, George Washington high schools. You mean the man George Washington.
@@ -758,10 +758,16 @@ Yes, I've met him. I had dinner with him once.
 Well, son of a gun! I interviewed him for several hours, and and his plan-it's-he's about a week or two away from having the second chip implanted, as you know. Then
 
 [00:47:42] Michio Kaku:  
-And his wife is going to be implanted. That's right.
+And his wife is going to be implanted.
 
 [00:47:44] Art Bell:  
-That's right. That's right. And do you know what he's going to do? He's going to hook himself up to the internet.
+That's right. That's right.
+
+[00:47:44] Michio Kaku:  
+I talked to his wife.
+
+[00:47:45] Art Bell:  
+That's right. And do you know what he's going to do? He's going to hook himself up to the internet.
 
 [00:47:51] Michio Kaku:  
 However, as I when I talked to him, I asked him the key question, and that is-is the chip hooked up to his nervous system, and the answer is no. The chip is not wired to the brain, so in some sense, it's an isolated system. It's a system that is embedded in the skin. It's not hooked up to the central nervous system. Now, when that occurs, then of course, all sorts of stuff is going to hit the fan. Once we start to connect chips to the central nervous system. Now, right now, we can do that with squid neurons. Squid neurons are actually visible with the human eye. The human eye can actually see the neurons inside some sea animals, like squid. So, we've actually connected a chip to a neuron of a squid and actually sent messages. You can actually send Windows, a Windows software, right through the neuron of a squid.

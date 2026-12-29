@@ -908,7 +908,13 @@ What I was going to say. Get a drone. Why not get a drone? Wait until something'
 Yeah, night vision's a great way to do it. I think that you've just hit on the way to really get to the bottom of this. There's another way. I mentioned earlier weather satellites, and Art corrected me about the Klystron array. But weather satellites in Britain scan every field in the nation every 15 minutes. This is a food source, so of course we want to protect it. So I've always said, why can't we simply see the weather data? Because we could, you know, 15 minutes is not enough to make a large circle. We would definitely catch them in the act if we could have access to that to those weather satellites.
 
 [01:24:03] Art Bell:  
-All right. His next question concerned continued funding for your project. Yes. Crowdfunding, GoFundMe, something.
+All right. His next question concerned continued funding for your project.
+
+[01:24:08] Charles Maxwell:  
+Yes.
+
+[01:24:08] Art Bell:  
+Crowdfunding, GoFundMe, something.
 
 [01:24:11] Charles Maxwell:  
 Yeah, that's again a very good idea. What I've decided, and I didn't arrive at this like easily, is that we have some significant flaws in our design. So that if I were to continue funding, I would hit the same problems. And those problems we've discussed a little bit, stuff like mounting, the fact that I could never get that disc to rotate anywhere close to the speed it needed to bend that plasma with an EM field. So, what I would prefer to do, mate, is to find a more viable version, like Nassim's, and invest there. And I think that we need to be smart and discerning about how we, which technologies we endorse. Do you know what I mean?

@@ -3223,10 +3223,16 @@ Thank you. All right. I had a question and a comment. First of all, whatever hap
 Which one?
 
 [03:28:31] Caller 34 (Dan):  
-Yeah, the one that sent you a couple letters saying how I believe he said.
+Yeah, the one that sent you a couple letters saying how, I believe he said Clinton.
 
 [03:28:35] Art Bell:  
-Oh, the one that was published on the website. Yes. We believe he is dead.
+Oh, the one that was published on the website.
+
+[03:28:38] Caller 34 (Dan):  
+Yes.
+
+[03:28:39] Art Bell:  
+We believe he is dead.
 
 [03:28:42] Caller 34 (Dan):  
 Oh. Was that his friend that told you that?

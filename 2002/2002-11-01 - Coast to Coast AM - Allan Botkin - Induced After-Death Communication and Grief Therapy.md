@@ -335,7 +335,13 @@ Right.
 But if it's merely biological, then I can understand the eye movement and its connection with the brain and everything else. But if it really is a communication with the dead, which is possible, very possible,
 
 [00:37:09] Allan Botkin:  
-I hold that as open as a possibility. Sure.
+I hold that as open as a possibility.
+
+[00:37:11] George Noory:  
+Sure.
+
+[00:37:12] Allan Botkin:  
+Yes.
 
 [00:37:12] George Noory:  
 What is it about the eye movement in the brain that allows people to travel into that next realm? Why is that?

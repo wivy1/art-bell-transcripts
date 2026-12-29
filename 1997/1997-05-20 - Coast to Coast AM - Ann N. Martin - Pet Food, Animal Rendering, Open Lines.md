@@ -175,7 +175,13 @@ Everything.
 It's a means of disposal.
 
 [00:12:22] Art Bell:  
-And why disposal? Huh. And why is this not common knowledge?
+And why- Disposal?
+
+[00:12:25] Ann N. Martin:  
+Mm-hmm.
+
+[00:12:25] Art Bell:  
+And why is this not common knowledge?
 
 [00:12:30] Ann N. Martin:  
 I don't know. I have when I started this, I was absolutely shocked. I didn't know this was the thing. Consumers don't know, and it was a matter of I think the problem has been that it is extremely time-consuming to find out any information from government officials. Well, even our vet clinics here, the vets were unaware of what was happening.
@@ -223,7 +229,10 @@ There's countries where people eat dogs.
 Exactly, exactly.
 
 [00:14:27] Art Bell:  
-But not here, not in your country, not even in Mexico. And yet you're telling me this is happening all over the world.
+But not here, not in your country, not even in Mexico. And yet you're telling me-
+
+[00:14:37] Ann N. Martin:  
+This is happening all over the world.
 
 [00:14:40] Ann N. Martin:  
 Yeah, and that's what I say. It's shocking, really. I was physically ill when I realized what was happening. I mean, my own dogs and cats is this what has happened to them over the last 20 years? Every time I've had to have one put to sleep.

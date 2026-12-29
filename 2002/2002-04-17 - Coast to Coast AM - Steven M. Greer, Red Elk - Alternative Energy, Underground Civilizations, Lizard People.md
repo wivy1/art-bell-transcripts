@@ -872,7 +872,13 @@ Unfortunately, you're correct, my friend.
 Just out of curiosity, without intervention, without change, Red Elk, how close do you suppose we are? How much time is left if it goes all the wrong way?
 
 [01:43:35] Red Elk:  
-If it goes all the wrong way, that's right. Again, I am overstretching because I am. I'm showing things. I'm told things, but I'm never given the time frame ever. And I, but I really, and I know this deep within my heart. I know, I mean, I'm way above knowing. I know that I'm correct. That we are within the time frame of within 25 years. Well within it.
+If it goes all the wrong way.
+
+[01:43:37] Art Bell:  
+That's right.
+
+[01:43:37] Red Elk:  
+Again, I am overstretching because I am. I'm showing things. I'm told things, but I'm never given the time frame ever. And I, but I really, and I know this deep within my heart. I know, I mean, I'm way above knowing. I know that I'm correct. That we are within the time frame of within 25 years. Well within it.
 
 [01:44:07] Art Bell:  
 25 years. That's not very long, and that doesn't give people with children a lot of hope.
@@ -1994,7 +2000,13 @@ Yeah, she has welcomed this dang thing. She has put herself in extreme danger, a
 Were these implants? When you say she welcomed them, I mean, were they something that were put there without her knowledge?
 
 [03:15:12] Red Elk:  
-As a child. Ah. And probably you ask her about missing time, many times. The majority of these people, I would say 100%, that have missing time have these implants. Thank you, Mister Bell.
+As a child.
+
+[03:15:13] Caller 1 (Kathleen):  
+Ah.
+
+[03:15:13] Red Elk:  
+And probably you ask her about missing time, many times. The majority of these people, I would say 100%, that have missing time have these implants. Thank you, Mister Bell.
 
 [03:15:26] Caller 1 (Kathleen):  
 Is there anything I can do as her friend?

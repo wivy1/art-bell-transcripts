@@ -1616,7 +1616,7 @@ I got a quick story. I was in California, and I was basically babysitting my mom
 Right.
 
 [02:22:23] Caller 8:  
-And I was laying on the couch watching TV. And she had a big mirror on a mantel above the fireplace. And I had the sliding glass door shut. You know there was no wind, and the mirror like flew off about 3 or 4 feet, and it shattered. And it shattered with the mirror facing up, and it scared the heck out of me. And I called my mom in Vegas, and I said, "Hey, you know the mirror just fell off," and she had gotten woken up, you know, basically at the same time hearing footsteps walking across, you know, by her bed, you know. So it was a weird, you know, thing at the same time because I called her 30 seconds after the mirror had crashed, you know, and I figure you know if there was any wind the mirror would have just went straight down off the bottom.
+And I was laying on the couch watching TV. And she had a big mirror on a mantel above the fireplace. And I had the sliding glass door shut. You know there was no wind, and the mirror like flew off about 3 or 4 feet, and it shattered. And it shattered with the mirror facing up, and it scared the heck out of me. And I called my mom in Vegas, and I said, "Hey, you know the mirror just fell off," and she had gotten woken up, you know, basically at the same time hearing footsteps walking across, you know, by her bed, you know. So it was a weird, you know, thing at the same time because I called her 30 seconds after the mirror had crashed, you know, and I figure you know if there was any wind the mirror would have just went straight down off the mantel.
 
 [02:23:18] Art Bell:  
 So what? Yeah, okay. So what do you think it was?
@@ -1646,13 +1646,19 @@ Yes. Can we talk about shadow people?
 Ah, we can indeed. Ah, turn your radio off, please.
 
 [02:24:59] Caller 9:  
-It doesn't always go out there. That should be off now. I believe that I was touched by a shadow person, or I should say, I believe one ruined by death.
+It doesn't always go out there. That should be off now. I believe that I was touched by a shadow person, or I should say, I believe one ruined my death.
 
 [02:25:12] Art Bell:  
-You one did what? I'm sorry. One did what?
+You-
+
+[02:25:12] Caller 9:  
+I was in-
+
+[02:25:12] Art Bell:  
+One did what? I'm sorry. One did what?
 
 [02:25:15] Caller 9:  
-Ruined by death. I back in 1990, I had created this scenario where I was extremely depressed. Was going to end my life.
+Ruined my death. I- Back in 1990, I had created this scenario where I was extremely depressed. Was going to end my life.
 
 [02:25:29] Art Bell:  
 Yes.
@@ -1859,10 +1865,22 @@ Ah, well, let's see. Sometimes.
 Now we're getting to it here.
 
 [02:41:25] Caller 13 (Patrick):  
-Well, sometimes it's a lion. A lion. Yeah.
+Well, sometimes it's a lion.
+
+[02:41:30] Art Bell:  
+A lion.
+
+[02:41:30] Caller 13 (Patrick):  
+Yeah. Yeah, mm-hmm.
 
 [02:41:31] Art Bell:  
-Okay. When you dress up as a lion, do you find that people are surprised? Do they get upset? Do they laugh? Do they run?
+Okay.
+
+[02:41:32] Caller 13 (Patrick):  
+Yep.
+
+[02:41:32] Art Bell:  
+When you dress up as a lion, do you find that people are surprised? Do they get upset? Do they laugh? Do they run?
 
 [02:41:42] Caller 13 (Patrick):  
 No. Well, they laugh. They seem to like it. Seems to be a thing that makes people happy. It's a happy. It just has a happy suit. It's nothing. It's not like a voodoo mask. It's it looks like a football team mascot.

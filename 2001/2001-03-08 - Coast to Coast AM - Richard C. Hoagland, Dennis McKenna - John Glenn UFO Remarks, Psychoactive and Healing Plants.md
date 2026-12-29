@@ -1007,7 +1007,19 @@ Are there diminishing returns as one continues to use it?
 Again, I think that depends on the substance that one is using, and it depends on the context in which you use it. If you use it for recreational purposes or without any real intent, I mean, in taking ayahuasca, they always emphasize that it's important to have an intent. Then I think after a while there are diminishing returns because you know you have no framework in which to you know in which to understand it. On the other hand, if you're working in a context, whether it's something that you create, you know, sort of your self-referential context for learning, or whether it's a more traditional shamanic type context, then I think there are anything but diminishing returns. I mean, that's the thing, particularly with substances like ayahuasca. If you know, people shouldn't get involved with it without knowing that it's really a life's work. It's a path. It's not an instant. You know, it's not a fast track to enlightenment or anything like that. It's like any other discipline. And to be involved with ayahuasca, or many of these substances, really what I call the classic, classical hallucinogens, it's a discipline, and people should approach it that way.
 
 [01:20:27] Art Bell:  
-All right. Back to the war on drugs for just a second. Do you delineate in your own mind the difference between the hallucinogens and cocaine, for example? We've got, my God, over 2 million people in jail in America right now for various drug violations. Very few of them, no doubt, relating to DMT or any other class of hallucinogen. Some, right. But the majority, cocaine and heroin and right that sort of class of drugs.
+All right. Back to the war on drugs for just a second. Do you delineate in your own mind the difference between the hallucinogens and cocaine, for example? We've got, my God, over 2 million people in jail in America right now for various drug violations. Very few of them, no doubt, relating to DMT or any other class of hallucinogen. Some.
+
+[01:20:51] Dennis McKenna:  
+Right.
+
+[01:20:51] Art Bell:  
+But the majority, cocaine and heroin and-
+
+[01:20:55] Dennis McKenna:  
+Right.
+
+[01:20:55] Art Bell:  
+That sort of class of drugs.
 
 [01:20:57] Dennis McKenna:  
 Right. Right. Well, again, you know, where I think a differentiation could be made that might be useful and might actually help clarify some of the issues on the war on drugs are to make a distinction between plants and compounds. If you look at the way coca is used in Peru among the indigenous peoples, or even opium, you know, as a plant substance, it's much less harmful.
@@ -1559,10 +1571,10 @@ Exactly. When you could have been in a factory doing something or another, docto
 Turning out useful widgets, right?
 
 [02:27:51] Art Bell:  
-Absolutely.
+Absolutely. Yes.
 
 [02:27:53] Dennis McKenna:  
-Yes. Well, your caller makes a couple of interesting points that I'd like to comment on. One is this notion that, you know, the wider cultural perception is that if you use psychedelics, you have to be somehow drooling in the corner or somehow dysfunctional.
+Well, your caller makes a couple of interesting points that I'd like to comment on. One is this notion that, you know, the wider cultural perception is that if you use psychedelics, you have to be somehow drooling in the corner or somehow dysfunctional.
 
 [02:28:10] Art Bell:  
 Yes.

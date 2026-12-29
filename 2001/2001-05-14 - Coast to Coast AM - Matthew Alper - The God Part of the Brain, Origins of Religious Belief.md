@@ -141,10 +141,10 @@ Actually, a separate team of Japanese researchers have shown that repetitive rhy
 All right. So you've come a long way in identifying and delineating a little bit of difference in spirituality and religious belief and faith, that's fine. What I don't get is, I guess, still how you make the leap from the fact that you've identified a part of the brain that that is functional for all of this, and suggest as a result that there is no God, that God is our invention. In other words, why should we not expect these areas of the brain to be active? After all, our brain is where we do all our higher level thinking. Our frontal lobe is responsible for a lot of higher level thinking. Why should that be a surprise? And why should that even suggest to us that God or the afterlife are not real simply because we've identified biological areas where there's stimulation when we think of these things?
 
 [00:24:11] Matthew Alper:  
-Okay, well, there are two different issues. There's God and there's an afterlife. An afterlife implies that we have a soul that we're going to live forever. Correct.
+Okay, well, there are two different issues. There's God and there's an afterlife. An afterlife implies that we have a soul that we're going to live forever.
 
 [00:24:20] Art Bell:  
-Yes.
+Correct. Yes.
 
 [00:24:21] Matthew Alper:  
 That Art Bell is going to somehow, in some spirit form, you're going to be flying through the cosmos, thinking, "Hey, I'm Art Bell and I'm living forever."

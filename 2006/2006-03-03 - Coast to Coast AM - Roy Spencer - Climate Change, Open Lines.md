@@ -2311,7 +2311,19 @@ I mean, do you really believe that it's unchristian? You know, to eat meat?
 Well, that's just starters. That's that's going to another thing is like a you could say like like to be to gay rights, like gays don't have the right to be married. Well, what's what's the marriage definition of Christianity? What there wasn't marriage before that? Like, there's many different like there's many different things that come with it. That was
 
 [02:23:02] Art Bell:  
-I mean, we're a Christian nation. Period. We are. Yeah, and you can see the influence all over the place. And if you travel outside the U.S., you can really see it.
+I mean, we're a Christian nation. Period. We are.
+
+[02:23:05] Caller 23:  
+Yeah, and I guess-
+
+[02:23:05] Art Bell:  
+And you can see the influence all over the place.
+
+[02:23:07] Caller 23:  
+Yeah.
+
+[02:23:07] Art Bell:  
+And if you travel outside the U.S., you can really see it.
 
 [02:23:10] Caller 23:  
 I bet. Yeah, I've I was stuck in a Catholic household for many, many years, so I've had that side of it and seen so much of it that by the time I came out, I was like, "Get me the far. What is the farthest thing away from it right now?" And I'm working towards that someday. Hopefully, I'll just be out in a mountain tending my crops.

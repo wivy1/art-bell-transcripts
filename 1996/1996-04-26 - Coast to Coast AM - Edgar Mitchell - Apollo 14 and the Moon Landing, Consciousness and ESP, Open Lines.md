@@ -1609,7 +1609,13 @@ Not particularly.
 How did you decide to concoct that experiment?
 
 [01:45:21] Edgar Mitchell:  
-Well, as I tell in my book, that's coming out. I had been in discussion with some other, with some medical people, as a matter of fact, who were very good scientists and who were frustrated with the establishment's lack of interest in these human capabilities. And it seemed like too good an opportunity to pass up, because no one had ever been able to conduct an experiment over those distances. Now it's a simple experiment. It didn't show a lot because one set of experiments is never enough, but it was indicative. And the only problem with it, only problem was that it got broken to the press before we were ready to, and before we had had chance to analyze the results and do it in a thoroughly scientific, proper way.
+Well, as I tell in my book, that's coming out. I had been in discussion with some other, with some medical people, as a matter of fact,
+
+[01:45:32] Art Bell:  
+Mm-hmm.
+
+[01:45:32] Edgar Mitchell:  
+who were very good scientists and who were frustrated with the establishment's lack of interest in these human capabilities. And it seemed like too good an opportunity to pass up, because no one had ever been able to conduct an experiment over those distances. Now it's a simple experiment. It didn't show a lot because one set of experiments is never enough, but it was indicative. And the only problem with it, only problem was that it got broken to the press before we were ready to, and before we had had chance to analyze the results and do it in a thoroughly scientific, proper way.
 
 [01:46:14] Art Bell:  
 Care to say how it got out?
@@ -2679,7 +2685,7 @@ I forgot how to convert it, but it's let me just figure for a minute.
 Mach many.
 
 [03:29:59] Edgar Mitchell:  
-Not many. 36,600 feet per second.
+Mach many. 36,600 feet per second.
 
 [03:30:02] Art Bell:  
 Oh brother. Well, what kind of temperatures during reentry are reached?

@@ -626,7 +626,13 @@ I understand.
 So I'm going to try to co-ordinate with her and with her and myself.
 
 [00:35:29] Art Bell:  
-All right. Now have you studied yourself? You're an interesting case because you do have a speech impediment. All right. You stutter. So does that affect the reverse speech in any way?
+All right. Now have you studied yourself? You're an interesting case because you do have a speech impediment.
+
+[00:35:35] David John Oates:  
+Yes.
+
+[00:35:35] Art Bell:  
+All right. You stutter. So does that affect the reverse speech in any way?
 
 [00:35:41] David John Oates:  
 Well, surprisingly enough, when I have a when I have my speech stutter, which is my speech impediment, I have very few reversals on my actual speech impediment. But when I speak normally, you know, and I have the normal stutters and pauses that everyone does. That is where you'll find the reversals.
@@ -815,7 +821,13 @@ No, wait, no wait. We're here at the top of the hour, so we have to pause. Okay.
 My guest is David John Oates. He for 13 years has been studying reverse speech, and it is trippy. Let me tell you, reverse speech, in other words, simply playing somebody's speech, certain portions of it in reverse. The contention being the subconscious mind drives in reverse certain things to be said that are not said when you listen to it in a forward direction. Examples, stunning ones from Bob Dole, Neil Armstrong, Lee Harvey Oswald to a lesser degree, but still very stunning, O.J. Simpson, and most recently David's daughters. And I know he's on the line, so David, cue the one on your daughter up again. That one was really a trip. We'll replay that one. David has a speech impediment himself. He at times stutters. That obviously led to an interest in speech. We'll get back to David in a moment. You're going to find this really fascinating. Believe it or not, it sure is fascinating.
 
 [00:47:18] Art Bell:  
-Back now to David John Oates, and the last one really blew my mind, David. It was your daughter, and you say you have twins?
+Back now to David John Oates, and the last one really blew my mind, David. It was your daughter,
+
+[00:47:23] David John Oates:  
+Uh-huh.
+
+[00:47:24] Art Bell:  
+And you say you have twins?
 
 [00:47:26] David John Oates:  
 I have twins.
@@ -839,7 +851,13 @@ All right, well, all right. So you being so interested, and I know about being c
 Okay, this one was at seven months of age, and she was actually reaching for the tape player. And the noise she makes is when she actually saw the tape player and reached for it. And backwards she says, "What's that?"
 
 [00:48:49] Art Bell:  
-And we should tell everybody we play that in reverse at three separate speeds. Now, somebody is asking a question from Indiana, Lafayette, Indiana. "Dear Art, there is no way the examples of reverse speech can be obtained by simply reversing the speech. There has to be some other extensive processing. What is that?" In other words, he's hardly believing his ears, and he believes you're processing this.
+And we should tell everybody we play that in reverse at three separate speeds. Now, somebody is asking a question from Indiana, Lafayette, Indiana.
+
+[00:48:58] David John Oates:  
+Uh-huh.
+
+[00:48:59] Art Bell:  
+"Dear Art, there is no way the examples of reverse speech can be obtained by simply reversing the speech. There has to be some other extensive processing. What is that?" In other words, he's hardly believing his ears, and he believes you're processing this.
 
 [00:49:14] David John Oates:  
 No, I'm not processing this at all. This is just straight forwards and backwards. And if anyone would like to take this program and take the examples and go and put it on their computer on the sound, and you know, most computers you can reverse the sound. They will see that the whole-that all I'm doing is simply playing it backwards.
@@ -2288,7 +2306,13 @@ That is correct.
 Three hours of your show I missed. I didn't even get to hear that gentleman talking about reverse speech.
 
 [02:05:50] Art Bell:  
-I know, and it was an absolutely awesome, awesome program. Now that maybe they carry more of it on the weekend, we'll have to find out. In the meantime, it was such an unusual, interesting interview that maybe I'll figure a way to carry it one of these nights later in the show, so you can. In the meantime, you guys call CHED if you want to hear more of the program.
+I know, and it was an absolutely awesome, awesome program. Now that maybe they carry more of it on the weekend,
+
+[02:05:57] Caller 8 (George):  
+Uh-huh.
+
+[02:05:57] Art Bell:  
+We'll have to find out. In the meantime, it was such an unusual, interesting interview that maybe I'll figure a way to carry it one of these nights later in the show, so you can. In the meantime, you guys call CHED if you want to hear more of the program.
 
 [02:06:13] Caller 8 (George):  
 Yeah. Hey, could I ask you one question?

@@ -1212,7 +1212,13 @@ And this is one area in which George Bush has got it upside down, backwards, and
 Yes.
 
 [01:53:03] Howard Bloom:  
-And he says that this is a quote: "The sun that reaches the Earth's surface delivers 10,000 times more energy than we consume." Now, if he's right, there's a lot of power waiting to be tapped. When Enron went down about four years ago, do you know what turned out to be the only profitable division in the company? It was the wind power division.
+And he says that this is a quote: "The sun that reaches the Earth's surface delivers 10,000 times more energy than we consume." Now, if he's right, there's a lot of power waiting to be tapped. When Enron went down about four years ago, do you know what turned out to be the only profitable division in the company?
+
+[01:53:24] Art Bell:  
+Hmm?
+
+[01:53:25] Howard Bloom:  
+It was the wind power division.
 
 [01:53:27] Art Bell:  
 Is that so?
@@ -1920,7 +1926,13 @@ Hello.
 Hello.
 
 [02:46:17] Caller 21:  
-Yes. Hi. I there's one Japanese company, in fact, that I know of that has a battery gas combination car, and I'm wondering why the American automakers haven't jumped on that. Not only you know gone full ahead with it here in the United States, but also around the world.
+Yes. Hi. Uh, what- I- there's one Japanese manu- car manufacturer that I know of that has a battery gas combination car, and I'm wondering why the American automakers haven't jumped on that.
+
+[02:46:37] Art Bell:  
+Hmm.
+
+[02:46:37] Caller 21:  
+Not only, you know, gone full ahead with it here in the United States, but also around the world.
 
 [02:46:44] Howard Bloom:  
 Well, that's the hybrid car, right?

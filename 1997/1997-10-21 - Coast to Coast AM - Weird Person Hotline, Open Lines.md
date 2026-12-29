@@ -271,7 +271,13 @@ Well, you won't be able to help it.
 They'll have to.
 
 [00:35:36] Art Bell:  
-They'll put you under first. Well, they will. They'll put you under. They'll strap you down. They'll open up your palm, and when you wake up, you'll be chipped. Oh. That's how it's going to work, you know.
+They'll put you under first. Well, they will. They'll put you under. They'll strap you down. They'll open up your palm, and when you wake up, you'll be chipped.
+
+[00:35:45] Caller 3:  
+Uh-oh.
+
+[00:35:46] Art Bell:  
+That's how it's going to work, you know.
 
 [00:35:48] Caller 3:  
 I hope not.
@@ -388,16 +394,22 @@ Call us toll-free at 1-800-618-8255.
 Do that is because.
 
 [00:41:40] Art Bell:  
-Oh, now wait a minute. We're going to have to be a little bit careful here. I'll be.
+Oh, now wait a minute. We're going to have to be a little bit careful here.
 
 [00:41:46] Caller 5:  
-I'll crank it.
+I'll be, I'll, I'll crank it.
 
 [00:41:47] Art Bell:  
-We're going to have to be a little careful. I mean, I'm not Howard Stern. I understand. You know, I'm open-minded, but I'm not Howard. So we're
+We're going to have to be a little careful. I mean, I'm not Howard Stern.
+
+[00:41:50] Caller 5:  
+I understand.
+
+[00:41:51] Art Bell:  
+You know, I'm open-minded, but I'm not Howard. So we're
 
 [00:41:53] Caller 5:  
-We're professionals.
+Art, we're professionals.
 
 [00:41:54] Art Bell:  
 We are, and so we're going to have to do this tastefully, if possible. All right.
@@ -4255,10 +4267,10 @@ Yeah. Well, that's why I didn't call on that line, and I knew you're going to sa
 Ah, so you're naturally weird.
 
 [03:07:48] Caller 34 (Ten):  
-Yeah, I can't help it. You know, can a help being female? Can a tree help being a tree? Can a rock help being a rock? No, they can't.
+Yeah, I can't help it. You know, can I help being female? Can a tree help being a tree? Can a rock help being a rock? No, they can't.
 
-[03:07:57] Art Bell:  
-No, of course not.
+[03:07:56] Art Bell:  
+No. No, of course not.
 
 [03:07:58] Caller 34 (Ten):  
 So I'm just the way I am. Also, because of a vow of silence, some people don't understand my point of view at all. Silence on my part, that is.

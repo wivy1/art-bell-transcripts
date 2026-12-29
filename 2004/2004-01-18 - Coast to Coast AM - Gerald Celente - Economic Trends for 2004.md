@@ -23,7 +23,13 @@ Oh, really? What part of Alaska?
 I live 30 miles out of Fairbanks.
 
 [00:16:39] Art Bell:  
-30 miles out of Fairbanks. Yes. Oh, well, I would imagine this would be a fairly brutal time of year for you.
+30 miles out of Fairbanks.
+
+[00:16:41] Caller 1 (Rattles):  
+Yes.
+
+[00:16:42] Art Bell:  
+Oh, well, I would imagine this would be a fairly brutal time of year for you.
 
 [00:16:47] Caller 1 (Rattles):  
 Hey, talk about brutal! I mean, people were squawking last week over New England about the cold weather.
@@ -1043,7 +1049,13 @@ That's right. And this is open markets. Again, so most say it's good, bad, right
 And the telecommunications world has opened up. So now it's so cheap. It's cheaper to pay someone in India to answer questions about your Windows problem, and you're talking to the other side of the world. It's cheaper to have that guy over there doing it.
 
 [01:24:09] Gerald Celente:  
-And how many people they have? They're looking at over 1 billion people. Yeah. You know? Yeah, they're dying to get a little job. The fifth O is online. 25% of the world gross product comes from raw material processing and manufacturing because of computer efficiencies, the B2B efficiencies. Right. That's driven down profits and has increased productivity remarkably. So when you put all these five O's together: overcapacity, overproduction, overpopulation, open market, and online. You have a United States of America where the standard of living you're not going to find. You're not going to find a better job than the one you had before. Your benefits and wages are going to decline.
+And how many people they have? They're looking at over 1 billion people.
+
+[01:24:13] Art Bell:  
+Yeah.
+
+[01:24:14] Gerald Celente:  
+You know? Yeah, they're dying to get a little job. The fifth O is online. 25% of the world gross product comes from raw material processing and manufacturing because of computer efficiencies, the B2B efficiencies. Right. That's driven down profits and has increased productivity remarkably. So when you put all these five O's together: overcapacity, overproduction, overpopulation, open market, and online. You have a United States of America where the standard of living you're not going to find. You're not going to find a better job than the one you had before. Your benefits and wages are going to decline.
 
 [01:24:59] Art Bell:  
 Hold it right there. That's a cheery little note where we can stop and pick up. Wages and benefits declining. In the high desert, in the middle of the night, a man who looks at trends and predicts the future. Gerald Celente is my guest.
@@ -1169,7 +1181,13 @@ Yes, yes, yes, yes. I understand. You don't need to describe it to me.
 And they make a big deal. Oh, we're not going to do that one anymore.
 
 [01:34:40] Art Bell:  
-Yeah. No. Okay. Look, I like it. You're talking to somebody who likes beef. So do I. Right. I might rather have my head in the sand and die a twitching death. I don't know.
+Yeah. No. Okay. Look, I like it. You're talking to somebody who likes beef.
+
+[01:34:45] Gerald Celente:  
+So do I.
+
+[01:34:46] Art Bell:  
+Right. I might rather have my head in the sand and die a twitching death. I don't know.
 
 [01:34:52] Gerald Celente:  
 Well, what we're saying is that there's going to be a market for people because we're going where the economics are going. That are not going to want to eat that meat. Give them another choice. And so that so we're going to see growth in those kind of areas, just like we saw growth in gourmet coffees and microbrews. You're going to start seeing more and more growth in higher quality products. The other thing too is the real estate market, we think, is going to stay good for a pretty long time because they're going to have to keep interest rates low. I mean, it's an easy equation. Interest rates go up, bam, the economy. If you start.
@@ -1283,7 +1301,13 @@ You mean across the board?
 No, the 18 to 35.
 
 [01:39:34] Art Bell:  
-No, no, no. I meant across the board in terms of just turning off the TV. Yes. Is that what you're talking about?
+No, no, no. I meant across the board in terms of just turning off the TV.
+
+[01:39:37] Gerald Celente:  
+Yes.
+
+[01:39:37] Art Bell:  
+Is that what you're talking about?
 
 [01:39:38] Gerald Celente:  
 In that age group, yeah, because now they have other things that are entertaining them, like the internet, big time. They're watching shows on the internet.

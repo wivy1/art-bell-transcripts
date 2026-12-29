@@ -127,7 +127,7 @@ Because there's something I, something out there. I've spent my whole life in th
 I know your area. Yes.
 
 [00:15:19] Caller 2 (Jessie):  
-Okay. Well, I live quite ways back. Like even my friends say, I live a little too far back in the bush.
+Okay. Well, I live quite a ways back. Like even my friends say, I live a little too far back in the bush.
 
 [00:15:25] Art Bell:  
 Ha ha ha ha. But you're not quite a feral human, though.
@@ -625,19 +625,19 @@ And I've got a situation where I witnessed something, or I saw something. It's a
 No, wait a minute, wait a minute. The Milky Way, where I live, goes from.
 
 [00:33:54] Caller 6 (Wayne):  
-I'm sorry. I'm sorry. Andromeda.
+I'm sorry. I'm sorry. Andromeda. Andromeda.
 
 [00:33:57] Art Bell:  
-Andromeda. Andromeda. All right. I was going to say the Milky Way goes all the way across the sky. Here. Yeah.
+Andromeda. All right. I was going to say the Milky Way goes all the way across the sky here.
 
 [00:34:01] Caller 6 (Wayne):  
-Yeah. Sorry. Sorry. Andromeda.
+Yeah. Yeah. Sorry. Sorry. Andromeda.
 
 [00:34:03] Art Bell:  
 Andromeda. Three times the size of Andromeda. All right. And
 
 [00:34:06] Caller 6 (Wayne):  
-Brighter than Andromeda. And in fact, when we first saw it, we're quite avid comet watchers and so on, with Shoemaker-Levy and so on, and all the other ones that came along, Hale-Bopp and so on. But it was like that at first. I thought, oh, look, a comet. You know, we're watching a comet. We got the binoculars. We took a closer look. We noticed it was moving in the against the background of the stars, and we thought maybe. It's a close pass. There's something passing the Earth tonight. It's happening. It's a couple hundred thousand miles out there.
+And brighter than Andromeda. And in fact, when we first saw it, we're quite avid comet watchers and so on, with Shoemaker-Levy and so on, and all the other ones that came along, Hale-Bopp and so on. But it was like that at first. I thought, oh, look, a comet. You know, we're watching a comet. We got the binoculars. We took a closer look. We noticed it was moving in the against the background of the stars, and we thought maybe. It's a close pass. There's something passing the Earth tonight. It's happening. It's a couple hundred thousand miles out there.
 
 [00:34:36] Art Bell:  
 Right.
@@ -3204,8 +3204,8 @@ So you're not really going to be saying anything, are you? That is really that s
 [02:24:11] Caller 21:  
 Jet black Illuminati. Yeah.
 
-[02:24:15] Art Bell:  
-Here we go.
+[02:24:14] Art Bell:  
+Yeah, here we go.
 
 [02:24:16] Caller 21:  
 Yeah. No, that's all.
@@ -3349,10 +3349,22 @@ Right. I'm 52 now. I might have another 40 years if I'm lucky. 40 years cosmical
 Yeah. I will admit that I've always thought that if I knew there was a well missile coming, or an atomic.
 
 [02:29:31] Art Bell:  
-Yeah, it's a little like that. I mean, who wants to be underground, slurping chlorella, which is green, and wiling away the time? To come up to what?
+Yeah, it's a little like that. I mean, who wants to be underground, slurping chlorella, which is green, and whiling away the time?
+
+[02:29:42] Caller 26 (Nick):  
+To come up to what?
+
+[02:29:43] Art Bell:  
+Yeah.
 
 [02:29:43] Caller 26 (Nick):  
-Yeah. Yeah. Exactly. I hear you.
+Yeah.
+
+[02:29:44] Art Bell:  
+Exactly.
+
+[02:29:44] Caller 26 (Nick):  
+I hear you.
 
 [02:29:46] Art Bell:  
 All right.

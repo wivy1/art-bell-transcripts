@@ -461,7 +461,19 @@ In person.
 Yes.
 
 [00:54:37] William Louis McDonald:  
-And he corroborated Frank Kaufmann's statements regarding the spacecraft and the flight crew. He corroborated our Wright-Patterson witness that we know as Rick. Now, Kevin Randle has walked away from Kaufmann, and Mark Rodeghier has walked away from Kaufmann, and everybody but Don Schmitt walked away from Kaufmann. And I had contacted folks when Stan Friedman gave his opinion of Kaufmann, and I contacted Stan Friedman. Frank Kaufmann may have told a lot of lies to Kevin Randle and to Stan Friedman, and that's incontrovertible. The problem was when it came to describing the Roswell spacecraft and describing the Roswell flight crew, his testimony was identical to what Len Stringfield had given to me prior to meeting him during the last week of Len's life, I was the last person to ever work with Len Stringfield. I know you know who he is.
+And he corroborated Frank Kaufmann's statements regarding the spacecraft and the flight crew.
+
+[00:54:42] Art Bell:  
+Mm-hmm.
+
+[00:54:42] William Louis McDonald:  
+He corroborated our Wright-Patterson witness
+
+[00:54:45] Art Bell:  
+Mm-hmm.
+
+[00:54:46] William Louis McDonald:  
+that we know as Rick. Now, Kevin Randle has walked away from Kaufmann, and Mark Rodeghier has walked away from Kaufmann, and everybody but Don Schmitt walked away from Kaufmann. And I had contacted folks when Stan Friedman gave his opinion of Kaufmann, and I contacted Stan Friedman. Frank Kaufmann may have told a lot of lies to Kevin Randle and to Stan Friedman, and that's incontrovertible. The problem was when it came to describing the Roswell spacecraft and describing the Roswell flight crew, his testimony was identical to what Len Stringfield had given to me prior to meeting him during the last week of Len's life, I was the last person to ever work with Len Stringfield. I know you know who he is.
 
 [00:55:35] Art Bell:  
 But if somebody's on the stand in court, and you know one of the attorneys can prove he lies, and you know that he's told a lie or multiple lies, I'm saying it's case here, but in a courtroom, at that point, you might as well kiss off that juror because the you know the jury is going to dismiss that testimony just out of hand. But I have he's a liar. You can't believe any of it.
@@ -1115,7 +1127,13 @@ By what the abductees tell me, and by what my military sources tell me.
 Well, that's a good point. Abductees do say they have been telepathically, almost universally, say they've been telepathically communicated with. That is true.
 
 [01:59:12] William Louis McDonald:  
-And some of them actually see the arrangement by where you know the aliens are either standing on the flight deck or where they're sitting in some type of reclining chair that you know form fits to their bodies.
+And some of them actually see the arrangement by where you know the aliens are either standing on the flight deck or where they're sitting in some type of reclining chair
+
+[01:59:24] Art Bell:  
+Right.
+
+[01:59:24] William Louis McDonald:  
+that you know form fits to their bodies.
 
 [01:59:27] Art Bell:  
 Correct. Yes.

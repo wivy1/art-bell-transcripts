@@ -159,10 +159,13 @@ I don't have a real sexy story. Like I wish I could say I was raised by wolves, 
 Yes.
 
 [00:21:45] Cody Lundin:  
-And I would put them on something called a phone booth. You probably remember those.
+And I would put them on something called a phone booth. You probably remember those, right?
 
 [00:21:48] Art Bell:  
-Right? I remember them. Yes.
+I remember them. Yes.
+
+[00:21:49] Cody Lundin:  
+Phone booth?
 
 [00:21:50] Cody Lundin:  
 Yeah, and on stores and windows and wherever I could put this colored piece of paper saying, "Hey, you know, this is my Aboriginal Living Skills School, and I'm teaching skills," and that's literally how it started out, Art, because there was no Facebook, there was no cell phones, there was no YouTube, there was no way to project yourself as something you're not, you know, to be picked up by the next network as the flavor of the month survival show on TV. You had to work for your clients.
@@ -222,10 +225,10 @@ Not at all. Oh no, not at all. You were in the military or no?
 Oh God, no.
 
 [00:25:12] Art Bell:  
-No?
+No, huh?
 
-[00:25:13] Cody Lundin:  
-No. Dad was.
+[00:25:12] Cody Lundin:  
+You kidding? No. Dad was.
 
 [00:25:14] Art Bell:  
 I see. Yeah, my dad was too. All right, hold it right there.
@@ -1206,7 +1209,13 @@ Well then, folks, this is really
 Way, way pre-survival TV.
 
 [01:29:31] Art Bell:  
-Yeah, this is actually breaking news that you're hearing tonight. Then I didn't know we'd get here, but I clearly see how we got here. Breaking news. Yeah. And I understand you can't say more. How about? Can you talk about timelines? In other words, without talking about what the show will be, when might we expect to be able to see it?
+Yeah, this is actually breaking news that you're hearing tonight. Then I didn't know we'd get here, but I clearly see how we got here. Breaking news.
+
+[01:29:40] Cody Lundin:  
+Yeah. Yeah.
+
+[01:29:42] Art Bell:  
+And I understand you can't say more. How about? Can you talk about timelines? In other words, without talking about what the show will be, when might we expect to be able to see it?
 
 [01:29:57] Cody Lundin:  
 I don't know. And if I knew, I know that there's a lot of people out there, and this is a wonderful chance for me to market this, and I really appreciate you allowing this. But I don't want to put myself in a box because it's so labor intensive. Because it's me and a couple other people. You know, on Dual Survival, there was like massive amounts of crew and 15 people back in New York City. And I'm probably like you are where I'm. Well, I don't know. I'll call myself anal retentive because I am, and I want this thing done right. And so I have my hands in every little bit of the pie, and that takes time because there's only one of me. I'm finding myself I can't delegate now because all the creative stuff is coming out of my head, so I really can't say, "Hey, so and so, can you write a script about X, Y, and Z?" I can't do that, so it's taking a lot of time. We've been shooting for quite some time. It's not a new concept, but really, I've told you more than I've told anyone else-you and your tens of thousands of billions of listeners-and really, I don't. I would love to tell you about the show later on,
@@ -1538,7 +1547,13 @@ I'm starving to death. Well-
 There's the context for you.
 
 [01:52:36] Art Bell:  
-Okay. Well, the Donner Party says it all, right? I think.
+Okay. Well, the Donner Party says it all,
+
+[01:52:39] Cody Lundin:  
+Yeah.
+
+[01:52:39] Art Bell:  
+right? I think.
 
 [01:52:40] Cody Lundin:  
 Well, does that mean yes or no?
@@ -1667,7 +1682,25 @@ London, Ohio.
 Yes.
 
 [02:01:13] Caller 1 (James):  
-Yep. Yep. Now my master's is in emergency management, and I actually have read Cody's books. They're awesome. Hearing him tonight explain some of the things, I think he understands that, like an EMP, any kind of thing that happens, he's exactly right. They say on an EMP attack in central, you know, central to the U.S. If that did that, 90% of the people in the U.S. would be dead from feces, just like he's talking about, not being able to get to their drugs from you know the older folks and people who need drugs, or the young people who have whatever.
+Yep. Yep. Now my master's is in emergency management, and I actually have read Cody's books. They're awesome. Hearing him tonight explain some of the things, I think he understands that, like an EMP, any kind of thing that happens, he's exactly right. They say on an EMP attack in central, you know, central to the U.S. If that did that, 90% of the people in the U.S. would be dead from feces, just like he's talking about,
+
+[02:01:41] Art Bell:  
+Yep.
+
+[02:01:41] Caller 1 (James):  
+not being able to get to their drugs
+
+[02:01:43] Art Bell:  
+Right.
+
+[02:01:43] Caller 1 (James):  
+from you know the older folks and people who need drugs,
+
+[02:01:46] Art Bell:  
+Right.
+
+[02:01:46] Caller 1 (James):  
+or the young people who have whatever.
 
 [02:01:49] Art Bell:  
 Right.
@@ -1845,8 +1878,8 @@ Yes.
 [02:13:52] Cody Lundin:  
 Like self reliance doesn't have to be scary. It doesn't have to be fear based. My grandparents called it good old common sense, and so I take my heart is with my grandparents because they originally inspired me to do more with less because they could do. They went through the Depression for God's sake, you know, and told me some of the stories, and so they're my inspiration with trying to be prepared and not doing it with this psycho zombie fear, you know, that's so common out there. It's a big mistake. Fear is the mind killer, right? Dune, Bene Gesserit training, Frank Herbert. You know, fear is the mind killer, and it really is, and it can keep you alive. Adrenaline's a wonderful thing, but it can also paralyze your thought process.
 
-[02:14:33] Art Bell:  
-You know, though, even if it's zombies that gets them to prepare, it's not all that bad. If they prepare, then they prepare. So
+[02:14:31] Art Bell:  
+Mm-hmm. You know, though, even if it's zombies that gets them to prepare, it's not all that bad. If they prepare, then they prepare. So
 
 [02:14:45] Cody Lundin:  
 I agree, and you know, I'm a purist by now, and you know, I'm pretty hardcore.
@@ -1921,7 +1954,13 @@ Well, I don't know. I mean, there's a lot of green areas now. A lot of like, the
 Lots of them. Lots of them.
 
 [02:20:27] Cody Lundin:  
-Who will eventually kill each- yeah, kill each other off or try to take your stuff or whatever. So there'll be the initial casualties of people taking twelve you know buckshot to the face, stuff like that. That's just human nature. And but whether you stay or whether you go, I mean, where are you going? You know, people always think I'm going to head to the hills. There's a lot of I mean, a lot of dead people in the hills, Art, you know? It's like try to shelter in place if you can. Have a plan B. Try to have a plan C. You know, and again, there's so many variables in this situation. It can be so scary and confusing, and everyone's trying to sell you this crap on their website that have no experience in survival skills. Stick to basic physiology first, and realize that everyone's going to be really scared. So that's where the psychology comes in, and the physics of heat loss and gain regarding hypo- and hyperthermia are key. And that's again, we go back to my homestead, or the right clothing, and the right environment, or the sleeping bag you brought with you, etc. Because a grid down situation in the winter time in Minnesota is much different than a grid down situation in June in Phoenix. So you know, it's these catastrophes like in France where they had the grid down in August when most people were on vacation because that's how they do things there. Thousands of people died in their apartments, Art, of hyperthermia and dehydration.
+Who will eventually kill each- yeah, kill each other off or try to take your stuff or whatever. So there'll be the initial casualties of people taking twelve you know buckshot to the face,
+
+[02:20:37] Art Bell:  
+Oh yeah.
+
+[02:20:37] Cody Lundin:  
+stuff like that. That's just human nature. And but whether you stay or whether you go, I mean, where are you going? You know, people always think I'm going to head to the hills. There's a lot of I mean, a lot of dead people in the hills, Art, you know? It's like try to shelter in place if you can. Have a plan B. Try to have a plan C. You know, and again, there's so many variables in this situation. It can be so scary and confusing, and everyone's trying to sell you this crap on their website that have no experience in survival skills. Stick to basic physiology first, and realize that everyone's going to be really scared. So that's where the psychology comes in, and the physics of heat loss and gain regarding hypo- and hyperthermia are key. And that's again, we go back to my homestead, or the right clothing, and the right environment, or the sleeping bag you brought with you, etc. Because a grid down situation in the winter time in Minnesota is much different than a grid down situation in June in Phoenix. So you know, it's these catastrophes like in France where they had the grid down in August when most people were on vacation because that's how they do things there. Thousands of people died in their apartments, Art, of hyperthermia and dehydration.
 
 [02:21:48] Art Bell:  
 Oh, I believe it.

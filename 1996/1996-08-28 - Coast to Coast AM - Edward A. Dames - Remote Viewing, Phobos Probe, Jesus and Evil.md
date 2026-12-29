@@ -149,7 +149,13 @@ Yes, I can. I can do that now. Essentially, the Phobos 2 spacecraft was decommis
 Oh my!
 
 [00:10:30] Edward A. Dames:  
-Now, this essentially what was what's extremely surprising is that this machine is not made by anybody down here on our planet. It is robotic in nature. It appears to be have some type of ascension that we don't understand. Totally alien type of technology. Nevertheless, it's there, and there are others like it on the surface. The space probe, the Phobos 2 space probe, appears to have entered a sector of Martian airspace that could be comparable to an air defense interrogation zone, and using military Earth-bound terms. And when that happened, a whole ensemble of events followed, beginning with this object rising from the Martian surface, in our report we describe the technical features of the object and how it traveled, among a number of other things.
+Now, this essentially what was what's extremely surprising is that this machine is not made by anybody down here on our planet. It is robotic in nature. It appears to be have some type of ascension that we don't understand. Totally alien type of technology. Nevertheless, it's there, and there are others like it on the surface. The space probe, the Phobos 2 space probe, appears to have entered a sector of Martian airspace that could be comparable to an air defense interrogation zone, and using military Earth-bound terms. And when that happened, a whole ensemble of events followed, beginning with this object rising from the Martian surface, in our report we describe the technical features of the object and how it traveled,
+
+[00:11:22] Art Bell:  
+Wow.
+
+[00:11:22] Edward A. Dames:  
+Among a number of other things.
 
 [00:11:24] Art Bell:  
 Well, of course that implies a zillion things. That implies Martians, I guess. It implies intelligent life on Mars and or below Mars. What is there?
@@ -272,7 +278,13 @@ Mm-hmm.
 And then, of course, the bomb theory. And I'm wondering if PSI TECH has done or intends to do any work on this problem.
 
 [00:23:35] Edward A. Dames:  
-Well, Art, this type of problem is very easy for us to do. It's the kind of thing that does not require a lot of work to determine to ascertain the nature of that event, whatever happened. It would be a lot of work to track down if it was indeed a bomb or missile. To track down the culprits, the perpetrators of the event, that would require a lot of work and would take weeks before we could pinpoint the individual or individuals involved. If we do the work, we would make it available to the public. In the past, we've worked with the FBI and other law enforcement agencies and federal agencies. When we work with federal agencies, we have to keep the work quiet, as you might imagine. You don't do things like that and
+Well, Art, this type of problem is very easy for us to do. It's the kind of thing that does not require a lot of work to determine to ascertain the nature of that event, whatever happened. It would be a lot of work to track down if it was indeed a bomb or missile. To track down the culprits, the perpetrators of the event,
+
+[00:24:01] Art Bell:  
+Mm-hmm.
+
+[00:24:01] Edward A. Dames:  
+That would require a lot of work and would take weeks before we could pinpoint the individual or individuals involved. If we do the work, we would make it available to the public. In the past, we've worked with the FBI and other law enforcement agencies and federal agencies. When we work with federal agencies, we have to keep the work quiet, as you might imagine. You don't do things like that and
 
 [00:24:28] Art Bell:  
 So in other-

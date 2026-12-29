@@ -61,7 +61,7 @@ Art, here we'll start here. We'll back up a little bit, and then some techniques
 Okay, you're exactly right. But now the important part: how do I stop it?
 
 [00:18:17] Nicole Sebastian:  
-Yeah, ah, well, I would suggest, Art, that you merely HU, which is a phenomenal technique. We'll share with your listeners.
+Yeah, ah, well, I would suggest, Art, that you merely HU, which is a phenomenal technique. We'll share with your listeners. You HU-
 
 [00:18:27] Art Bell:  
 That I'm sorry, the technique name again.

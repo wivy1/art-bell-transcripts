@@ -577,7 +577,13 @@ But I've got one story that I don't know if it's ghost or not, but it definitely
 All right.
 
 [00:39:23] Caller 5 (Ben):  
-I'm living in Eastern Kentucky, growing up on this haunted hill, and besides the neighborhood there, there is a dirt road. It's a gas road. There's gas wells out there, and this is where we rode our dirt bikes and four-wheelers and everything like that.
+I'm living in Eastern Kentucky, growing up on this haunted hill.
+
+[00:39:27] Art Bell:  
+Mm-hmm.
+
+[00:39:28] Caller 5 (Ben):  
+And besides the neighborhood there, there is a dirt road. It's a gas road. There's gas wells out there, and this is where we rode our dirt bikes and four-wheelers and everything like that.
 
 [00:39:43] Art Bell:  
 Right.
@@ -1500,7 +1506,13 @@ And I mean, it was just you talk about, gee, why don't you move out of this plac
 Yeah, you know, when you move in and you see sage, that's the big tip-off right there.
 
 [01:51:05] Caller 17 (Michael):  
-Or it really should have been. And I just want to tell you one cat story. I know you're a cat fancier. We had a cat, little cat Scraps, that we had for 13 years, and we were moving to Virginia, and she was in really, really poor health, and we decided to have her euthanized before we took her to Virginia before we moved to Virginia. Well, my wife and I were, and she had this little cage, like a travel cage, she used to love to sleep on in the kitchen,
+Or it really should have been. And I just want to tell you one cat story. I know you're a cat fancier.
+
+[01:51:11] Art Bell:  
+Mm-hmm.
+
+[01:51:11] Caller 17 (Michael):  
+We had a cat, little cat Scraps, that we had for 13 years, and we were moving to Virginia, and she was in really, really poor health, and we decided to have her euthanized before we took her to Virginia before we moved to Virginia. Well, my wife and I were, and she had this little cage, like a travel cage, she used to love to sleep on in the kitchen,
 
 [01:51:35] Art Bell:  
 Right?
@@ -1665,7 +1677,13 @@ And you're telling me in real life this man was not there.
 No, there was no one but us three ladies on this street.
 
 [02:03:10] Art Bell:  
-And well, one thing you don't ever mistake is getting pushed. I mean, you know when you're pushed.
+Mm-hmm-hmm.
+
+[02:03:11] Caller 19 (Candace):  
+And-
+
+[02:03:12] Art Bell:  
+Well, one thing you don't ever mistake is getting pushed. I mean, you know when you're pushed.
 
 [02:03:18] Caller 19 (Candace):  
 Exactly. I mean, and you know Debbie's taking these photos, and she's not seeing anything. She thinks she's photographing me, and so she turns and takes some more. And we're like, okay, now we're really behind. We've got to get going. And I'm just like, okay, this is weird. And so we finish the tour, and we all go back to Holly's house, and hit the sack. And we wake up in the morning, and we're all getting our coffee on, and you know we're in our jammies in the kitchen, and we have the bar stools pulled up to the counter, and we're looking through our photographs, and I happen to pick up Debbie's camera, and like, what are all these lights in this photograph? And to myself, and I'm looking, I'm like, oh my goodness, this can't be. I mean, you just don't you don't even anticipate something like that in a photograph of yourself. And I hand, I said, "oh my God, Debbie, look at this photograph." And she took the camera from me, and just simply shrieked.
@@ -1788,7 +1806,13 @@ Okay. I moved into this house 12 years ago, and every evening between 7 and 9, t
 Right.
 
 [02:12:44] Caller 21 (Michael):  
-It's like someone hitting it, not knocking. And through the years, I've, you know, I go to the door and look out the peephole, and nothing's there. And so I just kind of blew it off as, you know, it's my ghost. Well, one night I decided, okay, I'm going to go outside and sit out there and see if this is the kids or what. And I went outside and I stayed out till about 9:30. Come back in the house and sit down. I get a thump again. And so, I don't know what this is. Has been going on for 12 years. And I called you about three weeks ago and told you that my cat sees something flying around the room, and you told me that you don't want to know what it is because if it would get a hold of me, it would tear me up. That's haunted me ever since.
+It's like someone hitting it, not knocking. And through the years, I've, you know, I go to the door and look out the peephole, and nothing's there. And so I just kind of blew it off as, you know, it's my ghost. Well, one night I decided, okay, I'm going to go outside and sit out there and see if this is the kids or what. And I went outside and I stayed out till about 9:30. Come back in the house and sit down. I get a thump again. And so, I don't know what this is. Has been going on for 12 years. And I called you about three weeks ago and told you that my cat sees something flying around the room.
+
+[02:13:33] Art Bell:  
+Sure.
+
+[02:13:34] Caller 21 (Michael):  
+And you told me that you don't want to know what it is because if it would get a hold of me, it would tear me up. That's haunted me ever since.
 
 [02:13:44] Art Bell:  
 Yeah,
@@ -1824,7 +1848,13 @@ And obviously, it was crushing beyond words for me. And in the weeks and months 
 Sure.
 
 [02:16:14] Caller 22 (Mark):  
-And so would come home immediately, take a shower, get the grime off, and I was in the shower, and all of a sudden a song came into my head, was-I didn't attach any significance to it at the time. It was a song from Paul's favorite band of all time, called The Smiths. And so I exercised my God-given right as a person living by myself to sing in the shower, which I immediately started to do. And within one or two seconds of my starting to sing this song, which I did not think of, the song came to me and sort of asked to be sung in an odd way. You know, I think.
+And so would come home immediately, take a shower, get the grime off, and I was in the shower, and all of a sudden a song came into my head, was-I didn't attach any significance to it at the time. It was a song from Paul's favorite band of all time, called The Smiths. And so I exercised my God-given right as a person living by myself to sing in the shower, which I immediately started to do.
+
+[02:16:55] Art Bell:  
+Mm-hmm.
+
+[02:16:55] Caller 22 (Mark):  
+And within one or two seconds of my starting to sing this song, which I did not think of, the song came to me and sort of asked to be sung in an odd way. You know, I think.
 
 [02:17:12] Art Bell:  
 What happened?
@@ -1860,7 +1890,13 @@ Oh, I'm a truck driver, and I'm currently in North Carolina.
 Okay.
 
 [02:18:48] Caller 23 (Lisa):  
-So, my husband was in the Navy, and we were stationed in Guam, and he was out at sea. And my little girl was about two years old at the time, and we were sitting in the living room having McDonald's for lunch. And she looks over at the staircase, which is off to her left, and I'm off to her right, sitting on the couch. And she's looking at the staircase, and she turns around and she looks at me, and she says, "Mom, can I give that man a French fry?" And I said, "Yeah, okay, sure." And she turns back around and looks toward the staircase again, and then she looks back at me and says, "Where'd he go, Mom?" And I said, "I don't know, baby. I never saw the man." That was just that's it.
+So, my husband was in the Navy, and we were stationed in Guam, and he was out at sea. And my little girl was about two years old at the time, and we were sitting in the living room having McDonald's for lunch. And she looks over at the staircase, which is off to her left, and I'm off to her right, sitting on the couch. And she's looking at the staircase, and she turns around and she looks at me, and she says, "Mom, can I give that man a French fry?" And I said, "Yeah, okay, sure." And she turns back around and looks toward the staircase again, and then she looks back at me and says, "Where'd he go, Mom?" And I said, "I don't know, baby. I never saw the man."
+
+[02:19:47] Art Bell:  
+Mm-hmm.
+
+[02:19:50] Caller 23 (Lisa):  
+That was just... that's, that's it.
 
 [02:19:52] Art Bell:  
 Okay, well, that's a good one, I guess. It could there could have been a man there that you didn't see, or
@@ -2022,7 +2058,13 @@ Right, right, right. Well, you know, I didn't read about that, but that's the ki
 Oh no, yes, I see it coming, I hear it coming,
 
 [02:37:14] Caller 26 (Bill):  
-Right? And she was dead within 24 hours of a pulmonary embolus, the blood clot to her lungs, and nobody thought she was going to die, so it wasn't like somebody was just going to the people that we expected to die.
+Right? And she was dead within 24 hours of a pulmonary embolus, the blood clot to her lungs.
+
+[02:37:19] Art Bell:  
+My God.
+
+[02:37:19] Caller 26 (Bill):  
+And nobody thought she was going to die, so it wasn't like somebody was just going to the people that we expected to die.
 
 [02:37:28] Art Bell:  
 I hear you,
@@ -2127,6 +2169,12 @@ Now, why would you go back after that?
 Well, because we-I just went out to visit. It was broad daylight.
 
 [02:48:12] Art Bell:  
+Mm-hmm.
+
+[02:48:13] Caller 28 (Jeff):  
+Was a completely different thing.
+
+[02:48:13] Art Bell:  
 All right. So you went. You went back.
 
 [02:48:15] Caller 28 (Jeff):  

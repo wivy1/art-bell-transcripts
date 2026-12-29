@@ -2816,7 +2816,13 @@ During the Northridge quake?
 Yes, in '94. Yeah, and three streets over, almost every building was collapsed.
 
 [01:57:53] Art Bell:  
-Yeah, see, that's even worse. Yeah. You just don't ever feel the same about things, do you?
+Yeah, see, that's even worse.
+
+[01:57:55] Caller 20 (Terry):  
+Yeah.
+
+[01:57:55] Art Bell:  
+You just don't ever feel the same about things, do you?
 
 [01:57:58] Caller 20 (Terry):  
 No, you don't. I mean, they green-tagged our building, and two buildings down got a red tag. It was demolished. So you just, you know, something's watching out. You hope.
@@ -4079,7 +4085,19 @@ That's what did him in. That's what did Bobby in too. They didn't toe the line. 
 What do you think about? Obviously, I mean, Bush or Gore will be the next president.
 
 [02:47:15] Caller 27:  
-Don't know as much about Gore. I know Bush. I know that George Bush has been involved with the Skull and Crossbones. I know, being in charge of the CIA. The CIA is awfully shady, and when you study that, it's quite a bit of stuff that it's involved with. And I've heard that they're quite big in the drug trade. That's what I've heard. The Bushes are very big in the drug trade.
+Don't know as much about Gore. I know Bush. I know that George Bush has been involved with the Skull and Crossbones. I know, being in charge of the CIA. The CIA is awfully shady, and when you study that, it's quite a bit of stuff that it's involved with. And I've heard that they're quite big in the drug trade.
+
+[02:47:38] Art Bell:  
+Let me...
+
+[02:47:39] Caller 27:  
+That's what I've heard.
+
+[02:47:40] Art Bell:  
+Let me stop you.
+
+[02:47:40] Caller 27:  
+The Bushes are very big in the drug trade.
 
 [02:47:41] Art Bell:  
 Well, that's what's being. I know that's the big bad rumor going around. But you know, if really so many people believe this of George Bush, senior and now to be-

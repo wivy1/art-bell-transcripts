@@ -1021,7 +1021,13 @@ Art Bell, your recent interview with Patrick Combs, the gentleman who cashed the
 Yes.
 
 [01:42:49] Art Bell:  
-Yes. Is our bill? Mmm. Let me check. Yes, it appears to be.
+Yes.
+
+[01:42:50] Caller 18:  
+Is Art Bell?
+
+[01:42:51] Art Bell:  
+Mmm. Let me check. Yes, it appears to be.
 
 [01:42:58] Caller 18:  
 And oh, okay. Let me turn off my radio.
@@ -1033,10 +1039,16 @@ By all means.
 And this is Art Bell? I'm on the air right now?
 
 [01:43:06] Art Bell:  
-I sure hope so. Otherwise, we're in trouble. Okay,
+I sure hope so. Otherwise, we're in trouble.
 
 [01:43:09] Caller 18:  
-Boy. It's the first time I ever called. Oh. I have a comment about the. Oh, I forgot.
+Okay, boy, it's the first time I ever called.
+
+[01:43:11] Art Bell:  
+Oh.
+
+[01:43:12] Caller 18:  
+I have a comment about the. Oh, I forgot.
 
 [01:43:15] Art Bell:  
 Well, let's see. Where are you?

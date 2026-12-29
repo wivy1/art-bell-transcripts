@@ -1652,7 +1652,13 @@ Well, I will be honest. Is her name Tara?
 Mm-hmm.
 
 [02:28:02] Harlot the Witch:  
-Tara. Yes. With all due respect, may I ask your age, please?
+Tara?
+
+[02:28:03] Caller 13 (Tara):  
+Yes.
+
+[02:28:03] Harlot the Witch:  
+With all due respect, may I ask your age, please?
 
 [02:28:06] Caller 13 (Tara):  
 I am 21.

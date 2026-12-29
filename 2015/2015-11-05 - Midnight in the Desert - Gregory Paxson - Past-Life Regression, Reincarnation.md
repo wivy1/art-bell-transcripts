@@ -312,7 +312,19 @@ All right, hold that story. Hold that. Hold on to that story. Hold it. Hold it. 
 Sure.
 
 [00:29:35] Art Bell:  
-I'm sorry. Apparently, you're having a hard time hearing me when I'm trying to make it a conversation. That could be a function. It could be a function of Skype. I'm not sure. Go ahead. So, what I didn't get is certainly your first experience was fascinating, and I understand why you then went from that point. My question was going to be: apparently, you were what already a hypnotist. I mean, what was? You don't just suddenly become a hypnotist overnight and start taking people back into prior lives. So, when did you become a hypnotist?
+I'm sorry. Apparently, you're having a hard time hearing me when I'm trying to make it a conversation. That could be a function.
+
+[00:29:41] Gregory Paxson:  
+Oh, okay.
+
+[00:29:42] Art Bell:  
+It could be a function of Skype. I'm not sure.
+
+[00:29:46] Gregory Paxson:  
+Go ahead.
+
+[00:29:47] Art Bell:  
+So, what I didn't get is certainly your first experience was fascinating, and I understand why you then went from that point. My question was going to be: apparently, you were what already a hypnotist. I mean, what was? You don't just suddenly become a hypnotist overnight and start taking people back into prior lives. So, when did you become a hypnotist?
 
 [00:30:12] Gregory Paxson:  
 Oh no, I do everything backwards.
@@ -2128,7 +2140,13 @@ Yeah.
 And when I ask them to go back to the source of the dream, they describe not only what's in the dream but everything that happened before and after, and then that clears it up and they stop having the dreams because they're usually not fun dreams.
 
 [02:02:40] Caller 2:  
-Okay, because I've always had the same dream that I've had for a long time. I've had three different drowning dreams, one of which is in a time that I can't that I think is in the future, but I'm not sure. But I know two for a fact are in the past. And I was and listening to you tonight, I was wondering if that's an indication of something. I don't know, so I don't want to hold this line too much. Art. I know other people want to talk.
+Okay, because I've always had the same dream that I've had for a long time. I've had three different drowning dreams, one of which is in a time that I can't that I think is in the future, but I'm not sure. But I know two for a fact are in the past. And I was and listening to you tonight, I was wondering if that's an indication of something. I don't know, so I don't want to hold this line too much, Art.
+
+[02:03:00] Gregory Paxson:  
+It is.
+
+[02:03:01] Caller 2:  
+I know other people want to talk.
 
 [02:03:03] Art Bell:  
 Yeah, it's really jammed. Thank you for the call. And we're not going to have time to really answer this, but drowning dreams. Boy, yeah, I bet that's an indication of something. We'll find out.

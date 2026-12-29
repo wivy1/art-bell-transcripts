@@ -1538,10 +1538,16 @@ And I was thinking, you think maybe that could be something like maybe since the
 Yeah, I understand where you're going, but I think you're going around the bend there. It could look, it could be anything. What do I know? All I know is this alien autopsy film. For all the screeching and screaming that I've heard about how silly it is, not there has not been one serious hole shot in the whole thing yet, not one. And I think Bob Shell came on here and added a lot of credibility to it. And the photographs that we're about to publish definitely do. You can talk about mutations and genetic mutation and why that poor being who's really just a human being. You can talk about that all you want, but when you see the next photographs that we're going to publish, the ones with the panels from the boxes designed for six fingers. If you don't sit there and give some serious thought to the possibility that what you're seeing is as real as can be, then you're just simply not an open-minded person at all, or you have another agenda. This clearly, clearly, with the evidence we have so far, is either proof of an alien visit, which is not exactly a minor story, or the most involved, complex, long-term hoax that's ever been pulled off. Period. Either way, I calculate it to be a very large story, and I lean toward authenticity. West of the Rockies, you're on the air.
 
 [02:18:01] Caller 19:  
-All right.
+Art?
 
 [02:18:02] Art Bell:  
-Yes. Hi. Hello.
+Yes.
+
+[02:18:02] Caller 19:  
+Hi.
+
+[02:18:03] Art Bell:  
+Hello.
 
 [02:18:04] Caller 19:  
 Well, listen, will you forgive me? I was supposed to use the new caller line, but I'm at work, where I didn't want to put it on their bill.
@@ -2117,7 +2123,7 @@ Can you give me the? Can you give me the number on that?
 I don't know what I've done with a sheet. If you will listen tomorrow morning, I would be happy. I'm looking for it like crazy. If you'll listen, I've got a million faxes here. I'm sorry, it's lost in the pile. If you'll listen tomorrow morning, I'll get it on the air for you.
 
 [02:47:15] Caller 27 (Bob):  
-Eleven ten sound familiar? I guess that's all right.
+Does seven ten or eleven ten sound familiar? I guess that's all right.
 
 [02:47:20] Art Bell:  
 I'm sorry.

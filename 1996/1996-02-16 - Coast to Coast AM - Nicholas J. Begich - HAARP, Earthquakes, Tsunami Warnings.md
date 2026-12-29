@@ -1291,7 +1291,19 @@ So we know at least the military would be protected. The next question is, what 
 I don't. I believe they've tested this type of technology. Normally, the ideal environment for testing this kind of weapon would be in a war scenario, and we've certainly had a number of minor conflicts from you know from Panama to Grenada to Somalia to Bosnia. I mean, and on and on. The Gulf War. I believe that we've tested these types of weapons in those environments as they become available to the military, and to just, and it's not just me saying this. Let's take the words of Jimmy Carter's national security adviser, and I'm just going to read a very short quote. It says, "Unhindered by the restraints of traditional values, this elite would not hesitate to achieve its political ends by using the latest modern techniques for influencing public behavior and keeping society under close surveillance and control. Technical and scientific momentum would then feed on the situation it exploits." And what he was writing about was the introduction of new new technologies for what he what he says are quote a more controlled and directed society unquote. And you know this is exactly what we've been saying: is if they have it, you know, will they use it? And I think the history shows clearly. And we lay out a number of those historical events in our book that show that the government, when they've had technologies or wanted to try technologies, they've tested them, and they've even tested a number of their ideas on American people. And this is well recorded in the history.
 
 [02:50:56] Art Bell:  
-It is well recorded in recent record, Doctor, as Hazel O'Leary has come forward, talked about giving plutonium or radioactive materials to children, older people, pregnant women. Yeah. Now, a government that would do that and admit you know, decades later, I cannot imagine would hesitate in this modern day and age of looser ethics and morality to test whatever they need to test.
+It is well recorded in recent record, Doctor, as Hazel O'Leary has come forward, talked about giving plutonium or radioactive materials to children, older people,
+
+[02:51:11] Nicholas J. Begich:  
+Yeah.
+
+[02:51:12] Art Bell:  
+Pregnant women.
+
+[02:51:14] Nicholas J. Begich:  
+Yeah.
+
+[02:51:14] Art Bell:  
+Now, a government that would do that and admit it, you know, decades later, I cannot imagine would hesitate in this modern day and age of looser ethics and morality to test whatever they need to test.
 
 [02:51:28] Nicholas J. Begich:  
 Yeah, and this, you know, we show in the book the CIA's testing of LSD on American service members without consent,

@@ -2405,7 +2405,13 @@ Um, well, I was discus- um, talking to you about this book I read about the extr
 Yes.
 
 [02:32:13] Caller 34 (Sam):  
-And, um, I was wondering the possibility about the connection with Hale Bob and Egypt. Hale Bob, sir. B O-
+And, um, I was wondering the possibility about the connection with Hale Bob and Egypt, and-
+
+[02:32:18] Art Bell:  
+Hale-Bopp, sir. B O-
+
+[02:32:20] Caller 34 (Sam):  
+Huh?
 
 [02:32:21] Art Bell:  
 B O P P.
@@ -2416,8 +2422,8 @@ B O P B?
 [02:32:24] Art Bell:  
 P P, like-
 
-[02:32:26] Caller 34 (Sam):  
-Bopp.
+[02:32:25] Caller 34 (Sam):  
+P. Bopp.
 
 [02:32:26] Art Bell:  
 Yes. Paul.

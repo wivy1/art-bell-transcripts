@@ -520,7 +520,13 @@ So if there is enough matter density in the universe, then space will take the f
 Okay, so the universe then is feedback, and feedback by its nature is infinite.
 
 [00:55:00] Adair Butchins:  
-Well, this is what I'm coming to.
+Well,
+
+[00:55:00] Art Bell:  
+Is that-
+
+[00:55:00] Adair Butchins:  
+This is what I'm coming to.
 
 [00:55:02] Art Bell:  
 Is that fair?
@@ -1074,7 +1080,19 @@ You think you're generating random numbers? You're not.
 You're not.
 
 [01:42:45] Adair Butchins:  
-It may have something to do with that. I can't explain that, but as far as actual consciousness is concerned, I can explain the various theories that people have. But it is very strange because when you think of it, if you read stories about statues in the story, you have a statue, then the statue suddenly comes to life. Well, we all think, you know, this is just a story. But in fact, if you go over about 3 or 4 billion years, it's true because here you have a universe with completely non-conscious elements: carbon, oxygen, nitrogen, and so on, hydrogen, and you put them all together, and suddenly you're finding a living person with the sense of identity who can think. How on earth can these conscious thoughts arise from non-conscious material? That is the real question.
+It may have something to do with that. I can't explain that, but as far as actual consciousness is concerned,
+
+[01:42:57] Art Bell:  
+Mm-hmm.
+
+[01:42:57] Adair Butchins:  
+I can explain the various theories that people have. But it is very strange because when you think of it, if you read stories about statues in the story, you have a statue, then the statue suddenly comes to life. Well, we all think, you know, this is just a story. But in fact, if you go over about 3 or 4 billion years, it's true because here you have a universe with completely non-conscious elements: carbon, oxygen, nitrogen, and so on, hydrogen, and you put them all together, and suddenly you're finding a living person with the sense of identity who can think. How on earth can these conscious thoughts arise from non-conscious material?
+
+[01:43:48] Art Bell:  
+Hmm.
+
+[01:43:48] Adair Butchins:  
+That is the real question.
 
 [01:43:49] Art Bell:  
 Then, based on most of what I think I've heard you say, wouldn't prayer, you know, praying to God, wouldn't that be more or less a total waste of time, Adair?

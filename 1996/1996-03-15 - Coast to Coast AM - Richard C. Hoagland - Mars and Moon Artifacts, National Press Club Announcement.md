@@ -606,7 +606,7 @@ Well, I'm not sure I can.
 It's a bare wire.
 
 [00:51:54] Art Bell:  
-Yeah.
+Yeah. Oh!
 
 [00:51:55] Richard C. Hoagland:  
 The whole thing is insulated for 13 miles, and the only place where there's a bare wire sticking out is at the damn end of it.
@@ -972,10 +972,16 @@ I wonder if they're going to be able to stop us.
 No, no. This we are on a roll. The truth is finally going to come out. And what I need from your audience, Art, is one crucial thing. This is a participatory experience. This is not, you know, a play-by-play. I need everyone in the audience tonight to do one thing. I need you to call or fax or write or email your local media outlets, television, wire services, newspapers, and demand that they have some kind of representation at this press conference. All right. What you need to do is to log on to Art's webpage, download the press release, send it to them, give them the email address if they want that. But make sure that you get to see your data 30 years overdue, and the only way you can do that is to put public pressure all over the nation on local media outlets which are not controlled, which cannot be bought, which still are curious, and if they know this is going down, they're going to want to participate in the fun.
 
 [01:13:05] Art Bell:  
-All right, that that participation aside, what do you expect in terms of coverage? For example, might you get C-SPAN? There,
+All right, that that participation aside, what do you expect in terms of coverage? For example, might you get C-SPAN there?
 
 [01:13:17] Richard C. Hoagland:  
-We are actively talking to C-SPAN. We are actively talking to CNN right now, and it looks like I'm going to be with some of my colleagues on Burden of Proof at 12:30 on Thursday.
+We are actively talking to C-SPAN.
+
+[01:13:19] Art Bell:  
+Oh, you are?
+
+[01:13:19] Richard C. Hoagland:  
+We are actively talking to CNN right now, and it looks like I'm going to be with some of my colleagues on Burden of Proof at 12:30 on Thursday.
 
 [01:13:28] Art Bell:  
 Oh, no kidding!

@@ -989,7 +989,13 @@ Well, I will say this. For instance, my teacher Michael Harner, who has had 40 y
 Never found evil.
 
 [01:39:39] J. Timothy Green:  
-He has found there are some wandering souls that can be troublesome, but my to your the person who faxed that. What I would say is, if you are ever out of your body and you are and you become scared or you come into contact with anything you do not want to be in contact with, you can immediately go back into your body. Simply, you simply will yourself back into your body.
+He has found there are some wandering souls that can be troublesome, but my to your the person who faxed that. What I would say is, if you are ever out of your body and you are and you become scared or you come into contact with anything you do not want to be in contact with, you can immediately go back into your body.
+
+[01:40:03] Art Bell:  
+Hmm.
+
+[01:40:04] J. Timothy Green:  
+Simply, you simply will yourself back into your body.
 
 [01:40:07] Art Bell:  
 All right. Here's one other for you, and this has been a real stumper. There are a lot of people who die in their sleep.

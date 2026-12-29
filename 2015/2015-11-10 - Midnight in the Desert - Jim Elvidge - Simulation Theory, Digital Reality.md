@@ -73,7 +73,13 @@ Well, in our universe we have a certain set of laws that we live by. We have phy
 Not even Microsoft.
 
 [00:20:30] Art Bell:  
-So, occasionally, oh, I don't know about you, but occasionally, I'll get my computer will freeze suddenly, or I'll get a blue screen. That's really bad, or any number of things that happen with a computer and with programming. Perfect as it may be, something somewhere in the machine, you know, throws up and it freezes. So I guess what I'm saying is what we call the paranormal. What I call the paranormal and talk about all the time on this radio program, maybe it's somebody's programming error. You know, some update that didn't happen quite right or something, and something glitches in our world, in our matrix, if you will, something that shouldn't happen according to the normal laws of physics as we understand them happens, and we can't explain it, so we put it away somewhere and we don't. We just say, ah, glitch.
+So, occasionally, oh, I don't know about you, but occasionally, I'll get my computer will freeze suddenly, or I'll get a blue screen. That's really bad, or any number of things that happen with a computer and with programming. Perfect as it may be, something somewhere in the machine, you know, throws up and it freezes. So I guess what I'm saying is what we call the paranormal. What I call the paranormal and talk about all the time on this radio program, maybe it's somebody's programming error. You know, some update that didn't happen quite right or something, and something glitches in our world, in our matrix, if you will, something that shouldn't happen according to the normal laws of physics as we understand them happens, and we can't
+
+[00:21:25] Jim Elvidge:  
+Right.
+
+[00:21:25] Art Bell:  
+explain it, so we put it away somewhere and we don't. We just say, ah, glitch.
 
 [00:21:30] Jim Elvidge:  
 Exactly. Yeah. No, that's definitely one way of looking at the paranormal as a mistake in the matrix. It could also be something intentional. Perhaps you know we're meant to be able to experience those things rarely, or certain people might be able to experience them, because it gives us a hint of a greater reality, and it gives us a hint of, or gives us the impetus to push forward with research and things like that, which is interesting and keeps things moving. So, yeah, it could be either way. But the paranormal-I mean, people freak out at that word. But my goodness, that you know, the studies that have been done really demonstrate that it exists. I'm sure I know you're aware of the Global Consciousness Project, Princeton.
@@ -1340,7 +1346,13 @@ Or a parasitic lifestyle. That's interesting.
 So is your question about whether or not celestial bodies have consciousness?
 
 [02:14:53] Caller 14 (Marian):  
-Yeah, I was thinking that they living entities, and we are just sort of parasites on them, like planets, moons, and so on.
+Yeah, I was thinking that they living entities, and we are just sort of parasites on them, like planets,
+
+[02:15:05] Art Bell:  
+Yep.
+
+[02:15:05] Caller 14 (Marian):  
+moons, and so on.
 
 [02:15:08] Jim Elvidge:  
 Like the Gaia hypothesis?

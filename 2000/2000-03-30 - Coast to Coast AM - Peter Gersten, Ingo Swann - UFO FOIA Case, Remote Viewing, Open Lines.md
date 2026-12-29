@@ -2822,16 +2822,28 @@ I used to live up there pretty close.
 I said Houston just because it got mixed up in my mind because that's where my affiliate is, KTRH.
 
 [03:03:35] Caller 6 (Doug):  
-Yes, sir. K. Well, that's where I listen to them. Where else I listen to 570 or 710? I'm a real-
+Yes, sir. K. Well, that's where I listen to them. Or else I listen to 570 or 710 Amarillo.
 
 [03:03:40] Art Bell:  
-Let's see. That'd be KLIF Dallas, I guess. So it's Dallas, Fort Worth.
+Let's see. That'd be KLIF Dallas,
+
+[03:03:42] Caller 6 (Doug):  
+Uh-huh.
+
+[03:03:43] Art Bell:  
+I guess. So it's Dallas, Fort Worth.
 
 [03:03:45] Caller 6 (Doug):  
 And you guys are hard to get a hold of.
 
 [03:03:47] Art Bell:  
-Oh, we are. It's true, sir. All right.
+Oh, we are. It's true.
+
+[03:03:48] Caller 6 (Doug):  
+Yes, sir.
+
+[03:03:49] Art Bell:  
+All right.
 
 [03:03:50] Caller 6 (Doug):  
 Hey, y'all sound good, gentlemen.

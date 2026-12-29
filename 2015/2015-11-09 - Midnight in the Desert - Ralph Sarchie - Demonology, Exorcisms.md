@@ -938,10 +938,25 @@ Yes, I do.
 You do. Now, if I did something nice for your mother, would you like me or dislike me?
 
 [01:32:17] Caller 4 (Tmac):  
-If you did something nice to my mom,
+If you did something nice to my mom?
+
+[01:32:19] Art Bell:  
+Yes.
 
 [01:32:19] Ralph Sarchie:  
-Yes, you would like me. Oh well, yeah. So when I say my prayers and I say to the Blessed Mother, will you please pray to me for your pray for me to your son? You know, I love the fact that you are the mother of my Savior, and you said yes, and you are sanctified because the Savior of this world actually grew in her body. Her womb is sanctified ground. Why would we not honor the mother of God? We honor our own mothers, so why not honor God's mother? There's nothing wrong with it, and you know what? Jesus loves the Blessed Mother more than anything His Father created, and you know what? If she's good enough for Jesus, then she's good enough for me.
+Yes. You would like me?
+
+[01:32:21] Caller 4 (Tmac):  
+Oh, well, yeah.
+
+[01:32:23] Ralph Sarchie:  
+So when I say my prayers and I say to the Blessed Mother, will you please pray to me for your s- pray for me to your son? You know, I love the fact that you are the mother of my Savior, and you said yes, and you are sanctified because the Savior of this world actually grew in her body.
+
+[01:32:45] Art Bell:  
+Mm-hmm.
+
+[01:32:45] Ralph Sarchie:  
+Her womb is sanctified ground. Why would we not honor the mother of God? We honor our own mothers, so why not honor God's mother? There's nothing wrong with it, and you know what? Jesus loves the Blessed Mother more than anything His Father created, and you know what? If she's good enough for Jesus, then she's good enough for me.
 
 [01:33:07] Art Bell:  
 Can't argue with that, I guess.
@@ -1196,10 +1211,10 @@ Sorry. Thanks for the second swing at that. Anyway, this Ralph guy is, he, this 
 Well, thank you. I appreciate that.
 
 [01:50:39] Caller 10 (Mark the Amp-Shark):  
-Two things, real quick, Art. Write this down, and I hold you personally responsible, sir. And same with all these other nationwide shows, quote unquote. I think you do humankind a disservice by not occasionally holding. And I know this is shaky territory here, but I still feel you are morally bound, sir, to hold occasional mass, world prayer meetings. You it doesn't have to be specific. We have to pray for good against the devil. We have a very good chance to be overwhelmed by the devil, new world order, and we also have a very good chance to defeat these people. So please, Art, consider that. Thank you. And to Ralph, my question, sir, I'm a wayward Catholic. I had to divorce myself from the evil, what I see as the Roman Catholic Church, and I'm done, finished through with those people. So, how would you also? The one thing I can't quite squeeze into my new faith, sir, is I'm not quite over the threshold on Jesus. I think he was a definite. I'll call him a historical phenomenon. I'm not. I can't say with all of my heart that I believe that part of the story. I lean more to the wacko side. So here's my $64 question for Ralph: How do you comport, sir, all this wacko stuff, which I believe a lot of, and comment if you would on the same RCC Roman Catholic Church? Also, they're watching the heavens too. There's UFOs, ETs out there. I see God as part of one of these competing ETs. I cut it simple. I pray to the good, the good side, and we know the Roman Catholic Church has their Lucifer telescope and they're watching the heavens too. And how do you see our? I'm sorry, Ralph. Both of you guys, that's all. Shut up! I've hogged it enough. So, all right.
+Two things, real quick, Art. Write this down, and I hold you personally responsible, sir. And same with all these other nationwide shows, quote unquote. I think you do humankind a disservice by not occasionally holding. And I know this is shaky territory here, but I still feel you are morally bound, sir, to hold occasional mass, world prayer meetings. You it doesn't have to be specific. We have to pray for good against the devil. We have a very good chance to be overwhelmed by the devil, new world order, and we also have a very good chance to defeat these people. So please, Art, consider that. Thank you. And to Ralph, my question, sir, I'm a wayward Catholic. I had to divorce myself from the evil, what I see as the Roman Catholic Church, and I'm done, finished through with those people. So, how would you also? The one thing I can't quite squeeze into my new faith, sir, is I'm not quite over the threshold on Jesus. I think he was a definite. I'll call him a historical phenomenon. I'm not. I can't say with all of my heart that I believe that part of the story. I lean more to the wacko side. So here's my $64 question for Ralph: How do you comport, sir, all this wacko stuff, which I believe a lot of, and comment if you would on the same RCC Roman Catholic Church? Also, they're watching the heavens too. There's UFOs, ETs out there. I see God as part of one of these competing ETs. I cut it simple. I pray to the good, the good side, and we know the Roman Catholic Church has their Lucifer telescope and they're watching the heavens too. And how do you see our? I'm sorry, Ralph. Both of you guys, that's all. Shut up! I've hogged it enough. So, thank you very much.
 
 [01:52:34] Art Bell:  
-Thank you very much for the call. And I'm not even sure what you said, but the chances of me holding a mass on here are slim and zero. So, that's my answer to you. Now, I think he was sort of- I'll construct a question for him, even though what he said was somewhat disconnected, discombobulated. He did manage to get in the Lucifer telescope. In fact, there is a telescope that they've jokingly named Lucifer, and I guess it's next to the Vatican's telescope in Arizona. And he then started to refer to UFOs and the rest of it. So, I wonder how the church views the possibility of alien life, or do you not feel qualified to address that?
+All right. Thank you very much for the call. And I'm not even sure what you said, but the chances of me holding a mass on here are slim and zero. So, that's my answer to you. Now, I think he was sort of- I'll construct a question for him, even though what he said was somewhat disconnected, discombobulated. He did manage to get in the Lucifer telescope. In fact, there is a telescope that they've jokingly named Lucifer, and I guess it's next to the Vatican's telescope in Arizona. And he then started to refer to UFOs and the rest of it. So, I wonder how the church views the possibility of alien life, or do you not feel qualified to address that?
 
 [01:53:23] Ralph Sarchie:  
 Well, no, I believe that the UFO phenomenon is an alien is a demonic deception. Oh, these UFOs operate outside of the natural order instituted by God. I don't believe that another race of being created, can have that much power over our physical world. And you know, a lot of the phenomenon that is explained by these people that deal with the UFOs is extremely similar to diabolical activity.
@@ -1211,7 +1226,19 @@ So the whole thing is demonic. If
 I would believe it's demonic because it leads us away from that thought of we are created in the image of God. If there is another being created, then that theory is pretty much out of whack.
 
 [01:54:28] Art Bell:  
-Okay, then. Oh, Ralph, I've got one for you, buddy. I've sure got one for you. All right, then. Let's imagine the following, Ralph. A being comes down, representative of another world of alien beings, intelligent alien beings, and down the ramp he walks of the spacecraft, and we find a way to communicate with him, and he indicates that he seems like a good fella for the most part. But Ralph, he indicates that he doesn't understand the concept of God or religion or anything to do with anything like that. But yeah, he's a good fella, nevertheless. You would dub that being a demonic being?
+Okay, then. Oh, Ralph, I've got one for you, buddy.
+
+[01:54:31] Ralph Sarchie:  
+Okay.
+
+[01:54:32] Art Bell:  
+I've sure got one for you. All right, then. Let's imagine the following, Ralph.
+
+[01:54:37] Ralph Sarchie:  
+Uh-huh.
+
+[01:54:38] Art Bell:  
+A being comes down, representative of another world of alien beings, intelligent alien beings, and down the ramp he walks of the spacecraft, and we find a way to communicate with him, and he indicates that he seems like a good fella for the most part. But Ralph, he indicates that he doesn't understand the concept of God or religion or anything to do with anything like that. But yeah, he's a good fella, nevertheless. You would dub that being a demonic being?
 
 [01:55:14] Ralph Sarchie:  
 Well, at this particular point, yeah, and I know it's a hypothetical situation. It is, so it's a pretty tough question to answer. I am always searching for answers.

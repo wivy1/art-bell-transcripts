@@ -41,13 +41,16 @@ What little I have left, yes.
 Oh, it's great to hear you.
 
 [00:20:37] Art Bell:  
-Well, thank you. I've never been. I've never received a compliment for just reading the news. I thought that was no.
+Well, thank you. I've never been. I've never received a compliment for just reading the news. I thought that was-
 
-[00:20:43] Michael Heiser:  
-It's
+[00:20:42] Michael Heiser:  
+No, it's-
+
+[00:20:43] Art Bell:  
+I don't know. Generic.
 
 [00:20:44] Michael Heiser:  
-I don't know. I have hackles too. You know, at the at your introduction, you know, your
+It's- I have hackles too. You know, at the at your introduction, you know, your
 
 [00:20:48] Art Bell:  
 What part really got you the eating of the hearts? Was it? Or-

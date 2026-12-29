@@ -452,7 +452,13 @@ Get her! Cut your mouth, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, 
 Did you get it?
 
 [00:28:49] Art Bell:  
-I got it, and we all got it. Holy mackerel! How long ago did that happen?
+I got it, and we all got it. Holy mackerel!
+
+[00:28:52] Caller 5 (Mike):  
+Okay, well, I thought, you know-
+
+[00:28:53] Art Bell:  
+When, when, how long ago did that happen?
 
 [00:28:55] Caller 5 (Mike):  
 Oh, that was probably a couple years ago. God led me doing this. Started me doing this nineteen years ago, Art. Over almost twenty years, to tell you the truth. And
@@ -1919,7 +1925,13 @@ Eric, could you tell us the story about an encounter with Janis Joplin during a 
 Yeah, I was told that I wanted to go see the Doors were playing, and I can't remember how it was, but I wanted to go to the Fillmore, and it was actually, you know, impossible unless you had some sort of an in. And I got word from one of the Hell's Angels that Janis would meet me at the stage door entrance at one o'clock on the dot, and there she was, and I stepped across the threshold. She shook hands with me, and I opened my hand, and there was two purple pills in the palm of my hand, which I promptly ate. And it took us about three hours to get from downstairs, upstairs, through the dance floor, around the other end, down the stairs at the other end, and in the dressing rooms. It must have took us about three hours.
 
 [02:14:12] Caller 11 (Ann):  
-Little purple haze there. Well, thank you. Your music keeps us young.
+Little purple haze there.
+
+[02:14:14] Eric Burdon:  
+Yeah.
+
+[02:14:14] Caller 11 (Ann):  
+Well, thank you. Your music keeps us young.
 
 [02:14:16] Eric Burdon:  
 Thank you.
@@ -2075,7 +2087,13 @@ Hi, Eric. This is Brian from San Diego. How are you doing?
 Pretty good.
 
 [02:20:22] Caller 14 (Brian):  
-I had a couple of comments about Jimi Hendrix and a question about Jimi, really quickly. Yeah. The comments are: I've been researching Jimi's life and music and everything for pushing 25 years, and I thoroughly believe that Jimi was murdered. It's next to impossible for someone to drown themselves in red wine, and I just you know there's so such a focus on a lot of the drugs and so forth around Jimi's life, and every opportunity I get, I try to, if you will, resurrect some of Jimi's reputation. It doesn't bring him back, but he was such an incredible person, living out his potential that this narrow focus it seems to be pervasive. The other thing that I found out, and while I understand that Jimi experimented with heroin, he was not a junkie and was actually terrified of needles.
+I had a couple of comments about Jimi Hendrix and a question about Jimi, really quickly.
+
+[02:20:27] Eric Burdon:  
+Yeah.
+
+[02:20:27] Caller 14 (Brian):  
+The comments are: I've been researching Jimi's life and music and everything for pushing 25 years, and I thoroughly believe that Jimi was murdered. It's next to impossible for someone to drown themselves in red wine, and I just you know there's so such a focus on a lot of the drugs and so forth around Jimi's life, and every opportunity I get, I try to, if you will, resurrect some of Jimi's reputation. It doesn't bring him back, but he was such an incredible person, living out his potential that this narrow focus it seems to be pervasive. The other thing that I found out, and while I understand that Jimi experimented with heroin, he was not a junkie and was actually terrified of needles.
 
 [02:21:12] Eric Burdon:  
 I believe that's true, yes, sir. But you know, there was so much light around the guy, but he attracted so much darkness in those last days in London. And I, the first night he turned up to jam with me at Ronnie Scott's Club, right? He definitely, I definitely could smell it. He was okay, out of control. But the next night, as I say, he came back and he was totally straight. He was totally straight. So that, to me, that proves he was dabbling and chipping. But I don't think he was, um … and, um-

@@ -377,16 +377,28 @@ Good evening.
 Oh, welcome. You. May I ask, Doctor, how old were you when you took these photographs? When you went to General Ramey's office?
 
 [00:52:52] J. Bond Johnson:  
-21. 21 years of age. Yes.
+21.
+
+[00:52:52] Art Bell:  
+21 years of age.
+
+[00:52:53] J. Bond Johnson:  
+Yes.
 
 [00:52:54] Art Bell:  
-In your present age?
+And your present age?
 
-[00:52:54] J. Bond Johnson:  
+[00:52:55] J. Bond Johnson:  
 I'm 71.
 
-[00:52:58] Art Bell:  
-71. Exactly. Okay. Jaime, I think I'd like to let you lead the good doctor through an explanation of what occurred.
+[00:52:56] Art Bell:  
+71.
+
+[00:52:56] J. Bond Johnson:  
+Fifty years exactly.
+
+[00:52:57] Art Bell:  
+Okay. Jaime, I think I'd like to let you lead the good doctor through an explanation of what occurred.
 
 [00:53:05] Jaime Shandera:  
 All right. One of the things I did when I first talked to Bond was I had him go through for me how the newspaper operated, so I got into the mix of the day, and so we could clarify more correctly the timeframes. One of the problems I've always found is when people, for many, many years past, would say, "Well, something happened exactly at four o'clock." Well, jeez, how do you remember all these years it was four o'clock? What was it that made you remember that? And Bond remembered it was roughly four o'clock when he was told to go over there. So as we traced through the time frame, we take him get to the base, how long he was at the base, and how long it took him to get back, and so forth. Everything corroborated because the day shift was gone, and so forth. But Bond, why don't you pick up from here and say what happened? What did the city editor say to you, and what was the purpose of you going over there?
@@ -2108,13 +2120,25 @@ Well, he didn't exactly say Area 51 exists. He said I assume I seem to recall he
 Right, well you know most of the people they don't understand any of it. They don't know enough of the information. All right, the press has another problem in this area, and that is who do they go to? Who are they going to learn from? And the problem in the UFO community is is that boy, it's such an infighting kind of thing, and everybody competes with everybody.
 
 [03:10:37] Art Bell:  
-Yes, I know. Everybody throws rocks at everybody. I know.
+Yes, I know.
 
-[03:10:41] Jaime Shandera:  
-And so how does you know?
+[03:10:37] Jaime Shandera:  
+Everybody throws rocks at everybody.
+
+[03:10:39] Art Bell:  
+I know.
+
+[03:10:39] Jaime Shandera:  
+And so how does- how does the, you know-
 
 [03:10:41] Art Bell:  
-It's really a shame because there is enough rocks being launched from outside the community for the community not to be doing itself in.
+It's really a shame because there is-
+
+[03:10:42] Jaime Shandera:  
+It is.
+
+[03:10:42] Art Bell:  
+Enough rocks being launched from outside the community for the community not to be doing itself in.
 
 [03:10:50] Art Bell:  
 West of the Rockies, you're on the air with Jaime Shandera. Hi.

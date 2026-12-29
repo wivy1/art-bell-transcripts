@@ -548,7 +548,13 @@ It's with the special forces used to cover their face. It's kind of like a ski m
 Oh, okay. Oh, okay. Like the SWAT teams use.
 
 [00:50:00] Gabriel:  
-That's exactly it, sir. Right. And oh, they beat the living hell out of me. They did a good job. And
+That's exactly it, sir.
+
+[00:50:02] Art Bell:  
+All right.
+
+[00:50:03] Gabriel:  
+And oh, they beat the living hell out of me. They did a good job. And
 
 [00:50:09] Art Bell:  
 Who were they? Do you know?
@@ -1313,7 +1319,13 @@ I take it then that these men find you in sort of the reverse way that clients f
 They either find a way to find me or another organization like me. I'm sure there's more of me out there than just me.
 
 [01:18:08] Art Bell:  
-Actually, you must know. I do. You know something about competition? How much? How many organizations or groups are there like yours
+Actually, you must know.
+
+[01:18:10] Gabriel:  
+I do.
+
+[01:18:10] Art Bell:  
+You know something about your competition? How much? How many organizations or groups are there like yours
 
 [01:18:17] Gabriel:  
 In this particular country?
@@ -3080,10 +3092,22 @@ You ever going to write a book or write about your experiences?
 I've had certainly an option. So many people come and ask me to write and write a book about me.
 
 [02:31:56] Art Bell:  
-I can imagine. Yes. You're not going to do it?
+I can imagine. Yes.
+
+[02:31:57] Gabriel:  
+Um, no.
+
+[02:31:58] Art Bell:  
+You're gonna- are you- you're not going to do it?
 
 [02:31:59] Gabriel:  
-No. What I do, I do for people. I don't do for myself. I mean, I make a living out of it and I take care of myself.
+No.
+
+[02:32:00] Art Bell:  
+Huh.
+
+[02:32:01] Gabriel:  
+What I do, I do for people. I don't do for myself. I mean, I make a living out of it and I take care of myself.
 
 [02:32:07] Art Bell:  
 That's an interesting response too from a guy who gives away money. Hold on, we're at the bottom of the hour. This is really something.

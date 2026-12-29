@@ -2408,7 +2408,13 @@ Well, you lie on the white line long enough, and you will be squished.
 [02:27:24] Caller 23:  
 Well, absolutely. But there were caught. There was like headlights way in the distance behind us, and they didn't make a swerve or anything, so we didn't know.
 
-And there were one of the really quick thing is my mother grew up in the hills of Virginia, and she told me lots of stories. She had many sisters, you know, and seven sisters. Anyway, they were coming home one night, and their mother through the woods, if you can imagine coming home through the woods at night, but they did it all the time then. And at any rate, they came in and they were supposed to get home before dark, and they didn't.
+And there were one of the really quick thing is my mother grew up in the hills of Virginia, and she told me lots of stories. She had many sisters, you know, and seven sisters. Anyway, they were coming home one night, and their mother through the woods, if you can imagine coming home through the woods at night, but they-
+
+[02:27:47] Art Bell:  
+Sure.
+
+[02:27:48] Caller 23:  
+Did it all the time then. And at any rate, they came in and they were supposed to get home before dark, and they didn't.
 
 And there was a little creek-like thing that they had to jump over, and it was small enough to jump over. But when they jumped over, it was dark, and they were afraid of getting wet and getting in trouble.
 
@@ -3068,7 +3074,13 @@ Well, when we bought it, we-it's actually an antique store, and we live upstairs
 Oh boy!
 
 [02:49:27] Caller 29 (Judy):  
-And it faces the river, so there's. I don't have too many neighbors. Finally, I did notice somebody next door, about 20 minutes later, walking around, and I'm yelling and screaming to him, to come help me get out back inside. So he did come around and jump the fence, and I had left a door open downstairs. Found his way upstairs, and lo and behold, he says, "How did you get out there?" And I says, "Well, I went out through the door. I have a deadbolt on that door, and he had to open the deadbolt to get me in."
+And it faces the river, so there's. I don't have too many neighbors. Finally, I did notice somebody next door, about 20 minutes later, walking around, and I'm yelling and screaming to him, to come help me get out.
+
+[02:49:41] Art Bell:  
+Sure.
+
+[02:49:41] Caller 29 (Judy):  
+Back inside. So he did come around and jump the fence, and I had left a door open downstairs. Found his way upstairs, and lo and behold, he says, "How did you get out there?" And I says, "Well, I went out through the door. I have a deadbolt on that door, and he had to open the deadbolt to get me in."
 
 [02:50:03] Art Bell:  
 So,

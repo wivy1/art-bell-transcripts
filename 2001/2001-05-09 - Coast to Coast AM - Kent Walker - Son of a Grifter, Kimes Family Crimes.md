@@ -35,13 +35,19 @@ In your cab?
 Yeah, he- I guess it's a he. I'll be driving down the road. You know, like when you're in a car, you can feel when somebody's knees are in your back.
 
 [00:25:05] Art Bell:  
-Oh, sure. If you're sitting in the driver's seat and they put their knees up there, you can feel it. Yeah.
+Oh, sure. If you're sitting in the driver's seat and they put their
+
+[00:25:08] Caller 1 (Matt):  
+Right.
+
+[00:25:08] Art Bell:  
+Knees up there, you can feel it. Yeah.
 
 [00:25:10] Caller 1 (Matt):  
 Yeah. This happens to me three or four times a week.
 
 [00:25:13] Art Bell:  
-So this ghost knees you?
+So this ghost, this ghost knees you?
 
 [00:25:16] Caller 1 (Matt):  
 Well, apparently it's a fairly large ghost. But I'll be driving down the road, all of a sudden they feel these knees in my back, and I'm like, oh hi, you're back.
@@ -227,10 +233,10 @@ Did WABC bail him out?
 Yeah, Ron Kuby did.
 
 [00:35:37] Art Bell:  
-Ron Kuby. Ron Kuby did. Partner in crime.
+Ron Kuby did?
 
-[00:35:40] Caller 4 (Kathy):  
-Yeah.
+[00:35:38] Caller 4 (Kathy):  
+Ron Kuby did. Partner in crime, yeah.
 
 [00:35:40] Art Bell:  
 Yeah. Well, you got to bail out your buddies.
@@ -2738,7 +2744,13 @@ Hi. This is Mike from Cleveland.
 Hi, Mike.
 
 [03:01:28] Caller 18 (Mike):  
-Ah, all right. Yes. Mad cow disease.
+Ah, Art.
+
+[03:01:29] Art Bell:  
+Yes.
+
+[03:01:29] Caller 18 (Mike):  
+About the mad cow disease.
 
 [03:01:31] Art Bell:  
 Mad cow. Yes.
@@ -2747,7 +2759,7 @@ Mad cow. Yes.
 Yeah. How bad it's going to hurt the hamburger industry because I love to eat hamburgers.
 
 [03:01:36] Art Bell:  
-Hamburgers. Yeah, me too. How bad would it hurt the hamburger industry?
+Yeah, me too. How bad would it hurt the hamburger industry?
 
 [03:01:42] Caller 18 (Mike):  
 Yes, sir.

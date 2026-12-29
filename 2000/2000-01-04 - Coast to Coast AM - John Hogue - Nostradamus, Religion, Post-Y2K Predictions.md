@@ -844,13 +844,25 @@ Teleportation.
 Teleportation. IBM has done it with light.
 
 [01:17:30] John Hogue:  
-Yes, but physical matter taking atoms and moving them to another place.
+Yes, but physical matter, taking atoms
+
+[01:17:32] Art Bell:  
+Not yet, not yet.
+
+[01:17:33] John Hogue:  
+And moving them to another place.
 
 [01:17:34] Art Bell:  
-Not haven't done it yet.
+Not- haven't done it yet.
 
 [01:17:35] John Hogue:  
-Okay, that's a miracle. If that happened, you'd call it a miracle. But someday somebody will make it happen, and it won't. You won't call it.
+Okay, that's a miracle.
+
+[01:17:37] Art Bell:  
+If it hap-
+
+[01:17:37] John Hogue:  
+If that happened, you'd call it a miracle. But someday somebody will make it happen, and it won't. You won't call it.
 
 [01:17:41] Art Bell:  
 Yes, but what I'm arguing here is on the side of those who would say of the Bible, in that day, those were absolutely miracles that could not be explained then and cannot be explained now.

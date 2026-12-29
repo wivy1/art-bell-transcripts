@@ -120,7 +120,7 @@ And it started out just at a slight elevation as I was looking straight ahead, b
 Right.
 
 [00:11:26] Scott Benson:  
-And within four to five seconds, it was obscured by the roof of my truck.
+And within four to five seconds, it was obscured by the roof of my truck. And-
 
 [00:11:33] Art Bell:  
 Okay. Something- you gave a rough size.

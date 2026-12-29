@@ -48,7 +48,7 @@ Er, Siberia. Okay, I was wondering if you think they'd be able to be getting the
 My guess would be that if in fact the following sounds, of course, are from Siberia or alleged to be from Siberia, the sound of hell sounds like quite a party, huh? Anyway, that's what the caller is referring to, right?
 
 [00:11:20] Caller 1 (Adam):  
-Correct.
+Correct. Correct.
 
 [00:11:20] Art Bell:  
 Yes. Well, I would think if the Japanese go down, you know what? The Siberian hole, deep as it was, is not going to be anywhere near as deep as this one. So they're going to drill. They're going to drill right through hell.
@@ -443,7 +443,7 @@ What would you have done?
 I would have run. I would have done the same.
 
 [00:31:56] Art Bell:  
-They plugged the hole. They grabbed their -
+They plugged the hole. They grabbed their gear -
 
 [00:31:57] Caller 7:  
 That I don't know. No.
@@ -1304,13 +1304,19 @@ Well, let me say there is a distinct connection, but it's more complicated than 
 Well, still, what you've discovered is I mean, so far it's gigantic.
 
 [01:14:34] William A. Tiller:  
-It is gigantic, and I think the thing you know most people think of the physical vacuum as being nothing, just because it's the absence of atoms or molecules or the nucleons.
+It is gigantic, and I think the thing you know most people think of the physical vacuum as being nothing, just because it's the absence of atoms or molecules
+
+[01:14:45] Art Bell:  
+That's right.
+
+[01:14:45] William A. Tiller:  
+Or the nucleons.
 
 [01:14:46] Art Bell:  
 Right.
 
 [01:14:46] William A. Tiller:  
-Right. But if you look energetically, you find and Wheeler did this calculation a long time ago, and he's a very famous astronomer and physicist. And if for quantum mechanics and relativity theory to be internally self-consistent, and that is all that science can ever do for you, can't give you truth. It can only give internal self-consistency. It turns out that Wheeler calculated that each cubic centimeter of vacuum had to contain a potential energy of 10 to the power 94 grams per cc. That's huge.
+But if you look energetically, you find and Wheeler did this calculation a long time ago, and he's a very famous astronomer and physicist. And if for quantum mechanics and relativity theory to be internally self-consistent, and that is all that science can ever do for you, can't give you truth. It can only give internal self-consistency. It turns out that Wheeler calculated that each cubic centimeter of vacuum had to contain a potential energy of 10 to the power 94 grams per cc. That's huge.
 
 [01:15:28] Art Bell:  
 Yes.
@@ -1427,7 +1433,13 @@ I think that that is indeed true. It's the crux of the matter. I have my own per
 Well, if it's understandable, lay it out.
 
 [01:24:33] William A. Tiller:  
-Okay. To me, consciousness is a byproduct of spirit entering dense matter. Now, what it means is that as we grow and develop, as we go to school, as we play sports, as we get involved in social activities, we build infrastructure at the various levels of ourselves-the deeper levels, the emotion domain, the mind domain, etc. Sure.
+Okay. To me, consciousness is a byproduct of spirit entering dense matter. Now, what it means is that as we grow and develop, as we go to school, as we play sports, as we get involved in social activities, we build infrastructure at the various levels of ourselves-the deeper levels, the emotion domain, the mind domain,
+
+[01:25:00] Art Bell:  
+Sure.
+
+[01:25:01] William A. Tiller:  
+Et cetera.
 
 [01:25:01] Art Bell:  
 Sure.
@@ -1442,10 +1454,10 @@ Right. Right now, Professor, many people in the world have a very negative outlo
 Well, I think that's right. I mean, Cayce said that the people who worry about earthquakes ultimately create them.
 
 [01:26:44] Art Bell:  
-Exactly. Exactly.
+Exactly. Exactly. Exactly.
 
 [01:26:47] William A. Tiller:  
-Exactly. We are creating our future, I think, all the time, and so what we do with our consciousness leads us into that future, and so we have to grow to the level of consciousness where we become aware of these things, and we choose not to do them. And of course, the big stumbling block is to reach the stage where you're willing to surrender your individual ego to the larger ego of the race. And that's a real stumbling block for much of humanity. But I think that is the that's the path forward for our individual and collective development. Now, the physics that we presently have, that's created the technology that has with it, of course, wondrous things. But it has problems. It's created a lot of problems in the world. The new technology that will grow out of the things I'm talking about, which utilize consciousness, can enhance all the technologies that we have in the world and create new ones. But we must grow in consciousness to properly be able to use these things.
+We are creating our future, I think, all the time, and so what we do with our consciousness leads us into that future, and so we have to grow to the level of consciousness where we become aware of these things, and we choose not to do them. And of course, the big stumbling block is to reach the stage where you're willing to surrender your individual ego to the larger ego of the race. And that's a real stumbling block for much of humanity. But I think that is the that's the path forward for our individual and collective development. Now, the physics that we presently have, that's created the technology that has with it, of course, wondrous things. But it has problems. It's created a lot of problems in the world. The new technology that will grow out of the things I'm talking about, which utilize consciousness, can enhance all the technologies that we have in the world and create new ones. But we must grow in consciousness to properly be able to use these things.
 
 [01:27:59] Art Bell:  
 Professor, I take it that you are monitoring parallel work being done, for example, at Princeton.

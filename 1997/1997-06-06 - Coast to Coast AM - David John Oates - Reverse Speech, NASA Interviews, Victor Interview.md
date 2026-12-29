@@ -830,7 +830,19 @@ Oh yeah, I love kids. You know, and people are finding these just on the simple 
 To learn what your child is thinking, even before it says so forward, and you know, I wonder if in all cases that would be good.
 
 [01:05:10] David John Oates:  
-Well, obviously because obviously my whole approach is we must find and understand the truth and become congruent because we have been shutting ourselves off from what's going on, both with our kids and our friends and our society for too long. We must change. We must change. Yes. That's my message. If I had a message, that's the message. At the time, the truth is here. We cannot grow and advance as a society. Our kids cannot grow to become healthy individual beings unless we can see what's happening as they begin to grow up.
+Well, obviously because obviously my whole approach is we must find and understand the truth and become congruent because we have been shutting ourselves off from what's going on, both with our kids and our friends and our society for too long.
+
+[01:05:26] Art Bell:  
+Yes.
+
+[01:05:26] David John Oates:  
+We must change. We must change.
+
+[01:05:28] Art Bell:  
+Yes.
+
+[01:05:29] David John Oates:  
+That's my message. If I had a message, that's the message. At the time, the truth is here. We cannot grow and advance as a society. Our kids cannot grow to become healthy individual beings unless we can see what's happening as they begin to grow up.
 
 [01:05:45] Art Bell:  
 Yes.
@@ -1928,10 +1940,19 @@ And he says in reverse, they laid with abuse. They laid with abuse. Okay.
 Yeah.
 
 [02:12:29] David John Oates:  
-Yeah. And yeah, a very strong statement from a man who obviously has feelings and emotions, and these reversals are congruent to his story. Quite frankly, I understand. You in reverse, he calls them E.T.s, and here we have the first one of them.
+Yeah. And yeah, a very strong statement from a man who obviously has feelings and emotions, and these reversals are congruent to his story, quite frankly.
+
+[02:12:41] Art Bell:  
+I understand.
+
+[02:12:42] David John Oates:  
+You know, okay. Now in reverse, he calls them E.T.s, and here we have the first one of them.
+
+[02:12:51] Art Bell:  
+All right.
 
 [02:12:52] Victor (recording):  
-All right. The dog and pony show of a medical team and the physical abilities of these beings is one of the constant sources of paranoia and chaos within the administration of these programs.
+The dog and pony show of a medical team and the physical abilities of these beings is one of the constant sources of paranoia and chaos within the administration of these programs.
 
 [02:13:08] David John Oates:  
 He does obviously doesn't like the way they're treated because backwards he says E.T. was here to live and walk. In other words, they're not being treated the way they're meant to be. Okay. E.T. was here to live and walk. Yes. Right. And then he says the source, it's not earth
@@ -2969,7 +2990,19 @@ Typical Wayne, forwards and backwards.
 It really is. I mean, his voice quality was the same in reverse. As a matter of fact, wasn't it?
 
 [03:00:23] David John Oates:  
-Right. It was exactly the same. Yeah. Ah. Let me. The thing we're playing favorites. Let me. Well, let me just play you my favorite reversal on Clinton of all time. You have got your favorite. This is mine. All right. He's on. He's denying charges of moral dishonesty.
+Right. It was exactly the same. Yeah.
+
+[03:00:25] Art Bell:  
+Ah.
+
+[03:00:25] David John Oates:  
+And let me. The thing we're playing favorites. Let me. Well, let me just play you my favorite reversal on Clinton of all time. You have got your favorite. This is mine.
+
+[03:00:35] Art Bell:  
+All right.
+
+[03:00:35] David John Oates:  
+He's denying charges of moral dishonesty.
 
 [03:00:38] Bill Clinton (recording):  
 There still has not been a single solitary shred of anything dishonest I have done in my public life, not only as governor, or not only as governor and as president,
@@ -3149,10 +3182,10 @@ Oh sure, I you know, and I think I said it's only one reversal. You know, we don
 I think that this experience with Victor has convinced me more than anything else about the cover-up of Area 51 S-4, S-5, Groom Lake, whatever you want to call these places out there. Right. Certainly, we have seen that. Many books have been written about it. Of course, Whitley Strieber has been quite a conversationalist when it comes to this, and so I have become more of a believer. And then to listen to your reports concerning the NASA people, I listened to that program, and I can only say that there is an incredible cover-up. There has to be. There has to be.
 
 [03:11:57] Art Bell:  
-I've got to agree. I don't see how anybody could come away from listening to those without being marked. Yeah. And
+I've got to agree. I don't see how anybody could come away from listening to those without being marked.
 
-[03:12:09] David John Oates:  
-You know I hope this tape of this program gets distributed as far and as wide as possible. It's time for truth. We just can't we can't do this anymore. And they can't call themselves a public agency with the cover-up that's going on. It must change.
+[03:12:08] David John Oates:  
+Yeah. And you know I hope this tape of this program gets distributed as far and as wide as possible. It's time for truth. We just can't we can't do this anymore. And they can't call themselves a public agency with the cover-up that's going on. It must change.
 
 [03:12:29] Caller 12 (Ken):  
 Now another aspect of this was very interesting for those of us that are interested in political truth, weighing the statements of our leaders, right, and ascertaining their honesty. Right. I think that's an incredible area that we should look at. Right.

@@ -427,7 +427,7 @@ Okay. So, anyway, you are a prepper, right?
 To some degree, I would call myself like, I, you know, I think I want to be able to stay home for three days, a week or two. You know, if absolutely necessary.
 
 [00:36:50] Art Bell:  
-All right. What is the number one thing you think need people need to prep for? Possibility.
+All right. What is the number one thing you think need people need to prep for? Possibility of-
 
 [00:36:57] Caller 5 (Glenn):  
 Well, basically, I think societal disruption. Like, okay, look at what's going on in Brussels, Belgium tonight.
@@ -568,7 +568,13 @@ Well, I've been a long-time listener to you guys, and I love your program. I bou
 Oh yeah, be good for a long time. You know, listen, we were not officially connecting a food supply with Y2K, and I want to add before anybody calls up and says, "Wow, what a hoax, man! Y two K was such a hoax." No, the fact that everybody screamed and yelled about it is what got programmers to fix it so that the world didn't go to berserk. And so, what do they do? They say it was a big hoax.
 
 [00:43:51] Caller 7:  
-My brother was a programmer, and he advised me to you know prepare. Of course, and I just figure you know it's better to have it and not need it than need it and not have it.
+My brother was a programmer, and he advised me to you know prepare.
+
+[00:43:58] Art Bell:  
+Of course.
+
+[00:43:58] Caller 7:  
+And I just figure you know it's better to have it and not need it than need it and not have it.
 
 [00:44:02] Art Bell:  
 But you're still prepping?
@@ -2137,7 +2143,13 @@ Reasons why you have to watch educational shows like The Walking Dead.
 Yes, yes, because we've got all these scenarios to play out there. Yeah, I've been doing this since I was a little kid. I was 10 years old when I first started getting really interested in radio, and got my parents to buy me a couple of walkie-talkies for Christmas one year. And
 
 [02:00:59] Art Bell:  
-You want to hear something really wild? You know, kids weren't getting into this sort of thing for a long, long time. Heathkit, remember Heathkit? It just came back. There are actually Heathkits for sale again, so mommy and daddy can get their child a Heathkit, and they can build a radio receiver or transmitter. Is that cool or what? Jerry on Skype, you're on the air.
+You want to hear something really wild? You know, kids weren't getting into this sort of thing for a long, long time. Heathkit, remember Heathkit? It just came back.
+
+[02:01:09] Caller 24:  
+Oh yeah.
+
+[02:01:09] Art Bell:  
+There are actually Heathkits for sale again, so mommy and daddy can get their child a Heathkit, and they can build a radio receiver or transmitter. Is that cool or what? Jerry on Skype, you're on the air.
 
 [02:01:24] Caller 25 (Jerry):  
 Yes, Art. I'm not a prepper, but I am a time traveler.

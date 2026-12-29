@@ -631,7 +631,13 @@ Actually not. And that this is what's very surprising. You see, people who know 
 Yes,
 
 [01:10:27] Fred Alan Wolf:  
-That's the classical ways. And you know, I would say, sure, that's right, pre-quantum physics. But once you start grasping what quantum physics is telling us and how it operates, you begin to see another way of doing it. And two Israeli physicists, a couple of Israeli physicists, one of them being the master physicist Yakir Aharonov, has come up with a way in which we can use a device in which you just have many, many little shifts of time, not big ones, little mini ones. But if you can add up a whole bunch of mini ones and get them all in like ducks in a row, you can get a huge time shift. Even though the device which is doing the shifting is putting little positive time shifts, slowing them down by a small positive amount. This computer, that you- quantum computer that you hook up to it, can put the device in a state in which you can shift backwards or forwards through time. Now, what gets shifted is also very interesting. It's a shift of the person inside the time machine, not the people outside. The world outside is going on, but the guy inside is actually getting younger or getting older.
+That's the classical ways. And you know, I would say, sure, that's right, pre-quantum physics. But once you start grasping what quantum physics is telling us and how it operates, you begin to see another way of doing it. And two Israeli physicists, a couple of Israeli physicists, one of them being the master physicist Yakir Aharonov,
+
+[01:10:48] Art Bell:  
+Yes.
+
+[01:10:49] Fred Alan Wolf:  
+has come up with a way in which we can use a device in which you just have many, many little shifts of time, not big ones, little mini ones. But if you can add up a whole bunch of mini ones and get them all in like ducks in a row, you can get a huge time shift. Even though the device which is doing the shifting is putting little positive time shifts, slowing them down by a small positive amount. This computer, that you- quantum computer that you hook up to it, can put the device in a state in which you can shift backwards or forwards through time. Now, what gets shifted is also very interesting. It's a shift of the person inside the time machine, not the people outside. The world outside is going on, but the guy inside is actually getting younger or getting older.
 
 [01:11:48] Art Bell:  
 Oh, oh yes, really. So, in other words, you would not go back through time and remain at your current physiological age?
@@ -877,7 +883,13 @@ Yes.
 Now, sitting from your vantage point, there is a future point, and you can see there is the machine.
 
 [01:21:27] Art Bell:  
-Like I'm in a helicopter looking down at a road. Now I can see 20 miles, 30 miles in each direction. Now all these cars.
+Like I'm in a helicopter looking down at a road.
+
+[01:21:29] Fred Alan Wolf:  
+Exactly.
+
+[01:21:29] Art Bell:  
+Now I can see 20 miles, 30 miles in each direction. Now all these cars.
 
 [01:21:34] Fred Alan Wolf:  
 But you're not looking in space. You're looking into time itself.

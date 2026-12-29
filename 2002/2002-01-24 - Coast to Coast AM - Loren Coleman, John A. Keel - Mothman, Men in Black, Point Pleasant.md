@@ -119,7 +119,7 @@ So your freeze would just be intolerably deeper. That's the way I think of it. N
 Well, yeah, I think everything would pretty well go to complete stop within London if it got any colder than what we have now.
 
 [00:32:53] Art Bell:  
-A rapid climate change could make cold places warm and warm places cold. It could do kinds of really strange, violent things. Sea levels could suddenly rise. We could get a slippage of a continent of ice into the water, which would be truly bad news. A lot of interesting things can occur.
+A rapid climate change could make cold places warm and warm places cold. It could do all kinds of really strange, violent things. Sea levels could suddenly rise. We could get a slippage of a continent of ice into the water, which would be truly bad news. A lot of interesting things can occur.
 
 [00:33:15] Caller 2 (George):  
 Well, I think you're absolutely right, and well, you never know. You may wind up with getting more rain where you're at than what you're getting now, and you may be in a semi-tropical paradise in a few years.

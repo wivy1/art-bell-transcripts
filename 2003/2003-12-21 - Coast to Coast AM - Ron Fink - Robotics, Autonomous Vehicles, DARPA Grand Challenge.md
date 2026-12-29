@@ -2672,8 +2672,20 @@ Well, we hope to market our technology in a number of very helpful ways, and we 
 [01:56:19] Art Bell:  
 You're not allowed to have your vehicle in any way sabotage that of another team.
 
-[01:56:26] Ron Fink:  
-Exactly. Yeah. Part of the rules, and also in DARPA's rules, by the way, we're not to interfere with the other vehicles. When we pass them, we have to pass them safely. The responsibility for the safety is on the passing vehicle, not on the vehicle being passed. The QID, of course, the e-stop has to be in effect, effective, and there'll be a number of challenges at the QID itself with qualification runs in the case of the open challenge that will decide whether or not the vehicle actually is autonomous and can run the course.
+[01:56:24] Ron Fink:  
+Exactly.
+
+[01:56:25] Art Bell:  
+Yeah.
+
+[01:56:25] Ron Fink:  
+Part of the rules, and also in DARPA's rules, by the way,
+
+[01:56:28] Art Bell:  
+Ah.
+
+[01:56:28] Ron Fink:  
+we're not to interfere with the other vehicles. When we pass them, we have to pass them safely. The responsibility for the safety is on the passing vehicle, not on the vehicle being passed. The QID, of course, the e-stop has to be in effect, effective, and there'll be a number of challenges at the QID itself with qualification runs in the case of the open challenge that will decide whether or not the vehicle actually is autonomous and can run the course.
 
 [01:56:59] Art Bell:  
 I wonder what kind of. I wonder how they actually measure that. I mean, is DARPA going to have teams out there following these individual vehicles, documenting their performance?

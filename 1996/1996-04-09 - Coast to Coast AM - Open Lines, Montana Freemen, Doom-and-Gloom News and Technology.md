@@ -169,7 +169,19 @@ Hey, it's funny. Okay, my friend.
 I thought you'd like this business card. By the way, you heard me read the business card. It would apply to you so well. No business, no plans, no worries, no money, no future. Too healthy to beg, too lazy to work.
 
 [00:27:56] Caller 4:  
-Now, how do you figure that, Mister Bell? Just from listening. From listening to me. Yeah. Too lazy to work. I've worked since I was fourteen.
+Now, how do you figure that, Mister Bell?
+
+[00:27:59] Art Bell:  
+Just from listening.
+
+[00:28:00] Caller 4:  
+From listening to me?
+
+[00:28:01] Art Bell:  
+Yeah.
+
+[00:28:02] Caller 4:  
+Too lazy to work? I've worked since I was fourteen.
 
 [00:28:05] Art Bell:  
 Well, I know that's right. I, you know, I wasn't applying every one of these to you, obviously. Okay,
@@ -1083,10 +1095,16 @@ Weaver fever. Yes, and but that's okay if it saved lives, that's fine. You know,
 I agree with you. You know, I agree with you, and somebody else called and suggested maybe a good idea would be to give them fair warning. After that warning has been given, erect a gigantic fence, declare it a federal prison, leave it at that,
 
 [01:08:58] Caller 14:  
-Or yeah, a federal holding facility, or yeah,
+Or yeah, a federal holding facility, or yeah, something.
 
 [01:09:02] Art Bell:  
-Something. Something like that, yeah. Sure. All right. Thank you very much for the call, and take care. On the wildcard line, you're on the air. Hi.
+Something like that, yeah.
+
+[01:09:03] Caller 14:  
+Sure.
+
+[01:09:04] Art Bell:  
+All right. Thank you very much for the call, and take care. On the wildcard line, you're on the air. Hi.
 
 [01:09:09] Caller 15 (Elizabeth):  
 This is Elizabeth. I've got two little blurbs of good news and a thought.
@@ -1943,7 +1961,13 @@ I'm trying. There we go.
 That's good. No, you still got to turn it down.
 
 [02:00:38] Caller 30:  
-I still got it up here. There. There we go. We got it. Good. First-time caller, obviously.
+I still got it up here. There. There we go. We got it.
+
+[02:00:42] Art Bell:  
+Good.
+
+[02:00:43] Caller 30:  
+First-time caller, obviously.
 
 [02:00:45] Art Bell:  
 Obviously, where are you?

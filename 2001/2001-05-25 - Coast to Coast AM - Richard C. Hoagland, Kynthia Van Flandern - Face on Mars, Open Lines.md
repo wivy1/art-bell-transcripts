@@ -587,10 +587,10 @@ Now, in this case, what we're looking at is on one side has been carved away, an
 Yes.
 
 [00:49:53] Kynthia:  
-Now let's zoom in and look at the nose area. On the humanoid side, you can see that the nostril area is a little higher, and the side bridge of the nose is sharper, just like you would see on a human. On the feline side, when you look at that bridge of the nose, it's rounder, Broader, and in fact the nostril pattern is lower. This is like a skull of a feline, where the nose would be very broad, the nostril would drop down, and if you look very closely at the nose area there, you'll see that as the ridge is turning, you can see all the detail of the terrain, and then as it drops to the side, all of a sudden there's that soft texture. That soft texture is the sand. That's why you can't see detail. When you look at that, you can see there is a definite difference in texture between the bridge of the nose where you can see these crevices and it's eaten away, and the soft sand that's on the cheek area. But
+Now let's zoom in and look at the nose area. On the humanoid side, you can see that the nostril area is a little higher, and the side bridge of the nose is sharper, just like you would see on a human. On the feline side, when you look at that bridge of the nose, it's rounder, Broader, and in fact the nostril pattern is lower. This is like a skull of a feline, where the nose would be very broad, the nostril would drop down, and if you look very closely at the nose area there, you'll see that as the ridge is turning, you can see all the detail of the terrain, and then as it drops to the side, all of a sudden there's that soft texture. That soft texture is the sand. That's why you can't see detail. When you look at that, you can see there is a definite difference in texture between the bridge of the nose where you can see these crevices and it's eaten away, and the soft sand that's on the cheek area.
 
 [00:51:04] Art Bell:  
-Kynthia,
+But Kynthia,
 
 [00:51:05] Kynthia:  
 Yes.

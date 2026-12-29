@@ -17,7 +17,7 @@ Hello.
 Yes, turn your radio off, please.
 
 [00:21:42] Caller 1:  
-Oh yeah, this is us.
+Oh yeah, this is Art?
 
 [00:21:43] Art Bell:  
 Yes, turn your radio off.
@@ -203,10 +203,10 @@ All right. Cool. Appreciate it.
 Right. All right. From South Carolina. Sure. Don't you feel it? That's where my book, The Quickening, came from. The fact that I felt it, and the reason I wrote it, I think, is because people would say, "Well, it's communication, Art. You know, it's all the instant. It's the internet. It's the networks. It's television, and we're simply hearing about this more frequently. And so the book was necessary to quiet those And prove them wrong, and it does that. So, if you want to read it for yourself, get a copy of it and try and deny the documentation within. In every single important area of human endeavor, we are obviously racing toward an event. On my international line, you're on the air. Good morning.
 
 [00:29:01] Caller 4 (Rob):  
-Good morning, Art. It's Rob from Alberta, Canada, calling.
+Good morning, Art. It's Rob from Alberta, Canada, calling. Is it open lines?
 
 [00:29:03] Art Bell:  
-Hi, Rob. Yes, it is.
+Hi. Hi, Rob. Yes, it is.
 
 [00:29:05] Caller 4 (Rob):  
 Fantastic. I'm just wondering about if you can help me out with this habit that cats have that I'm curious about. I'm wondering why cats Will come up to you and rub themselves on you to get their scent onto you, so you smell like them, right?
@@ -608,7 +608,19 @@ No, I don't. I don't like it. It's kind of like as I just said, people call up a
 And there was one program that had it on there, and I just wanted.
 
 [00:39:10] Art Bell:  
-I'm sure there is. There's a lot, but I know. You know what it does?
+I'm sure there is.
+
+[00:39:11] Caller 7:  
+Yeah.
+
+[00:39:11] Art Bell:  
+There's a lot, but
+
+[00:39:12] Caller 7:  
+I know.
+
+[00:39:12] Art Bell:  
+You know what it does?
 
 [00:39:14] Caller 7:  
 What does it do?
@@ -698,7 +710,13 @@ There were educators who were about to purchase about a $250,000 video system fo
 And you were presenting that that whole system to them.
 
 [00:47:12] Gordon-Michael Scallion:  
-There were yeah, there were the Two of the main, the two of the people I had been through several meetings, and this was the final meeting, and this was the final presentation meeting, and it was pretty much of a shoo-in. It was a case of just going through the final formality, and the revenues from that particular sale would have enabled me to spend another six months sailing, because I would go out sailing for six months and then come back and work for six months. And right in the middle of the key point of the presentation, my voice just stopped. It was like someone had, like I said, had gone in and surgically removed my throat, my larynx. There was no pain, but there was also no guttural sound. I couldn't force wind from my lungs, for example, to make a grunting sound at all.
+There were yeah, there were the Two of the main, the two of the people I had been through several meetings, and this was the final meeting, and this was the final presentation meeting, and it was pretty much of a shoo-in. It was a case of just going through the final formality, and
+
+[00:47:26] Art Bell:  
+Sure.
+
+[00:47:27] Gordon-Michael Scallion:  
+And the revenues from that particular sale would have enabled me to spend another six months sailing, because I would go out sailing for six months and then come back and work for six months. And right in the middle of the key point of the presentation, my voice just stopped. It was like someone had, like I said, had gone in and surgically removed my throat, my larynx. There was no pain, but there was also no guttural sound. I couldn't force wind from my lungs, for example, to make a grunting sound at all.
 
 [00:47:56] Art Bell:  
 Must have scared the hell out of you.
@@ -926,7 +944,13 @@ Unfortunately, every day I wrestle with that. I fight with that. My sense is, an
 Have shifted.
 
 [01:36:49] Gordon-Michael Scallion:  
-That that there had been a shift internal to the core of the earth, the internal core of the earth relative to the outer mantle, had shifted. It said this was the third one. One had happened between the years of 1934 and 1936. It said the second one happened between '78 and '80, all being very minor in nature. But they said the one in July, what would be considered twice as much of a shift. And it said that that would then do the following. It said that you would see a massive melt-offs would begin to occur. The water temperatures would rise substantially. Now, we already had predicted that we would see a major El Nino return, so that wasn't surprising. But it said that we would be looking at double-digit increases in the ocean, and that it would follow by magnetic devices failing, especially things that control things that would be in the atmosphere, and particularly the higher atmosphere: satellites, aircraft. That there would be spurious radiations that would come out as high pulses, only for a millisecond or two milliseconds, would be released. But if a if an object like a satellite or an airplane was in the vicinity, they would, and anything was stressed on electronic circuitry, that you would start to see failure. So we would start seeing those kind of communications breakdowns, airplane breakdowns, things of that nature.
+That that there had been a shift internal to the core of the earth, the internal core of the earth relative to the outer mantle, had shifted. It said this was the third one. One had happened between the years of 1934 and 1936. It said the second one happened between '78 and '80, all being very minor in nature. But they said the one in July, what would be considered twice as much of a shift. And it said that that would then do the following. It said that you would see a massive melt-offs would begin to occur. The water temperatures would rise substantially. Now, we already had predicted that we would see a major El Nino return, so that wasn't surprising. But it said that we would be looking at double-digit increases in the ocean, and that it would follow by magnetic devices failing, especially things that control things that would be in the atmosphere, and particularly the higher atmosphere: satellites, aircraft. That there would be spurious radiations that would come out as high pulses, only for a millisecond or two milliseconds, would be released. But if a if an object like a satellite or an airplane was in the vicinity, they would, and anything was stressed on electronic circuitry, that you would start to see failure. So we would start seeing those kind of communications breakdowns, airplane breakdowns,
+
+[01:38:23] Art Bell:  
+Oh boy.
+
+[01:38:23] Gordon-Michael Scallion:  
+Things of that nature.
 
 [01:38:24] Art Bell:  
 Can I stop you for a second and tell you something, Gordon? Last week while broadcasting, a particularly unusual call. I lost my very strange thing. I've got a satellite Ku-band uplink here. You're a ham, so you know what I'm talking about.

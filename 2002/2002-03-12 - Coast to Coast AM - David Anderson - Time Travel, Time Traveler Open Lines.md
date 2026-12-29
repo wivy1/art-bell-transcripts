@@ -122,7 +122,13 @@ So you.
 I called you up to propose the time travel.
 
 [00:07:20] Art Bell:  
-You're giving yourself a plug for senior class president on a national radio program. Yeah. I saw a movie. Did you see that movie about the girl who was running for I think it was senior class president? Matter of fact, there's a whole movie about it. They were sabotaging each other, and oh, it was vicious.
+You're giving yourself a plug for senior class president on a national radio program.
+
+[00:07:27] Caller 1 (Connor):  
+Yeah.
+
+[00:07:28] Art Bell:  
+I saw a movie. Did you see that movie about the girl who was running for I think it was senior class president? Matter of fact, there's a whole movie about it. They were sabotaging each other, and oh, it was vicious.
 
 [00:07:41] Caller 1 (Connor):  
 No, I don't think I saw that one.

@@ -182,7 +182,7 @@ And listen to this. Here's a quote from the Republic of Congo health minister Le
 You'd go to where there's Ebola, and yeah, or grab somebody and just keep taking blood.
 
 [00:16:43] Stephen Quayle:  
-Right, and this she disappeared today. You see what I'm saying? Today she disappears. Robert Schwartz is murdered, and then this other guy, Seth Van Nune in Australia, is murdered, and then you've got this cellular biologist on the 23rd of November at the same time that within a week of Don Wiley, the man who's disappeared, and he's basically is beat up and he's in a coma in Florida. Something's very weird here, and I think that the listeners have got to realize something that when Walker makes the statement, it's amazing how quickly the pundits try and move in and discredit him. But when you take all of the evidence in stock, you've got to say something really of major proportion is up.
+Right, and this, Art, she disappeared today. You see what I'm saying? Today she disappears. Robert Schwartz is murdered, and then this other guy, Seth Van Nune in Australia, is murdered, and then you've got this cellular biologist on the 23rd of November at the same time that within a week of Don Wiley, the man who's disappeared, and he's basically is beat up and he's in a coma in Florida. Something's very weird here, and I think that the listeners have got to realize something that when Walker makes the statement, it's amazing how quickly the pundits try and move in and discredit him. But when you take all of the evidence in stock, you've got to say something really of major proportion is up.
 
 [00:17:26] Art Bell:  
 Well, Walker, it seems to me would be in a position where he's facing treason charges, along with others. But certainly treason, which is punishable by death, definitely right.
@@ -359,7 +359,13 @@ Yes.
 And I can get a fax. I can fax him a hard copy.
 
 [00:35:15] Art Bell:  
-All right. Yeah. Whatever. Whatever we can get up. Yeah. Whatever works best to document this.
+All right. Yeah. Whatever. Whatever we can get up.
+
+[00:35:18] Stephen Quayle:  
+Yeah, whatever works best.
+
+[00:35:18] Art Bell:  
+We will ... to document this.
 
 [00:35:20] Stephen Quayle:  
 And then also, Art. The thing is, is that what people have got to realize is this: is that when you bring out stuff like this, important information, they've got to do your. They've got to do their homework, just as you've done your homework and I've done my homework. And I think that it's really now there's no longer a passive mindset. Or gee, I'll just listen to what's going on. People are going to have to do what they're going to have to do to protect themselves and their loved ones.
@@ -815,7 +821,13 @@ I see.
 And
 
 [00:58:06] Art Bell:  
-And obviously then got to me. Oh yeah, I see the providence here. All right, Red Elk, hold on. You want to know what's underneath your feet and inside the earth? This is the man that's going to tell you tonight.
+And obviously then got to me. Okay.
+
+[00:58:08] Red Elk:  
+Yes.
+
+[00:58:09] Art Bell:  
+I see the providence here. All right, Red Elk, hold on. You want to know what's underneath your feet and inside the earth? This is the man that's going to tell you tonight.
 
 [00:58:57] Ross Mitchell:  
 Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
@@ -1739,7 +1751,19 @@ In New York, yes.
 Yeah, and my question well, first I wanted to ask how to convince my family that Mr. Elkwood is this, but then when he says he could fly, I thought that if he goes on one of the television shows and actually shows people this, everybody will believe everything he says.
 
 [02:06:16] Art Bell:  
-So that is such a good point. I mean, it really is. Now you'd have to. You wouldn't want to go on the lower class shows. No. You'd want to. You'd want to go on. I don't know. What do you think, ma'am? What are you doing? Pardon me.
+So that is such a good point. I mean, it really is. Now you'd have to. You wouldn't want to go on the lower class shows.
+
+[02:06:23] Caller 1 (Esther):  
+No.
+
+[02:06:23] Art Bell:  
+You'd want to. You'd want to go on. I don't know. What do you think, ma'am?
+
+[02:06:26] Caller 1 (Esther):  
+The View?
+
+[02:06:26] Art Bell:  
+What would be good? Pardon me?
 
 [02:06:28] Caller 1 (Esther):  
 The View, or maybe Maury Povich.
@@ -1769,13 +1793,25 @@ I even have an in with Larry, and so in fact, Larry owes me a favor.
 Okay, other than and also perhaps for those that don't have cable, the Charlie Rose program.
 
 [02:06:54] Art Bell:  
-You know something though, in this day and age, ma'am. Yeah. If Red Elk went on a TV show,
+You know something though, in this day and age, ma'am.
+
+[02:06:58] Caller 1 (Esther):  
+Yeah.
+
+[02:06:58] Art Bell:  
+If Red Elk went on a TV show,
 
 [02:07:00] Caller 1 (Esther):  
 Yeah.
 
 [02:07:00] Art Bell:  
-Even like Larry and levitated. Huh. You know, everybody would. Well, I don't know about everybody, but most people would say it's a trick.
+Even like Larry and levitated.
+
+[02:07:03] Caller 1 (Esther):  
+Uh-huh.
+
+[02:07:03] Art Bell:  
+You know, everybody would. Well, I don't know about everybody, but most people would say it's a trick.
 
 [02:07:09] Caller 1 (Esther):  
 Oh.

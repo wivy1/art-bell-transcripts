@@ -1430,10 +1430,10 @@ So I go back there and, I mean, the warehouse is there, but it's basically all m
 Gone. That's a lot of stuff to be gone.
 
 [01:24:42] Michael Marcum:  
-Yeah, I mean, well, two years. I mean, this is all. I that's plenty of time for. I don't know what happened to it. I don't know because basically I was going to try to hunt down all my donors, and basically that's another thing too. I couldn't remember the people that donated.
+Yeah, I mean, well, two years. I mean, this is all. I that's plenty of time for. I don't know what happened to it. I don't know because basically I was going to try to hunt down all my donors, and basically that's another thing too. I couldn't remember the people that donated. So.
 
 [01:25:00] Art Bell:  
-So. Ah. And a lot of people did, I guess, donate, huh?
+Ah. And a lot of people did, I guess, donate, huh?
 
 [01:25:06] Michael Marcum:  
 Yeah, like like I said, probably 25 or 30 people. So.
@@ -2187,10 +2187,16 @@ Yeah, except for the new stuff. I would say so, and I, as I said, you know, many
 Oh, I don't know,
 
 [02:12:34] Caller 9 (Dimitri):  
-A bunch of transformers sitting around. And I was going to say tracking these people down wouldn't be that hard because obviously at some point, you know, there's someone's name that was attached to the lease or title.
+A bunch of transformers sitting around. And I was going to say tracking these people down wouldn't be that hard because obviously at some point, you know, there's someone's name that was attached to the lease or title for the warehouse.
 
 [02:12:46] Art Bell:  
-Yeah, of course. Of course. You know what else? You know what else is also possible, caller? That that is that somebody did know exactly what happened, and somebody came in who know knew what they were doing and took it all away.
+Yeah, of course. Of course. You know what else? You know what else is also possible, caller?
+
+[02:12:50] Caller 9 (Dimitri):  
+Uh-huh.
+
+[02:12:50] Art Bell:  
+And that, that is that somebody did know exactly what happened, and somebody came in who know knew what they were doing and took it all away.
 
 [02:13:01] Caller 9 (Dimitri):  
 Right. And then another thing I was going to ask is, whatever happened to the videotapes? I mean, I know obviously, you know, Michael doesn't know how to get a hold of any of these guys, but you know, you'd think that if something like this happened and someone got it on video, it's bound to make its way to YouTube. I mean, I've checked all over. Okay.

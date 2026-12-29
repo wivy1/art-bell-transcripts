@@ -1619,7 +1619,7 @@ The Marfa lights and the Bragg light occur on exactly the same latitude, 800 mil
 Well, that would seem to bolster that idea, wouldn't it?
 
 [01:32:22] Rob Riggs:  
-And if you follow that latitude east, there's a ghost light that occurs in Gonzales, Louisiana, on that same latitude. And a fellow emailed me some time ago and said that there had been one in Mobile, Alabama, near Mobile, Alabama, but it had disappeared when the area was developed.
+Mm-hmm. And if you follow that latitude east, there's a ghost light that occurs in Gonzales, Louisiana, on that same latitude. And a fellow emailed me some time ago and said that there had been one in Mobile, Alabama, near Mobile, Alabama, but it had disappeared when the area was developed.
 
 [01:32:44] Art Bell:  
 There are going to be a number of people who would like to email you, and if you have the guts, you can give out your email address. Do you?
@@ -1724,7 +1724,13 @@ Yeah.
 Want in? A lot of dog lovers aren't going to want to hear that, but they don't. Yeah. Well, anything else, sir?
 
 [01:35:46] Caller 2:  
-Well, the thing that really disturbed me about it. I've only talked to this talked about this to about two, three other people since this happened. My roommate at the time, he and I went out to the same area because it was only about 2 miles from where we lived, and we followed the tracks from where I was when it happened, about three, four hundred yards back in the wood line, and they stopped. That was it. No more.
+Well, the thing that really disturbed me about it. I've only talked to this talked about this to about two, three other people since this happened. My roommate at the time, he and I went out to the same area because it was only about 2 miles from where we lived,
+
+[01:36:02] Rob Riggs:  
+Mm-hmm.
+
+[01:36:03] Caller 2:  
+And we followed the tracks from where I was when it happened, about three, four hundred yards back in the wood line, and they stopped. That was it. No more.
 
 [01:36:17] Rob Riggs:  
 Did you look in the trees?
@@ -1802,7 +1808,19 @@ And we'll hunt, you know, in the woods, and in addition to that, up and down pip
 Right.
 
 [01:39:50] Caller 3 (Travis):  
-And I've been sitting in a deer blind, looking down a pipeline, and seeing a man cross the road. And we're talking about a distance 2 or 3 miles. And it's not uncommon to see something like that because there's you know it's a big common lease. Lots of people hunt on it, but there weren't that many people up at the lease that day. I came back to camp, asked who was down there because we all have to sign in before we go out and hunt, and nobody was down in that area. In addition to that, just lots of strange noises early, early in the morning and late at night.
+And I've been sitting in a deer blind, looking down a pipeline, and seeing a man cross the road. And we're talking about a distance 2 or 3 miles. And it's not uncommon to see something like that because there's-
+
+[01:40:05] Rob Riggs:  
+Sure.
+
+[01:40:05] Caller 3 (Travis):  
+You know, it's a big common lease. Lots of people hunt on it,
+
+[01:40:08] Rob Riggs:  
+Mm-hmm.
+
+[01:40:09] Caller 3 (Travis):  
+But there weren't that many people up at the lease that day. I came back to camp, asked who was down there because we all have to sign in before we go out and hunt, and nobody was down in that area. In addition to that, just lots of strange noises early, early in the morning and late at night.
 
 [01:40:25] Rob Riggs:  
 Right. Can you describe those noises?
@@ -2239,7 +2257,13 @@ Do you know what? Do you know what became of it?
 No. But the assumption was now the story I read didn't even link it to the wild man stories or the Bigfoot stories. They just assumed it was a chimpanzee or something.
 
 [01:58:00] Art Bell:  
-Gotcha. All right. East of the Rockies, you're on the air with Rob Riggs. Hello.
+Gotcha.
+
+[01:58:00] Rob Riggs:  
+Uh-huh.
+
+[01:58:01] Art Bell:  
+All right. East of the Rockies, you're on the air with Rob Riggs. Hello.
 
 [01:58:05] Caller 9:  
 Hello.

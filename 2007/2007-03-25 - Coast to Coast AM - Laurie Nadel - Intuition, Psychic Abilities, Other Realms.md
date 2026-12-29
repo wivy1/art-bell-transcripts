@@ -346,7 +346,7 @@ Yeah, that is that's very interesting to say the least for me. That was
 Why did it scare you? I mean, are you holding on to some sort of secret that they would be interested in?
 
 [00:35:59] Caller 10:  
-Well. I'm glad I don't. But it was just very compelling, scary, interesting, all everything, all mixed into one. I mean, it was just you know most of the time. I don't know who what guest was on that night or anything.
+Well, no. I'm glad I don't. But it was just very compelling, scary, interesting, all everything, all mixed into one. I mean, it was just you know most of the time. I don't know who what guest was on that night or anything.
 
 [00:36:20] Art Bell:  
 I sense that you have some information. Frank, Can you get a trace on this quickly? Oh yes, go ahead, sir. Continue, please.
