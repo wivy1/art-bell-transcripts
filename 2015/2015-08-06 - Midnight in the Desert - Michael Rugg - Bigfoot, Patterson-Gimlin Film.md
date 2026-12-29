@@ -1270,13 +1270,13 @@ I'm enjoying it, and I wanted to say that George Lucas actually believed in Yeti
 My first trucker. Thank you. Thank you very much. And I want to note, that not only is the quality of the audio that we get, no matter who it would be, even a trucker, as you just heard, going down the highway, but the intellectual quality of the callers is also really off the charts. So thank you all.
 
 [01:38:15] Art Bell:  
-Let's go to Everett, Washington, Northwest Country. You're on the air with Mike Rugg. Hi, Everett, Washington. Whoops, you're on. No, you are on the air. Hello. Going once. Going twice. Hello.
+Let's go to Everett, Washington, Northwest Country. You're on the air with Mike Rugg. Hi, Everett, Washington. Whoops, you're on. No, you are on the air. Hello. Going once. Going twice.
 
-[01:38:31] Caller 4 (Charlie):  
-Yes.
+[01:38:30] Caller 4 (Charlie):  
+Hello.
 
 [01:38:31] Art Bell:  
-Oh boy, that was close.
+Yes. Oh boy, that was close.
 
 [01:38:33] Caller 4 (Charlie):  
 Charlie, I'm getting. I'm getting you and.
@@ -1381,13 +1381,7 @@ Yes, indeed, and even I guess if you're rolling in a truck, it can be done. We j
 And here comes Mike again. So Mike, here comes a caller for you. I'm not sure who it is. I think it's Arnie B. Is what it says. Hello.
 
 [01:45:54] Caller 6 (Arnie B):  
-Hey,
-
-[01:45:54] Art Bell:  
-Arnie,
-
-[01:45:55] Caller 6 (Arnie B):  
-How you doing?
+Hey, Art, how you doing?
 
 [01:45:55] Art Bell:  
 I'm doing okay. Where are you, sir?
@@ -1809,8 +1803,8 @@ Hello. Good evening. It's a pleasure to speak with you, Art.
 [02:04:35] Art Bell:  
 Thank you. And you.
 
-[02:04:35] Caller 12:  
-A quick question from Mike. You were asked earlier by Art about the nature of Sasquatch, whether they were docile or not, and you provided us with a story from quite a while ago. A few moments later, you mentioned David Paulides' name, and of course, Dave has made a career. I don't know him. Mr. Paulides has made a career out of documenting disappearances, which he attributes to Bigfoot. And I'm wondering if you think his work is bogus, or do you put any credence in it whatsoever?
+[02:04:37] Caller 12:  
+A quick question for Mike. You were asked earlier by Art about the nature of Sasquatch, whether they were docile or not, and you provided us with a story from quite a while ago. A few moments later, you mentioned David Paulides' name, and of course, Dave has made a career. I don't know him. Mr. Paulides has made a career out of documenting disappearances, which he attributes to Bigfoot. And I'm wondering if you think his work is bogus, or do you put any credence in it whatsoever?
 
 [02:05:16] Michael Rugg:  
 Well, I do know Dave Paulides personally. I've had some business with him, and we have had some agreements and disagreements about Sasquatch. And he wrote a book about missing people. But in all the interviews that I've heard, when the interviewer tries to back him up against the wall and get him to say it's Bigfoot, my impression is that he says, "No, I don't really think it's necessarily Bigfoot." As a matter of fact, I think it has more to do with things like cattle mutilations.
@@ -2006,7 +2000,13 @@ Hi.
 Hi.
 
 [02:19:27] Caller 16:  
-So, from Michael, my question has to do with some of the alternatives to the Bigfoots being biological entities. Like earlier, he was talking about aliens in costume. So I would just be interested in hearing about some of the best alternatives he's heard to Bigfoot being a biological entity, like an ancestral spirit or something like that.
+So, from Michael, my question has to do with some of the alternatives to the Bigfoots being biological entities. Like earlier, he was talking about aliens in costume. So I would just be interested in hearing about some of the best alternatives he's heard to Bigfoot being a biological entity, like an ancestral
+
+[02:19:53] Art Bell:  
+Sure.
+
+[02:19:53] Caller 16:  
+spirit or something like that.
 
 [02:19:54] Art Bell:  
 Sure.
@@ -2258,12 +2258,9 @@ I'm doing great. Why? Let me turn this thing down.
 Down, down, down.
 
 [02:30:23] Caller 19 (Kurt):  
-Down, down, down.
+Down, down, down. Okay, there we go.
 
-[02:30:25] Art Bell:  
-Okay, there we go.
-
-[02:30:26] Caller 19 (Kurt):  
+[02:30:26] Art Bell:  
 There you are.
 
 [02:30:27] Caller 19 (Kurt):  

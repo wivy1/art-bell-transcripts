@@ -269,7 +269,13 @@ Really?
 Yes.
 
 [00:24:59] Art Bell:  
-Well, of course, there's a lot of grape growing in France, a lot of vineyards. Right. No question about that.
+Well, of course, there's a lot of grape growing in France, a lot of vineyards.
+
+[00:25:03] William Henry:  
+Right.
+
+[00:25:03] Art Bell:  
+No question about that.
 
 [00:25:04] William Henry:  
 Mm-hmm.
@@ -712,14 +718,17 @@ Okay.
 [00:57:26] Caller 5 (Tony):  
 Hey, how's it going, William?
 
-[00:57:27] Art Bell:  
+[00:57:27] William Henry:  
 Hi.
 
 [00:57:28] Caller 5 (Tony):  
 My name is Tony. I'm calling from Las Vegas, KXNT.
 
-[00:57:31] William Henry:  
-Right. Tony.
+[00:57:32] Art Bell:  
+Right.
+
+[00:57:32] William Henry:  
+Tony.
 
 [00:57:33] Caller 5 (Tony):  
 Yeah, you know, I made. I wanted to make a comment and get William's take on it. I feel like I agree with him on a lot of things, except for maybe the peacemaker as he talks about it, but my belief that is that God is an extraterrestrial, so advanced, but he didn't create the universe, but does and will terraform life such as our world. However, I believe he has also created the majority of the extraterrestrial life that we know or suspect that is there. A lot of people claim is there. I know is there, and that there are other creatures like him that design, blueprint, copyright their own possibly universes, and talk to our God on a virtually contractual basis. But I don't believe in Satan or hell, only self-created ones. What's your take on that, William? And I'll just listen in or off the air? Is that okay?
@@ -1016,7 +1025,13 @@ Yeah, and we must be connected with all these other galaxies.
 All right, wildcard line. You're on the air with William Henry. Hello.
 
 [01:22:15] Caller 10 (Cecilia):  
-Ah, hello. Hello there. Oh, I'm Cecilia from Vermillion, South Dakota.
+Ah, hello.
+
+[01:22:16] Art Bell:  
+Hello there.
+
+[01:22:17] Caller 10 (Cecilia):  
+Oh, I'm Cecilia from Vermillion, South Dakota.
 
 [01:22:21] Art Bell:  
 Well, hi there.

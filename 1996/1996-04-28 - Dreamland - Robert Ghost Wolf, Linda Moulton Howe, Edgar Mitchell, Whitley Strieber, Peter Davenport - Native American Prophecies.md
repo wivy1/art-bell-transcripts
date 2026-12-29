@@ -29,12 +29,12 @@ Oh.
 And I talked with Dr. Mitchell briefly on Friday as well in the morning, just before I left. And here for a recap for our Dreamland audience is Dr. Physicist Astronaut Edgar Mitchell.
 
 [00:03:27] Edgar Mitchell (recording):  
-What I said was that these people claim to have been in meetings or places where contact between ETs and our people took place. Okay. There are some that claim that they're back engineering to learn how to build, to learn the technological side of E.T. craft. But there are new ones coming forward that have been reticent to speak out, but that are getting quite elderly now and want to try to clear the record before they die. All I can say is that I was impressed by what little I gleaned at these meetings. The purpose of the meetings was to open the doors to get the classification released right invitation was released to get these people granted amnesty from their security provisions. It was not to get the information out to the public, because these folks will tell their stories under the right circumstances. Those right circumstances are means an executive order by the President of the United States to give amnesty to all the insiders who have been in on the extraterrestrial UFO story and who have signed oaths.
+What I said was that these people claim to have been in meetings or places where contact between ETs and our people took place. Okay. There are some that claim that they're back engineering to learn how to build, to learn the technological side of E.T. craft. But there are new ones coming forward that have been reticent to speak out, but that are getting quite elderly now and want to try to clear the record before they die. All I can say is that I was impressed by what little I gleaned at these meetings. The purpose of the meetings was to open the doors to get the classification released, to get these people granted amnesty from their security provisions. It was not to get the information out to the public, because these folks will tell their stories under the right circumstances. Those right circumstances are means an executive order by the President of the United States to give amnesty to all the insiders who have been in on the extraterrestrial UFO story and who have signed oaths.
 
 [00:05:02] Linda Moulton Howe:  
 And I wondered if Dr. Mitchell had received any warnings not to talk so straightforwardly about an extraterrestrial presence. And this is that exchange.
 
-[00:05:12] Linda Moulton Howe:  
+[00:05:12] Art Bell:  
 All right.
 
 [00:05:14] Linda Moulton Howe (recording):  
@@ -359,9 +359,8 @@ Yes, we basically have a warrior society, which is alien to the Earth. This is n
 Do you view, as many Native Americans do, the Earth to be a living organism?
 
 [00:39:52] Robert Ghost Wolf:  
-I think that that's the problem with people understanding perhaps what we're discussing here. She is absolutely her own being, with her own consciousness, her own will, her own desires, and we're dealing right now with a very big problem, which perhaps should be addressed right now, connected to the blast that the French have done in the Pacific. They they've caused.
+I think that that's the problem with people understanding perhaps what we're discussing here. She is absolutely her own being, with her own consciousness, her own will, her own desires, and we're dealing right now with a very big problem, which perhaps should be addressed right now, connected to the blast that the French have done in the Pacific. They've caused-
 
-[00:40:17] Robert Ghost Wolf:  
 If people are so concerned about the Earth changes and they're worried about it that even the United Nations is getting together and having meetings about it, even the United Nations has come up with a plan called Biodiversity, which is for control of the population because of the potential overpopulation of the Earth and the situations with pollution. Then, why, on the other hand, would they turn around and blow up six atomic bombs in the Pacific Ocean and go, "Well, this has no effect"? I think maybe they should ask the whales about that.
 
 [00:40:47] Art Bell:  
@@ -1260,13 +1259,13 @@ So we would be shocked if we knew all that Rome knew.
 We would be shocked if we knew all that not only Rome knew, but what our governments knew about what's going on, which is part of the reason why they're going to have to disclose it real soon, because they're also aware of what we're all talking about with the Earth changes occurring, and they're also aware of the fact that these things are no longer secret. And so somebody's going to get them out.
 
 [01:43:32] Art Bell:  
-All right, east of the Rockies, you're on the air with Robert Ghost Wolf. Hello, yes,
+All right, east of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
-[01:43:36] Caller 11 (Mark):  
-Art Bell, Mark and Maddy, Louisiana.
+[01:43:35] Caller 11 (Mark):  
+Yes, Art Bell, Mark in Metairie, Louisiana. How you doing?
 
 [01:43:38] Art Bell:  
-How you doing? Maddy, Louisiana, yes, sir.
+Metairie, Louisiana, yes, sir.
 
 [01:43:39] Caller 11 (Mark):  
 Okay, look, sorry, let me ask this question. It's a two-part question, and then I'll hang up and let Robert answer for me. If there are higher dimensions, or what I like to term them as higher levels of existence, are there also lower dimensions or lower levels of existence? Talk about you know physical existence, not spiritual. I understand.
@@ -1394,16 +1393,16 @@ All right. How does Christianity, Robert, mix in with everything else?
 Everything's a truth, Art. Everything's a truth. I just wish that they hadn't eliminated most of the information that Jesus tried to give to the people. I wish that people could look at the story of this incredible master for all that he was, and realize the connection between him and Buddha and Krishna and Ganavida and the calf woman. I think that we, if we stop our separation between ourselves as people, we also have to stop it between ourselves as spiritual understanding. Everyone's got a different perspective. Everyone sees the buffalo skull from a different point of view.
 
 [01:49:55] Art Bell:  
-Maybe time for one more first-time caller line. You're on the air with Robert Ghost Wolf. Hello, hello,
+Maybe time for one more first-time caller line. You're on the air with Robert Ghost Wolf. Hello.
 
 [01:50:00] Caller 16:  
+Hello?
+
+[01:50:01] Art Bell:  
 Hello.
 
-[01:50:02] Robert Ghost Wolf:  
-Hi.
-
-[01:50:04] Caller 16:  
-Is this the Art Bell show?
+[01:50:02] Caller 16:  
+Hi. Is this the Art Bell show?
 
 [01:50:05] Art Bell:  
 Yes. Where are you?

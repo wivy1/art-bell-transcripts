@@ -595,10 +595,10 @@ There are a few cars out there that do. Well, the very rich have them. Nobody el
 I mean, even today we've got cars powered by electricity. For goodness' sakes,
 
 [00:38:42] Caller 5:  
-Yeah. Well, what can I say? Okay,
+Yeah. Well, what can I say? I mean-
 
 [00:38:46] Art Bell:  
-Well, hey, I'll take what I get. So we still have cars running on gasoline. That's actually depressing. What kind of shape is the U.S. in 2036? Are we? Have we revived our infrastructure? Have are we like a new country or is everything still potholes?
+Okay, well, hey, I'll take what I get. So we still have cars running on gasoline. That's actually depressing. What kind of shape is the U.S. in 2036? Are we? Have we revived our infrastructure? Have are we like a new country or is everything still potholes?
 
 [00:39:07] Caller 5:  
 2036, things are more like they would have been in Nazi Germany.
@@ -1435,10 +1435,16 @@ No.
 But I'm from Belgium.
 
 [01:03:22] Art Bell:  
-You're from Belgium. Okay. I would assume that somebody named Kimberly. Probably, no.
+You're from Belgium.
+
+[01:03:24] Caller 11 (Kim):  
+Yeah.
+
+[01:03:24] Art Bell:  
+Okay. I would assume that somebody named Kimberly probably-
 
 [01:03:30] Caller 11 (Kim):  
-My name is actually Kim.
+No, my name is actually Kim.
 
 [01:03:32] Art Bell:  
 Kim.
@@ -1663,10 +1669,7 @@ Yes,
 I had to laugh when you said that because I have a app on this tablet that I have that's the same kind of clock, and I too saw it at Radio France. I've never seen it anywhere else except in your studio and this app that I've got. But I was taking the tour.
 
 [01:09:45] Art Bell:  
-Radio France International.
-
-[01:09:47] Caller 13 (Robin):  
-Yes,
+Radio France International. Yes.
 
 [01:09:47] Caller 13 (Robin):  
 And there it was. Oh, I said that's the coolest thing I ever saw.
@@ -1902,7 +1905,13 @@ I do know other talk show hosts who sound like they do that, and you know sort o
 Well, what I like about it is you know it's basically you know meditation with self-guided affirmations, and I find it works extremely well for. I use it for stress relief. I work in a very stressful job, and it just does wonders for stress relief. There's another topic I love to listen to on Power of Now. It just helps me embrace the moment, and I find that it just does wonders for me, and it's drug free. And the reason I thought it would be an interesting topic is if you could ever find someone who does self-hypnosis, but maybe does some of the cool stuff. Let's say someone who has does self-hypnosis to get you to have an out-of-body experience, or self-hypnosis to go back to a previous life, and maybe they might even sell tapes or have them for free. It would be really interesting, and then guess you know us as viewers could check that stuff out, try it, report experiences. That kind of angle I just think would be interesting. As a
 
 [01:25:31] Art Bell:  
-How about hypnosis for nicotine quitting? See, that'd be all right. I do all right. Thank you very much for the call. That's what I would go for. I have gone from, let me see, cigarettes, which I dearly love and miss, to the gum, which was okay. Then to electronic cigarettes, and then to the little lozenges. They have this new lozenge that you can get. You just put it in the corner of your mouth. None of those, and the patch. Let's not forget the patch. So I have tried them all, and I sort of stick with what I can. But I am still hooked. My advice to you is: don't smoke. Don't ever smoke. Don't start. It gets you very quickly. And I'd be willing to try hypnosis. Nobody has ever successfully hypnotized me. I have tried, by the way. Jeffrey, I believe it is. Hello. Hello, Jeffrey. Oh, gee, you're going to miss your chance, Jeffrey. So many people calling. Ah, well, that's life. Ciao, brother.
+How about hypnosis for nicotine quitting?
+
+[01:25:35] Caller 15 (Bob):  
+See?
+
+[01:25:37] Art Bell:  
+That'd be all right. I do- All right. Thank you very much for the call. That's what I would go for. I have gone from, let me see, cigarettes, which I dearly love and miss, to the gum, which was okay. Then to electronic cigarettes, and then to the little lozenges. They have this new lozenge that you can get. You just put it in the corner of your mouth. None of those, and the patch. Let's not forget the patch. So I have tried them all, and I sort of stick with what I can. But I am still hooked. My advice to you is: don't smoke. Don't ever smoke. Don't start. It gets you very quickly. And I'd be willing to try hypnosis. Nobody has ever successfully hypnotized me. I have tried, by the way. Jeffrey, I believe it is. Hello. Hello, Jeffrey. Oh, gee, you're going to miss your chance, Jeffrey. So many people calling. Ah, well, that's life. Ciao, brother.
 
 [01:26:51] Art Bell:  
 Let's go with Scott. Hello, Scott.

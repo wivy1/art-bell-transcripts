@@ -749,16 +749,16 @@ So on your - on a calculator, all you got to do is punch in a number and don't t
 Oh my God! All right.
 
 [01:06:26] Scott Flansburg:  
-Well -
+So I just want to demonstrate -
 
 [01:06:27] Art Bell:  
-Let's try one. I'll give you a two-digit number.
+Well, let's try one. I'll give you a two-digit number, all right?
 
 [01:06:29] Scott Flansburg:  
-All right. And you're going -
+Okay. And you're gonna -
 
 [01:06:30] Art Bell:  
-44, 42.
+42.
 
 [01:06:32] Scott Flansburg:  
 And you got 84. The next one's 126, 168, 210, 252, 294, 336, 378, 420, 462, 504, 546, 588, 630, 672, 714, 756, 798, 840, 882, 924, 966, 1,008, 1,050, 1,092, 1,134, 1,176, like that.
@@ -1086,16 +1086,22 @@ Right.
 Eleven letters.
 
 [01:46:20] Scott Flansburg:  
-And here we are on 9/11. And what's really weird about today, Art, you picked-
+And here we are on 9/11. And what's really weird about today, Art -
+
+[01:46:23] Art Bell:  
+Not yet.
+
+[01:46:24] Scott Flansburg:  
+You picked -
 
 [01:46:25] Art Bell:  
 Not yet.
 
 [01:46:26] Scott Flansburg:  
-Oh.
+Oh, sorry, we picked today.
 
 [01:46:26] Art Bell:  
-Sorry, we picked today. Not 9/11 yet.
+It's not 9/11 yet.
 
 [01:46:30] Scott Flansburg:  
 What do you mean?
@@ -1104,7 +1110,13 @@ What do you mean?
 It's not the 11th yet.
 
 [01:46:33] Scott Flansburg:  
-Oh no, I mean, what's really interesting about today that you chose today to do this show is 9/11, 2001. You know, they're trying to figure out all these patterns of why they chose that date, and some people said it was because Osama's friend got killed on that date or something. There's a lot of different ideas, but then Madrid, the train bombings in Madrid happened exactly 911 days later, and you know that was in March of 2004, and here we are today, and today is exactly 911 days from Madrid, and we're getting ready to experience you know our anniversary of the 5 years here, so you know maybe there's nothing to that. But at the same time, I really feel I see things through numbers, and I believe numbers are a wake-up call for myself to understand what I'm trying to do. And so that's how I interpret it.
+Oh no, I mean, what's really interesting about today that you chose today to do this show is 9/11, 2001. You know, they're trying to figure out all these patterns of why they chose that date, and some people said it was because Osama's friend got killed on that date or something. There's a lot of different ideas, but then Madrid, the train bombings in Madrid happened exactly 911 days later, and you know that was in March of 2004, and here we are today, and today is exactly 911 days from Madrid, and we're getting ready to experience you know our anniversary of the 5 years here, so you know maybe there's nothing to that. But at the same time, I really feel I see things through numbers, and I believe numbers are a -
+
+[01:47:24] Art Bell:  
+Mm-hmm.
+
+[01:47:24] Scott Flansburg:  
+Wake-up call for myself to understand what I'm trying to do. And so that's how I interpret it.
 
 [01:47:30] Art Bell:  
 Yeah, who am I to say? I mean, you do see everything through numbers, as you point out. All right, let's jump ahead. Everybody, including myself, is very, very curious about the Mayans and their calendar. Of course, they stopped at what 12/21/2012 something like that, right? Twelve twenty one twelve, and everybody wants to know why they stopped there. Does this mean the end of time? Is it just when they got sick of making calendars? Is it what?
@@ -1590,7 +1602,7 @@ Yes.
 [02:34:24] Caller 22:  
 Listen, you know what? You keep me up at night.
 
-[02:34:28] Scott Flansburg:  
+[02:34:28] Art Bell:  
 Good, I think.
 
 [02:34:30] Caller 22:  

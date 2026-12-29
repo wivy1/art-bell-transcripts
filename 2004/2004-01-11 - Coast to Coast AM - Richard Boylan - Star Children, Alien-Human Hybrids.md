@@ -187,7 +187,13 @@ Do exactly that.
 Do exactly that. Change the background.
 
 [00:17:13] Art Bell:  
-Or maybe or sure or maybe you know Sedona would be good because Sedona, for example, is pretty much red. Okay. There's an area just to the west side of Las Vegas called Red Rock that would be good, or the Death Valley floor would be ideal. And my contention is that if you took a picture of selected areas in those places, and then you were to turn it over to someone, here's the latest strip from Mars. You know, they'd find something.
+Or maybe or sure or maybe you know Sedona would be good because Sedona, for example, is pretty much red.
+
+[00:17:22] Caller 2 (Chris):  
+Uh, yeah.
+
+[00:17:22] Art Bell:  
+There's an area just to the west side of Las Vegas called Red Rock that would be good, or the Death Valley floor would be ideal. And my contention is that if you took a picture of selected areas in those places, and then you were to turn it over to someone, here's the latest strip from Mars. You know, they'd find something.
 
 [00:17:43] Caller 2 (Chris):  
 Mm-hmm.
@@ -226,7 +232,13 @@ Yeah, it basically said the people were one, they had one language, and because 
 Man, that fits. That definitely fits, doesn't it?
 
 [00:18:23] Caller 2 (Chris):  
-Well, let's do that with Osama bin Laden. Yeah. Take a good night when there's a lot of listeners on. It's pretty much we're all hearing in one language now, anyway, is English, and we can all concentrate on Osama bin Laden being found.
+Well, let's do that with Osama bin Laden.
+
+[00:18:26] Art Bell:  
+Yeah.
+
+[00:18:27] Caller 2 (Chris):  
+Take a good night when there's a lot of listeners on. It's pretty much we're all hearing in one language now, anyway, is English, and we can all concentrate on Osama bin Laden being found.
 
 [00:18:37] Art Bell:  
 Being found.
@@ -495,7 +507,13 @@ Cope
 Ordinary life like school.
 
 [00:31:53] Art Bell:  
-Cope, cope. If I as a child, I would have given nearly anything to be able to have read my teacher's mind. All I did was annoy most of my teachers. I really did. I was, as you might imagine, I was a smart aleck in school, you know, I'm I was a joker in school. Not always, but well, yeah, more than not. Actually, I was a wiseacre. So it would have been really cool if you could have read a teacher. You can imagine if you could read the teacher's mind. First-time caller line, you're on the air. Hello. Holy mackerel! What is that? That's some weird sound. Listen to that. There may be a person there.
+Cope, cope.
+
+[00:31:54] Caller 6:  
+Yeah.
+
+[00:31:54] Art Bell:  
+If I as a child, I would have given nearly anything to be able to have read my teacher's mind. All I did was annoy most of my teachers. I really did. I was, as you might imagine, I was a smart aleck in school, you know, I'm I was a joker in school. Not always, but well, yeah, more than not. Actually, I was a wiseacre. So it would have been really cool if you could have read a teacher. You can imagine if you could read the teacher's mind. First-time caller line, you're on the air. Hello. Holy mackerel! What is that? That's some weird sound. Listen to that. There may be a person there.
 
 [00:32:46] Caller 7 (Greg):  
 Hello.
@@ -543,7 +561,13 @@ All right. How are you?
 I'm doing well. Listen, this is a little bit out of the realm for Coast to Coast, but I did want your expert opinion on who do you think is going to be in the Super Bowl this year?
 
 [00:33:49] Art Bell:  
-New England. New England and I don't know. You're really pushing me here. Maybe. Did you see Indianapolis play today?
+Hmm. New England.
+
+[00:33:56] Caller 8:  
+New England and?
+
+[00:34:00] Art Bell:  
+Um, I don't know. You're really pushing me here. Maybe. Did you see Indianapolis play today?
 
 [00:34:09] Caller 8:  
 No, but I did watch Donovan McNabb.

@@ -131,10 +131,10 @@ And it'd be hard to get away from the saber-tooth that way. In other words, it d
 So I'll bear that in mind when I go to Africa next.
 
 [00:11:28] Tom Bearden:  
-Right, but the thing is that we talk about then-
+Right, but the thing is that we talk about then what-
 
 [00:11:31] Richard C. Hoagland:  
-What, Art? If we all lived in two dimensions, you wouldn't have taken your fall the other night.
+Art? Art, If we all lived in two dimensions, you wouldn't have taken your fall the other night.
 
 [00:11:36] Art Bell:  
 It's true, but I wouldn't have had a porch either.
@@ -1207,10 +1207,10 @@ Well, we is the general public.
 We normal Americans who pay our taxes and elect presidents who don't run things. Admitted by various intelligence people now, you don't inform the president.
 
 [01:08:27] Art Bell:  
-Yeah, but look, to most people, this is Buck Rogers. Period. It's not real. It can't be real. The average American, would more easily believe the president of the United States right now than he would that the Russians can do these kinds of things.
+Yeah, but look, to most people, this is Buck Rogers. Period. It's not real. It can't be real. The average American, would more easily believe the president of the United States right now than he would that the Russians can do these kinds of things. Are you sure?
 
 [01:08:43] Richard C. Hoagland:  
-Are you sure? How could the Russians have offered to create for Singapore cyclones on demand?
+Then how could the Russians have offered to create for Singapore cyclones on demand?
 
 [01:08:48] Art Bell:  
 Well, I was amazed at that. I looked at that in the news and I said, "What the hell?" And I talked about that for two weeks, and it did, and it never hit the mainstream press. But it was a real report.
@@ -1993,7 +1993,13 @@ Sir, let me stop you, all right? Do you have a computer?
 Yeah, I'm playing on it right now.
 
 [02:11:20] Richard C. Hoagland:  
-All right. Go to my website. Download that hyperdimensional paper and read it. Well, look at the Whittaker papers attached to it.
+All right. Go to my website. Download that hyperdimensional paper and read it.
+
+[02:11:25] Caller 1 (Sean):  
+Well-
+
+[02:11:25] Richard C. Hoagland:  
+Look at the Whittaker papers attached to it.
 
 [02:11:27] Caller 1 (Sean):  
 That's not proof, though.
@@ -2380,7 +2386,13 @@ Doug, Doug, Doug, Doug.
 Yes, sir.
 
 [02:27:24] Art Bell:  
-Only first names on the air. If you have a question, ask it quick.
+Only first names on the air.
+
+[02:27:26] Caller 4 (Doug):  
+Oh.
+
+[02:27:26] Art Bell:  
+If you have a question, ask it quick.
 
 [02:27:28] Caller 4 (Doug):  
 Sorry.
@@ -2389,7 +2401,13 @@ Sorry.
 That's all right.
 
 [02:27:29] Caller 4 (Doug):  
-Well, hopefully nobody can pronounce my last name. All right. The waves you're talking about, I know that's an extremely involved thing, but like the little metal balls that tinker back and forth, and I built rocket kits and so forth. Why can't the common man, the public, ever see any of this? Any of this technology?
+Well, hopefully nobody can pronounce my last name.
+
+[02:27:31] Art Bell:  
+All right.
+
+[02:27:32] Caller 4 (Doug):  
+The waves you're talking about, I know that's an extremely involved thing, but like the little metal balls that tinker back and forth, and I built rocket kits and so forth. Why can't the common man, the public, ever see any of this? Any of this technology?
 
 [02:27:55] Art Bell:  
 But we're back to the same old question with what's going to have to be the same old answer, and we don't have time for the same old answer because we're out of time altogether. So, Richard, and Tom, thank you both for being here. We're going to have to obviously do this again, but we're out of time. So, thank you both.

@@ -1182,7 +1182,7 @@ Provided some of those molecules hit the shirt, I think absolutely. And so, and 
 Before the bullet could get there, the sh-
 
 [01:40:52] Bart Kosko:  
-No, no, no, no. But when they some of the devices for smart vests or armor are such that when the bullet impacts, it triggers lots of chemical, electrochemical reactions.
+No, no, no, no. But some of the devices for smart vests or armor are such that when the bullet impacts, it triggers lots of chemical, electrochemical reactions.
 
 [01:41:05] Art Bell:  
 Wow!
@@ -1641,7 +1641,7 @@ But you don't think there's any soul there. You don't think.
 Well, I think.
 
 [02:15:27] Art Bell:  
-In other words, when the start, when the heart, you know, is no longer pumping the blood, feeding the oxygen to the brain, and the cells die, that's it.
+In other words, when the heart, you know, is no longer pumping the blood, feeding the oxygen to the brain, and the cells die, that's it.
 
 [02:15:33] Bart Kosko:  
 Exactly. In the same way that when your watch stops, when the energy and gears stop, it doesn't make sense to say where did the motion go. That's a figure of speech. It's a pre-scientific way of thinking.
@@ -1794,7 +1794,7 @@ Yeah, I was wondering earlier in the conversation you mentioned that we are more
 Oh yes.
 
 [02:23:28] Caller 8:  
-And there's devices called Raymond Royal Rife invented a frequency generator that kills bacteria and viruses. And I was wondering if you could tell me how effective you think those are, and also if frequencies or harmonics would possibly stop nanotechnology or make it inert in some way.
+And there's devices called- Raymond Royal Rife invented a frequency generator that kills bacteria and viruses. And I was wondering if you could tell me how effective you think those are, and also if frequencies or harmonics would possibly stop nanotechnology or make it inert in some way.
 
 [02:23:51] Art Bell:  
 All right.

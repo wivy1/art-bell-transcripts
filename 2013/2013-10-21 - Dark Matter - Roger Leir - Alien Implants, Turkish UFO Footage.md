@@ -96,10 +96,16 @@ Oh my God!
 Yeah, so it's been quite an experience. But
 
 [00:29:33] Art Bell:  
-Yeah, you've really been through it. You've really been through it. All right. Okay.
+Yeah, you've really been through it. You've really been through it.
+
+[00:29:35] Roger Leir:  
+Yeah.
+
+[00:29:35] Art Bell:  
+All right. Okay.
 
 [00:29:36] Roger Leir:  
-But you know, I made the best of it. I got a new book coming out, which should be out next month, which I can't remember. I can't mention the name because of the agreement with the publisher. But I can say that the foreword was written by Doctor Edgar Mitchell, the astronaut from Apollo 14.
+Yeah, but you know, I made the best of it. I got a new book coming out, which should be out next month, which I can't remember. I can't mention the name because of the agreement with the publisher. But I can say that the foreword was written by Doctor Edgar Mitchell, the astronaut from Apollo 14.
 
 [00:29:59] Art Bell:  
 Excellent, of course.
@@ -365,13 +371,25 @@ Well, Bill McDonald, you know, made a drawing of what they considered the Roswel
 It sure does. It's a definitely boomerang shape, and it's also got significant. There's two different shots: one where you've got the thing strobing lights all over the place like crazy, and many shots where it's not strobing lights like that.
 
 [00:58:49] Roger Leir:  
-Right, and you know why? What are they doing? What's their intent? We've had a few people that tried to debunk it and say that oh, this was nothing but the reflection of lights from a fixed source on the water.
+Right, and you know why? What are they doing? What's their intent? We've had a few people that tried to debunk it and say that oh, this was nothing but the reflection of lights from
+
+[00:59:04] Art Bell:  
+Oh, please.
+
+[00:59:05] Roger Leir:  
+A fixed source on the water.
 
 [00:59:07] Art Bell:  
-Oh, please,
+Oh, please.
 
 [00:59:07] Roger Leir:  
-And stuff like that. We had one the other day that got me through the website, and he said he's a video analyst, and this has been photoshopped because you can see where the 009. When you analyze it, looks like it's below the other. Well, in the first place, I wrote him back and I said, you know, I thank you for the time that you took for your analysis, but number one, please give me your credentials, and number two, please tell me where you got a copy of the original film from, because there's only two copies in the world. Without, I never heard from him again.
+And stuff like that. We had one the other day that got me through the website, and he said he's a video analyst, and this has been photoshopped because
+
+[00:59:17] Art Bell:  
+Oh.
+
+[00:59:17] Roger Leir:  
+You can see where the 009. When you analyze it, looks like it's below the other. Well, in the first place, I wrote him back and I said, you know, I thank you for the time that you took for your analysis, but number one, please give me your credentials, and number two, please tell me where you got a copy of the original film from, because there's only two copies in the world. Without, I never heard from him again.
 
 [00:59:46] Art Bell:  
 Well, I'm about 6 minutes and 40 seconds into it. This is astounding stuff, folks. Wow, what a good lens. I mean, that thing's way out there, and when you get the camera just right, you're able to get very close to it. Wow! Ah, really something.
@@ -727,8 +745,8 @@ Well, that's a well grounded fear, I would say.
 [01:42:30] Roger Leir:  
 The way we're going is the
 
-[01:42:32] Art Bell:  
-Yeah, I know. I know
+[01:42:31] Art Bell:  
+We're doing some- Yeah, I know. I know
 
 [01:42:33] Roger Leir:  
 Not
@@ -740,7 +758,7 @@ I know.
 Not the greatest thing in the world.
 
 [01:42:35] Art Bell:  
-I know. All right. So anyway, again, this question: Have you talked to people who have had the implants and have they had anything to say about the way it is seemingly apparent, you know, apparently affecting their lives, or maybe it isn't at all?
+I know. I know. All right. So anyway, again, this question: Have you talked to people who have had the implants and have they had anything to say about the way it is seemingly apparent, you know, apparently affecting their lives, or maybe it isn't at all?
 
 [01:42:54] Roger Leir:  
 Well, that's my point. It isn't at all.

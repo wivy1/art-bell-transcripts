@@ -1601,7 +1601,7 @@ Yeah, but you've started something that you can then back away from and is self-
 Yes, it is. It's very self-sustaining. The only thing that we maybe in some areas that we have some questions is when we create this field, it becomes a little confusing to us because we start not understanding what we see in terms of power levels. As a matter of fact,
 
 [01:15:53] Art Bell:  
-There you are, Doctor. Hold it right there, where the top of the hour. We'll be right back, folks. This is Coast to Coast AM with Art Bell. Time is what we're talking about. The nature of time, how to travel in it. We've got a man who's actually doing that kind of stuff right now, Doctor David Anderson, who's built a time warp field generator, time dilation at lower energy levels. What does that mean practically? Well, we'll find out. We're just going to cover a slight bit more of the technical aspect of it with this field that's created in a moment, and then we'll jump into some other areas. Now, back to Dr. David Anderson, who's located way way back east. Where are where is your where are your laboratories?
+All right, there you are, Doctor. Hold it right there. We're at the top of the hour. We'll be right back, folks. This is Coast to Coast AM with Art Bell. Time is what we're talking about. The nature of time, how to travel in it. We've got a man who's actually doing that kind of stuff right now, Doctor David Anderson, who's built a time warp field generator, time dilation at lower energy levels. What does that mean practically? Well, we'll find out. We're just going to cover a slight bit more of the technical aspect of it with this field that's created in a moment, and then we'll jump into some other areas. Now, back to Dr. David Anderson, who's located way way back east. Where are where is your where are your laboratories?
 
 [01:17:08] David Anderson:  
 Our laboratories are located on Long Island, New York.
@@ -2288,10 +2288,13 @@ Great. This is good. It's good. I enjoy these types of conversations. Yeah. Esse
 I have two more questions, if that's all right.
 
 [02:04:18] Art Bell:  
-Go go.
+Go, go.
+
+[02:04:18] David Anderson:  
+Sure.
 
 [02:04:18] Caller 7 (Anne):  
-One of the questions I had is, are you seeing any residual field diffusion, in any of your temporal bubble models or field models?
+Um, one of the questions I had is, are you seeing any residual field diffusion, in any of your temporal bubble models or field models?
 
 [02:04:28] David Anderson:  
 Okay, when you say diffusion, I can interpret that a couple different ways. When you say the field, do you see the field spilling over or becoming unstable at specific parameters or interfaces?
@@ -2681,13 +2684,13 @@ Right.
 That individual and his biochemical structure, and his perception of time, and his life, and his body, and his living organism, have not experienced anything different. His his his atoms have not been altered. His his electron, his subatomic structure is still the same. His his his evolution of himself as a living organism has not changed any differently than if he was on the Earth for 10 years, assuming that all the you know the gravitational issues and all that that are the same. So the answer is no. I I don't. I we don't expect, nor do we see or expect any changes in structure, cellular structure, atomic structure. In the boundary layers, it's a totally different story. All bets are off there.
 
 [02:29:00] Caller 13:  
-The art.
+Hey, Art.
 
 [02:29:01] Art Bell:  
 Yes.
 
 [02:29:01] Caller 13:  
-Can I throw in a philosophical comment here?
+Can I- can I throw in a philosophical comment here?
 
 [02:29:03] Art Bell:  
 Yes.

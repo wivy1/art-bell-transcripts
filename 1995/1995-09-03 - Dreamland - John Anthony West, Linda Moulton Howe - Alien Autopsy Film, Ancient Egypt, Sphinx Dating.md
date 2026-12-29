@@ -541,7 +541,13 @@ I mean, you know, I lead trips to Egypt all the time. Yes, mostly my living come
 So, so I think that the purpose of the pyramids is when the Egyptians talk about, you know, the pharaoh. That question that came at me just before of going in a spaceship to the stars. Well, I don't think it's a spaceship so much, a physical spaceship. I really do believe that the pyramids are designed in order to give us access to these higher consciousness, spiritual states symbolized by the stars.
 
 [01:02:49] Art Bell:  
-All right, we're at our break point here, John. Okay. My interruption, and I'm sorry I interrupted you.
+All right, we're at our break point here, John.
+
+[01:02:52] John Anthony West:  
+Okay.
+
+[01:02:53] Art Bell:  
+My interruption, and I'm sorry I interrupted you.
 
 [01:02:56] John Anthony West:  
 That's okay.
@@ -553,10 +559,10 @@ Was to ask you whether that higher state of consciousness had any parallels to w
 How long will we be, by the way? Can I?
 
 [01:03:11] Art Bell:  
-You've got about seven minutes.
+You've got about seven minutes. Six-
 
 [01:03:13] John Anthony West:  
-Oh, great!
+Oh, great! Okay.
 
 [01:03:14] Art Bell:  
 All right, all right. We'll be right back. This is CBC.
@@ -612,7 +618,7 @@ All right. Speaking from personal experience, I think that can be gauged. And ag
 [01:07:24] Art Bell:  
 All right.
 
-[01:07:27] Caller 3 (Karen):  
+[01:07:25] Caller 3 (Karen):  
 All right. I had a family member in whom I was talking well, rather deeply with about a family problem, and in order to get a dramatic response from him, a yes or a no, a very direct response, I had to word a question I had to ask about another family member and say it in such a way that I would get the right response. You know, from the heart is what I was looking for, and so I had to be a bit abrupt and curt. But I said it, and then the person sat very calmly. But this dark brown eyed person, his eyes flashed blue, and then he was very calm and serene. And then instead of getting a very verbal answer back, he was very quiet and got up and walked out of the room and came back and his whole personality had changed. I did. I've never seen this happen before, where the brown eyes turned blue, but I knew there was something that was emitted there in response. And so several days later, I happened to pick up a book by Nikola about Nikola Tesla's life.
 
 [01:08:38] John Anthony West:  

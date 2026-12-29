@@ -48,6 +48,9 @@ Yeah, I hear you. In other words, we we without having yet had our minds shaped 
 [00:24:50] Caller 1 (Dean):  
 Exactly.
 
+[00:24:51] Art Bell:  
+Mm-hmm.
+
 [00:24:51] Caller 1 (Dean):  
 And I'll tell you what, then after that, it was almost it was an amazing thing. I went to kindergarten, and I'm sitting there. I can remember sitting in kindergarten on a swing set. I'm five years old, still haven't gone to the TV route yet. In a private kindergarten, of all the things, but I'm off in a little corner, just swinging away, and I don't hear the bell. Right, I'm kind of off my little world, and I remember suddenly stopping and realizing there is nobody out there, and it's just literally dead silent. It went from like 500 kids to zero, just me. And I can remember the stillness being so just. It was like almost like silence truly has a sound. I remember looking up in the sky, and literally in the same color, in the transparency, I am then given a almost a short movie on a cloud, and it looks like the back scene of a back alley, or like a 1920s scene, and I remember as a child just being stunned by watching this, and thinking, "What am I watching?" Because it was almost like watching a, almost like a 1920s back alley of what life was like out there, and all of a sudden, bam, it was gone. And I was thinking, "Okay, this was strange."
 
@@ -966,10 +969,10 @@ Yes, and I talked to her mom.
 Yeah, had she known? Excuse me. Had she? How many years prior had her grand? Your grandma died.
 
 [01:03:43] Caller 7 (Ken):  
-Her grandma
+Her grandma had died.
 
 [01:03:44] Art Bell:  
-Had died. Sorry.
+Her grandma, I'm sorry.
 
 [01:03:45] Caller 7 (Ken):  
 About a year and a half before.
@@ -1029,10 +1032,7 @@ It's matter-of-factly.
 Yes, I mean it's like okay, I talked to my mom, but she says I talked to my grandma.
 
 [01:05:07] Art Bell:  
-Grandma.
-
-[01:05:08] Art Bell:  
-Have you? How do you treat this? I mean, when you know, I mean, how do you respond?
+Grandma. Have you- How do you treat this? I mean, when you know, I mean, how do you respond?
 
 [01:05:15] Caller 7 (Ken):  
 Well-
@@ -1478,10 +1478,10 @@ Oh my!
 I'll never. That was the summertime in June, and I'll never forget it like it happened yesterday.
 
 [01:21:11] Art Bell:  
-Of course, of course, you wouldn't forget
+Of course, of course you wouldn't forget that. You would-
 
 [01:21:13] Caller 10:  
-That. That thing was at least 7 feet tall.
+That thing was at least 7 feet tall.
 
 [01:21:19] Art Bell:  
 And you never saw it again.
@@ -2176,10 +2176,13 @@ Somebody else pulls that old antique computer out of storage.
 Oh no! No, no, no! I'm pretty sure no one's going to want that old thing.
 
 [01:49:50] Art Bell:  
-I appreciate your stories. Okay, son. What
+I appreciate your stories.
 
-[01:49:53] Art Bell:  
-A weird story. Now, computer recognition program that begins talking to you about the Antichrist. Look, you know, you know about the hundred monkeys theory, right? There's no, there's no way. Simply no way. I'd have that computer in more than just storage. I'd have it in parts. First-time caller line, you're on the air. Hello.
+[01:49:52] Caller 16:  
+Okay.
+
+[01:49:52] Art Bell:  
+God, what a weird story. Now, computer recognition program that begins talking to you about the Antichrist. Look, you know, you know about the hundred monkeys theory, right? There's no, there's no way. Simply no way. I'd have that computer in more than just storage. I'd have it in parts. First-time caller line, you're on the air. Hello.
 
 [01:50:18] Caller 17 (Valerie):  
 Hi, Mr. Bell. My name is Valerie. I'm calling from Gilbert, Arizona.
@@ -2494,13 +2497,13 @@ St. Paul,
 St. Paul, Minnesota.
 
 [02:04:04] Caller 20:  
-Yep,
+Yep, you betcha.
 
 [02:04:05] Art Bell:  
-You betcha. You don't.
+Um, you know-
 
 [02:04:07] Caller 20:  
-Yeah.
+I can- Yeah.
 
 [02:04:08] Art Bell:  
 Unless you can tell it in 10 seconds.

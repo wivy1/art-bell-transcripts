@@ -123,10 +123,10 @@ And yesterday, I interviewed Bob about what he saw at the Düsseldorf conference
 What you can see is a being that looks similar to the one seen in the autopsy, lying on a table. Maybe it's a cot in a dimly illuminated area, which may be inside of a tent. You can't really tell it's a tent. It's a dark area. There's an emergency lantern hanging directly over the table that the creature's on. There's two people behind the table, and for convenience, I'm just calling them medical technicians because that seems to be what they are. They're wearing white lab coats like a medical technician would wear. The creature's not moving, at least not visibly moving. I do want to have someone look at this on a computer and see if any chest movement can be detected.
 
 [00:09:06] Linda Moulton Howe (recording):  
-Does the head seem the same? Does the side seem the same? What? The head?
+Does the head seem the same? Does the size seem the same? What -
 
-[00:09:10] Bob Shell (recording):  
-It's Again, it's not very clearly lighted, but the head does appear to be the same kind of a creature. Based on the height of the two people behind the table, just guesstimating height, it looks like this creature is larger than the one we've seen in the autopsy that's out on video.
+[00:09:09] Bob Shell (recording):  
+The head - it's - again, it's not very clearly lighted, but the head does appear to be the same kind of a creature. Based on the height of the two people behind the table, just guesstimating height, it looks like this creature is larger than the one we've seen in the autopsy that's out on video.
 
 [00:09:25] Linda Moulton Howe (recording):  
 Taller, longer?
@@ -138,7 +138,7 @@ Longer, taller. Yes, that's right. And...
 Does the feet stick out, or...
 
 [00:09:32] Bob Shell (recording):  
-The? The feet. The feet stick out from the bottom. It's covered by a sheet or a white piece of cloth, anyway. The feet stick out at the bottom. The head sticks out at the top, and the right hand and part of the right arm stick out on the side.
+The feet? The feet stick out from the bottom. It's covered by a sheet or a white piece of cloth, anyway. The feet stick out at the bottom. The head sticks out at the top, and the right hand and part of the right arm stick out on the side.
 
 [00:09:45] Linda Moulton Howe (recording):  
 How many fingers and toes?
@@ -221,13 +221,19 @@ Yeah. Okay. Anyway,
 I fell off a pole and L4 and L5 got compacted, and I've been sort of a back problem ever since.
 
 [00:20:05] Chet Snow:  
-Well, I had a major problem with that, and then the second thing that happened was, as I've told many people now, that my grandmother, with whom I was very close and who nonetheless was 90-some years old, passed away. Only what happened with me was that she refused to stay dead. And you know Raymond Moody has written a whole book about this now, so it's become a fairly well-known popular topic. He calls it Reunions, and he says it goes way back in time, and you can sort of go to one of his places. He puts a fancy Greek name to it and get in touch with dead relatives and things. Well, I didn't need any of that. What happened with me was in an Air Force VOQ unit, that's a visiting officer's quarter unit, on one of my missions. About three weeks after her passing, she suddenly just appeared in the room, walked right out of a ball of light at the foot of my bed,
+Well, I had a major problem with that, and then the second thing that happened was, as I've told many people now, that my grandmother, with whom I was very close and who nonetheless was 90-some years old, passed away. Only what happened with me was that she refused to stay dead. And you know Raymond Moody has written a whole book about this now, so it's become a fairly well-known popular topic. He calls it Reunions, and he says it goes way back in time, and you can sort of go to one of his places. He puts a fancy Greek name to it and get in touch with dead relatives and things. Well, I didn't need any of that. What happened with me was in an Air Force VOQ unit, that's a visiting officer's quarter unit, on one of my missions. About three weeks after her passing, she suddenly just appeared in the room, walked right out of a ball of light at the foot of my bed. And -
 
 [00:20:58] Art Bell:  
-And in a - in what form? I mean, oh,
+In a - in a -
+
+[00:21:00] Chet Snow:  
+Yep.
+
+[00:21:00] Art Bell:  
+In what for- in what form? I mean -
 
 [00:21:02] Chet Snow:  
-Looking very much like I had known her, only a few years younger, and looking obviously in much better health than I had last seen her before her passing. And in fact, what was fascinating to me, these encounters, these sessions, you could call them, I guess, went on for a couple of months, always very discreetly, always in appropriate times and places when I was alone, when I wouldn't be bothered, and it didn't matter what time zone of the world I was in. These happened in America, in Japan, in the Philippines, in Hawaii. I can't even remember how many different places, but always at an appropriate moment for me, and in each time, she had something personal to tell me, something that was interesting in a family kind of way, and then little by little she began to give me some instruction.
+Oh, looking very much like I had known her, only a few years younger, and looking obviously in much better health than I had last seen her before her passing. And in fact, what was fascinating to me, these encounters, these sessions, you could call them, I guess, went on for a couple of months, always very discreetly, always in appropriate times and places when I was alone, when I wouldn't be bothered, and it didn't matter what time zone of the world I was in. These happened in America, in Japan, in the Philippines, in Hawaii. I can't even remember how many different places, but always at an appropriate moment for me, and in each time, she had something personal to tell me, something that was interesting in a family kind of way, and then little by little she began to give me some instruction.
 
 And I'll just say it really simply that we have a very limited concept of what we call the afterlife. It isn't just sort of you're here and suddenly you either go to heaven or to hell. That's very kindergarten style.
 
@@ -981,7 +987,7 @@ Well, it may be true. People in the news profession, after all, you know you've 
 Well, that would be nice, but then you see, it's not news, and yet
 
 [01:20:42] Chet Snow:  
-Problem, isn't it? How we've defined
+Well, that's the problem, isn't it? How we've defined
 
 [01:20:43] Art Bell:  
 That is a problem, but yet, Doctor, I see the news, and I've been watching it for 10 years, day in, day out, every single day. It is my profession,

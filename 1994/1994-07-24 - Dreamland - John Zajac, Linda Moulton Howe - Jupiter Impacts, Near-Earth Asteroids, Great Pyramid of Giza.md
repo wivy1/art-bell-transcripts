@@ -361,7 +361,13 @@ In the beginning of your program, it was mentioned that the probability of any i
 Now, she also mentioned that the - we had this major comet or asteroid fly by the Earth, crossing Earth's path six hours apart from where the Earth would have been, and that happened on March 31, 1989. And indeed, it was close, but it did miss us by something in the order of a half a million miles. It was found only six days after it passed by, because no one was looking for it. It also turns out that 1989 we had two other close encounters, and that's three in one year. I -
 
 [00:32:23] Art Bell:  
-You know, I remember it very well. I remember the Associated Press reports of it, and they were always, "Gee whiz, we just found out. We just had a close encounter. Again." Yeah. Again.
+You know, I remember it very well. I remember the Associated Press reports of it, and they were always, "Gee whiz, we just found out. We just had a close encounter."
+
+[00:32:32] John Zajac:  
+Again.
+
+[00:32:33] Art Bell:  
+Yeah. Again.
 
 [00:32:34] John Zajac:  
 Again. And each time it was found afterwards, and each time it was because people would examine photographs of the night sky and see, "What was that? It wasn't there before," and then make projections for its course and so forth. But because they don't send out big long tails, we don't see them coming from a long distance. They're not being observed. Well, three of them in one year was rather unsettling.
@@ -1246,7 +1252,10 @@ All right, John, we'll leave that one alone. What about the physical constructio
 Well, that's a mystery. You know, the Japanese recently just spent a great effort with something like 2,000 workers trying to make a scale pyramid, pyramid with much smaller stones, and they set out to prove that, that they could figure it out by rollers and by slides and by doing other things, and of course they could use measurements such as laser beams. And they basically said, “Complete mystery.” Even the Japanese can't do it. That was their conclusion.
 
 [01:40:47] Art Bell:  
-So.
+So -
+
+[01:40:48] John Zajac:  
+That was building a small one.
 
 [01:40:49] Art Bell:  
 So the Japanese cannot accomplish it. On the toll-free line, you're on the air with John Zajac. Hello.
