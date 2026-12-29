@@ -239,7 +239,7 @@ Yes.
 It is our projection that something is going to happen here between the 20th and the 26th. Whether it will be wonderful depends fully on how prepared and alert and inquisitive the citizens of Phoenix in this room and elsewhere truly become.
 
 [00:37:33] Art Bell:  
-All right. Well, that's quite a statement. Apparently, you don't. You're not going to be more specific than that, do you?
+All right. Well, that's quite a statement. Apparently, you don't. You're not going to be more specific than that. Do you ex-
 
 [00:37:40] Richard C. Hoagland:  
 More specific.
@@ -247,7 +247,7 @@ More specific.
 [00:37:41] Art Bell:  
 Do you expect it to be something wonderful or something worrisome? If you were living in Phoenix, Richard, would you find a reason to be out of town during those dates?
 
-[00:37:50] Richard C. Hoagland:  
+[00:37:53] Richard C. Hoagland:  
 Art.
 
 [00:37:55] Art Bell:  
@@ -623,13 +623,16 @@ Well, it means that they're trying to get in and finish off these sequences that
 Myrrh.
 
 [01:14:09] Larry Hunter:  
-Myrrh. Well, in Egypt they call it mercury and they bring the genies with it. But this myrrh and this egg is sort of the symbolic transferring of the power of that phoenix to someone, and I don't think that Zahi Hawass and the group that are up there going through the methods that they're going through are the ones that all this is for. There's someone out there for sure that's supposed to receive this and bring the age of enlightenment to humanity, and it's in the openness and the rightfulness of which we proceed that that can take place in the open with eyes and awareness of all humanity, because it isn't for their own personal egos or their own personal. Part.
+Myrrh. Well, in Egypt they call it mercury and they bring the genies with it. But this myrrh and this egg is sort of the symbolic transferring of the power of that phoenix to someone, and I don't think that Zahi Hawass and the group that are up there going through the methods that they're going through are the ones that all this is for. There's someone out there for sure that's supposed to receive this and bring the age of enlightenment to humanity, and it's in the openness and the rightfulness of which we proceed that that can take place in the open with eyes and awareness of all humanity, because it isn't for their own personal egos or their own personal I-
+
+[01:14:50] Richard C. Hoagland:  
+Art.
 
 [01:14:51] Art Bell:  
 Yes.
 
 [01:14:52] Richard C. Hoagland:  
-Art, this is Dick Hoagland. What this all comes down to is simply that something is going to happen. There are components on Mars tonight called Pathfinder. There are components in Egypt, the secret tunneling. There are components here in Phoenix, and there are relics we have put in the 20th century at a place called Tranquility Base on the Moon. The celestial cartography at 4:55 p.m. GMT on the 20th makes all of those mean something, and someone is getting ready for something to happen. And our presentation in Phoenix tonight is a wake-up call for people to pay attention.
+This is Dick Hoagland. What- what this all comes down to is simply that something is going to happen. There are components on Mars tonight called Pathfinder. There are components in Egypt, the secret tunneling. There are components here in Phoenix, and there are relics we have put in the 20th century at a place called Tranquility Base on the Moon. The celestial cartography at 4:55 p.m. GMT on the 20th makes all of those mean something, and someone is getting ready for something to happen. And our presentation in Phoenix tonight is a wake-up call for people to pay attention.
 
 [01:15:35] Art Bell:  
 Well, all right. So something is going to occur, whether it be metaphoric or real, and we should all be watching for it. And all of the research that you have done, Richard, points toward something occurring, something very important, something for all of mankind.
@@ -665,7 +668,7 @@ Excuse me. I've got to say something. There's a tons of gold underneath Phoenix.
 All right. All right. Hold on. This country, Linda Moulton Howe and Doug Ruby are going to be my guests. But right now we're going back to kind of finish up properly at the Civic Plaza Ballroom in Phoenix, Arizona, with Richard C. Hoagland and Company. Richard, are you there?
 
 [01:17:36] Richard C. Hoagland:  
-We are here, all right.
+We are here, Art.
 
 [01:17:37] Art Bell:  
 All right. We've got about 15 minutes, Richard. Go ahead.

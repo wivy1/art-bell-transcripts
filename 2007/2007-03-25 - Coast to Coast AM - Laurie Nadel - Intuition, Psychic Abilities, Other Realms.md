@@ -337,7 +337,13 @@ Yes, sir.
 Yeah, first-time caller too. I got through luckily. I back in '97, I think it was August or July. You had a show. You were talking about the men in black, and that show was so interesting and scary that I'll never forget that show. I had like chills running up and down my spine that night. I was so. Never forget that show. That was so great. I wondered if you were going to have another show about that.
 
 [00:35:22] Art Bell:  
-Well, I might if there's a cause to, a reason to. I think there are such men, MIBs, who run around sort of taking care of things that they don't want us to know about, and so. Yeah. Yeah, if something, if you know, if a reason comes along to do it, of course I will do it.
+Well, I might if there's a cause to, a reason to. I think there are such men, MIBs, who run around sort of taking care of things that they don't want us to know about, and so-
+
+[00:35:37] Caller 10:  
+Yeah.
+
+[00:35:38] Art Bell:  
+Yeah, if something, if you know, if a reason comes along to do it, of course I will do it.
 
 [00:35:43] Caller 10:  
 Yeah, that is that's very interesting to say the least for me. That was
@@ -481,16 +487,16 @@ Yes, I did.
 Oh no, okay. I'd very much like to hear about that.
 
 [00:50:31] Laurie Nadel:  
-And the person who was running the experiment was, and the program was Michael Honorton, excuse me. And it was very interesting because Judy was in another room and she was transmitting, or she was actually sending the impressions of the image, and I was receiving, and I was receiving sounds, and it's the sounds that I kept hearing were these kind of whooshing sounds, like the wind. And what I was drawing were lines that were wavy and kind of staticky, and then some circles. And when the image was presented, it turned out to be a woman's head with hair that was kind of standing straight up on end, as though the wind had kind of blown it. I had also done a couple of remote viewing exercises with Jeffrey Mishlove, who is the president of the Intuition Network and the dean of consciousness studies at one of the universities out in California. I'm blocking the name right now.
+And the person who was running the experiment was, and the program was Michael Honorton, excuse me. And it was very interesting because Judy was in another room and she was transmitting, or she was actually sending the impressions of the image, and I was receiving, and I was receiving sounds, and it's the sounds that I kept hearing were these kind of whooshing sounds, like the wind. And what I was drawing were lines that were wavy and kind of staticky, and then some circles. And when the image was presented, it turned out to be a woman's head with hair that was kind of standing straight up on end, as though the wind had kind of blown it. I had also done a couple of remote viewing exercises with Jeffrey Mishlove, who is the president of the Intuition Network and the dean of consciousness studies at one of the universities out in California. I'm blocking the name right now, blanking on the name.
 
 [00:51:46] Art Bell:  
-Blocking the name. That's all right. What is it like, if I can ask, in a sensory deprivation chamber? How long were you in there?
+That's all right. What is it like, if I can ask, in a sensory deprivation chamber? How long were you in there?
 
 [00:51:53] Laurie Nadel:  
 In about an hour.
 
 [00:51:55] Art Bell:  
-About an hour.
+About an hour. Okay.
 
 [00:51:55] Laurie Nadel:  
 I was in there for about an hour, and my eyes were covered, and I think I had something over my ears as well. Was reclining in a chair, and the room was kind of I would say semi dark to dark. So there were no sensory impressions, and I kept hearing this the internal sound, of as I said wind or something that was making a kind of blowing or whooshing sound. And what I've discovered in the course of doing research for Sixth Sense is that, of course, not everyone's brain does not necessarily process information visually, and not everybody's intuition is visual. Although it can be nurtured and cultivated, in my own case, I tend to pick up auditory impressions first, and some people pick up kinesthetic information. In other words, they feel it in their bodies. That's not so easily replicatable in an experimental situation, and I think that the visual techniques and exercises and trainings that have been developed tend to be more reliable and get more consistent results in experiments. What I found in the other exercises that I've done is, again, I'll get auditory information first, and not necessarily be able to pick up the shape of the target object. But then I haven't been through formal training,
@@ -508,19 +514,37 @@ What have most of these people gone on to do? In other words, after you leave, f
 I think that anything that I know for myself, and I think in speaking with Major Smith, he was saying that you know you start off either not believing or not knowing or not having experienced any kind of opening of your sixth sense or paranormal abilities, and once that door has opened, you can't go back to what it was before. You know, it's kind of like you can't be a little bit pregnant, or you can't go back to not having had sex. I mean, once you've had it, you've had it. You know what it is, and I think that the mind does seek to grow and expand, and it becomes kind of a way of knowing and a way of perceiving that does affect and inform other areas of your life. It's my understanding that quite a few people have gone into teaching, the financial forecasting, working with corporations. Some people work with archaeologists, and some people, just about everybody, has written a book about his experiences within the military remote viewing program. There are some excellent books out there.
 
 [00:55:26] Art Bell:  
-Ah, well, there are, and you're right. Just about everybody has written a book. I suppose it's irresistible. You were originally just a-I guess a reporter-is that correct? You worked for Reuters. Is that so?
+Ah, well, there are, and you're right. Just about everybody has written a book. I suppose it's irresistible. You were originally just a-I guess a reporter-is that correct?
+
+[00:55:37] Laurie Nadel:  
+That's right.
+
+[00:55:37] Art Bell:  
+You worked for Reuters. Is that so?
+
+[00:55:39] Laurie Nadel:  
+Right.
+
+[00:55:40] Art Bell:  
+London-
 
 [00:55:41] Laurie Nadel:  
-London Reuters Television. Yes.
+Reuters Television.
 
-[00:55:43] Art Bell:  
-London Daily Mirror.
+[00:55:41] Art Bell:  
+Daily Mirror.
+
+[00:55:42] Laurie Nadel:  
+Yes.
+
+[00:55:42] Art Bell:  
+Mm-hmm. London Daily Mirror.
 
 [00:55:44] Laurie Nadel:  
 Right. Started off as a secretary in the newsroom at the London Daily Mirror, and worked as a news writer for Reuters Television, and really
 
 [00:55:55] Art Bell:  
-UPI and Newsweek, rather.
+Even UPI and Newswork, Newsweek, rather.
 
 [00:55:58] Laurie Nadel:  
 That's right. I went to South America for a year, and I worked for United Press International and Newsweek, and I worked in Chile during the state of siege after President Allende was overthrown.

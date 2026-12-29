@@ -397,7 +397,13 @@ Oh, I do definitely. That's definitely how I took it. It wasn't so much, you kno
 You know, I assumed well maybe it's her grandmother until I listened to the clip and then listening to it, I said no, that doesn't sound like a family member. Kind of love me.
 
 [00:46:10] Art Bell:  
-It doesn't sound like grandma. Yeah. Let's listen again. So once again, listen for the lustful aspect of this. Cut 3.
+It doesn't sound like grandma.
+
+[00:46:12] Brendan Cook:  
+Yeah.
+
+[00:46:13] Art Bell:  
+Let's listen again. So once again, listen for the lustful aspect of this. Cut 3.
 
 [00:46:21] Unknown Speaker 6 (recording):  
 Anybody want to talk to us?

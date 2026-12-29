@@ -722,7 +722,13 @@ All right, my friend. Take care. That's Warren Faidley. So coming up, we're goin
 Hey, Art. Hi. That's pretty strange about the nurse. How far along was the woman?
 
 [01:37:40] Art Bell:  
-Okay, let me see here. She was many weeks. Let's see. I had an ER. Okay, young mother who had already presented twice previously since confirming pregnancy 10 weeks ago. Okay, so the pregnancy was confirmed 10 weeks ago. At the point she first went to the hospital. Yeah.
+Okay, let me see here. She was many weeks. Let's see. I had an ER. Okay, young mother who had already presented twice previously since confirming pregnancy 10 weeks ago. Okay, so the pregnancy was confirmed 10 weeks ago. At the point she first went to the hospital.
+
+[01:38:05] Caller 5 (Adam):  
+Hmm.
+
+[01:38:06] Art Bell:  
+Yeah. Hmm.
 
 [01:38:07] Caller 5 (Adam):  
 Don't know what to say there. Hey, I heard the comment earlier about the lightning protection, and I just wanted to say that we had a company come in and put a system in for us, and it was sort of the booklet really described how it works, and it was pretty interesting. They put up these things called spline ball ionizers. It looks like a dandelion.
@@ -1492,7 +1498,19 @@ Yep, I'm going to hang on to it. It's mine to keep.
 That is a very unusual faith that you have there. Very, very interesting. You do believe in souls. You do believe in good and evil. You don't necessarily believe in God.
 
 [02:19:12] Caller 16 (Bill):  
-No. Well, I don't. I'm not saying that I don't believe in the possibility of a creator.
+No.
+
+[02:19:13] Art Bell:  
+You believe in-
+
+[02:19:13] Caller 16 (Bill):  
+Well, I don't. I'm not saying that I don't believe in the
+
+[02:19:16] Art Bell:  
+Yes, you are.
+
+[02:19:16] Caller 16 (Bill):  
+possibility of a creator.
 
 [02:19:17] Art Bell:  
 Well, yes, you are. Yes, you are. That's what you're saying. Said you're an atheist.

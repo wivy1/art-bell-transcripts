@@ -494,19 +494,19 @@ I am at a private campground at the moment, up on Mount Tamalpais in the West.
 Uh huh. And that is sort of your temporary home, I take it.
 
 [00:37:50] John Draper:  
-It's one of many places that I usually wind
+It's one of many places that I usually wind up sleeping.
 
 [00:37:53] Art Bell:  
-Up sleeping. huh.
+Uh-huh. Um, you-
 
-[00:37:54] John Draper:  
-You. I've got a story to tell about why I have become this way. An interesting story. It involves hacking, actually.
+[00:37:55] John Draper:  
+I've got a story to tell about why, why I have become this way. An interesting story. It involves hacking, actually.
 
 [00:38:01] Art Bell:  
-It does. Yeah.
+It does?
 
-[00:38:03] John Draper:  
-I'll show you. Well, let me explain.
+[00:38:02] John Draper:  
+Yeah. I'll show you. Well, let me explain.
 
 [00:38:05] Art Bell:  
 Oh, John.
@@ -5449,7 +5449,7 @@ Eventually, it's going to turn into analog, and at that point, when it turns int
 So she had somebody. Actually,
 
 [03:08:17] John Draper:  
-He was just clicking on her line. Yeah.
+Somebody was just wire- clipping on her line. Yeah.
 
 [03:08:20] Art Bell:  
 Boy. Now that is one case...

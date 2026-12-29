@@ -329,7 +329,7 @@ Stefano Breccia went on this craft, and which was flown by a German friend of hi
 That's a very strong statement to say there is no question that that was real when you're talking about aliens having given us craft and apparently trained us in how to.
 
 [00:49:28] Timothy Good:  
-That's correct. Absolutely, absolutely in the United States since the 1950s. I was told we have been given craft, and even some of our astronauts have flown these craft. Gordon Cooper, who I knew, who was a supporter of mine, I had the great privilege of. I never actually met him, but we corresponded and spoke. But he told a friend of mine, who I trust implicitly, that he himself had flown some of these craft on quite a number of occasions, and he that he was actually prepared back in 1978 to fly one of these craft and land it in front of the United Nations building in New York, if it ever came to want people wanting proof,
+That's correct, Art. Absolutely. In the United States since the 1950s. I was told we have been given craft, and even some of our astronauts have flown these craft. Gordon Cooper, who I knew, who was a supporter of mine, I had the great privilege of. I never actually met him, but we corresponded and spoke. But he told a friend of mine, who I trust implicitly, that he himself had flown some of these craft on quite a number of occasions, and he that he was actually prepared back in 1978 to fly one of these craft and land it in front of the United Nations building in New York, if it ever came to want people wanting proof,
 
 [00:50:17] Art Bell:  
 Yeah, that would be proof, all right. But I've interviewed Gordon, never a peep. Many years, many, many years ago, I interviewed Gordon, and never a peep about that.
@@ -577,7 +577,13 @@ I forgot the title of it, but I've cited it in my book, and I've met the guy, an
 Oh, okay. So you believe that we have bases on Mars? What about the moon?
 
 [01:13:36] Timothy Good:  
-Same, yeah, we have bases on the moon as well. Sure.
+Same. Yeah, okay.
+
+[01:13:37] Art Bell:  
+We have bases on the moon as well.
+
+[01:13:39] Timothy Good:  
+Sure.
 
 [01:13:41] Art Bell:  
 Wouldn't if we did have such a thing, and if we had a secret space fleet, and I've considered this because I've been told this by many, including, by the way, Richard C. Hoagland. I think he has that belief, and I would ask a lot of, I guess, impertinent questions like, "Well, we've got a lot of amateur astronomers. Surely they would have noticed craft on the way to the moon and Mars and such coming and going. That that would be something somebody would catch."
@@ -607,7 +613,13 @@ Yeah. And built and taken on.
 Okay, fine. The Eastman Kodak. I'm presuming they made some sort of report, you know, attesting to the validity of the photographs.
 
 [01:15:04] Timothy Good:  
-Well, if they did, I'm not aware of it. But certainly, I know that a lot of investigations were made at the time. You know, as to a report from Eastman Kodak that's been published, I'm not aware of it. I would have heard about it. I'm sure.
+Well, if they did, I'm not aware of it. But certainly, I know that a lot of investigations were made at the time. You know, as to a report from Eastman Kodak that's been published, I'm not aware of it. I would have heard about it.
+
+[01:15:23] Art Bell:  
+Okay.
+
+[01:15:23] Timothy Good:  
+I'm sure.
 
 [01:15:24] Art Bell:  
 All right, I'm sure you would have. Yes.
@@ -670,13 +682,25 @@ Did you just said we are guarding their bases here, yes?
 Some of the aliens are guarding our bases. That's for sure. Yes.
 
 [01:22:23] Art Bell:  
-Oh, guarding? Are they guarding our bases?
+Oh, guarding our- They're guarding our bases?
 
 [01:22:26] Timothy Good:  
 Yeah.
 
 [01:22:28] Art Bell:  
-Wait a minute. Let's get this straight. If you don't mind, hold on a sec. Let's get this straight. Who's guarding whose bases?
+Wait a minute.
+
+[01:22:28] Timothy Good:  
+Some of our bases-
+
+[01:22:29] Art Bell:  
+Let's get this straight.
+
+[01:22:29] Timothy Good:  
+And their own. And their own.
+
+[01:22:30] Art Bell:  
+If you don't mind, hold on a sec. Let's get this straight. Who's guarding whose bases?
 
 [01:22:36] Timothy Good:  
 I've been told that some of our own military are guarding alien bases to a certain extent, and I don't know if that was going on years ago. I do not know if that is still happening. I have no idea what's going on right now.

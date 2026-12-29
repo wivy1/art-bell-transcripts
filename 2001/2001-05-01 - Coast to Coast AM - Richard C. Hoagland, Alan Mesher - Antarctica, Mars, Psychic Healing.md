@@ -212,7 +212,13 @@ Yes.
 He was writing mission profiles and flight directory scenarios for our earliest missions to Mars.
 
 [00:16:23] Art Bell:  
-So he's a man who- yeah, he had a dream.
+So he's a man who-
+
+[00:16:24] Richard C. Hoagland:  
+At JPL.
+
+[00:16:25] Art Bell:  
+Yeah, he had a dream.
 
 [00:16:26] Richard C. Hoagland:  
 He actually designed the trajectories for Mariner 4, which was the first American flyby of Mars. A few days ago, we understand from one of his colleagues, he actually asked JPL for the plans for that spacecraft so he could have a duplicate built for his office. He also was part of a three-man team with a guy named Burke and Norm Haynes, who I know at JPL, that designed in one afternoon on a blackboard the successful rescue mission for Mariner 9, which was the first successful orbiting of Mars by a spacecraft, namely the U.S. Mariner 9, back in 1971. So this guy is a JPL brother, if you will.
@@ -2144,7 +2150,13 @@ How hard is it to get an appointment with you?
 Well, it depends. Sometimes it's very hard. Sometimes it's not terribly hard. It's on a first-come, first-served basis, and what I will say is that we will get to everyone as soon as we can.
 
 [02:05:09] Art Bell:  
-As soon as we can. Do you find more requests coming from people who want to be healed, or more requests coming from people who want to know how to develop this power?
+Hmm.
+
+[02:05:10] Alan Mesher:  
+As soon as we can.
+
+[02:05:12] Art Bell:  
+Do you find more requests coming from people who want to be healed, or more requests coming from people who want to know how to develop this power?
 
 [02:05:22] Alan Mesher:  
 I would say, both, almost equally.

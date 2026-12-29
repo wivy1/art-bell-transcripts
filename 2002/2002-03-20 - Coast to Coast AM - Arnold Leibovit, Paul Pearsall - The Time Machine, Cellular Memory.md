@@ -752,7 +752,7 @@ Well, you aren't kidding. Just think of it. You know, if the heart is capable of
 Do you believe that there would be a proportionately less amount of cellular memory transference with other organs, a liver, lungs, would there be a varying amount? The way you describe the heart, very interesting. There might be more transference with the heart. Do you think or not?
 
 [00:55:44] Paul Pearsall:  
-Yes, we think so, and that's an excellent research question.
+Yes, we think so, and that's an excellent research question, because I started looking into it.
 
 [00:55:46] Art Bell:  
 You do think so?

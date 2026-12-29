@@ -680,7 +680,13 @@ It's almost like a Nazi screaming at these people. To me, you know, to me, maybe
 Well, what do you get out of that tape when you hear it? Do you get a sense of evil?
 
 [00:42:15] Caller 12 (Josie):  
-Yeah. Oh, yeah, yeah. And I'm, I'm right away. Something just hit me. Just something just entered my head immediately after the lady said, you know, the guy. I heard that guy. I heard him, and I'm thinking immediately. Just something. Just I don't know what it was. I'm thinking of the Nazis screaming at these people.
+Yeah. Oh, yeah, yeah.
+
+[00:42:17] Art Bell:  
+You do.
+
+[00:42:17] Caller 12 (Josie):  
+And I'm, I'm right away. Something just hit me. Just something just entered my head immediately after the lady said, you know, the guy. I heard that guy. I heard him, and I'm thinking immediately. Just something. Just I don't know what it was. I'm thinking of the Nazis screaming at these people.
 
 [00:42:34] Art Bell:  
 Well, I get the exact same sense of the evil content of that. Maybe again, it's kind of like the HAARP things. It's is it psychological or is it well is there really something evil there from the high desert in the middle of the night where we do business? This is Coast to Coast AM.

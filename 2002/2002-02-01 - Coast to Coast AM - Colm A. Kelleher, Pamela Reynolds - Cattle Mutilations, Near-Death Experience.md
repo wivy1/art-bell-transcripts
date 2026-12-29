@@ -188,7 +188,13 @@ Really,
 And it is an experimental drug. Now it is also found at extremely low levels in biological tissues, but not at the kind of levels we're talking about. We found between two and five hundred times the normal levels of oxindole in this animal, so we're speculating, you know, or we're thinking that maybe oxindole was used to knock this animal down.
 
 [00:14:25] Art Bell:  
-Good guess, but yeah. All right, question. I'm sorry, question. Who would have access? I'm sure you're asking these questions. What kind of people would have access to an experimental drug like oxindole?
+Good guess, but-
+
+[00:14:27] Colm Kelleher:  
+Yeah, we-
+
+[00:14:27] Art Bell:  
+Who- All right, question. I'm sorry, question. Who would have access? I'm sure you're asking these questions. What kind of people would have access to an experimental drug like oxindole?
 
 [00:14:39] Colm Kelleher:  
 Well, interestingly, most of the experimentation on oxindole and the physiology, the pharmacology of oxindole has happened in Europe. It is used here sporadically. You have to be a recognized institution, in other words, a research institution, university department, government laboratory, or any of any combination of the above, even a veterinary facility could order oxindole as a drug, but it's not used by veterinarians. Usually, ketamine or some other drug will knock down an animal. That's the standard stuff that's used. Oxindole is not used usually by veterinarians to knock down animals. So therefore, we think that investigating the sources and the distribution of this compound, especially in Montana, might be fruitful.

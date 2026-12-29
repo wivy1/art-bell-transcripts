@@ -1193,10 +1193,10 @@ Now that's a lot of time relative to that 15-billion-year mark. There's a lot of
 Exactly. Our sun is only 5 billion years old. So we're newcomers.
 
 [01:39:57] Art Bell:  
-So there would have been lots of time for. Yeah.
+So there would have been lots of time for-
 
 [01:40:00] Lawrence M. Krauss:  
-You also have to ask the question, and we're a good test. We're the only test case we have. Do intelligent civilizations survive for billions of years?
+Yes. You also have to ask the question, and we're a good test. We're the only test case we have. Do intelligent civilizations survive for billions of years?
 
 [01:40:09] Art Bell:  
 Oh.
@@ -1664,10 +1664,10 @@ But of course you have to have fuel that would continue to do it. That's the pro
 Well, Alpha Centauri, though. Oh, I see the fuel problem again. Yes.
 
 [02:26:49] Lawrence M. Krauss:  
-The fuel problem. I mean, you still got to have something that's accelerating you at 1g continuously for a year.
+The fuel problem. I mean, you still got to have something that's accelerating you at 1g continuously for a year. Try it.
 
 [02:26:55] Caller 7 (Jeff):  
-Try it. Yeah, but that makes an assumption that you're going to be accelerating something mass of something like a space shuttle. But what if you could reduce the mass and inertia that was required?
+Yeah, but that makes an assumption that you're going to be accelerating something mass of something like a space shuttle. But what if you could reduce the mass and inertia that was required?
 
 [02:27:05] Lawrence M. Krauss:  
 Oh, absolutely. There's no doubt that the only sensible way to imagine sending things outside of our solar system to explore beyond it, it seems to me, especially if you want to do it in a reasonable time, is to have micro objects. You know, to imagine intelligent chips that are minuscule in size. Because when it comes to interstellar travel, mass is the villain.

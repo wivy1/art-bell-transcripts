@@ -644,10 +644,10 @@ Just had to play that, didn't I? Right? Well, listen to me very closely before y
 Oh yeah.
 
 [01:04:30] Art Bell:  
-Oh yeah. Yeah,
+Oh, you have?
 
-[01:04:31] Brian Walker:  
-I started taking. Actually, it's funny. I made my first parachute jump in 1972, when I was 16.
+[01:04:30] Brian Walker:  
+Yeah, I started taking- Actually, it's funny. I made my first parachute jump in 1972, when I was 16.
 
 [01:04:38] Art Bell:  
 Oh.

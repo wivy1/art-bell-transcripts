@@ -1529,10 +1529,16 @@ Yeah.
 And of course, the French developed the Concorde, and the Russians copied the Concorde. It was called the Concordski or something like that. And they did not successfully a whole lot of them. Even blueprints in front of them that they had, spirited out of France, they couldn't get it right.
 
 [01:59:52] Stanton Friedman:  
-I'm not surprised at that. And you know, one thing they did do well, they sort of copied a B-29 after the war, National Security Council meetings in the late '40s and early '50s were very concerned because here they were flying all these bombers that were you know Chinese copies. They had a B-29, very advanced technology. And you know it's easy to say, well, let me see, here's an engine. Yeah, I can make one like that. Well, it takes materials that can stand high temperature, for example. How do you make those to tight tolerances? The old joke used to be Army equipment cost you a buck a pound, and Air Force equipment cost you 50 bucks a pound because the cheaper stuff that you know is in our life that is quite remarkable by yesterday's standards. I got a computer on my desk that people would have killed for. You what? 10 years ago.
+I'm not surprised at that. And you know, one thing they did do well, they sort of copied a B-29 after the war, National Security Council meetings in the late '40s and early '50s were very concerned because here they were flying all these bombers that were you know Chinese copies. They had a B-29, very advanced technology. And you know it's easy to say, well, let me see, here's an engine. Yeah, I can make one like that. Well, it takes materials that can stand high temperature, for example. How do you make those to tight tolerances? The old joke used to be Army equipment cost you a buck a pound, and Air Force equipment cost you 50 bucks a pound because the cheaper stuff that you know is in our life that is quite remarkable by yesterday's standards. I got a computer on my desk that people would have killed for. You know, what, 10 years ago?
 
 [02:00:46] Art Bell:  
-Yes. Now, now we're on the edge of the Pentium II 333-megahertz processor. Yeah. Speeds are doubling every 18 months. Storage.
+Yes. Now, now we're on the edge of the Pentium II 333-megahertz processor.
+
+[02:00:52] Stanton Friedman:  
+Yeah.
+
+[02:00:53] Art Bell:  
+Speeds are doubling every 18 months. Storage.
 
 [02:00:55] Stanton Friedman:  
 And I'm lucky to make Pentium chips, isn't though?

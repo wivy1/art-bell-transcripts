@@ -170,16 +170,22 @@ I would definitely say we are, and this fits in directly with what we're talking
 So then, their worldwide presence meant that there was a worldwide erasure.
 
 [00:25:52] Frank Joseph:  
-There was a worldwide catastrophe. There was almost a total erasure, but it has seared its way into the folk consciousness of dozens of people around the world who are by no means connected with each other, who tell the same story of a great flood from which their ancestors arrived to recreate civilization on foreign shores after most of the original people were destroyed in a horrible cataclysm of fire and water, and I think this is the great lesson of Atlantis. Not that it is just interesting historically,
+There was a worldwide catastrophe. There was almost a total erasure, but it has seared its way into the folk consciousness of dozens of people around the world who are by no means connected with each other, who tell the same story of a great flood from which their ancestors arrived to recreate civilization on foreign shores after most of the original people were destroyed in a horrible cataclysm of fire and water, and I think this is the great lesson of Atlantis.
+
+[00:26:24] Art Bell:  
+All right.
+
+[00:26:24] Frank Joseph:  
+Not that it is just interesting historically,
 
 [00:26:26] Art Bell:  
 Right?
 
 [00:26:27] Frank Joseph:  
-but that it is parallel for our time. Oh, right. No,
+but that it is parallel for our time.
 
-[00:26:28] Art Bell:  
-No, no. Oh, no. You're exactly right. Now you mentioned Edgar Cayce. Do you know the name Gordon-Michael Scallion?
+[00:26:27] Art Bell:  
+Oh, right. No, no, no. Yeah. Oh, no. You're exactly right. Now you mentioned Edgar Cayce. Do you know the name Gordon-Michael Scallion?
 
 [00:26:35] Frank Joseph:  
 I certainly do.
@@ -245,7 +251,13 @@ Okay, well, let me deal with that hypothesis. Atlantis itself was destroyed, but
 Prior and after
 
 [00:35:15] Art Bell:  
-Survived, so then what happened to all those people? In other words, why are we not, or are we, their descendants?
+Survived.
+
+[00:35:16] Frank Joseph:  
+Mm-hmm.
+
+[00:35:17] Art Bell:  
+So then what happened to all those people? In other words, why are we not, or are we, their descendants?
 
 [00:35:27] Frank Joseph:  
 Well, I think that in some degree we are. I think that some of their genes have survived all this time. The best example of that, I'd say, were the Basque people of the Pyrenees in Spain and France, who are a European people but speak a language which is not Indo-European, and who have traditions about their ancestors coming from what they call the Green Isle, the Green Island or Green Isle, which was this beautiful, magnificent city on a green island far out in the Atlantic that was lost in a terrible storm at sea, and they preserved these stories and their own genetic heritage pretty well intact in the isolations of the Pyrenees Mountains.
@@ -615,7 +627,19 @@ Yes.
 And that no longer exists. That was wiped out. But interestingly enough, over that specific spot, there have been a rash of UFO sightings by people in Wisconsin, and they have said they. This is kind of curious. They have seen these craft. I mean, I have seen myself.
 
 [01:04:49] Art Bell:  
-All right, Frank. We're Frank. Hold it. Hold it. We'll get back to it. UFOs in Wisconsin, as well as Atlantis, and we'll get back to all of this after the break. News top of the hour from the area near Dreamland. This is Dreamland.
+All right, Frank. We're- Frank, hold it. Hold it.
+
+[01:04:51] Frank Joseph:  
+Yep.
+
+[01:04:51] Art Bell:  
+We'll get back to it. UFOs in Wisconsin,
+
+[01:04:53] Frank Joseph:  
+Okay.
+
+[01:04:54] Art Bell:  
+as well as Atlantis, and we'll get back to all of this after the break. News top of the hour from the area near Dreamland. This is Dreamland.
 
 [01:05:16] Art Bell:  
 Other than the Boston Globe, so get ready for that. I know people think I'm off my nut a lot of times when I make comments about comets, but in addition to Hale-Bopp, there is Swift-Tuttle to be concerned about, and I'll tell you all about that in a moment. Absolutely fresh flowers. I will tell you about right now. It is a flower of honor for astrophysics. Is predicting that comet Swift-Tuttle could strike the Earth in the year 2126. Interesting year. Such a collision, Brian Marsden says, could possibly produce a cataclysmic impact more powerful than the one many scientists think wiped out the dinosaurs 65 million years ago. He estimates now you don't really have to worry here. He estimates the odds of such a strike at about 1 in 10,000, making it unlikely but certainly possible. He goes on to say, one of these passes, it will hit. Now, 1 in 10,000. You say not. This is just for the one comet Swift-Tuttle. You might want to check into the odds of being hit by a truck, being struck by lightning, and a lot of other ways that one can demise. We're talking about here the demise of the entire human race, not one person. But if you want to talk about numbers, compare those numbers for that particular comet to the numbers of going in any one of many other ways, and I think you'll begin to follow me. And I thought that an interesting bit of documentation to back up what I was telling you a little bit earlier.
@@ -826,7 +850,13 @@ All right, thank you, ma'am. A very good question. Actually, considering the are
 Yes, there definitely is, and I think that it was pretty well shown what it is. It is part of the Atlantean story because at the in the area of the Bermuda Triangle there are two what is known as deep sea holes.
 
 [01:19:13] Art Bell:  
-Wait a minute, Frank. This is a great hook. Okay, stay right there. We've got to break. The Bermuda Triangle. A connection. Stay where you are. In my booklet. Incredible.
+Wait a minute, Frank. This is a great hook.
+
+[01:19:16] Frank Joseph:  
+Okay.
+
+[01:19:16] Art Bell:  
+Stay right there. We've got to break. The Bermuda Triangle. A connection. Stay where you are. In my booklet. Incredible.
 
 [01:19:24] Art Bell:  
 All right. Now back to the subject of the Bermuda Triangle. You say there is a connection to what's below the water, and
@@ -934,10 +964,16 @@ But I'd like to ask about space travel.
 No, I don't believe they had space travel. I don't think there's any indication of that. I agree with this gentleman a hundred percent. Yes, they had a technology that was at least the equal of ours, and then more advanced in some ways. But it was of a different type of technology. Right. We have evolved electronic and atomic technology. I do not believe they had that to much of a degree. Perhaps electronics to some small degree, but their science appears to have been based on a very close observation of natural forces, and that they use these natural forces, coupled with their genius, to achieve great scientific things. One of them, for example, the creation of the Great Pyramid. Now I cannot get into that. That's a huge subject. But I believe not. I'm not the only researcher who's done this, by the way. I can't claim that. But many researchers, I'm talking about like Fix and Bauval, have shown that the Great Pyramid was built by Atlanteans who had a superb technology that definitely shows in advance of our own, because the Great Pyramid cannot be duplicated by our technology. So yes, they did have a superior technology in some regards. It was also based, as Cayce said, on the recognition of the ultimate power which we don't have. The ultimate power is spiritual power, not atomic power, electronic power, and they harnessed the Atlanteans harnessed that spiritual power somehow and put it towards material ends, and it was okay as far as it went. But when it was turned to greed, they destroyed themselves.
 
 [01:32:06] Art Bell:  
-Well, fortunately, we don't have greed here on Earth now. So no,
+Well, fortunately, we don't have greed here on Earth now. So-
 
 [01:32:09] Frank Joseph:  
-Well that's part of the human condition. There's nothing even wrong with being greedy or materialistic. It's just as a matter of balance, how much of it? I mean, there's always going to be elements like there's nothing wrong with materialism or owning things or wanting to be wealthy. That's all fine, but it's just as when those values predominate and become tyrannical over a civilization, that that society is doomed.
+No, well that's part of the human condition. There's nothing even wrong with being greedy or materialistic. It's just as a matter of balance, how much of it?
+
+[01:32:15] Art Bell:  
+Yes. I understand.
+
+[01:32:16] Frank Joseph:  
+I mean, there's always going to be elements like there's nothing wrong with materialism or owning things or wanting to be wealthy. That's all fine, but it's just as when those values predominate and become tyrannical over a civilization, that that society is doomed.
 
 [01:32:31] Art Bell:  
 Well, so we don't have any of that, so we don't have any. I

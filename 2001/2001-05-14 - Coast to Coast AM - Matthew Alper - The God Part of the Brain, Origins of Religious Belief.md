@@ -54,10 +54,22 @@ In which the headline on my press release that I gave her was "Are we wired for 
 Well, it absolutely does, and then also you just heard me read this Boston Globe article. Same rough idea, right?
 
 [00:08:49] Matthew Alper:  
-Oh yeah, it's all over now. It's on MSNBC. It's on Discovery. They did a whole Discovery of God in the Brain. It was on a couple of weeks ago, Discovery Channel. It's—they're calling it neurotheology, and it's now the pioneer hot science. And as far as I'm concerned, it's still incomplete, and it's still five years behind. And stuff that people are going to be hearing tonight, because I've been investigating this for longer than they have, is going to be more advanced than what's out there, and will be for maybe another 5 or 10 years. Which is why I'd also like to kind of give a push for my book's new fifth edition, which has 30 new pages, two new chapters, and is full of so many, so much more neurophysiological evidence supporting my ideas that's come out in the last two years because of the invention of these functional MRIs that can now peek into every aspect of brain activity.
+Oh yeah, it's all over now. It's on MSNBC. It's on Discovery. They did a whole Discovery of God in the Brain. It was on a couple of weeks ago, Discovery Channel. It's—they're calling it neurotheology, and it's now the pioneer hot science. And as far as I'm concerned, it's still incomplete, and it's still five years behind. And stuff that people are going to be hearing tonight, because I've been investigating this for longer than they have, is going to be more advanced than what's out there, and will be for maybe another 5 or 10 years. Which is why I'd also like to kind of give a push for my book's new fifth edition, which has 30 new pages, two new chapters, and is full of so many, so much more neurophysiological evidence supporting my ideas that's come out in the last two years because of the invention of these functional MRIs that can now peek into
+
+[00:09:45] Art Bell:  
+Sure.
+
+[00:09:45] Matthew Alper:  
+every aspect of brain activity.
 
 [00:09:46] Art Bell:  
-So this is the fifth edition, huh? Not bad, not bad, Matthew.
+So this is the fifth edition, huh?
+
+[00:09:49] Matthew Alper:  
+The fifth edition.
+
+[00:09:49] Art Bell:  
+Not bad, not bad, Matthew.
 
 [00:09:51] Matthew Alper:  
 Well, I'd like to keep on top of this science. I'd like to keep ahead of people like Newsweek. So if you want to read what's going to be the cover of Newsweek five years from now, I suggest you go out and buy my fifth edition.
@@ -350,7 +362,13 @@ I.e., to grasp what you're saying.
 Exactly.
 
 [00:42:53] Art Bell:  
-I see. I don't rule it out. I really don't rule it out. And I think that you're a man far ahead of his time. You may be totally wrong, and I hope that you are, but I think your arguments are very, very, very strong and logical. And I think a lot of times the arguments that would be made stridently against you, and they certainly are, are not as logical. Frequently, they're illogical and full of emotion, and you tend not to be that way.
+I see. I don't rule it out.
+
+[00:42:59] Matthew Alper:  
+Mm-hmm.
+
+[00:43:00] Art Bell:  
+I really don't rule it out. And I think that you're a man far ahead of his time. You may be totally wrong, and I hope that you are, but I think your arguments are very, very, very strong and logical. And I think a lot of times the arguments that would be made stridently against you, and they certainly are, are not as logical. Frequently, they're illogical and full of emotion, and you tend not to be that way.
 
 [00:43:29] Matthew Alper:  
 And you also have to realize that I predicted these things before any of this neurophysiological evidence, and I said that it would come. I called my book "The God Part of the Brain" before there was really any neurophysiological research done suggesting that these different brain parts exist. I just projected that they must be there. And again, what I was basing the argument on is initially was the sociobiological evidence. Like I said, the fact that it's a unit; these are universally enacted experiences and behaviors, as well as the ethnobotanical argument, and that was based more on the fact that we have these chemicals and these plants that stimulate, that evoke these experiences. And as we know, these plants; these you know, they're made up of chemicals. So the mere fact that a chemical could alter our physiology to evoke what we call a transcendental experience, for me, suggested that transcendental experiences are not transcendental at all, but they're rather chemical. They're based in the chemistry of the brain. And then in the last couple of years, with the advent of the functional MRI, where they can now stick people in this box and then like play them music and see which part of the brain becomes active,
@@ -487,16 +505,34 @@ That's right. They could be brought back to their original identity, but because
 Tell me something. If we had such pill, Matthew, do you think the church would view that pill as even more evil than RU-486?
 
 [00:57:00] Matthew Alper:  
-Which is RU-486? Is that the abortion pill?
+Which is RU-486? Is that the-
 
-[00:57:03] Art Bell:  
-That's the abortion pill,
+[00:57:02] Art Bell:  
+That's the abortion pill.
+
+[00:57:03] Matthew Alper:  
+That's the abortion pill.
+
+[00:57:04] Art Bell:  
+Yeah.
 
 [00:57:04] Matthew Alper:  
-Probably. Yes, that would be the ultimate antichrist pill.
+Probably. Yes.
+
+[00:57:05] Art Bell:  
+Yeah.
+
+[00:57:05] Matthew Alper:  
+That would be the ultimate antichrist pill.
 
 [00:57:09] Art Bell:  
-The antichrist pill? Well, that's an interesting phrase. Linda in Santa Fe, New Mexico, has an interesting question. Mr. Alper often refers to nature, as in nature developed this evolutionary mechanism in the brain. What does he think nature, in quotes, is?
+The antichrist pill?
+
+[00:57:10] Matthew Alper:  
+Well-
+
+[00:57:10] Art Bell:  
+Oh, that's an interesting phrase. Linda in Santa Fe, New Mexico, has an interesting question. Mr. Alper often refers to nature, as in nature developed this evolutionary mechanism in the brain. What does he think nature, in quotes, is?
 
 [00:57:30] Matthew Alper:  
 Okay, a good question, a very good question.

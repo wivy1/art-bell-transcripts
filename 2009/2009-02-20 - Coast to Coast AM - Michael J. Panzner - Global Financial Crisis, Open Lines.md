@@ -79,7 +79,13 @@ I don't either, Nick.
 I don't have all the answers, but I do know that I think that I'll tell you what. If I were a congressman, for example, I would, in fact, go down and live on food stamps and stuff for about six months. Not just a month. That's not good enough because they don't have to face decisions that come up. Maybe not every week or every day or whatever, but I would find out exactly what they're going through, you know. And if not welfare, even some of the lower middle class.
 
 [00:20:13] Art Bell:  
-All right, break coming up, Nick. Thanks a million. Yeah, you take care. Well, that's one way I suppose for them to understand the consequences of their actions. But it doesn't answer the larger question about where we're headed. Well, yes, it did. Really, he said he thinks it's as big. There are people who think the globalists have done all this to us. You know that it's a conspiracy, and they want to bring America down. And I don't think that. I think we've done it to ourselves. And if you really look into how all this has come about-a subject we'll be deeply into next hour-I think you'll probably agree. You know, the fault is laid across many layers, from the individual to the banks, the institutions and the government, the regulators, everybody, pretty much played this game together, and it's pretty much game over, in my opinion. A lot of people have debated and wondered why America was not mentioned in the Bible or is not mentioned in the Bible, and well, you know, we're a baby. We haven't been around that long compared to civilizations around the world. We're a baby, and so maybe the answer is because we're not going to be around as a world power that long. Your opinions continue right after this.
+All right, break coming up, Nick. Thanks a million.
+
+[00:20:14] Caller 1 (Nick):  
+Yes, sir.
+
+[00:20:15] Art Bell:  
+Yeah, you take care. Well, that's one way I suppose for them to understand the consequences of their actions. But it doesn't answer the larger question about where we're headed. Well, yes, it did. Really, he said he thinks it's as big. There are people who think the globalists have done all this to us. You know that it's a conspiracy, and they want to bring America down. And I don't think that. I think we've done it to ourselves. And if you really look into how all this has come about-a subject we'll be deeply into next hour-I think you'll probably agree. You know, the fault is laid across many layers, from the individual to the banks, the institutions and the government, the regulators, everybody, pretty much played this game together, and it's pretty much game over, in my opinion. A lot of people have debated and wondered why America was not mentioned in the Bible or is not mentioned in the Bible, and well, you know, we're a baby. We haven't been around that long compared to civilizations around the world. We're a baby, and so maybe the answer is because we're not going to be around as a world power that long. Your opinions continue right after this.
 
 [00:21:39] Art Bell:  
 By the way, I forgot to mention, Wired Magazine did an interview with me over the last week or so, and then they sent a photographer out from L.A. and took a whole bunch of pictures. In fact, we went to see that picture there behind our house. We went out back and took pictures, and it was dark, cold, and there was snow falling. And not fortunately at the moments we took the pictures, but out in the background, if they use one of those, you'll be able to see the snow falling very, very close to us. It was kind of an interesting photo shoot in a lot of ways. That should be out in Wired magazine the next month or so. It could be two months, but they were talking as though it might be in next month's edition. So you might watch for that. And by the way, if you'd like to email me, it's easy. Art Bell at `mindspring.com`. That's a r t b e l l at mindspring, m i n d s p r i n g, dot com. Art Bell at `mindspring.com`, all lowercase. Okay, let's go east of the Rockies. Good morning. You're on the air.
@@ -205,7 +211,7 @@ Yeah, this is true.
 Okay.
 
 [00:28:01] Caller 3:  
-All right. Well, thanks for calling or answering the phone.
+All right, Art. Well, thanks for call- or answering the phone.
 
 [00:28:04] Art Bell:  
 You called me. All right. Thank you very much. You know, it's right. I mean, why in the hell do you reward the CEOs and so forth? So you know, for failure, it's idiotic. However, in the real world, that's all it is-is a good oh we're angry kind of thing, and it's a good place, I suppose, to point blame. But it's not going to change anything. Wildcard line, you are on the air. Good morning.
@@ -256,10 +262,22 @@ Then it would be the insurance companies going bust, and they'd be carrying the 
 Well, that's correct. Yeah, but they'd have to be betting against it. It wouldn't happen again. I was just kind of thinking in the future, and I know Reagan thought of one thing privately. He was thinking of backing the dollar back up by something instead of a promissory note. He wanted to go back to you know the gold or silver certificate again.
 
 [00:30:45] Art Bell:  
-Well, you know people are fleeing to gold right now. It's up here, $1,000 a troy ounce, something like that.
+Well, you know people are fleeing to gold right now. It's up here at what,
+
+[00:30:48] Caller 4 (Chris):  
+Oh, I am.
+
+[00:30:49] Art Bell:  
+$1,000 a troy ounce, something like that?
 
 [00:30:51] Caller 4 (Chris):  
-Yeah, very, very close. I've been investing in gold for 10 years now, but what do you think about the gold being backed by something tangible for the dollar?
+Yeah.
+
+[00:30:51] Art Bell:  
+Very, very close.
+
+[00:30:52] Caller 4 (Chris):  
+I've been investing in gold for 10 years now, but what do you think about the gold being backed by something tangible for the dollar?
 
 [00:30:58] Art Bell:  
 Well, like what? If you have something in mind other than gold,
@@ -648,10 +666,22 @@ Right.
 And so it looks like that's what we're doing. But I but you know, there's this too big to fail thing. Now, if we had done nothing, let's come back to the banks for a moment, and we had let Bank of America certainly, anyway, Citigroup and then Bank of America, perhaps, fail. What would have happened?
 
 [01:24:50] Michael J. Panzner:  
-Well, you know, obviously it's always hypothetical. I'm not going to sit here and tell you what exactly would have happened because I don't know. But I will tell you that the whole concept of too big to fail created a lot of efforts and a lot of policy moves that effectively were self defeating. I mean, we do have a successful model of how to solve the banking problem. We saw it in a couple of Scandinavian countries, in Sweden and Norway. And what they did is they came in the government. They had banks. Most of the big banks were effectively insolvent. So what they did is they wiped out the shareholders, fired the management, closed down the basket cases, guaranteed all the deposits, so there would be no run on the banks, and the citizens, you know, the ordinary investor savers would feel safe, and restructured the industry. Yeah, that would have solved everything.
+Well, you know, obviously it's always hypothetical. I'm not going to sit here and tell you what exactly would have happened because I don't know. But I will tell you that the whole concept of too big to fail created a lot of efforts and a lot of policy moves that effectively were self defeating. I mean, we do have a successful model of how to solve the banking problem. We saw it in a couple of Scandinavian countries, in Sweden and Norway.
+
+[01:25:17] Art Bell:  
+Right.
+
+[01:25:17] Michael J. Panzner:  
+And what they did is they came in the government. They had banks. Most of the big banks were effectively insolvent. So what they did is they wiped out the shareholders, fired the management, closed down the basket cases, guaranteed all the deposits, so there would be no run on the banks, and the citizens, you know, the ordinary investor savers would feel safe, and restructured the industry.
+
+[01:25:39] Art Bell:  
+Yeah.
+
+[01:25:39] Michael J. Panzner:  
+That would have solved everything, but you know-
 
 [01:25:41] Art Bell:  
-But they nationalized, right? They nationalized.
+They nationalized, right? They nationalized.
 
 [01:25:43] Michael J. Panzner:  
 Yeah, and but the people who were sort of in it to win it, you know, the shareholders and the management, well, you made the bet, you lost, you're out.

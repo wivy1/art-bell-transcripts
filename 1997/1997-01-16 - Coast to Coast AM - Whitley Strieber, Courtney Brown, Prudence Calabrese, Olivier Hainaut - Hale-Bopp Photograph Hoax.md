@@ -510,11 +510,17 @@ Yes.
 [00:50:44] Courtney Brown:  
 Whitley, which one did you get? There was only one picture. Well, actually, there was two. One with a circle around the object, and the other without.
 
-[00:50:50] Whitley Strieber:  
-The one I got.
+[00:50:49] Whitley Strieber:  
+That's the one I got.
 
 [00:50:50] Art Bell:  
-He got the one with the circle. Yeah. I got the one with the circle and one without the circle, which I have since given to Whitley. They are.
+He got the one with the circle.
+
+[00:50:52] Courtney Brown:  
+Yeah.
+
+[00:50:52] Art Bell:  
+I got the one with the circle and one without the circle, which I have since given to Whitley. They are.
 
 [00:50:59] Courtney Brown:  
 Now. They're both up on the website, don't they?
@@ -1699,16 +1705,22 @@ Yes.
 And if you guys are serious and you'd like to determine who it was that was using the equipment.
 
 [01:45:48] Whitley Strieber:  
-Well,
+Well, we know that.
 
 [01:45:48] Art Bell:  
-We know that. Yeah, sure. We know that, sir. Go ahead, Whitley.
+Well, we- we know that. Yeah, sure. We know that, sir. Go ahead, Whitley.
 
 [01:45:53] Whitley Strieber:  
 Yeah, the man who- the astronomer who made the legitimate photograph, which is the one without the apparent object near the Hale-Bopp comet, has freely stated the fact that he made this completely legitimate photograph. What we don't know is who added the false object to that picture, and unfortunately, there's nobody to log that.
 
 [01:46:12] Art Bell:  
-That's right. And the only path we have to follow the truth, if the truth even matters, and I think it does. To me, it does. Yeah. Is to either get the name of the astronomer or to get the rolls of film, the alleged rolls of film, and take a look at those. Even on a more private basis, or and I talked to Courtney earlier in the day about that, about doing all of this investigation even more privately, and he's not willing to do that.
+That's right. And the only path we have to follow the truth, if the truth even matters, and I think it does. To me, it does.
+
+[01:46:21] Whitley Strieber:  
+Yeah.
+
+[01:46:22] Art Bell:  
+Is to either get the name of the astronomer or to get the rolls of film, the alleged rolls of film, and take a look at those. Even on a more private basis, or and I talked to Courtney earlier in the day about that, about doing all of this investigation even more privately, and he's not willing to do that.
 
 And I just, I'm lost at that point. I can't imagine that Courtney is going to allow this person who handed him a fraudulent photograph, whoever did the fraud, to- for it to stop there and hurt him and not get to the truth. It hurts everybody. Just it makes no sense. I've thought it over a million ways, Whitley, and I, it makes no sense.
 
@@ -1932,10 +1944,10 @@ and be examined. So and that's certainly enough. It's a start.
 Right. That's right. Because to all appearances, and you're welcome to look at my website, and I believe it may be on yours as well.
 
 [01:59:18] Whitley Strieber:  
-It's online too, I believe now.
+It's online too, I believe now, yes.
 
 [01:59:19] Art Bell:  
-Yes, we have. As a matter of fact, I did it. I took the Hawaiian photo. All I did was crop it to the same size as the one that Prudence and the professor sent, turned it to the right 90 degrees, and that's it. And we put them side by side. They're obviously the exact same photograph. That means the photograph came from the website. That's where it came from, or had to have come from. And the photographs are a way of saying, oh no, it didn't come from the website. It came from inside, for example, an observatory.
+We have. As a matter of fact, I did it. I took the Hawaiian photo. All I did was crop it to the same size as the one that Prudence and the professor sent, turned it to the right 90 degrees, and that's it. And we put them side by side. They're obviously the exact same photograph. That means the photograph came from the website. That's where it came from, or had to have come from. And the photographs are a way of saying, oh no, it didn't come from the website. It came from inside, for example, an observatory.
 
 [01:59:55] Whitley Strieber:  
 Yes, exactly.

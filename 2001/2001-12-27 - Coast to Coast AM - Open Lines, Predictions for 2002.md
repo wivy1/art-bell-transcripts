@@ -214,10 +214,16 @@ And I have the only sounding good prediction, I think.
 Really?
 
 [00:33:01] Caller 3 (Sharon):  
-That I have heard so far.
+That I have heard so far, anyway.
 
 [00:33:05] Art Bell:  
-Figures it'd be number thirteen. Yeah. Well, all right, fine.
+That figures it'd be number thirteen. All right.
+
+[00:33:07] Caller 3 (Sharon):  
+Yeah.
+
+[00:33:07] Art Bell:  
+Well, all right, fine.
 
 [00:33:08] Caller 3 (Sharon):  
 I predict that there's going to be more visible angels appearing to people.

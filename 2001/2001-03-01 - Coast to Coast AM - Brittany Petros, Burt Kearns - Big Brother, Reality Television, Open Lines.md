@@ -367,10 +367,28 @@ Oh, yes. Oh Lord.
 He said, "Do I? Do I have to go? I mean, I'll go if you say I have to." I remember every minute of that program.
 
 [00:20:09] Brittany Petros:  
-That's funny. Oh, I'm embarrassed.
+That's funny. Oh, I'm embarrassed. Hello, hi.
 
-[00:20:11] Art Bell:  
-Hello, hi. As a matter of fact, I watched you and Josh cuddling in bed late at night, all night long. Sometimes. Oh yes.
+[00:20:13] Art Bell:  
+As a matter of fact, I watched you and Josh cuddling in bed
+
+[00:20:18] Brittany Petros:  
+Ah.
+
+[00:20:18] Art Bell:  
+Late at night,
+
+[00:20:19] Brittany Petros:  
+God.
+
+[00:20:19] Art Bell:  
+All night long,
+
+[00:20:20] Brittany Petros:  
+Oh no.
+
+[00:20:21] Art Bell:  
+Sometimes. Oh yes.
 
 [00:20:22] Brittany Petros:  
 Oh no.
@@ -850,7 +868,7 @@ Would you do it again?
 I wouldn't do Big Brother again. No, no. I'm just not emotionally up for it.
 
 [00:45:28] Art Bell:  
-Oh, listen. What's up for you now? What comes next for you? I mean, I the most famous thing about you is probably your hair color, which changes all the time. Yeah. Your bubbly personality and the fact that you're a virgin. I don't know if you do. You remember Married... with Children?
+Oh, listen. What's up for you now? What comes next for you? I mean, I the most famous thing about you is probably your hair color, which changes all the time. Yeah. Your bubbly personality and the fact that you're a virgin. I don't know if you- Do you remember Married... with Children?
 
 [00:45:43] Brittany Petros:  
 Yeah.
@@ -1417,7 +1435,13 @@ Yes, they all decided to stay together. I believe one, at least one of them, pro
 Wow.
 
 [01:27:20] Burt Kearns:  
-Wow. That's also the way Fox likes to work. It gives you the most salacious stories and takes it to the edge, and then brings it... wraps it up with a nice bow. But a show like that again was compelling television. They've already ordered up another season. They're finding another island. Temptation Island 2. They're going to have this be a Temptation Island 2, probably a 3 and a 4.
+So-
+
+[01:27:20] Art Bell:  
+Wow.
+
+[01:27:21] Burt Kearns:  
+That's also the way Fox likes to work. It gives you the most salacious stories and takes it to the edge, and then brings it... wraps it up with a nice bow. But a show like that again was compelling television. They've already ordered up another season. They're finding another island. Temptation Island 2. They're going to have this be a Temptation Island 2, probably a 3 and a 4.
 
 [01:27:41] Art Bell:  
 Really?
@@ -3396,19 +3420,31 @@ Thank you very much.
 Back.
 
 [03:04:39] Art Bell:  
-Prediction. Thank you. East of the Rockies. You're on the air. You're very welcome. Turn your radio off, please.
+Prediction. Thank you. East of the Rockies. You're on the air.
+
+[03:04:43] Caller 23:  
+Thank you.
+
+[03:04:44] Art Bell:  
+You're very welcome. Turn your radio off, please.
 
 [03:04:46] Caller 23:  
 Can do.
 
-[03:04:53] Art Bell:  
-Okay. Got it there.
+[03:04:47] Art Bell:  
+Okay. Got it there?
 
 [03:04:54] Caller 23:  
 Hello.
 
 [03:04:55] Art Bell:  
-Yes. Yes. Yes.
+Yes.
+
+[03:04:56] Caller 23:  
+Yes.
+
+[03:04:57] Art Bell:  
+Yes.
 
 [03:04:57] Caller 23:  
 I'm on the air.
@@ -3417,7 +3453,13 @@ I'm on the air.
 Probably.
 
 [03:05:00] Caller 23:  
-Okay. This air. Who's this?
+Okay. This Art?
+
+[03:05:02] Art Bell:  
+Uh...
+
+[03:05:03] Caller 23:  
+Or who's this?
 
 [03:05:04] Art Bell:  
 Yeah. Seems to be me.

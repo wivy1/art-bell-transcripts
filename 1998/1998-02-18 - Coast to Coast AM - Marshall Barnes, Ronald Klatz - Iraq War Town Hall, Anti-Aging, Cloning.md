@@ -275,7 +275,13 @@ Well the other problem is of course that Saddam Hussein does not understand demo
 Oh, that's right. Well, he never will. He doesn't care. And the thing is, we're going to have to go back, even though Sandy Berger and William Cohen try to make it sound like you know that by doing this particular attack we could rest easy. They at different times they let it slip that we might have to go back again just to try to destroy his weapons, and people are sick of that.
 
 [00:28:10] Art Bell:  
-Did you get the impression that on the several occasions that the National Security Advisor Sandy Berger got to speak, that Madeleine Albright and William Cohen were, how can I put this, concerned about his delivery?
+Did you get the impression that on the several occasions that the National Security Advisor Sandy Berger got
+
+[00:28:17] Marshall Barnes:  
+Right.
+
+[00:28:17] Art Bell:  
+To speak, that Madeleine Albright and William Cohen were, how can I put this, concerned about his delivery?
 
 [00:28:27] Marshall Barnes:  
 No, I don't think so. Because no, I didn't pick that up at all. If they looked like they were concerned about anything, it's just the fact that, for example, even the people that look like conservative and like normal average people, okay, that they hope would have been there, they were asked pointed questions. I mean, this one girl stood up and goes, "Well, you know, what's going to stop him from rebuilding his arsenal over again?" I mean, you know, everyone. That's what I was saying. Going to Hollywood, you're going to hear other media, particularly media that weren't even there, like Bill Maher from Politically Incorrect, spin this thing. Bottom line is that they had no real support for their ultimate program, which was basically just to maintain control over the situation and not take out the.
@@ -794,7 +800,7 @@ So basically, you agree with many, many other physicians that with regard to pai
 Oh, absolutely, it is a ridiculous fear on the part of the government that is transmitted through the media to the public, and that physicians are responding to, and good doctors have lost their licenses for nothing more than the appropriate use of pain medications.
 
 [01:16:45] Art Bell:  
-I actually, some of the doctors I have been to, even dentists, have told me exactly the same thing: that they have no problem at all prescribing narcotics for real pain, but that they are under immense pressure not to do so by the DEA, and the DEA watches them like a hawk.
+God. I actually, some of the doctors I have been to, even dentists, have told me exactly the same thing: that they have no problem at all prescribing narcotics for real pain, but that they are under immense pressure not to do so by the DEA, and the DEA watches them like a hawk.
 
 [01:17:08] Ronald Klatz:  
 Oh yes, on if you know every pain prescription, every narcotic pain prescription is written in the United States is on the computer, and you are on the radar screen immediately. And the pharmacists in America have been co-opted into becoming mini DEA agents, and are encouraged to report physicians who prescribe medications, perhaps you know a little bit more than their colleagues, and even patients who are receiving those pain medications. Any patient who has had the misfortune to require narcotic pain medications, who's walked into a pharmacy, I'm sure has had that wonderful warm feeling of being looked at as if they were a dope addict and a criminal. Certainly in the big cities. And again, I'm not putting the blame on the pharmacists. They are really under pressure, just as the physicians are.
@@ -1502,7 +1508,13 @@ Okay. I mean, you know, you're running a national radio show, a national radio n
 Not compound, Doctor. Janet Reno attacks compound. I'm sorry, I have a home here.
 
 [02:13:59] Ronald Klatz:  
-Oh. Okay. You know, this was unthinkable 30 years ago. This was unthinkable, probably even 15 years ago. But you can command incredible power thanks to modern technology, electronic technologies. Well, the same increase in power is happening now in biomedical technology, and it will lead to incredibly wonderful developments and maybe some scary developments.
+Oh. Okay. You know, this was unthinkable 30 years ago. This was unthinkable, probably even 15 years ago. But
+
+[02:14:05] Art Bell:  
+Right.
+
+[02:14:05] Ronald Klatz:  
+You can command incredible power thanks to modern technology, electronic technologies. Well, the same logarithmic increase in power is happening now in biomedical technology, and it will lead to incredibly wonderful developments and maybe some scary developments.
 
 [02:14:27] Art Bell:  
 But you know what, Doctor? While what you said about me is absolutely true, I feel a horrible weight of responsibility and worry and concern about the reach and the amount of power I have because of the number of people that I'm able to address. I'm not comfortable with that, and I'm not.

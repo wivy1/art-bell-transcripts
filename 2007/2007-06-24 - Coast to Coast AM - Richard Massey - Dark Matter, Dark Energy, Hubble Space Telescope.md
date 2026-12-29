@@ -134,7 +134,7 @@ But I've approached some people who are doing the E85 alcohol stuff, and they're
 Okay. What is the purpose of your call to me? What is it you're trying to say? Other than what you've already said, I mean.
 
 [00:26:16] Caller 1 (Greg):  
-Yes, I understand, and I'm well. I'm confused as to where I can go to actually make a pilot plant, get the financing for it, and actually implement it into this country without going to another country, say China.
+Yes, I understand, and I'm- well, I'm confused as to where I can go to actually make a pilot plant, get the financing for it, and actually implement it into this country without going to another country, say China.
 
 [00:26:34] Art Bell:  
 I don't. Well, I don't have that answer for you, of course. I don't know. Anything like this takes a lot of money, and then, of course, you know, there's the other problem. Even if you've got a good fuel, you've got to have an infrastructure set up to, you know, distribute the fuel.

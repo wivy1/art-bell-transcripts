@@ -1651,13 +1651,19 @@ And many of them now in later stage of their life saying we really don't want to
 There are a lot of people who would say the same thing about you. In other words, that you wouldn't want to go to your grave with secrets about the moon. Now, I'm not going to beat this to death, but I'm going to ask you.
 
 [01:48:20] Edgar Mitchell:  
-Please do ask it directly.
+Please do. Ask me directly.
 
 [01:48:21] Art Bell:  
-Richard C. Hoagland claims that there are great glass structures on the moon, and he presents photographs, including one I might add of you on the moon, in which he claims reflections in your visor are showing things that were in front of you that you have not admitted were there.
+Richard Hoagland claims that there are great glass structures
 
-[01:48:44] Edgar Mitchell:  
-Well, I will refer the kindest thing that can be said is what the Washington Post said: green cheese and bologna. It simply is not true. Simply not true. That's pseudoscience. It's just nonsense. Alan Bean, I think, give a quick comment, a proper comment. I happened to be out of pocket at the time this press conference took place a month ago. But Alan Bean's comment is absolutely correct. Had we discovered such a thing, we would have been totally delighted to reveal it to the public. And he was also, tongue-in-cheek, said, "I would have loved to have gone to collect the Nobel Prize for for having such a discovery." No, there simply was nothing like that.
+[01:48:25] Edgar Mitchell:  
+Mm-hmm.
+
+[01:48:26] Art Bell:  
+On the moon, and he presents photographs, including one I might add of you on the moon, in which he claims reflections in your visor are showing things that were in front of you that you have not admitted were there.
+
+[01:48:43] Edgar Mitchell:  
+Mm-hmm. Well, I will refer the kindest thing that can be said is what the Washington Post said: green cheese and bologna. It simply is not true. Simply not true. That's pseudoscience. It's just nonsense. Alan Bean, I think, give a quick comment, a proper comment. I happened to be out of pocket at the time this press conference took place a month ago. But Alan Bean's comment is absolutely correct. Had we discovered such a thing, we would have been totally delighted to reveal it to the public. And he was also, tongue-in-cheek, said, "I would have loved to have gone to collect the Nobel Prize for for having such a discovery." No, there simply was nothing like that.
 
 [01:49:32] Art Bell:  
 All right, Doctor, stay right there. Take a break. It'll be about four or five minutes. We'll be back with more. Apollo 14 astronaut Dr. Edgar Mitchell is our guest, and he's written a book. Get a pencil, get a paper, because he's going to offer you an opportunity to get an autographed copy of his book, dedicated autographed copy. You'll never get that chance again. We'll be right back.
@@ -1834,10 +1840,16 @@ All the rest of it. As you reflect, Doctor, on what it all means or how we came 
 I doubt if it really started that way, but there's some interesting speculation by. Oh, I think blocked his name. It just blocked his name. He wrote The Twelfth Planet.
 
 [02:10:15] Art Bell:  
-Zecharia
+Zecharia Sitchin.
 
-[02:10:16] Edgar Mitchell:  
-Sitchin. Zech Sitchin. Thank you. That says, well, maybe they intervened along the way, and that the historical biblical story out of Samaria could very well have been that sort of influence. I would love to have Sitchin's work either confirmed or denied by additional scholarship because it's intriguing and he makes a very strong case and it's interesting stuff, and it's quite possible. But I think we probably originated much like life originated elsewhere. And the model for that is what I give in my new book as to how that could possibly happen.
+[02:10:17] Edgar Mitchell:  
+Zech Sitchin.
+
+[02:10:18] Art Bell:  
+Yeah.
+
+[02:10:18] Edgar Mitchell:  
+Thank you. That says, well, maybe they intervened along the way, and that the historical biblical story out of Samaria could very well have been that sort of influence. I would love to have Sitchin's work either confirmed or denied by additional scholarship because it's intriguing and he makes a very strong case and it's interesting stuff, and it's quite possible. But I think we probably originated much like life originated elsewhere. And the model for that is what I give in my new book as to how that could possibly happen.
 
 [02:10:58] Art Bell:  
 Ah, interesting.
@@ -2483,16 +2495,28 @@ Yes, it is.
 But that seems to be the best description. In that it is simply a transformation of the viewpoint of information that exists, and information apparently exists everywhere simultaneously.
 
 [03:09:50] Art Bell:  
-I had the honor of interviewing Dr. Monroe before he died, and I found his information to be absolutely captivating? Are you? Do you believe that I, or that any, or that a human being sufficiently trained and disciplined, could take roughly the same trip you took without all the expense?
+I had the honor of interviewing Dr. Monroe before he died.
 
-[03:10:12] Edgar Mitchell:  
-Absolutely,
+[03:09:53] Edgar Mitchell:  
+Mm-hmm.
 
-[03:10:13] Art Bell:  
-You do.
+[03:09:54] Art Bell:  
+And I found his information to be absolutely captivating. Are you-
+
+[03:10:00] Edgar Mitchell:  
+It is.
+
+[03:10:00] Art Bell:  
+Do you believe that I, or that any, or that a human being sufficiently trained and disciplined, could take roughly the same trip you took without all the expense associated?
 
 [03:10:13] Edgar Mitchell:  
-Yep, yep. That is part of the work we did in the laboratory. Was with several scientists, Ingo Swann, a very noted one, was able to do this and to bring back information from some of the larger and outer planets that was only verified later by NASA flyby. So some of the work in remote viewing precisely gathers that sort of information. Now it turns out that the detail can be quite good. It can also be misleading sometimes because we do filter that through our own brain body, our own information mechanism.
+Absolutely.
+
+[03:10:14] Art Bell:  
+You do.
+
+[03:10:14] Edgar Mitchell:  
+Yep, yep, yep, yep. Fact is, part of the work we did in the laboratory. Was with several scientists, Ingo Swann, a very noted one, was able to do this and to bring back information from some of the larger and outer planets that was only verified later by NASA flyby. So some of the work in remote viewing precisely gathers that sort of information. Now it turns out that the detail can be quite good. It can also be misleading sometimes because we do filter that through our own brain body, our own information mechanism.
 
 [03:10:56] Art Bell:  
 Yes.

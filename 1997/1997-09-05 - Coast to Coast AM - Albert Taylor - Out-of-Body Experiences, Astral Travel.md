@@ -527,10 +527,16 @@ Okay, so then I can imagine the possibility of astral sex.
 Mm-hmm.
 
 [00:52:09] Art Bell:  
-But here you're going to run into real trouble because you see, when we discuss out-of-body travel or a near-death experience, we talk about the light and we talk about God and we talk about the afterlife and all the rest of it, and people usually don't imagine there to be sex in the afterlife or in the astral plane, right? But you're saying wrong.
+But here you're going to run into real trouble because you see, when we discuss out-of-body travel or a near-death experience, we talk about the light and we talk about God and we talk about the afterlife and all the rest of it, and people usually don't imagine there to be sex in the afterlife or in the astral plane.
 
-[00:52:33] Albert Taylor:  
-Oh, right, definitely. There is definitely the experience there, not the physical whatever duplicate of the experience, but the sensations and everything else is. I wouldn't say exactly the same. I would say ten times better.
+[00:52:31] Albert Taylor:  
+Right.
+
+[00:52:31] Art Bell:  
+But you're saying wrong-o.
+
+[00:52:34] Albert Taylor:  
+Right, definitely. There is definitely the experience there, not the physical whatever duplicate of the experience, but the sensations and everything else is. I wouldn't say exactly the same. I would say ten times better.
 
 [00:52:53] Art Bell:  
 Ten times better.
@@ -729,13 +735,19 @@ Yeah, I get so many requests. I think I'm going to create an astro bus. I'm goin
 All aboard!
 
 [01:11:11] Albert Taylor:  
-Well, the only thing I can say is I'm not sure what holds you in. Is it fear? Is it excitement? What?
+Well, the only thing I can say is I'm not sure what holds you in. Is it fear? Is it excitement? Or what?
 
 [01:11:20] Art Bell:  
 It's fear.
 
 [01:11:21] Albert Taylor:  
-Okay, then you really have to talk to yourself on this one and ask yourself, what are you really afraid of, and examine it because what you'll do is you'll find that you really are afraid of the unknown. You haven't identified anything. You have nothing to really be afraid of except that you don't know what's going to happen.
+Or all of the above?
+
+[01:11:22] Art Bell:  
+No, it's fear.
+
+[01:11:22] Albert Taylor:  
+Fear. Okay, then you really have to talk to yourself on this one and ask yourself, what are you really afraid of, and examine it because what you'll do is you'll find that you really are afraid of the unknown. You haven't identified anything. You have nothing to really be afraid of except that you don't know what's going to happen.
 
 [01:11:42] Art Bell:  
 All right. Well, being paralyzed is a very frightening,
@@ -777,7 +789,13 @@ Yes. Oh, definitely. That's the biggest part of all of it, is flying around and 
 There seem to be limitations with what we understand with regard to the speed of light and travel to any place significant. Yeah, we can get to the moon, and we might eventually get to Mars. That'll be a strain, but going any farther, really rough. Now, I have frequently thought that one manner of space travel might be your discipline of soul travel.
 
 [01:15:05] Albert Taylor:  
-True. Yes, that is definitely an avenue.
+Mm-hmm.
+
+[01:15:05] Art Bell:  
+True?
+
+[01:15:06] Albert Taylor:  
+Yes, that is definitely an avenue.
 
 [01:15:09] Art Bell:  
 Have you traveled to other planets?

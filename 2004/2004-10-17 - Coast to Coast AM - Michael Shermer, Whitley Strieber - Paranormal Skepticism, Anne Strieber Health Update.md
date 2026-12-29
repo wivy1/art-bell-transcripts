@@ -1127,10 +1127,7 @@ So you think the only way there'll be life after death is to leap into Microsoft
 Yeah, something like that. I'm not sure I'd want to trust a Windows platform for my eternal life, but yeah, it's along those lines.
 
 [01:12:11] Art Bell:  
-My eternal life.
-
-[01:12:14] Art Bell:  
-Oh well. Have you given it any consideration? I mean, faced with what you as a skeptic, and I guess, well, gee, we could use other words. Are you? Would you say you're agnostic, or would you?
+My eternal life on Microsoft. Oh well. Have you given it any consideration? I mean, faced with what you as a skeptic, and I guess, well, gee, we could use other words. Are you? Would you say you're agnostic, or would you?
 
 [01:12:31] Michael Shermer:  
 At this point, I would be shocked if it turned out there's a god and an afterlife. I would be amazed.
@@ -1396,7 +1393,7 @@ She has a very important operation tomorrow morning, and then after that, we go 
 All right. So we're clear. This was an aneurysm, right, in the brain.
 
 [01:31:07] Whitley Strieber:  
-It was a brain aneurysm. It came out of nowhere. We, she just, it was the single most shocking moment of my life. When she simply fell over in the bathroom without warning, I got her before her head hit the floor. And this vital, brilliant, immensely. Wonderful woman was just laid low, and
+It was a brain aneurysm. It came out of nowhere. We, she just, it was the single most shocking moment of my life. When she simply fell over in the bathroom without warning, I got her before her head hit the floor. And this vital, brilliant, immensely wonderful woman was just laid low, and
 
 [01:31:35] Art Bell:  
 Ouch.

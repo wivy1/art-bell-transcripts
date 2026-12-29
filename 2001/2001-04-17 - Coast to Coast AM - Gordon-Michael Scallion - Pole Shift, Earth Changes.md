@@ -230,10 +230,10 @@ Not a thing.
 And creating super soldiers and super terrorists.
 
 [00:28:46] Art Bell:  
-In fact, they'll probably start genetic- Well, I better not open my big mouth because they may have already cloned for all I know. But I think genetic manipulation is next in line. Yeah.
+In fact, they'll probably start genetic- Well, I better not open my big mouth because they may have already cloned for all I know. But I think genetic manipulation is next in line.
 
 [00:29:00] Caller 3:  
-I mean, from that, that's going to come the super soldier and the super terrorist, and where's that going to leave the common person from that point?
+Yeah, I mean, from that, that's going to come the super soldier and the super terrorist, and where's that going to leave the common person from that point?
 
 [00:29:07] Art Bell:  
 In super, I wish I could say the word, but you get the idea. Super dung. That's where we're going to be left. In other words, there's going to be super this and super that, as you point out. And what's the average guy going to be anymore?
@@ -965,13 +965,19 @@ And as I was walking on the road, and I was heading north. The road is a north-s
 Not great for driving, though.
 
 [01:29:28] Gordon-Michael Scallion:  
-No, no. And so, you know, I stopped. I went over, got off the road, walked into the woods a bit, and then all of a sudden, what happens to me is that I start getting immense headaches in the back of my neck, where it starts, moves up, slowly up, and then I feel these electrical charges moving up my legs and my spinal column, and then the next thing I know is I hear a popping sound, like someone hit a popper, and all of a sudden my eyesight is- it's just like replaced. So it's- my inner vision kind of now dominates, and my optical vision is suppressed. So I no longer see the woods or where I am. I just see whatever is in my inner optical senses. In this particular case, I'm- the vision I'm seeing is I'm still in that same road. I'm in the same road, except now I see blossoms on all the trees, and so I know it's summertime. Okay, so my training is immediately look for signs for time, time, place.
+No, no. And so, you know, I stopped. I went over, got off the road, walked into the woods a bit, and then all of a sudden, what happens to me is that I start getting immense headaches in the back of my neck, where it starts, moves up, slowly up, and then I feel these electrical charges moving up my legs and my spinal column, and then the next thing I know is I hear a popping sound, like someone hit a popper, and all of a sudden my eyesight is- it's just like replaced. So it's- my inner vision kind of now dominates, and my optical vision is suppressed. So I no longer see the woods or where I am. I just see whatever is in my inner optical senses. In this particular case, I'm- the vision I'm seeing is I'm still in that same road. I'm in the same road, except now I see blossoms on all the trees, and so I know it's summertime. Okay, so my training is immediately look for signs for, for time, place.
 
-[01:30:36] Art Bell:  
-Yeah.
+[01:30:35] Art Bell:  
+Timelines. Yeah.
 
-[01:30:36] Gordon-Michael Scallion:  
-And so then- and to the right of me at about two o'clock. Again, I'm facing north in this vision too. And at about two o'clock, I see the sun. So that's telling me that it's probably, walking in that direction of that sun, it's probably around 11 o'clock, 11 a.m.
+[01:30:37] Gordon-Michael Scallion:  
+And, um, then-
+
+[01:30:38] Art Bell:  
+So it's summer.
+
+[01:30:39] Gordon-Michael Scallion:  
+And to the right of me at about two o'clock. Again, I'm facing north in this vision too. And at about two o'clock, I see the sun. So that's telling me that it's probably, walking in that direction of that sun, it's probably around 11 o'clock, 11 a.m.
 
 [01:30:54] Art Bell:  
 Okay.

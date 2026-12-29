@@ -1382,13 +1382,19 @@ All right, El Nino. It really has turned out to be a billion-dollar baby. I mean
 The weather will be consistently erratic, as I've mentioned. We have not looked at the El Nino, the causes of El Nino, but we have, as I've mentioned before, used remote viewing to investigate the ozone loss. Okay, in fact, there was a project that we did for the Human Potential Foundation years ago, sponsored by Laurance Rockefeller, I believe, my memory serves me right. And the project was entitled "Planetary Ozone Depletion: Projected Consequences and Remedial Technologies." And there were no remedial technologies. What we found in that project was that the ozone ebb and flow, annual ebb and flow, was natural, but the human behavior had pushed it over the brink. Had pushed it beyond the point where the natural phenomenon could reacquire homeostasis or equilibrium, where it could go back to normal. We pushed it over the brink.
 
 [01:58:46] Art Bell:  
-Well, I recall the frogs, the deformities, your predictions of all of that, and much more that all came to pass. Now it's moved way beyond that. Simple-celled organisms in Antarctica are beginning to show actual genetic change, and male organisms worldwide are becoming sterile.
+Well, I recall the frogs, the deformities, your predictions of all of that, and much more that all came to pass. Now it's moved way beyond that. Simple-celled organisms in Antarctica are beginning to show actual genetic change.
 
-[01:59:07] Ed Dames:  
-That also occurring, yes. Or hermaphroditic.
+[01:59:03] Ed Dames:  
+And male, and male organisms worldwide becoming sterile.
 
-[01:59:11] Art Bell:  
-People can now get module one and module two. Is that correct?
+[01:59:07] Art Bell:  
+That also occurring, yes.
+
+[01:59:09] Ed Dames:  
+Or hermaphroditic.
+
+[01:59:10] Art Bell:  
+Mm-hmm. People can now get module one and module two. Is that correct?
 
 [01:59:15] Ed Dames:  
 That's correct.

@@ -615,7 +615,13 @@ No, not so much his patents, David. But his claims with regard, we've already he
 Right.
 
 [01:22:48] Art Bell:  
-When I say first person claims, anti-gravity, that's his, correct?
+When I say first person claims, anti-gravity.
+
+[01:22:51] David B. Sereda:  
+Mm-hmm.
+
+[01:22:51] Art Bell:  
+That's his, correct?
 
 [01:22:53] David B. Sereda:  
 That's his, yes. And how it works is very specifically is his work. And-
@@ -1025,7 +1031,7 @@ Hi, I have a question. I recently moved up to Washington from Southern Californi
 Well, I really go into Edwards Air Force Base in my film. I mean, Gordon Cooper testified that his crew filmed a double lenticular, double N-shaped flying saucer landing in the dry lake bed and then flying off. I believe that was one of ours. There's no way aliens, previously having shot them down, they would land in an unfriendly military environment. I believe what Cooper filmed was one of these nuclear-powered, you know, saucers. And then you have Major Bob White, who's test flying the X-15, going Mach 6, he testifies on July 26, 1961 or two, in Time Magazine that he saw a you know rectangular shape gray object flying right next to him. He's going Mach 6. Who else can go Mach 6? You know what I mean. So that's also what Edwards Air Force Base. And I used to skydive out there. I did my high-altitude training at the base, so I'm familiar with it. I shot a lot of footage of the B-2. I mean the B-1 bomber, the F-117 at the air show last summer. So I've got all that footage in the film.
 
 [02:15:31] Art Bell:  
-David, for the record, he claims that that which was at Area 51 was moved. Where does he say it was moved?
+David, for the record, he claims that that which was at Area 51 was moved. Where does he say it was moved to?
 
 [02:15:40] David B. Sereda:  
 He says candidly Tooele, Utah. He said because of the all the encroachment of the public into Area 51, they moved to Tooele, Utah.

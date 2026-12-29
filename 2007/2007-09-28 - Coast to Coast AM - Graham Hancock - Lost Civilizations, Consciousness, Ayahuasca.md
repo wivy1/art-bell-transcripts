@@ -229,7 +229,13 @@ Is that administering or ministering?
 Excuse me. I
 
 [00:29:32] Art Bell:  
-You've got your radio on, don't you? You know that's a cardinal sin. Turn your radio, JC. Turn your radio off.
+You've got your radio on, don't you? You know that's a cardinal sin.
+
+[00:29:35] Caller 3 (J.C.):  
+What?
+
+[00:29:35] Art Bell:  
+Turn your ra- J.C., turn your radio off.
 
 [00:29:38] Caller 3 (J.C.):  
 Don't tell me what to do. I'm going to turn my radio down so I can hear you better. Now listen, Mister Bell. We know that America is being pornographized and destructized by the food pornographers. Have you seen this Rachael Ray on TV everywhere she goes?
@@ -502,7 +508,13 @@ Yes, I do. I think the Mayan calendar is extremely interesting in this respect, 
 All right, Graham, hold it right there. We're at a break point. When we get back, I'm going to ask how the Mayans might have known to pick that specific date, 21 December 2012. How did they know? We'll be right back. 21 is the day, December 21st, 2012. Can you imagine going out perhaps early in the morning on that date, looking up and seeing a large, fiery, tumbling thing headed straight at Earth? Can you imagine that? We'll ask why the Mayans picked that particular date in a moment. I've always debated myself about the end of the Mayan calendar, figuring a couple of Mayans were sitting around. One said to the other, "I've had it with this calendar crap. That's it." And that's when they stopped. They just got sick of making calendars. I don't know, but here we have a date, 21 December, 2012, which could be the end of all. Perhaps why that date? On what do you believe they might have based that, Graham?
 
 [00:59:49] Graham Hancock:  
-Well, I'd like to pay tribute here to the work of John Major Jenkins. I know that he's been a guest on Coast to Coast before and indeed recently. And John, John's work on Mayan astronomy and the Mayan calendar tells us very exactly why that date, and also tells us that the Maya were extraordinarily accurate and precise observers of the heavens, and that they had a very clear knowledge and understanding of time and the way that the passage of time affects the positions of the stars in the heavens, and in particular the positions of those stars lying in the background against the rising point of the sun on the horizon on particular days of the year, and what happens on 21 December 2012, and in fact, really, as John Major Jenkins points out, we're looking more at a window here rather than a very specific and exact moment-a window of about 40 years. When, when were you to? But in the exact middle of which is 21 December 2012, like the crosshairs on a sight. And what happens is that if you stand on the morning of the winter solstice, which is the 21st of December, the point that the sun reaches its southernmost point in its annual journey, and you look at the place in the sky where the sun is going to rise in an hour's time-it's an hour before dawn-and you're looking at the point in the sky where the sun will rise, you'll see that the Milky Way is lying on the horizon in that position, and in fact, the sun will rise against the background of the exact centre, the heart of the Milky Way. And the sun has been tracking towards that position for thousands and thousands of years, and reaches it in our epoch. Now, I think what's going on here is that the Maya are not saying that that in itself causes the disaster. I think they're saying that that is the marker by which we can recognise the return of the disaster. It's like a clock in the heavens, and their astronomy was so accurate that they were able to predict this event thousands and thousands of years ago.
+Well, I'd like to pay tribute here to the work of John Major Jenkins. I know that he's been a guest on Coast to Coast before and indeed recently. And John, John's work on Mayan astronomy and the Mayan calendar tells us very exactly why that date, and also tells us that the Maya were extraordinarily accurate and precise observers of the heavens, and that they had a very clear knowledge and understanding of time and the way that the passage of time affects the positions of the stars in the heavens, and in particular the positions of those stars lying in the background against the rising point of the sun on the horizon on particular days of the year, and what happens on 21 December 2012, and in fact, really, as John Major Jenkins points out, we're looking more at a window here rather than a very specific and exact moment-a window of about 40 years.
+
+[01:00:57] Art Bell:  
+Oh.
+
+[01:00:57] Graham Hancock:  
+When, when were you to- but in the exact middle of which is 21 December 2012, like the crosshairs on a sight. And what happens is that if you stand on the morning of the winter solstice, which is the 21st of December, the point that the sun reaches its southernmost point in its annual journey, and you look at the place in the sky where the sun is going to rise in an hour's time-it's an hour before dawn-and you're looking at the point in the sky where the sun will rise, you'll see that the Milky Way is lying on the horizon in that position, and in fact, the sun will rise against the background of the exact centre, the heart of the Milky Way. And the sun has been tracking towards that position for thousands and thousands of years, and reaches it in our epoch. Now, I think what's going on here is that the Maya are not saying that that in itself causes the disaster. I think they're saying that that is the marker by which we can recognise the return of the disaster. It's like a clock in the heavens, and their astronomy was so accurate that they were able to predict this event thousands and thousands of years ago.
 
 [01:02:15] Art Bell:  
 Well, given that date and a 40-year window, our butts are just about hanging out that window now.
@@ -682,13 +694,19 @@ Yeah, that's right. That's right. There is a real struggle here, and it's time f
 Perhaps like the tea, we should be dumping DNA into the water.
 
 [01:51:27] Graham Hancock:  
-Well, yes, this is we you started with the question on DNA, and this is one aspect of the problem that I do explore at some length in Supernatural.
+Well, yes, this is we you started with the question on DNA, and this is one aspect of the problem that I do explore at some length in Supernatural. The problem-
 
 [01:51:37] Art Bell:  
-I actually meant DMT, but I do want to talk about DNA. Yeah, is it somehow? That
+I actually meant DMT, but I do want to talk about DNA. So-
+
+[01:51:40] Graham Hancock:  
+Yeah, yeah.
+
+[01:51:40] Art Bell:  
+Is it somehow-
 
 [01:51:41] Graham Hancock:  
-DMT, yes.
+You meant DMT, yes.
 
 [01:51:42] Art Bell:  
 Yeah, is it somehow encoded in our DNA? In other words,
@@ -874,7 +892,13 @@ And my optimism has been increased by my travels in the United States on this le
 Excellent. Donovan, I think it is, in Beaumont, Texas. You're on with Graham.
 
 [02:22:32] Caller 10 (Donovan):  
-Yes, it is, and it's a pleasure to talk with both of y'all. Thank you. I had recently read the book Supernatural and really liked it. It was great, but I was kind of curious about. I know I've listened to you quite often, Mr Hancock, on Coast to Coast, and you talk a lot about the ayahuasca. But I didn't really see a lot of that in your book, and I was wondering are you going to have another book that'll talk about your experiences more? Or do you?
+Yes, it is, and it's a pleasure to talk with both of y'all.
+
+[02:22:36] Art Bell:  
+Thank you.
+
+[02:22:36] Caller 10 (Donovan):  
+I had recently read the book Supernatural and really liked it. It was great, but I was kind of curious about. I know I've listened to you quite often, Mr Hancock, on Coast to Coast, and you talk a lot about the ayahuasca. But I didn't really see a lot of that in your book, and I was wondering are you going to have another book that'll talk about your experiences more? Or do you?
 
 [02:22:58] Graham Hancock:  
 Well, I have, I have, I have one major chapter on my ayahuasca experiences in the book. I didn't want to talk too much about my personal experiences. You know, sometimes if you go on endlessly about your own visions and experiences, it can become boring to others. What I wanted to do was to drop hints and provide the information that would show people that this is an interesting area for them to inquire into themselves. And since I finished writing the book, I have to add that I've continued drinking ayahuasca. I now travel down to Brazil every year to drink ayahuasca. I'm quite certain that I will go on drinking ayahuasca for the rest of my life on this planet, at least five times a year. It's wrought such wonderful and positive changes in my life that I never wish to be without it again. And that's a choice that I'm making as a free adult in this world.

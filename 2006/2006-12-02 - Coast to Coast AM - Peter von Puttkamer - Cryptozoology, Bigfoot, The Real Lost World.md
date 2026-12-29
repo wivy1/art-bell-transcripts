@@ -1149,10 +1149,16 @@ Oh well, all right. You heard it. How do you know that it was Bigfoot you were h
 He told me that his grandmother used to take them out in the woods, and he swears that he has seen Bigfoot, and that he said that was what he sounded like. And it was. I've never heard anything sound like that.
 
 [02:14:17] Art Bell:  
-Well, as do many people, so many people have heard. Go ahead, Peter.
+Well, as do many people,
+
+[02:14:18] Peter von Puttkamer:  
+What-
+
+[02:14:18] Art Bell:  
+so many people have heard. Go ahead, Peter.
 
 [02:14:21] Peter von Puttkamer:  
-What did it sound like?
+What, what, what did it sound like?
 
 [02:14:23] Caller 7 (Karen):  
 The closest thing I could come to, and it doesn't even sound like it, would be a cougar. But I've heard cougar. It's like kind of between a woman's high screech and a cougar. I-it's just-it was just awesome.

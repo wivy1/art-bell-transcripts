@@ -659,7 +659,7 @@ Totally, totally no idea. Okay, now here's the thing: these statements made most
 Oh, oh, really?
 
 [00:48:29] Whitley Strieber:  
-About the sun and the sun being a problem and the sun getting restless.
+Oh, really. About the sun and the sun being a problem and the sun getting restless.
 
 [00:48:38] Art Bell:  
 Well, it's doing all that.
@@ -1121,10 +1121,22 @@ Right.
 And so he gets this report, and what he then knows is that there were people in the area who also at the same time that these women were having this experience saw these UFOs in the area in the same location.
 
 [01:14:39] Art Bell:  
-More witnesses from the same incident.
+More witnesses
+
+[01:14:40] Whitley Strieber:  
+Yeah.
+
+[01:14:40] Art Bell:  
+from the same incident.
 
 [01:14:41] Whitley Strieber:  
-It becomes the best witnessed abduction case with physical traces left with on the people who had the had this happen to them.
+It becomes
+
+[01:14:41] Art Bell:  
+Okay.
+
+[01:14:41] Whitley Strieber:  
+the best witnessed abduction case with physical traces left with on the people who had the had this happen to them.
 
 [01:14:52] Art Bell:  
 And when did this happen?
@@ -1814,10 +1826,10 @@ Screaming, yes. It was a very gentle voice. I remember that, and it sounded elec
 What did you respond? I mean, something like, "Hey, put me back in bed. That'll do."
 
 [02:02:01] Whitley Strieber:  
-I was not able to respond in any coherent way at all. I was just, I was almost like having a dissociated experience. I don't remember hearing or feeling screaming, although I heard the voice, so I must have been screaming. And this man heard the voice, heard me screaming, so obviously I was screaming. But objectively speaking, I remember-I don't remember that. I just remember these aspects of it. I don't remember the feeling of actual screams coming out of my body, and I-I was-I remember telling them not to put this thing in my head that they were going to put into my head. I said something like, "You'll ruin a beautiful mind," or something like that.
+I was not able to respond in any coherent way at all. I was just, I was almost like having a dissociated experience. I don't remember hearing or feeling screaming, although I heard the voice, so I must have been screaming. And this man heard the voice, heard me screaming, so obviously I was screaming. But objectively speaking, I remember-I don't remember that. I just remember these aspects of it. I don't remember the feeling of actual screams coming out of my body, and I-I was-I remember telling them not to put this thing in my head that they were going to put into my head. I said something like, "You'll ruin a beautiful mind," or something like that. And-
 
-[02:02:51] Art Bell:  
-And so you were able to think somewhat rationally. I mean,
+[02:02:53] Art Bell:  
+So you were able to think somewhat rationally. I mean,
 
 [02:02:58] Whitley Strieber:  
 Oh yeah, at one point I was, and I also remember this creature running away, holding up in his hand a thing like a stick, a couple of inches long that that had the stuff that had come out of me on it.

@@ -1084,10 +1084,10 @@ Is the Jade Helm 15 exercise involving hundreds of U.S. Special Operations troop
 Midnight in the Desert, exclusively on the Dark Matter Digital Network with Art Bell. Invite you to call now 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:17:39] Art Bell:  
-Richard Dolan cutting through the BS. Good evening. Good morning. Good afternoon. Whatever the case is. Once again, here's Richard and Holloman. Very quickly, we got to kind of cut off there.
+Richard Dolan cutting through the BS. Good evening. Good morning. Good afternoon. Whatever the case is. Once again, here's Richard and Holloman. Very quickly, we kind of cut off there, so-
 
 [02:17:56] Richard Dolan:  
-Right. We talked about that.
+Oh, right. We talked about that.
 
 [02:17:57] Art Bell:  
 Yeah.

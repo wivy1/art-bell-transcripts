@@ -504,10 +504,10 @@ Neal, I was sort of just ruminating a little bit prior to the break here about I
 No, the stories do exist in the Bible. A second subject that I'm very interested in. But if you think that the Earth grew, for example, 6 to 12 inches a year in diameter, that's a pretty slow growth. We're talking about hundreds of millions of years, so I don't think that gravity would cause that. We do have giants, I think, in wrestling and other areas, and in movies,
 
 [01:02:36] Art Bell:  
-The NFL as well. Yes,
+The NFL as well. Yes.
 
 [01:02:37] Neal Adams:  
-They do. Yeah, they do show up. But anyway, let me just finish my list for you so that we can get some idea of the world in which the dinosaurs lived and why they were so powerful and big.
+They do sh- they do show up. But anyway, let me just finish my list for you so that we can get some idea of the world in which the dinosaurs lived and why they were so powerful and big.
 
 [01:02:50] Art Bell:  
 Sure.
@@ -580,10 +580,10 @@ All right, you know I can buy that theory, Neal, but you know there are indicati
 Well -
 
 [01:13:33] Art Bell:  
-Process.
+Process, right?
 
 [01:13:34] Neal Adams:  
-Right? I would have to give you a number of names that you can call a check and to discover that. For example, rather than give you a name, there's a fellow in a museum in Alberta who investigates dinosaur pathways, and these are some of these pathways are like 10 miles long. And what he discovered was that 90 million years ago, on a given pathway, there were something in the order of 26 or 27 different kinds of dinosaurs. When he gets to the area of that similar pathway, 70 million years ago, those dinosaurs dwindled down to about 12 different types of dinosaurs. When he gets closer to 60 million years ago, it dwindles down to four different types of dinosaurs. So, although we may perceive that the dinosaurs died off quickly, and in fact it may have happened-a culminating event or several culminating events may have happened - the dinosaurs were in fact dwindling away. Why? Well, they were dwindling away because fewer and fewer dinosaurs could make that trek north and south. In fact, one of the things that happens is that you get a big break between the north and south relative to the Gulf of Mexico and going into the Mediterranean and Australia breaking off. But you still have the northern continents together - North America and Eurasia together. So what you do have is you have dinosaurs that manage to evolve thicker skin, hide their eggs better, and actually survive into this time. But what you also have is an evolving mammal population and marsupial population. Mammal population in the north, marsupial population in the south. Something that people don't necessarily think about. You know, the marsupials were in the south, the mammals were in the north, and the northern breakup actually made the mammals have a better edge on evolution. So now you have these eggs on the ground for a time when dinosaur populations were powerful and fantastic, and covered the earth, to a time where the dwindling population of dinosaurs got down to fewer and fewer kinds and types and dinosaurs. Suddenly, you have the evolution out of those days of the mammals, who are you know funny thing about those darn mammals - they're egg eaters. In fact, so are you and I.
+I would have to give you - I would have to give you a number of names that you can call a check and to discover that. For example, rather than give you a name, there's a fellow in a museum in Alberta who investigates dinosaur pathways, and these are some of these pathways are like 10 miles long. And what he discovered was that 90 million years ago, on a given pathway, there were something in the order of 26 or 27 different kinds of dinosaurs. When he gets to the area of that similar pathway, 70 million years ago, those dinosaurs dwindled down to about 12 different types of dinosaurs. When he gets closer to 60 million years ago, it dwindles down to four different types of dinosaurs. So, although we may perceive that the dinosaurs died off quickly, and in fact it may have happened-a culminating event or several culminating events may have happened - the dinosaurs were in fact dwindling away. Why? Well, they were dwindling away because fewer and fewer dinosaurs could make that trek north and south. In fact, one of the things that happens is that you get a big break between the north and south relative to the Gulf of Mexico and going into the Mediterranean and Australia breaking off. But you still have the northern continents together - North America and Eurasia together. So what you do have is you have dinosaurs that manage to evolve thicker skin, hide their eggs better, and actually survive into this time. But what you also have is an evolving mammal population and marsupial population. Mammal population in the north, marsupial population in the south. Something that people don't necessarily think about. You know, the marsupials were in the south, the mammals were in the north, and the northern breakup actually made the mammals have a better edge on evolution. So now you have these eggs on the ground for a time when dinosaur populations were powerful and fantastic, and covered the earth, to a time where the dwindling population of dinosaurs got down to fewer and fewer kinds and types and dinosaurs. Suddenly, you have the evolution out of those days of the mammals, who are you know funny thing about those darn mammals - they're egg eaters. In fact, so are you and I.
 
 [01:16:08] Art Bell:  
 Yes.
@@ -890,10 +890,10 @@ It really does look that way.
 But again, you know what I say? It should be able to be measured, Neal. We should have some way of measuring this and see.
 
 [02:00:14] Neal Adams:  
-Well, you know what? It's not, and there's no evidence of a Tethys Sea. But you know what? For Antarctica to be there, there has to be one. But it's not there. There is no quote subduction zone where the Tethys Sea is coming together. Doesn't exist. It's a lie. Geez, I don't like to be that definite about things, but that one, that one, I can tell you, that's a lie. But what? Here's an interesting example of this. Okay, there's a dinosaur called the Teracarnasaurus. Teracarnasaurus used to be found in France. What's interesting about the Teracarnasaurus is that it only lived between 88 million years ago and 93 million years ago. 88, 93. About 5 million years. Didn't exist before then, didn't exist after then, according to the fossil record.
+Well, you know what? It's not, and there's no evidence of a Tethys Sea. But you know what? For Antarctica to be there, there has to be one. But it's not there. There is no quote subduction zone where the Tethys Sea is coming together. Doesn't exist. It's a lie. Geez, I don't like to be that definite about things, but that one, that one, I can tell you, that's a lie. But what? Here's an interesting example of this. Okay, there's a dinosaur called the Teracarnasaurus. Teracarnasaurus used to be found in France. What's interesting about the Teracarnasaurus is that it only lived between 88 million years ago and 93 million years ago. 88, 93. About 5 million years. Didn't exist before then, didn't exist after then, according to the fossil record. Okay.
 
 [02:01:03] Art Bell:  
-Okay. Relatively short life. Yeah.
+Relatively short life. Yeah.
 
 [02:01:05] Neal Adams:  
 That time, that particular time, happened right about the time that the Tethys Sea was 2,000 miles wide. Okay.
@@ -1172,7 +1172,7 @@ Hello.
 Yes.
 
 [02:25:22] Caller 11 (Josh Latner):  
-Yes, I'd like to. Just before I start, do you guys respect intellectual property? As far - if I tell you -
+Yes, I'd like to. Just before I start, do you guys respect intellectual property? As far - if I tell you my theory -
 
 [02:25:31] Art Bell:  
 My guess is Neal Adams, since he does what he does, has a very great deal of respect for intellectual property.

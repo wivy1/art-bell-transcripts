@@ -1984,10 +1984,22 @@ No, I don't. I know that Lyra was a planet that was thought to inhabit Earth, co
 Mm-hmm. All right. Good. All we can do is ask. East of the Rockies, you're on the air with the Jamison twins. Hi.
 
 [01:57:02] Caller 21 (Marty):  
-Yes, this is Marty calling from Cincinnati, Ohio. How are you?
+Yes, this is Marty calling from Cincinnati, Ohio.
+
+[01:57:05] Jamison twin 1:  
+How are you?
 
 [01:57:06] Caller 21 (Marty):  
-Good. I wanted to ask earlier, you had said something about young spirits having problems with the vibratory, the faster vibrations of the world. Right. Yes, indeed. And what are some things that a young spirit can do to cope with this?
+Good. I wanted to ask earlier, you had said something about young spirits having problems with the vibra-, the faster vibrations of the world.
+
+[01:57:15] Jamison twin 1:  
+Right.
+
+[01:57:15] Jamison twin 2:  
+Yes, indeed.
+
+[01:57:16] Caller 21 (Marty):  
+And what are some things that a young spirit can do to cope with this?
 
 [01:57:21] Jamison twin 1:  
 I would definitely put meditation, some kind of meditation, first on your list. It's so important for people to be grounded. And another thing that we help people do is something called root walking. All you do is picture roots growing from your feet down, halfway down into the earth, and wrapping around large crystals. And try to do that during the day, throughout the day. Even when you're walking, you are grounded. It's so important.

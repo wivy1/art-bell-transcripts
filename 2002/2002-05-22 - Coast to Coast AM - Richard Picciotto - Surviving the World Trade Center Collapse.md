@@ -1097,10 +1097,22 @@ My guest is a New York Fire Department Battalion Commander, the highest in comma
 Okay, Chief. Welcome back. So, you know, here's this hundred times stronger sound crashing down from above, and you said later you found out it was eight seconds. I'm sure it seemed like more than that at the time.
 
 [01:29:33] Richard Picciotto:  
-Yeah, it's funny something like that. How time freezes very fast and very slow at the same time.
+Yeah, it's funny something like that. How time-
+
+[01:29:38] Art Bell:  
+Freezes.
+
+[01:29:38] Richard Picciotto:  
+Goes very fast and very slow at the same time.
 
 [01:29:40] Art Bell:  
-Yeah, yeah, it's like freezes. You freeze.
+Yeah, yeah, it's like-
+
+[01:29:41] Richard Picciotto:  
+I mean-
+
+[01:29:41] Art Bell:  
+Freezes. You freeze.
 
 [01:29:44] Richard Picciotto:  
 Right. It. Well, my mind was going a mile a minute. My mind was racing. My physical body, there's this fight or flight instinct. You try to run, but you know, eight seconds, you really can't go that far. Like you know, takes a second to realize what's happening. A second to, you know, it's just like you know, you didn't have enough time. And then,

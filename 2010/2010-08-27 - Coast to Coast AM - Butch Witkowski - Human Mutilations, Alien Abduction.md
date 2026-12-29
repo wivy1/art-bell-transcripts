@@ -545,7 +545,13 @@ Is there any indication, Butch, that they've been tailing off? In other words, t
 Well, I was talking to some researchers down in South America, and a matter of fact, in Brazil and Portugal, and where else were we talking to him? Argentina, and a lot of things. Of course, you know you're familiar with chupacabra. Well, these holes that are being found in certain people that are they say were chupacabra victims, these researchers believe were human mutilation victims. And in those countries, cremation is not a big deal. I mean, it's not like cremation is here. We use cremation a lot here to dispose of bodies. In those countries, burial is a very religious rite, and cremations are very seldom done. But it seems like the one investigator told me from Argentina, he says every victim that he's gone to see or tried to see has been already cremated by the time he gets there. He said the body was found yesterday, as it was cremated yesterday. He said, "That's impossible. They can't do that." But it's being done all the time. He said, so where he's going to look at what he thinks is a chupacabra victim? You know, when he's told what the wounds look like, that they're all exactly the same size, and they almost look like they've been cauterized or they've been cut with a precision instrument. Well, that's not an animal. I mean, if you look at an animal that's been ravaged by, say, a wolf, I mean, they're shredded, they're torn apart, and the first place they go for is, you know, the underbelly, the soft spot, the soft part of the body, and they just rip and shred and tear. And you know, you're looking at these cattle, and you know, that are in just as good shape as this guy was found in Brazil.
 
 [01:10:28] Art Bell:  
-Mike in San Diego, Fast Blast. That you dodged my question on genetics. Certainly, not all humans are the same with regard to genetics. That's true.
+Mike in San Diego, Fast Blast. That you dodged my question on genetics. Certainly,
+
+[01:10:35] Butch Witkowski:  
+I'm sorry.
+
+[01:10:35] Art Bell:  
+not all humans are the same with regard to genetics. That's true.
 
 [01:10:41] Butch Witkowski:  
 Yeah, yeah, it's very true. But I don't know. It's very hard for me after seeing the evidence on this Brazil case that anything genetically or hybrid wise or any type of an experiment was carried out that would mean anything to anybody here because they're doing the same thing to cattle, horses. I mean, I see no correlation there that anything would be being done in a medical sense to advance us or them or anything else. This is just flat out butchery, and in every case, the same organs are taken, whether it's cattle or human. The same organs are missing. Why is that? I mean, what is that?

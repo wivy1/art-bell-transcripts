@@ -1445,8 +1445,8 @@ Well, it sounds like that gold ring is about to get yanked.
 [02:15:38] David Pares:  
 I really hope that we are the ones, the first team that comes in and can produce this satisfying vision of the craft lifting off the ground.
 
-[02:15:52] Art Bell:  
-Of course,
+[02:15:51] Art Bell:  
+Sure. Of course.
 
 [02:15:53] David Pares:  
 I can't afford to build the Star Trek, the Starship Enterprise. Now, other people have rendered it in picture form of the new Starship Enterprise or USS Enterprise. I can't afford to do those kind of things. I have to put my stuff into the hardware and into the software development and that. So yeah, we're always going at a thousand miles per hour in a sense of trying to accomplish this thing, get this thing to fruition, because we know that if we sit to the sideline for any given amount of time, we're going to get overtaken by somebody.

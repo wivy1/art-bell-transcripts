@@ -2208,7 +2208,13 @@ No.
 So then you'll never know whether it was because you didn't go or...
 
 [01:59:41] Caller 28 (Ken):  
-Well, it was a 45-minute drive, you know. So. You know, I think it is. You know, and it's not a good drive. It was a bad road anyway.
+Well, it was a 45-minute drive, you know, so... You know, I figured it's-
+
+[01:59:45] Art Bell:  
+I see.
+
+[01:59:46] Caller 28 (Ken):  
+You know, and it's- and it's not a good drive. It was a bad road anyway.
 
 [01:59:49] Art Bell:  
 My advice would be to listen.

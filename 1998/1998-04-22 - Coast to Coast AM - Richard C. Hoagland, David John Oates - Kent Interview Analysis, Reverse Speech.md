@@ -296,7 +296,13 @@ Well, of course, we had David Oates on a long time ago now, and reversed two NAS
 Well, they may or may not be, because it's that old phrase, "birds of a feather, flocked, etc." The information I'm alluding to is not reverse speech. It is. It has to do with some new information developed and communicated to me just in the last half hour, from the time we decided to do this, from Tom Van Flandern.
 
 [00:22:38] Art Bell:  
-Oh, really? Really?
+Oh, really?
+
+[00:22:39] Richard C. Hoagland:  
+Right.
+
+[00:22:39] Art Bell:  
+Really?
 
 [00:22:40] Richard C. Hoagland:  
 Yes.

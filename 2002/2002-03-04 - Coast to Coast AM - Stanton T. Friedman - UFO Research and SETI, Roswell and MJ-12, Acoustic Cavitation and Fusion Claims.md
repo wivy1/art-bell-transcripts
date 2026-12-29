@@ -434,7 +434,7 @@ Yeah, but I'm asking about the monitoring now. They just announced new sensors.
 Some new neutron detectors.
 
 [00:37:14] Art Bell:  
-That's right. But with what we have right now, would a suitcase nuclear device be probably be detected or probably not be detected?
+Now that's right. But with what we have right now, would a suitcase nuclear device be probably be detected or probably not be detected?
 
 [00:37:24] Stanton T. Friedman:  
 Well, it depends where. If you mean at an airport, it would be detected. It'd be heavy.
@@ -611,7 +611,13 @@ Yeah.
 Wouldn't want to talk about the Middle East and songs like "When the Bullet Hits the Bone" and blah blah blah blah that sort of thing.
 
 [00:45:41] Stanton T. Friedman:  
-You know, they're stuck out there, and they'll never find out what's going here until they pick up our signals? You know, of course, Columbus didn't set sail until he got signals from the Indians on what things were like over there, did he? The way I heard it?
+You know, they're stuck out there, and they'll never find out what's going here until they pick up our signals? You know, of course, Columbus didn't set sail until he got signals from the Indians on what things were like over there, did he?
+
+[00:45:56] Art Bell:  
+Should we-
+
+[00:45:57] Stanton T. Friedman:  
+Ain't the way I heard it.
 
 [00:45:58] Art Bell:  
 Should we make a presumption that if they are out there and or here, that they are friendly, unfriendly, don't give a damn one way or the other? Think of us as squirrels, annoying little squirrels. It may be fouling their garden or what?
@@ -725,10 +731,10 @@ the heavy metals.
 So we're a good geological site.
 
 [00:59:12] Stanton T. Friedman:  
-Yeah, I mean, go west, young man. What was it for? It wasn't to have-
+Yeah, I mean, go west, young man. What was it for? It wasn't to have lunch with the Indians.
 
-[00:59:15] Art Bell:  
-All right. Well, but all right. Let's take your concern with the immediate neighborhood, as you call it. If Zeta Reticuli had planets which were developed, well developed, then oh my God, we should be getting all kinds of signals. And that was, you know, I mean, they look all the time at Zeta Reticuli, and they never get anything particularly intelligent.
+[00:59:16] Art Bell:  
+All right. Well, yeah, but, but, but all right. Let's take your concern with the immediate neighborhood, as you call it. If Zeta Reticuli had planets which were developed, well developed, then oh my God, we should be getting all kinds of signals. And that was, you know, I mean, they look all the time at Zeta Reticuli, and they never get anything particularly intelligent.
 
 [00:59:38] Stanton T. Friedman:  
 Well, they haven't been looking at Zeta Reticuli all the time because you got to go down to the equator, you know. But that's where the other thing. Not only do the SETI specialists not know about interstellar travel, advanced technology, et cetera, they also that same problem with progress comes from doing things differently applies to communication techniques. Now they have to their credit, and I will give them credit for this. They will very shortly be searching for laser bursts.

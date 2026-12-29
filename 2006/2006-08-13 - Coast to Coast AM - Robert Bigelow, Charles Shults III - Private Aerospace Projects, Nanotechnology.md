@@ -136,7 +136,13 @@ It does. It does. It at least it prevents the signal from being interrupted, and
 Oh wow! How are the bugs doing?
 
 [00:16:43] Robert Bigelow:  
-We don't know. We don't have an answer on that. I've not been given enough data about that. Some folks think that they may have not survived, and other folks think that they may have. So we kind of have a difference of hope in our organization about them, but we don't know.
+We don't know. We don't have an answer on that. I've not been given enough data about that. Some folks think that they may have not survived, and other folks think that they may have. So we kind of have a difference of hope
+
+[00:17:04] Art Bell:  
+Huh.
+
+[00:17:04] Robert Bigelow:  
+In our organization about them, but we don't know.
 
 [00:17:08] Art Bell:  
 Yeah, if they are surviving, is there enough nutrition scattered about one way or the other to keep them going?
@@ -148,10 +154,16 @@ Oh, definitely, definitely. We supplied them with enough nutrients and water to 
 Huh. I suppose something like that could ultimately get out of control, and you could have reproducing bugs that would infest the spacecraft entirely.
 
 [00:17:50] Robert Bigelow:  
-Well, they're in a closed environment. They are- The spacecraft's avionic systems and other kinds of hardware, of course, protected from anything that could cause a contamination. So all those little critters are in sealed containers, and they have their own little environment there. And-
+Well, they're in a closed environment. They are-
 
-[00:18:16] Art Bell:  
-All right, with respect again to the bugs, if they did not survive, what stage of the mission probably would have done them in?
+[00:17:53] Art Bell:  
+I see.
+
+[00:17:55] Robert Bigelow:  
+The spacecraft's avionic systems and other kinds of hardware are, of course, protected from anything that could cause a contamination. So all those little critters are in sealed containers, and they have their own little environment there. And-
+
+[00:18:15] Art Bell:  
+Okay. All right, with respect again to the bugs, if they did not survive, what stage of the mission probably would have done them in?
 
 [00:18:25] Robert Bigelow:  
 Well, possibly the stage prior to launch, because we had to package the spacecraft up a month before shipping to Russia, and then it sat for a month before launch. So actually, and actually, it was more than that. So, in the order of about 70 or 75 days from the time that they were actually packaged into the spacecraft and that payload integration occurred, until launch is what they had to endure. And launch is no fun in this case either. It's an eight G situation, very violent shaking. But we tested a lot of these things terrestrially first, and they survived that, and they survived a complete vacuum, which was amazing. For one little bug, Madagascar hissing beetle survived a two-hour vacuum and then came back to life, which just blew us all away. We couldn't believe it.

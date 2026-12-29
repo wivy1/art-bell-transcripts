@@ -859,7 +859,13 @@ The decay in a closed container, the ions change. The charges change.
 Yes, they do.
 
 [01:04:22] Art Bell:  
-And the smoke virtually drops to the bottom of the container. Doesn't it?
+And the smoke-
+
+[01:04:22] Joseph A. Resnick:  
+Absolutely.
+
+[01:04:23] Art Bell:  
+The smoke virtually drops to the bottom of the container. Doesn't it?
 
 [01:04:26] Joseph A. Resnick:  
 That's right.
@@ -2602,13 +2608,19 @@ I'd have to say yes if the opportunity, if I felt it was, if it was a necessity.
 And that is Dr. Resnick saying that?
 
 [02:35:58] Joseph A. Resnick:  
-Art, I'm - let me put it to you this way: I can report only historical information. I don't. I'm in the business of factual.
+Art, I'm - let me put it to you this way: I can report only historical information. I don't. I'm in the business of factual information.
 
 [02:36:08] Art Bell:  
-Yeah.
+Yeah, I know, you-
 
 [02:36:08] Joseph A. Resnick:  
-I know. If I can't weigh it, cut it, or slice it, then I'm real suspect of it. I'm the kind of guy I may BS you a little bit, but I never tell you a lie. And what I tell you, take it to the bank.
+If I can't weigh it, cut it, or slice it, then I'm real suspect of it.
+
+[02:36:12] Art Bell:  
+Uh-huh.
+
+[02:36:13] Joseph A. Resnick:  
+Yeah, I'm the kind of guy I may BS you a little bit, but I never tell you a lie. And what I tell you, take it to the bank.
 
 [02:36:21] Guy Cramer:  
 I need to add to that that I am a Canadian citizen, and when we say patriotic, I'm talking about Canada.

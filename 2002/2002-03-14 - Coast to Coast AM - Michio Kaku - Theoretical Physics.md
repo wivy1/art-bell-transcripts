@@ -119,10 +119,16 @@ Right.
 And there was that blip in the news last month. Time magazine reported the fact that perhaps a 10-kiloton nuclear weapon could be smuggled into New York City, the same way that heroin comes into New York City. And that would really ruin my day if a 10-kiloton nuclear bomb were to blow up in New York Harbor.
 
 [00:12:19] Art Bell:  
-Hundreds of thousands, ultimately, of deaths. Correct.
+Hundreds of thousands, ultimately, of deaths, correct?
 
 [00:12:23] Michio Kaku:  
-Perhaps millions of deaths. Millions. There are about 8 million people just in the New York City metropolitan area.
+Perhaps millions of deaths.
+
+[00:12:25] Art Bell:  
+Millions.
+
+[00:12:26] Michio Kaku:  
+There are about 8 million people just in the New York City metropolitan area.
 
 [00:12:30] Art Bell:  
 8 million. Some would die very slowly of poisoning, right?
@@ -632,7 +638,13 @@ Potentially so. Right now, of course, they have the intelligence of bugs, so we 
 Right.
 
 [00:39:33] Michio Kaku:  
-However, again, over the decades, over the decades, they will start to become more and more intelligent. And in fact, the internet, the internet will gradually become more intelligent as time goes by. Right now, of course, the internet has no intelligence whatsoever. Right? You ask it a question, it gives you like a hundred thousand answers. But as time goes by, the internet itself will gradually become more intelligent, and you'll be able to talk to it. This is the magic mirror of Snow White and the Seven Dwarfs. That's where the internet is going, by the way. The future of the internet is a fairy tale. The future of the internet is a mirror. And you go to the mirror and you say, mirror, mirror on the wall, and you ask it a question. Right.
+However, again, over the decades, over the decades, they will start to become more and more intelligent. And in fact, the internet, the internet will gradually become more intelligent as time goes by. Right now, of course, the internet has no intelligence whatsoever. Right? You ask it a question, it gives you like a hundred thousand answers. But as time goes by, the internet itself will gradually become more intelligent, and you'll be able to talk to it. This is the magic mirror of Snow White and the Seven Dwarfs. That's where the internet is going, by the way. The future of the internet is a fairy tale. The future of the internet is a mirror. And you go to the mirror and you say, mirror, mirror on the wall.
+
+[00:40:09] Art Bell:  
+Mm-hmm.
+
+[00:40:10] Michio Kaku:  
+And you ask it a question. Right?
 
 [00:40:12] Art Bell:  
 So then, actually, it's possible that the internet, as it develops with the new, faster and faster and faster and faster, and finally quantum computers, could attain a collective intelligence of its own. Yes.

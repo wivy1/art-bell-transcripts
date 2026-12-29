@@ -503,7 +503,7 @@ It's a tough problem.
 It's been here for 5 billion years. So what is it? 4.5 billion years.
 
 [00:34:29] Art Bell:  
-So they say. Yes, indeed. You wrote for Barbra Streisand.
+So they say. Yes, indeed. You, uh, you wrote for Barbra Streisand.
 
 [00:34:36] Gordon Lightfoot:  
 She did a wonderful job on If You Could Read My Mind. Just a real fine job.
@@ -1092,10 +1092,10 @@ In the year of the cat. I see you're the cat. You know that's where you're gonna
 Many. Throughout, let's say, in the early 1960s, Lieutenant Commander Alexakalov, when he during his submarine's navigation, he has observed through a periscope an ascent, you know, rising up of some strange object through the water. He was not able to operate it, but he does know that the speed was incredible. Soviet sonar operators, its military hydroacoustics technicians, were hearing at great depths very strange targets, and the Soviet submarines were being chased by other submarines. Except they were gigantic, and the speeds were faster than any other similar vessel in the world at that time. In 1982, there was a very interesting sighting up in the North Russian seas of an object that was about 125 meters in diameter. Many more. I can tell you about 1950s around Sevastopol naval base. There is a picture in existence of this incident. Right behind a Soviet military ship, the battle cruiser, the object sighted was some great ball that just rose from the sea and slowly went up. 1965, Soviet steamship Raduga in the Red Sea was able to observe also a fiery sphere that dashed out from under the water and just hovered over the surface of the sea. I mean, others. So many. 1984, there was a very interesting observation in the Mediterranean by a Soviet ship, you go on and on and on. But what's interesting is the so-called swimmers, and I mention them in my book in great detail. And I'll talk more.
 
 [01:37:42] Art Bell:  
-A swimmers. What are swimmers?
+Swimmers. Uh, swimmers. What are swimmers?
 
 [01:37:44] Paul Stonehill:  
-Gigantic beings that are about, I would say, 9 feet in tall, and swimming at will at the bottoms of Soviet lakes, doing something that they need to do. Humanoid beings that have no aqualungs, no, you know, breathing apparatuses.
+Gigantic beings. Gigantic beings that are about, I would say, 9 feet in tall, and swimming at will at the bottoms of Soviet lakes, doing something that they need to do. Humanoid beings that have no aqualungs, no, you know, breathing apparatuses.
 
 [01:38:07] Art Bell:  
 I never heard of this.

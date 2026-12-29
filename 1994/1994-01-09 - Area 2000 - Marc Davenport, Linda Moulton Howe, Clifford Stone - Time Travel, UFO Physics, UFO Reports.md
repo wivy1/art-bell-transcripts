@@ -69,21 +69,25 @@ I went ahead, and the individual that made it possible for me to see it was not 
 And this was at which military installation?
 
 [00:09:51] Clifford Stone (recording):  
-Laughlin Air Force Base.
+Lockbourne Air Force Base at the time.
 
 [00:09:53] Linda Moulton Howe (recording):  
-All right. Which way it's located?
+Which was located?
 
 [00:09:54] Clifford Stone (recording):  
-It was located about 20 miles south of Columbus, Ohio. Okay.
+It was located about 20 miles south of Columbus, Ohio.
 
+[00:10:01] Linda Moulton Howe (recording):  
+Okay.
+
+[00:10:04] Clifford Stone (recording):  
 Anyhow, when he went in there, his intent-he knew I had an interest in UFOs. His intent was let me see it, and I'm sure he planned to come back out and say, "See, it's a Soviet craft. We're going to return it to him." But that's not the way it came out. When he came out, he was white as a sheet, and I asked him if it was Soviet, and his response was, almost verbatim, was, “No, no, it wasn't Soviet.” And I said, but what was it? And he says, well, it's best we don't talk about it. But I'll tell you this: every question you have about UFOs, the answer is underneath the canvas on the back of that trailer. And that was from Pittsburgh, Pennsylvania.
 
 [00:10:53] Linda Moulton Howe (recording):  
 What other incident in your military career would have brought you the closest that you could share with us and viewers that has convinced you that we're dealing with something that is not from this planet?
 
 [00:11:11] Clifford Stone (recording):  
-The closest incident. What incident?
+The closest would be the Bentwaters incident.
 
 [00:11:14] Linda Moulton Howe (recording):  
 Tell us about that.

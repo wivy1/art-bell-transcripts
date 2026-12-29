@@ -1360,7 +1360,7 @@ It is.
 Yes, yes. But there was an FBI document I read, and I think it's I think I mentioned it in UFO- The Government UFO Files, where an FBI agent had gone to a lecture in 1960 of I think it was George Van Tassel in Denver, and he commented at the time that the audience skewed very old, and it was you know little gray haired ladies and gray haired men, and there wasn't a lot of youngsters in the audience, and so I think we're but somehow somewhere the youngsters like me came from to move on. But I don't know. I guess I don't know personally anybody. Anybody? I don't know anybody myself.
 
 [02:04:41] Art Bell:  
-All right.
+All right. Well-
 
 [02:04:41] Kevin D. Randle:  
 I guess that's the answer.

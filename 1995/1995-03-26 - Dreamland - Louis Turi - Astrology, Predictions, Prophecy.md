@@ -104,7 +104,13 @@ What was the date of January 16th? What happened?
 That happened, the Kobe, Japan earthquake.
 
 [00:07:16] Art Bell:  
-The big earthquake. Yes. All right. If you would please hold on, Dr. Turi, we'll be right back to you. So get a pencil, get some paper, and we'll check out the dates and hold Dr. Turi to it. You're listening to Dreamland from the CBC Radio Network.
+The big earthquake.
+
+[00:07:17] Louis Turi:  
+Yes.
+
+[00:07:18] Art Bell:  
+All right. If you would please hold on, Dr. Turi, we'll be right back to you. So get a pencil, get some paper, and we'll check out the dates and hold Dr. Turi to it. You're listening to Dreamland from the CBC Radio Network.
 
 [00:07:40] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-71295, 727-1295 in the 702 area code. Now again, here's Art Bell.
@@ -272,7 +278,13 @@ Now, scientists say what they want to say. Remember, astrology is an art first, 
 Yes.
 
 [00:20:21] Louis Turi:  
-Okay. Yes. So I believe that man has lost his cosmic consciousness since he's begin to think like a scientist and put aside the deep values of God and His message through the stars.
+Okay.
+
+[00:20:22] Art Bell:  
+Yes.
+
+[00:20:22] Louis Turi:  
+So I believe that man has lost his cosmic consciousness since he's begin to think like a scientist and put aside the deep values of God and His message through the stars.
 
 [00:20:32] Art Bell:  
 All right. Again, I want to understand how serious these dates are. How much energy there is?

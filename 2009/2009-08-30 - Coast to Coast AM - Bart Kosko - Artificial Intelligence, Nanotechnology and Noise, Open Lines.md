@@ -647,10 +647,10 @@ I think I agree with that. I really do agree with that. I guess the big question
 If we if there was a cliff, we should be able to see the evidence for it, and that would help us predict the next one. But Art, I and a lot of my colleagues have really looked, and I just can't find it. I realize I don't have access to the same things Fed Chief Ben Bernanke has, but the only parameter I saw really shooting up in the fall before markets were spooked was what's called LIBOR, which is the international or London bank rate. And that jumped from 1% to 4%, and banks stopped loaning, but they had an incentive. First off, they were scared, and second, they knew the bigger ones. If they held off, they might get bailed out. And in fact, they did. But it may well be that there was some disaster around the corner, and Bernanke saw it. I didn't see it, and I was thought by now we would see. Enough time has passed. Some evidence of that. They were. It's also at the peak of an election year. It was very, to me, suspect. The evidence may well have been there, but if you remember, just under the Bush administration, the Paulson two-page proposed takeover from the banking industry, that was quite shocking, and we never quite knew what the reason was for that. We trusted these people who had access to the data, and maybe they did. But also in the law, there is something called the elephant whistle, and right, and that is the child who blows the whistle. And you say, "Why are you blowing that?" To keep the elephants away. You say, "Well, there are no elephants." And he says, "Well, see, it's working."
 
 [01:36:07] Art Bell:  
-It's working. Yeah.
+It's working. Yes.
 
 [01:36:08] Bart Kosko:  
-There's always a concern with these kinds of measures.
+This is always a concern with these kinds of measures.
 
 [01:36:12] Art Bell:  
 So you used the word suspicion. You are somewhat suspicious of all that went on, or a great deal of what went on.
@@ -808,7 +808,7 @@ Art, before that, can I make a comment about your comment?
 You certainly may.
 
 [01:59:26] Bart Kosko:  
-Spectrum.
+Spread spectrum, and-
 
 [01:59:26] Art Bell:  
 Yes.

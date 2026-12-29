@@ -1079,19 +1079,25 @@ Okay.
 Hey, listen, I was just calling about that lady truck driver called you a little while ago
 
 [00:55:59] Art Bell:  
-Who wanted to find the ET highway. Right.
+Who wanted to find the ET highway, huh?
 
 [00:56:01] Caller 15 (John):  
-Yeah, that was 375.
+Right. Yeah, that was 375.
 
 [00:56:04] Art Bell:  
-Well, it was yes. Would you turn your radio off, please?
+Well, it was, yes.
+
+[00:56:05] Caller 15 (John):  
+Yeah, right.
+
+[00:56:05] Art Bell:  
+Would you- would you turn your radio off, please?
 
 [00:56:07] Caller 15 (John):  
-Oh, sure.
+Oh, sure. Yeah, no problem.
 
-[00:56:07] Art Bell:  
-Yeah, no problem. And it became the ET highway. That's what it is now. It's just the ET highway.
+[00:56:08] Art Bell:  
+Mm-hmm. And it became the ET highway. That's what it is now. It's just the ET highway.
 
 [00:56:14] Caller 15 (John):  
 I haven't been down there for a while. I was just going to tell her if she finds her way out there, stop at the Little A'Le'Inn if she has time.
@@ -1447,7 +1453,13 @@ the thing here.
 Uh huh. Well, AOL 3.0 is that what you're using?
 
 [01:08:05] Caller 21:  
-No I. 3.0. Yeah. I'm not sure.
+No, I- 3.0.
+
+[01:08:07] Art Bell:  
+Yeah.
+
+[01:08:07] Caller 21:  
+Uh, I'm not sure.
 
 [01:08:09] Art Bell:  
 Uh huh. Well, all right. That would be the first thing to do: update to AOL 3.0. That should help you.

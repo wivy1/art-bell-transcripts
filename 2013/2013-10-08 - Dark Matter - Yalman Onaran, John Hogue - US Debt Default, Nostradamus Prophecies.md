@@ -272,7 +272,13 @@ And one is Egypt, which has been around for 5,000 years, and the other are the A
 Okay.
 
 [01:02:00] John Hogue:  
-And the Iranian culture, even the Iranian conditioning, is not like those other blonde-headed, blue-eyed Aryans of Germany, which, if you look at Germany's repeated past, they have more than once nearly destroyed Germany in the Thirty Years' War. It was almost completely destroyed, the German states, and then later in what some historians have called World War One, the peace period in World War Two, the second German Thirty Years' War. It was almost annihilated. This pattern is not an Iranian pattern, and so what the Iranians do is they try to last and they try to endure the ups and downs and the chess beatings of very powerful, very short lived empires. Alexander is a great example. He even occupied and took Iran as the Persia as part of his empire, but then he died at young, and it broke up, and then it slowly became back being Persia. So, so it's important to see that view in the deep thinking of Rouhani, President Rouhani, or Khatami, or the Supreme Leader. And I go in depth because really, to understand the patterns of the future, you have to understand the patterns of the past. Right. And and so, with that stated, I think that there's definitely a chance for peace. There's even a prophecy that dates a leader who would bring peace to that region and on Earth for a long time. The dating is exactly three weeks to four weeks after Obama was elected in his first term. And not elected, I mean, gave his inauguration speech.
+And the Iranian culture, even the Iranian conditioning, is not like those other blonde-headed, blue-eyed Aryans of Germany, which, if you look at Germany's repeated past, they have more than once nearly destroyed Germany in the Thirty Years' War. It was almost completely destroyed, the German states, and then later in what some historians have called World War One, the peace period in World War Two, the second German Thirty Years' War. It was almost annihilated. This pattern is not an Iranian pattern, and so what the Iranians do is they try to last and they try to endure the ups and downs and the chess beatings of very powerful, very short lived empires. Alexander is a great example. He even occupied and took Iran as the Persia as part of his empire, but then he died at young, and it broke up, and then it slowly became back being Persia. So, so it's important to see that view in the deep thinking of Rouhani, President Rouhani, or Khatami, or the Supreme Leader. And I go in depth because really, to understand the patterns of the future, you have to understand the patterns of the past.
+
+[01:03:18] Art Bell:  
+Right.
+
+[01:03:18] John Hogue:  
+And and so, with that stated, I think that there's definitely a chance for peace. There's even a prophecy that dates a leader who would bring peace to that region and on Earth for a long time. The dating is exactly three weeks to four weeks after Obama was elected in his first term. And not elected, I mean, gave his inauguration speech.
 
 [01:03:46] Art Bell:  
 All right. Well, I'm sure you've seen all the overtures from Iran. I mean, they're sounding like our best buddies lately, and there was even a phone call and all the rest of it. But my question is, looking at the patterns of the past, is it BS?
@@ -805,7 +811,13 @@ Of course.
 Okay, so you've had some. I mean, they're all what you've given me, except for the presidents at the beginning, the rest of them have been pretty near-term predictions. You would admit, right?
 
 [02:09:52] John Hogue:  
-Well, yes, but also on your show, I've been talking about a lot of the climate change stuff we were talking about as far back as 1994 when it didn't seem so close at hand. Right. And you can go back in your archives of all the shows and see all the times that I've stated a lot of things right out there that did happen. You also see the things I didn't get right.
+Well, yes, but also on your show, I've been talking about a lot of the climate change stuff we were talking about as far back as 1994 when it didn't seem so close at hand.
+
+[02:10:02] Art Bell:  
+Right.
+
+[02:10:03] John Hogue:  
+And you can go back in your archives of all the shows and see all the times that I've stated a lot of things right out there that did happen. You also see the things I didn't get right.
 
 [02:10:14] Art Bell:  
 You want to name a few of those?

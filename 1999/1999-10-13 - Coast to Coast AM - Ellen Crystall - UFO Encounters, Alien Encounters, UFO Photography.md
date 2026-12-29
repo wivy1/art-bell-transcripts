@@ -1121,10 +1121,10 @@ Right that and that's what you have here. And sometimes you may not see the pers
 All right. In your book, you say you've been close enough to a UFO to touch it.
 
 [01:29:53] Ellen Crystall:  
-Right.
+Right. Scary.
 
 [01:29:55] Art Bell:  
-Scary. Tell me about well yeah tell me about that.
+Tell me about- Well, yeah, tell me about that.
 
 [01:29:58] Ellen Crystall:  
 Okay.
@@ -1913,10 +1913,22 @@ No, no, I was looking at the thing. I'm 100% sure. I was wide awake looking at t
 Yeah, you keep saying go down. That could mean crash or land.
 
 [02:11:21] Ellen Crystall:  
-No, land, land. I saw it land.
+No, land, land.
+
+[02:11:22] Art Bell:  
+Okay.
+
+[02:11:22] Ellen Crystall:  
+I saw it land.
 
 [02:11:23] Art Bell:  
-All right. You actually saw it touch the ground.
+All right.
+
+[02:11:25] Ellen Crystall:  
+But-
+
+[02:11:25] Art Bell:  
+You actually saw it touch the ground.
 
 [02:11:27] Ellen Crystall:  
 Well, I saw it. Well, I say go down because I saw it sink into the trees.
@@ -2182,10 +2194,22 @@ I tend to doubt it. I don't know. Well, you know, up until the early '80s, I gue
 And all your minutes were accounted for.
 
 [02:33:48] Ellen Crystall:  
-There are a handful of nights that I, especially in California, but to know.
+There are a handful of nights that I-
+
+[02:33:50] Art Bell:  
+Oh.
+
+[02:33:50] Ellen Crystall:  
+Especially in California, but to know-
 
 [02:33:53] Art Bell:  
-All right, so now wait a minute. Don't gloss over this now. You have missing time, is what you're saying.
+All right, so now wait a minute. Don't gloss over this now.
+
+[02:33:55] Ellen Crystall:  
+Okay.
+
+[02:33:55] Art Bell:  
+You have missing time, is what you're saying.
 
 [02:33:59] Ellen Crystall:  
 No, there are a handful of questionable incidents. Now, yeah, there may be missing time, but I know there are some very specific symptoms that go with abduction, and not all of the symptoms. In fact, I can say almost all of the symptoms are not publicized.

@@ -337,7 +337,13 @@ What? I guess from the transformers, huh?
 Yeah, because one of the transformers that-
 
 [00:13:32] Art Bell:  
-Well, wait a minute. We're getting ahead of ourselves here. Yeah. Let's, let's go back. We're- see, we're with your first small contraption. That's all I can think of to call it. And you told me something about throwing a bolt or a screw or something.
+Well, wait a minute. We're getting ahead of ourselves here.
+
+[00:13:35] Michael Marcum:  
+Yeah.
+
+[00:13:36] Art Bell:  
+All right, let's, let's go back. We're- see, we're with your first small contraption. That's all I can think of to call it. And you told me something about throwing a bolt or a screw or something.
 
 [00:13:47] Michael Marcum:  
 Yeah, sheet metal screw. See, I didn't know what this thing was, and it was like- I don't know. I just got the notion to throw a screw in it to see like what it did. I never saw anything like that before. So, it's kind of like testing it.
@@ -3150,7 +3156,19 @@ It's torture, I know.
 Yeah, and I also wanted to mention, you know, if that - if your time traveler there ever does succeed, it'd be nice for if he could maybe throw a dollar bill through there to see what shape that comes back in.
 
 [02:13:36] Art Bell:  
-Maybe, maybe a little tiny, tiny little $1 bill. Yeah. Had to be frightening. It was a hell of a story, wasn't it?
+Maybe, maybe a little tiny, tiny little-
+
+[02:13:40] Caller 24 (Mike):  
+Yeah.
+
+[02:13:40] Art Bell:  
+$1 bill.
+
+[02:13:41] Caller 24 (Mike):  
+Yeah.
+
+[02:13:41] Art Bell:  
+That- that'd be frightening. It was a hell of a story, wasn't it?
 
 [02:13:43] Caller 24 (Mike):  
 Oh, it was pretty interesting. Pretty interesting. It's hard to believe. You know, I think it's more likely that it's creating an invisibility effect than time travel, though.
@@ -3993,7 +4011,7 @@ He's from Missouri.
 Missouri, yeah. He's this kid's a smart kid. I also, if he's still listening, and I'm sure he's not, because he's got a million phones. He gave his phone number out over the air. I couldn't believe that. He's going to make a lot of new friends.
 
 [02:49:50] Art Bell:  
-Oh, he's going to make a lot of new friends. I'll try. I mean, I gave him his choice. He didn't have to do that.
+Oh, he's going to make a lot of new friends. That's right. I mean, I gave him his choice. He didn't have to do that.
 
 [02:49:54] Caller 34 (Reluctant Prophet):  
 Perhaps he's going to meet the one friend like Wilbur Norville. You know, the minus of the plus that's going to help him.
@@ -4504,7 +4522,7 @@ No, they said they didn't know, but it was kind of strange, and it's just kind o
 Well, I appreciate it. Is- It is a new story, sir, and I appreciate it.
 
 [03:09:45] Caller 39 (Nan):  
-Okay, watch out for those black 5.0.
+Okay, watch out for those black 5.0s.
 
 [03:09:47] Art Bell:  
 Yes, sir. I've got you. Right.

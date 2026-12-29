@@ -2080,10 +2080,10 @@ Right. On the drug question, he was absolutely right in terms of you need to dea
 Yeah, that, that probably still should not stop you from pursuing both avenues.
 
 [02:24:40] Caller 18 (Midiana):  
-Well, that's true, you know. But you know, if you deal with demand, and supply will dry up economically. Newsweek did have a story about gangs in the military. It's true. Oh yeah,
+Well, that's true, you know. But you know, if you deal with demand, and supply will dry up economically. Newsweek did have a story about gangs in the military. It's true.
 
 [02:24:50] Art Bell:  
-I know. I read it.
+Oh yeah, I know. I read it.
 
 [02:24:52] Caller 18 (Midiana):  
 It was, it was really weird. I'm looking for - if I dialed everything correctly, I signed up for your newsletter. I'm looking forward to the Roswell photos.
@@ -2101,10 +2101,10 @@ So why would we even assume that their sexual organs, whatever they might have o
 Right. Really.
 
 [02:25:23] Art Bell:  
-Well,
+So-
 
 [02:25:23] Caller 18 (Midiana):  
-Someone called in and said, you know, that.
+Well, someone called in and said, you know, that.
 
 [02:25:24] Art Bell:  
 You know, female. Thank you. Female is our perception, right? We define that by the difference - the differences between men and women, human beings, right? But who's to say that a creature from anywhere else would be sexually defined in the same manner we are? That's very presumptuous.

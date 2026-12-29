@@ -763,14 +763,11 @@ Well, how about you, Joel? I mean, you've described for us a lot of these change
 [02:04:12] Joel Garreau:  
 Well, you know, I mean, the we're already seeing things like you know the NBC Nightly News is sponsored by Viagra. You know, think 10 years ago, if somebody had told you that the evening news was going to be sponsored by a product that does what Viagra does, you know, you would have thought that was nuts. You know, one of the reasons, if I'm making any sense to you at all right now, it's because there is a drug called Provigil, which is a prescription drug readily available. You can get it from your doctor, and what it does is it shuts off the human trigger to sleep. And it is-
 
-[02:05:00] Art Bell:  
-And thank God for it.
-
-[02:05:01] Joel Garreau:  
-It's great stuff, you know.
+[02:05:00] Joel Garreau:  
+And thank God for it. It's great stuff, you know.
 
 [02:05:03] Art Bell:  
-Maybe there should be a sponsor on this show.
+Maybe they should be a sponsor on this show.
 
 [02:05:05] Joel Garreau:  
 Yeah, there you go.
@@ -985,8 +982,11 @@ Hi, Art. Hi, Joel. This is from Springfield, Illinois. Hopefully, Art, you had a
 [02:30:31] Art Bell:  
 Thank you.
 
-[02:30:32] Caller 12 (John):  
-Thank you. And Joel, instead of taking pharmaceuticals to enhance memory, call. What do you think about the future holds for implants directly attached to nerve endings? As for example, there's someone in the East Coast that's disabled that he runs his whole house just by thinking, and military pilots directly linked to weapon systems and flight systems. And I'll listen off the air.
+[02:30:32] Joel Garreau:  
+Thank you.
+
+[02:30:33] Caller 12 (John):  
+And Joel, instead of taking pharmaceuticals to enhance memory, call. What do you think about the future holds for implants directly attached to nerve endings? As for example, there's someone in the East Coast that's disabled that he runs his whole house just by thinking, and military pilots directly linked to weapon systems and flight systems. And I'll listen off the air.
 
 [02:30:52] Art Bell:  
 Okay, well, I guess you didn't catch the beginning of the show because that was covered. But you may want to go ahead with that, Joel.

@@ -1643,7 +1643,13 @@ Big theaters. People have no idea how. Oh man, these ships are incredible. All r
 Then comes, even though my background is from Finland, I have to admit that on a sunny summer day, the most beautiful city in Europe has to be Stockholm, Sweden. We sail as we sail into Sweden. We'll sail through hundreds of islands in the Swedish archipelago. So it's important to be up on deck. You can. It feels as if you can literally reach out and touch the farmhouses and the summer houses and the salons and so forth, built right next to the sea in these islands. And the captain will take a very winding course through these islands and go right into the famous harbor of Stockholm.
 
 [01:41:09] Art Bell:  
-We will be at very northern latitudes. Yeah. At that time of year, what should we expect? Is there a lot of light during the day, or?
+We will be at very northern latitudes.
+
+[01:41:12] Paul Niskanen:  
+Yeah.
+
+[01:41:12] Art Bell:  
+At that time of year, what should we expect? Is there a lot of light during the day, or?
 
 [01:41:18] Paul Niskanen:  
 Well, we'll be after midsummer by a month or so, but nevertheless, you can expect it to be light until 10 or 11 at night.
@@ -2885,8 +2891,12 @@ Yeah, I'm kind of ashamed to be calling. As a matter of fact.
 Why?
 
 [02:30:36] Caller 22 (John):  
-Well, I see. The thing is, is all about faith and love, and I really, well. you know, if if somebody who actually knew him were to make himself known and were to call and were to, I mean, if if I were to, hurt actually make myself known, you see, then, you know, there. I mean, what would be the point of faith? You see what I'm saying? Ah, not fully.
+Well, I see. The thing is, is all about faith and love, and I really, well. you know, if if somebody who actually knew him were to make himself known and were to call and were to, I mean, if if I were to, hurt actually make myself known, you see, then, you know, there. I mean, what would be the point of faith? You see what I'm saying?
 
+[02:31:09] Art Bell:  
+Ah, not fully.
+
+[02:31:11] Caller 22 (John):  
 Well,
 
 [02:31:12] Art Bell:  

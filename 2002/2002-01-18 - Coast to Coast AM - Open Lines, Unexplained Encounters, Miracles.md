@@ -1477,7 +1477,7 @@ Now, as cats always do, they chase nothings. Yes.
 However, she jumps up in the air and she grabs something, and it was making an odd noise, like.
 
 [01:40:57] Art Bell:  
-You're kidding. You mean your cat actually got something, and you heard your cat heard it?
+You're kidding. You mean your cat actually got something, and you heard your cat-
 
 [01:41:01] Caller 26:  
 I heard it. I saw it.

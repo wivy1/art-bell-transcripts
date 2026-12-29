@@ -1585,7 +1585,13 @@ Maybe yes, and maybe no. You know, could be business too.
 Think so?
 
 [01:58:10] Gerald Celente:  
-Well, remember the old swine flu vaccines? You know, who knows? And but you know, again, you know, read my lips: no new taxes. They didn't have sex with that woman, Monica Lewinsky. On and on.
+Well, remember the old swine flu vaccines? You know, who knows? And but you know, again, you know, read my lips: no new taxes. They didn't have sex with that woman, Monica Lewinsky.
+
+[01:58:24] Art Bell:  
+Mm-hmm.
+
+[01:58:24] Gerald Celente:  
+On and on, you know.
 
 [01:58:26] Art Bell:  
 You when you began to conclude all of this stuff, you sort of withdrew in a way, didn't you? Became a recluse. People are always accusing me of being a recluse, and you did become a recluse.

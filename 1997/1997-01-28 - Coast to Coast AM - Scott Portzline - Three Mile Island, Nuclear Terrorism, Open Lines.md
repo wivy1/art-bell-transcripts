@@ -2018,7 +2018,13 @@ Yeah, but there's people who call themselves that, though, and
 I know. Well, how do you know? Imitators, imitators, imitators.
 
 [02:17:30] Caller 29:  
-Listen, I have an idea. You know, the EPA is really very ineffective concerning toxic waste. Yes. Well, I thought, why don't we just pay the mafia to dump it properly?
+Listen, I have an idea. You know, the EPA is really very ineffective concerning toxic waste?
+
+[02:17:36] Art Bell:  
+Yes.
+
+[02:17:36] Caller 29:  
+Well, I thought, why don't we just pay the mafia to dump it properly?
 
 [02:17:41] Caller 29:  
 We, you know, I because I'm a very big fan of private sector.
@@ -2108,10 +2114,10 @@ Hi, Stu. Yeah,
 Just a step away from the Three Mile Island program for a minute. I tried to call you last night. Somebody had apparently emailed you about TV program dealing with the essence of the soul.
 
 [02:20:25] Art Bell:  
-That's correct. Yes,
+That's correct.
 
 [02:20:26] Caller 30 (Stu):  
-I think the program he was questioning or wondering about was an episode of In Search of, which was hosted by Leonard Nimoy.
+Yes, I think the program he was questioning or wondering about was an episode of In Search of, which was hosted by Leonard Nimoy.
 
 [02:20:37] Art Bell:  
 Right.

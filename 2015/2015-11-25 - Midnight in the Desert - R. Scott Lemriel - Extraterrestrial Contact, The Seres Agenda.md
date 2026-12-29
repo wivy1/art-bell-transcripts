@@ -2156,7 +2156,13 @@ Do you have a question?
 Oh yeah, I just wanted to salute you. I'm so glad you're back on the air. All right. I actually moved to Pahrump to be your neighbor, and but you moved away. I've just been fascinated by what you do, and I want you to stay skeptical. Okay. I like it better when you're when you ask the hard questions.
 
 [02:23:35] Art Bell:  
-All right. I appreciate the call. Thank you. And look, Scott, I appreciate you coming on, but again, please do me a favor, and if you honestly are communicating with these people, tell them you need their help. Tell them.
+All right. I appreciate the call. Thank you. And look, Scott, I appreciate your coming on, but again,
+
+[02:23:42] R. Scott Lemriel:  
+Thank you.
+
+[02:23:44] Art Bell:  
+Please do me a favor, and if you honestly are communicating with these people, tell them you need their help. Tell them.
 
 [02:23:51] R. Scott Lemriel:  
 Oh. That's a done deal, Art. That's already considered that a done deal.

@@ -560,7 +560,13 @@ All right.
 No, that's a valid approach.
 
 [00:29:48] Art Bell:  
-Oh, I understand. I my question, I think, is if Tesla quit and literally went to the trouble to sabotage and the danger to sabotage an experiment because of the biological implications. Yeah. How did von Neumann imagine there wouldn't be very severe biological implications of you know using these?
+Oh, I understand. I my question, I think, is if Tesla quit and literally went to the trouble to sabotage and the danger to sabotage an experiment because of the biological implications.
+
+[00:30:00] Al Bielek:  
+Yeah.
+
+[00:30:01] Art Bell:  
+How did von Neumann imagine there wouldn't be very severe biological implications of you know using these?
 
 [00:30:07] Al Bielek:  
 No, I can tell you that because we had a number of conversations with him. He did not want to hear about Tesla's fears of the biological side effects. He quite literally ignored it. And Tesla, on hearing this, became quite upset. And he was out of the project. He was still doing other things on his own with his own laboratories. And the story I heard, any many years later, in fact within the last, I'll put it in this frame, in the last five years, someone with access to the files told me says Tesla did not die a natural death in his room. Said he was the victim of an accident, which was set up for him. The story goes that this one morning, literally is I believe the 7th of January, 1943, he left the New Yorker where he was living, drove somewhere across the street walking. He waited for a green light, of course, at the street corner. He got a green light. He started to cross the street in front of some parked, stopped traffic, including a taxi cab. Secret Service or other related personnel held back the other pedestrians while Tesla walked out in the street. And then, there's some kind of a clue or type of conditioning, whatever it was. The taxi driver slammed foot down on the power and plowed right into Tesla, knocked him over the back of the taxi cab, and he came crashing down on the pavement in the back of the cab. My God! Speeding away.
@@ -1181,7 +1187,13 @@ Oh yeah, those below deck were shielded from the effects of the radiation. Conse
 But you-they must have talked and talked and talked to you to try to.
 
 [01:12:47] Al Bielek:  
-Oh yes, oh yes. Scuttlebutt went for the entire Navy from Philadelphia around the world that something really weird had happened in the Philadelphia Harbor that day. Right. And of course the Navy had quite a problem suppressing this. It became classified, top secret. The whole project was already classified, and they put everybody into quarantine. And they then later on, as the letters show, General Hoover got into the act as well as others to declare this thing top secret, bury the whole thing, and turn the ship's log over to Admiral Hillenkoetter. What? The well, he became the first director of MJ-12, and they wanted to bury what was in the log. Now, when the ship was given to the Greeks in 1951, by maritime law they must have the log of the ship. They did have it. It was given to them, minus every page prior to January 1, 1944.
+Oh yes, oh yes. Scuttlebutt went for the entire Navy from Philadelphia around the world that something really weird had happened in the Philadelphia Harbor that day.
+
+[01:12:58] Art Bell:  
+Right.
+
+[01:12:59] Al Bielek:  
+And of course the Navy had quite a problem suppressing this. It became classified, top secret. The whole project was already classified, and they put everybody into quarantine. And they then later on, as the letters show, General Hoover got into the act as well as others to declare this thing top secret, bury the whole thing, and turn the ship's log over to Admiral Hillenkoetter. What? The well, he became the first director of MJ-12, and they wanted to bury what was in the log. Now, when the ship was given to the Greeks in 1951, by maritime law they must have the log of the ship. They did have it. It was given to them, minus every page prior to January 1, 1944.
 
 [01:13:42] Art Bell:  
 No kidding. Now, it was a disaster, a biological disaster.
@@ -1622,7 +1634,13 @@ Yes. Well, I mean, not like you know something random, but I mean, multicolored 
 I've got you.
 
 [01:38:33] Caller 9 (Eric):  
-And, and such. And amongst, and it was allegedly sent by this Carl Allen. Sometimes he called himself Carlos Allende. And among other things in that book was the story of the Philadelphia Experiment. He claimed to be a crew member on this on the ship on one of the experiments, anyway. Right. And you know he.
+And, and such. And amongst, and it was allegedly sent by this Carl Allen. Sometimes he called himself Carlos Allende. And among other things in that book was the story of the Philadelphia Experiment. He claimed to be a crew member on this on the ship on one of the experiments, anyway.
+
+[01:38:53] Art Bell:  
+Right.
+
+[01:38:54] Caller 9 (Eric):  
+And, um, you know, he-
 
 [01:38:56] Art Bell:  
 And so you wanted to know if he had ever heard or knows anything about this?
@@ -1883,19 +1901,25 @@ Well, with respect to the Apollo program, there are only a very few that have be
 That's true. But several of your guests have talked about bases on the backside.
 
 [01:49:48] Art Bell:  
-Well, they speculate about that.
+Well, they speculate about that, yeah.
 
 [01:49:49] Caller 16 (Sterling):  
-Yeah. That's true. I was wondering if many if any of the personnel would like to call in and talk to you about it.
+That's true. I'm just wondering if many, if any of the personnel would like to call in and talk to you about it.
 
 [01:49:55] Art Bell:  
-I see. All right. Well, maybe we'll do that one morning. I'm personally leaning toward the confession line first, but that's true. Well, we'll get to a moon line. Why not? What the hell?
+I see. All right. Well, maybe we'll do that one morning. I'm personally leaning toward the confession line first, but-
+
+[01:50:03] Caller 16 (Sterling):  
+That's true.
+
+[01:50:04] Art Bell:  
+Well, we'll get to a moon line. Why not? What the hell?
 
 [01:50:06] Caller 16 (Sterling):  
-Sure. Thanks. All right.
+Sure. Thanks.
 
 [01:50:07] Art Bell:  
-You're welcome. Wildcard line, you're on the air. Hi.
+All right. You're welcome. Wildcard line, you're on the air. Hi.
 
 [01:50:11] Caller 17 (Jerry):  
 Hi.

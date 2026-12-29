@@ -46,7 +46,13 @@ I was young. Yeah. Okay. All right. So you're really good at this. I know. I gue
 Well, there are a couple of things that we assume about dreaming. One is that we dream to prepare ourselves for whatever is coming next in life. There's a developmental aspect, a preparation aspect. That's why there's a lot of skill rehearsal, and a lot of sort of futurescapes in our dreams. So that's one thing that's going on.
 
 [00:07:38] Art Bell:  
-Are you? Excuse me. I'm sorry. Are you alluding to the next life?
+Are you- are- are you-
+
+[00:07:39] Gillian Holloway:  
+And we- I'm sorry?
+
+[00:07:40] Art Bell:  
+Excuse me. I'm sorry. Are you alluding to the next life?
 
 [00:07:45] Gillian Holloway:  
 No, although that would that's probably the case in people who are getting close to death or closer to the end of you know their transition. Yeah, they'll be dreaming about the next life and about their death.
@@ -88,10 +94,10 @@ Certainly, a lot of my dreams have been clusters. No question about that.
 Yeah.
 
 [00:11:13] Art Bell:  
-I'm going to tell you about one, despite my thinking I probably ought not.
+I'm going to tell you about one, despite my thinking I probably ought not, and-
 
 [00:11:20] Gillian Holloway:  
-And those are the best kind.
+Well, those are the best kind.
 
 [00:11:22] Art Bell:  
 Really? Okay. Well, so here it was. This just happened like a couple days ago, and I was having this dream, and I was sitting somewhere. I don't remember where, but what I do remember is some big fat dude came along and planted his butt on my hand, and I was saying, "Hey, that's my hand." I'm yanking on my hand, right? Trying to pull it out from under his butt, but it's big and it's heavy, and I can't get it out. And that's the instant I woke up, and with one last tug, I pulled my right hand out from under my butt. Interpret that one, Gillian. And I was laughing. I told my wife. She was cracking up.
@@ -549,7 +555,7 @@ Oh well, you'd be wrong.
 Of course, I would.
 
 [00:39:48] Gillian Holloway:  
-Yeah, yeah,
+Yeah, yeah, dreams of-
 
 [00:39:49] Art Bell:  
 They do, huh?
@@ -1502,10 +1508,10 @@ So, once again, Doctor Gillian Holloway and our caller. Caller?
 Yeah, Gillian.
 
 [01:36:36] Gillian Holloway:  
-Hi.
+Hi. Yeah.
 
-[01:36:37] Caller 7 (Dino):  
-Yeah. Yeah, I guess just one more thing to talk, you know, about is a is there any way to like control your dreams? It's not like I've really attempted to, you know, do any like controlling of what I actually dream of. But you know, I've taken the easy way out and put headphones on and just, you know, put it aside. You know,
+[01:36:36] Caller 7 (Dino):  
+Yeah, I guess- yeah, I guess just one more thing to talk, you know, about is a is there any way to like control your dreams? It's not like I've really attempted to, you know, do any like controlling of what I actually dream of. But you know, I've taken the easy way out and put headphones on and just, you know, put it aside. You know,
 
 [01:36:57] Art Bell:  
 I guess he's asking is, can you be a director? Is there something you can do prior to sleep that would allow you to sort of say, all right, you know what, tonight I'm going to have a dream about telling my boss off the way I've always wanted to?
@@ -1703,13 +1709,13 @@ Hello. Okay. Art, I can totally relate to your frustration dreams. The one that 
 Oh, oh, oh. The sexual aspect. Yes. Yes.
 
 [01:47:02] Caller 11 (Richard):  
-Yeah. Yeah. I could totally relate to that. It happens every time. Like a curse.
+Yeah. Yeah. I could totally relate to that. It happens every time. Like a curse. But anyway-
 
 [01:47:08] Art Bell:  
 It is like a curse, actually.
 
-[01:47:10] Caller 11 (Richard):  
-I wake up like what?
+[01:47:11] Caller 11 (Richard):  
+And I wake up like, what? Why?
 
 [01:47:12] Art Bell:  
 There's got to be a medical. There's got to be a some kind of medical explanation for it.
@@ -2220,8 +2226,8 @@ Hide behind the chainsaw.
 [02:12:40] Caller 16 (Andrew):  
 Yeah, I, you know, I don't know if this is a stress-induced dream. Like I said, I have it every few months, but it's always typically the same. You know where I discover the secret passage leads into the attic, holes in the roof, and creatures living up there.
 
-[02:13:02] Gillian Holloway:  
-Huh.
+[02:13:04] Gillian Holloway:  
+Uh-huh.
 
 [02:13:04] Caller 16 (Andrew):  
 Any comments on- Art?
@@ -2313,8 +2319,8 @@ I've never even heard of that, doctor. Can you do that? Dreams within dreams wit
 [02:16:13] Gillian Holloway:  
 Oh sure, sure, yeah. Well, one of the things that'll help you is if you can keep a dream journal. That's going to calm down the chaos effect, and we do know that a lot of times when your mind is trying to address a stress or solve a puzzle or get you prepared for something. It will focus in different dramas, different little movie vignettes. But you're working out the same problem over and over again. Whether you're falling off a cliff, or drowning, or the elevator doesn't stop and you crash, doesn't matter what the drama is. You're working on the same problem. So I wouldn't be too disturbed about that collapsing drama movie that you find yourself in. But try to look at the symbolism and whether there's just too much going on, or whether there's a lot of chaos, or things feel out of control, or whether you're the lone ranger heroic person in your family or group.
 
-[02:17:07] Caller 17:  
-What was that? That's what it was. I mean, it got to a point where, like, some we were sitting in a restaurant and I was sitting with my sister and my mom, and these guys came in, and they one of them like smacked my sister, and it turned into like this heroic kind of I don't know what to say is like a Superman kind of thing, but it was weird. I mean, like I remember every part of this whole dream, and that's the weird thing. It's been bothering me ever since.
+[02:17:06] Caller 17:  
+Well, it was that. That's what it was. I mean, it got to a point where, like, some we were sitting in a restaurant and I was sitting with my sister and my mom, and these guys came in, and they one of them like smacked my sister, and it turned into like this heroic kind of I don't know what to say is like a Superman kind of thing, but it was weird. I mean, like I remember every part of this whole dream, and that's the weird thing. It's been bothering me ever since.
 
 [02:17:39] Art Bell:  
 So he's it's a hero dream. I get it.

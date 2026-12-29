@@ -346,7 +346,13 @@ Yes.
 Now, being that we're compartmentalized, I have no personal knowledge of how successful the time portal, per se, was. Again, people who had worked with the time portal tell us that was stable, that was usable.
 
 [00:19:45] Art Bell:  
-Meaning, you could travel in time. Meaning, physically travel to another time.
+Meaning, you could travel in time.
+
+[00:19:47] Preston Nichols:  
+Yeah.
+
+[00:19:47] Art Bell:  
+Meaning, physically travel to another time.
 
 [00:19:50] Preston Nichols:  
 Okay. Now, the newer quantum theories, even those theories appearing in Scientific American, are saying that there are multiple realities where time is different, and because of the multiple realities, all time does coexist, and it's possible to move from point A to point B in time. And they're saying even it's possible to go into the future, which has a lot to say about is the future predestined or isn't it?
@@ -518,7 +524,7 @@ We know that there's a particle accelerator out at Montauk as well.
 Uh huh. Is there anything else at Montauk that would justify that kind of a power to it on the ground, above ground? In other words,
 
 [00:28:27] Preston Nichols:  
-It's a bunch of derelict buildings. Nichols. One building is being used as essentially the state park police cop lives there. Now, what the hell is he going to use that kind of power?
+No, it's just, it's a bunch of derelict buildings. One building is being used as essentially the state park police cop lives there. Now, what the hell is he going to use that kind of power?
 
 And secondly, there's a state of New York Parks Commission maintenance garage, motor pool maintenance garage. They have this one garage with these three huge transformers. I've heard anywhere from one and a half megawatts to ten megawatts going in. Now, even if they put in a megawatt of power, there'd be enough heat created to burn that building down.
 
