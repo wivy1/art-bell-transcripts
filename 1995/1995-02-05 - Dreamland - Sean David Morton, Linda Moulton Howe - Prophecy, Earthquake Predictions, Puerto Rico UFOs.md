@@ -944,11 +944,14 @@ Okay, I follow you. I want to get back to the phones. We've got so many people o
 [01:25:54] Caller 6 (Alan):  
 Hi, this is Alan from Modesto.
 
+[01:25:56] Art Bell:  
+Well-
+
 [01:25:56] Sean David Morton:  
 Hi, Alan.
 
 [01:25:57] Caller 6 (Alan):  
-Hey, how's it going? I'm listening to you on KMJ out of Fresno.
+Hey, how's it going? I'm listening to you on KMH out of Fresno.
 
 [01:26:01] Art Bell:  
 KMJ.
@@ -1048,8 +1051,8 @@ Exactly, who have nuclear weapons, who have delivery systems, and he says that. 
 [01:29:52] Art Bell:  
 Which is one of your predictions. First-time- first-time-
 
-[01:29:56] Sean David Morton:  
-A major prediction.
+[01:29:54] Sean David Morton:  
+Which is a- a major prediction. A major-
 
 [01:29:56] Art Bell:  
 All right, all right, all right, all right. We got to go to the phones. First-time caller line. You're on the air with Sean David Morton.

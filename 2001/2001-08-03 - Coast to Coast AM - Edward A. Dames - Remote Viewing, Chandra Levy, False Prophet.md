@@ -1011,7 +1011,7 @@ Most victims do know their killers. Most murders are done. At least it used to b
 I don't have that much experience with murder, Art, and so I'm not in a position at this juncture to know. Although I have been advised by some of the best police officers in the United States, veteran police officers who are decorated veterans of, who have advised me on what to do and what not to do, in terms of being legally correct on these issues. No,
 
 [01:13:46] Art Bell:  
-Sure. Well, most murder is the majority of murder murders are crimes of passion of some sort or another, and you don't have a lot of passion generally about a stranger. So I think most murders probably are known to their victims. That's just my guess. You know, I'm not a detective, but I think that's what I've heard. Maybe I heard that on Law & Order. I don't know. Anyway, Ed, there's a whole lot of other stuff that I want to ask you about tonight. I sat straight up about a week ago, or maybe a little longer than a week, when all of a sudden there was news of a satellite find of possibly the Amelia Earhart wreck in either shallow water or near an island. And I sat straight up because I remembered that you had said something just like that-that it wasn't really in deep water, that it was fairly shallow. You said that, right?
+Sure. Oh, sure. Well, most murders- the majority of murders are crimes of passion of some sort or another, and you don't have a lot of passion generally about a stranger. So I think most murders probably are known to their victims. That's just my guess. You know, I'm not a detective, but I think that's what I've heard. Maybe I heard that on Law & Order. I don't know. Anyway, Ed, there's a whole lot of other stuff that I want to ask you about tonight. I sat straight up about a week ago, or maybe a little longer than a week, when all of a sudden there was news of a satellite find of possibly the Amelia Earhart wreck in either shallow water or near an island. And I sat straight up because I remembered that you had said something just like that-that it wasn't really in deep water, that it was fairly shallow. You said that, right?
 
 [01:14:39] Edward A. Dames:  
 Yeah, that's correct. Yeah, that's correct. That was work that I did at a former company that I have left since departed from, and that work was placed Amelia Earhart wreckage off of the not the atoll that you see on in the recent press, which is Gardner Island, the island itself has undergone a number of name changes in the last 100 years or so. We placed my team of viewers at the time placed this Amelia Earhart wreckage off of the an atoll called Kuria, right next to Abemama Atoll, which is about south of Tarawa, in the island nation of Kiribati.
@@ -1346,7 +1346,13 @@ Yes.
 Yeah. Okay, I'm with you.
 
 [01:44:36] Edward A. Dames:  
-NASA has an object, SG344. Friends of mine connected with NASA gave me this the other day, and they think that this is way out in space and it's rotating. The sun is reflecting off the- they're not sure what this is. Is it the Apollo 12 third stage rocket body, or is it an asteroid? And so they have a big to-do now. What is this thing? As a remote viewer, even the basic trained remote viewer, even with a Mindazzle, somebody using Mindazzle for a week, they could be given this as a blind target and be able to sketch whether that is the Apollo third stage rocket body or an asteroid.
+NASA has an object, SG344.
+
+[01:44:39] Art Bell:  
+Mm-hmm.
+
+[01:44:39] Edward A. Dames:  
+Friends of mine connected with NASA gave me this the other day, and they think that this is way out in space and it's rotating. The sun is reflecting off the- they're not sure what this is. Is it the Apollo 12 third stage rocket body, or is it an asteroid? And so they have a big to-do now. What is this thing? As a remote viewer, even the basic trained remote viewer, even with a Mindazzle, somebody using Mindazzle for a week, they could be given this as a blind target and be able to sketch whether that is the Apollo third stage rocket body or an asteroid.
 
 [01:45:17] Art Bell:  
 Is this something in orbit, apparent orbit, or is it where is it?
