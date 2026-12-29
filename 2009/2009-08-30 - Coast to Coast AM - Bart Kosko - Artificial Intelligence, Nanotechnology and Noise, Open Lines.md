@@ -328,7 +328,13 @@ And in particular, it had the Pinocchio complex. I must admit, I had to watch th
 Well, I mean that's movies, but it was still a. I thought it was pretty cool story anyway. You obviously don't. That's all right.
 
 [00:45:31] Bart Kosko:  
-Well, I have to. It's an odd thing because my novel Nanotime that you mentioned grew out of in effect a rival film effort. So I'm biased here. Many, many years ago, the director Oliver Stone had read my book Fuzzy Thinking and got to know him, and he called me up and asked me to write a treatment because he heard that Stanley Kubrick was making the movie AI, and he wanted to consider doing a rival machine intelligence movie, and asked me to design a treatment, a basic pre-script kind of thing. And the idea was a World War III in 2030 that had chips and brains and those things. And we tried quite valiantly to get that thing funded, but at the time we couldn't, and the special effects weren't there. So I wrote it as a novel. So I am biased in that regard.
+Well, I have to. It's an odd thing because my novel Nanotime that you mentioned grew out of in effect a rival film effort. So I'm biased here. Many, many years ago, the director Oliver Stone had read my book Fuzzy Thinking and got to know him, and he called me up and asked me to write a treatment because he heard that Stanley Kubrick was making the movie AI, and he wanted to consider doing a rival machine intelligence movie, and asked me to design a treatment, a basic pre-script kind of thing.
+
+[00:46:00] Art Bell:  
+I see.
+
+[00:46:00] Bart Kosko:  
+And the idea was a World War III in 2030 that had chips and brains and those things. And we tried quite valiantly to get that thing funded, but at the time we couldn't, and the special effects weren't there. So I wrote it as a novel. So I am biased in that regard.
 
 [00:46:14] Art Bell:  
 Okay, well that answers that. I mean, otherwise it was a great movie. So AI in computer science, this is different than AI in engineering, yes?

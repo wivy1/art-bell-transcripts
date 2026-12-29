@@ -323,7 +323,7 @@ We can do it for each other. So, Art, don't listen for just this one night. Let 
 Well, Dannion, you've got to be right, Dannion, because if you're,
 
 [00:34:19] Dannion Brinkley:  
-I'm lying in this damned hospital bed, Art, with my brain stop bleeding. I'm going to get up. I'm waiting for the blood clots to pass my heart, so I don't slur my speech or make me stumble around. I have to get back up and start again in life, but with a deeper sense of commitment, a more devoted brotherhood to the people that listen to me, that listen that I've helped in their lives, and that they return that love to me, and that it is changing me. And you and millions of people, there were hundreds of thousands of responses from everywhere. Aren't it didn't ten people? They were packing in everywhere.
+I'm lying in this damned hospital bed, Art, with my brain stop bleeding. I'm going to get up. I'm waiting for the blood clots to pass my heart, so I don't slur my speech or make me stumble around. I have to get back up and start again in life, but with a deeper sense of commitment, a more devoted brotherhood to the people that listen to me, that listen that I've helped in their lives, and that they return that love to me, and that it is changing me. And you and millions of people, there were hundreds of thousands of responses from everywhere, everywhere, Art. It didn't ten people? They were packing in everywhere.
 
 [00:35:03] Art Bell:  
 One more thing: when you get back up, it'll be with a slower schedule, Dannion.
@@ -926,7 +926,13 @@ So you're sort of slumming in the 20th, huh?
 There you go. Actually, I'm from the 21st century, or the 21st century, the year 2072, and I worked at Area 51, or I guess you would say I will work at Area 51, which at that time is the nation's capital. There's a series of catastrophes that will occur, and I don't want to create a paradox by saying too much. But some events occur around the turn of the century in the eastern part of the country. Things happen where the government of the United States has to relocate.
 
 [01:00:47] Art Bell:  
-Now, now bear in mind that you're on the air right now, Washington, D.C., on WWRC. I mean, they're all listening to you. So, yes, that's why I have to be very careful. Please be very careful. Yes. So you're saying around the turn of the century, around 2000, something is going to happen.
+Now, now bear in mind that you're on the air right now, Washington, D.C., on WWRC. I mean, they're all listening to you. So-
+
+[01:00:53] Caller 2:  
+Yes, that's why I have to be very careful with what I'm saying.
+
+[01:00:55] Art Bell:  
+Please be very careful. Yes. So you're saying around the turn of the century, around 2000, something is going to happen.
 
 [01:01:01] Caller 2:  
 Yeah, I don't want to get into any more in that, but I worked as an aide for the office of the president at Area 51, and in that time, in 2072, the reason Area 51 was picked to be the capital of the United States, and for that matter, basically a one-world government is set up with the United States leading that effort.
@@ -989,7 +995,13 @@ Well, I am, but here's the beauty of it. When I'm on the phone with you talking,
 That's right. And so let me ask you this: Is there something minor but very specific that you can give us that's going to happen in the near term future that we can watch for and say, "Aha, the guy from 2072 called it."
 
 [01:03:47] Caller 2:  
-Yeah, we're going to have probably about March of this coming winter. Yes. Southern California and Arizona are going to suffer severe flooding as a result of the El Nino that's building. And in 1999, the winter of 1999, there's going to be a major, devastating earthquake in Southern California.
+Yeah, we're going to have probably about March of this coming winter.
+
+[01:03:53] Art Bell:  
+Yes.
+
+[01:03:54] Caller 2:  
+Southern California and Arizona are going to suffer severe flooding as a result of the El Nino that's building. And in 1999, the winter of 1999, there's going to be a major, devastating earthquake in Southern California.
 
 [01:04:13] Art Bell:  
 Wait a minute! That was the winter of '99.
@@ -1811,7 +1823,13 @@ And one Sunday morning, a guy came up with a new car-a little Austin-Healey Spri
 Oh my!
 
 [01:30:24] Caller 8:  
-It's kind of a laser shooting up just above the tree line. Yeah. And I was sitting on the black on the back, and I could see it all. And this guy came down in the clearing and made a U turn real quick, kind of did a fishtail.
+It's kind of a laser shooting up just above the, above the tree line.
+
+[01:30:28] Art Bell:  
+Yeah.
+
+[01:30:29] Caller 8:  
+And I was sitting on the black on the back, and I could see it all. And this guy came down in the clearing and made a U turn real quick, kind of did a fishtail.
 
 [01:30:35] Art Bell:  
 This would be our MIB, I presume.
@@ -3962,7 +3980,19 @@ I just wanted to say a couple things about the fellow who called and was so scar
 Yes.
 
 [02:52:31] Caller 33:  
-It's often hard to tell who's telling the truth and who's not telling the truth. I know. But I'm going, and I was talking myself out of believing that he was for real because he was sort of too scary.
+It's often hard to tell who's telling the truth and who's not telling the truth.
+
+[02:52:35] Art Bell:  
+I know.
+
+[02:52:36] Caller 33:  
+But I'm going, and I was talking myself out of believing that he was for real-
+
+[02:52:41] Art Bell:  
+Yep.
+
+[02:52:41] Caller 33:  
+Because he was sort of too scary.
 
 [02:52:43] Art Bell:  
 Yep.
@@ -4292,7 +4322,7 @@ Yeah. Hi. I was wondering, did you- you got to hear that 1-minute interval of be
 Well, actually, the call. What Art said is is what happened. The call was completed. He screamed, and then the line went dead. And there was even another phone caller after that. I think an open line caller, and he was talking for a while. And it was during that call that I think Art realized that we weren't broadcasting.
 
 [03:05:32] Caller 36 (Mike):  
-Right. No. What? Yeah. I understand that. I was just getting at during that one minute. We, you know, when Art replayed what the network had on tape, we got to hear the caller who was you know disturbed, what he had to say until that instant when it was cut off for us. But you still got to hear another minute of that phone call.
+Right. No, what I- yeah, I understand that. I was just getting at during that one minute. We, you know, when Art replayed what the network had on tape, we got to hear the caller who was you know disturbed, what he had to say until that instant when it was cut off for us. But you still got to hear another minute of that phone call.
 
 [03:05:51] Mark Ehrman:  
 Yeah. It's hard to say how much more of that there was, but yeah, probably about a minute.

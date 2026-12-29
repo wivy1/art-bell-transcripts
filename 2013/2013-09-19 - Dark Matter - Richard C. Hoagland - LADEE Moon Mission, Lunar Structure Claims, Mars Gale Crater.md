@@ -2468,11 +2468,14 @@ There's no way that's natural.
 [02:25:10] Richard C. Hoagland:  
 It only takes one white crow. Art, you have just officially confirmed the presence of an ancient technological civilization on Mars.
 
-[02:25:25] Art Bell:  
-Oh darn it! Have I really done that? I mean, hundreds.
+[02:25:26] Richard C. Hoagland:  
+And we have hundreds.
 
-[02:25:29] Richard C. Hoagland:  
-I've got so many damn images. I've been spending months trying to write part 2 of the One White Crow series because I've got too many examples, and I'm trying to distill the best context.
+[02:25:26] Art Bell:  
+Oh darn it! Have I really done that? I mean,
+
+[02:25:28] Richard C. Hoagland:  
+We have hundreds. I've got so many damn images. I've been spending months trying to write part 2 of the One White Crow series because I've got too many examples, and I'm trying to distill the best context.
 
 [02:25:41] Art Bell:  
 All right, this is undeniable in the sense that there is no way this is natural. Picture number 9. There is no way it's natural. The only thing I can do is say, Richard, are you sure this was not somehow from our spacecraft or previous spacecrafts or whatever?

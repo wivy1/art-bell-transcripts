@@ -643,8 +643,11 @@ Cell phones.
 [00:56:10] Art Bell:  
 Cell phones. No, no on cell phones. I don't think so. There are analog cell phones, more digital now than analog, and so you would get a mix of all kinds of things. But I don't. You would certainly wouldn't get interaction.
 
-[00:56:27] Barbara McBeath:  
-That's correct. That's right. And most of the EVPs, some of them are just as clear and louder than we are.
+[00:56:27] Brendan Cook:  
+That's correct.
+
+[00:56:28] Barbara McBeath:  
+That's right. And most of the EVPs, some of them are just as clear and louder than we are.
 
 [00:56:37] Art Bell:  
 That's another good point. Now, this is always done with a recorder. And what kind of recorder do you use?
@@ -1163,7 +1166,13 @@ I don't know what I'm laughing at. Just, I guess maybe just that I managed to he
 And they're corresponding with each other.
 
 [01:33:19] Art Bell:  
-Now, what that indicates is contemporary dialogue. That indicates interaction. That indicates consciousness, awareness. It indicates interactivity. Wow. That's correct. Oh my goodness. There's a lot to be said about that one. Okay, folks, one more time.
+Now, what that indicates is contemporary dialogue. That indicates interaction. That indicates consciousness, awareness. It indicates interactivity. Wow.
+
+[01:33:32] Brendan Cook:  
+That's correct.
+
+[01:33:32] Art Bell:  
+So, oh my goodness. There's a lot to be said about that one. Okay, folks, one more time.
 
 [01:33:38] EVP recording:  
 Yes.
@@ -1541,7 +1550,13 @@ That's correct.
 In baby letters, lowercase G-I-S at ghost pix. That's P-I-X dot com. All right, number eleven.
 
 [01:56:41] Brendan Cook:  
-All right. Well, this one I almost kind of got a little bit creeped out by this. It was in the private residence. The last few of these voices have been recorded with the children in it. Yeah. And you'll hear the same woman describing. In fact, she says exactly these words. She says, "This room is always cold, and if you just walk in here, it's cold. I don't like this room. Every time I've slept in here, I've had nightmares." Now you'll hear that in this clip, and right after she says that, a child will say, "Go to bed."
+All right. Well, this one I almost kind of got a little bit creeped out by this. It was in the private residence. The last few of these voices have been recorded with the children in it.
+
+[01:56:53] Art Bell:  
+Yeah.
+
+[01:56:53] Brendan Cook:  
+And you'll hear the same woman describing. In fact, she says exactly these words. She says, "This room is always cold, and if you just walk in here, it's cold. I don't like this room. Every time I've slept in here, I've had nightmares." Now you'll hear that in this clip, and right after she says that, a child will say, "Go to bed."
 
 [01:57:13] Art Bell:  
 Oh my!
@@ -2342,7 +2357,19 @@ This is Matt from Southern California, Upland.
 Yes, sir.
 
 [02:42:51] Caller 9 (Matt):  
-I had two suggestions for the guests tonight. One was being holes, like try recording in holes, because of that one you've got with like was probably the most crazy thing I've ever heard, with like what sounds like hell almost the Siberian one or whatever. Oh. Yes. And the other one would be like my a friend of mine lives in a house. It used to be like a hospital back like from the way way old days. I forgot the exact date, but and it's proven haunted. Like we've seen some crazy or like had some crazy experiences in there. Just been oh man, it's weird. But I'm thinking like just because of the hospital, many people have died in there and stuff. You know. It'd be really interesting.
+I had two suggestions for the guests tonight. One was being holes, like try recording in holes, because of that one you've got with like was probably the most crazy thing I've ever heard, with like what sounds like hell almost the Siberian one or whatever.
+
+[02:43:05] Art Bell:  
+Oh.
+
+[02:43:05] Caller 9 (Matt):  
+And, uh, what?
+
+[02:43:06] Art Bell:  
+Yes.
+
+[02:43:07] Caller 9 (Matt):  
+And the other one would be like my a friend of mine lives in a house. It used to be like a hospital back like from the way way old days. I forgot the exact date, but and it's proven haunted. Like we've seen some crazy or like had some crazy experiences in there. Just been oh man, it's weird. But I'm thinking like just because of the hospital, many people have died in there and stuff. You know. It'd be really interesting.
 
 [02:43:32] Barbara McBeath:  
 Right now, we are actually working on securing an investigation in a hospital.

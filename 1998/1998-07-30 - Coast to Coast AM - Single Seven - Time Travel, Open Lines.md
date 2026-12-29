@@ -631,10 +631,7 @@ Yes.
 Yes, it's a tachyon type of plasma device that you're bombarded with.
 
 [00:33:01] Art Bell:  
-That would make sense.
-
-[00:33:03] Art Bell:  
-All right, let's go to the phones and see what we get. First-time caller line, you're on the air with Single Seven. Hi.
+That would make sense. All right, let's go to the phones and see what we get. First-time caller line, you're on the air with Single Seven. Hi.
 
 [00:33:10] Caller 1 (Jack):  
 Hello, Art. Hello, Single.

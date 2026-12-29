@@ -427,7 +427,13 @@ Oh yeah, you know, at first you're thinking, my God, you know, is this happening
 Right, not possible, I guess, huh?
 
 [00:32:08] Preston Dennett:  
-I haven't been able to do it. But you want to- What I did was able to do is go to a distant location, and look at it and like, wow, you know, I didn't expect this to look like this. It was a location near my house which I'd never been to.
+I haven't been able to do it. But you want to- What I did was able to do is go to a distant location, and look at it and like, wow, you know, I didn't expect this to look like this. It was-
+
+[00:32:20] Art Bell:  
+So-
+
+[00:32:20] Preston Dennett:  
+You know, a location near my house which I'd never been to.
 
 [00:32:22] Art Bell:  
 Yes.
@@ -1138,7 +1144,19 @@ Oh yeah.
 Oh.
 
 [01:13:48] Preston Dennett:  
-Yeah, but I think the higher you go, it starts to permeate the atmosphere. It starts to glow and sparkle in a way that you're like, all right, there's this is like the source. You know, I went to the light. I'm like, all right, I want to try the light. I did that. I basked in it. I'm like, wow, this is lovely. You know, I love, but it was kind of like a sauna. You know, it's like beautiful, lots of love. You know, it was great.
+Yeah, but I think the higher you go, it starts to permeate the atmosphere. It starts to glow and sparkle in a way that you're like, all right, there's this is like the source. You know, I went to the light. I'm like, all right, I want to try the light.
+
+[01:14:06] Art Bell:  
+Right.
+
+[01:14:06] Preston Dennett:  
+I did that. I basked in it. I'm like, wow, this is lovely. You know, I love, but it was kind of like a sauna. You know, it's like beautiful-
+
+[01:14:13] Art Bell:  
+Sauna.
+
+[01:14:13] Preston Dennett:  
+Lots of love. You know, it was great.
 
 [01:14:15] Art Bell:  
 A sauna. Okay.

@@ -1549,6 +1549,9 @@ Well, a soul, as in a separate energy, ethereal identity,
 [02:20:38] Art Bell:  
 Something that survives physical death.
 
+[02:20:39] Ronald Klatz:  
+Or-
+
 [02:20:42] Ronald Klatz:  
 I don't know. I really don't know. I believe in God. I believe that there is a certain that there's a place for every human being, and we have a role to fulfill. And I like to believe that there may, in fact, be something beyond this physical existence, though I don't have any clue what that might be, and I haven't seen much evidence to convince me that there is much else.
 

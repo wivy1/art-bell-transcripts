@@ -2059,7 +2059,13 @@ I just told you.
 You just told me. Yeah, but
 
 [02:09:26] Joseph DeLouise:  
-It's transmitting. It could transmit for a block, a half a mile. Oh, yeah. Little electrical impulses. They know.
+It's transmitting. It could transmit for a block, a half a mile.
+
+[02:09:32] Art Bell:  
+Oh.
+
+[02:09:32] Joseph DeLouise:  
+Yeah. Little electrical impulses. They know.
 
 [02:09:39] Art Bell:  
 That's really interesting.

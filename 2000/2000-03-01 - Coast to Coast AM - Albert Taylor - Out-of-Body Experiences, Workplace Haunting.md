@@ -218,10 +218,16 @@ This is exactly what I was thinking.
 Oh. Now, how much notice did you give?
 
 [00:28:33] Caller 1:  
-I gave them a month because there's no one. There's
+I gave them a month because there's no one. There's only three-
 
 [00:28:35] Art Bell:  
-Only. You gave them a month, man. You could be dead a hundred times in a month. I mean, you could have a machine. You know, I've seen the movies. A drilling machine with a half-inch drill is going to come right down, go right through your belly.
+You gave them a month?
+
+[00:28:37] Caller 1:  
+Right.
+
+[00:28:37] Art Bell:  
+Man, you could be dead a hundred times in a month. I mean, you could have a machine. You know, I've seen the movies. A drilling machine with a half-inch drill is going to come right down, go right through your belly.
 
 [00:28:48] Caller 1:  
 And that, ironically, that's what I run is all mills. Just kidding. There's only three of these mills in Indiana, and I happen to be one. And one. Oh, jeez. And I happen to be one of very few people know how to run them. That's why I gave them a month so they could find somebody.
@@ -1629,10 +1635,10 @@ That's true.
 So I put it in there, and that was the best thing I've ever done because you and I would not be speaking if I hadn't done that. But AOL was going to cut off my email account because I couldn't pay them, even. And I'm sitting there, and all I had was I had a little. I just gotten back from a little bit a tour, a California tour, book signing tour, where I spent literally my last bit of savings that I had to go around and speak at Barnes and Noble and these different bookstores all over the place. And I spoke at this one little tiny little bookstore in Fresno, I believe it was Fresno, California, where it was about maybe 25 people or so there. This woman jumped up in the middle of my lecture, which was real strange, and interrupted the lecture and started telling me about a party she was going to. And I listened to her for a while, and then that trip ended. And and I thought nothing of that lady jumping up and doing that. And I was kind to her, and I gave her a book, and she left. So I came home, and two months later, I was sitting here with all these eviction notices and all that. And I sat there because now this is where the spiritual part comes in. I know beyond a shadow of a doubt, and it has nothing to do with my belief, Art. I know that I have had experiences out of body in my soul with a non-physical entity that I think is like an angel. I and and it's not about me trying to convince anybody. That is a part of my reality now, and it was something that I literally ran from. I did not want to believe that.
 
 [01:36:44] Art Bell:  
-Jay, what do we know about angels? What
+Jay, what do we know about angels?
 
 [01:36:46] Albert Taylor:  
-Do we know?
+What do we know?
 
 [01:36:47] Art Bell:  
 Yeah. In other words, I've seen all the Christopher Walken movies.

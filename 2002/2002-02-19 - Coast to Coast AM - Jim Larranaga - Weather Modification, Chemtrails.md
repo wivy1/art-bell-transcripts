@@ -428,7 +428,13 @@ No, late 1950s, close to 1957 in that area. Then by mid 1960s, during the Vietna
 Popeye.
 
 [00:52:22] Jim Larranaga:  
-Project Popeye, where they're launching what they called olive oil, which was essentially chemical weapons into the atmosphere over the rainforest. They're taking advantage of existing conditions with the intent to flood out the Ho Chi Minh Trail. And
+Project Popeye, where they're launching what they called olive oil, which was essentially chemical weapons into the atmosphere over the rainforest. They're taking advantage of existing conditions.
+
+[00:52:35] Art Bell:  
+Yes.
+
+[00:52:36] Jim Larranaga:  
+With the intent to flood out the Ho Chi Minh Trail. And
 
 [00:52:43] Art Bell:  
 Do you know any of the results of that?

@@ -993,10 +993,22 @@ No, in fact, you know what would be wonderful to do? And I'm going to suggest th
 What?
 
 [00:59:37] Gary E. Schwartz:  
-That you consider maybe with me or with some group of people using your audience as an initial sample to do that kind of study. You've got a website. You've got people who listen to you all the time. One could literally put on a website. The-
+That you consider maybe with me or with some group of people using your audience as an initial sample to do that kind of study. You've got a website. You've got people who listen to you all the time.
+
+[00:59:48] Art Bell:  
+Mm-hmm.
+
+[00:59:49] Gary E. Schwartz:  
+One could literally put on a website the-
 
 [00:59:53] Art Bell:  
-I know, but you know what, though?
+I know, but you know-
+
+[00:59:53] Gary E. Schwartz:  
+Here is a set of questions.
+
+[00:59:54] Art Bell:  
+You know what, though?
 
 [00:59:55] Gary E. Schwartz:  
 What?
@@ -1169,7 +1181,13 @@ So he doesn't know who's behind him. I now, as the experimenter with John, I bri
 If I may, when did John Edward agree to do this?
 
 [01:14:26] Gary E. Schwartz:  
-Well, the first time he agreed, because he's been actually to Tucson for four different experiments. The very first one he agreed to in the winter of 1998, which was just before what was called the HBO special Life Afterlife.
+Well, the first time he agreed, because he's been actually to Tucson for four different experiments. The very first one he agreed to in the winter of 1998, which was just before what was called the HBO special
+
+[01:14:44] Art Bell:  
+Yes.
+
+[01:14:44] Gary E. Schwartz:  
+Life After Life.
 
 [01:14:46] Art Bell:  
 Did you approach him? Did he approach you? How did it occur?

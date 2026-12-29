@@ -758,7 +758,7 @@ Do you think that modern or religion, as we have it now, was given to us by thos
 I don't think so. No, I don't think so. I think that it is a response, though it is a response to the same sense of wonder and awe that strikes anyone who thinks deeply about the very fact that this universe exists and that it exists in such miraculous complexity,
 
 [01:00:02] Art Bell:  
-But you can't have it both ways. I mean, the Bible tells us how we got here and how the world got here, and it's not really ambiguous, particularly. So, either it happened that way, or we were instructed by those that it. We, how am I going to put this? I don't. It's like you're trying to have it both ways, and I,
+But you can't have it both ways. I mean, the Bible tells us how we got here and how the world got here, and it's not really ambiguous, particularly. So, either it happened that way, or we were instructed by those that it. We, how am I going to put this? I don't. It's like you're trying to have it both ways, and I understand.
 
 [01:00:27] James Gardner:  
 Well, I'm not a biblical literalist. Let me put it that way.
@@ -2459,7 +2459,13 @@ Stay up on the cutting edge of it all.
 Well, I'm not sure that I'm always able to stay on the absolute cutting edge, but I do try to follow them pretty closely.
 
 [02:48:29] Art Bell:  
-I would imagine so. Yeah. So again, as a way to end this, I really would suggest that there are these other incredible areas that you could look at.
+I would imagine so.
+
+[02:48:30] James Gardner:  
+Yeah.
+
+[02:48:31] Art Bell:  
+So again, as a way to end this, I really would suggest that there are these other incredible areas that you could look at.
 
 [02:48:39] James Gardner:  
 Yeah.

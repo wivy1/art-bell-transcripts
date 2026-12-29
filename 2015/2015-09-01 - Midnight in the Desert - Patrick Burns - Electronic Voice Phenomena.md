@@ -2198,8 +2198,8 @@ Well, my question is, is I'm moving to Savannah next month, and I was wondering 
 [02:09:27] Art Bell:  
 Yeah, the whole blocks are.
 
-[02:09:29] Patrick Burns:  
-Not aware. I'm not familiar with that area yet. I've been coming to Savannah for years. I've only actually lived here just over a year. You know, just
+[02:09:28] Patrick Burns:  
+West Bolton Street. Not aware. I'm not familiar with that area yet. I've been coming to Savannah for years. I've only actually lived here just over a year. You know, just
 
 [02:09:37] Art Bell:  
 Just ah, telling the truth, the whole block has shredded human parts everywhere.

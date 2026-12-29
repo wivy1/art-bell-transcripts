@@ -1278,10 +1278,10 @@ Ah, well, that certainly was not part of the story in the newspaper. In fact, it
 Only a glance.
 
 [02:03:17] Art Bell:  
-Yes, you might want to check the San Diego Union Tribune. This is
+Yes, you might want to check the San Diego Union Tribune.
 
 [02:03:21] Caller 20:  
-In Santee, right, or El Cajon?
+This is in Santee, right, or El Cajon?
 
 [02:03:23] Art Bell:  
 Ah, let me see. The San Diego Union Tribune is a San Diego newspaper, and the article is entitled. It's Friday, June 7th. Entitled, "Shots Kill Driver in Spring Valley, Passenger Hurt as Car Crashes." Now, wait a minute, that's wrong. I'm sorry, I've got so many articles here. I'm trying to pick them apart. Okay, no, that's not it either. All right, well, I'm going to have to dig the article out for you. I'm sorry, I.

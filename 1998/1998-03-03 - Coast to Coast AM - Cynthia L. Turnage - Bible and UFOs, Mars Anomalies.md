@@ -614,7 +614,7 @@ I'll have to ask Norman. Norman.
 Yeah, let's ask Norman.
 
 [00:29:59] Cynthia L. Turnage:  
-Norman. We have a scanner that'll scan a photograph? Yeah.
+Norman! Do we have a scanner that'll scan a photograph? Yeah.
 
 [00:30:05] Art Bell:  
 Oh, that's a yes.

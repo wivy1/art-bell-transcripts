@@ -1208,19 +1208,13 @@ As a matter of fact, the image that we have seen many, many times is of my decea
 You know that to be true from photographs, or I don't know what.
 
 [01:21:16] Caller 11 (Tom):  
-Well, I knew him personally
+Well, no, I knew him personally before he passed on.
 
 [01:21:19] Art Bell:  
-Before he passed
+Oh, oh. Okay.
 
-[01:21:19] Caller 11 (Tom):  
-On.
-
-[01:21:20] Art Bell:  
-Okay. What's
-
-[01:21:21] Caller 11 (Tom):  
-Really amazing is there are times that you could smell. He would wear the grease in his hair is more like a Vaseline, and it's just her and I in the house now. It's a very large home, 3,000 square feet. Just
+[01:21:20] Caller 11 (Tom):  
+And what's really amazing is there are times that you could smell. He would wear the grease in his hair is more like a Vaseline, and it's just her and I in the house now. It's a very large home, 3,000 square feet. Just
 
 [01:21:38] Art Bell:  
 Her and I. You can also smell it,
@@ -1624,22 +1618,28 @@ In your hand, in the open.
 Yeah, right out in the open.
 
 [01:45:50] Art Bell:  
-And you claim you've done this, and no alarms went off, nobody chased you, nothing,
+And you claim you've done this, and no alarms went off, nobody chased you.
+
+[01:45:54] Caller 21:  
+Nothing.
+
+[01:45:55] Art Bell:  
+Nothing.
 
 [01:45:56] Caller 21:  
 Nothing.
 
 [01:45:56] Art Bell:  
-You just walk right out of Circuit City. Walked right out. I haven't
+You just walk right out of Circuit City with a-
 
-[01:45:59] Caller 21:  
-Had the guts to knock over a bank yet because I don't know how long it's going to last.
+[01:45:58] Caller 21:  
+Walked right out. I haven't had the guts to knock over a bank yet because I don't know how long it's going to last.
 
 [01:46:05] Art Bell:  
-In other words, you're telling me this can end involuntarily. Yeah,
+In other words, you're telling me this can end involuntarily.
 
-[01:46:11] Caller 21:  
-I don't control it. It just comes and goes.
+[01:46:10] Caller 21:  
+Yeah, I don't control it. It just comes and goes.
 
 [01:46:14] Art Bell:  
 Oh, then you're right. It could be awfully dangerous. Yeah,

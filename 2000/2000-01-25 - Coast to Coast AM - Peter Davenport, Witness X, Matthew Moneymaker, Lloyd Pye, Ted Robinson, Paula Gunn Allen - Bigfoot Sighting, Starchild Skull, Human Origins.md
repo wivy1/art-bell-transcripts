@@ -1481,10 +1481,10 @@ There is that implication.
 Have you shown it to other colleagues?
 
 [01:44:03] Ted Robinson:  
-Oh, I have indeed.
+Oh, I have indeed. And-
 
 [01:44:04] Art Bell:  
-And did you take the CT scans?
+Did you take the CT scans?
 
 [01:44:07] Ted Robinson:  
 Yes, I have them.

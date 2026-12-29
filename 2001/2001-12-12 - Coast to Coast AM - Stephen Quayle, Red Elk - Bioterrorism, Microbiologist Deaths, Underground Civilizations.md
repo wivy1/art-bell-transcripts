@@ -215,7 +215,19 @@ Oh, that's true.
 And know what I'm saying, Art, is that no one else in the mainstream went to that. They, all I can say is they either have an agenda, and this is the only answer I have for you, or they are being told to ignore it because of the ramifications. Maybe that's part.
 
 [00:20:55] Art Bell:  
-Okay, and same deal applies to the murder and the disappearance of these key scientists around the world. How come there's nobody putting that one together with the present threat?
+Okay, and same deal applies to the murder and the disappearance of these key scientists.
+
+[00:21:03] Stephen Quayle:  
+Right.
+
+[00:21:03] Art Bell:  
+Around the world.
+
+[00:21:04] Stephen Quayle:  
+Right.
+
+[00:21:04] Art Bell:  
+How come there's nobody putting that one together with the present threat?
 
 [00:21:08] Stephen Quayle:  
 Well, I think that you know, I mean, when you read what they've said about a Wiley, I mean, one of the FBI guys is joking. Well, it's not like the Al Qaeda terrorists have got him. That's a direct quote, I believe. The FBI's last, the gentleman's name is Bull. Well, the bottom line is maybe they've got to realize that they've got to, if they want to be objective and get the answers that everybody expects them to get, they've got to quit looking at this stuff with predisposed biases, you know. And I mean, these stories are so big that I, you know, I can't answer that question. All I can tell you is that anybody who wants to look it up and go to the Jane's website, okay. Yeah, and here's the other thing that I think people need to understand. We're talking about something that is so deadly that the incubation period is so short and death is so rapid that by the time the health authorities know what even hit them, everyone's probably going to be dead who is exposed to that, especially in the aerosolized version of inhalation Ebola.
@@ -2282,7 +2294,13 @@ Honey, I am Blackfeet. Please never say Blackfoot.
 I'm an enrolled Cherokee.
 
 [02:28:18] Red Elk:  
-Oh, one of the proud nations.
+Oh-ho.
+
+[02:28:19] Caller 5:  
+Of the old settlers.
+
+[02:28:20] Red Elk:  
+One of the proud nations.
 
 [02:28:21] Caller 5:  
 Well, you know, yes, we very we are, and we're a tattered nation. I was listening to you talking about the caves and such, and of course the Cherokee are called the people of the cave. That's the loose translation. The Choctaw gave us our names because we fell from the Iroquois. We really don't know. The Cherokee really have no true origination. There's no known where they came from originally. But I was, are you a holy man or a medicine man of the Blackfoot?

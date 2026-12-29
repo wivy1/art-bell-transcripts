@@ -170,10 +170,10 @@ Folklore mostly doesn't have you calling the cops. You might make note of it. Yo
 Exactly. Yeah. And the other thing was, if you're a hoaxer, you don't usually call the cops because who, knowing that they're committing fraud, are going to call the local officials and leave their handy information to be tracked down and charged with fraud? No.
 
 [00:24:43] Art Bell:  
-And you know, I've interviewed Bigfoot investigators, and I've always thought the dumbest thing that anybody could ever do would be to put on a Bigfoot costume and go roaming around to freak out the local populace. You know, like I've described little gray aliens who would land. They'd be so full of lead by the time. Yeah, and
+And you know, I've interviewed Bigfoot investigators, and I've always thought the dumbest thing that anybody could ever do would be to put on a Bigfoot costume and go roaming around to freak out the local populace. You know, like I've described little gray aliens who would land. They'd be so full of lead by the time, you know.
 
 [00:25:03] Linda S. Godfrey:  
-That's really true. And well, I think it was the year before last there was some guy in ghillie suit out in Montana who I think got hit by two vehicles when he ran out onto the road. Now there have been hoaxes on Bray Road. I know of a few of them. Where one was a farmer who wore a bear suit because he wanted to stop parking kids from coming on his land.
+Yeah, and that's really true. And well, I think it was the year before last there was some guy in ghillie suit out in Montana who I think got hit by two vehicles when he ran out onto the road. Now there have been hoaxes on Bray Road. I know of a few of them. Where one was a farmer who wore a bear suit because he wanted to stop parking kids from coming on his land.
 
 [00:25:26] Art Bell:  
 Dumb.
@@ -1340,7 +1340,13 @@ Much better, yes.
 Okay, okay. Sorry again. Thank you again so much for having me, Art. I've been obsessed with the Jersey Devil since I've been a kid. Obviously, grown up. Right. In the town that he'd been spotted in, and that's a very interesting thing for me. I'd love to hear what Linda has to say, but also just out of curiosity, I'm wondering why there aren't more cat, if there are cat creatures or, you know, more cat-like creature sightings. That'd be really interesting to hear. I know there's a lot of dog creatures and whatnot, but, but yeah, I'll take my question off the air. And thanks again for having me, Art.
 
 [02:00:21] Art Bell:  
-Sure. You bet.
+Sure. You-
+
+[02:00:22] Caller 9 (Nathan):  
+Um.
+
+[02:00:22] Art Bell:  
+You bet. Thank-
 
 [02:00:23] Caller 9 (Nathan):  
 A shout out to Bordentown, my dad John, who I experienced lost time with, and turned me on to your show, and my uncle Bob. And you know, keep it weird, New Jersey. I love you so much, Art. You're a huge, huge influence in my life. It's so great to hear you back on the air.

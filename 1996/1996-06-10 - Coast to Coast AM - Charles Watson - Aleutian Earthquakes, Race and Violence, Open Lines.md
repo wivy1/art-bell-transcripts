@@ -3161,7 +3161,13 @@ Yeah. About Douglas Wallace.
 Yes.
 
 [02:44:20] Caller 36 (Raphael):  
-One thing. For instance, they say that they're going to tax the churches, right? Now, the churches being taxed have the right to deduct everything they do for the charity. Sure. So all the work they're doing, church, is going to be non-taxable. So the church will be more inclined in the work for I guess it would
+One thing. For instance, they say that they're going to tax the churches, right? Now, the churches being taxed have the right to deduct everything they do for the charity.
+
+[02:44:35] Art Bell:  
+Sure.
+
+[02:44:35] Caller 36 (Raphael):  
+So all the work they're doing, church, is going to be non-taxable. So the church will be more inclined in the work for I guess it would
 
 [02:44:42] Art Bell:  
 Depend, though, sir, on to what degree they would be able to make those kinds of deductions. For you, for example, in your tax return, can only deduct so much, even for charitable work.
@@ -3592,10 +3598,16 @@ I wonder if they'll put him on trial again.
 I don't. It's kind of a weird thing because my personal view, I'm kind of pro assisted suicide, but as far as having Jack Kevorkian spearheading the movement, I'm not for that. You know.
 
 [03:03:29] Art Bell:  
-Well, I more or less agree with you. I think that a person has a right at the end to decide about their own life. It's not an easy choice. However, Jack Kevorkian is probably trying to prove a point with what he's doing and get a societal a debate going.
+Well, I more or less agree with you. I think that a person has a right at the end to decide about their own life. It's not an easy choice. However, Jack Kevorkian is probably trying to prove a point with what he's doing and get a societal a debate going. So, so-
 
-[03:03:49] Caller 42 (Mike):  
-So, well, there definitely is a debate going. Yes. He needs to get more support through the medical establishment or people that are willing to come forward because he really is making it look bad. He's actually-I don't think he's helping. He is by-you know-he keeps doing it over and over. But you know, he needs to get more people, or at least more less circus-like individuals. You know, I mean, he's always been. You know, they talk about. You know, you always hear them talking about dignity. Him and his lawyer, they're always saying people should die with dignity, this, that, and the other. But dignity is not putting them in your VW microbus and carting them up to the into the hospital parking lot and leaving your body there.
+[03:03:50] Caller 42 (Mike):  
+Well, there definitely is a debate going, but-
+
+[03:03:53] Art Bell:  
+Yes.
+
+[03:03:53] Caller 42 (Mike):  
+He needs to get more support through the medical establishment or people that are willing to come forward because he really is making it look bad. He's actually-I don't think he's helping. He is by-you know-he keeps doing it over and over. But you know, he needs to get more people, or at least more less circus-like individuals. You know, I mean, he's always been. You know, they talk about. You know, you always hear them talking about dignity. Him and his lawyer, they're always saying people should die with dignity, this, that, and the other. But dignity is not putting them in your VW microbus and carting them up to the into the hospital parking lot and leaving your body there.
 
 [03:04:42] Art Bell:  
 Yeah.

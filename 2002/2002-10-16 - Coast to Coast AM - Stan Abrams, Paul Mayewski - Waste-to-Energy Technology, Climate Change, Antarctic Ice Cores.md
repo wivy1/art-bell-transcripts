@@ -182,7 +182,13 @@ I don't know.
 Well, they were kind of chewy, but they were good.
 
 [00:16:57] Art Bell:  
-All right. All right. My question again. Go ahead. So I want to know is what's left at the end. In other words, what do you emit? Is it environmentally pleasing?
+All right. All right. My question again.
+
+[00:17:02] Stan Abrams:  
+Go ahead.
+
+[00:17:03] Art Bell:  
+So what I want to know is what's left at the end. In other words, what do you emit? Is it environmentally pleasing?
 
 [00:17:14] Stan Abrams:  
 Yes, it is, and we can get it down to just pure nitrogen if we strip everything that we want to strip out of it.
@@ -1139,7 +1145,13 @@ Okay, you mentioned the very important Greenland Ice Core. Why is the Greenland 
 It was the first time that we were we drilled this record or recovered this record between 1989 and 1993. And as you mentioned earlier, it was 25 universities involved. It was the first time we could count back year by year, close to 100,000 years, and the first time that we were in a position, because of modern technology, to make close to 100 different measurements and continuous sampling down through this glacier record of 100,000 years, and through that we were able to monitor changes in temperature, precipitation, storm patterns, the frequency of volcanoes and forest fires and dust events and a variety of other things, and really reconstruct a robust understanding of how the environment, particularly in the North Atlantic and the Arctic, has functioned over the last 100,000 years.
 
 [01:44:56] Art Bell:  
-When I lived in Alaska for a number of years, and we talked for a moment about permafrost melting. That's really quite alarming. What's going on up there right now? Absolutely, quite alarming. And you know, I had some amazing emails from people who live in Alaska. They're even, you know, they're living it and they're alarmed. You know, usually it seems like changes of this magnitude shouldn't occur, so that we can watch them with our short mortal lives. You want to think of these things in terms of thousands of years, but these mortals up in Alaska are noticing a lot, doctor, and that's kind of worrisome. That the changes can be occurring that quickly. So, what are your thoughts on that?
+When I lived in Alaska for a number of years, and we talked for a moment about permafrost melting. That's really quite alarming, what's going on up there right now.
+
+[01:45:08] Paul Mayewski:  
+Absolutely.
+
+[01:45:08] Art Bell:  
+Quite alarming. And you know, I had some amazing emails from people who live in Alaska. They're even, you know, they're living it and they're alarmed. You know, usually it seems like changes of this magnitude shouldn't occur, so that we can watch them with our short mortal lives. You want to think of these things in terms of thousands of years, but these mortals up in Alaska are noticing a lot, doctor, and that's kind of worrisome. That the changes can be occurring that quickly. So, what are your thoughts on that?
 
 [01:45:44] Paul Mayewski:  
 Well, this is one of the things that we alerted the scientific community to through our Greenland ice core record was that there really are natural climate events which can operate very, very quickly, and therefore could also be affected by human input to climate change. And I think that by alerting people to the fact that there could be these dramatic changes in climate, we looked for them, or have looked for them now, and are now looking for causes. The important thing that we found is that these changes can occur easily within a lifetime, and these are the very big changes we're talking about, and definitely in less than 10 years, and-
@@ -1202,7 +1214,13 @@ That's in fact what's happening. Many scientists are saying that we believe that
 What about those who live in the present extremes? For example, I live in Nevada, about I don't know 20 something miles from Death Valley. Now we live in a very edgy climate. In other words, during the summer it gets so hot that it gets to the edge of what the human being can handle. I'm just picking this as an example because if it were to get not too much hotter, then it wouldn't be livable. More or less, it wouldn't be livable. And then you take somebody who lives in Alaska or a very, very cold climate where things are just rapidly changing. Now, wouldn't it be true that if this change comes, the people who live on the edge would probably be the most and most quickly affected?
 
 [01:56:29] Paul Mayewski:  
-You're absolutely correct. Those will be the people who feel the change first. People who live as the Norse did in a place where a small drop in temperature could mean that the sea ice lasts much, much longer. People who live on the edge of very dry conditions where a one or two week decrease in the length of the rainy season could be enough so that they don't get enough water. Exactly. Those of us who tend to live in more of the middle climates, they'll be changed, but we may not notice it quite as dramatically. We may see changes in storm patterns, for example, which may not, which may prevent us from flying around as much. We may see changes in the amount of snow on ski slopes, but they won't be. They won't necessarily require that we have to leave where we live, but they may require, as do any storm patterns, a change at least temporarily in the way we live. People on the fringes are in the most serious conditions.
+You're absolutely correct. Those will be the people who feel the change first. People who live as the Norse did in a place where a small drop in temperature could mean that the sea ice lasts much, much longer. People who live on the edge of very dry conditions where a one or two week decrease in the length of the rainy season could be enough so that they don't get enough water.
+
+[01:56:53] Art Bell:  
+Exactly.
+
+[01:56:54] Paul Mayewski:  
+Those of us who tend to live in more of the middle climates, they'll be changed, but we may not notice it quite as dramatically. We may see changes in storm patterns, for example, which may not, which may prevent us from flying around as much. We may see changes in the amount of snow on ski slopes, but they won't be. They won't necessarily require that we have to leave where we live, but they may require, as do any storm patterns, a change at least temporarily in the way we live. People on the fringes are in the most serious conditions.
 
 [01:57:28] Art Bell:  
 Or, for example, a city like New Orleans, which is basically down below sea level now. Now, it wouldn't take a great deal of rise in sea level, for example, to make New Orleans a, well, basically a part of the ocean, the Gulf. Yep. So, so you know, but and climate is tied directly into that, isn't it? Somehow.

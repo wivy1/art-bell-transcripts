@@ -3415,7 +3415,7 @@ Well, there's more involved here than the just his oath as an officer of the Air
 Yes.
 
 [02:12:15] Caller 44 (Greg):  
-He lists a whole list of people, famous Americans who are members of the. Try to get the name of a.
+He lists a whole list of people, famous Americans who are members of the- trying to think of the name of them now.
 
 [02:12:24] Art Bell:  
 Trilateral Commission.

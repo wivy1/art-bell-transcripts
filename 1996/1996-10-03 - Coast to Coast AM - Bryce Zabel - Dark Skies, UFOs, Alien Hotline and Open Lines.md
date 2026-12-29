@@ -1238,7 +1238,13 @@ Yes, it appears that way. When I say real deal, these are either extraterrestria
 Did you maintain a chain of, you know, of possession on these things? That
 
 [01:21:11] Art Bell:  
-Very careful one. Yes. Oh, a very careful one, Bryce.
+Very careful one.
+
+[01:21:12] Bryce Zabel:  
+Okay.
+
+[01:21:13] Art Bell:  
+Yes. Oh, a very careful one, Bryce.
 
 [01:21:15] Bryce Zabel:  
 Well, you're doing very important work. If you're, if if you're able to, I mean, let's face it, that's the thing we've all been waiting for is somebody to have something that is irrefutable. And if that day can come sooner than later, I'd be happy for it.

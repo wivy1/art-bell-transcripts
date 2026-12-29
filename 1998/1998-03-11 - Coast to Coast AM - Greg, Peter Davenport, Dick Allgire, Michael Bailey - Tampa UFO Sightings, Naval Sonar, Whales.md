@@ -659,7 +659,19 @@ Yeah, that's exactly what they said. And the fact of the matter is that if a per
 I guess they haven't tried the fast flare story yet, huh?
 
 [01:02:18] Peter Davenport:  
-Many of these things are reported to us to appear to the observer to be traveling more or less horizontally. Yes. Now that's not impossible for a meteor by any means, right? But we're getting a lot of calls like that. That seems to me, from a statistical point of view, that seems to be a very unusual phenomenon.
+Many of these things are reported to us to appear to the observer to be traveling more or less horizontally.
+
+[01:02:25] Art Bell:  
+Yes.
+
+[01:02:26] Peter Davenport:  
+Now that's not impossible for a meteor by any means.
+
+[01:02:29] Art Bell:  
+Right.
+
+[01:02:30] Peter Davenport:  
+But we're getting a lot of calls like that. That seems to me, from a statistical point of view, that seems to be a very unusual phenomenon.
 
 [01:02:38] Art Bell:  
 Well, as a matter of fact, a large object can even enter the atmosphere, spend a little time in, and go right out again. The one you want to worry about is one coming in 2028 that we just discovered tonight. Yeah. This one, this baby, 1997 XF11, is one mile wide, and may hit Earth.

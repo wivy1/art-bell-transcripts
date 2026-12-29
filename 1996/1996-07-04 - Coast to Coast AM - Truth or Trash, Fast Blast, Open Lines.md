@@ -839,7 +839,19 @@ This was when we were still experimenting with the atom bomb, it wasn't perfecte
 Right.
 
 [00:44:20] Caller 20 (Bill):  
-This was a contingency in case the atom bomb failed, and this was outside of Phoenix, Arizona, twenty-first bomb group under General Curtis LeMay. Oh yes. Is using bats as bombs.
+This was a contingency in case the atom bomb failed, and this was outside of Phoenix, Arizona, twenty-first bomb group-
+
+[00:44:27] Art Bell:  
+Yes.
+
+[00:44:27] Caller 20 (Bill):  
+Under General Curtis LeMay-
+
+[00:44:28] Art Bell:  
+Oh yes.
+
+[00:44:29] Caller 20 (Bill):  
+Is using bats as bombs.
 
 [00:44:32] Art Bell:  
 Wait a minute! Wait a minute! You mean bats, like bats that fly around at night?
@@ -1289,7 +1301,13 @@ And we're driving down to Appleton. That's a town nearby the town I live in.
 Right.
 
 [00:57:30] Caller 29:  
-And we're heading up to the store. Yeah. And we buy some stuff. Well, anyway, we left at. There's like this midnight madness, so. And we left at about like around midnight. So anyway, we're getting back, and we have to go through the countryside.
+And we're heading up to the store.
+
+[00:57:35] Art Bell:  
+Yeah.
+
+[00:57:35] Caller 29:  
+And we buy some stuff. Well, anyway, we left at. There's like this midnight madness, so. And we left at about like around midnight. So anyway, we're getting back, and we have to go through the countryside.
 
 [00:57:47] Art Bell:  
 Yeah. Okay.
@@ -1319,7 +1337,13 @@ And the car went all into the ditch, and we thought, my God, we must have hit so
 Right.
 
 [00:58:21] Caller 29:  
-So we got out of the car, and we seen this shadowy figure. It looked like a wolf. Yeah. And only thing is, it was standing on two legs, and it took off down the field, and we took out some flashlights. We had in the back seat there.
+So we got out of the car, and we seen this shadowy figure. It looked like a wolf.
+
+[00:58:27] Art Bell:  
+Yeah.
+
+[00:58:29] Caller 29:  
+And only thing is, it was standing on two legs, and it took off down the field, and we took out some flashlights. We had in the back seat there.
 
 [00:58:36] Art Bell:  
 And.
@@ -1451,7 +1475,7 @@ Lance. All right, Lance. Let's hear it.
 In 1965, I was working on the Key Biscayne Island down off the coast of Florida. And I was driving back and forth through Rickenbacker Causeway each day. And I worked second shifts. I got off late one night. I drove home and I saw a car parked on the beach with a hose from its exhaust into the car. I saw two men.
 
 [01:04:40] Art Bell:  
-You mean like somebody committing suicide?
+Oh, God. You mean like somebody committing suicide?
 
 [01:04:42] Caller 37 (Lance):  
 Yes, I saw two guys standing by the car, well over 8 feet tall, probably 450 pounds each.
@@ -4057,7 +4081,13 @@ You.
 It's a Partagás. If you smoke cigars, it's a Partagás.
 
 [02:41:03] Art Bell:  
-Oh, I understand. All right. Thank you very much for the call. Sure. So it was true. The panel is doing rather well. Time for one more. You're on the air. What is your first name?
+Oh, I understand. All right. Thank you very much for the call.
+
+[02:41:06] Caller 103 (Kendall):  
+Sure.
+
+[02:41:07] Art Bell:  
+So it was true. The panel is doing rather well. Time for one more. You're on the air. What is your first name?
 
 [02:41:14] Caller 110 (Oliver):  
 Oliver.

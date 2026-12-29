@@ -389,7 +389,13 @@ Yes.
 And even there, you say you would die of the drought.
 
 [00:30:13] Lloyd Stewart Carpenter:  
-Well, you know what the Bible says is that when it happens, when the Earth tips over on its axis, that immediately a third of the Earth will die, and then it says in the next season, right after that, another third of the Earth will die from poisonous water, poisonous ash, and it's called wormwood in the Bible. Yes. And that a third of the Earth then will survive, and they will find themselves on an Earth with no more seas. There won't be any more face in the ocean floor. There's just going to be no ocean because it says there'll be no more seas. There'll be no more deserts. It'll be like the Earth is a paradise, sort of like the Garden of Eden, with beautiful fresh water and wonderful vegetation, and I think that that's a nice thing to look forward to.
+Well, you know what the Bible says is that when it happens, when the Earth tips over on its axis, that immediately a third of the Earth will die, and then it says in the next season, right after that, another third of the Earth will die from poisonous water, poisonous ash, and it's called wormwood in the Bible.
+
+[00:30:32] Art Bell:  
+Yes.
+
+[00:30:32] Lloyd Stewart Carpenter:  
+And that a third of the Earth then will survive, and they will find themselves on an Earth with no more seas. There won't be any more face in the ocean floor. There's just going to be no ocean because it says there'll be no more seas. There'll be no more deserts. It'll be like the Earth is a paradise, sort of like the Garden of Eden, with beautiful fresh water and wonderful vegetation, and I think that that's a nice thing to look forward to.
 
 [00:30:57] Art Bell:  
 Well, I mean, if you discount a third of the Earth's population dying, perhaps, but you know, there is that aspect of the event.

@@ -1512,7 +1512,13 @@ Yeah, okay. Well, look, if it really looked like - I mean, if it looked like a t
 Why is that? Wait a minute, hold on. Why is that hard to believe? I mean, after all, Mars we know at one time long ago, what was it, billions of years ago, had an atmosphere and it got blown away, right? So, why is it so hard to imagine that there might have been a civilization there?
 
 [02:40:36] Seth Shostak:  
-Well, it's true that Mars was once a kinder, gentler world. That's true. That's true. Yes. I mean, it still has an atmosphere, by the way, but its atmosphere is not one you'd want around your neighborhood.
+Well, it's true that Mars was once a kinder, gentler world. That's true. That's true.
+
+[02:40:41] Art Bell:  
+Yes.
+
+[02:40:41] Seth Shostak:  
+I mean, it still has an atmosphere, by the way, but its atmosphere is not one you'd want around your neighborhood.
 
 [02:40:48] Art Bell:  
 I know. I know. I know. I know. It got blown away, but I mean, at one time there could have been.

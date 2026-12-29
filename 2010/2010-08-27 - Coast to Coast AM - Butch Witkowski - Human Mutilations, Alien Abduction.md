@@ -1088,7 +1088,7 @@ Been a fan for like 10 years. I think I got something to say tonight. Sometimes 
 Okay, well, I appreciate the call, and here we go off in the religious direction.
 
 [02:12:09] Butch Witkowski:  
-And that's exactly what happens with a lot of that. The fallen angels. It almost seems like people are looking to not so much find an answer, but to blame or back up their belief system.
+And that's exactly what happens with a lot of that. The fallen angels. It almost seems like people are looking to not so much find an answer, but to blame or back up their belief system. And-
 
 [02:12:26] Art Bell:  
 It's human nature.

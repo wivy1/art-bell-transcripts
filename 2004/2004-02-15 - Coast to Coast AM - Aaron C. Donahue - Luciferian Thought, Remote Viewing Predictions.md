@@ -659,7 +659,13 @@ First-class warning. Here it comes, right at the beginning of the program. What 
 Well, he does. His current groundbreaking work is focused upon the study and manipulation of particular numerical trends within specific world markets. Aaron is a certified remote viewing instructor who has recently appeared on TV Asahi in Japan, the Sci-Fi Channel in Search of series. He will also be appearing briefly within the new movie *Suspect Zero*, starring Sir Ben Kingsley, Aaron Eckhart, and Carrie-Anne Moss of *The Matrix*. So, in a moment, prepare for the controversial. Prepare for a man that Ed Dames actually, you know, the rumor was out there. Ed Dames fired him, fired him. But on the other hand, Ed Dames called me before tonight's program with Aaron and said, "Hey, Art, you're gonna have a good program." So, coming up, we'll see. I had a lot of emails prior to this program tonight saying you can't have Aaron on, you can't have this Donahue guy on, you can't do it. And of course, that has the exact opposite effect on me. It always does. So here is Aaron Donahue. Hey, Aaron.
 
 [00:47:36] Aaron C. Donahue:  
-Hello, Art. Hi. It's an honor to be with you tonight.
+Hello, Art.
+
+[00:47:37] Art Bell:  
+Hi.
+
+[00:47:38] Aaron C. Donahue:  
+It's an honor to be with you tonight.
 
 [00:47:39] Art Bell:  
 I think it's an honor to have you.

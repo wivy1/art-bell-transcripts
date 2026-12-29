@@ -302,7 +302,13 @@ I sent, and you told me to send the tape with my findings?
 To David Oates.
 
 [00:32:28] Caller 3 (Ken):  
-Well, I gave it. I sent it to you. Okay. Listen, did you receive the tape? Did you listen to it?
+Well, I gave it. I sent it to you.
+
+[00:32:30] Art Bell:  
+Okay.
+
+[00:32:30] Caller 3 (Ken):  
+To listen. Did you receive the tape? Did you listen to it?
 
 [00:32:34] Art Bell:  
 Yes, I'm sure we've got it. But I don't recall having listened to it yet. I. You've got to understand that the show is so doggone big now that we bring our mail in here in bins, gigantic bins, and we're behind. So yes, of course, if you sent it, I'm sure I have it. But I can't tell you I've already listened

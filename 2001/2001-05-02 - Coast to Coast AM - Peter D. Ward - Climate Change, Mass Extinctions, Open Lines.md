@@ -215,7 +215,7 @@ There are. What about the people in Russia whose average life expectancy is in t
 Thank you very much. You certainly are correct there and in many more places. So I don't think that man is totally controlling what may happen to him, and I don't think that man is chiefly necessarily responsible for the changes that are going on right now. But does man have a hand in it? Yes. And can small percentage changes in certain areas make big percentage changes for us? Yes. East of the Rockies, you're on the air. Hello.
 
 [00:33:12] Caller 3 (Chuck):  
-Yeah, all right, Chuck. How you doing tonight?
+Yeah, Art, Chuck. How you doing tonight?
 
 [00:33:14] Art Bell:  
 Hi, Chuck. Where are you?

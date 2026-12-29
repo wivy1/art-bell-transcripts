@@ -2306,7 +2306,13 @@ Okay, sure. I mean, death, after all, our mortality is again perhaps probably ou
 Issues of life and death are the number one topic or number one subject for any kind of psychic experience, whether it's a premonition or telepathy or anything else. So, it's not too surprising because the importance and the motivational factors are very, very extreme. So that's probably why.
 
 [02:23:58] Art Bell:  
-Dean, have you ever? I, since we last talked, I ran into the work of this man, George Meeks. You know about that, and something called Spiricom.
+Dean, have you ever? I, since we last talked, I ran into the work of this man, George Meeks.
+
+[02:24:09] Dean Radin:  
+Mm-hmm.
+
+[02:24:09] Art Bell:  
+You know about that? And something called Spiricom?
 
 [02:24:13] Dean Radin:  
 Yes.

@@ -1268,7 +1268,13 @@ Yes, sir. And Ed, as far as a remedy for the bird flu, as well as any other kind
 I don't know if it's prophylaxis. I will tell you a personal, my personal story. Last early last year, I had pneumonia. I work out. I'm an athlete, and I work out a lot. And I worked out even with pneumonia. I thought I was going to die, but I took this oil of oregano and I drank it for and mixed it with water for about a week before I couldn't stand it anymore. I said that I’d rather have the pneumonia. Two days later, I was not only cured, I was completely cured of pneumonia.
 
 [02:11:42] Art Bell:  
-Check with your doctor before doing anything that you're hearing about here. But Doctor Doom. Absolutely. All right. Let's go to Ray in Gainesville, Florida, who needs to turn his radio down first. Ray, you're on the air with Major Ed Dames.
+Check with your doctor before doing anything that you're hearing about here, but-
+
+[02:11:46] Edward A. Dames:  
+Especially Doctor Doom.
+
+[02:11:47] Art Bell:  
+Abs- All right. Let's go to Ray in Gainesville, Florida, who needs to turn his radio down first. Ray, you're on the air with Major Ed Dames.
 
 [02:11:59] Caller 10 (Ray):  
 Yeah, I had it on speakerphone to try to keep the phone from frying my brain on the cell phone. Okay. Like I wanted to ask about the moon first. A couple of comments about the ozone layer. First off, I believe the sun puts out electrons rays, which boost the ozone layer, and also because I think worldwide we're having a drought. There's not as many thunderstorms, and thunderstorms. You know, the lightning is a great generator of ozone, and if we're not getting as many lightning strikes, then I think that's reducing the ozone layer. Is that correct?

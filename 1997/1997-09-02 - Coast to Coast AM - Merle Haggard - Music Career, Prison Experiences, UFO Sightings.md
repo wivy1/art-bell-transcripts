@@ -929,10 +929,22 @@ Yeah, he was big disc jockey in Las Vegas for a long time. Just you know, there'
 Yeah, a long time now, over 10 years.
 
 [01:32:23] Merle Haggard:  
-I went in a big circle from Redding, California. I took off to find me a place to live and somewhere in the desert. And I just I went by like Tombstone and then turned left and went back over into Phoenix and saw some unusual things out there and couldn't find any place that wasn't taken. There's somebody living everywhere out there, and but there's an eye that looks like a UFO that's sitting over on top of the mountain just outside of Tombstone, Arizona. It has, I understand, the capability of seeing 200 miles in all directions? Really, sitting up on top of this damn mountain over there, and I want to know what it is.
+I went in a big circle from Redding, California. I took off to find me a place to live and somewhere in the desert. And I just I went by like Tombstone and then turned left and went back over into Phoenix and saw some unusual things out there and couldn't find any place that wasn't taken. There's somebody living everywhere out there, and but there's an eye that looks like a UFO that's sitting over on top of the mountain just outside of Tombstone, Arizona. It has, I understand, the capability of seeing 200 miles in all directions.
+
+[01:33:04] Art Bell:  
+Really?
+
+[01:33:05] Merle Haggard:  
+Sitting up on top of this damn mountain over there, and I want to know what it is.
 
 [01:33:11] Art Bell:  
-So do I now. I've never even heard of it. Yep. Anyway, look, I worked in rock and roll radio for 20 years, and I bounced all around. And I'm going to be absolutely bluntly honest with you. When I was younger, I hated country music. I hated country music.
+So do I now. I've never even heard of it.
+
+[01:33:15] Merle Haggard:  
+Yep.
+
+[01:33:16] Art Bell:  
+Anyway, look, I worked in rock and roll radio for 20 years, and I bounced all around. And I'm going to be absolutely bluntly honest with you. When I was younger, I hated country music. I hated country music.
 
 [01:33:30] Merle Haggard:  
 So did I.
@@ -1718,7 +1730,13 @@ Didn't sound like George Burns, did it?
 Caller, you confirm if you're really here in Pahrump? You tell everybody we really got clobbered last night, didn't we?
 
 [02:23:37] Caller 4:  
-Oh gosh, we got clobbered tonight with lightning and rain and hail. Yeah. And wind.
+Oh gosh, we got clobbered tonight with lightning and rain and hail.
+
+[02:23:42] Art Bell:  
+Yeah.
+
+[02:23:43] Caller 4:  
+And wind.
 
 [02:23:44] Art Bell:  
 Yeah, it was absolutely incredible. Anyway, do you have a question?
@@ -1916,7 +1934,13 @@ Oh yeah, yeah, it runs ahead of you. Even you know, no matter if you know how mu
 Well, but I guess you've got to ask yourself whether you'd really be where you are now if you hadn't been there.
 
 [02:34:54] Merle Haggard:  
-I doubt that. I realize that it was a it was my it was like going to the army for some guys. I grew up there. Some people grew up in the army. Yeah. But it was certainly an education. There's a lot to be learned in prison. If a kid or a man or whatever, should need that rehabilitation. There is industrial attitudes a person can take. There's educational there's education available there.
+I doubt that. I realize that it was a it was my it was like going to the army for some guys. I grew up there. Some people grew up in the army.
+
+[02:35:05] Art Bell:  
+Yeah.
+
+[02:35:06] Merle Haggard:  
+But it was certainly an education. There's a lot to be learned in prison. If a kid or a man or whatever, should need that rehabilitation. There is industrial attitudes a person can take. There's educational there's education available there.
 
 [02:35:30] Art Bell:  
 I that's right. And for some, it was military. I went in the Air Force, and I remember being down at Lackland Air Force Base in basic training with a first sergeant screaming and yelling in my face. And I remember lying in the bunk in those early days of basic training, saying to myself, "Oh my God, what have I done to myself? Have I lost my mind? I need I got to get out of here." And you grow up quick. You grow up quick.

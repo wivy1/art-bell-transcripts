@@ -677,7 +677,19 @@ Their official reaction is pretty much that they don't want to talk about it. Th
 Right.
 
 [01:15:50] Gene Meyers:  
-The second thing that they said would stop it technically was how do you get the extra fuel out of the tank when the shuttle releases it? Because there's a little bit of residual sort of emergency supply left. Sure. Which just floored me that you know a group as big as NASA would consider something like that to be a problem, any kind of a challenge at all. So the other thing, though, is that NASA has gotten all of their political support behind this International Space Station. Clinton and Gore have made a huge deal about it, and the congressmen that are supporting the international station have already you know sort of put their reputations on the line by putting all this money into it over the years. So NASA and the congressmen that have supported the international station are a little afraid that if they backed off and they said and passed perhaps a regulation saying that private industry should develop this, you know, without using any taxpayer money and maybe cancel the international station or try to bring some of those components into these much larger stations. The congressmen and NASA are afraid that the public would say that they've been backing the wrong horse all of these years and they've wasted a huge amount of money.
+The second thing that they said would stop it technically was how do you get the extra fuel out of the tank when the shuttle releases it? Because there's a little bit of residual sort of emergency supply left.
+
+[01:16:02] Art Bell:  
+Sure.
+
+[01:16:03] Gene Meyers:  
+Which just floored me that you know a group as big as NASA would consider something like that to be a-
+
+[01:16:09] Art Bell:  
+Problem.
+
+[01:16:09] Gene Meyers:  
+Any kind of a challenge at all. So the other thing, though, is that NASA has gotten all of their political support behind this International Space Station. Clinton and Gore have made a huge deal about it, and the congressmen that are supporting the international station have already you know sort of put their reputations on the line by putting all this money into it over the years. So NASA and the congressmen that have supported the international station are a little afraid that if they backed off and they said and passed perhaps a regulation saying that private industry should develop this, you know, without using any taxpayer money and maybe cancel the international station or try to bring some of those components into these much larger stations. The congressmen and NASA are afraid that the public would say that they've been backing the wrong horse all of these years and they've wasted a huge amount of money.
 
 [01:17:06] Art Bell:  
 Well, maybe they have. I mean, why build the eighty billion dollar soon to be hundred billion dollar or more International, when you could, for example, do the whole thing in the private sector, and then give the government as much space on one of these things as they would need, which would be an additional source of income.
@@ -851,7 +863,13 @@ So if it cost 100 million to launch, then you could apply maybe 100 million more
 It would be both at separate times. Right. Right.
 
 [01:32:51] Gene Meyers:  
-So you'd in effect be leaving half of the shuttle system, the external tank, in orbit. And actually, if they changed those solid rocket boosters that they have on the sides. Yes. One of the designs was going to replace those with liquid boosters that had the same kind of engine on the bottom that the shuttle has, and then after two minutes, just those little engines on the bottom of these two boosters would fall off, and the booster shells, which would in effect be slender external tanks, would be carried to orbit, and that would be the spokes for the wheel. So you know you're ending up converting most something like 65% of all the shuttle launch vehicle into a long-term revenue generator in orbit, instead of trying to get everything back from this you know eight and a half minutes.
+So you'd in effect be leaving half of the shuttle system, the external tank, in orbit. And actually, if they changed those solid rocket boosters that they have on the sides.
+
+[01:33:01] Art Bell:  
+Yes.
+
+[01:33:01] Gene Meyers:  
+One of the designs was going to replace those with liquid boosters that had the same kind of engine on the bottom that the shuttle has, and then after two minutes, just those little engines on the bottom of these two boosters would fall off, and the booster shells, which would in effect be slender external tanks, would be carried to orbit, and that would be the spokes for the wheel. So you know you're ending up converting most something like 65% of all the shuttle launch vehicle into a long-term revenue generator in orbit, instead of trying to get everything back from this you know eight and a half minutes.
 
 [01:33:40] Art Bell:  
 So you would have astounding space when you were done. You would have- if you were to count all the circle plus the spokes of this luxury cruise space station, how much square footage would you end up with?
@@ -995,7 +1013,13 @@ And it's private money. It's you know I think the taxpayers should support NASA 
 Just like 2001, you'd be able to sit in a little booth and talk home, wouldn't you?
 
 [01:51:20] Gene Meyers:  
-Yeah, sure. So the first habitable tank could go up in about 18 months, and as the assembly sequence went ahead, what you would have to have is two or three of these individual tanks that would act as construction shacks for the guys that were building the ring. Sure. So the first tank that went up would be sort of a test article that would you'd be able to test the you know the solar controls, some of these connections that we were talking about. What would be the best interior to put on the walls? You know, they've looked at three or four different types of padding that would go on the walls. One of them is a kind of a self-sealing material that, in case there's a puncture, this stuff would sort of ooze out the hole the way it does in a self-sealing tire.
+Yeah, sure. So the first habitable tank could go up in about 18 months, and as the assembly sequence went ahead, what you would have to have is two or three of these individual tanks that would act as construction shacks for the guys that were building the ring.
+
+[01:51:37] Art Bell:  
+Sure.
+
+[01:51:38] Gene Meyers:  
+So the first tank that went up would be sort of a test article that would you'd be able to test the you know the solar controls, some of these connections that we were talking about. What would be the best interior to put on the walls? You know, they've looked at three or four different types of padding that would go on the walls. One of them is a kind of a self-sealing material that, in case there's a puncture, this stuff would sort of ooze out the hole the way it does in a self-sealing tire.
 
 [01:52:06] Art Bell:  
 Sure.
@@ -1031,7 +1055,13 @@ With all the training and pre screening and everything to do with the astronauts
 So, in other words, if people found they were getting sick in zero g, they could simply make their way to the outer part of the ring where they've got at least half gravity. And I take it that would end that.
 
 [01:53:18] Gene Meyers:  
-Right, exactly. That's one of the advantages of having even a partial gravity, you know, living quarters close by. Plus, they could, you know, these the spokes of the wheel. Yes. As they moved up, those you could have elevators that very slowly moved them up, and if they started getting sick, they could just turn the thing around and head back home to the ring.
+Right, exactly. That's one of the advantages of having even a partial gravity, you know, living quarters close by. Plus, they could, you know, these the spokes of the wheel.
+
+[01:53:30] Art Bell:  
+Yes.
+
+[01:53:30] Gene Meyers:  
+As they moved up, those you could have elevators that very slowly moved them up, and if they started getting sick, they could just turn the thing around and head back home to the ring.
 
 [01:53:40] Art Bell:  
 All right. I've got to go to the phones. So let us do that.
@@ -1481,10 +1511,16 @@ Ah, New Hartford, New York. Ah, well, I got a quick question, and then I got a c
 Okay.
 
 [02:28:56] Caller 4:  
-And then the comment is this: There's another point for the ladies. I, in space, right? There's no gravity. That's right. So your body grows an inch. I'll leave that up to your imagination.
+And then the comment is this: There's another point for the ladies. I, in space, right? There's no gravity.
+
+[02:29:05] Art Bell:  
+That's right.
+
+[02:29:05] Caller 4:  
+So your body grows an inch. I'll leave that up to your imagination.
 
 [02:29:10] Art Bell:  
-Well, gravity. Okay, thank you very much. But gravity has always been enemy of females, of course. So obviously, yes. Not only with the change in the blood flow of your body, which would produce interesting changes, there would be not the normal effect of gravity on our bodies. Enough said. Now he asks about an important issue, which you said NASA mentioned. How do you get the excess fuel out of these tanks?
+Well, gravity. Okay, thank you very much. He hung up. But gravity has always been enemy of females, of course. So obviously, yes. Not only with the change in the blood flow of your body, which would produce interesting changes, there would be not the normal effect of gravity on our bodies. Enough said. Now he asks about an important issue, which you said NASA mentioned. How do you get the excess fuel out of these tanks?
 
 [02:29:48] Gene Meyers:  
 Well, one solution was simply to vent it out. You know, to open the feed lines that that take the fuel out of the tank and run it into the engines. Yeah. Simply let that it bleed out into space. That would take quite a bit of time, a matter of several days or perhaps a couple of weeks. Another solution was to if you have two tanks, sort of join them, no nose, and very slowly spin them so that the you know the fuel would settle to the bottom of the tanks, and then you could simply pump it out. The fuel is liquid oxygen and liquid hydrogen, and those are two things that would be very useful for the station, either as fuel or to combine to form water. Oh, so you didn't really you don't really want to throw the stuff away if you can if you could use it. There's been other plans to put a powdery substance in there that would combine with the hydrogen or the oxygen and then pull it out in a powdered form and separate it in a separate container. But there's three or four very technically sound ways of getting.
@@ -1907,7 +1943,19 @@ Obviously most of the power would be solar.
 Yeah, yeah. Once you got out past Mars, you'd have to start using some of the nuclear generators that, like the ones on Cassini, you know, that people are complaining about.
 
 [03:09:23] Art Bell:  
-Yes, I- It worked. They do. It worked, but it'd be kind of a cold flight out there. West of the Rockies, you're on the air with Gene Meyers. Where are you, please?
+Yes, I-
+
+[03:09:23] Gene Meyers:  
+It'd work.
+
+[03:09:24] Art Bell:  
+They do.
+
+[03:09:24] Gene Meyers:  
+It'd work, but it'd be kind of a cold flight out there.
+
+[03:09:28] Art Bell:  
+West of the Rockies, you're on the air with Gene Meyers. Where are you, please?
 
 [03:09:31] Caller 14:  
 In Portland.
@@ -1979,7 +2027,13 @@ If anybody could call and get it themselves, I got one for sales and service, an
 You're right. Anybody could do it, but I'd rather not give it out.
 
 [03:12:35] Caller 15:  
-No, I'm not. But you're talking about the biological effects. Yes. And it seems like you were thinking vertically. And I was wondering if maybe on men, the circulation going upward might help baldness, even because it seems like they don't have circulation on top, and that's why they go bald.
+No, I'm not. But you're talking about the biological effects.
+
+[03:12:40] Art Bell:  
+Yes.
+
+[03:12:40] Caller 15:  
+And it seems like you were thinking vertically. And I was wondering if maybe on men, the circulation going upward might help baldness, even because it seems like they don't have circulation on top, and that's why they go bald.
 
 [03:12:55] Gene Meyers:  
 That's there's some real striking physical benefits that that it would come from long-term stays in orbit. I know that John Glenn, who's now 75 years old, is trying very hard to get NASA to send him up.

@@ -290,7 +290,19 @@ Yes.
 I think you got to die for the answer.
 
 [00:28:22] Art Bell:  
-There probably will be people who die for the answer to that one, and I hope it's not all of us. No. you know, some. You remember the de Sitter space the scientist was talking about, right? From Hawaii, right. Just punch one little hole, and we all blink out.
+There probably will be people who die for the answer to that one, and I hope it's not all of us. No. you know, some. You remember the de Sitter space the scientist was talking about?
+
+[00:28:34] Caller 4:  
+Right.
+
+[00:28:35] Art Bell:  
+From Hawaii?
+
+[00:28:37] Caller 4:  
+Right.
+
+[00:28:37] Art Bell:  
+Just punch one little hole, and we all blink out.
 
 [00:28:42] Caller 4:  
 Right. Yeah, I think that's something that's ungraspable. I think you got to kind of go on to the next level as with the.
@@ -356,10 +368,10 @@ What do you suppose the Antichrist is doing right now?
 I think he's out in front of his computer, probably going crazy.
 
 [00:30:17] Art Bell:  
-All right, thank you. In front of his computer, going crazy. That's not a bad answer, actually. Anybody else have one? What do you think the Antichrist is doing right now? There are many, many, many who believe the Antichrist is now among us. And so, what do you imagine he would be doing right now? The Antichrist. Something evil, huh? East of the Rockies, you're on the air.
+All right, thank you. In front of his computer, going crazy. That's not a bad answer, actually. Anybody else have one? What do you think the Antichrist is doing right now? There are many, many, many who believe the Antichrist is now among us. And so, what do you imagine he would be doing right now? The Antichrist. Something evil, huh? East of the Rockies, you're on the air. Hi.
 
 [00:30:48] Caller 5:  
-Hi. Yes.
+Yes.
 
 [00:30:48] Art Bell:  
 Hello.
@@ -1955,16 +1967,16 @@ And as for the ice storms, we had a bad ice storm for six days with rain, ice fo
 Take care, my friend.
 
 [02:43:55] Art Bell:  
-All right, west of the Rockies, you're on the air with Robert Ghost Wolf.
-
-[02:43:59] Caller 10 (Whispering Oak):  
-Hi.
-
-[02:44:00] Art Bell:  
-Hello there.
+All right, west of the Rockies, you're on the air with Robert Ghost Wolf. Hi. Hello there.
 
 [02:44:01] Caller 10 (Whispering Oak):  
-Hello. Hi. This is Whispering Oak in a camp, Colorado, and I have been approached, or a friend of mine was approached, by a man called C-A-L-I-G-A-S-T-I-A, and he says that the truth has not come out about the Sacred Valley, and I would like to know what do you think about what he says, Ghost Wolf.
+Hello.
+
+[02:44:02] Art Bell:  
+Hi.
+
+[02:44:02] Caller 10 (Whispering Oak):  
+This is Whispering Oak in a camp, Colorado, and I have been approached, or a friend of mine was approached, by a man called C-A-L-I-G-A-S-T-I-A, and he says that the truth has not come out about the Sacred Valley, and I would like to know what do you think about what he says, Ghost Wolf.
 
 [02:44:26] Robert Ghost Wolf:  
 What I think about that is that there's much too much negativity in the perceptions that the person is putting upon what the truth is, and that's all I really want to say about it. The truth hasn't come out only because it hasn't been thoroughly investigated, which is an ongoing situation, and there are more places that reflect to that. I can't help people who want to hold on to doom and gloom because that's not necessarily the picture.

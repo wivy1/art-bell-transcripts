@@ -32,7 +32,13 @@ Well, it's variable. It depends on the colony and the particular study, and the 
 When?
 
 [00:07:57] Whitley Strieber:  
-Well, in the late nineteenth century. Darby died in 1882, and by the time Scofield died in 1921, the idea was contained and integrated into the Scofield Bible, which and and the biblical specific biblical interpretation is called dispensationalism, and it mostly revolves around a statement in Thessalonians 1 Thessalonians 4, which is for the Lord Himself will descend from heaven with a cry of command, with the archangel's call and with the sound of the trumpet of God, and the dead in Christ will rise first. Then we who are alive, who are left, shall be caught up together with them in the clouds to meet the Lord in the air, and so we shall always be with the Lord. This caught up together with them in the clouds is the rapture.
+Well, in the late nineteenth century.
+
+[00:08:00] Art Bell:  
+Okay.
+
+[00:08:01] Whitley Strieber:  
+Like, Darby died in 1882, and by the time Scofield died in 1921, the idea was contained and integrated into the Scofield Bible, which and and the biblical specific biblical interpretation is called dispensationalism, and it mostly revolves around a statement in Thessalonians 1 Thessalonians 4, which is for the Lord Himself will descend from heaven with a cry of command, with the archangel's call and with the sound of the trumpet of God, and the dead in Christ will rise first. Then we who are alive, who are left, shall be caught up together with them in the clouds to meet the Lord in the air, and so we shall always be with the Lord. This caught up together with them in the clouds is the rapture.
 
 [00:08:56] Art Bell:  
 So, in other words, in other words, Whitley, a lot of people believe as part of their religious dogma now that there's going to be this rapture that that when the you know what hits the fan they will be yanked up and saved be before the suffering begins. That's what it boils down to, right?
@@ -1186,10 +1192,10 @@ All right.
 It's very important to realize that it didn't happen because they overpowered us. If it happens, it will happen because we abdicate our own proper powers and capacities to them.
 
 [01:48:51] Art Bell:  
-Well, gee, that's a totally
+Well, gee, that could just-
 
 [01:48:52] John Lash:  
-Different story.
+It's a totally different story.
 
 [01:48:53] Art Bell:  
 That could never happen, huh? People giving up or gaining security for just giving up a little bit of freedom-that could never happen. Hey, listen,

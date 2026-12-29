@@ -2319,10 +2319,10 @@ Yes.
 And I'd recommend that you get Pastor Butler on the air.
 
 [02:00:04] Art Bell:  
-Can we call
+Pastor
 
 [02:00:05] Caller 39 (Jeff):  
-That
+You recall that?
 
 [02:00:05] Art Bell:  
 Butler? Vaguely.

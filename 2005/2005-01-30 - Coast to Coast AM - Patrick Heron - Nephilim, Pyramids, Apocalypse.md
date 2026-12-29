@@ -1658,7 +1658,7 @@ Well, I'll tell you this: if the Nephilim come back and they go after our women,
 Hey there. I'm- I killed it. Super quick.
 
 [02:42:14] Art Bell:  
-Yeah, good. Thank you. Yes.
+Turn- yeah, good. Thank you. Yes.
 
 [02:42:16] Caller 17 (Jim):  
 Jim from Edmonton, listening on the internet.

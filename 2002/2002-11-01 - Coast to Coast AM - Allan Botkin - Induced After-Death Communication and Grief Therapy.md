@@ -655,7 +655,19 @@ I had a colleague who sat in and observed me induce an ADC with a patient. All r
 Right.
 
 [01:19:14] Allan Botkin:  
-An amazing thing happened, which was my colleague, in a sense, eavesdropped on my patient's ADC and had the same experience my patient did. So here I have two people sitting in the room, and they're both seeing the identical same thing. Wow! Now, we were very surprised by that result, and we conducted a few informal experiments. We did it a number of times. Matter of fact, we did it eight times, and each time we attempted it, attempted that, it worked. Now, if you get two people seeing the same thing at the same time, that argues against any idea that these are these experiences are hallucinations.
+An amazing thing happened, which was my colleague, in a sense, eavesdropped on my patient's ADC and had the same experience my patient did. So here I have two people sitting in the room, and they're both seeing the identical same thing.
+
+[01:19:35] George Noory:  
+Wow!
+
+[01:19:36] Allan Botkin:  
+Now,
+
+[01:19:37] George Noory:  
+Huh.
+
+[01:19:38] Allan Botkin:  
+We were very surprised by that result, and we conducted a few informal experiments. We did it a number of times. Matter of fact, we did it eight times, and each time we attempted it, attempted that, it worked. Now, if you get two people seeing the same thing at the same time, that argues against any idea that these are these experiences are hallucinations.
 
 [01:20:07] George Noory:  
 I would agree with that,
@@ -883,7 +895,13 @@ About a year ago, I went up there for my dad's birthday, which is in December.
 And have you had any problems, physical or otherwise?
 
 [01:39:25] Caller 4 (Vince):  
-No, it scared you know what out of me. Oh yeah, and I wouldn't go back to sleep in that room.
+No, it scared the you know what out of me.
+
+[01:39:27] George Noory:  
+Oh yeah.
+
+[01:39:28] Caller 4 (Vince):  
+And I wouldn't go back to sleep in that room.
 
 [01:39:30] Allan Botkin:  
 When you had this experience, were you either just waking up or falling asleep?

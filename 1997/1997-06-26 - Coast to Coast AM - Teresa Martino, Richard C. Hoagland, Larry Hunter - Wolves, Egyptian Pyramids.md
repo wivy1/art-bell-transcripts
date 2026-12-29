@@ -83,7 +83,13 @@ There. That's the sad part about doing the rescue work. Is people get them as pe
 Teresa, what happens if you get a wolf from the moment it's born and treat it instead as a dog? Can it then be domestic, or is a wild wolf a wild wolf from day one, no matter what you do?
 
 [00:06:48] Teresa Martino:  
-It'll still be wild, but it will really bond to you. It'll bond to the people that it has known as a cub, really closely bond to them. And they're so intelligent and loyal. That's the thing that attracts people to them. And you know, just that bonding is incredible. But they won't. In fact, I have one purebred tundra here. But only the people that knew him when he was young. He was actually going to be in the movies as a movie animal. Oh. And the woman who was going to was the trainer for him got into a car accident, and so he came from one place to my rescue place. Right. And he will only let the people see him who knew him as a young animal. Anyone else, he hides.
+It'll still be wild, but it will really bond to you. It'll bond to the people that it has known as a cub, really closely bond to them. And they're so intelligent and loyal. That's the thing that attracts people to them. And you know, just that bonding is incredible. But they won't. In fact, I have one purebred tundra here. But only the people that knew him when he was young. He was actually going to be in the movies as a movie animal.
+
+[00:07:20] Art Bell:  
+Oh.
+
+[00:07:21] Teresa Martino:  
+And the woman who was going to was the trainer for him got into a car accident, and so he came from one place to my rescue place. Right. And he will only let the people see him who knew him as a young animal. Anyone else, he hides.
 
 [00:07:37] Art Bell:  
 Okay, I really feel the need to tell you a little story, and you may have already heard it, but I have a cat.
@@ -155,7 +161,13 @@ Well, my mom, she says that I always loved wolves as a kid, and I can remember m
 Yes.
 
 [00:12:01] Teresa Martino:  
-By people, you know, people watching how the wolves hunt. Sure. And how to take care of their families because they live in such tight social groups. They're really good examples that way.
+By people, you know, people watching how the wolves hunt.
+
+[00:12:03] Art Bell:  
+Sure.
+
+[00:12:04] Teresa Martino:  
+And how to take care of their families because they live in such tight social groups. They're really good examples that way.
 
 [00:12:10] Art Bell:  
 What are their social groups like? Are wolves, for example, faithful to their mates?
@@ -311,7 +323,13 @@ They're doing a coyote version of the I had to say that. Well, they're probably 
 Really?
 
 [00:22:43] Teresa Martino:  
-This is my territory. That's yours. You stay put. Really? Over here. Yeah, wolves do that too. Wolves, you know, when they howl are saying a variety of things.
+This is my territory. That's yours. You stay put.
+
+[00:22:46] Art Bell:  
+Really?
+
+[00:22:47] Teresa Martino:  
+Over here. Yeah, wolves do that too. Wolves, you know, when they howl are saying a variety of things.
 
 [00:22:53] Art Bell:  
 Is it? Can you actually begin to discern what they are saying?
@@ -1214,7 +1232,13 @@ Yeah, most of the time they are.
 So then, when you took McKenzie back to the wild, were you? Did you basically become nocturnal?
 
 [01:15:21] Teresa Martino:  
-I pretty much had to, and then you know we tried to kind of compromise of going out real early in the morning and then at dusk. Sure. But you know they can get up and hunt any time. You know if they get hungry, there are some that it just depends on the family group what they're used to and what they want to do. But for the most part, they're quite active at night.
+I pretty much had to, and then you know we tried to kind of compromise of going out real early in the morning and then at dusk.
+
+[01:15:30] Art Bell:  
+Sure.
+
+[01:15:32] Teresa Martino:  
+But you know they can get up and hunt any time. You know if they get hungry, there are some that it just depends on the family group what they're used to and what they want to do. But for the most part, they're quite active at night.
 
 [01:15:42] Art Bell:  
 All right, east of the Rockies, you're on call toll free 1-800-618-8255. Robert, you're not allowed to use your last name on the air. All right. It's about the only rule we have here, so let's try it all over again. Your name is Robert, and you're where, Robert?
@@ -1319,7 +1343,13 @@ Well, given that we're opening a system that has been closed and kept secretive 
 All right, this is going to create a definite storm, and what I'm hoping, as you know, I'm going in October. I'm hoping the storm plays itself out before October, and that the sky is clear over Giza for me. I guess that'd be the best way to put it. You tell me when you want to bring Larry on.
 
 [01:23:39] Richard C. Hoagland:  
-Okay. Well, let me set the stage here. Sure. There are a couple of announcements that I want to make before. First of all, let me give an update for all those who are following the Pathfinder story.
+Okay. Well, let me set the stage here.
+
+[01:23:42] Art Bell:  
+Sure.
+
+[01:23:42] Richard C. Hoagland:  
+There are a couple of announcements that I want to make before. First of all, let me give an update for all those who are following the Pathfinder story.
 
 [01:23:50] Art Bell:  
 Yes. Oh yes.
@@ -1343,13 +1373,31 @@ That's right, and it's made of metal and it's got little reticulated wheels, and
 All right, well that hangs. You're right. Unless something really remarkable happens, and they know it's going to happen. We'll leave that one though for the next few days. We'll just have to wait and see. Is there any update on MIR? Just before we launch to Egypt here, is there any update on MIR that you know of?
 
 [01:27:40] Richard C. Hoagland:  
-Well, the interesting thing about the MIR story is that it is now developing that they're going to launch a Progress rocket probably in the next week or so to bring up supplies. And in essence, what they're discussing is because when the Progress supply rocket or capsule, whatever you want to term this, ran into them yesterday, when they lost control of it through reasons that are totally unclear at this point, and it literally put a hole in the hull of the Spektr module. Yes. Which was Mike Foale's module with all his bio engineering and medical experiments, where he actually lived and he had his exercise gear and his clothes and his toothbrush and his toothpaste. It was so interesting to hear him asking for five tubes of toothpaste to be sent up on the resupply rocket this morning. Their plan is now to basically send them a bunch of new equipment, including jumper cables, and they're planning to string power cables, in essence, you know, super long jumper cables from the solar panels that are still functioning on the outside of that module, either outside by doing an EVA, a spacewalk, along the hull to the batteries inside in the station part of the station that's still functioning.
+Well, the interesting thing about the MIR story is that it is now developing that they're going to launch a Progress rocket probably in the next week or so to bring up supplies. And in essence, what they're discussing is because when the Progress supply rocket or capsule, whatever you want to term this, ran into them yesterday, when they lost control of it through reasons that are totally unclear at this point, and it literally put a hole in the hull of the Spektr module.
+
+[01:28:14] Art Bell:  
+Yes.
+
+[01:28:15] Richard C. Hoagland:  
+Which was Mike Foale's module with all his bio engineering and medical experiments, where he actually lived and he had his exercise gear and his clothes and his toothbrush and his toothpaste. It was so interesting to hear him asking for five tubes of toothpaste to be sent up on the resupply rocket this morning. Their plan is now to basically send them a bunch of new equipment, including jumper cables, and they're planning to string power cables, in essence, you know, super long jumper cables from the solar panels that are still functioning on the outside of that module, either outside by doing an EVA, a spacewalk, along the hull to the batteries inside in the station part of the station that's still functioning.
 
 [01:29:00] Art Bell:  
 Or an internal spacewalk.
 
 [01:29:03] Richard C. Hoagland:  
-Or an internal. What's interesting to me is, unlike the American sophistication, where when you dock, you have little power latches that automatically meet and nest. Sure. They apparently, when they dock these things, the Russian technology is so simple that they literally had strung wires through the airlock, and when they had to close the doors, that was to keep air from rushing out. Yes, they literally cut the cables in two.
+Or an internal. What's interesting to me is, unlike the American sophistication, where when you dock, you have little power latches that automatically
+
+[01:29:12] Art Bell:  
+Sure.
+
+[01:29:12] Richard C. Hoagland:  
+Meet and nest.
+
+[01:29:13] Art Bell:  
+Sure.
+
+[01:29:14] Richard C. Hoagland:  
+They apparently, when they dock these things, the Russian technology is so simple that they literally had strung wires through the airlock, and when they had to close the doors, that was to keep air from rushing out. Yes, they literally cut the cables in two.
 
 [01:29:31] Art Bell:  
 Oh boy!
@@ -1562,7 +1610,13 @@ Yes, sir, or yesterday morning, now. The twenty sixth.
 Right. Okay. All right. Well, there he is, Richard. Fresh back from Egypt. It's up to you. What did he bring?
 
 [01:46:24] Richard C. Hoagland:  
-Well, what Larry has brought, and I don't want to leap to the end of the story, but I want him to tell you what he's got. He has hard evidence in the form of actual samples from inside the Great Pyramid, testifying to an unknown and probably, and I'm going to use this term, probably illegal excavation going on inside the Great Pyramid even now. He has brought back video, a what is it, about an hour and 20 minute interview. Yes. With a key person who has witnessed some of these remarkable events. The interview is all in Arabic, and we're going to have to have it translated. And we're not going to reveal the name of the interviewee for obvious reasons because he is still in Egypt, and we want to protect his safety. He would be in immediate danger. He has been threatened, and it was only with great skill that Larry, with the aid of a friend or two in Egypt, was able to convince him, over the protestations of his own family, to eventually describe what occurred and the threats that he is under and things like that.
+Well, what Larry has brought, and I don't want to leap to the end of the story, but I want him to tell you what he's got. He has hard evidence in the form of actual samples from inside the Great Pyramid, testifying to an unknown and probably, and I'm going to use this term, probably illegal excavation going on inside the Great Pyramid even now. He has brought back video, a what is it, about an hour, hour and 20 minute interview?
+
+[01:46:57] Larry Hunter:  
+Yes.
+
+[01:46:58] Richard C. Hoagland:  
+With a key person who has witnessed some of these remarkable events. The interview is all in Arabic, and we're going to have to have it translated. And we're not going to reveal the name of the interviewee for obvious reasons because he is still in Egypt, and we want to protect his safety. He would be in immediate danger. He has been threatened, and it was only with great skill that Larry, with the aid of a friend or two in Egypt, was able to convince him, over the protestations of his own family, to eventually describe what occurred and the threats that he is under and things like that.
 
 [01:47:35] Art Bell:  
 Well, let us go back to what we thought we knew a couple of months ago, Richard, and let's tell people what it is, just flat out. Okay. Why don't you tell them? In other words, there have been parties, there have been people that have gone to Egypt, organizations have taken photographs, done X-ray work, have done a lot of groundwork, and inevitably, after they go over there and do the groundwork, they're kicked out. Zahi Hawass and company kick them out, and then there has been a suspicion that Zahi proceeds to do his own excavation. He lets them do the groundwork, spends money, and then takes over and goes for the glory.
@@ -1649,7 +1703,13 @@ Something behind a little eight-inch square door.
 Gotcha.
 
 [01:52:57] Richard C. Hoagland:  
-Now, as soon as I heard this, and this was from you know back in '93, I said to myself, "Aha!" Because it confirmed in my mind my own model, which is that the Great Pyramid is not a tomb, it's a time capsule. And how do you protect an extraordinarily important find in the middle of 6.5 million tons of limestone piled up in a cone shape, which has been ravaged by you know imams and Englishmen and Frenchmen and Japanese and American tourists and graffitized and attacked by every possible culture to try to get at the treasure in the pyramid. Yes. Answer. You put the real prize deep inside up a tiny narrow shaft that no human being could ever get into until the culture behind that human being developed science and technology and engineering and robots.
+Now, as soon as I heard this, and this was from you know back in '93, I said to myself, "Aha!" Because it confirmed in my mind my own model, which is that the Great Pyramid is not a tomb, it's a time capsule. And how do you protect an extraordinarily important find in the middle of 6.5 million tons of limestone piled up in a cone shape, which has been ravaged by you know imams and Englishmen and Frenchmen and Japanese and American tourists and graffitized and attacked by every possible culture to try to get at the treasure in the pyramid.
+
+[01:53:40] Art Bell:  
+Yes.
+
+[01:53:40] Richard C. Hoagland:  
+Answer. You put the real prize deep inside up a tiny narrow shaft that no human being could ever get into until the culture behind that human being developed science and technology and engineering and robots.
 
 [01:53:57] Art Bell:  
 There are still aspects of this tunnel, though, that we do not understand. In other words, why would there be a door that a human could not get to? That even if you could get to, could not be opened.
@@ -1781,7 +1841,13 @@ All right. So the U.S. intervened. Hawass was put back in place, and the practic
 But what you're missing is is that Hawass is known about these things for years before his attempts to get Gantenbrink in there to put ventilation for the pyramid was, in my opinion, a front because he installed a very looks like cheap fan and built a very multi-million dollar robot. And what was the objective? If it was to keep the pyramid cooler. Today, when you go in there, that fan seems to have blocked all airflow. So hot that when you're in there, it's almost like a sauna. Sweat profusely, and it gets about 100 degrees. It gets all over the video cameras, and you have to take them away from your face because the video is sensitive to water. Right. And I personally have experienced the high increase in the temperatures in that pyramid so much so that when you come out, you're soaking wet.
 
 [02:03:27] Richard C. Hoagland:  
-When we were trying to think of someone who could be a representative of Enterprise, this very broad investigation into connections between Egypt, Mars, NASA, and now ultimately Phoenix, Larry came to mind because of his unique background. So I think what we need to do is to have Larry tell you what he's been doing in general terms for about 18 years, and what other information he has developed separately regarding what is in the pyramid that Hawass could have known about and had been trying to use other mechanisms to get to, other than those that were known by other people in Egypt. Correct. Larry?
+When we were trying to think of someone who could be a representative of Enterprise, this very broad investigation into connections between Egypt, Mars, NASA, and now ultimately Phoenix, Larry came to mind because of his unique background. So I think what we need to do is to have Larry tell you what he's been doing in general terms for about 18 years, and what other information he has developed separately regarding what is in the pyramid that Hawass could have known about and had been trying to use other mechanisms to get to, other than those that were known by other people in Egypt.
+
+[02:04:07] Larry Hunter:  
+Correct.
+
+[02:04:08] Richard C. Hoagland:  
+Larry?
 
 [02:04:09] Larry Hunter:  
 Yes. Well, I've been on this for about 18 years. I originally went to Egypt in 1979 in the summer solstice, and it was during that time that I was allowed to go down into the subterranean chambers of the Great Pyramid area, which was closed to the public. And I crawled out to the end of the dead end passage, about 52 feet back there is no no no exit. You just go out and come back. But while I was out there, I was hearing a lot of voices and people, and couldn't understand where they were coming from. At least down in the bottom, at the very end of what was supposed to be solid rock by any books that I had ever read. Well, I could hear there was a pattern to the noise that it would get louder and louder, and then I would hear the coffer in the King's Chamber with a guide. You know, when you take these tours, he says this is the coffer of the king, and then he hits it with his hand, and you can hear the bell tone sound of the coffer. It's a unique signature of that object in the king's room, our quote king's room. So I knew that this room was connected at least through the unknown parts of the pyramid, because that sound was coming directly to me. And this happened in 1979, and I was at a loss to explain any of this. But I know my experience, and I was down there for several hours. And in the process of that, I had the watch with phosphors on it, and I was curious how long I had been down. And I didn't have a light with me. I was actually in the dark the whole time. Is is that I looked at my watch, and I was totally surprised to find the phosphors glowing brighter than if I had just put a very bright light on it and then taken it away. It was that fresh. In my experience with phosphors, when you hit it in light and take it into a dark room, it diminishes. Sure. This was quite the opposite. There were several other things that occurred in there, but that was my first experience with what I had labeled a secret room. And this room we can only be described via the experiences of the modern village pyramid workers. And I want to coin this term because it's the pseudonym that I would like to use to protect all of the people in Egypt that are these modern village pyramid workers from any backlash of them having revealed to me their secrets concerning the subjects that I was very interested in, because they're not allowed to talk. But through me, and if I just use the term "molid" or modern village pyramid worker, you can get the feel that even in the time of Pharaoh, he had his village workers that did the work. They don't get much credit other than they always lived there, and no different today is that there is a village at the base of the pyramid called Nazlet el-Samman, which has just such workers. Any maintenance that goes on, they're brought in, iron work, etc. All the way from the taxi drivers, the horses, the camels, and any others that that may do the business of the pyramid for the modern tourists coming in and/or doctors from around the world to do their research.
@@ -2756,7 +2822,13 @@ So the thing that I'm concerned with is we're coming up on a key date because of
 July, you mean July?
 
 [03:10:05] Richard C. Hoagland:  
-I was going to say July. And Larry and his colleague-it's getting late over here, guys. Larry and his colleague finding the bags of rocks, big rocks, which are the kind that you get when you break through a hole and go tumble into a larger chamber. All right, that's when the stuff gives way and you get the big pieces. Sure. So I think his inference that those are the last pieces when they got through in the new tunnel up above is very accurate. That implies to me that we're on the verge of some kind of climax, and I am very disturbed by what appeared on NASA's website tonight regarding Mars Pathfinder, because I'm beginning to believe that there will be two programs regarding Mars. The one we get to see in the computer, very nicely made up in the virtual reality world of digital data bits, so that all the honest folks think they're seeing Mars when in fact they're seeing an incredibly sophisticated high-tech simulation. And then the real program, which will culminate for some purpose unknown on the 20th in synchronization with events to be held in the pyramid at Giza itself. The 20th from Mars's aspect.
+I was going to say July. And Larry and his colleague-it's getting late over here, guys. Larry and his colleague finding the bags of rocks, big rocks, which are the kind that you get when you break through a hole and go tumble into a larger chamber. All right, that's when the stuff gives way and you get the big pieces.
+
+[03:10:21] Art Bell:  
+Sure.
+
+[03:10:22] Richard C. Hoagland:  
+So I think his inference that those are the last pieces when they got through in the new tunnel up above is very accurate. That implies to me that we're on the verge of some kind of climax, and I am very disturbed by what appeared on NASA's website tonight regarding Mars Pathfinder, because I'm beginning to believe that there will be two programs regarding Mars. The one we get to see in the computer, very nicely made up in the virtual reality world of digital data bits, so that all the honest folks think they're seeing Mars when in fact they're seeing an incredibly sophisticated high-tech simulation. And then the real program, which will culminate for some purpose unknown on the 20th in synchronization with events to be held in the pyramid at Giza itself. The 20th from Mars's aspect.
 
 [03:11:15] Larry Hunter:  
 Because we're dealing with the helical rising of Sirius coming up on the 26th of July, which is where, from the Egyptians' point of view on the Giza Plateau and the horizon, is that Sirius will come up just before the sun after having been behind it for 70 days. And this activity of going on now is foreshadowing the event of some ceremony associated with that star rising,
