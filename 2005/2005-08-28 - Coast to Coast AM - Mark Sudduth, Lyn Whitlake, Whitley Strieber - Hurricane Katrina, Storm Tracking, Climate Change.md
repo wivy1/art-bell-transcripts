@@ -214,8 +214,8 @@ Something like that. Yeah, roughly 80 miles.
 [00:17:31] Mark Sudduth:  
 Well, we're trying to do that tonight. So far, with the first one, I'm going to be honest with you. We didn't have any success. Something went wrong. We had to set it up. It's automatic. It's recording, but it's not transmitting. We have two more opportunities to put another two of them out there and have them transmit.
 
-[00:17:48] Art Bell:  
-Wait, Mark. What are they? What are them? Describe these things you're talking about.
+[00:17:47] Art Bell:  
+Okay, wait, wait. Wait, Mark. What are they? What are them? Describe these things you're talking about.
 
 [00:17:53] Mark Sudduth:  
 They are automatic, automated weather stations, and they have the ability to record the wind, the air pressure. They have cameras to record into VCRs, digital recording as well, so that we can basically replace people with these automated, remotely operated recording units to do like a storm chaser would. Except, I don't think a storm chaser should be down there during this one. It's going to be kind of lethal.
@@ -308,7 +308,13 @@ I understand. Where can you tell me about where the hurricane is right now, and 
 That's right. This is the most crucial time coming up from New Orleans, the next several hours, as to whether or not this will take a jog more towards New Orleans or more towards the east and impact you know right over where I am in Gulfport. As it looks right now, it is still on a heading east of New Orleans, where the eye itself would not pass directly over New Orleans.
 
 [00:27:53] Art Bell:  
-What would that so far? Okay, Mark. What would that mean for New Orleans if it continued and stayed on the track it's on right now? What should they? What would they expect in New Orleans?
+What would that—
+
+[00:27:54] Mark Sudduth:  
+So, so far.
+
+[00:27:55] Art Bell:  
+Okay, Mark. What would that mean for New Orleans if it continued and stayed on the track it's on right now? What should they? What would they expect in New Orleans?
 
 [00:28:04] Mark Sudduth:  
 They would expect winds in excess of 100 miles per hour sustained for a long time, several hours. Driving rain. They will hear things breaking. The power will go out. There will be this enormous power flashes around. It'll look very much like some of those deadly lasers in the War of the Worlds movie, and the sound is very similar to that. Thankfully, though, we're not being attacked by aliens. Although people are going to think that it is unearthly because it is an incredible experience to go through the core of a major hurricane, much less a Category 5 hurricane, the worst of them all.
@@ -1298,7 +1304,13 @@ I hope everybody hopes you're right, Whitley.
 Yeah, I certainly hope I'm right, but I have to say that the reality of it is that this darn thing is already is still way stronger than it needs to be to cause this to happen, and there is a good possibility that toward dawn it will strengthen again.
 
 [01:54:34] Art Bell:  
-It I guess unimaginable go anyway at all, but Whitley, if by some miracle and God's will, New Orleans survives to be habitable, and it's all okay somehow. Isn't this enough of a shock and a wake-up call that after this, assuming they survive, they have to do something, you know, change the system of protection there? Or they, in other words, isn't this such a shock and wake-up call that they're going to have to move to change it?
+It, yeah, I guess—
+
+[01:54:35] Whitley Strieber:  
+Unimaginable.
+
+[01:54:36] Art Bell:  
+Go any way at all, but Whitley, if by some miracle and God's will, New Orleans survives to be habitable, and it's all okay somehow. Isn't this enough of a shock and a wake-up call that after this, assuming they survive, they have to do something, you know, change the system of protection there? Or they, in other words, isn't this such a shock and wake-up call that they're going to have to move to change it?
 
 [01:55:05] Whitley Strieber:  
 Well, the problem is this: other cities, Galveston, Houston, Miami, cities along the Atlantic coast, other cities on the Gulf Coast,

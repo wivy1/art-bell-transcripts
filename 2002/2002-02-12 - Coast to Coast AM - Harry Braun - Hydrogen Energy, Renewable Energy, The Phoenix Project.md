@@ -534,7 +534,7 @@ And when on the way there, I saw a car accident.
 And you were late.
 
 [00:34:24] Caller 8:  
-Right.
+Pardon?
 
 [00:34:25] Art Bell:  
 And you were late.
@@ -1451,7 +1451,13 @@ $5 trillion.
 $5 trillion?
 
 [01:23:00] Harry Braun:  
-Yes. At $1,000. Well, you assume if we're at $1,000 in installed kilowatt now in small production. Right. If you mass produce wind machines, those capital costs will drop down to maybe $200 to $300 an installed kilowatt. So you're talking about systems that you would probably spend roughly $5 trillion on that. Plus, you've got an interstate hydrogen pipeline system that has to be laid. That's going to be probably another $1 trillion.
+Yes. At $1,000. Well, you assume if we're at $1,000 in installed kilowatt now in small production.
+
+[01:23:07] Art Bell:  
+Right.
+
+[01:23:08] Harry Braun:  
+If you mass produce wind machines, those capital costs will drop down to maybe $200 to $300 an installed kilowatt. So you're talking about systems that you would probably spend roughly $5 trillion on that. Plus, you've got an interstate hydrogen pipeline system that has to be laid. That's going to be probably another $1 trillion.
 
 [01:23:26] Art Bell:  
 Well, what about existing pipelines?
@@ -1604,10 +1610,16 @@ And this could be take today's average car. All right. How much money would it c
 Well, if you look, it would be very similar to what it costs to convert the car to natural gas from gasoline, and those have those conversion kits have been around for quite some time now. You're looking probably in the range of $1,500 to $2,000 per vehicle to convert the vehicle.
 
 [01:28:05] Art Bell:  
-1,500 to 2,000, huh? Now,
+1,500 to 2,000, huh?
 
 [01:28:09] Harry Braun:  
-If mass produce that, of course, those numbers will come down.
+Now, if you mass produce that,
+
+[01:28:09] Art Bell:  
+Would you-
+
+[01:28:10] Harry Braun:  
+of course, those numbers will come down.
 
 [01:28:12] Art Bell:  
 Would you require that that switch be made mandatory by the time you had full production of hydrogen?
@@ -1637,10 +1649,10 @@ Yes, and this is a way to employ millions of Americans, and they wouldn't be rak
 I'm looking for the holes in this, Harry. There must be some holes. What? What? So, since you so fully understand this technology, be absolutely honest with me and tell me what is the biggest technical criticism of your idea, or the idea of doing exactly what you're talking about, there must be. What would you say is the biggest critical opposition you face?
 
 [01:30:55] Harry Braun:  
-Well, that's a good question. That's probably not a fair question for me to try to answer, Art.
+Well, that's a good question. That's probably not a fair question for me to try to answer, Art. I-
 
 [01:31:00] Art Bell:  
-I sure is.
+Sure it is.
 
 [01:31:02] Harry Braun:  
 The-

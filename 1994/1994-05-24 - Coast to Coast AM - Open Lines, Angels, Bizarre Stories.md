@@ -2403,10 +2403,13 @@ Well, yes, I've had a number of people on in that category. Quite a number, actu
 I see. Is there anybody particular names that come to mind? Anybody that puts these materials out there?
 
 [02:14:37] Art Bell:  
-Well, yeah, sure. There was the talk host down in Dallas that I had on not long ago. He was on for several hours, and you know,
+Well, yeah, sure. There was the talk host down in Dallas that I had on not long ago. He was on for several hours, and-
 
 [02:14:50] Caller 27:  
-I think I caught the tail end of that show.
+You know, I think I caught the tail end of that show.
+
+[02:14:52] Art Bell:  
+I see.
 
 [02:14:52] Caller 27:  
 It was right after you had Miss Thompson on.
@@ -2682,13 +2685,16 @@ Well, yes. I'm calling you from Seattle. Now I've switched over in my little rad
 C. Crane.
 
 [02:27:30] Caller 30:  
-Five seven one one five seven. Okay, KFI
+Five seven one one five seven. Okay, KFI now.
 
 [02:27:34] Art Bell:  
-Now. KVI. Okay, KVI.
+K- KVI.
 
-[02:27:36] Caller 30:  
-Okay.
+[02:27:35] Caller 30:  
+Oh, KVI, okay.
+
+[02:27:35] Art Bell:  
+K- KVI, okay.
 
 [02:27:36] Art Bell:  
 Big important difference.
@@ -3744,18 +3750,12 @@ From gold.
 Yes, and luckily these gods are in wholesale, so they don't take it all at once. Just a little pain at a time, just over a long period of time.
 
 [03:15:37] Art Bell:  
-All right. I...
-
-[03:15:39] Caller 41:  
-Goodbye.
-
-[03:15:40] Art Bell:  
-I must go.
+All right. I... Goodbye. I must go.
 
 [03:15:42] Caller 41:  
-But stick to tuna, Art. Stick to tuna. Yeah.
+But stick to tuna, Art. Stick to tuna.
 
 [03:15:45] Art Bell:  
-All right. Goodbye. God, that was great. All right, that's it. I'm off to the world of shortwave, and I will put an appearance on 38.90 or 92. There was a vicious virus of a signal on there last night. It was hard to hear anything. So I'll crank up the shortwave rig and go on 3.892, say lower sideband or first clear near that.
+Yes. All right. Goodbye. God, that was great. All right, that's it. I'm off to the world of shortwave, and I will put an appearance on 38.90 or 92. There was a vicious virus of a signal on there last night. It was hard to hear anything. So I'll crank up the shortwave rig and go on 3.892, say lower sideband or first clear near that.
 
 Thank you all. It was another wonderful session of talk radio, and we'll do this tomorrow at whatever time we normally join you. Take care.

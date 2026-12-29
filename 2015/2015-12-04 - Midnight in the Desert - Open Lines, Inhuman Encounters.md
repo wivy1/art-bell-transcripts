@@ -2341,10 +2341,22 @@ Let's go to Denver and say, yo, you're on the air.
 Hi, Art. I've never been on a radio show before, so I'm real nervous.
 
 [02:06:51] Art Bell:  
-Oh well, just relax. Take a deep breath.
+Oh well, just relax.
+
+[02:06:52] Caller 24:  
+Okay.
+
+[02:06:53] Art Bell:  
+Take a deep breath.
 
 [02:06:54] Caller 24:  
-Okay, okay. I swear to you, this whole story's true. Okay. When I was a little kid, I was probably six or seven, so this would have been '76, '77. We lived in you know my family's house, and we had just moved there a couple of years before that. I had friends and family that came over, and when we were kids, we would stay up late and we would watch things on TV. And several people saw this. My two of my cousins saw it. Several of my friends. Several of my sister's friends. My sister. When you were sitting on the couch in the den, you could see through the kitchen to the hallway that went down to the bedrooms, and we would see this white figure walk past that doorway, and that's all it would ever do. And when me and my sister were asleep at night or going to sleep at night, occasionally we would see it walk past, and it never did anything but that. And it was just this white figure, like the shape of a man, but it had no features. So one night, I'm laying in bed, and I used to be just terrified of the dark, just terrified of the dark, and I'm laying in bed, and I would wake up at night, and I would call my dad for a glass of water, and I didn't really care if I got a glass of water or not. I was just scared. So I call my dad, and I'm like sitting up in the bed, and I'm like, "Daddy, Daddy," and the white thing walks past the door and stops, and it had never done that before, and it turns around and it looks at me, and I'm not at all scared. Okay, I should have been. If I saw this thing today, I would be terrified.
+Okay, okay. I swear to you, this whole story's true.
+
+[02:06:58] Art Bell:  
+Okay.
+
+[02:06:59] Caller 24:  
+When I was a little kid, I was probably six or seven, so this would have been '76, '77. We lived in you know my family's house, and we had just moved there a couple of years before that. I had friends and family that came over, and when we were kids, we would stay up late and we would watch things on TV. And several people saw this. My two of my cousins saw it. Several of my friends. Several of my sister's friends. My sister. When you were sitting on the couch in the den, you could see through the kitchen to the hallway that went down to the bedrooms, and we would see this white figure walk past that doorway, and that's all it would ever do. And when me and my sister were asleep at night or going to sleep at night, occasionally we would see it walk past, and it never did anything but that. And it was just this white figure, like the shape of a man, but it had no features. So one night, I'm laying in bed, and I used to be just terrified of the dark, just terrified of the dark, and I'm laying in bed, and I would wake up at night, and I would call my dad for a glass of water, and I didn't really care if I got a glass of water or not. I was just scared. So I call my dad, and I'm like sitting up in the bed, and I'm like, "Daddy, Daddy," and the white thing walks past the door and stops, and it had never done that before, and it turns around and it looks at me, and I'm not at all scared. Okay, I should have been. If I saw this thing today, I would be terrified.
 
 [02:08:51] Art Bell:  
 Okay, we're almost out of time here.
@@ -2365,19 +2377,13 @@ Okay. Well, he said that they were laying in bed, and he woke up, and he could h
 Okay. He looked over. She's crying. He couldn't move. She couldn't move. And there were these figures standing around him. And he heard somebody talking to me. And then all of a sudden, I started screaming. Everything disappeared. And then he ran and got his gun and came in there. That's the whole story.
 
 [02:10:10] Art Bell:  
-All right. Thank you very much for wrapping it up.
-
-[02:10:13] Art Bell:  
-All right. We are now going to engage fast blast. All of the numbers that I gave you are now operational. So when I punch that button, I want you to give me about one sentence that's very important, and stop there, because that's all the time we've got. And here we go. You're on the air.
+All right. Thank you very much for wrapping it up. All right. We are now going to engage fast blast. All of the numbers that I gave you are now operational. So when I punch that button, I want you to give me about one sentence that's very important, and stop there, because that's all the time we've got. And here we go. You're on the air.
 
 [02:10:35] Caller 25:  
 God, please bless the earth.
 
 [02:10:38] Art Bell:  
-Indeed, very well done. Thank you.
-
-[02:10:40] Art Bell:  
-Hello, you're on the air.
+Indeed, very well done. Thank you. Hello, you're on the air.
 
 [02:10:42] Caller 26:  
 I once had an encounter with an inhuman. He happens to come on after you.
@@ -2419,7 +2425,7 @@ Okay, you're not supposed to say all that. Just give me a sentence of importance
 Okay, I saw something inhuman. Want to tell you about it?
 
 [02:11:41] Art Bell:  
-Okay, next time. Hello, you're on the air.
+Okay, next time. Hello, you're on the air. Going-
 
 [02:11:46] Caller 30:  
 Eating a light bulb with no filling. Ugh.
@@ -2632,10 +2638,10 @@ I hope so. You're on the air. Hello.
 I fell down the rabbit hole and I came out on Earth. Good night.
 
 [02:17:00] Art Bell:  
-Yeah. Good night. You're on the air. Hello.
+Yeah. Good night. You're on the air. Hello. Hello?
 
-[02:17:05] Caller 59:  
-Hello? Mr. Bell?
+[02:17:06] Caller 59:  
+Mr. Bell?
 
 [02:17:07] Art Bell:  
 Yes.
@@ -2644,10 +2650,7 @@ Yes.
 How dare you?
 
 [02:17:10] Art Bell:  
-I do dare. How dare you?
-
-[02:17:13] Art Bell:  
-Hello. You're on the air.
+I do dare. How dare you? Hello. You're on the air.
 
 [02:17:15] Caller 60:  
 God came to me when I was 4 years old, as well.
@@ -2689,10 +2692,7 @@ Earlier, thank you. You're on the air. Hello.
 I saw shadow people in Afghanistan. And I see them in the house too.
 
 [02:17:56] Art Bell:  
-I bet they're everywhere, actually.
-
-[02:17:57] Art Bell:  
-You're on the air. Hello.
+I bet they're everywhere, actually. You're on the air. Hello.
 
 [02:17:59] Caller 65:  
 I want you to have Willie Nelson on again.
@@ -2779,10 +2779,7 @@ Hello, you're on the air.
 Hey, Art. Blues Image thinks you're great, man. Keep playing "Ride Captain Ride." Thanks, buddy.
 
 [02:19:50] Art Bell:  
-All right, thank you.
-
-[02:19:52] Art Bell:  
-Hi, you're on the air. Hello? No?
+All right, thank you. Hi, you're on the air. Hello? No?
 
 [02:19:57] Caller 74:  
 Hello, I-

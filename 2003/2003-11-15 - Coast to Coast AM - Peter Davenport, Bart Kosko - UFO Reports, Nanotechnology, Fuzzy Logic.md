@@ -17,19 +17,13 @@ Good evening to you. You're off on a little vacation or something somewhere, or 
 I'm at a conference down near Branson, Missouri, down on the southwest corner of Missouri. A conference called the Tri-Lakes Conference, put on by the Museum of the Unexplained, not too far from the famous Branson, Missouri, just north of there. And I am one of several speakers. Stan Friedman has spoken, John Greenewald, there are just any number of speakers here, and I'm one of several. It's been a wonderful conference, and we've shared a lot of interesting information with our audience.
 
 [00:06:57] Art Bell:  
-Okay, you're going to have to speak up good and loud for me. Our phone connection is so-so. God only knows what this telephone is like.
+Okay, you're going to have to speak up good and loud for me. Our phone connection is so-so.
 
-[00:07:03] Peter Davenport:  
-Is that better?
+[00:07:02] Peter Davenport:  
+God only knows what this telephone is like. Is that better?
 
 [00:07:04] Art Bell:  
-No, actually, it is quite a bit better. Thank you.
-
-[00:07:06] Peter Davenport:  
-Yes.
-
-[00:07:07] Art Bell:  
-So, Peter, you're at a conference, and the atmosphere then would be just right for what we're about to do. This is how recent a case you and I are about to talk about.
+No, actually, it is, it is quite a bit better. Thank you. Yes. So, Peter, you're at a conference, and the atmosphere then would be just right for what we're about to do. This is how recent a case you and I are about to talk about.
 
 [00:07:20] Peter Davenport:  
 Yeah. Well, let me say, first of all, I'm delighted to be back. It's great to hear your voice. I think over the years, Art, you and I, in my opinion, we have done some pretty exciting radio together on the subject of UFOs.
@@ -377,10 +371,10 @@ Well, the magnitude of the lies that we're told, if that scenario was accurate, 
 Yeah.
 
 [00:57:44] Art Bell:  
-So that
+Fast.
 
-[00:57:45] Peter Davenport:  
-That part of it I accept implicitly. There's no doubt in my mind. But what the business of big government is, big lies.
+[00:57:44] Peter Davenport:  
+So that, that part of it I accept implicitly. There's no doubt in my mind. But what the business of big government is, big lies.
 
 [00:57:53] Art Bell:  
 Yes, really big ones. And I mean, if you just took a portion of that, any part of that, we just get governments overturned. We killed our own president. We killed our own president. Yeah, like I'm sure that one's going to be made public.
@@ -389,7 +383,13 @@ Yes, really big ones. And I mean, if you just took a portion of that, any part o
 Secretary of Defense, probably in 1949.
 
 [00:58:12] Art Bell:  
-And James Forrestal and many others. He said people who threaten us are liquidated. Simple as that. So that makes those people murderers.
+And-
+
+[00:58:13] Peter Davenport:  
+James Forrestal.
+
+[00:58:14] Art Bell:  
+And many others. He said people who threaten us are liquidated. Simple as that. So that makes those people murderers.
 
 [00:58:22] Peter Davenport:  
 Yep.
@@ -581,7 +581,13 @@ We're almost there, and the machines are just not quite fast enough. But believe
 Well, professor, I went to the Super Bowl. I was lucky to have done that, and after the Super Bowl, it was revealed that they had had a face recognition computer, they're looking for bad guys, and I don't think offhand they found any. But if they're testing devices like that, that means that pretty soon a computer is going to be better than a human at recognition.
 
 [01:22:44] Bart Kosko:  
-You're onto it. And the FBI now, which used to take days to do a fingerprint scan, does it now? Promises a result now to police in less than two hours. That kind of power. I mean, someone looked at you folks in the stadium, probably had a lot of fun in the security room, and I believe the folks in Florida are trying to prevent that in local councils. But increasingly, we live in a world where surveillance is going up. You know, we're only putting more cameras in at traffic lights. We're not taking them out, and increasingly in public spaces. It started in private spaces and shopping malls and places like that, but on streets. And the fact is, like it or not, it does tend to decrease crime, or at least crime committed in the public. And so I think you'll see a lot more of it, and be much more powerful. And we really don't have the kind of laws we need to protect us from it.
+You're onto it. And the FBI now, which used to take days to do a fingerprint scan, does it now, promises a result now to police in less than two hours.
+
+[01:22:53] Art Bell:  
+Hmm.
+
+[01:22:54] Bart Kosko:  
+And that kind of power. I mean, someone looked at you folks in the stadium, probably had a lot of fun in the security room, and I believe the folks in Florida are trying to prevent that in local councils. But increasingly, we live in a world where surveillance is going up. You know, we're only putting more cameras in at traffic lights. We're not taking them out, and increasingly in public spaces. It started in private spaces and shopping malls and places like that, but on streets. And the fact is, like it or not, it does tend to decrease crime, or at least crime committed in the public. And so I think you'll see a lot more of it, and be much more powerful. And we really don't have the kind of laws we need to protect us from it.
 
 [01:23:31] Art Bell:  
 Well, at some point, once we get a machine of that magnitude, then the possibility of transferring what's in a human brain into a machine can't be that far-
@@ -1121,7 +1127,19 @@ It's an expensive, an obscene form of burial, perhaps, and worse. And it's often
 Are you really satisfied, intellectually, Professor, that being frozen in such manner would sufficiently preserve you-excuse the term-freezer burn, you know, and whatever all else might go on in that process-to actually have your consciousness revived intact? Do you really believe that, or what are the odds?
 
 [02:06:33] Bart Kosko:  
-The odds, maybe not at this moment, are very good. But the crucial point is that the tissue, once suspended, whatever damage it incurs through the icing process-they're always working to prove that-it doesn't decay, whether you have to wait five seconds or five centuries, when you're frozen, you can afford to do so, and so you're gambling against future science. Is it reasonable to assume that in 10, 50, 100, 500 years, we'll be able to with a nanotech type technology resurrect you, a molecule at a time, a cell at a time? Today, absolutely not. But there's a non-trivial probability of that right now, and that is only going to grow in time. Unfortunately, the first ones frozen will probably be the last ones thawed and repaired. It'll be so hard to do it.
+The odds, maybe not at this moment, are very good. But the crucial point is that the tissue, once suspended, whatever damage it incurs through
+
+[02:06:42] Art Bell:  
+Yeah.
+
+[02:06:42] Bart Kosko:  
+the ice, icing process-
+
+[02:06:43] Art Bell:  
+Yeah.
+
+[02:06:44] Bart Kosko:  
+they're always working to prove that-it doesn't decay, whether you have to wait five seconds or five centuries, when you're frozen, you can afford to do so, and so you're gambling against future science. Is it reasonable to assume that in 10, 50, 100, 500 years, we'll be able to with a nanotech type technology resurrect you, a molecule at a time, a cell at a time? Today, absolutely not. But there's a non-trivial probability of that right now, and that is only going to grow in time. Unfortunately, the first ones frozen will probably be the last ones thawed and repaired. It'll be so hard to do it.
 
 [02:07:19] Art Bell:  
 Sure.

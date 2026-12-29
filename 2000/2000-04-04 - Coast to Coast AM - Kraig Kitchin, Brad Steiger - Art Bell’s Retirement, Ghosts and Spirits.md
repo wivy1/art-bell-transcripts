@@ -1237,6 +1237,9 @@ Gotcha.
 [01:32:23] Caller 4:  
 And it is so eerie.
 
+[01:32:23] Art Bell:  
+All right.
+
 [01:32:29] Art Bell:  
 It is eerie.
 
@@ -1706,7 +1709,13 @@ Well, anyway, on my way home, I listen to you, and then I get to switch stations
 All right.
 
 [01:55:50] Caller 8:  
-And so she told me the story, but she didn't want to come on the air to tell you guys. Okay. So I'm kind of doing this secondhand.
+And so she told me the story, but she didn't want to come on the air to tell you guys.
+
+[01:55:55] Brad Steiger:  
+Okay.
+
+[01:55:55] Caller 8:  
+So I'm kind of doing this secondhand.
 
 [01:55:58] Brad Steiger:  
 You're her proxy then.
@@ -2504,7 +2513,19 @@ Yeah, it's an interesting story. Thank you.
 It really is hard. I mean, you know, in retrospect, boy, I wish I had asked that question, or boy, I wish I'd had that snappy comeback. But you know, something like that is freezing you in place.
 
 [02:53:54] Brad Steiger:  
-Right. Right. But sometimes, you know, when we question, we do remember. You know, like all he said, such and such, and I was hoping that I might be able to prompt a little more information.
+Right.
+
+[02:53:55] Art Bell:  
+It's-
+
+[02:53:55] Brad Steiger:  
+Right. But sometimes, you know, when we question, we do remember. You know, like, "Oh, he said such and such."
+
+[02:54:00] Art Bell:  
+Sure.
+
+[02:54:00] Brad Steiger:  
+And I was hoping that I might be able to prompt a little more information.
 
 [02:54:05] Art Bell:  
 Yeah, first time.

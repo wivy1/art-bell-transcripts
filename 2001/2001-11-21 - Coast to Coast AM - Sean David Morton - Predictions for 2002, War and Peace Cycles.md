@@ -1058,16 +1058,28 @@ Well, let me put this in the perspective of how it actually occurred. I was teac
 Well, that's pretty unlikely target. Your cat sitting on a lifeguard stand on the beach.
 
 [00:57:42] Sean David Morton:  
-Right, that's an unlikely target. But the class, and not only did the class hit it successfully, but even one woman in the class popped and said, "It's a white fluffy cat on the beach." Oh no! That's how specific they got.
+Right, that's an unlikely target. But the class, and not only did the class hit it successfully, but even one woman in the class popped and said, "It's a white fluffy cat on the beach."
+
+[00:57:50] Art Bell:  
+Oh no, really?
+
+[00:57:51] Sean David Morton:  
+I mean, that's how specific they got.
 
 [00:57:52] Art Bell:  
 That's impossible.
 
 [00:57:53] Sean David Morton:  
-With this target.
+With this target. And of course, it's something that
 
 [00:57:54] Art Bell:  
-And of course, it's something that the Amazing Randi would pay you millions for. But and should by the way, why have you not taken the Amazing Randi up on his offer?
+By chance.
+
+[00:57:55] Sean David Morton:  
+the Amazing Randi would pay you millions for. But, um-
+
+[00:57:58] Art Bell:  
+And should. By the way, why have you not taken the Amazing Randi up on his offer?
 
 [00:58:04] Sean David Morton:  
 Well, because he always changes his. I mean, nobody's ever going to collect that million bucks. He
@@ -1478,7 +1490,7 @@ This is a multibillion-dollar global campaign, not just by the military, but by 
 Sneezing.
 
 [01:36:40] Sean David Morton:  
-It's getting.
+It's getting into the-
 
 [01:36:41] Art Bell:  
 Let me tell you something though, on the side of those who might be doing this, assuming that their motives are good motives, with vaccines, Sean, I forget what the county is, but if you vaccinate, you know, a million people for almost anything, two or ten or a hundred are going to have nasty side effects, or some are even going to die.
@@ -1610,10 +1622,16 @@ We're looking at April. Here we go. April of 2000. I actually got it right here.
 April of 2001.
 
 [01:44:47] Sean David Morton:  
-2002\.
+2002. April of 2000-
 
 [01:44:48] Art Bell:  
-April 2002. I'm sorry. April of 2002.
+2000- I'm sorry, 2002.
+
+[01:44:49] Sean David Morton:  
+April of 2002.
+
+[01:44:50] Art Bell:  
+Yeah.
 
 [01:44:51] Sean David Morton:  
 There's some you know some heavy-duty stuff going on. There's once again at the same time the market was crashing. I also saw interest rates going down to 2%, which is we've got now, and I saw unemployment going up to 6.5, which is on its way to doing. But at the same time, the market is climbing. I guess we can talk about this now. But between April and June of 2002 is going to be the steady rise in the markets. That's where it's going to really pick up and pick up stability. By December of next year, the confidence in the market will be very, very high. It'll be back up into the realm of high 11,000, 12,000 or so.
@@ -1891,7 +1909,19 @@ Yes,
 And you know I saw it. I had a guy who was a friend of mine from when I was a kid living there, you know, unlock the gate and take me in and show me this hole. Says, well, it's down there, but it's all it was all flooded when I was there in '96. How much he actually does know? Remember, you know, Zahi's whole thing is to kind of make sure the establishment archaeological timeline doesn't get too screwed up. But at the same time, he also does admit that you know it's possible that the Sphinx is maybe 12,000 years old because there's been enough scientific evidence presented that the area around the Sphinx is 12,000 years old.
 
 [02:16:39] Art Bell:  
-Okay, listen, we're short on time. I'm going to take that as a yes. Is that okay? That's a yes, folks. You imagine satellites looking down on us. HAARP looking down on us.
+Okay, listen, we're short on time. I'm going to take that as a yes.
+
+[02:16:43] Sean David Morton:  
+Yes.
+
+[02:16:43] Art Bell:  
+Is that- Okay. That's a yes, folks.
+
+[02:16:45] Sean David Morton:  
+Yes.
+
+[02:16:50] Art Bell:  
+You imagine satellites looking down on us. HAARP looking down on us.
 
 [02:17:18] Art Bell:  
 All right, we are going to get phone line open here at least for a little bit for Sean David Morton. You there, Sean?
@@ -1942,7 +1972,19 @@ Yes, so she's going to be making a lot of news in regards to what's going on wit
 Okay, wildcard line, you're on the air with Sean David Morton. Hello.
 
 [02:22:22] Caller 13:  
-Hello, Art. Hello, Sean. Hi. Been a lot of interest expressed in Atlanta in Atlantis here on Coast to Coast in few weeks.
+Hello, Art. Hello, Sean.
+
+[02:22:24] Sean David Morton:  
+Hi.
+
+[02:22:25] Caller 13:  
+Been a lot of interest expressed in Atlant- in Atlantis here on Coast to Coast
+
+[02:22:29] Art Bell:  
+Mm.
+
+[02:22:29] Caller 13:  
+in the last few weeks.
 
 [02:22:30] Sean David Morton:  
 Great stuff.

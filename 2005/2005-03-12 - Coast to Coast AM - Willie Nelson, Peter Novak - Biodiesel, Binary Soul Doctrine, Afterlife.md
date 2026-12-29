@@ -994,7 +994,13 @@ Well, no, actually, I don't think that that was why.
 Oh.
 
 [01:20:55] Peter Novak:  
-I don't think that's why they removed it. I think that they removed it in the early part of the fourth century when the church merged with the Roman Empire with the Roman government, because, okay, if you're the government and you have control over the church and the church is saying to everyone, "Okay, you have many lives, you reincarnate many times, you want to get things right with things." Okay, well then, that reduces the control that the state has over you. However, if the state has the power not only to kill you in this life but also to permanently condemn you to an eternity in heaven or hell, that gives the state an awful lot more power. But in order to do that, the state has to deny the existence of reincarnation. So I think that they did that in order to increase the state's ability to control the population. They said, not only can we kill you, but we can permanently convict you to heaven or hell for the rest of your life. We have that kind of power over you, so you better pay attention and do what we want.
+I don't think that's why they removed it. I think that they removed it in the early part of the fourth century when the church merged with the Roman Empire with the Roman government, because, okay, if you're the government and you have control over the church and the church is saying to everyone, "Okay, you have many lives, you reincarnate many times, you want to get things right with things." Okay, well then, that reduces the control that the state has over you. However, if the state has the power not only to kill you in this life but also to permanently condemn you to an eternity in heaven or hell, that gives the state an awful lot more power. But in order to do that, the state has to deny the existence of reincarnation. So I think that they did that in order to
+
+[01:21:50] Art Bell:  
+Huh.
+
+[01:21:51] Peter Novak:  
+increase the state's ability to control the population. They said, not only can we kill you, but we can permanently convict you to heaven or hell for the rest of your life. We have that kind of power over you, so you better pay attention and do what we want.
 
 [01:22:06] Art Bell:  
 That's a pretty darn good point. I see exactly what you're saying. Of course, it would give them more control because let's say you had committed murder and there was a death penalty awaiting you. Gee, what difference would it make to you if you're just ready to hop on to the next life anyway?

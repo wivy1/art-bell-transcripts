@@ -92,13 +92,13 @@ So she said, "Well, what's going on? You know, what's happening? What's got you 
 My God!
 
 [00:08:22] Roger Leir:  
-And so she said to him, "Well, my gosh, why did they do that? Are they cutting back on the budget or whatever?" And she said, "I haven't told you this, Art, that he pointed to the ceiling and says, 'Because of them.'" And she said, "
+And so she said to him, "Well, my gosh, why did they do that? Are they cutting back on the budget or whatever?" And she said, and I haven't told you this, Art, that he pointed to the ceiling and says, "Because of them." And she said,
 
 [00:08:36] Art Bell:  
-Oh my,
+Oh my.
 
 [00:08:37] Roger Leir:  
-Who's them?" And he said, "I don't know who and heck or what they are, but they told us to stay out of space. So they've canceled, according to what she told me this morning, they canceled the contracts for Moon, Mars missions, and the Skylab because the Skylab was supposed to be a stepping stone where we could launch inexpensive manned spaceflight.
+"Who's them?" And he said, "I don't know who in the heck or what they are, but they told us to stay out of space." So they've canceled, according to what she told me this morning, they canceled the contracts for Moon, Mars missions, and the Skylab because the Skylab was supposed to be a stepping stone where we could launch inexpensive manned spaceflight.
 
 [00:09:05] Art Bell:  
 All right, I can fill you in a little bit. There was a memo on January 9th, which canceled all manned missions to the moon or Mars. Period. I mean, it flat canceled them. In the last couple of days, after a big controversy, Daniel Goldin, NASA administrator, reversed the whole thing, but without giving any details of any missions that are planned or budgeted. So, in other words, there actually was a memo that went out said the whole thing's being canceled. As the political flak hit the fan, Goldin reversed it, but now what you're saying is almost like another source, and we're canceling the space station.
@@ -389,10 +389,10 @@ It gets even weirder. There was a ball inside the clear glass-like Möbius strip
 That's right.
 
 [00:31:14] Derrel Sims:  
-Well, that's the way it is with hypnosis. A lot of times, people hypnotize these people, and they're hypnotizing the screen memory, and they think that's actually the memory, and it isn't. It's something that's installed by the beings themselves to keep you from getting to the event of what really they're up to, in my opinion. But anyway, the reason I think that that is a screensaver memory in that that part of the event is simply because the fact that the object had exploded, there would be heat, there would be an area of penetration. Doctor Leir and the other surgeon found no place of portal of entry in any of these any of the seven patients we found. No, no entry,
+Well, that's the way it is with hypnosis. A lot of times, people hypnotize these people, and they're hypnotizing the screen memory, and they think that's actually the memory, and it isn't. It's something that's installed by the beings themselves to keep you from getting to the event of what really they're up to, in my opinion. But anyway, the reason I think that that is a screensaver memory in that that part of the event is simply because the fact that the object had exploded, there would be heat, there would be an area of penetration. Doctor Leir and the other surgeon found no place of portal of entry in any of these any of the seven patients we found.
 
-[00:31:55] Art Bell:  
-No entry point,
+[00:31:54] Art Bell:  
+No, no entry p- no entry point?
 
 [00:31:56] Derrel Sims:  
 No portal of entry whatsoever. If it had been blown up and gone into his hand, there would have been heat, obviously, which would have caused obviously a reaction by the body in form of scar tissue and everything else.
@@ -1323,7 +1323,7 @@ Anacortes, Washington.
 All right.
 
 [01:49:21] Caller 2 (Aaron):  
-Okay, about a Californian and all that raining. Hello.
+Okay, about, uh, California and all that raining? Hello?
 
 [01:49:26] Art Bell:  
 I beg your pardon.
@@ -1338,7 +1338,13 @@ Yes.
 I was just thinking that wouldn't that have something to do with Nostradamus' prediction? With-
 
 [01:49:39] Art Bell:  
-Sir, you're off topic. You must not be listening to my program. Are you? You're not listening, are you?
+Sir, you're off topic. You must not be listening to my program.
+
+[01:49:43] Caller 2 (Aaron):  
+Okay.
+
+[01:49:43] Art Bell:  
+Are you? You're not listening, are you?
 
 [01:49:45] Caller 2 (Aaron):  
 I am.
@@ -1478,20 +1484,23 @@ And one other thing.
 [01:54:20] Art Bell:  
 Either one of you, Derrel, can you tell us what month?
 
-[01:54:23] Caller 6:  
-The three lighted objects.
+[01:54:23] Derrel Sims:  
+Uh, the, um-
+
+[01:54:25] Caller 6:  
+The three lighted objects that, uh-
 
 [01:54:29] Art Bell:  
-But yeah, the
+Yeah, the, the actual-
 
 [01:54:29] Derrel Sims:  
-The actual. Oh, that was in October 1969 when she went on the camping trip. Now that doesn't mean that's when she was implanted, but that's when we suspect that it occurred.
+Oh, that was in October 1969 is when she went on the camping trip. Now that doesn't mean that's when she was implanted, but that's when we suspect that it occurred.
 
 [01:54:38] Caller 6:  
-Yeah, I this is like the fourth time I've heard something of that nature that took place in 1969. I'm just well,
+Yeah, I've, I've- this is like the fourth time I've heard something that- of that nature that took place in 1969. I'm just-
 
 [01:54:44] Derrel Sims:  
-I'll give you a good hint that most people don't know anything about, and it'll come out in my book, Alien Hunter, is that most people get abducted in multiples or divisions or some form of elevens. If you'll look in the back of Ray Fowler's book and look at the abduction times there, you will be astounded. Find they're all in divisibles or multiples of eleven.
+Well, I'll give you a good hint that most people don't know anything about, and it'll come out in my book, Alien Hunter, is that most people get abducted in multiples or divisions or some form of elevens. If you'll look in the back of Ray Fowler's book and look at the abduction times there, you will be astounded. Find they're all in divisibles or multiples of eleven.
 
 [01:55:04] Caller 6:  
 One more thing, when being abducted, I think it's best to go with the flow.

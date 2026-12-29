@@ -251,13 +251,7 @@ Well,
 One person.
 
 [00:35:50] Art Bell:  
-Yeah. Well, well, all right.
-
-[00:35:52] Caller 4 (Mike):  
-I be-
-
-[00:35:53] Art Bell:  
-Sure. I suppose if all the demons were exorcised, then there'd be nobody left to do the evil that is so rampant out there right now. And Father Martin did say that the speed with which evil is increasing in the world is frightening indeed. And that was some time ago. He was referring to about an 800% increase in New York alone, and it seems to be on the increase everywhere. So, hmm, that fellow might have something. First-time caller line, you are on the air. Hello.
+Yeah. Well, well, all right. I be- Sure. I suppose if all the demons were exorcised, then there'd be nobody left to do the evil that is so rampant out there right now. And Father Martin did say that the speed with which evil is increasing in the world is frightening indeed. And that was some time ago. He was referring to about an 800% increase in New York alone, and it seems to be on the increase everywhere. So, hmm, that fellow might have something. First-time caller line, you are on the air. Hello.
 
 [00:36:29] Caller 5 (Garrett):  
 Hey, how's it going?
@@ -893,9 +887,15 @@ This is the first time they've ever done this, by the way. This is everything wa
 I guess
 
 [01:14:15] Michio Kaku:  
-He had never done this before, putting shooting a TV camera right into the core of a melted reactor, and you know there were evacuation plans to evacuate large portions of Detroit. Were they? There was a sodium explosion.
+He had never done this before, putting shooting a TV camera right into the core of a melted reactor, and you know there were evacuation plans to evacuate large portions of Detroit.
 
 [01:14:29] Art Bell:  
+Were they-
+
+[01:14:29] Michio Kaku:  
+If it was a sodium explosion.
+
+[01:14:31] Art Bell:  
 Were they telling the people of Detroit what was going on at the time?
 
 [01:14:34] Michio Kaku:  
@@ -1550,7 +1550,13 @@ Right.
 And we had 30,000 tactical and strategic nuclear weapons. So we had not just 100 megatons, but thousands of megatons to spare. And so, in case of a full-scale war, then all computer programs would say that, yeah, you're talking about something like would kill the dinosaurs. And so you are talking about something that could inflict not just you know growing areas and farmland, but the entire population of the earth. So the human race itself could face extinction if a sizable fraction of these weapons were set off. It's very sobering. So I think the alternative is to negotiate and bring down these numbers. Right now we're in the thousands, and
 
 [01:58:41] Art Bell:  
-I guess what I was asking, though, Professor, is: Wouldn't there be a level of danger when it got too low? Do you follow me? Well, if it's psychology, if it sounds psychology that it's suicidal and that's why it hasn't happened yet, then bringing it to the point where it might be slightly less than suicidal wouldn't be bright necessarily, would it?
+I guess what I was asking, though, Professor, is: Wouldn't there be a level of danger when it got too low? Do you follow me?
+
+[01:58:54] Michio Kaku:  
+Well, uh-
+
+[01:58:54] Art Bell:  
+If, if it's psycholo- if it's sound psychology that it's suicidal and that's why it hasn't happened yet, then bringing it to the point where it might be slightly less than suicidal wouldn't be bright necessarily, would it?
 
 [01:59:02] Michio Kaku:  
 Well, Robert McNamara, the late Secretary of Defense, advocated something called minimal deterrence, that is, maybe like 100 warheads. So each side would have 100 warheads, sufficient to perhaps destroy the Earth via nuclear winter, and that would then bring us down to you know a fairly low level of nuclear bombs, but sufficient again to cause havoc with the atmosphere and havoc on the planet Earth. Now that, of course, lets the cat out of the bag. These weapons are for political purposes. They're to threaten people.
@@ -1724,7 +1730,7 @@ You bet, you bet, you bet.
 You wind it down rather than accelerate it.
 
 [02:06:55] Art Bell:  
-Professor, hold time.
+Professor, hold tight.
 
 [02:08:05] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2345,7 +2351,7 @@ Yeah, so the poles could migrate, or the poles could gradually damp. This is all
 And on that note, Professor, we're out of time. I could go on forever. God, it's great to talk to you, and I'll look forward to doing it the next time. But we're out of time. We're out of time, Professor. Thank you.
 
 [02:48:42] Michio Kaku:  
-My pleasure. Anytime.
+Okay. My pleasure. Anytime.
 
 [02:48:43] Art Bell:  
 Good night.

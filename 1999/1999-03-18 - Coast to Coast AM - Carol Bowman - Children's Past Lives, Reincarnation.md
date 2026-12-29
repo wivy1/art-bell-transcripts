@@ -2432,7 +2432,13 @@ They did.
 Yeah, they were having a advertising problem.
 
 [03:13:48] Art Bell:  
-Well, I can understand that could happen there. Yeah. Hopefully, somebody will come along and resurrect it.
+Well, I can understand that could happen there.
+
+[03:13:51] Caller 22 (Mike):  
+Yeah.
+
+[03:13:51] Art Bell:  
+Hopefully, somebody will come along and resurrect it.
 
 [03:13:53] Caller 22 (Mike):  
 Oh yeah, I'm hoping because I really enjoyed that job. It was fun. Yeah, I kept trying to talk the guy into bringing you back, and I guess it's kind of an expensive process to do that.

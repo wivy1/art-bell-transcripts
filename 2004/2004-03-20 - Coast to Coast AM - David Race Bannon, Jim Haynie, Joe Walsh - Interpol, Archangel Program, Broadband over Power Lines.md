@@ -569,10 +569,16 @@ How about now? Is this better?
 That's good. But yes, sir.
 
 [01:01:02] Caller 5 (Dieter):  
-Okay. Yeah, I agree with what the previous caller just talked about in regards to you would not be able to listen to other shortwave broadcast stations, and not only that, but what about amateur radio as well as some other radios? You know, being the last bastion of free, open, uncensored communication. In other words, you're not forced into commercialized communications whereby you have to pay. You know, it's to me, it's one of the last open, free methods of communication. The other thing I'd also like to point out is during 9/11, I'll never forget when that happened. I left work and I rushed home. I turned on my shortwave amateur rig, and I got to tell you, there were about a dozen emergency nets that covered the complete eastern coast of the United States from Maine all the way down to Florida and out to the Midwest. And communications on HF was the only way to do it, and it was excellent. It cannot be emphasized enough that we need a wireless communications infrastructure that does not rely upon cell phone towers, repeaters, or satellites.
+Okay. Yeah, I agree with what the previous caller just talked about in regards to you would not be able to listen to other shortwave broadcast stations, and not only that, but what about amateur radio as well as some other radios? You know, being the last bastion of free, open, uncensored communication. In other words, you're not forced into commercialized communications whereby you have to pay. You know, it's to me, it's one of the last open, free methods of communication. The other thing I'd also like to point out is during 9/11, I'll never forget when that happened. I left work and I rushed home. I turned on my shortwave amateur rig, and I got to tell you, there were about a dozen emergency nets that covered the complete eastern coast of the United States from Maine all the way down to Florida and out to the Midwest. And communications on HF was the only way to do it, and it was excellent. It cannot be emphasized enough that we need a wireless communications infrastructure that does not rely upon cell phone towers,
+
+[01:02:05] Art Bell:  
+Yes.
+
+[01:02:05] Caller 5 (Dieter):  
+Repeaters, or satellites.
 
 [01:02:06] Art Bell:  
-Yes, I'm exactly right. That is exactly right, isn't it, Jim?
+Yes! I- Exactly right. That is exactly right, isn't it, Jim?
 
 [01:02:11] Jim Haynie:  
 Absolutely. I was also watching television when the 9/11 occurred, and while they weren't showing the Pentagon, they were showing the twin towers. And within a few minutes, I got a call from the Salvation Army. Their national headquarters wanted to know how many amateurs could I muster up and get up to the Pentagon. That's where they were interested getting help right away. And fortunately, we did. Ham radio has been a passion in my life for a long time, and many instances I've had an opportunity to help somebody else. And as one of our people pointed out, ham radio saves lives, and we want to continue to be able to do that. And it's an important part of the fabric of this nation is to have this independent infrastructure that doesn't depend on all the high tech type of communications,
@@ -848,7 +854,13 @@ Certainly, is it possible to make a body not exist, disappear?
 It is. However, I should say that for most of our assignments, 99% of them, we instead would leave evidence for what's known in Interpol as washer dryers. That is, the agents assigned to watch the subsequent investigation of the death of this individual. Frequently, we would leave in plain sight much of the material, particularly the photographs of that individual molesting children, which frequently made for a very quick investigation by the homicide detectives in whichever country. Often, those homicide detectives were working in tandem with Interpol on the investigation.
 
 [01:31:17] Art Bell:  
-Anyway, so like, on a category of these things happen. So, Doctor, let's come back to where we were at the top of the hour. I mean, I kept sensing, you know, a regret. How did this start on you? How did you? When did you realize you weren't either you weren't cut out for this, or it began to weigh on you so heavily that you took a different view of it all? I mean, how did that happen?
+Uh-huh.
+
+[01:31:18] David Race Bannon:  
+Anyway.
+
+[01:31:19] Art Bell:  
+So like, on a category of these things happen. So, Doctor, let's come back to where we were at the top of the hour. I mean, I kept sensing, you know, a regret. How did this start on you? How did you? When did you realize you weren't either you weren't cut out for this, or it began to weigh on you so heavily that you took a different view of it all? I mean, how did that happen?
 
 [01:31:54] David Race Bannon:  
 Well, I won't pretend that there isn't certainly an addictive nature to bloodlust, and that was encouraged. As a matter of fact, we there is an entire mechanism within the Interpol subdirectorate, Archangel, that patted us on the back for a job well done. And although I may have had a number of moral reservations for the actions that we were doing, I bought completely into the training. Having said that, however, there were a number of occasions when, after completing an assignment, I was not only shocked at how I perhaps enjoyed eliminating this individual, but also at how we enjoyed torturing these individuals. It is a great shame to anyone who has been involved in this type of work that they grow to enjoy it, and that certainly wore on me. The dawning realization-
@@ -1142,7 +1154,7 @@ Well, during the confrontation, she was in a parking garage in downtown Seoul, a
 I'm sorry. This is in Seoul?
 
 [02:00:31] David Race Bannon:  
-Seoul, South Korea.
+Yeah, Seoul, South Korea.
 
 [02:00:32] Art Bell:  
 Seoul, South Korea. At this point, yes. Okay. So.
@@ -1456,7 +1468,13 @@ What happened was is that throughout many many cases,
 Yes,
 
 [02:26:55] Caller 7 (Kenny):  
-Child pornography in the process.
+Real child pornography
+
+[02:26:56] Art Bell:  
+Okay.
+
+[02:26:56] Caller 7 (Kenny):  
+In the process.
 
 [02:26:57] Art Bell:  
 I understand. Now I know what he's talking about, Doctor. Do you?
@@ -1516,13 +1534,13 @@ My guest is Doctor David Race Bannon, and believe me when I tell you, you don't 
 Correct.
 
 [02:33:03] Art Bell:  
-How's it? How's it sold? Have you done?
+How's it? How's it sold? How have you done?
 
 [02:33:06] David Race Bannon:  
-Oh well, we're in our second printing, and oh,
+Oh well, we're in our second printing, and there's-
 
 [02:33:09] Art Bell:  
-It's doing all right.
+Oh, you're doing all right.
 
 [02:33:10] David Race Bannon:  
 Yeah, and it's doing all right. There's certainly been a lot of interest, and I should say this, Art. People who've read it have been very generous in not only their praise of myself, but in their growing aware through this growing awareness of child trafficking, they've been actively involved. I get many email from people who have aggressively pursued means within their community to distribute brochures from the National Center for Missing and Exploited Children to write their senators, etc. And that is perhaps the greatest reward I could have for this book that people are aware and taking action.
@@ -1531,10 +1549,10 @@ Yeah, and it's doing all right. There's certainly been a lot of interest, and I 
 You wrote down a question to be asked of you, which is a really good one. After all those years and all you did, would you do it all again?
 
 [02:34:02] David Race Bannon:  
-And even though I wrote that to be asked every time,
+And even though I wrote that to be asked every time when I'm asked-
 
 [02:34:06] Art Bell:  
-I see you wrote because it's really a good question. I mean, it really is a good question.
+I assume you wrote because it's really a good question. I mean, it really is a good question.
 
 [02:34:11] David Race Bannon:  
 At age 18.5, then 19 years old, when I first joined Archangel, I was so sure I was doing the right thing, and I had very strong emotional reasons for pursuing that action. When I think of the young children we were able to save.

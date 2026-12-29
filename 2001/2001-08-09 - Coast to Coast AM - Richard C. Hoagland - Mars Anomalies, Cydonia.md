@@ -875,7 +875,13 @@ Chee Chee.
 Yeah, Chee Chee. She's so cute.
 
 [00:34:03] Art Bell:  
-Yeah, cats are cute. Yeah. Some fellow called earlier and said, "Well, a lot of people say cats are dumb."
+Yeah, cats are cute.
+
+[00:34:04] Caller 11 (Laura):  
+Yeah.
+
+[00:34:05] Art Bell:  
+Some fellow called earlier and said, "Well, a lot of people say cats are dumb."
 
 [00:34:09] Caller 11 (Laura):  
 Oh no, they're smart.
@@ -2135,7 +2141,7 @@ Yes, Richard, I've watched the ocean from time to time, tongue in cheek.
 The reason we have two tides is because the moon is the culprit here. The moon raises gravitationally a lump of water on the one side of the Earth. That's where you have one high tide. But what most people don't know is that on the other side of the Earth, exactly the same moment, you have another high tide, 180 degrees opposite, and there's some funny little physics, and that diagram explains it. If people want to go and kind of study it, but you know we don't have to get into the details. But on every body where you would have tides,
 
 [01:38:26] Art Bell:  
-Actually I would like to understand that. Hold on, Richard, he's right. We have a high tide on this side which is facing the moon. I understand, I think the physics behind that, but I don't understand the physics that would create a high tide on the other side of the Earth, which is not seeing the moon or the influence from the moon. We'll ask about that. I'm Art Bell. This is Coast to Coast AM. Good morning or afternoon or evening or whatever it is wherever you are.
+Yeah, actually I would like to understand that. Hold on, Richard, he's right. We have a high tide on this side which is facing the moon. I understand, I think the physics behind that, but I don't understand the physics that would create a high tide on the other side of the Earth, which is not seeing the moon or the influence from the moon. We'll ask about that. I'm Art Bell. This is Coast to Coast AM. Good morning or afternoon or evening or whatever it is wherever you are.
 
 [01:39:42] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

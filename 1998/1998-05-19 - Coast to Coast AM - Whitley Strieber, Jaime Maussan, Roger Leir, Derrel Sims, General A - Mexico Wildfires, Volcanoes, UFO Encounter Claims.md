@@ -375,7 +375,7 @@ Robert O. Dean, and we were very happy to have him that evening. We took him out
 Of MUFON, yes.
 
 [00:46:13] Roger Leir:  
-MUFON, yes. So, if anybody's in the area that would like to hear him speak, tell them the Valhalla Library.
+MUFON, yes. So, if anybody's in the area that would like to hear him speak, it's held at the Thousand Oaks Library.
 
 [00:46:21] Art Bell:  
 So anyway, Derrel forgot his.
@@ -1022,11 +1022,8 @@ Apparently so.
 [01:53:15] General A:  
 That's right.
 
-[01:53:16] Art Bell:  
-It's not a national.
-
-[01:53:18] General A:  
-It's a national situation.
+[01:53:16] General A:  
+It's not a national, it's an international situation.
 
 [01:53:20] Art Bell:  
 You obviously know a very great deal more than you can say. Is that correct?
@@ -1233,10 +1230,10 @@ I was, yes.
 Okay, didn't they teach you in basic training that you were supposed to have your ID card on you 24 hours a day?
 
 [02:07:29] Art Bell:  
-They did, but and
+They did, but-
 
 [02:07:31] Caller 2 (Ken):  
-The general didn't have one.
+And the general didn't have one?
 
 [02:07:33] Art Bell:  
 You might want to consider the possibility, because I have. I didn't ask him because I really didn't think I should ask him, but he may be a reserve general. Had that occurred to you?
@@ -1536,7 +1533,7 @@ And it sounds a lot like the fireball that he was describing.
 Ah,
 
 [02:19:39] Caller 5:  
-Almost like you know.
+Almost like, you know, a similar type craft.
 
 [02:19:40] Art Bell:  
 There have been look, there's been a string of fireballs reported over Colorado that just won't quit. I mean, just gazillions of them, and other California has had them. The Rocketdyne facility near that area, tons of them. We've had them here in southern Nevada.
@@ -1788,7 +1785,16 @@ I could not agree more. Thank you so very much. And even though I think that Lar
 Yeah, my name's Ed.
 
 [02:36:02] Art Bell:  
-Ed, okay, Ed. You sent me a fax, and I'm going to quote the fax, basically.
+Ed, okay, Ed. You sent me a fax,
+
+[02:36:05] Caller 8 (Ed):  
+Yeah,
+
+[02:36:05] Art Bell:  
+And I-
+
+[02:36:06] Caller 8 (Ed):  
+Was going to quote the fax, basically.
 
 [02:36:07] Art Bell:  
 Okay, and I called you. So stay good and close to the phone. You'll have to kind of yell at us. You're not too strong.
@@ -1815,7 +1821,7 @@ Are they kind of as described?
 I don't know how they've been described. I wasn't listening to the show. I kind of woke up in the middle of it.
 
 [02:36:59] Art Bell:  
-Well, they describe.
+Well, they described them-
 
 [02:37:00] Caller 8 (Ed):  
 But they were round orbs, and they were bright.

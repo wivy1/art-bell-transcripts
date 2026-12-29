@@ -227,7 +227,13 @@ Something big is going on here, and they've still got the whole area sealed off.
 They closed the school, but it reopened. And most of the, a lot of the parents, I don't know what percentage, but they did not send their kids back to school because there were no answers. And they, some of them, just took their kids out of school so they would homeschool them.
 
 [00:12:44] Art Bell:  
-I don't blame them. I don't blame them. I would too. And so the paramedics got sick. The people who then even came in contact with their clothing got sick.
+I don't blame them. I don't blame them. I would too. And so the paramedics got sick.
+
+[00:12:53] Joyce Murphy:  
+Yeah.
+
+[00:12:53] Art Bell:  
+The people who then even came in contact with their clothing got sick.
 
 [00:12:58] Joyce Murphy:  
 Who came in contact with the children? Who treated the children? They got sick. And they had so many, they had to, you know, take them to different places. I don't know that area, but I imagine one hospital would be about right, you know, for the size town. I think it is. And so when they got all of the emergency cases they could handle, well, then they started going to the emergency medical centers and places like that, you know, nearby ones. And
@@ -1454,7 +1460,13 @@ Is this what's known as the flesh-eating bacteria?
 [01:15:44] Caller 10:  
 No.
 
-No. No. This is different. All he said is that it starts out like a cold, and then the kids come up with a rash. And two of the children, two kids died, teenagers. Oops. And it was down in Orange County, and then some children in the San Fernando Valley have come down with it. They're okay; they can go home. But it's just all of a sudden it just popped up, and then also the case of the men who were working in a abandoned Sears store in Covina. They had been digging down in the basement, you know, getting ready to demolish it, and they one man went down and was overcome by something, some kind of gas. The his friends tried to go down and get him, and they were overcome by it. When they brought him up to the surface, some of the rescue workers were overcome by it. And when they took him to the hospital, they said even some of the they had him outside. They had to leave their clothes outside. Now, then later, the report I heard was that it was carbon monoxide.
+No. No. This is different. All he said is that it starts out like a cold, and then the kids come up with a rash. And two of the children, two kids died, teenagers.
+
+[01:15:58] Art Bell:  
+Oops.
+
+[01:15:59] Caller 10:  
+And it was down in Orange County, and then some children in the San Fernando Valley have come down with it. They're okay; they can go home. But it's just all of a sudden it just popped up, and then also the case of the men who were working in a abandoned Sears store in Covina. They had been digging down in the basement, you know, getting ready to demolish it, and they one man went down and was overcome by something, some kind of gas. The his friends tried to go down and get him, and they were overcome by it. When they brought him up to the surface, some of the rescue workers were overcome by it. And when they took him to the hospital, they said even some of the they had him outside. They had to leave their clothes outside. Now, then later, the report I heard was that it was carbon monoxide.
 
 [01:16:50] Art Bell:  
 Uh huh.
@@ -1483,7 +1495,13 @@ I'm sorry. All of this is new to me, Joyce. Had you heard about any of this?
 No, I don't believe I have. I guess I'm not usually, you know, in on health problems unless they affect around here. I'm always chasing UFOs, and I guess the only reason I got in on this Arkansas thing was because there was possibly a UFO involved. But I don't. That's terrible. I mean, that's. It's like I heard somewhere that right before the Earth changes or something, that there's going to be a lot of new viruses and bacteria that affect us. Did somebody predict that?
 
 [01:18:10] Art Bell:  
-Oh, many people have, Joyce. Yeah. There's something going on that I call the quickening. That is sort of a summation of everything that seems to be going on. All these new diseases, mysteries, economic problems accelerating, political problems accelerating, in every aspect of life, a quickening. I've been talking about that now for years. Clearly, there are changes underway, and we are headed toward a large change of some kind, Joyce. Do you get that sense?
+Oh, many people have, Joyce, yes.
+
+[01:18:12] Joyce Murphy:  
+Yeah.
+
+[01:18:13] Art Bell:  
+There's something going on that I call the quickening. That is sort of a summation of everything that seems to be going on. All these new diseases, mysteries, economic problems accelerating, political problems accelerating, in every aspect of life, a quickening. I've been talking about that now for years. Clearly, there are changes underway, and we are headed toward a large change of some kind, Joyce. Do you get that sense?
 
 [01:18:49] Joyce Murphy:  
 Yeah, I believe that. I really, I totally believe that. I think we're the human resonance. Are you familiar with that?

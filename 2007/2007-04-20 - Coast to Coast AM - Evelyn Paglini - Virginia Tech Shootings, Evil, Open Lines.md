@@ -449,7 +449,19 @@ No, well that's true. Well, that means they have to stop referring their parishi
 Well, I'm sure. Yes, I'm sure that he was getting some sort of psychiatric drug treatment. Probably no question about that. We know he was. I think it was Paxil, wasn't it? But again, I tend not to connect the use of these drugs and people going wild and killing a whole bunch of people. I just I don't really make that connection. I understand that we have a lot of troubled people, but it would make absolute sense that the people who end up going off the deep end and doing these things were diagnosed at some previous time as being troubled and probably on some sort of drug. Now, ask yourself how many people would be going berserk if there was no treatment at all. I think that there is. Look, I think there is a more profound change that's taken place in our nation and perhaps in the world. I think that corny as it may sound, Father Malachi Martin was right. Evil is on the increase. Answering my own question, I think there is an external influence at play here. I think it's not just the mind of man. I think it's not just a free will gone berserk in individual men. I think that there really is some sort of external influence. I know it sounds corny, the devil, Lucifer, whatever you want to call him. But if you have a belief in God, then you probably also have a belief in some sort of opposite power. I know I do, and I think it's at work. Beyond that, I don't I certainly don't have any answers. In fact, that's sort of a guess. Wildcard line, you're on the air. Hi.
 
 [00:54:49] Caller 5:  
-Hey, how's it going, Art? How you doing today? Appreciate you taking my call. Hey, I wanted to ask you a couple questions, Mister Bell.
+Hey, how's it going, Art? How you doing today?
+
+[00:54:51] Art Bell:  
+Just fine.
+
+[00:54:51] Caller 5:  
+Appreciate you taking my call.
+
+[00:54:53] Art Bell:  
+You bet.
+
+[00:54:53] Caller 5:  
+Hey, I wanted to ask you a couple questions, Mister Bell.
 
 [00:54:56] Art Bell:  
 Sure.
@@ -899,7 +911,13 @@ The reason I'm calling is I'm very concerned about what I'm seeing. Everybody ne
 They just keep coming back again and again and again on this subject, don't they?
 
 [01:31:24] Caller 14 (Michelle):  
-Yes, it says real quick here the move by the FDA is designed to once and for all destroy the 1994 DSHEA law that has made supplements legal while eliminating nutritional supplements and natural medicine from the United States, ensuring monopoly profits controlled by big companies. And the FDA experts will decide what's a drug or medical device. Right. Under these proposed guidelines, they're saying that they will decide whether herbs, supplements, vitamins, or simple devices like massage stones are to be regulated as drugs and medical devices. So, if people do not want to see this happen, and essentially they will be outlawed. Stripped from the shelves, and regulated out of existence. And anyone who dares to manufacture, promote, or sell such products may be branded as a criminal, rounded up by armed FDA agents. You can write the president. You can write your congressman. I don't know if complaining to the FDA is going to solve it, but I wanted to bring this up.
+Yes, it says real quick here the move by the FDA is designed to once and for all destroy the 1994 DSHEA law that has made supplements legal while eliminating nutritional supplements and natural medicine from the United States, ensuring monopoly profits controlled by big companies. And the FDA experts will decide what's a drug or medical device.
+
+[01:31:52] Art Bell:  
+Right.
+
+[01:31:52] Caller 14 (Michelle):  
+Under these proposed guidelines, they're saying that they will decide whether herbs, supplements, vitamins, or simple devices like massage stones are to be regulated as drugs and medical devices. So, if people do not want to see this happen, and essentially they will be outlawed. Stripped from the shelves, and regulated out of existence. And anyone who dares to manufacture, promote, or sell such products may be branded as a criminal, rounded up by armed FDA agents. You can write the president. You can write your congressman. I don't know if complaining to the FDA is going to solve it, but I wanted to bring this up.
 
 [01:32:37] Art Bell:  
 Okay, well, I'm glad you did. Thank you very much. It is true. They keep coming back and back and back to this. They want to control virtually everything, virtually anything that you might go buy a so-called supplement. They want to be able to control it. And this is something that I've not understood for all the time that they've been after it. And they do keep coming back to it. So, as she pointed out, you might want to call your congressman or call your senator and have a word or two with them about it. In fact, where I spent what was it, eight months in the Philippines, as an example, over the counter you could buy Tamiflu. Over the counter, you could buy antibiotics. Now, that was not abused there. There were not antibiotic junkies running in and buying it on a whim. In fact, people watched their pesos very carefully there. Tamiflu. There were not Tamiflu junkies who would go in and buy Tamiflu and I've got to have my Tamiflu. It was not regulated. You could walk into a drugstore and buy it, and it was handled and has been handled for year in year out very well by the Philippine people. And I'm at a loss to understand why they wish to control supplements, vitamins, that sort of thing. How many people are abusing this? I don't think that many. And yet the FDA keeps coming back to it and back to it and back to it. And these bills get knocked down, but they keep coming back. What do they want? Wildcard line, you're on the air.
@@ -1175,7 +1193,13 @@ Yes, that was a result of the Clean Air, the Clean Indoor Air Act, and I certain
 Well, I agree with you. Bit by bit, little by little, it's sort of what once was an absolute right is no longer so. So it is changing, isn't it? Ah, what a show from the High Desert, Great American Southwest. I'm Art Bell. Oh, how interesting was that newscast during this last hour. Somebody was asking for some presidential commission to answer the question: How can we prevent another Virginia Tech? And the clear answer to that is that you can't. In a nation that resembles any shadow of itself, its original the original documents that made us what we are today, you don't prevent it. If somebody is willing to give their life to take your life, the odds are heavily in their favor, and without turning America into an armed camp, you don't prevent it. We'll be right back. You know, when we ask that question about whether you believe evil is manifested only in the mind, man by man, or whether we think it's some sort of external, non-human force, it's interesting because if we say it's some sort of external, non-human force, then we don't have to answer the really hard questions, do we? About what's changed in us, we can say, "Oh, it's the devil," you know, Lucifer. He made me do it. He made that guy do it. But if we acknowledge that what has changed is inside of us, or in our nation, or in our society, then we suddenly face to face with a lot of really hard to answer questions, aren't we? West of the Rockies, you're on the air. Hello.
 
 [01:58:17] Caller 23:  
-Hey, love your show, man. Hey, I wanted to touch on what you were saying before. I totally agree that you know what we've gone from in society before. You know about us not getting in touch with people is that Sunday, you know, we turned into another day to get something else done, and it's like, where are people going home and just spend time with their families? You know, it's like, you know, no one's doing anything with each other. We're just, oh, let's get more done. You know, it's
+Hey, love your show, man.
+
+[01:58:19] Art Bell:  
+Thank you.
+
+[01:58:19] Caller 23:  
+Hey, I wanted to touch on what you were saying before. I totally agree that you know what we've gone from in society before. You know about us not getting in touch with people is that Sunday, you know, we turned into another day to get something else done, and it's like, where are people going home and just spend time with their families? You know, it's like, you know, no one's doing anything with each other. We're just, oh, let's get more done. You know, it's
 
 [01:58:46] Art Bell:  
 Yeah.
@@ -1553,7 +1577,13 @@ Yeah, looking at that movie, *Bowling for Columbine*, I think they said around t
 Okay, gun-not just gun crime, but murder. In other words, there's a lot of ways to dispatch somebody other than a gun.
 
 [02:26:55] Caller 34:  
-It's around. It's less than five hundred. I'll tell you that. Whereas America is eleven thousand, it grows every year: eleven thousand, twelve, fourteen, fifteen. It's-
+It's around. It's less than five hundred. I'll tell you that.
+
+[02:27:00] Art Bell:  
+Mm-hmm.
+
+[02:27:01] Caller 34:  
+Whereas America is eleven thousand, it grows every year: eleven thousand, twelve, fourteen, fifteen. It's-
 
 [02:27:06] Art Bell:  
 And what do you think the cause of that is? Certainly, it's not guns suddenly rising into the air and beginning to spew bullets by themselves. It's people, right? So the guns have always been here. America's been full of guns since its inception. So it's the behavior of those who have them.

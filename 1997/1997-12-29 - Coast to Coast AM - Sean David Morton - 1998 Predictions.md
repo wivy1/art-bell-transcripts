@@ -107,7 +107,13 @@ Well, interesting. All right, your prediction will be officially recorded as num
 Thank you very much, Art.
 
 [00:18:53] Art Bell:  
-All right, thank you. Good luck, world. So yeah, good luck, world. So there you have it. It was revealed to him. Alien contact occurs November 15th. Friendly at first, but then, when you least expect it, we turn into potato chips or something. Now, certainly possible. I mean, in a lot of ways, I suppose we could be considered a food source, a source of heaven help us nutrition. Some of us more nutritious than others, you know. What if it turns out that those of us that have been eating junk food all our lives are lousy candidates to be an alien potato chip? Because we have too much junk food running around our systems, we wouldn't be good for them. How many billions served so far? Well, I bet they could double that in about three days, huh? I'm Art Bell, and this is a weird program called Coast to Coast. Certainly, to hold open my East of the Rockies line for people listening to our new affiliate, Super Talk 940 in Miami, or their close relative, sister, brother, whatever, in Fort Lauderdale, WFTL. That would be let me see, Super Talk 1400. And so to that line we go. You're on the air. Top of the morning to you.
+All right, thank you.
+
+[00:18:54] Caller 2 (Pat):  
+Good luck, world.
+
+[00:18:55] Art Bell:  
+So yeah, good luck, world. So there you have it. It was revealed to him. Alien contact occurs November 15th. Friendly at first, but then, when you least expect it, we turn into potato chips or something. Now, certainly possible. I mean, in a lot of ways, I suppose we could be considered a food source, a source of heaven help us nutrition. Some of us more nutritious than others, you know. What if it turns out that those of us that have been eating junk food all our lives are lousy candidates to be an alien potato chip? Because we have too much junk food running around our systems, we wouldn't be good for them. How many billions served so far? Well, I bet they could double that in about three days, huh? I'm Art Bell, and this is a weird program called Coast to Coast. Certainly, to hold open my East of the Rockies line for people listening to our new affiliate, Super Talk 940 in Miami, or their close relative, sister, brother, whatever, in Fort Lauderdale, WFTL. That would be let me see, Super Talk 1400. And so to that line we go. You're on the air. Top of the morning to you.
 
 [00:20:34] Caller 3:  
 Good morning. This is Super Talk 1400.
@@ -875,13 +881,13 @@ That in fact we live in a holographic universe where thought is the thing. That 
 All right.
 
 [01:10:18] Sean David Morton:  
-That I one of the predictions in the newsletters was that a UFO mothership would fly over a major U.S. city in 1997. That happened the last time I was on your show, March 13th of '97, little time before last,
+That I one of the predictions in the newsletters was that a UFO mothership would fly over a major U.S. city in 1997. That happened the last time I was on your show, March 13th of '97. Well, time before last.
 
 [01:10:31] Art Bell:  
 It sure did.
 
 [01:10:32] Sean David Morton:  
-Thing over Phoenix,
+The thing over Phoenix.
 
 [01:10:33] Art Bell:  
 Phoenix
@@ -1316,7 +1322,7 @@ Oh yes.
 What was his name again?
 
 [01:52:57] Art Bell:  
-Well, you could be talking about one of several.
+Well, you could be talking about one of several people.
 
 [01:53:00] Sean David Morton:  
 Okay.
@@ -1325,7 +1331,7 @@ Okay.
 Wen Smith.
 
 [01:53:02] Sean David Morton:  
-Yes, Wen Smith. He came down. I we went to lunch actually at the Bottle Inn right over here. So, a very, very nice man. Okay, let's get into political stuff.
+Yes, Wen Smith. He came down. We went to lunch actually at the Bottle Inn right over here. So, a very, very nice man. Okay, let's get into political stuff.
 
 [01:53:12] Art Bell:  
 Yeah, political stuff.
@@ -1796,7 +1802,7 @@ Oh yeah, Forty Niners.
 How can they do that without Rice?
 
 [02:35:45] Sean David Morton:  
-I'm totally.
+I'm totally prejudiced, though.
 
 [02:35:46] Art Bell:  
 What kind of prediction is that?
@@ -2024,7 +2030,13 @@ Yes.
 Hi.
 
 [02:49:03] Art Bell:  
-Hi. Where are you, sir?
+Hi.
+
+[02:49:03] Caller 13:  
+I just want to find-
+
+[02:49:03] Art Bell:  
+Where are you, sir?
 
 [02:49:04] Caller 13:  
 I'm in Portland, Oregon.
@@ -2366,13 +2378,19 @@ No.
 Okay, that's curious. All right. Anyway, I have a one quick prediction, and then I have a good question for Mister Morton.
 
 [03:03:44] Art Bell:  
-Go. No, you're not allowed to give predictions.
+Go. No, you're not allowed to give predictions right now.
 
 [03:03:47] Caller 20 (Chip):  
 I can't.
 
 [03:03:47] Art Bell:  
-No, you can give that tomorrow. If you have a question, ask it.
+No, you can give that tomorrow night.
+
+[03:03:48] Caller 20 (Chip):  
+Darn it.
+
+[03:03:49] Art Bell:  
+If you have a question, ask it.
 
 [03:03:50] Caller 20 (Chip):  
 I do. What is your prediction of the life of our sun?
@@ -2404,11 +2422,11 @@ Yes, sir.
 [03:05:52] Caller 21 (Gene):  
 Two-part question.
 
-[03:05:54] Sean David Morton:  
-Hi.
+[03:05:53] Sean David Morton:  
+Hi, Gene.
 
-[03:05:55] Caller 21 (Gene):  
-First of all, can you tell me something about the St. Louis area, and how about investments for the near future? Thank you.
+[03:05:54] Caller 21 (Gene):  
+Hi. First of all, can you tell me something about the St. Louis area, and how about investments for the near future? Thank you.
 
 [03:06:02] Art Bell:  
 All right.

@@ -119,7 +119,13 @@ Okay. In what manner, Michael, are these things unfolded and known to Billy?
 They are told to him at the discretion of the Plejaren, and under certain circumstances, there's certain things he is not allowed to publish. He may transcribe them, but not publish them until after.
 
 [00:16:20] Art Bell:  
-What I mean is, is it a movie? Is he shown? Are is he shown these things? Is it telepathy?
+What I mean is, is it a movie? Is he shown? Are- is he shown these things?
+
+[00:16:25] Michael Horn:  
+He's actually in conver-
+
+[00:16:25] Art Bell:  
+Is it telepathy?
 
 [00:16:26] Michael Horn:  
 Oh, I see what you say. Okay, well, let me explain it like this, Art. He has, as we said before, face-to-face and voluntary contacts. Some take place in his office or in forests, or they take place in their ships. The transcript, if you look and read that transcript, you're going to see that it's a conversation. Though it's mainly one-sided, most of what I've transcribed there, because this is the information she's telling him. Now, he is he will ask questions very often. Well, what about this or what about that? You know, like this. This starts off with his question about the mining of ore, and she goes into this, and that leads to this whole thing about how the dangers are created for our planets. Now, he will then, and I cut off at certain points and come back to some quotes or explanations. But we have there's thousands of pages of this. Most of it's in German. We only have about two to three thousand pages translated into English. There's a brand new book coming out, and if anybody's in my website, you know, join my list. I'll send out a notice to people within four weeks. A dynamic, phenomenal book that's only been available in German with the digitized photos from Meier plus texts, and it's a beautiful thing. Okay, let me get back to the point at hand. They tell him the stuff. In some cases, they take him and show him future events as they occur. Here's a controversial one. It's not what I was going to talk about tonight, but here it is.
@@ -356,7 +362,7 @@ Right. If the policies do not change, and if we allow the current administration
 Yes, people will interpret that as a definite attack, and then hurricanes, firestorms,
 
 [00:41:26] Michael Horn:  
-Yes,
+Yes, and that-
 
 [00:41:26] Art Bell:  
 Weather weapons,
@@ -1912,8 +1918,11 @@ And how does your program director respond to this? You know, I mean, is it like
 [02:06:11] Scott Stevens:  
 The truth is the truth, Art. It is what it is.
 
-[02:06:16] Scott Stevens:  
-But, I mean, whether you believe it or not is irrelevant.
+[02:06:16] Art Bell:  
+But I mean-
+
+[02:06:17] Scott Stevens:  
+Whether you believe it or not is irrelevant.
 
 [02:06:19] Art Bell:  
 When you really lay this on somebody, it's pretty seriously convincing. Let me put it that way. I hope a lot of the audience that's going to call in in the next hour has had an opportunity to look at these websites or this website and these photographs. Really, it's odd.
@@ -2684,7 +2693,10 @@ Yeah, got it. Wildcard line, you're on the air with Scott Stevens. Hello.
 Hello, Art. This is Steve in Kansas City.
 
 [02:49:34] Art Bell:  
-Yes, Steve.
+Yes.
+
+[02:49:34] Scott Stevens:  
+Hi, Steve.
 
 [02:49:35] Caller 12 (Steve):  
 What a pleasure to be on with you and Scott. I can't tell you how many times in the past couple of years I've seen the sky look like an Etch A Sketch.

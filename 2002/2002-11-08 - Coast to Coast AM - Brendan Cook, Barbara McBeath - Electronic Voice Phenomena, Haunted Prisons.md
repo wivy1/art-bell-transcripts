@@ -53,7 +53,13 @@ Have you heard some of the voices in past shows?
 Absolutely.
 
 [00:15:51] Art Bell:  
-In, I mean, what can you say about that? The whole thing. I mean, you know, they use recorders, they use blank tapes, they are not making money, they have no agenda that I've been able to discern in all the shows we've done, other than to get this information out.
+In, I mean, what can you say about that?
+
+[00:15:55] Caller 1 (Richard):  
+Uh-
+
+[00:15:55] Art Bell:  
+The whole thing. I mean, you know, they use recorders, they use blank tapes, they are not making money, they have no agenda that I've been able to discern in all the shows we've done, other than to get this information out.
 
 [00:16:09] Caller 1 (Richard):  
 Well, to me, it seems the more emotive types of dialogue that I hear is more reminiscent of what I heard, and what I some of that is not really. There seems to be a sense of objectivity to what they have recorded, which I wonder what that means.
@@ -644,7 +650,7 @@ Really.
 So we're using about five microcassette tape recorders plus three digital plus a real-time recorder that has been modified and made for us.
 
 [00:53:36] Art Bell:  
-Ah, now isn't that well? All right then. Fine. Let's get into it. We've got quite a program to do tonight. We were going to do it Halloween, but my back was kicking up. No, no, it wasn't either. It was the audio that stopped working. All the lines were cutting. Oh God. So anyway, here we are finally, and I've looked forward to this. So tonight, away we go. Let's do number one.
+Ah, now isn't that- Well, all right then. Fine. Let's get into it. We've got quite a program to do tonight. We were going to do it Halloween, but my back was kicking up. No, no, it wasn't either. It was the audio that stopped working. All the lines were cutting. Oh God. So anyway, here we are finally, and I've looked forward to this. So tonight, away we go. Let's do number one.
 
 [00:54:07] Barbara McBeath:  
 This first voice was recorded by GIS member Jenny. We had gone to a cemetery that has had a lot of ghost activity reported from employees and people that have families and loved ones buried there. And we had been walking around, and no one was talking when this voice was recorded. Jenny hadn't asked anything or hadn't asked for anybody to respond to her, but this voice comes in, and it says Alma Berg here. It's like someone is identifying herself.

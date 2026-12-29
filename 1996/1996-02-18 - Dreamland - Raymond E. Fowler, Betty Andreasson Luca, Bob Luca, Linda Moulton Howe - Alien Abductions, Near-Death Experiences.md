@@ -61,7 +61,13 @@ That's the ability of the cutting room floor. All right. Well, you did. You've d
 Yeah, nine books actually.
 
 [00:10:07] Art Bell:  
-But not on Luca. Right. And my question is, with what you've told me about her experience thus far, it that's a lot of material. That's a lot of material. So apparently the follow-up books then look further into her background from that first incident?
+But not on Luca.
+
+[00:10:08] Raymond E. Fowler:  
+Right.
+
+[00:10:09] Art Bell:  
+And my question is, with what you've told me about her experience thus far, it that's a lot of material. That's a lot of material. So apparently the follow-up books then look further into her background from that first incident?
 
 [00:10:26] Raymond E. Fowler:  
 Ah yes. What we did was the first incident. She relived a needle being placed up her nose and a little beady-like object being taken out of it, and we wondered how that got there. And when the hypnotist tried to find out, she became so upset that he felt he didn't want to put it through that, and so it was just sort of left for a while. And then we went back with a phase two investigation with another hypnotist, and he let her go through it. And it happened when she was a 13-year-old. And probing deeper, we found out that it went even further back to you know an earlier age. So we documented all of that in the Andrea's and the phase phase. Andrea's in the phase two, and we get up to 1973, and again, she became so traumatized that we decided not to go any further. And later on, again, we picked it up and tried again, and was interesting how that happened. But it's a long story. But we picked up at 1973 and Watchers II, and progressed through several abduction experiences that she had.
@@ -160,10 +166,10 @@ Well, maybe that's bringing Nova kind of business at us now. The fact that so ma
 Well, just the abduction experience, the physical abduction experience, will probably be the only thing that's really dealt with on the Nova program. They probably wouldn't even consider dealing with the paraphysical side of UFOs. The American Association for the Advancement of Science at one time allowed parapsychology and as a science, and that only lasted a few years, and they now have dismissed that as a science. So Unfortunately, we've been programmed from childhood by conservative, the scientific method, I guess, and religion and philosophy and so forth, as regarding what can and what can't be. And it's just like a transponder on the aircraft. If an airplane doesn't have a transponder, you know the control tower operators, the radar operators, just don't bother with it. And that's true. And we're sort of programmed that way, you know. If someone says they had an out of the body experience to another person, that person will say, well, those things can't happen. And so you have all these people having these experiences, but they keep quiet about it because they aren't supposed to happen.
 
 [00:29:11] Art Bell:  
-You describe in your book death, the experience of death as the ultimate abduction. What does that mean? The ultimate. Well, that
+You describe in your book death, the experience of death as the ultimate abduction. What does that mean? The ultimate-
 
 [00:29:20] Raymond E. Fowler:  
-Would mean that death, in other words, would be the same as an OBE abduction, but you would stay where instead of being sent back. I mean, it would be the same thing as a an NDE, but it would be the you know the final abduction. If this is true, if those if if the human form is growing, what comes out of us when we have an out of the body experience, for example, if the human form produces a humanoid form that exists in another dimension, then that that essence, or whatever you want to call it, is taken in the OBE abduction, but it's very similar to what happens in the NDE experience. Now these people are sent back. We don't know what happens. You know, the people that don't come back, but the similarities are so striking between them, it would seem that there is a definite connection, no, between them, and that at death it would be similar to an OBE abduction, going through the same type of thing as an NDE, but you don't come back unless I say it would be the ultimate abduction.
+Well, that would mean that death, in other words, would be the same as an OBE abduction, but you would stay where instead of being sent back. I mean, it would be the same thing as a an NDE, but it would be the you know the final abduction. If this is true, if those if if the human form is growing, what comes out of us when we have an out of the body experience, for example, if the human form produces a humanoid form that exists in another dimension, then that that essence, or whatever you want to call it, is taken in the OBE abduction, but it's very similar to what happens in the NDE experience. Now these people are sent back. We don't know what happens. You know, the people that don't come back, but the similarities are so striking between them, it would seem that there is a definite connection, no, between them, and that at death it would be similar to an OBE abduction, going through the same type of thing as an NDE, but you don't come back unless I say it would be the ultimate abduction.
 
 [00:30:34] Art Bell:  
 There are very many similarities, and what have you concluded, if anything, about the nature of death itself? Do you remember the movie Flatliners?
@@ -196,13 +202,31 @@ Oh yes.
 They're going to think, you know, I've gone off the deep end, or they're going to say, hey, he's right. We should start documenting some of this other stuff and see where it leads us to. And this is science. You have your peers review your work and say, well, let's look at some of these reports and let's not ignore all of this stuff that's coming out and let's see if what he says has any merit to it. What I'm hoping it will be is a catalyst for the nuts and bolts hardware enthusiasts out there to say, "Hey, we're just looking at one part of this. Let's look at the other side too. Otherwise, we aren't looking at the whole phenomenon." It's like the blind men trying to describe an elephant. No one describes the tail. You know what I mean?
 
 [00:34:42] Art Bell:  
-Yes, of course. Yeah, you're very much out on the edge. On the fringe. Yeah, with the fringe. And as you say, your colleagues are at the moment silent. Do you think they are just absorbing what you have said, or afraid to comment on it? Period.
+Yes, of course.
+
+[00:34:42] Raymond E. Fowler:  
+Yeah. It is, and-
+
+[00:34:43] Art Bell:  
+So you're very much out on the edge. And-
+
+[00:34:46] Raymond E. Fowler:  
+On the fringe.
+
+[00:34:47] Art Bell:  
+Yeah, with the fringe. And as you say, your colleagues are at the moment silent. Do you think they are just absorbing what you have said, or afraid to comment on it? Period.
 
 [00:34:58] Raymond E. Fowler:  
 Really don't know. I'm just glad that the director of abduction research from MUFON on the board of directors with me put a nice blurb in my book and was complimentary, and I thought that was good because he was chosen for that position because of his prestige in that that in the area of abduction research. So, and then you have on the other end of the spectrum the Dr. Hynek of NDE research approving the work too. So, but I've been in this so long, and I really don't care about reputation as long as I'm trying to do what I feel is honest and objective work, no matter where it leads. So people can think what they think. Now I'm 62 and who cares?
 
 [00:35:49] Art Bell:  
-I know. That's the nice thing about getting a little older, isn't it? I know it's older. Get- I'm the same way. I'm almost to the point where I'm going to say what I want on the air. To hell with it. So I'm glad you're there, and I look forward to following your work. And as you know, we're going to talk with Betty Luca next.
+I know. That's the nice thing about getting a little older, isn't it?
+
+[00:35:52] Raymond E. Fowler:  
+Yeah.
+
+[00:35:52] Art Bell:  
+I notice the older you get- I'm the same way. I'm almost to the point where I'm going to say what I want on the air. To hell with it. So I'm glad you're there, and I look forward to following your work. And as you know, we're going to talk with Betty Luca next.
 
 [00:36:06] Raymond E. Fowler:  
 Right. And give her my regards. And next year we'll have the Andreasson Legacy, which we'll try to put more of this together.
@@ -423,7 +447,7 @@ That occurred during my program last week. I've got another one for you now. Not
 
 and Bob back in a moment. For the past several months, everybody at oh, by the way, check them out on the internet at `www.dot.maxinet.dot.com` forward slash ufo news. Hope you got that address. They're hard to get. All right, back now to Betty and Bob, Luca, and hi to you both again.
 
-[00:56:38] Bob Luca:  
+[00:56:38] Betty Andreasson Luca:  
 Hello.
 
 [00:56:39] Art Bell:  
@@ -787,7 +811,13 @@ Well, let's see here. Twelve eighteen. I tell you what, I'll do.
 No, let's do that.
 
 [01:21:24] Linda Moulton Howe:  
-I can give you some news updates, and then when we come back, yes, I will share with you a rather remarkable story.
+I can give you some news updates, and then when we come back-
+
+[01:21:28] Art Bell:  
+Yes.
+
+[01:21:29] Linda Moulton Howe:  
+I will share with you a rather remarkable story.
 
 [01:21:31] Art Bell:  
 All right, all right. That whatever you've got in term in terms of news, we can use.

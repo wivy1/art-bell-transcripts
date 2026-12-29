@@ -325,7 +325,7 @@ Now, do you get it?
 I get it.
 
 [00:31:25] Art Bell:  
-Not only is it. Yeah, there you go. That's scary stuff when it comes to nanotechnology. Just instructed to do two things: reproduce and use everything that you encounter to reproduce with. In other words, consume everything in your path. West of the Rockies, top of the day. Hello. I guess I gave up. First-time caller line. You're on the air. Hi.
+Not only is it. Yeah, there you go. That's scary stuff when it comes to nanotechnology. Just instructed to do two things: reproduce and use everything that you encounter to reproduce with. In other words, consume everything in your path. West of the Rockies, top of the day. Hello. I guess they gave up. First-time caller line. You're on the air. Hi.
 
 [00:31:55] Caller 7 (Andrew):  
 Hi, Art. This is Andrew from Wichita, and I had a little bit of information on BTK for you.
@@ -547,7 +547,13 @@ Just great, sir. Thank you.
 I understand you're up against a break, but I really do enjoy your show. I had to go to work that night, but I managed to watch the first hour, and I learned a lot that I really hadn't heard about UFOs. But I'd like to make a suggestion. Maybe you and your and the fellow listeners can get behind ABC and maybe make a suggestion. That was the one little step. Maybe they can come back and do a weekly synopsis, or maybe once in a while, once a month.
 
 [00:40:27] Art Bell:  
-What will determine that, sir, is the ratings of the program, and it was number two, close up on the heels of Survivor. And that fact alone is most likely going to ensure a follow-up, and that's best we can hope for is a follow-up, and of course, in a successive show, they would start where this last one left off, and there's lots, God knows, there's lots of new information they could give, in a succeeding special, right, all kinds of information, and eventually, after several more specials, they would begin presenting material that would put a smile on the lips of some current ufologist. You're on the air, Coast to Coast AM with Art Bell. Not a lot of time, but on the air you are. Hi, hello, going once. Yes, ma'am.
+What will determine that, sir, is the ratings of the program, and it was number two, close up on the heels of Survivor. And that fact alone is most likely going to ensure a follow-up, and that's best we can hope for is a follow-up, and of course, in a successive show, they would start where this last one left off, and there's lots, God knows, there's lots of new information they could give, in a succeeding special, right, all kinds of information, and eventually, after several more specials, they would begin presenting material that would put a smile on the lips of some current ufologist. You're on the air, Coast to Coast AM with Art Bell. Not a lot of time, but on the air you are. Hi, hello, going once.
+
+[00:41:15] Caller 12 (Sharon):  
+Hello?
+
+[00:41:16] Art Bell:  
+Yes, ma'am.
 
 [00:41:17] Caller 12 (Sharon):  
 Good morning to you.
@@ -568,7 +574,7 @@ And -
 No, turn your radio off. That's a first-time caller.
 
 [00:41:29] Caller 12 (Sharon):  
-Turn my radio off.
+Turn my radio off. One second, please.
 
 [00:41:30] Art Bell:  
 Rookie mistake. Yes, I'll stand by while you do that. Everybody should know to turn it off immediately, or you'll have.
@@ -1706,7 +1712,13 @@ But really, we have to look at becoming a different type of human in order to ma
 Oh my goodness! Well, you did surprise me with your answer. I must admit that certainly.
 
 [02:10:12] Douglas Mulhall:  
-Well, we explain it more in the book in some depth because I want to emphasize I am not the eternal optimist on this stuff. The reason I talk about the optimistic stuff, and I hope in the next hour we can talk a little bit about how this can have benefits for people on a real personal level.
+Well, we explain it more in the book in some depth because I want to emphasize I am not the eternal optimist on this stuff. The reason I talk about the optimistic stuff, and I hope in the next hour we can talk a little bit about how this can have benefits for people
+
+[02:10:28] Art Bell:  
+All right.
+
+[02:10:28] Douglas Mulhall:  
+On a real personal level.
 
 [02:10:29] Art Bell:  
 All right, that's exactly what we'll do. Hold on, because it is that time from the High Desert. Instructively, I'm Art Bell.

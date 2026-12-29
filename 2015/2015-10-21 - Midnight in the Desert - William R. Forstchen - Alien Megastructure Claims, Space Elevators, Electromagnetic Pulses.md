@@ -281,10 +281,10 @@ Okay,
 It's it is actually a molecular rearranging of carbon, and it's also referred to sometimes as buckyballs.
 
 [00:40:22] Art Bell:  
-Oh,
+Oh, okay.
 
 [00:40:22] William R. Forstchen:  
-Okay. Buckminster Fuller, because it looks very similar to Buckminster Fuller's geodesic domes, And we're talking about at the molecular level. When we master stitching those together and being able to turn them out as a wire thread or as a flat film, like old 35-millimeter film, you have the construction material of the future.
+Buckminster Fuller, because it looks very similar to Buckminster Fuller's geodesic domes, And we're talking about at the molecular level. When we master stitching those together and being able to turn them out as a wire thread or as a flat film, like old 35-millimeter film, you have the construction material of the future.
 
 [00:40:50] Art Bell:  
 Okay. If you can help me out understanding how big this so-called pillar to the sky would have to be to transport whatever it is we plan to transport up to geosync orbit in a way that well, let's even back up from that. Right now, what does it cost to launch a pound of something or another into geosync?
@@ -961,8 +961,11 @@ So I have to bypass this voltage. However, when a thunderstorm is in the area, a
 [01:24:19] William R. Forstchen:  
 All of it.
 
-[01:24:19] William R. Forstchen:  
-All of it. And of course, you're a ham radio operator, and so was my old man, and I used to spend many a night in the attic with him.
+[01:24:19] Art Bell:  
+All of it.
+
+[01:24:20] William R. Forstchen:  
+And of course, you're a ham radio operator, and so was my old man, and I used to spend many a night in the attic with him.
 
 [01:24:28] Art Bell:  
 Right.
@@ -1160,10 +1163,10 @@ You, I, my fiance, having gone through that little brief drill with me, her fami
 Yeah.
 
 [01:40:06] William R. Forstchen:  
-And let's pray they're friendly and say, "Hey, can I have a can of food? How about some help?"
+And let's pray they're friendly and say, "Hey, can I have a can of food?"
 
-[01:40:10] Art Bell:  
-Yeah, that's right.
+[01:40:09] Art Bell:  
+How about some help? Yeah, that's right.
 
 [01:40:11] William R. Forstchen:  
 Versus, I'm going to hear, I'm just going to take what you got.
@@ -1718,16 +1721,16 @@ Yes.
 This is Phil from San Diego. How you doing?
 
 [02:09:01] Art Bell:  
-Doing fine. Go right ahead. And
+Doing fine. Go right ahead.
 
 [02:09:03] Caller 7 (Phil):  
-Listen a second.
+And listen a second.
 
 [02:09:06] Art Bell:  
-Are you in a driver?
+Are you in a v-
 
-[02:09:07] Caller 7 (Phil):  
-Of course.
+[02:09:06] Caller 7 (Phil):  
+Driver, of course.
 
 [02:09:07] Art Bell:  
 You're in a vehicle.
@@ -1796,10 +1799,10 @@ Yes, indeed. All right, let's go here on the phones to Florida, I believe.
 Hey guys, how you all doing?
 
 [02:13:20] Art Bell:  
-Fine,
+Fine, thank you.
 
-[02:13:21] Caller 8:  
-Thank you. Just have a couple things for the doctor, if I may ask. First, to accomplish something like the space elevator, do you think it would be probably most likely a joint effort between governments, different governments?
+[02:13:22] Caller 8:  
+Just have a couple things for the doctor, if I may ask. First, to accomplish something like the space elevator, do you think it would be probably most likely a joint effort between governments, different governments?
 
 [02:13:35] Art Bell:  
 Good question.

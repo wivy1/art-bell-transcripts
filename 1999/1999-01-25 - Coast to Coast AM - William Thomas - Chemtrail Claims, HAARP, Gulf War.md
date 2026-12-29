@@ -452,9 +452,21 @@ It's actually a lost document. The Air Force. Oh my goodness, this document exis
 Yeah.
 
 [00:33:31] William Thomas:  
-Has a call by the Ionospheric Effects Division of the U.S. Air Force Phillips Laboratory for HAARP to reach a peak power output of-wait for this- 100 gigawatts. That's 100 billion watts.
+Has a call by the Ionospheric Effects Division of the U.S. Air Force Phillips Laboratory for HAARP to reach a peak power output of-wait for this- 100 gigawatts. That's-
+
+[00:33:48] Art Bell:  
+What?
+
+[00:33:48] William Thomas:  
+100-
 
 [00:33:49] Art Bell:  
+What?
+
+[00:33:49] William Thomas:  
+Billion watts.
+
+[00:33:51] Art Bell:  
 100 billion watts.
 
 [00:33:53] William Thomas:  
@@ -533,7 +545,7 @@ Is that accurate?
 That's accurate.
 
 [00:45:49] William Thomas:  
-How did he? How did he die?
+How did he- how did he die, Art?
 
 [00:45:52] Art Bell:  
 Massive heart attack, they say. When he was. Let me tell you a little personal story. All right? I think it's all right. A very good friend of mine, his name is John Pye. Probably one of my closer friends here in Pahrump. Was in Vietnam. He was in, and they have documented this already. Just about every area where Agent Orange was sprayed, he died of we now know the coroner's report says a cerebral hemorrhage. A few days ago, it took me pretty low. His doctor, well, let me backtrack a little bit. He had been having big time trouble with rashes on him, which would then turn black, and the skin would literally fall off. His doctor, following his demise, said to his wife that she should pursue this with every available option she has. And by pursuing it, the doctor obviously meant that he felt that this death was related to some toxin acquired in Vietnam. He also he had been at my house. That's how close we were. He was at my house the day before he died. The picture of health, you know, the usual story. Vibrant, probably hadn't looked better in a long time. Found dead on his couch the following day, a few days ago.
@@ -742,10 +754,10 @@ Oh, Western Colorado.
 Yeah. So it's very interesting, and one wonders why they are thinking there's going to be a bunch of sick animals.
 
 [01:02:05] Art Bell:  
-All right. Thank you very much for your contribution. Check this one out, William. Shalom. What your guest has stated is in fact correct. It began about two weeks ago. The ER departments at all local area hospitals were swamped with people coming in with respiratory and/or flu-like ailments. It became so bad that several of the hospitals had to report to ambulances that they were unable to accommodate any emergency patients at all. Additionally, ER personnel were being offered upwards of $1,000 to work extra shifts at their ER wards. This, in fact, was widely reported on local TV and radio stations as well as newsprint.
+All right. Thank you very much for your contribution. Check this one out, William. Shalom. What your guest has stated is in fact correct. It began about two weeks ago. The ER departments at all local area hospitals were swamped with people coming in with respiratory and/or flu-like ailments. It became so bad that several of the hospitals had to report to ambulances that they were unable to accommodate any emergency patients at all. Additionally, ER personnel were being offered upwards of $1,000 to work extra shifts at their ER wards. This, in fact, was widely reported on local TV and radio stations as well as newsprint. Hmm, he says.
 
-[01:02:49] William Thomas:  
-Where was it, huh?
+[01:02:52] William Thomas:  
+Where was this, Art?
 
 [01:02:53] Art Bell:  
 Bakersfield.
@@ -988,7 +1000,13 @@ Oh, excellent. Good morning.
 Good morning.
 
 [01:22:28] Caller 8 (Tulsa):  
-Good morning, Mr. Thomas. I'm really glad to see and hear that you're doing this, and, Art, you shouldn't feel bad about presenting this to the public. It needs to be presented. You shouldn't feel very good. I feel, I, you know what? I feel angry at those individuals who are.
+Good morning, Mr. Thomas. I'm really glad to see and hear that you're doing this, and, Art, you shouldn't feel bad about presenting this to the public. It needs to be presented. You should feel very good about-
+
+[01:22:38] Art Bell:  
+I feel, I, I- you know what I feel? I feel-
+
+[01:22:40] Caller 8 (Tulsa):  
+Feel angry at those individuals who are-
 
 [01:22:43] Art Bell:  
 No, it's worse than anger. It's sad. Insane. On our. To imagine that they would do this makes me unspeakably sad.

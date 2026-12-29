@@ -44,10 +44,10 @@ I'm saying, how can you measure that unless you're using whatever kind of comput
 Okay. How about this? 1970 to 2002, 12% of the Earth's forest cover is gone since then.
 
 [00:25:34] Caller 1 (Chris):  
-Again, no, no, no, no.
+Again-
 
 [00:25:35] Art Bell:  
-This time, no, no, no. Oh no! This time, you have satellites, sir. Satellites look down, and they can precisely tell you how much forest is there.
+No, no, no, no. This time, no, no, no. Oh no! This time, you have satellites, sir. Satellites look down, and they can precisely tell you how much forest is there.
 
 [00:25:45] Caller 1 (Chris):  
 Well, I know that in terms of who to blame.
@@ -1115,10 +1115,10 @@ Well, tundra is melting.
 And the thing is that it's warmed up there,
 
 [01:40:29] Art Bell:  
-Oh
+Oh yeah.
 
 [01:40:29] John Cogan:  
-Yeah, and now it's a fine habitat for some of these obnoxious insects like that and so on. Now Alaska has clean air, as opposed to Southern California, and I would expect if global warming was caused by human beings, that Southern California would have more evidence of global warming than Alaska, which is a lot cleaner. But it seems like it's the other way around. Alaska has experienced tremendous warming, and it's evident in the glaciers that are shrinking, and it's evident in the obnoxious insects that are showing up.
+And now it's a fine habitat for some of these obnoxious insects like that and so on. Now Alaska has clean air, as opposed to Southern California, and I would expect if global warming was caused by human beings, that Southern California would have more evidence of global warming than Alaska, which is a lot cleaner. But it seems like it's the other way around. Alaska has experienced tremendous warming, and it's evident in the glaciers that are shrinking, and it's evident in the obnoxious insects that are showing up.
 
 [01:41:04] Art Bell:  
 That's because the ice in that part of Alaska that you're talking about is very tenuous. Anyway, in other words, it exists at a very small temperature margin, and you just fool with it by a degree or a portion of a degree or a few degrees, whatever science says. It doesn't take much. And instead of ice, you have no ice.
@@ -1733,13 +1733,13 @@ All right. Well, then, how do you account for the lack of those deposits?
 Not all, not all, not all objects have iridium. And also, I'm not sure what happens when it goes down in the ocean, such as this did, and probably punched all the way through into the mantle. Probably, it took the iridium with it.
 
 [02:19:03] Caller 12:  
-Well, I mean, iridium would be blasted out. I mean, the comet vaporizes.
+Well, I mean, iridium would be blasted out. I mean, the comet vaporizes on impact.
 
 [02:19:09] John Cogan:  
-Yeah, but it mushrooms.
+Yeah, but it-
 
-[02:19:11] Caller 12:  
-And
+[02:19:10] Caller 12:  
+It mushrooms. And-
 
 [02:19:12] John Cogan:  
 It does vaporize, but if it vaporizes, you know, 9 miles into the earth, that's another story. The I don't know how you pronounce your crater there, the one in Yucatan.
@@ -2012,7 +2012,7 @@ Right.
 Okay, makes sense to me. East of the Rockies, you're on the air with John Cogan. Hello.
 
 [02:40:30] Caller 18 (Craig):  
-This is me.
+Is this me?
 
 [02:40:30] Art Bell:  
 That's you,
@@ -2027,7 +2027,13 @@ Yes.
 God, how I love you.
 
 [02:40:35] Art Bell:  
-Thank you. Thank you.
+Thank you.
+
+[02:40:36] Caller 18 (Craig):  
+I do.
+
+[02:40:36] Art Bell:  
+Thank you.
 
 [02:40:37] Caller 18 (Craig):  
 This is Craig in DC.
@@ -2087,7 +2093,10 @@ We want an answer anyway, John. Where the hell would all those souls go?
 I don't know, Art.
 
 [02:42:38] Art Bell:  
-All right, I think they just vaporize myself.
+All right.
+
+[02:42:38] John Cogan:  
+I think they just vaporize myself.
 
 [02:42:41] Art Bell:  
 I what? Okie dokie.
@@ -2243,7 +2252,13 @@ Nobody works for me, sir.
 I'm not doing it for pay.
 
 [02:47:49] Art Bell:  
-I know nobody. Nobody works for me.
+I know. Nobody-
+
+[02:47:50] Caller 22:  
+Can I help-
+
+[02:47:50] Art Bell:  
+Nobody works for me.
 
 [02:47:51] Caller 22:  
 Can I help you?
@@ -2312,10 +2327,10 @@ You're not really all that far away from mainstream geology and evolution and a 
 I think you're right, Art, and that's deliberate. I don't want to get out there in left field and have a bunch of crazy ideas. I try to hold it right to the facts, you know, and not to spread out. And so, in a sense, I'm very conservative.
 
 [02:49:59] Art Bell:  
-All right, first-time caller line. You're on the air with John Cogan. Good morning.
+All right, first-time caller line. You're on the air with John Cogan. Good morning. Hello there.
 
 [02:50:05] Caller 24:  
-Hello there. Hello.
+Hello.
 
 [02:50:06] Art Bell:  
 Hello.

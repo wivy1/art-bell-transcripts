@@ -125,10 +125,16 @@ Well, that's good.
 No, yeah. Yeah, what needs to have on Mike Marcum, dude?
 
 [00:26:20] Art Bell:  
-Oh, what am I going to have? Well, I don't know. I may try to contact Madman this weekend and see what he's up to. I'd have him on again at the drop of a hat.
+Oh, what am I going to have? Well, I don't know. I may try to contact Madman this weekend and see what he's up to. I'd have him on again
+
+[00:26:31] Caller 2:  
+Yeah.
+
+[00:26:31] Art Bell:  
+At the drop of a hat.
 
 [00:26:32] Caller 2:  
-Yeah, I'd call him like I used to call him every day. I kept in touch with him. Think he's going to be leaving pretty soon. If I yeah keep like call him or something.
+Yeah, I'd call him like I used to call him every day. I kept in touch with him. Think he's going to be leaving pretty soon. If I were you I'd keep, like, call him or something.
 
 [00:26:40] Art Bell:  
 You say he's going to be leaving?
@@ -146,7 +152,7 @@ I can't say much about it, but.
 Oh.
 
 [00:26:49] Caller 2:  
-If I yeah call him.
+If I were you I'd call him.
 
 [00:26:51] Art Bell:  
 I'll take that as good stern advice, and I'll do it.
@@ -625,7 +631,13 @@ It's a strange but wonderful experience to awaken to the sound of your voice waf
 Oh yes,
 
 [00:49:48] Jane Bell (recording):  
-We bought that house with you children in mind-a barn for Barbara's horse, a big bedroom with a closet of her own for your sister Tina, and a radio shack on the third floor for you. After managing to talk to some fellow ham and getting him to give you a huge Japanese antenna, you clamped climbed up on the roof of that three-story house to install it, as I watched in abject terror from below. 
+We bought that house with you children in mind-a barn for Barbara's horse, a big bedroom with a closet of her own for your sister Tina, and a radio shack on the third floor for you. After managing to talk to some fellow ham and getting him to give you a huge Japanese antenna, you clamped climbed up on the roof of that three-story house
+
+[00:50:16] Art Bell:  
+Yes, I did.
+
+[00:50:16] Jane Bell (recording):  
+To install it, as I watched in abject terror from below. 
 
 Obviously, you survived the experience and have gone on to phenomenal success in your chosen field. I'd like you to know how much I treasure your frequent phone calls, the wonderful fax machine you sent us, those lovely flowers that arrive on special occasions, all the things so important and endearing to mothers. I'll close by saying how much I love you, and to express the hope that the next 50 years will be as exciting and rewarding as the first fifty. Again, happy birthday from both of us, honey.
 
@@ -1532,7 +1544,7 @@ Happy birthday, Art! This is Jim Oaks, copywriter. You know you don't look a day
 Yo, baby, Art! This is Ann Fredinburg, the better half. Hey, happy birthday from all the sales staff from the flagship station.
 
 [01:33:13] Roy Masters (recording):  
-Happy birthday, Art Olvin, from Roy Masters.
+Happy birthday, Art, old bean, from Roy Masters.
 
 [01:33:16] Kathy Parra (recording):  
 From your flagship station, this is Kathy Parra, Promotions Director. Art, happy happy birthday! We love you.
@@ -2931,10 +2943,10 @@ Thank you.
 Have I got a black helicopters story for you? Oh my God, is just terrible.
 
 [02:37:15] Art Bell:  
-Well, it can't be. We all heard the black helicopter pilot who was on last hour, who told the unblemished, absolute truth about black helicopters. Oh,
+Well, it can't be. We all heard the black helicopter pilot who was on last hour, who told the unblemished, absolute truth about black helicopters.
 
-[02:37:25] Caller 39:  
-This one's just terrible. It involves all kinds of black helicopters. There, there must be it.
+[02:37:24] Caller 39:  
+Oh, this one's just terrible. It involves all kinds of black helicopters. There, there must be it.
 
 [02:37:30] Art Bell:  
 Did you not believe that man?

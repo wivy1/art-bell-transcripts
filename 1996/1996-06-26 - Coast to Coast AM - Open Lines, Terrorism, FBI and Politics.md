@@ -74,10 +74,10 @@ Yeah.
 What about the Clinton?
 
 [00:24:40] Caller 1 (Mark):  
-Oh, I wanted to bring up the FBI file. And
+Oh, I wanted to bring up the FBI file.
 
 [00:24:44] Art Bell:  
-What about them?
+And what- what about them?
 
 [00:24:45] Caller 1 (Mark):  
 Back into the files. Well, I think they've been doing that for years.
@@ -280,16 +280,22 @@ Do I have to send away for that? They don't have in the bookstore here.
 Send me money.
 
 [00:31:06] Caller 4 (Bob):  
-Send it to you.
+Send it to you?
 
 [00:31:07] Art Bell:  
-No, I'm kidding. Oh,
+No, I'm kidding.
 
 [00:31:08] Caller 4 (Bob):  
-I thought maybe it's from your.
+Oh, I thought maybe it's from your-
 
-[00:31:09] Art Bell:  
-I have no idea how to get it, sir. I'm sorry. We've had Norio on, but I don't have that information at my fingertips here.
+[00:31:08] Art Bell:  
+No, I- I have no idea how to get it, sir. I'm-
+
+[00:31:10] Caller 4 (Bob):  
+Oh.
+
+[00:31:10] Art Bell:  
+I'm sorry. We've had Norio on, but I don't have that information at my fingertips here.
 
 [00:31:15] Caller 4 (Bob):  
 Okay. And I have one thing to say about the Republicans. If they want less government, why do they keep running for office?
@@ -620,10 +626,16 @@ But they wouldn't win.
 Well, you know, I was thinking about that. I presume what you were going to ask me, and let's take this for example: if you go into the voting booth and you have the option of voting for a career politician like the fellow I'm running against in Northern California, and he has been in there for eight years, and he's a moderate Republican, and I'm a conservative Republican. But I'm a construction worker, a carpenter, a logger, and a shipyard worker. And if you had the option of voting, you know, taking the political climate in America today, if you had the option of voting for a career politician or a common guy, I think I stand a pretty good chance.
 
 [00:51:23] Art Bell:  
-I would say you perhaps once could have won in Poland, not here. In Poland, as a shipyard worker that won there once, but yeah,
+I would say you perhaps once could have won in Poland, not here.
+
+[00:51:27] Caller 9:  
+In Poland?
+
+[00:51:29] Art Bell:  
+Was a shipyard worker that won there once, but-
 
 [00:51:31] Caller 9:  
-Right here.
+Yeah, right here.
 
 [00:51:32] Art Bell:  
 Frankly, frankly, I don't. You know, I think the answer is a kind of a depressing. I'm sorry, without bucks, you're dead duck.
@@ -1253,16 +1265,22 @@ Remember that.
 It'd be hard to get worse, but I still don't understand how the economy seems to be as good as it is, and the politics in Washington are as bad as they are.
 
 [01:21:37] Art Bell:  
-Well, I think the answer to that is the president is not as relative. That is as a. They're
+Well, I think the answer to that is the president is not as relative. That is, as-
 
 [01:21:45] Caller 18 (George):  
-Figurehead,
+He's a figurehead.
 
 [01:21:46] Art Bell:  
 As relevant as you might think he is.
 
 [01:21:48] Caller 18 (George):  
-Yeah, he's more a figurehead, and it's what's going on behind the scenes that's carrying the economy, rather than the president himself.
+Yeah, he's more a figurehead.
+
+[01:21:50] Art Bell:  
+Mm-hmm.
+
+[01:21:51] Caller 18 (George):  
+And it's what's going on behind the scenes that's carrying the economy, rather than the president himself.
 
 [01:22:01] Art Bell:  
 I believe that may be so, sir. So maybe we all worry too much about who is president. Maybe it doesn't matter that much.
@@ -1348,13 +1366,19 @@ It's a good question. I would say, in the HUD projects, there has been quite a c
 Yes, please. They have also made it law now that police can go in and search in a HUD housing project,
 
 [01:37:31] Art Bell:  
-No,
+No.
 
 [01:37:31] Caller 19 (Cindy):  
-Without no, no,
+Without-
+
+[01:37:32] Art Bell:  
+No.
+
+[01:37:32] Caller 19 (Cindy):  
+Without warrant.
 
 [01:37:33] Art Bell:  
-That is not a law. The people who rent those places are required to sign something that allows them to do that.
+No, that is not a law. The people who rent those places are required to sign something that allows them to do that.
 
 [01:37:46] Caller 19 (Cindy):  
 Doesn't that against people's?
@@ -1900,10 +1924,10 @@ True. Well, why do you need a sacrificial lamb to sacrifice himself for nothing?
 Well, quite frankly, just to be truthful here, President Clinton is our brain trust. We've got to preserve this guy, and if you have someone who's overzealous in the department doing a very zealous screening of these people who are out to get Clinton, I think that's fully acceptable. President Clinton is once in a lifetime type of president.
 
 [01:59:22] Art Bell:  
-Oh, that's for sure. Who
+Oh, that's for sure.
 
 [01:59:23] Caller 27 (Monterey Dave):  
-We've got to come along and take care of very, very carefully. I mean, you Republicans have been on a tear ever since the Bork nomination fell through. You've had the American Enterprise Institute well funded. You've had the GOPAC Institute well funded. You had Accuracy in Media well funded by corporate largess, all out to get President Clinton. So just protecting him from conservatives who would do harm to him is a great thing.
+Who we've got to come along and take care of very, very carefully. I mean, you Republicans have been on a tear ever since the Bork nomination fell through. You've had the American Enterprise Institute well funded. You've had the GOPAC Institute well funded. You had Accuracy in Media well funded by corporate largess, all out to get President Clinton. So just protecting him from conservatives who would do harm to him is a great thing.
 
 [01:59:51] Art Bell:  
 I see,

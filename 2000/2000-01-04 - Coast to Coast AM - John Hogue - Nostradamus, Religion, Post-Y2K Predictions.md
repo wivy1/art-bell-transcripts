@@ -475,7 +475,13 @@ Yes, you are.
 I'll be doing a- I'm going to be on the NBC Today Show on the 11th, and then on the 12th, I am going to be in New York City at Barnes and Noble, Rockefeller Center, at 12:30 in the afternoon, signing books along with Whitley Strieber.
 
 [00:39:16] Caller 4:  
-Yeah, unfortunately, I will not be able to be there. But I do want you to read my letter. All right. I'd like to say that I don't know if you're aware that Kurtzleben and Steve Moore were given awards, and I was shocked to find out that you weren't.
+Yeah, unfortunately, I will not be able to be there. But I do want you to read my letter.
+
+[00:39:20] Art Bell:  
+All right.
+
+[00:39:21] Caller 4:  
+I'd like to say that I don't know if you're aware that Curtis Sliwa and Steve Malzberg were given awards, and I was shocked to find out that you weren't.
 
 [00:39:33] Art Bell:  
 What were they awarded?
@@ -535,13 +541,13 @@ Like what?
 Berate people scorned.
 
 [00:41:10] Caller 4:  
-Yes, definitely.
+Yes, definitely. I'm very upset.
 
-[00:41:11] Art Bell:  
-I'm very upset. Now this I'm sad about. I'm going to miss the keys to New York because of Curtis. Curtis, if you're listening. This really is the final straw. I mean, everything else I could have handled, but losing the keys to New York, which would have been such an honor, that's too much.
+[00:41:12] Art Bell:  
+Now this I'm sad about. I'm going to miss the keys to New York because of Curtis. Curtis, if you're listening. This really is the final straw. I mean, everything else I could have handled, but losing the keys to New York, which would have been such an honor, that's too much.
 
 [00:41:30] Caller 4:  
-We have the keys to the hearts of all your fans, so I hope you get some compensation.
+Well, you have the keys to the hearts of all your fans, so I hope you get some compensation.
 
 [00:41:35] Art Bell:  
 Listen on, I'll live through it. Thank you very much.
@@ -1191,11 +1197,23 @@ I think it's only fair that I should, if I'm going to make these strong statemen
 [01:44:58] Art Bell:  
 Now, others would say, after making statements like that, there shouldn't be any more of him.
 
-[01:45:10] John Hogue:  
+[01:45:05] John Hogue:  
 Well, you'll get your wish. I'm glad to give you that gift, all of you.
 
 [01:45:13] Art Bell:  
-Well, anyway, I'm just speaking for some of them out there. I know what they're saying. That's fine. I get the emails too. So, but you see, to get to where there is mandatory population control, you're going to have a centralized control, a centralized government, and you know what that means.
+Well, anyway, I'm just speaking for some of them out there. I know what they're saying.
+
+[01:45:19] John Hogue:  
+That's fine.
+
+[01:45:20] Art Bell:  
+Yeah. I'm kidding you a little bit.
+
+[01:45:21] John Hogue:  
+I get the emails too.
+
+[01:45:22] Art Bell:  
+Yeah. So, but you see, to get to where there is mandatory population control, you're going to have a centralized control, a centralized government, and you know what that means.
 
 [01:45:39] John Hogue:  
 Well, what it means is that there are certain destinies that we just have to face, even if we don't want to face them. There's a certain direction that the human race is going that is just forcing it on us to take the challenge of having a global society, and whether one wants it or not, it's got to be.
@@ -1351,7 +1369,13 @@ I've wondered about that a lot.
 This is the this making it happen. I call a new phrase Armageddonomics, the economics of making doomsday and the collapse of the world happen. Now the problem with it is that you have a fifty-fifty chance that once a third of the world's been destroyed, as the Book of Revelation says, in all of waters, animals, whatnot, people, that you might, in the smoke of that post-apocalyptic time, you have a fifty-fifty chance that you misinterpret your signs and nobody's coming to save you from yourself. Now at the same time, there's another set of prophets that have not been respected by the mainstreams of any of their eras that I've also spent three trips around the world to collect to show people that there was an alternative to this and it could very well be that what is messianic coming in the future is not some paternal figure but a mass phenomenon of individuals taking their divine responsibility back from their dogmatic religions and being responsible for their own messianic divinity that if God's in your heart you don't need a person to save you from yourself. You just need to get into your heart. And it may very well be. There's prophecies that show this is kind of a Christ view or a
 
 [02:03:05] Art Bell:  
-But but but but but but. Here's where I was going to go a minute ago. Right. You agreed that it is that religion is a kind of a control, and in recent decades in this country, there has been a decline in attendance in church and so forth and so on. There has also been an increase in a lot of senseless killing, children killing children, societal ills that you just shake your head at, people blowing up people, so forth and so on. A lot of that going on, and it would be suggested that the missing factor, the God factor is contributing to this, you know, sort of I don't value life attitude on the part of the people who commit these crimes, and if they don't value their own life, they sure as hell don't care much about yours.
+But but but but but but. Here's where I was going to go a minute ago.
+
+[02:03:09] John Hogue:  
+Right.
+
+[02:03:10] Art Bell:  
+You agreed that it is that religion is a kind of a control, and in recent decades in this country, there has been a decline in attendance in church and so forth and so on. There has also been an increase in a lot of senseless killing, children killing children, societal ills that you just shake your head at, people blowing up people, so forth and so on. A lot of that going on, and it would be suggested that the missing factor, the God factor is contributing to this, you know, sort of I don't value life attitude on the part of the people who commit these crimes, and if they don't value their own life, they sure as hell don't care much about yours.
 
 [02:04:01] John Hogue:  
 That is usually what happens in great cycles of century, and I have in Messiahs quotes about that. That happens as a symptom of an end of a cycle where the you know everything has its lifespan, you could say. So do religions, and when a religion has gotten old and is in old age,
@@ -1787,8 +1811,8 @@ Yeah, I understand. It's you know back then it was two-lane mountain road with n
 [02:36:19] Art Bell:  
 There were a lot of crosses on the road. Yeah, a lot of people died on that road.
 
-[02:36:22] Caller 8 (Dave):  
-I put one of them up myself, and I lost a wife there.
+[02:36:21] Caller 8 (Dave):  
+Yes. Yeah, I put one of them up myself, and I lost a wife there.
 
 [02:36:26] Art Bell:  
 Oh, I'm so sorry.
@@ -1832,7 +1856,13 @@ It is.
 This is immoral.
 
 [02:39:49] John Hogue:  
-It is blackmail. And this is not free choice. This was intended by the original founders of Christianity, or Judaism, or Buddhism, or any of them. I. This is the dogma that's come after. This is the mythmaking and the politicizing that came after. I don't blame Jesus, Buddha, or any of the mystics for this. It's just a bad habit that when you say it's immoral, yeah, you could say that. For me, I just consider it primitive, and we got to grow up.
+It is blackmail.
+
+[02:39:51] Caller 8 (Dave):  
+And this, this is not free choice. This is blackmail.
+
+[02:39:51] John Hogue:  
+And I don't think that was what was intended by the original founders of Christianity, or Judaism, or Buddhism, or any of them. I. This is the dogma that's come after. This is the mythmaking and the politicizing that came after. I don't blame Jesus, Buddha, or any of the mystics for this. It's just a bad habit that when you say it's immoral, yeah, you could say that. For me, I just consider it primitive, and we got to grow up.
 
 [02:40:21] Caller 8 (Dave):  
 Right. And you know, I like the way you put it earlier, which is what caused me to call in the first place. My God is bigger than that. He is. It's bigger. He doesn't need people to lick his feet forever and tell him how wonderful he is.

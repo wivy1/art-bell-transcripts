@@ -307,13 +307,13 @@ A bee with his little legs up in the air.
 You're right. And I thought, first of all, I thought, I hope he's not dead. So I put my hand down, and sure enough, the little guy walked on my finger, and he walked around all over my hand. And we finally got towards the window. He started to buzz. He wasn't buzzing to begin with, but you know that when they wash themselves, they wash themselves just like a cat, around the eyes, you know, around the face.
 
 [00:26:50] Art Bell:  
-No, I didn't know that.
+No, I did not know that.
 
 [00:26:51] Caller 5 (Donna):  
 Their little bee legs.
 
 [00:26:52] Art Bell:  
-No, didn't.
+No, I didn't know that.
 
 [00:26:53] Caller 5 (Donna):  
 Did you know that?
@@ -322,7 +322,7 @@ Did you know that?
 No, absolutely not.
 
 [00:26:55] Caller 5 (Donna):  
-Well, you know now. Anyway, I got the little guy out the window, and I thought he was injured, but he wasn't. He just wanted to pay me a visit in the hallway. Then he flew away. So that was my present, I think, from God, because he knows that the bees are dying, and this may be one of my last chances to touch a bee.
+No? Well, you know now. Anyway, I got the little guy out the window, and I thought he was injured, but he wasn't. He just wanted to pay me a visit in the hallway. Then he flew away. So that was my present, I think, from God, because he knows that the bees are dying, and this may be one of my last chances to touch a bee.
 
 [00:27:18] Art Bell:  
 Well, maybe you saved the bee that will. Earlier, I watched a documentary earlier on cable, which was called Genesis. And the documentarian was a the presenter, as it were, if you're British, was an Indian fellow, and he said one and one is three. So maybe you just saved one of the mates that will produce the - only in nature do you find that equation one and one is three. So maybe you just save the one that'll contribute to the third. West of the Rockies, you're on the air. Hello.
@@ -622,10 +622,10 @@ Hello, me.
 You.
 
 [00:38:21] Caller 10:  
-Yes, great. Finally, Hey, Art.
+Yeah, great. Finally, hey, Art.
 
 [00:38:23] Art Bell:  
-Ah, hi. Where are you calling from?
+Ah, hi. Where, where are you calling from?
 
 [00:38:26] Caller 10:  
 California.
@@ -1510,6 +1510,9 @@ Yeah, was it obvious at that distance that it was covered with hair?
 [02:06:06] Bugs:  
 Oh yeah, you could see the hair because in our scopes that we were using, at Fire Point, this thing was probably 150 yards out, and our scopes were what I used was a 3 by 9 variable, and that's like 35 feet, yeah, 35 feet to 100, I believe, or something in that neighborhood. So at that range, you could see. I could see the features, and it looked like a bear.
 
+[02:06:35] Art Bell:  
+Mm-hmm.
+
 [02:06:37] Todd Standing:  
 What color were the eyes when you shined the light on them?
 
@@ -1520,7 +1523,7 @@ There was no reflection.
 No reflection.
 
 [02:06:44] Bugs:  
-That's what surprised the heck out of me.
+That, that's what surprised the heck out of me.
 
 [02:06:46] Todd Standing:  
 You know, I wish I had it right now. In the video one that I did shoot, although there was a lot of augmentation and stuff done to it, the it's on the website still. And if it's on Metacafe, it's my video, and I don't even have access to it. But there's a sound of a growling sound.

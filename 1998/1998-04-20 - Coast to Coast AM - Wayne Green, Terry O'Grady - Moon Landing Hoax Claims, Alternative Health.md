@@ -3276,7 +3276,19 @@ Listen to AM 1200 WOAI. They come in just fine down there.
 Out of San Antonio. I tried. I really did. I don't know if what was wrong with our reception. We were way down on the Pacific Coast.
 
 [02:22:45] Art Bell:  
-Way down. I know. I went down to Mazatlan, and they were as strong as any station in Mazatlan.
+Oh.
+
+[02:22:45] Caller 9 (Debbie):  
+Way, way down.
+
+[02:22:46] Art Bell:  
+I know. I went down to Mazatlan, and I-
+
+[02:22:48] Caller 9 (Debbie):  
+Yeah.
+
+[02:22:48] Art Bell:  
+And they were as strong as any station in Mazatlan.
 
 [02:22:50] Caller 9 (Debbie):  
 Yeah. Well, last year we could, but this year for some reason we just couldn't. My question for Mr. Green was, Mr. Green, were you the person who sent Art the fax with that you have a voodoo doll with pin stuck in it? Was that you?

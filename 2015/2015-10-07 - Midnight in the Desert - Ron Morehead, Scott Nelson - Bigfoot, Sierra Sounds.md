@@ -536,10 +536,7 @@ I have heard, I've heard that sound actually, and I've heard other sounds very s
 Yes.
 
 [00:48:57] Ron Morehead:  
-Coyote sound.
-
-[00:48:59] Ron Morehead:  
-As Scott mentioned a few minutes ago, the one thing they don't hide is the amplitude and the sheer volume in which they can speak will blow your head off.
+Coyote sound. As Scott mentioned a few minutes ago, the one thing they don't hide is the amplitude and the sheer volume in which they can speak will blow your head off.
 
 [00:49:08] Art Bell:  
 Yes,
@@ -920,7 +917,13 @@ Right.
 What they're bigger, stronger, very stealthy. They're cognizant beings. At least the ones I dealt with are cognizant, and that tells me something. They have language. Why are they here? And what are they doing? Why are they holding back? If they could trust anybody. They should be able to trust me. I've never threatened them. I've been up there, and I've been up there, and had them around me, and yet they won't come out and shake my hand or tell me more about them, so I can discuss this with the world like I'm doing now. I just want to know more, and I think I'm learning more as I go. I hope to, anyway.
 
 [01:11:36] Art Bell:  
-All right. Well, here's everything. All right, that's right. Here's one for you. We've discussed this on the show recently about whether, for example, a human being. Do you have the ability to know when somebody is staring at you? You probably think you do, but I had someone tell me a doctor the other night that you don't. I disagree with that. I think that you do know when somebody's staring at you, and moreover, I also think you know when a threat is close to you, unless you're really dense and you've been playing too many computer games and you're so out of touch with the world that you don't feel it. But you know, there's this thing with the hunter, and sort of just before the trigger gets squeezed or the bow and the arrow lets go, the buck suddenly raises up and knows something's about to happen. So, what do you think?
+All right. Well, here's, here's-
+
+[01:11:37] Ron Morehead:  
+None of us know everything.
+
+[01:11:38] Art Bell:  
+All right, that's right. Here's one for you. We've discussed this on the show recently about whether, for example, a human being. Do you have the ability to know when somebody is staring at you? You probably think you do, but I had someone tell me a doctor the other night that you don't. I disagree with that. I think that you do know when somebody's staring at you, and moreover, I also think you know when a threat is close to you, unless you're really dense and you've been playing too many computer games and you're so out of touch with the world that you don't feel it. But you know, there's this thing with the hunter, and sort of just before the trigger gets squeezed or the bow and the arrow lets go, the buck suddenly raises up and knows something's about to happen. So, what do you think?
 
 [01:12:34] Ron Morehead:  
 I think it's a process called quantum entanglement. And seriously, that's my term for it. I think within every human being, we have the ability to perceive things, and that's through the pineal gland. And if it can catch the vibration, if you can communicate with each other that way telepathically, I think animals sense things like that. And I believe what you're saying that that an animal, if you entangle it, and these things can entangle you. There's creatures, these Bigfoot creatures. I've been entangled by them, paralyzed basically, not out of fear, just basically could not move. Me and Warren Johnson.
@@ -2207,10 +2210,10 @@ There you go.
 They toy with you. I like to say that they'll play games with humans because again they think that we think we're smarter than them.
 
 [02:32:32] Art Bell:  
-All right, down.
+All right, down in-
 
 [02:32:33] Ron Morehead:  
-They have the edge over us because they can do that stuff. They can jump so fast, move so fast.
+They have the edge over us because they can do that stuff. They can jump so fast, move so fast, and-
 
 [02:32:38] Art Bell:  
 Yes, sir. Down in Texas, you're on the air.

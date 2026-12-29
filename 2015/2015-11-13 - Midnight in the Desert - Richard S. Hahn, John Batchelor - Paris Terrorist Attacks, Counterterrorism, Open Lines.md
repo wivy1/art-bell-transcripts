@@ -812,7 +812,7 @@ Was absolutely correct about a player basically emerging, like an unknown player
 I know. I kind of like what you already came up with in the political spectrum. It's like quantitative easing. That's very good. Next,
 
 [01:20:11] Caller 6 (Stephen):  
-But about that. Dad's been saying that literally since about like 2008. Even though it's been bad, I mean it just hasn't gotten so bad that it's like abysmal, like Weimar Germany, like not to sound like alarmist, but basically honestly, like one more Germany, like before it fell. Basically,
+But about that, my dad's been saying that literally since about like 2008. Even though it's been bad, I mean it just hasn't gotten so bad that it's like abysmal, like, not to sound like alarmist, but basically honestly, like Weimar Germany, like before it fell. Basically,
 
 [01:20:34] Art Bell:  
 Yeah.
@@ -1204,10 +1204,10 @@ No,
 No. So maybe a robin or a bluebird. That's fair enough.
 
 [01:37:49] Caller 12 (Phantom):  
-Yeah. Oh, and I forgot to mention, I listened to you on AM 630 in Utah. Oh well,
+Yeah. Oh, and I forgot to mention, I listen to you on AM 630 in Utah.
 
 [01:37:55] Art Bell:  
-That is so kind. Do you know the call letters?
+Oh, well, that is- it's so kind. Do you know the call letters?
 
 [01:37:57] Caller 12 (Phantom):  
 It's KTKK. They go by K Talk.
@@ -1528,7 +1528,7 @@ I think we have a perfect example from what's going on in Missouri right now. St
 Yes,
 
 [01:50:22] Caller 16 (Jeff):  
-There are students from Missouri that are upset that the Paris story is taken from their little tensor tantrum they're having over there right now.
+There are students from Mizzou that are upset that the Paris story is taken from their little tensor tantrum they're having over there right now.
 
 [01:50:35] Art Bell:  
 Mm-hmm.

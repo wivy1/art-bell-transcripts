@@ -477,10 +477,10 @@ And this is a hemorrhagic virus, hemorrhagic fever, like Ebola. And until recent
 Are you talking about in the last out in this current outbreak?
 
 [00:50:34] Ronald Klatz:  
-In this current outbreak, right. So this is the largest of them all. But you know, people do know about Ebola. I think because it's gotten so much attention because Ebola is such a killer disease. Ebola being 90% fatal. Well, Marburg seems to be doing a better job than Ebola now, and that's kind of strange because in the past, Marburg outbreaks were about 30% fatal, and so this new exactly
+In this current outbreak, right. So this is the largest of them all. But you know, people do know about Ebola. I think because it's gotten so much attention because Ebola is such a killer disease. Ebola being 90% fatal. Well, Marburg seems to be doing a better job than Ebola now, and that's kind of strange because in the past, Marburg outbreaks were about 30% fatal, and so this new-
 
 [00:51:01] Art Bell:  
-Exactly. Excuse me, let me interrupt. Geraldine in New York says, "Hey Art, please ask Dr. Klatz why the mortality rate of the current Marburg outbreak is so high. As of four fifteen, the mortality rate is 92%. Every site I've seen has lower mortality rates, including the CDC site, which says 23 to 25%. But sure enough, we're hearing this. This particular is is the right word, strain.
+Exactly. Exactly. Excuse me, let me interrupt. Geraldine in New York says, "Hey Art, please ask Dr. Klatz why the mortality rate of the current Marburg outbreak is so high. As of four fifteen, the mortality rate is 92%. Every site I've seen has lower mortality rates, including the CDC site, which says 23 to 25%. But sure enough, we're hearing this. This particular is is the right word, strain.
 
 [00:51:30] Ronald Klatz:  
 I think that's right term. Yeah.
@@ -900,13 +900,13 @@ Because the news is so heavily controlled. Why did this thing even come out in t
 No, wait a minute. Let me get this straight. The investigators are getting the response that all the people who had to do with releasing this are on vacation.
 
 [01:25:52] Ronald Klatz:  
-The people who are responsible for the laboratory that produced this material and sent it out-they're
+The people who are responsible for the laboratory that produced this material and sent it out-
 
 [01:25:57] Art Bell:  
-All on vacation. That
+They're all on vacation.
 
 [01:25:58] Ronald Klatz:  
-The heads of the laboratory are on vacation and were unavailable to comment.
+That the heads of the laboratory are on vacation and were unavailable to comment.
 
 [01:26:02] Art Bell:  
 Well, my goodness,
@@ -936,13 +936,13 @@ It is, and of course Dr. Ronald Klatz, who is my guest. We're talking about Marb
 So in Africa, we have this thing called Marburg with near a 100% fatality rate-not quite, but near 100. I mean, just radically, incredibly up from where it was, and with the new apparent added feature of being aerosolized-in other words, droplets in the air, as in a sneeze or a cough, causing another person to get it. These are radical changes, and they're being underpublicized, perhaps for understandable reasons. But you know, here's what I worry about. Let's develop it this way, Doctor. You were referring to the flu, and you said it was a bio level. I would you say three?
 
 [01:31:07] Ronald Klatz:  
-A bio level two. Two.
+A bio level two.
 
 [01:31:08] Art Bell:  
-All right, bio level
+Two. All right, bio level two.
 
-[01:31:09] Ronald Klatz:  
-Two. And maybe it should have been a bio level three, but it's at least a bio level two.
+[01:31:10] Ronald Klatz:  
+And maybe it should have been a bio level three, but it's at least a bio level two.
 
 [01:31:13] Art Bell:  
 At least a two. All right. With a bio level two virus, if you had a vial of it, what does that mean you take in terms of security precautions?
@@ -1284,10 +1284,10 @@ And my point is, my point is, even from the beginning, we never had to look any 
 Well, then I'm afraid to ask. All right, try and imagine for me, where would there be an intentional downside, in other words, if somebody wanted to do the worst with stem cells, I didn't know there was a downside. So what would it be?
 
 [01:54:07] Ronald Klatz:  
-Yeah, that's my point. Is I really don't know. Oh,
+Yeah, that's my point. Is I really don't know. I mean-
 
 [01:54:10] Art Bell:  
-Good.
+Oh, good.
 
 [01:54:11] Ronald Klatz:  
 You want to know what the downside is? Stem cell technology is one of those technologies that could lead to potential to practical human immortality.
@@ -1524,13 +1524,19 @@ And there are solutions, but the solutions are not being applied.
 Well, you know, on the one hand, it's got to be a good thing that this influenza, for example, that was shipped, is big news. You know, the mistake is big news. What is puzzling me is that we have no answers, answers to how this massive a mistake could have been made, how we even had that much influenza produced to be able to send out thousands of labs, where the people are, what the explanation is, none of that. I mean, we don't have any of that, and so, yeah. Is it a lazy press? Is it a big secret? Has the government clamped down on all of this? Is it just is? Are we that dumb? There's a lot of silence there on the other end of the phone. You don't have the answers either. I
 
 [02:07:13] Ronald Klatz:  
-No, no, I don't aren't our press.
+No, no, I don't, Art.
 
 [02:07:15] Art Bell:  
-Our press
+Our press-
+
+[02:07:15] Ronald Klatz:  
+But-
+
+[02:07:15] Art Bell:  
+Our press is usually pretty good.
 
 [02:07:16] Ronald Klatz:  
-Is usually anybody with anybody with a discerning mind should be asking the same questions you are, and I am, and the problem is, I think the biggest problem is there's nowhere to go for these answers. You ask them, but they don't-they don't get answered.
+But anybody with, anybody with a discerning mind should be asking the same questions you are, and I am, and the problem is, I think the biggest problem is there's nowhere to go for these answers. You ask them, but they don't-they don't get answered.
 
 [02:07:36] Art Bell:  
 Yeah, we just have-you know-I-I just have the internet, which is going to give you a little more information. Frankly, in fact, maybe sometimes too much information. So much you can't discern what's true and what's BS. So at least it's a source outside the regular American 5-minute newscast or 30-minute newscast, whatever you can fit in 22 minutes or whatever it is, minus commercials. So there's a little bit overload of some information out there, but how does one pick through the wheat and the chaff and get to the kinds of answers to these questions that we need? I don't know, and I guess you don't either, and that really scares me because that's your biz.
@@ -1957,10 +1963,10 @@ How do you do that?
 Well, we're a nonprofit organization, the American Academy of Anti-Aging Medicine, where there we're 14,500 physicians from 78 countries around the world, and our mission is really to improve the quality and the quantity of the human lifespan, and so it's our mission, and so we provide all this for free.
 
 [02:36:43] Art Bell:  
-Okay, if I may ask, Doctor, you certainly, in the prior appearances on this program, have been an extremely optimistic man, and I know that at heart you still are. How many? Although I must say, recently you seem very concerned, and I wonder how many of your colleagues, privately, share your concerns. Oh,
+Okay, if I may ask, Doctor, you certainly, in the prior appearances on this program, have been an extremely optimistic man, and I know that at heart you still are. How many? Although I must say, recently you seem very concerned, and I wonder how many of your colleagues, privately, share your concerns?
 
-[02:37:06] Ronald Klatz:  
-It's way too many.
+[02:37:05] Ronald Klatz:  
+Oh, it's way too many.
 
 [02:37:07] Art Bell:  
 Really?

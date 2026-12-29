@@ -990,10 +990,28 @@ Mean they want Art Bell dead or me dead.
 What I'm trying to point out to you is, sir, they have told us. They have not said it's because of American policy in the Middle East. They have not said it's because of America's support of Israel. They have not said any of that. They've said, "Convert or die."
 
 [01:53:52] Caller 7:  
-Yeah, but who are we killing? We're not killing those people that are. While we're espousing that, no, we're killing. How many have died collaterally?
+Yeah, but who are we killing? We're not killing those people that, that are-
+
+[01:53:58] Art Bell:  
+Well, we're trying.
+
+[01:53:58] Caller 7:  
+Are espousing that. No, we're killing- How many have died collaterally? All right?
 
 [01:54:04] Art Bell:  
-All right, many, many, many, many, many. And I wouldn't argue for it. I wouldn't argue that with you. Many have died.
+Many. Many.
+
+[01:54:05] Caller 7:  
+Many, many, many, and there's no reason for it.
+
+[01:54:06] Art Bell:  
+I wouldn't argue- I wouldn't argue that with you.
+
+[01:54:09] Caller 7:  
+It's the same thing with-
+
+[01:54:09] Art Bell:  
+Many have died.
 
 [01:54:11] Caller 7:  
 Exactly. So you can't go and say, "Well, I need to get rid of that 1,000 terrorists, so I'm going to wipe out 100,000 people." It just doesn't make sense. It's not human.
@@ -1008,7 +1026,13 @@ All right. How many Vietnamese did you ever see invade the United States?
 Okay.
 
 [01:54:43] Caller 7:  
-None. All right. Because we but we were over there. It's the same thing with here.
+None.
+
+[01:54:44] Art Bell:  
+All right.
+
+[01:54:44] Caller 7:  
+Because we- but we were over there. It's the same thing with here.
 
 [01:54:49] Art Bell:  
 All right, well, you, all right. I listen. I appreciate your call, but you're not staying on point with me here. No, the Vietnamese did not, North Vietnamese did not invade the United States. Nor would I attempt to make that argument. No, what I said is correct. There are many now in the Islamic world who believe that we either convert, we become what they are from a religious point of view, or we die, and they've clearly said that again and again and again, and that comes from the top of the Al Qaeda leadership. Now, when you get that kind of message, you can either ignore it at your own peril, and just wait for whatever comes after 9/11, or you can do something about it, and I guess we are doing something about it. Nevertheless, I appreciate the call. Let's work our way back toward the wild card line. And Torren from Olympia, Washington.

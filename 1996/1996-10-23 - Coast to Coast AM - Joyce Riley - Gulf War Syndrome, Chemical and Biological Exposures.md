@@ -656,7 +656,13 @@ All right, let's take a few questions from the audience west of the Rockies. You
 Do the wild thing at 702-727-1295.
 
 [01:02:16] Art Bell:  
-No, no, no. We can't take your last name, dear. Okay. It's one thing you're not allowed to do. So your name is
+No, no, no. We can't take your last name, dear.
+
+[01:02:18] Caller 1 (Sheila):  
+Okay.
+
+[01:02:19] Art Bell:  
+It's the- it's the one thing you're not allowed to do. So your- your name is
 
 [01:02:22] Caller 1 (Sheila):  
 Sheila.
@@ -1148,7 +1154,7 @@ Yeah, this is Joe calling you from East Los Angeles from KABC AM Radio.
 Yes, hi, Joe.
 
 [01:33:29] Caller 7 (Joe):  
-Yes, hi there, Riley. I'm kind of shaking up, so please forgive my voice here. But could you please give us more information on Peter Kowaja's investigation update on Ishan Barduti International with the joint venture with the U with with the United States of America? Could you please give us an update on that, Mr.
+Yes, hi there, Riley. I'm kind of shaken up, so please forgive my- my voice here. But could you please give us more information on Peter Kowaja's investigation update on Ishan Barduti International with the joint venture with the U with with the United States of America? Could you please give us an update on that, Mr.
 
 [01:33:51] Art Bell:  
 Do you know what he's talking about, Joyce?

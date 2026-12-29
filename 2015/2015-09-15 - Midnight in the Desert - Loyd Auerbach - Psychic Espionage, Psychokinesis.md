@@ -350,13 +350,13 @@ Probably have more of a curse than anything else.
 But that lasted a long, long time.
 
 [00:34:58] Loyd Auerbach:  
-Yeah, I know.
+Yeah, I know. I know.
 
 [00:34:59] Art Bell:  
-As a curse of the Bambino.
+As a curse of the Bambino, I believe.
 
-[00:35:01] Loyd Auerbach:  
-I believe. There may be belief. It could be the entire the fan base may not be - may be doing themselves a disservice by even considering that there's a curse.
+[00:35:00] Loyd Auerbach:  
+There's any number of factors. There may be belief. It could be the entire the fan base may not be - may be doing themselves a disservice by even considering that there's a curse.
 
 [00:35:11] Art Bell:  
 You really think it could be a matter of intention? In other words, the people in Boston were so used to getting right up there and losing that they actually brought it on.
@@ -743,7 +743,19 @@ Oh, yes.
 You know, you got all that water in the way. So if you could telepathically communicate, that'd be a major advantage. And the Russians felt that we must be spending lots of money on it, so they decided to go to really start spending on this, and they were encouraged. The scientists were encouraged in many different directions to create some sort of mind control. A man named L. L. Vasiliev did quite a bit of work in writing, which we have access to here in the states in his books, or are still in print, of telepathic hypnosis, which did require the person being hypnotized first, given a posthypnotic suggestion, and you could trigger it telepathically, apparently, but you couldn't do mind control without first hypnotizing them. So that kind of-
 
 [00:59:46] Art Bell:  
-Why would that matter to our government, who's experimented on people with LSD and all? Right, they've done all kinds of things. So hypnotizing somebody, no problem.
+Why would that matter to our government, who's experimented on people with LSD and all?
+
+[00:59:51] Loyd Auerbach:  
+Right, right.
+
+[00:59:51] Art Bell:  
+God, they've done all kinds of things. So
+
+[00:59:53] Loyd Auerbach:  
+Yeah, yeah.
+
+[00:59:53] Art Bell:  
+hypnotizing somebody, no problem.
 
 [00:59:55] Loyd Auerbach:  
 Yeah, the Russians were, if you remember, seeing, and you can still see footage of a very famous Russian psychic Nina Kulagina moving objects, doing PK. It's if you do Russian telekinesis, you'll typically see on YouTube. You'll typically see Nina Kulagina moving objects, and the Russians actually figured out how she was doing it, which was really interesting. That was one of the things that that when I was going through the material that we had gotten from our Russian sources, that was that really just jumped out. It was a minor, almost a minor piece in the books in the material we got from them, and it was very interesting because Kulagina was doing something. This is back to what you said about us being more than we think we are, and I complete that's what keeps me in the field. Honestly, it's that idea that we are more. We set limits on ourselves, and we are more than we think we are. So here's Nina Kulagina moving objects, including non-metallic objects. And what they find out is that she was kind of stressing so much that she sweat a lot. And in her sweat, when they analyzed her sweat, was contained histamines, as in the stuff that we take antihistamines for.
@@ -1100,19 +1112,37 @@ All right, I think we've straightened it all out. Loyd, are you there?
 I am.
 
 [01:33:16] Art Bell:  
-Okay, so I had a caller on. I don't know if you continued to listen to the show. I'm going to have to find the caller among all these calls because I had to put everybody on hold to try and get you back. So, hello there. Were you the caller that was-
+Okay, so I had a caller on. I don't know if you continued to listen to the show. I'm going to have to find the caller among all these calls because I had to put everybody on hold to try and get you back.
 
-[01:33:30] Caller 4 (Plasmon Polariton):  
-Caller back?
+[01:33:27] Loyd Auerbach:  
+Right.
+
+[01:33:28] Art Bell:  
+So, hello there. Were you the caller that was-
+
+[01:33:29] Caller 4 (Plasmon Polariton):  
+You have the caller back.
 
 [01:33:30] Art Bell:  
-Yeah, good, good, good shot, first time. All right. So Loyd is here. Try and describe, if you will, what you did to me in a short time, and see if we can make sense of it.
+Yeah, good, good, good shot, first time.
+
+[01:33:34] Caller 4 (Plasmon Polariton):  
+Sure, first time, sure.
+
+[01:33:34] Art Bell:  
+All right. So Loyd is here. Try and describe, if you will, what you did to me in a short time, and see if we can make sense of it.
 
 [01:33:44] Caller 4 (Plasmon Polariton):  
 All right. Well, Loyd, did you hear any of the what was on the air that I said earlier?
 
 [01:33:47] Loyd Auerbach:  
-No, I did not. Or I did not.
+No, I did not.
+
+[01:33:47] Caller 4 (Plasmon Polariton):  
+Or-
+
+[01:33:47] Loyd Auerbach:  
+I did not.
 
 [01:33:48] Caller 4 (Plasmon Polariton):  
 Okay. Try to make it really succinct here. I had developed this pattern light thing that it's like a 3D visor that you can wear. And it sort of accidentally while I was working on another project, I found out the light that was being emitted from some LEDs was actually because I was pulsing them was interacting somehow to make it look like speckles, like you'd see from a laser. And I determined that in fact there was no speckles in the light I was looking at. What was happening is the coherence that we you'd normally expect to come from a laser beam was occurring in the neural network in my own brain. Okay. And that's where the coherence was coming from. I tried magnifying it. It didn't obey the laws of optics. And finally, I said, "This has got to be in my brain." So I further researched and I found out that I could make a dream machine where I could basically dial up 3D images in my mind's eye, separate from my regular visual field, and that was pretty cool. I showed it to the neuro-ophthalmology department at a local medical school, and they thought it was fascinating and couldn't explain it either. And then I added the audio input and went out and did a concert in Northern California, where three there were a band and there were six people wearing these visor helmet kind of things that were grooved into the musical patterns in their mind's eye. The rest of the people in the audience was about 200. At some point, when a certain frequency hit and it clicked on, so that everybody with the visors saw the vein in their own retina at that point, which is normally blanked out in your regular vision, your brain is blocking that out so that it doesn't interfere with your visual field. Well, everybody else, when you hit that frequency where you see your retina vein, started picking up on the images too, even though they weren't wearing the visor.
@@ -1169,13 +1199,19 @@ It's great to meet you.
 Thank you.
 
 [01:37:13] Caller 5 (Jonathan):  
-Hi, Loyd.
+Hi, Loyd. Great to meet you as well.
 
 [01:37:14] Loyd Auerbach:  
-Great to meet you as well.
+Hi there.
 
 [01:37:16] Caller 5 (Jonathan):  
-I got several of your books. I read several of them. I just had a question regarding an experience I had several years ago. I'm not sure if you encountered it in your research or not. Well, you can if you can rule out the normal, you know, any normal circumstances, I was wondering. Well, let me get to it. So I was sitting watching TV with my family, and I got up, and on my way out from the room, I noticed that there was this like a like I how would you describe? Like it looked like a wavery effect in the environment, and around it was like this white mist that was very thin, and it started to move towards the center of the room. So at first I thought it was my eyes, but I noticed at the same time my mom, she screamed like "Oh my God!" and I, and even my, even I said like "Oh my gosh!" like what was this? And I was wondering if, like in your book, if it was related to like recurrent spontaneous psychokinesis or some type of apparition materializing, but like in the house, we don't have any paranormal, you know, any paranormal activity.
+I got several of your books. I read several, several of them.
+
+[01:37:19] Loyd Auerbach:  
+That's great.
+
+[01:37:19] Caller 5 (Jonathan):  
+I just had a question regarding an experience I had several years ago. I'm not sure if you encountered it in your research or not. Well, you can if you can rule out the normal, you know, any normal circumstances, I was wondering. Well, let me get to it. So I was sitting watching TV with my family, and I got up, and on my way out from the room, I noticed that there was this like a like I how would you describe? Like it looked like a wavery effect in the environment, and around it was like this white mist that was very thin, and it started to move towards the center of the room. So at first I thought it was my eyes, but I noticed at the same time my mom, she screamed like "Oh my God!" and I, and even my, even I said like "Oh my gosh!" like what was this? And I was wondering if, like in your book, if it was related to like recurrent spontaneous psychokinesis or some type of apparition materializing, but like in the house, we don't have any paranormal, you know, any paranormal activity.
 
 [01:38:42] Art Bell:  
 Well, what you described sounded like an apparition to me.

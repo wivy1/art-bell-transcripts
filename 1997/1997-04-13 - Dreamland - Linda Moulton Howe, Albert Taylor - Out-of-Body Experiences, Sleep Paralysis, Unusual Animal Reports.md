@@ -209,13 +209,19 @@ So then, God's image may be consciousness.
 I say pure consciousness and pure love.
 
 [00:39:15] Art Bell:  
-That's really interesting. All right,
+That's really interesting.
 
 [00:39:17] Albert Taylor:  
-David of Light.
+And we perceive it as light.
 
-[00:39:18] Art Bell:  
-Let Let us go back to before what I just read. This began for you as it began as it has for so many of us. We're in a kind of a strange state of not quite sleep or light sleep and wakefulness, and all of a sudden, your body is literally, literally paralyzed, cannot move even a pinky.
+[00:39:17] Art Bell:  
+All right. Let, let us go back to before what I just read.
+
+[00:39:21] Albert Taylor:  
+Mm-hmm.
+
+[00:39:22] Art Bell:  
+This began for you as it began as it has for so many of us. We're in a kind of a strange state of not quite sleep or light sleep and wakefulness, and all of a sudden, your body is literally, literally paralyzed, cannot move even a pinky.
 
 [00:39:41] Albert Taylor:  
 Right.
@@ -328,10 +334,10 @@ Well, what I wasn't quite ready for is that. First of all, I've done all the phy
 Oh, wait a minute now. Can one soul traveler meet another?
 
 [00:44:34] Albert Taylor:  
-Oh yes, definitely,
+Oh yes, definitely. Definitely.
 
 [00:44:36] Art Bell:  
-Definitely. So, are you meeting other soul travelers, or are you meeting spirits that are sharing the astral plane with anybody who's traveling?
+So, are you meeting other soul travelers, or are you meeting spirits that are sharing the astral plane with anybody who's traveling?
 
 [00:44:45] Albert Taylor:  
 Well, I haven't run into too many soul travelers. I'd say maybe I can count them on one hand and on two fingers.
@@ -901,7 +907,7 @@ Yeah, you're exhausted.
 I mean, I worked my butt off in that dream. Now, so can you sleep like that when you want to?
 
 [01:17:26] Albert Taylor:  
-Yeah. Oh, well. See, this is the thing that I tell people and I teach it in my class. If you travel out of body, make sure that you get you are before you leave. You get into a very, very comfortable position with the physical body because when you leave the body, it doesn't move. It doesn't toss and turn like you do when you have a restless night. It stays perfectly still. So while I'm out of body, of course my body gets all the rest it needs. I come back after as long as I've been out of three hours.
+Yeah. Oh, well. See, this is the thing that I tell people and I teach it in my class. If you travel out of body, make sure that you get you are before you leave. You get into a very, very comfortable position with the physical body because when you leave the body, it doesn't move. It doesn't toss and turn like you do when you have a restless night. It stays perfectly still. So while I'm out of body, of course my body gets all the rest it needs. I come back after- the longest I've been out is three hours.
 
 [01:17:54] Art Bell:  
 Well, like that.
@@ -1024,7 +1030,13 @@ Oh yeah, I was on my way to Crete. I finally made it to Crete, but anyway, I was
 This is what I believe.
 
 [01:21:23] Art Bell:  
-Albert, look, we're at the bottom of the hour, so we're going to have to continue this, but pun intended. Possession is nine tenths of the law. Sorry, I had to do that. All right, it is the bottom of the hour. My guest is Albert Taylor. When we come back, we will be taking phone calls. I'm Art Bell from an area near Dreamland. This is Dreamland.
+Albert, we're at- look, we're at the bottom of the hour.
+
+[01:21:25] Albert Taylor:  
+Oh, okay.
+
+[01:21:25] Art Bell:  
+So we're, we're going to have to continue this, but pun intended. Possession is nine tenths of the law. Sorry, I had to do that. All right, it is the bottom of the hour. My guest is Albert Taylor. When we come back, we will be taking phone calls. I'm Art Bell from an area near Dreamland. This is Dreamland.
 
 [01:22:05] Cynthia Land:  
 KOMO news time is 8:29. I'm Cynthia Land. KOMO News 1000. America is a much safer place. That's the finding of the annual survey of violent crime by the Bureau of Justice Statistics. It says violent crime dropped more than 12% from 1994 to '95. With that said, police have few clues in the abduction of a year old Pasco boy. boy's father and two male relatives say they were stabbed and bound by five men. The kidnapping took place Sunday afternoon at the father's apartment. The kidnappers told the men they would be calling back to demand a ransom of $50,000. Police have no description of the suspects. Attorney General Janet Reno promises to announce tomorrow whether she'll be asking for a special prosecutor on the Democrats' fundraising. And Republicans say they'll expect she'll refuse. In that case, Senate Judiciary Committee Chairman Orrin Hatch tells ABC that Reno herself will become a major issue. Women at high risk for breast cancer have a radical way of preventing it: the surgical removal of both breasts. It doesn't work every time, but a Mayo Clinic study says women with a high genetic likelihood of getting breast cancer may consider the procedure. Golfers take note. KOMO's Lan Archer has a warning from the State Insurance Commissioner.
@@ -1859,10 +1871,16 @@ It, you know, they claim to have met entities.
 Mm-hmm.
 
 [02:14:09] Art Bell:  
-They can see objects and see things remotely. Now, maybe there's something different in the discipline, but it seems like all of you are using the same higher plane. Is that fair? Well,
+They can see objects and see things remotely. Now, maybe there's something different in the discipline, but it seems like all of you are using the same higher plane.
+
+[02:14:20] Albert Taylor:  
+Mm-hmm.
+
+[02:14:21] Art Bell:  
+Is that fair?
 
 [02:14:22] Albert Taylor:  
-Yeah, yeah. You know, there's several ways of perceiving alternate realities or different levels of consciousness. Some people in remote viewing. I've heard. I know a few people who have worked on the projects, even government projects. And in remote viewing, there's several ways that you can perceive. You can either be a camera in that location, or some people have claimed that they have actually been able to communicate in that location. But you know what? It may be different stages of the same thing.
+Well, yeah, yeah. You know, there's several ways of perceiving alternate realities or different levels of consciousness. Some people in remote viewing. I've heard. I know a few people who have worked on the projects, even government projects. And in remote viewing, there's several ways that you can perceive. You can either be a camera in that location, or some people have claimed that they have actually been able to communicate in that location. But you know what? It may be different stages of the same thing.
 
 [02:14:51] Albert Taylor:  
 You know, you can go from shifting from that to actually projecting there astrally, or depending on how you how much you're capable of concentrating, you may be able to actually leave the astral form and exist in the etheric body. So I think it all depends on what level you concentrate on and what your primary goal is.
@@ -2030,13 +2048,25 @@ Was there anybody in bed with you?
 No.
 
 [02:19:18] Art Bell:  
-Okay. Well, whether or not they had complained violently in the morning would have told you something. But if you were alone, then who knows? Maybe. You've been
+Okay. Well, whether or not they had complained violently in the morning would have told you something. But if you were alone, then who knows? Maybe you-
 
-[02:19:26] Albert Taylor:  
-Tossing in your sleep.
+[02:19:25] Albert Taylor:  
+Yeah. You could have been tossing in your sleep.
+
+[02:19:25] Art Bell:  
+Maybe- maybe just-
+
+[02:19:27] Albert Taylor:  
+Nightmare.
 
 [02:19:27] Art Bell:  
-Maybe nightmare. Yeah. All right, Albert. Hold on, we're at the bottom of the hour already. Again, time flies, and we'll be right back to you. "Soul Traveler" by Albert Taylor, available just about anywhere you go in bookstores. Otherwise, we've got an eight hundred number, so get your pencil out.
+Yeah. All right, Albert. Hold on, we're at the bottom of the hour already. Again, time flies.
+
+[02:19:33] Albert Taylor:  
+Okay.
+
+[02:19:33] Art Bell:  
+And we'll be right back to you. "Soul Traveler" by Albert Taylor, available just about anywhere you go in bookstores. Otherwise, we've got an eight hundred number, so get your pencil out.
 
 [02:20:00] Cynthia Land:  
 KOMO News Time 9:29. A Bellevue teen is in serious condition tonight, and her ex boyfriend's in jail. I'm Cynthia Land, KOMO News 1000. Police say the 20-year-old ex boyfriend broke into the girl's home sometime around eight this morning, he then stabbed the 16-year-old in the chest and hit her on the head with a hammer at least once. The attack left her with a collapsed lung. A search dog found a potential weapon near the victim's home. After several hours, the suspect returned to his home and he was arrested without incident. A Boswell man will face a judge tomorrow in connection with the shooting death of his girlfriend in Everett. KOMO Sharon Vale reports.
@@ -2375,7 +2405,13 @@ Hi.
 Where are you?
 
 [02:38:11] Caller 15:  
-I'm in Evanston, Wyoming. Okay. It's hard to get you in on the radio too. What I want to know from Albert is, I've had several thousand experiences. I don't know, never counted. But as a child, I felt four entities trying to pull me. And I don't know if it was just my soul they were trying to take, or my body, because I remember my body hitting the bed again. That and today I had another one, and it's almost like the last couple experiences. Can someone else? This is my question. Can someone else, a live person, have an effect on? Kind of had to figure out a word. This. On. On what's going on in your mind when you're sleeping.
+I'm in Evanston, Wyoming.
+
+[02:38:13] Art Bell:  
+Okay.
+
+[02:38:13] Caller 15:  
+It's hard to get you in on the radio too. What I want to know from Albert is, I've had several thousand experiences. I don't know, never counted. But as a child, I felt four entities trying to pull me. And I don't know if it was just my soul they were trying to take, or my body, because I remember my body hitting the bed again. That and today I had another one, and it's almost like the last couple experiences. Can someone else? This is my question. Can someone else, a live person, have an effect on? Kind of had to figure out a word. This. On. On what's going on in your mind when you're sleeping.
 
 [02:39:00] Art Bell:  
 Ah, all right, that's good enough. Question: Can a live person have an effect on your mind while you're sleeping?

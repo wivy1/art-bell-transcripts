@@ -1355,7 +1355,7 @@ Right. And the next day, they said that they had two dogs, and one dog you would
 Yeah.
 
 [01:10:49] Caller 12 (Tony):  
-And this dog, the next night, ran to the back of the house, came in the front door, ran to the back of the house. The other dog would not go near the front door. My brother wouldn't go in anywhere near the front of the house, and neither would his wife. And they said that there was I can't remember now what they said, but there was something going on outside that apparently scared the dogs or whatever, and it. I don't know why, but I wasn't surprised. I wasn't shocked. I wasn't afraid. It was just there, and I looked at him, and he looked at me.
+And this dog, the next night, ran to the back of the house, came in the front door, ran to the back of the house. The other dog would not go near the front door. My brother wouldn't go in anywhere near the front of the house, and neither would his wife. And they said that there was I can't remember now what they said, but there was something going on outside that apparently scared the dogs or whatever, and it. I don't know why, but I wasn't surprised. I wasn't shocked. I wasn't afraid. It was just there, and I looked at him, and he looked at me. And that was that.
 
 [01:11:34] Art Bell:  
 So you're really familiar with grays.
@@ -1364,7 +1364,13 @@ So you're really familiar with grays.
 Yeah.
 
 [01:11:41] Art Bell:  
-A lot of gray experience, you might say. For me. Can you tell? Can you tell I like thunder? Oh, it's so wrong.
+A lot of gray experience, you might say. For me-
+
+[01:11:44] Caller 12 (Tony):  
+Yeah.
+
+[01:12:20] Art Bell:  
+Can you tell? Can you tell I like thunder? Oh, it's so wrong.
 
 [01:12:28] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now, here's Art.
@@ -3080,7 +3086,13 @@ I have to keep this very brief, so I'll get to the point.
 Please.
 
 [02:31:30] Caller 27 (Classified):  
-Was involved with an organization that hacked into classified NSA servers, top secret, compartmented. Can you hear me?
+Was involved with an organization that hacked into classified NSA servers, top secret,
+
+[02:31:39] Art Bell:  
+Seriously?
+
+[02:31:39] Caller 27 (Classified):  
+Compartmented. Can you hear me?
 
 [02:31:41] Art Bell:  
 Yeah, seriously, you-
