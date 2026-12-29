@@ -3230,7 +3230,13 @@ And one of the interesting things about the Bible, it talks a lot about you know
 All right. Well,
 
 [03:05:37] Caller 16 (David):  
-anyway,
+But, um-
+
+[03:05:37] Art Bell:  
+Normally-
+
+[03:05:37] Caller 16 (David):  
+Anyway,
 
 [03:05:37] Art Bell:  
 don't allow that.
@@ -3491,10 +3497,10 @@ It sounds very Sitchin, doesn't it? Yeah.
 And another person that hit my mind was Father
 
 [03:18:56] Art Bell:  
-Malachi
+Malachi Martin.
 
 [03:18:57] Caller 19:  
-Martin, and I think he would have gone to the Book of Ezekiel, and perhaps this makes more sense when it talks about you. You mentioned something about wheels within wheels, but it talks about wherever the spirit was to go was where the wheels were within that, and the spirits were in the wheels. And I mean, somebody back then trying to explain a technical ship of that type that was being built, it would sound, you know, so much like this. And it was talking about the spirit of the ship. And when you said that the people, it's like their spirit went up into the ship, not their physical body, and they could change into that to the molecular level.
+Malachi Martin, and I think he would have gone to the Book of Ezekiel, and perhaps this makes more sense when it talks about you. You mentioned something about wheels within wheels, but it talks about wherever the spirit was to go was where the wheels were within that, and the spirits were in the wheels. And I mean, somebody back then trying to explain a technical ship of that type that was being built, it would sound, you know, so much like this. And it was talking about the spirit of the ship. And when you said that the people, it's like their spirit went up into the ship, not their physical body, and they could change into that to the molecular level.
 
 [03:19:37] Paul Coulbeck:  
 Yep.

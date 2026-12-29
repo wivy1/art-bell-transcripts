@@ -336,13 +336,13 @@ What you said? There's the power of the world that you're saying is in rock and 
 You are a sick puppy, J. C. You need to be taken out behind the barn like a sick animal and be put out of your misery, man.
 
 [00:10:16] J. C.:  
-No, I
+No, I think you-
 
 [00:10:17] Caller 2 (Charlie):  
-Think I think there's a lot of people out there.
+I think there's a lot of people out there.
 
 [00:10:18] J. C.:  
-And you will be put out of your misery. That's what you're going to have.
+You need to be put out of your misery, and you will be put out of your misery, is what you're gonna have, because you're gonna be burning in hell.
 
 [00:10:22] Caller 2 (Charlie):  
 We laugh and get a good laugh out of it. I have an idea of a lot of people out there listening to you right now. They're just rolling on the floor, holding their guts, tears coming out of their eyes, are laughing so hard.

@@ -2147,7 +2147,13 @@ No kidding.
 They do, yeah.
 
 [02:39:12] Art Bell:  
-They have a testing system. Uh-huh. How roughly does that work? Do you know?
+They have a testing system?
+
+[02:39:14] Joyce Hawkes:  
+Uh-huh.
+
+[02:39:16] Art Bell:  
+How roughly does that work? Do you know?
 
 [02:39:20] Joyce Hawkes:  
 I really don't know. I've looked at. I've just looked at that literature. I've not been able to go over there or to actually talk with them about all the details of it.

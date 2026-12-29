@@ -2206,13 +2206,13 @@ Wow.
 And this craft was again just to go back to the point the caller made. I sort of talk about a flat triangle, almost like a at risk of trivializing it, a slice of pizza or something, but that kind of shape. But
 
 [02:09:37] Art Bell:  
-That definitely trivializes it a bit because it was just monstrous and silent and amazing.
+That definitely trivializes it a bit because it was just monstrous and silent and amazing and solid.
 
-[02:09:45] Nick Pope:  
-I'm just trying to really characterize a flat, something flat and triangular.
+[02:09:44] Nick Pope:  
+Sure. I'm just trying to really characterize a flat, something flat and triangular.
 
 [02:09:48] Art Bell:  
-I've got it.
+No, I've got it. I've got it.
 
 [02:09:50] Nick Pope:  
 Some of the other descriptions did suggest a little bit more height and depth. So there were some indications that we were dealing, in some of these cases at least, not with something flat and triangular, but something more diamond shaped.

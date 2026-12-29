@@ -3535,13 +3535,19 @@ I have done that.
 Oh, really?
 
 [02:59:31] Art Bell:  
-Oh, yeah, several times. One night, I put myself on the air. I took the telephone and I walked all over my property outside. Oh man, I missed that one. Yeah, I did.
+Oh, yeah, several times. One night, I put myself on the air. I took the telephone and I walked all over my property outside.
+
+[02:59:40] Caller 44:  
+Oh man, I missed that one.
+
+[02:59:41] Art Bell:  
+Yeah, I did.
 
 [02:59:42] Caller 44:  
-Because we just got you in Stockton recently,
+Because we just got you in Stockton recently, so.
 
-[02:59:43] Art Bell:  
-So. Uh huh. Yes, I did, and it was a blast. I wanted to demo the phone. Maybe I'll do that again for you one of these days. How would that be?
+[02:59:44] Art Bell:  
+Uh huh. Yes, I did, and it was a blast. I wanted to demo the phone. Maybe I'll do that again for you one of these days. How would that be?
 
 [02:59:52] Caller 44:  
 Yeah, that'd be cool.

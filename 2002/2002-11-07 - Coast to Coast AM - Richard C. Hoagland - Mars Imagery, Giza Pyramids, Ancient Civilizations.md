@@ -2857,7 +2857,13 @@ And that's what would have been worth hiding from January to October of 2002, be
 Sure.
 
 [02:17:07] Richard C. Hoagland:  
-Because there's so much noise in this, and the noise, of course, would have been to drown out the other stuff, the underground stuff. If you, well, we won't go back. But if you look carefully at the other images, you'll see hints of the underground structures that we had on the other.
+Because there's so much noise in this, and the noise, of course, would have been to drown out the other stuff, the underground stuff. If you, well, we won't go back. But if you look carefully at the other images, you'll see hints of the underground structures that we
+
+[02:17:23] Art Bell:  
+I'll go back.
+
+[02:17:24] Richard C. Hoagland:  
+had on the other.
 
 [02:17:25] Art Bell:  
 Yeah.

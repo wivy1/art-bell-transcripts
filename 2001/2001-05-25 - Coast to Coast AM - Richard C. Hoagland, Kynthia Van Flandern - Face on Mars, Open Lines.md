@@ -1175,9 +1175,15 @@ Yes,
 Is a thousand feet. It's six times lousier, worse than the Viking data, you can't make the conclusion they make from the MOLA data, which tells us it's a political argument. It's a spun argument. Why would they be spinning like crazy and not just putting it out there when they took it, like a day or two later, or even the same day? Unless somebody had something to hide and they're trying to steer public opinion in another direction. In other words, if there wasn't this internal seething war between those that know what's there tonight and those that don't want us to know what's there tonight,
 
 [01:17:48] Art Bell:  
-Richard, do you have any argument with the quality of the high res image they have provided, Kynthia?
+Richard, do you have any argument with the quality of the high res image they have provided?
 
-[01:17:55] Richard C. Hoagland:  
+[01:17:54] Richard C. Hoagland:  
+Kynthia?
+
+[01:17:55] Kynthia:  
+Well-
+
+[01:17:56] Richard C. Hoagland:  
 I have noticed that the so-called high res is lower res than the one he released in April, taken last June,
 
 [01:18:01] Art Bell:  

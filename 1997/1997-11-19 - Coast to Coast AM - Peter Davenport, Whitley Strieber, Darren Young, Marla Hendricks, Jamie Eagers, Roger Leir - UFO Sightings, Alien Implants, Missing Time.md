@@ -1541,7 +1541,7 @@ And this scoop mark looks like you just took a little tiny spoon and you scoop s
 Uh huh.
 
 [02:40:56] Dr. Roger Leir:  
-Now I've seen these when they were relatively new, and when they're relatively new, they have a very shiny base that looks moist. But if you go to touch it with your finger, it's as dry as bone. When they heal, they do just kind of goes back to normal, and there you are with this little scoop mark in the skin. Well, jumping ahead a bit,
+Now I've seen these when they were relatively new, and when they're relatively new, they have a very shiny base that looks moist. But if you go to touch it with your finger, it's as dry as a bone. When they heal, when they heal, they do not heal with a scab. Everything just kind of goes back to normal, and there you are with this little scoop mark in the skin. Well, jumping ahead a bit,
 
 [02:41:24] Art Bell:  
 I think the light bulb just went on. Let me guess. I'm just going to guess. Could it be that they are taking that little scoop to be part of the mixture that they put together to coat their implant with?
@@ -1802,7 +1802,19 @@ Good morning, gentlemen.
 Good morning. Where are you?
 
 [03:13:24] Caller 1:  
-I'm calling from Northern Minnesota. Okay. Let me make this real quick. Last year, pretty close to this time, early December. I sent something to you, Mr. Bell, and your through the internet. And I put the topic Strieber. I don't know if you had gotten it to date. I know you're a busy man along those lines. I had met both of you in San Diego around 1975, and I had. I'll just go along the lines of a word of knowledge, a premonition, so to speak. About two years ago, I was sitting around late at night, about 2:30 in the morning. Mm-hmm. Feeling no pain, just sitting around, just on an average night, and the strangest thing happened. I had just previously, about three weeks before, picked up a reel-to-reel tape recorder. Never ran through it, figured out how it worked and everything like that. But I had gone to various garage sales and picked up a bunch of old eight-track tapes because I figured the tape was about the size that would be close. So, in patching together all this tape work, I had two 10-inch reels, blank both sides out, and had an argument with the girl I was living with at the time as do you love this machine more than me kind of thing. Well, the oddest thing is I finally figured out how the controls worked, the simul sync and everything like that. Yes. Recorded a couple of songs, and late one night before I had even plugged it into the back of a quad receiver, I half jokingly sitting on a couch when she said, "Well, you're going to crash tonight or what?" I said, "Yeah, give me a minute." I set it to blank the tape out, and there's a little arm that you kick up to kick the motor and drive. Yes. And she yelled at me again and I just went off to bed. Was the next morning she said, you know, I know you got back up, you got off the couch and I heard you playing with your blankety blanket reel too. I said, no, I never touched it. Argued for about three days. Make long story short, about three and a half weeks later, after I blanked out the rest of the tape, flipped over a 10-inch reel, I came across these three sounds. And in reference to the internet message that I sent to you, did you? I have no idea where they came from. I thought at first maybe something was not hooked up.
+I'm calling from Northern Minnesota.
+
+[03:13:26] Art Bell:  
+Okay.
+
+[03:13:27] Caller 1:  
+Let me make this real quick. Last year, pretty close to this time, early December. I sent something to you, Mr. Bell, and your through the internet. And I put the topic Strieber. I don't know if you had gotten it to date. I know you're a busy man along those lines. I had met both of you in San Diego around 1975, and I had. I'll just go along the lines of a word of knowledge, a premonition, so to speak. About two years ago, I was sitting around late at night, about 2:30 in the morning.
+
+[03:13:59] Art Bell:  
+Mm-hmm.
+
+[03:14:00] Caller 1:  
+Um, feeling no pain, just sitting around, just on an average night, and the strangest thing happened. I had just previously, about three weeks before, picked up a reel-to-reel tape recorder. Never ran through it, figured out how it worked and everything like that. But I had gone to various garage sales and picked up a bunch of old eight-track tapes because I figured the tape was about the size that would be close. So, in patching together all this tape work, I had two 10-inch reels, blank both sides out, and had an argument with the girl I was living with at the time as do you love this machine more than me kind of thing. Well, the oddest thing is I finally figured out how the controls worked, the simul sync and everything like that. Yes. Recorded a couple of songs, and late one night before I had even plugged it into the back of a quad receiver, I half jokingly sitting on a couch when she said, "Well, you're going to crash tonight or what?" I said, "Yeah, give me a minute." I set it to blank the tape out, and there's a little arm that you kick up to kick the motor and drive. Yes. And she yelled at me again and I just went off to bed. Was the next morning she said, you know, I know you got back up, you got off the couch and I heard you playing with your blankety blanket reel too. I said, no, I never touched it. Argued for about three days. Make long story short, about three and a half weeks later, after I blanked out the rest of the tape, flipped over a 10-inch reel, I came across these three sounds. And in reference to the internet message that I sent to you, did you? I have no idea where they came from. I thought at first maybe something was not hooked up.
 
 [03:15:32] Art Bell:  
 Well, you might be surprised, caller, to know that your story is not unusual, and there are many, many people who have recorded things on electromagnetic tape that simply can't be accounted for. It's an into the realm of video, of course.
@@ -1820,7 +1832,25 @@ Somebody sent me some absolutely extraordinary sounds, and I have we somehow or 
 Well, again, I'm going to remind you to stay close to the phone for me, and if that's the case, then give your email address out, and maybe you'll get another copy.
 
 [03:16:20] Whitley Strieber:  
-Well, they have to send it to my snail mail address, which is 5928 Broadway. Wait a minute, 5928 Broadway, Texas, 78209, and I must apologize to everyone who tries to send me email. I strip my messages once a week, and it usually and then people can't get through. It's just overwhelming, and I can't deal with it. It has to come by snail.
+Well, they have to send it to my snail mail address, which is
+
+[03:16:23] Art Bell:  
+All right.
+
+[03:16:24] Whitley Strieber:  
+5928 Broadway.
+
+[03:16:26] Art Bell:  
+Wait a minute, 5928 Broadway?
+
+[03:16:29] Whitley Strieber:  
+Broadway.
+
+[03:16:30] Art Bell:  
+Uh-huh.
+
+[03:16:31] Whitley Strieber:  
+San Antonio, Texas, 78209, and I must apologize to everyone who tries to send me email. I strip my messages once a week, and it usually and then people can't get through. It's just overwhelming, and I can't deal with it. It has to come by snail.
 
 [03:16:47] Art Bell:  
 Okay, I'm having exactly the same problem with email. I'm I don't even know how to deal with it. It's anyway your snail mail is Whitley's 78209. All right, so send them again, caller, and Whitley will deal with them. So will I. Wildcard line, you're on the air with Whitley Strieber. Hi.
@@ -1838,7 +1868,19 @@ I'm in Seattle, Washington.
 Seattle, okay.
 
 [03:17:10] Caller 2:  
-And I work for a major U.S. carrier. I've been with a carrier for 18 years. Aircraft carrier? U.S. Carrier. Yes. Yes. Like I hesitate to mention the name of that. Ah, that's all right. Okay. So 1994. I'm in the evenings. Received a call in a reservation center from a gentleman. I pulled up an itinerary, and we have extensive information about passengers. It's confidential. Sure. Had an extensive world itinerary, global. At that time, we took the call and helped him. It was about a 30-minute call involved, and it was very extensive, very detailed. At the time, I saw that this gentleman worked for Department of Defense. Okay, and we developed a rapport on the phone. I helped him. Cordial. I asked him a question. I don't know why, but I asked him the question. Can you tell me anything about? Hesitated. There was about a five-second pause. Now I know this gentleman. He knows me. He does not know me, and I don't know him. Mm-hmm. He pulled an allegory. He said, "Imagine if you are starting to raise a plant from a seedling, and you watch it, and you fertilize it, you water it, you let the sun come in, you protect it, and you study it." And then he stopped. I said, "Is that us watching someone else, or is someone else watching and protecting us?" Or what? And he said, "I think the latter." And then I asked him, "Is there any literature that you could recommend?" Now this gentleman works for the Department of Defense. He's all over the world, and he states, "Get the book Communion." Great. That blew my mind. My hair stood up on the back of my neck. Yep. And quite I'm, I've always been a skeptic. But I don't know what happened that night. But we connected. He had no reason to tell me that. Now, and my question is, can you comment on that? Do you have any contact, or has there been any contact with the government and you and your dealings with these situations that you can talk about?
+And I work for a major U.S. carrier. I've been with a carrier for 18 years. Aircraft carrier? U.S. Carrier. Yes. Yes. Like I hesitate to mention the name of that. Ah, that's all right. Okay. So 1994. I'm in the evenings. Received a call in a reservation center from a gentleman. I pulled up an itinerary, and we have extensive information about the passengers. It's confidential.
+
+[03:17:38] Art Bell:  
+Sure.
+
+[03:17:38] Caller 2:  
+Um, had an extensive world itinerary, global. At that time, we took the call and helped him. It was about a 30-minute call involved, and it was very extensive, very detailed. At the time, I saw that this gentleman worked for Department of Defense. Okay, and we developed a rapport on the phone. I helped him. Cordial. I asked him a question. I don't know why, but I asked him the question. Can you tell me anything about? Hesitated. There was about a five-second pause. Now I know this gentleman. He knows me. He does not know me, and I don't know him.
+
+[03:18:31] Art Bell:  
+Mm-hmm.
+
+[03:18:32] Caller 2:  
+He pulled an allegory. He said, "Imagine if you are starting to raise a plant from a seedling, and you watch it, and you fertilize it, you water it, you let the sun come in, you protect it, and you study it." And then he stopped. I said, "Is that us watching someone else, or is someone else watching and protecting us?" Or what? And he said, "I think the latter." And then I asked him, "Is there any literature that you could recommend?" Now this gentleman works for the Department of Defense. He's all over the world, and he states, "Get the book Communion." Great. That blew my mind. My hair stood up on the back of my neck. Yep. And quite I'm, I've always been a skeptic. But I don't know what happened that night. But we connected. He had no reason to tell me that. Now, and my question is, can you comment on that? Do you have any contact, or has there been any contact with the government and you and your dealings with these situations that you can talk about?
 
 [03:19:51] Art Bell:  
 Well, that's a great story. Number one and number two, it's a great question. Whitley, has there been any contact between you and any official representative of the government, either that that was apparent to you through a presentation of identification, or

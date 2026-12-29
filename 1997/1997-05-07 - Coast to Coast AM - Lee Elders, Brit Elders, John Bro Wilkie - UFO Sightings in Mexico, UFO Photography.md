@@ -884,19 +884,22 @@ We I've gone through so many frames now. You said, do things blink in and out?
 Well, he's asking, did you look at the frame prior to and after the one in which you got what you got here?
 
 [01:21:10] John Bro Wilkie:  
-Oh, absolutely. There's about one and a half frames of this object, and I don't. One and
+Oh, absolutely. There's about one and a half frames of this object, and I don't-
 
-[01:21:17] Art Bell:  
-A half frames,
+[01:21:16] Art Bell:  
+One and a half frames.
 
 [01:21:17] Lee Elders:  
-And then it disappears.
+And then it disappears?
 
 [01:21:19] John Bro Wilkie:  
-It just went right through infinity. And
+It just went right through infinity. And-
 
-[01:21:22] Lee Elders:  
-Wow! So it was moving. In other words, it did not cloak itself. It was moving.
+[01:21:23] Art Bell:  
+Wow!
+
+[01:21:24] Lee Elders:  
+So it was moving. In other words, it did not cloak itself. It was moving?
 
 [01:21:27] John Bro Wilkie:  
 Yes, it was moving. I imagine I've had some stuff analyzed. We're in excess of 10,000 miles an hour. If that was an insect, it would have to be flying 350, 400 miles an hour. That's

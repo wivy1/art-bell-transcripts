@@ -488,10 +488,16 @@ Have you done that?
 No, in fact, just as the words left my mouth, it occurred to me. Gosh, I should try and set that up.
 
 [00:55:57] Boris Said:  
-Well, what you guys are doing is reading the script to our second show because one of the things we hope to do here next year, early in the year, is do some tests down in Mexico and Central America and some of those pyramids, and then do some comparison studies. And I'm going to ask Tom to make a computer model and to see if we can approximate somehow these vibrations and then do some tests and hopefully with some of the people that are testing in this field like Dr. Valerie Hunt people like that if we can get them interested in this idea that's how I hope to prove that that Atlantis isn't buried. I think we're going to find it. I think we found it. It's just a question of describing it in terms we can all
+Well, what you guys are doing is reading the script to our second show because one of the things we hope to do here next year, early in the year, is do some tests down in Mexico and Central America and some of those pyramids, and then do some comparison studies. And I'm going to ask Tom to make a computer model and to see if we can approximate somehow these vibrations and then do some tests and hopefully with some of the people that are testing in this field like Dr. Valerie Hunt people like that if we can get them interested in this idea that's how I hope to prove that that Atlantis isn't buried. I think we're going to find it. I think we found it. It's just a question of describing it in terms we can all understand.
 
 [00:56:43] Art Bell:  
-Understand. I can tell you one thing that Zahi Hawass said to me when we were standing by that square hole in the side of the Sphinx, Boris. Yeah. He said, "Not one shred of evidence. Not one grain of sand. Not one thing ever found here at Giza leads toward any conclusion or proof that Atlantis will be found.
+I can tell you one thing that Zahi Hawass said to me when we were standing by that square hole in the side of the Sphinx, Boris.
+
+[00:56:53] Boris Said:  
+Yeah.
+
+[00:56:54] Art Bell:  
+He said, "Not one shred of evidence. Not one grain of sand. Not one thing ever found here at Giza leads toward any conclusion or proof that Atlantis will be found.
 
 [00:57:09] Boris Said:  
 Okay, tell me how come you and Tom used the same words? You both lay in the sarcophagus, and you came out and you were astonished and amazed and astounded.
@@ -956,7 +962,19 @@ You know, they are presently trying to divert tourists from Giza. They've made s
 That's right. That's right. And that's certainly going to be one of the problems. But do I believe they're going to sit on a discovery of this magnitude? Absolutely not. And the main reason for it is that they're starting to feel a surge of tourist pressure from what we should now seriously call the new age, which is one of the most enormous buying groups in the country. Oh yes. And far outspends and outnumbers the people who know the difference between the 16th and the 15th dynasties. People are going over there now because of the astounding feelings that they're getting over there because of exactly what happened to you in the pyramid.
 
 [01:45:08] Art Bell:  
-All right, you. That's right. All right, you tried one time before and failed to be able to explore this. You were unable to go any further. Yes. Has it occurred to you, Boris, that the prediction of Edgar Cayce may be the reason you failed? In other words, I know I'm getting a little out there right now, but it just simply wasn't yet the right time.
+All right, you. That's right. All right, you tried one time before and failed to be able to explore this.
+
+[01:45:16] Boris Said:  
+Yes.
+
+[01:45:16] Art Bell:  
+You were unable to go any further.
+
+[01:45:18] Boris Said:  
+Yes.
+
+[01:45:18] Art Bell:  
+Has it occurred to you, Boris, that the prediction of Edgar Cayce may be the reason you failed? In other words, I know I'm getting a little out there right now, but it just simply wasn't yet the right time.
 
 [01:45:33] Boris Said:  
 Well, that's certainly possible. I would certainly I certainly believe that's possible, probable in fact. But that doesn't mean that you quit trying. I mean, I you know I think if you sort of sit on hands and you wait till 1998 and say, okay, this is the time now we start. That's- I think that if we are allowed to go in there in 1998, it's because we spent all of 1997 hammering on the door.

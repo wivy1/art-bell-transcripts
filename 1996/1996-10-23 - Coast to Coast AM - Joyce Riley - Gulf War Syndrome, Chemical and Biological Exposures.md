@@ -158,13 +158,13 @@ I recall
 That.
 
 [00:16:20] Joyce Riley:  
-I believe that that is exactly what Israel said. Now, Israel, I do know for a fact, did tell Saddam Hussein that they stated, "If you send us biologicals, you will get nuclear? Oh, I
+I believe that that is exactly what Israel said. Now, Israel, I do know for a fact, did tell Saddam Hussein that they stated, "If you send us biologicals, you will get nuclear in return."
 
-[00:16:31] Art Bell:  
-Believe we told them that as
+[00:16:30] Art Bell:  
+Oh, I believe we told them that as well.
 
 [00:16:33] Joyce Riley:  
-Well. Well, that's right. I understand that, but I know that for sure. I can document that Israel did.
+Well, that's right. I understand that, but I know that for sure. I can document that Israel did.
 
 [00:16:39] Art Bell:  
 I'm sure Israel did. Look, I want. Let me ask you this again. A lot of the symptoms are non-specific. A lot of the diseases that you talked about are, you know, that's what's making this hard, is that there is no exact disease, and that makes me wonder. Some of the symptoms that are talked about, you talked about numbness, night sweats, typical, right? Loss of appetite, swollen lymph nodes. All of these symptoms, it occurs to me, Joyce, are also found in AIDS, and with apparent opportunistic, a sort of disease hitting a lot of these Gulf War vets now, isn't it possible that we have some form of autoimmune deficiency here?

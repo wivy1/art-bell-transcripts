@@ -821,10 +821,10 @@ All right. Well, let's see. Let's field a couple of questions. East of the Rocki
 Yes, Art. This is Frost from Louisville, Kentucky. 12-year listener, fourth time caller. Hello. I was curious if your guests had ever seen. I seen years ago a video of two, like you talked about that plasma lighter, or you know, if they two of them floated around a field, a wheat field, and floated around a zigzag back and forth, and all at once they stopped, come together, and then the whole entire crop circle lay down in one quick pass.
 
 [01:44:57] Ed Sherwood:  
-We know the video. Unfortunately, in our view, that was a hoax. It was a well exposed hoax. The person who
+We know the video. Unfortunately, in our view, that was a hoax. It was a well exposed hoax. Several people-
 
-[01:45:05] Kris Sherwood:  
-Made it, the person who made it, came out publicly.
+[01:45:04] Kris Sherwood:  
+The person who made it, the person who made it, came out publicly.
 
 [01:45:07] Ed Sherwood:  
 Yeah, eventually he came out. He had a graphics business and revealed that he actually made the video. Several people interviewed him, and he showed evidence of this. And plus, you know, as soon as Chris and I looked at that video the very first time, within days of it being exposed, I've seen many ball plasmas, and there was something about that footage that showed to me that it was a generated, like a computer generated thing. These were not actual lights in the field, and also the cameraman didn't act naturally in relation to them. He didn't move the camera as they moved. He stayed very static, like the whole thing was staged. And then, of course, the formation appearing. Now, I'm not an expert in computer animation effects, but when I looked at the way the formation appeared, that too, to me, looked like someone had tried to graphically put it in.
@@ -881,7 +881,7 @@ Why do you think they've stopped? Essentially stopped, not completely. Perhaps
 Several. Well, more than one reason, but one of them is we feel because it has been understood, and you can analogize the global poltergeist, if you like, that has been manifesting formations co-created by us our psychokinetic energy, in this special time we're in. Sorry, I've lost my thread.
 
 [01:50:25] Art Bell:  
-That's quite all right. I'm waiting.
+That's quite all right. I'm waiting to get one up.
 
 [01:50:27] Kris Sherwood:  
 Yes, I'd like to say one of the reasons too is that this is inherently a profoundly spiritual phenomenon, very spiritual, having to do with our higher consciousness, our collective consciousness, and once it was so overrun with hoaxing and so much confusion, so much merchandising, so many you know infighting, different factions of...
@@ -1490,7 +1490,13 @@ Hey, Art, this is John from Springfield, Illinois.
 Hey there.
 
 [02:25:23] Caller 22 (John):  
-I got a short wave question for you. My mom went to an auction and bought some radios. One of these has a short wave band on it. I'm getting some really weird sounds. Can I let you listen to something and see what you think of it? Okay. Think it is.
+I got a short wave question for you. My mom went to an auction and bought some radios. One of these has a short wave band on it. I'm getting some really weird sounds. Can I let you listen to something and see what you think of it?
+
+[02:25:34] Art Bell:  
+Okay.
+
+[02:25:34] Caller 22 (John):  
+You think it is.
 
 [02:25:36] Art Bell:  
 Sure.
@@ -1508,13 +1514,19 @@ I do.
 It's on the shortwave band. They're right around 6.2. It looks like.
 
 [02:25:56] Art Bell:  
-I'm not at all sure what I'm hearing there. I thought I heard CW. That's code for a moment. Yeah, some of it is, but I think.
+I'm not at all sure what I'm hearing there. I thought I heard CW. That's code, for a moment.
+
+[02:26:01] Caller 22 (John):  
+Is that a code or- it doesn't-
+
+[02:26:02] Art Bell:  
+Yeah, some of it is, but I think-
 
 [02:26:06] Caller 22 (John):  
-Sorry. Sorry about that.
+Sorry. Sorry about that, Art.
 
 [02:26:07] Art Bell:  
-I think. I think that's right. No, it might be digital. You might be hearing some kind of digital signal.
+I think, I think, that's all right. No, it might be digital. You might be hearing some kind of digital signal.
 
 [02:26:12] Caller 22 (John):  
 Well, a listener called in probably about a month ago, was saying something about the old AM radios. There was like a Morse code that he used to hear. Oh yeah. There's some kind of Morse code. The screener I let her hear is right before I went on the air with you. It quit doing it.

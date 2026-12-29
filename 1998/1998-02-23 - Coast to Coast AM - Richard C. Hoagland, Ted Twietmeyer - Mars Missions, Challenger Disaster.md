@@ -1667,10 +1667,10 @@ Okay. First of all, if not physically, we stand shoulder to shoulder with you an
 Thank you. And believe me, every day the hundreds of faxes that come in and the telephone calls give me the confidence to know that if we just continue, we are going to prevail.
 
 [02:03:14] Caller 2 (Kathy):  
-I agree. I really I look forward to hearing you. And it's I worry. Also, the man who has.
+I agree. I really I look forward to hearing you. And it's I worry. Also, the man who had a stroke-
 
 [02:03:23] Richard C. Hoagland:  
-As long as you care, I don't worry. That's why I can be so confident because as long as people are alert and watching, nothing will happen.
+Well, as long as you care, I don't worry. That's why I can be so confident because as long as people are alert and watching, nothing will happen.
 
 [02:03:30] Caller 2 (Kathy):  
 Yeah, that's right. Yeah, somebody's got to worry though. Your sick friend, the man that had the stroke.

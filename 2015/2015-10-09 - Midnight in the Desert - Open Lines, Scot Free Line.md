@@ -1963,8 +1963,14 @@ This side of France. You mean there's a country that there's a country that's ac
 [01:45:47] J.C. Webster:  
 Well, France and probably Japan.
 
-[01:45:52] Art Bell:  
-And Japan? You really? Yeah. France, I get. I don't get Japan. It's good to hear you back, J.C.
+[01:45:51] Art Bell:  
+France. And Japan? You really?
+
+[01:45:54] J.C. Webster:  
+Yeah.
+
+[01:45:54] Art Bell:  
+France, I get. I don't get Japan. It's good to hear you back, J.C.
 
 [01:45:59] J.C. Webster:  
 Listen, listen. You're not letting me talk about how the Canadians are holding Randy Quaid hostage, trying to hostage him in a jail to exploit America. Hey, Randy. The Canadians are holding him in a jail right now. How come that's not on your news program?

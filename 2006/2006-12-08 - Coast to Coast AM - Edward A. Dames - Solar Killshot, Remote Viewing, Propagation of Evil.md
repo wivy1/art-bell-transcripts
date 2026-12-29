@@ -196,10 +196,10 @@ Yes, it's the end of most of it. There'll be some survivors and and the reseed. 
 All right. Now that you know this much about what's happening, are you going? Are your plans now to bore in with a team and get us some details on on as best you can get timelines and that sort of thing?
 
 [00:32:11] Edward A. Dames:  
-No, no, no, no. The scientists already have those kind of things. I'm going to go with a winning team. I want contact. I want contact because I think, I think that the idea of, as I've mentioned before a number of times on your show, the idea, my idea is to start the rebuilding now, because I know I feel strongly, in heart of hearts, that we're going down and there's nothing that's going to stop us from doing so. This is the end of a cycle and it's bigger than me, and all of us. And I would like to sit on the idea of rebuilding and starting to rebuild now. The way to
+No, no, no, no. The scientists already have those kind of things. I'm going to go with a winning team. I want contact. I want contact because I think, I think that the idea of, as I've mentioned before a number of times on your show, the idea, my idea is to start the rebuilding now, because I know I feel strongly, in heart of hearts, that we're going down and there's nothing that's going to stop us from doing so. This is the end of a cycle and it's bigger than me, and all of us. And I would like to sit on the idea of rebuilding and starting to rebuild now. The way to do that is contact.
 
-[00:32:46] Art Bell:  
-Do that, if somebody look, they're out there clamoring. They want to know about safe places. Would there be places safer than others? And if so, where would those be?
+[00:32:45] Art Bell:  
+Okay. If somebody- look, they're out there clamoring. They want to know about safe places. Would there be places safer than others? And if so, where would those be?
 
 [00:32:58] Edward A. Dames:  
 As far as the sun goes, as far as the kill shot goes, I've talked about this before. Places that have a lot of fresh water. Remember, fresh water is going to dry up very, very quickly over the next few years. Very quickly, many, many people will die from that alone. Not to mention not having crops because there's no water for the crops. Those.

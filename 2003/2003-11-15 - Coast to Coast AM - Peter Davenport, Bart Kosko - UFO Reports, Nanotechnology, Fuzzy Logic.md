@@ -1295,7 +1295,13 @@ Well, by not testing it at its weakest point.
 Well, yeah, but do you see? Okay, all right. Well, thank you very much for the call. Bart?
 
 [02:35:24] Bart Kosko:  
-If I can comment on that, I do teach logic, and it is a good exercise to accept some premises that you know, for example, are false, and just see what the logic entails. And so, there was no logical error in that exercise. We granted a lot of assumptions, and you asked a question about conclusions, so there was no logical problem. He's arguing a factual issue,
+Art, if I can comment on that,
+
+[02:35:26] Art Bell:  
+Yeah.
+
+[02:35:26] Bart Kosko:  
+I do teach logic, and it is a good exercise to accept some premises that you know, for example, are false, and just see what the logic entails. And so, there was no logical error in that exercise. We granted a lot of assumptions, and you asked a question about conclusions, so there was no logical problem. He's arguing a factual issue,
 
 [02:35:44] Art Bell:  
 Yeah,

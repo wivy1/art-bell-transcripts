@@ -1234,10 +1234,10 @@ Hi, Art. This is Chris up in Upstate New York.
 Yes, hi.
 
 [02:15:26] Caller 16 (Chris):  
-Out of 1180, WHAM, up in Rochester. Absolutely phenomenal show tonight. Actually, I have a response for that last caller. Know where that 21 grams goes? My theory, and this has been, I did a senior thesis back in high school on post-life existence, basically what we're all talking about tonight. And my theory is that our DNA structure basically is kind of like a radio frequency that emits throughout, you know, the known universe at our point of death, and throughout that, using Einstein's theory of relativity and you know, E equals mc squared, that our mass of our DNA actually breaks down at the moment of death and is emitted throughout the universe to the spiritual realm through quantum physics. In order,
+Out of 1180, WHAM, up in Rochester. Absolutely phenomenal show tonight. Actually, I have a response for that last caller. Know where that 21 grams goes? My theory, and this has been, I did a senior thesis back in high school on post-life existence, basically what we're all talking about tonight. And my theory is that our DNA structure basically is kind of like a radio frequency that emits throughout, you know, the known universe at our point of death, and throughout that, using Einstein's theory of relativity and you know, E equals mc squared, that our mass of our DNA actually breaks down at the moment of death and is emitted throughout the universe to the spiritual realm through quantum physics. In order to-
 
 [02:16:25] Art Bell:  
-Well, that's as good a theory as anybody else's, sir. Do you have any questions for the doctor?
+All right. Well, that's as good a theory as anybody else's, sir. Do you have any questions for the doctor?
 
 [02:16:29] Caller 16 (Chris):  
 Well, my question is actually, you know, once, you know, if there is this other side, can we use it to our ability here and now? Like, yeah. Can we use our messages? Can I've, you know, my mother passed away three years ago, and you know, I've seen, you know, animals or doves. You hear Sylvia Browne talking about, you know, representations of all these, you know, symbols that go throughout our lives, and can we use these and actually, you know, can they be enlightening? Can they be life changing? Can they help us prevent previous tragedies, learn from history or whatnot?

@@ -760,7 +760,7 @@ Uh huh.
 So it could be that it does mess with people's eyes.
 
 [01:02:46] Art Bell:  
-It could be that these whatever they are appear in ultraviolet and are not seen.
+It could be that these whatever they are appear in ultraviolet and are not seen normal.
 
 [01:02:52] Caller 8 (Cameron):  
 Well, maybe not ultraviolet. But what I'm saying is, everything runs on frequencies, and it could be that it adjusts your eyesight and your perception, just like people who take the DMT stuff, they can see these machine-elf entities that hop in and out of them and mess with their heads.

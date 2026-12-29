@@ -194,7 +194,7 @@ Oh, it was worse than that.
 And then they showed earth-moving equipment burying people alive, and that ran for about 30 minutes, and then all of that stuff got yanked, and you never saw it again.
 
 [00:17:05] Edward A. Dames:  
-It was even Colin Powell had had some problems with that. Of course, Joint Chiefs, but there were many, many husbands and brothers and sons that did not go back to Iran. And anyway, that I thought it was time to leave. I mean, you know, I like you was a young man during the Vietnam era in uniform like you.
+It was even Colin Powell had had some problems with that. Of course, he stayed on as chairman of the Joint Chiefs, but there were many, many husbands and brothers and sons that did not go back to Iran. And anyway, that I thought it was time to leave. I mean, you know, I like you was a young man during the Vietnam era in uniform like you.
 
 [00:17:36] Art Bell:  
 Yep.

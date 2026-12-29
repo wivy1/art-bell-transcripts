@@ -2645,10 +2645,10 @@ About two minutes.
 Two minutes. Yeah. Man, I bet silence alarms went off everywhere, all across the country. Okay. Anyway, listen. Why do you think we'll never hear from him again?
 
 [02:03:45] Caller 17:  
-Because he was on the phone too long, and he
+Because he was on the phone too long, and he was right.
 
 [02:03:51] Art Bell:  
-Was right. You know, if you'd heard the end of the call, I'll tell you. I'll tell everybody right now. The end of the call-it got worse and worse. He was crying, and he screamed. He screamed, and the line went dead. And at that point, I think I went to another call, and I answered the hotline and found out we'd been blown off the air somehow. I've got a guest in the studio right now. He's confirming. He's shaking his head. Everything I'm telling you is exactly true. This guy screamed, and the line went dead. I wish you could have heard the end of it.
+Yeah, I- you know, if you'd heard the end of the call, I'll tell you. I'll tell everybody right now. The end of the call-it got worse and worse. He was crying, and he screamed. He screamed, and the line went dead. And at that point, I think I went to another call, and I answered the hotline and found out we'd been blown off the air somehow. I've got a guest in the studio right now. He's confirming. He's shaking his head. Everything I'm telling you is exactly true. This guy screamed, and the line went dead. I wish you could have heard the end of it.
 
 [02:04:22] Caller 17:  
 I can imagine the end of it.

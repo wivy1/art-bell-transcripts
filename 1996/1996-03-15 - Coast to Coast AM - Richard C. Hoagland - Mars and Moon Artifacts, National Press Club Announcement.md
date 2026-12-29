@@ -1555,7 +1555,7 @@ So engineering on Earth is catching up.
 All right, before we leave the subject of glass, one more. Listening to Richard, I'm reminded that ancient Egyptian glass beads were found in a pyramid whose diameter of the beads, a hole, is so small that we could not reproduce it today, or that a large glass telescope lens was found intact at an Israeli archaeological dig. Had you heard of that?
 
 [01:55:21] Richard C. Hoagland:  
-Yeah, there's a lens actually was found in Baghdad, and it's in some museum, either in Germany, in Berlin, or maybe it's back in Baghdad now, but there there was a glass lens found that actually was a refracting lens, which is several thousand years old. And yes, I know about the beads, and they're what they call feline beads, and the hole is microns wide down through the center of them. And there's no way with primitive twirling technology, you know, little guys, you know how Indians are supposed to start fires by twirling a stick between their hands.
+Yeah, there's a lens actually was found in Baghdad, and it's in some museum, either in Germany, in Berlin, or maybe it's back in Baghdad now, but there there was a glass lens found that actually was a refracting lens, which is several thousand years old. And yes, I know about the beads, and they're what they call faience beads, and the hole is microns wide down through the center of them. And there's no way with primitive twirling technology, you know, little guys, you know how Indians are supposed to start fires by twirling a stick between their hands.
 
 [01:55:57] Art Bell:  
 Yes, of course.

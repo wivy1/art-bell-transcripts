@@ -881,10 +881,10 @@ You're talking about what they're calling the Twin Peaks, right?
 Twin Peaks. And the right one, the one that Dr. Smith released this super resolution image briefly on Tuesday and before NASA withdrew it.
 
 [01:20:51] Art Bell:  
-Yes, it is important the audience understand there was a super resolution photograph released of
+Yes, it is important the audience understand there was a super resolution photograph released
 
 [01:20:58] Richard C. Hoagland:  
-The right-hand North Twin Peak.
+Of the right-hand North Twin Peak.
 
 [01:20:59] Art Bell:  
 And NASA pulled it off.

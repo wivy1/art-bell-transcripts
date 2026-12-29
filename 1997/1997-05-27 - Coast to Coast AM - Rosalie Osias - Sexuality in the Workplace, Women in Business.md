@@ -191,7 +191,7 @@ I'll tell you why. Because women, first of all, are enamored of Bill. He's good 
 You're really saying that Bill Clinton owes, to a large degree, his success to the same thing you do.
 
 [00:32:00] Rosalie Osias:  
-Yeah. Well, you know, men have been doing that for years. You know, men know what sexuality is, and they play that game. You know, men. You know, as a matter of fact, the foundation did survey, and they found that they questioned about 800 secretaries, support staff, paralegals, assistants, and over 50% of those women said they fantasize having sex with the boss. About 20% said that.
+Yeah. Well, you know, men have been doing that for years. You know, men know what sexuality is, and they play that game. You know, men. You know, as a matter of fact, the foundation did survey, and they found that they questioned about 800 secretaries, support staff, paralegals, assistants, and over 50% of those women said they fantasize having sex with the boss. About 20% said that they-
 
 [00:32:35] Art Bell:  
 Was that 50%?
@@ -619,7 +619,10 @@ Well, you notice that we haven't had any female callers.
 Oh, really?
 
 [01:16:07] Art Bell:  
-Yeah, that's true. That's true. Let's change that. I can change that.
+Yeah, that's true. That's true. Let's change that. I can change that right now.
+
+[01:16:10] Rosalie Osias:  
+They're staying away from me.
 
 [01:16:12] Caller 4:  
 Well, hey, if I was, you know, I'm not an ugly male. I consider myself fairly sexy, you know, but if I could do what, uh, what you could do with your body and, uh, to get to the top, I would, but my problem is everybody above me is either, you know, male or something, you know, and I'm not going to go quite there to get to the top. You know, but-
@@ -1312,7 +1315,7 @@ It's an important word. I think it's a bad word.
 I mean, it's not a bad word. That's the way the real world works, and that's the way business operates. No- think that people don't manipulate out there?
 
 [01:57:03] Art Bell:  
-Oh, the hell they don't! The world is full of manipulation.
+Oh, the hell they don't! The world is full of manipulation at every level.
 
 [01:57:07] Caller 12 (Catherine):  
 Manipulators, but I can tell you, with her attitude, I would not hire you to work for me because manipulators are easy to spot. I don't like to work with them, and I know a lot of people who don't like to work with manipulative people. And I don't.
@@ -1933,10 +1936,10 @@ Yeah. Rosalie has a very regional take on what a smart, happening woman is, and 
 Well, I have an office in Manhattan too.
 
 [02:26:49] Caller 15:  
-Yeah, but you may know all over the states.
+Yeah, but you may not be from Manhattan, and that's why-
 
-[02:26:52] Rosalie Osias:  
-No, it's not regional.
+[02:26:49] Rosalie Osias:  
+And, you know, all over the state. So no, it's not regional.
 
 [02:26:53] Caller 15:  
 You're in Long Island because you have a Long Island attitude. You have a Long Island-

@@ -2326,7 +2326,7 @@ And you are. I owe you my life.
 Well, I would rather be the beloved Art Bell than a legend. That's what everybody.
 
 [02:24:58] Caller 25:  
-You're a legend. No.
+You're no legend. No.
 
 [02:24:59] Art Bell:  
 Thank you.

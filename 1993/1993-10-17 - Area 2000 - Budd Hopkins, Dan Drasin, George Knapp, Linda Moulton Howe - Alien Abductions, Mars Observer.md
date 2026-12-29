@@ -1061,7 +1061,13 @@ A couple hours later, you know, I'm I don't just get right out of bed again at 1
 Yeah, right.
 
 [01:25:06] Caller 6:  
-It's usually like a couple hours later, and I'm looking at my watch, and here it still says 1 o'clock, and I said I was just here at one.
+It's usually like a couple hours later,
+
+[01:25:08] Budd Hopkins:  
+Mm-hmm.
+
+[01:25:08] Caller 6:  
+and I'm looking at my watch, and here it still says 1 o'clock, and I said I was just here at one.
 
 [01:25:13] Budd Hopkins:  
 Do you have a digital clock in the house?

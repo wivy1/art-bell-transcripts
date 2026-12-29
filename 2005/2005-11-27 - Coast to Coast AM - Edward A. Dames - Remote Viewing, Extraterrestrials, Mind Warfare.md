@@ -2724,10 +2724,10 @@ Oh yes, things that came up about these diseases and bird diseases and all that.
 Yes.
 
 [02:27:42] Caller 18:  
-Well, there's a group here in San Francisco called the San Francisco Tesla Society, I learned about a microscope that's been suppressed since the 1920s. This could be used because bacteria can be studied alive, and when it shows that it magnifies it such that even some of
+Well, there's a group here in San Francisco called the San Francisco Tesla Society, I learned about a microscope that's been suppressed since the 1920s. This could be used because bacteria can be studied alive, and when it shows that it magnifies it such that even some of it has color-
 
 [02:27:56] Art Bell:  
-The name of that telescope, sir,
+And the name of that telescope, sir?
 
 [02:27:59] Caller 18:  
 The Royal Rife.

@@ -190,7 +190,13 @@ Well, I went through the fast course through the military and how to do that.
 So, at any rate, so I identify with that. So there you were, blundering your way in, sitting down at a Ouija board. Were you guys drinking?
 
 [00:09:26] Vance Davis:  
-No, we did not. We didn't have a drink for the next probably five months.
+No, we did not.
+
+[00:09:28] Art Bell:  
+Were you dri-
+
+[00:09:29] Vance Davis:  
+We didn't have a drink for the next probably five months.
 
 [00:09:33] Art Bell:  
 No drugs.
@@ -2009,7 +2015,22 @@ Oh, that's nice.
 Where are you, sir?
 
 [01:19:52] Caller 11:  
-I'm in Seattle, Washington. Yeah. Hi. How you doing? Yeah. Hey. This the whole Ouija board stuff just scares me to death, anyways.
+I'm in Seattle, Washington.
+
+[01:19:53] Art Bell:  
+Seattle.
+
+[01:19:53] Vance Davis:  
+Oh, hi.
+
+[01:19:54] Caller 11:  
+How you doing?
+
+[01:19:55] Vance Davis:  
+Yeah.
+
+[01:19:56] Caller 11:  
+Hey. This the whole Ouija board stuff just scares me to death, anyways.
 
 [01:20:01] Vance Davis:  
 Well, it should.
@@ -2913,7 +2934,13 @@ Yes, that's correct.
 Now the thing that really
 
 [01:56:44] Art Bell:  
-But that has nothing to do with the inner Earth. That has to do with the ionosphere, and you may recall from your study there are several levels of that: the E layer, the F2 layer, and so forth. So that's how radio propagates, not by anything that has to with magnetic influences, with the exception of what are called magnetic storms, which come from solar flares.
+But that has nothing to do with the inner Earth. That has to do with the ionosphere, and you may recall from your study there are several levels of that: the E layer, the F2 layer-
+
+[01:56:57] Caller 20 (Chris):  
+Yeah.
+
+[01:56:57] Art Bell:  
+And so forth. So that's how radio propagates, not by anything that has to do with magnetic influences, with the exception of what are called magnetic storms, which come from solar flares.
 
 [01:57:08] Caller 20 (Chris):  
 Right. That I understand that. The thing that I have noticed is that the regular AM radio I guess the HF band, the high-frequency band.

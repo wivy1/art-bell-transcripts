@@ -1916,7 +1916,13 @@ They spot the machine on, and I think a lot of it has to do with the fact is the
 Then I don't see what chance we have if they have the ability to manipulate our thinking the way you're suggesting they do.
 
 [02:37:50] Derrel Sims:  
-But they can't do everything. There are holes in their thinking. One of the things that a very important person in UFO field asked me one time says, "Why I find you very very controversial?" And I said, "And what is that? What is that, sir?" And he says, "Well, you said that these little the little greys are not that intelligent." He said, "That's outrageous. I don't see how you could possibly make that kind of a statement?" And I said, real simple. I said, watch my lips; they're not that intelligent. He said, what do you mean? I said, well, let me ask you a question: Have you ever seen an alien? No. Have you ever seen a UFO? No. Have you ever had a close encounter of the first, second, third, or fourth kind? No. Then what qualifies you to tell me anything about an alien? I said, I've been there up close and personal. You might say I was a captive audience for about 17 years.
+But they can't do everything. There are holes in their thinking. One of the things that a very important person in UFO field asked me one time says, "Why I find you very very controversial?" And I said, "And what is that? What is that, sir?" And he says, "Well, you said that these little the little greys are not that intelligent." He said, "That's outrageous. I don't see how you could possibly make that kind of a statement?" And I said, real simple. I said, watch my lips; they're not that intelligent. He said, what do you mean? I said, well, let me ask you a question: Have you ever seen an alien? No. Have you ever seen a UFO? No. Have you ever had a close encounter of the first, second, third, or fourth kind? No. Then what qualifies you to tell me anything about an alien?
+
+[02:38:34] Art Bell:  
+Mm-hmm.
+
+[02:38:35] Derrel Sims:  
+I said, I've been there up close and personal. You might say I was a captive audience for about 17 years.
 
 [02:38:41] Art Bell:  
 From Frank in Custer, Washington, he says, "A hell of a program." Art, one possibility is that we humans might be to a certain group of aliens virtually a resource, just like everything else on the planet. Simply a resource. Could we be that to them?

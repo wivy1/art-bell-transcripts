@@ -710,7 +710,13 @@ Your prediction then would get me a visit, right?
 Well, the best way for people, if they want to, if they want the prediction and they want the exact details, and they-
 
 [01:10:00] Art Bell:  
-Get your newsletter, right? The newsletter. Right, but that issue aside, you can you would say that, right? Or would you not? I mean, we're being as specific as we can be here. Your prediction would get me a visit that I don't want, right?
+Get your newsletter, right?
+
+[01:10:01] Sean David Morton:  
+Get the newsletter.
+
+[01:10:02] Art Bell:  
+All right, but that issue aside, you can- you would say that, right? Or would you not? I mean, we're being as specific as we can be here. Your prediction would get me a visit that I don't want, right?
 
 [01:10:10] Sean David Morton:  
 Correct.

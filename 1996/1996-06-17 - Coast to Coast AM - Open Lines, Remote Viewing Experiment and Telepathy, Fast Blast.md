@@ -312,7 +312,7 @@ Well, there are a lot of cars out there that ought to be crushed.
 Well, but should there be a tremendous economic incentive to government to do that?
 
 [00:31:51] Art Bell:  
-I've got a neighbor who's got a car that ought to be crushed. I I've got to run. Thank you very much. This car ought to be crushed. Anyway, I understand. Well, as long as they're going to pay for him, I mean, as long as they're not coming with high powered rifles to clear us to be compounds and big loud speakers and dying rapids and stuff until we give up our cars. First-time caller line, you're on the air. Hello. Whoa, hey, let me turn the radio down. Well, good idea.
+I've got a neighbor who's got a car that ought to be crushed. I I've got to run. Thank you very much. This car ought to be crushed. Anyway, I understand. Well, as long as they're going to pay for him, I mean, as long as they're not coming with high powered rifles to declare us to be compounds and big loud speakers and dying rapids and stuff until we give up our cars. First-time caller line, you're on the air. Hello. Whoa, hey, let me turn the radio down. Well, good idea.
 
 [00:32:24] Caller 4:  
 Art.

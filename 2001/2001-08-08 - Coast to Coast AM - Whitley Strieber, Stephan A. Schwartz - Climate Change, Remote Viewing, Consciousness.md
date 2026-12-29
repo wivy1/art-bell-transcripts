@@ -1534,7 +1534,7 @@ I mean, I understand wanting to go fast.
 Well, that had to be said. West of the Rockies, you're on the air with Stephan A. Schwartz. Hi.
 
 [02:38:06] Caller 3:  
-How you doing? All right. KPNW 1120 on the AM dial
+How you doing, Art? KPNW 1120 on the AM dial
 
 [02:38:10] Art Bell:  
 In Eugene, Oregon.

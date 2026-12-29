@@ -838,10 +838,10 @@ They must have been a little unsure of the size of the field that would be creat
 Correct. That is true, and they went out to a wider section of the river, the Delaware River, and at that time in '43, of course, where they were downstream, there was almost no buildings, no homes, not much in the way of habitation. It was rather wide open in those days, unlike today.
 
 [00:55:46] Art Bell:  
-What did they have in the way of observers? In other words, they
+What did they have in the way of observers? In other words, um-
 
 [00:55:51] Al Bielek:  
-Had for the first test of the Eldridge, which was July 12th. Sorry, July 22nd, 1943. There was one observer ship, and that was a carrier, which was had von Neumann on deck and one of his assistants, as well as Captain Harrison for the Navy, was controlling the tests. And there was only one observer ship at that point.
+They had- for the first test of the Eldridge, which was July 12th. Sorry, July 22nd, 1943. There was one observer ship, and that was a carrier, which was had von Neumann on deck and one of his assistants, as well as Captain Harrison for the Navy, was controlling the tests. And there was only one observer ship at that point.
 
 [00:56:15] Art Bell:  
 Observership, and so they had, I'm sure, cameras and radar at that point.

@@ -513,7 +513,7 @@ I am.
 All right, let's talk second experiment.
 
 [01:00:56] Al Bielek:  
-What? Okay. To continue where left off, they decided they wanted to do some pressure testing on the hull to find out exactly what was going on. Had a second crew placed on board, which was to operate that equipment only, and they assigned a submarine to go under the ship and find out well what was going on with the waterline or whatever.
+What? Okay. To continue where I left off, they decided they wanted to do some pressure testing on the hull to find out exactly what was going on. Had a second crew placed on board, which was to operate that equipment only, and they assigned a submarine to go under the ship and find out well what was going on with the waterline or whatever.
 
 [01:01:17] Art Bell:  
 Makes sense, y'all.

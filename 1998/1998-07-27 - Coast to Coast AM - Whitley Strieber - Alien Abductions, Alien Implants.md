@@ -1462,9 +1462,9 @@ That's a no. No, you won't be. But we're going to get into that. I'll. I'm going
 You're not making me comfortable here.
 
 [01:19:33] Whitley Strieber:  
-Of another book because there was something about the way it worked that everything that was said, every word that was said had kind of freight with it. It had, it seems to me, on almost an infinity of meanings. And there were also some words used that I cannot remember.
+Of another book because there was something about the way it worked that everything that was said, every word that was said had kind of freight with it. It had, it seems to me, on almost an infinity of meanings. And there were also some words used that I cannot remember. I can remember-
 
-[01:19:58] Art Bell:  
+[01:19:59] Art Bell:  
 Were they words that actually you don't remember, or were they words that you do not understand the meaning of?
 
 [01:20:06] Whitley Strieber:  

@@ -1270,10 +1270,10 @@ Yeah, I know. I was going to try to catch him before he did it. I think if I und
 Museum of Surrender.
 
 [02:43:15] John Hogue:  
-Yes, you do. Yes, oui. And and the you know the great prophecies of the Inspector Clouseau will help, but ultimately what happens is if you see the world when the French are involved, his prophecies get very clear. The fact that there are French bases, that there was-I said that the French would get involved in an attempt to attack Syria with the Americans. I wrote that in April. They were-they were the only people on board for the strike. Everybody else dropped out with Obama's attempt to do a punitive strike. I would like
+Yes, you do. Yes, oui. And and the you know the great prophecies of the Inspector Clouseau will help, but ultimately what happens is if you see the world when the French are involved, his prophecies get very clear. The fact that there are French bases, that there was-I said that the French would get involved in an attempt to attack Syria with the Americans. I wrote that in April. They were-they were the only people on board for the strike. Everybody else dropped out with Obama's attempt to do a punitive strike.
 
-[02:43:54] Art Bell:  
-To add for a change.
+[02:43:53] Art Bell:  
+I would like to add, for a change.
 
 [02:43:55] John Hogue:  
 Yes, and but the the the I wondered why there's such clarity about the Persian Gulf and these this battle between ships that be melted and sunk. Well, how is Nostradamus so clearly talking about the Strait of Hormuz as Carmania, which is what the Persian side, the Iranian coast side of the Strait of, where 20% of the oil the world passes, that's where their bases are, where their terror boats would come out. And he's describing the Ishmaelites coming out of there in some suicidal naval attack out of Carmania, which is the northern coast of the Strait of Hormuz in Iran. Why so clear? There must be a French connection here, and there is. The French are building a base in the UAE.

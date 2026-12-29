@@ -460,7 +460,7 @@ All right. Well, so then to reiterate what you said, you're now saying you said 
 Yes, that's what I would do as tactically if I were a North Korean commander. Yeah, they're going to use a nuclear weapon, and that I stand by. They'll be the first on the block to use one. That will be a very sad, unfortunate thing. It would be very. They're not going. Yeah, they're not going to stop this.
 
 [00:52:26] Art Bell:  
-Since you were in the military, maybe you'd like to crack this. Should North Korea use a nuclear weapon, whether against the South Koreans predominantly or certainly and the U.S. as well? Because you know we're right there, 50,000 or so in South Korea, U.S. service people. A number of them would be killed. What do you believe the U.S. response to a nuclear explosion in South Korea would be?
+Since you were in the military, maybe you'd like to take a crack at this. Should North Korea use a nuclear weapon, whether against the South Koreans predominantly or certainly and the U.S. as well? Because you know we're right there, 50,000 or so in South Korea, U.S. service people. A number of them would be killed. What do you believe the U.S. response to a nuclear explosion in South Korea would be?
 
 [00:52:51] Edward A. Dames:  
 Well, it would mean the end, of course, of North Korea as a government. We wouldn't respond with a massive retaliation on the people. We would hit everything that even looked like it had a steel barrel or cylindrical or anything that looked like it had wings, of course. So that would be the end of their government. But we would not be able to retaliate using nuclear weapons in and well on that peninsula, only a couple of nuclear weapons would be militarily decisive. Obviously, look how close it is to China. Though China wins any way you look at it, we cannot launch things in the direction of China for two reasons. One is obvious; they are a nuclear power as well. Number two is they're our factory. We're not going to want to bomb our factory. Everything you see around you says "Made in China" on it.
@@ -550,10 +550,16 @@ No,
 Then how? I mean, do you look back at history?
 
 [01:01:49] Edward A. Dames:  
-No, no, no, no. What we do is, for instance, in the case of what we believe to be an absolute discrete event in time, which is the next use of a nuclear weapon and on the Korean Peninsula, what we can do as remote viewers, and it isn't difficult, is to remote view and allow the collective unconscious, the matrix, to provide this the data to us because we're solving for an unknown to describe the most significant preceding event, and that may be, let's say, the assassination of a leader somewhere, or the sinking of a submarine, or something like that. So that when we
+No, no, no, no. What we do is, for instance, in the case of what we believe to be an absolute discrete event in time, which is the next use of a nuclear weapon and on the Korean Peninsula, what we can do as remote viewers, and it isn't difficult, is to remote view and allow the collective unconscious, the matrix, to provide this the data to us because we're solving for an unknown to describe the most significant preceding event, and that may be, let's say, the assassination of a leader somewhere, or the sinking of a submarine, or something like that. So that when we see this-
 
 [01:02:28] Art Bell:  
-Would that event still be in the future that you're now talking about the precursor event?
+Would that event still be in the future that you're now talking about, the-
+
+[01:02:31] Edward A. Dames:  
+Correct.
+
+[01:02:31] Art Bell:  
+The precursor event?
 
 [01:02:33] Edward A. Dames:  
 Wouldn't be precursor. It would be preceding. Preceding.
@@ -1180,7 +1186,7 @@ Yes. Oh no, no. Only the way the well, yes, in terms of the way they process vis
 Well, I've just sort of always wondered whether it was a semi-natural reaction. They see a human in the water. They know what a shark can do instinctually. Of course, they know very well what a shark can do and does every waking fin-flapping moment. And so they would understand that that human or that biological entity flopping in the water is about to get gobbled. And I just you know I just wonder: Did do they make a conscious moral decision to save that human and help, or do they just react instinctually as they might with any other creature in that situation?
 
 [01:53:16] Edward A. Dames:  
-Well, my knee-jerk reaction would be it would be it's instinctive, but I've always wrong in my knee-jerk reaction. That's why I love my work because when you use remote viewing, you bypass all the judgments and the imagination, and you get to the direct knowledge. But I have not looked at that, and there's so many things are to
+Well, my knee-jerk reaction would be it would be it's instinctive, but I've always wrong in my knee-jerk reaction. That's why I love my work because when you use remote viewing, you bypass all the judgments and the imagination, and you get to the direct knowledge. But I have not looked at that, and there's so many things, Art, to-
 
 [01:53:35] Art Bell:  
 Take a look at a cat for me, will you?
@@ -2058,13 +2064,13 @@ All right, let's boil this down and turn it around as a question for Major Dames
 Suppose we needed a global. Suppose you don't know where the next missile is coming from, and this has been as a tactician, this has been our problem for the last 20 years. You know, now all of a sudden a rogue state can get a hold of a missile, whether it's North Korea or whether it's the Russian mafia along with you know the Ukrainian military commander launching one or whatever. You don't know where it's coming from, so you need a global defense. And let's say, unfortunately, that your global defense-let's say for some reason you needed to modify the atmosphere-but that it would ensure that you could defend yourself against an attack from anywhere. Let's just say that.
 
 [02:45:13] Art Bell:  
-Let's
+Let's say it.
 
 [02:45:14] Edward A. Dames:  
-Say. Okay,
+Hypothetically.
 
 [02:45:14] Art Bell:  
-Let's say it.
+Okay, let's say it.
 
 [02:45:15] Edward A. Dames:  
 But unfortunately, you erased the last 2.5 billion years of ozone layer development. When you do that, you screw around with that. So, in a matter of six to eight years' time, you're monkeying with something that took 2.5 billion years to achieve homeostasis and equilibrium. That's not good. So, in the short term, you know you accomplished your objective, but you may have done it in spite of yourself. That's a hypothetical situation.

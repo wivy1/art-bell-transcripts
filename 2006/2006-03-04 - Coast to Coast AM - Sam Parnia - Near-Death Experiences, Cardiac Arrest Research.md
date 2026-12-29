@@ -551,10 +551,10 @@ Well, of course, I've heard a million stories of lights that, you know, suddenly
 Yeah.
 
 [00:37:57] Art Bell:  
-No way can I any more than the next guy identify what it is. So I appreciate.
+No way can I any more than the next guy identify what it is. So I appreciate-
 
 [00:38:03] Caller 6 (Eric):  
-Might have been governmental or something.
+Do you think it might have been governmental or something?
 
 [00:38:09] Art Bell:  
 Cornell University in New York, where he is a fellow in pulmonary and critical care medicine, so he's in exactly exactly the right field to be commenting on this phenomena. He founded the Consciousness Research Group, and is chairman of the Horizon Research Foundation. Dr. Parnia is constantly in demand as a speaker, and he's made numerous media appearances. His groundbreaking research was recently featured in the BBC Two and Discovery documentary, "The Day I Died." Now, the book he has. This is Dr. Parnia's first book. I've got it right here, simply called—in—indeed, I'm going to read it—*What Happens When We Die?* I've perused it already, but I guarantee you, this is one I will read, and I hope you will too. We'll be right back.

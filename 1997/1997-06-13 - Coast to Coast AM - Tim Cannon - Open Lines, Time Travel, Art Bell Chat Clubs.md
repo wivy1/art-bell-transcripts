@@ -156,7 +156,13 @@ Does it matter? Oh, does it matter where you get on?
 Doesn't matter where you get on. When you pass that and the elevator, it's just the one elevator, and it's in the east southeast wing.
 
 [00:22:48] Art Bell:  
-Well, now this is fairly cool. Now, have you ever experienced the ultimate elevator ride to floor two? All right, let's hear about it. What happened?
+Well, now this is fairly cool. Now, have you ever experienced the ultimate elevator ride to floor two?
+
+[00:22:58] Caller 2 (Joyce):  
+Yes.
+
+[00:22:59] Art Bell:  
+All right, let's hear about it. What happened?
 
 [00:23:00] Caller 2 (Joyce):  
 I experienced it, and I didn't know that this was going on. I'd worked in the hospital for about three years, and I was sent up to intensive care. I worked in medical records. I was sent to intensive care to pick up some records. I got on the elevator, pushed the button, and the doors opened. And I stepped out of the elevator and walked over. And there's a palm button on the wall. You press the-
@@ -987,7 +993,13 @@ Should rise in protest?
 Oh, they have been. They've been protesting pretty hard. I've been trying to keep them to keep Dreamland on, and our station manager was wanting to, but he didn't know if we could or not.
 
 [01:11:30] Art Bell:  
-Well, I imagine Dreamland would stay on. Well, let me see. Would it two hours? Yes, it would. It would be able to. Yeah. Yeah. But I mean, my goodness, just begin shutting off at midnight.
+Well, I imagine Dreamland would stay on. Well, let me see. Would it? Two hours? Yes, it would. It would be able to-
+
+[01:11:37] Caller 12 (Don):  
+Yeah.
+
+[01:11:38] Art Bell:  
+Yeah. But I mean, my goodness, just begin shutting off at midnight.
 
 [01:11:42] Caller 12 (Don):  
 Yeah. Yeah, I hate it because I'm. I thought I was going to be out of a job, but I'm going to get to move down to the six-to-midnight shift.
@@ -1248,7 +1260,7 @@ Okay. I, you know, I. It's not that I understand what you're saying, but it real
 Okay.
 
 [01:21:46] Art Bell:  
-Now, what can you give us some sense of the future? I mean, or is that a violation of
+Now, what can you give us some sense of the future? I mean, or is that a violation of the paradox?
 
 [01:22:00] Caller 14 (Mike):  
 The most important change in the future? As you know, in 2012 there will be some major changes. Technology will stay with us, but we tend to move it into, for example, we our motors are all switched to low compression ethanol motors. One of the most important things noticed in the 2012 change is we tend to change our power lines to low voltage electricity, because currently the high voltage EMF waves we're producing on the earth is interfering with our spiritual higher frequency domains. As far as our, that's part of the reason we're losing our telepathic communication and instinctual knowledge.
@@ -2909,16 +2921,28 @@ Suppose I were to tell you that you can traverse the kinds of distances and trav
 Well, spiritually, I would agree with you.
 
 [02:41:55] Art Bell:  
-No, not spiritually. No. You know, but he didn't want to talk on that level. Uh huh. Physically.
+No, not spiritually. No.
+
+[02:41:56] Caller 30:  
+You know, but he didn't want to talk on that level.
+
+[02:41:57] Art Bell:  
+Uh-uh. Uh-uh. Physically.
 
 [02:41:59] Caller 30:  
 Yeah.
 
 [02:41:59] Art Bell:  
-No, physically. Now, okay. You would ask how can you do? For example.
+No, physically. Now,
 
-[02:42:04] Caller 30:  
-Yeah.
+[02:42:01] Caller 30:  
+Okay.
+
+[02:42:01] Art Bell:  
+You would ask, how can you do that?
+
+[02:42:02] Caller 30:  
+For example. Yeah.
 
 [02:42:05] Art Bell:  
 Suppose you consider time as an unbroken thread, moving eternally into the past and forward, and that you can't do anything with it. Now consider a black hole. Consider the event horizon of a black hole, and consider the density of the gravitational pull of that black hole. You get near the event horizon, and there is substantial belief, even among physicists modern, that you could travel, in effect, bending time, kind of like bending it back on itself and jumping across. Technically, you would not be exceeding the speed of light, but it would appear as though you had, because you'd pop in, you'd go from point A to point B, poof, like that.

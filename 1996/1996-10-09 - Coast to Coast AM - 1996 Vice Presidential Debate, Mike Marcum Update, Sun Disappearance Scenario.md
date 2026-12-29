@@ -902,7 +902,13 @@ Yes.
 Okay. And he said, I don't know whether you call it an oxymoron or whatever. He said, you realize that in Angola, Africa, there are 22 million African Americans Starving to death.
 
 [01:14:05] Art Bell:  
-Did he really? Yeah. Oh my. All right. Thank you very much. Well, that must have been obviously a big slip of the tongue. African Americans, grand olems. I didn't hear that, and I wonder if it really came out that way. I'm sure he mentally whipped himself after he said that. West of the Rockies, you're on the air.
+Did he really?
+
+[01:14:06] Caller 12 (Claude):  
+Yeah.
+
+[01:14:06] Art Bell:  
+Oh my. All right. Thank you very much. Well, that must have been obviously a big slip of the tongue. African Americans, grand olems. I didn't hear that, and I wonder if it really came out that way. I'm sure he mentally whipped himself after he said that. West of the Rockies, you're on the air.
 
 [01:14:30] Caller 13 (Scott):  
 Well, good, Art. I wanted to talk to you about the frogs.
@@ -2939,7 +2945,13 @@ Yes, sir.
 It's Mike in Nashville, WTN.
 
 [02:55:03] Art Bell:  
-Hi, Mike. How you doing? Okay.
+Hi, Mike.
+
+[02:55:05] Caller 41 (Mike):  
+How you doing?
+
+[02:55:06] Art Bell:  
+Okay.
 
 [02:55:07] Caller 41 (Mike):  
 I watched the debate tonight. I wasted biggest part of a good football game on the first debate.

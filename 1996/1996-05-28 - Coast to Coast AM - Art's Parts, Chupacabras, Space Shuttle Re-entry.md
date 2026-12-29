@@ -613,13 +613,19 @@ Hi, Art. This is Quentin from Pleasant Grove, Utah.
 Yes, sir.
 
 [00:48:42] Caller 10 (Quentin):  
-And I just had a couple of things I wanted you about. First is that Eon Foresight.
+And I just had a couple of things I wanted to talk to you about. First is that Eon Foresight.
 
 [00:48:48] Art Bell:  
 Oh yes.
 
 [00:48:48] Caller 10 (Quentin):  
-That was at the top of your webpage. Yes. Was that real or was that just a?
+That was at the top of your webpage?
+
+[00:48:50] Art Bell:  
+Yes.
+
+[00:48:50] Caller 10 (Quentin):  
+Was that real or was that just a-
 
 [00:48:52] Art Bell:  
 No. As I said, when I put it up there, the link. Ah, it is not real, but it is worth seeing. It is incredibly well done.

@@ -1799,10 +1799,10 @@ We've recorded his voice a number of times there at that location.
 Yeah, but there's something about that exhalation that-
 
 [01:38:00] Barbara McBeath:  
-I kind of wonder if it's the energy that it is using somehow, you know? Because you know that maybe-
+I kind of wonder if it's the energy that it is using somehow, you know? Because you know that they don't have to breathe.
 
-[01:38:09] Art Bell:  
-Breathe the energy to produce the communication.
+[01:38:08] Art Bell:  
+You mean the energy, the energy to produce the communication?
 
 [01:38:11] Barbara McBeath:  
 Yes.

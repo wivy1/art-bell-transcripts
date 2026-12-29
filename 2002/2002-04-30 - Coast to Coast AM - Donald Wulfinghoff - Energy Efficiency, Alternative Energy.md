@@ -662,7 +662,13 @@ No, because imagine what that foam is doing on the inside.
 Foaming? I don't know.
 
 [01:06:32] Donald Wulfinghoff:  
-It's having trouble getting down in there because your wall is full of obstructions, so you're getting a very partial fill. The other thing is, I want to talk about foam insulation. In my opinion, doesn't belong in houses. If it's any part of a house, can burn.
+It's having trouble getting down in there because your wall is full of obstructions, so you're getting a very partial fill. The other thing is, I want to talk about foam insulation. In my opinion, doesn't belong in houses. If it's any part of a house,
+
+[01:06:46] Art Bell:  
+Really?
+
+[01:06:47] Donald Wulfinghoff:  
+can burn.
 
 [01:06:48] Art Bell:  
 Really? Yeah, I hear so many people touting. In fact, a lot of people out here in the desert are using this foam insulation because it has such high insulation properties. But you're saying it's trouble?

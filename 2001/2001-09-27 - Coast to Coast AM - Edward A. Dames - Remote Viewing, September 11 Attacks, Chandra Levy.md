@@ -1262,7 +1262,13 @@ Man-made?
 Yes, man-made pyramids. They're raised a little bit on a platform, but they're very large, and they are definitely man-made pyramids. So we know that we're dealing with a sunken city, right? Or sunken structures. Yes. We wanted to gain some insight before National Geographic began to explore this, as to who these people were, who built this, and using the techniques and methods that we teach, we were able to establish that there is a connection, interestingly, with the Nazca lines in Peru and Lake Titicaca. That in the past, this particular, I won't call it a city necessarily, but this particular complex was associated with the same people that laid out the Nazca lines, and were living in the area of Lake Titicaca. So we have established, as far as we're concerned, some connectivity between those two sites, but we weren't we were preempted, of course, overcome by events, so we weren't able to continue our studies.
 
 [01:46:42] Art Bell:  
-Yes, weren't we all? Yes. All right, Ed. Would you like to answer some questions from the audience? Because in so many shows we've done previously, we you know it's sort of been an afterthought after the program, and I'd really like to get a little deeper into some of the audience.
+Yes, weren't we all?
+
+[01:46:44] Edward A. Dames:  
+Yes.
+
+[01:46:45] Art Bell:  
+Um, all right, Ed. Would you like to answer some questions from the audience? Because in so many shows we've done previously, we you know it's sort of been an afterthought after the program, and I'd really like to get a little deeper into some of the audience.
 
 [01:46:57] Edward A. Dames:  
 I do, but I just want to remind you that we were really heavily into by your request the Chandra Levy missing persons case.
@@ -1595,10 +1601,10 @@ I'm going to steal a moment from Ed in a second here, a selfish moment, and then
 Art, I didn't follow up on that.
 
 [02:02:34] Art Bell:  
-You didn't follow up because she didn't ask
+You didn't follow up?
 
-[02:02:37] Edward A. Dames:  
-Me to.
+[02:02:36] Edward A. Dames:  
+Because she didn't ask me to.
 
 [02:02:37] Art Bell:  
 All right. Well, I hereby officially make that request.
@@ -2015,10 +2021,16 @@ Okay, then I must be getting something else because I feel, you know, I have the
 It's a very common thing, as you know.
 
 [02:28:03] Caller 24:  
-It is.
+It is?
 
 [02:28:03] Edward A. Dames:  
-Yes, very, very. Wow. Yeah, it happens throughout history. Unconscious is our best friend. We that part of ourselves that is our best friend. It tries its best to keep us alive. It tries its best to keep us straight. We just don't listen to it.
+Yes. Very, very common.
+
+[02:28:05] Caller 24:  
+Wow. And-
+
+[02:28:05] Edward A. Dames:  
+Yeah, it happens throughout history. Unconscious is our best friend. We that part of ourselves that is our best friend. It tries its best to keep us alive. It tries its best to keep us straight. We just don't listen to it.
 
 [02:28:15] Caller 24:  
 That you know, I have a son, and well, I have three sons, and two of them were in the Air Force, and one is out, and one is still in, and David called me and he says, "Mom, don't worry. He's, he said, 'We got him.'" He said, "Don't worry." He says, "Tell the whole world if you want to, we're gonna get him."

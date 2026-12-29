@@ -791,10 +791,10 @@ Indeed, it is, and I'm not at all sure that the world will end. I'm quite certai
 Or whether or not we have to change to adapt to this, is another question.
 
 [01:36:53] Art Bell:  
-Well, if
+Well, uh, it would-
 
 [01:36:54] Pat Fregia:  
-We if we stay, will we stay in our present form?
+If we, if we stay, will we stay in our present form?
 
 [01:36:58] Art Bell:  
 Mm-hmm. Very good question. Let us turn to the audience and see what they have to say. On our first-time caller line, you're on the air with the Dream Team. Hello.

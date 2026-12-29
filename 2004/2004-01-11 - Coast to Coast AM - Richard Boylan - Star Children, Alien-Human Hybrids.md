@@ -297,7 +297,13 @@ Quite a while.
 Oh yeah. One of the things I've been wondering about with these Mars missions put the landers on there. Do you know if they have in the plans of also putting a microphone system on the lander so we could like
 
 [00:26:26] Art Bell:  
-You know that's such that's a really good point. A really good point because a microphone and audio, as compared to the video that they send back, would take very little bandwidth. And wouldn't that be cool to be able to hear Mars? There is enough atmosphere, I believe, to hear, isn't there?
+You know that's such-
+
+[00:26:27] Caller 4:  
+Hear the winds or, hear the winds or-
+
+[00:26:28] Art Bell:  
+That's a really good point. A really good point because a microphone and audio, as compared to the video that they send back, would take very little bandwidth. And wouldn't that be cool to be able to hear Mars? There is enough atmosphere, I believe, to hear, isn't there?
 
 [00:26:44] Caller 4:  
 I would think so.

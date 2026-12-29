@@ -2240,10 +2240,10 @@ Yes, sir.
 And the flipping of the poles sends a shock wave, and the shock wave creates the aurora borealis and the southern lights and the northern lights every 11 years, but this was kind of unexpected because this should be a quiet time for the sun, and it just goes to show you that the sun has a lot of tricks that we didn't quite anticipate, and not to mention that the Earth's magnetic field is also beginning to decay.
 
 [02:47:29] Art Bell:  
-Well, you know, I meant to mention that too. I just registered ten percent in the
+Well, you know, I meant to mention that too. I just read a story about that.
 
 [02:47:33] Michio Kaku:  
-Last century.
+Decayed ten percent in the last century.
 
 [02:47:34] Art Bell:  
 Yeah, much more, and then they're saying it could accelerate too, and really accelerate.

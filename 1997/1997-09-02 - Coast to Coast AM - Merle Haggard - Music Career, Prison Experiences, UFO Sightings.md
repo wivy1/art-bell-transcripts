@@ -557,10 +557,10 @@ The UFOs.
 And then when he was asked about that after he was in office, he looked and tears came in his eyes.
 
 [00:54:08] Art Bell:  
-Yeah, now somebody went to one of his book signings, and tears. That's right. The guy made contact with the president and asked him why he never followed through, and he just stopped dead, and tears came to his eyes. He's that kind of guy. So you know that you might be right. They might sort of lay down the rules of the road for a president once he gets into office. I don't know, but I do know this: what's going on back in Washington right now? I used to talk a lot about politics years and years and years ago, but what they're doing back there right now is not particularly relevant to our lives. I mean, the arguments they're having aren't real arguments. The games.
+Yeah, now somebody went to one of his book signings, and tears. That's right. The guy made contact with the president and asked him why he never followed through, and he just stopped dead, and tears came to his eyes. He's that kind of guy. So you know that you might be right. They might sort of lay down the rules of the road for a president once he gets into office. I don't know, but I do know this: what's going on back in Washington right now? I used to talk a lot about politics years and years and years ago, but what they're doing back there right now is not particularly relevant to our lives. I mean, the arguments they're having aren't real arguments. The games are-
 
 [00:54:55] Merle Haggard:  
-It's almost like it's for the ears of the public.
+It's almost- it's almost like it's for the ears of the public.
 
 [00:54:59] Art Bell:  
 Yeah.
@@ -1466,10 +1466,16 @@ Thank you.
 And I just really am glad that you know you're saying what you know and what you believe. You know, there's a lot of people now that just don't do that anymore. And when you were talking about your fasting, yeah, you had you talked about the bursts of energy, and I like to think of that as like spontaneity, you know, spontaneous, you know, energy.
 
 [02:07:40] Merle Haggard:  
-It's just you give your interior organs, I think, a break, and all the energy comes to the surface. And you're
+It's just you give your interior organs, I think, a break, and all the energy comes to the surface.
+
+[02:07:52] Art Bell:  
+Mm.
+
+[02:07:53] Merle Haggard:  
+And, uh-
 
 [02:07:54] Art Bell:  
-Getting rid of poisons too.
+And- and you're getting rid of poisons too.
 
 [02:07:56] Merle Haggard:  
 And you're getting rid of poisons and things maybe that may have been in there since you were two years old, you know. But it's an incredible feeling, and I recommend it to anyone that's you know I think they should probably see to see a doctor and let a doctor. They're all right to do that. I wouldn't want to recommend that and have somebody sue me and Art Bell.
@@ -1930,11 +1936,11 @@ You need it actually.
 [02:38:05] Merle Haggard:  
 Naturally, that's the lemon and the is the cleanser, according to understanding of physics that lemon turns counterclockwise inside your body.
 
-[02:38:22] Art Bell:  
-So it serves as
+[02:38:21] Art Bell:  
+Hmm!
 
 [02:38:22] Merle Haggard:  
-A cleanser, and then the maple syrup, pure maple syrup, is a is like glucos in the hospital.
+So it serves as a cleanser, and then the maple syrup, pure maple syrup, is a- is like glucose in the hospital.
 
 [02:38:35] Art Bell:  
 And it keeps you going.
@@ -2219,7 +2225,7 @@ I was there, and so I guess I had a kind of a different attitude about it. My at
 So I have some very strong opinions about the Vietnam War.
 
 [02:58:32] Merle Haggard:  
-You know a lot more about it than I did. What I saw was a lot of soldiers that people weren't proud of over here. I wrote songs about that. I wrote a song called The Fightin' Side of Me. It implied maybe that I wasn't for change, but that's not right. If it implied that, I withdraw my statement. Because I believe that the Vietnam War was something that everybody needs to look at, see what it's all about. Because I'm not sure yet, and only people that fought it may know the truth about it.
+You know a lot more about it than I did. What I saw was a lot of soldiers that people weren't proud of over here. I wrote songs about that. I wrote a song called The Fightin' Side of Me. It implied maybe that I wasn't for change, but that's not right. If it implied that, I withdraw my statement. Because I believe that the Vietnam War was something that everybody needs to take a long look at, see what it's all about. Because I'm not sure yet, and only people that fought it may know the truth about it.
 
 [02:59:22] Art Bell:  
 No, they don't.

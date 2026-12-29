@@ -771,11 +771,17 @@ Yeah, you know, by definition, if you're not moving, that's about as slow as you
 [00:59:13] Art Bell:  
 Okay, caller, are you worried you're lazy? I get. I guess he's gone.
 
-[00:59:19] Caller 2:  
+[00:59:19] Seth Shostak:  
 Yeah.
 
 [00:59:19] Art Bell:  
-No, wait a minute. Here he is. Stop listening. Caller.
+No, wait a minute. Here he is.
+
+[00:59:20] Seth Shostak:  
+He stopped listening.
+
+[00:59:21] Art Bell:  
+Caller?
 
 [00:59:22] Caller 2:  
 Yeah, yeah.
@@ -1520,7 +1526,13 @@ But here's some coordinates on the sky and a frequency range. See if you can fin
 I would like to believe that what you're telling me is the absolute truth of the way it would come down. But if it was obviously a really big signal, it was intelligent life. Yeah, I guess it might leak out. But also, I'm thinking that you would have to notify. I mean, there would be an official chain. I'm sure there is in your protocols. There's got to be more than a press conference. You don't go straight to the press, do you? Really?
 
 [01:41:46] Seth Shostak:  
-Well, we don't go to the press. Actually, the press comes to us. That's what happened. Well, you know, when we've had these false alarms, it isn't that we start calling the papers because we still hadn't checked it out. You know, we found this really interesting signal, and we thought, you know, this has all the hallmarks. Maybe this is it. You know, I wasn't going home and going to sleep. I was just staying at the institute, looking at the computer screen.
+Well, we don't go to the press. Actually, the press comes to us. That's what happened.
+
+[01:41:49] Art Bell:  
+Well.
+
+[01:41:50] Seth Shostak:  
+You know, when we've had these false alarms, it isn't that we start calling the papers because we still hadn't checked it out. You know, we found this really interesting signal, and we thought, you know, this has all the hallmarks. Maybe this is it. You know, I wasn't going home and going to sleep. I was just staying at the institute, looking at the computer screen.
 
 [01:42:07] Art Bell:  
 Sure,

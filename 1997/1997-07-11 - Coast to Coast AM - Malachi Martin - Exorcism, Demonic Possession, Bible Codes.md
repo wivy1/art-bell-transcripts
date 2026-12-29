@@ -2084,7 +2084,7 @@ What?
 I've seen many.
 
 [02:23:12] Malachi Martin:  
-Yeah, and she was just a year and a half, almost two years old, but she had been baptized, of course. What I do is I associate her sufferings because she suffered. I associate her sufferings with the sufferings of my Lord Jesus, who died for all sinners, in the hope that her sufferings can be turned to good use by Christ Himself. That's the only, and I also pray to little babies like that. I have a whole list of them, by the way, which I recite every day.
+Yeah, and she was just a year and a half, almost two years old, but she had been baptized, of course. What I do is I associate their sufferings because she suffered. I associate her sufferings with the sufferings of my Lord Jesus, who died for all sinners, in the hope that her sufferings can be turned to good use by Christ Himself. That's the only, and I also pray to little babies like that. I have a whole list of them, by the way, which I recite every day.
 
 [02:23:43] Caller 11 (Keith):  
 It's sad in itself.

@@ -1193,7 +1193,7 @@ Anyway, I do have a question.
 The elite few, the elite few
 
 [02:08:55] Caller 8 (Roxanne):  
-Well, okay. I do have a question I wanted to ask you for many years. Actually, have you ever seen a UFO, a ship, and knew that it wasn't from the Air Force or anyone?
+Well, okay. I do have a question I wanted to ask you for many years. Actually, have you ever seen a UFO, a ship, and knew that it wasn't from the Air Force or anyone in the United States?
 
 [02:09:09] Neil deGrasse Tyson:  
 So I've seen, as is true with most astronomers, particularly those who began as amateur astronomers, as I did. And amateur, used in that context, is actually a badge of honor. Amateur astronomers know the night sky better than any other people on Earth, and so the so it's you would never go to an amateur neurosurgeon, right? But if you went to an amateur astronomer, you can guarantee that they'll give you a tour of the night sky. In that capacity, where I'm looking up every night, and I know the sky like the back of my hand enough to tell Jim Cameron that his sky was wrong just on a glance above the sinking Titanic. So that's not special talent. That's a talent that any astronomer would have who was an amateur astronomer.

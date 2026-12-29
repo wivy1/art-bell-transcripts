@@ -1899,7 +1899,7 @@ We're suddenly getting a crackling, weird noise on our phone line. I'll reestabl
 Let's see. Let's get this one out. Research scientist, National Aeronautics and Space Administration, Langley Research Center in Virginia, Art. They decided that on September 12th, let's do a contrail monitoring exercise. The airliners are grounded. Listen to this. Doctor Minnis says only-
 
 [02:01:10] Art Bell:  
-Where to go, William? William. Uh huh. Interesting. Let me see if I can get William Thomas back. Oh brother. Well, gee whiz, folks. Let's try again. Telephone number is a telephone number, right? I'll tell you, the timing of some things is pretty strange. Will we establish the connection here? Hear the crack? Hear the crackling in that? We're going to have to try again here. Let me try this one more time. This is a little weird. Let's see. Sounded like some important information was about to be told. Here we go again.
+Where'd he go? William? William? Uh huh. Interesting. Let me see if I can get William Thomas back. Oh brother. Well, gee whiz, folks. Let's try again. Telephone number is a telephone number, right? I'll tell you, the timing of some things is pretty strange. Will we establish the connection here? Hear the crack? Hear the crackling in that? We're going to have to try again here. Let me try this one more time. This is a little weird. Let's see. Sounded like some important information was about to be told. Here we go again.
 
 [02:02:13] William Thomas:  
 Good evening.

@@ -1667,10 +1667,10 @@ But it's you have another difficult paradox to deal with. If there was interest,
 Yes.
 
 [02:00:52] Dean Radin:  
-You'd have to make a hard decision as to whether or not you want anybody to know about it. The reason why the original program was classified for so long is because the ability or the usefulness of any intelligence gathering mechanism is heavily dependent on whether people are aware of its existence.
+You'd have to make a hard decision as to whether or not you want anybody to know about it. The reason why the original program was classified for so long is because the ability or the usefulness of any intelligence gathering mechanism is heavily dependent on whether people are aware of its existence. So, as soon as-
 
 [02:01:09] Art Bell:  
-So, do you believe that to be as true of remote viewing as it is of other intelligence assets? Really?
+Oh, is- do you believe that to be as true of remote viewing as it is of other intelligence assets? Really?
 
 [02:01:17] Dean Radin:  
 Yes.

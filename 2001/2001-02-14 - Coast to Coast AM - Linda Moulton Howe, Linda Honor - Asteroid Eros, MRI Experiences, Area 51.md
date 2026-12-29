@@ -2546,10 +2546,10 @@ So in other words, there you were for just a couple of minutes, waiting for the 
 Oh yeah, the wonderful whatever that is that I love so much.
 
 [03:31:51] Art Bell:  
-Uh huh. I'm not sure. I really want to know, but
+Uh huh. I'm not sure I really want to know, but whatever it is-
 
 [03:31:53] Caller 16:  
-Whatever it is. No, it feels like it balances something in my brain or something. I'm sorry, but it just feels the sound is what I like. The sound. Okay, I know it's a horrible sound, but I like it.
+No, it feels like it balances something in my brain or something. I'm sorry, but it just feels the sound is what I like. The sound. Okay, I know it's a horrible sound, but I like it.
 
 [03:32:06] Art Bell:  
 A certain vibration too.

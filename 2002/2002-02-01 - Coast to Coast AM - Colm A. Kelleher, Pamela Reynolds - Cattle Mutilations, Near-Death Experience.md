@@ -77,13 +77,25 @@ Well, yeah, they waited for a few days until the whole head and the inside of th
 Yeah, I wonder if the FedEx guy knew what he was carrying.
 
 [00:09:44] Colm Kelleher:  
-Well, it was packed on ice, and it was really, really well packed, so there was no odor, there was no nothing right, nothing unusual.
+Well, it was packed on ice, and it was really, really well packed, so there was no odor,
+
+[00:09:51] Art Bell:  
+Uh-huh.
+
+[00:09:51] Colm Kelleher:  
+there was no nothing,
+
+[00:09:52] Art Bell:  
+Right.
+
+[00:09:53] Colm Kelleher:  
+nothing unusual.
 
 [00:09:54] Art Bell:  
-Okay, so you get cow's head, and
+Okay, so you get cow's head, and then what?
 
 [00:09:57] Colm Kelleher:  
-Then we got cow's head in the mail, and we immediately stuck it into- we've got a minus 85-degree freezer here that we use for that kind of thing, so that we can really make sure that decomposition stops. Because the whole essence of this game is to get in before decomposition happens.
+So we got cow's head in the mail, and we immediately stuck it into- we've got a minus 85-degree freezer here that we use for that kind of thing, so that we can really make sure that decomposition stops. Because the whole essence of this game is to get in before decomposition happens.
 
 [00:10:16] Art Bell:  
 Fresh meat,

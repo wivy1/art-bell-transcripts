@@ -2240,7 +2240,7 @@ What I'd like cleared up is what George Lutz's opinion is of what Kaplan said, w
 All right, George.
 
 [02:33:14] George Lutz:  
-Actually, we can add a new one to that. Someone that calls herself Geraldine DeFeo as well, and I understand. Oh yeah. You know the That he interviewed you recently.
+Actually, you can add a new one to that. Someone that calls herself Geraldine DeFeo as well, and I understand. Oh yeah. You know the That he interviewed you recently.
 
 [02:33:28] Joel Martin:  
 He met me. He and Geraldine did both meet me. That's right.
@@ -2438,7 +2438,7 @@ Hi.
 Hi.
 
 [02:43:24] Caller 4:  
-Lee, I just want- you're obviously right about giving Art the respect he's due. I'm honored that he took my call. I just want to say, Lee, this whole experience is obviously very personal to you. But as I heard, I listened very intently to Art's whole interview with you. I was kind of shocked when he got to the part that you said you and Kathy weren't together anymore. And I was wondering if you can say when you divorced and why, if it had anything to do with this or her turning into an old woman. It just- that just seemed kind of odd.
+Lee, I just want- you're obviously right about giving Art the respect he's due. I'm honored that he took my call. I just want to say, Lee, this whole experience is obviously very personal to you. But as I heard, I listened very intently to Art's whole interview with you. I was kind of shocked when you got to the part that you said you and Kathy weren't together anymore. And I was wondering if you can say when you divorced and why, if it had anything to do with this or her turning into an old woman. It just- that just seemed kind of odd.
 
 [02:43:56] George Lutz:  
 Her turning into an old woman didn't have anything to do with it.

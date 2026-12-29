@@ -2000,10 +2000,10 @@ Yes.
 And there's Japan.
 
 [02:01:25] Art Bell:  
-Yes, but the Chinese are just the Chinese are the
+Yes, but the Chinese are just really-
 
 [02:01:27] Richard C. Hoagland:  
-Ones with the technology.
+The Chinese are the ones with the technology.
 
 [02:01:28] Art Bell:  
 They're not going to listen to one word of politically what we've got to say,

@@ -664,7 +664,7 @@ Oh yes.
 But I've been in deep study. I have to give Lynn Samuels of WABC in New York credit for starting me on this journey. She made some comment on New Year's Eve about founding fathers of the United States and that they weren't Christians and they were deists and I mean and I started looking on I was on the internet at the time.
 
 [01:08:24] Art Bell:  
-He probably said that because there are so many people running around saying that the founding fathers based the whole Constitution on the Bible and religion and all the rest of it.
+She probably said that because there are so many people running around saying that the founding fathers based the whole Constitution on the Bible and religion and all the rest of it.
 
 [01:08:34] Caller 5:  
 This is a Christian nation.

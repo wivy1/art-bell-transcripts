@@ -558,13 +558,13 @@ Well, that's a little worrisome.
 Well,
 
 [01:15:21] Art Bell:  
-So they see it turning off but not on. So, but in
+So they see it turning off but not on.
 
 [01:15:24] Christina L. Hulbe:  
-The natural system, we know it turns back on somehow.
+So, but in the natural system, we know it turns back on somehow.
 
-[01:15:28] Art Bell:  
-Somehow, but it would mean in the short term though that European countries, many of them, would get really, really cold. I mean, it would make such a difference that those countries wouldn't be what they are now with that kind of climate.
+[01:15:27] Art Bell:  
+Somehow. Somehow, but it would mean in the short term though that European countries, many of them, would get really, really cold. I mean, it would make such a difference that those countries wouldn't be what they are now with that kind of climate.
 
 [01:15:42] Christina L. Hulbe:  
 That's true. So it's a thing that we need to develop better models to try to understand. We're increasingly getting the observational data sets that we need to use to develop the models to test the models, and really this is happening in my field. It's happening in many fields of earth science. The amount of data that we have is just increasing by leaps and bounds, and it's really pushing us as modelers to be more accurate, to be more precise. It's giving us better tests. And

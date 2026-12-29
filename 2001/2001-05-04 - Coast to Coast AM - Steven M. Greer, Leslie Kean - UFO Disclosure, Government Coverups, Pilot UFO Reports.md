@@ -38,7 +38,13 @@ Right.
 And the pilots would make a sudden dive or a sudden turn, and passengers would be thrown from their seats. And there were some injuries that happened at this point.
 
 [00:11:49] Art Bell:  
-Well, I think I probably have an answer for that. Uh-huh. It's only in the last, I don't know, decade or so that the airlines have begun to say, "Look, use your seat belts not only when we take off and land, but please keep them buckled while we're in the air," because they say, "You never know when we might hit some turbulence." And so now all of the major carriers advise you to keep your seat belt on all of the time. So if a radical move would have to be made, you would think there would be less injury than back in the, one wants to say, "good old days," when you could just unclip it, relax, have a cigarette, do whatever you were going to. The good old days, I call them, and you can't do that anymore. You stay buckled up right now.
+Well, I think I probably have an answer for that.
+
+[00:11:52] Leslie Kean:  
+Uh-huh.
+
+[00:11:53] Art Bell:  
+It's only in the last, I don't know, decade or so that the airlines have begun to say, "Look, use your seat belts not only when we take off and land, but please keep them buckled while we're in the air," because they say, "You never know when we might hit some turbulence." And so now all of the major carriers advise you to keep your seat belt on all of the time. So if a radical move would have to be made, you would think there would be less injury than back in the, one wants to say, "good old days," when you could just unclip it, relax, have a cigarette, do whatever you were going to. The good old days, I call them, and you can't do that anymore. You stay buckled up right now.
 
 [00:12:41] Leslie Kean:  
 Maybe it's a good thing.

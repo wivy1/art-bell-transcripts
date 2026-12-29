@@ -2847,7 +2847,7 @@ Okay, wasn't it very fast passing?
 Yes.
 
 [02:13:34] James Van Praagh:  
-Because I think the girl even had time to blink her eyes before she was killed. I don't know why, but I feel struck for some reason. I don't know what that means. Struck down. Does it make sense at all?
+Because I don't think the girl even had time to blink her eyes before she was killed. I don't know why, but I feel struck for some reason. I don't know what that means. Struck down. Does it make sense at all?
 
 [02:13:50] Caller 11 (Dave):  
 Well, the it was ruled a suicide.

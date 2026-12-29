@@ -137,10 +137,16 @@ I ran into a girl named Mariah. All week long, I've been in debate of no, don't 
 Ah, go ahead.
 
 [00:24:13] Caller 1 (Chris):  
-And tonight, I ran into the girl I hadn't seen for years, Mariah, who I'd lived with,
+And tonight, I ran into the girl I hadn't seen for years, Mariah-
+
+[00:24:20] Art Bell:  
+Yeah.
+
+[00:24:20] Caller 1 (Chris):  
+Who I'd lived with.
 
 [00:24:21] Art Bell:  
-The original Mariah.
+The original Mariah?
 
 [00:24:22] Caller 1 (Chris):  
 Yeah.
@@ -2207,7 +2213,7 @@ These were actually discovered in a cave in the ground.
 That makes sense.
 
 [01:38:08] Dallas Thompson:  
-Yeah, and they're really amazing, but I wanted to bring up as far as once you get inside, it's a firmament atmosphere, so the air down there is actually it's breathable. But I would say the majority of the population is behind beyond the third dimension. They're dimensional, not physical in the sense. Yeah, and as far as the UFOs and all that good stuff and the aliens and what have you, I have some stories I want to bring up that are amazing. One about the blue orb, and also the metallic orb. But UFOs, aliens are actually they can take any form they need in any particular cycle. For the Hawaiians, it was the Tiki gods. For Egypt, it was the Egyptian gods. For the Aborigines.
+Yeah, and they're really amazing, but I wanted to bring up as far as once you get inside, it's a firmament atmosphere, so the air down there is actually it's breathable. But I would say the majority of the population is behind beyond the third dimension. They're dimensional, not physical in the sense. Yeah, and as far as the UFOs and all that good stuff and the aliens and what have you, I have some stories I want to bring up that are amazing. One about the blue orb, and also the metallic orb. But UFOs, aliens are actually they can take any form they need in any particular cycle. For the Hawaiians, it was the Tiki gods. For Egypt, it was the Egyptian gods. For the Aborigine, it was the-
 
 [01:39:01] Art Bell:  
 What about for the Christians, Dallas?
@@ -2606,10 +2612,16 @@ That's a good question.
 It's a possibility.
 
 [01:51:59] Caller 8:  
-You are the-
+You are-
 
 [01:52:00] Dallas Thompson:  
-Possibility. We've already made contact, so I won't be, you know, the first one. I'm basically just here to be a messenger and just open people's mind to the possibilities of a bigger picture.
+The possibility.
+
+[01:52:01] Caller 8:  
+You are aware-
+
+[01:52:01] Dallas Thompson:  
+But we've already made contact, so I won't be, you know, the first one. I'm basically just here to be a messenger and just open people's mind to the possibilities of a bigger picture.
 
 [01:52:13] Art Bell:  
 But even that said, running into a reptile.
@@ -3206,7 +3218,13 @@ Yeah,
 You know maybe if and I didn't even.
 
 [02:10:41] Art Bell:  
-Well, are you going to on the first trip? Are you going to just scout it out and find the hole, or are you going to take this incredible one-man vehicle, air vehicle into the hole?
+Well, are you going to on the first trip? Are you going to just scout it out and find the hole-
+
+[02:10:48] Dallas Thompson:  
+Well, that depends on-
+
+[02:10:48] Art Bell:  
+Or are you going to take this incredible one-man vehicle, air vehicle into the hole?
 
 [02:10:55] Dallas Thompson:  
 I may do a few fly arounds and then go for it. So and if I just get some aerial views of it, that's good. And it depends with the media that I have. And I want to say real quick, I'm getting thousands of emails from all over the world.

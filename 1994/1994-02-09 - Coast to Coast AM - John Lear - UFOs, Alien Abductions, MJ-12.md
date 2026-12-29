@@ -747,10 +747,10 @@ Well, that's what I'd have to say, John. I didn't know that. You're just telling
 Haig was Deep Throat, and he's the one that torpedoed Nixon. And although Nixon did have some shortcomings, you know, he was he was
 
 [01:11:00] Art Bell:  
-An effective fanbag in many ways
+An effective president in many ways.
 
-[01:11:02] John Lear:  
-On that thing because he wouldn't go along whatever whatever it was. And I don't know what it was, but certainly that was nothing that the press uncovered. They were fed that information, and they were fed it by Haig to Woodward, who worked for Naval Intelligence, so the press has literally uncovered nothing.
+[01:11:01] John Lear:  
+Sandbagged on that thing because he wouldn't go along whatever whatever it was. And I don't know what it was, but certainly that was nothing that the press uncovered. They were fed that information, and they were fed it by Haig to Woodward, who worked for Naval Intelligence, so the press has literally uncovered nothing.
 
 We could take example of the newspapers we have locally, the Las Vegas Sun and the Review-Journal. We have some of the most ignorant reporters working for them, who have absolutely uncovered nothing.
 

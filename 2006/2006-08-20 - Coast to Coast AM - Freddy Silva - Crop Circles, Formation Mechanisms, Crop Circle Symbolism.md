@@ -131,7 +131,13 @@ Yeah, you were interested a few years ago. I'm a treasure hunter.
 Huh.
 
 [00:30:16] Caller 4 (Bob):  
-And I've got your address over in Pahrump, but obviously you've moved. A mile or two. I've got the stuff. I've got the stuff, but I don't think it's going to make it all the way to Manila.
+And I've got your address over in Pahrump, but obviously you've moved.
+
+[00:30:22] Art Bell:  
+A mile or two, yeah.
+
+[00:30:22] Caller 4 (Bob):  
+You said to send you stuff when I've got the stuff. I've got the stuff, but I don't think it's going to make it all the way to Manila.
 
 [00:30:29] Art Bell:  
 Well, when you say you've got the stuff, what specifically is the stuff?

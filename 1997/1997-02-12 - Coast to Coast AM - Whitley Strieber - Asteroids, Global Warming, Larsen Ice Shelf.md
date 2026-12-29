@@ -1234,10 +1234,16 @@ They were threatened with death, boiled in oil by the authorities in order to ex
 All right, caller, thank you. Look, Whitley, here's what I want to say before you respond to that. Why Fatima? Why messages that are held in secret and read by popes, and the word has to leak out? If God wants us to know something really serious is going on. Well, why not make us all aware of it in a way that God- only God could?
 
 [02:01:49] Whitley Strieber:  
-I agree completely. But if mankind is here to make a choice, a free choice, then the question has to remain open. Well, otherwise we can't make a free choice.
+I agree completely. But if mankind is here to make a choice, a free choice, then the question has to remain open.
+
+[02:02:05] Art Bell:  
+Well, in that-
+
+[02:02:05] Whitley Strieber:  
+Otherwise we can't make a free choice. If-
 
 [02:02:07] Art Bell:  
-Fine, then why Fatima? On the other side of the coin, why Fatima? In other words, why influence us at all if we are to be allowed to be our- the guides of our own destiny? Then why try and influence us with little hints hither and yon? Either you know, I'm giving you questions that I know you-
+Okay, fine, then why Fatima? On the other side of the coin, why Fatima? In other words, why influence us at all if we are to be allowed to be our- the guides of our own destiny? Then why try and influence us with little hints hither and yon? Either you know, I'm giving you questions that I know you-
 
 [02:02:28] Whitley Strieber:  
 No, I agree with you completely. I think that it's the same thing that happens in a- when you have a life in the close encounter experience. You find yourself in a situation where you always seem to learn the absolute minimum amount necessary to make you realize that there is a way to do it that works. And I think that the warnings that have been consistent, by the way, the from the Virgin, not only from Fatima but from dozens of other apparitions, some of them equally well documented, have always been the same. That there must be a turning toward something. In other words, there must be prayer. And as he says, the dedication to the Blessed Virgin is a part of that process. Certainly for some people. My response, by the way, to the issue of prayer is this: that there's a very- I was not interested in prayer before I had my- started having close encounters, and I was driven to it by the fact that they were so overwhelming that there was just and so inexplicable. I was left with nothing else to do, and I mean I won't pretend to be a person who has led a life of prayer, but I discovered something interesting about prayer: that if you let yourself, prayer becomes a remarkable pleasure. It is not a chore at all if you open yourself to it. If you let it become a form of companionship, it's an amazing experience, absolutely amazing.

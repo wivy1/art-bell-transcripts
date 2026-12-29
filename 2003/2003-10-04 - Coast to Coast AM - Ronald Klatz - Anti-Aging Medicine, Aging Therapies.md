@@ -1636,7 +1636,19 @@ It's all in your head. And I know that sounds tongue-in-cheek.
 Yeah, a little bit.
 
 [02:05:22] Ronald Klatz:  
-But it is because you are in complete control of how affected you will be by stress. And if you exercise prudent methods-meditation, relaxation, exercise, decent sleep schedule-the effects of stress will be much less than if you do not.
+But it is because you are in complete control of how affected you will be by stress. And if you exercise prudent methods-meditation,
+
+[02:05:34] Art Bell:  
+Yes.
+
+[02:05:34] Ronald Klatz:  
+Relaxation,
+
+[02:05:35] Art Bell:  
+Yes.
+
+[02:05:35] Ronald Klatz:  
+Exercise, decent sleep schedule-the effects of stress will be much less than if you do not.
 
 [02:05:45] Art Bell:  
 Well, and is it true, doctor, that people who are triple A type personalities-I mean, just really going every second-and you know the people as well as I do-are they going to die earlier necessarily?

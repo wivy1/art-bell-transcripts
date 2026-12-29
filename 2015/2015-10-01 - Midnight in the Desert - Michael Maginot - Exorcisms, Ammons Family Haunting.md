@@ -265,7 +265,13 @@ So the incubus is one who would attack a female, and a succubi is one who attack
 All right, Father, we've got to hold it right there. We're at a break, so stand by, and we'll be right back.
 
 [00:46:38] Art Bell:  
-Father Mike Maginot is my guest, and we're about to talk about an exorcism that he did. But a little background, and I think we're almost done with that. There is one thing though that bothers me. The father said that Lucifer kept the light, and I had somebody on this program that talked about UFOs named John Lear, and I guess it'll bother me until the day I die. But John Lear said, "Art, when you die, you're going to see the light, and there's going to be darkness, and you're going to have a choice to make." And he said, "Don't go to the light; it's a trick." That's bothered me ever since I heard it, Father.
+Father Mike Maginot is my guest, and we're about to talk about an exorcism that he did. But a little background, and I think we're almost done with that. There is one thing though that bothers me. The father said that Lucifer kept the light, and I had somebody on this program that talked about UFOs named John Lear, and I guess it'll bother me until the day I die. But John Lear said, "Art, when you die, you're going to see the light, and there's going to be darkness, and you're going to have a choice to make." And he said, "Don't go to the light; it's a trick."
+
+[00:47:23] Michael Maginot:  
+Oh my.
+
+[00:47:24] Art Bell:  
+That's bothered me ever since I heard it, Father.
 
 [00:47:28] Michael Maginot:  
 When you die? No, no. Actually, you want to go to the light.

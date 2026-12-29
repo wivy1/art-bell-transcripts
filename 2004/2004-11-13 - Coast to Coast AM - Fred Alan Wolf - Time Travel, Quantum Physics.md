@@ -808,7 +808,13 @@ Let's say we build a machine.
 People frequently say, "Well, if there's time travel, where are the time travelers?" Right?
 
 [01:19:02] Fred Alan Wolf:  
-Well, let's not worry about all that kind of you know where this bada bada bada bada doo doo data. Let's just talk about building a device and what would we do? How would it work? Okay. If we build one now, okay, and it has it's a box or something, and there's a door,
+Well, let's not worry about all that kind of you know where this bada bada bada bada doo doo data. Let's just talk about building a device and what would we do? How would it work?
+
+[01:19:11] Art Bell:  
+Okay.
+
+[01:19:11] Fred Alan Wolf:  
+If we build one now, okay, and it has it's a box or something, and there's a door,
 
 [01:19:17] Art Bell:  
 Right.

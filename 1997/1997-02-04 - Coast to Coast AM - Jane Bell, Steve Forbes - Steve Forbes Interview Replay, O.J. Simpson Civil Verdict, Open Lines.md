@@ -2661,12 +2661,21 @@ Yeah, they would. Some of them flew. Look, I don't want to. I don't want to give
 Oh. Well, what they would do is they would you know they would launch these things and they'd Set it up so that the they put little soldiers on them, you know, little soldiers, and they blow up, you know, way up or something like this. They were always doing stuff like that, and I just thought it was so, so odd.
 
 [01:54:12] Art Bell:  
-What I called fun as a young adult, and now as an adult even, and I still enjoy it. Today we call terrorism. Really? Oh, well, I
+What I called fun as a young adult, and now as an adult even, and I still enjoy it. Today we call terrorism.
+
+[01:54:22] Caller 39 (Gina):  
+Really?
+
+[01:54:22] Art Bell:  
+You know, they'd send in the FBI or something.
 
 [01:54:23] Caller 39 (Gina):  
-Had I had it wasn't actually a UFO experience, but I got the idea of what the mothership in my mind would look like, and that was New Year's Day, because I live a block north of the parade route on Colorado Boulevard,
+Well, you know, I had a- I had, um, it wasn't actually a UFO experience, but I got the idea of what the mothership in my mind would look like, and that was New Year's Day, because I live a block north of the parade route on Colorado Boulevard.
 
-[01:54:38] Caller 39 (Gina):  
+[01:54:39] Art Bell:  
+Mm-hmm.
+
+[01:54:40] Caller 39 (Gina):  
 And I watched that stealth bomber go over.
 
 [01:54:44] Art Bell:  

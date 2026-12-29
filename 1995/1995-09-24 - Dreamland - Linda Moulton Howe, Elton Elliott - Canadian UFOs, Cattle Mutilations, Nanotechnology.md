@@ -1228,10 +1228,10 @@ Then you have a super race.
 Well, what you have is you have a future in which science fiction writers are in big trouble because we write characters that are knowable to the audiences today. And how do you write logically about a character like that who's smarter than you are?
 
 [01:31:00] Art Bell:  
-Well, again, let let me drag you back a little bit. If you can make if you could get the blind to see, right? Then you could take somebody like me and you could put something in the optic nerve that would allow me to see in the infrared spectrum,
+Well, again, let let me drag you back a little bit. If you can make if you could get the blind to see, right? Then you could take somebody like me and you could put something in the optic nerve that would allow me to see in the infrared spectrum, or-
 
 [01:31:13] Elton Elliott:  
-Or something that would allow you to see into the infrared, into the ultraviolet. I would presume all along the electromagnetic spectrum. Absolutely, absolutely. You would you would be for instance in terms of in terms of information in terms of information transfer, you take something that's directly connected, directly connected to your mind. Have that piece of information leave your brain, have it disassembled, have it have it travel at light speed to another part of, say, of the galaxy. Even have it reassembled, correlate information, come back to your mind.
+We could, we- something that would allow you to see into the infrared, into the ultraviolet. I would presume all along the electromagnetic spectrum. Absolutely, absolutely. You would you would be for instance in terms of in terms of information in terms of information transfer, you take something that's directly connected, directly connected to your mind. Have that piece of information leave your brain, have it disassembled, have it have it travel at light speed to another part of, say, of the galaxy. Even have it reassembled, correlate information, come back to your mind.
 
 [01:31:54] Art Bell:  
 What are how far might we be, Elton? From and this is the analogy I used last week. I can take information on my hard drive and transfer it in a very short amount of time to another hard drive. That's a massive amount of information. What would stop us eventually from taking the contents of a human mind in essence, in essence, copying them,

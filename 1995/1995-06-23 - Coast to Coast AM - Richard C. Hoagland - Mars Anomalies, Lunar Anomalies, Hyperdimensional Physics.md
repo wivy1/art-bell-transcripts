@@ -2852,8 +2852,11 @@ Let's say you had all the money to march to Washington and have a big press conf
 [02:28:29] Richard C. Hoagland:  
 Is this a numbers game?
 
-[02:28:30] Richard C. Hoagland:  
-Well, remember, it only takes one white crow to prove all crows aren't black.
+[02:28:30] Art Bell:  
+Well, I-
+
+[02:28:31] Richard C. Hoagland:  
+Remember, it only takes one white crow to prove all crows aren't black.
 
 [02:28:34] Art Bell:  
 Yeah, I know.

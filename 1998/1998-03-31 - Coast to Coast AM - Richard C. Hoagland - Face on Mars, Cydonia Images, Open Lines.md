@@ -2405,7 +2405,13 @@ Yes, Mr. Hoagland, I heard you talking about Santiago, Chile, electrogravitic ma
 Well, in the Masonic tradition, thirty third degree is the highest degree possible. It kind of opens the door to the inner sanctum of secrets. In terms of the physics, the hyperdimensional model, which is where I think all the secret society stuff stems from, in terms of ancient handed down information, 33 is a number of turns in the tetrahelix model of DNA, which is why it was important in the beginning. The DNA is kind of like an antenna that decodes information from higher dimensions into three dimensions, and basically sets the parameters for whatever organism is going to be produced. The 33 is a number of turns in a given length of that code, which defines who we are as human beings.
 
 [03:24:31] Art Bell:  
-All right, Richard, we're coming to the end of the program. Amazing. Uh huh. Not really. It went quite quickly. Very contentious. Very interesting. And I hope the audience got a lot out of it. Now you've got materials which you're now promising to autograph,
+All right, Richard, we're coming to the end of the program.
+
+[03:24:34] Richard C. Hoagland:  
+Amazing.
+
+[03:24:35] Art Bell:  
+Uh huh. Not really. It went quite quickly. Very contentious. Very interesting. And I hope the audience got a lot out of it. Now you've got materials which you're now promising to autograph,
 
 [03:24:45] Richard C. Hoagland:  
 I will autograph the books. Yes, it's the least I can do. At this defining moment in history.

@@ -1844,7 +1844,13 @@ We've actually seen some really dramatic temperature changes. One instance, I be
 All right. Well, this one was also recorded in a cemetery, and this was interesting because both Barbara and Roger had been in their vehicle at this time, and Barbara had her tape recorder on her, and then her husband had put his in the back of their truck, and you'll hear Roger in this say, "I've been hearing noises," referring to his tape recorder's wheels turning. He can hear them squeaking. And this woman comes in and just says, "Horrific."
 
 [01:54:10] Art Bell:  
-Horrific. Okay, let's see if we've got that. Horrific indeed. I just don't know if I like this. I'm going to be honest with you. I don't know if I like this. All right, a number of people want to know what kind of processing you use after you pick this from tape. In other words, you no doubt have to sit and listen to hours of tape, and you find something you know is anomalous, a word not said by any of you, then how is that processed?
+Horrific?
+
+[01:54:11] Brendan Cook:  
+Mm-hmm.
+
+[01:54:11] Art Bell:  
+Okay, let's see if we've got that. Horrific indeed. I just don't know if I like this. I'm going to be honest with you. I don't know if I like this. All right, a number of people want to know what kind of processing you use after you pick this from tape. In other words, you no doubt have to sit and listen to hours of tape, and you find something you know is anomalous, a word not said by any of you, then how is that processed?
 
 [01:54:51] Brendan Cook:  
 Well, I mean it's actually fairly simple. What we'll do is once we find something we question as an EVP, we upload it, extract it from the tape onto the computer, transfer it to a WAV file, and we use Cool Edit. It's just it's the easiest thing to use, and that'll basically give you everything that you need to know about the voice. It'll give you statistics, frequency, everything. And from there, if we go to post it on the site, we'll downsample it so it's a small file size and everyone can download it. Or if we're say using it for a radio show, we re-sample it and transfer it to a CD.

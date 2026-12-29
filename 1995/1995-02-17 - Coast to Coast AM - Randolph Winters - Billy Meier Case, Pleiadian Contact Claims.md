@@ -957,7 +957,25 @@ I saw a triangle craft. I saw one up close. It scared the hell out of me.
 Did it?
 
 [01:16:32] Art Bell:  
-Randolph? Yes, I saw it here in Nevada, not far from where I live. My wife saw it as well. Mhm. It was without question something that either we have and we haven't told anybody about, or it was from elsewhere. It did not fly. It floated. Mhm. It floated about 150 feet above me. It was close enough on a full, near- nearly a full-moon night that I could see the substance of the craft. Mhm. And I watched it float right over me, and I watched it float right out across the valley. It's the only sighting I've ever had, and I'd swear on a stack of Bibles that it was true. I saw one of those, Randolph. I don't know what the hell it was, but it was nothing we presently have that I know about.
+Randolph? Yes, I saw it here in Nevada, not far from where I live. My wife saw it as well.
+
+[01:16:38] Randolph Winters:  
+Mhm.
+
+[01:16:39] Art Bell:  
+It was without question something that either we have and we haven't told anybody about, or it was from elsewhere. It did not fly. It floated.
+
+[01:16:48] Randolph Winters:  
+Mhm.
+
+[01:16:48] Art Bell:  
+It floated about 150 feet above me. It was close enough on a full, near- nearly a full-moon night that I could see the substance of the craft.
+
+[01:16:57] Randolph Winters:  
+Mhm.
+
+[01:16:57] Art Bell:  
+And I watched it float right over me, and I watched it float right out across the valley. It's the only sighting I've ever had, and I'd swear on a stack of Bibles that it was true. I saw one of those, Randolph. I don't know what the hell it was, but it was nothing we presently have that I know about.
 
 [01:17:14] Randolph Winters:  
 Well, know that, you know, in your neck of the woods out there we've got Dreamland and we are experimenting with some things. And I don't know the shape of the aurora and the craft, but we're playing with. It might have been a gray device.

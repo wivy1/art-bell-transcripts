@@ -2119,10 +2119,16 @@ Regarding the military man claiming that a clone committed a crime.
 Ah yes.
 
 [02:02:05] Caller 16:  
-If he got caught, then wouldn't that make him not the ultimate killing machine? Just getting caught.
+If he got caught, then wouldn't that make him not the ultimate killing machine? Just getting caught?
 
 [02:02:15] Art Bell:  
-Not claiming though that he is the ultimate killing machine. He's claiming that his clone, which he says, was designed to be the ultimate killing machine.
+Well, he-
+
+[02:02:17] Caller 16:  
+You get caught, you can't-
+
+[02:02:18] Art Bell:  
+He's not claiming though that he is the ultimate killing machine. He's claiming that his clone, which he says, was designed to be the ultimate killing machine.
 
 [02:02:31] Caller 16:  
 Exactly.

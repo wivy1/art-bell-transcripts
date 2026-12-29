@@ -1880,7 +1880,7 @@ Do you know what a mezzaluna is?
 No.
 
 [02:08:31] Caller 27:  
-Okay, a mezzaluna is a bladed instrument used in cooking. It's a half moon with an L-shaped handle on top. Sharpen to a very, very, extremely sharp.
+Okay, a mezzaluna is a bladed instrument used in cooking. It's a half moon with an L-shaped handle on top. Sharpened to a very, very, extremely sharp edge.
 
 [02:08:46] Art Bell:  
 All right. What? Okay. How does that bear on anything?

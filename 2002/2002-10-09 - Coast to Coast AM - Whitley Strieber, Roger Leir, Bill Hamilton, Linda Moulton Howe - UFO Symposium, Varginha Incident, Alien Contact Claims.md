@@ -98,7 +98,19 @@ Well, close to it. I'm in the suburbs.
 Okay.
 
 [00:27:38] Caller 2:  
-They have the PD, the LAPD, has a microphone system spread out all over this vast, wide area, tied into a computer system, so that when a gangbanger caps off a shot, the computers triangulate from all these microphones exactly where the shot came from, within like 5 feet of the spot.
+They have the PD, the LAPD, has a microphone system spread out all over this vast, wide area,
+
+[00:27:45] Art Bell:  
+Really?
+
+[00:27:45] Caller 2:  
+Tied into a computer system, so that when a gangbanger caps off a shot,
+
+[00:27:50] Art Bell:  
+Yeah.
+
+[00:27:50] Caller 2:  
+The computers triangulate from all these microphones exactly where the shot came from, within like 5 feet of the spot.
 
 [00:27:58] Art Bell:  
 God, that's really interesting.

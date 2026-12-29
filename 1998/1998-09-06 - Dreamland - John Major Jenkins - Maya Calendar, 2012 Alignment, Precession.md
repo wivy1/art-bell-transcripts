@@ -350,7 +350,7 @@ Well, they were challenged to interpret it, and I think the interpretation is so
 Right.
 
 [00:36:28] John Major Jenkins:  
-And we know that the December solstice sun is the rebirth point of the solar year. Then, when that rebirth point in our local solar year conjuncts and joins up with the source point in the sky, the interpretation, straightforward from that is that this is a very, very rare and amazing event, and bodes some kind of transformative event for life on Earth.
+And we know that the December solstice sun is the rebirth point of the solar year. Then, when that rebirth point in our local solar year conjuncts and joins up with the source point in the sky, the interpretation, you know, fairly straightforward from that is that this is a very, very rare and amazing event, and bodes some kind of transformative event for life on Earth.
 
 [00:36:59] Art Bell:  
 With that, I can certainly understand that, but I can't understand how they would predict that great change would occur when they had never gone through it, unless they were projecting it based on change they saw in the shorter cycles. So how were they doing that?

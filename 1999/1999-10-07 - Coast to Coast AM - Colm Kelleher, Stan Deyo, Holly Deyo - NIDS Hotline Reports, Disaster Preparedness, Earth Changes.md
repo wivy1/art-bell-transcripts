@@ -665,7 +665,13 @@ They likened it to a self-inflicted lobotomy.
 Okay, I might have some comments on that, but I'll hold them back.
 
 [01:07:30] Stan Deyo:  
-You know, Holly's put in her book. I think did you put that meteorite strike map in your book? Yeah. Okay. In the book, she's got a picture of where all the known major meteorite strikes have hit the planet. And while we were researching what we're talking about for the November possible event, we pulled that map up and we're having a look at it. And I said, "Gosh, look at this! Look at where all of the majority of these craters are. They're in the northern hemisphere.
+You know, Holly's put in her book. I think did you put that meteorite strike map in your book? Yeah, what was that?
+
+[01:07:36] Holly Deyo:  
+Yep.
+
+[01:07:37] Stan Deyo:  
+Yeah. Okay. In the book, she's got a picture of where all the known major meteorite strikes have hit the planet. And while we were researching what we're talking about for the November possible event, we pulled that map up and we're having a look at it. And I said, "Gosh, look at this! Look at where all of the majority of these craters are. They're in the northern hemisphere.
 
 [01:07:57] Art Bell:  
 Right.

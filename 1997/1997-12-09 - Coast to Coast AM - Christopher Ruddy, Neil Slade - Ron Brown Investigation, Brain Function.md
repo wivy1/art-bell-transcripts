@@ -410,10 +410,10 @@ And there needed to be that. That's why the X-rays are so critical in a case lik
 In the pelvis area. And so, in other words, obviously in the chest and the pelvis, somewhere a bone or a large a portion of our lower anatomy could have stopped the bullet.
 
 [00:35:10] Christopher Ruddy:  
-Well, sure. I mean, the flesh and all of that does slow the bullet considerably. For it to get as far as the pelvis is very unusual. Usually, it goes about 15 to 20 inches. So it should have been somewhere in the neck or chest or somewhere like that. It could also have exited the body and created a small exit wound out of an armpit or in the crotch or something like that. You have to look, and Cogswell claims that they didn't really look carefully. I don't think they wanted to find something.
+Well, sure. I mean, the flesh and all of that does slow the bullet considerably. For it to get as far as the pelvis is very unusual. Usually, it goes about 15 to 20 inches. So it should have been somewhere in the neck or chest or somewhere like that. It could also have exited the body and created a small exit wound out of an armpit or in the crotch or something like that. You have to look, and Cogswell claims that they didn't really look carefully. I don't think they wanted to find something they didn't want to find.
 
 [00:35:40] Art Bell:  
-That's astounding, Chris. You're going to have a press conference later today, Washington time. Where and when?
+That's stunning. You know, that's astounding, Chris. You're going to have a press conference later today, Washington time. Where and when?
 
 [00:35:50] Christopher Ruddy:  
 Well, at 11:15 in the morning at the Willard Hotel, downtown Washington. And basically, what I'm going to do is show on videotape the various slides that Cogswell has been showing on the Brown case, and with it play a recording of an interview I did by telephone with him, where he explained what the various images mean, and indicate just as he would in one of his lectures. Now it's only open to members of the press that have credentials, and no cameras are allowed. And of course, a lot of the photos are extremely graphic of the body and graphic crash scenes, and so people should, any press that are coming, obviously discretion is advised.

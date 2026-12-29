@@ -1373,10 +1373,10 @@ No, no. Did they have the equivalent of space barf bags?
 I don't recall it. We did.
 
 [01:44:53] Art Bell:  
-Particularly bad news in a space suit, I suppose. Right.
+Particularly bad news in a space suit, I suppose.
 
-[01:44:57] Edgar Mitchell:  
-Yeah, we had ways to handle it, but frankly, I don't remember now.
+[01:44:56] Edgar Mitchell:  
+Right. Yeah, we had ways to handle it, but frankly, I don't remember now.
 
 [01:45:04] Edgar Mitchell:  
 I never had [unclear].

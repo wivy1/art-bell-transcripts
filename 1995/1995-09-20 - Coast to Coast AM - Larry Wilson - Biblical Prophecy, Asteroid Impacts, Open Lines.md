@@ -2245,34 +2245,34 @@ Oakland Raider guy and a San Diego Charger went to a sports bar last weekend, an
 You're kidding.
 
 [03:06:06] Caller 26:  
-Found that rather disgusting story. True. But I wanted to.
+I found that rather disgusting story true. But I wanted to see if-
 
 [03:06:11] Art Bell:  
-A minute! Wait a minute!
+The O- wait a minute! Wait a minute!
 
 [03:06:12] Caller 26:  
 Yeah,
 
 [03:06:13] Art Bell:  
-The Oakland Raider bit off the Charger's ear.
+The Oakland Raider bit off the Charger's ear?
 
 [03:06:16] Caller 26:  
-Yeah, earlobe. Earlobe.
+Lobe.
+
+[03:06:17] Art Bell:  
+Oh, lobe.
+
+[03:06:17] Caller 26:  
+Yeah, earlobe.
 
 [03:06:18] Art Bell:  
-Yeah,
+Earlobe?
 
 [03:06:18] Caller 26:  
-And
-
-[03:06:18] Art Bell:  
-They
-
-[03:06:18] Caller 26:  
-They
+Yeah, and they, they reattached-
 
 [03:06:19] Art Bell:  
-Reattached. Are you serious?
+Are you serious?
 
 [03:06:20] Caller 26:  
 Yeah, I'm serious. Unbelievable, isn't it? Well, see, you're a Raider fan, so I say that with a grain of salt, so to speak. You know.

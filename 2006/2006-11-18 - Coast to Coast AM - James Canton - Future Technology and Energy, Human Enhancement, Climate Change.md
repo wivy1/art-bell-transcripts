@@ -271,10 +271,10 @@ Absolutely, I mean.
 But we're the only ones. Talk to any one of the remote viewers, and they say, "Oh no, no, no, no! There's no program going on now." So
 
 [00:34:59] Caller 6 (Kathy):  
-Yeah, I believe him. I do. And people really open up to me. It's very interesting, but there, I believe him. And he made a couple references. He didn't give me anything in detail, but he'll be coming back, so I'll be able to get more information. I don't try to
+Yeah, I believe him. I do. And people really open up to me. It's very interesting, but there, I believe him. And he made a couple references. He didn't give me anything in detail, but he'll be coming back, so I'll be able to get more information. I don't try to over-
 
 [00:35:15] Art Bell:  
-Look. If this is somebody really in the know, hon, you get a hold of me, `artbell@mindspring.com`, and let me interview him. I really would like to interview somebody who knows what they're talking about on the subject. Can you do that for me?
+Well, look. If this is somebody really in the know, hon, you get a hold of me, `artbell@mindspring.com`, and let me interview him. I really would like to interview somebody who knows what they're talking about on the subject. Can you do that for me?
 
 [00:35:29] Caller 6 (Kathy):  
 Will do. Will do. Thanks for taking my call, Art.
