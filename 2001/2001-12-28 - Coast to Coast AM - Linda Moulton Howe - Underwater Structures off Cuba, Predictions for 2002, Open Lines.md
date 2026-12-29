@@ -1291,10 +1291,16 @@ Well, I got the candles out and got the compass and did all the what I thought w
 Yeah.
 
 [01:30:08] Caller 11 (Kathy):  
-And the next day, I was talking to my neighbor. She says, "By the way, did you notice that it's snowed in Hawaii?" I said, "No, I didn't hear about that." So I went back the next night. Now it's four days before Christmas, and got out the candles and did the same ritual. And I won't tell you what the ritual is. Most people know what it is, and I could have swore I had everything in the right direction. And then Buffalo happened, and we didn't get anything here in Woodbridge, New Jersey, in Central New Jersey, nothing. And it just kept going. And now I'm wondering: should I get out the candles and say stop, or I saw this poor guy, Art?
+And the next day, I was talking to my neighbor. She says, "By the way, did you notice that it's snowed in Hawaii?" I said, "No, I didn't hear about that." So I went back the next night. Now it's four days before Christmas, and got out the candles and did the same ritual. And I won't tell you what the ritual is. Most people know what it is, and I could have swore I had everything in the right direction. And then Buffalo happened, and we didn't get anything here in Woodbridge, New Jersey, in Central New Jersey, nothing. And it just kept going. And now I'm wondering: should I get out the candles and say stop? Or I saw this poor guy, Art.
 
 [01:30:42] Art Bell:  
-You probably you know what? With your record so far, you better quit.
+You probably-
+
+[01:30:43] Caller 11 (Kathy):  
+And he must have been-
+
+[01:30:44] Art Bell:  
+No, you know what? With your record so far, you better quit.
 
 [01:30:47] Caller 11 (Kathy):  
 I better quit.

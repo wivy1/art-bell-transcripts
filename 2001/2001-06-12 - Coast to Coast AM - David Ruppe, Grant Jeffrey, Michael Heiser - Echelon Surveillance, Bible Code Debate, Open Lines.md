@@ -203,7 +203,19 @@ You know, if you go outside at night, like now, but all within an hour of sunset
 David Ruppe. That's R-U-P-P-E. If you want to do a search at `abcnews.com` and see what he has written, a reporter he is for `ABCNews.com`, and we were talking about the nature sort of Echelon and what it looks at, and I wonder if it's fair to say that our economy is national security. It's another way to put it.
 
 [00:33:13] David Ruppe:  
-Right. Okay. So, well, yeah, the debate in Europe is over whether we're using it to spy on their companies or not, and what came out of a recent report that the European Parliament put out was the allegation that Echelon is being used specifically to target European persons, companies for non intelligence. Read that as economic know that's something we've denied. But there's an interesting thing here. If you go to the NSA website, you'll find a definition of the term "foreign intelligence," which they give on the site. It's in their FAQs.
+Right. Okay. So, well, yeah, the debate in Europe is over whether we're using it to spy on their companies or not, and what came out of a recent report that the European Parliament put out was the allegation that Echelon is being used specifically to target European persons, companies for non-intelligence (read that as economic)
+
+[00:33:44] Art Bell:  
+Read-
+
+[00:33:44] David Ruppe:  
+motivations. And-
+
+[00:33:48] Art Bell:  
+Well, aren't-
+
+[00:33:48] David Ruppe:  
+You know, that's something we've denied. But there's an interesting thing here. If you go to the NSA website, you'll find a definition of the term "foreign intelligence," which they give on the site. It's in their FAQs.
 
 [00:33:59] Art Bell:  
 What does it include?
@@ -1153,13 +1165,19 @@ Well, inspiration also involves writers using sources too. For instance, Luke in
 Actually, I'm not sure I'm satisfied. I got the answer to the question: Who originally wrote the Bible?
 
 [02:05:49] Michael Heiser:  
-Well, I thought Grant did a good job answering that.
+Well, I thought Grant did a good job answering that. It wasn't-
 
 [02:05:53] Art Bell:  
 So it was no single person?
 
 [02:05:54] Michael Heiser:  
-No, it's no single person. I can tell you the modern Scholarly view, which is, I guess, is that around 450 B.C., roughly in the lifetime of Ezra the scribe, and a book of the Bible is named after him. He was a real historical person. Most rabbis would say that it was during Ezra's time that all the manuscript data was gathered. And when I say manuscript data, I mean the pages of the individual books. If I can use a modern term like page instead of scroll, and Ezra supervised the final editing and collation and getting it into a good readable form for posterity. So that you know, if you want to put somebody at the head of a process like that, that's what most
+No, it's no single person.
+
+[02:05:56] Grant Jeffrey:  
+Forty-some people.
+
+[02:05:57] Michael Heiser:  
+I can tell you the modern Scholarly view, which is, I guess, is that around 450 B.C., roughly in the lifetime of Ezra the scribe, and a book of the Bible is named after him. He was a real historical person. Most rabbis would say that it was during Ezra's time that all the manuscript data was gathered. And when I say manuscript data, I mean the pages of the individual books. If I can use a modern term like page instead of scroll, and Ezra supervised the final editing and collation and getting it into a good readable form for posterity. So that you know, if you want to put somebody at the head of a process like that, that's what most
 
 [02:06:42] Art Bell:  
 And this was excuse me, 500 BC. 450 BC.

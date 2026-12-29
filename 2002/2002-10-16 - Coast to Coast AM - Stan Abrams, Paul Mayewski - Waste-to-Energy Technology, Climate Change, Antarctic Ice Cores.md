@@ -236,10 +236,10 @@ All of them.
 Fairly quickly. Yes.
 
 [00:18:41] Art Bell:  
-All of them.
+All of them, really.
 
 [00:18:42] Stan Abrams:  
-Really. And they go away. There's nothing left. We take the steel out of it. And my chief engineer, Brian Culvey, did a cheat sheet for me today, and did some things that are astounding. This 27-megawatt plant that's going to burn close to 20 million tires a year, produces the same emissions per year per hour that 80 automobiles would produce driving down the road.
+And they go away. There's nothing left. We take the steel out of it. And my chief engineer, Brian Culvey, did a cheat sheet for me today, and did some things that are astounding. This 27-megawatt plant that's going to burn close to 20 million tires a year, produces the same emissions per year per hour that 80 automobiles would produce driving down the road.
 
 [00:19:07] Art Bell:  
 Wow,

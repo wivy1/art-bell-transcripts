@@ -188,16 +188,16 @@ The main story is-
 And the weather changed!
 
 [00:30:33] Art Bell:  
-The rock came down. In fact, we're going to be talking about extinctions at the top of this hour, and we'll certainly talk about this aspect of it. You know, I know what school you're from, that there is no global warming. It's all ridiculous. We couldn't possibly, try as we might, harm the earth. And you know what? I agree with that assessment. My point: try as we might, we can't harm the earth. It's not the earth I'm worried about. It's all of us on the earth. Now, what's the major distinction? Whether we- you know, we're not going to destroy the Earth.
-
-[00:31:09] Caller 2:  
-I agree with you.
-
-[00:31:10] Art Bell:  
-But if we destroy our ability to continue to live on the Earth, what's the difference?
+The rock came down. In fact, we're going to be talking about extinctions at the top of this hour, and we'll certainly talk about this aspect of it. You know, I know what school you're from, that there is no global warming. It's all ridiculous. We couldn't possibly, try as we might, harm the earth. And you know what? I agree with that assessment. My point: try as we might, we can't harm the earth. It's not the earth I'm worried about. It's all of us on the earth. Now, what's the major distinction? Whether we- you know, we're not going to destroy the Earth. I agree with you. But if we destroy our ability to continue to live on the Earth, what's the difference?
 
 [00:31:16] Caller 2:  
-Well, I agree with that point of view. Good. What I don't buy with the global warming and all of that is the staticism of the planet of life in general. There's no static. Everything is in change. It goes from warm to hot, to cold. Everything changes. If it's one thing that's constant, it's change.
+Well, I agree with that point of view.
+
+[00:31:19] Art Bell:  
+Good.
+
+[00:31:19] Caller 2:  
+What I don't buy with the global warming and all of that is the staticism of the planet of life in general. There's no static. Everything is in change. It goes from warm to hot, to cold. Everything changes. If it's one thing that's constant, it's change.
 
 [00:31:38] Art Bell:  
 Right or wrong. Okay. But in the end, if it changes so that it makes Earth uninhabitable for humans, then the argument doesn't much matter because-

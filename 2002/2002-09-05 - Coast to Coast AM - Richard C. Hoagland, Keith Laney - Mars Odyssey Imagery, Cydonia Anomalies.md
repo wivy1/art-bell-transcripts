@@ -1262,7 +1262,13 @@ Yeah.
 The image you're so blown away about, the one where you can look like basically L.A.
 
 [00:48:35] Art Bell:  
-Yeah. Right. Yeah.
+Yeah.
+
+[00:48:35] Richard C. Hoagland:  
+Right?
+
+[00:48:35] Art Bell:  
+Yeah.
 
 [00:48:36] Richard C. Hoagland:  
 I want to say two things about it. Look at number one. You see the decorrelated color version on the left.
@@ -1520,7 +1526,7 @@ How do you know it's him?
 Because Dr. Christensen emailed to us, acknowledged that Noel Gorelick is who this guy is.
 
 [00:56:34] Keith Laney:  
-He admitted it to me too.
+He admitted it to me too, Art.
 
 [00:56:35] Art Bell:  
 Okay.
@@ -1844,7 +1850,13 @@ Yeah.
 This is a little peculiar, wouldn't you say, Art?
 
 [01:11:57] Art Bell:  
-Yes, I would. Okay. I would say, how can you be really certain you're not dealing with somebody who, in fact, did set you up?
+Yes, I would.
+
+[01:11:59] Richard C. Hoagland:  
+Okay.
+
+[01:11:59] Art Bell:  
+I would say, how can you be really certain you're not dealing with somebody who, in fact, did set you up?
 
 [01:12:07] Richard C. Hoagland:  
 That's what we're here to find out, aren't we?

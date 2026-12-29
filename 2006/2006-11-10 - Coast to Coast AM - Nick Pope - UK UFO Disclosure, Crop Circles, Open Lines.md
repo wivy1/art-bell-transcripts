@@ -178,10 +178,28 @@ Right?
 As opposed to Nevada, so it was kind of a prevailing wind situation.
 
 [00:34:21] Caller 2 (Ted):  
-Well, wasn't there that big controversy too with Utah, with those famous movie stars that all died of cancer, filming that one movie in southern Utah, where they think the soil was contaminated, like well, there's a controversy about Agnes Moorehead.
+Well, wasn't there that big controversy too with Utah, with those famous movie stars that all died of cancer,
+
+[00:34:27] Art Bell:  
+Oh, yes.
+
+[00:34:27] Caller 2 (Ted):  
+Filming that one movie in southern Utah, where they think the soil was contaminated, like,
+
+[00:34:32] Art Bell:  
+Well, there's a controversy just about-
+
+[00:34:33] Caller 2 (Ted):  
+John Wayne, Agnes Moorehead.
 
 [00:34:35] Art Bell:  
-Yes, yes, not just movie stars, not just movie stars, sir, but a lot of people who lived in that part of Utah.
+Yes, yes, not just movie stars,
+
+[00:34:36] Caller 2 (Ted):  
+Starred in one of those famous movies.
+
+[00:34:37] Art Bell:  
+Not just movie stars, sir, but a lot of people who lived in that part of Utah.
 
 [00:34:43] Caller 2 (Ted):  
 Huh. I'm just curious whether in the Nevada they've done the same type of testing.
@@ -1160,11 +1178,11 @@ Excuse me. I continue to wage the war against media pornography, corruption, and
 [02:20:24] Art Bell:  
 See, that's why your woman ran away. That's why Edna split in the first place, JC, is because of that attitude.
 
-[02:20:32] J.C.:  
-Corrupted by your pornographers.
+[02:20:29] J.C.:  
+Listen, Edna split because she was corruptized by your pornografizers.
 
 [02:20:34] Art Bell:  
-Oh, sure.
+Oh, sure she was.
 
 [02:20:35] J.C.:  
 That's why she ran away, is because she had her fragile little woman mind corrupted by pornography.
@@ -1233,7 +1251,7 @@ I know it is. I know.
 I hate to agree with you, but that is certainly a possibility. But if you look up into the night sky, I doubt you do it very regularly. How can you, but not imagine there's life up there, J.C.?
 
 [02:22:38] J.C.:  
-People should be outside at night. They should be indoors.
+People shouldn't be outside at night. They should be indoors.
 
 [02:22:40] Art Bell:  
 Indoors,
@@ -1437,7 +1455,13 @@ Okay. Anyway, on the Iraq thing, I want to split up into two sections here. You 
 Well, he used them. We know he had chemical weapons. He used them against the Kurds. So right, we know that
 
 [02:33:24] Caller 15 (Kevin):  
-In his own people. In the, I remember one as a military reading the tests, reading reports on it. It was Soviet made. There's even a movie about this. He tried to build the largest cannon in the world. There's a movie made in America about it.
+In his own people. In the, I remember one as a military reading the tests, reading reports on it. It was Soviet made. There's even a movie about this. He tried to build the largest cannon in the world.
+
+[02:33:35] Art Bell:  
+That's correct.
+
+[02:33:35] Caller 15 (Kevin):  
+There's a movie made in America about it.
 
 [02:33:38] Art Bell:  
 Yeah, but the fact of the matter is, we're in Iraq now.

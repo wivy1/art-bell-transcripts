@@ -646,10 +646,10 @@ Yeah, thank you.
 Okay, my friend, take care. Way up north, we're into open lines tonight, except for our entity attack line.
 
 [00:43:05] Art Bell:  
-Good morning, everybody. Want to remind you, we're reserving the first-time caller line for people who have been attacked by some sort of entity, physically attacked by some sort of entity. Otherwise, call one of the other lines, open lines. Back into the night we go. Open lines, wildcard line. You are on the air. Hello. Yes.
+Good morning, everybody. Want to remind you, we're reserving the first-time caller line for people who have been attacked by some sort of entity, physically attacked by some sort of entity. Otherwise, call one of the other lines, open lines. Back into the night we go. Open lines, wildcard line. You are on the air. Hello.
 
-[00:43:33] Caller 8 (Ronald):  
-Good evening, Art.
+[00:43:32] Caller 8 (Ronald):  
+Yes, good evening, Art.
 
 [00:43:34] Art Bell:  
 Good evening. Where are you, sir?
@@ -2215,7 +2215,13 @@ So it was a cosmetically perfect attack.
 Yes, sir. And she did not feel no pain, and while it was happening, but she could tell that it had been plucked because of the sensitivity she had felt in the morning.
 
 [01:52:21] Art Bell:  
-Wow. Yeah. What did she conclude from this? Out of curiosity,
+Wow.
+
+[01:52:21] Caller 20:  
+Yeah.
+
+[01:52:21] Art Bell:  
+What, what did she conclude from this, out of curiosity?
 
 [01:52:26] Caller 20:  
 She what we might have thought what we were thinking that was some type of female spirit who was real, if you might say vain, and had a problem with my mom's eyebrows.
@@ -2386,7 +2392,13 @@ Okay.
 All right. Well, listen. Thank you very, very much for the call. East of the Rockies, you're on the air. Good morning.
 
 [01:59:04] Caller 22:  
-Hello there. Hi. How you doing?
+Hello there.
+
+[01:59:05] Art Bell:  
+Hi.
+
+[01:59:05] Caller 22:  
+How you doing?
 
 [01:59:06] Art Bell:  
 All right, sir. Where are you?
@@ -2419,10 +2431,16 @@ I know. I will wait.
 Hold on one second.
 
 [01:59:22] Art Bell:  
-Yes, I'll wait. Very important that actually you have your radio near your phone so that you can immediately turn it off because of the delay. Hello. Yes, sir. Go right ahead. Okay.
+Yes, I'll wait. Very important that actually you have your radio near your phone so that you can immediately turn it off because of the delay.
+
+[01:59:30] Caller 22:  
+Hello.
+
+[01:59:31] Art Bell:  
+Yes, sir. Go right ahead.
 
 [01:59:32] Caller 22:  
-Yeah, you know, I'm calling about the streetlight phenomenon that I've experienced in my life for over about 12 years now.
+Okay. Yeah, you know, I'm, I'm calling about the streetlight phenomenon that I've experienced in my life for over about 12 years now.
 
 [01:59:43] Art Bell:  
 They go off as you approach.

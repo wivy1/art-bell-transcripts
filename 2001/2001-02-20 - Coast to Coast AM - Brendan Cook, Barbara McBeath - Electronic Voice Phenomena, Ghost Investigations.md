@@ -563,7 +563,13 @@ All right. This one, we had been called to do an invest- or an investigation by 
 You mean the Fox TV network?
 
 [00:39:38] Brendan Cook:  
-Yes. Okay. And so we're in there. We're doing our investigation, and in this clip, you'll hear a young child's voice, and you can tell it's a child. He says it's dark in here. But what's interesting is the lights had just been turned on at the time he says this.
+Yes, uh-huh.
+
+[00:39:38] Art Bell:  
+Okay.
+
+[00:39:39] Brendan Cook:  
+And so we're in there. We're doing our investigation, and in this clip, you'll hear a young child's voice, and you can tell it's a child. He says it's dark in here. But what's interesting is the lights had just been turned on at the time he says this.
 
 [00:39:53] Art Bell:  
 It's dark in here. All right, let's see what we've got.
@@ -2066,7 +2072,13 @@ That's what I was thinking. We have recorded French. We've recorded Spanish, and
 Makes the most sense to me. All right, caller, there you are. And for the previous caller, KTOK is in Oklahoma City, and in Tulsa, it's KQLL. That's KQLL in Tulsa. All right, east of the Rockies, you're on the air with the Ghost folks.
 
 [01:52:29] Caller 3 (Dan):  
-Hello. Yes, this is Dan, and I'm calling from Joplin today. I have a couple of questions. Have you ever thought of going to the grave of someone that you knew when they were physically alive was blind, and then bringing a piece of Braille that you had not had read to you, and asked the ghost to read that Braille?
+Hello. Yes, this is Dan, and I'm calling from Joplin today.
+
+[01:52:32] Art Bell:  
+Hi, Dan.
+
+[01:52:32] Caller 3 (Dan):  
+I have a couple of questions. Have you ever thought of going to the grave of someone that you knew when they were physically alive was blind, and then bringing a piece of Braille that you had not had read to you, and asked the ghost to read that Braille?
 
 [01:52:53] Art Bell:  
 Ooh, that's a weird one.
@@ -2078,7 +2090,13 @@ No, but that's a good thing to try. I have not known anyone that was blind, and 
 Do you ever get recordings that are greater than a sentence or a couple of words?
 
 [01:53:19] Barbara McBeath:  
-Yes. Yeah, we do. We've got a couple. Most of the time, well, we've gotten some. We played some sentences here.
+Yes.
+
+[01:53:21] Brendan Cook:  
+Yeah, we do. We've got a couple.
+
+[01:53:24] Barbara McBeath:  
+Most of the time, well, we've gotten some. We played some sentences here.
 
 [01:53:29] Art Bell:  
 Yes.
@@ -2180,7 +2198,13 @@ I mean we had been doing that way before we ever saw the movie.
 Oh well, I know that. Well, I mean, did it like cause you to take alert and go, wait a minute?
 
 [01:57:27] Brendan Cook:  
-Yeah, it was interesting. In fact, another movie that deals with it is The Changeling. Okay, I've never seen has the same kind of thing happen in it.
+Yeah, it was interesting. In fact, another movie that deals with it is The Changeling.
+
+[01:57:32] Caller 4 (Josh):  
+Okay, I've never seen-
+
+[01:57:33] Brendan Cook:  
+It has the same kind of thing happen in it.
 
 [01:57:35] Art Bell:  
 Yeah, but nothing quite affected me like The Sixth Sense. They really managed-

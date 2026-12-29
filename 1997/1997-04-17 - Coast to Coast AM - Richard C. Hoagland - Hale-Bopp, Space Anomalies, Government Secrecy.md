@@ -386,7 +386,13 @@ No, that's what it comes down to. I use the comparison with the old Man from U.N
 Yep,
 
 [00:48:24] Richard C. Hoagland:  
-And you'd pull the third coat hanger from the left, and you'd go down in the secret elevator, and there you were with control and Mister whatever his name was, I forget, Napoleon Solo's boss. All right, it is turning out from reports we got in from all over the country and reports you got that we tripped over, we uncovered the tip of an iceberg here that is frankly much richer than I would have imagined. Because it turned out there were honest Old Navy stores that didn't have a darn idea what the heck anybody was talking about. Right. And then there were the other kind.
+And you'd pull the third coat hanger from the left, and you'd go down in the secret elevator, and there you were with control and Mister whatever his name was, I forget, Napoleon Solo's boss. All right, it is turning out from reports we got in from all over the country and reports you got that we tripped over, we uncovered the tip of an iceberg here that is frankly much richer than I would have imagined. Because it turned out there were honest Old Navy stores that didn't have a darn idea what the heck anybody was talking about.
+
+[00:48:56] Art Bell:  
+Right.
+
+[00:48:57] Richard C. Hoagland:  
+And then there were the other kind.
 
 [00:48:59] Art Bell:  
 Who probably would have liked to have strangled Richard C. Hoagland if they could have found him.
@@ -797,7 +803,13 @@ Let me tell you something I know of, Richard. Evidence. There is a 50-year anniv
 Isn't that a little early? Well, it was July, wasn't it?
 
 [01:21:09] Art Bell:  
-Anyway, it's beginning, so that's not my point. Bear with me, and I'll connect the dots for you. Okay. That event was to be sponsored by some very major, U.S. companies. After the Heaven's Gate incident, those companies canceled their sponsorship. Now the event goes on, nevertheless, but there was one major effect that just occurred.
+Anyway, it's beginning, so that's not my point. Bear with me, and I'll connect the dots for you.
+
+[01:21:18] Richard C. Hoagland:  
+Okay.
+
+[01:21:19] Art Bell:  
+Um, that event was to be sponsored by some very major, U.S. companies. After the Heaven's Gate incident, those companies canceled their sponsorship. Now the event goes on, nevertheless, but there was one major effect that just occurred.
 
 [01:21:40] Richard C. Hoagland:  
 There was, as I said, supposed to be a favorable major piece in the Washington in motion before heaven's gate. Afterwards, the piece or pieces-I think there were two of them-turned into a very different reportage and was portrayed before.
@@ -893,10 +905,10 @@ Right.
 And remember Newton's first three laws. You know, first law: body in motion tends to remain in motion or at rest unless acted upon by an external force. Right. Right. Meaning, if I sail a film can across a cabin of the shuttle or the Apollo capsule, it will go until it hits the wall.
 
 [01:28:29] Art Bell:  
-Right. Right.
+Right.
 
 [01:28:29] Richard C. Hoagland:  
-It won't stop in midair and decide. Oh, I'm going to go this way,
+Right? It won't stop in midair and decide. Oh, I'm going to go this way,
 
 [01:28:33] Art Bell:  
 Unless it meets an equal and opposing force.
@@ -1589,10 +1601,25 @@ When there's no relative motion of the camera and the phosphor relative to the o
 No, I understand the reasoning.
 
 [02:06:58] Richard C. Hoagland:  
-Well, I want the audience who's not seen this to get very clearly in mind that when they see this video, which will be provided through Enterprise shortly in the next hopefully you know couple three weeks or maybe two weeks at the outside studio time we have to book and all that. Sure. They're going to be boggled. And if that is only a precursor, remember that was shot back in December.
+Well, I want the audience who's not seen this to get very clearly in mind that when they see this video, which will be provided through Enterprise shortly in the next hopefully you know couple three weeks or maybe two weeks at the outside studio time we have to book and all that.
+
+[02:07:14] Art Bell:  
+Sure.
+
+[02:07:15] Richard C. Hoagland:  
+Um, they're going to be boggled. And if that is only a precursor, remember that was shot back in December.
+
+[02:07:20] Art Bell:  
+Mm-hmm.
 
 [02:07:21] Richard C. Hoagland:  
-Who knows what's going on upstairs? Who knows why the shuttle that went up on a 16-day mission a few days ago suddenly came down? I mean, we discussed at that time that maybe there were other reasons than broken fuel cells, and I still think that it was rather interesting that they came down so quickly, but not as quickly as one would imagine in terms of an emergency. They came down within four days when the solar flare that was predicted was going to hit.
+Who knows what's going on upstairs? Who knows why the shuttle that went up on a 16-day mission a few days ago?
+
+[02:07:28] Art Bell:  
+Yes.
+
+[02:07:28] Richard C. Hoagland:  
+Suddenly came down? I mean, we discussed at that time that maybe there were other reasons than broken fuel cells, and I still think that it was rather interesting that they came down so quickly, but not as quickly as one would imagine in terms of an emergency. They came down within four days when the solar flare that was predicted was going to hit.
 
 [02:07:53] Art Bell:  
 Okay.
@@ -2423,10 +2450,10 @@ I'm sorry.
 Real TV, right?
 
 [03:06:36] Art Bell:  
-Real TV, yes. Right.
+Real TV, yes.
 
 [03:06:37] Caller 3 (Boris):  
-So I sent a tape to them, I talked to the folks, and they called me back and said, "Unfortunately, we cannot accept it right now because we don't have a have much interest for your vote."
+Right. So I sent a tape to them, I talked to the folks, and they called me back and said, "Unfortunately, we cannot accept it right now because we don't have much interest for UFOs."
 
 [03:06:47] Art Bell:  
 All right. Well, if you will send it to me, I will show some interest and watch it and pass it on to other people. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
@@ -2480,7 +2507,7 @@ Okay. Yeah. The radio's on, so I thought, and I didn't.
 Turn it off.
 
 [03:07:59] Caller 5:  
-Oh yeah. Okay. I turn it off. Okay. I have something interesting that, well, it might interest you guys. I'm from Auburn, Washington.
+Oh yeah. Okay. I turned it off. Okay. Um, I have something interesting that, well, it might interest you guys. I'm from Auburn, Washington.
 
 [03:08:08] Art Bell:  
 Yes.

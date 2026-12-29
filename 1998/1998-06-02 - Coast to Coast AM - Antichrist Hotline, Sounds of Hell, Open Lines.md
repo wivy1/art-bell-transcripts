@@ -5050,7 +5050,19 @@ Yes.
 You know, I don't think the Antichrist is going to call you-not the true Antichrist.
 
 [03:15:41] Art Bell:  
-Well, now, now, see, there's no way you can know that, though, is there?
+Well-
+
+[03:15:43] Caller 52:  
+On your-
+
+[03:15:44] Art Bell:  
+Now, now, see, there's no-
+
+[03:15:45] Caller 52:  
+On your line.
+
+[03:15:46] Art Bell:  
+There's no way you can know that, though, is there?
 
 [03:15:47] Caller 52:  
 Yes, there is.

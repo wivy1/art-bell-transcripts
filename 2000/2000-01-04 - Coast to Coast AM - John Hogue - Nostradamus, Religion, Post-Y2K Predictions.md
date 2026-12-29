@@ -1510,7 +1510,7 @@ Now, this is a fragment of some scripture. This is Goebbels' stuff. It's right t
 I don't have a problem with the with Goebbels' not liking or not liking astrology. I just wondered if you would were aware that the Allies had changed some of them and distributed a portion of material.
 
 [02:18:02] John Hogue:  
-Well, as I said, as like the anti Hitler stuff. If you had read my six books on Nostradamus, you would know that I've spoken extensively about this, and I'd certainly be more interested in your criticisms if you had actually read my work, because.
+Well, as I said, as like the anti Hitler stuff. If you had read my six books on Nostradamus, you would know that I've spoken extensively about this, and I'd certainly be more interested in your criticisms if you had actually read my work, because it's obvious that you haven't.
 
 [02:18:20] Art Bell:  
 So, but however. However, for propaganda purposes, it is so.

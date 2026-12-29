@@ -1516,14 +1516,23 @@ I got to add something very personal. My fiancé and I are getting married in Ga
 [02:06:04] Art Bell:  
 Yeah, I don't think any of us will ever forget.
 
+[02:06:06] William R. Forstchen:  
+I gotta take a deep breath now.
+
 [02:06:07] Art Bell:  
-Yeah, what a night!
+Yeah.
+
+[02:06:08] William R. Forstchen:  
+Yeah.
+
+[02:06:08] Art Bell:  
+What a night, huh?
 
 [02:06:09] William R. Forstchen:  
 Michelle, God bless you. Thank you.
 
-[02:06:12] Art Bell:  
-All right, let's move on. George on Skype, you're on the air with the professor. Hi.
+[02:06:11] Art Bell:  
+Mm-hmm. All right, let's move on. George on Skype, you're on the air with the professor. Hi.
 
 [02:06:18] Caller 6 (George):  
 Hey guys.

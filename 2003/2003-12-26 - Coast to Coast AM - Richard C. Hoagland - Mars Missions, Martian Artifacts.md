@@ -89,10 +89,16 @@ Infotainment, I call it.
 But exactly, but you can't tell the difference.
 
 [00:09:48] Art Bell:  
-Well, even on the network news shows, it's hard to tell the difference anymore, Richard.
+Well, you -
+
+[00:09:49] Richard C. Hoagland:  
+In many cases.
+
+[00:09:49] Art Bell:  
+Even on the network news shows, it's hard to tell the difference anymore, Richard. Really.
 
 [00:09:53] Richard C. Hoagland:  
-Really, this is not the network of my friend Walter anymore.
+This is not the network of my friend Walter anymore.
 
 [00:09:56] Art Bell:  
 No, it isn't. All right, let's dig in now. Beagle. I mean, you know, I'm calling this a curse, Richard. Two thirds or better of the stuff that we or anybody else sends to Mars gets, I don't know, doesn't work, gets crashes into something, blows up, hits an extraterrestrial craft, or see that's a flu hanging on, folks, or something happens. I mean, it's a curse.
@@ -305,7 +311,13 @@ But this would be a high-level decision. I mean, the assumption is no, no, no.
 You're talking about a competing group within the system that doesn't agree that we should now be made aware of this.
 
 [00:19:44] Art Bell:  
-Yes, well, but Richard, for them to be aware of what is there and have and by nature or by necessity rather, they would have had to have kept that secret from us. That for them to be aware of it in the first place means they're pretty highly placed because they had inside information about what's really on Mars.
+Yes, well, but -
+
+[00:19:45] Richard C. Hoagland:  
+And do their damnedest to make sure we're not.
+
+[00:19:45] Art Bell:  
+But, but Richard, for them to be aware of what is there and have and by nature or by necessity rather, they would have had to have kept that secret from us. That for them to be aware of it in the first place means they're pretty highly placed because they had inside information about what's really on Mars.
 
 [00:20:05] Richard C. Hoagland:  
 Yeah, but why do you say they have to be highly placed in the NASA system?
@@ -1646,7 +1658,13 @@ Yeah.
 And this kind of took Ross aback, because obviously he had never really come up against this idea that you could divide, you know, human beings in those different eras to different places. The Bible does not specifically exclude that kind of approach. It turned out from those that are textual biblical scholars like Heiser and like Flynn. So, look, if you're interested in this dialogue, which we started in October, and you want to help us, what I want to do is to frankly get a lot of people in this audience to get these tapes and then send copies to various universities around the country, and churches, and theological groups, and prayer groups, and whomever, and have us invited on the road to go and speak on this subject with other people from other faiths, from other denominations, from you know, ultimately I want to include Islam in this. I want to include the Jewish community. I want to have this discussion joined as to what this means at the most fundamental spiritual level when we confront the fact that the human species is a lot grander and has had a most astonishing history that up until now has been kept either by design or by accident.
 
 [01:35:44] Art Bell:  
-Richard, why would our Martian origins make us grander than if you took the literal meaning of Genesis?
+Richard, why -
+
+[01:35:45] Richard C. Hoagland:  
+From most of us.
+
+[01:35:46] Art Bell:  
+Why would our Martian origins make us grander than if you took the literal meaning of Genesis?
 
 [01:35:58] Richard C. Hoagland:  
 Well, I'm speaking now directly to what the data is saying. For someone to build an inhabited structure a mile on a side, 2 miles long,

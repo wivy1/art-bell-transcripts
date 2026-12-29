@@ -4234,7 +4234,13 @@ No, actually, he did not.
 No pearls of wisdom. Oh, we've lost her. The old estrogen switch. Ah, darn. All right, east of the Rockies, you're on the air. Hello.
 
 [02:53:42] Caller 31:  
-Hello. Hello. How are you today?
+Hello.
+
+[02:53:43] Art Bell:  
+Hello.
+
+[02:53:45] Caller 31:  
+How are you today?
 
 [02:53:46] Art Bell:  
 Well, reasonable.
@@ -4330,10 +4336,10 @@ All right.
 Well, listen. Thank you very much. And hold on to something firm back there in Ohio.
 
 [02:56:08] Caller 31:  
-All right. We'll do.
+All right. Will do. Thank you.
 
 [02:56:09] Art Bell:  
-Thank you. Right. Take care. West of the Rockies. You're on the air. Hello.
+Right. Take care. West of the Rockies. You're on the air. Hello.
 
 [02:56:12] Caller 32:  
 Hey, Art. How you doing?

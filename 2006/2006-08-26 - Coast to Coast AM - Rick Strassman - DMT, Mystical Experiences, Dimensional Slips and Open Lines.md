@@ -224,10 +224,10 @@ Felt like it was such an important blessing for you at that time. I was just so 
 You have no idea.
 
 [00:33:35] Caller 5 (Jackie):  
-I'm sure. I just feel it in my heart that it's perfect. But I just wanted to share that with you and to tell you how much I enjoyed your program over the years, and I love listening to the cat stories because I'm a new cat person, and I'm on my third generation with you know the children of the children of the children. So I.
+I'm sure. I just feel it in my heart that it's perfect. But I just wanted to share that with you and to tell you how much I enjoyed your program over the years, and I love listening to the cat stories because I'm a new cat person, and I'm on my third generation with you know the children of the children of the children. So I'm learning about cats.
 
 [00:33:55] Art Bell:  
-Well, then by now, you too could have saved the CIA all that money, and told them that cats were not going to stroll up to the appointed two people and sit there and monitor a conversation. That's just not a cat.
+Well, then you too, by now, you too could have saved the CIA all that money, and told them that cats were not going to stroll up to the appointed two people and sit there and monitor a conversation. That's just not a cat.
 
 [00:34:09] Caller 5 (Jackie):  
 Right. Well, anyway, that's basically - And then also, I had an opportunity to talk to my Dish provider recently, and I talked to a girl, and her name is Chicky, and so she's in Manila, and she didn't know that you were there, so she was going to tune in to your program, and she told me like three times, "My name is Chicky." I go, "Okay."
@@ -774,7 +774,19 @@ No, I've never tried either of those. But I'd be very - I'm curious to know what
 Have you ever done any psychedelic?
 
 [01:18:45] Caller 12 (Rod):  
-I've done my fair share of some. I would say, yeah, I have, and it's. Okay, well, and I think they're really introspective, and there's a lot of things that your guest was talking about that just you know it opens something, and that's all you can say. That -
+I've done my fair share of some.
+
+[01:18:47] Art Bell:  
+Uh-huh.
+
+[01:18:47] Caller 12 (Rod):  
+I would say, yeah, I have, and it's - I think they're mind-blowing.
+
+[01:18:49] Art Bell:  
+Okay, well.
+
+[01:18:50] Caller 12 (Rod):  
+And I think they're really introspective, and there's a lot of things that your guest was talking about that just you know it opens something, and that's all you can say, is that your mind is open -
 
 [01:19:00] Art Bell:  
 Okay, well, try and describe to me what it opened.

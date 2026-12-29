@@ -546,7 +546,7 @@ I assume it was an entity or a ghost, you know. But I'm not a big ghost believer
 And another incident that I had that this one's really brief. I'll make it really brief. There was a lightning strike out one day during a storm out in front of my house. The lightning was really - it was a loud crash - and I ran out of the room, scared, you know, out of my wits. But before I ran out of the room, a small piece of the lightning - I forget what they call it - the physics of lightning - a small piece of lightning came off and hit the lamp in the room. So I ran out on all fours. The next day, I went in that room to replace a light bulb because the lamp needed one.
 
 [00:34:59] Art Bell:  
-I'm sure.
+I'm sure it did.
 
 [00:34:59] Caller 6 (Tony):  
 No lights. So I went and got a light bulb and went up to put it on. There was no light in the room. Nobody was home that day. The light bulb fell out of my hand, hit the ground. I saw it. There was enough light coming in from the other room to where I could see the light bulb bounce a few feet. So I went and I looked for it. Couldn't find it. Got a flashlight. Looked through it for two, three hours. I looked for it. There was two radiators in there. I looked under them. Everything. There was no furniture in there because we were remodeling.

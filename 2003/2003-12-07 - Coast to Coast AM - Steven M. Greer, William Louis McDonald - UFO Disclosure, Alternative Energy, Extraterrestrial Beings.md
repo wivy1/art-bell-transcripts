@@ -1019,13 +1019,19 @@ Yeah, true. I don't want anybody to think that Ray.
 I talked to him, and I know damn well he was sincere at the time. Whatever it was, he thought he had his hands on the real McCoy.
 
 [01:52:30] William Louis McDonald:  
-Well, that
+Well, that funny-
 
 [01:52:30] Art Bell:  
 No question about it.
 
 [01:52:31] William Louis McDonald:  
-That funny organ that you saw where a liver would be. Yeah. The initial shots.
+That funny organ that you saw where a liver would be
+
+[01:52:33] Art Bell:  
+Yeah.
+
+[01:52:34] William Louis McDonald:  
+In the initial shots.
 
 [01:52:35] Art Bell:  
 Yes.

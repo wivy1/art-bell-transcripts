@@ -2468,7 +2468,13 @@ Oh no! Don't do that.
 I don't think I have that sound effect.
 
 [02:39:48] Caller 20 (Barbara Carroll):  
-Okay. Lucky for you. Anyway, my name is Barbara Carroll. That's my internet name. Yes. And I have never tried cloud busting, although I've been busted by a cloud more than once. But I mostly wanted to talk about the corruption in the mental health community and the Social Security SSI people and local judiciary that sustains it. And I've had a bit.
+Okay. Lucky for you. Anyway, my name is Barbara Carroll. That's my internet name.
+
+[02:39:53] Art Bell:  
+Yes.
+
+[02:39:54] Caller 20 (Barbara Carroll):  
+And I have never tried cloud busting, although I've been busted by a cloud more than once. But I mostly wanted to talk about the corruption in the mental health community and the Social Security SSI people and local judiciary that sustains it. And I've had a bit.
 
 [02:40:21] Art Bell:  
 You know what the trouble is, sir?
@@ -2705,10 +2711,16 @@ Yeah, and it's obviously defying the ocean current around it, which would take a
 Absolutely.
 
 [02:52:25] Art Bell:  
-So it's really bizarre. Wow! Very cool. Oh, so and anyway, you just wanted to confirm you were the one, huh?
+So it's really bizarre.
+
+[02:52:27] Caller 23 (Craig Stein):  
+Wow! Very cool.
+
+[02:52:28] Art Bell:  
+Oh, so and anyway, you just wanted to confirm you were the one, huh?
 
 [02:52:32] Caller 23 (Craig Stein):  
-Yeah, I wanted to know if-
+Yeah, I wanted to know if you agree with me.
 
 [02:52:34] Art Bell:  
 Yeah, I read. Sure, I read. Yeah, absolutely, I read your email and checked it out myself.
@@ -2873,7 +2885,13 @@ Extinguished. No voltage.
 No voltage. I'm talking kind of in a country zone here, so my phone line ain't the best.
 
 [02:57:30] Art Bell:  
-Well, sounds pretty good compared to a lot I hear. Really. Where are you actually?
+Well, sounds pretty good compared to a lot I hear.
+
+[02:57:32] Caller 26:  
+Really?
+
+[02:57:32] Art Bell:  
+Where are you actually?
 
 [02:57:34] Caller 26:  
 I'm calling on the outskirts of Portland, Oregon, out in a place called Scappoose.
@@ -2930,10 +2948,10 @@ And it's really depressing. And before I had my illness, I worked quite a number
 Well, it's not beyond me. Thank you. Did he get the loan?
 
 [02:59:40] Caller 26:  
-Yeah.
+Yeah. Oh, of course he got the loan.
 
-[02:59:40] Art Bell:  
-Oh, of course he got the loan. That's what I figured. Yeah. Thank you very much. That's right. How could he do that? Oh, don't be silly. Of course he could do that. Based on the number of procedures he was expected to perform, there are expectations, folks, and genou, they're met. It's the whole system. I'm not. I don't know if I would be as quick to condemn it as Patch is, but you know, I mean, he's right. This caller is right, and so I'm not surprised the doctor got the loan, because the expectation clearly is: yes, he'll perform those procedures, or if not more, and yes, he will make at least that much money first year out. And then just wait till you see what happens after that. Is big money, boy. Big medicine is big money. West of the Rockies, you're on the air. Hello.
+[02:59:41] Art Bell:  
+Yeah, that's what I figured. Yeah. Thank you very much. That's right. How could he do that? Oh, don't be silly. Of course he could do that. Based on the number of procedures he was expected to perform, there are expectations, folks, and generally they're met. It's the whole system. I'm not. I don't know if I would be as quick to condemn it as Patch is, but you know, I mean, he's right. This caller is right, and so I'm not surprised the doctor got the loan, because the expectation clearly is: yes, he'll perform those procedures, or if not more, and yes, he will make at least that much money first year out. And then just wait till you see what happens after that. Is big money, boy. Big medicine is big money. West of the Rockies, you're on the air. Hello.
 
 [03:00:37] Caller 27 (Luke):  
 Howdy. This is Luke in Carson City.

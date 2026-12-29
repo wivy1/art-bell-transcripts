@@ -713,7 +713,13 @@ Stopped her heart.
 They took the top of her head off, and then rotated the table so that she was upside down, and they drained all the blood from her body.
 
 [01:31:14] Art Bell:  
-All the blood out of her body. That's right. So obviously, then everything's shut down. Brainwave flat.
+All the blood out of her body.
+
+[01:31:16] Raymond Moody:  
+That's right.
+
+[01:31:16] Art Bell:  
+So obviously, then everything's shut down. Brainwave flat.
 
 [01:31:20] Raymond Moody:  
 That's right.

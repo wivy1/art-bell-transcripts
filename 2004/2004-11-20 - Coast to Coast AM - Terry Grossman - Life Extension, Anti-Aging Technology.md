@@ -1382,7 +1382,7 @@ But what happens when they get pneumonia? Do these? I mean, there are certain su
 So you think it would be the foxhole conversion kind of deal? Say one thing now, but if it came right down to it, "Give me that liver," or whatever.
 
 [02:02:01] Terry Grossman:  
-Exactly, and you know the question is, who'd want to live to be 120 anyway? And the answer is, just ask anybody who's 119. So really,
+Exactly, and you know the question is, who'd want to live to be 120 anyway? And the answer is, just ask anybody who's 119. So really, when you-
 
 [02:02:11] Art Bell:  
 Is that really true? I mean, I know that it sounds good to say that, but is it really, really true, or are a lot of people who are 100 and well, there aren't a lot of people 119. Oldest living person just here died recently, as a matter of fact. But there are people on up there in their 90s or so, and there are a lot of people who say I'm ready to go. Or do you believe that just really honestly isn't true? There aren't people who are ready to go and to be done with life, that that just couldn't be true. Do you really believe that?

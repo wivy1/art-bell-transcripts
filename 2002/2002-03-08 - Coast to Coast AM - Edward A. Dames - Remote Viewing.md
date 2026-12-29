@@ -526,7 +526,13 @@ And I am.
 Why is that again?
 
 [00:45:29] Art Bell:  
-All right. The answer. The answer to the question, Ed, is because you know right now I have some in-laws that are pregnant. They're having twins. Ed, going to have twins, they don't want to know whether it's a boy or a girl. You know, they. I mean, you can do the amniocentesis, find out real quick. And in fact, all you got to do is ask them. They've already done it, really, with twins, and they'll just tell you what you're going to have. But they don't want to know. And and so that's why Ed. I there there are a lot of things I would like to know, or I would pursue about myself and my future, but I don't want to know. I would I would want to know, for example, when I'm going to die, but I don't want to know. That's the answer.
+All right.
+
+[00:45:30] Edward A. Dames:  
+You think it will change you?
+
+[00:45:30] Art Bell:  
+The answer. The answer to the question, Ed, is because you know right now I have some in-laws that are pregnant. They're having twins. Ed, going to have twins, they don't want to know whether it's a boy or a girl. You know, they. I mean, you can do the amniocentesis, find out real quick. And in fact, all you got to do is ask them. They've already done it, really, with twins, and they'll just tell you what you're going to have. But they don't want to know. And and so that's why Ed. I there there are a lot of things I would like to know, or I would pursue about myself and my future, but I don't want to know. I would I would want to know, for example, when I'm going to die, but I don't want to know. That's the answer.
 
 [00:46:18] Edward A. Dames:  
 Actually, that that's something really that's that pushes the envelope to as far capabilities. So we we it's that difficult for us to do anyway.

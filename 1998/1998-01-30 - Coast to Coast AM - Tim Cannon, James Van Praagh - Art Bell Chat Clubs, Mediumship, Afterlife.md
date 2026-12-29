@@ -1268,10 +1268,10 @@ All right.
 Hi, James. I'm Ryan. I found out about you through my mother, who saw you on CNN. But I've recently been very involved with your website. I was just in the chat room, and they said James is on the radio.
 
 [01:20:06] James Van Praagh:  
-Oh, really? Yeah.
+Oh, really?
 
-[01:20:08] Caller 1 (Ryan):  
-People are all.
+[01:20:07] Caller 1 (Ryan):  
+Yeah. People are all talking about it. They're all excited.
 
 [01:20:08] James Van Praagh:  
 I've read a lot of people on my website.
@@ -2048,13 +2048,25 @@ Good friend of mine.
 East of the Rockies, you're on the air with James Van Praagh. Good morning.
 
 [01:50:38] Caller 10 (Tommy):  
-Ah, good morning, Mister Bell. Hi. Hi, it's Tommy from Brooklyn.
+Ah, good morning, Mister Bell.
+
+[01:50:39] Art Bell:  
+Hi.
+
+[01:50:40] Caller 10 (Tommy):  
+Hi, it's Tommy from Brooklyn.
 
 [01:50:41] Art Bell:  
 Yes, sir.
 
 [01:50:41] Caller 10 (Tommy):  
-Hi, Mister Van Praagh. Hi. Hi, how are you?
+Hi, Mister Van Praagh.
+
+[01:50:42] James Van Praagh:  
+Hi.
+
+[01:50:43] Caller 10 (Tommy):  
+Hi, how are you?
 
 [01:50:44] James Van Praagh:  
 Good. How are you?

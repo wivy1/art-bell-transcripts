@@ -588,13 +588,37 @@ I think Will has it down pretty well.
 Will?
 
 [00:59:46] William Thomas:  
-Yeah, we've got it down. The U.S. Department of Agriculture tells us that a biosafety level five, I call it biohazard level five, right, is for labs that, by law, are not allowed on the U.S. mainland because if the diseases there get loose, well, you can imagine the rest. This Plum Island lab was set up in '54, specifically offshore, just 2 miles offshore, with the idea of the prevailing winds blowing out to sea, blowing to the east, away from the mainland. That is how they achieve their bio-level five status. Well, that sounds great, but what about prevailing birds? Prevailing birds fly upwind to the mainland, and storms, by the way, which could cause a power failure and perhaps if the generators fail, negate the negative pressure that keeps these pathogens indoors, those storms blow onshore. Onshore. Oh yes, they come in off the Atlantic and they howl onto the mainland coast, 2 miles away. God.
+Yeah, we've got it down. The U.S. Department of Agriculture tells us that a biosafety level five, I call it biohazard level five, right, is for labs that, by law, are not allowed on the U.S. mainland because if the diseases there get loose, well, you can imagine the rest. This Plum Island lab was set up in '54, specifically offshore, just 2 miles offshore, with the idea of the prevailing winds blowing out to sea, blowing to the east, away from the mainland. That is how they achieve their bio-level five status. Well, that sounds great, but what about prevailing birds? Prevailing birds fly upwind to the mainland, and storms, by the way, which could cause a power failure and perhaps if the generators fail, negate the negative pressure that keeps these pathogens indoors, those storms blow onshore.
 
-[01:01:05] Art Bell:  
-So in other words, a bird, or a storm, or any number of other things could make the idea of having these incredibly dangerous things a couple of miles offshore a joke.
+[01:00:51] Art Bell:  
+Onshore.
+
+[01:00:52] William Thomas:  
+Oh yes, they come in off the Atlantic and they howl onto the mainland coast, 2 miles away.
+
+[01:01:02] Art Bell:  
+God. So in other words, a bird, or a storm, or any number of other things could make the idea of having these incredibly dangerous things a couple of miles offshore a joke.
 
 [01:01:19] William Thomas:  
-These dangerous things are foot and mouth disease, which we haven't seen in the United States, and the rinderpest virus that they've been working on a vaccine successfully at Plum Island. And by the way, injecting human test subjects because some of these animal diseases are transferable to humans. This is a lab that has been cited as Patty will possibly go into some detail for numerous safety violations and accidents. And a doctor Mike Kylie discussing biocontainment and explaining levels one through five at a public function recently emphasized the necessity for upgrading those facilities to maintain the required biosafety. So he discussed they were failing safety inspections. He discussed this publicly. Oh yeah, and he outlined the fact there's a level five. Oh, he and the director, Mr. Torres, in another meeting, openly said, "Oh yes, this is a this is a level five facility." Patty, however, got a different response when she called Plum Island. What did you get, Patty?
+These dangerous things are foot and mouth disease, which we haven't seen in the United States, and the rinderpest virus that they've been working on a vaccine successfully at Plum Island. And by the way, injecting human test subjects because some of these animal diseases are transferable to humans. This is a lab that has been cited as Patty will possibly go into some detail for numerous safety violations and accidents. And a doctor Mike Kylie discussing biocontainment and explaining levels one through five at a public function recently emphasized the necessity for upgrading those facilities to maintain the required biosecurity.
+
+[01:02:01] Art Bell:  
+So he discussed-
+
+[01:02:01] William Thomas:  
+In fact, they were failing safety inspections.
+
+[01:02:04] Art Bell:  
+He discussed this publicly?
+
+[01:02:06] William Thomas:  
+Oh yeah.
+
+[01:02:06] Art Bell:  
+And he outlined the fact there's a level five.
+
+[01:02:08] William Thomas:  
+Oh, he and the director, Mr. Torres, in another meeting, openly said, "Oh yes, this is a this is a level five facility." Patty, however, got a different response when she called Plum Island. What did you get, Patty?
 
 [01:02:25] Patty Doyle:  
 Well, the representative said she never heard of level five, and she had to get back to me. She says, "We'll call you back," and she got in touch with Dr. Kiley. And when she called back, she said, "Oh, he was laughing. There's no level five. We're a level three facility." So then I told her about what I had heard at the meeting, and she said, "Well, you must have misunderstood." And they tried to just put it down.
@@ -856,7 +880,13 @@ Good night.
 All right, Will. We're gonna try. We should try to take some calls from the audience and see what's on their mind. This is gonna really blow a lot of people away, and it's going to make them very uncomfortable. You realize how this scares people.
 
 [01:25:36] William Thomas:  
-I'm very concerned as a journalist, and every time I go on air, Art, I say a little prayer that I speak not to frighten people, but to inform and alarm them. Yes, to the point of taking action. And I want to stress this very strongly tonight, Art. We are just about out of time. Your show talks constantly about the earth changes that are not coming, but are here now. That's right. Y2K is upon us. We are just about out of time. As someone said to me on the phone the other night, we better start taking this seriously. Get together in our families, as communities, raise hell with our elected officials, particularly at the local level, organize citizens' protests. I remind people that November 20th there will be an international protest on chemtrails, centering in New York City Times Square at the New York Times twelve noon. Go to your local media, particularly your television station. Organize chemtrail protests wherever you are located, and get together now and insist on media coverage and government accountability. Time is running out. All right.
+I'm very concerned as a journalist, and every time I go on air, Art, I say a little prayer that I speak not to frighten people, but to inform and alarm them. Yes, to the point of taking action. And I want to stress this very strongly tonight, Art. We are just about out of time. Your show talks constantly about the earth changes that are not coming, but are here now.
+
+[01:26:03] Art Bell:  
+That's right.
+
+[01:26:03] William Thomas:  
+Y2K is upon us. We are just about out of time. As someone said to me on the phone the other night, we better start taking this seriously. Get together in our families, as communities, raise hell with our elected officials, particularly at the local level, organize citizens' protests. I remind people that November 20th there will be an international protest on chemtrails, centering in New York City Times Square at the New York Times twelve noon. Go to your local media, particularly your television station. Organize chemtrail protests wherever you are located, and get together now and insist on media coverage and government accountability. Time is running out. All right.
 
 [01:26:55] Art Bell:  
 Again, I would like to say, anybody in the media, particularly in the media, obviously we want to get the word out. Part of you know, we never know whether what we're saying is completely true or some of it is not completely true. But the only way to get to it is to continue to investigate and get the mainstream media involved. So, if you're in the media and would like information from Will, you can email him at Wilco, W I L C O, at islandnet dot com. That's Wilco at islandnet dot com. Let's try a few calls here. First-time caller line. You're on the air with William Thomas. Hello.
@@ -994,7 +1024,13 @@ I know. I've got it. I've got it.
 Anyway, you answered part of my question with the project HAARP thing. But William, is there anything we can do to protect ourselves against this? Is there anything that we, as the public, can like wear, eat, whatever, to protect ourselves?
 
 [01:34:25] William Thomas:  
-Absolutely. And let's have some good news now. Okay. Good. Yes. Good. Here's the good news. Whatever is being sprayed on us, and we do have a handle on some of these substances, and we've been talking about an encephalitis out on the East Coast. These are not lethal substances to almost all of us with a normally functioning immune system, except for the very elderly. And I'm beginning to suspect that perhaps they are being targeted by governments or even higher placed people concerned about changing demographics and an aging population. That aside, the answer to your question is yes. Ken Alibek, who you'll probably recognize as the former head of the Soviet bio warfare program, defected to the United States in '92, said in an interview recently, that vaccines against bio warfare agents are ineffective and impossible to either concoct or to inoculate a population. He says to protect yourself against bio weapons, you must boost your immune system.
+Absolutely. And let's have some good news now.
+
+[01:34:29] Art Bell:  
+Okay. Good. Yes. Good.
+
+[01:34:29] William Thomas:  
+Here's the good news. Whatever is being sprayed on us, and we do have a handle on some of these substances, and we've been talking about an encephalitis out on the East Coast. These are not lethal substances to almost all of us with a normally functioning immune system, except for the very elderly. And I'm beginning to suspect that perhaps they are being targeted by governments or even higher placed people concerned about changing demographics and an aging population. That aside, the answer to your question is yes. Ken Alibek, who you'll probably recognize as the former head of the Soviet bio warfare program, defected to the United States in '92, said in an interview recently, that vaccines against bio warfare agents are ineffective and impossible to either concoct or to inoculate a population. He says to protect yourself against bio weapons, you must boost your immune system.
 
 [01:35:32] Art Bell:  
 That's right. He also said, I believe, that the U.S. is so far behind the Russians in the work being done. In other words, are working on some sort of inoculation versus what they have to disperse if they want to.
@@ -1321,10 +1357,13 @@ Okay, I'm sorry. I'm listening carefully. Fantastic show,
 Thank you.
 
 [01:56:18] Caller 9 (Dave):  
-This I wanted to comment under letter from the pilot. That sounded correct, and when he referred to takeoff and landing weights, is what he was talking about would be changed by how much fluid you put in the belly. Exactly. Obviously,
+This I wanted to comment under letter from the pilot. That sounded correct, and when he referred to takeoff and landing weights, is what he was talking about would be changed by how much fluid you put in the belly. More fuel.
+
+[01:56:37] William Thomas:  
+Exactly.
 
 [01:56:38] Art Bell:  
-Yes.
+Obviously, yes.
 
 [01:56:42] Caller 9 (Dave):  
 Oh, Art, I love your new twenty-five twenty-five song. I was going about fax and tell you to put that one in permanent.
@@ -1441,7 +1480,19 @@ No, they're emerging from labs.
 Yeah, yeah, emerging from labs.
 
 [02:04:25] Caller 10 (Gord):  
-That's where they're emerging from. If you look at it very closely, they cite Several factors as being dominant in the emerging scenario: the changing global climate, the increase in air traffic, and the disturbance of jungles by man's activity, bringing these things to the surface and whatnot. Now, if you look at that closely, we have Vietnam was a jungle that was severely disturbed, and there's a lot of air traffic out of there. There was no emerging viruses. Very strange. You think they could emerge from Vietnam, but they didn't. I think the reason was they didn't know how to emerge it back then. We didn't hadn't invented the methodology for these viruses to emerge. Certainly, we didn't have any. If you look at the climate climatological thing, all that really is is a shift of a fraction of a degree upwards in average annual temperatures. That's right. Yes, doesn't amount to a environmental change that would allow, say, an AIDS-like virus or a monkey virus or an Ebola virus to exist in say Toronto or northern Finland, and yet you're getting those diseases up there. Now we've always had terrible diseases coming out of jungles, but they don't spread. They people go there, they get them, and they get infected.
+That's where they're emerging from. If you look at it very closely, they cite Several factors as being dominant in the emerging scenario: the changing global climate, the increase in air traffic, and the disturbance of jungles by man's activity, bringing these things to the surface and whatnot. Now, if you look at that closely, we have Vietnam was a jungle that was severely disturbed, and there's a lot of air traffic out of there. There was no emerging viruses. Very strange. You think they could emerge from Vietnam, but they didn't. I think the reason was they didn't know how to emerge it back then. We didn't hadn't invented the methodology for these viruses to emerge. Certainly, we didn't have any. If you look at the climate climatological thing, all that really is is a shift of a fraction of a degree upwards in average annual
+
+[02:05:21] Art Bell:  
+Temperature.
+
+[02:05:21] Caller 10 (Gord):  
+Temperatures.
+
+[02:05:22] Art Bell:  
+That's right. Yes.
+
+[02:05:22] Caller 10 (Gord):  
+Doesn't amount to a environmental change that would allow, say, an AIDS-like virus or a monkey virus or an Ebola virus to exist in say Toronto or northern Finland, and yet you're getting those diseases up there. Now we've always had terrible diseases coming out of jungles, but they don't spread. They people go there, they get them, and they get infected.
 
 [02:05:56] Art Bell:  
 But of course, one might argue we live in the jet age now.
@@ -1555,7 +1606,13 @@ I believe they'll do it, Art. I believe it's also somewhat expensive, and if peo
 All right, wildcard line, you're on the air with William Thomas, and not a lot of time. Hi.
 
 [02:12:29] Caller 14:  
-Yes, good evening, Art. When I was in '68 in the military, green, green, the shamrock on the airplanes was the agency out of Mina, and my daughter has had the worst asthma. I live in the San Francisco Bay Area. She's nearly nearly died from it. She's been hospitalized ever since. In the last year, it has gone off the boards. I know. That's my statement.
+Yes, good evening, Art. When I was in '68 in the military, green, green, the shamrock on the airplanes was the agency out of Mina, and my daughter has had the worst asthma. I live in the San Francisco Bay Area. She's nearly nearly died from it. She's been hospitalized ever since. In the last year, it has gone off the boards.
+
+[02:12:53] Art Bell:  
+I know.
+
+[02:12:54] Caller 14:  
+That's my statement.
 
 [02:12:55] Art Bell:  
 All right. Well, I'll just take it at face value. I know it has. East of the Rockies, you're on the air with William Thomas.

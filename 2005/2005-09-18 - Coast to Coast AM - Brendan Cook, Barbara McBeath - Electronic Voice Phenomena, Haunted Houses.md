@@ -2396,10 +2396,28 @@ Well, as always with you two, it's a pleasure to have you on the air. It's alway
 I sleep real good.
 
 [02:29:46] Art Bell:  
-Do you now? Well, the nature of what we've been hearing tonight wouldn't cause me to sleep well at all if I had to give it a whole lot of thought. So, kind of like a cop who has to forget a lot of bad things that happened to him during the day. I'm going to say goodbye to you two and try to forget some of what I've heard tonight. Listen, thank you both for being here, and we will of course do it again. Okay.
+Do you now? Well, the nature of what we've been hearing tonight wouldn't cause me to sleep well at all if I had to give it a whole lot of thought. So, kind of like a cop who has to forget a lot of bad things that happened to him during the day. I'm going to say goodbye to you two and try to forget some of what I've heard tonight. Listen, thank you both for being here, and-
+
+[02:30:10] Barbara McBeath:  
+Thank you.
+
+[02:30:10] Art Bell:  
+We will of course do it again.
+
+[02:30:12] Brendan Cook:  
+All right.
+
+[02:30:12] Barbara McBeath:  
+Okay.
 
 [02:30:13] Brendan Cook:  
-Take care.
+Take care, Art.
+
+[02:30:13] Art Bell:  
+Have a-
+
+[02:30:13] Barbara McBeath:  
+Good night.
 
 [02:30:14] Art Bell:  
 Have a good night. Take care, everybody. It's been another grand weekend or weekend day for me, and I will see you next Sunday and or at `smeter.net`, whichever comes first. That's it for tonight. It's just an absolute blast to be here with you, and it's what I consider to be I say it many times at the beginning of the show a rare opportunity to share this time with you.

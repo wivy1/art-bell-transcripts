@@ -2865,7 +2865,7 @@ And I started to reach out toward him because it was so just so you know -
 Attractive.
 
 [02:49:53] Caller 18 (Kathy):  
-Irresistible, and the force you know was irresistible. And then at the last second before I touched him, I said, "No, I want God." And he-I don't know why I said that either. It was just like it just came out, and he disappeared. And I thought, "Oh, thankfully, it's gone. It's over." And then I looked at the side of the bed, and he reappeared. But now I could see like souls in hell below him. He was like I could see he was like standing on their shoulders or physically -
+Irresistible, and the force you know was irresistible. And then at the last second before I touched him, I said, "No, I want God." And he-I don't know why I said that either. It was just like it just came out, and he disappeared. And I thought, "Oh, thankfully, it's gone. It's over." And then I looked at the side of the bed, and he reappeared. But now I could see like souls in hell below him. He was like I could see he was like standing on their shoulders or physically oppressing them.
 
 [02:50:26] Art Bell:  
 So you could clearly see you made the right choice.

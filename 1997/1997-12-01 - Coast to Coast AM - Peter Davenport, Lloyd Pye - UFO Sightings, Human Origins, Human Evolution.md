@@ -1442,7 +1442,7 @@ About us, first of all, ironic you should mention mitochondrial DNA because that
 All right, there is a good one, Lloyd.
 
 [02:37:15] Lloyd Pye:  
-Okay. Well, as far as the clay tablets, clay was what they had at hand. If you go to Iraq today, or you, as it's called by Joseph Campbell, that little mud garden where civilization sprang from, mud is the tool that they used to do everything. The clay, and actually it's stone. It turns into stone. They would fire it into stone, and their tablets will still be around when all of ours are long gone, probably. So they were actually putting it on one of the most impermeable sources that you could have.
+Okay. Well, as far as the clay tablets, clay was what they had at hand. If you go to Iraq today, or you, as it's called by Joseph Campbell, that little mud garden where civilization sprang from, mud is the tool that they used to do everything. Clay, meaning the clay. And actually it's stone. It turns into stone. They would fire it into stone, and their tablets will still be around when all of ours are long gone, probably. So they were actually putting it on one of the most impermeable sources that you could have.
 
 [02:37:47] Art Bell:  
 Maybe not so dumb.
@@ -2228,7 +2228,13 @@ Okay, but when you go back, Lloyd, and you look at our most ancient religions, s
 What religions are you referring to?
 
 [03:30:00] Art Bell:  
-Catholicism. He mentioned Catholicism. Yes. What would you find in Catholicism that would support what you've been suggesting?
+Well, Catholicism. He mentioned Catholicism.
+
+[03:30:03] Lloyd Pye:  
+Yes.
+
+[03:30:04] Art Bell:  
+What would you find in Catholicism that would support what you've been suggesting?
 
 [03:30:08] Lloyd Pye:  
 I think I would find very little in Catholicism that would support what I've been suggesting at this point, because that that came much later in the game. I don't think Catholicism really began to take hold as a religion until what 200 BC. Excuse me, 200 AD. Right. So the Anunnaki were gone, and they weren't really a part of our lives past 2000 BC, and they were gone for good around 200 BC. So there's not a real connection there. By the time the Catholic Church began to be formed, by all religion began to be I said earlier. We had been out without our small g gods for some time, and we were looking for something to fill the gap. They had always been there. They had run things forever, as far as we knew. And so, when they went out of our lives, we attempted to replace them by looking. I think at first for replacement small g gods, and just over time it evolved. That magic word. It evolved into well, let's just go with the large G concept, and there it went because they had that knowledge was still with humanity at that point, so sort of took over the religion that they had had, and when they took away the religion that we worshiping them, we just went to what they did. That's what I think. All right, that's the sequence that I see.

@@ -1190,7 +1190,7 @@ So you stand by that.
 We stand by that. Yes.
 
 [01:27:59] Art Bell:  
-Here's another one. Major Dames has prophesized on social implications of the defective AIDS vaccine, especially those refusing it. Please don't let them get away without describing the biological complications of said vaccine. What medical problems does the mark of the beast cause in people? Is it just an ulcerated skin mark? What complications arise, justifying becoming a societal outcast by refusing to? Gary in Berkeley.
+Here's another one. Major Dames has prophesized on social implications of the defective AIDS vaccine, especially those refusing it. Please don't let them get away without describing the biological complications of said vaccine. What medical problems does the mark of the beast cause in people? Is it just an ulcerated skin mark? What complications arise, justifying becoming a societal outcast by refusing to receive it? Gary in Berkeley.
 
 [01:28:34] Edward A. Dames:  
 Well, first of all, it wasn't prophecy. The prophets that we- the only prophets that we know were essentially Old Testament prophets. Generally, some New Testament prophets, people who were shanghaied by some system out there. Might call it God or whatever you choose, whatever word. They were shanghaied and they were forced. Information was forced on them. Their noses were held right in it. Those are the prophets. I don't prophesy. Now, we interpret in terms of contemporary meanings what the Old Testament and New Testament prophets were saying. That was this project over the last two months. Specifically, what is wrong with this AIDS vaccine? I don't know. We can find out. In fact, I probably should do more work and find out what exactly is wrong with the vaccine. But that notwithstanding, it still is the information that we came up with, and that if one believes the Bible, the mark of the beast, which turns out to be this AIDS vaccine, is going to cause the things that were described in the Bible, and that is a noisome and grievous plague, some type of a mark that we'll deal with, and the death of infants. Now, perhaps it reinfects or infects the population, but I'm just guessing. We'll do more work and find out. But right now, it's a moot point. My specific goal was to get the word on the street. I'm not trying to convince anyone.
@@ -1292,7 +1292,7 @@ I know. All right. When we come back, we're going to open up the phone lines, an
 And miss the seventh seal revealed? I hope not. If so, please have Ed briefly restate.
 
 [01:38:37] Edward A. Dames:  
-There are a number of events connected with what Revelations describes as the seventh seal. Anybody can read that for themselves, and there are biblical scholars who can give you the complete rundown. All that what we're saying is this continuity in terms of the- this huge solar event that we have been warning your listeners about that is coming. We've now been able to place in time because of remote viewing these milestones in Revelations. The seventh seal is where one third of the Earth's population of men, 2 billion people approximately, will die, along with a third of the river waters, a third of the trees, a third of the sea. Those kinds of things that we all have heard about.
+There are a number of events connected with what Revelations describes as the seventh seal. Anybody can read that for themselves, and there are biblical scholars who can give you the complete rundown. All that what we're saying is this discontinuity in terms of the human evolution, this huge solar event that we have been warning your listeners about that is coming. We've now been able to place in time because of remote viewing these milestones in Revelations. The seventh seal is where one third of the Earth's population of men, 2 billion people approximately, will die, along with a third of the river waters, a third of the trees, a third of the sea. Those kinds of things that we all have heard about.
 
 [01:39:35] Art Bell:  
 Yes, of course.
@@ -1547,7 +1547,7 @@ You're what we call a natural in our business.
 Great.
 
 [01:56:04] Edward A. Dames:  
-Well, it was- people like you. I take people like you as a coach, and I make them into all stars if they learn the rigor and the protocols the right way. But a bell curve of human potential and human performance psychically, there are people born like yourself. They have to deal with what you're dealing with right now. Many of them have been my students, and I know this problem. It's not easy to wake up with that kind of knowledge. We do it for- as a profession. You don't have a choice.
+Well, it was- people like you. I take people like you as a coach, and I make them into all stars if they learn the rigor and the protocols the right way. But there are- on a bell curve of human potential and human performance psychically, there are people born like yourself. They have to deal with what you're dealing with right now. Many of them have been my students, and I know this problem. It's not easy to wake up with that kind of knowledge. We do it for- as a profession. You don't have a choice.
 
 [01:56:33] Caller 5:  
 Mm-hmm. Well, it's definitely an interesting field, and with Art Bell's exposure to the remote viewing, that's basically how I discovered it in the first place and knew about it. And I appreciate that, Art, very much.
