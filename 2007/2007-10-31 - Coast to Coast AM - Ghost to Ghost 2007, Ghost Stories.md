@@ -118,7 +118,31 @@ I was a security policeman, and we did maintenance. We did security for all the 
 No, wait a minute. Why would everybody know about this story?
 
 [00:13:01] Caller 3:  
-Because this, when I finish, you're going to understand. This is a very famous story. Okay. But I've never heard it repeated. So, this missile is held in place by these large clamps because it can take a direct hit from a nuclear missile. So these things are very very solid. Right. So while he was working on the missile, for some reason, this clamp activated and pinched the man almost in half. Oh my God! So very quickly, they made a call back to the base, and as quickly as possible by helicopter, they flew out a medical crew. The man wasn't doing very well. His blood pressure was beginning to drop, so they asked him, "Is there anything that we can do for you? Because it doesn't look like that you're going to make it." The man said, "Yes, I would like to be able to tell my wife one more time that I love her." So they arranged to make a radio call to his wife, and he was able to speak to her one last time. After the phone call was finished, they said, "All right, we're going to release this arm from you." The doctor told him, "I don't think I'm going to be able to stop the bleeding, and this may be the end." So he said he was ready. They released the arm, and as the doctor said, the man died on the spot.
+Because this, when I finish, you're going to understand.
+
+[00:13:04] Art Bell:  
+All right.
+
+[00:13:04] Caller 3:  
+This is a very famous story.
+
+[00:13:06] Art Bell:  
+Okay.
+
+[00:13:06] Caller 3:  
+But I've never heard it repeated. So, this missile is held in place by these large clamps because it can take a direct hit from a nuclear missile. So these things are very very solid.
+
+[00:13:21] Art Bell:  
+Right.
+
+[00:13:22] Caller 3:  
+So while he was working on the missile, for some reason, this clamp activated and pinched the man almost in half.
+
+[00:13:30] Art Bell:  
+Oh my God!
+
+[00:13:31] Caller 3:  
+So very quickly, they made a call back to the base, and as quickly as possible by helicopter, they flew out a medical crew. The man wasn't doing very well. His blood pressure was beginning to drop, so they asked him, "Is there anything that we can do for you? Because it doesn't look like that you're going to make it." The man said, "Yes, I would like to be able to tell my wife one more time that I love her." So they arranged to make a radio call to his wife, and he was able to speak to her one last time. After the phone call was finished, they said, "All right, we're going to release this arm from you." The doctor told him, "I don't think I'm going to be able to stop the bleeding, and this may be the end." So he said he was ready. They released the arm, and as the doctor said, the man died on the spot.
 
 [00:14:35] Art Bell:  
 Right.
@@ -214,7 +238,13 @@ Hi. Is this Coast to Coast?
 Yes, it is. Ghost to Ghost.
 
 [00:23:40] Caller 5:  
-Oh, there we go. Yeah. Huh. I've got a cat story. Cat ghost story.
+Oh, there we go. Yeah.
+
+[00:23:41] Art Bell:  
+Uh-huh.
+
+[00:23:42] Caller 5:  
+I've got a cat story. Cat ghost story.
 
 [00:23:45] Art Bell:  
 All right.

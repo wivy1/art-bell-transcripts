@@ -218,16 +218,28 @@ That's what Hancock and I and others have been looking for: is evidence that som
 Gigantic.
 
 [00:14:32] Richard C. Hoagland:  
-Gigantic, but as big as Los Angeles.
+Gigantic, but as big as Los Angeles, in other words.
 
 [00:14:35] Art Bell:  
-In other words, but let- it's like a city.
+All right. But let- let's-
+
+[00:14:37] Richard C. Hoagland:  
+It's like a city.
+
+[00:14:38] Art Bell:  
+I, I-
 
 [00:14:38] Richard C. Hoagland:  
-If you had metal structures and-
+If you had metal-
+
+[00:14:39] Art Bell:  
+It may well be.
+
+[00:14:40] Richard C. Hoagland:  
+Structures and skyscrapers.
 
 [00:14:41] Art Bell:  
-Skyscrapers. Yep.
+Yep, yep.
 
 [00:14:42] Richard C. Hoagland:  
 Now the ice doesn't come all the way down to the surface. They found from seismic soundings that the ice is actually melted in a dome that slopes up over the lake because the lake is warm. They've been able to measure with thermal scans from altitude rate of satellite and aircraft,
@@ -1130,10 +1142,22 @@ Why not? Because what does emotion- why does emotion do anything but fog the log
 It actually aids us in making decisions. It helps us to sort-
 
 [00:59:31] Art Bell:  
-Right. Right. But good decisions or bad decisions, emotion sometimes make people make bad decisions. Right?
+Right.
+
+[00:59:31] Mark Pesce:  
+Prioritize.
+
+[00:59:32] Art Bell:  
+Right. But good decisions or bad decisions, emotion sometimes make people make bad decisions. Right?
 
 [00:59:41] Mark Pesce:  
-Absolutely. Absolutely. You get at the same time they're key to the decision-making process. The key to understanding, to grabbing the entire concept of what's going on.
+Absolutely. Absolutely. Yet at the same time they're key to the decision-making process. They're key to understanding-
+
+[00:59:46] Art Bell:  
+Really?
+
+[00:59:46] Mark Pesce:  
+To grabbing the entire concept of what's going on.
 
 [00:59:50] Art Bell:  
 Really.

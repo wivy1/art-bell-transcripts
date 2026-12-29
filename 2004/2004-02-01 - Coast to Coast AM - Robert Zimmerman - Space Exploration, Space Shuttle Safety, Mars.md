@@ -461,7 +461,13 @@ We have a big problem here.
 Well, I know all about it, of course, as you well know. I've made my statement about it.
 
 [00:29:20] Caller 8 (Deb):  
-Well, if I'd like to go forward, and I may, with your kind permission, sure, that's with you and your audience. Yeah. FYI, KFI 640, Los Angeles, has in fact moved. Mr. Noory's slot, the gracious, gentle, and most significantly informative.
+Well, if I'd like to go forward, and I may, with your kind permission, sure, that's with you and your audience?
+
+[00:29:28] Art Bell:  
+Yeah.
+
+[00:29:31] Caller 8 (Deb):  
+FYI, KFI 640, Los Angeles, has in fact moved. Mr. Noory's slot, the gracious, gentle, and most significantly informative.
 
 [00:29:47] Art Bell:  
 10 to 1.
@@ -695,7 +701,19 @@ He says we asked the same question you did. We going to do with them?
 Right, an obvious question.
 
 [00:37:38] Caller 10 (Jack):  
-And I asked him. I said, what do you think I'll do with them? Yeah. He said I'd put them out to the public. I said, man, that'll shoot me. And he said, well, the possibility. I said, I ain't dying for that BS.
+And I asked him. I said, what do you think I'll do with them?
+
+[00:37:41] Art Bell:  
+Yeah.
+
+[00:37:42] Caller 10 (Jack):  
+He said I'd put them out to the public.
+
+[00:37:44] Art Bell:  
+Hmm.
+
+[00:37:45] Caller 10 (Jack):  
+I said, man, they'll all shoot me. And he said, well, the possibility. I said, I ain't dying for that BS.
 
 [00:37:54] Art Bell:  
 I see. So rather than die, you're going to sit on your briefcase. All right. Well, if you change your mind, call or email me. In the meantime, I guess you're sitting on it, buddy. West of the Rockies, you're on the air.
@@ -1472,7 +1490,13 @@ I wrote that book because I felt that that mission, which had become forgotten i
 A whole world changed in that year.
 
 [01:20:13] Robert Zimmerman:  
-Yes, absolutely. Yes. And at the end of that year was the Apollo 8 mission, which was the first time human beings actually went somewhere in a spacecraft. They were going to another world, and they did it Christmas week. And they did it. They got into lunar orbit on Christmas Eve, and from lunar orbit, they read from the Bible on Christmas Eve to the world. And why they did that, I thought, was really I want to find out why they did that. And it was, I think, a very old-fashioned American attempt to express their goodwill to everyone else. And why they chose what they chose to read, and then the images that they took of the moon was that dark, stark, almost skull-like landscape.
+Yes, absolutely.
+
+[01:20:14] Art Bell:  
+Yes.
+
+[01:20:14] Robert Zimmerman:  
+And at the end of that year was the Apollo 8 mission, which was the first time human beings actually went somewhere in a spacecraft. They were going to another world, and they did it Christmas week. And they did it. They got into lunar orbit on Christmas Eve, and from lunar orbit, they read from the Bible on Christmas Eve to the world. And why they did that, I thought, was really I want to find out why they did that. And it was, I think, a very old-fashioned American attempt to express their goodwill to everyone else. And why they chose what they chose to read, and then the images that they took of the moon was that dark, stark, almost skull-like landscape.
 
 [01:21:00] Art Bell:  
 Yes,
@@ -1718,7 +1742,25 @@ Yes, yes, yes. It's a salad bowl. The Gail Bingham out of the Utah State Univers
 What the hell are they worried about that something will mutate in the tomato grown?
 
 [01:42:40] Robert Zimmerman:  
-No, no, no, no, no. A lot of it is just power. You want to have the experiment controlled by NASA, and in this case, it's not. It's a Russian experiment. The deal is that the Russian cosmonauts, on their personal time, not their work time, tend the garden, and they get to eat half the plants. The other half gets sent back for the scientists to study. It's a greenhouse that's built by Americans, but it's not on the American half of the station. It's a deal with the Russian half because the Russians say, "Yo, let's make it happen." It's incredible. NASA Bingham told me that if he wanted to do this through NASA, it might take him 10 years to get one experiment approved with bureaucracy. With the Russians, he's already done almost a half a dozen experiments, and they've been eating these plants in orbit. In the Russian half, they eat the set. I have videotaped it. It's very funny. Your tastes get kind of bland when you're in space because of the weightlessness. I'm sure. So fresh fruit and fresh vegetables are really with good taste. Strong taste is really precious. I would say so. So you see these guys with this leaf, and they're like, "Oh, it's like the most wonderful thing I've ever seen."
+No, no, no, no, no. A lot of it is just power. You want to have the experiment controlled by NASA, and in this case, it's not. It's a Russian experiment. The deal is that the Russian cosmonauts, on their personal time, not their work time, tend the garden, and they get to eat half the plants. The other half gets sent back for the scientists to study. It's a greenhouse that's built by Americans, but it's not on the American half of the station. It's a deal with the Russian half because the Russians say, "Yo, let's make it happen." It's incredible. NASA Bingham told me that if he wanted to do this through NASA, it might take him 10 years to get one experiment approved with bureaucracy. With the Russians, he's already done almost a half a dozen experiments, and they've been eating these plants in orbit. In the Russian half, they eat the set. I have videotaped it. It's very funny. Your tastes get kind of bland when you're in space
+
+[01:43:26] Art Bell:  
+Yes.
+
+[01:43:26] Robert Zimmerman:  
+because of the weightlessness.
+
+[01:43:27] Art Bell:  
+I'm sure.
+
+[01:43:27] Robert Zimmerman:  
+So fresh fruit and fresh vegetables are really with good taste. Strong taste is really precious.
+
+[01:43:35] Art Bell:  
+I would think so, Robert.
+
+[01:43:35] Robert Zimmerman:  
+So you see these guys with this leaf, and they're like, "Oh, it's like the most wonderful thing I've ever seen."
 
 [01:43:41] Art Bell:  
 Instead of squeezing that tube full of whatever it is, roast beef in a tube, right?
@@ -1961,7 +2003,13 @@ And weightlessness causes that to happen. And the research to try to reduce that
 Do you know? Do you know if the Russians completely conquered the problem?
 
 [02:02:49] Robert Zimmerman:  
-No. They what they have found, and I mentioned this with Polyakov. What they have found, and this is an interesting once again cultural difference in the United States and Russia. Yeah. The Russians have flown the missions. They've flown. They've had. They've had four people who've been in space more than a year, including Polyakov, and they've done innumerable missions longer than six months, and we've now done a few since we've had the ISS.
+No. They what they have found, and I mentioned this with Polyakov. What they have found, and this is an interesting once again cultural difference in the United States and Russia.
+
+[02:02:57] Art Bell:  
+Yeah.
+
+[02:02:57] Robert Zimmerman:  
+The Russians have flown the missions. They've flown. They've had. They've had four people who've been in space more than a year, including Polyakov, and they've done innumerable missions longer than six months, and we've now done a few since we've had the ISS.
 
 [02:03:10] Art Bell:  
 Right.

@@ -650,10 +650,16 @@ Yeah.
 You, the other hand's behind you with fingers crossed, but you better darn well, you know, you got to commit. And so I just that well, you know, I can be that's not a critical thing. Okay,
 
 [00:48:55] Art Bell:  
-Well that's interesting. I give you credit for that because you could have come on here and very easily talked about the police chief and the fact that the body might have been moved and you still might be right, but instead you're just declaring a miss. That's all right. Yeah,
+Well that's interesting. I give you credit for that because you could have come on here and very easily talked about the police chief and the fact that the body might have been moved and you still might be right, but instead you're just declaring a miss. That's all right.
 
 [00:49:06] Edward A. Dames:  
-Yeah, it's just a miss. Very cool. But we're not going to miss on the killer, and I'm promising you that right now. You know, that's a promise. We're not going to miss on the killer. I'm going to Washington D.C. personally. I'm flying out on Tuesday to make sure that we don't miss it. We know the killer works in a restaurant in either Georgetown or D.C. All that we have to do right now is identify the particular restaurant that he works, and actually it's kind of a bar or a lounge. It's not a restaurant, and we it's just a matter of a few more days before we nail the restaurant, and then it's a matter of sitting down with the DC police and saying that's that's the person right over there. That's why I'm going to DC to pull a recon to match up our sketches of the restaurant with the candidates that we've already identified. Okay,
+Yeah. Yeah, it's just a miss,
+
+[00:49:08] Art Bell:  
+Very cool.
+
+[00:49:08] Edward A. Dames:  
+pure and simple. But we're not going to miss on the killer, and I'm promising you that right now. You know, that's a promise. We're not going to miss on the killer. I'm going to Washington D.C. personally. I'm flying out on Tuesday to make sure that we don't miss it. We know the killer works in a restaurant in either Georgetown or D.C. All that we have to do right now is identify the particular restaurant that he works, and actually it's kind of a bar or a lounge. It's not a restaurant, and we it's just a matter of a few more days before we nail the restaurant, and then it's a matter of sitting down with the DC police and saying that's that's the person right over there. That's why I'm going to DC to pull a recon to match up our sketches of the restaurant with the candidates that we've already identified. Okay,
 
 [00:49:56] Art Bell:  
 I don't know who I don't know who you go to in DC, Ed, but I I there must be somebody pretty high up in intelligence or police or whatever. And and how do they take you when you you know if you march off to Washington DC and you deliver remote viewed evidence to the police?

@@ -206,7 +206,19 @@ And if they're telling the truth?
 You will get the truth in reverse. Like this example on the example I'm about to play you on Bob Dole, for example. You hear him resigning from the Senate. So why don't I play that and have your listeners listen very carefully to what he's saying forwards?
 
 [00:15:29] Art Bell:  
-All right, fine. Fire away. By all means.
+All right, fine.
+
+[00:15:29] David John Oates:  
+Okay?
+
+[00:15:30] Art Bell:  
+Fire away.
+
+[00:15:30] David John Oates:  
+Here we go.
+
+[00:15:31] Art Bell:  
+By all means.
 
 [00:15:32] Bob Dole (recording):  
 You do not lay claim to the office you hold. It lays claim to you. Your obligation is to bring to it the gifts you can of labor and honesty, and then to depart with grace.
@@ -1388,7 +1400,13 @@ I've got you.
 And I'll see doing the showman. And I'll see doing the showman. And I'll see doing the showman.
 
 [01:16:41] Art Bell:  
-I know that's quite clear. Yeah. And it's interesting that you're able to demonstrate it in three separate speeds in reverse because it holds together.
+I know that's quite clear.
+
+[01:16:43] David John Oates:  
+Yeah.
+
+[01:16:43] Art Bell:  
+And it's interesting that you're able to demonstrate it in three separate speeds in reverse because it holds together.
 
 [01:16:50] David John Oates:  
 Correct. Correct. It does hold together. One of the reasons why I do it in three speeds, besides that, is that when you run the tape backwards, the syllable count tends to increase, and so you have the illusion that it's running faster.
@@ -1817,7 +1835,13 @@ That's why I did the interview, sir.
 Yeah.
 
 [01:46:41] Art Bell:  
-So that you could determine what sort of man he is. But you only got two minutes of it. Well, you didn't. All right. I see. Well, I would suggest to you that you order a copy of that program so you can comment intelligently on it. That was the whole purpose, you see, of doing the interview. Kind of man that that he is can be reasonably well discerned from the interview that we did. That's why I did it. So rather than give you an assessment or my assessment Of the man, which I think was obvious to those who listened between lines, even reasonably carefully. Forget the reverse speech, just check out the forward stuff. I think it'll be very obvious. I still think that you've got had his name wrong, but I'll have to check into that. It was an interesting interview in a lot of ways, and I did it in the spirit that I do a lot of the interviews I do, not necessarily because these are wonderful people or even good people, just because they are people with ideas that cause other people to think. That's kind of what we do around here, and it's different all the time. Otherwise, it would get boring.
+So that you could determine what sort of man he is.
+
+[01:46:43] Caller 2:  
+But you've only got two minutes of it.
+
+[01:46:45] Art Bell:  
+Well, you didn't. All right. I see. Well, I would suggest to you that you order a copy of that program so you can comment intelligently on it. That was the whole purpose, you see, of doing the interview. Kind of man that that he is can be reasonably well discerned from the interview that we did. That's why I did it. So rather than give you an assessment or my assessment Of the man, which I think was obvious to those who listened between lines, even reasonably carefully. Forget the reverse speech, just check out the forward stuff. I think it'll be very obvious. I still think that you've got had his name wrong, but I'll have to check into that. It was an interesting interview in a lot of ways, and I did it in the spirit that I do a lot of the interviews I do, not necessarily because these are wonderful people or even good people, just because they are people with ideas that cause other people to think. That's kind of what we do around here, and it's different all the time. Otherwise, it would get boring.
 
 [01:49:05] Art Bell:  
 Let's take the word kook. You know, that's what that caller said. Sometimes you have kooks on. A lot of times, the use of the word kook, when you examine it carefully, comes from somebody who simply is suddenly being exposed to a new idea that they don't understand. So to them, it is kooky. That doesn't make it kooky, it just makes it kooky from your perspective or your lack of understanding. So that's what we do here. Sometimes we have kooky people on, but sometimes they're really not so kooky. After you, after you, you know, you've had an opportunity to sit down and think about it a little bit. You start to you're provoked and you begin to think about it. Then all of a sudden, it doesn't seem quite so kooky. I love that kind of stuff, you know I do. Art thought you might find this interesting. I normally listen to Dreamland, but due to increased business, I don't normally listen during the week anymore. I just can't get getting old, I guess. Anyway, There was a news bulletin handed to Rush this afternoon, and it's not verbatim, but it basically says the following: The President, Bill Clinton, announced today a new space policy that will benefit all of the people of the world. He announced a policy to put robot space vehicles on Mars by the year 2000, thereby expanding the space program and opening up Earth to quote free and fair trade with anyone or anything occupying other worlds. End quote.
@@ -1844,7 +1868,13 @@ Yes, turn your radio off, Bennett.
 Oh, I'm sorry. Apologize.
 
 [01:51:57] Art Bell:  
-It's all right. It's a normal thing when you get on the air. You hear me? Answer. Turn it down right away. Yes. Go ahead.
+It's all right. It's a normal thing when you get on the air. You hear me answer. Turn it down right away.
+
+[01:52:01] Caller 3 (Bennett):  
+Sir.
+
+[01:52:02] Art Bell:  
+Yes. Go ahead.
 
 [01:52:03] Caller 3 (Bennett):  
 Okay. Take a situation where a person who is being taped, maybe making a speech, maybe a certain politician who has the you know a defect situation like he's a psychopath, you know, a sociopath,

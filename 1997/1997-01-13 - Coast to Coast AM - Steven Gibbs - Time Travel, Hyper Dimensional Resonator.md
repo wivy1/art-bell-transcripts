@@ -2053,7 +2053,10 @@ And so the same rule would be applied if you were going to take somebody from th
 However, this could- the problem could be remedied by having the individual set in a pyramid or something like two or three hours, and that might be able to stabilize his time frame.
 
 [01:36:21] Art Bell:  
-Okay. All right.
+Okay.
+
+[01:36:22] Caller 5 (Dan):  
+Right.
 
 [01:36:22] Steven Gibbs:  
 Other than that, I- it would be quite dangerous.
@@ -2062,7 +2065,7 @@ Other than that, I- it would be quite dangerous.
 All right. One more question, caller.
 
 [01:36:27] Caller 5 (Dan):  
-Yes, and I was wondering if you could lend it to yourself in the future.
+Yes, and I was wondering if you could run into yourself in the future.
 
 [01:36:32] Art Bell:  
 In the future?
@@ -2657,7 +2660,7 @@ Yeah, well, I mean, I thought just from the standpoint when he talked about the 
 I do. I mean, I brought up the UL approval thing myself.
 
 [02:16:00] Caller 15 (Sid):  
-Yeah.
+Yeah, and-
 
 [02:16:00] Art Bell:  
 Look, I- what I try to do is I try to interview people on subjects that other people won't touch, and I'm going to keep doing it.

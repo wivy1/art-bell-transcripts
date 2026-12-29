@@ -2422,8 +2422,14 @@ So you were trying to be sort of a house guest, like our friend from the O.J. Si
 [01:40:45] Caller 65 (Eric):  
 You're right.
 
-[01:40:45] Art Bell:  
-Yeah, kind of like old Cato. Yeah. All right. All right. All right. All right. So there you've got it. Let's see what you think of Eric's story, truth or trash.
+[01:40:46] Art Bell:  
+I see.
+
+[01:40:46] Caller 65 (Eric):  
+Yeah, kind of like old Kato, sure.
+
+[01:40:48] Art Bell:  
+Yeah. All right. All right. All right. All right. So there you've got it. Let's see what you think of Eric's story, truth or trash.
 
 [01:40:54] Caller 66:  
 I think it's trash.
@@ -2660,7 +2666,13 @@ He's still alive.
 I see. It's truth.
 
 [01:49:12] Art Bell:  
-You say it's truth. All right. You like that? All right. Thank you. There's one that says truth. East of the Rockies, you're on the air. What do you say, truth or trash? Truth. Truth. Really.
+You say it's truth. All right. You like that? All right. Thank you. There's one that says truth. East of the Rockies, you're on the air. What do you say, truth or trash?
+
+[01:49:21] Caller 73:  
+Truth.
+
+[01:49:22] Art Bell:  
+Truth. Really?
 
 [01:49:23] Caller 73:  
 Just the way he told it.
@@ -2701,8 +2713,10 @@ All right, all right. Well, must been the way he told the story then. Well, okay
 [01:49:54] Caller 71 (Angel Eyes):  
 It is absolutely the truth.
 
+[01:49:57] Art Bell:  
 It is.
 
+[01:49:58] Caller 71 (Angel Eyes):  
 We used to call him GG, Gorgeous George. Now we call him Lucky for darn lucky.
 
 And we after now I didn't tell you everything. Afterwards, my son happens to die. You know he dissects things. You know.
@@ -4672,10 +4686,34 @@ Art, under Clinton, we live in a dictatorship. If Doc Democrat and Charlie Liber
 All right. Have you done it?
 
 [03:00:15] Caller 168:  
-I did half of that in 1968 when he was legal. Half of that? Half of that? Sir, I wrote paid in protest in 1968.
+I did half of that in 1968 when it was legal.
+
+[03:00:20] Art Bell:  
+Half of that?
+
+[03:00:21] Caller 168:  
+Yep.
+
+[03:00:21] Art Bell:  
+Half of that, sir?
+
+[03:00:22] Caller 168:  
+I wrote paid in protest in 1968.
 
 [03:00:23] Art Bell:  
-Yeah, I know, but you didn't say the line about Bill and Hillary. No. Well, all right. No guts. Wild card line. You're on the air.
+Yeah, I know, but you didn't say the line about Bill and Hillary.
+
+[03:00:26] Caller 168:  
+No.
+
+[03:00:26] Art Bell:  
+Right.
+
+[03:00:26] Caller 168:  
+No.
+
+[03:00:27] Art Bell:  
+Well, all right. No guts. Wild card line. You're on the air.
 
 [03:00:29] Caller 169:  
 Yes, and this is to Geekmeister Yankard. Return to your commandant for admiration.

@@ -309,7 +309,13 @@ Let's take what IQOQI, the research lab in Vienna, found out. They determined th
 All right, a lot of scientists disagree, of course, with these ideas. And how when you get in discussions with them, you know, you've done a lot of science that went over heads tonight already. Believe me, including mine. So, when you get into talks with other physicists, scientists, how many even come close to agreeing with you a little bit?
 
 [00:56:31] Jim Elvidge:  
-Some of them do, and the ones that do are oh, people like I haven't actually had a direct conversation with Michio Kaku, but people like that who have an open mind, I really respect that. I mean, I respect all science. I respect people who have a very narrow focus and know everything about their field. But like Mahatma Gandhi once said, an expert is somebody who knows more and more about less and less until they know everything about nothing.
+Some of them do.
+
+[00:56:33] Art Bell:  
+Really?
+
+[00:56:33] Jim Elvidge:  
+And the ones that do are oh, people like I haven't actually had a direct conversation with Michio Kaku, but people like that who have an open mind, I really respect that. I mean, I respect all science. I respect people who have a very narrow focus and know everything about their field. But like Mahatma Gandhi once said, an expert is somebody who knows more and more about less and less until they know everything about nothing.
 
 [00:57:00] Art Bell:  
 Yes.

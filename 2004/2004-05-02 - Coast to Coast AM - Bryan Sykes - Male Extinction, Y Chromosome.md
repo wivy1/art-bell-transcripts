@@ -240,7 +240,13 @@ Right, right. Well, I was thinking that that system might be used to power up or
 In other words, you're suggesting that a satellite, a collecting energy instead of beaming it. Hold, slow down. Instead of beaming it back toward Earth, could project it in a beam to a spacecraft that would then accelerate away from Earth, continuing to use this energy to build its acceleration.
 
 [00:35:42] Caller 5:  
-Right. Exactly. Gotcha. The SRBs from the shuttle, the solid rocket boosters.
+Right. Exactly.
+
+[00:35:43] Art Bell:  
+Gotcha.
+
+[00:35:44] Caller 5:  
+The SRBs from the shuttle, the solid rocket boosters.
 
 [00:35:48] Art Bell:  
 Right.
@@ -846,7 +852,13 @@ Yeah. So if that were the case, and it's not proven or even much thought of that
 Professor, wouldn't that mean that, as perhaps an asteroid or whatever could have accomplished that? Perhaps even a rapid cyclical climate change would have done the same thing, huh?
 
 [01:31:07] Bryan Sykes:  
-Well, it would have to be pretty rapid, really. Yeah. You know, an asteroid or a large meteor impact, which is thought by many and there's evidence of this to have happened, reduce the temperature. Any organism that defend, any animal that depends on temperature to decide sex would have the sex ratios, the ratios of males to females, drastically altered.
+Well, it would have to be pretty rapid, really.
+
+[01:31:10] Art Bell:  
+Yeah.
+
+[01:31:10] Bryan Sykes:  
+You know, an asteroid or a large meteor impact, which is thought by many and there's evidence of this to have happened, reduce the temperature. Any organism that defend, any animal that depends on temperature to decide sex would have the sex ratios, the ratios of males to females, drastically altered.
 
 [01:31:30] Art Bell:  
 Are those troublesome woolly mammoths with the frozen greenery in their mouths.

@@ -1748,7 +1748,13 @@ I know. It's my lightning fast reflexes, Art.
 Yeah.
 
 [01:38:33] Mr. Fidget:  
-And you know, well, here's. You want me to break it down to you, or I mean, do you want me to tell you what I do, or I mean, because if I do, I won't be able to do it anymore. You got to give me my words. You'll call me at that number that I sent you, and give me a number where I can get in. Because once I tell people this, you're going to have 100 people out doing it, and God only knows what'll happen to the phone company.
+And you know, well, here's. You want me to break it down to you, or I mean, do you want me to tell you what I do, or I mean, because if I do it-
+
+[01:38:40] Art Bell:  
+You can tell me-
+
+[01:38:41] Mr. Fidget:  
+I won't be able to do it anymore. You got to give me my word you'll call me at that number that I sent you, and give me a number where I can get in. Because once I tell people this, you're going to have 100 people out doing it, and God only knows what'll happen to the phone company.
 
 [01:38:52] Art Bell:  
 You're referring to how you got in.
@@ -1829,15 +1835,27 @@ Whether you can explain how these damn darn interesting things work.
 I can explain how my experience with them evolved, and I've experienced practicing with the physics of it, trying to understand the physics. But
 
 [01:41:20] Art Bell:  
-All right.
+All right, all right, all right.
 
 [01:41:21] Mr. Fidget:  
-Okay,
+Okay.
 
 [01:41:21] Art Bell:  
-All right. Hold on, stay by your phone there, and I'll bring you back after the break. All right?
+All right. Hold on.
 
-[01:41:26] Mr. Fidget:  
+[01:41:23] Mr. Fidget:  
+I'll hold on.
+
+[01:41:23] Art Bell:  
+Stay by your phone there.
+
+[01:41:25] Mr. Fidget:  
+Yes, sir.
+
+[01:41:25] Art Bell:  
+And I'll bring you back after the break. All right?
+
+[01:41:27] Mr. Fidget:  
 Thanks, Art.
 
 [01:41:27] Art Bell:  

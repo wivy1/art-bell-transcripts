@@ -1616,7 +1616,7 @@ They're planting crops. They get exactly one year of crops, maybe two at the mos
 Here's what you do. I know we're running out of time. I didn't mean to cut you. I'm sorry. Did you finish the statement? Just to give a hint.
 
 [03:09:24] Art Bell:  
-No, I finished my statement. Yes.
+No, well, I finished my statement. Yes, uh-huh.
 
 [03:09:27] Jim Sparks:  
 Just a hint on one of the things that can be done. Why are those people? This is coming from again. Let's say higher minds. I don't want to say bigger minds that can simulate more data than than I can, than we can, and understand it and process it, come up with solutions. Why are those people doing that? You have to ask yourself survival. So, what would it take for them to be somewhere else? Money.

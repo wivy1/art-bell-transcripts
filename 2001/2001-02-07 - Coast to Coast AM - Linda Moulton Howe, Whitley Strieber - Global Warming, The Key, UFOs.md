@@ -599,10 +599,10 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 There is no supernatural. There is only the natural world, and you have access to all of it. Souls are part of nature. And there's a little bit of There is no supernatural. Let's think about that one a little bit. Supernatural only really means sort of magical. In other words, it's something that we don't understand. Yeah. And what he's really saying here is there is only the natural world. You're part of it. You have access to all of it. And your souls are part of nature, and that makes so much sense, Whitley.
 
 [01:04:56] Whitley Strieber:  
-Well, you know, it's really very empowering because when you say something like supernatural, what you're really saying is we don't understand it, and we can't. We kind of can't get there. But he says, "Yes, you can, because if it's part of nature, then there's a way to touch it. There's a way to learn about it. There's a way to feel it." He doesn't say that God is part of nature, but it follows logically that it may be possible if we are able to get into contact with the dead. Why can't we get into verifiable, provable, real dialogue with them?
+Well, you know, it's really very empowering because when you say something like supernatural, what you're really saying is we don't understand it, and we can't. We kind of can't get there. But he says, "Yes, you can, because if it's part of nature, then there's a way to touch it. There's a way to learn about it. There's a way to feel it." He doesn't say that God is part of nature, but it follows logically that it may be possible if we are able to get into contact with the dead. Why can't we get into verifiable, provable, real dialogue with them? Why not?
 
 [01:05:41] Art Bell:  
-Why not? Well, maybe we can.
+Well, maybe we can.
 
 [01:05:42] Whitley Strieber:  
 I think we might be able to.

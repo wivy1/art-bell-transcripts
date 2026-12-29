@@ -892,10 +892,10 @@ This is the source of constant theories and no effective treatment. It is. It is
 Did you see any other natural condition? Sorry, did you see any other creatures being interviewed other than this one? I mean, on the video that you-
 
 [01:26:57] Victor:  
-I did not personally see any other creatures, and I did not see any videotape of other species. I saw a videotape of a being of the same species, another being. As to the, frankly, well, again, I don't want to get into things that will tend to narrow down my participation and make it more clear where I fit into this. But I am not 100% a believer in the Pleiadian alien, the various other the more humanoid species. The- I believe there was-
+I did not personally see any other creatures, and I did not see any videotape of other species. I saw a videotape of a being of the same species, another being. As to the, frankly, well, again, I don't want to get into things that will tend to narrow down my participation and make it more clear where I fit into this. But I am not 100% a believer in the Pleiadian alien, the various other the more humanoid species. The- I believe they're wish fulfillment.
 
 [01:27:45] Art Bell:  
-We know where these particular aliens, this particular alien, is from?
+Do we know where these particular aliens, this particular alien, is from?
 
 [01:27:50] Victor:  
 I believe they are from not here. I do not believe that they are necessarily from the far reaches of space, from Zeta Reticuli, what have you. I, the, very various science fiction writers and scientists have postulated different forms of alternate universes, and I don't believe there is really any scientific understanding of this phenomenon. But if I were to choose an answer to that question, I would say they come from another dimension. They come from a contiguous place that is not available to us, whereas their place and ours are equally available to them.
@@ -1072,7 +1072,13 @@ In a generic way.
 In a generic way. In other words, I don't want to know how you got this out, because I'm sure you won't tell me. But I would like to know what kind of security they have at these bases.
 
 [01:39:41] Victor:  
-Do you mean personnel security? Well, the Groom Dry Lake facility is actually relatively low tech. The they have badges, they have fingerprint readers. S-4 goes a step further with retinal scan.
+Do you mean personnel security?
+
+[01:39:45] Art Bell:  
+Sure. Wh-
+
+[01:39:46] Victor:  
+Yes. Well, the Groom Dry Lake facility is actually relatively low tech. The they have badges, they have fingerprint readers. S-4 goes a step further with retinal scan.
 
 [01:40:07] Art Bell:  
 Uh-huh.
@@ -1132,13 +1138,13 @@ In a sense, let us say metaphorically speaking that that covers it. I didn't wan
 All right, Bob Lazar. Bob Lazar was or claimed to be working in essence as a subcontractor, a civilian employed to back engineer these craft that you talked about at S-4.
 
 [01:42:35] Victor:  
-Right.
+Right. Right.
 
 [01:42:37] Art Bell:  
-Right. Can you tell us if you were in that category or no?
+Can you tell us if you were in that category or a-
 
-[01:42:40] Victor:  
-No. I at this point I will understand that you ask these questions, but obviously that falls within the category of questions I won't answer.
+[01:42:39] Victor:  
+No, no, no. I at this point I will understand that you ask these questions, but obviously that falls within the category of questions I won't answer.
 
 [01:42:50] Art Bell:  
 All right. Can you tell us if your relationship with the people there is still in place?

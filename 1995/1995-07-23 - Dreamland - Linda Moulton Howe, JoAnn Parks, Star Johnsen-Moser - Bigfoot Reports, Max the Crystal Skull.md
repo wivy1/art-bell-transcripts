@@ -538,10 +538,16 @@ Yes, yes. It's-it's felt like many people. I've had psychics from all over the w
 So it's a kind of Max is kind of a conduit for almost everything. All right.
 
 [00:41:09] JoAnn Parks:  
-Exactly. They say they feel that the rock before it was carved has picked up images and vibrations and sound occurring around it.
+Exactly.
 
-[00:41:16] Art Bell:  
-Hold it right there. Hold it right there. We've got a break. We'll be right back.
+[00:41:10] Art Bell:  
+Hold-
+
+[00:41:10] JoAnn Parks:  
+They say they feel that the rock before it was carved has picked up images and vibrations and sound occurring around it.
+
+[00:41:17] Art Bell:  
+All right, hold it right there. Hold it right there. We've got a break. We'll be right back.
 
 [00:41:28] Caller 4:  
 From Phoenix.

@@ -519,7 +519,13 @@ We were discussing the fact that the creatures seem to shapeshift.
 Yes.
 
 [00:39:48] Ann Druffel:  
-Yes. Yes. And I know of several cases where the abductee first saw the creatures as grays that they traumatized them, and there were missing fetuses and everything like that. Then the phenomenon turned into the more acceptable golden-haired Nordics, and they seem to like these Nordics and to welcome their visits. But if you examine the data of the cases very carefully, you will see that the Nordics do the same thing as the grays.
+Yes.
+
+[00:39:49] Art Bell:  
+Yes.
+
+[00:39:49] Ann Druffel:  
+And I know of several cases where the abductee first saw the creatures as grays that they traumatized them, and there were missing fetuses and everything like that. Then the phenomenon turned into the more acceptable golden-haired Nordics, and they seem to like these Nordics and to welcome their visits. But if you examine the data of the cases very carefully, you will see that the Nordics do the same thing as the grays.
 
 [00:40:21] Art Bell:  
 As the grays. So it might be concluded that these creatures, whatever in the hell they are, are able to present themselves in a way that would be less stressful for the abductee.
@@ -549,7 +555,13 @@ Uh-huh.
 And what kind of resistance - can you give me any examples? - was offered up, and what happened?
 
 [00:41:27] Ann Druffel:  
-One of the most striking ones is just plain physical struggle, and I have several abductees who have simply jumped out of bed when the creatures have approached them, and either pushed them or told them very, very frantically, you know, "Don't- I can't be bothered tonight. Go away," and they vanish. They vanish. The one who pushed the creature is Morgana Van Klausen, who lives in the San Gabriel Valley, and she had been bothered several times by these creatures that came in the middle of the night. And one day she was just sick and tired of it. One evening, she was sound asleep. The creature appeared at her bedside, and she simply jumped up and pushed it on its chest. And she could feel that it was soft like satin, she said, and it vanished before her eyes. But yet she was ostensibly awake. She was on her feet. You know.
+One of the most striking ones is just plain physical struggle, and I have several abductees who have simply jumped out of bed when the creatures have approached them, and either pushed them or told them very, very frantically, you know, "Don't- I can't be bothered tonight. Go away," and they vanish. They vanish. The one who pushed the creature is Morgana Van Klausen, who lives in the San Gabriel Valley, and she had been bothered several times by these creatures that came in the middle of the night. And one day she was just sick and tired of it. One evening, she was sound asleep. The creature appeared at her bedside, and she simply jumped up and pushed it on its chest. And she could feel that it was soft like satin, she said, and it vanished before her eyes.
+
+[00:42:25] Art Bell:  
+Vanished.
+
+[00:42:25] Ann Druffel:  
+But yet she was ostensibly awake. She was on her feet. You know.
 
 [00:42:30] Art Bell:  
 I understand. I have heard from others, Ann, and I wonder if this is common that these creatures are not physically strong by our standards. That many of them, when shoved, sort of- it's as if they're very light or something, and they get shoved around very easily.
@@ -753,7 +765,13 @@ Yes.
 So you would ascribe that to their monitoring our battles.
 
 [00:54:34] Ann Druffel:  
-I would ascribe that to the physical type of visitor, wherever it's from, monitoring our Earth. Yes.
+I would ascribe that to the physical type of visitor, wherever it's from,
+
+[00:54:39] Art Bell:  
+Mm-hmm.
+
+[00:54:39] Ann Druffel:  
+Monitoring our Earth. Yes.
 
 [00:54:41] Art Bell:  
 All right, Ann. You wrote a book virtually telling people how they can avoid abduction - is that correct?

@@ -1232,7 +1232,7 @@ Yeah,
 You've really done something that has, in some way, probably changed somebody's life. All right, let's go here. I think to Winston-Salem, North Carolina, maybe.
 
 [01:40:50] Caller 2 (Eric):  
-Yeah. Hey, Art. This is Eric from Clemmons, North Carolina.
+Yeah. Hey, Art. This is Eric calling from Clemmons, North Carolina.
 
 [01:40:53] Art Bell:  
 Okay.

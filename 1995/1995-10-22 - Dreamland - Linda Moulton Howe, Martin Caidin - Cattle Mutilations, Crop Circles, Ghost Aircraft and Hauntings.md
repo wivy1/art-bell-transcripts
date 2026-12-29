@@ -1015,7 +1015,13 @@ Hi, Art. This is another Martin from KVI, Coma Country,
 Up in the Seattle area.
 
 [01:34:37] Caller 6 (Martin):  
-That's correct. Yes, sir. I have a couple of questions for Martin. Number one, the show's kind of been has been going down two tracks. We started out with ghostly type appearances in the air, and now we're moving more into the UFO or unidentified side of it. Earlier in the show, Martin had referenced some infrared photographic evidence, and I'd like to get to go a little bit more into that. Some examples of that. And then the second question was, which also intrigued me, was later in the show, Martin referenced that we had over 120 vertically takeoff and landing type aircraft. It seems he has some knowledge in those areas, and I was wondering if he could let us know if he has any books on that type of thing as well.
+That's correct.
+
+[01:34:37] Art Bell:  
+Yes, sir.
+
+[01:34:38] Caller 6 (Martin):  
+I have a couple of questions for Martin. Number one, the show's kind of been has been going down two tracks. We started out with ghostly type appearances in the air, and now we're moving more into the UFO or unidentified side of it. Earlier in the show, Martin had referenced some infrared photographic evidence, and I'd like to get to go a little bit more into that. Some examples of that. And then the second question was, which also intrigued me, was later in the show, Martin referenced that we had over 120 vertically takeoff and landing type aircraft. It seems he has some knowledge in those areas, and I was wondering if he could let us know if he has any books on that type of thing as well.
 
 [01:35:22] Art Bell:  
 All right, fine. One at a time here. Infrared first.

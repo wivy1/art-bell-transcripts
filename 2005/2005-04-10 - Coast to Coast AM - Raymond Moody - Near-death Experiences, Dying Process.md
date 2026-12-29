@@ -1141,7 +1141,13 @@ Grabbed on him and grabbed onto him, and in his rendition of it, pulled him back
 Holy mackerel!
 
 [02:19:22] Raymond Moody:  
-While he was in the hospital, and I shot, I saw photographs of this that his mother, as it were, showed me. They put his infant daughter on his chest while the I think about three months he spent in the hospital. And as the young woman was, the young girl was about four at that time. And the grandmother or mother of this young man said that the daughter and her son were just absolutely inseparable. God. And you know people often ask me. All they say, well, you know, they'll start telling me a story and they'll say, oh, I guess you're bored by this. You've heard so many of them. And I always say, yes, yes, I find this so boring. You're telling me that your heart stopped beating for 20 minutes and you got out of your body and you saw light, and you, yeah, I find that very boring. And of course, what I'm getting at there is that this never gets boring. No. This is intrinsically fascinating.
+While he was in the hospital, and I shot, I saw photographs of this that his mother, as it were, showed me. They put his infant daughter on his chest while the I think about three months he spent in the hospital. And as the young woman was, the young girl was about four at that time. And the grandmother or mother of this young man said that the daughter and her son were just absolutely inseparable. God. And you know people often ask me. All they say, well, you know, they'll start telling me a story and they'll say, oh, I guess you're bored by this. You've heard so many of them. And I always say, yes, yes, I find this so boring. You're telling me that your heart stopped beating for 20 minutes and you got out of your body and you saw light, and you, yeah, I find that very boring. And of course, what I'm getting at there is that this never gets boring.
+
+[02:20:21] Art Bell:  
+No.
+
+[02:20:22] Raymond Moody:  
+This is intrinsically fascinating.
 
 [02:20:25] Art Bell:  
 Of course it is.

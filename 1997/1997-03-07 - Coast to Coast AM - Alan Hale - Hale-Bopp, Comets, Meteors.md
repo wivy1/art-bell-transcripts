@@ -2895,7 +2895,13 @@ No, it wasn't. It really wasn't.
 Okay, but I got.
 
 [02:43:50] Art Bell:  
-Well, you obviously don't believe that. That's fine. That's cool. Believe whatever you want.
+Well, you obviously don't believe that. That's fine. That's cool.
+
+[02:43:53] Caller 23:  
+Okay. Oh, yeah.
+
+[02:43:53] Art Bell:  
+Believe whatever you want.
 
 [02:43:54] Caller 23:  
 We can agree to disagree, my friend.

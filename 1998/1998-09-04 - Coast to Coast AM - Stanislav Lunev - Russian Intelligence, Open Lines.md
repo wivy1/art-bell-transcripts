@@ -758,7 +758,13 @@ Yes, yes, I had special training. In about one year, it was in the end of 70s, b
 There are rumors here in America that at some place in Russia they have built a typical American town, a place where people train. Is that true?
 
 [00:53:45] Stanislav Lunev:  
-I don't know exactly because I heard about this once. Yes, rumors exactly. You too. Yes, that KGB they had this special training center equipped and built like American small city with people who need to speak English only American English.
+I don't know exactly because I heard about this once. Yes, rumors exactly.
+
+[00:53:53] Art Bell:  
+You too.
+
+[00:53:54] Stanislav Lunev:  
+Yes, that KGB they had this special training center equipped and built like American small city with people who need to speak English only American English.
 
 [00:54:09] Art Bell:  
 Yes.
@@ -1031,7 +1037,13 @@ Well, not politically. Both of them are kind of wild men in their own way, just 
 Oh, I'm sorry, but to be wild men, you could be wild men, but you need to be smart or you stupid like Yeltsin.
 
 [01:15:53] Art Bell:  
-Stupid like Yeltsin. Yes. So you're not a Boris Yeltsin fan, huh?
+Stupid like Yeltsin.
+
+[01:15:55] Stanislav Lunev:  
+Yes.
+
+[01:15:55] Art Bell:  
+So you're not a Boris Yeltsin fan, huh?
 
 [01:15:58] Stanislav Lunev:  
 No, I cannot be fan of this person because I met with him several times. I spoke with several times, and let's say that last my meeting with him it was one of last drops for my decision to defect.
@@ -1427,7 +1439,13 @@ Mercury. Let me be sure I've got it right.
 Mercury 18. One eight.
 
 [01:59:19] Art Bell:  
-Mercury 18. Yes. And this was. What was the idea? Do you know how they could? Was it a strategic placing of nuclear devices to cause?
+Mercury 18.
+
+[01:59:21] Stanislav Lunev:  
+Yes.
+
+[01:59:22] Art Bell:  
+And this was- what was the idea? Do you know how they could? Was it a strategic placing of nuclear devices to cause?
 
 [01:59:31] Stanislav Lunev:  
 No, no, no, no, no, no. Because seismic weapons is absolutely different type of weapons and using seismic energy, natural energy which is existing in real life permanently, and direct this energy to concrete places in concrete time to organize earthquake, natural earthquake, no nuclear connections. Yes, first researches which were done in this direction they were connected with nuclear tests, and Soviet scientists found connection between nuclear tests and earthquakes. But later development was absolutely not connected with nuclear explosions and concentrated of natural use of seismic energy.
@@ -1478,10 +1496,16 @@ It's a great show, and I have a question for Stanislav. We know that America and
 It is an interesting point, and he did some intelligence work in or near China. So we will ask him. Are you Russian yourself?
 
 [02:02:39] Caller 8 (Milosh):  
-No, I'm from well, 15 years ago I used to be Yugoslavian. Right now I don't know what it is.
+No, I'm from well, 15 years ago I used to be Yugoslavian. Right now I don't know what it is. I'm Serb.
 
 [02:02:45] Art Bell:  
-Right now nobody knows. Yep. Okay, Stan, China. It's a good point. China is a not a large nuclear power, but a substantial nuclear power. And if there were a war between the United States and Russia, if Russia attacked the U.S., what do you think China would do?
+Right now nobody knows.
+
+[02:02:47] Caller 8 (Milosh):  
+Yep.
+
+[02:02:47] Art Bell:  
+Okay, Stan, China. It's a good point. China is a not a large nuclear power, but a substantial nuclear power. And if there were a war between the United States and Russia, if Russia attacked the U.S., what do you think China would do?
 
 [02:03:12] Stanislav Lunev:  
 You know that now there are no some kind of ideological disputes between Russian Federation and China, which had place in time of Soviet Union existence. And actually, just now there are no any kind of very special problems in the relations between two countries, because all these problems were resolved during last 10 years, include border problems and relations between two countries. Just now are very good, and by my point of view, and not only my but some specialists, relations between Russia and China are so good that it's possible to expect that in nearest time it would be some kind of military alliance between Russian Federation, so called democratic Russia, and totalitarian China, military ally directed against United States and Americans' friends and allies everywhere. So to propose that it would be some kind of real war between Russia and China, no, I don't think so. They are very close together. They do have already have secret agreement for intelligence cooperation against United States and other Western countries. They do have integrating military machines, military-industrial complexes, and if it could be happened and military ally would be alliance would be in place, I think that China and Russia will stay together against American imperialism.

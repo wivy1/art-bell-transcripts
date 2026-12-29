@@ -572,7 +572,13 @@ All right, let's come back to where we were before the break. Now I was about to
 Okay.
 
 [01:07:55] Art Bell:  
-What could be done to those people biologically? What can you achieve biologically from a distance with sound or any other technology? Is there a way to disable people at a distance, literally driving them? Well, I don't know. Yeah. You tell me.
+What could be done to those people biologically? What can you achieve biologically from a distance with sound or any other technology? Is there a way to disable people at a distance, literally driving them? Well, I don't know.
+
+[01:08:13] John B. Alexander:  
+Yeah.
+
+[01:08:13] Art Bell:  
+You tell me.
 
 [01:08:13] John B. Alexander:  
 Well, I think the conspiracy theorists will not be terribly happy with a lot of my answers, but the real answer is when you're looking at trying to affect people at a distance.
@@ -1321,7 +1327,13 @@ Yeah. Good morning, Art.
 Good morning, sir.
 
 [02:27:22] Caller 11:  
-Got a question for you. I heard the doctor talking about the Council on Foreign Relations and all that stuff while ago. Right. And I realize that that's not something you typically get into on your show. But a question that I've had for a number of years. I heard my grandfather talking about the CFR and all this stuff. This is back in the early '60s. And a question I have is, where does that stuff come from? That ideology of a one-world government.
+Got a question for you. I heard the doctor talking about the Council on Foreign Relations and all that stuff while ago.
+
+[02:27:30] Art Bell:  
+Right.
+
+[02:27:30] Caller 11:  
+And I realize that that's not something you typically get into on your show. But a question that I've had for a number of years. I heard my grandfather talking about the CFR and all this stuff. This is back in the early '60s. And a question I have is, where does that stuff come from? That ideology of a one-world government.
 
 [02:27:48] Art Bell:  
 All right. All right. All right. All right. All right. We are going to a break now. So the good doctor and I will secretly pass information back and forth during the break about CFR, and then come back and talk about it. Doctor, stand by. We'll be right back to you.

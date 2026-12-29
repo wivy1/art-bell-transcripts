@@ -438,7 +438,13 @@ And I had a couple quick comments. First, the comment about the bulkheads not be
 Right.
 
 [00:49:33] Caller 5 (Damian):  
-Well, they have to realize that, you know, from what we've been told so far, that they were trying to kill the stewardesses and trying to get the people out.
+Well, they have to realize that, you know, from what we've been told so far, that they were trying to kill the stewardesses-
+
+[00:49:42] Art Bell:  
+I- yes, that's correct.
+
+[00:49:42] Caller 5 (Damian):  
+And trying to get the people out.
 
 [00:49:44] Art Bell:  
 That was what they did to bring the crew out. Yes.
@@ -1517,9 +1523,9 @@ Take care. From Great Britain. Again, that international line is 800-893-0903. W
 
 You know, to me, if anything is liable to bring a tear to my eye, and somehow through all of this, I haven't cried yet. It's like with the news. You watch it, but you don't want to watch it, but you have to watch it, and that's the way it's been with me. And I've been glued, you know, to CNN. I don't mind giving them a plug, and Fox. I've watched a lot of that. Some Canadian broadcasting-they've been very good. The BBC has been good. I think I've been primarily on CNN and Fox. Fox may have discontinued continuous coverage. I'm not sure. It seemed like they were about to earlier today.
 
-But this Flight 93 thing-it probably got me closer so far than anything else. To imagine a group of men on that flight, men with families, both on the ground and with them in the air. One man voting to rush these terrorists, knowing that it would probably be the end of their lives, and then doing so-I think that act is a medal of honor kind of act. I don't see how you could not wish to give a medal of honor to the people who did that. They stopped that airplane from getting to the White House or to the Capitol Building, and at the direct and immediate expense of their own lives and that of their family. God, what a decision to have made! Can you imagine that? I've been-that's been something that's been with me all day long since I heard about it. Just absolutely astounding. First-time caller line, you're on the air. Hello.
+But this Flight 93 thing-it probably got me closer so far than anything else. To imagine a group of men on that flight, men with families, both on the ground and with them in the air. One man voting to rush these terrorists, knowing that it would probably be the end of their lives, and then doing so-I think that act is a medal of honor kind of act. I don't see how you could not wish to give a medal of honor to the people who did that. They stopped that airplane from getting to the White House or to the Capitol Building, and at the direct and immediate expense of their own lives and that of their family. God, what a decision to have made! Can you imagine that? I've been-that's been something that's been with me all day long since I heard about it. Just absolutely astounding. First-time caller line, you're on the air. Hello. Hello?
 
-[02:10:29] Caller 19:  
+[02:10:30] Caller 19:  
 Hello.
 
 [02:10:30] Art Bell:  
@@ -1898,7 +1904,7 @@ Absolutely.
 Incredible. Anything else you'd like to say?
 
 [02:32:23] Caller 24 (Mark):  
-No, sir. Surreal, I think, is the proverbial word, and I'm shocked and I'm sad. And I was also a F/A team pilot in the Navy for 10 years, and I flew in Desert Storm. And during that war, I really was detached from it. I was just kind of there to do a job. It felt like we were just protecting oil. This time I feel true anger. They really hurt us this time.
+No, sir. Surreal, I think, is the proverbial word, and I'm shocked and I'm sad. And I was also a F-18 pilot in the Navy for 10 years, and I flew in Desert Storm. And during that war, I really was detached from it. I was just kind of there to do a job. It felt like we were just protecting oil. This time I feel true anger. They really hurt us this time.
 
 [02:32:49] Art Bell:  
 Oh, they did. What do you hear about the possibility of getting back in the air again? What's the latest?

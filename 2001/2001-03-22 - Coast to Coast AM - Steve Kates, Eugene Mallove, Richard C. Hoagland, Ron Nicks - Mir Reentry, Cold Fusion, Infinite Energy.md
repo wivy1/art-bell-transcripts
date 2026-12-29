@@ -107,7 +107,13 @@ Well, it'll be like those science fiction movies, like a Godzilla type movie of 
 Well, there were a number of Russian scientists worried about it. I know that. I read several of those stories.
 
 [00:10:13] Steve Kates:  
-That is true. So I guess in the big ocean, we're going to have to see if anything, as they call the area where this craft landed, the Roaring Forties, and for certainly a good reason, because this part of the ocean, as many people may not know, is some of the most turbulent waters on the entire Earth. Great. Latest information that we had about the downing of the Mir on its own is that that whole area right now has a tremendous low pressure system moving through it right now, stirring up the muck, so to speak. So who knows, Art? That's interesting stuff that I'm sure we'll be pursuing with great fever over the next couple of weeks here.
+That is true. So I guess in the big ocean, we're going to have to see if anything, as they call the area where this craft landed, the Roaring Forties, and for certainly a good reason, because this part of the ocean, as many people may not know, is some of the most turbulent waters on the entire Earth.
+
+[00:10:30] Art Bell:  
+Great.
+
+[00:10:30] Steve Kates:  
+Latest information that we had about the downing of the Mir on its own is that that whole area right now has a tremendous low pressure system moving through it right now, stirring up the muck, so to speak. So who knows, Art? That's interesting stuff that I'm sure we'll be pursuing with great fever over the next couple of weeks here.
 
 [00:10:49] Art Bell:  
 By the way, if anybody in New Zealand or Australia wants to try the international line right now, you can get through at 800-893-0903. Just in case you got a report for us out there. Now, would anybody in New Zealand, for example, or Australia, would they have had a chance to see anything?
@@ -608,13 +614,19 @@ No, no, this was the key experiment that they did, the most important experiment
 Well, then I'll say it. There's got to be a conspiracy. I mean, obviously, if you fudge results so that this country doesn't proceed with cold fusion when it should have been, if that's not a conspiracy, what the hell is it?
 
 [01:11:53] Richard C. Hoagland:  
-Well, it certainly was a conspiracy to the extent that one experiment, the one at MIT, was altered. I mean, you can clearly see. No question. The lines.
+Well, it certainly was a conspiracy to the extent that one experiment, the one at MIT, was altered. I mean, you can clearly see
+
+[01:12:01] Eugene Mallove:  
+No question.
+
+[01:12:02] Richard C. Hoagland:  
+the lines.
 
 [01:12:04] Art Bell:  
-All right, all right, then fine.
+All right, all right, then fine. What about Caltech?
 
-[01:12:05] Eugene Mallove:  
-What about Caltech? Okay, Caltech is to show you how it's not a. At least, see Richard and I share similar views. Okay, but on some views, some situations we might have slightly different takes. Caltech, for example, was certainly not a conspiracy. It was stupidity. Here is what they had: they published in Nature magazine an article that said no excess heat. Okay, fine. No shifting of data. No ethical issues as far as that's concerned. Several PhD chemists, electrochemists, looked at it and said, "Now wait a minute, this is very interesting data, but the conclusions you are drawing from this, Dr. Lewis, in chemistry at Caltech are not correct. You really do have excess heat here if you'd only use the right algebra on it." He fumbled the algebra. Believe it or not, he basically did not properly analyze his data. Now, subsequently, since Nature magazine refused adamantly even to have letters of correspondence critiquing the Caltech work, these critiques are published in other peer-reviewed journals. We can get them for you, but they are definitely public. And it was done by a U.S. Navy scientist by the name of Dr. Melvin Miles of China Lake. So there's Caltech completely killed off. Then, as far as Harwell goes, that's also killed off. They published their data. This is the Harwell Research Facility in England, another big name at the time. Subsequently, Doctor Michael Melich, also of the Navy, U.S. Navy, analyzed their data and found that they had excess heat. Now, again, it wasn't as though all these people-Harwell, MIT, Caltech-got into a smoke-filled room with oil barons or anyone and said, "Hey, let's kill off cold fusion because if we don't, it's going to plunge oil stocks." No, no, no, no. It was simply like-minded people who were arrogant about their scientific position and who did not even want to open their big blue eyes. That's it, in nutshell.
+[01:12:06] Eugene Mallove:  
+Okay, Caltech is to show you how it's not a. At least, see Richard and I share similar views. Okay, but on some views, some situations we might have slightly different takes. Caltech, for example, was certainly not a conspiracy. It was stupidity. Here is what they had: they published in Nature magazine an article that said no excess heat. Okay, fine. No shifting of data. No ethical issues as far as that's concerned. Several PhD chemists, electrochemists, looked at it and said, "Now wait a minute, this is very interesting data, but the conclusions you are drawing from this, Dr. Lewis, in chemistry at Caltech are not correct. You really do have excess heat here if you'd only use the right algebra on it." He fumbled the algebra. Believe it or not, he basically did not properly analyze his data. Now, subsequently, since Nature magazine refused adamantly even to have letters of correspondence critiquing the Caltech work, these critiques are published in other peer-reviewed journals. We can get them for you, but they are definitely public. And it was done by a U.S. Navy scientist by the name of Dr. Melvin Miles of China Lake. So there's Caltech completely killed off. Then, as far as Harwell goes, that's also killed off. They published their data. This is the Harwell Research Facility in England, another big name at the time. Subsequently, Doctor Michael Melich, also of the Navy, U.S. Navy, analyzed their data and found that they had excess heat. Now, again, it wasn't as though all these people-Harwell, MIT, Caltech-got into a smoke-filled room with oil barons or anyone and said, "Hey, let's kill off cold fusion because if we don't, it's going to plunge oil stocks." No, no, no, no. It was simply like-minded people who were arrogant about their scientific position and who did not even want to open their big blue eyes. That's it, in nutshell.
 
 [01:14:04] Richard C. Hoagland:  
 Well, I have a slightly different take. You know, Gene and I go back a long way. We have a lot of mutual friends. My surprise tonight, by the way, involves one of our mutual friends. All right. But on this one, I clearly think that Gene is looking at the world through, if not rose-colored glasses, at least they're slightly milky. All right, because it doesn't take people in a smoke-filled room now. All it takes is a phone call or an email, and someone saying, you know, if you don't kind of put the kibosh on this, the funding that you want for your department next year may not go up as much. In other words, there are a million ways to leave your lover, and there are a million ways for brilliant guys to make dumb, stupid mistakes in algebra.
@@ -821,7 +833,25 @@ All right, Doctor. No, no disrespect, but I'm going to run over this again. Numb
 Right.
 
 [01:31:58] Art Bell:  
-To me, that means not viable. Yeah. Item two: those who have developed it have said, "Let's make our millions some other way." They had a way to make millions of dollars, and they turned their backs on.
+To me, that means not viable.
+
+[01:32:00] Eugene Mallove:  
+Yes.
+
+[01:32:00] Art Bell:  
+Item two: those who have developed it
+
+[01:32:05] Eugene Mallove:  
+Mm-hmm.
+
+[01:32:06] Art Bell:  
+have said, "Let's make our millions some other way."
+
+[01:32:08] Eugene Mallove:  
+Yeah.
+
+[01:32:08] Art Bell:  
+They had, they had a way to make millions of dollars, and they turned their backs on.
 
 [01:32:11] Eugene Mallove:  
 That is correct. You're absolutely correct.
@@ -887,7 +917,19 @@ You just said we didn't, though.
 No, no, no, no, no. We don't have processes that anyone has put into a demonstration kit and sold yet. We have absolutely repeatable experiments. They may go, let's say, 80% sometimes, or 100% repeatability in some cases, rarely. But it just so happens those are being done by people who are mostly interested in the academic research. They are funded, okay. In one case, there's military money funding it. In one particular case, I won't mention the group. They are funded by a branch of the military. The reason why I'm not going to repeat who it is is because as soon as it is known, which research laboratory is being funded by the military to a smallish extent, probably less than a million a year, as soon as that's known by the enemies, they're gonna clamp down and they're gonna find a way to kill it. They've done it many times before.
 
 [01:34:48] Art Bell:  
-But you know, that's the rap on all magic alternative energy. I'll use the word magic here. Magic alternative energy, free energy. Some people call it. That's the rap. Yeah. You know, it's always gobbled up by an oil company, put on a shelf. The people are killed. Something happens to it. Just show me one little.
+But you know, that's the rap on all magic alternative energy. I'll use the word magic here. Magic alternative energy, free energy. Some people call it. That's the rap.
+
+[01:34:59] Eugene Mallove:  
+Yeah.
+
+[01:34:59] Art Bell:  
+You know, it's always
+
+[01:35:01] Eugene Mallove:  
+Can I, can I
+
+[01:35:02] Art Bell:  
+gobbled up by an oil company, put on a shelf. The people are killed. Something happens to it. Just show me one little.
 
 [01:35:09] Eugene Mallove:  
 Let me make a prediction. I want to make one prediction here. First of all, I don't think cold fusion, with all due respect to my very fine colleagues in cold fusion, it will become a technology. There's absolutely no doubt about it. But I do not believe it will be the first of the free energy technologies.
@@ -938,7 +980,13 @@ It is a very different economic milieu.
 Exactly.
 
 [01:37:32] Richard C. Hoagland:  
-People bet money to make money. They don't bet money to gain new knowledge with no foreseeable reward or benefit. Right. So I think it's a little unfair to say why can't we buy at a Kmart? It must not work. What we really should be asking is why every time you get a viable process that shows scientifically that it's really there, it really works, it's real physics. Why doesn't it go the next step?
+People bet money to make money. They don't bet money to gain new knowledge with no foreseeable reward or benefit.
+
+[01:37:42] Eugene Mallove:  
+Right.
+
+[01:37:42] Richard C. Hoagland:  
+So I think it's a little unfair to say why can't we buy at a Kmart? It must not work. What we really should be asking is why every time you get a viable process that shows scientifically that it's really there, it really works, it's real physics. Why doesn't it go the next step?
 
 [01:37:59] Art Bell:  
 Which process are we talking about? I mean, we just finished saying that cold fusion is not viable because it's not reliable yet. Maybe someday it will be, but it's not.

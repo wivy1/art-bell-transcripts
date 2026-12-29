@@ -1055,7 +1055,13 @@ Well, but let me make a very important point. We asked for raw data. We did not 
 All right.
 
 [01:58:18] Richard C. Hoagland:  
-It was the crappy enhancements that Newsweek took one look at, and Dan Rather took one look at, and threw up their hands about a pile of rocks. Yeah. If the raw data had remained raw, John Holliman and Ted Koppel and all the others would have screwed up their eyebrows and looked squinty and turned upside down and said, "Well, I can't see anything." But it would have remained an open question until Carlotto came out with his stunning enhancements. What NASA did was basically break the agreement. They didn't just put raw data out there so we could track a paper trail. They put crappy enhancements to basically try to politically co-opt the issue.
+It was the crappy enhancements that Newsweek took one look at, and Dan Rather took one look at, and threw up their hands about-
+
+[01:58:24] Art Bell:  
+A pile of rocks. Yeah.
+
+[01:58:25] Richard C. Hoagland:  
+If the raw data had remained raw, John Holliman and Ted Koppel and all the others would have screwed up their eyebrows and looked squinty and turned upside down and said, "Well, I can't see anything." But it would have remained an open question until Carlotto came out with his stunning enhancements. What NASA did was basically break the agreement. They didn't just put raw data out there so we could track a paper trail. They put crappy enhancements to basically try to politically co-opt the issue.
 
 [01:58:51] Art Bell:  
 Well, but that doesn't sound like an agency that wants disclosure.
@@ -1064,7 +1070,13 @@ Well, but that doesn't sound like an agency that wants disclosure.
 But maybe there's a war going on within the agency and within the administration and within the government. Since when do governments ever act in a monolithic fashion? Remember all the sniping and the assassination of various people politically in the Reagan administration. Remember Regan writing the horrible book about Nancy. In other words, if there really is anything going on big time, it will never be monolithic. There will be internal infights and political sidestepping and trying to get favor and high ground and advantage. And ultimately, it will be presented to the public as if everybody agrees, but the war that's going on inside will leave a lot of bloody trails along a lot of bloody corridors.
 
 [01:59:37] Art Bell:  
-All right, we're headed toward the top of the hour, and Ron, even though we didn't get anything definitive, because you shouldn't be giving anything definitive right now, other than your comments on the face, and that certainly is of great value. Yep. I want to thank you for being with us. I'm going to hold Richard over and have him answer audience questions for about an hour, but I really want to thank you for being here.
+All right, we're headed toward the top of the hour, and Ron, even though we didn't get anything definitive, because you shouldn't be giving anything definitive right now, other than your comments on the face, and that certainly is of great value.
+
+[01:59:50] Ron Nicks:  
+Yep.
+
+[01:59:51] Art Bell:  
+I want to thank you for being with us. I'm going to hold Richard over and have him answer audience questions for about an hour, but I really want to thank you for being here.
 
 [01:59:59] Ron Nicks:  
 Well, thank you, Art.

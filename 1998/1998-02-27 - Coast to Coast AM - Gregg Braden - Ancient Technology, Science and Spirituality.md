@@ -999,11 +999,11 @@ In other words, why? How? How can we know that it's actually mutated in the time
 [01:06:33] Gregg Braden:  
 Art, I couldn't have done it better. Your question is leading us right to where we're going. That's why this study is different. Okay. Because in this study, they noted two things. First of all, they noted how unusual it is for this to happen within the same generation, where the challenge in this case the HIV virus has been the problem. In other words, they would expect to see it maybe in the offspring of these people. What they noted in this study, and there was a researcher named Nathaniel Landau who backed this up, and then there was further research done at the University of Alabama in Birmingham, and I'll get into that in just a minute. They said that this is an example of what they were calling spontaneous genetic mutation. It was of recent evolutionary origin, and that's a direct quote from them. It appeared to have happened within the lifetime of the individual, rather than at birth, in response to something that was it was introduced into their lives. The study at University of Alabama at Birmingham actually has documented now five gene sets that appear to be dormant in some people and turned on during the lifetime of others in response. And again, this is for HIV. They're looking at the HIV virus.
 
-[01:08:02] Art Bell:  
-No, that's fine.
+[01:08:01] Art Bell:  
+That's fine. No, that's fine.
 
 [01:08:03] Gregg Braden:  
-In response to the challenge of the HIV virus, they've actually determined which at least five gene sets that are that have been disabled prior to that. Now,
+In response to the challenge of the HIV virus, they've actually determined which at least five gene sets that are enabled that have been disabled prior to that. Now, the-
 
 [01:08:19] Art Bell:  
 All right. So that would mean that they have two genetic studies of the subjects that you're talking about. One showing a certain genetic structure or a certain set of gene sets, and a second study later showing the revised or changed or activated gene sets, depending on how you want to put it. Is that what they have?

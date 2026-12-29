@@ -2014,7 +2014,13 @@ Well, you know, but you've been predicting this now for a long time,
 And we've been holding off the supernova of our sun since 1999.
 
 [01:55:52] Art Bell:  
-Really? Well, how's it going to suddenly go berserk?
+Really?
+
+[01:55:53] Caller 28 (Message Boy 666):  
+How?
+
+[01:55:53] Art Bell:  
+Well, how's it going to suddenly go berserko?
 
 [01:55:55] Caller 28 (Message Boy 666):  
 Well, we're going to get something we can't handle in the next few weeks.

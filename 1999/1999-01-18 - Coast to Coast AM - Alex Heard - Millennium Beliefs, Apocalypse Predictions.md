@@ -20,7 +20,13 @@ Where are you anyway?
 I'm in San Francisco.
 
 [00:02:53] Art Bell:  
-Oh, San Francisco. What kind of transition is that for somebody? I mean, you're at the New York Times Magazine, really prestigious, mainstream as you can get, and then to Wired, which is sort of at the other extreme.
+Oh, San Francisco.
+
+[00:02:54] Alex Heard:  
+Mm-hmm.
+
+[00:02:55] Art Bell:  
+What kind of transition is that for somebody? I mean, you're at the New York Times Magazine, really prestigious, mainstream as you can get, and then to Wired, which is sort of at the other extreme.
 
 [00:03:13] Alex Heard:  
 They have more colorful stationery here. One difference, but it's not really that much different. I mean, Wired is a little more mainstream than that. You know, it covers Silicon Valley, and
@@ -643,7 +649,13 @@ Durk Pearson and Sandy Shaw.
 Not specifically, but I know you know there's a science side of this, and I've interviewed some pretty sharp people who say that look, if we can make it the next 30 or 40 years, it may be possible not only to stop your aging, but to even regress yourself.
 
 [00:29:58] Alex Heard:  
-Right. That's what I mean. This is one of those areas in which there is an overlap with real world science. Now, no one is promising that tomorrow or next week we're going to have these scientific miracles. But people do talk about lifespans of that are vastly longer. You know, maybe a couple of hundred years.
+Right. That's what I mean. This is one of those areas in which there is an overlap with real world science.
+
+[00:30:06] Art Bell:  
+Uh-huh.
+
+[00:30:07] Alex Heard:  
+Now, no one is promising that tomorrow or next week we're going to have these scientific miracles. But people do talk about lifespans of that are vastly longer. You know, maybe a couple of hundred years.
 
 [00:30:21] Art Bell:  
 There are people who believe now, Alex, that there are people out there who have, in the past, discovered the secret to longevity and have been alive for hundreds of years.
@@ -878,10 +890,10 @@ It's there now. So obviously, since I just said what I said, I did all this duri
 Can't beat it.
 
 [00:46:20] Art Bell:  
-Absolutely unbelievable. Just unbelievable. So it may run a little slow, but you'll get to it. A lot of people are suddenly going up. So, by all means, please click on this photograph and take a look and tell me what you think. Have you looked at? Have you done any research in that area? Ghosts, poltergeists, that whole area.
+Absolutely unbelievable. Just unbelievable. So it may run a little slow, but you'll get to it. A lot of people are suddenly going up. So, by all means, please click on this photograph and take a look and tell me what you think. Have you looked at- have you- have you done any research in that area? Ghosts, poltergeists, that whole area?
 
 [00:46:47] Alex Heard:  
-Yeah, one of my wife and I went to the Monroe Institute for a week.
+Yeah, one of- my wife and I went to the Monroe Institute for a week.
 
 [00:46:51] Art Bell:  
 Oh, you did.
@@ -1100,7 +1112,13 @@ Right.
 But I just was never at the right place.
 
 [00:52:38] Art Bell:  
-Huh. Well, you've also looked at Dr. Greer, Steven Greer, Annie and Byron Kirkwood. I've interviewed all of these people. What kind of conclusions did you come to?
+Uh-huh. Well, you've also looked at Dr. Greer, Steven Greer, Annie and-
+
+[00:52:44] Alex Heard:  
+Right.
+
+[00:52:44] Art Bell:  
+Annie and Byron Kirkwood. I've interviewed all of these people. What kind of conclusions did you come to?
 
 [00:52:53] Alex Heard:  
 Well, on the Earth Changes, I spent a lot of time. I that was one of the other groups that I learned about long ago. I was at a New Age Expo in New York, and a guy who I've lost track of named Matthew Stenger was giving a lecture about the Earth Changes, and everything he talked about I'd never heard before, and he showed the map that Lori Toye produced.

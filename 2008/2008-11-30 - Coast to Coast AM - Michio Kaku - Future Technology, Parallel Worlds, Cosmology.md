@@ -254,7 +254,13 @@ Right, exactly, right. We had what twenty five, thirty minutes, I believe, befor
 That's right.
 
 [00:45:44] Art Bell:  
-And so, so we had a little time to try and reason and look into and make sure it really was the make sure it was the real thing. So there is not that there they're virtually right next to each other,
+And so, so we had a little time to try and reason and look into and make sure it really was the make sure it was the real thing. So there is not that there.
+
+[00:45:55] Michio Kaku:  
+That's right.
+
+[00:45:55] Art Bell:  
+They're virtually right next to each other.
 
 [00:45:58] Michio Kaku:  
 Right? They're eyeball to eyeball, and they have nuclear weapons, and they are on launch on warning, tripwire status, and a bird, a thunderstorm, an itchy finger could literally set off one of the hot zones on the planet Earth right now, and it's horrible to contemplate this, but that's just the way it is.
@@ -1097,7 +1103,13 @@ Well, it's comparable to that.
 So not completely impossible.
 
 [02:13:31] Michio Kaku:  
-Yeah, not completely impossible, and that's what the press quotes, right? The press always quotes the physicist saying you cannot totally rule it out.
+Yeah, not completely impossible, and that's what the press quotes, right? The press always quotes the physicist
+
+[02:13:36] Art Bell:  
+Of course.
+
+[02:13:36] Michio Kaku:  
+saying you cannot totally rule it out.
 
 [02:13:39] Art Bell:  
 You can't rule it out.

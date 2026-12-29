@@ -1077,10 +1077,10 @@ I am calling from Tamaulipas, Mexico. It's near the border of South Texas.
 Okay. I bet WOAI.
 
 [01:00:03] Caller 15 (Alex):  
-Oh yeah. Oh yeah.
+Oh yeah.
 
 [01:00:04] Art Bell:  
-What a monster of a signal they've got from San Antonio. Okay.
+Oh yeah. What a monster of a signal they've got from San Antone. Okay.
 
 [01:00:08] Caller 15 (Alex):  
 Oh yeah.

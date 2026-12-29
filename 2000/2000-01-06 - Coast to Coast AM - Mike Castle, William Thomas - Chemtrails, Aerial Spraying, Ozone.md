@@ -1278,19 +1278,25 @@ That's what I saw. Well, believe me when I tell you I know the feeling. In the f
 Hello.
 
 [01:51:49] Art Bell:  
-Going once. Is that on tonight? There you are. Turn your radio off.
+Going once.
+
+[01:51:52] Caller 7:  
+Is Art on tonight?
+
+[01:51:53] Art Bell:  
+There you are. Turn your radio off.
 
 [01:51:56] Caller 7:  
 Okay.
 
 [01:51:58] Art Bell:  
-Good. Turn it right off.
+Good.
 
 [01:51:59] Caller 7:  
-Yes.
+Turn it right off.
 
 [01:52:00] Art Bell:  
-Turn it off.
+Yes. Turn it off.
 
 [01:52:00] Caller 7:  
 Hold on.

@@ -926,16 +926,22 @@ John in Los Angeles asks about something that's been in and out of this program 
 There does seem to be something that causes the most amount of solar flare, and in terms of some type of an electric or a gravitational reaction, something that we have said that might be what has been termed Planet X. I talk about this in the DVD called The Kill Shot. That there does appear to be, as far as our team is concerned, a passing space body. We don't call it Nibiru or Planet X, that causes the sun to really go crazy and produce the most deadly of solar flares. And not being a scientist or geophysicist or a solar physicist, I don't understand the dynamics and the physics behind this. But we demonstrate what we're seeing. We're observers. We're trained observers. We're not scientists. We have to go to the scientists and say, "What's this?" Or to the doctor when we diagnose a disease and say, "What's this?" And the doctor will say, "Well, we need more information about this." So we say, "We'll be back." And we go another 45 minutes to come back with the additional information. Then the specialist tells us what we've got as observers.
 
 [01:57:24] Art Bell:  
-Jerry in Brewer, Maine, comments that you have a terrible telephone. You do. It pops. It hisses. It's just terrible. When you go to Ukraine, leave it in the States. Okay?
+Jerry in Brewer, Maine, comments that you have a terrible telephone. You do. It pops. It hisses. It's just terrible. When you go to Ukraine, leave it in the States.
 
-[01:57:37] Edward A. Dames:  
-Roger that.
+[01:57:36] Edward A. Dames:  
+Okay. Roger that. Wilco.
 
 [01:57:39] Art Bell:  
-Welcome. Hopefully, we'll get to do an interview with you from Ukraine. You obviously will continue remote viewing, even in Ukraine, right?
+Hopefully, we'll get to do an interview with you from Ukraine. You obviously will continue remote viewing, even in Ukraine, right?
 
 [01:57:48] Edward A. Dames:  
-Correct. Yes. As much as I can. Well, I've already started actually, because I had, like, again, I had that problem in my village where everybody's breaking out with a skin rash, thinking that it's something in the air, like pollen or whatever, and it's not. It's the water. They're showering with water that's got some nasty things in it.
+Correct. Yes. As much as I can.
+
+[01:57:54] Art Bell:  
+Okay.
+
+[01:57:54] Edward A. Dames:  
+Well, I've already started actually, because I had, like, again, I had that problem in my village where everybody's breaking out with a skin rash, thinking that it's something in the air, like pollen or whatever, and it's not. It's the water. They're showering with water that's got some nasty things in it.
 
 [01:58:08] Art Bell:  
 Mm-hmm. Well, maybe just a simple test of the water might be in order. Who knows?

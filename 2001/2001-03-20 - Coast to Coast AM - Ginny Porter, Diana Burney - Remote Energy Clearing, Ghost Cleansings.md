@@ -89,7 +89,13 @@ They also they hung people.
 Oh yeah.
 
 [00:16:35] Art Bell:  
-By the neck. Oh yeah. So you know some of it might be romantic in between the rest of it. Still sure you want to go?
+By the neck.
+
+[00:16:36] Caller 2:  
+Whoo!
+
+[00:16:37] Art Bell:  
+Oh yeah. So you know some of it might be romantic in between the rest of it. Still sure you want to go?
 
 [00:16:44] Caller 2:  
 Sure.
@@ -311,10 +317,10 @@ for a whole lot less money.
 Okay, but I'd like to, you know, say a couple of things. First of all, anyone that hears my voice should call or contact Bush. And everybody should be outraged by this. Everybody should contact their congresspeople. And the other thing that we found that we could do here, you know, because I am out in the country, I know a lot of people can't do it, but I don't use my clothes dryer anymore. I hang my clothes out.
 
 [00:25:58] Art Bell:  
-That's good.
+That's good. That saves a lot.
 
-[00:25:59] Caller 4:  
-That saves a lot. Yeah. If people realize when they're out working all through the day, they don't have to have their water heater on. So we turn it off during the day because we don't use it.
+[00:26:00] Caller 4:  
+Yeah. If people realize when they're out working all through the day, they don't have to have their water heater on. So we turn it off during the day because we don't use it.
 
 [00:26:11] Art Bell:  
 That's also true. So-
@@ -1091,7 +1097,13 @@ Earth Release. We just release.
 We just release. We don't put.
 
 [01:01:09] Art Bell:  
-Well, suppose that I mean you are in the business of psychic battles, right? No, no. Well, you know, in a way, you are. Though it's a battle to get something released many times, isn't it?
+Well, suppose that I mean you are in the business of psychic battles, right? Even the-
+
+[01:01:15] Ginny Porter:  
+No, no.
+
+[01:01:16] Art Bell:  
+Well, you know, in a way, you are, though. It's a battle to get something released many times, isn't it?
 
 [01:01:21] Diana Burney:  
 Well, we have help. We you know we work with other dimensions, and we actually do work with angels.
@@ -2816,7 +2828,13 @@ It's absolutely a beautiful signal all night long.
 Yes, sir.
 
 [02:31:58] Caller 18:  
-Anyway, I can't solve the California energy problem, but I do have some interesting news about the lima beans. Oh. I hated lima beans: dry, hard, dusty, flavorless, like eating crayons and chalk.
+Anyway, I can't solve the California energy problem, but I do have some interesting news about the lima beans.
+
+[02:32:06] Art Bell:  
+Oh.
+
+[02:32:06] Caller 18:  
+I hated lima beans: dry, hard, dusty, flavorless, like eating crayons and chalk.
 
 [02:32:11] Art Bell:  
 It is like chalk, isn't it?
@@ -3122,7 +3140,13 @@ You know I would be letting down.
 Well, it wasn't that there was no more fuel in the world. They were ticked off at us and they cut us off.
 
 [02:43:20] Caller 21 (Dave):  
-Yeah, Art, I'll tell you, you could be letting down and going into LaGuardia, and you would actually see ships out on the horizon. Oh, I know. You know, maybe up to 50 or 60, with all their lights on, waiting off in the distance. There were no one could see them until the price went up, and then they would come in, dump the fuel, go back home crying. No more fuel, but give us all the money it can get us.
+Yeah, Art, I'll tell you, you could be letting down and going into LaGuardia, and you would actually see ships out on the horizon.
+
+[02:43:34] Art Bell:  
+Oh, I know.
+
+[02:43:35] Caller 21 (Dave):  
+You know, maybe up to 50 or 60, with all their lights on, waiting off in the distance. There were no one could see them until the price went up, and then they would come in, dump the fuel, go back home crying. No more fuel, but give us all the money it can get us.
 
 [02:43:52] Art Bell:  
 No, I know you're exactly right, sir. I wouldn't for one second dispute that with you. And there's still all kinds of price manipulation going on, and there's still oil out there. And yes, we can go to ANWR and perhaps should and drill. They've done it safely on the North Slope. I don't see why they cannot at ANWR as well. But what I'm angry about is the fact that at the same time we're doing these short-term things, we're not even talking about the long term, even talking about the future. And if our leaders have any responsibility at all, it's to be concerned about our future. That's what leadership is: look ahead, and if you see a problem, deal with it now. Be a leader. West of the Rockies, you're on the air. Hello.

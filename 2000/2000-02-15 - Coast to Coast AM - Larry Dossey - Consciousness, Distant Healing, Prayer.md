@@ -463,13 +463,19 @@ Then, what does that say about the nature of time? If there could be interventio
 [00:51:46] Larry Dossey:  
 What it means, in my judgment, is that time for this factor of the consciousness is not absolute; it's entirely relative. It is not linear and unidirectional. Time may be absolute and linear for that atomic clock you were describing earlier in the program, but for this aspect of the mind, timelessness, not time, is the premier factor.
 
-Let me give you an example of how this was made real to me in my practice. This way of knowing in which people can acquire information outside the senses and bring it back in ways that may make them help them make smart decisions about their health. I had a patient who came into my office one morning, and she said, "I need your help. I'm scared to death." She said, "Last night I had a dream in which I saw three little white spots on my left ovary," and she said, "I'm afraid that that means cancer." This woman's examination was normal, so we decided to do a sonogram for pelvis. So I took her back and introduced her to the radiologist, and she made the mistake of telling him her dream, and he wasn't exactly into dreams, and he ridiculed her.
+Let me give you an example of how this was made real to me in my practice. This way of knowing in which people can acquire information outside the senses and bring it back in ways that may make them help them make smart decisions about their health. I had a patient who came into my office one morning, and she said, "I need your help. I'm scared to death." She said, "Last night I had a dream in which I saw three little white spots on my left ovary," and she said, "I'm afraid that that means cancer." This woman's examination was normal, so we decided to do a sonogram for pelvis. So I took her back and introduced her to the radiologist, and she made the mistake of telling him her dream, and he wasn't exactly into dreams, and-
+
+[00:53:03] Art Bell:  
+Right.
+
+[00:53:03] Larry Dossey:  
+And he ridiculed her.
 
 [00:53:04] Art Bell:  
 Right.
 
 [00:53:05] Larry Dossey:  
-Right. But she, this woman had her revenge because the radiologist was back in my office about 15 minutes later. Why is it ghost? And I say, what what's wrong with you? What what did you find? He said, three little white spots on her left ovary, exactly as she dreamt. So here you have a woman who was able to acquire, outside of the reach of the senses, information that could have saved her life. As it turned out, these were benign cysts, not cancerous.
+But she, this woman had her revenge because the radiologist was back in my office about 15 minutes later, white as a ghost. And I say, what what's wrong with you? What what did you find? He said, three little white spots on her left ovary, exactly as she dreamt. So here you have a woman who was able to acquire, outside of the reach of the senses, information that could have saved her life. As it turned out, these were benign cysts, not cancerous.
 
 [00:53:38] Art Bell:  
 Yes, but it doesn't really matter to the story, does it?

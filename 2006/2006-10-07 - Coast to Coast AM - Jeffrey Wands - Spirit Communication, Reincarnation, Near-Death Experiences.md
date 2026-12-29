@@ -587,7 +587,13 @@ Okay, so obviously, then you are a psychic.
 Most days.
 
 [00:53:46] Art Bell:  
-Most days. Yes. How did you find this psychic ability in yourself, Jeffrey?
+Most days.
+
+[00:53:47] Jeffrey Wands:  
+Yes.
+
+[00:53:48] Art Bell:  
+Um, how did you find this psychic ability in yourself, Jeffrey?
 
 [00:53:52] Jeffrey Wands:  
 It actually started. It was kind of comical. I was probably about six years old at the time, and my I had gotten in trouble, and I was looking at my mom. And I remember sitting in the room, and I was in the living room. My mother was like going into this whole thing about what I did and what I shouldn't have done. And I looked at my mother very candidly and said to my mother, "By the way, your grandmother is standing in the room, and she's telling me you did this, this, and this when you were my age. Why are you punishing me? You didn't get punished." And she just looked at me like with a real profound, more, you know, profound look, and kind of looked at me and just ignored it. And of course, I ended up getting in trouble. It didn't do me any good, but that was like the instance where it started. And all through childhood, I had all these different instances where you know you talk about imaginary friends. Well, I didn't really have imaginary friends. I had

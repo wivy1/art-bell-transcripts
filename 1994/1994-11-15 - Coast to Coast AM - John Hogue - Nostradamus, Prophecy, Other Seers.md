@@ -327,7 +327,13 @@ I got an interesting message on Internet yesterday that I was going to hold for 
 I had a lady yesterday who called me and said she was hearing voices. Hearing voices, she thought people were electronically putting them in her head. Somebody sent me a message on Internet and said, "If you talk to God, it's praying. If God talks back, it's schizophrenia." And I suppose these prophets are sort of hearing from God or a God power or a power, and are diagnosed as schizophrenic many times.
 
 [00:33:30] John Hogue:  
-Well, I mean that same person on Internet who said that I would not want them to say that in the middle of Cairo about Muhammad going up on the mountain. Indeed. However- however, it is a- it's a fine line. It's a very fine line between madness and messianism. It's- it is a- that's what makes it so dangerous and at the same time, a great risk for the seeker of truth, because you do go on the fringes of your own mind and see what's there.
+Well, I mean that same person on Internet who said that I would not want them to say that in the middle of Cairo about Muhammad going up on the mountain.
+
+[00:33:39] Art Bell:  
+Indeed.
+
+[00:33:40] John Hogue:  
+However- however, it is a- it's a fine line. It's a very fine line between madness and messianism. It's- it is a- that's what makes it so dangerous and at the same time, a great risk for the seeker of truth, because you do go on the fringes of your own mind and see what's there.
 
 [00:34:02] Art Bell:  
 Yes, and so if you began to have terrifying visions, John, uncontrollable, terrifying visions that came to you as dreams or even in waking hours, have-

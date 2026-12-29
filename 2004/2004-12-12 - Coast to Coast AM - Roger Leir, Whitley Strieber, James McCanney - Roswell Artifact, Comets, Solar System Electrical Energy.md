@@ -89,7 +89,7 @@ Gotcha.
 Now the other 0.1%, which consisted of nickel, zinc, and silver, and not only was the silicon showing non-terrestrial isotopic ratios, but each one of the other metals also was non-terrestrial.
 
 [00:07:22] Art Bell:  
-So, at this point, you've got a hot piece on your hand. Two labs, you say?
+Mm-hmm. So, at this point, you've got a hot piece on your hand. Two, two labs, you say?
 
 [00:07:28] Roger Leir:  
 Well, Russell VernonClark did it, and then he sent it to two additional labs to confirm what he did,

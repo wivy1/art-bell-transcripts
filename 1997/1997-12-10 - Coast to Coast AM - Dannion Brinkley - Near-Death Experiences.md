@@ -1319,8 +1319,11 @@ Yeah, a lot of paging radios might be needed in that area.
 [02:01:21] Art Bell:  
 I hear you. I understand.
 
-[02:01:24] Caller 1:  
-I like this guy, Mr. Brinkley.
+[02:01:24] Dannion Brinkley:  
+I like this guy.
+
+[02:01:25] Caller 1:  
+Mr. Mr. Brinkley.
 
 [02:01:26] Dannion Brinkley:  
 Yes.

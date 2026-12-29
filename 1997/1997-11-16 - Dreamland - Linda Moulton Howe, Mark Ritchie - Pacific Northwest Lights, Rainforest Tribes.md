@@ -101,7 +101,13 @@ Yeah, but you would have seen it for 500 miles south.
 Well, there are some confusing reports of red objects in formation.
 
 [00:05:28] Ken Henriksson (recording):  
-They saw close enough to the horizon, just like just the atmospheric diffraction, meaning that the air moving and the water inside the air would have been lensing the light. So you would have been getting reds and blues and all kinds of strange colors.
+They saw close enough to the horizon, just like just the atmospheric diffraction, meaning that the air moving and the water inside the air
+
+[00:05:35] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:05:36] Ken Henriksson (recording):  
+would have been lensing the light. So you would have been getting reds and blues and all kinds of strange colors.
 
 [00:05:40] Linda Moulton Howe:  
 Those red objects in formation that I mentioned to the astronomer came from a report that Peter Davenport at the UFO Reporting Center in Seattle received from Tonasket, Washington, in the Okanogan National Forest. Tonasket is almost in the center of Washington and not far from the Canadian border, east and a little south of Vancouver, not north, as the astronomer saw the debris falling. Perhaps the object seen through the lower atmosphere might have looked red to witnesses in Tonasket, or possibly there was something else moving in the sky further east. Here's what the Okanogan County Sheriff's dispatcher told me when I called.
@@ -197,7 +203,7 @@ Yes, there was a definite formation. There were four on the top in a straight li
 So it was like a formation of four on top and three below, all in a line.
 
 [00:09:43] Marty Kellogg (recording):  
-You have these seven bright lights, and every time I describe it, I hold my hands up and I hold them up in a circle that's about the size of a large coffee cup saucer. And the one of them, the one on the bottom, the most forward or the most north, had three lights coming out of the middle band of it. One light was blue, one light was red, one light was green, and the light that was coming out of it was kind of like a translucent light. You saw a definite color. You know, we can just- Kim and I talked about the color real quickly, but it wasn't like a solid light. It was kind of like putting a drop of food coloring in a glass of water. That sort of translucent color. The others, all the others were just solid globes, except the most southern one on the top was about a third larger than all the others, and it had a tail of light coming out of the top. We looked at it. We talked for a few minutes, and then they were gone.
+You have these seven bright lights, and every time I describe it, I hold my hands up and I hold them up in a circle that's about the size of a large coffee cup saucer. And the one of them, the one on the bottom, the most forward or the most north, had three lights coming out of the middle band of it. One light was blue, one light was red, one light was green, and the light that was coming out of it was kind of like a translucent light. You saw a definite color. You know, we can just- Him and I talked about the color real quickly, but it wasn't like a solid light. It was kind of like putting a drop of food coloring in a glass of water. That sort of translucent color. The others, all the others were just solid globes, except the most southern one on the top was about a third larger than all the others, and it had a tail of light coming out of the top. We looked at it. We talked for a few minutes, and then they were gone.
 
 [00:10:50] Linda Moulton Howe (recording):  
 Well, how did they go?

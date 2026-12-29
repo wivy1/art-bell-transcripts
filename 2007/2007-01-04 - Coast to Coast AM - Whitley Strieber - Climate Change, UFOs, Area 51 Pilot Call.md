@@ -1037,7 +1037,13 @@ Hi.
 Hi, Whitley, and I'm so glad to hear the two of you tonight. Absolutely fascinating. I would like to ask a question I've been wanting to ask for a long time. I'd like to ask you to bring in another element into the discussion to connect the dots between HAARP and everything we've been talking about-how HAARP may have been playing a role, maybe you know, could play a role for good or bad, and and and whether anything that's happened could possibly be attributable to HAARP-and and and last of all, is there any way you can think of that if we were in a electromagnetic celestial pickle that HAARP could actually help?
 
 [02:05:47] Art Bell:  
-All right, HAARP is an interesting subject, Whitley. It's been, as you know, taken over by DARPA. It's cranked up to incredible levels, and it's playing with the ionosphere. So,
+All right, HAARP is an interesting subject, Whitley. It's been, as you know,
+
+[02:05:52] Whitley Strieber:  
+Yeah.
+
+[02:05:52] Art Bell:  
+taken over by DARPA. It's cranked up to incredible levels, and it's playing with the ionosphere. So,
 
 [02:06:00] Whitley Strieber:  
 Right. Yeah, HAARP is using using essentially microwave energy or a similar energy to heat the ionosphere, with unknown results. And I can assure you that they have never done any kind of environmental impact analysis of that at all.

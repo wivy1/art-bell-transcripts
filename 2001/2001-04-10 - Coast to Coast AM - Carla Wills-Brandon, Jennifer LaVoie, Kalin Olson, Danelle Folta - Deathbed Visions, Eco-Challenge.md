@@ -42,9 +42,18 @@ Jennifer.
 Yeah, Mark's busy guy with Survivor and the Eco-Challenge and Combat Missions. I think is the newest show.
 
 [00:05:23] Art Bell:  
-How could anybody design something so incredibly? What's the right word? Torturous. I don't even know if that does it service. How much torture was there involved in doing what you did? Girls, oh, are you sleeping?
+How could anybody design something so incredibly? What's the right word? Torturous. I don't even know if that does it service. How much torture was there involved in doing what you did?
 
-[00:05:42] Kalin Olson:  
+[00:05:39] Jennifer LaVoie:  
+Girls?
+
+[00:05:40] Kalin Olson:  
+Oh, oh.
+
+[00:05:41] Jennifer LaVoie:  
+Are you sleeping?
+
+[00:05:44] Kalin Olson:  
 I'm awake. I have to say, I mean, yeah, there. You just have to kind of go to another place. I mean, yeah, the pain is there, but you know it when you go what you're up for, and basically you just try and prepare yourself mentally for it, and you just get through it.
 
 [00:06:04] Art Bell:  
@@ -62,8 +71,8 @@ I don't think Danelle cried. This is Kalin. I don't think Danelle shed one tear.
 [00:06:20] Art Bell:  
 Really?
 
-[00:06:20] Danelle Folta:  
-I didn't.
+[00:06:20] Kalin Olson:  
+I didn't see her cry.
 
 [00:06:21] Jennifer LaVoie:  
 Yeah, well, I shed enough for her.
@@ -531,7 +540,13 @@ Yeah, there are times where you spent hours with the same team with another team
 Is there anything that you girls can think of that you could have done differently that might have had you finish actually ranked?
 
 [00:31:34] Jennifer LaVoie:  
-Absolutely. Well, how about bringing a derailleur?
+Absolutely. Well-
+
+[00:31:35] Kalin Olson:  
+Well, we-
+
+[00:31:36] Jennifer LaVoie:  
+How about- how about bringing a derailleur?
 
 [00:31:38] Kalin Olson:  
 Yeah, I mean as far as equipment goes, what can you do? You know, we-
@@ -981,10 +996,10 @@ I'm scared to death. We all are scared to death of death.
 Yeah. Well, that depends. But she really was scared of dying, and she knew that she was dying, and she was just having a real rough time. She was fearful of what would happen to her after she passed, and suddenly she perked up, according to this woman, and she started talking to people in the room that nobody else could see, and she started calling them out by name, and they were relatives.
 
 [00:57:06] Art Bell:  
-Oh, oh, really?
+Oh, oh, oh, really?
 
 [00:57:09] Carla Wills-Brandon:  
-They were deceased relatives.
+They were deceased relatives. Yeah.
 
 [00:57:11] Art Bell:  
 You're sure of that? In other words, they check the names, they know.
@@ -1574,13 +1589,19 @@ I have had absolutely none of that.
 None of that?
 
 [01:50:45] Carla Wills-Brandon:  
-None of that. None. It's a consistent message. I mean, in some of the visions, now I will validate that some people, when they're getting ready to pass, what they will do is they will have they'll slip into unconsciousness, or they'll have a dream, and they'll have visions of what it's like on the other side. And usual descriptions are beautiful, wonderful. I can't wait to go. I'm so happy. I'm no longer scared. I just I haven't picked up on any of the notions of hell, not at all.
+None of that. None. It's a consistent message. I mean, in some of the visions, now I will validate that some people, when they're getting ready to pass, what they will do is they will have they'll slip into unconsciousness, or they'll have a dream, and they'll have visions of what it's like on the other side. And usual descriptions are beautiful, wonderful. I can't wait to go. I'm so happy. I'm no longer scared. I just I haven't picked up on any of the notions of hell.
+
+[01:51:20] Art Bell:  
+So-
+
+[01:51:20] Carla Wills-Brandon:  
+Not at all.
 
 [01:51:21] Art Bell:  
-But I mean, even the worst serial killer you can imagine in his last dying seconds, then you think is going to say, "Whoa, mom, dad, cousin Bruce," you know, and so forth and so on.
+But, but I mean, even the worst serial killer you can imagine in his last dying seconds, then you think is going to say, "Whoa, mom, dad, cousin Bruce," you know, and so forth and so on. That, that-
 
 [01:51:37] Carla Wills-Brandon:  
-That I don't think it works that way.
+I don't think it works that way.
 
 [01:51:39] Art Bell:  
 Well, but with no evidence of anything negative on the other side.

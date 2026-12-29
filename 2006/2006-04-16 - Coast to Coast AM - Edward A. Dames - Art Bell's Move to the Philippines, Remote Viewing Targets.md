@@ -164,7 +164,13 @@ First of all, we were not allowed to be alone, unchaperoned at any case until af
 Actually, I think it's "I will" is a tradition in the Philippines. Anyway, yes. So there's that. It's very strict, and of course, the country's mostly Catholic. As I said last night, in our country, we separate religion from government, and in the Philippines, religion essentially runs government.
 
 [00:23:53] Caller 3:  
-It sure does. Yeah. And I finally a few days before I was ready to leave, I went over and asked my father-in-law, whose primary language is Chinese, and I asked my wife to interpret. And then her big brother jumped in and interpreted, and I asked for his daughter's hand in marriage. And this turned out to be my best friend. He's the one that introduced us because he had married her sister a year and a half before.
+It sure does.
+
+[00:23:54] Art Bell:  
+Yeah.
+
+[00:23:55] Caller 3:  
+And I finally a few days before I was ready to leave, I went over and asked my father-in-law, whose primary language is Chinese, and I asked my wife to interpret. And then her big brother jumped in and interpreted, and I asked for his daughter's hand in marriage. And this turned out to be my best friend. He's the one that introduced us because he had married her sister a year and a half before.
 
 [00:24:24] Art Bell:  
 I see.
@@ -2423,7 +2429,13 @@ Yep. Okay, I remember. Wildcard line, you're on the air with Major Ed Dames.
 Hi, Art. God bless you. Major Dames, I have a question. It's not so much about politics, but more about science. Because whenever we find, for example, something like another creature, other than our own species, able to communicate in a sophisticated way, this is a thing of interest, and it adds to our understanding of the diversity and beauty, and as well as just our understanding about the universe. And when I was 15, I discovered a kind of communication in yellow jackets in which one of them knows where the nest is, but the other ones don't because the nest has been illuminated at night by artificial light or it's been moved by the experimenter or something like this. And they're all searching for it, and then one finds it, and then she needs to tell the other ones where it is. And the method that they use there are two possible interpretations of what I saw, and there's an ambiguity between the two. And I want to see if you have the insight, either with or without remote viewing, to figure out which of these two possibilities is the real one. I can't find out because this species is almost extinct. It's been replaced by a European one that's been introduced here.
 
 [02:19:25] Edward A. Dames:  
-You're talking about the actual transmission of information that modality, yes. Well, what happened? Perhaps several modalities.
+You're talking about the actual transmission of information, that modality -
+
+[02:19:29] Caller 25:  
+Yes. Well, what happened -
+
+[02:19:30] Edward A. Dames:  
+Or perhaps several modalities.
 
 [02:19:31] Caller 25:  
 Well, I'll tell you what actually - it's a visual modality, but the way it works.
@@ -2435,10 +2447,16 @@ Oh, excuse me, sir.
 Yes.
 
 [02:19:36] Edward A. Dames:  
-You think it's a visual modality, but you really don't know.
+You think it's a visual modality, but you really don't know, do you?
 
 [02:19:38] Caller 25:  
-Oh, well, let me tell you. Let me tell you what I was able to ascertain. Okay. That's true. That's invariant in both interpretations. Then I'll tell you the difference between.
+Oh, well, let me tell you. Let me tell you what I was able to ascertain.
+
+[02:19:41] Edward A. Dames:  
+Okay.
+
+[02:19:41] Caller 25:  
+That's true. That's invariant in both interpretations. Then I'll tell you the difference between.
 
 [02:19:47] Art Bell:  
 All right. We don't have a lot of time, so go ahead.

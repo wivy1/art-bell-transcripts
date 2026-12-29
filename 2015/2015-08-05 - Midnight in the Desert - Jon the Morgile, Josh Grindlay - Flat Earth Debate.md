@@ -602,7 +602,7 @@ Oh.
 Money. So who's making money on these movies, Jon? I mean, this is amazing.
 
 [00:42:03] Jon the Morgile:  
-I don't know. Are you? I don't know.
+I don't know. Are you? Are you? I don't know.
 
 [00:42:06] Josh Grindlay:  
 No, no, certainly not me, and certainly not NASA. NASA is not making money in anything. It's doing pure science. This is what gets into textbooks. This is what you should be you know
@@ -1118,7 +1118,13 @@ I was being sarcastic, but okay.
 No, I know you were, but it does. It explains it to the T. And it also explains why if you take a steel ball bearing and roll it on a table, and the table is tilted, so it is now accelerated as it's rolling faster and faster. All of that, which has nothing to do with the, you know, the atmosphere of the earth or the shape of the earth, just conservation of momentum, acceleration, velocity. All of that is explained by Newton's laws. That's what I'm trying to convince you of.
 
 [01:03:46] Jon the Morgile:  
-Well, there's basic understanding of motion. Yeah, I mean, I agree. There are laws like what goes up must come down. I agree, that's a law of physics. But I disagreed that gravity was a simply a theory.
+Well, there's - there are laws.
+
+[01:03:46] Josh Grindlay:  
+Basic understanding of motion.
+
+[01:03:48] Jon the Morgile:  
+Yeah, I mean, I agree. There are laws like what goes up must come down. I agree, that's a law of physics. But I disagreed that gravity was a simply a theory.
 
 [01:03:56] Josh Grindlay:  
 And what the source of acceleration is, which is gravity, in the case that we're talking about here. Well, so what I'm trying to convince you of is that there is a reasoned approach which has been worked out with great minds, the real heroes of science, people like Newton and then Einstein, much, much later. And you can't deny these guys. They weren't. It had nothing to do with the Earth being round. Of course, the Earth being a globe, as we know it is, allowed many other things to be explained by the same basic laws of motion, and allowed us to get to the moon and to get a spacecraft out to the planet Pluto. All of that wouldn't have been possible without the physics that has been developed and understood over the last 350 years.

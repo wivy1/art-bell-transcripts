@@ -593,7 +593,13 @@ I sure am. I anointed a prophet a long time ago on a 700 Club broadcast, and I c
 All right, so your credentials as a fanatic Christian are established. So what?
 
 [00:35:42] Caller 8:  
-Well, today I was given oracles at Stanford University and UC Berkeley both. Yeah. Anyway, so I'm at the Presidio, and I'm praying a couple of days before Desert Storm started.
+Well, today I was given oracles at Stanford University and UC Berkeley both.
+
+[00:35:47] Art Bell:  
+Yes.
+
+[00:35:47] Caller 8:  
+But anyway, so I'm at the Presidio, and I'm praying a couple of days before Desert Storm started.
 
 [00:35:52] Art Bell:  
 Yes.
@@ -2270,7 +2276,13 @@ But there's one other thing I was going to pass on because you know Redding gets
 Yes.
 
 [02:20:50] Caller 20:  
-Like 120. Really. There's some stuff that I got, and I've tried it over a year, and it's a funny little name. It's zero zero seven. That's just a number, and it comes in a little bottle. You can get it at a health food store.
+Like 120.
+
+[02:20:51] Art Bell:  
+Really?
+
+[02:20:52] Caller 20:  
+There's some stuff that I got, and I've tried it over a year, and it's a funny little name. It's zero zero seven. That's just a number, and it comes in a little bottle. You can get it at a health food store.
 
 [02:21:07] Art Bell:  
 I wonder why they call it that. I mean,
@@ -3446,7 +3458,13 @@ They could control the people very easily, the stupid, uneducated masses, which 
 Well, even I could do that. I mean, if I could figure out a way to not get the sun to come up till eleven forty five tomorrow morning nationwide, and I could actually produce that, I could scare the hell out of everybody.
 
 [02:57:35] Caller 33 (Louis):  
-Well, that's what you know. The face on Mars. I think the only face we have to worry about is the face we see reflected back at us in the mirror. Yeah. What do you think?
+Well, that's what you know. The face on Mars. I think the only face we have to worry about is the face we see reflected back at us in the mirror.
+
+[02:57:42] Art Bell:  
+Yeah.
+
+[02:57:43] Caller 33 (Louis):  
+What do you think?
 
 [02:57:43] Art Bell:  
 Well, I think you're probably right. I do. I do. I do. I think that is the face we have to worry most about. That's not to say the face on Mars is not something to. And by tomorrow we're going to have the photographs of the city area by tomorrow night. We should have some good photographs. Now, what lesson did we learn from the last raw data that they gave us? Raw data in quotes. Okay. We learned that we should not look at and judge the first photograph that is pulled from this raw data by airtime. By the time I get on the air tomorrow night, we should have some sort of decent image from NASA. I therefore have scheduled Richard Hoagland for tomorrow night. It will be an interesting program, one way or the other. Believe me, one way or the other, it's going to be an interesting. So, whatever you do, you don't want to miss tomorrow night. West of the Rockies, you're on the air. Hello.

@@ -300,10 +300,10 @@ So major weather pattern changes and the keynote, if we were to look at in 1996,
 Those things have already begun to occur, of course, in the Northwest, in even Southern California and here in the desert where I am, it's been a very strange year, Gordon.
 
 [00:27:03] Gordon-Michael Scallion:  
-Yeah.
+Yes. Yeah.
 
 [00:27:04] Art Bell:  
-Yeah. When you see these things, when you see wind and rain and flooding and tornadoes, do you see them vividly as one of us would observe a movie, or in what manner do they, do they be apparent - become apparent to you?
+When you see these things, when you see wind and rain and flooding and tornadoes, do you see them vividly as one of us would observe a movie, or in what manner do they, do they be apparent - become apparent to you?
 
 [00:27:24] Gordon-Michael Scallion:  
 They they come one of three ways. One is that it'll occur in a dream state, which is a lucid dream, and I can see it in full detail and because it's lucid, I can actually interact with it.

@@ -1692,7 +1692,7 @@ Right. Well, like I said, she when she came here, tried to get rid of it. Then s
 All right, there must have been a way that you finally got rid of this thing. What did you do?
 
 [01:40:41] Deborah Moffitt:  
-First, let me tell you about the spear because that is
+First, let me tell you about the spear because that is so
 
 [01:40:44] Art Bell:  
 Oh, that's right, the spear. Oh, God, yes,

@@ -20,7 +20,19 @@ Sure.
 We have a rather interesting report, and I would like to emphasize that it's unconfirmed at this point. And I think part of the reason I'm so anxious to share this with your listeners tonight is we would like more information on this one. If there's anyone within earshot of us tonight who may have seen this event. It happened just about 45 minutes ago, out east of Los Angeles, and I think our rapid response to this one, Art, may have us ahead of the black helicopters and the men in black in this instance.
 
 [00:04:01] Art Bell:  
-But I tell you, let me tell you before you say it. Let me tell you a really interesting story. Earlier today, I had Newsweek magazine here. You know, they're here to do a story, and you know where I live here in Burbank. Yep. About three quarters of the way through the interview, all of a sudden I hear whop, whop, whop, whop, whop, whop, whop outside. I said, "Quick!" And we ran outside. Then the Newsweek fellow, actually the LA Editor chief in L.A. ran outside with me on my front lawn, what I call my front desert, I guess. And here's this gigantic black helicopter, probably no more than about 200 feet in the air, screaming toward Area 51 right across me. He said, "You know, I never would have believed it unless I'd seen it."
+But I tell you, let me tell you before you say it. Let me tell you a really interesting story. Earlier today, I had Newsweek magazine here. You know, they're here to do a story,
+
+[00:04:13] Peter Davenport:  
+Mm-hmm.
+
+[00:04:14] Art Bell:  
+and you know where I live here in Pahrump.
+
+[00:04:16] Peter Davenport:  
+Yep.
+
+[00:04:17] Art Bell:  
+About three quarters of the way through the interview, all of a sudden I hear whop, whop, whop, whop, whop, whop, whop outside. I said, "Quick!" And we ran outside. Then the Newsweek fellow, actually the LA Editor chief in L.A. ran outside with me on my front lawn, what I call my front desert, I guess. And here's this gigantic black helicopter, probably no more than about 200 feet in the air, screaming toward Area 51 right across me. He said, "You know, I never would have believed it unless I'd seen it."
 
 [00:04:53] Peter Davenport:  
 And let me guess, he left his camera on the couch when he ran out, and he didn't get photographs.
@@ -29,7 +41,19 @@ And let me guess, he left his camera on the couch when he ran out, and he didn't
 No, he didn't have a photographer with him, but he saw it.
 
 [00:05:03] Peter Davenport:  
-That's always the case. That's the story we hear every day, every day. Yeah. Well, this, in light of some of your recent programs, Art, I'm thinking specifically of General A with Dr. Roger Leir and Derrel Sims recently. Also, some of your very good coverage of some of these lights that are seen streaking over the United States. I think we're probably like-minded in assuming that not all of them are meteors.
+That's always the case. That's the story we hear every day,
+
+[00:05:06] Art Bell:  
+Yeah.
+
+[00:05:06] Peter Davenport:  
+every day.
+
+[00:05:07] Art Bell:  
+Yeah.
+
+[00:05:07] Peter Davenport:  
+Yeah. Well, this, in light of some of your recent programs, Art, I'm thinking specifically of General A with Dr. Roger Leir and Derrel Sims recently. Also, some of your very good coverage of some of these lights that are seen streaking over the United States. I think we're probably like-minded in assuming that not all of them are meteors.
 
 [00:05:30] Art Bell:  
 That's right.
@@ -2852,7 +2876,13 @@ How?
 Turn ten of them off. However many you've got, turn them all off.
 
 [04:00:43] Caller 23 (Duane):  
-Yeah, there are. Good. Yeah. See, I had that problem. I'm listening to WHS, obviously. By the way, eleven hundred.
+Yeah, they're off.
+
+[04:00:44] Art Bell:  
+Good.
+
+[04:00:45] Caller 23 (Duane):  
+Yeah. See, I had that problem. I'm listening to WLS out of Chicago. By the way, eleven hundred.
 
 [04:00:50] Art Bell:  
 Why would the purifier even need a radio for communication?

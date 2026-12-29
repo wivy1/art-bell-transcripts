@@ -455,7 +455,7 @@ Okay, so we're about the same age. You've been doing this all your life, then?
 Yes, I have.
 
 [00:42:57] Art Bell:  
-It'll be very, very interesting to talk to a researcher, especially for the first time, and sort of see what your conclusions are after all these years.
+Hmm. It'll be very, very interesting to talk to a researcher, especially for the first time, and sort of see what your conclusions are after all these years.
 
 [00:43:08] Dick Criswell:  
 Well, they have changed over the years. I mean, there's nothing that I have encountered that's concrete. It just seems to change.
@@ -698,7 +698,7 @@ Production machines. I worked for a bearing manufacturer, and we would work on s
 Okay, well, that's a very straightforward kind of job, and so you were a working man all your life, and this seems like I don't know, seems like an experience that's sort of so far away from what you would expect somebody with your background to have. Any idea why you?
 
 [00:54:46] Dick Criswell:  
-I look back upon it, Art, I get bits and pieces from my parents now that will discuss certain things that happened to them. They had an experience, but I had to really drag it out of them. And as I've learned in my research, that this kind of runs in families.
+As I look back upon it, Art, I get bits and pieces from my parents now that will discuss certain things that happened to them. They had an experience, but I had to really drag it out of them. And as I've learned in my research, that this kind of runs in families.
 
 [00:55:11] Art Bell:  
 And what did your parents say? In other words, were they too visited? Did they have a sighting or an abduction experience or what?

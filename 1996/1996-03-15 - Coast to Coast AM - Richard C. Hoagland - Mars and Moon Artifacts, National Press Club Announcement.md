@@ -181,7 +181,7 @@ It is glass.
 Mostly translucent, you said.
 
 [00:17:21] Richard C. Hoagland:  
-It is, it is mostly translucent. Now, what happens is when you shoot an object through glass, it distorts because glass has a refractive index.
+It is, it is mostly translucent. Now, what happens is when you shoot an object through glass, it distorts because glass has a refractive index. All right?
 
 [00:17:29] Art Bell:  
 That's correct. Yes, of course.
@@ -624,7 +624,7 @@ Yes.
 You get a round black sheath. You get a bright copper thing in the center. That's the wire.
 
 [00:52:15] Art Bell:  
-Correct. That's right. Yes.
+Correct. That's right. Yes. Mm-hmm.
 
 [00:52:16] Richard C. Hoagland:  
 The only place where it can see space, it can see the ion cloud, and the whole 13 miles is the end of the tether. That's the other spark, brilliantly glowing, as bright as the 5-foot satellite at the top 13 miles above it. I rest my case.
@@ -891,7 +891,7 @@ There was pretty heavy evidence in there, I thought.
 There is. There was. In fact, Bill Cote, the director and producer, is getting a lot of flak for mail now.
 
 [01:08:14] Art Bell:  
-I'm sure. yes.
+I'm sure he is.
 
 [01:08:15] Richard C. Hoagland:  
 A lot of heavy negative response to that program.
@@ -1439,7 +1439,7 @@ So what you need to do is call other libraries. Okay, now I find it kind of curi
 Unbelievable. Yes.
 
 [01:46:42] Richard C. Hoagland:  
-It's kind of curious. Now, the story gets even weirder. We are in discussion through a another friend of mine with the publisher of the New York Times, Arthur Sulzberger himself.
+It's kind of cu- Now, the story gets even weirder. We are in discussion through a another friend of mine with the publisher of the New York Times, Arthur Sulzberger himself.
 
 [01:46:52] Art Bell:  
 Yes, sir.

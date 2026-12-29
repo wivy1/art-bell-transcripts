@@ -638,7 +638,7 @@ I know so many people have said this, doctor, and they're called by various name
 It's Homo sapien becoming Homo noeticus. It's an advanced civilization. And
 
 [01:34:03] Art Bell:  
-All right,
+All right. All right.
 
 [01:34:04] Roger Leir:  
 I think there's a lot of examples. Now, if you want to look at the world picture.
@@ -791,10 +791,10 @@ Absolutely.
 And again, I would ask you, what are they monitoring? And but you wouldn't have that answer, of course. You couldn't.
 
 [01:46:58] Roger Leir:  
-Well, my answer is that it is the change in the genetic manipulation that's going on. Is it a successful manipulation or is it not? If we know that DNA gives off an electronic signature, it probably gives off information according to the DNA strand.
+Well, my answer is that it is the change in the genetic manipulation that's going on. Is it a successful manipulation or is it not? If we know that DNA gives off an electronic signature, it probably gives off information according to the DNA stranding.
 
 [01:47:18] Art Bell:  
-Isn't that interesting? Isn't that interesting? Well, one would imagine that a DNA change is a painfully slow thing to attempt to monitor, unless you're affecting it in some way. So you're suggesting there's an abduction, there's a change made, and then they're monitoring that change with that device.
+Isn't that interesting? Isn't that interesting? Well, one would imagine that a DNA change is a painfully slow thing to attempt to monitor, unless, unless you're affecting it in some way. So you're suggesting there's an abduction, there's a change made, and then they're monitoring that change with that device.
 
 [01:47:44] Roger Leir:  
 Right on the nail's head.
@@ -902,10 +902,13 @@ It should have read what?
 It should have read the military, congressional, military complex.
 
 [02:00:20] Art Bell:  
-Military congressional military complex.
+Military congressional military-
 
-[02:00:23] Roger Leir:  
-Right.
+[02:00:22] Roger Leir:  
+Complex. Right.
+
+[02:00:23] Art Bell:  
+Complex.
 
 [02:00:26] Art Bell:  
 Well, it was pretty startling, just the way it was, frankly. But again, let's pretend I'm President Obama, all right? And you're the one who's told me this information, and I'm saying, "Look here, I want to speak to the American people. I want to tell them the truth." What would you say to me?

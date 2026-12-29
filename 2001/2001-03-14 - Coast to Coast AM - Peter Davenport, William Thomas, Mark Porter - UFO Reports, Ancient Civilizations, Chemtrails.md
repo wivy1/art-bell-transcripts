@@ -181,7 +181,13 @@ Am I on now?
 Probably. Well, where are you calling from?
 
 [00:34:18] Caller 3:  
-Cleveland, Ohio. WTAM.
+Cleveland, Ohio.
+
+[00:34:19] Art Bell:  
+Cleve-
+
+[00:34:20] Caller 3:  
+WTAM.
 
 [00:34:20] Art Bell:  
 Oh, WTAM, the Monster. Yes.

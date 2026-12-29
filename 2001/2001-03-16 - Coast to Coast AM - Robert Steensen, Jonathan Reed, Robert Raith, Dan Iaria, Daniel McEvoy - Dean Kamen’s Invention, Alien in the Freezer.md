@@ -239,7 +239,13 @@ Sure.
 Okay. It's called the iBOT Transporter.
 
 [00:43:52] Art Bell:  
-The iBOT Transporter. The iBOT Transporter. Why did you choose, Robert? I'm curious why you chose my program to break this to the nation.
+The iBOT Transporter.
+
+[00:43:55] Robert Steensen:  
+Mm-hmm.
+
+[00:43:56] Art Bell:  
+The iBOT Transporter. Why did you choose, Robert? I'm curious why you chose my program to break this to the nation.
 
 [00:44:07] Robert Steensen:  
 Well, it's funny. I tuned in when Richard Hoagland, you know Richard, and he was- he said, "Well, I found an interesting patent, and it looks like there's somebody who has a patent on something that defies gravity." That got my curiosity, so I looked into this and used some of my, well, voodoo, what I do, to look up things, and I tracked this down, and then it just- we both ran into each other basically, and you know he wasn't too far off. It is somewhat defying gravity by a balancing act.
@@ -1880,7 +1886,19 @@ Later on, I went back out and opened the freezer, and it would stop screaming. I
 Really?
 
 [02:30:28] Jonathan Reed:  
-Sat on the floor. Yeah. Looked at me, and then got back in by itself. It liked the cold.
+Sat on the floor.
+
+[02:30:29] Art Bell:  
+Yeah?
+
+[02:30:30] Jonathan Reed:  
+Looked at me, and then got back in by itself.
+
+[02:30:33] Art Bell:  
+What?
+
+[02:30:33] Jonathan Reed:  
+It liked the cold.
 
 [02:30:35] Art Bell:  
 It knew then that some kind of healing process was underway with the cold.
@@ -2081,7 +2099,13 @@ Okay.
 And so I was nearby the area where this all happened, and that's kind of what piqued my interest. I heard the broad- the initial broadcast and listened to the several subsequent broadcasts. And I left Microsoft at the end 1998. Went back to my hometown here in Indiana, and I kind of kept in tune, listening to see what would happen, and hadn't heard anything for quite some time. So I emailed Dr. Reed in June or July of 1999, kind of inquiring as to what had happened since his last Art Bell appearance, because there seemed to be quite a lull, and I hadn't heard of anything happening. I wasn't aware at that time that he had presented in San Diego, and that he had been shot after returning to Canada shortly after that presentation.
 
 [02:45:55] Art Bell:  
-Ah, he was shot. That's true. Right. Hold on, just one second. Let me see if I can get rid of this noise. I'm trying to get things reorganized here. And anyway, proceed. I guess we now- we've- I'll tell you what we're going to do. I've still got you, Robert Raith. I've got you back, I think, don't I?
+Ah, he was shot. That's true.
+
+[02:45:57] Dan Iaria:  
+Right.
+
+[02:45:58] Art Bell:  
+Hold on, just one second. Let me see if I can get rid of this noise. I'm trying to get things reorganized here. And anyway, proceed. I guess we now- we've- I'll tell you what we're going to do. I've still got you, Robert Raith. I've got you back, I think, don't I?
 
 [02:46:16] Robert Raith:  
 Yes, you do.

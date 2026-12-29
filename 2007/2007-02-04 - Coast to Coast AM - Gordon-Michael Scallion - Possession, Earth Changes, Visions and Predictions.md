@@ -1151,7 +1151,13 @@ So and he's saying 15 degrees to the right or the east of that.
 Okay. Wow. That's quite a bit more. All right. Great. I'm going to try it.
 
 [02:05:07] Art Bell:  
-Yeah. Oh, good. Give it a try. And how about the music and the light? Does that make sense to you?
+Yeah. Oh, good.
+
+[02:05:08] Caller 12 (Heather):  
+Okay.
+
+[02:05:08] Art Bell:  
+Give it a try. And how about the music and the light? Does that make sense to you?
 
 [02:05:13] Caller 12 (Heather):  
 Yes, it actually does.

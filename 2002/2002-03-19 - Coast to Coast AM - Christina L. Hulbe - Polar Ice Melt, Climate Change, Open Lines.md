@@ -594,7 +594,13 @@ Somehow. Somehow, but it would mean in the short term though that European count
 That's true. So it's a thing that we need to develop better models to try to understand. We're increasingly getting the observational data sets that we need to use to develop the models to test the models, and really this is happening in my field. It's happening in many fields of earth science. The amount of data that we have is just increasing by leaps and bounds, and it's really pushing us as modelers to be more accurate, to be more precise. It's giving us better tests. And
 
 [01:16:12] Art Bell:  
-Well, you know, a lot of people scoff and really scoff at models. Oh, of course. They they just they have their heads in the sand about the whole thing, and they say this is all baloney.
+Well, you know, a lot of people scoff and really scoff at models, period. I mean,
+
+[01:16:16] Christina L. Hulbe:  
+Oh, of course.
+
+[01:16:17] Art Bell:  
+they, they just they have their heads in the sand about the whole thing, and they say this is all baloney.
 
 [01:16:23] Christina L. Hulbe:  
 Well, I'll tell you, you know, if you're a modeler, you scoff at them too. I mean, one of the jobs of being a scientist is being a skeptic, and so you know certainly when I go to a meeting and stand up and talk about whatever it is that I'm doing, I've got to have some list of well, you know, not not caveats, but this is I'm doing this to the best of my ability. Here, what my limitations are, that's essentially a part of the process. And just as a consumer of scientific information, you need to be looking for that stuff. You know, is this person just making a prediction, or is this person saying,
@@ -1984,7 +1990,19 @@ I like it when you do that. You do it sort of inconsistently. The back...
 I do it just every now and then. Well, now that you have brought it up and the music is rolling, then yes, you may have the honors.
 
 [02:48:53] Caller 30 (Ziggy):  
-Oh, thank you. Good night, America, from Northern California. And hey, hey, Art. Hey, Art. Do you do me a favor?
+Oh, thank you. Good night, America, from Northern California. And hey, hey, Art?
+
+[02:49:02] Art Bell:  
+Hmm?
+
+[02:49:03] Caller 30 (Ziggy):  
+Hey, Art?
+
+[02:49:03] Art Bell:  
+Mm-hmm.
+
+[02:49:04] Caller 30 (Ziggy):  
+Could you do me a favor?
 
 [02:49:07] Art Bell:  
-You don't have to hold on for that because I only have time to say good night.
+You'll have to hold on for that because I only have time to say good night.

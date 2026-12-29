@@ -146,10 +146,13 @@ Okay, and the second question is your second guests, the ones that recorded the 
 Yes.
 
 [00:24:52] Caller 3:  
-You know, several years ago there used to be all this controversy about backward masking on record albums and people playing records backwards to hear messages. I'm just wondering-
+You know, several years ago there used to be all this controversy about backward masking on record albums and people playing records backwards to hear messages.
 
-[00:25:02] Art Bell:  
-Dead and all that kind of thing.
+[00:25:01] Art Bell:  
+Paul is, Paul is dead and all that kind of thing.
+
+[00:25:01] Caller 3:  
+I was just wondering-
 
 [00:25:03] Caller 3:  
 Right. Yeah. I was just wondering if they had ever done that with their tapes, played any of them backwards, or sped them up, or slowed them down to see if they were getting messages both forward and reverse.
@@ -632,7 +635,13 @@ Three attack, and they all died. But that was it. The attacks stopped, and the r
 Communication.
 
 [00:52:42] Edward A. Dames:  
-Communication. There were others that knew what happened.
+Communication. Mm-hmm.
+
+[00:52:44] Art Bell:  
+Oh.
+
+[00:52:44] Edward A. Dames:  
+There were others that knew what happened.
 
 [00:52:46] Art Bell:  
 Oh. Wow.

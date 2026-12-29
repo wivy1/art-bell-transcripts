@@ -1154,7 +1154,7 @@ Well, I don't blame you for not wanting to get too comfortable with the term tim
 Okay, well maybe it is. I just have a different way of looking at it.
 
 [01:22:49] Art Bell:  
-If you could, for example, leap ahead and understand your knowledge of your own investments in the stock market two years or five years from now, you'd really be on to something, wouldn't you?
+If you could, for example, leap ahead and understand your knowledge of your own investments in the stock market two years or five years from now, then you'd really be on to something, wouldn't you?
 
 [01:23:07] Dale Graff:  
 Yeah. Again, this gets into the probability thing because when you're going into something like that, which has a huge amount of other interactions, almost an infinite amount of other decisions that are going on in that time frame.
@@ -2885,7 +2885,7 @@ I don't think so. I think really no. I think the it was such it would be such a 
 Oh yeah, but my question assumed that it was practical, and then asks about the I suppose the ethics of intelligence agencies.
 
 [03:21:03] Dale Graff:  
-Yeah, I can't speak to that. The I just don't think anyone would really sit down and purposely do that type of thing using mental techniques. Just an opinion I have.
+Yeah, I can't speak to that. I just don't think anyone would really sit down and purposely do that type of thing using mental techniques. Just an opinion I have.
 
 [03:21:16] Art Bell:  
 Okay, and that's today's intelligence agencies versus

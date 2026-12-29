@@ -583,7 +583,16 @@ Oh.
 This was the big problem we were trying to discover. But all the observations so far seem to say that that will not happen. What will happen is the universe will expand forever. And this seems to have been. You can use other methods as well: galaxy counts at different distances, and examination of the size of very small distortions in the microwave background, which I'll explain later. And all these seem to indicate that the universe is infinite and expanding. And then, of course, according to scientists generally, the chances of intelligent life developing on planets like ours is very, very small. But if you have a vast number of events, then even very, very small probabilities can get an awful lot of results.
 
 [00:58:35] Art Bell:  
-Well, yes, the numbers grow rather large, considering the totality of the numbers. Yeah.
+Well, yes, the numbers grow rather large-
+
+[00:58:38] Adair Butchins:  
+Yes.
+
+[00:58:38] Art Bell:  
+Considering the totality of the numbers. Yes.
+
+[00:58:39] Adair Butchins:  
+I mean-
 
 [00:58:40] Adair Butchins:  
 Even the universe that we can observe now we can only observe the universe for the last approximately 15 billion years that light has been travelling. According to the Hubble Space Telescope, there are something like 50 billion galaxies, each galaxy with approximately, say, an average of 200 billion stars, and that's just the universe we could, in principle or in theory, observe. That gives an awful lot of cases, and so even an extremely rare case of the
@@ -1567,10 +1576,19 @@ A huge hello back.
 Mr. Butchins, I understand that the universe is expanding and that it's growing faster and faster.
 
 [02:23:06] Adair Butchins:  
-That is the latest observation. Yes.
+That, that is the latest, the latest observation. Yes.
+
+[02:23:07] Caller 6:  
+This reminds me-
 
 [02:23:10] Caller 6:  
-This reminds me of gravity, like things falling towards Earth. My question is, what do you think we're expanding towards?
+This reminds me of gravity, like things falling towards Earth.
+
+[02:23:14] Adair Butchins:  
+Yes.
+
+[02:23:14] Caller 6:  
+My question is, what do you think we're expanding towards?
 
 [02:23:16] Adair Butchins:  
 We're not expanding towards anything. We're just expanding, and it's rather difficult. We talk about the size of the universe and so on. We're talking about the observed universe, the universe that we could observe from the Big Bang to the present day, which is as far as light could travel. But of course, the universe is infinite. It has always been infinite, but it's still expanding. It's a very difficult concept to grasp: that a universe that was very dense is infinite, and it's expanding, and it's still infinite. It doesn't expand into anything. Space itself is expanding. I'm sorry if this sounds obscure,

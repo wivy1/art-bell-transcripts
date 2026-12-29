@@ -2617,10 +2617,22 @@ It's in the records. You can find, you know, in the center of the Atlantic Ocean
 Yes.
 
 [02:04:48] Caller 28 (Marie):  
-And if you study and read any books on plate tectonics, you will notice that the magnetic poles have reversed themselves quite a few times. It will point when you have rocks that come up hot; they freeze the magnetic north or south, and it shows that right in the ridge it's happened before.
+And if you study and read any books on plate tectonics, you will notice that the magnetic poles have reversed themselves quite a few times. It will point when you have rocks that come up hot; they freeze the magnetic north or south, and it shows that right in the ridge
+
+[02:05:05] Art Bell:  
+Oh.
+
+[02:05:05] Caller 28 (Marie):  
+It's happened before.
 
 [02:05:07] Art Bell:  
-Oh, I see. So by the various directions that they turn in the strata, you can say, well, this many thousands of years ago, the pole shifted.
+Oh, I see.
+
+[02:05:08] Caller 28 (Marie):  
+So
+
+[02:05:08] Art Bell:  
+So by the various directions that they turn in the strata, you can say, well, this many thousands of years ago, the pole shifted.
 
 [02:05:18] Caller 28 (Marie):  
 Yes, it's happened before. They're not quite sure what happens, but it has happened, and that may be where you get a lot of movement of the plates. So that could be that too.

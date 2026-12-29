@@ -650,10 +650,10 @@ Yes.
 So the weather is going to go crazy. Communication, transportation will be screwed up. You're going to have obviously problems with transportation. As I said, the weather could turn out earthquakes. These are the dates. I don't care how the energy will manifest itself, as long as you know when.
 
 [00:40:24] Art Bell:  
-All right. That's very interesting. So thank you, ma'am. So this is- these are dates of large amounts of negative energy. That's-
+All right. That's very interesting. So thank you, ma'am. So this is- these are dates of large amounts of negative energy.
 
 [00:40:33] Louis Turi:  
-Correct.
+That's correct.
 
 [00:40:34] Art Bell:  
 So it would apply to all kinds of things.
@@ -705,7 +705,7 @@ Well, if I tell you, you're going to get hurt on that specific day, and you get 
 But earthquakes are occurring constantly.
 
 [00:43:07] Art Bell:  
-Yes, but you've-
+Yes, but you've got a-
 
 [00:43:07] Louis Turi:  
 No, they are not. No, they are not. Not, not such a big magnitude, sir. They happen. The earthquake with Japan in Kobe does not happen constantly.
@@ -1192,7 +1192,25 @@ No, wait, Doctor, wait.
 I don't understand that.
 
 [01:07:50] Art Bell:  
-Okay, I'm going to help you to understand. I had a news story. Okay. This last Friday night, Saturday morning, Reuters news, which indicate- indicates there is a scientist who is saying that right now the Antarctic ice cap is beginning to split and melt, and that it is indeed getting warmer. This is a scientific report. An Argentinian scientist. Yes.
+Okay, I'm going to help you to understand. I had a news story.
+
+[01:07:53] Louis Turi:  
+Okay.
+
+[01:07:54] Art Bell:  
+This last Friday night, Saturday morning, Reuters news, which indicate- indicates there is a scientist who is saying that right now the Antarctic ice cap is beginning to split and melt, and that it is indeed getting warmer. This is a-
+
+[01:08:12] Louis Turi:  
+A scientifical report.
+
+[01:08:13] Art Bell:  
+An Argentinian scientist.
+
+[01:08:15] Louis Turi:  
+Correct.
+
+[01:08:15] Art Bell:  
+Yes. Mm-hmm.
 
 [01:08:16] Louis Turi:  
 The point is, this has been going on for already, if I remember, even something like 10 years ago. We were already talking about it. There were rumors of those back in Europe 10 years ago about the ice cap and so forth. So-
@@ -1240,13 +1258,19 @@ I am ready.
 All right. My first faxer, Rita, down in San Diego, would like to know who- and can you tell- who might be president in 1996?
 
 [01:11:18] Louis Turi:  
-Okay, good question. Again, there is two people through the stars that lead. The first one is, again, President Clinton. Okay, and the second one is what is? I forgot his name now. He was in the Grand War, a very important general. General-
+Okay, good question. Again, there is two people through the stars that lead. The first one is, again, President Clinton. Okay, and the second one is what is? I forgot his name now. He was in the Grand War, a very important general.
 
 [01:11:36] Art Bell:  
-Colin Powell.
+General Colin Powell.
 
 [01:11:37] Louis Turi:  
-That's correct. Okay, it's going to be a tight, tight energy between those two guys. The president of the United States ending up again in charge.
+That's correct.
+
+[01:11:38] Art Bell:  
+Mm-hmm.
+
+[01:11:38] Louis Turi:  
+Okay, it's going to be a tight, tight energy between those two guys. The president of the United States ending up again in charge.
 
 [01:11:46] Art Bell:  
 You know, with the president winning.

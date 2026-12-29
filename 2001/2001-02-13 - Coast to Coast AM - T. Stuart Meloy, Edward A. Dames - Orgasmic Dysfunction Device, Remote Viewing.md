@@ -2057,7 +2057,13 @@ Mm-hmm.
 Remarkable. All right. Here's another one that may be a miss on your part. I don't know if you'll qualify it as that, or maybe you'd want to explain it. But were predicting near the millennium that there would be a bio. I think it was a biological bomb set off, virtually that.
 
 [02:46:41] Ed Dames:  
-It's a miss in terms of time. There's still that. There, we're talking. If we're talking about the old city in Jerusalem, that's right. Yes, it's a miss in terms of time. But Hezbollah and Hamas looks like they're joining forces, and that's what they're doing.
+It's a miss in terms of time. There's still that. There, are we talking- If we're talking about the old city in Jerusalem?
+
+[02:46:50] Art Bell:  
+That's right.
+
+[02:46:51] Ed Dames:  
+Yes, it's a miss in terms of time. But Hezbollah and Hamas looks like they're joining forces, and that's what they're doing.
 
 [02:47:00] Art Bell:  
 All right, it's a thing you've had the most trouble with, isn't it? The timelines.

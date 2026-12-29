@@ -1029,7 +1029,13 @@ Yes, conceivable. Again, no one's ever seen any, so we can't make any experiment
 If negative matter were out there, let's say there was a ball of negative matter out there, and it was traveling along, would we observe anything about space or the space it was traversing that would give it away?
 
 [01:40:25] Michio Kaku:  
-Well, let's say the negative matter was spinning in a ring. Okay. Yeah. Then a wormhole would open up, and if you fell through the ring, you may wind up in a different piece of space and time.
+Well, let's say the negative matter was spinning in a ring. Okay.
+
+[01:40:29] Art Bell:  
+Yeah, yeah.
+
+[01:40:29] Michio Kaku:  
+Then a wormhole would open up, and if you fell through the ring, you may wind up in a different piece of space and time.
 
 [01:40:36] Art Bell:  
 No, but I mean, our astronomers. I mean, would there be anything about space? Would negative matter be invisible? In all probability, would it be disturbing space to a degree that somebody could notice that anomaly with a telescope? Would we know?
@@ -1332,13 +1338,19 @@ I think it's not such a great idea because who knows what kinds of things you're
 That's exactly my thought. You know, that's exactly my thought. I said in the first hour. I also noted then that, you know, even if we don't have scientists going up there with their drills and their little heaters, then we've got stories like this: record melt in Arctic and Greenland. Mother Nature is busily doing it for the scientists. I mean, you know, things are melting like crazy, and eventually, one of these little guys is going to melt and warm up all on its own.
 
 [02:01:58] Michio Kaku:  
-Yes, I think this is one of the areas where we have to be very careful. Another area where we have to be careful is where scientists are creating artificial life. Oh. They're actually taking pieces of cells.
+Yes, I think this is one of the areas where we have to be very careful. Another area where we have to be careful is where scientists are creating artificial life.
+
+[02:02:07] Art Bell:  
+Oh yeah.
+
+[02:02:07] Michio Kaku:  
+They're actually taking pieces of cells.
 
 [02:02:09] Art Bell:  
 Oh yes.
 
 [02:02:10] Michio Kaku:  
-And taking the minimal number of genes, the minimal number of genes necessary life.
+And taking the minimal number of genes, the minimal number of genes necessary to sustain life.
 
 [02:02:16] Art Bell:  
 I read the story the other day.

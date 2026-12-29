@@ -1551,7 +1551,7 @@ Yeah. Before I forget about it, I want to throw this one out there. See if anybo
 And what was this lady's problem?
 
 [01:56:23] Roger Tolces:  
-Well, she's she is a victim of electronic harassment. And sometimes these people get direct contacts. And this particular one, I'm just wondering if anybody out there knows anything about it. They do.
+Well, she's she is a victim of electronic harassment. And sometimes these people get direct contacts. And this particular one, I'm just wondering if anybody out there knows anything about it. If they do,
 
 [01:56:38] Art Bell:  
 Oh, really?

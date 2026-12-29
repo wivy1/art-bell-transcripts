@@ -812,7 +812,7 @@ You had a lot to do with stopping that.
 I had submitted my papers then to members of Congress.
 
 [01:15:15] Art Bell:  
-Gee, here I thought that the reason it was stopped was money.
+Gee, and here I thought that the reason it was stopped was money.
 
 [01:15:20] Paul W. Dixon:  
 Well, that was the kind of feeling that was presented, I feel, through the press, but if you read the scientific literature, they said, well, everything was going very smoothly. It was speeding on its way through Congress with no opposition. When suddenly it was stopped, and no one could quite understand that.
