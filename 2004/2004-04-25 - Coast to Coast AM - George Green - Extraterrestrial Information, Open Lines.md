@@ -1138,14 +1138,14 @@ Yeah, that's channeling.
 [01:11:38] George Green:  
 Exactly. Well, you can do whatever you want to. That's it.
 
-[01:11:40] Art Bell:  
-Okay. So-
+[01:11:39] Art Bell:  
+Mm-hmm. Okay. So-
 
 [01:11:41] George Green:  
 And the and because the information is very specific on what's going on, and by reading the material, you actually give permission for the extraterrestrials to contact you.
 
 [01:11:54] Art Bell:  
-You do, huh?
+You do, huh? So-
 
 [01:11:55] George Green:  
 Everybody that reads the book.

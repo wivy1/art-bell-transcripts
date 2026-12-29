@@ -195,10 +195,10 @@ Oh, great!
 Yeah, and this was something that was not normal, and this was their conclusion.
 
 [00:28:01] Art Bell:  
-Well, that's awful. I appreciate your call. In other words, the pesticides and chemicals, and I suppose that is a reasonable opinion to hold. I have caused these deformed frogs. I would hope that would be true, as opposed to the alternative, which might be something larger and more ominous. Either way, it's not good. They say they're having a hard time finding normal frogs out there. Somehow, that's not a good sign. I'm not a scientist, and I don't pretend to be one. But I don't think you have to be a scientist, nor a rocket scientist at that, to understand that two-headed frogs, four legs in the back, tails, stubs-these things are not good. Not good. Wildcard Line, You're on the air.
+Well, that's awful. I appreciate your call. In other words, the pesticides and chemicals, and I suppose that is a reasonable opinion to hold. I have caused these deformed frogs. I would hope that would be true, as opposed to the alternative, which might be something larger and more ominous. Either way, it's not good. They say they're having a hard time finding normal frogs out there. Somehow, that's not a good sign. I'm not a scientist, and I don't pretend to be one. But I don't think you have to be a scientist, nor a rocket scientist at that, to understand that two-headed frogs, four legs in the back, tails, stubs-these things are not good. Not good. Wildcard Line, You're on the air. Hi.
 
 [00:28:55] Caller 4 (Ben):  
-Hi. Good evening, Mister Bell. This is Ben from Oregon.
+Good evening, Mister Bell. This is Ben from Oregon.
 
 [00:28:59] Art Bell:  
 Hi, Ben.
@@ -1327,10 +1327,10 @@ I will see what I can do.
 Okay, I really appreciate it.
 
 [01:33:59] Art Bell:  
-All right, take care. And one way to get those items from long ago is to get a copy of the show in question. And the number to get a copy of a show is 1-800-917-4278. That's 1-800-917-4278. East of the Rockies, you're on the air.
+All right, take care. And one way to get those items from long ago is to get a copy of the show in question. And the number to get a copy of a show is 1-800-917-4278. That's 1-800-917-4278. East of the Rockies, you're on the air. Hi.
 
 [01:34:25] Caller 18 (Mike):  
-Hi. Hi, Art. This is Mike in St. Louis.
+Hi, Art. This is Mike in St. Louis.
 
 [01:34:28] Art Bell:  
 Hi, Mike.
@@ -1383,8 +1383,11 @@ Right.
 [01:36:21] Art Bell:  
 Sort of.
 
+[01:36:22] Caller 18 (Mike):  
+He might be
+
 [01:36:22] Art Bell:  
-All right.
+All right, sir.
 
 [01:36:22] Caller 18 (Mike):  
 Scattered all over.
@@ -3248,7 +3251,19 @@ And I'm gonna vote.
 Has it occurred to you that we have become a nation of people who want to hear that?
 
 [03:05:57] Caller 44 (Peggy):  
-Oh yes, definitely. A nation, even the old biblical thing, a nation gets the leaders that they deserve. That's right. And that's why I'm so fearful. I'm going to vote straight Republican down the line, Just to try to hope and pray that we can turn this socialism around because it's not Democrat anymore. It's socialist Democrats.
+Oh yes, definitely. A nation, even the old biblical thing, a nation gets the leaders that they deserve.
+
+[03:06:04] Art Bell:  
+That's right.
+
+[03:06:04] Caller 44 (Peggy):  
+And that's why I'm so fearful. I'm going to vote straight Republican down the line,
+
+[03:06:08] Art Bell:  
+Mm-hmm.
+
+[03:06:08] Caller 44 (Peggy):  
+Just to try to hope and pray that we can turn this socialism around because it's not Democrat anymore. It's socialist Democrats.
 
 [03:06:18] Art Bell:  
 Well, your vote with respect to Congress may do some good. I'm not sure your vote for president is going to make a lot of difference.

@@ -1555,7 +1555,7 @@ Yeah.
 Yes.
 
 [01:25:01] Art Bell:  
-That can be read close. And then there's
+That can be read close. And then there's the-
 
 [01:25:03] Jan Newcombe Hodges:  
 You have to be close for that. You have to be probably within 12 feet.
@@ -2925,6 +2925,9 @@ There you go.
 [02:36:41] Caller 18 (Dave):  
 Waiting for your safeguards to be built?
 
+[02:36:43] Art Bell:  
+Mm-hmm.
+
 [02:36:43] Jan Newcombe Hodges:  
 Yeah. Let's say all the contracts that are out now for a number of mandates that have been put out for all these passive tags and other things. All of a sudden, these this technology comes out, and the companies that have put out these contracts say, "Wait a minute, there's a new technology coming here. I don't want to use your guys' stuff. Well, let's hold on until we see this." That could disrupt a very burgeoning, very, very wonderful technology that's happening right now, and I don't want to be responsible for that. So, it'll be phased in. It will have its place, and that's about all I can say on that.
 
@@ -3354,7 +3357,13 @@ Okay, Professor, it has been a pleasure to have you here.
 Well, it's been great, Art. It really has.
 
 [02:51:47] Art Bell:  
-A lot of fun, yeah. And thanks for staying up late, partner.
+A lot of fun, and, uh-
+
+[02:51:48] Jan Newcombe Hodges:  
+Yeah.
+
+[02:51:49] Art Bell:  
+And thanks for staying up late, partner.
 
 [02:51:51] Jan Newcombe Hodges:  
 Oh, no problem.

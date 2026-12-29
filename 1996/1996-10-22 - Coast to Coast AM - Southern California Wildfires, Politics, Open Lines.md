@@ -295,10 +295,10 @@ Okay.
 All right.
 
 [00:22:13] Caller 3:  
-You're doing good, Art.
+You're doing good, Art. Thanks.
 
 [00:22:14] Art Bell:  
-Thanks. Thank you for the call, sir. I always said that I felt the Weaver situation would end with indictments, and people always told me, "No, no, no, no, they've got the fixes in," you know. And that was so clearly what it was, and a setup that that I really did think it would end that way, and so it would seem it will. East of the Rockies, you're on the air. Hello.
+Right. Thank you for the call, sir. I always said that I felt the Weaver situation would end with indictments, and people always told me, "No, no, no, no, they've got the fixes in," you know. And that was so clearly what it was, and a setup that that I really did think it would end that way, and so it would seem it will. East of the Rockies, you're on the air. Hello.
 
 [00:22:38] Caller 4:  
 Hello, Art.
@@ -445,7 +445,13 @@ Art Bell.
 That's me. All right.
 
 [00:26:34] Caller 6 (Rusty):  
-Hey. Hey. Rusty in Kansas City.
+Hey.
+
+[00:26:35] Art Bell:  
+Hey.
+
+[00:26:35] Caller 6 (Rusty):  
+Rusty in Kansas City.
 
 [00:26:36] Art Bell:  
 Yes, sir.
@@ -1275,7 +1281,19 @@ I'm doing all right.
 This, I'm going to tell you.
 
 [00:53:21] Art Bell:  
-Actually, actually, actually, sir, this is not Dole Country. I saw. I know. I saw a map the other day that showed the states leaning toward Clinton, leaning toward Dole, and those that were in the middle. And Nevada was shown as one that was kind of in the middle.
+Actually, actually, actually, sir, this is not Dole Country. I saw-
+
+[00:53:25] Caller 16:  
+This is.
+
+[00:53:26] Art Bell:  
+I know. I saw a map the other day that showed the states leaning toward Clinton,
+
+[00:53:30] Caller 16:  
+Yeah.
+
+[00:53:31] Art Bell:  
+Leaning toward Dole, and those that were in the middle. And Nevada was shown as one that was kind of in the middle.
 
 [00:53:36] Caller 16:  
 Well, I'm sure that that map was in the liberal media. The same, the same liberal media, which when Dan Quayle said that potato was spelled with an e on the end, which by the way is one of the two accepted spellings within the English language, they harped on him for weeks on end.
@@ -2061,10 +2079,10 @@ No, sir.
 Okay. Thank you.
 
 [01:28:36] Art Bell:  
-All right. You're welcome. Take care. No, they're in the Los Angeles area, and they're in the North County San Diego area. Nowhere near the High Desert. Not much out here to burn. First-time caller line. You're on the air. Hello. Oh,
+All right. You're welcome. Take care. No, they're in the Los Angeles area, and they're in the North County San Diego area. Nowhere near the High Desert. Not much out here to burn. First-time caller line. You're on the air. Hello.
 
 [01:28:51] Caller 30:  
-great.
+Oh, great.
 
 [01:28:52] Art Bell:  
 Hi.

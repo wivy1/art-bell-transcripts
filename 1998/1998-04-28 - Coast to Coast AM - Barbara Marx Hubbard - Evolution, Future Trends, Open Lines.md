@@ -572,7 +572,13 @@ No, you're right. Let's see if I can get you in trouble here. With what you have
 No.
 
 [00:50:46] Art Bell:  
-You don't. You don't. Well, I can't get you in trouble then. I guess. Well, without a stable and political and economic order, how can we achieve what you're saying is possible?
+You don't. You don't. Well, I can't get you in trouble then, I guess, huh? Well, without-
+
+[00:50:58] Barbara Marx Hubbard:  
+I think that-
+
+[00:50:59] Art Bell:  
+But without a stable and political and economic order, how can we achieve what you're saying is possible?
 
 [00:51:07] Barbara Marx Hubbard:  
 Well, I do believe that there needs to be a higher order, but I think it's going to come from a higher level of self-government than from anything imposed by some controlling system.

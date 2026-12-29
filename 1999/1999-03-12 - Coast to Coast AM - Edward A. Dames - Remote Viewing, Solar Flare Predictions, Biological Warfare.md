@@ -1253,13 +1253,19 @@ Well, I saw a picture on the internet of these things, and I thought, "man, you 
 Right.
 
 [01:27:57] Edward A. Dames:  
-And I thought, nah. And I never looked at it. Well, serendipitously, these things popped in at our research site in the field.
+And I thought, nah.
+
+[01:27:58] Art Bell:  
+Uh-huh.
+
+[01:27:59] Edward A. Dames:  
+And I never looked at it. Well, serendipitously, these things popped in at our research site in the field.
 
 [01:28:09] Art Bell:  
-What? What?
+What?
 
 [01:28:10] Edward A. Dames:  
-And it turns out that they really do exist, and they really are life forms that have completely passed biology by. In fact, they represent a whole new branch, a whole new kingdom in the tree of life: plants, animals, indeed, and I've called them. I coined the name Aeolium.
+What ha- and it turns out that they really do exist, and they really are life forms that have completely passed biology by. In fact, they represent a whole new branch, a whole new kingdom in the tree of life: plants, animals, indeed, and I've called them. I coined the name Aeolium.
 
 [01:28:35] Art Bell:  
 Aeolium?

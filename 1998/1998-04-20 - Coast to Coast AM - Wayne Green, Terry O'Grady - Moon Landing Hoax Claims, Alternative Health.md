@@ -1401,7 +1401,13 @@ Yeah, you know it's so profound. If what you're saying is true, then everything 
 Well, why is it that the ET cover-up hasn't struck you the same way?
 
 [01:06:34] Art Bell:  
-The same way. Well, at times it does. At times it does. But again, I have no absolute proof. I really don't. I've seen something myself twice.
+The same way. Well, at times it does. At times it does. But again, I have no absolute proof. I really don't.
+
+[01:06:44] Wayne Green:  
+Mm-hmm.
+
+[01:06:45] Art Bell:  
+I've seen something myself twice.
 
 [01:06:48] Wayne Green:  
 Yep.

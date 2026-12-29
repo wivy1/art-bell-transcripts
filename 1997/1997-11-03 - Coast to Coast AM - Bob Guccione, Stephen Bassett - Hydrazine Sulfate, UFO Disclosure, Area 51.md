@@ -171,7 +171,7 @@ Stage four. Yes, it's very, very effective, and I don't know the exact number, b
 Kind of like AIDS, really.
 
 [00:22:31] Bob Guccione:  
-It's like AIDS.
+It's like AIDS. Yes.
 
 [00:22:32] Art Bell:  
 Opportunistic infections kill you.

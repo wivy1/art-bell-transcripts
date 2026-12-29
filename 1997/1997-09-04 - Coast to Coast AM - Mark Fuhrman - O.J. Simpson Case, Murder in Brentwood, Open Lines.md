@@ -299,10 +299,16 @@ It's true.
 And I think special effects-they're not special effects anymore. It's even better than a real murder.
 
 [00:30:41] Art Bell:  
-You mean from a dramatic from
+You mean from a dramatic-
 
 [00:30:44] Mark Fuhrman:  
-A dramatic point of view, a dramatic point of view, you look at these. You know, I've seen a lot of people die, and I've seen a lot of people shot. And I'm going to tell you right now that it's more dramatic, more exciting, more visual on a good movie, even on a good TV series, than it really is in real life. And then they somewhat romanticize it, either one or two ways, either through the perspective of the suspect or the emotional side of law enforcement or the family. So you have a numbness that is put out into this country where we are used to murder.
+From a dramatic-
+
+[00:30:45] Art Bell:  
+Point of view.
+
+[00:30:46] Mark Fuhrman:  
+A dramatic point of view, you look at these. You know, I've seen a lot of people die, and I've seen a lot of people shot. And I'm going to tell you right now that it's more dramatic, more exciting, more visual on a good movie, even on a good TV series, than it really is in real life. And then they somewhat romanticize it, either one or two ways, either through the perspective of the suspect or the emotional side of law enforcement or the family. So you have a numbness that is put out into this country where we are used to murder.
 
 [00:31:28] Art Bell:  
 Yeah, I think you're right.
@@ -1931,10 +1937,10 @@ That's not the word. I'm talking about the stuff that those two women were talki
 I think that was from the
 
 [03:26:21] Caller 12 (Dave):  
-Was from the one woman, and then there was another woman. Yeah, but that
+Was from the one woman, and then there was another woman.
 
-[03:26:25] Art Bell:  
-That that was from yes, but that was from the.
+[03:26:24] Art Bell:  
+Yeah, but that, that, that was from-yes, but that was from the-
 
 [03:26:28] Caller 12 (Dave):  
 That wasn't anything to do with the screenplay.
@@ -2072,10 +2078,10 @@ Boy, he'd be an interesting interview.
 Well, he would not be hard for you to get a hold of if you got some of your contacts up there in Alaska.
 
 [03:37:36] Art Bell:  
-I have contacts in Alaska. Well, his name
+I have contacts in Alaska.
 
 [03:37:38] Caller 13:  
-Is Norman Vaughn.
+Well, his name is Norman Vaughn.
 
 [03:37:39] Art Bell:  
 Norman Vaughn, huh?

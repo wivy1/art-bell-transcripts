@@ -1901,13 +1901,13 @@ Yeah.
 And I just sort of chided Steven for picking that date out of thin air.
 
 [01:48:17] Steven Gibbs:  
-Yeah. Well, I haven't personally gone to the year 2005. Now I know somebody who was using some a couple of Caduceus wound Tesla coils that went to the year 2008 shortly after the New World Order is established, and found out that the Christians are disposed during that time period by means of
+Yeah. Well, I haven't personally gone to the year 2005. Now I know somebody who was using some a couple of Caduceus wound Tesla coils that went to the year 2008 shortly after the New World Order is established, and found out that the Christians are disposed during that time period by means of flamethrowers.
 
 [01:48:45] Art Bell:  
-What?
+What? They-
 
-[01:48:46] Steven Gibbs:  
-They. I'm serious. They're taken to an affirmatory. The ones who don't accept the biochip either in their right hand or in their forehead, from what I was told, are taken to an affirmatory in the year 2008, where they are literally burnt alive.
+[01:48:47] Steven Gibbs:  
+I'm serious. They, they're taken to an affirmatory. The ones who don't accept the biochip either in their right hand or in their forehead, from what I was told, are taken to an affirmatory in the year 2008, where they are literally burnt alive.
 
 [01:49:04] Art Bell:  
 God.

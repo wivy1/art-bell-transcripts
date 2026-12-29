@@ -1783,16 +1783,16 @@ I think that's pretty good. A pretty good estimation, sir.
 I certainly think the other people would have liked a chance to be heroes and know what their fate was going to be.
 
 [01:49:17] Art Bell:  
-No question about it. If
+No question about it.
 
 [01:49:18] Caller 13 (Tim):  
-I liked the hijackers, I think I'd lock them in a dark box with ten thousand fleas.
+If I liked the hijackers, I think I'd lock them in a dark box with ten thousand fleas.
 
 [01:49:25] Art Bell:  
-Yeah, I know. Let them
+Yeah, I know. I-
 
 [01:49:26] Caller 13 (Tim):  
-Drink their blood.
+Let them drink their blood.
 
 [01:49:26] Art Bell:  
 Yeah, I know. This is yeah, it's a primal side of us, you know, and it's not wrong. I mean, we're entitled to self-defense, and that's all there is to it.

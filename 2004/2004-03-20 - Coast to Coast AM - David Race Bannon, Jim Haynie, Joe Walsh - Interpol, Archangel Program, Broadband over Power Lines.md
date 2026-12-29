@@ -1237,10 +1237,10 @@ Here's something purportedly from a police instructor. I'm a police instructor. 
 I would strongly encourage any legitimate law officer to strenuously avoid making the choices that I did.
 
 [02:17:02] Art Bell:  
-Right. Others would like to sign up. I'm getting this.
+Right. Others would like to sign up. I'm getting this, you know.
 
 [02:17:06] David Race Bannon:  
-You know, get that a lot.
+Get that a lot.
 
 [02:17:08] Art Bell:  
 Do you really get that a lot?

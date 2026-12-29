@@ -353,10 +353,10 @@ Well, no, that actually wasn't my impression. The impression that was left to me
 Uh huh.
 
 [00:26:24] Dan Sherman:  
-But the aliens or the alien technology would allow me to do such. You know, it would allow me
+But the aliens or the alien technology would allow me to do such. You know, it would allow me to do it.
 
 [00:26:32] Art Bell:  
-To do it. In other words, you had mental capabilities as a result of this genetic manipulation.
+In other words, you had mental capabilities as a result of this genetic manipulation.
 
 [00:26:39] Dan Sherman:  
 Exactly.

@@ -41,7 +41,13 @@ I do. I don't think we're supposed to be afraid of God.
 I don't think so. My God is not a God of punishment and judgment. Mine is of pure love, and that's the way I think it was meant to be.
 
 [00:04:02] Art Bell:  
-And yet, a lot of what you do crosses to religion. There's no question about it. I mean, we're talking about heaven, right? Look, a lot of people, James, I'll just lay it out for you, think that what you do, being a medium, is absolute baloney. I mean, they just think that it's baloney that that nobody can talk to the dead, nobody can break that barrier. Lot of people don't even believe there is a barrier, and don't think that you go anywhere except down to the dirt. The worms crawl in, and the worms crawl out. I know. So, what do you say to the skeptics, the people, and there's plenty of skeptics, the people who say, "What a bunch of baloney, crystal ball stuff! It just flat can't be true." What do you say to these people? Anything at all?
+And yet, a lot of what you do crosses to religion. There's no question about it. I mean, we're talking about heaven, right? Look, a lot of people, James, I'll just lay it out for you, think that what you do, being a medium, is absolute baloney. I mean, they just think that it's baloney that that nobody can talk to the dead, nobody can break that barrier. Lot of people don't even believe there is a barrier, and don't think that you go anywhere except down to the dirt. The worms crawl in, and the worms crawl out.
+
+[00:04:36] James Van Praagh:  
+I know.
+
+[00:04:36] Art Bell:  
+So, what do you say to the skeptics, the people, and there's plenty of skeptics, the people who say, "What a bunch of baloney, crystal ball stuff! It just flat can't be true." What do you say to these people? Anything at all?
 
 [00:04:49] James Van Praagh:  
 Well, you know, you have to come from based on experiences, don't you? I mean, they really have to have the experience in order to judge it. Everyone tends to judge things before they have the experience. They don't understand something. What's the first thing they do? They judge it,
@@ -338,7 +344,13 @@ And you turn around, they're standing there.
 Of course.
 
 [00:23:29] James Van Praagh:  
-That is a feeling I can relate to. That's exactly what I felt. I felt this in a field in front of me, and I said to this man, Richard. I said, Richard, I'm feeling these energy forms or forces in pockets in front of me in this field. And he smiled and shook his head. Goes, mm-hmm, that's right, mm-hmm, because he's been doing this for quite a while. And I said, I feel as though telepathically I'm picking something up. Now listen, I didn't try to do this; it just flowed into my consciousness. He said, Go get a message, see what you're getting. So I went over there, and I just you know went to a meditative state, and I was getting filled with this stuff. And I tell you, what I got was so profound in its simplicity. I heard that they were from the Pleiades, these beings.
+That is a feeling I can relate to. That's exactly what I felt. I felt this in a field in front of me, and I said to this man, Richard. I said, Richard, I'm feeling these energy forms or forces in pockets in front of me in this field.
+
+[00:23:43] Art Bell:  
+Hmm.
+
+[00:23:43] James Van Praagh:  
+And he smiled and shook his head. Goes, mm-hmm, that's right, mm-hmm, because he's been doing this for quite a while. And I said, I feel as though telepathically I'm picking something up. Now listen, I didn't try to do this; it just flowed into my consciousness. He said, Go get a message, see what you're getting. So I went over there, and I just you know went to a meditative state, and I was getting filled with this stuff. And I tell you, what I got was so profound in its simplicity. I heard that they were from the Pleiades, these beings.
 
 [00:24:12] Art Bell:  
 Here we go.
@@ -395,7 +407,19 @@ Well, you can talk about feelings, right? Although when I went to the Great Pyra
 Right.
 
 [00:27:18] Art Bell:  
-It was. It was. Well, there you are. See, I really can't talk too much about it. My whole body knew it. Everything. I mean, it was just. See, no words. That's it. So for some things, there really are not words to impart. Exactly. And this is one of those things. Tell me about Talking to Heaven. Tell me about heaven.
+It was. It was. Well, there you are. See, I really can't talk too much about it. My whole body knew it. Everything. I mean, it was just. See, no words.
+
+[00:27:29] James Van Praagh:  
+Mm-hmm. Mm-hmm.
+
+[00:27:30] Art Bell:  
+That's it. So for some things, there really are not words to impart.
+
+[00:27:34] James Van Praagh:  
+Exactly right.
+
+[00:27:34] Art Bell:  
+And this, this is one of those things. Tell me about Talking to Heaven. Tell me about heaven.
 
 [00:27:41] James Van Praagh:  
 Tell us about heaven.
@@ -512,7 +536,13 @@ Oh yes.
 So in other words, you do then have some physical presence on the other side.
 
 [00:34:39] James Van Praagh:  
-Oh, you certainly do. And I've brought through many spirits, and I describe this person. They say, oh yes. And many times, so funny. I'd like to have some lady come through and say she's telling me about her wedding picture that you have for wedding picture. Like I'll be talking to her daughter. I'll say she looks just like she did in her wedding picture, and you know, very young, very young. So they do the.
+Oh, you certainly do. And I've brought through
+
+[00:34:40] Art Bell:  
+Oh.
+
+[00:34:40] James Van Praagh:  
+many spirits, and I describe this person. They say, oh yes. And many times, so funny. I'd like to have some lady come through and say she's telling me about her wedding picture that you have for wedding picture. Like I'll be talking to her daughter. I'll say she looks just like she did in her wedding picture, and you know, very young, very young. So they do the.
 
 [00:34:58] Art Bell:  
 That's very interesting. Very interesting. And there is a real physical world.
@@ -611,7 +641,13 @@ I'm sure I do. A lot of times I find people. Yes, that's when I tell people who 
 Is not painless.
 
 [00:39:10] James Van Praagh:  
-Well, suicide, the suicide is not painless. No, it's not quite the opposite. There was one story I have where this man hung himself, and he actually showed me, and this does not happen that often, he showed me what it felt like with him when he left the body, straight out of the top of the head. He hung himself and came right out of the body. Oh my! And he was showing me himself looking down, and he was so upset at what he did. He tried getting back into the body, and he couldn't get in. Could not get in. And then he felt his parents. First, parents go through the grief and break down, and he felt so sorry for what he had done to them, horrible. You see.
+Well, suicide, the suicide is not painless. No, it's not quite the opposite. There was one story I have where this man hung himself, and he actually showed me, and this does not happen that often, he showed me what it felt like with him when he left the body, straight out of the top of the head. He hung himself and came right out of the body.
+
+[00:39:28] Art Bell:  
+Oh my!
+
+[00:39:29] James Van Praagh:  
+And he was showing me himself looking down, and he was so upset at what he did. He tried getting back into the body, and he couldn't get in. Could not get in. And then he felt his parents. First, parents go through the grief and break down, and he felt so sorry for what he had done to them, horrible. You see.
 
 [00:39:47] Art Bell:  
 He had to live that, in other words, what they felt.
@@ -737,7 +773,13 @@ No, I'm not.
 Okay. She worked in San Francisco. Did worked on a lot of AIDS patients. She then later in life, and she's now about 60, got cancer herself. And I've got a photograph of her cancer. It was a, it's really gross. It's a gigantic, horrible tumor. And Lorraine Day cured herself. She cured herself spiritually. And actually, this thing is gone. It's gone. I've got photographs before and after. It's remarkable. So people can heal themselves, can't they?
 
 [00:45:44] James Van Praagh:  
-They certainly can. The power of the mind is very, very strong, and the power of God. And you got to be careful. You got to be very careful with other people out there, medical people and so forth. I know. If the medical society would work with you know alternative ways of healing, boy, it would certainly be much more a healthy society than we are now.
+They certainly can. The power of the mind is very, very strong, and the power of God. And you got to be careful. You got to be very careful with other people out there, medical people and so forth.
+
+[00:45:54] Art Bell:  
+I know. Oh, well-
+
+[00:45:55] James Van Praagh:  
+Yeah. If the medical society would work with you know alternative ways of healing, boy, it would certainly be much more a healthy society than we are now.
 
 [00:46:02] Art Bell:  
 All right. You talked about suicide. What about? This is really a hard one. What about the death penalty?
@@ -974,7 +1016,13 @@ Now, yeah, you're really brushing up against Bible people. Now they would say th
 Oh my gosh, how egocentric! How could God do something like that? They have life force. Okay, everything has life force.
 
 [01:02:16] Art Bell:  
-I believe. I. You're damn right. I believe that they have life force. You bet. They have life force.
+I believe, I-
+
+[01:02:17] James Van Praagh:  
+Sure.
+
+[01:02:17] Art Bell:  
+You're damn right I believe that they have life force. You bet they have life force.
 
 [01:02:21] James Van Praagh:  
 You bet. And they will be with us again. There's another story, which a wonderful story about this man. And this was done from the story is from an English medium back in, gosh, early 1930s or '40s. And when my research, I read this story about a man. He had a horse. Everyone had died in his family, and only had his horse like oh 20 odd years or whatever. Right. And it turns this old nag. Well, the man passed over. The horse died. The horse died. The man was heartbroken. And about you know 15, well whatever it was, five years later the man died. And the first thing that he saw on the other side when he got there, when he came to consciousness, over this green hill, came this beautiful white horse, and it was not the old nag that he knew. It was the same horse, but it was as full as could be, and healthy, and young, and that bond was so strong. That's the first image he got about you know the horse.
@@ -1154,7 +1202,13 @@ Oh my goodness! Demand. Well, you know if it goes up fast enough, that can certa
 Yeah.
 
 [01:14:45] Art Bell:  
-Anyway, listen. Here's a fact. First, I want to ask you though about cloning. That's right. Cloning, cloning, cloning. They're going to have the ability soon to take scrapings from under your fingernail and produce another James Van Praagh or two or ten or a hundred.
+Anyway, listen. Here's a fax. First, I want to ask you though about cloning. That's right.
+
+[01:14:50] James Van Praagh:  
+Mm.
+
+[01:14:50] Art Bell:  
+Cloning, cloning, cloning. They're going to have the ability soon to take scrapings from under your fingernail and produce another James Van Praagh or two or ten or a hundred.
 
 [01:15:01] James Van Praagh:  
 One is enough.

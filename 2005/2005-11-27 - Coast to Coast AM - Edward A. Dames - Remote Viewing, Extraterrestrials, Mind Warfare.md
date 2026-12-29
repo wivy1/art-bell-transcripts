@@ -939,7 +939,13 @@ We'll get to ETs, but you're suggesting then that we need to get our weapons in 
 That's right. To keep the military high ground, to maintain the military high ground. That's where we need to be, and that's where we're going.
 
 [01:04:54] Art Bell:  
-Well, I guess it had to be. I mean, I guess it really had to be, didn't it? There is no choice, is there? Unless the basic nature of man changes, rather unlikely.
+Well, I guess it had to be. I mean, I guess it really had to be, didn't it? There is no choice, is there? Unless the basic nature of man changes.
+
+[01:05:10] Edward A. Dames:  
+Correct.
+
+[01:05:10] Art Bell:  
+Rather unlikely.
 
 [01:05:12] Edward A. Dames:  
 Correct on both counts. I believe my opinion.

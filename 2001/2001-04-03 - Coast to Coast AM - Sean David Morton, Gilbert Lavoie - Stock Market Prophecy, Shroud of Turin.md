@@ -296,7 +296,13 @@ And if somebody, if my website, which is `shroudofjesus.com`, `shroudofjesus.com
 All right, just one last question: 14 feet 3 inches by 3 feet 7 inches. All right. One last question: If they were able to identify the fact that it was blood, was it in fact human blood? And if were they actually able to type the blood or not?
 
 [01:06:59] Gilbert Lavoie:  
-A researcher by the name of Baima Bollone in Italy has typed the blood. He states that it is a type AB blood. AB. Yes, and so that's where we are with that.
+A researcher by the name of Baima Bollone in Italy has typed the blood. He states that it is a type AB blood.
+
+[01:07:11] Art Bell:  
+AB?
+
+[01:07:12] Gilbert Lavoie:  
+Yes, and so that's where we are with that.
 
 [01:07:16] Art Bell:  
 Wow, type AB blood. Well, then I one other question. This may be out of your field, but if you can get,
@@ -308,10 +314,10 @@ I'll tell you if I don't know.
 So-
 
 [01:07:24] Gilbert Lavoie:  
-I'll tell you if I don't know.
+I'll tell you if I don't know. That's for sure.
 
 [01:07:26] Art Bell:  
-That's for sure. All right. All right. Fine. If you can get blood and you can actually go as far as to type the blood to AB, Then, would there be recoverable DNA?
+All right. All right. Fine. If you can get blood and you can actually go as far as to type the blood to AB, Then, would there be recoverable DNA?
 
 [01:07:37] Gilbert Lavoie:  
 Well, there was a group out of Texas that got some blood from the shroud. Unfortunately, they got it in a way that was not formal through other means, and so they're not. It isn't recognized by the church, the Catholic Church, that actually owns the shroud at this point in time. Right. And they state that this was a they did DNA study on there, stating that this was a male. Of course, you can just tell that by just looking at the shroud itself. That doesn't give us really new information. People complain about that particular study because of how they got the blood, and some other people feel that well, it could be a lot of contaminants on that cloth, which is true. So DNA may not be the you know the best way of approaching this problem. Plus the fact to know exactly who that person is, one would have to have a sample of Jesus's blood.

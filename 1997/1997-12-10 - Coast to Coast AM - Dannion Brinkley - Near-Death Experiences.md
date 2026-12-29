@@ -257,7 +257,7 @@ Mm-hmm. And it's amazing that it must have killed the roots. I guess, huh?
 Well, it killed a lot of stuff. You know, it did its share of killing.
 
 [00:22:22] Art Bell:  
-So without going drastically into your near-death experience, what you actually experienced, because we will get to that. Then you ended up with a heart valve.
+So without going drastically into your near-death experience, what you actually experienced, because we will get to that. Dannion, you ended up with a heart valve.
 
 [00:22:39] Dannion Brinkley:  
 Oh damn! Aren't you really moving along?

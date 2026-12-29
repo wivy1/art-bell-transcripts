@@ -1149,13 +1149,19 @@ But written between the lines, there has to be the fact that you could use it th
 That's correct, and I'm glad you brought that up because now you understand the difference between black and white magic.
 
 [01:29:32] Art Bell:  
-Well, good. That was a question. That would be the difference. Okay,
+Well, good. That was a question. That would be the difference. Okay, but-
 
 [01:29:37] Evelyn Paglini:  
-But responsibility for your actions.
+You must take responsibility for your actions.
 
 [01:29:38] Art Bell:  
-All right, fine. Let's take the wider aspect of this. You just want to enhance a relationship, all right? You want to go to the next level. That's I think the way you put it. Yes. And you would do exactly what?
+All right, fine. Let's take the wider aspect of this. You just want to enhance a relationship, all right? You want to go to the next level. That's I think the way you put it.
+
+[01:29:49] Evelyn Paglini:  
+Yes.
+
+[01:29:49] Art Bell:  
+And you would do exactly what?
 
 [01:29:49] Evelyn Paglini:  
 All right. First of all, let's take what ABCs. We're going to take a female individual, gender wax figure,
@@ -1544,7 +1550,13 @@ And therefore, you're dealing with other.
 Yes.
 
 [01:51:56] Evelyn Paglini:  
-Dimensional beings, as well as spirits and entities. Exactly. Now you can also be dealing with, and this is something that most people are unaware of, and that which I am, and that is a shadow walker.
+Dimensional beings, as well as spirits and entities.
+
+[01:52:05] Art Bell:  
+Exactly.
+
+[01:52:05] Evelyn Paglini:  
+Now you can also be dealing with, and this is something that most people are unaware of, and that which I am, and that is a shadow walker.
 
 [01:52:11] Art Bell:  
 In other words, you can project yourself in an out-of-body type of way.

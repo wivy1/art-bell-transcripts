@@ -541,7 +541,19 @@ Well, yeah, there's the wild card, right? The wild card is that we never reach 2
 Yes.
 
 [01:04:17] Michio Kaku:  
-And every farmer, every farmer, you don't have to convince them. They know the earth is heating up. Summer is almost a week longer than normal. Every farmer has to know this. They have to know when to plant the seeds and when to harvest. Every glacier is receding on the planet Earth. Every major glacier is receding, not expanding. You would expect random fluctuations, right? No, every single glacier is receding on the planet Earth at the present time. These are not good signs.
+And every farmer, every farmer, you don't have to convince them. They know the earth is heating up. Summer is almost a week longer than normal. Every farmer has to know this. They have to know when to plant the seeds and when to harvest. Every glacier is receding on the planet Earth.
+
+[01:04:31] Art Bell:  
+Mm-hmm.
+
+[01:04:31] Michio Kaku:  
+Every major glacier is receding, not expanding. You would expect random fluctuations, right?
+
+[01:04:36] Art Bell:  
+You would.
+
+[01:04:36] Michio Kaku:  
+No, every single glacier is receding on the planet Earth at the present time. These are not good signs.
 
 [01:04:45] Art Bell:  
 Well, there is a fellow named Mark Lynas who has written an article about 6 degrees centigrade. If that should occur, he says, our subtropical areas would be uninhabitable for human beings. Current areas that are growing food for the world, for ourselves and the world, would be no longer able to do so. That would all move north. The world would change, and of course, the storms would get unbearable.
@@ -739,7 +751,13 @@ Hi, Art.
 Hi.
 
 [01:42:44] Caller 1 (Roxanne):  
-It's a real pleasure to be talking with Dr. Kaku. What? I have a question. It's very interesting. It's about DNA.
+It's a real pleasure to be talking with Dr. Kaku.
+
+[01:42:49] Art Bell:  
+What?
+
+[01:42:49] Caller 1 (Roxanne):  
+I have a question. It's very interesting. It's about DNA.
 
 [01:42:53] Art Bell:  
 Okay.

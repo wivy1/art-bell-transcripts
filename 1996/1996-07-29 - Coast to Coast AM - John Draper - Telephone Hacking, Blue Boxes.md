@@ -2173,7 +2173,19 @@ I've got a couple of recent things for you. since the Blue Box has come out with
 Really,
 
 [01:34:06] Caller 3:  
-And they've and they have plans, and I'm not even sure if they've already made it for a Gold Box. Really? With all the new technology and the digital lines and stuff like that, will allow you to tap into different lines and stuff. Oh man. I don't see them any more for just boxes like.
+And they've and they have plans, and I'm not even sure if they've already made it for a Gold Box.
+
+[01:34:13] Art Bell:  
+Really?
+
+[01:34:13] Caller 3:  
+With all the new technology and the digital lines and stuff like that, will allow you to tap into different lines and stuff.
+
+[01:34:21] Art Bell:  
+Oh man.
+
+[01:34:23] Caller 3:  
+I don't see them any more for just boxes like.
 
 [01:34:26] Art Bell:  
 Caller, have you fooled with these kinds of things?
@@ -3403,10 +3415,10 @@ Does the name Captain Crunch get brought up occasionally in the phone company?
 No, I've never heard that. No.
 
 [02:07:27] Art Bell:  
-Yeah, probably in smoke-filled rooms. really. Because
+Yeah, probably in smoke-filled rooms.
 
-[02:07:32] Caller 16 (Linda):  
-Well, I'm not, not there.
+[02:07:30] Caller 16 (Linda):  
+Yeah, really. Because, well, I'm not, not there.
 
 [02:07:34] Art Bell:  
 Well, Linda, it's wonderful that you called. Any other questions for the captain?
@@ -3917,10 +3929,10 @@ All right.
 Yeah, I believe there was an issue brought up about a television appearance I made on the Captain's Bay station regarding hackers.
 
 [02:24:24] Art Bell:  
-Ah,
+Ah, somebody mentioned it. Yes. Uh huh.
 
-[02:24:25] Caller 22 (Seven):  
-Somebody mentioned it. Yes. Uh huh. And I don't know what that issue was, but I was basically heard about a lot of people as you call in.
+[02:24:26] Caller 22 (Seven):  
+And I don't know what that issue was, but I was basically heard about a lot of people as you call in.
 
 [02:24:31] Art Bell:  
 Ah, okay. Well, you're on. So, what did you say on that TV show?
@@ -4814,10 +4826,16 @@ And all those manufacturers of ISDN equipment out there, or any other kind of ne
 Boy, do I agree.
 
 [02:49:02] John Draper:  
-You got. You're going to have to take your laptop, your portable, and you want to be able to plug it into a high-speed network and from anywhere. Yes. And that's what I want. I'm hoping that all you manufacturers out there get your act together, man.
+You got. You're going to have to take your laptop, your portable, and you want to be able to plug it into a high-speed network and from anywhere.
 
-[02:49:18] Art Bell:  
-Yes, I agree, Captain. You see, the broadcast industry extensively uses ISDN and things like it, and there are so many different lines and so many different protocols,
+[02:49:11] Art Bell:  
+Yes.
+
+[02:49:13] John Draper:  
+And that's what I want. I'm hoping that all you manufacturers out there get your act together, man.
+
+[02:49:17] Art Bell:  
+Yes. Yes, I agree, Captain. You see, the broadcast industry extensively uses ISDN and things like it, and there are so many different lines and so many different protocols,
 
 [02:49:29] John Draper:  
 Different standard connection jacks and protocols and this and that. I know. I know. You got to come up with a standard, man.
@@ -5030,7 +5048,13 @@ Ah.
 Oh my gosh, really?
 
 [02:56:03] John Draper:  
-Yeah, if you read the book Takedown. `www.takedown.com`, by the way, is the website. Yes. Yeah. Bye. It's a Japanese named Hikaru. Can't pronounce it all from UC San Diego. Roeschek was the victim of Kevin Mitnick's antics, who went on a rampage trying to hunt him down, and that was how he got busted. He cooperated very well with the FBI. FBI did a very good job of tracking him down.
+Yeah, if you read the book Takedown. `www.takedown.com`, by the way, is the website.
+
+[02:56:13] Art Bell:  
+Takedown.
+
+[02:56:14] John Draper:  
+Yeah. By, it's a Japanese named Hikaru. Can't pronounce it all from UC San Diego. Roeschek was the victim of Kevin Mitnick's antics, who went on a rampage trying to hunt him down, and that was how he got busted. He cooperated very well with the FBI. FBI did a very good job of tracking him down.
 
 [02:56:36] Art Bell:  
 So, in other words, you you can actually convince.

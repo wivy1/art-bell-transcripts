@@ -1301,7 +1301,13 @@ The only thing that I can imagine is that I think that during the last 20 years,
 Why?
 
 [02:00:36] Robert Felix:  
-Because we believe so strongly in man-made global warming that to me it's almost become a religion.
+Because we believe so strongly in man-made global warming that-
+
+[02:00:42] Art Bell:  
+Oh-ho.
+
+[02:00:43] Robert Felix:  
+To me it's almost become a religion.
 
 [02:00:47] Art Bell:  
 Well, maybe so.

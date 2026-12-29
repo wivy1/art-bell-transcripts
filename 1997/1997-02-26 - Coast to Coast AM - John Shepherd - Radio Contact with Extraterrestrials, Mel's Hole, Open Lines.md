@@ -584,7 +584,19 @@ Well, you remember Close Encounters of the Third Kind?
 Yes.
 
 [00:56:00] Art Bell:  
-The communication with the saucer in that movie was with musical tones. Correct. And there is a mathematical precision, of course, to music. So it does make sense, I suppose, particularly in view of the fact that UFOs appear to be attracted to these very low frequencies, as evidenced by 60 hertz, which is the frequency of transmission lines, electricity in this country, AC. Right. So it makes sense, I guess, to me that you're doing what you're doing. Have you ever, in your opinion, actually brought a UFO down?
+The communication with the saucer in that movie was with musical tones.
+
+[00:56:07] John Shepherd:  
+Correct.
+
+[00:56:08] Art Bell:  
+And there is a mathematic precision, of course, to music. So it does make sense, I suppose, particularly in view of the fact that UFOs appear to be attracted to these very low frequencies, as evidenced by 60 hertz, which is the frequency of transmission lines, electricity in this country, AC.
+
+[00:56:30] John Shepherd:  
+Right.
+
+[00:56:31] Art Bell:  
+So it makes sense, I guess, to me that you're doing what you're doing. Have you ever, in your opinion, actually brought a UFO down?
 
 [00:56:44] John Shepherd:  
 In my opinion, and I stress that it's circumstantial. I make no claims that I've actually done it, but I would say that the circumstantial indications are that there have been a number of times when in '73 and even in '72, when these things were attracted to the signals we were sending out, something it appeared that they were. I want to stress that they appeared that they were.
@@ -965,7 +977,13 @@ All right, so your house, the entire apparatus, the whole thing, lock, stock, an
 Yes, that's correct. It's now I'm not getting out of the business completely. I'm recapitalizing. I'm needing because of the economics of this, I need to recapitalize what I'm doing. I need to start over, and refocus this effort even more, and work on some new designs and new concepts that are along similar lines but more refined. And in order to do that, I've got to do something pretty drastic to raise the money. There's, quite frankly, there's no way to do this. You can't borrow this money from a bank to do it. Really.
 
 [01:20:57] Art Bell:  
-No, that'd be a tough one to sit down and try to talk to a banker about this. No kidding. But I can imagine that a movie company, some kind of company that wants an incredible background, would purchase all of this for exactly that reason.
+No, that'd be a tough one to sit down and try to talk to a banker about this.
+
+[01:21:00] John Shepherd:  
+No kidding.
+
+[01:21:02] Art Bell:  
+But I can imagine that a movie company, some kind of company that wants an incredible background, would purchase all of this for exactly that reason.
 
 [01:21:14] John Shepherd:  
 Yep, and or possibly lease the space and do a location contract or something of this sort. That's another option that may even save it from having to be sold.
@@ -1981,7 +1999,13 @@ Glad you're doing better.
 Ah, glad. Glad to hear you. What's on your mind?
 
 [02:37:47] Caller 25:  
-Say, I grew up 70 miles east of where this hole is, you know, by Ellensburg. Yeah. And I tend to believe there might be something to it. And I'm just wondering, you know, now that Mel's on his way out, if maybe some of the neighbors could be interviewed by you or the other media.
+Say, I grew up 70 miles east of where this hole is, you know, by Ellensburg.
+
+[02:37:54] Art Bell:  
+Yeah.
+
+[02:37:54] Caller 25:  
+And I tend to believe there might be something to it. And I'm just wondering, you know, now that Mel's on his way out, if maybe some of the neighbors could be interviewed by you or the other media.
 
 [02:38:06] Art Bell:  
 Well, if any of them want to contact me, I'm certainly open. You know that.

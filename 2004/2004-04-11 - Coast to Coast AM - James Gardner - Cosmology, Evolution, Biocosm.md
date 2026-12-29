@@ -973,8 +973,8 @@ And if we're alone?
 [01:16:56] James Gardner:  
 Well, I mean, there's two ways to view that. If we're alone, you know, all the eggs are in our basket. The theory. My theory still could work, but it becomes a lot less plausible.
 
-[01:17:11] Art Bell:  
-Yes, that's right. So then you must be.
+[01:17:10] Art Bell:  
+Tougher. Yes, that's right. So then you must be really-
 
 [01:17:16] James Gardner:  
 I'm rooting for the SETI.
@@ -985,8 +985,8 @@ You must be really rooting for those guys. That's just what I was going to say.
 [01:17:22] James Gardner:  
 Absolutely, you bet.
 
-[01:17:24] Art Bell:  
-Do do you have? Do you imagine if we were to meet other intelligent life, what the nature of it would be? You imagine it?
+[01:17:23] Art Bell:  
+Yeah. Do do you have? Do you imagine if we were to meet other intelligent life, what the nature of it would be? You imagine it?
 
 [01:17:34] James Gardner:  
 I have. I've done some thinking about that, and you know, there is a there's a new kind of lot of new thinking on that very topic. There's a biologist at Cambridge by the name of Simon Conway Morris, who talks about what an evolutionary theory is called convergence.
@@ -1322,10 +1322,16 @@ Not. Not. Not in a literal sense.
 Well, I don't know. It might be a little bit. I mean, it's saying we're going to realize that we are the gods, and in that- see, how can I put this properly? If I'm seeing it from your perspective, at the moment that we create that which is so far beyond us, in the next step, we see our creator in our own creation.
 
 [01:41:29] James Gardner:  
-That's a way of putting it. Yeah, we are the precursors to a capacity that will transcend our ability to understand it.
+That's a way of putting it.
 
-[01:41:50] Art Bell:  
-If you were giving Las Vegas odds on our making it to that prior to self-destruction, you know, when we're dealing with money here, you gotta be realistic as opposed to optimistic or hopeful. So, how would you set the odds of our making it?
+[01:41:31] Art Bell:  
+Yeah.
+
+[01:41:31] James Gardner:  
+Yeah, we are the precursors to a capacity that will transcend our ability to understand it.
+
+[01:41:47] Art Bell:  
+Mm-hmm. If you were giving Las Vegas odds on our making it to that prior to self-destruction, you know, when we're dealing with money here, you gotta be realistic as opposed to optimistic or hopeful. So, how would you set the odds of our making it?
 
 [01:42:07] James Gardner:  
 Honestly, again, I think I try to be an optimist, but if you look at the record, let's take a look at the record of evolution on Earth.

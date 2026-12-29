@@ -631,7 +631,13 @@ Yes, a still camera.
 Still camera. Okay, so yeah, could you see when you took these photographs what we are seeing now on them?
 
 [00:56:01] Michael Lynch:  
-Oh yes. Oh yeah. Oh yeah. As soon as the it's a digital camera, so as soon as you take the photograph, you see it pop up on the rear-view screen.
+Oh yes. Oh yeah. Oh yeah. As soon as the it's a digital camera, so as soon as you take the photograph, you see it pop up-
+
+[00:56:07] Art Bell:  
+That's true.
+
+[00:56:07] Michael Lynch:  
+-on the rear-view screen.
 
 [00:56:09] Art Bell:  
 No, I meant with your naked eye.
@@ -1316,13 +1322,13 @@ Yeah, oh, right, on the HL. And I never knew that this was possible.
 Well, there's, I know there's some evil entities on 75 meters. No question about that.
 
 [01:53:48] Caller 2:  
-I agree with you, cowboy.
+I agree with you, cowboy. Exactly.
 
 [01:53:49] Art Bell:  
-Exactly. All right.
+All right.
 
 [01:53:50] Caller 2:  
-Right. Yeah, I just wanted his opinion of that. I just never knew the full body could do that.
+But, uh, yeah, I just wanted his opinion of that. I just never knew the full body could do that.
 
 [01:53:56] Art Bell:  
 Okay. Well, so doctor, they can project themselves if they can project themselves to a recorder and become an EVP. Then it seems to me they could project themselves to the radio spectrum if they wanted to, right?
@@ -1710,7 +1716,13 @@ Both, you know, both. I'm not really sure. I guess. I guess. Yeah. I want the do
 All right, Doctor. So should he-
 
 [02:25:34] Michael Lynch:  
-He should not invite it. No, I'm of the content that no one wants another person's lifestyle imposed upon themselves. So no, I don't classify to invite it or do anything like that. I don't even recommend them having a school. These buildings like this that remain dormant clear across the country should be destroyed. They should be destroyed.
+He should not invite it. No, I'm of the content that no one wants another person's lifestyle imposed upon themselves. So no, I don't classify to invite it or do anything like that. I don't even recommend them having a school. These buildings like this that remain dormant clear across the country-
+
+[02:25:58] Art Bell:  
+Yes.
+
+[02:25:58] Michael Lynch:  
+-should be destroyed. They should be destroyed.
 
 [02:26:01] Art Bell:  
 Really?

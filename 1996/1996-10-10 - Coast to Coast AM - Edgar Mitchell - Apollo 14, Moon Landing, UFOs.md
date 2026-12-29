@@ -1514,13 +1514,22 @@ Volume 1, Volume 9, Number 1, nineteen
 Ninety-six. Physics Essays.
 
 [01:53:41] Caller 7:  
-E s s a y s. Mm-hmm. Okay.
+E s s a y s?
+
+[01:53:43] Edgar Mitchell:  
+Mm-hmm.
+
+[01:53:43] Caller 7:  
+Okay.
 
 [01:53:44] Edgar Mitchell:  
 And he can look that up, and that'll help him.
 
 [01:53:45] Caller 7:  
 Thank you.
+
+[01:53:46] Edgar Mitchell:  
+You bet.
 
 [01:53:46] Art Bell:  
 Boy, that's a good answer. All right, thank you. Where in the world did you pull that from?
@@ -2111,13 +2120,19 @@ Well, that it would. West of the Rockies, you're on the air with Doctor Edgar Mi
 Hello.
 
 [02:27:27] Art Bell:  
-Turn your radio off, please. Oh, hey,
+Turn your radio off, please.
 
 [02:27:28] Caller 16:  
-Turn the radio off, there, Ed.
+Oh, hey, turn the radio off, there, Ed.
 
 [02:27:30] Art Bell:  
-All right. Where are you calling from, sir?
+All right.
+
+[02:27:31] Caller 16:  
+Okay.
+
+[02:27:31] Art Bell:  
+Where are you calling from, sir?
 
 [02:27:33] Caller 16:  
 Dublin, California.
@@ -2399,7 +2414,13 @@ Yes, I am. And the frog thing does scare me, but what I mostly want to say is, i
 That's the only place it comes from.
 
 [02:49:53] Caller 20:  
-Oh, we have been so deceived. I have been struggling, and my husband Paul and I, we are up studying, searching, and finding, and we have been so feeling rejected and deceived by religion, by what people tell us that we're supposed to believe, and the wonderful thing is education and searching for answers. There's a book. It's the Encyclopedia of Mystical and Paranormal Experiences. Yes. Are you familiar with that?
+Oh, we have been so deceived. I have been struggling, and my husband Paul and I, we are up studying, searching, and finding, and we have been so feeling rejected and deceived by religion, by what people tell us that we're supposed to believe, and the wonderful thing is education and searching for answers. There's a book. It's the Encyclopedia of Mystical and Paranormal Experiences.
+
+[02:50:23] Art Bell:  
+Yes.
+
+[02:50:23] Caller 20:  
+Are you familiar with that?
 
 [02:50:23] Art Bell:  
 No, I'm not.
@@ -2453,7 +2474,13 @@ Is Mr. Mitchell still with you?
 No.
 
 [02:52:36] Caller 22 (Bob):  
-Darn. Oh well. You are perfect for this question anyway, or comment, and I'd like to hear what you have to say about it too. Sure. A lot of what I was hearing tonight reminded me of some books I've read in the past, in particular books by Doctor Asimov and Robert Heinlein.
+Darn. Oh well. You are perfect for this question anyway, or comment, and I'd like to hear what you have to say about it too.
+
+[02:52:42] Art Bell:  
+Sure.
+
+[02:52:42] Caller 22 (Bob):  
+A lot of what I was hearing tonight reminded me of some books I've read in the past, in particular books by Doctor Asimov and Robert Heinlein.
 
 [02:52:51] Art Bell:  
 Oh yes.

@@ -27,9 +27,15 @@ Hi.
 Anybody ever call you bitch?
 
 [00:09:22] Rosalie Osias:  
-A few times, here and there.
+A few times.
 
 [00:09:23] Art Bell:  
+I bet.
+
+[00:09:23] Rosalie Osias:  
+Here and there.
+
+[00:09:24] Art Bell:  
 Yeah, I bet. This is a completely, totally backward point of view from what is considered to be politically correct today. Yes.
 
 [00:09:37] Rosalie Osias:  

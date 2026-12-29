@@ -3762,7 +3762,13 @@ Hey, do you ever try soul travel yet? That you was talking about?
 No. No guts. I may yet try it though.
 
 [02:21:46] Caller 48 (Dave):  
-On that A-10 airplane, I already had a vision before they ever found it that it was on
+On that A-10 airplane, I already had a vision before
+
+[02:21:52] Art Bell:  
+A vision?
+
+[02:21:52] Caller 48 (Dave):  
+They ever found it that it was on
 
 [02:21:56] Art Bell:  
 New York Mountain.
@@ -4158,7 +4164,13 @@ What do you think he meant?
 Well, I think he meant a world in which nation disputes would not be settled with the kind of wars you just talked about any longer. When there would be more order in the world generally, where people would be fed as they are not now, where
 
 [02:31:45] Caller 52 (Tootie):  
-A kinder and gentler world, yes, yes, yes, a kinder and gentler nation,
+A kinder and gentler world,
+
+[02:31:46] Art Bell:  
+Yes, yes, yes.
+
+[02:31:46] Caller 52 (Tootie):  
+Like the kinder and gentler nation,
 
 [02:31:49] Art Bell:  
 Yes, yes,

@@ -77,7 +77,13 @@ Absolutely. That has been a hot zone for five years, six years in that area. We 
 Drug planes.
 
 [00:07:12] Lee Elders:  
-Yeah, he thought some DC run DC-3 runs were taking place. So they set up an elaborate camera system, hoping to get the number of the planes, the serial numbers, that type of thing. And instead, they filmed a very unusual disc-shaped object with portals or lights and an intense light source coming from it. So the area is quite popular for UFO watch. A lot of people in the area go out there, and they're very rarely disappointed. So that's why we went there to set up a base camp, and instead we got more than we bargained for.
+Yeah, he thought some DC run DC-3 runs were taking place. So they set up an elaborate camera system, hoping to get the number of the planes, the serial numbers, that type of thing. And instead, they filmed a very unusual disc-shaped object with portals or lights and an intense light source coming from it. So the area is quite popular for UFO watch. A lot of people in the area go out there, and they're very rarely disappointed. So that's why we went there to set up a base camp.
+
+[00:07:49] Art Bell:  
+Okay.
+
+[00:07:49] Lee Elders:  
+And instead we got more than we bargained for.
 
 [00:07:51] Art Bell:  
 Well, describe as best you can what occurred.

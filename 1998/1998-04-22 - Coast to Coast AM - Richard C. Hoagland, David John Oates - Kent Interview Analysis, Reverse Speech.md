@@ -281,7 +281,13 @@ Yes, about mid morning Pacific time, they're going to reveal or release the thir
 Considered to be, I think, the greatest opportunity to prove artificiality, regard to that, but anyway, back to Kent.
 
 [00:23:18] Richard C. Hoagland:  
-Well, before I get to Kent, what Tom is working on, and there's a very quiet set of briefings that are going to be continuing now, tomorrow, and the next day in Washington. Yes. Is information indicating good hard forensic evidence, possibly leading to proof that the raw picture we saw two weeks ago,
+Well, before I get to Kent, what Tom is working on, and there's a very quiet set of briefings that are going to be continuing now, tomorrow, and the next day in Washington.
+
+[00:23:29] Art Bell:  
+Yes.
+
+[00:23:29] Richard C. Hoagland:  
+Is information indicating good hard forensic evidence, possibly leading to proof that the raw picture we saw two weeks ago,
 
 [00:23:39] Art Bell:  
 Yes,
@@ -341,7 +347,25 @@ If he picks some other poor slob out of the phone book, we don't want people to,
 Well, as I said, he's got my private number, as you well know, and if he wants to call right now, I, you and I both know damn well he's listening to this. If he has any defense for what's coming up and what's been said already, then he should be calling my private number and giving me a number where I can call him back and get him on the air. But I doubt he's going to do it.
 
 [00:27:34] Richard C. Hoagland:  
-Well, the thing that's important to remember here is that the way we caught him was a combination of good old-fashioned detective work, things that did not add up. And again, I've got to say that was very, very helpful in that regard. They checked out. As was my friend in Hawaii, who I will not mention because I think he wants to remain, you know, kind of anonymous. Sure. But the real gem here that cracked it, and I cannot say enough for David Oates. You know, everyone looks at reverse speech in a very jaundiced way. You and I have had our differences of opinion as to the ultimate validity and what does it mean and all that. Right. In this case, by simply doing a pattern match, in other words, you don't have to interpret what the reverse speech is saying. You simply have to lay it side by side to other examples of reversals, and it was the fingerprint pattern match that caught Kent in the act, and with that, I think we should probably go to David.
+Well, the thing that's important to remember here is that the way we caught him was a combination of good old-fashioned detective work, things that did not add up.
+
+[00:27:44] Art Bell:  
+And again, I've got to say that MSNBC was very, very helpful in that regard. They checked out.
+
+[00:27:50] Richard C. Hoagland:  
+As was my friend in Hawaii, who I will not mention because I think he wants to remain, you know, kind of anonymous.
+
+[00:27:56] Art Bell:  
+Sure.
+
+[00:27:58] Richard C. Hoagland:  
+But the real gem here that cracked it, and I cannot say enough for David Oates. You know, everyone looks at reverse speech in a very jaundiced way. You and I have had our differences of opinion as to the ultimate validity and what does it mean and all that.
+
+[00:28:13] Art Bell:  
+Right.
+
+[00:28:14] Richard C. Hoagland:  
+In this case, by simply doing a pattern match, in other words, you don't have to interpret what the reverse speech is saying. You simply have to lay it side by side to other examples of reversals, and it was the fingerprint pattern match that caught Kent in the act, and with that, I think we should probably go to David.
 
 [00:28:34] Art Bell:  
 Well, we will in a second. You know, if the intent of this was disinformation to destroy my credibility, that's a pretty pathetic goal. Because, Richard, I'll put anything on the air. You know that. That's me. I'm an open forum, and I'll put anything on the air, and I do. And I when I put it on the air in the first place, I didn't warranty it to be the truth. Simply his story. So if he was a disinformation agent, part of a government agency trying to discredit me, you know, is like ridiculous. It's just ridiculous. Nothing there is going to discredit me. I will continue to put interesting stories on the air without guaranteeing to anybody that it's absolutely the truth, unless I know it to be.
@@ -887,7 +911,13 @@ One of the photographs that we looked at was okay. Now picture World War II. Oka
 Okay, this is reversal. I didn't play in order, and it's question mark. It's a name I don't recognize. We'll see this. Immersed, Poseidus. Immersed, Poseidus. Immersed, Poseidus. What have you got there, Richard?
 
 [00:57:46] Richard C. Hoagland:  
-Sounds like Inamers will see this. Yeah, well, but I don't know what Inamers is or who that is.
+Sounds like Inamers will see this.
+
+[00:57:50] David John Oates:  
+Yeah, well, um-
+
+[00:57:51] Richard C. Hoagland:  
+But I don't know what Inamers is or who that is.
 
 [00:57:54] David John Oates:  
 Inamers, proceedus. Inamers, it's actually merge sh. Okay. Do it again. We're looking for syllable count, consonant, vowel sounds. Inamers proceedus. So that's why I didn't play it. All right, it was the word I could not pull out, so I wasn't going to play that one.

@@ -574,7 +574,13 @@ I would like, yes, please.
 Yeah, based upon a nice quick research project that I and my team members did on the shadow people. It appears that they are the shadow, a literal shadow of a ghost. There's a ghost that comes between a light source and a surface. And what happens is, what you're looking at, the eye cannot pick up the ghost itself. The ghost bends light. There's something there that actually gets in the way, and there's an interference pattern.
 
 [00:53:44] Art Bell:  
-Now, when you say bends light, there's an interference pattern. Do you mean interference, as in right now? I have a shadow. I'm not bending light, though. I am casting a shadow of light. Do you mean actually bending light, as in a black hole's geomagnetic disturbance of light, or do you mean as in just a normal shadow?
+Now, when you say bends light-
+
+[00:53:46] Edward A. Dames:  
+There's an interference pattern.
+
+[00:53:47] Art Bell:  
+Do you mean interference, as in, right now I have a shadow? I'm not bending light, though. I am casting a shadow of light. Do you mean actually bending light, as in a black hole's geomagnetic disturbance of light, or do you mean as in just a normal shadow?
 
 [00:54:09] Edward A. Dames:  
 A normal shadow.
@@ -649,7 +655,13 @@ Something like that. Something like that. But we can't be sure. And so the answe
 Well, it'll become clear to you when you die, but you can't tell us. And if you can, be sure to call my show. Right. All right. Well, then that's a good segue. Then I suppose to UFOs. I mean,
 
 [00:59:40] Edward A. Dames:  
-Now, now, Art, you have to realize that my profession, my current profession, this I deal with a powerful mind tool, very powerful mind tool. Yes. Once the brain decays, that tool doesn't work anymore. Okay. We're dealing with something that deals with the brain, that organic computer up there in our noggin, it has nothing to do with spirituality. Nothing, okay. It's a different thing. That's a different topic, Art. That's a different part of us. I explained this to Malachi Martin when he was alive on your show.
+Now, now, Art, you have to realize that my profession, my current profession, this I deal with a powerful mind tool, very powerful mind tool.
+
+[00:59:49] Art Bell:  
+Yes.
+
+[00:59:49] Edward A. Dames:  
+Once the brain decays, that tool doesn't work anymore. Okay. We're dealing with something that deals with the brain, that organic computer up there in our noggin, it has nothing to do with spirituality. Nothing, okay. It's a different thing. That's a different topic, Art. That's a different part of us. I explained this to Malachi Martin when he was alive on your show.
 
 [01:00:13] Art Bell:  
 I remember, yes, of course.
@@ -847,7 +859,13 @@ Well, it does. It's also a projection. It has temporary mass. That's why it can 
 Couldn't the motivation for this be preparation, Ed?
 
 [01:10:09] Edward A. Dames:  
-No, no. It's more like a conundrum. It's like the Wizard of Oz playing with us. It's they're toying with us. They're playing with us. But more than that, the entire phenomenon. And now I'm going to lump everything into this as a phenomenon. Bigfoot, the Chupacabras, the triangular craft. Yes. The entire thing is presented as a conundrum, a puzzle to be solved. It always changes to keep the viewer interest up. Novelty acts as a stimulus. It's well known in psychology.
+No, no. It's more like a conundrum. It's like the Wizard of Oz playing with us. It's they're toying with us. They're playing with us. But more than that, the entire phenomenon. And now I'm going to lump everything into this as a phenomenon. Bigfoot, the Chupacabras, the triangular craft.
+
+[01:10:26] Art Bell:  
+Yes.
+
+[01:10:27] Edward A. Dames:  
+The entire thing is presented as a conundrum, a puzzle to be solved. It always changes to keep the viewer interest up. Novelty acts as a stimulus. It's well known in psychology.
 
 [01:10:38] Art Bell:  
 Yeah, it does that.
@@ -964,7 +982,13 @@ That's incredible. All right. Well, the moment you know more on the subject, obv
 Not necessarily.
 
 [01:19:19] Art Bell:  
-If you're being honest, who would get the information before we would? I mean, other than well, your organization. Can you say that? No, you can't say that.
+If you're being honest, who would get the information before we would? I mean, other than-
+
+[01:19:29] Edward A. Dames:  
+Well.
+
+[01:19:29] Art Bell:  
+Your organization. Can you say that? No, you can't say that, can you?
 
 [01:19:37] Edward A. Dames:  
 There was, you know, in the past, we had a very prominent person sponsor and pay for a contact team to attempt to establish communications. Let's say, with the system.
@@ -1120,7 +1144,13 @@ It's not that. Oh well,
 I'm a flight instructor. However, you choose to arm your aircraft with a camera or a gun. That's up to you. I love to fly. I love to teach flying. How you use it is up to you.
 
 [01:30:08] Art Bell:  
-All right. Well, there are some flight instructors that taught the people who plowed the airplanes into the buildings how to fly. Annoyingly. Absolutely. Of course. Yeah. Of course. But I mean, it's it is like the guns in a sense because the guns don't do the damage. The guns don't kill a soul. It's the people behind them. You know, as the old saying goes.
+All right. Well, there are some flight instructors that taught the people who plowed the airplanes into the buildings how to fly, you know.
+
+[01:30:14] Edward A. Dames:  
+Unwittingly.
+
+[01:30:16] Art Bell:  
+Unwit- yeah, absolutely. Of course. Yeah. Of course. But I mean, it's it is like the guns in a sense because the guns don't do the damage. The guns don't kill a soul. It's the people behind them. You know, as the old saying goes.
 
 [01:30:28] Edward A. Dames:  
 So how's your clock doing these days, Art?
@@ -1873,10 +1903,16 @@ Grasses.
 Grasses, yeah, green things, right, growing things.
 
 [02:19:58] Edward A. Dames:  
-Actually, I wasn't sure at the time which particular species. That's right. Now we know, and so it
+Actually, I wasn't sure at the time which particular species.
+
+[02:20:02] Art Bell:  
+That's right.
+
+[02:20:02] Edward A. Dames:  
+Now we know, and-
 
 [02:20:05] Art Bell:  
-Is the same.
+So it is the same?
 
 [02:20:07] Edward A. Dames:  
 It's the same.
@@ -1933,7 +1969,13 @@ You know, let me give you a can I give you a little lesson on biological warfare
 The inside. You bet you can. Yeah. Okay.
 
 [02:22:31] Edward A. Dames:  
-I've been there. I know all the principals in this country. I know all the folks who are in the active, the offensive program. Yes. In the past and the defensive program. Okay. Because that was my job.
+I've been there. I know all the principals in this country. I know all the folks who are in the active, the offensive program-
+
+[02:22:38] Art Bell:  
+Yes.
+
+[02:22:38] Edward A. Dames:  
+You know, in the past and the defensive program. Okay. Because that was my job.
 
 [02:22:42] Art Bell:  
 Yes.

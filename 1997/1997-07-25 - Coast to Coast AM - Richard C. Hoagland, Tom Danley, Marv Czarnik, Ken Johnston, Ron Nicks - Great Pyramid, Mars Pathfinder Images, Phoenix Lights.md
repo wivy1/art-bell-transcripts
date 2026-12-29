@@ -86,7 +86,13 @@ Tunneling began above the King's Chamber in both our scenarios.
 Yes, Dannion Brinkley reports indeed in a discussion with Hawass, he confirmed. Zahi confirmed, they are digging, but it is all above the King's Chamber, right?
 
 [00:15:07] Richard C. Hoagland:  
-Okay. Earlier this week, I had a call. I had two calls from Mohammed Cherady, who is the editor of El Wafd, which is the major opposition newspaper in Cairo. He and Larry Hunter, literally, you know, the old joke about bearding the lion in his den. Yes. They went to Hawass's office and they had tea. And Hawass was deferential to Cherady because he represents a significant editorial opinion in Cairo.
+Okay. Earlier this week, I had a call. I had two calls from Mohammed Cherady, who is the editor of El Wafd, which is the major opposition newspaper in Cairo. He and Larry Hunter, literally, you know, the old joke about bearding the lion in his den.
+
+[00:15:24] Art Bell:  
+Yes.
+
+[00:15:25] Richard C. Hoagland:  
+They went to Hawass's office and they had tea. And Hawass was deferential to Cherady because he represents a significant editorial opinion in Cairo.
 
 [00:15:35] Art Bell:  
 Yes.
@@ -398,7 +404,13 @@ Yeah.
 This is like crawling up a chimney out of Mary Poppins, right?
 
 [00:37:28] Tom Danley:  
-Yeah. In fact, it was kind of scary. I'm not a freestyle rock climber, and I imagine if I was, I would have felt more at home doing this. But basically, what you're doing is climbing. Imagine a cave stood on end, and you're climbing up. It's a very rough, irregular thing that you're climbing in. Oh boy! And in fact, we had some very rickety, non-OSHA-approved ladders. But if I hadn't had somebody help me, I don't think I could have gotten up into the top one by myself. Because it's you don't appreciate how big everything is until you're there. Each layer is about 10 feet from the next one, so if you
+Yeah. In fact, it was kind of scary. I'm not a freestyle rock climber, and I imagine if I was, I would have felt more at home doing this. But basically, what you're doing is climbing. Imagine a cave stood on end, and you're climbing up. It's a very rough, irregular thing that you're climbing in.
+
+[00:37:51] Art Bell:  
+Oh boy!
+
+[00:37:52] Tom Danley:  
+And in fact, we had some very rickety, non-OSHA-approved ladders. But if I hadn't had somebody help me, I don't think I could have gotten up into the top one by myself. Because it's you don't appreciate how big everything is until you're there. Each layer is about 10 feet from the next one, so if you
 
 [00:38:16] Richard C. Hoagland:  
 Slip, it's one hell of a fall down the chimney with sharp edges.
@@ -842,7 +854,13 @@ And he has published a series of newsletters and updates to his thesis and his t
 All right, that's why you thought we'd land at Cydonia, but we didn't. We're at 19.5.
 
 [01:16:15] Richard C. Hoagland:  
-Okay, so if we then go back to this ancient system, which makes Cydonia the prime meridian, not Meridiani Sinus. Yes. It turns out that the Pathfinder landing site is within error bars. We're dealing within about a degree or so of error here. 22.5 west of Cydonia, and 22.5 west of the prime meridian. Divided into 19.5 degrees north of the equator, is e divided by pi. It's our most fundamental constant of the hyperdimensional physics. Now we landed here.
+Okay, so if we then go back to this ancient system, which makes Cydonia the prime meridian, not Meridiani Sinus.
+
+[01:16:25] Art Bell:  
+Yes.
+
+[01:16:26] Richard C. Hoagland:  
+It turns out that the Pathfinder landing site is within error bars. We're dealing within about a degree or so of error here. 22.5 west of Cydonia, and 22.5 west of the prime meridian. Divided into 19.5 degrees north of the equator, is e divided by pi. It's our most fundamental constant of the hyperdimensional physics. Now we landed here.
 
 [01:16:55] Art Bell:  
 Well, you've always said 19.5 is the hyperdimensional point.
@@ -947,7 +965,13 @@ Okay, this is Ken. Before we jump in, we're going to test that real good. But th
 Yes.
 
 [01:25:09] Ken Johnston:  
-And I'd like to just clear up one thing on that. As you recall, when the Pathfinder landed on Mars, they were amazed that with that little, approximate four-inch antenna, they actually tracked it all the way down to the Martian surface. You bet. And here we're talking about we have cell phones that operate on one quarter of a watt, and we get miles of range out of this.
+And I'd like to just clear up one thing on that. As you recall, when the Pathfinder landed on Mars, they were amazed that with that little, approximate four-inch antenna, they actually tracked it all the way down to the Martian surface.
+
+[01:25:21] Art Bell:  
+You bet.
+
+[01:25:22] Ken Johnston:  
+And here we're talking about we have cell phones that operate on one quarter of a watt, and we get miles of range out of this.
 
 [01:25:28] Art Bell:  
 Yeah, this is a very reasonable question, and let me ask: Is it not true? Does anybody know what frequency they're operating on?
@@ -1061,7 +1085,13 @@ If Ron Nicks and I lined up this afternoon. All right. This is a moving story. I
 I had heard three and a half billion.
 
 [01:32:50] Richard C. Hoagland:  
-Well, these are all just numbers that are thrown up in the air because we don't have any ground truth. NASA's way of dating planetary surfaces is by doing something called comparative crater counts, and you basically look at the number of holes in the ground, and you have an estimate for how many things hit per square mile per year. Yes. And then you extrapolate a time based on those set of curves. Well, that's all estimated based on the lunar missions and an assumption, several major assumptions that the solar system had one big splashy impact of debris when it was forming, and has been tailing off ever since. If Tom Van Flandern is right, if Mars was once a satellite of the world that used to be in the asteroid belt, which blew up, all the shrapnel would have peppered Mars. It would have splashed away its atmosphere, it would have caused these floods because of the thermal and the temperature and the incredible climatic catastrophe that Mars would have undergone. It would have left all the holes that NASA guys are counting, and we could compress millions or billions of years of history into a few million years in terms of how they're approaching their own data.
+Well, these are all just numbers that are thrown up in the air because we don't have any ground truth. NASA's way of dating planetary surfaces is by doing something called comparative crater counts, and you basically look at the number of holes in the ground, and you have an estimate for how many things hit per square mile per year.
+
+[01:33:10] Art Bell:  
+Yes.
+
+[01:33:10] Richard C. Hoagland:  
+And then you extrapolate a time based on those set of curves. Well, that's all estimated based on the lunar missions and an assumption, several major assumptions that the solar system had one big splashy impact of debris when it was forming, and has been tailing off ever since. If Tom Van Flandern is right, if Mars was once a satellite of the world that used to be in the asteroid belt, which blew up, all the shrapnel would have peppered Mars. It would have splashed away its atmosphere, it would have caused these floods because of the thermal and the temperature and the incredible climatic catastrophe that Mars would have undergone. It would have left all the holes that NASA guys are counting, and we could compress millions or billions of years of history into a few million years in terms of how they're approaching their own data.
 
 [01:34:05] Art Bell:  
 All right, we have three people here: yourself, Richard, Marv Czarnik, and Ken Johnston. And while we have them, gentlemen, do either one of you have any explanation for how a planet which once was a water world could now be barren and dry? Do we have any conventional explanation that tells us where the water went?
@@ -1088,7 +1118,19 @@ It does, yes.
 And the other one would certainly have been worn down or bobbed off.
 
 [01:36:37] Richard C. Hoagland:  
-When we get Ron up, which we'll have after the next break. All right. Who is a geologist who has extensive, you know, siting background? Sure. Ron and I have been developing a tentative geological model to explain what we're seeing and to make predictions. But the core of this, Art, and this is what the audience has to desperately understand tonight, it is within our power, within their power to find out if these gentlemen, if Marvin and Ken are correct, and the technology is being grossly underestimated. This little rover, at the behest of the American people, can literally solve this problem in the next few days. We don't have to wait. We don't have to wonder. We don't have to argue. We don't have to speculate. We can know. We can test this hypothesis on real live television, provided the American people give a damn and let Dan Goldin and everyone else know what they want to know about.
+When we get Ron up, which we'll have after the next break. All right. Who is a geologist who has extensive-
+
+[01:36:42] Art Bell:  
+Sure.
+
+[01:36:43] Richard C. Hoagland:  
+You know, siting background.
+
+[01:36:44] Art Bell:  
+Sure.
+
+[01:36:44] Richard C. Hoagland:  
+Ron and I have been developing a tentative geological model to explain what we're seeing and to make predictions. But the core of this, Art, and this is what the audience has to desperately understand tonight, it is within our power, within their power to find out if these gentlemen, if Marvin and Ken are correct, and the technology is being grossly underestimated. This little rover, at the behest of the American people, can literally solve this problem in the next few days. We don't have to wait. We don't have to wonder. We don't have to argue. We don't have to speculate. We can know. We can test this hypothesis on real live television, provided the American people give a damn and let Dan Goldin and everyone else know what they want to know about.
 
 [01:37:34] Art Bell:  
 All right, fine. Let's take this a piece at a time. We have Marv and Ken only for a few more moments. What important point did you want to draw from these two experts, Richard? Before we move forward,
@@ -1532,13 +1574,31 @@ Ron, you really need to get into this plucking business because this is the key 
 It's just a it's like any science. If you understand the glossary, you know the science. But it's just a term for what occurs. It happens with glaciers when they move. It happens in streams where you get a downstream side of something tends be plucked out. There's actually a lower pressure. It's what's caused in there. You get the compressional force of the stuff, the fluid hitting it, and around behind on the downstream side you have a lower pressure and it tends to just pluck and pull the pieces apart. So it clears it out. It doesn't deposit there.
 
 [02:01:48] Richard C. Hoagland:  
-Ron, Ron. Yeah. It can be several tons. Oh yeah. Pressure per square foot.
+Ron, Ron.
+
+[02:01:49] Ron Nicks:  
+Yeah.
+
+[02:01:49] Richard C. Hoagland:  
+It can be several tons-
+
+[02:01:51] Ron Nicks:  
+Oh yes.
+
+[02:01:52] Richard C. Hoagland:  
+Of pressure per square foot.
 
 [02:01:54] Ron Nicks:  
 Oh yes.
 
 [02:01:55] Richard C. Hoagland:  
-Extraordinary rending, ripping vacuum suction forces on the downstream side.
+Extraordinary rending, ripping-
+
+[02:01:58] Ron Nicks:  
+Yes.
+
+[02:01:58] Richard C. Hoagland:  
+Vacuum suction forces on the downstream side.
 
 [02:02:04] Ron Nicks:  
 That's right. Now the at first glance you might say, well, okay, then how come the right side of the left hill isn't plucked? Well, the I don't know the exact answer to that, but here's what I suspect. I suspect that those two features are close enough together that when this massive flood of debris and everything else hit this thing, you had some splashback when it hit the second one. All right, and it just splashed back onto the left pyramid from the right pyramid. You see what I'm saying?
@@ -2198,7 +2258,25 @@ All that structure, all those lines, miniations, little cubical rooms, the shado
 Scoured off of the right side of that. You know, it just it would be gone if that was older. So that really doesn't fly.
 
 [02:37:18] Art Bell:  
-All right, and again, all of this is visible in the raw data. That's right. Not the enhanced data where we're beginning to look at pixelization and so forth, but in the raw data.
+All right, and again, all of this is visible in the raw data.
+
+[02:37:23] Ron Nicks:  
+That's right.
+
+[02:37:23] Art Bell:  
+Not the enhanced-
+
+[02:37:25] Ron Nicks:  
+That's right.
+
+[02:37:25] Art Bell:  
+Data where we're beginning to look at pixelization and so forth-
+
+[02:37:28] Ron Nicks:  
+That's right.
+
+[02:37:28] Art Bell:  
+But in the raw data.
 
 [02:37:29] Ron Nicks:  
 That's right. Because I find it very difficult to convince people by looking at very high-resolution close-ups where you can't see a picture of anything. You got to be able to relate it to something to begin to convince people, and then show them. Okay, we're going to look at this area a little closer up. Are you still with me? And get to that point, and then they can begin to relate clearly from one to the other. But you got to start to me with raw data, the basic. Here's a picture. What do you see? And that's kind of what I've tried to explain to the listeners tonight.
@@ -2549,7 +2627,13 @@ It's a meter to maybe 2 meters, something like that.
 Okay. How does the high res tech camera system on, you know, Pathfinder compared to the Global Surveyor's cameras, and two, how do Pathfinder's high res cameras compare to the '60s high res Lunar Orbiter cameras?
 
 [02:52:42] Richard C. Hoagland:  
-Ah, those are good technical questions, and frankly, I haven't had time to sit down and actually do the numbers. I could ballpark them off the top of my head. This whole new technology, the super resolution Bayesian statistical technology group at Ames. Yes. If you take a number of low res frames, Art, and put them together in the computer, you can synthesize a high res picture, and the increase, the improvement is about ten to one with the best data. That means that Global Surveyor, if it took enough pictures of the face, of course they're telling us they can't. Of Cydonia, we could composite them in the computer using this technology, and instead of a meter, we could get down to maybe a tenth of a meter, which is what a few inches, right?
+Ah, those are good technical questions, and frankly, I haven't had time to sit down and actually do the numbers. I could ballpark them off the top of my head. This whole new technology, the super resolution Bayesian statistical technology group at Ames.
+
+[02:52:57] Art Bell:  
+Yes.
+
+[02:52:58] Richard C. Hoagland:  
+If you take a number of low res frames, Art, and put them together in the computer, you can synthesize a high res picture, and the increase, the improvement is about ten to one with the best data. That means that Global Surveyor, if it took enough pictures of the face, of course they're telling us they can't. Of Cydonia, we could composite them in the computer using this technology, and instead of a meter, we could get down to maybe a tenth of a meter, which is what a few inches, right?
 
 [02:53:27] Art Bell:  
 Mm-hmm.
