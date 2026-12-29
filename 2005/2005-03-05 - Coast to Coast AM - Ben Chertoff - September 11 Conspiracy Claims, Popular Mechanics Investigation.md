@@ -1230,7 +1230,13 @@ Was a man named Van Romero who works out in at the New Mexico Institute of Minin
 Resembled those of controlled -
 
 [02:25:59] Ben Chertoff:  
-Exactly. Old structures. Well, soon we talked to Van Romero at length, and he mentioned to us that soon after that hit the stands, he realized that that wasn't exactly what he said, and what he had said that day. And this is just from watching it on television, he wasn't there. He was halfway across the country. What he said was, it looked like controlled demolition.
+Exactly.
+
+[02:26:00] Art Bell:  
+Yes.
+
+[02:26:00] Ben Chertoff:  
+Old structures. Well, soon we talked to Van Romero at length, and he mentioned to us that soon after that hit the stands, he realized that that wasn't exactly what he said, and what he had said that day. And this is just from watching it on television, he wasn't there. He was halfway across the country. What he said was, it looked like controlled demolition.
 
 [02:26:23] Art Bell:  
 Which is exactly what you told me earlier in the program about the puffs of dust, right?
@@ -1413,7 +1419,13 @@ That investigation was immediately handed over to the FBI because it was a crimi
 That's kind of what I've been telling you all night. Really,
 
 [02:39:45] Ben Chertoff:  
-Yeah. I mean, in a lot of ways, the conspiracy is still going to be there, but you know, the FBI just doesn't release everything right away, and you have to wait till the trial's over for it to happen. I mean, even the NTSB is like that, and I worked with them on a number of different stories. It takes a while for them to come out and say exactly what they found because they're still conducting their investigation.
+Yeah, I mean-
+
+[02:39:46] Art Bell:  
+In a lot of ways.
+
+[02:39:47] Ben Chertoff:  
+The conspiracy is still going to be there, but you know, the FBI just doesn't release everything right away, and you have to wait till the trial's over for it to happen. I mean, even the NTSB is like that, and I worked with them on a number of different stories. It takes a while for them to come out and say exactly what they found because they're still conducting their investigation.
 
 [02:40:06] Art Bell:  
 All right, Wildcard Line, you're on the air with Ben Chertoff. Hi.

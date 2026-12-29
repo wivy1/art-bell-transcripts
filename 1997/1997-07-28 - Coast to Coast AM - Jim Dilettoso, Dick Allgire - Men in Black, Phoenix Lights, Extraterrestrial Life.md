@@ -116,13 +116,25 @@ Oh.
 Yeah, we were talking, and I asked you a question as to why you didn't do any shows on legends such as the City of Atlantis.
 
 [00:28:52] Art Bell:  
-I'd love to do. I'd love to do a show on Atlantis, but or
+I'd love to do. I'd love to do a show on Atlantis, but who, who-
 
 [00:28:56] Caller 2 (Dave):  
-Something like that.
+Or, or something like that, you know.
 
 [00:28:57] Art Bell:  
-But who do you get? I don't know. Well, see, there you are. Well, I mean, send me an expert on Atlantis, and we'll talk about it.
+But who do you get?
+
+[00:28:58] Caller 2 (Dave):  
+I don't know.
+
+[00:29:00] Art Bell:  
+Well, see, there you are.
+
+[00:29:01] Caller 2 (Dave):  
+Well, I think-
+
+[00:29:02] Art Bell:  
+I mean, send me an expert on Atlantis, and we'll talk about it.
 
 [00:29:06] Caller 2 (Dave):  
 Or you know, or the you know, the Holy Grail, or things of that nature.
@@ -1310,16 +1322,22 @@ Oh no, it was great.
 And it was also just a good thriller too, if you looked at it that.
 
 [01:15:41] Art Bell:  
-No question about it.
+No question about it. Doolittle signing out.
 
-[01:15:42] Caller 22:  
-Doolittle signing out. Yep.
+[01:15:43] Caller 22:  
+Yep.
 
 [01:15:44] Art Bell:  
 All right.
 
+[01:15:44] Caller 22:  
+Last-
+
+[01:15:45] Art Bell:  
+Hmm?
+
 [01:15:45] Caller 22:  
-Sorry.
+I'm sorry?
 
 [01:15:46] Art Bell:  
 Oh, that's all right. I thought I was signing out. What else?

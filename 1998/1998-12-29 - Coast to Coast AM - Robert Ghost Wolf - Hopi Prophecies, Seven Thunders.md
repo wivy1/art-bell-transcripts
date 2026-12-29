@@ -620,7 +620,13 @@ Actually, it does in a way. The fact that he would come out and specifically sin
 Yeah.
 
 [00:40:40] Art Bell:  
-Right. Exactly. All right. Thank you very much for the call. Yeah. Exactly. Is right. Wildcard line, you're on the air. Hi.
+Right?
+
+[00:40:40] Caller 10 (Alan):  
+Exactly.
+
+[00:40:41] Art Bell:  
+All right. Thank you very much for the call. Yeah, "exactly" is right. Wildcard line, you're on the air. Hi.
 
 [00:40:45] Caller 11:  
 Hi, Art. KOH, 50,000 watts of power out of Reno, Nevada.
@@ -716,7 +722,7 @@ Ah. Wow.
 I'm still in shock.
 
 [00:51:12] Art Bell:  
-Yeah. Is there anything else we know at all, or imagine we know? Because I guess people. How old was he?
+Yeah. Is there, is there anything else we know at all, or, or imagine we know? Because I guess people- How old was he?
 
 [00:51:20] Robert Ghost Wolf:  
 He was in his fifties.

@@ -272,7 +272,13 @@ Right.
 And sometimes maybe five or ten before an earthquake. Oh, it went to a hundred. And they thought, oh, that can't be the damn machine and kicking the machine. I guess the equipment. Well, that afternoon they had the 8.5 great Alaskan quake on the day of the full moon. And there's still many scientists that think, oh, that was coincidence. And that really grates me when you get the evidence and you turn your back on it. It's just foolish.
 
 [00:17:00] Art Bell:  
-Your prediction is for the 24th through the 3rd, your window. Yeah. Does Jack Coles' make a similar?
+Your prediction is for the 24th through the 3rd, your window.
+
+[00:17:06] Jim Berkland:  
+Yeah.
+
+[00:17:06] Art Bell:  
+Does Jack Coles make a similar?
 
 [00:17:08] Jim Berkland:  
 11th through the 15th is his window.
@@ -571,7 +577,13 @@ So they were going by his pattern, a pattern.
 And you can't deny history, but it's not the final answer. And they went way overboard on their probabilities. They had the statistics, you know. But
 
 [00:38:18] Art Bell:  
-I remember seeing on CNN people packing up and leaving and all the rest. Oh yeah, I remember.
+Yeah, I remember, I remember seeing on CNN people packing up and leaving and
+
+[00:38:24] Jim Berkland:  
+Mm-hmm.
+
+[00:38:25] Art Bell:  
+all the rest. Oh yeah, I remember.
 
 [00:38:26] Jim Berkland:  
 Well, so I don't suggest anything like that. If you're living in earthquake country, you should be well aware of it. You should explain it to the kids. You should pick up things from the Red Cross and the Office of Emergency Services and the planning departments and the geology departments. Educate yourself. Get the book of Peace of Mind in Earthquake Country by Peter Yanev, or the book "Earthquake Country by Sunset." If you want to find out about what the animals are doing, the best, absolutely the top book on that subject that should be reprinted is "When the Snakes Awake" by Helmut Tributsch. An absolutely incredible book. And he said in the foreword, "When a scientist comes up against a totally inexplicable, mysterious phenomenon, he is inclined to be cautious. If he is smart and concerned about his reputation, he will take no public position on it. But when the phenomenon is one on which life and death may depend, and when those enigmatic observations made under tragic circumstances are passed on to him by people whom he knows and trusts, then he cannot escape serious conflicts of conscience." And that was exactly the position that I've been in.

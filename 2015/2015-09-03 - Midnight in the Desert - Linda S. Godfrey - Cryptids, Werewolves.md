@@ -485,7 +485,13 @@ And
 Yeah, I finally ran out of battery and film, and I placed it inside the van, the History Channel van, where nobody would have been able to get it. If either of the two witnesses had gone for it, I would have seen it. I was standing, leaning next to the van, and at the end of all that, it was gone. There was absolutely no explanation. And the History Channel actually bought me a new camera to replace it because neither the cameraman nor the witnesses nor I could explain where it went.
 
 [00:59:08] Art Bell:  
-Here's Greg from Aldonia. He says, "Art, I'm originally from Southeast Wisconsin. I've ridden my motorcycle down Bray Road at night, and I must say the area around is kind of marshy, and at night it's often foggy. I've heard of the beast, and I was really on edge the whole way." So a lot of people have heard about this Bray Road thing. Bray Road thing. A lot of them.
+Here's Greg from Aldonia. He says, "Art, I'm originally from Southeast Wisconsin. I've ridden my motorcycle down Bray Road at night, and I must say the area around is kind of marshy, and at night it's often foggy. I've heard of the beast, and I was really on edge the whole way." So a lot of people have heard about this Bray Road thing.
+
+[00:59:32] Linda S. Godfrey:  
+Mhm.
+
+[00:59:32] Art Bell:  
+Bray Road thing. A lot of them.
 
 [00:59:35] Linda S. Godfrey:  
 Right. Yeah, it's quite well known. There's a movie I had nothing to do with. That's sort of a old-fashioned style horror, gory flick that bears no relationship to anything real that happened. But that helped to make it a lot more famous.
@@ -521,7 +527,13 @@ Something not big with talons grabs you. It's not a harbinger. It is doom.
 Yeah, yeah. You would not want to be grabbed. No.
 
 [01:02:07] Art Bell:  
-But seriously, there have been photographs of incredibly large-winged flying things, and that you know. it opens up the possibility again that Bigfoot, werewolves, all these creatures that we can't account for, chupacabras, things that fly, may come from elsewhere and blink in and out of existence from our perspective.
+But seriously, there have been photographs of incredibly
+
+[01:02:10] Linda S. Godfrey:  
+Yeah.
+
+[01:02:11] Art Bell:  
+Large-winged flying things, and that you know. it opens up the possibility again that Bigfoot, werewolves, all these creatures that we can't account for, chupacabras, things that fly, may come from elsewhere and blink in and out of existence from our perspective.
 
 [01:02:34] Linda S. Godfrey:  
 I you know I cannot refute that anymore because I've just had too many eyewitness reports over the years, and then I see everybody you know other people's work too. It's just not my own work, but it's something that occurs over and over again. And people like John Keel, a lot of my present day colleagues are all sort of coming to this. Not all, but many are sort of coming to this realization that there just isn't any way to explain them via only the natural realm anymore. You know, it's just how can you have birds flying around with twenty-foot wingspans? And actually, I've got one of the best examples of one of these giant bird sightings I've ever seen anywhere, if I do say so myself. Starting out my *American Monsters* book, this happened in Hayward, Wisconsin, where a man, a middle-aged prosperous businessman, is riding around this kind of upscale resort community near Hayward, not too far from the Mississippi River and Minnesota, I might add. And it's a beautiful day. He's on a bicycle. He didn't even bring his camera because he was just going out for a bike ride before breakfast. And he looks to the right, and there's this meadow with this high grass, and he sees this bird. Now, this man, John Bolduan, didn't mind giving his name. Is over. He's about six foot two, and he realized that this bird standing there, which was of a type he couldn't recognize, was at least a foot taller than him, maybe more. That it was standing seven to eight feet tall or more in this meadow, and he was so thrilled and fascinated with it. He put down his bike and he started just walking into the meadow, and then he stopped cold, thinking, "Oh, what if this is a female sitting on a nest?" And he was. It was kind of a stork-like bird with this long beak.
@@ -671,7 +683,19 @@ So it's obviously far, far away. Then when they blow it up, and they did a prett
 Yeah, it is. And why weren't people seeing it and point—yeah, yeah, it's just very, very strange. Yeah, in that case, you're right. If you're thinking it's on the other side of the other building, then it's got to be double that. You know, maybe 40 feet, 50 feet.
 
 [01:17:37] Art Bell:  
-And those look like big wings. I mean, even if it was a close-in picture, you can tell a small bird and a monster. This is to me, it's a monster. Anyway, that that came to mind.
+And those look like big wings. I mean, even if it was a close-in picture, you can tell a small bird and a monster. This is a m-
+
+[01:17:44] Linda S. Godfrey:  
+Right.
+
+[01:17:45] Art Bell:  
+To me, it's a monster. Anyway, that-
+
+[01:17:46] Linda S. Godfrey:  
+Yeah.
+
+[01:17:47] Art Bell:  
+That came to mind.
 
 [01:17:49] Linda S. Godfrey:  
 Very cool. Wow.
@@ -1700,10 +1724,16 @@ But that's
 Yeah. My question is, what does this smell like?
 
 [02:15:27] Linda S. Godfrey:  
-You described a dirty dog, right? I said that earlier on the program too. A dirty, dirty dog in need of a bath. Bad dog urine. That
+You described a dirty dog, right? I said that earlier on the program too. A dirty, dirty dog in need of a bath. Bad dog urine. That, that whole-
 
 [02:15:35] Art Bell:  
-That almost almost everybody knows what that smell is like. Yeah,
+Almost, almost everybody knows what that smell is like.
+
+[02:15:38] Linda S. Godfrey:  
+Yep.
+
+[02:15:38] Art Bell:  
+Yeah.
 
 [02:15:39] Linda S. Godfrey:  
 Exactly.

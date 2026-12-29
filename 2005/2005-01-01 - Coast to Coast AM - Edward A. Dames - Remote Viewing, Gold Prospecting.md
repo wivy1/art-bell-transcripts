@@ -1054,7 +1054,7 @@ Why did you not see and report the earthquake that did occur?
 We were looking for gold.
 
 [01:03:29] Art Bell:  
-Okay, answer.
+Okay, answer, I guess.
 
 [01:03:30] Edward A. Dames:  
 We have- we only- we get what we look for, Art. We get- a remote viewer is trained to get exactly. I train them to get exactly what they want.

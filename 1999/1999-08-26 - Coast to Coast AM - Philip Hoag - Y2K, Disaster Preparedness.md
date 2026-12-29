@@ -589,7 +589,13 @@ So, you know, I don't want to sound like a paranoid right-wing extremist, but I 
 The opposite could occur.
 
 [00:43:13] Philip Hoag:  
-Yes, in fact, you know, we've had January 18th through 22nd of this year. We had something called Partner Challenge 1999, and it was held in Grayling, Michigan.
+Yes, in fact, you know, we've had January 18th through 22nd of this year. We had something called Partner Challenge 1999,
+
+[00:43:24] Art Bell:  
+The hell was that?
+
+[00:43:24] Philip Hoag:  
+and it was held in Grayling, Michigan.
 
 [00:43:27] Art Bell:  
 And what was it?
@@ -1153,7 +1159,13 @@ He said that all depends on how much power goes out, how far the grid is, and ho
 Well, Philip, you want to comment on that? It goes to the question of communications.
 
 [01:09:59] Philip Hoag:  
-Well, it stands to reason. Like I do a lot of reading in major disasters with EMS and fire and whatnot, and typically the first thing that happens in a disaster is the frequencies get totally overloaded. You know, you get a plane crash or a train wreck or something like that. The same thing is going to happen in a disaster where civilians are involved. I am familiar a little bit with the phone company backup systems. They have some kind of sophisticated batteries that they've been using for years, and they have a float charger system on them, and so I'm sure at some of their facilities they actually have backup generators. They're probably most of them run by natural gas. Some cases diesel, but the bulk of their backup systems, as I understand, are a battery system. Because I have friends that buy them now and then. That on a scheduled basis they retire these batteries and put new batteries in place. And so yes, there is a battery system. Also, I've heard say that most of your phone system is hardened against electromagnetic pulse damage, also, which is refreshing knowledge. We'll find out for sure after such an event. But yeah, there's a potential problem there. I have a whole chapter in my book on disaster communications, and I actually have a picture of the C. Crane BayGen radio, an excellent product. It's great, great Y2K item.
+Well, it stands to reason. Like I do a lot of reading in major disasters with EMS and fire and whatnot, and typically the first thing that happens in a disaster is the frequencies get totally overloaded. You know, you get a plane crash or a train wreck or something like that. The same thing is going to happen in a disaster where civilians are involved. I am familiar a little bit with the phone company backup systems. They have some kind of sophisticated batteries that they've been using for years, and they have a float charger system on them, and so I'm sure at some of their facilities they actually have backup generators. They're probably most of them run by natural gas. Some cases diesel, but the bulk of their backup systems, as I understand, are a battery system. Because I have friends that buy them now and then. That on a scheduled basis they retire these batteries and put new batteries in place. And so yes, there is a battery system. Also, I've heard say that most of your phone system is hardened against electromagnetic pulse damage, also, which is refreshing knowledge. We'll find out for sure after such an event. But yeah, there's a potential problem there. I have a whole chapter in my book on disaster communications, and I actually have a picture of the C. Crane BayGen radio, an excellent product. It's great,
+
+[01:11:21] Art Bell:  
+Do you really?
+
+[01:11:22] Philip Hoag:  
+great Y2K item.
 
 [01:11:24] Art Bell:  
 Yeah, it is with a light. You know, it's because it gives you, you know, obviously if your phone is out, if the lights are out, what are you going to want? You're going to want to know what the hell's going on, and you're going to want to not stumble over something and break your leg.

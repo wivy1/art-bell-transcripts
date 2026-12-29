@@ -4074,7 +4074,7 @@ I get visions and I can visualize what they're saying, and like I make it part o
 Immersing oneself totally into Richard C. Hoagland for X number of hours on end could cause all sorts of spastic reactions.
 
 [02:28:59] Danielle:  
-Yeah, and get to the point. Hey, next time when you fly in an airplane, bring a can of Lysol. You know that's what I'm going to do.
+Yeah, as in "get to the point." Hey, next time when you fly in an airplane, bring a can of Lysol. You know that's what I'm going to do.
 
 [02:29:08] Art Bell:  
 Really?

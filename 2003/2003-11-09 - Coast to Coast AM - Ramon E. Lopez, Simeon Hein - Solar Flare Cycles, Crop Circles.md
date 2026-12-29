@@ -633,10 +633,16 @@ You bet.
 In his books, he says that there's this fundamental bias in our society against this sort of phenomena because it goes against the very fundamental things we were taught that define reality.
 
 [00:52:53] Art Bell:  
-Yes,
+Yes, but-
 
 [00:52:54] Simeon Hein:  
-And that's scary for people. Yeah. If you're an academic in a university, it's going to threaten your job and your, you know, your career, and people, you know, are concerned about this. So,
+And that's scary for people.
+
+[00:52:55] Art Bell:  
+Yes.
+
+[00:52:55] Simeon Hein:  
+And if you're an academic in a university, it's going to threaten your job and your, you know, your career, and people, you know, are concerned about this. So,
 
 [00:53:03] Art Bell:  
 But, Doctor, it is measurable, real proof that the energy we're talking about exists. So I can understand treading carefully into this field from a career point of view, but once you actually have results, results you can slam down on somebody's desk and say, "Here it is." Then why would you want to be quiet about it?
@@ -1509,10 +1515,22 @@ We were talking about this at the very beginning of the show, and of course, you
 Okay,
 
 [01:54:59] Simeon Hein:  
-Subtle energy sciences has documented evidence that people's thoughts affect physical reality. The documentation is in the form of very subtle temperature changes and the reproduction rates of fruit flies and things of this nature. If you have two objects and you have a group of meditators meditate on one of those objects that are structurally identical, you take the object that was meditated upon and put it next to fruit flies or water or other types of processes, and you measure the processes going on there. They'll be different from the controlled object that was not meditated upon, and this has been documented many times by Dr. William Tiller. What he calls it, an area that's in around a space that has an object in it that people have focused on, a conditioned space. Now, the human circle makers that I know, and this is a very well kept secret, they actually say prayers before they make their circles, and I'm told that most of the groups do this. About 90% of the circle making groups, they say prayers and incantation.
+Subtle energy sciences has documented evidence that people's thoughts affect physical reality. The documentation is in the form of very subtle temperature changes and the reproduction rates of fruit flies and things of this nature. If you have two objects and you have a group of meditators meditate on one of those objects that are structurally identical, you take the object that was meditated upon and put it next to fruit flies or water or other types of processes, and you measure the processes going on there. They'll be different from the controlled object that was not meditated upon, and this has been documented many times by Dr. William Tiller. What he calls it, an area that's in around a space that has an object in it that people have focused on, a conditioned space. Now, the human circle makers that I know, and this is a very well kept secret, they actually say prayers before they make their circles, and I'm told that most of the groups do this. About 90% of the circle making groups, they say prayers and incantations.
 
 [01:56:02] Art Bell:  
-Wow! And wait a minute, and incantation. Yes. Like a magic. There, yes. Prayers, okay.
+Wow! Wow! And wait a minute, and incantations?
+
+[01:56:07] Simeon Hein:  
+Yes.
+
+[01:56:08] Art Bell:  
+Ooh, slow up there.
+
+[01:56:09] Simeon Hein:  
+Like a magical- Yes.
+
+[01:56:11] Art Bell:  
+Prayers, okay.
 
 [01:56:13] Simeon Hein:  
 It's more like incantations and intentions are set.
@@ -1548,7 +1566,13 @@ Yes, of course.
 I've seen the documentation from that at some of these remote viewing conferences, where they pulled out the whole data sheet that was printed out by these different machines that were measuring these plants' response in relationship or the cells that they take from someone's, you know, T cells, and they will do something to the other T cells and see these T cells in another room react from the, you know, the cells are from the same person. Right. Well, this data, I'm just saying it suggests. And when you're being scientific, you want to be open to all the different possibilities. It suggests that living things have an awareness of one another, and that intention really does matter. I think Cleve Backster's data suggests that plants have an awareness and intelligence that perhaps conventional science hasn't fully recognized. And I think it's possible. Again, we certainly need to do more you know experiments, but it's possible the plants are reacting to the intention of the humans making the formation. They may even enjoy being made into a crop circle. I mean, they're going to get eaten anyway in a couple weeks. You might as well become a crop circle on your way to the cereal plant. I mean, I don't know. You know, it's a possibility because no. Seriously, the data suggests from all of this study, and it's being done at Duke University right now with the Mitchell Krucoff study of the effect of prayer on healing. And this is another type of prayer, perhaps, but it's real, and it's a subtle energy effect. And I think it could be responsible for some of the effects that we see. It's certainly just one possibility.
 
 [01:59:40] Art Bell:  
-I was just laughing at the prospect of plants enjoying being made into a circle. Yeah, sure. I know I'm toast in a couple of weeks, and I'm going to go by the tractor. So go ahead, plow me down, make me magic. Well, why not? But on the other hand, I know the work that Cleve did. I, you know, it's just it's. You know, you might as well take a second and explain to some of the audience out there what he demonstrated it is awfully important. I mean you've got to consider these experiments. It'll set you thinking all night long, folks. I mean listen to this. Explain what Cleve proved.
+I was just laughing at the prospect of plants enjoying being made into a circle. Yeah, sure. I know I'm toast in a couple of weeks, and I'm going to go by the tractor. So go ahead, plow me down, make me magic.
+
+[01:59:54] Simeon Hein:  
+Well, why not?
+
+[01:59:56] Art Bell:  
+But on the other hand, I know the work that Cleve did. I, you know, it's just it's. You know, you might as well take a second and explain to some of the audience out there what he demonstrated it is awfully important. I mean you've got to consider these experiments. It'll set you thinking all night long, folks. I mean listen to this. Explain what Cleve proved.
 
 [02:00:18] Simeon Hein:  
 Well, the experiments I'm familiar with are where you know various sensitive measuring devices were hooked up to plants, and in some cases the plants could sense that another plant was being you know destroyed in another room.

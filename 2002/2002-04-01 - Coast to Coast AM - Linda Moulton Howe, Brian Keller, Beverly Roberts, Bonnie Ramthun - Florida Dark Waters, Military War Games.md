@@ -551,7 +551,13 @@ Ground Zero that came out before September 11th, so it was an unhappy coincidenc
 What? Tell me a little bit about the books. What is Ground Zero?
 
 [00:54:04] Bonnie Ramthun:  
-Ground Zero is a thriller, murder mystery that takes place in a war gaming center, the War Gaming Center, and I take you, the reader, into my world because there's a murder that occurs, and it's a locked room murder mystery. You have to figure out who done it as well as how done it, and the murder itself causes a cascade of events which leads to a terrorist group getting hold of information which they use to launch a nuclear weapon at the United States.
+Ground Zero is a thriller, murder mystery that takes place in a war gaming center, the War Gaming Center, and I take you, the reader, into my world because there's a murder that occurs.
+
+[00:54:13] Art Bell:  
+Uh-huh.
+
+[00:54:14] Bonnie Ramthun:  
+And it's a locked room murder mystery. You have to figure out who done it as well as how done it, and the murder itself causes a cascade of events which leads to a terrorist group getting hold of information which they use to launch a nuclear weapon at the United States.
 
 [00:54:32] Art Bell:  
 So-
@@ -2102,10 +2108,16 @@ Very, very relieving for you and I, sir.
 Yes, thank you.
 
 [02:16:26] Art Bell:  
-Uh-huh. Not so relieving for the financial centers like New York, the political capital, Washington, of course, these are still viable targets even in today's environment.
+Uh-huh. Not so relieving for the financial centers like New York,
+
+[02:16:33] Bonnie Ramthun:  
+Yeah.
+
+[02:16:34] Art Bell:  
+The political capital, Washington, of course, these are still viable targets even in today's environment. Yes?
 
 [02:16:43] Bonnie Ramthun:  
-Yes, most definitely, and places like Los Angeles and San Francisco, who are essentially representative of the goodness of our country and the tolerance and what the these Islamofascists consider to be the decadence of our country, they're targets.
+Most definitely, and places like Los Angeles and San Francisco, who are essentially representative of the goodness of our country and the tolerance and what the these Islamofascists consider to be the decadence of our country, they're targets.
 
 [02:16:59] Art Bell:  
 Particularly egregious areas,
@@ -2375,7 +2387,7 @@ Well the concept that a rogue genius level molecular biologist could change the 
 Yeah, don't we always teeter on the edge of disaster? You know, that's there have been many disasters of many kinds that have swept the world. That's one of them. I again, I'm an optimist. I think that we face these things as they come.
 
 [02:26:03] Art Bell:  
-The White Plague scenario saying that one rogue scientist would do what? Why?
+The White Plague scenario saying that one rogue scientist would do what? Bonnie?
 
 [02:26:11] Bonnie Ramthun:  
 Oh, okay. It's and I haven't read the book actually. It's that he creates some sort of plague that makes all women sterile.
@@ -2480,7 +2492,13 @@ All right, well, let me convert that unhappy little scenario to a question, Bonn
 Right.
 
 [02:31:55] Art Bell:  
-Did you ever game unintentional accidents, release of this or that, or you know, kind of what the man was talking about?
+Did you ever game unintentional accidents,
+
+[02:31:58] Bonnie Ramthun:  
+Yes.
+
+[02:31:59] Art Bell:  
+Release of this or that, or you know, kind of what the man was talking about?
 
 [02:32:03] Bonnie Ramthun:  
 Yes, actually, one of the most interesting war games we played was one where some eco-terrorists took over a missile silo and launched, hoping to launch at Washington D.C., but the twist, which I thought was really amusing, was the missile was misfired and headed toward Seattle. It was going to take out the grunge movement.

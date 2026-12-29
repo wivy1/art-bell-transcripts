@@ -779,10 +779,10 @@ I didn't actually see it. That came secondhand from a guy I know and pretty much
 Okay, I appreciate your call, sir.
 
 [01:03:56] Caller 1:  
-You bet. Thank you.
+You bet.
 
-[01:03:58] Art Bell:  
-There's the first unsolicited call. Not much. I whether I agree or disagree with you with respect to the new world order part of all this and President Clinton being part of it. And I'm just I'm not. I don't want to. I guess the American patriot left within side of me doesn't want to believe that any American president, any American president, would intentionally, in the name of some greater new world order, let ultimately 40% of the American people die. I think that's crazy, and I hope to hell it's wrong.
+[01:03:57] Art Bell:  
+Thank you. There's the first unsolicited call. That much I- whether I agree or disagree with you with respect to the new world order part of all this and President Clinton being part of it. And I'm just I'm not. I don't want to. I guess the American patriot left within side of me doesn't want to believe that any American president, any American president, would intentionally, in the name of some greater new world order, let ultimately 40% of the American people die. I think that's crazy, and I hope to hell it's wrong.
 
 [01:04:37] Joel Skousen:  
 Look what they did at Pearl Harbor. Look what they did at the end of World War II. How many millions did they let die over a new world order? Look what they did in China over a new world order. Look what they will do to Taiwan. You know, you've got to look at the evidence, Art.
@@ -1994,7 +1994,7 @@ Good evening, Art and Joel. What a show. This is Kathy in Boise. I have three co
 Sure.
 
 [02:23:04] Caller 20 (Kathy):  
-First, I'll assume his religious philosophy because it dovetails with Bible prophecy. Second, I'd like to know his opinion of the recent embassy bombings. And I see two scenarios. One is wag the dog because I'm paranoid. No, and secondly, as Richard Holman would say, sending a message to our leaders. Third, aren't maybe Joel can confirm that since you were so surprised two hours ago that you aren't the Antichrist. Thank you, and have a good night.
+First, I'll assume his religious philosophy because it dovetails with Bible prophecy. Second, I'd like to know his opinion of the recent embassy bombings. And I see two scenarios. One is wag the dog because I'm paranoid. No, and secondly, as Richard Hoagland would say, sending a message to our leaders. Third, Art, maybe Joel can confirm that since you were so surprised two hours ago that you aren't the Antichrist. Thank you, and have a good night.
 
 [02:23:32] Art Bell:  
 Bye bye. Well, I'm going to forget about the Antichrist thing. I stop denying all that kind of stuff. It doesn't work. But with respect to her first two questions, she assumed your religious conviction. I assume you're a Mormon.

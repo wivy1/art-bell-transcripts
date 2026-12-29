@@ -1129,7 +1129,13 @@ Well, from my understanding, because that heart-lung machine is put on almost im
 Okay, all right. Okay.
 
 [01:27:46] Caller 21:  
-And I ask the same question. I mean, I'm thinking the same thing, but I'm not really thinking this until about what I'm about to tell you actually happens. Sure. Anyways, I put him in the car. He's in the gurney. We're in the station wagon. The machine's pumping in the back, and I you know turn on the radio, and I'm just driving along. All of a sudden, in my mind, I hear like kind of a moan, and I look in the rearview mirror, and I was and I shook my head, said no, and then again I heard this. Where are we going? And I look in the rearview mirror, and it was kind of like a ghostly image, but it was like I turn around, and it's not there, but I see him actually sit up, and I turned around, I shook my head, I said no, I said this is my head, and I turned the radio up, and as I turned the radio up, it got louder. Where are we going? I pull. I pulled the car over. I put it in park, and I said. I turned the radio off. I said, "You've got to be kidding me."
+And I ask the same question. I mean, I'm thinking the same thing, but I'm not really thinking this until, until about what I'm about to tell you actually happens.
+
+[01:27:54] Art Bell:  
+Sure.
+
+[01:27:55] Caller 21:  
+Anyways, I put him in the car. He's in the gurney. We're in the station wagon. The machine's pumping in the back, and I you know turn on the radio, and I'm just driving along. All of a sudden, in my mind, I hear like kind of a moan, and I look in the rearview mirror, and I was and I shook my head, said no, and then again I heard this. Where are we going? And I look in the rearview mirror, and it was kind of like a ghostly image, but it was like I turn around, and it's not there, but I see him actually sit up, and I turned around, I shook my head, I said no, I said this is my head, and I turned the radio up, and as I turned the radio up, it got louder. Where are we going? I pull. I pulled the car over. I put it in park, and I said. I turned the radio off. I said, "You've got to be kidding me."
 
 [01:28:38] Art Bell:  
 Right.
@@ -1546,7 +1552,13 @@ Yeah, and then by the time we had to go to bed, my older sisters Susan and Cindy
 Right.
 
 [02:06:41] Caller 30 (Finch):  
-And we ran downstairs into her room. She thought we were nuts. Then we were all in her room downstairs. They opened the door, peeked out into the living room, and we all saw it again. And when my parents got home, they didn't believe any of us. Of course not. TV or the shadow man look with the hat that looked like Lincoln.
+And we ran downstairs into her room. She thought we were nuts. Then we were all in her room downstairs. They opened the door, peeked out into the living room, and we all saw it again. And when my parents got home, they didn't believe any of us
+
+[02:06:59] Art Bell:  
+Of course not.
+
+[02:07:00] Caller 30 (Finch):  
+about the TV or the shadow man look with the hat that looked like Lincoln.
 
 [02:07:05] Art Bell:  
 The story about the TVs is very interesting. Now, in the in this modern day, you can observe such a difference in transmissions. For example, from a C band signal, some of you will know what I'm talking about C band satellite signal, and then one that comes in on Ku band, you can notice a five to eight second delay. But with respect to what he's talking about-that would indicate some sort of time distortion, if you will-that that could be real. On the international line, you're on the air. Hello. Hello. Going once, going twice, gone. East of the Rockies, you're on the air.

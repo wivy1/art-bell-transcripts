@@ -650,10 +650,10 @@ And, you know, I don't think it's all negative. I think we have to applaud human
 Or you're right. It's not all bad.
 
 [00:57:37] Chet Snow:  
-You know, it's not all bad. There are bad things about certain parts of it. But anyway, so actually, some of us, and this seems to be the case of many people in the Western world are really experiencing two, three, maybe four lifetimes at once right now.
+You know, it's not all bad. There are bad things about certain parts of it. But anyway, so actually, some of us, and this seems to be the case of many people in the Western world are really experiencing two, three, maybe four lifetimes at once right now. How's that?
 
 [00:57:52] Art Bell:  
-How's that? That's something to think about, and it would account for the increasing number of souls, I suppose.
+That's something to think about, and it would account for the increasing number of souls, I suppose.
 
 [00:58:00] Chet Snow:  
 Well, not souls, but increasing number of humans here.

@@ -1193,10 +1193,10 @@ But someone told me that that morning in Alaska, that had that severe earthquake
 That is correct.
 
 [02:13:52] Caller 12 (Martha):  
-And they told me that it's possible that something other than electrons, or something other I don't understand electricity or radios or TVs. I just know they worked. But that scared me so bad. I got the heck out of that apartment, and I gave that TV away. Well,
+And they told me that it's possible that something other than electrons, or something other I don't understand electricity or radios or TVs. I just know they worked. But that scared me so bad. I got the heck out of that apartment, and I gave that TV away.
 
 [02:14:06] Art Bell:  
-I would be disinclined to think it had anything to do with the earthquake, and I would be very much inclined to think you did the right thing.
+Well, I would be disinclined to think it had anything to do with the earthquake, and I would be very much inclined to think you did the right thing.
 
 [02:14:14] Caller 12 (Martha):  
 Could it be a ghost or a booger? How in the world can a TV still play when it unplugs in the wall?

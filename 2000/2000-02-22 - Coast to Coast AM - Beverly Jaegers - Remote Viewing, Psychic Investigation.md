@@ -628,7 +628,19 @@ When you can see something like that, you don't want yourself to be a part of it
 Yeah, I mean, you said, did did you say you were a cop once?
 
 [00:30:51] Beverly Jaegers:  
-My dad was a police officer. My uncle and my dad were both police detectives. My grandfather was a police detective. My brother was a police officer, and I tried really hard to be one, but my dad wouldn't let me. So I came in through the back door as a private eye.
+My dad was a police officer.
+
+[00:30:55] Art Bell:  
+Your dad.
+
+[00:30:55] Beverly Jaegers:  
+My uncle and my dad were both police detectives. My grandfather was a police detective.
+
+[00:31:00] Art Bell:  
+Right.
+
+[00:31:00] Beverly Jaegers:  
+My brother was a police officer, and I tried really hard to be one, but my dad wouldn't let me. So I came in through the back door as a private eye.
 
 [00:31:10] Art Bell:  
 Well, I worked with the police as a dispatcher for years. Actually, a year to be specific, one year, and cops are an entirely different breed. And you know,
@@ -793,7 +805,13 @@ Yeah. Yeah, they, they are, and we do a lot of profiling, and sometimes the wome
 So the difference between the sexes extends itself even to what you're likely to read, which means that you're reading from your, to some degree, from your own perspective. Something I thought that everybody tried to eliminate in doing this kind of sensitive receiving.
 
 [00:41:29] Beverly Jaegers:  
-It's just a natural thing that occurs. Men have more facility with the fact, just the fact, man. Where if we're doing a profile, that tapping might be and has been important. And I seem to be flat down in the middle because I can go either way with that. It depends on the job and the jobs that we're asked to do are frequently ones that require more of the hard stuff than what kind of person or whether he likes cats, and as I say, it has been important, and it is important. But the majority of the squad are male, and that's because of the kind of work we get has to do.
+It's just a natural thing that occurs. Men have more facility with the fact, just the fact, man. Where if we're doing a profile, that tapping might be and has been important. And I seem to be flat down in the middle because I can go either way with that. It depends on the job and the jobs that we're asked to do are frequently ones that require more of the hard stuff-
+
+[00:41:56] Art Bell:  
+Yeah.
+
+[00:41:57] Beverly Jaegers:  
+-than what kind of person or whether he likes cats, and as I say, it has been important, and it is important. But the majority of the squad are male, and that's because of the kind of work we get has to do.
 
 [00:42:12] Art Bell:  
 And yet, according to what you just said, the female component of any squad would be perhaps even critical to the job.
@@ -1165,7 +1183,13 @@ Oh, golly, no. No, no, no. That's not. That's not part of. No, we're not asked t
 The other 10%. And nevertheless, you are aware that there is something that follows this physical existence. In other words, we are more than just our physical.
 
 [01:07:18] Beverly Jaegers:  
-This may sound strange to you, but the first time I ever saw a ghost, I had no idea it was a ghost. I had a friend that I was associated with in Cub Scouting, we were both grandmothers, and I was down at her house quite frequently. We were coordinating programs for the scouts, and whenever I was in her kitchen, there was always this gorgeous collie lying in the doorway. And one day, when I was down there, I mentioned to her that that was pretty one of the prettiest collies I'd ever seen. And she stopped cold and looked at me, and she said, "What collie?" And I said, "That one there."
+This may sound strange to you, but the first time I ever saw a ghost, I had no idea it was a ghost. I had a friend that I was associated with in Cub Scouting, we were both grandmothers, and I was down at her house quite frequently. We were coordinating programs for the scouts, and whenever I was in her kitchen, there was always this gorgeous collie lying in the doorway.
+
+[01:07:41] Art Bell:  
+Mm-hmm.
+
+[01:07:42] Beverly Jaegers:  
+And one day, when I was down there, I mentioned to her that that was pretty one of the prettiest collies I'd ever seen. And she stopped cold and looked at me, and she said, "What collie?" And I said, "That one there."
 
 [01:07:55] Beverly Jaegers:  
 And she said, "What do you see?" And I told her, "Sable and white, beautiful thing." And she said, "That dog died ten years ago."

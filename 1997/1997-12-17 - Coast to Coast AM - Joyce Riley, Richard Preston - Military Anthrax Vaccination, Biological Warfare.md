@@ -745,7 +745,13 @@ Yeah.
 And I sort of hate to talk about the plot, but toward the beginning of the book, one of the heroes, he's an FBI guy, and he's actually in Iraq working as an inspector, and he finds a bioweapons plant inside a truck. The bioreactor that's used to manufacture military quantities of things like smallpox and Ebola is a device about the size of a liter soda bottle, and you get a half dozen or a dozen of them in a small room, such as inside a truck, and you've got yourself a national biological weapons facility. So there's a real question as to whether we could hit a production facility. If we did manage to find out where one was and hit it. Depending on what the organism was, some things would be killed by the blast, and other things could go into the air. I think one of the worst could be anthrax because it's so tough. The anthrax organism can just survive a lot, and it could be blown into the air, and then you'd get a plume. You'd get a plume of material going downwind.
 
 [01:19:11] Art Bell:  
-As I mentioned earlier, we're about to inoculate the entire armed forces against anthrax, and yet there are, Richard, a couple of reports, armed forces Senate reports, indicating that this inoculation, said to be absolutely safe and used by veterinarians for a very long time, has been questioned with regard to its efficacy if the anthrax is airborne versus you know touching an animal.
+As I mentioned earlier, we're about to inoculate the entire armed forces against anthrax, and yet there are, Richard, a couple of reports, armed forces Senate reports, indicating that this inoculation, said to be absolutely safe and used by veterinarians for a very long time, has been questioned with regard to its efficacy if the anthrax is airborne
+
+[01:19:41] Richard Preston:  
+Right.
+
+[01:19:41] Art Bell:  
+versus you know touching an animal.
 
 [01:19:44] Richard Preston:  
 Right. Right. Exactly. For a soldier in Ground Zero during an anthrax attack, and what would happen is that the military people just lay that anthrax into the air in huge quantities. The adversary would do that, and it would overwhelm the vaccine. So the vaccine would not protect people who are on Ground Zero if they breathe a lot of it, but it might protect people who are on the edge of the attack who have got a lot less anthrax in their lungs.
@@ -781,7 +787,13 @@ I can tell you the name of the chief scientist there.
 Go right ahead.
 
 [01:25:09] Richard Preston:  
-He's a medical doctor and he's also a general in the Soviet Army. Doctor General N. N. Urakov is his name. Great. He's the head of the institute at Obolensk. It's a facility known as Corpus One, and they also developed, as well as the super anthrax, they also developed a super black death. This is the bubonic plague, which has been genetically engineered to be absolutely incurable with modern medicine and highly contagious in the air through coughing.
+He's a medical doctor and he's also a general in the Soviet Army. Doctor General N. N. Urakov is his name.
+
+[01:25:17] Art Bell:  
+Great.
+
+[01:25:18] Richard Preston:  
+He's the head of the institute at Obolensk. It's a facility known as Corpus One, and they also developed, as well as the super anthrax, they also developed a super black death. This is the bubonic plague, which has been genetically engineered to be absolutely incurable with modern medicine and highly contagious in the air through coughing.
 
 [01:25:39] Art Bell:  
 Again, I don't understand the psychology of creating a world-ending anything that you don't have some sort of protection for yourself. What psychology can you imagine that would be behind that?
@@ -1291,7 +1303,13 @@ I'm sorry. First, I'd like to make just a very brief suggestion. There's a book 
 All right, technophobia. What about that, Richard?
 
 [02:16:09] Richard Preston:  
-Well, I'm no technophobe. I'm just the opposite. I'm a supporter of technology. And what's going to get us out of our problems with biological weapons is good defenses. And it's going to mean things like biosensor machines, good detection capability, very smart forensics. Forensic science is what The Cobra Event's all about. It's about using forensic science to try to look at this trace evidence to find out who's really doing it and why. These are the you know technology. We can't turn. We can't cut our thumbs off, and we're not going to do that. But we have to move forward with technology and make it work right for us. That's my belief about technology. And the other really good point you made was about what the major killers are. Right. The biggest killer in the world today, in terms of infectious disease, is the old one, malaria. Malaria kills millions of children every year. The death toll from malaria is far higher than from Ebola virus. People don't take malaria seriously in this country because we don't have malaria, but it's a very big problem in other countries. And there is right now a desperate need for a vaccine for malaria.
+Well, I'm no technophobe. I'm just the opposite. I'm a supporter of technology. And what's going to get us out of our problems with biological weapons is good defenses. And it's going to mean things like biosensor machines, good detection capability, very smart forensics. Forensic science is what The Cobra Event's all about. It's about using forensic science to try to look at this trace evidence to find out who's really doing it and why. These are the you know technology. We can't turn. We can't cut our thumbs off, and we're not going to do that. But we have to move forward with technology and make it work right for us. That's my belief about technology. And the other really good point you made was about what the major killers are.
+
+[02:16:50] Art Bell:  
+Right.
+
+[02:16:51] Richard Preston:  
+The biggest killer in the world today, in terms of infectious disease, is the old one, malaria. Malaria kills millions of children every year. The death toll from malaria is far higher than from Ebola virus. People don't take malaria seriously in this country because we don't have malaria, but it's a very big problem in other countries. And there is right now a desperate need for a vaccine for malaria.
 
 [02:17:15] Art Bell:  
 Well, I thought his characterization of the far right and the far left was pretty much right on the money.
@@ -1399,7 +1417,19 @@ Right.
 At `mailexcite.com`. M a i l e x c i t e. Mailexcite.
 
 [02:24:51] Art Bell:  
-Mailexcite. Dot com. Consider it to be on the way, Richard Preston. Right. Yes. `mailexcite.com`.
+Mailexcite dot com.
+
+[02:24:52] Richard Preston:  
+Dot com.
+
+[02:24:53] Art Bell:  
+Consider it to be on the way. Richard Preston, right? At
+
+[02:24:58] Richard Preston:  
+Yes.
+
+[02:24:58] Art Bell:  
+`mailexcite.com`.
 
 [02:25:00] Richard Preston:  
 Right.
@@ -2221,7 +2251,19 @@ Yeah, I get that all the time.
 Yeah. Yeah, I step backward. Anyway, go ahead.
 
 [03:11:13] Caller 24:  
-Well, I was just making the point that you were wondering if we would do something like that. Well, we have done it. It's part of the Method they used to basically settle the country. I remember learning in history class of blankets. You know, they'd have people with smallpox roll around in these blankets, and they'd fold them up nice and distribute them to some of the local tribes. There you go. It's been done,
+Well, I was just making the point that you were wondering if we would do something like that. Well, we have done it. It's part of the Method they used to basically settle the country. I remember learning in history class of blankets. You know, they'd have people with smallpox roll around in these blankets, and they'd fold them up nice and distribute them to some of the
+
+[03:11:36] Art Bell:  
+Yeah.
+
+[03:11:37] Caller 24:  
+local tribes.
+
+[03:11:38] Art Bell:  
+There you go.
+
+[03:11:39] Caller 24:  
+It's been done.
 
 [03:11:40] Art Bell:  
 Sure.

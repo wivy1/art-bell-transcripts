@@ -1012,7 +1012,13 @@ That range, 25% alien, assuming they meant extraterrestrial, 12% some kind of go
 Most thought aliens. The majority thought aliens.
 
 [01:26:27] Linda Moulton Howe:  
-Right. And 19% normal events. The fact that there is 25% now of this group that has been polled would put it in some sort of an alien extraterrestrial category is, I think, noteworthy, especially that this is a group of influential Americans who would say that 80% would say that they would expect the government to classify it all as a secret.
+Right. And 19% normal events. The fact that there is 25% now of this group that has been polled would put it in some sort of an alien extraterrestrial category
+
+[01:26:44] Art Bell:  
+Right.
+
+[01:26:45] Linda Moulton Howe:  
+Is, I think, noteworthy, especially that this is a group of influential Americans who would say that 80% would say that they would expect the government to classify it all as a secret.
 
 [01:26:59] Art Bell:  
 Now the final set of stats is maybe the most intriguing of all. When asked whom they would choose to make first contact with ETs on Earth, 20% said the military, 29% said scientists, 14% said our government, and 11% said religious leaders. And then back to 20% saying some private organization that had planned for just such a contingency. What of that group, Linda, would you hope first contact would be made with?

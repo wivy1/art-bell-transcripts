@@ -1455,7 +1455,7 @@ It was a preposterous news conference, no question about it. I saw it live, and 
 Well, absolutely, no doubt about it. Now you had David Sereda and Dan Aykroyd on recently. I understand
 
 [01:33:23] Art Bell:  
-That's correct.
+That's correct, yeah.
 
 [01:33:24] Michael C. Luckman:  
 In the showing or talking about, I should say the videotape that Sereda put together,

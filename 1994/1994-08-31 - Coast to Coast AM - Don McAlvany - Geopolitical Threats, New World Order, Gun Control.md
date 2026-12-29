@@ -688,7 +688,19 @@ Well, on the negative, on the negative side of things, what worries me is I'm go
 We just had a big congressional investigation over Whitewater that went, in essence, absolutely nowhere. Couple sacrificial lambs. That's all. Major coverup. And so why no congressional investigation of Waco? Why aren't we seeing Janet Reno being grilled? Why aren't we getting the computer memos trying to decide how the decisions were made and where everything went wrong? It's just died, and the American people sat back and have let it die.
 
 [01:22:04] Don McAlvany:  
-Yeah, the American people slept through that one, but that's the bad news. And of course, the government murdered those people: men, women, and children. They gassed them, they burned them. The morning they went in, they knew they were going to gas them and burn them. That was the intention. They never intended to let any of that alive. Too much evidence in there that had to be burned up. Right. And we could go on and on about Waco, and I'm sure you've had numerous programs on that.
+Yeah, the American people slept through that one, but that's the bad news. And of course, the government murdered those people: men, women, and children. They gassed them, they burned them. The morning they went in, they knew they were going to gas them and burn them. That was the intention. They never intended to let any of that alive.
+
+[01:22:17] Art Bell:  
+Right.
+
+[01:22:17] Don McAlvany:  
+Too much evidence in there that had to be burned up.
+
+[01:22:20] Art Bell:  
+Right.
+
+[01:22:20] Don McAlvany:  
+And we could go on and on about Waco, and I'm sure you've had numerous programs on that.
 
 [01:22:24] Art Bell:  
 Yes.

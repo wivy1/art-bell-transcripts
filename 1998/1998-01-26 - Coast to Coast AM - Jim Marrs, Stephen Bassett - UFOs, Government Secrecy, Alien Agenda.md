@@ -350,7 +350,13 @@ Well, it would, and that's why. And again, you have to look at it from a balance
 Well, what's happened with Colonel Corso? Where is that story?
 
 [00:37:54] Jim Marrs:  
-Exactly. Where is that story? Once the Pentagon's announcement and the Roswell thing died down, the whole, you know, you first you got everybody kind of interested in the UFO thing, and then it just died. Yep. That's there is again is the control over the distribution of the information. There's plenty of UFO stories going on. Mexico has been a hotbed of UFO activity for the last couple of years or more. You got things going on down in Brazil. You got all kinds of things happening. This the first of the last year. There was some major sightings in the Atlanta area, in the Dallas-Fort Worth area, and then the Phoenix thing, and then something up in I'm vague on this, but something happened up around Boston. Okay, and yet, and I'm aware of that because I was traveling, and when I was in those areas, the local media would have a little bit of coverage about this stuff that's going on, but it never went anywhere else. And the people in Atlanta didn't know about Texas. People in Texas didn't know about Boston, and nobody knew about Phoenix until USA Today finally broke the story in June, three months later.
+Exactly. Where is that story? Once the Pentagon's announcement and the Roswell thing died down, the whole, you know, you first you got everybody kind of interested in the UFO thing, and then it just died.
+
+[00:38:06] Art Bell:  
+Yep.
+
+[00:38:06] Jim Marrs:  
+That's- there is, again, is the control over the distribution of the information. There's plenty of UFO stories going on. Mexico has been a hotbed of UFO activity for the last couple of years or more. You got things going on down in Brazil. You got all kinds of things happening. This the first of the last year. There was some major sightings in the Atlanta area, in the Dallas-Fort Worth area, and then the Phoenix thing, and then something up in I'm vague on this, but something happened up around Boston. Okay, and yet, and I'm aware of that because I was traveling, and when I was in those areas, the local media would have a little bit of coverage about this stuff that's going on, but it never went anywhere else. And the people in Atlanta didn't know about Texas. People in Texas didn't know about Boston, and nobody knew about Phoenix until USA Today finally broke the story in June, three months later.
 
 [00:38:58] Art Bell:  
 Months later, unbelievable,
@@ -554,13 +560,19 @@ Well, I've only kept up with the Corso story. In fact, his book came out about t
 That's right.
 
 [00:54:58] Jim Marrs:  
-And what it did was lend, of course, the two complement each other because his book lends considerable weight to what I wrote in here about the government and military secrecy and the fact that obviously something was going on, and my argument that something actually happened at Roswell. Of course, again, we do have to be careful because there's so much going on. For instance, the thing at Roswell. There's no doubt in my mind that some sort of craft that was not a conventional craft crashed. Okay, I don't think there's any question about that. Now the question is, was it truly extraterrestrial, or has that been a cover story that's been mounted over the years? Because there's also evidence that we picked up some very sophisticated, advanced technological craft from the Germans at the end of World War II. They had flying saucers on the drawing board. There's no question about that. That's historical fact. Now the question is, did they actually fly some? Were they really able to make them work? And that's what we don't know about. But there's a whole fascinating story that's covered in Alien Agenda about how the SS commander who was in charge of their top secret projects and disappeared, with their top secret projects, leaving behind the V-2 rockets, which of course we got hold of, along with von Braun and Dornberger and the rest of them, brought them back over to this country, and that's what
+And what it did was lend, of course, the two complement each other because his book lends considerable weight to what I wrote in here about the government and military secrecy and the fact that obviously something was going on, and my argument that something actually happened at Roswell. Of course, again, we do have to be careful because there's so much going on. For instance, the thing at Roswell. There's no doubt in my mind that some sort of craft that was not a conventional craft crashed. Okay, I don't think there's any question about that. Now the question is, was it truly extraterrestrial, or has that been a cover story that's been mounted over the years? Because there's also evidence that we picked up some very sophisticated, advanced technological craft from the Germans at the end of World War II. They had flying saucers on the drawing board. There's no question about that. That's historical fact. Now the question is, did they actually fly some? Were they really able to make them work? And that's what we don't know about. But there's a whole fascinating story that's covered in Alien Agenda about how the SS commander who was in charge of their top secret projects and disappeared, with their top secret projects, leaving behind the V-2 rockets, which of course we got hold of, along with von Braun and Dornberger and the rest of them, brought them back over to this country, and that's what started our missile program, right?
 
-[00:56:29] Art Bell:  
-Started our missile program, right?
+[00:56:30] Art Bell:  
+That is absolutely correct.
 
-[00:56:30] Jim Marrs:  
-That is absolutely correct. So, so, so, what did this guy take off with? It was even more secret than that. It's a real issue. There's so much going on that we probably don't know about.
+[00:56:31] Jim Marrs:  
+Yeah.
+
+[00:56:32] Art Bell:  
+So-
+
+[00:56:32] Jim Marrs:  
+And so, so, what did this guy take off with? It was even more secret than that. It's a real issue. There's so much going on that we probably don't know about.
 
 [00:56:42] Art Bell:  
 All right, wildcard line, you're on the air with Jim Marrs. Hi,
@@ -1091,7 +1103,13 @@ Oh yeah.
 Not any you know universe that we ever heard of.
 
 [01:59:28] Jim Marrs:  
-They were from way out. Yeah. Yeah. That's hey. It's entirely possible. It's a huge big universe. Dave Morehouse, I love it. He calls them intergalactic boat people. Yeah. They ain't got anything going much at home, so they just go out and travel around and see what's going on, and they come and check us out occasionally. But I remember when I was living out in Lubbock, Texas. Lubbock's a great place, a lot of fine people, but the dust and the desert and the heat and there's not much to do. And it's really not a great place, and so for entertainment, a lot of times we go out and look at the prairie dogs and little prairie dog village, you know, and the little prairie dogs just scamper all around doing their little things, and people come out on the weekends and on the afternoons they watch the prairie dogs. Well, I think some of these people are coming here visiting us; they're coming to look at the prairie dogs.
+They were from way out. Yeah. Yeah. That's hey. It's entirely possible. It's a huge big universe. Dave Morehouse, I love it. He calls them intergalactic boat people. Yeah.
+
+[01:59:39] Art Bell:  
+Boat-
+
+[01:59:39] Jim Marrs:  
+They ain't got anything going much at home, so they just go out and travel around and see what's going on, and they come and check us out occasionally. But I remember when I was living out in Lubbock, Texas. Lubbock's a great place, a lot of fine people, but the dust and the desert and the heat and there's not much to do. And it's really not a great place, and so for entertainment, a lot of times we go out and look at the prairie dogs and little prairie dog village, you know, and the little prairie dogs just scamper all around doing their little things, and people come out on the weekends and on the afternoons they watch the prairie dogs. Well, I think some of these people are coming here visiting us; they're coming to look at the prairie dogs.
 
 [02:00:20] Art Bell:  
 Look at the prairie dogs. Wildcard line, you're on the air with Jim Marrs. Hi,
@@ -1304,7 +1322,13 @@ All right. Well, a lot of what you're saying sounds a lot like what Sheldan Nidl
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. Now again, here's Art Bell.
 
 [02:18:50] Art Bell:  
-All right. Good morning, everybody. Jim Marrs is my guest. The one line we've got available at this hour is the wildcard line. Area 702-727-1295. All right, Jim Marrs, author of Alien Agenda. Jim, there's an eight hundred number where they can order your book, as well as walking into any bookstore in the country. That's true. What is the eight hundred number?
+All right. Good morning, everybody. Jim Marrs is my guest. The one line we've got available at this hour is the wildcard line. Area 702-727-1295. All right, Jim Marrs, author of Alien Agenda. Jim, there's an eight hundred number where they can order your book, as well as walking into any bookstore in the country.
+
+[02:19:13] Jim Marrs:  
+That's true.
+
+[02:19:14] Art Bell:  
+What is the eight hundred number?
 
 [02:19:17] Jim Marrs:  
 That's 1-800-905-8367. It's everything you wanted to know under one cover.

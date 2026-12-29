@@ -2292,16 +2292,16 @@ Uh-huh.
 And I know this may sound amusing on one hand, but believe me, it was very terrifying. We got into the truck, got completely out of the hunting. It was about 5 miles back to the main highway, and we had to stop several times. It's only a 30-mile trip from our club back into the city of Columbia. We had to stop several times, fear of wrecking, and we were both very sick, very ill.
 
 [02:26:10] Art Bell:  
-So this was no dream.
+So this was no dream. This was-
 
 [02:26:12] Caller 16:  
-This was no dream.
+No, this was no dream.
 
 [02:26:13] Art Bell:  
-This was no dream state. This was not alcohol induced.
+This was no dream state. This was fully awake.
 
-[02:26:16] Caller 16:  
-This was not a redneck club. This club was composed of doctors, lawyers, law enforcement personnel. My pastor was the president of it.
+[02:26:14] Caller 16:  
+And this was not alcohol induced. This was not a redneck club. This club was composed of- comprised of doctors, lawyers, law enforcement personnel. My pastor was the president of it.
 
 [02:26:26] Art Bell:  
 Well, one good thing, sir, you can follow directions. I have a feeling if you had not gotten out of there, you probably wouldn't be here now.

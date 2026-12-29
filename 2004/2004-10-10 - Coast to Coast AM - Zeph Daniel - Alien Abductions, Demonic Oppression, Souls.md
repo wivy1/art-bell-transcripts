@@ -2233,7 +2233,7 @@ Well, when I was in you know denial about all this stuff, and I had memory, no m
 Yeah, but the real thrust of the man's question was, are you sure you're still not playing it out and replaying what happened to you? I mean, that's a legit question.
 
 [02:44:13] Zeph Daniel:  
-Yes. Am. How free am I at this point? I would say this: I've gone through a lot of healing, but occasionally I'll have like post-traumatic stress, you know, issues.
+Yes. Um, I am- how free am I at this point? I would say this: I've gone through a lot of healing, but occasionally I'll have like post-traumatic stress, you know, issues.
 
 [02:44:31] Art Bell:  
 Yes,

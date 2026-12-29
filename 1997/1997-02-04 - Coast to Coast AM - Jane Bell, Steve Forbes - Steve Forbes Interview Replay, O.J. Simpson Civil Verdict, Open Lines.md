@@ -1800,6 +1800,9 @@ Hi.
 [01:26:02] Caller 24:  
 If your son hadn't been Art and he had been O.J. or President Clinton, would you still love him?
 
+[01:26:11] Art Bell:  
+Ooh.
+
 [01:26:11] Jane Bell:  
 Of course. Doesn't a mother always love her child? I think so. I mean, I can't speak for all the mothers in the world, but
 
@@ -3375,7 +3378,13 @@ The trouble trouble with that is, thank you. That if you need a gun, you need it
 Yes. All right. Somebody called you earlier tonight. He said something about one of the first attorneys for O.J. Simpson, his name is Robert Kardashian.
 
 [02:18:49] Art Bell:  
-Well, that's- no. I suggested Kardashian. He was the one who was handed the bag or the suitcase. Yeah. And he said, no, that was some other attorney.
+Well, that's- no. I suggested Kardashian. He was the one who was handed the bag or the suitcase. And-
+
+[02:18:56] Caller 51:  
+Yeah.
+
+[02:18:57] Art Bell:  
+And he said, no, that was some other attorney.
 
 [02:18:59] Caller 51:  
 Ah, well, that's odd. Anyway, I was curious to know if you had a chance to use your telescope yet?

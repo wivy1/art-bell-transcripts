@@ -981,7 +981,13 @@ Well, then he'd be dead.
 Just simple as that, huh?
 
 [01:32:18] Art Bell:  
-Of course. Every everybody above the 78th degree knows that.
+Of course. Every-
+
+[01:32:19] Caller 14 (Stan):  
+Well-
+
+[01:32:19] Art Bell:  
+Everybody above the 78th degree knows that.
 
 [01:32:23] Caller 14 (Stan):  
 Well, I thought that once you reached a higher degree, that you could have allies to call on from the other side that would protect you,
@@ -1142,7 +1148,7 @@ No. Robin as a press secretary, maybe?
 That's right. Art, have you read Miss America yet?
 
 [01:41:00] Art Bell:  
-I know.
+Uh, no.
 
 [01:41:01] Caller 16:  
 Will you read it?
@@ -3091,7 +3097,13 @@ You think it would work?
 You know, I have not the slightest idea, but it is an intriguing, intriguing, intriguing idea out of the mouths of babes. I'll tell you.
 
 [02:59:35] Caller 42:  
-So you know, the other night when you were too tired and swollen to do Dreamland, and you had like old Dreamland but new commercial.
+So you know, the other night when you were too tired and swollen to do Dreamland,
+
+[02:59:40] Art Bell:  
+Yes.
+
+[02:59:40] Caller 42:  
+And you had like old Dreamland but new commercial.
 
 [02:59:42] Art Bell:  
 Too tired and swollen. Yes.

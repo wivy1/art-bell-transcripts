@@ -392,7 +392,19 @@ Yeah.
 I'd go strangle the guy.
 
 [00:31:05] Peter Gersten:  
-Yeah, well, that. But why would they now? Why would they cancel 2 hours of tape? Boy, they must have a lot of good stuff. And not only that, none of the newspapers even mentioned the story. He has an attorney, licensed to practice law in Arizona, who brings a lawsuit in federal court, who states that he has evidence, evidence, and can prove in court that we are in contact with another form of intelligence, and one aspect is threatening, and no one is interested in speaking to that attorney. I don't. That's amazing, even in Arizona.
+Yeah, well, that. But why would they now? Why would they cancel 2 hours of tape? Boy, they must have a lot of good stuff. And not only that, none of the newspapers even mentioned the story. He has an attorney, licensed to practice law in Arizona, who brings a lawsuit in federal court, who states that he has evidence, evidence, and can prove in court that we are in contact with another form of intelligence, and one aspect is threatening-
+
+[00:31:31] Art Bell:  
+Mm-hmm.
+
+[00:31:31] Peter Gersten:  
+-and no one is interested in speaking to that attorney?
+
+[00:31:34] Art Bell:  
+I don't-
+
+[00:31:35] Peter Gersten:  
+That's amazing, even in Arizona.
 
 [00:31:37] Art Bell:  
 I don't believe that.
@@ -2150,7 +2162,13 @@ But see, I always thought on the other side there would be no real time as we un
 It could be. But he was like, I was like, when I woke up, I wasn't even scared. I wasn't even afraid because, like, I thought, okay, it sounds like him. He sounds like he's laughing and just like he's joking and just the way he used to be, like carefree and everything.
 
 [02:09:41] Art Bell:  
-You know what actually bothers me about this more than anything else? I can't even call New York without getting an all circuits busy. How does somebody get through from the other side?
+You know what actually bothers me about this more than anything else?
+
+[02:09:44] Caller 9 (Val):  
+What?
+
+[02:09:44] Art Bell:  
+I can't even call New York without getting an all circuits busy. How does somebody get through from the other side?
 
 [02:09:50] Caller 9 (Val):  
 I don't know. I have no idea. It's just that I had that dream.
@@ -2330,7 +2348,13 @@ Is that part over now?
 Oh, it's starting to leave, but yeah, I mean I'm like 10 weeks.
 
 [02:13:32] Art Bell:  
-10 weeks. So you've probably been up chucking on a pretty regular basis.
+10 weeks.
+
+[02:13:33] Caller 11 (Maya):  
+Yeah.
+
+[02:13:33] Art Bell:  
+So you've probably been upchucking on a pretty regular basis.
 
 [02:13:36] Caller 11 (Maya):  
 That's true. My question is to you. I mean I've been like reading about out-of-body experiences, and I've had some pretty trippy dreams, you know, about like traveling through the United States and stuff. And I was wondering if it would be safe for me to do something like that while I'm pregnant. Hmm. You know, because I think of two souls, you know.

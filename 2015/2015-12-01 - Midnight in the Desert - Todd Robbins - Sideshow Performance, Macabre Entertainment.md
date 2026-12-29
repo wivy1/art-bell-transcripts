@@ -238,6 +238,12 @@ Yeah,
 I really do. But I still have hopes and some understanding that a lot of it, really, I mean, it is real to the degree that you said that we don't understand it. I've had things happen in my personal life completely beyond, you know, any random chance for happening. They were real. Not many of them, just a few, but enough to know that there's substance here somewhere.
 
 [00:31:15] Todd Robbins:  
+Mm-hmm.
+
+[00:31:16] Art Bell:  
+So-
+
+[00:31:16] Todd Robbins:  
 Exactly, and that's what you know keeps me going is wondering what tomorrow is going to bring, what new discoveries and advancements. You know what you were talking about at the top of the show about you know discovering something that looks like a dome on Mars. Let's find out more about that. There'll be plenty of people who will give you an answer, and you go, okay. And why do you think that? Well, let's find out more. Let's investigate. Let's go further with this.
 
 [00:31:42] Art Bell:  

@@ -1123,7 +1123,7 @@ He viewed the Christ figure. He viewed Christ.
 Really.
 
 [01:26:02] Art Bell:  
-Remote view. Really. You've got to listen more. And so the answer is yes. He's done the God thing. It's Satan he's doing now. On my international line, you're on the air. Hello.
+Remote view. Really. You've got to listen more. And so the answer is yes. He's done the God thing. It's not that he's doing now. On my international line, you're on the air. Hello.
 
 [01:26:15] Caller 7 (Cal):  
 Hi there, Art. This is Cal. I'm calling in from Winnipeg, Manitoba.
@@ -1711,7 +1711,13 @@ I don't know.
 What about Discover? I mean, Discover.
 
 [01:42:15] Caller 12 (Emily):  
-American Express. That's right. They left all the even the Sears or the Penney's card.
+American Express.
+
+[01:42:17] Art Bell:  
+That's right.
+
+[01:42:17] Caller 12 (Emily):  
+They left all those, not even the Sears or the Penney's card, you know.
 
 [01:42:19] Art Bell:  
 I mean, American Express is the one that tells you don't leave home without it. Like you know what can happen.
@@ -2884,7 +2890,13 @@ Yes,
 And for the last two months, I haven't been able to get through on that line at all.
 
 [02:14:27] Art Bell:  
-Now let me get this straight. In other words, you're in Ontario. I know. You're calling me on the international line, and you cannot get through on the east of the Rockies line. Is that right?
+Now let me get this straight. In other words, you're in Ontario.
+
+[02:14:33] Caller 22:  
+I'm in On-
+
+[02:14:33] Art Bell:  
+You're calling me on the international line, and you cannot get through on the east of the Rockies line. Is that right?
 
 [02:14:38] Caller 22:  
 Right, and I'm in area code 705.
@@ -3010,7 +3022,13 @@ Yeah.
 The ones, particularly who have not prepared, are going to be really ticked off.
 
 [02:20:47] Caller 24:  
-Really ticked. Yeah. And it's like one thing I keep trying to force onto them, also, and everybody else I talk to about it, because I've been talking to a lot of people, is that it may be a real big thing. It may not be, but why take a chance?
+Really ticked.
+
+[02:20:48] Art Bell:  
+Yeah.
+
+[02:20:49] Caller 24:  
+And it's like one thing I keep trying to force onto them, also, and everybody else I talk to about it, because I've been talking to a lot of people, is that it may be a real big thing. It may not be, but why take a chance?
 
 [02:20:59] Art Bell:  
 My feeling exactly, sir. Thank you. Once again, we open the gates. I mean the phone lines to whatever may be out there. On my Antichrist line, you're on the air.

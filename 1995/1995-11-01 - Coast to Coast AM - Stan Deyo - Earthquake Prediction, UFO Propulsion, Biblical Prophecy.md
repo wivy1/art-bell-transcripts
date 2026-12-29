@@ -601,7 +601,7 @@ And there I was, and you've been here ever since.
 Yeah, I can't believe it. I mean, this is like I was just bored tonight, so I thought, well, I'll try to call, and I got right through. I can't believe it.
 
 [00:44:22] Art Bell:  
-It's gonna happen.
+Can happen.
 
 [00:44:22] Caller 8 (Charlotte):  
 Yeah. I was just curious if you have any like liberal Democrat friends.

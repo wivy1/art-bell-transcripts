@@ -2451,7 +2451,7 @@ Well, supposedly we have not been reducing our use of them for that long a perio
 I do, and I believe that is correct. But they have projected that that soon we will, or that we have either now or will soon have reached a peak, and that they understand how much continuing CFC rise there will be, and they're seeing some regeneration of ozone at the moment at those levels. So I mean it's a positive report. I wouldn't get angry about it.
 
 [03:00:03] Caller 36 (Mike):  
-Well, I'm not, Artie. Just because I don't think it's based and grounded in good science, I really don't. Can I? I'm sorry. I know we have to disagree on this.
+Well, I'm not, Art. Just because I don't think it's based and grounded in good science, I really don't. Can I? I'm sorry. I know we have to disagree on this.
 
 [03:00:13] Art Bell:  
 People people complain. People people come. No, there's no disagreement. People complained that the science that said there was a depletion was no good science, and now the science is saying that there is a stabilization, and you're saying it's no good science.

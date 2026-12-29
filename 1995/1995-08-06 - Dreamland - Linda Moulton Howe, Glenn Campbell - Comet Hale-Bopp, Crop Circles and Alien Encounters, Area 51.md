@@ -1715,7 +1715,13 @@ Absolutely. It was George Knapp who gave Area 51 a quality exposure.
 [01:44:43] Art Bell:  
 I wouldn't disagree with that at all. Thanks, Fritz. George Knapp, a guest here many, many times. Once part of a program I did prior to this, an investigative reporter for a CBS affiliate in Las Vegas, and has done a lot of very good work on Area 51, and John Lear, who is a very good friend of mine, also has done a great deal of work.
 
-Glenn, John has said some things, though, about the aliens that go beyond, I'm sure, where you would be willing to go. And John actually does connect it and does think it possible they are evil entities. Really has moved in that direction in the last few years. Certainly. And you agree with that assessment of where he's gone?
+Glenn, John has said some things, though, about the aliens that go beyond, I'm sure, where you would be willing to go. And John actually does connect it and does think it possible they are evil entities. Really has moved in that direction in the last few years.
+
+[01:45:28] Glenn Campbell:  
+Certainly.
+
+[01:45:28] Art Bell:  
+And you agree with that assessment of where he's gone?
 
 [01:45:31] Glenn Campbell:  
 Again, I don't make those interpretations. I'm like Bob Lazar. I stick to the facts, and I think Bob would probably agree with me that he doesn't have that inclination to say they're good or evil.

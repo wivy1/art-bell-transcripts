@@ -415,7 +415,13 @@ Ah, yes.
 Yeah, he passed away. I always his hurricane coverage was really good.
 
 [00:26:54] Art Bell:  
-Well, they. I've been watching the Weather Channel, but then as the hurricane actually began to impact Florida. CNN seemed to have very good coverage, so I switched over.
+Well, they. I've been watching the Weather Channel, but then as the hurricane actually began to impact Florida. CNN seemed to have very good coverage,
+
+[00:27:03] Caller 6 (Dan):  
+Oh yeah.
+
+[00:27:03] Art Bell:  
+so I switched over.
 
 [00:27:04] Caller 6 (Dan):  
 Definitely. And what I wanted to say is something's changed in this weather cycle because
@@ -1847,7 +1853,13 @@ Sure.
 One of them is what do you see for the Hawaiian Islands specifically, and then my second question.
 
 [02:29:21] Art Bell:  
-Hold up, one at a time. Hawaii. Do you see anything for Hawaii?
+Hold up, one at a time. Hawaii.
+
+[02:29:23] Caller 17:  
+I'm sorry.
+
+[02:29:23] Art Bell:  
+Do you see anything for Hawaii?
 
 [02:29:25] Sean David Morton:  
 One of the biggest things that I see right now. I mean, I see Hawaii actually fairly isolated from any of the hurricane stuff that I see mostly in the Atlantic and the Gulf of Mexico. Years from now, and this is further on in the future, I actually see Hawaii as a much larger island that the chain of islands that because of the readjustment of the mass of the water on the planet, I see Hawaii as being much larger, almost like a crescent-shaped island.

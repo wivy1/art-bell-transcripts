@@ -95,7 +95,10 @@ Just something to think about.
 Yeah, you bet it is. Thank you very much for the call. Sure is. East of the Rockies, you're on the air. Good morning.
 
 [00:28:35] Caller 2 (American Observer):  
-Yeah, this is the American Observer out of Houston. How you doing?
+Yeah, this is the American Observer out of Houston.
+
+[00:28:38] Art Bell:  
+How you doing?
 
 [00:28:39] Caller 2 (American Observer):  
 All right. How you How you doing?
@@ -1724,22 +1727,22 @@ Well, they call themselves a militia.
 Well, that's fine, and you've got the Hamas who can call themselves a militia too. But we all have a different perspective on that from the outside.
 
 [01:53:28] Art Bell:  
-You think Phoenix is fairly shocked?
+Mm-hmm. You think Phoenix is fairly shocked?
 
 [01:53:33] Caller 26 (Vince):  
-Without question, yeah, it was a major topic of discussion at my work today, and
+Without question, yeah, it was a major topic of discussion at my work today, and yeah.
 
 [01:53:37] Art Bell:  
-Yeah, I bet it was.
+Oh, I bet it was.
 
 [01:53:38] Caller 26 (Vince):  
 There was a lot of concern concerning this type of thing going on in our own backyard, as we stated earlier.
 
 [01:53:46] Art Bell:  
-Well, I'm glad they got them.
+Mm-hmm. Well, I'm glad they got them.
 
 [01:53:50] Caller 26 (Vince):  
-I am,
+Well, I am too.
 
 [01:53:50] Art Bell:  
 And I sure hope that our country doesn't turn into a place that you know approximates Bosnia.

@@ -1583,7 +1583,13 @@ I'm listening.
 The technology is there. We just need to take it the next step to increase speed and on-orbit time, thereby beginning to overcome this persistent technical limitation. If we're going to pioneer the future, as only NASA can, he said, we're going to need new ways to get us there. Now, let me tell you the political reality. You don't need that segment of his speech if you're only thinking robots. It doesn't matter how long it takes a robot to get to Mars or Jupiter or Pluto.
 
 [01:45:19] Art Bell:  
-That's true. Yes. Yes. In other words, move back toward man.
+That's true. Yes.
+
+[01:45:19] Richard C. Hoagland:  
+Right?
+
+[01:45:20] Art Bell:  
+Yes. In other words, move back toward man.
 
 [01:45:22] Richard C. Hoagland:  
 But if you're talking men and women,
@@ -1868,7 +1874,19 @@ Sounds like hyperdimensional weather to me.
 Yeah, hyperdimensional weather. Right.
 
 [02:08:20] Richard C. Hoagland:  
-We had two days of 30 mile an hour straight winds here. I woke up this morning and the house was shaking. Yeah. It was so fierce.
+We had two days of 30 mile an hour straight winds here.
+
+[02:08:23] Art Bell:  
+Mm-hmm.
+
+[02:08:23] Richard C. Hoagland:  
+I woke up this morning and the, the, the house was shaking.
+
+[02:08:27] Art Bell:  
+Yeah.
+
+[02:08:27] Richard C. Hoagland:  
+It was, it was so fierce.
 
 [02:08:29] Art Bell:  
 Yeah, we had 84 miles an hour. Now we're 55, and it's going to be 55, and it's going to blow around things like weapons. All right, look. For the moment, back Richard to your page and these incredible. Look, we've got to discuss on the face of it, no pun intended, what you make out of these new photographs. Another satellite. It's another time. It's many years later.
@@ -3062,10 +3080,10 @@ Well, this gets to the heart of who would do a mile long sculpture on a Martian 
 Richard, I don't think it's a reach at all. Why do we memorialize presidents on the sides of mountains here? I mean, we do it because that's what intelligent creatures do.
 
 [03:14:34] Richard C. Hoagland:  
-Yep.
+Yep. Yep.
 
 [03:14:35] Art Bell:  
-Yep. Right?
+Right?
 
 [03:14:35] Richard C. Hoagland:  
 No, no. This caller is very perceptive, and we actually spotted this, and Kynthia and I discussed it at great length.

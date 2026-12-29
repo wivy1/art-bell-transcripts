@@ -1090,7 +1090,7 @@ Dinosaurs?
 Yes.
 
 [01:14:37] Art Bell:  
-I know, but you can find areas where it talks about unusual, weird creatures that will be about in the final days. One might put the chupacabra in such a class. West of the Rockies, you're on the air. Good morning.
+Uh, no, but you can find areas where it talks about unusual, weird creatures that will be about in the final days. One might put the chupacabra in such a class. West of the Rockies, you're on the air. Good morning.
 
 [01:14:54] Caller 20 (Patrick):  
 Oh, hello, Art. This is Patrick in Portland, Oregon.

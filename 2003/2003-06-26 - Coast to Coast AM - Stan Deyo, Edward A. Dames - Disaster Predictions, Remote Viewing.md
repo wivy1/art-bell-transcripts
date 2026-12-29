@@ -799,7 +799,7 @@ No, we don't do wet operations anymore. But that doesn't mean we can't subcontra
 Well, in a court of law, the subcontractor goes up the river just like the contractor.
 
 [01:20:34] Edward A. Dames:  
-Not at the front.
+Not if they're foreigners.
 
 [01:20:36] Art Bell:  
 Well, yeah, I suppose that's a distinction, but it's not. It's not a big one. Still, murder. Still, the disposition by extreme measures, whatever you want to call it. So it really does, whether it's by proxy or whatever, it goes on now too, right?
@@ -865,7 +865,7 @@ Avian birds.
 Oh, bird-borne diseases.
 
 [01:22:40] Edward A. Dames:  
-That now look at SARS. SARS was we can control SARS SARS for obvious reason. You essentially isolate, quarantine populations of infected individuals, and because it's passed from human to human, eventually it runs its course.
+Yeah. That- now look at SARS. SARS was we can control SARS SARS for obvious reason. You essentially isolate, quarantine populations of infected individuals, and because it's passed from human to human, eventually it runs its course.
 
 [01:22:58] Art Bell:  
 Maybe.

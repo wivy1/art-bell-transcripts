@@ -2288,7 +2288,13 @@ High altitude radian. High altitude. Anyway, project.
 Auroral research project. That might be it.
 
 [02:12:01] Caller 28:  
-Research. High altitude research project. Yeah. Okay. And it's to heat the ionosphere.
+Research. High altitude research project.
+
+[02:12:04] Art Bell:  
+Yeah.
+
+[02:12:04] Caller 28:  
+Okay. And it's to heat the ionosphere.
 
 [02:12:07] Art Bell:  
 Yes.

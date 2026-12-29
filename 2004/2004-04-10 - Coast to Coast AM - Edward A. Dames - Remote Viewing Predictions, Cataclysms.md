@@ -935,7 +935,13 @@ It is a CD called The Killshot?
 Yeah, yeah. Where I-
 
 [01:23:33] Art Bell:  
-No kidding. When did you put all this together?
+No kidding.
+
+[01:23:35] Edward A. Dames:  
+Yeah.
+
+[01:23:35] Art Bell:  
+When did you put all this together?
 
 [01:23:37] Edward A. Dames:  
 In detail, because it gets too complex. I have to rush.
@@ -1616,7 +1622,7 @@ Ed earlier spoke about that you would people would start knowing that things are
 Oh.
 
 [02:12:16] Caller 8 (Eric):  
-Would have.
+People would have.
 
 [02:12:16] Art Bell:  
 Yes. Oh, yes. That many people would begin to have the same dream. Wasn't that it, Ed?
@@ -2291,7 +2297,13 @@ Yeah.
 So, actually, to be more specific, there is.
 
 [02:47:27] Edward A. Dames:  
-I mean, I'm not a saint. I got to tell you, I hate these guys, and hatred is not a good thing on Easter. Yeah.
+I mean, I'm not a saint. I got to tell you, I hate these guys, and hatred is not a good thing on Easter.
+
+[02:47:32] Art Bell:  
+The terrorists. Yeah.
+
+[02:47:34] Edward A. Dames:  
+Yeah.
 
 [02:47:35] Art Bell:  
 Yeah.
@@ -2345,7 +2357,7 @@ How's that antenna going? Is that working?
 Oh my God! Yes, is it working?
 
 [02:49:10] Edward A. Dames:  
-What frequency can I listen to you on? I'm a shortwave guy.
+What, what frequency can I listen to you on? I'm a shortwave guy.
 
 [02:49:14] Art Bell:  
 All right. Why not? I typically hang out on the 75-meter band at around 3.840, 3840, lower sideband. So you can hear me there. The one thing that you've said, the only thing that you've said that I actually have liked over the last couple shows is that somehow or another me, and my antenna and shortwave station are going to be on the air through this or at some point, what, during it, after it?

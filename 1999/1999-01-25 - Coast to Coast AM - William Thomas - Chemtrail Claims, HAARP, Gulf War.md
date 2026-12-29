@@ -512,7 +512,7 @@ Well, you know, you mentioned weather modification, which seems to be the key wo
 Oh yeah.
 
 [00:48:29] Art Bell:  
-And there are forces now coming after him with vitriol that I haven't seen in years and years and years. It's the worst thing I've ever seen. And as I said, everybody involved in what's going on right now to be ashamed of themselves, but there's a reason for it. It's happening for a reason.
+And there are forces now coming after him with vitriol that I haven't seen in years and years and years. It's the worst thing I've ever seen. And as I said, everybody involved in what's going on right now ought to be ashamed of themselves, but there's a reason for it. It's happening for a reason.
 
 [00:48:51] William Thomas:  
 Yes.

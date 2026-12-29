@@ -1103,7 +1103,13 @@ There we go.
 And so you watch Tom Cruise over the next few weeks and months and just see how his demeanor changes. And that's another thing that reverse speech does. It has a whole category of reversals that I call future tense reversals that actually predict what is going to happen over the next few weeks and days and months, because the unconscious mind, which has a wealth of knowledge, can with great accuracy predict what is going to happen in the future. Some of my advanced studies with reverse speech indicates fairly strongly that a lot of what we call ESP, for example, and intuition, psychic ability, is actually us hearing and responding to the reverse phrases.
 
 [01:01:59] Art Bell:  
-At the subconscious level, so it manifests itself as well. I understand.
+At the subconscious level, so it manifests itself.
+
+[01:02:00] David John Oates:  
+At the subconscious level.
+
+[01:02:01] Art Bell:  
+I understand.
 
 [01:02:03] David John Oates:  
 Yeah.
@@ -3077,10 +3083,10 @@ I have suffered from that for as long as I can remember, and within the last yea
 Sure.
 
 [02:45:59] Caller 18:  
-I couldn't do anything else, and I started having that floaty feeling. Well, the buzz in my head and that. You
+I couldn't do anything else, and I started having that floaty feeling. Well, the buzz in the head and that vibration.
 
 [02:46:07] Art Bell:  
-Really? You too? Huh?
+You- oh, really? You too, huh?
 
 [02:46:09] Caller 18:  
 It's icky, but so I went with it, and I started like leaving my body, and I'd get up to the ceiling of my bedroom floor, and I'd be afraid to go through it, so I pull back. And but then other then I, the next time it happened, I decided to go all the way, and I just went. I don't know where I went, and came back and decided I really didn't like this. So please don't do it to me again. And I really haven't had it.

@@ -422,7 +422,13 @@ Well, we, as a family, years later, the final straw was my dad got locked in the
 Huh? Really?
 
 [01:03:50] Caller 1 (Gene):  
-My wife, we've been married for 26 years, and it bothered her. I always sleep with my head under the covers. this day.
+My wife, we've been married for 26 years, and it bothers her. I always sleep with my head under the covers.
+
+[01:03:56] Art Bell:  
+Uh-
+
+[01:03:57] Caller 1 (Gene):  
+To this day.
 
 [01:03:58] Art Bell:  
 Yeah, I don't blame you. There was a man who called last night. I mean, the covers are universal protection for the human species against bad things.
@@ -1397,7 +1403,7 @@ So I've got these story. I have a story about being attacked by entities with, I
 Okay.
 
 [01:58:23] Caller 16 (Chris):  
-What happened? I was sleeping one night, and I woke up with the feeling of a pressure laying over me, and I woke up and I saw the most hideous creature sitting astride of me, and it was it paralyzed me for a second, and then I just started thrashing at it with my arms.
+What, what happened, I was sleeping one night, and I woke up with the feeling of a pressure laying over me, and I woke up and I saw the most hideous creature sitting astride of me, and it was it paralyzed me for a second, and then I just started thrashing at it with my arms.
 
 [01:58:48] Art Bell:  
 All right, you use the word you use the words hideous creature, which implies to me that you saw clearly something. All right, hold on. All right, so what was it you saw?

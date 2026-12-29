@@ -274,11 +274,26 @@ Yeah. All right. So anyway, you decide based on what people tell you that there'
 [00:17:07] Barbara McBeath:  
 You can record any time of day. Some of the best voices that we've ever recorded was in the day. The only time, really, the only reason we would go out at nighttime was for the infrared camera.
 
+[00:17:24] Art Bell:  
+Oh, okay.
+
 [00:17:24] Brendan Cook:  
 Well, that and it was quieter,
 
 [00:17:25] Barbara McBeath:  
-And it was more quiet. It wasn't as noisy, you know, traffic noise, and you know, like if you're out in a cemetery, and you know, there's not so much activity going on at 1 o'clock in the morning compared to twelve noon.
+And it was more
+
+[00:17:25] Brendan Cook:  
+Yeah.
+
+[00:17:26] Barbara McBeath:  
+quiet. It wasn't as noisy.
+
+[00:17:28] Art Bell:  
+Mm-hmm.
+
+[00:17:29] Barbara McBeath:  
+You know, traffic noise, and you know, like if you're out in a cemetery, and you know, there's not so much activity going on at 1 o'clock in the morning compared to twelve noon.
 
 [00:17:41] Art Bell:  
 Now, the average person would say that there's probably a better chance of getting a ghost in a cemetery for whatever reason. Would they be right?
@@ -1518,7 +1533,7 @@ Easy peasy, huh? All right.
 Again, doing it as long as we've done. If we weren't so busy, we'd have had quite a bit more, I think, here.
 
 [01:14:31] Art Bell:  
-Well, you know, my new show hasn't been on the air that long, and I just really appreciate you folks. All right, there's something coming up about we want to go too. What does that mean, Barb? What am I about to hear?
+Mm-hmm. Well, you know, my new show hasn't been on the air that long, and I just really appreciate you folks. All right, there's something coming up about we want to go too. What does that mean, Barb? What am I about to hear?
 
 [01:14:52] Barbara McBeath:  
 Well, on this, anytime we are leaving an investigation, once we get into the car, I always say, if anyone's in the car, please get out.
@@ -1791,7 +1806,13 @@ Yeah, there was no carpeting or drapes or furniture. It's just a cement. It's a 
 Do you remember when you switched from analog to digital recording?
 
 [01:25:52] Brendan Cook:  
-I do. Barbara still technically, I don't think has so it would have been the first time was 2004 where I started just doing nothing but digital.
+I do.
+
+[01:25:54] Art Bell:  
+When was-
+
+[01:25:54] Brendan Cook:  
+Barbara still technically, I don't think has, so it would have been the first time was 2004 where I started just doing nothing but digital.
 
 [01:26:06] Art Bell:  
 That's when we began getting slightly clearer copies. I mean, the digital just doesn't have the same kind of. I mean, after all, if you have a recorder, you've got a tape running across head, so you've got noise. That's all there is to it. All right, let's move on to the next one.

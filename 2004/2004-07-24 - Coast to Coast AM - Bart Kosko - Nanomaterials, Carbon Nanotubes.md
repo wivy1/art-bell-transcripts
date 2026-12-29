@@ -791,7 +791,13 @@ Ah, well, if it's doable, it's laboratory
 Feasible.
 
 [01:22:45] Art Bell:  
-Huh. Well, then eventually it's probably going to be economically. Probably will. Yeah. How many years would you guess? A decade? Two decades? Three?
+Huh. Well, then eventually it's probably going to be economically-
+
+[01:22:49] Bart Kosko:  
+Probably will. Yeah.
+
+[01:22:50] Art Bell:  
+Yeah. How many years would you guess? A decade? Two decades? Three?
 
 [01:22:54] Bart Kosko:  
 To have that kind of very simple programmable matter, I think certainly a prototype within 10 years, maybe sooner.
@@ -1778,7 +1784,13 @@ So they didn't want you putting in the fine print.
 Not 100 pages worth. The Germans, for example, in their version of the book, insisted that it go online. I'm sure a lot of people are willing to put down the book and go click on the internet to look at a footnote.
 
 [02:49:45] Art Bell:  
-Ah, yeah. All right. Well, you know, you're just a total pleasure to interview, and you really are. Even though I might not agree. In fact, it's somewhat boring when we agree with each other all the time. Much better interviews come out when we have disagreements, from my point of view. Yeah. And so I might not agree with you, but you're fascinating to interview.
+Ah, yeah. All right. Well, you know, you're just a total pleasure to interview, and you really are. Even though I might not agree. In fact, it's somewhat boring when we agree with each other all the time. Much better interviews come out when we have disagreements, from my point of view.
+
+[02:50:03] Bart Kosko:  
+Yeah.
+
+[02:50:04] Art Bell:  
+And so I might not agree with you, but you're fascinating to interview.
 
 [02:50:10] Bart Kosko:  
 Thank you.

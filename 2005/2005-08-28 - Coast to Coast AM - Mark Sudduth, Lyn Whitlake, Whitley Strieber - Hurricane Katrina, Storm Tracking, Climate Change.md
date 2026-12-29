@@ -1289,7 +1289,13 @@ Yeah, I certainly hope I'm right, but I have to say that the reality of it is th
 It I guess unimaginable go anyway at all, but Whitley, if by some miracle and God's will, New Orleans survives to be habitable, and it's all okay somehow. Isn't this enough of a shock and a wake-up call that after this, assuming they survive, they have to do something, you know, change the system of protection there? Or they, in other words, isn't this such a shock and wake-up call that they're going to have to move to change it?
 
 [01:55:05] Whitley Strieber:  
-Well, the problem is this: other cities, Galveston, Houston, Miami, cities along the Atlantic coast, other cities on the Gulf Coast, are all going to be clamoring for help. All of them. And how is the decision to be made as to which ones get it and which don't, already the administration has made a decision with regard to New Orleans, which is essentially to ignore the problem and to abandon.
+Well, the problem is this: other cities, Galveston, Houston, Miami, cities along the Atlantic coast, other cities on the Gulf Coast,
+
+[01:55:18] Art Bell:  
+Yes.
+
+[01:55:19] Whitley Strieber:  
+Are all going to be clamoring for help. All of them. And how is the decision to be made as to which ones get it and which don't, already the administration has made a decision with regard to New Orleans, which is essentially to ignore the problem and to abandon.
 
 [01:55:38] Art Bell:  
 I know. I guess, though, I was asking, might this not be a big enough shock to cause them to rethink that?

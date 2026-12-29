@@ -512,7 +512,7 @@ Yeah, that is enormous.
 And the ocean temperature went up also, but that wasn't in the ice core. Two, the carbon dioxide content of the atmosphere increased by almost three times. And the question there is, what's the source of it? Where did it come from? The ice age was cold and dry and deficient in carbon dioxide. Well, it came from the magma that exploded, and it came from the oceans. The 95% of the carbon dioxide-no
 
 [00:55:46] Art Bell:  
-Single volcanic or even multiple volcanic activity could account for that. Otherwise, could it? In other words, right now, for example, if several of the world's biggest volcanoes let loose fully, even fully, we would experience some change in temperature. But I want remember Pinatubo when it went.
+Single volcanic or even multiple volcanic activity could account for that. Otherwise, could it? In other words, right now, for example, if several of the world's biggest volcanoes let loose fully, even fully, we would experience some change in temperature. But I want- remember Pinatubo when it went?
 
 [00:56:07] John Cogan:  
 That's right.

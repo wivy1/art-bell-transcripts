@@ -344,7 +344,7 @@ I am suggesting it. Look at how close it is to Bush's re-election campaign. This
 Well, it probably will. Yes.
 
 [00:18:54] Caller 8 (Jake):  
-Yes,
+Yes, and-
 
 [00:18:55] Art Bell:  
 And he has been struggling a little of late.
@@ -668,10 +668,16 @@ He certainly did.
 Oh yeah. I mean, if that really was, if that was the real Saddam, he came out of there looking haggard, tired, beat, ready to be caught, ready to whatever, just sort of like I've had enough of this. Now I'm finally down in this hole, and that's all I got. Take me out of here.
 
 [00:36:23] Caller 15 (Larry):  
-That's right. That's right. That was pathetic. Yeah.
+That's right. That's right. That was, that was pathetic.
+
+[00:36:24] Art Bell:  
+Yeah. Yeah.
+
+[00:36:25] Caller 15 (Larry):  
+You know, I mean-
 
 [00:36:26] Art Bell:  
-Yeah. No other word for it. I agree completely. Pathetic is the word. But don't let that affect what else you know about Saddam. He was not a good guy. He did kill maybe hundreds of thousands of people, hundreds of thousands of people, perhaps that many. Wildcard line, you're on the air. Hello.
+No other word for it. I agree completely. Pathetic is the word. But don't let that affect what else you know about Saddam. He was not a good guy. He did kill maybe hundreds of thousands of people, hundreds of thousands of people, perhaps that many. Wildcard line, you're on the air. Hello.
 
 [00:36:52] Caller 16 (Louis):  
 Hey, how you doing, Art?
@@ -1166,7 +1172,13 @@ That's right.
 Listeners may have noticed in the past when they're out in their car listening to AM radio and they pass near a power line, that loud buzz.
 
 [01:08:02] Art Bell:  
-And it gets real noisy as you near the power. Yeah.
+And it gets real noisy as you near the power.
+
+[01:08:05] Harry Helms:  
+Yes.
+
+[01:08:05] Art Bell:  
+Yeah.
 
 [01:08:05] Harry Helms:  
 Now imagine that buzz not being restricted to near a power line, but virtually anywhere in the United States, and you hear that noise 24/7. So unless you're within a very short radius of an AM broadcast station, if BPL were implemented, you wouldn't be able to hear it. It would be, for all intents and purposes, the effective end of AM radio reception outside of a few miles of the transmitter.

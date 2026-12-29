@@ -209,7 +209,13 @@ Well.
 How can they not know?
 
 [00:26:55] Art Bell:  
-Well, because they don't want to know. If global warming is a reality, and it doesn't matter whether it's by our hand or not, If we're even so much as assisting it, then to do something about it would require some economic sacrifice that would be really, really unpopular. And that's hard for a politician because they're elected people, and when they do unpopular things, then they get- you know, they lose their job. That's the way it works. Yeah.
+Well, because they don't want to know. If global warming is a reality, and it doesn't matter whether it's by our hand or not, If we're even so much as assisting it, then to do something about it would require some economic sacrifice that would be really, really unpopular. And that's hard for a politician because they're elected people, and when they do unpopular things, then they get- you know-
+
+[00:27:26] Caller 3 (Jeremiah):  
+They lose their job.
+
+[00:27:27] Art Bell:  
+That's the way it works. Yeah.
 
 [00:27:29] Caller 3 (Jeremiah):  
 But I mean, like, it's hard to understand. We elect these people, and then we expect these people to change us and, you know, change our ways and stuff like that. But in a way, they're only making us worse.
@@ -584,7 +590,7 @@ Until Enbrel came along, literally the only thing your doctor had to offer you w
 Yeah, I've noticed a lot of that. A lot of drugs that they get out on the market, they suddenly discover have application, or maybe even greater application in other areas. Interesting.
 
 [00:56:35] Michael Fumento:  
-Right now, it's always been the case where they made a serendipitous discovery. For example, there are two FDA-approved baldness drugs, and they were both serendipitously discovered. One was for people with high blood pressure, and the other was for people with benign enlargement of the prostate. And they discovered, lo and behold, that people taking these drugs were growing hair on their bald heads.
+Right now, it's always been the case where they made a surreptitious discovery. For example, there are two FDA-approved baldness drugs, and they were both serendipitously discovered. One was for people with high blood pressure, and the other was for people with benign enlargement of the prostate. And they discovered, lo and behold, that people taking these drugs were growing hair on their bald heads.
 
 [00:57:00] Art Bell:  
 Uh-huh. Well, I imagine that would. Oh my God! Look at that new hair.
@@ -758,7 +764,13 @@ And then it's going to build a faster one. So we might, in a week's time, in a d
 Well, Michael, I'm different. I see a lot of potential there, and I don't know if it's all good.
 
 [01:12:26] Michael Fumento:  
-No. Yes, I write about this in my book, even though it's on biotechnology. There is the potential there, I believe, for a computer that intelligent to have a form of consciousness.
+No.
+
+[01:12:27] Art Bell:  
+Yes, I mean-
+
+[01:12:27] Michael Fumento:  
+I write about this in my book, even though it's on biotechnology. There is the potential there, I believe, for a computer that intelligent to have a form of consciousness.
 
 [01:12:41] Art Bell:  
 Yes.
@@ -1955,22 +1967,25 @@ Yeah, actually, I answered that earlier in the show. First of all, it wouldn't b
 He's basically saying no problem.
 
 [02:35:46] Caller 11:  
-So it's kind of like an ordinary antibiotic, except that it's more effective across a broader.
-
-[02:35:53] Art Bell:  
-It's a broader spectrum.
-
-[02:35:53] Caller 11:  
-Broader spectrum.
+So it's kind of like an ordinary antibiotic, except that it's more effective across a broader range.
 
 [02:35:53] Michael Fumento:  
-Exactly right.
+It's a broader spectrum.
 
-[02:35:54] Caller 11:  
+[02:35:54] Art Bell:  
 Yeah.
 
-[02:35:55] Art Bell:  
-Yeah. And that's good because I had heard through the overuse of antibiotics that they we were getting down to the sort of the bottom of the bin in terms of our last ditch resource kind of antibiotic, right?
+[02:35:54] Caller 11:  
+Broader spectrum.
+
+[02:35:54] Michael Fumento:  
+Exactly right.
+
+[02:35:55] Caller 11:  
+Yeah, yeah.
+
+[02:35:56] Art Bell:  
+And that's good because I had heard through the overuse of antibiotics that they we were getting down to the sort of the bottom of the bin in terms of our last ditch resource kind of antibiotic, right?
 
 [02:36:06] Michael Fumento:  
 Yeah, that like all these things is exaggerated because they we are coming up with broader spectrum things all the time, but ultimately we do need something that will target. What we're looking for now is things that target parts of the bacterium that don't develop defensive systems that don't mutate.

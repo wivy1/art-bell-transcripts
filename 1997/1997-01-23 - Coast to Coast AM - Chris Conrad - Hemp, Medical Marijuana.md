@@ -477,7 +477,13 @@ False. The pill that they're talking about is the THC pill. It will get you high
 You know, I'll bet you had the question, the ballot question been, do you think people dying of cancer or AIDS should be able to get any damn drug they want? The answer would have still been yes. What do you think?
 
 [00:54:41] Chris Conrad:  
-Well, I think that the Arizona bill shows that you're completely right about that, Art, because that bill didn't just limit itself to marijuana; it was off schedule one drugs. So there's, you know, that's much broader than what happened in California. The Arizona bill was structured around the idea that our law enforcement is supposed to be directed at violent crime, right? And the doctors and patients are not violent criminals. So there were two parts of it. The first part had to deal with allowing patients and doctors to use Schedule One drugs, which includes marijuana. The second part had to do with freeing non-violent drug offenders in order to allow police to concentrate their resources on violent criminals. As I mentioned already, a third of all state prisoners are in there for minor drug offenses, and two thirds of all federal prisoners are in there for minor drug offenses. Locking those people up isn't making the streets any safer. We need to get the violent criminals off the street, and that was one of the major. That's why Barry Goldwater and all these other conservatives came forward in support of Proposition Two Hundred. So I think you're completely right. I think that the public understands that someday one of us is going to possibly have a terminal condition, and we're not going to want our doctor to say, "Well, you know, the best thing for you is marijuana, but I can't tell you that. So here's $100 worth of pills that you can take that may or may not work, but they'll give you strange side effects."
+Well, I think that the Arizona bill shows that you're completely right about that, Art, because that bill didn't just limit itself to marijuana; it was off schedule one drugs. So there's, you know, that's much broader than what happened in California. The Arizona bill was structured around the idea that our law enforcement is supposed to be directed at violent crime, right? And the doctors and patients are not violent criminals. So there were two parts of it. The first part had to deal with allowing patients and doctors to use Schedule One drugs, which includes marijuana. The second part had to do with freeing non-violent drug offenders in order to allow police to concentrate their resources on violent criminals. As I mentioned already, a third of all state prisoners are in there for minor drug offenses, and two thirds of all federal prisoners are in there for minor drug offenses. Locking those people up isn't making the streets any safer. We need to get the violent criminals off the street, and that was one of the major. That's why Barry Goldwater and all these other conservatives came forward in support of Proposition Two Hundred. So I think you're completely right. I think that the public understands that someday one of us is going to possibly have a terminal condition,
+
+[00:55:53] Art Bell:  
+That's right.
+
+[00:55:53] Chris Conrad:  
+and we're not going to want our doctor to say, "Well, you know, the best thing for you is marijuana, but I can't tell you that. So here's $100 worth of pills that you can take that may or may not work, but they'll give you strange side effects."
 
 [00:56:03] Art Bell:  
 All right. Other people will say this was just a foot in the door toward the eventual legalization of marijuana. Period. Would you agree with that?
@@ -624,25 +630,28 @@ Where are you?
 I'm in Santa Monica.
 
 [01:11:49] Art Bell:  
-All right. In California.
+All right.
 
-[01:11:51] Caller 1:  
+[01:11:50] Caller 1:  
+In California.
+
+[01:11:51] Art Bell:  
 Yes, sir.
 
-[01:11:52] Art Bell:  
+[01:11:52] Caller 1:  
 How you doing?
 
-[01:11:52] Caller 1:  
+[01:11:52] Art Bell:  
 Fine.
 
-[01:11:53] Art Bell:  
-Good.
-
 [01:11:53] Caller 1:  
-I caught you as I was driving home tonight. I had a girlfriend that passed away unfortunately May first, a cancer patient, in John Wayne Cancer Institute. Right, and you know she had the pot pills, I guess.
+Good. I caught you as I was driving home tonight. I had a girlfriend that passed away unfortunately May first, a cancer patient, in John Wayne Cancer Institute.
 
-[01:12:10] Art Bell:  
-Chris, is that what you would call them, the pot pills?
+[01:12:06] Art Bell:  
+Right.
+
+[01:12:07] Caller 1:  
+And you know she had the pot pills, I guess. Chris, is that what you would call them, the pot pills?
 
 [01:12:13] Chris Conrad:  
 Well, THC pills, marijuana.
@@ -1477,10 +1486,10 @@ Absolutely, and in fact, what makes that really fascinating is that your rapid e
 Right, that's very much the way I felt, and with my back problem and stuff, I was in the early years before my operation. I was given a lot of medication. I was on Valium and codeine all the time, and I found I took less of that because the marijuana helped intensify what I was taking, and so I wasn't using as much pharmaceuticals.
 
 [02:23:46] Art Bell:  
-Interesting.
+Interesting. All right.
 
 [02:23:47] Chris Conrad:  
-Very true. The synergistic effect has been noted repeatedly. Just one other thing here: Did you find that when you smoke marijuana for your back pain, I don't know whether you're saying you smoked it so you can sleep better, or whether you're smoking it for the pain, but if you were using it for the pain, did you find that the pain actually went away, or that it just seemed less of a bother to you?
+That's true. The synergistic effect has been noted repeatedly. Just one other thing here: Did you find that when you smoke marijuana for your back pain, I don't know whether you're saying you smoked it so you can sleep better, or whether you're smoking it for the pain, but if you were using it for the pain, did you find that the pain actually went away, or that it just seemed less of a bother to you?
 
 [02:24:07] Art Bell:  
 He's not here. He's already gone. But I can pick up on that, and I want to ask you this, Chris. You know, people keep saying they use it for pain.

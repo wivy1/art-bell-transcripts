@@ -3344,7 +3344,7 @@ Yeah, but you're not an Area 51 employee, are you?
 Well, this is the only line I knew.
 
 [02:28:34] Art Bell:  
-No, can't. Got to call on another line.
+No, can't. You gotta call on another line.
 
 [02:28:37] Caller 26:  
 Okay, which one do you know?

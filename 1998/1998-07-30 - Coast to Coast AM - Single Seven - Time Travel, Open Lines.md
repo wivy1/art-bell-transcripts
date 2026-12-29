@@ -416,7 +416,13 @@ But you can find the satellites that they do use.
 So we probably would not be able to recognize the operatives.
 
 [00:22:32] Single Seven:  
-No, you wouldn't. But you could trace. They do have to control the satellites, and this is done still with basically the same technology of an RF signal. Yep. Sometimes carried on laser beams, but most of the time just a regular RF signal.
+No, you wouldn't. But you could trace. They do have to control the satellites, and this is done still with basically the same technology of an RF signal.
+
+[00:22:46] Art Bell:  
+Yep.
+
+[00:22:47] Single Seven:  
+Sometimes carried on laser beams, but most of the time just a regular RF signal.
 
 [00:22:52] Art Bell:  
 Now, our government, the American government, has satellites up capable of detecting, in fact, cellular communications from space. I mean, tiny amounts of RF.

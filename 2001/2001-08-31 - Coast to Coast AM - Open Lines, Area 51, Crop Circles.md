@@ -97,7 +97,13 @@ Believe me, there's a lot of people.
 Yeah, you know, it's just got to be. In my opinion, I think it's somebody from the future.
 
 [00:18:43] Art Bell:  
-I mean, here we've got people murdering each other in droves, animals going nuts, and so people are going nuts too. So sure, there'd be somebody definitely heartless enough to do it. But you know what? I don't think any human did it, sir. Yes.
+I mean, here we've got people murdering each other in droves, animals going nuts, and so people are going nuts too. So sure, there'd be somebody definitely heartless enough to do it, but...
+
+[00:18:52] Caller 2:  
+You know what, Art?
+
+[00:18:53] Art Bell:  
+I don't think any human did it, sir. Yes.
 
 [00:18:55] Caller 2:  
 You know, you never do any movies. I never hear you critique any movies. Have you ever seen O Brother, Where Art Thou?
@@ -2356,13 +2362,13 @@ This is a great opportunity to call you on this because you're talking about Are
 That's right.
 
 [01:50:49] Caller 32 (Doug):  
-I want to know if you remember a show maybe two or three years ago that you had, and I taped it. I don't know where the tape is right now, but it was about a man. He was a pilot, a private pilot that flew into Area 51.
+I want to know if you remember a show maybe two or three years ago that you had, and I taped it. I don't know where the tape is right now, but it was about a man. He was a pilot, a private pilot.
 
-[01:51:01] Art Bell:  
-Yes, of course. Yes.
+[01:50:59] Art Bell:  
+That flew into Area 51. Yes, of course.
 
-[01:51:02] Caller 32 (Doug):  
-What happened to him? The air went dead.
+[01:51:01] Caller 32 (Doug):  
+Yes. What happened to him? The air went dead.
 
 [01:51:04] Art Bell:  
 As far as I know, he's dead.

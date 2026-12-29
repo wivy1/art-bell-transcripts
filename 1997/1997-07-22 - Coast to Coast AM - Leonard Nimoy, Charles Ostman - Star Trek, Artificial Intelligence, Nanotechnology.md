@@ -1154,7 +1154,13 @@ And obviously in a car, your antenna is outside, sticking up in the air.
 Well, not all of them. Some of them are in the windshield. Mine is.
 
 [01:12:55] Art Bell:  
-It would still be very difficult because the car would be constantly turning in different directions. No, I would say, I'm trying to give you an honest answer here. Yeah. For any radio except a car, forget it.
+It would still be very difficult because the car would be constantly turning in different directions. No, I would say, I'm trying to give you an honest answer here.
+
+[01:13:02] Caller 10 (Floyd):  
+Yeah.
+
+[01:13:02] Art Bell:  
+For any radio except a car, forget it.
 
 [01:13:06] Caller 10 (Floyd):  
 Yeah. Okay. Well, I just wanted to ask and keep up the good work, man. I, there is a Houston chat group down here, I think.

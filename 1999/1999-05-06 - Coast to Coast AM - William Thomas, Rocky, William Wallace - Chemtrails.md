@@ -457,13 +457,19 @@ Oh, absolutely. I've been in the military, Art. I've been a pilot, and I know wh
 I know I have too, and you know I just came to this story so hesitantly, and even after you've been on the air a couple times with me, I'm still hesitant. But I'm compelled to continue because I've seen it myself. It's happening right over my house. And then, look, I've got guests that I trust. For example, Charles Ostman, who works on nanotechnology, has written to me, and he believes that ostensibly it's being used for tactical biological warfare simulations. What about that? As we roll over the possibilities, I mean, we all, I think, recognize there is something going on now with contrails. Something different is occurring. Could it possibly be some sort of simple tactical biological warfare simulation? Important word: simulation.
 
 [00:49:57] William Thomas:  
-Art, I used to think that midway through this investigation, you have two congressional investigations in the United States in '77 and '94 that uncovered a Pentagon project to test biological warfare simulants on the American populace. They sprayed hundreds and hundreds of cities in U.S. Also in Canada. Also, we've just found throughout England, England's populated southern coast, with various simulants to test dispersal patterns.
+Art, I used to think that midway through this investigation, you have two congressional investigations in the United States in '77 and '94 that uncovered a Pentagon project to test biological warfare simulants on the American populace. They sprayed hundreds and hundreds of cities in U.S. Also in Canada. Also, we've just found throughout England, England's populated southern coast,
 
-[00:50:32] Art Bell:  
+[00:50:28] Art Bell:  
+Mm-hmm.
+
+[00:50:29] William Thomas:  
+with various simulants to test dispersal patterns.
+
+[00:50:33] Art Bell:  
 Right. Exactly.
 
-[00:50:32] William Thomas:  
-I thought, okay, there's nothing new in that. We have, as I mentioned earlier, with you, pattern and precedent seems to be continuing, but it comes off the rails for me, Art, because this has been going on for several years. It has intensified since around the first of last December. It is still going on. I mean, how much of a test is necessary to test a dispersal pattern? And heck, you can do that on computers nowadays anyway. So if it's a simulation, I think it's gone on rather long. What is interesting, though, in the last few weeks since we've last spoke, we have found Serratia marcescens bacteria turning up in a sample taken in Idaho of the cobweb type material.
+[00:50:34] William Thomas:  
+And I thought, okay, there's nothing new in, in that. We have, as I mentioned earlier, with you, pattern and precedent seems to be continuing, but it comes off the rails for me, Art, because this has been going on for several years. It has intensified since around the first of last December. It is still going on. I mean, how much of a test is necessary to test a dispersal pattern? And heck, you can do that on computers nowadays anyway. So if it's a simulation, I think it's gone on rather long. What is interesting, though, in the last few weeks since we've last spoke, we have found Serratia marcescens bacteria turning up in a sample taken in Idaho of the cobweb type material.
 
 [00:51:22] Art Bell:  
 Excuse me, but what is that?
@@ -1060,17 +1066,23 @@ Good night, Mr. Wallace, and again, thank you. Now, here's something that's kind
 [01:40:06] William Thomas:  
 No, I've looked very hard at that. I'm aware of that show, and I have a copy of that transcript. I've been looking it over today before going on air. They asked an Air Force general to have a look at some of the radar images and some of the photographs, and he said, "No way that could be chaff because the cloud formations or the radar return is simply too big. It's miles long." These chaff dispensers in fighter planes are very limited in their capacity. They give you a burst, a puff of this chaff to deflect missiles that might be coming your way. They certainly are not able to form mile-long clouds in the sky that we can see visibly or on radar. They do not dissolve on striking the ground as the cobweb type material people describe so often does. And as far as I know, the Air Force is not putting pathogenic material on this chaff.
 
-[01:41:13] Art Bell:  
-William, chaff is-
+[01:41:15] Art Bell:  
+William, uh-
 
 [01:41:15] William Thomas:  
-Oh, one final major point.
+Yes, um, chaff is be- Oh, one final major point.
 
 [01:41:17] Art Bell:  
 Sure. Sure.
 
-[01:41:17] William Thomas:  
-Who in the world is going to spray chaff around major international airports? You would cause quite a few accidents, I think, doing that.
+[01:41:18] William Thomas:  
+Who in the world is going to spray chaff around major international airports?
+
+[01:41:24] Art Bell:  
+Beats the hell out of me.
+
+[01:41:24] William Thomas:  
+You would cause quite a few accidents, I think, doing that.
 
 [01:41:26] Art Bell:  
 Yeah, beats the hell out of me. You certainly wouldn't want to confuse conventional radars, which are still used at most major airports, as well as of course transponder location. Now, so you're absolutely correct. It would be idiotic to drop chaff near a major metropolitan airport. That wouldn't make any sense at all. William, I've noticed that since we broke the story here on this program, all of a sudden there are others, kind of like yourself, professing to be reporting on contrails. Other radio programs, even television programs, newspapers. I've seen reports in newspapers since we broke all this, so you are getting some media attention on this, aren't you?
@@ -1361,10 +1373,10 @@ The book is "Bringing the War Home," and it speaks directly to this. The toll-fr
 Okay.
 
 [02:06:39] William Thomas:  
-That's 888-690-1277. It's $22.95, shipping included, and it talks quite a lot about a very tiny critter, kind of in between a bacteria and a virus, called a mycoplasma, and I am willing to guess that in this instance and in many others, we are talking a mycoplasma infection. And I just received today what I considered a breakthrough in this investigation: a professor Coleman Salloway, who teaches epidemiology out at the University of New Hampshire. And I mentioned at the top of the program an epidemic of upper respiratory problems and severe illness at that university. And now he's attributing some or many of those illnesses to mycoplasma infection. And this is striking. He says the symptoms of mycoplasma are similar to that of the Type A Sydney flu strain that some hospitals and doctors are attributing to these disease outbreaks, without testing them in a lab. By the way, the lab tests are so expensive that very little corroboration is being done. And when they do manage to test, they're finding in most cases it's not the flu at all, but the symptoms are similar.
+That's 888-690-1277. It's $22.95, shipping included, and it talks quite a lot about a very tiny critter, kind of in between a bacteria and a virus, called a mycoplasma, and I am willing to guess that in this instance and in many others, we are talking a mycoplasma infection. And I just received today what I considered a breakthrough in this investigation: a professor Coleman Salloway, who teaches epidemiology out at the University of New Hampshire. And I mentioned at the top of the program an epidemic of upper respiratory problems and severe illness at that university. And now he's attributing some or many of those illnesses to mycoplasma infection. And this is striking. He says the symptoms of mycoplasma are similar to that of the Type A Sydney flu strain that some hospitals and doctors are attributing to these disease outbreaks, without testing them in a lab. By the way, the lab tests are so expensive that very little corroboration is being done. And when they do manage to test, they're finding in most cases it's not the flu at all, but the symptoms are similar between the Type A Sydney-
 
-[02:07:58] Art Bell:  
-Flu? Yeah, they call it flu-like symptoms.
+[02:07:59] Art Bell:  
+Flu- Yeah, they call it, they, they call it flu-like symptoms.
 
 [02:08:02] William Thomas:  
 That's correct for a very good reason.

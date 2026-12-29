@@ -2940,7 +2940,13 @@ Well, you have, yeah, yeah. The answer is yes. In yes. In other words, you pay f
 That and also that could happen to you physically, or financially, or emotionally.
 
 [02:39:15] Art Bell:  
-I don't disagree, but there may be times when it's worth it. That's the human part of me talking. In other words, I have been harmed by people, and I don't stand for it. I harm back. Now that's wrong. I know, turn the other cheek and all that stuff, but I don't live by that. I don't turn the other cheek. I put my fist right back in their face. You hear me?
+I don't disagree, but there may be times when it's worth it. That's the human part of me talking. In other words, I have been harmed by people,
+
+[02:39:25] Caller 31 (Margie):  
+Mm-hmm.
+
+[02:39:25] Art Bell:  
+and I don't stand for it. I harm back. Now that's wrong. I know, turn the other cheek and all that stuff, but I don't live by that. I don't turn the other cheek. I put my fist right back in their face. You hear me?
 
 [02:39:41] Caller 31 (Margie):  
 Yep. So there's one time when.
@@ -2970,7 +2976,13 @@ They lost 10 times as much, you mean?
 But see, the thing is that I was-I didn't take part in that. I just said, "Okay, he'll pay for it some time or another," you know. And happened the second time, the same person laughed about something that happened to me, and something worse happened to him. I says, "Remember the time that you laughed about me about the money?" And then this last time? Don't do that anymore. You're hurting yourself.
 
 [02:40:33] Art Bell:  
-All right. Well, listen. I appreciate the call, and you call me again. Will you?
+All right. Well, listen. I appreciate the call, and you call me again.
+
+[02:40:37] Caller 31 (Margie):  
+Mm-hmm.
+
+[02:40:37] Art Bell:  
+Will you?
 
 [02:40:38] Caller 31 (Margie):  
 Well, this is actually my second time calling. The first time I called was after the flight 800.

@@ -871,10 +871,10 @@ Now that makes sense,
 Right?
 
 [01:06:42] Art Bell:  
-That makes sense. Now
+That makes sense.
 
 [01:06:43] Marshall Barnes:  
-Let's get back to this declassification stuff, you were told that it's declassified and it's in the Library of Congress somewhere.
+Now I wa- let's get back to this declassification stuff, you were told that it's declassified and it's in the Library of Congress somewhere.
 
 [01:06:50] Art Bell:  
 Yeah, that's what I was told. He's not-he's not here now. I want to ask you. Oh, he's gone. Yeah, he's gone. I want to ask you. You've obviously pursued as far as you can, trying to get whatever official writings there are on this. What do you-what do you meet with? Do you meet with a dead silence, blacked-out papers, no response at all? I didn't

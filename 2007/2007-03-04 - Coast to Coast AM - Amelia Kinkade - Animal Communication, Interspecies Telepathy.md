@@ -1590,6 +1590,9 @@ Well, you know what? I think you're so right about that because no expensive toy
 [02:35:20] Caller 18 (Ashley):  
 That's right.
 
+[02:35:21] Art Bell:  
+That's it.
+
 [02:35:22] Amelia Kinkade:  
 A bottle cap. Those are their favorite things. Yes, I love kitties that fetch. A lot of Maine Coons will fetch pieces of candy.
 

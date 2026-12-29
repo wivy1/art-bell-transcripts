@@ -602,7 +602,7 @@ The Earth is overpopulated.
 Yeah, I don't reject that at all either. You know, aside from being able to remote view it, anybody with an ecological head on their shoulders can see what's going on.
 
 [00:42:37] Ed Dames:  
-What I wanted to say was this: years ago, when we were able to discern this economic collapse, we were also looking at something that followed right on the heels of the collapse, and that was not the Korea nuke, that wasn't even the plant pathogens. It was human diseases. We think here in PSI TECH, based upon our remote viewing data, that human diseases, the epidemics, will spread so rapidly they'll mirror what's now happening. Many ways, and speaking analogically, they'll mirror what's happening in the stock market. They'll spread so fast they'll go through human populations like wildfire, and that is about to happen, aren't?
+What I wanted to say was this: years ago, when we were able to discern this economic collapse, we were also looking at something that followed right on the heels of the collapse, and that was not the Korea nuke, that wasn't even the plant pathogens. It was human diseases. We think here in PSI TECH, based upon our remote viewing data, that human diseases, the epidemics, will spread so rapidly they'll mirror what's now happening. Many ways, and speaking analogically, they'll mirror what's happening in the stock market. They'll spread so fast they'll go through human populations like wildfire, and that is about to happen, Art.
 
 [00:43:31] Art Bell:  
 Oh my God, Ed. When did you begin to close in on this information you're giving me right now?

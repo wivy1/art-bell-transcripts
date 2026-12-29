@@ -1184,7 +1184,13 @@ This can't happen. So it was him. It had to be. So she said, "I." She said, "Wel
 I think we guys always get the raw deals, is what I think.
 
 [01:23:09] Derrel Sims:  
-I said, "So you-" Then the fetus disappeared in the first trimester. Disappeared, and she looked at me puzzled and said, "Why are you saying that?" I said, "Why don't I?"
+I said, "So you-" Then the fetus disappeared in the first trimester.
+
+[01:23:15] Art Bell:  
+Disappeared.
+
+[01:23:15] Derrel Sims:  
+And she looked at me puzzled and said, "Why are you saying that?" I said, "Why don't I?"
 
 [01:23:20] Art Bell:  
 You made the guess that it disappeared.

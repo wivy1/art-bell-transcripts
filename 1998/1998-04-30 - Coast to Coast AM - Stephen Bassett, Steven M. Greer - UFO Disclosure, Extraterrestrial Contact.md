@@ -698,10 +698,10 @@ Right.
 And I think that this is what members of Congress have said to us. Also, by the way, is that you're going to need to do something like that to create enough of a momentum for them to then justify holding a hearing.
 
 [01:10:48] Art Bell:  
-Sure.
+Sure. Sure.
 
 [01:10:48] Steven M. Greer:  
-Sure. So you know you sort of get into a catch-22. So at this point, we've concluded that we should be moving forward very aggressively with a privatized disclosure, but it needs to be done first class, very well, very seriously, and keeping sort of the lunatic fringe speculative stuff out of it.
+So you know you sort of get into a catch-22. So at this point, we've concluded that we should be moving forward very aggressively with a privatized disclosure, but it needs to be done first class, very well, very seriously, and keeping sort of the lunatic fringe speculative stuff out of it.
 
 [01:11:07] Art Bell:  
 Sure.
@@ -1136,7 +1136,7 @@ And sometimes it's about stuff that really doesn't matter much. But when somethi
 Mm-hmm.
 
 [02:19:11] Stephen Bassett:  
-And gets in a vulnerable position. Then they go after it. They run it down and they eat it alive. Now, on the other hand, if something in that herd confronts them, or the herd itself confronts them, it can defend itself.
+And gets in a vulnerable position. Then they go after it. They run it down and they eat it alive. Now, on the other hand, if something in that herd confronts them, or the herd itself confronts them, it can defend itself. They can really-
 
 [02:19:24] Art Bell:  
 They take off. Yeah.

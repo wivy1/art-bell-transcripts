@@ -815,7 +815,13 @@ Oh, really? I thought you were going to say nothing compared to the.
 But I mean, comparing the two, I'd rather hug a lizard.
 
 [01:38:23] Art Bell:  
-You'd rather hug a lizard. Yeah. Well, so then we're in trouble beneath and above.
+You'd rather hug a lizard.
+
+[01:38:24] Red Elk:  
+Yeah.
+
+[01:38:26] Art Bell:  
+Well, so then we're in trouble beneath and above.
 
 [01:38:31] Red Elk:  
 Yes.
@@ -2138,7 +2144,13 @@ How can they be stopped? We all a lot of people have children. They want a good 
 My friend, there is a way, and I'm a danger to them, and I'm in deep trouble. Even Sharon, but in the long run, the Creator is going to let the spring on the mouse trap stop them. That's why we are here. We volunteer, even though we don't know it. We volunteer to be cheese, meat, and everything is going to know. Once again, there is one Creator, and that Creator is love. Okay. But in the meantime, there are ways to cool their thing, but to cool their agenda and their full agenda. No, there's no way to stop that. Only the Creator will do that.
 
 [03:21:45] Art Bell:  
-Let's say that you're having an individual encounter with one of these creatures. Yeah. What could you do?
+Let's say that you're having an individual encounter with one of these creatures.
+
+[03:21:49] Red Elk:  
+Yeah.
+
+[03:21:50] Art Bell:  
+What could you do?
 
 [03:21:52] Red Elk:  
 Well, first off, sir, don't fear. That's why they're there to make you fear. They get to suck that energy. It's staked on their sauce.

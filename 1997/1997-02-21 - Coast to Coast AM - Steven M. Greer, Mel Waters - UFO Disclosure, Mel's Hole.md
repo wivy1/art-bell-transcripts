@@ -1250,7 +1250,13 @@ It is gross, isn't it?
 Anyway,
 
 [02:00:57] Art Bell:  
-So you- It was an emergency. I mean, you're on a break. You come back. You're sitting here mumbling because part of your lip is glued together. I know. You've got two choices.
+So you- It was an emergency. I mean, you're on a break. You come back. You're sitting here mumbling because part of your lip is glued together.
+
+[02:01:04] Caller 11:  
+I know. Mercury-
+
+[02:01:04] Art Bell:  
+You've got two choices.
 
 [02:01:06] Caller 11:  
 Mercury must be retrograde or something.
@@ -3105,10 +3111,10 @@ Huh. Now you pull it.
 Is this possibly at a grid point on the planet?
 
 [03:05:10] Mel Waters:  
-I wouldn't know about grid points other than I know they-
+I wouldn't know about grid points other than I know they exist.
 
 [03:05:15] Caller 31:  
-Do you know anything about the grid?
+Art, would you know anything about the grid points in that area?
 
 [03:05:18] Art Bell:  
 I- Well, I know. Yes, thank you, sir, from Austin. I've heard about grid points, but I would have no way of knowing where they are and whether this is one of them. I wouldn't know. Now this is just a hole, and he's right. There is something a little paranormal about it when you consider the dog story. I tell you, Mel, hold on. All right, stand by. We'll be right back to you.

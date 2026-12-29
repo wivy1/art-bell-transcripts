@@ -329,7 +329,19 @@ Buried by that time. When did the interest or the rush of interest come back, an
 Well, you know, not for years. No, as a matter of fact, the first interview I know that my dad officially gave to was Stan Friedman, and that was in 1978, I believe.
 
 [00:19:13] Art Bell:  
-Stan is a good friend. Oh yeah, he's a very, very nice guy. Very nice guy. Of course, nobody thought to take photographs or anything like that at one thirty or two o'clock in the morning.
+Stan is a good friend. He's a
+
+[00:19:15] Jesse Marcel Jr.:  
+Oh yeah.
+
+[00:19:15] Art Bell:  
+Very, very nice guy.
+
+[00:19:16] Jesse Marcel Jr.:  
+Mm-hmm.
+
+[00:19:17] Art Bell:  
+Very nice guy. Of course, nobody thought to take photographs or anything like that at one thirty or two o'clock in the morning.
 
 [00:19:26] Jesse Marcel Jr.:  
 No, no such thing as a Polaroid camera then, or even a camera that we had in the house.
@@ -2682,10 +2694,10 @@ Nevada. Zip code eight nine zero four one dash four seven five five.
 Okay. Also, he had made that castle for his sweetheart.
 
 [02:15:31] Art Bell:  
-That's what I heard. Yeah. And
+That's what I heard. Yeah.
 
 [02:15:31] Caller 24:  
-After he died, they contacted her to see if she'd like to see it, and she didn't want anything to do with it.
+And after he died, they contacted her to see if she'd like to see it, and she didn't want anything to do with it.
 
 [02:15:38] Art Bell:  
 Really.
@@ -3036,7 +3048,13 @@ Mm-hmm.
 Some sort of vampire dinosaur. I mean, the descriptions are so weird from a few of the things I've read. It just, I don't know. And you know, how is it suddenly, you know, how does it radiate so fast? It's seen in Mexico and then suddenly it's in, you know, New England or something. I don't know.
 
 [02:28:28] Art Bell:  
-Well, those are questions I don't have answers for. Yeah. Okay.
+Well, those are questions I don't have answers for.
+
+[02:28:30] Caller 28:  
+Yeah.
+
+[02:28:31] Art Bell:  
+Okay.
 
 [02:28:32] Caller 28:  
 Well,

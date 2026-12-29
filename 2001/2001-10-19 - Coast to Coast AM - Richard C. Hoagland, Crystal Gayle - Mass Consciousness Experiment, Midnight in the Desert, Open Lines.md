@@ -41,7 +41,13 @@ And so Princeton was ready last night. They knew that we were going to try an ex
 Well, these are on all the time.
 
 [00:03:37] Art Bell:  
-They're but they right, but they're listening for right. I understand, but they're listening for. I don't know. SETI listens for signals from you know ET out there someplace. This collection of sensors around the world, fed Princeton is listening for something very different. They're listening to, we believe, the collective unconscious.
+They're- yeah, but they-
+
+[00:03:38] Richard C. Hoagland:  
+And the data's coming back all the time.
+
+[00:03:38] Art Bell:  
+Right, but they're listening for- Right. I understand, but they're listening for. I don't know. SETI listens for signals from you know ET out there someplace. This collection of sensors around the world, fed Princeton is listening for something very different. They're listening to, we believe, the collective unconscious.
 
 [00:04:00] Richard C. Hoagland:  
 That's one model.

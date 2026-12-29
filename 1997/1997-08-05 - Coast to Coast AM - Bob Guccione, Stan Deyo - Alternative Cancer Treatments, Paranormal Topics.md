@@ -164,13 +164,19 @@ Absolutely correct, yeah.
 Listen, the reason that I really want to have you here has to do with your personal life, your wife had, or has, cancer. When did you find out about that?
 
 [00:11:20] Bob Guccione:  
-She was first diagnosed two years ago, and she was diagnosed with late stage four breast cancer. Now stage four means terminal. If you're stage four, you there's no hope for you. In the lymph system, that kind of thing. Well, it had metastasized throughout her lymph nodes. It went into her liver, her stomach, pancreas, and elsewhere into her bones, ribs, and so on. And the doctor who diagnosed it described it as galloping breast cancer because he said six weeks earlier. Now this is incredible. Six weeks earlier, Kathy had had a by her private physician and by a gynecologist, and in both instances they found her clear. No, she's very health conscious, and she does she goes for regular checkups.
+She was first diagnosed two years ago, and she was diagnosed with late stage four breast cancer. Now stage four means terminal. If you're stage four, you there's no hope for you. In the lymph system, that kind of thing. Well, it had metastasized throughout her lymph nodes. It went into her liver, her stomach, pancreas, and elsewhere into her bones, ribs, and so on. And the doctor who diagnosed it described it as galloping breast cancer because he said six weeks earlier. Now this is incredible. Six weeks earlier, Kathy had had a ma- mammogram by her private physician and by her gynecologist, and in both instances they found her clear.
+
+[00:12:06] Art Bell:  
+Wow.
+
+[00:12:07] Bob Guccione:  
+Now she's very health conscious, and she does- she goes for regular checkups.
 
 [00:12:11] Art Bell:  
-From clear to galloping in six weeks.
+From cle- from clear to galloping?
 
 [00:12:14] Bob Guccione:  
-Not only did she have breast cancer, but it had metastasized all over the place in six short weeks. We were in the south of France, we were at Cannes at the film fair, and she was complaining of a pain in her stomach, and we thought, well, since Kathy worked very hard, you know, she really had the job of running the company on a day-to-day basis, and we figured, well, women who have the same kind of stress in business that men do normally get ulcers as men do.
+In six weeks. Not only did she have breast cancer, but it had metastasized all over the place in six short weeks. We were in the south of France, we were at Cannes at the film fair, and she was complaining of a pain in her stomach, and we thought, well, since Kathy worked very hard, you know, she really had the job of running the company on a day-to-day basis, and we figured, well, women who have the same kind of stress in business that men do normally get ulcers as men do.
 
 [00:12:44] Art Bell:  
 Sure.

@@ -167,7 +167,13 @@ I am doing ever so well, Sean. Welcome.
 Thank you. This isn't exactly why I'm calling, but I wanted to note my father works at FEMA, and they can barely figure out how to get snow off the roads.
 
 [00:28:33] Art Bell:  
-Yeah. Well, I would like to thank FEMA officially. Yeah. They have filed against something called BPL, broadband over the power lines, which is going to screw up the ham radio frequencies.
+Yeah. Well, I would like to thank FEMA officially.
+
+[00:28:36] Caller 4 (Sean):  
+Yeah.
+
+[00:28:37] Art Bell:  
+They have filed against something called BPL, broadband over the power lines, which is going to screw up the ham radio frequencies.
 
 [00:28:44] Caller 4 (Sean):  
 Oh, really?
@@ -490,7 +496,19 @@ Right.
 I get home the next day. Me and my son are sitting there talking. The phone rings. It is me on the phone leaving the message.
 
 [00:40:57] Art Bell:  
-Ooh, that's pretty weird. Yeah. That's really weird. I mean, in fact, I you have an answering machine, right? So.
+Ooh, that's pretty weird.
+
+[00:41:01] Caller 8:  
+Yeah.
+
+[00:41:01] Art Bell:  
+That's really weird.
+
+[00:41:03] Caller 8:  
+I mean, I-
+
+[00:41:03] Art Bell:  
+In fact, I- you have an answering machine, right? So.
 
 [00:41:06] Caller 8:  
 Yes.
@@ -1334,7 +1352,13 @@ And including, and I wouldn't even be surprised: some of the flying saucers are 
 That could all be true, and I'm sure, Nick, that we do have a bag of surprises that have not been fully opened. For example, for the Iraq war that we just had, I personally have had a triangle pass over my head and that of my wife silently about 150 feet above us, headed toward this area known as Area 51, and it appeared to be defying gravity. Certainly not flying, wasn't going fast enough to support itself in the air, so it was either floating or it was defying gravity. What do you know, Nick, about triangular-shaped craft that seem to not make noise? You hear anything about that?
 
 [02:39:05] Nick Cook:  
-Yeah, a great deal. I mean, there was an interesting report issued by the Belgian government a few years ago about a wave of sightings over Belgium in the 1989 and 1990 timeframes, which at the heart of which were these triangular planform crafts, which were doing exactly as you say, Art, exhibiting characteristics not dissimilar at all from the craft that you saw, and yet we have no explanation for these, at least not by known terrestrial science. I mean, what I find very interesting is a lot of UFO sightings do tend to reflect technology that we later learn was investigated by the real world. I'm thinking of the stealth program during the 1980s. Absolutely. When people in your vicinity down there in Nevada, close to Area 51, were seeing kind of strange lights, strange shapes in the night sky.
+Yeah, a great deal. I mean, there was an interesting report issued by the Belgian government a few years ago about a wave of sightings over Belgium in the 1989 and 1990 timeframes, which at the heart of which were these triangular planform crafts, which were doing exactly as you say, Art, exhibiting characteristics not dissimilar at all from the craft that you saw, and yet we have no explanation for these, at least not by known terrestrial science. I mean, what I find very interesting is a lot of UFO sightings do tend to reflect technology that we later learn was investigated by the real world. I'm thinking of the stealth program during the 1980s.
+
+[02:39:53] Art Bell:  
+Absolutely.
+
+[02:39:54] Nick Cook:  
+When people in your vicinity down there in Nevada, close to Area 51, were seeing kind of strange lights, strange shapes in the night sky.
 
 [02:40:03] Art Bell:  
 You bet.
