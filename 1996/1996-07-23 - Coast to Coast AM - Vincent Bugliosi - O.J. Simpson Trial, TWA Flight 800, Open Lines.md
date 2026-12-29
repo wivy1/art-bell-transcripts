@@ -2681,15 +2681,15 @@ Oh wow! I did not know that. That's the first time I've talked to you. Actually,
 No. You're on the air. I mean, everybody goes directly on the air. If I answer the phone, that's it, baby. You're on.
 
 [02:53:31] Caller 29 (Sean):  
-Right on.
+Right on. Well-
 
 [02:53:32] Art Bell:  
-So time travel. I
+So time travel. Let's-
 
-[02:53:33] Caller 29 (Sean):  
-Admire that.
+[02:53:34] Caller 29 (Sean):  
+I admire that.
 
-[02:53:34] Art Bell:  
+[02:53:35] Art Bell:  
 Well, it is what it is, sir. Anyway, what about time travel?
 
 [02:53:40] Caller 29 (Sean):  

@@ -95,10 +95,10 @@ Oh yeah!
 It shoots very close to her, and then seems to drop back. But it shows the same pulsing color pattern, changing a little bit here and there. Colors definitely, but as it gets smaller, it maintains its form. And if it was indeed an in-camera artifact of some kind, you would not see that. So all the experts that we've shown it to so far believe that it is literally what you see.
 
 [00:14:43] Art Bell:  
-All right. What about NASA, Bob? NASA and I've seen a craft like this before, and I think you've seen a craft like this before.
+All right. What about NASA, Bob? NASA and I've seen a craft like this before, and I think you've seen a craft like this before, haven't you?
 
 [00:14:53] Robert Kiviat:  
-Again, I don't want to come on the show tonight and act utterly sensational and start saying things that sound like an X file, or you know, due respect to Chris Carter, I think he could. I don't think he can make this up. So let's get right to the point you're saying. Last year on Fox, we had a show called UFOs: The Best Evidence Ever Caught on Tape Number Two.
+See, Art, again, I don't want to come on the show tonight and act utterly sensational and start saying things that sound like an X file, or you know, due respect to Chris Carter, I think he could. I don't think he can make this up. So let's get right to the point you're saying. Last year on Fox, we had a show called UFOs: The Best Evidence Ever Caught on Tape Number Two.
 
 [00:15:14] Art Bell:  
 That's right.

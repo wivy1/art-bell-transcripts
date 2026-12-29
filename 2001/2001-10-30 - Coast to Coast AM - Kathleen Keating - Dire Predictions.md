@@ -299,19 +299,31 @@ Yes.
 On the one hand, we've got to understand the danger, but on the other, we've got to keep it in perspective. And if 20,000 people die of the flu every year,
 
 [00:22:38] Caller 6 (Diane):  
-Well, yes, but I lived in London, England for 20 years during the IRA terrorism campaign. So, I personally, my personal belief is these letters came from Al Qaeda for sure, and I believe that we're not given. Of course, we're not being given all the information. But one letter to Tom Daschle is not going to be able to contaminate New Jersey, New York. I know. I know.
+Well, yes, but I lived in London, England for 20 years during the IRA terrorism campaign. So, I personally, my personal belief is these letters came from Al Qaeda for sure, and I believe that we're not given. Of course, we're not being given all the information. But one letter to Tom Daschle is not going to be able to contaminate New Jersey, New York.
+
+[00:22:57] Art Bell:  
+I know. I know.
+
+[00:22:57] Caller 6 (Diane):  
+I mean, you know, it's far worse than they're letting us know.
 
 [00:22:58] Art Bell:  
-Doesn't surprise me.
+Does it surprise you- Does it- Does it- Ma'am, ma'am.
 
-[00:23:00] Caller 6 (Diane):  
-Doesn't. Doesn't.
+[00:23:02] Caller 6 (Diane):  
+Yes, sir.
 
-[00:23:00] Art Bell:  
-Ma'am, ma'am. Does it surprise you that it's our anthrax?
+[00:23:02] Art Bell:  
+Does it surprise you that it's our anthrax?
 
 [00:23:05] Caller 6 (Diane):  
-I don't believe it. I believe it's possible. I don't. I don't have any proof otherwise. But
+I don't believe it.
+
+[00:23:07] Art Bell:  
+You don't?
+
+[00:23:07] Caller 6 (Diane):  
+I believe it's possible. I don't. I don't have any proof otherwise. But
 
 [00:23:11] Art Bell:  
 All right. Well, listen. Listen. Just again to about a paragraph of this, all right? You want to see it? It's on `drudgereport.com`, my friend Matt Drudge, `drudgereport.com`, and it comes from the New Scientist. As anthrax continues to turn up in U.S. postal facilities and postal workers, evidence is emerging that it is an American product. Not only are the bacteria genetically close to the strain the U.S. used in its own anthrax weapons in the 1960s, but New Scientist can reveal that the spores also seem to have been prepared according to the secret U.S. weaponization recipe. So, if you want to read the whole story, you know it's on the Drudge Report, but that seems pretty damning evidence. Wildcard line, you're on the air.

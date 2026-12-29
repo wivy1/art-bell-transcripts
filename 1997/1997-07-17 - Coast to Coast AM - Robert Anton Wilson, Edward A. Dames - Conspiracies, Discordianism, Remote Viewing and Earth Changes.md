@@ -626,10 +626,10 @@ There are only three that are out of print. That's the historical novels.
 Okay.
 
 [00:51:10] Robert Anton Wilson:  
-The others are all in print. The
+And the others are all in print.
 
 [00:51:12] Caller 2:  
-Historical novels, is it like The Widow's Son and The Earth Will Shake?
+The historical novels, is it like The Widow's Son and The Earth Will Shake?
 
 [00:51:16] Robert Anton Wilson:  
 And Nature's God, yes.

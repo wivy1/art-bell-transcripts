@@ -644,7 +644,13 @@ Yeah. When I came to know, I came to receive Jesus Christ. I was raised, Art, wi
 That you were born wrong?
 
 [00:47:15] Hal Lindsey:  
-Yeah, I mean I felt that I was a bad seed. Oh, not for any religious reason, but
+Yeah, I mean I felt that I was a bad seed.
+
+[00:47:20] Art Bell:  
+Oh.
+
+[00:47:20] Hal Lindsey:  
+Not for any religious reason, but
 
 [00:47:24] Art Bell:  
 I was pretty much of a bad seed too.

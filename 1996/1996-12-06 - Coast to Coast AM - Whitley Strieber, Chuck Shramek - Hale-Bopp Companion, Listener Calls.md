@@ -298,10 +298,10 @@ Yeah, well, for example, the Hubble has imaged this a number of times. They're s
 Actually, I think nothing since what October, Chuck.
 
 [00:13:54] Chuck Shramek:  
-Well, they have put up some new ones, but they've obviously jacked down the resolution, zoomed out on them. They hurriedly put up some later ones, and it's interesting. The
+Well, they have put up some new ones, but they've obviously jacked down the resolution, zoomed out on them. They hurriedly put up some later ones, and it's interesting to note that-
 
 [00:14:08] Whitley Strieber:  
-Sixth one was put up, and I was sent a very condescending piece of email that I should take a look at it immediately, which I did, and I was struck by the fact that it was so poor compared to the usual Hubble imagery.
+The September the sixth one was put up, and I was sent a very condescending piece of email that I should take a look at it immediately, which I did, and I was struck by the fact that it was so poor compared to the usual Hubble imagery.
 
 [00:14:22] Chuck Shramek:  
 Right, they must have blown it down considerably. Or that was my initial impression when I saw it, I hate to make assumptions about their work like they have about mine.
@@ -340,10 +340,10 @@ All right, there's the man who started it all, Chuck Shramek, and it sounds as t
 Well, he has a very ample supply of photographic evidence, and I'm quite sure that a lot of of a lot can be derived from the photographs that he can offer.
 
 [00:16:09] Art Bell:  
-All right, we'll
+All right, let's-
 
 [00:16:10] Whitley Strieber:  
-Proceed with this with this committee.
+So that we'll proceed with this committee.
 
 [00:16:13] Art Bell:  
 You bet. East of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
@@ -703,10 +703,10 @@ Are we really so sure of what's out there? I don't think so. Are we so sure that
 You don't have to put up with it. I know many of you do, but you don't have to. What am I talking about? Do you know Americans have no guarantee? It's getting pretty late in San Antonio. Probably a little after four o'clock.
 
 [00:40:17] Whitley Strieber:  
-Not late. It's early. It's
+It's not late. It's early.
 
 [00:40:18] Art Bell:  
-Early. All right. Somebody just sent me a fax, Whitley. Kind of intriguing. Whitley, what would Hale-Bopp's companion have looked like in the night sky about 2,000 years ago?
+It's early. All right. Somebody just sent me a fax, Whitley. Kind of intriguing. Whitley, what would Hale-Bopp's companion have looked like in the night sky about 2,000 years ago?
 
 [00:40:31] Whitley Strieber:  
 It's not a question I can answer, but it's very intriguing. I mean, you mean you mean if if Hale-Bopp passed 3,500 years ago?

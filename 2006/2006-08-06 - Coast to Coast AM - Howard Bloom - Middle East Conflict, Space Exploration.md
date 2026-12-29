@@ -436,7 +436,13 @@ It's a dubious question.
 It's a dubious question.
 
 [00:35:36] Caller 8 (J.C. Webster III):  
-Holocaust? How do we know? Were you there? Did you see?
+There's been several Holocausts.
+
+[00:35:38] Art Bell:  
+Oh, J.C.
+
+[00:35:38] Caller 8 (J.C. Webster III):  
+How do we know? Were you there? Did you see any of it?
 
 [00:35:40] Art Bell:  
 I don't know. You're a Holocaust on a line.

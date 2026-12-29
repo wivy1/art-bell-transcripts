@@ -376,7 +376,13 @@ Hey, well, doggone! This is great. I'm calling from Bakersfield, California.
 Wonderful.
 
 [00:32:24] Caller 8:  
-And you probably talked to him before. Hey, you know what I was thinking? You had these people on here who were talking about magnetism and UFO crafts and how the government has things. Now, I figure you know you have a lot of us listeners here. We're all family. I've been living in your family here for over 10 years right now. And why don't you ask us to donate $1 a month so that you can get cheaper? Well, so that we can remember that guy you had years ago. I bought his book, Doug Ruby.
+And you probably talked to him before. Hey, you know what I was thinking? You had these people on here who were talking about magnetism and UFO crafts and how the government has things. Now, I figure you know you have a lot of us listeners here. We're all family. I've been living in your family here for over 10 years right now. And why don't you ask us to donate $1 a month so that you can get some people-
+
+[00:32:51] Art Bell:  
+For what?
+
+[00:32:53] Caller 8:  
+Well, so that we can- Remember that guy you had years ago? I bought his book, Doug Ruby.
 
 [00:32:58] Art Bell:  
 Oh, yes.

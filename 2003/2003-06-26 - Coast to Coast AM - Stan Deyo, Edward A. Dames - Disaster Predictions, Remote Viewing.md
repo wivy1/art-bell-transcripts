@@ -1657,10 +1657,16 @@ Why?
 Because people would come and trample through his field. It's happened time and time again. Some farmers won't even report it because they're so sick of people trampling their fields and the crops down.
 
 [02:19:24] Edward A. Dames:  
-And if there were no people to come, if the farmer didn't report it, what would be the meaning to the farmer?
+And if there were no people to come, if the farmer didn't report it, what would be the meaning to the farmer? Smashed wheat?
 
-[02:19:32] Art Bell:  
-Smashed wheat. Yeah, yeah, an annoyance, I suppose. Probably not a whole lot more. I mean, I doubt that it decimates a large percentage of the crop. It appears.
+[02:19:33] Art Bell:  
+Yeah.
+
+[02:19:33] Edward A. Dames:  
+Smashed crop?
+
+[02:19:34] Art Bell:  
+Yeah, an annoyance, I suppose. Probably not a whole lot more. I mean, I doubt that it decimates a large percentage of the crop. It appears.
 
 [02:19:43] Edward A. Dames:  
 Some of them do. Some of them take out a lot of wheat, a lot of sorghum.

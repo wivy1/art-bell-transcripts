@@ -2195,7 +2195,7 @@ Yes, I do. I think that some of the UFOs that we see are actually what I call an
 Demonic?
 
 [04:03:58] Edward A. Dames:  
-Maybe some. I'm not certain. In fact, you know we're returning. At least I'm returning to the UFO problem. Project Starman is very important to me, and it's separate from the UFO problem. But let's face it, it's the spice of life. If you've got the kind of tool that we have and the expertise that we have, you know, let's have a little bit of fun before we go down. And you and I both agree that's a darn interesting problem. The UFO problem.
+Maybe. Maybe some. I'm not certain, Art. In fact, you know we're returning. At least I'm returning to the UFO problem. Project Starman is very important to me, and it's separate from the UFO problem. But let's face it, it's the spice of life. If you've got the kind of tool that we have and the expertise that we have, you know, let's have a little bit of fun before we go down. And you and I both agree that's a darn interesting problem. The UFO problem.
 
 [04:04:27] Art Bell:  
 It's. I spend a lot of time with it, as you well know. West of the Rockies. I think we have time for you. You're on the air with Major Ed.

@@ -1279,10 +1279,10 @@ Right off. You mean they might have shot it down by accident?
 Yes.
 
 [01:15:03] Art Bell:  
-Yes, I have heard that. There were
+Yes, I have heard that.
 
-[01:15:07] Caller 16:  
-Flares that were seen by all those witnesses, as well as perhaps one of those missiles got away.
+[01:15:06] Caller 16:  
+There were flares that were seen by all those witnesses, as well as perhaps one of those missiles got away.
 
 [01:15:13] Art Bell:  
 It's possible. It's possible, and if it is that, will we ever know? You remember those black boxes that were pinging? That that are not pinging now.

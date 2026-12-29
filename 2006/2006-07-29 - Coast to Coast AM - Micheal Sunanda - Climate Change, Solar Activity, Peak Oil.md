@@ -669,7 +669,7 @@ Okay. Now this is an answer that could go on. I could speak for 15 minutes just 
 New Orleans, for example.
 
 [01:24:34] Micheal Sunanda:  
-Well, yeah, New York, places in California. I mean, just there's millions. What they even said, hundreds of millions of people that would be would have to migrate or die if they were if it were raised 20 feet, but because it is variable where you live, even on the shore. Now here's another one: volcanoes. If you live on the downhill, downwind side of a volcano, that's going to be very bad. But if
+Well, yeah, New York, places in California. I mean, just there's millions. What they even said, hundreds of millions of people that would be would have to migrate or die if they were if it were raised 20 feet, but because it is variable where you live, even on the shore. Now here's another one: volcanoes. If you live on the downhill, downwind side of a volcano, that's going to be very bad. But if you live on the-
 
 [01:25:05] Art Bell:  
 So, you're saying volcanoes are going to become very active?
@@ -678,7 +678,13 @@ So, you're saying volcanoes are going to become very active?
 Yeah, but I'm just saying if you live on the downwind side, see it all depends.
 
 [01:25:12] Art Bell:  
-Well, winds change though, Micheal. I mean, one day wind is coming from the north, and the next day it's coming from the south. So -
+Well, winds change though, Micheal.
+
+[01:25:13] Micheal Sunanda:  
+What?
+
+[01:25:13] Art Bell:  
+I mean, one day wind is coming from the north, and the next day it's coming from the south. So -
 
 [01:25:18] Micheal Sunanda:  
 That's right. So there's chaos. So it has to do with water supply and how fertile the soil is where you live, and are you cooperating with the neighbors, and do you understand the local weather cycles? So, if I sound like I'm incompetent, it's because nature is so chaotic, and we're asking questions that deal with the whole world. And I can usually deal with a bioregion very, very clearly. But when you go with the whole world, the variations are just extreme, and that's why scientists go to averages.

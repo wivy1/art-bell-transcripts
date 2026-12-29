@@ -2080,10 +2080,10 @@ Hello, Art.
 You're all distorted, Kenny. It's you're. I see something that says I'd rather be killing zombies.
 
 [02:46:28] Caller 25 (Kenny):  
-Yes, I would rather be killing
+Yes, I would rather be killing zombies.
 
 [02:46:31] Art Bell:  
-Bet you would. And with audio like that, they're probably going down fast. Get away from your mic a little bit, there, Kenny.
+I bet you would. And with audio like that, they're probably going down fast. Get away from your mic a little bit, there, Kenny.
 
 [02:46:41] Caller 25 (Kenny):  
 Gotcha.

@@ -2246,7 +2246,7 @@ I'm here.
 All right. Question by fax. What does Bob know about the 1976 Iranian UFO events that were monitored as it occurred by both the Shah and by President Ford? The generals who saw it firsthand in the physical, not just radar. Last I heard, are now in California. They've been interviewed on TV, the TV show Sightings, and there are so many witnesses of caliber military rank that say it occurred.
 
 [02:25:35] Robert O. Dean:  
-It did occur.
+Oh, it did occur.
 
 [02:25:36] Art Bell:  
 What? Tell me.

@@ -383,7 +383,19 @@ Anyway, listen,
 Just wanted to mention the thing about it is it's my system of beliefs. So I do believe that what he's saying could happen.
 
 [00:36:25] Art Bell:  
-It could happen. It could happen. But you've got to live your life. You've got to live your life day to day.
+It could happen.
+
+[00:36:26] Caller 4 (Deb):  
+So-
+
+[00:36:26] Art Bell:  
+It could happen. But you've got to live your life.
+
+[00:36:29] Caller 4 (Deb):  
+I'm pray- Exactly.
+
+[00:36:30] Art Bell:  
+You've got to live your life day to day.
 
 [00:36:33] Caller 4 (Deb):  
 I'm praying that it won't, and therefore I'm going to go out and do the best I can, and all that stuff that we normally do, and make sure we tune in every night at ten.

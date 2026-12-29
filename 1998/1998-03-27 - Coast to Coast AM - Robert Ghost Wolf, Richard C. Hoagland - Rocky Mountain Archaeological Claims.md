@@ -406,7 +406,7 @@ Okay. What I found, I talk about in my books, Last Cry and Winds of Change. Last
 There are?
 
 [00:44:36] Robert Ghost Wolf:  
-Yeah, that I know of between where I was in the Rockies down to South America, and what I am going to be doing over the next year is documenting their existence, because we are a lot older than we think. And I think that when you turn down to these pictures, and I'll try to describe them. If you go into my site, all you have to do is go and the first thing you'll see is Stargate Expedition.
+Yeah, that I know of between where I was in the Rockies down to South America, and what I am going to be doing over the next year is documenting their existence, because we are a lot older than we think. And I think that when you turn down to these pictures, and I'll try to describe them. If you go into my site, all you have to do is go through Enter, and the first thing you'll see is Stargate Expedition.
 
 [00:45:03] Art Bell:  
 That's what you called it, Stargate Expedition.
@@ -1267,7 +1267,7 @@ And to have these records gone, again, we're going to have people who are going 
 Yes.
 
 [01:57:22] Robert Ghost Wolf:  
-And then there was someone who said no. And what did they do to Copernicus about that? What did they do to Columbus? What did they do to the Inca and the Mayan when they told them about traveling to the stars and about using flying machines? And when they talked to them about the technologies that they had, and they became so frightened that they literally leveled ground. They leveled the temples to the ground. It's we're in this cycle of self destruction and self doubt that's got to stop. And the only way that I can figure out how to do it, the only way that the elders who talked to me and taught me can figure out how to do it, is why don't we do something different this time? And instead of attacking people's falsities, their untruths, why don't we just bring out the truth? And if you bring out the truth to people, sort of like in the letter that you just read, if you bring out the truth, how can you deny your own truth? You'd be denying yourself.
+And then there was someone who said no. And what did they do to Copernicus about that? What did they do to Columbus? What did they do to the Inca and the Mayan when they told them about traveling to the stars and about using flying machines? And when they talked to them about the technologies that they had, and they became so frightened that they literally leveled the cities to the ground. They leveled the temples to the ground. It's we're in this cycle of self destruction and self doubt that's got to stop. And the only way that I can figure out how to do it, the only way that the elders who talked to me and taught me can figure out how to do it, is why don't we do something different this time? And instead of attacking people's falsities, their untruths, why don't we just bring out the truth? And if you bring out the truth to people, sort of like in the letter that you just read, if you bring out the truth, how can you deny your own truth? You'd be denying yourself.
 
 [01:58:20] Art Bell:  
 All right, here. Let me read. I agree with you completely. It just this just can't be denied, Art. Please ask Robert if he thinks it possible that those civilizations, the ones that built what we're seeing, may have destroyed themselves from too much technology, speculation, I suppose.

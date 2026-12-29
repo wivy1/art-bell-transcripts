@@ -681,10 +681,10 @@ Yeah, yeah, but he, you know, he didn't, you know, I mean, he was nice, and he r
 And he also, we, what we did, what I did with him too, was he charted everything I ate for three months and how I felt. We charted my mood on a daily basis, and he diagnosed me with severe PMS because it was just showing. I mean, I thought, well, gee, you know, what's this guy? You know, I didn't believe in PMS back then. I didn't believe that this was a real thing, and it just you know this is what my diagnosis was: low self-esteem and PMS. Okay.
 
 [00:58:37] Art Bell:  
-So-
+PMS. Oh, well.
 
 [00:58:38] Katharina Wilson:  
-I go with okay. Dan Overlade's diagnosis was post-traumatic stress disorder. Yeah, he agreed I had PMS and low self, you know, low self-esteem, and so you know it was it's kind of funny to talk about this stuff.
+So I go with okay. Dan Overlade's diagnosis was post-traumatic stress disorder. Yeah, he agreed I had PMS and low self, you know, low self-esteem, and so you know it was it's kind of funny to talk about this stuff.
 
 [00:58:53] Art Bell:  
 Okay, so there it is. Two opinions. What about the physical exams?

@@ -1441,10 +1441,10 @@ Oh, well, I think it's a very intriguing idea. I haven't actually started the th
 Really?
 
 [01:47:35] Jennifer Ouellette:  
-There's apparently a whole, you know, infrasound is everywhere. I like to
+There's apparently a whole, you know, infrasound is everywhere. I like to- whenever I-
 
 [01:47:38] Art Bell:  
-Define infrasound for me, please.
+Define, define infrasound for me, please.
 
 [01:47:41] Jennifer Ouellette:  
 Infrasound is essentially just-it's basically a sound wave. It's just at a very, very low frequency. I think the frequency for which for the ghostly phenomenon is like 18.98 hertz, well below what human beings can hear.

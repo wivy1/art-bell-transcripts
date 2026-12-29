@@ -1361,7 +1361,13 @@ Well, The Phoenix Project assumes a Manhattan Project effort of it, similar to w
 Five years.
 
 [01:19:13] Harry Braun:  
-We could have every car, every aircraft, every train, every ship, all running on hydrogen fuel, and we could have all of the wind machines we need to build. That'll only take about one to two years once the tooling's in place. And you'll put probably 10 million Americans to work.
+We could have every car, every aircraft, every train, every ship, all running on hydrogen fuel, and we could have all of the wind machines we need to build. That'll only take about one to two years once the tooling's in place.
+
+[01:19:28] Art Bell:  
+Whew!
+
+[01:19:29] Harry Braun:  
+And you'll put probably 10 million Americans to work.
 
 [01:19:37] Art Bell:  
 All right. What about the oil companies?

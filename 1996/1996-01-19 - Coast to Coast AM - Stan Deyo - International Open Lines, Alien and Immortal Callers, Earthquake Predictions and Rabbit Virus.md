@@ -581,10 +581,16 @@ We have a little wind about 35 kilometers an hour, which is about 20 miles per h
 How much at this time of year? How much daylight are you getting every day?
 
 [00:56:20] Caller 6:  
-Well, it's all it's basically dark. It's dark right now in the summertime, though it's very nice up here.
+Well, it's all it's basically dark. It's dark right now. In the summertime, though, it's very nice up here.
 
 [00:56:27] Art Bell:  
-Well, wait a minute, wait a minute, wait a minute, hold it, hold it. When you say basically dark, you mean dark 24 hours a day?
+Well, when you-
+
+[00:56:27] Caller 6:  
+I never got up here until-
+
+[00:56:28] Art Bell:  
+Wait a minute, wait a minute, wait a minute, hold it, hold it. When you say basically dark, you mean dark 24 hours a day?
 
 [00:56:36] Caller 6:  
 Yeah, it doesn't. Well, it's not really, really totally dark. You can see, you can see the red horizon to the south of us.

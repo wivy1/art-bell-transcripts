@@ -1307,10 +1307,10 @@ And be running your power systems that way, and then relaying it back across the
 Okay, caller. Anything else?
 
 [01:47:46] Caller 1 (Scott):  
-It. Oh, yeah, but that wouldn't solve the like electromagnetic pulse situation. You know what I mean? The way you're describing
+It. Oh, yeah, but that wouldn't solve the like electromagnetic pulse situation. You know what I mean? The way he's describing that.
 
 [01:47:52] Art Bell:  
-That. No, well, these are very different things we're talking about. If an electromagnetic pulse occurred, when the pillar or space elevator was built, that would be tragic indeed.
+No, well, these are very different things we're talking about. If an electromagnetic pulse occurred, when the pillar or space elevator was built, that would be tragic indeed.
 
 [01:48:07] William R. Forstchen:  
 Yes, it would be. It would take it out.

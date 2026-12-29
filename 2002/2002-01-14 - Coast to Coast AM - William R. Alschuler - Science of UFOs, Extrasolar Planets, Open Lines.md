@@ -1323,7 +1323,13 @@ Oh well, gee, I have not had him on yet, but maybe you could put in a word for m
 I'll give it a try.
 
 [01:20:09] Art Bell:  
-So it would look at every all the spectrum and look for, I suppose, as in radio, anything that seemed not natural.
+So it would look at every- all the spectrum-
+
+[01:20:13] William R. Alschuler:  
+Right.
+
+[01:20:13] Art Bell:  
+And look for, I suppose, as in radio, anything that seemed not natural.
 
 [01:20:20] William R. Alschuler:  
 Right, and the assumption is that people who would send light messages would do so using lasers because they are extremely intense. They're very narrow in frequency, and they can be focused extremely well. So that all of those things working together make them a pretty efficient way of sending a message.

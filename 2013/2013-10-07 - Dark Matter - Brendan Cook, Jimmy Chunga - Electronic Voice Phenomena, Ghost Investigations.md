@@ -1307,22 +1307,34 @@ Do you want to explain that?
 I just. I don't know if I should. You know, I'll be as vague as I can without violating the privacy of the family. The father of the family suffered a violent death. Was found out on the street with a bullet in his head. Police ruled it a suicide. They don't feel it's a suicide. They said he had, you know, no pun intended. He had some personal demons, and shortly after his death, that's when the paranormal problems started happening with the family. They thought it was attached to the house they were in, so they moved, and it kept happening. And now they're in a new location. The kids are, you know, this this the daughter of the man who was killed. She has her own children now, and they're all mortified in this house. I have two hours of interviews of these people just sobbing and begging for help. And you know, Brendan was in the master bedroom of you know where this woman sleeps, and had objects thrown at him. We have, and this is the real giveaway here. Brendan, who you've known for years, Art, came to me and said, "I want to get the hell out of here."
 
 [01:31:24] Brendan Cook:  
-I did, and here's the reason because Art and we've talked about this, and we can talk about it later. EVP is not normally heard at the time. I mean, it's not when you record this. It's not normally heard. You go back and you listen. Recorded on
+I did, and here's the reason because Art and we've talked about this, and we can talk about it later. EVP is not normally heard at the time. I mean, it's not when you record this. It's not normally heard. You go back and you listen.
 
 [01:31:43] Jimmy Chunga:  
-Frequencies, the
+It's recorded on frequencies the ear can't-
+
+[01:31:44] Art Bell:  
+You-
 
 [01:31:44] Brendan Cook:  
-Ear camp. Yeah, you don't
+Yeah.
 
 [01:31:45] Art Bell:  
-You don't hear it in real time.
+Yeah, you don't hear it in real time, in other words.
 
 [01:31:47] Brendan Cook:  
-Exactly,
+Exactly.
+
+[01:31:47] Jimmy Chunga:  
+No.
 
 [01:31:48] Brendan Cook:  
-You listen to hours of tape, and then you might get one word, and that's it.
+You listen to hours of tape, and then you might-
+
+[01:31:51] Art Bell:  
+Right.
+
+[01:31:51] Brendan Cook:  
+Get one word, and that's it.
 
 [01:31:53] Art Bell:  
 Right.

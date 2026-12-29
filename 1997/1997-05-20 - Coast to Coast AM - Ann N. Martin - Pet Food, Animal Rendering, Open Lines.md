@@ -1315,13 +1315,22 @@ Because in a lot of cases, to be fair to them, according to Ann, the pet food pr
 Yeah, yeah.
 
 [01:10:50] Ann N. Martin:  
-Any ideas, veterinarians? I have often, well, I have questioned a number of labs to see if I could have these foods tested as to the sources of protein used in them. But up until six months ago, and I haven't contacted them since. There are no testing methods to ascertain the source of protein other than DNA, and to do that, very expensive. Very expensive. It's expensive, and apparently, as of that time, they didn't have markers.
+Any ideas, veterinarians? I have often, well, I have questioned a number of labs to see if I could have these foods tested as to the sources of protein used in them. But up until six months ago, and I haven't contacted them since. There are no testing methods to ascertain the source of protein other than DNA, and to do that-
+
+[01:11:16] Art Bell:  
+Very expensive.
+
+[01:11:17] Caller 7 (Kathy):  
+Very expensive.
+
+[01:11:18] Ann N. Martin:  
+It's expensive, and apparently, as of that time, they didn't have markers.
 
 [01:11:22] Art Bell:  
-Well, maybe you know, maybe now we can do that. Maybe we can push a little bit and get somebody to do that. Maybe the
+Well, maybe you know, maybe now we can do that. Maybe we can push a little bit and get somebody to do that and find out.
 
-[01:11:27] Ann N. Martin:  
-Pet food companies should.
+[01:11:28] Ann N. Martin:  
+Maybe the pet food companies should.
 
 [01:11:29] Caller 7 (Kathy):  
 Yeah. How about now? Most most bigger cities do have local zoos and whatnot, and the zoos are getting animals. You know, a lot of the meat isn't cooked. The big cats, for instance, eat raw meat.

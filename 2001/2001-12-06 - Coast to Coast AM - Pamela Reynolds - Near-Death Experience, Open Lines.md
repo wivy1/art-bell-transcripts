@@ -2789,7 +2789,13 @@ I would, yeah, I would have told you the same thing. Oh God, you've got to tell!
 Well, and not only on a spiritual level, but again, on a medical level. Why did my brain store this information? How did it store it, and how did it keep it when there was no activity? If we solve that problem, we open the door to all kinds of healing techniques, from Parkinson's to Alzheimer's to epilepsy.
 
 [02:00:28] Art Bell:  
-You know, somebody, you name it. Somebody might say, "Well, look, you had this experience when you were either on the way out or on the way back." But that cannot possibly explain your ability to document what went on during the whole operation when your brain was gone,
+You know, somebody-
+
+[02:00:29] Pamela Reynolds:  
+You name it.
+
+[02:00:30] Art Bell:  
+Somebody might say, "Well, look, you had this experience when you were either on the way out or on the way back." But that cannot possibly explain your ability to document what went on during the whole operation when your brain was gone,
 
 [02:00:47] Pamela Reynolds:  
 Precisely.

@@ -1542,10 +1542,16 @@ Good. Do you have a question?
 Yes, I do have a question. You know, when you're talking about these kinds of technologies, there's a there's this lingering question that I've heard from many other scientists that there's a delta T involved. There's a change in time that when you use these zero point energies or whatever you want to call them, that you might be speeding up time around the area that you're using those technologies, and that might actually speed up the time that the sun has the ability to use energy that we're speeding up the time of energy in the sun that it might burn out.
 
 [02:20:23] Art Bell:  
-Boy, I don't know about that. I, you know, too
+Boy, I don't know about that. I, you know, that-
 
-[02:20:26] Caller 6:  
-Quickly. Well, well, it's just this delta t concept is that we're speeding up time around the local area and that that might burn out the sun too quickly and that might be a very obviously you know what I mean.
+[02:20:25] Caller 6:  
+Too quickly. Well-
+
+[02:20:27] Art Bell:  
+We-
+
+[02:20:27] Caller 6:  
+Well, it's just this delta T concept is that we're speeding up time around the local area and that that might burn out the sun too quickly and that might be a very obviously you know what I mean.
 
 [02:20:43] Art Bell:  
 A not a bad thing. Burning out the sun would be a bad thing. I, I, but I think the question about time is nevertheless a good one.

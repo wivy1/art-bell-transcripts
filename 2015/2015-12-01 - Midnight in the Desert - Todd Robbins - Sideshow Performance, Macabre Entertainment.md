@@ -1883,6 +1883,12 @@ Right.
 [02:12:39] Todd Robbins:  
 And it causes skin effect, and you can light up neon tubes in the hands, and sparks jump from the fingertips and stuff like that, and I often would bring someone up from the audience and have, and they would you know and someone would hold a coin, he touch it, he get a big shock, and I got one guy up and he just held it there, and it was arcing like crazy in his finger, and I turned him, I said, "You're an electrician, aren't you?" He goes, "Yep."
 
+[02:13:00] Art Bell:  
+Uh-huh.
+
+[02:13:00] Todd Robbins:  
+Okay.
+
 [02:13:01] Art Bell:  
 Well, this-
 

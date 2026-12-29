@@ -1894,10 +1894,7 @@ Right. So I ran as fast as I could, and I arrived to find my neighbors standing 
 So I had traversed the block naked, huh?
 
 [01:32:27] Jane Bell:  
-Yes. You took your nightclothes off and left that way.
-
-[01:32:34] Jane Bell:  
-So I had to walk you back.
+Yes. You took your nightclothes off and left that way. So I had to walk you back.
 
 [01:32:35] Art Bell:  
 There are some things I think that are better not remembered that our brain blocks out, you know, and I don't remember that.
@@ -2419,6 +2416,9 @@ Thank you.
 
 [01:44:20] Caller 35 (Danielle):  
 Now, you know, I was thinking. You seem to have done such a fine job in raising your son. If you had one piece of advice for young mothers today, what would it be?
+
+[01:44:29] Art Bell:  
+Hmm.
 
 [01:44:30] Caller 35 (Danielle):  
 And also, is there anything in your past to indicate that you've been abducted by aliens and implanted with alien seeds?
@@ -3834,10 +3834,10 @@ Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1
 Well, once again, here I am, and we're going to scoot back to our caller with reference to this car that appears to have fallen from the sky, or at least that is the story. Somebody just wrote me a fax and said the '50s vintage automobile that fell on Wilmington just has to be an Oldsmobile Rocket 88. I don't know about that, but it is. What are people saying? I mean, do they identify the kind of car at all, or-
 
 [02:32:17] Caller 56:  
-These things are just a '50s car? Everyone has a different story. Obviously, you know, when people tell one person, it turns into another car. I've heard primarily a Chevy.
+They say it's just a '50s car. Everyone has a different story. Obviously, you know, when people tell one person, it turns into another car. I've heard primarily a Chevy.
 
 [02:32:27] Art Bell:  
-Some figures, probably a '57 Chevy.
+Figures. Probably a '57 Chevy.
 
 [02:32:29] Caller 56:  
 More than likely, yeah. But as I had mentioned, where it happened at is down at the shipping docks.
@@ -4242,10 +4242,7 @@ Oh, of course, of course. And let's see here. I wanted to know, have you ever he
 That is a familiar name.
 
 [02:44:06] Caller 62 (Pat):  
-Yeah, he's the one that started me on late-night radio, and when I was young and impressionable.
-
-[02:44:12] Caller 62 (Pat):  
-And now that I've just turned 40, I-
+Yeah, he's the one that started me on late-night radio, and when I was young and impressionable. And now that I've just turned 40, I-
 
 [02:44:16] Art Bell:  
 Well, you're still young and impressionable.
@@ -4837,6 +4834,9 @@ It's true.
 
 [03:04:07] Caller 72 (Chuck):  
 Ah, okay. Well, thank you very much.
+
+[03:04:09] Art Bell:  
+Right.
 
 [03:04:09] Caller 72 (Chuck):  
 You might get a chance to see that sometime.

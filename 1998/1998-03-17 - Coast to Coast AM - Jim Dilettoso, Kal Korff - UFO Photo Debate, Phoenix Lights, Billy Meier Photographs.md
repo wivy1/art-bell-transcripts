@@ -374,10 +374,16 @@ That's not the series we're talking about. I am confused, but I would just like 
 Good question.
 
 [00:31:39] Kal Korff:  
-It's a valid question, and again, I've already answered it, but I'll be happy to repeat it, Jim. If your lens is jammed, just a hair short of infinity, 1/32 of an inch, the object has to be at least 50 feet away or 4 to 6 feet away to be in focus. Yes or no? Art, you'd have to look up the footnotes. I'm sorry, I don't have them handy,
+It's a valid question, and again, I've already answered it, but I'll be happy to repeat it, Jim. If your lens is jammed, just a hair short of infinity, 1/32 of an inch, the object has to be at least 50 feet away or 4 to 6 feet away to be in focus. Yes or no? Art, you'd have to look up the footnotes. I'm sorry, I don't have them handy, but-
 
 [00:32:01] Jim Dilettoso:  
-But exactly to measure the edges for its quality of focus and determine its degree of in focus and out of focus and determine that it's a small model. It's a simple question.
+Exactly to measure the edges
+
+[00:32:06] Kal Korff:  
+It has nothing to do-
+
+[00:32:06] Jim Dilettoso:  
+for its quality of focus and determine its degree of in focus and out of focus and determine that it's a small model. It's a simple question.
 
 [00:32:14] Art Bell:  
 Okay, that is a fair question.
@@ -854,13 +860,13 @@ Jim, please don't.
 All right, Jim, give him a chance to respond.
 
 [01:13:06] Kal Korff:  
-Please, don't. Yeah, thank you, Art. You know, whatever Tony Ortega wrote and what those people said about you, Jim, I had nothing to do with that. Okay, in fact, I was shocked to find out that Ken Dinwiddie of De Anza Systems even went on record because he had turned down numerous interviews, and I was shocked to find out that he validated what I had quoted in my book about you.
+Please, don't. Yeah, thank you, Art. You know, whatever Tony Ortega wrote and what those people said about you, Jim, I had nothing to do with that. Okay, in fact, I was shocked to find out that Ken Dinwiddie of De Anza Systems even went on record because he had turned down numerous interviews, and I was shocked to find out that he validated what I had quoted him in my book about you.
 
 [01:13:31] Jim Dilettoso:  
 Why were you shocked?
 
-[01:13:33] Kal Korff:  
-Jim, let me finish. I am all for the scientific study of UFO reports. Okay, I'm for that. I have seen something that I still can't explain. I'm fairly familiar with a lot of what flies in the air, and I'm still stumped years later. And you know, I'm trying to get to the truth, and that's why I want to. You know, I'm not going to go ahead and write another Meier book. I'm going to go ahead and try to focus my efforts, working with a small group of people, to go ahead and try to put pressure on the government through the media and in correspondence with them to say, hey, you've you all the records are not declassified on UFOs. Can we, you know, reach some compromise and try to go ahead and get that information. The CIA, for example.
+[01:13:32] Kal Korff:  
+And I- Jim, let me finish. I am all for the scientific study of UFO reports. Okay, I'm for that. I have seen something that I still can't explain. I'm fairly familiar with a lot of what flies in the air, and I'm still stumped years later. And you know, I'm trying to get to the truth, and that's why I want to. You know, I'm not going to go ahead and write another Meier book. I'm going to go ahead and try to focus my efforts, working with a small group of people, to go ahead and try to put pressure on the government through the media and in correspondence with them to say, hey, you've you all the records are not declassified on UFOs. Can we, you know, reach some compromise and try to go ahead and get that information. The CIA, for example.
 
 [01:14:20] Jim Dilettoso:  
 But how get you lying on other Jim?

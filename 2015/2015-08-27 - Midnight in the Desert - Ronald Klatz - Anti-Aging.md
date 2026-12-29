@@ -47,7 +47,13 @@ Vitamin E.
 FBI was raiding health food joints. All kinds of things were going on.
 
 [00:08:36] Ronald Klatz:  
-Oh yeah, yeah, you know, guns drawn, people led away in handcuffs. So it was a pretty dark age.
+Oh yeah, yeah, you know, guns drawn.
+
+[00:08:41] Art Bell:  
+Yep.
+
+[00:08:41] Ronald Klatz:  
+People led away in handcuffs. So it was a pretty dark age.
 
 [00:08:45] Art Bell:  
 I know those vitamins are dangerous. You've got to go in

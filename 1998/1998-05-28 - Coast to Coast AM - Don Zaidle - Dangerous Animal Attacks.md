@@ -1589,7 +1589,7 @@ $25 plus shipping. All right, and that applies same price if they buy it from yo
 Yes.
 
 [01:42:08] Art Bell:  
-Okay, so they can get it one of two ways. But if they call your number, they get an autographed copy.
+Okay, so they can get it one of two ways. But if they call your number, they get an autographed copy. I'm betting most-
 
 [01:42:13] Don Zaidle:  
 Yes, exactly. Calling the other number, they get just the book without a chicken scratch in it.
@@ -2153,7 +2153,7 @@ I am not. Damn it.
 We're not herbivores. We're not. We're not carnivores.
 
 [02:17:47] Don Zaidle:  
-Look, if you take a true carnivore, probably one of the closest things to a true carnivore on the planet, other than some of the that the ocean going mammals and course, is the polar bear. A polar bear would starve to death chained to a salad bar, for the simple reason that his metabolism cannot turn vegetable matter into the resources his body needs. Period. Biology precludes eating outside of your food service classification that your body needs. It's just that simple. You could you can turn a cow loose in a meat market, and it will starve to death. You know, even if it chose to eat the meat, its digestive system is not set up to process it. Our digestive system, whether by design or accident, is set up to process damn near anything.
+Look, if you take a true carnivore, probably one of the closest things to a true carnivore on the planet, other than some of the ocean-going mammals and fish, of course, is the polar bear. A polar bear would starve to death chained to a salad bar, for the simple reason that his metabolism cannot turn vegetable matter into the resources his body needs. Period. Biology precludes eating outside of your food service classification that your body needs. It's just that simple. You could you can turn a cow loose in a meat market, and it will starve to death. You know, even if it chose to eat the meat, its digestive system is not set up to process it. Our digestive system, whether by design or accident, is set up to process damn near anything.
 
 [02:18:52] Art Bell:  
 Well, you know they'll tell little horror stories about people when they're cut open in after death. You know they'll find five pounds of undigested something or another in there.

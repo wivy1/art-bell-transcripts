@@ -101,10 +101,10 @@ Well, I haven't found anybody who said that the horses eat caterpillars either, 
 That's right.
 
 [00:15:44] Linda Moulton Howe:  
-If the enzymes are there, it might indicate they're looking in the right-
+If the enzymes are there, it might indicate that there-
 
 [00:15:48] Art Bell:  
-Area.
+They're looking in the right area.
 
 [00:15:49] Linda Moulton Howe:  
 That they're looking in the right area of cyanide, but just exactly what was the source and how in the world did it get into all of these mares?

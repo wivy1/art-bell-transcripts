@@ -202,7 +202,13 @@ That's a perspective on how Carl views planet Earth, you know, right now. Saying
 Specifically of Cydonia, of
 
 [00:17:57] Richard C. Hoagland:  
-Cydonia and Jackson, who was stunned because he was giving this kind of supercilious, humph, humph. Yeah, we got a face in the parking lot, and that's our station manager. He said, "Dr. Sagan, you're not serious." And Sagan said, in that kind of wry way he has, "I could be wrong." Now, what I am asking everyone tonight to think about is what has changed in the last 13 years. Carl Sagan has been maintaining that this is nonsense, this is idiocy, this is lunacy, this is you know seeing faces in potato chips, you know Richard Nixon on eggplant, all the demeaning spurs against both science and character and the usual. Suddenly, within days of our press conference in Washington, Carl Sagan is now saying publicly that he could be wrong on this issue, and Dick Hoagland might be right.
+Cydonia and Jackson, who was stunned because he was giving this kind of supercilious, humph, humph. Yeah, we got a face in the parking lot, and that's our station manager. He said, "Dr. Sagan, you're not serious." And Sagan said, in that kind of wry way he has, "I could be wrong." Now, what I am asking everyone tonight to think about is what has changed in the last 13 years. Carl Sagan has been maintaining that this is nonsense, this is idiocy, this is lunacy, this is you know seeing faces in potato chips, you know Richard Nixon on eggplant,
+
+[00:18:31] Art Bell:  
+Mm-hmm.
+
+[00:18:32] Richard C. Hoagland:  
+all the demeaning spurs against both science and character and the usual. Suddenly, within days of our press conference in Washington, Carl Sagan is now saying publicly that he could be wrong on this issue, and Dick Hoagland might be right.
 
 [00:18:50] Art Bell:  
 All right, Dick Hoagland, hold it right there for just a moment. We'll be right back to you. So that's what happened on KABC some days ago. I would ask what has changed in the last half year or so. The dominoes are beginning to clearly fall. I wonder what direction they're headed in. We'll be back.

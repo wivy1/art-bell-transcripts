@@ -2348,10 +2348,10 @@ Well, I would have assumed so. Maybe this thing has the ability to target what t
 What would be the maximum speed with rocket power that any object could obtain underwater? I never even thought to consider that. Have you?
 
 [02:50:42] Caller 14 (Ross):  
-Well, no. I would imagine it wouldn't be as fast as it in the air because of resistance. But I would say probably talking, you know, it may well go a couple hundred miles, maybe more. But you know, it certainly opens up the line of thinking for underwater, you know, unidentified objects, because
+Well, no. I would imagine it wouldn't be as fast as it in the air because of resistance. But I would say probably talking, you know, it may well go a couple hundred miles, maybe more. But you know, it certainly opens up the line of thinking for underwater, you know, unidentified objects, because a missile underwater-
 
 [02:51:01] Art Bell:  
-A missile underwater. Boy, oh boy, oh boy! What an incredible report! And you got that 20 minutes ago, huh?
+Boy, oh boy, oh boy! What an incredible report! And you got that 20 minutes ago, huh?
 
 [02:51:07] Caller 14 (Ross):  
 That's right. It was on the air.

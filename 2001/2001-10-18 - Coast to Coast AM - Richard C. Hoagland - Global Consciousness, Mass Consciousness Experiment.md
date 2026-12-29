@@ -415,10 +415,22 @@ But how would you go about measuring the global mind?
 That was the big, big MacGuffin, as Hitchcock used to say. What they finally decided to do, and it apparently was based out of a project at Princeton, that Nelson was running, called PEAR, P-E-A-R, which is an acronym that stands for something which I don't remember at the moment.
 
 [00:59:13] Art Bell:  
-Oh, I have the PEAR software here, as you know, where you affect a random number generator on your PC.
+Oh, I have the PEAR software here, as you know, where you
+
+[00:59:17] Richard C. Hoagland:  
+Ah!
+
+[00:59:17] Art Bell:  
+affect a random number generator on your PC.
 
 [00:59:20] Richard C. Hoagland:  
-That's how it started, because this guy is behind that software.
+That's how it started.
+
+[00:59:21] Art Bell:  
+And it works.
+
+[00:59:21] Richard C. Hoagland:  
+Because this guy is behind that software.
 
 [00:59:24] Art Bell:  
 It works. It works, Richard. It'll scare you to death. I don't know if you've got a copy of the program. If you don't, I'll get it.

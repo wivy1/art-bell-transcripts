@@ -405,7 +405,13 @@ I know.
 Well, will it?
 
 [00:32:40] Art Bell:  
-I don't know. I mean, potentially, I guess it could. But if you were announcing this, you would say things like, "It's going to cure Alzheimer's," right? Cure cancer. You and cancer, yeah, sure. You'd
+I don't know. I mean, potentially, I guess it could. But if you were announcing this, you would say things like, "It's going to cure Alzheimer's and diabetes."
+
+[00:32:49] Caller 6 (Barb):  
+Right. Cure cancer.
+
+[00:32:51] Art Bell:  
+You- and cancer, yeah, sure. You'd-
 
 [00:32:52] Caller 6 (Barb):  
 Cancer. It's going to cure cancer. Well, the thing is,

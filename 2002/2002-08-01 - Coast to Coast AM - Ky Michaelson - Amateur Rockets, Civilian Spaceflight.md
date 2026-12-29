@@ -1430,10 +1430,10 @@ Wait, you were out where?
 In the Black Rock Desert.
 
 [01:32:49] Art Bell:  
-Black Rock
+Black Rock Desert.
 
-[01:32:49] Ky Michaelson:  
-Desert. Yeah, we're fully licensed to do that right now, and we were out there, and we had a tremendous amount of problems with the weather out there. And unfortunately, my mother passed away that Saturday, and so we came back and we're rescheduling again now.
+[01:32:50] Ky Michaelson:  
+Yeah, we're fully licensed to do that right now, and we were out there, and we had a tremendous amount of problems with the weather out there. And unfortunately, my mother passed away that Saturday, and so we came back and we're rescheduling again now.
 
 [01:33:04] Art Bell:  
 All right. Well, how big a rocket is this?

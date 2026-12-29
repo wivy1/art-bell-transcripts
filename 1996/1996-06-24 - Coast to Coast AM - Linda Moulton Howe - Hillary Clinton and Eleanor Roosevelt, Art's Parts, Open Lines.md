@@ -2159,10 +2159,10 @@ Well, if 80% of them are gone, and I believe that is an accurate figure, that wo
 That is serious, and I'm not saying it isn't. But like anything else, I believe that that in nature there are cycles,
 
 [01:51:31] Art Bell:  
-And
+Mm-hmm.
 
-[01:51:32] Caller 34 (Rich):  
-Different species have problems. Now there have already been some cases of bees that have literally fought back and cut the heads off of the mites, and this has the beekeepers all over the world scrambling. This is somewhere, I believe, the United States, to find out why this is occurring. I know it's becoming somewhat resistant. So, as far as I'm concerned, I think it's only a matter of time until, you know, they develop something, maybe a stronger strain of bee, and that you know they can fight back against this. And eventually, just like you see in many areas where you know turkeys and deer and other animals,
+[01:51:31] Caller 34 (Rich):  
+And different species have problems. Now there have already been some cases of bees that have literally fought back and cut the heads off of the mites, and this has the beekeepers all over the world scrambling. This is somewhere, I believe, the United States, to find out why this is occurring. I know it's becoming somewhat resistant. So, as far as I'm concerned, I think it's only a matter of time until, you know, they develop something, maybe a stronger strain of bee, and that you know they can fight back against this. And eventually, just like you see in many areas where you know turkeys and deer and other animals,
 
 [01:52:10] Art Bell:  
 Yes. But in the meantime, aren't honeybees responsible for a great deal of the pollination that goes on?

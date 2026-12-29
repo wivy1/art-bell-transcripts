@@ -145,19 +145,25 @@ You're absolutely right, and I would love to ask Malachi.
 But it is, it is something that would take an ordinary individual right back. That-
 
 [00:20:57] Art Bell:  
-Well, you know what? I didn't even bring it up with Malachi. I mean, here he is, a Catholic priest, and you would think normally you could-I guess you could ask a question like that-but you would certainly presume the answer would be, "Oh, Art, how can you ask somebody like me a question like that?" But maybe the answer's changed officially now. That's incredible. All
+Well, you know what? I didn't even bring it up with Malachi. I mean, here he is, a Catholic priest, and you would think normally you could-I guess you could ask a question like that-but you would certainly presume the answer would be, "Oh, Art, how can you ask somebody like me a question like that?"
+
+[00:21:13] Caller 2 (Tim):  
+Mm-hmm.
+
+[00:21:14] Art Bell:  
+But maybe the answer's changed officially now. That's incredible. All right, thanks.
 
 [00:21:18] Caller 2 (Tim):  
-Right, thanks,
+Thank you.
 
 [00:21:18] Art Bell:  
-Thanks, my friend.
+Thank you, my friend. I'll look forward to it.
 
-[00:21:19] Caller 2 (Tim):  
-I'll look forward to it. Okay,
+[00:21:20] Caller 2 (Tim):  
+Okay, bye-bye.
 
-[00:21:20] Art Bell:  
-Bye, bye. See you later. All right, well, I'll read it to you when we get it.
+[00:21:21] Art Bell:  
+See you later. All right, well, I'll read it to you when we get it.
 
 [00:22:53] Art Bell:  
 Good morning, everybody. Well, I'm still not clear, but here from Florida is a fax on St. Pete and what's going on there-the St. Pete riot. Art, it seems a motorist attempted to run over the officer, who then shot him. The officer was almost run over, then shot him. I would have a number of questions about this as well. Why would the officer, in a traffic stop, be in front of the car? He shouldn't be. Shouldn't have been. Can't imagine why he would have been. It does clear up, though, why the guy was shot. Now, if he tried, whatever the circumstance, if this guy tried to kill a cop, then all bets are off. It's that simple. I mean, that is attempted murder, and you defend yourself with lethal force. Period. So, if this was an you know an intentional attempt to murder, then the officer did exactly what the officer was supposed to do. He drew his gun and defended his life. But it still sounds weird. The officer should not have been in front of the car, and I can only assume it's in front because the story says the car lurched forward. So this is far from clear. East of the Rockies, you're on the air. Good morning.
@@ -1285,10 +1291,22 @@ Yes.
 And that that belief is compatible with Christian faith.
 
 [01:10:47] Caller 19:  
-Yeah. And
+Yeah.
 
-[01:10:48] Art Bell:  
-It goes on. Wait, wait a minute, sir. Hold on, sir. Okay, sir. It goes on to say the pope's statement breaks new ground by acknowledging the validity of the theory of the physical evolution of man and other species through natural selection and hereditary adaptation. So they apparently had not heard what you had heard.
+[01:10:49] Art Bell:  
+And it goes on.
+
+[01:10:49] Caller 19:  
+What people don't understand about the-
+
+[01:10:50] Art Bell:  
+Wait, wait a minute, sir. Hold on, sir.
+
+[01:10:51] Caller 19:  
+Oh, okay, I'm sorry.
+
+[01:10:52] Art Bell:  
+It goes on to say the pope's statement breaks new ground by acknowledging the validity of the theory of the physical evolution of man and other species through natural selection and hereditary adaptation. So they apparently had not heard what you had heard.
 
 [01:11:07] Caller 19:  
 Well, there's the Pontifical Council on Science that has been looking into this now for some time.

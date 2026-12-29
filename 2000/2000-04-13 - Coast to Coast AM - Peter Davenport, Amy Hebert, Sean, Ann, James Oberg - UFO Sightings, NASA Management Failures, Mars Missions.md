@@ -245,7 +245,13 @@ Mm-hmm. Yes, that was shot. From what I gather, the original footage. What it wa
 Yes.
 
 [00:13:06] Amy Hebert:  
-And the spectators and people around there that the people they were interviewing started pointing, and they said, "Oh, look!" And as the fireball was coming down, about to crash into the earth, and the cameraman swung his camera around, and he got the footage.
+And the spectators and people around there that the people they were interviewing started pointing, and they said, "Oh, look!" And as the fireball was coming down, about to crash into the earth, and the cameraman swung his camera around,
+
+[00:13:17] Art Bell:  
+Holy smokes!
+
+[00:13:18] Amy Hebert:  
+And he got the footage.
 
 [00:13:19] Art Bell:  
 Oh, this is very clear. I mean,
@@ -1100,7 +1106,13 @@ It was a great success, and there were a lot of things done right. The program m
 Nobody told us about that. I never heard that from Donna Shirley.
 
 [01:05:18] James Oberg:  
-Well, she's not talking about it now, and she's been- people been saying those kind of things. But this culture, this NASA can-do culture, people who are used to doing miracles, who are used to doing things that no one on this planet has ever done before, and to some degree, if you don't have enough judgment, real world judgment, and just experience in the world, and the bruises and the black eyes and the broken bones of that life gives you, you think you can do more than you can. Especially when some people at NASA get the feeling that they're the smartest people in the world. They say that we get the smartest people in the world working for us. Well, duh. Why were you so stupid?
+Well, she's not talking about it now, and she's been- people been saying those kind of things. But this culture, this NASA can-do culture, people who are used to doing miracles, who are used to doing things that no one on this planet has ever done before, and to some degree, if you don't have enough judgment, real world judgment, and just experience in the world, and the bruises and the black eyes and the broken bones of that life gives you, you think you can do more than you can. Especially when some people at NASA get the feeling that they're the smartest people in the world. They say that we get the smartest people in the world working for us. Well, duh.
+
+[01:06:00] Art Bell:  
+Yeah.
+
+[01:06:01] James Oberg:  
+You know, why were you so stupid?
 
 [01:06:03] Art Bell:  
 A lot of people right now are talking about a division between NASA and JPL, almost a almost an open warfare between the two. Do you believe there to be anything to that?

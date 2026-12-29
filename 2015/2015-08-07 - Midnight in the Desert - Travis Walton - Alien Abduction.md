@@ -738,7 +738,13 @@ It's new research. Yes.
 When was this outed?
 
 [01:05:16] Travis Walton:  
-This was discovered in an expedition overseen by Ben Hansen. He was the host of the TV series Fact or Faked, a former FBI agent. He oversaw an expedition back there, and we were able to check that this accelerated growth, which we were aware of from going way back, but we didn't know it was directional until this last year, when we were able to get a complete cross section of the trees. And this high radiation was detected with Geiger counters on the men's hard hats during the search, and also, when I exited the truck, I left the door open, and the crewman that was in the open doorway was Ken Peterson, and his right arm, this arm towards the open door, has recently been diagnosed with skin cancer, which again is
+This was discovered in an expedition overseen by Ben Hansen. He was the host of the TV series Fact or Faked, a former FBI agent. He oversaw an expedition back there, and we were able to check that this accelerated growth, which we were aware of from going way back, but we didn't know it was directional until this last year, when we were able to get a complete cross section of the trees. And this high radiation was detected with Geiger counters on the men's hard hats during the search, and also, when I exited the truck, I left the door open, and the crewman that was in the open doorway was Ken Peterson, and his right arm, this arm towards the open door, has recently been diagnosed with skin cancer.
+
+[01:06:18] Art Bell:  
+Oh.
+
+[01:06:19] Travis Walton:  
+Which again is-
 
 [01:06:21] Art Bell:  
 Sign of maybe radiation, yeah,

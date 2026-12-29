@@ -746,10 +746,10 @@ That is annoying. I mean, it's annoying, not not just on this story, Richard, bu
 On many stories, and look, I remember I learned my journalism. You know that hat I wear at the knee of Walter Cronkite, the most trusted man in America for a reason. And the press now is not the press of then. If you could imagine that an agency could simply cancel a press conference on an earth-shaking story like this, and nobody would ask what the hell is going on, and all the folks that we kind of polled today through various sources, all the space reporters, all the guys that work the space beat, to a man, bought the NASA story that because of all the leaks, they didn't have to do anything. That's unconscionable for a real reporter to buy that malarkey.
 
 [00:32:53] Art Bell:  
-Well, it sure is. I, you know, I don't know what else to say. It's the whole thing. Because
+Well, it sure is. I, you know, I don't know what else to say. It's the whole thing-
 
 [00:32:59] Richard C. Hoagland:  
-It's real. It's not the way a reporter's supposed to operate. You're supposed to say.
+Because it's real. It's not the way a reporter's supposed to operate. You're supposed to say.
 
 [00:33:03] Art Bell:  
 Well, how would the once great American press, the independent snarly pit bull press, get so co opted, Richard?
@@ -1279,10 +1279,10 @@ Well, what good is a nuclear weapon against a terrorist group? That's the point.
 I don't think politically there could be any other response, and if and and what would you suggest there could be other than that?
 
 [01:04:15] Harvey Wasserman:  
-Well, a tactical nuclear weapon is just a
+Well, a tactical nuclear weapon is just a dirtier, bigger-
 
 [01:04:18] Art Bell:  
-Dirty. You've said that. No, now tell me, if we were attacked biologically and millions of people in the USA died, how would you respond?
+I know. You've said that. Now, tell me, if we were attacked biologically and millions of people in the USA died, how would you respond?
 
 [01:04:26] Harvey Wasserman:  
 I try and find out who did it. Yeah, of course, and retaliate. But the point is that you can't. Using a tactical nuclear weapon, using a nuclear weapon of any kind, only kills more Americans in the long run. There's no reason to use a small nuclear weapon because we have weapons that are just as big without using radioactive materials. The problem is the radioactivity, and that that's why it would be so irresponsible for India or Pakistan to use a nuclear weapon.
@@ -1999,10 +1999,10 @@ Well, that's why I'm more of a pessimist than you are. If they can control thing
 Well, look look at what happened in Sacramento there, where the public owns the utility.
 
 [01:52:48] Art Bell:  
-Oh yes. In
+Oh yes.
 
 [01:52:48] Harvey Wasserman:  
-Sacramento, you know, they they and in Los Angeles where they have a public owned utility, they would they did not have these huge price hikes, and they had plenty of supply, and you know things went along swimmingly. So, and as a result of deregulation, also the crisis in California, the city of San Francisco just voted in by a three to one margin a bond issue that will put solar panels on the government buildings there. They lost. They they would they had a referendum to take over Pacific Gas and Electric and make it a public utility, and it lost by less than 600 votes, and many of those votes turned up on the bottom of the San Francisco Bay. So they're going to try and do that one again, and I think that'll pass. And we're seeing progress here. But I'm telling you, and you heard it here first, that this is going to be a gigantic financial boon. You know, listen to your ads about gold, and they're right on target. And you will soon be having ads there to invest in photovoltaics and in wind power and in fuel cells, and that is where big money is going to be made.
+In Sacramento, you know, they they and in Los Angeles where they have a public owned utility, they would they did not have these huge price hikes, and they had plenty of supply, and you know things went along swimmingly. So, and as a result of deregulation, also the crisis in California, the city of San Francisco just voted in by a three to one margin a bond issue that will put solar panels on the government buildings there. They lost. They they would they had a referendum to take over Pacific Gas and Electric and make it a public utility, and it lost by less than 600 votes, and many of those votes turned up on the bottom of the San Francisco Bay. So they're going to try and do that one again, and I think that'll pass. And we're seeing progress here. But I'm telling you, and you heard it here first, that this is going to be a gigantic financial boon. You know, listen to your ads about gold, and they're right on target. And you will soon be having ads there to invest in photovoltaics and in wind power and in fuel cells, and that is where big money is going to be made.
 
 [01:53:49] Art Bell:  
 Is going to go? You think so?
@@ -2215,13 +2215,19 @@ Well, it's not going to be one. It's going to be more than one, and there will b
 But how much?
 
 [02:05:40] Harvey Wasserman:  
-We saw that with Chernobyl. Do you mean you totally
+We saw that with Chernobyl.
+
+[02:05:43] Caller 1 (Brian):  
+See, you-
+
+[02:05:43] Harvey Wasserman:  
+And you have to-
 
 [02:05:44] Caller 1 (Brian):  
-Different things. No,
+Well, no, Chernobyl's a totally different thing. Chernobyl's a wholly-
 
-[02:05:45] Harvey Wasserman:  
-It's not because you have to understand, as you well know, that a nuclear exchange anywhere on this planet is going to put more radiation into the atmosphere than was put into the in by Chernobyl.
+[02:05:46] Harvey Wasserman:  
+No, it's not, because you have to understand, as you well know, that a nuclear exchange anywhere on this planet is going to put more radiation into the atmosphere than was put into the in by Chernobyl.
 
 [02:05:56] Art Bell:  
 Caller, I'm not an expert in this area by any means, but if indeed India and Pakistan were to exchange nuclear weapons and you know throw whatever they've got, and they were ground bursts, there'd be a hell of a lot of radiation.
@@ -2668,13 +2674,19 @@ Whether they went ahead and built them and have them stored somewhere, or said, 
 Right, and that's what worries me about tactical nuclear weapons, because somehow they're falling under the radar screen and have become acceptable, and it's just not right.
 
 [02:28:41] Art Bell:  
-That'd be the best way of sending them in, Harvey. Under the radar.
+That'd be the best way of sending them in, Harvey.
 
-[02:28:45] Harvey Wasserman:  
-Yeah, right. Well, the problem is the the fallout goes over the radar and
+[02:28:44] Harvey Wasserman:  
+Oh boy.
 
-[02:28:49] Art Bell:  
-Comes everywhere. All right. Anything else, caller?
+[02:28:44] Art Bell:  
+Under the radar.
+
+[02:28:47] Harvey Wasserman:  
+Yeah, right. Well, the problem is the fallout goes over the radar and comes everywhere.
+
+[02:28:50] Art Bell:  
+Yeah. All right. Anything else, caller?
 
 [02:28:52] Caller 4:  
 I guess that's it. Thank you very much.

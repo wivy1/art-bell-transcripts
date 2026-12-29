@@ -1226,16 +1226,19 @@ Hello.
 Hello.
 
 [01:31:15] Caller 7:  
-Yes, I'm. Well, I have a couple of questions. One is, are there any places one could go? I mean, aside from your book, obviously, which is a prime source of information, which could be considered. an official,
+Yes, I'm. Well, I have a couple of questions. One is, are there any places one could go? I mean, aside from your book, obviously, which is a prime source of information, which could be considered an official-
 
 [01:31:33] Rodney Barker:  
-Yeah,
+Yeah, I know what you're saying.
 
 [01:31:33] Caller 7:  
-Interesting
+Quote, unquote.
+
+[01:31:34] Art Bell:  
+Research on this.
 
 [01:31:34] Rodney Barker:  
-Research. Yeah, there are. I mean, if you could look in my book, it refers to a Nature article, a scientific, prestigious journal out of Britain, when it was first published about this. I cannot refer you to any information in terms of the state officials in North Carolina. There are a couple of environmental groups, foundations that are clearinghouses for information. Perhaps if you wanted to call Art's producer back, Art back at later time, I could give him those numbers. You could call them.
+Yeah, there are. I mean, if you could look in my book, it refers to a Nature article, a scientific, prestigious journal out of Britain, when it was first published about this. I cannot refer you to any information in terms of the state officials in North Carolina. There are a couple of environmental groups, foundations that are clearinghouses for information. Perhaps if you wanted to call Art's producer back, Art back at later time, I could give him those numbers. You could call them.
 
 [01:32:04] Art Bell:  
 All right. In the meantime, we've got a related article now on our website, caller. So if you have a computer, it's `www.artbell.com`. All right, Rodney, sit tight. We'll be back to you in a moment. His book And the Waters Turned to Blood. This is a very strange organism we are discussing, that unfortunately, well, is now affecting the fish, but also is beginning to affect human beings. Now you might want to stick around and listen. I'm Art Bell, and this is CBC.

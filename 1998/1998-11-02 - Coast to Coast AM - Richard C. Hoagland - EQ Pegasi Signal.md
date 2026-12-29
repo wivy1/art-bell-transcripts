@@ -869,7 +869,13 @@ And with money from, among others, Steven Spielberg, as I said, Friday. One of t
 Too many hits.
 
 [00:51:44] Richard C. Hoagland:  
-Wait a minute, guys. Too many? You mean you don't want people to know what's going on? You're not equipped to handle more than a couple of mice and a Chihuahua? And then the other thing he said was, "Well, we looked at EQ Peg, and there was nothing there but some anomalies."
+Wait a minute, guys. Too many? You mean you don't want people to know what's going on? You're not equipped
+
+[00:51:49] Art Bell:  
+Mm.
+
+[00:51:49] Richard C. Hoagland:  
+to handle more than a couple of mice and a Chihuahua? And then the other thing he said was, "Well, we looked at EQ Peg, and there was nothing there but some anomalies."
 
 [00:51:58] Art Bell:  
 Some-

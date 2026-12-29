@@ -398,7 +398,13 @@ Exactly, as I say, it took me about 15 minutes to memorize the code, so I give t
 So
 
 [00:22:20] Wayne Green:  
-When you sit down for the test, all you have to do is just write down the dots and dashes, sure, and then remember what they were. As a matter of fact, that's better than being able to actually sit there and copy the code at five words a minute, because as you want to learn it for a 13 words a minute for the next class of license, which is the general class.
+When you sit down for the test, all you have to do is just write down the dots and dashes,
+
+[00:22:24] Art Bell:  
+Sure.
+
+[00:22:24] Wayne Green:  
+and then remember what they were. As a matter of fact, that's better than being able to actually sit there and copy the code at five words a minute, because as you want to learn it for a 13 words a minute for the next class of license, which is the general class.
 
 [00:22:40] Art Bell:  
 General class.
