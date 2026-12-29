@@ -1674,8 +1674,14 @@ Yeah. Hold on. One second.
 [01:16:54] Art Bell:  
 All right. I'll stand by while you do that. Everybody, get your radio close to the phone.
 
+[01:16:58] Caller 20:  
+Hey, Art?
+
+[01:16:59] Art Bell:  
+Yes.
+
 [01:16:59] Caller 20:  
-Yes. Yeah. Nice. I'm shocked that I got through. I'm calling from New York City.
+Yeah. Nice. I'm shocked that I got through. I'm calling from New York City.
 
 [01:17:03] Art Bell:  
 All right.
@@ -1999,7 +2005,13 @@ Now, here's something that I would like to try out on my audience. Lately, when 
 I know I make international calls down to Brazil now and again. I'm married to a lady from Brazil, and she. Every once in a while, we get, you know busy signal. Our all circuits are busy. Stuff like that.
 
 [01:31:37] Art Bell:  
-Yeah, you got either a fast busy signal or an all circuits are busy. Now I've been getting that a lot lately, and that never used to happen except you know like Christmas Day or something. Mm-hmm. So I'm suspicious that that something's going on with our phone companies. I don't know what, but something's happening. Is it just that more people are using the phone? Is it the fact that we broke up the phone companies, and now the resources are divided in some way? Why would all of a sudden? I've been meaning to mention this last few days to you. I don't know if any of the rest of you have experienced this. But I've been getting that about half the time I call out now. Maybe that has something to do with our area code change here. I don't know. First-time caller line, you're on the air. Hi.
+Yeah, you got either a fast busy signal or an all circuits are busy. Now I've been getting that a lot lately, and that never used to happen except you know like Christmas Day or something.
+
+[01:31:48] Caller 22:  
+Mm-hmm.
+
+[01:31:49] Art Bell:  
+So I'm suspicious that that something's going on with our phone companies. I don't know what, but something's happening. Is it just that more people are using the phone? Is it the fact that we broke up the phone companies, and now the resources are divided in some way? Why would all of a sudden? I've been meaning to mention this last few days to you. I don't know if any of the rest of you have experienced this. But I've been getting that about half the time I call out now. Maybe that has something to do with our area code change here. I don't know. First-time caller line, you're on the air. Hi.
 
 [01:32:33] Caller 23 (Wayne):  
 Good evening, Art. How are you doing tonight?

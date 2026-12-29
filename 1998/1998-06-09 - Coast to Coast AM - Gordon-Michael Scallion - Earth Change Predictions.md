@@ -667,7 +667,7 @@ Correct.
 Yeah. All right. Hold on. We're at the bottom of the hour, and we'll be right back. Gordon-Michael Scallion is my guest. Do you hear echoes of what you've heard from other guests? I sure do. Really loud ones. I'm Art Bell, and this is Coast to Coast AM. Now, Gordon, pretty specific stuff. Like, please ask Gordon what feels are the effects of the electromagnetic pulse associated with atomic testing on the planet as a whole, and their effects on the upcoming Earth changes.
 
 [01:37:40] Gordon-Michael Scallion:  
-The anything that we do to alter the elements, and again, the elements are earth, air, wind, fire. Anything we do to change those, upsets the balance of the Earth, and will accelerate activities electromagnetically. There are so many sensitives out there who you know they're able to tell when an earthquake is going to happen or when a volcano is going to go off. We used to hear more about this about their bunions would hurt, or they get migraines. And bunions knew when a storm was coming.
+The anything that we do to alter the elements, and again, the elements are earth, air, wind, fire. Anything we do to change those, upsets the balance of the Earth, and will accelerate activities electromagnetically. There are so many sensitives out there who you know they're able to tell when an earthquake is going to happen or when a volcano is going to go off. We used to hear more about this, about people with weather, you know, their bunions would hurt, or they get migraines. And bunions knew when a storm was coming.
 
 [01:38:18] Art Bell:  
 Sure.
@@ -727,7 +727,7 @@ And so I kind of fine tune that, and you have to go in there and read excerpts f
 We also have a link up right now to `matrixinstitute.com`. So you've got, I guess, a
 
 [01:47:57] Gordon-Michael Scallion:  
-We have, we kind were kind of forced to put up eight aliases, eight addresses points to the same place. And the reason we were forced to do that is that we found that people were creating webpages and claiming they were us. And so we had to spend about three months with getting web providers to get those people off the sites and then took the Russians as a vessel. People can get there from my name. They can get there from the newsletter's name and my institute's name. `earthchanges.com` is the primary site, though.
+We have, we were kind of forced to put up eight aliases. In other words, eight addresses points to the same place. And the reason we were forced to do that is that we found that people were creating webpages and claiming they were us. And so we had to spend about three months with getting web providers to get those people off the sites and then took the Russians as a vessel. People can get there from my name. They can get there from the newsletter's name and my institute's name. `earthchanges.com` is the primary site, though.
 
 [01:48:36] Art Bell:  
 All right, I just talked to my webmaster. He's fast. He's really fast, and we now have a link to `earthchanges.com`. So if you're used to going to my website, folks, If you want to see the map, I've got a full. How big is that map?
@@ -1037,8 +1037,17 @@ Oh, Brenda, I can barely hear you. Yell at us and ask your question.
 [02:11:00] Caller 5 (Brenda):  
 Colorado, and I've listened to both of you for the last five years. My question tonight is about the children of the Blue Ray. Can you give me a little more information on that?
 
-[02:11:11] Gordon-Michael Scallion:  
-The children of the can shed a little light on that. We've talked about this, Isaac. It's so important that I put a whole chapter in my book about it.
+[02:11:11] Art Bell:  
+The children of the Blue Ray?
+
+[02:11:14] Gordon-Michael Scallion:  
+Okay, I can shed a little bit of light on that.
+
+[02:11:19] Art Bell:  
+All right.
+
+[02:11:19] Gordon-Michael Scallion:  
+We've talked about this. It's so important that I put a whole chapter in my book about it.
 
 [02:11:23] Art Bell:  
 Oh.

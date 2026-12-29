@@ -1916,13 +1916,16 @@ Yeah, yeah, I could sort of buy that. It just wasn't clearly, you know,
 [01:21:20] Art Bell:  
 Succinctly succinctly laid out for you. Yes. All right. Thank you very much. On the other hand, folks, Stan, as I said, is 80 years old, and is from the backwoods in Oregon. Has lived there all his life. Is not a complicated person. Is not a well-to-do person. And I think believes every word of what he was saying. much I will give him. But the way it was laid out, with just literally every aspect of the metaphysical and alien world, and we didn't even get to the Socorro crash and the six-fingered creatures, but he reached into sort of every metaphysical bucket that's sitting out there right now, and I guess that's what did it for me. 
 
-First-time caller line, you're on the air. Hello. Hello there. Wild card line, you're on the air. Good morning. Evening. Hello. Hello.
+First-time caller line, you're on the air. Hello. Hello there. Wild card line, you're on the air. Good morning. Evening.
 
-[01:22:21] Art Bell:  
-Yeah.
+[01:22:20] Caller 17:  
+Hello?
+
+[01:22:20] Art Bell:  
+Hello.
 
 [01:22:21] Caller 17:  
-Art?
+Yeah. Art?
 
 [01:22:22] Art Bell:  
 Yes.
@@ -2166,22 +2169,25 @@ That's right.
 I appreciate the call.
 
 [01:31:42] Caller 19:  
-Bye.
+Bye, Art.
 
 [01:31:42] Art Bell:  
-Thank you.
-
-[01:31:43] Art Bell:  
-First-time caller line, you're on the air. Hello.
+Thank you. First-time caller line, you're on the air. Hello.
 
 [01:31:46] Caller 20 (Mike):  
-Hi there. Hi. This is Mike in Oregon. Hello,
+Hi there.
+
+[01:31:46] Art Bell:  
+Hi.
+
+[01:31:47] Caller 20 (Mike):  
+This is Mike in Oregon.
 
 [01:31:48] Art Bell:  
-Mike.
+Hello, Mike.
 
 [01:31:49] Caller 20 (Mike):  
-Yeah, I wanted to make a comment on that. That's why.
+Yeah, I wanted to make a comment on that Sasquatch.
 
 [01:31:51] Art Bell:  
 Yes.

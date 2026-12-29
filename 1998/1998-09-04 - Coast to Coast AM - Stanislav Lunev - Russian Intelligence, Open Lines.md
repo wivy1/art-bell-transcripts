@@ -1034,7 +1034,13 @@ It's very difficult for me to talk about him because I found him absolutely irre
 The situation in Russia now is not good. Again, there seems to be a crisis with Yeltsin and the Duma in the parliament. And I wonder what you think will happen. How will this be resolved? Will there be a compromise? Do you think some kind of compromise, or do you think there will be more tanks firing on the parliament building?
 
 [01:18:03] Stanislav Lunev:  
-If more tanks in Moscow, it means repetition of history. You know what's going on in Russia because this country is actually is nonstop economical, industrial, political, social. Just now in very deep financial and constitutional crisis, and to predict what could be happened in Russia in the nearest time is very difficult. But usually, president and parliament they can find compromise and finally approve new cabinet of minister for Russian Federation. But if you keep in mind very strong position of main Yeltsin opponents in Russian parliament, communists, because just now the most powerful organized group inside Russian lower house, and they very strongly oppose Yeltsin candidacy for prime minister. His old buddy, Mr. Chernomyrdin. Chernomyrdin. Yes, Mr. Chernomyrdin.
+If more tanks in Moscow, it means repetition of history. You know what's going on in Russia because this country is actually is nonstop economical, industrial, political, social. Just now in very deep financial and constitutional crisis, and to predict what could be happened in Russia in the nearest time is very difficult. But usually, president and parliament they can find compromise and finally approve new cabinet of minister for Russian Federation. But if you keep in mind very strong position of main Yeltsin opponents in Russian parliament, communists, because they are just now most powerful organized group inside Russian lower house, and they very strongly oppose Yeltsin candidacy for prime minister. His old buddy, Mr. Chernomyrdin.
+
+[01:19:24] Art Bell:  
+Chernomyrdin, yes.
+
+[01:19:25] Stanislav Lunev:  
+Yes, Mr. Chernomyrdin.
 
 [01:19:28] Art Bell:  
 Well, the vote-the first vote was something like 294 to 51, or
@@ -1157,7 +1163,13 @@ Oh really?
 Yes, and you know that your government, from time to time, is really concerned about its own people and trying to assist people who are in very bad shape financially, economically. You know your welfare programs and social security benefits. So in this country, you have much more socialism that we did have it in the former Soviet Union.
 
 [01:32:27] Art Bell:  
-Yes, I understand exactly what you're saying. Do you know, of course, what MAD is, mutual assured destruction. That Russia still plans a war against the United States. What has always kept us from war is the fact that we would all kill each other mostly, and poison the planet, and commit suicide because of so many nuclear weapons. Now, if Russia still believes that it will have a war with the United States, how does it believe it will survive such a war?
+Yes, I understand exactly what you're saying. Do you- you know, of course, what MAD is, mutual assured destruction.
+
+[01:32:37] Stanislav Lunev:  
+Mm-hmm.
+
+[01:32:38] Art Bell:  
+You said that Russia still plans a war against the United States. What has always kept us from war is the fact that we would all kill each other mostly, and poison the planet, and commit suicide because of so many nuclear weapons. Now, if Russia still believes that it will have a war with the United States, how does it believe it will survive such a war?
 
 [01:33:10] Stanislav Lunev:  
 Art is very difficult to say that Russia itself, but let's say Russian people, ordinary They don't care about this future war. They just now they are thinking how they can survive in this very terrible situation in this country now.
@@ -1400,7 +1412,13 @@ Yes, it was done, and let's say in the mid of eighties, as a result of tests of 
 February of this year.
 
 [02:01:16] Stanislav Lunev:  
-In Chechnya, when try to organize earthquake in Chechen capital city of Grozny, but I don't think that this test was successful because instead of really big earthquake, it was very small earthquake about two three degrees by Richter scale.
+In Chechnya, when-
+
+[02:01:19] Art Bell:  
+My God.
+
+[02:01:20] Stanislav Lunev:  
+Some people try to organize earthquake in Chechen capital city of Grozny, but I don't think that this test was successful because instead of really big earthquake, it was very small earthquake about two three degrees by Richter scale.
 
 [02:01:45] Art Bell:  
 Okay, I would like to take a couple of calls and I need to think about what you just said to me. On my first-time caller line, you're on the air with Stan and Art. Where are you, please?
@@ -1685,7 +1703,13 @@ We are privileged to have with us Stanislav Lunev, who is the highest-ranking mi
 Back now to Stan. Stan, here's a really good question for you. Do you think that the KGB is still in control, or is in control of the mafia in Russia, or the mafia is in control of the KGB?
 
 [02:36:05] Stanislav Lunev:  
-Of all, I need to return back to the previous question, not question but statement of Mr. X. Yes. Because a lot of people asking me how Soviet propaganda explain what does it mean American imperialism. Soviet propaganda explain America exactly like this gentleman told us in his statement. And I can, if it's possible, I would like to give him very small piece of advice. If he will chance to find my book, please read this book, and you will find a lot of answers for your questions when you will ask me next time about this one, you will already have all possible information by this reason. About this question, connection between KGB and mafia, I need to repeat myself what I already said in the book that Russian mafia is absolutely different from other types of mafia, from Sicilian, Colombian, and other, because it includes top-level Communist Party officials, just now former Communist Party officials, highest-level government bureaucrats, law enforcement agencies, leaders, and top-level generals, military, many many star generals, and direct criminals inside these organizations. So there is some kind of direct link between organized crime in Russia and Russian law enforcement agencies, include former KGB. You know that KGB was split for different agencies in 1991. After this, they were united in one agency. After this, once small split for several agencies, just now there are five former KGB successors, and actually mafia has their own people in every of these state institutions, main KGB successors of our times.
+Art, first of all, I need to return back to the previous question, not question but statement of Mr. X.
+
+[02:36:13] Art Bell:  
+Yes.
+
+[02:36:13] Stanislav Lunev:  
+Because a lot of people asking me how Soviet propaganda explain what does it mean American imperialism. Soviet propaganda explain America exactly like this gentleman told us in his statement. And I can, if it's possible, I would like to give him very small piece of advice. If he will chance to find my book, please read this book, and you will find a lot of answers for your questions when you will ask me next time about this one, you will already have all possible information by this reason. About this question, connection between KGB and mafia, I need to repeat myself what I already said in the book that Russian mafia is absolutely different from other types of mafia, from Sicilian, Colombian, and other, because it includes top-level Communist Party officials, just now former Communist Party officials, highest-level government bureaucrats, law enforcement agencies, leaders, and top-level generals, military, many many star generals, and direct criminals inside these organizations. So there is some kind of direct link between organized crime in Russia and Russian law enforcement agencies, include former KGB. You know that KGB was split for different agencies in 1991. After this, they were united in one agency. After this, once small split for several agencies, just now there are five former KGB successors, and actually mafia has their own people in every of these state institutions, main KGB successors of our times.
 
 [02:38:39] Art Bell:  
 So, it is a great mixture, is what you're saying.

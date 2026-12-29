@@ -1994,7 +1994,13 @@ So, but you never know. I mean, you never know. You never know. I mean, you coul
 Even that, yeah. But I think the thought of the pink glasses thought of saying the computer would be at your control. I can't really see that. I think the best or most realistic thing would be a mutual sharing. That it has got things that it is good at doing, and you have got things that you're good at doing, and you bring them two together, which is the whole concept mentally of a cyborg.
 
 [02:30:48] Art Bell:  
-All right, east of the Rockies, you're on the air with Professor Kevin Warwick. Hello. Hello. Yes, sir, you're on the air.
+All right, east of the Rockies, you're on the air with Professor Kevin Warwick. Hello. Hello.
+
+[02:30:54] Caller 13 (Ray):  
+Hello?
+
+[02:30:55] Art Bell:  
+Yes, sir, you're on the air.
 
 [02:30:57] Caller 13 (Ray):  
 Oh, yes, I have a one quick thing, and then I want to ask a question.

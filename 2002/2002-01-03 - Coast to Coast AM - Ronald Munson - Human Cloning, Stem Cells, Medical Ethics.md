@@ -1547,7 +1547,37 @@ Now, what's interesting about that is that we seem to have pre-formed antibodies
 Wow!
 
 [02:07:07] Ronald Munson:  
-And the reason we have them is that that same marker is on the cells of some bacteria. So our immune systems are generally already primed for attack. That's why scientists have been faced with a big problem with pig organs. They those organs are attacked immediately, so they tried to find some ways around that. They tried to mask them. They tried to eliminate them. They tried to breed them out. They tried to add new DNA. So far, they haven't done it yet. Yet, meanwhile, there's this newly perceived risk, and I think to get back to your question, the reason we don't talk about this very much is because nobody knows about very much. We like to talk more about the excitement of a new scientific breakthrough than we like to talk about the danger of a new scientific breakthrough.
+And the reason we have them is that that same marker is on the cells of some bacteria. So our immune systems are generally already primed for attack. That's why scientists have been faced with a big problem with pig organs. They those organs are attacked immediately, so they tried to find some ways around that.
+
+[02:07:34] Art Bell:  
+Yeah, they've -
+
+[02:07:34] Ronald Munson:  
+They tried to mask them. They tried to eliminate them.
+
+[02:07:37] Art Bell:  
+Right. Right.
+
+[02:07:37] Ronald Munson:  
+They tried to breed them out.
+
+[02:07:38] Art Bell:  
+Right.
+
+[02:07:38] Ronald Munson:  
+They tried to add new DNA.
+
+[02:07:40] Art Bell:  
+Right.
+
+[02:07:41] Ronald Munson:  
+So far, they haven't done it.
+
+[02:07:43] Art Bell:  
+Yet.
+
+[02:07:44] Ronald Munson:  
+Yet. Meanwhile, there's this newly perceived risk, and I think to get back to your question, the reason we don't talk about this very much is because nobody knows about very much. We like to talk more about the excitement of a new scientific breakthrough than we like to talk about the danger of a new scientific breakthrough.
 
 [02:08:11] Art Bell:  
 So the oops factor in proceeding with that, and particularly getting to the higher primates, is pretty high, in your opinion.

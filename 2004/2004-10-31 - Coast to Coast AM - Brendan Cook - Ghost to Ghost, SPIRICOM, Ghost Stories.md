@@ -485,7 +485,13 @@ Okay, now my story goes back to mid 1980s. I was studying abroad in Athens, Gree
 Sure.
 
 [01:09:24] Caller 2 (Gregory):  
-And before I was returning back to New York, I went to go say goodbye to my uncle and my grandmother. They lived down in southern Greece near Sparta. I stayed with them many, many times in this house, and nothing ever happened. So I didn't expect anything to happen. I arrived. It was pretty late at night, and there were some relatives visiting from the states, and they were all sleeping downstairs in the one room, there's no central heat, so they all there was a portable heater, so they were all sleeping in that room. So they put me upstairs by myself. So now to go upstairs, you have to go from the outside. There's an outside staircase, and there's a separate door which I locked, and you go into a foyer, and then you go into the bedroom. There's two French doors which I lock with the latch. So I, you know, I go to bed. I'm lying in bed and I fall asleep. Now the bed is facing the latch, the doors that are latched close.
+And before I was returning back to New York, I went to go say goodbye to my uncle and my grandmother. They lived down in southern Greece near Sparta. I stayed with them many, many times in this house, and nothing ever happened. So I didn't expect anything to happen. I arrived. It was pretty late at night, and there were some relatives visiting from the states, and they were all sleeping downstairs in the one room, there's no central heat, so they all there was a portable heater, so they were all sleeping in that room. So they put me upstairs by myself.
+
+[01:09:52] Art Bell:  
+Hmm.
+
+[01:09:53] Caller 2 (Gregory):  
+So now to go upstairs, you have to go from the outside. There's an outside staircase, and there's a separate door which I locked, and you go into a foyer, and then you go into the bedroom. There's two French doors which I lock with the latch. So I, you know, I go to bed. I'm lying in bed and I fall asleep. Now the bed is facing the latch, the doors that are latched close.
 
 [01:10:14] Art Bell:  
 Right.
@@ -647,7 +653,13 @@ The door is locked. I'm the only one in the bedroom.
 Yes.
 
 [01:16:56] Caller 4 (John):  
-Someone kicks me in the side. All right. The next thing that happens, there's these two things of spit, if you will, that land on the pillow.
+Someone kicks me in the side.
+
+[01:16:58] Art Bell:  
+Mm-hmm.
+
+[01:16:59] Caller 4 (John):  
+All right. The next thing that happens, there's these two things of spit, if you will, that land on the pillow.
 
 [01:17:09] Art Bell:  
 Really.
@@ -965,7 +977,13 @@ I think it could have been because I was sleeping on my stomach and my mother wa
 Be obviously, yeah.
 
 [01:36:29] Caller 8:  
-Yeah, and then the fingers went around the other arm, and that's when I started coming to and starting to panic, and then they went around my ankles, and I knew there's more than one person in the room, and I bolted upright, and there was nothing there. But still, to this day, I mean, it's you. Unless you experience something like it, you think that people are, you know.
+Yeah, and then the fingers went around the other arm, and that's when I started coming to and starting to panic,
+
+[01:36:37] Art Bell:  
+Mm-hmm.
+
+[01:36:37] Caller 8:  
+and then they went around my ankles, and I knew there's more than one person in the room, and I bolted upright, and there was nothing there. But still, to this day, I mean, it's you. Unless you experience something like it, you think that people are, you know.
 
 [01:36:53] Art Bell:  
 Did you say anything to your friend?

@@ -2576,12 +2576,30 @@ Right, they'd always tell you in advance. But anyway, that data is on their site
 Do you know anything about the nature of the explosion? The yeah,
 
 [02:46:13] Bob Lazar:  
-I know it was. The intention was, well, the frustration was with the reactor at that point, and for whatever reason, somebody had the bright idea. Well, let's try and open it while it's operating.
+I know it was. The intention was, well, the frustration was with the reactor at that point, and for whatever reason, somebody had the bright idea. Well, let's try and-
 
 [02:46:27] Art Bell:  
-Oh really? Yeah. Oh my!
+Open it.
 
-[02:46:29] Bob Lazar:  
+[02:46:27] Bob Lazar:  
+Open it-
+
+[02:46:28] Art Bell:  
+Yeah.
+
+[02:46:28] Bob Lazar:  
+While it's operating.
+
+[02:46:29] Art Bell:  
+Oh really?
+
+[02:46:30] Bob Lazar:  
+Yeah.
+
+[02:46:31] Art Bell:  
+Oh my!
+
+[02:46:31] Bob Lazar:  
 Extra smart guys working on this problem. So they took this, they took the one of the prototype, not the prototype, but as one of the reactors from one of the other craft. And by the way, they all looked exactly the same, not the craft, but the reactors. And they took it to the nuclear test site, and it was done remotely, underground, and the people monitoring it apparently were too close, and they didn't realize the explosion was you know going to be that large, and it did. And again, this isn't something I witnessed. This is something I was told, but it was something I was told while I was out at the site, so it just has another notch of authenticity because I heard it out there.
 
 [02:47:10] Art Bell:  
@@ -2608,14 +2626,26 @@ Okay, fire away.
 [02:47:47] Caller 7 (Ben):  
 Okay. Over the last bunch of years, Nexus magazine has run at least a couple of articles about running one's car on hydrogen using electrolysis. In other words, generating the hydrogen on board on demand. And I just some people I've spoken to about it say it's a ridiculous idea that it's impossible that it would take.
 
-[02:48:14] Bob Lazar:  
+[02:48:16] Bob Lazar:  
 I'm one of those people.
 
-[02:48:15] Caller 7 (Ben):  
+[02:48:18] Caller 7 (Ben):  
 Really, more energy.
 
-[02:48:16] Bob Lazar:  
-It's not happening. You can't crack water that fast. Oh, really? Yeah, the you can't because there's a guy unless you're carrying a nuclear power plant behind you. You just can't. Water doesn't come apart that fast. And there are flash ways. In fact, I met a physicist from Sandia Labs here and was talking to him, and they have this neat device that kind of works on a plasma pulse and cracks water at much higher volume than electrolysis, and in fact, the guy emailed me recently that has something that does that with hydrocarbons. But as far as you know, driving a car and having and producing hydrogen by electrolysis from water at a volume great enough to keep the car running is never going to happen.
+[02:48:19] Bob Lazar:  
+It's not happening. You can't crack water that fast.
+
+[02:48:22] Caller 7 (Ben):  
+Oh, really?
+
+[02:48:23] Bob Lazar:  
+Yeah, the- you can't.
+
+[02:48:25] Caller 7 (Ben):  
+Because there's a guy-
+
+[02:48:25] Bob Lazar:  
+Unless, unless you're carrying a nuclear power plant behind you. You just can't. Water doesn't come apart that fast. And there are flash ways. In fact, I met a physicist from Sandia Labs here and was talking to him, and they have this neat device that kind of works on a plasma pulse and cracks water at much higher volume than electrolysis, and in fact, the guy emailed me recently that has something that does that with hydrocarbons. But as far as you know, driving a car and having and producing hydrogen by electrolysis from water at a volume great enough to keep the car running is never going to happen.
 
 [02:49:05] Caller 7 (Ben):  
 So it just takes. So you are required really to generate the hydrogen at some other time, some other place, and then pipe it into the car and store it. You can't.

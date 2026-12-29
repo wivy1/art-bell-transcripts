@@ -2030,7 +2030,13 @@ Well, in a lot of respects, we are.
 I know. We need to start taking care of Earth now, and I want to know what you would do to make the private corporations, you know, take care of the Earth properly. What we could do as a private sector. Well,
 
 [02:18:41] Art Bell:  
-We'd have to start changing a lot of things. Scott Portzline brought up a good point. Consider the morality of generating electricity today and enjoying it at a cheap rate, but at the cost of 100,000 years of guarding these materials. We are going to be cursed by our children's children's children.
+We'd have to start changing a lot of things. Scott Portzline brought up a good point. Consider the morality of generating electricity today and enjoying it at a cheap rate,
+
+[02:18:56] Caller 29:  
+Uh-huh.
+
+[02:18:57] Art Bell:  
+but at the cost of 100,000 years of guarding these materials. We are going to be cursed by our children's children's children.
 
 [02:19:08] Caller 29:  
 That's exactly right. And we have no place to put our trash.

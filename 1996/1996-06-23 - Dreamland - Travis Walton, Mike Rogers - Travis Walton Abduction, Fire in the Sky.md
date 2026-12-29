@@ -659,10 +659,16 @@ Had you concluded, by the way, at this point that you were on a ship?
 Yeah, I pretty well, you know, figured that. You know, as soon as I came to full consciousness.
 
 [00:46:24] Art Bell:  
-Did you have? Well, okay, you were fully conscious. So did you remember what had happened on the ground? Did you remember? Yeah, yeah.
+Did you have? Well, okay, you were fully conscious. So did you remember what had happened on the ground? Did you remember?
 
 [00:46:31] Travis Walton:  
-When I finally, you know, everything clicked once I saw these creatures, you know.
+Yeah, yeah. When I finally, you know, everything clicked
+
+[00:46:34] Art Bell:  
+Okay.
+
+[00:46:34] Travis Walton:  
+Once I saw these creatures, you know.
 
 [00:46:34] Art Bell:  
 I've got you.

@@ -1048,19 +1048,25 @@ How come we don't hear anything more about it besides on your program?
 Well, there's been articles in the Los Angeles Times, many of them, the San Diego Union-Tribune, newspapers all across the West. So you must have just missed it.
 
 [01:18:34] Caller 16 (Carolyn):  
-Well, I live in the Midwest, east up in Indiana, so I don't get that. So.
+Well, I live in the Midwest, east up in Indiana, so I don't-
+
+[01:18:38] Art Bell:  
+Mm-hmm.
+
+[01:18:39] Caller 16 (Carolyn):  
+Get that. So that might be it.
 
 [01:18:40] Art Bell:  
-Well, maybe the chupacabra is coming to Indiana.
+Well, maybe the chupacabra is coming to Indiana soon.
 
-[01:18:44] Caller 16 (Carolyn):  
-I'll be looking for it.
+[01:18:47] Caller 16 (Carolyn):  
+Well, I'll be looking for it.
 
-[01:18:47] Art Bell:  
+[01:18:48] Art Bell:  
 All right, you take care.
 
-[01:18:49] Caller 16 (Carolyn):  
-Thank you.
+[01:18:50] Caller 16 (Carolyn):  
+Uh-huh. Thank you.
 
 [01:18:50] Art Bell:  
 See you later.

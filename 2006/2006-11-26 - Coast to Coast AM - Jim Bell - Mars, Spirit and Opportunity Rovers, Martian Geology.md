@@ -341,7 +341,7 @@ Yes, it is. They might decide that we're simply just not worth having around any
 Good day, Art. How are you doing?
 
 [00:39:00] Art Bell:  
-You doing? I'm just spiffy.
+I'm just spiffy.
 
 [00:39:01] Caller 6 (Terry):  
 Good. How's the weather in Manila?

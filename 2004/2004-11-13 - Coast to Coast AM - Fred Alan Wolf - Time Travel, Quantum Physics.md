@@ -187,7 +187,13 @@ Just say, for the sake of saying it, that a nuclear device was set somewhere in 
 Yes.
 
 [00:28:22] Caller 4 (Kathy):  
-And God forbid, annihilated plenty of people and contaminated all the borders. What would this man think we were going to do about it? We'd probably annihilate, not just cripple Fallujah. We'd probably level the damn place, radiate all of Syria. Does he really want that to happen to his people? Does anybody really want that? I mean, look, we don't even know. Look what we're doing to this place in Baghdad and Fallujah and all the places. Look what we're doing to it, based on a hunch and a bunch of bad CIA reports and no friggin' proof at all as of yet. No weapons of mass destruction. But we're tearing ass over there. There's no electricity. Christ, Art, it's like one of those things that you used to tell me about in 1998. God forbid it happens over here. Well, God forbid it's happening over there. I mean, for God's sake, when do we ever stop placating a war based on what if? Because when the if happens, what the hell are we going to do, Art? Blow the whole damn world up afterwards?
+And God forbid, annihilated plenty of people
+
+[00:28:25] Art Bell:  
+Mm-hmm.
+
+[00:28:25] Caller 4 (Kathy):  
+and contaminated all the borders. What would this man think we were going to do about it? We'd probably annihilate, not just cripple Fallujah. We'd probably level the damn place, radiate all of Syria. Does he really want that to happen to his people? Does anybody really want that? I mean, look, we don't even know. Look what we're doing to this place in Baghdad and Fallujah and all the places. Look what we're doing to it, based on a hunch and a bunch of bad CIA reports and no friggin' proof at all as of yet. No weapons of mass destruction. But we're tearing ass over there. There's no electricity. Christ, Art, it's like one of those things that you used to tell me about in 1998. God forbid it happens over here. Well, God forbid it's happening over there. I mean, for God's sake, when do we ever stop placating a war based on what if? Because when the if happens, what the hell are we going to do, Art? Blow the whole damn world up afterwards?
 
 [00:29:29] Art Bell:  
 I know.
@@ -997,7 +1003,13 @@ Ha ha ha ha.
 Exactly. Exactly. If you put more slits in, you get much, much more complicated patterns. But two is enough.
 
 [01:33:42] Art Bell:  
-I'm with you. Let's stay with two. It's hard enough. So are you saying then that this photon or this electron-
+I'm with you. Let's stay with two. It's hard enough.
+
+[01:33:46] Fred Alan Wolf:  
+Yeah.
+
+[01:33:46] Art Bell:  
+So are you saying then that this photon or this electron-
 
 [01:33:52] Fred Alan Wolf:  
 It could be any, any, any "-on."

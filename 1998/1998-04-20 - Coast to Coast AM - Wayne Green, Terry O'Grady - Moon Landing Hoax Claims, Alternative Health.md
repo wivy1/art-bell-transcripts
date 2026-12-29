@@ -2256,10 +2256,10 @@ Hi, Russ.
 About the moon. Actually, the most conclusive data on fact that we didn't go to the moon could be found in NASA's own data, and it gets complicated real quick. And the Reader's Digest version of it is, and maybe Wayne can help me on this, there's two obstacles to overcome. First, you have to escape. There's a point where you have to escape the Earth's gravitational pull, and then be influenced by the Moon's gravitational pull. And then to go back to Earth, you have to escape the Moon's gravitational pull, and then become captured by the Earth's gravitational pull.
 
 [01:45:18] Art Bell:  
-Yes. Okay.
+Yes.
 
 [01:45:19] Caller 4 (Russ):  
-Now, the Saturn V rocket could not carry a payload large enough that could propel a craft that could sustain life of three people out of the Moon's gravitational pull. It could get you there, but it couldn't get you back. And NASA's own data shows it. And I don't have it here in front of me. I apologize for that. It's buried away in some boxes, but I can get it to you.
+Okay, now, the Saturn V rocket could not carry a payload large enough that could propel a craft that could sustain life of three people out of the Moon's gravitational pull. It could get you there, but it couldn't get you back. And NASA's own data shows it. And I don't have it here in front of me. I apologize for that. It's buried away in some boxes, but I can get it to you.
 
 [01:45:48] Wayne Green:  
 Bill Kaysing covers this nicely in his book. We never went to the moon, and he's backed up by William Brian in Moongate, who gives those the data on the distances that you have to blast. What Bill Kaysing points out is that the rockets they used could not possibly launch the weight that was required to go to the moon and back.
@@ -2334,7 +2334,13 @@ Mm-hmm.
 And they're all-they all sound very interesting. Can I recommend a book to you?
 
 [01:47:37] Wayne Green:  
-Absolutely. Okay. Always interested. As a matter of fact, most of the new books that I get are recommended by readers and listeners.
+Absolutely.
+
+[01:47:38] Caller 5 (John):  
+Okay.
+
+[01:47:38] Wayne Green:  
+Always interested. As a matter of fact, most of the new books that I get are recommended by readers and listeners.
 
 [01:47:45] Caller 5 (John):  
 Uh-huh. Well, this book-you have to satisfy two requirements for this book. You have to be under 16 years of age, or you have to be over 65.

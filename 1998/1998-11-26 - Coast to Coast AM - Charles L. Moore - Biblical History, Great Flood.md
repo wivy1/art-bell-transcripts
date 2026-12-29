@@ -292,7 +292,13 @@ I personally am. I'm retired from business and I live in a cabin in the country.
 I know I've got it. They're not going to cover Y2K claims.
 
 [00:24:04] Caller 4 (Arnie):  
-Exactly. They're going to put exclusion clauses in all of their insurance claims. So that's a major announcement. I don't know. They're going quite public with it here in Canada, and preparing us for I guess what's coming up.
+Exactly. They're going to put exclusion clauses in all of their insurance claims. So that's a major announcement.
+
+[00:24:10] Art Bell:  
+Yep.
+
+[00:24:10] Caller 4 (Arnie):  
+I don't know. They're going quite public with it here in Canada, and preparing us for I guess what's coming up.
 
 [00:24:18] Art Bell:  
 I know, my friend. I read it. I actually read one of the notifications. I didn't read it on the air. I should have. I suppose, but you're absolutely right. They are not going to cover anything Y2K related, and they're telling everybody that right now.
@@ -436,7 +442,13 @@ Something getting returned at 200 miles out.
 Right.
 
 [00:29:02] Caller 5 (Phil):  
-Ah. I remembered something. I had been through the navigation bombing school at Mesa, and I remembered that very dense material, very large structures will give a tremendous return. So I said, well, it's not jamming because I knew what jamming looked like.
+Ah. I remembered something. I had been through the navigation bombing school at Mesa, and I remembered that very dense material, very large structures will give a tremendous return.
+
+[00:29:17] Art Bell:  
+Mm-hmm.
+
+[00:29:18] Caller 5 (Phil):  
+So I said, well, it's not jamming because I knew what jamming looked like.
 
 [00:29:22] Art Bell:  
 Sure.
@@ -1669,7 +1681,13 @@ That's right. It is the emergence of the material from the non-material.
 Right. And it's so easy to understand.
 
 [01:44:09] Charles L. Moore:  
-And the thing is that that emergence is pressed by an osmotic power of the Creator. This is precisely the kind of thinking that we need to do. And this is the - I brought up the word shaman before. This is the ancient religion of the world. We have been shamanic for 3.5 million years. We've only been human in the sense that we are now after the gods' intervention for about 300,000. But still, the shaman is your radical priest. He's the radical, or she, is the radical person who understands from their heart the process of creation.
+And the thing is that that emergence is pressed by an osmotic power of the Creator. This is precisely the kind of thinking that we need to do. And this is the - I brought up the word shaman before.
+
+[01:44:26] Caller 10:  
+Mm-hmm.
+
+[01:44:27] Charles L. Moore:  
+This is the ancient religion of the world. We have been shamanic for 3.5 million years. We've only been human in the sense that we are now after the gods' intervention for about 300,000. But still, the shaman is your radical priest. He's the radical, or she, is the radical person who understands from their heart the process of creation.
 
 [01:44:56] Caller 10:  
 Wouldn't it be great, Art? Don't you think it would be great for the father to have a show or to explain how creation was made? It's so easy to understand.
@@ -2197,7 +2215,13 @@ Okay, that's M-O-O-R-D-U-N as in Nora, E at `aol.com`.
 Yes, sir.
 
 [02:12:37] Art Bell:  
-You will get mail. Believe me, that's M-O-O, all lowercase.
+You will get mail.
+
+[02:12:38] Charles L. Moore:  
+Okay.
+
+[02:12:39] Art Bell:  
+Believe me, that's M-O-O, all lowercase?
 
 [02:12:44] Charles L. Moore:  
 Yeah.
@@ -2399,7 +2423,13 @@ Yes.
 I mean, it's like he's supposed to have control. If this wipes everything out, well, that throws out the other potential cataclysm we're supposed to have, only this would be a cataclysm of world domination and everything. The two don't seem to jibe.
 
 [02:31:37] Charles L. Moore:  
-Well, here we have the problem of spiritual- of scriptural predictions, which is a very serious problem because it raises the entire question of just who was this fellow talking to? Now, that is, the people who had had the revelation. Now there's a very important thing behind that, and think I need to address that with you. This is called dream vision, all right? Dream vision. Now here's a statement for you: dream vision is the normative mode by which human beings experience communication with their Creator.
+Well, here we have the problem of spiritual- of scriptural predictions, which is a very serious problem because it raises the entire question of just who was this fellow talking to? Now, that is, the people who had had the revelation. Now there's a very important thing behind that, and think I need to address that with you. This is called dream vision, all right?
+
+[02:32:06] Caller 17:  
+Mm-hmm.
+
+[02:32:07] Charles L. Moore:  
+Dream vision. Now here's a statement for you: dream vision is the normative mode by which human beings experience communication with their Creator.
 
 [02:32:21] Caller 17:  
 Right.

@@ -86,7 +86,19 @@ All right. I've still got my Festiva, and we're cruising along here in Mill Vall
 And I use it 90% of the time. It's a wonderful little car. My wife has a driver's permit; she's about to take her test, and we use that car for just about everything. Tomorrow we will use it to go to Las Vegas for another visit, which now will be on a weekly basis until Asia Rayne joins us June 1st. What a day that's going to be! First-time caller line, you are on the air. Hello,
 
 [00:18:10] Caller 4:  
-Excuse me. Hello, Art. Good evening. Just calling about the storm in Kansas, the tornado. It was classified as an F5. It was that. Winds of 205 miles an hour.
+Excuse me. Hello, Art. Good evening. Just calling about the storm in Kansas, the tornado.
+
+[00:18:16] Art Bell:  
+Yes.
+
+[00:18:16] Caller 4:  
+It was classified as an F5.
+
+[00:18:19] Art Bell:  
+It was F5.
+
+[00:18:19] Caller 4:  
+Winds of 205 miles an hour.
 
 [00:18:23] Art Bell:  
 Oh my God!
@@ -281,13 +293,37 @@ Yes. Good evening, Art. This is Mark in Florence, Oregon. And how are you doing 
 Just fine, Mark.
 
 [00:29:33] Caller 7 (Mark):  
-Yeah, Art. We'd spoken briefly last month about the aspect of the Luciferian doctrine is related to the globally elite wealthy of the planet. And you probably remember that conversation. I have a feeling, but I do. And tonight, I'd just like to take it one step further. And you had posed the argument basically that when the economy is going well, that's when these people would prosper the most, owning the world's economy essentially, the industrial and the manufacturing sectors.
+Yeah, Art. We'd spoken briefly last month about the aspect of the Luciferian doctrine is related to the globally elite wealthy of the planet.
+
+[00:29:43] Art Bell:  
+Mm-hmm.
+
+[00:29:44] Caller 7 (Mark):  
+And you probably remember that conversation. I have a feeling, but-
+
+[00:29:46] Art Bell:  
+I do.
+
+[00:29:47] Caller 7 (Mark):  
+And tonight, I'd just like to take it one step further. And you had posed the argument basically that when the economy is going well, that's when these people would prosper the most, owning the world's economy essentially,
+
+[00:30:04] Art Bell:  
+Mm-hmm.
+
+[00:30:05] Caller 7 (Mark):  
+the industrial and the manufacturing sectors.
 
 [00:30:07] Art Bell:  
 In other words, why would those who are profiting from a cooking economy want to screw it up and ruin it?
 
 [00:30:12] Caller 7 (Mark):  
-Right. And in a way, that question that you pose answers another more important question about what is really at the seat of power, as far as the objective of those who actually have control of the world's economy, and many believe control of the world's political structure. And to give a short answer to it, it's basically to control men, and eventually to control men's souls. When it actually gets into the area of being a trillionaire. Art, they've got many times more money than they could ever spend, but they continue to furiously amass it, and they do control the world and the people of the world in mass through their method of social engineering and what is referred to as the Hegelian dialectic, which is a philosophical way to implement changes into the world, which will bring about the kind of world that they want to have, which is really nothing that either you or me or any common person, basically on the planet, would want to see the world be that way.
+Right.
+
+[00:30:13] Art Bell:  
+Yeah.
+
+[00:30:13] Caller 7 (Mark):  
+And in a way, that question that you pose answers another more important question about what is really at the seat of power, as far as the objective of those who actually have control of the world's economy, and many believe control of the world's political structure. And to give a short answer to it, it's basically to control men, and eventually to control men's souls. When it actually gets into the area of being a trillionaire. Art, they've got many times more money than they could ever spend, but they continue to furiously amass it, and they do control the world and the people of the world in mass through their method of social engineering and what is referred to as the Hegelian dialectic, which is a philosophical way to implement changes into the world, which will bring about the kind of world that they want to have, which is really nothing that either you or me or any common person, basically on the planet, would want to see the world be that way.
 
 [00:31:24] Art Bell:  
 What kind of world do you imagine that to be?

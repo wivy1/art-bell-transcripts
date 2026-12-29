@@ -1129,16 +1129,22 @@ That's somewhat of an interpretation. That's a bit of- that's a bit of- Wait a m
 Yeah. See, Christ taught that we're to be victorious in spiritual warfare. You know. Okay.
 
 [01:34:41] Art Bell:  
-Well, I'll ask for somebody to presume the mind of God in yet another program, but not this one. This one is presuming the mind of the devil. The devil. The horned one. The one who lives in the heat, in the fire, in the coal, in the burning, in the eternal damnation of souls. That one. If you were that one, what would you do? Wildcard line, you're on the air.
+Well, I'll ask for somebody to presume the mind of God in yet another program, but not this one. This one is presuming the mind of the devil. The devil. The horned one. The one who lives in the heat, in the fire, in the coal, in the burning, in the eternal damnation of souls. That one. If you were that one, what would you do? Wildcard line, you're on the air. Hello.
 
-[01:35:07] Caller 12:  
+[01:35:08] Caller 12:  
 Hello.
 
 [01:35:09] Art Bell:  
-Hello. Yes.
+Yes.
 
 [01:35:10] Caller 12:  
-Yeah. If I was the devil, I would lie to everybody, but I would make it look like the truth, which is what he does. He makes Allah look like God and Jesus nothing.
+Yeah. If I was the devil,
+
+[01:35:11] Art Bell:  
+Mm.
+
+[01:35:12] Caller 12:  
+I would lie to everybody, but I would make it look like the truth, which is what he does. He makes Allah look like God and Jesus nothing.
 
 [01:35:23] Art Bell:  
 So you would be like a used car salesperson.
@@ -1981,10 +1987,10 @@ Well, they're having enough trouble. It seems to me right now with the Taliban, 
 Yeah, I'm just saying, like Chima, do you think they did change their mind or they thought differently if they'd seen it for themselves?
 
 [02:09:32] Art Bell:  
-No. No, I think that I think the experience and this may be hard for you to consider and hard for everyone to consider, but the emotional experience that we all had and still have when we see pictures of that horrible day, you know, when the buildings were hit and then collapsed, and so many dead, and the way it affected this whole nation emotionally, it traumatized the whole nation. I think their reaction would be the exact opposite, and I know that's hard to comprehend. But I think that they're the true believers, you know, and they would simply regard it as kind of a holy ground for them-a holy ground where a deed had been done, a bolt of lightning from their God had struck in the evil center of the devilish America. Right? I mean, wouldn't that be their point of view at Ground Zero versus ours? I think so. What they did it-that's why they did it. West of the Rockies, you're on the air.
+No. No, I think that I think the experience and this may be hard for you to consider and hard for everyone to consider, but the emotional experience that we all had and still have when we see pictures of that horrible day, you know, when the buildings were hit and then collapsed, and so many dead, and the way it affected this whole nation emotionally, it traumatized the whole nation. I think their reaction would be the exact opposite, and I know that's hard to comprehend. But I think that they're the true believers, you know, and they would simply regard it as kind of a holy ground for them-a holy ground where a deed had been done, a bolt of lightning from their God had struck in the evil center of the devilish America. Right? I mean, wouldn't that be their point of view at Ground Zero versus ours? I think so. What they did it-that's why they did it. West of the Rockies, you're on the air. Hello.
 
 [02:10:44] Caller 29:  
-Hello. Oh well, you mean I actually got through?
+Oh wow, you mean I actually got through?
 
 [02:10:46] Art Bell:  
 It would appear so. Yes. Where are you?
@@ -2125,7 +2131,19 @@ Mm-hmm. Okay.
 I feel that. I mean, if you look, I think like a lot of people have a tendency to think that intelligence is an endpoint in evolution. But if you look at most creatures on the Earth, the ones that have succeeded the most in evolution are insects, things like cockroaches, and I don't think that there's going to be this vast amount of extraterrestrial intelligence out there in the universe.
 
 [02:14:29] Art Bell:  
-Okay, I appreciate the call, and I understand the way you feel. And there are many, many people who would certainly agree with you. Not by the way, Sam Donaldson, though, who thinks we're going to get contact this year. I may get Sam Donaldson on the air. There's some indication Sam might want to come on the program. He likes radio, and he made a pretty wild statement about what's going to come up this year. You know, ET contact. Maybe we'll get him on. Yes, indeed it is. If you were his darkness, the man himself, what would you do? You were the devil. What would you do?  A what? Would you preach love? Hmm? Would it all be a lie, or would it be the truth? What a sound that is, huh? Haven't you ever wondered why I Maybe I like this sound so much? First-time caller line, you're on the air. Hello. Hello. Hello. Hi. Hi. How are you?
+Okay, I appreciate the call, and I understand the way you feel. And there are many, many people who would certainly agree with you. Not by the way, Sam Donaldson, though, who thinks we're going to get contact this year. I may get Sam Donaldson on the air. There's some indication Sam might want to come on the program. He likes radio, and he made a pretty wild statement about what's going to come up this year. You know, ET contact. Maybe we'll get him on. Yes, indeed it is. If you were his darkness, the man himself, what would you do? You were the devil. What would you do?  A what? Would you preach love? Hmm? Would it all be a lie, or would it be the truth? What a sound that is, huh? Haven't you ever wondered why I Maybe I like this sound so much? First-time caller line, you're on the air. Hello.
+
+[02:15:42] Caller 31:  
+Hello.
+
+[02:15:43] Art Bell:  
+Hello.
+
+[02:15:43] Caller 31:  
+Hi.
+
+[02:15:44] Art Bell:  
+Hi. How are you?
 
 [02:15:45] Caller 31:  
 I'm just fine.
@@ -2263,10 +2281,22 @@ I'm sure they make them stay home.
 Well, happy New Year, and keep up the great shows you have.
 
 [02:21:44] Art Bell:  
-Okay. Thank you, sir, and take care. East of the Rockies, you're on the air. Hi.
+Okay. Thank you, sir, and take care. East of the Rockies, you're on the air.
+
+[02:21:49] Caller 33 (Elena):  
+Hi.
+
+[02:21:50] Art Bell:  
+Hi.
 
 [02:21:50] Caller 33 (Elena):  
-Hi. Yes, this is Elena from Connecticut.
+What?
+
+[02:21:51] Art Bell:  
+Yes.
+
+[02:21:51] Caller 33 (Elena):  
+Hi, this is Elena from Connecticut.
 
 [02:21:53] Art Bell:  
 Connecticut.

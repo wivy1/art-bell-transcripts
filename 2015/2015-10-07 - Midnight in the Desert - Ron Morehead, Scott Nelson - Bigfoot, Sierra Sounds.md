@@ -593,7 +593,13 @@ It might bring them something they don't want.
 That's right. Is well, Northern California obviously with the big trees and everything, but what other big hotspots are there in your opinion?
 
 [00:50:58] Ron Morehead:  
-Me? Well, this is a hotspot on the Olympic Peninsula. I'm involved in the Olympic Project here somewhat, and they have a lot of stuff going on there. I've met other people here. You just put the word out that you're involved in Bigfoot, and seems like people start coming to you. Yeah, I saw one here, and da da da. And I've had officials come to me, actually sheriffs and outside forestry workers, and they see them, and it happens a lot.
+Me? Well, this is a hotspot on the Olympic Peninsula. I'm involved in the Olympic Project here somewhat, and they have a lot of stuff going on there. I've met other people here. You just put the word out that you're involved in Bigfoot, and seems like people start coming to you.
+
+[00:51:14] Art Bell:  
+Right.
+
+[00:51:14] Ron Morehead:  
+Yeah, I saw one here, and da da da. And I've had officials come to me, actually sheriffs and outside forestry workers, and they see them, and it happens a lot.
 
 [00:51:26] Art Bell:  
 All right,

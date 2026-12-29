@@ -2062,13 +2062,13 @@ That would be you know kind of like this country, workable and viable. Yeah, be 
 Yeah.
 
 [02:23:55] Art Bell:  
-And let me tell you, they'd
+And let me tell you,
 
-[02:23:57] George Carlin:  
-Have
+[02:23:56] George Carlin:  
+Oh, yeah.
 
 [02:23:57] Art Bell:  
-Shot you a long time ago.
+They'd have shot you a long time ago.
 
 [02:23:58] George Carlin:  
 Listen, this is the best thing we've come up with. I admit that. It's a grudging admittance because I like having my little attitudes, you know. But I'm not dishonest, and this is the best we've done. The best we've come up with. I just wish that the ability to refine it and to make it better were more viable. Were more available to us. It seems as though there are a lot of, and a lot of it is that money, that that political money, the interests that control things, and that's the way it is. You know, when they talk about conspiracies, and one of the things I enjoy on your show is when people talk about the government, and I'm talking about your guests who talk about whether or not the government and certain agencies and certain aspects of government have covered things up. And I always, I have thought for a long time, not always obviously, but that you know they've tried to make it so that the belief in the conspiracy makes you somehow outside the norm, that that you're a kook, that you're a conspiracy buff. They say he's a conspiracy buff.

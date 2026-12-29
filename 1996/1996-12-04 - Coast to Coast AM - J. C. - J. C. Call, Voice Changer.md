@@ -41,7 +41,7 @@ You? Now, you wait. Wait a minute.
 Oh, that's what I love.
 
 [00:00:54] Caller 1 (J. C.):  
-This is just one symptom of the, the [unclear: Satan] in our society.
+This is just one symptom of the, the Satan in our society.
 
 [00:00:57] Art Bell:  
 I just wait for you.

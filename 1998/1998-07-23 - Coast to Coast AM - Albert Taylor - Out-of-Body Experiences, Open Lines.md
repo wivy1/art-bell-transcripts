@@ -371,7 +371,13 @@ Yes. Yeah.
 Apparently, this here, what's the name of it now? No, no, no. Znamya, is it? Energia. Znamya.
 
 [00:29:59] Art Bell:  
-Oh, you mean this, this? Yeah, the 2.5 first satellite that's going to be launched in or around on around the 9th of November. What about it?
+Oh, you mean this, this? Yeah, the 2.5 first satellite that's going to be launched in or around-
+
+[00:30:03] Caller 6:  
+Yeah.
+
+[00:30:04] Art Bell:  
+On around the 9th of November. What about it?
 
 [00:30:07] Caller 6:  
 Okay, later on in there, this thing is two columns and it's six inches long. Anyway, the first Znamya 2. So what I gather from that, the 2.5 must be bigger.
@@ -1244,7 +1250,19 @@ And I started having these experiences when I was like 10 years old. I remember.
 You started having them?
 
 [01:36:11] Caller 14:  
-No, I stopped. I mean, before that, I used to have them like every you know once every two months. Uh huh. And after I read your book, I even like tried doing the exercises that you. The IST. Yeah, you know, like meditation, and you know, like you know, you.
+No, I stopped. I mean, before that, I used to have them like every you know once every two months.
+
+[01:36:17] Albert Taylor:  
+Uh-huh.
+
+[01:36:17] Caller 14:  
+And after I read your book, I even like tried doing the exercises that you-
+
+[01:36:24] Albert Taylor:  
+The IST?
+
+[01:36:26] Caller 14:  
+Yeah, you know, like meditation, and you know, like you know, you.
 
 [01:36:30] Art Bell:  
 So you're saying they actually stopped then?

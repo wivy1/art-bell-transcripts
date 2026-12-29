@@ -2414,7 +2414,13 @@ One one three. Got it. And if I've got it, then I suppose they do. Good deal.
 First-time caller line. You're on the air with Doctor Haaland. Good morning.
 
 [03:08:17] Caller 19 (Leroy):  
-Hello. Hello. Oh, hi. My name is Leroy. I'm from St. Paul, Minnesota.
+Hello.
+
+[03:08:17] Art Bell:  
+Hello.
+
+[03:08:18] Caller 19 (Leroy):  
+Oh, hi. My name is Leroy. I'm from St. Paul, Minnesota.
 
 [03:08:20] Art Bell:  
 All right.

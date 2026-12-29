@@ -32,7 +32,13 @@ Right.
 Yeah, that's incredible, Whitley.
 
 [00:03:58] Whitley Strieber:  
-But you know what? The thing that the thing about this whole experience is, we all wonder. You know, and some of the listeners have had this experience, I'm sure. What would it be like if? And here, this tragedy struck literally out of nowhere. I mean, we came home from watching the baseball game with our son, and she suddenly fell over without warning. And the first piece of superb medicine had to do with raising the pressure inside her brain so that the aneurysm would stop bleeding, like putting a lid on it, but not raising the pressure so much that it would do further damage to her brain.
+But you know what? The thing that the thing about this whole experience is, we all wonder. You know, and some of the listeners have had this experience, I'm sure. What would it be like if? And here, this tragedy struck literally out of nowhere. I mean, we came home from watching the baseball game with our son, and she suddenly fell over without warning. And the first piece of superb medicine had to do with raising the pressure inside her brain so that the aneurysm would stop bleeding, like putting a lid on it-
+
+[00:04:34] Art Bell:  
+Huh.
+
+[00:04:35] Whitley Strieber:  
+But not raising the pressure so much that it would do further damage to her brain.
 
 [00:04:40] Art Bell:  
 How do they do that?
@@ -1127,7 +1133,19 @@ But I was calling actually with a question.
 Yes.
 
 [02:22:30] Caller 2:  
-So, if, for example, we use the ocean just as an indication of like the level of extraordinary diversity that exists, and so I've always imagined that there's an extraordinary diversity of, I guess I'm going to call them non-terrestrial things. And my question is, if you can say, how many divisions, departments of the American government works on these issues? I guess including classified ones. And for that matter, does the UN have like an office for this? You know, like, and of those, which ones are most supportive of the doctor's work?
+So, if, for example, we use the ocean just as an indication of like the level of extraordinary diversity that exists, and so I've always imagined that there's an extraordinary diversity of, I guess I'm going to call them non-terrestrial things. And my question is, if you can say, how many divisions, departments of the American government works on these issues?
+
+[02:22:58] Art Bell:  
+Mm-hmm.
+
+[02:22:59] Caller 2:  
+I guess including classified ones.
+
+[02:23:00] Art Bell:  
+Mm-hmm.
+
+[02:23:01] Caller 2:  
+And for that matter, does the UN have like an office for this? You know, like, and of those, which ones are most supportive of the doctor's work?
 
 [02:23:13] Art Bell:  
 That's a lot. That's a-

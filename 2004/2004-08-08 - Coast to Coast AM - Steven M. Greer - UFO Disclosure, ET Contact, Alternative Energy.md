@@ -371,10 +371,10 @@ And this thing was maybe, I would say about the distance, 500 feet back.
 500 feet.
 
 [00:20:29] Caller 4 (Desert Chad):  
-Roughly, I'm pretty good at distance here, and the height was about six telephone poles high. Like
+Roughly, I'm pretty good at distance here, and the height was about six telephone poles high.
 
 [00:20:36] Art Bell:  
-A-you mean like a saucer?
+Like a- you mean like a saucer?
 
 [00:20:38] Caller 4 (Desert Chad):  
 It was. Yeah. This is the part of the story I don't tell too many people because-
@@ -1459,10 +1459,10 @@ Why?
 Because the fact that you and I are still breathing the free air of Earth is abundant testimony to the fact that these civilizations are not hostile. Because given the fact that we have been targeting and attempting to strike these objects militarily for decades, if they were seriously hostile, they would have cleaned our clock years ago.
 
 [01:33:40] Art Bell:  
-But
+But most ants-
 
 [01:33:40] Steven M. Greer:  
-Most the fact of the matter is, is that they are not. And I'll say something else about this. A lot of the frightening stuff that's put out there on this subject is counterintelligence information. I have multiple firsthand insiders who have been on special operations where they have quote abducted humans to make it look like an alien encounter, and it's completely false. So there's an enormous amount of disinformation out there. The psychological warfare dimension of this subject is enormous and sophisticated.
+The fact of the matter is, is that they are not. And I'll say something else about this. A lot of the frightening stuff that's put out there on this subject is counterintelligence information. I have multiple firsthand insiders who have been on special operations where they have quote abducted humans to make it look like an alien encounter, and it's completely false. So there's an enormous amount of disinformation out there. The psychological warfare dimension of this subject is enormous and sophisticated.
 
 [01:34:10] Art Bell:  
 But most ants buzzing around their little ant hill working away, they're just happy as can be until the shoe falls.
@@ -1864,13 +1864,13 @@ I'll tell you a story that's very interesting. The Commander in Chief, Atlantic 
 I can't remember whether was STS-48 or one of the several of the missions actually captured footage which appeared to show objects in space being fired at by something rising out of the atmosphere and taking definite evasive measures. So there might be evidence, perhaps even space based, that we are firing at these things,
 
 [02:21:00] Steven M. Greer:  
-Well, there is evidence, and I have multiple independent corroborating witnesses who have worked in projects where they have developed systems to do this. Now, you know, I remember telling Mrs. Boutros-Ghali personally, Leia Ghali, the wife of the Secretary General of the UN, that these sort of things, these sort of events, were occurring, and that this was a threat to world peace like we have never seen. That you have a rogue, unsupervised group of people taking actions like this that endanger our security, and it's and within the vacuum of the secrecy, part of the problem, Art, is that in this vacuum of secrecy, there's not enough discourse, there's not enough sharing of information and perspective prevent these things from getting out of control, and that's one of the really great risks of this kind of super secret technology.
+Well, there is evidence, and I have multiple independent corroborating witnesses who have worked in projects where they have developed systems to do this. Now, you know, I remember telling Mrs. Boutros-Ghali personally, Leia Ghali, the wife of the Secretary General of the UN, that these sort of things, these sort of events, were occurring, and that this was a threat to world peace like we have never seen. That you have a rogue, unsupervised group of people taking actions like this that endanger our security, and it's and within the vacuum of the secrecy, part of the problem, Art, is that in this vacuum of secrecy, there's not enough discourse, there's not enough sharing of information and perspective prevent these things from getting out of control, and that's one of the really great risks of this kind of super secret unacknowledged project.
 
 [02:21:52] Art Bell:  
-Something here just doesn't make sense. I mean, if we've made a deal with them, or we haven't made a deal with them-
+But something here just doesn't make sense. I mean, if we've made a deal with them, or if we-
 
 [02:21:59] Steven M. Greer:  
-That's all pop culture nonsense.
+We haven't made a deal with them. That's all pop culture nonsense.
 
 [02:22:00] Art Bell:  
 All righty, then we're obviously in fear of them. We wouldn't be firing missiles and put up chase planes and fire at these things if we were at all comfortable with them. So militarily, we're certainly not. And if a small cabal of people know about it somewhere, and we've got our military shooting at them, we've got a definite conflict of interest here.
@@ -1900,10 +1900,10 @@ He loved hearing it. He inquired into these operations, and he was told, and I'm
 Is it illegal?
 
 [02:25:29] Steven M. Greer:  
-It absolutely about that.
+It absolutely is illegal.
 
-[02:25:31] Art Bell:  
-How is it illegal specifically?
+[02:25:30] Art Bell:  
+Let's think about that. How is it illegal specifically?
 
 [02:25:33] Steven M. Greer:  
 Okay, if you have projects that deliberately lie to a sitting U.S. president and lie to their commanders in chief, like the man I just described, and lie to the supervisory committees and members of key committees in the Congress, and I'm going to say something here, and I don't mean to overstate my position, but I'm the only living person who has met with all of the above, who is in the UFO community, and those people are being lied to, and deceived, and denied access to these projects. There is no way that they are operating under legal constitutional authority. They are a priori and on their face illegal operations. So this is one of the reasons why I said, gentlemen who just called in, who is a wonderful military witness, really should not view it as an unpatriotic act. Come forward, because really what they are doing is blowing the whistle on the biggest illegal operation in the history of the world that has bankrupted our country and has brought the world to the brink of environmental and geopolitical catastrophe. And it is time for people to stand up and say enough.

@@ -3125,10 +3125,19 @@ All right. Yes. So. And well, when we go there, he'll tell me these stories. Lik
 Yes. Yeah, we're listening and sort of waiting for you to tell us what you say he was involved. His parents were involved, and he was a ritualistic victim.
 
 [03:16:04] Caller 29:  
-Yeah, that he was going to be used as a like the sacrifice for. And he got away. Yeah, and he told me that it was because like his parents, when they found out they had to give him up, he they took him and they moved away. He said they just moved away so they wouldn't have to sacrifice their own kid. And story has been told over and over again.
+Yeah, that he was going to be used as a like the sacrifice for. And he got away. Yeah, and he told me that it was because like his parents, when they found out they had to give him up, he they took him and they moved away. He said they just moved away so they wouldn't have to sacrifice their own kid. And-
+
+[03:16:28] Evelyn Paglini:  
+Story has been told over and over again.
 
 [03:16:31] Art Bell:  
-Oh, yeah. That's not so unusual, Evelyn?
+Oh?
+
+[03:16:32] Evelyn Paglini:  
+Yeah.
+
+[03:16:32] Art Bell:  
+That's not so unusual, Evelyn?
 
 [03:16:34] Evelyn Paglini:  
 Not at all. There are many people that have been duped because they have joined an organization or a society and they believe that this society is going to help enlighten them as well as possibly even do good work or charitable work. Later, as they go into the ranks and they go up to the levels and the different hierarchy of evil, they find that they have been duped and that they will ask for their offspring.

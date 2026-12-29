@@ -362,7 +362,13 @@ Then about two hours later, I got three or four more calls. I mean, we've been t
 Yeah.
 
 [00:25:27] Richard C. Hoagland:  
-Knowing that we have this deadline to come up and do this stuff with you on the air tonight with the country, and the final word is the press conference tomorrow is not going to be a press conference. It will be an announcement of a press conference to be held next week, probably Wednesday, to which he has been ordered back to Washington. And he told me a few minutes ago that it looks as if the reason he was given was a cover. In fact, this is the real reason.
+Knowing that we have this deadline to come up and do this stuff with you on the air tonight-
+
+[00:25:31] Art Bell:  
+Yes.
+
+[00:25:31] Richard C. Hoagland:  
+With the country, and the final word is the press conference tomorrow is not going to be a press conference. It will be an announcement of a press conference to be held next week, probably Wednesday, to which he has been ordered back to Washington. And he told me a few minutes ago that it looks as if the reason he was given was a cover. In fact, this is the real reason.
 
 [00:26:00] Art Bell:  
 Mm.

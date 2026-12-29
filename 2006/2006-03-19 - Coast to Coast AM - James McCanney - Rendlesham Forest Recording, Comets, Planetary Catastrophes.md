@@ -483,7 +483,7 @@ Each one of these trees is facing in a blast, what we assume is a landing site. 
 See anything? Let's go around the circle here. Turn it back down here.
 
 [00:27:30] Rendlesham patrol recording:  
-Pick it up. Let me see that. That's kind of funny. That's you're right about the abrasion. And I've never seen a tree that's never seen a pine tree as the damage reacts that way. I've got a bottle to put that in. You've got a sample bottle? Yes, for the soil. Yeah, here. Let's identify that as point number one. Let's state there. So you all know where it is. We have to sketch it. You got that, Sergeant Nevels? Yes, sir. Okay. Closest to the Woodbridge base. Point one. Point one. Let's go clockwise from there. Point two. Point two. So this tree is between point two and point three.
+Pick it up. Let me see that. That's kind of funny. That's you're right about the abrasion. And I've never seen a tree that's never seen a pine tree as the damage reacts that way. I've got a bottle to put that in. You've got a sample bottle? Yes, for the soil. Yeah, here. Let's identify that as point number one. That stake there. So you all know where it is. We have to sketch it. You got that, Sergeant Nevels? Yes, sir. Okay. Closest to the Woodbridge base. Point one. Point one. Let's go clockwise from there. Point two. Point two. So this tree is between point two and point three.
 
 [00:28:13] Rendlesham patrol recording:  
 Zero. That two other trees there with twenty. You find the movement. Tell them negative at this time.
@@ -2083,7 +2083,13 @@ No, you're talking about Tempel 1, the Deep Impact,
 Yeah.
 
 [02:08:45] James McCanney:  
-Probe hitting the comet. Is is that correct? That is correct. Oh, okay. No, the any events like that. In fact, we did see a bright flash, a secondary flash after the probe hit Comet Tempel 1 nucleus, the plume of material came out, and then there was an incredible flash, and that was an electrical discharge that attached to that material as it came out. But it's so far away from the sun that any of that would have been contained within the local plasma environment of the comet nucleus. So no, I wouldn't associate that with.
+Probe hitting the comet. Is is that correct?
+
+[02:08:48] Caller 13 (Blair):  
+That is correct.
+
+[02:08:49] James McCanney:  
+Oh, okay. No, the any events like that. In fact, we did see a bright flash, a secondary flash after the probe hit Comet Tempel 1 nucleus, the plume of material came out, and then there was an incredible flash, and that was an electrical discharge that attached to that material as it came out. But it's so far away from the sun that any of that would have been contained within the local plasma environment of the comet nucleus. So no, I wouldn't associate that with.
 
 [02:09:22] Art Bell:  
 All right, we're almost out of time, caller. Second question, fast.

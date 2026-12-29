@@ -335,10 +335,10 @@ My mailbox is bigger there. Okay. All right.
 Thank you very much.
 
 [00:33:45] Art Bell:  
-All right. Thank you, and we'll proceed from there. Somebody will look at these, whatever they are, and they'll be able to tell us, I'm sure, what they are. So you'll have to get a pretty good close-up of them, I suppose. Get a close-up of one, and then get all of them in the photo if you can. Wildcard. Here we go. Wildcard line. You're on the air.
+All right. Thank you, and we'll proceed from there. Somebody will look at these, whatever they are, and they'll be able to tell us, I'm sure, what they are. So you'll have to get a pretty good close-up of them, I suppose. Get a close-up of one, and then get all of them in the photo if you can. Wildcard. Here we go. Wildcard line. You're on the air. Hello.
 
 [00:34:03] Caller 5:  
-Hello. Art?
+Art?
 
 [00:34:04] Art Bell:  
 Yes. Turn your radio off, please.
@@ -2462,7 +2462,19 @@ If I ever, thank you, if I ever write another book, believe it or not, I'm going
 Hello, Art. This was Bill calling about the red mercury.
 
 [01:53:55] Art Bell:  
-Hey, Bill. Oh, I'm sorry. I was supposed to come right back to you. Yes. All right. Let's talk. Apologies.
+Hey, Bill.
+
+[01:53:56] Caller 18 (Bill):  
+Yes.
+
+[01:53:56] Art Bell:  
+Oh, I'm sorry. I was supposed to come right back to you. Yes. All right. Let's talk.
+
+[01:53:58] Caller 18 (Bill):  
+But it happens.
+
+[01:53:59] Art Bell:  
+Apologies.
 
 [01:54:00] Caller 18 (Bill):  
 No worries. Anyways, what it is basically is we and the Soviets, up until this stuff came out of South Africa, boosted our nuclear weapons with tritium. It's a gaseous isotope of hydrogen.
@@ -3035,10 +3047,10 @@ Yes, yes, a vibration. It felt like my entire bones were vibrating. It was very 
 Gotcha. Yes.
 
 [02:28:53] Caller 28:  
-And almost as soon as I did that, I look over my two friends experiencing the same thing. They're like, oh man, it's really weird. What is that? You know, and took us about maybe two, three minutes, and we kind of got our composure, and we went back to the porch and we just sit down and we're like, oh, it's really weird. You know, was that coming from that helicopter or what caused that?
+And almost as soon as I did that, I look over my two friends experiencing the same thing. They're like, oh man, it's really weird. What is that? You know, and took us about maybe two, three minutes, and we kind of got our composure, and we went back to the porch and we just sit down and we're like, oh, it's really weird. You know, was that coming from that helicopter or what caused that, right?
 
 [02:29:12] Art Bell:  
-Right. Yes.
+Yes.
 
 [02:29:13] Caller 28:  
 Here's where it gets weird, Art. Five minutes later, first we heard the sound of a woman screaming. I mean, and this was not just like "help me scream." This is like blood-curdling murder, like you know,

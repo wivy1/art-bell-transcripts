@@ -1371,10 +1371,16 @@ Yes, sir.
 Uh huh.
 
 [02:36:56] Caller 12:  
-I found one on the website, and and when I went on to it, I wanted to see the ultimate UFO page, [unclear], something like that, [unclear]. And when I punched it up, it said you're unauthorized, forbidden.
+I found one other website, and when I went on to it, I wanted to see the ultimate UFO page, [unclear], something like that, [unclear]. And when I punched it up, it said you're unauthorized, forbidden.
 
 [02:37:13] Art Bell:  
-What's up with that? I can't answer for somebody else's website. It may be that you do need some sort of authorization, or it may be that you've got a browser problem, or you know who knows. Where are you calling from, sir?
+Um-
+
+[02:37:14] Caller 12:  
+What's up with that?
+
+[02:37:14] Art Bell:  
+Well, I can't answer for somebody else's website. It may be that you do need some sort of authorization, or it may be that you've got a browser problem, or you know who knows. Where are you calling from, sir?
 
 [02:37:31] Caller 12:  
 I'm calling from the Antelope Valley. We're not far from you.

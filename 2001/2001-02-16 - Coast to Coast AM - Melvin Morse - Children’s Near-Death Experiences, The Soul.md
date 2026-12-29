@@ -1043,7 +1043,7 @@ Well, you know, I've seen it for myself, and you know, it was the first, you kno
 What about were there when half the brain was removed? That's incredible. Were there any missing memories?
 
 [01:15:27] Melvin Morse:  
-No, no, absolutely not. And this has been shown in animal research as well. And I started to say, Rupert Sheldrake is a very well-respected evolutionary biologist. You know, he came to this conclusion independently, in which he feels the best understanding of modern evolutionary biology is that we are constantly resonating with some sort of pattern of information outside of our body that you know that really codes for the information that allows us to be uniquely human. Animals are resonating with their sort of perfect animal image.
+No, no, absolutely not. And this has been shown in animal research as well. And I started to say, Rupert Sheldrake is a very well-respected evolutionary biologist. You know, he came to this conclusion independently, in which he feels the best understanding of modern evolutionary biology is that we are constantly resonating with some sort of pattern of information outside of our body that you know that really codes for the information that allows us to be uniquely human, or, or, you know, or any, you know, animals are resonating with their sort of perfect animal image.
 
 [01:16:05] Art Bell:  
 Okay, fine. Take this one on then. I'm sure you know the story of the lady who received, I think, heart and lung transplants all at once from a young man.
@@ -1784,10 +1784,22 @@ Hello, Dr. Morse.
 Hi.
 
 [02:01:06] Caller 3 (Shane):  
-I have a- I need to get his doctor's opinion on something that happened to me when I was about 20 years old. Incidentally, this is unrelated, Mr. Bell. I am an operator for WQBE AM 950, and I've been with you since the beginning.
+I have a- I need to get his doctor's opinion on something that happened to me when I was about 20 years old. Incidentally, this is unrelated, Mr. Bell. I am an operator for WQBE AM 950.
+
+[02:01:21] Art Bell:  
+Oh, right.
+
+[02:01:21] Caller 3 (Shane):  
+And I've been with you since the beginning.
 
 [02:01:24] Art Bell:  
-Oh, that's a long time. Oh, I see. All right. Well, that's a short time actually, but I'm glad you've been there.
+Oh, that's a long time.
+
+[02:01:24] Caller 3 (Shane):  
+Since you came back.
+
+[02:01:25] Art Bell:  
+Oh, I see. All right. Well, that's a short time actually, but I'm glad you've been there.
 
 [02:01:31] Caller 3 (Shane):  
 Had a really good friend in high school, and he was killed in a rock climbing accident. Well, a couple of weeks before he died, he and I were sitting around a campfire, and he was telling me about a dream he had involving his grandfather, who had passed away several years before. He said his grandfather had come to him in this dream and took him into the wall. His words, and he said to me very seriously, "I think it's my time to go." You know, being 18, 19 years old, we're laughing. Oh, come on, you know. We I didn't take it seriously. Well, two weeks later, he was killed.

@@ -47,7 +47,7 @@ But there may be people out there who don't, Art.
 Yes. Uh-huh.
 
 [00:05:58] Richard C. Hoagland:  
-Anyway, Peter was reasonably successful in getting all the way up to the district court.
+Anyway, Peter was reasonably successful in getting all the way up to, was it district court?
 
 [00:06:04] Art Bell:  
 Yes.
@@ -91,8 +91,8 @@ Obvious political sources.
 [00:08:33] Art Bell:  
 Okay. Right.
 
-[00:08:35] Peter Gersten:  
-Okay.
+[00:08:35] Richard C. Hoagland:  
+Okay?
 
 [00:08:35] Art Bell:  
 Right.

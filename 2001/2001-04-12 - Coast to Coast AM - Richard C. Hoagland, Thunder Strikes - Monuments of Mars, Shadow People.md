@@ -728,13 +728,25 @@ No.
 And that was my teacher. He adopted me as his grandson. I studied with him for close to 40 years, and he was a grand nagual, which means really a shaman. And by the way, we say shaman instead of shame because there's no shame in being a shaman. So that's the way we pronounce it instead of shaman, although I know it's the most accepted pronunciation, and grandfather, that's what I refer to calling, was a tremendous man of wisdom and knowledge. And to be blunt about it, I had to go and get permission. So actually, we're doing something very exclusive. I've never really sought a lot of publicity. I do my medicine dance. I share with people what I know.
 
 [00:55:51] Art Bell:  
-And I know it's like pulling teeth actually to get you- to get to you. Yes. And I know you don't seek publicity. No, I know that's true. For trying to get to you,
+And I know it's like pulling teeth actually to get you- to get to you.
 
-[00:56:00] Thunder Strikes:  
-I never have, actually.
+[00:55:55] Thunder Strikes:  
+Yeah.
+
+[00:55:55] Art Bell:  
+And I know, I know you don't seek publicity.
+
+[00:55:58] Thunder Strikes:  
+No, I- it's the first time I ever have, actually.
+
+[00:55:59] Art Bell:  
+I know that's true from trying to get to you.
+
+[00:56:02] Thunder Strikes:  
+So-
 
 [00:56:02] Art Bell:  
-So you had to- now-
+You had to- now, let me get this straight.
 
 [00:56:03] Thunder Strikes:  
 I had to get permission from the Council of Elders from these Twisted Hairs to talk about shadow people, because the first time that they recorded the incidences of the shadow people was in 1153 B.C., this organization, by the way, goes all the way back thousands of years before Christ, and they were originally called the Rattlesnake School, and they formulated themselves in 1253 B.C. in Oaxaca, down in the Yucatan, and I thought a lot this week. I thought, oh boy, great! You know, here's the first time I decided to really do anything public, and I'm supposed to speak about something that I have been told not to talk about until the timing was right.
@@ -1613,10 +1625,10 @@ Was hard to get an exact size of the shadow person because I ran across the stre
 Yeah, see that's why as our metabolism increases, Art, our heightened awareness brings them into the normal awareness screen of perception, where we're moving like say at the speed of sound, but they're operating in a parallel dimension and in the dimension which we can access to heightened awareness, and they're moving say maybe Mach 4, they're going above the speed of sound, so they're going to appear extremely fast to us. Does that make sense?
 
 [01:53:05] Art Bell:  
-Yes, it makes all the sense in the world. Yes, of course. All right, Wildcard line, you're on the air with Thunder Strikes.
+Yes, it makes all the sense in the world. Yes, of course. All right, Wildcard line, you're on the air with Thunder Strikes. Hello.
 
-[01:53:12] Caller 2 (Karen):  
-Hello. Oh, hi, Art. This is Karen from Iowa.
+[01:53:13] Caller 2 (Karen):  
+Oh, hi, Art. This is Karen from Iowa.
 
 [01:53:16] Art Bell:  
 Hello, Karen.
@@ -2042,13 +2054,13 @@ Parasites.
 And of course, what's interesting is the number of different pictures we have on here of different energies that do exist and can come over into our dimension and be very present. I find that very intriguing.
 
 [02:09:11] Art Bell:  
-All right. Let's see if we can do this quickly. First-time caller line, you're on the air with Thunder Strikes.
+All right. Let's see if we can do this quickly. First-time caller line, you're on the air with Thunder Strikes. Hello. Hello there.
 
-[02:09:17] Caller 5:  
-Hello.
+[02:09:19] Caller 5:  
+Art.
 
-[02:09:18] Art Bell:  
-Hello there. Yes.
+[02:09:19] Art Bell:  
+Yes.
 
 [02:09:20] Caller 5:  
 Yes, and good evening, Thunder Strikes.

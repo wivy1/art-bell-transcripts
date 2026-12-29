@@ -112,7 +112,13 @@ Thank you.
 Take care. That's Richard C. Hoagland in Manhattan. I think that I'm going to bring first René Barnett from Strange Universe on, and the subject we're about to tackle is a strange film that somehow showed up, and we're about to find out how. That's why she's here, apparently or allegedly, and I hope I'm getting this right. Smuggled out of Area 51, the apparent or alleged interrogation of an alien creature. René, are you there?
 
 [00:10:42] René Barnett:  
-I'm right here. Hi. Hi. How are you?
+I'm right here.
+
+[00:10:43] Art Bell:  
+Hi.
+
+[00:10:43] René Barnett:  
+Hi. How are you?
 
 [00:10:44] Art Bell:  
 Fine. Welcome to the program. René is a segment researcher. Is that correct? And producer.

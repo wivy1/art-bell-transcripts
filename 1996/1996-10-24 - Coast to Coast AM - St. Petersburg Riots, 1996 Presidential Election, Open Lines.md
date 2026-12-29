@@ -601,7 +601,19 @@ Yeah, you want to hear my millennium theory?
 Sure.
 
 [00:39:51] Caller 9:  
-Well, you know, Halloween is time that a lot of traditions honor their dead because they think that like our world and the spirit world are closer together, and so they have you know little ceremonies to honor their ancestors and stuff like that. Right. You know, a lot of those traditions follow like seasonal cycles, and I think, and it's really interesting. That's also like their New Year, and so I was thinking maybe the millennium is the same type of thing, only on a much grander scale, and that's why we have like the quickening and all that, because like the spirit world and our world, like maybe the door is wider open or something because of the millennium.
+Well, you know, Halloween is time that a lot of traditions honor their dead because they think that like our world and the spirit world are closer together, and so they have you know little ceremonies to honor their ancestors and stuff like that.
+
+[00:40:03] Art Bell:  
+Right.
+
+[00:40:04] Caller 9:  
+You know, a lot of those traditions follow like seasonal cycles.
+
+[00:40:07] Art Bell:  
+Mm-hmm.
+
+[00:40:07] Caller 9:  
+And I think, and it's really interesting. That's also like their New Year, and so I was thinking maybe the millennium is the same type of thing, only on a much grander scale, and that's why we have like the quickening and all that, because like the spirit world and our world, like maybe the door is wider open or something because of the millennium.
 
 [00:40:25] Caller 9:  
 Interesting, huh?
@@ -655,7 +667,13 @@ Sort of a Mad Maxine thing.
 Yep. That's exactly what I'd be like too.
 
 [00:41:15] Art Bell:  
-I know it is. I know. I. That's right. Your hair all ratty. I can almost. I can. It's like I can close my eyes and I can see you. Dirt...
+I know it is.
+
+[00:41:17] Caller 9:  
+With my hair all ratty.
+
+[00:41:17] Art Bell:  
+I know. I- That's right. Your hair all ratty. I can almost. I can. It's like I can close my eyes and I can see you. Dirt...
 
 [00:41:25] Caller 9:  
 Great.
@@ -1732,10 +1750,10 @@ Sure. Wayne Green talked all about it when he was on my program.
 Oh, really? So you've covered this and?
 
 [01:33:35] Art Bell:  
-Oh, in great detail.
+Oh, in great detail. Yes.
 
-[01:33:35] Caller 26 (Chris):  
-Yes. Okay. All right. And so why do you think this is not well covered by the press in general, and hardly anybody knows about it?
+[01:33:36] Caller 26 (Chris):  
+Okay. All right. And so why do you think this is not well covered by the press in general, and hardly anybody knows about it?
 
 [01:33:47] Art Bell:  
 Well, I would say before it's going to get a lot of accolades, it's going to have to have clinical trials.
@@ -1831,7 +1849,19 @@ And then also, I want to tell you that I had a an astral projection into the fut
 You did.
 
 [01:36:55] Caller 27 (Jennifer):  
-Yes. And I saw the triangular spacecraft, as and it had U.S. government marks on it. It did. Yes. Wow. Well, what happened? I was crossing a bridge, and
+Yes. And I saw the triangular spacecraft, as and it had U.S. government marks on it.
+
+[01:37:06] Art Bell:  
+It did?
+
+[01:37:06] Caller 27 (Jennifer):  
+Yes. And-
+
+[01:37:08] Art Bell:  
+Wow.
+
+[01:37:09] Caller 27 (Jennifer):  
+Well, what happened, I was crossing a bridge, and
 
 [01:37:12] Art Bell:  
 Although you know something, was it Joyce?
@@ -1951,10 +1981,16 @@ What's that?
 All of it.
 
 [01:40:12] Caller 29:  
-All of Iceland. Yeah. So what happened? I mean,
+All of Iceland?
+
+[01:40:14] Art Bell:  
+Yeah.
+
+[01:40:15] Caller 29:  
+So what happened? I mean, Reykjavik is underwater?
 
 [01:40:16] Art Bell:  
-You think what happened? Yeah, of course, 34 feet under.
+What do you think would happen? Yeah, of course, 34 feet under.
 
 [01:40:20] Caller 29:  
 Jesus.
@@ -1987,13 +2023,13 @@ And so you know the runic letters are you know that's for a lot of people they c
 Yes.
 
 [01:41:11] Caller 29:  
-But I came across something very interesting in a are you familiar with the Man Myth and Magic series, it's like 24 volumes of different
+But I came across something very interesting in a are you familiar with the Man Myth and Magic series, it's like 24 volumes of different esoteric and mystical.
 
 [01:41:19] Art Bell:  
-Esoteric and mystical. Yes, I have seen it. Yes. Okay.
+Yes, I have seen it. Yes.
 
-[01:41:22] Caller 29:  
-Well, I just found this really interesting thing where this particular, during the '20s, when the Germans were intensely seeking for identity, this particular person by the last name of Kummer, K-U-M-M-E-R, came up with an interesting runic yoga in which the person
+[01:41:21] Caller 29:  
+Okay. Well, I just found this really interesting thing where this particular, during the '20s, when the Germans were intensely seeking for identity, this particular person by the last name of Kummer, K-U-M-M-E-R, came up with an interesting runic yoga in which the person
 
 [01:41:41] Art Bell:  
 Would yoga.
@@ -3899,10 +3935,10 @@ We scooped it up, put it in a coffee can, and we're going to have a service. No,
 On a totally different subject.
 
 [02:51:04] Art Bell:  
-Yeah, sure. Try something else.
+Yeah, sure. Try something else. Let's hear that.
 
-[02:51:06] Caller 51:  
-Let's hear that. Yeah, I was asking my girl, my my psycho ex girlfriend, why
+[02:51:07] Caller 51:  
+Yeah, I was asking my girl, my my psycho ex girlfriend, why
 
 [02:51:13] Art Bell:  
 Your psycho

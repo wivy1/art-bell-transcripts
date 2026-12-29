@@ -623,7 +623,13 @@ And this was quite intense, and it was very disturbing because everybody would l
 Good Lord!
 
 [01:02:05] Barry Taff:  
-And this course terrified the son, and they try to stay away from home as much as possible. We did see and record some more lights, but the lights we saw, what we recorded on 35-millimeter film, did not resemble what we saw. We saw balls of light flying about the room like comets. What we caught seemed to be time lapses, these arcs. One of the arcs frames Doris perfectly, as if it's like somehow related to her. And we didn't see this, but maybe our film speed or the shutter speed was too low. So be like if you had a camera and trying to photograph stars, you didn't have a moving platform, you'd get a streak. This might be the same thing we were getting a time lapse.
+And this course terrified the son, and they try to stay away from home as much as possible. We did see and record some more lights, but the lights we saw, what we recorded on 35-millimeter film, did not resemble what we saw. We saw balls of light flying about the room like comets. What we caught seemed to be time lapses, these arcs. One of the arcs frames Doris perfectly, as if it's like somehow related to her.
+
+[01:02:35] Art Bell:  
+Uh-huh.
+
+[01:02:35] Barry Taff:  
+And we didn't see this, but maybe our film speed or the shutter speed was too low. So be like if you had a camera and trying to photograph stars, you didn't have a moving platform, you'd get a streak. This might be the same thing we were getting a time lapse.
 
 [01:02:48] Art Bell:  
 Oh, I understand.
@@ -857,10 +863,16 @@ How did that not happen to you? I mean, whether you're there to witness it or yo
 Well, for some reason in this particular case, whatever the phenomenon was we were dealing with, it seemed to take a particular interest in Jeff Wheatcraft. It attacked him probably four to five, maybe six times during the course of this investigation. And again, if you believe anything coming out of a Ouija board, whether it's just like you know psychic on the part of the people you know manipulating the planchette, or it's something discarnate, you know who knows. It said information came out that a man named Herman Hendrickson apparently had been drowned in 1930 in San Pedro Bay, and the Ouija board said it was Herman Hendrickson, and that his killer looked just like Jeff. His murderer looked like Jeff, and that's why he was after him.
 
 [01:24:31] Art Bell:  
-All right, that implies obviously that there is. It goes to the whole nature of what is a soul and what is a ghost. What do you think a ghost is? There are really, in your opinion, there are real ghosts or just poltergeist activity?
+All right, that implies obviously that there is. It goes to the whole nature of what is a soul and what is a ghost. What do you think a ghost is? There are really, in your opinion, there are real ghosts-
 
-[01:24:47] Barry Taff:  
-No, I for one see. I'd say that the vast majority of the cases I've investigated and that I know about, I'd say fall under the heading of poltergeist or, you know, psychokinetic manifestations. But then we have those that are clear-cut hauntings that we and I can discuss those later on this evening. But see, we thought this case was a poltergeist manifestation, and we thought the reason the phenomenon was attacking Jeff was is that Jackie Hernandez was very attracted to my associate Barry Conrad, who looks a little bit like Elvis Presley, and she felt that Jeff, his best friend and associate in his work, was an impediment to her growing closer. And she thought if he was out of the way, she'd have a clear path to getting closer to Barry.
+[01:24:46] Barry Taff:  
+Well-
+
+[01:24:46] Art Bell:  
+Or just poltergeist activity or what?
+
+[01:24:48] Barry Taff:  
+Oh no, I, I for one, see, I'd say that the vast majority of the cases I've investigated and that I know about, I'd say fall under the heading of poltergeist or, you know, psychokinetic manifestations. But then we have those that are clear-cut hauntings that we and I can discuss those later on this evening. But see, we thought this case was a poltergeist manifestation, and we thought the reason the phenomenon was attacking Jeff was is that Jackie Hernandez was very attracted to my associate Barry Conrad, who looks a little bit like Elvis Presley, and she felt that Jeff, his best friend and associate in his work, was an impediment to her growing closer. And she thought if he was out of the way, she'd have a clear path to getting closer to Barry.
 
 [01:25:31] Art Bell:  
 Therefore, motive for the attacks.
@@ -2477,7 +2489,7 @@ Oh, hi. I'm calling from Santa Fe, New Mexico. My name is Jessie.
 Hi.
 
 [03:21:33] Caller 27 (Jessie):  
-I'm calling because I've been a listener for quite a long time. I've been wondering about if about a year ago you read a letter on the air about a gentleman who said that he was that somebody that him and his girlfriend were sitting in a cafe and they came to themselves from the future.
+I'm calling because I've been a listener for quite a long time. I've been wondering about if about a year ago you read a letter on the air about a gentleman who said that he was that somebody that him and his girlfriend were sitting in a cafe and they came to themselves from the future? Do you remember that?
 
 [03:21:55] Art Bell:  
 Oh, I re- I do remember that. Yes.

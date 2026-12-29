@@ -794,7 +794,13 @@ West of the Rockies, you're on the air.
 Yes, my friend, fellow Gemini.
 
 [01:18:32] Art Bell:  
-Yes, sir. Yes, sir.
+Yes, sir.
+
+[01:18:32] Caller 4:  
+Good evening.
+
+[01:18:33] Art Bell:  
+Yes, sir.
 
 [01:18:34] Caller 4:  
 I have a question, a statement, and a quickie little story. Question is the Bible for those that read clearly states that God says not to get involved. Do not seek, look for, or try to contact spirits or the dead.

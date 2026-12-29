@@ -347,7 +347,25 @@ You have to have a little bit of faith in what you're dealing with, and realize 
 It's like it is when you go to an attorney.
 
 [00:39:41] Robert Ghost Wolf:  
-Yeah, yes, it is, and you also don't know But you know, well, what do they call 144,000 attorneys at the bottom of the ocean? A good start, you know. Yeah, but it's a matter of discerning and trusting your soul, because when you go there, it's a very serious thing. It's not serious glum. It's very serious when you go up on a mountain for a vision quest, or you go up there to smoke your pipe and you talk to grand. It's a very serious thing. It's not something to be taken lightly because you have to know what it is you're asking for, and you have to go through several stages before those answers come. It's like any other discipline. You know, you have to sit there, you have to fast a little, you have to think about what it is you're going up to.
+Yeah, yes, it is, and you also don't know the outcome.
+
+[00:39:44] Art Bell:  
+Yeah, that's exactly right.
+
+[00:39:46] Robert Ghost Wolf:  
+But, you know, well, what do they call 144,000 attorneys at the bottom of the ocean?
+
+[00:39:51] Art Bell:  
+A good start.
+
+[00:39:51] Robert Ghost Wolf:  
+You know.
+
+[00:39:52] Art Bell:  
+Yeah.
+
+[00:39:53] Robert Ghost Wolf:  
+But it's a matter of discerning and trusting your soul, because when you go there, it's a very serious thing. It's not serious glum. It's very serious when you go up on a mountain for a vision quest, or you go up there to smoke your pipe and you talk to grand. It's a very serious thing. It's not something to be taken lightly because you have to know what it is you're asking for, and you have to go through several stages before those answers come. It's like any other discipline. You know, you have to sit there, you have to fast a little, you have to think about what it is you're going up to.
 
 [00:40:36] Art Bell:  
 I'd kind of like to know what fasting does, and we're at the top of the hour here, so we'll break off and we'll jump back into this as we come back. Robert Ghost Wolf is my guest, and I would warn those of you who are not ready for heavy information, it might be time to tune out.
@@ -1472,10 +1490,16 @@ Good morning, Art and Robert.
 Morning, morning.
 
 [02:35:26] Caller 10 (Jerry):  
-This is Jerry in Felton listening to KSCO, one of your newer stations, in Santa Cruz.
+This is Jerry in Felton listening to KSCO, one of your newer stations.
+
+[02:35:31] Art Bell:  
+In Santa Cruz.
+
+[02:35:32] Caller 10 (Jerry):  
+Yes.
 
 [02:35:33] Art Bell:  
-Yes. Yes, sir.
+Yes, sir.
 
 [02:35:35] Caller 10 (Jerry):  
 Art, it seems like the quickening is even occurring to your own programming. These last two or three weeks have been the most amazing yet.

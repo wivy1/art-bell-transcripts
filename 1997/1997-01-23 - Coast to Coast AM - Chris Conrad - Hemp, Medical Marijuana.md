@@ -1020,7 +1020,13 @@ So they said it gave people migraine headaches.
 Exactly. They said that the withdrawal symptom of marijuana is that it causes migraine headaches.
 
 [01:48:42] Art Bell:  
-I see. Anti-marijuana Line. You're on the air with Chris Conrad. Hi. Hi. Where are you, sir?
+I see. Anti-marijuana Line. You're on the air with Chris Conrad. Hi.
+
+[01:48:47] Caller 9 (Monty):  
+Hi.
+
+[01:48:48] Art Bell:  
+Where are you, sir?
 
 [01:48:49] Caller 9 (Monty):  
 I'm in Central Nebraska.
@@ -1319,10 +1325,10 @@ How do you find media reaction generally? You don't hear a lot of big national d
 That's an interesting point because, in general, it's a fine line that we're walking through here. For example, I had some networks that I was talking to certain point about the industrial hemp issue, and they said, "So what's the controversy? There's no drug in it, you know. What's the controversy?" I'm going, "Well, it's illegal." They said, "Yeah, but you know, what's the controversy? You know." So, and also with the medical marijuana issue, I've had people, you know, when we talk about doing a program, and someone say, "Well, that's a no-brainer. Of course, medical marijuana should be legal." But then it's like, well, it's not happening, you know, except for when the people move these agendas forward themselves. One of the things that's really been hilarious to me, though, Art, is I did a program, for example, that was broadcast in North Dakota, and before the show, the host was telling me, "Oh, these guys are going to tear you apart. You know, this very conservative country up here, we really hate marijuana and all this stuff." And then, you know, when we did the program, as it turned out, we had police officers saying that they felt that the marijuana laws were a waste of their time and resources. Sure. We had farmers asking technical questions about it. You know, it turned out almost nobody was against it.
 
 [02:09:58] Art Bell:  
-Well, I sense that there's been a shift. There's been a shift in attitude in the U.S., and that's how you got the votes in Arizona and California, and other states are going to follow east of the Rockies. You're on the air with Chris Conrad. Hi. Hi.
+Well, I sense that there's been a shift. There's been a shift in attitude in the U.S., and that's how you got the votes in Arizona and California, and other states are going to follow. East of the Rockies, you're on the air with Chris Conrad. Hi.
 
-[02:10:09] Caller 11:  
-Good morning, Mr. Bell.
+[02:10:08] Caller 11:  
+Hi. Good morning, Mr. Bell.
 
 [02:10:10] Art Bell:  
 Good morning. Where are you?

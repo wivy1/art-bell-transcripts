@@ -3112,7 +3112,13 @@ Thank you. Okay,
 Art. Take care.
 
 [02:57:02] Art Bell:  
-Take care, Richmond, Virginia, and a bit of a bronchial condition. The mystery case of the hissy fit and kitty. Every Sunday for six weeks, Carolyn Tinnerley's cat attacked her. This is from the Fresno Bee, by the way. She'd lived with the cat for years. He was good-natured, but all of a sudden, and only on Sundays, the cat had become insane. After searching for solutions and consulting experts, Tinnerley finally turned to a cat shrink. Now, this is a weird story. Every Sunday for six weeks, this cat went insane and attacked her owner. I have the answer to why. Why do you think? Why do you think this cat went insane on the same day every week? Anybody have any guesses? The answer coming up. East of the Rockies, you're on the air. Hello. Good morning. Good morning.
+Take care, Richmond, Virginia, and a bit of a bronchial condition. The mystery case of the hissy fit and kitty. Every Sunday for six weeks, Carolyn Tinnerley's cat attacked her. This is from the Fresno Bee, by the way. She'd lived with the cat for years. He was good-natured, but all of a sudden, and only on Sundays, the cat had become insane. After searching for solutions and consulting experts, Tinnerley finally turned to a cat shrink. Now, this is a weird story. Every Sunday for six weeks, this cat went insane and attacked her owner. I have the answer to why. Why do you think? Why do you think this cat went insane on the same day every week? Anybody have any guesses? The answer coming up. East of the Rockies, you're on the air. Hello.
+
+[02:58:12] Caller 28:  
+Good morning.
+
+[02:58:13] Art Bell:  
+Good morning.
 
 [02:58:14] Caller 28:  
 I think Mel's out of line.
@@ -3199,10 +3205,10 @@ Yeah, I can sympathize a little bit. But anyway, I called about a different thin
 Yes.
 
 [03:00:45] Caller 29 (Max):  
-You were talking about the ice shelf down in
+You were talking about the ice shelf down in Antarctica?
 
 [03:00:49] Art Bell:  
-The Larsen Ice Shelf. Yes.
+The Larsen, Larsen Ice Shelf. Yes.
 
 [03:00:52] Caller 29 (Max):  
 Yeah. Well, I had a talk with some friends a while back about some things that might be occurring, and there's a lot of weight in water on Antarctica, right? When all that weight is relieved and put into the ocean, where does it go?

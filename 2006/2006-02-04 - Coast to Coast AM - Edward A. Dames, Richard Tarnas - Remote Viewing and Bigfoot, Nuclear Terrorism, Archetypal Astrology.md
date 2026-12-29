@@ -800,7 +800,13 @@ Yes.
 I think you're the that presumes that it's one or the other, or it's a kind of you know wrestling match between them. But if one instead looks upon these, you know, archetypal forces, to use a Jungian frame of reference, it's more like the human being can play a more or less conscious role in participating in how they are expressed.
 
 [00:58:48] Art Bell:  
-Well, let me drag it down probably a little bit by saying this: I'm a Gemini, Richard, and I've read several good books that describe the general traits and personality aspects that can be expected of a Gemini, and I must say that the general truths listed for a Gemini, traits and so forth seem incredibly convincing. In other words, when I read my Sun sign characteristics, it nails me to a T. Now, that does seem like a strong force. I mean, it seems like a strong, established truth of some kind. It doesn't mean it doesn't dictate any specific behavior at any specific time, but darn, it seems real.
+Well, let me drag it down probably a little bit by saying this: I'm a Gemini, Richard, and I've read several good books that describe the general traits and personality aspects that can be expected of a Gemini, and I must say that the general truths listed for a Gemini, traits and so forth seem incredibly convincing. In other words, when I read my Sun sign characteristics, it nails me to a T.
+
+[00:59:25] Richard Tarnas:  
+Mm-hmm.
+
+[00:59:26] Art Bell:  
+Now, that does seem like a strong force. I mean, it seems like a strong, established truth of some kind. It doesn't mean it doesn't dictate any specific behavior at any specific time, but darn, it seems real.
 
 [00:59:42] Richard Tarnas:  
 Yes, no, I'm not in any way doubting its reality. What I'm rather saying, see, I think the where the resistance, and I think it's a healthy resistance to astrology as being deterministic, doesn't come from something like that where you recognize, you know, certain, you know, personality characteristics, and the fact that you're a Gemini. Rather, it comes from a sense that I have no choice in how I'm going to express, in this case, let's say that the range of ways in which a Gemini could express itself. Let me. I happen to look up your birth chart since your birth date is on the -
@@ -1319,7 +1325,13 @@ I would-I mean, there's a difference between you know a single highly developed 
 Yeah, we'll call ourselves the Borg Club or something. Listen, let me drag you backwards for a second, and a basic question that I probably should have asked an hour ago at least, and that is, we've talked about the effect a lot. What we haven't talked about is the causative factor. I mean, for example, is it when we're talking about planetary alignments and meanings from that? Are we talking about gravitational effects, in your opinion, or what are the mechanics, the actual mechanics involved in the influence?
 
 [01:46:36] Richard Tarnas:  
-Yeah, that's a it's you know here's where I would use John Mack's phrase that it's an authentic mystery. I don't think anybody really knows, but I would be personally surprised to discover that there was a purely you know physical sort of something like you know electromagnetism or something like that that was causing these correlations to occur. I think it's much more likely that the universe is so fully integrated that the heavens and the earth, the planets and the and human beings and human consciousness are all coherently part of a single universally ordered system,
+Yeah, that's a it's you know here's where I would use John Mack's phrase that it's an authentic mystery.
+
+[01:46:41] Art Bell:  
+Aha.
+
+[01:46:41] Richard Tarnas:  
+I don't think anybody really knows, but I would be personally surprised to discover that there was a purely you know physical sort of something like you know electromagnetism or something like that that was causing these correlations to occur. I think it's much more likely that the universe is so fully integrated that the heavens and the earth, the planets and the and human beings and human consciousness are all coherently part of a single universally ordered system,
 
 [01:47:27] Art Bell:  
 But not gravity, Richard. And you see, when you talk to a real astronomer, for example, they there's a gigantic chuckle factor there because they know what the gravitational effect of oh, for example, Mars is. They will concede the moon is a big one, but for the other planets, they become so infinitesimal that they do chuckle, Richard, at the possibility they're affecting it. So that would mean there would have to be some other.

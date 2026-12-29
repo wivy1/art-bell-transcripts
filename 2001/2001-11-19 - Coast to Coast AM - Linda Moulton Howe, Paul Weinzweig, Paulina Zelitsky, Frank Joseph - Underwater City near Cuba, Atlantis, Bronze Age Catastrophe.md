@@ -497,7 +497,13 @@ Oh, absolutely, and it was a mysterious sinking that USS Maine. It was 3 miles o
 So these are actual cameras.
 
 [00:42:36] Linda Moulton Howe:  
-Yeah, they actually have some preliminary videotape, and over the past several months,
+Yeah, they actually have some preliminary videotape,
+
+[00:42:39] Art Bell:  
+Huh.
+
+[00:42:40] Linda Moulton Howe:  
+And over the past several months,
 
 [00:42:43] Art Bell:  
 Everybody should know how important this story is because everybody shut their mouth. You as you investigated, we found out National Geographic was looking into it and had an ongoing project, and they shut their mouths. Boy, they wouldn't tell us a thing.

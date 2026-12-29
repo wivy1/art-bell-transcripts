@@ -470,7 +470,13 @@ Wow! Wow! That's great. That is great.
 So you've got something here that already qualifies for Guinness.
 
 [00:17:06] Mel Waters:  
-That is wonderful. Oh gosh, I like that. That's great. Did you said 1,600 feet?
+That is wonderful.
+
+[00:17:07] Caller 3 (Dave):  
+Yep.
+
+[00:17:09] Mel Waters:  
+Oh gosh, I like that. That's great. Did you said 1,600 feet?
 
 [00:17:14] Caller 3 (Dave):  
 That's what they said. Yeah, 1,640 feet. It says with current technology is about
@@ -641,7 +647,13 @@ I wouldn't know about grid points other than I know they exist.
 Do you know anything about the grid?
 
 [00:20:00] Art Bell:  
-I will. Well, I know. I've yes. Thank you, sir, from Austin. I've heard about grid points, but I would have no way of knowing where they are and whether this is one of them. I wouldn't know. Now this is just a hole, and he's right. There is something a little paranormal about it when you consider the dog story. I tell you, Mel, hold on. All right, stand by. We'll be right back to you. Well, here's somebody from Las Vegas. Mike suggests that we throw a cat down the hole. Listen to the cat scream as it goes down. It's a horrible idea. I don't know about people who do that. Throw down a cat. Oh man! And you'd hear the echoes sort of going down. I'm not for that at all. All right, Mel. Here comes more people. First-time caller line. You're on the air with Mel with the hole.
+I will. Well, I know. I've yes. Thank you, sir, from Austin. I've heard about grid points, but I would have no way of knowing where they are and whether this is one of them. I wouldn't know. Now this is just a hole, and he's right. There is something a little paranormal about it when you consider the dog story. I tell you, Mel, hold on, all right?
+
+[00:20:21] Mel Waters:  
+Mm-hmm.
+
+[00:20:21] Art Bell:  
+Stand by. We'll be right back to you. Well, here's somebody from Las Vegas. Mike suggests that we throw a cat down the hole. Listen to the cat scream as it goes down. It's a horrible idea. I don't know about people who do that. Throw down a cat. Oh man! And you'd hear the echoes sort of going down. I'm not for that at all. All right, Mel. Here comes more people. First-time caller line. You're on the air with Mel with the hole.
 
 [00:21:01] Caller 5:  
 Art, why don't you have somebody? I know you're connected with somebody that's got radar available. Radar would be the way to go to find out the depth.

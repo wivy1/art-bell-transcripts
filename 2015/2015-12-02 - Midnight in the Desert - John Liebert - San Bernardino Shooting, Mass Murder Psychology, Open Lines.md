@@ -188,7 +188,13 @@ Well, I like.
 Oh oh oh! You suddenly disappeared, kinda. I'm sorry. Your audio just sounded bad. I don't know what happened. I'm going to guess you might have pulled the wire, so I'm sorry if I had you do that. Truly, I am. Well, okay, so let's go to the phone and say, Missoula, Montana. You are on the air. Hello.
 
 [00:33:14] Caller 2:  
-Yes, hello, sir. Hi. Hi. Thank you for taking my call.
+Yes, hello, sir.
+
+[00:33:15] Art Bell:  
+Hi.
+
+[00:33:16] Caller 2:  
+Hi. Thank you for taking my call.
 
 [00:33:19] Art Bell:  
 You're welcome.

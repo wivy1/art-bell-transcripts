@@ -139,10 +139,10 @@ Yeah, well, that's the digital Gaia hypothesis. We can separate it from Google. 
 Oh yes.
 
 [00:14:08] Marcus Hutter:  
-Lots of services and virtual agents doing all kinds of jobs in the background autonomously. Of course, much of it is triggered by the user input. But even if all users would stop, you know, a lots of these processes would run out. And the digital Gaia hypothesis is that if you have a structure which is complicated enough, such as the internet, you know, maybe a little bit more, maybe another tenfold increase in computing power or something, then suddenly it will awake. You know, maybe it comes up with a sentence, you know, "I'm thinking, therefore I am," or something like that.
+Lots of services and virtual agents doing all kinds of jobs in the background autonomously. Of course, much of it is triggered by the user input. But even if all users would stop, you know, a lots of these processes would run out. And the digital Gaia hypothesis is that if you have a structure which is complicated enough, such as the internet, you know, maybe a little bit more, maybe another tenfold increase in computing power or something, then suddenly it will awake. You know, maybe it comes up with a sentence, you know, "I'm thinking, therefore I am," or something like that. Yeah, that is a possibility.
 
 [00:14:44] Art Bell:  
-Can you envision that? Is that possible?
+Can you, can you envision that? Is that possible?
 
 [00:14:47] Marcus Hutter:  
 Ah, I couldn't rule it out. Yeah, I think that's possible.

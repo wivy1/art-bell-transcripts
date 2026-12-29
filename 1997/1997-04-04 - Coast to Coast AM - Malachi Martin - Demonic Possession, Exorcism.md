@@ -950,10 +950,7 @@ Yes, you do, you do, you do. I remember walking with a friend of mine, walking h
 You knew that.
 
 [01:21:41] Malachi Martin:  
-I knew that. Yeah, because of the demons with them.
-
-[01:21:44] Malachi Martin:  
-And I said something like, [unclear: Jesus Christ, my Christ]. I said, no, no, let's walk on.
+I knew that. Yeah, because of the demons with them. And I said something like, Jesus Christ. My friend said [unclear]. I said, no, no, let's walk on.
 
 [01:21:52] Art Bell:  
 Okay, I'm starting to lose you a little audio-wise here, Father.

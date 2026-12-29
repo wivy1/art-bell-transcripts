@@ -2074,7 +2074,13 @@ And to get better imaging of what's below. Now they found out that each of the c
 Wow! So there's a symmetry to it.
 
 [02:21:56] Caller 23 (Herr Wilhelm):  
-Yes. Wow. They found out that that they had the. Of course, it showed one of the stones. It showed the stones that they used over the sides of the ark to stabilize it in the heavy seas.
+Yeah.
+
+[02:21:57] Art Bell:  
+Wow.
+
+[02:21:57] Caller 23 (Herr Wilhelm):  
+They found out that that they had the. Of course, it showed one of the stones. It showed the stones that they used over the sides of the ark to stabilize it in the heavy seas.
 
 [02:22:09] Art Bell:  
 And yes, and they did, and they called them anchors.

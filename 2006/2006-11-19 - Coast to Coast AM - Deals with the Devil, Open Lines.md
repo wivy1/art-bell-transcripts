@@ -1166,7 +1166,13 @@ I mean, I don't. You look at a tree, and some people might see God. Other people
 I mean, what do you imagine, Motel 666, or what?
 
 [01:48:37] Caller 17 (Josie):  
-No, I just kind of imagine, or how we kind of both believe that when it's over, we kind of just go to a collective waiting room, so to speak, where you kind of hang out with other people who have also passed over.
+No, I just kind of imagine, or how we kind of both believe that when it's over, we kind of just go to a collective waiting room, so to speak,
+
+[01:48:47] Art Bell:  
+Mm-hmm.
+
+[01:48:48] Caller 17 (Josie):  
+where you kind of hang out with other people who have also passed over.
 
 [01:48:53] Art Bell:  
 Yes,
@@ -1175,7 +1181,13 @@ Yes,
 And that there's no fire, brimstone, or clouds and harps.
 
 [01:49:01] Art Bell:  
-But again, I just I don't see how you can avoid that belief and believe in Lucifer and the devil. I, you know, if the devil is real, then he's a the number one fallen angel, the real bad guy, the anti-God. And it seems to me that what awaits you is not what awaits those who believe in God. Or maybe I'm the one who's mixed up. I don't know.
+But again, I just I don't see how you can avoid that belief and believe in Lucifer and the devil. I, you know, if the devil is real, then he's a the number one fallen angel, the real bad guy, the anti-God.
+
+[01:49:20] Caller 17 (Josie):  
+Mm-hmm.
+
+[01:49:20] Art Bell:  
+And it seems to me that what awaits you is not what awaits those who believe in God. Or maybe I'm the one who's mixed up. I don't know.
 
 [01:49:33] Caller 17 (Josie):  
 Well, from what I have heard from Satan myself, is that I'm not going to be if I go to hell.
@@ -1640,7 +1652,13 @@ Oh yes.
 Yes. Yeah. Yeah. Actually, I didn't want to talk about the fiber optics. I just mentioned that as a point and kind of got off on a tangent. But what I wanted to talk about actually was as far as your views on the medical marijuana issue.
 
 [02:08:26] Art Bell:  
-My views on medical marijuana. Really? I don't think I've mentioned medical marijuana tonight at all, have I?
+My views on medical marijuana. Really?
+
+[02:08:29] Caller 21 (Mike):  
+Yeah.
+
+[02:08:29] Art Bell:  
+I don't think I've mentioned medical marijuana tonight at all, have I?
 
 [02:08:33] Caller 21 (Mike):  
 No, you haven't at all.
@@ -1862,7 +1880,13 @@ Exactly. I was making pretty good money. I didn't need their money. I didn't wan
 Mm.
 
 [02:21:08] Caller 23 (Karen):  
-Yeah. So then, the people I've been was started to meet. All of a sudden, started talking about how they knew people. You know. And the next gig we went to the four weeks later. They had set up cameras and photograph equipment and recording equipment and a van outside. Nobody would say what it was about. And then the mafia shows up.
+Yeah. So then, the people I've been was started to meet. All of a sudden, started talking about how they knew people. You know. And the next gig we went to the four weeks later. They had set up cameras and photograph equipment and recording equipment and a van outside. Nobody would say what it was about.
+
+[02:21:36] Art Bell:  
+Mm-hmm.
+
+[02:21:37] Caller 23 (Karen):  
+And then the mafia shows up.
 
 [02:21:40] Art Bell:  
 The mafia.

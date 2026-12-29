@@ -128,7 +128,13 @@ Yeah,
 I wonder what they did say.
 
 [00:32:36] Caller 2 (Teresa):  
-Well, see, I read this book, *Maya Cosmogenesis*, and it said something about something striking the Earth in 2012. And I didn't know, you know, is the comet LINEAR... pass by Earth's orbit or anything?
+Well, see, I read this book, *Maya Cosmogenesis*-
+
+[00:32:42] Art Bell:  
+Yes.
+
+[00:32:42] Caller 2 (Teresa):  
+And it said something about something striking the Earth in 2012. And I didn't know, you know, is the comet LINEAR... pass by Earth's orbit or anything?
 
 [00:32:52] Art Bell:  
 Well, it'll be long gone by 20... or back again by 2012. I don't know, or sucked into the sun.
@@ -644,7 +650,13 @@ Then, Dynamo Jack, Doctor Dynamo Jack, applies electricity to the acupuncture ne
 Sure. Sure. Okay. Do you know offhand how much current, voltage, and current?
 
 [01:05:19] Neil Slade:  
-In this particular case, I don't know the exact current, and as a general rule, I couldn't tell you how much voltage it is. Something that would it's one. I haven't had the electric acupuncture done, but I have been told it just feels like a warmth or heat. You feel it as heat being applied to where that is, and the doctors who use that have a big machine or that sits on a tabletop, and you plug it into 120 volts, and then through the transformer, it sends the safe amount of current through the acupuncture jump cables, which are clipped onto the acupuncture needle.
+In this particular case, I don't know the exact current, and as a general rule, I couldn't tell you how much voltage it is. Something that would it's one. I haven't had the electric acupuncture done, but I have been told it just feels like a warmth or heat. You feel it as heat being applied-
+
+[01:05:40] Art Bell:  
+Okay.
+
+[01:05:40] Neil Slade:  
+To where that is, and the doctors who use that have a big machine or that sits on a tabletop, and you plug it into 120 volts, and then through the transformer, it sends the safe amount of current through the acupuncture jump cables, which are clipped onto the acupuncture needle.
 
 [01:06:03] Art Bell:  
 Okay. However, all right. You know, I really, in the future, if you're able to find out for me, yeah, I would like to know the voltage and current involved. But I understand you don't know, so jumper cables. I don't know. I'd use that phrase.
@@ -662,7 +674,19 @@ But in this particular video, electric acupuncture is used. However, there's no 
 He's jumping around like a fish on a frying pan.
 
 [01:07:18] Neil Slade:  
-That's right. Yeah, put a mild. He's feeling it, and he's saying it's not a very. He doesn't describe it as a mild shock. He says he's getting very powerful electric currents going through his body.
+That's right. Yeah, put a mild. He's feeling it, and he's saying it's not a very. He doesn't describe it as a mild shock. He says he's getting very powerful-
+
+[01:07:28] Art Bell:  
+Yeah.
+
+[01:07:28] Neil Slade:  
+Electric currents-
+
+[01:07:30] Art Bell:  
+Yup.
+
+[01:07:30] Neil Slade:  
+Going through his body.
 
 [01:07:31] Art Bell:  
 Right.
@@ -908,7 +932,13 @@ I believe many years ago I first saw this clip on PBS.
 Okay.
 
 [01:18:30] Neil Slade:  
-All right. So. And now in the preparation for the upcoming book and movie that Lawrence is doing on this fellow, now he got the scientists to come to Bali and did the research. But Dynamo Jack is not the first one to undergo really rigorous scientific investigation.
+All right. So. And now in the preparation for the upcoming book and movie that Lawrence is doing on this fellow, now he got the scientists to come to Bali and did the research. But Dynamo Jack is not the first one to undergo really rigorous-
+
+[01:18:49] Art Bell:  
+Right.
+
+[01:18:50] Neil Slade:  
+Scientific investigation.
 
 [01:18:52] Art Bell:  
 Oh, I know a lot of yogis have.
@@ -995,7 +1025,13 @@ Yeah.
 Now that's some notion.
 
 [01:27:50] Neil Slade:  
-Now, now this is. Believe me, this is not my idea. I'm relaying to you and your audience. Yes. The newest scientific findings on our nervous system, and interestingly enough, it really ties in with Dynamo Jack, because Dynamo Jack, when he explains where he's generating the electricity from that he then guides and controls with his big brain, he points to the area where the scientists are saying our second brain is.
+Now, now this is. Believe me, this is not my idea. I'm relaying to you and your audience. Yes. The newest scientific findings on our nervous system, and interestingly enough, it really ties in with Dynamo Jack-
+
+[01:28:09] Art Bell:  
+Okay.
+
+[01:28:09] Neil Slade:  
+Because Dynamo Jack, when he explains where he's generating the electricity from that he then guides and controls with his big brain, he points to the area where the scientists are saying our second brain is.
 
 [01:28:30] Art Bell:  
 Where is that?
@@ -2480,7 +2516,13 @@ All right. Well, that would have been good bumper music for tonight, probably.
 Yeah, she wrote actually about the Wilhelm Reich's cloud-busting machines, and she did a videotape where she portrays the son. She's wearing makeup, of course. The son of Wilhelm Reich, as he's carted off by the Food and Drug Administration.
 
 [03:13:49] Art Bell:  
-You know, I wonder about something, Neil. I wonder if people who we call natural psychics aren't natural experiencer experiencers of the paranormal. And I've known quite a few of them through the years doing this program. Believe me, some of them, Neil, don't like what happens to them. They don't like being part of the paranormal, having these kinds of experiences or knowing things they really shouldn't know, otherwise, they don't like it. And I wonder if for these people, learning your technique in reverse would help them stop what they don't want.
+You know, I wonder about something, Neil. I wonder if people who we call natural psychics aren't natural experiencer experiencers of the paranormal. And I've known quite a few of them through the years doing this program. Believe me, some of them, Neil, don't like what happens to them. They don't like being part of the paranormal, having these kinds of experiences or knowing things they really shouldn't know, otherwise-
+
+[03:14:18] Neil Slade:  
+Yeah.
+
+[03:14:18] Art Bell:  
+They don't like it. And I wonder if for these people, learning your technique in reverse would help them stop what they don't want.
 
 [03:14:31] Neil Slade:  
 I had that exact question. You know, I did a. I mentioned to you that I was I did a lecture at the Art Bell listeners' chat club here in Denver last week.

@@ -1343,7 +1343,13 @@ Well, of course, wildcard line Three, Ronnie. I think it is. No, I think we're g
 Yeah. Hi, Art. This is Dan. Been listening to you since your days back here in town.
 
 [02:28:44] Art Bell:  
-At KDWN originally. That's a long time ago now, buddy.
+At KDWN originally. That's a-
+
+[02:28:46] Caller 20 (Dan):  
+Right.
+
+[02:28:46] Art Bell:  
+Long time ago now, buddy.
 
 [02:28:48] Caller 20 (Dan):  
 Downtown. Yeah. You know, I've listened to a lot of things go on your shows for a lot of years, and a lot of people predicting a lot of bad things happening. And I just think this is one more person or a group of persons that are predicting things that they don't have the basic enough data to prove that there. Well, I believe there is global warming, but I don't think that all this catastrophe is in the offing for the Earth, if you ask me.

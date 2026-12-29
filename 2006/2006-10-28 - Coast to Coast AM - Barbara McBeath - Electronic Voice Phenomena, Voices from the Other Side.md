@@ -1230,10 +1230,10 @@ Yes, but you know it would be hard to say if this is the child that belongs to a
 Gosh, you know
 
 [01:46:27] Barbara McBeath:  
-It's so. I mean, it's just speculative on this whole thing. That's why I do I'm very leery of people who classify themselves as experts in this because there are none.
+It's so. I mean, it's just speculative on this whole thing. That's why I do I'm very leery of people who classify themselves as experts in this because there are so many unknowns.
 
-[01:46:45] Art Bell:  
-Yeah, there are none. You're as close to an expert, I think, as anybody could find. You've been doing this for more years than I know of anybody else who's been doing it.
+[01:46:43] Art Bell:  
+Because there are none. Yeah, there are none. You're as close to an expert, I think, as anybody could find. You've been doing this for more years than I know of anybody else who's been doing it.
 
 [01:46:55] Barbara McBeath:  
 It's always been a subject that's just fascinated me. I can't really get enough of it. It's just fascinating to me. It's like communicating with a different life form.

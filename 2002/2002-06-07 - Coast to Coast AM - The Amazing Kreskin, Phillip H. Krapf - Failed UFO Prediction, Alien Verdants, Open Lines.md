@@ -944,7 +944,13 @@ All right.
 You would look for suns, you know, stars that had a solar system That had planets that would likely harbor life. Even our astronomers are capable of beginning to be capable of doing that. So you wouldn't have to be too much more advanced, you know, with space flight that would get you here to be able to make that determination. So you'd look for planets like ours, I guess.
 
 [01:08:12] Caller 1:  
-Now the next question would be the distance. There isn't anything that's really any closer than about 4 light years from where we're at? Say, I think it's about 4.5.
+Now the next question would be the distance.
+
+[01:08:15] Art Bell:  
+Uh-huh.
+
+[01:08:16] Caller 1:  
+There isn't anything that's really any closer than about 4 light years from where we're at? Say, I think it's about 4.5.
 
 [01:08:23] Art Bell:  
 Right.

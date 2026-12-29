@@ -1138,7 +1138,19 @@ I'm calling about the radio that you, the broadcast that you had on the air the 
 Ah, yes.
 
 [01:11:13] Caller 18:  
-Okay. I was listening via WebSDR last night because it intrigued me, and I was listening on 8,992 kilohertz, which is also Air Force for the SAC.
+Okay. I was listening via WebSDR last night because it intrigued me, and I was listening on 8,992 kilohertz,
+
+[01:11:24] Art Bell:  
+Okay.
+
+[01:11:25] Caller 18:  
+which is also Air Force for the-
+
+[01:11:31] Art Bell:  
+Okay.
+
+[01:11:31] Caller 18:  
+SAC.
 
 [01:11:32] Art Bell:  
 Yes.

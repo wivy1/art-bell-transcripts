@@ -1778,7 +1778,19 @@ Okay. And then the second one would be: Do you believe there's a cosmic intellig
 That's
 
 [01:56:30] David Darling:  
-And just what their religion is, basically. Yes. Kind of neat, you know. Yes. What their beliefs are, and then I then suppose my third question is kind of cheating, but my third question would be: If you had three questions, what would they be? In other words, what are their unknowns?
+And just what their religion is, basically.
+
+[01:56:32] Art Bell:  
+Yes.
+
+[01:56:32] David Darling:  
+Be kind of neat, you know,
+
+[01:56:34] Art Bell:  
+Yes.
+
+[01:56:34] David Darling:  
+to know what their beliefs are, and then I then suppose my third question is kind of cheating, but my third question would be: If you had three questions, what would they be? In other words, what are their unknowns?
 
 [01:56:45] Art Bell:  
 Ah,
@@ -1892,7 +1904,13 @@ Blackness. And instead, people give entirely the opposite testimony that, in fac
 Have you read a number of books on life after death?
 
 [02:04:08] David Darling:  
-I read a few of them. Yes. Yeah, and you know, I've not had a near-death experience myself. I suppose it's kind of a minority experience, but we all obviously all will in the end.
+I've read a few of them, yeah.
+
+[02:04:11] Art Bell:  
+Yes.
+
+[02:04:12] David Darling:  
+Yeah, and you know, I've not had a near-death experience myself. I suppose it's kind of a minority experience, but we all obviously all will in the end.
 
 [02:04:23] Art Bell:  
 Excuse me, did you say you did have one?
@@ -2141,7 +2159,13 @@ No, but you know that that's right. Well, he's you know the guy I was telling yo
 That's quite right. East of the Rockies. You're on the air with Professor Darling. Hello.
 
 [02:21:41] Caller 11 (Meg):  
-Hello. Hi. My name is Meg.
+Hello.
+
+[02:21:42] Art Bell:  
+Hi.
+
+[02:21:43] Caller 11 (Meg):  
+My name is Meg.
 
 [02:21:44] Art Bell:  
 And where are you?
@@ -2201,10 +2225,10 @@ It's not enough. I thank you for the call, but it's you see, it's not enough. We
 Yeah, and I think you know you've got to be reasonable about it too. I mean, some in some ways that's a sensible approach if you want to get at the hard truth. You want to be a little bit sort of careful about what evidence you are prepared to tolerate. You know, but what I'm saying is that most science is a little bit too intolerant. You know. We've got to. If a guy has got video of an alien in his freezer, well, you know, let's have a bit more than that. You know, why can't we actually have a sample to deal with as well? You know, so I think a reasonable scientist would say, okay, now I've got the video. That's interesting. Now, if you've got this guy in your freezer, can I have a little bit of sample of his tissue to look at as well, please? You know, that's not unreasonable.
 
 [02:25:08] Art Bell:  
-Absolutely, absolutely. First-time caller line, you're on the air with Professor Darling.
+Absolutely, absolutely. First-time caller line, you're on the air with Professor Darling. Hello.
 
-[02:25:15] Caller 13:  
-Hello. Yes, I was wanting to talk to Art about the Black Triangle.
+[02:25:16] Caller 13:  
+Yes, I was wanting to talk to Art about the Black Triangle.
 
 [02:25:20] Art Bell:  
 Well, we have a guest right now, sir. Do you have a question for my guest?
@@ -2222,7 +2246,13 @@ Hello.
 Hello.
 
 [02:25:33] Caller 14:  
-Hi. Hi. Art.
+Hi.
+
+[02:25:34] Art Bell:  
+Hi.
+
+[02:25:34] Caller 14:  
+Art?
 
 [02:25:34] Art Bell:  
 Yes.
@@ -2348,7 +2378,7 @@ Well, yeah, I mean, obviously artificial. That's the point you're making, and yo
 Yes. Okay, so
 
 [02:29:11] David Darling:  
-Apparently carrying some kind of surveillance.
+Apparently carrying some kind of surveillance, yeah.
 
 [02:29:13] Art Bell:  
 Well, all right, but look, either way, it's a monstrous story. If it's theirs, it's a monstrous story. Hello, it's aliens. If it's ours, well, then we're defying gravity, and to defy gravity means that you have essentially discovered a magnificent new source of energy that the world at this moment needs much more desperately than we need some weapon that would mystify our enemies. Wouldn't you think?

@@ -353,7 +353,13 @@ You didn't have no problem figuring out where you were.
 What kind of terrain is this?
 
 [00:16:02] Deek Richards:  
-Well, it's a field. It's an open field at first. Okay, and then it goes into a small wooded area. And then once we got to the wooded area, we had no problem figuring out what we were going after because the trail this thing led was incredible.
+Well, it's a field. It's an open field at first. Okay, and then it goes into a small wooded area.
+
+[00:16:08] Art Bell:  
+Uh-huh.
+
+[00:16:09] Deek Richards:  
+And then once we got to the wooded area, we had no problem figuring out what we were going after because the trail this thing led was incredible.
 
 [00:16:16] Art Bell:  
 So you were beginning to see what, a debris trail, right?
@@ -467,7 +473,13 @@ Well, at this point, with the people in the deuce and a half and the guys in the
 20. All right.
 
 [00:19:41] Deek Richards:  
-There's about 20, and we all walked up there. We all walked up to where this craft was, and that's when we saw the bodies. That's when we saw the bodies. The bodies were on- completely on the left side of the craft, and it was like they were trying to walk out of the craft, and then they just fell dead in their tracks. And there was a strong smell of ammonia protruding from these bodies.
+There's about 20, and we all walked up there. We all walked up to where this craft was-
+
+[00:19:49] Art Bell:  
+Mm-hmm.
+
+[00:19:50] Deek Richards:  
+And that's when we saw the bodies. That's when we saw the bodies. The bodies were on- completely on the left side of the craft, and it was like they were trying to walk out of the craft, and then they just fell dead in their tracks. And there was a strong smell of ammonia protruding from these bodies.
 
 [00:20:08] Art Bell:  
 All right. Now you didn't say that last time.
@@ -1001,7 +1013,13 @@ With rounded edges. That- there you go.
 I just did it myself, and I see exactly what it was like.
 
 [00:38:16] Deek Richards:  
-Right, and it was oh, I'd say probably 10 feet tall. 10 feet tall at its tallest point, and it narrowed down to about 6 feet tall in the nose.
+Right, and it was oh, I'd say probably 10 feet tall. 10 feet tall at its tallest point-
+
+[00:38:26] Art Bell:  
+Uh-huh.
+
+[00:38:26] Deek Richards:  
+And it narrowed down to about 6 feet tall in the nose.
 
 [00:38:31] Art Bell:  
 All right, you've already given me one very unusual thing about its makeup. Its metal or whatever it was.
@@ -3281,7 +3299,13 @@ Yeah.
 It has a real strange sound to it.
 
 [02:39:32] Art Bell:  
-So again, you've got to be able to reproduce with a lot of bass. You've got to have a lot of bass to really hear the full range of this thing. So, that's all I would say. I know that a lot of people aren't hearing it properly on their radios.
+So again, you've got to be able to reproduce with a lot of bass. You've got to have a lot of bass to really hear the full range of this thing.
+
+[02:39:44] James Gilliland:  
+Mm-hmm.
+
+[02:39:46] Art Bell:  
+So, that's all I would say. I know that a lot of people aren't hearing it properly on their radios.
 
 [02:39:50] James Gilliland:  
 A lot of this needs more analysis, and it's brand new. I mean, the March 10th landing is very new, and we have shipped it out to certain people, and a couple of them I don't want to mention their name because, you know, until we get the evidence back, because it might change the outcome.
@@ -3290,7 +3314,13 @@ A lot of this needs more analysis, and it's brand new. I mean, the March 10th la
 All right, yeah, we don't want to do that. First-time caller line, you're on the air with James Gilliland. Hi.
 
 [02:40:12] Caller 6 (Tim):  
-Hi, James. This is Tim from Longmont. I'm wondering, do these beings believe in a higher power?
+Hi, James. This is Tim from Longmont.
+
+[02:40:15] James Gilliland:  
+Mm-hmm.
+
+[02:40:16] Caller 6 (Tim):  
+I'm wondering, do these beings believe in a higher power?
 
 [02:40:20] James Gilliland:  
 Yeah, we've talked about that earlier. They do. They believe in God. You might say they have a different image of it than we do. It's much more expansive than the images that most people have on Earth. I'll tell you what's really interesting is that I was given a talk at Mount Shasta, and a yogi was there. And when I showed these really large golden ships, the photographs we have of them, he just jumped up and down. He got all excited, and he started saying, "The vimanas, the vimanas."

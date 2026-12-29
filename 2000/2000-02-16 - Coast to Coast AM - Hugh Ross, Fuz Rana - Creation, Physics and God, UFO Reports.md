@@ -753,7 +753,13 @@ Predators and parasites. Yes, why? Why, if he creates an animal, would he also c
 Well, keep in mind that God is creating a planet. His purpose is to maximize the biomass and biodiversity. The planet, so when we human beings come along, we have the maximum wealth at our disposal, the maximum biodeposits, and to make that work, a system of predators and parasites really is the ideal way to go. Now, keep in mind that this is not God's ultimate plan.
 
 [01:28:28] Caller 1 (Mark):  
-I can't I mean, it just doesn't make sense to, at least to my mind, anyway. Why, on one hand, he would create one animal, and then on the other hand, create other animals that would prey upon the lesser of the animals, destroying its life and probably giving it a terrible death to be eaten or disease.
+I can't I mean, it just doesn't make sense to, at least to my mind, anyway. Why, on one hand, he would create one animal, and then on the other hand, create other animals that would prey upon the lesser of the animals, destroying its life and-
+
+[01:28:50] Hugh Ross:  
+Yeah, I get the point.
+
+[01:28:51] Caller 1 (Mark):  
+Probably giving it a terrible death to be eaten or disease.
 
 [01:28:56] Hugh Ross:  
 Well, given the laws of physics, if you take away the predators, is life better for the herbivores? What you discover is that's not true. The herbivores really need the predators in order to maintain their quality of life at an optimal level. It's also necessary in order to have human beings rewarded with the maximum resources to sustain their civilization. I mean, we're talking 4 billion years of life history upon the face of the Earth, and this is why we got so much oil and coal and natural gas, topsoil, and you know, ultimately it's simply a matter of degree. When animals eat plants, the plants are the prey. I mean, we are the predators. So as vegetarians, we're predators as well. But keep in mind that this whole system of life on planet Earth for the last 3.86 billion years is enabling us human beings to sustain the very high standard of living that we do.
@@ -864,7 +870,7 @@ And the today's today's situation.
 Yeah, we've written about that in a book called The Genesis Question, has just come out a few months ago and addresses these subjects. Our position is that the nephilim were here; they're not here now. I mean, there are some Christians running around making the claim that the nephilim have returned. We're highly skeptical of that claim. There's no evidence. There's certainly no biblical support for that. What you find in the pages of the Bible is that the last of these nephilim disappeared at the hand of David's mighty men. So once you get past David's mighty men 3,000 years ago, we no longer see the nephilim on the face of the earth.
 
 [01:38:03] Caller 3:  
-You wouldn't say that you wouldn't give any credence to the the the flood of reports of abductions, the sightings, et cetera, to possibly think that he's using the same old methods, the same ships that he that Gabriel came down with.
+You wouldn't say that you wouldn't give any credence to the the the flood of reports of abductions, the sightings, et cetera, to possibly think that, that Satan's resurged. He's using the same old methods, the same ships that he that Gabriel came down with.
 
 [01:38:19] Hugh Ross:  
 Don't get me wrong, I do believe that there is a Satan. I believe that he is a number of fallen angels working with him, and that these fallen angels are busy trying to supernaturally manifest themselves to peoples of the earth in a variety of ways. I think that explains that 1% residual, the UFO phenomena. I think it explains what goes on in seances and occult practices. So yes, there are supernatural beings beyond our space-time dimension that are attempting to communicate with us. On the other hand, as a pastor and as a scientist, I say that probably 90% of the claims I hear for some supernatural manifestation of that nature are simply psychologically induced. They're not real.

@@ -889,7 +889,13 @@ Well, this has to do with the ghost because did you know Somewhere in Time was r
 Yes, it was actually down near you. Yeah, I know all about that.
 
 [01:00:40] Caller 12 (JD):  
-And that's a haunted hotel. They have a room shut down, but that's not my story. I am from Hollywood originally, and when I was about 20, I'm 34 now. This girlfriend of mine was had a very successful father who bought a mansion up in the Hollywood Hills, and it had been empty for about I don't know 8 to 10 years or so, whatever. And the first night he bought it, he was very excited. He told his daughter, and we went to go check it out, and it had a pool. And I'm a swimmer guy, you know, from Hollywood. Anyway, it was a really creepy pool because all the plants and everything had kind of overgrown, and it was a black bottom pool.
+And that's a haunted hotel. They have a room shut down, but that's not my story. I am from Hollywood originally, and when I was about 20, I'm 34 now. This girlfriend of mine was had a very successful father who bought a mansion up in the Hollywood Hills, and it had been empty for about I don't know 8 to 10 years or so, whatever. And the first night he bought it, he was very excited. He told his daughter, and we went to go check it out, and it had a pool. And I'm a swimmer guy, you know, from Hollywood.
+
+[01:01:20] Art Bell:  
+Sure.
+
+[01:01:20] Caller 12 (JD):  
+Anyway, it was a really creepy pool because all the plants and everything had kind of overgrown, and it was a black bottom pool.
 
 [01:01:29] Art Bell:  
 Yeah.

@@ -365,7 +365,13 @@ And backwards, he says, "Damn him! This is ugly and a mess." Damn it's a sad rea
 The real thoughts of a press secretary.
 
 [00:26:00] David John Oates:  
-Ah, yeah. It's like, oh my gosh, here we go again. Almost, you know. Yeah. So, and now a week later, he's had a chance to recover from this a little bit, and he's talking to us about some of the strategies the lawyers are making.
+Ah, yeah. It's like, oh my gosh, here we go again. Almost, you know.
+
+[00:26:05] Art Bell:  
+Yeah.
+
+[00:26:05] David John Oates:  
+So, and now a week later, he's had a chance to recover from this a little bit, and he's talking to us about some of the strategies the lawyers are making.
 
 [00:26:14] Mike McCurry (recording):  
 The president is doing anything in particular behind the scenes, but the lawyers are working to, you know, assemble the material that has to be assembled in response to the Office of Independent Counsel.
@@ -887,9 +893,12 @@ An America that has continued to rise through every age against every challenge,
 Now, I've got this as saying you might see a war, see a war, but I've had a lot of people say it says see a wall, see a wall, but I'm not hearing the L on the.
 
 [00:52:24] Art Bell:  
-Well, let's hear it. Okay.
+Well, let's hear it.
 
-[00:52:26] David John Oates:  
+[00:52:25] David John Oates:  
+Okay.
+
+[00:52:27] Bill Clinton (recording):  
 Would not see a wall, see a wall. Would We'll have to see a wall. See a wall. We'll have to see a wall. See a wall.
 
 [00:52:34] Art Bell:  

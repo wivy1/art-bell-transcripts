@@ -1496,7 +1496,7 @@ Well, I rather think Patrick will refer to those as false prophets. Patrick?
 Well, I wouldn't like to insult the gentleman by being so rude, Art. But what I would say is that you know the difference between the Messiah Jesus and all the other great leaders and teachers such as Muhammad, Buddha, Vishnu, etc., is that he's the only one who was proclaimed to be the only begotten Son of God, and he's the only one that got up from the dead, and that is coming back. None of them are. And he made a statement once. He said, "I am the way, the truth, and the life. No man comes to the Father but by me." And contrary to what you're saying, that you know there's going to be hopefully by the through going through the teachings of these other great men that were going to lead to peace on earth and the brotherhood of man, I'm sorry, that's totally opposite to what the Messiah said.
 
 [02:30:08] Caller 15 (Bruce):  
-Not, not at all. Not at all. He said this and even greater things. You will do. He meant us to be the messengers of peace to the world today. That's what he meant.
+Not, not at all. Not at all. He said this and even greater things. You will do. He meant us to be the messengers of peace to the world today. That's what he meant for us to do.
 
 [02:30:17] Patrick Heron:  
 Absolutely, and I would hope I'm playing my part in that to that degree. But he also said things are going to get worse.
@@ -1700,7 +1700,13 @@ I said that.
 Yeah, they're watching for the new star.
 
 [02:43:48] Art Bell:  
-Is that what it is? All right. Thank you very much. So you know, you would have argued. Well, your response is going to be obvious. I mean, I asked you earlier about aliens, about life on other planets. We now know there are planets around many, if not most, suns, Patrick, and you said no. That we're the- you said -
+Is that what it is? All right. Thank you very much. So-
+
+[02:43:54] Patrick Heron:  
+Can I respond?
+
+[02:43:54] Art Bell:  
+You know, you would have argued- Well, your response is going to be obvious. I mean, I asked you earlier about aliens, about life on other planets. We now know there are planets around many, if not most, suns, Patrick, and you said no. That we're the- you said -
 
 [02:44:13] Patrick Heron:  
 I agree with your caller, Art, and I agree with you.

@@ -14,7 +14,13 @@ All right, let's continue to look at what's going on, I'll tell you. I looked ea
 Hey, how you doing? Good morning, Art.
 
 [00:15:34] Art Bell:  
-Oh, this is a terrible cell phone call. Oh yeah, well, you know how that is. No, no, it's just not acceptable.
+Oh, this is a terrible cell phone call.
+
+[00:15:36] Caller 1:  
+Oh yeah, well, you know how that is.
+
+[00:15:38] Art Bell:  
+No, no, it's just not acceptable.
 
 [00:15:41] Caller 1:  
 Oh hell, Bell, Art. How you doing?

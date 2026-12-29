@@ -1408,11 +1408,27 @@ Right now, the reason I would say it's a weather balloon, if I were trying to co
 Wait a minute. Wait a minute. Are you suggesting we had exotic craft of the kind you're talking about in 19 what 47? 47.
 
 [01:28:45] H. Paul Shuch:  
-I think the possibility is pretty good that we have today and had then things that the public cannot possibly imagine.
+I think the possibility is pretty good that we have
+
+[01:28:47] Art Bell:  
+Really?
+
+[01:28:48] H. Paul Shuch:  
+today and had then things that the public cannot possibly imagine.
 
 [01:28:53] Stanton Friedman:  
-There's a difference between saying we had things that the public can't imagine and saying we had wreckage of an intelligently controlled extraterrestrial spacecraft with bodies. Yep.
+There's a difference between saying we had things that the public can't imagine and saying we had wreckage of an intelligently controlled extraterrestrial spacecraft
 
+[01:29:01] Art Bell:  
+Sure is.
+
+[01:29:02] Stanton Friedman:  
+with bodies.
+
+[01:29:03] Art Bell:  
+Yep.
+
+[01:29:03] Stanton Friedman:  
 A very big difference. And of course, the cover-up. You know, Roswell has gone to be a big name in ufology, if you will, and I'll take credit for that to some extent. They just became an all-American city, would you believe?
 
 [01:29:17] Stanton Friedman:  

@@ -548,7 +548,13 @@ Yeah.
 All right. So, I there's so much to talk about in this whole thing, but you think motive is one of the things I want to know about so much, and you believe it has something to do with genetics. That's one item, anyway.
 
 [00:54:55] Grant Cameron:  
-Well, I'm not sure about genetics. I mean, there may be a genetic line that they're following because usually, if you are taken, your children will be taken. Your parents usually are involved, or there may be a spiritual line as well. I mean, there may be if you're talking one life, if you start talking reincarnation, the whole game changes. And the example I always show that's critical to this is if you could find one case, one abduction case that goes back before birth, it the whole game changes. And the example I always show is the story of the Moody Blues, the famous band, the Moody Blues, who were clearly abducted in 1967. Their story is quite well known. And Mike Pinder, who's the lead for the Moody Blues and the lead guitarist, go to Colin Andrews after one of his crop circle lectures and say, "We want to talk to you. We want to tell you a story." And they go out for dinner, and Colin says they're going back and forth between Pinder and the lead guitarist, back and forth and back and forth. They're telling this story that they, before they were born, they knew that they were going to be musicians, and they told this story about being on this craft, and that there was these elder people, and they were told they were going to put lyrics into songs that would raise consciousness, and this whole thing, and this changes everything. If people can remember and a number of experiencers, I can't remember what the exact percentage, but it's pretty high. It's like 20 or 30% of people experiencers will talk about remembering before they were born. And so,
+Well, I'm not sure about genetics. I mean, there may be a genetic line that they're following because usually, if you are taken, your children will be taken. Your parents usually are involved, or there may be a spiritual line as well. I mean, there may be if you're talking one life, if you start talking reincarnation, the whole game changes. And the example I always show that's critical to this is if you could find one case, one abduction case that goes back before birth, it the whole game changes. And the example I always show is the story of the Moody Blues, the famous band, the Moody Blues,
+
+[00:55:31] Art Bell:  
+I love them, yes.
+
+[00:55:32] Grant Cameron:  
+Who were clearly abducted in 1967. Their story is quite well known. And Mike Pinder, who's the lead for the Moody Blues and the lead guitarist, go to Colin Andrews after one of his crop circle lectures and say, "We want to talk to you. We want to tell you a story." And they go out for dinner, and Colin says they're going back and forth between Pinder and the lead guitarist, back and forth and back and forth. They're telling this story that they, before they were born, they knew that they were going to be musicians, and they told this story about being on this craft, and that there was these elder people, and they were told they were going to put lyrics into songs that would raise consciousness, and this whole thing, and this changes everything. If people can remember and a number of experiencers, I can't remember what the exact percentage, but it's pretty high. It's like 20 or 30% of people experiencers will talk about remembering before they were born. And so,
 
 [00:56:25] Art Bell:  
 All right. Again, I'm going to slow you up. This is pretty important stuff. Are you saying that if you become a true believer in reincarnation, the Buddhists, of course, believe in reincarnation, that you are then likely to be a subject of visitation?
@@ -1011,10 +1017,16 @@ Okay, I'm not saying there is, Grant. I'm just saying that you seem to believe w
 Well, that's the idea. This separation thing that we have enemies, that everybody that we are the good guys. We're always the good guys. And there's all these bad guys, and everybody's out to get us. And everybody, and it may be true, but what I'm saying is that you, I think people have to start explaining why are people getting downloads? What is going on? Why are they downloading people with information? Why are they allowing people to fly ships? I when I did my first consciousness lecture, within one year I had 24 people come to me that told me this thing that they were flying the ship, and most of them were women. And I say, if you believe in the evil alien thing, well, then you have to look at the fact that if you're a woman in Saudi Arabia, you cannot drive a car. It's illegal for you to drive a car. But if you're a Saudi Arabian woman, you get abducted by the aliens, they'll not allow you to drive the car. They'll let you fly the flying saucer, no insurance, no license, nothing. So why are they allowing? Why is there something going on behind the scenes that's being ignored? Now maybe Jacobs is right. Maybe eventually they're going to pop up, and you know we're going to get served for lunch, or they're going to take over the planet.
 
 [01:38:24] Art Bell:  
-Well, actually, you know that's not fair. Jacobs didn't really say that. You know, he just thinks that there's
+Well, actually, you know that's not fair. Jacobs didn't really say that. You know,
 
-[01:38:31] Grant Cameron:  
-An idea. Sure.
+[01:38:29] Grant Cameron:  
+Well, well, that is a-
+
+[01:38:29] Art Bell:  
+He just thinks that there's-
+
+[01:38:30] Grant Cameron:  
+That is a- an idea. Sure. I mean-
 
 [01:38:32] Art Bell:  
 There's a possibility they could be not our friends.

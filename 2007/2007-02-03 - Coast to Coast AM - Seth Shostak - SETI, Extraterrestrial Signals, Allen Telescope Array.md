@@ -1331,7 +1331,13 @@ Okay, well then here they come. Wildcard line, Bill in Long Island, New York. Yo
 Oh yes, sir. You seem to ignore some very credible people who have spoken out, such as the Apollo 14 astronaut Edgar Mitchell, who was quoted in the St. Petersburg Times, which is published in Florida. He said that there were a few insiders who know the truth and are studying the bodies that have been discovered. He also said that there was a cabal of insiders. They stop briefing presidents about extraterrestrials after President Kennedy, and we had Gordon Cooper who went before the UN and mentioned about the hazards that were presented to ships from UFOs coming out of the sea. In the book "Above Top Secret," right on the cover of that book, there's from a marine pilot who.
 
 [01:59:35] Art Bell:  
-All right. Well, you've already given us a lot. Pause there, and some of the astronauts have made some interesting statements, Seth. It's true.
+All right. Well, you've already given us a lot.
+
+[01:59:37] Caller 10 (Bill):  
+Yes.
+
+[01:59:37] Art Bell:  
+Pause there, and some of the astronauts have made some interesting statements, Seth. It's true.
 
 [01:59:43] Seth Shostak:  
 Oh, that is true, and I've actually talked to a few of them. I've talked to well, some of the astronauts of those that I've talked to that have actually claimed that they saw something or heard something that they thought might be extraterrestrial. Story Musgrave comes to mind. He thought he could hear their music in the space shuttle or something like that. Look, there's no doubt that these are credible people. That isn't the issue, right? I mean, Jimmy Carter saw UFO, right? He's credible. The question is, what did he see? And it turned out in that case it was Venus. It wasn't actually an extraterrestrial craft. It was extraterrestrial, however. I think that in the case of these astronauts claiming to have seen things, you have to treat that the same way that you would treat airline pilots. After all, they're not very far up in space. It isn't that they're any closer to the aliens really, right? The space shuttle is up a 200 and some miles, right? That isn't very far. And so, yes, they're credible people. They've seen something they don't know what it is. But the big step is when you say I don't know what it was that I saw. It must be an alien craft. That's you know that's the step that I say. Hey, look, if you're going to make that claim, you better do more than simply tell me you think it was an extraterrestrial craft.

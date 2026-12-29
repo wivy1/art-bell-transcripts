@@ -3373,10 +3373,22 @@ Yes.
 Fine. The UN convenes. We now designate Afghanistan as the new Palestinian homeland.
 
 [02:39:10] Art Bell:  
-Well, I
+Well, I hate-
 
-[02:39:10] Caller 48 (Austin):  
-Hate. We arm them. We send them in. We let them take care of the Taliban. Well, listen. And now they're no longer where they can threaten Israel.
+[02:39:11] Caller 48 (Austin):  
+We arm them. We send them in. We let
+
+[02:39:13] Art Bell:  
+Yes.
+
+[02:39:13] Caller 48 (Austin):  
+Them take care of the Taliban.
+
+[02:39:15] Art Bell:  
+Well, listen-
+
+[02:39:15] Caller 48 (Austin):  
+And now they're no longer where they can threaten Israel.
 
 [02:39:17] Art Bell:  
 It's a wonderful, wonderful idea, which was actually thought of earlier in the program.

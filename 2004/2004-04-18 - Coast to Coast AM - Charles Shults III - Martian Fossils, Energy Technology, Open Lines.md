@@ -758,7 +758,13 @@ Right.
 And it's been exposed to extremely salty, briny environments, and the salt doesn't kill it. And it's been exposed to the sunlight, and that's raw ultraviolet in the sunlight, and that doesn't seem to kill it. So if there's anything that is alive, it's been exposed to those four terrible conditions for a very long time, and had a great deal of time to adapt to them. And you could expect that if it were to arrive here, we wouldn't have any way of controlling it if it found this to be a clement environment, a place it would like to live.
 
 [01:12:08] Art Bell:  
-Yes. And the odds are on the side of it, perhaps enjoying what it finds here.
+Yes.
+
+[01:12:09] Charles Shults III:  
+And it's something to think about.
+
+[01:12:09] Art Bell:  
+And the odds are on the side of it, perhaps enjoying what it finds here.
 
 [01:12:13] Charles Shults III:  
 And quite possibly, you know, it might love ocean water and frozen food, and there's nothing we could do about it. Like I said earlier, we can't stop athlete's foot or mildew in the shower, and something totally foreign, we have no, there's no bets on this. There's no way of knowing which way it would go. And maybe there's nothing, but I would never want to take a chance.
@@ -1301,13 +1307,13 @@ No, you get no, you get much, much better performance.
 Right, total radio silence.
 
 [01:52:49] Art Bell:  
-That's right. In other words, you would be not, you would be shielded, protected entirely from all the noise of Earth. It would be, believe me, the radio astronomers' dream. Right.
+That's right. In other words, you would be not, you would be shielded, protected entirely from all the noise of Earth. It would be, believe me, the radio astronomers' dream to have one of those.
 
 [01:53:02] Caller 1:  
-Right.
+Right. Right. Yes. Right.
 
-[01:53:03] Art Bell:  
-Yes. Right. That's it.
+[01:53:05] Art Bell:  
+That's it?
 
 [01:53:05] Caller 1:  
 No. Well, yeah. No. The I read an article about the that the fact that the astronomers themselves felt that you know that was some one of the things that was hindering them finding anything was the radio interference on Earth here.
@@ -2114,10 +2120,10 @@ You're talking about in orbit.
 Yeah, you can get 30% with good, reproducible, reasonably priced for spacecraft solar cells. Now, the kind of solar cells you buy for putting on your roof or something are much less efficient.
 
 [02:38:28] Art Bell:  
-Right, gotcha. Yeah. All right, all right. Well, listen, thank you very much. The whole concept is interesting, and it is that we could collect in space. And I don't know anybody who wouldn't really think that a good idea. I mean, other than the worries about it, you know, scourging along land and cooking everybody as it goes, which may be unrealistic from a safety point of view, totally unrealistic. The concept is realistic, and you have to wonder why we have not yet begun to do it. Economics, well, maybe. Wildcard line, you're on the air.
+Right, gotcha. Yeah. All right, all right. Well, listen, thank you very much. The whole concept is interesting, and it is that we could collect in space. And I don't know anybody who wouldn't really think that a good idea. I mean, other than the worries about it, you know, scourging along land and cooking everybody as it goes, which may be unrealistic from a safety point of view, totally unrealistic. The concept is realistic, and you have to wonder why we have not yet begun to do it. Economics, well, maybe. Wildcard line, you're on the air. Hi.
 
 [02:39:01] Caller 13 (Robert):  
-Hi. Hi. All right. This is Robert in Albany, New York, listening on Streamlink.
+Hi, Art. This is Robert in Albany, New York, listening on Streamlink.
 
 [02:39:04] Art Bell:  
 Yes, sir.

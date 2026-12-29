@@ -931,8 +931,8 @@ Hostile acts in the air.
 [01:37:24] Caller 2:  
 Yeah, he said there had been some hostilities from the aliens, which was one reason for secrecy.
 
-[01:37:33] Art Bell:  
-Give you a response, and then Budd, will I? I would say that what our government cannot control and does not understand, it will not admit exists. That's just a quick one from me. What do you think? Did you hear? Did you read Corso's book? Have you heard Corso? What do you think?
+[01:37:30] Art Bell:  
+Yep. Well, I'll give you a response, and then Budd will. I would say that what our government cannot control and does not understand, it will not admit exists. That's just a quick one from me. What do you think? Did you hear? Did you read Corso's book? Have you heard Corso? What do you think?
 
 [01:37:50] Budd Hopkins:  
 Incidentally, one quick thing: Allen Hynek used to have a cartoon which he showed, which showed a couple of overweight Air Force generals leaning over the shoulder of a radar operator who was showing these blips on the screen. And he said, "One officer said to the other, 'I don't know.' He said, 'Why don't we shoot one down and see if they're friendly?'" But the thing here is that, as far as hostile we have some cases, especially one that occurred off of Cuba. It was picked up by our listening devices, I believe, NSA operatives, of a couple of Cuban MiGs intercepting a UFO. And when one of them was ordered to, when it got a radar lock on, to-

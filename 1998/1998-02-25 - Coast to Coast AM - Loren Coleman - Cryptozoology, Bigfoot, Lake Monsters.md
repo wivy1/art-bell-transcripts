@@ -86,13 +86,25 @@ Oh, Loren, I guess I've got to tell you my story. I had a man on my program. He 
 Yeti as in Asia,
 
 [00:12:32] Art Bell:  
-As in Bigfoot, Bigfoot.
+As in Bigfoot.
 
 [00:12:33] Loren Coleman:  
-Okay,
+Bigfoot, okay.
 
 [00:12:34] Art Bell:  
-And he shot two of them, two of them, and he went through the long explanation on the air. It was an amazingly lucid story, and he buried- What happened is he did exactly as you just said. He freaked out, and he and his friend said, "Look, this is bad news. You know, we're liable to be charged with murder, even though when he went up and looked at this creature, it was as a Bigfoot looks, but it had rather humanoid features to it. The two of them, a male and a female,
+And he shot two of them.
+
+[00:12:36] Loren Coleman:  
+Mm-hmm.
+
+[00:12:37] Art Bell:  
+Two of them, and he went through the long explanation on the air. It was an amazingly lucid story, and he buried them.
+
+[00:12:45] Loren Coleman:  
+Uh-huh.
+
+[00:12:45] Art Bell:  
+He- what happened is he did exactly as you just said. He freaked out, and he and his friend said, "Look, this is bad news. You know, we're liable to be charged with murder, even though when he went up and looked at this creature, it was as a Bigfoot looks, but it had rather humanoid features to it. The two of them, a male and a female,
 
 [00:13:06] Loren Coleman:  
 Right?

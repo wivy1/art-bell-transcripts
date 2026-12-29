@@ -670,8 +670,8 @@ That's right.
 [00:42:20] Michio Kaku:  
 A neural network is a learning machine, which is totally different from a computer, which is a single processing unit of zeros and ones. So a computer is a Turing machine. We are non-Turing machines. We are learning machines. We are neural networks, and neural networks are pretty much assembled randomly, which means that even if you take off half a neural network with a pair of scissors, it still functions. While in a computer, you take out one transistor out of a computer, and the whole thing fails.
 
-[00:42:49] Art Bell:  
-That's right.
+[00:42:48] Art Bell:  
+And it's over. That's right.
 
 [00:42:50] Michio Kaku:  
 So that's the difference. Remember, a computer is a Turing machine based on zeros and ones, transistors. One component missing, and the whole thing crashes, as we all know. A brain can exist with half a brain. You lop off half a brain, it still functions. That's a neural network. It's a learning machine, and it means that large portions of our brains are pretty much randomly put together. Okay, which means that the internet is also randomly put together, and just like a cloud condensing out of chaos, right, emergent phenomenon. Some people have projected that far in the future. You know, we're talking decades and decades in the future when the internet is many times bigger than it is now, that some kind of collective phenomenon may occur. I mean, consciousness, who knows? But some kind of emergent phenomenon may happen in the same way that our brain is constructed, more or less randomly.

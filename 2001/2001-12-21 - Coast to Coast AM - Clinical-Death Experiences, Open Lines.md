@@ -139,10 +139,10 @@ That's an odd lot. That's absolutely an amazing story, sir. I appreciate it. Tha
 Hello, Art. This is George from Queens, listening to you on WABC.
 
 [00:38:21] Art Bell:  
-WABC 77.
+WABC 77. Yes, sir.
 
 [00:38:22] Caller 2 (George):  
-Yes, sir. Yes, I have a one item on Pam Reynolds and one on the Phaedra.
+Yes, I have a one item on Pam Reynolds and one on the Phaedra.
 
 [00:38:28] Art Bell:  
 Okay.
@@ -555,8 +555,14 @@ Oh, thank you.
 [01:12:01] Art Bell:  
 Wow how do you account for that? How do you account for that? Do you suppose some people are allowed to make their own decision? In other words, as you hover above your body, seeing what that lady saw, do you think that if she had said, "Okay, then I'm out of here," she would have just gone on? They put the tag on her toe, you know, she'd been on the way to the morgue, or did she make her own decision to come back? This really is a kind of a morbid fascination, but it's one of the great ways we're going approach the truth about life after death. It's one of the closest ways I can think of to try and nail it down. And boy, I'll tell you, we're getting close to nailing this thing down. Fascinating. Our wild card line, you're on the air. Hello.
 
+[01:13:05] Caller 7 (Tony):  
+Hello.
+
+[01:13:06] Art Bell:  
+Hi.
+
 [01:13:08] Caller 7 (Tony):  
-Hello. Hi, Art.
+Art?
 
 [01:13:08] Art Bell:  
 Yes.
@@ -1861,10 +1867,22 @@ I don't choose to believe it. No, I don't.
 Or how about this? You're in an enclosed space, and you can hear your casket being wheeled toward the flames.
 
 [02:46:35] Caller 18:  
-That's what I was thinking. Oh my God! Yeah. Yeah, better not think that.
+That's what I was thinking.
+
+[02:46:36] Art Bell:  
+Oh my God!
+
+[02:46:37] Caller 18:  
+Yeah.
+
+[02:46:37] Art Bell:  
+Yeah, better not think that. Thank you.
+
+[02:46:38] Caller 18:  
+Okay.
 
 [02:46:45] Art Bell:  
-Thank you. Okay. No, I don't think so. Of course, if Doctor Kaku was right, then that could conceivably be the horrendous result. Yeah, I don't think so. East of the Rockies, you are on the air. Hello.
+No, I don't think so. Of course, if Doctor Kaku was right, then that could conceivably be the horrendous result. Yeah, I don't think so. East of the Rockies, you are on the air. Hello.
 
 [02:47:00] Caller 19 (Raymond):  
 Good morning, Mr. Bell.
@@ -2211,16 +2229,22 @@ Holy mackerel!
 And I laid down, went back to sleep.
 
 [03:15:09] Art Bell:  
-Appreciate the story, sir. I don't know what to tell you. Yikes! That would not be to me your average reaction, you know, of somebody who glanced over at Grandma, who's in the casket, who sits up straight. You know, that would produce a near-death experience for me. I mean, if somebody sat up straight out of their casket, I'd probably have a heart attack, and I'll bet a lot of other people would too. It just it's wrong. That would probably be a great way to give somebody a heart attack, wouldn't it? Little practical joke. Sit up, maybe with your eyes wide, staring at the person. These are hard to keep out. East of the Rockies, you're on the air.
+Appreciate the story, sir. I don't know what to tell you. Yikes! That would not be to me your average reaction, you know, of somebody who glanced over at Grandma, who's in the casket, who sits up straight. You know, that would produce a near-death experience for me. I mean, if somebody sat up straight out of their casket, I'd probably have a heart attack, and I'll bet a lot of other people would too. It just it's wrong. That would probably be a great way to give somebody a heart attack, wouldn't it? Little practical joke. Sit up, maybe with your eyes wide, staring at the person. These are hard to keep out. East of the Rockies, you're on the air. Hello.
 
-[03:16:01] Caller 23 (Dale):  
+[03:16:00] Caller 23 (Dale):  
 Hello.
 
+[03:16:01] Art Bell:  
+Hello.
+
+[03:16:01] Caller 23 (Dale):  
+How are you?
+
 [03:16:02] Art Bell:  
-Hello. Hello. How are you?
+I'm okay.
 
 [03:16:03] Caller 23 (Dale):  
-I'm okay. Great. I'm calling from Richmond, Virginia.
+Great. I'm calling from Richmond, Virginia.
 
 [03:16:06] Art Bell:  
 Yes, ma'am.

@@ -209,10 +209,10 @@ Well, I got a letter. I made a request of my own bank, and I got a very interest
 I've been in touch with Doctor North, and I trust his thinking very much. He has seldom been wrong in his analyses or his predictions that I know of. He's got a remarkable record. And there are others. We could name a list of them who are catching up with him?
 
 [00:28:30] Art Bell:  
-Well, there's Ed Yardeni. There are many others. Thank you. Very well qualified in the field. And most of the serious researchers that I've talked to take this very seriously. And obviously, my bank did. They take it very seriously. I'll see if I can grab that letter. It's in the other room. It just arrived today. On my wild card line, you're on the air.
+Well, there's Ed Yardeni. There are many others. Thank you. Very well qualified in the field. And most of the serious researchers that I've talked to take this very seriously. And obviously, my bank did. They take it very seriously. I'll see if I can grab that letter. It's in the other room. It just arrived today. On my wild card line, you're on the air. Hi.
 
 [00:28:55] Caller 4:  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:28:56] Art Bell:  
 Actually, my time traveler line.
@@ -269,10 +269,10 @@ Yeah.
 No.
 
 [00:30:07] Art Bell:  
-Yeah. Look, it is a real problem. All right. Here, I'm going to read. I'm going to read. Let's see. Is anything? Say, I can't read it. No. Dear Arthur W. Bell, I do appreciate your interest in the steps that Nevada State Bank is taking to avoid potential service disruptions due to the year 2000 problem. Basically, the year 2000 problem occurs because many computer. Oh, it goes on and on about the digits, and then says, recognizing these concerns, our data processing affiliate, it names the company, along with Nevada State Bank-that's my bank-has formed a team of employees to work on the year 2000 issue full time. We have developed an inventory of all our computer software programs and applications. Each is being reviewed, modified, if necessary, and tested. Federal regulatory agencies are requiring that all programming changes be completed by December 31, 1998, the end of this year. I told you, in order to allow the entire year of 1999 to deal with any unexpected issues that may arise. They go on. We have also been working with our software vendors to ensure that their applications will comply. Alternate plans will be developed in the event our vendors failed to adequately address these issues. We are reviewing any concerns with our internal auditors and other regulatory agencies. In its they go on here in its June 2, '97 cover story, Newsweek described a quote, "likely to happen," end quote scenario of how this problem might affect our banking system. Some patrons may temporarily be shut out of their accounts. Electronic wire transfers may be disrupted. Fortunately, Nevada State Bank has been taking all necessary steps to ensure that we will have no experience, or we will fail to experience such problems, and that our clients will not be inconvenienced in any way. Signed, so and so. So, I'm not sure exactly how comforted I am about this. I am comforted that they have a nice letter they send to me, but the language in it is a little ambiguous, particularly with reference to their vendors. So, on our time traveler line, you're on the air.
+Yeah. Look, it is a real problem. All right. Here, I'm going to read. I'm going to read. Let's see. Is anything? Say, I can't read it. No. Dear Arthur W. Bell, I do appreciate your interest in the steps that Nevada State Bank is taking to avoid potential service disruptions due to the year 2000 problem. Basically, the year 2000 problem occurs because many computer. Oh, it goes on and on about the digits, and then says, recognizing these concerns, our data processing affiliate, it names the company, along with Nevada State Bank-that's my bank-has formed a team of employees to work on the year 2000 issue full time. We have developed an inventory of all our computer software programs and applications. Each is being reviewed, modified, if necessary, and tested. Federal regulatory agencies are requiring that all programming changes be completed by December 31, 1998, the end of this year. I told you, in order to allow the entire year of 1999 to deal with any unexpected issues that may arise. They go on. We have also been working with our software vendors to ensure that their applications will comply. Alternate plans will be developed in the event our vendors failed to adequately address these issues. We are reviewing any concerns with our internal auditors and other regulatory agencies. In its they go on here in its June 2, '97 cover story, Newsweek described a quote, "likely to happen," end quote scenario of how this problem might affect our banking system. Some patrons may temporarily be shut out of their accounts. Electronic wire transfers may be disrupted. Fortunately, Nevada State Bank has been taking all necessary steps to ensure that we will have no experience, or we will fail to experience such problems, and that our clients will not be inconvenienced in any way. Signed, so and so. So, I'm not sure exactly how comforted I am about this. I am comforted that they have a nice letter they send to me, but the language in it is a little ambiguous, particularly with reference to their vendors. So, on our time traveler line, you're on the air. Hi.
 
 [00:33:15] Caller 5:  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:33:16] Art Bell:  
 Hello.
@@ -578,7 +578,13 @@ Oh yes, yes indeed. Dr. Goldberg is not who he would claim he is. Dr. Goldberg i
 I got a whole bunch of faxes like that that said Dr. Goldberg knew too much. He obviously is not who he says he is.
 
 [00:50:49] Caller 7 (Nightcloud):  
-No, he isn't. And in fact, he is what we refer to as ourselves. What we travel on, what you know, 1998 third dimension, what you know as wormholes, which we in the later 3000s, we in 30 right around 3050, what we consider and what we call translucent transient pathways, and we are all we consider all of ourselves, Dr. Goldberg included, as luminous animals, and it is of the luminous animals where we are. What we do is we affect everything that happens. I was going to tell you I've been known as other people, Hermes being my first name here, and I'm sure you heard Dr. Goldberg discuss Hermes discuss Osiris, and who he failed to mention, of course, currently would be myself, Nightcloud.
+No, he isn't. And in fact, he is what we refer to as ourselves. What we travel on, what you know, 1998 third dimension, what you know as wormholes, which we in the later 3000s, we in 30 right around 3050, what we consider and what we call translucent transient pathways, and we are all we consider all of ourselves, Dr. Goldberg included, as luminous animals, and it is of the luminous animals where we are. What we do is we affect everything that happens. I was going to tell you I've been known as other people, Hermes being my first name here, and I'm sure you heard Dr. Goldberg discuss Hermes discuss Osiris, and-
+
+[00:51:46] Art Bell:  
+Absolutely.
+
+[00:51:47] Caller 7 (Nightcloud):  
+Who he failed to mention, of course, currently would be myself, Nightcloud.
 
 [00:51:52] Art Bell:  
 Nightcloud. All right. Well, what can you tell us about our future?

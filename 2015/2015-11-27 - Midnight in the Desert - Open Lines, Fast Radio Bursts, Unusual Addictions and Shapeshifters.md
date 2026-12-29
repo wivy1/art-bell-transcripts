@@ -1378,7 +1378,13 @@ Riding Swiss trains.
 Oh, I totally get that. It must be awesome, especially up in the mountains, huh?
 
 [01:10:00] Caller 14 (Mark):  
-Yeah, it's fantastic, and you can buy a yearly pass, and then you can ride indefinitely without limit.
+Yeah, it's fantastic, and you can buy a yearly pass, and then you can ride indefinitely-
+
+[01:10:07] Art Bell:  
+Wow.
+
+[01:10:07] Caller 14 (Mark):  
+Without limit.
 
 [01:10:09] Art Bell:  
 That does sound like fun. One of the best things I did in my entire life, Mark, was to ride from Vancouver to Niagara Falls, almost. Well, you know, on the Canada side.

@@ -1281,7 +1281,13 @@ Well, I would take a deep breath first of all in myself and acknowledge my fear 
 Absolutely. Yes.
 
 [01:42:33] Penelope Smith:  
-So I said to the rattlesnake telepathically, not out loud. I just communicated. I want to get my dog away from you. I don't want to hurt you. I'm going to reach for my dog so she doesn't hurt you. I'm going to pull her away, and I want you to go away. Know that I will not hurt you. So I just this all happened very quickly, and I just knew that the rattlesnake got what I said. And I reached for the my dog's collar, which of course she was very close to rattlesnake. The rattlesnake uncoiled, stopped rattling, and moved away as I grabbed my dog. So that was my experience. I can't say you know that I have an experience with polar bears or you know great white sharks in the water or something.
+So I said to the rattlesnake telepathically, not out loud. I just communicated. I want to get my dog away from you. I don't want to hurt you. I'm going to reach for my dog so she doesn't hurt you. I'm going to pull her away, and I want you to go away. Know that I will not hurt you. So I just this all happened very quickly, and I just knew that the rattlesnake got what I said. And I reached for the my dog's collar, which of course she was very close to rattlesnake. The rattlesnake uncoiled, stopped rattling, and moved away as I grabbed my dog.
+
+[01:43:09] Art Bell:  
+Wow. Hmm.
+
+[01:43:11] Penelope Smith:  
+So that was my experience. I can't say you know that I have an experience with polar bears or you know great white sharks in the water or something.
 
 [01:43:20] Art Bell:  
 You might not want to communicate. Look, I fully understand. I'm part of the food chain.
@@ -1689,16 +1695,16 @@ But would that work? Would that work? Would that be effective? I mean, if you kn
 It depends on the animal. You know, some people try to make these blanket rules, and they go, "Oh, you need to be the alpha dog, and you need to throw your dog on its back and show them, and then the dog becomes traumatized and afraid of you the rest of its life." I don't think you can make these kind of rules. That's the great thing about telepathically communicating. You could find what the animal is thinking, what they want, what works for them, what they respect, how they think about you, and if you start to go into routine behaviors with animals, you end up objectifying them, and they end up having to respond to you in that way, the way you're treating them, they have to work with you.
 
 [02:14:34] Art Bell:  
-Right. Gotcha. So it wouldn't be such a good idea, really, then, to get down on their level and observe their rules and be the king.
+Right. Gotcha. So it wouldn't be such a good idea, really, then, to get down on their level and observe their rules and be the king. Not good, huh?
 
-[02:14:45] Penelope Smith:  
-Not good. I wouldn't recommend this as a general procedure.
+[02:14:46] Penelope Smith:  
+I wouldn't recommend this as a general procedure.
 
 [02:14:49] Art Bell:  
-Yeah, I wouldn't even suggest the biting. I would
+Yeah, I wouldn't either, especially the biting part of it.
 
 [02:14:51] Penelope Smith:  
-I would go much more for sensitively tuning in, such as you mentioned your wife did.
+I would, I would go much more for sensitively tuning in, such as you mentioned your wife did.
 
 [02:14:55] Art Bell:  
 Uh huh. East of the Rockies, you're on the air with Penelope Smith. Hello.

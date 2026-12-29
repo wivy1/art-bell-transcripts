@@ -2459,7 +2459,10 @@ Oh yeah.
 Yeah. And I like the band. I was wondering, are you promoting your new album now or a book?
 
 [02:39:07] Eric Burdon:  
-Not yet. I can't promote any of the new album until it's all of the legal paperwork publishing is all complete because there's so many bootleggers out there that I have to have, I have to be covered lawfully before I perform any of the new right.
+Not yet. I can't promote any of the new album until it's all of the legal paperwork publishing is all complete because there's so many bootleggers out there that I have to have, I have to be covered lawfully before I perform any of the new...
+
+[02:39:28] Caller 19 (Mike):  
+Right.
 
 [02:39:29] Art Bell:  
 Yeah, that's a very good point. The world is changing, Eric, with the internet and with the bootleggers and with you know the minute anybody's got their hands on anything, it's everywhere and it's unstoppable. Yeah, what do you think will be happening with this ultimately?
@@ -2483,7 +2486,13 @@ And that meant one thing. It meant that every individual had his own miking syst
 That's right.
 
 [02:42:17] Eric Burdon:  
-It wasn't stereo. It wasn't diffused. It was mono, and it just bang. You know, it was just rock. You know, just out there. You know, and music doesn't sound that way these days. And people don't listen like they used to. They don't listen like they used to. They don't look at movies like they used to. MTV has ruined movies, as far as I'm concerned. I mean, the way people cut movies now, they cut movies like MTV videos.
+It wasn't stereo. It wasn't diffused. It was mono, and it just bang. You know, it was just rock. You know, just out there. You know, and music doesn't sound that way these days. And people don't listen like they used to. They don't listen like they used to. They don't look at movies like they used to. MTV has ruined movies, as far as I'm concerned.
+
+[02:42:43] Art Bell:  
+Right.
+
+[02:42:43] Eric Burdon:  
+I mean, the way people cut movies now, they cut movies like MTV videos.
 
 [02:42:48] Art Bell:  
 Yeah, that's true.

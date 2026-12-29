@@ -152,7 +152,13 @@ Good morning to you, sir.
 This is Jeff. I am calling from Denver.
 
 [00:20:05] Art Bell:  
-Hi, Jeff. That's KNUS, the mighty one in Denver. Yes.
+Hi, Jeff. That's KNUS, the mighty one in Denver.
+
+[00:20:07] Caller 2 (Jeff):  
+Correct. Correct.
+
+[00:20:08] Art Bell:  
+Yes.
 
 [00:20:09] Caller 2 (Jeff):  
 I am calling in reference to the whole ordeal in Alabama with the high school principal.

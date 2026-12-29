@@ -2345,10 +2345,16 @@ They looked the same. Well, sure, they now seem.
 Until we're able to uplink our memories, our thoughts, our feelings, which again is not beyond the realm of possibility. When that happens, yes, you're right. You're going to be able to you know keep people around as long as you want and have as many copies as you like. Yeah, we could have everybody could have. Who needs the radio? We could each have an Art Bell in our living room.
 
 [03:16:24] Art Bell:  
-All right, that's enough. East of the Rockies, you're on the air with Dr. Klatz. Hello. Hi. Where are you?
+All right, that's enough. East of the Rockies, you're on the air with Dr. Klatz. Hello.
+
+[03:16:29] Caller 10 (Stu):  
+Hi, Art.
+
+[03:16:30] Art Bell:  
+Hi. Where are you?
 
 [03:16:31] Caller 10 (Stu):  
-This is Stu from El Paso, Texas, the home of the El Paso Times, the only American newspaper to the left of Karl Marx.
+This is Stu from El Paso, Texas, the home of the El Pinko Times, the only American newspaper to the left of Karl Marx.
 
 [03:16:38] Art Bell:  
 Nobody likes their newspapers. What's on your mind, sir?

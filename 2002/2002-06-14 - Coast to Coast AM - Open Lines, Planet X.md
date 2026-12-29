@@ -1897,7 +1897,13 @@ Maybe it's bunker, yeah. And and maybe maybe they're they're blowing things up u
 Well, that that could be the bunker they'll be waving from. But I think if the government really wasn't going to tell us, they wouldn't be going into a bunker. They'd be getting on one of their spacecraft that they've made and they'd just be taking off.
 
 [01:41:59] Art Bell:  
-That would be another avenue, I suppose. Do you think that you'd be invited?
+That would be another avenue, I suppose.
+
+[01:42:02] Caller 24 (David):  
+Uh-huh.
+
+[01:42:03] Art Bell:  
+Do you think that you'd be invited?
 
 [01:42:06] Caller 24 (David):  
 Well, I would hope so.

@@ -1358,7 +1358,7 @@ Well, it could be anything. Could be, but Phoenix is a very unusual place. There
 Uh huh. So we have a meteor crater outside of Flagstaff. We're going up to see it next week. I was wondering. You know, I read one of your really old postings here. Let me see. I bookmarked it. Let's see if I can find it. It was oh the letters that came from the man whose grandfather had been communicated with.
 
 [02:07:11] Art Bell:  
-Oh, with regard to parts.
+Oh, with regard to Art's Parts.
 
 [02:07:15] Caller 11:  
 Yes, and he mentioned that he couldn't set off his antimatter, whatever, to get himself back into orbit because he would take out the entire states of Arizona and California and whatever.

@@ -334,7 +334,13 @@ It's got to be close.
 Well, you'd think so. You'd think so. It they just this guy in the hope is say none of them had anything really you know enjoyable. I mean, as far as the United States staying intact, but there will be survivors and there will be a new nation, and it will center somewhere here in Colorado, apparently, where they rebuild.
 
 [00:38:32] Art Bell:  
-Even, Stan, the New Age types that I've interviewed over the years, you know, they talk about the wonderful, joyous, hand in hand, peaceful future that humanity will have, and they dwell on that, of course, and then. But if you pin them down and you say, but yes, but what happens before that? They said, well, you know, yes, many will die. Well, how many are you talking? Well, millions and millions. yeah, hundreds of millions, hundreds of millions, even, or even most of the present population will expire before this period comes. So I don't know. I just too many people saying the same sort of thing to ignore it.
+Even, Stan, the New Age types that I've interviewed over the years, you know, they talk about the wonderful, joyous, hand in hand, peaceful future that humanity will have, and they dwell on that, of course, and then. But if you pin them down and you say, but yes, but what happens before that? They said, well, you know, yes, many will die. Well, how many are you talking? Well, millions and millions are going to die.
+
+[00:39:01] Stan Deyo:  
+Yeah, hundreds of millions.
+
+[00:39:02] Art Bell:  
+Hundreds of millions, even, or even most of the present population will expire before this period comes. So I don't know. I just too many people saying the same sort of thing to ignore it.
 
 [00:39:16] Stan Deyo:  
 Well, I agree. This, as I say, this guy coming up to us in a store, just cold like that, and then just starting to unfold all the stuff before us. You just kind of think this can't happen. This is a sleepy little town here in southern Colorado. You don't meet guys like this.
@@ -1228,10 +1234,16 @@ Oh, my back! Yeah, it's giving me fits at the moment. Actually,
 Ed, I need to give the listeners and the enrollment a phone number for these workshops.
 
 [01:54:18] Art Bell:  
-Absolutely, I always let you promote something. It seems like you're hot on workshops tonight. So, a chance for the public to see and what work with you, watch you work, do what? No, no, no.
+Absolutely, I always let you promo something. It seems like you're hot on workshops tonight. So, a chance
 
-[01:54:28] Edward A. Dames:  
-It's strictly teaching. It's teaching a skill. We lock the doors. You come out with skill.
+[01:54:23] Edward A. Dames:  
+Yeah.
+
+[01:54:23] Art Bell:  
+for the public to see and what, work with you, watch you work, do what?
+
+[01:54:27] Edward A. Dames:  
+No, no, no. It's strictly teaching. It's teaching a skill. We lock the doors. You come out with skill.
 
 [01:54:32] Art Bell:  
 Oh, okay. All right.

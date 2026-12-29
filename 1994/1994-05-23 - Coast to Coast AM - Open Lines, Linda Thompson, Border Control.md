@@ -2403,7 +2403,7 @@ Well, I don't call for that. I see it happening, and I've prepared for it. I thi
 Well, are you going to bring back morality with some new law, some new dictatorship? Is that going to bring back morality?
 
 [01:47:46] Caller 32 (Ed):  
-No.
+No. All I'm saying is-
 
 [01:47:47] Art Bell:  
 No. How do you get it back then?

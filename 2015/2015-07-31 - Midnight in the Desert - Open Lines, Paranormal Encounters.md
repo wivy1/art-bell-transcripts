@@ -175,7 +175,13 @@ Oh, okay. Anyway, he told me the story, and he said there were beings involved w
 Sure.
 
 [00:18:51] Caller 1 (Robert):  
-And I thought that was really interesting. A couple of nights later, I had a meal with or barbecue actually in the creek there, with him and two other guys who were from America.
+And I thought that was really interesting.
+
+[00:18:52] Art Bell:  
+Wow.
+
+[00:18:55] Caller 1 (Robert):  
+A couple of nights later, I had a meal with or barbecue actually in the creek there, with him and two other guys who were from America.
 
 [00:19:03] Art Bell:  
 Yes.
@@ -950,7 +956,13 @@ Well, that's kind of a cool story, really. Has it? I mean, is that did it ever h
 No, it's just the first two Christmases we were here.
 
 [00:57:34] Art Bell:  
-No, I would say that's really cool, and I think if it happened to me, I would consider it to be a Christmas miracle. Excellent. I really appreciate your story. Thank you. Some paranormal things, you know, can be miracles, right? And that's kind of what that sounds like. If it automatically played twice, two Christmases in a row. Yeah, I'd consider it a miracle, sure. Oh, what the heck? Outside the country, one more time, very quickly, Scott. Hello, Scott.
+No, I would say that's really cool, and I think
+
+[00:57:38] Caller 9 (Darkness Ninety Seven):  
+Yeah.
+
+[00:57:38] Art Bell:  
+if it happened to me, I would consider it to be a Christmas miracle. Excellent. I really appreciate your story. Thank you. Some paranormal things, you know, can be miracles, right? And that's kind of what that sounds like. If it automatically played twice, two Christmases in a row. Yeah, I'd consider it a miracle, sure. Oh, what the heck? Outside the country, one more time, very quickly, Scott. Hello, Scott.
 
 [00:58:10] Caller 10 (Scott):  
 Hi.
@@ -1043,7 +1055,13 @@ Well, that building during your era was used to hold corpses, and there were fre
 I don't think I was ever on base there.
 
 [01:00:31] Caller 11 (James):  
-Okay. Well, anyways, I get a call one night that something's going on at this PWR, and it was first I'd only been there maybe a month, and then I find out later that this is common, and since it's paranormal, paranormal, this is why I'm calling in.
+Okay. Well, anyways, I get a call one night that something's going on at this PWR, and it was first I'd only been there maybe a month,
+
+[01:00:43] Art Bell:  
+Mm.
+
+[01:00:44] Caller 11 (James):  
+and then I find out later that this is common, and since it's paranormal, paranormal, this is why I'm calling in.
 
 [01:00:52] Art Bell:  
 Okay.
@@ -2068,7 +2086,13 @@ That is exactly what we did, Art.
 Oh my!
 
 [01:48:25] Caller 19:  
-And 14-, 15-year-old boy-crazy girls. Okay, so, and I'm a Gemini like you. I have a great mind to be able to figure out anything. We called the fire department. Do you have a list of disabled people? I pick my brain all day. Every single thing we could think of. Evening came and we couldn't. We didn't make any headway, and we were so bummed. So we went to sleep. Then I'm sleeping, and in the middle of a dream, I guess it was kind of lucid dreaming.
+And 14-, 15-year-old boy-crazy girls. Okay, so, and I'm a Gemini like you.
+
+[01:48:31] Art Bell:  
+Mm-hmm.
+
+[01:48:31] Caller 19:  
+I have a great mind to be able to figure out anything. We called the fire department. Do you have a list of disabled people? I pick my brain all day. Every single thing we could think of. Evening came and we couldn't. We didn't make any headway, and we were so bummed. So we went to sleep. Then I'm sleeping, and in the middle of a dream, I guess it was kind of lucid dreaming.
 
 [01:48:56] Art Bell:  
 Right.

@@ -2066,7 +2066,7 @@ An American vampire.
 That's right.
 
 [02:12:15] Caller 20:  
-It's true that the media ignores it because I did rent out a conference room at the Plaza, a press conference in New York two months ago. I sent you an email concerning it.
+It's true that the media ignores it because I did rent out a conference room at the Plaza to hold a press conference in New York two months ago. I sent you an email concerning it.
 
 [02:12:25] Art Bell:  
 Now you know what I don't. I would have remembered that. You were going to have a press conference.

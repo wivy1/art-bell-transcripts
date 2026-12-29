@@ -324,7 +324,13 @@ Dot, dot, dot, there would be nothing. So how did it even in fact occur without 
 And you're exactly it. And if there's nothing, then there was nothing there to observe it. And so you're getting into this sort of circular words. Our languages and our science are very primitive tools. So what happens is that in physics they say that everything exists in this probability state, and it's not until you observe it that anything, at any point in the universe or any place in the universe, could exist, and that applies in whether it's just after the instant of the Big Bang, if you want to talk about it that way, or in the future or the present, or whether it's on the moon or here on Earth, everything, even according to even the experiments in the micro world, they're probability states, and not until the observer is involved, and again, that's because reality is a process that involves our consciousness. They're not there, but anything that is is part of that spatial temporal logic, indeed, would only exist, you know, obviously through the process of consciousness. I know this is-
 
 [01:05:13] Art Bell:  
-You know, it's okay. I'm with you until we begin talking about that Big Bang and how did the Big Bang even occur without conscious observation?
+You know, it's okay. I'm with you until we begin talking about that Big Bang-
+
+[01:05:18] Robert Lanza:  
+Right.
+
+[01:05:18] Art Bell:  
+And how did the Big Bang even occur without conscious observation?
 
 [01:05:23] Robert Lanza:  
 Well, again, this is it. The Big Bang no more occurs than anything else. So again, John Wheeler's line: no phenomenon is a real phenomenon until it's an observed phenomenon. So whether you're talking about the Big Bang or your table or your chair, again, every one of those particles is just an uncertainty wave, and they don't have real particles and real properties until they're observed. So whether you're talking about now or the Big Bang, nothing changes. Is that making any sense?
@@ -594,7 +600,13 @@ Hello, Art.
 Hi.
 
 [01:46:27] Caller 4:  
-It's nice talking with you, and it's so exciting. You have a wonderful guest tonight, and you know we know who was there before the Big Bang. God was there, you know.
+It's nice talking with you, and it's so exciting. You have a wonderful guest tonight.
+
+[01:46:32] Art Bell:  
+Thank you.
+
+[01:46:32] Caller 4:  
+And you know we know who was there before the Big Bang. God was there, you know.
 
 [01:46:38] Art Bell:  
 I guess that's what I was driving. Yeah, I was driving at that. I mean, there has to be a consciousness. He said it again and again and again. Without consciousness, there is nothing. Well, there was nothing, and then there was something. So there had to be a consciousness involved. Now, whose would that be?
@@ -612,7 +624,13 @@ But it seeks form, you see?
 See, I can jump. I can jump further off the cliff than he did. I did experiments. I think consciousness has a power that eventually may be realized to be a power greater than the splitting of the atom.
 
 [01:47:32] Caller 4:  
-Yes, but it seeks form. So wherever it can jump into form, perhaps that's what is happening. So all these thoughts and all these questions bring up so much, but I don't want to forget two things. And one is, I'm number 15 on the predictions list.
+Yes, but it seeks form. So wherever it can jump into form, perhaps that's what is happening. So-
+
+[01:47:40] Art Bell:  
+Fair enough.
+
+[01:47:40] Caller 4:  
+All these thoughts and all these questions bring up so much, but I don't want to forget two things. And one is, I'm number 15 on the predictions list.
 
 [01:47:54] Art Bell:  
 Oh,
@@ -636,7 +654,13 @@ So the species now-what could that be? Are we going to have a clone come forward
 Let's clarify your prediction a little bit. When you said a new species, do you mean? I mean, there are new species, of course, discovered all the time. Do you mean a major new species?
 
 [01:48:55] Caller 4:  
-Yes. Yes. Look what's happening so fast in our world! Come on, we're within the grasp of anything. Anything. Remember, this man's even saying anything we can observe. So I mean, let's go all the way. Come on, and, Art, you may live another 40 years.
+Yes. Yes. Look what's happening so fast in our world! Come on, we're within the grasp of anything. Anything. Remember, this man's even saying anything we can observe.
+
+[01:49:10] Art Bell:  
+Mm-hmm.
+
+[01:49:11] Caller 4:  
+So I mean, let's go all the way. Come on, and, Art, you may live another 40 years.
 
 [01:49:21] Art Bell:  
 That's a terrifying thought.

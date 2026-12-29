@@ -1058,7 +1058,13 @@ Yes, that's right.
 Well, now wait a minute. The Big Bang occurred 15 billion years ago. I think.
 
 [02:12:33] Tom Van Flandern:  
-Right. Right. Yes.
+Right.
+
+[02:12:33] Art Bell:  
+Right?
+
+[02:12:34] Tom Van Flandern:  
+Yes.
 
 [02:12:34] Art Bell:  
 So you're saying 15 billion, 800 million years is our present look back time. How can that be? In other words, I can understand that at 15 billion years, something, a quasar maybe or something that you could mark and say, okay, redshift, aha, 15 billion years, but after that there should be nothing, nothing that you could see. How could there be if all matter? Yeah, I'm confused.
@@ -1782,7 +1788,19 @@ No, no, that's American.
 Okay. I will do what I can.
 
 [02:55:30] Caller 9:  
-Sure. All right. He would be an excellent guest, as there are professional, full-time meteorite hunters and dealers in the United States. Sure, sure, enjoy your show. But I haven't had any sleep since Christmas time since I started listening to you.
+Sure.
+
+[02:55:31] Art Bell:  
+All right.
+
+[02:55:31] Caller 9:  
+And he would be an excellent guest, as there are professional, full-time meteorite hunters and dealers in-
+
+[02:55:37] Art Bell:  
+Oh yes.
+
+[02:55:37] Caller 9:  
+In the United States. Sure, sure, enjoy your show. But I haven't had any sleep since Christmas time since I started listening to you.
 
 [02:55:44] Art Bell:  
 All right. Well, I thank you for the call, and he would be an interesting guest, describing to people how to recognize when they have found a meteorite. And it would be really interesting to see a close-up photograph of what he has there-the size of a basketball, with enough magnetic content to support its own weight. Oh, wild card line! You're on the air. Good morning.

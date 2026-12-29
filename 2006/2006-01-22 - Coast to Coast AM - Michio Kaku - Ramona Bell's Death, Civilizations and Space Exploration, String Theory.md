@@ -777,7 +777,13 @@ That is string theory.
 That is string theory.
 
 [01:33:28] Michio Kaku:  
-Right. We're looking at nothing less than the mind of God. Now I'm prepared to wait. Some people are impatient and say, "I want results now. I want to get the data to correspond to our atom smashers now." Well, I'm a little bit more. I take a bigger view, a bigger view, because that's what we're looking for: reading God's thoughts. Now you realize that next year, the first piece of evidence may come in, may not. The Large Hadron Collider, the biggest atom smasher ever conceived of and built by the human mind, will be turned on next year.
+Right. We're looking at nothing less than the mind of God. Now I'm prepared to wait. Some people are impatient and say, "I want results now. I want to get the data to correspond to our atom smashers now." Well, I'm a little bit more. I take a bigger view, a bigger view, because that's what we're looking for: reading God's thoughts. Now you realize that next year, the first piece of evidence may come in, may not. The Large Hadron Collider, the biggest atom smasher ever conceived of
+
+[01:33:58] Art Bell:  
+Right.
+
+[01:33:59] Michio Kaku:  
+and built by the human mind, will be turned on next year.
 
 [01:34:03] Art Bell:  
 How much of a chance is there that when it's turned on, it will either confirm or blow away string theory?
@@ -915,7 +921,13 @@ Right, and the first octave, by the way, the first octave of the string includes
 Yeah, very elegant. I see how it all works out. So that would be then you could understand such an approach to contact.
 
 [01:44:50] Michio Kaku:  
-Mm-hmm. That's right. And so you realize the power of this theory. Mathematicians have been totally bowled over. New mathematics has come out of this theory, for God's sake. Usually it's the other way around. Usually we physicists learn mathematics from the mathematicians. In mathematics, it's something called the Fields Medal. That's their Nobel Prize.
+Mm-hmm. That's right. And so you realize the power of this theory. Mathematicians have been totally bowled over. New mathematics has come out of this theory, for God's sake.
+
+[01:44:59] Art Bell:  
+Mm-hmm.
+
+[01:45:00] Michio Kaku:  
+Usually it's the other way around. Usually we physicists learn mathematics from the mathematicians. In mathematics, it's something called the Fields Medal. That's their Nobel Prize.
 
 [01:45:10] Art Bell:  
 Yes.

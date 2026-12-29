@@ -1688,7 +1688,7 @@ No, it's not. I understand it.
 I mean, against all obstacles, Bob, a program of the nature that I have suddenly took off. And when I say against all obstacles, I mean against all obstacles, impossibly took off. Now, it may be because it's entertaining. It may be because it gets ratings. It may be because somebody decided that it was a good outlet for the kind of information that I have and dispensed to the country. And I don't deny it. I have no way of knowing. I mean, I ask myself a million times. I think most very successful people have done that. They don't understand exactly why they're where they are. They attribute a lot of it to luck. They frequently don't think that they deserve what they're getting. I'm there. I mean, a million times I've said I really don't deserve this. I have no idea. There's a million struggling radio hosts out there, so why me?
 
 [01:49:06] Robert O. Dean:  
-Modesty aside, what you're doing is that you're giving the American people the truth. Now they recognize that truth and they know that you're being honest with them, as honest as you can be with the information that you're provided, and they know that. And I understand that your audience is now over 20 million.
+Modesty aside, what you're doing is that you're giving the American people the truth. Now they recognize that truth and they know that you're being honest with them, as honest as you can be with the information that you're provided, and they know that. And damn it, I understand that your audience is now over 20 million.
 
 [01:49:24] Art Bell:  
 Yeah, it's big.

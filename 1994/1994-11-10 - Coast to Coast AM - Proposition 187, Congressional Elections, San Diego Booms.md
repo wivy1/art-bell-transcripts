@@ -3177,10 +3177,10 @@ I would say we could spend a few dollars trying to get it turned around. What do
 [02:54:57] Caller 52 (Roger):  
 Well, yes, I agree with that. Good. Just as long as we put a lot of money into it to try to get it to hold up.
 
-And the other thing too was I had a question about the line item veto. Are you clear as to kind of how that would work? Would it allow?
+And the other thing too was I had a question about the line item veto. Are you clear as to kind of how that would work? Would it allow a pres-
 
 [02:55:16] Art Bell:  
-Yes, Roger. It allow president to take his pen and line out a specific a provision of a bill that that he found objectionable.
+Well, yes, Roger. It'll allow a president to take his pen and line out a specific a provision of a bill that that he found objectionable.
 
 [02:55:27] Caller 52 (Roger):  
 Would he be able to, like, you know, just basically say no to amendments, and basically it would get rid of pork, or you know, that's why I'm wondering. Would

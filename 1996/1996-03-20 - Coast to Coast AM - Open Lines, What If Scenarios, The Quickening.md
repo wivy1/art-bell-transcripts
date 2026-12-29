@@ -434,7 +434,13 @@ Ah yes.
 Is that right?
 
 [00:52:22] Art Bell:  
-Yeah, they're splitting it off. They're splitting it off in a slightly different place. So if you cannot get through the Rockies, on one line use the other.
+Yeah, they're splitting it off. They're splitting it off in a slightly different place. So if you cannot get through-
+
+[00:52:29] Caller 6:  
+East of the Rockies, I-
+
+[00:52:29] Art Bell:  
+Yeah, on one line use the other.
 
 [00:52:32] Caller 6:  
 Even though I'm east of the Rockies, though.

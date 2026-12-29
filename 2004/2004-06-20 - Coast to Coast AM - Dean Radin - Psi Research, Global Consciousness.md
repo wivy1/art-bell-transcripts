@@ -124,7 +124,13 @@ Of course, yeah.
 Well, so I mean, what's it like being an angel? I mean, just from your own perspective, I am asking.
 
 [00:14:52] Caller 1 (Daniel):  
-Yeah, well, it's lonely because you cannot really have friends unless they're angels themselves. You have to sort of get along with the right kind of people at that time.
+Yeah, well, it's lonely because you cannot really have friends unless they're angels themselves.
+
+[00:15:00] Art Bell:  
+Oh.
+
+[00:15:00] Caller 1 (Daniel):  
+Because you have to sort of get along with the right kind of people at that time.
 
 [00:15:05] Art Bell:  
 So have you kind of learned to not tell people you're an angel because of the I don't know difficulty it engenders as conversation proceeds from that point?
@@ -2181,7 +2187,13 @@ The remote viewers almost all claim that the government had its $20 million dabb
 [02:24:36] Dean Radin:  
 Well, you're making what was taught to me over and over again, and it's called the rational man mistake. You're making the hypothesis that people are rational, and especially that in politics people are rational, and it just doesn't work that way.
 
-And I remember when I first started working at SRI, and I had the briefings, the classified briefings of what we actually knew at that time. I kept saying the same thing: Holy smoke! If this stuff is as real as it looks, then how come it isn't widely known? I mean, this is amazing from a scientific perspective and also for its usefulness. And I was advised to not make the rational man mistake. It does not it, you know, there is a rational argument. Of course, it should be used, but that doesn't necessarily mean that it will.
+And I remember when I first started working at SRI, and I had the briefings, the classified briefings of what we actually knew at that time. I kept saying the same thing: Holy smoke! If this stuff is as real as it looks, then how come it isn't widely known? I mean, this is amazing from a scientific perspective and also for its usefulness. And I was advised to not make the rational man mistake.
+
+[02:25:21] Art Bell:  
+Hmm.
+
+[02:25:21] Dean Radin:  
+It does not- it, you know, there is a rational argument. Of course, it should be used, but that doesn't necessarily mean that it will.
 
 [02:25:27] Art Bell:  
 Well, I mean, there is, and if there wasn't before, there certainly is now. I mean, the government is being raked over the coals for intelligence failures with respect to 9/11. So I would think that somebody somewhere is getting very desperate with regard to intelligence, and this would be somewhere on the list.

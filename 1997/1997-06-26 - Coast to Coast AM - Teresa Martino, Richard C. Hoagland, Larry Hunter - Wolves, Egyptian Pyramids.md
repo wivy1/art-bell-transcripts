@@ -1997,15 +1997,21 @@ They were up there in April of '96 with film cameras as part of Schor's expediti
 That when Richard's doing his, I have mine, and when Richard's feeding me information, I'm seeing things that I haven't revealed by the modern workers as to what he's really up to.
 
 [02:25:13] Richard C. Hoagland:  
-Okay, so the sequence is important because remember, according to Larry's guard, his source in December of '96, El Baz and company went in on October 20th, and the Schor people reported that the digging didn't start until November, a few days later. So that's what got me very excited, and I've been attempting to get more of this video to verify it. I've now got some of it. I've actually been provided some of the Schor video, and yes, there is something going on this existing video. There were
+Okay, so the sequence is important because remember, according to Larry's guard, his source in December of '96, El Baz and company went in on October 20th, and the Schor people reported that the digging didn't start until November, a few days later. So that's what got me very excited, and I've been attempting to get more of this video to verify it. I've now got some of it. I've actually been provided some of the Schor video, and yes, there is something going on on this existing video.
 
-[02:25:52] Larry Hunter:  
-About the power cables running up.
+[02:25:51] Art Bell:  
+There were-
+
+[02:25:51] Larry Hunter:  
+Tell them about the power cables running up.
+
+[02:25:53] Art Bell:  
+Yeah.
 
 [02:25:53] Richard C. Hoagland:  
-Yeah, well, I'm about to.
+Well, I'm about to.
 
-[02:25:54] Larry Hunter:  
+[02:25:54] Art Bell:  
 Well, please go ahead, Richard.
 
 [02:25:57] Richard C. Hoagland:  
@@ -2267,10 +2273,16 @@ I tried to say earlier, I know a little bit about that. And what was the editor'
 The power cord is for equipment, heavy equipment.
 
 [02:39:32] Art Bell:  
-Yeah, yeah. And if it's hot, trust me, there is no light that would heat up a great big thick 220 or 440 power cord.
+Yeah, yeah. And if it's hot, trust me, there is no light that would heat up a great big thick 220 or 440 power cord. No way.
+
+[02:39:40] Larry Hunter:  
+Well, when you-
 
 [02:39:40] Richard C. Hoagland:  
-No way. Well, when so we've got the MacGuffin, gentlemen. We have them by the have the white rock of this stone that is not what was the seven year gold cleaning out stones because they had yellow sand on them.
+So we've got the MacGuffin, gentlemen. We have them by the short hairs.
+
+[02:39:45] Larry Hunter:  
+Have the white rock of this stone that is not what was the seven year gold cleaning out stones because they had yellow sand on them.
 
 [02:39:54] Art Bell:  
 All right, look, we will be back in a moment, but I want to tell my audience, both of you stand by. There you have it. Secret digging. We'll use the word secret digging until we see whether any charges are filed over all of this. Zahi Hawass about to be confronted by a general and by the police. And they're digging, or they may already be into that chamber. That's the news that we were waiting to break. The pictures, the photograph should be up on the website shortly. I'll check into it, and we'll be back in moment. I'm Art Bell. This is CBC.
@@ -2435,13 +2447,25 @@ To protect this village at all costs
 Because they are the eyes and ears that feed us any and everything of the illegal activities of those individuals who have a private agenda.
 
 [02:49:35] Richard C. Hoagland:  
-All right. From these modern pyramid workers, will use this euphemism. Larry has been told that for a long time, Dr. Hawass and certain colleagues have had access through the lower part of the pyramid into this ultra secret room or complex of rooms. We're not quite sure. I'm not quite sure how much volume there is in this room.
+All right. From these modern pyramid workers, will use this euphemism. Larry has been told that for a long time, Dr. Hawass and certain colleagues have had access through the lower part of the pyramid into this ultra secret room or complex of rooms. We're not quite sure. I'm not quite sure how much-
 
-[02:49:58] Larry Hunter:  
-Let me shed some light. There's a lot of.
+[02:49:57] Larry Hunter:  
+Let me-
+
+[02:49:57] Richard C. Hoagland:  
+How many volume there is in this room.
+
+[02:49:59] Larry Hunter:  
+Let me shed some light. There's a lot more-
 
 [02:50:01] Richard C. Hoagland:  
-Let me finish my limming out, and then you can fill in the details. Right. Recently, for some reason, his access through his normal tunnel or door has been closed off with a steel gate. Lock,
+Let me, let me, let me finish my limming out, and then you can fill in the details.
+
+[02:50:04] Larry Hunter:  
+Right.
+
+[02:50:05] Richard C. Hoagland:  
+Recently, for some reason, his access through his normal tunnel or door has been closed off with a steel gate. Lock,
 
 [02:50:15] Larry Hunter:  
 Just bars, hard, just steel bars, which means politically somebody said no.
@@ -2684,10 +2708,10 @@ Doctor Lehner is a protege, also of ARE. He's kind of. Well, I was thinking of a
 Thank you.
 
 [03:07:16] Richard C. Hoagland:  
-Doctor Lehner is a person who started out very much interested in the whole Cayce thesis, which is that there was a previous epoch, roughly 10,500 years ago, the so-called Atlantean epoch, a prior civilization, and he, Lehner, with the ages of Are behind him, would get a Ph.D., get the proper credentials, go to Egypt, and verify it, prove it an Egyptian wise. Somewhere along the line, Doctor Lehner jumped the Are ship and has now become one of the most vocal critics of the whole Atlantean ancient civilization scenario. Then, famous with Dr. Hoagland, famous Dr. Hoagland, Larry. Let me. His own research, when he gathered the samples from the pyramid, the mortar samples, and they dated. Repetitive samples. Again. He grabbed restoration samples that were done in the time of Khufu. Right. Well, his know, where he dated the top of the pyramid as being older than the bottom, and a whole bunch of incongruities, basically fits into the thesis that there's more to this pyramid than meets the eye or modern scientific analysis. And what we seem to be seeing, particularly if we can trust Larry's sources, that material has been taken out of this secret chamber and funneled for a very high value to JPL of all places. And it was
+Doctor Lehner is a person who started out very much interested in the whole Cayce thesis, which is that there was a previous epoch, roughly 10,500 years ago, the so-called Atlantean epoch, a prior civilization, and he, Lehner, with the ages of Are behind him, would get a Ph.D., get the proper credentials, go to Egypt, and verify it, prove it an Egyptian wise. Somewhere along the line, Doctor Lehner jumped the Are ship and has now become one of the most vocal critics of the whole Atlantean ancient civilization scenario. Then, famous with Dr. Hoagland, famous Dr. Hoagland, Larry. Let me. His own research, when he gathered the samples from the pyramid, the mortar samples, and they dated. Repetitive samples. Again. He grabbed restoration samples that were done in the time of Khufu. Right. Well, his know, where he dated the top of the pyramid as being older than the bottom, and a whole bunch of incongruities, basically fits into the thesis that there's more to this pyramid than meets the eye or modern scientific analysis. And what we seem to be seeing, particularly if we can trust Larry's sources, that material has been taken out of this secret chamber and funneled for a very high value to JPL of all places.
 
-[03:08:40] Larry Hunter:  
-Done through the causeway off the east side, down through into a little area across two canals called El Cumalde.
+[03:08:39] Larry Hunter:  
+And it was done through the causeway off the east side, down through into a little area across two canals called El Cumalde.
 
 [03:08:48] Richard C. Hoagland:  
 We seem to be seeing a model of a high-tech complex being looted by agents of a high-tech government for purposes somehow connected larger government space effort, and that is not standard Egyptian egyptology.

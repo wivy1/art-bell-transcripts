@@ -2118,7 +2118,13 @@ Well, that's it. Thank you very much. And that controversy aside, you know, even
 Normally that would be true, but I am reserving what would normally be my first-time caller line for aliens and immortals? Now, let us qualify what we mean by aliens: people not of Earth. People not of Earth. And with regard to immortals, I don't want to hear from anybody who says, "Oh well, I've been back several times. I'm immortal. My soul goes from person to person. I'm reincarnated." Now, we're talking real immortals here. People have lived 150, 200, 500, 1,000 years. There are many out there who claim this. So, aliens and/or immortals only at area code 702-727-1222. And I'm qualifying people on that line, so don't think you can call and just sort of wiggle your way in. East of the Rockies, you're on the air. Hello.
 
 [01:48:56] Caller 29:  
-Hello. Hello. Hello. Hi. I'm calling about the Chupacabra.
+Hello.
+
+[01:48:56] Art Bell:  
+Hello. Hello?
+
+[01:49:00] Caller 29:  
+Hi. I'm calling about the Chupacabra.
 
 [01:49:02] Art Bell:  
 Yes.

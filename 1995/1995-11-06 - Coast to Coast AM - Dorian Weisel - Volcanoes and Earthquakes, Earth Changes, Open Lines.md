@@ -1567,10 +1567,16 @@ I do believe that's the way it was created. As a matter of fact, now I recall th
 I believe they had quakes straddling both the eastern and western side of Mexico. I would, when we started this conversation, you read Gordon's most recent release, and I would concur. There is something very dramatic in a large area happening under Mexico. This is an incredibly volcanic area. I mean, what is Mexico City built in other than a volcanic caldera? It's destined to blow up. It's insanity that it's there. Okay, it's a volcano, and the Earth is venting heat. The Earth is a cooling object, and it has to release heat somehow. And that's what volcanoes are. They're simple, and it's just this incredible acceleration in the human population that makes it even a significant issue.
 
 [02:00:30] Art Bell:  
-Right. Well, the phones are burning up, so let's go back to a wildcard line. You're on the air with Dorian Weisel. Hi. Hi. Turn your radio off, sir.
+Right. Well, the phones are burning up, so let's go back to a wildcard line. You're on the air with Dorian Weisel. Hi.
+
+[02:00:36] Caller 14:  
+Hi.
+
+[02:00:37] Art Bell:  
+Turn your radio off, sir.
 
 [02:00:39] Caller 14:  
-Yeah, I would just read this off.
+Yeah, I was just re- It's off.
 
 [02:00:42] Art Bell:  
 That's good, and tell us where you are.

@@ -1801,10 +1801,10 @@ In the dark side of space, yes, but on the sunny side, the radiations would be t
 And do what to the ice? You said it would melt.
 
 [02:22:18] David B. Sereda:  
-In a it should melt in a matter in this in the sun in the presence of the sun. The ultraviolet light is a great measurement. Hotter than the light that we get down here on the earth, and we know how hot it can be in Death Valley in August. The ultraviolet light temperature is extremely high. It would melt the ice extremely fast, and water balls traveling from distant portions.
+In a it should melt in a matter in this in the sun in the presence of the sun. The ultraviolet light is a great measurement. Hotter than the light that we get down here on the earth, and we know how hot it can be in Death Valley in August. The ultraviolet light temperature is extremely high. It would melt the ice extremely fast, and water balls traveling from distant portions of the-
 
 [02:22:43] Art Bell:  
-As a comet burns as it approaches our sun, same theory, James.
+As, as a comet burns as it approaches our sun, same, same theory, James.
 
 [02:22:48] David B. Sereda:  
 It burns up.
@@ -1831,10 +1831,10 @@ Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at
 I'm telling you, something really strange is going on. Really strange. Only two times in all the years that I've broadcast this program have we apparently lost satellite. The bit sync rate, all the information on the uplink in the other room from me indicates to me that there's no satellite there. The people at the satellite uplink location say of the Ku-band signals, ours is the only one that dropped. We're still coming to you on what's called ISDN, which is a landline connection. As I don't know, it's kind of like we're either being interfered with, or somebody actually is tampering with the transponder, or the transponder we're on is having trouble. It's very hard to determine what's going on right now, but in the middle of a pretty critical conversation, it went down like a lead balloon. That's all I can tell you. We're looking into it. All right. Once again, back to my two guests, and they're both doing very well, I think. David Sereda, who has described and shows us photographs of apparent craft that have been photographed by NASA, and somebody who worked for NASA, was a NASA mission control veteran, a buff on space age mythology, and a debunker. And we're getting some pretty interesting dictionary definitions of debunker, for example, arrogance: a feeling or an impression of superiority, manifested in an overbearing manner or presumptuous claims.
 
 [02:27:54] James Oberg:  
-No, no, no, no, no, not me,
+Nope, nope, nope, nope, not me, not me.
 
 [02:27:56] Art Bell:  
-Not me, not you, huh? All right, gentlemen, you're both back on the air.
+Not you, huh? All right, gentlemen, you're both back on the air.
 
 [02:28:01] James Oberg:  
 We're watching TV here in the corner of my room from the space station, just doing another spacewalk up there, and that's just extraordinary. Getting that station together, looking at the structure being built.
@@ -2203,10 +2203,10 @@ It's a fair investigation.
 The water coming off the fireflies.
 
 [02:43:45] David B. Sereda:  
-I have to look back in my files and look. I cut and pasted your statements for you and Joe Nuth and Lou Frank and everybody got to have their say and the ufologists got to have their say. But really, we are all human beings. Your observations are no more valid than anybody else's who has the ability to make observations for themselves.
+I have to look back in my files and look. I cut and pasted your statements for you and Joe Nuth and Lou Frank and everybody got to have their say and the ufologists got to have their say. But really, we are all human beings. Your observations are no more valid than anybody else's who has, who has the ability to make observations for themselves.
 
 [02:44:06] Art Bell:  
-Listen, I think we've covered this pretty well. This was really interesting, and I want to thank you both, David Sereda. Thank you, James. Thank you for being here.
+Gentlemen, listen, I think we've covered this pretty well. This was really interesting, and I want to thank you both, David Sereda. Thank you, James. Thank you for being here.
 
 [02:44:15] James Oberg:  
 Watch out for your satellite. Thank you, Art.

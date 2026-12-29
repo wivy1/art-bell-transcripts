@@ -620,7 +620,19 @@ What is that?
 Sarinet is a highly classified installation in Antarctica. HAARP and Saronet will both link together, and they will create a shield around this entire planet. And it is something good, not bad. HAARP is not a bad thing.
 
 [00:33:18] Art Bell:  
-Well, not if it becomes a shield. HAARP is ostensibly something to heat the ionosphere, an ionospheric heater. And they say the two reasons for it, which may be pure baloney, who knows, are to study radio communications and to map underground tunnels and bunkers of all things. That sounds pretty far fetched to me. Well, it did to me too. In order to get underground to get enough radiation underground, after coming off the ionosphere, you would have to penetrate everything above ground, like people.
+Well, not if it becomes a shield. HAARP is ostensibly something to heat the ionosphere, an ionospheric heater. And they say the two reasons for it, which may be pure baloney, who knows, are to study radio communications
+
+[00:33:36] Lee Shargel:  
+Right.
+
+[00:33:37] Art Bell:  
+And to map underground tunnels and bunkers of all things.
+
+[00:33:40] Lee Shargel:  
+That sounds pretty far-fetched to me.
+
+[00:33:42] Art Bell:  
+Well, it did to me too. In order to get underground to get enough radiation underground, after coming off the ionosphere, you would have to penetrate everything above ground, like people.
 
 [00:33:54] Lee Shargel:  
 Exactly.

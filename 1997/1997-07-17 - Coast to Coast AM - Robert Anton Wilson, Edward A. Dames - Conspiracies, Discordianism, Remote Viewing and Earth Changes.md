@@ -569,7 +569,10 @@ Well, I know that it's doubling every few months now. It's beginning to become a
 Good morning, Art. Good morning, Mr. Wilson.
 
 [00:50:19] Art Bell:  
-Good morning. Morning.
+Good morning.
+
+[00:50:19] Robert Anton Wilson:  
+Morning.
 
 [00:50:20] Caller 2:  
 You'll have to excuse me. I'm really nervous, and it's I never thought I'd be on the phone with the man who's impacted my life more than anyone I've ever known. Thank you, Mr. Wilson. I've got two quick questions. Is there a CD-ROM planned for "Reality Is What You Can Get Away With"?
@@ -680,10 +683,10 @@ I guess you better do it again.
 PO box 700305, San Jose, California.
 
 [00:55:10] Art Bell:  
-All right. West of the Rockies, you're on the air with Robert Anton Wilson.
+All right. West of the Rockies, you're on the air with Robert Anton Wilson. Hi.
 
 [00:55:14] Caller 4 (Dan):  
-Hi. Hi. This is Dan, and I'm the webmaster of the chat club.
+Hi. This is Dan, and I'm the webmaster of the chat club.
 
 [00:55:19] Art Bell:  
 Hi, Dan.
@@ -1600,10 +1603,10 @@ Well, if you're looking for a house and you're on the internet, then you're goin
 Okay. Thank you, Art.
 
 [01:48:11] Art Bell:  
-Take care. Yeah, sure. The internet has unlimited, absolutely unlimited possibilities, commercially and non-commercially, and that would be one area because you could put photographs of what you're selling up there. And I'm sure there are lots and lots of sites like that. I was wondering earlier with Robert Anton Wilson about the internet itself. It's really intriguing to watch it and see where it's going. Of course, we're right in the middle of that technology, and so it's kind of exciting to be part of it. Now, you might take a look at my website. It's one of the better ones, actually, on the web, and that's no thanks to me. That's Keith Rowland, who's done it. It's a magnificent site. It's gigantic. It's almost like an internet within an internet. In fact, we've got a it's called a search engine within our website. So you can go in there and put a word in. It will take you to the appropriate place. You know whatever you're searching for. And my website address is `www.artbell.com`. Something I meant to do yesterday. I meant to do yesterday, I mentioned this. I had a t-shirt. Somebody sent me a t-shirt with that says `www.getalife.com`, and then somebody wrote me and said there's actually such a site as `www.getalife.com`, and I meant to take a look at it today to see what it was. Maybe after I said it or wore that t-shirt, they formed it. Who knows? Or maybe it was already there. First-time caller line, you're on the air.
+Take care. Yeah, sure. The internet has unlimited, absolutely unlimited possibilities, commercially and non-commercially, and that would be one area because you could put photographs of what you're selling up there. And I'm sure there are lots and lots of sites like that. I was wondering earlier with Robert Anton Wilson about the internet itself. It's really intriguing to watch it and see where it's going. Of course, we're right in the middle of that technology, and so it's kind of exciting to be part of it. Now, you might take a look at my website. It's one of the better ones, actually, on the web, and that's no thanks to me. That's Keith Rowland, who's done it. It's a magnificent site. It's gigantic. It's almost like an internet within an internet. In fact, we've got a it's called a search engine within our website. So you can go in there and put a word in. It will take you to the appropriate place. You know whatever you're searching for. And my website address is `www.artbell.com`. Something I meant to do yesterday. I meant to do yesterday, I mentioned this. I had a t-shirt. Somebody sent me a t-shirt with that says `www.getalife.com`, and then somebody wrote me and said there's actually such a site as `www.getalife.com`, and I meant to take a look at it today to see what it was. Maybe after I said it or wore that t-shirt, they formed it. Who knows? Or maybe it was already there. First-time caller line, you're on the air. Hi.
 
 [01:49:57] Caller 22 (Mike):  
-Hi. Hi, my name's Mike. I'm in the Wine Country, Northern California.
+Hi, my name's Mike. I'm in the Wine Country, Northern California.
 
 [01:50:02] Art Bell:  
 Hi, Mike.
@@ -1894,10 +1897,16 @@ It is. It is. It was reported in the New York Times.
 Well, I'll tell you one thing. I'm going to start. I'm going to call the Better Business Bureau and the FDA and find out. And I'm telling you something. You better not advertise it because I'm going to find out about it. Goodbye.
 
 [01:57:10] Art Bell:  
-I said, huh? Well, tell Tom. I said his comment was cheesy. And as for you, I advise you to look into that arthritis assist formula, chondroitin, as one of the ingredients. And it's a New York Times that reported the breakthrough that allows the regrowth or the assistance of regrowth of cartilage. Instead of contacting the agencies you talked about, you ought to really look into it if you really are sincere about helping your family, which I sincerely doubt. Yeah, like it's Sundays, huh? Yeah, he's a preacher. East of the Rockies, you're on the air. Hello,
+I said, huh? Well, tell Tom. I said his comment was cheesy. And as for you, I advise you to look into that arthritis assist formula, chondroitin, as one of the ingredients. And it's a New York Times that reported the breakthrough that allows the regrowth or the assistance of regrowth of cartilage. Instead of contacting the agencies you talked about, you ought to really look into it if you really are sincere about helping your family, which I sincerely doubt. Yeah, like it's Sundays, huh? Yeah, he's a preacher. East of the Rockies, you're on the air. Hello.
 
 [01:58:01] Caller 25:  
-Hello. Hi there. Oh, I just want to make mention of the- I don't know. I don't know if you were able to see it last night. The shuttle coming in.
+Hello.
+
+[01:58:01] Art Bell:  
+Hi there.
+
+[01:58:02] Caller 25:  
+Oh, I just want to make mention of the- I don't know. I don't know if you were able to see it last night. The shuttle coming in.
 
 [01:58:10] Art Bell:  
 I did not see it last night. Of course, I saw the, you know, the photographs of the shuttle landing, but I didn't see it come in. What time did it come in?
@@ -2862,22 +2871,34 @@ Got to run.
 Okay. Thank you.
 
 [03:12:27] Art Bell:  
-Thanks, Robert. Take care. First-time caller line, you're on the air. Good morning. Hello there. Hello.
+Thanks, Robert. Take care. First-time caller line, you're on the air. Good morning.
+
+[03:12:33] Caller 31 (John):  
+Yes, Art?
+
+[03:12:34] Art Bell:  
+Hello there. Hello.
 
 [03:12:35] Caller 31 (John):  
-Yes, Art. Yes, that's me. I, my name's John. I'm in Kansas.
+Yes, Art?
+
+[03:12:36] Art Bell:  
+Yes, that's me.
+
+[03:12:37] Caller 31 (John):  
+I, my name's John. I'm in Kansas.
 
 [03:12:40] Art Bell:  
-Hi, John. How are you?
+Hi, John.
 
-[03:12:43] Caller 31 (John):  
-Pretty well.
+[03:12:41] Caller 31 (John):  
+How are you?
 
-[03:12:44] Art Bell:  
-Okay.
+[03:12:42] Art Bell:  
+Um, pretty well.
 
-[03:12:45] Caller 31 (John):  
-I would really appreciate your thoughts on a theory that I have regarding light speed, and that would be that E equals m v squared, not m c squared.
+[03:12:44] Caller 31 (John):  
+Okay. I would really appreciate your thoughts on a theory that I have regarding light speed, and that would be that E equals m v squared, not m c squared.
 
 [03:12:58] Art Bell:  
 V for velocity, or what?

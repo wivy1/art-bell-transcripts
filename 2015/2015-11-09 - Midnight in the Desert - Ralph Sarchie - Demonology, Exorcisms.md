@@ -986,7 +986,19 @@ No. Oh yeah, he's got them now, and I wish he'd give me some of the answers beca
 Right. Do you have any view of the current pope that you want to put on the air?
 
 [01:41:52] Ralph Sarchie:  
-Well, I'll tell you. Ask me a question. I'm going to give you the truth. I'm not going to hide. Yeah, go. I don't believe that this pope is a valid pope. I don't recognize him as a pope. I am a sedevacantist. I am a traditional Catholic. I am like Father Martin. I don't believe that this man Bergoglio is leading the church in the direction that Jesus Christ intended us to be led.
+Well, I'll tell you. Ask me a question. I'm going to give you the truth. I'm not going to hide. Yeah, go. I don't believe that this pope is a valid pope. I don't recognize him as a pope. I am a sedevacantist. I am a traditional Catholic.
+
+[01:42:07] Art Bell:  
+Had a feeling.
+
+[01:42:07] Ralph Sarchie:  
+I am like Father Martin.
+
+[01:42:09] Art Bell:  
+Mm-hmm.
+
+[01:42:10] Ralph Sarchie:  
+I don't believe that this man Bergoglio is leading the church in the direction that Jesus Christ intended us to be led.
 
 [01:42:17] Art Bell:  
 Wow. I had another priest on not long ago who said the same thing, and they tore him to pieces.

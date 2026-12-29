@@ -1057,10 +1057,10 @@ That that scary, horrifying view of a possible future, or Soylent Green, or the 
 Ah, you know I hate to just jump to it, but you mentioned to it and I mentioned it, so it occurs to me I have webcams all over the place. I have them all around me, and I use them. You know, I turn them on when I want to smile at the camera and tell the audience, "Yo!" And there's a webcam photo that'll stay up there for 24 hours, or I can change it every minute. But you know, when it's off, it's off, and I relax. I heard the other day that it's possible to get inside somebody else's computer, and if they have a webcam hooked up to their computer, once you're in, you can turn it on and watch them, and they'll never even know you turned it on. They're sitting 1,000 miles away, watching everything you do.
 
 [00:54:35] David Brin:  
-Well, that is a scenario. That's a technological scenario, and under the right circumstances, of course, it can happen. The question that we have to face when we're looking at all these things that are rushing toward us is: a) How are you going to stop the advance of technology? And b) You're
+Well, that is a scenario. That's a technological scenario, and under the right circumstances, of course, it can happen. The question that we have to face when we're looking at all these things that are rushing toward us is: a) How are you going to stop the advance of technology? And b)
 
 [00:54:55] Art Bell:  
-Not.
+You're not.
 
 [00:54:56] David Brin:  
 What's the best approach for preserving the core privacy and freedom that you need? The thing that's angered me the most since 9/11 has been the the rift, the cross rift that we've seen between the security pundits and the civil liberties pundits on all these talk shows. They're like pro wrestlers screaming at each other. One says we must be prepared to sacrifice some freedom for security, and the civil libertarian screaming, we must be prepared to put up with some insecurity in order to protect precious liberty, and what they are both pushing is an underlying assumption that I despise, and that is the notion that I must choose between freedom or security for my children.
@@ -1228,13 +1228,25 @@ That that's already illegal.
 Right,
 
 [01:08:51] David Brin:  
-It's already been ruled by identical twins that a clone is a living, breathing person
+It's already been ruled
+
+[01:08:52] Art Bell:  
+Right.
+
+[01:08:52] David Brin:  
+By identical twins
+
+[01:08:53] Art Bell:  
+Sure.
+
+[01:08:53] David Brin:  
+That a clone is a living, breathing person
 
 [01:08:56] Art Bell:  
-With all
+Sure. But-
 
-[01:08:57] David Brin:  
-The rights of a person.
+[01:08:56] David Brin:  
+With all the rights of a person.
 
 [01:08:58] Art Bell:  
 But but let's back up from that. Let's just say a rich person wants a clone of himself or herself. Do you have any problem with somebody being able to order such, you know, and pay for it?

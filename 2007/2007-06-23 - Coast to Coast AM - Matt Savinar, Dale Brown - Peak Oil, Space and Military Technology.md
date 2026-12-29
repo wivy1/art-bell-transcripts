@@ -560,7 +560,13 @@ On a region on a regional basis. I'm sorry, Dale, on a regional basis, not not t
 They actually have a very a very limited capability. That there are several air forces to the air force of the United Arab Emirates is larger than the Air Force of Iran. That they actually have a very, they have a very capable ground force. They have a, to the to the Iranian Revolutionary Guards Corps is a very, very highly trained, well-equipped force. They're to the equivalent of the U.S. Marines, about twice the size of the U.S. Marines. They're to they're very they're very capable and they're very well trained. That so that's the major threat to the area. But but in the, and the total overall capabilities, they have a very a very limited long-term strategic capability. But the short term, they could create a lot of havoc, and primarily, in the Straits of Hormuz to the Persian Gulf and the Arabian Sea area, they could create a lot of havoc, and they could really, so they could really wipe out countries. They could wipe out Bahrain. They could wipe out Qatar. They could wipe out the United Arab Emirates with a massive strike against other nations in the Persian Gulf, and that's a serious consideration for the West.
 
 [00:55:12] Art Bell:  
-It sure is. Absolutely. Do you think that we would be able to hold Israel back, and we would do the military response, or do you think that Israel would say that's it, we've had it, and just do what they're going to do?
+It sure is.
+
+[00:55:13] Dale Brown:  
+Absolutely.
+
+[00:55:14] Art Bell:  
+Do you think that we would be able to hold Israel back, and we would do the military response, or do you think that Israel would say that's it, we've had it, and just do what they're going to do?
 
 [00:55:28] Dale Brown:  
 I think Israel has a better finger on the pulse of what goes on in Iran and the Persian Gulf and the Middle East than we do. So the United States relies on Israel for the lion's share of the intelligence that we gather from that region. I think with our occupation of Iraq that finally may be changing, but we rely on Israel for the bulk of our data that that we get from the Middle East. And I think they have a firmer idea of what the threat is against them. And of course they're on guard. They- Their nation is under day-to-day threat from nations like Syria, like Iran,

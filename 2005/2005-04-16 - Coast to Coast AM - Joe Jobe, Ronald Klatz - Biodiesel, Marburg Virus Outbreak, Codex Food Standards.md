@@ -588,10 +588,10 @@ Anybody have any thoughts like you?
 Well, it would seem to be a very you know a very good candidate for biological weapon, as you suggest. Now, maybe someone is playing around with it. As a matter of fact, chances are very good that you know many someones are playing around with these sort of things. And certainly, it's been suggested in some circles that you know many of these infections that we're seeing now, including West Nile virus, and you know you know even AIDS, was you know was in one way or another due to some either research or weapon research or biological experiments that got out of hand. Now, again, I'm I just want to make it real clear for your listeners that you know my background is in biotechnology and biomedical research, and I am not a specialist in infectious disease. And you know, I'm happy to have this conversation, but I don't want to mislead anyone to say that I'm giving you any deep inside information. I know as much as other physicians know who read medical websites and who are plugged into CDC and the World Health Organization, other groups like that.
 
 [00:59:41] Art Bell:  
-Huh. When I spoke to you the other day on the phone, I heard what is usually a very optimistic, forward-looking guy sounding kind of depressed. Would you say that's a fair assessment? Okay,
+Huh. When I spoke to you the other day on the phone, I heard what is usually a very optimistic, forward-looking guy sounding kind of depressed. Would you say that's a fair assessment?
 
 [00:59:56] Ronald Klatz:  
-Art. Yes, I suppose we could say that. Yes.
+Okay, Art. Yes, I suppose we could say that. Yes.
 
 [01:00:01] Art Bell:  
 Just picked this story up tonight off `msnbc.com`. Headline: Two shipments of deadly flu missing. WHO says. Let's see. I haven't even read this myself. Health experts have destroyed two thirds of the specimens of a killer influenza virus sent as part of a routine test kit around the world. But we're still trying to trace two shipments that were supposed to go to Mexico and Lebanon. In other words, they're lost. The World Health Organization has been urging thousands of labs in 18 countries which received vials of the nearly 50-year-old H2N2 virus to please destroy the samples amid fears of a global pandemic, should the virus be released? Now, this rises to the top of the "I can't believe it" scale. The whole thing.
@@ -2050,7 +2050,13 @@ I think it's an issue of global control. I think it's an issue of finance and gl
 Well, all right. I get the idea. West of the Rockies, you're on the air with Dr. Klatz. Good morning.
 
 [02:45:23] Caller 7:  
-Good morning. Hi. I really appreciate your discussion and would like your expert opinions on what I'm reading about nanobacteria.
+Good morning.
+
+[02:45:24] Art Bell:  
+Hi.
+
+[02:45:25] Caller 7:  
+I really appreciate your discussion and would like your expert opinions on what I'm reading about nanobacteria.
 
 [02:45:31] Art Bell:  
 Okay, I can hear you, but you're going to have to get a little louder. What about nanobacteria?

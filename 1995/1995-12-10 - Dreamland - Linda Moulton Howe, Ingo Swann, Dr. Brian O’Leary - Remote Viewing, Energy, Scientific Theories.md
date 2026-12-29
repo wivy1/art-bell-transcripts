@@ -91,10 +91,16 @@ And it kept going on like that for, well, for 18 years that I know of, actually.
 Well, isn't there a point where you were remote viewing at least one Soviet submarine and saw something that was like a disk behind it?
 
 [00:08:37] Ingo Swann (recording):  
-Yes. That was so top secret that one. And Howard Blum put it in his book *Out There*. Right. Right, that's how he got a hold of it. It just blew me away. Because I know what the tickets were on that one, you know. Yeah.
+Yes. That was so top secret that one. And Howard Blum put it in his book *Out There*.
 
-[00:08:55] Linda Moulton Howe (recording):  
-Well, did you personally, I mean, do you feel at this day it was a UFO behind a submarine?
+[00:08:46] Linda Moulton Howe (recording):  
+Right. Right.
+
+[00:08:48] Ingo Swann (recording):  
+That's how he got a hold of it. It just blew me away. Because I know what the tickets were on that one, you know.
+
+[00:08:54] Linda Moulton Howe (recording):  
+Yeah. Well, did you personally, I mean, do you feel at this day it was a UFO behind a submarine?
 
 [00:08:59] Ingo Swann (recording):  
 Well, if you read Howard Blum's book, you'll see the whole thing. He got it all right, except that the table was round and not square. And there was all sorts of brass sitting there, and Puthoff was on my left, and this military sergeant general was on my right, and I was hunching away. They gave me the cordon, and I was hunching away. This was one of these big test things that went on, you know, with witnesses. And the room was filled. And so I was doing my remote viewing, you know, through the booth.
@@ -699,7 +705,13 @@ All right, doctor. Here's the fax: "Art, of course, this is why the feds raided 
 Yeah. Well, yeah, yeah. The Tesla question was-I mean, the history of Tesla consumes many books. I'm not a Tesla scholar, so once again, I don't want to claim any special knowledge about this. But it's pretty obvious that Tesla was developing some technologies that were way out there, including free energy. And J.P. Morgan, who funded him, owned all the copper mines around. And at that point, Morgan was running ahead with Edison's grid system, which, ironically, was based on Tesla's AC, or alternating current, invention. So it's kind of a long story, a long history. But Tesla was pretty suppressed, basically, and that's what has happened to all the inventors since then.
 
 [01:11:26] Art Bell:  
-All right, east of the Rockies, you're on the air with Doctor O'Leary. Hello. Hello. Yes, sir. Where are you?
+All right, east of the Rockies, you're on the air with Doctor O'Leary. Hello.
+
+[01:11:31] Caller 4:  
+Hello.
+
+[01:11:32] Art Bell:  
+Yes, sir. Where are you?
 
 [01:11:33] Caller 4:  
 I'm calling from Ohio.
@@ -966,7 +978,13 @@ Protected by the patent system, but unfortunately, the patent system has been ve
 You know, that's a good and bad answer. West of the Rockies, you're on the air with Doctor O'Leary. Hello.
 
 [01:28:38] Caller 9:  
-Yes, Doctor. Calling from Vancouver, Washington. Hi. Good evening. I just wanted to know whether this free energy is the same type of energy that was talked about as a universal chi energy from the Chinese philosophers.
+Yes, Doctor. Calling from Vancouver, Washington. Just wanted to-
+
+[01:28:41] Dr. Brian O'Leary:  
+Hi.
+
+[01:28:42] Caller 9:  
+Good evening. I just wanted to know whether this free energy is the same type of energy that was talked about as a universal chi energy from the Chinese philosophers.
 
 [01:28:56] Dr. Brian O'Leary:  
 I believe it is, and that's an excellent question because I work with chi or ki. The Aikido, the Japanese call it ki. Aikido is a wonderful technique to learn how to do things like bend metal, bend spoons, and that sort of thing. And I even teach that in workshops. And yes, I believe. It's a great question because, in a way, that's the lead-in between free energy and consciousness. Because free energy or zero-point energy, I think what's happening is that our human bodies can interact with the zero-point field to produce what we call life energy or ki energy, and of course that's been directly measured in the laboratory and it's well established not only in the Chinese and Japanese traditions, but it's actually a provable scientific psychokinetic reality.

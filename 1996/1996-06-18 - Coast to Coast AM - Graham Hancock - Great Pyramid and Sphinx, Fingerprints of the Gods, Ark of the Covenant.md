@@ -722,10 +722,10 @@ Oh my. All right, Graham. So this, all this incredible information may be below 
 Yeah.
 
 [01:36:59] Art Bell:  
-You believe that it is real? It is locatable. If
+You believe that it is real? It is locatable. If you ha-
 
-[01:37:04] Graham Hancock:  
-You my first book in this series of books, and they are a series of books during which I have personally developed as a researcher, and during which I've gone undergone transformative experiences that have changed my whole way of looking on life. My first book that plunged me into this huge area of mystery was The Sign and the Seal. Before that, I was a correspondent for the Economist. I was a hard-edged journalist. I was interested in politics, wars, famine, economics, that kind of stuff, and I was an investigative researcher. And just by the sheerest luck, by luck in my life, I came across the Ethiopian claim to possess the Ark of the Covenant, and this claim led me into the realm of mystery that brought me to the pyramids and finally to this story that we tell in the Message of the Sphinx and that I preceded with Fingerprints of the Gods. But the Ark of the Covenant was the beginning of it all for me. Right. In order to follow up the Ethiopian claim to possess the Ark of the Covenant, I try had to try to understand what this mysterious object really is. I had to go into all the ancient accounts that speak of it, the accounts in the Bible and many, many accounts outside the Bible. There are more than 200 references to the Ark of the Covenant in the Bible before the time of Solomon and after the time of Solomon it is almost never spoken of again. And all the references to the Ark describe a most extraordinary and mysterious object.
+[01:37:05] Graham Hancock:  
+My first book in this series of books, and they are a series of books during which I have personally developed as a researcher, and during which I've gone undergone transformative experiences that have changed my whole way of looking on life. My first book that plunged me into this huge area of mystery was The Sign and the Seal. Before that, I was a correspondent for the Economist. I was a hard-edged journalist. I was interested in politics, wars, famine, economics, that kind of stuff, and I was an investigative researcher. And just by the sheerest luck, by luck in my life, I came across the Ethiopian claim to possess the Ark of the Covenant, and this claim led me into the realm of mystery that brought me to the pyramids and finally to this story that we tell in the Message of the Sphinx and that I preceded with Fingerprints of the Gods. But the Ark of the Covenant was the beginning of it all for me. Right. In order to follow up the Ethiopian claim to possess the Ark of the Covenant, I try had to try to understand what this mysterious object really is. I had to go into all the ancient accounts that speak of it, the accounts in the Bible and many, many accounts outside the Bible. There are more than 200 references to the Ark of the Covenant in the Bible before the time of Solomon and after the time of Solomon it is almost never spoken of again. And all the references to the Ark describe a most extraordinary and mysterious object.
 
 [01:38:41] Art Bell:  
 Would you, if you could, open it?
@@ -737,13 +737,13 @@ No, I would not. I would not. I have studied this matter very closely. I began t
 I understand, but I want to know.
 
 [01:40:21] Graham Hancock:  
-But if I could get in there, would I open it? No,
+But if I could get in there, would I open it? No.
 
 [01:40:24] Art Bell:  
-Why not?
+And- and why not?
 
 [01:40:25] Graham Hancock:  
-I would not open the ark.
+I wouldn't open- I would not open the ark.
 
 [01:40:28] Art Bell:  
 Why? Why not?

@@ -1235,6 +1235,12 @@ Yes.
 And as a remote viewer, you can see the ramifications of that pesticide. It may be something that it's that's pretty much guesswork to figure out that it might have some negative value as well as positive ones, or you could discover something that you entirely missed that may be detrimental to plant growth.
 
 [01:36:46] Art Bell:  
+Does the-
+
+[01:36:46] Edward A. Dames:  
+I'm using that as an example because-
+
+[01:36:47] Art Bell:  
 Does the human population in some form of mass consciousness have any way of affecting these coming events?
 
 [01:36:58] Edward A. Dames:  
@@ -1853,10 +1859,16 @@ And all these reports of very strong hauntings, surely not all of them are charl
 No, absolutely. I'm saying they're real. So saying they're absolutely real. But it's not some. But there's something that is not aware that you're there right now.
 
 [02:17:55] Art Bell:  
-Okay, but there's- but there appears an intent, and that takes consciousness.
+Okay, but there's-
+
+[02:17:55] Edward A. Dames:  
+A pattern that interacts-
+
+[02:17:56] Art Bell:  
+But, Ed, there appears an intent, and that takes consciousness.
 
 [02:18:01] Edward A. Dames:  
-No, appears intent, but it's a pattern that's repeated over and over and over again, just like a record or a software program that you run over and over again.
+No, there appears intent, but it's a pattern that's repeated over and over and over again, just like a record or a software program that you run over and over again.
 
 [02:18:12] Art Bell:  
 Yes.

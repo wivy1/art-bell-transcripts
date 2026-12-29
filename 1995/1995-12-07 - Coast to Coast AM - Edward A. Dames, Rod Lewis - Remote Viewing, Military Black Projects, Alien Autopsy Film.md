@@ -287,13 +287,19 @@ You know, in other words, to me, and, uh-
 Muzzle flash things and, uh-
 
 [00:38:31] Caller 4:  
-And, and such a thing as excess magazine capacity. In other words-
+And, and such a thing as excess magazine capacity.
+
+[00:38:35] Art Bell:  
+I see.
+
+[00:38:35] Caller 4:  
+In other words-
 
 [00:38:35] Art Bell:  
 No, I've, I've got it, sir.
 
 [00:38:36] Caller 4:  
-Ten- in other words, ten [unclear: rounds]-
+Ten bullets, in other words, ten shells in a gun.
 
 [00:38:37] Art Bell:  
 I, I, I've got it, sir. I've got it. I've got it. Thank you very much. Magazines that would hold over 10 rounds and so forth and so on. The whole thing is so idiotic. Saturday Night Special. I mean, what is? I can't wait to see a real description of the Saturday Night Special. Does this mean that that we would disallow people who don't make a lot of money to have guns? It'll be cool to buy a Glock if you want to blow 800 bucks or something. But if you want to go buy a cheap gun, you can't have one of those. So the poor people then are economically deprived of a right to protect themselves. The whole argument stinks. East of the Rockies, you're on the air. Hi.

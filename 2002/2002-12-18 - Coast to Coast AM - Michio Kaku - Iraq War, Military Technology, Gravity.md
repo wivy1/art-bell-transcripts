@@ -244,7 +244,7 @@ I think this man has a style of fighting that the Western mind can't understand.
 Oh yeah, I'm sure that's right. Although if you go back to the last war, the style was basically to surrender by the thousands, tens of thousands.
 
 [00:34:34] Caller 3 (Scott):  
-Fight again another day, Art, and he's fighting again another day against a new opponent.
+To fight again another day, Art, and he's fighting again another day against a new opponent.
 
 [00:34:40] Art Bell:  
 Yeah, that's true.

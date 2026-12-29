@@ -251,7 +251,13 @@ I did not hear the first interview, so we'll take it from ground zero. But yeah,
 Well, I wouldn't play that up too much.
 
 [00:29:10] Art Bell:  
-Well, we're going to no. You know what? No, he's really mainly here as a remote viewer, but you know that's an interesting aspect of the man. So
+Well, we're gonna- no. You know what? No, he's really mainly here as a remote viewer, but-
+
+[00:29:16] Caller 4 (Michael):  
+Right, right.
+
+[00:29:16] Art Bell:  
+But you know that's an interesting aspect of the man. So
 
 [00:29:22] Caller 4 (Michael):  
 Well, here's how I read him. He strikes me as a Christian fundamentalist.
@@ -785,7 +791,13 @@ Yeah, that's right. Yeah, I'm sure we'll touch on the two. All right, I really w
 Yes, I am.
 
 [00:55:07] Art Bell:  
-Okay, so let's see if you can explain to me in a way I'll understand how you convert these numbers to meaning.
+Okay.
+
+[00:55:08] Aaron C. Donahue:  
+I'm very serious.
+
+[00:55:08] Art Bell:  
+So let's see if you can explain to me in a way I'll understand how you convert these numbers to meaning.
 
 [00:55:17] Aaron C. Donahue:  
 First of all, it's very, very difficult for a psychic for anyone to see a number under any conditions. Under any condition, it's very, very difficult. It's the most difficult target there is in all of remote viewing to see a number. You can't see letters. You can't see numbers. It's very, very difficult. And if you do, imagination invariably gets in the way. This is the next rung in the ladder. I have found a way to calibrate where you are in time using this formula. And when I do that, I can use this as a template for accessing anything from letters. You can take an old ancient Hebrew text, and if you don't know anything about Hebrew, you can translate that to the best you can. You need to do it within context into English. See, or you can use Sanskrit and so on. You can use this technique to look at numbers before they are conceived, which is amazing. It proves that we can see the future. It's undeniable proof, and I can do it with lottery, and I can do it consistently. It's very, very difficult work, and we're pioneers here. We're on the forefront of this psychological and spiritual evolution, and there's going to be a rung higher than the practical application and non-historical data.
@@ -866,7 +878,13 @@ Well, thanks for the plug. But the recent news, you know, from Woods Hole and ot
 Yes, and it is slowing down. Our winters are getting colder, and eventually we're going to have an ice age. That's so true. Europe and the United States will freeze over in its northern regions. You're going to have a permanent winter when that happens. And when does the light switch go on? Not until critical mass of awareness concerning the matter and media gets on board with us. Right now, we're in a state of collective denial, and denial is one of the seven stages of death. There was a time, Art, when, during the time of Ur, Iraq, the cradle civilization which we bombed recently did a bad thing to our psyche. Ur was the place where Abraham had existed, and they had stripped their resources to the point where Ur was destroyed. They had to leave Ur. This is the story of Abraham leaving Ur, which is now called Iraq today. It was once lush forest, and that they couldn't farm anymore. They could they had no more water. They had to leave Ur. It was an ecological disaster. In those days, you could leave for another area of Earth that was still alive and vibrant, and could supply nourishment to a human being. A life support system for that human being was everywhere, so you could destroy a local area and then move on.
 
 [01:03:50] Art Bell:  
-Yeah, those days are gone. And you said it yourself that there was one human too many. And what year was it? 1980.
+Yes, but those-
+
+[01:03:50] Aaron C. Donahue:  
+Today you can't.
+
+[01:03:51] Art Bell:  
+Those days are gone. And you said it yourself that there was one human too many. And what year was it? 1980.
 
 [01:03:58] Aaron C. Donahue:  
 1985 to 1986.

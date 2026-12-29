@@ -1206,7 +1206,7 @@ Yeah, and right, but he represents the international bankers, I think, when he t
 Well, Richard, I would say this, and I have said this to my audience about the new world order. If there are people, powerful, rich people behind the scenes pulling strings and having things happen the way they want them to happen, toward an ultimate goal of a single control or one world order, whatever you want to call it. So far, they're really doing a lousy job because things are totally screwed up. I see no order at all. I see chaos. I see war. I see dissension. I see man fighting man and killing man in the name of various gods. I don't see any order to it at all. So anyway, that's just my view.
 
 [01:53:58] Richard Kieninger:  
-And even those people who are highly involved in that financial, let's say, new world order, are in disarray themselves. I mean, they can't decide who.
+And even those people who are highly involved in that financial, let's say, new world order, are in disarray themselves. I mean, they can't decide who- which of them is going to be in charge.
 
 [01:54:11] Art Bell:  
 Well, if they can't take care of themselves, how are they going to take care of us? Would be my question. Hi there on the Wildcard line. You're on the air with Richard Kieninger and Art Bell.

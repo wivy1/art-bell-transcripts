@@ -103,7 +103,13 @@ Well, actually, no. That's one of the things. I mean, you mentioned, for example
 Oh, he did. He caved in.
 
 [00:20:29] Nick Redfern:  
-Yeah, yeah, absolutely caved in. And what happened was that he closed the IFSB down, the International Flying Saucer Bureau, cancelled his magazine, and a lot of people who subscribed to it, as I said in the thousands, thought this was some kind of publicity stunt. You know, when you see a band and they say they're going on their final tour, so you better come and see us now, and then they come back five years later. That didn't happen. That's what everybody thought, though. And Bender was so petrified by these repeated encounters, and he said he saw the man in black sometimes following him in the streets late at night. If he'd be coming home from the cinema, and they'd had these sort of long black trench coats on and black fedoras and these piercing eyes, and it was sort of very menacing and almost, in some respects, his story's not so much man in black. It's almost like X-Files meets H.P. Lovecraft. It's sort of like a gothic horror story mixed in with UFO conspiracies.
+Yeah, yeah, absolutely caved in. And what happened was that he closed the IFSB down, the International Flying Saucer Bureau, cancelled his magazine, and a lot of people who subscribed to it, as I said in the thousands, thought this was some kind of publicity stunt. You know, when you see a band and they say they're going on their final tour, so you better come and see us now,
+
+[00:20:50] Art Bell:  
+Right.
+
+[00:20:51] Nick Redfern:  
+And then they come back five years later. That didn't happen. That's what everybody thought, though. And Bender was so petrified by these repeated encounters, and he said he saw the man in black sometimes following him in the streets late at night. If he'd be coming home from the cinema, and they'd had these sort of long black trench coats on and black fedoras and these piercing eyes, and it was sort of very menacing and almost, in some respects, his story's not so much man in black. It's almost like X-Files meets H.P. Lovecraft. It's sort of like a gothic horror story mixed in with UFO conspiracies.
 
 [00:21:31] Art Bell:  
 Well, you realize that his behavior, as you described it, could be described as a classic psychological symptom as well. Paranoia, paranoia.

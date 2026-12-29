@@ -1546,10 +1546,13 @@ If it's ever going to happen, I think now is the time because of the context wit
 All right, Gregg. West of the Rockies, you're on the air with Gregg Braden. Hi.
 
 [01:52:45] Caller 3 (George):  
-Good morning, Gregg.
+Good morning, Gregg. Hi, Art.
 
-[01:52:46] Art Bell:  
-Hi. Good morning. Hi.
+[01:52:46] Gregg Braden:  
+Good morning.
+
+[01:52:47] Art Bell:  
+Hi.
 
 [01:52:47] Caller 3 (George):  
 I'm sorry, I have to agree with Art. I just don't think we're ready for this. I've been listening to Art Bell for four years now, and I've been conditioned to just about anything you can think- you can dish out.
@@ -1822,7 +1825,13 @@ I can do it any time.
 I believe you can do it. As I said, there was quite a discussion not long ago on a major news show about yogis who are able to do this. They can go beyond that. They can cause their heart to begin to fibrillate or actually stop, even stop for a period of time. So if they can do that, then I believe that people can control bodily functions. I'm just I'm not certain that this automatically extends to control of DNA. DNA, turning on DNA, but I'm certainly willing to consider it. West of the Rockies, you're on the air with Gregg Braden. Hi.
 
 [02:10:16] Caller 6 (Heather):  
-Good morning. Good morning. Good morning. This is Heather in Vancouver, BC, Canada.
+Good morning.
+
+[02:10:17] Gregg Braden:  
+Good morning.
+
+[02:10:18] Caller 6 (Heather):  
+Good morning. This is Heather in Vancouver, BC, Canada.
 
 [02:10:20] Gregg Braden:  
 Hi, Heather.
@@ -2029,13 +2038,22 @@ Well, what I believe in the most recent case, I believe what happened was that t
 Well, that's a worthwhile investigation and another show to do. Wildcard line, you're on the air with Gregg Braden. Hello.
 
 [02:24:30] Caller 9 (Denise):  
-Hello. Hi. Hi. This is Denise in California.
+Hello.
+
+[02:24:31] Art Bell:  
+Hi.
+
+[02:24:31] Caller 9 (Denise):  
+Hi. This is Denise in California.
 
 [02:24:33] Art Bell:  
-Yes. Good morning, Denise.
+Yes.
+
+[02:24:33] Gregg Braden:  
+Good morning, Denise.
 
 [02:24:35] Caller 9 (Denise):  
-Good morning, Gregg. All right, I love your show.
+Good morning, Gregg. Art, I love your show.
 
 [02:24:36] Art Bell:  
 Thank you.

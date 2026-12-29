@@ -1714,7 +1714,13 @@ I tell you, I am ashamed at America that we do not know our history. We do. All 
 You think that's where this is coming from? Everything we're hearing tonight the experts and the terrorist experts and the international foreign policy experts are spouting this stuff-and now it's being picked up-is that what you think?
 
 [01:16:41] Caller 14 (Charles):  
-What I think is that the people don't realize why they hate us. I mean, those Arab terrorists-they trained in this country, they lived with Americans. What could make them possibly hate us so much that they'd be willing to kill so many citizens? What could make them so desperate?
+What I think is that the people don't realize why they hate us. I mean, those Arab terrorists-they trained in this country, they lived with Americans.
+
+[01:16:52] Art Bell:  
+That's right.
+
+[01:16:52] Caller 14 (Charles):  
+What could make them possibly hate us so much that they'd be willing to kill so many citizens? What could make them so desperate?
 
 [01:17:03] Art Bell:  
 In the beginning, I struggled to understand why nobody claimed credit and tried to influence our country one way or the other. I've come to the conclusion that they don't want to influence us one way or the other, they don't care. There is only one thing they want, and that's they want us dead.
@@ -2105,13 +2111,25 @@ And I'm also a truck driver. I'm in a truck, and as soon as I can get to a spot 
 All right. Well, what is what roughly is your position?
 
 [01:38:02] Caller 20 (Dirk):  
-Well, my position, you know, I'm patriotic. I'm very American. Very Republican because this country was founded as a republic, not as a democracy. Democracy resides in the 10 square miles of Washington, D.C.,
+Well, my position, you know, I'm patriotic. I'm very American. Very Republican because this country was founded as a republic,
+
+[01:38:10] Art Bell:  
+Mm-hmm.
+
+[01:38:11] Caller 20 (Dirk):  
+Not as a democracy.
+
+[01:38:12] Art Bell:  
+Right.
+
+[01:38:12] Caller 20 (Dirk):  
+Democracy resides in the 10 square miles of Washington, D.C.,
 
 [01:38:15] Art Bell:  
-Right?
+Right.
 
 [01:38:16] Caller 20 (Dirk):  
-Armories, dockyards, military installations, and territories such as Guam, Puerto Rico, American Samoa, and such not. Okay, that is where democracy resides within the 50 United States.
+Arsenals, dockyards, military installations, and territories such as Guam, Puerto Rico, American Samoa, and such not. Okay, that is where democracy resides within the 50 United States.
 
 [01:38:29] Art Bell:  
 Okay, okay, but Dirk, cutting to the chase here.
@@ -2987,10 +3005,16 @@ Yeah, I'm sorry, I'm a man too, you know, and I think peace is a great idea. I d
 It's great as far as you know this fantasy out there, but it's not going to work.
 
 [02:09:33] Caller 24 (Tim):  
-Why does it have to be a fantasy?
+Why does it have to be a fantasy? Why can't that be a reality?
 
 [02:09:34] Caller 25 (Brad):  
-Why can't the world has never seen peace? So, okay, so to sit there and hold out this you know friendship ring and say, "Well, here, let's give it a chance." Now, it's not going to work. It never has.
+The world has never seen peace.
+
+[02:09:37] Caller 24 (Tim):  
+So?
+
+[02:09:38] Caller 25 (Brad):  
+Okay, so to sit there and hold out this you know friendship ring and say, "Well, here, let's give it a chance." Now, it's not going to work. It never has.
 
 [02:09:46] Caller 24 (Tim):  
 How do you know he's never tried?

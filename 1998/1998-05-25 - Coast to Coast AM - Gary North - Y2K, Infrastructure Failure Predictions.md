@@ -881,7 +881,7 @@ You won't get it. That's what's going to happen.
 All right. Here we go. First-time caller line. You're on the air with Gary North. Hi.
 
 [01:24:16] Caller 1 (Dave):  
-Hello. Hi.
+Hello, Art.
 
 [01:24:17] Art Bell:  
 Where are you, sir?
@@ -1148,10 +1148,22 @@ Like circling vultures. First-time caller line. You're on the air with Gary Nort
 Hello.
 
 [01:35:58] Art Bell:  
-Hi. Yes. Okay.
+Hi.
 
-[01:36:00] Caller 5:  
-Are you? I've been listening. San Diego.
+[01:35:59] Caller 5:  
+That me?
+
+[01:35:59] Art Bell:  
+Yes, you.
+
+[01:35:59] Caller 5:  
+Okay.
+
+[01:36:00] Art Bell:  
+Where are you?
+
+[01:36:01] Caller 5:  
+I've been listening. Um, San Diego.
 
 [01:36:02] Art Bell:  
 Okay.
@@ -1346,10 +1358,10 @@ Now that's true. Wildcard line, you're on the air with Gary North. Where are you
 I'm in Wichita.
 
 [01:51:11] Art Bell:  
-Wichita, Kansas. Yes, sir. Yes.
+Wichita, Kansas. Yes, sir.
 
-[01:51:13] Caller 7:  
-I work on Y2K projects, and he is right about the fact that there's an awful lot of source code out there that's obsolete. But the one thing about it, I do know because I work on IBM mainframes, that IBM has done an awful lot with the new upgrades to their operating system over the last 10 years to force these companies into Y2K compliant. In fact, this is what we're doing right now for the company that I'm under contract to. Is we're in the process of converting all their software into full compliance with Y2K, and we'll be ready to go by oh by the end of this year, as far as the thing being productional.
+[01:51:12] Caller 7:  
+Yes. I work on Y2K projects, and he is right about the fact that there's an awful lot of source code out there that's obsolete. But the one thing about it, I do know because I work on IBM mainframes, that IBM has done an awful lot with the new upgrades to their operating system over the last 10 years to force these companies into Y2K compliant. In fact, this is what we're doing right now for the company that I'm under contract to. Is we're in the process of converting all their software into full compliance with Y2K, and we'll be ready to go by oh by the end of this year, as far as the thing being productional.
 
 [01:51:59] Art Bell:  
 Well, that's really good, but even if you are compliant, if all the people you deal with, your suppliers, the people who buy from you, if they have no electricity and no phones and no internet,
@@ -1805,10 +1817,10 @@ Okay. The problem is not so much in home computers. Here's the answer. The probl
 Those old ones.
 
 [02:24:39] Art Bell:  
-Yep. Okay.
+Yep.
 
-[02:24:39] Caller 11 (Bernada):  
-And the other, the last question is, what about our 401(k)s and IRAs and things like that, we won't have access to them.
+[02:24:40] Caller 11 (Bernada):  
+Okay. And the other, the last question is, what about our 401(k)s and IRAs and things like that, we won't have access to them.
 
 [02:24:48] Art Bell:  
 Gary,

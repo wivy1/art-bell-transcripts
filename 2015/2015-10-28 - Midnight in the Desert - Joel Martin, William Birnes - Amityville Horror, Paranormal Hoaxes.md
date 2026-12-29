@@ -1124,7 +1124,7 @@ And I wanted-I just want to know, Art Bell, when are you going to come out of th
 Oh, I did that years ago. People used to call me up all the time and say, "You're in the CIA," and I got sick of it, so I just started saying, "Yep." So.
 
 [01:37:09] Caller 2 (John):  
-Yes. Okay. All right. That's that was my question.
+Yes. Okay. All right. That's that was my question, so.
 
 [01:37:12] Art Bell:  
 The same answer then. Thank you very much for the call, John, and take care. Yeah. After a while, it just gets annoying, and so I found that when people call up and say, "Art, you're in the CIA," right? Yeah, actually, I am. And then there's this just long silence on the line. They say, "Okay, thank you, go away." All right, to the phones, Redondo. I think something or another in California. Hello.

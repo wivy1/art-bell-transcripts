@@ -562,10 +562,16 @@ Correct. In fact, by next, by in fact, this year we'll announce the fruit fly. W
 And by 2020, by the way, you'll have a credit card with all your genes on it. You'll be able to look at an owner's manual for your body. Your credit card will tell you when to expect to have diabetes, heart disease, cancer, and other kinds of diseases which are genetically linked.
 
 [00:40:21] Art Bell:  
-Okay, that's step one. Right, but
+Okay, that's step one.
 
-[00:40:25] Michio Kaku:  
-Step two, the doctor will give you a shot in the arm, not to cure, you know, measles or chickenpox, but to cure cystic fibrosis, to cure Tay-Sachs for Jews, to cure sickle cell anemia for African Americans, and we'll be able to cure many genetic diseases within about 20 years.
+[00:40:23] Michio Kaku:  
+Mm-hmm.
+
+[00:40:23] Art Bell:  
+Right. But, but step two?
+
+[00:40:24] Michio Kaku:  
+And then step two, the doctor will give you a shot in the arm, not to cure, you know, measles or chickenpox, but to cure cystic fibrosis, to cure Tay-Sachs for Jews, to cure sickle cell anemia for African Americans, and we'll be able to cure many genetic diseases within about 20 years.
 
 [00:40:43] Art Bell:  
 And then eventually, we will cure old age.
@@ -717,7 +723,13 @@ And we calculated the mass to be six times the mass of our sun. Okay, so it's no
 Well, that was where I was going to go. What would happen if one wandered into us?
 
 [00:50:40] Michio Kaku:  
-Okay, if one were to come close to our solar system, first of all, it would throw Pluto and Uranus and Neptune out of orbit.
+Okay, if one were to come close to our solar system,
+
+[00:50:43] Art Bell:  
+Yes.
+
+[00:50:44] Michio Kaku:  
+First of all, it would throw Pluto and Uranus and Neptune out of orbit.
 
 [00:50:49] Art Bell:  
 Oh, that would be bad.
@@ -803,7 +815,13 @@ And
 That's what. And if I start a computer without the proper processor, they say divide by zero error.
 
 [00:55:03] Michio Kaku:  
-Right. However, we physicists believe that it's not quite division by zero. These black holes spin. They spin quite rapidly. We clocked one of them at 1 million miles an hour. NGC 4258. And if they spin that rapidly, they don't really collapse to a dot. That's the old picture. They collapse to a ring. And if this ring is rotating rapidly enough, centrifugal force will keep it from collapsing totally.
+Right. However, we physicists believe that it's not quite division by zero. These black holes spin. They spin quite rapidly. We clocked one of them at 1 million miles an hour.
+
+[00:55:14] Art Bell:  
+Wow.
+
+[00:55:14] Michio Kaku:  
+NGC 4258. And if they spin that rapidly, they don't really collapse to a dot. That's the old picture. They collapse to a ring. And if this ring is rotating rapidly enough, centrifugal force will keep it from collapsing totally.
 
 [00:55:31] Art Bell:  
 So it's not quite zero,

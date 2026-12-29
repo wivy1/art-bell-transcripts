@@ -2260,7 +2260,7 @@ Um.
 No. Well.
 
 [02:55:18] Caller 31:  
-No. The government?
+Not the government?
 
 [02:55:19] Art Bell:  
 I only... no, not the government, apparently.

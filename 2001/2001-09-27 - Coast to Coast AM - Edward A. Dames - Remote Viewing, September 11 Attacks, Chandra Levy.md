@@ -1658,7 +1658,10 @@ This Killshot that he was talking about earlier. One of the things that he was t
 Yes.
 
 [02:03:29] Caller 17 (Ed):  
-And I was just wondering because a while back I was seeing on TV how geographics samples taken from the ocean floor. From that, they've learned that approximately every 10,000 years, the Earth does a sudden or almost instantaneous shift in polarity, and could that? It might be a reach, but could that be a possible precedence for what he's talking about there? Ed,
+And I was just wondering because a while back I was seeing on TV how geographics samples taken from the ocean floor. From that, they've learned that approximately every 10,000 years, the Earth does a sudden or almost instantaneous shift in polarity, and could that? It might be a reach, but could that be a possible precedence for what he's talking about there?
+
+[02:03:54] Art Bell:  
+Ed?
 
 [02:03:56] Edward A. Dames:  
 It's as possible as anything else. Like I said, I'm not a solar physicist or even a geophysicist, and even if I were, I don't. We have not been able to describe exactly what is going on geophysically when this event occurs. So I just don't know any more than what I've said, Art.
@@ -1682,10 +1685,10 @@ All right. Is there any way there could be a massive screw up? In other words, a
 Absolutely. That happens. There are so many pitfalls in this business and so many bad bad calls. But when you operate over when all remote viewers that have been trained come up with the same sketches, and the majority of them say this is the Earth and the Sun, and the others say this is a golf ball and this is a you know a beach ball together on the grass somewhere. Then you can draw certain conclusions, and that's what we've done over many, many test cases.
 
 [02:06:19] Art Bell:  
-Gotcha. All right, I think that'll help a lot of people included. First-time caller line, you're on the air with Major Ed Dames and Art Bell.
+Gotcha. All right, I think that'll help a lot of people, me included. First-time caller line, you're on the air with Major Ed Dames and Art Bell. Hello.
 
-[02:06:25] Caller 18:  
-Hello. Hello. How are you?
+[02:06:26] Caller 18:  
+Hello. How are you?
 
 [02:06:26] Art Bell:  
 Well, you've been listening, right?

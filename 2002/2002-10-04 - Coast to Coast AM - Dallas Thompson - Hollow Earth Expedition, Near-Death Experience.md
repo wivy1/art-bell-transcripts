@@ -1493,7 +1493,7 @@ They are exactly that.
 Okay.
 
 [01:14:52] Dallas Thompson:  
-It takes up vertically.
+It takes off vertically.
 
 [01:14:54] Art Bell:  
 Yeah, I can see that it would. And it's-
@@ -2813,10 +2813,16 @@ Exactly. We are.
 What do they eat, though?
 
 [01:57:04] Dallas Thompson:  
-Actually, they have survival skills of old, like a wild animal, which has a script they follow, which is untampered. Their minds are clear, so the birds find food. But all animals can do this. They can manipulate, and it's a survival skill. The stray animals, they once they remember what they've forgotten, they will survive. It's when they follow the master's script of "I will be home at five o'clock to feed you." They get caught in that thought participation that.
+Actually, they have survival skills of old, like a wild animal, which has a script they follow, which is untampered. Their minds are clear, so the birds find food. But all animals can do this. They can manipulate, and it's a survival skill. The stray animals, they once they remember what they've forgotten, they will survive. It's when they follow the master's script of "I'll be home at five o'clock to feed you."
+
+[01:57:29] Art Bell:  
+Yeah.
+
+[01:57:29] Dallas Thompson:  
+And they get caught in that thought participation that.
 
 [01:57:33] Art Bell:  
-In other words, put another way, when they get involved with us, everything goes to hell on a handbag.
+In other words, put another way, when they get involved with us, everything goes to hell in a handbasket.
 
 [01:57:37] Dallas Thompson:  
 Yes, they begin to follow our time cycle and our participation in this time period.
@@ -3181,8 +3187,8 @@ Murdered. They're murdered by this negative energy.
 [02:08:54] Dallas Thompson:  
 Yeah, and that's what's happening to our energy grids. That's why Mother Earth is tired. She said enough is enough. And I'd like to touch on the pole too-the possible red shift and blue shift. It's not just Planet X that is responsible for the shift. It's a wave, a magnetic wave. It could be coming from Eta Carinae. It could be an implosion or explosion that just as Planet X comes in our orbit, it could push it closer or another planet. When I say Planet X, I mean a planet that is mysterious. That's the thought and image that comes to my mind is Wormwood. But we are going to have a shift.
 
-[02:09:32] Art Bell:  
-Well, so it's entirely possible, Dallas, that you're going to go into this hole and you're never coming back.
+[02:09:31] Art Bell:  
+Bible, yeah. Well, so it's entirely possible, Dallas, that you're going to go into this hole and you're never coming back.
 
 [02:09:37] Dallas Thompson:  
 I'm just visiting, Art.
@@ -3260,10 +3266,16 @@ Oh, it was horrible story.
 I'm not, I'm not taking that route, and I know better. I'm more intelligent. I'm, you know, willing to talk with people and, you know, come to a conclusion.
 
 [02:11:56] Art Bell:  
-Yeah, but did you hear Mel when he was on last about the animal that was inside?
+Yeah, but did you hear Mel when he was on last about the animal that was like-
 
-[02:12:01] Dallas Thompson:  
-Yeah. Yes, I did.
+[02:12:00] Dallas Thompson:  
+The seal inside?
+
+[02:12:01] Art Bell:  
+Yeah.
+
+[02:12:02] Dallas Thompson:  
+Yes, I did.
 
 [02:12:03] Art Bell:  
 Yeah. Well, I mean, what if something like that befalls you?
@@ -4175,7 +4187,16 @@ Okay,
 Absolutely. And then finally, my question for you, Dallas. I've heard you say you've seen the hole and you've checked it out with your inner guidance. I don't doubt that. My question is, the beings, have you been invited?
 
 [02:34:30] Dallas Thompson:  
-Have I been invited? Yeah, I think the process that I'm ushering is part of the initiation or invite. I'm basically a spectator, just turning the wheel, so that everyone can amplify, and that's my mission.
+Have I been invited?
+
+[02:34:32] Art Bell:  
+Yeah, invited, invited.
+
+[02:34:32] Caller 17 (Darlene):  
+Invi-
+
+[02:34:33] Dallas Thompson:  
+I think the process that I'm ushering is part of the initiation or invite. I'm basically a spectator, just turning the wheel, so that everyone can amplify, and that's my mission.
 
 [02:34:46] Art Bell:  
 Yeah, but her question was valid. I mean, you just don't knock on a door with screams like that.
@@ -4295,7 +4316,7 @@ And you have these secret diaries on your website.
 I do, and also, I mean,
 
 [02:36:50] Art Bell:  
-I mean, is it like you've got it in Byrd's handwriting, or do you have like-
+I mean, is it like you've got it in Byrd's handwriting, or do you have like a transcript?
 
 [02:36:57] Dallas Thompson:  
 I have the actual documentation.

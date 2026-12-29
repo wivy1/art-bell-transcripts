@@ -1136,7 +1136,13 @@ I'll call and I'll try to do my best to see if I can get him to call.
 All right, take care. He got so that was Florida, but technically that that wasn't a WWNZ person. East of the Rockies, you're on the air. Hello.
 
 [01:35:54] Caller 10:  
-Hello. Hi. Hi. Is it the Art Bell Show?
+Well, hello.
+
+[01:35:55] Art Bell:  
+Hi.
+
+[01:35:55] Caller 10:  
+Hi. Is it the Art Bell Show?
 
 [01:35:57] Art Bell:  
 It is. Where are you?
@@ -1172,13 +1178,19 @@ Well-
 No, no, I've I've got to leave the line. Call me after the hour. Thank you. See, that's hard to hold a line open when you've got so many affiliates. Now it really is hard to do, but I try. "Art, yes, I was able to see about four different shots of Ramona, but I was not able to see the cover of your book. There was a server error at the time. I guess everybody tried to see it at the same time. The camera's great idea. Hope you keep doing it." Bruce in Denver. All right, Bruce. I will hold up Mike the copy of my book again for you, okay? And hopefully this time you'll get it in good shape. Let's see. It's about to snap a picture here, so I will try and hold it up, and we'll see if you can get it. Two, one, zero, and it snaps and sends the picture. And I'll try and do that a couple more times. East of the Rockies, you're on the air. Good morning.
 
 [01:37:19] Caller 11:  
-Yes, hi. Good morning. Hi. I'm calling about your new radio show for the Orlando area.
+Yes, hi. Good morning.
+
+[01:37:21] Art Bell:  
+Hi.
+
+[01:37:21] Caller 11:  
+I'm calling about your new radio show for the Orlando area.
 
 [01:37:25] Art Bell:  
-Yes. And
+Yes.
 
 [01:37:26] Caller 11:  
-I guess I would be a New Orlandian.
+And I guess I would be a New Orlandian.
 
 [01:37:29] Art Bell:  
 A New Orlandian.
@@ -2777,14 +2789,29 @@ Well, let's see. There was actually a video done, and the music.
 [02:36:11] Caller 23:  
 Is it the Tusk album?
 
-[02:36:14] Art Bell:  
-Yeah. Right. Right. You remember Stevie doing this?
+[02:36:14] Caller 23:  
+Yeah.
+
+[02:36:15] Art Bell:  
+Right?
+
+[02:36:16] Caller 23:  
+Right.
+
+[02:36:16] Art Bell:  
+You remember Stevie doing this?
 
 [02:36:18] Caller 23:  
 Uh huh.
 
 [02:36:19] Art Bell:  
-Yeah, they're in the desert, weren't they? Oh yeah, that was my Stevie Nicks.
+That was-
+
+[02:36:19] Caller 23:  
+Yeah, they're in the desert, weren't they?
+
+[02:36:20] Art Bell:  
+Oh yeah, that was my Stevie Nicks.
 
 [02:36:22] Caller 23:  
 Oh. Hey, you used to play a lot of Toto's "Africa".
@@ -3023,7 +3050,13 @@ Sure. Okay, yep. Yep. Thank you very much. Sure.
 Look, I'm telling you, not everybody in the world is a computer whiz. I mean, that's all there is to it. They're not. Not everybody is a computer whiz, and is ever going to be until computers, until the very nature of computers change. Now, I have worked hard, and I really mean I've worked hard for a couple of years, learning the IBM system first with Windows 3.1, and now with stinking Windows 95 and DOS and learned what I can about programming and you know I'm new and I still struggle and have a love hate relationship with my computers. So I do understand that not everybody out there wants to venture into this. I mean it's a fairly serious thing to begin to get into and yet the World Wide Web is extremely enticing and I can understand you would want to be on the World Wide Web. You should be. WebTV gives that opportunity. Boom and you're on. That's it. You don't have to be a rocket scientist to get on. You press one button and away you go. So I mean, there's a tiny learning curve. You have to learn to enter a website that you want to go to, and then you can put it in your favorites list. And then all you have to do is click on that, and boy, away you go. But WebTV has a definite big place in the marketplace of technology. I recognize that. Even though I like my computers, I firmly recognize that WebTV has a place because I don't blame you. A lot of people are intimidated by computers, and this will get you on the web just like that. East of the Rockies, in good style too. East of the Rockies, you're on the air. Good morning.
 
 [02:48:34] Caller 26 (Paul):  
-Yeah, good morning, Art. It's Paul in Philadelphia. Hi. Hi. I just wanted to say great show.
+Yeah, good morning, Art. It's Paul in Philadelphia.
+
+[02:48:37] Art Bell:  
+Hi.
+
+[02:48:37] Caller 26 (Paul):  
+Hi. I just wanted to say great show.
 
 [02:48:40] Art Bell:  
 Thank you.

@@ -71,7 +71,13 @@ Do we know who these agents are by name?
 I don't know. Richard Goss may know. I didn't. I didn't bother trying to track down the individual guy. But I can tell you this: the FBI has 96 eyewitnesses that literally saw something leave the surface, climb up, track outbound, and intercept Flight 800. And they will not allow the American people to know what the names of those 96 people are. And that's extremely unusual. Their excuse is that this may still yet become a criminal investigation. And if we let any of this information loose to the public, then it'll jeopardize a prosecution. Even though we're not actively on the case, it's a ludicrous point of view to take, considering the seriousness of this mishap.
 
 [00:15:55] Art Bell:  
-Well, their official statement says that it was not a criminal act. That's their official statement, and you just told me they're still saying it may yet turn into a criminal investigation.
+Well, their official statement says that it was not a criminal act. That's their official statement.
+
+[00:16:06] William S. Donaldson:  
+Right.
+
+[00:16:06] Art Bell:  
+And you just told me they're still saying it may yet turn into a criminal investigation.
 
 [00:16:12] William S. Donaldson:  
 Right. I read Mr. Kallstrom's. It's a long letter that he wrote to Mr. Hall. Kallstrom is the recently retired assistant FBI director in New York. He lays out a very long letter in to Hall that protests, one, the release of any names, of any testimony from eyewitnesses. He wouldn't even allow the NTSB to replay the CIA tape that the FBI had produced. It was designed to explain away what these eyewitnesses saw. A whole series of things, and of course, Mr. Hall. Essentially, I mean, I went to the, I went to that, that public hearing, and there really wasn't a whole lot of public about it. I mean, you didn't even hear the word witness in five days. I mean, it was orchestrated totally to ignore the fact that almost 100 people are adamant about seeing something leave the surface and go up after that airplane.
@@ -338,7 +344,13 @@ Well, they were handing out the media flight data recorder. Right, they were han
 Was it lined out in such a way that they intended for you not to be able to read it, or was it lined out in such a way? Do you believe it's legible if you look at it closely?
 
 [00:35:48] William S. Donaldson:  
-But remember, they're handing this out to reporters, and reporters would go down and say, "What? How come this last line's so screwed up?" I don't think they wanted reporters to ask the fact, that I'm led to believe that last line is not lined out on the internet. When they posted the stuff on the internet, right, it's in plain view. But let me finish on this angle of attack thing.
+But remember, they're handing this out to reporters, and reporters would go down and say, "What? How come this last line's so screwed up?" I don't think they wanted reporters to ask the questions. Okay. In fact, I'm led to believe that last line is not lined out on the internet. When they posted the stuff on the internet,
+
+[00:36:07] Art Bell:  
+Right.
+
+[00:36:08] William S. Donaldson:  
+It's in plain view. But let me finish on this angle of attack thing.
 
 [00:36:13] Art Bell:  
 Sure.

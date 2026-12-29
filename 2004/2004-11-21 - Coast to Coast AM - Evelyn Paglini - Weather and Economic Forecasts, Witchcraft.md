@@ -1263,7 +1263,7 @@ All right.
 Your career, your family, your love life, any arena.
 
 [01:38:50] Art Bell:  
-Right. So, how is a mother to know, delineate, that is, between just bad times? I mean, everybody has them. Life has its ups and downs, and things go wrong occasionally.
+Right. So, how is a mother to know, delineate, that is, between just bad times? I mean, everybody has them. Life has its ups and downs, and things go wrong occasionally. How do you-
 
 [01:39:03] Evelyn Paglini:  
 That's what you just said. Ups and downs, occasional.

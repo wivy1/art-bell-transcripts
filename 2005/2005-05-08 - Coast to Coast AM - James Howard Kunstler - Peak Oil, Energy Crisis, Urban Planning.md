@@ -510,7 +510,13 @@ Okay.
 First of all, well, maybe think about this: Why don't we see them landing, taking off? There's so many of them. I'm in Pennsylvania.
 
 [00:41:12] Art Bell:  
-Why don't we see them landing and? Oh, you mean planes?
+Why don't we see them landing and-
+
+[00:41:14] Caller 9:  
+Well, the thing is, there's so-
+
+[00:41:14] Art Bell:  
+Oh, you mean, you mean planes?
 
 [00:41:15] Caller 9:  
 Well, what I'm saying is, there are so many of them.

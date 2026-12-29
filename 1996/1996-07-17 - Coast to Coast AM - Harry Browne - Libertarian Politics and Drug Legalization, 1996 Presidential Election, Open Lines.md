@@ -43,7 +43,13 @@ Right. There's no explanation for Clinton's popularity or apparent popularity. Y
 That's right.
 
 [00:12:14] Harry Browne:  
-But the fact is that Clinton is sort of coasting along right now, and we will see what happens. But we need to realize too that this anti-government sentiment, anti-politician, anti-two-party, anti-all of this Washington stuff is not something new. This has been building for, in my estimation, close to 30 years. I think it started somewhere in the '60s, and it built very slowly during the '70s, accelerated in the '80s, and now it has reached a tidal wave in the '90s. So it's not going to go away. Whatever happens this year, it's going to carry over into '98 and into the year 2000. The American people didn't just wake up to big government in 1994 or even this year. This resentment, this anger, has been building and building and building. So you're right. We have our opportunity this year for the first time to really explode on the national scene, and I think the Libertarian Party is going to be the overnight sensation, the proverbial overnight sensation. Somebody's been around a long time and then suddenly is seen.
+But the fact is that Clinton is sort of coasting along right now, and we will see what happens. But we need to realize too that this anti-government sentiment, anti-politician, anti-two-party, anti-all of this Washington stuff is not something new. This has been building for, in my estimation, close to 30 years. I think it started somewhere in the '60s, and it built very slowly during the '70s, accelerated in the '80s, and now it has reached a tidal wave in the '90s. So it's not going to go away. Whatever happens this year, it's going to carry over into '98 and into the year 2000. The American people didn't just wake up to big government in 1994 or even this year. This resentment, this anger, has been building and building and building. So you're right. We have our opportunity this year for the first time to really explode on the national scene, and I think the Libertarian Party is going to be the overnight sensation, the proverbial overnight sensation.
+
+[00:13:12] Art Bell:  
+It may be.
+
+[00:13:12] Harry Browne:  
+Somebody that's been around a long time and then suddenly is seen.
 
 [00:13:14] Art Bell:  
 I'm very much a pragmatist politically, and I really do think that assessment is correct, Harry. I think you've got a real chance. The one question Bob Dole has not been able to answer, to my satisfaction, nor apparently many others, is why he wants to be president, and if he became president, where he would take America. I just haven't heard that, or if I haven't, or if I have, it has not been with enough apparent conviction or content to interest. So, how would you answer that question? I guess more importantly, where would you take America? What would you really do?
@@ -754,10 +760,7 @@ I was somewhat saddened when you asked Harry what would he do for the black vote
 No, I didn't ask that. I'm sorry. I said, "What would you say to the black people of America?"
 
 [01:40:11] Caller 4 (Gregory):  
-Yeah, I think that's wrong in my opinion. When you did that, you excluded every other ethnic group in the country. I think we, as a citizen in this country, and Harry should do, is just stick with us American citizens. Look to us as a whole. Not try to divide us racially. So Harry, don't allow these people, and not including you, are building this, but the people like Jesse Jackson and Al Sharpton and so forth, to race pimp this this political year. Now my question is to you, Harry Browne, is this: What is your opinion, and what is the libertarian's opinion on Clarence Thomas, if he's done anything, if he's decided anything wrong or correctly? Give some examples. And I'm hoping that in the future, if you're confronted with these race pimps in the black community and whatever community that should approach you, that you stand strong, do not cower, do not have a bent knee, and become a pit bull. Tell them what the problem is in this country, and it is not racism, but a socialist philosophy that has dogged this country for over 60
-
-[01:41:30] Harry Browne:  
-Years.
+Yeah, I think that's wrong in my opinion. When you did that, you excluded every other ethnic group in the country. I think we, as a citizen in this country, and Harry should do, is just stick with us American citizens. Look to us as a whole. Not try to divide us racially. So Harry, don't allow these people, and not including you, are building this, but the people like Jesse Jackson and Al Sharpton and so forth, to race pimp this this political year. Now my question is to you, Harry Browne, is this: What is your opinion, and what is the libertarian's opinion on Clarence Thomas, if he's done anything, if he's decided anything wrong or correctly? Give some examples. And I'm hoping that in the future, if you're confronted with these race pimps in the black community and whatever community that should approach you, that you stand strong, do not cower, do not have a bent knee, and become a pit bull. Tell them what the problem is in this country, and it is not racism, but a socialist philosophy that has dogged this country for over 60 years.
 
 [01:41:31] Art Bell:  
 All right,
@@ -874,10 +877,10 @@ Uh-huh. All right. The border. Good topic.
 Yeah. I don't want to appear to be hedging on this. I have not read the bill. All I know is what I read in the papers, and which means I know very little about it. But I do support open borders, and I do support getting rid of the welfare state because I think that the problem we have today is not too much immigration; it is too much welfare state. And if we had, if we dismantle the welfare state, then we're no longer going to attract people who are coming here just to get on the gravy train. Instead, we would once again be attracting the people who are fleeing oppression, who are trying to find a country where they can be free of government and raise their families, go into business, and do productive things and make a way for themselves in this world which they couldn't do in the old world from which they came. So what we need to do is not try to solve what seem to be the problems of immigration by putting more government on top of the problems government has already created. Let's get rid of the welfare state first, and if there's still a problem with integration, pardon me, with immigration, let's discuss it at that point.
 
 [01:58:31] Art Bell:  
-Where you differ with Pat Buchanan radically. He'd build a wall. You'd open the border.
+So here's where you differ with Pat Buchanan radically. He'd build a wall. You'd open the border.
 
 [01:58:35] Harry Browne:  
-Yes, and that isn't the wall. Is going to work any better than any other government program has? I mean, government can't keep drugs out of the country, and drug and it can't even keep them out of its own prisons. How is it going to keep people out of the country? They'll find a way to get in. They always do. They'll bribe guards. They'll do whatever is necessary to get in. And if they can't do it themselves, then somebody will go in the business of bribing guards to get these people across the border, just as they do now.
+Yes, and that isn't- the wall isn't going to work any better than any other government program has. I mean, government can't keep drugs out of the country, and drug and it can't even keep them out of its own prisons. How is it going to keep people out of the country? They'll find a way to get in. They always do. They'll bribe guards. They'll do whatever is necessary to get in. And if they can't do it themselves, then somebody will go in the business of bribing guards to get these people across the border, just as they do now.
 
 [01:59:04] Art Bell:  
 So I take it you would remove any and all federal restrictions on employers hiring non-citizens.
@@ -1303,13 +1306,13 @@ Well, I guess I'd disagree on your position on that, but I guess the point I was
 Agreed. That's absolutely right. The federal government has no authority to be involved in law enforcement or crime control in any way whatsoever. There are only three federal crimes in the Constitution: piracy, treason, and counterfeiting. And aside from treason, piracy and counterfeiting are mostly the province of the federal government these days and politicians. They're the only ones engaging in those acts, pretty much. All right. But one other point there with regard to the state sovereignty. I'm sorry, it must be getting late at night. It just flew out of my mind. So go ahead, Art.
 
 [02:45:42] Art Bell:  
-All right, let's just move on. You're simply saying that states could do what you would not urge them to do, but you would allow them to do. That's it's as simple as that. I would keep
+All right, let's just move on. You're simply saying that states could do what you would not urge them to do, but you would allow them to do. That's it's as simple as that. In other words-
 
 [02:45:56] Harry Browne:  
-The federal government out of their affairs. Yeah,
+I would keep the federal government out of their affairs.
 
-[02:45:57] Art Bell:  
-Good enough. West of the Rockies, you're on the air with Harry Browne. Hi.
+[02:45:59] Art Bell:  
+Yeah, good enough. West of the Rockies, you're on the air with Harry Browne. Hi.
 
 [02:46:01] Caller 13 (Rob):  
 How are you doing, Art? How are you doing, Mister Browne?

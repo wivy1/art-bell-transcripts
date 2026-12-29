@@ -308,10 +308,16 @@ Now, in my book, I have a most interesting diagram which shows the relationship 
 Right.
 
 [00:29:48] Jan Lamprecht:  
-And so, what happens is, when you look, and we're not just talking a few earthquakes; we're talking there's something like 25,000-plus earthquakes who've been, which have occurred below 150 kilometers. And what happens is with these earthquakes now. Goodness, I lost my track of thought for a second.
+And so, what happens is, when you look, and we're not just talking a few earthquakes; we're talking there's something like 25,000-plus earthquakes who've been, which have occurred below 150 kilometers. And what happens is with these, with these earthquakes now. Goodness, I lost my track of thought for a second.
 
 [00:30:11] Art Bell:  
-Well, all right. Well, again, I guess we're at the overall point, which I thought you made really graphically well, that there can't be earthquakes down there, but we are having earthquakes down there, and so there's your point.
+Well-
+
+[00:30:11] Jan Lamprecht:  
+Sorry about that.
+
+[00:30:12] Art Bell:  
+All right. Well, again, I guess we're at the overall point, which I thought you made really graphically well, that there can't be earthquakes down there, but we are having earthquakes down there, and so there's your point.
 
 [00:30:25] Jan Lamprecht:  
 What I wanted to say was also this relationship between temperature and pressure. As you get deeper, the temperatures are so enormous that obviously the rock cannot be rigid anymore.
@@ -467,10 +473,22 @@ So you begin to realize that all cartography is controlled by the military, and 
 They can also have things removed from satellite photographs, and oh, they can do all kinds of things.
 
 [00:50:14] Jan Lamprecht:  
-Now, I mean, as a computer programmer, I'm very suspicious of satellite photographs because they're all digital, and digital things can you can have a filter applied to it. Filter being a computer program that is set up to look for certain things and remove them. And they have these filters on photographs that come from satellite. In fact, in my book, I make an interesting point. Carl Sagan said that once he viewed a photograph of Phobos, the moon of Mars, and it looked like it had a hole through it, or there was a hole there was an area that looked very bizarre. And then he applied a filter to it, and then this thing went away. Now you wonder to yourself, okay, maybe in that case there wasn't anything suspicious. But you wonder to yourself if on normal satellite photographs, you know, before a company, even a private company, launches a satellite, how do you know that there isn't a procedure in place where before the satellite is launched, the military comes along or there's some government rule which says you will comply to this and this and this, or you will put this chip in there or whatever.
+Now, I mean, as a computer programmer, I'm very suspicious of satellite photographs because they're all digital, and digital things can you can have a filter applied to it. Filter being a computer program that is set up to look for certain things and remove them. And they have these filters on photographs that come from satellite. In fact, in my book, I make an interesting point. Carl Sagan said that once he viewed a photograph of Phobos, the moon of Mars, and it looked like it had a hole through it, or there was a hole there was an area that looked very bizarre. And then he applied a filter to it, and then this thing went away. Now you wonder to yourself, okay, maybe in that case there wasn't anything suspicious. But you wonder to yourself if on normal satellite photographs, you know, before a company, even a private company, launches a satellite, how do you know that there isn't a procedure in place-
+
+[00:51:19] Art Bell:  
+I don't.
+
+[00:51:19] Jan Lamprecht:  
+Where before the satellite is launched, the military comes along or there's some government rule which says you will comply to this and this and this.
+
+[00:51:27] Art Bell:  
+Or you will put this chip in there or whatever.
+
+[00:51:30] Jan Lamprecht:  
+Exactly.
 
 [00:51:31] Art Bell:  
-No, no. I listen. I'm with you all the way. And so you're basically saying that everything we rely on with regard to the Arctic could be controlled by our government.
+Yeah. No, no. I listen. I'm with you all the way. And so you're basically saying that everything we rely on with regard to the Arctic could be controlled by our government.
 
 [00:51:42] Jan Lamprecht:  
 Right. So what I was looking for was I said to myself. They can control lots of things, or let's put it this way: they can control certain key things and fool you with that. But there's lots of things they cannot control. They cannot control the weather. They cannot control ocean currents.

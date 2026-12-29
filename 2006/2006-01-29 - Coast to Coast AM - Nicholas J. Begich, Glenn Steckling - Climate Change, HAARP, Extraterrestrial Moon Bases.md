@@ -449,10 +449,10 @@ Yes, that's true.
 And of course, then we have the fact that many astronauts have ended up in divorce and various forms of real trouble. Certainly, you wouldn't expect that of all these guys with the right stuff, but they have.
 
 [00:48:34] Glenn Steckling:  
-Well -
+Well, I mean, we're all human beings.
 
 [00:48:35] Art Bell:  
-I mean, as if you know, there's a lot of pain in trying to hide something. I'm not saying they are, but it could be suggested that they're under stress.
+As if, you know, there's a lot of pain in trying to hide something. I'm not saying they are, but it could be suggested that they're under stress.
 
 [00:48:44] Glenn Steckling:  
 Absolutely, absolutely, and I think that here's the key phrase that perhaps we should take a look at. I don't believe that it is either realistic or something to expect that somebody is going to, or a number of individuals are going to stand up and conclusively satisfy our curiosity. I mean, enough people have. We look at Major Keyhoe. We look at Frank Edwards. We look at Waveney Girvan. I mean, there is really such an immense list of people. Professor McDonald, who went before the Subspace Committee in '68, if people really would have an idea at the plethora of information and the immense amount of so-called names that have come out in support of the release of this information, they would be truly astounded. And I believe that it's very important to remind people of the rich and very real history that is associated to this subject. And we have gone off in some very convoluted tangents.

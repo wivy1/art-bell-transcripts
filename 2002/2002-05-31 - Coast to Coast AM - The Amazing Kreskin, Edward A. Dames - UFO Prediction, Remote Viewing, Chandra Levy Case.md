@@ -733,7 +733,7 @@ Sure.
 Let's call it hypothetical.
 
 [01:01:24] Edward A. Dames:  
-All right. All right. Do you think that America would allow a nuclear slugfest between those two countries? All right, do you believe that we would allow that?
+All right. All right. Do you think that America would allow a nuclear slugfest between those two countries, Art? Do you believe that we would allow that?
 
 [01:01:35] Art Bell:  
 Well, you know, I don't think I certainly don't think we want it. However, you would have to be the one to tell me how we would stop it.
@@ -1057,7 +1057,7 @@ All right, well, I'm sure that you've given a lot of comfort to some people out 
 Well, I, you know, you should know that a lot of the tax dollars that go to these secret programs. I mean, we in the military have looked at these scenarios as that just, you know, have lost a lot of sleep as in defending the country, like you know, you and I used to do. You lose a lot of sleep, you know, on looking ahead at scenarios like this, knowing that they're possible. And now there may be the wherewithal to take care of it. Now, nuclear terrorism is a far more difficult problem.
 
 [01:18:43] Art Bell:  
-Yeah, and one we'll talk about that too. In the meantime, actually, some pretty comforting words, if you buy them, Major Dames. So we can take those suckers out right on the pad. Keep our hand, but we could do it. Well, I guess that would be the time if you were going to do it, huh? I'm Art Bell, and this is Coast to Coast AM.
+Yeah, and one we'll talk about that too. In the meantime, actually, some pretty comforting words, if you buy them, Major Ed Dames. So we can take those suckers out right on the pad. Tip our hand, but we could do it. Well, I guess that would be the time if you were going to do it, huh? I'm Art Bell, and this is Coast to Coast AM.
 
 [01:19:16] Art Bell:  
 Back now to Major Ed Dames. Major Dames, welcome back.
@@ -1864,10 +1864,10 @@ Oh, absolutely. The problem is that when it gets trashed, it's like a snowball. 
 But still, if many, many, many, many, many people are experiencing the sense of impending catastrophic occurrence, that would be worth. Correct,
 
 [02:09:23] Edward A. Dames:  
-And we're not talking about just something like nine eleven, which we in America know is very big for us and very meaningful us. We're talking about something far, far more catastrophic that has an effect on the earth itself. I
+And we're not talking about just something like nine eleven, which we in America know is very big for us and very meaningful us. We're talking about something far, far more catastrophic that has an effect on the earth itself.
 
 [02:09:34] Art Bell:  
-Got you, Wildcard Line. You're on the air with Major Ed Dames. Good morning.
+I got you. Wildcard Line, You're on the air with Major Ed Dames. Good morning.
 
 [02:09:37] Caller 10:  
 Morning, Ed. I'd like to get your opinion on this about this incoming visitor. Do you think that the canary has already pretty much died in the cage? And what I mean by that is, when you look at the sun and the activity on it recently, where it lost 90%, the solar wind went down 90%. We have these unbelievable solar flares. Now we're in a double peak solar maximum, and then on Mars you had recently the huge storm there. Now the polar ice caps are melting, and I wonder if that relates also to what may be happening underneath. Even SOHO has captured when it looks at the sun some strange objects around the sun which are not planets in transit. And then on our Earth, of course, we've got the magnetic fields starting to move in the strange weather. My last question is this: when this when this planet passes through, if it passes through the Ork cloud on its way into us or near the Ork cloud, and it comes and the 300-mile-an-hour winds come and everything happens. After that comes down, you think or have you seen a possibility that when these people come from underground that the trail that of debris that this thing may pull in will be almost like a thousand comets hitting our planet if you follow what I'm saying? Would it drag debris on us after it passes?
@@ -2129,10 +2129,10 @@ That's a strange thing, Art.
 That's a strange darn thing. Tell me about it. That's why I put the photograph up there. But I am told this thing actually is from a museum. So it's something. Yes, you might want to take a look, see, and either tell us it's some kind of hoax, but it does physically exist, Ed.
 
 [02:26:25] Edward A. Dames:  
-Yeah, yeah, and take a look at
+Yeah, yeah, and I'm gonna take a look at that.
 
 [02:26:27] Art Bell:  
-That. Either it's a hoax or things were not as we thought they were. I don't, boy, I don't know. It's weird. First-time caller line, you're on the air with Major Ed Dames. Hello.
+Either it's a hoax or things were not as we thought they were. I don't, boy, I don't know. It's weird. First-time caller line, you're on the air with Major Ed Dames. Hello.
 
 [02:26:38] Caller 15 (Daniel):  
 Yes, this is Daniel in Omaha, Nebraska, with STRATCOM.

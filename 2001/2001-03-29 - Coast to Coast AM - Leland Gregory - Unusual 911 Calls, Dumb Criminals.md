@@ -3350,10 +3350,28 @@ Sure.
 You could keep going with this forever. I can see that. Lauren in Cleveland, Mississippi. Any chance your guest would do a CD of dumb callers to radio stations? Us DJs would love it.
 
 [01:44:39] Leland Gregory:  
-I have actually had that request by several DJs saying, "You wouldn't believe the dumb calls that we've gotten." And I thought, well, there's an idea.
+I have actually had that request by several DJs.
+
+[01:44:44] Art Bell:  
+Have you?
+
+[01:44:44] Leland Gregory:  
+Saying, "You wouldn't believe the dumb calls that we've gotten."
+
+[01:44:48] Art Bell:  
+Mmm.
+
+[01:44:48] Leland Gregory:  
+And I thought, well, there's an idea.
 
 [01:44:50] Art Bell:  
-Boy, take all ideas. Hey, listen, I could give you a CD and a half myself.
+Boy, believe me.
+
+[01:44:51] Leland Gregory:  
+I'll take all ideas.
+
+[01:44:52] Art Bell:  
+Hey, listen, I could give you a CD and a half myself.
 
 [01:44:54] Leland Gregory:  
 Well, cool. Well, I'll stay on the line after this.

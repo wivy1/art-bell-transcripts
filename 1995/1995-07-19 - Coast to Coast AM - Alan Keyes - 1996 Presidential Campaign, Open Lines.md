@@ -735,10 +735,19 @@ Oh, you're not talking about the little seahorse things, are you?
 Yeah, they're fairy shrimp.
 
 [01:18:37] Art Bell:  
-I don't know what a fairy shrimp - all right, fairy shrimp.
+I don't know what a fairy shrimp - all right.
 
-[01:18:39] Art Bell:  
-And I know about the rats and all the rest of it. Yeah, I know they go too far.
+[01:18:39] Caller 4:  
+Fairy shrimp.
+
+[01:18:40] Art Bell:  
+And I know about the rats and all the rest of it. Yeah, I know.
+
+[01:18:42] Caller 4:  
+Yeah.
+
+[01:18:43] Art Bell:  
+I know they go too far.
 
 [01:18:44] Caller 4:  
 I know.

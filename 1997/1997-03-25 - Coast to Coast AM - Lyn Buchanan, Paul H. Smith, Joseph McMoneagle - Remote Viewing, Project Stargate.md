@@ -1433,7 +1433,13 @@ Thank you for taking my call.
 Where are you?
 
 [02:15:33] Caller 1:  
-I really love your show. I'm calling from Seattle.
+I really love your show.
+
+[02:15:34] Art Bell:  
+Thank you.
+
+[02:15:34] Caller 1:  
+I'm calling from Seattle.
 
 [02:15:35] Art Bell:  
 Yes, ma'am.
@@ -1532,7 +1538,13 @@ I just have one question, sir. I look at what you're doing as probably a blessin
 Oh, what a good question! In other words, the medical applications, Lyn.
 
 [02:20:56] Lyn Buchanan:  
-Right. There is a factor in the remote viewing training that I give, and I think also the other people giving the training, which deals with the sensing, becoming sensitive to ambiance. If you can't sense the ambiance in the world around you, how are you going to sense the ambiance once you get to a target? Once you sensitize yourself through these exercises to the ambiance around you, one of the things that we found is that a medical doctor, when a patient walks into an office for the first time, the ambiance in the room will change, and often it changes according to that patient's problems. If a doctor can become sensitive to this, then they're that much further ahead. Hopefully, the point can be reached where needless testing is somewhat eliminated, and so the cost is decreased, and so on. Now, that's not remote viewing; that's just sensitivity, and it's a part of the training.
+Right. There is a factor in the remote viewing training that I give, and I think also the other people giving the training, which deals with the sensing, becoming sensitive to ambiance. If you can't sense the ambiance in the world around you, how are you going to sense the ambiance once you get to a target? Once you sensitize yourself through these exercises to the ambiance around you, one of the things that we found is that a medical doctor, when a patient walks into an office for the first time, the ambiance in the room will change, and often it changes according to that patient's problems. If a doctor can become sensitive to this, then they're that much further ahead. Hopefully, the point can be reached where needless testing is somewhat eliminated, and so the cost is decreased, and so on. Now, that's not remote viewing; that's just sensitivity,
+
+[02:22:15] Art Bell:  
+Well,
+
+[02:22:15] Lyn Buchanan:  
+and yet it's a part of the training.
 
 [02:22:16] Art Bell:  
 Yes. Okay, but let's say a medical doctor,
@@ -1918,7 +1930,7 @@ Texas. Yes, sir.
 [02:42:09] Caller 7 (JJ):  
 Yeah, I.
 
-[02:42:10] Art Bell:  
+[02:42:10] Lyn Buchanan:  
 God's country.
 
 [02:42:11] Caller 7 (JJ):  

@@ -904,10 +904,10 @@ Paul, what would be the impact on commercial aviation?
 Well, I think it would be you know a very complementary approach because you know if you want to go long distances, the jet airliners are still the way to go. And as the guest earlier mentioned, when it gets to these large airplanes, they're contemplating. There's nobody that can compete with that in terms of passenger miles per gallon of fuel, but if you want to go these short distances, jet planes are not very efficient. So much of the fuel is used taking off and landing, and climbing that they become very uneconomic. So I think that there's a very complementary role it can fill. It'll offload airports because we don't need to have runways, and of course airports are running out of space today, and there are no new major airports planned in America. So I don't know where we're going to be 10 years from now for aircraft flight. We really need something like this that complements some of the auto industry and complements some of the aircraft industry. And quite frankly, if I didn't do it, it would happen anyhow. It's inevitable.
 
 [01:53:13] Art Bell:  
-All right, first time. No, make that wildcard line. You're on the air with Paul Moller.
+All right, first time. No, make that wildcard line. You're on the air with Paul Moller. Hi.
 
 [01:53:18] Caller 15 (George):  
-Hi. Hi, George from over in Pennsylvania.
+Hi, George from over in Pennsylvania.
 
 [01:53:20] Art Bell:  
 Hi, George.
@@ -940,13 +940,19 @@ Published on the net, okay. Well, Paul, what he's talking about, you know, what 
 I'm familiar with what he's talking about, but the fact of the matter is, I've never seen one of these work in front of me, and I think something like this may eventually come, but I don't think the physics is there yet. That's just my impression.
 
 [01:54:35] Art Bell:  
-Actually, the physics totally argues with it all the way. Wildcard line, you're on the air with Paul Moller.
+Actually, the physics totally argues with it all the way. Wildcard line, you're on the air with Paul Moller. Hi.
 
-[01:54:40] Caller 16 (Mike):  
-Hi. Hello, good evening, sir. This is Mike from West Palm, Florida.
+[01:54:41] Caller 16 (Mike):  
+Uh.
+
+[01:54:41] Art Bell:  
+Hel- hello?
+
+[01:54:42] Caller 16 (Mike):  
+Evening, sir. This is Mike from West Palm, Florida.
 
 [01:54:46] Art Bell:  
-Yes, yes.
+Yes.
 
 [01:54:47] Caller 16 (Mike):  
 And yes. My question for Dr. Moller is: Has the government even expressed any interest in the vehicle? Because the potential I see is a very. This would be a very good first responder vehicle.
@@ -1303,10 +1309,10 @@ All right, buddy. Take care.
 Thank you.
 
 [02:24:23] Art Bell:  
-And by the way, if you want to reach me, I'm Art Bell, A-R-T-B-E-L-L, at AOL dot com or Art Bell at MindSpring dot com. That's probably the better way to go. Art Bell at MindSpring, M-I-N-D-S-P-R-I-N-G. So that's Art Bell at MindSpring dot com, and I depend on your articles, people sending relevant articles and things of interest, which I use in the beginning of the program and so I'm depending on all of you to do, and I always have all these years to do research for me. Wildcard line, you're on the air.
+And by the way, if you want to reach me, I'm Art Bell, A-R-T-B-E-L-L, at AOL dot com or Art Bell at MindSpring dot com. That's probably the better way to go. Art Bell at MindSpring, M-I-N-D-S-P-R-I-N-G. So that's Art Bell at MindSpring dot com, and I depend on your articles, people sending relevant articles and things of interest, which I use in the beginning of the program and so I'm depending on all of you to do, and I always have all these years to do research for me. Wildcard line, you're on the air. Hi.
 
 [02:24:54] Caller 29 (Sam):  
-Hi. Hey, Art.
+Hey, Art.
 
 [02:24:55] Art Bell:  
 Hey.

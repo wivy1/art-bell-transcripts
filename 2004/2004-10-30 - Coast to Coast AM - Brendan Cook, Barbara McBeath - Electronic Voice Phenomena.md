@@ -1007,7 +1007,13 @@ Yes.
 You've got to take into consideration the mental state of a person that would be staying as a ghost. In life, they might not have been a religious person in the first place.
 
 [01:00:20] Art Bell:  
-And so, perhaps for them, there is no heaven if they didn't believe in it, or perhaps they simply not. They're not in that mindset. Or perhaps they have not yet moved on to heaven.
+And so, perhaps for them, there is no heaven if they didn't believe in it, or perhaps they simply not-
+
+[01:00:27] Barbara McBeath:  
+If they're not in that mindset.
+
+[01:00:29] Art Bell:  
+Or perhaps they have not yet moved on to heaven.
 
 [01:00:32] Barbara McBeath:  
 That's right.

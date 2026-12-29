@@ -2080,7 +2080,7 @@ No. Thank you so much for the opportunity.
 Thank you. I'm sure you're going to have many, many orders of your book with the CD.
 
 [02:52:51] Brian L. Weiss:  
-Well, thank you. The main thing, though, is to reach people and to teach and to stimulate their minds. And you do that. So this is a great show. I enjoyed it tremendously.
+Well, thank you. The main thing, though, is to reach people and to teach and get- and to stimulate their minds. And, and you do that. So this is a great show. I enjoyed it tremendously.
 
 [02:53:01] Art Bell:  
 Thank you, Doctor Weiss.

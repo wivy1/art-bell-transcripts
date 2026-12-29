@@ -98,7 +98,13 @@ Yeah, she had donated some money to the ministry, and ever since that day, her l
 Huh. So there you have it - the story of a freed pooch, I guess. Can the devil inhabit an animal, a dog? Well, I suppose so. If one is given to believe that animals might have souls, and I'm certainly given to believe that, then I guess I would have to believe that they could potentially be inhabited by an evil force. I guess. A first-time caller line. You're on the air. Hello.
 
 [00:28:33] Caller 3:  
-Hello. Hello. My entire life, I have experienced shadow people.
+Hello?
+
+[00:28:34] Art Bell:  
+Hello.
+
+[00:28:35] Caller 3:  
+My entire life, I have experienced shadow people.
 
 [00:28:42] Art Bell:  
 Mm-hmm.
@@ -206,10 +212,10 @@ Yeah, I, you know, and obviously there was no real cat there, right?
 There was nothing there.
 
 [00:33:09] Art Bell:  
-Okay, well, what you have just described actually is awfully common. I'm convinced that animals do come back in spirit. I have a cat Yeti. My Yeti crawls into bed with me just about nightly and crawls under the covers and kneads my stomach until Yeti is satisfied. You know, I've never quite. I'm sure that it goes back to kittyhood, and I'm not sure what it is, but I can tell you this: that it satisfies him tremendously after he has kneaded my stomach for the appointed amount of time, sometimes it takes two or three sessions before he's satisfied. He's purring, and he's kind of off in another little world for a while. In fact, he's sort of confused as he slowly comes out of the covers. I'm forced to kind of hold him on my chest for a while, and he just sort of lays there in kind of a state of contented confusion. And then eventually, he'll realize, sort of shake himself, and realize it's the real world, and will then crawl off to his little soft appointed bed over in the corner. But he really needs that; it means an awful lot to him. And I've always seen to it that he gets it when he needs it. East of the Rockies, you're on the air.
+Okay, well, what you have just described actually is awfully common. I'm convinced that animals do come back in spirit. I have a cat Yeti. My Yeti crawls into bed with me just about nightly and crawls under the covers and kneads my stomach until Yeti is satisfied. You know, I've never quite. I'm sure that it goes back to kittyhood, and I'm not sure what it is, but I can tell you this: that it satisfies him tremendously after he has kneaded my stomach for the appointed amount of time, sometimes it takes two or three sessions before he's satisfied. He's purring, and he's kind of off in another little world for a while. In fact, he's sort of confused as he slowly comes out of the covers. I'm forced to kind of hold him on my chest for a while, and he just sort of lays there in kind of a state of contented confusion. And then eventually, he'll realize, sort of shake himself, and realize it's the real world, and will then crawl off to his little soft appointed bed over in the corner. But he really needs that; it means an awful lot to him. And I've always seen to it that he gets it when he needs it. East of the Rockies, you're on the air. Hello.
 
-[00:34:30] Caller 6:  
-Hello. Hey, Art Bell.
+[00:34:32] Caller 6:  
+Hey, Art Bell.
 
 [00:34:33] Art Bell:  
 Yes, hello.
@@ -952,7 +958,13 @@ The ones on ice, not to my knowledge. I don't think anybody's been able to actua
 Right, that's wild. We're short on time. Let me go to the Wildcard line. You're on the air with Freddy Silva. Hi.
 
 [02:32:33] Caller 16:  
-Good morning. Good morning, Art and Freddy. I have a couple questions here for Freddy. One, if you've ever read or understood anything upon Edward Leedskalnin in Coral Castle in Florida, he built Coral Castle.
+Good morning.
+
+[02:32:34] Art Bell:  
+Good morning.
+
+[02:32:34] Caller 16:  
+Good morning, Art and Freddy. I have a couple questions here for Freddy. One, if you've ever read or understood anything upon Edward Leedskalnin in Coral Castle in Florida, he built Coral Castle.
 
 [02:32:50] Freddy Silva:  
 Oh yes, very much so. In fact, I wrote about him in my book.

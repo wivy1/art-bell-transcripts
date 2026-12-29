@@ -1279,10 +1279,16 @@ I take it if the material were used, there would be a lot of people whose names 
 Absolutely. Every once in a while, we hear about some famous rock star or television personality involved in these pedophilia rings, but we never hear about famous politicians or leaders of the world of finance. And those are the individuals who would be most damaged, as well as Interpol itself, were this information to come out.
 
 [02:23:00] Art Bell:  
-I wish you good health. Let's take a few calls. See what we get. Wildcard line, you're on the air with Doctor Bannon. Hello. Hello. Hello.
+I wish you good health. Let's take a few calls. See what we get. Wildcard line, you're on the air with Doctor Bannon. Hello.
+
+[02:23:08] Caller 6:  
+Hello.
+
+[02:23:08] Art Bell:  
+Hello.
 
 [02:23:09] Caller 6:  
-Yes. Yes, sir. I have a question.
+Yes. Yes, Art. I have a question.
 
 [02:23:12] Art Bell:  
 Good. Go ahead.

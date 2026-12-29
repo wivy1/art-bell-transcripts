@@ -560,10 +560,16 @@ Well, they do work. Although there's the first ones. If they don't produce a who
 Moreover, they are developing launch vehicles that are starting to be effective.
 
 [01:07:48] Steven Starr:  
-Mm-hmm. So you know, I don't know. You know, I've never tried to offer like political solutions for a lot of problems. I've just my goal has been to explain what would happen, existential threat that these weapons pose, and hope that's enough of a motivation factor to try to lead to some constructive. Okay,
+Mm-hmm. So you know, I don't know. You know, I've never tried to offer like political solutions for a lot of problems. I've just my goal has been to explain what would happen, existential threat that these weapons pose, and hope that's enough of a motivation factor to try to lead to some constructive solutions.
 
 [01:08:10] Art Bell:  
-Professor. We just had a big brouhaha about Iran. Now, do you have any knowledge about how close Iran is? I mean, the Israelis say one thing; we perhaps say another. Iran says another. I wonder how close they really are to a nuclear weapon.
+Okay, Professor. We just had a big brouhaha about Iran.
+
+[01:08:15] Steven Starr:  
+Mm-hmm.
+
+[01:08:16] Art Bell:  
+Now, do you have any knowledge about how close Iran is? I mean, the Israelis say one thing; we perhaps say another. Iran says another. I wonder how close they really are to a nuclear weapon.
 
 [01:08:31] Steven Starr:  
 Well, you know, when you talk about building a nuclear weapon, there's a number of things that people don't usually appreciate. When you enrich uranium, which means that you're increasing the concentration of the isotope U-235, because that's only you know about seven tenths of 1% normal in the normal existing uranium. When you get up to a 20% enrichment, you actually can create. It's called weapons usable. You can make a weapon from that, but it's so big you couldn't make it into a bomb or put it on a missile. It's not what they call deliverable. So the process of weaponization of getting higher enrichments is how you move to make you know a weapon or a warhead that you could put on a missile. I think that the impression I got that is that Iran was fairly close to getting like a 20% enrichment on a lot of their uranium. But I don't you know I after that it's just you read one report or another like you said you don't really know. I have no special information.
@@ -956,7 +962,13 @@ Yes.
 Mm-hmm.
 
 [01:48:38] Caller 1:  
-Yes. And there was, I know, there's been tests of you know the effects in the state of you know cancer and related things because of that. So, anyway, that was just one comment to make. The other thing I wanted to ask your guest. By the way, this is a phenomenal interview tonight. Thank you, Art, and your guest. But he's from the University of Missouri, correct?
+Yes. And there was, I know, there's been tests of you know the effects in the state of you know cancer and related things because of that. So,
+
+[01:48:48] Art Bell:  
+Right.
+
+[01:48:48] Caller 1:  
+anyway, that was just one comment to make. The other thing I wanted to ask your guest. By the way, this is a phenomenal interview tonight. Thank you, Art, and your guest. But he's from the University of Missouri, correct?
 
 [01:49:03] Steven Starr:  
 Yes, sir.

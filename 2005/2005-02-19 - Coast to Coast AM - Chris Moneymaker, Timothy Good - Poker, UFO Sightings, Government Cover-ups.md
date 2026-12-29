@@ -583,7 +583,13 @@ Great.
 It was pretty incredible. It would be about 30 seconds, probably on TV. Anyway, the really important thing here is that it is going to be a two-hour big network ABC primetime documentary on UFOs, and the big question on everybody's mind, Timothy, even my mind. You never know what television is going to do. It's being billed. You heard the ad for it run a minute ago. It's being billed as a serious investigative piece on ufology. Any idea? Do you know how it's going to come out? How they're going to treat it? Do you have any sense?
 
 [00:49:08] Timothy Good:  
-I know nothing other than their press release, Art, I'm afraid. But who knows? If you recall, way back in the late 1980s, do you remember UFO Cover Up Live, which was, I think, a two-hour production airing in Moscow and Washington simultaneously, and there was quite a bit of material forthcoming from some retired military guys, if you recall?
+I know nothing other than their press release, Art, I'm afraid. But who knows? If you recall, way back in the late 1980s, do you remember UFO Cover Up Live, which was, I think, a two-hour production airing in Moscow and Washington simultaneously-
+
+[00:49:25] Art Bell:  
+Uh-huh.
+
+[00:49:26] Timothy Good:  
+And there was quite a bit of material forthcoming from some retired military guys, if you recall?
 
 [00:49:34] Art Bell:  
 Yes.
@@ -649,7 +655,13 @@ It's just most of it's being withheld. I spoke to a senior official in the Minis
 Well, Timothy, speaking of security, I'm in America where we still have the First Amendment. You're in Britain though, where there's different kinds of laws with regard to disclosure of secret things. Isn't that right?
 
 [00:54:37] Timothy Good:  
-Yes, generally speaking, records are withheld. Certain military records and others are withheld, typically for 30 years, but often to 50 years, sometimes 100 years, and sometimes some things never get released at all. A classic example is that in the last few years we've had some top secret documents relating to Britain's- the British government's Flying Saucer Working Party, as it was called, which was established in 1950 under Prime Minister Clement Attlee, and those were only released in 2002 because they date back to 19 you know the early 1950s. In fact, they were released I think 2001, and there's still things being withheld, and we do now have a Freedom of Information Act now. You've had one for some what 35 years.
+Yes, generally speaking, records are withheld. Certain military records and others are withheld, typically for 30 years, but often to 50 years, sometimes 100 years, and sometimes some things never get released at all.
+
+[00:54:52] Art Bell:  
+Mm-hmm.
+
+[00:54:53] Timothy Good:  
+A classic example is that in the last few years we've had some top secret documents relating to Britain's- the British government's Flying Saucer Working Party, as it was called, which was established in 1950 under Prime Minister Clement Attlee, and those were only released in 2002 because they date back to 19 you know the early 1950s. In fact, they were released I think 2001, and there's still things being withheld, and we do now have a Freedom of Information Act now. You've had one for some what 35 years.
 
 [00:55:33] Art Bell:  
 Long time, yes.

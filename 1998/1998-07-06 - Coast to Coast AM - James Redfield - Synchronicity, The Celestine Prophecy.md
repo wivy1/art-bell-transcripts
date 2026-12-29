@@ -2864,10 +2864,10 @@ It is, and the moment we can talk to him again, we will.
 Okay, well, good show as always, and always listen to you while I'm working.
 
 [03:12:55] Art Bell:  
-All right, well, it makes the work go faster. I know that. Thank you. That's how I kind of fooled work too. I used to listen to talk radio. Just makes time go by. West of the Rockies, you're on the air.
+All right, well, it makes the work go faster. I know that. Thank you. That's how I kind of fooled work too. I used to listen to talk radio. Just makes time go by. West of the Rockies, you're on the air. Hi.
 
 [03:13:09] Caller 38:  
-Hi. Hi, Art Bell.
+Hi, Art Bell.
 
 [03:13:09] Art Bell:  
 Yes, sir.

@@ -1870,24 +1870,30 @@ Well, we're predicting something here, not reviewing history.
 Yeah, that's my prediction. We're not going to respond.
 
 [01:18:27] Art Bell:  
-So we're not going. God will call, and we won't answer. At the Supreme Court. When you start out at the bottom, and like if you get a traffic ticket and you're called to court and you don't answer, what happens?
+So we're not going. God will call, and we won't answer. At the Supreme Court. When you start out at the bottom, and like if you get a traffic ticket and you're called to court and you don't answer, what happens? Well, hey, they come-
 
-[01:18:39] Caller 28 (Randy):  
-Well, hey, they thrown in the clinker.
+[01:18:40] Caller 28 (Randy):  
+Get thrown in the clinker.
 
 [01:18:41] Art Bell:  
-They throw you in jail. Yes. The Supreme.
+You- they throw you in jail. Yes.
+
+[01:18:42] Caller 28 (Randy):  
+The Supreme-
+
+[01:18:42] Art Bell:  
+But-
 
 [01:18:43] Caller 28 (Randy):  
-Yeah.
+Yeah, go ahead.
 
-[01:18:43] Art Bell:  
-Go ahead. But I mean, trying to imagine what would happen if we didn't answer God.
+[01:18:44] Art Bell:  
+But I mean, trying to imagine what would happen if we didn't answer God.
 
 [01:18:47] Caller 28 (Randy):  
-Well, we've been kind of turning our back on God for some time now. In case you haven't noticed, our country has taken a wild swing. Just look at our pop culture; it's pretty scary.
+Well, we've been kind of turning our back on God for some time now. In case you haven't noticed, our country has taken a wild swing. Just look at our pop culture; it's pretty scary. But-
 
-[01:18:57] Art Bell:  
+[01:18:59] Art Bell:  
 Is it really?
 
 [01:19:00] Caller 28 (Randy):  
@@ -3649,7 +3655,7 @@ A handful, and they're never world shaking events. They're always small things. 
 So do you put this high on the list of probability to occur?
 
 [02:41:00] Caller 61:  
-Actually, I would say moderate because I was really I was kind of trying hard. I mean, typically, I don't try for these things; they just happen. But today, I specifically, of course, wanted to look for an event that I could bring to you as a prediction for next year. So I
+Actually, I would say moderate because I was really I was kind of trying hard. I mean, typically, I don't try for these things; they just happen. But today, I specifically, of course, wanted to look for an event that I could bring to you as a prediction for next year. So I doubt the validity of it.
 
 [02:41:15] Art Bell:  
 So you had to quickly wolf one up like a hairball.

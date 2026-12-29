@@ -1430,10 +1430,10 @@ And a lot of people have been really curious about that, and I know they talk ab
 Did they go that far?
 
 [01:46:19] Art Bell:  
-Yeah.
+Yeah. Yes.
 
 [01:46:20] Ingo Swann:  
-Yes. I've never heard anyone go that far.
+I've never heard anyone go that far.
 
 [01:46:22] Art Bell:  
 Yes. Oh, I have.
@@ -2504,7 +2504,13 @@ When a calf is when a calf has been laying, let's say in cool weather for a coup
 Yes.
 
 [02:52:40] Caller 4:  
-You know. Yes. If a calf has been, you know, laying around for a couple of days, you can stab it a couple of times, and you'll get a little bit of blood on the knife, but it's not going to bleed.
+You know.
+
+[02:52:41] Art Bell:  
+Yes.
+
+[02:52:41] Caller 4:  
+If a calf has been, you know, laying around for a couple of days, you can stab it a couple of times, and you'll get a little bit of blood on the knife, but it's not going to bleed.
 
 [02:52:50] Art Bell:  
 They did autopsies on these cows and opened up their hearts and found no blood whatsoever in the heart. Now.

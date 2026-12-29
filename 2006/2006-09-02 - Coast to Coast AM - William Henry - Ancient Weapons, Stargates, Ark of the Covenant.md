@@ -76,10 +76,10 @@ Okay. I am a former employee of Area 51, and-
 Oh.
 
 [00:20:05] Caller 2:  
-About - you know, I'm a little bit nervous, but around April of last year, I had an alien experience, and I've been a little bit too nervous to talk about it. But now I'm able to speak about it.
+About - you know, I'm a little bit nervous, but around April of last year, I had an alien experience, and I've been a little bit too nervous to talk about it. But now I'm able to speak about it, if you'd like.
 
-[00:20:19] Art Bell:  
-All right, all right, calm down. I'll tell you what. A former employee of Area 51, eh?
+[00:20:20] Art Bell:  
+It's all right, it's all right. All right, all right, calm down. I'll tell you what. A former employee of Area 51, eh?
 
 [00:20:25] Caller 2:  
 Well, I was an IT guy. I was fixing their Unix server, and I had.
@@ -142,10 +142,10 @@ Well, that's the thing. That the document said that they believed that there was
 So they believe there's civil war going on between the Blues and the Grays.
 
 [00:24:42] Caller 2:  
-Mm-hmm. Uh-huh.
+Mm-hmm.
 
 [00:24:43] Art Bell:  
-Did it document when contact between those at Area 51 and those from elsewhere began? Did it document anything about Roswell? Did you get to read anything about that?
+Uh-huh. Did it document when contact between those at Area 51 and those from elsewhere began? Did it document anything about Roswell? Did you get to read anything about that?
 
 [00:24:55] Caller 2:  
 A lot of it was encrypted. I did not get full rights, but there was the night that I quit my job. I was abducted, and if you'd like, I can tell you this story.

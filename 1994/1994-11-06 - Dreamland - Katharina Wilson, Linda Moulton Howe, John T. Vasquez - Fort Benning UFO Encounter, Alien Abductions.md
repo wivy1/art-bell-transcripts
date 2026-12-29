@@ -452,7 +452,7 @@ And so I went to another room and there was a woman, a human woman, lying in a b
 Wow.
 
 [00:40:27] Katharina Wilson:  
-And I always called him the golden-eyed boy, seemed to have a neurological problem and was very, very sick. And of course, I decided, well, he has golden eyes. He can't be my child.
+And I always called him the golden-eyed boy. Um, but he seemed to have a neurological problem and was very, very sick. And of course, I decided, well, he has golden eyes. He can't be my child.
 
 That was before I really knew what I know about abductions today. And that is that there seems to be a hybridization type program going on where they're mixing. They appear to be mixing different races, you know, together. So while the- some of the children seem human, others are totally alien, and others are in between, where they have human and alien characteristics.
 
@@ -1001,10 +1001,10 @@ All right, Fitz. Thank you. Yes, he does make a good point. If you could ask any
 I would ask for the truth.
 
 [01:20:05] Art Bell:  
-About what they're doing? The truth about- yeah.
+About what they're doing? The truth about-
 
-[01:20:08] Katharina Wilson:  
-I would like the truth about them, regardless of what that answer is. If we're- you know, if the whole planet going to die tomorrow, or whether it's, you know, it's a wondrous thing, I would- I want the truth, and I do ask them that.
+[01:20:07] Katharina Wilson:  
+Yes. I would like the truth about them, regardless of what that answer is. If we're- you know, if the whole planet going to die tomorrow, or whether it's, you know, it's a wondrous thing, I would- I want the truth, and I do ask them that.
 
 You know, I do sense their presence before visit, and I try to orient myself. You know, my mind, and I try to relax, and I try to just concentrate on the question, and and it's nine times out of ten, it's "Tell me the truth about why you're here and why you're doing this." And I've asked that question a lot.
 
@@ -1059,7 +1059,13 @@ We'll be right back and do that.
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:23:20] Art Bell:  
-Now again, here I am. This is Dreamland. Good evening, and it's kind of a big evening in a lot of ways. Linda Wilson, Katharina. Mm-hmm. I've got a fax here, and let me read it in its entirety, and I'll just let you respond to it the way you would like to. All right?
+Now again, here I am. This is Dreamland. Good evening, and it's kind of a big evening in a lot of ways. Linda Wilson, Katharina?
+
+[01:23:28] Katharina Wilson:  
+Mm-hmm.
+
+[01:23:28] Art Bell:  
+I've got a fax here, and let me read it in its entirety, and I'll just let you respond to it the way you would like to. All right?
 
 [01:23:34] Katharina Wilson:  
 Okay.

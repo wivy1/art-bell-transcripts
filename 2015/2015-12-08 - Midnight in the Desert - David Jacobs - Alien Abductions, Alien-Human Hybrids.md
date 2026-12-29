@@ -971,7 +971,13 @@ We've you've had shows with time travelers come and speak. Maybe the next time y
 Well, I'll keep that in mind, should I run across a time traveler. But I, you know, what the doctor is describing is insidious. It is simple. It is effective. Again, they're not physically strong creatures, actually, but they've got a planet of 7 billion people to control. Now, how do they do that? Well, I think all evening long, the doctor has been explaining that. The only question that I have is when the change comes, and I guess that's just plain has to be open-ended, right, Doctor?
 
 [01:50:47] David Jacobs:  
-Mean anything, it could mean just suddenly a superiority in numbers. That that the number of them are so great, eventually that that they just naturally take over, and maybe it's only a ten to one ratio or a hundred to one ratio, and they could easily take over in some way. We don't know the whys and the wherefores of this. The only ones who know that for sure are the ones who are the leaders.
+Mean anything, it could mean
+
+[01:50:48] Art Bell:  
+Sorry.
+
+[01:50:49] David Jacobs:  
+just suddenly a superiority in numbers. That that the number of them are so great, eventually that that they just naturally take over, and maybe it's only a ten to one ratio or a hundred to one ratio, and they could easily take over in some way. We don't know the whys and the wherefores of this. The only ones who know that for sure are the ones who are the leaders.
 
 [01:51:15] Art Bell:  
 Professor, is there any indication they can control large numbers of people, or is it one at a time?

@@ -951,7 +951,13 @@ You are on sovereign.
 Yes, it's just like being in a third world country. My wife is Native American, Chippewa Cree, and when you go out there, if you so much as break their tribal law or impose yourself on any of the people out there, yes, sir, you are at their mercy.
 
 [01:20:21] Art Bell:  
-All right. Well, I would say what the Native Americans have now is pseudo-sovereignty. But you're right, and that is established by treaty. Yes. There's no treaty that have given the so-called Freemen any sovereignty greater than you have or I have here in Nevada.
+All right. Well, I would say what the Native Americans have now is pseudo-sovereignty. But you're right, and that is established by treaty.
+
+[01:20:32] Caller 7 (Randy):  
+Yes.
+
+[01:20:32] Art Bell:  
+There's-there's no treaty that have given the so-called Freemen any sovereignty greater than you have or I have here in Nevada.
 
 [01:20:41] Caller 7 (Randy):  
 Yes. Okay. And one quick other point, I'd like to pose a challenge to any free man or militia group for a minority member to call in and just prove that there is a minority membership, because as far as I know, I have never seen or heard any mention of any?
@@ -1559,7 +1565,13 @@ No, wait a minute. Wait a minute. To issue $1 million rewards for public officia
 If you have a lien against the government for $100 million, why can't you put out a $1 million reward?
 
 [02:00:41] Art Bell:  
-Yeah, you're just like the guy that he talked about writing out writs on the back of napkins. Have a good night, sir. This is really dangerous. You got a lot of people around with attitudes like this fellow, and you've got a very dangerous situation. But I thought interestingly, the bottom line was you're going to rush to the rabble. No, they can handle their own situation. Let them write their own writs. I'll be my own writ writer. Shh. First-time caller line. You're on the air. Hello. Hello. Yes, sir. You're on the air.
+Yeah, you're just like the guy that he talked about writing out writs on the back of napkins. Have a good night, sir. This is really dangerous. You got a lot of people around with attitudes like this fellow, and you've got a very dangerous situation. But I thought interestingly, the bottom line was you're going to rush to the rabble. No, they can handle their own situation. Let them write their own writs. I'll be my own writ writer. Shh. First-time caller line. You're on the air. Hello.
+
+[02:01:16] Caller 13:  
+Hello.
+
+[02:01:17] Art Bell:  
+Yes, sir. You're on the air.
 
 [02:01:17] Caller 13:  
 Yes. Want to speak to Art?

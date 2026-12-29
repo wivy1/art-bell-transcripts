@@ -1818,10 +1818,10 @@ How you doing, Ken?
 Just fine.
 
 [01:14:51] Caller 17 (David):  
-I don't know why that guy asked about the MHC complex, but if that really has to do with interleukin one and two, doesn't have anything to do with [unclear] for the five-carbon isoprene grouping, etc. This sounds like a biochemistry.
+I don't know why that guy asked about the MHC complex, but if that really has to do with interleukin one and two, doesn't have anything to do with [unclear], you know, for the five-carbon isoprene grouping, etc.
 
-[01:15:06] Ken Goddard:  
-We need to get him on here. My brain's just trying to unravel. Anyway,
+[01:15:05] Ken Goddard:  
+This sounds like a biochemist here. We need to get him on here. My brain's just trying to unravel. Anyway,
 
 [01:15:09] Caller 17 (David):  
 No, but yeah, what I wanted to ask you about the for the retrovirus like AIDS, AZT is reverse transcriptase drug. Now I don't. You know more about how it targets the polymerase. No, I wouldn't.

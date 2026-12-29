@@ -2117,7 +2117,19 @@ I know.
 From a little spot on his ear.
 
 [02:40:16] Art Bell:  
-I know, and what he began, you know, resulted in the illegal destruction of documents, and we still don't have the person's name or any prosecution underway for who did that? It's just like a black hole, right?
+I know, and-
+
+[02:40:18] Caller 21 (Val):  
+Right after he started-
+
+[02:40:18] Art Bell:  
+What he began, you know, resulted in the illegal destruction of documents,
+
+[02:40:25] Caller 21 (Val):  
+Uh-huh.
+
+[02:40:26] Art Bell:  
+And we still don't have the person's name or any prosecution underway for who did that? It's just like a black hole, right?
 
 [02:40:34] Caller 21 (Val):  
 And another thing, they need to make it illegal to keep those secrets. And you know, and then want see if the Joint Chiefs of Staff.
@@ -2993,7 +3005,13 @@ You have hum on your audio.
 Yeah, I don't know why it's doing it. It just started. Well, anyway, just had a couple things I wanted to mention to you. One, regards to the show, I wondered if there's any way you could get a counter going on your site to find out how many people actually did write the letters, or they could report to you, much like you did with the SETI thing. We kind of had an idea how many people signed up.
 
 [03:24:04] Art Bell:  
-Well, unfortunately, we have a counter, which presently, by the way, says 73,763,302. Those are the number of people that visit the site. But I don't know how you would record. I mean, letter writing.
+Well, unfortunately, we have a counter, which presently, by the way, says 73,763,302. Those are-
+
+[03:24:14] Caller 34 (John):  
+All right.
+
+[03:24:14] Art Bell:  
+Those are the number of people that visit the site. But I don't know how you would record. I mean, letter writing.
 
 [03:24:19] Caller 34 (John):  
 Yeah.

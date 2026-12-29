@@ -1253,7 +1253,31 @@ Well, now where are they? Let's track through the process. We've got three oppor
 Yes.
 
 [02:12:24] Richard C. Hoagland:  
-Maybe not the lawn furniture, but certainly an extraordinary, complicated geometry and high resolution. If we get the city, or we get the fort, or we get the D&M, or something like that. Right. And Carlotto is one of the people who's going to be looking with an eagle eye, right? And one of the things, one of the tests he's going to apply is this fractal imaging technique,
+Maybe not the lawn furniture, but certainly an extraordinary, complicated geometry
+
+[02:12:30] Art Bell:  
+Right.
+
+[02:12:30] Richard C. Hoagland:  
+In high resolution. If we get the city,
+
+[02:12:32] Art Bell:  
+Right.
+
+[02:12:32] Richard C. Hoagland:  
+Or we get the fort, or we get the D&M, or something like that.
+
+[02:12:34] Art Bell:  
+Right.
+
+[02:12:35] Richard C. Hoagland:  
+And Carlotto is one of the people who's going to be looking with an eagle eye, right?
+
+[02:12:38] Art Bell:  
+Mm-hmm.
+
+[02:12:39] Richard C. Hoagland:  
+And one of the things, one of the tests he's going to apply is this fractal imaging technique,
 
 [02:12:44] Art Bell:  
 Right?
@@ -2174,7 +2198,13 @@ Hey, I understand the feeling.
 East of the Rockies, you're on the air with Richard C. Hoagland.
 
 [03:09:09] Caller 17:  
-Hello. Hello. Yeah, I was just going to say I was listening to your program until I don't know what 2 o'clock, and then I fell asleep, and I just woke up again, and I heard something interesting that Richard was commenting about God, and I thought, oh, don't tell me there's going to be another person here leaving God out of the equation, and I didn't hear the whole thing, unfortunately.
+Hello.
+
+[03:09:10] Art Bell:  
+Hello.
+
+[03:09:11] Caller 17:  
+Yeah, I was just going to say I was listening to your program until I don't know what 2 o'clock, and then I fell asleep, and I just woke up again, and I heard something interesting that Richard was commenting about God, and I thought, oh, don't tell me there's going to be another person here leaving God out of the equation, and I didn't hear the whole thing, unfortunately.
 
 [03:09:28] Art Bell:  
 Did it sound to you like Richard was leaving God out of the equation?

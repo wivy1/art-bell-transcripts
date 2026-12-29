@@ -304,10 +304,22 @@ Well, that's what I feel. And you asked earlier, why do these things happen to p
 Yes.
 
 [00:52:47] Caller 4:  
-And I think that it can be explained in a number of ways. And I don't think that a certain religion or a certain belief needs to be offended by the question. In my dad's case, I'm a Catholic, and Catholics are brought up to know that when you die, you go to heaven, and heaven is everything that you love. And my father loved me and my family, and therefore his being around us is not spooky, but common sense.
+And I think that it can be explained in a number of ways. And I don't think that a certain religion or a certain belief needs to be offended by the question. In my dad's case, I'm a Catholic, and Catholics are brought up to know that when you die, you go to heaven, and heaven is everything that you love. And my father loved me and my family, and therefore his being around us is not spooky-
+
+[00:53:15] Art Bell:  
+I consider it-
+
+[00:53:16] Caller 4:  
+But common sense.
 
 [00:53:17] Art Bell:  
-Totally possible. We're at the top of the hour, and I've got to go. But I want to thank you for the story. That's exactly the kind of story we want. I take it you're listening to our new affiliate WRKO, Boston. Thank you.
+Totally possible.
+
+[00:53:18] Caller 4:  
+And so-
+
+[00:53:18] Art Bell:  
+We're at the top of the hour, and I've got to go. But I want to thank you for the story. That's exactly the kind of story we want. I take it you're listening to our new affiliate WRKO, Boston. Thank you.
 
 [00:53:30] Caller 4:  
 Thank you.
@@ -845,7 +857,13 @@ I haven't heard of anything yet. If there was a death or not.
 Well, you're right about one thing. If I were playing with a Ouija board, thank you very much for the call. And it spelled out death. That'd be the last of that. But I know better. I don't play with Ouija boards. In fact, my one experience with a Ouija board. I don't even really talk about publicly, even today, even after all these years. Thank you very much. West of the Rockies, you're on Ghost to Ghost AM. Good morning.
 
 [01:46:01] Caller 10 (Judy):  
-Hi there. Hi, my name's Judy. I'm calling from Reno.
+Hi there.
+
+[01:46:01] Art Bell:  
+Hi.
+
+[01:46:01] Caller 10 (Judy):  
+My name's Judy. I'm calling from Reno.
 
 [01:46:04] Art Bell:  
 Hello, Judy.
@@ -941,7 +959,13 @@ Well, thank you.
 Thank you very much for the call. It's one of our senses and one of the ways that a presence could make itself known. No question about it. First-time caller line. You're on Ghost to Ghost AM. Hello.
 
 [01:49:32] Caller 11 (Lauren):  
-Good morning. Good morning. How are you?
+Good morning.
+
+[01:49:33] Art Bell:  
+Good morning.
+
+[01:49:33] Caller 11 (Lauren):  
+How are you?
 
 [01:49:34] Art Bell:  
 Okay.
@@ -1205,7 +1229,13 @@ Well, that's why I don't exactly tell who I am because I don't want anybody know
 Oh, that's one of the strangest, scariest programs we ever had on the air. Period. But you're telling me, following that program, you had what?
 
 [02:16:14] Caller 13:  
-I was in my room that Saturday night after your show. Yes. Your repeat show.
+I was in my room that Saturday night after your show.
+
+[02:16:19] Art Bell:  
+Yes.
+
+[02:16:20] Caller 13:  
+Your repeat show.
 
 [02:16:21] Art Bell:  
 Yes.
@@ -2232,7 +2262,13 @@ Uh huh.
 Yes. Okay.
 
 [04:18:20] Caller 27:  
-So everybody always thought, oh, you have both stories from there. Nothing. Nothing. Nothing. Well, the story began with the two people that was next door to my parents. When I was a little girl, I used to go over there and gather them. And the old lady used to talk to her son. He was dead, and she would never accept it. And the husband was ready to put her away, you know. And then when I had moved back by that house, two doors away, she died. The year I moved there, and she left me his little chair. So I had the chair in the corner in the parlor. And this one night it was August 2nd at ten after eleven. This is Eastern time. I was watching the news, and I smelled. It smelled like mold. Okay.
+So everybody always thought, oh, you have both stories from there. Nothing.
+
+[04:18:24] Art Bell:  
+Nothing.
+
+[04:18:25] Caller 27:  
+Nothing. Well, the story began with the two people that was next door to my parents. When I was a little girl, I used to go over there and gather them. And the old lady used to talk to her son. He was dead, and she would never accept it. And the husband was ready to put her away, you know. And then when I had moved back by that house, two doors away, she died. The year I moved there, and she left me his little chair. So I had the chair in the corner in the parlor. And this one night it was August 2nd at ten after eleven. This is Eastern time. I was watching the news, and I smelled. It smelled like mold. Okay.
 
 [04:19:04] Art Bell:  
 Like mold.

@@ -568,7 +568,13 @@ Well,
 I'd like to hear what your listeners have to say about that.
 
 [00:56:23] Art Bell:  
-All right, all right, listeners, thank you. Do you fear the Yellow Army, the great masses from the east? I do not. The nature of warfare now is not such that you would talk, particularly when you're talking of China, of great masses coming forth across the Pacific or through any other land mass movement toward us. Now, I don't fear that.
+All right, all right.
+
+[00:56:24] Caller 10:  
+Thanks.
+
+[00:56:24] Art Bell:  
+Listeners, thank you. Do you fear the Yellow Army, the great masses from the east? I do not. The nature of warfare now is not such that you would talk, particularly when you're talking of China, of great masses coming forth across the Pacific or through any other land mass movement toward us. Now, I don't fear that.
 
 But communist China, and I was there, and I can tell you, is still communist China. In other words, despite the economic incredible economic activity in communist China, now they are still communist China. They're still communists. They're not nice communists. They're not reformed communists. They're communists who want money, but they're communists, and we better not forget it. That's what I would say. You could feel the chill when you went across the border. I mean, there was no question about it.
 
@@ -2712,7 +2718,7 @@ And they've, they've come up with the film was manufactured in 1927, '47, or '67
 So what they've, what we've now done is that there's apparently another test, which is a chemical test, which involves the destruction of one frame. So that's going, that that will be attempted next, and hopefully we'll be able to pinpoint the year exactly.
 
 [02:33:54] Art Bell:  
-Ooh, well you're taking all the right steps then.
+Ooh, well you're taking all the right steps then. That's for sure.
 
 [02:33:58] Ray Santilli:  
 Well, we've tried our best to keep it out the tabloids. We've tried to keep a lid on the story as much as possible, and you know we are in control of every frame, every slide, every piece of footage that's out there. So hopefully over the next few weeks we can get where we want to be with the film. You know, before we release it to the public.

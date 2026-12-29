@@ -407,7 +407,19 @@ Yeah, I guess did. I mean, I'm sure you know the bin Laden types of the world ar
 Yeah, but very little is actually fiber optic from point of origin to termination. It carries some of the information, but then inevitably, it goes through part of the internet, or it goes through some other relatively open circuit. How much is really fiber to fiber? Not much.
 
 [00:48:53] David Ruppe:  
-Well, I don't know about that, but there are other ways of transmitting as well. I mean, you can do it through microwaves. So, you know, supposedly the U.S. government would have ways of intercepting microwave transmissions, and you know, there are lots of different ways to do it. So it just complicates things for them. I mean, that's the bottom line: is there are lots of ways to communicate, and you know, I mean, you can speak in code. I mean, if you're a terrorist and you don't want NSA to pick up your faxes about blowing something up, you don't put bomb in it. You talk about, you know, the rose, the rose plant.
+Well, I don't know about that, but there are other ways of transmitting as well. I mean, you can do it through microwaves. So, you know, supposedly the U.S. government would have ways of intercepting microwave transmissions,
+
+[00:49:05] Art Bell:  
+Sure they would.
+
+[00:49:06] David Ruppe:  
+and you know, there are lots of different ways to do it.
+
+[00:49:08] Art Bell:  
+Okay, well -
+
+[00:49:09] David Ruppe:  
+I guess. So it just complicates things for them. I mean, that's the bottom line: is there are lots of ways to communicate, and you know, I mean, you can speak in code. I mean, if you're a terrorist and you don't want NSA to pick up your faxes about blowing something up, you don't put bomb in it. You talk about, you know, the rose, the rose plant.
 
 [00:49:26] Art Bell:  
 Yeah. Yeah. I've got you. All right. Hey, how is it working for `ABC.com`? You like it?
@@ -1428,7 +1440,13 @@ And there's another one called The Mysterious Bible Codes. Solely on the Bible c
 Okay. Okay. You gentlemen have one segment left, so bring out your big guns and go wherever you want to go.
 
 [02:33:26] Grant Jeffrey:  
-Well, there's a real interesting factor that really puzzled me when I first began looking at this because I'm a skeptic and I wondered why in the world there would be a code in the Bible at all, and it struck me in my research that there actually is another code that is acknowledged by most Bible commentators, and it's found in Jeremiah chapter 51, verse 41, and also in Jeremiah 25, verse 26. And here's what it reads: "How is Sheshach taken? And how is the praise of the whole earth surprised? How is Babylon become an astonishment among the nations?" Well, the commentators realize and quote the fact that Sheshach is actually a cryptogram, a code where, if it was in English, A becomes Z, B becomes Y. You reverse the letters of the alphabet, and Sheshach actually translates into Babylon. And it appears that in the Book of Jeremiah, in two different places, there's actually this code. They called it. They use the word Atbash, and the Jewish Talmud talks about these kind of strange codes that exist. Even in the New Testament, you have something that's somewhat similar in that the mark of the beast is going to be 666, the number of his name. And so it is intriguing, and it at least sort of gives you a context. So the biblical phenomena might be that strange.
+Well, there's a real interesting factor that really puzzled me when I first began looking at this because I'm a skeptic and I wondered why in the world there would be a code in the Bible at all, and
+
+[02:33:39] Art Bell:  
+Sure.
+
+[02:33:40] Grant Jeffrey:  
+it struck me in my research that there actually is another code that is acknowledged by most Bible commentators, and it's found in Jeremiah chapter 51, verse 41, and also in Jeremiah 25, verse 26. And here's what it reads: "How is Sheshach taken? And how is the praise of the whole earth surprised? How is Babylon become an astonishment among the nations?" Well, the commentators realize and quote the fact that Sheshach is actually a cryptogram, a code where, if it was in English, A becomes Z, B becomes Y. You reverse the letters of the alphabet, and Sheshach actually translates into Babylon. And it appears that in the Book of Jeremiah, in two different places, there's actually this code. They called it. They use the word Atbash, and the Jewish Talmud talks about these kind of strange codes that exist. Even in the New Testament, you have something that's somewhat similar in that the mark of the beast is going to be 666, the number of his name. And so it is intriguing, and it at least sort of gives you a context. So the biblical phenomena might be that strange.
 
 [02:34:51] Art Bell:  
 Yeah. So in other words, you're saying the Bible code is not by itself that there are codes throughout, Mike.
