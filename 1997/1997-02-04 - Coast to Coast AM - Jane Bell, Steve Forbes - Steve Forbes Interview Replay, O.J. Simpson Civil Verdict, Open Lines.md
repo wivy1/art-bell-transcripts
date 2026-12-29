@@ -4032,10 +4032,10 @@ He was. He was predicting a plant pathogen which will destroy all green things o
 Well, you know how green this city is.
 
 [02:38:44] Art Bell:  
-I do.
+I do. So that'd be like-
 
-[02:38:45] Caller 59 (Ed):  
-So that'd be like- What was the thing you were referring to that you thought might possibly happen while you're away? Because things always happen.
+[02:38:46] Caller 59 (Ed):  
+Let me ask you this. What was the thing you were referring to that you thought might possibly happen while you're away? Because things always happen.
 
 [02:38:51] Art Bell:  
 Well, I don't know. I mean, I'm not referring to anything specific. It's just that every time I go away, something always happens.
@@ -5354,8 +5354,14 @@ I thought they have- don't they have a water supply in that town?
 [03:25:18] Art Bell:  
 Yes, under the ground, sir. We have one of the largest underground aquifers in the whole U.S. You dig down about 30 feet and hit water.
 
+[03:25:25] Caller 80 (Don):  
+Oh.
+
+[03:25:27] Art Bell:  
+Oh.
+
 [03:25:27] Caller 80 (Don):  
-Oh. Oh. Yeah.
+Yeah.
 
 [03:25:28] Art Bell:  
 Yeah.
@@ -5535,13 +5541,25 @@ Okay, you got to ask him that.
 I do?
 
 [03:31:22] Caller 84 (Kevin):  
-Yeah. Okay. Please.
+Yeah.
+
+[03:31:23] Art Bell:  
+Okay.
+
+[03:31:23] Caller 84 (Kevin):  
+Please.
 
 [03:31:24] Art Bell:  
 All right.
 
 [03:31:25] Caller 84 (Kevin):  
-Okay, Art. Thanks. Have a good time.
+Okay, Art.
+
+[03:31:26] Art Bell:  
+Thanks.
+
+[03:31:26] Caller 84 (Kevin):  
+Have a good time.
 
 [03:31:27] Art Bell:  
 Thank you. See you later. First-time caller line, you're on the air. Hello.

@@ -2648,7 +2648,13 @@ I can. Must not have been pretty at all.
 No, how can someone like that, who I'm sure is not alone, be in the same gene pool as Leonardo da Vinci or Albert Einstein?
 
 [02:22:13] Art Bell:  
-Well, you've almost you've sort of answered your own question. They frequently eliminate themselves from attention. I appreciate the call. Thank you very much. Thank you. And Terry in San Diego, California writes, "I work in an emergency room, and we here in the emergency room have determined that alcohol has supergravitational properties, and that is why so many drunks fall down." East of the Rockies, you're on the air. Hello.
+Well, you've almost you've sort of answered your own question. They frequently eliminate themselves from attention. I appreciate the call. Thank you very much.
+
+[02:22:22] Caller 28 (Sheila):  
+Thank you. Bye.
+
+[02:22:23] Art Bell:  
+And Terry in San Diego, California writes, "I work in an emergency room, and we here in the emergency room have determined that alcohol has supergravitational properties, and that is why so many drunks fall down." East of the Rockies, you're on the air. Hello.
 
 [02:22:43] Caller 29:  
 Hello.

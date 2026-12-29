@@ -64,6 +64,9 @@ Oh, it worked very well. In fact, we had a meeting, an investigation in Congress
 [00:06:59] Art Bell:  
 All right. Would you like to, either one of you, describe for the neophytes out there or the new listeners, what in the world is remote viewing? What actually is it?
 
+[00:07:14] Paul H. Smith:  
+Well-
+
 [00:07:14] Russell Targ:  
 Well, go ahead.
 
@@ -426,13 +429,13 @@ Healers in general are both not successful and are not willing to take part in d
 Well, I can assure you, there are people who practice the craft. Most of whom deny that any hurting is possible, but many of the very best don't. Many say indeed, hurting is possible, can be done.
 
 [00:41:45] Paul H. Smith:  
-There's another thought here, though. It seems generally that in order for a distant or remote influence to work, you have to have the person that is your target's cooperation.
+There's another thought here, though. It seems generally that in order for a distant or remote influence to work, you have to have the person that is your target's cooperation. They have-
 
 [00:41:56] Art Bell:  
 You've got to stay good and close to the phone for me.
 
 [00:41:58] Paul H. Smith:  
-I'm sorry. I'm-
+Oh, I'm sorry. I'm sorry.
 
 [00:42:00] Art Bell:  
 That's all right. You've got to have their cooperation.
@@ -495,7 +498,10 @@ Close to that phone, Paul.
 Oh, sorry. Here we go again.
 
 [00:48:31] Art Bell:  
-Yeah, you've really got to stay there, or you start fade away on us here.
+Yeah, you've really got to stay there, or you sort of fade away on us here.
+
+[00:48:33] Paul H. Smith:  
+Or you get a new phone.
 
 [00:48:35] Paul H. Smith:  
 Yeah, get a new phone.

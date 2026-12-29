@@ -1950,7 +1950,13 @@ Actually, the seven thunders parallel the Bible.
 Seven trumpets,
 
 [02:51:05] Art Bell:  
-Right down the line, don't they? East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+Right down the line, don't they?
+
+[02:51:06] Robert Ghost Wolf:  
+Mm-hmm.
+
+[02:51:07] Art Bell:  
+Mm-hmm. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [02:51:11] Caller 20:  
 Hi.

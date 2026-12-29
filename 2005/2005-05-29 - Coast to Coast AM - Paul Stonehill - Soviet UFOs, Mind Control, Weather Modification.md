@@ -96,7 +96,13 @@ On July 3rd?
 Well, this is going to be - it'll be Fourth of July for people on the East Coast. Yeah, three hours.
 
 [00:27:48] Art Bell:  
-Gotcha. Okay. Right.
+Gotcha. Gotcha. Okay.
+
+[00:27:49] Caller 2 (Blair):  
+Okay.
+
+[00:27:49] Art Bell:  
+Right.
 
 [00:27:50] Caller 2 (Blair):  
 And you look low in the southwestern sky in the constellation of Virgo, about 3.5 degrees northeast of the bright star, Spica or Spica?
@@ -183,7 +189,7 @@ Yes, this is a diode array where it's and it aggregates the noise of many diodes
 Ah, I've heard of this. That's right.
 
 [00:33:21] Caller 4 (Charles):  
-It's been me.
+Yeah, it's been me.
 
 [00:33:22] Art Bell:  
 Yeah, right. A diode array which virtually is collecting free energy, and you, sir, are offering to send me some kind of little toy or something that will demonstrate this.
@@ -894,7 +900,7 @@ That's a good.
 But there were plans to put such equipment aboard Soviet orbital stations, and to direct it at the populations below. But because there was confusion in 1980s and Gorbachev and Perestroika and everything, this has not worked out. But the people who wanted to do it have not gone away.
 
 [01:43:47] Art Bell:  
-Okay, so you're telling me now. Let me get this one straight: that they had developed it to the point where they were ready or had plans to put it on Soviet spacecraft aimed at the world's population.
+Okay, so you're telling me now. Let me get this one straight: that they had developed it to the point where they were ready or had plans to put it on Soviet spacecraft aimed at the world's population. Yes?
 
 [01:44:01] Paul Stonehill:  
 Yes. Yes. This was one of the plans.
@@ -1394,7 +1400,7 @@ Why are Stalin's papers so secret still?
 Because they contained, according to the Soviet state secrets, I can only surmise that they have reports of programs that we can't even imagine, or results from such programs. Plus, you have the legacy. You know, history is very much important in Russia, like everywhere else, but maybe especially so in Russia. And Stalin is a very, very delicate personality to deal with. Half of the country wants him back. Maybe a third of the country hates him, and another third doesn't care.
 
 [02:38:14] Art Bell:  
-Well, I would like to believe that you're now in a country where that kind of thing doesn't occur. But for 50 years after the assassination of President Kennedy, nobody sees any of that stuff. 50 years, at least they put a number on it. We don't know when we'll ever get to see Stalin's stuff. First-time caller line, you're on the air with Paul Stonehill. Hello.
+Well, I would like to believe that you're now in a country where that kind of thing doesn't occur. But for 50 years after the assassination of President Kennedy, nobody sees any of that stuff. 50 years, at least they put a number on it. We don't know when we'll ever get to see Stalin's stuff. First-time caller line, you're on the air with Paul Stonehill. Hello. Hello?
 
 [02:38:37] Caller 15:  
 Hello.

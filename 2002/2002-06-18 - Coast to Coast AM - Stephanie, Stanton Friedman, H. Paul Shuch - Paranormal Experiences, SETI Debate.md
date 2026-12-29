@@ -2526,7 +2526,13 @@ How about this one? I interview people like Dr. Michio Kaku, brilliant mind, and
 On the other hand, Michio knows that of the sample that we have at hand right now, 100% of them have survived that stage so far.
 
 [02:42:11] Stanton Friedman:  
-So far, us. Yes.
+So far.
+
+[02:42:12] H. Paul Shuch:  
+Us.
+
+[02:42:12] Stanton Friedman:  
+Yes.
 
 [02:42:13] Art Bell:  
 Yeah, but he's looking at longer timelines.

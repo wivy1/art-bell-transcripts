@@ -734,10 +734,10 @@ No, I think-
 According to you, a reality shift manifestation can be accomplished by, i.e., one person.
 
 [01:43:22] Starfire Tor:  
-Uh huh. That's a really good question. I hope not. It's possible, but I think it would be better if the planet sort of participated. You know, I just want to comment. You were saying, well, maybe reality shift manifestation doesn't work for people. It does. I've done for years reality shift manifestation, particularly reality shift healing. And what I'm putting into my book, I have permission to talk about the various people documented who have been healed because of reality shift manifestations. And these are documented cases. One of which was a family. The wife was pregnant, and sophisticated tests showed that the child had some very serious medical problems. We did reality shift manifestation healing, and almost miraculously, instantaneously, the baby's fine. The baby's born. It's great. People have done my reality shift manifestation healing protocols, and they no longer have cancer. They no longer have this and that. It works when you follow the protocols. So it does work for people, Art. But it's still a work in progress. I don't have all the answers. Right.
+Uh huh. That's a really good question. I hope not. It's possible, but I think it would be better if the planet sort of participated. You know, I just want to comment. You were saying, well, maybe reality shift manifestation doesn't work for people. It does. I've done for years reality shift manifestation, particularly reality shift healing. And what I'm putting into my book, I have permission to talk about the various people documented who have been healed because of reality shift manifestations. And these are documented cases. One of which was a family. The wife was pregnant, and sophisticated tests showed that the child had some very serious medical problems. We did reality shift manifestation healing, and almost miraculously, instantaneously, the baby's fine. The baby's born. It's great. People have done my reality shift manifestation healing protocols, and they no longer have cancer. They no longer have this and that. It works when you follow the protocols. So it does work for people, Art. But it's still a work in progress. I don't have all the answers.
 
-[01:44:36] Art Bell:  
-None of us do.
+[01:44:35] Art Bell:  
+Right. None of us do.
 
 [01:44:37] Starfire Tor:  
 Oh, and me, I would never ever claim that I knew all the answers. That would be ridiculous.
@@ -1063,7 +1063,19 @@ One of the things I want to mention about the electromagnetic field is we got to
 Right. I guess actually the question is, do you think that something like- well, the Philadelphia experiment was an interesting story. Al Bielek told it. There are others who have told it. It was an electromagnetic experiment to make a ship disappear. I'm sure you know all about it. So could some of these things that you have described, these reality shift manifestations, perhaps be produced by some sort of machine and electromagnetic field?
 
 [02:21:38] Starfire Tor:  
-Well, I'm sorry to disappoint Chris, but it is my opinion that the Philadelphia experiment never happened. That was a hoax. I'm not saying that electromagnetic testings of something else weren't done, but the Philadelphia experience, no, and it should not be used to explore time travel. Anyone who has latched into the Philadelphia experiment would simply, in my opinion, be a caution. So I'm sorry, but I can't discuss the Philadelphia experiment as if it's something that was real when I don't believe it was. And by the way, the ship, the Eldridge, research indicates that it was sold to I think Greece. I followed all the numbers, as have a few other researchers like myself. And let me tell you something: reality here. The government would not have let go of anything like a ship or even pieces of a ship to a foreign country if it were involved in such an outstanding, cutting-edge research like that. You know, that's part of the way that I- that-
+Well, I'm sorry to disappoint Chris, but it is my opinion that the Philadelphia experiment never happened. That was a hoax. I'm not saying that electromagnetic testings of something else weren't done, but the Philadelphia experience, no, and it should not be used to explore time travel. Anyone who has latched into the Philadelphia experiment would simply, in my opinion, be a caution. So I'm sorry, but I can't discuss the Philadelphia experiment as if it's something that was real when I don't believe it was. And by the way, the ship, the Eldridge, research indicates that it was sold to I think Greece. I followed all the numbers, as have a few other researchers like myself. And let me tell you something: reality here. The government would not have let go of anything like a ship or even pieces of a ship to a foreign country if it were involved in such an outstanding,
+
+[02:22:42] Caller 7 (Anthony):  
+Oh yeah.
+
+[02:22:43] Starfire Tor:  
+Cutting-edge research like that.
+
+[02:22:43] Art Bell:  
+That's right.
+
+[02:22:45] Starfire Tor:  
+You know, that's part of the way that I- that I-
 
 [02:22:46] Art Bell:  
 I agree with you, and I think Anthony in Arizona does too. I heard him saying, "Oh yeah," in the background. He's with us now, Anthony. Hello.

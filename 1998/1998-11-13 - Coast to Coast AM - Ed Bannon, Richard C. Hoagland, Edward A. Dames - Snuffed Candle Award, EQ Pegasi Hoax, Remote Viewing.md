@@ -1583,7 +1583,7 @@ Thank you. Ed, how many people learn to remote view, and then after they're doin
 There are some that do that. Some of them for two reasons. One is that they just wanted to prove to themselves- one reason they wanted-
 
 [01:57:16] Art Bell:  
-They could do it.
+That they could do it.
 
 [01:57:18] Edward A. Dames:  
 That they could do it. And the other reason is people- it- the reality of what they have been doing for- it happens about one year into the process. The reality of what they're doing all of a sudden catches up with them, and they realize, oh, my God, this isn't supposed to be possible. I could not have really have done this, and it sort of scares them. There are individuals like that. Not many, but it does happen. I've seen all different kinds of amongst my graduates, both in the tape course and in the professional development course that I used to teach.
@@ -1666,14 +1666,14 @@ Okay. Are you familiar with Joe McMoneagle?
 [02:01:33] Edward A. Dames:  
 McMoneagle. Yes.
 
-[02:01:35] Caller 6 (Harold):  
-McMoneagle.
+[02:01:35] Art Bell:  
+McMoneagle, yes.
 
-[02:01:36] Edward A. Dames:  
-Yes.
+[02:01:35] Edward A. Dames:  
+Joe, Joe, uh-huh.
 
-[02:01:37] Caller 6 (Harold):  
-Yes. I was reading his book. It was good reading. I noticed in the particular book I was reading, Mind Trek, that there wasn't any mention of ideograms. Is that standard, or is it- is- or is that- have you two ever worked together, or can you comment on that at all?
+[02:01:36] Caller 6 (Harold):  
+Yes. Yes. I was reading his book. It was good reading. I noticed in the particular book I was reading, Mind Trek, that there wasn't any mention of ideograms. Is that standard, or is it- is- or is that- have you two ever worked together, or can you comment on that at all?
 
 [02:01:52] Edward A. Dames:  
 Joe and I go back a while. Joe is a natural psychic that was on my team in the military. I was operations and training officer, and he did not learn remote viewing. He was just a natural psychic that we used in the earlier days before this breakthrough technique was developed in a laboratory that allowed people to learn this, that allowed it to be teachable. We used natural psychics in altered states.

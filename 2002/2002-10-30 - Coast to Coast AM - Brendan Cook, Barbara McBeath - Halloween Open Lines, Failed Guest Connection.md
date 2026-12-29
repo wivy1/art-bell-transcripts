@@ -126,7 +126,7 @@ Yes, sir. Well, I'm just coming over the Vail Pass here in Colorado. I live in B
 For example.
 
 [00:26:09] Caller 2:  
-Well, for example, this was last summer. I'm driving along. It's a moonless night, kind of cloudy, very dark outside, and about two or three o'clock in the morning. And all of a sudden, it's like this sheet of light just came down and blinded me. It startled the heck out of me. I pulled over to the side, rolled my window down, and squinted and looked up. And not a sound. I turned my truck off. Not a sound. I couldn't see anything because the bright light. It wasn't like a focused light. It wasn't like a spotlight, you know, like the helicopters have.
+Well, for example, this was last summer. I'm driving along. It's a moonless night, kind of cloudy, very dark outside, and about two or three o'clock in the morning. And all of a sudden, it's like this sheet of light just came down and blinded me. It startled the heck out of me. I pulled over to the side, rolled my window down, and squinted and looked up. And not a sound. I turned my truck off. Not a sound. I couldn't see anything because the bright light. It wasn't like a focused light. It wasn't like a spotlight, you know, like the helicopters have. This was like a big curtain.
 
 [00:26:46] Art Bell:  
 Well, you said that it - yeah, like a curtain, like it descended on you. Could you tell how wide an area around you was encompassed, or was that impossible to discern?
@@ -198,10 +198,10 @@ Yeah.
 But, I mean, look at what's happening. I mean, who's going to run instead? Mondale. He's at least as liberal. So you know, if they did this, you know, if they murdered him for some political reason, then they got exactly. I mean, it's just like a lot of people think that if we kill Saddam, you know, we might get somebody even worse if that's possible.
 
 [00:29:51] Caller 3:  
-Well-
+Well, it was a-
 
 [00:29:52] Art Bell:  
-It wasn't. So, so I mean, they've replaced a very liberal with a very liberal.
+So, so I mean, they've replaced a very liberal with a very liberal.
 
 [00:29:56] Caller 3:  
 Yeah. Well, I mean, but it's about winning and losing, I think, and he was running in a very tight race because he opposed the Iraqi resolution, and that's why he was in trouble. And you know, see.
@@ -369,7 +369,7 @@ No, something quick.
 Something quick. Well, I had a weird incident when I you way back when in the '70s. Have you been over to the Vietnam Wall, by the way?
 
 [00:34:01] Art Bell:  
-Ah, we have been promoting it, and I am. You know, it's interesting that you would ask that because that's going to require me to give an explanation. So you listen to that, and this will have to be your moment, your question. You know, it is interesting you would ask that. We've been doing promos on the station, you know, for the Vietnam Wall. The Moving Wall is here in Pahrump, Nevada, right now, and I really, really, really have mixed feelings about going to it, you know. And I'm going to tell you why, too. I don't. I guess I don't mind leveling with you. I was in Vietnam, and I have a lot of really bad memories. Vietnam, really bad memories. So bad that, although it's much better over the years as the years have passed, it's kind of faded. But I have bad dreams, you know, about Vietnam. I have bad dreams. I have nightmares. Nightmares, actually. And so I've thought real hard about it. You know, it's on the one hand, it's really tugging on me, and on the other hand, I'm afraid that, you know, I've man, I have awakened in the middle of the night in a literal terror a few times in my life, and it took. It's like being right back there. Oh God, a dream is like being exactly right back there in the horror of it, and it was really horrible. A lot of it was really horrible. I was a medic, and you know, I saw a lot of missing limbs and torn up people, really torn up people. And so, I have mixed emotions about it, and I haven't decided whether I'm going to go or not yet. Wildcard line, you're on the air. Hello.
+Ah, we have been promoing it, and I am. You know, it's interesting that you would ask that because that's going to require me to give an explanation. So you listen to that, and this will have to be your moment, your question. You know, it is interesting you would ask that. We've been doing promos on the station, you know, for the Vietnam Wall. The Moving Wall is here in Pahrump, Nevada, right now, and I really, really, really have mixed feelings about going to it, you know. And I'm going to tell you why, too. I don't. I guess I don't mind leveling with you. I was in Vietnam, and I have a lot of really bad memories. Vietnam, really bad memories. So bad that, although it's much better over the years as the years have passed, it's kind of faded. But I have bad dreams, you know, about Vietnam. I have bad dreams. I have nightmares. Nightmares, actually. And so I've thought real hard about it. You know, it's on the one hand, it's really tugging on me, and on the other hand, I'm afraid that, you know, I've man, I have awakened in the middle of the night in a literal terror a few times in my life, and it took. It's like being right back there. Oh God, a dream is like being exactly right back there in the horror of it, and it was really horrible. A lot of it was really horrible. I was a medic, and you know, I saw a lot of missing limbs and torn up people, really torn up people. And so, I have mixed emotions about it, and I haven't decided whether I'm going to go or not yet. Wildcard line, you're on the air. Hello.
 
 [00:35:40] Caller 6:  
 Yes, Art. How would you like an amusing goat story?
@@ -477,13 +477,7 @@ Ah well, I've had happier moments.
 I know you have. Well, we're sure going to miss you come retirement. But the reason why I called, very, very quickly, is to talk about how disappointed I am with people calling in about Senator Wellstone and the way that Democrats have acted here in Minnesota, practically dancing on his grave.
 
 [00:39:12] Art Bell:  
-I'm going to have to cut you off at that point because we're coming up to the top of the hour and we've got perhaps some intractable electronic problems.
-
-[00:39:23] Caller 8 (Chris):  
-Waiting for the times to get better.
-
-[00:39:24] Art Bell:  
-Yeah, me too. This is the pits. I'm Art Bell from the high desert with phone troubles. This is Coast to Coast AM.
+I'm going to have to cut you off at that point because we're coming up to the top of the hour and we've got perhaps some intractable electronic problems. Waiting for the times to get better. Yeah, me too. This is the pits. I'm Art Bell from the high desert with phone troubles. This is Coast to Coast AM.
 
 [00:40:31] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

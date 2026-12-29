@@ -527,7 +527,13 @@ We lack the will to do anything about it.
 And it doesn't take that many.
 
 [00:55:00] Caller 7 (Bob):  
-Okay, I got one other question for you. I want to ask you a real question. Sure. You said that you voted for Ross Perot in the last election.
+Okay, I got one other question for you. I want to ask you real ques-
+
+[00:55:01] Art Bell:  
+Sure.
+
+[00:55:03] Caller 7 (Bob):  
+You said that you voted for Ross Perot in the last election.
 
 [00:55:06] Art Bell:  
 That's correct.
@@ -930,10 +936,16 @@ You might- you might have to fight for it, but-
 Well, you might, and I guess you could still do that. I mean, there are a lot of unoccupied islands. You, they're generally claimed as possessions of somebody or another. But you know, if you got the guts, you can go out there and plant a flag and see who comes with guns.
 
 [01:30:29] Caller 13:  
-Well, I thought that'd be a good. What if? You have a good night.
+Well, I thought that'd be a good what if. You have a good night.
 
 [01:30:31] Art Bell:  
-Wait, wait a minute. Wait. Yeah. Let's say you did that.
+Wait, wait a minute. Wait-
+
+[01:30:32] Caller 13:  
+Yeah.
+
+[01:30:33] Art Bell:  
+Let's say you did that.
 
 [01:30:34] Caller 13:  
 Okay.
@@ -1577,10 +1589,22 @@ And you can make explosives out of everything.
 Yeah, I know. That's the whole concept was silly, you know, going and laying your bomb on the police officer's desk and getting a registration number for it.
 
 [01:59:57] Caller 22 (Sub Boy):  
-Exactly. And even if you're trying, say you're trying to make acetone peroxide. No, no. I'm not going to go through all the little bitties, but you can make almost any chemical
+Exactly. And even if you're trying, say you're trying to make acetone peroxide.
+
+[02:00:02] Art Bell:  
+No, no-
+
+[02:00:02] Caller 22 (Sub Boy):  
+I'm not going to go through all the little bitties, but you can make almost any chemical
 
 [02:00:06] Art Bell:  
-At home. I know. I know, sir. I've done it many times. Nearly blown myself to smithereens doing various things. My youth. Charlie was complaining that the bomb registration idea got dropped. really going to take in like about ten, fifteen sticks of dynamite and lay it on the police, you know, counter there. I'd like to register my bomb. To get a little bomb card, you could carry around. Be registered bomb. Maybe you could get a concealed bomb permit. Oh boy! First-time caller line. You're on the air. Cheerio.
+I know.
+
+[02:00:07] Caller 22 (Sub Boy):  
+At home.
+
+[02:00:07] Art Bell:  
+I know. I know, sir. I've done it many times. Nearly blown myself to smithereens doing various things. My youth. Charlie was complaining that the bomb registration idea got dropped. really going to take in like about ten, fifteen sticks of dynamite and lay it on the police, you know, counter there. I'd like to register my bomb. To get a little bomb card, you could carry around. Be registered bomb. Maybe you could get a concealed bomb permit. Oh boy! First-time caller line. You're on the air. Cheerio.
 
 [02:00:50] Caller 23:  
 Hi, Art. Hello. I'm a first-time caller, but I've got a thing about the quickening for you.

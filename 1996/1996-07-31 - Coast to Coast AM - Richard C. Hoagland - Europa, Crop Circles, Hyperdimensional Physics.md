@@ -244,7 +244,7 @@ We must not see this.
 That's right. Anyway, and some of the people who would not look, or who took him aside and said, you know, Bruce, you really want to not do this. You want to be doing something that will make you money and keep you happy. Were people like Edwin Land, who Bruce worked for, who is now no longer with us, the founder and chief executive officer of the Polaroid Land Camera Company,
 
 [00:16:02] Art Bell:  
-Sure,
+Sure, sure.
 
 [00:16:03] Richard C. Hoagland:  
 And a gentleman named Edgerton. Doctor Edgerton was a very famous physicist at MIT. Went on to found a company called EG&G. Edgerton, Germeshausen, and Grier,

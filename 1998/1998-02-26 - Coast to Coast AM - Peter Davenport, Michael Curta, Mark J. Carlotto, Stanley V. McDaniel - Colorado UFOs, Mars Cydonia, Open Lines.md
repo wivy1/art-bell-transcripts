@@ -1841,7 +1841,13 @@ I thought it was a good letter.
 Yeah,
 
 [02:23:43] Art Bell:  
-You know, it gave specifics things that we can look at coming up very soon that either will or won't happen. If they do, look out. Yeah. That it?
+You know, it gave specifics things that we can look at coming up very soon that either will or won't happen. If they do, look out.
+
+[02:23:51] Caller 13:  
+Yeah.
+
+[02:23:54] Art Bell:  
+That it?
 
 [02:23:55] Caller 13:  
 Yeah. Bye.
@@ -3212,7 +3218,13 @@ Hello.
 Hi. Is this Art Bell Show correct?
 
 [03:16:01] Art Bell:  
-Correct. Yes. Of course. I'm the only one here.
+Correct.
+
+[03:16:02] Caller 23:  
+Right.
+
+[03:16:02] Art Bell:  
+Yes. Of course. I'm the only one here.
 
 [03:16:05] Caller 23:  
 You're Art Bell.

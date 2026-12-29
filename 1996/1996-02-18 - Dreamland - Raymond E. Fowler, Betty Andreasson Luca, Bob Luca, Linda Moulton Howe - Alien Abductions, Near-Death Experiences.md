@@ -352,10 +352,22 @@ Yes. Yes.
 Was there any specific message that they wanted you to bring back? I understand there were some experiments performed on you, medical experiments.
 
 [00:47:29] Betty Andreasson Luca:  
-Mm-hmm. The watchers said that man would become sterile, and with the population explosion, you wonder, well, how could that possibly be? But there has been a lot of information collected by the medical field that is showing that.
+Mm-hmm. The watchers said that man would become sterile, and with the population explosion, you wonder, well, how could that possibly be? But there has been a lot of information collected by the medical
+
+[00:47:48] Art Bell:  
+I know.
+
+[00:47:49] Betty Andreasson Luca:  
+field that is showing that,
 
 [00:47:50] Art Bell:  
-I know. Yes. There's a New Yorker magazine article, as I told Raymond, suggesting that the sperm count in man is dropping worldwide at a pace that, should it keep up, will go to zero within one generation.
+I know.
+
+[00:47:50] Betty Andreasson Luca:  
+You know. Yes.
+
+[00:47:51] Art Bell:  
+There's a New Yorker magazine article, as I told Raymond, suggesting that the sperm count in man is dropping worldwide at a pace that, should it keep up, will go to zero within one generation.
 
 [00:48:06] Betty Andreasson Luca:  
 Mm-hmm. And we see all the problems with the different viruses that is just running rampant, and so forth. So, I mean, there is so much that is involved here. Also, the chemicals that have been used on our produce and everything, the ground is saturated by it, and that can be picked up in the DNA of the people from all over the world. It shows that this. What happens is the chemicals break down to estrogen, and it's causing a problem and possibly sterility in certain people.

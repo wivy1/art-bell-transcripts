@@ -219,13 +219,19 @@ Oh, they absolutely do, Art.
 It's where they put secret installations to cut people talking about this kind of stuff off in the middle of a sentence.
 
 [00:33:14] Richard Sauder:  
-Enough to make you a little paranoid.
+It's enough to make you a little paranoid, isn't it?
 
 [00:33:16] Art Bell:  
 Yeah.
 
 [00:33:17] Richard Sauder:  
-Yeah. As a matter of fact, AT&T does have underground installations all across the country.
+Yeah. As a matter of fact, AT&T does have underground installations
+
+[00:33:22] Art Bell:  
+Uh-huh.
+
+[00:33:22] Richard Sauder:  
+All across the country.
 
 [00:33:23] Art Bell:  
 Aha.

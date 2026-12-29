@@ -122,7 +122,10 @@ On board, U.S. Navy personnel keep a close watch for whales and other marine mam
 For the Navy, as far as the mission, is an anti-submarine warfare detection system. The idea here is we put out a signal, we process echoes back, and we can detect submarines at significantly long ranges.
 
 [00:12:56] Dick Allgire (recording):  
-Behind the ship, they tow several miles of underwater microphones. Directly beneath the ship, 300 feet down, the underwater speakers. This is what they look like. They put out up to 195 decibels of sound. Scientists say the sound dissipates rapidly in water and is only loud for less than a mile. They listen to whales and emit the sonar. The sonar is the low tone. The higher tones are
+Behind the ship, they tow several miles of underwater microphones. Directly beneath the ship, 300 feet down, the underwater speakers. This is what they look like. They put out up to 195 decibels of sound. Scientists say the sound dissipates rapidly in water and is only loud for less than a mile. They listen to whales and emit the sonar. The sonar is the low tone. The higher tones are the whales.
+
+[00:13:33] Art Bell:  
+Wow.
 
 [00:13:34] Kurt Fristrup (recording):  
 The animals naturally have highly variable patterns and what we have to do is to study them enough times under natural conditions when we're not transmitting, and then again under transmission conditions, and see when you factor out all of the natural variability, if there's an offset in their behavior, if under experimental conditions they do something differently.
@@ -224,13 +227,10 @@ Yeah, we've had a number of listeners who have sent us some very interesting ema
 All right.
 
 [00:24:23] Peter Davenport:  
-Apparently, even one of the U.S. senators from the state of Florida was involved in recruiting those helicopters to fly those whales out into deep water.
+Apparently, even one of the U.S. senators from the state of Florida was involved in recruiting those helicopters to fly those whales out into deep water. So-
 
 [00:24:34] Art Bell:  
-So, well,
-
-[00:24:35] Art Bell:  
-Nevertheless a mystery. I mean, here you've got a Black Hawk helicopter dumping a very large mammal into the ocean way the hell out at sea. It was a genuinely good question, and the photographs made it a very good question.
+Well, it was nevertheless a mystery. I mean, here you've got a Black Hawk helicopter dumping a very large mammal into the ocean way the hell out at sea. It was a genuinely good question, and the photographs made it a very good question.
 
 [00:24:49] Peter Davenport:  
 That is my opinion too. I am still intrigued by the photo. I'm still intrigued by the fact that a number of military personnel were recruited to fly 150 miles out to sea, not in one but in three helicopters. By any measure, that's an unusual circumstance from my vantage point. But we'll put some more information out there, and we'll let the reader or the listeners take a look at it and make up their own minds.
@@ -1163,7 +1163,7 @@ Yeah, Mike in Detroit.
 Hi, Mike.
 
 [01:43:38] Caller 2 (Mike):  
-Yeah. First off, our finally after our 5-year quest, I got through. First off, I want to mention that I know studies have been done on other mammals such as bats with low and high frequency sound, and it's at times caused, as I understand it, major hemorrhaging and violent reactions with them in general, being that they use sonar as well. Don't you think that there would be evidence enough for our lovely government to have stopped it right there? Because don't cetaceans in general use the same or similar sonar theory?
+Yeah. First off, Art, finally after our 5-year quest, I got through. First off, I want to mention that I know studies have been done on other mammals such as bats with low and high frequency sound, and it's at times caused, as I understand it, major hemorrhaging and violent reactions with them in general, being that they use sonar as well. Don't you think that there would be evidence enough for our lovely government to have stopped it right there? Because don't cetaceans in general use the same or similar sonar theory?
 
 [01:44:21] Art Bell:  
 Michael?
@@ -1274,10 +1274,10 @@ Well, Art, at this point in time, it's also it's a matter of logistics and fundi
 Well, you've got to really have some brave people to go and stay in the water for hours with the possibility the Navy will say the hell with it and throw the switch. Anyway,
 
 [01:54:12] Michael Bailey:  
-That's correct. There are some brave people, and I guess that's one of the challenges one can face when really believes in helping save the whales and the environment.
+That's correct. There are some brave people, and I guess that's one of the challenges one can face when really believes in helping save the whales and the environment here.
 
 [01:54:19] Art Bell:  
-Here, all right. First-time caller line, you're on the air with Michael Bailey in Hawaii. Where are you, please?
+All right. First-time caller line, you're on the air with Michael Bailey in Hawaii. Where are you, please?
 
 [01:54:24] Caller 5:  
 Just outside of Chicago.
@@ -1358,7 +1358,13 @@ I kind of agree with the fact that there may be a cover-up going on here because
 Was it Hitachi or Panasonic?
 
 [01:57:53] Caller 7 (Tim):  
-I think was Hitachi. Anyway, let's just say a Japanese company. A Japanese company got let some of the technology go, where the non-cavitating props were able to be reproduced in Russia.
+I think was Hitachi, but-
+
+[01:57:54] Art Bell:  
+Anyway, a- let's just say a Japanese company.
+
+[01:57:57] Caller 7 (Tim):  
+A Japanese company got- let some of the technology go, where the non-cavitating props were able to be reproduced in Russia.
 
 [01:58:07] Art Bell:  
 That's correct.
@@ -1439,10 +1445,10 @@ Well, there's a question I'm sure Michael doesn't mind.
 Definitely not. People can simply call us. Actually, I'd actually prefer if they actually would fax us our telephone lines have a tendency to get jammed because we do have a very small office over here. It'd be easy if they could fax us. Simply faxing us at 808-973-0235. That's 808-973-0235. Send us in your information. If you look on our website, we have a membership form, and of course the website there is `http://greenpeacehi.inhawaii.net`. That's G-R-E-E-N-P-E-A-C-E-H-I dot inhawaii, I-N-H-A-W-A-I-I, dot net. There's a membership form, and basically this point in time, all the funds that we get are being used for this campaign. And we, quite honestly, are one of the few organizations here in the Pacific that are involved with this issue. It's Greenpeace, it's the Animal Welfare Institute, Washington D.C., and a handful of other people that are based on the Big Island itself. Citizens that are involved with this and financial support is definitely needed. It is definitely a might against mammoth situation. But you know what's interesting, Art, and whoever is calling in here, people around the world are responding to this in unprecedented numbers. And it's not just the fact that it's the whales and it's the dolphins, it's the environment. But of course, in recent days, starting today, people became aware that there's been United States Navy personnel exposed these sounds, and they've undergone serious physical disabilities due to it all. And there's great concerns about that, also.
 
 [02:03:07] Art Bell:  
-All right, caller, help them out.
+All right, caller, help them out. Okay?
 
-[02:03:09] Caller 8:  
-Okay. All right, you appreciate the work you're doing, and Art, we love your show.
+[02:03:10] Caller 8:  
+All right, you appreciate the work you're doing, and Art, we love your show.
 
 [02:03:13] Art Bell:  
 Thank you, thank you, and take care. And what I will do also is, Michael, if somebody from the U.S. Navy or in charge of this project was interested in debating you, I take it you wouldn't mind such a setup.

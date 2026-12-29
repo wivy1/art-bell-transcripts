@@ -630,7 +630,7 @@ I saw a very, very large vehicle, and because it wasn't flares, coming over Came
 And what was?
 
 [00:51:10] Sue Watson:  
-Assume that.
+You just assume that.
 
 [00:51:11] Art Bell:  
 What were you seeing?
@@ -858,19 +858,22 @@ That was the first written report we received, Art, from all of the hundreds of 
 I see. Well, I agree with Peter. You're an American hero for coming on here, Sue, and most people wouldn't. So thank you, and you bet something happened over Phoenix. I want to thank you for being here, Sue.
 
 [01:03:30] Sue Watson:  
-Oh, you're welcome.
+Oh, you're welcome. You're welcome.
 
 [01:03:31] Art Bell:  
 All right, good night.
 
 [01:03:32] Peter Davenport:  
-Thank you so much.
+Thank you so much, Sue.
 
 [01:03:33] Sue Watson:  
 Good night, Peter.
 
+[01:03:34] Peter Davenport:  
+Good night.
+
 [01:03:34] Art Bell:  
-Good night. Right, these are there's no question about it. These are heroes, Peter. These folks are doing what a lot of people, even most people, just wouldn't do. They wouldn't risk it. All right, hold on. We're at the bottom of the hour. My guest is Peter Davenport, and we're talking about UFOs.
+Right, these, these are there's no question about it. These are heroes, Peter. These folks are doing what a lot of people, even most people, just wouldn't do. They wouldn't risk it. All right, hold on. We're at the bottom of the hour. My guest is Peter Davenport, and we're talking about UFOs.
 
 [01:05:25] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1345,7 +1348,13 @@ Well, that's a nice dream, but I mean, how many stood with Steven Schiff? You kn
 Yeah.
 
 [01:57:33] Art Bell:  
-How many rallied behind him and wanted hearings? And what do you mean the records are gone? You know, when a president said that, we had oh man, we had Watergate here. It was just a mess, right? Yeah, but how many stood with Schiff? Not many.
+How many rallied behind him and wanted hearings? And what do you mean the records are gone? You know, when a president said that, we had oh man, we had Watergate here. It was just a mess, right?
+
+[01:57:45] Peter Davenport:  
+Yeah.
+
+[01:57:45] Art Bell:  
+But, but how many stood with Schiff? Not many.
 
 [01:57:49] Peter Davenport:  
 Even Barry Goldwater had difficulty when he went to General Curtis LeMay and said, "Curt, what's the truth about the UFOs?" And Curtis LeMay responded that you, as Senator Barry, are not senior enough to know the answer to that question. And I ran into a gentleman down in Arizona, Carefree, Arizona.
@@ -1747,7 +1756,7 @@ This is James calling from Texas on KLIF.
 Hi, James.
 
 [02:27:40] Art Bell:  
-Good to be joined. All right.
+Be darned. All right.
 
 [02:27:42] Caller 5 (James):  
 Okay. UFO and what the government knows, the thing that really puzzles me is that they taught from day one that you look out into the sky and you see all these stars, and around those stars are planets. Yet they've never seen another planet. They have this new technology. They can say that the stars are wobbling, and
@@ -1774,10 +1783,10 @@ Well, it's just-
 Yes.
 
 [02:28:58] Caller 5 (James):  
-At this point in time, the laws of physics does not support it.
+At this point in time, the laws of physics does not-
 
 [02:29:02] Art Bell:  
-Okay, hold on. That's a worthy point, and we'll address that when we get back from the high desert in the middle of the night, which is exactly where we ought to be. This is Coast to Coast AM. I'm Art Bell.
+Support it. Okay, hold on. That's, that's a worthy point, and we'll address that when we get back from the high desert in the middle of the night, which is exactly where we ought to be. This is Coast to Coast AM. I'm Art Bell.
 
 [02:29:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

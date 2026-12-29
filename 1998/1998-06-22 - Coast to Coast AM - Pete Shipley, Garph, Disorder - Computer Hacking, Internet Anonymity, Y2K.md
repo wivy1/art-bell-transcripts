@@ -787,14 +787,20 @@ Yes, I'm somewhere.
 [01:08:18] Art Bell:  
 All right, gentlemen. What is hacking? I read this little definition of hacking. Is that what hacking is?
 
+[01:08:26] Disorder:  
+To a degree.
+
 [01:08:26] Pete Shipley:  
-To a degree, hacking I believe to be the I think taking security and not taking just taking research and information to its extreme. I can go on diatribe for an hour on this, but I'll pass on.
+It can be argued. Hacking I believe to be the I think taking security and not taking just taking research and information to its extreme. I can go on diatribe for an hour on this, but I'll pass on.
 
 [01:08:42] Art Bell:  
 All right, taking information to its extreme, huh?
 
+[01:08:46] Pete Shipley:  
+Yes.
+
 [01:08:46] Disorder:  
-Yes. As far as the definition that you read, to a degree, yes, that's right. I don't think any of us will comment on the definitive answer to it. You ask one person, they'll tell you one thing. You ask another, different answer every time.
+As far as the definition that you read, to a degree, yes, that's right. I don't think any of us will comment on the definitive answer to it. You ask one person, they'll tell you one thing. You ask another, different answer every time.
 
 [01:09:02] Art Bell:  
 All right. I already got one answer. Taking information to its extreme, I would imagine the definition of hacking is different to different people. So, what is it to you guys? I mean, what are you into? Tell me what hacking is for you.
@@ -2179,8 +2185,11 @@ Well, Art, to be honest, you're running Sendmail 8.8.5. The current version is 8
 [02:17:58] Art Bell:  
 I see.
 
-[02:18:01] Pete Shipley:  
-Yourself. You're not doing this. The company you are paying to host your website.
+[02:18:00] Garph:  
+Rather vulnerable-
+
+[02:18:00] Pete Shipley:  
+I'm sorry, Art, yourself, you're not doing this. The company you are paying to host your website is three versions behind.
 
 [02:18:04] Art Bell:  
 I don't pay him. He does it. He does it for free.
@@ -3452,7 +3461,16 @@ Well, he's gone now.
 Okay, just okay. Join pound sign DC.
 
 [03:12:03] Disorder:  
-It's invite only. Okay, everyone on the channel saying do not invite. Apparently, flood of people.
+It's invite only.
+
+[03:12:05] Pete Shipley:  
+Okay.
+
+[03:12:05] Garph:  
+Invite only. For good reason.
+
+[03:12:05] Disorder:  
+And everyone on the channel saying, "Do not invite, do not invite." Apparently, flood of people.
 
 [03:12:11] Art Bell:  
 Apparently, what?

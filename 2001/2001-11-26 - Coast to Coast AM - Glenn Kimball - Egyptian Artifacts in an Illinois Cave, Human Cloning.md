@@ -390,7 +390,13 @@ And like I told you before the break, there, I'm calling about cloning.
 Yes.
 
 [00:32:11] Caller 6 (Barb):  
-Now, do you ever notice these medical researchers come up with something that's going to make them a fortune, believe me, this is going to make them. This is going to make somebody very, very rich. I'm sure. They always come out with the phrase because it's controversial, and they know that a lot of people aren't going to swallow it. To make it easier to swallow, they always come out with the phrase, "It's going to save lives."
+Now, do you ever notice these medical researchers come up with something that's going to make them a fortune, believe me, this is going to make them. This is going to make somebody very, very rich.
+
+[00:32:24] Art Bell:  
+I'm sure.
+
+[00:32:25] Caller 6 (Barb):  
+They always come out with the phrase because it's controversial, and they know that a lot of people aren't going to swallow it. To make it easier to swallow, they always come out with the phrase, "It's going to save lives."
 
 [00:32:37] Art Bell:  
 I know.

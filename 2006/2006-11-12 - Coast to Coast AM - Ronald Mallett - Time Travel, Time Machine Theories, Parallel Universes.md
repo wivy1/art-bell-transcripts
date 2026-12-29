@@ -471,7 +471,7 @@ Is correct.
 So I said paradox. Now, what I'm wondering is, it seems impossible to us that two of us could exist in the same space at the same time, and it's almost as though one of the two would have to cease to exist. Or you suggest no. So what would the condition be as you walked out? Would you see each other, or would that be impossible? Even though you're both there?
 
 [01:12:32] Ronald Mallett:  
-No, you would see each other.
+No, you would see each other. And you have to-
 
 [01:12:34] Art Bell:  
 You would see each other?
@@ -945,7 +945,7 @@ Could that explain like dark matter, or like 90%? In other words, there's other 
 Well, now you bring up a good point because the let me explain you know to the audience what the gentleman is talking about. The so-called de Sitter universe is the representation of our expanding universe. We know that our universe is expanding. I mean, this is we see the evidence of this, and one of the solutions of Einstein's equations that was discovered by a physicist by the name of de Sitter, actually gives us a representation of an expanding universe. It would look like a balloon in which, if you painted dots on the balloon, and those white dots represented galaxies, and you blow up the balloon, the dots would expand away from each other on the balloon. And the de Sitter solution of Einstein's equations represents that expanding universe. Now, there's a term in there that is called the cosmological constant. This is some as a very controversial term, even for Einstein, but this term represents the possibility of dark energy. So you are right on that the notion some people have in our time is that this a portion of what we what makes up the universe may be the so-called dark energy, not dark matter, but dark energy. So yes, the de Sitter universe, or at least the so-called cosmological term associated with that, could represent a portion of what we call dark energy in our universe.
 
 [02:15:24] Art Bell:  
-Okay, Colin.
+Okay, caller?
 
 [02:15:26] Caller 11 (Alan):  
 Yes, sir. One more question. I'll take the answer off the air. If you pumped enough energy into like your time machine, can you make it into like a black hole generator?
@@ -1001,8 +1001,14 @@ No, go ahead. Go ahead and answer it. It's a fast answer.
 [02:19:26] Ronald Mallett:  
 Yeah, I do believe I'll be able to see sending information and subatomic particles, but not human beings in my lifetime. But I do believe will happen in the 21st century with humans.
 
+[02:19:37] Art Bell:  
+Wow.
+
+[02:19:38] Ronald Mallett:  
+Okay.
+
 [02:19:38] Art Bell:  
-Okay. All right, Professor, hold it right there. Professor Ron Mallett is my guest. From Manila in the Philippines. I'm Art Bell. Even if what the professor is talking about the time travel of information is achieved in his lifetime, the repercussions of that would be incalculable. It absolutely could not be calculated. Think about it a little bit. You could find out ahead of time whether a project you had in mind would succeed, become a mega corporation, or flop. You could save your money, and that's only the beginning of the application. So if only that much came true in the professor's lifetime, he'd own the world, wouldn't he? Professor Ron Mallett is my guest. It's your turn with the professor, and we'll be right back. Once again, Professor Ron Mallett. Professor, actually, I had heard of your work some years ago, and I tried to get you on the air some years ago, and I guess it was premature, and you weren't ready for it. I wonder if you recall the overture.
+All right, Professor, hold it right there. Professor Ron Mallett is my guest. From Manila in the Philippines. I'm Art Bell. Even if what the professor is talking about the time travel of information is achieved in his lifetime, the repercussions of that would be incalculable. It absolutely could not be calculated. Think about it a little bit. You could find out ahead of time whether a project you had in mind would succeed, become a mega corporation, or flop. You could save your money, and that's only the beginning of the application. So if only that much came true in the professor's lifetime, he'd own the world, wouldn't he? Professor Ron Mallett is my guest. It's your turn with the professor, and we'll be right back. Once again, Professor Ron Mallett. Professor, actually, I had heard of your work some years ago, and I tried to get you on the air some years ago, and I guess it was premature, and you weren't ready for it. I wonder if you recall the overture.
 
 [02:21:05] Ronald Mallett:  
 Yes, I do. As a matter of fact, and I appreciated it. It's just that I was in the midst of writing, doing the research, actually on the second half of the work, because the first half we had been involved with showing the space twisting, and I was still trying to demonstrate the time twisting, which I have now succeeded, and it's been published. And also, I was working on this book, which I had wanted to have a chance to reach the public. You know, one thing I'd like to mention, I'm kind of proud of, is that Publishers Weekly mentions that the book is for the general public and aspiring young scientists. So I do hope that the general public does become interested in reading it.

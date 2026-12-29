@@ -2219,7 +2219,19 @@ Well, this is more of the research I wanted to conduct while there. While I want
 Well, we know, don't we, that microwave can be carried in like oblong tubes, right? Waveguide.
 
 [02:22:28] Bob Lazar:  
-Right. Exactly. Waveguides, so that's what connected the reactor to the skin of the craft, and ultimately to the.
+Right. Exactly. Waveguides, and-
+
+[02:22:31] Art Bell:  
+So-
+
+[02:22:31] Bob Lazar:  
+That's what connected the reactor-
+
+[02:22:34] Art Bell:  
+Yes.
+
+[02:22:34] Bob Lazar:  
+To the skin of the craft, and ultimately to the.
 
 [02:22:35] Art Bell:  
 So then, whatever the nature of this wave is, you could imagine it like microwave because it was carried according to your physical description, kind of the same way.
@@ -2234,10 +2246,22 @@ But again, you think, Bob, don't you, that they're now still if they haven't don
 Are you kidding? Not a chance.
 
 [02:23:37] Art Bell:  
-Not a chance.
+Not a chance. So-
 
-[02:23:38] Bob Lazar:  
-I'm sure just tremendous amounts of money are being funneled into this, and I'm sure they continue to handpick specific people that they can think anyway are going to keep their mouths closed and you know be involved with it. But there was a frustration even when I got there.
+[02:23:40] Bob Lazar:  
+You know, I'm sure just tremendous amounts of money are being funneled into this, and-
+
+[02:23:44] Art Bell:  
+So then that's-
+
+[02:23:44] Bob Lazar:  
+I'm sure they continue to handpick specific people-
+
+[02:23:46] Art Bell:  
+Yep.
+
+[02:23:47] Bob Lazar:  
+That they can think anyway are going to keep their mouths closed and you know be involved with it. But there was a frustration even when I got there.
 
 [02:23:54] Art Bell:  
 By the way, I wonder what happened to the person that picked you.
@@ -2291,7 +2315,13 @@ Is stand on a high mountain, go into a spacecraft, travel fast. You do slip nano
 Well, we're off on a tangent. Caller? Caller, any final thing?
 
 [02:26:35] Caller 2:  
-I guess there's one other thing. You notice you mentioned an element 115. I'm assuming that's atomic mass number. And it's I think that goes further than the periodic table. Is that true?
+I guess there's one other thing. You notice you mentioned an element 115. I'm assuming that's atomic mass number.
+
+[02:26:46] Bob Lazar:  
+Mm-hmm.
+
+[02:26:46] Caller 2:  
+And it's I think that goes further than the periodic table. Is that true?
 
 [02:26:48] Bob Lazar:  
 Right. That's correct.

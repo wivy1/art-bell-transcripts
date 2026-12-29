@@ -259,7 +259,13 @@ It's funded all privately?
 Yes, it is. And we research the paranormal phenomenon, like ghosts, UFOs, government conspiracies. All right, okay. For two years now, I've been watching the skies, taking pictures, videotaping with excellent equipment, and so far, this is what we came up with. Who's kind of behind this whole thing? Who runs it? Who knows about it? Well, we figured the president knows, NASA, different government agencies, the FAA and NORAD, they are definitely tracking it. NASA and NOAA tracking satellite photos.
 
 [00:28:37] Art Bell:  
-Okay, that all right. Let me stop you right there. Yeah. Here's the problem that I have. You've just named off a lot of agencies. All right. Forget the president for a second. All those agencies you named off. Oh God, there's a lot of civil servants. There's so many civil servants.
+Okay, that- all right. Let me stop you right there.
+
+[00:28:39] Caller 2 (Richard):  
+Yeah.
+
+[00:28:40] Art Bell:  
+Here's the problem that I have. You've just named off a lot of agencies. All right. Forget the president for a second. All those agencies you named off. Oh God, there's a lot of civil servants. There's so many civil servants.
 
 [00:28:54] Caller 2 (Richard):  
 Do you want to know why they're doing it?
@@ -1863,7 +1869,19 @@ Okay.
 At the end of the conversation, as you probably know, our you know you can interview someone and get amazing information, but it's when you're done and turn the tape recorder off that they come out with something they didn't even realize what they were saying. And Mr. Fitrakis ended our interview by saying, "Well, the scientists say that they are using the chemtrails in Afghanistan to fly these drones." Now the military says, "No, no, no. We're using satellites to fly the drones." But there's a delay time. There's a lag time using satellites. There's no lag using the chemtrails to fly the drones. They're also using the chemtrails in Afghanistan in conjunction with HAARP. And I know people have been saying this for years. Now we have the proof that they are using this to bounce HAARP over Afghanistan and look for those caves.
 
 [01:52:06] Art Bell:  
-All right. Now let me interject something here. You might find this interesting. I doubt you know about it. I have a friend up in Anchorage who called me two days ago, William, and he said I work for a rocket range up here. And I don't know if I'm supposed to be telling you this or not. Probably not. And don't mention my name or I'll lose my job. But the HAARP people have been frantically coming to us any number of times in recent days, begging us to launch some high-altitude barium rockets so that they can figure out what's wrong with their antenna pattern. They're going active. They're going high power, and they're on the way to high power. And they're concerned that their pattern is not what they thought it was as computer modeled, and so they need some high-altitude rockets dispersing a barium very quickly. And that's going on right now. I'm waiting for confirmation from some people on this, but I feel pretty confident in the story, and they obviously don't quite have it the way they expected it would be from the antenna farm. You know, the focus of the RF energy is apparently not what they calculated it would be, and so they need some hard evidence of what they're really doing, which scares the hell out of me. Means they don't know what they're doing.
+All right. Now let me interject something here. You might find this interesting. I doubt you know about it. I have a friend up in Anchorage who called me two days ago, William, and he said I work for a rocket range up here.
+
+[01:52:22] William Thomas:  
+Mm-hmm.
+
+[01:52:23] Art Bell:  
+And I don't know if I'm supposed to be telling you this or not. Probably not. And don't mention my name or I'll lose my job.
+
+[01:52:29] William Thomas:  
+Mm-hmm.
+
+[01:52:30] Art Bell:  
+But the HAARP people have been frantically coming to us any number of times in recent days, begging us to launch some high-altitude barium rockets so that they can figure out what's wrong with their antenna pattern. They're going active. They're going high power, and they're on the way to high power. And they're concerned that their pattern is not what they thought it was as computer modeled, and so they need some high-altitude rockets dispersing a barium very quickly. And that's going on right now. I'm waiting for confirmation from some people on this, but I feel pretty confident in the story, and they obviously don't quite have it the way they expected it would be from the antenna farm. You know, the focus of the RF energy is apparently not what they calculated it would be, and so they need some hard evidence of what they're really doing, which scares the hell out of me. Means they don't know what they're doing.
 
 [01:53:36] William Thomas:  
 Not only that, as you said at the top of the show, NBC News has recently reported that just a week before the September 11th attacks, the Office of Naval Research announced that it was going to go to full power with HAARP. It's been operating about one quarter power.

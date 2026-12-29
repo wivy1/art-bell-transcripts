@@ -2099,10 +2099,16 @@ We seem to have a minority.
 It does.
 
 [02:13:56] Caller 12 (Steve):  
-Who are, you know, putting this great scourge upon the earth.
+Who are,
+
+[02:13:57] Malachi Martin:  
+I know.
+
+[02:13:57] Caller 12 (Steve):  
+putting this great scourge upon the earth.
 
 [02:13:59] Malachi Martin:  
-I know. I know. I know. It does seem that, and but the millions, the Catholic Church now reckons it says it's 1 billion plus membership, but millions of those have been led by the nose out of Catholicism, into an apostasy, and they don't know it. But that happened in England from 1529 on. Millions of Englishmen, English women, lived and died in grave error, because of the leadership of a few men. So it. God, I don't know. My friend from the Bronx always says that God has a funny sense of humor, and this is not a sense of humor. But he has a way of treating things, and he deals with each individual soul delicately, tenderly, compassionately. But he deals with groups of people according to certain laws, and he always observes those laws. And that means that the innocent are punished with evil. Christ Himself, on His way to Calvary, the women of Jerusalem who knew Him and whose children He cured and taught, were weeping about Him, and He said, "Don't cry for me. No, I'm just the green wood, and look what they're doing to me. What do you think they're going to do to you?"
+I know. I know. I know. It does seem that. And by the way, millions, the Catholic Church now reckons it says it's 1 billion plus membership, but millions of those have been led by the nose out of Catholicism, into an apostasy, and they don't know it. But that happened in England from 1529 on. Millions of Englishmen, English women, lived and died in grave error, because of the leadership of a few men. So it. God, I don't know. My friend from the Bronx always says that God has a funny sense of humor, and this is not a sense of humor. But he has a way of treating things, and he deals with each individual soul delicately, tenderly, compassionately. But he deals with groups of people according to certain laws, and he always observes those laws. And that means that the innocent are punished with evil. Christ Himself, on His way to Calvary, the women of Jerusalem who knew Him and whose children He cured and taught, were weeping about Him, and He said, "Don't cry for me. No, I'm just the green wood, and look what they're doing to me. What do you think they're going to do to you?"
 
 [02:15:23] Art Bell:  
 All right, caller.

@@ -623,10 +623,10 @@ Stepped out of the cane and crossed the road. Did kind of like the Patterson vid
 Did how good a look did you get?
 
 [01:09:56] Dan:  
-We were approximately 50 feet away. We got a pretty good look. It was reddish brown hair, long reddish brown hair. I didn't see any facial features that I can recall. When you know, had that swinging-arm walk
+We were approximately 50 feet away. We got a pretty good look. It was reddish brown hair, long reddish brown hair. I didn't see any facial features that I can recall. When, you know, it had that, that swinging-arm walk.
 
 [01:10:16] Art Bell:  
-On walking on, bipedal?
+On- walking on, on, bipedal?
 
 [01:10:19] Dan:  
 Yeah, two feet. Yeah, walking on two feet. Approximately, I'm going to guess around seven and a half, eight feet tall.
@@ -929,7 +929,13 @@ Yes, and he obviously has not been shot, and he's obviously also. I'm going to g
 Robert, what are these things?
 
 [01:23:40] Robert W. Morgan:  
-Ah, yes. Well, in a capsule form, it'll probably have some people screaming bloody murder. I have the feeling that they are the body ancestors to ourselves. They are the prototype that is so perfectly adapted to this earth. And then what has happened is there have been mutations or whatever causes these genetic changes to happen.
+Ah, yes. Well, in a capsule form, it'll probably have some people screaming bloody murder.
+
+[01:23:49] Art Bell:  
+Hmm.
+
+[01:23:50] Robert W. Morgan:  
+I have the feeling that they are the body ancestors to ourselves. They are the prototype that is so perfectly adapted to this earth. And then what has happened is there have been mutations or whatever, whatever causes these genetic changes to happen.
 
 [01:24:09] Art Bell:  
 And along came humans.
@@ -1534,8 +1540,8 @@ Is it really true that we, for the, from the Al Qaeda, that we changed Ramadan t
 [02:16:12] Art Bell:  
 No, no, Robert, that's not. Well.
 
-[02:16:18] Robert W. Morgan:  
-You don't want to go there.
+[02:16:17] Robert W. Morgan:  
+Okay. Well, you don't want to go there.
 
 [02:16:19] Art Bell:  
 Yeah, I don't. I don't care to go there. Instead, I'll go to the phones. First-time caller line, you're on the air with Robert Morgan. Hi.

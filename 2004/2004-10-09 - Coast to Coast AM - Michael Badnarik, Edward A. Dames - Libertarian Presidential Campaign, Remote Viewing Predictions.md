@@ -1840,7 +1840,19 @@ You know, think about the consequences.
 All right. I can't let you get away tonight without at least asking you, in behalf of all my Northwest friends, about Mount St. Helens. It's gurgling and popping and spewing and earthquaking and looking very unstable. Anything to tell the people up there by St. Helens?
 
 [02:21:35] Ed Dames:  
-No, no. We'd have to actually target the. We'd have to actually target the. The effects of that eruption, let's say it's going to erupt. What we would do is focus on the effects in terms of everything, atmospheric loss of volume.
+No, no. We'd have to actually target the. We'd have to actually target the. The effects of that eruption, let's say it's going to erupt. What we would do is focus on the effects in terms of-
+
+[02:21:55] Art Bell:  
+Yeah.
+
+[02:21:56] Ed Dames:  
+Everything, atmosphere-
+
+[02:21:57] Art Bell:  
+Yeah.
+
+[02:21:57] Ed Dames:  
+Loss of volume.
 
 [02:21:57] Art Bell:  
 Yeah. No, I do. I understand how remote viewing works. A lot of the American public, Ed thinks that it's you know like they're like I'm talking or interviewing a psychic right now. I'm not. That's not what remote viewing is. For those of you who are thinking, well, why can't he tell us? He can if we assign him this task or he takes it on. Then the next time he could come on and tell us about Mount St. Helens. Can we plead for that to be put on the list?
@@ -2215,7 +2227,13 @@ No, no, no, no, no. Now that for that, there's just the idea of federation is th
 I see. Okay. And also, I wanted to say when the kill shot happens, will it even be worth it to try to survive it? I mean, if our souls are being harvested, and if there's a better place to go, will it?
 
 [02:45:13] Ed Dames:  
-That's a cop-out. No, no. Why? That's a cop-out. That's a cop-out. If I mean, of faith for sure. If you're somebody that where faith means something to you.
+That's a cop-out. No, no.
+
+[02:45:15] Caller 8 (Nancy):  
+Why?
+
+[02:45:15] Ed Dames:  
+That's a cop-out. It's a cop-out if you- I mean, of faith for sure. If you're somebody that where faith means something to you.
 
 [02:45:22] Art Bell:  
 Why is it a cop-out? Why?

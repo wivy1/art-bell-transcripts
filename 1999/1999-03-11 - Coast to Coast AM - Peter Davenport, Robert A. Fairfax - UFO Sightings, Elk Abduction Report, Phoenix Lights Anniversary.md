@@ -1138,7 +1138,13 @@ Yep. I'm not surprised. There was a similar sighting in Pomona, California, that
 You mean a cigar-shaped object?
 
 [01:15:40] Peter Davenport:  
-Yeah. Yeah. Exactly. Thank you. Thank you. A cigar-shaped object. Terminology of my business, I sometimes lose track of it. Art, a cigar-shaped object, metallic in appearance. They had long enough to go get a set of binoculars, come back and watch it. There were sightings all over this country that morning, that afternoon, and that evening. But before we leave this sighting tonight, may I play one more cut, an audio cut of about 50 seconds' duration of what was reported to us shortly after the report you just heard came in.
+Yeah. Yeah. Exactly. Thank you.
+
+[01:15:42] Art Bell:  
+Thank you.
+
+[01:15:43] Peter Davenport:  
+A cigar-shaped object. Terminology of my business, I sometimes lose track of it. Art, a cigar-shaped object, metallic in appearance. They had long enough to go get a set of binoculars, come back and watch it. There were sightings all over this country that morning, that afternoon, and that evening. But before we leave this sighting tonight, may I play one more cut, an audio cut of about 50 seconds' duration of what was reported to us shortly after the report you just heard came in.
 
 [01:16:16] Art Bell:  
 Sure.

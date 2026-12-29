@@ -1543,7 +1543,13 @@ I know.
 It's it's it's. I don't know how to say it.
 
 [01:10:08] Art Bell:  
-I know, fun. I know. Until you get, thank you. Until you get a fidget, it's really difficult to explain why you should have or want a fidget. But once you have a fidget, you will understand and have the same difficulty in trying to explain to anybody else why they're cool. And that may not make sense to you, but it is nevertheless true. Wildcard line, you're on the air.
+I know.
+
+[01:10:08] Caller 15 (Bill):  
+It's so fun.
+
+[01:10:09] Art Bell:  
+I know. Until you get, thank you. Until you get a fidget, it's really difficult to explain why you should have or want a fidget. But once you have a fidget, you will understand and have the same difficulty in trying to explain to anybody else why they're cool. And that may not make sense to you, but it is nevertheless true. Wildcard line, you're on the air.
 
 [01:10:36] Caller 16 (Tony):  
 Good evening, Art. How you doing?
@@ -4717,7 +4723,13 @@ In other words, a really good way to feed is on another vampire.
 That's right. We're like you know, it's it sounds awful, but it's like walking meals, hot lunches. I don't know what to call it, but it's
 
 [03:15:39] Art Bell:  
-Walking meals on wheels. Yeah. All right. Now, how do you spot another vampire?
+Walking meals. Meals on wheels.
+
+[03:15:42] Caller 39:  
+Yeah.
+
+[03:15:42] Art Bell:  
+Feet. All right. Now, how do you spot another vampire?
 
 [03:15:47] Caller 39:  
 Well, there's in a normal case, they're in business and everything else. I'll tell you, the business is there. It depends. There's two types. There's one type that's into the good side, and those are people that are into things that make the blood nice, chocolates or candy or something like that. Then there are the other kind that take people and actually,
@@ -4774,7 +4786,7 @@ I okay. Just let me ask this: what is the motivation? I mean, if you're gonna tr
 Well, maybe he said killing so that we might. I mean, after all, that's what we understand as termination.
 
 [03:20:13] Caller 39:  
-Yeah, and there are some, but it's just like everything else. There are some after my conversion, my transformation was not voluntary. It was done because of my lineage and because of my father. Actually, had had done in a very bad. Had actually done similar to what this person that's calling saying he tracks him down. He had done one in, and he is right about one thing. It's severing. It doesn't necessarily have to be the head, but it has to be certainly part of the body cutted too, or something like that that would certainly do it. But if he's tracking them down like that, I mean, what's the motivation? Is is there something that I mean? I didn't hear any motivation from him. There's got to be a reason. You just don't say, well, gee, you know, it runs in the family. We're all like race car drivers. We go and kill vampires. I mean, come on.
+Yeah, and there are some, but it's just like everything else. There are some after my conversion, my transformation was not voluntary. It was done because of my lineage and because of my father. Actually, had had done in a very bad. Had actually done similar to what this person that's calling saying he tracks him down. He had done one in, and he is right about one thing. It's severing. It doesn't necessarily have to be the head, but it has to be certainly part of the body cut in two, or something like that that would certainly do it. But if he's tracking them down like that, I mean, what's the motivation? Is is there something that I mean? I didn't hear any motivation from him. There's got to be a reason. You just don't say, well, gee, you know, it runs in the family. We're all like race car drivers. We go and kill vampires. I mean, come on.
 
 [03:20:57] Art Bell:  
 Well, you a century though just said exactly the same thing about your lineage, didn't you?

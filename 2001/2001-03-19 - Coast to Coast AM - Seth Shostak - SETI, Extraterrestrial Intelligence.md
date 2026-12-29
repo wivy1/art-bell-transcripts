@@ -455,7 +455,13 @@ A spy agency, NIMA, is saying that they have located the Mars Polar Lander that 
 That'd be remarkable.
 
 [00:29:04] Art Bell:  
-Yeah. Yeah. It certainly would. That's what they claim. They've- with imagery. Now, how could they have imagery so good if they can see its little legs, then they don't. They know damn well they found it,
+Yeah. Yeah. It certainly would. That's what they claim. They've-
+
+[00:29:08] Seth Shostak:  
+That's an understatement.
+
+[00:29:09] Art Bell:  
+With imagery. Now, how could they have imagery so good if they can see its little legs, then they don't. They know damn well they found it,
 
 [00:29:18] Seth Shostak:  
 Yeah.
@@ -572,10 +578,10 @@ Then light works just fine. If you talk about bigger distances, then the dust be
 Diffuse the light.
 
 [00:34:28] Seth Shostak:  
-Yeah. Begins to scatter the light. That isn't so good, but you can beat that rap by using infrared light. You know that you know infrared goggles will help you see in fog.
+Yeah. Begins to scatter the light. That isn't so good, but you can beat that rap by using infrared light. You know that you know infrared goggles will help you see in fog, right?
 
 [00:34:38] Art Bell:  
-Oh yes. Oh yes.
+Oh yes. Oh yes. Mm-hmm.
 
 [00:34:41] Seth Shostak:  
 So it's the same idea. So you could just extend this idea a little bit farther from ordinary light, visible light, the kind that your eyes are sensitive to, to infrared. And so you could use this kind of a scheme for communication right across the galaxy. I mean, it would work to any of our neighbors in space.
@@ -743,10 +749,10 @@ What about TV?
 TV's harder, but there's a lot more of it. You know, military radars are not always aimed at Alpha Centauri or any other star.
 
 [00:43:28] Art Bell:  
-Right.
+Right. Right.
 
 [00:43:29] Seth Shostak:  
-Right. We're not expecting aircraft from Alpha Centauri, I guess, but it's the TV is a better bet because you can imagine that you're looking at our solar system just at the moment when maybe New York is coming around the horizon. You know, Earth is rotated just so that New York's on the horizon.
+We're not expecting aircraft from Alpha Centauri, I guess, but it's the TV is a better bet because you can imagine that you're looking at our solar system just at the moment when maybe New York is coming around the horizon. You know, Earth is rotated just so that New York's on the horizon.
 
 [00:43:44] Art Bell:  
 Yes.
@@ -2300,10 +2306,10 @@ Really? That's interesting. I almost find it impossible not to agree. Element 92
 Once again, Dr. Shostak, and we're talking about this is really interesting. I'm really surprised. I take it you are at least familiar with Dr. Michio Kaku, right?
 
 [02:14:26] Seth Shostak:  
-Yes.
+Yes. Uh-huh.
 
 [02:14:26] Art Bell:  
-Uh-huh. Probably have heard him on the air.
+Probably have heard him on the air.
 
 [02:14:28] Seth Shostak:  
 I've actually met him.

@@ -328,10 +328,10 @@ Exactly. So it was a radio signal without any message, if you will. But only bec
 Okay. So then, to sum up, other than that great excitement, and of course the Wow signal, which you kind of dismissed, there's been nothing in all these years in all these planetary systems we pointed at nothing.
 
 [00:32:05] Seth Shostak:  
-That's right. That is correct. And some people think that's you know significant. They think, well, you know, you guys have had plenty of time to do this.
+That's right. That is correct. And some people think that's you know significant. They think, well, you know, you guys have had plenty of time to do this. After all-
 
 [00:32:13] Art Bell:  
-After all, even you were one of them. I remember you telling me, and I'm sure you remember it. You said if we don't get a signal, and I forget what it was, the next 5 years, 10 years, something like that, we're going to have to start thinking there may not be one to get.
+Even you were one of them. I remember you telling me, and I'm sure you remember it. You said if we don't get a signal, and I forget what it was, the next 5 years, 10 years, something like that, we're going to have to start thinking there may not be one to get.
 
 [00:32:29] Seth Shostak:  
 Well, I don't quite remember that that way, Art.
@@ -1906,7 +1906,13 @@ I am in Chicago, bearing the noise and having flyover surveillance currently goi
 Ah, don't we all?
 
 [02:05:54] Caller 15 (Twala):  
-Oh, it's kind of crazy. I can email you, so I'll get to that. Okay. But for Seth, you know, living next to the airport, there's been a lot of different things flying over the bat. You know, let me see.
+Oh, it's kind of crazy. I can email you, so I'll get to that.
+
+[02:05:58] Art Bell:  
+Okay.
+
+[02:05:58] Caller 15 (Twala):  
+But for Seth, you know, living next to the airport, there's been a lot of different things flying over the bat. You know, let me see.
 
 [02:06:09] Art Bell:  
 Mostly airplanes, right?

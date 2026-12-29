@@ -1435,10 +1435,16 @@ Ah, but as we understand conventionally, understand heaven. Ah, flitting about a
 No, no, it's not quite like that.
 
 [01:51:36] Art Bell:  
-So it's kind of like everything we understand or believe to be true. Many out there simply ain't so.
+So it's kind of like everything we understand or believe to be true. Many out there
+
+[01:51:41] Alex Collier:  
+Mm-hmm.
+
+[01:51:42] Art Bell:  
+Simply ain't so.
 
 [01:51:44] Alex Collier:  
-It ain't so. We have been led in a whole other direction to keep us stuck, because there are some races that have a lot of trouble with us evolving to our full potential.
+It ain't so. We have been led in a whole other direction to keep us stuck, because there are some races, Art, that have a lot of trouble with us evolving to our full potential.
 
 [01:52:02] Art Bell:  
 All right, here's something for you.
@@ -1651,9 +1657,15 @@ All right. One of the things that can change, and you're right, everything are y
 There are none.
 
 [02:11:12] Art Bell:  
-But you do mention something about discoveries that, in all probability, staying with you here, will be made in the next decade, 10 years. What do you see ahead? Just immediately ahead, 10 years.
+But you do mention something about discoveries that, in all probability, staying with you here, will be made in the next decade, 10 years.
 
-[02:11:33] Alex Collier:  
+[02:11:23] Alex Collier:  
+Yes, sir.
+
+[02:11:24] Art Bell:  
+What do you see ahead? Just immediately ahead, 10 years.
+
+[02:11:27] Alex Collier:  
 Okay. According to the Andromedans, these are the highest probabilities of things that are going to occur in the next 10 years. Now, I gave this information in 1994, and some of these things that I'm going to read have come about. For example, between June and October of 2003, there is a strong probability that we will wake up one morning and the moon will no longer be there.
 
 [02:12:03] Art Bell:  
@@ -2242,10 +2254,10 @@ Okay, back now to my guest, Alex Collier. And Alex, you wanted to read something
 All right, sir. I wanted to read something that Morenae had said to me, and this is what it is. That what is and what is desired must be identical if one is to be happy. It is also necessary for a man to continue his self-examination, to observe what he is and what he is becoming. This is freedom, when you can be totally objective with yourself, in whatever direction your total experience leads, you are free from the restrictions of a predetermined truth. To be free is to be centered, and have the ability to recover your balance, even in the midst of action. A free man knows where he stands and what he stands for. This is a free man and a leader. A free man's mind and his state of consciousness create a climate of openness in his life, which gives him not only stability, but flexibility and endurance.
 
 [02:45:41] Art Bell:  
-All right, excellent. That sage wisdom, wherever it came from. Good.
+All right, excellent. That sage wisdom, wherever it came from.
 
 [02:45:48] Alex Collier:  
-Morenae.
+It was Morenae.
 
 [02:45:49] Art Bell:  
 First-time caller line. You're on the air with Alex Collier. Hi.

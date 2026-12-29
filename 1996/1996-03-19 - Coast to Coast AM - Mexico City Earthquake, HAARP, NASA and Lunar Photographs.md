@@ -761,7 +761,7 @@ Andy.
 Yes, very different.
 
 [00:58:23] Caller 12:  
-And I was wondering, have you been able to talk to Richard Hoagland privately about this conference? he's going to have
+And I was wondering, have you been able to talk to Richard Hoagland privately about this conference he's going to have?
 
 [00:58:31] Art Bell:  
 Yesterday. Yes.
@@ -2664,10 +2664,7 @@ All right?
 But I'm- Well, thank you.
 
 [02:33:10] Art Bell:  
-Thank you for the call.
-
-[02:33:12] Art Bell:  
-Obviously new to talk radio and new to this program. That's fine. Glad to have you. I guess we catch people for all kinds of strange reasons, and they're all fine with me. West of the Rockies, you're on the air. Hi.
+Thank you for the call. Obviously new to talk radio and new to this program. That's fine. Glad to have you. I guess we catch people for all kinds of strange reasons, and they're all fine with me. West of the Rockies, you're on the air. Hi.
 
 [02:33:28] Caller 40:  
 Good morning.

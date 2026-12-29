@@ -1125,7 +1125,13 @@ Hello there.
 Jason from Canada.
 
 [02:31:46] Art Bell:  
-Okay, kind of a bad cell phone there, buddy, but give it a shot.
+Okay,
+
+[02:31:47] Caller 21 (Jason):  
+Hello?
+
+[02:31:47] Art Bell:  
+kind of a bad cell phone there, buddy, but give it a shot.
 
 [02:31:51] Caller 21 (Jason):  
 Can you hear me?

@@ -244,11 +244,20 @@ Yeah. With thunder and lightning and all the work, good work, good stuff.
 [00:26:15] Art Bell:  
 Thunder and lightning.
 
+[00:26:16] Caller 2 (Tyler):  
+Yeah.
+
 [00:26:16] Art Bell:  
-Where do you say you were in Wichita, Kansas?
+Where'd you say you were?
+
+[00:26:17] Caller 2 (Tyler):  
+In Wichita, Kansas.
+
+[00:26:19] Art Bell:  
+Wichita. Hmm.
 
 [00:26:19] Caller 2 (Tyler):  
-Wichita. Yeah.
+Yeah.
 
 [00:26:21] Art Bell:  
 We better get ready, my friend. Our weather is really quickly changing. I don't know. You know, I don't know how it's going to come out when the shuffle is complete. But I can tell you, the dice are already rolling in the hand here.
@@ -952,10 +961,16 @@ And, and so that, that tends- so in a way it's back to the future in an unstable
 So the instability experience after 9/11 would be like nothing compared to a rapid climate change.
 
 [01:06:01] Eugene Linden:  
-Absolutely, absolutely. Because everything else, or you know, a lot of other things change, but a lot of things remain the same. But when you think of how much is the effects of climate change, just in terms of water, if we have a shift in the rain belt, and that would happen in unpredictable ways, certain areas that are bread baskets might suffer, and other areas might gain. The tropics are probably going to have a deficit of moisture, and in fact, some predictions suggest that Mexico might suffer a 40% drop in rainfall as climate. Just think, 1 million people are coming off the land every year anyway in Mexico because of desertification.
+Absolutely, absolutely. Because everything else, or you know, a lot of other things change, but a lot of things remain the same. But when you think of how much is the effects of climate change, just in terms of water, if we have a shift in the rain belt, and that would happen in unpredictable ways, certain areas that are bread baskets might suffer, and other areas might gain. The tropics are probably going to have a deficit of moisture, and in fact, some predictions suggest that Mexico might suffer a 40% drop in rainfall as climate. Just think, 1 million people are coming off the land every year anyway in Mexico
+
+[01:06:47] Art Bell:  
+Right.
+
+[01:06:47] Eugene Linden:  
+Because of desertification.
 
 [01:06:48] Art Bell:  
-That's correct. Yes,
+That's correct. Yes.
 
 [01:06:49] Eugene Linden:  
 That number would rise dramatically. Where are they going to go? They're not going to be going to the Mexican cities, which are already saturated.

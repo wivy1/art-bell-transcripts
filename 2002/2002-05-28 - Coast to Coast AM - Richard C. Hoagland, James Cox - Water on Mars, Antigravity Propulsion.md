@@ -890,7 +890,19 @@ That's not exactly correct. It does not alter the gravitational field at all.
 Well, how does it support you in midair? How could it theoretically support in midair?
 
 [00:43:12] James Cox:  
-Basically, it uses centrifugal force. Centrifugal force occurs when you take a ball on the end of a string and rotate it. Right. There's a tension. Right. In the string.
+Basically, it uses centrifugal force. Centrifugal force occurs when you take a ball on the end of a string and rotate it.
+
+[00:43:22] Art Bell:  
+Right.
+
+[00:43:22] James Cox:  
+There's a tension
+
+[00:43:24] Art Bell:  
+Right. That's right.
+
+[00:43:24] James Cox:  
+in the string.
 
 [00:43:25] Art Bell:  
 That's right.
@@ -1244,7 +1256,13 @@ Well, the ground testing, you know, in the field of engineering, rocket propulsi
 You're talking about the Moller Skycar, right?
 
 [01:01:16] James Cox:  
-Yes. Oh, yes. Although he's been 30 years, and of course he's a professor in mechanical engineering, so
+Yes.
+
+[01:01:16] Art Bell:  
+Yeah. Oh, yes. I've interviewed him.
+
+[01:01:17] James Cox:  
+Although he spent 30 years, and of course he's a professor in mechanical engineering, so
 
 [01:01:23] Art Bell:  
 I understand he's testing right now.
@@ -3146,7 +3164,16 @@ You could basically use you could use an ultralight or glider. This way, you hav
 Yeah, that's a good idea, and it could also be remote. One of the applications I'm thinking of for the backpack is a remote-operated device that could be used to carry loads around without a passenger being on it.
 
 [02:22:39] Caller 5 (Robert):  
-That's right. Well, you want to be place safe first. So yeah, with the glider, you have a certain linear trajectory to deal with, and you could work with the horizontal and vertical. Right. So there'd be no person on it; it would just be free gliding.
+That's right. Well, you want to play safe first. So
+
+[02:22:41] James Cox:  
+Yeah.
+
+[02:22:42] Caller 5 (Robert):  
+With the glider, you have a certain linear trajectory to deal with, and you could work with the horizontal and the vertical.
+
+[02:22:46] James Cox:  
+Right. So there'd be no person on it; it would just be free gliding.
 
 [02:22:50] Art Bell:  
 That's a pretty interesting suggestion.

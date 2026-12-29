@@ -380,7 +380,13 @@ And then you're busted for 20-something cigarettes.
 Coming home, coming back to Indonesia to go back to where I live in America.
 
 [00:33:47] Art Bell:  
-I got it. Yeah. All right. I got it. Thank you. That's a good one. You're dealing with homicides and stuff like that in Indonesia. You make it out and get busted for 20-something cigarettes in Singapore. Yikes. Ridiculous. Let's go to our Scot-Free line, and I think you're on the air. Hello.
+I got it.
+
+[00:33:47] Caller 4 (James):  
+So yeah.
+
+[00:33:48] Art Bell:  
+Yep. All right. I got it. Thank you. That's a good one. You're dealing with homicides and stuff like that in Indonesia. You make it out and get busted for 20-something cigarettes in Singapore. Yikes. Ridiculous. Let's go to our Scot-Free line, and I think you're on the air. Hello.
 
 [00:34:11] Caller 5:  
 Well, I hope I'm on the air. That me, Art?
@@ -1961,7 +1967,7 @@ If she wants it, if she wants you, I mean, it's great that you made a proposal o
 Of course she does.
 
 [01:44:48] Art Bell:  
-Has she heard?
+Has she heard you?
 
 [01:44:48] J.C. Webster:  
 She wants.

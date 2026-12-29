@@ -434,7 +434,13 @@ They call it the Stockholm syndrome.
 Exactly, exactly, and so the mind is a very, very powerful tool, and we can use it as either healer or slayer, and each of us has to take responsibility for how we direct it, and hopefully we do not fall in the hands of someone that operates at such a low level.
 
 [00:41:52] Art Bell:  
-Are there many people in your field, or even any? And I certainly don't want names. Thanks. Who you would consider to be less than ethical in the way they practice?
+Are there many people in your field, or even any? And I certainly don't want names.
+
+[00:41:58] Elaine Stevens:  
+Thanks.
+
+[00:41:59] Art Bell:  
+Who you would consider to be less than ethical in the way they practice?
 
 [00:42:07] Elaine Stevens:  
 Ah, I think that there are people who use hypnosis as a power tool, who do not really communicate accurately how the tool works and does not explain to their client or subject that it is the subject's mind that is being worked with, with techniques that the hypnotist knows. And any changes that are effected, if you go to a hypnotist to stop smoking, the hypnotist it can't, it can't lock you in a closet and keep you there to keep you from smoking. The suggestions are planted in your mind, and you then act on those suggestions. So I think that I think the probably the thing that I see.
@@ -1634,13 +1640,37 @@ That's it. I remember that.
 Very good movie. I was going to talk about this past life regression. I've done a couple of things in reference that you were talking about mirrors, and I don't know if you were talking about candles, and there's a thing that you can do with a mirror next to you, and you stare at the candle, and you keep your eyes open for about 45 minutes, and in that, I started to fall asleep. But before I did, I saw an old Chinese man. I also did hypnotherapy with a man named Sontag. I don't know if you're familiar with him. And in that, I saw myself as an African chief. Now the strict strange thing with many wives, and the strange thing about that, I went to Bombay about a year later, and I saw a man by the name of, he's called the Shadow Reader, and what he is, he's a direct descendant of Brahmoo, who lived at the time of Krishna, and what he does is he measures your shadow, and in that he saw that my past two lives, I was an African chief with 300 wives.
 
 [01:40:09] Art Bell:  
-Oh, you know, here we go. Now, see, this is a perfect example of what I was just talking about: an African chief, not, not, not one of the tribe, but the chief with 300 wives. Yeah. Now, to me, this sounds more like fantasy than it does a real past life.
+Oh, you know, here we go. Now, see, this is a perfect example of what I was just talking about: an African chief, not, not, not one of the tribe, but the chief with 300 wives.
+
+[01:40:19] Caller 6:  
+Yeah.
+
+[01:40:19] Art Bell:  
+Now, to me, this sounds more like fantasy than it does a real past life.
 
 [01:40:25] Caller 6:  
-Could I say one thing though, Arthur? I had seen this a year before when I was out in California, and I went to a man in Bombay, and I never said anything to this man before. He was a Hindu, yeah, and he said exactly the same thing. That that was the interesting part of this.
+Could I say one thing though, Art?
 
-[01:40:39] Art Bell:  
-That is interesting.
+[01:40:26] Art Bell:  
+Yeah, sure.
+
+[01:40:26] Caller 6:  
+I had seen this a year before when I was out in California,
+
+[01:40:30] Art Bell:  
+Uh-huh.
+
+[01:40:30] Caller 6:  
+And I went to a man in Bombay, and I never said anything to this man before. He was a Hindu.
+
+[01:40:35] Art Bell:  
+Yeah.
+
+[01:40:35] Caller 6:  
+And he said exactly the same thing. That was the interesting part of this.
+
+[01:40:38] Art Bell:  
+Well, that is interesting.
 
 [01:40:40] Caller 6:  
 Of all the past lives, who would ever think of anything like that?

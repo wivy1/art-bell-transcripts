@@ -1898,10 +1898,10 @@ Finland.
 Yes.
 
 [02:02:48] Art Bell:  
-Finland and the anti-grav experiments. Finland. Yes.
+Finland and the anti-grav experiments. Finland.
 
 [02:02:52] Richard C. Hoagland:  
-Yes.
+Yes. Yes.
 
 [02:02:53] Art Bell:  
 So you're connecting all of this.
@@ -2039,7 +2039,13 @@ Well, I'm beginning to get quite a few from amateur astronomers now that it's cl
 All right. Well, but to the naked, in other words, do you have to have really good seeing? Do you have to have really great desert viewing? Because is this close in around the nucleus? Which it would be. In other words, what's missing from this data is the scale of the pictures and the size in miles or in arc seconds or whatever of the individual fragments and how far apart they are. So maybe not every telescope can at that moment have seen it, but as it gets closer, remember, closest approach to Earth is on the 22nd.
 
 [02:09:19] Art Bell:  
-Right. 22nd, 23rd. Right.
+Right.
+
+[02:09:19] Richard C. Hoagland:  
+22nd, 23rd.
+
+[02:09:20] Art Bell:  
+Right.
 
 [02:09:20] Richard C. Hoagland:  
 To Earth, that's in a couple of days. So now, this week and next week, we should get our best views, and this fragmentation will get better. They can never come back together. All right. So it can only get better. If it's fragmenting, it will be obvious to everybody another week.
@@ -2069,7 +2075,13 @@ Okay, guys, you're sharp tonight. All right. Where were we?
 Ah, well, we were talking about Hale-Bopp.
 
 [02:13:17] Richard C. Hoagland:  
-We were approaching the proof. First, the first level of proof.
+We were approaching the proof. First,
+
+[02:13:19] Art Bell:  
+Yes.
+
+[02:13:19] Richard C. Hoagland:  
+The first level of proof. All right.
 
 [02:13:20] Art Bell:  
 Yes, sir. Please.
@@ -3395,10 +3407,16 @@ Kind of curious, how does a store tie in with all of this?
 Well, we just explained that there's some kind of connection point for the old navy, which is when the water covered the planet from a previous time. About right, Richard?
 
 [03:26:27] Richard C. Hoagland:  
-Yeah, yeah. See. And the navy guys were the ones that survived and preserved this core of civilization to rebuild in the next cycle. Now that does not mean that every employee of the Old Navy stores knows what's going on. All it takes is one person to be the contact point, and what you've done quietly. In other words, look, you've seen enough John Wayne movies to know that when the balloon goes up, you get the phone call and you report in. Right.
+Yeah, yeah. See. And the navy guys were the ones that survived and preserved this core of civilization to rebuild in the next cycle. Now that does not mean that every employee of the Old Navy stores knows what's going on. All it takes is one person to be the contact point, and what you've done quietly. In other words, look, you've seen enough John Wayne movies to know that when the balloon goes up,
+
+[03:26:51] Art Bell:  
+Sure.
+
+[03:26:51] Richard C. Hoagland:  
+You get the phone call and you report in. All right?
 
 [03:26:53] Art Bell:  
-And what are you expecting, best case, to occur? You walk in, you say you're there for the meeting.
+Right, I mean, what are you expecting, best case, to occur? You walk in, you say you're there for the meeting.
 
 [03:26:58] Richard C. Hoagland:  
 There'll be a lot of bewildered people. There'll also be somebody that after the fourth or fifth or tenth person comes in and you know says, "Where's the meeting?" and holds up a tetrahedron or a hyperdimensional you know equilateral triangle, they begin to realize that they've been found out and they then do something. And they don't do it to you; they do it behind the scenes. But what it will do is result in phone calls or faxes or something to us because we have back channels into certain people that I can't divulge right now. And this is the thing you can do, you the American people, to help us get the kind of meetings we need to get to the next level of this. And if nothing's going on, nothing will happen. You can just get a nice plaid shirt for $16.50.

@@ -2109,7 +2109,13 @@ Oh, okay, good. And so, on the website, you can go and you can compare number th
 That's correct. Yes.
 
 [02:28:04] Art Bell:  
-And hear the raw recording. Number fourteen.
+And hear the raw recording.
+
+[02:28:07] Brendan Cook:  
+Mm-hmm.
+
+[02:28:09] Art Bell:  
+Number fourteen.
 
 [02:28:10] Barbara McBeath:  
 All right. This one, you're going to hear Brendan say, "All right, let's go on," and then I say, "You think that'll be all right?" And Brendan says, "Yeah, that'll be fine." And then this voice came in and says, "It will be for us."
@@ -2817,10 +2823,16 @@ Sure.
 And I'm kind of a religious person myself, and I agree with you on the fact that you said you find it hard to believe that God would let a mental person stick around as an insane person in another lifetime.
 
 [02:52:48] Art Bell:  
-I do, but I don't know God's mind, so. No.
+I do,
+
+[02:52:48] Caller 15:  
+And I-
+
+[02:52:48] Art Bell:  
+but I don't know God's mind, so-
 
 [02:52:50] Caller 15:  
-I know, but I agree with you, and I think you know what we're hearing is perhaps like I was like there was a theory that when you die, that you relive your sins, and perhaps like what we're hearing is, and somehow we get connected to the other world, and we are hearing someone reliving their sins and seeing what they did in another life, like so. For instance, the woman that that we hear is, "I'm working." Perhaps we're seeing or hearing what we're hearing her telling her husband that she was working, whereas in fact she was doing some like committing a sin or like a sin of adultery or something in her life, and we're actually hearing what like hearing what she's reliving in her next life.
+No, I know, but I agree with you, and I think you know what we're hearing is perhaps like I was like there was a theory that when you die, that you relive your sins, and perhaps like what we're hearing is, and somehow we get connected to the other world, and we are hearing someone reliving their sins and seeing what they did in another life, like so. For instance, the woman that that we hear is, "I'm working." Perhaps we're seeing or hearing what we're hearing her telling her husband that she was working, whereas in fact she was doing some like committing a sin or like a sin of adultery or something in her life, and we're actually hearing what like hearing what she's reliving in her next life.
 
 [02:53:46] Art Bell:  
 Got it.

@@ -1301,7 +1301,19 @@ Yeah, Jim had a bad day. But again, I'm not going to be pinned on this, Art. I'm
 Okay.
 
 [02:30:25] Stephen Bassett:  
-He goes after Jim Marrs. Now Jim Marrs has written a response to that, and he basically takes Mr. Ortega and he shreds him up into tiny little pieces of meat. Good. You know that are justified for like a shrimp salad or something.
+He goes after Jim Marrs. Now Jim Marrs has written a response to that, and he basically takes Mr. Ortega and he shreds him up into tiny little pieces of meat.
+
+[02:30:33] Art Bell:  
+Good.
+
+[02:30:33] Stephen Bassett:  
+You know, that are, that are, that are justified for like a
+
+[02:30:34] Art Bell:  
+Yeah.
+
+[02:30:34] Stephen Bassett:  
+shrimp salad or something.
 
 [02:30:35] Art Bell:  
 That's good.

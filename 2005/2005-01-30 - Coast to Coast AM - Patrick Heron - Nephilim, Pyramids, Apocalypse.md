@@ -221,7 +221,13 @@ Anyway, listen, I imagine you got a large response about the your first guest la
 Oh yes.
 
 [00:30:27] Caller 4 (Stan):  
-Well, you know, I just like to ask why people like this never mention the tyrants that we seem to overthrow. How come they never say they're going to get whacked? Isn't that? Aren't going to be earthquakes because of them?
+Well, you know, I just like to ask why people like this never mention the tyrants that we seem to overthrow. How come they never say they're going to get whacked?
+
+[00:30:36] Art Bell:  
+Isn't that a- Isn't that a-
+
+[00:30:36] Caller 4 (Stan):  
+Aren't going to be earthquakes because of them, you know?
 
 [00:30:39] Art Bell:  
 Isn't that a good point? I mean, the Saddam Husseins, the leaders of Cambodia, where the killing fields were, yes. Why not name some of those? Why is it always the U.S. and its policies?
@@ -640,11 +646,14 @@ You might, but one other question, if I might, and that is, what do you believe 
 [00:56:48] Patrick Heron:  
 Well, now that is the conundrum, the enigma, and the riddle we're trying to figure out.
 
+[00:56:53] Art Bell:  
+All right.
+
 [00:56:54] Patrick Heron:  
 I'll just jump forward for a second, if I may.
 
 [00:56:56] Art Bell:  
-Sure.
+Sure. Sure.
 
 [00:56:57] Patrick Heron:  
 The first half of my book is a thesis on the Nephilim, and in the second half of my book, I go into the Apocalypse, the Book of Revelation, and I provide a summary of the prophecies of the Book of Revelation and of the signs we are told would precede the Apocalypse.
@@ -1331,7 +1340,13 @@ But it's giving the overall picture. What we spoke of earlier with the wars, fam
 But in terms of the timing being ahead of, just ahead of these events.
 
 [02:19:57] Patrick Heron:  
-Well, there's no timing for the rapture, but we're giving the broad outlook, the broad brushstrokes of the end time scenario, and that's what we're seeing now. The Jews are back in Israel. Everything is placed. The writing is on the wall. So whether that's one year, five years, or 25 years, I don't know. I believe it's going to happen in my lifetime.
+Well, there's no timing for the rapture, but-
+
+[02:19:59] Art Bell:  
+Yeah.
+
+[02:19:59] Patrick Heron:  
+We're giving the broad outlook, the broad brushstrokes of the end time scenario, and that's what we're seeing now. The Jews are back in Israel. Everything is placed. The writing is on the wall. So whether that's one year, five years, or 25 years, I don't know. I believe it's going to happen in my lifetime.
 
 [02:20:16] Art Bell:  
 Okay.

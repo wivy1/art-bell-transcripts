@@ -185,13 +185,19 @@ Okay, Richard, you did make a definitive statement about Paul being the hoaxer a
 Yeah, well, I'll lay out what the we all know what the evidence is.
 
 [00:11:54] Paul Dore:  
-What evidence? What evidence?
+What evidence?
+
+[00:11:54] Richard C. Hoagland:  
+A lot of this has been based-
+
+[00:11:55] Paul Dore:  
+Say it. What evidence?
 
 [00:11:56] Art Bell:  
 Yeah, let's get to that. What is?
 
 [00:11:57] Richard C. Hoagland:  
-A lot of this has been based on innuendo finger pointing. If you go to Mr. Dore's website, you will see a litany of people that are quote supposed to have done this. Hoaxers. By the way-
+A lot of this has been based on innuendo and finger pointing. If you go to Mr. Dore's website, you will see a litany of people that are quote supposed to have done this. Hoaxers. By the way-
 
 [00:12:08] Paul Dore:  
 Oh, that's hard proof. Where's your evidence? Where's the hard proof?
@@ -1489,8 +1495,17 @@ Boy, I'll tell you, if it was, somebody went to an awful lot of trouble with pri
 [01:01:48] Paul Dore:  
 Yeah, it's quite crude though, because if it was being done with a lot of trouble, they forgot the fact that
 
+[01:01:53] Richard C. Hoagland:  
+Mr. Dore, who, who bene-
+
 [01:01:55] Art Bell:  
-Richard, let him finish. Let him finish, Richard.
+Richard, let him-
+
+[01:01:56] Paul Dore:  
+Oh, you interrupted me again.
+
+[01:01:56] Art Bell:  
+Let him finish, Richard.
 
 [01:02:00] Paul Dore:  
 If it was done from the UK, then the messages that were sent one would have spellings which are using UK spellings, and two would have dates which are day, day, month, month, year, year, month year year, which they didn't. They were all in American style, so that's a giveaway straight away. So it's crude. I could have done a better job myself if I wanted to do it.
@@ -1823,10 +1838,10 @@ All right. Look, I don't want this to degenerate in the last moments back to whe
 No, that's all I ask is that my name get removed, and or
 
 [01:13:40] Art Bell:  
-Probably, Paul, your name is never going to be as you wished it removed from connection with this whole.
+Probably, Paul, your name is never going to be as you wished it removed from connection with this hoax.
 
-[01:13:49] Paul Dore:  
-Granted, he's not going to remove my name, but to put such details of the fact that my wife's name's Helen into the story that the cars etc that were seen can't be in the UK. You know all these truthful things.
+[01:13:48] Paul Dore:  
+No, okay. All right, granted, he's not going to remove my name, but to put such details of the fact that my wife's name's Helen into the story that the cars etc that were seen can't be in the UK. You know all these truthful things.
 
 [01:14:04] Art Bell:  
 Okay, Richard.

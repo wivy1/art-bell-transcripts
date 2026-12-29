@@ -531,6 +531,9 @@ I'm not sure whether anybody's thought about this, but I would like to ask Dr. B
 [01:00:27] Richard Berendzen:  
 Well, that's certainly been an interesting hypothesis. It's one that Stephen Hawking in England has written about. It would require extraordinary conditions, and the only time we know of that those kind of extraordinary conditions to have caused such a thing would have been during the Big Bang itself.
 
+[01:00:44] Art Bell:  
+Mm-hmm.
+
 [01:00:44] Richard Berendzen:  
 And so Hawking has done the computations, and others have too, which has suggested that given the exceptional blast of radiation that we think occurred then, in theory there could be very miniature black holes, which would be tiny things, not the mass of a star, but much, much smaller. So far, none have been found, but they're fascinating to think about because they could be anywhere. They could be floating right through our own Earth.
 
@@ -1097,7 +1100,13 @@ Hi, Jerry.
 Yeah, Doctor, you just hit just about on the question I was going to ask. Why don't we take when we know some of these asteroids and these comets are coming by in our close in our proximity? Why don't we hitch a ride on these asteroids or comets with a beeping device or some type of sensor device that can send back data to the United States to the world to us here on their travels?
 
 [01:45:56] Richard Berendzen:  
-Actually, that's a that's a really a very good point, Jerry. And indeed, we intend to do that. And one of the things which is on the drawing board to do early in the next century is to send a craft. Think about this; it's really the stuff of romance to fly alongside a comet. A comet, as you know, is this iceberg which is in orbit around the sun. And as it approaches the sun, it begins to defrost and forms this long filamentary tail, which can stretch tens of millions of miles. Well, we flew through Halley's Comet in 1986, or rather, the Europeans did. But this would give us a case, a chance, actually, to fly along with it throughout its entire course. We have just not yet studied very well these near Earth passing objects, and we really should because it's a terrific opportunity, and they could be life threatening as well as life giving. Some of the organic material in your body came from comets that fell on Earth, and the next time you get a drink of water, ask yourself where did the water come from, and you say, well, it came from the reservoir. Yeah, and where did it come from? Well, it came from the rain, and where did it come from? What came from volcanoes that blew it out of the center of the Earth? But where did it come from? Well, we think about. You know, like much of it, in fact, came from comets falling on Earth,
+Actually, that's a that's a really a very good point, Jerry. And indeed, we intend to do that. And one of the things which is on the drawing board to do early in the next century is to send a craft. Think about this; it's really the stuff of romance to fly alongside a comet. A comet, as you know, is this iceberg which is in orbit around the sun. And as it approaches the sun, it begins to defrost and forms this long filamentary tail, which can stretch tens of millions of miles. Well, we flew through Halley's Comet in 1986, or rather, the Europeans did. But this would give us a case, a chance, actually, to fly along with it throughout its entire course. We have just not yet studied very well these near Earth passing objects, and we really should because it's a terrific opportunity, and they could be life threatening as well as life giving. Some of the organic material in your body came from comets that fell on Earth, and the next time you get a drink of water, ask yourself where did the water come from, and you say, well, it came from the reservoir. Yeah, and where did it come from? Well, it came from the rain, and where did it come from? What came from volcanoes that blew it out of the center of the Earth? But where did it come from? Well, we think- we think about-
+
+[01:47:05] Caller 5 (Jerry):  
+But I- I'm talking like, you know, like comets and stuff.
+
+[01:47:07] Richard Berendzen:  
+We think that much of it, in fact, came from comets falling on Earth.
 
 [01:47:11] Caller 5 (Jerry):  
 Like like the comet that they just found. They didn't know where it came from, or comets that we know come by every 2,000 years or so. Why not hitch a ride on one of those? Because they go so far out into the solar system, and the data and stuff like that that it could retrieve while traveling and send back that data to Earth.
@@ -1473,10 +1482,16 @@ Sure.
 [02:18:20] Stanton Friedman:  
 Obviously, he's not seeking attention. It's in my gray basket, maybe. Now, I better stress that there is one story about a piece of a crash saucer, which leads me to believe that there are pieces out there. One of the reasons I've approached these with kind of an open mind. There was a pilot at Roswell Army Airfield called Pappy Henderson. He was a World War II pilot. You know, more than 50 missions in Europe and all that stuff, and he was in charge of ferrying supplies to the nuclear weapons test conducted on Operation Crossroads, 1946. Five O Nine was involved in that, so he obviously was highly regarded. He even had to fly the VIPs who were out there for the test. There was a bomb let go underwater and one above the water out there. Nobody killed in these tests, and so Pappy in the early '80s saw an article in a newspaper about a crashed saucer at Roswell. This is because the first book, The Roswell Incident, was already out at a supermarket, and he tells his wife Saffo that you know he'd always wanted to tell her, but this was classified. But since there's an article in a newspaper, obviously some of it's been declassified. He flew some of that wreckage to Wright-Patterson Air Force Base.
 
-[02:19:43] Stanton Friedman:  
+[02:19:43] Art Bell:  
+Right.
+
+[02:19:44] Stanton Friedman:  
 He also mentioned having seen bodies. Now, I his story was known by Len Stringfield, who's dead now. But this was one of 50 stories Len had about crashed saucers. And I managed to locate Pappy's wife. Len wouldn't give me the address to protect her identity, and she told me what he had told her. And she was on the Unsolved Mysteries program in 1989.
 
-[02:20:08] Stanton Friedman:  
+[02:20:08] Art Bell:  
+Mm-hmm.
+
+[02:20:09] Stanton Friedman:  
 After the program, which was only seen by 28 million people, she found out that another old buddy of Pappy's. I mean, I'd already gotten the names of several of his people, and one of them had confirmed as World War II bombardier that Pappy had told them the story. But after the program was on, another one, a dentist, mind you, came forward. He, a mutual friend, and he told Saffo and I talked to him. Not only had Pappy told him the story in 1978 on his honor as a former Navy officer, not to talk about it, which he didn't, but in 1979 he actually handed him a piece of the material, which unfortunately he took back and we haven't been able to find. But when you have a dentist telling you about this and what the material felt like and stuff, as Pappy had a piece, remembering the GI attitudes of World War II, if it moves, grab it.
 
 [02:21:05] Art Bell:  
@@ -1888,11 +1903,15 @@ Because other than the little internet leakage there has been, there certainly h
 That's right. And what I'm saying is, for the locals, people who might know something, somebody who knows somebody who was at the hospital, that sort of thing, or was in the military, the press attitude has been straight, which is all one ever wants. In other words, this is a story like a murder story or a plane crash story or something like that. Witnesses have been spoken to. Here's what they say. There is consistent testimony from a lot of different people independently, and it's been played like a straight news story.
 
 [02:51:08] Art Bell:  
-So the mainstream press there is playing it straight now. If that story were to now be covered here, what kind of play do you think it would get here, or what? Well,
+So the mainstream press there is playing it straight now. If that story were to now be covered here, what kind of play do you think it would get here, or what?
 
-[02:51:18] Stanton Friedman:  
-I'm afraid of what it would turn out to be like. There'd be a brief story that doesn't explain things that would immediately be jumped on by the powerful American press. I'm thinking of how they've treated the Air Force and the GAO with regard to the Roswell story over the last couple of years, where the Washington Post and the New York Times, two outstanding newspapers, have gotten all the data wrong basically because they presume there was nothing to it and they just soak up the Air Force comment. So what I'm hoping will happen is that a major effort will be mounted to go down there. I'm ready to go back. Incidentally, about press, we had this UFO conference down there. You know, right?
+[02:51:17] Stanton Friedman:  
+Well, I'm- I'm afraid of what it would turn out to be like. There'd be a brief story that doesn't explain things that would immediately be jumped on by the powerful American press. I'm thinking of how they've treated the Air Force and the GAO with regard to the Roswell story over the last couple of years, where the Washington Post and the New York Times, two outstanding newspapers, have gotten all the data wrong basically because they presume there was nothing to it and they just soak up the Air Force comment. So what I'm hoping will happen is that a major effort will be mounted to go down there. I'm ready to go back. Incidentally, about press, we had this UFO conference down there, you know?
 
+[02:52:05] Art Bell:  
+Right.
+
+[02:52:05] Stanton Friedman:  
 Front page story on the local paper. Curitiba is a city of well over 1 million now. We're not talking a village.
 
 [02:52:12] Art Bell:  
@@ -2277,7 +2296,7 @@ Great,
 I love it.
 
 [03:12:43] Caller 11 (Clayton):  
-Who knows where that was headed? I guess
+'Cause who knows where that was headed, I guess, but-
 
 [03:12:45] Art Bell:  
 You didn't get a photograph, did you?

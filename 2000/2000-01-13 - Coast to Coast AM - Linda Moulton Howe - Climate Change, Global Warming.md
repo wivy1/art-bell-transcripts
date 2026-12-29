@@ -152,10 +152,10 @@ Well, silica from glass. Some of it leaches out into your body.
 Well, I don't eat glass that frequently, so.
 
 [00:28:39] Caller 1:  
-No, I mean if you drink out of glass containers.
+No, I mean if you drink out of glass containers, you get silica.
 
 [00:28:42] Art Bell:  
-Oh, I see. So a little bit of silica rubs off in whatever liquid is in the glass.
+Oh, oh, I see. So a little bit of silica rubs off in whatever liquid is in the glass.
 
 [00:28:47] Caller 1:  
 Yes.

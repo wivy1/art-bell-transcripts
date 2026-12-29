@@ -2395,7 +2395,7 @@ Nothing came of— yeah, nothing came of that.
 So you never, you never saw this woman, this beautiful-
 
 [01:46:08] Caller 26:  
-No, she, she disappeared from the face of the
+No, she, she disappeared from the face of the earth. So-
 
 [01:46:13] Art Bell:  
 That's some story. All right, sir. I appreciate it. Thank you. That's really something. Yeah. You'll have the rest of your life to regret that. Now you know what he should have done. What he should have done is excused himself into the men's room, and removed the battery from the pager. And then the entire ripple of time might have changed, and right now you might have you might be married to that gorgeous woman, but no. West of the Rockies, you're on the air. Hello. Hello.

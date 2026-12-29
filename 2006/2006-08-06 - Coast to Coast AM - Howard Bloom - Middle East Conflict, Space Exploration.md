@@ -612,13 +612,25 @@ Israel is doing the West's dirty work. The Iranians founded Hezbollah in 1982. T
 Yeah, wouldn't surprise me either.
 
 [00:44:00] Howard Bloom:  
-The Islamic bomb was first tested in 1998. That's almost ten years ago. That's eight years ago. And if and we know that Pakistan is a Sunni country and that Iran is a Shiite country, but the divisions between Shiites and Sunnis are not so big that the two cannot cooperate. It is very difficult to believe that Iran is operating without nuclear weapons at this point.
+The Islamic bomb was first tested in 1998. That's almost ten years ago. That's eight years ago. And if and we know that Pakistan is a Sunni country and that Iran is a Shiite country, but the divisions between Shiites and Sunnis are not so big that the two cannot cooperate. It is very difficult to believe that Iran is operating without nuclear weapons at this point. So Iran-
 
 [00:44:26] Art Bell:  
-So, Iran. Hezbollah has an obvious presence in the government of Lebanon, or at least they did until most of them were taken back down into Israel. Right. Is there a similar presence in Iran in the official government?
+All right. Hezbollah has an obvious presence in the government of Lebanon, or at least they did until most of them were taken back down into Israel.
+
+[00:44:36] Howard Bloom:  
+Right.
+
+[00:44:37] Art Bell:  
+Is there a similar presence in Iran in the official government?
 
 [00:44:43] Howard Bloom:  
-You mean a similar presence of Lebanon in Iran? I mean, basically, this is an Iranian owned and operated operation. Hezbollah. Hezbollah. The there was a debate when Iran was putting its revolutionary constitution together, and one group of secularists said it is important that we say now that we have gained our freedom, that we support the rights of other nations to their freedom as well. But the clerics were the guys who really had the power, and they said absolutely not. This is we have a religion that calls for a one-world government, one world under one God, ruled by one law, and as a consequence, it's absolutely incumbent on us to bring Islam to the entire world. Now, in the case of Hezbollah, Hezbollah has claims; its head claims to have over 12,000 rockets. That's as of approximately 10 days ago. The reason that Israel was forced to cut off all the roads and clover leaves originally, I was horrified by that. Why do you destroy a country's infrastructure for God's sakes? Why do you impoverish people that way?
+You mean a similar presence of Lebanon in Iran? I mean, basically, this is an Iranian owned and operated operation. Hezbollah.
+
+[00:44:49] Art Bell:  
+Right. Right.
+
+[00:44:50] Howard Bloom:  
+Hezbollah, there was a debate when Iran was putting its revolutionary constitution together, and one group of secularists said it is important that we say now that we have gained our freedom, that we support the rights of other nations to their freedom as well. But the clerics were the guys who really had the power, and they said absolutely not. This is we have a religion that calls for a one-world government, one world under one God, ruled by one law, and as a consequence, it's absolutely incumbent on us to bring Islam to the entire world. Now, in the case of Hezbollah, Hezbollah has claims; its head claims to have over 12,000 rockets. That's as of approximately 10 days ago. The reason that Israel was forced to cut off all the roads and clover leaves originally, I was horrified by that. Why do you destroy a country's infrastructure for God's sakes? Why do you impoverish people that way?
 
 [00:45:51] Art Bell:  
 Probably because they were used to transport the rockets you're talking about.
@@ -1057,13 +1069,31 @@ Right?
 Collecting vast amounts of solar energy very efficiently, of course, in space, and then returning it to Earth with microwave.
 
 [01:31:34] Howard Bloom:  
-Which is very similar to what Tesla, who is in the current issue of *After Dark* magazine, was doing - broadcasting microwaves, broadcasting electricity.
+Which is very similar to what Tesla, who is in the current issue of *After Dark* magazine,
+
+[01:31:40] Art Bell:  
+Mm-hmm.
+
+[01:31:41] Howard Bloom:  
+Was doing - broadcasting microwaves,
+
+[01:31:44] Art Bell:  
+Yes.
+
+[01:31:44] Howard Bloom:  
+Broadcasting electricity.
 
 [01:31:45] Art Bell:  
 That's right.
 
 [01:31:46] Howard Bloom:  
-And the conversion rate of that microwaves back to electricity is 78%, which is a very, very high conversion rate.
+And the conversion rate of that microwaves back to electricity is 78%, which is a very,
+
+[01:31:52] Art Bell:  
+Yeah, that's pretty good.
+
+[01:31:52] Howard Bloom:  
+Very high conversion rate.
 
 [01:31:53] Art Bell:  
 Pretty damn good, yes.

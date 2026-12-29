@@ -943,10 +943,13 @@ Hi, Art and Maurice. Thank you for taking my call.
 You bet.
 
 [02:21:56] Caller 2:  
-It's been such a long time since I've heard anyone speak about King Tut, and in the late '70s, I had a vision of King Tut when I was a teenager, and I've never spoken to it about to anyone. And when I heard you speak about it, I had chills, and to the point of almost crying, that King Tut has been reborn, and what you speak of is the correct truth. It's all enlightening.
+It's been such a long time since I've heard anyone speak about King Tut, and in the late '70s, I had a vision of King Tut when I was a teenager, and I've never spoken to it about to anyone. And when I heard you speak about it, I had chills, and to the point of almost crying, that King Tut has been reborn, and what you speak of is the correct truth. It's all enlightening when you think about this.
 
 [02:22:20] Art Bell:  
-Yes, to listen to this is jarring, actually, in a lot of ways. Quite jarring.
+Yes, oh, to listen to this is jarring, actually, in a lot of ways. Quite jarring.
+
+[02:22:27] Caller 2:  
+Um.
 
 [02:22:29] Art Bell:  
 And I- I don't. Again, Maurice, I almost, you know, I use the word religion very loosely here. But when I said, hasn't it become a religion for you? How could you understand all you have explained to us, believe it to be true, and not have it? Allow me the loose use of the word religion as your new religion, as your new entire belief system.
@@ -1279,7 +1282,7 @@ And may I please bar your guest for a moment?
 That's the idea. Go ahead.
 
 [02:47:56] Caller 6 (Linda):  
-Okay, I've got this. Is like unbelievable. My great-grandmother, my grandfather, my father, and my father-in-law, were all born on the 21st of December. I know this is child's play to him, but and then that was all four of them on the 21st of December.
+Okay, I've got- this is like unbelievable. My great-grandmother, my grandfather, my father, and my father-in-law, were all born on the 21st of December. I know this is child's play to him, but and then that was all four of them on the 21st of December.
 
 [02:48:26] Art Bell:  
 Ma'am, we're almost out of time. What were you suggesting by this?
@@ -1330,7 +1333,13 @@ Hey, thank you very much, guys.
 All right, all right, thank you. All right, Maurice, we're about out of time here. You know, where in your collection of work so far that you've written, should people begin? Where's the right place to begin right now?
 
 [02:50:31] Maurice Cotterell:  
-I think the most recent release in the United States, The Terracotta Warriors, which has only been on the market now a few weeks, it contains all of the previous books condensed in the appendices. So by reading that one, they'll be able to catch up on all of the others. Clearly, if they want to learn more about Tutankhamun, they need to look at The Tutankhamun Prophecies. If they want more on the Viracochas of Peru and The Lost Tomb of Viracocha, but by reading The Terracotta Warriors, they'll be able to find a way forward as to which where their interests lie, but The Terracotta Warriors covers everything we've spoken about tonight. The Secret Codes of the Emperor's Army, and it's by Bear & Company. It's a lovely, beautifully presented, beautifully published hardback. One to keep for the future.
+I think the most recent release in the United States, The Terracotta Warriors, which has only been on the market now a few weeks,
+
+[02:50:37] Art Bell:  
+Mm-hmm.
+
+[02:50:38] Maurice Cotterell:  
+it contains all of the previous books condensed in the appendices. So by reading that one, they'll be able to catch up on all of the others. Clearly, if they want to learn more about Tutankhamun, they need to look at The Tutankhamun Prophecies. If they want more on the Viracochas of Peru and The Lost Tomb of Viracocha, but by reading The Terracotta Warriors, they'll be able to find a way forward as to which where their interests lie, but The Terracotta Warriors covers everything we've spoken about tonight. The Secret Codes of the Emperor's Army, and it's by Bear & Company. It's a lovely, beautifully presented, beautifully published hardback. One to keep for the future.
 
 [02:51:17] Art Bell:  
 Are you available to be chatted with on email? Is your email address up there somewhere?

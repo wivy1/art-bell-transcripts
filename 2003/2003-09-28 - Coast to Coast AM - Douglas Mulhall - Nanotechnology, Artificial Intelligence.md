@@ -674,7 +674,13 @@ Well, one area that has been proven to be relatively safe is just using zinc oxi
 What?
 
 [00:59:48] Douglas Mulhall:  
-It becomes invisible. And in fact, today a number of cosmetics manufacturers have already incorporated invisible particles, invisible to the eye, of zinc oxide, and that's what provides the sunscreen in cosmetics now.
+It becomes invisible. And in fact,
+
+[00:59:51] Art Bell:  
+Ah.
+
+[00:59:51] Douglas Mulhall:  
+today a number of cosmetics manufacturers have already incorporated invisible particles, invisible to the eye, of zinc oxide, and that's what provides the sunscreen in cosmetics now.
 
 [01:00:05] Art Bell:  
 Wow.
@@ -887,7 +893,13 @@ What?
 Well, he called it nanobacteria.
 
 [01:21:16] Art Bell:  
-Nanobacteria. Here we go.
+Nanobacteria.
+
+[01:21:18] Douglas Mulhall:  
+Nanobacteria.
+
+[01:21:18] Art Bell:  
+Here we go.
 
 [01:21:21] Douglas Mulhall:  
 Now nanobacteria is not bacteria, and it's not a virus. It's something else. And the reason it's something else is because what is known so far, but its DNA structure suggests that it doesn't have this magic double helix that you hear you've heard about since high school. That is the classic DNA structure for life. But in fact, has a single strand of DNA or something like it that allows it to act like something that's alive, but at a very, very, very small range that actually challenges the definition of life.

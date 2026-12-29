@@ -614,16 +614,22 @@ The first word on the list is Art, and the second word on the list is Bell. It's
 I can see this is going to be fun tonight, John. You have seen that list though.
 
 [00:46:33] John A. Nolan:  
-In actuality, no, I have not. I do not know what the list
+In actuality, no, I have not. I do not know what the list says.
 
 [00:46:36] Art Bell:  
-Says. Really,
+Very-
 
 [00:46:36] John A. Nolan:  
-I do not know how long that list is. Although I would imagine that your it's two pages. It's
+I do not know how long that list is. Although I would imagine that your-
+
+[00:46:41] Art Bell:  
+It's two pages.
+
+[00:46:42] John A. Nolan:  
+That your imagination-
 
 [00:46:43] Art Bell:  
-Two pages of small type. Every keyword you can think of, and the ones you might imagine, of course, like terrorism, bomb, fuse, kilo, on and on. Right.
+It's two pages of small type. Every keyword you can think of, and the ones you might imagine, of course, like terrorism, bomb, fuse, kilo, on and on. Right.
 
 [00:46:56] John A. Nolan:  
 Whack. Snuff.
@@ -1915,13 +1921,16 @@ What the hell?
 I have no idea. They raised it apparently.
 
 [01:47:22] Art Bell:  
-Ho
+Ho ho ho!
 
 [01:47:23] John A. Nolan:  
-Ho ho! They thought they'd make more bucks off it.
+They thought they'd make more bucks off it.
 
-[01:47:25] John A. Nolan:  
-And now, frankly, I haven't looked at them.
+[01:47:25] Art Bell:  
+And now?
+
+[01:47:26] John A. Nolan:  
+Frankly, I haven't looked at them.
 
 [01:47:28] Art Bell:  
 You haven't looked?

@@ -32,6 +32,9 @@ Yeah, I believe it's an energy. It has to have an energy.
 An energy, though, would not- Well, I guess. Does energy have weight, mass?
 
 [00:09:22] Timothy O'Reilly:  
+Well-
+
+[00:09:23] Art Bell:  
 I'm not sure.
 
 [00:09:24] Timothy O'Reilly:  

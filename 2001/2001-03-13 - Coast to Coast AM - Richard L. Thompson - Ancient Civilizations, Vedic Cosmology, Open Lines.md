@@ -121,7 +121,13 @@ How much earlier? I mean, here we're already talking about long before Christ.
 Yeah, well, the indications that I found would put it back around 3,000 B.C. or let's say 2,500 B.C.
 
 [00:11:26] Art Bell:  
-2,500 years before Christ came to Earth. Right, doctor. But that to go along with that, to go along with this advanced scientific knowledge, there would have to be, or you would imagine there would be, an advanced civilization of some sort that would benefit from all of this advanced knowledge that was there then. Wouldn't that make sense?
+2,500 years before Christ came to Earth.
+
+[00:11:30] Richard L. Thompson:  
+Right.
+
+[00:11:31] Art Bell:  
+Doctor, but that- to go along with that, to go along with this advanced scientific knowledge, there would have to be, or you would imagine there would be, an advanced civilization of some sort that would benefit from all of this advanced knowledge that was there then. Wouldn't that make sense?
 
 [00:11:52] Richard L. Thompson:  
 Well, yes. It would seem that knowledge can't exist in a vacuum. People had to have institutions both for doing the research, making measurements, and you know supporting the scientists, and then they would have to have institutions for teaching that knowledge and passing it down, and so forth.
@@ -1256,6 +1262,10 @@ Boy, that's how you do it.
 [01:48:06] Caller 3 (Mike):  
 Okay, Dr. Thompson. Some years ago, I bought a copy of your book, *Vedic Cosmology*.
 
+[01:48:13] Richard L. Thompson:  
+Mm-hmm.
+
+[01:48:14] Caller 3 (Mike):  
 And I want to compliment you on your obvious command of the ancient sources. It appears at that time you were affiliated with the International Society for Krishna Consciousness. And I was wondering if that was still the case.
 
 [01:48:25] Richard L. Thompson:  
@@ -1332,7 +1342,11 @@ And unfortunately, you were untimely interrupted, but you were just fantastic.
 [01:50:56] Art Bell:  
 Thank you.
 
-So they always get us at the most dramatic point, is where we have these incredible occurrences. Anyway, if you have a question,
+[01:50:57] Caller 4 (Christopher):  
+So-
+
+[01:50:57] Art Bell:  
+They always get us at the most dramatic point, is where we have these incredible occurrences. Anyway, if you have a question,
 
 [01:51:04] Caller 4 (Christopher):  
 Absolutely. Okay. Well, as far as the planets affecting, you know, the changes on the Earth, the only thing I'd like to point out, scientists for some time now have had a real fixation on astrology, like it's some kind of you know bad boy, and they've divorced themselves from it, and now they are persecuting it the way they themselves were persecuted a few hundred years ago by religion. Unfortunately, they're overlooking data that is right under their nose.
@@ -1358,7 +1372,13 @@ And even if our civilization stopped today because of something, the people who 
 So that's the point I'd like to make is that we're too arrogant. We think that our civilization. Oh, if we have satellites, that makes us special. But hey, Mir’s falling on our head right now. And if there were satellites up there 10,000 years ago, you think they're still orbiting when gravity is pulling them inexorably in? So that's my point. And I'll bid you good night again.
 
 [01:54:45] Art Bell:  
-All right, thank you very much. It's actually a point well taken. Yeah, well, there could... you know, he just raised a pretty good point. There could have been satellites orbiting the Earth, and they would have long since crashed back and burned up.
+All right, thank you very much. It's actually a point well taken.
+
+[01:54:49] Richard L. Thompson:  
+Yeah, well-
+
+[01:54:50] Art Bell:  
+There could... you know, he just raised a pretty good point. There could have been satellites orbiting the Earth, and they would have long since crashed back and burned up.
 
 [01:54:59] Richard L. Thompson:  
 Yeah, they would have crashed. Yeah, well, the mention of Baalbek is interesting. There you have extremely large stone blocks. Let me see. I forget the dimensions exactly, but I think no one has technology today to move those around, especially through somewhat rugged terrain, which they have there.
@@ -1752,7 +1772,7 @@ I don't believe so. That's not mentioned in this-
 Separate technology. All right.
 
 [02:18:41] Caller 8 (Nick):  
-But it's been going on since 1995. Rice University did the initial research, but now they're getting delivery systems like at Harvard and Stanford, to where they can actually embed this in conventional circuitry. And probably in time, even a lot of that's going to fall by the wayside. You're going to see the quantum computer come out of this, I think.
+blurb, but it's been going on since 1995. Rice University did the initial research, but now they're getting delivery systems like at Harvard and Stanford, to where they can actually embed this in conventional circuitry. And probably in time, even a lot of that's going to fall by the wayside. You're going to see the quantum computer come out of this, I think.
 
 [02:19:01] Art Bell:  
 May well be. I appreciate the call, sir. You may also see, I suppose, the chip they're now talking about. The some call it the soul catcher chip. Others call it something else. But it would be implanted in you. And it would have enough computing power and storage capability, so that at the beginning of your life, it would be implanted. It would register like a video recorder, only better with sight, sounds, feelings, emotions, it would record your entire life, so that somebody could sit down, and play your life back and feel what you felt, experience what you experienced, feel the emotion that you felt, the joy, the sorrow, the passion, everything that you felt, and see everything that you saw. Your life could virtually be sold, a commodity.
@@ -2420,10 +2440,10 @@ Yes.
 I fell asleep. I was on the road all day, and I sat down to listen to it, and I fell asleep. Did you get much response on that?
 
 [02:45:52] Art Bell:  
-I did get some. Yes, it's fascinating. A ghost seems to be, or at least one possibility of a ghost, is that it's a sort of a repetitive loop tape of something that somebody did when they were alive. Well, it also seems to be true that people who are still alive and have left places where they were for a very long time leave the same repetitive tape. Kind of an-
+I did get some. Yes, it's fascinating. A ghost seems to be, or at least one possibility of a ghost, is that it's a sort of a repetitive loop tape of something that somebody did when they were alive. Well, it also seems to be true that people who are still alive and have left places where they were for a very long time leave the same repetitive tape loop-
 
 [02:46:19] Caller 18 (Steve):  
-expectation.
+Kind of an expectation.
 
 [02:46:21] Art Bell:  
 Something or another behind. So that's something it had never even occurred to me to investigate before. But once you open it up, all of a sudden you've got people coming forward saying, "Oh yes, I experienced that."

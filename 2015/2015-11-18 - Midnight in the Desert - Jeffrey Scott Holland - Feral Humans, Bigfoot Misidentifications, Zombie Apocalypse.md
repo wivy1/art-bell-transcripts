@@ -1435,10 +1435,10 @@ Well, I do think what that last caller said was very relevant about antidepressa
 Well, maybe one day we get the alert via radio and television that the apocalypse has begun, and it will turn out to be some sort of drug they're advertising on TV now, in combination with something else, and something else again, and something rising out of the ocean, and all together, it's added up to be the zombie apocalypse. You still there?
 
 [01:37:59] Jeffrey Scott Holland:  
-I am here. I am.
+I am here.
 
 [01:37:59] Art Bell:  
-So you are. So in other words, you agree with that?
+I am. So you are. So in other words, you agree with that?
 
 [01:38:03] Jeffrey Scott Holland:  
 Very much so.
@@ -2274,7 +2274,7 @@ I did indeed. It's a great movie.
 How can you not have? Oh, you say you did?
 
 [02:11:55] Jeffrey Scott Holland:  
-I did.
+I did. Yes.
 
 [02:11:55] Art Bell:  
 Oh, you did. Okay. I was going to say, how could you possibly have missed that with the song you're singing? Hello there, on the first-time caller line, you are on the air.
@@ -2322,7 +2322,7 @@ Hello.
 Hello.
 
 [02:14:26] Caller 21:  
-Yes. Well, just you know, one thing to offer about a zombie apocalypse.
+Yes. Well, I just, you know, one thing to offer about a zombie apocalypse.
 
 [02:14:32] Art Bell:  
 Yes.

@@ -184,7 +184,7 @@ Well, interestingly then, at that first moment, when they said the studies were 
 Well, the NCI admitted in the journal when they published that they did use incompatible agents. They did use tranquilizers in 94% of their patients.
 
 [00:26:09] Art Bell:  
-I've got you there.
+Yeah, I've got you there.
 
 [00:26:10] Joseph Gold:  
 But then they said they don't consider that a flawed study. And that the... You understand? So it was apparent that the deal was with the GAO and the NCI that they would publish this admission and then the GAO would exonerate them. Only what this chief counsel on the subcommittee found, amazingly enough, and he published it in a letter dated just November 5th of this year, just a few weeks ago, was that the person who was in charge of that GAO study apparently was let go from the investigation.

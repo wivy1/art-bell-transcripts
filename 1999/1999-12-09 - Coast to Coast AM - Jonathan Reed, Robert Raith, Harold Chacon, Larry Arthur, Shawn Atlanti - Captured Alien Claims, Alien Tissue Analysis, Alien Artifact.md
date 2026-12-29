@@ -931,7 +931,13 @@ What do you have? Apartments, condos, what?
 No, just single family.
 
 [01:31:38] Art Bell:  
-Oh, single homes. Yes. All right. How did you? When did you hear from the doctor? And how did you learn that something had happened to his house? What? How did that happen?
+Oh, single homes.
+
+[01:31:40] Larry Arthur:  
+Yes.
+
+[01:31:40] Art Bell:  
+All right. How did you? When did you hear from the doctor? And how did you learn that something had happened to his house? What? How did that happen?
 
 [01:31:51] Larry Arthur:  
 Well, he called me and asked if we could meet at the house, and we made arrangements to do that. I went over there.

@@ -140,7 +140,31 @@ We don't think that the shot over the bow has been fired. We, in our estimate, s
 Did that occur?
 
 [00:11:03] Ed Dames:  
-No, I do not believe it occurred because the data that was connected, the technical remote viewing data that was connected with that event, indicated that many, many people would be patently aware of the event when it occurred. That probably meant satellite outages, power outages, and those kinds of things. Right. And that indeed has not happened, even though the flare last week was the disturbance last week was quite serious. Quite serious. It did not. Unless you had been following that, you would not know that something was happening up with the sun.
+No, I do not believe it occurred because the data that was connected, the technical remote viewing data that was connected with that event, indicated that many, many people would be patently aware of the event when it occurred. That probably meant satellite outages, power outages, and those kinds of things.
+
+[00:11:25] Art Bell:  
+Right.
+
+[00:11:25] Ed Dames:  
+And that indeed has not happened,
+
+[00:11:27] Art Bell:  
+Right.
+
+[00:11:27] Ed Dames:  
+even though the flare last week was, was-
+
+[00:11:30] Art Bell:  
+Serious.
+
+[00:11:30] Ed Dames:  
+The disturbance last week was quite serious.
+
+[00:11:32] Art Bell:  
+Quite serious, yeah.
+
+[00:11:32] Ed Dames:  
+It did not. Unless you had been following that, you would not know that something was happening up with the sun.
 
 [00:11:39] Art Bell:  
 Okay. Well, we're now at the end of August and almost the beginning of September. So would that qualify then as a miss in terms of timeline? Do you still believe it's going to occur? Where do you stand on that one?
@@ -1043,7 +1067,13 @@ We haven't seen the nuke yet.
 We haven't seen the nuke yet, and the kill shot hits in here. And my final comment would be.
 
 [01:08:42] Art Bell:  
-No, listen, caller. Yes. I too keep track of this carefully, and the only thing that Ed was wrong about with regard to the sun, maybe, was the precursor event that was supposed to occur. He said by late spring, and that would be followed at a further time by a kill shot. That's what he said.
+No, listen, caller.
+
+[01:08:44] Caller 3 (Todd):  
+Yes.
+
+[01:08:44] Art Bell:  
+I'm- I too keep track of this carefully, and the only thing that Ed was wrong about with regard to the sun, maybe, was the precursor event that was supposed to occur. He said by late spring, and that would be followed at a further time by a kill shot. That's what he said.
 
 [01:09:04] Caller 3 (Todd):  
 I appreciate the correction.
@@ -1984,7 +2014,13 @@ Good morning to you. Where are you, sir?
 Odessa.
 
 [02:01:55] Art Bell:  
-Odessa, Texas. Yes. All right, you're going to have to yell a little bit. You're not too loud. Do you have a question?
+Odessa, Texas.
+
+[02:01:56] Caller 12:  
+Yes.
+
+[02:01:57] Art Bell:  
+All right, you're going to have to yell a little bit. You're not too loud. Do you have a question?
 
 [02:02:00] Caller 12:  
 Yes, I do. Good morning, Major.

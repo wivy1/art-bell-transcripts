@@ -1650,7 +1650,13 @@ I understand, and I just-
 All right.
 
 [01:20:13] Caller 9:  
-It's- I think my love for this country just makes me. I mean, I don't. I don't want to believe something like this. I don't want to believe that I don't have-
+It's- I think, I think my, my, my love for this country just makes me- I mean, I don't, I don't want to believe something like this.
+
+[01:20:19] Art Bell:  
+I, I-
+
+[01:20:19] Caller 9:  
+I don't want to believe that I don't have-
 
 [01:20:20] James Collier:  
 Well, you're going to find out it's true. Especially in Houston, my dear.
@@ -2187,10 +2193,16 @@ Do you have that recorded or documented anywhere?
 Yeah.
 
 [01:38:23] Art Bell:  
-Yeah. You have.
+Yeah? You have, you have Mike Wallace saying-
 
 [01:38:24] James Collier:  
-Yeah. Mike Wallace. Believe me, the story of Mike Wallace is in the book in the lead par. No, no, no. Paragraph in Gaeton Fonzi's story about Brian Ross is in there. He wrote that.
+Yeah. Mike Wa- Believe me, the story of Mike Wallace is in the book in the, the lead par-
+
+[01:38:30] Art Bell:  
+No, no, no, I mean-
+
+[01:38:30] James Collier:  
+Paragraph in Gaeton Fonzi's story about Brian Ross is in there. He wrote that story.
 
 [01:38:34] Art Bell:  
 No, I'm asking whether you have Wallace on videotape or audiotape or any recorded form saying that.

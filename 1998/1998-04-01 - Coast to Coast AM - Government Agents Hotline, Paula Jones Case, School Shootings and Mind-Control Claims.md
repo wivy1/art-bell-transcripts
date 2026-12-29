@@ -385,10 +385,10 @@ Well, I'm glad you made it.
 So am I. I have one question. Something's been bothering me. Relative to your series that you were involved in a while ago, the Dark Skies.
 
 [00:13:47] Art Bell:  
-Oh, NBC's Dark Skies. Yes,
+Oh, NBC's Dark Skies. Yeah.
 
 [00:13:49] Caller 3:  
-Right. I taped 19 of those episodes.
+You're right. I taped 19 of those episodes.
 
 [00:13:53] Art Bell:  
 Yes, sir.
@@ -1639,13 +1639,7 @@ Thank you.
 Thank you. I guess all of you interested had better be aware of tomorrow night on UPN. Oh. They are going to show this Mexican footage. They're claiming all kinds of things. You don't suppose this is some kind of April Fool's thing, do you? On this day, I realize technically it's the second now, but I never really know what to believe or not to believe. But I would say my audience should be aware that UPN at eight and Fox, I guess, at nine or something like that. Check your local listings. Are going to do some heavy-duty stuff, and I'll try and get them get it on tape and be prepared to talk with you about it if it happens tomorrow night. East of the Rockies, you're on the air. Hi.
 
 [01:32:21] Caller 14 (Peter):  
-Yeah.
-
-[01:32:22] Art Bell:  
-Hi.
-
-[01:32:22] Caller 14 (Peter):  
-Hi, Art. My name is Peter. I'm calling from New York.
+Yeah. Hi. Hi, Art. My name is Peter. I'm calling from New York.
 
 [01:32:25] Art Bell:  
 New York, New York.
@@ -2230,13 +2224,25 @@ Okay. Then they started investigating this guy, and they found all this informat
 Yeah.
 
 [02:02:59] Caller 19 (Steve):  
-Okay. I finished this book. I'm a fairly fast reader and stuff, and then I noticed the book was written by a guy, and I can't remember his name, but it might be Herbert Allen Brake or something. His initials were H-A-B, and he was a dog doggone Ph.D.
+Okay. I finished this book. I'm a fairly fast reader and stuff, and then I noticed the book was written by a guy, and I can't remember his name, but it might be Herbert Allen Brake or something. His initials were H-A-B.
+
+[02:03:11] Art Bell:  
+H-A-B. Uh-huh.
+
+[02:03:12] Caller 19 (Steve):  
+And he was a doggone Ph.D.
 
 [02:03:15] Art Bell:  
 Yeah.
 
 [02:03:16] Caller 19 (Steve):  
-Yeah. Well, and it was one of the most jaw-dropping, astounding books I have ever read. And none of your guests have ever mentioned it. I thought it was incredibly well written, a relatively spellbinding story. It was, but the information in it was so credible. And then when you put that against who the author was, it was mind-boggling.
+Yeah.
+
+[02:03:17] Art Bell:  
+Well-
+
+[02:03:17] Caller 19 (Steve):  
+And it was one of the most jaw-dropping, astounding books I have ever read. And none of your guests have ever mentioned it. I thought it was incredibly well written, a relatively spellbinding story. It was, but the information in it was so credible. And then when you put that against who the author was, it was mind-boggling.
 
 [02:03:36] Art Bell:  
 Gave you the chills, huh?

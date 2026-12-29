@@ -1974,10 +1974,10 @@ Well, thank you. Part of the reason I wrote the book was I wanted people to see 
 One more quick question, perhaps. East of the Rockies, you're on air with Candice DeLong, and not a whole lot of time here. Hello.
 
 [02:51:09] Caller 13:  
-Yeah, I would like to ask Candice how she feels about biological attacks. I worry about that-a silent attack being next. Yeah.
+Yeah, I would like to ask Candice how she feels about biological attacks. I worry about that-a silent attack being next.
 
-[02:51:19] Candice DeLong:  
-Well, it's scary. I was reading. There's a book out called I forget the author, but it's called Germs, and it came out right around nine eleven, and in many ways it was very reassuring. You know, for one thing, the delivery system that would be necessary, like, say, if you were going to put a bunch of Ebola or anthrax on a missile. When the missile explodes, you're going to destroy the vast majority, some like 99% of your agent, your chemical or your bi- your biological agent.
+[02:51:18] Candice DeLong:  
+Yeah. Well, it's scary. I was reading. There's a book out called I forget the author, but it's called Germs, and it came out right around nine eleven, and in many ways it was very reassuring. You know, for one thing, the delivery system that would be necessary, like, say, if you were going to put a bunch of Ebola or anthrax on a missile. When the missile explodes, you're going to destroy the vast majority, some like 99% of your agent, your chemical or your bi- your biological agent.
 
 [02:51:54] Art Bell:  
 If it's in a missile, yeah.

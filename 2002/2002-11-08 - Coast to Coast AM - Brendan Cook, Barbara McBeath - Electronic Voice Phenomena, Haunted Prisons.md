@@ -2717,7 +2717,10 @@ Great, just great, all the way around. That's one winning thing. Couldn't there 
 Oh, I was going to say the one, the scariest one that I've heard that you played was the one that says hollow eyes or fake eyes,
 
 [02:40:25] Brendan Cook:  
-Plastic eyes,
+Plastic eyes.
+
+[02:40:26] Art Bell:  
+Plastic eyes.
 
 [02:40:26] Caller 11:  
 Plastic eyes, because that's a sense that they know that their body had that put into them.

@@ -751,7 +751,13 @@ The bottom line-
 You were- first of all, you were in my area and you didn't come to visit me.
 
 [00:53:14] Edward A. Dames:  
-No, no, I'm not coming. I'm not coming empty-handed. We have one more. We have what I'm going to do is give your listeners the exact location of that particular area.
+No, no, no.
+
+[00:53:14] Art Bell:  
+Gold or not.
+
+[00:53:15] Edward A. Dames:  
+I'm not coming. I'm not coming empty-handed. We have one more. We have- what I'm going to do is give- is give your listeners the exact location of that particular area.
 
 [00:53:23] Art Bell:  
 Oh, great! Oh, just great!

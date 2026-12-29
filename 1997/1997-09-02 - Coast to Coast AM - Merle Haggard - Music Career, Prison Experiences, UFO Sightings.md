@@ -608,7 +608,13 @@ It's the same thing as the theory of the Area 51 being the real deal and NASA be
 I've got a picture Area 51 up on my website, the non-existent Area 51. I wonder how long it's going to be able to remain there. But you can see all the buildings, the whole site there. And I'm just you know over the hill from it here. And we have seen some pretty strange things. Have you ever seen a UFO?
 
 [00:55:33] Merle Haggard:  
-Well, I'll tell you what, I'm a pilot. I have a pilot's license. I've been a pilot since 1969. I've flown probably more commercial hours than most people. I've been flying them since about 1963, and one night coming out of Vandenberg Air Force Base, I played there, and we were in a little 206 Cessna, which is a funny little airplane. It's got prop on the front, prop on the back. Huh? And we're flipping trucking along here about 200 miles an hour, and I'm not flying the plane. I've got this guy hired, and I'm laying with my head over against the right-hand door, sleeping. It and uh we've been cleared to come out through that restricted airspace there from Vandenberg because there was no activity in other words we've been cleared to fly through there
+Well, I'll tell you what, I'm a pilot. I have a pilot's license. I've been a pilot since 1969. I've flown probably more commercial hours than most people. I've been flying them since about 1963, and one night coming out of Vandenberg Air Force Base, I played there, and we were in a little 206 Cessna, which is a funny little airplane. It's got prop on the front, prop on the back.
+
+[00:56:06] Art Bell:  
+Huh?
+
+[00:56:07] Merle Haggard:  
+And we're flipping trucking along here about 200 miles an hour, and I'm not flying the plane. I've got this guy hired, and I'm laying with my head over against the right-hand door, sleeping. It and uh we've been cleared to come out through that restricted airspace there from Vandenberg because there was no activity in other words we've been cleared to fly through there
 
 [00:56:38] Art Bell:  
 Sure.
@@ -1691,7 +1697,13 @@ What was that?
 That was called "Sing Me a Sad Song."
 
 [02:21:58] Art Bell:  
-Sing Me a Sad Song. Yeah. In 1962. So. So you've been at it for a little over 30 years then.
+Sing Me a Sad Song.
+
+[02:22:00] Merle Haggard:  
+Yeah.
+
+[02:22:01] Art Bell:  
+In 1962. So. So you've been at it for a little over 30 years then.
 
 [02:22:08] Merle Haggard:  
 Been at it professionally that long.
@@ -2072,7 +2084,13 @@ Yes, I find it also a beautiful rendition in English language, but I agree there
 Well, you must remember that according to the good book, that the you know the Lucifer's still in charge of this part of the universe.
 
 [02:42:16] Art Bell:  
-Well, there's more evidence of that today than ever. Yeah. All right, caller. Thank you.
+Well, there's more evidence of that today than ever.
+
+[02:42:19] Merle Haggard:  
+Yeah.
+
+[02:42:20] Art Bell:  
+All right, caller. Thank you.
 
 [02:42:21] Caller 7:  
 Thank you.

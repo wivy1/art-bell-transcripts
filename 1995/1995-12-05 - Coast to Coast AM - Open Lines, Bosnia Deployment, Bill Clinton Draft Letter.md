@@ -3121,10 +3121,16 @@ This is why that I agree with you. Okay, the camera and the people and the light
 You couldn't be more right on the money.
 
 [02:45:19] Caller 38:  
-And then the other, what you can tell them is that you've got a cat named Abby who is an old stick in the mud, and he doesn't want him on his turf.
+And then the other, what you can tell them is that you've got a cat named Abby.
 
-[02:45:28] Art Bell:  
-Okay. Yeah.
+[02:45:24] Art Bell:  
+Yep.
+
+[02:45:24] Caller 38:  
+Who is an old stick in the mud, and he doesn't want him on his turf. Okay?
+
+[02:45:29] Art Bell:  
+Yeah.
 
 [02:45:30] Caller 38:  
 Okay.

@@ -284,7 +284,7 @@ Oh yeah. Did you? I suppose you heard about Kerry's foot in the mouth.
 Oh yeah.
 
 [00:30:02] Caller 5 (Jeff):  
-A lot of people are saying that pretty much hurt his chance for a win.
+A lot of people are saying that pretty much hurt his chance for '08.
 
 [00:30:07] Art Bell:  
 I'm sorry. Hurt whose chance for what?

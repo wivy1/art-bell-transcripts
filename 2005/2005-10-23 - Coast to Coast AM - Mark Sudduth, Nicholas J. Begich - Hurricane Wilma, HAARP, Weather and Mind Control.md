@@ -584,7 +584,13 @@ Oh, DARPA has it now. When did that happen?
 That was about a year and a half, two years ago. DARPA took it over, and it was at the same time that Raytheon sold the underlying company, which owned the patents to the technology.
 
 [01:01:48] Art Bell:  
-That alone is astounding. DARPA has taken over the HAARP project. Yeah. How totally?
+That alone is astounding. DARPA has taken over the HAARP project.
+
+[01:01:52] Nicholas J. Begich:  
+Yeah.
+
+[01:01:53] Art Bell:  
+How totally?
 
 [01:01:54] Nicholas J. Begich:  
 They run it. It's their deal.

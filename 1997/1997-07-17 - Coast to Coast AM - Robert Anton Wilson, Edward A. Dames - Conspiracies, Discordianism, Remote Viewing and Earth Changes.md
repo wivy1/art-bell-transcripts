@@ -2278,7 +2278,13 @@ All right. If the weather is changing, Ed, then what about this question? If the
 I'm not certain. I'm moving to a place personally where I know at least food will grow quite rapidly near the equator, and in the northern and southern latitudes where the wind speeds are very high and there's more exposure to direct sunlight, that's where the problems will lie. There are areas of the world where in tropical regions that if they remain tropical, food grows rather rapidly. In volcanic regions, for instance, volcanic soils are extremely rich.
 
 [02:26:50] Art Bell:  
-Yes, extremely rich. That's true. I had Linda Moulton Howe on one day, and I'm not going to be able to remember this properly, Ed, but she documented a mountaintop, I think, back in New England somewhere, where they had this incredible 200 and some odd mile per hour wind. They measured it.
+Yes.
+
+[02:26:51] Ed Dames:  
+Extremely rich.
+
+[02:26:52] Art Bell:  
+That's true. I had Linda Moulton Howe on one day, and I'm not going to be able to remember this properly, Ed, but she documented a mountaintop, I think, back in New England somewhere, where they had this incredible 200 and some odd mile per hour wind. They measured it.
 
 [02:27:12] Ed Dames:  
 Mount Washington, probably.

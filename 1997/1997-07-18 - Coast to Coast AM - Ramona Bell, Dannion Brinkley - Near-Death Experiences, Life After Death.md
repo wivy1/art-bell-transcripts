@@ -440,7 +440,13 @@ Around me.
 So it was like you were detached.
 
 [00:40:39] Dannion Brinkley:  
-Oh, absolutely, I was detached, but I wasn't aware of that until I would appear to be have rolled over. You know, like I was floating on my back, and I roll over and I see myself lying across the bed, and I still I'm still amazed at what's happening. I have no way to grip it. I feel pretty good about it. I never thought I was dead. My mind was just studying, like one step removed from everything that was going on. I'm analyzing and looking at it. I'm watching them work on me, and yet never taken into consideration. I'll show you how dumb I am, Art. As I was watching Tommy and Sandy work on me, what was amazing to me was I could see that they had like energy fields around them. I'd never heard of auras or anything like that, and I would have never believed it if anybody had told me. I wouldn't have believed it. You couldn't have got me to believe it. But as I was watching them, they had fields of colors around them, and every word and every emotion appeared as a reflection of these colors that moved about 8 or 9 inches from their bodies. And I looked at myself and couldn't. And I thought to myself, Why didn't I have one of these color fields around me of energy? Color fields around me.
+Oh, absolutely, I was detached, but I wasn't aware of that until I would appear to be have rolled over. You know, like I was floating on my back, and I roll over and I see myself lying across the bed, and I still I'm still amazed at what's happening. I have no way to grip it. I feel pretty good about it. I never thought I was dead. My mind was just studying, like one step removed from everything that was going on. I'm analyzing and looking at it. I'm watching them work on me, and yet never taken into consideration. I'll show you how dumb I am, Art. As I was watching Tommy and Sandy work on me, what was amazing to me was I could see that they had like energy fields around them. I'd never heard of auras or anything like that, and I would have never believed it if anybody had told me. I wouldn't have believed it. You couldn't have got me to believe it. But as I was watching them, they had fields of colors around them, and every word and every emotion appeared as a reflection of these colors that moved about 8 or 9 inches from their bodies. And I looked at myself and couldn't. And I thought to myself, Why didn't I have one of these color fields around me of energy?
+
+[00:41:51] Art Bell:  
+Yeah.
+
+[00:41:52] Dannion Brinkley:  
+And color fields around me.
 
 [00:41:53] Art Bell:  
 What?
@@ -923,7 +929,13 @@ And all of a sudden, in front of me were like these enormously beautiful beings 
 You like a jury foreman or something?
 
 [01:45:40] Dannion Brinkley:  
-Yeah. Well, I mean, if they weren't judging me. They were just, they were there. As though they were to inform me of certain events that would come about from the emotional process of where people were. It wasn't like
+Yeah. Well, I mean, if they weren't judging me. They were just, they were there.
+
+[01:45:45] Art Bell:  
+They were there, I understand.
+
+[01:45:46] Dannion Brinkley:  
+As though they were to inform me of certain events that would come about from the emotional process of where people were. It wasn't like
 
 [01:45:56] Art Bell:  
 Okay. Now here's again where I stopped you. They were going to inform you, or did inform you about events. Would it be Dannion at that moment that it was already predestined that you were going back? Whatever was going to happen, you weren't going forward, Dannion. You were going back, so you were shown all of this for a really specific reason. Yeah. Is that what you conclude?
@@ -2464,13 +2476,19 @@ Zip code 29802. Is that right?
 Yes, sir.
 
 [04:49:57] Art Bell:  
-Ah, as it always is, Dannion. It has been a great pleasure and honor.
+Ah, as it always is, Dannion. It has been a great pleasure and honor-
 
 [04:50:02] Dannion Brinkley:  
-Same with you, and I hope that we can meet.
+Same for me, Art.
 
-[04:50:10] Art Bell:  
-Or to be soon at Giza, or maybe before, or
+[04:50:02] Art Bell:  
+To speak with you, and I hope that we can meet-
+
+[04:50:10] Dannion Brinkley:  
+It'll be soon.
+
+[04:50:11] Art Bell:  
+At Giza, or maybe before, or
 
 [04:50:13] Dannion Brinkley:  
 Maybe both.

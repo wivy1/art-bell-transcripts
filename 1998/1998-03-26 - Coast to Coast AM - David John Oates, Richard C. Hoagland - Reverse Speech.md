@@ -239,7 +239,7 @@ Okay. Well, how sure are you that that is not happening to you?
 Because our very strict research protocols that we have laid down that I teach in my training class, I teach my students and myself to analyse according to the phonetic sounds that we hear, the consonants and the vowels and the syllable count. My students are taught not to listen to the track forwards first. We're only running the track in reverse, so we cannot hear the verbal content of what we are listening to.
 
 [00:16:10] Art Bell:  
-Well, that that is a pretty good control, actually.
+Well, now that that is a pretty good control, actually.
 
 [00:16:12] David John Oates:  
 Oh, sure. Yeah. For the first, probably the first, at least the first eight to nine years that I did this, I never listened to the forward dialogue primarily because I was very much aware of the tendency to project into it. I think when I was personally confident that I had overcome that was when I started to hear all my own issues in reverse. When I first started doing my own reversals, I was not able to hear some of the more nasty, darker sides of my nature. Consciously, you don't want to hear that stuff. And I swapped over about seven or eight years in. I suddenly dropped down to a new layer and started to hear all these things on me that were really very devastating.
@@ -491,10 +491,10 @@ I'm holding it as close as I can.
 Can you turn up the volume, then?
 
 [00:24:15] Caller 1 (Ken):  
-Turn up the volume. I wish I could on his machine on this reverse tape machine. I'll tell you what. Could you call me? I'll see if the other telephone works. Could you call me at the? Well, what's it?
+Turn up the volume. I wish I could on his machine on this reverse tape machine. I'll tell you what. Could you call me? I'll see if the other telephone works. Could you call me at the, uh, uh-
 
 [00:24:27] Art Bell:  
-This phone sounds great. Your voice is perfect.
+Well, what's the di- This phone sounds great. Your voice is perfect.
 
 [00:24:30] Caller 1 (Ken):  
 Okay, because I thought because when I play to my colleague, he hears it loud and clear. It's got to be on your.
@@ -2754,8 +2754,14 @@ There are sanctuaries, evidently, that are places where that will be less affect
 [02:15:57] David John Oates:  
 And backwards, he says, "Damn the love," or it could be "Damn the love." I was hearing this one both ways. They have to sell. In other words, get out. You know, forget your attachment. Move, sell, get to a safe place. Damn the love. They have to sell.
 
-[02:16:14] Ed Dames:  
-Damn the. That's the help. Damn the. That's the help. Damn the. That's the help. Okay. Yes.
+[02:16:14] Ed Dames (reversed recording):  
+Damn the. That's the help. Damn the. That's the help. Damn the. That's the help.
+
+[02:16:21] David John Oates:  
+Okay?
+
+[02:16:21] Art Bell:  
+Yes.
 
 [02:16:22] David John Oates:  
 Speak for itself, I think. And let's just look at the one final reversal here that I found interesting. Was he's theorizing about pre-existence, okay. And here we go.

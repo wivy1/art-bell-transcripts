@@ -305,10 +305,16 @@ Well, if you get to know him, he's not so frightening. From the outside, when yo
 So, and you really you do more or less agree with that characterization?
 
 [00:18:23] Michio Kaku:  
-Well, the ideas are frightening,
+Well, the ideas, the ideas are frightening.
 
 [00:18:25] Art Bell:  
-Frightening. Yes. Well, then it wouldn't be out of line to characterize the man with the frightening ideas as frightening.
+Frightening, yes.
+
+[00:18:27] Michio Kaku:  
+Yes.
+
+[00:18:27] Art Bell:  
+Well, then it wouldn't be out of line to characterize the man with the frightening ideas as frightening.
 
 [00:18:36] Michio Kaku:  
 Yes. Well, go see the movie Dr. Strangelove and decide for yourself.

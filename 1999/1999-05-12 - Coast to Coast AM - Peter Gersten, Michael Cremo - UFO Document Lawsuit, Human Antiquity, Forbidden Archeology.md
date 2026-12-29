@@ -1258,7 +1258,13 @@ Now, finally, they just said no.
 Oh, now, really? They just gave you- any basis for a flat no?
 
 [01:33:40] Michael Cremo:  
-They didn't give any reason. They just said, "No. We can't do it. We're not going to do it." Now, and I think that's very strange since it's a- it's, I think it's a public, tax-supported museum.
+They didn't give any reason.
+
+[01:33:43] Art Bell:  
+Huh.
+
+[01:33:44] Michael Cremo:  
+They just said, "No. We can't do it. We're not going to do it." Now, and I think that's very strange since it's a- it's, I think it's a public, tax-supported museum.
 
 [01:33:53] Art Bell:  
 Oh, that's strange.

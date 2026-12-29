@@ -991,7 +991,13 @@ Yeah, and I still see I still see this correction. I still see it there. Don't k
 Everybody is always asked about the market, and so when we're at 2001, which a lot of purists suggest is the real new millennium, although they've lost that battle, what do you think the market will be like there?
 
 [01:58:20] Gordon-Michael Scallion:  
-It is. It is entirely possible that that next year, even with a correction, that we could jump of three, four, five thousand on the dial, for example.
+It is. It is entirely possible that that next year, even with a correction, that we could see a jump of three, four, five thousand-
+
+[01:58:33] Art Bell:  
+Points?
+
+[01:58:33] Gordon-Michael Scallion:  
+On the Dow, for example.
 
 [01:58:34] Art Bell:  
 Wow,

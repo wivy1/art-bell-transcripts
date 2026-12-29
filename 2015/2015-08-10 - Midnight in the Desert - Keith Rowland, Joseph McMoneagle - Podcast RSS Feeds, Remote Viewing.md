@@ -224,7 +224,13 @@ Okay, I've been doing remote viewing now for a little over 37 years, not quite 3
 I did?
 
 [00:16:29] Joseph McMoneagle:  
-Was the Secret Service. Oh, of course, you did cover the labs, and I've also done remote viewing for major television networks in seven different countries, and dozens of sheriff's, state and city police forces, private detective agencies, a multitude of major corporations, and of course, hundreds of private citizens.
+Was the Secret Service.
+
+[00:16:32] Art Bell:  
+Oh.
+
+[00:16:33] Joseph McMoneagle:  
+Of course, you did cover the labs, and I've also done remote viewing for major television networks in seven different countries, and dozens of sheriff's, state and city police forces, private detective agencies, a multitude of major corporations, and of course, hundreds of private citizens.
 
 [00:16:57] Art Bell:  
 You see, I can't resist. You say you worked with the NSA, right, and the Secret Service. Now, I have had some dealings with the Secret Service because every time somebody predicts that a president will get assassinated, two Secret Service guys come to see me, and I've noted that these guys absolutely have no sense of humor whatsoever. Is it that way with the NSA? You know, other agencies.
@@ -393,10 +399,16 @@ The U.S. Army, okay,
 Yeah, U.S. Army Intelligence was sponsoring it under INSCOM.
 
 [00:33:13] Art Bell:  
-Okay, so where from there? I mean, you worked for the Army for a while, I guess. After the
+Okay, so where from there? I mean, you worked for the Army for a while, I guess. After the-
 
 [00:33:24] Joseph McMoneagle:  
-Well, actually, we never got past the third month of training in our 3-year project. And we had the Iran Tehran problem.
+Well,
+
+[00:33:25] Art Bell:  
+Or no?
+
+[00:33:25] Joseph McMoneagle:  
+Actually, we never got past the third month of training in our 3-year project. And we had the Iran Tehran problem.
 
 [00:33:35] Art Bell:  
 Oh yes,
@@ -1138,7 +1150,7 @@ Yeah,
 Okay. They shut it down. They say if you want to keep something in a little compartment, you might do something like releasing some kind of information that would go on. By the way, I saw that Nightline program, and the whole world would think it was shut down. But if it really was that valuable, Joe, maybe it's not shut down. It's still running deep black.
 
 [01:37:57] Joseph McMoneagle:  
-Well, if that were true, Art, then you would think that they would not want to forego the use of the science. They spent literally tens of millions of dollars on the science in understanding how to use it and how to appropriately apply it. And then they would go away and just ignore all that.
+Well, if that were true, Art, then you would think that they would not want to forego the use of the science. They spent literally tens of millions of dollars on the science in understanding how to use it and how to appropriately apply it. And then they would go away and just ignore all that. I don't think that that would happen.
 
 [01:38:22] Art Bell:  
 Well, what I'm saying is maybe they haven't.

@@ -182,10 +182,22 @@ I know. I'm trying to get those in my audience to understand this as well. We ta
 Well, I'm with you on that, and I went on record, and a lot of people called me a warmonger, just stating this that I know. You know, see, let's talk too about real quick. We've got smallpox now that's broken out. You know, I'm going to tie this into the whole.
 
 [00:15:21] Art Bell:  
-Oh, you got hold of that article? I saw that article over the weekend. Right. There's this. It's unbelievable.
+Oh, you got hold of that article? I saw that article over the weekend.
 
-[00:15:27] Stephen Quayle:  
-It's not. It is not true. The Crimean Congo hemorrhagic fever is in another part of Iran. This is actual smallpox.
+[00:15:25] Stephen Quayle:  
+Right.
+
+[00:15:25] Art Bell:  
+There's this. It's unbelievable. It's not- It is true.
+
+[00:15:29] Stephen Quayle:  
+Not Crimean Congo hemorrhagic fever,
+
+[00:15:31] Art Bell:  
+No, it's-
+
+[00:15:31] Stephen Quayle:  
+which is in another part of Iran. This is actual smallpox.
 
 [00:15:34] Art Bell:  
 Smallpox. I know. It's the damnedest thing. Why isn't that story bigger?
@@ -1076,10 +1088,28 @@ Sure,
 But in the southern portion is the one that's at a much higher risk.
 
 [01:57:01] Art Bell:  
-People do not understand how big it can be. During the last quake, there the Mississippi ran backwards, ran backwards, folks. That's the truth. Yeah. Now,
+People do not understand how big it can be. During the last quake, there the Mississippi ran backwards, ran backwards, folks. That's the truth.
+
+[01:57:14] Gordon-Michael Scallion:  
+Yeah.
+
+[01:57:14] Art Bell:  
+Now,
 
 [01:57:15] Gordon-Michael Scallion:  
-And bells rang in Boston, yeah, Philadelphia as a result of it. So we, you know, these things go. But you know, we have had quakes that are in the nine range. The quake we had in Alaska was over a nine, and so you know the we do have it in recorded history. We can only estimate what the quake would have been. You know, because geologically we're looking at things happen in a very short time period, and that doesn't fit a geological where we see slow changes over long time periods, and here we're talking about great changes over short time periods.
+And bells rang in Boston,
+
+[01:57:17] Art Bell:  
+Yeah.
+
+[01:57:18] Gordon-Michael Scallion:  
+Philadelphia,
+
+[01:57:19] Art Bell:  
+Yeah.
+
+[01:57:19] Gordon-Michael Scallion:  
+as a result of it. So we, you know, these things go. But you know, we have had quakes that are in the nine range. The quake we had in Alaska was over a nine, and so you know the we do have it in recorded history. We can only estimate what the quake would have been. You know, because geologically we're looking at things happen in a very short time period, and that doesn't fit a geological where we see slow changes over long time periods, and here we're talking about great changes over short time periods.
 
 [01:57:52] Art Bell:  
 Well, you know, since we last talked, for example, Gordon, they're talking about the- they believe they found a city beneath the sea off the coast of Cuba. They've with side scan sonar and now video cameras. They've photographed buildings, what they think are buildings, pyramids, roads, and this is 2,200 feet below sea level. Now, something very quick and very catastrophic would have had to have occurred to take something down that far, or we just don't understand history at all properly. One of the two. So apparently things can happen very suddenly, very quickly, and you're suggesting that we're on the verge of that.
@@ -1277,7 +1307,13 @@ Now we've been really blessed here in this country. I mean, totally blessed. I m
 So you, you- Bottom line, you're saying that there will be a nuclear war and fairly soon in the Middle East, but it will stay contained.
 
 [02:20:27] Gordon-Michael Scallion:  
-Yeah, I don't see nuclear war. I have seen a vision of a nuclear device in the United States, but I don't see it in the short term. The short term would be, you know, the next five years. I don't, but I have seen it. I've seen the mushroom cloud, and I know that it's somewhere in the United States. But I've never, I only had one or two visions on it until I get at least three, if not more, where I can kind of pinpoint what's going on. Then I can tell by the vision the way it is that it's not short term, but in our lifetimes we will experience in the United States a nuclear disaster, whether that's a power plant or whether it's a terrorist activity. I can't say, but I do not see missiles, you know, with nuclear devices coming in. Right. The things that we have to watch out for now, I think, are our boats. Boats is the big big thing for the United States that I'm concerned about. Any kind of boats.
+Yeah, I don't see nuclear war. I have seen a vision of a nuclear device in the United States, but I don't see it in the short term. The short term would be, you know, the next five years. I don't, but I have seen it. I've seen the mushroom cloud, and I know that it's somewhere in the United States. But I've never, I only had one or two visions on it until I get at least three, if not more, where I can kind of pinpoint what's going on. Then I can tell by the vision the way it is that it's not short term, but in our lifetimes we will experience in the United States a nuclear disaster, whether that's a power plant or whether it's a terrorist activity. I can't say, but I do not see missiles, you know, with nuclear devices coming in.
+
+[02:21:19] Art Bell:  
+Right.
+
+[02:21:20] Gordon-Michael Scallion:  
+The things that we have to watch out for now, I think, are boats. Boats is the big big thing for the United States that I'm concerned about. Any kind of boats.
 
 [02:21:31] Art Bell:  
 You recommended that I ask an interesting question, and this really is an interesting question. If you look out, say, 20 years, and you look at the world's religions and all of the trouble that we seem to be having right now is based in the differences in the world's religions, or perceptions, or the radicalized factions of some of these religions. So, if you look out 20 years at religion, does anything change?

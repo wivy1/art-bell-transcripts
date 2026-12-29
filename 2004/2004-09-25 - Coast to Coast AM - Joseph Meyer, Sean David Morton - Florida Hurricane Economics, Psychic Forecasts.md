@@ -340,10 +340,10 @@ Hi. About the deductibles on the insurance. Each storm in Florida is considered 
 It's going to be a massive confusion down there, isn't it?
 
 [00:20:26] Caller 5 (Dave):  
-It sure is. You know, according to the National Hurricane Center track, this storm should have turned north by now.
+It sure is. You know, according to the National Hurricane Center track, this storm should have turned north by now, but-
 
 [00:20:33] Art Bell:  
-But I know it.
+I know it.
 
 [00:20:33] Caller 5 (Dave):  
 It shows no signs.
@@ -1390,7 +1390,13 @@ Yes, indeed.
 Number two, that you would have two eclipses in the month of Ramadan, and we were actually in Egypt when we watched a lunar. There was a lunar and a solar eclipse when we were actually in Egypt last November, shooting our documentary. I led a tour for two weeks, and then we shot our documentary for another two weeks after that. The third thing is, and this is interesting. This is prophecies moving ahead, that there would be great violence and a great deal of murder and killing on the Hajj to Mecca, and for the first time, they're actually allowing because of the dangers in the Middle East right now, they're actually allowing people to carry weapons on the Hajj or on the journey to Mecca. So, if we actually see within the next period of time a great deal of violence around Mecca on the sacred journey, this was supposed to all be a preclusion to a coming Islamic leader that I have said for many years would come out of Iran, and I think that there are a couple of very interesting candidates for this. I think that the primary candidate would be Saad bin Laden, who was actually one of the is actually Osama bin Laden's son? I don't think bin Laden's going to be a factor at all because I believe that he was killed as a direct result of U.S. military action in the beginning of 2002. And actually, we talked.
 
 [01:45:59] Art Bell:  
-Sean here. Sean here. Something that the American people need to understand, right? And I need to understand too. When you look at the world of Islam and you work, you look at the extreme faction of the world of Islam. It's painted by America as being relatively tiny. Now I'm not sure how legitimately that's getting reported by the American press. The real question is, in how much of the world is Osama bin Laden actually a big hero. How much of Islam is really radicalized? That's a big question.
+Sean, here- Sean, here's something that the American people need to understand.
+
+[01:46:04] Sean David Morton:  
+Right.
+
+[01:46:05] Art Bell:  
+And I need to understand too. When you look at the world of Islam and you wor- you look at the extreme faction of the world of Islam. It's painted by America as being relatively tiny. Now I'm not sure how legitimately that's getting reported by the American press. The real question is, in how much of the world is Osama bin Laden actually a big hero. How much of Islam is really radicalized? That's a big question.
 
 [01:46:35] Sean David Morton:  
 Right now, the countries that count, shall we say, are Iran, Iraq, Syria. About 95% of Saudi Arabia, because it's only the probably the 1% of the Saudi royal family that are actually Baath Sunnis, and the rest are primarily very heavy-duty Shiite. Remember, it was Osama bin Laden's his original jihad was declared because when the U.S. moved their troops in for Desert Storm, one bin Laden was the one that warned that if you allow the infidels, as he called them, into the Holy Land, specifically American troops, that they would never leave, and of course they never did, and that was his primary beef with the U.S. You know to begin with, and then really Al Qaeda began to build momentum.
@@ -1677,7 +1683,13 @@ Well, so Congratulations on at least the successful surgery. I absolutely wish y
 Okay, sure.
 
 [02:18:21] Art Bell:  
-You advertised your newsletter that goes back to '93. That's a lot of—that's a lot of record. Right. Now, if a dispassionate observer were to go through and pluck out the predictions you had made from '93 through now, what success rate would you show?
+You advertised your newsletter that goes back to '93. That's a lot of—that's a lot of record.
+
+[02:18:28] Sean David Morton:  
+Right.
+
+[02:18:28] Art Bell:  
+Now, if a dispassionate observer were to go through and pluck out the predictions you had made from '93 through now, what success rate would you show?
 
 [02:18:42] Sean David Morton:  
 Well, it's hard to do. It's not exactly one of those things that's been done. I mean, I would put it at, I mean, I would put it at at least 80%.
@@ -1734,13 +1746,25 @@ Is this Art Bell?
 That would be me, and Sean's right here. So go ahead.
 
 [02:21:36] Caller 15:  
-Yeah, hi, Sean. Hey, nice to talk with you guys.
+Yeah, hi, Sean.
+
+[02:21:38] Sean David Morton:  
+Hey.
+
+[02:21:39] Caller 15:  
+Nice to talk with you guys.
 
 [02:21:41] Sean David Morton:  
-Nice to meet you.
+Nice to-
+
+[02:21:41] Caller 15:  
+It's an honor.
+
+[02:21:42] Sean David Morton:  
+Nice to meet you. How are you?
 
 [02:21:43] Caller 15:  
-How are you, Sean? You're in the South Bay area, right?
+Sean, you're in the South Bay area, right?
 
 [02:21:45] Sean David Morton:  
 Yeah, in Hermosa Beach, right?

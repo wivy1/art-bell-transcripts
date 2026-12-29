@@ -1822,7 +1822,7 @@ I have a lot about them in the book, or you could read some works by José Argü
 [02:35:31] Caller 7:  
 Okay, okay, because I read some of the studies by that Rose Dawn. Are you familiar with her?
 
-[02:35:38] Art Bell:  
+[02:35:38] Robert Ghost Wolf:  
 No, I'm not.
 
 [02:35:39] Caller 7:  
@@ -1834,11 +1834,11 @@ All right, sir.
 [02:35:42] Caller 7:  
 Thanks a million for talking to me.
 
-[02:35:43] Art Bell:  
+[02:35:43] Robert Ghost Wolf:  
 Thank you.
 
 [02:35:44] Caller 7:  
-It's got a great show, Art.
+You guys got a great show, Art.
 
 [02:35:45] Art Bell:  
 Thank you and take care. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.

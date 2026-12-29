@@ -218,10 +218,10 @@ I didn't come to his defense specifically. I simply know what the truth is becau
 Yeah.
 
 [00:29:00] Art Bell:  
-I've had two very strong lessons now about what the Associated Press specifically does with a story, and so I'm concerned about more than just my hide or Richard's. I'm concerned about the state of journalism and truth, as to whether or not we're getting it. Anyway, go ahead. Yes,
+I've had two very strong lessons now about what the Associated Press specifically does with a story, and so I'm concerned about more than just my hide or Richard's. I'm concerned about the state of journalism and truth, as to whether or not we're getting it. Anyway, go ahead.
 
 [00:29:19] Caller 2 (Nicole):  
-Yes, and Mr. Hoagland.
+Yes. Yes, and Mr. Hoagland?
 
 [00:29:22] Richard C. Hoagland:  
 Yes.

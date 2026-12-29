@@ -1274,7 +1274,13 @@ Is there not, isn't there a problem in containing something that produces that k
 That's the first reaction that everybody says. So, to give a comparative model, the government fusion reactor at Princeton, which is tokamak fusion, they fuse deuterium and tritium, and they get about 100 million degrees, and they have a lot of problems containing the temperature.
 
 [00:54:49] Art Bell:  
-Okay, well, I'm asking that question. Yeah. If you produce something of that temperature, how do you contain it?
+Okay, well, I'm asking that question.
+
+[00:54:51] David B. Sereda:  
+Yeah.
+
+[00:54:51] Art Bell:  
+If you produce something of that temperature, how do you contain it?
 
 [00:54:54] David B. Sereda:  
 Here's how it's done. The genius of Maglich was that he built a self-colliding beam magnetic field that every time the heat or energy tries to radiate out, the magnetic field keeps throwing it back into the center. That's why it gets so intensely concentrated in the center of the device, and he was able to clobber tokamak fusion in temperatures. You need a billion to fuse helium-3. You need a hundred-

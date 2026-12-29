@@ -1512,7 +1512,13 @@ Ah,
 And that's that was a real threat. So much so that Pravda, let's see if I've got here. Let's see, yeah, Pravda, and November 16, 1979, was concerned about this, and this says what would have happened if, through a coincidence of circumstances, the error, this is talking about, where we went on to DEFCON 3 back in 1979, error had been complicated by certain atmospheric or magnetic phenomena, or the appearance of an unidentified flying object? In the process of discovering error, and they went on to talk about that. So the Soviet Union was afraid of that.
 
 [01:15:04] Art Bell:  
-Interesting. One, of course, is frequently presented with an explanation that certain photographs cannot be shown because it would reveal the capability of the satellites that took the photograph. In other words, otherwise they might release something like that, even to the public. Except that the enemy, whoever that is today, would then know what we can do. Is that right?
+Interesting. One, of course, is frequently presented with an explanation that certain photographs cannot be shown because it would reveal the capability of the satellites that took the photograph.
+
+[01:15:24] Ron Regehr:  
+That's-
+
+[01:15:24] Art Bell:  
+In other words, otherwise they might release something like that, even to the public. Except that the enemy, whoever that is today, would then know what we can do. Is that right?
 
 [01:15:35] Ron Regehr:  
 Yes, that's correct. That's one of the big problems we have. As Derrel alluded to at the top of the show, I've everything I've got. I've gotten from public sources, Freedom Information Act requests, magazine articles, different publications, and it helps to know where to look.
@@ -3153,10 +3159,16 @@ Then about it's over 20 years ago, and I was a new individual. So we worked boat
 All right. Either one of you want to tackle that?
 
 [03:05:40] Ron Regehr:  
-I've just heard the rumors. I don't have any evidence to support it, but I wouldn't be surprised. Right, Art.
+I've just heard the rumors. I don't have any evidence to support it, but I wouldn't be surprised.
 
-[03:05:50] Art Bell:  
-Okay. We can't immediately confirm anything for you. I don't know. You guys are sounding a little black oppy to me here lately.
+[03:05:48] Art Bell:  
+All right, caller?
+
+[03:05:50] Caller 21:  
+Okay.
+
+[03:05:51] Art Bell:  
+We can't immediately confirm anything for you. I don't know. You guys are sounding a little black oppy to me here lately.
 
 [03:05:58] Ron Regehr:  
 Well, I don't want to make things up, Art. Enough is fantastic enough. The truth is crazy enough.

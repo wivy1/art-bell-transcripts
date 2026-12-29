@@ -1012,7 +1012,13 @@ Oh yeah, I did. I did actually, and that's absolutely true. I was, but let's not
 No. Well,
 
 [02:05:49] Graham Hancock:  
-Although it is a it is an intriguing consciousness altering agent.
+Although it is an intriguing
+
+[02:05:52] Art Bell:  
+Mild.
+
+[02:05:52] Graham Hancock:  
+Consciousness altering agent.
 
 [02:05:54] Art Bell:  
 Yes.

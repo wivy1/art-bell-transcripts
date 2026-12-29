@@ -1276,7 +1276,13 @@ There's also an antenna which I was very fortunate to be able to literally borro
 Yes.
 
 [01:58:59] Richard C. Hoagland:  
-To the east of the big highway there, it's 150-foot antenna. It's an azimuthal antenna, meaning it swings up and down and left and right on railroad tracks. And we borrowed it years ago to try to listen in on something being emitted by an astrophysical object or something else in the rings of Saturn back during the time when Jim Warwick and I were pursuing that, pursuant to what they found on the Voyager missions back in the early 1980s. Right. So I know the facility well.
+To the east of the big highway there, it's 150-foot antenna. It's an azimuthal antenna, meaning it swings up and down and left and right on railroad tracks. And we borrowed it years ago to try to listen in on something being emitted by an astrophysical object or something else in the rings of Saturn back during the time when Jim Warwick and I were pursuing that, pursuant to what they found on the Voyager missions back in the early 1980s.
+
+[01:59:27] Art Bell:  
+Right.
+
+[01:59:27] Richard C. Hoagland:  
+So I know the facility well.
 
 Well, it turns out that this facility has been part of the Mars Orbiter Mars Polar Lander project from the beginning. Part of the effort would be to pick up signals from the spacecraft and relay them in a secondary mode via UHF frequencies all the way back to Earth to the Stanford antenna located near San Francisco.
 
@@ -2276,7 +2282,13 @@ Oh yes.
 So if you want, if you're an amateur radio astronomer, you can find everything you ever wanted to know about this VHF. I'm sorry, UHF relay, including the downlink frequency, which is 437.1 megahertz.
 
 [02:47:48] Art Bell:  
-437.1. Oh yes, that's different.
+437.1.
+
+[02:47:49] Richard C. Hoagland:  
+Point one.
+
+[02:47:49] Art Bell:  
+Oh yes, that's different.
 
 [02:47:50] Richard C. Hoagland:  
 And they involved amateurs in the early relay test back in '96. And there's a whole listing there in QSO did something or QSL.
@@ -2360,7 +2372,13 @@ This is getting really intriguing.
 Let me continue with what this man wrote. Two, under a conspiracy scenario where a covert group had sufficient control to divert active control of the spacecraft away from the main group upon initial landing, why would the covert group not have sufficient control now to prevent the issuance of the main group of a UHF transmission command, which Richard indicates has now resulted in the reception of a second UHF signal.
 
 [02:51:11] Richard C. Hoagland:  
-Well, we have said from all along that the only reason that the covert group has been winning is that the honest guys weren't even aware they were in the game. Right. And as soon as you, and particularly we, on your show, raise again and again the suspicion, it doesn't take much to begin to look around and ask questions. It's only when you don't even know you're being hornswoggled that you can be hornswoggled. So what I think has happened between December and now is that the good guys, the honest guys, are beginning to reassert control.
+Well, we have said from all along that the only reason that the covert group has been winning is that the honest guys weren't even aware they were in the game.
+
+[02:51:18] Art Bell:  
+Right.
+
+[02:51:19] Richard C. Hoagland:  
+And as soon as you, and particularly we, on your show, raise again and again the suspicion, it doesn't take much to begin to look around and ask questions. It's only when you don't even know you're being hornswoggled that you can be hornswoggled. So what I think has happened between December and now is that the good guys, the honest guys, are beginning to reassert control.
 
 [02:51:38] Art Bell:  
 Right.
@@ -2386,13 +2404,16 @@ What they didn't count on was the dedication of this guy at Stanford, and the fa
 Interesting scenario. All right, wildcard line. You're on the air with Richard C. Hoagland. Hi.
 
 [02:53:16] Caller 5 (Dave):  
-Hi, good morning. This is Dave from San Jose, and I live in the neighborhood of Stanford and NASA Ames and SETI.
+Hi, good morning. This is Dave from San Jose, and I live in the neighborhood of Stanford and NASA Ames and SETI. By the way, it's an interesting neighborhood.
 
-[02:53:22] Art Bell:  
-By the way, it's an interesting neighborhood.
+[02:53:24] Art Bell:  
+Yeah.
+
+[02:53:24] Richard C. Hoagland:  
+Oh, really?
 
 [02:53:24] Caller 5 (Dave):  
-Yeah. Really. Richard, I'd like to get your comment on two things real quick, and I'm going to go in and out. The first thing was, what amazed me was with this last last shuttle launch, they were real quick. We had to get it done. We have to get this thing launched because we have to open the eye of Hubble. Now, there that was their words, not mine. The thing is, I sent you, Mike Bara, and I sent Art, and even Whitley Strieber, and a little blip of an article that I found that said that on that shuttle mission they unfurled the Mars flag.
+Richard, I'd like to get your comment on two things real quick, and I'm going to go in and out. The first thing was, what amazed me was with this last last shuttle launch, they were real quick. We had to get it done. We have to get this thing launched because we have to open the eye of Hubble. Now, there that was their words, not mine. The thing is, I sent you, Mike Bara, and I sent Art, and even Whitley Strieber, and a little blip of an article that I found that said that on that shuttle mission they unfurled the Mars flag.
 
 [02:53:57] Richard C. Hoagland:  
 I remember that fact.

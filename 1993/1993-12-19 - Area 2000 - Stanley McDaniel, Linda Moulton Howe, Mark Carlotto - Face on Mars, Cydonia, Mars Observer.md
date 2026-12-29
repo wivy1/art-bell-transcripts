@@ -978,10 +978,16 @@ No, not yet. I would like to.
 Huh. But so it hasn't gone around too many. I'd say at the most we've had maybe 200 total that have gone out.
 
 [01:39:53] Art Bell:  
-All right. Let me understand. In what manner is it going to be published? Is it coming out?
+All right. Let me understand. In what manner is it going to be published? Is it coming out as a book?
 
 [01:39:58] Stanley McDaniel:  
-It will be as a regular paperback in large size format with maps and diagrams. Yes.
+It will be as a regular paperback in large size format with
+
+[01:40:00] Art Bell:  
+Ah.
+
+[01:40:01] Stanley McDaniel:  
+Maps and diagrams. Yes.
 
 [01:40:02] Art Bell:  
 Ah.
@@ -1011,7 +1017,7 @@ Well, it's very strange. I talked to Dr. French on the telephone prior to sendin
 All right, Professor, one more quick call, maybe a couple on the wildcard line two. You're on the air with.
 
 [01:42:19] Caller 4:  
-Good evening, Mister Doctor McDaniel. Your mention of the professor at Boston University with reference to the Sphinx-is he the one that has put forth the idea that it is 10,000 years old? Also, not eroded by sand but by water, and that it may be the establishment of a colony pre-existing the Egyptians and even possibly aliens.
+Yes, good evening, Mister Doctor McDaniels. Your mention of the professor at Boston University with reference to the Sphinx-is he the one that has put forth the idea that it is 10,000 years old? Also, not eroded by sand but by water, and that it may be the establishment of a colony pre-existing the Egyptians and even possibly aliens.
 
 [01:42:49] Stanley McDaniel:  
 That is correct.
@@ -1077,7 +1083,10 @@ I mean, it's possibility, I think cutting the defense budget, they need money go
 Uh huh.
 
 [01:44:19] Caller 6:  
-They say, gee, we sent it up there, it doesn't work. Sorry.
+And they say, gee, we sent it up there, it doesn't work. Sorry.
+
+[01:44:21] Stanley McDaniel:  
+Mm-hmm.
 
 [01:44:22] Art Bell:  
 All right. Thank you. Thank you, caller.
@@ -1091,7 +1100,7 @@ Anything is, of course, possible. I suppose when you don't know. So, Professor, 
 [01:44:37] Stanley McDaniel:  
 Well, I finished my project, and I would, to some degree, rather leave this one behind now and go to other things. I've got lots of other things I'd like to be doing.
 
-However, I'm finding that just being the author of this, I'm having to remain engaged to some degree, and I would like to support what I just told you about, namely trying to get mainstream scientists to look at this, and to have someone from the conference that would allow that to happen.
+However, I'm finding that just being the author of this, I'm having to remain engaged to some degree, and I would like to support what I just told you about, namely trying to get mainstream scientists to look at this, and to have someone fund a conference that would allow that to happen.
 
 [01:45:06] Art Bell:  
 Certainly, with the publication of this, the widespread publication, you're likely to be right back into the thick of it again. Are you not?

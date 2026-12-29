@@ -1541,7 +1541,13 @@ Right.
 And so what they did, this was now a few years ago, they froze her body. Well, actually, they reduced her body's temperature to the point where she had no brainwave, she had no heartbeat, she had no respiration. Frankly, sir, she was dead. D-E-A-D, dead. Technically and legally, and every way you want to look at it, she was dead, and she was dead for about, I believe, 40 minutes. And what they did is they took all the blood out of her body, every last drop, and they went in, opened her skull, and clipped out that aneurysm, which of course, with no blood, had deflated. Sewed it up successfully, and brought her back to temperature, and she came back alive, and she was the same lady who had gone down 45 minutes earlier. But the question is, where was she for that 45 minutes?
 
 [02:46:22] Caller 8:  
-Yes. Yes. Well, thank you, Art.
+Yes.
+
+[02:46:22] Art Bell:  
+Yes.
+
+[02:46:23] Caller 8:  
+Well, thank you, Art.
 
 [02:46:24] Art Bell:  
 Ah, well, you're welcome. Thank you. And so I would presume that based on that kind of reality, Professor, you're imagining that you'd be back.

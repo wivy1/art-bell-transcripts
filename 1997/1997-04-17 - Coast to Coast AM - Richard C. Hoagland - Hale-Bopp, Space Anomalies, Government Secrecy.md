@@ -917,10 +917,10 @@ Oh, absolutely! I don't.
 Because you had put so much on the ground in terms of the discussion around what was or what not hiding behind the comet. In terms of that on the website, you could interpret that in a somewhat different way. If I know there are spacecraft, all right, and they're not from here, and it's not a theory, it's not a rumor. I know that because I know there's 747s. All right. It doesn't matter whether there's one behind that cloud or one sitting at LaGuardia or whatever. Right. There will be one along when I am told it will be there. So I would interpret from their perspective, and I'm again taking them at their word from 20 years of documentation, which my source has provided me some interesting perspectives on. They really believed, developing over this two decade period, that there would come a time when physically, you know, those in this class would be physically removed.
 
 [01:25:23] Art Bell:  
-Yeah, but where was it written that they had to extinguish physical lives? That that does a job.
+Yeah, but where was it written that they had to extinguish physical lives? That, that doesn't jibe.
 
 [01:25:28] Richard C. Hoagland:  
-Was it? That's my point, Art. That's the contradiction. When you pack your bags and are waiting for the ship to land, you're not committing suicide. And this is the contradiction. Everybody, in looking at this, has assumed, because they all know spaceships don't exist, that they had to be talking about suicide.
+It wasn't! That's my point, Art. That's the contradiction. When you pack your bags and are waiting for the ship to land, you're not committing suicide. And this is the contradiction. Everybody, in looking at this, has assumed, because they all know spaceships don't exist, that they had to be talking about suicide.
 
 [01:25:46] Art Bell:  
 Your point is well taken. Your point is well taken. Let's move on, if we can now. Leave this alone, and for a second, talk about this new video. And I would presume, maybe I shouldn't, that the new material is now up on the website.

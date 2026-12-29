@@ -93,10 +93,16 @@ I can't answer that because it went to Congress. I've talked to some of the peop
 All right. What about? Here's another area that you can document: birth defects of Gulf vets and their families having children versus the regular population.
 
 [00:16:47] Joyce Riley:  
-Well, Nation magazine printed a statistic stating that 67% of the affected Gulf War veterans, being the sick Gulf War veterans, are now reporting a birth defect or deformity in their children. Now, 67% is way off the scale. That's not even debatable as to whether that would be a possibility, plausible.
+Well, Nation magazine printed a statistic stating that 67% of the affected Gulf War veterans, being the sick Gulf War veterans,
+
+[00:16:59] Art Bell:  
+Right.
+
+[00:16:59] Joyce Riley:  
+are now reporting a birth defect or deformity in their children. Now, 67% is way off the scale. That's not even debatable as to whether that would be a possibility, plausible.
 
 [00:17:11] Art Bell:  
-What would the percentage figure be in the general population?
+What would- what would the percentage figure be in the general population?
 
 [00:17:15] Joyce Riley:  
 I couldn't answer, but it certainly be under 10%.

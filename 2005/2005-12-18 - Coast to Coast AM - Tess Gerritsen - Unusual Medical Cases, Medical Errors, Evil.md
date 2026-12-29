@@ -1054,7 +1054,7 @@ Oh, okay. Oh, we've got a long list to get through here. You have this thing dow
 Oh, puerperal fever.
 
 [01:23:52] Art Bell:  
-Puerperal? Is that what it is? Puerperal.
+Peripheral? Is that what it is? Peripheral?
 
 [01:23:54] Tess Gerritsen:  
 Puer- puerperal fever. It's childbirth fever. But what is fascinating about the reason I bring this up is I've wanted to write a book about this subject for a long time.
@@ -1432,7 +1432,13 @@ And so, what about that brand of evil, Doctor? Do you go that far with it?
 I believe. Well, I'm not sure I believe in Satan, but I certainly believe that evil exists. And it's interesting because it's actually the you know the topic of the book that I'm working on now.
 
 [01:44:06] Art Bell:  
-Evil as a matter of behavior, Doctor, or evil at
+Evil as a manner of behavior, Doctor, or-
+
+[01:44:09] Tess Gerritsen:  
+No, Satan.
+
+[01:44:10] Art Bell:  
+Evil, evil at-
 
 [01:44:11] Tess Gerritsen:  
 Satan.
@@ -2107,10 +2113,10 @@ Oh, I'm not going to get into that argument. I'm with you. I'm just saying wheth
 It's happening, and it's you know whoever has the money can pay for anything. So there's you know there are a lot of things, Art, that we know are wrong and that people know are wrong, and we can't do anything to stop them. That's all.
 
 [02:27:15] Art Bell:  
-Well, there's the obvious old thing about people cloning themselves for body parts, and I'm not saying that's going on either, but you can see where they would do that.
+Well, there's the obvious old thing about people cloning themselves for body parts, and I'm not saying that's going on either, but-
 
-[02:27:30] Tess Gerritsen:  
-But you would you know these are evil uses of cloning. The idea that you would grow a parallel human being who is actually a human being with thoughts and feelings to use them as spare parts. But then you know what I mean? What do we do with human beings who are already alive on this earth? People are constantly being killed in battles and in political disputes. So it's not as if evil is an unknown thing. We've been doing this for centuries, hurting each other.
+[02:27:28] Tess Gerritsen:  
+You can see where they would do that. But you would you know these are evil uses of cloning. The idea that you would grow a parallel human being who is actually a human being with thoughts and feelings to use them as spare parts. But then you know what I mean? What do we do with human beings who are already alive on this earth? People are constantly being killed in battles and in political disputes. So it's not as if evil is an unknown thing. We've been doing this for centuries, hurting each other.
 
 [02:27:59] Art Bell:  
 Well, we're on the edge of the ability to be able to do it much better, yeah, much more efficiently, and more. It'll seem like magic. We're on the edge of all this stuff, and I just wonder who's in control. Who's, you know, who's heading the committee who will make the decision about? Wait a minute, this is going too far.

@@ -155,10 +155,10 @@ Yeah.
 Okay.
 
 [00:32:55] Caller 3 (Alan):  
-Yeah. Yeah. It would have.
+Yeah. Yeah. It would have. Yeah.
 
 [00:32:56] Art Bell:  
-Yeah.
+All right.
 
 [00:32:56] Caller 3 (Alan):  
 It was something that we've never seen before. We've done quite a bit of reading and have read previous reports about dematerialization of alien craft in clouds and-
@@ -812,10 +812,10 @@ Oh, of course that's the answer. So in other words, the non-locality is the answ
 Yes, it fits there too, and in Kabbalah and in certain mystical traditions, the concept that the soul can have simultaneous experiences can be can split actually be in more than one body at the same time.
 
 [01:15:33] Art Bell:  
-Another possible answer. Yes,
+Another possible answer.
 
 [01:15:34] Brian L. Weiss:  
-Possible, but the one that comes up the most frequently is the first answer. This is not the only place.
+Yes, possible, but the one that comes up the most frequently is the first answer. This is not the only place.
 
 [01:15:41] Art Bell:  
 In that case, then there should be some regressions, literally to something that does not make any sense to you at all, because you know you don't have a reference for it. I mean, you might be able to talk to somebody, for example, who was there 2000 B.C., and be able to converse. But gee whiz, if you go back to you know somebody who was on Zeta Reticuli or something like that, then you're going to be into a frame of reference you would not understand. So, have you run into those?
@@ -1400,10 +1400,16 @@ No, he's going to have to give you a million dollars.
 Randi, I wanted to introduce him to some remote viewer friends, but I think he must keep his money. Listen, from Medford, Oregon, BJ asks a very important question. I again to the nature of reincarnation, and it's a very common question. Do we most frequently come back as the same sex? Do males come back as males, or sometimes females, or what?
 
 [01:55:44] Brian L. Weiss:  
-Yes, this is a very good question too. I find, and again, I'm just talking about my own research, not Bruce Goldberg's or the other researchers in the field. They do good work too, but this is just my own.
+Yes, this is a very good question too. I find, and again, I'm just talking about my own research, not Bruce Goldberg's or the other researchers in the field. They do good work too,
+
+[01:55:55] Art Bell:  
+Sure.
+
+[01:55:55] Brian L. Weiss:  
+But this is just my own.
 
 [01:55:56] Art Bell:  
-Sure. Sure.
+Sure.
 
 [01:55:57] Brian L. Weiss:  
 I do find that people change sex, they change race, they change religions, because we have to learn from all sides. The surest way to come back in a certain group of people is to hate those people, to be prejudiced against them.
@@ -1778,7 +1784,13 @@ Yes, sir.
 One of your Fast Blasts and/or faxes, either this week or last week brought up a subject which runs right along this line, but it didn't contain one caveat which I would like to add. The message had to do with a stage hypnotist who had a bunch of children up on the stage, and for some reason he asked them to sing the Martian national anthem, and they did in a foreign language nobody had ever heard before. However, the caveat is, upon having it sung in the foreign language, they should also re-sing it in English so you could get a translation.
 
 [02:29:14] Art Bell:  
-Have you considered that, doctor? That's a lot to wish for. Actually, he's right. That did happen. Now, I don't know what to make of it. How could several children be instructed under hypnotic suggestion to sing the Martian national anthem, and all begin simultaneously in a language nobody ever heard? Start to sing.
+Well, I -
+
+[02:29:14] Caller 8 (Cap):  
+Have you considered that, doctor?
+
+[02:29:16] Art Bell:  
+That's a lot to wish for. Actually, he's right. That did happen. Now, I don't know what to make of it. How could several children be instructed under hypnotic suggestion to sing the Martian national anthem, and all begin simultaneously in a language nobody ever heard? Start to sing.
 
 [02:29:38] Brian L. Weiss:  
 Oh, that's fascinating. I didn't know about that. The first thing I would do is take a tape of that and go to linguistics department to see if it's similar to any languages, current or extinct.

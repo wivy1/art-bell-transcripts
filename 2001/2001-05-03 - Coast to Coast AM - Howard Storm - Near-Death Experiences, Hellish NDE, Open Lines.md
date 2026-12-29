@@ -272,10 +272,13 @@ And I won't.
 I still would rather not. Yes.
 
 [00:39:07] Caller 5:  
-Right, and out of respect for that, I won't.
+Right, and out of respect for that, I won't, but-
 
 [00:39:10] Art Bell:  
-Thank you. It's not hard to find. Look, people won't find it. They go on the internet; they'll figure it out.
+Thank you. It's not hard to find. Look, people want to find it, they go on the internet; they'll figure it out.
+
+[00:39:12] Caller 5:  
+Right. Right, exactly.
 
 [00:39:17] Caller 5:  
 But it's very interesting that not only is it just this particular person that you had talked to before, but now there's actual ambassadors that are talking about him too.
@@ -446,7 +449,13 @@ Well, what kind of question would you ask?
 Well, I've really got turned on to your show, maybe about a couple of months, maybe, and the- I never caught the tail end of the chemtrails, other than I started looking out for them. I live up in Hesperia by Victorville. I'm a truck driver. I travel all around, and I did notice them. I- in Hesperia, we have clean, nice air up there, and just like you mentioned, the- your callers mentioned that the next- by the afternoon it's real gloomy out there and horrible looking.
 
 [00:43:52] Art Bell:  
-Gloomy and hazy, right after. Yeah. Yep.
+Gloomy and hazy, right after-
+
+[00:43:53] Caller 9 (Al):  
+Yeah.
+
+[00:43:53] Art Bell:  
+Yep. Yep.
 
 [00:43:54] Caller 9 (Al):  
 Yeah. And then one time I was up in Hayward, California, and I was up there for about five hours, and I noticed it was a clean sky in the morning, and then by the mid-afternoon it was- I saw all the chemtrails up there, and then it started getting really ugly looking. And as I drove away, I'm coming down the Five, and I could- I stopped and I looked, and you could just see overhead just this horrible gloom over the skies. Have you found out what's going on yet?
@@ -1138,11 +1147,11 @@ Yes.
 [01:38:34] Howard Storm:  
 And so we started off, and we were watching little scenes, and these were sort of like they were projecting from their memory or record of my life, these scenes of my life, starting off as a baby, and you know, I see my mother and father playing with me, and it just was like to see my parents young and happy, you know, and playing with me as a baby was just so beautiful. And I saw myself growing up and swimming at the beach, and you know, and playing ball, you know, out in the street in the neighborhood. Everything's like delightful and wonderful. And then I see, as my life's going on, things beginning to sort of deteriorate, you know, and there's family fights, and I'm sort of hiding in my room because I don't want to get, you know, clobbered, you know, because of what's going on in the household and pulling back emotionally from my family and the world as a sort of defense mechanism. And then I'm moving. I'm skipping over. I'm not going to tell you the whole story of my life, but I see God gives me the gift of a woman who falls in love with me, who I fall in love with, and I was more interested in the lust part than the love part. And we got married, and we had children. And I see myself just pulling back from people emotionally. I don't want to be involved with people because you're involved with people, you're going to have pain, you're going to get hurt, you know. And so I'm becoming more and more hard-hearted and manipulative of other people, where basically, like everybody else, are like chess pieces that I have to kind of maneuver around or through to make my way.
 
-[01:40:28] Art Bell:  
-Yes.
+[01:40:27] Art Bell:  
+Yes. Yes.
 
 [01:40:29] Howard Storm:  
-Yes. But they- but I'm not interested in their feelings. You know, I'm not interested in them as people. They're just things that you have to deal with all the time. You know, and some of them are pleasurable things to deal with, and some of them are very disagreeable. And so, I just try and adopt this persona of being the biggest, baddest bear in the woods. You know.
+But they- but I'm not interested in their feelings. You know, I'm not interested in them as people. They're just things that you have to deal with all the time. You know, and some of them are pleasurable things to deal with, and some of them are very disagreeable. And so, I just try and adopt this persona of being the biggest, baddest bear in the woods. You know.
 
 [01:40:51] Art Bell:  
 Mm-hmm.
@@ -1316,13 +1325,19 @@ Someone like me, you know, I'd be on the milk train, you know, making all the lo
 Okay. So what- again, what an incredible opportunity to be able to ask all of these questions. I don't suppose you posed one about Buddhists and others who have faith, but not in the God that you're talking about right now, who had Jesus on Earth, you know, and all the rest of that.
 
 [02:00:34] Howard Storm:  
-No, I didn't. You know, I wish I- well, I'm going to get to have this experience again sometime when I leave this world.
+No, I didn't. You know, I wish I- well, I'm going to get to have this experience again sometime-
 
 [02:00:41] Art Bell:  
-But you may not be able to come back and tell us about it, though. Right.
+Yeah.
+
+[02:00:41] Howard Storm:  
+When I leave this world, but-
+
+[02:00:42] Art Bell:  
+You may not be able to come back and tell us about it, though.
 
 [02:00:44] Howard Storm:  
-But at the time, my- I had no religious background. You know, I'd never read the Bible or anything.
+Right. But at the time, my- I had no religious background. You know, I'd never read the Bible or anything.
 
 [02:00:49] Art Bell:  
 Gotcha.
@@ -1685,7 +1700,7 @@ So I went through abuse in that ward as well. Forgive me, it's shaken me up. I'm
 Okay. Well, your impression of him after listening, though, was that he was telling the absolute truth.
 
 [02:27:38] Caller 12 (Eric):  
-Oh, absolutely. I mean, there's a certain a number of psychological indications. That being my field and my bent, and this utter sincerity, the man. You know, there wasn't a lot of flash.
+Oh, absolutely. I mean, there's a certain a number of psychological indications. That being my field and my bent, and this utter sincerity, the man. You know, there wasn't a lot of flash to it.
 
 [02:27:49] Art Bell:  
 No. No. No. No! I know.

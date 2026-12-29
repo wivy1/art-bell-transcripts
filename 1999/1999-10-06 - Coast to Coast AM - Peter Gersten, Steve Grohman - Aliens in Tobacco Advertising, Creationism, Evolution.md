@@ -1334,7 +1334,19 @@ This a whole wealth of information, but again, the website is `www.creationsemin
 Is it .com or .net?
 
 [01:28:35] Steve Grohman:  
-Excuse me, .net. Well, we have both. We have .com and .net, but .com switches over to .net, so we'll go with .net. All right. And then the email is `creation@creationseminar.net`. Right. And a phone number is 603-837-2127.
+Excuse me, .net. Well, we have both. We have .com and .net, but .com switches over to .net, so we'll go with .net.
+
+[01:28:42] Art Bell:  
+All right.
+
+[01:28:43] Steve Grohman:  
+And then the email is `creation@creationseminar.net`.
+
+[01:28:48] Art Bell:  
+Right.
+
+[01:28:49] Steve Grohman:  
+And a phone number is 603-837-2127.
 
 [01:28:56] Art Bell:  
 Give that again. Six zero three.

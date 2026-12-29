@@ -961,7 +961,19 @@ By direct analogy, and it's really more than a metaphor. It's actually at the co
 To create a cyclone.
 
 [01:02:56] Richard C. Hoagland:  
-To create cyclones. Yep. Tom Bearden, by the way, on our next appearance, I would like to appear with Tom Bearden, who is acknowledged at the top of this paper. Tom Bearden is a U.S. Army physicist, retired, who's probably done more single-handedly to resurrect the real Maxwell equations and to point us in the right direction. And he has been claiming for years, Art, that the Russians really have a handle on this physics and have been using it primarily as a military weapon. Now, what's remarkable is that when they made that offer, who I believe it was the Indonesians, it was a Singapore. I forget exactly what southeastern country he was, a southeastern Asian country. The only possible way that they could have offered that to create a cyclone and to put out those fires,
+To create cyclones.
+
+[01:02:57] Art Bell:  
+Yep.
+
+[01:02:58] Richard C. Hoagland:  
+Tom Bearden, by the way, on our next appearance, I would like to appear with Tom Bearden,
+
+[01:03:04] Art Bell:  
+Okay.
+
+[01:03:04] Richard C. Hoagland:  
+who is acknowledged at the top of this paper. Tom Bearden is a U.S. Army physicist, retired, who's probably done more single-handedly to resurrect the real Maxwell equations and to point us in the right direction. And he has been claiming for years, Art, that the Russians really have a handle on this physics and have been using it primarily as a military weapon. Now, what's remarkable is that when they made that offer, who I believe it was the Indonesians, it was a Singapore. I forget exactly what southeastern country he was, a southeastern Asian country. The only possible way that they could have offered that to create a cyclone and to put out those fires,
 
 [01:03:47] Art Bell:  
 Right?
@@ -1963,7 +1975,19 @@ And you look at the size of these guys.
 Right, they're big.
 
 [01:48:40] Richard C. Hoagland:  
-They're huge. Yep. No paleontologist now worth his salt has thought of the obvious problem, which is that you couldn't have Jurassic Park because the damn things would collapse under their own weight. There was a very brilliant engineer named Arthur Young, who showed me a paper he had done many, many years ago. He was the inventor of the Bell helicopter, Art. Right, right. Before he turned to other things, and he was up in Berkeley, and I gave my first public presentation on the Mars data at his institute in Berkeley. Anyway, he gave me a little paper that he'd written oh, 20, 30 years ago, showing two curves parallel to each other. One, all the big guys that live on Earth now, elephants, blue whales, big cats, lions, that kind of thing, right? Rhinoceros, rhinocerai, and then another line showing all the dinosaurs. And what he was able to form were two parallel curves showing that each large animal fit on a curve, but the two curves were not sequenced to each other. In other words, they were parallel. They were not contiguous, indicating to him that somehow gravity of the Earth itself had changed by a factor of a third between the time of Jurassic Park and now. Gravity has increased by a third since the time the dinosaurs lived, and only the hyperdimensional model A predicts this and B explains how it happened, and it goes to the heart of Tom Van Flandern's idea, which is a whole other show.
+They're huge.
+
+[01:48:41] Art Bell:  
+Yep.
+
+[01:48:41] Richard C. Hoagland:  
+No paleontologist now worth his salt has thought of the obvious problem, which is that you couldn't have Jurassic Park because the damn things would collapse under their own weight. There was a very brilliant engineer named Arthur Young, who showed me a paper he had done many, many years ago. He was the inventor of the Bell helicopter, Art.
+
+[01:48:59] Art Bell:  
+Right, right.
+
+[01:49:00] Richard C. Hoagland:  
+Before he turned to other things, and he was up in Berkeley, and I gave my first public presentation on the Mars data at his institute in Berkeley. Anyway, he gave me a little paper that he'd written oh, 20, 30 years ago, showing two curves parallel to each other. One, all the big guys that live on Earth now, elephants, blue whales, big cats, lions, that kind of thing, right? Rhinoceros, rhinocerai, and then another line showing all the dinosaurs. And what he was able to form were two parallel curves showing that each large animal fit on a curve, but the two curves were not sequenced to each other. In other words, they were parallel. They were not contiguous, indicating to him that somehow gravity of the Earth itself had changed by a factor of a third between the time of Jurassic Park and now. Gravity has increased by a third since the time the dinosaurs lived, and only the hyperdimensional model A predicts this and B explains how it happened, and it goes to the heart of Tom Van Flandern's idea, which is a whole other show.
 
 [01:50:08] Art Bell:  
 Right. All right, Wildcard Line, you're on the air with Richard C. Hoagland. Hi.

@@ -849,7 +849,13 @@ Up above, I was in Paris at the time in France, and there was this. I have never
 Yeah.
 
 [01:19:33] Art Bell:  
-It was ecstasy. Yeah. Oh, oh, it was just, it was.
+It was ecstasy.
+
+[01:19:33] Sylvia Browne:  
+It's like having an epiphany.
+
+[01:19:35] Art Bell:  
+Yeah. Oh, oh, it was, it was just, it was inexplicable.
 
 [01:19:38] Sylvia Browne:  
 And that's why, see, and this is what makes me so furious when I hear these doctors say that these people all have the death experience because it's deprivation of oxygen. Then how do you explain the astral projection one?
@@ -1137,7 +1143,7 @@ No. I think what we're constantly seeing, and we see it every day, is dark entit
 Right.
 
 [01:45:36] Sylvia Browne:  
-Because God can be all knowledge, but we are the separate part of God, experiencing for God. No, and actually, that makes us in partnership with God.
+Because God can be all knowledge, but we are the separate part of God, experiencing for God. So it actually, that makes us in partnership with God.
 
 [01:45:47] Art Bell:  
 Fascinating. When I had Hal Lindsey on the other night, we talked a little bit about NDEs, and I've had many, many people come on the program as Dannion has and described positive NDEs.
@@ -2684,10 +2690,16 @@ What do you suppose this white light was?
 The soul was making you aware of the. We have survival both ways. I survived before, I survived during, and I survived after. And that's another example of like I was telling Art off and on through this whole thing. The main thing is survival. I've been here before. I will be here now, and I will be here after.
 
 [03:41:17] Caller 19 (Stan):  
-So that was like maybe his soul coming here, or that soul
+So that was like maybe his soul coming here?
 
-[03:41:22] Sylvia Browne:  
-Showing himself to you.
+[03:41:20] Sylvia Browne:  
+Mm-hmm.
+
+[03:41:21] Caller 19 (Stan):  
+Is that it?
+
+[03:41:21] Sylvia Browne:  
+Or his soul showing himself to you.
 
 [03:41:23] Caller 19 (Stan):  
 I see. Well, I really appreciate your time. And, Art, Dannion isn't a phony, by the way, either.

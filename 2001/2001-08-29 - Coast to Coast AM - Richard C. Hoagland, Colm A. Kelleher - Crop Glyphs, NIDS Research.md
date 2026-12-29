@@ -472,7 +472,13 @@ They actually FedExed it.
 They FedExed it.
 
 [00:49:19] Colm Kelleher:  
-And this was a six-year-old Red Angus, so it was a pretty heavy FedEx parcel. But actually, the deputy sheriff had the presence of mind to put it on dry ice for a good. Actually, it was over the holiday weekend, so
+And this was a six-year-old Red Angus, so it was a pretty heavy FedEx parcel. But actually, the deputy sheriff had the presence of mind to put it on dry ice for a-
+
+[00:49:36] Art Bell:  
+Good.
+
+[00:49:36] Colm Kelleher:  
+Actually, it was over the holiday weekend, so
 
 [00:49:39] Art Bell:  
 Oh great for everybody's sake. Good.

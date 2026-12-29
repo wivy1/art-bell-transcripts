@@ -444,8 +444,17 @@ One that really kind of strikes me is a fellow who was very typical, kind of a k
 
 He looked to the left and saw a kind of praying-mantis-type extraterrestrial figure headed towards him with a long head, a moderate torso, long skinny limbs, long fingers, thin, and a gentle appearance with that kind of characteristic crook to the elbow and the arms and wrists and the legs that make people think of sort of the kind of stick figureish praying mantis insect, although we're clearly talking about a humanoid extraterrestrial here, not an insect.
 
-[00:46:45] Richard Boylan:  
-And he put his head in at the corner of the house and rubbed his pants. He was so scared. The praying mantis extraterrestrial grabbed his arm, and suddenly he felt no longer afraid.
+[00:46:45] Art Bell:  
+Mm.
+
+[00:46:46] Richard Boylan:  
+And he put his head in at the corner of the house and wet his pants, he was so scared.
+
+[00:46:56] Art Bell:  
+Mm-hmm.
+
+[00:46:57] Richard Boylan:  
+The praying mantis extraterrestrial grabbed his arm, and suddenly he felt no longer afraid.
 
 The being left him, led him across their yard and down the hill to the spaceship, which was had a lead gray appearance, and they got inside the craft and then were put on a metal table and so forth with a kind of examination with a long white metal tube used as a kind of scanning device right across its body. Some other procedures and after this he was there was a injection of some liquid put into his spine and then a couple other beings came into this internal room in the UFO. They were seated at a bunch of controls. He could see out his yard outside the window of this craft.
 
@@ -681,13 +690,19 @@ And, of course, last year and the year before, there were a lot of sightings in 
 Yeah, I've personally seen vehicles that were glowing spherical-type craft coming out of that general area within the past four months.
 
 [01:06:55] Richard Boylan:  
-No, you thought that at night?
+Now, are you talking about at night?
 
 [01:06:57] Caller 3 (Mark):  
-Yes. Usually right around quarter of eleven.
+Yes.
+
+[01:06:58] Richard Boylan:  
+And glowing-
+
+[01:06:58] Caller 3 (Mark):  
+Usually right around quarter of eleven at night.
 
 [01:07:00] Richard Boylan:  
-And night. What about their glow or their illumination struck you as different than general military aircraft?
+And glo- What about their glow or their illumination struck you as different than general military aircraft?
 
 [01:07:07] Caller 3 (Mark):  
 Well, it was almost like an incandescent bulb floating in the sky, rather than a set of landing lights. And this was fairly large things that appeared to be about 50 feet in diameter.
@@ -863,8 +878,8 @@ Oh, yes.
 [01:23:34] Richard Boylan:  
 You know, it was all over the Michigan papers. But I was up in Dayton, Ohio, last weekend at a UFO conference, and asked the audience there how many people heard about the Michigan flap, and Ohio touches borders with Michigan.
 
-[01:23:47] Caller 7 (Peter Davenport):  
-Doctor,
+[01:23:47] Art Bell:  
+Doctor, we've got-
 
 [01:23:48] Richard Boylan:  
 Almost nobody have heard anything.
@@ -876,9 +891,9 @@ Okay, Doctor, we've got to pause here. Every line is lit. Stay right where you a
 And of course, one world political order, and then one world government.
 
 [01:29:23] Richard Boylan:  
-Well, first part of the question about the technologies being used to deceive us. There's no question that the least elements within the United States. I'm not sure the government, that the Congress and the President are in control of. It is involved totally here. It seems to be compartmented off, and it's very black operations. But somebody, somebody who will not let the National Security Council know who they are, has backengine, has retrieved the authors. Is keeping them. Is using the technology. has.
+Well, first part of the question about the technologies being used to deceive us. There's no question that the- at least elements within the United States. I'm not sure the government, that the Congress and the President are in control of. It is involved totally here. It seems to be compartmented off, and it's very black operations. But somebody, somebody who will not let the National Security Council know who they are, has backengine- has retrieved the saucers, is keeping them, is using the technology, has-
 
-We know because another part of that same '92 tripart that we talked about, my Area 51 sightings. I saw the place where those crafts are made. I saw the same self same craft in very brief operational test flight at three in the morning above the Northrop secret aerospace facility factory in buried in the Tehachapi Mountains northwest of Lancaster, California. I saw four craft there rise up off a pad above the Northrop facility and reach brief altitude and take about a mile of loop and come back. And they were the same color, the same glow. And this time, I was closer to them. There was no mountain range in the way, and I saw that when they landed and the glow came off the skin of the craft, that it went back to a metallic kind of aluminum color. And I could see little backlit portholes in the side of the craft.
+We know because another part of that same '92 trip, Art, that we talked about, my Area 51 sightings. I saw the place where those craft are made. I saw the same self same craft in very brief operational test flights at three in the morning above the Northrop secret aerospace facility factory in buried in the Tehachapi Mountains northwest of Lancaster, California. I saw four craft there rise up off a pad above the Northrop facility and reach brief altitude and take about a mile of loop and come back. And they were the same color, the same glow. And this time, I was closer to them. There was no mountain range in the way, and I saw that when they landed and the glow came off the skin of the craft, that it went back to a metallic kind of aluminum color. And I could see little backlit portholes in the side of the craft.
 
 So it's very clear that this is a technology that elements within the aerospace industry and military intelligence have acquired and mastered to some degree.
 
