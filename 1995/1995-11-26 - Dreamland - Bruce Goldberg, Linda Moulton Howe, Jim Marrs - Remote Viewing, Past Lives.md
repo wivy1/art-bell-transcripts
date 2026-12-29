@@ -32,7 +32,13 @@ That's question one.
 That's one of the things they discovered while working at SRI with this phenomenon. They were doing experiments where they would send out a team of people who would have computer-generated locations in sealed envelopes, and when they got out a certain distance, they would open the envelope and go to this location. Meanwhile, back at the laboratory, a remote viewer would, at a certain time, try to see if he could envision where these people were. And they had some tremendous success with this particular experiment. They had a fellow named Pat Price who was a former police inspector, and he apparently had some very fine human psychic ability. And what they suddenly discovered was, on one particular occasion, was that Pat Price gave them a very definite, clear description of the location 20 minutes before the people arrived there. So they begin to realize. Did some other experimentation and concluded that this remote viewing ability is not necessarily limited by time. There are several other examples I could give to you, but that was one of the things they determined.
 
 [00:03:14] Art Bell:  
-Sorry, we're short on time, Jim. One other question: psychic warfare-that's what you called it. The psychic warfare program, right? Yeah, would it be called more properly psychic warfare, which implies an ability to do damage, or psychic sight, or maybe psychic spying? In other words, is there the ability with the power of the mind to affect others one way or the other?
+Sorry, we're short on time, Jim. One other question: psychic warfare-that's what you called it.
+
+[00:03:19] Jim Marrs:  
+The psychic warfare program, right.
+
+[00:03:20] Art Bell:  
+Would it, would, would, would it-yeah, would it be called more properly psychic warfare, which implies an ability to do damage, or psychic sight, or maybe psychic spying? In other words, is there the ability with the power of the mind to affect others one way or the other?
 
 [00:03:36] Jim Marrs:  
 This was one of the things they were very concerned about, and there may be other programs using other methodology. For instance, ELF, extremely low frequency, maybe even MK Ultra-type mind control things that would impinge on that. But the remote viewers that I have talked to, the spies, have said that over a period of time they came to realize that apparently you cannot physically do anything to anybody. You can simply look.
@@ -272,7 +278,13 @@ If you work, if you could be exposed to a, you know, having tea with Saddam Huss
 Look, this is very important, doctor, because we're in a day and age where we get stories about people cutting women open and taking their babies. You know, in Chicago, near Chicago, that kind of thing. I mean, it's just by the day. You think it cannot get worse, and it does. So the technique you describe could be very valuable.
 
 [00:21:21] Bruce Goldberg:  
-Oh, as a matter of fact, I use it myself because you know, my office, most of my patients are what you would consider, I would consider to be average, say, middle class people. But I have patients, women who have been abused sexually, sexual harassment on the job. I've had people who have been brutalized by the police department unnecessarily. Or I have, I see, I see patients. My they don't come to me to brag about how great their lives are. I see negativity and a lot of very degenerative behavior or victimizations, if you will, on a daily basis, and I tune it out by using these techniques. In fact, I train them to do that because people who live in situations that they cannot change-it's a matter of how they respond to it. If they don't use these techniques, they're going to wind up either on a lot of medication or in some place with rubber walls for their beds.
+Oh, as a matter of fact, I use it myself because you know, my office, most of my patients are what you would consider, I would consider to be average, say, middle class people. But I have patients, women who have been abused sexually, sexual harassment on the job. I've had people who have been brutalized by the police department unnecessarily. Or I have, I see, I see patients. My they don't come to me to brag about how great their lives are. I see negativity and a lot of very degenerative behavior or-
+
+[00:21:46] Art Bell:  
+Sure.
+
+[00:21:46] Bruce Goldberg:  
+victimizations, if you will, on a daily basis, and I tune it out by using these techniques. In fact, I train them to do that because people who live in situations that they cannot change-it's a matter of how they respond to it. If they don't use these techniques, they're going to wind up either on a lot of medication or in some place with rubber walls for their beds.
 
 [00:22:03] Art Bell:  
 All right, Dr. Goldberg, stand by just a moment. We'll be right back to you. I'm still playing a little catch-up. One, one, not. All right, again, I'm going to bore in on this, Dr. Goldberg. Question for you about dreams: How is one to delineate, or can you, between a dream that involves something, some sort of precognition, or some viewing of something that occurred in the present or past, and absolute random firing of synapses that result in some sort of weird story that scares you or makes you happy. In other words, a ridiculous, made-up, in-the-brain dream.
@@ -344,7 +356,13 @@ That's question one.
 That's one of the things they discovered while working at SRI with this phenomena. They were doing experiments where they would send out a team of people who would have computer-generated locations in sealed envelopes, and when they got out a certain distance, they would open the envelope and go to this location. Meanwhile, back at the laboratory, a remote viewer would, at a certain time, try to see if he could envision where these people were. And they had some tremendous success with this particular experiment. They had a fellow named Pat Price who was a former police inspector, and he apparently had some very fine-honed psychic ability. And what they suddenly discovered was, on one particular occasion, was that Pat Price gave them a very definite, clear description of the location 20 minutes before the people arrived there. So they began to realize, did some other experimentation, and concluded that this remote viewing ability is not necessarily limited by time. There are several other examples I could give to you, but that was one of the things they determined.
 
 [00:33:04] Art Bell:  
-Sorry, we're short on time, Jim. One other question: psychic warfare-that's what you called it. The psychic warfare program, right? Yeah, would it be called more properly psychic warfare, which implies an ability to do damage, or psychic sight, or maybe psychic spying? In other words, is there the ability with the power of the mind to affect others one way or the other?
+Sorry, we're short on time, Jim. One other question: psychic warfare-that's what you called it.
+
+[00:33:10] Jim Marrs:  
+The psychic warfare program, right.
+
+[00:33:10] Art Bell:  
+Would it, would, would, would it-yeah, would it be called more properly psychic warfare, which implies an ability to do damage, or psychic sight, or maybe psychic spying? In other words, is there the ability with the power of the mind to affect others one way or the other?
 
 [00:33:27] Jim Marrs:  
 This was one of the things they were very concerned about, and there may be other programs using other methodology. For instance, ELF, low, you know, extremely low frequency, maybe even MK Ultra-type mind control things that would impinge on that. But the remote viewers that I have talked to, the spies, have said that over a period of time they came to realize that apparently you cannot physically do anything to anybody. You can simply look.
@@ -580,7 +598,13 @@ You can work if you could be exposed to a, you know, having tea with Saddam Huss
 Look, this is very important, doctor, because we're in a day and age where we get stories about people cutting women open and taking their babies, you know, in Chicago, near Chicago, that kind of thing. I mean, it's just by the day. You think it cannot get worse, and it does. So the technique you describe could be very valuable.
 
 [00:51:11] Bruce Goldberg:  
-Oh, as a matter of fact, I use it myself because you know, my office, most of my patients are what you would consider, I would consider, to be average, say, middle class people. But I have patients, women, who have been abused sexually, sexual harassment on the job. I've had people who have been brutalized by the police department unnecessarily. Or I have, I see, I see patients. My they don't come to me to brag about how great their lives are. I see negativity and a lot of very degenerative behavior or victimizations, if you will, on a daily basis. And I tune it out by simply using these techniques. In fact, I train them to do that because people who live in situations that they cannot change, it's a matter of how they respond to it. If they don't use these techniques, they're going to wind up either on a lot of medication or in some place with rubber walls for their beds.
+Oh, as a matter of fact, I use it myself because you know, my office, most of my patients are what you would consider, I would consider, to be average, say, middle class people. But I have patients, women, who have been abused sexually, sexual harassment on the job. I've had people who have been brutalized by the police department unnecessarily. Or I have, I see, I see patients. My they don't come to me to brag about how great their lives are. I see negativity and a lot of very degenerative behavior or-
+
+[00:51:36] Art Bell:  
+Sure.
+
+[00:51:36] Bruce Goldberg:  
+victimizations, if you will, on a daily basis. And I tune it out by simply using these techniques. In fact, I train them to do that because people who live in situations that they cannot change, it's a matter of how they respond to it. If they don't use these techniques, they're going to wind up either on a lot of medication or in some place with rubber walls for their beds.
 
 [00:51:54] Art Bell:  
 All right, Dr. Goldberg, stand by. Just a moment. We'll be right back to you. I'm still playing a little catch-up here. GMX is a magnetic water conditioner that does work. I, you know, sometimes I don't know what else to say except to tell you, my experience. I know what I'm talking about. Trust me, it works. They came and installed it in my home. I was doubting Thomas. I wouldn't have paid a cent, and I didn't. I'll be honest with you, I didn't. You know, obviously they wanted me to advertise it, but I kind of went for rump in barump when they came and put it in. But lo and behold, scaling build up on your faucet. Actually, you unscrew the aerator and look in there on your shower head, whatever. That will break up and go away. It's done by magnetic arrays. You'll have the most wonderfully conditioned water when it's all over, and you won't have to haul salt. You won't have to buy a big expensive machine that breaks down all the time. Mine always did, and it works. Now, you're probably going to hump in whatever city you're in, and so I'll tell you just this: you've got a 90-day money back, absolute, unqualified, unconditional guarantee. If it doesn't work in 90 days, you get your money back. It is $600. That is a one time expense. It installs in 10 minutes. You can take it with you, and so there you are. That's GMX. If you believe me, try it. Even if you don't try it, you've got 90 days to get your money back. And this is an absolute deadline. People at GMX are going to be taking a break in December, so you must know that the end of November is the last time that, with an order of GMX, you get a copy of my book, The Art of Talk, free of charge. The number to call is 1-800-4060-GMX. That's 1-800-4060-GMX. Many of you health conscious folks are familiar with antioxidants and their amazing health benefits. Now, vitamin C is probably the most famous of these. UCLA scientists found that antioxidant vitamin C can help avoid cancers, strokes, heart attacks, increase life expectancy an average of five years. Well, now there are new antioxidants on the market, and listen, scientists say they are 20 times more powerful than vitamin C and 50 times the power of vitamin E, another antioxidant. They're called pycnogenols, the super antioxidants. You want to remember that if you're a health conscious individual. Why? Well, according to Richard Passwater, PhD, and authority in the field, you're being bombarded by something called free radicals, toxins, environmental and otherwise, that break down cells, damage tissue, cause you to age faster, develop stiff joints and wrinkles sooner than you ought to. How can you fight these free radicals that bombard you every day? Antioxidants and pycnogenols are the most effective antioxidant you can buy today. To order this amazing new food supplement, I'm taking, call the folks at Health Naturally at 1-800-856-1119. These pycnogenols are pharmaceutical grade, made from 95% pure grape seed extract. It's the very purest on the market, giving you the most benefits. Call 1-800-856-1119. That's 1-800-856-1119. All right, again, I'm going to bore in on this, Dr. Goldberg. Question for you about dreams: How is one to delineate, or can you, between a dream that involves something, some sort of precognition, or some viewing of something that occurred in the present or past, and absolute random firing of synapses that result in some sort of weird story that scares you or makes you happy? In other words, a ridiculous, made up in the brain dream.
@@ -1017,7 +1041,13 @@ But that's- now that's very different because false memory, and that's like lead
 Okay?
 
 [01:12:58] Bruce Goldberg:  
-And you were just watching it now. Somebody else is doing the experiment, and you were sitting in a chair 15 feet away from it, where you could have no effect at all on the dials, whatever's going on, the variables. Yes. You're just watching it. If you turn your head away and don't watch the experiment, somebody else does. Your reality is different. You're not looking at that experiment, means you haven't observed it. In reality, that experiment didn't happen. That's what quantum physics says. Actually, proved it mathematically. You have to observe it for it to be a realization. But in reality, in your mind, you have not created that reality, and you create there is a void.
+And you were just watching it now. Somebody else is doing the experiment, and you were sitting in a chair 15 feet away from it, where you could have no effect at all on the dials, whatever's going on, the variables.
+
+[01:13:06] Art Bell:  
+Yes.
+
+[01:13:06] Bruce Goldberg:  
+You're just watching it. If you turn your head away and don't watch the experiment, somebody else does. Your reality is different. You're not looking at that experiment, means you haven't observed it. In reality, that experiment didn't happen. That's what quantum physics says. Actually, proved it mathematically. You have to observe it for it to be a realization. But in reality, in your mind, you have not created that reality, and you create there is a void.
 
 [01:13:31] Art Bell:  
 Yeah, but there's a delay. We must delineate between the physical sciences and the kind of science you are talking about.
@@ -1517,7 +1547,16 @@ Well, the most unusual dreams were the light people that I mentioned earlier abo
 All right, good. East of the Rockies. Not a lot of time. You're on the air with Dr. Goldberg. Hi.
 
 [01:50:04] Caller 13 (Ruby):  
-Hi. All right. This is Ruby in Missouri. I'd like to ask Dr. Goldberg a question. All right. Sure. Just a second ago, you said David Koresh created his own Armageddon, correct?
+Hi, Art. This is Ruby in Missouri. I'd like to ask Dr. Goldberg a question.
+
+[01:50:08] Art Bell:  
+All right.
+
+[01:50:08] Bruce Goldberg:  
+Sure.
+
+[01:50:09] Caller 13 (Ruby):  
+Just a second ago, you said David Koresh created his own Armageddon, correct?
 
 [01:50:13] Art Bell:  
 No, I asked and he confirmed. Yes.

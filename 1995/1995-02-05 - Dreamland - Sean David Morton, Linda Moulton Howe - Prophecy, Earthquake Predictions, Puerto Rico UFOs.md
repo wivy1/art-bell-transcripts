@@ -1293,7 +1293,13 @@ Yes, sir. Art, Sean, this is Bryce in Wichita.
 How you doing, Bryce?
 
 [01:47:10] Caller 14 (Bryce):  
-Hi. The question, not so much on the future, Sean, but on the past. Yes. What do you know about like the occult forces prior to Nazi Germany that Hitler utilized to start his reign of terror?
+Hi. The question, not so much on the future, Sean, but on the past, like-
+
+[01:47:15] Sean David Morton:  
+Yes.
+
+[01:47:15] Caller 14 (Bryce):  
+What do you know about like the occult forces prior to Nazi Germany that Hitler utilized to start his reign of terror?
 
 [01:47:24] Sean David Morton:  
 Well, there's a couple of books on it that are pretty interesting. There's Morning of the Magicians by Jacques Bergier.

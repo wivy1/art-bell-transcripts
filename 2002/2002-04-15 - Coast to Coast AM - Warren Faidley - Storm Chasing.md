@@ -1415,7 +1415,13 @@ Well, I tell you what, most journalists, and I believe there's even old footage 
 No, actually, there's another side of this, and a lot of people won't understand it. But I've not seen an F5, but I've seen plenty of tornadoes, and the listeners aren't going to understand this because people have been killed, and you know, a lot of houses have been destroyed, and towns have been destroyed. But there's something incredibly beautiful about that demonstration of nature. Beautiful is a dangerous word to use, but it's true, isn't it?
 
 [01:40:31] Warren Faidley:  
-Absolutely. To see a storm that's towering, you know, over three times the height of Mount Everest, or close to it, sometimes. Oh, yeah. And just the colors, and the power, and the energy of that, and the light-the light, the way the light plays on these storms-it's just, it's just beautiful. And you know, people usually have two opinions. They're either terrified of storms, as a lot of people probably were in your area today, or they're fascinated. It's it seems that people's interest swings one way or the other.
+Absolutely. To see a storm that's towering, you know, over three times the height of Mount Everest, or close to it, sometimes.
+
+[01:40:39] Art Bell:  
+Yep. Oh, yeah.
+
+[01:40:41] Warren Faidley:  
+And just the colors, and the power, and the energy of that, and the light-the light, the way the light plays on these storms-it's just, it's just beautiful. And you know, people usually have two opinions. They're either terrified of storms, as a lot of people probably were in your area today, or they're fascinated. It's it seems that people's interest swings one way or the other.
 
 [01:41:01] Art Bell:  
 Well, it's fascinating to listen to if you weren't in it. And perhaps when we look back on it, we can stay. We can say, remember the storm of 2002? You know, then it'll be fascinating. In the middle of it today, it was simply downright frightening,
