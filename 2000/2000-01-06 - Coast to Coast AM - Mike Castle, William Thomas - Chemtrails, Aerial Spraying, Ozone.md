@@ -1248,69 +1248,69 @@ All right. So we're on it. Thank you, gentlemen.
 Good night, all.
 
 [01:48:44] Art Bell:  
-West of the Rockies, you're on the air. Hello? Hello.
+West of the Rockies, you're on the air.
 
-[01:48:54] Caller 6 (R.L.):  
-Hi,
+[01:48:52] Caller 6:  
+Hello?
+
+[01:48:53] Art Bell:  
+Hello.
+
+[01:48:54] Caller 6:  
+Hi. Is this Art Bell?
 
 [01:48:55] Art Bell:  
-Is this R.L.?
-
-[01:48:56] Caller 6 (R.L.):  
 It is.
 
-[01:48:56] Art Bell:  
-Hey, R.L., how's it going tonight?
-
-[01:48:58] Caller 6 (R.L.):  
-I'm fine.
+[01:48:56] Caller 6:  
+Hey, Art, how's it going tonight?
 
 [01:48:58] Art Bell:  
-Where are you?
+Uh, fine. Where are you?
 
-[01:48:59] Caller 6 (R.L.):  
-I'm over here in Pasco, Washington.
+[01:48:59] Caller 6:  
+I'm over here in, in, uh, Pasco, Washington.
 
 [01:49:03] Art Bell:  
 Oh, okay.
 
-[01:49:04] Caller 6 (R.L.):  
+[01:49:04] Caller 6:  
 Yeah. Yeah, I've been listening to your show for couple of months. I've been trying to call and call and call and nothing's went through.
 
 [01:49:13] Art Bell:  
 Well, here you are.
 
-[01:49:13] Caller 6 (R.L.):  
+[01:49:13] Caller 6:  
 I'm finally on. Okay. Well, a while back, back in the mid-'80s, me and my nephew was over in Yakima, Washington, and this is probably about like.
 
 [01:49:33] Art Bell:  
 You've got your radio on, don't you?
 
-[01:49:35] Caller 6 (R.L.):  
+[01:49:35] Caller 6:  
 Yeah, hang on, hang on.
 
 [01:49:37] Art Bell:  
 It's absolutely impossible to have your radio on, folks. It'll make you sound all disconnected and like you don't know what you're talking about. Confusing. Anyway, you were in Washington.
 
-[01:49:47] Caller 6 (R.L.):  
+[01:49:47] Caller 6:  
 Yeah, and we was we're walking up the freeway. It's probably about three or four o'clock in the morning, and we seen some kind of object. This is honest truth. This is not made up or nothing. This object come up in back of these hills, had these two blue like circles on each end.
 
 [01:50:10] Art Bell:  
 Yes.
 
-[01:50:11] Caller 6 (R.L.):  
+[01:50:11] Caller 6:  
 And like a blue or whitish line through the middle of it, and it came up and back at the hills, went back, it backed up, went forward, went back again, and just like took off.
 
 [01:50:26] Art Bell:  
 So what do you think you saw?
 
-[01:50:28] Caller 6 (R.L.):  
+[01:50:28] Caller 6:  
 I do not know. But the weirdest thing was is that I was watching that series on Sightings, and they showed the same thing on Sightings. And the-
 
 [01:50:41] Art Bell:  
 And you went, oh my.
 
-[01:50:43] Caller 6 (R.L.):  
+[01:50:43] Caller 6:  
 Yeah, exactly.
 
 [01:50:43] Art Bell:  

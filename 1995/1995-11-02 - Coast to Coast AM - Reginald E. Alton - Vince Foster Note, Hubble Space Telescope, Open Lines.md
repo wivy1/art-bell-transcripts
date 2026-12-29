@@ -1947,8 +1947,8 @@ KCMO.
 [01:56:17] Caller 20:  
 Yes.
 
-[01:56:18] Unknown Speaker 3:  
-Huh.
+[01:56:18] Art Bell:  
+Uh-huh.
 
 [01:56:19] Caller 20:  
 I heard you were on today.
@@ -2202,7 +2202,7 @@ The matsut... excuse me?
 [02:03:56] Caller 23:  
 Matsutake. It is mainly consumed by the Japanese, and I'm just so glad I got a hold of you to put this forum out there because a lot of people don't understand this. It's a multi-million-dollar business, and it's all virtually underground.
 
-[02:04:15] Unknown Speaker 4:  
+[02:04:15] Unknown Speaker 3:  
 Yep.
 
 [02:04:16] Caller 23:  
@@ -2223,7 +2223,7 @@ It's discouraging, and it's just... it doesn't need to be. But the federal gover
 [02:05:17] Art Bell:  
 Well, that might be a little unfair. I doubt that they would condone the shooting of anybody.
 
-[02:05:23] Unknown Speaker 5:  
+[02:05:23] Unknown Speaker 4:  
 Absolutely,
 
 [02:05:24] Caller 23:  
