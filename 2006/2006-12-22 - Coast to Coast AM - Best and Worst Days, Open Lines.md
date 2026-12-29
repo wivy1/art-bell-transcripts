@@ -592,7 +592,7 @@ Yeah.
 So, have you come to terms with it finally?
 
 [01:14:19] Caller 12 (Jay):  
-Yeah, it's interesting because obviously I told family and close friends, and it not long after that it actually happened to a relative of mine, same sort of situation, and it's funny in terms of you know dealing with it with the insurance company and lawyers and things, and they say, oh yeah, well you know that happened to my uncle, it it's not an unusual occurrence, but you know you still.
+Yeah, it's interesting because obviously I told family and close friends, and it not long after that it actually happened to a relative of mine, same sort of situation, and it's funny in terms of you know dealing with it with the insurance company and lawyers and things, and they say, oh yeah, well you know that happened to my uncle, it it's not an unusual occurrence, but you know you still think about it.
 
 [01:14:51] Art Bell:  
 No, no, of course it's not. Yeah, it's not an unusual occurrence, but oh yes, if you take a life, no matter the circumstance, that will be with you for the rest of your life. Thankfully, that is one thing that has never occurred to me, and I don't ever want it to. It would just be on your conscience and it would be on your mind forever. So I can easily imagine that would be the worst day of your life. First-time caller line, Mike in Idaho. You're on the air.
@@ -751,10 +751,16 @@ No, the no. You know what? That was the weird. The only person hurt was me. I ha
 I'm sure you did.
 
 [01:34:07] Caller 15 (Jim):  
-15 days in the Grey Bar Motel, you know, and you know, and and and you know, I to this day I say to myself, I deserved it. You know, but you know, I mean, yeah, I had a sleep problem and stuff like that. But what a time to take the wrong medicine with alcohol.
+15 days in the Grey Bar Motel, you know, and you know, and and and you know, I to this day I say to myself, I deserved it. You know, but you know, I mean, yeah, I had a sleep problem and stuff like that. But what a time to take the wrong medicine with alcohol. And—
 
 [01:34:21] Art Bell:  
-I hear you. Well, that's definitely qualifying as a bad day, Jim. Definitely driving into a house. My God. I wonder how many of us get warnings of a bad day. I mean, could we become so sensitive that instead of proceeding into the day, we just decide, no, you know, this feels everything about this day. Have you had one of those? Everything about this day feels wrong. I'm just going to stay home, lay on the couch, and watch a little TV. I'm not going to expose myself to the possibility. No, most of us don't do that, do we? Wonder how many people have saved themselves. Of course, you never really know, would you? Even if you had that feeling and you took it easy and nothing happened, you would say, "Well, that was you know, I was kind of dumb, wasn't I? That was dumb. I just I thought it was going to be a bad day and I stayed home and nothing happened." Well, you'll never know, will you? Whether it would have been an awful day, whether it could have been the day you would die, you wouldn't know. A wild card line, number four, I think it is, Christopher in Pueblo, Colorado.
+I hear you.
+
+[01:34:21] Caller 15 (Jim):  
+Yeah.
+
+[01:34:22] Art Bell:  
+Well, that's definitely qualifying as a bad day, Jim. Definitely driving into a house. My God. I wonder how many of us get warnings of a bad day. I mean, could we become so sensitive that instead of proceeding into the day, we just decide, no, you know, this feels everything about this day. Have you had one of those? Everything about this day feels wrong. I'm just going to stay home, lay on the couch, and watch a little TV. I'm not going to expose myself to the possibility. No, most of us don't do that, do we? Wonder how many people have saved themselves. Of course, you never really know, would you? Even if you had that feeling and you took it easy and nothing happened, you would say, "Well, that was you know, I was kind of dumb, wasn't I? That was dumb. I just I thought it was going to be a bad day and I stayed home and nothing happened." Well, you'll never know, will you? Whether it would have been an awful day, whether it could have been the day you would die, you wouldn't know. A wild card line, number four, I think it is, Christopher in Pueblo, Colorado.
 
 [01:35:27] Caller 16 (Christopher):  
 Yes, first of all, I'd like to say what an honor it is to speak with you, and how much I'm a huge fan of this show since about 1984. I've been listening off and on, but I want to tell you about my worst and best day in that order.

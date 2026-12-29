@@ -3137,10 +3137,10 @@ All right. East of the Rockies, you're on the air with Richard C. Hoagland.
 Yeah, I think you people are a bunch of paranoid, overzealous idiots.
 
 [03:19:28] Art Bell:  
-Well, there was another brilliant comment. West of the Rockies, you're on the air with Richard C. Hoagland.
+Well, there was another brilliant comment. West of the Rockies, you're on the air with Richard Hoagland. Hi.
 
-[03:19:32] Caller 14 (EK):  
-Hi. Hi. I go by EK in your chat room, and there's a lot of people talking about it now. But one thing that's interested me: the show "Contact." A lot of the regular reporters, like John Holliman, were featured in it as if they were doing real reports. And I wondered what was going through his mind. I think he must have thought of Richard at that point.
+[03:19:33] Caller 14 (EK):  
+Hi. I go by EK in your chat room, and there's a lot of people talking about it now. But one thing that's interested me: the show "Contact." A lot of the regular reporters, like John Holliman, were featured in it as if they were doing real reports. And I wondered what was going through his mind. I think he must have thought of Richard at that point.
 
 [03:19:52] Richard C. Hoagland:  
 You know, that's the first question I'm going to ask him when I get to him when he gets back from vacation next week.

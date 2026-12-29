@@ -2377,7 +2377,13 @@ Oh well, what did your friend find?
 Well, he didn't find anything either. It was just a name that we coined to call him.
 
 [01:55:18] Caller 17 (Scarlett):  
-Okay, and I wanted to ask about the hair in the photo on the internet. It almost looked like the alien has a mohawk, but it doesn't look quite like hair. Was there hair down the center of?
+Okay, and I wanted to ask about the hair in the photo on the internet. It almost looked like the alien has a mohawk, but it doesn't look quite like hair.
+
+[01:55:29] Jonathan Reed:  
+No.
+
+[01:55:29] Caller 17 (Scarlett):  
+Was there hair down the center of the head?
 
 [01:55:31] Art Bell:  
 Yeah, that's a good question. What do we see back there?
@@ -3298,7 +3304,7 @@ Well, you'll get plenty of that now.
 You know, there's a lot of information here. This isn't about just the photographs. This is about getting the information out, letting people decide for themselves. You know, by reading the story, by listening to you, Art, who has given us a wonderful forum to get some of this information out.
 
 [02:24:24] Art Bell:  
-Well, I felt that it was important to have you two on one last time to face the audience and answer the tough questions, and so that's what we have done.
+Well, I felt that it was important to have you two on one last time to face the audience and ask - answer the tough questions, and so that's what we have done.
 
 [02:24:35] Robert Raith:  
 Thank you, Art,

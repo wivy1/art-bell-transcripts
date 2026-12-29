@@ -727,7 +727,13 @@ Yes. Now, shall I respond?
 Sure.
 
 [01:00:49] Guy Finley:  
-Hogwash. Look, here's what I'm saying. I'm saying that in this instance, that this whole idea of this of what we'll call rational anger is a way in which we have finally come to the point where, because we can no longer explain to ourselves what to do with these problems, we have found ways to accept these things. I'm not saying, Art, that someone who commits a heinous crime. I mean this from the bottom of my heart. I think that part of the problem with all of us today is that we don't understand all of the various levels of life that are inhabiting this planet at the same time. There are beings walking around in human bodies that aren't human beings at all. Well, I don't. And I'd be the first one to pull the switch, the first one. So this has nothing to do with being weak, naive, and giving those idiots rights. They have. They should have no rights. If they commit a crime, they should not have those kind of rights. But we're not discussing that.
+Hogwash. Look, here's what I'm saying. I'm saying that in this instance, that this whole idea of this of what we'll call rational anger is a way in which we have finally come to the point where, because we can no longer explain to ourselves what to do with these problems, we have found ways to accept these things. I'm not saying, Art, that someone who commits a heinous crime. I mean this from the bottom of my heart. I think that part of the problem with all of us today is that we don't understand all of the various levels of life that are inhabiting this planet at the same time. There are beings walking around in human bodies that aren't human beings at all.
+
+[01:01:35] Art Bell:  
+Well, I don't disagree with that.
+
+[01:01:36] Guy Finley:  
+And I'd be the first one to pull the switch, the first one. So this has nothing to do with being weak, naive, and giving those idiots rights. They have. They should have no rights. If they commit a crime, they should not have those kind of rights. But we're not discussing that.
 
 [01:01:58] Art Bell:  
 Okay.
@@ -1005,10 +1011,16 @@ No questions asked.
 No time to think about it. No, no time.
 
 [01:21:42] Caller 1 (John):  
-There is time to think. That's the whole thing. Is the training, the experience, and the background you have-split seconds, correct-and hundreds of a second, right?
+There is time to think. That's the whole thing. Is the training, the experience, and the background you have split seconds-
 
-[01:21:50] Art Bell:  
-You react automatically, don't you?
+[01:21:47] Art Bell:  
+Correct.
+
+[01:21:48] Caller 1 (John):  
+and hundredths of a second to react.
+
+[01:21:49] Art Bell:  
+Right. And you react automatically, don't you?
 
 [01:21:52] Caller 1 (John):  
 Yes, you do.
@@ -1667,7 +1679,13 @@ Okay.
 Basically, I'm a martial artist, and any kind of fear or anything done for the purpose of revenge, I feel is wrong. Does that make sense?
 
 [01:55:50] Art Bell:  
-Well, I hear what you're saying. Yes, I hear what you're saying. But I don't agree with it.
+Well, I hear what you're say- Yes, I hear what you're saying.
+
+[01:55:54] Caller 6 (Don):  
+If, um-
+
+[01:55:55] Art Bell:  
+But I don't agree with it.
 
 [01:55:56] Caller 6 (Don):  
 If your goal was to is to sell books, and you have to reevaluate your goal. Your goal was to sell books, so you went to another bookstore and you're selling your book.

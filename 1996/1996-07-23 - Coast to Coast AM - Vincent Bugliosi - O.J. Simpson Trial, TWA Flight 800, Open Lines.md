@@ -1055,10 +1055,10 @@ Do I think it was? No.
 Could it have been? Yes.
 
 [01:43:45] Caller 11:  
-Well, that's what I was thinking.
+Well, that's what I was thinking. Maybe it could have -
 
 [01:43:49] Art Bell:  
-Maybe it could have been a submarine. All right. Well, look. At this point, it could have been anything, but I think that they think that it was a stinger. That's why they're swarming over the whole place right now. There also, by the way, was a report that there were two men who rented a boat that same night flight 800 went down, and surprise, surprise, the boat was returned. But the two men didn't even bother to retain to get their $66 deposit back. If they wouldn't have gone back to get their deposit, sure would, wouldn't you? If you'd rented a boat, wouldn't you go back to get your deposit back? You bet I would. Anyway, we'll be right back.
+Been a submarine. All right. Well, look. At this point, it could have been anything, but I think that they think that it was a stinger. That's why they're swarming over the whole place right now. There also, by the way, was a report that there were two men who rented a boat that same night flight 800 went down, and surprise, surprise, the boat was returned. But the two men didn't even bother to retain to get their $66 deposit back. If they wouldn't have gone back to get their deposit, sure would, wouldn't you? If you'd rented a boat, wouldn't you go back to get your deposit back? You bet I would. Anyway, we'll be right back.
 
 [01:47:00] Art Bell:  
 Okay, back to it. We go west of the Rockies. You're on the air. Hi.

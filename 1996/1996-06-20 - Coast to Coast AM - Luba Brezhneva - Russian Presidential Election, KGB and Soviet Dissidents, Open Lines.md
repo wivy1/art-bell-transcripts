@@ -1383,13 +1383,13 @@ No,
 But not. They could take all the votes away from Clinton to be the next president.
 
 [02:07:47] Art Bell:  
-Not the Clinton Chronicles way. There's too much in there that is unsubstantiated. That's all there is to it. Look, there's plenty of real material out there right now. And
+Not the Clinton Chronicles way. There's too much in there that is unsubstantiated. That's all there is to it. Look, there's plenty of real material out there right now.
 
-[02:07:59] Caller 20:  
-Then the things right now that you mentioned. You know, it's came up obviously in some news and stuff.
+[02:07:58] Caller 20:  
+And then - and then the things right now that you mentioned. You know, it's came up obviously in some news and stuff to attack Clinton on.
 
 [02:08:04] Art Bell:  
-You want to talk about Travelgate? You want to talk about the FBI files? You want to talk about Whitewater as it all begins to deepen and get closer? Those are the things that they ought to be on. They don't need the chronicles and allegations and murder and all the rest of it. Things
+You want to - you want to talk about Travelgate? You want to talk about the FBI files? You want to talk about Whitewater as it all begins to deepen and get closer? Those are the things that they ought to be on. They don't need the chronicles and allegations and murder and all the rest of it. Things
 
 [02:08:21] Caller 20:  
 You mentioned is excellent.

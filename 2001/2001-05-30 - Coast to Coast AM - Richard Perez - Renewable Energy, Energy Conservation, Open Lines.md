@@ -173,10 +173,16 @@ Excellent. I'm sure you're aware of the exploded planet hypothesis.
 Oh yes, Dr. Van Flandern.
 
 [00:19:01] Caller 3 (Greg):  
-That there was a body orbiting near Mars, or perhaps even Mars was the moon orbiting a planet nearby.
+That there was a body orbiting near Mars, or perhaps even Mars was the moon orbiting a planet
 
 [00:19:06] Art Bell:  
-Yes. Yes.
+Yes.
+
+[00:19:06] Caller 3 (Greg):  
+nearby.
+
+[00:19:06] Art Bell:  
+Yes.
 
 [00:19:07] Caller 3 (Greg):  
 And that when that exploded, it covered the surface of Mars about 60% with extra debris. Also, it probably at that time knocked Mars out of its current or out of its at that time rotation because it was no longer well.
@@ -287,7 +293,13 @@ Essentially, have one face in...
 That's right.
 
 [00:26:11] Caller 3 (Greg):  
-Full sun and one face in full shadow.
+Full sun and one face in
+
+[00:26:12] Art Bell:  
+Yep.
+
+[00:26:12] Caller 3 (Greg):  
+full shadow.
 
 [00:26:13] Art Bell:  
 Right. Okay.
@@ -500,19 +512,13 @@ Right.
 If it just weren't for those damned oil companies.
 
 [00:33:22] Caller 7:  
-No, no, no, no,
+No, no, no, no, no.
 
 [00:33:23] Art Bell:  
-No. No.
+No?
 
 [00:33:24] Caller 7:  
-This is very simple.
-
-[00:33:25] Art Bell:  
-Okay.
-
-[00:33:26] Caller 7:  
-What it is is here. Here's how you validate for yourself. Okay. Next break. Okay. Find yourself a piece of rusty iron.
+This is very simple, okay? What it is is here. Here's how you validate for yourself. Okay. Next break. Okay. Find yourself a piece of rusty iron.
 
 [00:33:34] Art Bell:  
 Rusty iron.
@@ -2882,10 +2888,10 @@ Yeah, there's
 my, I got my use out of it.
 
 [02:59:30] Art Bell:  
-You all say, or more likely, got its use out of you. Yeah.
+You all say, or more likely, got its use out of you, it sounds like.
 
-[02:59:35] Caller 27:  
-Well, it has since been replaced.
+[02:59:34] Caller 27:  
+Yeah. Well, it has since been replaced.
 
 [02:59:39] Art Bell:  
 Gee, imagine. You know, you could do the math from 1963 until when did you replace it?

@@ -679,10 +679,16 @@ I'm sorry. Okay, go back to the buildup.
 Okay, the next argument is the genetic, which in the last five years they've been doing a lot of genes. They've been doing a lot of genetic studies based in identical twin studies, and University of Minnesota did the most comprehensive, where they took 40,000 pairs of identical twins, separated at birth, and then they compared and contrasted different tastes, preferences, et cetera. One of the things that they compared and contrasted were religious attitudes and conviction of belief.
 
 [01:00:19] Art Bell:  
-Very interesting. Now, bear in mind, everybody, these are twins at birth, separated, and then I suppose studied later as adults. And the object of the study was to find out, I guess, how specifically genetic things like belief systems and every aspect of life it would turn.
+Very interesting. Now, bear in mind, everybody, these are twins at birth, separated, and then I suppose studied later as adults. And the object of the study was to find out, I guess, how specifically genetic things like belief systems and every aspect of life it would turn out to be.
 
 [01:00:40] Matthew Alper:  
-Right. How musical is someone? How moral is someone? Every type of behavior they broke it down, down to like tastes and clothing and food etc.
+Right. How musical is someone? How moral is someone?
+
+[01:00:42] Art Bell:  
+That's right. That's right.
+
+[01:00:43] Matthew Alper:  
+Every type of behavior they broke it down, down to like tastes and clothing and food etc.
 
 [01:00:49] Art Bell:  
 And what were the results?

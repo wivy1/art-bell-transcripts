@@ -1856,13 +1856,19 @@ You know, this is their prized possession,
 And you believe we still have that safely wherever. By the way, do you think it's still up there, or do you think it's been moved? And if so, where do you suppose?
 
 [02:04:53] Bob Lazar:  
-I don't know. You know, I always thought that that was an odd place to put it, because in the you know early days of the nuclear weapon development, some of the best places that they kept everything were in the South Pacific, like Kwajalein Island and things of that sort. And it's a
+I don't know. You know, I always thought that that was an odd place to put it, because in the you know early days of the nuclear weapon development, some of the best places that they kept everything were in the South Pacific, like Kwajalein Island and things of that sort. And -
 
 [02:05:09] Art Bell:  
-Good point.
+It's a good point.
 
 [02:05:09] Bob Lazar:  
-You know, you don't have any looky-loos there. Yeah. No hassles from anybody. You're in the middle of nowhere and nobody can get there without you seeing them.
+You know, you don't have any looky-loos there.
+
+[02:05:12] Art Bell:  
+Yeah.
+
+[02:05:12] Bob Lazar:  
+No hassles from anybody. You're in the middle of nowhere and nobody can get there without you seeing them.
 
 [02:05:17] Art Bell:  
 What a tremendous point!

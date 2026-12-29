@@ -301,7 +301,25 @@ Yeah,
 And they came to England and they were a huge hit there. And then the members of the troupe broke off. They taught other people, and little by little it got passed around. So by the middle of the 19th century, it found its way into the dime museums, which were the sideshows of their day. P. T. Barnum had the most famous one here in New York, and they would demonstrate strange abilities such as taking a sword and shoving it down the throat and eating glass and swallowing fire, putting hot fire.
 
 [00:35:30] Art Bell:  
-Right. Well, let's deal with one at a time if we can. And this is eating glass. Now there's just no way. Ah, I can remember once working in Las Vegas. This was years and years ago, and I would bring my coffee to work at the radio station with me in a you know in a thermos. And one day I poured my coffee as usual, and apparently I dropped something because it had all this flaky stuff that looked just exactly like glass, and I had been drinking it, and I thought, "Oh my God, I'm dead as a doornail." I've been drinking glass. It really wasn't glass. It was just that flaky stuff. Maybe some of it was glass. I'm not sure. People called me and said, "For God's sakes, eat bread quickly. Eat bread." So, here's the question, Todd. When you eat light bulbs, and I'm told you have eaten more light bulbs actually than anybody else in the world, is that right?
+Right. Well, let's deal with one -
+
+[00:35:31] Todd Robbins:  
+Yeah.
+
+[00:35:32] Art Bell:  
+At a time if we can.
+
+[00:35:32] Todd Robbins:  
+Sure.
+
+[00:35:33] Art Bell:  
+And this is eating glass.
+
+[00:35:34] Todd Robbins:  
+Yeah.
+
+[00:35:34] Art Bell:  
+Now there's just no way. Ah, I can remember once working in Las Vegas. This was years and years ago, and I would bring my coffee to work at the radio station with me in a you know in a thermos. And one day I poured my coffee as usual, and apparently I dropped something because it had all this flaky stuff that looked just exactly like glass, and I had been drinking it, and I thought, "Oh my God, I'm dead as a doornail." I've been drinking glass. It really wasn't glass. It was just that flaky stuff. Maybe some of it was glass. I'm not sure. People called me and said, "For God's sakes, eat bread quickly. Eat bread." So, here's the question, Todd. When you eat light bulbs, and I'm told you have eaten more light bulbs actually than anybody else in the world, is that right?
 
 [00:36:26] Todd Robbins:  
 Yeah, yeah, yeah. It's somewhere in the neighborhood of 5,000.

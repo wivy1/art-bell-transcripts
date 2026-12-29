@@ -1438,7 +1438,19 @@ And I just had something. It just went through me. It hit me that this was him t
 Really?
 
 [02:29:37] Caller 19 (Nancy):  
-Yes. And then my youngest daughter had gone home. She was engaged to be married in a couple months. She called me up later that evening to find out how I was doing, and she told me she said, "Mom, I have some things I have to tell you that happened." She said one of them has to do with a bird. And she said the other thing. And I said, "just a minute. Is the other thing a penny?" And she said, "yes." Just well, she said they were her and her fiance were standing out on the doorstep out in the backyard, and she had had a shower, wedding shower, and had this new mat she had put out there, and they were standing there. And she said this bird was making a real racket above them.
+Yes. And then my youngest daughter had gone home. She was engaged to be married in a couple months.
+
+[02:29:44] Janis Amatuzio:  
+Mm-hmm.
+
+[02:29:45] Caller 19 (Nancy):  
+She called me up later that evening to find out how I was doing.
+
+[02:29:50] Janis Amatuzio:  
+Mm-hmm.
+
+[02:29:51] Caller 19 (Nancy):  
+And she told me she said, "Mom, I have some things I have to tell you that happened." She said one of them has to do with a bird. And she said the other thing. And I said, "just a minute. Is the other thing a penny?" And she said, "yes." Just well, she said they were her and her fiance were standing out on the doorstep out in the backyard, and she had had a shower, wedding shower, and had this new mat she had put out there, and they were standing there. And she said this bird was making a real racket above them.
 
 [02:30:27] Janis Amatuzio:  
 Uh huh.

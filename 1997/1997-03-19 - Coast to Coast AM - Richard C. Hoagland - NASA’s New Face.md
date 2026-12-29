@@ -902,7 +902,13 @@ Well, I don't know what to say. I mean, so we've got astronauts reporting. Was t
 Well, if you read into the second page, yeah, that's right. We don't have video.
 
 [01:08:23] Richard C. Hoagland:  
-But we do have video of STS-48. That's right. Apparently, there's another example that was shown where we have video of things equally as impressive as STS-48. And I don't remember which mission, but we, you know, I just think we'd get into shuttle missions and see weird things.
+But we do have video of STS-48.
+
+[01:08:27] Art Bell:  
+That's right.
+
+[01:08:27] Richard C. Hoagland:  
+And apparently, there's another example that was shown where we have video of things equally as impressive as STS-48. And I don't remember which mission, but we, you know, I just think we'd get into shuttle missions and see weird things.
 
 [01:08:45] Art Bell:  
 Okay, well, you know, all of this makes no sense to me if there is this technology that either others have or we have-
@@ -1145,7 +1151,13 @@ Come to their own conclusions.
 All right. How?
 
 [01:21:29] Richard C. Hoagland:  
-Well, part of it has to do with this computer that's sitting here in my lap, which I'll get to in a few minutes. All right. So the magic clue turned out to be very, very important. I remember vividly that when this all kind of hit fan for me, and I'm going to now go into a personal story because it is relevant. Was the night that we returned, I and my colleagues from our first trip to NASA, to Goddard, to the National Space Science Data Center. If you'll remember, a couple three years ago, I took about eight people, ranging from you know technical people, photographic experts, geologists. I took some media people. I took a couple of producers. Yes. All of us, eight of us, spent two days at the National Space Science Data Center outside Washington, basically presenting them with the puzzles and conundrums and mysteries on their own data. Following my presentation at Ohio State, and it was at the end of that two days that the head of the of NSSDC was overheard by one of my folks to say to one of his folks, you know, Hoagland and his people are more scientific than some of the folks we have here at NASA, which was extremely heartening to me. And I have to say that he made a pledge to us that afternoon that he would keep the doors open that any and all data we requested we would get, and they have followed punctiliously to the letter that pledge. And we've gotten some marvelous confirmation.
+Well, part of it has to do with this computer that's sitting here in my lap, which I'll get to in a few minutes. All right. So the magic clue turned out to be very, very important. I remember vividly that when this all kind of hit fan for me, and I'm going to now go into a personal story because it is relevant. Was the night that we returned, I and my colleagues from our first trip to NASA, to Goddard, to the National Space Science Data Center. If you'll remember, a couple three years ago, I took about eight people, ranging from you know technical people, photographic experts, geologists. I took some media people. I took a couple of producers.
+
+[01:22:16] Art Bell:  
+Yes.
+
+[01:22:17] Richard C. Hoagland:  
+All of us, eight of us, spent two days at the National Space Science Data Center outside Washington, basically presenting them with the puzzles and conundrums and mysteries on their own data. Following my presentation at Ohio State, and it was at the end of that two days that the head of the of NSSDC was overheard by one of my folks to say to one of his folks, you know, Hoagland and his people are more scientific than some of the folks we have here at NASA, which was extremely heartening to me. And I have to say that he made a pledge to us that afternoon that he would keep the doors open that any and all data we requested we would get, and they have followed punctiliously to the letter that pledge. And we've gotten some marvelous confirmation.
 
 [01:23:11] Art Bell:  
 Okay, that's heartening.
@@ -1220,7 +1232,13 @@ There are also millions of other people who know exactly what I'm doing.
 I know.
 
 [01:33:29] Richard C. Hoagland:  
-This is a very complex matrix we're trying to understand. I know. And what I'm trying to do is give people a sense of the process. Because look, I'm a voice on the radio. I could be saying anything, and there'll be people who will believe me and people who will disbelieve.
+This is a very complex matrix we're trying to understand.
+
+[01:33:35] Art Bell:  
+I know.
+
+[01:33:35] Richard C. Hoagland:  
+And what I'm trying to do is give people a sense of the process. Because look, I'm a voice on the radio. I could be saying anything, and there'll be people who will believe me and people who will disbelieve.
 
 [01:33:47] Art Bell:  
 I know.
@@ -1241,10 +1259,16 @@ I know.
 You don't belong listening to the Art Bell Show if you don't have any patience.
 
 [01:34:12] Art Bell:  
-All right,
+All right, but-
 
 [01:34:12] Richard C. Hoagland:  
-But I've been on this trail for 15 years, Art. I know. If I have to spend another 15 years, I will. I'm going to get to the bottom of this, and the process, the journey, is as interesting as the destination.
+I've been on this trail for 15 years, Art.
+
+[01:34:15] Art Bell:  
+I know.
+
+[01:34:15] Richard C. Hoagland:  
+If I have to spend another 15 years, I will. I'm going to get to the bottom of this, and the process, the journey, is as interesting as the destination.
 
 [01:34:26] Art Bell:  
 All right. Well, let us try and get to the destination, or at least as far as you've come so far.
@@ -1874,7 +1898,19 @@ In the snowstorm of the early forming solar system.
 Right.
 
 [02:06:33] Richard C. Hoagland:  
-Van Flandern's model is diametrically opposed. He is saying that all these objects, asteroids and comets, are derivative of a gargantuan, massive, titanic, overwhelmingly catastrophic and tragic explosion of a planet with the fragments speeding outward in all directions from the center, like the Death Star seen in Star Wars. Sure. And that only under that set of explosive conditions, as the fragments are leaving the center of the tortured world, yes, can they capture each other?
+Van Flandern's model is diametrically opposed. He is saying that all these objects, asteroids and comets, are derivative of a gargantuan, massive, titanic, overwhelmingly catastrophic and tragic explosion of a planet with the fragments speeding outward in all directions from the center,
+
+[02:06:52] Art Bell:  
+Right.
+
+[02:06:53] Richard C. Hoagland:  
+Like the Death Star seen in Star Wars.
+
+[02:06:54] Art Bell:  
+Sure.
+
+[02:06:55] Richard C. Hoagland:  
+And that only under that set of explosive conditions, as the fragments are leaving the center of the tortured world, yes, can they capture each other?
 
 [02:07:06] Art Bell:  
 Yes.
@@ -2177,7 +2213,13 @@ Okay.
 Now I will go. I will fly to Vegas. All right. And if you will stake me 325 million to one, and we go into Vegas, all right? Would you take those odds? Of course not.
 
 [02:23:53] Art Bell:  
-Vegas wouldn't be there if it took those odds. Exactly. But Richard, people, now I've got to say something. You're going to let me say something.
+Vegas wouldn't be there if it took those odds.
+
+[02:23:55] Richard C. Hoagland:  
+Exactly.
+
+[02:23:56] Art Bell:  
+But Richard, people, now I've got to say something. You're going to let me say something.
 
 [02:24:00] Richard C. Hoagland:  
 This is a virtual certainty that this was designed, and it's not the only example. I have more.
@@ -2228,7 +2270,13 @@ So remember our favorite place in the solar system that we have done a lot of ho
 That's right.
 
 [02:27:04] Richard C. Hoagland:  
-We know that Tranquility was deemed incredibly important. We know that the whole Apollo program now was fiddled around to pick that piece of real estate on the Moon on that afternoon of July 20th, which has incredible significance for Orion and Sirius, and that what's called the duat. Refer you back to Graham and Hancock. All right. Sure. So I'm sitting here, and we're in the show in one of our breaks, and I thought, wonder if. So I calculated if I'm standing at Tranquility at the moment that this comet two nights from now passes closest to the Earth, which is about a little after 1 o'clock in the morning Greenwich time on the 23rd, but on the evening of the 22nd for us here in New York.
+We know that Tranquility was deemed incredibly important. We know that the whole Apollo program now was fiddled around to pick that piece of real estate on the Moon on that afternoon of July 20th, which has incredible significance for Orion and Sirius, and that what's called the duat. Refer you back to Graham and Hancock. All right.
+
+[02:27:25] Art Bell:  
+Sure.
+
+[02:27:26] Richard C. Hoagland:  
+So I'm sitting here, and we're in the show in one of our breaks, and I thought, wonder if. So I calculated if I'm standing at Tranquility at the moment that this comet two nights from now passes closest to the Earth, which is about a little after 1 o'clock in the morning Greenwich time on the 23rd, but on the evening of the 22nd for us here in New York.
 
 [02:27:48] Art Bell:  
 Right.
@@ -2654,7 +2702,13 @@ To this site, and we will provide details, we'll provide background, we'll provi
 You should make some good reading.
 
 [03:03:31] Richard C. Hoagland:  
-Well, it's a hell of a read. Yeah. But what's really important is that the numbers and the correspondences to the physics and the history we have begun to figure out seem to be there. And what this history does is to make critically important the spot of land on which was ultimately built and established Helsinki. And it basically says that those people in Finland and in the Nordic lands of which my own ancestry comes from Sweden were the survivors of the catastrophe that wiped out most of the rest of the world, and from which the rebuilding came forth, including expeditions to Egypt and the construction of the time capsules we think of as the pyramids on the Giza plateau, and the cross-correlation of the ethnography and the amount of scholarship that is now being brought to this is the only reason I'm even mentioning it, because it's beginning to tie together. Now let me propose to you the following idea.
+Well, it's a hell of a read.
+
+[03:03:32] Art Bell:  
+Yeah.
+
+[03:03:33] Richard C. Hoagland:  
+But what's really important is that the numbers and the correspondences to the physics and the history we have begun to figure out seem to be there. And what this history does is to make critically important the spot of land on which was ultimately built and established Helsinki. And it basically says that those people in Finland and in the Nordic lands of which my own ancestry comes from Sweden were the survivors of the catastrophe that wiped out most of the rest of the world, and from which the rebuilding came forth, including expeditions to Egypt and the construction of the time capsules we think of as the pyramids on the Giza plateau, and the cross-correlation of the ethnography and the amount of scholarship that is now being brought to this is the only reason I'm even mentioning it, because it's beginning to tie together. Now let me propose to you the following idea.
 
 [03:04:44] Art Bell:  
 All right, and then please, you've given them so much to chew on, Richard. Let him ask a few questions.
@@ -2705,7 +2759,13 @@ Of the world, whatever navies you can imagine, whatever civilization there is go
 Sure.
 
 [03:06:02] Richard C. Hoagland:  
-The seafarers that spread culture around the world? Sure. We can believe Barry Fell.
+The seafarers that spread culture around the world?
+
+[03:06:04] Art Bell:  
+Sure.
+
+[03:06:05] Richard C. Hoagland:  
+We can believe Barry Fell.
 
 [03:06:06] Art Bell:  
 Yep.
@@ -3137,7 +3197,19 @@ That's an excellent question, and I think I've got a pretty good answer. If we'r
 Yes.
 
 [03:23:23] Richard C. Hoagland:  
-It should have an effect on the geology, and most of all, it should have an effect on the consciousness of people. And if you want a simple kind of rule of thumb, the good will get better, and the bad will get worse. Social behavior. You will see more extremes. Right. That's right. But there will also be an increase in awareness, so that things that were only out there on the fringe, things you couldn't quite put into a pattern, will suddenly snap into place, and you'll say, "Aha!" So that's what that means. And dreams, of course, which is when we release our conscious hold on the world and the associative connections, the unfiltered process of linking things is most available to us, should get better, and if you pay attention to your dreams, you'll be able to problem solve at that transition between dreaming much more easily than you have before. And I can't believe I'm talking this way. This is not me. This is the physics. This is the prediction of the model. And there's all kinds of real-world clues which I could spend a whole program going through the physical observations of the U.S. Geological Survey and all the other, some of which you have on your website.
+It should have an effect on the geology, and most of all, it should have an effect on the consciousness of people. And if you want a simple kind of rule of thumb, the good will get better, and the bad will get worse.
+
+[03:23:37] Art Bell:  
+Social behavior.
+
+[03:23:39] Richard C. Hoagland:  
+You will see more extremes.
+
+[03:23:41] Art Bell:  
+Right. That's right.
+
+[03:23:41] Richard C. Hoagland:  
+But there will also be an increase in awareness, so that things that were only out there on the fringe, things you couldn't quite put into a pattern, will suddenly snap into place, and you'll say, "Aha!" So that's what that means. And dreams, of course, which is when we release our conscious hold on the world and the associative connections, the unfiltered process of linking things is most available to us, should get better, and if you pay attention to your dreams, you'll be able to problem solve at that transition between dreaming much more easily than you have before. And I can't believe I'm talking this way. This is not me. This is the physics. This is the prediction of the model. And there's all kinds of real-world clues which I could spend a whole program going through the physical observations of the U.S. Geological Survey and all the other, some of which you have on your website.
 
 [03:24:40] Art Bell:  
 Well, if I had to sum up this program, I'd say I'd call it Richard Hoagland meets the metaphysical. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.

@@ -833,7 +833,13 @@ So at time two, what you're actually getting is the history of what I said at ti
 Right.
 
 [00:57:30] Gary E. Schwartz:  
-Now this hits you, and now what do you do? You process this information, and that takes time. Correct. Takes time for you to hear this, and then you're going to do something with that information. And the simplest thing that you could do is to repeat it and send it back to me. So if I say hello, you would then say hello. Yo, yo, right? Actually, that was very good that you said yo. Now here's why. Because what comes out of you at time three, this was the deep insight. What comes out of you at time three is actually some combination of what I sent to you at time one, plus the state that you were in at time two. So at time three, what's coming out is A one B two. That's a simple way to describe it.
+Now this hits you, and now what do you do? You process this information, and that takes time.
+
+[00:57:36] Art Bell:  
+Correct.
+
+[00:57:36] Gary E. Schwartz:  
+Takes time for you to hear this, and then you're going to do something with that information. And the simplest thing that you could do is to repeat it and send it back to me. So if I say hello, you would then say hello. Yo, yo, right? Actually, that was very good that you said yo. Now here's why. Because what comes out of you at time three, this was the deep insight. What comes out of you at time three is actually some combination of what I sent to you at time one, plus the state that you were in at time two. So at time three, what's coming out is A one B two. That's a simple way to describe it.
 
 [00:58:13] Art Bell:  
 That was my yo.
@@ -1943,13 +1949,31 @@ Okay.
 I believe him to be in Pahrump right now. Right, but now I walk into this other room and suddenly I see him standing there. Okay, so, so I say, well, this can't be you because you're in Pahrump. This must be somebody else, even though you're exactly the person that I've known for 25 years. But I know you're in Pahrump, so you can't be here. Well, that is not a logic. That is not the way logical, reasonable human beings behave. We change our theory based on overwhelming evidence. The doctor, by his own brilliantly explained systemic memory theory, is the man in the other room that tells us we don't have to look to another theory. We don't have to come up with some other explanation. It can't be you that's here. It must be a vision or something else that I'm seeing. That's the point. A scientist doesn't do that.
 
 [02:32:46] Gary E. Schwartz:  
-Can I make a response to that?
+Okay, can I make a response to that?
 
-[02:32:47] Caller 3 (Michael):  
+[02:32:47] Art Bell:  
 Yes, you may.
 
+[02:32:47] Caller 3 (Michael):  
+And he hasn't produced anything.
+
+[02:32:48] Art Bell:  
+Yes.
+
 [02:32:48] Gary E. Schwartz:  
-Yes, right. Caller, let me make a response. Go ahead. First of all, I agree with the caller in the following way. In science, it is absolutely essential that one not insert premises unless they're necessary. We always search for the simpler. So, if, for example, one could explain all of the data simply in terms of quote memories or information, without resorting to putting having a conscious or intentional role in all of this,
+Right.
+
+[02:32:49] Art Bell:  
+All right, caller. All right.
+
+[02:32:49] Gary E. Schwartz:  
+Let me make a response.
+
+[02:32:51] Art Bell:  
+Go ahead.
+
+[02:32:51] Gary E. Schwartz:  
+First of all, I agree with the caller in the following way. In science, it is absolutely essential that one not insert premises unless they're necessary. We always search for the simpler. So, if, for example, one could explain all of the data simply in terms of quote memories or information, without resorting to putting having a conscious or intentional role in all of this,
 
 [02:33:22] Art Bell:  
 Yes,
@@ -2273,7 +2297,13 @@ Okay.
 Covers everything then.
 
 [02:52:35] Gary E. Schwartz:  
-That's right. That covers pretty much everything. However, what we have heard reports about is literally people continuing to hug and kiss and beyond. Really. Even between here and there.
+That's right. That covers pretty much everything. However, what we have heard reports about is literally people continuing to hug and kiss and beyond.
+
+[02:52:49] Art Bell:  
+Really?
+
+[02:52:49] Gary E. Schwartz:  
+Even between here and there.
 
 [02:52:51] Art Bell:  
 Really.
@@ -2297,7 +2327,13 @@ No, no, no. That I haven't heard. But one blows the mile-high club right away. B
 Okay.
 
 [02:53:28] Gary E. Schwartz:  
-Okay. Very intelligent woman, obviously, and very sophisticated. Her husband died, and she's a very open woman, and she started receiving what she believed to be communication from her deceased husband. Yes. By the way, he was also a physician.
+Okay. Very intelligent woman, obviously, and very sophisticated. Her husband died, and she's a very open woman, and she started receiving what she believed to be communication from her deceased husband.
+
+[02:53:43] Art Bell:  
+Yes.
+
+[02:53:43] Gary E. Schwartz:  
+By the way, he was also a physician.
 
 [02:53:45] Art Bell:  
 Yes.
@@ -2471,7 +2507,19 @@ Well, I hope she goes to the conference or gets in contact with you because that
 Great, or any other electromagnetic signals that relate to all of this.
 
 [03:03:07] Art Bell:  
-Yeah, but MRI in particular, because it's almost a strong enough field to distort things about it. I mean, it's really gigantic. That's right. That's really interesting. First-time caller line, you're on the air with Dr. Schwartz. Hi.
+Yeah, but MRI in particular, because it's almost a strong enough field to distort things about it. I mean, it's really gigantic.
+
+[03:03:17] Gary E. Schwartz:  
+That's right.
+
+[03:03:17] Art Bell:  
+That's really interesting.
+
+[03:03:18] Gary E. Schwartz:  
+Really is.
+
+[03:03:18] Art Bell:  
+First-time caller line, you're on the air with Dr. Schwartz. Hi.
 
 [03:03:22] Caller 9 (John):  
 Hello.
@@ -2513,7 +2561,13 @@ So when she passed, from then until now, the amount of ADCs, as they call them, 
 Really?
 
 [03:04:18] Caller 9 (John):  
-I just call them interdimensional communications, and I now have an interdimensional relationship. Wow. So I'm writing a book on this, and that's another story. But
+I just call them interdimensional communications, and I now have an interdimensional relationship.
+
+[03:04:24] Gary E. Schwartz:  
+Wow.
+
+[03:04:24] Caller 9 (John):  
+So I'm writing a book on this, and that's another story. But
 
 [03:04:27] Gary E. Schwartz:  
 Wow, okay.
@@ -2831,7 +2885,19 @@ Sure.
 Okay.
 
 [03:23:14] Gary E. Schwartz:  
-Well, in the epilogue to our book, which is called "Moving Toward Integrity Love," the choice to be open is ours. And I think the key phrase in all of this is being open. Yogi Berra, who's a sort of a great philosopher, has this wonderful phrase. He says, "If I hadn't believed it, I wouldn't have seen it." Yeah. Which of course, the backwards in the way we're typically taught it. Sure. But I think that's profoundly important. I mean, in the case of science, for example, if you don't believe in something as possible, you won't try it, or you won't find it in the data. You have to be willing to discover it. Now, what happens if we take this to its logical extreme, and say that we're so to speak blinded by the by what we've been taught-it's very much constrained us. And if we could entertain thoughts that would open us, it could be that the breakthrough is absolutely, quote, natural.
+Well, in the epilogue to our book, which is called "Moving Toward Integrity Love," the choice to be open is ours. And I think the key phrase in all of this is being open. Yogi Berra, who's a sort of a great philosopher, has this wonderful phrase. He says, "If I hadn't believed it, I wouldn't have seen it."
+
+[03:23:37] Art Bell:  
+Yeah.
+
+[03:23:38] Gary E. Schwartz:  
+Which of course, the backwards in the way we're typically taught it.
+
+[03:23:39] Art Bell:  
+Sure.
+
+[03:23:41] Gary E. Schwartz:  
+But I think that's profoundly important. I mean, in the case of science, for example, if you don't believe in something as possible, you won't try it, or you won't find it in the data. You have to be willing to discover it. Now, what happens if we take this to its logical extreme, and say that we're so to speak blinded by the by what we've been taught-it's very much constrained us. And if we could entertain thoughts that would open us, it could be that the breakthrough is absolutely, quote, natural.
 
 [03:24:11] Art Bell:  
 Yes.

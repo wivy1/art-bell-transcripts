@@ -3640,7 +3640,13 @@ I'm in Memphis, Tennessee. This is Billy.
 Hi, Billy.
 
 [04:25:56] Caller 20 (Billy):  
-Doctor, I'm quoting from Mark 16. This will be a familiar passage to you. "And he said to them, Go ye into all the world and preach the gospel to every creature. He that believeth and is baptized shall be saved. He that believeth not shall be damned."
+Doctor, I'm quoting from Mark 16. This will be a familiar passage to you. "And he said to them, Go ye into all the world and preach the gospel to every creature."
+
+[04:26:03] Malachi Martin:  
+That's right.
+
+[04:26:03] Caller 20 (Billy):  
+"He that believeth and is baptized shall be saved. He that believeth not shall be damned."
 
 [04:26:06] Malachi Martin:  
 That's right.

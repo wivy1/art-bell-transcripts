@@ -926,10 +926,10 @@ But Gerald, is it not odd that, as of yet, the United States is not experiencing
 It is astounding to me as well. But you only need one of these incidents every couple of years to do very major damage. And again, let's remember the words of the government going back to the new year. They were the ones that are saying, "Watch out. We're going to see. There's a possibility of something happening equal to or greater than 9/11."
 
 [01:17:06] Art Bell:  
-Yes. Yes. I know. But I again, we think it's
+Yes. Yes. I know. But I, again, I-
 
-[01:17:13] Gerald Celente:  
-Only a matter. It's not. It's not. It's not if. It's when.
+[01:17:12] Gerald Celente:  
+So we think it's only a matter- It's not, it's not if, it's when.
 
 [01:17:16] Art Bell:  
 Well, I'm just sort of offering up, I guess, a weak, offensive statement for those who are trying to protect us. I mean, maybe they are doing their job. Maybe the CIA and FBI and rest of Mercat have caught. After all, you don't get to hear about the good stuff they've done. There's going to be some.

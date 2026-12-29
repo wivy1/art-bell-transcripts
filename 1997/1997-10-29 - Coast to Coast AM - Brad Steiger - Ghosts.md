@@ -2066,7 +2066,19 @@ Yes, sir.
 Mm-hmm.
 
 [03:05:03] Caller 9:  
-I live in a really old house built in 1857. Mm-hmm. The guy who built the house settled the town, and what I understood, took two Indian wives. Mm-hmm. And legend has it, I guess you'd say that he murdered them both in the house. And I mean, it's the spooky old house kind of thing. But it's always had that you know someone's watching you air about it. And I have friends you know that are three hundred pounds of testosterone that won't come in the house at night. And you know myself, I'm over 300 pounds, and I just get spooked about this house. But what I was wondering is, I mean, have you ever heard of anything in the way of a spirit protecting its own house?
+I live in a really old house built in 1857.
+
+[03:05:06] Brad Steiger:  
+Mm-hmm.
+
+[03:05:06] Caller 9:  
+The guy who built the house settled the town, and what I understood, took two Indian wives.
+
+[03:05:12] Brad Steiger:  
+Mm-hmm.
+
+[03:05:12] Caller 9:  
+And legend has it, I guess you'd say that he murdered them both in the house. And I mean, it's the spooky old house kind of thing. But it's always had that you know someone's watching you air about it. And I have friends you know that are three hundred pounds of testosterone that won't come in the house at night. And you know myself, I'm over 300 pounds, and I just get spooked about this house. But what I was wondering is, I mean, have you ever heard of anything in the way of a spirit protecting its own house?
 
 [03:05:47] Brad Steiger:  
 Oh yes, there are spirits that haunt people. There are spirits that haunt houses, and there are more haunted places, believe me, than there are haunted people. The atmosphere, as we said, somehow we don't understand it yet, my friend. But these impressions are ingrained; they become imbued into the environment. And people of the proper sensitivity, and just because you're a macho guy, that doesn't mean on one level you're very sensitive and susceptible to the energies around you. So yes, it's the place more often than not that has the haunting.

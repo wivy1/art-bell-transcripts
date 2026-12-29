@@ -698,16 +698,31 @@ It certainly is, Doctor. Since you were there in the General's office, we are be
 Yes.
 
 [01:26:55] Art Bell:  
-You were there in the General's office. You took the photographs. You took them back to the Star. Had them developed. They had a machine. They sent them out then nationwide, and I presume they appeared the next day in newspapers nationwide. Yes, is that correct?
+You were there in the General's office. You took the photographs. You took them back to the Star. Had them developed. They had a machine. They sent them out then nationwide, and I presume they appeared the next day in newspapers nationwide.
+
+[01:27:09] J. Bond Johnson:  
+Yes.
+
+[01:27:09] Art Bell:  
+Is that correct?
 
 [01:27:12] J. Bond Johnson:  
 Yes.
 
+[01:27:12] Art Bell:  
+All right.
+
 [01:27:14] Jaime Shandera:  
-All right. But they appeared with the cover story. All right, that it
+But they appeared with the cover story -
+
+[01:27:15] Art Bell:  
+All right.
+
+[01:27:15] Jaime Shandera:  
+- that it was a balloon.
 
 [01:27:16] Art Bell:  
-Was a balloon. You're now 71 years old, right?
+You're now 71 years old, right?
 
 [01:27:19] J. Bond Johnson:  
 That's correct.

@@ -1791,10 +1791,16 @@ Now, the thing that I want to get make you know, are we reincarnating memories?
 And I believe personally, I believe that we have to be very careful in that area because we might bring something back into this life we might not want to deal with.
 
 [01:53:24] Art Bell:  
-Good point. Thank you. From Oklahoma, Elaine, is it possible that a past life, a past incarnation, could virtually possess? Is there that danger? That are you sure? When you open doors, you never know what's going to walk through.
+Good point. Thank you. From Oklahoma, Elaine, is it possible that a past life, a past incarnation, could virtually possess? Is there that danger? That-
+
+[01:53:43] Elaine Stevens:  
+No.
+
+[01:53:43] Art Bell:  
+Are you sure? When you open doors, you never know what's going to walk through.
 
 [01:53:46] Elaine Stevens:  
-Absolutely, absolutely. This is one of the sort of little sore points with me because people we approach any new knowledge with a certain amount of trepidation or fear.
+No, I can absolutely, absolutely. This is one of the sort of little sore points with me because people we approach any new knowledge with a certain amount of trepidation or fear.
 
 [01:54:00] Art Bell:  
 Sure.

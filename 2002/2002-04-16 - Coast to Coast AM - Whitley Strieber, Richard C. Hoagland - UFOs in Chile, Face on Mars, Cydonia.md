@@ -155,10 +155,16 @@ Those will be the important countries.
 Yeah, I'm with you there. But if what you're saying is true, then you know the greatest nation on earth would certainly know that, wouldn't they? And they wouldn't. They wouldn't send the guys with the phasers and the new technology down to South America and Australia. Would we want those places to be the ruling technological centers of the world, enslaving us?
 
 [00:14:11] Whitley Strieber:  
-No, I don't think they would enslave us.
+No, I don't think they would enslave us. I think the whole point would be that that's what they wouldn't do.
 
 [00:14:13] Art Bell:  
-Wow, you know, that's what exaggerating. I'm exaggerating, Whitley. Yeah, I hope so. I'm exaggerating. My whole point is, why would we? We wouldn't. It seems to me, Whitley, in essence, send them away by chasing them with military aircraft or whatever.
+Well, I, I, you know, I'm exaggerating. I'm exaggerating, Whitley.
+
+[00:14:16] Whitley Strieber:  
+Yeah, I hope so.
+
+[00:14:17] Art Bell:  
+I'm exaggerating. My whole point is, why would we? We wouldn't. It seems to me, Whitley, in essence, send them away by chasing them with military aircraft or whatever.
 
 [00:14:28] Whitley Strieber:  
 But we have done it.
@@ -1849,8 +1855,8 @@ We had two days of 30 mile an hour straight winds here. I woke up this morning a
 [02:08:29] Art Bell:  
 Yeah, we had 84 miles an hour. Now we're 55, and it's going to be 55, and it's going to blow around things like weapons. All right, look. For the moment, back Richard to your page and these incredible. Look, we've got to discuss on the face of it, no pun intended, what you make out of these new photographs. Another satellite. It's another time. It's many years later.
 
-[02:08:57] Richard C. Hoagland:  
-Arthur Clarke's mission, my dear friend Arthur, that I've known you know since the mid-'60s, and NASA named this mission. You know, it was a nameless mission. It was just had a number, and they decided a few years ago they were going to call this mission launched last year, 2001, the 2001 Mars Odyssey mission. And Arthur has been hinting in all different venues in all different ways for the last couple of years that this mission, when it got to Mars, was going to find and confirm some really neat stuff.
+[02:08:56] Richard C. Hoagland:  
+Well, you know, this is Arthur Clarke's mission, my dear friend Arthur, that I've known you know since the mid-'60s, and NASA named this mission. You know, it was a nameless mission. It was just had a number, and they decided a few years ago they were going to call this mission launched last year, 2001, the 2001 Mars Odyssey mission. And Arthur has been hinting in all different venues in all different ways for the last couple of years that this mission, when it got to Mars, was going to find and confirm some really neat stuff.
 
 [02:09:31] Art Bell:  
 Right.
@@ -2513,7 +2519,19 @@ They like it, and we want to really, really like it. And there's anyway, I'll ha
 I am laughing just because I know what it brings on.
 
 [02:41:54] Richard C. Hoagland:  
-Because there are people that have followed this research for years, and you know, it's almost like you know how the first three laws of business are location, location, location. Yep. You ask me why CNN isn't calling me up and asking me to talk about this latest stuff. I do. It isn't a big enough media splash yet. The production of a feature film based on the reality of what we figured out on this that makes the big screen and is reviewed in Variety and you know on the Today Show and all that is going to definitely drive this to number one in terms of media land. And then all those media people who couldn't you know couldn't get arrested with day after day before yesterday will suddenly be asking me on talk shows to talk about how this movie was made and how long you know it was in production and where the research was done and who was involved and all that. So that's reason. That's one of the key reasons why we're doing this. The other reason is it's going to be one hell a lot of fun. And what I want to do is include as many folks in this audience in that fun as we can legitimately get away with. And Thom and Ted are behind me on this.
+Because there are people that have followed this research for years, and you know, it's almost like you know how the first three laws of business are location, location, location.
+
+[02:42:04] Art Bell:  
+Yep.
+
+[02:42:05] Richard C. Hoagland:  
+You ask me why CNN isn't calling me up and asking me to talk about this latest stuff.
+
+[02:42:09] Art Bell:  
+I did, yeah.
+
+[02:42:09] Richard C. Hoagland:  
+It's because it isn't a big enough media splash yet. The production of a feature film based on the reality of what we figured out on this that makes the big screen and is reviewed in Variety and you know on the Today Show and all that is going to definitely drive this to number one in terms of media land. And then all those media people who couldn't you know couldn't get arrested with day after day before yesterday will suddenly be asking me on talk shows to talk about how this movie was made and how long you know it was in production and where the research was done and who was involved and all that. So that's reason. That's one of the key reasons why we're doing this. The other reason is it's going to be one hell a lot of fun. And what I want to do is include as many folks in this audience in that fun as we can legitimately get away with. And Thom and Ted are behind me on this.
 
 [02:42:59] Art Bell:  
 What would you need? Or big crowd scenes?

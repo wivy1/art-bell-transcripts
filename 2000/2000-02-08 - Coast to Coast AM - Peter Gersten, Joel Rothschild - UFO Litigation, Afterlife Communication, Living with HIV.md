@@ -836,12 +836,22 @@ Well, and taken with all the rest of it, too. Why are you? Why? How are you stil
 Great question. Very, very, very good question. I'll tell you, I don't believe art. Did any disease in the history of mankind has ever been 100% fatal? I mean, there have been people that have come out of the Ebola comas and lived, and I think that part of surviving, and part of my surviving, is is achieving a state of forgiveness, being able to let go of things, reduce stress, strong inner will to live. I believe that this book is my purpose. I think I'm here to serve people with this book, and I think a lot of it is miraculous.
 
 [01:16:05] Art Bell:  
-Well, at some point, yeah, but that changed. In other words, at the point when you went down to Mexico and got the stuff for suicide with your friends, you obviously had a different mental state. Right.
+Well, at some point, yeah, but that changed. In other words, at the point when you went down to Mexico and got the stuff for suicide with your friends -
 
-So you changed with these experiences.
+[01:16:13] Joel Rothschild:  
+I was ready to go.
 
-[01:16:21] Joel Rothschild:  
-It changed. I mean, if you lived, you have to understand if you lived through your best friend or your partner dying and coming to you, you know, telling you that there's a note in the trash and you find the note.
+[01:16:14] Art Bell:  
+You obviously had a different mental state.
+
+[01:16:17] Joel Rothschild:  
+Right.
+
+[01:16:18] Art Bell:  
+So -
+
+[01:16:18] Joel Rothschild:  
+It changed with these experiences. It chan- I mean, if you lived, you have to understand if you lived through your best friend or your partner dying and coming to you, you know, telling you that there's a note in the trash and you find the note.
 
 [01:16:32] Art Bell:  
 Right.

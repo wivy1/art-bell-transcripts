@@ -301,7 +301,13 @@ Okay.
 All right. Thank you, my friend.
 
 [00:25:20] Richard C. Hoagland:  
-Well, for everyone who's on the East Coast, I think you can breathe easy tonight. For a variety of reasons, I think we have been misled about November 7th. Uh huh. But I think the month between November 7th and December 7th we're going to be in for some pretty interesting events, and we'll have more to say about that next week.
+Well, for everyone who's on the East Coast, I think you can breathe easy tonight. For a variety of reasons, I think we have been misled about November 7th.
+
+[00:25:28] Art Bell:  
+Uh-huh.
+
+[00:25:29] Richard C. Hoagland:  
+But I think the month between November 7th and December 7th we're going to be in for some pretty interesting events, and we'll have more to say about that next week.
 
 [00:25:39] Art Bell:  
 Sure you're right about that. All right, good. I'll look forward to it. Thank you, Richard, and good night. All right, so December 7th that was last year. November 7th then is as I portrayed it to you, rumor city, and there's nothing really expected to occur.

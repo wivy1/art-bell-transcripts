@@ -371,7 +371,25 @@ Thank you, Art.
 Thank you.
 
 [00:16:21] Art Bell:  
-Yes, you bet. Good night, you two. There it is, Peter. Right. Wow.
+Yes, you bet. Good night, you two.
+
+[00:16:23] Peter Davenport:  
+Great report. Thank you.
+
+[00:16:24] Art Bell:  
+There it is,
+
+[00:16:25] Peter Davenport:  
+Good night.
+
+[00:16:25] Art Bell:  
+Peter.
+
+[00:16:26] Peter Davenport:  
+Yeah.
+
+[00:16:27] Art Bell:  
+Wow.
 
 [00:16:28] Peter Davenport:  
 I thought our audience would like to hear us close off with that case, Art. It was dramatic. Five groups of lights streaking overhead. One thing they didn't emphasize is they went almost from horizon to horizon in 5 to 10 seconds, estimated time. I'm going to be talking about this case and many others like it up in Vancouver, B.C. on the 6th of May, just about a week and a half from now, at the planetarium up there.

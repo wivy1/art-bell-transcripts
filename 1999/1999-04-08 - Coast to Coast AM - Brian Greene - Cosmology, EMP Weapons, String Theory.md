@@ -1280,7 +1280,7 @@ But put simply, Doctor, it does not demonstrate sufficiently for science the pro
 Absolutely.
 
 [01:50:57] Caller 1:  
-But I mean, what my original question was-I'd like, since you're a mathematician, to, in some way, if you could, summarize what you think the odds might be that there wouldn't be a God based on that complexity.
+But I mean, what my original question was-I'd like for you, since you're a mathematician, to, in some way, if you could, summarize what you think the odds might be that there wouldn't be a God based on that complexity.
 
 [01:51:10] Brian Greene:  
 That's sort of tough to quantify, because whenever you're talking about, you know, putting numbers behind things, you really have to have a precision in the question that I think as yet we as a civilization are unable to do simply because we don't really know how the universe began. We don't really know how it got to be the way we witness in the heavens and on Earth. We believe at the moment that string theory is our best window into understanding our deepest level of understanding to date. But if you were to really ask, why is there a universe as opposed to why is there nothing at all? That's something that science can't quite answer yet, and until we do, we'll be unable to quantify the likelihood that our universe exists without there being some deity to bring it into existence.
@@ -2531,7 +2531,7 @@ No, I'm not. Anyway, welcome. You're going to have to yell at us a little bit. W
 I'm in Kansas City.
 
 [03:13:50] Art Bell:  
-Okay.
+Okay. Kansas City.
 
 [03:13:51] Caller 12:  
 Yeah, Dr. Greene.

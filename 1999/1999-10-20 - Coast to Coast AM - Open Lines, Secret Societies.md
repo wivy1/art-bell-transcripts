@@ -319,22 +319,40 @@ Yes.
 Okay. I've talked to people who are in the Scottish Rite, and I asked specifically about that because I've talked to people about it.
 
 [00:33:26] Art Bell:  
-Well, if it's such a big, but wait a minute now, if it's such a big secret, they're not going to tell you. They did. They're just like a Master Sergeant.
+Well, if it's such a big, but wait a minute now, if it's such a big secret, they're not going to tell you.
+
+[00:33:32] Caller 2:  
+They did!
+
+[00:33:32] Art Bell:  
+They're just like a Master Sergeant.
 
 [00:33:35] Caller 2:  
 They told me straight up.
 
 [00:33:37] Art Bell:  
-They told you what? The truth.
+They told you what? The truth?
 
 [00:33:39] Caller 2:  
 Yeah.
 
 [00:33:39] Art Bell:  
-How do you know it was the truth? No, no. Be fair with me here. I mean, if there are really serious secrets, how could you possibly know it's the truth?
+How do you know it was the truth? No, no, no.
+
+[00:33:43] Caller 2:  
+Well, I-
+
+[00:33:43] Art Bell:  
+Be fair with me here. I mean, if there are really serious secrets, how could you possibly know it's the truth?
 
 [00:33:50] Caller 2:  
-Because they wouldn't tell me if they couldn't. Ah. They would not tell me.
+Because they wouldn't tell me if they couldn't.
+
+[00:33:53] Art Bell:  
+Uh...
+
+[00:33:55] Caller 2:  
+They would not tell me.
 
 [00:33:57] Art Bell:  
 For fear of giving away the fact that there are things that are not known at your level,
@@ -690,7 +708,13 @@ Well, I never saw anything negative when I was associated with them.
 That that doesn't mean, as I told the last caller.
 
 [00:48:57] Caller 4:  
-Yes. Yes, of course. I had some interesting psychic experiences when I was working with them. I'll give you an example. There was this one lesson. It was fairly early in the studies, where they're talking about psychic energy, and it, I sort of got this actually happened. They said, put down the lesson. I forget what they call these things, not mandamuses, but anyway, she put down the lesson book. Yeah. So I just put it down at that point, and I felt waves and waves of energy coming over me at exactly the moment that I put it down. They have you working with mirrors quite a bit. You set up two candles on opposite sides of a mirror.
+Yes. Yes, of course. I had some interesting psychic experiences when I was working with them. I'll give you an example. There was this one lesson. It was fairly early in the studies, where they're talking about psychic energy, and it, I sort of got this actually happened. They said, put down the lesson. I forget what they call these things, not mandamuses, but anyway, she put down the lesson book.
+
+[00:49:20] Art Bell:  
+Yeah.
+
+[00:49:21] Caller 4:  
+So I just put it down at that point, and I felt waves and waves of energy coming over me at exactly the moment that I put it down. They have you working with mirrors quite a bit. You set up two candles on opposite sides of a mirror.
 
 [00:49:34] Art Bell:  
 Oh, mirrors and candles.
@@ -2816,7 +2840,13 @@ This actually is my secret society line, you know.
 Well, how about this? I've been a member of the Solar Temple.
 
 [02:01:28] Art Bell:  
-Of the? I beg your pardon. The Solar Temple. Solar, as in sun.
+Of the? I beg your pardon?
+
+[02:01:30] Caller 21:  
+The Solar Temple.
+
+[02:01:31] Art Bell:  
+Solar, as in sun?
 
 [02:01:33] Caller 21:  
 Yes. Remember the Templars that in 1995 were found supposedly committing, supposedly they committed suicide in France.
@@ -3593,7 +3623,13 @@ It is a well-written, thought-provoking piece of literature.
 Thank you. And if people sit down and read it today. It's going to seem prophetic.
 
 [02:30:48] Caller 24 (Mike):  
-It's going to be scary, is what it is. Yeah. It's going to, you know, it's going to happen sooner or later, right? As I recall, you were down in Vancouver. You on a ship? Like you went on a-
+It's going to be scary, is what it is.
+
+[02:30:51] Art Bell:  
+Yeah.
+
+[02:30:51] Caller 24 (Mike):  
+It's going to, you know, it's going to happen sooner or later, right? As I recall, you were down in Vancouver. You on a ship? Like you went on a-
 
 [02:31:02] Art Bell:  
 Well, actually, I've been in Vancouver on a number of occasions. But yes, one of them was a tour up through the up along the coast of Alaska. Yes.

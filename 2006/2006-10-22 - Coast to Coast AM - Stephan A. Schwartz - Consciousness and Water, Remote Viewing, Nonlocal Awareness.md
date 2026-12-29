@@ -941,6 +941,9 @@ Okay, good enough. First-time caller line, Paul in New Jersey. You're on the air
 [02:05:40] Caller 9 (Paul):  
 Hi, Art. It's a pleasure to talk to you. First-time caller, longtime listener. It's an honor. Stephan, your guest is very interesting. My basic question was sort of what the last caller asked, but I'd like a more specific AIDS, HIV, hepatitis, all these diseases coming out recently, the increase in cancer rates. Could that have anything to do with like the lessened water quality, with the glaciers melting? Maybe something like that.
 
+[02:06:11] Art Bell:  
+Uh-huh.
+
 [02:06:12] Stephan A. Schwartz:  
 Well, it's certainly there's no question that pollution in water. I mean, Art and I were describing earlier what's happening, for instance, to fish and mussels and oysters, who are exposed to the pollutants. And if those, if the fish and oysters and the crabs are being affected, the people that drink the water from those water sources, I mean, they're being affected as well. So there's no question that pollution in our water is causing effects on our systems, just as we can see these same effects occurring in fish and crabs and even in birds whose shells don't form properly, for instance. So there's a great deal of evidence that suggests that the purity of water has a very strong effect on the health and well-being of the creatures who partake of that water.
 

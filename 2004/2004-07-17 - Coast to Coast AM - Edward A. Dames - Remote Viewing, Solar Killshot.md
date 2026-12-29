@@ -1208,10 +1208,22 @@ I'm sorry, sir, but what he was referring to is something like what was that mov
 Independence Day.
 
 [01:42:21] Edward A. Dames:  
-Independence Day. That's what. That's what our former president was referring to. Yes, but what I'm saying.
+Independence Day. That's what. That's what our former president was referring to.
+
+[01:42:25] Art Bell:  
+Yes.
+
+[01:42:26] Edward A. Dames:  
+But what I'm saying-
 
 [01:42:27] Art Bell:  
-But it wouldn't matter, would it? I guess it would. Well-
+But it wouldn't matter, would it?
+
+[01:42:28] Edward A. Dames:  
+I guess it would.
+
+[01:42:29] Art Bell:  
+Well-
 
 [01:42:29] Edward A. Dames:  
 I'm talking about a Mad Max scenario where it's every man for himself and it's back to the raw, pure nature of you know the worst of the worst. Mad Max scenario because there isn't a common enemy. It's just survival. Look around, and everybody's in the same boat, and there is no enemy. There's just disaster. It's a very different scenario.

@@ -430,10 +430,22 @@ Well, yeah, of course.
 To what degree?
 
 [00:33:07] Kevin Warwick:  
-Well, that's what we'll find out. Oh, certainly remote control movement to a certain extent. We hope, and certainly remote sensory feelings. I mean, it sounds a bit crazy, but it would be quite possible if somebody walked into the room here, and I'm in New York. Yeah, I would get to feel it in New York.
+Well, that's what we'll find out. Oh, certainly remote control movement to a certain extent. We hope, and certainly remote sensory feelings. I mean, it sounds a bit crazy, but it would be quite possible if somebody walked into the room here, and I'm in New York.
+
+[00:33:23] Art Bell:  
+Yeah.
+
+[00:33:23] Kevin Warwick:  
+That I would get to feel it in New York -
 
 [00:33:26] Art Bell:  
-Oh my! Oh my!
+Oh my!
+
+[00:33:26] Kevin Warwick:  
+On my nervous system, so -
+
+[00:33:27] Art Bell:  
+Oh my!
 
 [00:33:30] Kevin Warwick:  
 That which would seem to be fairly straightforward. I would hope very much that that would be something. Yes, we're going to achieve that.

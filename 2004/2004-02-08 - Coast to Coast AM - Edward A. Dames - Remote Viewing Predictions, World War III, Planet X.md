@@ -1552,8 +1552,8 @@ Right.
 [01:54:14] Edward A. Dames:  
 Well, for a spy, I mean that's great if you could be out of body and you could pass through walls. You sit there at a Soviet Defense Council meeting or any place you want.
 
-[01:54:23] Art Bell:  
-Yep.
+[01:54:21] Art Bell:  
+No question about it. Yep.
 
 [01:54:24] Edward A. Dames:  
 The Sumitomo Bank Board meeting or whatever. It just it was hard. It did happen, but it wasn't on call. So, what do you think an out person out of body looks like to someone on the receiving end?
@@ -2000,7 +2000,7 @@ Yeah, let's say you've got. If you think of the Earth as just a bunch of bubbles
 Yeah.
 
 [02:21:15] Edward A. Dames:  
-Don't forget about species.
+Don't forget about species or anything like that.
 
 [02:21:16] Art Bell:  
 This sounds like Dr. Kaku's universes, bubble universes.

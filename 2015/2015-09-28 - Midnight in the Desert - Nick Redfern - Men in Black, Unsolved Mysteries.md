@@ -990,7 +990,13 @@ Yes.
 Hi. I'm so glad to talk to you. I talked to you years ago, and I love your program. I'm so happy it's back. I wanted to ask two things. I wanted to ask if there's a reference or any reports of how dogs, particularly, or cats, act to these. And also, years ago, I heard something about Howard Hughes that he became terrified of something like this, and it caused him to become such a recluse.
 
 [02:20:15] Nick Redfern:  
-Yeah, actually, that's an interesting question. I'm not personally aware of any responses from cats, but I do know that dogs have responded either with sort of terror or quite violently towards man in black. There's a couple of cases where you know they sort of very aggressively barked as if the dogs were sort of not under the control of the man in black when the door was opened. And there are other cases, and there's also a famous black-eyed children case where the dogs acted in a very frightened fashion, and just when the door was opened and they saw them, they just charged under the bed, you know, and just wouldn't come out. So animals definitely have a reaction to the men in black, there's no doubt about that at all, and to the black-eyed children. Now, what was the other part of the question?
+Yeah, actually, that's an interesting question. I'm not personally -
+
+[02:20:18] Art Bell:  
+Really?
+
+[02:20:19] Nick Redfern:  
+I'm not personally aware of any responses from cats, but I do know that dogs have responded either with sort of terror or quite violently towards man in black. There's a couple of cases where you know they sort of very aggressively barked as if the dogs were sort of not under the control of the man in black when the door was opened. And there are other cases, and there's also a famous black-eyed children case where the dogs acted in a very frightened fashion, and just when the door was opened and they saw them, they just charged under the bed, you know, and just wouldn't come out. So animals definitely have a reaction to the men in black, there's no doubt about that at all, and to the black-eyed children. Now, what was the other part of the question?
 
 [02:21:07] Caller 17:  
 Howard Hughes. I had heard years ago that Howard Hughes became a recluse because of confrontations with what he thought was aliens, and possibly. I was wondering if you'd heard if anything like this.

@@ -808,7 +808,13 @@ I'm not kidding, Art.
 The metal turns essentially to some kind of rubbery, jelly-like something, and then begins to writhe like a snake on a plate.
 
 [01:10:02] John Hutchison:  
-Yeah, that's on plastic, Art. Right.
+Yeah.
+
+[01:10:02] Art Bell:  
+That's-
+
+[01:10:03] John Hutchison:  
+On plastic, Art. Right.
 
 [01:10:05] Art Bell:  
 Okay, then let's go back to the beginning of this. You have all of this on videotape.

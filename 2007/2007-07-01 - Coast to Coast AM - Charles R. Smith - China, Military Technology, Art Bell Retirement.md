@@ -26,10 +26,16 @@ We just really love you. So, but we'll hear from you soon, Ron. I wanted to tell
 Birds and the bees.
 
 [00:23:18] Caller 1:  
-Well, yeah, I have bees around my house. I live in Los Angeles, and we have a major amount of crows in the area, overpopulation, and we've been trying to get the agriculture department and call the media. We've watched them swallow a lot of the small birds, owls. So they just seem to be taking over. They're so overpopulated, but we don't know what to do. Maybe we could.
+Well, yeah, I have bees around my house. I live in Los Angeles, and we have a major amount of crows in the area, overpopulation, and we've been trying to get the agriculture department and call the media. We've watched them swallow a lot of the small birds, owls. So they just seem to be taking over. They're so overpopulated, but we don't know what to do. Maybe we could trap them.
 
 [00:23:46] Art Bell:  
-You think it's birds eating birds? I mean, we're talking about significant reduction in population of the smaller birds. You know, like up to 70%.
+You think it's birds eating birds? I mean,
+
+[00:23:48] Caller 1:  
+Oh.
+
+[00:23:49] Art Bell:  
+We're talking about significant reduction in population of the smaller birds. You know, like up to 70%.
 
 [00:23:56] Caller 1:  
 Well, it is. It is the crow. It is the larger birds eating smaller birds. They're known to it, and they're so overpopulated. That one town in the U.S. a couple years back had such an overpopulation they had to I don't know what they did to get rid of them.

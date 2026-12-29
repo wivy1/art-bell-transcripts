@@ -295,10 +295,22 @@ Put a little piece of plastic tubing attached that to the shaft, and then in the
 That's all right.
 
 [00:32:44] Doug Ruby:  
-Yeah, I just put a regular fan rheostat on it and ran that thing up. Okay.
+Yeah, I just put a regular fan rheostat on it and—
+
+[00:32:48] Art Bell:  
+Aha.
+
+[00:32:48] Doug Ruby:  
+Ran that thing up. Okay.
 
 [00:32:49] Art Bell:  
-A fan rheostat. Sure. And so then you can adjust the RPMs.
+A fan rheostat.
+
+[00:32:51] Doug Ruby:  
+Sure.
+
+[00:32:52] Art Bell:  
+And so then you can adjust the RPMs.
 
 [00:32:53] Doug Ruby:  
 Sure.
@@ -676,10 +688,16 @@ All right, that's quite all right. You need not apologize. I had Stan Tenen on t
 Yes. Call it tachyon energy. Call it zero-point energy. You're taking, you're basically taking an energy that's all around us all the time. We can't detect it because it has, it's weightless.
 
 [01:19:09] Art Bell:  
-Or a man named Richard C. Hoagland would call it hyperdimensional.
+Or a man named Richard Hoagland would call it hyperdimensional.
 
 [01:19:13] Doug Ruby:  
-I don't, I don't care what you call it. Yeah. It's here, but we can't detect it because we live in it, and it floats around like clouds, so to speak. And the fellows that have been working on free energy machines have made one big mistake with them, and that is that they'll go in their lab in the morning, they'll crank this thing up, and some days it just works really nice, and then other days it freezes up. By freeze up, I mean it doesn't work. They actually get ice on it, and other days it heats up and almost burns up. And they're going, what's going on? And what's going on is they don't have a control mechanism on the device, and that control mechanism, well, it's a. I'm not doing this. I'm not in this. But if they placed a rod of a crystal rod inside their central axle and move this in and out.
+I don't, I don't care what you call it.
+
+[01:19:16] Art Bell:  
+Yeah.
+
+[01:19:16] Doug Ruby:  
+It's here, but we can't detect it because we live in it, and it floats around like clouds, so to speak. And the fellows that have been working on free energy machines have made one big mistake with them, and that is that they'll go in their lab in the morning, they'll crank this thing up, and some days it just works really nice, and then other days it freezes up. By freeze up, I mean it doesn't work. They actually get ice on it, and other days it heats up and almost burns up. And they're going, what's going on? And what's going on is they don't have a control mechanism on the device, and that control mechanism, well, it's a. I'm not doing this. I'm not in this. But if they placed a rod of a crystal rod inside their central axle and move this in and out.
 
 [01:20:08] Art Bell:  
 Yes.
@@ -894,7 +912,13 @@ Tuesday night, Wednesday morning.
 My birthday, by the way.
 
 [01:43:08] Richard C. Hoagland:  
-Well, we picked that specifically. We have a major new breakthrough, and a major set of predictions for some pretty astonishing things that we think are going to happen on the NASA front in about the next two to two and a half weeks. And we're going to give the background. We've got time to do it. We're going to put it on the web. That's what I have to finish doing. We're going to lay out all the i’s and dot the t’s and—or dot the i’s and cross the t’s so people can follow the process, but this is going to be, I believe, a breakthrough summer in many directions. Yes. And a part of it, we're going to be able to talk about next week.
+Well, we picked that specifically. We have a major new breakthrough, and a major set of predictions for some pretty astonishing things that we think are going to happen on the NASA front in about the next two to two and a half weeks. And we're going to give the background. We've got time to do it. We're going to put it on the web. That's what I have to finish doing. We're going to lay out all the i’s and dot the t’s and—or dot the i’s and cross the t’s so people can follow the process, but this is going to be, I believe, a breakthrough summer in many directions.
+
+[01:43:41] Art Bell:  
+Yes.
+
+[01:43:41] Richard C. Hoagland:  
+And a part of it, we're going to be able to talk about next week.
 
 [01:43:44] Art Bell:  
 All right, that's enough of a tease. I appreciate your coming on this morning, Richard.

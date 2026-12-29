@@ -1005,7 +1005,13 @@ Okay, we got it off. Hey, just wanted to say I've been listening to Peter all ni
 Patrick.
 
 [01:21:02] Caller 10:  
-Patrick. Somebody else called him Peter, so I'm... Patrick Combs. Patrick. I just wanted to say that I really commend what you're doing. I think it's pretty cool.
+Patrick. Somebody else called him Peter, so I'm calling you-
+
+[01:21:04] Patrick Combs:  
+Patrick Combs.
+
+[01:21:05] Caller 10:  
+Patrick. I just wanted to say that I really commend what you're doing. I think it's pretty cool.
 
 [01:21:11] Patrick Combs:  
 Thank you very much.

@@ -1775,10 +1775,22 @@ Really?
 Yeah, I've waited 40 years. I way back in college began to read the works of Immanuel Velikovsky and Worlds in Collision, and became very interested in it. And he was dealing with the mass amnesia in mankind. I mean, people will not accept the fact that there is something coming that has occurred before periodically. I went into that line. I began to examine everything I could. I began to travel around the world. I began to study the Aboriginal people, archaeology, and so forth. And I began to study all the books, including the Bible. And as far as I'm concerned, like I say, I waited 40 years for the mass conscious to break to this point where we can wake up and realize if we don't straighten up our act, we're going out. And
 
 [01:58:16] Art Bell:  
-Well, now wait a minute. I now see that's kind of a you took off right at the very end into sort of a different territory. But what do you mean if we don't straighten up? The way I'm hearing this, this is on the way. It is, and whether we straighten up or we don't straighten up, it's toast time.
+Well, now wait a minute. I now see that's kind of a you took off right at the very end into sort of a different territory. But what do you mean if we don't straighten up? The way I'm hearing this, this is on the way. It is, and whether we straighten up or we don't straighten up, it's toast time. Now -
 
 [01:58:34] Caller 6 (Michael):  
-No, it's a little bit more complex than that. Is it? There is. In other words, the event that's coming is basically if we here how we say do what's necessary in ourselves to prepare for the coming.
+It's a little bit more complex than that.
+
+[01:58:38] Art Bell:  
+Is it?
+
+[01:58:38] Caller 6 (Michael):  
+And -
+
+[01:58:39] Art Bell:  
+Is it?
+
+[01:58:39] Caller 6 (Michael):  
+It, it, it, there is. In other words, the event that's coming is basically if we here how we say do what's necessary in ourselves to prepare for the coming.
 
 [01:58:58] Art Bell:  
 Yes.

@@ -264,10 +264,10 @@ Yes.
 My name is Chris, and I'm calling from Orange, California. And I have listened to you ever - I mean, for years. Back when my husband had hair, okay.
 
 [00:35:36] Art Bell:  
-I've never heard it put that way.
+I've never heard it put that way. Okay.
 
 [00:35:40] Caller 6 (Chris):  
-Okay. And back when I was lean, many times, more than once, I've had to turn off the radio because you had somebody on talking about witchcraft or demonology, or and I mean, I was frightened to the point where I just didn't even want to coming on the radio, so I turned it off. I was wondering, was there anybody that ever scared you to the point where you said, "I got to end this interview," or you said a prayer, or you just said, "You know, wow, you were really truly frightened?" I can listen forever
+And back when I was lean, many times, more than once, I've had to turn off the radio because you had somebody on talking about witchcraft or demonology, or and I mean, I was frightened to the point where I just didn't even want to coming on the radio, so I turned it off. I was wondering, was there anybody that ever scared you to the point where you said, "I got to end this interview," or you said a prayer, or you just said, "You know, wow, you were really truly frightened?" I can listen forever
 
 [00:36:10] Art Bell:  
 Yes.

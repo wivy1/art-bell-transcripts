@@ -2171,7 +2171,19 @@ And let me just back up a little bit. You may be aware that some manufacturing p
 Noise canceling, it's called. Yes.
 
 [02:25:17] Caller 20 (Doug):  
-Yeah. And so now we shine a couple of flashlights at a wall; they get brighter. Right. Now, if we take those lights, we pass them through a prism, so it splits the light up into its various components, yes. Through minute movement, we can get it so that the same colors, when shined at each other, can actually form a dark spot. Now,
+Yeah. And so now we shine a couple of flashlights at a wall; they get brighter.
+
+[02:25:23] Art Bell:  
+Right.
+
+[02:25:24] Caller 20 (Doug):  
+Now, if we take those lights, we pass them through a prism, so it splits the light up into its various components.
+
+[02:25:31] Art Bell:  
+Yes.
+
+[02:25:32] Caller 20 (Doug):  
+Through minute movement, we can get it so that the same colors, when shined at each other, can actually form a dark spot. Now,
 
 [02:25:43] Art Bell:  
 That's right.

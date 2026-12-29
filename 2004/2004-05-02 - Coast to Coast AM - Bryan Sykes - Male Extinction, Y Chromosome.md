@@ -66,7 +66,13 @@ My what I called about is kind of related to that, except it's more has to do wi
 Ah, yes. Now, be careful what you tell me here because I have it on hard drive. I detest having to wait, and so instead I taped put on hard drive tonight and will tomorrow night and then watch it all together.
 
 [00:27:30] Caller 2 (Dennis):  
-Oh well, what I have to say won't ruin anything for you. Okay. Who is it that he's been a regular guest? The geologist from California who has learned to predict quakes and it was actually even suspended.
+Oh well, what I have to say won't ruin anything for you.
+
+[00:27:35] Art Bell:  
+Okay.
+
+[00:27:36] Caller 2 (Dennis):  
+Who is it that he's been a regular guest? The geologist from California who has learned to predict quakes and it was actually even suspended.
 
 [00:27:48] Art Bell:  
 Oh, he was the county geologist, right? For up in the Bay Area. It'll hit me. Anyway, I know who you're talking about. Yes.
@@ -81,7 +87,13 @@ Yes. And yes. Well, messengers are always shot.
 Oh, and the politics and all that stuff. Yeah.
 
 [00:28:29] Art Bell:  
-They're always shot. Messengers are always shot. If it's bad news, people don't want to hear bad news. That's all. Well, it's a funny thing, actually. In a way, they do, and in a way, they don't. It's kind of like going to a horror movie. You know, why do you go to a horror movie? It's going to scare you. You know it's going to scare you, but you want that.
+They're always shot.
+
+[00:28:30] Caller 2 (Dennis):  
+Yeah.
+
+[00:28:30] Art Bell:  
+Messengers are always shot. If it's bad news, people don't want to hear bad news. That's all. Well, it's a funny thing, actually. In a way, they do, and in a way, they don't. It's kind of like going to a horror movie. You know, why do you go to a horror movie? It's going to scare you. You know it's going to scare you, but you want that.
 
 [00:28:49] Caller 2 (Dennis):  
 The thing is to have to live through it, and I suspect I strongly believe I have my reasons. I won't get into them, but and I was talking to somebody from California today who's moved here, and actually I don't think Phoenix is a safe place. I've got my reasons for that. I won't belabor this conversation, but he said, you know, we're due for cleaning, and you know, the human race, or at least this country, and I says, "Well, you know, if the populace doesn't do it, I suspect actually Mother Nature will do it before the populace does."
@@ -1450,7 +1462,13 @@ You can get it from Amazon. It's- but as I say, it was published, published last
 Excellent. I'm sure many will be on their way. East of the Rockies, you're on the air with Professor Sykes. Hello.
 
 [02:27:27] Caller 10:  
-Hi. Hi. I was wondering about pollution, especially those that mimic estrogen, called estrogenic compounds. I was listening to a terribly disturbing study by Dr. Steve Nugent, who was at one time the president of the American Natural Path, and he was saying that not only is male sterility on the rise of all species all over the world, but also some intersex births or hermaphrodites, which is what the grays are supposed to be-not female, but hermaphrodites. So my question is: Are you aware of any of this affecting maleness?
+Hi.
+
+[02:27:27] Art Bell:  
+Hi.
+
+[02:27:28] Caller 10:  
+I was wondering about pollution, especially those that mimic estrogen, called estrogenic compounds. I was listening to a terribly disturbing study by Dr. Steve Nugent, who was at one time the president of the American Natural Path, and he was saying that not only is male sterility on the rise of all species all over the world, but also some intersex births or hermaphrodites, which is what the grays are supposed to be-not female, but hermaphrodites. So my question is: Are you aware of any of this affecting maleness?
 
 [02:28:15] Bryan Sykes:  
 Yes. In fact, in Adam's Curse, I've got a chapter on this, and it certainly seems to be true that male infertility, and particularly as judged by sperm count, for example, has been going down quite rapidly in the last 50 years all over the world, and although it's not absolutely certain what the cause for this is, certainly the finger has been pointed at pollutants, as you say, that mimic oestrogens and things in our diet and in the environment that were not there before, and some even quite healthy sounding things actually do mimic oestrogens, like soybeans, for example. There's an oestrogen-like compound in soybeans. Also, some plasticisers have an oestrogen-like activity, and that is that's again not entirely proven, but it is thought to be at least one of the major reasons why the sperm count in men is going down. Now, in Adam's Curse, I kind of treat that as another irony, in the sense that, in fact, the lady from San Antonio drew a parallel between the feminine and Gaia, the goddess of the world.
@@ -1561,10 +1579,10 @@ Maybe we should start.
 Maybe we should. Wildcard line, you're on the air with Professor Sykes. Good morning.
 
 [02:39:10] Caller 13:  
-Yeah.
+Yeah, hello?
 
 [02:39:11] Art Bell:  
-Hello. Hello.
+Hello.
 
 [02:39:12] Caller 13:  
 Yeah, Professor, you're very interesting. Earlier, and of course, just now, you mentioned that the microchondria attacks the Y chromosomes. I'm assuming, then, and I want to make sure if you do or not, that you accept that fertilization and mitosis is based on the theory of epigenesis.
@@ -1603,10 +1621,10 @@ Okay.
 Hold on, caller. Caller.
 
 [02:39:56] Bryan Sykes:  
-Let me say that what mitochondria and what we've been talking about with mitochondria is strictly speaking epigenesis. So yes. Okay.
+Let me say that what mitochondria and what we've been talking about with mitochondria is strictly speaking epigenesis. So yes.
 
-[02:40:03] Caller 13:  
-Now, if that is the case, do you have you heard or do you believe in the possibility of the theory of parthenogenesis that there are two vestigial glands, the paroophoron and the epoophoron, that a female has in the mesosalpinx that is now somewhat dormant, and that this also might be the cause for dermoid cysts for virgin birth in the sense. Yeah.
+[02:40:02] Caller 13:  
+Okay. Now, if that is the case, do you have you heard or do you believe in the possibility of the theory of parthenogenesis that there are two vestigial glands, the paroophoron and the epoophoron, that a female has in the mesosalpinx that is now somewhat dormant, and that this also might be the cause for dermoid cysts for virgin birth in the sense. Yeah.
 
 [02:40:22] Bryan Sykes:  
 Okay. All right. So parthenogenesis is where some animals actually and it's been thought that occasionally women will produce children without men, without being having the eggs fertilised at all. And it's never been proven in the case of any humans. But certainly, that's the way that many animals reproduce. But of course, they produce clones in that way. So strictly speaking, it's very unlikely to happen in humans, but it's not entirely ruled out. But if any if there were any examples of it, then the offspring would be an identical clone to the mother. And that nowadays would prove that very easily. And then
@@ -1732,10 +1750,16 @@ Well, actually, even though I am a geneticist, I'm not in favour of the wholesal
 But necessarily, as the science for the diseases progresses, the ability to do other things comes with it, doesn't it?
 
 [02:49:10] Bryan Sykes:  
-It does, and I think there will be. We have to be very careful about this. There will be the inclination to try and design your own offspring as being the perfect child, as it were.
+It does, and I think there will be. We have to be very careful about this. There will be the inclination to try and design your own offspring as being
+
+[02:49:22] Art Bell:  
+Yes.
+
+[02:49:23] Bryan Sykes:  
+The perfect child, as it were.
 
 [02:49:25] Art Bell:  
-Yes. Yes.
+Yes.
 
 [02:49:26] Bryan Sykes:  
 Great dangers in that, not only from an ethical point of view, which I think are overwhelmingly argue against it. Also, great dangers because it's very clear that genes do many things. So you might want to alter a gene, for example, to produce a trait which you find attractive in a child, and find that actually it interferes with another gene or another pathway somewhere and gives that child a severe disadvantage. So it's too complicated. It's unethical, and I certainly won't look forward to that day.

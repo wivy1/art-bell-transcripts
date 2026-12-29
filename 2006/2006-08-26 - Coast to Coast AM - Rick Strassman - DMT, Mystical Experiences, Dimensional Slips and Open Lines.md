@@ -499,10 +499,22 @@ Okay. Well, let's try this straight on question. If somebody takes DMT, what are
 So it depends on you know the route of administration. If it's smoked and in the case of its use on the street, it's smoked as a free base. Generally, it starts quite quickly, and there's quite a strong rush, and it starts off. There's quite a display of geometric kaleidoscopic, you know, visual imagery.
 
 [00:54:54] Art Bell:  
-In other words, it's kind of like, well, I guess. What other drug would you compare it to? I don't want to put words in your mouth. What other drug?
+In other words, it's kind of like, well, I guess. What other drug would you compare it to? I don't want to put words in your mouth.
+
+[00:55:05] Rick Strassman:  
+Well, sure.
+
+[00:55:05] Art Bell:  
+What other drug?
 
 [00:55:06] Rick Strassman:  
-Oh, I mean, kind of like LSD, kind of like psilocybin, you know, kind of like mescaline. Yeah. So there's a number of compounds that are called the classical psychedelics. Also, DMT is categorized as a classical psychedelic, well, along with LSD and mescaline and psilocybin.
+Oh, I mean, kind of like LSD,
+
+[00:55:08] Art Bell:  
+LSD, uh-huh.
+
+[00:55:08] Rick Strassman:  
+Kind of like psilocybin, you know, kind of like mescaline. Yeah. So there's a number of compounds that are called the classical psychedelics. Also, DMT is categorized as a classical psychedelic, well, along with LSD and mescaline and psilocybin.
 
 [00:55:25] Art Bell:  
 Have you used the drug yourself?
@@ -654,7 +666,7 @@ Yeah, yeah, you're, yeah, you're right, SETI. I'm mispronouncing it. I'm sorry.
 That's all right.
 
 [01:07:47] Caller 9 (William):  
-But here's my thinking about it: If someone is so advanced that they've already figured out anti-gravity to be able to visit the Earth, then they're not using radio waves or anything remotely resembling radio waves to communicate with. Because if I tried to call you and using radio waves, it would take 20 billion years for a radio wave to go across the universe, and 20 billion years for it to come back. Well, if they figured out anti-gravity, then they're communicating with gravity waves, and somebody -
+But here's my thinking about it: If someone is so advanced that they've already figured out anti-gravity to be able to visit the Earth, then they're not using radio waves or anything remotely resembling radio waves to communicate with. Because if I tried to call you and using radio waves, it would take 20 billion years for a radio wave to go across the universe, and 20 billion years for it to come back. Well, if they figured out anti-gravity, then they're communicating with gravity waves, and somebody has -
 
 [01:08:21] Art Bell:  
 Right. Well, let me just stop you and correct you a little bit. It would be about, by current estimates, 15 billion years to get to the edge of the universe at the speed of light. So you're talking about light years, and they just recently corrected themselves. Who's "they"? The scientists involved, indicating that the universe is about 15. It was earlier thought to have been about 13 billion years old. Last week, or was it the previous week? They said, "Oops, no, it's actually about 15 billion years old." But he's absolutely correct. It would take radio traveling at the speed of light entirely 15 billion years to get to what we now regard as the edge of the universe. I wonder if they can miss it by 2 billion years. How really far out or closer than they believe it to be? It really is. I just wonder about that. To have that kind of error margin would indicate to me that it could be a whole lot closer or a whole lot farther away than they know. And I guess I'll leave it at that. West of the Rockies, you're on the air.
@@ -1340,7 +1352,7 @@ Okay, yeah, that's me. That was the cue that the lady gave me. Well, I - gosh, t
 Instead of self-deprecation, why don't you just tell us?
 
 [02:05:40] Caller 25:  
-Okay. Well, one of the things that I used to do in the '70s was use psychedelics with Wicca and witchcraft ceremonies. We did it literally hundreds and hundreds of times. We would channel spirits, and a lot of people would say that it was a LSD induced experience, but the thing with LSD, the hallucinations - you know, you're hallucinating. They're not like, you know, it's not like the kind of thing where you can't say, "Okay, I'm seeing the wall breathe," but I know it's from the drug. There was other things that would happen that would be beyond explanation. Like, I'm trying to think one example that would be kind of interesting for the listeners. There was a friend.
+Okay. Well, one of the things that I used to do in the '70s was use psychedelics with Wicca and witchcraft ceremonies. We did it literally hundreds and hundreds of times. We would channel spirits, and a lot of people would say that it was a LSD induced experience, but the thing with LSD, the hallucinations - you know, you're hallucinating. They're not like, you know, it's not like the kind of thing where you can't say, "Okay, I'm seeing the wall breathe," but I know it's from the drug. There was other things that would happen that would be beyond explanation. Like, I'm trying to think one example that would be kind of interesting for the listeners. There was a friend of mine -
 
 [02:06:27] Art Bell:  
 Well, I thought the one you just gave was interesting enough. You said you saw the wall breathe. Well, how do we know that that is not in that state actual reality? I mean, right? It doesn't seem like a wall would breathe, but if you're in, if you've slipped into another dimension where the physics and the laws of physics are not quite the same. Who's to say that a wall doesn't breathe? So, the point I'm trying to make is that perhaps in another dimension, a wall does breathe. Stupid as that may sound.
@@ -1580,7 +1592,13 @@ And you know that that's really the core of the issue, I think.
 But some religions are literally lived by those who believe them. Other religions are sort of - I don't know - you know, people go to church on Sunday and then go and act the way they want to act during the rest of the week.
 
 [02:28:41] Caller 30:  
-Right, right. And I think it's up to us as individuals to reach that point of existence within ourselves. To say this is what it's all about. I believe we keep reincarnating to reach that level, reach that utopia within ourselves. And I believe once that goal is achieved, maybe that's the end. Maybe we spiritually mature and become a mentor for another spirit.
+Right, right. And I think it's up to us as individuals to reach that point of existence within ourselves. To say this is what it's all about. I believe we keep reincarnating to reach that level, reach that utopia within ourselves. And I believe once that goal is achieved, maybe that's the end. Maybe we -
+
+[02:29:05] Art Bell:  
+Graduate.
+
+[02:29:05] Caller 30:  
+Spiritually mature and become a mentor for another spirit.
 
 [02:29:10] Art Bell:  
 Got it. All right. Thank you very, very much for the call. And that's sort of exactly where I was. Let's try Kelly in Illinois, I believe. Hello.

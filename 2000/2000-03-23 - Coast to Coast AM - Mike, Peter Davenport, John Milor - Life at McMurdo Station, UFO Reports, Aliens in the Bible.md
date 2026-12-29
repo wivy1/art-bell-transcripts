@@ -218,7 +218,13 @@ On that ice? Oh my goodness! 6 feet, 6 feet of ice. How far out does the ice fre
 Well, I'm not sure if you're aware, but McMurdo is actually on Ross Island, which is an island just off the coast. I can see the continent of Antarctica from this same window I'm looking at right now. It's just across the water, but it will freeze solid between the island and the continent, and the seasonal ice will go for hundreds of miles. It will break up each year.
 
 [00:15:24] Art Bell:  
-Hundreds of miles! My God. Yes. So yes, I see the water in between you and the continent itself, and I can see that you would probably be able to look out your window and see it on a good clear day.
+Hundreds of miles! My God.
+
+[00:15:26] Mike:  
+Yes.
+
+[00:15:27] Art Bell:  
+So yes, I see the water in between you and the continent itself, and I can see that you would probably be able to look out your window and see it on a good clear day.
 
 [00:15:38] Mike:  
 Right. The area between the island and the coast of the continent freezes solid. That's where they set up the seasonal runway and land those planes. This time of year, actually when they had, we're still having flights, they move it down over onto the permanent shelf just to make sure. But for most of the summer, the planes were landing on what I'm looking at now is open water.
@@ -1451,7 +1457,13 @@ I've done it once, John.
 Yeah, you know, I heard about that.
 
 [01:54:05] Art Bell:  
-Did you? You heard about it? Well, it did happen to me. It was brief. It was. I didn't volunteer for it. I didn't try to make it happen. It just happened. And others are able to leave their body as a practice. Now, what is a person doing when they're doing that? I mean, I never. Where in the Bible is it covered that you can separate your soul from your body on a temporary basis?
+Did you? You heard about it? Well, it did happen to me. It was brief. It was. I didn't volunteer for it. I didn't try to make it happen. It just happened.
+
+[01:54:12] John Milor:  
+Mm-hmm.
+
+[01:54:13] Art Bell:  
+And others are able to leave their body as a practice. Now, what is a person doing when they're doing that? I mean, I never. Where in the Bible is it covered that you can separate your soul from your body on a temporary basis?
 
 [01:54:37] John Milor:  
 Okay, Genesis 11 speaks about a time when all the people in the world spoke one language, and at that time it says that they decided to gather together and build this big tower. I assume it was a temple where they had their worship and religious practices, and then Scripture says that they were reaching to the heavens, and they were obtaining so much knowledge from this activity surrounding this tower that God actually came down and intervened. And this is the only time in the history of humanity where God has come down and said, "Man is obtaining too much knowledge. I got to put an end to it." Now, I'm the only one so far of that I know of that has come up with this bizarre theory, but I think that what they were doing is that during their rituals and stuff, they were taking a bunch of different types of drugs, which are always involved in different rituals and ancient religions, they discovered a side effect; they could leave their bodies. When they had that happen to them, they decided, "Wow, that was fantastic!" So they incorporated it into their practice. Then they began to they found out they could go out into outer space and they were not hindered.

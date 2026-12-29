@@ -1411,7 +1411,13 @@ Yes, I did.
 Fantastic.
 
 [01:31:26] Art Bell:  
-I was about to verify something you just said. In other words, we had with us a South African native, a tracker, and he would sit on the front of the jeep as we would go through this area. We were way off in, actually, about 200 miles north of Johannesburg, a pretty dangerous area in a lot of ways. And the tracker would hear things, or see things, or sense things. I'm not really sure which. I mean, long before anybody else, the driver of the vehicle or any of us in it, he would just hold his hand up, and the vehicle would stop. And sure as hell, in a place where you could never see it or sense it or know it, there would be an animal. Every single time that was true. And it was a tracker's - I don't know what - special hearing, special sense, special what you would know.
+I was about to verify something you just said. In other words, we had with us a South African native, a tracker, and he would sit on the front of the jeep as we would go through this area. We were way off in, actually, about 200 miles north of Johannesburg, a pretty dangerous area in a lot of ways. And the tracker would hear things, or see things, or sense things. I'm not really sure which. I mean, long before anybody else, the driver of the vehicle or any of us in it, he would just hold his hand up, and the vehicle would stop. And sure as hell, in a place where you could never see it or sense it or know it, there would be an animal. Every single time that was true. And it was a tracker's - I don't know what - special hearing, special sense,
+
+[01:32:15] James McMullen:  
+Yeah.
+
+[01:32:15] Art Bell:  
+Special what? You would know.
 
 [01:32:18] James McMullen:  
 It's what I term. You know, first off, it comes. Everybody says it's a sixth sense, and I tend to believe that over the years you actually develop that ability, like you would develop a muscle. You would develop your senses, your physical senses, but you need, in my opinion, a great deal more than that in tracking animals or just taking a walk in the swamp. And I go back. I carry it a step further. Sixth sense. I call it "swamp sense", and it's you can call it instinct or what have you. But there are signs out there that animals leave when you can, and if you look very closely and you listen, you can detect them. And obviously, someone out of the middle of New York - I shouldn't say New York because there's a lot of insects working in New York - but people who are not out in the swampland or in the wilds, they have that sense. You have it. It just needs to be developed and brought out, and then you could go out after a development stage and be able to pick up these and detect these things as well. I think everybody's got it.
@@ -1924,7 +1930,7 @@ Oh, really. I have a Swiss hunting knife that I take with me.
 A Swiss hunting knife.
 
 [02:14:14] James McMullen:  
-No weapons whatsoever across the board, ever.
+No weapons whatsoever across the board, ever, that I take into the Everglades.
 
 [02:14:17] Art Bell:  
 Well, if you were out in the middle of nowhere and you ran into one of these things, like the one you saw, and I'm setting up a scenario here,
@@ -2029,7 +2035,13 @@ Yes. I must confess that twice in 23 years, I was approached by black bear. At n
 Yeah, I was going to ask, what is the - if you were to give somebody advice if they were to come upon a bear and you're staring at each other for that second, both no doubt in some form of terror, is it best to be still or run?
 
 [02:26:10] James McMullen:  
-Well, I tell you what, in my opinion, I would the nearest tree I could climb and get up as high as I can. I know that people have read these articles in some of the magazines about if a bear approaches you, lay down and act like you're dead. And I ain't about to do that with black bear and surely not a grizzly or brown. There are too many incidents where bears have got in close to humans and did a real job on them. I'll take my chances running and climbing that tree or jumping into a river. I must tell you though, Art.
+Well, I tell you what, in my opinion, I would the nearest tree I could climb and get up as high as I can. I know that people have read these articles in some of the magazines about if a bear approaches you, lay down and act like you're dead. And I ain't about to do that with black bear and surely not a grizzly or brown. There are too many incidents where bears have got in close to humans and did a real job on them. I'll take my chances running and climbing that tree or jumping into a river.
+
+[02:26:41] Art Bell:  
+I'm with you.
+
+[02:26:41] James McMullen:  
+I must tell you though, Art.
 
 [02:26:44] Art Bell:  
 Yeah.

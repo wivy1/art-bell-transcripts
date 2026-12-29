@@ -1361,7 +1361,19 @@ I think two days maybe.
 Well, I could see two weeks. I could see two weeks of protracted war.
 
 [01:30:11] Art Bell:  
-I don't even think that long. Once they began to let fly, the escalation would be. I could see you know they'd hit several strategic locations for example or cities or whatever, and we would respond and then they would let it all fly and then we'd let it all fly and I think it would be that fast. It would be, I mean, nuclear war is, not like horseshoes, or maybe it is in the sense of close counts. And anyway, the point is, it would escalate to a full all-out thing pretty quickly.
+I don't even think that long. Once they began to let fly, the escalation would be. I could see you know they'd hit several strategic locations for example or cities or whatever, and we would respond and then they would let it all fly and then we'd let it all fly and I think it would be that fast. It would be, I mean, nuclear war is, not like horseshoes.
+
+[01:30:37] Philip Hoag:  
+Right.
+
+[01:30:37] Art Bell:  
+Or maybe it is in the sense of-
+
+[01:30:39] Philip Hoag:  
+Or chess.
+
+[01:30:39] Art Bell:  
+-close counts. And anyway, the point is, it would escalate to a full all-out thing pretty quickly.
 
 [01:30:45] Philip Hoag:  
 Well, I think it's in military strategy. It's pretty well established that in any nuclear war, your primary objective is to knock out your opponent's ability to mount a military retaliation. So that would be the primary thing. You know, they wouldn't really be concerned with harassing population centers as long as you know there doesn't have to be a strategic target right next to a population center. All right, but thereafter, military bases, silos, you know, sub bases, command and control facilities, the White House, you know, things like that. That's what they would be after. Now, if the United States suffered a decapitating first strike, which eliminated most of our military retaliatory capability, then the next step would be that the Russians would communicate, or the Chinese would communicate with the existing remaining U.S. leadership, and they will say, "Okay, we're going to start out with, let's see, with Buffalo, New York. We are going to devastate Buffalo, New York. If you do not surrender within the next 30 hours, so we don't surrender, they take out Buffalo, New York. They say, 'Okay, we are now going to take out Houston.'"

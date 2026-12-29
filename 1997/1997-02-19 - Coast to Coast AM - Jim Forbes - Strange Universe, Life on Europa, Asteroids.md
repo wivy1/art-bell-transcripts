@@ -2816,7 +2816,13 @@ She recommended something I found real helpful. If you're interested.
 I remember a guy who preached about nuts and eating natural stuff, and he died.
 
 [02:50:13] Caller 36 (Linda):  
-Well, Adelle died too, but as far as I know, there's no cure for that. You know, I mean, we all are going to do that.
+Well, Adelle died too, but -
+
+[02:50:15] Art Bell:  
+Well, see?
+
+[02:50:15] Caller 36 (Linda):  
+But as far as I know, there's no cure for that. You know, I mean, we all are going to do that.
 
 [02:50:21] Art Bell:  
 That's right, but I mean, why do so many of these people who preach all this health stuff die early?

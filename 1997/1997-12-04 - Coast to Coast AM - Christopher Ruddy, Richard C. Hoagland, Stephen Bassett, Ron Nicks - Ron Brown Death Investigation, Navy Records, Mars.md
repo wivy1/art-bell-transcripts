@@ -134,7 +134,13 @@ Oh, absolutely. But I, again, I don't know. I thought there was more than suffic
 There is no way, of course, to know whether this, if it is a bullet hole, was inflicted prior to or following the crash.
 
 [00:16:28] Christopher Ruddy:  
-Well, yes and no. Cogswell says he doesn't know if it took place before the crash, during it, or after. There have been all sorts of theories about this. If it was a bullet hole, I can tell you that I showed this to the photograph to a top firearms expert in the world who lives in Britain. Yes. And he was very disturbed, and I don't include this in the article, but he was very disturbed looking at the photo because he noticed impacted in the skin around the hole, or in the skin of the scalp, metal fragments. And he was pointing this out to me, and he said consistent with bullet fragments when it impacts. Some of those fragments were in the lacerated skin several inches away from the actual hole, and apparently the laceration of the skin and the scalp took place during the crash. So if that's the case, he was saying it would be likely, more likely that the gun was fired before the crash.
+Well, yes and no. Cogswell says he doesn't know if it took place before the crash, during it, or after. There have been all sorts of theories about this. If it was a bullet hole, I can tell you that I showed this to the photograph to a top firearms expert in the world who lives in Britain.
+
+[00:16:48] Art Bell:  
+Yes.
+
+[00:16:49] Christopher Ruddy:  
+And he was very disturbed, and I don't include this in the article, but he was very disturbed looking at the photo because he noticed impacted in the skin around the hole, or in the skin of the scalp, metal fragments. And he was pointing this out to me, and he said consistent with bullet fragments when it impacts. Some of those fragments were in the lacerated skin several inches away from the actual hole, and apparently the laceration of the skin and the scalp took place during the crash. So if that's the case, he was saying it would be likely, more likely that the gun was fired before the crash.
 
 [00:17:32] Art Bell:  
 Oh my God!
@@ -961,7 +967,28 @@ Or a small group of people, very dedicated to doing damage to getting rid of, sh
 Well, this is the next point that's come out of this that needs to be disseminated broadly, and I'll tell you what I've been doing to try to do that, and that is, is that interestingly enough, we have a records process in our country which is based upon trust, virtually totally on trust, and unfortunately, trust is not something. Are the basis for trust is in somewhat limited supply right now, meaning that the government. We've always known the government calls the shots on the release of records. That's why the FOIA request fundamentally could never produce a smoking gun. They always determine what you finally get, and they can redact it if they so choose. Well, it turns out records destruction is the same way. The government decides what is going to destroy. It sets up the process to do it. It uses the archives to fill fulfill that process. It has the ability to move classified material directly to the destruction pipeline, so that it goes from classified to gone, never declassified and available to us. Very interesting. It goes from classified to gone. It can. Not all stuff is classified, but a lot of it can be. Now you say, well, that's no big deal. If you want to get it, you file an FOIA. Of course, if you don't know exactly what you're looking for, you may never pinpoint that particular document, and it works its way through. Now this point came up in my meeting with Michael Miller, which by the way was a very long one. He was very gracious and very comprehensive in his remarks to me. He took very careful notes. He's very concerned about this. I told him quite frankly that I knew a number of UFO groups that would be more than happy to back semi tractor trailers up to their docks tomorrow and take any such documents that they were scheduled for destruction, and we would be happy to store them and so forth and so forth. And you know what he said to me? "You know, that has happened in the past."
 
 [01:59:17] Art Bell:  
-Stephen, Stephen, may I interrupt? Absolutely. You said things can go from classified to destroyed. Yeah. To destroyed. Yeah. Now, I could understand that unclassified documents on a regular basis would be reviewed, and there would be some destruction of records that are no longer relevant in any way to anything. But classified documents, you would think, because they were classified, there would be a particularly stringent procedure regarding their dissemination or destruction.
+Stephen, Stephen, may I interrupt?
+
+[01:59:19] Stephen Bassett:  
+Absolutely.
+
+[01:59:20] Art Bell:  
+You said things can go from classified to destroyed.
+
+[01:59:24] Stephen Bassett:  
+Gone.
+
+[01:59:25] Stephen Bassett:  
+Yeah.
+
+[01:59:25] Art Bell:  
+To destroyed.
+
+[01:59:26] Stephen Bassett:  
+Yeah.
+
+[01:59:26] Art Bell:  
+Now, I could understand that unclassified documents on a regular basis would be reviewed, and there would be some destruction of records that are no longer relevant in any way to anything. But classified documents, you would think, because they were classified, there would be a particularly stringent procedure regarding their dissemination or destruction.
 
 [01:59:49] Stephen Bassett:  
 Well, Art, guess what? In my earlier appearances, now we discussed at length the issue of the massive secrecy classification government that's built up during this Cold War period of 50 years.
@@ -1108,7 +1135,13 @@ Yes, sir.
 It was the entire. We're talking thousands and thousands of phone records, and other records weren't necessarily gone, but those were. It was the fact that it was those records, and those were very incriminating. They had previous records. They had records after that, but those records were gone, gone. And this is now a pattern that's clearly there. Now the interesting thing about this is that I've known about this. I mean I've been talking to Stephen for two years. The point is is that I've always sort of made the assumption very naively that yeah they're missing, but they got them somewhere. You know they pulled them. They're in a vault somewhere. I mean they know about history too. They know history is important. They think they're going to be vindicated. It never occurred to me they might actually destroy them. Well that's the Alexandria Library all over again. Now this has happened in history. You get a conflictuality. Yeah, you get an adversarial thing going between two groups, and one group decides to destroy a bunch of stuff in order to cover so we don't need that to happen here.
 
 [02:18:47] Richard C. Hoagland:  
-I think the criticality of records is absolutely unimpeachable. Tonight, ABC did a two-hour special with Peter Jennings detailing the dark side of the Kennedy years. They call it the dangerous world of John Kennedy. And what was critically interesting was how many times they turned to White House phone records, FBI memos, Justice Department files on Giancana, et cetera, et cetera, to buttress their case. Without records, you do not have a case in today's world, because most people don't know how to do scientific research, which is why they keep asking us if we can find leakers or memos from NASA acknowledging there are ruins all over the solar system, as opposed to looking at the photographs and drawing their own conclusions, the paper trail for journalists in the latter part of the 20th century is the only valid mechanism of arriving at the truth. Sure. That paper trail is being destroyed even as we talk tonight.
+I think the criticality of records is absolutely unimpeachable. Tonight, ABC did a two-hour special with Peter Jennings detailing the dark side of the Kennedy years. They call it the dangerous world of John Kennedy. And what was critically interesting was how many times they turned to White House phone records, FBI memos, Justice Department files on Giancana, et cetera, et cetera, to buttress their case. Without records, you do not have a case in today's world, because most people don't know how to do scientific research, which is why they keep asking us if we can find leakers or memos from NASA acknowledging there are ruins all over the solar system, as opposed to looking at the photographs and drawing their own conclusions, the paper trail for journalists in the latter part of the 20th century is the only valid mechanism of arriving at the truth.
+
+[02:19:41] Art Bell:  
+Sure.
+
+[02:19:41] Richard C. Hoagland:  
+That paper trail is being destroyed even as we talk tonight.
 
 [02:19:44] Stephen Bassett:  
 And another way to cast it is this: aside from my difference with Richard, I believe that as we are in the final stages of this end game, there is a significant risk of a scorched earth policy. And if that is the case, then we need to do something. Now, when we're going the people I work with are going to get together, we're going to have more conferences on the phone. We're going to try to come up with ideas of how to staunch this process. But one thing immediately comes to mind, and it's a matter I've raised before: the UFO community, research community independent research, whatever you want to call it, needs to find ways to get on the public record regarding amnesty for government officials, past, present, living and dead. Very good. Meaning that, look, we're going to hold you harmless. We're not going to file suits. We're not. We're not. I say we're not going to support the idea of filing suits. We're not going to support the idea of legal actions and criminal actions. We're not going to play the blame game. We understand that there's a complex process. Look, just let's get on with disclosure. We don't support that. And if we could get on record, we could take some of the pressure off some of these government entities to perhaps lower their resistance to this process, and more importantly, not start just not go destroying documents out of fear. This is we don't you know I, in other words, my allegiance, I think, is a little bit. I'm Ily just to history. I think that the reason we're doing all this is not simply to serve our own interest. Meaning, I gotta know, I gotta know, but rather because we think something important is happening and we want it to be done right. And right means you don't destroy the records of something this major for the rest of humanity to be able to review and understand 1,000 years from now. I mean, that's just. Obscene, and so this scorched earth policy, I think, is actually starting to happen, and it scares me to death. When I heard what Linda Moulton Howe said, the light went off my head, and I said, "Yeah, I'm knocking on the doors here, and they're probably throwing the stuff out into the incinerator." I'm going, "Wait a minute!"
@@ -1294,7 +1327,13 @@ That's correct. If I see something that Richard has done that looks like a cheap
 All right, Richard has found some shocking things in some of these photographs. And while you may not agree with his conclusions regarding all of them. To what degree of certainty are you now willing to state that these are some of them? At the very least, some of them are not natural.
 
 [02:34:42] Ron Nicks:  
-Let me give you a qualified short answer, okay? And give me the opportunity to explain briefly the qualifications. Sure. The qualified short answer is 90%.
+Let me give you a qualified short answer, okay? And give me the opportunity to explain briefly the qualifications.
+
+[02:34:48] Art Bell:  
+Sure.
+
+[02:34:50] Ron Nicks:  
+The qualified short answer is 90%.
 
 [02:34:53] Art Bell:  
 90%.
@@ -1360,7 +1399,13 @@ Yes.
 And I have thought several times why not take a 35-millimeter photograph of some of my landscape and submit it to you.
 
 [02:39:32] Ron Nicks:  
-Well, as I stood at the intersection of the main highway that comes into Pahrump and the road that goes off to where you live, Art, I turned around and looked north, and there are some marvelous fault block mountains there. Things, and it's very you can see very clear lineations. They don't happen to be horizontal, okay? They happen to be tilted up at an angle because of the nature of the Basin and Range Province and fault block types of mountains. Correct. All right, but you can still trace these beds by coloration or they stand out more. They're a little less erosive. They may be like a band that you can see come right down across these hills in little valleys and out little little hills on the mountain itself. You just trace these bands right along, right down into the alluvium. You can see them just fine. You don't see, however, anything vertically or cutting those bands at ninety degrees from standing at that intersection, looking north at those spectacular mountains in the Birch Spring Range, you don't see major features similar to those that, again, they're at an angle, but you know so what? You don't see things at 90 degrees to those that have the same striking characteristic, do you? No, but you do see that on these two hills.
+Well, as I stood at the intersection of the main highway that comes into Pahrump and the road that goes off to where you live, Art, I turned around and looked north, and there are some marvelous fault block mountains there. Things, and it's very you can see very clear lineations. They don't happen to be horizontal, okay? They happen to be tilted up at an angle because of the nature of the Basin and Range Province and fault block types of mountains.
+
+[02:39:57] Art Bell:  
+Correct.
+
+[02:39:58] Ron Nicks:  
+All right, but you can still trace these beds by coloration or they stand out more. They're a little less erosive. They may be like a band that you can see come right down across these hills in little valleys and out little little hills on the mountain itself. You just trace these bands right along, right down into the alluvium. You can see them just fine. You don't see, however, anything vertically or cutting those bands at ninety degrees from standing at that intersection, looking north at those spectacular mountains in the Birch Spring Range, you don't see major features similar to those that, again, they're at an angle, but you know so what? You don't see things at 90 degrees to those that have the same striking characteristic, do you? No, but you do see that on these two hills.
 
 [02:40:49] Art Bell:  
 Indeed, you do, and that photograph, by the way, folks, is on my website right now. Go look. Go click on Ron Nicks' name at `www.artbell.com` and take a look for yourself. What should they specifically look for, Ron?
@@ -1372,7 +1417,13 @@ Well, I'm not sure. I know exactly which image is up there. Richard can tell
 It's the MaxEnt November 4th image.
 
 [02:41:17] Ron Nicks:  
-Well, look over at the left edge of the South Peak, which is the one with the flat top, and follow down from the top of that peak right to the break in slope, which at the horizon go below that, right on the same angle as you're coming down the that that conical shape, and you will note. Just keep coming down. You will note that all of a sudden you begin to get into a series of rectilinear things shaped like shoeboxes or bricks, okay, that are stacked in single fashion, like same way you would lay a course of bricks. You would lay a brick and then the next brick. Sure. Next course would be halfway over, you know, so it would be a stair step.
+Well, look over at the left edge of the South Peak, which is the one with the flat top, and follow down from the top of that peak right to the break in slope, which at the horizon go below that, right on the same angle as you're coming down the that that conical shape, and you will note. Just keep coming down. You will note that all of a sudden you begin to get into a series of rectilinear things shaped like shoeboxes or bricks, okay, that are stacked in single fashion, like same way you would lay a course of bricks. You would lay a brick and then the next brick.
+
+[02:41:59] Art Bell:  
+Sure.
+
+[02:41:59] Ron Nicks:  
+Next course would be halfway over, you know, so it would be a stair step.
 
 [02:42:03] Art Bell:  
 Okay.
@@ -1387,13 +1438,43 @@ Okay, Ron, it's very impressive to me that you say these things as a professiona
 Well, one of them told me, "My God, why doesn't somebody do something?" And it was like, you know, what do you think I'm trying to get you to do? Another one, and Alcantar says, but I'll explain that too. And Alcantar, he says, well, I see some unusual things, but I'm not ready to say that they are forms that are manufactured. I said, fair enough. However, consider this: you are a PhD who has looked at this probably two or three hours, and you have immediately recognized that there is something unusual, and you do not have a stock answer for what these could be, what it could be. Granted, you haven't had an opportunity to do your homework, and as a result of that, I you know I accept your observation, but don't overlook the fact that within a very short period of time you immediately home right in on what is unusual. So that's what some of these folks are saying.
 
 [02:43:43] Art Bell:  
-Do you accept the fact that there are members of the public who will go to the website and they will look at what you have described without educated eyes and say what a bunch of crap? Yeah, these are rocks. Oh, absolutely. Absolutely. So they've got to look very hard and they've got to pay attention to what you're saying. Absolutely. And we're talking about something a geologist would understand, but a casual viewer might not.
+Do you accept the fact that there are members of the public who will go to the website and they will look at what you have described without educated eyes and say what a bunch of crap?
+
+[02:43:53] Ron Nicks:  
+Yeah.
+
+[02:43:53] Art Bell:  
+These are rocks.
+
+[02:43:54] Ron Nicks:  
+Oh, absolutely.
+
+[02:43:54] Art Bell:  
+Come on, folks.
+
+[02:43:55] Ron Nicks:  
+Absolutely.
+
+[02:43:56] Art Bell:  
+So they've got to look very hard and they've got to pay attention to what you're saying.
+
+[02:43:59] Ron Nicks:  
+Absolutely.
+
+[02:44:00] Art Bell:  
+And we're talking about something a geologist would understand, but a casual viewer might not.
 
 [02:44:06] Ron Nicks:  
 As a casual viewer, just take a look at.
 
 [02:44:10] Art Bell:  
-This has always been a problem, Ron. Of course it is with Richard because it's so apparent to him. He's been looking at these things for so long, and he goes, "Look, look! You see, there it is." But you know, everybody else looks and goes, "Huh?"
+This has always been a problem, Ron,
+
+[02:44:12] Ron Nicks:  
+Of course it is.
+
+[02:44:12] Art Bell:  
+with Richard because it's so apparent to him. He's been looking at these things for so long, and he goes, "Look, look! You see, there it is." But you know, everybody else looks and goes, "Huh?"
 
 [02:44:20] Ron Nicks:  
 Yeah, looks like a rock to me.
@@ -1447,7 +1528,13 @@ Fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area cod
 Good morning, everybody. We've got Richard C. Hoagland of the Enterprise Mission and Ron Nicks, a geologist. And we will, before this hour is out, begin to get phone calls. So keep the faith. 438. Absolutely fresh flowers. I'm sure that you've got at least one or two already have everything kind of people on your Christmas list, right? Well, I'll bet they don't have their own private star. Oprah Winfrey, Tom Cruise, and many other celebrities have got theirs, and now you can actually have a star officially named for someone on your gift list. I've got my own star. So does my wife. We can go out at night, look up at the sky, and say, "There is Art Bell gazing down from the heavens." And look, look, look! There's Ramona Bell twinkling her little heart out. For a mere $45, you can have a star named for whomever you wish. All you do is call the International Star Registry now at 1-800-282-3333. They'll send a beautiful, full-color parchment certificate of record. It is beautiful. Sky charts to help locate the star and a fascinating booklet on astronomy. The new star name is entered in the registry's book and recorded with the U.S. Copyright Office. For more information, call toll free one eight hundred two three. That's 1-800-282-3333. This year, give a gift that's truly out of this world. All right. Tomorrow night, we're going to have Charles Cagle and Stan Deyo from Perth, Australia, with us, and we are going to be discussing our sun and some recent revelations regarding our sun and the current Solar Cycle 23. That will sort of fill in some blanks with regard to what Major Dames had to say, with regard to what Father Malachi Martin had to say, and many others. So we're going to do a follow-up on that tomorrow evening. Right now, back to Richard C. Hoagland and our geologist Ron Nicks. Ron, I think he wanted to make some rather important points here before we let you go.
 
 [02:51:11] Ron Nicks:  
-Well, if you recall, early on last summer, there was a press conference when Dr. Peter Smith, one of the principal investigators for the mission, postulated a couple of geologic scenarios for the creation of Twin Peaks, or at least with regard to what he also recognized as some geologic, perhaps, structure. To it was the North Peak he was talking about in particular at that time, where you have these horizontal lines and the postulation at that time he posited there are strand lines of debris left after the receding flood waters, or maybe they're more like sedimentary beds, kind of like you might have in the Grand Canyon. Sure. And I certainly won't fault him for that. I mean, he was almost giving a real-time analysis right there, and those are certainly two plausible possibilities. The exciting thing was that he seemed excited about the fact that it was high priority to get a team of NASA geologists and people looking at this so that they could produce some information, something definitive with regard to the geology of those peaks.
+Well, if you recall, early on last summer, there was a press conference when Dr. Peter Smith, one of the principal investigators for the mission, postulated a couple of geologic scenarios for the creation of Twin Peaks, or at least with regard to what he also recognized as some geologic, perhaps, structure. To it was the North Peak he was talking about in particular at that time, where you have these horizontal lines and the postulation at that time he posited there are strand lines of debris left after the receding flood waters, or maybe they're more like sedimentary beds, kind of like you might have in the Grand Canyon.
+
+[02:51:54] Art Bell:  
+Sure.
+
+[02:51:54] Ron Nicks:  
+And I certainly won't fault him for that. I mean, he was almost giving a real-time analysis right there, and those are certainly two plausible possibilities. The exciting thing was that he seemed excited about the fact that it was high priority to get a team of NASA geologists and people looking at this so that they could produce some information, something definitive with regard to the geology of those peaks.
 
 [02:52:20] Art Bell:  
 Sure.

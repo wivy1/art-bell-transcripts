@@ -1022,9 +1022,25 @@ Yes, sir.
 Well, I was thinking a name for your cat would be like Krypton.
 
 [01:11:59] Art Bell:  
-Krypton. yeah, the thing that crippled Superman.
+Krypton?
 
-Sure. I was going to ask you another. I would say off radical thing, you know, like about the HAARP project. Sure.
+[01:12:00] Caller 16 (Rich):  
+Yeah.
+
+[01:12:00] Art Bell:  
+The thing that crippled Superman?
+
+[01:12:03] Caller 16 (Rich):  
+Sure.
+
+[01:12:04] Art Bell:  
+Mm-hmm.
+
+[01:12:05] Caller 16 (Rich):  
+I was going to ask you another, I would say off radical thing, you know, like about the HAARP project.
+
+[01:12:11] Art Bell:  
+Sure.
 
 [01:12:11] Caller 16 (Rich):  
 I was wondering what would happen if those guys over in Montana, those militia people.
@@ -1931,7 +1947,7 @@ W H A M.
 W H A M.
 
 [01:58:27] Caller 31 (Leonard):  
-I think I'd prefer S C
+I think I'd prefer S C A T.
 
 [01:58:30] Art Bell:  
 Well, that'll be ham sort of, or wham.

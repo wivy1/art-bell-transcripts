@@ -857,7 +857,13 @@ Hi there. Hi.
 Hi.
 
 [01:49:47] Caller 3 (Al):  
-I have two quick questions.
+I have two
+
+[01:49:48] Ronald L. Mallett:  
+Hi.
+
+[01:49:49] Caller 3 (Al):  
+quick questions.
 
 [01:49:50] Art Bell:  
 All right.

@@ -1239,13 +1239,13 @@ Calling from the Electron Mudflow.
 How you doing?
 
 [01:50:32] Caller 5 (Gary):  
-Yeah, so Art knows what I'm going to ask.
+Yeah, so Art knows what I'm going to ask. Of course I live close to Mount Rainier, just northeast of Tacoma.
 
-[01:50:34] Art Bell:  
-Of course,
+[01:50:39] Sean David Morton:  
+Mm-hmm.
 
-[01:50:35] Caller 5 (Gary):  
-I live close to Mount Rainier, just northeast of Tacoma. Mm-hmm. And so I'm wondering, you have any dates in mind that I should know about?
+[01:50:40] Caller 5 (Gary):  
+And so I'm wondering, you have any dates in mind that I should know about?
 
 [01:50:45] Sean David Morton:  
 Well, I gave a trigger once again, which was the best trigger that I could find, which was Vance's trigger, Vance Davis's trigger of a 5.4 quake in the Seattle area. That if there is a substantial quake in Seattle, that the countdown will begin for Rainier of about 60 to 90 days.
