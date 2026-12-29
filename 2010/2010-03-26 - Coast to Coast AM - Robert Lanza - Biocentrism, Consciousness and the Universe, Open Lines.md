@@ -916,7 +916,13 @@ Hello. And since you are in Manila, good afternoon, Art.
 Good afternoon.
 
 [02:12:10] Caller 11:  
-What came to mind with your guest tonight was the old query: If a tree falls in the forest, do you remember that?
+What came to mind with your guest tonight was the old query: If a tree falls in the forest,
+
+[02:12:17] Art Bell:  
+Mm-hmm.
+
+[02:12:18] Caller 11:  
+Do you remember that?
 
 [02:12:19] Art Bell:  
 Of course, yes.

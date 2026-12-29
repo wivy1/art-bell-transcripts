@@ -872,7 +872,13 @@ Yes, and now I'm stating that for the first time here, the reason it's happening
 In addition, I would like somebody. You mentioned earlier this evening that there has been an X-class flare on the sun, and I would hope somebody out there would take a moment and go to an appropriate page and send me some information on that. I know that, in fact, has occurred. I've had several faxes, but I don't have the hard info on this X-class event, which is due to begin affecting us. Probably is affecting us about now. Right now. And I would like somebody to fax me that, so I can read it on the air. But your prediction about the weather changes, Ed, has been unfortunately dead on target. And I would think the weather changes would begin to affect the insect world as well. Here's another example, Ed, in the Southwest. On Dan Rather, the other night, there was a big report that Arizona, on up through Southern Nevada and moving north in Nevada, unfortunately toward me, is one of the largest, almost biblically large locust infestations that we have ever seen. I would imagine this would be part of the changes that are occurring. The weather, perhaps, could that be?
 
 [01:29:14] Edward A. Dames:  
-More than likely, the wet weather, as you know, wet weather is responsible for large insect populations. When the sun returns again, locusts, by the way, have just about devoured the country of Madagascar from both ends, two separate groups. But I think more significant than locusts is again the idea of very timely idea of a fungi of a fungus. Fungus, all it takes is a wet night and a warm sun on the next day, and that particular combination of a climate can destroy an entire grain crop, corn crop, depending upon the particular strain of fungus overnight.
+More than likely, the wet weather, as you know, wet weather is responsible for large insect populations. When the sun returns again, locusts, by the way, have just about devoured the country of Madagascar from both ends, two-
+
+[01:29:29] Art Bell:  
+Really?
+
+[01:29:29] Edward A. Dames:  
+Two separate groups. But I think more significant than locusts is again the idea of very timely idea of a fungi of a fungus. Fungus, all it takes is a wet night and a warm sun on the next day, and that particular combination of a climate can destroy an entire grain crop, corn crop, depending upon the particular strain of fungus overnight.
 
 [01:30:07] Art Bell:  
 Well, in view of your successful prediction, unfortunately, regarding the winds and the weather. By the way, Sandeo, who monitors U.S. naval satellites in Australia, says he now sees what appears to be the beginning of an even larger El Nino heat buildup in the Pacific near Japan, which is where it begins. And he's predicting it's going to be even worse next year. Can you tell us what you think or what you know is going to happen to the weather throughout the next year or two or three?

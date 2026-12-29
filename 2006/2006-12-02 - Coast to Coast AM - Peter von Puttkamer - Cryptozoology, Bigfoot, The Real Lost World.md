@@ -680,13 +680,19 @@ It does, and they're all black. So the butterflies are black.
 They're all black.
 
 [01:35:02] Peter von Puttkamer:  
-They're all black. The lizards are black.
+They're all black. The lizards
+
+[01:35:04] Art Bell:  
+Why?
+
+[01:35:04] Peter von Puttkamer:  
+they're black.
 
 [01:35:05] Art Bell:  
-Why? Why? Why?
+Why? Why? Why? Why?
 
 [01:35:07] Peter von Puttkamer:  
-Why? Well, as our cave biologist explained to us, all the rocks, the black color of the rocks are. It's if you crack the rock open, they're white inside. What's on the rocks is a layer of black microbes, and life adapted for two reasons: one, to blend in with the rocks for camouflage, but also to dissipate heat. It's very hot there. It's right on the equator.
+Well, as our cave biologist explained to us, all the rocks, the black color of the rocks are. It's if you crack the rock open, they're white inside. What's on the rocks is a layer of black microbes, and life adapted for two reasons: one, to blend in with the rocks for camouflage, but also to dissipate heat. It's very hot there. It's right on the equator.
 
 [01:35:32] Art Bell:  
 Even even at that altitude.

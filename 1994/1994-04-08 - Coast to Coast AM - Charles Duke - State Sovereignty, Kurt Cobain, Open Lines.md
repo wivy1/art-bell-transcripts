@@ -3313,10 +3313,10 @@ Well, I hope so. His product is wonderful. He is a particular genius, and I thin
 Yeah. Well, he's been seen around, and you know, and a lot of people have passed on him, who now will not because he's beginning to produce some money, which brings us to Kurt Cobain. You know, his problem is no different than every other musician who, in within a period of time, usually probably less than six or eight months, goes from making no money or owing a lot of money to making millions and millions and millions of dollars. He made $20 million last year personally himself.
 
 [03:14:17] Art Bell:  
-Wow!
+Wow! Wow!
 
 [03:14:17] Caller 47 (Texas Bob):  
-Wow! And the problems that come with that are are they're they're weird. They're different. They only occur to those people that make that kind of money in that shorter period of time.
+And, and, and the problems that come with that are are they're they're weird. They're different. They only occur to those people that make that kind of money in that shorter period of time.
 
 And the kinds of things that he was facing every day are problems that I guess we would all dream to have. Those problems certainly, but they're for instance, they are things like how you can plan your personal security during the day because all of a sudden there is no more personal life. It disappears. It's gone, and you need to have people that take care of those things.
 

@@ -977,7 +977,7 @@ Okay?
 Yes. Sure.
 
 [00:44:03] David John Oates:  
-Okay. So here we have Brother Theron when he first came under your program.
+Okay. So here we have Brother Theron when he first came onto your program.
 
 [00:44:09] Brother Theron (recording):  
 I am Brother Theron Ali. I am a member of the Nation of Islam.
@@ -2109,13 +2109,22 @@ What do you mean they can't get to you?
 Because I tell them what to do.
 
 [01:31:28] David John Oates:  
-I tell them what to do, but that was he says, they stole my life. Stole my life. Stole my life.
+I tell them what to do, but backwards he says, they stole my life.
 
-[01:31:35] Art Bell:  
-Oh,
+[01:31:32] Steve (recording):  
+Stole my life. Stole my life.
 
-[01:31:35] David John Oates:  
-Stole my life. Stole my life. Yeah.
+[01:31:34] David John Oates:  
+Oh, stole my life.
+
+[01:31:35] Steve (recording):  
+Stole my life.
+
+[01:31:36] Art Bell:  
+Stole my life.
+
+[01:31:37] David John Oates:  
+Yeah.
 
 [01:31:38] Art Bell:  
 Wow.
@@ -3201,7 +3210,13 @@ Yeah, he certainly was. And here it is forwards and backwards. You know, I don't
 I don't either. I was about to say the same thing.
 
 [02:30:32] David John Oates:  
-Oh, really? Yep. I mean, these things are so stunningly clear. It's and they've been confirmed time and time and time again. I mean, we had a classic confirm tonight on the air, rubber, rub, rub, rubber duck. You know, here I am, rubber duck. Tyson had no idea what it meant. I almost didn't play it for that reason, and I'm glad I did. You know, punch drunk. Okay, here's another classic one. This is me, and I'm talking about reverse speech. Being funny, thrust into this role where I have people come to me and saying, "David, I want to know what's going on inside my head," and I think, "Buddy, how you asking me? All I do is play tape backwards, right?" And I'm starting to get used to it. And where I say, "All I do is play tape backwards on those precise words, note the contextual relationship." It says in reverse. Look at that. There's a little bit of gibberish followed by all I am inside. Look, absolutely all I am inside. Let's just run the all I am inside just by itself. Absolutely all I am inside. And that's what reverse speech is: all that we are inside. Absolutely all I am inside. And the implications of that is really quite monumental if you sit down and consider that momentarily. Well, here's a reversal I don't think I've played. This is the. Well, it's not all that significant. It's me meeting a new friend, and we're just chatting away. Generally, talking about some photographs he wants to give me. So I was hoping you'd get one, actually. Yeah, well, I'll see. I have it there. I'll give it to you. And he says in reverse, pleased to be your friend. Please believe I heard that. Please believe I heard that. You hear that, okay?
+Oh, really?
+
+[02:30:34] Art Bell:  
+Yep.
+
+[02:30:34] David John Oates:  
+Yeah, I mean, these things are so stunningly clear. It's and they've been confirmed time and time and time again. I mean, we had a classic confirm tonight on the air, rubber, rub, rub, rubber duck. You know, here I am, rubber duck. Tyson had no idea what it meant. I almost didn't play it for that reason, and I'm glad I did. You know, punch drunk. Okay, here's another classic one. This is me, and I'm talking about reverse speech. Being funny, thrust into this role where I have people come to me and saying, "David, I want to know what's going on inside my head," and I think, "Buddy, how you asking me? All I do is play tape backwards, right?" And I'm starting to get used to it. And where I say, "All I do is play tape backwards on those precise words, note the contextual relationship." It says in reverse. Look at that. There's a little bit of gibberish followed by all I am inside. Look, absolutely all I am inside. Let's just run the all I am inside just by itself. Absolutely all I am inside. And that's what reverse speech is: all that we are inside. Absolutely all I am inside. And the implications of that is really quite monumental if you sit down and consider that momentarily. Well, here's a reversal I don't think I've played. This is the. Well, it's not all that significant. It's me meeting a new friend, and we're just chatting away. Generally, talking about some photographs he wants to give me. So I was hoping you'd get one, actually. Yeah, well, I'll see. I have it there. I'll give it to you. And he says in reverse, pleased to be your friend. Please believe I heard that. Please believe I heard that. You hear that, okay?
 
 [02:32:23] Art Bell:  
 Oh, clearly, yes.

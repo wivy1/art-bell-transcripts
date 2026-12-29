@@ -1294,7 +1294,19 @@ Thank you. Go ahead. You're on with Nick.
 All right. I got a question for him. First of all, for you know, in case I never talk to you or I can't get in again, I just wanted to thank you for your great interview with Dean Koontz.
 
 [02:39:47] Art Bell:  
-You're very welcome. We had him on last time. You're very welcome. But again, we've got to get to. We don't have a lot of time here.
+You're very wel-
+
+[02:39:47] Caller 8 (Keith):  
+When you had him on last time.
+
+[02:39:49] Art Bell:  
+You're very welcome. But again, we've got to get to-
+
+[02:39:50] Caller 8 (Keith):  
+That was great.
+
+[02:39:51] Art Bell:  
+We don't have a lot of time here.
 
 [02:39:52] Caller 8 (Keith):  
 Thank you. Yeah, I was wondering about you were talking about zero gravity before, and I was curious about how close we are as a people to having it as let's say a recreational use or you might being able to have the-

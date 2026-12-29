@@ -139,7 +139,7 @@ And I guess we ought to identify exactly where this was. Where was your work sit
 It was the highest area up on the Mogollon Rim, forested region up in the mountains of Arizona.
 
 [00:05:29] Art Bell:  
-And so you were at about what altitude do you think?
+Mm-hmm. And so you were at about what altitude do you think?
 
 [00:05:32] Travis Walton:  
 Oh, I don't know. What do you think, Mike?

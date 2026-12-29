@@ -706,7 +706,19 @@ Sean, do you have any questions?
 Well, specifically, there was no sound on the tape that we were given. Can you-
 
 [01:11:28] Victor:  
-Yeah. Oh, can I break in here? Jeff just supplied me with a note, which I suppose qualifies as a commercial. He says the video in the rocket tape is fairly clear, not foggy. This is true. It does look better in the video. Okay. All right. Yes. It is. We never did finish that point. It is dark, and I do not have an answer that satisfies me for why this business of the aliens needing the environment to be dark does not wash with me, mainly because the being itself is bathed in light. On the other hand, well, if I go any further in this direction, I think I may be stepping into the areas that I am trying to avoid for my own self-protection.
+Yeah. Oh, can I break in here? Jeff just supplied me with a note, which I suppose qualifies as a commercial. He says the video in the rocket tape is fairly clear, not foggy. This is true. It does look better in the video.
+
+[01:11:43] Art Bell:  
+Okay.
+
+[01:11:43] Victor:  
+But-
+
+[01:11:44] Art Bell:  
+All right. Yes.
+
+[01:11:45] Victor:  
+Yeah, it is. Oh, we never did finish that point. It is dark, and I do not have an answer that satisfies me for why this business of the aliens needing the environment to be dark does not wash with me, mainly because the being itself is bathed in light. On the other hand, well, if I go any further in this direction, I think I may be stepping into the areas that I am trying to avoid for my own self-protection.
 
 [01:12:18] Sean David Morton:  
 Victor, you said in your interview that you had actually personally seen this creature on an occasion. Can you tell us anything?

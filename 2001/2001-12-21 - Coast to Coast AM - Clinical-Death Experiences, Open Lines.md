@@ -334,10 +334,10 @@ I think it would change my life if I experienced something, and for the rest of 
 But Ben, it might end your life.
 
 [00:47:26] Caller 4 (Ben):  
-I know. Yeah, that's true. And I and I'd probably. I mean, it'd be a really tough decision to make. But I can't say that I would say no, even though I mean there is a possibility that I would say yes.
+I know. Yeah, that's true. And I and I'd probably. I mean, it'd be a really tough decision to make. But I can't say that I would say no, even though I mean there is a possibility that I would say yes, even though there's a chance.
 
 [00:47:38] Art Bell:  
-Even though there's a chance, there's no way. There's no way I'd do that. Thanks, Ben. I no way. I wouldn't do it. No, it's not worth the risk. Now you could talk to a paramedic. It might be, as in Flatliners, that a healthy person to begin with would have an obviously better chance of resuscitation under those conditions. Still though, you'd have to talk to a paramedic or a doctor about what your actual odds would be. In my sense is, once you heard them, you probably wouldn't proceed. And then, just in case there is an other side, right? I don't think it would be good to stroll up to the Pearlies and have to explain that you're there because of an experiment you decided to try. Probably not a good idea. And what manner of tragic death did you, sir or madame, experience? Well, I just wanted to see what death was like. Think you're going to get through the door on that one, probably not. On my clinical death line, you're on the air.
+There's no way. There's no way I'd do that. Thanks, Ben. I no way. I wouldn't do it. No, it's not worth the risk. Now you could talk to a paramedic. It might be, as in Flatliners, that a healthy person to begin with would have an obviously better chance of resuscitation under those conditions. Still though, you'd have to talk to a paramedic or a doctor about what your actual odds would be. In my sense is, once you heard them, you probably wouldn't proceed. And then, just in case there is an other side, right? I don't think it would be good to stroll up to the Pearlies and have to explain that you're there because of an experiment you decided to try. Probably not a good idea. And what manner of tragic death did you, sir or madame, experience? Well, I just wanted to see what death was like. Think you're going to get through the door on that one, probably not. On my clinical death line, you're on the air.
 
 [00:48:51] Caller 5 (Mike):  
 Hello, Art. This is Mike from Texas.

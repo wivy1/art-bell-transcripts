@@ -202,7 +202,13 @@ What?
 Yes, and they would hide the evidence. Frankly, the capture team did for a number of years. This all came out later in the middle '70s when there were protests against any more captures in Puget Sound of orcas, which was finally ended.
 
 [00:24:51] Art Bell:  
-Now let me understand: just let their air out, drop to the bottom, and die.
+Now let me understand: just let their air out,
+
+[00:24:54] Randall L. Eaton:  
+Yep.
+
+[00:24:54] Art Bell:  
+drop to the bottom, and die?
 
 [00:24:56] Randall L. Eaton:  
 Sink to the bottom; they're dead. Bingo. And so clearly they were not being forced underwater. Clearly they were not punctured. Clearly they're not wounded. Clearly this was a volitional thing. They made the decision. You know, I'm out of here. Now some other orcas obviously didn't do that. Some of those other orcas were eventually put into that same steel capture cage, lifted up out of the water, not released, but put onto a boat and taken to a plane, and so on and so forth.
@@ -943,7 +949,43 @@ I'm calling in reference to. This goes back a few years. There was a lady in Lem
 This was as you were moving?
 
 [01:26:00] Caller 9 (Jay):  
-Yeah, as I was driving, and I right to the right of it, there was a bright white light that about the same brilliance as Jupiter was, and it wasn't moving; it was staying, you know, relative to Jupiter. And I watched it for about 5 or 10 minutes. And I'm thinking, I've you know I've been watching Jupiter for you know a few nights, and I'm thinking that's a new light. Yeah. Well, I'm also a private pilot, and so I'm thinking that this is just a plane that's headed towards me with its landing lights on, because I'm not that far north of Chicago at that point, and I'm looking at the airplanes all stacked up going in, you know, towards Chicago, lined up. Yeah. Right. Okay. Well, all of a sudden this thing starts moving towards the south. Oh. Okay. Well, the thing that is is that if it was a plane, as it made a right-hand turn to go south. Okay. Because I'm going west, and if it's coming towards me, it would be going east.
+Yeah, as I was driving, and I right to the right of it, there was a bright white light
+
+[01:26:10] Art Bell:  
+Mm-hmm.
+
+[01:26:10] Caller 9 (Jay):  
+that about the same brilliance as Jupiter was,
+
+[01:26:13] Art Bell:  
+Mm.
+
+[01:26:14] Caller 9 (Jay):  
+and it wasn't moving; it was staying, you know, relative to Jupiter.
+
+[01:26:20] Art Bell:  
+Mm-hmm.
+
+[01:26:21] Caller 9 (Jay):  
+And I watched it for about 5 or 10 minutes. And I'm thinking, I've you know I've been watching Jupiter for you know a few nights, and I'm thinking that's a new light.
+
+[01:26:32] Art Bell:  
+Mm-hmm.
+
+[01:26:33] Caller 9 (Jay):  
+Yeah. Well, I'm also a private pilot, and so I'm thinking that this is just a plane that's headed towards me with its landing lights on, because I'm not that far north of Chicago at that point, and I'm looking at the airplanes all stacked up going in, you know, towards Chicago.
+
+[01:26:55] Art Bell:  
+Lined up, yeah.
+
+[01:26:56] Caller 9 (Jay):  
+Right. Okay. Well, all of a sudden this thing starts moving towards the south.
+
+[01:27:03] Art Bell:  
+Oh.
+
+[01:27:04] Caller 9 (Jay):  
+Okay. Well, the thing that is is that if it was a plane, as it made a right-hand turn to go south. Okay. Because I'm going west, and if it's coming towards me, it would be going east.
 
 [01:27:19] Art Bell:  
 Well, then the light would have disappeared or something. Yeah.
@@ -2062,7 +2104,25 @@ Okay, but I just recalled I had been there in Ellensburg.
 Near Mel's Hole.
 
 [02:11:24] Caller 29:  
-Right. Mm. But I'm calling in response to your question: the what would I recommend to the devil at this point?
+Right.
+
+[02:11:25] Art Bell:  
+Mm-hmm.
+
+[02:11:28] Caller 29:  
+But I'm calling in response to your
+
+[02:11:31] Art Bell:  
+Question?
+
+[02:11:31] Caller 29:  
+Uh, the
+
+[02:11:34] Art Bell:  
+The devil.
+
+[02:11:34] Caller 29:  
+What would I recommend to the devil at this point?
 
 [02:11:36] Art Bell:  
 No, no, no, no, no, no. So you're you got it wrong.

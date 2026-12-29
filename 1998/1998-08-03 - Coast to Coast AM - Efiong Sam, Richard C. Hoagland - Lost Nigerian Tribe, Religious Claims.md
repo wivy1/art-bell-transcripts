@@ -425,10 +425,10 @@ Okay, I see now, eastern Nigeria.
 Yeah.
 
 [00:53:17] Art Bell:  
-To the south of you would be Cameroon. Now yes,
+To the south of you would be Cameroon. Now,
 
 [00:53:23] Efiong Sam:  
-Yes, very close to Cameroon.
+Yes, yes, very close to Cameroon border.
 
 [00:53:25] Art Bell:  
 To the east of you would be Chad. So you say your village would be down near the Cameroon border.
@@ -671,13 +671,25 @@ Oh,
 Are what the you know this what I'm the message I'm just revealing to you is something that I don't know what to say, but it's a most profound revelation that ever been made in the entire universe.
 
 [01:03:44] Art Bell:  
-You told me that Israel, the nation of Israel, sent a delegation.
+You told me that Israel, the nation of Israel,
+
+[01:03:47] Efiong Sam:  
+Yeah.
+
+[01:03:47] Art Bell:  
+Sent a delegation.
 
 [01:03:51] Efiong Sam:  
 Yes, November of last year.
 
 [01:03:53] Art Bell:  
-November of last year. And what did they conclude?
+November of last year.
+
+[01:03:55] Efiong Sam:  
+Mm-hmm.
+
+[01:03:57] Art Bell:  
+And what did they conclude?
 
 [01:04:02] Efiong Sam:  
 There's some people in that nation who are day in and night praying for the. You know, recently there are many tribes from all over the world returning to the state of Israel. I don't know if you are familiar with that.
@@ -821,7 +833,25 @@ Storms, earthquakes, earth changes. What?
 Yes, that's gonna happen. But individual person, the person, every person, whether a child, black, white, everybody would stand before the Holy Spirit and give account of him of his deeds. No person on the face of this earth, you know, will escape this judgment.
 
 [01:14:53] Art Bell:  
-Efiong, when Jesus walked on earth, he did things that no man can do, and by this we knew him to be as no other man. Has this man that you call God done things like that?
+Efiong, when Jesus walked on earth,
+
+[01:14:57] Efiong Sam:  
+Mm-hmm.
+
+[01:14:58] Art Bell:  
+He did things that no man can do,
+
+[01:15:01] Efiong Sam:  
+Mm-hmm.
+
+[01:15:02] Art Bell:  
+And by this we knew him to be as no other man.
+
+[01:15:07] Efiong Sam:  
+Mm-hmm.
+
+[01:15:08] Art Bell:  
+Has this man that you call God done things like that?
 
 [01:15:14] Efiong Sam:  
 Yes.

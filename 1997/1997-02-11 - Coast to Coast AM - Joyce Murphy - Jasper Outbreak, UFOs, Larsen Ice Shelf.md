@@ -3647,7 +3647,7 @@ Oh, I'm sort of watching it now. I just turned it down, but-
 No, no, no, no. You taped it off of what?
 
 [02:57:56] Caller 41:  
-Oh, off of television. It was on the Comedy Channel last night.
+Oh, off of television. It was off the Comedy Channel last night.
 
 [02:58:00] Art Bell:  
 That's what I wanted to know.

@@ -1339,7 +1339,13 @@ Not, not and live.
 And live? I don't believe that.
 
 [01:56:48] Art Bell:  
-I was being facetious, sir. Anyway, your view from Canada is accepted and registered. Joel, you think that's typical of views about us outside the U.S.?
+I was being facetious, sir.
+
+[01:56:50] Caller 13 (Billy Haley):  
+I know.
+
+[01:56:50] Art Bell:  
+Anyway, your view from Canada is accepted and registered. Joel, you think that's typical of views about us outside the U.S.?
 
 [01:57:01] Joel Skousen:  
 It really is, and it's not a matter of this person's reacting to the fear of our government. He's reacting to the actual, accurate recognition that the world hatred of the United States has increased, and it hasn't increased because Arabs hate our freedoms or our liberties, as the president said. It has increased because they hate our government and what our government is doing to them for perceived unjustified reasons.
@@ -1831,10 +1837,16 @@ You have any argument with that, Joel?
 No, I don't. I think that, you know, the way that black operations have always worked is there's just a few who knows what's going on, and there's an awful lot of yes men who take orders and don't question, and that's what worries me in the United States. That's how Nazi Germany went bad; is there were too many people trained to take orders and not question. And I'm afraid we have too many people, and what few whistleblowers there are just get raked over the coals and put in prison and don't get supported despite the law. This is very serious when we have a climate which does not support whistleblowers who could, in fact, tell the truth. One of your previous callers asked, "What can we do about that?" I think until we get some real, honest inquiries, and I think the only way to have an honest inquiry, for example, on 9/11, is you get the critics to be in charge of empaneling a, and then look at their results so that they're not afraid to bring and ask the tough questions. I think then we might have two separate documents to compare. But as long as we have pro-government people,
 
 [02:23:23] Art Bell:  
-There is a movement, is there not, to reopen the 9/11 investigation in some other way? I'm hearing screams for that.
+There is a movement, is there not, to reopen the 9/11 investigation in some other way? I'm hearing screams-
+
+[02:23:31] Joel Skousen:  
+Yes.
+
+[02:23:31] Art Bell:  
+For that, right?
 
 [02:23:32] Joel Skousen:  
-Right. The 9/11 families are not at all satisfied with the whitewash that came out of the 9/11 Commission and have asked for another commission. But that's no different than the multiple Warren commissions that we had. The two congressional commissions after were staffed by people who came to the same conclusions that Oswald was the lone assassin.
+The 9/11 families are not at all satisfied with the whitewash that came out of the 9/11 Commission and have asked for another commission. But that's no different than the multiple Warren commissions that we had. The two congressional commissions after were staffed by people who came to the same conclusions that Oswald was the lone assassin.
 
 [02:23:52] Art Bell:  
 But isn't it possible he was?

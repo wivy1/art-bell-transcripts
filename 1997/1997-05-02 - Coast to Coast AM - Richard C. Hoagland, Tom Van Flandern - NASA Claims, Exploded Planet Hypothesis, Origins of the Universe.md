@@ -1014,8 +1014,11 @@ Yes, I do.
 [01:25:20] Richard C. Hoagland:  
 And the web stuff and the letters that came in from academics and the question, Doctor Squyres, isn't this close to plagiarism? What about Hoagland's paper, et cetera, et cetera?
 
+[01:25:29] Art Bell:  
+I recall.
+
 [01:25:29] Richard C. Hoagland:  
-I in deep in the halls of NASA has known Europa is stunningly important and interesting for the entire lifetime of these proposals. They just didn't learn about it on April 9th when the world got to see the excitement. This has been bubbling, pun intended, beneath the ice for months and months and months for years. All right. So the idea that this set of proposals was not tailored to take full advantage of the most extraordinarily interesting suspicions and to advance the story. 
+NASA in- deep in the halls of NASA has known Europa is stunningly important and interesting for the entire lifetime of these proposals. They just didn't learn about it on April 9th when the world got to see the excitement. This has been bubbling, pun intended, beneath the ice for months and months and months for years. All right. So the idea that this set of proposals was not tailored to take full advantage of the most extraordinarily interesting suspicions and to advance the story. 
 
 Remember, Galileo is a remote sensing probe. It's only able to take pictures and spectral data from occasional flybys, even during now the two-year extended mission. What is needed next, and Wes Huntress, who was the head of science for NASA, sat on Coppel Show the other night and said they were going to do next is go into orbit and use all kinds of neat instruments to try to find the weakest parts, the thinnest parts of that ice, and maybe try to do some kind of sensing or analysis of what the gunk is, the dark brown stuff around the cracks, to see if it's organic. That's exactly what this proposal was designed to do. No matter how you slice it, there's something very weird going on here politically.
 
@@ -1527,11 +1530,17 @@ Two new mission. Two new missions. Excuse me. We have an opportunity now. I hope
 [01:57:44] Tom Van Flandern:  
 Well, wouldn't bet the farm on it either. It's pretty much of a long shot. That is, the Mars Global Surveyor will map the whole surface at a medium to low resolution, no better than the resolution of the pictures we already have. But the high-resolution camera is estimated to only be able to photograph 1 to 3% of the entire surface of Mars.
 
+[01:58:08] Art Bell:  
+Uh-oh.
+
 [01:58:09] Richard C. Hoagland:  
 Which means you've got to want to take the pictures, otherwise you're not going to get them by accident.
 
+[01:58:14] Tom Van Flandern:  
+That's right.
+
 [01:58:14] Art Bell:  
-Can they get the high-resolution pictures of Cydonia on purpose?
+Can they- can they get the high-resolution pictures of Cydonia on purpose?
 
 [01:58:21] Tom Van Flandern:  
 There there are ways when that the orbit could conspire against them and never overfly that area because the camera can't be pointed; it always looks down, straight down. So the spacecraft orbit has to take it over Cydonia. But the odds are that that will happen a few times during the two-year mapping mission. So they should be able to get something in the Cydonia
@@ -1652,7 +1661,13 @@ Tom, how can you know that? In other words, how can you know that where the pres
 Martian geologists have studied the surface of Mars, and they have discovered a couple of other locations on the surface of the planet where the north and south poles were at some previous time in the past. Astronomer Peter Schultz has published this in, among other places, Scientific American magazine in 1985. This was not in connection with Cydonia or anything else, just in the investigations of the surface of Mars. So the former location of the pole is a published known place, and no one had ever thought that there was any connection between that and Cydonia until your reader stimulated that investigation, and we did the calculation and found out that the face on Mars is at a set of coordinates on Mars that are exactly 90 degrees away from the location of the old Martian North Pole that was published 12 years ago.
 
 [02:07:23] Richard C. Hoagland:  
-Wow! Now this is a very important connection point for our investigation, the Enterprise, because what it is provide a real testable link between the artifact hypothesis and the exploded planet hypothesis.
+Wow! Now this is a very important connection point for our investigation,
+
+[02:07:27] Art Bell:  
+I understand.
+
+[02:07:28] Richard C. Hoagland:  
+the Enterprise, because what it does is provide a real testable link between the artifact hypothesis and the exploded planet hypothesis.
 
 [02:07:37] Art Bell:  
 Yes.

@@ -121,7 +121,13 @@ One more quick thing. Well, actually, two quick things. One, are you ever going 
 I'm sure there's no question about it. I will. Yes, of course.
 
 [00:12:26] Caller 2 (Shane):  
-And then my final question, and I'll let you go, is how close have you actually gotten to Area 51? Like, have you've gotten to the mailbox that you see on TV?
+And then my final question,
+
+[00:12:27] Art Bell:  
+Yes.
+
+[00:12:28] Caller 2 (Shane):  
+and I'll let you go, is how close have you actually gotten to Area 51? Like, have you've gotten to the mailbox that you see on TV?
 
 [00:12:35] Art Bell:  
 Yes,
@@ -586,7 +592,19 @@ I do have one quick thing, though.
 Yes, yes.
 
 [00:31:36] Caller 6 (James):  
-Yeah, I did a little road project out there, close to Area Fif-, or excuse me, close to the Roswell incident. Oh. You know, Roswell's closer to the incident was actually closer to a city called Corona than it is to actually Roswell.
+Yeah, I did a little road project out there, close to Area Fif-, or excuse me, close to the Roswell incident.
+
+[00:31:42] Art Bell:  
+Oh.
+
+[00:31:43] Caller 6 (James):  
+You know, Roswell's closer to- the incident was actually closer to a city called Corona
+
+[00:31:48] Art Bell:  
+That's right.
+
+[00:31:49] Caller 6 (James):  
+than it is to actually Roswell.
 
 [00:31:50] Art Bell:  
 Did you bring back any souvenirs?

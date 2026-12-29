@@ -276,10 +276,10 @@ Yes, sir.
 Now I was a farmer just about all my life, and you know, on this gay marriage issue is what I want to
 
 [00:27:43] Art Bell:  
-Ah yes the
+Ah, yes. Mm-hmm.
 
-[00:27:46] Caller 7 (Sam):  
-I don't think a religion should be involved in it one way or the other, or maybe even non-religion. If 90% of the country was religious and wanted to vote one way, fine. If 90% of the country was not religious and wanted to vote one way, well, fine. But they missed one point, I think, in the state. And nobody seems to say this. Bush said it one time, but in the state of California, we voted. Well, not we, but people voted that against that. And then when the judiciary branch goes ahead and does against what people voted for, I think that's maybe what Bush is. He's trying to enforce what people did vote for.
+[00:27:45] Caller 7 (Sam):  
+The- I- I don't think a religion should be involved in it one way or the other, or maybe even non-religion. If 90% of the country was religious and wanted to vote one way, fine. If 90% of the country was not religious and wanted to vote one way, well, fine. But they missed one point, I think, in the state. And nobody seems to say this. Bush said it one time, but in the state of California, we voted. Well, not we, but people voted that against that. And then when the judiciary branch goes ahead and does against what people voted for, I think that's maybe what Bush is. He's trying to enforce what people did vote for.
 
 [00:28:31] Caller 7 (Sam):  
 And that.
@@ -674,10 +674,16 @@ Uh-huh.
 All right. And the robot itself could be equipped with spotlights, monitoring equipment, hydrolancing to wash down walls. Had a major gripper on there; it could pick up 250 pounds' worth of material, move things out of the way, go in. Basically, it went in where humans couldn't go first. It was the first entry unit.
 
 [00:50:21] Art Bell:  
-Did you operate it when it went in, Jan?
+Mm-hmm. Did you operate it when it went in, Jan?
+
+[00:50:26] Jan Newcombe Hodges:  
+No.
+
+[00:50:26] Art Bell:  
+No?
 
 [00:50:27] Jan Newcombe Hodges:  
-No, no, I trained the operators.
+No, I trained the operators.
 
 [00:50:28] Art Bell:  
 You trained the operators. You really didn't get to see it then when it happened.
@@ -1285,13 +1291,16 @@ Well, this I'm going to go into something.
 Oh, this is the show to do it.
 
 [01:14:01] Jan Newcombe Hodges:  
-All right, I can scan every single element that exists and get a signature, get a specific resonance bandwidth for that particular element.
+All right, I can scan every single element that exists and get a signature, get a specific resonance
 
-[01:14:13] Jan Newcombe Hodges:  
-Got that?
+[01:14:10] Art Bell:  
+Right.
+
+[01:14:10] Jan Newcombe Hodges:  
+Bandwidth for that particular element.
 
 [01:14:13] Art Bell:  
-Yes.
+Got that, yes.
 
 [01:14:13] Jan Newcombe Hodges:  
 All right. I cannot scan life.
@@ -2200,7 +2209,19 @@ No, I'm thoroughly I think in tune with what you're talking about. Everything ag
 Correct,
 
 [02:00:46] Art Bell:  
-An identifying frequency, and so no two boxes of cereal, with the labeling and the packaging, would be exactly alike. Each one would be as individual as every human being is individual on Earth, or every grain of sand. It's the truth is in itself individual.
+An identifying frequency, and so no two boxes of cereal, with the labeling and the packaging, would be exactly alike. Each one would be as individual as every human being is individual on Earth,
+
+[02:01:00] Jan Newcombe Hodges:  
+Correct.
+
+[02:01:00] Art Bell:  
+Or, or every grain of sand.
+
+[02:01:02] Jan Newcombe Hodges:  
+Right.
+
+[02:01:02] Art Bell:  
+It's the truth is in itself individual.
 
 [02:01:04] Jan Newcombe Hodges:  
 Well, let's look at these 96 numbers. 96-bit number would give you one trillion trillion separate items. That's every grain of sand. That's just with the 96 numbers. So the possibilities are unlimited.
@@ -2491,7 +2512,7 @@ You can. In other words, translated, You can only theoretically know they're the
 Yeah, based on information that's been passed down from the beginning of tracking and charting these elemental components, from the weights up to the wavelengths, and try to extrapolate the frequencies out of that. And they say, "Okay, there they are." But how in the heck do we read those? And how can we work with those?
 
 [02:17:33] Art Bell:  
-Caller, do you understand the basic concept of the technology that he is explaining?
+Mm-hmm. Caller, do you understand the basic concept of the technology that he is explaining?
 
 [02:17:38] Caller 12 (Steve):  
 I do. I do. I think I. I think I get the essence of what they're doing there. They're basically they're taking one thing that they know, and basically trying to connect the two dots. I mean, if that's what I'm understanding here.

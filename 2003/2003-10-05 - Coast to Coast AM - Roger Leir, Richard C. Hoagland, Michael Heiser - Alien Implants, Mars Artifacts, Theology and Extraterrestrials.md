@@ -352,8 +352,8 @@ And the number of objects was 11.
 [00:28:48] Roger Leir:  
 One of these objects turned out to be a very expensive piece of glass, not expensive from the manufacturing standpoint, from the standpoint of the research to find out exactly what it was. What it was, you know. So, but the other 10 have all had anomalous things, both metallurgically and biologically. The two most outstanding things are three. One is when you examine the individual prior to the time that they're removed, you found that these objects are emitting electromagnetic field of about six milligauss. Now that, as you know, Art, that's a pretty strong field.
 
-[00:29:25] Art Bell:  
-It certainly is.
+[00:29:24] Art Bell:  
+Yes, it is. It certainly is.
 
 [00:29:26] Roger Leir:  
 And once they're out, they emit nothing, so they're obviously unplugged. Then you go look at the biological anomalies. We find that there's no inflammatory response by the body.
@@ -1187,7 +1187,13 @@ Which, of course, is all we're asking anybody to do. Just look when you can get 
 Well, in two seconds, I can. I okay. Before the show, as you pointed out, yeah, I'm sure I did.
 
 [01:10:20] Richard C. Hoagland:  
-Yeah, I was between rooms and I didn't do that, so I've had to wait like everybody else. But I have these images stored in memory, so I know exactly what we're looking at. I can see it.
+Yeah, I was between rooms and I didn't do that, so I've had to wait like everybody else.
+
+[01:10:24] Art Bell:  
+Uh-huh.
+
+[01:10:25] Richard C. Hoagland:  
+But I have these images stored in memory, so I know exactly what we're looking at. I can see it.
 
 [01:10:30] Art Bell:  
 Uh huh.
@@ -1637,7 +1643,13 @@ Well, you have to realize we have we actually have quite a mix here. It's kind o
 Oh,
 
 [01:30:21] Michael Heiser:  
-Yeah, yeah, 2 years ago actually. Someone at the University of Wisconsin, the Parkside campus, heard our show, the one I did with you, almost two years ago now. And she told me that, "When I heard that show, I, I said, 'If I'm ever the head of this organization that I'm in now, I'm going to invite, you know, Mike Heiser to campus.'" And lo and behold, she became head of something called the Parkside Adult Student Alliance. And six or seven months ago, she sent me an email and invited me. And I thought that was great. You know, I accepted. But in the meantime, Richard and I started. We met over email, started corresponding a lot, and wound up in Roswell. And we were sitting there at dinner the last night of Ancient of Days, and Richard said, "Boy, wouldn't it be nice if we had a sort of a university context to sort of take this show on the road?" And I thought of her right away. So when I came back from Roswell, I got an email from her and actually called her on the phone. And her name's Donna. And I said, "Well, Donna, you know, I'd love to come. It's a wonderful offer, but what would you say to this idea?" And I said, "What if, what if we could get Richard C. Hoagland here and a few other people? And here's the issue, you know, the whole thing about intersecting religion with the, these questions." And she just, she, she went for it immediately.
+Yeah, yeah, 2 years ago actually. Someone at the University of Wisconsin, the Parkside campus, heard our show, the one I did with you, almost two years ago now.
+
+[01:30:30] Art Bell:  
+Mm-hmm.
+
+[01:30:31] Michael Heiser:  
+And she told me that, "When I heard that show, I, I said, 'If I'm ever the head of this organization that I'm in now, I'm going to invite, you know, Mike Heiser to campus.'" And lo and behold, she became head of something called the Parkside Adult Student Alliance. And six or seven months ago, she sent me an email and invited me. And I thought that was great. You know, I accepted. But in the meantime, Richard and I started. We met over email, started corresponding a lot, and wound up in Roswell. And we were sitting there at dinner the last night of Ancient of Days, and Richard said, "Boy, wouldn't it be nice if we had a sort of a university context to sort of take this show on the road?" And I thought of her right away. So when I came back from Roswell, I got an email from her and actually called her on the phone. And her name's Donna. And I said, "Well, Donna, you know, I'd love to come. It's a wonderful offer, but what would you say to this idea?" And I said, "What if, what if we could get Richard C. Hoagland here and a few other people? And here's the issue, you know, the whole thing about intersecting religion with the, these questions." And she just, she, she went for it immediately.
 
 [01:31:45] Art Bell:  
 Well, she's a very smart lady. Yeah. Because this is, I think, the central core issue. We were discussing prior to your arrival the possibility that we've already been to Mars, for example. Not suggesting we have evidence that we have, but just you know perhaps perhaps so, and done in a clandestine way. Now why? And why don't we know about it? Well, because of this very reason we're about to discuss. I think it's a central core question that's going to have to be answered and resolved. But Mike, let me ask you just straight out: Do you think that there exists evidence of extraterrestrial presence, whether it's abductions or crop formations or other hard physical evidence, or maybe crashed aliens' bodies we still have from Roswell? In other words, do you think extraterrestrial presence is a reality?

@@ -368,7 +368,7 @@ Okay. A world religion? What's that? There is no world religion.
 World religions.
 
 [00:50:07] Art Bell:  
-Oh, okay.
+Oh, okay. Well, yeah, that's true.
 
 [00:50:08] Katia Romanoff:  
 All the religions of the world and how they tie together. You know the different symbols that we believe in are the same things, like the cross, the cosmic circle, the Yin Yang symbol that you see on surfer shops. They all appear in our dreams one way or the other, and they also are the symbols of our world beliefs.
@@ -2276,7 +2276,13 @@ Now I once went. Now here's an interesting question. I once went to the dentist 
 Right.
 
 [02:30:10] Art Bell:  
-When I was about 13, I guess, I had a bunch of cavities. It was horrible. Oh. I demanded I be put to sleep. In fact, my dentist was so painful, and I dreamed that little guys were chopping up the world with pickaxes.
+When I was about 13, I guess, I had a bunch of cavities. It was horrible.
+
+[02:30:14] Lauri Quinn Loewenberg:  
+Oh.
+
+[02:30:14] Art Bell:  
+I demanded I be put to sleep. In fact, my dentist was so painful, and I dreamed that little guys were chopping up the world with pickaxes.
 
 [02:30:23] Lauri Quinn Loewenberg:  
 And this is while you were under the gas?
@@ -2504,7 +2510,13 @@ Yeah,
 I bet you have.
 
 [02:46:20] Art Bell:  
-Let me tell you a little story. I lived on the island of Okinawa for a decade, 10 years. Oh. And I did. I was stupid, young, and I did a bunch of publicity stunts and one of them was, I broadcast consistently, constantly, for a hundred from Monday night through Saturday afternoon. That's Monday night through Saturday afternoon, or yeah, I think it was late Saturday when I finally quit. And I never slept that whole time. And they wouldn't let me drink coffee. They had doctors tending to me. There were crowds all around me. No drugs. I had coffee in the beginning, but then they cut me off because my pulse rate began to get too high. So they made me stop. The only way I could keep myself awake was taking frozen cans of orange juice and putting it up against my neck and my you know my forehead and stuff to shock myself.
+Let me tell you a little story. I lived on the island of Okinawa for a decade, 10 years.
+
+[02:46:26] Katia Romanoff:  
+Oh, wow.
+
+[02:46:27] Art Bell:  
+And I did- I was stupid, young, and I did a bunch of publicity stunts and one of them was, I broadcast consistently, constantly, for a hundred from Monday night through Saturday afternoon. That's Monday night through Saturday afternoon, or yeah, I think it was late Saturday when I finally quit. And I never slept that whole time. And they wouldn't let me drink coffee. They had doctors tending to me. There were crowds all around me. No drugs. I had coffee in the beginning, but then they cut me off because my pulse rate began to get too high. So they made me stop. The only way I could keep myself awake was taking frozen cans of orange juice and putting it up against my neck and my you know my forehead and stuff to shock myself.
 
 [02:47:12] Katia Romanoff:  
 Hey, there was a DJ in New York who did this, and they studied him.

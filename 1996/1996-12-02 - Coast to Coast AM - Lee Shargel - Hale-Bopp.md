@@ -158,10 +158,10 @@ Is that the one that they call Hale-Bopp's eyes?
 Yes.
 
 [00:08:21] Art Bell:  
-Oh, I've never seen it.
+Oh, I've s- I've seen it.
 
 [00:08:22] Lee Shargel:  
-What they're seeing is the tail passing over that object. Now, another important thing to consider, and everybody's talking about this ice that's been recently found on the moon.
+What- what they're seeing is the tail passing over that object. Now, another important thing to consider, and everybody's talking about this ice that's been recently found on the moon.
 
 [00:08:32] Art Bell:  
 Yeah, that's right. It's going to be remember going to be the source of a news conference by the Pentagon.

@@ -1037,7 +1037,13 @@ Memorized them?
 Yes, he's memorized them. He can say, "Well, see, Turnage says on page 147, paragraph three, something."
 
 [00:52:54] Art Bell:  
-All right, Cynthia. When we get back from the break, I need to ask you about The Holy Bible Is an Extraterrestrial Transmission, and then I'm going to open the phone lines. Really, I'm going to do that now, and I can't wait to see what the audience has to say. All right? Okay. All right. Stay right there. To Cynthia Turnage, and she is going to get quite a response. Now here's a good one, and here's one from Pamela, the Reptilian Queen. She calls herself here. "Art, what a great show and an incredible lady. Tell me, this isn't the last time you'll have her on. She's brilliant. What a wild and wonderful researcher. And thank you for delving further into the so-called abduction phenomenon. I believe it to be one of the more profound mysteries of existence that we are waking up to. And what a discovery! Some answers to the questions that man has longed for throughout history. I hope she has lots of copies of everything all over the country. I can feel them triangulating as I type. Gratefully, Pamela." Now, did you ever interview Pamela?
+All right, Cynthia. When we get back from the break, I need to ask you about The Holy Bible Is an Extraterrestrial Transmission, and then I'm going to open the phone lines. Really, I'm going to do that now, and I can't wait to see what the audience has to say. All right?
+
+[00:53:07] Cynthia L. Turnage:  
+Okay.
+
+[00:53:08] Art Bell:  
+All right. Stay right there. To Cynthia Turnage, and she is going to get quite a response. Now here's a good one, and here's one from Pamela, the Reptilian Queen. She calls herself here. "Art, what a great show and an incredible lady. Tell me, this isn't the last time you'll have her on. She's brilliant. What a wild and wonderful researcher. And thank you for delving further into the so-called abduction phenomenon. I believe it to be one of the more profound mysteries of existence that we are waking up to. And what a discovery! Some answers to the questions that man has longed for throughout history. I hope she has lots of copies of everything all over the country. I can feel them triangulating as I type. Gratefully, Pamela." Now, did you ever interview Pamela?
 
 [00:53:52] Cynthia L. Turnage:  
 No, I didn't. I was hoping to get a hold of her, so maybe she'll call me or get in touch with me. I have a website, and she could email me. But I would like to talk to her about her case. Can I give out my email?
@@ -2234,7 +2240,19 @@ Yeah, like the Utopia region on the moon, a sphinx and all that, you know.
 Oh, that's on Mars.
 
 [01:47:17] Caller 18:  
-Say it's like a woman's face. That's on Mars. All on Mars. Yeah. Well, you know, you look at the canyons and the mountains here and on Earth. You know, you see a lot of different shapes. I see millions of them every time I cross the United States.
+Say it's like a woman's face.
+
+[01:47:18] Cynthia L. Turnage:  
+That's on Mars.
+
+[01:47:18] Caller 18:  
+On Mars.
+
+[01:47:19] Art Bell:  
+All on Mars.
+
+[01:47:20] Caller 18:  
+Yeah. Well, you know, you look at the canyons and the mountains here and on Earth. You know, you see a lot of different shapes. I see millions of them every time I cross the United States.
 
 [01:47:30] Cynthia L. Turnage:  
 Well,
@@ -2738,7 +2756,19 @@ Yes. How you doing, Art?
 Oh, I'm fine. Where are you?
 
 [02:09:08] Caller 26:  
-I'm in Orange County, Los Angeles. Right. Yes. I have a theory that I heard, and I believe it, and I want to get a comment from you and your guest. Aliens that we believe in, or you know, extraterrestrials, are actually original people that came with the Earth, and that the Moon is actually a part of the Earth that got separated.
+I'm in Orange County.
+
+[02:09:09] Art Bell:  
+Okay.
+
+[02:09:09] Caller 26:  
+Los Angeles.
+
+[02:09:10] Art Bell:  
+Right.
+
+[02:09:11] Caller 26:  
+Yes. I have a theory that I heard, and I believe it, and I want to get a comment from you and your guest. Aliens that we believe in, or you know, extraterrestrials, are actually original people that came with the Earth, and that the Moon is actually a part of the Earth that got separated.
 
 [02:09:40] Art Bell:  
 Yep. Someone said that earlier, and that that is one standing conventional theory.

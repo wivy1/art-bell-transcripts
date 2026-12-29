@@ -2458,7 +2458,25 @@ Right.
 And I said, "Well, I don't know that I have that long. I could walk out into the-"
 
 [03:32:08] Art Bell:  
-That's always my answer too. People, in a way, are blessed with that time, as opposed to those of us who walk in front of Mack trucks, and that's it, right?
+That's always my answer too.
+
+[03:32:09] Betty Eadie:  
+Right.
+
+[03:32:10] Art Bell:  
+People, in a way, are blessed with that time,
+
+[03:32:13] Betty Eadie:  
+That's right.
+
+[03:32:14] Art Bell:  
+as opposed to those of us who walk in front of Mack trucks, and
+
+[03:32:16] Betty Eadie:  
+You bet.
+
+[03:32:16] Art Bell:  
+that's it, right?
 
 [03:32:17] Betty Eadie:  
 You bet. And so you have to go back to just live now. I mean, this is all we really have - is right now. And before we came here to this earth, anyway, we chose the time that we would be here. We knew that we would be here for a certain length of time, and we also - and I know this is going to sound absolutely astounding - but we also chose the way that we would leave, or our possible way of leaving. And often, these ways of leaving is through illness, and that illness can be a tremendous blessing or a lesson to those that we are leaving, and even through the very last moments. And this is why I do not believe in Kevorkian's method of exiting people, because that is almost like suicide. It's taking your life before its natural time, and so we live, we endure to the end.

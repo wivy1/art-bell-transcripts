@@ -797,7 +797,7 @@ Well, as far as my research goes, they're wrong. Art, I mean, the information th
 As a matter of curiosity, James, how many jets might we have found on duty near those cities, say, today?
 
 [00:59:02] James Bamford:  
-Today, it's. I think there's 3,000 around the country that are capable of taking off on a very short notice. So, and I think they're considerably closer, such as Andrews Air Force Base near Washington and other bases near New York City, such as Atlantic City. There were aircraft ready to go at those bases on September 11th, and they, in actuality, they did take off and were in the air at the time. The problem was those aircraft were not had no armaments on it. So,
+Today, it's. I think there's 3,000 around the country that are capable of taking off on a very short notice. So, and I think they're considerably closer, such as Andrews Air Force Base near Washington and other bases near New York City, such as Atlantic City. There were aircraft ready to go at those bases on September 11th, and they, in actuality, they did take off and were in the air at the time. The problem was those aircraft were not- had no armaments on it. So,
 
 [00:59:44] Art Bell:  
 No armaments.

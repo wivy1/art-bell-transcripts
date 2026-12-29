@@ -578,7 +578,13 @@ The Richter scale goes up for every one in value. The size of the quake is 30 ti
 So we would be looking at a quake that would be in the region of about 25 times larger than Kobe.
 
 [00:49:07] Art Bell:  
-25 times larger than Kobe that brought down these impossible to bring down buildings. Yeah. So then, honestly, Peter, in your in your as a geologist and living there, if a quake of that magnitude occurred, what would happen to Tokyo and/or the financial or the industrial area west of Tokyo?
+25 times larger than Kobe that brought down these impossible to bring down buildings.
+
+[00:49:13] Peter Hadfield:  
+Yeah, well,
+
+[00:49:13] Art Bell:  
+So then, honestly, Peter, in your in your as a geologist and living there, if a quake of that magnitude occurred, what would happen to Tokyo and/or the financial or the industrial area west of Tokyo?
 
 [00:49:27] Peter Hadfield:  
 Well, the industrial area west of Tokyo would be more or less obliterated. I mean, not just by the shaking, but this earthquake is expected in a place called Suruga Bay. And anybody who wants to look at that in a map will be able to see that this is a bay which is fringed by industry, and that would cause a massive tsunami, sort of tidal wave, which would wash into most of the cities on the fringe of that bay. And the third problem would be fires, because earthquakes always generate fires in Japan, where we've got a lot of wooden buildings that are not fireproofed.
@@ -689,10 +695,22 @@ It did eventually, and it was very difficult to know exactly how they were doing
 Well, Peter, if there are, and I know Japan is primarily dependent on atomic power. If there were to be an 8.1 earthquake in the areas you've talked about, what effect, if any, do you feel there might be on nuclear power plants in?
 
 [01:06:34] Peter Hadfield:  
-Well, yeah, I hate to give you an I don't know answer, but that is, I'm afraid, the answer. I don't, I just don't know. It was one of the things I looked at in the book, and it was one of the few occasions when I just came up against a brick wall. You know, you've got these assurances. You want to see the plans? No, they can't give you the plans. You want to talk to people who might have been involved in the construction? Nobody is talking. You know, it may not be a problem. It is just the traditional way that things are done here. This great wall of silence. What I can tell you is that in the earthquake zone itself, I believe there are just two, maybe three nuclear power plants. I can't remember the number, but it's not that many. But of course, it doesn't take that many. No, it doesn't. A problem.
+Well, yeah, I hate to give you an I don't know answer, but that is, I'm afraid, the answer. I don't, I just don't know. It was one of the things I looked at in the book, and it was one of the few occasions when I just came up against a brick wall. You know, you've got these assurances. You want to see the plans? No, they can't give you the plans. You want to talk to people who might have been involved in the construction? Nobody is talking. You know, it may not be a problem. It is just the traditional way that things are done here. This great wall of silence. What I can tell you is that in the earthquake zone itself, I believe there are just two, maybe three nuclear power plants. I can't remember the number, but it's not that many. But of course, it doesn't take that many
+
+[01:07:16] Art Bell:  
+No, it doesn't.
+
+[01:07:16] Peter Hadfield:  
+to cause a problem.
 
 [01:07:18] Art Bell:  
-No, no. It was something about horseshoes and atom bombs. You know, close counts. I think. Anyway, here's another question for you, and that is: we know in California they we are expecting the big one, and they say every so many years it probably is going to happen. With respect to the faults that we've been talking about near Tokyo, are they overdue? Is it 100 years away that we should be worried? Is it any minute? Are we overdue? What's the situation?
+No, no. It was something about horseshoes and atom bombs. You know, where
+
+[01:07:22] Peter Hadfield:  
+Right.
+
+[01:07:23] Art Bell:  
+close counts. I think. Anyway, here's another question for you, and that is: we know in California they we are expecting the big one, and they say every so many years it probably is going to happen. With respect to the faults that we've been talking about near Tokyo, are they overdue? Is it 100 years away that we should be worried? Is it any minute? Are we overdue? What's the situation?
 
 [01:07:52] Peter Hadfield:  
 Okay, let me start by saying we do hear this so often from you know geologists that oh an earthquake's overdue and people get very complacent because they think well they've been warning about this for years. So let me just take a couple of minutes to explain the situation that I think people will get a much better understanding of why we know this is going to happen. If you take a ruler for example and you put the end of the ruler over the desk, and you put your hand on the ruler and bend it down. You can keep bending that ruler down until it's either going to snap or it's going to spring back up.

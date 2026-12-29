@@ -260,13 +260,19 @@ Or being told in a very special way, precisely why you should need and want this
 Of course, it would be a real straight-on piece of communication that you could not ignore. Very powerful tool.
 
 [00:26:59] Charles Ostman:  
-Very powerful tool. Also very dangerous tool, depends on how it's misapplied.
+Very powerful tool. Also very dangerous tool, depending
+
+[00:27:01] Art Bell:  
+Yes.
+
+[00:27:01] Charles Ostman:  
+upon how it's misapplied.
 
 [00:27:03] Art Bell:  
 Yes.
 
 [00:27:03] Charles Ostman:  
-Yes. I want to offer an idea, for instance. Char Davies is the co-founder of Softimage, one of the big software houses that manufactures rendering software for 3D modeling and so forth.
+I want to offer an idea, for instance. Char Davies is the co-founder of Softimage, one of the big software houses that manufactures rendering software for 3D modeling and so forth.
 
 [00:27:12] Art Bell:  
 Right.

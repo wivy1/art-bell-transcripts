@@ -472,7 +472,13 @@ And a lot of money. It's a lot of money.
 Well, yeah, it's a lot of money, but I mean, you know, very frankly, we could turn this into a media event and make as much money off of the media as we could, you know, relieving Mr. Randi of his mill. So it's not just the money. It's proving this is a very, very important technology. If PSI TECH fails and technical remote viewing is found to be ineffective, we've set back our cause probably another hundred years, and we don't have 100 years left. So we do it for the fun and for the validation. So I would love to talk with Mr. Randi. Can you call him up right now and we'll talk with him?
 
 [00:45:48] Art Bell:  
-Well, does he want to do that? No, he doesn't want to do that, Ed. He's he's in I think he's in Florida.
+Well, Ed, he's-
+
+[00:45:49] Edward A. Dames:  
+Does he want to do that?
+
+[00:45:50] Art Bell:  
+No, he doesn't want to do that, Ed. He's he's in I think he's in Florida.
 
 [00:45:55] Edward A. Dames:  
 Well, his challenge is to prove the existence of any paranormal phenomenon, and of course he busted Uri Geller. Uri Geller did not have the psychokinetic effect on call, and evidently James Randi says he caught him fudging on an experiment. Well, we don't fudge. We were professionals in the military, and we're professionals now in the corporate world. And frankly, James Randi is going to meet his Waterloo if he gets his act together and tells and we coordinate our activities and this would this radio program would be a good forum to do that let's agree in the front of all of your listeners exactly what we're going to do for this challenge and then allow your listeners and any other scientific board that is not associated with either PSI TECH or Mr. Randi's organization adjudicate and decide the outcome.

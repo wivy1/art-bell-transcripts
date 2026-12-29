@@ -602,10 +602,10 @@ Absolutely yes, because I know you, without that recall, one of the shuttle miss
 Huh.
 
 [00:59:08] William R. Forstchen:  
-And it turned out they figure it was a bolt that was floating around up there. And remember, low Earth orbit velocity is 17,000 miles per hour, and you're intersecting the kinetic energy. It could have wiped out a shuttle. A simple bolt. Wow.
+And it turned out they figure it was a bolt that was floating around up there. And remember, low Earth orbit velocity is 17,000 miles per hour, and you're intersecting the kinetic energy. It could have wiped out a shuttle. A simple bolt.
 
-[00:59:25] Art Bell:  
-Do they have adequate? Since we're on the subject, take the space station. Do they have adequate warning of stuff coming their way? Are we watching that closely, or could they be surprised unhappily?
+[00:59:23] Art Bell:  
+Wow. Do they have adequate? Since we're on the subject, take the space station. Do they have adequate warning of stuff coming their way? Are we watching that closely, or could they be surprised unhappily?
 
 [00:59:43] William R. Forstchen:  
 The potential is there. We've been lucky. There's been some near incidents. I believe one object passed within 50 or 100 meters of it a couple years back. But again, the difference between the space station and a pillar is, of course, the space station is in orbit itself.
@@ -1454,10 +1454,10 @@ Yes.
 You e you EMP us, we EMP you. Who wins?
 
 [02:01:52] Art Bell:  
-Everybody loses. But I think they EMP us. We launch. Period. That's it. We launch. Right.
+Everybody loses. But I think they EMP us. We launch. Period. That's it. We launch.
 
-[02:02:01] William R. Forstchen:  
-Yes.
+[02:02:00] William R. Forstchen:  
+Right. Yes.
 
 [02:02:02] Art Bell:  
 So it doesn't strike me as a great first strike weapon because number one, the military is hardened and protected for the most part, so it wouldn't affect them nearly so much as it would the average people and everything in America, I'll grant you that, but probably not the missiles that they would find coming their way that would end all life.

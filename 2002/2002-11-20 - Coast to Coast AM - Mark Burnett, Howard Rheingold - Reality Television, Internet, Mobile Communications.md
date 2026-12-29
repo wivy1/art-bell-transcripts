@@ -68,10 +68,16 @@ With respect to both of the shows, you know, Eco-Challenge and Survivor to a les
 Yeah, of course it is. No one wants anybody to get hurt. But if you're looking at the two shows, you know, Eco-Challenge is far more dangerous.
 
 [00:09:41] Art Bell:  
-Oh, far more.
+Oh, far more, yes.
 
-[00:09:43] Mark Burnett:  
-Far more than Survivor. Absolutely, Survivor is a very controlled environment. Survivor is a game of politics, where making them very uncomfortable is necessary to break down the fake veneer of their social structure. But it's uncomfortable, not really dangerous. Not really surviving.
+[00:09:42] Mark Burnett:  
+Far more than Survivor.
+
+[00:09:43] Art Bell:  
+Absolutely.
+
+[00:09:44] Mark Burnett:  
+Survivor is a very controlled environment. Survivor is a game of politics, where making them very uncomfortable is necessary to break down the fake veneer of their social structure. But it's uncomfortable, not really dangerous. Not really surviving.
 
 [00:10:01] Art Bell:  
 No, but there are psychological dangers.
@@ -1491,7 +1497,7 @@ Yeah. Well, the few who learn it will be the ones who survive if all the machine
 Yeah, that's right.
 
 [02:08:05] Howard Rheingold:  
-But I don't think that all the machines will go away. I think that increasingly we're going to see technologies that have a kind of redundancy in them, so that as they break down, they will self-repair. I mean, it's a it's pretty remarkable that 747s fly, and unless somebody deliberately does it, they crash very, very rarely.
+But I, I don't think that all the machines will go away. I think that, that increasingly we're going to see technologies that have a kind of redundancy in them, so that as they break down, they will self-repair. I mean, it's a it's pretty remarkable that 747s fly, and unless somebody deliberately does it, they crash very, very rarely.
 
 [02:08:28] Art Bell:  
 That's true.
@@ -1725,7 +1731,13 @@ This is Larry in Fort Lauderdale.
 Yes, Larry.
 
 [02:24:16] Caller 2 (Larry):  
-I find that the collection plan that the government has is so vast that I don't think that any individual American initially is the privacy's you know at risk. But where I see the danger is the long-term collection of this information. Where if somebody makes even a one time trip to a radical website, or somebody borrows their phone or their computer and goes there, and it's not really them, even though it's registered in their name, or someone makes a call to a radio show like this, and it's cataloged with a voice graft at the Defense Intelligence Agency. And down the road, somehow their name comes up, and they pull all of this old data. And it's not like old paper that decays, yellows, and gets thrown out and burned. These ones and zeros stay there forever, and that is what I think is the dangerous mark: is that even a one-time lapse or a one-time curiosity by a college student, forever. You know, 10 years later, he's up for a promotion, and somebody says, "Well, why did you visit that website?" That's not really in the mainstream of thinking today.
+I find that the collection plan that the government has is so vast that I don't think that any individual American initially is the privacy's you know at risk. But where I see the danger is the long-term collection of this information. Where if somebody makes even a one time trip to a radical website, or somebody borrows their phone or their computer and goes there, and it's not really them, even though it's registered in their name, or someone makes a call to a radio show like this, and it's cataloged with a voice graft at the Defense Intelligence Agency. And down the road, somehow their name comes up, and they pull all of this old data. And it's not like old paper that decays, yellows, and gets thrown out and burned. These ones and zeros stay there forever,
+
+[02:25:03] Art Bell:  
+That's right.
+
+[02:25:04] Caller 2 (Larry):  
+and that is what I think is the dangerous mark: is that even a one-time lapse or a one-time curiosity by a college student, forever. You know, 10 years later, he's up for a promotion, and somebody says, "Well, why did you visit that website?" That's not really in the mainstream of thinking today.
 
 [02:25:18] Art Bell:  
 Do you believe that I actually have a little button here, and should I push it right now?
@@ -2094,7 +2106,19 @@ And I'll tell you, there's one word: insurance. If your bank guarantees that the
 And your bank does that for you?
 
 [02:46:00] Howard Rheingold:  
-If my bank does that for me, it's pretty good. Insurance companies, they know exactly how much fraud is going on out there and how much they need to charge for a premium to cover that. So as long as the insurance companies are covering, I mean, after all, how many people go into a restaurant every day? They give their credit card to some teenager who takes it into a back room and disappears for 10 minutes.
+If my bank does that for me, it's pretty good. Insurance companies, they know exactly how much fraud is going on out there and how much they need to charge for a premium to cover that. So as long as the insurance companies are covering, I mean, after all, how many people go into a restaurant every day? They give their credit card to some teenager
+
+[02:46:21] Art Bell:  
+Oh yeah.
+
+[02:46:22] Howard Rheingold:  
+who takes it into a back room
+
+[02:46:23] Art Bell:  
+I know.
+
+[02:46:23] Howard Rheingold:  
+and disappears for 10 minutes.
 
 [02:46:24] Art Bell:  
 I know that. You know that's the point I've tried to make to some of my friends who say I'll never buy anything on the internet? I'll never do it. Well, you pointed out once you've put that credit card in somebody's hand and they go into the back room to check it out, that's probably less secure than going over the internet, isn't it?
@@ -2154,7 +2178,13 @@ No. Speech to text systems are finally getting to the point where it's actually 
 And if it's not just what you wanted, you can tell it what you do want. It'll fix it.
 
 [02:48:20] Howard Rheingold:  
-You know, we're beginning to see inexpensive devices that illiterates can use to get healthcare information or information about employment, or even learn how to read. So I think we're beginning to see a breakthrough. Now this is going to make automobiles even more dangerous because people are going to begin getting their email in automobiles.
+You know, we're beginning to see inexpensive devices that illiterates can use to get healthcare information or information about employment,
+
+[02:48:29] Art Bell:  
+Yep.
+
+[02:48:30] Howard Rheingold:  
+or even learn how to read. So I think we're beginning to see a breakthrough. Now this is going to make automobiles even more dangerous because people are going to begin getting their email in automobiles.
 
 [02:48:41] Art Bell:  
 Yeah, I know they were worried about the cell phone. Here comes a cell phone with text.

@@ -884,7 +884,7 @@ They've had all kinds of statements that at one time or another were made. For e
 No, I believe we're not either. Also, I had a comment about the gentleman that you spoke to that saw the object in the storm.
 
 [01:36:21] Art Bell:  
-Well, no, no, no, no, no. Correction: photographed.
+Well, no, no, no, no, no. Correction: photographed the object, yes.
 
 [01:36:24] Caller 3 (Brenda):  
 Photographed the object. That's right. Last night we had a terrible storm here in Kansas. We had wind gusts of up to 70 miles an hour, and the strange thing was right before the storm hit, and I hadn't, I didn't really pay attention to it till I heard him speaking tonight. I had seen, I had just went to bed right before the storm hit, and I was looking out my window, and I noticed that there were three, glowing. I guess I don't know what you'd call them objects. They were about the size of a softball. And at first, I thought that they were fireflies. And I thought, no, they're too close to the house and too large to be fireflies.
@@ -1676,7 +1676,13 @@ You know, I mean, this guy really earned himself a whole and the whole Air Force
 Yeah.
 
 [02:26:11] Caller 14:  
-I can envision it-a parachute in gold, very nice pair of wings. A guy with a fishing pole and a fish. Yeah. Big eyes, kind of bony, and underneath it, something fishy. Forty-seven and ninety-seven.
+I can envision it-a parachute in gold, very nice pair of wings. A guy with a fishing pole and a fish.
+
+[02:26:21] Art Bell:  
+Yeah.
+
+[02:26:21] Caller 14:  
+Big eyes, kind of bony, and underneath it, something fishy. Forty-seven and ninety-seven.
 
 [02:26:28] Art Bell:  
 Yeah. Well, I'll tell you, we've got David Oates work reversals of the Colonel, and it will be very interesting. You can imagine it might go either way. I have no way of knowing right now, but either the Colonel was being honest and did not know and was just out there doing the impossible job he was asked to do, or he knew what he, you know, the real thing going on was.
@@ -1874,7 +1880,13 @@ Oh, good morning.
 Yes, sir. Turn your radio off, please.
 
 [02:37:39] Caller 17:  
-Oh, sorry about that. Sorry. Okay.
+Oh, sorry about that.
+
+[02:37:40] Art Bell:  
+It's all right.
+
+[02:37:41] Caller 17:  
+Okay.
 
 [02:37:42] Art Bell:  
 Where are you?

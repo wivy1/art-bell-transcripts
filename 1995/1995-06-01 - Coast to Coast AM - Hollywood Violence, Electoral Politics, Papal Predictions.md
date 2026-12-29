@@ -1040,10 +1040,16 @@ Thank you.
 I wanted to tell you how much I appreciated. Well, I think it was the just plain gentleman you had from the middle of nowhere in Oregon.
 
 [01:18:58] Art Bell:  
-Oh, he calls himself Rate Radio's regular guy.
+Oh, he calls himself Radio's regular guy.
 
 [01:19:02] Caller 19:  
-Yeah, there you are. Yeah, he had a guy talking on there a while back about the Philadelphia experiment.
+Yeah, there you are.
+
+[01:19:03] Art Bell:  
+Yeah.
+
+[01:19:03] Caller 19:  
+Yeah, he had a guy talking on there a while back about the Philadelphia experiment.
 
 [01:19:08] Art Bell:  
 No, that was me.

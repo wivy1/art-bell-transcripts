@@ -2154,7 +2154,7 @@ Okay. And the second question: some time ago, that computer program that you hav
 Correct. Yes.
 
 [02:52:28] Caller 14 (Anthony):  
-Did you ever put that on the webcam, like you said you were going, you were thinking of doing, and having everybody focus on?
+Did you ever put that on the webcam, like you said you were going, you were thinking of doing, and having everybody focus on it?
 
 [02:52:34] Art Bell:  
 I think I did. I don't think I put it on the webcam, but we did make that software program available to anybody who wanted to download it some time ago.

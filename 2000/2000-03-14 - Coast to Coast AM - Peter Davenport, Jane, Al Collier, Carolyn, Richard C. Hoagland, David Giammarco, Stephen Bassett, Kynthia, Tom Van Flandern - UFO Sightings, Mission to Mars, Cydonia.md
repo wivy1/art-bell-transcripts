@@ -575,7 +575,13 @@ Yeah, and you know, talking, I was doing some interviews for another film this w
 I actually saw what I consider to be a very good movie today. In fact, an incredibly good movie called The Green Mile, and I recommend that to anybody. My God, what a movie!
 
 [00:39:59] David Giammarco:  
-But the funny thing, and I mentioned this to Richard, is in the Richard Corliss review in Time magazine this week. Yes. You know he obviously you know credits Richard C. Hoagland's research for you know the for this film, the basis for this film. And yet in the press kit for Mission to Mars, you know the press notes, there are 80, 90 some odd pages in the press notes. There is not one mention at all of Richard's work. You know it's attributed basically just to the screenwriters, and made you're made to believe that they just brought this out of their heads.
+But the funny thing, and I mentioned this to Richard, is in the Richard Corliss review in Time magazine this week.
+
+[00:40:05] Art Bell:  
+Yes.
+
+[00:40:05] David Giammarco:  
+You know he obviously you know credits Richard C. Hoagland's research for you know the for this film, the basis for this film. And yet in the press kit for Mission to Mars, you know the press notes, there are 80, 90 some odd pages in the press notes. There is not one mention at all of Richard's work. You know it's attributed basically just to the screenwriters, and made you're made to believe that they just brought this out of their heads.
 
 [00:40:30] Art Bell:  
 Okay, you know. Okay, fine. I would attribute that to NASA consulting. In other words, NASA would no more let Richard's name be mentioned in that movie than the Man in Moon. But they also wouldn't let it be told about Cydonia, and they did.
@@ -644,7 +650,13 @@ As a trial balloon, as a running up the flagpole, as I said in the David's piece
 All right, now I've got questions for the both of you, or a question anyway. $120 million. I did not see $120 million in that movie. I what I saw, I think, could have been done for fifty, forty, fifty million dollars.
 
 [00:44:48] Richard C. Hoagland:  
-This is fascinating because, as you know, Art, we've talked about this, you know, last couple days. Yep. I've had several different people, some of whom are in the industry, some of whom are not, but who are movie goers. So I mean, we're all kind of experts at how much you see on the screen.
+This is fascinating because, as you know, Art, we've talked about this, you know, last couple days.
+
+[00:44:53] Art Bell:  
+Yep.
+
+[00:44:54] Richard C. Hoagland:  
+I've had several different people, some of whom are in the industry, some of whom are not, but who are movie goers. So I mean, we're all kind of experts at how much you see on the screen.
 
 [00:45:02] Art Bell:  
 Sure.

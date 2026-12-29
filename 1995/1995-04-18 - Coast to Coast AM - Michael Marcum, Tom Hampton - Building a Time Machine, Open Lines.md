@@ -2259,7 +2259,13 @@ For which we have no control. Mark, I need to ask you something.
 It's Michael.
 
 [01:23:48] Caller 14:  
-Michael, rather, Michael. Yeah. When you approach the day when you build the quote-unquote “arc of triumph”, give me a call because I want to make sure I plug in my surge suppressor first. Okay. Love you guys.
+Michael, rather, Michael?
+
+[01:23:49] Michael Marcum:  
+Yeah.
+
+[01:23:50] Caller 14:  
+When you approach the day when you build the quote-unquote “arc of triumph”, give me a call because I want to make sure I plug in my surge suppressor first. Okay. Love you guys.
 
 [01:24:04] Art Bell:  
 All right, thank you. So he's worried about the appliances there in Kansas City. Is there a way you can somehow protect the local area of the power grid that next time you do this, Michael?
@@ -3114,7 +3120,19 @@ Oh, Madison, Wisconsin. Yes, Mike.
 And, well, one quick question and then a longer one. Does your Milwaukee station - is that going to carry you all the way to the end of the program because they chop you off for an hour here?
 
 [02:12:58] Art Bell:  
-Well, it's a matter of time zones, Mike. In other words, the program here on the Pacific Coast goes until 4:00 a.m. There it would be 6, and most radio stations begin their, you know, their morning shows, right? Wake-up shows around 5. Yeah. So that's what happens.
+Well, it's a matter of time zones, Mike. In other words, the program here on the Pacific Coast goes until 4:00 a.m. There it would be 6, and most radio stations begin their, you know, their morning shows,
+
+[02:13:12] Caller 24 (Mike):  
+Right.
+
+[02:13:12] Art Bell:  
+Wake-up shows around 5.
+
+[02:13:14] Caller 24 (Mike):  
+Yeah.
+
+[02:13:14] Art Bell:  
+So that's what happens.
 
 [02:13:16] Caller 24 (Mike):  
 Yeah, it's kind of sad because we never, you know, I never know what's going on for that final period of time and well, irrelevant.

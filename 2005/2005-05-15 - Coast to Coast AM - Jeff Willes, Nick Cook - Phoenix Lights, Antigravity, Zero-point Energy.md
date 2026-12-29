@@ -436,10 +436,16 @@ And then, if it is a United States in coalition with an outside source is runnin
 I can't either, but I can tell you this much. Quite obviously, what have you seen the video yet?
 
 [00:34:07] Caller 4 (Scott):  
-I've seen not the one you're talking about.
+I've seen not the one you're talking about, but I've seen-
 
 [00:34:09] Art Bell:  
-But you've seen the original one, huh? Well, I don't have the answer as to why Phoenix, but there's nothing hooked up about it. Clearly, it's the real McCoy, such as a UFO is a real McCoy. I mean, it's really beyond easy explanation.
+But you've seen the original one, huh?
+
+[00:34:11] Caller 4 (Scott):  
+Well-
+
+[00:34:11] Art Bell:  
+Um, I don't have the answer as to why Phoenix, but there's nothing hoked up about it. Clearly, it's the real McCoy, such as a UFO is a real McCoy. I mean, it's really beyond easy explanation.
 
 [00:34:24] Caller 4 (Scott):  
 Well, how about being a ham radio operator like yourself? You know about atmospheric conditions. You know about the ionization, could it be very much? You were talking about Tesla. I read the Tesla's autobiography. He believes that electricity does exist in the air somehow. That's it.
@@ -787,7 +793,13 @@ And the larger the mass, the larger the amount of gravity.
 Absolutely, but actually, that's a pretty simplistic explanation. What is the fundamental root cause of that underlying pull?
 
 [01:00:45] Art Bell:  
-Right? I'm not sure it's explained at all by suggesting it's simply mass. Obviously, I think scientifically it can be related to mass, but that doesn't mean the mass itself is the underlying engine or reason.
+Right.
+
+[01:00:45] Nick Cook:  
+Now-
+
+[01:00:45] Art Bell:  
+I'm not sure it's explained at all by suggesting it's simply mass. Obviously, I think scientifically it can be related to mass, but that doesn't mean the mass itself is the underlying engine or reason.
 
 [01:01:00] Nick Cook:  
 Absolutely. Well, of course, if you talk to the zero-point energy proponents, they will say that it is the mass's movement through the zero-point energy field that induces a reaction from the field, which triggers in the mass in the atomic weight of the mass a gravitational force.

@@ -458,13 +458,19 @@ The well, there are creatures throughout the whole room, around every table. The
 Color? Any color to the skin?
 
 [00:33:42] Phillip H. Krapf:  
-Color was. I thought I saw a kind of a multiracial color between some of them, grayish, white, grayish white.
+Color was. I thought I saw a kind of a multiracial color between some of them, grayish, white.
 
-[00:33:54] Art Bell:  
-Well, so in other words, shades of gray. You thought you were seeing a multicultural force of some sort.
+[00:33:56] Art Bell:  
+Grayish white.
 
-[00:34:03] Phillip H. Krapf:  
-Some were kind of grayish, and others seemed to have like a muted tan, but they all seemed to have also a slight greenish tint. And they were, as I say, about five foot two to five foot four. No body hair that I could discern. The eyes were slanted, and the eyes were not very large; they were kind of slits. Although I could see the eyes, the nose was almost nonexistent. A couple of black dots for nostrils.
+[00:33:57] Phillip H. Krapf:  
+Well,
+
+[00:33:58] Art Bell:  
+So in other words, shades of gray. You thought you were seeing a multicultural force of some sort.
+
+[00:34:02] Phillip H. Krapf:  
+Yeah. Some were kind of grayish, and others seemed to have like a muted tan, but they all seemed to have also a slight greenish tint. And they were, as I say, about five foot two to five foot four. No body hair that I could discern. The eyes were slanted, and the eyes were not very large; they were kind of slits. Although I could see the eyes, the nose was almost nonexistent. A couple of black dots for nostrils.
 
 [00:34:41] Art Bell:  
 Not the typical gray.

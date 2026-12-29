@@ -198,7 +198,13 @@ Nature went against them. Nature magazine, Science went against them. The New Yo
 Subsequent to that, an excellent MIT graduate, Dr. Mitchell Swartz, now of Jet Energy Technology, another cold fusion company in the Massachusetts area, examined it in greater detail and found that the shifting and the fudging was even more egregious than I thought. Basically, they had suppressed evidence. Now, if they had, this did not prove cold fusion. This did not prove it. You could not prove cold fusion by one experiment, but if you had the results that they had, and they absolutely had these results in the summer of 1989, of course they had collected it in the spring of 1989. You would have been duty bound to the world to show this evidence. Of course, say, look, there it is. Bare minimum, they would have had to do the experiment over again to either get rid of that, to say, well, it was a little mistake on our part, or that there really was something there. But instead, defending their position of as a $30-million-a-year recipient of funds from the federal government to do hot fusion, that is, to mimic the stars with thermonuclear reactions inside a high magnetic field. They wanted to preserve the status quo, and they did just that.
 
 [00:32:44] Art Bell:  
-Oh my God! You're telling me that to preserve it always comes down to money, doesn't it? To preserve their funding, their for a continuation into a look at hot fusion, which is a very expensive area, expensive hard process. They looked at this simple process, and your word fudged the results. Yep. To murder cold fusion in its cradle.
+Oh my God! You're telling me that to preserve it always comes down to money, doesn't it? To preserve their funding, their for a continuation into a look at hot fusion, which is a very expensive area, expensive hard process. They looked at this simple process, and your word fudged the results.
+
+[00:33:09] Eugene Mallove:  
+Yep.
+
+[00:33:10] Art Bell:  
+To murder cold fusion in its cradle.
 
 [00:33:14] Eugene Mallove:  
 Yes, and it's even worse than that, actually, because prior to that, prior to the disaster of fudging data in the summer of '89, and by the way, publishing it in a journal that was edited by a man who was working under one of the hot fusion laboratory people-that is, under the director of the hot fusion laboratory at MIT-talk about peer review. You know, having sort of pressure put on, there would be no question that this data was going to be published and certified as some sort of peer-reviewed piece of work. You know, it was just incredible. But what they did in the in earlier in the spring of '89 was to tell one of the major newspapers in Boston that they had found Evidence of fraudulent activity on the part of Pons and Fleischmann, and this is what happened.
@@ -740,7 +746,13 @@ Oh, I have it all the way off.
 All right. Go ahead. Do you have a question?
 
 [01:23:53] Caller 1:  
-Just blown away by the subject. Unbelievable effect on world economics and structure. The wealth, power, military. You got it. If the doctor has a chance to respond to a couple of these different topics at some point later on, maybe.
+Just blown away by the subject. Unbelievable effect on world economics and structure. The wealth, power, military.
+
+[01:23:58] Eugene Mallove:  
+You got it.
+
+[01:23:58] Caller 1:  
+If the doctor has a chance to respond to a couple of these different topics at some point later on, maybe.
 
 [01:24:04] Eugene Mallove:  
 Sure.
@@ -2687,13 +2699,19 @@ Yes.
 Contaminated with MTBE.
 
 [03:14:24] Art Bell:  
-Yes, we're aware of it. You are. Yes, indeed.
+Yes, we're aware of it.
+
+[03:14:26] Caller 33:  
+You are.
+
+[03:14:27] Art Bell:  
+Yes, indeed.
 
 [03:14:28] Caller 33:  
-Yeah.
+Yeah. This Lake Tahoe, you know, that's sort of a-
 
-[03:14:29] Art Bell:  
-This Lake Tahoe, you know, that's sort of a big lake.
+[03:14:32] Art Bell:  
+Big lake?
 
 [03:14:33] Caller 33:  
 Yeah.

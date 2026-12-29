@@ -1531,7 +1531,13 @@ No.
 No.
 
 [01:48:26] Art Bell:  
-Why do you think that? Well, I'll tell you what. Yep. Hold on to that answer. We're here at the bottom of the hour, so hold on to that answer. It's a good hook, and we'll be right back. In other words, why wouldn't a big bank be human enough to send some nice guy out? And I mean, that is all that Patrick is asking-that that somebody show a little human kindness from a bank.
+Why do you think that i- Well, I'll tell you what.
+
+[01:48:28] Patrick Combs:  
+Yep.
+
+[01:48:28] Art Bell:  
+Ho- hold on to that answer. We're here at the bottom of the hour, so hold on to that answer. It's a good hook, and we'll be right back. In other words, why wouldn't a big bank be human enough to send some nice guy out? And I mean, that is all that Patrick is asking-that that somebody show a little human kindness from a bank.
 
 [01:50:07] Art Bell:  
 It is the case of Patrick Combs that we talk. Patrick, young man in San Francisco, holder at the moment of about $95,000 or so of first interstates money. Guess it's their money. Might be Patrick's money. I don't know. That's what we're talking about. A couple of faxes of support, Hi Art. I'm tired of the banks charging us more and more fees with less service. ATMs cost banks less than tellers, but fees keep going up and we keep losing tellers. Banks are really giving it to us. You know what I mean. And I'm glad they are getting a little of their own medicine back. Signed, Ray.
@@ -2056,7 +2062,7 @@ Okay.
 Would you like to have quite a bit of more information on Vendyl, Indiana Jones?
 
 [02:20:39] Art Bell:  
-Well, what can you tell us? He is. He's the archaeologist who's doing the digging.
+Well, what can you tell us? He is. He's the archaeologist who's doing the dig.
 
 [02:20:43] Caller 23 (Herr Wilhelm):  
 I'm well familiar with him. I'm a contributor to his work.

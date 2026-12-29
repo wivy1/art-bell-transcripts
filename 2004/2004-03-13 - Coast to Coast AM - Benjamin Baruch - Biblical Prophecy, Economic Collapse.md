@@ -329,7 +329,13 @@ And I was in communication with a crop circle researcher named Paul Vigay, and I
 Well, they were pulling musical frequencies out of these crop circle formations that were located over water,
 
 [00:33:00] Art Bell:  
-Everything has a vibratory rate. That's certainly true. Yeah. And but the thing about dowsing that I'm curious about is there's also then got to be some connection to the mind of the dowser from all of this, does there not?
+Everything has a vibratory rate. That's certainly true.
+
+[00:33:04] Caller 7:  
+Yeah.
+
+[00:33:05] Art Bell:  
+And but the thing about dowsing that I'm curious about is there's also then got to be some connection to the mind of the dowser from all of this, does there not?
 
 [00:33:16] Caller 7:  
 I can't answer that question. I'm not a dowser, and I don't know. I would, I would assume that a sensitivity to it.
@@ -2294,7 +2300,13 @@ Well, my yeah, but my point is, is we're spending all of this money on weapons o
 All right. Well, you're okay, ma'am.
 
 [02:16:52] Caller 12:  
-The point is, is that my I'll finish here. Please. The most important point is that nobody's talking about nine eleven. Nobody's talking about Buzzy Krongard and the put options, and that is, I mean, there are so many facts out there that I mean, why do we believe this theory? I mean, they were going into Afghanistan in the summer time.
+Yeah, the point is, is that my- I'll finish here.
+
+[02:16:55] Art Bell:  
+Please.
+
+[02:16:55] Caller 12:  
+The most important point is that nobody's talking about nine eleven. Nobody's talking about Buzzy Krongard and the put options, and that is, I mean, there are so many facts out there that I mean, why do we believe this theory? I mean, they were going into Afghanistan in the summer time.
 
 [02:17:13] Art Bell:  
 What theory?

@@ -656,10 +656,10 @@ Right.
 Okay. Now the streaks correspond to missing teeth in the comb because the little array elements are not equally sensitive.
 
 [00:47:15] Art Bell:  
-I see.
+I see. Okay.
 
 [00:47:16] Richard C. Hoagland:  
-Okay. It's like a cottage industry, and each of these things is unique. So, no two CCD cameras with a line scan mode in the world will give you the same pattern of streaks.
+It's like a cottage industry, and each of these things is unique. So, no two CCD cameras with a line scan mode in the world will give you the same pattern of streaks.
 
 [00:47:27] Art Bell:  
 Okay.

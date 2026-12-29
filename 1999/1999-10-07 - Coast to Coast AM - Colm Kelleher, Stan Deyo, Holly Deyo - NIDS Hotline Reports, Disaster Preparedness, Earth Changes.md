@@ -2124,7 +2124,13 @@ Okay. Well, that answers that. Art, everybody's talking about martial law. I don
 Oh, I know. I know, and they really have to be, sir. You know, I mean, there has to be the ability of our government to control a population in a desperate situation. The only question is whether they're going to use this power for some nefarious purpose, not whether it ought to be there. It ought to be there, but I realize the opportunity it presents to those who would pervert what they always do.
 
 [02:45:59] Caller 9 (Dave):  
-Well, you know, the other I understand what you're saying there, and I agree they have to have some kind of order. But the thing about this, you know, everybody's talking about U.S. troops being on coming out in the streets, but it's not going to be just U.S. troops.
+Well, you know, the other I understand what you're saying there, and I agree they have to have some kind of order. But the thing about this, you know, everybody's talking about U.S. troops being on- coming out in the streets,
+
+[02:46:12] Art Bell:  
+Mm-hmm.
+
+[02:46:13] Caller 9 (Dave):  
+but it's not going to be just U.S. troops.
 
 [02:46:16] Art Bell:  
 Look at what happens, sir. To for example, areas that are hit by large hurricanes in Florida and Texas and Louisiana and so on and so on. Inevitably, after about two or three days, the people are angry because the government was there. They say ill prepared for this emergency. So the government gets it both ways. They get yelled at because they're not prepared and they don't move fast enough. And so imagine if there was a giant catastrophe, how angry people would be if there was no help, no control, and people were running amok.

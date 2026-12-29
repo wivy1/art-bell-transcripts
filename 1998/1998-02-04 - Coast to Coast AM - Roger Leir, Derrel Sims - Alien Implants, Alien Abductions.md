@@ -434,7 +434,7 @@ I think that is what is suggestive here, based on the stories and based on the p
 Now, did these two women both have? I'm sorry, the woman and the man. Did they both have these scoop marks?
 
 [00:37:04] Derrel Sims:  
-No, they don't show the scoop marks. The lady has, but I didn't notice any on Pat. You could take a very small sample from anyone, anywhere, and culture it, and have this sort of thing. You wouldn't have to have a scoop mark per se, but many of the abductees, including myself, have them. And the only difference in me is I remember how I got mine when I was four years old.
+No, they, they don't show the scoop marks. The lady, the lady has, but I didn't notice any on Pat. You could take a very small sample from anyone, anywhere, and culture it, and have this sort of thing. You wouldn't have to have a scoop mark per se, but many of the abductees, including myself, have them. And the only difference in me is I remember how I got mine when I was four years old.
 
 [00:37:29] Art Bell:  
 Do we have the ability, Doctor Leir, to duplicate what has just been described? In other words, could you take a foreign body and so coat it with the results that we've just heard?
@@ -693,10 +693,10 @@ Yes,
 Hanging onto the bottom. That's a portion of the membrane. That's living tissue, or once living tissue.
 
 [00:52:14] Art Bell:  
-How much? You've said that surrounding these objects, there was a virtual neural network that built up. Or I'm not a doctor. You've got to help me out here. But that there was a. Yeah.
+How much? You've said that surrounding these objects, there was a virtual neural network that built up. Or I'm not a doctor. You've got to help me out here. But that there was a-
 
 [00:52:30] Roger Leir:  
-There is little nerve end organs called proprioceptors. Those are the little things are that if you know you put your finger on a hot stove, your hand jerks away, but or your finger jerks away before you fry your finger.
+Yeah, there, there is little nerve end organs called proprioceptors. Those are the little things, Art, that if you know you put your finger on a hot stove, your hand jerks away, but or your finger jerks away before you fry your finger.
 
 [00:52:47] Art Bell:  
 Of course.

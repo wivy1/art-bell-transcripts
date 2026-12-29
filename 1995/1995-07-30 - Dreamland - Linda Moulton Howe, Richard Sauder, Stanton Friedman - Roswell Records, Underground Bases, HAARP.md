@@ -845,7 +845,19 @@ Listen, you guys are talking about subjects here, and as the government, you're 
 So who cares?
 
 [01:17:45] Caller 3:  
-Well, you've heard something called the First Amendment. You don't want people to hear about what's going on because if you spill the beans, there's going to be a big thing here.
+Well-
+
+[01:17:45] Richard Sauder:  
+You ever heard something called the First Amendment?
+
+[01:17:48] Caller 3:  
+You don't want-
+
+[01:17:48] Richard Sauder:  
+I'll read it to you if you'd like.
+
+[01:17:49] Caller 3:  
+People to hear about what's going on because if you spill the beans, there's going to be a big thing here.
 
 [01:17:55] Art Bell:  
 Well, so who cares? I mean, if as Richard just pointed out, there is this thing called the First Amendment, and we can talk about and explore areas and will on this program exactly like this. If some beans get spilled, then too bad.

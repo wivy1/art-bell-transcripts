@@ -1695,7 +1695,13 @@ Hi, Mike Phoenix.
 Ah, yes, sir.
 
 [01:09:11] Caller 13 (Mike):  
-I just I'm watching Species, the climax Species here. Oh. You know?
+I just- I'm watching Species, the climax of Species here. It's-
+
+[01:09:16] Art Bell:  
+Oh.
+
+[01:09:17] Caller 13 (Mike):  
+You know?
 
 [01:09:18] Art Bell:  
 I haven't seen it yet. I'm dying to see it.

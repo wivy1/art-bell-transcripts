@@ -822,7 +822,13 @@ I know. Except it doesn't have any of the negativity.
 In other words, you've got the perfect job.
 
 [01:18:25] Sylvia Browne:  
-Yeah. There are people that are doing orientation work, and there's people that are doing gardening, whatever. There seems to be different levels of not acceleration, or like we think here. We always think with our finite mind. Oh, I'm better than you because I'm doing this. No, no. It's like we're constantly enveloped with this overwhelming desire to know more about the God, the infinite, the creative processes. It just goes on and on and on. Except there seems to be such a sense of joy, such a sense of euphoria there.
+Yeah. There are people that are doing orientation work, and there's people that are doing gardening, whatever. There seems to be different levels of not acceleration, or like we think here. We always think with our finite mind. Oh, I'm better than you because I'm doing this. No, no.
+
+[01:18:44] Art Bell:  
+Uh-huh.
+
+[01:18:44] Sylvia Browne:  
+It's like we're constantly enveloped with this overwhelming desire to know more about the God, the infinite, the creative processes. It just goes on and on and on. Except there seems to be such a sense of joy, such a sense of euphoria there.
 
 [01:19:05] Art Bell:  
 Mm hmm. I had one OBE in my life, Sylvia, uninvited.
@@ -3505,7 +3511,13 @@ All right, we'll hold it there. I know, Sylvia, you're doing what you do. I'm tr
 I know, and it's just an automatic response.
 
 [04:35:32] Art Bell:  
-Automatic response. That's right. I understand. First-time caller line. You're on the air with Sylvia Browne. Hello.
+Automatic response. That's right.
+
+[04:35:34] Sylvia Browne:  
+Mm-hmm.
+
+[04:35:34] Art Bell:  
+I understand. First-time caller line. You're on the air with Sylvia Browne. Hello.
 
 [04:35:38] Caller 31:  
 Yes. Good morning, Mr. Bell.

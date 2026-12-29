@@ -992,13 +992,19 @@ Did you call him and say, "Hey, I've got a bone to pick with you,"
 And I've got a gun too?
 
 [00:51:11] Art Bell:  
-Yeah, and I've got a gun now too. Yeah,
+Yeah, and I've got a gun now too.
 
 [00:51:12] Candice DeLong:  
-The playing field is equal.
+Yeah, the playing field is equal.
 
 [00:51:14] Art Bell:  
-Women in the FBI probably even at the time you went in, still, I imagine engendered a whole lot of scowls and winks and probably unhappiness among the maleness in the FBI. Right?
+Women in the FBI probably even at the time you went in, still, I imagine engendered a whole lot of scowls and winks and
+
+[00:51:28] Candice DeLong:  
+Mm-hmm.
+
+[00:51:29] Art Bell:  
+Probably unhappiness among the maleness in the FBI. Right?
 
 [00:51:32] Candice DeLong:  
 Unhappiness, that's an interesting word for it. Yes, we were considered, I think, unwelcome gatecrashers by many at the academy. At the academy back once I got into a field division, sometimes by supervisors, sometimes by colleagues and peers, sometimes by instructors. But for the most part, you know, most of the guys were pretty cool with women. But you know, of course, it only takes one person to make you miserable.
@@ -2153,13 +2159,31 @@ I think well, it's you know, it's it started in the early '80s when the FBI star
 There are also sexier crimes for the FBI too, if truth be told, right?
 
 [01:57:10] Candice DeLong:  
-Oh sure, yeah, absolutely. You know, and much more difficult to solve.
+Oh sure.
+
+[01:57:11] Art Bell:  
+Yeah.
+
+[01:57:11] Candice DeLong:  
+Absolutely.
+
+[01:57:12] Art Bell:  
+All right.
+
+[01:57:12] Candice DeLong:  
+You know, and much more difficult to solve.
 
 [01:57:14] Art Bell:  
-Yeah, of course. So, how much do you know about serial killers?
+Yeah, of course. Of course. So, how much do you know about serial killers?
 
 [01:57:22] Candice DeLong:  
-Well, probably more than the average person, because I've spent I've had a tremendous amount of training from the Behavioral Science Unit, and I read everything I can get my hands on, and was involved in a number of cases that involved serial killers. And one particular story I have in my book called "The Bad Guy." It's about a notorious serial killer in Illinois who killed women and children.
+Well, probably more than the average person,
+
+[01:57:24] Art Bell:  
+I bet.
+
+[01:57:24] Candice DeLong:  
+Because I've spent I've had a tremendous amount of training from the Behavioral Science Unit, and I read everything I can get my hands on, and was involved in a number of cases that involved serial killers. And one particular story I have in my book called "The Bad Guy." It's about a notorious serial killer in Illinois who killed women and children.
 
 [01:57:49] Art Bell:  
 They're almost always guys, right?

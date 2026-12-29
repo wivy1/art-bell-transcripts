@@ -665,7 +665,13 @@ It is doing all that.
 I'm here to tell you, Whitley. I've been a ham operator all my life. I've watched the sun up cycles, down cycles, up cycles. I've been with it all the way. I study it, and there's never, never Whitley. Not in our history keeping of what the sun has done. Has it done what it's doing now? No way. We're Whitley. We're at solar maximum now. We're at numbers. Indexes at 330. I saw the A count at 180 yesterday. Now, these kind of numbers are beyond even what you might get during a solar max, and we're getting it now. Years down line, I'm telling you, it's not years down line.
 
 [00:49:16] Whitley Strieber:  
-And you know the monthly graph of solar activity is going to take a huge jump up in October, completely out of the scale. It isn't. It isn't something that's understood either, really.
+And you know the monthly graph of solar activity is going to take a huge jump up in October, completely
+
+[00:49:26] Art Bell:  
+Oh, yeah.
+
+[00:49:26] Whitley Strieber:  
+out of the scale. It isn't. It isn't something that's understood either, really.
 
 [00:49:34] Art Bell:  
 Maybe this is the October surprise.
@@ -959,10 +965,22 @@ They mean a lot to me.
 Why?
 
 [01:02:59] Whitley Strieber:  
-Well, I think that there is something very predatory about the close encounter experience. Oh, not necessarily an all bad experience, but it's very predatory quality to it. And I think that my first two novels that I wrote, The Wolfen, these brilliant gray creatures that kind of travel in packs and are smarter than human beings, and it's really a description of the gray.
+Well, I think that there is something very predatory about the close encounter experience. Oh, not necessarily an all bad experience, but it's very predatory quality to it. And I think that my first two novels that I wrote, The Wolfen, these brilliant gray creatures that kind of travel in packs and are
+
+[01:03:20] Art Bell:  
+Yes.
+
+[01:03:20] Whitley Strieber:  
+smarter than human beings, and it's really a description of the grays.
 
 [01:03:25] Art Bell:  
-It's obvious that you're fascinated with the whole subject.
+It's obvious
+
+[01:03:26] Whitley Strieber:  
+Yeah.
+
+[01:03:26] Art Bell:  
+that you're fascinated with the whole subject.
 
 [01:03:29] Whitley Strieber:  
 And the vampires, my vampires, are the blonds.
@@ -2192,10 +2210,10 @@ Right.
 And then Bill Mallow, brilliant scientist, an impeccable reputation, one of the great leading material scientists of the world, is at Southwest Research Institute, superb equipment, contacts out the bazoo, and he'll do anything we ask, despite the fact that the director of Southwest says to him, our CIA client takes a dim view of this UFO research, and he gives us superb help. Analyzes implants for Doctor Roger Leir, even put me in a signals acquisition laboratory to try to get a signal out of this little bugger in my ear. It was a wonderful man. Another one, Jim Furing, works with Roger Leir, a brilliant man, a tremendous scientific reputation. Both of these men dead within three months of each other. One with a cancer of the pancreas that came out of nowhere. The other, Bill Mallow, with two different kinds of leukemia at the same time. No doctor, the doctors never seen anything like it before.
 
 [02:29:14] Art Bell:  
-All right.
+All right. Well, I'm just saying that, and a lot more, and there's-
 
-[02:29:14] Whitley Strieber:  
-Well, I'm just saying that, and a lot more, and it goes on.
+[02:29:17] Whitley Strieber:  
+And it goes on.
 
 [02:29:18] Art Bell:  
 There's a lot of talk going on, Whitley. A lot of talk, kind of private right now, but there's a lot of it. All right, from the High Desert, my guest is Whitley Strieber. We will go to phones when we get back. This, of course, in the nighttime, is Coast to Coast AM. Proud to be here. I'm Art Bell.

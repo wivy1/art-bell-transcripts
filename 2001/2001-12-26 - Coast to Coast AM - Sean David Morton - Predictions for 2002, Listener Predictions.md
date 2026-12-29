@@ -1318,7 +1318,13 @@ Now, look, I understand. Before you get off on that, I understand. Really, I do.
 Yeah.
 
 [01:32:40] Art Bell:  
-Right. Right. Well, right now, the propaganda is saying that you know, after the last tape was released and Osama was talking about, joking about you know, some of the hijackers not even knowing what they were doing until they got blown up when they hit the buildings and that sort of thing. It looked like the absolute smoking gun in the news I began to get might be propaganda. Was that even the Muslim world was pretty well disgusted with Bin Laden, and so how do you get from there to a war? You know, a war between religions, really.
+Right?
+
+[01:32:40] Sean David Morton:  
+Right.
+
+[01:32:42] Art Bell:  
+Well, right now, the propaganda is saying that you know, after the last tape was released and Osama was talking about, joking about you know, some of the hijackers not even knowing what they were doing until they got blown up when they hit the buildings and that sort of thing. It looked like the absolute smoking gun in the news I began to get might be propaganda. Was that even the Muslim world was pretty well disgusted with Bin Laden, and so how do you get from there to a war? You know, a war between religions, really.
 
 [01:33:21] Sean David Morton:  
 I just know that it happens. The only other thing that I can think of would be.

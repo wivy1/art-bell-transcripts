@@ -1127,7 +1127,19 @@ Yeah, yeah. So it was widely seen. There's no question about that. And people we
 Either scared or
 
 [01:17:45] Art Bell:  
-Both. No. Well, a few scared, most angry because you know I've got a fairly educated audience in the field of ufology and they were insulted. They were insulted. On the one hand, it was said to be eight-millimeter film, and on the other, we've got credits at the end showing the whole thing was acted, and we've got a presentation that suggests that it's a real presentation.
+Both. No. Well, a few scared, most angry because you know I've got a fairly educated audience in the-
+
+[01:17:52] Stanton Friedman:  
+Yep.
+
+[01:17:52] Art Bell:  
+Field of ufology, and-
+
+[01:17:54] Stanton Friedman:  
+That's for sure.
+
+[01:17:55] Art Bell:  
+And they were insulted. They were insulted. On the one hand, it was said to be eight-millimeter home film, and on the other, we've got credits at the end showing the whole thing was acted, and we've got a presentation that suggests that it's a real presentation.
 
 [01:18:11] Stanton Friedman:  
 Oh yes, I understand. The sheriff's department up in Lake County, Minnesota, got loads of calls and knew nothing about this family.

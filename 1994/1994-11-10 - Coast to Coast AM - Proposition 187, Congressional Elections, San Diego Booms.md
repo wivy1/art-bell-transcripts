@@ -1275,7 +1275,13 @@ How you doing?
 Land of the Sonic Super Killer.
 
 [01:21:38] Caller 21 (John Vasquez):  
-Yeah, some. It was kind of a roaring sound, really unusual. Roar. Yeah, it sounded roar like a roar.
+Yeah, some. It was kind of a roaring sound, really unusual.
+
+[01:21:46] Art Bell:  
+Roar.
+
+[01:21:46] Caller 21 (John Vasquez):  
+Yeah, it sounded roar- like a roar.
 
 [01:21:48] Art Bell:  
 Well, a lot of people said they felt it without hearing it.
@@ -1428,13 +1434,25 @@ Oh, fireworks, I would say, eh?
 Just about. We're really pleased, of course, and you know there've been so many there's so many things that have been going on here in Spokane that are responsible for what's happened here, and we're really thankful for all of the help that we've gotten. A local group sprouted up called Defoliate Congress.
 
 [01:25:25] Art Bell:  
-That's right.
+That's right. That's right.
 
-[01:25:25] Caller 23:  
-That's right. And without them, none of this would be possible here.
+[01:25:26] Caller 23:  
+And without them, none of this would be possible here.
 
 [01:25:29] Art Bell:  
-Well, and the word was spread basically through talk radio and other grassroots levels as well. But talk radio, I'll tell you what, really, no wonder they were thinking about coming after us, it really has begun to have an effect.
+Well, and the word was spread basically through talk radio and other
+
+[01:25:34] Caller 23:  
+That's right.
+
+[01:25:34] Art Bell:  
+grassroots levels as well. But
+
+[01:25:36] Caller 23:  
+Yes.
+
+[01:25:36] Art Bell:  
+talk radio, I'll tell you what, really, no wonder they were thinking about coming after us, it really has begun to have an effect.
 
 [01:25:41] Caller 23:  
 Yes, and the NRA was helpful. There were many other groups: the Christian Coalition, the Citizens Taxpayers Alliance, and of course, as you say, talk radio. One of our local hosts here, Todd Herman, who you've had on your show.
@@ -1696,7 +1714,7 @@ Oh yeah.
 Ah. We had one Republican and eight Democrats, and now we've got seven Republicans and two Democrats. The biggest swing of any state in the country.
 
 [01:41:49] Art Bell:  
-I know- Oh, it's a- that's what I've been continually saying. It's a revolution in Washington.
+I know, it's a- Oh, it's a- that's what I've been continually saying. It's a revolution in Washington.
 
 [01:41:55] Caller 28 (Mark):  
 It is. You know, years ago, when there were 48 states, they used to call it the 47 states and the Soviet of Washington. You remember that?
@@ -3537,7 +3555,13 @@ For him?
 Yes. Oh, yes.
 
 [03:02:26] Caller 56 (Michael):  
-Okay. Number two. What is the-your incidental music? You know, the one that sounds like the pipe organ?
+Okay. Number two.
+
+[03:02:29] Art Bell:  
+Hmm?
+
+[03:02:30] Caller 56 (Michael):  
+What is the-your incidental music? You know, the one that sounds like the pipe organ?
 
 [03:02:39] Art Bell:  
 No, no, I'm sorry, I don't.
@@ -3764,13 +3788,13 @@ And the Republicans would be well advised to take the contract of this ten point
 That's true.
 
 [03:10:05] Caller 58 (Don):  
-That's the first item. Third item: the 187 thing apparently passed 60 to 40. How-
+That's the first item. Third item: the 187 thing apparently passed 60 to 40.
 
-[03:10:16] Art Bell:  
-About 59? Yeah, or-
+[03:10:17] Art Bell:  
+How about 59? Yeah.
 
-[03:10:18] Caller 58 (Don):  
-50\. And-but yet there's going to be, I guess, a recount between Feinstein and Huffington.
+[03:10:19] Caller 58 (Don):  
+Or 50. And-but yet there's going to be, I guess, a recount between Feinstein and Huffington.
 
 [03:10:23] Art Bell:  
 That's true.

@@ -838,10 +838,10 @@ Not not fathers and mothers, but cousins.
 Cousins. But I would add this: when we're going to talk now about our cosmic cousins, which the Gnostics said were of two types-a reptilian type and a an embryo type. We have to bear in mind that the Gnostics were very explicit about the behavior of our cousins.
 
 [01:19:23] Art Bell:  
-What did they say? These archons did. Did they abduct people? Did they do? Indeed,
+What did they say these archons did? Did they abduct people? Did they do-
 
-[01:19:30] John Lash:  
-Indeed. As a matter of fact,
+[01:19:29] John Lash:  
+Indeed. Indeed. As a matter of fact,
 
 [01:19:32] Art Bell:  
 Oh, I'll be damned.

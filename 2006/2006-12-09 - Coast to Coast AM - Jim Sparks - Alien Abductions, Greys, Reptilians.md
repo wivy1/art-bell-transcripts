@@ -288,7 +288,19 @@ We have 22.
 22 cats. And they're all they're all fixed. They're all neutered, and they're just a lovely little family here.
 
 [00:35:05] Art Bell:  
-Yeah. My question is, with 22, you better neuter them because let's see, you could probably have about 110 in just no time at all. Turn your back, and there'd be 110.
+Yeah.
+
+[00:35:06] Caller 5 (Charlie):  
+My question is-
+
+[00:35:06] Art Bell:  
+Well, with 22, you better neuter them because let's see, you could probably have about 110
+
+[00:35:11] Caller 5 (Charlie):  
+Oh yeah.
+
+[00:35:11] Art Bell:  
+in just no time at all. Turn your back, and there'd be 110.
 
 [00:35:14] Caller 5 (Charlie):  
 I don't want that. That's terrible.
@@ -536,7 +548,7 @@ How about business, Jim?
 It went in those early years. I had a buffer because I was the type that worked, you know, all the time-ten, twelve, fourteen, sixteen hours a day at what I was doing-and so I had a pretty good buffer, and so I was able to rely on that for several years afterwards. And then it went down, and then went back up, and then you know, as I adjusted to all of this, you know, things were a lot better.
 
 [01:06:45] Art Bell:  
-So this boot camp, Jim, was in order to get you to be absorbing large amounts of information very quickly. Is that what it was all about?
+Okay, so this boot camp, Jim, was in order to get you to be absorbing large amounts of information very quickly. Is that what it was all about?
 
 [01:06:55] Jim Sparks:  
 Well, as it turned out, that's just one of the things. And but the reward and punishment sessions were became a little more interesting, even though I was highly resistant for a long period of time. But then the rewards would be things like they would answer a question. So if I cooperated, after the letter A came the letter B, and I just couldn't believe it. It was weeks or a month or more before I even. That's how resistant I was to not cooperating. To where you finally went to the letter B, then it went to letter C, all the way through, no Qs and no Z's. Don't ask me why. And also a number system that was based on a six base and the symbols for all of that. And but I could at the end of if I cooperated and oh it got it started to get kind of cool because if I cooperated I got to go home faster that was one thing. Then I could ask a question and get an answer something they don't like. One thing about us humans is we just can't help ourselves. We're always going to ask questions. Who are you? Where you from? Why you're here? Why you just?
@@ -593,7 +605,13 @@ Well, yes, it is, and I mean, see, different types of ETs or extraterrestrials o
 All right, you moved from the punishment-reward phase where you were totally resisting and very, very obviously angry to a point where you began to cooperate with them. Is that fair?
 
 [01:13:02] Jim Sparks:  
-Because that's right. Because I knew I could always go home quicker, and that you call that part of the reward thing. So, you know, the more I cooperated, the faster it would get over with, and I can go home. So yes, that's fair.
+Because that's right. Because I knew I could always go home quicker, and that you call that part of the reward thing. So, you know, the more I cooperated, the faster it would get over with, and I can go home.
+
+[01:13:13] Art Bell:  
+Hmm.
+
+[01:13:13] Jim Sparks:  
+So yes, that's fair.
 
 [01:13:15] Art Bell:  
 How hard was it after an experience to make the transition? I mean, my God, every day you had to come back. You said it was happening two or three times a week. You had to come back, and there was your wife, there was your business. There was the real world, and you had to make the transition back to the real world. How hard was that?
@@ -1068,19 +1086,25 @@ Yes, you are.
 Because you they travel time like you would work a remote control. In fact, if you remind me, I can tell you an experience where I they returned me three minutes before I left, and I saw myself and I saw the sequence of everything, and it was fascinating. And I can tell you about being at the same place at the same time and what that's like, and how one sees the other and the other one doesn't, and that kind of stuff.
 
 [02:24:43] Art Bell:  
-Okay,
+Okay.
+
+[02:24:44] Jim Sparks:  
+But-
 
 [02:24:45] Art Bell:  
-But there's something else I want to quickly ask. You mentioned that the man-I think it was the man with the arm-that you became friends with this man, and you even gave us his name, right?
+But there's something else I want to quickly ask. You mentioned that the man-I think it was the man with the arm-that you became friends with this man,
+
+[02:24:53] Jim Sparks:  
+Yeah.
+
+[02:24:53] Art Bell:  
+and you even gave us his name, right?
 
 [02:24:56] Jim Sparks:  
-Sure,
-
-[02:24:57] Jim Sparks:  
-I did.
+Sure, I did.
 
 [02:24:58] Art Bell:  
-Is it what is this man now doing? Have you had interaction with this man aside?
+Uh-huh. Is it what is this man now doing? Have you had interaction with this man aside?
 
 [02:25:02] Jim Sparks:  
 Oh yeah, he's become a very close friend. He lives in Florida now.
@@ -1209,7 +1233,13 @@ Yeah,
 Yeah. I hope it is.
 
 [02:37:13] Art Bell:  
-All right, an obvious question, Jim, and a big one is, they're trying to help us. They've obviously, according to you, gone to our government and feel they've failed. They're going to ordinary people like you now.
+All right, an obvious question, Jim, and a big one is, they're trying to help us. They've obviously, according to you, gone to our government and feel they've failed.
+
+[02:37:23] Jim Sparks:  
+Yeah.
+
+[02:37:23] Art Bell:  
+They're going to ordinary people like you now.
 
 [02:37:26] Jim Sparks:  
 Yep, like yep yep.
@@ -1526,7 +1556,13 @@ Oh yes.
 But there is a plan for the first thing and foremost, an absolute must is the rainforest. The rainforest-that's the heart, the lungs. That's the only thing left. That's filtering, cleaning, so to speak. And I can get into that detail another time. And there's a way to preserve it. There's a way for the United States to get involved, the rest of the world, and there's a way for the military to be involved. There's a way for all the secret agencies to be involved.
 
 [03:08:51] Art Bell:  
-Jim, what's happening with our rainforest right now is that they built a road through it. Bad idea, because now the poor people-and you can't blame them, are burning the rainforest down. They're planting crops. They get exactly one year of crops, maybe two at the most. Then they've got to go further down the road, burn more of the rainforest. And my God, Jim, you can see it from satellites in orbit. You can see the rainforest burning. So
+Jim, what's happening with our rainforest right now is that they built a road through it. Bad idea, because now the poor people-and you can't blame them, are burning the rainforest down.
+
+[03:09:02] Jim Sparks:  
+That's right.
+
+[03:09:02] Art Bell:  
+They're planting crops. They get exactly one year of crops, maybe two at the most. Then they've got to go further down the road, burn more of the rainforest. And my God, Jim, you can see it from satellites in orbit. You can see the rainforest burning. So
 
 [03:09:18] Jim Sparks:  
 Here's what you do. I know we're running out of time. I didn't mean to cut you. I'm sorry. Did you finish the statement? Just to give a hint.

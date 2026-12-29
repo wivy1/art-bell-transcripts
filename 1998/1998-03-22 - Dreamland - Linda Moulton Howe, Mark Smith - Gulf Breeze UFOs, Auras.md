@@ -539,7 +539,13 @@ Right.
 Now, on the other hand, the people who usually can see these things are the ones who claim to be psychically attuned, claim to be gurus, and in fact, that is reasonable to understand that they are the ones because they are more spiritually in tune, so it makes sense that they would see it, and there thereby the whole thing grows a reputation of being sort of new agey.
 
 [00:48:08] Mark Smith:  
-Well, again, for thousands, for hundreds at least, if not thousands of years, they've been doing it in India, China, Tibet, you know, all those you know oriental type places. And in the West, we have relied so much on the machine, I guess, to do all the work for us. That I'm sure before there was any media at all, you know, a couple of thousand years ago, people were sitting around in the grass huts, and as you know, excuse the pun, an enlightened person walked by, you know, one's ribbing the other, going, "Hey, get a load of the aura on that one."
+Well, again, for thousands, for hundreds at least, if not thousands of years, they've been doing it in India, China, Tibet, you know, all those you know oriental type places. And in the West, we have relied so much on the machine, I guess, to do all the work for us. That I'm sure before there was any media at all, you know, a couple of thousand years ago, people were sitting around in the grass huts, and as you know, excuse the pun, an enlightened person walked by,
+
+[00:48:43] Art Bell:  
+Sure.
+
+[00:48:44] Mark Smith:  
+you know, one's ribbing the other, going, "Hey, get a load of the aura on that one."
 
 [00:48:47] Art Bell:  
 Well, look, America has taken a lot of humanity out of medicine. Period. There's no question about it.
@@ -1079,7 +1085,7 @@ Not by just looking at it, but you can by feeling the aura with your hands. That
 A logical follow-on.
 
 [01:43:35] Mark Smith:  
-I think so. But that's really where I want to take this ultimately is to the point where you can first see the aura field, then feel it, and that's how you do the healing is by literally running your hands through the aura field, feeling where there is disease. And after doing four basic exercises that I teach you in this book, coming up, the book coming up, you'll be able to. It's like flipping a light switch. You can change the polarity in the energy field of the person you're working on, and the body is then allowed to heal itself.
+I think so. But that's really where I want to take this ultimately is to the point where you can first see the auric field, then feel it, and that's how you do the healing is by literally running your hands through the auric field, feeling where there is disease. And after doing four basic exercises that I teach you in this book, coming up, the book coming up, you'll be able to. It's like flipping a light switch. You can change the polarity in the energy field of the person you're working on, and the body is then allowed to heal itself.
 
 [01:44:15] Art Bell:  
 All right, back to the phones. Wildcard line, you're on the air with Mark Smith. Good evening. Hello.

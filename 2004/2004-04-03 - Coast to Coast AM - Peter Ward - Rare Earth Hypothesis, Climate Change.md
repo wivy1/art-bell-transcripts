@@ -1302,7 +1302,19 @@ So, what are you saying?
 I don't see a lot of Chinese on it.
 
 [02:05:31] Art Bell:  
-Not yet, but the Chinese have plans. They're going to put their own up. In fact, they're going to the Chinese say they're going to the moon.
+Not yet, but the Chinese have plans.
+
+[02:05:34] Peter Ward:  
+Yep.
+
+[02:05:34] Art Bell:  
+They're going to put their own up.
+
+[02:05:35] Peter Ward:  
+Let's hope that's the case.
+
+[02:05:35] Art Bell:  
+In fact, they're going to- the Chinese say they're going to the moon.
 
 [02:05:38] Peter Ward:  
 That's exactly the point. Why all of a sudden there's this sort of renewed interest in going back to the moon. Oh, this is why NASA had a crash group of us try to put together scientific reasons to at least if they go take some scientists along because the Bush directive up till now is we're going to the moon and we may not have time to do any science as we go.
@@ -1865,8 +1877,8 @@ Yes.
 [02:42:35] Peter Ward:  
 But methane is also an even more effective greenhouse gas. Now, the big spooky concern for an awful lot of us are things called gas hydrates, which is frozen methane. It is methane that is frozen into soils in the Arctic and the Antarctic. How you can get a runaway greenhouse is if you warm up the atmosphere sufficient to allow the release of that frozen methane. It doesn't act as anything when it's frozen. It goes up into the atmosphere in 20 years. It converts to CO2, and you have a very much hotter climate. And this is the scariest scenario of global warming, as that we warm the planet warm enough that the Arctic regions get a temperature that releases the methane.
 
-[02:43:19] Art Bell:  
-Have you seen the pictures of the Arctic, Peter?
+[02:43:18] Art Bell:  
+Mm-hmm. Have you seen the pictures of the Arctic, Peter?
 
 [02:43:25] Peter Ward:  
 I've been in the Arctic.
@@ -2070,7 +2082,13 @@ Thank you, Art. As usual, I hope. I hope. Actually, get hold of Seth. Get us bot
 You know, I really would like to do that. And so, if you're up for that, actually, we'll do it. Does it get pretty good and heated when you and Seth are together?
 
 [02:51:21] Peter Ward:  
-It gets really heated. We're just going and going and going. When you hear us talk about binary star systems, why I think you can't have anything on a multiple star system, and on and on and on, etc.
+It gets really heated.
+
+[02:51:22] Art Bell:  
+It gets really heated.
+
+[02:51:23] Peter Ward:  
+We're just going and going and going. When you hear us talk about binary star systems, why I think you can't have anything on a multiple star system, and on and on and on, etc.
 
 [02:51:31] Art Bell:  
 Well, good. I'll work on exactly that. And you have a good night, Peter.

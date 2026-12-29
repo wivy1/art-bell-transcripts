@@ -476,7 +476,7 @@ Sure, I'd like to Federal Express you out the videotape as soon as possible.
 All right, thank you very, very much, Chuck. I appreciate the report.
 
 [01:11:12] Caller 1 (Chuck):  
-No problem.
+No problem, Art.
 
 [01:11:12] Art Bell:  
 He said in his fax, "The story is incredible. I have contrails. I think this story is going to top all others heard anywhere thus far." So, you know, people are waking up and they're going, "Holy smokes!" or something. And William, I don't know what you've got us into here, but you're beginning to get me into it. I'm beginning to see it for myself. And I guess we should tell people what we know in terms of what you have analyzed. Now they don't know what's in these things. I mean, are they just contrails, or do we now have some evidence that they're more than just contrails?
@@ -1303,7 +1303,13 @@ William?
 Yes, we can say that there is no possible way that an artificial cloud cover can be laid over the entire continental United States or even maintained over regions to hide military or other activity from photographic satellites. It's irrelevant anyway, since other satellites use radar imaging that is very precise and would look right through your cloud cover. So I'm not quite buying that one. People said, "What about these coronal mass ejections on the sun? Even as we talk tonight, we're having the biggest solar flares in recorded history. Huge things, gamma rays, X-rays, all heading towards the ionosphere that HAARP is messing with, trying to tear a hole in. Are they laying down a cloud cover to protect us from the rays of these solar explosions?" Well, sorry, the gamma and X-rays go right through the cloud cover. So I think we'll have to discard that notion as well. I can only hope that the Marines in San Francisco are not using live ammunition as they did in Texas.
 
 [02:47:07] Art Bell:  
-Texas, I know. It says on my website right now we keep track of this literally by the minute. Current solar X-ray activity is M-class flare, right now. So I pass that one on. First-time caller line, you're on the air with William Thomas.
+Texas, I know. It says on my website right now we keep track of this literally by the minute. Current solar X-ray activity is M-class flare, right now.
+
+[02:47:21] William Thomas:  
+Mm-hmm.
+
+[02:47:22] Art Bell:  
+So I pass that one on. First-time caller line, you're on the air with William Thomas.
 
 [02:47:28] Caller 6:  
 Good evening.

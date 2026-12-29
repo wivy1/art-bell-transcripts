@@ -1328,7 +1328,13 @@ You know they could. They was. They were powerless to help me, and and
 What brought what brought you two back together?
 
 [01:21:09] Travis Walton:  
-Well, I guess it was just time. Time, you know, we finally, you know, got together and ironed things out.
+Well, I guess it was just-
+
+[01:21:12] Mike Rogers:  
+Time.
+
+[01:21:12] Travis Walton:  
+Time, you know, we finally, you know, got together and ironed things out.
 
 [01:21:19] Art Bell:  
 All right, you both will enjoy this, I think. From Steve in Santa Barbara. Art, you know, with all the misquotes, false representations, and outright fabrications, I think it's time Philip Klass took a lie detector test. What do you two think about that?

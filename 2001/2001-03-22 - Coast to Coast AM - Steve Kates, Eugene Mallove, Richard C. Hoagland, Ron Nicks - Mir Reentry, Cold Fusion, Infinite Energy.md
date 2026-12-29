@@ -362,7 +362,19 @@ And 10,000. Okay, that's $10,000.
 It's billions. Billions and billions and billions of rubles to be sure.
 
 [00:53:40] Richard C. Hoagland:  
-Exactly. Right. And you see, Robert Heinlein, who is a you know obviously known to all the audience that is astronautically inclined, had a saying once. He said, "Once you're in Earth orbit, you're halfway to anywhere." Yep. It is priceless to put things in orbit. That's right. It is despicable to let them come back to Earth.
+Exactly. Right. And you see, Robert Heinlein, who is a you know obviously known to all the audience that is astronautically inclined, had a saying once. He said, "Once you're in Earth orbit, you're halfway to anywhere."
+
+[00:53:53] Eugene Mallove:  
+Yep.
+
+[00:53:54] Richard C. Hoagland:  
+It is priceless to put things in orbit.
+
+[00:53:56] Eugene Mallove:  
+That's right.
+
+[00:53:56] Richard C. Hoagland:  
+It is, it is despicable to let them come back to Earth.
 
 [00:53:59] Eugene Mallove:  
 Absolutely.

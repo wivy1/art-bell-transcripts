@@ -600,7 +600,13 @@ Oh, let's see: self-deceit, herd conformity. Then the last one is lack of aesthe
 Lack of aesthetics.
 
 [01:09:49] Blanche Barton:  
-Yes, that's right. Well, it's part of lesser magic, really. It's a way of applying aesthetics. And again, it does evoke a certain magic. Anton LaVey had certain theories.
+Yes.
+
+[01:09:50] Art Bell:  
+Meaning?
+
+[01:09:50] Blanche Barton:  
+That's right. Well, it's part of lesser magic, really. It's a way of applying aesthetics. And again, it does evoke a certain magic. Anton LaVey had certain theories.
 
 [01:10:08] Art Bell:  
 Yes, that is. That's again the break. Here we are at the bottom of the hour.
@@ -1438,8 +1444,8 @@ And those neighbors then disappeared?
 [02:14:58] Blanche Barton:  
 Various things happened to them. I think there were some medical issues. Some of them moved away, as neighbors tend to do.
 
-[02:15:08] Art Bell:  
-All right, Barbara, you're on the air with Blanche. Hello, Barbara.
+[02:15:05] Art Bell:  
+Mm-hmm. All right, Barbara, you're on the air with Blanche. Hello, Barbara.
 
 [02:15:16] Caller 16 (Barbara):  
 Can you hear me?

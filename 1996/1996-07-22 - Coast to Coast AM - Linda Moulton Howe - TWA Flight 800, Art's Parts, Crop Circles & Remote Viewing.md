@@ -482,7 +482,13 @@ That's true. That's true. And you know what? I don't think a lot of people have 
 Oh yeah, yeah. From the way Courtney was talking about it, the morals is something you bring into it.
 
 [00:34:09] Art Bell:  
-Yeah. Well, I would say that the majority of those who go through the course probably would have fairly good morals and ethics. Yeah. But some of them, just like real life, why? Who knows?
+Yeah. Well, I would say that the majority of those who go through the course probably would have fairly good morals and ethics.
+
+[00:34:19] Caller 6 (Mike):  
+Yeah.
+
+[00:34:19] Art Bell:  
+But some of them, just like real life, why? Who knows?
 
 [00:34:24] Caller 6 (Mike):  
 Yeah. Oh, and I have something I thought about about the chupacabras.
@@ -3024,13 +3030,28 @@ Well, well, thanks. I guess that's one vote of confidence. I'm from Wisconsin, a
 Oh yes. Finders. Yes. Have you found us?
 
 [02:20:13] Caller 39 (Kay):  
-Yeah. Good. I did.
+Yeah.
+
+[02:20:13] Art Bell:  
+Good.
+
+[02:20:14] Caller 39 (Kay):  
+I did.
 
 [02:20:14] Art Bell:  
-Good. There you were.
+Good.
+
+[02:20:15] Caller 39 (Kay):  
+Sure enough, there you were.
 
 [02:20:16] Art Bell:  
-We're on F1 transponder 5, 5.8 wideband audio. Yeah. And then WWTN in Nashville also has us up on C5, but I forget where.
+We're on F1 transponder 5, 5.8 wideband audio.
+
+[02:20:20] Caller 39 (Kay):  
+Yeah.
+
+[02:20:21] Art Bell:  
+And then WWTN in Nashville also has us up on C5, but I forget where.
 
 [02:20:27] Caller 39 (Kay):  
 Mm-hmm.
@@ -3054,7 +3075,13 @@ Uh-huh.
 And I still cannot find their number.
 
 [02:20:43] Art Bell:  
-You know, I have about a gazillion things that I would have to look through to find it. Yeah. Doggone it. And I never, I keep saying I'll do that. I will do it. I promise.
+You know, I have about a gazillion things that I would have to look through to find it.
+
+[02:20:47] Caller 39 (Kay):  
+Yeah.
+
+[02:20:48] Art Bell:  
+Doggone it. And I never, I keep saying I'll do that. I will do it. I promise.
 
 [02:20:53] Caller 39 (Kay):  
 Well, would it be a problem if somebody knows what it is if they could, you know, tell you or?

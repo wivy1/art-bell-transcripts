@@ -2164,7 +2164,13 @@ If they can understand you and your show, Art,
 Yes.
 
 [02:33:28] Ronald Klatz:  
-They'll be able to understand the majority of what goes on at the Anti-Aging Expo in Chicago.
+They'll be able to understand the majority of what goes on at the Anti-Aging Expo in-
+
+[02:33:32] Art Bell:  
+Really?
+
+[02:33:32] Ronald Klatz:  
+In Chicago.
 
 [02:33:33] Art Bell:  
 Really? Okay.

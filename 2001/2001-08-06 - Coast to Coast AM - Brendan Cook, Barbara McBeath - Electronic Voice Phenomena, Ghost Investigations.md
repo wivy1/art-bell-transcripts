@@ -185,7 +185,7 @@ But it was like a sheriff from three counties away that.
 What was the manner of the mutilation?
 
 [00:26:55] Caller 3 (Laura):  
-An eyeball was extracted. A cheat, was completely removed all the way down back by the backbone. A sheet was removed, and then it was the same. Like the genitalia was like they were trying to get to the ovary. The sheriff that looked at it, he's seen three in one month, and he kept lifting up the leg, you know, which they thought was kind of weird. But there's like an incision, not an incision, but like an injection in that particular area. And when they lifted the skin, there was bruising under that area, and it was green wherever there was like a particular injection or something.
+An eyeball was extracted. A tongue was completely removed all the way down back by the backbone. A teat was removed, and then it was the same. Like the genitalia was like they were trying to get to the ovary. The sheriff that looked at it, he's seen three in one month, and he kept lifting up the leg, you know, which they thought was kind of weird. But there's like an incision, not an incision, but like an injection in that particular area. And when they lifted the skin, there was bruising under that area, and it was green wherever there was like a particular injection or something.
 
 [00:27:36] Art Bell:  
 Holy! It was green.
@@ -2012,7 +2012,13 @@ I see. All right, here we go. I'm not sure that I hear "oh my" in that. I hear "
 Yes.
 
 [02:02:26] Brendan Cook:  
-Well, a lot of people hear different things, and I mean, we just put this stuff on here because this is just what we hear commonly.
+Well, a lot of people hear different things,
+
+[02:02:28] Art Bell:  
+Mm-hmm.
+
+[02:02:28] Brendan Cook:  
+And I mean, we just put this stuff on here because this is just what we hear commonly.
 
 [02:02:33] Art Bell:  
 Do you ever, when playing these, finally for somebody on the outside, after discussing them yourselves and coming up with what you think it said, get corrected when you hear somebody else say, "Oh no, it's saying so and so"?

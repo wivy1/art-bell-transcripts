@@ -277,14 +277,26 @@ You do.
 [00:41:55] Bruce Goldberg:  
 My work in regression and progression therapy has never been more empowering in reference to a monotheistic philosophy.
 
-[00:42:04] Art Bell:  
-How then, through some sort of human manipulation, even with the great mind that we have, can we in effect short circuit what a creator apparently intended for us?
+[00:42:03] Art Bell:  
+Mm-hmm. How then, through some sort of human manipulation, even with the great mind that we have-
+
+[00:42:11] Bruce Goldberg:  
+Mm-hmm.
+
+[00:42:12] Art Bell:  
+Can we in effect short circuit what a creator apparently intended for us?
 
 [00:42:20] Bruce Goldberg:  
 Well, the creator did not intend the karmic cycle. That's our problem. That's our free will. For example, the conscious dying technique I deal with is really, although I have my own paradigms and I've made it unique on certain levels and very what I call user friendly, so anyone can do this. Do this by tapes or by themselves. The scripts are all in the book about how to do this. This has been done since antiquity. We have the Tibetan Book of the Dead. We have the Egyptian Book of the Dead. We have the Christian masses, the Requiem masses, which really are conscious dying.
 
 [00:42:47] Art Bell:  
-Yeah, but we've also got the Bible, and somewhere in it says we die but once. How do you react to that?
+Yeah, but we've also got the Bible, and somewhere in it, it says we die but once.
+
+[00:42:53] Bruce Goldberg:  
+Mm-hmm.
+
+[00:42:56] Art Bell:  
+How do you react to that?
 
 [00:42:57] Bruce Goldberg:  
 Well, the Bible-you have to understand-the Bible has been edited over 18 different times in the last 1,800 years in what are called ecumenical councils. What I would like to see what's on the editing room floor, if you will, and so therefore we really don't know what it says. In my, as far as what the original version was, in my original book, which I've utilized, I cite about a dozen different references in both Old and New Testament where we have specific references to-they don't use the word reincarnation, but they do use the concept. So that's really a, unfortunately, a debatable point.

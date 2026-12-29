@@ -363,10 +363,10 @@ When you talk to the average cop, and I'm sure you had the opportunity to do tha
 Well, yeah, I've talked to a lot of cops, and what cops will tell you privately is it's a tremendous waste of time. What they'll also tell you is what's happened in recent years is they have a lot less discretion. You know, if they come across somebody with a little over an ounce of marijuana, they have to arrest them here and charge them with a felony. It's still a felony for more than an ounce of marijuana here.
 
 [00:35:58] Art Bell:  
-Right.
+Right. Right.
 
 [00:35:58] Billy Rogers:  
-Right. So they have very little discretion on the street, and what's real interesting when you look at the national numbers, in 1990 only about 300,000 people were arrested for marijuana possession. 10 years later, it goes up to 750,000. Well, marijuana use didn't increase. What happened was, law enforcement officers have been given much less discretion through the years in terms of who they can arrest and who they can't. I mean, back in the '70s and '80s, I mean, you know, law enforcement officers generally have a pretty good idea of who the good guys are, who the bad guys are.
+So they have very little discretion on the street, and what's real interesting when you look at the national numbers, in 1990 only about 300,000 people were arrested for marijuana possession. 10 years later, it goes up to 750,000. Well, marijuana use didn't increase. What happened was, law enforcement officers have been given much less discretion through the years in terms of who they can arrest and who they can't. I mean, back in the '70s and '80s, I mean, you know, law enforcement officers generally have a pretty good idea of who the good guys are, who the bad guys are.
 
 [00:36:30] Art Bell:  
 Sure.
@@ -820,7 +820,13 @@ I noticed that. Yes, when he the first plunge that he took.
 Yeah.
 
 [01:11:31] Art Bell:  
-Right. That's true.
+Right?
+
+[01:11:32] Bonnie Crystal:  
+Right.
+
+[01:11:33] Art Bell:  
+That's true.
 
 [01:11:34] Bonnie Crystal:  
 It happens in most archaeological digs. It happens in caves. People accidentally, you know, or sometimes you know vandals on purpose, of course, do this kind of stuff. But even with the best of intentions, I think it's very difficult for us to go through these ancient places and not, you know, be like elephants in the china shop. Yeah.

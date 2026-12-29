@@ -539,10 +539,10 @@ I covered that. I was on the air the night that happened. I took call after call
 It's like somebody has to take the lead, I presume, and report it, and then the others will follow. But maybe sometimes no one wants to take that.
 
 [01:03:28] Art Bell:  
-But it's right. It's happening again, right before our eyes, right now.
+But it's right. It's happening again, right before our eyes, right now. And so-
 
 [01:03:35] Tom Carey:  
-And so that's good to hear from our perspective.
+That's good to hear from our perspective.
 
 [01:03:37] Art Bell:  
 Well, I guess so. I guess so. Tell me how you managed to get it in your book. Your book came out how long ago?

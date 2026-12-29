@@ -2283,10 +2283,10 @@ Hello, Rusty.
 Well, how's the stories going tonight so far?
 
 [02:30:34] Art Bell:  
-Well, if you've been listening, Rusty, I- and-
+Well, if you've been listening, Rusty-
 
 [02:30:35] Caller 34 (Rusty):  
-I just got in.
+I haven't. I just got in.
 
 [02:30:37] Art Bell:  
 I see. Do you have one for us?

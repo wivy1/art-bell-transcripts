@@ -535,7 +535,7 @@ Okay.
 All right. Send it along, and I-
 
 [00:25:25] Caller 9 (Stewart):  
-There's a lot of people listening to you here in Topeka, including several people from RadioShack.
+There's- there's a lot of people listening to you here in Topeka, including several people from RadioShack.
 
 [00:25:30] Art Bell:  
 Really?
@@ -1800,11 +1800,20 @@ And I have to tell you, the tracks were gone too.
 [02:09:14] Art Bell:  
 The tracks were gone too. So, is that what you were referring to when you said disappearing act?
 
+[02:09:16] James McMullen:  
+I- I don't-
+
 [02:09:19] James McMullen:  
 Yes.
 
 [02:09:19] Art Bell:  
-Yeah. Okay. Well, that would imply something supernatural.
+Yeah. Okay. Well, that, that would imply something-
+
+[02:09:23] James McMullen:  
+Well-
+
+[02:09:24] Art Bell:  
+Something supernatural.
 
 [02:09:26] James McMullen:  
 Well -
@@ -1843,7 +1852,7 @@ Yeah.
 All right, east of the Rockies.
 
 [02:11:45] James McMullen:  
-It's just terribly intriguing.
+It's intriguing. It's just terribly intriguing.
 
 [02:11:47] Art Bell:  
 East of the Rockies. If you're there, you're on the air with James McMullen and Art Bell. Hi.

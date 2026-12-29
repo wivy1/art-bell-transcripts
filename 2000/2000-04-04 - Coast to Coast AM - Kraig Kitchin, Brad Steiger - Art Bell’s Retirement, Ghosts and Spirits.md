@@ -998,7 +998,13 @@ Oh, I'm sorry. I'm in Covington, Kentucky, which is across from Cincinnati. That
 Near corporate headquarters, actually.
 
 [01:22:40] Caller 3:  
-Oh, I guess. Well, man. Welcome. They could be next door, and I still wouldn't be near them. Let's see. Okay. I did want to mention one thing to you. There's something that you wondered about on the air, and this is kind of spectral, but you asked one time why George W. Bush's face creeps you out.
+Oh, I guess. Well, never-
+
+[01:22:42] Art Bell:  
+Welcome.
+
+[01:22:43] Caller 3:  
+They could be next door, and I still wouldn't be near them. Let's see. Okay. I did want to mention one thing to you. There's something that you wondered about on the air, and this is kind of spectral, but you asked one time why George W. Bush's face creeps you out.
 
 [01:22:58] Art Bell:  
 Yep.
@@ -1073,7 +1079,19 @@ No, no, this is described. Some people see it as orange. Some people see it as g
 Was he trying to hurt us?
 
 [01:26:41] Brad Steiger:  
-No, I don't think so. They might be trying to study us. They might be trying. I don't know what they're up to. Oh God! They didn't hurt you, did it?
+No, I don't think so.
+
+[01:26:42] Caller 3:  
+Oh, okay. So it was just a harmless occurrence.
+
+[01:26:43] Brad Steiger:  
+They might be trying to study us. They might be trying. I don't know what they're up to.
+
+[01:26:48] Caller 3:  
+Oh gosh!
+
+[01:26:48] Brad Steiger:  
+But they didn't hurt you, did it?
 
 [01:26:49] Caller 3:  
 So he was just trying to give us a little scare.
@@ -2627,7 +2645,16 @@ And I said, "No, no, not really. This is my first time here." And she says, "Oh,
 She didn't say anything like, "Come a little closer. You're so strong. The night is."
 
 [03:00:37] Caller 19 (Robert):  
-Not at all. Not at all. She just you're my kind of man. Yeah. She like she knew me, like we had been, you know, we had known each other before. I had never seen her before. I thought she was a very attractive person, and I just, you know, I started asking her, like, you know, where are you from? She's from El Paso, and I guess where did you go to school? And she told me her high school, and that kind of stuff. Anyways, my friend calls me over, and he says, he said, so I walked over and I go, well, hold on, I need to go talk to my friend real fast, and so I walked over there and I said, hey, what's going on? He goes, well, he goes, we're gonna, we're getting a little tired. He's all, we're gonna be going a little while. He might want to ask her, maybe she wants to, you know, go out to like a, you know, somewhere to eat some food or coffee or something.
+Not at all. Not at all. She just-
+
+[03:00:39] Brad Steiger:  
+You're my kind of man.
+
+[03:00:40] Art Bell:  
+Yeah, that's right.
+
+[03:00:40] Caller 19 (Robert):  
+-was talking to me like she knew me, like we had been, you know, we had known each other before. I had never seen her before. I thought she was a very attractive person, and I just, you know, I started asking her, like, you know, where are you from? She's from El Paso, and I guess where did you go to school? And she told me her high school, and that kind of stuff. Anyways, my friend calls me over, and he says, he said, so I walked over and I go, well, hold on, I need to go talk to my friend real fast, and so I walked over there and I said, hey, what's going on? He goes, well, he goes, we're gonna, we're getting a little tired. He's all, we're gonna be going a little while. He might want to ask her, maybe she wants to, you know, go out to like a, you know, somewhere to eat some food or coffee or something.
 
 [03:01:21] Art Bell:  
 We don't have a lot of time here.

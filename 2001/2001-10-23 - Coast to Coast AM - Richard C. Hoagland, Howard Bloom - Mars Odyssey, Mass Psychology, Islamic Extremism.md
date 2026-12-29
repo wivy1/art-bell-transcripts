@@ -2244,10 +2244,13 @@ Yes.
 And anyway, you have a question, right?
 
 [02:57:42] Caller 4:  
-Yes, and you know it's kind of funny when was talking earlier about sending a lightning bolt and things like that. I mean, well,
+Yes, and you know it's kind of funny when you was talking earlier about sending a lightning bolt and things like that. I mean-
 
 [02:57:50] Art Bell:  
-That was me.
+Oh, that was me.
+
+[02:57:50] Caller 4:  
+It's some-
 
 [02:57:51] Caller 4:  
 Well, it's something to consider.
@@ -2262,7 +2265,13 @@ Hello.
 Hi.
 
 [02:58:09] Caller 5 (Sharon):  
-How are you tonight? Well. Yeah. I'm Sharon, also from Oakdale, Nebraska.
+How are you tonight?
+
+[02:58:10] Art Bell:  
+Um, eh.
+
+[02:58:12] Caller 5 (Sharon):  
+Eh. Um, I'm Sharon, also from Oakdale, Nebraska.
 
 [02:58:17] Art Bell:  
 All right.

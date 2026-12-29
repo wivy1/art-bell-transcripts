@@ -737,7 +737,13 @@ Well, Satan nevertheless got the boot. Right, fell.
 Both.
 
 [00:53:09] Art Bell:  
-Both fell. Yes. Yes. Fell.
+Both fell.
+
+[00:53:09] Edward A. Dames:  
+And his lieutenant.
+
+[00:53:10] Art Bell:  
+Yes. Yes. Fell.
 
 [00:53:13] Edward A. Dames:  
 So these very bright, brilliant, crystalline, angelic entities were cut off from the mainstream. They found out in no short order that there was a control system higher than they were. They did not have faith, and so was I affected? Actually, yes. Since last the Christmas before last, it I have been thinking about something.

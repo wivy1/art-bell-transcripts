@@ -675,7 +675,7 @@ And I'm sure they've seen quite a few of those because they were both fighter pi
 That's correct. Yeah.
 
 [00:44:53] Caller 7 (Kansas Corn Conservative):  
-Okay. Anyhow, I talked to my cousin. He's an airline captain.
+Okay. Anyhow, I talked to my cousin. He's an airline captain, tonight.
 
 [00:44:57] Art Bell:  
 Uh huh.
@@ -996,10 +996,10 @@ That's going to be excellent. And I don't know how you couldn't vote Libertarian
 Because of drugs.
 
 [00:57:39] Caller 12:  
-Well, you know that's well and good, but you know your argument, like what about Art's bag of heroin? Who'd buy Art's bag of heroin from Juan Valdes's back forty when I could get it from my local pharmacist?
+Well, you know that's well and good, but you know your argument, like what about Art's bag of heroin? Who'd buy Art's bag of heroin from Juan Valdes's back forty when I could get it from my local pharmacist? Who'd buy it?
 
 [00:57:58] Art Bell:  
-Who'd buy it? Well, that's not my argument. I think that it would lessen crime to some degree for a while, but those who have been making their living by selling Anybody's bag of heroin would turn not flipping burgers, which would probably be their only marketable talent, but to some other form of crime. So I think the crime argument doesn't stand up. And I think, and if you can argue against this, go right ahead. But I think why can't argue against why not why
+Well, that's not my argument. I think that it would lessen crime to some degree for a while, but those who have been making their living by selling Anybody's bag of heroin would turn not flipping burgers, which would probably be their only marketable talent, but to some other form of crime. So I think the crime argument doesn't stand up. And I think, and if you can argue against this, go right ahead. But I think why can't argue against why not why
 
 [00:58:34] Caller 12:  
 Not up the competition?
@@ -1636,10 +1636,16 @@ It seems to me that what a lot of people are missing is the fact that there'd be
 That's my view. I think the people who are selling drugs would not suddenly turn legal. I think they'd keep using them. I think that because of additional addiction, there would be less productivity, more crimes in other categories. Yeah, sure, there'd be fewer people arrested for being on drugs or using drugs or possessing or selling drugs because there'd be no laws. But there'd be people committing drugs who are hired in committing crimes who are hired in a kite.
 
 [01:29:56] Caller 19 (Tom):  
-Yeah, it's true. I mean, the simple fact of matter is that people who are, you know, that drink, how many car accidents or whatever happens, especially these people who are saying, that they're for legalizing it. I mean, if their families were killed by someone who was, you know, psyched up on drugs or whatever, I mean, they would change their minds. And I think it's a much bigger issue than just, you know, saying, okay, let's legalize it. Let's just give up, you know, on something and just do the easy way out. Sure.
+Yeah, it's true. I mean, the simple fact of matter is that people who are, you know, that drink, how many car accidents or whatever happens, especially these people who are saying, that they're for legalizing it. I mean, if their families were killed by someone who was, you know, psyched up on drugs or whatever, I mean, they would change their minds. And I think it's a much bigger issue than just, you know, saying, okay, let's legalize it. Let's just give up, you know, on something and just-
 
-[01:30:21] Art Bell:  
-Which side of Long Island? Where are you on Long Island?
+[01:30:19] Art Bell:  
+Sure.
+
+[01:30:19] Caller 19 (Tom):  
+Do the easy way out.
+
+[01:30:20] Art Bell:  
+Sure. Which side of Long Island? Where are you on Long Island?
 
 [01:30:23] Caller 19 (Tom):  
 I live in Coram.

@@ -1791,7 +1791,13 @@ Okay, go ahead, sir.
 Hi, I just wanted to ask if you're going to have a Halloween special.
 
 [02:27:51] Art Bell:  
-Oh, you know I am. Oh, yeah. We're going to be yes, and we're going to be on Halloween all week. In a sense, talking about this sort of thing. But oh yes, we're going to finish it off Friday night, Saturday morning, with Dead, Dead.
+Oh, you know I am.
+
+[02:27:52] Caller 9 (Tmac):  
+Oh, yeah.
+
+[02:27:53] Art Bell:  
+We're going to be- yes, and we're going to be on Halloween all week. In a sense, talking about this sort of thing. But oh yes, we're going to finish it off Friday night, Saturday morning, with Dead, Dead.
 
 [02:28:08] Caller 9 (Tmac):  
 Cool. And I wanted to ask the doctor, what's been your worst case ever where you said, you know what, I'm just going to back out?
