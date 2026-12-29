@@ -235,13 +235,19 @@ Yeah,
 We could cover out.
 
 [00:26:51] Art Bell:  
-Yeah, but
+Yeah, but just-
 
 [00:26:52] Caller 3 (Greg):  
-Just the polar cap would be permanently covered.
+The polar cap-
+
+[00:26:53] Art Bell:  
+Yeah, but-
+
+[00:26:53] Caller 3 (Greg):  
+Would be permanently covered, you know.
 
 [00:26:54] Art Bell:  
-Yeah, but sir, there's a big but here.
+Yeah, but, but, but, but, but, sir, there's a big but here.
 
 [00:26:58] Caller 3 (Greg):  
 Ah.

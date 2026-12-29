@@ -847,10 +847,10 @@ Power in the blood. Yeah, the blood of children. The blood of ritual human sacri
 Let's find out. Let's find out. Right?
 
 [01:28:31] Caller 4:  
-Can't believe it.
+And cannibalism.
 
 [01:28:32] Art Bell:  
-Hold on. Hold on. Hold on. Let's find out. Thank you for the call. That's a pretty key point, I think, to address. He's saying there is power in abuse or in sacrifices or in what about it, Blanche? Is there anything to it?
+Sir, hold on. Hold on. Hold on. Let's find out. Thank you for the call. That's a pretty key point, I think, to address. He's saying there is power in abuse or in sacrifices or in what about it, Blanche? Is there anything to it?
 
 [01:28:50] Blanche Barton:  
 Well, this again was addressed quite keenly in the Satanic Bible, and I think it was a reaction to what Anton LaVey found with practitioners, or at least legends about practitioners of magic up until that point. And he was disgusted by the idea that someone would take an innocent animal. Even Aleister Crowley talked about animal sacrifice, and that someone would take an innocent animal and shed its blood to try to get some kind of power from that animal. When the truth of the matter is, it's a substitute for a good orgasm. If you don't, if you can't go into the ritual chamber and have a good orgasm, work yourself up into a real frenzy and let go of all that energy, let go of all your inhibitions and become a real human being in the ritual chamber. You have no business trying to perform magic at all.
@@ -885,17 +885,26 @@ He threatens you with eternal damnation and a fiery pit if you don't follow the 
 [01:31:44] Caller 5 (Leonard):  
 He doesn't.
 
+[01:31:45] Blanche Barton:  
+Oh, he doesn't.
+
 [01:31:45] Art Bell:  
-Oh, he doesn't. Actually, he does.
+Actually, he does.
 
 [01:31:49] Blanche Barton:  
 I've heard the wrong stories then.
 
+[01:31:51] Art Bell:  
+Me too.
+
 [01:31:51] Caller 5 (Leonard):  
 Satan is what makes you do things. That's what that makes you do things.
 
+[01:31:58] Blanche Barton:  
+Well.
+
 [01:31:58] Art Bell:  
-Well, so in other words, anything you do that's bad, you can just sort of slough that off on Satan.
+Uh-huh. So in other words, anything you do that's bad, you can just sort of slough that off on Satan.
 
 [01:32:05] Blanche Barton:  
 And that's the problem with scapegoating. That's the essence of what we're trying to get across here. Is that when you scapegoat people, like some people are doing in the Middle East right now, then you can go do whatever you want to them, and they don't deserve your empathy. They don't deserve your sympathy because they are unclean and they are demonic and they are possessed and they are evil. So you can hurt them and you can demonize them and you can scapegoat them and do whatever you want to them because they are the others. That's very dangerous thinking. It's not an us versus them. I'm a human being. You're a human being, Leonard. And we all have foibles. We all have faults. We all have strengths.
@@ -1078,10 +1087,13 @@ Yeah. I'm just asking this because, like, I was talking to my one of them at the
 The other point is that during the Satanic Panic, a lot of Wiccans were asked, you know, well, what about Satanists? You know, what do they do? They do bad things, or they were attacked. They were thrown into the same boiling pot of water with Satanists in these accusations. And instead of coming forward and saying, "Yes, I'm a Wiccan. I've read about Satanism. I know Satanists, and they don't do bad things." Instead, a lot of them actually crawled on the bandwagon to protect themselves and said, "Oh, we're good witches, but those people over there-I don't know what they're doing." So I was front and center to that.
 
 [01:45:33] Caller 8 (Paula):  
-There is no good and evil.
+There is no good and evil. There is no good and evil.
 
 [01:45:34] Blanche Barton:  
 That was a long time ago, granted. But there's still an essence of us versus them, good versus evil, in there. You know, whereas I say, you know, don't put yourself in a protective circle. Invite your demons in. You know, own what you are as a human being, and deal with that.
+
+[01:45:53] Caller 8 (Paula):  
+True.
 
 [01:45:54] Art Bell:  
 All right.
@@ -1090,7 +1102,13 @@ All right.
 Hi. Thank you.
 
 [01:45:56] Art Bell:  
-All right, you're very welcome. Thank you for calling. Interesting. Very interesting, actually. Going to I think Allentown on the phone. Hi,
+All right, you're very welcome.
+
+[01:45:57] Blanche Barton:  
+Well, thank you.
+
+[01:45:57] Art Bell:  
+Thank you for calling. Interesting. Very interesting, actually. Going to I think Allentown on the phone. Hi,
 
 [01:46:05] Caller 9 (Johnny):  
 Hi. It's Johnny from Pennsylvania. Yep.
@@ -1319,10 +1337,10 @@ Yeah. That's what I was going to ask. Does your official website? What is it? Pl
 `churchofsatan.com`.
 
 [02:09:28] Caller 13 (Jeremy):  
-That's where I'm at.
+That's where I'm at, yeah.
 
 [02:09:28] Art Bell:  
-Yeah, and you're seeing things about embracing the triple six over there?
+And you're seeing things about embracing the triple six over there?
 
 [02:09:34] Caller 13 (Jeremy):  
 Yeah, it says the 666 is considered a shorthand signal heralding diabolism. Yeah.

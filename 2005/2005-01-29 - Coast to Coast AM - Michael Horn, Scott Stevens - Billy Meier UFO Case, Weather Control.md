@@ -746,10 +746,16 @@ I fully agree.
 And it has taken me six years to come to that conclusion and have a certainty about it to be able to be here on the phone with you tonight. I mean, a lot of things have had to happen for me to end up here tonight.
 
 [01:01:33] Art Bell:  
-I'm sure they have. Have you had conversations with other meteorologists, other people in your position?
+I'm sure they have. Have you had conversations with other meteorologists,
+
+[01:01:38] Scott Stevens:  
+Oh, certainly.
+
+[01:01:38] Art Bell:  
+Other people in your position? Yes?
 
 [01:01:40] Scott Stevens:  
-Yes. Certainly. And it's fascinating to go through and number one, bring up the topic in the first place, which I enjoy doing, and seeing what the reactions are. And number one, it's not possible in their mindset. That's it does not fall within the box that is their belief system. It just isn't there. There are you know ways of shooting chemicals and particles into the sky or into the clouds to try to alter a storm in that regard, but the concept of using electricity or ionization to begin to manipulate the weather has just- it's not there at all.
+Certainly. And it's fascinating to go through and number one, bring up the topic in the first place, which I enjoy doing, and seeing what the reactions are. And number one, it's not possible in their mindset. That's it does not fall within the box that is their belief system. It just isn't there. There are you know ways of shooting chemicals and particles into the sky or into the clouds to try to alter a storm in that regard, but the concept of using electricity or ionization to begin to manipulate the weather has just- it's not there at all.
 
 [01:02:14] Art Bell:  
 Came down to May of 2004. It says this one just made me shake my head. How does this stuff? How's this stuff not seen by anyone with open eyes? And I must agree, this is has very much. It just looks unnatural to me. It doesn't look natural.
@@ -842,13 +848,13 @@ You think it is that manipulated?
 Yep, I really do. I really, really do. And how it came to that conclusion was several years in the making, and just exploring other anomalies that showed up first within radar, because we get these flashes and blooms.
 
 [01:10:15] Art Bell:  
-Oh, I know. Let's back up a little bit. I want to know how you got here. I mean, did you began a website? I don't think you've written a book yet that I'm aware of.
+Oh, I know. Let's back up a little bit. I want to know how you got here. I mean, did you- you began a website? I don't think you've written a book yet that I'm aware of.
 
 [01:10:25] Scott Stevens:  
-No.
+Oh no. Oh no.
 
 [01:10:26] Art Bell:  
-Okay. But you're a weatherman, TV weatherman. So how do you get from there to Coast to Coast AM?
+But you're a weatherman, TV weatherman. So how do you get from there to Coast to Coast AM?
 
 [01:10:31] Scott Stevens:  
 Very quickly, it happened in about three months' time, Art.

@@ -461,10 +461,10 @@ Exactly.
 Yeah, that's absolutely correct. It might have that power and that would be a mighty big power, wouldn't it? To be able to create and maintain a reality for all those who wished it, or worse yet, maybe some who didn't wish it.
 
 [00:37:42] Caller 8:  
-Well, that too, and it also leads to questions like, in the sense of manipulating our own consciousness, which is in and of itself an energy, and somehow transferring that energy to this same reality. In order to, you know, the possibilities are just endless.
+Well, that too, and it also leads to questions like, in the sense of manipulating our own consciousness, which is in and of itself an energy, and somehow transferring that energy to this same reality. In order to, you know, the possibilities are just endless there.
 
 [00:38:02] Art Bell:  
-There they are, and it looks like this world is directly ahead. I mean, when you get a news story that says the first quantum computer, albeit kind of like a Commodore 64 or something, by comparison is here and available to be purchased now. Well, we've all watched what's happened to regular computers, so you just know in the next-well, I don't know what next decade or less-that we'll be able to. Well, I'm not even going to venture a guess. It may be that in the next decade we'll have that Matrix you just talked about.
+They are. And it looks like this world is directly ahead. I mean, when you get a news story that says the first quantum computer, albeit kind of like a Commodore 64 or something, by comparison is here and available to be purchased now. Well, we've all watched what's happened to regular computers, so you just know in the next-well, I don't know what next decade or less-that we'll be able to. Well, I'm not even going to venture a guess. It may be that in the next decade we'll have that Matrix you just talked about.
 
 [00:38:38] Caller 8:  
 Yeah, I see it as a total possibility, and it also raises-
@@ -1075,13 +1075,13 @@ So eventually.
 Yeah. But to give you that's actually a very, very good analogy. Yeah, they might have won $18 million, but in order for, say, something that could consume the world, be produced at one of these hadron colliders, they would have to have that happen roughly 20 times in a row.
 
 [01:22:39] Art Bell:  
-Okay. All right. Well,
+Okay. All right. Well, I'll rest easy.
 
 [01:22:41] Jennifer Ouellette:  
 And I'm being generous.
 
 [01:22:44] Art Bell:  
-Okay. I'll.
+Okay. I'll, uh, I'll relax a little bit.
 
 [01:22:46] Jennifer Ouellette:  
 When we're talking about probabilities and odds, that's the kind of probabilities we're talking about. So I'm not losing a lot of sleep over the mini black hole.
@@ -1405,10 +1405,10 @@ Did you get the 3D one?
 Yes, we did.
 
 [01:45:25] Jennifer Ouellette:  
-Oh, that
+Oh, that, those are-
 
 [01:45:25] Art Bell:  
-Those are 3D in color.
+And 3D in color.
 
 [01:45:28] Jennifer Ouellette:  
 Those are art.
@@ -2239,7 +2239,19 @@ So I think I was reading Jennifer's mind. I know she was probably thinking the s
 There's a whole host of things, but none of them provides an easy explanation for what happened to me, and I don't really want to go over it again. But it was not a subtle thing that happened to me. It was anything but subtle. It was demanding. It was overwhelming, and I wouldn't begin to try to explain where it came from, why it happened, or any of the rest of it-just that it did happen. Justin in Oregon, you're on with Jennifer. Hi.
 
 [02:33:06] Caller 20 (Justin):  
-Oh wow, Art Bell. Well, I just want to thank you for letting me come on. It's been a long time. I've been listening to you for ever since I was a little kid with my father. Anyways, I just wanted to make a comment and maybe a question if I could about the fact that certain technologies are coming about, and I've noticed that technologies I have heard have already come about way before we even know about it. Let's just say, for instance, like you said about the technologies with computers, I've noticed that cars now-they have drive-by-wire-and now that cars can discern when there's something coming towards it, and that will slow the car down. And I was wondering if that had anything to do with the type of theories that Jennifer has about the fact that there's a you know certain technologies that are coming about with computers. And I've noticed, and I've had many people talk to me about when they were older, about when I've had a friend, a couple of friends that were in the army way back when, covering around Area 51 about technologies that they had seen way beforehand, and now they started introducing them into the United States. And I just didn't know if maybe, you know, if she knew maybe they're starting to already introduce them way beforehand.
+Oh wow, Art Bell.
+
+[02:33:07] Art Bell:  
+Yes, sir.
+
+[02:33:07] Caller 20 (Justin):  
+Well, I just want to thank you for letting me come on.
+
+[02:33:10] Art Bell:  
+Sure.
+
+[02:33:10] Caller 20 (Justin):  
+It's been a long time. I've been listening to you for ever since I was a little kid with my father. Anyways, I just wanted to make a comment and maybe a question if I could about the fact that certain technologies are coming about, and I've noticed that technologies I have heard have already come about way before we even know about it. Let's just say, for instance, like you said about the technologies with computers, I've noticed that cars now-they have drive-by-wire-and now that cars can discern when there's something coming towards it, and that will slow the car down. And I was wondering if that had anything to do with the type of theories that Jennifer has about the fact that there's a you know certain technologies that are coming about with computers. And I've noticed, and I've had many people talk to me about when they were older, about when I've had a friend, a couple of friends that were in the army way back when, covering around Area 51 about technologies that they had seen way beforehand, and now they started introducing them into the United States. And I just didn't know if maybe, you know, if she knew maybe they're starting to already introduce them way beforehand.
 
 [02:34:30] Art Bell:  
 I think, Jennifer, what he's asking, without directly asking it, is whether we are getting technology from elsewhere. Whether there's technology that we're becoming aware of through other sources that you'd probably quickly deny exist, being fed into mainstream industry.

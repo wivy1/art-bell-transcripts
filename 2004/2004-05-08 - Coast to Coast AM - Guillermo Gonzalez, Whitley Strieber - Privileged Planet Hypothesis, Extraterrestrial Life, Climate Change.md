@@ -440,7 +440,19 @@ Thank you, conservative conservation,
 Conservative. And it does not. You know, it has room for independent, individual, and free market action, and it faces the problems squarely, and they're scared to do it. They won't do it because they're afraid that they will lose control of the situation if they admit that it's there, that the problem is real.
 
 [00:40:42] Art Bell:  
-Well, I guess that's what our leaders thrive on is control, and heavens knows we wouldn't want them to lose control. Yeah, that's right. So, you do you agree with me, Whitley? I know you saw 10.5, the earthquake movie.
+Well, I guess that's what our leaders thrive on is control, and heavens knows we wouldn't
+
+[00:40:50] Whitley Strieber:  
+Yeah.
+
+[00:40:50] Art Bell:  
+Want them to lose control.
+
+[00:40:52] Whitley Strieber:  
+Yeah, that's right.
+
+[00:40:54] Art Bell:  
+So, you- do you agree with me, Whitley? I know you saw 10.5, the earthquake movie.
 
 [00:41:00] Whitley Strieber:  
 Yes, I did.

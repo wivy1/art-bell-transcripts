@@ -224,7 +224,13 @@ Hello. Going once.
 Yeah.
 
 [00:32:15] Art Bell:  
-Yeah. Speak. All right. Well, that's good. Now, now it's time to talk.
+Yeah. Speak.
+
+[00:32:16] Caller 4 (Corey):  
+I'm here.
+
+[00:32:16] Art Bell:  
+All right. Well, that's good. Now, now it's time to talk.
 
 [00:32:19] Caller 4 (Corey):  
 Okay.
@@ -1088,10 +1094,10 @@ Yeah, it sure would. And also, if you change, if you make an isotope, you're add
 I really appreciate the info. Thank you.
 
 [01:58:29] Caller 13 (Mr. Nomad):  
-Sure. Maybe this might give them a an avenue for testing to subject it to nuclear bombardment, see if it acts. You know, well
+Sure. Maybe this might give them a an avenue for testing to subject it to nuclear bombardment, see if it acts. You know-
 
 [01:58:37] Art Bell:  
-They're looking. They're looking for isotopes now. That's they've come to that. Thank you again. I got a very sort of strained. I should have saved it, although I didn't have her permission to play it. So I got a very strained, urgent call from Linda Howe, Moulton Howe, asking me for permission to do a second destructive test. This comes on the heels because of all I just explained to you. This comes on the heels of receipt of the final materials from the gentleman who sent them, and these final materials were even more bizarre to my way of thinking. I will, I'll listen. I'll try to get some photographs of this newest stuff. I'll try. It is the most bizarre stuff you've ever seen. This newest material, and they scientists have just received that. You know, I got it out of my hands fast, but it was fully charred on the outside. It was metallic in nature. It had, you could look through a magnifying glass. Take a magnifying glass to it and see thirty or forty incredibly tightly packed, without a magnifying glass, looks like a single piece of metal. With a magnifying glass, it's obviously not. It's sandwiched metal of some kind, compressed to about a quarter of an inch in thickness. But obviously, thirty or forty separate pieces of metal somehow bonded together. The outside is very charred, as though it was burned, or it could have been in a crash, somehow scorched, maybe in reentry. Who knows? But it is claimed in the letter, and you can read the letter on my website, that this was from the exterior skin of the spacecraft. So that is the newest stuff, same source. Now on its way, actually already received, thank goodness, confirmation of that for testing. So that's where we are, folks, and it's a weird place to be. Now I'm afraid I've got. You know I don't dwell on this, but this is very serious. Are you a ham radio operator? I am, W6OBB. I got a message last night that I hope is wrong, but I'm afraid it is not. The American Radio Relay League has issued a warning that the 1997 ITU conference, World Radio Communications Conference, is coming up, and I don't mean to glaze over any eyes out there that don't care about this kind of thing. But what they will be considering is taking the 144 megahertz to 148 megahertz and the 420 to 450 megahertz bands away from radio amateurs and realocating them for low Earth satellite service, mobile satellite service. And if they take away the two-meter band and the 70-centimeter band from the hams, I am going to scream bloody damn murder. I'm telling you right now, I'm going to be very unhappy and I know a lot of you will be too. I say don't let them have it, guys. That's a two-meter band and the seventy-centimeter band. They better not. I hope that report is wrong and I'm going to check into it more. But that is fairly reliable information. How dare they? I mean it. How dare they?
+Well, they're looking. They're looking for isotopes now. That's they've come to that. Thank you again. I got a very sort of strained. I should have saved it, although I didn't have her permission to play it. So I got a very strained, urgent call from Linda Howe, Moulton Howe, asking me for permission to do a second destructive test. This comes on the heels because of all I just explained to you. This comes on the heels of receipt of the final materials from the gentleman who sent them, and these final materials were even more bizarre to my way of thinking. I will, I'll listen. I'll try to get some photographs of this newest stuff. I'll try. It is the most bizarre stuff you've ever seen. This newest material, and they scientists have just received that. You know, I got it out of my hands fast, but it was fully charred on the outside. It was metallic in nature. It had, you could look through a magnifying glass. Take a magnifying glass to it and see thirty or forty incredibly tightly packed, without a magnifying glass, looks like a single piece of metal. With a magnifying glass, it's obviously not. It's sandwiched metal of some kind, compressed to about a quarter of an inch in thickness. But obviously, thirty or forty separate pieces of metal somehow bonded together. The outside is very charred, as though it was burned, or it could have been in a crash, somehow scorched, maybe in reentry. Who knows? But it is claimed in the letter, and you can read the letter on my website, that this was from the exterior skin of the spacecraft. So that is the newest stuff, same source. Now on its way, actually already received, thank goodness, confirmation of that for testing. So that's where we are, folks, and it's a weird place to be. Now I'm afraid I've got. You know I don't dwell on this, but this is very serious. Are you a ham radio operator? I am, W6OBB. I got a message last night that I hope is wrong, but I'm afraid it is not. The American Radio Relay League has issued a warning that the 1997 ITU conference, World Radio Communications Conference, is coming up, and I don't mean to glaze over any eyes out there that don't care about this kind of thing. But what they will be considering is taking the 144 megahertz to 148 megahertz and the 420 to 450 megahertz bands away from radio amateurs and realocating them for low Earth satellite service, mobile satellite service. And if they take away the two-meter band and the 70-centimeter band from the hams, I am going to scream bloody damn murder. I'm telling you right now, I'm going to be very unhappy and I know a lot of you will be too. I say don't let them have it, guys. That's a two-meter band and the seventy-centimeter band. They better not. I hope that report is wrong and I'm going to check into it more. But that is fairly reliable information. How dare they? I mean it. How dare they?
 
 [02:02:43] Art Bell:  
 We'll be right back.
@@ -1195,10 +1201,10 @@ Hey, it's funny what can happen, and hey, to hear you say you'll march, man, tha
 Yeah, I don't do it frequently, but if they really are considering taking that away from the Hams, I will go to Geneva.
 
 [02:10:34] Caller 15:  
-Yeah, it's a hard call. There, you know, once you commit yourself, it's something. And you know, when you talked about, or that guy last night was talking about you bowing at the Fed and all that. Oh
+Yeah, it's a hard call. There, you know, once you commit yourself, it's something. And you know, when you talked about, or that guy last night was talking about you bowing at the Fed and all that.
 
 [02:10:48] Art Bell:  
-Yeah.
+Oh, yeah.
 
 [02:10:49] Caller 15:  
 I mean, hey, we like you out there. Hey, that 5-foot egg thing-that was a joke.

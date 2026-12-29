@@ -168,7 +168,13 @@ I would use both. Oh, absolutely use both. There, of course, there's nothing lik
 I have found it fascinating. I mean, I use it with, as I said, the CCRadio Plus, even the Yacht Boy 400. Oh, well, many, many other radios. Too numerous to mention on this show.
 
 [00:31:17] Art Bell:  
-The Select-A-Tenna is a unique device. It actually was the first thing the C. Crane Company ever sold, and it was originally invented as an aircraft direction finder, believe it or not, and they found out. Oh my God! Look what it does with a radio. And so they modified it a little bit, and it's this. It doesn't use batteries. It doesn't use anything like that. It's just a large inductive antenna that couples. You put it next to your radio and tune it, and oh, it'll increase your sensitivity, your radio sensitivity, many, many times. You will hear things you would never hear otherwise.
+The Select-A-Tenna is a unique device. It actually was the first thing the C. Crane Company ever sold, and it was originally invented as an aircraft direction finder,
+
+[00:31:26] Caller 3 (Don):  
+Oh my.
+
+[00:31:26] Art Bell:  
+Believe it or not, and they, they found out. Oh my God! Look what it does with a radio. And so they modified it a little bit, and it's this. It doesn't use batteries. It doesn't use anything like that. It's just a large inductive antenna that couples. You put it next to your radio and tune it, and oh, it'll increase your sensitivity, your radio sensitivity, many, many times. You will hear things you would never hear otherwise.
 
 [00:31:54] Caller 3 (Don):  
 Oh, I agree. I pick up Baltimore from here, and we're about maybe 200 miles. But I, you know, sometimes I just would like to pick it up better, and I also have a devilish time with a TV interference. I don't know if there's anything that can help that. And I understand that, but I mean, I'm a realist, but I'm a baseball fan, and I'm an AM listener. Of course, if you listen to Coast to Coast AM, you almost have to be.

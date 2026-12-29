@@ -418,10 +418,10 @@ Okay, I really appreciate it. I was listening one night, and it was about the re
 No, I didn't do that program. I think that may have been George.
 
 [00:35:54] Caller 9:  
-Yeah, that was George. Could you please tell me or connect me with one of your assistants as to who that is and where she is located and can be seen performing because I mean
+Yeah, that was George. Could you please tell me or connect me with one of your assistants as to who that is and where she is located and can be seen performing because-
 
 [00:36:06] Art Bell:  
-Where Marilyn is now?
+You mean where Marilyn is now?
 
 [00:36:08] Caller 9:  
 Where she
@@ -1177,7 +1177,7 @@ Absolutely.
 So, luckily, I managed to sort of dodge that bullet. You know, I was afraid they would think that I didn't like their girls. You know, and I had nothing against their girls. I just didn't want to. I just didn't want to be, you know, forced into sexual acts at gunpoint.
 
 [01:47:01] Art Bell:  
-God. So you kind of made friends of them.
+My God. So you kind of made friends of them.
 
 [01:47:07] Stanley Alpert:  
 That's right. You know, by the time we were done, they were suggesting that I join their gang.
@@ -1492,7 +1492,13 @@ They try to rob somebody down on one of the streets locally, and he runs up to m
 Caller, is that what your company advises you to do in a condition like that? If somebody's robbing you?
 
 [02:16:04] Caller 16 (Michael):  
-No, no, my company says just give them all they want and just step out of the van and give them the van also. Yeah, I've seen we've had guys here that the company has no way of stopping what's going to occur, and nobody afterwards tries to help the individual unless, for example, one person that did get shot got some help. We've had several drivers shot.
+No, no, my company says just give them all they want and just step out of the van and give them the van also.
+
+[02:16:12] Art Bell:  
+Yeah.
+
+[02:16:13] Caller 16 (Michael):  
+I've seen- we've had guys here that the company has no way of stopping what's going to occur, and nobody afterwards tries to help the individual unless, for example, one person that did get shot got some help. We've had several drivers shot.
 
 [02:16:36] Art Bell:  
 Yeah. All right. Listen, we're way short on time. I'm sorry to hear about all that, Stanley. We seem to be getting stories of people who decided to fight back, and that's kind of exactly the opposite. The advice you gave, right?
@@ -1648,7 +1654,13 @@ I just heard that call and maybe I'm just a good old Okie boy, but doing somethi
 What would you have done?
 
 [02:32:31] Caller 24 (Bob):  
-What would I have done? I would have yes told them. You know, I wasn't interested in their services. If they then began to approach me in a violent way, I would, without my concealed carry, legally concealed carry pistol, and you know, if my life was threatened, if my life wasn't threatened, that's not necessary. But people like this going around preying on the innocent. If we all start appeasing and giving in to what they want just immediately, right off the bat, that's simply going to encourage more of this. He said something a little while ago about the gun laws in Virginia needed to be changed to affect New York. My opinion, and I would ask, don't you feel that prosecuting the criminals and holding the criminals to account, if you use a gun to commit a crime, you are you know held to the letter of the law and have the book thrown at you, instead of infringing on my Second Amendment rights to purchase and own guns. I truly agree. Mental cases, you know, mentally ill people should not be able to get guns, and I agree with that. But at the same time, why should Virginia's gun laws be changed to help out New York? Why should New York enforce their law?
+What would I have done? I would have-
+
+[02:32:33] Art Bell:  
+Yes.
+
+[02:32:33] Caller 24 (Bob):  
+told them, you know, I wasn't interested in their services. If they then began to approach me in a violent way, I would, without my concealed carry, legally concealed carry pistol, and you know, if my life was threatened, if my life wasn't threatened, that's not necessary. But people like this going around preying on the innocent. If we all start appeasing and giving in to what they want just immediately, right off the bat, that's simply going to encourage more of this. He said something a little while ago about the gun laws in Virginia needed to be changed to affect New York. My opinion, and I would ask, don't you feel that prosecuting the criminals and holding the criminals to account, if you use a gun to commit a crime, you are you know held to the letter of the law and have the book thrown at you, instead of infringing on my Second Amendment rights to purchase and own guns. I truly agree. Mental cases, you know, mentally ill people should not be able to get guns, and I agree with that. But at the same time, why should Virginia's gun laws be changed to help out New York? Why should New York enforce their law?
 
 [02:33:45] Art Bell:  
 Well, okay. If you want to just look at the Virginia Tech thing, obviously we all know that Cho, the fellow who did this, had been was a danger to himself and others. I believe that little box was checked in a mental evaluation. Now that information definitely should have been available to the gun shop owner who did a background check on Cho before handing over the weapons, wouldn't you think?

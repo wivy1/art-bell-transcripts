@@ -1062,7 +1062,13 @@ Back now to my guest, Robert O. Dean. And Robert, where I was going was, if you 
 Not only would I have taken evidence that I could have shown people, but I would have said quite a few things, even beyond what I've said to you tonight, Art.
 
 [00:51:15] Art Bell:  
-Well, go ahead, don't stop. No, I mean, I again, I was so intrigued Monday. I mean, the CIA director with his head in his hands, going, "Oh my God, what is it that he was told that it was so conclusive, so dramatic, so had so much impact that they could drive him to that?"
+Well, go ahead. Don't stop now.
+
+[00:51:16] Robert O. Dean:  
+Well-
+
+[00:51:17] Art Bell:  
+I, I mean, I again, I was so intrigued Monday. I mean, the CIA director with his head in his hands, going, "Oh my God, what is it that he was told that it was so conclusive, so dramatic, so had so much impact that they could drive him to that?"
 
 [00:51:34] Robert O. Dean:  
 Well, I think the shock that he probably went through was primarily not so much of what he heard as the fact that he hadn't heard any of it before. Now, here's a guy who's the director of Central Intelligence, and Greer is telling him things that he had never heard before, and I think that was primarily what part of the shock was. I'm not so sure that the things that Stephen shared with him was that much of a shock.

@@ -125,7 +125,7 @@ All righty.
 So when I handed her the cigarette, her fingertip touched my fingertip, and I felt like a pinwheel going around in my belly when her fingertip touched mine, and the longer it spun, the more energy I got. Few days.
 
 [00:32:04] Art Bell:  
-She had a her fingertip was spinning?
+Wait a minute. She had a s- her fingertip was spinning?
 
 [00:32:07] Caller 2:  
 No, no. Actually, no. It felt like a pinwheel spinning in my belly with her fingertip touching my fingertip.
@@ -434,7 +434,7 @@ But okay, well, so did you argue even all that just said you were basically argu
 But you should well just because even if it's an infinitesimal risk, that doesn't mean you should take it needlessly. And if you've got really good other options, especially options that could be cheaper, like solar arrays have become much, much cheaper in recent years. Then you should use those other options. They're if they're safer and they're viable and they're also cheaper, then you should use them.
 
 [01:06:13] Art Bell:  
-Well, certainly I agree with that, and I think most people do. What are these deep space examinations of places where we've only got 10% of the light? Let's say so important as to even take that small risk.
+Well, certainly I agree with that, and I think most people do. What- are these deep space examinations of places where we've only got 10% of the light, let's say, so important as to even take that small risk?
 
 [01:06:29] John C. Mankins:  
 Well, and I think that's one of the reasons why for a number of the missions, at least to the outer planets or perhaps to objects that are closer to the sun, they're looking more and more at solar power just to avoid even the tiny possibility of an accident. Now, now, whether or not the science is really worth it-that's a-that's always a cultural issue. I mean, that's something that you've just got to sort of decide on. If you really thought that there was life down in those oceans under the ice at Europa, one of the moons of Jupiter, when you're down, you're not in space. You're down on the surface of Europa. You're down, sort of inside Jupiter's radiation field, where it's really intense. A person would be killed in a matter of minutes if they were in that kind of radiation. Solar arrays are going to get cooked. They'll just get destroyed by the radiation. So, if you really wanted to find out whether or not there were there was you know fish down or living things down under that ice, you probably need to use some kind of radioisotope source for the energy.
@@ -1154,10 +1154,7 @@ That would have been a viable idea though years ago -
 If it had been designed in. You know, if you go back to the decisions that were made during the Nixon administration, to in the face of strong budget cuts from the White House at that time, if you could go back then and somehow get a little extra money, another, you know, $1 billion, and design that in, then you could have done it. But putting it in after the fact is just very, very hard.
 
 [02:07:21] Art Bell:  
-Got it. Okay. First-time caller line. Your turn with John Mankins.
-
-[02:07:25] Caller 6:  
-Hi.
+Got it. Okay. First-time caller line. Your turn with John Mankins. Hi.
 
 [02:07:27] Art Bell:  
 Hello.

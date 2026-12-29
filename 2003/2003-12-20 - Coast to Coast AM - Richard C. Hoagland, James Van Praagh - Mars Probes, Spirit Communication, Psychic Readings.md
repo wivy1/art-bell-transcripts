@@ -1189,6 +1189,9 @@ You do.
 [01:02:36] James Van Praagh:  
 And I think you are, and I am, and everybody is.
 
+[01:02:38] Art Bell:  
+Uh, okay.
+
 [01:02:38] James Van Praagh:  
 I think we're all part of that God.
 
@@ -2297,10 +2300,10 @@ And so that's that was what I was fighting all my life.
 Well, I well I don't believe in that because I think, as I said earlier, very early in the show, that I believe the Bible's man made, and I think it's based on the Bible's based on spiritual belief. I mean, why is it written? It's about spirituality.
 
 [02:14:05] Art Bell:  
-The very first thing I think I hit you with was the Bible and what it says.
+The very first thing I think I hit you with was the Bible and what it says, so-
 
 [02:14:09] James Van Praagh:  
-So what's it written about? Spiritual truth.
+What's it written about? Spiritual truth.
 
 [02:14:11] Art Bell:  
 But then you come back to the Bible in a lot of what you say, so
@@ -2402,7 +2405,13 @@ Oh, definitely, that would do it.
 Oh yeah.
 
 [02:15:55] Art Bell:  
-No, no, no. I meant those. Oh no, no, no. I meant when you just see, I don't know. People have gone to cemeteries and they take pictures, and there's, you know, like fifty light reflections of the flash in the, you know, that's at least what it looks like to me.
+No, no, no. I meant-
+
+[02:15:55] James Van Praagh:  
+I have several of those.
+
+[02:15:57] Art Bell:  
+Oh no, no, no. I meant when you just see, I don't know. People have gone to cemeteries and they take pictures, and there's, you know, like fifty light reflections of the flash in the, you know, that's at least what it looks like to me.
 
 [02:16:10] James Van Praagh:  
 Right.
@@ -2720,7 +2729,13 @@ I guess you know, yeah, we can measure by the society that we live in. This, yea
 Or it could be genetic. It could just simply be that women are- I don't know- more likely to have time to think of esoteric things.
 
 [02:33:53] James Van Praagh:  
-Maybe because they give birth, also. Well, they're wired that way.
+Maybe because they give birth, also.
+
+[02:33:56] Art Bell:  
+Well-
+
+[02:33:56] James Van Praagh:  
+They- they're wired that way.
 
 [02:33:58] Art Bell:  
 Maybe.
@@ -2771,7 +2786,16 @@ Art, did you say east?
 Ah, yes.
 
 [02:36:12] Caller 9 (Marnie):  
-Hi, James. Hi. It's good to have you back.
+Hi, James.
+
+[02:36:13] James Van Praagh:  
+Hi.
+
+[02:36:13] Caller 9 (Marnie):  
+Art, it's good to have you back.
+
+[02:36:14] James Van Praagh:  
+Thank you.
 
 [02:36:14] Art Bell:  
 Thank you.
@@ -2990,10 +3014,10 @@ Exactly.
 And I had been, that had been a burning thing for me for years. And I thank you for asking that. And James, I thank you for answering it. Now, if this is true, how can you explain again how you can contact a soul?
 
 [02:43:07] James Van Praagh:  
-Sure. So first of all, don't think of it as just like you have a physical body. Don't think of the soul as just that physical body, and then it returns into that physical body. It is the essence of what a soul is is bigger and greater than we're aware of. So what I'm saying is that personality that you recently, so let's say you lost your father, and that personality of your father you knew of, that's what you want to communicate with. Well, that personality of your father that you knew on the earth, that's only one aspect of that person of that soul. That's only one aspect of that soul. So your father is much greater than just that one personality you know. So that part of that soul can come back and reincarnate, but the essence of what you know, that recent personality, can still exist in that spiritual dimension.
+Sure. So first of all, don't think of it as just like you have a physical body. Don't think of the soul as just that physical body, and then it returns into that physical body. It is the essence of what a soul is is bigger and greater than we're aware of. So what I'm saying is that personality that you recently, so let's say you lost your father, and that personality of your father you knew of, that's what you want to communicate with. Well, that personality of your father that you knew on the earth, that's only one aspect of that person of that soul. That's only one aspect of that soul. So your father is much greater than just that one personality you know. So that part of that soul can come back and reincarnate, but the essence of what you know, that recent personality, can still exist in that spiritual dimension. Make sense?
 
 [02:43:50] Art Bell:  
-Makes sense. But yes, it does. But is that a continued contemporary consciousness that you're communicating with?
+But- yes, it does. But is that- is that a continued contemporary consciousness that you're communicating with?
 
 [02:44:02] James Van Praagh:  
 It's a consciousness that, in a human form, we'd understand that the personality that we're linked with in this lifetime. That's what I'm talking about. This linking into this lifetime that you've shared together. That's what I'm speaking about, communication. Because that's the awareness.

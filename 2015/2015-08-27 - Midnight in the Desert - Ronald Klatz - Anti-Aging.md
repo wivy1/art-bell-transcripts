@@ -1215,7 +1215,13 @@ You know, if they're a grape, not grape, they're a raisin.
 Yeah, raisin.
 
 [01:18:04] Ronald Klatz:  
-You know, no nobody wants that. We're talking about you know seeing you know the oldest that I want to see myself or anyone else become is a great 65-year-old. Okay. And if you look at the people in Hollywood, I mean, just look at some of the you know the Hollywood actors and the actresses. You know, these people in their seventies and eighties and eighty-five.
+You know, no nobody wants that. We're talking about you know seeing you know the oldest that I want to see myself or anyone else become is a great 65-year-old. Okay. And if you look at the people in Hollywood, I mean, just look at some of the you know the Hollywood actors
+
+[01:18:22] Art Bell:  
+Yes.
+
+[01:18:22] Ronald Klatz:  
+And the actresses. You know, these people in their seventies and eighties and eighty-five.
 
 [01:18:27] Art Bell:  
 I know it's very suspicious.
@@ -2092,7 +2098,7 @@ Yes, I do.
 None of us are supposed to be giving out any kind of medical advice, so.
 
 [02:02:29] Caller 8 (Scott):  
-Oh, okay. Sorry,
+Oh, okay. Sorry, sorry.
 
 [02:02:30] Art Bell:  
 I understand. God's Gift.
@@ -2200,7 +2206,7 @@ Hi,
 Hello.
 
 [02:09:14] Caller 9 (Rebecca):  
-Talking to me?
+Are you talking to me?
 
 [02:09:15] Art Bell:  
 Yes, I am. Turn your radio or device off immediately.
@@ -2275,7 +2281,13 @@ All right, thank you. I have two questions. I will try to make quick. My first q
 They definitely you know bred stronger and stronger and stronger. There's no doubt about that, and they've bred for specific treat medical treatment as well.
 
 [02:12:57] Ronald Klatz:  
-Yeah, but I don't believe that they've inserted genes that have no natural
+Yeah, but I don't believe that they've inserted
+
+[02:12:59] Art Bell:  
+Right.
+
+[02:13:00] Ronald Klatz:  
+Genes that have no natural
 
 [02:13:02] Art Bell:  
 Right
@@ -2371,7 +2383,7 @@ Good night.
 Stay on the line. I want to talk to you about something.
 
 [02:18:31] Art Bell:  
-All right, all right, right. I will actually. Private and secret medical advice.
+All right, all right, right, right. I will actually. Private and secret medical advice.
 
 [02:18:40] Art Bell:  
 Keep an eye on my picture. From the sound of his voice, I might be getting younger and younger and younger, younger, younger.

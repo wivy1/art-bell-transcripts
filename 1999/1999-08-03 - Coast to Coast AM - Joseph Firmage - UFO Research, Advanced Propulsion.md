@@ -734,7 +734,7 @@ Yes, he is. And I, you know, as I was listening to the first two hours, I wanted
 Yes.
 
 [01:40:28] Caller 1 (Carol):  
-I had been thinking things, and by the time he got to number three, I started writing down thoughts, and I thought, gee, I wish there was some place, you know, for my particular loves in here. And when he got to number four, I'm going, "Hallelujah!"
+I had been thinking things, and by the time he got to number three, I started writing down thoughts, and I thought, gee, I wish there was some place, you know, for my particular loves in here. And when he got to number four, I'm going, "Hallelujah!" Anyway.
 
 [01:40:50] Art Bell:  
 Obviously, he's a man- It's so nice to see somebody with the resources of Mister Firmage,
@@ -887,7 +887,13 @@ I mean, you can go out and buy a 400 or 500 megahertz machine now for- actually,
 But I guess I don't know. CPU power must run exponentially or something because I know a friend who's got a 266, which is just over twice what mine is, and he's running about 35 hours.
 
 [01:47:29] Art Bell:  
-Yeah, yep, yep, yep. That's about right. It is though. Tell everybody, is that exciting to watch run or what?
+Yeah, yep, yep, yep. That's about right.
+
+[01:47:30] Caller 2 (Mark):  
+That's strange. All right, also-
+
+[01:47:32] Art Bell:  
+It is though. Tell everybody, is that exciting to watch run or what?
 
 [01:47:37] Caller 2 (Mark):  
 It is, yeah. It's a really neat concept.

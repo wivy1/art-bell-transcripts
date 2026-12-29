@@ -2569,7 +2569,13 @@ Do you own an SUV, Howard?
 No, I own a pair of shoes, actually bedroom slippers, and I go everywhere by subway and foot. But if that New York is one of the only cities you can get away with that, and in the world.
 
 [02:28:23] Art Bell:  
-Well, that's true. That's true. In New York City, you can indeed get away with that. I just wanted to see if indeed you were, well, walking the walk.
+Well, that's true. That's true. In New York City, you can indeed get away with that.
+
+[02:28:28] Howard Bloom:  
+Right. Right.
+
+[02:28:29] Art Bell:  
+I just wanted to see if indeed you were, well, walking the walk.
 
 [02:28:33] Howard Bloom:  
 Walking the walk. Yes, I'm definitely walking the walk.

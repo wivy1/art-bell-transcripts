@@ -130,13 +130,19 @@ It's not the same, but they are interrelated. They're interlocked in a very pecu
 Right,
 
 [00:10:53] Al Bielek:  
-As a north pole and a south pole,
+Has a north pole and a south pole,
 
 [00:10:54] Art Bell:  
 Right,
 
 [00:10:55] Al Bielek:  
-And according to the textbooks, the lines of force go from the north pole to the south pole, and they interconnect in a more or less linear manner, which is not true, because there is apparatus exists today to prove that the magnetic field of the north pole does not cross over and to the south pole or vice versa, there is a wall in the middle called the Bloch wall, where the two fields intermingle, and this is actually observable with the proper equipment. It's not observable by using the old tried and true method of iron filings, because what you do when you use iron filings is you magnetize each one of those little pieces of iron, and they all become magnets in a line, and they all line up like there was no external field.
+And according to the textbooks, the lines of force go from the north pole to the south pole,
+
+[00:11:00] Art Bell:  
+Okay.
+
+[00:11:01] Al Bielek:  
+And they interconnect in a more or less linear manner, which is not true, because there is apparatus exists today to prove that the magnetic field of the north pole does not cross over and to the south pole or vice versa, there is a wall in the middle called the Bloch wall, where the two fields intermingle, and this is actually observable with the proper equipment. It's not observable by using the old tried and true method of iron filings, because what you do when you use iron filings is you magnetize each one of those little pieces of iron, and they all become magnets in a line, and they all line up like there was no external field.
 
 [00:11:39] Art Bell:  
 That's true.
@@ -274,16 +280,16 @@ No, radians is a measurement. In other words, it takes six radians for one compl
 I've got you.
 
 [00:18:44] Al Bielek:  
-And then then
+And, uh-
 
-[00:18:45] Art Bell:  
-You said
+[00:18:44] Art Bell:  
+And, and then you said-
 
 [00:18:45] Al Bielek:  
-Six radians equals, according to mathematics, six radians equals three hundred.
+Six radians equals, according to mathematics, six radians equals circumference.
 
 [00:18:49] Art Bell:  
-Okay, 360 degrees.
+Three hundred and six- Okay, 360 degrees.
 
 [00:18:52] Al Bielek:  
 Right, exactly.
@@ -301,10 +307,10 @@ Okay, let me come back to the RF for a second. In that year, in 1940, 160 megahe
 Not really. It exotic, but it's but not beyond the range of let us say practical reality, because the Navy was already working with radar systems running at 200 megahertz.
 
 [00:19:41] Art Bell:  
-Yeah, that's
+Yeah, that's true.
 
 [00:19:41] Al Bielek:  
-True. 400 up to 500 megs with push-pull triodes. This was before the days of the magnetron, when the magnetron was snuck over from England in late 1940 and went to Western Electric to be duplicated and manufactured. They suddenly had a quantum leap in radar because they went up to 9.5 gigahertz. This was in production equipment in 1941.
+400 up to 500 megs with push-pull triodes. This was before the days of the magnetron, when the magnetron was snuck over from England in late 1940 and went to Western Electric to be duplicated and manufactured. They suddenly had a quantum leap in radar because they went up to 9.5 gigahertz. This was in production equipment in 1941.
 
 [00:20:03] Art Bell:  
 Good lord, Al. We're at a break point. Relax. We'll be right back to you. This is absolutely fascinating stuff. And in case you don't know it, what you're listening to is a technical description of a time machine. Listen very carefully. This is the independent CBC Radio Network.
@@ -361,7 +367,13 @@ Yes,
 To both radar and.
 
 [00:23:58] Al Bielek:  
-Well, at that time they weren't concerned really about radar because this was 1940 and radar was not yet accepted throughout the fleet.
+Well, at that time they weren't concerned really about radar because this was 1940 and
+
+[00:24:01] Art Bell:  
+Right.
+
+[00:24:01] Al Bielek:  
+radar was not yet accepted throughout the fleet.
 
 [00:24:04] Art Bell:  
 Very good point. Very good point. So it actually became invisible. Now when it did, Al, I mean here's a ship in the water displacing water, right?
@@ -1177,10 +1189,10 @@ Now, what light are you talking about?
 The light directly out of the tubes.
 
 [01:16:44] Art Bell:  
-All right, these were 6L6 glass tubes. Yes,
+All right, these were 6L6 glass tubes?
 
 [01:16:47] Al Bielek:  
-They were glass. The old G's.
+Yes, they were glass. The old G's.
 
 [01:16:49] Art Bell:  
 The okay, and so you began to see a glow about them.
@@ -1579,10 +1591,10 @@ But even after being smashed, the fields persisted for some time.
 About two minutes.
 
 [01:37:44] Art Bell:  
-About two minutes. Enough
+About two minutes. Are you-
 
 [01:37:47] Al Bielek:  
-For him to jump overboard and be retransported back to the future. I say two minutes. It was approximate. We didn't have a stopwatch to measure it. It might have been longer.
+Long enough for him to jump overboard and be retransported back to the future. I say two minutes. It was approximate. We didn't have a stopwatch to measure it. It might have been longer.
 
 [01:37:58] Art Bell:  
 The field was probably radically changing during that two minutes.
@@ -1935,7 +1947,7 @@ Caused a rupture in spacetime, which literally allowed very large numbers of ali
 So that tells you then, or everybody, why that technology is presently very dark and kept as secret as ever.
 
 [02:00:40] Al Bielek:  
-Right. And I wouldn't any more give away a secret of how to build an atomic bomb, and who with a secret how to build a time machine. There are certain things which should be in the public domain. There are other things which are well kept secret for very good reasons.
+Right. And I wouldn't any more give away a secret of how to build an atomic bomb than I would the secret how to build a time machine. There are certain things which should be in the public domain. There are other things which are well kept secret for very good reasons.
 
 [02:00:56] Art Bell:  
 Well said, Al. It has been a pleasure, my friend. It's been too long. Hopefully, we'll get a chance to do it again. I think it's the best interview we've done.

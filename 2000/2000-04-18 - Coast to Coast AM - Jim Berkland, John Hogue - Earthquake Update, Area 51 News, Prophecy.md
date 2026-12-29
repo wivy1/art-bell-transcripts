@@ -191,7 +191,19 @@ But the Chinese don't have the same kind of PR problem that we do.
 Well, internationally, they do. Well, I spoke. They said that they had instead of steel reinforcing bars, they used bamboo instead of high density concrete. They were using low lime mortar.
 
 [00:16:25] Art Bell:  
-Let me tell you a little story, Jim. I was in Hong Kong, China, and then up into communist China, a few years ago, three years ago, or whatever. And do you know they still build their high-rise buildings with bamboo? I mean, it's everywhere.
+Let me tell you a little story, Jim. I was in Hong Kong, China, and then up into communist China, a few years ago, three years ago, or whatever. And do you know they still build their high-rise buildings-
+
+[00:16:37] Jim Berkland:  
+With bamboo?
+
+[00:16:37] Art Bell:  
+With bamboo.
+
+[00:16:38] Jim Berkland:  
+Uh-huh.
+
+[00:16:38] Art Bell:  
+I mean, it's everywhere.
 
 [00:16:40] Jim Berkland:  
 I know. I thought myself.
@@ -200,7 +212,7 @@ I know. I thought myself.
 I looked at that. I went, "Are these people out of their minds?" If they have an earthquake in Hong Kong, it's unimaginable.
 
 [00:16:50] Jim Berkland:  
-Yeah, they're mostly on solid rock, which is one advantage. But it, I wouldn't trust bamboo too far for an magnitude quake. We've seen too much evidence to the contrary.
+Yeah, they're mostly on solid rock, which is one advantage. But it, I wouldn't trust bamboo too far for an eight magnitude quake. We've seen too much evidence to the contrary.
 
 [00:17:01] Art Bell:  
 As a construction worker, I wouldn't be too wild about that bamboo.
@@ -833,7 +845,7 @@ On the basis of what her guides have told her. Mainly, I would have to say that 
 Right.
 
 [01:34:51] John Hogue:  
-We've had him on the show.
+You've had him on the show.
 
 [01:34:52] Art Bell:  
 Absolutely.
@@ -884,7 +896,13 @@ A little farther down, but it's still moving toward the equator.
 Yeah,
 
 [01:36:23] Art Bell:  
-A long way. A lot, 40 degrees.
+A long way.
+
+[01:36:23] John Hogue:  
+About 40 degrees.
+
+[01:36:24] Art Bell:  
+A long- 40 degrees?
 
 [01:36:25] John Hogue:  
 Yeah, well, it'd be around that. Yes, North Pole would be a few hundred miles east of Tokyo, in the Pacific.
@@ -1259,13 +1277,19 @@ Well, they tell me basically the same thing that we have. There are certain warn
 Right.
 
 [02:35:09] John Hogue:  
-Give you some other the when the white man, the white brother, would suspend iron ropes into the air, and the sky would be crisscrossed with cobwebs, suspend.
+Give you some other the when the white man, the white brother, would suspend iron ropes into the air, and the sky would be crisscrossed with cobwebs.
 
 [02:35:22] Art Bell:  
-Whoa! Hold on. Suspend iron ropes into the air.
+Sus- suspend. Whoa! Hold on. Suspend iron ropes into the air.
 
 [02:35:26] John Hogue:  
-Yes, these are telegraph wires, iron horses. Oh, iron ropes in the air, or telephone.
+Yes, these are telegraph wires, iron horses.
+
+[02:35:29] Art Bell:  
+Oh!
+
+[02:35:30] John Hogue:  
+Iron ropes in the air, or telephone.
 
 [02:35:32] Art Bell:  
 And then what did you say about the crisscrossing?
@@ -1616,7 +1640,7 @@ The antithesis of the Manhattan Project.
 Yes.
 
 [03:15:14] Art Bell:  
-All right. West of the Rockies, you're on here with John Hogue. Hi.
+All right. West of the Rockies, you're on the air with John Hogue. Hi.
 
 [03:15:17] Caller 5 (Olan):  
 Hi there. This is Olan in Culver City, California.

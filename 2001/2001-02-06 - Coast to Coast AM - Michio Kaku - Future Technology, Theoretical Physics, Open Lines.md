@@ -404,7 +404,7 @@ Oh, that's right. That was when I got the I had the box here, and I was going to
 Ah.
 
 [00:31:29] Art Bell:  
-And I called you to find out if you're a local guy. I remember.
+And I called you to find out if you're a local guy. Yeah, I remember.
 
 [00:31:32] Caller 5:  
 I would have loved to have done it, sure.
@@ -857,10 +857,10 @@ Dust particles?
 Yeah, the military and corporations are looking at computers the size of dust particles. This is called smart dust. If you have a battlefield, for example, and you spray it with dust particles, these dust particles can have sensors on it because each dust particle has little pieces of silicon etched on as transistors, which then sense the battlefield, and so the military is quite interested in this. The idea that you can simply spray over a battlefield dust, which monitors troop movements, allows you to guide missiles and essentially see the whole battlefield in three dimensions.
 
 [00:55:49] Art Bell:  
-Wow. Well, all I know is I don't want my toilet complaining about tacos or whatever it was I consumed yesterday. And
+Wow. Well, all I know is I don't want my toilet complaining about tacos or whatever it was I consumed yesterday.
 
 [00:55:57] Michio Kaku:  
-Telling you that you eat too much.
+And telling you that you eat too much.
 
 [00:55:58] Art Bell:  
 That's right. That's right.
@@ -1058,7 +1058,7 @@ That's not even us. That's a Type One civilization.
 Well, then what are we?
 
 [01:15:33] Michio Kaku:  
-Planetary.
+Fully planetary.
 
 [01:15:33] Art Bell:  
 Okay, what are we?
@@ -2024,7 +2024,13 @@ Okay, the best projection, and in my book, *Visions*, I always interview the bes
 You're right.
 
 [02:35:56] Michio Kaku:  
-People in the third world literally give birth to their pension plan because there is no pension plan in many poor countries, that's why they have kids. But once you become middle class, then you want to have 1.5 children, and that's what happened to Japan. That's what happened, of course, in Europe in the last century, and that's what's happening to China now as they become more and more middle class. And as the world becomes middle class, they're going to want to have 1.5 children, not 12, 10 children. And that means that by the year 2100, as we approach a Type One civilization, assuming we make it to Type One status unscratched, then the population of the world will gradually stabilize to around 11 billion. And the big question is, can we tolerate that many people?
+People in the third world literally give birth to their pension plan because there is no pension plan in many poor countries, that's why they have kids. But once you become middle class, then you want to have 1.5 children, and that's what happened to Japan. That's what happened, of course, in Europe in the last century, and that's what's happening to China now as they become more and more middle class. And as the world becomes middle class, they're going to want to have 1.5 children, not 12, 10 children. And that means that by the year 2100, as we approach a Type One civilization, assuming we make it to Type One status unscratched, then the population of the world will gradually stabilize to around 11 billion.
+
+[02:36:36] Art Bell:  
+Okay.
+
+[02:36:36] Michio Kaku:  
+And the big question is, can we tolerate that many people?
 
 [02:36:39] Art Bell:  
 Is that supportable? Well, with the ice chunks breaking off, with the ice thinning, with the ozone problems and all the rest of it. What's the answer to that?

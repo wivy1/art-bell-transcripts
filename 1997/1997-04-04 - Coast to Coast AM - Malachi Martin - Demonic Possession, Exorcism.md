@@ -275,7 +275,10 @@ Since 1970.
 Since 1970.
 
 [00:25:19] Art Bell:  
-800% since 1970. 800%.
+800% since 1970.
+
+[00:25:20] Malachi Martin:  
+800%.
 
 [00:25:22] Malachi Martin:  
 And then we have new phenomena that we never met that time. For instance, we now have a series of twenty-somethings and thirty-somethings, mainly men, but some women, but mainly young men, successful men in brokerage, in medicine, in science, in architecture, in politics, who come and say, "Look, Father, I wanted such and such a thing. I wanted a job. I wanted a salary. I wanted a position in this university. I wanted that lady, that woman." And I, finally, in my desperation, I made a pact with the devil, and I got what I wanted. But now he won't let me go. Please help me. We never had that before. That's a very new phenomenon, and they're all twenty-somethings and thirty-somethings.
@@ -1481,7 +1484,13 @@ This is Suzanne calling you. I was really interested. I talked to my or tried to
 Yes.
 
 [02:14:40] Caller 1 (Suzanne):  
-And also, I'm noticing a number of people, particularly on television, and they seem to be like trying. Are they communicating with accuracy? Scary enough with dead spirits, particularly people who've lost relatives. And I wanted to know what you thought about that.
+And also, I'm noticing a number of people, particularly on television, and they seem to be like trying. Are they communicating with accuracy? Scary enough with dead spirits, particularly people who've lost relatives.
+
+[02:14:56] Malachi Martin:  
+Mm-hmm.
+
+[02:14:56] Caller 1 (Suzanne):  
+And I wanted to know what you thought about that.
 
 [02:14:58] Art Bell:  
 All right, all right. What is that, Father?
@@ -2093,7 +2102,13 @@ It's good to talk to you, Father Martin.
 Thank you.
 
 [02:43:42] Caller 7 (Jack):  
-I happen to be a member of a different faith, but I've always been fascinated when you've been on the show. My question is, I'm 40 years old, and there's been so much talk, even in my own faith, of this being the last days and the second coming being just around the corner.
+I happen to be a member of a different faith, but I've always been fascinated when you've been on the show. My question is, I'm 40 years old, and there's been so much talk, even in my own faith, of this being the last days and the second
+
+[02:43:55] Malachi Martin:  
+Yes.
+
+[02:43:55] Caller 7 (Jack):  
+coming being just around the corner.
 
 [02:43:57] Unknown Speaker 5:  
 Yeah.
@@ -2249,7 +2264,13 @@ Ah.
 Yeah. The question is, is I find today a lot of people really don't think that there is truly a tangible evil out there, and do you think that it's just become people become too desensitized?
 
 [02:50:24] Malachi Martin:  
-Oh yes. Besides, this is a very good PR job about Lucifer. I mean, the best spy is somebody you don't know is a spy. The best enemy in this society is the one you don't know is the enemy.
+Oh yes. Besides, this is a very good PR job about Lucifer.
+
+[02:50:29] Caller 8 (Jason):  
+Yeah.
+
+[02:50:29] Malachi Martin:  
+I mean, the best spy is somebody you don't know is a spy. The best enemy in this society is the one you don't know is the enemy.
 
 [02:50:37] Unknown Speaker 6:  
 Right.
@@ -2546,10 +2567,10 @@ No no no no no no no no no. We say we don't say come from human beings. Comes fr
 I would say I would say those the person or people that wrote it. I guess.
 
 [03:01:09] Malachi Martin:  
-Okay. Okay. All right. You have a right to say that, but you're wrong. But half
+Okay. Okay. All right. You have a right to say that, but you're wrong. But- doesn't matter.
 
-[03:01:13] Caller 10 (Bill):  
-Doesn't matter. I would say those human beings wrote it. So human beings made it up to begin with.
+[03:01:14] Caller 10 (Bill):  
+I would say those human beings wrote it. So human beings made it up to begin with.
 
 [03:01:17] Malachi Martin:  
 Uh-huh.
@@ -2633,7 +2654,7 @@ I can't assume that.
 All right.
 
 [03:02:57] Malachi Martin:  
-It demonstrates to me scientifically.
+I want it demonstrated to me scientifically.
 
 [03:03:00] Caller 10 (Bill):  
 Okay, say for the sake of argument that the universe is pretty much teeming with life, intelligent life, different forms of intelligent life.

@@ -1054,7 +1054,7 @@ Yep, it's not.
 It's not a volcano.
 
 [01:02:41] Richard C. Hoagland:  
-But you're perceptive. You're looking at the right kind of stuff.
+But, but you're, but you're perceptive. You're looking at the right kind of stuff.
 
 [01:02:44] Art Bell:  
 All right, hold on, Richard. We're at the bottom of the hour. My guest is Richard C. Hoagland, the Enterprise fellow. I'm Art Bell from the High Desert. This is Coast to Coast AM.
@@ -2002,13 +2002,19 @@ Past those rooms, you know, for centuries, and no one has fallen mysteriously il
 Very good point.
 
 [01:49:57] Richard C. Hoagland:  
-And you know, there are hundreds and thousands of tourists every year. No, it was. I believe that the archaeologist, when he said, you know, high, he meant anomalously high by background standards, right? Not killingly high.
+And you know, there are hundreds and thousands of tourists every year. No, it was. I believe that the archaeologist, when he said, you know, high, he meant anomalously high by background standards.
+
+[01:50:08] Art Bell:  
+Right.
+
+[01:50:09] Richard C. Hoagland:  
+Not killingly high.
 
 [01:50:10] Art Bell:  
-Got-
+Got, gotcha.
 
 [01:50:11] Richard C. Hoagland:  
-If you think about it, depending upon the kind of radiation and the kind of reactor, if it was as I estimate, you know, 13,000 years old,
+And if you, if you think about it, depending upon the kind of radiation and the kind of reactor, if it was as I estimate, you know, 13,000 years old,
 
 [01:50:21] Art Bell:  
 Then the worst of it could be far past.
@@ -2455,10 +2461,10 @@ All right,
 All right. Go to number seven.
 
 [02:02:33] Art Bell:  
-Okay. Summarizing as we go, Richard, what are we? What are we saying? Okay.
+Okay. Summarizing as we go, Richard, what are we, what are we saying here?
 
 [02:02:38] Richard C. Hoagland:  
-Number seven is a plot of the two images: the daytime IR and the nighttime IR.
+Okay. Number seven is a plot of the two images: the daytime IR and the nighttime IR.
 
 [02:02:43] Art Bell:  
 Yes.
@@ -3330,8 +3336,8 @@ Yep. Ours are.
 [02:37:54] Caller 13 (Brian):  
 Okay. The probes that they send-who builds them? Like Lockheed or Northrop.
 
-[02:38:02] Richard C. Hoagland:  
-Contracts are put out to American industry, and most of them are built by Lockheed Martin.
+[02:38:00] Richard C. Hoagland:  
+Well, contracts are put out. Contracts are put out to American industry, and most of them are built by Lockheed Martin.
 
 [02:38:06] Caller 13 (Brian):  
 Okay. So let's assume a person, say, of the wealth of Bill Gates or somebody like that, decides that they want a probe. Can they buy one?
@@ -3568,10 +3574,10 @@ Boy, if we ever thought of that in the past,
 Believe me, we have tried. And actually, we found an old radio telescope down in Georgia that we looked at. It was one of the 1960s dishes in fairly good condition. It could have been, you know, repaired and made to work and all that. And we started looking into the coding problem because what NASA does is they code these signals in a binary language that basically is unbreakable, and the only people that have the key to break the code is NASA. So even if you intercept the signal without the code, you're nowhere.
 
 [02:45:07] Art Bell:  
-Well, why do they have it encoded, Richard? Not-
+Well, why do they have it encoded, Richard?
 
 [02:45:10] Richard C. Hoagland:  
-I wonder why.
+God, I wonder why, Art.
 
 [02:45:11] Art Bell:  
 Well, I do too. I mean, is it to protect the Russians from getting these images? Why not send them in the clear?
@@ -3631,7 +3637,7 @@ Yeah, that's true.
 Find that piece, Ramona.
 
 [02:46:34] Art Bell:  
-Actually, it was pretty. It was kind of jagged, Richard. So I'm not sure how non-invasive it would be. Anything else, caller? I guess the caller is gone.
+Actually, it was pretty, it was, it was kind of jagged, Richard. So I'm not sure how inva- non-invasive it would be. Anything else, caller? I guess the caller is gone.
 
 [02:46:48] Richard C. Hoagland:  
 He went away.

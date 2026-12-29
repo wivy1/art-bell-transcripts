@@ -533,7 +533,13 @@ I see. 300 years is a lot longer, from my point of view as a mere mortal, than s
 Yes.
 
 [00:41:01] Art Bell:  
-All right, Larry. What I'm going to do is let some of the audience at you if you want to stay around. All right, stay around then, Larry. Larry Wilson, going in the same direction as Gordon-Michael Scallion, starting in a different place, but the destination sounds an awful lot like what Mr. Scallion is predicting. We'll be right back.
+All right, Larry. What I'm going to do is let some of the audience at you if you want to stay around.
+
+[00:41:08] Larry Wilson:  
+Sure.
+
+[00:41:09] Art Bell:  
+All right, stay around then, Larry. Larry Wilson, going in the same direction as Gordon-Michael Scallion, starting in a different place, but the destination sounds an awful lot like what Mr. Scallion is predicting. We'll be right back.
 
 [00:42:22] Art Bell:  
 From the Great American High Desert here in the Southwest. Good morning, I'm Art Bell. This is Coast to Coast AM. My guest is Larry Wilson, and I've tried to approach this from all angles. Larry Wilson is a student of the Bible. Larry Wilson is a student of science. Based on both, he believes two comets are about to plow into Earth, and I'm going to let you ask him questions in a moment.
@@ -1201,7 +1207,13 @@ Caller, that is what's unnerved me. I, you know the way I feel about this quicke
 Yes.
 
 [01:16:38] Art Bell:  
-Which I don't necessarily relate to the Bible or anything else. Right. But then I listen to Scallion. You study Edgar Cayce, or you listen to Larry Wilson. They all seem to be saying about the same thing, and that that unnerves the hell out of me.
+Which I don't necessarily relate to the Bible or anything else.
+
+[01:16:42] Caller 8:  
+Right.
+
+[01:16:42] Art Bell:  
+But then I listen to Scallion. You study Edgar Cayce, or you listen to Larry Wilson. They all seem to be saying about the same thing, and that that unnerves the hell out of me.
 
 [01:16:52] Caller 8:  
 I agree, and I think what's eerie about it is that with Scallion and all these other people, there is no, how should I say it? There is no consequence to the decision and the faith you put in it. If Scallion, if everybody's right, the only person that has a consequence to it is this man's belief and Christian's belief, because in that sense there is a heaven and a hell. If Scallion's right and we die and we just turn into some goo, who cares? But if the Bible is right,
@@ -1219,13 +1231,37 @@ Yes,
 And an eternity. Other beliefs say, well, if you're a good person, this and that. Christianity believes that if you've given your life to Christ and trusted in Him for your salvation, you'll survive.
 
 [01:17:46] Art Bell:  
-All right. See, this is where, thank you, caller. Larry, This is where I run into all kinds of trouble personally with religion. Right. Right. I don't think, in other words, there are good people and there are bad people. We talk about them on the air here all the time.
+All right. See, this is where, thank you, caller. Larry, This is where I run into all kinds of trouble personally
+
+[01:17:53] Larry Wilson:  
+Right.
+
+[01:17:54] Art Bell:  
+with religion.
+
+[01:17:55] Larry Wilson:  
+Right.
+
+[01:17:56] Art Bell:  
+I don't think, in other words, there are good people and there are bad people. We talk about them on the air here all the time.
 
 [01:18:02] Larry Wilson:  
 Right.
 
 [01:18:02] Art Bell:  
-And it is not my belief that if somebody didn't sprinkle water on your head, or you've not been born again, or whatever it is that people say you've got to do to be one of the lucky few that'll get sucked up just before whatever happens happens. Right. Right. I think there are good people who will, if there is going to be the great suck up, will be on their way, even though they didn't go to church every Sunday.
+And it is not my belief that if somebody didn't sprinkle water on your head, or you've not been born again, or whatever it is that people say you've got to do to be one of the lucky few that'll get sucked up just before whatever happens happens.
+
+[01:18:17] Larry Wilson:  
+Right. Right.
+
+[01:18:19] Art Bell:  
+I think there are good people who will, if there is going to be the great suck up, will be on their way,
+
+[01:18:26] Larry Wilson:  
+Sure.
+
+[01:18:27] Art Bell:  
+even though they didn't go to church every Sunday.
 
 [01:18:27] Larry Wilson:  
 That's right.
@@ -1258,7 +1294,13 @@ I can't believe I got through. I've got a bunch of things I need to say real qui
 Do it real quick.
 
 [01:19:37] Caller 9:  
-Okay. First of all, the Bible is very clear on a couple things that no man knows the time or the hour when Jesus Christ is going to return. Right. The Jehovah's Witnesses have been doing this for the last century, and every time they've predicted, they've tripped themselves up and have to reset the date.
+Okay. First of all, the Bible is very clear on a couple things that no man knows the time or the hour when Jesus Christ is going to return.
+
+[01:19:46] Art Bell:  
+Right.
+
+[01:19:46] Caller 9:  
+The Jehovah's Witnesses have been doing this for the last century, and every time they've predicted, they've tripped themselves up and have to reset the date.
 
 [01:19:52] Art Bell:  
 Yeah.
@@ -2383,7 +2425,13 @@ Yeah, I've got a solution to the welfare problem.
 Yeah, what is that?
 
 [03:06:39] Caller 26:  
-All right, now if you're going to get welfare, you have to turn in your TV. Okay, and also on on the on you know what happened up in L.A. yesterday with the kid getting killed. You know it does. You know I agree. We'll incorporate your ATF into getting those gangs. Of course, you know they're not-they're not going to be going after a church this time.
+All right, now if you're going to get welfare, you have to turn in your TV. Okay, and also on on the on you know what happened up in L.A. yesterday with the kid getting killed.
+
+[03:06:54] Art Bell:  
+Yeah.
+
+[03:06:55] Caller 26:  
+You know it does. You know I agree. We'll incorporate your ATF into getting those gangs. Of course, you know they're not-they're not going to be going after a church this time.
 
 [03:07:02] Art Bell:  
 Yeah.
@@ -2452,7 +2500,19 @@ Right. But once we get in a mindset of oh, this is inevitable, and then we start
 The bombing in Oklahoma. There's a guy who got up and did a good thing.
 
 [03:09:20] Caller 27:  
-Right, but how? That was one person or a few people. How many people? Thanks, you're really true. Really did good stuff there. Of course, after the fact.
+Right, but how? That was one person or a few people. How many people
+
+[03:09:26] Art Bell:  
+Thanks, you're really cheering me up.
+
+[03:09:27] Caller 27:  
+really did good stuff there
+
+[03:09:30] Art Bell:  
+Of course.
+
+[03:09:30] Caller 27:  
+after the fact?
 
 [03:09:30] Art Bell:  
 Of course, that is true.

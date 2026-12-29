@@ -1027,10 +1027,16 @@ Yeah, and simply because I mean it's so long, and I mean it's called drowning. J
 God. All right. It sounds like a child being drowned. So, any other provenance you can give us on it? I mean,
 
 [00:47:57] Brendan Cook:  
-Yeah. So the context of this. This was in a old mental asylum in Ogden, Utah, and the building was abandoned. Had been abandoned for years. The owner of the building was renovating it. She had called us in to, you know, investigate these things that were happening while they were doing the renovations. Something apparently was upset. We had set up our equipment. We had gone through, you know, done a regular investigation, and I decided I was going to leave my mic, and because I had this big condenser mic in this room, kind of in the back of the building, and I was just going to leave it there, and then we were all going to go. I don't even know where we went. We went outside, and yeah, so we were out for a while. There was nobody in this building. There should have been really no sound other than maybe cars driving by. And about 10 minutes in, this picked up, and I mean, I remember hearing this and just. Well, I didn't even want to show you, Barb. Yeah, because I mean,
+Yeah. So the context of this. This was in a old mental asylum in Ogden, Utah, and the building was abandoned. Had been abandoned for years. The owner of the building was renovating it. She had called us in to, you know, investigate these things that were happening while they were doing the renovations. Something apparently was upset. We had set up our equipment. We had gone through, you know, done a regular investigation, and I decided I was going to leave my mic, and because I had this big condenser mic in this room, kind of in the back of the building, and I was just going to leave it there, and then we were all going to go. I don't even know where we went. We went outside, and yeah, so we were out for a while. There was nobody in this building. There should have been really no sound other than maybe cars driving by. And about 10 minutes in, this picked up, and I mean, I remember hearing this and just. Well, I didn't even want to show you, Barb.
+
+[00:49:05] Barbara McBeath:  
+Yeah.
+
+[00:49:06] Brendan Cook:  
+Because I was like-
 
 [00:49:07] Barbara McBeath:  
-He didn't tell us about it for a day or two after he heard it because it was recording into his computer from the condenser mic.
+I mean, he didn't tell us about it for a day or two after he heard it because it was recording into his computer from the condenser mic.
 
 [00:49:15] Art Bell:  
 All right, so I'm not going to hear any of your voices at all. Everything I hear
@@ -2716,10 +2722,10 @@ Brendan's not here. It's Barry now. Brendan had to take off for work.
 I apologize.
 
 [02:06:47] Art Bell:  
-That's right.
+That's all right. Go ahead.
 
 [02:06:48] Caller 8 (Dustin):  
-On the way home from work. Barbara, I want to echo Art's sentiment. Hearing your voice is like running into an old friend. It's good to hear you.
+On my way home from work. Barbara, I want to echo Art's sentiment. Hearing your voice is like running into an old friend. It's good to hear you.
 
 [02:06:57] Barbara McBeath:  
 Thank you. That's very nice. I appreciate that.

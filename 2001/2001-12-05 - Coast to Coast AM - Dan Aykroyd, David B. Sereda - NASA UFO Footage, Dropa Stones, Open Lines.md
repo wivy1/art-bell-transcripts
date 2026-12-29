@@ -715,7 +715,7 @@ So that immediate feedback.
 Yeah, that's really great. It's harder to do, harder to tell in a movie, but frequently it does connect. And
 
 [00:55:21] Art Bell:  
-Well, Laurie, somehow you got involved in the serious side of this. You met I don't know how you met David. In fact, you might tell me how you met David, and maybe that'll explain how you got involved.
+Well, all right, somehow you got involved in the serious side of this. You met- I don't know how you met David. In fact, you might tell me how you met David, and maybe that'll explain how you got involved.
 
 [00:55:34] Dan Aykroyd:  
 I don't know. We met through a mutual friend in L.A., who is doing a really interesting documentary cataloging all of the elders, spiritual tribal elders in North America, the native elders who are left, getting their wisdom, getting their images and visages on camera.
@@ -811,7 +811,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Dan Aykroyd, David Sereda are here. We're going to talk of all sorts of things. Yes, if you never heard that show with the Hopi Indians, we'll try and get a repeated one of these days. It was absolutely awesome. Only word I could use: awesome. Really was that. And if you heard it, you will never ever forget it till your last day, and maybe not even then. Stay right where you are. Well, all right, Dan Aykroyd, David Sereda, both back. Dan, let me ask you a question. You are going to do a new show called Out There, but you did do one called The Psi Factor, and a lot of people. I've got a little computer next to me, and they can send me messages during the show. And a lot of people are asking about Psi Factor; they loved it.
 
 [01:04:35] Dan Aykroyd:  
-Well, Joe, to address your first question about the human race being ready for revelations,
+Well, to address your first question about the human race being ready for revelations,
 
 [01:04:40] Art Bell:  
 Yes,
@@ -892,7 +892,7 @@ Yeah, there was a doctor who spontaneously combusted. Probably the most famous c
 Yeah,
 
 [01:08:56] Art Bell:  
-Not a totally inexplicable.
+Not a- Totally inexplicable.
 
 [01:08:58] Dan Aykroyd:  
 I had the FBI sort of says that the fat burns so hot that it consumes itself, and there's nothing else to consume, and then the fire's out. But again, this needs real physical, this needs real, you know, scientific inquiry. Someone has to get interested. We have to get someone who's an expert in adipose combustion, and I guess you know there's more to be studied there. But Psi Factor was fun, and we had four years in syndicated TV. That was great, and then the market completely dried up, and all of a sudden all these syndicators were producing Saturday morning programming for kids, and our dollars dried up. And but we still run on I think one of the Turner networks, TBN, I think or TBS, and so it all has a life and-
@@ -1179,14 +1179,14 @@ That's right.
 [01:33:41] Dan Aykroyd:  
 Let's go to Vancouver, David, and talk about your friend at the cable station there, and the massive material he gathered over the years, and explain the body of the material that he gathered and his process.
 
-[01:33:58] Dan Aykroyd:  
-Yeah, the audience should understand.
+[01:33:58] Art Bell:  
+Yeah, the audience should under-
 
 [01:33:59] Dan Aykroyd:  
 And how it was interrupted.
 
 [01:34:00] Art Bell:  
-The audience should understand. There's something called NASA Select. I can receive it here on C-band, and you receive at least certainly in those days, it was not tape delayed. You received live transmissions from the shuttle, and this man apparently was dedicated to recording them. Is that correct, David?
+Audience should understand. There's something called NASA Select. I can receive it here on C-band, and you receive at least certainly in those days, it was not tape delayed. You received live transmissions from the shuttle, and this man apparently was dedicated to recording them. Is that correct, David?
 
 [01:34:18] David B. Sereda:  
 That's correct. We no longer have that availability today because NASA has encrypted their broadcast. But back then, in about 1994, when I had been working with many of the top physicists from the United States and Russia in the field of nuclear fusion, and had access to some of the literally the top physicists in the world. And Martyn Stubbs, the program manager of a cable TV station, through a photographer friend of mine named Michael Boyle, had approached me and said, "Would you do an investigation into this space shuttle phenomena, into what may be UFOs?" And I said, "Yeah. I mean, I myself in 1968 in Berkeley, California, was one of hundreds of witnesses to a daylight UFO sighting. So for me, I knew they existed. So it wasn't an absurd question to me. And I took take a look at the footage and I looked at it. And originally, I thought this would be a very quick investigation that would have some sort of a plausible answer. And what I started to do was Martyn Stubbs, the program manager of the cable TV station, started giving more and more of this footage. He had spent around six or seven years of his life recording live NASA broadcasts and cataloging what appeared to be UFOs, or at least in the truest sense of the word, unidentified flying objects.
@@ -1206,10 +1206,10 @@ The one that's really compelling is the one with the tether of the satellite tha
 Oh, that's incredible.
 
 [01:37:02] David B. Sereda:  
-Yeah,
+Yeah, that's-
 
 [01:37:02] Dan Aykroyd:  
-That's. You have the shuttle. It releases the satellite, a tethered satellite, hopefully to go up and get into the trajectory that they wanted to achieve. But there was a mistake, and the tether broke. Correct, David?
+You have the shuttle. It releases the satellite, a tethered satellite, hopefully to go up and get into the trajectory that they wanted to achieve. But there was a mistake, and the tether broke. Correct, David?
 
 [01:37:15] David B. Sereda:  
 That's correct.
@@ -1256,7 +1256,7 @@ Exactly, the woman. There's a woman in England who has seen it a couple of times
 [01:38:38] Art Bell:  
 That's right, and she caught a hell of a photo. And I and so I think she sold it to somebody for television. But
 
-[01:38:45] Dan Aykroyd:  
+[01:38:45] David B. Sereda:  
 Yeah, that was Robert Kiviat.
 
 [01:38:47] Art Bell:  
@@ -1642,10 +1642,10 @@ We think we haven't anyway.
 I worked with some of the top nuclear fusion scientists in the world. I spoke on in Congress in fusion in 1992, and there is definitely a retardation in our country to funding truly non-radioactive types of fusion, and we haven't gone there yet. So one of the signatures you could look for in discerning between an experimental craft such as those being developed at Area 51 that are nuclear propulsion systems is that there would be radioactivity evident, and that would mean during a sighting or encounter you might receive radiation burns. We can't assume that someone coming from a star system like Sirius or Alpha Centauri is going to be exposing themselves to radiation because they would die long before they got here. So when we see radiation around spacecraft, harmful radiation, I should point out, we might be seeing a signature that we're looking at something that was developed at Area 51 or somewhere else on the Earth that is some sort of experimental craft, but non-radioactive nuclear energies and certainly getting into zero-point energy and gravity beyond light speed theory, or magnetism beyond light speed theory, craft, which is what I think we're looking at in the video. They're obviously far beyond nuclear fusion. I'll give you an example. In about 1989, 1990, I met Dr. Glenn Seaborg, who chaired the Atomic Energy Commission under Kennedy, Johnson, and Nixon, and he was getting involved in a type of non-radioactive nuclear fusion called helium-3 fusion, developed by a scientist I know very well from MIT named Dr. Bogdan Maglich. And I asked Seaborg about zero point energy and these alternative energy developers, and he said, "If anyone had developed a gravity generator, they would have the most advanced form of energy, so far advanced that even it would make nuclear fusion obsolete." And he said, "I don't believe anyone's developing anything like that on the Earth today."
 
 [02:24:12] Dan Aykroyd:  
-Well, they should be because
+Well, they should be because look at the way-
 
 [02:24:13] David B. Sereda:  
-Look at the waves. And I think that's what these UFOs. Again, another benevolent signal. The pulsing waves coming off of the UFO and studying those waves and revealing how they're levitating their craft. And then, when I met Canadian scientist John Hutchison, I saw he was doing the same thing, and it was working.
+But they should be. And I think that's what these UFOs. Again, another benevolent signal. The pulsing waves coming off of the UFO and studying those waves and revealing how they're levitating their craft. And then, when I met Canadian scientist John Hutchison, I saw he was doing the same thing, and it was working.
 
 [02:24:32] Art Bell:  
 Well, I think we're on to this technology to some degree. I just think that it's being suppressed for obvious reasons.

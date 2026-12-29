@@ -475,10 +475,22 @@ Correct.
 These internet chat places-they are brutal. Absolutely brutal. People are not good to each other, sir.
 
 [00:32:20] Caller 5:  
-Well, actually, and I understand that. The main reason I called is I know earlier you were talking about you know other planets that were found. Yes. And CNN just said that there was one found that exactly resembles ours.
+Well, actually, and I understand that. The main reason I called is I know earlier you were talking about you know other planets that were found.
+
+[00:32:29] Art Bell:  
+Yes.
+
+[00:32:29] Caller 5:  
+And CNN just said that there was one found that exactly resembles ours.
 
 [00:32:35] Art Bell:  
-Well, well, now be a little careful here. I read the story a little while ago.
+Well-
+
+[00:32:35] Caller 5:  
+The solar system.
+
+[00:32:36] Art Bell:  
+Well, now be a little careful here. I read the story a little while ago.
 
 [00:32:39] Caller 5:  
 Okay.
@@ -834,7 +846,19 @@ I understand that, but I'm saying the original argon got in the rock in some thr
 Well, it wouldn't because it's a particular isotope of argon, argon-40, which stems from potassium-40, which is breaking down through time. And so this is the way in which a lot of rocks are dated. Of course, there are other methods as well. We have thermoluminescence now and fission-track dating. It's become a very exact science. And in fact, the potassium-argon dating method used to be useful only up to you know it really began about half a million years ago. So anything less than half a million years old was very difficult to date with it. Since that time, folks at the Berkeley Geochronology Center have developed a very very, I guess you could say it's almost like magic. It's almost like alchemy, in which they can actually date rocks that came out of Vesuvius, which are only about 2,000 years old, using this method. So this is the way in which we actually find out how old fossils actually are.
 
 [00:49:06] Art Bell:  
-All right. So what did the guy on the airplane say to you? I mean, he got he got. Hold on, sorry, holding that in his hand. What did he say?
+All right. So what did the guy on the airplane say to you? I mean-
+
+[00:49:09] Hank Wesselman:  
+Well, he got pro-
+
+[00:49:09] Art Bell:  
+Hold on, hold-
+
+[00:49:10] Hank Wesselman:  
+He got pro-
+
+[00:49:10] Art Bell:  
+Holding- Hold on, I'm sorry, holding that in his hand. What did he say?
 
 [00:49:13] Hank Wesselman:  
 Well, he got progressively agitated, and once I began to describe the kind of work I've been doing for the last 30 years or so, and the kind of fossils I've been working with, and the kinds of humans we're actually finding in this range of time between 4 and 5 million years ago, he actually became very disturbed. Well,
@@ -1533,7 +1557,13 @@ I didn't.
 Okay.
 
 [01:28:26] Hank Wesselman:  
-I didn't. All right. Unlike Terence, I was one of those guys who was, you know, very involved with what I was doing.
+I didn't.
+
+[01:28:26] Art Bell:  
+All right.
+
+[01:28:26] Hank Wesselman:  
+You know, unlike Terence, I was one of those guys who was, you know, very involved with what I was doing.
 
 [01:28:32] Art Bell:  
 Okay.
@@ -1916,10 +1946,10 @@ I mean, I hate to be that brutal about it, but that's kind of what it's going to
 That's right.
 
 [01:51:22] Art Bell:  
-Or we kill them. Now, you know, we have these big bombs. You know, those
+Or we kill them. Now, you know, we have these big bombs, you know.
 
 [01:51:31] Hank Wesselman:  
-Aren't the ones that people are really worried about. They're worried about all these bombs that were made in Russia during the Cold War. These small nuclear devices. You know, with the end of the Cold War, a lot of these bombs have simply disappeared. Nobody knows where they are.
+Those aren't the ones that people are really worried about. They're worried about all these bombs that were made in Russia during the Cold War. These small nuclear devices. You know, with the end of the Cold War, a lot of these bombs have simply disappeared. Nobody knows where they are.
 
 [01:51:46] Art Bell:  
 Yeah,
@@ -2197,7 +2227,7 @@ I was hearing about your the grid, and I've seen the grid actually doing some he
 [02:06:14] Art Bell:  
 You've lost it, huh?
 
-[02:06:16] Art Bell:  
+[02:06:17] Hank Wesselman:  
 What do you know about the grid?
 
 [02:06:19] Caller 8 (Wolfgang):  
@@ -2401,13 +2431,19 @@ Uh-huh.
 Or it can take into the other direction, and the other direction is the third level of spiritual unfolding, direct experience. Now you can believe in spirits, you can have faith in spirits, but when you've had direct experience of spirit, it takes you immediately to the fourth and final stage, which is personal transformation.
 
 [02:17:35] Art Bell:  
-Well, that man would have said of the spirits that you speak of that they are not spirits; they are. They consume
+Well, that man would have said of the spirits that you speak of that they are not spirits; they are-
 
-[02:17:44] Hank Wesselman:  
-My imagination.
+[02:17:43] Hank Wesselman:  
+Figments of my imagination.
 
 [02:17:44] Art Bell:  
-Eve, no, no, evil manifestations. He wouldn't deny their reality, their existence, but to him, he would say they're evil manifestations.
+Ev- No, no.
+
+[02:17:45] Hank Wesselman:  
+Huh?
+
+[02:17:45] Art Bell:  
+Evil manifestations. He wouldn't deny their reality, their existence, but to him, he would say they're evil manifestations.
 
 [02:17:56] Hank Wesselman:  
 Uh huh. I would probably disagree. That doesn't mean that there are not evil spirits. I believe that there are, and I've had to deal with them on occasion. But-

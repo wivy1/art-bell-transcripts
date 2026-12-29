@@ -122,6 +122,9 @@ Yes, sir.
 [00:18:21] Caller 3:  
 Put in my debit card number.
 
+[00:18:24] Art Bell:  
+Mm.
+
 [00:18:24] Caller 3:  
 They charged my debit card amount, but I've got no Pizza Punch.
 
@@ -612,10 +615,22 @@ Were the two that he said he was directly involved in, but he said he doesn't kn
 Is Ernie still with us?
 
 [00:50:00] Robert Collins:  
-Oh yes, well, and he still works here in Dayton, Ohio.
+Oh yes, well,
+
+[00:50:00] Art Bell:  
+And-
+
+[00:50:01] Robert Collins:  
+He still works here in Dayton, Ohio.
 
 [00:50:03] Art Bell:  
-In Dayton, Ohio, all right. Right. Do you correspond with him frequently?
+In Dayton, Ohio, all right.
+
+[00:50:04] Robert Collins:  
+Right.
+
+[00:50:05] Art Bell:  
+Do you correspond with him frequently?
 
 [00:50:07] Robert Collins:  
 I haven't talked to him in a couple years. He these sources are very strange people, and they will tend to tell you a lot of things, and then they'll just sit there and pull back on you.
@@ -1716,13 +1731,22 @@ And I have a question for you.
 Okay.
 
 [01:52:35] Caller 21 (Bethany):  
-Earlier in the week, George had a guest on that talked about reincarnation and just past life regression and things like that. And my question was, how that might fit in with time travel? To where, if you move forward or backward into time, would it be possible to meet a previous person? You know, a previous life. So it was just kind of one of those things that I thought about that just kind of makes you go, hmm.
+Earlier in the week, George had a guest on that talked about reincarnation
+
+[01:52:40] Art Bell:  
+Uh-huh.
+
+[01:52:41] Caller 21 (Bethany):  
+And just past life regression and things like that. And my question was, how that might fit in with time travel? To where, if you move forward or backward into time, would it be possible to meet a previous person? You know, a previous life. So it was just kind of one of those things that I thought about that just kind of makes you go, hmm.
 
 [01:53:01] Art Bell:  
 Well, I tend to be a believer in reincarnation.
 
+[01:53:05] Caller 21 (Bethany):  
+Mm-hmm.
+
 [01:53:06] Art Bell:  
-Huh. I think it may well be so. It may be the way the cosmos operates. You know, souls reincarnate. How that would then, you know that's quite a stretch going to time travel, and whether you could meet, you know, one of your previous incarnations, there would be the paradox problem. I'm sure.
+I think it may well be so. It may be the way the cosmos operates. You know, souls reincarnate. How that would then, you know that's quite a stretch going to time travel, and whether you could meet, you know, one of your previous incarnations, there would be the paradox problem. I'm sure.
 
 [01:53:23] Caller 21 (Bethany):  
 Right.

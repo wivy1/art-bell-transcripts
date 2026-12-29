@@ -17,10 +17,10 @@ It's the greatest honor for me. You have no idea. I've been playing your music f
 Yeah, one of the guys down at the gym was tuning into the program. Told me about it.
 
 [00:04:15] Art Bell:  
-You come.
+You come from-
 
 [00:04:16] Gordon Lightfoot:  
-I thought I would whip off a fax. What I did.
+I thought I would whip off a fax, is what I did.
 
 [00:04:20] Art Bell:  
 Yeah, I really appreciate it.
@@ -745,7 +745,7 @@ And he, so so. In other words, it could be somebody even worse than Lebed.
 Yes, by no means he is not the worst one. I.
 
 [00:51:56] Art Bell:  
-Oh, you know what? I don't think I meant Lebed. He's not the one that wants Alaska.
+Oh, you know what? I don't think I meant Lebed. He's not the one that wants Alaska back.
 
 [00:52:00] Paul Stonehill:  
 Zhirinovsky.
@@ -1602,7 +1602,13 @@ Oh my.
 Well, it's you know, and you take somebody like Professor Burdakov, and Western debunkers hate him. I mean, with passion, like they hate me. But he exists.
 
 [02:14:35] Art Bell:  
-Oh, they hate you too. They hate you too. Yeah, exactly. All right, Paul, hold on. We'll be right back. I didn't realize that we didn't have a link up to Paul Stonehill's book, but that's being taken care of right now. Of course, it's at `Amazon.com`, but here in a few moments, I think we'll have a link up. I just spoke with Keith, so you're listening to Paul Stonehill. You have a rare opportunity to ask about the other side, and while we know a lot about what's going on and has been going on here, we know very little about there.
+Oh, they hate you too. They hate you too.
+
+[02:14:37] Paul Stonehill:  
+Yeah, definitely.
+
+[02:14:38] Art Bell:  
+All right, Paul, hold on. We'll be right back. I didn't realize that we didn't have a link up to Paul Stonehill's book, but that's being taken care of right now. Of course, it's at `Amazon.com`, but here in a few moments, I think we'll have a link up. I just spoke with Keith, so you're listening to Paul Stonehill. You have a rare opportunity to ask about the other side, and while we know a lot about what's going on and has been going on here, we know very little about there.
 
 [02:15:30] Art Bell:  
 All right, it's done. That's how fast Keith is. Actually, we've got two links up for Paul Stonehill right now. One is The Soviet UFO Files, and that'll take you right to the book and the paranormal and encounters behind the Iron Curtain. We've got both of them up now, so if you want to buy the book, and I bet you do by now, you can go to my website, `www.artbell.com`. Scroll down to the name Paul Stonehill, and click on. I would suggest, I guess, the first one, The Soviet UFO Files. That would be a very valuable book for anybody to have. Paul, welcome back.
@@ -2291,13 +2297,19 @@ Okay, welcome.
 Yeah, you were talking about the nuclear waste earlier, and my brother-in-law, he used to fly for SAC in the B-52s. And do you realize that they actually, one of their aircraft was going down, and they dropped a nuclear bomb in the dismal swamp around here. It's up by the coast.
 
 [03:00:52] Art Bell:  
-I seem.
+I seem to-
 
 [03:00:52] Caller 16:  
-You hear about that?
+Did you hear about that?
 
 [03:00:53] Art Bell:  
-Well, you remember that? I remember they dropped one in the ocean, and they were having a lot of trouble getting that one. I don't recall the swampland of North Carolina.
+Well,
+
+[03:00:54] Caller 16:  
+You remember th-
+
+[03:00:54] Art Bell:  
+I remember they dropped one in the ocean, and they were having a lot of trouble getting that one. I don't recall the swampland of North Carolina.
 
 [03:01:04] Caller 16:  
 Yeah, and they apparently don't have the technology to get it out, so they've really got it chained off, and apparently it's safe.
@@ -2426,10 +2438,10 @@ Hi, Art, how you doing?
 I'm fine.
 
 [03:04:41] Caller 18:  
-Let me get this radio done.
+Let me get this radio down.
 
 [03:04:42] Art Bell:  
-Good night.
+Good idea.
 
 [03:04:43] Caller 18:  
 I'm in Seattle here.

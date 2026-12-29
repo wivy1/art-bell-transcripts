@@ -195,10 +195,13 @@ Yeah, that's funny. Maybe by then they'll probably be able to do that. But why I
 [00:27:37] Art Bell:  
 In other words, McCain.
 
-[00:27:40] Caller 4 (Bob):  
+[00:27:41] Art Bell:  
 I-
 
-[00:27:42] Art Bell:  
+[00:27:41] Caller 4 (Bob):  
+But-
+
+[00:27:41] Art Bell:  
 You know I really actually like John McCain. I've always liked John McCain, but I would have liked to have seen John McCain achieve that office last time.
 
 [00:27:53] Caller 4 (Bob):  
@@ -388,7 +391,13 @@ Well, sir, I work for a very large company, ah, the largest company, the largest
 Oh, you do? Do you?
 
 [00:34:40] Caller 7 (Brian):  
-Yes, sir. And you know they're making a lot of rule changes. They got RFID installed in the dock bay.
+Yes, sir. And you know they're making a lot of rule changes. They got RFID-
+
+[00:34:48] Art Bell:  
+Mm-hmm.
+
+[00:34:48] Caller 7 (Brian):  
+Installed in the dock bays where, you know-
 
 [00:34:51] Art Bell:  
 I've got some advice. I've got some advice for you, brother.
@@ -760,10 +769,10 @@ That's right. So there are limitations to what is called quantum teleportation. 
 All right, and stand by. We're at break point here. An atomic laser. I want to know more about that. Yes, I have a little laser that my cats love to play with, a little red one. But an atomic laser, coming right up. My guest is Dr. Michio Kaku, and we're talking about the Physics of the Impossible. His book apparently is about to soar to number 12 on the bestseller list, and boy, that's fast. But I'm not surprised because he's a brilliant man. Sunday, I'll be back with Dr. Steven Greer, and I want to make a note here because it's not on the list of things to be discussed. But months and months ago, Dr. Steven Greer had said SETI had received a signal they weren't talking about. Remember that? Then, just a few weeks ago, it was all over the news. Yes, SETI had received a signal. It was one of those stories that hit and then dropped like a rock. They went on to say it was very complex, could take a long time to decipher, but they thought that it was extraterrestrial. So you might want to get hold of Dr. Greer and let him know I'm going to be asking about that. We'll be right back. Professor, just one second. Back to invisibility. If you make a soldier invisible, then would that soldier be able to see anything?
 
 [00:59:50] Michio Kaku:  
-Well, there is a problem that if you have an invisibility cloak, the eyes of Harry Potter, the eyes of Harry Potter, would be visible to the outside world, so you see two eyes floating in midair.
+Well, there is a problem that if you have an invisibility cloak, the eyes of Harry Potter, the eyes of Harry Potter, would be visible to the outside world, so you see two eyes floating in midair. Okay?
 
 [01:00:04] Art Bell:  
-Okay, in order that Harry would see.
+In order that Harry would see.
 
 [01:00:06] Michio Kaku:  
 Right. So that is also a problem with metamaterials that your two eyeballs would be floating, even if you are totally invisible. The way to get around this is you have to use what are called beam splitters or glass at a 45-degree angle, so only a little bit of light, only a little bit of light comes in and out, so that you can see out. Otherwise, you cannot see out. You're completely enclosed inside a cylinder as light wraps around you.

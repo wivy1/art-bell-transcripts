@@ -212,7 +212,13 @@ You know what? I'm not exactly sure. That that came actually from Linda Moulton 
 Right. I'm. Let me say, I want to reserve judgment on that one. I've heard some stories about how that might have come about with various manipulations. So I'm still up in the air about the reality of that.
 
 [00:19:13] Art Bell:  
-Don't they say that about everything? For example, sure. Even the best evidence there is said to be the videotape, the Patterson tape. There's a lot of people calling that a hoax now.
+But don't they say that about everything? For example, the-
+
+[00:19:15] Loren Coleman:  
+Sure.
+
+[00:19:16] Art Bell:  
+The- even the, the best evidence there is said to be the videotape, the Patterson tape. There's a lot of people calling that a hoax now.
 
 [00:19:24] Loren Coleman:  
 Yep there have been, and unfortunately, last October on the 30th anniversary, there was this whole story about that a guy named John Chambers in Hollywood had produced it, and
@@ -634,13 +640,13 @@ Yeah.
 And but the skunk ape has there's two different variations on the skunk ape. One is they're large and bigfoot like, you know, bipedal, all of that. But the more prominent skunk apes are chimpanzee like creatures that seem to go around on all fours, look like chimps, leave a footprint with a toe out to the side, and that very much mirrors reports all over the bottomlands and swamps of the south of these ape-like creatures that are not Bigfoot, they're something entirely different. They're more like a chimp.
 
 [00:44:21] Art Bell:  
-All right, Bigfoot.
+All right, Bigfoot. Um, do you think-
 
 [00:44:26] Loren Coleman:  
-Do you love Bigfoot? Don't you, Art?
+You love Bigfoot, don't you, Art?
 
 [00:44:27] Art Bell:  
-I certainly do. Is Bigfoot probably a missing link or the link between ape and man, which seems a logical conclusion to jump to?
+I, I certainly do. Is Bigfoot probably a missing link or the link between ape and man, which seems a logical conclusion to jump to?
 
 [00:44:38] Loren Coleman:  
 No, there is no missing link that exists now because we're all evolved from things way back when. Fossil forms show us that we all have to be end results of these. So there's no missing link that exists now. These animals, the Bigfoot in the West, probably are a cousin, a relative, you know, somebody you would-
@@ -763,7 +769,13 @@ Yeah. So the pictures that are much more telling from Loch Ness show this huge, 
 Well, whatever it is, there is something there. I mean, they've done the soundings, they've seen these monstrous things moving under the lake at immense speeds.
 
 [00:50:55] Loren Coleman:  
-Well, it hasn't been publicized too much, but NOVA is going to have a program come on in the near future, in which they went over there very skeptical. NOVA, of course, you know, is known for first class science program. Yeah, it's a good science program, but it debunks a lot of-
+Well, it hasn't been publicized too much, but NOVA is going to have a program come on in the near future, in which they went over there very skeptical. NOVA, of course, you know, is, is known for debunking.
+
+[00:51:09] Art Bell:  
+First-class science program.
+
+[00:51:10] Loren Coleman:  
+Yeah, it's a good science program, but it debunks a lot of-
 
 [00:51:13] Art Bell:  
 Sure, sure it does.
@@ -861,7 +873,16 @@ Good evening, Art. Good evening, Loren.
 Hi.
 
 [00:55:14] Caller 1 (Fran):  
-My name is Fran, and I live in Springfield, Massachusetts. And in May of 1973, I was a Marine. We did a battalion size exercise in an area of California known as Casey Springs. We were told that there were no roads to get there. We were inserted by helicopter. I was sent out on a midnight ambush with 15 other Marines. It was a computerized war game. It worked on the computer, so they send Marines out to see if it can feasibly be done. What we did was we were going after an aggressor force. We set up a linear shaped ambush. It's shaped like an L. And when your victims walk into it, you- it's a computer kill. Well, we set up this ambush at midnight, and we had two individuals walk into our ambush, and we opened fire with blanks. And as it turns out, we thought they were bear. So we scrambled, shooting our blanks at these individuals, and they separated. One went one way, one went the other way. We got back to our PPB, which is our platoon size patrol base, and we told our lieutenant what had happened. He radioed it in to our commander, and this was the first night of a four-day war game, and it was canceled. We were given orders to light a large fire, to fix bayonet, and stand on a 360 around our blazing fire. All through that night, we heard high pitched. The only way I can describe it is that of a death ball of a bear. And in the morning, we had two helicopters come in with base game wardens and some other fellows. To this day, I don't know who they are. We were made to bring them back to the area that this happened. Two of the individuals walked to where we directed them, and we were ordered to leave the area. And this is something that the Marine Corps does not do: is cancel computerized war games. There was over 3,000 Marines involved in this, and the logistics and the money that was spent on this and it was canceled. All right. In 1994, I was watching a Monsters and Myths program, and a fella from Bothell, Washington, got a tape of supposedly Bigfoot. I would imagine Loren would know of that. Yeah, Mr. Cliff Crook, I think his name is.
+My name is Fran, and I live in Springfield, Massachusetts. And in May of 1973, I was a Marine. We did a battalion size exercise in an area of California known as Casey Springs. We were told that there were no roads to get there. We were inserted by helicopter. I was sent out on a midnight ambush with 15 other Marines. It was a computerized war game. It worked on the computer, so they send Marines out to see if it can feasibly be done. What we did was we were going after an aggressor force. We set up a linear shaped ambush. It's shaped like an L. And when your victims walk into it, you- it's a computer kill. Well, we set up this ambush at midnight, and we had two individuals walk into our ambush, and we opened fire with blanks. And as it turns out, we thought they were bear. So we scrambled, shooting our blanks at these individuals, and they separated. One went one way, one went the other way. We got back to our PPB, which is our platoon size patrol base, and we told our lieutenant what had happened. He radioed it in to our commander, and this was the first night of a four-day war game, and it was canceled. We were given orders to light a large fire, to fix bayonet, and stand on a 360 around our blazing fire. All through that night, we heard high pitched. The only way I can describe it is that of a death ball of a bear. And in the morning, we had two helicopters come in with base game wardens and some other fellows. To this day, I don't know who they are. We were made to bring them back to the area that this happened. Two of the individuals walked to where we directed them, and we were ordered to leave the area. And this is something that the Marine Corps does not do: is cancel computerized war games. There was over 3,000 Marines involved in this, and the logistics and the money that was spent on this and it was canceled. All right. In 1994, I was watching a Monsters and Myths program, and a fella from Bothell, Washington, got a tape of supposedly Bigfoot. And-
+
+[00:58:08] Art Bell:  
+I, I would imagine Loren would know of that.
+
+[00:58:10] Loren Coleman:  
+Yeah, it's, uh-
+
+[00:58:11] Caller 1 (Fran):  
+Mr. Cliff Crook, I think his name is.
 
 [00:58:13] Art Bell:  
 Oh yes. Let's stop there. The very infamous Crook photo.
@@ -1163,10 +1184,16 @@ Yes.
 The first question is: You have a friend that's a Native American chief? I forget his name.
 
 [01:15:33] Art Bell:  
-Well, I have many in that.
+Well, I have, I have many in that-
 
 [01:15:35] Caller 5:  
-Well, you mentioned a few weeks ago you mentioned that he Robert Ghost Wolf. Yes, that he had went into the Rockies. Does that have anything to do, perhaps, with Bigfoot?
+Well, you mentioned a few weeks ago you mentioned that he, uh, he-
+
+[01:15:38] Art Bell:  
+Robert Ghost Wolf?
+
+[01:15:39] Caller 5:  
+Yes, that he had went into the Rockies. Does that have anything to do, perhaps, with Bigfoot?
 
 [01:15:43] Art Bell:  
 I can't comment on that.

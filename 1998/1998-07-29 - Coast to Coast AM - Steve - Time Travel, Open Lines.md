@@ -1223,16 +1223,28 @@ No, the Illuminati are like what you would think of as in-between go-betweens, b
 There is something that I wish to ask you about.
 
 [01:26:54] Caller 11 (Steve):  
-Anything at all? Anything. Fine.
+Anything at all. Anything.
 
 [01:26:56] Art Bell:  
-As you all know, our President Kennedy was assassinated in Dallas.
+Fine. As you all know, our President Kennedy was assassinated
+
+[01:27:00] Caller 11 (Steve):  
+Uh-huh.
+
+[01:27:01] Art Bell:  
+in Dallas.
 
 [01:27:01] Caller 11 (Steve):  
-Unfortunately,
+Unfortunately.
 
 [01:27:03] Art Bell:  
-And many of the files that relate to that assassination have been sealed for 50 years. Some 70. Some 70. We would like to know what it is we don't know about that assassination that will be revealed when these files are opened.
+And many of the files that relate to that assassination have been sealed for 50 years.
+
+[01:27:10] Caller 11 (Steve):  
+Some 70.
+
+[01:27:11] Art Bell:  
+Some 70. We would like to know what it is we don't know about that assassination that will be revealed when these files are opened.
 
 [01:27:22] Caller 11 (Steve):  
 Well, I can tell you everything, but I will also tell you that there are some aspects that will never be revealed because the people sealing them did not understand the whole thing. But there is a dual aspect to the Kennedy assassination, and it's also tied in with the Robert Kennedy assassination in one respect, and that is is that the CIA did not do it, and neither did any other government agency. It was done by a coalition of British intelligence and national security agents that were not part of the main group that had decided that if they had not killed Kennedy by the end of 1963 or by the beginning of 1964, they knew that he would be responsible for accidentally causing a nuclear war in his next term.
@@ -1295,10 +1307,10 @@ Well, you may have heard that the Freemasons, or you may not have heard, that th
 No, I don't think I want to guess. Tell me.
 
 [01:31:07] Caller 11 (Steve):  
-They knew where the ruins were at on the moon, Egyptian ruins, and so they plotted the landings to be clear of all the lunar ruins. And when Neil Armstrong got done with his one small step for man
+They knew where the ruins were at on the moon, Egyptian ruins, and so they plotted the landings to be clear of all the lunar ruins. And when Neil Armstrong got done with his one small step for man thing,
 
 [01:31:20] Art Bell:  
-Thing, yes,
+Yes.
 
 [01:31:20] Caller 11 (Steve):  
 You know where Aldrin was adjusting the camera and they hadn't had it online yet, you know the one they were adjusting.
@@ -1901,10 +1913,10 @@ Well, look. People who get across the border from Mexico can do it for about $30
 Yeah, that's true, but they won't be gutted and put into little tiny bottles and classified if they're caught. I will be.
 
 [01:53:31] Art Bell:  
-You will be. Yes,
+You will be.
 
-[01:53:33] Caller 18 (Frank):  
-Guaranteed. Someone will want to take everything I have and try to use what I know and what I have to their own advantage.
+[01:53:32] Caller 18 (Frank):  
+Yes. Guaranteed. Someone will want to take everything I have and try to use what I know and what I have to their own advantage.
 
 [01:53:45] Art Bell:  
 Boy, that's a sad prospect. I mean, to be cut into little pieces and put into preservative bottles. What a terrible. So, so how do you avoid that? You hide.

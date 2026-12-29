@@ -539,7 +539,13 @@ All right, so this is all leading us to the Nasdaq because I wanted to just talk
 Wow.
 
 [00:50:54] Sean David Morton:  
-There's also going to be there's also a heavy dose of layoffs in the e-commerce sector. It's actually interesting because they've got all these young kids that are just getting ready to come up, you know, the sort of Generation Y as they're called, and but they don't have any senior managers because we've got this glut now, of kind of middle-aged people or people right at the edge of the baby boom that are getting ready to retire. So senior managers, you know, who are now retiring, there's about 76 million baby boomers that are right at the end of their formal careers, and there are only about 44 million Gen X gang out there to replace them. So I mean, this is going to be the big crunch in the technology sector is going to have a lot to do with this. So what does this all have to do with the Nasdaq? A lot.
+There's also going to be there's also a heavy dose of layoffs in the e-commerce sector. It's actually interesting because they've got all these young kids that are just getting ready to come up, you know, the sort of Generation Y as they're called, and but they don't have any senior managers because we've got this glut now, of kind of middle-aged people or people right at the edge of the baby boom that are getting ready to retire. So senior managers, you know, who are now retiring, there's about 76 million baby boomers that are right at the end of their formal careers, and there are only about 44 million Gen X gang out there to replace them. So I mean, this is going to be the big crunch in the technology sector is going to have a lot to do with this. So what does this all have to do with the Nasdaq?
+
+[00:51:37] Art Bell:  
+A lot.
+
+[00:51:37] Sean David Morton:  
+Talking about-
 
 [00:51:37] Art Bell:  
 Oh, a lot.
@@ -1205,7 +1211,7 @@ Oh, wow! Well, the biggest thing I thought was-
 What do you mean, "Oh, wow"? What does that mean?
 
 [01:59:28] Sean David Morton:  
-That means that we're what we're gearing up for is that if when those electromagnetic poles shift, you know, and this is getting into you know much more into the future stuff, and of course you know the more the further away you get from the present time, the more it all kind of sounds like science fiction. But the one big thing, a couple of the things that I've seen, 2012 between 2012 and 2013 is an electromagnetic shifting of the poles, not a flipping of the planet, but an electromagnetic shifting of the poles here. And if we have polar shifts like that on the sun, then we're actually looking at. At I believe, and this may be my own ignorance speaking, but I believe that we've got actual shifts of the various planets. Might not be too far behind. There's something. I actually did. You get the photograph that I sent you of the SOHO photos and the email that I sent because I sent you the photo that was taken.
+That means that we're what we're gearing up for is that if when those electromagnetic poles shift, you know, and this is getting into you know much more into the future stuff, and of course you know the more the further away you get from the present time, the more it all kind of sounds like science fiction. But the one big thing, a couple of the things that I've seen, 2012 between 2012 and 2013 is an electromagnetic shifting of the poles, not a flipping of the planet, but an electromagnetic shifting of the poles here. And if we have polar shifts like that on the sun, then we're actually looking at. At I believe, and this may be my own ignorance speaking, but I believe that we've got actual shifts of the various planets. Might not be too far behind. There's something. I actually- Did you get the photograph that I sent you of the SOHO photos and the email that I sent? Because I sent you the photo that was taken.
 
 [02:00:23] Art Bell:  
 Yes, I did.
@@ -1235,7 +1241,7 @@ Yes, by about 2017 or so, and that they're stopped in the Pacific Northwest, spe
 Well, isn't your look at that far into the future, subject to as much timeline difficulty as a lot of remote viewers have?
 
 [02:04:36] Sean David Morton:  
-Oh, absolutely. It's.
+Oh, absolutely. Absolutely. It's-
 
 [02:04:38] Art Bell:  
 That gives people a little comfort.
@@ -1460,7 +1466,7 @@ Yes.
 Okay. He was. He built the cloudbuster, and apparently did some testing here in the Hawaiian Islands, and was able to generate storms and do all sorts of things back in the '50s.
 
 [02:19:12] Art Bell:  
-So it is that.
+So it is said.
 
 [02:19:13] Caller 2 (Christopher):  
 And well, you know, he was locked up in prison. The government confiscated his equipment, and they've had possession of it ever since. I'm wondering if they've been experimenting with it all this time, and it got out of their control. They lost control of it somewhere in the '70s or so, and they're desperately trying to reestablish control over a system that they were experimenting with this thing for so long, and now they're trying desperately to undo what they've done.
@@ -1831,7 +1837,7 @@ Well, those shows happen as the sightings occur. All right. So we'll do one one 
 [02:43:34] Caller 8 (Chuck):  
 Hi, Art. Hi, Sean.
 
-[02:43:36] Art Bell:  
+[02:43:36] Sean David Morton:  
 Hi.
 
 [02:43:36] Caller 8 (Chuck):  
@@ -1841,10 +1847,16 @@ Hi. This is Chuck from Washington, Indiana.
 Hi, Chuck.
 
 [02:43:39] Caller 8 (Chuck):  
-I had a question. I found this two-page report from the census, and they're crunching the numbers for the new 2001 census, and they have this thing where they call it the mean center of the population of the U.S. and the median center of the population of the U.S. Have you heard about this?
+I had a question. I found this two-page report from the census, and they're crunching the numbers for the new 2001 census, and they have this thing where they call it the mean center of the population of the U.S. and the median center of the population of the U.S.
+
+[02:43:55] Art Bell:  
+Yeah.
+
+[02:43:55] Caller 8 (Chuck):  
+Have you heard about this?
 
 [02:43:56] Art Bell:  
-Yeah. And.
+Yeah. And?
 
 [02:43:57] Caller 8 (Chuck):  
 And they calculated every 10 years, and I'm just wondering why you thought they'd go to so much trouble to do that. It's probably gotten easier with computers, but they've been doing this since about 1790.

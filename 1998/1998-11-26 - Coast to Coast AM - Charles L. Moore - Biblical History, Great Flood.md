@@ -88,7 +88,7 @@ That translates to +8 in Celsius.
 What should it be in Fahrenheit now?
 
 [00:13:56] Caller 1 (Darren):  
-See, 40 plus 8 is 48.
+See, 40- uh, plus 8 is 48.
 
 [00:13:59] Art Bell:  
 No, what I'm saying is, what would be normal for this time?
@@ -2486,7 +2486,7 @@ I'm in Wilmington, Delaware, listening on WDEL.
 Okay.
 
 [02:33:11] Caller 18:  
-Dial 1150.
+AM dial 1150.
 
 [02:33:12] Art Bell:  
 Yes, sir.
@@ -2693,7 +2693,7 @@ Yeah, that's what I'm doing and stuff. But-
 Art knows something about this sort of business.
 
 [02:40:56] Caller 19 (Brian):  
-All I can say is, you know, what do you think, Father? Art, Father.
+I guess all I can say is, you know, what do you think, Father? Art, Father.
 
 [02:41:02] Caller 19 (Brian):  
 Well, what do you think?

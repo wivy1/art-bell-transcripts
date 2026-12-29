@@ -119,10 +119,10 @@ Well, anything else?
 I no, I was just wondering. Does it make you feel strange walking down the street because you're the only Caucasoid?
 
 [00:25:24] Art Bell:  
-The only Caucasoid? No, no, it does not. It might interest some of you to know. Just adding a couple of factoids here, that Americans are by far not the biggest group of retirees here in the Philippines. And I'm going to get this wrong, but I'm close to being right. The largest group here, I believe, is Japanese of retirees, people retiring in the Philippines, followed by I think the Chinese and the Koreans. And so Americans are somewhere down the list, fourth or fifth or something like that. No, I spent, as many of you know, I spent 10 years in the Orient, 10 years on the island of Okinawa, which has a very similar climate to the Philippines. It's hot, it's humid, and it's tropical. There's simply no two ways around it. It's definitely tropical. So, no, I don't feel at all odd to answer your question. It is a lovely, lovely land, and the people are really first class. West of the Rockies, you're on the air.
+The only Caucasoid? No, no, it does not. It might interest some of you to know. Just adding a couple of factoids here, that Americans are by far not the biggest group of retirees here in the Philippines. And I'm going to get this wrong, but I'm close to being right. The largest group here, I believe, is Japanese of retirees, people retiring in the Philippines, followed by I think the Chinese and the Koreans. And so Americans are somewhere down the list, fourth or fifth or something like that. No, I spent, as many of you know, I spent 10 years in the Orient, 10 years on the island of Okinawa, which has a very similar climate to the Philippines. It's hot, it's humid, and it's tropical. There's simply no two ways around it. It's definitely tropical. So, no, I don't feel at all odd to answer your question. It is a lovely, lovely land, and the people are really first class. West of the Rockies, you're on the air. Hi.
 
 [00:26:31] Caller 3 (Colleen):  
-Hi. Howdy, Art. This is Colleen from Colorado.
+Howdy, Art. This is Colleen from Colorado.
 
 [00:26:35] Art Bell:  
 Hi, Colleen.
@@ -986,10 +986,10 @@ Of Satan?
 Yeah, it's led so many Christians away from the faith, from the Bible. You know, because I -
 
 [02:07:29] Neal Adams:  
-I honestly can't imagine how that would happen. But if somebody says it's true and they believe it, I think that they have a right to say it, and in fact, they should say it to anybody and everybody who's willing to listen. It's hard for me to believe that faith would be dependent on how old the Earth is. I find that hard to believe. But -
+I honestly can't imagine how that would happen. But if somebody says it's true and they believe it, I think that they have a right to say it, and in fact, they should say it to anybody and everybody who's willing to listen. It's hard for me to believe that faith would be dependent on how old the Earth is. I find that hard to believe. But there you go.
 
 [02:07:44] Art Bell:  
-There, well, indeed, for some fundamentalists, it certainly is, Neal.
+Well, indeed, for some fundamentalists, it certainly is, Neal.
 
 [02:07:47] Neal Adams:  
 Sure, I understand.
@@ -1054,6 +1054,9 @@ Hello.
 [02:14:45] Art Bell:  
 Hello.
 
+[02:14:45] Neal Adams:  
+Howdy.
+
 [02:14:45] Caller 10 (Jim):  
 Yeah.
 
@@ -1065,6 +1068,9 @@ I'm call. This is Jim. I'm calling from Hawaii.
 
 [02:14:53] Neal Adams:  
 How are you, Jim?
+
+[02:14:53] Art Bell:  
+Yes.
 
 [02:14:54] Caller 10 (Jim):  
 Good. I mean, Neal, your concept of that when you talk in simple terms, I mean, that that makes a lot of sense to me because from my experience, I've found that the basic truths are very simple.
@@ -1088,7 +1094,13 @@ Well, not exactly that, but you're getting there, and I want to get into the par
 No, I know. But basically, you're postulating an energy conversion to matter.
 
 [02:15:48] Neal Adams:  
-Right. Well, I'm postulating that there is a prime matter in the universe, and that's converted into matter. And we don't know exactly what it is, but it seems to be electromagnetic in nature because what we do is we add energy from a photon to it, and then it becomes matter.
+Right. Well, I'm postulating that there is a prime matter in the universe,
+
+[02:15:53] Caller 10 (Jim):  
+Okay.
+
+[02:15:53] Neal Adams:  
+and that's converted into matter. And we don't know exactly what it is, but it seems to be electromagnetic in nature because what we do is we add energy from a photon to it, and then it becomes matter.
 
 [02:16:04] Caller 10 (Jim):  
 Okay. And now, but now, do you see any correlation or any that would relate to this Black Gold Overload book that they have, where they talk about oils being continually created? Now, if you've got hydrogen at the center of the Earth being running loose, you can combine that with carbon, which has got to be there, and you're making hydrocarbons. Now, if you're making hydrocarbons in the center of the Earth, then why could - I mean, that would cause the Earth to swell and be - and then you would also -

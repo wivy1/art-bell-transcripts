@@ -86,7 +86,13 @@ That's right. Well, right now, what I'm going to focus on would be in the upper 
 Mm-hmm.
 
 [00:10:24] Linda Moulton Howe:  
-When, in the first tests. Which remember you were concerned about not cutting into or destroying any of the pieces about three weeks ago. So what the scientists used was a scanning electron microscope with an attachment called an energy-dispersive spectroscope or EDS. And what this allowed us to do was examine the surfaces of four different metal samples and isolate sections as small as 1 to 2 microns. When you hear microns, think of a blood cell. A blood cell is about 7 microns in diameter. Right. So something that is 1 to 2 microns is one seventh or two sevenths the size of a blood cell.
+When, in the first tests. Which remember you were concerned about not cutting into or destroying any of the pieces about three weeks ago. So what the scientists used was a scanning electron microscope with an attachment called an energy-dispersive spectroscope or EDS. And what this allowed us to do was examine the surfaces of four different metal samples and isolate sections as small as 1 to 2 microns. When you hear microns, think of a blood cell. A blood cell is about 7 microns in diameter.
+
+[00:11:06] Art Bell:  
+All right.
+
+[00:11:06] Linda Moulton Howe:  
+So something that is 1 to 2 microns is one seventh or two sevenths the size of a blood cell.
 
 [00:11:13] Art Bell:  
 Right.
@@ -918,7 +924,19 @@ Well, in terms of the ones that have been examined, I would say they've been exa
 Put simply, Linda, some reports being critical of the whole chupacabra mess have said, "Ah, it's nothing but dogs."
 
 [01:30:59] Linda Moulton Howe:  
-The problem with dogs, there are. I've seen so many photographs of dog attacks. That a dog can clamp onto something and it will leave, let's say, it's going to leave four or six or eight a chop marks, and they aren't going to be necessarily very symmetrical. Right. And quite often, dogs literally will tear something apart in a frenzy. Of course, of course. Well known when dogs really get into something.
+The problem with dogs, there are. I've seen so many photographs of dog attacks. That a dog can clamp onto something and it will leave, let's say, it's going to leave four or six or eight a chop marks, and they aren't going to be necessarily very symmetrical.
+
+[01:31:17] Art Bell:  
+Right.
+
+[01:31:18] Linda Moulton Howe:  
+And quite often, dogs literally will tear something apart in a frenzy.
+
+[01:31:23] Art Bell:  
+Of course. Of course.
+
+[01:31:24] Linda Moulton Howe:  
+That's well known when dogs really get into something.
 
 [01:31:27] Art Bell:  
 So these are not typical dog attacks at all, are they?

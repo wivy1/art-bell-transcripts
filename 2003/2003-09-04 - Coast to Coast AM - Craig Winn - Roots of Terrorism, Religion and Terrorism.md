@@ -282,10 +282,10 @@ Not one way or the other, necessarily. No.
 Well, but there is a change occurring. I mean, worldwide, there's an obvious change. And now, maybe somebody in Washington, thick as they tend to be, has recognized the fact that something is changing, and maybe they're trying to do something about it. Now, see, that's an optimistic look at what chemtrails might be.
 
 [00:38:28] Caller 5:  
-Protection for the people. Well,
+Protection for the people, or-
 
 [00:38:30] Art Bell:  
-Yeah, something like that, or the government trying to protect us, or something or another. But it's either that, or they're testing something, or I mean, what do you think it might be?
+Well, yeah, something like that, or the government trying to protect us, or something or another. But it's either that, or they're testing something, or I mean, what do you think it might be?
 
 [00:38:40] Caller 5:  
 Well, a lot of people have symptoms like a flu-like symptom. However, they don't really feel that bad. It just comes and goes after two or three days after this occurs.
@@ -1187,7 +1187,7 @@ Well, yes. If the truth were known, though, about where a lot of the money came 
 It's directly from the Fahd family.
 
 [01:41:32] Art Bell:  
-Yeah, but nobody wants to talk about that, do they? I notice that hardly even gets grazed in the press around.
+Yeah, but nobody wants to talk about that, do they? I notice that hardly even gets grazed in the press around here.
 
 [01:41:36] Craig Winn:  
 You know what's amazing is the 28 pages that came out of the report that we paid for as taxpayers, that was funded by Congress, on what really happened in nine eleven. The 28 pages that explain that it was the Saudis was classified and Americans can't even read it. That's what's on those 28 pages.
@@ -1250,10 +1250,10 @@ I'd really like to know the answer to that question. I have a feeling Craig will
 Well, there are four reasons for using a nation's military. Three of them are just; one of them is not. We've talked about one of the just motivations. Can we talk about the other two just motivations before we talk about, in my opinion, why we actually went into Iraq, which is the fourth choice?
 
 [01:49:51] Art Bell:  
-Sure. So it wasn't justified, huh? Okay, I'm sure. Go ahead.
+Sure. So it wasn't justified, huh? Okay, yeah, sure. Go ahead.
 
 [01:49:53] Craig Winn:  
-Okay. Okay. The first is clear and present danger. There were not a clear and present danger to the United States, even if we find weapons of mass destruction. The fact they were not used when our troops were in their backyard confirms that.
+Okay. Okay. The first is clear and present danger. They were not a clear and present danger to the United States, even if we find weapons of mass destruction. The fact they were not used when our troops were in their backyard confirms that.
 
 [01:50:03] Art Bell:  
 Right.
@@ -1943,13 +1943,13 @@ Well, so then what did he said that he said that? Yeah, I agree. Then how's it a
 Well, there's a lot. Well, our eyes deceive our ears and our mouths. No, there are three different divisions.
 
 [02:26:48] Art Bell:  
-No, I don't know. You said he John
+No, I don't know. You said he-
 
 [02:26:51] Caller 11:  
-Wayne.
+John Wayne.
 
 [02:26:51] Art Bell:  
-John Wayne.
+John Wayne?
 
 [02:26:52] Caller 11:  
 John Wayne. Listen to this. Otto I mean Otto Preminger and Sammy Davis Jr. are in my dreams tonight. They woke me up. You know, from the afterworld.

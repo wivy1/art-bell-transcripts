@@ -110,10 +110,10 @@ Right, and it actually was bought by someone that we believe was NBC, but we can
 All right. Oh, yeah. All right. Now, I hate to do this to you two guys because I've got to. On my Facebook, I announced we were going to do sort of blow open the whole TWA 800 story, and inevitably somebody popped in and wrote, "What's TWA 800?" So, you know enough time has gone by, guys, that we've got people who don't even remember this. So tell them where that flight started, who was on it, where it was going.
 
 [00:12:14] William Birnes:  
-Jim,
+Jim, go ahead.
 
-[00:12:15] Jim Sanders:  
-Go ahead. Okay, yeah, it started out at JFK Airport. It took off about twenty minutes after eight p.m. out of JFK on the 17th of July, 1996. Before a lot of your audience was probably even born, and was headed for Paris. So it comes out of JFK and kind of sweeps around and heads east. It's south of Long Island, over the water, but it's only about 9 miles out over the water. So people standing on the shoreline, and it's at dusk, but there's plenty of light out there. I know because I went and stood where some of these key eyewitnesses were at the same time that they saw what they saw, and you can very clearly see a 747 as it's climbing out into the sky, and I'll just use witness 73, a lady from Madison, North Carolina. She was had her tootsies in the water and was looking, and she'd been in the travel business, and she sees this 747 level off lower than it should have leveled off, which is exactly what happened, and she goes, oh my god, I wonder where they're going, and I wish I was on board, you know, and then shortly thereafter she goes, well maybe not because out of the corner of her eye, her testimony: she sees a missile sweeping up towards Flight 800, right side. It looks like it's going to fly by it on the right side, and it makes a sharp left and comes in and hits the airliner right where the leading edge of the right wing fastens to the fuselage. And it was in an upward angle and came, you know, and went up through the fuselage in the business class and out the top. She saw that, and the FBI has refused to believe that she actually saw that, and we don't understand why. And the CIA, let me just wrap it up with this one on witness seventy-three. I filed a FOIA with Freedom of Information Act with the CIA to get their paperwork. Saying why they do not believe her.
+[00:12:16] Jim Sanders:  
+Okay, yeah, it started out at JFK Airport. It took off about twenty minutes after eight p.m. out of JFK on the 17th of July, 1996. Before a lot of your audience was probably even born, and was headed for Paris. So it comes out of JFK and kind of sweeps around and heads east. It's south of Long Island, over the water, but it's only about 9 miles out over the water. So people standing on the shoreline, and it's at dusk, but there's plenty of light out there. I know because I went and stood where some of these key eyewitnesses were at the same time that they saw what they saw, and you can very clearly see a 747 as it's climbing out into the sky, and I'll just use witness 73, a lady from Madison, North Carolina. She was had her tootsies in the water and was looking, and she'd been in the travel business, and she sees this 747 level off lower than it should have leveled off, which is exactly what happened, and she goes, oh my god, I wonder where they're going, and I wish I was on board, you know, and then shortly thereafter she goes, well maybe not because out of the corner of her eye, her testimony: she sees a missile sweeping up towards Flight 800, right side. It looks like it's going to fly by it on the right side, and it makes a sharp left and comes in and hits the airliner right where the leading edge of the right wing fastens to the fuselage. And it was in an upward angle and came, you know, and went up through the fuselage in the business class and out the top. She saw that, and the FBI has refused to believe that she actually saw that, and we don't understand why. And the CIA, let me just wrap it up with this one on witness seventy-three. I filed a FOIA with Freedom of Information Act with the CIA to get their paperwork. Saying why they do not believe her.
 
 [00:14:20] Art Bell:  
 Can I back you up one and ask you one question about the testimony? You said she said that it leveled off before it should have,
@@ -362,10 +362,10 @@ Do you know what kind of homing mechanism this state-of-the-art at that time mis
 They had four possibilities, so we're making our best estimate, our best guess at what it was they're using. And on top of my head, I cannot recall, but they had four possibilities before the Sea Wolf, which I believe it was the launch vehicle of the first missile the smaller missile that was seen by two absolutely critical witnesses as it was launched and shortly after launch?
 
 [00:24:08] Art Bell:  
-All right,
+All right, listen.
 
 [00:24:08] Jim Sanders:  
-Listen. Took off, and then the one that witness seventy-three saw.
+And it took off, and then the one that witness seventy-three saw.
 
 [00:24:12] Art Bell:  
 All right, hold on, guys, hold on. We're at a break.
@@ -419,10 +419,10 @@ Yeah, and let me tell you, the most important thing in this is, by virtue of bei
 Wait, wait, indicted? Indicted?
 
 [00:33:38] Jim Sanders:  
-I was indicted for investigating the investigators who were covering up the downing of TWA Flight 800. Oh wait, wait,
+I was indicted for investigating the investigators who were covering up the downing of TWA Flight 800.
 
 [00:33:46] Art Bell:  
-Wait, wait! How do you get indicted for investigating anybody?
+Oh wait, wait, wait, wait! How do you get indicted for investigating anybody?
 
 [00:33:51] Jim Sanders:  
 Well, there's a good question. You're not supposed to, but as the book will outline, it's a long story.
@@ -911,7 +911,13 @@ Direction. That's all I can tell you right now.
 Well, if part of the major media picks it up and the book is published and the pictures are in the book, and let's just say that the New York Times, somebody at the New York Times reads this and says, "Okay, I'm going to take this seriously." They open an investigation. The Washington Post looks at this and says, "And I know people at both of these papers because they cover my books." So, and I intend to write to them. So, let's say that a Howard Fineman at Huffington Post or a Jonathan Capehart at the Washington Post picks this up, basically says, "Well, I'm going to make an inquiry," and they get stonewalled, but they actually have the physical photos, and they begin writing. Well, that's going to create some kind of a stir in the media. So there are two things that are going to happen. One, since this is falsification of evidence and obstruction of justice, somebody has to account for that. So they're going to look at the people where this whole cover-up started. Then this is going to be 2016. So who are they going to look at? Who's the president who's sitting in the White House when all this thing is going on? Well, it's obviously Bill Clinton. So is this going to be an issue in the 2016 campaign? Because this is a perfect issue for anybody who's running against Hillary. Hey, look what you guys did. Is this true? Is it false? Is this another mail server? Is this Benghazi? What is this? So those are the questions that are going to be raised. Where will it go? I think somebody's going to have to be accountable. Whether it's Louis Freeh at the FBI or somebody else, accountable for who ran this cover-up and why.
 
 [01:10:48] Art Bell:  
-Well, this is Benghazi. Should get pardoned. Yeah, it's Benghazi times a hundred.
+Well, this is Benghazi.
+
+[01:10:49] William Birnes:  
+And at the very least Jim should get pardoned.
+
+[01:10:50] Art Bell:  
+Yeah, it's Benghazi times a hundred.
 
 [01:10:53] William Birnes:  
 Yeah, exactly.
@@ -1664,10 +1670,13 @@ Sometimes that 20 minutes does make a big difference.
 Well, the 20 minutes is for the media if they decide they want to get involved in this. We will personally either Bill or me with the one that's original to us, the documents that are original to us. We will carry it to them, and they can analyze it from now until hell freezes over.
 
 [01:50:56] William Birnes:  
-What the videographer was doing. What the videographer was doing was this was right about at sunset, and he's panning from the moon, which is gorgeous, all the way to the setting sun on the other side of the horizon. And he's swinging the camera back and forth, and there's nothing really going on. He'll focus on some lights. He'll he will do a digital close-up, and so everything gets defocused because he's focusing on some lamppost somewhere. So it looks like the sun is just coming up into the lens. Then he unfocuses again, and so that's what's going on. Some
+What the videographer was doing. What the videographer was doing was this was right about at sunset, and he's panning from the moon, which is gorgeous, all the way to the setting sun on the other side of the horizon. And he's swinging the camera back and forth, and there's nothing really going on. He'll focus on some lights. He'll he will do a digital close-up, and so everything gets defocused because he's focusing on some lamppost somewhere. So it looks like the sun is just coming up into the lens. Then he unfocuses again, and so that's what's going on.
 
-[01:51:35] Caller 15:  
-Digitals, some digitals will enhance the light, even if there's a little bit of sun left still out there. Absolutely, light, and you're absolutely right. That sun. But when you start really looking at the end of that video, you start seeing like a sundog in the center.
+[01:51:34] Caller 15:  
+Because I know some digitals, some digitals will enhance the light, even if there's a little bit of sun left still out there. Absolutely, light, and you're absolutely right. That sun. But when you start really looking at the end of that video, you start seeing like a sundog in the center.
+
+[01:51:53] Art Bell:  
+Mm-hmm.
 
 [01:51:55] William Birnes:  
 What you look well, I've seen the whole video, all the 20 minutes of it, as well as obviously as well as this. And what you're seeing is this pastiche of this guy swinging the camera back and forth. And believe me, we saw some videos on UFO hunters that you would fall on your face laughing because the person actually didn't even know which end of the camera to look into when he was shooting the video. And that's what consumer grade hand cameras do.
@@ -1802,9 +1811,21 @@ Yeah, Roswell's from Virginia. Art.
 Hey there.
 
 [02:05:51] Caller 17 (Michael):  
-That's Michael. Hey. Great show tonight. Awesome show.
+Yeah, it's Michael.
 
-[02:05:54] Art Bell:  
+[02:05:52] Art Bell:  
+Hey.
+
+[02:05:52] Caller 17 (Michael):  
+Great show tonight.
+
+[02:05:53] Art Bell:  
+Thank you.
+
+[02:05:54] Caller 17 (Michael):  
+Awesome show.
+
+[02:05:55] Art Bell:  
 Thank you.
 
 [02:05:55] Caller 17 (Michael):  

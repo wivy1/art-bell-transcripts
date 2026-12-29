@@ -529,11 +529,8 @@ That's right.
 [00:59:49] Jonathan Reed:  
 We got an email from some folks who were inquiring if they could get a hold of us to talk about, you know, whether or not the Gary we were talking about was in fact my friend. This was done very, very carefully. These people were very cautious about whether or not I was actually a non-government type entity looking for Gary.
 
-[01:00:17] Art Bell:  
-Sure.
-
-[01:00:18] Robert Raith:  
-Sure.
+[01:00:16] Art Bell:  
+Sure. Sure.
 
 [01:00:18] Jonathan Reed:  
 We made arrangements, and I sent someone to verify, in fact, that this was my friend Gary, because at the time I was very skeptical of everybody.
@@ -889,12 +886,15 @@ Yes.
 Finally. Any idea why your house was ransacked, Doctor?
 
 [01:25:04] Jonathan Reed:  
-They were looking for the evidence. The alien body, the artifacts.
+They were looking for the evidence.
+
+[01:25:06] Art Bell:  
+The, the alien body, the artifacts.
 
 [01:25:10] Jonathan Reed:  
 Yes.
 
-[01:25:11] Jonathan Reed:  
+[01:25:11] Art Bell:  
 Whatever.
 
 [01:25:12] Jonathan Reed:  
@@ -919,7 +919,13 @@ Right.
 And I kept going, and then later came back early, early in the morning to my house being just completely torn apart. It was just as if a cyclone had gone through there.
 
 [01:30:44] Art Bell:  
-Okay, this was in the Seattle area where you lived. All right. Okay, a lot of people found that hard to believe-a kind of a men in black type story, coming to you know take away all the evidence. But we now know that some of it, at least, was saved thanks to the doctor. In the last hour, we now have the line, Larry Arthur. Larry, how do you know Dr. Reed?
+Okay, this was in the Seattle area where you lived?
+
+[01:30:47] Jonathan Reed:  
+Yes.
+
+[01:30:48] Art Bell:  
+All right. Okay, a lot of people found that hard to believe-a kind of a men in black type story, coming to you know take away all the evidence. But we now know that some of it, at least, was saved thanks to the doctor. In the last hour, we now have the line, Larry Arthur. Larry, how do you know Dr. Reed?
 
 [01:31:10] Larry Arthur:  
 Well, we met about 12 years ago through a mutual acquaintance, and had a common interest at the time-happened to be music-and you know just developed a friendship and a relationship, and I've been a landlord for about 15 years.
@@ -1708,7 +1714,13 @@ Do it. Do it. Do it.
 Done. All right. All right, gentlemen, hold on. Keith, you heard the permission given, so go ahead as soon as you have received it, Keith. Go ahead and post the negatives. I don't know if that's even ever been done before, a scan of a negative, but I would like to prove to the audience that they are the legitimate negatives of the photographs that you can see the full photographs that are scanned perfectly. I think he says humbly, I've been scanning for quite a while now, but we're going to get the negatives up there. So there you've got it, you have it rather. And if you want to go to my website here in a few moments, those negatives will be available for you to see. So in a moment we're going to resume the story. Right, once again, everybody, the photographs and now the negatives as well, for whatever that's worth - I don't think we've ever done that before - are on my website or about to be at `www.artbell.com`. And by the way, my guests also have a website up. And before we resume the story, I want to get that address out. What what is that, Robert? What is the website you have?
 
 [02:16:15] Robert Raith:  
-`www.odysseylink.net`. `www.odysseylink.net`. Absolutely, it's a O D Y S S E Y L I N K. dot net, and through there you can also order our book.
+`www.odysseylink.net`.
+
+[02:16:21] Art Bell:  
+`www.odysseylink.net`?
+
+[02:16:25] Robert Raith:  
+Absolutely, it's a O D Y S S E Y L I N K. dot net, and through there you can also order our book.
 
 [02:16:37] Art Bell:  
 Yeah, you've got a book out finally.
@@ -2624,7 +2636,13 @@ Let me say something a little bit about the book. The book was written from an e
 Oh, I think that's good. The number for the book, and that's the only place you can get it. It's not at `Amazon.com` or anything yet.
 
 [03:00:16] Jonathan Reed:  
-You can either go to our website at `www.odysseylink.net`. Right. Tells you where everything is there.
+You can either go to our website at `www.odysseylink.net`.
+
+[03:00:21] Art Bell:  
+Right.
+
+[03:00:22] Jonathan Reed:  
+Tells you where everything is there.
 
 [03:00:24] Art Bell:  
 Right.
@@ -2974,10 +2992,16 @@ Hello.
 Yes, this is Jeremy in Louisville, Kentucky.
 
 [03:11:26] Art Bell:  
-Jeremy, you're going to have to yell at us. You're not too loud. Okay, a little better. Loud as you can. Go ahead.
+Jeremy, you're going to have to yell at us. You're not too loud.
+
+[03:11:28] Caller 4 (Jeremy):  
+Okay, is this better?
+
+[03:11:30] Art Bell:  
+Loud as you can. Go ahead.
 
 [03:11:31] Caller 4 (Jeremy):  
-Sorry about this. Yeah, I was just wanted to ask Dr. Reed about that that device that he found.
+Yeah, sorry about this. Yeah, I was just wanted to ask Dr. Reed about that that device that he found.
 
 [03:11:38] Art Bell:  
 Right.

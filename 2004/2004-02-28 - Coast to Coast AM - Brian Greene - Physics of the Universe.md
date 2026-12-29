@@ -429,16 +429,16 @@ Well, all right then. Think about this. I mean, I understand why the president d
 I think so. I think it takes too much from the people. I, as a Christian, I believe I believe because I believe. I don't. I don't believe we have the right to force that on to other people. I don't think it's going to do them any good.
 
 [00:38:54] Art Bell:  
-What you believe is very clear, sir. I and I have no argument with it. And you know what. I really, believe it or not, didn't even think about that. I thought I'm not sure the president brought God into it when he spoke, and so I thought pretty much about you know a constitutional amendment, and I thought about the law, and I thought about myself, and whether it would harm me, and I thought about gee, would it harm the state or the federal government, and who would it harm? Well, I mean, obviously, taking the calls this evening, I have so far, you feel it would harm God. You know, it would be against God's will, and we would be no doubt struck down in some way. And there is no argument for people's faith in what they believe. I was just thinking, on a very practical, from a very practical point of view, who would be harmed? So anyway, there you are. Wildcard line, you are on the air. Good morning.
+What you believe is very clear, sir. I and I have no argument with it. And you know what. I really, believe it or not, didn't even think about that. I thought I'm not sure the president brought God into it when he spoke, and so I thought pretty much about you know a constitutional amendment, and I thought about the law, and I thought about myself, and whether it would harm me, and I thought about gee, would it harm the state or the federal government, and who would it harm? Well, I mean, obviously, taking the calls this evening, I have so far, you feel it would harm God. You know, it would be against God's will, and we would be no doubt struck down in some way. And there is no argument for people's faith in what they believe. I was just thinking, on a very practical, from a very practical point of view, who would be harmed? So anyway, there you are. Wildcard line, you are on the air. Good morning. Hello?
 
 [00:39:53] Caller 9:  
-Hello. Good morning.
+Good morning.
 
 [00:39:54] Art Bell:  
 Good morning.
 
 [00:39:54] Caller 9:  
-What? Hey.
+Hello? Hey.
 
 [00:39:56] Art Bell:  
 Hey.
@@ -483,10 +483,13 @@ I don't think it's right or wrong. I think it just is.
 Well, I mean.
 
 [00:40:51] Art Bell:  
-By the way, if your radio's on, would you turn it off, please?
+By the way, if your ra- if your radio's on, would you turn it off, please?
 
 [00:40:54] Caller 9:  
-Sure, sure.
+Uh, sure, sure.
+
+[00:40:55] Art Bell:  
+Very- you know,
 
 [00:40:56] Caller 9:  
 I'm sorry.
@@ -1672,10 +1675,10 @@ Okay, but
 Now if you find that unsatisfying,
 
 [02:02:56] Art Bell:  
-Well,
+Well, I-
 
 [02:02:56] Brian Greene:  
-I sense that you do.
+And I sense that you do.
 
 [02:02:57] Art Bell:  
 I do because I, you know, if an object is in two places at one time and doing the same thing, no, you're right. I'm not satisfied.
@@ -2421,7 +2424,13 @@ Well, no, no, it doesn't have to make predictions. It only has to show that that
 But that would be a prediction.
 
 [02:51:30] Brian Greene:  
-I mean, then you'd see a spike and you'd say X, Y, Z is going to happen.
+I mean, then you'd see a spike and you'd say
+
+[02:51:32] Art Bell:  
+Yeah.
+
+[02:51:32] Brian Greene:  
+X, Y, Z is going to happen.
 
 [02:51:33] Art Bell:  
 Well, I guess all right. I guess you could say.

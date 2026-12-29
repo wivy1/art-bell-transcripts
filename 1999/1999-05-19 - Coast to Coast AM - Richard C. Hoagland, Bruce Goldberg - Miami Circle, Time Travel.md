@@ -365,10 +365,16 @@ Right.
 And by the way, I was told one of my Hollywood sources that some of the technology described in my book, which is 17 years old now, is actually pictured, portrayed in Star Wars. I haven't confirmed that yet.
 
 [00:19:43] Art Bell:  
-No kidding. You mean you've not waited in lines down in L.A. there? Don't blame me.
+No kidding. You mean you've not waited in lines down in L.A. there?
+
+[00:19:47] Bruce Goldberg:  
+No.
+
+[00:19:47] Art Bell:  
+To see the- Don't blame you.
 
 [00:19:48] Bruce Goldberg:  
-The- I've been practicing hypnotherapy. I retired from therapy actually 10 and a half years ago. I've been practicing hypnotherapy totally for 25 years, regressing over 11,000 patients into 35,000 give or take past and future lives.
+The- I've been practicing hypnotherapy. I retired from dentistry actually 10 and a half years ago. I've been practicing hypnotherapy totally for 25 years, regressing over 11,000 patients into 35,000 give or take past and future lives.
 
 [00:20:03] Art Bell:  
 You have regressed over 11,000 patients?
@@ -482,7 +488,13 @@ If you go down on the right-hand side, just scroll down, you'll see where it say
 Well, what I'm wondering is which should I- Past Lives, Future Lives, books? Let's see, book, book, book, book. Where do I want to go?
 
 [00:27:06] Bruce Goldberg:  
-Go down where it says. Website. "Time Travelers I Have Met" is an article. It's about maybe two thirds down the page. You'll see like a picture of a man, a blond-haired man with blue eyes.
+Go down where it says-
+
+[00:27:08] Art Bell:  
+Website.
+
+[00:27:08] Bruce Goldberg:  
+"Time Travelers I Have Met" is an article. It's about maybe two thirds down the page. You'll see like a picture of a man, a blond-haired man with blue eyes.
 
 [00:27:14] Art Bell:  
 Is this on your website?
@@ -1499,13 +1511,19 @@ Okay, well, dark matter is un-ionized matter. If it's un-ionized, no electric ch
 Yes.
 
 [01:30:06] Bruce Goldberg:  
-That's a biggie. By the way, the dark matter, because we can't see it, and it makes up almost the entire universe. It's like the conservative estimate is 90%. It's un-ionized. It could explain things like the way time travelers move through physical objects. It could explain teleportation, like in the Philadelphia Experiment. And guess what? It's make. It's very likely the makeup of the soul, and it's actually the fifth dimension. This dark matter.
+That's a biggie. By the way, the dark matter, because we can't see it, and it makes up almost the entire universe. It's like the conservative estimate is 90%. It's un-ionized. It could explain things like the way time travelers move through physical objects. It could explain teleportation, like in the Philadelphia Experiment.
+
+[01:30:21] Art Bell:  
+Mm-hmm.
+
+[01:30:22] Bruce Goldberg:  
+And guess what? It's make. It's very likely the makeup of the soul, and it's actually the fifth dimension. This dark matter.
 
 [01:30:28] Art Bell:  
 Huh.
 
-[01:30:29] Bruce Goldberg:  
-It could be how a time traveler or spirit guide can move through solid matter. It can explain reincarnation, near-death experiences, all kinds of out-of-body experiences. It's a mechanism for angels. It's ascension. It's God. It's how mystics receive their data.
+[01:30:28] Bruce Goldberg:  
+Right? It could be how a time traveler or spirit guide can move through solid matter. It can explain reincarnation, near-death experiences, all kinds of out-of-body experiences. It's a mechanism for angels. It's ascension. It's God. It's how mystics receive their data.
 
 [01:30:42] Art Bell:  
 One-
@@ -1784,18 +1802,18 @@ Yes.
 And to change anything, you know, like somebody did something bad and they wanted to go back and change-
 
 [01:40:26] Art Bell:  
-And?
+And, and correct it.
 
-[01:40:28] Caller 4 (David):  
-And correct it.
+[01:40:27] Caller 4 (David):  
+Yeah.
 
 [01:40:28] Art Bell:  
-Yeah.
+Mm-hmm.
 
 [01:40:28] Caller 4 (David):  
 Would the other people be affected by that change?
 
-[01:40:30] Art Bell:  
+[01:40:32] Art Bell:  
 Really, all right, it's just a paradox question. If you went back in time and tried to prevent, oh, who the hell knows, the collapse of a bridge in an earthquake in San Francisco. And you did that. What possible effects could that have, or is it incalculable? Could you not calculate it?
 
 [01:40:52] Bruce Goldberg:  
@@ -2156,10 +2174,16 @@ Yeah, he's saying like it's like Humpty Dumpty doesn't go back together again, i
 Yeah.
 
 [01:58:49] Bruce Goldberg:  
-But the point is, it doesn't happen that way. I mean, why aren't we living in caves now rather than having websites and satellites and manned crafts to whatever? It just doesn't happen that way. The universe is constructed so that we actually can survive and actually can do this. Because when you think of it, isn't it amazing that we actually live at all? Why doesn't this planet? Why does this planet have gravity? Why is there magnetism on this planet? Why aren't we like Venus or why is there life here at all? I mean, those questions are more theological and anthropomorphic than they are really what we would call astrophysical, if you will.
+But the point is, it doesn't happen that way. I mean, why aren't we living in caves now rather than having websites and satellites and manned crafts to whatever? It just doesn't happen that way. The universe is constructed so that we actually can survive and actually can do this. Because when you think of it, isn't it amazing that we actually live at all? Why doesn't this planet? Why does this planet have gravity? Why is there magnetism on this planet? Why aren't we like Venus or why is there life here at all? I mean, those questions are more theological and anthropomorphic than they are really what we would call astrophysical, if you will here.
 
 [01:59:20] Art Bell:  
-Here, all right, Doctor. His final request was, please slow down. All right, now give out your number and your address and email and all that.
+All right, Doctor. His final request was, please slow down.
+
+[01:59:24] Bruce Goldberg:  
+Okay. All right.
+
+[01:59:26] Art Bell:  
+Now give out your number and your address and email and all that.
 
 [01:59:29] Bruce Goldberg:  
 Okay.

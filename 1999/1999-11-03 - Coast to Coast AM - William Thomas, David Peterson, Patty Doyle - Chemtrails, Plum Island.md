@@ -517,10 +517,8 @@ I would prefer that people went to my website and from there they can reach me b
 [00:54:05] Art Bell:  
 That's fine. I'm sure we've got a link to your website.
 
-Yeah,
-
 [00:54:08] William Thomas:  
-You do.
+Yeah, you do.
 
 [00:54:09] Art Bell:  
 Right. So you can go to my website, go down to William's name, and go to his website, and there's a way to email you from there.
@@ -529,8 +527,12 @@ Right. So you can go to my website, go down to William's name, and go to his web
 Yes, there is.
 
 [00:54:18] Art Bell:  
+Okay.
+
+[00:54:18] William Thomas:  
 Yeah, that will work.
 
+[00:54:19] Art Bell:  
 All right. Just go down to the name William Thomas under the guest area. Although there are a lot of people who will not immediately be able to do that, I would assume the majority will.
 
 [00:54:29] William Thomas:  
@@ -788,6 +790,9 @@ So, in other words, you're really saying the whole thing is a giant cover-up, an
 [01:16:54] William Thomas:  
 Not out of thin air. Not out of old tires. This was a genetically altered virus, according to CDC. Whether natural or bio-engineered, we will know by the end of the month, according to the scientists doing the DNA testing. Hopefully, they'll release that information.
 
+[01:17:15] Art Bell:  
+Huh.
+
 [01:17:15] William Thomas:  
 I believe that this was an outbreak from crows or other birds flying from Plum Island to the mainland, and that this spraying took place as a panic reaction. Remember, we had only one death, and the New York Times was saying in an editorial that based on experience elsewhere, people exposed in that area of the outbreak could expect to become sick, and they would have a 1 in 300,000 chance of becoming sick with something that would give them a 48-hour flu-like symptom, unless they were elderly or had compromised immune systems. And the CDC estimated a maximum death toll of 10 people, and we have spraying for, according to the mayor, every five days for at least five weeks, and it will resume in the springtime with a malathion spraying that has a four-page warning label saying keep this away from people.
 
@@ -896,6 +901,10 @@ And thank you, Art, and thank you so much, Will, for I know he's been so busy wi
 [01:25:18] Art Bell:  
 Okay, you bet.
 
+[01:25:19] Patty Doyle:  
+Good night.
+
+[01:25:19] Art Bell:  
 Good night.
 
 All right, Will. We're gonna try. We should try to take some calls from the audience and see what's on their mind. This is gonna really blow a lot of people away, and it's going to make them very uncomfortable. You realize how this scares people.
@@ -997,7 +1006,16 @@ Yes, and not even HAARP. We have the GWEN ground system. We have a lot of electr
 Yes,
 
 [01:32:46] William Thomas:  
-And in Lenny Horowitz's latest book, he talks about prions. He talks about how these crystalline protein structures resonate to very subtle frequencies and I'm beginning to wonder if chemicals sprayed on us or otherwise ingested could be activated by electromagnetic frequencies. I'm not the first to think of this, but
+And in Lenny Horowitz's latest book, he talks about prions. He talks about how these crystalline protein structures resonate to very subtle frequencies and I'm beginning to wonder if chemicals sprayed on us or otherwise ingested could be activated by electromagnetic frequencies. I'm not the first to
+
+[01:33:13] Art Bell:  
+I know.
+
+[01:33:13] William Thomas:  
+think of this, but
+
+[01:33:14] Art Bell:  
+I know.
 
 [01:33:14] William Thomas:  
 I now have some documentation to back up that kind of speculation. And if so, this answers another question for me, namely, if various fungi are being sprayed at higher altitudes, how can they survive the UV? And it now appears that the ultraviolet is actually an activator, an activator of these substances.
@@ -1363,13 +1381,10 @@ Hello, I'm on a cell. I hope you can hear me well. I saw something about Y2K on 
 Well, of course that is absolutely correct, and that's good advice for everybody. If everybody did everything at once, obviously turned on their air conditioners all at once, the grid's going to go down. Picked up their telephones all at once, and the phone system is going to go down. None of these utilities are designed to take that kind of load all at once. Period. A wild card line. You're on the air with William Thomas.
 
 [01:56:07] Caller 9 (Dave):  
-Yes, this Dave and Phoenix.
+Yes, this Dave in Phoenix. Can you-
 
 [01:56:09] Art Bell:  
-Hello, Dave.
-
-[01:56:10] Art Bell:  
-You're going to have to yell at us.
+Hello, Dave. You're gonna have to yell at us.
 
 [01:56:11] Caller 9 (Dave):  
 Okay, I'm sorry. I'm listening carefully. Fantastic show,

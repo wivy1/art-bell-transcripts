@@ -959,7 +959,7 @@ Park benches, you said.
 Yes. And shortly after that, you know, everything, like I said, you know, just radiated love, and I was just filled with the most intense feeling. I guess finding the words is really hard to describe this, but it was a feeling of ecstasy, a feeling of really intense love, peace, you know, tranquility, happiness.
 
 [00:47:13] Art Bell:  
-All of these joyous-
+All of these joyous things.
 
 [00:47:14] Karen:  
 Everything, everything, and it was just so overwhelming. It was just awesome, and then I ended up meeting three guides, and one of those was my grandfather who had passed away many years ago. Another one was a guide, basically through this life, not quite my guardian, but he helped me through, you know, through various aspects of life.
@@ -1100,7 +1100,13 @@ Right.
 Hypnosis tape.
 
 [00:55:44] Karen:  
-But basically, all of the levels, including Earth, are connected with spirit realms. My understanding was that Earth was the lowest. The place where I- I'm sorry?
+But basically, all of the levels, including Earth, are connected with spirit realms. My understanding was that Earth was the lowest. The place where I-
+
+[00:55:54] Art Bell:  
+Figures.
+
+[00:55:55] Karen:  
+I'm sorry?
 
 [00:55:55] Art Bell:  
 I said, "Figures."

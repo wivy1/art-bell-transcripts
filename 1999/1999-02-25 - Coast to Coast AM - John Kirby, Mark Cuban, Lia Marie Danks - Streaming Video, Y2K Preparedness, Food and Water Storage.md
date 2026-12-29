@@ -1057,10 +1057,10 @@ All right, and let's talk about another serious problem, and that is for everybo
 Yeah. Well, actually, we had a taste of this, and it can happen to anyone. My husband's a very healthy, large man, and he scratched a sore on his leg last fall, and it got infected with a staph germ.
 
 [01:02:36] Art Bell:  
-Yep.
+Yep. Yep.
 
 [01:02:37] Lia Marie Danks:  
-Yep. And he was on the strongest antibiotics they have by drip, intravenously for a week before that thing even began to go down. Now, if this had been a period of crisis, and there was a shortage of antibiotics, and people were much sicker and much more desperately injured than he was, they'd have set him in the corner somewhere and said, "We'll get to you later," and he would have died.
+And he was on the strongest antibiotics they have by drip, intravenously for a week before that thing even began to go down. Now, if this had been a period of crisis, and there was a shortage of antibiotics, and people were much sicker and much more desperately injured than he was, they'd have set him in the corner somewhere and said, "We'll get to you later," and he would have died.
 
 [01:03:00] Art Bell:  
 God.
@@ -2229,7 +2229,7 @@ That's right. So this is a real good training for those young boys.
 All right. All right. Do you have a specific question, ma'am?
 
 [01:50:16] Caller 7:  
-Well, I was going to ask her. Now, do you think that the Edison? Well, here I'm talking about a certain.
+Well, I was going to ask her. Now, do you think that the Edison? Well, here I'm talking about a certain power company.
 
 [01:50:26] Art Bell:  
 That's all right. Edison's a big one. Go ahead.
@@ -2259,13 +2259,13 @@ Well, that all depends on our electric supply. Everything does. We can only have
 I think that communications, if power goes off, is going to be absolutely critical. Now, a lot of radio stations have generators. That's helpful.
 
 [01:51:34] Lia Marie Danks:  
-I do foresee them nationalizing or rationing gasoline simply because the 911 services, the fire departments, and the hospitals who have generators in the communications, who have to use gasoline-powered generators, they have to have the gasoline. And I have a suggestion for people. Almost invariably, when I speak with people, they say, "Oh, I'll get a bucket of wheat and a generator, and I'm fine." And my suggestion is backing down to a generator, unless they're in a condition where you are like they have a propane generator and they have a big tank and all of that.
+I do foresee them nationalizing or rationing gasoline simply because the 911 services, the fire departments, and the hospitals who have generators in the communications, who have to use gasoline-powered generators, they have to have the gasoline. And I have a suggestion for people. Almost invariably, when I speak with people, they say, "Oh, I'll get a bucket of wheat and a generator, and I'm fine." And my suggestion is backing down to a generator, unless they're in a condition where you are, Art, like they have a propane generator and they have a big tank and, you know, all that.
 
 [01:52:11] Art Bell:  
-Right.
+That's right. Right.
 
 [01:52:12] Lia Marie Danks:  
-Right. Just getting a generator.
+Just getting a generator.
 
 [01:52:13] Art Bell:  
 Not enough.
@@ -2313,7 +2313,7 @@ And it's going to be a shock for a lot of people. That's why I'm doing the best 
 All right, east of the Rockies, you're on the air with Lia Danks. Not a lot of time here before the top of the hour.
 
 [01:53:41] Caller 8 (Kathy):  
-I know. I'm fast. Listen, I live in a mobile home park. Okay.
+I know. I'll be fast. Listen, I live in a mobile home park. Okay.
 
 [01:53:44] Art Bell:  
 Okay.
@@ -3198,7 +3198,13 @@ Small power backups.
 Certainly am. Yes.
 
 [02:37:11] Caller 17:  
-I've got some courses in electronics, and I've set up a system to where I've taken a standard automotive alternator and it has a built-in regulator. Hooked it up to the battery and mounted it to a belt and one of these small bicycles that you ride at home to charge the battery back up, and if something does happen, at least we can ride the bicycle, charge the battery up, and power a few things around the house.
+I've got some courses in electronics, and I've set up a system to where I've taken a standard automotive alternator.
+
+[02:37:19] Art Bell:  
+Mm-hmm.
+
+[02:37:19] Caller 17:  
+And it has a built-in regulator. Hooked it up to the battery and mounted it to a belt and one of these small bicycles that you ride at home to charge the battery back up, and if something does happen, at least we can ride the bicycle, charge the battery up, and power a few things around the house.
 
 [02:37:39] Lia Marie Danks:  
 Well, I know there's a book called Pedal Power.

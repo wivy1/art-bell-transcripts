@@ -1139,15 +1139,24 @@ Yeah, and then all of a sudden you hear your name spoken.
 Oh. You
 
 [01:11:15] Caller 5:  
-Yeah, just real clear as a bell, and then and you look around and you look out the window, and there's nothing there but the sea and the sand. You know, that was pretty interesting,
+Yeah, just real clear as a bell, and then and you look around and you look out the window, and there's nothing there but the sea and the sand. You know?
 
-[01:11:27] Art Bell:  
-And that happened to both of you?
+[01:11:24] Art Bell:  
+Well, that was pretty interesting, and that happened to both of you?
+
+[01:11:27] Caller 5:  
+Very bizarre.
 
 [01:11:28] Art Bell:  
-Very bizarre. All right.
+All right.
 
 [01:11:29] Caller 5:  
+So-
+
+[01:11:30] Art Bell:  
+Oh, there's more?
+
+[01:11:31] Caller 5:  
 Anyway, it gets weirder than that.
 
 [01:11:31] Art Bell:  
@@ -1667,10 +1676,10 @@ You know George Bush?
 We're related.
 
 [01:34:12] Art Bell:  
-You're a relation of George. Yeah.
+You're a relation of George?
 
 [01:34:13] Caller 11:  
-But anyway,
+Yeah. But anyway,
 
 [01:34:14] Art Bell:  
 Could you say? Could you mention something about the gas prices?
@@ -2299,16 +2308,28 @@ This only works maybe twice.
 This is true. I set it for 7:30 a.m. and it was set 7:30 p.m. To top it all off, the sheets weren't on top of me. They were at the end of the bed, and there was a pillow between my legs.
 
 [02:03:03] Art Bell:  
-Yeah, how did that happen?
+Yeah, there's-
+
+[02:03:04] Caller 18:  
+How did that happen?
+
+[02:03:04] Art Bell:  
+I, uh, that-
 
 [02:03:05] Caller 18:  
-I that you know?
+You know?
 
 [02:03:06] Art Bell:  
-I don't know.
+Well, I don't know.
 
 [02:03:07] Caller 18:  
-I don't know. That's my irrefutable proof that this thing is standing there.
+That's the thing.
+
+[02:03:08] Art Bell:  
+I don't know.
+
+[02:03:08] Caller 18:  
+That's my irrefutable proof that this thing is standing there.
 
 [02:03:12] Art Bell:  
 Well, it's proof. I'm not sure it's irrefutable, but and it's interesting. And
@@ -2794,10 +2815,10 @@ I didn't hear that. The caller prior to this guy was a pilot that flew out of Ed
 And what did George suggest that this man, who was admitting that he makes chemtrails, do?
 
 [02:23:48] Caller 25 (Ricky):  
-Aluminum and yes,
+Aluminum and-
 
 [02:23:50] Art Bell:  
-I understand what chemtrails are purportedly made up. I'm asking what George suggested the man do. He was admitting that he was doing this, right?
+Yes, I understand what chemtrails are purportedly made of. I'm asking what George suggested the man do. He was admitting that he was doing this, right?
 
 [02:23:59] Caller 25 (Ricky):  
 Yeah.
@@ -2845,7 +2866,7 @@ How long? How long has this been going on?
 For about the last 10 years.
 
 [02:25:58] Art Bell:  
-For 10 years. I wonder how.
+For 10 years. I wonder how many-
 
 [02:26:06] Caller 26:  
 I would like to hear a show about it.
@@ -2940,7 +2961,7 @@ It certainly is. Good morning, everybody. You know, a number of people pass by a
 So here's my email address. There are two of them, actually. You may reach me, Art Bell, A-R-T-B-E-L-L, at `mindspring.com`. Art Bell, all in lowercase, A-R-T-B-E-L-L, at `mindspring.com`, or `artbell@aol.com`. And that's the way I guess we can test the waters, both with the pros, that is, say the researchers in this area, if there are some who'd like to talk with, not previously done so on this specific topic. Or if you would like to communicate by email and you have a story to tell, then please by all means fire away. `artbell@mindspring.com` or `artbell@aol.com`, and through that means we'll find out how much there really is to this. First-time caller line, you're on the air. Hi.
 
 [02:35:36] Caller 28 (Jeff):  
-Hi, doing, Art Bell.
+How you doing, Art Bell?
 
 [02:35:37] Art Bell:  
 I'm doing all right, sir.
@@ -2952,7 +2973,13 @@ This is Jeff. Jeff from Detroit, Michigan.
 Yes.
 
 [02:35:41] Caller 28 (Jeff):  
-I just wanted to make a comment about you know entities and so forth, not of a sexual nature, but sure. First time I've actually talked about this. I was previously married, and we have two small children. One of our smallest child, I've noticed that at times, when in her crib, she would you know sometimes cry and you know, goo and like someone would be playing with her, but she'd always stare at a corner in her room, just like someone would be talking to her or whatnot. It didn't happen all the time, but you know, more out of the blue than anything. This particular room, none of our animals would go into that room, not at all. Sometimes my dog would follow me in there, but would hightail it out.
+I just wanted to make a comment about you know entities and so forth, not of a sexual nature, but-
+
+[02:35:45] Art Bell:  
+Sure.
+
+[02:35:46] Caller 28 (Jeff):  
+First time I've actually talked about this. I was previously married, and we have two small children. One of our smallest child, I've noticed that at times, when in her crib, she would you know sometimes cry and you know, goo and like someone would be playing with her, but she'd always stare at a corner in her room, just like someone would be talking to her or whatnot. It didn't happen all the time, but you know, more out of the blue than anything. This particular room, none of our animals would go into that room, not at all. Sometimes my dog would follow me in there, but would hightail it out.
 
 [02:36:20] Art Bell:  
 Okay, well, I'll tell you something. It's pretty well known that children, and by that I mean from infants, perhaps, you know, once you've got your vision and your hearing and you're beginning to get it together as an infant, from about that time on until we are taught otherwise, that we see things that we would not ordinarily see children, infants, animals-they all seem to share that in common. Have you ever noticed? They seem to see things, invisible playmates, or things that cats chase across the floor in some crazy manner, and we don't see them, but they're chasing or looking at something. And then, perhaps, human children as they grow are talked out of this silliness. You don't really see that, and then eventually, of course, you don't really see that. Wildcard line, you're on the air. Hello.

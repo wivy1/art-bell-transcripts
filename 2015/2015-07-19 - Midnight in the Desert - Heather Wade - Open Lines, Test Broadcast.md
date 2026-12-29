@@ -1423,10 +1423,10 @@ I didn't know they were going to carry the test show. How cool is that?
 Pretty cool. I was excited. It comes in really good here.
 
 [01:25:24] Art Bell:  
-Oh, that's wonderful. That is great news. And what kind of radio are you listening to?
+Oh, that's wonderful. That is great news. And what kind of radio are you listening on?
 
-[01:25:29] Caller 11 (Michelle):  
-Little C. Crane radio I picked up online.
+[01:25:33] Caller 11 (Michelle):  
+It's a little C. Crane radio I picked up online.
 
 [01:25:39] Art Bell:  
 Yes, that's where you can get them, C. Crane. No doubt about it. Congratulations, you are, Michelle, our first shortwave caller.
@@ -1693,7 +1693,7 @@ All right, thank you, my friend. I'm going to hang up now, and I hope it doesn't
 Yes, this is the joy of live radio.
 
 [01:46:12] Art Bell:  
-Okay, so you tell me. Maybe you are somebody just said you need to remove some-
+Okay, so you tell me. Maybe you are, uh- Somebody just said you need to remove some-
 
 [01:47:04] Heather Wade:  
 Stand by, everyone. We'll try and get Art back. I guess he got a little digitally disconnected there. We're going to try to reconnect. Maybe the thunderstorms came in.
@@ -2332,7 +2332,7 @@ Well, I think we're probably, likely, very likely to get the real JC to call in.
 Okay, because I wanted to start off by saying, you know, Mr. Bell, how dare you? Redacted, how dare you too? But anyways, yeah, I'm kind of excited here because you know the bumper music, just the whole feel. Seriously, it's just bring it back, you know, years ago for me. And it's really a joy to hear you again.
 
 [02:22:26] Art Bell:  
-Well, if we can keep things. Internet-wise. But that's where we're having trouble. Thank you very, very much for the call away from Japan. And we're going to take a break here and a very deep breath. I'm Art Bell. This is Midnight in the Desert.
+Well, if we can keep, uh, if we can keep things the way they ought to be, we'll be fine Internet-wise. But that's where we're having trouble. Thank you very, very much for the call all the way from Japan. And we're going to take a break here and a very deep breath. I'm Art Bell. This is Midnight in the Desert.
 
 [02:23:14] Unknown Speaker 5 (recording):  
 Attention, Dark Matter Radio listeners! Did you know that when you're on the road with limited data or Wi-Fi, you can still listen to every minute of the Dark Matter Radio Network by calling 605-562-4444. No smartphone app or internet is needed. Saves your data plan and no extra cost if you have unlimited minutes. Dial 605-562-4444 to listen to the Dark Matter Radio Network on any phone, any time, anywhere.

@@ -3133,7 +3133,7 @@ Good evening, Art. Good evening, Doctor Reed.
 Hello.
 
 [02:17:37] Caller 29 (Elizabeth):  
-This is Elizabeth from Kenai Peninsula, Alaska.
+This is Elizabeth from Kenai Peninsula, Alaska. And I was just -
 
 [02:17:41] Jonathan Reed:  
 Beautiful part of the country.

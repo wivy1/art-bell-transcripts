@@ -2155,10 +2155,16 @@ Yeah.
 L-I-N-K dot com. Okay. `hdr@azlink.com`.
 
 [01:40:49] Art Bell:  
-Got it. Do you want to give an address? Is harder, but go ahead.
+Got it. Do you want to give- An address is harder, but go ahead.
 
 [01:40:57] Vance Davis:  
-Okay. A best address to get a hold of me is directly would be PO Box. Good. 250.
+Okay. A best address to get a hold of me is directly would be PO Box.
+
+[01:41:05] Art Bell:  
+Good.
+
+[01:41:06] Vance Davis:  
+250.
 
 [01:41:08] Art Bell:  
 Right.

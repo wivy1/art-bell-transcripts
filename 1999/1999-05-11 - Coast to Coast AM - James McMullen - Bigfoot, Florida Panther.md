@@ -316,7 +316,7 @@ It's funny now that the contrails are coming out and people are getting sick. In
 Ah, yes, it is, sir. I hadn't thought of the connection, but he says-
 
 [00:13:15] Caller 5 (Ben):  
-Yeah, no, I just thought of it the other day, and I thought I got to tell Art.
+Yeah, I know. I just thought of it the other day, and I thought I got to tell Art.
 
 [00:13:18] Art Bell:  
 Okay, well that's fine.
@@ -1927,13 +1927,25 @@ Yeah, that's much worse. Nighttime is much, much worse.
 You didn't go back there that night and check for tracks?
 
 [02:13:24] Caller 17 (Eric):  
-Oh no, no, actually we were going back to see because a friend of mine seen a tall object moving through. Okay, so we go back and we got flashlights.
+Oh no, no, actually we were going back to see because a friend of mine seen a tall object moving through, okay?
+
+[02:13:28] James McMullen:  
+All right.
+
+[02:13:28] Caller 17 (Eric):  
+So we go back and we got flashlights.
 
 [02:13:31] James McMullen:  
-Huh.
+Uh-huh.
 
 [02:13:32] Caller 17 (Eric):  
-And next thing we know, someone goes running off through the woods. And of course, you know, the first reaction I had was to turn around, tail and run. You know, yeah. I'm a pretty big, big guy myself. You know, I can make a lot of noise, but this thing had been much larger than me.
+And next thing we know, someone goes running off through the woods. And of course, you know, the first reaction I had was to turn around, tail and run, you know.
+
+[02:13:38] James McMullen:  
+Yeah.
+
+[02:13:38] Caller 17 (Eric):  
+I'm a pretty big, big guy myself. You know, I can make a lot of noise, but this thing had been much larger than me.
 
 [02:13:44] James McMullen:  
 Yeah.
@@ -1981,7 +1993,25 @@ Yeah.
 And it was coming toward you with obvious intent to do you some sort of harm, what would Jim McMullen do?
 
 [02:14:36] James McMullen:  
-Well, at that point, there's one thing. Well, obviously, you're not going to be able to run away from them. I have a theory here. Follow me on this. I've been in those areas that you talk about, and I seek out the remote areas that are left in the Everglades. And for 23 years, I've been doing that. And here's Bigfoot roaming in the tree line, and has never once stepped out to grab me and take my head off for one reason or another. So my theory, my working theory, is that he would not do that. Now watch next Saturday night. I'll go tracking, and he'll walk up on me. Well, I tell you something interesting about that. I have a tremendous love for Mother Nature, and I am very sincere about my efforts to help save it. And that is my attitude all the time, whether I'm in the swamp or not. Carrying that a step further is my hope that the food chain, the animals that live out there, understand that I'm not harming their critical habitats. And I have a theory that maybe, just maybe, when I'm walking along those trails over the years that there may well have been Bigfoot watching me, and I'm doing no harm, so he just moves on.
+Well, at that point, there's one thing. Well, obviously, you're not going to be able to run away from them. I have a theory here. Follow me on this. I've been in those areas that you talk about, and I seek out the remote areas that are left in the Everglades. And for 23 years, I've been doing that. And here's Bigfoot roaming in the tree line, and has never once stepped out to grab me and take my head off for one reason or another.
+
+[02:15:05] Art Bell:  
+Mm.
+
+[02:15:06] James McMullen:  
+Um.
+
+[02:15:06] Art Bell:  
+Yet.
+
+[02:15:06] James McMullen:  
+So my theory, my working theory, is that he would not do that. Now watch next Saturday night. I'll go tracking, and he'll walk up on me.
+
+[02:15:16] Art Bell:  
+Well-
+
+[02:15:16] James McMullen:  
+Um, I tell you something interesting about that. I have a tremendous love for Mother Nature, and I am very sincere about my efforts to help save it. And that is my attitude all the time, whether I'm in the swamp or not. Carrying that a step further is my hope that the food chain, the animals that live out there, understand that I'm not harming their critical habitats. And I have a theory that maybe, just maybe, when I'm walking along those trails over the years that there may well have been Bigfoot watching me, and I'm doing no harm, so he just moves on.
 
 [02:15:50] Art Bell:  
 May well have been, but I've got to say, even with everything I said and the story I told you about the squirrel and everything else, if I was out in the wilderness, I can assure you I would have some sort of protection against an animal, a bear, whatever it would be, that might decide I was part of the food chain.

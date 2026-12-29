@@ -239,7 +239,19 @@ Did they?
 The conductivity survey turned up two hotspots. It turned up three. Two of them were lined up right along the center line of the furrow, as it was pointed out to be by Don Schmitt and Tom Carey.
 
 [00:30:45] Art Bell:  
-You're talking about the main furrow, not the secondary furrow that you discovered that they pointed out on the show, right? This is a main. This is a main furrow where Schmitt said.
+You're talking about the main furrow, not the secondary furrow that you discovered
+
+[00:30:50] William H. Doleman:  
+No.
+
+[00:30:50] Art Bell:  
+That they pointed out on the show, right?
+
+[00:30:52] William H. Doleman:  
+No, not at all. That was-
+
+[00:30:52] Art Bell:  
+This is a main. This is a main furrow where Schmitt said.
 
 [00:30:56] William H. Doleman:  
 Right. Yeah. The only thing is, we can't see anything on the surface, but he says he was taken there by eyewitnesses.
@@ -683,7 +695,7 @@ Other, but that "other" was the column that we used on our form, our logging for
 Do you recall-
 
 [00:54:36] William H. Doleman:  
-What happened?
+That's what happened.
 
 [00:54:37] Art Bell:  
 Yeah. Do you recall getting a look at any of these unidentifiables?
@@ -770,10 +782,22 @@ Dr. Doleman, welcome back.
 Good evening again. Good morning.
 
 [01:06:32] Art Bell:  
-Oh yes, good morning. I know it's the end of a very, very long day for you. I understand that. During the course of the program, when they first showed where they thought the debris field was, they followed very closely thereafter with you discovering a second furrow, it showed you almost like running over there and saying, "Oh my God," or whatever plane pilots say just before they auger in or whatever, you know, a big expletive. If you told me this was it, I'd have gone, "Oh my God," right away, or something like that. Yeah. You know, so I mean, that's pretty close. They said it was like quarter mile, and there was an obvious big long something in the ground, right?
+Oh yes, good morning. I know it's the end of a very, very long day for you. I understand that. During the course of the program, when they first showed where they thought the debris field was, they followed very closely thereafter with you discovering a second furrow, it showed you almost like running over there and saying, "Oh my God," or whatever plane pilots say just before they auger in or whatever, you know, a big expletive. If you told me this was it, I'd have gone, "Oh my God," right away, or something like that.
+
+[01:07:05] William H. Doleman:  
+Yes.
+
+[01:07:06] Art Bell:  
+Yeah. You know, so I mean, that's pretty close. They said it was like quarter mile, and there was an obvious big long something in the ground, right?
 
 [01:07:16] William H. Doleman:  
-Yeah, it was a little closer to half a mile, but if you connect the dots between the furrow skip site debris field area where we worked and the final crash site, coordinates for which were given to me by Tom Carey. This thing that you're discussing, in which I discovered, is pretty much right on the line. Those dots.
+Yeah, it was a little closer to half a mile, but
+
+[01:07:19] Art Bell:  
+Okay.
+
+[01:07:19] William H. Doleman:  
+If you connect the dots between the furrow skip site debris field area where we worked and the final crash site, coordinates for which were given to me by Tom Carey. This thing that you're discussing, in which I discovered, is pretty much right on the line. Those dots.
 
 [01:07:44] Art Bell:  
 Oh, really? Really?
@@ -1730,7 +1754,7 @@ Bill, hold it right there. We're at the top of the hour, and we'll be right back
 Unfortunately, in ufology, a lot of times the only way you've known you know sure you've gone too far is when the bullet hits bone. Maybe not the lead bullet, but you know, like the cancer bullets or some kind of bullet hits bone. That's how you know. We've been talking about people who are close to death and dying, and what they've said, and what we know tonight. We're talking about Roswell. Bill McDonald is here, and he'll be right back. Once again, Bill McDonald. As I said, Bill, we've been talking about people close to death and/or dying before he died. I was blessed to have given Colonel Corso, Colonel Philip Corso. I did several really, really incredibly intense interviews with Colonel Corso, and as you know, Colonel Corso was in receipt of a lot of materials that were later then transferred. He said, in fact, by himself, to private industry that made a lot of the things that we regard as very common today, pieces of technology that ended up becoming products that we use every day now, and I, you know, in talking to the colonel for hours, I absolutely positively came away with the feeling this man was telling the dead straight truth, and that's just the way he came across. And that's been my only experience with judging a man and his voice and knowing where he was in his life. He knew he was at the end of his life, yet he knew pretty much he was at the end of his life. And I-
 
 [02:08:45] William McDonald:  
-Also was one of my sources, Art.
+Colonel Corso was one of my sources, Art.
 
 [02:08:48] Art Bell:  
 Yeah.

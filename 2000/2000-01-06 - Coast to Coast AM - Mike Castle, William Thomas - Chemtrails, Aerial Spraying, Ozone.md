@@ -739,7 +739,7 @@ Oh no, I thought you meant is it highly carcinogenic?
 Oh, yeah, that is what I meant with respect to the question to you, Mike. And you said yes. How can it be justified? I don't know. I have no answer.
 
 [01:01:21] Caller 3:  
-Okay. At some of the other substances, according to Will Thomas's report, like I say, I've got the hard copy in my hand, is that there are funguses and in form informed of yeast, fungus, mold spores, mycoplasma. He's mentioned mycoplasma, fermentans, mycoplasma, chlamydia, which causes half the heart attacks because it's a similar cellular structure to our heart, the cell structure. N. N. pneumococci bacteria, pneumonia viruses, meningococci bacteria. I've written them all down. I think I've got every report that. He's ever been on the radio, and we're very concerned about these highly pathogenic substances.
+Okay. At some of the other substances, according to Will Thomas's report, like I say, I've got the hard copy in my hand, is that there are funguses and in form of yeast, fungus, mold spores, mycoplasma. He's mentioned mycoplasma, fermentans, mycoplasma, chlamydia, which causes half the heart attacks because it's a similar cellular structure to our heart, the cell structure. N. N. pneumococci bacteria, pneumonia viruses, meningococci bacteria. I've written them all down. I think I've got every report that. He's ever been on the radio, and we're very concerned about these highly pathogenic substances.
 
 [01:02:00] Mike Castle:  
 What a nasty soup!
@@ -1124,8 +1124,14 @@ Here it is. Paris, AFP, reporting: 300 million trees down in French storms. A ca
 [01:41:09] Mike Castle:  
 Well, the point I'm going to make, Art, was that you know, 300 million trees. How can you possibly constitute that into loss of a organism that does one thing to live and that absorbs CO2 and gives off oxygen? That would in fact have a major effect on the CO2 that is going to in fact be free in the atmosphere to be the continuum of the greenhouse gas process.
 
-[01:41:39] Art Bell:  
-Well, a lot of people would say and both, but yeah, both of you could comment on this. A lot of people suggest that the ozone loss cannot possibly have an effect on global warming or on our weather. I've heard that argument.
+[01:41:40] Art Bell:  
+Well, a lot of people would say, and maybe-
+
+[01:41:42] Mike Castle:  
+The loss of those trees.
+
+[01:41:43] Art Bell:  
+Both- but yeah, both of you could comment on this. A lot of people suggest that the ozone loss cannot possibly have an effect on global warming or on our weather. I've heard that argument.
 
 [01:41:55] Mike Castle:  
 No, I disagree because you in fact, looking at it from one or two ways, you in fact are going to get more ultraviolet energy into the atmosphere, and there's going to be a lot more reaction of the atmosphere in a number of different ways, and that in fact could in fact create a spontaneous heat evolution from the heat energy as opposed to cooling. I don't see how possibly it could in fact.
@@ -1431,13 +1437,19 @@ Okay. You know on this global warming.
 Yes.
 
 [01:54:08] Caller 8:  
-You know when you burn gasoline, sir.
+You know when you burn gasoline.
 
-[01:54:11] Art Bell:  
-Turn your radio off.
+[01:54:10] Art Bell:  
+You have your radio- Sir, sir, sir. Turn your radio off.
 
 [01:54:14] Caller 8:  
-Okay. Okay. I'll wait. No, I'll wait. It's done. Okay. When you burn gasoline.
+Okay. I'll wait.
+
+[01:54:17] Art Bell:  
+No, I'll wait.
+
+[01:54:17] Caller 8:  
+Okay. It's done. Okay. When you burn gasoline.
 
 [01:54:22] Art Bell:  
 Yes.
@@ -1530,7 +1542,7 @@ Sure.
 But back to your William Thomas and Mike Castle's on earlier here.
 
 [01:58:01] Art Bell:  
-Yes.
+Yes. Yes.
 
 [01:58:05] Caller 9 (Robert):  
 It's the thing I've came up with over the years is that American Native Indians, if you remember, they said that what created life is now taking it away about the space microbes and when we didn't have an atmosphere that started life and now the atmosphere is thinning, we don't have that much of an atmosphere in the planet that the microbes are attaching themselves to things such as our food. That's probably why we're having our food irradiated, as you know.

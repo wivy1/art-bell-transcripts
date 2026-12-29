@@ -278,7 +278,13 @@ Calling you from Vermont?
 Have turkey and stuff later?
 
 [00:31:52] Caller 3:  
-Ah, well, I know you don't like turkey, but no, I do.
+Ah, well, I know you don't like turkey, but
+
+[00:31:56] Art Bell:  
+No, it's-
+
+[00:31:57] Caller 3:  
+I do.
 
 [00:31:58] Art Bell:  
 Do you?
@@ -1028,7 +1034,13 @@ I know.
 You just connect with the person, and there's no logical reason why it should happen the way it did.
 
 [01:24:34] Art Bell:  
-And you know instantly. Right. There, there. It really, it's not one of those slow building things that happened to me with my current wife, Ramona. That we knew we looked into each other's eyes at the moment we met, and within days we knew beyond any shadow of any doubt this was it. Period.
+And you know instantly.
+
+[01:24:36] Walter Semkiw:  
+Right.
+
+[01:24:36] Art Bell:  
+There, there. It really, it's not one of those slow building things that happened to me with my current wife, Ramona. That we knew we looked into each other's eyes at the moment we met, and within days we knew beyond any shadow of any doubt this was it. Period.
 
 [01:24:56] Walter Semkiw:  
 And by the way, one thing I'd like to mention too is that's where the Buddhists I think have it a little wrong, where they say that to be happy you have to get rid of desire. Really, desire is what leads you along your karmic path, and falling in love with people you fall in love with people because you're supposed to fall in love with them because you're supposed to spend time with them.
@@ -1434,7 +1446,25 @@ But I would think of it the opposite way around. In other words, Walter, as a st
 [01:58:08] Walter Semkiw:  
 Well, but see, the thing is, we do carry spiritual wisdom with us.
 
-And when I remember when I was even a little kid, I told you before in the past lifetime I was very metaphysical and very much like I am now. And the I remember as a young child, just like five years of age, looking around and right away asking real serious questions like, "Who am I and why am I here?" And when I was a little kid, when my playmates, you know, my age or in my teenage years, when they were doing sports or whatever, I was reading and I was reading heavy-duty stuff. And all my life I've been like that. So it's you do bring it with you, you know. But it may take some time to develop and unfold.
+And when I remember when I was even a little kid, I told you before in the past lifetime I was very metaphysical and very much like I am now.
+
+[01:58:26] Art Bell:  
+Mm-hmm.
+
+[01:58:26] Walter Semkiw:  
+And the I remember as a young child, just like five years of age, looking around and right away asking real serious questions like, "Who am I and why am I here?"
+
+[01:58:35] Art Bell:  
+Mm-hmm.
+
+[01:58:36] Walter Semkiw:  
+And when I was a little kid, when my playmates, you know, my age or in my teenage years, when they were doing sports or whatever, I was reading and I was reading heavy-duty stuff.
+
+[01:58:49] Art Bell:  
+Mm-hmm.
+
+[01:58:50] Walter Semkiw:  
+And all my life I've been like that. So it's you do bring it with you, you know. But it may take some time to develop and unfold.
 
 [01:58:58] Art Bell:  
 All right, good answer. He goes on. Is there a way to improve your desires so that you begin to truly desire enlightenment, or must this simply occur naturally?
@@ -1536,7 +1566,13 @@ Yeah, you can get it through `Borders.com`, `Amazon.com`. It'd be better for us 
 Oh, I'm not sure I've got a link to that. `www.plutoproject.com`.
 
 [02:06:58] Walter Semkiw:  
-Yeah, P-L-U-T-O-P-R-O-J-E-C-T. One word, `plutoproject.com`. Okay. And it's very col it's a very colorful website, and there's pages about the past lives and about the astrology stuff, and people can get a preview of the book on the website. And then also we have a toll-free 800 number, which is 888-22-PLUTO. P-L-U-T-O.
+Yeah, P-L-U-T-O-P-R-O-J-E-C-T. One word, `plutoproject.com`.
+
+[02:07:05] Art Bell:  
+Okay.
+
+[02:07:06] Walter Semkiw:  
+And it's very col it's a very colorful website, and there's pages about the past lives and about the astrology stuff, and people can get a preview of the book on the website. And then also we have a toll-free 800 number, which is 888-22-PLUTO. P-L-U-T-O.
 
 [02:07:29] Art Bell:  
 Okay. Do it again. One eight eight eight eight
@@ -1920,7 +1956,13 @@ Great show, Art.
 Right. Glad to get through. Thank you. One last call, West of the Rockies. You're on the air with Doctor Walter Semkiw. Hi.
 
 [02:24:50] Caller 10 (Byron):  
-Hello. Hello, Byron in San Mateo.
+Hello.
+
+[02:24:51] Art Bell:  
+Hello.
+
+[02:24:51] Caller 10 (Byron):  
+Byron with- in San Mateo.
 
 [02:24:53] Art Bell:  
 Yes, sir.
@@ -2070,7 +2112,13 @@ Well, that you may be right. Actually, you know, my time that I did have in the 
 Wanna take a ride? You ever been on a camel? Generally picking pieces of camel off you for a long time afterwards, but it's still a romantic notion. We'll be right back. All right, we're headed into the final segment. Open lines all the way. Here we go. East of the Rockies, you're on the air. Good morning.
 
 [02:35:02] Caller 12:  
-Hi, Art. Hi. Wanted to ask a couple questions about the author that you had on today.
+Hi, Art.
+
+[02:35:02] Art Bell:  
+Hi.
+
+[02:35:03] Caller 12:  
+Wanted to ask a couple questions about the author that you had on today.
 
 [02:35:08] Art Bell:  
 Okay, first of all, extinguish thy radio. Oh

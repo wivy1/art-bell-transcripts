@@ -1331,10 +1331,19 @@ Yeah, of course, because what it's by default it's actually turned on, which the
 Kevin, you keep mentioning Internet Explorer. So I want a frank, honest answer from you because IE is you know that you know Microsoft's product. Is it better? Would you advise people to use another browser? I don't know Netscape, or there's a lot of them out there.
 
 [01:39:33] Kevin Mitnick:  
-Like Firefox, there's Opera. I'd recommend Firefox. I'd recommend any browser besides Internet Explorer. Actually,
+Like Firefox, there's Opera.
+
+[01:39:35] Art Bell:  
+Yeah.
+
+[01:39:35] Kevin Mitnick:  
+I'd recommend Firefox. I'd recommend any browser besides Internet Explorer, actually.
 
 [01:39:40] Art Bell:  
-Actually, other any other than huh? Okay, yeah, because it's honest.
+Actually, other- any other than, huh? Okay, well, that's honest.
+
+[01:39:44] Kevin Mitnick:  
+Yeah, because it's-
 
 [01:39:45] Kevin Mitnick:  
 Yeah, there's been a lot of flaws identified with Internet Explorer, and it's not to say that other browsers don't have as much flaws.
@@ -1943,7 +1952,13 @@ Apparently, so they censor the internet for their. Well, what I mean is, I mean 
 If I'm in China and I put in Tiananmen Square, what do you think I get back from Google?
 
 [02:13:55] Kevin Mitnick:  
-A 403 error. I 403. I'm just kidding.
+A 403 error. I, I-
+
+[02:13:58] Art Bell:  
+403?
+
+[02:13:59] Kevin Mitnick:  
+I'm just kidding.
 
 [02:14:02] Art Bell:  
 Page not found.
@@ -2075,7 +2090,13 @@ Well, that's quite an endorsement. All right, East of the Rockies, you're on the
 Not with PGP, but with encryption in general.
 
 [02:18:16] Art Bell:  
-All right, right. Hello.
+All right.
+
+[02:18:17] Kevin Mitnick:  
+Right.
+
+[02:18:18] Art Bell:  
+Hello.
 
 [02:18:19] Caller 5 (Rick):  
 Okay. Thanks for taking my call.

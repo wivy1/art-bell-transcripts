@@ -485,10 +485,10 @@ and they availed themselves of the opportunity to jump on board. Many of them ar
 All right, look, I want to force you into making a plug here. Your tapes, before we leave this subject, are divided into modules, and I have watched personally module number one, which is an extremely slick, professional, well done, well produced. I mean, really well produced tape
 
 [00:43:48] Edward A. Dames:  
-By an Oscar nominee.
+By, by an Oscar nominee.
 
 [00:43:51] Art Bell:  
-By wait, I can easily imagine. I mean, it was that good, and I can tell my audience that watching module number one will tell you whether you want to proceed with the rest of the course and whether you really want to go on and do what is depicted, what you'll see. Clearly, you can do in module number one. Module number one is how much, Ed?
+By an O- oh yeah, I, I, I can easily imagine. I mean, it was that good, and I can tell my audience that watching module number one will tell you whether you want to proceed with the rest of the course and whether you really want to go on and do what is depicted, what you'll see. Clearly, you can do in module number one. Module number one is how much, Ed?
 
 [00:44:15] Edward A. Dames:  
 $49.95.
@@ -953,7 +953,13 @@ I know that's biological warfare. We forget that anti plant, anti crop warfare i
 Right.
 
 [01:09:59] Edward A. Dames:  
-And I had forgotten that too when I ran this cue. So that's interesting. That's the kind of things that happen.
+And I had forgotten that too when I ran this cue. So-
+
+[01:10:02] Art Bell:  
+That's interesting.
+
+[01:10:03] Edward A. Dames:  
+That's the kind of things that happen.
 
 [01:10:04] Art Bell:  
 Jerusalem.
@@ -1799,9 +1805,9 @@ And I've particularly followed, I guess, your concern about this period, which i
 Yes, sir.
 
 [01:59:05] Caller 5 (Tony):  
-And I've listened to.
+And I've listened to, I guess-
 
-[01:59:06] Art Bell:  
+[01:59:07] Art Bell:  
 It's not. It's not exactly a period. It's a process. But go ahead.
 
 [01:59:10] Caller 5 (Tony):  
@@ -1846,8 +1852,8 @@ And I really enjoy my SpeakEZ VCR. I'm blind, and I was wondering if blind peopl
 [02:01:14] Art Bell:  
 We get that question. I think every program we do.
 
-[02:01:18] Edward A. Dames:  
-Yeah, right.
+[02:01:17] Caller 6 (Bud):  
+Is that right?
 
 [02:01:18] Art Bell:  
 Yeah, but it's a good question, Ed. What about that?

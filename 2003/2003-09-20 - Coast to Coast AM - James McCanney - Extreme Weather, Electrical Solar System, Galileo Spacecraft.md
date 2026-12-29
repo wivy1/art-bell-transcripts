@@ -358,6 +358,9 @@ Oh well, see now that that goes too far for me.
 [00:41:46] Caller 5 (Max):  
 Well, you know, you got to understand, in some points of views, like his motives of we're not talking like Hitler of the war, we're talking like pre-Hitler of the war.
 
+[00:41:55] Art Bell:  
+Hmm.
+
 [00:41:56] Caller 5 (Max):  
 You know.
 
@@ -593,19 +596,19 @@ And it didn't just-it just wasn't floating around the grid system for.
 All right. What is your source of information regarding 1,000 megawatts of power being suddenly in the vicinity of the lines?
 
 [00:57:18] James McCanney:  
-That that was a lot of this information came out like a lot of these stories came out very early in the announcements. And the fact that the that day the people operating the grid and the power station saw a tremendous amount of surge.
+That that was a lot of this information came out like a lot of these stories came out very early in the announcements. And the fact that the that day the people operating the grid and the power station saw a tremendous amount of
 
-[00:57:38] Art Bell:  
-They saw surge.
+[00:57:37] Art Bell:  
+Surge? They saw surge of that magnitude?
 
 [00:57:39] James McCanney:  
 Well, they saw a lot of power moving up into Canada.
 
 [00:57:42] Art Bell:  
-Ah. And
+Ah.
 
 [00:57:43] James McCanney:  
-This was the power that it took to power up the Tesla coil. They were using excess power from the Canadian grid, and when they couldn't get enough there, they needed more.
+And this was the power that it took to power up the Tesla coil. They were using excess power from the Canadian grid, and when they couldn't get enough there, they needed more.
 
 [00:57:51] Art Bell:  
 Okay, so in other words, we were not seeing the result of that experiment, but rather the need for power.
@@ -956,10 +959,7 @@ Oh,
 Now that's hardly able to breathe.
 
 [01:24:13] Art Bell:  
-Hard to believe.
-
-[01:24:14] Art Bell:  
-That's hard to believe.
+That's hard to believe. That's hard to believe.
 
 [01:24:14] James McCanney:  
 Yeah, you can't breathe at that pressure. You know, I mean, talk about having a bad hair day.
@@ -1462,6 +1462,9 @@ You know about the city off the coast of Cuba?
 [02:01:21] James McCanney:  
 Yes, absolutely.
 
+[02:01:22] Art Bell:  
+Um.
+
 [02:01:23] James McCanney:  
 How did it get there?
 
@@ -1742,13 +1745,19 @@ No, the hydrocarbons form just like the water forms in a comet tail from hydroge
 Yes.
 
 [02:23:03] James McCanney:  
-Solar environment in the solar system,
+Solar environment.
+
+[02:23:04] Art Bell:  
+Okay.
+
+[02:23:04] James McCanney:  
+Out in the solar system.
 
 [02:23:06] Art Bell:  
-And so it gets what just absorbed
+And so it gets what, just absorbed by Earth?
 
 [02:23:07] James McCanney:  
-By it when they are pulled together in the electrical stream of the comet tail. They form. They form the hydrocarbons and it forms the oil. It's part of the cometary process and it's being dragged into the main comet. If we pass through this, we are going to encounter that. We have our own. We would become part of that comet, part of the electrical discharge. And the way this works is you get a negative charging on the nucleus. We would do that, and in fact we would start sucking in the material from this comet tail,
+When they are pulled together in the electrical stream of the comet tail. They form. They form the hydrocarbons and it forms the oil. It's part of the cometary process and it's being dragged into the main comet. If we pass through this, we are going to encounter that. We have our own. We would become part of that comet, part of the electrical discharge. And the way this works is you get a negative charging on the nucleus. We would do that, and in fact we would start sucking in the material from this comet tail,
 
 [02:23:42] Art Bell:  
 Sucking in the material just like another comet. In other words, virtually absorbed into our atmosphere.
@@ -2177,6 +2186,9 @@ Well, there again, we've gone through some major Earth changes, and of course, m
 
 [02:42:38] Art Bell:  
 The Hopi, of course, think there'll be a precursor event,
+
+[02:42:42] James McCanney:  
+Right.
 
 [02:42:43] Art Bell:  
 Comet, and then the Big Mother.

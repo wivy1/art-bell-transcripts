@@ -1438,7 +1438,13 @@ Yeah, that does sound like Cayce because you know Cayce laid there, and was ther
 Right.
 
 [01:25:47] Gregory Little:  
-He was actually asleep. Right. And this other thing came through him. This other force came through him.
+He was actually asleep.
+
+[01:25:50] Art Bell:  
+Right.
+
+[01:25:50] Gregory Little:  
+And this other thing came through him. This other force came through him.
 
 [01:25:54] Art Bell:  
 That's why he was called the Sleeping Prophet.
@@ -1636,7 +1642,13 @@ Absolutely. I mean, what? So what are you asking me?
 Well, it seems very unlikely that if these were pre-Semitic people who had the technology of wheel-thrown pottery, that they would at least bring a basic idea like that. I mean, that's almost as basic as say writing.
 
 [01:36:29] Gregory Little:  
-Well, I won't tell you that they didn't. I don't know. I don't. Well, I know. Let me tell you this. I know a lot of things have been recovered at sites. Watson Brake is the oldest mound site known in America now. Watson Brake dates to roughly 3,400 BC and 875 small blocks, which archaeologists are clueless about what they could be, are virtually identical to the Semitic payim. You know, you familiar with those? The payim, P-A-Y-I-M. They are small blocks that were used as counterweights for trading. And the blocks that were found at Watson Brake, 875 of them, are virtually identical in size and shape to the Semitic payims. Plus, Watson Brake is in the shape of a circle, circular encampment.
+Well, I won't tell you that they didn't. I don't know. I don't-
+
+[01:36:33] Caller 6 (Eric):  
+Well, but there's-
+
+[01:36:33] Gregory Little:  
+You know, I know a lot- let me tell you this. I know a lot of things have been recovered at sites. Watson Brake is the oldest mound site known in America now. Watson Brake dates to roughly 3,400 BC and 875 small blocks, which archaeologists are clueless about what they could be, are virtually identical to the Semitic payim. You know, you familiar with those? The payim, P-A-Y-I-M. They are small blocks that were used as counterweights for trading. And the blocks that were found at Watson Brake, 875 of them, are virtually identical in size and shape to the Semitic payims. Plus, Watson Brake is in the shape of a circle, circular encampment.
 
 [01:37:20] Art Bell:  
 All right. Well, in the interest of time, we're going to have to move on.

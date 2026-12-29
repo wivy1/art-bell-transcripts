@@ -704,13 +704,31 @@ So, are you saying you have to have two coats of different stuff?
 The paint part, the paint stuff, I haven't seen physically, so I don't want to comment on that. But I certainly have seen the laminated organic materials that are actually several layers.
 
 [00:55:45] Art Bell:  
-Okay, so you can't-you really then can't answer my question because I was trying to figure out how do you actually collect the voltage and current from this painted house? Do you have some place on the house where you have some sort of electrode sticking out, and then you go to ground, or what?
+Okay, so you can't-you really then can't answer my question because I was trying to figure out how do you actually collect the voltage and current from this painted house? Do you have some place on the house where you have some sort of electrode sticking out, and then you go to ground, or what in the heck?
 
 [00:56:02] Charles Ostman:  
-I can speak for the roll-to-roll manufactured stuff, which is basically the same chemistry. All right. I'm going to assume and use the same general concept. That's fine. In the roll-to-roll laminates, there are literally several layers of material, and so you essentially place electrodes on different layers, and that's how you're capturing the flow of electron current. So I'm imagining you probably do have multiple coats of paint. That may be how that works.
+I can speak for the roll-to-roll manufactured stuff, which is basically the same chemistry.
+
+[00:56:06] Art Bell:  
+All right.
+
+[00:56:06] Charles Ostman:  
+So I'm going to assume and use the same general concept.
+
+[00:56:08] Art Bell:  
+That's fine.
+
+[00:56:08] Charles Ostman:  
+But in the, in the roll-to-roll laminates, there are literally several layers of material, and so you essentially place electrodes on different layers, and that's how you're capturing the flow of electron current. So I'm imagining you probably do have multiple coats of paint. That may be how that works.
 
 [00:56:23] Art Bell:  
-And I would like to know whether it's the laminate situation you're talking about or paint. What kind of actual voltage and current could one expect? Okay, the efficiency is very high. I understand.
+And I would like to know whether it's the laminate situation you're talking about or paint. What kind of actual voltage and current could one expect?
+
+[00:56:32] Charles Ostman:  
+Okay, that's a fair-
+
+[00:56:32] Art Bell:  
+I mean, the efficiency is very high. I understand.
 
 [00:56:36] Charles Ostman:  
 Well, that it depends on which chemistry you're looking at and what the durability is, and this is where it gets a little more complicated. So forgive me. In fact, if you go to companies like MiaSolé or Konarka, is another one. There's a handful of these companies, by the way, which are going commercial as we speak. They all have somewhat different chemistries. In fact, there's actually a company here in the Bay Area called Nanosys.
@@ -2791,10 +2809,7 @@ I apologize.
 All right. Well, you're only allowed on the air one time per night, so I'm sorry. You're on the air. Wildcard line with Charles Ostman. Hi.
 
 [02:46:45] Caller 27 (Brian):  
-How you doing?
-
-[02:46:46] Caller 27 (Brian):  
-I'm Brian in Miami.
+How you doing? I'm Brian in Miami.
 
 [02:46:47] Art Bell:  
 Yes.
@@ -2917,10 +2932,16 @@ Oh.
 The whole HAARP idea-if we could, I want to say this carefully-if one dramatically changed the power density of these transmitters, oh, all kinds of things could happen, and that could be a good or a bad thing.
 
 [02:53:06] Art Bell:  
-Are you admitting that you understand that HAARP is being used for climate modification? I would say I'll
+Are you admitting that you understand that HAARP is being used for climate modification? Is that what I just heard you admit?
 
 [02:53:14] Charles Ostman:  
-Offer it a very qualified guess. I'll just put it that way. Okay. And I mean the HAARP is not the only machine like this. There's a number of HAARPs out there in the world. The fact that the Russians wanted to offer as a commercial service business of changing the storm paths of typhoons, that kind of thing, kind of suggests where that's going.
+I would say, I'll, I'll, I'll offer it a very qualified guess. I'll just put it that way.
+
+[02:53:20] Art Bell:  
+O-
+
+[02:53:20] Charles Ostman:  
+And, and I mean the HAARP is not the only machine like this. There's a number of HAARPs out there in the world. The fact that the Russians wanted to offer as a commercial service business of changing the storm paths of typhoons, that kind of thing, kind of suggests where that's going.
 
 [02:53:33] Art Bell:  
 I'm well aware, buddy. We're all done. Again, your email address is?

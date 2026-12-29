@@ -139,10 +139,10 @@ Like that. Just like that.
 Well, and the large amount of money I put in as a safety feature will be gone.
 
 [00:20:12] Art Bell:  
-They
+They, they take your- they'd take your money.
 
 [00:20:13] Caller 3:  
-They they take I go home broke and go to jail.
+Basically I would- basically I go home broke and go to jail.
 
 [00:20:15] Art Bell:  
 Yeah. Oh man. So what? What are the kinds of things you can't talk about?
@@ -157,10 +157,16 @@ You mean you can't tell me? I mean, look, we've got a big presidential election 
 Believe me, I'd love to. But
 
 [00:20:39] Art Bell:  
-But they punch her.
+But they'd punch your-
 
 [00:20:40] Caller 3:  
-You could imagine the kind of trouble I'd be in, and my trip would be over like that. And I'd pay. I paid a lot of money to come on there.
+You could imagine the kind of trouble I'd, I'd be in, and my-
+
+[00:20:43] Art Bell:  
+Really?
+
+[00:20:43] Caller 3:  
+Trip would be over like that. And I'd pay. I paid a lot of money to come on there.
 
 [00:20:46] Art Bell:  
 Total bummer. So, are you basically on a kind of a I don't know a time slum?
@@ -391,7 +397,13 @@ Is Art?
 Yes.
 
 [00:30:01] Caller 6:  
-Oh, it's a pleasure to talk to you, sir. I've been listening to you for about seven years now, and I've my father died about 10 years ago.
+Oh, it's a pleasure to talk to you, sir. I've been listening to you for about seven years now.
+
+[00:30:06] Art Bell:  
+Mm-hmm.
+
+[00:30:07] Caller 6:  
+And, um, I've, uh, my father died about 10 years ago.
 
 [00:30:11] Art Bell:  
 Yes, sir.
@@ -556,7 +568,13 @@ And that name was
 The Violet Flame.
 
 [00:35:33] Art Bell:  
-The Violet Flame. Flame. The Violet Flame.
+The Violet Flame.
+
+[00:35:34] Caller 7 (Wanda):  
+Flame.
+
+[00:35:35] Art Bell:  
+The Violet Flame.
 
 [00:35:37] Caller 7 (Wanda):  
 When I opened the box, it was very beautiful velvet, like really old soft soft velvet.
@@ -1297,10 +1315,16 @@ Forget, throw away that one for a moment. I'm talking about our physiology, our 
 I don't think the way out that makes any difference. You're still in space. You know, the only there's really no more dangers to being in interstellar space than there is in interplanetary space. In fact, it's safer in some respects because there's less.
 
 [01:16:15] Art Bell:  
-What about muscles atrophying? That's yeah.
+Well, I mean, muscles atrophying, that's-
 
 [01:16:18] David Darling:  
-Yeah. Well, you'd have to have artificial gravity. There's no question about it. You'd have to have some part of the spacecraft that was rotating to give you, you know, like in 2001, they have that spinning part of the spacecraft, you know, and it gives them gravity. You need that. You're going to need something like that to get to Mars, for goodness' sake. You know, you can't be away from the Earth for years, and in virtually zero gravity. This is a lot. This is something people miss about the trip to Mars. You know, you can't do it without artificial gravity. There's just no way. Human body cannot. You know, the bones waste away, the muscles, the heart shrinks. Everything is a major, major issue. So there's no question about it. If you're going to go on, unless you've got like warp drive where you can get there in a few minutes, or something, you know, you're going to have to have artificial gravity. But that's not really such a big deal. I mean, if you can fly to the stars, you can rotate part of the spacecraft.
+Yeah, yeah. Well, you'd have to have artificial gravity. There's no question about it. You'd have to have some part of the spacecraft that was rotating to give you, you know, like in 2001, they have that spinning part of the spacecraft, you know, and it gives them-
+
+[01:16:29] Art Bell:  
+Yes.
+
+[01:16:29] David Darling:  
+Uh, gravity. You need that. You're going to need something like that to get to Mars, for goodness' sake. You know, you can't be away from the Earth for years, and in virtually zero gravity. This is a lot. This is something people miss about the trip to Mars. You know, you can't do it without artificial gravity. There's just no way. Human body cannot. You know, the bones waste away, the muscles, the heart shrinks. Everything is a major, major issue. So there's no question about it. If you're going to go on, unless you've got like warp drive where you can get there in a few minutes, or something, you know, you're going to have to have artificial gravity. But that's not really such a big deal. I mean, if you can fly to the stars, you can rotate part of the spacecraft.
 
 [01:17:07] Art Bell:  
 All right, so you're saying physiologically it could be done.
@@ -2264,10 +2288,10 @@ Well, I mean, there were pictures of helmeted figures in caves, and craft, and s
 Exactly. You know, and is looking at those with a scientific eye and saying, first of all, can we explain them in any other way? If we can't, what the heck are they? You know, you know, when I brought up the subject of DNA and coding, I was thinking way back. I'm going back pre-human. I was thinking that you know maybe in our mammalian ancestors. So I was thinking before humanity. So it wouldn't make any difference whether you're Aboriginal or
 
 [02:23:10] Art Bell:  
-That's right, or a modern man. It would be. Yeah,
+That's right, or a modern man. It would be-
 
 [02:23:12] David Darling:  
-Yeah, I was thinking of going back way before that, but you know, you know, I suppose it could have happened at any point in our evolution. But I was thinking millions of years ago.
+Yeah, yeah, I was, I was thinking of going back way before that, but you know, you know, I suppose it could have happened at any point in our evolution. But I was thinking millions of years ago.
 
 [02:23:23] Art Bell:  
 All right, west of the Rockies, you're on the air with Professor Darling. Hello, hello, going once, going twice, gone. First-time caller line, you're on the air with Professor Darling. Hi.

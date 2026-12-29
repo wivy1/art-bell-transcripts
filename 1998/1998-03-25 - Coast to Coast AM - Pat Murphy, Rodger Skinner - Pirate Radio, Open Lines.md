@@ -1018,7 +1018,7 @@ And there's been a lot of problem in the UFO community.
 [00:47:21] Caller 7 (Sluggo):  
 Yes, there has.
 
-Well, thank you. I just wanted to make sure that you.
+Well, thank you. I just wanted to make sure that you had heard.
 
 [00:47:24] Art Bell:  
 I'm glad you mentioned it. Thank you. Yes, I was aware of it. Very sad. And it brings up a topic that I'd rather not venture into right at the moment. We're actually doing a lot of interesting research in this area.

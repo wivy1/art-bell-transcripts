@@ -939,10 +939,19 @@ We may also stop that kind of research. Now, I believe that we have a technology
 Is the internet, Howard, an enemy of our government, or is our government? No, let me rephrase that. Is our government an enemy of the internet?
 
 [01:21:41] Howard Rheingold:  
-Well, I think it's a- I think another way of putting it is if the internet is controlled in a way that it has not before, will we see innovation springing up the way we have the last 20 years? You know, the PC as we know it was based on something that the Defense Department created and that IBM built.
+Well, I think it's a- I think another way of putting it is if the internet is controlled in a way that it has not before, will we see innovation springing up the way we have the last 20 years? You know, the PC as we know it was based on something that the Defense Department created-
+
+[01:22:02] Art Bell:  
+Oh yeah.
+
+[01:22:02] Howard Rheingold:  
+And that IBM built.
 
 [01:22:04] Art Bell:  
 It's their monster.
+
+[01:22:05] Howard Rheingold:  
+But nei-
 
 [01:22:05] Art Bell:  
 There's no question about it.
@@ -1088,8 +1097,11 @@ Howard, I have friends that are making their entire living on eBay.
 [01:32:20] Howard Rheingold:  
 Oh yes, oh definitely.
 
+[01:32:22] Art Bell:  
+That's how they-
+
 [01:32:22] Howard Rheingold:  
-That's how thousands of professional eBayers.
+There are thousands of professional eBayers now.
 
 [01:32:24] Art Bell:  
 They stay home. They buy and they sell on eBay. And frankly, Howard, I sort of I'm amazed. Howard, people take stuff that you know just stuff, right? And they sell it on eBay and they get more money for it on eBay than somebody paid for it brand new.
@@ -2061,10 +2073,10 @@ With high speeds,
 Howard, you travel a lot, don't you?
 
 [02:42:46] Howard Rheingold:  
-A fair amount. Yeah.
+A fair amount. Yes.
 
 [02:42:47] Art Bell:  
-Did you know that if you take a wireless card with you and you go to a lot of network or a lot of airports, you can sit while you're waiting for a plane, you can surf the internet because they've got wireless inside the airport just for that?
+Yeah. Did you know that if you take a wireless card with you and you go to a lot of network or a lot of airports, you can sit while you're waiting for a plane, you can surf the internet because they've got wireless inside the airport just for that?
 
 [02:42:58] Howard Rheingold:  
 Oh, absolutely.
@@ -2219,6 +2231,9 @@ Yes. Well, you know, it's not you. You can have your email read to you, and then
 [02:49:20] Art Bell:  
 So, in a sense, they are one of the main beneficiaries of the information revolution, aren't they? The people who are otherwise handicapped.
 
+[02:49:30] Howard Rheingold:  
+Yes, assistive-
+
 [02:49:30] Art Bell:  
 They're one of the main beneficiaries.
 
@@ -2316,7 +2331,13 @@ If they get that, that's the pot at the end of the rainbow.
 Yeah, data mining our habits so that advertisements can be tailored to us. In Smart Mobs, I describe a laboratory that IBM has in the San Francisco Bay Area. They have billboards that have cameras on them. So when you're at a point of sale display in a convenience market, the billboard is watching you. It determines whether you're a man or a woman, what your race is, what your age is, and it displays an advertisement that's suited to who it thinks you are.
 
 [02:53:54] Art Bell:  
-Data mining. Yeah. Oh, Howard, it's been such a pleasure having you on the program tonight. That is your latest book, right? Smart Mobs, and I've got that up on the. I guess you can get it on if you're smart, up on Amazon, for example, right?
+Data mining, huh?
+
+[02:53:55] Howard Rheingold:  
+Yep.
+
+[02:53:56] Art Bell:  
+Oh, Howard, it's been such a pleasure having you on the program tonight. That is your latest book, right? Smart Mobs, and I've got that up on the. I guess you can get it on if you're smart, up on Amazon, for example, right?
 
 [02:54:09] Howard Rheingold:  
 Yes, and also I've got a website, `smartmobs.com`, that has new information about this field every day.

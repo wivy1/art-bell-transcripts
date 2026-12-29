@@ -71,13 +71,13 @@ Now, I wonder. I wonder if that accounts, Zecharia, for why when we touch gold a
 Well, this infatuation with gold is really inexplicable unless you accept the ancient tale. The people in the Americas referred to gold as the tears of the gods, and so on. Now, against that background, Art, here I am sitting a few weeks ago, and reading the two parallel reports by the two teams that have deciphered the human genome.
 
 [00:07:08] Art Bell:  
-They just deciphered the genome. Yeah, that's been-
+They just deciphered the genome, I think in middle February.
 
 [00:07:10] Zecharia Sitchin:  
-That's been weeks ago.
+Yeah, that's been- that's been weeks ago.
 
 [00:07:12] Art Bell:  
-I did. They did it way ahead of time. They said, "Wow, we really got done fast, much faster."
+And they did it way ahead of time. They said, "Wow, we really got done fast, much faster."
 
 [00:07:16] Zecharia Sitchin:  
 Well, we welcome that, of course. And they said that the human genome has about 30,000 genes, has about 3 billion letters of the DNA alphabet, but they are lumped into effective genes only about 30,000.
@@ -464,10 +464,10 @@ And I saw this "extraterrestrial," and I thought, "This is a wow, wow, wow," you
 Yeah.
 
 [00:37:12] Zecharia Sitchin:  
-And then others called me and said, "Hey, did you see that?" They say maybe it's even an extraterrestrial intelligence that is the so-called, the great designer, etc., etc. And then before, when I arranged the papers, the document- I mean, there's so much more to talk about, so I'm going to have to do it another time. All the papers in this, including the front page, and I'm looking for that sentence and I don't see it. To myself, "What, did I imagine it? What about all those who called me about it?" And then I read word for word, comparing paragraph 5, and I see that on my front page, the city- Late City Edition, it just continues as if those words "possibly involving extraterrestrial intelligence" were never in the text. So this revelation came to me as I was preparing for this interview with you tonight.
+And then others called me and said, "Hey, did you see that?" They say maybe it's even an extraterrestrial intelligence that is the so-called, the great designer, etc., etc. And then before, when I arranged the papers, the document- I mean, there's so much more to talk about, so I'm going to have to do it another time. All the papers in this, including the front page, and I'm looking for that sentence and I don't see it. To myself, "What, did I imagine it? What about all those who called me about it?" And then I read word for word, comparing paragraph 5, and I see that on my front page, the city- Late City Edition, it just continues as if those words "possibly involving extraterrestrial intelligence" were never in the text. So this revelation came to me as I was preparing for this interview with you.
 
 [00:38:23] Art Bell:  
-That passed, huh? My. Well, so they haven't had time to call them up. I- then will you do that?
+Tonight. That, that fast, huh? My, my. Well, so they haven't had time to call them up. I- then will you do that?
 
 [00:38:31] Zecharia Sitchin:  
 I don't think I'll call them up. No.
@@ -1256,7 +1256,7 @@ No, being pulled into-
 Pulled into a dark tunnel.
 
 [01:26:30] Dannion Brinkley:  
-The guy who, what was he, super blasted you or called you about? He wanted some of what I was smoking.
+But Art, the guy who, what was he, super blasted you or called you about? He wanted some of what I was smoking.
 
 [01:26:35] Art Bell:  
 Yeah, don't worry about him. They're all-
@@ -1265,10 +1265,10 @@ Yeah, don't worry about him. They're all-
 No. I would. I did.
 
 [01:26:38] Art Bell:  
-You know, I just pulled that out, Dan.
+You know, I just pulled that out, Dan. Most all of them-
 
 [01:26:40] Dannion Brinkley:  
-I want him to know that I think just like him. You know.
+But I want him to know that I think just like him. You know.
 
 [01:26:44] Art Bell:  
 Well, look, most of the comments are absolutely positive. I pull out the negative ones on purpose.
@@ -1313,13 +1313,16 @@ No, I'm with you.
 And as I came into this tunnel, I was more aware. You know, because I'm thinking, I'm trying to understand this. My nosy self is more interested than just going along with it. I have to.
 
 [01:29:01] Art Bell:  
-So that's important to me.
-
-[01:29:02] Art Bell:  
-So there's something of you left.
+Well, see, so that's important to me. So there's something of you left.
 
 [01:29:05] Dannion Brinkley:  
-Yeah, that identity of Dannion Brinkley was the most skeptical, cynical. Still, he existed no matter what he had been through so far. And when he got to the end of this tunnel. He still had that identity. He could hold on to it, but I really wasn't that anymore. I wasn't.
+Yeah, that identity of Dannion Brinkley was the-
+
+[01:29:07] Art Bell:  
+Still there.
+
+[01:29:07] Dannion Brinkley:  
+Most skeptical, cynical. Still, he existed no matter what he had been through so far. And when he got to the end of this tunnel. He still had that identity. He could hold on to it, but I really wasn't that anymore. I wasn't.
 
 [01:29:21] Art Bell:  
 Yeah, no, I understand.
@@ -2989,7 +2992,7 @@ Hello.
 [02:55:41] Caller 6 (Kanan):  
 Well, hello. What a pleasure, Art. Dannion.
 
-[02:55:43] Art Bell:  
+[02:55:43] Dannion Brinkley:  
 Hello.
 
 [02:55:44] Caller 6 (Kanan):  
@@ -3644,7 +3647,7 @@ This is Ed, Dallas, Texas. I listen to you on WTAW at 1620 AM out of Bryan-Colle
 Yes, sir.
 
 [03:26:10] Dannion Brinkley:  
-Howdy, boy, Ed.
+Attaboy, Ed.
 
 [03:26:11] Caller 13 (Ed):  
 Ah, I'm a paperman. I'm out here seven nights a week. I listen to this station every night, so I've enjoyed it tremendously over the last two years. Dannion, have you ever done any research on the Coumadin that you're taking?

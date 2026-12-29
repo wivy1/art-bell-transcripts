@@ -114,10 +114,7 @@ That's right.
 But as I recall from the paper, it was not definitive enough to actually break it down into different religious beliefs, you know, like Roman Catholic versus Hindu versus Evangelical Christian versus Jew versus
 
 [00:11:23] Art Bell:  
-Right.
-
-[00:11:24] Art Bell:  
-He was giving us some very late results, and
+Right. He was giv- he was giving us some very late results, and-
 
 [00:11:27] Hugh Ross:  
 I haven't seen anything published that actually breaks it down into different groups or tries to attribute the fervor with which people pray. The study I saw just simply said that they would ask people to pray. It was here in America asking people to pray, so presumably most of them would be coming from a Christian persuasion.
@@ -627,6 +624,9 @@ Miraculous intervention. So there's really there is no way for the two miraculou
 [01:15:42] Hugh Ross:  
 Well, I'm not negating that our species has changed over time, but we're still human beings. Our eyesight today is better than it was a couple of thousand years ago. On the other hand, we got a lot more diabetics in the population.
 
+[01:15:57] Art Bell:  
+Mm-hmm.
+
 [01:15:58] Hugh Ross:  
 Well, in that sense, you might say that evolution, natural evolution, is pushing us towards rapid extinction rather than anything superior.
 
@@ -738,13 +738,13 @@ He created what?
 Fish. Fish. Yeah. Well, why did He also create larger fish to eat these smaller fish, and also not only larger fish but birds, snakes?
 
 [01:27:39] Art Bell:  
-In other words,
+In other words, the entire-
 
 [01:27:40] Caller 1 (Mark):  
-The entire second by
+They're infected by parasites.
 
-[01:27:43] Art Bell:  
-Parasites. The entire system of predators.
+[01:27:41] Art Bell:  
+The entire system of predators.
 
 [01:27:45] Caller 1 (Mark):  
 Predators and parasites. Yes, why? Why, if he creates an animal, would he also create an animal to destroy that animal, or be a parasite to that animal?
@@ -790,10 +790,10 @@ All right, east of the Rockies, you're on the air with Doctor Ross and Doctor Ra
 Good evening.
 
 [01:32:19] Art Bell:  
-Good evening, Yale
+Good evening. Yell at us.
 
 [01:32:20] Caller 2:  
-Attis. Good evening, gentlemen. I have a couple of questions. One of the first question is is that a while ago, what 10 dimensions were mentioned? I was interested in what the names and properties of the six dimensions beyond height, width, depth, and time were.
+Good evening, gentlemen. I have a couple of questions. One of the first question is is that a while ago, what 10 dimensions were mentioned? I was interested in what the names and properties of the six dimensions beyond height, width, depth, and time were.
 
 [01:32:34] Hugh Ross:  
 Well, you're going to love this. They call them dimensions five, six, seven, eight, nine, and ten. Another appellation you find in literature is dimensions EFGHIJK. So this is such a new development in physics that we've not developed any names like length, width, height, and time. We really don't need to just to work up the mathematics. It's simply necessary to put subscripts or superscripts on these dimensions.
@@ -928,10 +928,7 @@ Yeah. Hi.
 Where are you, sir?
 
 [01:47:30] Caller 4 (Daniel):  
-This is Daniel. I'm calling from Costa Mesa,
-
-[01:47:34] Caller 4 (Daniel):  
-California.
+This is Daniel. I'm calling from Costa Mesa, California.
 
 [01:47:34] Art Bell:  
 Okay, Daniel.
@@ -1249,13 +1246,10 @@ Well, let's try this out then. There are many scientists who believe that the Ea
 Right,
 
 [02:17:32] Art Bell:  
-Bringing on these kinds of Earth changes that we've just been discussing, and that that could occur again. A reversal of the poles, many believe, would bring catastrophic life-ending.
+Bringing on these kinds of Earth changes that we've just been discussing, and that that could occur again. A reversal of the poles, many believe, would bring catastrophic life-ending results.
 
-[02:17:44] Hugh Ross:  
-Well,
-
-[02:17:46] Hugh Ross:  
-There's no question that reversals in the magnetic field of planet Earth has happened. I mean, we got rocks that show as many as 16 of those reversals over many millions of years.
+[02:17:45] Hugh Ross:  
+Well, there's no question that reversals in the magnetic field of planet Earth has happened. I mean, we got rocks that show as many as 16 of those reversals over many millions of years.
 
 [02:17:57] Art Bell:  
 Right.
@@ -1474,10 +1468,7 @@ Molecular, no. These 10 dimensions define the realm for the operation of matter 
 But you do say that there's molecular. Can you conceive that there is molecular mass, molecules existing beyond creation?
 
 [02:38:14] Hugh Ross:  
-I'm saying the opposite.
-
-[02:38:17] Hugh Ross:  
-In fact, molecules are impossible unless you live in a universe described by three very large, rapidly expanding dimensions of space.
+No, no, I'm saying the opposite. In fact, molecules are impossible unless you live in a universe described by three very large, rapidly expanding dimensions of space.
 
 [02:38:29] Caller 11:  
 Okay, I have a theory called dialectical checks and balance, and you know, one thing happens as a result of another. So that if there's molecular expansion, that there has to be creation outside of a because one thing happens as a result of another. You know,

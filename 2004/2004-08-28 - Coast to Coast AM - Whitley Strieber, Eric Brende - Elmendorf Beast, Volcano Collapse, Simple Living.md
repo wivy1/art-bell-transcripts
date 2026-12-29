@@ -91,7 +91,13 @@ Well, this is right down her alley.
 It's right down her alley. So, guess who finds out who he is and calls him up and does all of her usual great stuff? Linda does, and sure enough, we have on August the 31st. I mean, on July the 31st, a report on Dreamland from Linda in her regular segment at the end of the show. And incidentally, if you want to listen to that report at some point, you can go to Unknown Country. Click on Dreamland on the upper right-hand side. It's the very last program. There are five programs. There, the fifth program is just this report.
 
 [00:10:44] Art Bell:  
-Right. I have a question already. I'm on your page and I'm looking at a picture of the skull. Right. This creature obviously is very decomposed. How long ago did the?
+All right. I have a question already. I'm on your page and I'm looking at a picture of the skull.
+
+[00:10:50] Whitley Strieber:  
+Right.
+
+[00:10:50] Art Bell:  
+And this creature obviously is very decomposed. How long ago did the?
 
 [00:10:55] Whitley Strieber:  
 Well, it was in, I think it was a couple of months before.
@@ -643,7 +649,13 @@ Yeah.
 More to the point, I guess. The lack of. I mean, how simply do they honestly live? You said no machines, no computers, no TV, no telephones. No. How far did it go?
 
 [01:01:20] Eric Brende:  
-Well, they didn't have indoor plumbing. Now that was one thing that I wasn't that interested in that particular thing because I don't I didn't view that as an automated labor-saving device so much, but they didn't have indoor plumbing. They didn't have, as you say, telephones. They didn't have automobiles. They didn't have refrigerators. Of course, none of the other electric kitchen appliances.
+Well, they didn't have indoor plumbing. Now that was one thing that
+
+[01:01:26] Art Bell:  
+Hello?
+
+[01:01:26] Eric Brende:  
+I wasn't that interested in that particular thing because I don't I didn't view that as an automated labor-saving device so much, but they didn't have indoor plumbing. They didn't have, as you say, telephones. They didn't have automobiles. They didn't have refrigerators. Of course, none of the other electric kitchen appliances.
 
 [01:01:52] Art Bell:  
 Wow.
@@ -757,13 +769,16 @@ No. Not in themselves. I mean, they're not bad in themselves. But I think that e
 Yes.
 
 [01:12:27] Eric Brende:  
-And see only a two-dimensional image while your body is motionless, is a very inefficient use of your time. Not to say that you can't achieve certain things that might be necessary and valuable during that time, but it's a very inefficient use of your time because very little is happening. Your eyes are just flickering a little bit. Your fingers are twitching a little bit.
+And see only a two-dimensional image while your body is motionless, is a very inefficient use of your time. Not to say that you can't achieve certain things that might be necessary and valuable during that time, but it's a very inefficient use of your time because very little is happening. Your eyes are just flickering a little bit. Your fingers
+
+[01:12:47] Art Bell:  
+Well-
+
+[01:12:48] Eric Brende:  
+are twitching a little bit.
 
 [01:12:49] Art Bell:  
-Well, there is input, though.
-
-[01:12:51] Eric Brende:  
-I mean, if you're on the internet, conceivably, you know, unless you're cruising porn or some such, then otherwise you may be getting educated or.
+Well, there is input, though. I mean, if you're on the internet, conceivably, you know, unless you're cruising porn or some such, then otherwise you may be getting educated or.
 
 [01:13:00] Eric Brende:  
 Sure, but I'd say that's sort of single dimensional as opposed to a kind of a an experience that's many layered, and it's the many layered experience that we found working with these people we call the Minimites, where you have the physical exercise at the lowest level, the lowest layer that becomes unconscious, and then you have the social experience, another layer, and then you're experiencing nature. You're feeling the breeze. You're hearing the birds at another level. And then you might be sort of half pleasantly daydreaming, or so you have this multi-level. Oh, and then you're exercising a certain amount of physical skill and know-how. So at several levels, your body and your mind are being gratified. They're being used, and it's a very compressed, much more efficient use, I think, of time. So that at the end of the day, you don't say, now I've got to run to the gym to do my workout, or now I've got to hunt down my kids so I can create some quality time with them, because you've been getting that, you've been getting it all along.
@@ -1436,7 +1451,13 @@ There was a shed in back. Camouflaged it back there.
 Oh, but their eyes should have to see a car. Okay.
 
 [02:02:33] Eric Brende:  
-And but we had planned for this well in advance that we would I would drive to the midwife's house and she lived about 6 miles away. On the very opposite side of the community. The problem was that my wife's labor was not very typical. It was a sudden stabbing labor, and her contractions, within a few minutes, were only 30 seconds apart. And we were told, oh, they'll be 20 minutes apart for hours before they start to get closer together. Well, I went into a real panic and dove into my car. Drove it too fast, hit a bump on the road, and unbeknownst to me, I triggered the fuel shut-off valve. I didn't know that had happened. All I knew was that my car would not go anymore.
+And but we had planned for this well in advance that we would I would drive to the midwife's house and she lived about 6 miles away. On the very opposite side of the community. The problem was that my wife's labor was not very typical. It was a sudden stabbing labor, and her contractions, within a few minutes, were only 30 seconds apart.
+
+[02:03:04] Art Bell:  
+Mm-hmm.
+
+[02:03:05] Eric Brende:  
+And we were told, oh, they'll be 20 minutes apart for hours before they start to get closer together. Well, I went into a real panic and dove into my car. Drove it too fast, hit a bump on the road, and unbeknownst to me, I triggered the fuel shut-off valve. I didn't know that had happened. All I knew was that my car would not go anymore.
 
 [02:03:29] Art Bell:  
 Where were you on the way to?
@@ -1721,7 +1742,13 @@ They're really tight. I mean, no radios, no computers.
 Yeah.
 
 [02:21:19] Art Bell:  
-Pretty minimalistic. Yeah. Anyway, so how are you faring without these things, sir? Are you happy and?
+Pretty minimalistic.
+
+[02:21:20] Caller 2:  
+Yeah.
+
+[02:21:20] Art Bell:  
+Anyway, so how are you faring without these things, sir? Are you happy and?
 
 [02:21:26] Caller 2:  
 Oh yes, yes. That's one thing that really made it worthwhile was the community. I mean, really, when you join the community, you're part of the body. It's just like your body. If you stub your toe on a door, you don't hit the you don't scold the toe for hitting the door. You take care of your toe. The same thing is true with the members of the community. If one gets hurt, they all help. And so, even building a house or getting, you know, making sure you get food and all everything's all your necessities basically are...

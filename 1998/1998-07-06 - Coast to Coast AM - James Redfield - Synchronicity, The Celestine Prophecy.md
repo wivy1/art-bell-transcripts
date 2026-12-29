@@ -32,7 +32,7 @@ Is that the only satellite we've got watching the sun?
 Yep.
 
 [00:20:58] Caller 1:  
-Man, kind of makes you worry about the major at Damon's office over there, doesn't it?
+Man, kind of makes you worry about Major Ed Dames' prophecies out there, don't it?
 
 [00:21:07] Art Bell:  
 Makes you worry about it. Where are you calling from, sir?
@@ -1262,7 +1262,19 @@ All of you at the same time.
 All of us at the same time.
 
 [02:09:47] Art Bell:  
-Now that is impressive. There's something odd about that, though. Or how did? Well, it depends on how it happened. Now, were you all standing around blasted on what? What substance? What were you on?
+Now that is impressive.
+
+[02:09:49] Caller 9 (Tal):  
+Um, there's something odd about that, though.
+
+[02:09:52] Art Bell:  
+Or, wait, how did- Well, it depends on how it happened. Now, were you all standing around-
+
+[02:09:57] Caller 9 (Tal):  
+Um, we were-
+
+[02:09:57] Art Bell:  
+Blasted on what? What substance? What were you on?
 
 [02:10:01] Caller 9 (Tal):  
 Psilocybin.
@@ -1775,7 +1787,7 @@ Four seven five five.
 In a little town called Pahrump.
 
 [02:30:32] Caller 16:  
-Pahrump. Spelled it.
+Pahrump. Spell it?
 
 [02:30:33] Art Bell:  
 Can you spell it?
@@ -1877,10 +1889,13 @@ Hi. I was just wondering, is there like any chance to be able to get you oversea
 Ah, no. We're not on short wave yet. It's something we've always contemplated, but with the internet becoming so strong worldwide, it almost has become a moot subject. In other words, we really almost don't need short wave. Why can you not get the internet?
 
 [02:33:42] Caller 18:  
-Because in Germany, they charge you like a lot of money for within the city costs because that's where my husband will be stationed.
+Because in Germany, they charge you like a lot of money for within the city calls because that's where my husband will be stationed.
+
+[02:33:49] Art Bell:  
+Well-
 
 [02:33:49] Caller 18:  
-Well, I don't think AFN is going to play on that.
+I don't think AFN is going to play on that.
 
 [02:33:51] Art Bell:  
 Well, let me give you a little hint, all right? And here it is. Even in Germany, you can get an access number for AOL.
@@ -2513,7 +2528,19 @@ There is no good solution to it.
 Alrighty. Well, what I wanted to call and tell you was I would support your idea to go on the ham radio bands on the with your show.
 
 [02:58:16] Art Bell:  
-No, no, no. You don't put commercial broadcasting on ham bands. No, what is you do? You can put it on short wave.
+No, no, no. You don't put commercial broadcasting on ham bands.
+
+[02:58:19] Caller 31 (Jerry):  
+Well, what is, uh-
+
+[02:58:19] Art Bell:  
+You do, you can put it on shortwave.
+
+[02:58:21] Caller 31 (Jerry):  
+Shortwave.
+
+[02:58:21] Art Bell:  
+Yeah.
 
 [02:58:22] Caller 31 (Jerry):  
 Yeah, that's what I meant. Short wave.
@@ -2996,7 +3023,7 @@ Great show.
 Thank you. No, I made a conscious decision, and believe me, I thought it over very carefully, not to use it on you, the callers, or my guests. And I think that it was a wise decision. I think that it would make the show very, very, very difficult to do. And so there is a morality question with Truster, and even those people who invented it. And I interviewed the fellow who wrote the software in Israel. I interviewed the people in this country that are distributing the software, and even they admit there are obvious moral questions to be answered. I think there is no question about whether it works, but there are questions about its use. A wild card line, you're on the air. Hello.
 
 [03:14:50] Caller 39 (Howard):  
-Oh hi. All right. This is Howard calling from.
+Oh hi, Art. This is Howard calling from-
 
 [03:14:52] Art Bell:  
 Howard, you're going to have to speak up. I can barely hear you.

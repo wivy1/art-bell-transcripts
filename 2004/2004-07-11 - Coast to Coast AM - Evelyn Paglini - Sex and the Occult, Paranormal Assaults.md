@@ -2313,7 +2313,19 @@ It's Mystical Blend, and that number is 818-985-9935. And that's where they can 
 In these rituals, in these spells, some of these things that you might need just might not be available at the local candle store.
 
 [02:33:48] Evelyn Paglini:  
-That is correct. Okay. And so therefore you can get them through us. Right. But the reason why I put it together is really for people to know it and understand it and be able to go anywhere and buy it.
+That is correct.
+
+[02:33:49] Art Bell:  
+Okay.
+
+[02:33:50] Evelyn Paglini:  
+And so therefore you can get them through us.
+
+[02:33:53] Art Bell:  
+All right.
+
+[02:33:53] Evelyn Paglini:  
+But the reason why I put it together is really for people to know it and understand it and be able to go anywhere and buy it.
 
 [02:34:02] Art Bell:  
 Gotcha. All right. The gentleman who was on prior to the half-hour break, you're back on, sir. But we don't have a lot of time trying to get us into.
@@ -2328,7 +2340,13 @@ Uh-huh.
 And they talk about the superstitious baker's dozen. Cornelius Vanderbilt had the legs of his bed placed in dishes of salt to ward off attacks from evil spirits.
 
 [02:34:27] Art Bell:  
-Ha ha. Yeah. So there you are, Evelyn.
+Ha ha.
+
+[02:34:28] Evelyn Paglini:  
+Yeah.
+
+[02:34:28] Art Bell:  
+So there you are, Evelyn. Sounds like-
 
 [02:34:29] Evelyn Paglini:  
 Well, that's why I said if they can't get sea salt, they can even use saltpeter, and then even black salt. There are different lines of defense, but all of which are very protective, including the herbs I mentioned.
