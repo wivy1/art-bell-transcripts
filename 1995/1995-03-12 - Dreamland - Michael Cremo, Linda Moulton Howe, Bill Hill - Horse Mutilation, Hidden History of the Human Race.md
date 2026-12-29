@@ -1184,31 +1184,31 @@ In the ancient Sanskrit writings with which I'm familiar, there are also descrip
 [01:30:46] Art Bell:  
 All right, east of the Rockies, your turn with Michael Cremo. Good evening.
 
-[01:30:51] Caller 12:  
+[01:30:51] Caller 12 (Renzo):  
 Hi, Art.
 
 [01:30:51] Art Bell:  
 Hi. Where are you, sir?
 
-[01:30:53] Caller 12:  
+[01:30:53] Caller 12 (Renzo):  
 I'm in Oshkosh, Wisconsin.
 
 [01:30:55] Art Bell:  
 Oshkosh. All right. Welcome to the show.
 
-[01:30:57] Caller 12:  
+[01:30:57] Caller 12 (Renzo):  
 My name's Renzo.
 
 [01:30:58] Art Bell:  
 Yes.
 
-[01:30:59] Caller 12:  
+[01:30:59] Caller 12 (Renzo):  
 How are you doing?
 
 [01:31:00] Art Bell:  
 Fine.
 
-[01:31:00] Caller 12:  
+[01:31:00] Caller 12 (Renzo):  
 Well, Michael, I was wondering. Well, actually, I think that people feel that Bigfoot is connected to aliens because he's so hard to find.
 
 [01:31:10] Art Bell:  

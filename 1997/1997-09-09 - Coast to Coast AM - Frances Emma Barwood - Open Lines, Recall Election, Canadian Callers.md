@@ -3070,109 +3070,109 @@ We'll see you.
 [02:44:26] Art Bell:  
 See you. That'd be an awful way to go, huh? You wouldn't want to have that written. We-well, I can't even come up with a headline I can read on the air. Wild card line. Push the button first. Wild card line, you're on the air. Hi.
 
-[02:44:45] Caller 33:  
+[02:44:45] Caller 33 (Ken):  
 Hi, Mr. Bell.
 
 [02:44:47] Art Bell:  
 Hello.
 
-[02:44:47] Caller 33:  
-How are you? This is Canham in Butler, Pennsylvania.
+[02:44:47] Caller 33 (Ken):  
+How are you? This is Ken. I'm in Butler, Pennsylvania.
 
 [02:44:50] Art Bell:  
 I can barely hear you.
 
-[02:44:51] Caller 33:  
+[02:44:51] Caller 33 (Ken):  
 Oh well, let me get a different phone. Hang on.
 
 [02:44:53] Art Bell:  
 All right. I don't know what kind of phone that is, but it's not working real well.
 
-[02:44:57] Caller 33:  
+[02:44:57] Caller 33 (Ken):  
 Is that better?
 
 [02:44:57] Art Bell:  
 Oh man, is that better?
 
-[02:44:59] Caller 33:  
+[02:44:59] Caller 33 (Ken):  
 Okay.
 
 [02:44:59] Art Bell:  
 Where are you in Pennsylvania?
 
-[02:45:01] Caller 33:  
+[02:45:01] Caller 33 (Ken):  
 Ah, Butler.
 
 [02:45:01] Art Bell:  
 Okay.
 
-[02:45:02] Caller 33:  
+[02:45:02] Caller 33 (Ken):  
 About 40 miles north of Pittsburgh.
 
 [02:45:03] Art Bell:  
 All right.
 
-[02:45:05] Caller 33:  
+[02:45:05] Caller 33 (Ken):  
 When I was about six or seven years old, this was like 1962 or '63.
 
 [02:45:11] Art Bell:  
 Right.
 
-[02:45:12] Caller 33:  
+[02:45:12] Caller 33 (Ken):  
 I was [unclear] outside on a porch, and it was raining, and this little airplane-you can ask some of your people-I don't know-this little airplane flew past.
 
 [02:45:24] Art Bell:  
 Yeah.
 
-[02:45:24] Caller 33:  
+[02:45:24] Caller 33 (Ken):  
 Where I was standing on the porch, and I caught it with my hand, and it fit inside the palm of my hand.
 
 [02:45:30] Art Bell:  
 You're kidding?
 
-[02:45:31] Caller 33:  
+[02:45:31] Caller 33 (Ken):  
 No, I was like six or seven years old. I took it in the house to show my mother.
 
 [02:45:36] Art Bell:  
 Yeah,
 
-[02:45:37] Caller 33:  
+[02:45:37] Caller 33 (Ken):  
 She was reading a book or doing a checkbook or doing something.
 
 [02:45:40] Art Bell:  
 Yeah,
 
-[02:45:40] Caller 33:  
+[02:45:40] Caller 33 (Ken):  
 She never looked up, and I said, "Look, Mom, I found this airplane. I found this airplane." She goes, "Does it belong to you?" And I said, "No."
 
 [02:45:47] Art Bell:  
 Well-
 
-[02:45:48] Caller 33:  
+[02:45:48] Caller 33 (Ken):  
 She said, "Well, put it back where you got it." So I went out in the porch. I let go of it, and it flew away.
 
 [02:45:53] Art Bell:  
 Is that a true story?
 
-[02:45:55] Caller 33:  
+[02:45:55] Caller 33 (Ken):  
 Yeah, I'm telling you, it really happened to me. I couldn't believe it.
 
 [02:45:59] Art Bell:  
 You swear on everything aeronautical that that's a true story?
 
-[02:46:03] Caller 33:  
+[02:46:03] Caller 33 (Ken):  
 Yeah, it was small enough to fit in the palm of my hand.
 
 [02:46:05] Art Bell:  
 What a cool story! I like it.
 
-[02:46:07] Caller 33:  
+[02:46:07] Caller 33 (Ken):  
 I just I don't know. Maybe you can ask some of your UFO experts.
 
 [02:46:10] Art Bell:  
 I will. I mean, a little miniature airplane. That's a neat story. Thank you, sir. I gotta run.
 
-[02:46:15] Caller 33:  
+[02:46:15] Caller 33 (Ken):  
 Okay, bye-bye.
 
 [02:46:16] Art Bell:  

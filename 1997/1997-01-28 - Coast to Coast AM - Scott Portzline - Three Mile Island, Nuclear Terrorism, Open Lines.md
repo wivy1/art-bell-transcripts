@@ -1867,31 +1867,31 @@ Oh yeah. Oh, I get 'em mixed up.
 [02:12:48] Art Bell:  
 Yeah. Right. Well, I'll try and get it on for you. Yes, I've got it here, but it causes domestic animals to have bad moments, and I hear about it always when I do it. First-time caller line, you're on the air.
 
-[02:13:01] Caller 26:  
-Hi, this is Chicken over here, the beach Delaware.
+[02:13:01] Caller 26 (Chick):  
+Hi, this is Chick in Rehoboth Beach, Delaware.
 
 [02:13:04] Art Bell:  
 Yes, sir.
 
-[02:13:05] Caller 26:  
+[02:13:05] Caller 26 (Chick):  
 I used to live in Wilmington, Delaware, which is not too far from the Artificial Island plant, which sticks pretty much out into the Delaware River.
 
 [02:13:12] Art Bell:  
 Right.
 
-[02:13:14] Caller 26:  
+[02:13:14] Caller 26 (Chick):  
 I always thought it would be so easy for somebody to just go up the Delaware River with, say, a small rocket and blow up Artificial Island.
 
 [02:13:25] Art Bell:  
 Yeah.
 
-[02:13:26] Caller 26:  
+[02:13:26] Caller 26 (Chick):  
 And wipe out everything from Philly to, say, Cape May.
 
 [02:13:31] Art Bell:  
 I know.
 
-[02:13:31] Caller 26:  
+[02:13:31] Caller 26 (Chick):  
 Because it wouldn't just be the wind that took the radiation with the water.
 
 [02:13:35] Art Bell:  

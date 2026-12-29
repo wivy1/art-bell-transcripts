@@ -1021,97 +1021,97 @@ RSC is kind of like I don't know, Nostradamus. RSC, just remember that, and will
 [01:35:46] Art Bell:  
 Well, certainly. It is floundering. Well, it is, and a revived music industry. I couldn't hope for anything more. I really would like music to come back again. So yes, all right, thank you. So, RSC wrote lyrics. Okay. On the international line, you are on the air. Hello.
 
-[01:36:15] Caller 18:  
+[01:36:15] Caller 18 (Mad):  
 Hi, Art. This is Mad, and I'm calling from Moscow, Russia.
 
 [01:36:20] Art Bell:  
 You are calling from Moscow.
 
-[01:36:22] Caller 18:  
+[01:36:22] Caller 18 (Mad):  
 Yes, I am, sir.
 
 [01:36:23] Art Bell:  
 Wow. I think you may be the first call from Moscow on this program. I'm certainly glad to have you all the way from Russia. Wow. All right. Are you interested in making a prediction for the year coming?
 
-[01:36:36] Caller 18:  
+[01:36:36] Caller 18 (Mad):  
 Well, unfortunately, I think there's a lot of bad news for the coming year. I think there's. My feeling is that there's going to be some more terrorist attacks in the United States.
 
 [01:36:48] Art Bell:  
 What are you doing in Moscow?
 
-[01:36:50] Caller 18:  
+[01:36:50] Caller 18 (Mad):  
 Well, my husband works for the government of the federal government, United States.
 
 [01:36:55] Art Bell:  
 Right. Oh, I see. So you're there as a, no doubt, a diplomatic dependent of some sort.
 
-[01:37:01] Caller 18:  
+[01:37:01] Caller 18 (Mad):  
 Yes.
 
 [01:37:02] Art Bell:  
 Okay. So you think there's going to be more terrorism? What about there in Russia? Russia, of course, has suffered its own terrorism, the Chechens and so forth.
 
-[01:37:12] Caller 18:  
+[01:37:12] Caller 18 (Mad):  
 Yes, it has. There's a number of Chechens here in the country. Some of them are here illegally as aliens. And that incident that took place at the theater in October.
 
 [01:37:25] Art Bell:  
 Yes.
 
-[01:37:26] Caller 18:  
+[01:37:26] Caller 18 (Mad):  
 That was just a couple of blocks down from my apartment.
 
 [01:37:28] Art Bell:  
 Oh my gosh.
 
-[01:37:30] Caller 18:  
+[01:37:30] Caller 18 (Mad):  
 Yes, it was. I heard all the explosions, and I went down there a couple of times to see the activities. Was very interesting.
 
 [01:37:41] Art Bell:  
 I was in Moscow. As a matter of fact, interestingly, I was in standing in Red Square along with my wife when we visited there when there was an explosion, and it was actually an attempt to kill Yeltsin. It was an aborted in you know not a successful attempt, of course, but they tried to kill him, and there was a big explosion, and that was really something to experience while we were there. Have you been to the Kremlin yet?
 
-[01:38:11] Caller 18:  
+[01:38:11] Caller 18 (Mad):  
 Oh yes, we've taken the tour and done all the tourist things. We've been here a year now, and they were quite busy last night. They had a record amount of people turn up at Red Square.
 
 [01:38:25] Art Bell:  
 I can imagine. As a matter of fact, I think I saw a shot of it on CNN. It was very, very impressive.
 
-[01:38:32] Caller 18:  
+[01:38:32] Caller 18 (Mad):  
 Yes, it is. They do a lot with fireworks. That has been going on all night long. It scared my cat. I have a Russian Blue.
 
 [01:38:41] Art Bell:  
 How do you? What's it like? Of course, I simply visited Russia, but what's it like living there for an extended period? Has Russia become less? Moscow, for example, less concerning with regard to crime and that sort of thing, or is it still a big problem?
 
-[01:39:02] Caller 18:  
+[01:39:02] Caller 18 (Mad):  
 Well, you know, like yourself, Art, I grew up during the '50s where we had our idea of what Russia and Soviet Russia was like.
 
 [01:39:11] Art Bell:  
 Sure.
 
-[01:39:12] Caller 18:  
+[01:39:12] Caller 18 (Mad):  
 And when you come here now, after 1990, you see a lot of changes. And I think that they're becoming better at being more open about what crime activities are going on. Now, during the broadcast they had on television here during this theater attack,
 
 [01:39:35] Art Bell:  
 Yes.
 
-[01:39:35] Caller 18:  
+[01:39:35] Caller 18 (Mad):  
 I thought that it was outstanding that the TV stations were able to give a description of what was going on. I felt that this was probably the greatest change that I've seen.
 
 [01:39:48] Art Bell:  
 You know, for a long time, and I thought that the change in Russia was a bunch of baloney, that it just wasn't real and that it would be revealed to be not real. But I take it all back, and I now believe that Russia is firmly on a course toward freedom and probably eventually economic success. They've got a lot of raw materials and they've got a lot of prospects. It's going to take time, but I think they're on the right path. And apparently, you agree with that.
 
-[01:40:19] Caller 18:  
+[01:40:19] Caller 18 (Mad):  
 Yes, the changes are taking place, but I think they're very, very slow.
 
 [01:40:24] Art Bell:  
 They are.
 
-[01:40:24] Caller 18:  
+[01:40:24] Caller 18 (Mad):  
 You have to understand that when you meet the people here, that they've lived for decades under the Soviet government, and I think that it's always promising and hopeful to see these changes, and I think it's a wonderful thing. But when you meet the people, you have to understand how difficult it was for them for so long.
 
 [01:40:45] Art Bell:  
 Well, I do. Listen, I cannot tell you how I appreciate a call all the way from Moscow, and I'm glad you're enjoying the celebration over there. And thank you.
 
-[01:40:54] Caller 18:  
+[01:40:54] Caller 18 (Mad):  
 Well, I'd like to say also greetings from Fantastic Forum. I listen to you on the internet because I can't get radio reception even with my Beijing radio. But we love you, and we wish you S Novym Godom, to you and to Ramona.
 
 [01:41:10] Art Bell:  

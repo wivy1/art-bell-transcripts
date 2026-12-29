@@ -995,7 +995,13 @@ This is Vince in Chicago.
 Hi, Vince.
 
 [01:19:50] Caller 3 (Vince):  
-This is Cannon. I'd like to pull out more information on your interpretation through Nostradamus of the third Antichrist. Okay. First question I have is, the elite that is fronting this third Antichrist at this time are these the people that we sometimes refer to as the Illuminati?
+Mrs. Cannon, I'd like to pull out more information on your interpretation through Nostradamus of the third Antichrist.
+
+[01:19:57] Dolores Cannon:  
+Okay.
+
+[01:19:58] Caller 3 (Vince):  
+First question I have is, the elite that is fronting this third Antichrist at this time are these the people that we sometimes refer to as the Illuminati?
 
 [01:20:09] Dolores Cannon:  
 No, those are two different groups. Because Miss Nostr, well, I didn't even know what the Illuminati was, but Nostradamus talked about one group that he called the Cabal, C-A-B-A-L. That means the hidden, and he said that was a different group than this one in the Middle East. That the Cabal was connected to old banking families and generations back to where they were what he called the government behind the government.
