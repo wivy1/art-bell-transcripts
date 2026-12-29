@@ -1738,10 +1738,10 @@ And nobody, as far as I know, it's last one remaining, and it is just awesome. I
 All right. Well, I'm still not clear on what question you asked me that I did not answer properly.
 
 [01:36:23] Caller 15 (Dakota):  
-Okay. Well, here you go. The thing that bothers me is I'm a patriot at heart. I mean, our government, you know, it's got its bad points. It's got its good points. Yes.
+Okay. Well, here you go. The thing that bothers me is I'm a patriot at heart. I mean, our government, you know, it's got its bad points. It's got its good points.
 
 [01:36:32] Art Bell:  
-Yes.
+Yes, yes.
 
 [01:36:32] Caller 15 (Dakota):  
 The thing is, I don't understand. Is I know it's true. I just worry about national security. Now, last time I talked to you, you're like, "Oh, just send it in. I'll throw it on my website." Well, I contacted my.
@@ -1927,10 +1927,10 @@ Ah, so you think he may have been genetically irradiated, causing a defect in yo
 Well, yeah, but I don't consider my consider a defect. I consider it kind of like an enhancement. You know what I mean? Kind of like a superior being, a mutant, like on the X Men or something like that. You dig?
 
 [01:41:26] Art Bell:  
-Yeah, I do. Do you still feel that, for example, today you could eat a rock? And that? Oh,
+Yeah, I do. Do you still feel that, for example, today you could eat a rock, and that-
 
 [01:41:32] Caller 16:  
-Definitely. I could definitely eat a rock. It would.
+Oh, definitely. I could definitely eat a rock. It would.
 
 [01:41:35] Art Bell:  
 Do you actually find yourself longing for an occasional rock?
@@ -2956,7 +2956,13 @@ You definitely qualify as in there. He eats paste. Now, as an adult, he does not
 Good morning, Art.
 
 [02:16:56] Art Bell:  
-Where are you? Hello. Hello.
+Where are you?
+
+[02:16:56] Caller 23 (Larry):  
+How are you? Hello?
+
+[02:16:58] Art Bell:  
+Hello.
 
 [02:16:59] Caller 23 (Larry):  
 Yeah. Okay. Hey, welcome back.
@@ -3289,7 +3295,13 @@ Sometimes you know. Sometimes you know, sometimes people get together, but not r
 Okay, how would you recognize another brother?
 
 [02:25:59] Caller 25 (Sachidananda):  
-Well, one way to do it would be to talk to them for a while, and if they tell me the great secret, the last secret, which is there's only one consciousness in the universe, not many, then I know right away that it's a brother. Yes.
+Well, one way to do it would be to talk to them for a while, and if they tell me the great secret, the last secret, which is there's only one consciousness in the universe, not many, then I know right away-
+
+[02:26:13] Art Bell:  
+That it's a brother.
+
+[02:26:14] Caller 25 (Sachidananda):  
+Yes.
 
 [02:26:15] Art Bell:  
 Okay. Well, that's cool. Thank you.

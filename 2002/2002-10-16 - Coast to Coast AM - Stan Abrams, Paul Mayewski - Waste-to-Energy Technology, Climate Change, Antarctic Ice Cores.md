@@ -245,7 +245,13 @@ Fairly quickly. Yes.
 All of them, really.
 
 [00:18:42] Stan Abrams:  
-And they go away. There's nothing left. We take the steel out of it. And my chief engineer, Brian Culvey, did a cheat sheet for me today, and did some things that are astounding. This 27-megawatt plant that's going to burn close to 20 million tires a year, produces the same emissions per year per hour that 80 automobiles would produce driving down the road.
+And they go away. There's nothing left. We take the steel out of it. And my chief engineer, Brian Culvey, did a cheat sheet for me today, and did some things that are astounding. This 27-megawatt plant that's going to burn close to 20 million tires a year,
+
+[00:18:57] Art Bell:  
+Yes.
+
+[00:18:57] Stan Abrams:  
+produces the same emissions per year, or per hour that 80 automobiles would produce driving down the road.
 
 [00:19:07] Art Bell:  
 Wow,
@@ -1459,8 +1465,8 @@ Yeah, it's hard to convince people like that, but you're absolutely right, and t
 [02:25:34] Art Bell:  
 When I was growing up, I grew up when I was young on the East Coast, and I remember Manhattan and New York and the boroughs were just horrible. I mean, my dad would take me on train rides through, and I'd go, "Oh my God, how can people live here?" I mean, it was pretty horrible. And yet, and but they then I went back to Manhattan a few years ago, and I was so shocked. God, they cleaned that city up. It's just incredible what they've done in New York. Absolutely incredible. But I'm sorry to say, so many other well, in Pittsburgh they cleaned up Pittsburgh. There's another example. I went through Pittsburgh as I was very young. Oh God, it was awful. The coal and all the rest of it, the burning and the factories and all that, and that's all changed now, and it's really cleaned up. But there are small examples compared to all the cities.
 
-[02:26:26] Paul Mayewski:  
-And one can debate the quality of life. Perhaps to some people, having trash around is not so as offensive it is as it is to the rest of us. You can even debate the long-term effects of that on the environment. But one thing you can't debate is the fact that it has it's a serious health hazard having a lot of garbage around. And in that way, it's it affects even the person who dumps the garbage.
+[02:26:25] Paul Mayewski:  
+Mm-hmm. And one can debate the quality of life. Perhaps to some people, having trash around is not so as offensive it is as it is to the rest of us. You can even debate the long-term effects of that on the environment. But one thing you can't debate is the fact that it has it's a serious health hazard having a lot of garbage around. And in that way, it's it affects even the person who dumps the garbage.
 
 [02:26:51] Art Bell:  
 There even are religious some religious people would cite the Bible that basically the resources of Earth are here for us to use as we wish. I mean, they may get it slightly wrong, but that's basically how it's interpreted. And so they're not particularly environmentally conscious because their belief system embraces the fact that we ought to be just using what's here. That's what it's meant for.

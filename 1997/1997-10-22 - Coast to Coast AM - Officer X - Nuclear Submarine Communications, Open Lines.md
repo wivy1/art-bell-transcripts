@@ -219,10 +219,10 @@ This culminated in the Air Force airstrike against Mr. Gaddafi.
 That's right.
 
 [00:23:26] Officer X:  
-That was ordered by President
+That was ordered by President Reagan.
 
 [00:23:28] Art Bell:  
-Reagan.
+Mm-hmm.
 
 [00:23:28] Officer X:  
 During this time, of course, there was a stringent Russian objection to that policy and to, and in fact, to that whole line of discourse. And that tension between the United States and Russia had built and built to the point that we were at a very high state of readiness. I believe we were at DEFCON 3 at the time, which was, you know, a very high state of readiness. And through a series of accidents, misadventures, and just plain bad luck. We, for a period of about six hours, lost all communications with the outside world. We lost. We originally ran over our trailing wire antenna, which is very easy to do. You make a sudden turn, as we did, trying to avoid a surface contact, trying to avoid being detected. We turned suddenly, and the antenna, which is hundreds of feet long, does not turn nearly as swiftly. And you can very easily run over it with your propeller,

@@ -1193,7 +1193,13 @@ Oh right, tools they use. Yeah. Okay. Doing starting with an S. Exactly. And the
 Okay.
 
 [01:11:24] David John Oates:  
-Mm-hmm. Do it again. Reverse speech. And it's almost like, well, he will buy this story, if that makes sense. Okay, and I've just got one other reversal I want to play. Great. And that is another name is mentioned here. Very significant reversal. You don't even have this one on your script, Richard. I found this one just before we went to air. Okay. Here we go.
+Mm-hmm. Do it again. Reverse speech. And it's almost like, well, he will buy this story, if that makes sense. Okay, and I've just got one other reversal I want to play.
+
+[01:11:38] Art Bell:  
+All right.
+
+[01:11:39] David John Oates:  
+Um, and that is another name is mentioned here. Very significant reversal. You don't even have this one on your script, Richard. I found this one just before we went to air. Okay. Here we go.
 
 [01:11:53] Kent (recording):  
 And I noticed that the phone had been moved. I mean, it wasn't in the same place. I mean, well, I could just tell that by just looking at the circle underneath the phone, where there's where the phone used to be.

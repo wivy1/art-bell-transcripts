@@ -905,14 +905,20 @@ Yes.
 [01:05:36] Ann Druffel:  
 But then when he went further along and met human-looking creatures and he presumed that he was aboard a ship, there was no way he could get off. He trusted the human-looking creatures. Now did they shapeshift into something more acceptable to him and gain his confidence and deepen his altered state? I don't know.
 
-[01:06:01] Art Bell:  
-All right, let-
+[01:06:03] Art Bell:  
+All right, let's-
 
-[01:06:05] Ann Druffel:  
+[01:06:06] Ann Druffel:  
 But I trust Travis Walton.
 
-[01:06:07] Art Bell:  
-Yeah, oh so do I. I interviewed Travis. I interviewed his boss. We extensively presented that story, by the way, as opposed to the way the movie portrayed it here on the air.
+[01:06:08] Art Bell:  
+Yeah, oh so do I.
+
+[01:06:09] Ann Druffel:  
+Uh-huh.
+
+[01:06:10] Art Bell:  
+I interviewed Travis. I interviewed his boss. We extensively presented that story, by the way, as opposed to the way the movie portrayed it here on the air.
 
 [01:06:20] Ann Druffel:  
 Oh, that was terrible.

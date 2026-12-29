@@ -2264,7 +2264,7 @@ I don't know. I mean, drug trade is-I mean-is extremely profitable.
 Oh, yeah.
 
 [02:24:54] Kevin Mitnick:  
-I doubt it, but I believe that identity theft and computer crime are contributing to you know very large losses. But I don't think it's exceeded. But then again, I don't have the numbers. I'm just you know using gut instinct. But identity theft-you know-this is another. I mean, it's so easy because of the system here in America for people to steal identities. It's not the consumer or you and I aren't can't protect ourselves. How can you know our information is already out there on the internet and on databases just for the asking, and then people can go out and obtain certified copies of our birth certificate. They should,
+I doubt it, but I believe that identity theft and computer crime are contributing to you know very large losses. But I don't think it's exceeded. But then again, I don't have the numbers. I'm just you know using gut instinct. But identity theft-you know-this is another. I mean, it's so easy because of the system here in America for people to steal identities. It's- it's not the- the consumer or- or you and I, Art, can't protect ourselves. How could- you know, our information is already out there on the internet and on databases just for the asking, and then people can go out and obtain certified copies of our birth certificate. They should,
 
 [02:25:35] Art Bell:  
 Kevin. Should everybody have a shredder?

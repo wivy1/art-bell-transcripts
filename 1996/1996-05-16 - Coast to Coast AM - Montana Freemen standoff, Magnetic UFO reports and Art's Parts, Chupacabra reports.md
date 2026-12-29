@@ -277,7 +277,13 @@ Albuquerque and KOB, yes, ma'am.
 Right. And have a couple of things. First, I was wondering if there was any way at all that you could have someone compare the silicone fragments that were in Art's Parts to the Sand at the crash scene.
 
 [00:31:52] Art Bell:  
-It's a wonderful idea. I'm not sure that there is anything specific about the sand at the crash scene that would be different, but maybe there is. Right. And you know, these parts now, Art's Parts, are going through more testing, metallurgical testing now, yeah. But your idea is a damn good one.
+It's a wonderful idea. I'm not sure that there is anything specific about the sand at the crash scene that would be different, but maybe there is.
+
+[00:32:00] Caller 6:  
+Right.
+
+[00:32:01] Art Bell:  
+And you know, these parts now, Art's Parts, are going through more testing, metallurgical testing now, yeah. But your idea is a damn good one.
 
 [00:32:10] Caller 6:  
 Well, okay. Now I've got another thing here too. Has anybody at all been able to get saliva samples from a sucked goat for testing for DNA testing that you know of?

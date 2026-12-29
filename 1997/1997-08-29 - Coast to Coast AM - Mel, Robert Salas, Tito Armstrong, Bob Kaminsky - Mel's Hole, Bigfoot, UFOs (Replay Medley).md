@@ -2234,7 +2234,7 @@ It's probably the most powerful rifle there is in this part of the world, outsid
 Now, this was all at about what time of night?
 
 [01:37:50] Caller 14 (Bugs):  
-I would say probably about two thirty.
+I would say probably about two thirty in the morning.
 
 [01:37:53] Art Bell:  
 2:30 in the morning. All right. Mm hmm. So that was at the end of what occurred that night.

@@ -968,7 +968,13 @@ I'm not sure I want to proceed with that.
 I don't mean you personally.
 
 [01:53:53] Art Bell:  
-I understand. There are those who would suggest cynically that clone me would be to without a brain anyway. I understand. All right. Well, look. What I'm trying to say is that you could eliminate essentially the ethical argument by ensuring that the clone did not have a brain, but in every other way had organs that would be immediately available and absolutely compatible with you physically, and that temptation is going to be entirely too great for those who want to live. So I think that those who are walking around today giving the interviews on newscasts that I'm hearing around the country talking about, but why would we want to do that? either very naive or simply prevaricating, lying. West of the Rockies, you're on the air. Hello.
+I understand. There are those who would suggest cynically that to clone me would be to come up without a brain anyway.
+
+[01:54:03] Caller 9 (Steve):  
+Well, I mean anybody. I just used you as an example.
+
+[01:54:05] Art Bell:  
+I understand. All right. Well, look. What I'm trying to say is that you could eliminate essentially the ethical argument by ensuring that the clone did not have a brain, but in every other way had organs that would be immediately available and absolutely compatible with you physically, and that temptation is going to be entirely too great for those who want to live. So I think that those who are walking around today giving the interviews on newscasts that I'm hearing around the country talking about, but why would we want to do that? either very naive or simply prevaricating, lying. West of the Rockies, you're on the air. Hello.
 
 [01:54:58] Caller 10 (Mary):  
 Hello, my name is Mary from Honolulu.
@@ -1529,10 +1535,10 @@ But I, you know, I'm getting a lot of calls from people in your area suggesting 
 Yeah.
 
 [02:24:27] Art Bell:  
-Well, the
+Endless, bottomless-
 
 [02:24:28] Caller 17 (Jason):  
-Ape Caves just up north from me a little ways. Yeah. I mean, I've been to those numerous times, and there's big lava tubes. And I don't know what the acoustic effect of you know lava rock would be, but I mean, the Ape Caves were found by some guy that just stumbled on the opening one day, like caved in in front of him, and he discovered these like it's about a mile long, I think total.
+Well, there's the Ape Caves just up north from me a little ways. Yeah. I mean, I've been to those numerous times, and there's big lava tubes. And I don't know what the acoustic effect of you know lava rock would be, but I mean, the Ape Caves were found by some guy that just stumbled on the opening one day, like caved in in front of him, and he discovered these like it's about a mile long, I think total.
 
 [02:24:48] Art Bell:  
 I guess you people better be careful where you walk.

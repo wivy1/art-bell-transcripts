@@ -992,13 +992,19 @@ These days, these days, it's, it's substantially less. I don't know the precise 
 So what happened? What happened?
 
 [01:51:47] John C. Mankins:  
-Well, it's just a question of having a lot of obligations of for current programs, things like finishing station assembly, and a lot of ongoing science programs, and at the same time wanting to accelerate the development of the shuttle replacement and to move forward on the new launcher, the capsule and the booster.
+Well, it's just a question of having a lot of obligations of for current programs, things like finishing station assembly, and a lot of ongoing science programs, and at the same time wanting to accelerate the development of the shuttle replacement and to move forward on the new launcher.
+
+[01:52:06] Art Bell:  
+But John-
+
+[01:52:06] John C. Mankins:  
+The capsule and the booster.
 
 [01:52:08] Art Bell:  
-Yes, but it - the fact that we're not spending that money, or at least 10%, in the direction you talked about, isn't that? I mean, failure or waste almost becomes a self-fulfilling prophecy.
+Yes, but it - the fact that we're not spending that money, or at least 10%, in the direction you talked about, isn't that? I mean, failure or waste almost becomes a self-fulfilling prophecy when you do that.
 
 [01:52:24] John C. Mankins:  
-And the dilemma is all the statistics going back both on the NASA side and in defense and in industry, suggests that if you're not spending that kind of money, your future programs are going to be in some difficulty. You end up with a lesser understanding of the technical issues that you face, not today but tomorrow, and that leads to cost problems in the future.
+Yeah, the dilemma, the dilemma is all the statistics going back both on the NASA side and in defense and in industry, suggests that if you're not spending that kind of money, your future programs are going to be in some difficulty. You end up with a lesser understanding of the technical issues that you face, not today but tomorrow, and that leads to cost problems in the future.
 
 [01:52:52] Art Bell:  
 Or if you continue with the mindset of assembling the International Space Station, for example, with continued nothing but continued I don't know shuttle launches and whoever all is helping out if the Russians still are, if you continue only in that direction and you don't consider some of these other options, then you're almost doomed, aren't you?
@@ -1007,10 +1013,16 @@ Or if you continue with the mindset of assembling the International Space Statio
 Certainly, it becomes very hard to see how you ever break through some of these fundamental barriers in terms of cost or performance to do really new things. It's that's true. If it's always going to cost billions of dollars to do anything, then it's very hard to imagine how you do anything new.
 
 [01:53:38] Art Bell:  
-So, but that does seem political, John. At the end of the day, it does seem political. In other words, there's given direction, and everything else is out the window.
+So, but that does seem political, John. At the end of the day, it does seem political. In other words, they're given direction, and everything else is out the window.
 
 [01:53:49] John C. Mankins:  
-Well, or at least ultimately, it comes down to what is it that the body politic wants from its space program. So it's a.
+Well, or at least ultimately, it comes down to what is it that the body politic wants
+
+[01:53:58] Art Bell:  
+Hmm.
+
+[01:53:58] John C. Mankins:  
+from its space program. So it's essential-
 
 [01:54:03] Art Bell:  
 And what do you think? What do you think right now? If that question were asked and answered honestly, that the answer would be, with respect to our current program?
@@ -1021,14 +1033,14 @@ Well, I think at the moment everybody knows and everybody's in agreement that th
 [01:54:54] Art Bell:  
 Well, NASA used to be, it seems to me, much more of a forward looking organization than it is presently. Is that fair?
 
-[01:55:04] John C. Mankins:  
-I would.
+[01:55:06] John C. Mankins:  
+I would say-
 
-[01:55:05] Art Bell:  
-I don't want to get you in trouble here.
+[01:55:06] Art Bell:  
+I don't want to get you in trouble here. I mean, that's not my intent.
 
-[01:55:07] John C. Mankins:  
-No, I understand. I'm - and I appreciate that. But I think that NASA is as forward looking as it ever was. The question is, what's its - how far is its reach? So you know, in it's in thinking about the farther term future, you can think about you know retire. You can think about your retirement, and you can put away 1% of your income towards your retirement, or you can put away 10% of your income towards your retirement. It's not that you're not thinking about you know your future 20 years from now. Question is, how much are you investing in 20 years from now, versus how much are you investing in for today? And the difference is not so much one of the longer term perspective, but rather what's the investment portfolio, what's the balance in the investments between the near term and the farther term.
+[01:55:08] John C. Mankins:  
+No, I understand. I understand. I'm - and I appreciate that. But I think that NASA is as forward looking as it ever was. The question is, what's its - how far is its reach? So you know, in it's in thinking about the farther term future, you can think about you know retire. You can think about your retirement, and you can put away 1% of your income towards your retirement, or you can put away 10% of your income towards your retirement. It's not that you're not thinking about you know your future 20 years from now. Question is, how much are you investing in 20 years from now, versus how much are you investing in for today? And the difference is not so much one of the longer term perspective, but rather what's the investment portfolio, what's the balance in the investments between the near term and the farther term.
 
 [01:55:57] Art Bell:  
 Well, the difference is that if it's 1% along with inflation, you're probably going to starve to death when you get to be sixty-five.

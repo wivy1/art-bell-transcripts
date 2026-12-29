@@ -719,7 +719,13 @@ Absolutely.
 Even if it's terribly painful.
 
 [00:56:33] Joseph DeLouise:  
-Well, you should see what the taxes are in England. I got a couple of relatives up there, and I mean, you know, they're really steep.
+Well, you should see what the taxes are in England.
+
+[00:56:36] Art Bell:  
+Yeah.
+
+[00:56:37] Joseph DeLouise:  
+I got a couple of relatives up there, and I mean, you know, they're really steep.
 
 [00:56:41] Art Bell:  
 I know they have clean streets, though.
@@ -1705,7 +1711,13 @@ Oh yeah. If a person knew, let's say for myself, I know what's going to happen, 
 Well, that's what we call intuition.
 
 [01:54:56] Joseph DeLouise:  
-Right. But this is, you know, the whole area of being a psychic. And I hate to use the word, but it's better use clairvoyant. Is using that channel of your mind. That's intuition. And you develop it. Develop it. But why does a person want to be a psychic? Well, we got so many out there. Just call 900 numbers. You get nine thousand of them.
+Right. But this is, you know, the whole area of being a psychic. And I hate to use the word, but it's better use clairvoyant. Is using that channel-
+
+[01:55:08] Art Bell:  
+Intuition, yeah.
+
+[01:55:10] Joseph DeLouise:  
+of your mind. That's intuition. And you develop it. Develop it. But why does a person want to be a psychic? Well, we got so many out there. Just call 900 numbers. You get nine thousand of them.
 
 [01:55:24] Art Bell:  
 Well,

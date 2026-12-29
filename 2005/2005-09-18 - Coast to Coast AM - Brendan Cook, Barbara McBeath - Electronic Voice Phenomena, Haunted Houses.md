@@ -377,7 +377,13 @@ Yeah, and you know I am glad you brought up you know the purposes of doing a rad
 All right.
 
 [00:49:53] Brendan Cook:  
-And it's not always that way. There, the majority of the time the EVP we get is very low and very staticy and whispery, almost in the background. You certainly could not play it on the radio, and we don't want people to think that you know this is how EVP sounds all the time because it doesn't always sound like this.
+And it's not always that way. There, the majority of the time the EVP we get is very low and very staticy and whispery, almost in the background. You certainly could not play it on the radio.
+
+[00:50:05] Art Bell:  
+Mm-hmm.
+
+[00:50:05] Brendan Cook:  
+And we don't want people to think that you know this is how EVP sounds all the time because it doesn't always sound like this.
 
 [00:50:12] Art Bell:  
 Okay, now we've talked many times about people proving this to themselves. I can understand people are in doubt, so I've had people email me, and say, "Art, I'm going to give it a try. I'm going to take a piece of equipment. I'm going to go to a location, and I'm going to try to get EVP." And I'll tell you what, folks, more than eight out of ten times, I get another email saying, "Oh my God, I thought this was so much baloney, but guess what?" And then inevitably, they either describe or include a sound file with an EVP they picked up, and they become believers.
@@ -1244,7 +1250,13 @@ Yeah, yeah, definitely. This, I mean, these two women were definitely afraid of 
 Do they think they know, or do you think you know specifically what it was they did that brought this on?
 
 [01:35:41] Barbara McBeath:  
-Well, I asked them if they do incantations and rituals, and they do. So, they had no idea that they believe that they are white witches, but they really don't have any kind of perception of the power that they're calling on.
+Well, I asked them if they do incantations and rituals, and they do.
+
+[01:35:48] Art Bell:  
+Uh-huh.
+
+[01:35:49] Barbara McBeath:  
+So, they had no idea that they believe that they are white witches, but they really don't have any kind of perception of the power that they're calling on.
 
 [01:36:07] Art Bell:  
 Okay, here we go. Number eight again. This is in the Wiccan house. Number eight. What's about to happen here?
@@ -1499,7 +1511,13 @@ Well, I -
 See, this is out of our realm.
 
 [01:48:03] Brendan Cook:  
-Well, you know, I mean, as far as I'm not familiar completely with the Wiccan religion, but I know there are, you know, spells that they do to protect themselves and things like that. And I mean, as far as we know, and from what they have told us, they weren't doing this. They weren't. They were just kind of jumping into it because it was neat. It was a cool thing to do. So that's where their problem was.
+Well, you know, I mean, as far as I'm not familiar completely with the Wiccan religion, but I know there are, you know, spells that they do to protect themselves and things like that. And I mean, as far as we know, and from what they have told us, they weren't doing this. They weren't. They were just kind of jumping into it because it was neat. It was a cool thing to do. So -
+
+[01:48:24] Art Bell:  
+Uh-huh.
+
+[01:48:25] Brendan Cook:  
+that's where their problem was.
 
 [01:48:27] Art Bell:  
 I see. So in over their heads.

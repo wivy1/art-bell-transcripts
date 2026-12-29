@@ -1766,7 +1766,19 @@ Yeah, it's a city a day, and so I'll be hitting a lot of cities. And then in Feb
 Do you enjoy it? Book tours are serious matters in terms of plunking down right in the middle of your life and changing it.
 
 [02:38:23] Michio Kaku:  
-That's right. It's a big disruption. You're hitting a city a day. You're doing radio in the morning and afternoon, and then at night you're doing a lot of book signings. And the next day it's another city.
+That's right. It's a big disruption. You're hitting a city a day.
+
+[02:38:27] Art Bell:  
+Yep.
+
+[02:38:27] Michio Kaku:  
+You're doing radio in the morning and afternoon,
+
+[02:38:29] Art Bell:  
+That's right.
+
+[02:38:30] Michio Kaku:  
+and then at night you're doing a lot of book signings. And the next day it's another city.
 
 [02:38:33] Art Bell:  
 That's right. How do you feel about that?

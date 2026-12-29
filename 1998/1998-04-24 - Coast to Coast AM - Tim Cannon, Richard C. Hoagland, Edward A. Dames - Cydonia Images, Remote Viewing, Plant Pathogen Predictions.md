@@ -359,7 +359,19 @@ Well, thanks.
 And you are now back in the continental U.S.
 
 [00:36:23] Edward A. Dames:  
-I am. I was away for in the Pacific for about three weeks, and actually working in support of part time. Part of that time in support of Project Starman, which is a PSI TECH project. In fact, at one juncture, about a week and a half ago, I was reconnoitering a position in island to and place equipment to support Project Starman. Right. As I've explained before, it deals with contact. And the side of a cliff that I was on gave way, and down I went. And in the middle of this rock slide, as I was grabbing rock, moving rock, sort of going with the flow, it looked like curtains for Doctor Doom because there was a very high precipice ahead. The only thing I could think of was that I was going to die without my Art Bell wristwatch on. That is actually what occurred to me as I just before I reached this precipice. Oh no! I realized I never got my Art Bell wristwatch, and I was going to die without my boots on.
+I am. I was away for in the Pacific for about three weeks, and actually working in support of part time. Part of that time in support of Project Starman, which is a PSI TECH project. In fact, at one juncture, about a week and a half ago, I was reconnoitering a position in island to and place equipment to support Project Starman. Right. As I've explained before, it deals with contact. And the side of a cliff that I was on gave way, and down I went. And in the middle of this rock slide, as I was grabbing rock, moving rock, sort of going with the flow, it looked like curtains for Doctor Doom because there was a very high precipice ahead. The only thing I could think of was that I was going to die without my Art Bell wristwatch on. That is actually what occurred to me as I just before I reached this precipice.
+
+[00:37:19] Art Bell:  
+Oh no!
+
+[00:37:20] Edward A. Dames:  
+I realized I never got my Art Bell wristwatch, and
+
+[00:37:23] Art Bell:  
+Oh no!
+
+[00:37:24] Edward A. Dames:  
+I was going to die without my boots on.
 
 [00:37:26] Art Bell:  
 You lie, Ed. You I'll see what I can do.

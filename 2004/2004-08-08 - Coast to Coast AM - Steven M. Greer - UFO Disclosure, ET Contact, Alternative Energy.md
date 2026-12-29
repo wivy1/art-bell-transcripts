@@ -626,13 +626,13 @@ That's pretty big.
 So they were big, and I would suppose they might have been maybe 800 feet up.
 
 [00:29:18] Art Bell:  
-Got it.
+Got it. All right. Listen, brother. Thank you for the report.
 
-[00:29:19] Caller 6:  
-All right.
+[00:29:22] Caller 6:  
+Thank you.
 
-[00:29:19] Art Bell:  
-Listen, brother. Thank you for the report. And you take care. There you go. To those who have not had the experience, there would be no way to explain it without a having them chuckle, or b having them just sort of shake their head, or agree with you out of politeness, and then go away and go. But he's seen. East of the Rockies, you're on the air. Hi.
+[00:29:22] Art Bell:  
+And you take care. There you go. To those who have not had the experience, there would be no way to explain it without a having them chuckle, or b having them just sort of shake their head, or agree with you out of politeness, and then go away and go. But he's seen. East of the Rockies, you're on the air. Hi.
 
 [00:29:43] Caller 7:  
 Oh,

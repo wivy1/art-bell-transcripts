@@ -793,7 +793,7 @@ We're not even close.
 Where do you see it settling?
 
 [01:32:18] Catherine Austin Fitts:  
-When you say "it"…
+Well, when you say "it"…
 
 [01:32:21] Art Bell:  
 Sure. Let's just talk about the Dow, for example.
@@ -897,6 +897,12 @@ And in fact, it- you know we're looking at a situation again because I think the
 Well, yes, I'm not suggesting they're not doing what needs or the only thing that can be done, but
 
 [01:42:47] Catherine Austin Fitts:  
+Nobody wants-
+
+[01:42:48] Art Bell:  
+Catherine, are they filling the bucket?
+
+[01:42:48] Catherine Austin Fitts:  
 Nobody wants to push the red button.
 
 [01:42:52] Art Bell:  

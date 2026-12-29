@@ -230,7 +230,7 @@ Okay, it's going to be a very long time before the moon moves far enough away fr
 I am. I am.
 
 [00:29:30] Art Bell:  
-Yeah. Yeah. That's a real serious one. As far as the moon, slowly, slowly moving away, everything is slowly moving away. In fact, when you talk to physicists, they will tell you that eventually we'll be all alone. You'll look up into the sky and you will see no stars at night. Now, this is not a worry for this generation, nor the next, nor any generation. As far as we can see, it'll be millions or billions of years. However, the climate. I should have a little beep thing, you know, so I can be consistent with what's going on and beep myself when I say climate change or global beep warming. Let's worry about the one that's going on right now. The one that I like the commercial. I don't know who's running it on TV. The public service announcement, I guess it is, where there's a fellow standing on the train tracks, and there's a train racing toward him, and there's some verbiage that says something like, "Well, what do I care? I won't be here in 30 years." And he steps aside, and there's his little daughter, and of course she's about to get smacked by the train. That's worth thinking about. Paul, in Oklahoma City, I believe, Oklahoma. You're on the air.
+Yeah, that's a- that's a real serious one. As far as the moon, slowly, slowly moving away, everything is slowly moving away. In fact, when you talk to physicists, they will tell you that eventually we'll be all alone. You'll look up into the sky and you will see no stars at night. Now, this is not a worry for this generation, nor the next, nor any generation. As far as we can see, it'll be millions or billions of years. However, the climate. I should have a little beep thing, you know, so I can be consistent with what's going on and beep myself when I say climate change or global beep warming. Let's worry about the one that's going on right now. The one that I like the commercial. I don't know who's running it on TV. The public service announcement, I guess it is, where there's a fellow standing on the train tracks, and there's a train racing toward him, and there's some verbiage that says something like, "Well, what do I care? I won't be here in 30 years." And he steps aside, and there's his little daughter, and of course she's about to get smacked by the train. That's worth thinking about. Paul, in Oklahoma City, I believe, Oklahoma. You're on the air.
 
 [00:30:49] Caller 6 (Paul):  
 Congratulations to you and your lovely wife, Art.
@@ -1250,7 +1250,13 @@ Exactly, they've got large eyes, so they would have a greater sensitivity. They'
 Well, large eyes will help you that way. They also allow you to see. You have somewhat sharper vision. Yeah.
 
 [01:50:35] Art Bell:  
-Yeah. So the greys are not an unreasonable example of what they might be like, are they?
+Mm-hmm.
+
+[01:50:36] Seth Shostak:  
+Yeah. Yeah.
+
+[01:50:36] Art Bell:  
+So the greys are not an unreasonable example of what they might be like, are they?
 
 [01:50:42] Seth Shostak:  
 I don't think that the greys are. You know, I wouldn't argue that the, for example, that the greys don't exist on this planet because they look too much like us. I don't think you can make that argument. I think that if the greys were on this planet, you'd have some good pictures of them.
@@ -1553,10 +1559,10 @@ Yeah, he didn't like it. Yeah, yeah, that's right. He didn't. He didn't like it,
 It is. Yes.
 
 [02:15:12] Art Bell:  
-Yeah.
+Hmm.
 
 [02:15:13] Seth Shostak:  
-It's true, and of course that's something that's also possibly relevant to SETI because you know the radio waves only go at the speed of light, and the same is true of gravity waves and just about anything else you might want to use. But what about you know quantum entanglement, which is kind of a buzzword these days, where you have a couple of particles separated by who knows how many light years, and you shake this one and it immediately shakes the other one? You do something to this one, and its twin 1,000 light years away immediately, not at the speed of light, but immediately, changes. Could you use that to communicate faster than the speed of light?
+Yeah, it's true, and of course that's something that's also possibly relevant to SETI because you know the radio waves only go at the speed of light, and the same is true of gravity waves and just about anything else you might want to use. But what about you know quantum entanglement, which is kind of a buzzword these days, where you have a couple of particles separated by who knows how many light years, and you shake this one and it immediately shakes the other one? You do something to this one, and its twin 1,000 light years away immediately, not at the speed of light, but immediately, changes. Could you use that to communicate faster than the speed of light?
 
 [02:15:51] Art Bell:  
 So far, they say no. That any communication attempts have always failed, but nevertheless, it occurs. And to the human mind, it can't occur without some kind of communication, right?

@@ -348,7 +348,19 @@ Oh my God! But I mean, just stony cold. I can't believe it. That's horrible. Hol
 That's the theme song right there.
 
 [00:29:43] Art Bell:  
-Yeah, yeah. Oh, that's horrible. I mean, she probably wasn't that way in the beginning, or you wouldn't have married her, right?
+Yeah.
+
+[00:29:43] Caller 7:  
+Absolutely.
+
+[00:29:44] Art Bell:  
+Yeah. Oh, that's horrible.
+
+[00:29:45] Caller 7:  
+And I-
+
+[00:29:46] Art Bell:  
+I mean, she probably wasn't that way in the beginning, or you wouldn't have married her, right?
 
 [00:29:51] Caller 7:  
 That's correct. That's correct. And as soon as, and I'm sure you've heard those stories before. As soon as you say I do, then all of a sudden everything changes, and honestly, I for years I just I couldn't believe anyone could be like this. But
@@ -558,7 +570,7 @@ Well, I'll think about it. Thank you.
 All right, thanks.
 
 [00:36:53] Art Bell:  
-You have a good night. So the little box virtually said everything but Pandora on it. Don't forget, folks, if you think you're married to an alien, and he or she is not within earshot. Difficult at this time of night, I'm sure. Call I'm married to an alien line at area code 575-208-7787. The last story was gripping and scary beyond all belief. Remember, she told him, essentially, she is in charge. "You will do as I say from this moment on." Right after the vows. Hello there, in Washington, I think you're on the air.
+You have a good night. So the little box virtually said everything but Pandora on it. Oh God. Don't forget, folks, if you think you're married to an alien, and he or she is not within earshot. Difficult at this time of night, I'm sure. Call I'm married to an alien line at area code 575-208-7787. The last story was gripping and scary beyond all belief. Remember, she told him, essentially, she is in charge. "You will do as I say from this moment on." Right after the vows. Hello there, in Washington, I think you're on the air.
 
 [00:37:46] Caller 9:  
 Hello, Art. How you doing?
@@ -1185,7 +1197,13 @@ The thing that was about that show, which was crucial, is that Colonel Alexander
 That's right.
 
 [01:00:32] Caller 14 (Ryan):  
-And the very this is my point of all this. The very end of the show, I'm amazed that people haven't picked this up. But at the end of the show, you asked Colonel Corso, "Why are you coming forward now, Colonel?" And he told you something that was very telling to me that stuck with me all these years. He said he's doing it; that he did it for the grandkids, for his boys. That he wanted to have a record for them. So I don't think somebody who is at the end of their life, because he died the following year, sadly, and he said that he wanted the record for his grandkids. I just can't see someone like that disrespect his family, disrespect his, dishonor his grandkids. And I just wanted to put that out there. Is to me that what's what really convinced me that he was telling the truth.
+And the very this is my point of all this. The very end of the show, I'm amazed that people haven't picked this up. But at the end of the show, you asked Colonel Corso, "Why are you coming forward now, Colonel?" And he told you something that was very telling to me that stuck with me all these years. He said he's doing it; that he did it for the grandkids, for his boys. That he wanted to have a record for them. So I don't think somebody who is at the end of their life, because he died the following year, sadly,
+
+[01:01:00] Art Bell:  
+Right. That's right.
+
+[01:01:01] Caller 14 (Ryan):  
+And he said that he wanted the record for his grandkids. I just can't see someone like that disrespect his family, disrespect his, dishonor his grandkids. And I just wanted to put that out there. Is to me that what's what really convinced me that he was telling the truth.
 
 [01:01:19] Art Bell:  
 Good for you. I thought he was telling the truth too, sir. Thank you for the call. I thought Colonel Corso absolutely was telling the truth. And I, you know, when you spend hours interviewing somebody like this. I'm not saying that you have an absolute truth detector, but my BS detector is pretty darn good. And Corso came across as absolutely the real thing to me. So, you know, I'm not sure what to say except I think he was the real deal. And beyond my thinking, he was the real deal. The way he laid it out, as I just mentioned, made sense to me. If you were going to release new technology that had come into your hands as a result of a crash at Roswell, that's exactly how you would do it without creating, you know, all kinds of very serious suspicion. Don't you think? I do. Let's go to Daniel on Skype. Daniel, hello.
@@ -2862,7 +2880,13 @@ This is a story that I experienced. I had about 17 years ago. I was at my ex's p
 Yes.
 
 [02:08:50] Caller 35 (Peter):  
-And I was trying to get to sleep. It was a very hot night. I had a fan at the end of the bed, and it was making its usual noise that they do. And but I could hear a whispering noise also, and I was really annoyed because I was trying to sleep. I had to get to work earlier the next day, and I could hear this whispering noise. And I intently listened to it more and more, and then I could understand it was actually something speaking to me. And I heard something say, "Peter, get up," or "get out," or something like that. And I think it was "get up." And so I went out to the hallway. I was really frightened at that point. I thought there was some sort of warning, and so I went out to the hallway to check on the kids. And I looked in one of the rooms, and I saw that my stepdaughter seemed to be sleeping okay, so she was okay. So I went checked on my son. He was fine. So then I checked the house and I checked the doors to make sure everything was closed.
+And I was trying to get to sleep. It was a very hot night. I had a fan at the end of the bed, and it was making its usual noise that they do. And but I could hear a whispering noise also, and I was really annoyed because I was trying to sleep. I had to get to work earlier the next day, and I could hear this whispering noise. And I intently listened to it more and more, and then I could understand it was actually something speaking to me.
+
+[02:09:17] Art Bell:  
+Mm-hmm.
+
+[02:09:17] Caller 35 (Peter):  
+And I heard something say, "Peter, get up," or "get out," or something like that. And I think it was "get up." And so I went out to the hallway. I was really frightened at that point. I thought there was some sort of warning, and so I went out to the hallway to check on the kids. And I looked in one of the rooms, and I saw that my stepdaughter seemed to be sleeping okay, so she was okay. So I went checked on my son. He was fine. So then I checked the house and I checked the doors to make sure everything was closed.
 
 [02:09:50] Art Bell:  
 Sure.

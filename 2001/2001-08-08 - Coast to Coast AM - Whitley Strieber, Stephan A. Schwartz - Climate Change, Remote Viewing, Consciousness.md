@@ -1651,10 +1651,10 @@ Well, then, would you think it equally, at least possible then, that life at the
 Oh no, I'm sure. You know, I mean that's kind of flat Earthism. No, I mean there's so many gazillions of. I've forgotten somebody worked out the number how many planets they think there might be. There's huge numbers. No, the distances are great, and it may be that you have to get to a very highly advanced degree in order to move off of your planet.
 
 [02:46:23] Art Bell:  
-Actually, Stephan, the distances are at least from today's perspective totally impossible.
+Actually, Stephan, the distances are at least from today's perspective totally impossible. So,
 
 [02:46:28] Stephan A. Schwartz:  
-So yeah, that's right.
+Yeah, that's right.
 
 [02:46:30] Art Bell:  
 Might it not be that remote viewing, without consideration to distance of distance, and or even time, might be our first contact?

@@ -1371,7 +1371,13 @@ Okay, I've got to ask you about this. I did a fair amount of investigation into 
 Yes, I sure do.
 
 [01:49:12] Art Bell:  
-You do? Huh. I found, my God, was that interesting stuff. I listened to some tapes of George Meek. What a remarkable, remarkable set of experiments they had done. Do you attach any credibility to the whole Meek business?
+You do?
+
+[01:49:13] Dianne Arcangel:  
+Uh-huh.
+
+[01:49:14] Art Bell:  
+I found, my God, was that interesting stuff. I listened to some tapes of George Meek. What a remarkable, remarkable set of experiments they had done. Do you attach any credibility to the whole Meek business?
 
 [01:49:33] Dianne Arcangel:  
 Well, there again, I wrote in my book.
@@ -1665,13 +1671,25 @@ Oh my goodness! Are you talking about from the very, very get go for 50 somethin
 Well, yeah, I guess I am.
 
 [02:04:13] Dianne Arcangel:  
-Because what's driven me now is that there were so many comments in the media about afterlife encounters and how valuable they were, how comforting they were. So much so, my first focus is always with the bereaved. I'm so concerned that someone's going to take advantage of them. I've had it happen to me. So I was concerned that they were exaggerating the value. So I turned to my bereavement, my parapsychology colleagues. We looked through every journal, every piece of literature that we could find, trying to find any kind of study that said, okay, do they bring comfort? And if so, how much and for how long? Do they have an effect on the grief? No study had ever been done that specifically focused on comfort and grief.
+Because what's driven me now is that there were so many comments in the media about afterlife encounters and how valuable they were, how comforting they were. So much so, my first focus is always with the bereaved. I'm so concerned that someone's going to take advantage of them. I've had it happen to me. So I was concerned that they were exaggerating the value. So I turned to my bereavement, my parapsychology colleagues. We looked through every journal, every piece of literature that we could find, trying to find any kind of study that said, okay, do they bring comfort? And if so, how much and for how long?
+
+[02:05:03] Art Bell:  
+Mm-hmm.
+
+[02:05:04] Dianne Arcangel:  
+Do they have an effect on the grief? No study had ever been done that specifically focused on comfort and grief.
 
 [02:05:11] Art Bell:  
 And the result?
 
 [02:05:12] Dianne Arcangel:  
-So that's why I developed this five-year international afterlife encounter survey. The results were astounding. 98% of the people who took this survey scored their afterlife encounters on a scale from 8 to 10. 98%.
+So that's why I developed this five-year international afterlife encounter survey.
+
+[02:05:18] Art Bell:  
+Mm-hmm.
+
+[02:05:19] Dianne Arcangel:  
+The results were astounding. 98% of the people who took this survey scored their afterlife encounters on a scale from 8 to 10. 98%.
 
 [02:05:32] Art Bell:  
 That's amazing.

@@ -338,10 +338,10 @@ Uh huh.
 I floated up to my uncle's. Went up my went up the creek. Checked out the creek where I used to play. Went up to my uncle's and I turned around, made a right turn, put my right hand out, and I turned and I flew, and I can never, ever, I can never forget this experience.
 
 [00:36:07] Art Bell:  
-Oh, I suppose so. It was a flying dream.
+Oh, I suppose - so it was a flying dream, really.
 
 [00:36:09] Caller 5 (Charlie):  
-Did I die at one time there? I have a very weird family.
+Did I die at one, one time there? I have a very weird family.
 
 [00:36:18] Art Bell:  
 Well, many of us
@@ -1553,10 +1553,22 @@ There have been a few times in 18 years, and I can count these times on less fin
 When you say masters of deception, that resonates with a lot of religious folks out there. Yeah, yeah, yeah. I told you, masters of deception. They are the devil.
 
 [03:06:24] Jim Sparks:  
-Well, mean when I say that, as a chameleon, a chameleon can be you know you can throw he can chameleon can be on a tree and he'll look like the tree bark. Whatever it takes. When I say deception, maybe I shouldn't be using that. I should change my verbiage. I'm not an English major.
+Well, mean when I say that, as a chameleon, a chameleon can be you know you can throw he can chameleon can be on a tree and he'll look like the tree bark. Whatever it takes. When I say deception, maybe I shouldn't be using that. I should change my verbiage. I'm not an English major. But -
 
 [03:06:43] Art Bell:  
-I understand. Yeah, I'm clear on the difference. Thank you. First-time caller line, Teresa in Colorado. You're on with Jim.
+I, I understand.
+
+[03:06:44] Jim Sparks:  
+Yeah, it -
+
+[03:06:45] Art Bell:  
+I'm, I'm clear on the difference.
+
+[03:06:47] Jim Sparks:  
+Thank you.
+
+[03:06:48] Art Bell:  
+First-time caller line, Teresa in Colorado. You're on with Jim.
 
 [03:06:51] Caller 9 (Teresa):  
 Hello, Art. Hello, Jim.
@@ -1673,10 +1685,10 @@ Okay, we'll hold that for next show.
 And promised that I would never reveal who he was.
 
 [03:15:45] Art Bell:  
-Okay, we'll hold that for another show. Stop there. DNA. Have they tampered with our DNA? That's almost got to be a yes or no question.
+Okay, we'll hold that for another show. Stop there. DNA. Have they tampered with our DNA? That's almost got to be a yes or no question. We're out of time.
 
 [03:15:51] Jim Sparks:  
-Yes, from day one. Yes.
+Yes, from day one. Yeah.
 
 [03:15:53] Art Bell:  
 Yes, from day one.

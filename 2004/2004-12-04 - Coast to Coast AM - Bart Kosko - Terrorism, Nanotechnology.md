@@ -1142,7 +1142,7 @@ Right.
 [01:37:55] Bart Kosko:  
 Doing that now, and a variety of other things. So the actual device that will be in your next computer that you order from Dell or whatever, you're not going to see that for a while. That may seem to be that, but at the research level, it's just the opposite. It's an explosion. It's an exponentialization, as you also see, by the way, in the filing of nanotech and nanotype patents.
 
-[01:38:14] Art Bell:  
+[01:38:17] Art Bell:  
 How much of a- if we manage to develop nanotechnology and put it into computer application, can you project for us how big a leap that would be? Can you give conceptualize for us somehow or another in words as compared to today's top line computer where we'd be?
 
 [01:38:40] Bart Kosko:  
@@ -1694,7 +1694,7 @@ You're an all-body patient. Well, let's see. Does that make you an optimist or a
 [02:19:08] Bart Kosko:  
 It's a sentimentalist. I'd like to take all the parts with it.
 
-[02:19:12] Art Bell:  
+[02:19:16] Art Bell:  
 How much of a chance? Since you're a mathematician, you compute odds all the time. Have you computed the odds of your being frozen and then successfully continued in some manner?
 
 [02:19:29] Bart Kosko:  
@@ -1916,8 +1916,8 @@ Yes.
 [02:30:27] Bart Kosko:  
 Is if you look at a plot of how long it used to take the flu, for example, or bugs like that, to spread around the world. 100 years ago, it could be 40 days or much longer. Now it's about one day. You're on the airplane. One effect of the global economy is a rapid diffusion of viral and bacterial agents.
 
-[02:30:46] Art Bell:  
-Huh. So-
+[02:30:45] Art Bell:  
+Uh-huh. So- so why-
 
 [02:30:50] Bart Kosko:  
 Whether it jumps out of the duck population or wherever it happens to be.

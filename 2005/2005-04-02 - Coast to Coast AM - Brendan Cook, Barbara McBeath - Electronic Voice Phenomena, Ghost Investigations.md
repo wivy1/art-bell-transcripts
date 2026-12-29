@@ -2075,17 +2075,17 @@ You think that'll be all right?
 [02:28:34] Brendan Cook (recording):  
 Yep.
 
-[02:28:34] Unknown Speaker 16 (recording):  
-Walls.
+[02:28:36] Unknown Speaker 16 (recording):  
+Walls. Walls. Walls.
 
 [02:28:46] Art Bell:  
-Walls. Walls. Huh? I didn't get that out of that at all. It sounded like one word that was being said there.
+Huh? I didn't get that out of that at all. It sounded like one word that was being said there.
 
 [02:28:53] Barbara McBeath:  
 Oh, really?
 
 [02:28:54] Art Bell:  
-Yeah. You got it. Will be for us. It sounded much shorter than that to me.
+Yeah. You got "It will be for us"? It sounded much shorter than that to me.
 
 [02:29:00] Brendan Cook:  
 Really?
@@ -2433,7 +2433,13 @@ And I'll definitely do it.
 Okay, because I'm we're just biting at the chomp here.
 
 [02:43:44] Art Bell:  
-Thank God. Thank you. Thank God there are people out there chomping at the bit, is what I think she meant. To follow up on the Meek work, I've just been really hoping upon hope there are a number of people who take the technical specs that we gave and the story and I'll do it again if necessary and follow up on this because I believe that he had an ongoing communication with the dead. Is there any question in either one of your minds about that?
+Thank God.
+
+[02:43:44] Caller 10:  
+Thank you.
+
+[02:43:45] Art Bell:  
+Thank God there are people out there chomping at the bit, is what I think she meant. To follow up on the Meek work, I've just been really hoping upon hope there are a number of people who take the technical specs that we gave and the story and I'll do it again if necessary and follow up on this because I believe that he had an ongoing communication with the dead. Is there any question in either one of your minds about that?
 
 [02:44:11] Brendan Cook:  
 No, not at all. And you know I am shocked at how interested in this people are. You know, I mean, we posted the Spiricom recordings on our website, and

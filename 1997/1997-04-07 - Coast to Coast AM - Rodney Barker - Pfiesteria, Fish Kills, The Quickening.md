@@ -521,7 +521,19 @@ Much as Alzheimer's does. It affects the immune system, suppresses the immune sy
 No, it's not. In fact, when what they call it is when they see what does to fish is fish AIDS because it so suppresses their immune system and makes them vulnerable to a whole range of opportunistic diseases. And there are those who even wondered if people chronically exposed to it in the waters themselves are not suffering with a suppression of the immune system that makes them not dissimilar from HIV patients.
 
 [00:44:17] Art Bell:  
-So, in other words, you're saying that even swimming in those waters that are infested, as you talk about in North Carolina and maybe elsewhere, if you had an open sore, it could get into your bloodstream and produce all of those symptoms. Yep. The botanist who did the work on this herself got sick, and somebody else you said got sick?
+So, in other words, you're saying that even swimming in those waters that are infested, as you talk about in North Carolina and maybe elsewhere, if you had an open sore, it could get into your bloodstream-
+
+[00:44:30] Rodney Barker:  
+Mm-hmm.
+
+[00:44:31] Art Bell:  
+And produce all of those symptoms.
+
+[00:44:33] Rodney Barker:  
+Yep.
+
+[00:44:34] Art Bell:  
+The botanist who did the work on this herself got sick, and somebody else you said got sick?
 
 [00:44:41] Rodney Barker:  
 Oh, in the laboratory they have had problems. 10 different researchers in six different labs have suffered from a range of symptoms similar to what we're talking about.

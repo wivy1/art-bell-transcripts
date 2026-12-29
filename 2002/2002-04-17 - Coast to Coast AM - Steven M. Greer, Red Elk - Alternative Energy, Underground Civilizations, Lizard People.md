@@ -455,10 +455,10 @@ The stories that have gone, for example, with the second hole, which is allegedl
 I'm not the keeper of the tunnels for nothing.
 
 [01:11:07] Art Bell:  
-That's right. You're the keeper of the tunnels. How did the second story hit you? And do you think there might well be a second hole here in my state, sir?
+That's right. You're the keeper of the tunnels. How did the second story hit you? And do you think there might well be a second hole here in my state?
 
-[01:11:24] Red Elk:  
-Every time you find one, you find a pair. They're all over the world. Kind of we call them the nostrils of our mother.
+[01:11:23] Red Elk:  
+Sir, every time you find one, you find a pair. They're all over the world. Kind of we call them the nostrils of our mother.
 
 [01:11:34] Art Bell:  
 The nostrils of our mother.

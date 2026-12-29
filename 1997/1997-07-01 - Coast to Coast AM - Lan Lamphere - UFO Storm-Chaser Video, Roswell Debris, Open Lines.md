@@ -281,7 +281,13 @@ Yeah, well, this is one of the few times I've ever sitting here going expletive 
 I know. You mean Jim?
 
 [00:16:34] Caller 3 (John):  
-Jim Dilettoso, yeah. Uh huh. Bill's provided him with a copy, and of course he provides it to Tom King, and I sent a copy to Jack Kasher on Bill Hamilton's request.
+Jim Dilettoso, yeah.
+
+[00:16:35] Art Bell:  
+Uh-huh.
+
+[00:16:36] Caller 3 (John):  
+Bill's provided him with a copy, and of course he provides it to Tom King, and I sent a copy to Jack Kasher on Bill Hamilton's request.
 
 [00:16:45] Art Bell:  
 Well, I'm beginning to see a pattern here, a big pattern with what's seen on the 48 video, the 80 video, the kind of thing that Lan Lamphere talked about. You beginning to see a pattern yourself?
@@ -590,7 +596,19 @@ I think I get the picture. Thank you very much, eyelash bugs. I really don't wan
 Hi, Art. This is Kent from Ankeny, Iowa. I was just wondering. Any more information on Mel's hole? Have you ever heard anything more about it?
 
 [00:29:21] Art Bell:  
-Not particularly. And people ask me that all the time. Strange Universe reran the show on it here the other day. Yeah. And no, as far as I know, Mel is sipping martinis somewhere in Australia. Oh, I'll be having fun. Probably.
+Not particularly. And people ask me that all the time. Strange Universe reran the show on it here the other day.
+
+[00:29:29] Caller 7 (Kent):  
+Yeah.
+
+[00:29:29] Art Bell:  
+And no, as far as I know, Mel is sipping martinis somewhere in Australia.
+
+[00:29:35] Caller 7 (Kent):  
+Oh, probably having fun.
+
+[00:29:37] Art Bell:  
+Probably.
 
 [00:29:37] Caller 7 (Kent):  
 Well, I mean, I have no idea if you know it's true or not, but certainly it's possible. And the reason I say that is there's a town in Pennsylvania called Centralia, and back in '87, my grandfather died. Into our family, we went to Centralia, which was his boyhood hometown, and they had a sinkhole where they had dropped. I don't remember the exact number. I think it was two boxcars into the sinkhole.
@@ -976,10 +994,10 @@ Regarding Mel's hole, when you first, when you initially interviewed Mel, right?
 Well, I, sir, I certainly could have, but I promised Mel that I would not do that, and you know, a promise is a promise. I, without his permission, you know, we encountered that. I had all the media calling me, right? And I could have given Mel's number out, but I made a promise not to do that without his permission. And so I did.
 
 [00:51:58] Caller 13 (Arnie):  
-Well, since he's no longer to be seen or heard from, it wouldn't be kind of after the fact anyway.
+Well, since he's no longer to be seen or heard from, wouldn't it be kind of after the fact anyway? Would it? How could it hurt him?
 
 [00:52:08] Art Bell:  
-Would it? How could it hurt him? Well, what would? Well, yes, it could hurt him because if they had the phone number, they could at least find out who had that phone number then and identify him. And he didn't want to be identified. So I mean, it's like a promise is a promise. I, you know, a lot of times when you deal with people who've got strange or unusual stories-they don't want the exposure of the press rushing in. They don't want that. In fact, frankly, Mel came on my program with incredible hesitation. If you recall.
+Well, what would? Well, yes, it could hurt him because if they had the phone number, they could at least find out who had that phone number then and identify him. And he didn't want to be identified. So I mean, it's like a promise is a promise. I, you know, a lot of times when you deal with people who've got strange or unusual stories-they don't want the exposure of the press rushing in. They don't want that. In fact, frankly, Mel came on my program with incredible hesitation. If you recall.
 
 [00:52:43] Caller 13 (Arnie):  
 Well, at least he made it sound that way.

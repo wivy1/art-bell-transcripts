@@ -1367,13 +1367,19 @@ What does it mean?
 It's a child's game. You play in a small room. Somebody puts on a blindfold, yells Marco, and everybody else has to yell Polo, and then he's got to try to tag the person following their voice. And if he tags somebody, then they have to wear the blindfold.
 
 [02:32:42] Art Bell:  
-Why did you tell me all that?
+Why, why did you tell me all that? I-
 
 [02:32:43] Caller 8 (Mike):  
-From the ghost voices. Remember?
+From the ghost voices? Remember when, uh-
 
-[02:32:47] Art Bell:  
-Oh yes. Oh, Marco, that's right. From the electronic voice phenomena. Yes. Go ahead with Linda.
+[02:32:46] Art Bell:  
+Oh yes. Oh-
+
+[02:32:48] Caller 8 (Mike):  
+Marco Polo?
+
+[02:32:49] Art Bell:  
+Oh, that's right. From the electronic voice phenomena. Yes. Go ahead with Linda.
 
 [02:32:52] Caller 8 (Mike):  
 Okay. I have a question. In your book, "Glimpses of Other Realities: High Strangeness, Volume Two,"

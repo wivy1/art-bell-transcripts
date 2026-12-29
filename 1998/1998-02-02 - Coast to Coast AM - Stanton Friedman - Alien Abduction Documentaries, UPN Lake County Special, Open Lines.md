@@ -1142,13 +1142,31 @@ That's for sure.
 And they were insulted. They were insulted. On the one hand, it was said to be eight-millimeter home film, and on the other, we've got credits at the end showing the whole thing was acted, and we've got a presentation that suggests that it's a real presentation.
 
 [01:18:11] Stanton Friedman:  
-Oh yes, I understand. The sheriff's department up in Lake County, Minnesota, got loads of calls and knew nothing about this family.
+Oh yes, I understand. The sheriff's department up in Lake County, Minnesota, got loads of calls.
 
-[01:18:18] Art Bell:  
-Yes, of course. Incidentally, you know, even green grass in Minnesota in November-forget it.
+[01:18:16] Art Bell:  
+And knew nothing about this family.
+
+[01:18:18] Stanton Friedman:  
+Yes, of course.
+
+[01:18:20] Art Bell:  
+Incidentally-
+
+[01:18:20] Stanton Friedman:  
+And, you know, even green grass in Minnesota in November-forget it.
+
+[01:18:26] Art Bell:  
+Oh!
 
 [01:18:27] Stanton Friedman:  
-You won't see any here either. Yeah, there you go. The ground, but so you know, yeah, it was a bad deal. Could have been worse, believe it or not. That's why I want to do this, my documentary, and where it'll be clear what's going on, and that the phonies need not apply for space on the air. We are looking, though. I'm always looking for new witnesses, Roswell crash saucers, all the rest. One of the things that I found after the crash test dummies was that there were a lot of Air Force people who were upset. They were insulted, sure, by that explanation. As a matter of fact, I talked to Colonel Madson. He was one of the leaders of the project about dropping the crash test dummies from balloons, from ejection seats, and so forth. Back in the, I'd seen a little blurb in a newspaper article, so I called him and visited with him when I was down there. I made five trips to New Mexico this past year, there's a place called Roswell where something strange happened 50 years ago that I was the first to, as a civilian, to investigate. Anyway, I talked to him and he was adamant. Even though his pictures in the book, this is the book, Roswell Report Case Closed,
+You won't see any here either.
+
+[01:18:29] Art Bell:  
+Yeah, there you go.
+
+[01:18:30] Stanton Friedman:  
+See the ground, but so you know, yeah, it was a bad deal. Could have been worse, believe it or not. That's why I want to do this, my documentary, and where it'll be clear what's going on, and that the phonies need not apply for space on the air. We are looking, though. I'm always looking for new witnesses, Roswell crash saucers, all the rest. One of the things that I found after the crash test dummies was that there were a lot of Air Force people who were upset. They were insulted, sure, by that explanation. As a matter of fact, I talked to Colonel Madson. He was one of the leaders of the project about dropping the crash test dummies from balloons, from ejection seats, and so forth. Back in the, I'd seen a little blurb in a newspaper article, so I called him and visited with him when I was down there. I made five trips to New Mexico this past year, there's a place called Roswell where something strange happened 50 years ago that I was the first to, as a civilian, to investigate. Anyway, I talked to him and he was adamant. Even though his pictures in the book, this is the book, Roswell Report Case Closed,
 
 [01:19:47] Art Bell:  
 Right?
@@ -2066,10 +2084,10 @@ So I there were 100 hits, and I downloaded the first 10. And I got so mad becaus
 I know.
 
 [02:52:56] Stanton Friedman:  
-You know, it's like the slightest evidence to back them up. It's their 15 seconds of fame, I guess, on the internet. But so I can't consider it reliable, at least from that viewpoint.
+You know, it's like the slightest evidence to back them up. It's their 15 seconds of fame, I guess, on the internet. But so I can't consider it reliable, at least from that viewpoint. Now I'm not saying-
 
-[02:53:07] Art Bell:  
-Now I'm not. What is your view on the internet? There are a variety of takes on the internet. One is that the internet is actually slowing our growth, our process as a civilization because it is coming worldwide. The top ten ideas prevail worldwide. Innovation suffers.
+[02:53:08] Art Bell:  
+What is your view on the internet? There are a variety of takes on the internet. One is that the internet is actually slowing our growth, our process as a civilization because it is coming worldwide. The top ten ideas prevail worldwide. Innovation suffers.
 
 [02:53:33] Stanton Friedman:  
 Well, I tend to go along with that. The internet it bothers me something because it's in print or on television, and it seems to me, you know, there are things called libraries where you can do in-depth investigation. There are things called journals where you know anyway communicate cheaply and certainly better than the post office if the other person happens to have a computer. But I notice that one of the things that bothers me is I get stuff. I don't know who it's from. You know, no address, no phone number, no background, no stationery. That kind of bothers me. I'd like to know, and I'd like more direct communication. If somebody wants to call me, you know, but because the internet is cheap, you know, you pay a certain fee. Period. I get stuff that isn't well thought out.

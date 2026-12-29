@@ -258,7 +258,7 @@ Okay. Now, the earth itself is comprised of about 98% silica. So the earth itsel
 Through the- well, you're suggesting it would be an efficient-
 
 [00:25:43] J.W. McGinnis:  
-Oh, it would. It would be superconducting.
+Oh, it would. It would be superconductive.
 
 [00:25:47] Art Bell:  
 How can you demonstrate that?
@@ -363,7 +363,13 @@ And then what?
 Well, it completes a circuit. We have a negative charge coming from the ground plane, and we have a positive charge coming from outer space.
 
 [00:30:50] Art Bell:  
-From a ground plane, you mean the Earth, or do you mean right? Simply the Earth or a ground?
+From a ground plane, you mean the Earth, or do you mean-
+
+[00:30:54] J.W. McGinnis:  
+Right.
+
+[00:30:56] Art Bell:  
+Simply the Earth or a ground, some sort of ground?
 
 [00:30:58] J.W. McGinnis:  
 No, simply the Earth is what would be used under his original concept. He was to have one of these magnifying transmitters, variously at about every 50 miles. They would be effective in a 25-mile radius.
@@ -910,7 +916,7 @@ But this thing was published before NASA had a chance to cover their tracks, but
 You mean, are you saying the photographs that caused the controversy?
 
 [01:09:17] J.W. McGinnis:  
-Well, one of them looked like a tracked vehicle had gone up and through this one crater that was there. There were other figures there that could have been, and as I could have been, areas where people had shelter, Quonset huts, or some other type of building-
+Well, one of them looked like a tracked vehicle had gone up and through this one crater that was there. There were other figures there that could have been, and I say could have been, areas where people had shelter, Quonset huts, or some other type of building-
 
 [01:09:37] Art Bell:  
 Buildings, indeed.

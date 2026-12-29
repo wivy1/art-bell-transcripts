@@ -385,7 +385,13 @@ It's ongoing. It's been going on for 10 years, intensely, probably about fifteen
 You had an NDE, right?
 
 [00:44:33] James Gilliland:  
-Yeah. Yes. That seemed to open the door for these contacts, and after the near-death experience, there's about probably 30 years of intense training, meditation techniques, and training with yogis and lamas, and a lot of intersensitivity training classes and ministerial classes as well.
+Yeah.
+
+[00:44:33] Art Bell:  
+Near death.
+
+[00:44:34] James Gilliland:  
+Yes. That seemed to open the door for these contacts, and after the near-death experience, there's about probably 30 years of intense training, meditation techniques, and training with yogis and lamas, and a lot of intersensitivity training classes and ministerial classes as well.
 
 [00:44:53] Art Bell:  
 Okay. What is it that's going on in the history of our planet right now, and as far as mortals are concerned, it's a long history that is bringing it to what you believe to be a peak and disclosure, as you put it, from the sky?
@@ -466,10 +472,22 @@ That is true.
 And so you know they've made it pretty clear that they're not going to allow us to have any kind of an exchange. So it's kind of for naught. All these you know Star Wars and defense programs and everything else is just money down the toilet that we should be putting towards our infrastructure and you know cleaning up you know the Katrina mess there, and you know rebuilding levees and things of that nature. It's we have no business spending trillions of dollars right now on these other projects when we have a big mess at home to take care of.
 
 [00:52:44] Art Bell:  
-Well, again, governments are what they are. They act in the larger national interest.
+Well, again, governments are what they are.
+
+[00:52:50] James Gilliland:  
+Yeah.
+
+[00:52:50] Art Bell:  
+They act in the larger national interest.
 
 [00:52:54] James Gilliland:  
-Mm-hmm. It's like going lion hunting with a pea shooter. You know it's like you know it's wiser not to you know take your pea shooter out and antagonize the lion. And that's kind of what we're doing because some of these beings are millions, if not billions, of years ahead of us.
+Mm-hmm.
+
+[00:52:55] Art Bell:  
+They think.
+
+[00:52:55] James Gilliland:  
+It's like going lion hunting with a pea shooter. You know it's like you know it's wiser not to you know take your pea shooter out and antagonize the lion. And that's kind of what we're doing because some of these beings are millions, if not billions, of years ahead of us.
 
 [00:53:14] Art Bell:  
 Okay, let's try this one, James. Look, everything says that with physics as we know it, there is no way that they could travel to us from wherever they might be coming from. They just couldn't; there wouldn't be enough time to get here with traditional physics. So, how are they doing it?
@@ -1078,7 +1096,7 @@ I think the downside is a lot of ignorance would fall on its face.
 Well, that's not that's certainly not a downside from ufology's point of view.
 
 [01:45:44] James Gilliland:  
-Yeah. Well, the downside that a lot of newscasters would have egg on their face, and a lot of military people would go, "Damn! Now we have to tell them the truth."
+Yeah. Well, the downside that a lot of newscasters would have egg on their face, and a lot of military people would go, "Damn! Now we've got to tell, now we have to tell them the truth."
 
 [01:45:57] Art Bell:  
 That would be if our government has been hiding all of this, and in fact, if at any point the government cooperated with them and allowed them to take, you know, citizens, randomly and experiment on them, the repercussions of that would be politically horrible, James. Just absolutely horrible.

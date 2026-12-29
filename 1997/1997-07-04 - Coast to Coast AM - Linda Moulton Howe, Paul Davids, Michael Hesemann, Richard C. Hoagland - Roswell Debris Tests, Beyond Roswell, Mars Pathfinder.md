@@ -626,10 +626,10 @@ Exactly, well, there is one thing bad about it, Michael. The media uses it.
 Of course, that's true. I mean, it's nice the families have fun. Nothing bad about this. But the impression, the message given to the people is that here we have you know nuts and lunatics of the world unite, and that that Roswell, New Mexico, became a big mental institution. So this is the bad thing about it. But I mean, as I say, in Europe, discussion is just more academic, but the media, the European media, are as naughty as the American media are, and as unfair. Unfortunately, they're even manipulating their own news.
 
 [01:16:43] Art Bell:  
-Well, all right. Let me ask you this. Your own question a minute ago. You said everybody wants to know why they're here. I do too. And if they really are here, why we're getting this slow time capsule release sightings proof? Why not just land and meet us?
+Well, all right. Let me ask you this. Your own question a minute ago. You said everybody wants to know why they're here. I do too. And if they really are here, why we're getting this slow time capsule release sightings proof? Why not just land and meet us? Well, that's too many questions. Let me start with -
 
-[01:17:15] Michael Hesemann:  
-That's too many questions. Let me start. Governments are afraid to lose control. If there is a higher authority, somebody so far beyond in everything, not only in technology and everything, who will still believe that our scientists, our priests, our politicians are really the ones who have everything under control?
+[01:17:17] Michael Hesemann:  
+Governments are afraid to lose control. If there is a higher authority, somebody so far beyond in everything, not only in technology and everything, who will still believe that our scientists, our priests, our politicians are really the ones who have everything under control?
 
 [01:17:38] Art Bell:  
 Well, you're giving me the reason for the cover-up now.

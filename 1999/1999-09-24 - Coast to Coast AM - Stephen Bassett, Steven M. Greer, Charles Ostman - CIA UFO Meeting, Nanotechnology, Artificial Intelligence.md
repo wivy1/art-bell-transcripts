@@ -1268,7 +1268,13 @@ That's right.
 This represents an extraordinarily complex ethical issue, which I couldn't even begin to try to answer myself. But I do know that the tools that make that possible are very much within reach. In fact, there's a conference coming up, which one of my friends will be at, which I won't name. But about a month from now, you're going to have a bunch of biophysicists from around the world talking specifically about what part of the cell, what particular physiology, et cetera, and what proteomic compounds might suspend or in some way change the pathology of aging. And this is seen as a science, like any other science. To me, what this represents, as I was saying earlier, is an evolutionary threshold. We are being challenged, and I tend to view evolution as a trauma-induced process. What I mean by that is, if one were to devise a series of models, and this has been done by the way, a lot of the folks in the artificial life community do this now with very large-scale computer simulations. They'll take two different ecosystems, model them, and say, okay, here's one system where there's not that much challenge, it's a very nice, pleasant environment. The organism, the system in general, tends to atrophy, stays the same. It doesn't really do much except do the same thing over and over. In a different situation, however, if trauma is introduced and the trauma cycles over a certain periodicity and amplitude to not really kill the organism but simply to challenge it will, as an operational xenomorph, reorganize itself to become more robust and therefore continue to evolve into a more substantial form.
 
 [02:08:33] Art Bell:  
-All right. Well, you look. You're the ying. I'm the yang. Yeah. Their work. I know the work they're doing on stopping aging, even reversing it. I know about that. But you know what? There are a lot of world leaders who have openly suggested that the 6 billion people on the planet right now should be reduced to about 2 billion.
+All right. Well, you look. You're the ying. I'm the yang. Yeah. Their work. I know the work they're doing on stopping aging, even reversing it. I know about that. But you know what?
+
+[02:08:43] Charles Ostman:  
+Hmm.
+
+[02:08:44] Art Bell:  
+There are a lot of world leaders who have openly suggested that the 6 billion people on the planet right now should be reduced to about 2 billion.
 
 [02:08:52] Charles Ostman:  
 Oh, I listen. I'm very much the Paul Ehrlich mindset. I understand this very, very well as a person who is particularly focused on ecological concerns. And I've been in Brazil several times. I've seen firsthand how things can go when they're not managed correctly.
@@ -1400,13 +1406,25 @@ Actually, that's already being done.
 I understand that, but do you have any idea how unhappy De Beers would be?
 
 [02:15:22] Charles Ostman:  
-Well, De Beers is already unhappy, and I'll tell you why. Why? Because if all the diamonds were dumped into the marketplace today, they'd be worth beach sand. Just as an economic
+Well, De Beers is already unhappy, and I'll tell you why.
+
+[02:15:26] Art Bell:  
+Why?
+
+[02:15:26] Charles Ostman:  
+Because if all the diamonds were dumped into the marketplace today,
+
+[02:15:29] Art Bell:  
+Yeah.
+
+[02:15:29] Charles Ostman:  
+They'd be worth beach sand. Just as an economic system
 
 [02:15:32] Art Bell:  
 Well, that's right. And so De Beers keeps control of the marketplace.
 
 [02:15:36] Charles Ostman:  
-Sure do.
+They sure do.
 
 [02:15:36] Art Bell:  
 Yeah, that's right. So if we've got our little coal into diamond machine, oh, De Beers is just going to hate that.
@@ -1633,7 +1651,13 @@ Yeah, I do too. You're talking about the 60 and 80 carbon.
 Well, actually, yeah, and it goes far beyond. There's a whole flavor of these, and just for the audience, the numbers relate to the number of carbon atoms that are geometrically arranged in these various patterns.
 
 [02:33:20] Caller 3:  
-Yeah, but that's not really my question. I'm sorry. That's all right. I appreciate you being here. But yeah, my question is is really you know you've talked about the pp. What do you call it? Fifty three.
+Yeah, but that's not really my question.
+
+[02:33:23] Charles Ostman:  
+I'm sorry.
+
+[02:33:24] Caller 3:  
+That's all right. I appreciate you being here. But yeah, my question is is really you know you've talked about the pp. What do you call it? Fifty three.
 
 [02:33:32] Charles Ostman:  
 Yes, the protein fifty three exactly.
@@ -2337,7 +2361,4 @@ All right. Listen, fire it off. I'm out of time. My show's over. Tell everybody 
 Good night, all.
 
 [03:18:21] Art Bell:  
-Yeah, that's the way to do it. Thank you. Sorry, I've got to live by the clock. So, thirty-eight thirty.
-
-[03:18:36] Art Bell:  
-Good night.
+Yeah, that's the way to do it. Thank you. Sorry, I've got to live by the clock. So, thirty-eight thirty in a few minutes, maybe ten minutes, and then seventy-two sixteen or the closest thing to it. See you on there, or next week. Good night.

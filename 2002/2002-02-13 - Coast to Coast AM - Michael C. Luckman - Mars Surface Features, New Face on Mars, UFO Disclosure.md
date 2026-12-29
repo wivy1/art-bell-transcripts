@@ -581,7 +581,13 @@ Yeah.
 Oh my God! All right. Well, give me the short version.
 
 [00:36:46] Caller 8:  
-Well, the short version is, I guess I went to a doctor's office and they operated on me for a broken nose. Right. And I didn't like what the surgeon had done. He had done a lot of extra work that had caused me a lot of problems: headaches and nose bleeding. And
+Well, the short version is, I guess I went to a doctor's office and they operated on me for a broken nose.
+
+[00:36:54] Art Bell:  
+Right.
+
+[00:36:55] Caller 8:  
+And I didn't like what the surgeon had done. He had done a lot of extra work that had caused me a lot of problems: headaches and nose bleeding. And
 
 [00:37:04] Art Bell:  
 Right.
@@ -1099,7 +1105,19 @@ At what resolution are we?
 I'm not sure at what resolution. The I had asked Tom Van Flandern, by the way, today about whether this could be whether NASA could take more pictures of this. And unfortunately, with the current camera that they're using on the Mars Odyssey mission, they're set up with thermal imaging equipment, which is supposed to shoot in mid March, approximately the original face, and that should tell us a lot about the original face, and could answer the entire question as to whether it's artificial or not.
 
 [01:07:21] Art Bell:  
-All right, we were talking about polls a minute ago. Yeah. For a long time, the American public didn't want really a damn thing to do with going to Mars. It was going to cost a whole lot of money. Now, all of a sudden, those numbers do appear to be changing in favor of a manned mission to Mars. Yeah. Now, have we been getting slow release information designed to do exactly that and build us toward, you know, a consensus to? By God, we've got to get to Mars. Do you believe that's been going on?
+All right, we were talking about polls a minute ago.
+
+[01:07:24] Michael C. Luckman:  
+Yeah.
+
+[01:07:25] Art Bell:  
+For a long time, the American public didn't want really a damn thing to do with going to Mars. It was going to cost a whole lot of money. Now, all of a sudden, those numbers do appear to be changing in favor of a manned mission to Mars.
+
+[01:07:37] Michael C. Luckman:  
+Yeah.
+
+[01:07:37] Art Bell:  
+Now, have we been getting slow release information designed to do exactly that and build us toward, you know, a consensus to? By God, we've got to get to Mars. Do you believe that's been going on?
 
 [01:07:53] Michael C. Luckman:  
 Yeah, I think so. I think so. I don't think that all these pictures necessarily would be available to us. Obviously, when they dumped 65,000 pictures out, they knew that it would be pored over by people like you and me and so many other scientists, astronomers, and whatnot. And so they allowed them out. I think that that says quite a lot right there. There is also a very much a I would say a political effect.
@@ -1231,7 +1249,13 @@ Well, let me respond as Joan might have. I know Joan. I met her in Los Angeles. 
 Yeah, well, probably because we're not ready. We're not ready to deal with them, and it's sort of evidenced by the fact that she, you know, disinvited me. I think people are just afraid to deal with it. Some people are not. Listeners to your show, and them mostly are not.
 
 [01:15:53] Art Bell:  
-I'm not even a little afraid of it. I deal with it all the time. You are. You are convinced they are here, and you believe that we have not yet been officially contacted because we're not ready. Is that correct?
+I'm not even a little afraid of it.
+
+[01:15:56] Michael C. Luckman:  
+Right.
+
+[01:15:56] Art Bell:  
+I deal with it all the time. You are. You are convinced they are here, and you believe that we have not yet been officially contacted because we're not ready. Is that correct?
 
 [01:16:09] Michael C. Luckman:  
 That's correct. But you know what would be very interesting, Art. I don't know if you're open to this, but let me just throw it out.
@@ -1599,7 +1623,13 @@ Kind of normal, yes. Now we are presently. It seems that our government, Michael
 Yeah.
 
 [01:42:31] Art Bell:  
-Now you know, I've had Steven Greer on the show a lot of times. You referenced him earlier. Yeah. He has deep reservations about doing that. What about you?
+Now you know, I've had Steven Greer on the show a lot of times. You referenced him earlier.
+
+[01:42:35] Michael C. Luckman:  
+Yeah.
+
+[01:42:36] Art Bell:  
+He has deep reservations about doing that. What about you?
 
 [01:42:40] Michael C. Luckman:  
 I absolutely do. Also, you know, it. I definitely feel it's there for. There are various reasons why we would, the government would put the these weapons in space. But I think that definitely UFOs is one of the main reasons. And I think it's no way to roll out the welcome mat, so to speak. On the other hand,
@@ -2270,7 +2300,13 @@ But it may be, as I said earlier, that Earth represents a rather prime hunk of r
 Yeah, you're saying that they're just watching and waiting for that moment.
 
 [02:18:56] Art Bell:  
-I'm saying that's a possibility. Yeah. I'm saying that's got to be considered along with the warm fuzzy. Here we are. Now you're going to be a planet of one. You will war no more. Here's some wonderful technology for you. We are your friends. Prepare to join the galactic empire. That's one possibility, but there's another possibility. The one I describe. East of the Rockies, you're on the air with Michael C. Luckman. Hello. Hello. Going once.
+I'm saying that's a possibility.
+
+[02:18:58] Michael C. Luckman:  
+Yeah.
+
+[02:18:58] Art Bell:  
+I'm saying that's got to be considered along with the warm fuzzy. Here we are. Now you're going to be a planet of one. You will war no more. Here's some wonderful technology for you. We are your friends. Prepare to join the galactic empire. That's one possibility, but there's another possibility. The one I describe. East of the Rockies, you're on the air with Michael C. Luckman. Hello. Hello. Going once.
 
 [02:19:24] Caller 12:  
 Yes.

@@ -646,7 +646,13 @@ Oh, it's wonderful.
 Out of Spain?
 
 [01:24:49] Art Bell:  
-Absolutely wonderful. Full size, the real McCoy. Yeah. And I also have it engraved. It's absolutely- What'd they do, take it away from you?
+Absolutely wonderful. Full size, the real McCoy.
+
+[01:24:53] Stan Deyo:  
+Yeah.
+
+[01:24:53] Art Bell:  
+And I also have it engraved. It's absolutely- What'd they do, take it away from you?
 
 [01:24:57] Stan Deyo:  
 Well, I said to him, "I suppose that's not legal." And he says, "Are the edges sharpened or just the point?"

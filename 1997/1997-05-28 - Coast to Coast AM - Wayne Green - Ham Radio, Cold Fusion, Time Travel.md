@@ -68,7 +68,13 @@ And but instead, I chose to go in a different direction. I said, "No, I don't wa
 DXpeditions could be more fun. I mean, packing up and going out into the middle of Christmas Island or someplace like that.
 
 [00:06:15] Wayne Green:  
-Right. Well, I've done that. I started back in 1958 with my first trip to Navassa, which is a tiny American-owned island down in the Caribbean between Haiti and Jamaica, and it's a fascinating island. It's about 1 by 3 miles. It has no beaches. It has cliffs all the way around, 100-foot cliffs, and you have to climb up a steel rope ladder to get on the island. And of course, six of us hams chartered a boat out of Nassau and sailed down there. And then along the way, we ran into a storm, a very heavy storm, and we almost got killed a couple of times. Which talk about adventure! But eventually, we got to the island, and then operated as a ham, and we operated our ham rigs there. And of course, we dropped some of the stuff into the water as we were loading it onto the island. And I brought along my scuba gear, so I had to go down and salvage all of the parts from about 100 feet down. And so, anyway, that was adventure.
+Right. Well, I've done that. I started back in 1958 with my first trip to Navassa, which is a tiny American-owned island down in the Caribbean between Haiti and Jamaica, and it's a fascinating island. It's about 1 by 3 miles. It has no beaches. It has cliffs all the way around, 100-foot cliffs,
+
+[00:06:37] Art Bell:  
+Wow.
+
+[00:06:38] Wayne Green:  
+and you have to climb up a steel rope ladder to get on the island. And of course, six of us hams chartered a boat out of Nassau and sailed down there. And then along the way, we ran into a storm, a very heavy storm, and we almost got killed a couple of times. Which talk about adventure! But eventually, we got to the island, and then operated as a ham, and we operated our ham rigs there. And of course, we dropped some of the stuff into the water as we were loading it onto the island. And I brought along my scuba gear, so I had to go down and salvage all of the parts from about 100 feet down. And so, anyway, that was adventure.
 
 [00:07:28] Art Bell:  
 Adventure. Wayne, on behalf of hams out there, I want to ask you a question. I'm a ham operator, have been since I was real small, and I'm quite devoted. Actually, I've got a new rig, by the way. Boy, do I love it too! It's a Yaesu 1000 MP. Really like that rig. Yeah, yeah. But you know what?
@@ -146,7 +152,13 @@ Well, they can get the idea of how excited we are about it.
 What is the?
 
 [00:10:36] Wayne Green:  
-And you know, I'm into this almost 60 years now. I'm still excited.
+And you know, I'm into this almost 60 years now.
+
+[00:10:39] Art Bell:  
+Yep.
+
+[00:10:39] Wayne Green:  
+I'm still excited.
 
 [00:10:40] Art Bell:  
 What's the best path in for a young person now?
@@ -317,7 +329,25 @@ No.
 Oh, you saw one recently?
 
 [00:18:08] Art Bell:  
-Yeah, about two days ago. Okay. And it was really weird. A military jet was traveling from the east southeast toward the west northwest, and it was laying down a big twin contrail. And I thought it was interesting because I thought it might be some kind of launch. It was gaining altitude at such a clip, and I couldn't make out what was, you know, at the end of the contrail. So I went in and got my binoculars, and I looked at this thing, and I could make out the fact that it was a military jet. That's cool. So my wife said, "But wait a minute, what's that?" And looking back down the contrail, here's this silvery, glowing disc, following not in but next to the contrail, and it followed it for a while, and we stood there dumbfounded, then it stopped dead where it remained for about two minutes, just sitting there, glowing, and then it took off to the south, but mostly up in altitude, until it became a dot and then finally disappeared from human vision.
+Yeah, about two days ago. Okay. And it was really weird. A military jet was traveling from the east southeast toward the west northwest,
+
+[00:18:21] Wayne Green:  
+Mm-hmm.
+
+[00:18:21] Art Bell:  
+and it was laying down a big twin contrail.
+
+[00:18:24] Wayne Green:  
+Mm-hmm.
+
+[00:18:25] Art Bell:  
+And I thought it was interesting because I thought it might be some kind of launch. It was gaining altitude at such a clip, and I couldn't make out what was, you know, at the end of the contrail. So I went in and got my binoculars, and I looked at this thing, and I could make out the fact that it was a military jet. That's cool. So my wife said, "But wait a minute, what's that?" And looking back down the contrail, here's this silvery, glowing disc, following not in but next to the contrail,
+
+[00:18:55] Wayne Green:  
+Mm-hmm.
+
+[00:18:56] Art Bell:  
+and it followed it for a while, and we stood there dumbfounded, then it stopped dead where it remained for about two minutes, just sitting there, glowing, and then it took off to the south, but mostly up in altitude, until it became a dot and then finally disappeared from human vision.
 
 [00:19:13] Wayne Green:  
 Sure.
@@ -608,7 +638,25 @@ All right, let's say that we are keeping this secret. That the implication clear
 Exactly. Well, what an embarrassment to have killed the most famous woman in the world.
 
 [00:37:14] Art Bell:  
-Well, that's true. That's true. So she was what then executed as a spy by the Japanese?
+Well, that's true. That's true. So she was what then executed
+
+[00:37:22] Wayne Green:  
+Mm-hmm.
+
+[00:37:22] Art Bell:  
+as a
+
+[00:37:23] Wayne Green:  
+Yeah.
+
+[00:37:23] Art Bell:  
+spy
+
+[00:37:24] Wayne Green:  
+Yeah.
+
+[00:37:24] Art Bell:  
+by the Japanese?
 
 [00:37:25] Wayne Green:  
 Yep. On Saipan.
@@ -1413,8 +1461,14 @@ I have a feeling that if that you probably want to do the same thing I do, and t
 [01:24:42] Art Bell:  
 Well, I think you would too, but it's still anecdotal.
 
-[01:24:45] Wayne Green:  
-And again, well, that's why I am pushing so hard to get some research laboratories to test this. But just as the laboratories have, you know, other than this NASA one that I just mentioned, have refused to test cold fusion.
+[01:24:46] Wayne Green:  
+Mm-hmm.
+
+[01:24:46] Art Bell:  
+And again-
+
+[01:24:49] Wayne Green:  
+Well, that's why I am pushing so hard to get some research laboratories to test this. But just as the laboratories have, you know, other than this NASA one that I just mentioned, have refused to test cold fusion.
 
 [01:25:03] Art Bell:  
 Oh, I'm glad you mentioned that because listen to this now. React to this and tell me if it's true or not. Art, the sixth international cold fusion conference held in Japan, well supported by Japanese organizations, failed at three advanced experiments carried out. All gave no indications of cold fusion. Japanese government funding for cold fusion is now being wound down. Despite this summary, speakers gave encouragement to cold fusion, but the fact is they are. He says they are now winding the funding for this down in Japan.
@@ -1803,10 +1857,10 @@ He makes a good case, and frankly, his advice is very much the same.
 Right.
 
 [01:45:51] Art Bell:  
-And he claims that people have been reduced to undetectable levels and so forth and so on by virtually doing the things that you've talked about here or Mr. Beck has of the electrifier itself.
+And he claims that people have been reduced to undetectable levels and so forth and so on by virtually doing the things that you've talked about here or Mr. Beck has, short of the electrifier itself.
 
-[01:46:05] Wayne Green:  
-Well, it certainly isn't going to hurt to stop putting poisons into your body.
+[01:46:06] Wayne Green:  
+Mm-hmm. Well, it certainly isn't going to hurt to stop putting poisons into your body.
 
 [01:46:10] Art Bell:  
 I agree.
@@ -3968,10 +4022,19 @@ Yeah, I heard one. It also is pointed out that wisdom teeth being extracted is a
 Right. I've had all that done.
 
 [03:09:51] Caller 14:  
-This is really a critical problem. People need to know that George Meinig wrote this book. Is not some radical endodontist. He was the president of the National Association of Endodontists. He was the president of their national organization. This guy knows the subject. And one other person, I think, Wayne, if you get a chance to contact, because the another person doing incredible work in alternative healing, that he is he's not getting much credit is a Dr. Dean Howell in Everett, Washington. If you get a chance, make sure you give him a call, because what this guy is doing is just groundbreaking stuff. He's helping a tremendous amount of people, and because he is bucking the system and not using any drugs or surgery. He's not getting much recognition.
+This is really a critical problem. People need to know that George Meinig wrote this book. Is not some radical endodontist. He was the president of the National Association of Endodontists. He was the president of their national organization. This guy knows the subject. And one other person, I think, Wayne, if you get a chance to contact, because the another person doing incredible work in alternative healing, that he is he's not getting much credit is a Dr. Dean Howell in Everett, Washington. If you get a chance, make sure you give him a call, because what this guy is doing is just groundbreaking stuff. He's helping a tremendous amount of people, and because he is bucking the system and not using any drugs or surgery. He's not getting much recognition, but-
 
 [03:10:43] Art Bell:  
-May I ask you a question, please? What's wrong with getting your wisdom teeth pulled?
+May I ask you a question, please?
+
+[03:10:45] Caller 14:  
+Sure.
+
+[03:10:45] Wayne Green:  
+Yeah.
+
+[03:10:45] Art Bell:  
+What's wrong with getting your wisdom teeth pulled?
 
 [03:10:47] Caller 14:  
 Well, the problem, as Meinig points out in the book, is now it's okay to get them pulled, but the problem is getting them pulled so that the infection at the bottom where they're being extracted, all the poison is removed. And if they're not done the proper way, the way Meinig suggests in his book, and how only certain dentists in the country in which Meinig has trained know how to do the procedure, then the poison is still in there. And similar to the problem with wisdom teeth, I mean, with root canals, we'll have with wisdom teeth. And I know it's bad news because I've had wisdom teeth myself. I mean root canals. I keep mixing those up, and it's pretty distressing when you've spent so much money to have it done in the first place, and then you read my next book and you will be horrified.

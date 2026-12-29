@@ -1952,7 +1952,13 @@ I mean, like hundreds of them.
 I would say what I could count was probably between 50 and 100.
 
 [02:07:22] Art Bell:  
-Hold on a sec. All right, we're. Yeah. By the way, Ian Gomm, who sings this song, sent me an email the other day. Maybe we'll have him on. I'm Art Bell.
+Hold on a sec. All right, we're.
+
+[02:07:24] Caller 16 (Debra):  
+Yeah.
+
+[02:07:24] Art Bell:  
+By the way, Ian Gomm, who sings this song, sent me an email the other day. Maybe we'll have him on. I'm Art Bell.
 
 [02:07:37] Art Bell:  
 All the way from Great Britain. I just kind of like the words. This thing. A frequent worry I have is the following: I know that a lot of you think that a lot of what we talk about is crazy stuff, and it is. You know, it really is. The problem with it is that a lot of what we've talked about on this program, while initially people label, you know, label it as crazy, a year, a two, or three years down line, proves to be exactly what's going on. It's just that you hear such a leading edge here that it sounds implausible, impossible, even silly or laughable. But then, in two or three years, we're all talking about it. That's the problem. You know, when you chuckle and laugh and say, "Whoa, crazy stuff on that program! Crazy today, true tomorrow." You're back on the air again, up in Washington, and so you see, I've been getting all these emails and all these contacts about dying birds, and so then hearing about feathers, black and white feathers dropping from the air out of nowhere, that's a troublesome, troublesome thing for me.

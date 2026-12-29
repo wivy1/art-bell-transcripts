@@ -722,7 +722,7 @@ Well, you know, I would think after the show you would have been almost a hero i
 Not every basically not everybody is like, oh, he's the nutcase that built the time machine, so.
 
 [00:45:11] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [00:45:12] Michael Marcum:  
 So.
@@ -2537,8 +2537,14 @@ Not to mention his family.
 [02:30:51] Michael Marcum:  
 Yeah.
 
-[02:30:51] Art Bell:  
-Yeah. Yeah. My family. Hold on, caller. Hold on. We're getting an answer. Go ahead, Mike.
+[02:30:51] Caller 15 (Ryan):  
+Yeah.
+
+[02:30:52] Michael Marcum:  
+Yeah, I mean, yeah, my family thought-
+
+[02:30:53] Art Bell:  
+Hold on, caller. Hold on. We're getting an answer. Go ahead, Mike.
 
 [02:30:57] Michael Marcum:  
 Yeah. Well, my family thought basically thought I more or less vaporized myself. And as far as everybody, that's why actually when I went basically when I went back there, that's why I ended up that was one of the first things I did was do a search of myself and see if I can find the. Like I said, missing persons reports.

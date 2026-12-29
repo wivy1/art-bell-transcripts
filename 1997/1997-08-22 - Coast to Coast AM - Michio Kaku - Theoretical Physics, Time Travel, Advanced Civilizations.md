@@ -122,7 +122,13 @@ Really?
 But I thought Contact at least was a serious attempt to try to tell people that wormholes are in fact subjects of very serious scientific work by the world's leading physicists. I myself work in wormholes and things like that.
 
 [00:22:52] Art Bell:  
-Would theoretically such a machine be possible?
+Would, theoretically,
+
+[00:22:54] Michio Kaku:  
+Mm-hmm.
+
+[00:22:54] Art Bell:  
+Such a- such a machine be possible?
 
 [00:22:57] Michio Kaku:  
 Yes. However, the catch, and this is where I would disagree with how Carl Sagan treated it in his book. We told Carl Sagan when he first approached us physicists about the concept of opening up a hole in space that the energy necessary to harness this is ten to the 19 billion electron volts. That's 1 quadrillion times greater than the super collider, which Congress canceled, which was to be built outside Dallas, Texas. It was supposed to be the biggest scientific machine ever built in history, bigger than the-

@@ -1324,7 +1324,13 @@ Yeah, my name is Casey, and I'm calling from Albuquerque, New Mexico.
 Yes, Casey.
 
 [02:38:34] Caller 15 (Casey):  
-In December 8th, 2002, I was in a very horrible car accident. We smashed through a couple of brick walls and ran into a truck, and I received a bunch of lacerations, mostly on my head from the broken glass. And the next thing I know, I'm hovering over the scene of the crash. Right. And I felt myself being pulled up, like as reverse gravity, and I began traveling at tremendous speeds through a cloud of like white, a white area. And what's really weird is I felt really powerful when I was traveling, and the next thing I know, I was sucked back into my body in the hospital room, and that's when I woke. And they were feeding me, you know, plasma and everything to get the blood back in my body.
+In December 8th, 2002, I was in a very horrible car accident. We smashed through a couple of brick walls and ran into a truck, and I received a bunch of lacerations, mostly on my head from the broken glass. And the next thing I know, I'm hovering over the scene of the crash.
+
+[02:38:56] Art Bell:  
+Right.
+
+[02:38:57] Caller 15 (Casey):  
+And I felt myself being pulled up, like as reverse gravity, and I began traveling at tremendous speeds through a cloud of like white, a white area. And what's really weird is I felt really powerful when I was traveling, and the next thing I know, I was sucked back into my body in the hospital room, and that's when I woke. And they were feeding me, you know, plasma and everything to get the blood back in my body.
 
 [02:39:31] Art Bell:  
 Okay, so it's like you were going up one minute and powerful and flying through the white light, and then the next thing you know, boom, you're back into the hospital.

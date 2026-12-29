@@ -349,7 +349,13 @@ I don't know. I don't think that's really the goal here. I think women, once the
 Yeah, but if they didn't reunite, look, you know, they didn't do- if they didn't do it your way, Rosalie, by a little thigh and a little cleavage and whatever else, and then competent work. But if they did it instead the way men do it, and that is by leaving dead business bodies behind, they're harder, cruder, and make terrible bosses.
 
 [00:51:28] Rosalie Osias:  
-Well, that's what most people say. I don't know. Maybe people are just not used to dealing with a woman. I do believe though that women have to be harder than men. I look. I'm. I guess I'm a little bit harder. I'm more demanding of people that work for me than perhaps my male counterpart, because my clients expect a higher standard from me than my male counterparts, or they would go there. And so, if I'm going to produce a higher quality of work, then I need to get that from the people who work for me as well. And so, perhaps I may be tougher. I mean, you know, as much thigh and cleavage as I show, at the end of the day, I still need very high quality work. And I think both men and women have a hard time working. But those women that finally do reach it, those women do have to maintain a certain standard, and they think, I don't know, but in my case, I am very demanding, and I know what's expected, and I want to keep that clientele. But you know, men are different in the sense that if you're demanding and you critique, they will close their ears. They may not like it. They may whisper a lot of things under their breath, but they like the money. They know where they are. They know why they're there. They know where they're going. There's a reason they're there, and they move on. Women don't. They take it personally, and obviously, you took it personally also. When the female boss yelled at you.
+Well, that's what most people say. I don't know. Maybe people are just not used to dealing with a woman. I do believe though that women have to be harder than men. I look. I'm. I guess I'm a little bit harder. I'm more demanding of people that work for me than perhaps my male counterpart, because my clients expect a higher standard from me than my male counterparts, or they would go there. And so, if I'm going to produce a higher quality of work, then I need to get that from the people who work for me as well. And so, perhaps I may be tougher. I mean, you know, as much thigh and cleavage as I show, at the end of the day, I still need very high quality work. And I think both men and women have a hard time working. But those women that finally do reach it, those women do have to maintain a certain standard, and-
+
+[00:52:29] Art Bell:  
+Sure.
+
+[00:52:30] Rosalie Osias:  
+They think, I don't know, but in my case, I am very demanding, and I know what's expected, and I want to keep that clientele. But you know, men are different in the sense that if you're demanding and you critique, they will close their ears. They may not like it. They may whisper a lot of things under their breath, but they like the money. They know where they are. They know why they're there. They know where they're going. There's a reason they're there, and they move on. Women don't. They take it personally, and obviously, you took it personally also. When the female boss yelled at you.
 
 [00:53:10] Art Bell:  
 Oh, yeah. Look, I was just making a very general observation. Men, when they deal with each other at a business level, I'm not saying they don't get into big fights, and there are not big conflicts. But it is not as strident and as mean spirited as the woman who has made it in the man's world-not your way, but you know, by leaving bodies behind, by being as rough and as tough and as big and as bad as any man out there in the business world. These women, look out.
@@ -604,7 +610,13 @@ You know, things out.
 I know. I know. All right. Then the fax goes on. "If she is saying that having sex with a guy is worth any job, she's crazy. Can you imagine how many sexual diseases you can get? What about pregnancy? What about fidelity with your mate? Most women I know already use the art of flirt at their jobs. If they go the next step and sleep with every guy up the ladder, are they any better than a prostitute?" This is from Lisa in Birmingham.
 
 [01:11:00] Rosalie Osias:  
-You know, we're all prostitutes in one way or another, both men and women. Unfortunately, it's the men who redeem all the benefits of that prostitution, and the women who are always the givers and get nothing in return. I say, you know, I don't know how she's using her flirtation. You know, flirtation alone doesn't get you anywhere. It doesn't work if it's not combined with brains and strategy. Okay, it's not enough just to show leg and breasts. That's okay for two, three days, and then you know everybody moves on. So there's got to be a real strategy behind the flirtation, the sexuality. But if that's not working, and that person wants to move on and feels that there is an opportunity by doing whatever it is that she would like to do with the employer, you know, it's going to happen anyway. And you know something? People think that sex isn't happening out there because of AIDS and all these diseases.
+You know, we're all prostitutes in one way or another, both men and women. Unfortunately, it's the men who redeem all the benefits of that prostitution, and the women who are always the givers and get nothing in return.
+
+[01:11:17] Art Bell:  
+Uh-huh.
+
+[01:11:19] Rosalie Osias:  
+I say, you know, I don't know how she's using her flirtation. You know, flirtation alone doesn't get you anywhere. It doesn't work if it's not combined with brains and strategy. Okay, it's not enough just to show leg and breasts. That's okay for two, three days, and then you know everybody moves on. So there's got to be a real strategy behind the flirtation, the sexuality. But if that's not working, and that person wants to move on and feels that there is an opportunity by doing whatever it is that she would like to do with the employer, you know, it's going to happen anyway. And you know something? People think that sex isn't happening out there because of AIDS and all these diseases.
 
 [01:12:08] Art Bell:  
 Yeah.
@@ -652,10 +664,16 @@ Yes.
 And just with the comments about women looking good as opposed to you know ugly women can fix themselves up and everything, it reminded me of the other famous trial that has gone on here lately with Marcia Clark. She changed her image during the trial, and boy, everybody at least out here was talking about how good looking she was, and it made her almost more credible.
 
 [01:13:33] Art Bell:  
-The only problem, sir, she lost the case.
+The only problem, sir?
+
+[01:13:35] Caller 3 (Steve):  
+Yes?
+
+[01:13:35] Art Bell:  
+She lost the case.
 
 [01:13:37] Caller 3 (Steve):  
-Well, I know. I didn't say it made her more confident. But it made her. I mean, you know, everybody talked about how she looked and everything, and I know it didn't make her more confident. I didn't think she did a very good job.
+Well, I know. I didn't say it made her more competent. But it made her. I mean, you know, everybody talked about how she looked and everything, and I know it didn't make her more confident. I didn't think she did a very good job.
 
 [01:13:48] Rosalie Osias:  
 That's true, but you know, I'm reading her book, and I read a lot of comments about her. She did change her look. She didn't change her look enough. She didn't know. Well, she was still very much, you know, very much conforming to male standards of you know being tough, and she's got to be this, and she's got to be that, and you know, she'll just do so much. I think if she would have been a lot more sexy, and would have come across in that way. There would have been a much nicer, better connection with that jury. You know, Johnnie Cochran wore purple suits for a reason, and he was very, very sexy in that courtroom. Believe me, he used that sexuality.

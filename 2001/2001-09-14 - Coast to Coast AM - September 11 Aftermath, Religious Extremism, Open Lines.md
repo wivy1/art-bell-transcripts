@@ -512,10 +512,10 @@ They didn't know how big it was going to happen. Well, they're probably in shock
 But, well, once- but sir, once you start saying that they knew it was going to happen, maybe not how big, but they knew it was going to happen. Well, if they knew it was going to happen, then they had to know that two planes were going to plow into the twin towers and then a third into the Pentagon. They would have had to have known that.
 
 [00:31:22] Caller 9:  
-They may not have known the whole thing, but they may have needed an incident in order to get Congress to act very quickly on the military for the military-industrial complex to move on control of oil for the Bush family and the Cheney family and I'm just- yeah.
+They may not have known the whole thing, but they may have needed an incident in order to get Congress to act very quickly on the military for the military-industrial complex to move on control of oil for the Bush family and the Cheney family and I'm just a little bit-
 
 [00:31:41] Art Bell:  
-No, I'm familiar with the whole song.
+Yeah, I- no, I'm familiar with the whole song.
 
 [00:31:42] Caller 9:  
 Yeah, and you know, it's not Wag the Dog exactly, but like it, and I'm just surprised that our intelligence community they're not always the gang that shoots straight, but that they didn't know something was going on. That's all I wanted to say.
@@ -1907,7 +1907,13 @@ And I'd like to let them know that I'm happy they brought back what amounts to a
 But it's still kind of neat that people are during the day are getting an introduction to what we do here at night.
 
 [02:01:28] Caller 31 (Mike):  
-That's right. Yeah. I've got a few quick little points, and then I'd like something like you to give your opinion on something. But first of all, I saw something on MSNBC yesterday that one of the suspects in Germany had actually said they tried to warn the Secret Service that this was going to happen, and I haven't heard anything more about that.
+That's right.
+
+[02:01:29] Art Bell:  
+Yeah.
+
+[02:01:30] Caller 31 (Mike):  
+Um, I've got a few quick little points, and then I'd like something like you to give your opinion on something. But first of all, I saw something on MSNBC yesterday that one of the suspects in Germany had actually said they tried to warn the Secret Service that this was going to happen, and I haven't heard anything more about that.
 
 [02:01:48] Art Bell:  
 So the Germans have said

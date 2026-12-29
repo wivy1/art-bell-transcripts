@@ -1034,7 +1034,13 @@ Really?
 And that was shocking.
 
 [01:20:38] Art Bell:  
-Actually, that's not shocking. I mean, why would that be shocking? We are creatures of the Earth. We come from the Earth. Depending on what you believe, God did it all in however many days, or we have slowly emerged from the muck of the Earth. So we are part of the Earth, are we not?
+Actually, that's not shocking. I mean, why would that be shocking? We are-
+
+[01:20:41] David B. Sereda:  
+Because-
+
+[01:20:41] Art Bell:  
+creatures of the Earth. We come from the Earth. Depending on what you believe, God did it all in however many days, or we have slowly emerged from the muck of the Earth. So we are part of the Earth, are we not?
 
 [01:21:00] David B. Sereda:  
 Exactly.

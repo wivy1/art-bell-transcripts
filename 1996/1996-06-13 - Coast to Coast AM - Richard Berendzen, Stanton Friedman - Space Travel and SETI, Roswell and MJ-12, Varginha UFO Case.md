@@ -1920,7 +1920,13 @@ All right, and you really give them a two-page report for you free of charge, eh
 Free of charge, no question, and I we want to spread factual information. And incidentally, neither this stuff is not on my computer, so I can't email it to anybody. I'm a neophyte at that stuff, and I don't have a scanner and all that. So you know, I realize I get people emailing me, in effect, saying, "Hey, send me all you have about, or email me all you have about the physics of flying saucers."
 
 [02:55:42] Art Bell:  
-I know I get this sort of thing too, and there's simply no way. No. Even if you had the computer, you couldn't handle that volume of requests, or even that volume. So.
+I know I get this sort of thing too, and there's simply no way.
+
+[02:55:46] Stanton Friedman:  
+No.
+
+[02:55:46] Art Bell:  
+Even if you had the computer, you couldn't handle that volume of requests, or even that volume. So.
 
 [02:55:51] Stanton Friedman:  
 That's right, and I've written a twenty-page paper on the physics of flying saucers, you know, the cosmic Watergate and Roswell and MJ-12 and all this stuff and there's just no way I can do that. So I'll send them a list. They can get what they want, but they'll get the free two pager.

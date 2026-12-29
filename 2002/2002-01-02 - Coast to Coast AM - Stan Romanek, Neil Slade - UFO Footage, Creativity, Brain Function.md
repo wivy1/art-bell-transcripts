@@ -278,7 +278,13 @@ And I got to tell you, Peter Davenport, he was incredible. He was a great, great
 Yeah.
 
 [00:21:43] Stan Romanek:  
-He is. He has been very helpful. He got me hooked up with MUFON with John Schuessler and George Zeiler. George is the director of investigations for MUFON, right? And he's been doing the, you know, the bulk of the investigation. He found out all kinds of interesting, kind of scary stuff.
+He is. He has been very helpful. He got me hooked up with MUFON with John Schuessler and George Zeiler. George is the director of investigations for MUFON.
+
+[00:21:57] Art Bell:  
+Right.
+
+[00:21:57] Stan Romanek:  
+And he's been doing the, you know, the bulk of the investigation. He found out all kinds of interesting, kind of scary stuff.
 
 [00:22:06] Art Bell:  
 Well, a lot of what you described, this hopping from one location virtually to another, that's very common, as I'm sure you've now come find out in UFO sightings, very common.
@@ -1865,7 +1871,13 @@ Huh.
 This was the response of the subject who had just slipped into the theta state.
 
 [01:53:59] Art Bell:  
-Well, but that's one subject. How many report similar, by percentage, in that state, report similar occurrences?
+Well,
+
+[01:54:00] Neil Slade:  
+And-
+
+[01:54:00] Art Bell:  
+But that's one subject. How many report similar, by percentage, in that state, report similar occurrences?
 
 [01:54:12] Neil Slade:  
 As compared to,

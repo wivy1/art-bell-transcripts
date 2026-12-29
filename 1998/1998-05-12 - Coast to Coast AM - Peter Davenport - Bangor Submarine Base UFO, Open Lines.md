@@ -449,7 +449,13 @@ Okay. All right.
 Yeah. But let's go to the couple of audio cuts. These first two.
 
 [00:48:54] Art Bell:  
-Wait, Peter. I have one more question. This fellow, can you give us his job title?
+Wait, Peter.
+
+[00:48:55] Peter Davenport:  
+Yeah.
+
+[00:48:55] Art Bell:  
+I have one more question. This fellow, can you give us his job title?
 
 [00:49:00] Peter Davenport:  
 He's a public affairs or public information officer.
@@ -2204,10 +2210,10 @@ I will do that.
 All right. Thank you.
 
 [02:06:28] Caller 21 (Sue):  
-Thank you. Take care.
+Thank you.
 
 [02:06:28] Art Bell:  
-It's the only copy of it that I know of. East of the Rockies, you're on the air.
+Take care. It's the only copy of it that I know of. East of the Rockies, you're on the air.
 
 [02:06:35] Caller 22 (Marco):  
 Hello. Thank you. How you doing? This is Marco calling you from Houston.

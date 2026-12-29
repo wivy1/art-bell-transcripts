@@ -68,7 +68,13 @@ Actually, it's kind of like my wife. I'm serious. We have seen two, Jim, and she
 Well, well, let me ask you: Is it because she fears public ridicule, or is it because she just fears the implications of the whole thing?
 
 [00:15:34] Art Bell:  
-The latter. She's a Catholic.
+The latter.
+
+[00:15:35] Jim Marrs:  
+Uh huh.
+
+[00:15:37] Art Bell:  
+She's a Catholic.
 
 [00:15:39] Jim Marrs:  
 Uh huh.

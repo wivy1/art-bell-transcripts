@@ -2322,7 +2322,13 @@ Well, that's how Japan does it.
 To cut itself in half in about three years and do it cooperatively and enthusiastically.
 
 [01:43:46] Art Bell:  
-Well, I'm sure there are many good ideas, and they're worth reading. But the overall overarching point I was trying to make is that it's not all gone, Wayne.
+Well, I'm sure there are many good ideas, and they're worth reading. But the overall overarching point I was trying to make is
+
+[01:43:57] Wayne Green:  
+Yeah.
+
+[01:43:58] Art Bell:  
+It's not all gone, Wayne.
 
 [01:43:58] Wayne Green:  
 Oh no,

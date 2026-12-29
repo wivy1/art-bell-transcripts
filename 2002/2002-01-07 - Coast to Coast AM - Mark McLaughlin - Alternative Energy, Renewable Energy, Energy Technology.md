@@ -374,10 +374,10 @@ Well, it's beaming it down. You can see the beam.
 Well, but you did that, sir.
 
 [00:32:46] Caller 7 (Ron):  
-No, no, I didn't put anything in. I'm taking away. No, no, no.
+No, no, I didn't put anything in. I'm taking away.
 
-[00:32:50] Art Bell:  
-Oh, I see. I see. I see what you're saying. That's interesting. All right, well, send it to me. So if you're saying that you have found something in the photograph that is not there until you apply a particular effect. I'll be willing to look at that. However, once you have a picture like the one he's working with in digital form, you can do anything to it. I mean, you can modify it. And he was just at the beginning of learning how to use his photo program and amazed. But I would suggest, well, maybe you never know. He might have found something. So send it along, and I'm willing to look. But it's likely an artifact of what you have done. West of the Rockies, you're on the air. Hello.
+[00:32:48] Art Bell:  
+No, no, no. Oh, I see. I see. I see what you're saying. That's interesting. All right, well, send it to me. So if you're saying that you have found something in the photograph that is not there until you apply a particular effect. I'll be willing to look at that. However, once you have a picture like the one he's working with in digital form, you can do anything to it. I mean, you can modify it. And he was just at the beginning of learning how to use his photo program and amazed. But I would suggest, well, maybe you never know. He might have found something. So send it along, and I'm willing to look. But it's likely an artifact of what you have done. West of the Rockies, you're on the air. Hello.
 
 [00:33:35] Caller 8:  
 Hi, Art.
@@ -1073,7 +1073,19 @@ So that's one thing, and the other is I'm also in an extremely high, although ou
 Hey, Nevada's the driest state in the country.
 
 [01:12:46] Art Bell:  
-Now, very low humidity. All of this, favorable to both solar and wind, which is one of the reasons that I proceeded with what I did. But it still is not economically really feasible. It's just not. Yeah. Now, now, now, maybe wind.
+Now, very low humidity. All of this, favorable to both solar and wind, which is one of the reasons that I proceeded with what I did. But it still is not economically really feasible. It's just not.
+
+[01:13:01] Mark McLaughlin:  
+Yeah.
+
+[01:13:02] Art Bell:  
+Yeah. Now, now,
+
+[01:13:02] Mark McLaughlin:  
+Right.
+
+[01:13:03] Art Bell:  
+now, maybe wind.
 
 [01:13:04] Mark McLaughlin:  
 Well, it's not compared to the price you're paying for your electricity now.

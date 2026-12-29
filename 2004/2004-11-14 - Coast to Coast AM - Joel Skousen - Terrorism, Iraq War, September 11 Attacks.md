@@ -664,7 +664,7 @@ And there's a lot of other anomalies there about the reasons, for example, I hap
 So you're saying the weapons were there.
 
 [00:51:41] Joel Skousen:  
-There were weapons there, but they were gone before we invaded.
+There were weapons there, but they were gone before we invaded. And the U.S. knew that they were gone.
 
 [00:51:46] Art Bell:  
 Well, all right. I need to try and understand this. If you were Saddam Hussein and you were about to face off with the U.S., stupid as that might be, why would you take your ace of spades and toss it out of the deck, Joel?

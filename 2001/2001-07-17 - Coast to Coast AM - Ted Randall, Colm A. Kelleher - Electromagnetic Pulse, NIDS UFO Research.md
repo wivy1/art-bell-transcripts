@@ -431,10 +431,10 @@ Plug in new ones.
 Right.
 
 [00:31:46] Ted Randall:  
-The output tuning network, which was the directional coupler, the wire in the directional coupler was just completely burnt into.
+The output tuning network, which was the directional coupler, the wire in the directional coupler was just completely burnt in two.
 
 [00:31:56] Art Bell:  
-Burnt into.
+Burnt in two.
 
 [00:31:58] Ted Randall:  
 The-
@@ -930,7 +930,7 @@ And we've also contacted Larry Hatch, who is manager of one of the largest UFO d
 Well, if there were others here visiting and monitoring us, they would be very interested, I would imagine, in our military bases, wouldn't they?
 
 [01:11:35] Colm A. Kelleher:  
-Yes, the two focal focuses in the United States are Scott Air Force Base, which is headquarters of the Air Force Materiel Command, and Wright-Patterson Air Force Base, which is obviously very well known. Goes back in history, you know, as the alleged parking place for the crashed UFO recovery,
+Yes, the two foci, focuses in the United States are Scott Air Force Base, which is headquarters of the Air Force Materiel Command, and Wright-Patterson Air Force Base, which is obviously very well known. Goes back in history, you know, as the alleged parking place for the crashed UFO recovery,
 
 [01:12:01] Art Bell:  
 Yes, and internment location for aliens, it is said by some, and aliens that have passed on, it is said by others, and lots of stories.
@@ -1034,10 +1034,16 @@ And did you all look through the binoculars?
 Three of us did.
 
 [01:20:55] Colm A. Kelleher:  
-Oh, so that's it. That's his testimony, and we've actually gone into we've talked to all four people now, and they're pretty well backing each other up. We independently interviewed them, and it sounds like what they saw was something that was zigzagging and doing figure eight formations in the area of the sky, totally silently, no sound, for about an hour. And we regard these guys as being pretty, you know, responsible individuals.
+Oh, so that's it. That's his testimony, and we've actually gone into we've talked to all four people now, and they're pretty well backing each other up. We independently interviewed them, and it sounds like what they saw was something that was zigzagging and doing figure eight formations in the area of the sky, totally silently, no sound, for about an hour.
+
+[01:21:26] Art Bell:  
+That's really something.
+
+[01:21:26] Colm A. Kelleher:  
+And we regard these guys as being pretty, you know, responsible individuals.
 
 [01:21:29] Art Bell:  
-Sure, sure. I've noticed that I get a whole lot of emails from police officers, Colm, a lot a lot of emails. So they're not afraid to report. They don't have the same job considerations as pilots, but they're incredibly trained eyewitnesses, well-trained eyewitnesses, and
+Well, sure, sure. I've noticed that I get a whole lot of emails from police officers, Colm, a lot a lot of emails. So they're not afraid to report. They don't have the same job considerations as pilots, but they're incredibly trained eyewitnesses, well-trained eyewitnesses, and
 
 [01:21:51] Colm A. Kelleher:  
 That's exactly right. And that's why we want to solicit as many sightings from police officers as possible. And the other segment that we're really focusing on is the security police, either retired security police officers or current security police officers from Air Force bases around the country. And we're accumulating a separate database of sightings that these people are giving us.

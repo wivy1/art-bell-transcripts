@@ -1090,7 +1090,13 @@ Yeah.
 The black box would work every bit as well as the Ouija board. The Ouija board works because people believe it.
 
 [02:06:36] Paul F. Eno:  
-Oh, maybe because it's four o'clock in the morning here. I didn't quite get what you meant. That's what I meant. No, I agree with that 100%. It's it is it is the people. Just on the and on the opposite end of the coin there too. I often will approach people and today especially with the multitude of religious beliefs, you have to take people where they are. In a case they're having problems. If they're Buddhists, you can't really go running in with holy water and crosses and Bibles, right? Because what the weapons they use have to connect with them.
+Oh, maybe because it's four o'clock in the morning here. I didn't quite get what you meant.
+
+[02:06:40] Art Bell:  
+That's what I meant.
+
+[02:06:40] Paul F. Eno:  
+But yeah, no, it's, no, I agree with that 100%. It's it is it is the people. Just on the and on the opposite end of the coin there too. I often will approach people and today especially with the multitude of religious beliefs, you have to take people where they are. In a case they're having problems. If they're Buddhists, you can't really go running in with holy water and crosses and Bibles, right? Because what the weapons they use have to connect with them.
 
 [02:07:07] Art Bell:  
 They have to believe it.
@@ -1305,7 +1311,13 @@ Well, my wife, my wife might refer you to my office and that sort of thing. But 
 Okay, here's one for you, Paul. Many ghost hauntings have been reported as, oh, I don't know, kind of like endless tape loops with the spirit or the entity or the ghost doing the same thing again and again and again, frequently in the same place. You know, like in a house or in the place where an untimely death occurred, that sort of thing. And just sort of an endless tape loop, almost like it's not in contemporary time at all. It's just sort of a an echo of what was.
 
 [02:27:31] Paul F. Eno:  
-Exactly. It's often thought that these things are recorded, as it were, on the environment and simply play over and over again. Well, I don't accept that. I think what's happening is that it's like throwing a rock into a pond, as we said before. See the ripples. They go out. They go all the way to the edge of the pond. Well, the pond is like the multiverse. When a terrible, a terrible event, or even though sometimes a happy event takes place, these things send out energy through space time, through the multiverse. You drop the rock in the pond, so to speak. When you die, or kill somebody, or have a wonderful experience, or something, something really, really emotional happens, and those waves go out, and the waves are the same size. They keep happening, happening, happening for quite a period of time. Right. And if you are attuned to it, and you're in the right place at the right time, you keep seeing it. You keep hearing it. Had a case in New Hampshire, very interesting old house, and you would hear at the same time every night something drop.
+Exactly. It's often thought that these things are recorded, as it were, on the environment and simply play over and over again. Well, I don't accept that. I think what's happening is that it's like throwing a rock into a pond, as we said before. See the ripples. They go out. They go all the way to the edge of the pond. Well, the pond is like the multiverse. When a terrible, a terrible event, or even though sometimes a happy event takes place, these things send out energy through space time, through the multiverse. You drop the rock in the pond, so to speak. When you die, or kill somebody, or have a wonderful experience, or something, something really, really emotional happens, and those waves go out, and the waves are the same size. They keep happening, happening, happening for quite a period of time.
+
+[02:28:15] Art Bell:  
+Right.
+
+[02:28:15] Paul F. Eno:  
+And if you are attuned to it, and you're in the right place at the right time, you keep seeing it. You keep hearing it. Had a case in New Hampshire, very interesting old house, and you would hear at the same time every night something drop.
 
 [02:28:29] Art Bell:  
 Yes.

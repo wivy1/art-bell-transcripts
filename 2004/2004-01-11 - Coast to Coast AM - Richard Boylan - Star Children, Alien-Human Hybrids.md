@@ -97,7 +97,13 @@ Well, all right. Do you have you already built this, or do you? Do you?
 I built a small one a long time ago. I'm going to build a smaller one now.
 
 [00:15:05] Art Bell:  
-Even a smaller one. Yes. Usually people build bigger ones.
+Even a smaller one.
+
+[00:15:06] Caller 1:  
+Yes.
+
+[00:15:06] Art Bell:  
+Usually people build bigger ones.
 
 [00:15:08] Caller 1:  
 A what? A big one. Now see, the big one would use 1 to 5%. The small one would take around about 45 to 50% to run it because it's so small. It's going to be about oh six feet high by about.

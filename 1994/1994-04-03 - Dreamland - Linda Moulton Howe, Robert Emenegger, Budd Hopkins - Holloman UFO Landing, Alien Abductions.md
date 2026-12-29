@@ -1150,7 +1150,13 @@ I couldn't move. I started sweating because I was fighting it. I was trying to s
 Yeah.
 
 [01:17:21] Caller 8 (Simon):  
-Next thing I lost, I passed out. I went to sleep. Yeah. I woke up about an hour and a half later, and the ball of light was leaving my chest, going off my body to the floor, back on the crucifix where it just pulsated for about a minute, and it just went into the crucifix and out the wall. And it took me about oh half an hour to recover before I could get up.
+Next thing I lo- I passed out. I went to sleep.
+
+[01:17:24] Budd Hopkins:  
+Yeah.
+
+[01:17:24] Caller 8 (Simon):  
+I woke up about an hour and a half later, and the ball of light was leaving my chest, going off my body to the floor, back on the crucifix where it just pulsated for about a minute, and it just went into the crucifix and out the wall. And it took me about oh half an hour to recover before I could get up.
 
 [01:17:39] Budd Hopkins:  
 Right.
@@ -1459,7 +1465,13 @@ Number two, constant bloody noses. Number three, blackouts or what I would call 
 Yeah, well, that's more to the point. Yeah.
 
 [01:36:04] Caller 12:  
-Okay. Well, let's. I got a whole list here, though, and there's only about three more. High intelligence in the victims or unsubstantiated strength, substance abuse, in people that may have been pasting abduction victims.
+Okay. Well, let's. I got a whole list here, though, and there's only about three more.
+
+[01:36:09] Budd Hopkins:  
+Mm-hmm.
+
+[01:36:10] Caller 12:  
+High intelligence in the victims or unsubstantiated strength, substance abuse, in people that may have been pasting abduction victims.
 
 [01:36:22] Art Bell:  
 All right, caller, thank you. Well, is there any?
@@ -2130,13 +2142,25 @@ They knew a lot about their backgrounds and how they looked and talked when they
 
 Now, this is something that's not really ever been made public, and I don't think it's all that common.
 
-But it definitely seems that this has been a systematic arrangement, and even to this point that there's a man in the United States in his 40s who, when he met an English woman here in the United States for the first time, she's about 41. They realized that they've known each other. They couldn't place where they're both abductees, and when we looked into these experiences, they were first abducted when they were children. That implies one in England, one in the United States.
+But it definitely seems that this has been a systematic arrangement, and even to this point that there's a man in the United States in his 40s who, when he met an English woman here in the United States for the first time, she's about 41. They realized that they've known each other. They couldn't place where they're both abductees, and when we looked into these experiences, they were first abducted when they were children.
+
+[02:02:40] Art Bell:  
+That implies-
+
+[02:02:41] Budd Hopkins:  
+One in England, one in the United States.
 
 [02:02:42] Art Bell:  
 That implies alien matchmaking.
 
 [02:02:44] Budd Hopkins:  
-Well, it sort of does the great dating service in the skies. Yeah, that's right. But the basic point is that these people assumed all along when they remembered that they knew somebody, they assumed well, it's a dream or something. I'm having a dream companion, but it's real.
+Well, it sort of does. The great dating service in the skies.
+
+[02:02:47] Art Bell:  
+Yeah, that's right.
+
+[02:02:48] Budd Hopkins:  
+But the basic point is that these people assumed all along when they remembered that they knew somebody, they assumed well, it's a dream or something. I'm having a dream companion, but it's real.
 
 [02:02:59] Art Bell:  
 Wow. Toll-free line. You're on the air with Budd Hopkins. Time is short. Where are you calling from?

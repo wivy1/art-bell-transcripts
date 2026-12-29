@@ -375,7 +375,7 @@ So- so then you believe they're here? You're probably like everybody else, not q
 Well, I could only give you a guess, as you say. Let me start by saying that I am slowly gravitating toward what I would have to say, and with all due respect to myself and others, is the current lunatic fringe of serious UFO research. Okay?
 
 [00:38:32] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:38:33] Michael Lindemann:  
 Now-

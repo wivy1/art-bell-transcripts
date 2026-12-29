@@ -878,7 +878,19 @@ See, and the reason I say this is based on 50 years of laboratory experiments, w
 What are some of the greatest examples of any physical manifestation of the mind that you can name?
 
 [01:01:31] Dean Radin:  
-Well, rather than saying specific experiments, I think it's actually more persuasive to talk about classes of experiments. Okay. So one of the classic experiments we have are intention, mental intention being directed at random events, an electronic circuit creating streams of random bits.
+Well, rather than saying specific experiments, I think it's actually more persuasive to talk about classes
+
+[01:01:39] Art Bell:  
+All right.
+
+[01:01:39] Dean Radin:  
+of experiments.
+
+[01:01:40] Art Bell:  
+Okay.
+
+[01:01:41] Dean Radin:  
+So one of the classic experiments we have are intention, mental intention being directed at random events, an electronic circuit creating streams of random bits.
 
 [01:01:54] Art Bell:  
 Man controlling machine.
@@ -2377,10 +2389,16 @@ Right.
 Some people notice it; they feel that it is exceptionally quiet, feels quiet, even though you know normally we don't think of ourselves as having a magnetic sense, but in fact we do. Some people are very sensitive to it. The effect of it is basically to simply quiet the nervous system. This is one of the reasons why I think that meditation is. I mean, if you had to choose one method to help improve psychic awareness, it would be meditation.
 
 [02:36:33] Art Bell:  
-Well, this is not such a surprise, really, is it? Because there are a number of mammals that use well, birds, for example, use the Earth's magnetic field for migration, right, and so forth, right. So
+Well, this is not such a surprise, really, is it? Because there are a number of mammals that use well, birds, for example, use the Earth's magnetic field for migration,
+
+[02:36:48] Dean Radin:  
+Right.
+
+[02:36:48] Art Bell:  
+And so forth, right? So, so-
 
 [02:36:50] Dean Radin:  
-20 years ago, it would have been considered laughable,
+20, 20 years ago, it would have been considered laughable,
 
 [02:36:54] Art Bell:  
 But not today. I mean, we do know that, as a matter of fact,

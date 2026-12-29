@@ -97,7 +97,7 @@ Yeah. Hey, I got a request for you on your FM station over there, and maybe a Va
 It does not. But I have almost every music list in the world, so I'll see if I can find.
 
 [00:18:02] Caller 2 (Levi):  
-Okay, I'll have a good night.
+Okay, well, have a good night.
 
 [00:18:03] Art Bell:  
 All right, you take care, sir. Thank you all who sent music lists to me. East of the Rockies, you're on the air. Hello.
@@ -642,7 +642,13 @@ All right, good. Professor, it is. I suppose I've got to ask right away. Normall
 Right.
 
 [00:41:52] Art Bell:  
-How come? No, no, no. Let me rephrase that. How come you are?
+How come?
+
+[00:41:54] William R. Alschuler:  
+Um-
+
+[00:41:54] Art Bell:  
+No, no, no. Let me rephrase that. How come you are?
 
 [00:41:58] William R. Alschuler:  
 I am because I'm really interested in discussing matters of science and things related to science with the general public. I've devoted most of my life in education to teaching classes for non-science students, and I got started in this at a relatively early age. I actually got started thinking about astronomy when I was in grammar school. I had a school principal who came around every year, and this was in the early 1950s, and lectured class annually about what was going to be the space program before there was a space program.
@@ -2360,7 +2366,7 @@ This is John in Atlanta. Good morning, Professor. You mentioned the Boston Harbo
 Yep.
 
 [02:32:20] Caller 19 (John):  
-Now, if I understand this, this took place during what's been called the Little Ice Age.
+Now, if I understand this, this took place during what's been called the Little Ice Age, right?
 
 [02:32:27] William R. Alschuler:  
 Right. Exactly.

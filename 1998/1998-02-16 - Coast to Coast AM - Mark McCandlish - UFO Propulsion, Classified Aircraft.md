@@ -503,13 +503,25 @@ Well, that's the key right there. Two independent surges of power that are basic
 The average American person sitting out there right now is saying, "Give me a break, Buck Rogers City. This stuff really can't be going on." What do you say?
 
 [01:01:50] Mark McCandlish:  
-Well, I know it's unbelievable. There are a lot of people who discount the whole idea of scalar weapons and zero point energy, things like that, that are all based on the same kinds of technology and scientific development. The Soviets, unfortunately, have been far ahead of us in this field for a very long time, and we're still in the process of playing catch up. Now, the same source that I spoke to today indicated that there are several other countries that have this technology and been researching it fervently for a very long time, and I believe that Israel and France are at least two of those countries that have the technology right now. And the statement was made that they have actually saved our butt on a couple of occasions by basically picking up the signal that's coming out of the Soviet Union or from another source, and putting another pulse back into the signal so that it went back to the source and overloaded the source. And the allegation was made that this is the very reason that Chernobyl blew up that it was the power source for one of these scalar weapons broadcast facilities, and it was overloaded, and it was turned back on Chernobyl.
+Well, I know it's unbelievable. There are a lot of people who discount the whole idea of scalar weapons and zero point energy, things like that, that are all based on the same kinds of technology and scientific development. The Soviets, unfortunately, have been far ahead of us in this field for a very long time, and we're still in the process of playing catch up. Now, the same source that I spoke to today indicated that there are several other countries that have this technology and been researching it fervently for a very long time, and I believe that Israel and France are at least two of those countries that have the technology right now. And the statement was made that they have actually saved our butt on a couple of occasions by basically picking up the signal that's coming out of the Soviet Union or from another source, and putting another pulse back into the signal so that it went back to the source and overloaded the source. And the allegation was made that this is the very reason that Chernobyl blew up that it was the power source for one of these scalar weapons broadcast facilities-
 
-[01:03:11] Art Bell:  
-Yep. Oh my!
+[01:03:07] Art Bell:  
+Aha.
 
-[01:03:13] Mark McCandlish:  
-In fact, back in the early 1900s, Nikola Tesla was conducting experiments in the same kind of technology at Colorado Springs, and one of the significant events that occurred while he was experimenting with his so-called artificial lightning was that he was able to send pulses of electricity back through the system that overloaded and blew out the generators at the local hydroelectric facility.
+[01:03:07] Mark McCandlish:  
+And it was overloaded.
+
+[01:03:09] Art Bell:  
+And it was turned back on Chernobyl.
+
+[01:03:11] Mark McCandlish:  
+Yep.
+
+[01:03:13] Art Bell:  
+Oh my!
+
+[01:03:14] Mark McCandlish:  
+Yeah. In fact, back in the early 1900s, Nikola Tesla was conducting experiments in the same kind of technology at Colorado Springs, and one of the significant events that occurred while he was experimenting with his so-called artificial lightning was that he was able to send pulses of electricity back through the system that overloaded and blew out the generators at the local hydroelectric facility.
 
 [01:03:39] Art Bell:  
 If we assume, for the sake of this conversation, that the Iraqis have such a site or sites, you are convinced we know where they are. How good is our satellite reconnaissance? I've always wondered about that. We've got this KH series of satellites, and maybe even more by now. What do I know? How good is it?
@@ -647,7 +659,7 @@ Separated by 4 micron layers of pure bismuth.
 Bismuth. That's right.
 
 [01:16:21] Mark McCandlish:  
-Well, it turns out, pure bismuth is almost the same sort of material that they make solder out of-the type of solder use to make electrical connections when you're, you know, building an electrical circuit.
+Well, it turns out, pure bismuth is almost the same sort of material that they make solder out of-the type of solder you use to make electrical connections when you're, you know, building an electrical circuit.
 
 [01:16:35] Art Bell:  
 Yes. Yes. Oh, yes.

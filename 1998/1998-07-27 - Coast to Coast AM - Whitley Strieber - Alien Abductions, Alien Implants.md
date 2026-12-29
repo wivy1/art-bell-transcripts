@@ -925,7 +925,19 @@ All right. What? More importantly, what is it going to be all about?
 Well, it's called Confirmation, and it's based on my book. It's a two-hour special, and it's going to cover the whole gamut of the UFO experience.
 
 [00:43:20] Art Bell:  
-All right. Confirmation is a real change from Communion. Communion was about experiences that you had that that do bear repeating, but Confirmation, if I understand your book correctly, is a collection of evidence that would convince even the most hardened skeptic. Yeah, hard evidence is that correct?
+All right. Confirmation is a real change from Communion. Communion was about experiences that you had-
+
+[00:43:29] Whitley Strieber:  
+Right.
+
+[00:43:29] Art Bell:  
+That that do bear repeating, but Confirmation, if I understand your book correctly, is a collection of evidence that would convince even the most hardened skeptic.
+
+[00:43:41] Whitley Strieber:  
+Yes.
+
+[00:43:41] Art Bell:  
+Hard evidence, is that correct?
 
 [00:43:42] Whitley Strieber:  
 It is hard evidence, and that's why, for example, that it has hardly been reviewed or even mentioned at all in the press, and yet it sold so well, because the book just lays it out in a very calm and clear way what the hard evidence is, and as you go through this evidence, it becomes completely overwhelming. Not only is there something strange unfolding in our skies that is that it part of it has to do with our classic idea of UFOs and spaceships, but it goes way beyond that. This same experience is unfolding in our lives and in our bodies in the form of implants, and these extraordinary experiences that people keep having.
@@ -1303,7 +1315,13 @@ There are a lot of people that are talking about that sort of thing. I had a cal
 I was struck by that,
 
 [01:07:42] Art Bell:  
-Yeah, and so people seem moved toward that. Do you think, Whitley, that it's millennium madness, or do you think that people are sensing a real event that lies ahead, and instinctually they're sort of burrowing and digging in?
+Yeah, and so people seem moved toward that. Do you think, Whitley, that it's millennium madness, or do you think that people are sensing a real event that lies ahead, and-
+
+[01:07:58] Whitley Strieber:  
+Well-
+
+[01:07:58] Art Bell:  
+And instinctually they're sort of burrowing and digging in?
 
 [01:08:02] Whitley Strieber:  
 You can measure the changes. It's too obvious. The situation with the weather. Some years ago, I read a study. I mean, this was quite a number of years ago, in the late '70s, which theorized that if we began to see a temperature increases on the order of half a degree a year, we would that would mean that we were in a runaway global warming situation, a runaway atmosphere, weather discontinuity, and we saw that very amount of increase last year, and the way this year is looking, it's going to be even more.
@@ -1318,10 +1336,10 @@ No, it's obvious that there's something going on with the interior of the planet
 That's because they don't want their little paradigm spoiled.
 
 [01:09:51] Whitley Strieber:  
-Exactly, and that's why Art Bell gets people calling up saying, in open lines, "I'm digging a hole. I'm getting ready." They don't necessarily know for what, but they know something is coming. I wonder. My own personal thought is that maybe there's some kind of a connection between the unquiet sun and all of the volcanism on the planet. It's a very unusual time. There's all of this volcanism. There is a great decline as you talked about in the first hour in earthquake activity, but which, I add, is being punctuated by a lot of very sharp, short, and in some cases, real dangerous earthquakes, such as the one that hit off the coast of Sumatra, killed thousands of people with a tidal wave a few days ago,
+Exactly, and that's why Art Bell gets people calling up saying, in open lines, "I'm digging a hole. I'm getting ready." They don't necessarily know for what, but they know something is coming. I wonder. My own personal thought is that maybe there's some kind of a connection between the unquiet sun and all of the volcanism on the planet. It's a very unusual time. There's all of this volcanism. There is a great decline as you talked about in the first hour in earthquake activity, but which, I add, is being punctuated by a lot of very sharp, short, and in some cases, real dangerous earthquakes, such as the one that hit off the coast of Sumatra, killed thousands of people with a tidal wave a few days ago, and-
 
-[01:10:44] Art Bell:  
-And then there's one more thing. We've got the weather changes. We've got the volcanoes, and we've got around all these things all kinds of UFO sightings.
+[01:10:46] Art Bell:  
+Then there's one more thing. We've got the weather changes. We've got the volcanoes, and we've got around all these things all kinds of UFO sightings.
 
 [01:11:01] Whitley Strieber:  
 A lot of UFO activity, and a lot of it seems to be concentrated in areas where there are dramatic changes taking place. Like for example, in Mexico, you know it's interesting that Jaime Maussan, the great Mexican journalist who has chronicled the UFO events down there so amazingly over the past seven or eight years, is also was the last newsman to go into the crater of Popocatépetl, and he was there because he was doing research on all of the UFOs that had been seen around the mountain.

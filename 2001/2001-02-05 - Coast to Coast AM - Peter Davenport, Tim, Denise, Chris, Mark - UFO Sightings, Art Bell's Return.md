@@ -1123,7 +1123,7 @@ Well, yeah. Actually, there was another person. Rob was out there when Chris saw
 Did you hear him say saying "holy blank, holy blank"?
 
 [01:57:02] Mark:  
-Yeah, and it was the tone of his voice. And you know, I wasn't thinking because we had six mules tied up right there too. And you know, it wasn't like hey, there's a bear trying to get the mules or anything. I could tell. I'd never heard him sound like that before, so I'm in my stocking feet and everything, and I just step out the door immediately. I wasn't thinking about grabbing a weapon or anything to, you know, fight off a bear if there was a bear out there. And he grabbed me by the arm, and this guy is like in shock, and he just points right up in front of me, right there. So Rob is standing out there now. Chris is in a state of shock, and I'm right there looking at this thing, and it just starts. I mean, it was it wasn't directly above us when I saw it. It was already ascending and moving away, and so I'm just standing there looking, and I have no idea what I'm looking at, except it's huge, and it's not. I don't hear anything. I can't hear any sound out of it, and that's what really baffled me. You know, not to mention that, like Chris kind of explained, this is really rugged terrain. We're right where two deep canyons converge at the head of a trailhead, and I'm looking at this like there's no way something like this can be going up that in the dark, and it's not making any sound. It's huge. It's got those three lights on the bottom of it. So Rob and I, I can't remember which one of us said it, but one of us said, "Let's grab our binoculars." We both had a pair of 10 power binoculars.
+Yeah, and it was the tone of his voice. And you know, I wasn't thinking because we had six mules tied up right there too. And you know, it wasn't like hey, there's a bear trying to get the mules or anything. I could tell. I'd never heard him sound like that before, so I'm in my stocking feet and everything, and I just step out the door immediately. I wasn't thinking about grabbing a weapon or anything to, you know, fight off a bear if there was a bear out there. And he grabbed me by the arm, and this guy is like in shock, and he just points right up in front of me, right there. So Rob is standing out there now. Chris is in a state of shock, and I'm right there looking at this thing, and it just starts. I mean, it wasn- it wasn't directly above us when I saw it. It was already ascending and moving away, and so I'm just standing there looking, and I have no idea what I'm looking at, except it's huge, and it's not. I don't hear anything. I can't hear any sound out of it, and that's what really baffled me. You know, not to mention that, like Chris kind of explained, this is really rugged terrain. We're right where two deep canyons converge at the head of a trailhead, and I'm looking at this like there's no way something like this can be going up that in the dark, and it's not making any sound. It's huge. It's got those three lights on the bottom of it. So Rob and I, I can't remember which one of us said it, but one of us said, "Let's grab our binoculars." We both had a pair of 10 power binoculars.
 
 [01:58:32] Art Bell:  
 Right.
@@ -1333,13 +1333,19 @@ Uh huh. And we're shortly to arrive at a very interesting incident that occurred
 Yeah, because Rob and his dad were back at camp, and right there near camp, I guess they were up on the side of the hill, and two fighters came by.
 
 [02:12:46] Art Bell:  
-Oh, yeah!
+Oh!
 
 [02:12:47] Mark:  
-Not long after we called, a couple of hours after we called and talked to them.
+Yeah, not long after we called, a couple of hours after we called and talked to them.
 
 [02:12:51] Peter Davenport:  
-Okay, so it wasn't even that long. The Air Force about two hours. And how did they know to get to your exact camp?
+Okay, so it takes the-
+
+[02:12:52] Mark:  
+It wasn't even that long.
+
+[02:12:53] Peter Davenport:  
+The Air Force about two hours. And how did they know to get to your exact camp?
 
 [02:12:58] Mark:  
 Well, when I was speaking to them, we had GPSs with us, and I gave them the exact coordinates. I mean, the exact coordinates where it happened, so they knew exactly where this was.

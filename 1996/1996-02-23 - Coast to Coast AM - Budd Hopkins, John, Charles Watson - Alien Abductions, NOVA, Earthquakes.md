@@ -854,7 +854,7 @@ Indeed, they did.
 [01:23:38] Charles Watson:  
 Yeah, and it lasted for about two hours or three hours on, and then just went away.
 
-Yeah, and it was a quick little blip. But it happened in Russia on this little island, and there might be some damage. And oh, it was south in Japan. And I think that's what it was all about was a lot of Americans feel that you know we're akin to the Japanese, and that there's the the if it would them, affects us. Well, that's true. But there's also the rest of the world, you know, like Indonesia or South America, or you know, yes, Seattle. So to me, I think that there's just so much news media out there that sometimes they lose track of what's important. Whether it be the New Hampshire primary or an 8.2. To me, I feel the 8.2 gets more more votes.
+Yeah, and it was a quick little blip. But it happened in Russia on this little island, and there might be some damage. And oh, it was south in Japan. And I think that's what it was all about was a lot of Americans feel that you know we're akin to the Japanese, and that there's the the if it would affect them, affects us. Well, that's true. But there's also the rest of the world, you know, like Indonesia or South America, or you know, yes, Seattle. So to me, I think that there's just so much news media out there that sometimes they lose track of what's important. Whether it be the New Hampshire primary or an 8.2. To me, I feel the 8.2 gets more more votes.
 
 [01:24:25] Art Bell:  
 Well, I know it would from you. It ought to get at least some votes. And because there's a big controversy going on about New Hampshire, Buchanan, not all other news of importance ought to be swamped and swept under the rug. And that's essentially what they did. The Indonesia earthquake, for example,
@@ -985,7 +985,7 @@ Can you put that in perspective by looking at prior years?
 Yeah, the last year that had anything close was 1965, and it had 164. And so this was an enormous jump in the amount of large magnitude earthquake.
 
 [01:32:59] Art Bell:  
-Well, another thing, Charles. In 1995, I watched these like a march of something or another. I don't know what, and I would call it to the attention of my audience. I would use the word quickening. Something's quickening here. We are having more earthquakes, and I would inevitably get back to saying, "Oh no, we're not. These we're just paying more attention to them. They're in the media more. We're not having more earthquakes. They've been occurring since time began. There are no more earthquakes now than there ever have been." That's not true.
+Well, another thing, Charles. In 1995, I watched these like a march of something or another. I don't know what, and I would call it to the attention of my audience. I would use the word quickening. Something's quickening here. We are having more earthquakes, and I would inevitably get back to saying, "Oh no, we're not. These we're just paying more attention to them. They're in the media more. We're not having more earthquakes. They've been occurring since time began. There are no more earthquakes now than there ever have been." That's not true, is it?
 
 [01:33:32] Charles Watson:  
 No. Oh, seriously, not. No. There, there have been more earthquakes in 1995, magnitude 6.0 or greater than any time recorded by instruments.
@@ -1695,7 +1695,13 @@ In any recorded time. So that now, see, I back in 1960.
 Wait a minute.
 
 [02:17:40] Charles Watson:  
-Back in 1960, the world became the monitoring network around the world got sophisticated enough to start detecting more and more earthquakes. Right. at the 6.0 level and even the 5.0 level, and so there was a burst of. I mean, when you go back through the seismic records, you can you'll see that all of a sudden it jumps back and there's there's series of jumps in which certain networks networks become online and so the resolution gets better and better and better. But the truly large quakes, the sevens and eights, are well documented and populated regions going back to you know BC time. So but the six is a six is really not a big quake, right? You know, and I'm going to get a lot of calls from that on from Northridge people.
+Back in 1960, the world became the monitoring network around the world got sophisticated enough to start detecting more and more earthquakes.
+
+[02:17:51] Art Bell:  
+Right.
+
+[02:17:51] Charles Watson:  
+At the 6.0 level and even the 5.0 level, and so there was a burst of. I mean, when you go back through the seismic records, you can you'll see that all of a sudden it jumps back and there's there's series of jumps in which certain networks networks become online and so the resolution gets better and better and better. But the truly large quakes, the sevens and eights, are well documented and populated regions going back to you know BC time. So but the six is a six is really not a big quake, right? You know, and I'm going to get a lot of calls from that on from Northridge people.
 
 [02:18:31] Art Bell:  
 Yeah, but totally if you're sitting on top of it, it feels pretty big.

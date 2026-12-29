@@ -314,7 +314,13 @@ Shuffling around, hunched over, you know, meandering through the woods in a circ
 Aimlessly. Yeah. And so this was Kentucky, right?
 
 [00:30:04] Jeffrey Scott Holland:  
-Yes, Red River Gorge near Slade, Kentucky, in Powell County.
+Yes, Red River Gorge near Slade, Kentucky,
+
+[00:30:08] Art Bell:  
+Wow.
+
+[00:30:08] Jeffrey Scott Holland:  
+In Powell County.
 
 [00:30:11] Art Bell:  
 I wonder how something or somebody like that survives very long, or maybe they don't.
@@ -452,10 +458,16 @@ Not true at all. No one really knows what sent that guy over the edge?
 Oh, but that guy, the one you just spoke of, tried to eat another guy's face. Right?
 
 [00:41:24] Jeffrey Scott Holland:  
-He largely succeeded. Ah
+He largely succeeded. Um.
 
 [00:41:28] Art Bell:  
-Yeah yeah yeah. Yeah. And so you would point to that perhaps as what you're talking about here, or is that a step even beyond? I mean, I can understand dementia, wandering into the woods, perhaps an autistic child away from home, a lot of things. But boy, when you're talking about somebody eating somebody else's face-
+Ay yi yi.
+
+[00:41:29] Jeffrey Scott Holland:  
+Yeah.
+
+[00:41:30] Art Bell:  
+And so you would point to that perhaps as what you're talking about here, or is that a step even beyond? I mean, I can understand dementia, wandering into the woods, perhaps an autistic child away from home, a lot of things. But boy, when you're talking about somebody eating somebody else's face-
 
 [00:41:54] Jeffrey Scott Holland:  
 What could be more animalistic, right?
@@ -649,8 +661,8 @@ And think feral.
 [00:56:35] Jeffrey Scott Holland:  
 Yeah, it makes me think feral.
 
-[00:56:40] Art Bell:  
-All right, let's try this out with regard to sightings of feral humans, or whatever we want to call them. Are there geographic areas where you're hearing more reports than other areas? I'm trying to pin down what we've got here.
+[00:56:38] Art Bell:  
+Hmm. All right, let's try this out with regard to sightings of feral humans, or whatever we want to call them. Are there geographic areas where you're hearing more reports than other areas? I'm trying to pin down what we've got here.
 
 [00:57:01] Jeffrey Scott Holland:  
 Well, that's very interesting because, getting back to the hydrogen sulfide and methane that are filling up the oceans, we find that these incidents are more likely to occur near the ocean and near bodies of water in general because it is in bodies of water that these anaerobic bacteria are thriving.

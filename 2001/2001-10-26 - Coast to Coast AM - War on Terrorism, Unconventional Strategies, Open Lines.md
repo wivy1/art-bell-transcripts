@@ -394,10 +394,10 @@ Teach people how to solve their problems agreeably. And we, as a nation, you kno
 Okay, but how do you get around the fact that 5,000 Americans have been murdered? I mean, surely that cries out for some kind of justice. I'm all for peace.
 
 [00:29:16] Caller 6:  
-Indeed, this terrorist attack is a tragedy, Art. But if we allow ourselves to become exactly what we see in those miserable people who are filled with just as much hatred, they willingly gave their lives in order to take the lives of others. Are we any better than that? I don't know.
+Indeed, this terrorist attack is a tragedy, Art. But if we allow ourselves to become exactly what we see in those miserable people who are filled with just as much hatred, they willingly gave their lives in order to take the lives of others. Are we any better than that?
 
 [00:29:32] Art Bell:  
-Do you oppose the death penalty?
+I don't know. Do you oppose the death penalty?
 
 [00:29:34] Caller 6:  
 I oppose it. There's a place for that.
@@ -2623,7 +2623,13 @@ Sugar water.
 No, red algae will grow underwater,
 
 [02:00:14] Art Bell:  
-Right underground. I see. You're putting the sugar in there as a nutrient.
+Oh, I see.
+
+[02:00:14] Caller 35 (Tom):  
+Right underground.
+
+[02:00:15] Art Bell:  
+Oh, I see. You're putting the sugar in there as a nutrient.
 
 [02:00:18] Caller 35 (Tom):  
 As a nutrient.

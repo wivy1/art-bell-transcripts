@@ -472,13 +472,19 @@ Or what's disturbing them?
 Yeah, right.
 
 [00:31:31] Caller 6 (Tony):  
-And then a light came over the top of the hill. We thought it was maybe one of the, you know, searchers or whatever. We assumed that there was somebody out there, making a racket near us, because the dogs were so close and they were barking very loudly.
+And then a light came over the top of the hill. We thought it was maybe one of the, you know, searchers or whatever. We assumed that there was somebody out there, making a racket near us, because the dogs were so close
+
+[00:31:43] Art Bell:  
+Mm-hmm.
+
+[00:31:43] Caller 6 (Tony):  
+and they were barking very loudly.
 
 [00:31:45] Art Bell:  
 Yes.
 
 [00:31:46] Caller 6 (Tony):  
-Just light came over the hill, and we thought at first, you know, hey, no big deal. It's just a maybe a park ranger, and it could be anything.
+This light came over the hill, and we thought at first, you know, hey, no big deal. It's just a maybe a park ranger, and it could be anything.
 
 [00:31:53] Art Bell:  
 Sure.
@@ -1084,7 +1090,13 @@ out in the middle of the Indian Ocean on an aging oiler called the USNS Passumps
 I'll be darned.
 
 [00:59:24] Caller 13:  
-And I was a signalman, and there was myself and another signalman. We're up in the signal bridge. The front part of the signal bridge is fairly open and spacious, and everything. But the area in back was very narrow, and there was just like a small walkway. We were both sitting in what we call the signal shack, and in the back part area, and there's a doorway right near, right in this room, and the ship being old and everything like that. I mean, there was no way we ran this one up, down, sideways, whichever you know. Trying to figure this one out afterwards, but and it could have been someone trying to play a trick, but we really don't think so because you know we could hear anybody sneaking around.
+And I was a signalman, and there was myself and another signalman. We're up in the signal bridge. The front part of the signal bridge is fairly open and spacious, and everything. But the area in back was very narrow, and there was just like a small walkway. We were both sitting in what we call the signal shack, and in the back part area, and there's a doorway right near, right in this room,
+
+[00:59:58] Art Bell:  
+Mm-hmm.
+
+[00:59:59] Caller 13:  
+and this ship being old and everything like that. I mean, there was no way we ran this one up, down, sideways, whichever you know. Trying to figure this one out afterwards, but and it could have been someone trying to play a trick, but we really don't think so because you know we could hear anybody sneaking around.
 
 [01:00:22] Art Bell:  
 Sure.
@@ -1686,7 +1698,13 @@ Right.
 [01:29:41] Caller 18 (Curtis):  
 The vibration it would raise in tone and then lower and then raise and lower. It stayed real steady. Finally, I did put my hand on the mirror and felt the vibration, which did stop the vibration and the sound. And it was kind of disquieting, you know. Told my wife about it. She said, "Yeah, she'd been hearing it too, here and there, from time to time."
 
-About a week later, mid morning again, I'm doing dishes, looking out the back window. I've got one sink piled with dishes to rinse. I had a piece of glass taken out of the door of the toaster oven, and we had it all washed up and set it over on top of the other dishes. And I was starting to get into the silverware section of it when this vibration started again. It was real soft this time. Walked around the house trying to find out where it was coming from this time, and couldn't quite find it. Went back to the dishes, and all the time still hearing the vibration, real soft and low. And now it starts to almost throb and getting higher and lower and louder and louder.
+About a week later, mid morning again, I'm doing dishes, looking out the back window. I've got one sink piled with dishes to rinse. I had a piece of glass taken out of the door of the toaster oven, and we had it all washed up and set it over on top of the other dishes. And I was starting to get into the silverware section of it when this vibration started again. It was real soft this time. Walked around the house trying to find out where it was coming from this time, and
+
+[01:30:41] Art Bell:  
+Sure.
+
+[01:30:41] Caller 18 (Curtis):  
+couldn't quite find it. Went back to the dishes, and all the time still hearing the vibration, real soft and low. And now it starts to almost throb and getting higher and lower and louder and louder.
 
 [01:30:58] Art Bell:  
 Yes.
@@ -1774,10 +1792,18 @@ and I asked her who Daggett was. Yes, you know I am from California originally. 
 Yes, there is.
 
 [01:35:26] Caller 19 (Ron):  
-And she had never been to California at that time, and I don't know where she came up with that name. So anyway, I asked her, "
+And she had never been to California at that time, and I don't know where she came up with that name. So anyway, I asked her,
 
-Who's Daggett? Who's Daggett?"
+[01:35:35] Art Bell:  
+Who's Daggett?
 
+[01:35:36] Caller 19 (Ron):  
+"Who's Daggett?"
+
+[01:35:37] Art Bell:  
+Yep.
+
+[01:35:37] Caller 19 (Ron):  
 She said that he lived in the house and he's been there for a long time. Well, my wife and I just wrote that off - you know, childhood imagination,
 
 [01:35:46] Art Bell:  
@@ -2658,7 +2684,13 @@ But I didn't feel frightened.
 Yeah, and so you stayed. And what happened?
 
 [02:12:45] Caller 28 (Mike):  
-Well, eventually we left because the others were running back to my cousin's truck, and we didn't want to be left behind. So we followed them, but nothing bad ever came of it. If I ever go back to Claxton, Georgia again, I'll be out on that bridge.
+Well, eventually we left because the others were running back to my cousin's truck, and we didn't want to be left behind.
+
+[02:12:52] Art Bell:  
+Uh-huh.
+
+[02:12:52] Caller 28 (Mike):  
+So we followed them, but nothing bad ever came of it. If I ever go back to Claxton, Georgia again, I'll be out on that bridge.
 
 [02:13:02] Art Bell:  
 You would do that again?
@@ -2684,6 +2716,10 @@ Hi, Lance.
 [02:13:30] Caller 29 (Lance):  
 Yeah, hi. I got a story I want to tell you. When I just got out of the Marine Corps and I lived in Southern California, a friend of mine was getting married and his wife was from Hanford, California.
 
+[02:13:46] Art Bell:  
+Uh-huh.
+
+[02:13:46] Caller 29 (Lance):  
 And we had to go over there for the wedding. And before we went over there, she said that we had to, you know, we could stay at a friend of her house where she lived when she was a teenager. But she warned us about this one room in this house that was built on by the guy that used to own the house that she used to stay in. And she said that she woke up one night and there was this thunder and lightning going on in the house, and she got really scared. And she got up and she looked outside, and all she saw was starry sky.
 
 [02:14:27] Art Bell:  
@@ -3034,7 +3070,13 @@ Hello, Art. Pat here, KSFO, San
 Hello, Pat.
 
 [02:30:46] Caller 33 (Pat):  
-Ah, boy, I'm ready to run, just like you. A lot of these stories, I'd be gone, just like you.
+Ah, boy, I'm ready to run, just like you. A lot of these stories,
+
+[02:30:50] Art Bell:  
+Yes.
+
+[02:30:50] Caller 33 (Pat):  
+I'd be gone, just like you.
 
 [02:30:51] Art Bell:  
 Ah, that's right.
@@ -3252,6 +3294,10 @@ And I looked him. I said, "What are you doing here?" I said, "How'd you get in?"
 
 And he just looked at me. He says, "He just laughed." He says, "John." That was all that he said. And so then I got up. I was awake. I got up and I followed him. And he led me into the kitchen.
 
+[02:38:01] Art Bell:  
+Mm-hmm.
+
+[02:38:01] Caller 35:  
 I flipped on the switch. Light went on. He disappeared. So I went to the door, and it was dead bolted and still chained. So actually, I wasn't scared that night when it happened. However, every night there on out, I went to sleep with the light on for quite a while.
 
 [02:38:19] Art Bell:  

@@ -287,10 +287,10 @@ That's
 And I also consider it quite arrogant for individual for human beings who did not create the color differences, which I believe to be rather beautiful from a panoramic point of view.
 
 [00:34:03] Art Bell:  
-Actually, I do too,
+Actually, I do too.
 
-[00:34:05] Emmanuel McLittle:  
-And we would be quite arrogant to attempt to get rid of them.
+[00:34:03] Emmanuel McLittle:  
+Did not create differences, and we would be quite arrogant to attempt to get rid of them.
 
 [00:34:13] Art Bell:  
 Yeah, but wouldn't we also be arrogant to prevent that change? In other words, as it occurs naturally, whether it's black and brown, or Asian, or white, or whatever intermarrying.

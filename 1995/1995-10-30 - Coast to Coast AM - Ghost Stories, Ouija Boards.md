@@ -2834,7 +2834,13 @@ But personally, I mean, believe me, I've jumped out of too many helicopters and 
 I hear you, sir, and I believe you.
 
 [02:40:13] Caller 26:  
-Very unbelievable, but no, unbelievable's also.
+Very unbelievable, but
+
+[02:40:15] Art Bell:  
+No, it's not.
+
+[02:40:15] Caller 26:  
+Very believable's also.
 
 [02:40:16] Art Bell:  
 I appreciate your call. Thank you, Jacksonville, Florida. I do. I hear you and I believe you. And you should believe people like that too, because these things do happen. It's part of our world, unless you turn it off. And I guess you can turn it off. And if you do, in all likelihood, these things will not occur to you or around you, or you will not be aware of them, and you may laugh at them.

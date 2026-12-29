@@ -80,10 +80,16 @@ Right.
 Valles Marineris, which is this 3,000-mile-long canyon that stretches across a quarter of Mars. It's about 2 miles deep in some places. It makes the Grand Canyon look like a rivulet. And drum roll, please. The so-called face on Mars.
 
 [00:26:34] Art Bell:  
-Oh, now the face on Mars.
+Oh, now the face on Mars. Now-
 
 [00:26:36] Richard C. Hoagland:  
-Now a high priority target for NASA. Isn't that- no? Isn't that, as the Church Lady would say, special?
+A high priority target for NASA?
+
+[00:26:40] Art Bell:  
+Isn't that- now, isn't-
+
+[00:26:42] Richard C. Hoagland:  
+Isn't that, as the Church Lady would say, special?
 
 [00:26:44] Art Bell:  
 Isn't that special? Yes. Now, how do you suppose this has happened? Now, as we know, there's been some changes at NASA. You know, some of the people in high positions are now gone. Other people are there, and things have changed a little bit. But I mean, certainly the face on Mars was never a high priority. If anything, it was as low as they could make it. It was if you really push us, we, you know, we don't think it's interesting. It's an anomaly of nature, whatever. It's just not interesting. And now all of a sudden, it's a high priority. How can that be?
@@ -557,7 +563,13 @@ So I say, like the new book, for instance, is suspense, adventure story, comic n
 Oh, it's actually a bit of a step away from the norm for you, isn't it?
 
 [00:51:21] Dean Koontz:  
-I'm always kind of stepping away from the norm. Yeah. Publishers like you to do the same thing time after time after time, and I am a guy with I was a slacker as a kid, so and I've maintained a low boredom threshold. So if I'm not entertaining myself every time I sit down here, I don't want to be doing this. So I have to be doing something different all the time.
+I'm always kind of stepping away from the norm.
+
+[00:51:23] Art Bell:  
+Away from the norm.
+
+[00:51:24] Dean Koontz:  
+Yeah. Publishers like you to do the same thing time after time after time, and I am a guy with I was a slacker as a kid, so and I've maintained a low boredom threshold. So if I'm not entertaining myself every time I sit down here, I don't want to be doing this. So I have to be doing something different all the time.
 
 [00:51:41] Art Bell:  
 Well, when I said horror, I mean a lot of what you've written is horrific.
@@ -941,7 +953,13 @@ That's true. In fact, there are people who have the great majority of their brai
 Well, I've heard of that also, and it works perfectly fine within my worldview.
 
 [02:25:08] Art Bell:  
-There's another interesting thing and to consider, and that is that our brain is not the totality of our memories. There have been a lot of interesting organ transplants that have gone on, and I've interviewed a number of people. One lady in particular who received the heart and lungs of a young man. You may have heard this in the news. It hit the national news. And when she awoke from the operation, she had immediate cravings for things that only an 18-year-old would want. I mean, she was in her forties or fifties. I forget. But she had these cravings that would only be associated with about an 18-year-old. And then here's the topper: she went to sleep one night shortly after the operation and dreamed the name of her donor. Ah. Something kept very tightly from the recipient of organs. Now that might suggest that there's a cellular memory in places other than our brain that all the cells of our body may contain some sort of something that gets transferred.
+There's another interesting thing and to consider, and that is that our brain is not the totality of our memories. There have been a lot of interesting organ transplants that have gone on, and I've interviewed a number of people. One lady in particular who received the heart and lungs of a young man. You may have heard this in the news. It hit the national news. And when she awoke from the operation, she had immediate cravings for things that only an 18-year-old would want. I mean, she was in her forties or fifties. I forget. But she had these cravings that would only be associated with about an 18-year-old. And then here's the topper: she went to sleep one night shortly after the operation and dreamed the name of her donor.
+
+[02:26:02] Dean Koontz:  
+Ah.
+
+[02:26:03] Art Bell:  
+Ah. Something kept very tightly from the recipient of organs. Now that might suggest that there's a cellular memory in places other than our brain that all the cells of our body may contain some sort of something that gets transferred.
 
 [02:26:20] Dean Koontz:  
 There is a book out there with a fairly new theory in it, proposed by serious scientists, called the Living Energy Universe, which proposes that memory exists essentially at the cellular level in almost everything, every in everything that's living. They even propose the possibility that that light particles themselves have memory, and it's a very complicated argument, but fascinating. And it plays to right what you've said that that memory may exist, that our concept of ourselves may exist in more places than just the brain.

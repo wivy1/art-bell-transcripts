@@ -1111,10 +1111,22 @@ Plus, I have a new prophecy video which will be coming out in December. And anyo
 All right. All right.
 
 [01:29:03] Chet Snow:  
-Get that out of the way. I want to come back just for a second, Art, because I think one of the things that what I'm - you're kind of dancing around, and other people on this is, are there any solutions? That's the real crux of the matter here. Are there any solutions to this? Well, I don't know if there are any physical solutions.
+Get that out of the way. I want to come back just for a second, Art, because I think one of the things that what I'm - you're kind of dancing around, and other people on this is, are there any solutions? That's the real crux of the matter here. Are there any solutions to this? Well,
 
-[01:29:22] Art Bell:  
-Doctor, we're at the bottom of the hour, and so we'll be right back, and I'll let you answer it. For my part, in the old days, remember the high and mighty, the point of no return. I think it's been passed, but that's the dark side. We'll be back.
+[01:29:17] Art Bell:  
+Hold that, hold -
+
+[01:29:17] Chet Snow:  
+I don't know if there are any physical solutions
+
+[01:29:20] Art Bell:  
+Doctor, we're -
+
+[01:29:20] Chet Snow:  
+to earth changes.
+
+[01:29:21] Art Bell:  
+We're at the bottom of the hour, and so we'll be right back, and I'll let you answer it. For my part, in the old days, remember the high and mighty, the point of no return. I think it's been passed, but that's the dark side. We'll be back.
 
 [01:30:06] Art Bell (recording):  
 If you enjoyed Dreamland's weekly news segments by Linda Moulton Howe, which features updates about mysterious phenomena, then you might want to know more about her books and documentaries. Linda Moulton Howe is an Emmy award-winning television producer, writer, and researcher of Earth mysteries linked to non-human intelligences. Her books and videos provide scientific data and firsthand eyewitnesses. Linda Moulton Howe's two books, An Alien Harvest and Glimpses of Other Realities, are acclaimed for their quality, depth, photographs, and drawings. If you are interested in learning more about the mysterious animal mutilations, crop circles, UFO sightings, the human abduction syndrome, and government knowledge about these worldwide phenomena, you will enjoy these books and videos available directly from LMH Productions. You can dial 1-800-707-9993 to order. That's 1-800-707-9993.

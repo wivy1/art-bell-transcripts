@@ -1304,7 +1304,7 @@ No, no, no, no, because she was on TV on and she's very famous. And she said-
 Sylvia Browne?
 
 [01:16:01] Caller 15 (Dan):  
-Yeah, Sylvia. Yeah.
+Yeah, Sylvia. Yeah, that's the one.
 
 [01:16:02] Art Bell:  
 Okay.
@@ -2526,10 +2526,22 @@ And maybe something catastrophic happened back then. Maybe, maybe it actually is
 Yeah, maybe. The question is, what would you do?
 
 [02:09:13] Caller 29 (Charlie):  
-Well, I have 40 acres out in the Fernley area. 40, 40 acres. Yeah.
+Well, I have 40 acres out in the Fernley area.
+
+[02:09:18] Art Bell:  
+40, 40 acres?
+
+[02:09:19] Caller 29 (Charlie):  
+Yeah.
 
 [02:09:20] Art Bell:  
-Wow. So you could let a lot of people on, huh?
+Wow.
+
+[02:09:21] Caller 29 (Charlie):  
+And-
+
+[02:09:21] Art Bell:  
+So you could let a lot of people on, huh?
 
 [02:09:24] Caller 29 (Charlie):  
 Sure. Actually, it's up a hill too, but there's extinct volcanoes around. Hopefully, they don't go off. However.

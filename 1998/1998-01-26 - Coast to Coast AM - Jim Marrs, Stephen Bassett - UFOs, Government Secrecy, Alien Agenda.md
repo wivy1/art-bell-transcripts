@@ -17,7 +17,7 @@ It is good morning. In a moment comes Jim Marrs, who used to be a reporter with 
 Thank you, Art. Lots of things to talk about tonight.
 
 [00:04:35] Art Bell:  
-There certainly are. Beginning with the whole business surrounding the president, I guess that's where we had to start off. The Dallas Morning News denying a story that actually retracting a story that a Secret Service agent had caught the president with his pants down.
+There certainly are. Beginning with the whole business surrounding the president, I guess that's where we ought to start off. The Dallas Morning News denying a story that actually retracting a story that a Secret Service agent had caught the president with his pants down.
 
 [00:04:58] Jim Marrs:  
 Well, and that sounds pretty bogus to me to begin with, because the Secret Service is there to protect the president both physically and also his reputation.
@@ -239,7 +239,7 @@ Yeah, let me stop you very quickly. There was a program about a week ago on an a
 I don't think so. I may not have.
 
 [00:26:14] Art Bell:  
-Okay, put on by the UPN network, and it was about an abduction of an entire family. And it was run as a real program, in other words, with real eight-millimeter footage. And UPN at the end actually ran credits like Alien One, Alien Two, played by so-and-so, and they ran it as a is this real kind of deal? So you didn't hear about that?
+Okay. It was put on by the UPN network, and it was about an abduction of an entire family. And it was run as a real program, in other words, with real eight-millimeter footage. And UPN at the end actually ran credits like Alien One, Alien Two, played by so-and-so, and they ran it as a is this real kind of deal? So you didn't hear about that?
 
 [00:26:41] Jim Marrs:  
 No, I'm not familiar with that issue.
@@ -785,7 +785,7 @@ Oh, open government basically is her platform.
 Right, and so I'll hang up and listen to his comments if he please please share that with us.
 
 [01:28:26] Art Bell:  
-All right, you did, I guess, as Stephen suggested, fly Phoenix.
+All right, you did, I guess, as Stephen suggested, fly to Phoenix?
 
 [01:28:30] Jim Marrs:  
 Yes, yes, I did, and I met Frances Barwood, and she's just a delightful lady.

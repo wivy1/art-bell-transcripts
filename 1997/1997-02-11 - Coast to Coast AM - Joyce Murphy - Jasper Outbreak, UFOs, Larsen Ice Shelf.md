@@ -161,7 +161,13 @@ How far did the newspaper reports go in reporting the details that we've got her
 Ah, this was all in the paper that I have, and they said that the possible causes were anything from a UFO to some strange disease. They ranged from a UFO to a strange disease. So from that, I assume that someone must have seen a UFO.
 
 [00:11:05] Art Bell:  
-Okay. Well, we will get to that. Yeah. Is there a follow-up? Are these children now better?
+Okay. Well, we will get to that.
+
+[00:11:07] Joyce Murphy:  
+Yeah.
+
+[00:11:08] Art Bell:  
+Is there a follow-up? Are these children now better?
 
 [00:11:12] Joyce Murphy:  
 Ah, they're not. No one has died from it, and I don't know whether anybody is still in the hospital. Some understand were hospitalized, and
@@ -580,7 +586,7 @@ You know, taught school, and but I don't think so. That headache would have real
 I mean, there could be some sort of group psychological thing, but now that they have found a unknown compound in their blood and urine samples, obviously it was real. Something really occurred there, and I hate to even suggest this, Joyce. I don't know if you're familiar, whether you listen to the show or not, but there's
 
 [00:29:15] Joyce Murphy:  
-Are why do why we don't get it very easily here? I have to go to RealAudio.
+Occasionally, Art. Why do - why - we don't get it very easily here. I have to go to RealAudio.
 
 [00:29:19] Art Bell:  
 I see. There's a U.S. Title Code 50 that allows the U.S. government with something like 30 days' notification to experiment chemically or biologically on American citizens. And I'm not saying that's what this was because I have no way of knowing. It's just a wild guess. And then there's of course the question of the UFO as well.
@@ -1686,10 +1692,10 @@ Yes. Well, of course you do. We know that you are a patriotic man, and we feel t
 Look, whether I am or not is not material to what you have to say. You called here to talk on the air in front of millions of people about something. So go ahead and spit it out.
 
 [01:32:48] Caller 12:  
-Okay. Well, what's happening in Jasper is we the American people need to expect more of this. This is something that is quite, quite necessary. It is. Necessary.
+Okay. Well, what's happening in Jasper is we the American people need to expect more of this. This is something that is quite, quite necessary. It is, it is-
 
-[01:33:07] Art Bell:  
-Necessary to make our schoolkids sick.
+[01:33:06] Art Bell:  
+Necessary. Necessary to make our schoolkids sick.
 
 [01:33:10] Caller 12:  
 Well, we have a certain experimentation. But the title, the Title 50, we have to understand is what you know. The government, what the government has put forth is, you, you would, I'm sure you would agree, is good for the American people.
@@ -2906,7 +2912,7 @@ Well, if you were listening the other day, that's what the whole program was abo
 But they, you tried to get them to name names.
 
 [02:23:26] Art Bell:  
-And they wouldn't, and they still haven't. Nothing has happened.
+And they wouldn't, and they still haven't. Nothing, nothing has changed.
 
 [02:23:29] Caller 31 (Jim):  
 Nothing. It's just dead ended.

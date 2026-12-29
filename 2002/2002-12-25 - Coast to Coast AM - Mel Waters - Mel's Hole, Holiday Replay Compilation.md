@@ -776,10 +776,10 @@ But something created before Roosevelt would even died. You know, when they crea
 Should have made the deal the day before.
 
 [00:32:39] Mel Waters:  
-He should have made the deal.
+He should have made the deal. Well, well-
 
 [00:32:41] Art Bell:  
-Well, well, so now, so somehow, do you remember where you got these coins?
+So, so now, so somehow, do you remember where you got these coins?
 
 [00:32:49] Mel Waters:  
 Yeah, they were on my property.
@@ -1586,7 +1586,7 @@ Oh, Mel.
 This is what I'm telling you about right now is that this one here is so different from the one that I had in Ellensburg, like totally different, mostly because of this metal around it.
 
 [00:57:43] Art Bell:  
-Well, when you touch the metal, does it feel metallic? Is it cold as metal?
+Well, when you touch the metal, does it feel metallic? Is it cold as metal would-
 
 [00:57:51] Mel Waters:  
 Oh, this wow, this is interesting because a lot of the fellows that are there and there was five of us that you know towards the end of it and started with two and we ended up with five. But what they say when they're up there, even in the winter time, they can like put their tent and sleeping bag right up against it, keep them nice and warm.
@@ -1850,10 +1850,10 @@ So this was September, and this is January now. That's how long it's been doing 
 Yeah, Northern Nevada is very cold.
 
 [01:09:19] Mel Waters:  
-Oh, it was so.
+Oh, it-
 
-[01:09:23] Art Bell:  
-So, this is like giving off eternal heat.
+[01:09:20] Art Bell:  
+So, so this is like giving off eternal heat?
 
 [01:09:27] Mel Waters:  
 I you know
@@ -1952,10 +1952,16 @@ But with this thing here, you know, if you're beating on it with a you know like
 So it was absorbing probably all noise. I mean, there would have
 
 [01:12:48] Mel Waters:  
-Maybe just sucking it up. Maybe it radiated into the. I have no idea. That's not my area of expertise. All I know is what I could see with my own eyes, and hopefully by the end of tonight, maybe somebody will have some answer.
+Maybe just sucking it up. Maybe it radiated into the gr- I have no idea. That's not my area of expertise. All I know is what I could see with my own eyes, and hopefully by the end of tonight, maybe somebody will have some-
+
+[01:13:06] Art Bell:  
+Answer?
+
+[01:13:07] Mel Waters:  
+Yes.
 
 [01:13:07] Art Bell:  
-Yes. What did the locals believe about this hole?
+What did the locals believe about this hole?
 
 [01:13:11] Mel Waters:  
 Well, well,
@@ -3575,10 +3581,10 @@ No, I have not, and the reason why is that I feel at this point I am. People can
 Have you detected people following you?
 
 [02:23:21] Mel Waters:  
-Well, I'm well. I'll tell you some of the people that I was trying to find have found me. I mean, and I have not left a trail of breadcrumbs out there. But
+Well, I'm well. I'll tell you some of the people that I was trying to find have found me. I mean, and I have not left a trail of breadcrumbs out there, but so I don't-
 
-[02:23:36] Art Bell:  
-So you're not an easy guy to find.
+[02:23:37] Art Bell:  
+Yeah, you're not an easy guy to find.
 
 [02:23:38] Mel Waters:  
 I'm not an easy guy to find. In fact, that that is that all that is also my message to Charlotte, and that is that I'm not around because people badger me all the time, even though I don't have a nickel in my pocket.

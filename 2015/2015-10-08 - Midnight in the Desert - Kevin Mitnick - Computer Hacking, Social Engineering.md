@@ -488,10 +488,28 @@ The judge bought it, or the judge maybe didn't buy it, but just figured
 Didn't matter.
 
 [00:35:51] Kevin Mitnick:  
-Didn't matter. And so I was held in what they called a hole in the Metropolitan Detention Center in L.A. for almost a year. The only way I got out of the hole a year, a year in solitary confinement. The only reason I got out was I agreed to plead guilty. So the prosecutor told my attorney, "If Kevin just you know does what we want." Wait,
+Didn't matter. And so I was held in what they called a hole in the Metropolitan Detention Center in L.A. for almost a year. The only way I got out of the hole-
+
+[00:36:01] Art Bell:  
+What, what, what, what? A year?
+
+[00:36:03] Kevin Mitnick:  
+A year in solitary confinement. The only reason I got-
+
+[00:36:05] Art Bell:  
+What?
+
+[00:36:05] Kevin Mitnick:  
+Out was I agreed to plead guilty. So the prosecutor told my attorney, "If Kevin just, you know-
+
+[00:36:11] Art Bell:  
+My God.
+
+[00:36:12] Kevin Mitnick:  
+Does what we want."
 
 [00:36:13] Art Bell:  
-Wait a minute. What were the actual charges?
+Wait, wait a minute. What were the actual charges?
 
 [00:36:18] Kevin Mitnick:  
 Possession of unauthorized access devices. So I had access codes to be able to dial into MCI, which was a long-distance carrier, and then hacking into DEC, Digital Equipment Corporation, and getting access to source code of one of their security tools that acted as an automated hacker because I wanted to learn how the tool worked. So-
@@ -674,7 +692,13 @@ It was quite interesting.
 All right, that was experience number one with the FBI, right? Or was that the only one?
 
 [00:44:21] Kevin Mitnick:  
-No, no, no. Then I was out on supervised release, and I'm trying to make a long story short. And what had happened is I kind of got out of hacking at the time. I was got into being a gym rat, so I'd be working out all the time. I kind of moved and moved my interest into working out and stuff like that, and moving away from the hacking. And then all of a sudden, I had a horrific experience happen in my family. My brother, my half brother, he was found dead in his car on the passenger side, and you know, in a bad area of Los Angeles. So then I go, I then I knew the cops weren't interested in really investigating this; that he would just be some sort of statistic. So, you know, and I was pretty close to my, you know, my brother at the time, and I just had to find out what was going on. So, I started, you know, getting back into hacking to get into the systems to find out, you know, to look at phone records that might help me identify or figure out what had actually happened to my half brother.
+No, no, no. Then I was out on supervised release, and I'm trying to make a long story short. And what had happened is I kind of got out of hacking at the time. I was got into being a gym rat, so I'd be working out all the time. I kind of moved and moved my interest into working out and stuff like that, and moving away from the hacking. And then all of a sudden, I had a horrific experience happen in my family. My brother, my half brother, he was found dead in his car on the passenger side, and you know, in a bad area of Los Angeles.
+
+[00:44:56] Art Bell:  
+Oh my.
+
+[00:44:56] Kevin Mitnick:  
+So then I go, I then I knew the cops weren't interested in really investigating this; that he would just be some sort of statistic. So, you know, and I was pretty close to my, you know, my brother at the time, and I just had to find out what was going on. So, I started, you know, getting back into hacking to get into the systems to find out, you know, to look at phone records that might help me identify or figure out what had actually happened to my half brother.
 
 [00:45:25] Art Bell:  
 Wow. I mean, how did hacking help you do that?
@@ -1292,7 +1316,19 @@ Well, I mean, Anonymous is not really. It's kind of like a way that people think
 No, this guy's a real McCoy.
 
 [01:23:24] Kevin Mitnick:  
-Oh, he's a real McCoy. So I actually think you know doing you know some of the stuff they're doing is kind of a bad idea because it actually doesn't you know they get a little bit of PR you know so if they hack into some police department and expose the officers' homes address home addresses for example right they get the PR but they are never able to use that to get what they want. In other words, they just never advance their agenda.
+Oh, he's a real McCoy. So I actually think you know doing you know some of the stuff they're doing is kind of a bad idea because it actually doesn't you know they get a little bit of PR you know so if they hack into some police department and expose the officers' homes addre- home addresses, for example.
+
+[01:23:42] Art Bell:  
+Right.
+
+[01:23:42] Kevin Mitnick:  
+They get the PR but they are never able to use that to get what they want.
+
+[01:23:46] Art Bell:  
+All right.
+
+[01:23:46] Kevin Mitnick:  
+In other words, they just never advance their agenda.
 
 [01:23:49] Art Bell:  
 All right, there is something on the internet that's below the internet. You might call it the undernet. You might call it the dark net. What do you know about that?
@@ -1451,7 +1487,13 @@ Yeah, yeah. I how do you view him?
 Well, I'm actually happy about you know I view him as a hero that he was you know exposed that the intelligence agencies in the United States were eavesdropping on us without a court order, without a warrant, and basically analyzing all communications. I don't think though he should have revealed our operations against foreign governments. I think he should have kept that secret and you know kept it to himself. But I do I don't view him as a traitor. I view more as a whistleblower hero type than anything else.
 
 [01:33:41] Art Bell:  
-Okay, well then about half the country agrees with you, and the other half violently not so. And so, overall, your advice is Ed, stay out of the country. Well, that'd be Canadian advice.
+Okay, well then about half the country agrees with you, and the other half violently not so.
+
+[01:33:49] Kevin Mitnick:  
+Right.
+
+[01:33:49] Art Bell:  
+And so, overall, your advice is Ed, stay out of the country. Well, that'd be Canadian advice.
 
 [01:33:56] Kevin Mitnick:  
 I think so. I mean, I kind of seen how the government works firsthand. You know, dealing with them for a number of years. Yeah, and I wouldn't trust it. You know, and you know, I think you know because of the information that you know he exposed that they would probably do any. I mean, they brought down a presidential plane. The president of Bolivia was flying through European airspace. You know, what I don't know if it was a year ago or I don't remember the exact date, and they forced him to land in Austria?
@@ -1664,7 +1706,13 @@ Does not always work, but when we're testing web applications, you know, compani
 Sure,
 
 [01:45:44] Kevin Mitnick:  
-Our success rate is in the very high 90s. But if somebody is saying, "Hey, test our wireless network," and they've deployed it properly, you know, they're using you know proper security technologies, then we might not get in. Or you know, or if they're having us look at what network services are being exposed by you know their servers to the internet, you know, if they're not exposing certain types of applications, if you will, that we could possibly exploit, then we're not going to get it.
+Our success rate is in the very high 90s.
+
+[01:45:46] Art Bell:  
+Yeah.
+
+[01:45:47] Kevin Mitnick:  
+But if somebody is saying, "Hey, test our wireless network," and they've deployed it properly, you know, they're using you know proper security technologies, then we might not get in. Or you know, or if they're having us look at what network services are being exposed by you know their servers to the internet, you know, if they're not exposing certain types of applications, if you will, that we could possibly exploit, then we're not going to get it.
 
 [01:46:14] Art Bell:  
 All right, I want to take a few calls here, if I can. If they want to get in touch with you for work, how do they do that?

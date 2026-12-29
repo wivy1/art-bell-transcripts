@@ -1289,13 +1289,19 @@ Yes, indeed. Excellent actor. I wish I could have met that fellow. Now the new m
 Yes.
 
 [01:20:30] Caller 24:  
-Any sort of firsthand information, anything that the general public doesn't have any knowledge of. Yes,
+Any sort of firsthand information, anything that the general public doesn't have any knowledge of.
 
 [01:20:38] Art Bell:  
-Everything you're going to see in Independence Day, sir, is absolutely true.
+Yes, everything you're going to see in Independence Day, sir,
+
+[01:20:40] Caller 24:  
+Mm-hmm.
+
+[01:20:41] Art Bell:  
+is absolutely true.
 
 [01:20:43] Caller 24:  
-Oh, let's see. Well, okay, yeah. Matter of fact, a couple of questions there for the Doctor Mitchell. There, if he comes.
+Oh, I see. Well, okay, yeah. Matter of fact, a couple of questions there for the Doctor Mitchell. There, if he comes.
 
 [01:20:51] Art Bell:  
 Yes, let's try that.

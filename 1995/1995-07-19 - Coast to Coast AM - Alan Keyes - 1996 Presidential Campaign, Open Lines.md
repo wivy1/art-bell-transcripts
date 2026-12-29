@@ -2038,7 +2038,7 @@ Hi. I hope you got my condolence card on Ghost. I was walking through my booksto
 Thank you.
 
 [02:24:05] Caller 18 (Midiana):  
-Also, I - in one of my letters, I suggested you go see Braveheart, and I hope you did.
+Also, I - in one of my letters, I suggested you go see Braveheart, and I hope you did, because -
 
 [02:24:10] Art Bell:  
 Oh, I have a copy of it, dear.

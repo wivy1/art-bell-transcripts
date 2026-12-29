@@ -2445,7 +2445,13 @@ Yeah.
 What did you predict?
 
 [02:30:29] Caller 56 (Brenda):  
-I predicted A drought and a major find in the Coral Castle area.
+I predicted a drought and a-
+
+[02:30:32] Art Bell:  
+Oh, that's right. That's right.
+
+[02:30:33] Caller 56 (Brenda):  
+Major find in the Coral Castle area.
 
 [02:30:36] Art Bell:  
 Uh huh. That's right. Well, we certainly did have drought in North America. I don't know about Coral Castle, though. I think that was the bonk part.

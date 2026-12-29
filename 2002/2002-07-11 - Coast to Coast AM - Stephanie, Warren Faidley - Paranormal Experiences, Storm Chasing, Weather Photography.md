@@ -935,7 +935,7 @@ Where are you physically right now?
 Physically, I'm in Tucson, Arizona.
 
 [00:35:56] Art Bell:  
-Tucson, Arizona, huh? Well, tell me, did you hear about this mess in the West?
+Tucson, Arizona, huh? Well, tell me, did you hear about this mess in the West today?
 
 [00:36:03] Warren Faidley:  
 Yes, I sure sure did. We had some of the winds down here, but certainly not the intensity that you guys had up there.
@@ -1673,10 +1673,16 @@ Now this should be getting to get very interesting. Warren, you mentioned a phra
 You know the elements that help create the large storm systems, like the perfect storm, for example. It's really a timing of elements coming together at the right time. Whether you're talking about your the wind you had today or the perfect storm, you know it's like a machine. Everything has to work at the right time and come together at the right place to create
 
 [01:30:33] Art Bell:  
-Or the wrong way, depending on your-
+Or the wrong way, depending on your point of view.
 
 [01:30:35] Warren Faidley:  
-The wrong way, correct. And as a matter of fact, I just noticed here this is kind of interesting. They just issued a high risk for tomorrow. Or actually, it would be today. It would be Tuesday for portions of across Minnesota, western Wisconsin, northwestern Iowa.
+The wrong way, correct. And as a matter of fact, I just noticed here this is kind of interesting. They just issued a high risk for tomorrow. Or actually, it would be today. It would be Tuesday.
+
+[01:30:45] Art Bell:  
+For?
+
+[01:30:46] Warren Faidley:  
+For portions of across Minnesota, western Wisconsin, northwestern Iowa.
 
 [01:30:53] Art Bell:  
 So all that heat is about to explode.

@@ -933,7 +933,13 @@ This is interesting,
 And she's done yet much more interesting than this.
 
 [01:23:52] Art Bell:  
-This morning, I'm seeing headlines saying law enforcement authorities arresting ten Middle Eastern men in three states Wednesday on charges of fraudulently obtaining licenses to transport hazardous materials. It says they may have connections to the 19 hijackers of September.
+This morning, I'm seeing headlines saying law enforcement authorities arresting ten Middle Eastern men in three states Wednesday on charges of fraudulently obtaining licenses to transport hazardous materials. It says they may have connections to the 19 hijackers
+
+[01:24:06] David Hagberg:  
+Mm-hmm.
+
+[01:24:07] Art Bell:  
+Uh, of September.
 
 [01:24:07] David Hagberg:  
 Not here in Florida, a little town called Belle Glade. It's in the interior of the state. It's a farming community where there's a lot of crop dusters. Atta and some of these other guys who died, who you know were flying the airplanes that flew into the trade towers and all that. They were very insistent and wanting to know all about
@@ -1319,10 +1325,10 @@ I'm a special forces member. All right, I'm out of First Group, and I get flash 
 Well, I'm not. I am, and I'm not. I'm connected with-I'm connected with some people who are CIA who give me the tone and flavor of what's going on. That's one.
 
 [01:59:07] Art Bell:  
-Yeah, you're obviously connected.
+Yeah, you're obviously connected. You read this book.
 
-[01:59:08] David Hagberg:  
-You read. And number two, I read all the available literature. You understand? In our free society, you want to learn how to make a nuclear weapon? Just go to the library and look it up. They're going to show you how to do it. So I take what I can get out of real-world news services, sources like Jane's Defence Weekly, on talking with CIA people or ex-CIA people. And right down the road from me, about 10 miles away, is the SEAL UDT Museum, and I hang out there a lot, talk about these. I have some know some people who were SEALs, and Bill Terrell's son is a SEAL, lives just south of here, was a SEAL, and so all I do is get the flavor. The rest, honest to God, it's as easy as I make it up, but I make it up. It's fiction. I make it up based on real-world happenings. And if I were in a position of let's say command, then this is the things I would be saying and doing. And sometimes it's correct. Sometimes it's not so correct.
+[01:59:09] David Hagberg:  
+And n-And number two, I read all the available literature. You understand? In our free society, you want to learn how to make a nuclear weapon? Just go to the library and look it up. They're going to show you how to do it. So I take what I can get out of real-world news services, sources like Jane's Defence Weekly, on talking with CIA people or ex-CIA people. And right down the road from me, about 10 miles away, is the SEAL UDT Museum, and I hang out there a lot, talk about these. I have some know some people who were SEALs, and Bill Terrell's son is a SEAL, lives just south of here, was a SEAL, and so all I do is get the flavor. The rest, honest to God, it's as easy as I make it up, but I make it up. It's fiction. I make it up based on real-world happenings. And if I were in a position of let's say command, then this is the things I would be saying and doing. And sometimes it's correct. Sometimes it's not so correct.
 
 [02:00:07] Art Bell:  
 All right, wildcard line. You're on the air.

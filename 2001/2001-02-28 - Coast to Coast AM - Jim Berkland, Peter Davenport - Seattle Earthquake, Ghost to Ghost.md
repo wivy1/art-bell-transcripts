@@ -683,7 +683,13 @@ I'm kind of and Mike would be talking to Mary Ann. See, and so what are they goi
 A full hour of this.
 
 [00:36:26] Mark Schwab:  
-A full hour of this stuff. Great. I would then put- I was on hold and ready to hang up during our four o'clock newscast, which would have been around the clock, top of the hour, been an hour. And all of a sudden, I hear a water faucet in the bathroom down the hall, just like start to run a little bit of water.
+A full hour of this stuff.
+
+[00:36:27] Art Bell:  
+Great.
+
+[00:36:28] Mark Schwab:  
+I would then put- I was on hold and ready to hang up during our four o'clock newscast, which would have been around the clock, top of the hour, been an hour. And all of a sudden, I hear a water faucet in the bathroom down the hall, just like start to run a little bit of water.
 
 [00:36:41] Art Bell:  
 Nobody else is in the house?
@@ -1071,10 +1077,28 @@ Just give me your best shot.
 The most recent, I was asleep at my girlfriend's place, and I had had a bad cough, and so during the night while I was coughing, I popped a lozenge in my mouth, and I felt four taps on my shoulder. I was asleep with a cough drop in my mouth.
 
 [01:19:05] Art Bell:  
-You're not supposed to do that anyway. Right, cough drop in your mouth.
+You're not supposed to do that anyway.
+
+[01:19:07] Caller 3:  
+Right.
+
+[01:19:07] Art Bell:  
+Sleep with a cough drop in your mouth. All right.
 
 [01:19:09] Caller 3:  
-Right. Well, it was the only way I could sleep. Right. And they were such heavy taps that I woke my girlfriend and asked her, you know, did you have to, did you have to hit me like that? You know. Yep. And it just made sense that I thought it was her telling me that I had a cough drop in my mouth. But it was such a serious physical touch that there, you know, there could be no way that it was anything else than her.
+Right. Well, it was the only way I could sleep.
+
+[01:19:11] Art Bell:  
+Right.
+
+[01:19:13] Caller 3:  
+And they were such heavy taps that I woke my girlfriend and asked her, you know, did you have to, did you have to hit me like that? You know.
+
+[01:19:23] Art Bell:  
+Yep.
+
+[01:19:24] Caller 3:  
+And it just made sense that I thought it was her telling me that I had a cough drop in my mouth. But it was such a serious physical touch that there, you know, there could be no way that it was anything else than her.
 
 [01:19:42] Art Bell:  
 Only it was.

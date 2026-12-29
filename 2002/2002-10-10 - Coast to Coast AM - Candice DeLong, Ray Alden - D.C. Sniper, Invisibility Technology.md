@@ -1264,7 +1264,13 @@ And the only, again, the only thing standing in the way of how much reduction yo
 Yes, that's fair. And there's different. You can do it in. There's many different ways in terms of resolution, like we discussed, or the number of views that you're making available, or pixel size.
 
 [01:30:43] Art Bell:  
-All right. So, okay, I see exactly what you're saying. So then, for example, a tank at a mile to the human eye would be a pretty small target, right? And it wouldn't take a whole lot of pixels to fill that area in and virtually make it invisible.
+All right. So, okay.
+
+[01:30:44] Ray Alden:  
+Frequency.
+
+[01:30:44] Art Bell:  
+I see exactly what you're saying. So then, for example, a tank at a mile to the human eye would be a pretty small target, right? And it wouldn't take a whole lot of pixels to fill that area in and virtually make it invisible.
 
 [01:31:02] Ray Alden:  
 Yes.
@@ -1483,10 +1489,10 @@ And then why do we build the B-2?
 Well, it's let's say may not apply to every circumstance.
 
 [01:47:11] Art Bell:  
-I throw that one up there.
+Thought I'd throw that one up there.
 
 [01:47:12] Ray Alden:  
-The fact is that as soon as any technology like this here, I'm sure that people already are aware how to defeat it, or working on how to defeat it. It, but
+The fact is that as soon as any technology like this here, I'm sure that people already are aware how to defeat it, or working on how to defeat it. It, but it doesn't-
 
 [01:47:26] Art Bell:  
 How would you? How would you defeat it, Ray?
@@ -1540,7 +1546,7 @@ Well, no. I think in one year I could put somebody on. We can put somebody somet
 That's quite a claim, Ray.
 
 [01:52:17] Ray Alden:  
-That's the objective. That's what the business plan calls for.
+That's the objective. That's what the business plan calls for. Again-
 
 [01:52:20] Art Bell:  
 How realistic is the objective?

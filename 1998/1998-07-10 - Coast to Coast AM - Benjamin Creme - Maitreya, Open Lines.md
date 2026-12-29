@@ -656,7 +656,13 @@ Maitreya overshadowed Jesus from the baptism to the crucifixion, 2,000 years ago
 Well, Benjamin,
 
 [00:55:31] Benjamin Creme:  
-Jesus is now one of his closest associates, as advanced. What you mentioned earlier, ascended masters.
+And Jesus is now one of his closest associates.
+
+[00:55:35] Art Bell:  
+Associates.
+
+[00:55:35] Benjamin Creme:  
+One of the, as advanced, what you mentioned earlier, ascended masters.
 
 [00:55:41] Art Bell:  
 Well, what would you say to Christians who await the return of Christ?

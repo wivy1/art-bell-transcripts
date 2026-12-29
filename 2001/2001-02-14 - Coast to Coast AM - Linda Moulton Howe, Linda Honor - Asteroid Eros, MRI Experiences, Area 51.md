@@ -743,7 +743,13 @@ What Illinois town was this?
 In Bloomington, Illinois.
 
 [01:39:42] Art Bell:  
-Bloomington. That's right. Pretty modern town, right?
+Bloomington. That's right.
+
+[01:39:43] Caller 3 (Sparrow):  
+Mm-hmm.
+
+[01:39:44] Art Bell:  
+Pretty modern town, right?
 
 [01:39:46] Caller 3 (Sparrow):  
 It's a pretty modern town. Now there are a couple of people there who are doing things with native people and who are now raising buffalo.
@@ -1163,7 +1169,13 @@ Fine, thank you. I listened to you on my CC Radio at WOAI in San Antonio, WLS in
 All right. CC Radio will do that with ease.
 
 [02:04:02] Caller 6 (Ann):  
-This is wonderful. Yes. I have a dimensional experience story for you.
+This is wonderful.
+
+[02:04:04] Art Bell:  
+Yes.
+
+[02:04:05] Caller 6 (Ann):  
+I have a dimensional experience story for you.
 
 [02:04:08] Art Bell:  
 Oh.
@@ -1397,7 +1409,13 @@ Yeah, yes, we're calling down in Area 51 now.
 Yes.
 
 [02:10:31] Caller 7:  
-He was a centrifuge operator. Centrifuge. Yeah. Basically, what he did was spin parts around. God, guess at G ratings. What he told me. He's been.
+He was a centrifuge operator.
+
+[02:10:33] Art Bell:  
+Centrifuge.
+
+[02:10:35] Caller 7:  
+Yeah. Basically, what he did was spin parts around. God, guess at G ratings. What he told me. He's been.
 
 [02:10:43] Art Bell:  
 He's spun what?
@@ -1409,7 +1427,13 @@ Yeah. They would sat inside of a compartment. I'm sure people seen before. You k
 Oh, in order to give a G test, you mean?
 
 [02:10:54] Caller 7:  
-Yeah. Yes. Uh huh. They would black out and all that stuff. He said, "Always blacked out and vomited sometimes." But anyway, he said that during the time when he was working there, that the area was under quite a bit of construction.
+Yeah.
+
+[02:10:55] Art Bell:  
+Yes. Uh huh.
+
+[02:10:55] Caller 7:  
+They would black out and all that stuff. He said, "Always blacked out and vomited sometimes." But anyway, he said that during the time when he was working there, that the area was under quite a bit of construction.
 
 [02:11:11] Art Bell:  
 Listen, I'm going to have to ask you to hold on through the break. Can you do that?
@@ -2240,7 +2264,13 @@ I didn't move the last time. Anyways, I'm driving. I see something. I'm followin
 Oh Lordy!
 
 [03:19:32] Caller 14:  
-And where that came from, I have no idea. Another thing, I saw an entity last year, a rather frightening entity. Oh. It entered my house and walked down my hallway and walked between my children's room and. As I went to go after it, my wife told me not to.
+And where that came from, I have no idea. Another thing, I saw an entity last year, a rather frightening entity.
+
+[03:19:41] Art Bell:  
+Oh?
+
+[03:19:42] Caller 14:  
+It entered my house and walked down my hallway and walked between my children's room and. As I went to go after it, my wife told me not to.
 
 [03:19:54] Art Bell:  
 Meaning she must have seen it too.
@@ -2627,13 +2657,13 @@ An hour.
 Yeah. Oh, good. An hour.
 
 [03:30:26] Art Bell:  
-An hour inside the blood donation.
+An hour inside the beloved machine.
 
 [03:30:27] Caller 16:  
-I can't wait.
+Oh, I can't wait. Okay.
 
 [03:30:29] Art Bell:  
-Okay. You are weird.
+You are weird.
 
 [03:30:29] Caller 16:  
 I am just. I know. But see, it makes me sort of. Well. I. They slide me in the-
@@ -2641,8 +2671,14 @@ I am just. I know. But see, it makes me sort of. Well. I. They slide me in the-
 [03:30:36] Art Bell:  
 I know how it works.
 
-[03:30:38] Caller 16:  
-Case. Yeah. Whatever. It reminded me of a coffin. You know.
+[03:30:37] Caller 16:  
+Case.
+
+[03:30:37] Art Bell:  
+Yep.
+
+[03:30:37] Caller 16:  
+Whatever. It reminded me of a coffin. You know.
 
 [03:30:40] Art Bell:  
 It is like a.

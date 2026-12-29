@@ -704,7 +704,13 @@ Coming over the entire West Coast. Wow.
 Okay, the entire West Coast, huh?
 
 [00:53:35] Caller 14 (Laurie):  
-Yes, from California up to Vancouver, and I think it's because we are living on the Ring of Fire.
+Yes, from California up to Vancouver,
+
+[00:53:38] Art Bell:  
+Okay.
+
+[00:53:38] Caller 14 (Laurie):  
+and I think it's because we are living on the Ring of Fire.
 
 [00:53:44] Art Bell:  
 Yes, you certainly are, as I am here.
@@ -1420,7 +1426,7 @@ Okay, your name and where are you?
 I'm Richard and I'm in Santa Barbara, California.
 
 [01:34:44] Art Bell:  
-Excellent. I await your prediction.
+Excellent. Okay. I await your prediction.
 
 [01:34:47] Caller 29 (Richard):  
 Ah, you're going to like this one. It's basically going to be a real interesting effect on the political system. There's going to be a group of people that are going to come out of nowhere, and they're basically going to volunteer to take a lie detector test on a regular basis in order to give us peace of mind. And these people are going to go zooming right into office. We're going to have basically a whole new government full of honest people by 2012, and it starts in 2010 with the elections coming up because there's going to be a lot of honest people that are going to give us peace of mind by saying, "You know what? I'll take a lie detector test." I know they're not 100% reliable, but neither are congressmen and senators. If 2% to 10% of the population can fool a lie detector, all that means would be that 2% to 10% of the population, I mean, the Congress and the Senate, would be able to put one over on us. I mean, the oath of office. And I got this dream, oh God, about 20 years ago.
@@ -2279,7 +2285,7 @@ Okay. Plead denied. Sorry.
 Yeah, I was just figuring with the 500 in Chicago. You know, like 500 students, and I'm thinking, how could it go down and seven police officers shot within a month in Seattle?
 
 [02:14:23] Art Bell:  
-It went down, sir.
+It did. It did. It went down, sir.
 
 [02:14:25] Caller 47 (Keith):  
 Yeah. Okay. My prediction. Oh, by the way, this is Keith in Hamilton, Ontario.
@@ -2330,9 +2336,15 @@ Okay. All right. Do you have a prediction?
 I absolutely do. I actually have two. I'm gonna. I know you only have time for one.
 
 [02:17:13] Art Bell:  
-That's true. Go with less depressing.
+That's true.
 
-[02:17:15] Caller 48 (Mitch):  
+[02:17:13] Caller 48 (Mitch):  
+Go with less, less depressing.
+
+[02:17:15] Art Bell:  
+Okay.
+
+[02:17:17] Caller 48 (Mitch):  
 Well, let's go with my prediction within, and unfortunately, this could be within the next two months. A 5.0 earthquake or better in the San Francisco Bay Area.
 
 [02:17:31] Art Bell:  

@@ -1714,7 +1714,19 @@ Okay, but that's in Harvey Wasserman's dream world.
 No, no, no, Art. It's put your money on it. You and I can talk in 10 years, and I will tell you right now that there will be $1 trillion invested in renewables within the next 20 years.
 
 [01:38:00] Art Bell:  
-Harvey, I hope you're right. I know I'm right. I think it's a dream world. I think that we're going to use every last drop of oil.
+Harvey, I hope you're right.
+
+[01:38:02] Harvey Wasserman:  
+I know I'm right.
+
+[01:38:02] Art Bell:  
+But I think it's a dream world.
+
+[01:38:04] Harvey Wasserman:  
+No.
+
+[01:38:04] Art Bell:  
+I think that we're going to use every last drop of oil.
 
 [01:38:09] Harvey Wasserman:  
 I tell you one thing, Art. If we use every last drop of oil, we won't be alive. The planet can't sustain that kind of pollution burden, and we're real close-

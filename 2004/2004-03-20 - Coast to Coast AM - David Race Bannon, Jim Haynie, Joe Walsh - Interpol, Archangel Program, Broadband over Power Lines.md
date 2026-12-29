@@ -437,7 +437,13 @@ Hi, this is Larry in Fort Lauderdale. I had a comment and then a question. I was
 Yes, sir.
 
 [00:53:44] Caller 2 (Larry):  
-And one thing I noticed, it reaffirmed something that I've been driving home during planning stages with people and organizations and government and law enforcement organizations that are planning to buy systems is don't throw away the point-to-point simplex radio systems, and for your listeners, those are radios that are like walkie-talkies, where you can always put one radio up. Even if you have to put an antenna on top of a fire truck ladder, you can talk from one radio to another without being dependent upon a lot of electronics that the trunk systems require.
+And one thing I noticed, it reaffirmed something that I've been driving home during planning stages with people and organizations and government and law enforcement organizations that are planning to buy systems is don't throw away the point-to-point simplex radio systems,
+
+[00:54:01] Art Bell:  
+That's right.
+
+[00:54:01] Caller 2 (Larry):  
+and for your listeners, those are radios that are like walkie-talkies, where you can always put one radio up. Even if you have to put an antenna on top of a fire truck ladder, you can talk from one radio to another without being dependent upon a lot of electronics that the trunk systems require.
 
 [00:54:17] Art Bell:  
 Yes.
@@ -1022,10 +1028,10 @@ Yeah, a big tip-off. And as much as I hate to say it, there's just scars all ove
 Actually, Doctor, you spent some time in a North Korean political prison. A North Korean political prison.
 
 [01:51:59] David Race Bannon:  
-Yes, I was involved in an assignment where we were tracking a double agent who was working for Interpol and was also a North Korean mole. During the confrontation, I was captured, taken in South Korea, and taken across the border to North Korea, where I spent three days in a North Korean slave labor camp, where they tortured me to acquire information regarding Interpol and Interpol's knowledge of North Korean moles within South Korea,
+Yes, I was involved in an assignment where we were tracking a double agent who was working for Interpol and was also a North Korean mole. During the confrontation, I was captured, taken in South Korea, and taken across the border to North Korea, where I spent three days in a North Korean slave labor camp, where they tortured me to acquire information regarding Interpol and Interpol's knowledge of North Korean moles within South Korea.
 
 [01:52:34] Art Bell:  
-So that was kind of a departure from the usual M.O., and this was just straight out intelligence kind of things they wanted to know.
+Uh-huh. So that was kind of a departure from the usual M.O., and this was just straight out intelligence kind of things they wanted to know.
 
 [01:52:43] David Race Bannon:  
 It was, and the nature of the intelligence community is such that there's always gray lines and crossovers of that nature.

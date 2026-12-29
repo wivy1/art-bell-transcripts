@@ -164,13 +164,19 @@ There has been no movement in the last two or three days. However, the scientist
 All right, you and you know as well as I do, there are reports suggesting if we discover life, it would upset every paradigm from here to Christmas.
 
 [00:22:45] Richard C. Hoagland:  
-Well, it will. So
+Well, it will. So?
 
 [00:22:47] Art Bell:  
-And so, well, I know.
+And so-
+
+[00:22:47] Richard C. Hoagland:  
+Who cares?
+
+[00:22:48] Art Bell:  
+Well, I know.
 
 [00:22:49] Richard C. Hoagland:  
-Who cares?
+Who cares, Art?
 
 [00:22:50] Art Bell:  
 Not Richard C. Hoagland.
@@ -293,7 +299,13 @@ Well, I mean, in terms of what they're concerned with, which is things like Okla
 You know what? It's probably a pretty good bet.
 
 [00:36:04] Richard C. Hoagland:  
-No, I think it's a very bad bet, and I will tell you why. Because the physics is changing. Remember, I keep saying the good are getting better. I have seen a series of faxes and communications coming in that are very affirming to my point of view, which is that people do care. They have a longer vision. Remember, this is a society that was built on the idea of a frontier. The only frontier left is space, the final frontier. And people in there got, even if it isn't spelled out, they know that our destiny is somehow inextricably connected to figuring out what's really out there and making it work for us here. And the fact that we've had our space programs stolen by a handful of people over the last 30 years, and they've been making decisions without any by your leave, and now, of course, we come to the most extraordinary, most amazing possibility.
+No, I think it's a very bad bet, and I will tell you why. Because the physics is changing. Remember, I keep saying the good are getting better.
+
+[00:36:11] Art Bell:  
+Mm-hmm.
+
+[00:36:12] Richard C. Hoagland:  
+I have seen a series of faxes and communications coming in that are very affirming to my point of view, which is that people do care. They have a longer vision. Remember, this is a society that was built on the idea of a frontier. The only frontier left is space, the final frontier. And people in there got, even if it isn't spelled out, they know that our destiny is somehow inextricably connected to figuring out what's really out there and making it work for us here. And the fact that we've had our space programs stolen by a handful of people over the last 30 years, and they've been making decisions without any by your leave, and now, of course, we come to the most extraordinary, most amazing possibility.
 
 [00:36:55] Art Bell:  
 Yes.
@@ -320,7 +332,13 @@ All right, I've got a fax here. I've got a fax here from Paul. He says simply, "
 Oh man, dead from the neck up. End of discussion.
 
 [00:40:15] Art Bell:  
-Move on. The other ones are just astounded as I am this morning, and I won't bother to read those because they agree. It's astounding. I mean, it's to anybody out there who's been a doubter.
+Yeah.
+
+[00:40:15] Richard C. Hoagland:  
+Move on.
+
+[00:40:16] Art Bell:  
+All right. The other ones are just astounded as I am this morning, and I won't bother to read those because they agree. It's astounding. I mean, it's to anybody out there who's been a doubter.
 
 [00:40:27] Richard C. Hoagland:  
 Well, it's a slap in the face of the entire raison d’être for the entire space program. Nothing more, nothing less. I mean, for how many years have we heard? How many missions have we had? Tagline, and they're searching for life. Mars Observer, Viking missions to the moon, missions back to Mars, Global Surveyor. The same prattling people come out and say the same thing. Oh, we're looking for conditions for life. Now you've got a live one. You've got a place where it isn't dead, Jim. It could be very much alive, and suddenly it didn't make the cut.
@@ -1817,7 +1835,13 @@ I'm in Monterey, California. My name is Mark.
 Monterey. Hi, Mark.
 
 [03:35:47] Caller 8 (Mark):  
-Yeah, nice to be able to get through, and I really enjoyed the program. I've been I'm a pretty new listener, only about two months, and I find your show very interesting. Anyway, I do a lot of reading and stuff. I think I read somewhere that the theoretically the pyramid in Egypt was built by I'm pretty sure of Shem but it might have been Ena and that originally it was covered with something like 144 huge limestone and it was so white that it could be seen from I don't know hundreds of miles away. I don't know if that's true or not, but be something to consider. And I guess the only other thing that I think is all this is happening and everything that's happening in the universe and on the planet as far as the animals dying and the weather changes and all that I think it ties in really well with the Book of Revelation because everything's pretty pretty clearly spelled out there.
+Yeah, nice to be able to get through, and I really enjoyed the program. I've been I'm a pretty new listener, only about two months, and I find your show very interesting.
+
+[03:35:55] Art Bell:  
+Thank you.
+
+[03:35:56] Caller 8 (Mark):  
+Anyway, I do a lot of reading and stuff. I think I read somewhere that the theoretically the pyramid in Egypt was built by I'm pretty sure of Shem but it might have been Ena and that originally it was covered with something like 144 huge limestone and it was so white that it could be seen from I don't know hundreds of miles away. I don't know if that's true or not, but be something to consider. And I guess the only other thing that I think is all this is happening and everything that's happening in the universe and on the planet as far as the animals dying and the weather changes and all that I think it ties in really well with the Book of Revelation because everything's pretty pretty clearly spelled out there.
 
 [03:36:43] Art Bell:  
 That's a pretty good question. Let's move to that realm for a second, Robert. The Book of Revelations in the Bible does seem to parallel a lot of what you're talking about. It's just one more discipline, one more belief system, and a very strong one with a very rich, pretty well documented history. How do you look at that when you're asked about the Book of Revelations and commonalities? How do you react?
@@ -2746,7 +2770,7 @@ Okay, he told me that when he was a child, he used to have to go out to get fire
 Wow!
 
 [04:47:55] Caller 26 (Paul):  
-And that they had said that she was a witch. What kind of you know what what what explanation for that?
+And that they had said that she was a witch. What kind of, you know, what, what is, what's the explanation for that?
 
 [04:48:02] Art Bell:  
 Well, we've got a lot of coyotes out here, and they stay as far away from people as they can. Where I am, anyway,

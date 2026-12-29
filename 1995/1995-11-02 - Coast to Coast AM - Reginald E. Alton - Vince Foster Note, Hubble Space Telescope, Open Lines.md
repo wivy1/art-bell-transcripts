@@ -825,7 +825,13 @@ Right.
 The race is going to be Bill Clinton, Bob Dole, and probably Colin Powell as an independent, or it's going to be Powell Clinton. That's what's really going to happen. So we can talk about these other candidates, but I'm very pragmatic, and I know there's a core of really strong, strong support for people like Buchanan and Keyes, but it's very small, sir. And so I'm sorry. I believe that what I just said to you is accurate. It's going to be Dole. It's going to be obviously the president and maybe Colin Powell.
 
 [00:59:12] Caller 9:  
-Well, you're probably right. I know. I just think that the issues that they talk about and that he's bringing forward are not overlookable if we're going to try and solve some of the problems.
+Well, you're probably, you're probably right. And-
+
+[00:59:14] Art Bell:  
+I know.
+
+[00:59:15] Caller 9:  
+I just think that the issues that they talk about and that he's bringing forward are not overlookable if we're going to try and solve some of the problems.
 
 [00:59:25] Art Bell:  
 What they're doing, sir, is not trivial. Pat Buchanan, Alan Keyes, and others will push some issues into the campaign as it takes shape that need to be talked about. And so that's, I guess, how I view their function, and they will do it very admirably. Great. In other words, in other words, they will shape, to some degree, the debate and make the other candidates talk about things they otherwise wouldn't touch with a ten-foot pole.
@@ -1214,7 +1220,7 @@ Back in the '50s.
 Yes, yes. Anyways, I just find it all just totally, totally 100 fascinating, and I think that the argument is there for me to convince my wife that it's finally in time to get a computer so that we can get involved and get on the internet and and and start. Well,
 
 [01:18:41] Art Bell:  
-You're right about that. I absolutely love it, sir. I listen. I've got a screw. Thank you. And so, very quickly, I'll give you my email address. I guess I had to do that, huh? It is Art Art Bell, no spaces, just A R T B E L L at aol dot com. Very simple, Art Bell at aol dot com. If you want to get into our news group, I can tell you how to do it on AOL. You internet people will know how to do it with various other providers. On AOL, you just go keyword news groups. When you get in there, hit expert add, expert add, and put in alt dot fan dash. Oops, let me begin again. Alt dot fan dot art dash in the middle b e l l. Easy as that. Alt dot fan dot art dash in the middle b e l l. Like the phone company. Sorry to be associated with such a name. Cutting people off.
+You're right about that. I absolutely love it, sir. Listen, I've got to scoot. Thank you. And so, very quickly, I'll give you my email address. I guess I ought to do that, huh? It is Art Art Bell, no spaces, just A R T B E L L at aol dot com. Very simple, Art Bell at aol dot com. If you want to get into our news group, I can tell you how to do it on AOL. You internet people will know how to do it with various other providers. On AOL, you just go keyword news groups. When you get in there, hit expert add, expert add, and put in alt dot fan dash. Oops, let me begin again. Alt dot fan dot art dash in the middle b e l l. Easy as that. Alt dot fan dot art dash in the middle b e l l. Like the phone company. Sorry to be associated with such a name. Cutting people off.
 
 [01:20:21] Art Bell:  
 And east of the Rockies, you're on the air. Good morning.
@@ -1253,10 +1259,16 @@ Rochester, blazing into Connecticut. Absolutely excellent.
 But of course, there is some fading, and it's discouraging.
 
 [01:20:59] Art Bell:  
-Well, one way I'll tell you what, you may remember from when you were on Kauai, I advertised something called the Select-A-Tenna. Yes. It will cut out 90% of the fading.
+Well, one way I'll tell you what, you may remember from when you were on Kauai, I advertised something called the Select-A-Tenna.
+
+[01:21:06] Caller 15:  
+Yes.
+
+[01:21:06] Art Bell:  
+It will cut out 90% of the fading.
 
 [01:21:11] Caller 15:  
-And it's called Selective.
+And it's called Select-A-Tenna?
 
 [01:21:13] Art Bell:  
 It's called Select-A-Tenna. It's like $54 and something or another.
