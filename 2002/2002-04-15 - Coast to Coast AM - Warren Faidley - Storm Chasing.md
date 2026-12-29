@@ -1112,10 +1112,10 @@ Yeah, they were definitely clocking near 100 miles an hour. Now, as a storm chas
 Well, to put it as simple as you can, it was just a very intense low pressure system, and we have these all the time.
 
 [01:08:01] Art Bell:  
-So it was a pressure gradient then, different.
+So it was a pressure gradient then, different, right?
 
 [01:08:03] Warren Faidley:  
-Correct, right? Yeah, the atmosphere is always trying to balance. You know, you have the holes which are low pressure, and you have the highs which are the building pressure, if you want to look at it that way, and this was just one of those holes in the atmosphere being rapidly filled with flowing air, and that on the surface that translates into really high winds.
+Correct. Right. Yeah, the atmosphere is always trying to balance. You know, you have the holes which are low pressure, and you have the highs which are the building pressure, if you want to look at it that way, and this was just one of those holes in the atmosphere being rapidly filled with flowing air, and that on the surface that translates into really high winds.
 
 [01:08:20] Art Bell:  
 Well, I tell you, we dived 30 degrees in an extremely short time. So that tells you how much energy was at battle. I guess is a way to put it.

@@ -11,16 +11,22 @@ You're listening to AM 1500 KSTP.
 From the high desert in the Great American Southwest, I bid you all good evening or good morning, as the case may be, across this great land and well beyond, covering commercially an area from the Hawaiian and Tahitian island chains eastward all the way to the Caribbean and the U.S. Virgin south into South America, north all the way to the pole. This is Coast to Coast AM. Good morning, I'm Art Bell. All right, first I should warn everybody, I'm sick. I've got about 100.5 temperature tonight, and this stinking, rotten, miserable. You know, I wish I could use other words for it. Flu has returned, and I thought I was going to get away with four days of a temperature. And you know, I appeared to be better Sunday, and so went on the air Monday, and here I am Tuesday. And I tend to get kind of punchy when I get have a temperature, I have a temperature. So this show tonight remains tentative from moment to moment, as you know. Ramona's also very sick, so it's everywhere, and otherwise it might be actually a pretty good topic. I got this: Sacramento area-based hospitals are filled to the gills with very sick patients. This comes from the Bee, forcing them to close their emergency rooms from time to time and scramble for extra staff. County medical officials have declared a state of emergency in response to unprecedented hospital overcrowding, and have implemented a disaster control system to distribute ambulance patients to hospitals that can handle them, not necessarily where they want to be taken. Bruce Wagner, chief of emergency medical services for Sacramento County, said, "We've never had to do this before." At one point recently, nine out of ten hospitals were closed to any new patients. Wagner said, leaving UC Davis Medical Center the sole destination for any ambulance patients. On Monday evening, two emergency room beds were available countywide, and 30 patients were waiting for gurneys, awaiting on gurneys for any bed to become available. Now I just read you this one, published the 13th, but I could read you millions more just like it. CNN is now reporting they have identified a second flu that they're calling the Sydney flu. I think, courtesy of those down under. So that's where it is, and whether I'm going to make it through the program or not tonight, I think is a tenuous bet at best. But we'll see what happens. I'd also like to welcome WICO in Salisbury, Maryland, and they're 1320 on the dial in Salisbury. Welcome to the network. Glad to have you. Wish that I was well, and it was a cheerier welcome. In a moment, as promised, former city councilwoman Frances Emma Barwood is here, and she had a big news conference and a big announcement earlier in the day. In a moment, you will hear about it. All right, Frances Emma Barwood. You, most of you, should know who she is. She was a city councilwoman in Phoenix, and she has done many, many things. But from our perspective, the events of March 13th are what, of course, I am fairly interested in, as well as the concept of open government in general. And Frances had the tenacity to go into a city council meeting and simply ask what that giant thing over Phoenix was. And now we had Linda Montano with a couple of new witnesses last night. So, as you well know, a gigantic object was seen over Phoenix. Frances simply asked, "Hey, what was that? Could we find out, folks, what was over our city?" And of course, then she was subject to intense ridicule from mayors to governors, a recall election. Life was a little rough for a while, but she stood her ground and defeated those who would have defeated her and finished her term. And now is announcing that she is running for a higher office. She wants to be the Secretary of State of Arizona. Now this is a particularly interesting position in Arizona, and has led to the governorship in more than one case. So this is a very very serious candidacy, and here is Frances Emma Barwood. Frances, welcome.
 
 [00:09:48] Frances Emma Barwood:  
-Hi, Art.
+Hi, Art. How are you?
 
 [00:09:50] Art Bell:  
-How are you?
+How am I?
 
-[00:09:50] Frances Emma Barwood:  
-How am I? I'm good. I can hear.
+[00:09:51] Frances Emma Barwood:  
+I'm good. I can hear.
 
 [00:09:52] Art Bell:  
-Yeah, I'm pretty sick, Frances. Anyway, forget about that. I'll live, probably. I hope so. Frances, I'm going to have to ask that you get real close to the phone. You don't have two phones up, do you?
+Yeah, I'm pretty sick, Frances. Anyway, forget about that. I'll live, probably.
+
+[00:09:59] Frances Emma Barwood:  
+I hope so.
+
+[00:09:59] Art Bell:  
+Frances, I'm going to have to ask that you get real close to the phone. You don't have two phones up, do you?
 
 [00:10:03] Frances Emma Barwood:  
 Okay, no, no. I'll do it. I'll be better. Okay,

@@ -643,7 +643,31 @@ Maybe it would all be backwards from the movies. Maybe when nanotechnology jumps
 Yeah, that's conceivable, right?
 
 [00:53:53] Art Bell:  
-Sure. With nanotechnology, the shirt, pants, the shoes, the socks, right? And who knows, some little hood, and there you go, literally.
+Sure. With nanotechnology, the shirt, pants,
+
+[00:53:56] Michio Kaku:  
+Mm-hmm.
+
+[00:53:57] Art Bell:  
+the shoes, the socks,
+
+[00:53:58] Michio Kaku:  
+Right.
+
+[00:53:59] Art Bell:  
+And who knows, some little hood,
+
+[00:54:01] Michio Kaku:  
+Mm-hmm.
+
+[00:54:02] Art Bell:  
+and there you go,
+
+[00:54:03] Michio Kaku:  
+Mm-hmm. Right.
+
+[00:54:04] Art Bell:  
+Literally. Yes.
 
 [00:54:05] Michio Kaku:  
 Well, the well-dressed man of the future may not be dressed at all.
@@ -1179,8 +1203,8 @@ Yeah, a direct hit-you would not know what hit you. You'd be fried. You have bli
 [01:45:26] Art Bell:  
 Okay, back to your book, psychic, Physics of the Impossible. Just one more moment with precognition.
 
-[01:45:35] Michio Kaku:  
-Sure.
+[01:45:34] Michio Kaku:  
+Mm-hmm. Sure.
 
 [01:45:36] Art Bell:  
 As a theoretical physicist, if what happened to me happened to you, how would that affect you?

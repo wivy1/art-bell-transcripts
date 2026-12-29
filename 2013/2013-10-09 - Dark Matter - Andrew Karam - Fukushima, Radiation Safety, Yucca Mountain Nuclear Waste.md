@@ -376,16 +376,28 @@ Oh, that's good. Certainly, that's a good thing. Should they get flushed out to 
 Probably not something that I would want to be around. The, I mean,
 
 [00:45:36] Art Bell:  
-Can you elaborate?
+Can you elaborate on that?
 
 [00:45:37] Andrew Karam:  
 Yeah, I was just trying to think because we've got a number of nuclear reactors that are at sea right now. You know, the remains of the two U.S. submarines and I think nine Soviet nuclear submarines that sank.
 
 [00:45:50] Art Bell:  
-Right, but sorry, with the exposed cores.
+Right, but not-
+
+[00:45:50] Andrew Karam:  
+But those-
+
+[00:45:51] Art Bell:  
+Sorry, with the exposed cores.
 
 [00:45:52] Andrew Karam:  
-Yeah, yeah, they're intact, so that's not really a good comparison. I mean, if all the radioactivity that were in the cores were to get dumped into the bay right there by Fukushima,
+Yeah, yeah, they're intact, so that's not really
+
+[00:45:54] Art Bell:  
+Uh-huh.
+
+[00:45:54] Andrew Karam:  
+a good comparison. I mean, if all the radioactivity that were in the cores were to get dumped into the bay right there by Fukushima,
 
 [00:46:02] Art Bell:  
 Yes.

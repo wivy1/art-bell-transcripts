@@ -209,7 +209,13 @@ Yeah, I think so. Well, the scientists too, but also in the meantime, after thos
 Does the face actually have a better chance, statistically, scientifically, right now, of proving unambiguously, perhaps, that these objects are not natural? Since
 
 [00:21:17] Stanley V. McDaniel:  
-We can't get the mound configuration within the narrow field of view, the face would be a very important object. If the camera happened to range across the city, we would get several mounds in the camera's eye, and with that degree of resolution, we might actually be able to see what their structure is, and that could possibly help also. But with regard to changing position here, NASA has been changing. My, you were asking me about what made me concerned about the people being not quite honest or seeming strange with their arguments. Yes.
+We can't get the mound configuration within the narrow field of view, the face would be a very important object. If the camera happened to range across the city, we would get several mounds in the camera's eye, and with that degree of resolution, we might actually be able to see what their structure is, and that could possibly help also. But with regard to changing position here, NASA has been changing. My, you were asking me about what made me concerned about the people being not quite honest or seeming strange with their arguments, and I was-
+
+[00:22:04] Art Bell:  
+Yes.
+
+[00:22:05] Stanley V. McDaniel:  
+Yeah.
 
 [00:22:05] Art Bell:  
 Yes.

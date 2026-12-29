@@ -11,10 +11,10 @@ What is new with the circle? Update us on the circle.
 Well, last night there was a major event held at the very splendiferous Gusman Auditorium here in downtown Miami, sponsored by the Dade Heritage Trust, which we mentioned on the show several months ago. This is one of the local preservation organizations of Dade County, and Bob Carr was the featured speaker, and he gave a very interesting overview of where we stand scientifically and politically with the circle. Not the least of which is he gave a very nice acknowledgement of some of our work, particularly in the area of comparing it to Stonehenge.
 
 [00:00:39] Art Bell:  
-Can you please-
+Can you- Can you-
 
 [00:00:39] Richard C. Hoagland:  
-Time?
+This is the first time-
 
 [00:00:40] Art Bell:  
 Can you summarize? I'm sorry to interrupt. Can you summarize where we do stand scientifically?
@@ -1439,10 +1439,10 @@ So you're going to have also 3D television without glasses. It's going to be a h
 Great.
 
 [01:27:19] Bruce Goldberg:  
-You're going to have computer links to biological sense organs. So medicine is going to make a lot of advances. Ships will be able to travel and dock automatically. Computers will write their own software programs and design other computers.
+You're going to have computer links to biological sense organs. So medicine is going to make a lot of advances. Ships will be able to travel and dock automatically. Computers will write their own software programs and design other computers. Okay?
 
 [01:27:32] Art Bell:  
-Okay. Yes.
+Yes.
 
 [01:27:32] Bruce Goldberg:  
 And electronic voting and referendums are going to be real big, of course, like the town meetings. Manned mission to Mars before 2025. A moon base, of course, a village, if you will, and not Hillary Clinton's village, but a real village, will be there and we're talking about some pretty nice heavy-duty stuff coming up here. That's we'll have special little card devices that will store complete medical and financial records, like a little credit card, so people can instantly, if you hurt, physician can pull this thing up, put you in a computer and find exactly what's going on.
@@ -2015,7 +2015,7 @@ Stuck between parallel universes, right?
 What I've tried to explain to some of the people who have dealt with my case is that I'm in an area where I know where I'm at, but it feels different. It feels like I'm not supposed to be there.
 
 [01:52:52] Bruce Goldberg:  
-Do you- Do you think? Are people classifying you as mentally ill? Is that what you're saying?
+Do you- Do you think- Are- Are people classifying you as mentally ill? Is that what you're saying?
 
 [01:52:57] Caller 7 (Andy):  
 Yeah, but I function normally enough to be able to do most things in life.

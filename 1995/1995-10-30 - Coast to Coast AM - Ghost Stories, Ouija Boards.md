@@ -113,13 +113,19 @@ Oh no, I'm in my room.
 I see. All right.
 
 [00:29:55] Caller 1 (Jeff):  
-My dad and my sister are listening. They both work there too. And we have a ghost in our studios over at the
+My dad and my sister are listening. They both work there too. And we have a ghost in our studios over at the-
 
 [00:30:05] Art Bell:  
-Over at KSMA.
+Over at KSMA?
 
 [00:30:07] Caller 1 (Jeff):  
-Yeah. The way it goes is a guy that used to work there. Yeah. Sorry, I'm very nervous.
+Yeah. The way it goes is a guy that used to work there-
+
+[00:30:12] Art Bell:  
+Yes.
+
+[00:30:12] Caller 1 (Jeff):  
+Sorry, I'm very nervous.
 
 [00:30:14] Art Bell:  
 Just relax. No, I've never heard this. And since you're one of my affiliates, gee, I'm surprised. Maybe had you thought maybe they don't want this out.

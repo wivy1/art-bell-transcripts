@@ -457,10 +457,10 @@ And you're going to Russia.
 I'm going to Russia. I'm going to Scandinavia. I'm going to Germany and Britain and all over.
 
 [00:37:58] Caller 6:  
-Oh, that's really nice. Are you going to cruise over or are you going to fly over? Oh
+Oh, that's really nice. Are you going to cruise over or are you going to fly over?
 
 [00:38:03] Art Bell:  
-Well, no, no. We're going to cruise. We're going to fly over and then cruise about.
+Uh, well, no, no. We're going to cruise- We're going to fly over and then cruise about.
 
 [00:38:07] Caller 6:  
 Oh, that's great.
@@ -961,10 +961,10 @@ Yeah, I get you right there.
 I think it's horrible. Absolutely horrible. But I'm beginning to realize now why the public is not engaged. They've just been. It's like to me the Kennedy assassination. There are so many theories, so many conspiracy theories. That if somebody were to go to a podium and announce the real truth tomorrow, when it was all said and done, it would just be one more theory.
 
 [01:15:44] Caller 7 (Gordon):  
-Yeah. Well. Okay. Well, here's one last thing. Then I mean, why isn't something like this recognized? Where we've got these human rights violations all over China. I mean, everybody knows about that. And the tank there at Tiananmen Square. Oh
+Yeah. Well. Okay. Well, here's one last thing. Then I mean, why isn't something like this recognized? Where we've got these human rights violations all over China. I mean, everybody knows about that. And the tank there at Tiananmen Square.
 
 [01:15:58] Art Bell:  
-Yes. Yes. Yes.
+Oh yes. Yes. Yes.
 
 [01:15:58] Caller 7 (Gordon):  
 And you know, still we they have favored nation status, favored nation status, and people wanted taken away because there are human rights violations. And Clinton and the administration and really I guess Congress, everybody's to blame in the government that you know is in that part of that the foreign affairs type thing. I guess that would be the administration, wouldn't it?
@@ -1398,10 +1398,10 @@ Yes, sir.
 Well, the other this last week, you had a program about electromagnetic pulse.
 
 [01:43:17] Art Bell:  
-That's right.
+That's right. Yes.
 
 [01:43:17] Caller 14 (David):  
-Yes. I was stationed at Fort Huachuca, Arizona, in '73 and '74. Which is a strange base in itself because the 11th Signal Group there.
+I was stationed at Fort Huachuca, Arizona, in '73 and '74. Which is a strange base in itself because the 11th Signal Group there.
 
 [01:43:26] Art Bell:  
 Sure.

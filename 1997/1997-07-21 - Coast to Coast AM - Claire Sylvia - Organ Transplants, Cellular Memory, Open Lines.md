@@ -139,7 +139,13 @@ A couple quickies. First, I heard Doug of the famous crop circle Dave and Doug t
 Well, that that would certainly eliminate him, more or less.
 
 [00:25:30] Caller 4 (Kelly):  
-Yeah. Now here's something I've been trying to get out. It was kind of interesting. I was looking through a Buzz Aldrin's book. I believe it was called Back to Earth. Yes. He was talking about a party that Apollo 10 and 11 principals were having, and they had a really big laugh watching a film of Fred Haise climbing up the lunar lander and stumbling as it crumbled beneath his feet and falling onto the moon. Now, what's interesting is is that Fred Haise. There's no record of Fred Haise ever being on the moon, and NASA has no record, public record, of Fred Haise ever being on the moon.
+Yeah. Now here's something I've been trying to get out. It was kind of interesting. I was looking through a Buzz Aldrin's book. I believe it was called Back to Earth.
+
+[00:25:37] Art Bell:  
+Yes.
+
+[00:25:38] Caller 4 (Kelly):  
+He was talking about a party that Apollo 10 and 11 principals were having, and they had a really big laugh watching a film of Fred Haise climbing up the lunar lander and stumbling as it crumbled beneath his feet and falling onto the moon. Now, what's interesting is is that Fred Haise. There's no record of Fred Haise ever being on the moon, and NASA has no record, public record, of Fred Haise ever being on the moon.
 
 [00:26:03] Art Bell:  
 Oh well, the answer to that is simple.
@@ -1225,7 +1231,13 @@ Right.
 Might not enjoy it as much. A Howard Stern fan or a radio person would really love it.
 
 [01:06:54] Caller 20:  
-Well, let me ask you this: you know, I'm sure you recognize my voice. You know, I always bring Howard up. Of course. But I will say this, to be fair, though: do you not think the film was somewhat disingenuous in how they presented some things? Like,
+Well, let me ask you this: you know, I'm sure you recognize my voice. You know, I always bring Howard up.
+
+[01:06:59] Art Bell:  
+Of course.
+
+[01:07:00] Caller 20:  
+But I will say this, to be fair, though: do you not think the film was somewhat disingenuous in how they presented some things? Like,
 
 [01:07:09] Art Bell:  
 For example, what?
@@ -2971,7 +2983,13 @@ I came to Hong Kong on June 25th to see the handover, and was there during all o
 Well, that's wonderful. Let me tell you what my impressions were when I was there. I it was amazing to me to sit and watch the highway and to watch all of the trucks and all of the commerce going back and forth. I was shocked at the amount of commerce going back and forth. Have you also noticed that?
 
 [02:50:05] Caller 36 (Betty Story):  
-In fact, I spent most of the afternoon today taping from my hotel window because I overlooked the border check, and I could watch the trucks going up over the hills in the New Territories. Yes. And of course, watching them come back, and they're simply-it's like a train, almost. They're so close to each other, and it's just continual. It never stops.
+In fact, I spent most of the afternoon today taping from my hotel window because I overlooked the border check, and I could watch the trucks going up over the hills in the New Territories.
+
+[02:50:18] Art Bell:  
+Yes.
+
+[02:50:19] Caller 36 (Betty Story):  
+And of course, watching them come back, and they're simply-it's like a train, almost. They're so close to each other, and it's just continual. It never stops.
 
 [02:50:29] Art Bell:  
 Well, when I came back from China, I was very chastened. I-I-I was almost afraid because I realized what China is going to be, and I think most Americans have no idea, unless they've been over there, what the world is facing as far as China's growth is concerned. Eventually, they will probably lead the world. Would you agree with that?
@@ -3265,7 +3283,13 @@ Absolutely, and that ties in with the ad that you're doing on your station too. 
 Yes.
 
 [03:12:06] Caller 39:  
-That the healers are using. Oh yes. And I think that science has a long way to go yet on really fully understanding that.
+That the healers are using.
+
+[03:12:08] Art Bell:  
+Oh yes.
+
+[03:12:09] Caller 39:  
+And I think that science has a long way to go yet on really fully understanding that.
 
 [03:12:16] Art Bell:  
 Well, you're referring, thank you, to the hard sciences. In other words, electromagnetics. That's in the, even though it's not widely understood, it would come under the category of the hard sciences. And I certainly agree with you. We have a long way to go. I also believe that if we are to continue in this mode of transplanting major organs from one person to another. That we begin, we need to begin addressing the spiritual side of it, and I think the outcome would be a lot more positive. But even having said that, I'm still not sure. I'm not sure it's right. I'm just not sure. That's a terrible place to be in to be unsure. On the other hand, I suppose if I were on my deathbed, given the opportunity to have more life, I'd go for it. That's probably an honest answer. I think I would anyway. Now faced with the option of an animal organ, I'm not as sure. And a lot of people who have called are not.

@@ -1656,13 +1656,19 @@ Mississippi, right. And he said on the way back, you know, he dropped us off. He
 Right.
 
 [01:26:12] Caller 18 (Mark):  
-And we, so we decided to take the main road because we didn't want to be on these back roads. So we went through this forest down there, and
+And we, so we decided to take the main road because we didn't want to be on these back roads. So we went through this forest down there, and-
 
 [01:26:21] Art Bell:  
-and
+And you, you-
 
 [01:26:21] Caller 18 (Mark):  
-we broke down. It was the weirdest thing because we were going. I got a flat, and I didn't have a jack. Yeah. We walked into we started to walk into this town. We seen some light, and we just heard these weird noises.
+Our car broke down, and it was the weirdest thing because we were going- I got a flat, and I didn't have a jack.
+
+[01:26:27] Art Bell:  
+Yeah.
+
+[01:26:28] Caller 18 (Mark):  
+We walked into the- we started to walk into this town. We seen some light, and we just heard these weird noises.
 
 [01:26:34] Art Bell:  
 Like that, like the one

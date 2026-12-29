@@ -827,16 +827,22 @@ No.
 Is it easier to pr- Pardon?
 
 [01:14:45] Lynne McTaggart:  
-No, believe it or not, that's the thing that's really amazing. I look at that a lot in my book. I wish there were, and I wish I could sort of say yes. It's more powerful because that would make us all feel a lot better, but certainly there's been a lot of studies of negative intention using things like negative intention sent to things like bacteria or E. coli, you know, bacteria or yeast or things things like that. Because you know it's difficult to do a study of somebody sending negative intention to another person, you know, or an animal, a big animal or something. But what they found is that negative intention usually, when sent by a master like a qigong master, has just as powerful effect as positive intention.
+No, believe it or not, that's the thing that's really amazing. I look at that a lot in my book. I wish there were, and I wish I could sort of say yes. It's more powerful because that would make us all feel a lot better, but certainly there's been a lot of studies of negative intention using things like negative intention sent to things like bacteria or E. coli, you know, bacteria or yeast or things things like that. Because you know it's difficult to do a study of somebody sending negative intention to another person, you know, or an animal, a big animal or something. But what they found is that negative intention usually, when sent by a master like a qigong master, has just as powerful effect as
+
+[01:15:34] Art Bell:  
+Mm-hmm.
+
+[01:15:34] Lynne McTaggart:  
+Positive intention.
 
 [01:15:35] Art Bell:  
 Doesn't surprise me.
 
 [01:15:36] Lynne McTaggart:  
-No,
+No, no.
 
 [01:15:37] Art Bell:  
-No, no, not at all. And I'm not sure that we're not chipping and working away at the basis of, for example, voodoo.
+No, not at all. And I'm not sure that we're not chipping and working away at the basis of, for example, voodoo.
 
 [01:15:50] Lynne McTaggart:  
 Yes, yes, yes, absolutely. I mean, when those you know vodous do things like point the bone, you know, that's in negative intention.
@@ -989,7 +995,7 @@ At least that's a good controlled experiment. And you know, if necessary, we cou
 Okay. Well, we might just need. They may just need on your site and on my site a picture of Gary's lab. We could have the site. The only problem is it's not a problem of them seeing the Ecosphere. It's a problem of them having to stare at the same image at the same time. But we could work out all kinds of ways where, as I say, instead of having them come to the website, we can have the stuff go to them, so they just click on a on something, and the image gets downloaded down to their computer.
 
 [01:33:53] Art Bell:  
-Right, right, right. We can do that.
+Right, right, right. We can do that. All right.
 
 [01:33:55] Lynne McTaggart:  
 Yeah, sounds great.

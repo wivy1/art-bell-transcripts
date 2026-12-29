@@ -1030,7 +1030,13 @@ Well, I think that it would have been more likely that the networks would have f
 Kind of the Doctor Lee of handwriting.
 
 [01:03:45] Christopher Ruddy:  
-Yeah. Well, actually, he has a lot less baggage than Dr. Lee, frankly, and he's not. And unlike Dr. Lee, he except he asks for no fee to do this analysis.
+Yeah.
+
+[01:03:46] Art Bell:  
+Mm-hmm.
+
+[01:03:46] Christopher Ruddy:  
+Well, actually, he has a lot less baggage than Dr. Lee, frankly, and he's not- and unlike Dr. Lee, he accept- he asks for no fee to do this analysis.
 
 [01:04:05] Art Bell:  
 Oh, now that's interesting. So, so in other words, there could be no other external motivation other than trying to get to the truth.

@@ -1436,16 +1436,16 @@ However, this required a higher clearance to work at the site.
 Higher than Q.
 
 [01:13:31] Bob Lazar:  
-Right,
+Right. And what happened next?
 
-[01:13:32] Art Bell:  
-And what happened next? Well, they probably
+[01:13:38] Art Bell:  
+Well, they probably investi-
 
 [01:13:38] Bob Lazar:  
-Investigated.
+Anyway, they-
 
 [01:13:39] Art Bell:  
-They probably investigated. Is what happened?
+They probably investigated you is what happened.
 
 [01:13:41] Bob Lazar:  
 Yeah, they started doing that, and there were visits to the house. Even when I had a house full of people over, guests having a little get-together, there would just be guys knocking at the door and would just show themselves in and start looking through the house. And you know, lots of people witnessed this stuff going on, and it was it began to really interfere with my life. Shortly after the investigation started, they allowed me out to the site. Now they didn't start handing over everything or showing me everything.
@@ -2375,7 +2375,13 @@ Bob, there was talk that you spirited some element 115 out of S-4. Is that true?
 Where'd you hear that, Art?
 
 [02:03:31] Art Bell:  
-Oh, I got friends too, you know. Do you want to comment about- you don't want to comment on that?
+Oh, I got friends too, you know. Do you want to-
+
+[02:03:37] Bob Lazar:  
+You know, I just don't want to comment about that.
+
+[02:03:37] Art Bell:  
+Do you want to say no? You don't want to comment on that?
 
 [02:03:40] Bob Lazar:  
 No, I don't want to comment about that. But it's you know that would be a good sledgehammer.

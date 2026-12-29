@@ -715,10 +715,10 @@ Everything has to eat. You mean like inanimate objects? They eat something. Well
 Yeah. There there are no inanimate objects. Everything is alive.
 
 [00:33:57] Art Bell:  
-What we regard as inanimate objects? Well,
+What we regard as inanimate objects? You know-
 
 [00:34:00] James Hughes:  
-We do. We
+Well, we do. We-
 
 [00:34:01] Art Bell:  
 The desk, the desk in front of me, the good old rotten telephone here, these kinds of things.
@@ -1150,16 +1150,16 @@ At that time, box cutters.
 And in fact, that with proper doctrine could not have enabled them to do what they did. The thing that was wrong that day was doctrine. In other words, the official policy that pilots were trained to hand over planes filled with 100,000 gallons of jet fuel to people with box cutters. Now that doctrine.
 
 [01:02:20] Art Bell:  
-Well, they were trained to hand over airplanes. Actually, up until that point, we'd never had anything like that. It was always, you know, a hijacking, and you knew pretty well that if you cooperated, you'd have a pretty good chance of staying alive and getting on the ground. So it. Well, there were
+Well, they were trained to hand over airplanes. Actually, up until that point, we'd never had anything like that. It was always, you know, a hijacking, and you knew pretty well that if you cooperated, you'd have a pretty good chance of staying alive and getting on the ground. So it would at-
 
-[01:02:37] David Brin:  
-Several.
+[01:02:36] David Brin:  
+Well, there were several- There were several-
 
 [01:02:37] Art Bell:  
-At that point, that doctrine would make sense,
+At that point, that doctrine would make sense, right?
 
 [01:02:39] David Brin:  
-Right? Yes, yes. There were several science fiction novels, and also LL Airlines had been warning about this. And but the point is, you see that what's very interesting is that that the doctrine said, "Don't resist. You plow the plane in the ground."
+Well, yes, yes. There were several science fiction novels, and also LL Airlines had been warning about this. And but the point is, you see that what's very interesting is that that the doctrine said, "Don't resist. You plow the plane in the ground."
 
 [01:02:56] Art Bell:  
 That's right.
@@ -1752,10 +1752,10 @@ I do know some people that, at the end of their life, decided to tell the truth,
 Ah, yes, and you know what? You know what? He doesn't qualify into the category that I'm talking about.
 
 [01:42:53] Art Bell:  
-Ah, I interviewed Jesse Marcel's son, who held this some of this stuff in his hand. I've interviewed a lot of people, and not
+Ah, I interviewed Jesse Marcel's son, who held this some of this stuff in his hand. I've interviewed a lot of people about- about Roswell.
 
-[01:43:01] David Brin:  
-One of them, not one of them, comes into the category of the people who would have blown the whistle by now. Three generations, three generations are of our very very best, and we would have had to throw hundreds of them at this.
+[01:43:00] David Brin:  
+And not one of them, not one of them, comes into the category of the people who would have blown the whistle by now. Three generations, three generations are of our very very best, and we would have had to throw hundreds of them at this.
 
 [01:43:15] David Brin:  
 Hundreds of our very best.
@@ -2433,13 +2433,7 @@ Do you know that that is the kindest thing you can possibly say to an author? To
 What's your question?
 
 [02:28:07] Caller 5 (Steve):  
-Well, I tried to limit it down to two. I won't even mention.
-
-[02:28:12] Art Bell:  
-Well, limit it to
-
-[02:28:14] Caller 5 (Steve):  
-Whether, as a kid, I grew up on a ranch and caught a fledgling sparrowhawk, and since it's a falcon, tried to train it. And I always thought how wonderful it would be if it was smart enough through some surgery to be smart. And after raising a lot of pigs and hogs, one of our hogs was so intelligent he knew how to short out the electric fence to escape. And if we get to the point where we can uplift animals, and someone goes and starts uplifting produce animals like cows or hogs, what kind of repercussions would that have for the produce industry? And also the probability of when we actually do, or if we actually do get into space, will it be? Do you think it could be possible that it'd be more like Star Trek meets Call of Cthulhu? In other words, there'd be hideous intelligence out there that their minds are so strange and psychology so foreign that it would just short circuit our ability to comprehend them.
+Well, I tried to limit it down to two. I won't even mention- Well, limit it to whether, as a kid, I grew up on a ranch and caught a fledgling sparrowhawk, and since it's a falcon, tried to train it. And I always thought how wonderful it would be if it was smart enough through some surgery to be smart. And after raising a lot of pigs and hogs, one of our hogs was so intelligent he knew how to short out the electric fence to escape. And if we get to the point where we can uplift animals, and someone goes and starts uplifting produce animals like cows or hogs, what kind of repercussions would that have for the produce industry? And also the probability of when we actually do, or if we actually do get into space, will it be? Do you think it could be possible that it'd be more like Star Trek meets Call of Cthulhu? In other words, there'd be hideous intelligence out there that their minds are so strange and psychology so foreign that it would just short circuit our ability to comprehend them.
 
 [02:29:25] David Brin:  
 Two excellent questions, boy. You have great listeners, Art.

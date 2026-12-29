@@ -505,7 +505,19 @@ I know.
 Any way you look at that, that is not positive. So you know, we're having a lot of different types of activity, and I think we have different aliens with different agendas, and we need to figure out, you know, as much as we can about all of them.
 
 [00:45:54] Art Bell:  
-Well, I don't know. The animal mutilations may be- involve- may involve environmental research. Right. People have talked about that. Maybe it is not negative. I mean, we, after all, experiment ourselves on animals for the benefit of mankind. Medical research.
+Well, I don't know. The animal mutilations may be- involve- may involve environmental research.
+
+[00:46:00] Katharina Wilson:  
+Right. Mm-hmm.
+
+[00:46:00] Art Bell:  
+People have talked about that. Maybe it is not negative. I mean, we, after all, experiment ourselves on animals for the benefit of mankind.
+
+[00:46:08] Katharina Wilson:  
+Mm-hmm.
+
+[00:46:08] Art Bell:  
+Medical research.
 
 [00:46:09] Katharina Wilson:  
 Right.
@@ -513,8 +525,8 @@ Right.
 [00:46:10] Art Bell:  
 So, who knows? Have they ever given you a message for us?
 
-[00:46:21] Katharina Wilson:  
-Well, not really. They haven't sat me down and said, "Okay, Katharina, we want you to tell your people this."
+[00:46:20] Katharina Wilson:  
+Hmm. Well, not really. They haven't sat me down and said, "Okay, Katharina, we want you to tell your people this."
 
 [00:46:29] Art Bell:  
 Mm-hmm.

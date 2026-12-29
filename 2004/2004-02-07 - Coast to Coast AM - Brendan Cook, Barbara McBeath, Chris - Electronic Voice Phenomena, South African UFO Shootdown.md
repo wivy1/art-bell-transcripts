@@ -872,7 +872,10 @@ There are, however, certain ways to ensure purity. For example, when you were us
 That's correct.
 
 [00:51:39] Art Bell:  
-Or conversely, you made sure that you were not near a radio station that might have somehow had RF getting into your equipment, producing what seemed to be voices or anything of that kind. In other words, every external influence has been dealt with and ruled out. Correct.
+Or conversely, you made sure that you were not near a radio station that might have somehow had RF getting into your equipment, producing what seemed to be voices or anything of that kind. In other words, every external influence has been dealt with and ruled out, correct?
+
+[00:51:56] Barbara McBeath:  
+Correct.
 
 [00:51:56] Brendan Cook:  
 That's correct. In fact, let me give you a case that we did. It was at a house that the people were experiencing children. They were seeing children in their home, and they had no children. And we went conducted, I believe, two investigations, and would bring the tapes home. And when we listened to the tapes, we started hearing what could only be described as radio broadcasts. They.

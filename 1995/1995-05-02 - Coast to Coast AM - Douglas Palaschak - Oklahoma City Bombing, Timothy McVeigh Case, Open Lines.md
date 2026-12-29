@@ -654,7 +654,13 @@ All right, Douglas. So what do you say? Thank you, dear, for calling.
 I'm saying war is hell.
 
 [00:39:59] Art Bell:  
-You're saying war is hell, and you're saying this man is a prisoner of war. Do you want it? Do you want to go another hour, Douglas?
+You're saying war is hell, and you're saying this man is a prisoner of war.
+
+[00:40:02] Douglas Palaschak:  
+Absolutely.
+
+[00:40:02] Art Bell:  
+Do you want to- do you want to go another hour, Douglas?
 
 [00:40:04] Douglas Palaschak:  
 I'll go. Sure. I think somebody needs to tell people what they really know deep in their hearts, and that is this is not a separate matter from Waco. This is Waco Chapter Two.
@@ -1244,7 +1250,16 @@ Well, as a matter of fact, sir, you're not quite correct about that. As a matter
 President Clinton officially named Larry Potts yesterday as the FBI's brand new deputy director. The man who is now in charge of the Oklahoma City bombing investigation. Now you listen to me carefully. The president has named Larry Potts as the new deputy director of the FBI, and in fact, he is the man now in charge of the bombing of the Oklahoma Federal Building. Incredibly, he was just censured for his role in the Randy Weaver siege, in which Mr. Weaver's wife was shot holding a baby in her arms by an FBI sharpshooter. He was also involved in the Waco incident. Now that is news just hours old, and I thought everybody ought to hear it. East of the Rockies, you're on the air with Douglas.
 
 [01:11:36] Caller 20:  
-Ah yeah. Ah, Douglas. Yes. Well, it seems to me prisoners of war are not routinely let go. You know. So are you saying that he should be let go, or that it should be commuted to life in prison instead of death penalty? Good question.
+Ah yeah. Ah, Douglas.
+
+[01:11:38] Douglas Palaschak:  
+Yes.
+
+[01:11:39] Caller 20:  
+Well, it seems to me prisoners of war are not routinely let go. You know. So are you saying that he should be let go, or that it should be commuted to life in prison instead of death penalty?
+
+[01:11:51] Art Bell:  
+Good question.
 
 [01:11:51] Douglas Palaschak:  
 Prisoners of war are routinely let go, as I understand it, when the war ends.
@@ -3180,7 +3195,13 @@ If just one-tenth, one-tenth of 1% of that number felt the government was behind
 Well, I think that part of the reason that so many people are in militias at the point that you're talking about in the first place, and excuse my partisanship, but it's the bozo we have in the White House, and I believe that it's true because the policies or the lack of policies and the lack of direction of this administration displays weakness, and it's not just to our foreign neighbors; it's to the people inside as well.
 
 [03:09:06] Art Bell:  
-Oh, you're dead right. So weak, it's pathetic. The change on the policy about the Cubans - that was actually enough to make me want to throw up earlier today. Absolutely. And now the appointment of the man as assistant FBI head, who arguably is not going to be favorably disposed toward militias at all, because of Ruby Ridge, because of Waco, because of the current bombing investigation, is sending the wrong- exact- a very dangerous message out to these militia groups who are just about ready for trouble anyway?
+Oh, you're dead right. So weak, it's pathetic. The change on the policy about the Cubans - that was actually enough to make me want to throw up earlier today.
+
+[03:09:15] Caller 52 (Brian):  
+Absolutely. Absolutely.
+
+[03:09:17] Art Bell:  
+And now the appointment of the man as assistant FBI head, who arguably is not going to be favorably disposed toward militias at all, because of Ruby Ridge, because of Waco, because of the current bombing investigation, is sending the wrong- exact- a very dangerous message out to these militia groups who are just about ready for trouble anyway?
 
 [03:09:46] Caller 52 (Brian):  
 God, I think that that message of weakness. Sometimes people think that it only gets sent to other nations, but you know, it's eventually people inside the country start to notice.
@@ -3357,7 +3378,13 @@ All right. Well, there was a typo in it, but anyway, Article Six of the Constitu
 I'm very well aware of that, sir. But you also ought to be aware of the great danger of doing such a thing. It could have the same end result, roughly, as a full armed revolution might have.
 
 [03:16:20] Caller 56 (Tony):  
-It certainly would be a terrifying thing. I think also. Yes. But I would prefer it over armed insurrection. And if any of those persons who use the Revolutionary War as some sort of an example, they need go back to history and reread their American history because that was a war of independence against a foreign power that was not-
+It certainly would be a terrifying thing, I think also.
+
+[03:16:23] Art Bell:  
+Yes.
+
+[03:16:23] Caller 56 (Tony):  
+But I would prefer it over armed insurrection. And if any of those persons who use the Revolutionary War as some sort of an example, they need go back to history and reread their American history because that was a war of independence against a foreign power that was not-
 
 [03:16:36] Art Bell:  
 Yes, you make a very compelling argument. In other words, it's a much better final resort, dangerous as it might be, than would be dealing with an armed rebellion that would divide this nation down the middle and doom it.

@@ -1890,10 +1890,10 @@ Well, I can't without analyzing them individually. I can't say they're all balon
 Mm-hmm. You and Gordon Cooper and others are probably considered within the astronaut corps to be kind of out on the edge yourself. Are you not?
 
 [02:21:23] Edgar Mitchell:  
-In some ways, yeah.
+In some ways, yeah. I have-
 
 [02:21:27] Art Bell:  
-Do you expect others to come forward and say the kind of things that you've been saying?
+Do you- do you expect others to come forward and say the kind of things that you've been saying?
 
 [02:21:32] Edgar Mitchell:  
 Well, they have been. Some of them have, perhaps a little more guardedly. I've kind of made it my business for the last quite a few years to look very carefully, very critically at many of these frontier concepts to see what validity they had, and we're finding many of them have a certain amount of validity. And as they have validity, you start to find ways to bring them into the body of our knowledge, and when you're a pioneer in that way, as I try to be, yes, you invite criticism. You invite the wise nods and the shaking of heads and so forth. Yes, but that just goes with the territory of being an explorer.

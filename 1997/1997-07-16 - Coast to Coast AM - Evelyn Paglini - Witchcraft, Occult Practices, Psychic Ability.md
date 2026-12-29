@@ -197,7 +197,13 @@ Yeah, you said you were though once Catholic.
 I am, yes.
 
 [00:23:29] Art Bell:  
-Yes, my wife, as well as a Catholic, by the way, was raised in Catholic school. All you know, the whole ball of wax.
+Yes, my wife as well is a Catholic, by the way, was raised in Catholic school. All-
+
+[00:23:34] Evelyn Paglini:  
+Mm-hmm.
+
+[00:23:34] Art Bell:  
+You know, the whole ball of wax.
 
 [00:23:35] Evelyn Paglini:  
 I was too, sir.

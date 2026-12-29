@@ -1277,7 +1277,7 @@ Boy, we're working in the kind of area you're working at. I just don't know how 
 Yeah, sanity. Maybe I'm not sane.
 
 [01:38:46] Art Bell:  
-No, I think you're sane. Although that might be a good target too. Gosh,
+No, I think you're sane. Although that might be a good target too. Gosh, Ed.
 
 [01:38:53] Edward A. Dames:  
 Hall of Mirrors.

@@ -484,10 +484,10 @@ Yep.
 Right.
 
 [00:29:47] Art Bell:  
-Jim has not commented on it, although I would welcome his comments on it. Most geologists are afraid to make such a suggestion. Maybe Jim Berkland, in his retired "who cares what I say" kind of mode, might tell us exactly.
+Jim has not commented on it, although I would welcome his comments on it. Most geologists are afraid to make such a suggestion. Maybe Jim Berkland, in his retired "who cares what I say" kind of mode, might tell us.
 
 [00:30:02] Caller 6 (Doug):  
-Yeah, he seems to just that way. Exactly. He's not afraid of the consequences, and I've listened to him several times. I thought he was.
+Exactly, yeah. He seems to, uh, just that, just that way. Exactly. He's not afraid of the consequences, and I've listened to him several times. I thought he was.
 
 [00:30:12] Art Bell:  
 Yeah, me too. All right, Jim, if you're out there, send me a fax. What do you think? Is it possible, Jim, Mr. Berkland, that a nuclear detonation in the I don't know 18-20 kiloton range or megaton, if you talk about what the Indians detonated, could cause a reaction not all that far away in Afghanistan that could trigger an earthquake like this? Maybe Jim Berkland, since he's retired, you know, it's really hard to get people who have regular careers now, geologic careers of some sort, to comment on this, because I think it's a political real hot potato, and I'm just convinced. So what about you, Jim? Wildcard line, you're on the air.
@@ -589,7 +589,13 @@ No, the radio's down.
 Oh, that's your dog.
 
 [00:35:00] Caller 8:  
-That's our. Oh, that's our dog. Yes. All right. The reason why I called. Yes. Is that in 1983? I want to make this real quick. In 1983, I checked out a book at Sarasota, Florida, from the library. It was called "Philadelphia Experiment."
+That's our. Oh, that's our dog. Yes. All right. The reason why I called-
+
+[00:35:04] Art Bell:  
+Yes.
+
+[00:35:04] Caller 8:  
+is that, um, in 1983- I want to make this real quick. In 1983, I checked out a book at Sarasota, Florida, from the library. It was called "Philadelphia Experiment."
 
 [00:35:14] Art Bell:  
 Oh, yes.
@@ -1552,10 +1558,22 @@ You just now woke up? You really mean that?
 My phone just started ringing.
 
 [01:21:21] Art Bell:  
-Your phone rang, and there I was. Right? Is that correct? Is that what you're telling me? Your phone rang. Okay, something silly going on here. Oh yeah. I don't know. You came out of a deep sleep. Who? Is that what I'm to understand?
+Your phone rang, and there I was. Right? Is that correct? Is that what you're telling me? Your phone rang.
+
+[01:21:29] Caller 21:  
+Okay, something, something silly going on here.
+
+[01:21:32] Art Bell:  
+Oh yeah? I don't know. You came out of a deep sleep?
+
+[01:21:39] Caller 21:  
+Who?
+
+[01:21:41] Art Bell:  
+Is that what I'm to understand?
 
 [01:21:43] Caller 21:  
-Understand? Oh my. Okay.
+I'm to understand. Oh my. Okay.
 
 [01:21:48] Art Bell:  
 Okay, what?
@@ -1564,7 +1582,19 @@ Okay, what?
 I knew this was coming.
 
 [01:21:54] Art Bell:  
-It is you, isn't it? Isn't it? Oh man. Don't breathe hard. Speak. Time is money. This kept. You more than anybody ought to know that.
+It is you, isn't it? Isn't it?
+
+[01:21:58] Caller 21:  
+Oh man.
+
+[01:21:59] Art Bell:  
+Don't breathe hard. Speak. Time is money.
+
+[01:22:03] Caller 21:  
+This kept-
+
+[01:22:04] Art Bell:  
+You more than anybody ought to know that.
 
 [01:22:06] Caller 21:  
 I kept. They kept telling me every time. When the phone rings, pick it up. Oh my, okay.
@@ -4531,13 +4561,25 @@ Well, how everything's kind of spiraling down. You see, it's quite natural for i
 Well, astral parasite.
 
 [02:55:36] Caller 47:  
-You know what an astral parasite is? It's what you. I know what a psychic. Okay.
+You know what an astral parasite is? It's what your gods are.
+
+[02:55:39] Art Bell:  
+I know what a, I know, I know what a psychic-
+
+[02:55:41] Caller 47:  
+Okay.
 
 [02:55:41] Art Bell:  
 I know what a psychic vampire is.
 
 [02:55:42] Caller 47:  
-It's basically the same thing. You see. That's right. Have you ever wondered why the gods all put so much importance as to which god you believe in?
+It's basically the same thing. You see?
+
+[02:55:45] Art Bell:  
+That's right.
+
+[02:55:46] Caller 47:  
+Have you ever wondered why the gods all put so much importance as to which god you believe in?
 
 [02:55:55] Art Bell:  
 They do put a lot of importance.
@@ -5041,7 +5083,13 @@ Well, what I make out of that is, in the old days, everybody thought they were o
 Yeah.
 
 [03:14:32] Caller 51 (Pat):  
-Today they wait for everything they need to come out of the wall. You know, electricity, water, all comes out of the wall, and they argue about things that are actually meaningless in real life. That's true. And it's you know, when you sit back and look at it, you become appalled, and I think that Christ has obviously failed. He is not effective. He didn't have the power to change anything, and neither do I. And I think that that makes Christ and Antichrist the two sides of another game of ineffectiveness.
+Today they wait for everything they need to come out of the wall. You know, electricity, water, all comes out of the wall, and they argue about things that are actually meaningless in real life.
+
+[03:14:43] Art Bell:  
+That's true.
+
+[03:14:43] Caller 51 (Pat):  
+And, um, it's, you know, when you sit back and look at it, you become appalled, and I think that Christ has obviously failed. He is not effective. He didn't have the power to change anything, and neither do I. And I think that that makes Christ and Antichrist the two sides of another game of ineffectiveness.
 
 [03:15:04] Art Bell:  
 Fascinating. All right, fascinating. I appreciate your call. Thank you.

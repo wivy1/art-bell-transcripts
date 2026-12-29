@@ -578,7 +578,13 @@ Not that I've seen so far. I've still got a lot more analysis to do with this. T
 Sure.
 
 [00:30:55] David John Oates:  
-But then you've got the other reversal, blanked, the girl with a scab, you know, which is the straightforward act itself. Yeah. But it's harsh. It's coarse, you know. It's not have sex or make love. It's rough. This is a man with some serious attitude problems, quite frankly. And yes, and as the program goes on, if we've got time, I've got some sexual reversals from him over the last three or four years as well.
+But then you've got the other reversal, blanked, the girl with a scab, you know, which is the straightforward act itself.
+
+[00:31:02] Art Bell:  
+Yeah.
+
+[00:31:03] David John Oates:  
+But it's harsh. It's coarse, you know. It's not have sex or make love. It's rough. This is a man with some serious attitude problems, quite frankly. And yes, and as the program goes on, if we've got time, I've got some sexual reversals from him over the last three or four years as well.
 
 [00:31:28] Art Bell:  
 Yes, we have time.
@@ -634,7 +640,13 @@ And backwards, he says, "Damn him! This is ugly and a mess." Damn him! It's for 
 And you can imagine Mike McCurry would be very angry about this.
 
 [00:36:40] David John Oates:  
-Oh, he's extremely upset. Yes. Yeah. I'm in the middle of doing reversals on all of these too. I heard you mention about the special. Yeah, Ken Starr. I wonder. I've got one reversal on him. It's not ready for airplay yet. It says it simply says she shared. She shared the lies, and that's not ready for airplay yet. It's in my other system.
+Oh, he's extremely upset. Yes. Yeah. I'm in the middle of doing reversals on all of these too. I heard you mention about the special.
+
+[00:36:50] Art Bell:  
+Yeah, Ken Starr. I wonder if-
+
+[00:36:52] David John Oates:  
+I've got one reversal on him. It's not ready for airplay yet. It says it simply says she shared. She shared the lies, and that's not ready for airplay yet. It's in my other system.
 
 [00:37:05] Art Bell:  
 She shared the lies.
@@ -928,7 +940,13 @@ Right. Well, that's
 And you're suggesting that in reverse he is more or less abandoning.
 
 [00:46:36] David John Oates:  
-And that's essentially all I've. Oh, yeah, and that's essentially all I've got on Clinton at this current time. So let me go back over some of the history here and some other reversals I've found on him in the past. Right. This was a rather amusing one. He's giving a speech. His eyes glance downward momentarily, and actually on the videotape, this looks quite amusing. There is a an attractive woman sitting in the front row.
+And that's essentially all I've. Oh, yeah, and that's essentially all I've got on Clinton at this current time. So let me go back over some of the history here and some other reversals I've found on him in the past.
+
+[00:46:50] Art Bell:  
+All right.
+
+[00:46:51] David John Oates:  
+This was a rather amusing one. He's giving a speech. His eyes glance downward momentarily, and actually on the videotape, this looks quite amusing. There is a an attractive woman sitting in the front row.
 
 [00:47:17] Bill Clinton (recording):  
 Battling discrimination against mental illness, caring for children of veterans who suffer from a terrible disease,
