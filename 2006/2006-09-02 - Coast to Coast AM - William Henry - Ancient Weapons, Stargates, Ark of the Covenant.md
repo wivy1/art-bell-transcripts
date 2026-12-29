@@ -172,7 +172,13 @@ They gave me the message saying I'm the chosen one. I don't understand why I'm t
 You're the chosen one, and there is a message for those who want to hear it, even those, I guess, who don't. But what the key is, what's the message, or is that where you decided I don't want to be a messenger? I'm out of here. I quit.
 
 [00:26:52] Caller 2:  
-Well, if I am the chosen one, I kind of have to be. Kind of, you know, Jesus didn't say, you know, what? I don't want to be the son of God. I mean, he kind of had to be, right? And so for this year I've been in hiding. I haven't really been myself, and that's why I called you. I was wondering your thoughts on your or your opinions on what this message could be. Could it be about the end of the world, the apocalypse? Could it be that the world will now know that there are beings outside of this galaxy that want to contact with us? I'm just wondering what your thoughts and opinions are.
+Well, if I am the chosen one, I kind of have to be. Kind of, you know, Jesus didn't say, you know, what? I don't want to be the son of God. I mean, he kind of had to be, right?
+
+[00:27:04] Art Bell:  
+Mm-hmm.
+
+[00:27:06] Caller 2:  
+And so for this year I've been in hiding. I haven't really been myself, and that's why I called you. I was wondering your thoughts on your or your opinions on what this message could be. Could it be about the end of the world, the apocalypse? Could it be that the world will now know that there are beings outside of this galaxy that want to contact with us? I'm just wondering what your thoughts and opinions are.
 
 [00:27:39] Art Bell:  
 My immediate thought is, and I'm sorry you didn't stick around to get the message.
@@ -871,7 +877,13 @@ Okay, and just somehow transporting that to another vessel?
 Exactly. And again, this is where theoretical physicists get hung up. They then they want to focus on well, if we could open the mouth of a wormhole large enough, then we'd have to have some kind of protective material to line the tube of that wormhole with to protect the human body. No, the human body is not designed to go through these. This is why it's impossible. But the human body is the interface that the soul can use to open those gateways.
 
 [02:04:46] Caller 11 (James):  
-Okay, and then just a quick theory that I've had for about 10 years now. Yeah, this is largely based on you know life's experiences, testimonies from others, including my family, and it involves this. This will kind of be in the defense of God, you know. I don't know what your views are on that, but you know, as far as demons go, you know, like I've learned through you know church and everything, and you know what the Bible says about them, and it says that you know one demon alone possesses more knowledge and wisdom than all of humanity combined. Now, would it be possible that demons, you know, even in the Bible, they've had interaction with the human race, even as deep as the Nephilim go, right? And wouldn't it be possible for them to also have undergone some impartation of technical knowledge, say 2,000 years ago, to the ancient Egyptians? You know where because they had I mean there's evidence right you know that they had working knowledge of electricity and its principles, advanced engineering concepts as seen in the pyramids and you know astronomy and advanced you know geometric principles. I mean, would it be possible that some impartation of knowledge took place there?
+Okay, and then just a quick theory that I've had for about 10 years now. Yeah, this is largely based on you know life's experiences, testimonies from others, including my family, and it involves this. This will kind of be in the defense of God, you know. I don't know what your views are on that, but you know, as far as demons go, you know, like I've learned through you know church and everything, and you know what the Bible says about them, and it says that you know one demon alone possesses more knowledge and wisdom than all of humanity combined. Now, would it be possible that demons, you know, even in the Bible, they've had interaction with the human race, even as deep as the Nephilim go, right?
+
+[02:05:48] William Henry:  
+Mm-hmm.
+
+[02:05:49] Caller 11 (James):  
+And wouldn't it be possible for them to also have undergone some impartation of technical knowledge, say 2,000 years ago, to the ancient Egyptians? You know where because they had I mean there's evidence right you know that they had working knowledge of electricity and its principles, advanced engineering concepts as seen in the pyramids and you know astronomy and advanced you know geometric principles. I mean, would it be possible that some impartation of knowledge took place there?
 
 [02:06:24] William Henry:  
 Oh, I absolutely think so, and that's what I think we're seeing in this visual code that you see in the Egyptian Book of the Dead, the Book of the Amduat. So many of these other temple depictions portray God stepping through these gateways. They actually portray apparatus that are involved. There's one device that I've been studying called the Osiris device, the Osiris pillar that you see at a place called Abydos in Egypt, which is the gate to the underworld, the gate to the nether world, the other realms. And so they clearly had this technology, and somebody brought it here. At least that's what Egyptian myth describes. They talk about formless beings that came out of the cosmic ocean that created human civilization on Earth on an island of the egg, as they call it. They talk about a relic that was utilized by these beings as sort of a creation device. They talk about these formless beings taking on human bodies and how the civilization developed, nearly suffered a cataclysm, and that this relic was deposited in a repository and reclaimed, and so we see this story played out over and over again. And it appears that this knowledge was brought here a long, long, long time ago.

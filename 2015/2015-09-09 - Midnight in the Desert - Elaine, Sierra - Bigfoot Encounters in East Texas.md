@@ -622,7 +622,13 @@ Mm-hmm. And animals like possums or coons, they're going to shred up the plastic
 Have you, you know, your mom said she sometimes feels like getting in the car and just getting out of there. Have you come to that point yourself, Sierra?
 
 [00:47:11] Sierra:  
-Me, yeah. That's why I sent you some of those sounds because it's something you don't want to hear all the time. Not normal people. You know.
+Me, yeah. That's why I sent you some of those sounds because it's something you don't want to hear all the time.
+
+[00:47:18] Art Bell:  
+Not-
+
+[00:47:19] Sierra:  
+Normal people. You know.
 
 [00:47:20] Art Bell:  
 I don't want to hear it at all, Sierra. I wouldn't want to hear that sound outside. I hear coyotes, but boy, nothing like what you sent. And that's what this thing does is scream. Yeah.

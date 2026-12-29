@@ -934,7 +934,7 @@ Okay.
 Like I said, I've been. Go ahead, sir.
 
 [02:42:48] Art Bell:  
-No, no, go ahead.
+No, no, go ahead. It's all yours.
 
 [02:42:49] Caller 2 (James):  
 Oh, I just wanted to let you know. I'm so glad you're back on the air, and I, of course, I listened to you at 10 o'clock in the morning till 2 o'clock in the afternoon here. This is the set. This is the 18th, so you know that 12-hour time delay. So-

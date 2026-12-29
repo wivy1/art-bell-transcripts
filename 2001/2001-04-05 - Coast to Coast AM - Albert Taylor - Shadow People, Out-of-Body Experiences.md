@@ -222,7 +222,19 @@ Soul Traveler, which everybody can still get, I take it, on `amazon.com`. It's s
 Available and still moving like the wind.
 
 [00:16:09] Art Bell:  
-Soul Traveler outlines actually in the beginning of it. I wish I had an expert as well-defined to answer the questions. Maybe you're the guy on shadow people as on OBEs, but your book actually began with this experience, didn't it? Exactly. This paralyzed whatever it is that you're doing.
+Soul Traveler outlines actually in the beginning of it. I wish I had an expert as well-defined to answer the questions. Maybe you're the guy on shadow people as on OBEs, but your book actually began with this experience, didn't it?
+
+[00:16:27] Albert Taylor:  
+Exactly.
+
+[00:16:27] Art Bell:  
+This paralyzed whatever it is-
+
+[00:16:31] Albert Taylor:  
+Right.
+
+[00:16:31] Art Bell:  
+That you're doing.
 
 [00:16:31] Albert Taylor:  
 Sleep paralysis.
@@ -2837,10 +2849,10 @@ You know, actually, I'm told you don't really consider that sort of specific thi
 Yeah, you probably wouldn't think about that. I would... Also, it takes a lot to focus on the same things that the personality, the earthbound personality, self defines important.
 
 [02:38:46] Caller 21:  
-Also, a lot. A few years ago, my- an old friend of mine, she said her aunt was kind of like did drumming's and that into this field, and that they would all meet down in the center of the earth. I don't know where that would be. If that would be center of-
+Also, a lot. A few years ago, my- an old friend of mine, she said her aunt was kind of like did drumming's and that into this field, and that they would all meet down in the center of the earth. I don't know where that would be. If that would be-
 
 [02:38:59] Art Bell:  
-The earth?
+Center of the earth?
 
 [02:39:00] Caller 21:  
 Yeah, maybe it's like a meeting place, or is that what these?

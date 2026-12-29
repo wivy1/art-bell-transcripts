@@ -905,7 +905,13 @@ Basically within hours, yes. She overheated, and that is another area that we'll
 Oh, okay. So she didn't die of radiation.
 
 [01:10:41] Marcus Allen:  
-She did well. It's unlikely she died of radiation because she died so soon. She died within a few hours of launch. She was. It was announced that she had food and water available to her for 10 days of flight. That was what was announced. So the assumption was made that she lived for about 10 days. Now, obviously, you don't send a dog up into space without recording the effects of the launch and the travel in space. So you have telemetry, and so obviously, if her vital functions had ceased, like she did, it would have been known pretty rapidly by anybody monitoring her progress.
+She did- well, it's unlikely she died of radiation because she died so soon.
+
+[01:10:46] Art Bell:  
+Yeah.
+
+[01:10:46] Marcus Allen:  
+She died within a few hours of launch. She was. It was announced that she had food and water available to her for 10 days of flight. That was what was announced. So the assumption was made that she lived for about 10 days. Now, obviously, you don't send a dog up into space without recording the effects of the launch and the travel in space. So you have telemetry, and so obviously, if her vital functions had ceased, like she did, it would have been known pretty rapidly by anybody monitoring her progress.
 
 [01:11:20] Art Bell:  
 Absolutely,
@@ -1103,7 +1109,19 @@ And if you recall, there are ways in which these things can be measured and can 
 Yes.
 
 [01:18:01] Marcus Allen:  
-So if you have more than five rem in a year, you obviously have to come out of that particular environment and you have to start working somewhere else. Right. Okay. The point at which radiation will affect man or affect people starts at about 35 rem.
+So if you have more than five rem in a year, you obviously have to come out of that particular environment and you have to start working
+
+[01:18:10] Art Bell:  
+Right, somewhere else.
+
+[01:18:11] Marcus Allen:  
+Okay. The point at which radiation will affect man or affect people
+
+[01:18:19] Art Bell:  
+Yes.
+
+[01:18:19] Marcus Allen:  
+starts at about 35 rem.
 
 [01:18:22] Art Bell:  
 35 rem. Okay.
@@ -2332,7 +2350,19 @@ That's why I-
 But wait a minute! This article in a- was it the London Observer? I think it was the London Observer, right? Yeah, London Observer says that you're saying that it won't prove anything. That if we take pictures, photographs of the lander would not prove that the U.S. put men on the moon is what you're quoted here as saying.
 
 [02:24:10] Marcus Allen:  
-That is correct. When I was asked by the journalist who wrote the article, Robert Matthews, he asked me actually the same question. He said, "What would prove it?" And because he knew about this telescope, that was why he wrote the article. When I said that it wouldn't actually prove that anybody went to the moon, what I what he didn't write, but what I said in addition to that was more of a joke. It was I've heard of Adobe Photoshop too, meaning obviously with computers you can do anything these days. Now that was a fairly flippant reply, but it was trying to demonstrate that it's possible to produce photographs nowadays using computers, where you can show virtually anything you like. You can show a shark swimming around Central Park if you want to.
+That is correct. When I was asked by the journalist who wrote the article, Robert Matthews, he asked me actually the same question. He said, "What would prove it?" And because he knew about this telescope, that was why he wrote the article. When I said that it wouldn't actually prove that anybody went to the moon, what I what he didn't write, but what I said in addition to that was more of a joke. It was I've heard of Adobe Photoshop too, meaning obviously with computers you can do anything these days. Now that was a fairly flippant reply, but it was trying to demonstrate that it's possible to produce photographs nowadays using computers, where you can show virtually anything you like.
+
+[02:24:56] Art Bell:  
+Yeah.
+
+[02:24:56] Marcus Allen:  
+You can show a shark swimming
+
+[02:24:58] Art Bell:  
+Yeah.
+
+[02:24:59] Marcus Allen:  
+around Central Park if you want to.
 
 [02:25:00] Art Bell:  
 Absolutely.

@@ -1283,7 +1283,13 @@ Well, and that's true, but you know, in the case of this last voice,
 Yes,
 
 [01:14:48] Brendan Cook:  
-If it is his child, he would obviously the child would be staying there because he knows his father is going to be coming back there and to visit the graves.
+If it is his child, he would obviously the child would be staying there because he knows his father is going to be coming back there.
+
+[01:14:55] Art Bell:  
+And to visit the graves.
+
+[01:14:56] Brendan Cook:  
+And it may not be just-
 
 [01:14:58] Art Bell:  
 Yeah, well, it's a good point. Listen one more time.
@@ -3002,10 +3008,10 @@ Yes. Turn the radio off, please.
 Yes. What happens is I get the EVPs from the plots, and I don't need a radio on. But when I'm in my house, I still do EVPs, but I need a radio on in the background.
 
 [02:49:48] Art Bell:  
-Well, wouldn't that be a something that would tend to pollute any possible EVP you would do to have a radio on in the background?
+Well, wouldn't that be a something that would tend to pollute any possible EVP you would do to have a radio on in the background? Yikes.
 
 [02:49:55] Brendan Cook:  
-Yes. Because a lot of the time you could get a skipping signal, just little pieces of conversation or a talk show breaking in.
+Yeah, because a lot of the time you could get a skipping signal, just little pieces of conversation or a talk show breaking in.
 
 [02:50:06] Art Bell:  
 Yeah, I mean, absolutely, that would be the kind of pollution you'd avoid at 10,000%. And I know that's what you all do is avoid that.

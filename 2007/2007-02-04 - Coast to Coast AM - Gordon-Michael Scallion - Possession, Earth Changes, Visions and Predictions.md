@@ -522,10 +522,10 @@ Yeah. GM actually had a full-size car.
 No, no, I'm asking. I'm asking who killed the electric car?
 
 [00:37:46] Caller 11 (Max):  
-CARB out of California, GM. If you watch the -
+CARB out of California, GM. If you watch the movie -
 
 [00:37:51] Art Bell:  
-Usual.
+The usual.
 
 [00:37:51] Caller 11 (Max):  
 Yeah, if you watch the movie, they cover it quite well.
@@ -659,10 +659,10 @@ It is. It's from the physical earth. The levels that go up of which there are se
 Okay.
 
 [00:52:55] Gordon-Michael Scallion:  
-And the lower one is the area where you'll also find the people who have passed over, who, you know, who had a lot of unresolved issues, suicides, murder, death, the whole thing. So there's a lot of violence in there, and that whole area has become choked with negativity, and that negativity then is - since it's the closest level, the astral level to the physical Earth, it's a perfect conduit for energy to flow back and forth. So if we if you have young people who are misguided, are lost, alcohol or drugs, and on top of that, you provide a vessel for these negative forces. We can call them demonic. We can call them whatever we want, and they can be groups. It doesn't have to be an individual. It can be a whole group of this acting as one entity, and they can literally feed on a physical person who is susceptible to it. In which case you then see these actions that people say, "I, you know, he was a nice guy." I don't know how he could have ever done that. You know,
+And the lower one is the area where you'll also find the people who have passed over, who, you know, who had a lot of unresolved issues, suicides, murder, death, the whole thing. So there's a lot of violence in there, and that whole area has become choked with negativity, and that negativity then is - since it's the closest level, the astral level to the physical Earth, it's a perfect conduit for energy to flow back and forth. So if we if you have young people who are misguided, are lost, alcohol or drugs, and on top of that, you provide a vessel for these negative forces. We can call them demonic. We can call them whatever we want, and they can be groups. It doesn't have to be an individual. It can be a whole group of this acting as one entity, and they can literally feed on a physical person who is susceptible to it. In which case you then see these actions that people say, "I, you know, he was a nice guy." I don't know how he could have ever done that. You know, you get a lot of that.
 
 [00:54:07] Art Bell:  
-You get a lot of that all the time.
+You hear that all the time.
 
 [00:54:09] Gordon-Michael Scallion:  
 Yeah, and it's growing, and it's growing so much so that usually when I have these ongoing visions, it tells me that it's building for something else. Something else is about to happen. Something that probably on comparison to Earth changes, and that's what's going on right now. I think we're about to see some major influence. And if we look around the world, we see it with the holy war that's going on now. We see the hatred that's going on, and it's you know it's the Palestinians and it's the it's in Iraq, It's Iran. It seems like it's the Middle East is like a focal spot because we've had millennia of that kind of hatred going on, and so it's a perfect feeding ground for possession. And so the Middle East can only go in one way, regardless of what we might attempt to do. It has to erupt.

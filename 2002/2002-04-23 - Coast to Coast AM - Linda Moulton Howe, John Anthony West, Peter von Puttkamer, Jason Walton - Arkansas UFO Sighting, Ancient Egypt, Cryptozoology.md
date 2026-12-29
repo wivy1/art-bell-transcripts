@@ -1240,7 +1240,13 @@ Well, I think you're right. I think nowadays more than ever, unfortunately, the 
 Everything can be faked.
 
 [01:48:33] Peter von Puttkamer:  
-Everything can be faked, and I think that's what science is waiting for: is some kind of body that can be examined. I'm not sure why more hasn't been made of this veterinarian, Carlos Soto, who we got some tape of as well. I mean, he's very, very clear about. I mean, it's you know he's examining animals and he's talking about a you know tube-like device that is being inserted into the internal organs of the animals because he's finding spaghetti-like holes all the way through the bodies of these animals.
+Everything can be faked, and I think that's what science is waiting for: is some kind of body that can be examined. I'm not sure why more hasn't been made of this veterinarian, Carlos Soto, who we got some tape of as well. I mean, he's very, very clear about. I mean, it's you know he's examining animals and he's talking about a you know tube-like device that is being inserted into the internal organs of the animals
+
+[01:49:03] Art Bell:  
+That's right.
+
+[01:49:03] Peter von Puttkamer:  
+Because he's finding spaghetti-like holes all the way through the bodies of these animals.
 
 [01:49:07] Art Bell:  
 Yes.
@@ -1266,16 +1272,28 @@ Yeah,
 But I don't think we like to really understand. Well, here is a veterinarian been examining these carcasses, and by the way, the chupacabra was said to attack. There were several eyewitnesses. For example, in Mexico, in attacks of human beings, and they told some pretty awful stories. And we've, you know, while we don't have photographs, we've got drawings of the chupacabra, and it's a horrible, horrible creature that moves very, very fast.
 
 [01:50:42] Peter von Puttkamer:  
-Well, we actually, I wasn't too satisfied with any of the depictions I had seen in sketches or anything else because most of them were hastily drawn eyewitness sketches. And while we didn't exactly have a Hollywood budget on this film, we did manage to get one of the people who work on you know major television series science fiction series to construct a chupacabra for us and what it
+Well, we actually, I wasn't too satisfied with any of the depictions I had seen in sketches or anything else because most of them were hastily drawn eyewitness sketches. And while we didn't exactly have a Hollywood budget on this film, we did manage to get one of the people who work on you know major television series science fiction series
+
+[01:51:10] Art Bell:  
+Yes.
+
+[01:51:10] Peter von Puttkamer:  
+To construct a chupacabra for us and what it
 
 [01:51:13] Art Bell:  
 Based on all of the eyewitness
 
 [01:51:14] Peter von Puttkamer:  
-Based on all of the eyewitness.
+Based on all of the eyewitness reports.
 
 [01:51:15] Art Bell:  
-All right, hold that thought. We're at the top of the hour. Hold that thought, and we'll be right back. I'm Art Bell, and we have with us tonight a monster hunter, Peter von Puttkamer. Stay right where you are.
+All right, hold that thought. We're at the top of the hour.
+
+[01:51:17] Peter von Puttkamer:  
+Yep.
+
+[01:51:17] Art Bell:  
+Hold that thought, and we'll be right back. I'm Art Bell, and we have with us tonight a monster hunter, Peter von Puttkamer. Stay right where you are.
 
 [01:51:51] Art Bell (recording):  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
@@ -2657,7 +2675,13 @@ I'm going to send this again, just make sure. I want to get it up on the website
 Pretty wild.
 
 [03:32:55] Art Bell:  
-Pretty wild is right here. This would appear to be from the Civil War era, huh? These are obviously Civil War soldiers standing. One guy with his foot on this. What in the hell is that? What is that?
+Pretty wild is right, Peter. This would appear to be from the Civil War era, huh?
+
+[03:33:01] Peter von Puttkamer:  
+Mm-hmm.
+
+[03:33:02] Art Bell:  
+These are obviously Civil War soldiers standing. One guy with his foot on this. What in the hell is that? What is that?
 
 [03:33:11] Peter von Puttkamer:  
 Well, it looks like a perfect. The picture. I mean, looks like a pterodactyl to me.

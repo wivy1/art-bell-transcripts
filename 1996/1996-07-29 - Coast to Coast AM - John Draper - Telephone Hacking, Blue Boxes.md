@@ -1175,13 +1175,13 @@ Yeah, down in the Milpitas area, actually.
 Uh huh. And so they finally, I guess, got a warrant for your grand jury indictment or what?
 
 [00:59:19] John Draper:  
-Yeah. So in May 1972, I was picked up just as I was leaving home from the college.
+Yeah. So in May 1972, I was picked up just as I was coming home from the college.
 
 [00:59:26] Art Bell:  
-And what did they do? Did they arrest you on the spot, or
+And what did they do? Did they arrest you on the spot, or did they-
 
 [00:59:29] John Draper:  
-Did they? Yeah. Just as I was getting out of my car, they swarmed all over me and they dragged me into the. They took me down to the magistrate's office.
+Yeah. Just as I was getting out of my car, they swarmed all over me and they dragged me into the. They took me down to the magistrate's office.
 
 [00:59:41] Art Bell:  
 Well, they needed physical evidence. Did they have a search warrant? Go in and.
@@ -1768,7 +1768,7 @@ Oh, that's a really good question.
 Well, at the time, yes and no. Yes, in the sense of the knowledge that I gained, but no in the sense of all the harassment that I've had.
 
 [01:17:53] Art Bell:  
-Well, as you look back on it now, you can probably put a smile on your face and say, yes, those were wonderful adventurousome years. But I'm sure that at the time the FBI walked in, you were saying a very big no. It's not- wasn't worth it at all.
+Well, as you look back on it now, you can probably put a smile on your face and say, yes, those were wonderful adventuresome years. But I'm sure that at the time the FBI walked in, you were saying a very big no. It's not- wasn't worth it at all.
 
 [01:18:08] John Draper:  
 Oh yeah, of course.
@@ -2137,7 +2137,7 @@ Handle that. No problem.
 The well, yes, I'm sure it can.
 
 [01:33:42] John Draper:  
-They've got a T three link with a 20 megabit pipe directly into it, so I'm pretty sure it'll handle the throughput.
+They've got a T three link with a 25 megabit pipe directly into it, so I'm pretty sure it'll handle the throughput.
 
 [01:33:49] Art Bell:  
 Well, it's going to be busy. East of the Rockies, you're on the air with Captain Crunch. Where are you calling from, please?
@@ -3453,7 +3453,7 @@ Was this like where they talked over the busy signal?
 Yeah, but then somebody was always monitoring, calling up and saying, "Well, if you're not going to talk, you know, clear the line." And that that was going on. But I just wondered if he was around that time. My comment was also about AT&T. I had tried to let them know I had a skill of possibly crashing a certain new system that they were putting together, and well, I wanted to test it, so I called up AT&T and they gave me the New Jersey address, phone number in New Jersey. I talked to people in New Jersey, got carted around about five different names and people, and then they wound up sending me over to Dallas. I called up Dallas, another five people transferred me over, and then they said, "Well, write a letter to our personnel department and tell us what your service is that you can do, and if we're looking for something like that, we'll call you." And I said, "Yeah, they're going to say, let's find somebody who can crash our system, go through the file."
 
 [02:10:24] Art Bell:  
-Actually, that's a very important service. Don't underrate that service. I would think they'd be very interested in it. Thank you. That's why I think they'll give Captain a job after all these years. Captain Crunch working for the phone company. I mean, it would even be a good PR thing.
+Actually, that's a very important service. Don't underrate that service. I would think they'd be very interested in it. Thank you. That's why I think they ought to give the Captain a job after all these years. Captain Crunch working for the phone company. I mean, it would even be a good PR thing.
 
 [02:10:38] John Draper:  
 Yeah.
@@ -4660,7 +4660,7 @@ I had probably close to a thousand mailers wait for me in a week.
 Oh, good lord!
 
 [02:46:41] John Draper:  
-Took me about a week to through it all. Oh, I can process mail pretty fast and rapidly. I mean, I usually answer and respond to just about anybody that sends mail to me.
+Took me about a week to go through it all. Oh, I can process mail pretty fast and rapidly. I mean, I usually answer and respond to just about anybody that sends mail to me.
 
 [02:46:53] Art Bell:  
 Well, when will you see your mail after this, Captain? What is your? Do you have an actual? Obviously, you've got the web page, but do you have an email address?

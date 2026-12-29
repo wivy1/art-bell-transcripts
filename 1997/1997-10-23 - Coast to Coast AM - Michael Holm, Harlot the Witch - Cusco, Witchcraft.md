@@ -1895,7 +1895,19 @@ Okay. Okay, I understand that. Okay. I am a Wiccan. I have been a Wiccan a long 
 I know that.
 
 [02:47:43] Caller 15 (Naomi):  
-My mother was what you are, and I was raised in North Carolina, in a cult, right outside of Charlotte, and it was horrible. I lived a horrible life. My mother was completely foul. She beat me and my sister. She was a horrible mother.
+My mother was what you are, and I was raised in North Carolina, in a cult, right outside of Charlotte, and it was horrible. I lived a horrible life.
+
+[02:47:54] Harlot the Witch:  
+Mm-hmm.
+
+[02:47:55] Caller 15 (Naomi):  
+My mother was completely foul.
+
+[02:47:58] Harlot the Witch:  
+Mm-hmm.
+
+[02:47:58] Caller 15 (Naomi):  
+She beat me and my sister. She was a horrible mother.
 
 [02:48:02] Harlot the Witch:  
 Did she have justification in that beating?

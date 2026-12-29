@@ -1358,10 +1358,10 @@ That's correct. Unfortunately, the history of the United States becoming a tiger
 Yeah, I hope not.
 
 [02:30:23] Art Bell:  
-Yeah, I hope not, too. West of the Rockies, you're on the air with Doctor Dean Radin and Art Bell.
+Yeah, I hope not, too. West of the Rockies, you're on the air with Doctor Dean Radin and Art Bell. Hi.
 
 [02:30:29] Caller 13:  
-Hi. Hi. I had one question about: Does Doctor Radin believe that the say the prophets' predictions of say the Bible or the Koran or any other religious text would that have anything to do with the events that are happening now, and I think you just kind of covered that a little bit. But like, say, the prophet's predictions coming true because of people wanting the end of the world because of you know, say, the promise, the prophecy of a promised land, or you know, after the end of time, so to speak, they would you know be promised you know virgins or whatever. You know, I don't know what I'm trying to say there, but say enough people jumping into one religion or that influence would that influence the sea of consciousness, so to speak?
+Hi. I had one question about: Does Doctor Radin believe that the say the prophets' predictions of say the Bible or the Koran or any other religious text would that have anything to do with the events that are happening now, and I think you just kind of covered that a little bit. But like, say, the prophet's predictions coming true because of people wanting the end of the world because of you know, say, the promise, the prophecy of a promised land, or you know, after the end of time, so to speak, they would you know be promised you know virgins or whatever. You know, I don't know what I'm trying to say there, but say enough people jumping into one religion or that influence would that influence the sea of consciousness, so to speak?
 
 [02:31:26] Art Bell:  
 No, I think it's a very good question. I think I know what you're talking about. I think the doctor does too. Doctor,

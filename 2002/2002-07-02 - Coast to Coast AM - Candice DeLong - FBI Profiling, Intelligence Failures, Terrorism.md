@@ -923,7 +923,13 @@ It's called OPR, Office of Professional Responsibility.
 Okay.
 
 [01:32:58] Candice DeLong:  
-But that they are not the inspectors. The inspection staff are managers, supervisors, yeah, and they go to a field division and they go over all their paperwork and make sure they've been doing everything right. They rarely find anything wrong. But a bad write-up-the worst thing that can happen to an agent or supervisor-is to be found, I and I, inefficient and ineffective. It's the equivalent of being told, not only do you not know how to do your job, you're wasting time and you're ineffective. And I am aware of a case that this particular supervisor was found to be ineffective and inefficient, and he was supervising one of the terrorism desks before 9/11. After that write-up, was he asked to step down? Was he moved to a lesser a squad that had less responsibilities? No, he remained in that position until for the next 20 months. Until finally, two weeks after nine eleven, the boss finally pulled him out of there because he didn't know what was going on.
+But that they are not the inspectors. The inspection staff are managers, supervisors, yeah, and they go to a field division and they go over all their paperwork and make sure they've been doing everything right. They rarely find anything wrong. But a bad write-up-the worst thing that can happen to an agent or supervisor-is to be found, I and I, inefficient and ineffective.
+
+[01:33:22] Art Bell:  
+Uh-huh.
+
+[01:33:23] Candice DeLong:  
+It's the equivalent of being told, not only do you not know how to do your job, you're wasting time and you're ineffective. And I am aware of a case that this particular supervisor was found to be ineffective and inefficient, and he was supervising one of the terrorism desks before 9/11. After that write-up, was he asked to step down? Was he moved to a lesser a squad that had less responsibilities? No, he remained in that position until for the next 20 months. Until finally, two weeks after nine eleven, the boss finally pulled him out of there because he didn't know what was going on.
 
 [01:34:04] Art Bell:  
 Yikes!
@@ -997,7 +1003,13 @@ National TV. Why'd you say this guy? Well,
 A few reasons. Historically, there has never been a case like this. It's a it's Think of the anthrax letters as little bombs. Mail bombers, such as Ted Kaczynski, or people that place bombs down. There has never been a serial bomber that was a woman. That's one thing, and we have to look at. You have to look at statistics when you're profiling, and so that that is one of the reasons right there. Also, why? Well, that is the $64,000 question. There's an awful lot of crimes, types of crimes that are only committed by men.
 
 [01:40:19] Art Bell:  
-Well, those are the questions I'm paid to ask. So, so I really do wonder why. I mean, serial killers are almost all exclusively white Anglo-Saxon men. Bombers are men. Poisoners are men. Why?
+Well, those are the questions I'm paid to ask. So, so I really do wonder why. I mean, serial killers are almost all exclusively white Anglo-Saxon men. Bombers are men.
+
+[01:40:31] Candice DeLong:  
+Right. Well-
+
+[01:40:32] Art Bell:  
+Poisoners are men. Why?
 
 [01:40:33] Candice DeLong:  
 I don't mean to sound.
@@ -1365,7 +1377,13 @@ Candice, hold on. We'll stay right here.
 You simply don't get the opportunity very often to question 20-year FBI agents on the radio. That's what's coming up now. We're going to go to the phones here shortly, and we're going to take calls. A lot talked about the Candice DeLong. Her book, by the way, is "Special Agent: My Life on the Front Lines as a Woman in the FBI." That's a book you might definitely want to read. I'm Art Bell.
 
 [02:14:22] Art Bell:  
-All right, back now to Candice DeLong. Candice, you've been retired now for about two years. I'm wondering, how is it? I mean, you know, do you miss the occasional giant shots of adrenaline? Do you miss the work? Police work is extremely addictive.
+All right, back now to Candice DeLong. Candice, you've been retired now for about two years.
+
+[02:14:28] Candice DeLong:  
+Mm-hmm.
+
+[02:14:29] Art Bell:  
+I'm wondering, how is it? I mean, you know, do you miss the occasional giant shots of adrenaline? Do you miss the work? Police work is extremely addictive.
 
 [02:14:44] Candice DeLong:  
 Art, the first time that I missed it was around 8:30 a.m. Pacific time on 9/11.
@@ -1698,25 +1716,40 @@ Well, yeah, that's what I thought. I said oil.
 You know, we're not getting any oil from Iraq. I mean, you know, I think we might have the wrong nation in our sights here.
 
 [02:39:14] Art Bell:  
-Okay, I've got to move on. I could ask a few. East of the Rockies, you're on the air with Candice DeLong.
+Okay, I've got to move on. I could ask a few. East of the Rockies, you're on the air with Candice DeLong. Hello.
 
 [02:39:20] Caller 10 (Mark):  
-Hello. Oh, good morning, Art.
+Oh, good morning, Art.
 
 [02:39:21] Art Bell:  
 Morning, sir.
 
 [02:39:22] Caller 10 (Mark):  
-Yes, and good morning, Miss DeLong. Hello. Hello. I work as a substitute teacher. This is Mark in Indianapolis.
+Yes, and good morning, Miss DeLong.
 
-[02:39:28] Caller 10 (Mark):  
-Huh. I'm a substitute teacher on August 30th and 31st of 2001. Now, there's a video feed that goes out to all the public schools called Channel One News. Have you heard of that?
+[02:39:24] Candice DeLong:  
+Hello.
+
+[02:39:24] Caller 10 (Mark):  
+Hello. I work as a substitute teacher. This is Mark in Indianapolis.
+
+[02:39:29] Art Bell:  
+Uh-huh.
+
+[02:39:29] Caller 10 (Mark):  
+I'm a substitute teacher on August 30th and 31st of 2001. Now, there's a video feed that goes out to all the public schools called Channel One News. Have you heard of that?
 
 [02:39:39] Candice DeLong:  
 No, I haven't.
 
 [02:39:40] Caller 10 (Mark):  
-Okay. Normally, they deal with things like skateboarding and rock groups and that sort of stuff. For those two days, 12 days before nine eleven, they had a very strong focus, two parter, on Osama bin Laden, the Al Qaeda terrorist network, the oppressive nature of the Taliban, and the inevitability of coming Al Qaeda terrorist attacks against targets within the United States.
+Okay. Normally, they deal with things like skateboarding and rock groups and that sort of stuff.
+
+[02:39:45] Candice DeLong:  
+Mm-hmm.
+
+[02:39:46] Caller 10 (Mark):  
+For those two days, 12 days before nine eleven, they had a very strong focus, two parter, on Osama bin Laden, the Al Qaeda terrorist network, the oppressive nature of the Taliban, and the inevitability of coming Al Qaeda terrorist attacks against targets within the United States.
 
 [02:40:04] Caller 10 (Mark):  
 Now, my question that I'm trying to form here, obviously, I mean, see, I was asked to record this and play this for six consecutive social studies classes, and I kept thinking, now, why are they showing this to these kids? This is terrible. This is depressing. This is awful. You know. Of course, 12 days later, I knew why. Now, my question is, if it was found with no question, the members, and by the way, they did interview people in the agency, And the spokesman said, "Yes, this is inevitable. This is coming. We've got to, you know, be prepared for this. If you can get a copy of that, and please watch that with an agent's eye, see what that tells you about what was really known."

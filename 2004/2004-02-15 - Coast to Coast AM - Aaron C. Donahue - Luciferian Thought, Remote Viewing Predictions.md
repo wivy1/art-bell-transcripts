@@ -95,10 +95,10 @@ Right, leaning up against something-something you would think without a form, so
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:24] Art Bell:  
-From the high desert in the middle of the night. How you doing? Good morning. Soon the beginning of a new week. The timeline for midnight just screaming across the United States right now, and a new week is about to begin. Even here in the West, shortly. Stand by. Open lines as promised. Coming up immediately. All right. Now our own little human genome project begins. First-time caller line, you are on the air.
+From the high desert in the middle of the night. How you doing? Good morning. Soon the beginning of a new week. The timeline for midnight just screaming across the United States right now, and a new week is about to begin. Even here in the West, shortly. Stand by. Open lines as promised. Coming up immediately. All right. Now our own little human genome project begins. First-time caller line, you are on the air. Hello.
 
 [00:24:02] Caller 2 (Colonel Luna):  
-Hello. Hey, Art, how you doing?
+Hey, Art, how you doing?
 
 [00:24:03] Art Bell:  
 I'm doing all right, sir. Where are you?
@@ -461,10 +461,10 @@ Anyway, good luck. Make Abbie, make Abbie, make Abbie proud.
 I think we will.
 
 [00:37:00] Art Bell:  
-All right, later. Wildcard line, you're on the air.
+All right, later. Wildcard line, you're on the air. Hi.
 
 [00:37:04] Caller 8:  
-Hi. Hi. I'd just like to ask you one quick question. Your After Dark.
+Hi. I'd just like to ask you one quick question. Your After Dark.
 
 [00:37:09] Art Bell:  
 The After Dark newsletter.
@@ -1535,16 +1535,22 @@ You could be listening to the theme song of the new world order and the one-worl
 Thank you.
 
 [02:11:55] Art Bell:  
-It's going to be interesting, I think, to get the reaction of just a general person, and I think I too can probably imagine the reactions. But I've been surprised before. Why don't we find out? First-time caller line. You're on the air with Aaron Donahue.
+It's going to be interesting, I think, to get the reaction of just a general person, and I think I too can probably imagine the reactions. But I've been surprised before. Why don't we find out? First-time caller line. You're on the air with Aaron Donahue. Hello.
 
 [02:12:12] Caller 11:  
-Hello. Hello.
+Hello.
 
 [02:12:13] Art Bell:  
 Hi.
 
 [02:12:14] Caller 11:  
-Hi. Hello. Number one, I think is very interesting the way he keeps saying we are not are going to put a chip in you. We are not going to allow you to do this. We are going. Meaning he's on the side of what he thinks is going to be the leaders of the world.
+Hi.
+
+[02:12:15] Aaron C. Donahue:  
+Hello.
+
+[02:12:15] Caller 11:  
+Number one, I think it's very interesting the way he keeps saying we are not- are going to put a chip in you. We are not going to allow you to do this. We are going. Meaning he's on the side of what he thinks is going to be the leaders of the world.
 
 [02:12:30] Art Bell:  
 It sounds that way. Yes.
@@ -1724,10 +1730,10 @@ Yeah. How did they receive it?
 The women were very angry. By the way, I don't want to shed a bad light on the Hopi. They're waiting to be passed into the fifth world. The elders of it's the red cloak being is returned. The Pahana was improperly received. Now the Pahana is a concept. It's not an actual person. It's not one person. It's a concept. It's the lost white brother. It refers to the bicameral existence of the brain and the breakdown of that sort of thing and patterns all throughout history as the Hopi recognized them.
 
 [02:19:24] Art Bell:  
-All right. East of the Rockies, you're on the air with Aaron Donahue.
+All right. East of the Rockies, you're on the air with Aaron Donahue. Hello.
 
 [02:19:27] Caller 13 (Jason):  
-Hello. Hello. Good evening, gentlemen.
+Hello. Good evening, gentlemen.
 
 [02:19:28] Art Bell:  
 Good evening.

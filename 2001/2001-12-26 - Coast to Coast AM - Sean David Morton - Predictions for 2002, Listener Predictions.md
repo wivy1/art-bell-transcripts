@@ -1216,7 +1216,7 @@ The Chinese have nuclear weapons, but they seem hopefully disinclined to use the
 Well, it'll be directly. I mean, it's phase one. It'll be directly contained. But you're also you're talking about some kind of intervention by Russia, some kind of intervention by China, who all have interest in that particular area. Troops amassing in Tibet, specifically coming into possibly coming into Nepal, or maybe using that as an excuse for an invasion of Nepal, which would then trigger something by the United States. A world war now, if you're actually looking at it in terms of the whole sort of new world order that's been established here. I mean Desert Storm was a world war. There were something like 60 countries that were directly involved in that.
 
 [01:29:20] Art Bell:  
-Sure.
+Sort of.
 
 [01:29:21] Sean David Morton:  
 You're also looking at, as we said, with Pakistan, the biggest thing being that this will be one of the triggers that then unites the Islamic world and the last great war, because we're talking about it. We're talking about a 7-year period of conflict here. My prediction had originally been that we would go through a 7-year peace cycle from September 14th of 1993 to September 14th of 2000. That was that would be our 7-year expanding economic peace cycle, and then from 2000 to approximately 2006, you would then see a 7-year war cycle in the United States with a Republican president as you know one of the major leaders in a war cycle like this.

@@ -989,7 +989,7 @@ Close enough that some of his intimacies would make the hair on the back of your
 Yes, I know. I was that close as well. Without being able to say everything that I know about it, I will ask you, as I have many others, this question. The third secret of Fatima supposedly has been revealed, as you know. In your opinion, has it really been completely revealed?
 
 [00:52:56] Kathleen A. Keating:  
-No, what they released last June was a lie, an outright lie. The document that they released was too long for Sister Lucy to have released it. We know that it was on one piece of paper. It didn't contain any of the specifics regarding the third secret, as far as the chastisements that the earth would see, it made us think that the pope being shot was the fulfillment of the prophecy, when nothing could be further from the truth. It was filled with misconceptions. I was notified by a Vatican intelligence officer before they released that secret exactly that they would be releasing a bunch of gobbledygook that was meant to mislead and to mollycoddle people into thinking that we passed the bulwark, it's not going to hit us, we're not doomed as we think we are. And I'll be darned if that document that was released wasn't word for word what the intelligence officer told me.
+No, what they released last June was a lie, an outright lie. The document that they released was too long for Sister Lucy to have released it. We know that it was on one piece of paper. It didn't contain any of the specifics regarding the third secret, as far as the chastisements that the earth would see, it made us think that the pope being shot was the fulfillment of the prophecy, when nothing could be further from the truth. It was filled with misconceptions. I was notified by a Vatican intelligence officer before they released that secret exactly that they would be releasing a bunch of gobbledygook that was meant to mislead and to mollycoddle people into thinking that we passed the bullet, it's not going to hit us, we're not doomed as we think we are. And I'll be darned if that document that was released wasn't word for word what the intelligence officer told me.
 
 [00:53:53] Art Bell:  
 But that would mean that the Vatican told us a bold-faced lie.
@@ -1598,13 +1598,13 @@ Heart goes across. It's all there. It's not like, well, okay, three chapters lat
 All right. Do we know for sure that whether there's been an increase in America, in fact, in the world, really, but certainly in America and in the Western world, demonic activity, possession, that kind of thing, is really, really kept behind closed doors for the most part. Do we know whether demonic possession is on the increase in our country or in the world?
 
 [01:32:48] Kathleen A. Keating:  
-We do know it is on the increase, and there's been a change in the exorcism rite in the Catholic Church. They removed Satan from the text, which is a curious move.
+We do know it is on the increase, and there's been a change in the exorcist rite in the Catholic Church. They removed Satan from the text, which is a curious move.
 
 [01:32:58] Art Bell:  
 What?
 
 [01:32:59] Kathleen A. Keating:  
-Yeah, they not the text that Father Martin would have used the effective text, but they have changed. They don't want to say demon, you know. They don't want to get too personal.
+Yeah, they have. Not the text that Father Martin would have used, the effective text, but they have changed. They don't want to say demon, you know. They don't want to get too personal.
 
 [01:33:09] Art Bell:  
 What?

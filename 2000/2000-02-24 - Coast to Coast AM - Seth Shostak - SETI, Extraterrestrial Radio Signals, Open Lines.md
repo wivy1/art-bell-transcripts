@@ -947,7 +947,13 @@ Roughly 4 billion years ago, there was a big hunk of rock, a big asteroid. I mea
 Well, that's not an asteroid. That's a collision of planets.
 
 [01:07:48] Seth Shostak:  
-Well, you could call it that. That's right. It's kind of a semantic argument at that point, but that's right. And the consequence of this ungodly collision 4 billion years ago is the Moon. Now, that's that was just chance, of course. And what these gentlemen are saying is that look, that means that planets with big moons like this, you know, rocky planets with big moons like our own, are going to be rare because this accident isn't going to happen very often.
+Well, you could call it that. That's right. It's kind of a semantic argument at that point, but that's right.
+
+[01:07:52] Art Bell:  
+I suppose so. Mm-hmm.
+
+[01:07:54] Seth Shostak:  
+And the consequence of this ungodly collision 4 billion years ago is the Moon. Now, that's that was just chance, of course. And what these gentlemen are saying is that look, that means that planets with big moons like this, you know, rocky planets with big moons like our own, are going to be rare because this accident isn't going to happen very often.
 
 [01:08:15] Art Bell:  
 May I ask a question? Stupid one, probably, but one that a lot of the audience would ask. If something that big smashed into Earth, okay, a big piece of Earth kind of breaks off, I guess, and it becomes a moon. But the moon is round, and it doesn't seem logical to me that something smashing into the Earth, blasting something out into space to orbit the Earth, would be round. It would be really irregular.
@@ -2923,7 +2929,37 @@ What was that?
 I think that was at your end, not at mine.
 
 [03:18:43] Art Bell:  
-Yeah, it was. I can't let you make all the sounds. Well, you know, these shows they go so quickly, and there's so much. How long are you going to be down there? I'm down here for another week. For about another week, huh? Another week. How many times a year are you down there? Twice. Twice a year for what? A couple of weeks each time? Typically two three weeks. What actually takes you down there? Are you reviewing what's being done? What work are you doing when you're there?
+Yeah, it was. I can't let you make all the sounds. Well, you know, these shows they go so quickly, and there's so much. How long are you going to be down there?
+
+[03:18:56] Seth Shostak:  
+I'm down here for another week.
+
+[03:18:58] Art Bell:  
+For about another week, huh?
+
+[03:18:59] Seth Shostak:  
+Another week.
+
+[03:19:00] Art Bell:  
+How many times a year are you down there?
+
+[03:19:02] Seth Shostak:  
+Twice.
+
+[03:19:03] Art Bell:  
+Twice a year for a-
+
+[03:19:04] Seth Shostak:  
+Yeah.
+
+[03:19:05] Art Bell:  
+For what? A couple of weeks each time?
+
+[03:19:06] Seth Shostak:  
+Yeah, typically two, three weeks.
+
+[03:19:08] Art Bell:  
+What actually takes you down there? Are you reviewing what's being done? What work are you doing when you're there?
 
 [03:19:14] Seth Shostak:  
 Well, my principal job when I'm here is to be, you know, one of the observers. I actually sit at the telescope. Usually, my shift is from 6 to midnight, and then we have a second shift from midnight to 6 a.m. And you sit here and you know watch what's going on. It's pretty much automated, but in the case of the signal, of course, you need human intervention.

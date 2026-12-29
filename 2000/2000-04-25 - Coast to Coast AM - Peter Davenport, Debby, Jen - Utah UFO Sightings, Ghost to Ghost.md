@@ -1730,7 +1730,13 @@ And we're inside the building, and we felt this cold spot about 20 degrees lower
 Oh, that's really cold.
 
 [01:36:32] Caller 11 (Michael Coleman):  
-Yeah, it was pretty frigid. So I immediately, unfortunately, I didn't know that this was going to be a ghost hunt. Otherwise, I would have brought my equipment along. The only thing I had with me was my friend's lighter. So I proceeded to go around the air conditioning vents to see if the air conditioning was on. See if the flame flickered at all, and it didn't. We quickly followed the cold spot again, and it started to move. It moved along the entire length of the dining room. You could actually follow it. Yeah, it was actually.
+Yeah, it was pretty frigid. So I immediately, unfortunately, I didn't know that this was going to be a ghost hunt. Otherwise, I would have brought my equipment along. The only thing I had with me was my friend's lighter. So I proceeded to go around the air conditioning vents to see if the air conditioning was on. See if the flame flickered at all, and it didn't. We quickly found the cold spot again, and it started to move. It moved along the entire length of the dining room.
+
+[01:36:57] Art Bell:  
+You could actually follow it?
+
+[01:36:58] Caller 11 (Michael Coleman):  
+Yeah, it was actually-
 
 [01:36:59] Art Bell:  
 And you could go in and out of it.
@@ -2153,7 +2159,7 @@ Hi. How you doing, Art?
 Okay.
 
 [02:04:52] Caller 15:  
-About the whole mid to early '80s, excuse me. I was logging up here in Northern California.
+About the, oh, mid to early eight- '90s, excuse me. I was logging up here in Northern California.
 
 [02:05:01] Art Bell:  
 Oh, you mean back in the days when you could actually log in California?

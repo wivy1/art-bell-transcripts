@@ -1717,10 +1717,10 @@ With some financial loss, I'm sure.
 Yeah, there was some financial loss, but peace of mind overruled that.
 
 [01:24:18] Art Bell:  
-And living. Yeah. All right, sir. Thank you very much. Yikes. Yeah, I understand that. I mean, you say I wouldn't go back in, but there are a lot of times you move and you just barely make it into the new place, and God, you wouldn't want to give it up because you were scared, would you? So you know, I say, hey, take off. That's that. But in reality, in the real world, you'd probably go back into that house, rather than having to move. You'd somehow rationalize it in your mind. You'd go back in once. Wildcard line, you're on the air.
+And living. Yeah. All right, sir. Thank you very much. Yikes. Yeah, I understand that. I mean, you say I wouldn't go back in, but there are a lot of times you move and you just barely make it into the new place, and God, you wouldn't want to give it up because you were scared, would you? So you know, I say, hey, take off. That's that. But in reality, in the real world, you'd probably go back into that house, rather than having to move. You'd somehow rationalize it in your mind. You'd go back in once. Wildcard line, you're on the air. Hello.
 
 [01:24:55] Caller 17:  
-Hello. Good evening, Mr. Bell, and everybody else in Radio Land.
+Good evening, Mr. Bell, and everybody else in Radio Land.
 
 [01:24:57] Art Bell:  
 Yes, sir.
@@ -2887,10 +2887,10 @@ I understand.
 As soon as that was up, I was gone.
 
 [02:20:27] Art Bell:  
-Yeah, that's real life. I mean, people have financial obligations, and I always forget about that part. And they have to do what they have to do. Really strange. Thank you. Take care. Hands on you in the shower. In a way, if it's you know what we think it is, then it gives some hope about the other side. Now that might not be the thing that you would do should you become a ghost, or if you're out there and a guy and understand it might be something to think about. First-time caller line, you're on the air.
+Yeah, that's real life. I mean, people have financial obligations, and I always forget about that part. And they have to do what they have to do. Really strange. Thank you. Take care. Hands on you in the shower. In a way, if it's you know what we think it is, then it gives some hope about the other side. Now that might not be the thing that you would do should you become a ghost, or if you're out there and a guy and understand it might be something to think about. First-time caller line, you're on the air. Hi.
 
 [02:21:12] Caller 31 (Mary):  
-Hi. Hi, this is Mary calling from Salem, Oregon.
+Hi, this is Mary calling from Salem, Oregon.
 
 [02:21:14] Art Bell:  
 Hi, Mary.
@@ -3058,13 +3058,13 @@ Well, they were really wondering, and you know, to this day, I have no idea. But
 You don't- broken in half. You don't. I appreciate the call. You don't hear about that very often-a severe physical manifestation from an encounter. You don't hear about that very often. A clean broken leg by an unseen foot. East of the Rockies, you're on the air. Hi.
 
 [02:30:57] Caller 33 (Brian):  
-Hi, Art. Happy Halloween. Halloween.
+Hi, Art. Happy Hallows' Eve.
 
 [02:31:00] Art Bell:  
 And to you, as well.
 
 [02:31:01] Caller 33 (Brian):  
-I am, Brian.
+I am Brian.
 
 [02:31:03] Art Bell:  
 Yes, Brian.

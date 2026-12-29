@@ -461,10 +461,10 @@ That's a pretty interesting and I don't know fairly logical theory, I guess.
 And on Mars, I think the core is cold or cold enough to allow the ocean to sink through the cracks and the fissures in the surface down below the surface. I think all the water is still there, but it's below the surface because the core is cold and it allows the water to sink below the surface.
 
 [00:33:49] Art Bell:  
-All right, I think that's a pretty cool theory myself, and so, I mean, you do have to wonder about it a little bit, right? We have our plentiful oceans on the world, covering more land than not, and none of it has dribbled on down into the center, right? That's what he's saying. That Mars, with a cold center, would have allowed that to occur, so all of the water is underground on Mars. Well, we've got spacecraft investigating all of that, and I suppose eventually, perhaps sooner than later, we'll know if such a theory could be. And you never know; it could be. Wildcard line, you're on the air.
+All right, I think that's a pretty cool theory myself, and so, I mean, you do have to wonder about it a little bit, right? We have our plentiful oceans on the world, covering more land than not, and none of it has dribbled on down into the center, right? That's what he's saying. That Mars, with a cold center, would have allowed that to occur, so all of the water is underground on Mars. Well, we've got spacecraft investigating all of that, and I suppose eventually, perhaps sooner than later, we'll know if such a theory could be. And you never know; it could be. Wildcard line, you're on the air. Hello.
 
 [00:34:31] Caller 11 (Elizabeth):  
-Hello. Hello.
+Hello.
 
 [00:34:32] Art Bell:  
 Hi. Turn your radio off, please.
@@ -494,7 +494,13 @@ Wow, I can't believe I got you.
 And you.
 
 [00:34:43] Caller 11 (Elizabeth):  
-My name is Elizabeth. I'm from British Columbia, Westminster. Yeah. I don't have to vote in your elections, but I do take an interest. I always have been interested in politics since I was about 12. So, I mean, one thing about George Bush, I noticed. I do look at people a lot and try to fathom them, and I always thought George Bush had a very honest look about him, more than most people. I can't believe what people are thinking about him and saying about him.
+My name is Elizabeth. I'm from British Columbia.
+
+[00:34:45] Art Bell:  
+Yes.
+
+[00:34:45] Caller 11 (Elizabeth):  
+Westminster. Yeah. I don't have to vote in your elections, but I do take an interest. I always have been interested in politics since I was about 12. So, I mean, one thing about George Bush, I noticed. I do look at people a lot and try to fathom them, and I always thought George Bush had a very honest look about him, more than most people. I can't believe what people are thinking about him and saying about him.
 
 [00:35:06] Art Bell:  
 Yeah, I know.
@@ -503,10 +509,10 @@ Yeah, I know.
 And I like you so much. I mean, I get through to you again, but I want to say that I love you because you're so honest and you search for the truth. It's obvious what you talk and what you think. And I want to say one thing. People have said in the past that Bin Laden and Saddam Hussein didn't know each other. And I read after the attack, 9/11 attack, I was reading about Bin Laden in the Canadian newspaper. I forgot the name, but now, but anyway, it said that he lived in Iraq from 1996 to 1998, and that Saddam Hussein. This is before I ever heard anything going. There was no point in the talk of Iraq at the time, but he lived in Iraq, and that Saddam Hussein taught him how to dig underground to live underground. I remember reading that.
 
 [00:35:55] Art Bell:  
-That's where they certainly where they finally found Saddam, right? Remember that? Pretty pathetic. Was in a hole, a very small hole in the ground, kind of vertically holding himself up in there. Pretty pathetic, huh? For the guy with a giant war machine, that's the way he ended up. Now that now he awaits trial. They're putting that off. East of the Rockies, you're on the air.
+That's where they certainly where they finally found Saddam, right? Remember that? Pretty pathetic. Was in a hole, a very small hole in the ground, kind of vertically holding himself up in there. Pretty pathetic, huh? For the guy with a giant war machine, that's the way he ended up. Now that now he awaits trial. They're putting that off. East of the Rockies, you're on the air. Hello.
 
 [00:36:19] Caller 12 (Mike):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:36:19] Art Bell:  
 Hi.
@@ -629,10 +635,10 @@ That's the truth.
 So it's like it reminds me, reminiscent of before World War II in Germany, Homeland Security, your papers, please. It's very scary what's happening. Whether no matter who's behind it, that's exactly what the end result is.
 
 [00:39:52] Art Bell:  
-Well, that means to some degree, see that they win. The terrorists win if they turn America into a police state. If they cause us to revise our own Bill of Rights and Constitution and remove the freedoms that were inculcated as a result of it, then they've won. So that's one thing we have to be very wary of. Wildcard line, you're on the air.
+Well, that means to some degree, see that they win. The terrorists win if they turn America into a police state. If they cause us to revise our own Bill of Rights and Constitution and remove the freedoms that were inculcated as a result of it, then they've won. So that's one thing we have to be very wary of. Wildcard line, you're on the air. Hello.
 
 [00:40:19] Caller 15 (David):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:40:20] Art Bell:  
 Yes.

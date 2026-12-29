@@ -2442,7 +2442,7 @@ No, as a matter of fact, the thesis here is that we're in a natural universe, an
 You seem to be very much in sympathy with those who suggest that if the space program is moving slower right now, that's no big deal. Let's get it together here and then worry about space later. Is that about right?
 
 [03:16:38] Edgar Mitchell:  
-Yeah, we've got lots of time. We've got about 5 billion years, as long as this sun is still burning out there, which is about its lifespan. And right now, we've got some major problems here on Earth. We will eventually go on back to the moon. We will go on to Mars. We will go on. Our destiny, I believe, is to explore this universe, and we'll do that in due course. Right now, we better get our act together.
+Yeah, we've got lots of time. We've got about 5 billion years, as long as this sun is still burning out there, which is about its lifetime. And right now, we've got some major problems here on Earth. We will eventually go on back to the moon. We will go on to Mars. We will go on. Our destiny, I believe, is to explore this universe, and we'll do that in due course. Right now, we better get our act together.
 
 [03:17:06] Art Bell:  
 How worried was NASA that you might bring? I know there was a period of isolation when you came back. Were they concerned that you might bring back a little bug or a virus or something that you would step on and cling to you on the moon? How long were you isolated when you came back?

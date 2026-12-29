@@ -1136,7 +1136,13 @@ Can you imagine the smell? Wouldn't that drive you crazy? I mean, well, like the
 Yeah, I can barely imagine. I think they're building a new ark in North County, San Diego, right now.
 
 [01:41:27] Caller 3 (Paul):  
-Oh yeah. Oh my gosh. Well, yeah, that doesn't seem too far off, huh?
+Oh yeah.
+
+[01:41:28] Art Bell:  
+Uh-huh.
+
+[01:41:29] Caller 3 (Paul):  
+Oh my gosh. Well, yeah, that doesn't seem too far off, huh?
 
 [01:41:31] Art Bell:  
 Not too far. Not the way it's going these days.
@@ -1274,10 +1280,10 @@ You mean like the last days?
 Yeah.
 
 [01:55:34] Art Bell:  
-I'll answer that this way. I am not a very traditionally religious person myself. I am a spiritual person. I think I'm quite spiritual, but in the classic sense of the God of the Bible and the Bible and so forth, I'm certainly not what one would call devout. I think there is a Creator. I believe in a Creator. I no longer call myself a Christian because when I do, people get angry and say, "With what you believe, you can't be a Christian." Well, all right. So I am whatever I am. Do do I? You look. I think something is coming. That's why I wrote the book I wrote. I wrote a book called The Quickening, by the way. I should tell you how to get that. I haven't done it in a long time. And it outlined what virtually is going on right now in the world. About well, now over a year ago, huh? So I'm sorry, I can't give you a religiously based take on what I think is coming. I just think something is coming, a big change is coming, and pretty soon. West of the Rockies, you're on the air.
+I'll answer that this way. I am not a very traditionally religious person myself. I am a spiritual person. I think I'm quite spiritual, but in the classic sense of the God of the Bible and the Bible and so forth, I'm certainly not what one would call devout. I think there is a Creator. I believe in a Creator. I no longer call myself a Christian because when I do, people get angry and say, "With what you believe, you can't be a Christian." Well, all right. So I am whatever I am. Do do I? You look. I think something is coming. That's why I wrote the book I wrote. I wrote a book called The Quickening, by the way. I should tell you how to get that. I haven't done it in a long time. And it outlined what virtually is going on right now in the world. About well, now over a year ago, huh? So I'm sorry, I can't give you a religiously based take on what I think is coming. I just think something is coming, a big change is coming, and pretty soon. West of the Rockies, you're on the air. Hi.
 
 [01:56:49] Caller 6:  
-Hi. Hi, Art.
+Hi, Art.
 
 [01:56:50] Art Bell:  
 Hello. You're calling from Boulder, Colorado.
@@ -1442,13 +1448,25 @@ Well, it's what you'll be in if you get caught, so I think it's. I tell you what
 Once again, here I am. If you want that one in a million photo opportunity, that ties right into the Black Ops stuff. You'll see it up there on the website right now, the studio cam. I'm gonna leave it there for about 22 minutes and then start it up live again. By the way, you'll recall that I posted a fax yesterday from the Nightline staff at ABC, an angry fax telling me that I should instruct my listeners to write to them and not tie up the fax machine at Nightline because they couldn't even get internal faxes sent. And so I did. I read the fax on the air. I posted it on the website, and I gave out their mailing address as you recall yesterday. Today, the Nightline staff decided they were going to send all of the faxes they received to me on my fax machine. Now I caught it after about 26 pages or so. But look, and by the way, the faxes that they did send that did get through before I chopped the cord on my machine were all I thought very articulate, polite, reasoned faxes from a lot of you asking for a very reasonable thing that Dan Goldin put on some pressure to ensure these Cydonia images would be taken. I thought it was all very reasonable. Nevertheless, they are engaging in fax war with me, and I would like to invite, if anybody from Nightline, from the Nightline staff, would like to come and go on the air. The whole intent of this was not to annoy you or to lock up your fax machine, but rather to have you ask some questions. You know, it wasn't just to engage in the beginning of the fax wars. No, not at all. This was we did this for a very genuine reason, and I'm wondering. I thought it might be interesting to get somebody from Nightline to come on the air and address the actual question and the reason for doing all that faxing, so I don't want a war with Nightline. I don't see any reason for them to be acting in that manner. And again, I say, read the faxes, folks. Don't just look at the numbers back there at Nightline. Read the faxes and see if you don't feel yourself. This is a big story, and one deserves that deserves your attention. So there you have it. Also, the time traveler faxes that I read, Boy, Keith is good. It's already up there. The portion that I could not read on the air was asked not to. Is blacked out just like in a Freedom of Information Act that you would do, you'd receive back from the government. You know the part you really want to read is blacked out, but the rest of it, that which I read, is there for your perusal on my website now. Again, it's of course `www.artbell.com`. From the Denver Post in January, a mysterious object lit up the night sky, and up and down the Front Range early Sunday, then startled witnesses with a deafening explosion. There was no official explanation about the object Sunday. Military spokesmen denied the object was a military aircraft. Of course they did. Local scientists speculated it could have been a meteor, or maybe illegal fireworks. Douglas County resident Gunnar Harz witnessed the phenomena around 12:15 a.m. All of a sudden, there was an impact that shook the house, and then a double explosion immediately after the impact. Said Harz, "I don't know if a meteorite makes that noise, but I do know that my house was shaking." End quote. Boy, there sure is a lot of this going on, isn't there? International line, you're on the air. Good mo. Here's more echo. Hold on a minute. See, I get rid of the echo. Hello there, you're on the air.
 
 [02:10:38] Caller 8 (Chris):  
-Hi. Hi. This is Chris from Courtenay, British Columbia.
+Hi.
+
+[02:10:39] Art Bell:  
+Hi.
+
+[02:10:40] Caller 8 (Chris):  
+This is Chris from Courtenay, British Columbia.
 
 [02:10:41] Art Bell:  
 Well, welcome.
 
 [02:10:42] Caller 8 (Chris):  
-Ah, I'd really like to know what your thought was on the UPN video, the Gillingham Lake County.
+Ah, I'd really like to know what your thought was on the UPN video.
+
+[02:10:49] Art Bell:  
+Yeah.
+
+[02:10:49] Caller 8 (Chris):  
+The alien, um, Lake County.
 
 [02:10:50] Art Bell:  
 In look, as far as I'm concerned, it was a joke, and not a very funny joke, and a damaging joke to ufology. And I think that a lot of the individuals, Derrel Sims, Stan Friedman, and a lot of other people are going to. In other words, you've not heard the end of this.
@@ -2780,7 +2798,13 @@ Okay, great.
 I'll see you later. We'll do it. Yeah, the Old Navy store thing-that was really something. I just I couldn't believe that. At least 50% of those who went into the store, even with their twirling mechanisms, got a reaction from the employees that indicated that Richard might be right. Really interesting. East of the Rockies, you're on the air.
 
 [03:02:41] Caller 20 (Marlene):  
-Yes, hello. Hello, Marlene calling from Milwaukee, Wisconsin.
+Yes, hello. This is-
+
+[03:02:42] Art Bell:  
+Hello.
+
+[03:02:42] Caller 20 (Marlene):  
+Marlene calling from Milwaukee, Wisconsin.
 
 [03:02:44] Art Bell:  
 Milwaukee, WTMJ.

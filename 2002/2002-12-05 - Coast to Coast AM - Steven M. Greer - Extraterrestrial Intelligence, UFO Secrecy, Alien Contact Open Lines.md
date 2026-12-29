@@ -2472,10 +2472,10 @@ More shocking than seeing Marilyn Monroe come down the road naked.
 Okay.
 
 [02:37:17] Caller 21:  
-It was definitely unbelievable.
+It was definitely unbelievable. That's what I'm trying to explain.
 
 [02:37:20] Art Bell:  
-That's what I'm. All of this does seem to revolve around the reproductive cycle. And
+Yeah. All of this does seem to revolve around the reproductive cycle. And
 
 [02:37:26] Caller 21:  
 Well, I can tell you another encounter that's very bad.

@@ -1514,7 +1514,10 @@ It's up to us. It's all in our hands.
 First-time caller line. Not a lot of time left. You're on the air with Dolores Cannon.
 
 [01:47:04] Caller 11 (Graham):  
-Dolores, how are you doing? Okay.
+Yeah. Dolores, how are you doing?
+
+[01:47:05] Dolores Cannon:  
+Okay.
 
 [01:47:06] Art Bell:  
 Where are you, sir?

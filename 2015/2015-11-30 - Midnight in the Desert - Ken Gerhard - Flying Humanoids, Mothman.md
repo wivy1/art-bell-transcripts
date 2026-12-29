@@ -990,10 +990,22 @@ Hey, I've been trying to call you since 1995.
 That's a lot of dialing.
 
 [01:56:38] Caller 10 (Ryan):  
-That's a lot of dialing. But I wanted to call in because I live in Alaska, and I've heard about a lot of the critters that your guest has been talking about, and I've actually had an encounter with a shapeshifter up here.
+That's a lot of dialing. But I wanted to call in because I live in Alaska, and I've heard about a lot of the critters that your guest has been talking about, and I've actually had an encounter-
+
+[01:56:49] Art Bell:  
+Oh?
+
+[01:56:49] Caller 10 (Ryan):  
+With a shapeshifter up here.
 
 [01:56:51] Art Bell:  
-With a shapeshifter? Wow. Okay.
+With a shapeshifter?
+
+[01:56:52] Ken Gerhard:  
+Wow.
+
+[01:56:53] Art Bell:  
+Okay?
 
 [01:56:53] Caller 10 (Ryan):  
 Yes.

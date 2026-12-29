@@ -2321,10 +2321,16 @@ Well, there's, believe me, a lot of listeners in Kansas City right now. What do 
 Well, in the prophecies, they said that that was going to be a sort of a major spiritual area after the times of changes, and that the prophecies for Kansas City is that it would be sort of like a intergalactic portal, and that in that area, that that would be an area where we would have maybe intercolonization between our world and other systems, other worlds. Almost like I guess I could sort of imagine like the bar in Star Wars or something like that. But very interesting prophecy that somewhat correlates that Omaha, Nebraska prophecy.
 
 [02:31:58] Art Bell:  
-Well, I can almost hear the people at KCMO going, "Cool, you've got to have a sense of humor about all of this." You do. Yeah, first-time caller line. You're on the air with Lori Toye.
+Well, I can almost hear the people at KCMO going, "Cool." You've got to have a sense of humor about all of this.
+
+[02:32:05] Lori Toye:  
+You do.
+
+[02:32:06] Art Bell:  
+Yeah, first-time caller line. You're on the air with Lori Toye. Hi.
 
 [02:32:09] Caller 22:  
-Hi. Good morning.
+Good morning.
 
 [02:32:10] Art Bell:  
 Good morning. Where are you?
@@ -2332,8 +2338,8 @@ Good morning. Where are you?
 [02:32:11] Caller 22:  
 I'm in. Excuse me. I'm in the Greater Cleveland area, right on Lake Erie.
 
-[02:32:15] Lori Toye:  
-Uh huh.
+[02:32:15] Art Bell:  
+Uh-huh.
 
 [02:32:16] Caller 22:  
 And I have lived in El Paso, Texas, and I have family down there. And I have to say, about 20 years ago, 25 years ago, a woman who is somewhat of a prophetess in this area, had said to me that she saw me in New Mexico, and I thought, oh, you're you know out of your tree. But I have great strength within me drawing me towards New Mexico or back to El Paso, Texas. So, could you give me a little information on this?

@@ -65,7 +65,7 @@ Yes,
 And be able to say just about everything you want to say, without getting in trouble.
 
 [00:06:27] Brad Steiger:  
-Well, this gentleman has been a professional military man, and he did go to JAG and say, "How much trouble can I get because I've taken all these uls?" They said, "As long as you don't write about a project you were involved in."
+Well, this gentleman has been a professional military man, and he did go to JAG and say, "How much trouble can I get because I've taken all these oaths?" They said, "As long as you don't write about a project you were involved in."
 
 [00:06:43] Art Bell:  
 I see.

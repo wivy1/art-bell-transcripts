@@ -1079,10 +1079,22 @@ Professor Dixon, Art said that you were nominated for Nobel prizes. In what fiel
 In physics.
 
 [01:48:00] Caller 10:  
-In physics, you're a physicist.
+In physics?
+
+[01:48:01] Paul W. Dixon:  
+Mm-hmm.
+
+[01:48:02] Caller 10:  
+You're a physicist?
 
 [01:48:03] Art Bell:  
-No, I'm not. He just-if you were listening, and I know you were-he just said he was not a card-carrying physicist.
+No, he-
+
+[01:48:03] Paul W. Dixon:  
+No, I'm not.
+
+[01:48:04] Art Bell:  
+He just-if you were listening, and I know you were-he just said he was not a card-carrying physicist.
 
 [01:48:11] Caller 10:  
 Okay. Let me ask you one question to kind of introduce this whole thing to know kind of where we stand. What does the number one three seven mean to you, Professor Dixon?

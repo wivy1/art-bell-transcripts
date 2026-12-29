@@ -1694,7 +1694,13 @@ Yep.
 When you take the kind of technology that you are now and you project it into the future and you infuse it with war, what do you see?
 
 [02:11:16] Kevin Warwick:  
-Oh well, I mean, there's definitely a technological war that we're looking forward to, technological warfare, and that I think is not too distant future. So I suppose removing the human from the front line, but also removing the human from a lot of the decision making. That's what I would see. So I mean, already I know McDonnell Douglas and Boeing are both putting together fighter planes without human pilots on board, simply because the technology outperforms humans when they're piloting it. The humans are too slow to assess a situation to react. So a technological war, and then you're down to which side has got the better technology.
+Oh well, I mean, there's definitely a technological war that we're looking forward to, technological warfare, and that I think is not too distant future. So I suppose removing the human from the front line, but also removing the human from a lot of the decision making. That's what I would see. So I mean, already I know McDonnell Douglas and Boeing are both putting together fighter planes without human pilots on board,
+
+[02:11:45] Art Bell:  
+Right.
+
+[02:11:46] Kevin Warwick:  
+simply because the technology outperforms humans when they're piloting it. The humans are too slow to assess a situation to react. So a technological war, and then you're down to which side has got the better technology.
 
 [02:12:00] Art Bell:  
 So you could imagine a war in which machines fought machines,

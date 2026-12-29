@@ -881,7 +881,19 @@ Yeah, 0.06 in California is called presumptive limits of under the influence of 
 I've heard a lot of people say that they think probably most of the people in that car might have been tanked, and that's the reason they didn't notice the driver was at that level of alcohol in the blood. Should they not have noticed? Had they been fully sober and aware that he was not?
 
 [01:44:46] Mark Fuhrman:  
-Well, you know, it's great to say, but I think we can all put ourselves having a good time at a dinner, and you know, having a you know bottle of wine, and they're being responsible not driving the driver that is normally there for him and is normally very effective and proficient and responsible, because he isn't, I'm not sure that's a responsibility to notice those things. I'm sure they just called the maitre d' and said, get the manager, have him get him in a car. We want to take him. I mean, these are rich people. Sure. Not people that go chase this guy down by themselves and say, here's the keys to the car.
+Well, you know, it's great to say, but I think we can all put ourselves having a good time at a dinner, and you know, having a you know bottle of wine, and they're being responsible not driving, because the driver that is normally there for him and is normally very effective and proficient
+
+[01:45:07] Art Bell:  
+Mm-hmm.
+
+[01:45:07] Mark Fuhrman:  
+and responsible, because he isn't, I'm not sure that's a responsibility to notice those things. I'm sure they just called the maitre d' and said, get the manager, have him get him in a car. We want to take him. I mean, these are rich people.
+
+[01:45:24] Art Bell:  
+Sure.
+
+[01:45:24] Mark Fuhrman:  
+Not people that go chase this guy down by themselves and say, here's the keys to the car.
 
 [01:45:29] Art Bell:  
 Yeah. Just a tragedy. All right. Wildcard.

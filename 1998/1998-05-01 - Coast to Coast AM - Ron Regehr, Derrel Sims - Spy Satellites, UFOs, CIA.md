@@ -2775,13 +2775,19 @@ Yes, sir. Actually, I'd like to say I'm not only a first-time caller, I'm a firs
 Oh, glad you stumbled into us then.
 
 [02:47:00] Caller 18:  
-Not typically in talk radio, but I find your program extremely fascinating.
+Not typically into talk radio, but I find your program extremely fascinating.
 
 [02:47:03] Art Bell:  
 Well, this is not typical talk radio.
 
 [02:47:05] Caller 18:  
-It is not. I can tell you that. Yeah. You made a mention earlier to something which I'm surprised you didn't bring up tonight, considering the guests that you had, about a caller that called in about entering Area 51 and wandering around and apparently being deserted, and you were questioning the movement of Area 51.
+It is not. I can tell you that.
+
+[02:47:06] Art Bell:  
+Yeah.
+
+[02:47:07] Caller 18:  
+You made a mention earlier to something which I'm surprised you didn't bring up tonight, considering the guests that you had, about a caller that called in about entering Area 51 and wandering around and apparently being deserted, and you were questioning the movement of Area 51.
 
 [02:47:26] Art Bell:  
 Right.

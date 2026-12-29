@@ -1774,7 +1774,13 @@ Well, anyway, I guess my point was to just enlighten you a little bit on what ex
 Right?
 
 [01:47:59] Caller 24 (Kurt):  
-But they only showed him do the levitation once. And that is from the shot that you see on the show.
+But they only showed him do the levitation once.
+
+[01:48:01] Art Bell:  
+Okay.
+
+[01:48:01] Caller 24 (Kurt):  
+And that is from the shot that you see on the show.
 
 [01:48:06] Art Bell:  
 Okay,
@@ -2026,7 +2032,13 @@ You there?
 It's called radio on the fly. Yes, I'm here. Go ahead.
 
 [02:00:09] Caller 29:  
-Sorry about that. I got a question for you. You know, ever since the recent capturing of the cities in Afghanistan, I'm a little bit off the topics.
+Sorry about that. I got a question for you. You know, ever since the recent capturing of the cities in Afghanistan-
+
+[02:00:20] Art Bell:  
+Yes.
+
+[02:00:20] Caller 29:  
+I'm a little bit off the topics.
 
 [02:00:23] Art Bell:  
 There is no topic.

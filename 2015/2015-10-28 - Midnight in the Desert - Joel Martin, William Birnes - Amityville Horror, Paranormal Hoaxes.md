@@ -374,10 +374,22 @@ They later got divorced.
 That's not exactly well, fine, but that's not exactly out of reach, the West Coast.
 
 [00:34:23] Joel Martin:  
-No, no, not out of reach, but out of reach as far as Bill Weber was concerned, because with nothing in writing, go prove you and I made a deal tonight. You know, I mean. Okay.
+No, no, not out of reach, but out of reach as far as Bill Weber was concerned, because with nothing in writing, go prove you and I made a deal tonight. You know, I mean.
 
 [00:34:33] Art Bell:  
-Go ahead. All right. So, gotcha. I'm with you. So, Weber at this point is really ticked off.
+Okay.
+
+[00:34:33] Joel Martin:  
+Go ahead.
+
+[00:34:34] Art Bell:  
+All right. So, gotcha. I'm with you.
+
+[00:34:36] Joel Martin:  
+Yeah.
+
+[00:34:36] Art Bell:  
+So, Weber at this point is really ticked off.
 
 [00:34:41] Joel Martin:  
 Is that's a good expression?
@@ -1529,10 +1541,10 @@ Very interesting.
 It is.
 
 [01:58:51] Caller 5:  
-That helps me a lot. I just I was disturbed till I made the call because I was like I can't let this go until I hear that again. Thank you.
+That helps me a lot. I just I was disturbed till I made the call because I was like I can't let this go until I hear that again. Thank you so much.
 
 [01:59:00] Art Bell:  
-I fully understand. Believe me. Again, our public number, folks, is area code 952-225-5278. And if I could, Joel, when you're not speaking, you're kind of breathing into the mic. So just when you're not talking, Joel, just hold it away from your mouth a little bit.
+I fully, fully understand. Believe me. Again, our public number, folks, is area code 952-225-5278. And if I could, Joel, when you're not speaking, you're kind of breathing into the mic. So just when you're not talking, Joel, just hold it away from your mouth a little bit.
 
 [01:59:20] Joel Martin:  
 Okay.

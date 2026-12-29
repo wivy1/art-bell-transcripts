@@ -2531,21 +2531,64 @@ Where are you located?
 Nashville, Tennessee.
 
 [02:45:41] Albert Taylor:  
-It's in Nashville. What? Yeah, that's where.
+It's in Nashville.
 
-Oh, or my distributor is.
+[02:45:42] Caller 19:  
+What?
 
-[02:45:45] Caller 19:  
-Okay, that's why then call her. Yeah. Okay, so I have to find a local number. Right. Right. It's a associated publishers group. I'll find it. Associated publishers.
+[02:45:43] Albert Taylor:  
+Yeah, that's where, that's where my distributor is, in Nashville.
+
+[02:45:44] Caller 19:  
+Oh, okay.
+
+[02:45:45] Art Bell:  
+Okay, that's why then, caller.
+
+[02:45:46] Albert Taylor:  
+Yeah.
+
+[02:45:47] Caller 19:  
+Okay, so I'll have to find a local number.
+
+[02:45:49] Albert Taylor:  
+Right, right. It's Associated Publishers Group.
+
+[02:45:52] Caller 19:  
+I'll find it. Associated Publishers Group.
+
+[02:45:53] Albert Taylor:  
+They're the distributor.
 
 [02:45:54] Art Bell:  
-All right. Listen, guys, we're running out of time. Stop the game, guys. Right. You bet.
+All right. Listen, guys, we're running out of time.
 
-[02:45:58] Albert Taylor:  
-That would probably be the only place I would guess where he probably could not call that eight hundred number. Right. Because he's right there. Definitely. Definitely.
+[02:45:56] Caller 19:  
+Thanks again, guys.
+
+[02:45:57] Art Bell:  
+Right. You bet.
+
+[02:45:57] Albert Taylor:  
+Welcome.
+
+[02:45:58] Art Bell:  
+That would probably be the only place, I would guess, where he probably could not call that eight hundred number.
+
+[02:46:04] Albert Taylor:  
+Right.
+
+[02:46:05] Art Bell:  
+Because he's right there.
+
+[02:46:05] Albert Taylor:  
+Definitely. Definitely.
+
+[02:46:07] Art Bell:  
+All right.
 
 [02:46:07] Albert Taylor:  
-All right. Get in anywhere else.
+He can get in anywhere else.
 
 [02:46:08] Art Bell:  
 All right. That number again is 1-800-220-2289, right?

@@ -29,7 +29,13 @@ All right. For the sake of the audience, obviously little snippets were missing 
 That's exactly the case, and we not only have we deleted the location there, Art, but that gentleman will identify as just a professional in the aviation industry, right? Whether on the ground or in the air, military or civilian, we'll leave that up to the listener's imagination. But that was the first hint that we had that something unusual had happened yesterday morning. Now, if I may, let me just go to. Oh, this is about a three-minute cut of my conversation with one of the crew members who actually laid eyes on this thing. Towards the end of the cut, our listeners will be able to hear this gentleman's credentials as an aviator. But here we go. About a three-minute cut of the gentleman who saw this triangular object yesterday morning, the 26th of October, go right by not only his aircraft but another aircraft that was about 100 miles to the north of them. They both saw this object. Here we go. All right.
 
 [00:08:49] Unknown Speaker 2 (recording):  
-What we saw was three bright lights show up at about our 11 o'clock, about 37,000 feet altitude, which was our current altitude, and they're extremely bright, perfect triangular formation. You could you can see a faint light in between a line actually, in between the lights. And as we watched it moving from west to east, then this is over. The lights all of a sudden started fading and disappeared out of nowhere. And just as they appeared, they disappeared. And we asked ATC, Hey, is there anybody here? And there was nobody there except that about a hundred miles away from us. And these lights were too bright to be any other airplane, especially from the rear end because moving east, you we have no lights that bright. So it was overtaking. It was actually about our ten o'clock position, and it was moving east, pretty moving east pretty quick. By the time it faded, it was probably about our eleven thirty position. It appeared to be right at our altitude, maybe slightly above it. Uh huh. We had to have watched it for at least a good minute, minute and a half.
+What we saw was three bright lights show up at about our 11 o'clock, about 37,000 feet altitude, which was our current altitude, and they're extremely bright, perfect triangular formation. You could you can see a faint light in between a line actually, in between the lights. And as we watched it moving from west to east, then this is over. The lights all of a sudden started fading and disappeared out of nowhere. And just as they appeared, they disappeared. And we asked ATC, Hey, is there anybody here? And there was nobody there except that about a hundred miles away from us. And these lights were too bright to be any other airplane, especially from the rear end because moving east, you we have no lights that bright. So it was overtaking. It was actually about our ten o'clock position, and it was moving east, pretty moving east pretty quick. By the time it faded, it was probably about our eleven thirty position. It appeared to be right at our altitude, maybe slightly above it.
+
+[00:10:00] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:10:01] Unknown Speaker 2 (recording):  
+We had to have watched it for at least a good minute, minute and a half.
 
 [00:10:06] Peter Davenport (recording):  
 Uh huh. And it disappeared from your sight just by fading out at your eleven thirty position.
@@ -1496,7 +1502,22 @@ Thank you very much for your radio show.
 You bet. Thank you.
 
 [02:19:56] Caller 2:  
-Okay. And my question is concerning the Carlos Castaneda teachings. They teach there's 600 different worlds. Once you pull out of this world, now earlier before you were talking about a scientist that said maybe there's 26 different realms. Mm-hmm. I wonder why just 26 and not say 600 like the Castaneda teachings talk about. All right.
+Okay. And my question is concerning the Carlos Castaneda teachings. They teach there's 600 different worlds. Once you pull out of this world, now earlier before you were talking about a scientist that said maybe there's 26 different realms.
+
+[02:20:11] Art Bell:  
+Mm-hmm.
+
+[02:20:11] Caller 2:  
+I wonder why just 26 and not say 600 like the Castaneda teachings
+
+[02:20:18] Art Bell:  
+All right.
+
+[02:20:18] Caller 2:  
+Talk about.
+
+[02:20:19] Art Bell:  
+All right.
 
 [02:20:21] Stuart Wilde:  
 I don't know what your answer is, but you know I'm not saying there are only 26 dimensions. All I said was that Kaku talks about a hyperspace of 26 dimensions.
@@ -1751,7 +1772,13 @@ Okay, well the question is that there seems to be, it seems I find it very diffi
 Was it for you, Stuart?
 
 [02:39:44] Stuart Wilde:  
-I was a little bit hesitant at the beginning, but you know, if you are a seeker, you have to be brave. So you're going to wind up in dimensions that are really scary, and you're going to wind up in strange experiences. I once tried to entirely turn myself inside out and completely fried myself, and I was sick for weeks. But it's our nature to explore. Write your experiences, get a good editor, make them very clear, and then send them to one of the esoteric publishers, and off you go. You know, might have a bestseller on your hands.
+I was a little bit hesitant at the beginning, but you know, if you are a seeker, you have to be brave. So you're going to wind up in dimensions that are really scary, and you're going to wind up in strange experiences. I once tried to entirely turn myself inside out and completely fried myself, and I was sick for weeks. But it's our nature to explore. Write your experiences, get a good editor, make them very clear, and then send them to one of the esoteric publishers, and off you go. You know,
+
+[02:40:14] Art Bell:  
+Did you-
+
+[02:40:14] Stuart Wilde:  
+Might have a bestseller on your hands.
 
 [02:40:16] Art Bell:  
 Did you? Yeah, you might. Did you ever have things occur to you that you thought were so far out that if you wrote about them, you'd lose credibility?

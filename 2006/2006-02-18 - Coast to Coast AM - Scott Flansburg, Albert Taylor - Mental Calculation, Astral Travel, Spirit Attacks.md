@@ -2122,10 +2122,16 @@ Exactly. And at one point, I had a dream a few months ago where I actually turne
 All right, let's back up a little bit and ask for a definition of lucid dreaming, Albert.
 
 [02:01:21] Albert Taylor:  
-Okay. Well, lucid dreaming can occur while you're in the body. It doesn't necessarily mean that you're having an out-of-body experience, but lucid dreaming on as you progress in awareness, can lead to projecting and projecting the soul.
+Okay. Well, lucid dreaming can occur while you're in the body. It doesn't necessarily mean that you're having an out-of-body experience, but lucid dreaming on as you progress in awareness, can lead to projecting and projecting the soul, the self out of the physical body.
 
 [02:01:35] Art Bell:  
-Okay, what is lucid dreaming as opposed to regular dreams?
+Okay, what is lucid dreaming?
+
+[02:01:37] Albert Taylor:  
+Lucid dreaming is-
+
+[02:01:38] Art Bell:  
+As opposed to regular dreams?
 
 [02:01:41] Albert Taylor:  
 Well, lucid dreams. Regular dreaming is when you pretty much accept any type of thing that may be very odd, like a pink elephant or something strange like that. You accept it in the dream. Lucid dreaming is when you become aware and you know you're dreaming. You know your body somewhere is asleep, and you know what you see in front of you is dream material, and you can change it or you can fly, but you're in total control and you're very aware. You become yourself instead of in that dream state where you pretty much aren't aware of yourself. But because you become aware, now you can move on to becoming consciously having a consciously controlled spontaneous out-of-body experience from the lucid state.
@@ -2725,10 +2731,16 @@ Well, it's similar to what's called a parting vision, except usually, deceased p
 Yeah.
 
 [02:27:50] Albert Taylor:  
-So when you're in that state of consciousness, that's when they can reach us, and that's when they can communicate with us. So she was coming to you to share with something, maybe to soften the blow on, or to make it easier for you to accept what which was what was about to happen. But that's definitely that occurs quite often, and it wouldn't surprise me in the future if you actually had a dream about your brother.
+So when you're in that state of consciousness, that's when they can reach us, and that's when they can communicate with us. So she was coming to you to share with something, maybe to soften the blow on, or to make it easier for you to accept what which was what was about to happen. But that's definitely that occurs quite often, and it wouldn't surprise me in the future if you actually had a dream about your brother and he was healthy and whole.
 
 [02:28:17] Art Bell:  
-Albert, we're out of time, buddy. We are out of time. What a program! We're going to do this again, of course. In the meantime, you would like people to go to your website, right?
+Albert, we're out of time, buddy.
+
+[02:28:19] Albert Taylor:  
+Oh.
+
+[02:28:19] Art Bell:  
+We are out of time. What a program! We're going to do this again, of course. In the meantime, you would like people to go to your website, right?
 
 [02:28:27] Albert Taylor:  
 Right. Yes. It's www dot T-H-E-P-R-I dot com, `thepri.com`. That's our paranormal website and of course they can always go to `alberttaylor.com`.

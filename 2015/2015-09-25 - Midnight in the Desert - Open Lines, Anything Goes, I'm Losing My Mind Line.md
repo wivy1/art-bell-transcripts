@@ -2094,10 +2094,10 @@ Well, no. I'm just surprised that the people maybe some people find life so with
 It drives me insane. I was going to make my own advertisement: a pill that does absolutely nothing but has every side effect up to and including death.
 
 [01:44:43] Caller 24 (Sharon):  
-You know, I was thinking this pill. You should a good pill tonight would be I'm mad as hell, and I'm not going to take anymore pill.
+You know, I was thinking this pill, you should- A good pill tonight would be "I'm mad as hell, and I'm not going to take it anymore" pill.
 
-[01:44:51] Art Bell:  
-Yeah, you're absolutely right, Sharon. Thank you for the call. Yeah, I'm sure this has occurred to some of the rest of you, right? As you watch TV, and CNN has a lot of them. Well, they all do. There's virtually a pill now for everything. But after you've listened to the side effects, do you really want to take that? I don't think so. Chelsea, let's go to Chelsea and say hello.
+[01:44:50] Art Bell:  
+Going to take it anymore pill. Yeah, you're absolutely right, Sharon. Thank you for the call. Yeah, I'm sure this has occurred to some of the rest of you, right? As you watch TV, and CNN has a lot of them. Well, they all do. There's virtually a pill now for everything. But after you've listened to the side effects, do you really want to take that? I don't think so. Chelsea, let's go to Chelsea and say hello.
 
 [01:45:21] Caller 26 (Chelsea):  
 Hello.

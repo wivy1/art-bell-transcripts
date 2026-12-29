@@ -1048,7 +1048,10 @@ Well, I guess he he hung himself up. That happens. People get nervous, you know,
 Hi.
 
 [01:09:04] Caller 14:  
-You were talking about, you know, the airplane crash and all that, and mentioning that not so long ago it would have been unthinkable to even speculate about domestic terrorism.
+You were talking about, you know, the airplane crash and all that, and mentioning that not so long ago it would have been unthinkable-
+
+[01:09:16] Art Bell:  
+To even speculate about domestic terrorism.
 
 [01:09:18] Caller 14:  
 Right.

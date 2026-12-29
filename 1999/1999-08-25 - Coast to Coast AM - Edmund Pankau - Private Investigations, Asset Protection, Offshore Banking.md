@@ -2815,10 +2815,10 @@ We were talking about, you know, the way you feel about things and the way I fee
 I think there's a lot of truth to that.
 
 [03:09:19] Art Bell:  
-Yeah, so do I. First-time caller line, you're on the air with Ed Pankau.
+Yeah, so do I. First-time caller line, you're on the air with Ed Pankau. Hi.
 
 [03:09:23] Caller 20 (Diane):  
-Hi. Hi. Am I on?
+Hi. Am I on?
 
 [03:09:24] Art Bell:  
 Well, yes, you are.

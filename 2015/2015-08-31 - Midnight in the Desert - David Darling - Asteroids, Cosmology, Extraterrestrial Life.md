@@ -1040,10 +1040,16 @@ Well, I mean, if they felt that we were dangerous in some manner and not good to
 So I guess my question really is: the people detecting asteroids or comets, is there some built-in protection that we won't get fooled?
 
 [01:52:15] David Darling:  
-Well, what sort of built-in protection would you consider reasonable? I mean, scientists don't go into science to pull the wool over people's eyes. They go into science to learn the truth. They're not trying to cover stuff up. Governments do that. I agree. They have their various motives, but scientists don't cover things up. Why would they want to? They want to discover unusual things. It's the same with extraterrestrial life. Why would they cover up the discovery of it? That's the whole point of science: is to discover new things and make it known to the world.
+Well, what sort of built-in protection would you consider reasonable? I mean, scientists don't go into science to pull the wool over people's eyes. They go into science to learn the truth. They're not trying to cover stuff up. Governments do that. I agree. They have their various motives, but scientists don't cover things up. Why would they want to? They want to discover unusual things. It's the same with extraterrestrial life. Why would they cover up the discovery of it? That's the whole point of science: is to discover new things and make it known to the world. So-
 
 [01:52:49] Art Bell:  
-Well, I don't have. Okay, Doctor. Wait. Well, there is the Brookings report, right? I mean, that was commissioned by government, and basically it said that if ET life was discovered, the disruption to institutions, to our basic everything, would be so great that it should not be disclosed.
+Well, well-
+
+[01:52:50] David Darling:  
+I don't have a-
+
+[01:52:51] Art Bell:  
+Okay, Doctor. Wait. Well, there is the Brookings report, right? I mean, that was commissioned by government, and basically it said that if ET life was discovered, the disruption to institutions, to our basic everything, would be so great that it should not be disclosed.
 
 [01:53:13] David Darling:  
 Well, that's an opinion of that group or you know a few people that were involved in it and it's a valid thing. It would cause panic, but it's not the entire scientific consensus, and it's just one possibility.

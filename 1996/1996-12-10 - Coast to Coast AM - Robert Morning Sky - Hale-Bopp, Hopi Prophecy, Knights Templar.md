@@ -287,10 +287,16 @@ Robert Morning Sky, hold on. Take a break. We'll be back to you after the top of
 Back now to Robert Morning Sky in the middle of an absolutely fascinating discussion about a procession, and Robert. One other thing I would like to note that is very different this year is the weather. Ask the people in nearly any part of the country whether it's hurricane country, the northwest, which has been plagued with flooding and snow in Spokane, that's taken down lines, hundreds of thousands of people without power. The northeast is getting absolutely clobbered. The weather has been absolutely strange.
 
 [00:37:21] Robert Morning Sky:  
-Precisely, and again, that's part of what the Hopi prophecy had called for-an indication that we would be in end times was that there would be very unusual changes in nature, and certainly the weather fulfills the prophecies. Certainly the malformations of frogs and carp and other events, unusual diseases, absolutely. And again, I have such mixed emotions about this because we've been making these predictions. Again, they're not mine; they're based on the decipherment of processes on our research, and we have mixed emotions because oh, there's another one that's been fulfilled and vindicated, and at the same time it's like oh my god, we were wrong.
+Precisely, and again, that's part of what the Hopi prophecy had called for-an indication that we would be in end times was that there would be very unusual changes in nature, and certainly the weather fulfills the prophecies. Certainly the malformations of frogs and carp and other events, unusual diseases, absolutely. And again, I have such mixed emotions about this because we've been making these predictions. Again, they're not mine; they're based on the decipherment of processes on our research, and we have mixed emotions because oh, there's another one that's been fulfilled
 
-[00:38:10] Art Bell:  
-I know it's one thing to talk of them sometimes esoterically, I'm sure, and then it's another thing entirely to see them coming true.
+[00:38:04] Art Bell:  
+Right.
+
+[00:38:04] Robert Morning Sky:  
+and vindicated, and at the same time it's like oh my god, we were right.
+
+[00:38:09] Art Bell:  
+I know. I know it's one thing to talk of them sometimes esoterically, I'm sure, and then it's another thing entirely to see them coming true.
 
 [00:38:18] Robert Morning Sky:  
 Well, exactly, and again, thank you very much for letting me talk to you about the comet Hale-Bopp. It is a very significant event in the heavens. The procession that I have been trying to lay out for you this evening, and in the fax that I sent to you, essentially says that after the arrival of the twins, and when we see the long-tail comet, and this is where I may have some difficulty, and perhaps your listeners have some insight I do not, but the prophecy tells us that after the arrival of the long-tail comet, before the arrival of Bahana and the Purifier, and I'll talk about what they're going to do here in a little bit, but the prophecy suggests that there will be the seven seasons between the arrival of the long tail and Bahana and the purifier. Now, I have an interpretation that is very native in its perspective. I believe that seven seasons, as I was raised, as I was taught by my grandfather, that it meant seven hunting seasons, or essentially seven years.

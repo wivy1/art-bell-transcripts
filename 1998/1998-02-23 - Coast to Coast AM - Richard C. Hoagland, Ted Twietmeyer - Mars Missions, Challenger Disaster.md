@@ -923,16 +923,16 @@ Yep.
 I would say I'm going to be conservative, Richard. I'm going to say that 20% of the mail that I get regards me as the Antichrist, regards me as somebody who is giving service to the devil because UFOs and/or objects in our sky that can't be accounted for, or creatures that might abduct human beings, or you know whatever angle of this you want to talk about, are not what I say they are or imagine they might be, but rather representatives of the devil. Now that's about 20% of my mail, Richard. 20% of my mail.
 
 [00:59:40] Richard C. Hoagland:  
-So that means now the American
+So that means 80% -
 
-[00:59:42] Art Bell:  
-Revolution.
+[00:59:41] Art Bell:  
+Now, now, the American Revolution -
 
 [00:59:43] Richard C. Hoagland:  
-80% want to know.
+80% want to know, Art.
 
 [00:59:44] Art Bell:  
-Yeah, oh, I'm with you, Richard. Listen, I'm with you. I'm just telling you that I'm very aware of what would occur socially and scientifically and religiously if we get the images back and they're unambiguous and they're absolutely not natural objects, Richard. I know what's going to happen, and it ain't going to be pretty.
+Yeah, I kn- Oh, I'm with you, Richard. Listen, I'm with you. I'm just telling you that I'm very aware of what would occur socially and scientifically and religiously if we get the images back and they're unambiguous and they're absolutely not natural objects, Richard. I know what's going to happen, and it ain't going to be pretty.
 
 [01:00:07] Richard C. Hoagland:  
 Well, we have from that cornerstone of the American electorate, from that perspective, we have a lot of discussion about values, family values, society values, getting back to basics, moral integrity. To me, there is something so radically wrong with dangling the truth while basically you know fortressing the lie.

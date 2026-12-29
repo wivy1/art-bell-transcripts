@@ -896,10 +896,7 @@ And then I would presume, in the case of the store clerk, for example, that just
 That's probably true. She would not have questioned the idea that the person walked out without paying. It would not have occurred to her to question it.
 
 [01:47:04] Art Bell:  
-Yeah. All right. Let's go to our first-time caller line. You're on the air.
-
-[01:47:09] Art Bell:  
-Hello.
+Yeah. All right. Let's go to our first-time caller line. You're on the air. Hello.
 
 [01:47:11] Caller 5:  
 Hello.
@@ -1375,10 +1372,7 @@ Got it.
 At-
 
 [02:22:51] Art Bell:  
-Very quickly, you're on the air with Dr. Jacobs, and not a lot of time.
-
-[02:22:56] Art Bell:  
-Hi.
+Very quickly, you're on the air with Dr. Jacobs, and not a lot of time. Hi.
 
 [02:22:57] Caller 13:  
 Hello.

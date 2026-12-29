@@ -1800,7 +1800,13 @@ Matthew. I'm calling from Leadville, Colorado.
 Yes, sir.
 
 [01:58:19] Caller 18 (Matthew):  
-I'm- I got two questions. Number one is, has Jim ever done anything on the vibrations? You know the weird vibrations, like you said, your neighbor built that porch.
+I'm- I got two questions. Number one is, has Jim-
+
+[01:58:27] Jim Forbes:  
+Yes.
+
+[01:58:28] Caller 18 (Matthew):  
+-ever done anything on the vibrations? You know the weird vibrations, like you said, your neighbor built that porch.
 
 [01:58:33] Art Bell:  
 Yes, yes.

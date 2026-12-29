@@ -632,7 +632,19 @@ All right, you're drifting a little here. The '87 UFO.
 Yeah, yeah. It was a large metallic disc, kind of goldish around, kind of a gold goldish tint to it. Oh. And it just was huge, and there was somebody else with me when I saw it, and so I knew I wasn't just seeing something. So we I he didn't see it at first, and I say, man, you know, look north from here. Keep looking north because I just saw something out of the corner of my eye, and it just went jamming. And we looked down there, and it just did a. It didn't need to do this. It kind of like winked or waved at us. It just kind of did a kind of a-
 
 [00:39:13] Art Bell:  
-Kind of like when a plane wiggles its wings in recognition, right? It wiggled its little sides.
+Kind of like when a plane wiggles its wings-
+
+[00:39:16] Caller 7 (Scott):  
+Yeah.
+
+[00:39:16] Art Bell:  
+In recognition, right?
+
+[00:39:17] Caller 7 (Scott):  
+Yeah, exactly.
+
+[00:39:17] Art Bell:  
+It wiggled its little sides.
 
 [00:39:20] Caller 7 (Scott):  
 Yeah, yeah. It just kind of maneuvered like that, just like a not a victory roll, but kind of waving the wings. Yeah. Yeah. And-
@@ -848,7 +860,7 @@ In Search of has been resurrected. Remember the old program by Alan Landsburg, p
 They're bringing back a whole lot of the old shows, Ed.
 
 [00:56:15] Edward A. Dames:  
-Well, this has been this is a revival. It's very, very nice, top gun, top-notch show. We're in the first episode on this, and you'll see the kind of excellence that I'm talking about.
+Well, this has been this is a revival. It's very, very nice, top gun, top-notch show. We're in the first episode on this, and you'll see the kind of excellence that I'm talking about. I started this institute-
 
 [00:56:27] Art Bell:  
 The Sci Fi Channel is bringing back The Outer Limits. There's going to be 22 brand new episodes, and I'm going to have the producer on shortly. But that's amazing. So they're all coming back, and when do you know when it's going to air?

@@ -2143,14 +2143,18 @@ I don't know, but I believe it.
 Well, that's fine. I mean, but what do you think they're doing? They're not having a little tea and social time.
 
 [01:37:57] Caller 28 (Joe):  
-No, they're not. In fact, you had a guest on Dreamland, Norio Hayakawa.
+No, they're not. In fact, you had a guest on Dreamland, Norio...
 
-[01:38:04] Art Bell:  
-Yes.
+[01:38:03] Art Bell:  
+Hayakawa, yes.
 
 [01:38:04] Caller 28 (Joe):  
 Right, and he spoke of the ELF generators, the extremely low frequency generators that the government may have used in Iran.
 
+[01:38:13] Art Bell:  
+Uh-huh.
+
+[01:38:13] Caller 28 (Joe):  
 The rumor here is that don't hike back into Secret Canyon because they have these ELF generators.
 
 [01:38:21] Art Bell:  

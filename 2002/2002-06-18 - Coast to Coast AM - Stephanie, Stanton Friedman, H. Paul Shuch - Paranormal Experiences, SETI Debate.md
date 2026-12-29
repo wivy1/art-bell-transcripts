@@ -631,10 +631,7 @@ Ma'am, I'm not sure what I believe. I think I do believe that such things can oc
 Well, thank you and happy birthday, Mr. Oh,
 
 [00:29:53] Art Bell:  
-Thank you very much. I would avoid malls. You know, if, you know, you've got to follow your gut on this stuff, as it is with a lot of life. You know, you've got to be true to yourself, honest with yourself, and if you're not, then you're going to make a hell of a lot of mistakes. If you're not true to yourself, if you don't follow what you believe in and pursue that, then you're going to make mistakes. And maybe there's a lot of people who don't listen to things and they make the ultimate mistake. You know, and they're immediately sent to the other side. Of course, we never never hear any complaints about those mistakes because they were the last mistakes made of that sort. Wildcard line, you're on the air.
-
-[00:30:39] Art Bell:  
-Hello.
+Thank you very much. I would avoid malls. You know, if, you know, you've got to follow your gut on this stuff, as it is with a lot of life. You know, you've got to be true to yourself, honest with yourself, and if you're not, then you're going to make a hell of a lot of mistakes. If you're not true to yourself, if you don't follow what you believe in and pursue that, then you're going to make mistakes. And maybe there's a lot of people who don't listen to things and they make the ultimate mistake. You know, and they're immediately sent to the other side. Of course, we never never hear any complaints about those mistakes because they were the last mistakes made of that sort. Wildcard line, you're on the air. Hello.
 
 [00:30:40] Caller 4 (Colin):  
 Hello, Art. This is Colin calling from Evansville, Indiana.
@@ -846,11 +843,14 @@ Okay, hang on, man.
 [00:38:13] Art Bell:  
 Okay, always, folks, have it next to you so that you can turn it off the minute you get on the air, or you will confuse yourself.
 
+[00:38:19] Caller 8:  
+Okay.
+
 [00:38:20] Art Bell:  
 Yes.
 
 [00:38:20] Caller 8:  
-Okay. I want to give you something because you have been giving us something for so long. We've completely gotten rid of our TV. We don't have cable anymore.
+Um, I want to give you something because you have been giving us something for so long. We've completely gotten rid of our TV. We don't have cable anymore.
 
 [00:38:30] Art Bell:  
 Really.
@@ -883,7 +883,7 @@ Oh, I hope so. If my back will permit me to walk straight, I'm sort of bowed a l
 Yeah.
 
 [00:39:25] Caller 8:  
-It's sort of like when with your vehicles. My mom always told me, don't talk about when you have extra money in front of your vehicles or your portfolio.
+It's sort of like when with your vehicles. My mom always told me, don't talk about when you have extra money in front of your vehicles or your appliances.
 
 [00:39:33] Art Bell:  
 Or they'll take it. Or they'll take it, right?

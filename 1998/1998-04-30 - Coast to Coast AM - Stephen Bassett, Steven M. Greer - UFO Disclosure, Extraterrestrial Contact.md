@@ -776,7 +776,7 @@ It would be a bit more, more like $2 million, but it's in that ballpark. You cou
 If every one of your listeners contributed a dollar, you'd have 10 million bucks, and right, have a disclosure thing, and it would be done.
 
 [01:26:49] Steven M. Greer:  
-It's absolutely doable. You know, this is what's very actually frustrating is that there's a Maserati there or Lamborghini that's been built that needs some fuel in the tank. And I think that you know the sad part of it is that meanwhile a lot of these top secret witnesses they're not getting any younger. Some are dying off. We feel that it needs to be moved forward as quickly as possible. I get a lot of extraordinarily naive suggestions from people who say, "Well, just hold a press conference and that'll be the end of it." Well, it won't be the end of it if it's not covered. So to strategically put everything in place so it'll be effective is not a simple matter. It is a huge global campaign, and for example, the to accomplish it so that it actually is heard and not just covered by a few minor local stations is something which would be tantamount to a global multimedia campaign on a subject which currently not on anyone's radar screen as being "quote real" and by "real" I mean important, newsworthy, policymaking, legislatively important, foreign policy important, et cetera.
+It's absolutely doable. You know, this is what's very actually frustrating is that there's a Maserati there or Lamborghini that's been built that needs some fuel in the tank. And I think that you know the sad part of it is that meanwhile a lot of these top secret witnesses they're not getting any younger. Some are dying off. We feel that it needs to be moved forward as quickly as possible. I get a lot of extraordinarily naive suggestions from people who say, "Well, just hold a press conference and that'll be the end of it." Well, it won't be the end of it if it's not covered. So to strategically put everything in place so it'll be effective is not a simple matter. It is a huge global campaign, and for example, the to accomplish it so that it actually is heard and not just covered by a few minor local stations is something which would be tantamount to a global multimedia campaign on a subject which currently not on anyone's radar screen as being "quote real" and by "real" I mean important, newsworthy, policymaking, legislatively important, foreign policy important, et cetera and so on.
 
 [01:28:04] Art Bell:  
 Well, you have alluded to some extremely hot stories, and as I said earlier, I have access. You know, to the major networks, I hear from them on a daily basis. And are you telling me, Doctor, that you have got the meat? You may not have $2 million right now, but if NBC, for example, came to Doctor Steven Greer and said, "Okay, lay it out. If you've really got the kind of documentary you're talking about, the kind of witnesses and proof you're talking about, the visual evidence, we'll do the program with you advising us all the way."
@@ -1370,10 +1370,10 @@ Yeah.
 And twice more, I asked him to debate. No response. This is the hyena journalism I'm talking about. If you're confronted by somebody that can that has command of the language and command of the subject, and you haven't got some angle on, you go running off into the night. But if you've got somebody that's vulnerable, someone like Jim who's made a mistake, then you beat their brains in and then you laugh about it. Well, I'm telling you, I'm not putting up with that. I don't want anybody else in this field to put up with it. All right. I think the time for us to be kicked in the groin by these people, simply because we happen to be a little further advanced in our thinking on a very complex subject, is over. There is no more apology, and there is no more laying down. They'll write that article. And by the way, this article that he wrote is about as bad as anything I have ever seen in the generally reasonably high-end media. Probably Gleick's review of—the very good writer Gleick's review of John Mack's book may have been at that level, only a little better, better quality language. But this is nonsense. And if he gets away with it, you're going to find ten more people going, “Hey, UFO community are easy. We can we can get five thousand words on these people. We can call them oddballs.” Down here in the article, he refers to all the people that the that were sitting up front at Frances Barwood's press announcement of her candidacy as oddballs. Well, I know most of those people. I've talked to them. Does he interview them? Does he know them? Does he spend any time with them? How does he know they're oddballs? Well, according to Mr. Ortega, they're oddballs. Therefore, we're supposed to believe that. Well, now, give me a break. Nonsense. So, so, so.
 
 [02:36:05] Art Bell:  
-All right, you're on. So you have
+All right, you're on.
 
 [02:36:06] Stephen Bassett:  
-this now. Here's where.
+So you have this now. Here's where-
 
 [02:36:07] Art Bell:  
 Stephen, you're on. You're hearing a much bigger forum. You want Mr. Ortega? Mr. Ortega will hear about this. Mr. Ortega.
@@ -1563,6 +1563,9 @@ Yeah.
 
 [02:46:19] Caller 3 (Rick):  
 Well, I mean, I understand all that, but when do you think you'll actually get it in a paper? I'd really like to see that in there.
+
+[02:46:25] Art Bell:  
+Fair, fair question.
 
 [02:46:25] Stephen Bassett:  
 I know I've gotten a lot of faxes about that. The process is simple. The need to approach, and others people need to approach. Anybody can play this game. Individuals who are pretty high up in terms of their accomplishments and are fairly well known, who will sign this and sign it by sending me a letterhead signed statement that they wish to be a signature. Obviously they need to see it, but they go to the website and see it. When I have sufficient signatures, then we will approach some funding candidates to simply purchase that ad.

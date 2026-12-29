@@ -28,7 +28,13 @@ Okay, and you came in from you're a pilot, commercial pilot. Huh. Do you want to
 Sure. And what Art means by that, because he's so well acquainted with it, is airline companies these days don't like their pilots talking about extraterrestrials, this area of endeavor. Therefore, we will glance over that.
 
 [00:09:53] Art Bell:  
-Even though, in other words, even though you have definitive opinions about extraterrestrial life and so forth, you also have a career. And a mutual friend of ours lost his job for talking about similar things.
+Even though, in other words, even though you have definitive opinions about extraterrestrial life and so forth, you also have a career.
+
+[00:10:03] Doug Ruby:  
+Sure.
+
+[00:10:03] Art Bell:  
+And a mutual friend of ours lost his job for talking about similar things.
 
 [00:10:12] Doug Ruby:  
 And relating and mentioning the company. And they don't really mind. You can, you're absolutely entitled to your opinions, but please do not relate this to your business. And that's all they asked. It was a goof outside of his arena, but it happened after a warning, and they let him go.

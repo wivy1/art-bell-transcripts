@@ -1340,7 +1340,13 @@ And that's 2037 Allen Avenue. That's 2037 Allen, spelled A-L-L-E-N, Avenue,
 Right?
 
 [01:58:41] Eric Brende:  
-And that's in St. Louis, Missouri. And the abbreviation for Missouri is M-O. And the zip is 63104. And the book is $24.95.
+And that's in St. Louis, Missouri. And the abbreviation for Missouri is M-O.
+
+[01:58:47] Art Bell:  
+Mm-hmm.
+
+[01:58:49] Eric Brende:  
+And the zip is 63104. And the book is $24.95.
 
 [01:58:57] Art Bell:  
 This check would be made out to you personally, right?
@@ -1382,7 +1388,13 @@ Possibly.
 Yeah, you know, you pretty much now. I mean, tonight must be a big exception. I mean, let's think about this, Eric. Not only are you on a telephone, but you're hooked up to me, which means that you're on satellite, which means that you're on 500 radio stations, radiating all this RF, FM and AM alike in the giant mass coverage of the United States. In fact, the whole world. Now, how does that strike you?
 
 [02:00:30] Eric Brende:  
-Well, I guess my first response would be to say that you've got to go where the people are. If I'm going to reach people in technological society, I don't go to Fiji.
+Well, I guess my first response would be to say that you've got to go where the people are.
+
+[02:00:36] Art Bell:  
+Uh-huh. Uh-huh.
+
+[02:00:37] Eric Brende:  
+If I'm going to reach people in technological society, I don't go to Fiji.
 
 [02:00:43] Art Bell:  
 No, you've got to use technology to reach them.
@@ -1844,10 +1856,16 @@ Taxi that's pedal powered.
 Yes.
 
 [02:36:34] Eric Brende:  
-And I have a prototype. It's the only one of its kind in the world. There's besides the driver, there's room for four passengers, one of whom can pedal. And has a very snazzy design.
+And I have a prototype. It's the only one of its kind in the world. There's besides the driver, there's room for four passengers, one of whom can pedal.
+
+[02:36:44] Art Bell:  
+Yes.
+
+[02:36:44] Eric Brende:  
+And has a very snazzy design.
 
 [02:36:47] Art Bell:  
-Well, passenger has to pedal, or they're simply they can pedal.
+Oh, a passenger has to pedal, or they're simply-they can pedal?
 
 [02:36:51] Eric Brende:  
 One of the passengers may pedal if he or she chooses.

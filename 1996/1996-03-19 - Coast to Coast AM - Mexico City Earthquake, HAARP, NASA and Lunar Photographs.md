@@ -508,7 +508,10 @@ Mm-hmm.
 Cusco.
 
 [00:51:07] Art Bell:  
-Was that too?
+Ooh.
+
+[00:51:07] Caller 9 (Tim):  
+Or is that too, uh -
 
 [00:51:08] Art Bell:  
 No, that's not bad. That's not bad. That goes on the immediate high list.

@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, which tonight is peaceful
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD fifty-five. That's MITD fifty-five.
 
 [00:16:23] Art Bell:  
-That man's voice is so intimidating. I'm surprised I use it. It's hard to come on after that, but that's what I have to do. All right, Midnight in the Desert is underway, and we're going to try a few calls and see what people think. Let's see, where should I go? All right, how about Michael? Hello, Michael on Skype.
+That man's voice is so intimidating. I'm surprised I use it. It's hard to come on after that, but that's what I have to do. All right, Midnight in the Desert is underway, and we're going to try a few calls and see what people think. Let's see, where should I go? All right, how about - how about Michael? Hello, Michael on Skype.
 
 [00:16:49] Caller 1 (Michael):  
 Hey,
@@ -1106,10 +1106,10 @@ So the short answer in terms of people knowing where all their warheads are is n
 All right. Short answers are good. We're doing calls. I'm Art Bell. This is Midnight in the Desert. Charles Faddis, X C I A, is my guest.
 
 [02:04:50] Art Bell:  
-Really does feel like we're
+Really does feel like we're all riders on the storm, doesn't -
 
-[02:04:52] Ross Mitchell:  
-All riders on the storm. Doesn't want to take a ride from the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
+[02:04:55] Ross Mitchell:  
+Wanna take a ride? From the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:05:12] Art Bell:  
 A big storm too. My goodness. He was CIA for many, many years. Now he aspires to be in Congress in Maryland. Charles Faddis is my guest, and we're going to go quickly back to the phones and squeeze as many as we can in. Let's make it an anonymous person. Hello there.

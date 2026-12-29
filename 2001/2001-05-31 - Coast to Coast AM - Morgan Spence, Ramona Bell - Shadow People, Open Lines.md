@@ -302,7 +302,13 @@ And I mean, it talks about how they're saying is is that like he's saying like t
 Yes.
 
 [00:35:10] Caller 3:  
-I read a book called Subterranean by this guy named James Rollins that talked about a cavern in Antarctica where actually prehistoric people and creatures live.
+I read a book called Subterranean by this guy named James Rollins that talked about a cavern in Antarctica where actually prehistoric people-
+
+[00:35:20] Art Bell:  
+Oh, yeah.
+
+[00:35:21] Caller 3:  
+And creatures live.
 
 [00:35:22] Art Bell:  
 Yes, I've heard this
@@ -1298,7 +1304,13 @@ Well, that's a common occurrence. You know, not necessarily for you. You say you
 Really?
 
 [01:46:30] Morgan Spence:  
-Yes, the person will get extremely violent, so violent that they're actually beating the person and hurting them and almost killing them. And then what happens after that is the wife says, "Why are you doing this to me?" And he says, "Well, I'm sorry, I can't help it. I'm not aware I'm doing it. I was asleep." And she doesn't believe him. And then you go back and forth. And then it becomes a question of, well, do we arrest this person because you know he's beating his wife, but then he's sleeping. And it is a very real occurrence. Now, extreme cases like that aren't as common, but they do happen. And it is a sleep disorder. And when you have such a strange sleep habit that is sort of necessitated by your line of work and even by my line of work. What happens is your brain has to get into REM mode very quickly because you're sort of conditioned to do that. Because you, if you don't have your REM, your body cannot release the melatonin that's required in order to repair damage to your cell structures.
+Yes, the person will get extremely violent, so violent that they're actually beating the person and hurting them and almost killing them. And then what happens after that is the wife says, "Why are you doing this to me?" And he says, "Well, I'm sorry, I can't help it. I'm not aware I'm doing it. I was asleep." And she doesn't believe him. And then you go back and forth. And then it becomes a question of, well, do we arrest this person because you know he's beating his wife, but then he's sleeping. And it is a very real occurrence. Now, extreme cases like that aren't as common, but they do happen. And it is a sleep disorder. And when you have such a strange sleep habit that is sort of necessitated by your line of work-
+
+[01:47:17] Art Bell:  
+Yes.
+
+[01:47:17] Morgan Spence:  
+And even by my line of work. What happens is your brain has to get into REM mode very quickly because you're sort of conditioned to do that. Because you, if you don't have your REM, your body cannot release the melatonin that's required in order to repair damage to your cell structures.
 
 [01:47:35] Art Bell:  
 Yes.
@@ -1688,7 +1700,19 @@ Hi. I have a shadow person experience that took place on December 15th of last y
 Oh, smokes.
 
 [02:27:44] Caller 8 (Sarah):  
-Yeah, and so I was just stuck. I was totally immobilized, but I realized for some reason that I could hum or chant. I could make sounds with my throat. So I hummed for some reason.
+Yeah, and so I was just stuck. I was totally immobilized, but I realized for some reason that I could hum or chant.
+
+[02:27:54] Art Bell:  
+Mm-hmm.
+
+[02:27:54] Caller 8 (Sarah):  
+I could make sounds with my throat.
+
+[02:27:56] Art Bell:  
+Mm-hmm.
+
+[02:27:57] Caller 8 (Sarah):  
+So I hummed for some reason.
 
 [02:27:59] Art Bell:  
 What did you hum?

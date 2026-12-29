@@ -2204,7 +2204,19 @@ That's fine.
 Okay, so under that principle, I'll allow you to go ahead.
 
 [02:29:18] Caller 22 (Eric):  
-Okay, due to the elegance with which the Dutch system of proportional representation functions, and the generally much more civilized nature of political debate and political process in the Netherlands, the Dutch have been able to partially rid themselves of the yoke of prohibition, albeit under increasingly fierce and vitriolic international bitching, fuming, sniping, name calling, threats of impending doom, and abrogation of international treaty obligations, particularly on the part of France, Britain, and the United States. Personal possession and use of drugs, both hard and soft, are entirely legal. The open sale of marijuana, hashish, magic mushrooms, the entire range of ephedrine and pseudoephedrine products, often termed "smart drugs," and all other substances not appearing on the list of officially banned substances, like cocaine, heroin, and methamphetamine, is officially tolerated under the Dutch policy.
+Okay, due to the elegance with which the Dutch system of proportional representation functions, and the generally much more civilized nature of political debate and political process in the Netherlands, the Dutch have been able to partially rid themselves of the yoke of prohibition, albeit under increasingly fierce and vitriolic international bitching, fuming, sniping, name calling, threats of impending doom, and abrogation of international treaty obligations,
+
+[02:29:49] Art Bell:  
+Yeah.
+
+[02:29:49] Caller 22 (Eric):  
+particularly on the part of France, Britain, and the United States. Personal possession and use of drugs, both hard and soft, are entirely legal.
+
+[02:29:59] Art Bell:  
+Yeah.
+
+[02:29:59] Caller 22 (Eric):  
+The open sale of marijuana, hashish, magic mushrooms, the entire range of ephedrine and pseudoephedrine products, often termed "smart drugs," and all other substances not appearing on the list of officially banned substances, like cocaine, heroin, and methamphetamine, is officially tolerated under the Dutch policy.
 
 [02:30:19] Art Bell:  
 Right.

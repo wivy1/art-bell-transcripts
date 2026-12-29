@@ -1443,11 +1443,20 @@ Hi, Art.
 [01:19:58] Art Bell:  
 Hi. What is your first name, please?
 
+[01:19:59] Caller 13 (Randy):  
+Hi.
+
 [01:20:01] Caller 13 (Randy):  
 Randy.
 
 [01:20:02] Art Bell:  
-Maybe. Randy. Randy. Okay, Randy.
+Maybe?
+
+[01:20:03] Caller 13 (Randy):  
+Randy.
+
+[01:20:04] Art Bell:  
+Randy. Okay, Randy.
 
 [01:20:05] Caller 13 (Randy):  
 Yeah, Randy from Seattle. Hey, in the end, 1995, I was a Marine Lance Corporal stationed in Kaneohe Marine Corps Air Station in Hawaii.
@@ -2230,10 +2239,10 @@ It changes the way you believe things and what you believe, doesn't it?
 Well, I mean, observe that it's just inexplicable. I mean, there was no rain, and you know, for two years it would rain.
 
 [02:13:04] Art Bell:  
-Oh no, I'm with you. I quite it's quite clear. It was another message. Well, I don't know if that's enough. I too had a message, and I think that that was a message from my father. But you know, I'm the kind of person who just requires this incredible, unobtainable, ironclad proof, and I haven't had it yet. But that's why I listen to these stories with intrigue, because there are so many of them. It's so common. There's got to be something to it, don't you think? Wildcard line, you're on the air.
+Oh no, I'm with you. I quite it's quite clear. It was another message. Well, I don't know if that's enough. I too had a message, and I think that that was a message from my father. But you know, I'm the kind of person who just requires this incredible, unobtainable, ironclad proof, and I haven't had it yet. But that's why I listen to these stories with intrigue, because there are so many of them. It's so common. There's got to be something to it, don't you think? Wildcard line, you're on the air. Hi.
 
 [02:13:41] Caller 23 (Joan):  
-Hi. Hi, Art.
+Hi, Art.
 
 [02:13:42] Art Bell:  
 Hello.
@@ -3322,10 +3331,10 @@ My God, the power, though. That's really a cool story. Really a cool story. Than
 Thank you.
 
 [03:03:58] Art Bell:  
-Right. Right. Take care. That's really a cool story. What if the entity on the other side, the relative, has enough power to not just manifest himself, but manifest an entire setting that this man would see- a home, an old ranch house that's not there anymore. That wasn't really there in the first place. Along with himself in period dress and all the rest of it, taking him right to the gold. That's quite a bit of power. That's a lot of power. East of the Rockies, you're on the air. Hello.
+Right. Right. Take care. That's really a cool story. What if the entity on the other side, the relative, has enough power to not just manifest himself, but manifest an entire setting that this man would see- a home, an old ranch house that's not there anymore. That wasn't really there in the first place. Along with himself in period dress and all the rest of it, taking him right to the gold. That's quite a bit of power. That's a lot of power. East of the Rockies, you're on the air. Hello. Hello.
 
 [03:04:39] Caller 32 (Terry):  
-Hello. Hello.
+Hello.
 
 [03:04:39] Art Bell:  
 Yes, hi.

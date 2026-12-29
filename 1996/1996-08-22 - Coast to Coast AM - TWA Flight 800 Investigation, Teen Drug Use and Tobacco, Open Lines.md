@@ -535,10 +535,7 @@ Yes, I can't wait.
 Well, it will only be 24 hours, and here he will be. Thank you very much, Steve. And I'm sure by then we'll know a bit more about Flight 800. And I guess I've had it. I've just plain had it. And I know exactly what I'd do if I were president. Will this president do it? Oh, I don't know. I don't know. Hey, Art. P E D N is an explosive generally used by demolitions experts like Navy SEALs, and is available abroad. I don't know if P E T N is used in Sam's. Keep in mind that IR heat-seeking missiles will usually hit the engines. Yes, that's true. Right into the tailpipe of a fast-moving jet. Yes, that's true. On the other hand, a radar-guided missile will hit the center of a target. And by the way, if you look, this is roughly the center of the target where it is. They feel it was hit between rows 15 and 25 of the aircraft. Art, here's something to think about regarding the hypothesis that Flight 800 was brought down by a missile. Don't know anything about this myself, but somebody out there must know what type of anti-aircraft missile uses what type of explosive. Perhaps you should ask for a caller who's knowledgeable on the subject, and try to get them through. That's a good point. I know we've got a lot of military types out there who would know exactly where this a PETN is used. For example, is it in a Stinger? If not, what kind of ground to air missile would use explosive with PETN? That would be a good piece of information to try to get. So, if any of you out there know, fax or call me. West of the Rockies, you're on the air. Hi.
 
 [00:56:13] Caller 8:  
-Hi,
-
-[00:56:13] Art Bell:  
-Aura.
+Hi, Art.
 
 [00:56:14] Art Bell:  
 Hello.
@@ -1861,7 +1858,13 @@ Yeah, well, that's the thing with the Chechnya deal. The Muslim fanatics are rea
 Well, and it certainly it didn't work. I will bring it up with him next time. I think I did mention his name. was the only thing I saw actually scratched there on the Kremlin wall, half in jest. Yeah, it didn't work, of course, and now they're in the pains, and I can't even tell you whether they're going to make it. I tend to think not. I can hope that I'm wrong, but I think not. I don't think they're going to make the transition. They're too far gone. We'll see. We'll see. West of the Rockies, you're on the air. Hello.
 
 [02:23:00] Caller 27:  
-Hi. Hi, Art Bell. You're back.
+Hi.
+
+[02:23:01] Art Bell:  
+Hi.
+
+[02:23:01] Caller 27:  
+Art Bell. You're back.
 
 [02:23:03] Art Bell:  
 That's true.
@@ -2210,6 +2213,9 @@ I like become get on your show. LSD drug on drug propaganda and drug education. 
 
 [02:38:24] Art Bell:  
 Why not?
+
+[02:38:24] Caller 30 (Chief Full of Reality and Humor):  
+Or Alliance.
 
 [02:38:25] Art Bell:  
 Really?

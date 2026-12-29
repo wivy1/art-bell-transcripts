@@ -1508,7 +1508,7 @@ Right, thank you. Let's go to Oh Karen in New York City. You're on with Dr. Evel
 [02:10:10] Caller 20 (Karen):  
 Oh hi. Hi, Art. Hi Dr. Paglini.
 
-[02:10:12] Art Bell:  
+[02:10:12] Evelyn Paglini:  
 Hello.
 
 [02:10:14] Caller 20 (Karen):  

@@ -1066,10 +1066,10 @@ There are volunteers?
 Yes. Well, you know, I'm here. If they could find a beach, I'd go there. But it's all a beach anyway. The yeah, if you ask me, from looking at the different places, I would say that there is no safe place but intelligence, because that will make the need of us to hide from stupid disappear.
 
 [02:31:03] Art Bell:  
-All right. You're on the air with John Hogue.
+All right. You're on the air with John Hogue. Hello.
 
 [02:31:08] Caller 7:  
-Hello. Hello.
+Hello.
 
 [02:31:09] Art Bell:  
 Hi.
@@ -1449,7 +1449,13 @@ Hi. Okay. Is it me?
 It is you. Who else could it be?
 
 [02:52:25] Art Bell:  
-No, you know what? That's really unfair. We're going to do something about this. Poor people who call up. up-they're always asking, "Is it me?" And that's-I understand why. They have no-we got many, many lines, right? We have many lines, and so we've got to do something. I want a big gong or something that so people know when they're on the air. Go ahead, ma'am.
+No, you know what? That's really unfair. We're going to do something about this.
+
+[02:52:27] Caller 13:  
+Sorry about that.
+
+[02:52:28] Art Bell:  
+Poor people who call up-they're always asking, "Is it me?" And that's-I understand why. They have no-we got many, many lines, right? We have many lines, and so we've got to do something. I want a big gong or something that so people know when they're on the air. Go ahead, ma'am.
 
 [02:52:44] Caller 13:  
 Oh, okay, Art, you're fabulous. Thank you for coming back.

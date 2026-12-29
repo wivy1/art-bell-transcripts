@@ -224,7 +224,13 @@ Really, so it's just for entertainment's sake. So, like when somebody says, "Thi
 No, no, no, I wouldn't go. Listen, I wouldn't go that far. Not everything is for entertainment's sake, and there's a lot of very important information that crosses these airwaves. But don't believe everything you hear here or anywhere else.
 
 [00:33:55] Caller 5:  
-Okay. Well, thank you so much, Art. It's been really an honor and a pleasure to speak with you. I've been wanting to speak with you for years.
+Okay.
+
+[00:33:56] Art Bell:  
+All right.
+
+[00:33:56] Caller 5:  
+Well, thank you so much, Art. It's been really an honor and a pleasure to speak with you. I've been wanting to speak with you for years.
 
 [00:34:03] Art Bell:  
 Take care, my friend. And that goes for the rest of you, too. Be very cautious about what you believe, and there are many things that you will hear on this program that probably are utter garbage. And there are other nuggets and things you will hear on this program that turn out to be insightful, predictive, and far ahead of the rest of the media. So it is up to you. I've always said this: to separate the two and to make up your mind which is which. On the international line, you are on the air. Greetings.

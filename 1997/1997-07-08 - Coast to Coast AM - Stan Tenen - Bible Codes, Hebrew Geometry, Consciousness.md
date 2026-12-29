@@ -119,10 +119,16 @@ Well, all right. My question then was, how does Michael Drosnin come up with Bib
 Yeah, let's tell them what the conclusion is so they can compare the two.
 
 [00:13:59] Art Bell:  
-Yeah, what is your conclusion? All right, fine. Right,
+Yeah, what is your con- All right, fine.
 
 [00:14:01] Stan Tenen:  
-That's important. Yes, it is. Assuming people know this.
+Right, because that's important.
+
+[00:14:02] Art Bell:  
+Yes, it is.
+
+[00:14:02] Stan Tenen:  
+We're assuming people know this.
 
 [00:14:03] Art Bell:  
 Yes, it is.
@@ -557,7 +563,13 @@ Well, you may be under or overrating yourself just because you want to be the be
 I know, but if you're prideful at your branches and your leaves, then you may be in trouble.
 
 [01:20:41] Stan Tenen:  
-Well, and if you're aware of that, you may be starting to grow. Well, why don't we say you're starting to grow and are aware of it? See, no one ever gets there. The question is, do you intend to be going in the right direction?
+Well, and if you're aware of that, you may be starting to grow.
+
+[01:20:46] Art Bell:  
+Well, thank you for that.
+
+[01:20:47] Stan Tenen:  
+So why don't we say you're starting to grow and are aware of it? See, no one ever gets there. The question is, do you intend to be going in the right direction?
 
 [01:20:54] Art Bell:  
 Okay.
@@ -680,10 +692,10 @@ All right. First, that's a traditional teaching. I don't remember where I first 
 Right.
 
 [01:33:38] Stan Tenen:  
-You know something called the Argon pole angle, which is a measure formula in mathematics. If you take the use the formula for the argon pole angle, and the radius that you're looking at is seven, and there are eight poles, then the measure of that argon pole, the pattern of Genesis that I found, is the eighth through the seven. And if you take out your handy dandy pocket calculator, you will discover that the eighth through the seven is almost identically the tangent of the pyramid angle, approximately 52 degrees. So that it turned out that when I drew the first verse of Genesis with all the letters lined up like a paper doll, where I put Tab A and Slot A and Tab B and Slot B, when I lined up all those letters, I ended up drawing a pyramid. Now, I don't mean it. I just drew it in the shape of a pyramid. And mathematically, one of the ways to measure the quality of this kind of spiral cyclical pattern matched up with what we see physically in the pyramid, and that was a big surprise.
+You know something called the Argon pole angle, which is a measure formula in mathematics. If you take the use the formula for the argon pole angle, and the radius that you're looking at is seven, and there are eight poles, then the measure of that argon pole, the pattern of Genesis that I found, is the eighth through the seven. And if you take out your handy dandy pocket calculator, you will discover that the eighth through the seven is almost identically the tangent of the pyramid angle, approximately 52 degrees. So that it turned out that when I drew the first verse of Genesis with all the letters lined up like a paper doll, where I put Tab A and Slot A and Tab B and Slot B, when I lined up all those letters, I ended up drawing a pyramid. Now, I don't mean it. I just drew it in the shape of a pyramid. And mathematically, one of the ways to measure the quality of this kind of spiral cyclical pattern matched up with what we see physically in the pyramid, and that was a big surprise. I certainly didn't expect that.
 
 [01:34:40] Art Bell:  
-Oh, that must have been a real wow moment.
+I'll bet it was. Must have been a real wow moment.
 
 [01:34:43] Stan Tenen:  
 Yeah. Now, this is not the strongest part of what I'm saying because there are other possible explanations, and there are only a limited numbers of ways to make these patterns, and it might be that that they maybe all of them are related to the pyramid. So I don't want to make too much of this, but it was surprising, and it is one way in which I mean the Bible and the pyramid may have a connection to each other. But that's not the deepest meaning. The deepest meaning is in terms of what we think is their function. And here's where we have to get you know pretty speculative, and what I'm going to say is based not only on my own work but on speculation by others. Although I wouldn't be relaying it if I didn't think it was worth considering. The pyramid is not only called the Bible in stone, but it's also said to have been made somehow by the use of levitation, which of course the scientific community thinks is foolish.

@@ -422,7 +422,13 @@ Yeah.
 Like so many vipers, ripping his brain apart.
 
 [00:38:19] Caller 8 (Greg):  
-Yeah, well, when you had Sean David Morton on not too long ago, that's exactly, his thought on it was exactly mine, is that it's a black op, the bird flu.
+Yeah, well, when you had Sean David Morton on not too long ago,
+
+[00:38:23] Art Bell:  
+Yes.
+
+[00:38:24] Caller 8 (Greg):  
+that's exactly, his thought on it was exactly mine, is that it's a black op, the bird flu.
 
 [00:38:33] Art Bell:  
 Okay, oh, I see. All right, well, hey, maybe. Who's to say? Sure, it could be. It could be something cooked up in a lab somewhere. Could be a lot of things. This is one weird world we live in right now, isn't it? And I knew these things were coming too. And nor does that make me a great man. I just I knew that these weather changes, these problems with species hopping, I knew all of this was coming. Don't ask me how. I just knew, and that's what caused me to sit down and write the books I wrote. So I think we all have that, though. I think all of you, to some degree, are sensitive. And if you deal in this material all the time, it forces you to think about this kind of thing, right? And the more you think about it, the more likely you're going to seem like an intuitive, even though I don't claim the first thing about being intuitive. West of the Rockies, you're on the air. Hello.
@@ -869,16 +875,22 @@ Well, either that, maybe that, or maybe I'll have a tower wrapped around my neck
 Maybe. But my guess is that you're, you know, intuitively you're doing this for a reason, and I think I know what the reason is. And it may be one of the few stations up and running.
 
 [01:11:15] Art Bell:  
-Oh God! It one of the few stations up and running. That's great. Is anybody out there? Can you hear me?
+Oh God! It one of the few stations up and running. That's great. Is anybody out there? Can you hear me? Yeah, great.
 
 [01:11:24] Edward A. Dames:  
-Yeah, there will be people out there.
+There will be people out there.
 
 [01:11:26] Art Bell:  
 Great.
 
 [01:11:27] Edward A. Dames:  
-But they'll be running HF and high frequency.
+But they'll be running HF
+
+[01:11:29] Art Bell:  
+Yeah.
+
+[01:11:29] Edward A. Dames:  
+and high frequency.
 
 [01:11:30] Art Bell:  
 Well, HF is the last resort, I'll tell you, but it'll work, baby.

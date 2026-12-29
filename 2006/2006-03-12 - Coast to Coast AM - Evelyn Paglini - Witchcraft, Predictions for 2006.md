@@ -41,7 +41,13 @@ Congratulations.
 Yeah, it's a lot of fun.
 
 [00:09:23] Art Bell:  
-Oh man, it's a blast. Do you maybe you've got some thoughts since you know you're a little bit younger? How would you say we would best go about getting more people interested, young people interested in amateur radio? As you well know, as you tune across the bands, you know it's older guys that are in there. We've got the internet, and somehow the current population has become so entranced. I'm not saying there's a thing wrong with the internet. God knows I use it all the time, but it's not comparable to the magic of talking to somebody on the other side of the world and doing it through nothing but air. I mean, there's just no comparison. But how do we get young people to realize that?
+Oh man, it's a blast. Do you maybe you've got some thoughts since you know you're a little bit younger?
+
+[00:09:28] Caller 1 (Michael):  
+Mm-hmm.
+
+[00:09:30] Art Bell:  
+How would you say we would best go about getting more people interested, young people interested in amateur radio? As you well know, as you tune across the bands, you know it's older guys that are in there. We've got the internet, and somehow the current population has become so entranced. I'm not saying there's a thing wrong with the internet. God knows I use it all the time, but it's not comparable to the magic of talking to somebody on the other side of the world and doing it through nothing but air. I mean, there's just no comparison. But how do we get young people to realize that?
 
 [00:10:09] Caller 1 (Michael):  
 I'm not exactly sure. What did it for me was contesting. I'm very active in contesting now because it's a lot of fun just to work stations really fast. But yeah, the internet has taken some of it away, but I think a lot of it actually helps because we're able to schedule things and I can meet friends on the air, stuff like that.
@@ -401,7 +407,13 @@ This is Ellen, and I'm in Nebraska.
 Hello, Ellen.
 
 [00:25:09] Caller 7 (Ellen):  
-I'm calling because I had a vision that I am concerned might come true, and I don't usually have this kind of a vision. I saw a big cargo ship in a river, and to the left of it, to the west of it, was a building about six floors high and two, if not three, blocks long. And suddenly, the shore end of the building just totally collapsed, and the rest of it collapsed in that direction. And at the same time, I got the word Philadelphia.
+I'm calling because I had a vision that I am concerned might come true, and I don't usually have this kind of a vision. I saw a big cargo ship in a river, and to the left of it, to the west of it, was a building about six floors high and two, if not three, blocks long. And suddenly, the shore end of the building just totally collapsed, and the rest of it collapsed in that direction.
+
+[00:25:45] Art Bell:  
+Wow.
+
+[00:25:45] Caller 7 (Ellen):  
+And at the same time, I got the word Philadelphia.
 
 [00:25:50] Art Bell:  
 Philadelphia.
@@ -569,7 +581,13 @@ Everything just froze.
 Oh, how weird is that?
 
 [00:31:06] Caller 9 (Amy):  
-And some of us could move our eyes, and we were looking at each other sideways, trying to figure out what was going on. And of course, we were all paralyzed. But I had this sensation of not only trying to move my arms and legs, but I was trying to push time. I was trying to get it to go again. And then I was stuck in that state for a while, with all these people, and then suddenly I was enveloped in white light, and my sensation was, my first thought was, I've just died. That's it for me.
+And some of us could move our eyes, and we were looking at each other sideways, trying to figure out what was going on.
+
+[00:31:12] Art Bell:  
+Huh.
+
+[00:31:12] Caller 9 (Amy):  
+And of course, we were all paralyzed. But I had this sensation of not only trying to move my arms and legs, but I was trying to push time. I was trying to get it to go again. And then I was stuck in that state for a while, with all these people, and then suddenly I was enveloped in white light, and my sensation was, my first thought was, I've just died. That's it for me.
 
 [00:31:41] Art Bell:  
 Wow, that's really something.
@@ -2132,7 +2150,13 @@ I agree.
 That's just me and cats. You know me and cats. If one of my cats hates somebody, I don't want that person around. Now, what can you tell us about cats, Evelyn?
 
 [02:00:00] Evelyn Paglini:  
-Cats are highly intuitive, highly sensitive, and apparently this cat of hers is trying to protect her and warn her that the individual whose presence there is is one of negativity and possibly wants to do this woman harm. So I would suggest she listen to the cat and not get too close to the person.
+Cats are highly intuitive, highly sensitive, and apparently this cat of hers is trying to protect her and warn her
+
+[02:00:09] Art Bell:  
+Right.
+
+[02:00:09] Evelyn Paglini:  
+that the individual whose presence there is is one of negativity and possibly wants to do this woman harm. So I would suggest she listen to the cat and not get too close to the person.
 
 [02:00:24] Art Bell:  
 Boy, I'm with you all the way. I mean, I just absolutely-if my cat went berserk like that over somebody, I would invite them to take a long walk out my door. International line, you're on the air with Evelyn Paglini. Hello.

@@ -539,10 +539,10 @@ Doctor, if you had had the opportunity to ask a question of Colonel Haynes, who 
 Well, I would have probably asked him about his credentials in time compression. I think that he- I'm not certain that he has any qualifications to talk about time compression, and that's what he was trying to sell the press conference here. It seemed to me.
 
 [01:14:18] Art Bell:  
-Well, doctor, I've sort of speculated, only half in humor, that some cigar-chomping general probably had the colonel in front of him. Said, "Son, you're going to have to go out there and do your patriot duty." And but, general, what do I say about six years? And well, son, go out there and tell him about time compression. That was
+Well, doctor, I've sort of speculated, only half in humor, that some cigar-chomping general probably had the colonel in front of him. Said, "Son, you're going to have to go out there and do your patriot duty." And but, general, what do I say about six years? And well, son, go out there and tell him about time compression.
 
 [01:14:39] J. Bond Johnson:  
-That's what we heard. That, but it's sad because it's like a lot of other things the government seems to get into that nobody ever wants to come and just lay it out on the table and say, "Here, guys, here's exactly what happened." And I've asked that question. I asked General Exon, who was right at commander one time, as you know, and who flew over the wreckage when it was on the ground at Roswell. Yes, as a young captain. And I asked him why wouldn't President Clinton today just call in and say, "Here, fellas, here it is, here's the real story." And the answer was, "There's nothing politically advantageous about clearing it up."
+That was- that's what we heard. That, but it's sad because it's like a lot of other things the government seems to get into that nobody ever wants to come and just lay it out on the table and say, "Here, guys, here's exactly what happened." And I've asked that question. I asked General Exon, who was right at commander one time, as you know, and who flew over the wreckage when it was on the ground at Roswell. Yes, as a young captain. And I asked him why wouldn't President Clinton today just call in and say, "Here, fellas, here it is, here's the real story." And the answer was, "There's nothing politically advantageous about clearing it up."
 
 [01:15:24] Art Bell:  
 Ah, well, what is the political advantage? Then we should ask ourselves to muddying the waters, which is the only thing that press conference did.

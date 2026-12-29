@@ -2483,7 +2483,13 @@ And again, you have no idea. You believe they were working towards something rea
 My brother, I've not heard anything from mom or Kenny at all in that respect. But some friends who, or people I have befriended with the media of the book, who've been part of this investigation on the media side since 1996, has told me some things, and I think the money was going to the Bahamas to pull something really big off. It was all speculation, no proof, no just the opinion of Kent Walker.
 
 [02:50:31] Art Bell:  
-Well, Kent, I don't know how to thank you enough for being here. Your book, "Son of a Grifter," is going to sell like crazy. I think most of my audience will be watching the CBS movie coming up on the twentieth, and to get an even better idea of what's going on. But the best ideas come tonight from you of what went on. Thank you so much.
+Well, Kent, I don't know how to thank you enough for being here. Your book -
+
+[02:50:35] Kent Walker:  
+Well, thank you for the opportunity.
+
+[02:50:36] Art Bell:  
+Your book, "Son of a Grifter," is going to sell like crazy. I think most of my audience will be watching the CBS movie coming up on the twentieth, and to get an even better idea of what's going on. But the best ideas come tonight from you of what went on. Thank you so much.
 
 [02:50:52] Kent Walker:  
 Thank you for the opportunity. Thank you to all the callers for the great questions.

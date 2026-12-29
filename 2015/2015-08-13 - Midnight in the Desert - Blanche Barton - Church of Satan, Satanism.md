@@ -664,7 +664,19 @@ Oh yes.
 Okay. Well, you might know that many businesses, like for example, Apple, you know, in California, they're practicing mindfulness and meditation, which is principles of Eastern religions belief systems that promote separation from the ego. Now, it seems that your beliefs are sort of contrasting that. That it's self-worship and I guess reinforcement of the ego.
 
 [01:19:54] Blanche Barton:  
-What exactly? A lot of attachment going on here.
+Mm-hmm.
+
+[01:19:54] Caller 1 (Matt):  
+What exactly, like-
+
+[01:19:55] Blanche Barton:  
+A lot of attachment going on here.
+
+[01:19:59] Caller 1 (Matt):  
+Hmm?
+
+[01:20:00] Blanche Barton:  
+A lo-
 
 [01:20:00] Art Bell:  
 A lot of attachment going on, she said.
@@ -1328,7 +1340,13 @@ Hello, Art. Thank you very much.
 Sure.
 
 [02:11:07] Caller 14:  
-Listen, everything that I'm hearing from her is pretty much the opposite of what I experienced in the late '60s. Anton was on a daytime talk show, and they said, "Oh, we're having a witches' meeting tonight," and blah, blah, blah. And so my girlfriend calls me. She goes, "Oh, let's go." So we went. And we walked up to this house in San Francisco. Walked up the stairs, and this lady answered the door in black. I mean, it was dark. It was spooky. And here's a stuffed leopard by the door. Not a panther. And
+Listen, everything that I'm hearing from her is pretty much the opposite of what I experienced in the late '60s. Anton was on a daytime talk show, and they said, "Oh, we're having a witches' meeting tonight," and blah, blah, blah. And so my girlfriend calls me. She goes, "Oh, let's go." So we went.
+
+[02:11:28] Art Bell:  
+Mm-hmm.
+
+[02:11:29] Caller 14:  
+And we walked up to this house in San Francisco. Walked up the stairs, and this lady answered the door in black. I mean, it was dark. It was spooky. And here's a stuffed leopard by the door. Not a panther. And
 
 [02:11:48] Blanche Barton:  
 No, it was a leopard. I think you're right.
@@ -1340,7 +1358,13 @@ Pardon me?
 She knows. She said leopard.
 
 [02:11:54] Caller 14:  
-Oh, oh, it was okay. So we went into this meeting. It was a witches' meeting, and I have never experienced anything like that. I felt as Anton was very captivating. I mean, I can see why people were drawn to him. He was just magnetic. Sat in this big chair like a, you know, the king, and with this, I remember this brass thing above his head on the wall, I guess, or something. And big fireplace, and but the witch, you know, was a witch's meeting, and then they got into how the witches were talking about how they had put spells on somebody, and such happened to them, and it was like he was going, "Oh, good," you know. When I left there, I felt like I'd been to the Addams Family house. It was.
+Oh, oh, it was okay. So we went into this meeting. It was a witches' meeting.
+
+[02:11:59] Art Bell:  
+Mm-hmm.
+
+[02:12:00] Caller 14:  
+And I have never experienced anything like that. I felt as Anton was very captivating. I mean, I can see why people were drawn to him. He was just magnetic. Sat in this big chair like a, you know, the king, and with this, I remember this brass thing above his head on the wall, I guess, or something. And big fireplace, and but the witch, you know, was a witch's meeting, and then they got into how the witches were talking about how they had put spells on somebody, and such happened to them, and it was like he was going, "Oh, good," you know. When I left there, I felt like I'd been to the Addams Family house. It was.
 
 [02:12:51] Blanche Barton:  
 It must have made quite an impression on you to remember it this many years later.

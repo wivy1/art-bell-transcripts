@@ -3154,10 +3154,10 @@ How about that?
 Yeah, I can understand that locally. Now, do you think it's going to be used strictly in a militaristic fashion like that? I don't know. I mean, you know, you know, regards to computers and information being disseminated so quickly these days, the common man has access to information that previously was unheard of. Knowledge being disseminated in that fashion, also, you know, formal education is beginning to take a back seat to the high-tech education of today.
 
 [03:04:22] Art Bell:  
-Yep. Well, the answer is, sir, I don't know. Thank you for the call, but I have no way of knowing. You're asking me questions. Do I think it'll be used in a military way? Could it be? Yes, conceivably. Will it be? I have no idea. Is the date of the test significant with respect to either the shuttle launch or the situation in China? I don't know. These are just speculations on our part. West of the Rockies, you're on the air.
+Yep. Well, the answer is, sir, I don't know. Thank you for the call, but I have no way of knowing. You're asking me questions. Do I think it'll be used in a military way? Could it be? Yes, conceivably. Will it be? I have no idea. Is the date of the test significant with respect to either the shuttle launch or the situation in China? I don't know. These are just speculations on our part. West of the Rockies, you're on the air. Hi.
 
 [03:05:04] Caller 44 (Dave):  
-Hi. Hey, Art. This is Dave in Phoenix.
+Hey, Art. This is Dave in Phoenix.
 
 [03:05:05] Art Bell:  
 Hi, Dave.
@@ -3169,10 +3169,10 @@ I was listening to another radio program.
 Oh no. Oh no.
 
 [03:05:11] Caller 44 (Dave):  
-Early yesterday morning. Oh.
+Early yesterday morning.
 
 [03:05:14] Art Bell:  
-Okay.
+Oh. Okay.
 
 [03:05:14] Caller 44 (Dave):  
 Man by the name of Barry Young on 910 KFYI, and he was mentioning that the government was spending a couple of million dollars in preparation for this year's April 19th.

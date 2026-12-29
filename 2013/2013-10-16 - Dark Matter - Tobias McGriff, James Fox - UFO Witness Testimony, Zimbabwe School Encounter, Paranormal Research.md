@@ -1538,7 +1538,13 @@ Good evening, gentlemen.
 Good evening.
 
 [03:05:54] Caller 13 (Chris):  
-My question is for either Mr. Bell or the guests. It doesn't really matter. I would like to know if any of you have heard of Riley Martin. He has a show on Sirius on the Howard 100 channels, and I would just like to know if you think that there's any validity to his story.
+My question is for either Mr. Bell or the guests. It doesn't really matter. I would like to know if any of you have heard of Riley Martin. He has a show on Sirius on the Howard 100 channels,
+
+[03:06:08] Art Bell:  
+Yes.
+
+[03:06:08] Caller 13 (Chris):  
+and I would just like to know if you think that there's any validity to his story.
 
 [03:06:15] Art Bell:  
 I personally have not heard his stories. I know of him, and that's it for me. Either one of you two?

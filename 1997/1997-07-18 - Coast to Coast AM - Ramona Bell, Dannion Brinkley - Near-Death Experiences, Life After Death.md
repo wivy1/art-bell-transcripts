@@ -146,7 +146,13 @@ I was a good soldier, no matter what the combat situation was.
 Ah, fair enough. So anyway, you had to do some
 
 [00:09:36] Dannion Brinkley:  
-Whatever it took, and whatever the orders that came down, that's what you followed, and you did them. And yes, it included the fact that you know someone lived or someone died.
+Whatever it took, and whatever the orders that came down, that's what you followed, and you did them.
+
+[00:09:41] Art Bell:  
+Uh-huh.
+
+[00:09:42] Dannion Brinkley:  
+And yes, it included the fact that you know someone lived or someone died.
 
 [00:09:48] Art Bell:  
 How when you're how well do you remember the other side of it? I mean, when someone died, how much thought you give that ahead of time, or do you just respond to your training and do? So you
@@ -2224,7 +2230,13 @@ Well, they're clearing out a lot of debris. I mean, they just you know a lot of 
 But that ought to be in the papers. I mean,
 
 [04:38:17] Dannion Brinkley:  
-Oh, but not yet. First things, when you look at an archaeological dig, you see what you have. You don't just run out and tell the world you discovered something without, like, an archaeologist. And when you look at the mindset of Egyptology archaeologists, they're very, they're pretty painstaking about this. I mean, I've watched the way they do it and seen when they uncovered the laborers' camps and the amazement of it. First, you see what you have. You don't create wide speculation. These people who know about this were one of two groups a day that all can go there, and it can't be more than like 35 or 40 people. And they were just one of these tourist groups, and they took photographs, and they're blowing it out of proportion.
+Oh, but not yet. First things, when you look at an archaeological dig, you see what you have. You don't just run out and tell the world you discovered something without, like, an archaeologist. And when you look at the mindset of Egyptology archaeologists, they're very, they're pretty painstaking about this. I mean, I've watched the way they do it and seen when they uncovered the laborers' camps and the amazement of it. First, you see what you have. You don't create wide speculation. These people who know about this were one of two groups a day that all can go there, and it can't be more than like 35 or 40 people.
+
+[04:38:56] Art Bell:  
+Yep.
+
+[04:38:57] Dannion Brinkley:  
+And they were just one of these tourist groups, and they took photographs, and they're blowing it out of proportion.
 
 [04:39:02] Art Bell:  
 All right,

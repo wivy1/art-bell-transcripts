@@ -1954,13 +1954,13 @@ And you equate that to the United Nations?
 Yes, I do, because in the Bible it says that there is a seven-headed beast that has ten crowns, and it will basically rule over the world for a while.
 
 [02:28:18] Art Bell:  
-No.
+Yeah.
 
 [02:28:18] Caller 22 (Lathan):  
 And there's seven major nations in the UN, okay, with hundreds of other nations backing it up, which that describes the body of a leopard.
 
 [02:28:26] Art Bell:  
-No.
+Yeah.
 
 [02:28:27] Caller 22 (Lathan):  
 Okay. And one of the nations has two crowns, like the U.S.

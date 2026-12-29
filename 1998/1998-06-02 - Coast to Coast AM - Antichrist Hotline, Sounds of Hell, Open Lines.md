@@ -1759,7 +1759,13 @@ I can barely hear you. You had a dream about what?
 Well, that to describe the dream would take me a while, Art.
 
 [01:29:25] Art Bell:  
-Well, I don't have a long time, so you've got to give us the nutshell version here.
+Well, I don't have a long time, so you've got to give us the-
+
+[01:29:28] Caller 24:  
+Okay.
+
+[01:29:29] Art Bell:  
+Nutshell version here.
 
 [01:29:30] Caller 24:  
 Okay, you're on the air and talking to me at the same time.

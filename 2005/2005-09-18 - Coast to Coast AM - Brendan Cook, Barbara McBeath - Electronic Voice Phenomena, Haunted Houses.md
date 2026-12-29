@@ -224,7 +224,7 @@ Hello.
 Hello.
 
 [00:36:06] Caller 7:  
-This is Art Bell, sir?
+Is, is Art Bell there?
 
 [00:36:07] Art Bell:  
 Yeah, be me.

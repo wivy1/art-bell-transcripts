@@ -1326,10 +1326,22 @@ It crashed before the show. We had to reroute it through a server that could han
 Yes.
 
 [01:30:36] Benjamin Baruch:  
-The website, `thedayofthelordisathand.com`, is back up.
+The website, `thedayofthelordisathand.com`,
+
+[01:30:39] Art Bell:  
+Is up.
+
+[01:30:39] Benjamin Baruch:  
+is back up.
 
 [01:30:40] Art Bell:  
-It is back up. Hallelujah! Well, anyway,
+It is back up.
+
+[01:30:41] Benjamin Baruch:  
+Yes.
+
+[01:30:41] Art Bell:  
+Hallelu- Well, anyway, good.
 
 [01:30:45] Benjamin Baruch:  
 Well, we can thank my internet team.

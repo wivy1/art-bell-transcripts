@@ -593,7 +593,13 @@ A red garment,
 Red garment. So, if you go there, what I'm telling you, you will see it for yourself. You know, He is there wearing the red garment day and night, preaching among His people, and He has one other garment that He is preserving for one day. That's the day He's going to judge the whole world. So, the passages in the Bible I can give you, and
 
 [01:01:40] Art Bell:  
-Okay, I know that there are passages in the Bible about the second coming of our Lord, but how, what I guess I must ask you is how you why you believe that these passages refer to this man?
+Okay, I know that there are passages in the Bible about the second coming of our Lord.
+
+[01:01:47] Efiong Sam:  
+Okay.
+
+[01:01:47] Art Bell:  
+But how, what I guess I must ask you is how you why you believe that these passages refer to this man?
 
 [01:01:59] Efiong Sam:  
 Because he is first, I told you, is among his chosen people, and secondly, this tribe, you know, the Edomites and the Israelites, we know who we are, where we came from, the promise God made to our own great-great-great-grandparents, our father Abraham Jacob, that when he comes back, he will be among us, and that's why he is among us, and we know him, we believe him. Any time he says something, he makes a pronouncement. So so so, it's going to happen. It's going to happen.

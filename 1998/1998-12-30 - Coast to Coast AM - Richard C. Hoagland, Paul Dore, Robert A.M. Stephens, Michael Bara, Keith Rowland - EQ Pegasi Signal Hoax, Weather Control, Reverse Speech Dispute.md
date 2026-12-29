@@ -731,10 +731,10 @@ Paul, Paul, let me hold it, hold it, everybody. Paul, let's try and imagine this
 That was proven to be his identity was stolen as well. The Japanese,
 
 [00:32:48] Art Bell:  
-Yeah, and Australia, and I think Australians have
+Yeah, and Australia, and I think-
 
-[00:32:51] Paul Dore:  
-Said no, it's not true.
+[00:32:50] Paul Dore:  
+And the Australians have said no, it's not true.
 
 [00:32:54] Richard C. Hoagland:  
 Yeah, and Mr. Dore, may I remind you, on that GeoCities website, for some bizarre reason, my initials suddenly appeared without my permission.
