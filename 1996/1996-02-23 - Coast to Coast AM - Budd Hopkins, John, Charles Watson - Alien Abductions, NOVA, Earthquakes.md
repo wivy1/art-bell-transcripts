@@ -1006,13 +1006,13 @@ Five. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. Thi
 It absolutely is. Good morning everybody. Friday night, Saturday morning. A vacation from politics. Can you handle it? Charles Watson is my present guest. How long has it been going on? How long have you been talking with Gordon?
 
 [01:35:34] Charles Watson:  
-Gordon contacted me in January of 1995, just before I think the earthquake.
+Gordon contacted me in January of 1995, just before, I think, the Kobe quake.
 
-[01:35:38] Art Bell:  
-Yes. Yeah.
+[01:35:42] Art Bell:  
+Yes.
 
-[01:35:39] Charles Watson:  
-He just got off a set from Encounters, I believe. What he said, and somebody, you know, he was talking about earthquakes and large magnitudes or something.
+[01:35:43] Charles Watson:  
+Yeah. He just got off a set from Encounters, I believe. What he said, and somebody, you know, he was talking about earthquakes and large magnitudes or something.
 
 [01:35:54] Art Bell:  
 I remember that program.

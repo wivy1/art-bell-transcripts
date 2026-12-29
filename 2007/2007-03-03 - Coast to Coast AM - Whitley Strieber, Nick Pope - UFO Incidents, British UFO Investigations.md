@@ -518,7 +518,13 @@ Well, I'm going to have to be fairly careful again on this area because parts of
 Do you believe that, Nick?
 
 [01:16:01] Nick Pope:  
-It's sort of it's partially true. It's true to say that there's no formal project, but there are many ways to skin a cat, aren't there? I mean, in my own investigations, and this can all be backed up with documents released under the Freedom of Information Act here in the UK. There are certainly hints that there are those in America still taking a look at this. Yes. I really can't say much, much more than that. But any country that says they don't have a formal UFO program, probably are looking at it informally, whatever that means. How could you not? I mean, if as happens, for example, your own military personnel, your own pilots are seeing these things, your own air traffic control and radar specialists are seeing these things on their radar screens,
+It's sort of it's partially true. It's true to say that there's no formal project, but there are many ways to skin a cat, aren't there?
+
+[01:16:14] Art Bell:  
+Yeah.
+
+[01:16:14] Nick Pope:  
+I mean, in my own investigations, and this can all be backed up with documents released under the Freedom of Information Act here in the UK. There are certainly hints that there are those in America still taking a look at this. Yes. I really can't say much, much more than that. But any country that says they don't have a formal UFO program, probably are looking at it informally, whatever that means. How could you not? I mean, if as happens, for example, your own military personnel, your own pilots are seeing these things, your own air traffic control and radar specialists are seeing these things on their radar screens,
 
 [01:17:04] Art Bell:  
 Blowing holes in clouds right over O'Hare, you know that sort of thing.

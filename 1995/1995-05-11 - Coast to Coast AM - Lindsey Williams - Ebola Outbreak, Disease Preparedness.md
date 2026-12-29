@@ -1411,7 +1411,7 @@ Now, Ronald N. Jones, very prestigious individual. He's the professor of- the di
 [02:26:32] Art Bell:  
 Lindsey, maybe we should move to this.
 
-Art and guest, in this case, Lindsey. Assuming the worst-case scenario, it's airborne. It goes worldwide. And suppose one had a bolt hole, in other words, a place to hide out. How long would you recommend remaining isolated? Please don't say where I am. I don't need somebody trying to find my hidey hole, Mike, in a city that he won't let me mention. A worthwhile question? Let's just assume worst case, as he asks us to, Lindsey. And it begins to flare up worldwide. People are dropping dead like flies. It's the nightmare here. What would you do?
+Art and guest, in this case, Lindsey. Assuming the worst-case scenario, it's airborne. It goes worldwide. And suppose one had a bolt hole, in other words, a place to hide out. How long would you recommend remaining isolated? Please don't say where I am. I don't need somebody trying to find my hidey hole, Mike, in a city that he won't let me mention. Would- That's a worthwhile question. Let's just assume worst case, as he asks us to, Lindsey. And it begins to flare up worldwide. People are dropping dead like flies. It's the nightmare here. What would you do?
 
 [02:27:21] Lindsey Williams:  
 Well, I wouldn't do any of those things that the person has just listed. I would start immediately doing everything I can to take all the supplements possible, eat correctly, and build that immune system as fast as I can, and then get out there and help all these other people who need help because they are going to be in a drastic state.

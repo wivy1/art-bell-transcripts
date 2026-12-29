@@ -572,7 +572,13 @@ Well, yes, but according to all prophecy, time is short. So, I believe the year 
 However, that is true. But we have the force of history behind us in the sense that many, many influences are coming to bear upon the human condition right now. These are things that we can only really insert our way into. We look at the prophecies and we take the experience of some of us. I mean, there's extraordinary things happening on the planet that you report on all the time. Yes. So this wasn't so 50 years ago. So we're getting into some deep water and some interesting domains of consciousness. You know. So to keep one's centre and to keep making sense of it all seems to be one of the major challenges. And so what I suggest is to have the guideline of you know the prophetic consensus to look at the past and see the patterns of meaning that can be and are repeating themselves is to give us a sense of where we're going. That way we can sort of navigate with some sense of direction. And so it's always part of the mythology that the first time is the perfect time, you know, the innocent time. There was the paradise, right? The golden age.
 
 [00:55:36] Art Bell:  
-The golden age. Hold it right there, Moira. We're at the bottom of the hour. Rest for about four minutes. We'll come back and get you some phone calls shortly. If you have a question for Moira Timms, Get your phone warmed up. We're going to the phones here in just a moment. This is Dreamland.
+The golden age.
+
+[00:55:37] Moira Timms:  
+Yes.
+
+[00:55:37] Art Bell:  
+Hold it right there, Moira. We're at the bottom of the hour. Rest for about four minutes. We'll come back and get you some phone calls shortly. If you have a question for Moira Timms, Get your phone warmed up. We're going to the phones here in just a moment. This is Dreamland.
 
 [00:56:08] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Art Bell.
@@ -1214,7 +1220,13 @@ Hmm.
 You may have missed that show. Would you care to comment on that, Moira? I had Zecharia Sitchin on.
 
 [01:38:02] Moira Timms:  
-Yes, this is possible. I think it's still the outcome is still uncertain. There have been a lot of conferences in various parts of the world on cometary collisions. It's definitely something that people have been giving attention to, and they've even been trying to get a government program together to deflect any vectors that would come too close within the Earth's orbit. So, you know, it remains to be seen what scientists had to tell us about it. But mythically, it's arriving at the right time to have some impact upon the Earth. Whether that's psychological or physical, I couldn't say.
+Yes, this is possible. I think it's still the outcome is still uncertain. There have been a lot of conferences in various parts of the world on cometary collisions. It's definitely something that people have been giving attention to, and they've even been trying to get a government program together to deflect any vectors that would come too close within the Earth's orbit.
+
+[01:38:23] Art Bell:  
+Mm-hmm.
+
+[01:38:24] Moira Timms:  
+So, you know, it remains to be seen what the scientists have to tell us about it. But mythically, it's arriving at the right time to have some impact upon the Earth. Whether that's psychological or physical, I couldn't say.
 
 [01:38:37] Art Bell:  
 All right. East of the Rockies, you're on the air with Moira Timms. Hi.

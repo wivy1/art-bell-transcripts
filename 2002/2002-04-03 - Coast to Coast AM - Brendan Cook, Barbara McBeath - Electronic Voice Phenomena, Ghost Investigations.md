@@ -599,7 +599,13 @@ Oh, you caught some of it. All right. I thought my guest last night, beyond just
 My kind of person.
 
 [00:52:44] Art Bell:  
-Yeah, I mean, he did blind, double-blind studies, and I mean, it seemed irrefutable what he did. It just absolutely seemed irrefutable. I'm sure, like him, I will back away from it and start to doubt again. But I'm over this sudden, suddenly over this threshold where I think I'm becoming really convinced that we do continue. So tonight's program sort of fits, you know, right into that because you apparently, seemingly, have evidence of voices from the other side, let's tell everybody because I know there's going to be a few new people out there. How EVP? Give me what history you can of EVP, and tell me technically how it is gathered, please.
+Yeah, I mean, he did blind, double-blind studies, and I mean, it seemed irrefutable what he did. It just absolutely seemed irrefutable. I'm sure, like him, I will back away from it and start to doubt again. But I'm over this sudden, suddenly over this threshold where I think I'm becoming really convinced that we do continue. So tonight's program sort of fits, you know, right into that
+
+[00:53:10] Barbara McBeath:  
+Yes.
+
+[00:53:10] Art Bell:  
+because you apparently, seemingly, have evidence of voices from the other side, let's tell everybody because I know there's going to be a few new people out there. How EVP? Give me what history you can of EVP, and tell me technically how it is gathered, please.
 
 [00:53:28] Brendan Cook:  
 All right. Well, to start off, EVP stands for Electronic Voice Phenomena. It has literally been around since Edison, as you mentioned before. He was actually working on a machine that he was hoping would contact the dead, almost in the same way our tape recorders are doing it now. Unfortunately, he did die before that, and nobody has any blueprints to the machine that he was working on. Since then, there's been Raudive, was one of the most well-known people that's you know studied it. He wrote a book called Breakthrough that I've heard it's just amazing. He claimed that he would get his friends' voices that passed on. He'd get literally hundreds of voices.
@@ -1850,7 +1856,13 @@ I mean I saw it, but.
 I think you're right. I do think it says, "Can you see my name?"
 
 [02:20:56] Art Bell:  
-Can you see my name? That's what it says. Ay yi yi, small voice too, huh? This is not encouraging me on the whole. You know, some of them have been all right, but this hanging around graves. Any idea which grave or headstone it was?
+Can you see my name? That's what it says. Ay yi yi, small voice too, huh?
+
+[02:21:00] Barbara McBeath:  
+Mm-hmm.
+
+[02:21:05] Art Bell:  
+This is not encouraging me on the whole. You know, some of them have been all right, but this hanging around graves. Any idea which grave or headstone it was?
 
 [02:21:19] Barbara McBeath:  
 No, there are so many of them that are so worn; they're really hard to even. They've gotten so that you can't even see names on them.

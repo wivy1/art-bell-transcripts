@@ -1022,10 +1022,10 @@ So you're saying they were tombs?
 Of course.
 
 [01:19:53] Art Bell:  
-All right, west of the Rockies, you're on the air with Dr. Zahi Hawass.
+All right, west of the Rockies, you're on the air with Dr. Zahi Hawass. Hello.
 
 [01:19:59] Caller 7 (Joe):  
-Hello. Hi, this is Joe from Klamath Falls.
+Hi, this is Joe from Klamath Falls.
 
 [01:20:01] Art Bell:  
 Yes, Joe.

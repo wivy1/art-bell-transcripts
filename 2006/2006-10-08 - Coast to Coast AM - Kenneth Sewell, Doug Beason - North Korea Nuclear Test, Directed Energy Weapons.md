@@ -832,7 +832,13 @@ Wouldn't seem like the first thing we'd be doing or ever do.
 There might have been some help that the U.S. I know gave to North Korea about trying to incentivize it to use whatever processing it had been doing to for purposes of civilian nuclear energy. But I don't know. I haven't heard that that other.
 
 [02:17:59] Art Bell:  
-What kind of actual right? What kind of actual hopes do you have, Doctor Beason, that we can succeed with non-proliferation? It's a bad day to be asking that, but what do you think?
+What kind of actual-
+
+[02:17:59] Doug Beason:  
+I'm sorry, I just can't speak on that.
+
+[02:18:01] Art Bell:  
+Right. What kind of actual hopes do you have, Doctor Beason, that we can succeed with non-proliferation? It's a bad day to be asking that, but what do you think?
 
 [02:18:13] Doug Beason:  
 Well, I think part of the message here is that simply treaties and things like that can't prevent proliferation. We've seen again. I'm speaking as a private citizen and not with my Los Alamos hat on. But from what I've seen, especially 10 years ago with the Pakistan and India nuclear test, where they circumvented the world proliferation constraints, we've seen now. If this is indeed a nuclear test. We've seen now North Korea, and there are other countries out there that people worry about as well. And so, I think that something that the nations have to step up to a more aggressive role in, rather than just relying on pure policy to prevent the proliferation of these type of weapons.
@@ -840,8 +846,8 @@ Well, I think part of the message here is that simply treaties and things like t
 [02:19:07] Art Bell:  
 Do you think,
 
-[02:19:08] Doug Beason:  
-Private citizen?
+[02:19:07] Doug Beason:  
+That again as a private citizen.
 
 [02:19:09] Art Bell:  
 Yes, of course. Do you think that today's news will reshape the kind of attitude you just talked about?

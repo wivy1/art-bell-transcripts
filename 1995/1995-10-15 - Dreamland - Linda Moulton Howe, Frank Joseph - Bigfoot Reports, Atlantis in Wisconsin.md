@@ -539,8 +539,11 @@ Joseph. And, Frank, we've got time for one call, so let's take it. And when we g
 [01:02:00] Caller 4:  
 Hi.
 
-[01:02:01] Art Bell:  
-Hello. Hello, sir. Where are you?
+[01:02:01] Frank Joseph:  
+Hello.
+
+[01:02:02] Art Bell:  
+Hello, sir. Where are you?
 
 [01:02:03] Caller 4:  
 I'm calling from Minnesota.

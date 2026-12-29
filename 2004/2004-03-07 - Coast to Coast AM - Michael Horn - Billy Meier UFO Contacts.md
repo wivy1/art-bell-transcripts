@@ -552,7 +552,7 @@ Why would they say no?
 Maybe they anticipated the obvious thing. You know, in our country, we are very concerned with how people make their living, and is this a motive? This isn't, you know. Although I would tell you freely, I would love to be spending all my professional time speaking in colleges and confronting science experts and all the rest, because I already have with a number of people, including people with top-level security clearances. They cannot refute the hard evidence. I'm not talking yet about the photos and films. That's what I would call like this, you know, class one evidence. It's still irreproducible. It's enough to make the case, but because people are going to say, well, where's the negatives, and I'm a genius, and I have to see it, you know, it's like you'll never really win that argument, except with the skeptics who will.
 
 [00:54:38] Art Bell:  
-Well, why isn't that a fair question? Where are
+Well, why isn't that a fair question? Where are the negatives?
 
 [00:54:41] Michael Horn:  
 Well, 30 years ago, you know, the photographs were all taken on a 35-millimeter single, I guess, single-lens reflex camera. They were examined by the investigative team.
@@ -648,7 +648,19 @@ In starting in 1956.
 And this Meier was told that there was a connection between atomic bomb tests and the ozone damage. And he said that they told him that this would affected things like there would be magnetic disturbances, polar displacement, environmental damage to the ozone layer, and all of that. Now, this, as I say, this is 1956, but they start a series of official contacts with him in 1975, wherein the information is now to be published. So, in February 25th of '75, and again on September 16th, they gave him updated information on the connection of the A-bomb testing to the ozone damage. And what they said was there were what they called high frequency elementary radiation.
 
 [01:01:13] Art Bell:  
-All right, let me stop you there. Yeah, yeah. Where in science do we now understand that there was a connection between the atomic testing and the ozone depletion?
+All right, let me stop you there.
+
+[01:01:14] Michael Horn:  
+Yeah, yeah, sure.
+
+[01:01:15] Art Bell:  
+Where in science do we now understand that there was a connection between the atomic testing
+
+[01:01:20] Michael Horn:  
+Oh, good.
+
+[01:01:20] Art Bell:  
+and the ozone depletion?
 
 [01:01:22] Michael Horn:  
 Okay, good, because this is where the lights went on for me.

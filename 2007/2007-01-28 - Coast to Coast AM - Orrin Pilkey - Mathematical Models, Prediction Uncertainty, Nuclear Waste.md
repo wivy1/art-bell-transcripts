@@ -185,7 +185,13 @@ Hi.
 There was something. There's been so much talk about our withdrawal from Iraq, and I heard something today from Britain that they want us to start withdrawing by May and have it over with by October. And I think we need to diplomatically work this out if it's possible. You know.
 
 [00:23:29] Art Bell:  
-Well, Brenda, I hated the whole prospect of going to Iraq in the first place, and I was adamantly against it. But once we're there, well, for example, we-I think we killed what 250 insurgents today. That's 250 people that are not going to be planning ways to demolish buildings and do other terrorism and damage to the United States.
+Well, Brenda, I hated the whole prospect of going to Iraq in the first place, and I was adamantly against it. But once we're there, well, for example, we-I think we killed what 250 insurgents today?
+
+[00:23:44] Caller 5 (Brenda):  
+Mm-hmm. I heard that.
+
+[00:23:44] Art Bell:  
+That's 250 people that are not going to be planning ways to demolish buildings and do other terrorism and damage to the United States.
 
 [00:23:55] Caller 5 (Brenda):  
 I don't think they'll come here. I think they know what's going on here. From what I understand, Alex's program has reached over there, and they don't like what's happening here.

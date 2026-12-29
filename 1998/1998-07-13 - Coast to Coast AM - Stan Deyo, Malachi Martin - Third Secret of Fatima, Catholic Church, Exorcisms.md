@@ -1812,7 +1812,16 @@ But no, that's not- that's not the- that's not the sensational part of the- of t
 All right, East of the Rockies. Good morning. You're on the air with Father Malachi Martin. Where are you, please?
 
 [02:29:05] Caller 12:  
-Yes, I'm from Kansas City. Yes, sir. Yes, Father Martin. It's a great pleasure to hear you. You know, talk.
+Yes, I'm from Kansas City.
+
+[02:29:06] Art Bell:  
+Yes, sir.
+
+[02:29:07] Malachi Martin:  
+Yes.
+
+[02:29:07] Caller 12:  
+Yes, Father Martin. It's a great pleasure to- to hear you, you know, talk.
 
 [02:29:12] Malachi Martin:  
 Thank you very much for saying that.
@@ -1857,7 +1866,13 @@ I'm Lenore in San Diego.
 San Diego. Okay.
 
 [02:31:16] Caller 13 (Lenore):  
-And my question, Father Martin, is: Our Lady of Medjugorje, in one of her sayings to the children, was that if we return to God, and change our lives to reflect that return to God, and pray enough, perhaps God would not send the comet. And I'm wondering if the comet has anything to do with the third secret.
+And my question, Father Martin,
+
+[02:31:19] Malachi Martin:  
+Yes.
+
+[02:31:19] Caller 13 (Lenore):  
+is: Our Lady of Medjugorje, in one of her sayings to the children, was that if we return to God, and change our lives to reflect that return to God, and pray enough, perhaps God would not send the comet. And I'm wondering if the comet has anything to do with the third secret.
 
 [02:31:46] Malachi Martin:  
 No, ma'am. The comet is not mentioned, and the difficulties, or as they call them, the chastisements, the punishments mentioned in the third secret, are not those caused by a comet impacting on the Earth.

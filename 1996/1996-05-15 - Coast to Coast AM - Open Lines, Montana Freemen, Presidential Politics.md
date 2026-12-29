@@ -1120,10 +1120,22 @@ And I know that the capability is with the technology today that any call origin
 I suppose if they wanted to investigate, they could find that out. Anytime you make any long-distance call somewhere, there's a record.
 
 [01:19:45] Caller 20 (Mike):  
-Well, the thing is, well, they can key on that. In other words, if they're monitoring your phone lines, they can tell instantly where the phone call is originating from. So what? And if anyone comes out and supports the militia, Montana, from the state of Montana, they can there be two car there'll be two guys in a car parked out front. No, that's a
+Well, the thing is, well, they can key on that. In other words, if they're monitoring your phone lines, they can tell instantly where the phone call is originating from.
 
-[01:20:07] Art Bell:  
-Crock. Well, that's no, that's a crock.
+[01:19:54] Art Bell:  
+So what?
+
+[01:19:54] Caller 20 (Mike):  
+And if anyone comes out and supports the militia, Montana, from the state of Montana, they can there be two car there'll be two guys in a car parked out front within fifteen minutes.
+
+[01:20:06] Art Bell:  
+No, that's a crock.
+
+[01:20:09] Caller 20 (Mike):  
+Well,
+
+[01:20:09] Art Bell:  
+That's, that's a-no, that's a crock.
 
 [01:20:11] Caller 20 (Mike):  
 Well, I

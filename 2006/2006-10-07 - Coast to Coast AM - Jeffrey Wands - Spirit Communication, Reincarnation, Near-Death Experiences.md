@@ -182,7 +182,13 @@ Okay, bye-bye.
 Oh boy, let's go here to the wildcard line and say hello. You're on the air.
 
 [00:25:42] Caller 4:  
-Hello, Art, how are you? I'm - I just like to - I like to also congratulate you on - for you soon to be a father.
+Hello, Art, how are you?
+
+[00:25:43] Art Bell:  
+I'm quite well, sir.
+
+[00:25:44] Caller 4:  
+I'd just like to - I'd like to also congratulate you on - for you soon to be a father.
 
 [00:25:49] Art Bell:  
 Thank you.
@@ -467,7 +473,13 @@ I have frequently said and been told by many guests that reincarnation was at on
 I don't know. I would say to you that I really believe it's always been there, and I would say to you I would have to agree with that. I think it's a part of what's there, and I think unfortunately what happens is people want you to believe what they want you to believe, and they're not always open minded in that sense. And I think that that was something that they just couldn't accept. But there's no doubt in my experiences that you see souls. They come in. You can tell who's an old soul, who's a young soul. And a good example is like what you were talking about, what you went through. Okay, there's a reason, soul-wise, where we go through this.
 
 [00:46:36] Art Bell:  
-Give me some sort of further explanation of what you mean by that. There's a reason why we go through these things because of some previous life?
+Give me some sort of further explanation of what you mean by that. There's a reason why we go through these things.
+
+[00:46:43] Jeffrey Wands:  
+Well, I mean, look from the standpoint of-
+
+[00:46:44] Art Bell:  
+Is this because of some previous life?
 
 [00:46:47] Jeffrey Wands:  
 Yes, I mean I look at it from the point. You went through the tragedy of losing your wife. You went through all these tough experiences. Okay, and then you brought all this happiness in now. So it's like you went the full gamut or the full circle to get to that point. So I really believe in my experiences and what I've come to learn through the spirit world is the factor that the spirits play a role in that, and that's where the reincarnation line comes in, and that's where we really learn to understand our, you know, our potential and our purpose.

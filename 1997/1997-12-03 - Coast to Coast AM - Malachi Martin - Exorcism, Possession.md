@@ -1783,7 +1783,13 @@ Well, there you'd have to apply to the local diocese.
 Mm-hmm.
 
 [01:39:43] Malachi Martin:  
-Because at this distance, it's the jurisdiction of the bishop in which El Paso is. I don't know what diocese El Paso is in. It's in a Texas diocese. Texas diocese. I don't know which one, but then you go to the chancery and ask who is the ecclesiast in that diocese. Would it be if the father agrees? If the father must agree.
+Because at this distance, it's the jurisdiction of the bishop in which El Paso is. I don't know what diocese El Paso is in. It's in a Texas diocese. Texas diocese. I don't know which one, but then you go to the chancery and ask who is the exorcist in that diocese.
+
+[01:40:00] Caller 4 (Alex):  
+Would it be possi-
+
+[01:40:00] Malachi Martin:  
+If the father agrees, because the father must agree.
 
 [01:40:04] Art Bell:  
 So there you are, Father. What chance in this modern day and age in America does somebody have of going to a diocese and getting an affirmative answer that there is an exorcism?

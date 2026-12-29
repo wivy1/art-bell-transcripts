@@ -424,7 +424,13 @@ Department Naval Intelligence.
 Okay, that settles that one. Were you an employee, or are you now an employee of Area 51?
 
 [00:46:43] Victor:  
-In September, they asked me the same question after we had a pre-interview in which I stated that I would not answer it. I suppose it's a question that has to be asked. I'm not going to answer whether I was an employee at S4, but I have been physically on the site, and you can look into the various options available to an individual to bring them to that.
+In September, they asked me the same question after we had a pre-interview in which I stated that I would not answer it.
+
+[00:46:52] Art Bell:  
+Okay.
+
+[00:46:52] Victor:  
+I suppose it's a question that has to be asked. I'm not going to answer whether I was an employee at S4, but I have been physically on the site, and you can look into the various options available to an individual to bring them to that.
 
 [00:47:12] Art Bell:  
 All right. Well. All right, Victor. Well, not too many people get invited as just visiting to Area S-4. So, we'll- we'll-
@@ -655,7 +661,19 @@ I'm sorry.
 No problem.
 
 [01:08:48] Victor:  
-Yes. At any rate, DNI is Department Naval Intelligence. Twenty seven is a refers to a system of division that DNI adopted back when they first began using timecode, and it's a very re-adaptation of an earlier logging system for visual documentation. And then the final eight digits are self-explanatory: there are hours, minutes, seconds, and frames. Okay. And twenty-seven has no meaning in and of itself. It's merely a logging system that can be accessed according to codebook and what have you.
+Yes. At any rate, DNI is Department Naval Intelligence. Twenty seven is a refers to a system of division that DNI adopted back when they first began using timecode, and it's a very re-adaptation of an earlier logging system for visual documentation. And then the final eight digits are self-explanatory.
+
+[01:09:14] Art Bell:  
+Sure.
+
+[01:09:14] Victor:  
+There are hours, minutes, seconds, and frames.
+
+[01:09:18] Art Bell:  
+Okay.
+
+[01:09:19] Victor:  
+And twenty-seven has no meaning in and of itself. It's merely a logging system that can be accessed according to codebook and what have you.
 
 [01:09:31] Art Bell:  
 All right. Some people have said, "Why is the video so foggy?" Now, I view it as fairly clear, but one would imagine that with the high-tech video equipment we have, you would get very, very, very sharp images. Do you have any comment on that?

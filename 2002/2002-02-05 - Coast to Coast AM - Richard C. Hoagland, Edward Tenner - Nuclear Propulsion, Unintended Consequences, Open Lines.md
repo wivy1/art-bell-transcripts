@@ -131,7 +131,13 @@ And the answer is,
 A secret manned mission to Mars.
 
 [00:13:09] Art Bell:  
-A secret manned mission to Mars?
+A secret manned
+
+[00:13:11] Richard C. Hoagland:  
+Of course!
+
+[00:13:11] Art Bell:  
+mission to Mars?
 
 [00:13:12] Richard C. Hoagland:  
 Developed in a way that the congressman wouldn't kind of get wind of until maybe an appropriate time. So what happened was when this all came out, this like 10 years ago, was when Dick Truly, remember astronaut Dick Truly?
@@ -464,10 +470,10 @@ Well, I am trying to arrange through sources, some of which I can divulge tonigh
 Yeah, I'm not holding my breath.
 
 [00:28:46] Richard C. Hoagland:  
-Well, I wouldn't close that.
+Well, I wouldn't foreclose that.
 
 [00:28:49] Art Bell:  
-He already knows what I'm going to ask.
+I mean, he- Look, he already knows what I'm going to ask.
 
 [00:28:51] Richard C. Hoagland:  
 Yeah. Well, but I think that it would. We will find out. Let me just say that that door is open. It's not closed yet, and we will find out, and you will obviously know sooner than anybody else.
@@ -2697,7 +2703,13 @@ And I live out in Orlando, Florida.
 Yes, sir.
 
 [02:32:40] Caller 27:  
-And I was actually traveling south on or I'm sorry north on State Road 3. And I saw a big, round, bright, craft. It was like you know a professional camera flash. How bright that can be? Sure. Well, I'm driving north, and it's matching my speed exactly, riding exactly parallel to me, and it couldn't be more than a few feet away. And I'm driving a Mighty Max, Mitsubishi, which is a tiny truck, and the thing couldn't have been much larger than it. At least it didn't appear to be.
+And I was actually traveling south on or I'm sorry north on State Road 3. And I saw a big, round, bright, craft. It was like you know a professional camera flash. How bright that can be?
+
+[02:33:00] Art Bell:  
+Sure.
+
+[02:33:01] Caller 27:  
+Well, I'm driving north, and it's matching my speed exactly, riding exactly parallel to me, and it couldn't be more than a few feet away. And I'm driving a Mighty Max, Mitsubishi, which is a tiny truck, and the thing couldn't have been much larger than it. At least it didn't appear to be.
 
 [02:33:21] Art Bell:  
 And what do you think its intent was?

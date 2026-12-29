@@ -1330,7 +1330,13 @@ Yeah.
 And he said, "Okay, if you know, you liar." He called it. When? And the güija spelled out in "Esta noche," which is "This night."
 
 [01:14:41] Art Bell:  
-Really? Yeah. Huh. A good answer.
+Oh, really?
+
+[01:14:41] Caller 11 (Steve):  
+Yeah.
+
+[01:14:42] Art Bell:  
+Uh-huh. Ah, good answer.
 
 [01:14:45] Caller 11 (Steve):  
 Yeah.
@@ -2851,7 +2857,7 @@ Sounds like you're.
 Yeah, I got a bad back, so I'm up late at nights.
 
 [02:42:34] Art Bell:  
-Oh, I know all about that. Yeah.
+Oh, I, I know all about that. Yeah.
 
 [02:42:35] Caller 28 (Aaron):  
 Oh, I know you do.

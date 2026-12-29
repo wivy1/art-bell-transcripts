@@ -525,13 +525,13 @@ Well, this will spell the end of nuclear power. And they ignored him. And the Un
 Right.
 
 [01:01:30] Paul Gunter:  
-And flooded the electrical systems. At the same, you know, just a short time after they all the electrical power was lost from the offsite power. The then this tsunami came in and then flooded the electrical systems and drowned 13 emergency diesel generators that were operating in the basement of the
+And flooded the electrical systems. At the same, you know, just a short time after they all the electrical power was lost from the offsite power. The then this tsunami came in and then flooded the electrical systems and drowned 13 emergency diesel generators that were operating in the basement of these six units.
 
 [01:01:59] Art Bell:  
-Right. Paul, can you please restate that? The wall was how high designed to be how high?
+Right. Paul, can you, can you please restate that? The wall was how high, designed to be how high?
 
 [01:02:05] Paul Gunter:  
-It was a 50-foot-high tsunami.
+It was a fifty - it was a 50-foot-high tsunami.
 
 [01:02:10] Art Bell:  
 No, no, no. The wall itself was originally designed to be how high?
@@ -1141,10 +1141,10 @@ You know, it's there is no orchestrated monitoring focused on the Fukushima acci
 Oh my God!
 
 [02:28:14] Paul Gunter:  
-We've even saw in the wake of the accident within months that the U.S. EPA began to back down its monitoring of things like rainwater. We saw monitors, you know, taken offline for service.
+We've even saw in the wake of the accident within months that the U.S. EPA began to back down its monitoring of things like rainwater. We saw monitors, you know, taken offline for service during the Fukushima accident.
 
 [02:28:38] Art Bell:  
-Paul, I saw a headline. I saw a headline, Paul, the other day, that said that the radiological measurements being made in Hawaii actually sort of went off the chart the other day. They suddenly got a lot of radiation in Hawaii. Had you heard that?
+Paul, Paul, I saw a headline. I saw a headline, Paul, the other day, that said that the radiological measurements being made in Hawaii actually sort of went off the chart the other day. They suddenly got a lot of radiation in Hawaii. Had you heard that?
 
 [02:28:56] Paul Gunter:  
 I didn't see that one, but we have seen spikes of particularly early on. We saw the spikes of iodine-131, which is one of the more mobile. Although tritium is, you know, radioactive hydrogen, these are highly mobile radioactive products that sort of radioactivity on roller skates that just jets out there, and then there are more they're heavier particulate behind that, but you know without question the marine environment is now taking the diluted radioactivity that's coming off both atmospherically and then fallout into the ocean and also direct discharge into the ocean, it is then biomagnifying up through the food chain and then bioconcentrating in marine biota, and ultimately, it threatens those at the top of the food chain.

@@ -95,7 +95,7 @@ That's a good question. I think the end point that they discussed with us after 
 Wow, really, truly, at least up until one point, what they did in Flatliners.
 
 [00:05:54] Tricia McGill:  
-I think that's kind of where they got the idea. Maybe. And you see, I brought up the question: "Well, now wait a minute. Let me understand what you're saying here. You plan on taking people to the point of actual clinical death?"
+Mm-hmm. I think that's kind of where they got the idea. Maybe. And you see, I brought up the question: "Well, now wait a minute. Let me understand what you're saying here. You plan on taking people to the point of actual clinical death?"
 
 [00:06:06] Art Bell:  
 Yes.
@@ -881,7 +881,13 @@ Yeah.
 I broke my collarbone on the left side. I had, I believe it was, two broken ribs, and then I had two pelvic fractures.
 
 [00:44:43] Art Bell:  
-Phew. So. All right. Well, at some point, apparently, when you were out, I guess, or I don't know when during this process, you had what you would- you believe is an NDE?
+Phew.
+
+[00:44:44] Karen:  
+So.
+
+[00:44:45] Art Bell:  
+All right. Well, at some point, apparently, when you were out, I guess, or I don't know when during this process, you had what you would- you believe is an NDE?
 
 [00:45:00] Karen:  
 Yes. Basically, what happened is that instantly, I was in another realm. It was the most beautiful place I've ever been. There's nothing on earth that even compares to the beauty of this place. It was a very park-like setting, a lot of trees, kind of like a mountain landscape in the background, flowers all over. I remember, you know, kind of like park benches and everything. I don't remember actually seeing anyone else there besides my guides that I ended up meeting, but-
@@ -1523,7 +1529,7 @@ You know, come and go, do what you want to do, and you know, kind of peek in and
 Your son's future.
 
 [01:22:12] Karen:  
-Yes. And I saw him as a baby, staying with my in-laws until he was about four or five years old.
+Yes. And I saw him as a baby, staying with my- with my in-laws until he was about four or five years old.
 
 [01:22:21] Art Bell:  
 Right.
@@ -1850,7 +1856,7 @@ What I was told later is that if my airbags had not gone off in my car, then I w
 And they do not open on side impact. This is an impossibility. Yet they did open. That's how she was saved.
 
 [01:41:05] Karen:  
-They said that, you know, the paramedics basically said that this truck must have hit me hard enough or jarred the car just right to hit sensors, because that part where the sensors are actually at, were not even touched.
+They said that, you know, the paramedics basically said that this truck must have hit me hard enough or jarred the car just right to hit the little sensors, because that part where the sensors are actually at, were not even touched.
 
 [01:41:22] Art Bell:  
 Wow.

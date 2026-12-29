@@ -946,10 +946,10 @@ And as for your guest, Doctor Turner, what exactly are we talking about as far a
 And also, I had a couple of theories that I wanted to run by you. The implant thing, being of organic materials that aren't otherworldly, wouldn't that- isn't the best? I mean, I buy into the theory that that's just simply so they're not detected.
 
 [01:08:05] Karla Turner:  
-I think that it works that way very often.
+I think that it works that way very often. Yes.
 
 [01:08:08] Caller 2 (Jim):  
-Yes. Okay. And secondly, I was reading Dr. David Jacobs's book Secret Life, and I was trying to figure out if I was being abducted repeatedly, and I had to put a stop to it. I mean, I was trying to think of ways that I would try to prevent this abduction experience from reoccurring. Right, I can see that. And as I know that they don't seem to like, I mean, these beings. They don't seem to care for video- video cameras being around. They want to remain secret. Could you, like perhaps handcuff yourself to your bed or something like that?
+Okay. And secondly, I was reading Dr. Jacobs's book Secret Life, and I was trying to figure out if I was being abducted repeatedly, and I had to put a stop to it. I mean, I was trying to think of ways that I would try to prevent this abduction experience from reoccurring. Right, I can see that. And as I know that they don't seem to like, I mean, these beings. They don't seem to care for video- video cameras being around. They want to remain secret. Could you, like perhaps handcuff yourself to your bed or something like that?
 
 [01:08:47] Karla Turner:  
 We've had a number of people try. I mean, people try a number of different ways to protect themselves at night.

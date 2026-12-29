@@ -1895,7 +1895,16 @@ Yeah, that's right. It definitely isn't democracy.
 What do you do in Nova Scotia?
 
 [02:03:04] Caller 23:  
-What do I do? I stay up all night and listen to crazy talk shows.
+What do I do?
+
+[02:03:05] Art Bell:  
+Uh-huh.
+
+[02:03:05] Caller 23:  
+I stay up all night and listen to these talk shows.
+
+[02:03:07] Art Bell:  
+And listen to-
 
 [02:03:09] Art Bell:  
 Crazy talk shows like mine, huh?

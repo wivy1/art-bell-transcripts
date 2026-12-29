@@ -1221,7 +1221,13 @@ Yes, and her physician's assistant questioned me and was going against me, and I
 Right.
 
 [01:54:44] Caller 16:  
-She did not question me. She put the prescription through instantly. She never said a word. She just said okay. She put it through, and it worked. I mean, my rashes are leaving.
+She did not question me. She put the prescription through instantly.
+
+[01:54:48] Art Bell:  
+Mm-hmm.
+
+[01:54:50] Caller 16:  
+She never said a word. She just said okay. She put it through, and it worked. I mean, my rashes are leaving.
 
 [01:54:59] Art Bell:  
 Really.
@@ -1980,7 +1986,13 @@ Right.
 But there is a multitude of dimensions coexisting, and what a ghost is is a bleed through from what we would call the past, but it's actually a coexisting experience. In other words, at certain places, the past can bleed through into the present. What do you think?
 
 [02:31:40] Art Bell:  
-I think that may be so, and I think at times even the future may leak through to the present. That time is, you know, I've said it a million times. I think it's our invention, and that time is something we don't really quite understand, and that there could be feed-through effect from both directions. Yes, I believe that could be true.
+I think that may be so, and I think at times even the future may leak through to the present. That time is, you know, I've said it a million times. I think it's our invention, and that time is something we don't really quite understand, and that there could be feed-through effect from both directions.
+
+[02:32:04] Caller 29:  
+Mm-hmm.
+
+[02:32:05] Art Bell:  
+Yes, I believe that could be true.
 
 [02:32:07] Caller 29:  
 And I'd also like to address your theory on the quickening. I believe what that is, is a form of- it's media-induced perception. For example, if you walked out of your house and had never read a newspaper, watched a TV show, heard a radio show, seen a movie, would you think the world was going to hell in a handbasket? No, you wouldn't, because you'd walk outside. It'd be a beautiful day. You'd say hi to your neighbor.
@@ -1992,7 +2004,13 @@ I don't know. I don't know about that, sir. If you had not been exposed to the m
 Oh, that it was a horribly overcrowded city. But how often do you actually see a crime in progress?
 
 [02:32:53] Art Bell:  
-Not frequently. But as you approach your fellow loving, caring citizens for help. Say, let's say you were helpless, then you would be, because you wouldn't know anything about the city, and you would approach people and try to get them to help you. Right? How much help do you think you'd get?
+Not frequently.
+
+[02:32:54] Caller 29:  
+Yeah.
+
+[02:32:54] Art Bell:  
+But as you approach your fellow loving, caring citizens for help. Say, let's say you were helpless, then you would be, because you wouldn't know anything about the city, and you would approach people and try to get them to help you. Right? How much help do you think you'd get?
 
 [02:33:11] Caller 29:  
 That's due to a lack of spirituality, and I'm not talking religion. I'm talking the oneness that we've lost in seeing ourselves in our fellow man.

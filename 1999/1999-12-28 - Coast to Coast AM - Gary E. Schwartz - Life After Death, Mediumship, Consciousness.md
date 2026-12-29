@@ -1172,10 +1172,16 @@ Now, this may sound a little crazy, but it's an obvious question. With all the r
 Right. By the way, just linguistically, the word there is t-here, which means that here is in there, not here versus there, right?
 
 [01:55:29] Art Bell:  
-Yes, yes. There includes here.
+Yes, yes, yes.
+
+[01:55:30] Gary E. Schwartz:  
+There includes here.
+
+[01:55:31] Art Bell:  
+Yes.
 
 [01:55:31] Gary E. Schwartz:  
-Yes. Right. Okay. But anyway, getting back to it, the answer is we have in our research virtually no information on the other side about the other side, because we have not been asking those questions. In fact, in a subsequent book that we're currently writing, the working title is called Through the Living Rainbow. In this book, where we describe, we summarize all of this research, and one of the things we point out to is we're very clear about this, is that our research only speaks to the fundamental question about whether survival of consciousness exists.
+Right. Okay. But anyway, getting back to it, the answer is we have in our research virtually no information on the other side about the other side, because we have not been asking those questions. In fact, in a subsequent book that we're currently writing, the working title is called Through the Living Rainbow. In this book, where we describe, we summarize all of this research, and one of the things we point out to is we're very clear about this, is that our research only speaks to the fundamental question about whether survival of consciousness exists.
 
 [01:56:10] Art Bell:  
 Yes.

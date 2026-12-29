@@ -875,7 +875,13 @@ Yes.
 He had a published debate with my colleague Eric Drexler, the fellow who introduced the term nanotechnology, about this subject in molecular manufacturing. Smalley's argument is that there aren't-he calls sticky fingers and hands. It's hard to manipulate atoms at that level. The debate quite literally rages, and you can go to the American Chemical Society website and look at the debate where it currently stands. But the out-and-out gray goo scenario, I think, is a little far fetched to this point. What I had in mind in terms of selective destruction of matter, I think, isn't so far fetched because you can program, for example, just nanotubes to respond in very different ways, just again based upon the twist or the length of the tubes and a lot of things like that, that's a lot easier too than to build something. So destruction with nanotubes or nanotechnology, I think, yeah, that's a big growth area.
 
 [01:33:55] Art Bell:  
-Let's imagine the destruction of an aircraft carrier. Might as well pick on a major asset, an entire aircraft carrier. If you can get an oil tanker, you get an aircraft carrier. I would think. Right. In what manner is it being destroyed? The nanotechnology is being instructed to do what? To take the material of the aircraft carrier, the various materials, and turn it into something else. Is that how it occurs?
+Let's imagine the destruction of an aircraft carrier. Might as well pick on a major asset, an entire aircraft carrier. If you can get an oil tanker, you get an aircraft carrier, I would think.
+
+[01:34:08] Bart Kosko:  
+Right.
+
+[01:34:09] Art Bell:  
+In what manner is it being destroyed? The nanotechnology is being instructed to do what? To take the material of the aircraft carrier, the various materials, and turn it into something else. Is that how it occurs?
 
 [01:34:23] Bart Kosko:  
 Well, simpler to break chemical bonds and to dissociate molecules, to reduce to complex molecules, to simpler molecules, or even perhaps individual atoms. Now, of course, that takes a lot of energy. The trick is figuring out how to set up a kind of chain reaction, like fire or like a nuclear chain reaction.

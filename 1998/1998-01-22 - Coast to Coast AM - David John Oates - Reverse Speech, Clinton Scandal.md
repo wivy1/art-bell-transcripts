@@ -326,7 +326,13 @@ And you can hear the anger there, the same anger as you can hear in Gore.
 You really can. Play that again in reverse at regular speed, please.
 
 [00:19:29] David John Oates:  
-Okay. Damn him, this is ugly and a mess. And that's it. The same emotions behind Mike McCurry as what you got from Al Gore. There's something going on, and these people are upset. Okay. Now we're going to look at just a very brief reversal on the George Stephanopoulos. Oh yes. Yeah. It's actually the forward dialogue that's probably more significant than the reversal. It's only a two-word reversal, but the forward's very significant.
+Okay. Damn him, this is ugly and a mess. And that's it. The same emotions behind Mike McCurry as what you got from Al Gore. There's something going on, and these people are upset. Okay. Now we're going to look at just a very brief reversal on the George Stephanopoulos.
+
+[00:19:49] Art Bell:  
+Oh yes.
+
+[00:19:50] David John Oates:  
+Yeah. It's actually the forward dialogue that's probably more significant than the reversal. It's only a two-word reversal, but the forward's very significant.
 
 [00:20:01] George Stephanopoulos (recording):  
 Right now, we know two things about this investigation. One, these are probably the most serious allegations yet leveled against the president. There's no question that, as Cokie said, if they're true, they're not only politically damaging, but it could lead to impeachment proceedings.
@@ -931,10 +937,22 @@ I know. I feel that way about the whole thing, actually.
 Yeah. No, I don't have it on this system. It's on my website right when he won re-election. He's giving his acceptance speech, and he has an exceptionally clear reversal that says the world will come and damn me, and really predicting a very ominous future.
 
 [00:48:15] Art Bell:  
-Indeed. All right, listen, my friend. I want to thank you for coming up here tonight at the very last minute and doing this for us. And when you have updates in the next week or so, there's going to be a very great deal of material for you. Yeah. Let me know, and we will do an update here on the air.
+Indeed. All right, listen, my friend. I want to thank you for coming up here tonight at the very last minute and doing this for us. And when you have updates in the next week or so, there's going to be a very great deal of material for you.
+
+[00:48:31] David John Oates:  
+Yeah.
+
+[00:48:32] Art Bell:  
+Let me know, and we will do an update here on the air.
 
 [00:48:36] David John Oates:  
-I am going to be devoting most of my spare time to this over the next week or so. I can imagine this is a hot story. So, well, yeah. Thank you for the opportunity to come on the air and discuss this. Let me get my website and phone number out one more time.
+I am going to be devoting most of my spare time to this over the next week or so.
+
+[00:48:41] Art Bell:  
+I can imagine.
+
+[00:48:42] David John Oates:  
+This is a hot story. So, well, yeah. Thank you for the opportunity to come on the air and discuss this. Let me get my website and phone number out one more time.
 
 [00:48:52] Art Bell:  
 I did check, by the way, and the link is on our site right now. So if you go to my site, folks, which you're probably used to doing, go down and just jump on David's name. You'll see the link there. You'll go right over to Reverse Speech, or directly at `www.reversespeech.com`.

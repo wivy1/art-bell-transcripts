@@ -1967,10 +1967,10 @@ Okay. First-time caller line, you're on the air with Nancy Lieder. Hello.
 Hello.
 
 [02:29:38] Art Bell:  
-Yes, sir.
+Yes, sir. Good morning.
 
 [02:29:38] Caller 9 (Joe):  
-Good morning. Hi, this is Joe. I'm calling you from East Los Angeles, KFI.
+Hi, this is Joe. I'm calling you from East Los Angeles, KFI.
 
 [02:29:43] Art Bell:  
 East LA, okay.

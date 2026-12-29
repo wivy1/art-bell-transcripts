@@ -2144,7 +2144,13 @@ It's like you can feel what you must have felt.
 Yeah.
 
 [02:02:09] Art Bell:  
-All right. Here's the fax. Says congratulations to your guest, Pamela. If all of us on Earth could see that as a universe, we're all one, then we'd all be much better off. Unfortunately, with the simple prejudices we have here, we can expect humans to accept. How can we expect humans to accept any other species? That's from Wendy. It's from Wendy.
+All right. Here's the fax. Says congratulations to your guest, Pamela. If all of us on Earth could see that as a universe, we're all one, then we'd all be much better off. Unfortunately, with the simple prejudices we have here, we can expect humans to accept. How can we expect humans to accept any other species?
+
+[02:02:30] Pamela Stonebrooke:  
+It's true, isn't it?
+
+[02:02:31] Art Bell:  
+That's from Wendy. It's from Wendy.
 
 [02:02:32] Pamela Stonebrooke:  
 It's true, isn't it? Well, I always say that you know, Planet Earth is kind of like the rednecks of the galaxy. You know, we just have we're like bad children that are getting out of the playpen. You know. And I think that's probably why we had we've seen so much extraterrestrial intervention over the past 50 years because we are literally getting out of the cosmic playpen, and it won't be tolerated. You know, we're going to the bathroom in our backyard. You know.
@@ -2624,7 +2630,13 @@ Hey, no problem. I mean, that's what it's about.
 You know, my brothers and sisters just don't know any better, and that's okay. We're all heading the same to the same place. It's just a matter of how we get there, how much elegance we have.
 
 [02:20:19] Art Bell:  
-I wonder about that. Are we headed to the same place? Yeah, I think so.
+I wonder about that. Are we headed to the same place?
+
+[02:20:21] Pamela Stonebrooke:  
+Yeah, I think so.
+
+[02:20:22] Art Bell:  
+Really?
 
 [02:20:22] Pamela Stonebrooke:  
 I just think it's going to take a few people longer. I always say that abductees get on a bullet train to consciousness. You know,
@@ -2651,10 +2663,22 @@ Yes, Art. I'm on.
 Yes.
 
 [02:20:58] Caller 10 (Bill):  
-This is Bill from Vista, California. I'm Bill. Listening to KOGO.
+This is Bill from Vista, California.
+
+[02:21:01] Art Bell:  
+Hi, Bill.
+
+[02:21:01] Caller 10 (Bill):  
+Listening to you via KOGO.
 
 [02:21:04] Art Bell:  
-KOGO, of course. Diego. Yes, sir.
+KOGO, of course.
+
+[02:21:05] Caller 10 (Bill):  
+San Diego.
+
+[02:21:06] Art Bell:  
+Yes, sir.
 
 [02:21:06] Caller 10 (Bill):  
 And my question for Pam is, I had a really scary, similar experience, I think, and oh, and with all these things morphing into different things, some from a little silver ball in size into things like about 2 feet tall and 3 feet tall, and then these six footers that were had a skin that would be like a reptile, that but actually closer looking would be more like a weave and like a shirt, a body suit, like and that the eyes kind of looked like they were just kind of pasted on, like reptile or cat eyes, just kind of pasted on the outside of that.
@@ -2927,13 +2951,19 @@ Hi, my name is Javier from Porterville.
 Porterville, yes, sir.
 
 [02:29:49] Caller 14 (Javier):  
-You might know me. I sent you an email from Santa Cruz. Anyway, I had a UFO experience back in '72. Does this?
+You might know me. I sent you an email from Santa Cruz. Anyway, I had a UFO experience back in '72.
 
-[02:30:00] Art Bell:  
-Do you have a question for Pamela?
+[02:29:59] Art Bell:  
+Does this- do you have a question for Pamela?
 
 [02:30:01] Caller 14 (Javier):  
-Yes, I do. Okay. It's regarding the sex with the
+Yes, I do.
+
+[02:30:02] Art Bell:  
+Okay.
+
+[02:30:03] Caller 14 (Javier):  
+It's regarding the sex with the
 
 [02:30:07] Art Bell:  
 Yeah.
@@ -3242,10 +3272,10 @@ Okay.
 And all the fearless researchers out there.
 
 [02:37:43] Art Bell:  
-All right.
+All right. Good night.
 
 [02:37:45] Pamela Stonebrooke:  
-Good night. Good night.
+Good night.
 
 [02:37:46] Art Bell:  
 Well, that's it, folks. We are out of time. From the high desert that will answer. Good night, America.

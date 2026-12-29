@@ -610,10 +610,16 @@ Oh yes.
 And once it begins, you can make some predictions scientifically. You can say, well, I think another release in this area, and this, you know, you think certain things will happen, but you still don't know exactly when. You just know the mechanisms are there visibly to see what's going on, and then things let go. We had that kind of a pattern where I think last December it began. I think we talked about it last year, and I said, watch for solar activity first that I thought would occur in December.
 
 [01:28:20] Art Bell:  
-Yes. And we did have some massive flares.
+Yes.
+
+[01:28:20] Gordon-Michael Scallion:  
+And we did have some massive flares.
+
+[01:28:23] Art Bell:  
+Oh yes.
 
 [01:28:23] Gordon-Michael Scallion:  
-Oh yes. That was the start. That's what actually began it. When that thing happened, I said, all right, and then I looked and I didn't see those other screens any longer. I said, it's begun. So the official date for me was November, December of '97, when the unfoldment of this cycle really began.
+That was the start. That's what actually began it. When that thing happened, I said, all right, and then I looked and I didn't see those other screens any longer. I said, it's begun. So the official date for me was November, December of '97, when the unfoldment of this cycle really began.
 
 [01:28:45] Art Bell:  
 All right, here's a question for you that I don't know that I've ever asked you before. We're beginning to now get some pretty good scientific indications of what's going on. Now there has been no announcement, but at some point, do you think that our government will become aware? Certainly, they're looking at the sun carefully now. They're seeing these changes. They're seeing the weather changes, and they must privately concluding some things now, and I wonder if at any point you would imagine an official announcement from our government.

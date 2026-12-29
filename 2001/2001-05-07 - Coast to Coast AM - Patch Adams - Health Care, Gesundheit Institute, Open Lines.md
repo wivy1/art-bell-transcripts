@@ -1451,10 +1451,22 @@ Right, right. And I would say to you, lots of luck on selling that stock.
 Oh well, okay. Call it something else. Then call it. I mean, he would have an instant benefactor list. Every time he needed money, he could send out a quarterly form letter saying, "Look, we're trying to raise money for an X-ray machine. Can you please kick in ten bucks?"
 
 [01:49:37] Art Bell:  
-Yeah, all his donors. I can't say I'm an expert on raising money, but I maybe if you called it something else, I don't know. I'm not an expert in that area.
+Yeah, all his donors. I can't say I'm an expert on raising money, but I maybe if you called it something else, I don't know. I'm not an expert in that area. You think any-
 
 [01:49:47] Caller 5 (Jeff):  
-It's a thought. It's a thought. Yeah, people will buy a piece or something like that. Yeah, and he will get it if he wants to get it built. He's going to have to move. People are not going to kick in. It's going to take him forever to do it.
+Hey, it's a thought. It's a thought.
+
+[01:49:49] Art Bell:  
+Yeah.
+
+[01:49:49] Caller 5 (Jeff):  
+People will buy a piece of something like that.
+
+[01:49:51] Art Bell:  
+Yep.
+
+[01:49:52] Caller 5 (Jeff):  
+And he'll, he will get it if he wants to get it built. He's going to have to move. People are not going to kick in. It's going to take him forever to do it.
 
 [01:50:00] Art Bell:  
 Well, I'm I don't necessarily disagree with that. I mean, he is an idealist. Thank you. He's a very much of an idealist. But I think the world is we need more people like that. I grant you, he's an idealist, through and through. But you know, I support that. I really do. We interview people here who are definitely out on the edge, and Patch is definitely out on the edge. And I know that a lot of what he says rubs against a lot of grains, economic grains, capitalist grains, lots of grains. I understand, but I also understand the purity of his idealism. So I think the world would be better off if we had more people like him. Not worse off, much better off if we had more people like him. And you must admit, in the world we live in today, you don't hear very many people like Patch Adams, do you? So anyway, that's my take on it. West of the Rockies, you're on the air.
@@ -2347,8 +2359,14 @@ Can you ever put out his name? I mean, his number or something like that.
 [02:35:23] Art Bell:  
 Well, I can't really give you Whitley's number, but you can email him. He's got a website. So I'll get the information on. I'll get what I can on. Hopefully, you and your truck were lifted up and off the interstate because to imagine you barreling down the interstate at the speed you would have had to have gone to achieve the mileage you said you did in that period of time. East of the Rockies, you're on the air. Hello. Hello. Going once.
 
+[02:35:59] Caller 19 (Robert):  
+Art?
+
+[02:36:00] Art Bell:  
+Yes?
+
 [02:36:00] Caller 19 (Robert):  
-Yes. Oh, I'm sorry.
+Oh, I'm sorry.
 
 [02:36:01] Art Bell:  
 It's all right.
@@ -3533,7 +3551,13 @@ Yes,
 He predicts that as computers become more intelligent than people, they'll take over. Scary thing was that he sort of the quotes they had from him suggested that he thought it would be a good idea, and that that people like him would seduce the public into letting this happen. I don't know whether he'd be on your show or not.
 
 [03:27:37] Art Bell:  
-Really? Yeah, I'd certainly have him on. That sounds very interesting to me.
+Really?
+
+[03:27:38] Caller 35 (Jeff):  
+Yeah.
+
+[03:27:39] Art Bell:  
+Oh, I'd certainly have him on. That sounds very interesting to me.
 
 [03:27:42] Caller 35 (Jeff):  
 Carnegie Mellon was the institution. I didn't write down

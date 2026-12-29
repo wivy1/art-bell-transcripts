@@ -41,7 +41,13 @@ Well, I'm not sure about that one.
 It's ingrained in my brain. Anyway, welcome to the program. You are, I asked you this before the program. I'll ask you again. A futurist. Is it fair to categorize you as a futurist?
 
 [00:05:16] Barbara Marx Hubbard:  
-Yes, yes, that's right. You know, well, for me, futurism is just an awareness that what we do now affects the future. So you want to start thinking, what kind of future do you want, and what acts do you need now to get there? So it's a basic human consciousness, really.
+Yes, yes, that's right. You know, well, for me, futurism is just an awareness that what we do now affects the future. So you want to start thinking, what kind of future do you want, and what acts do you need now to get there?
+
+[00:05:31] Art Bell:  
+Mm-hmm.
+
+[00:05:32] Barbara Marx Hubbard:  
+So it's a basic human consciousness, really.
 
 [00:05:35] Art Bell:  
 Right, makes sense to me. So far, we're right on track. Now, you are basically optimistic. Is that correct?
@@ -323,7 +329,25 @@ I don't think I saw that.
 Doesn't matter. It was about John Wayne. He was flying across the Pacific Ocean. He was an airline pilot, one of the old piston-engine airplanes, right? Now, they had something called the point of no return, and that simply meant that you had traversed enough of the Pacific Ocean, and a little red light would come on on the panel, and it would tell you that you now no longer have enough fuel to return from whence you came. You must, no matter what happens, you must go forward, right? Because you have less than half of your fuel left. The point of no return, it's called. Now, when I look at present social trends and economic trends and environmental trends, I think that humanity's little red light came on some time ago, and now that doesn't mean that I think the end of the world is coming, but I think there is going to be a very drastic change. And beyond that, I'm not a prophet, so I wouldn't endeavor to say what that change is going to be. But I think that our point of no return has been passed.
 
 [00:32:33] Barbara Marx Hubbard:  
-Well, I agree with you, Art. There has to be one way or another a radical change. And either it will be violent, destructive, and it could lead to the extinction of the human species, or if we become what I call conscious of our evolutionary potential, it could be gentle, peaceful, and leading to an immeasurable future. And you see, it's so important what people think because if you think something's possible, you start to move in that direction. What I think is very dangerous is the idea that there is no hope, the idea that we're all inevitably going to go down, either economically or environmentally, because that cuts motivation to do anything about it. And I think that the way the mass media communicates the news, they're so much more sensitive to breakdown than breakthrough, that people are not equally aware of their options. That's all I'm saying. And I want to also make the point about the evolution of consciousness. There's a wonderful book, a kind of text that was written many years ago called Cosmic Consciousness by Dr. Bucke, B-U-C-K-E, and he points out that there was sentient consciousness with the cells. Then there was animal consciousness with multicellular life, and then there was self consciousness with humans.
+Well, I agree with you, Art. There has to be one way or another a radical change. And either it will be violent, destructive, and it could lead to the extinction of the human species, or if we become what I call conscious of our evolutionary potential, it could be gentle, peaceful, and leading to an immeasurable future. And you see, it's so important what people think because if you think something's possible, you start to move in that direction. What I think is very dangerous is the idea that there is no hope, the idea that we're all inevitably going to go down, either economically or environmentally,
+
+[00:33:15] Art Bell:  
+Mm-hmm.
+
+[00:33:15] Barbara Marx Hubbard:  
+because that cuts motivation
+
+[00:33:17] Art Bell:  
+Mm-hmm.
+
+[00:33:18] Barbara Marx Hubbard:  
+to do anything about it.
+
+[00:33:19] Art Bell:  
+Mm-hmm.
+
+[00:33:19] Barbara Marx Hubbard:  
+And I think that the way the mass media communicates the news, they're so much more sensitive to breakdown than breakthrough, that people are not equally aware of their options. That's all I'm saying. And I want to also make the point about the evolution of consciousness. There's a wonderful book, a kind of text that was written many years ago called Cosmic Consciousness by Dr. Bucke, B-U-C-K-E, and he points out that there was sentient consciousness with the cells. Then there was animal consciousness with multicellular life, and then there was self consciousness with humans.
 
 [00:33:56] Art Bell:  
 Yes.
@@ -383,7 +407,13 @@ You know why? Because I'm very excited. I call it vocational arousal.
 Vocational arousal.
 
 [00:38:03] Barbara Marx Hubbard:  
-I am experiencing vocational arousal, and I have coined a word for it. It's called suprasex.
+I am experiencing vocational arousal.
+
+[00:38:06] Art Bell:  
+Really?
+
+[00:38:06] Barbara Marx Hubbard:  
+And I have coined a word for it. It's called suprasex.
 
 [00:38:13] Art Bell:  
 Suprasex.

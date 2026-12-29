@@ -756,7 +756,13 @@ Well, again, I think that's where you can look to human nature as a check and ba
 Yeah, I thought probably Washington communicated at some point prior to the war to Baghdad that we might even use a nuclear weapon if we were faced with the actual use of something awful. You know, and so I mean, whatever it took to get the message through. But even at that, you would think, knowing what we know about the zealots and the maniacs who are running that country, that they would have used them. Nevertheless, at the last, once it was totally hopeless and the final doors were closing or getting blown in, I suppose more like, they would have used them right at the very end. But there wasn't even a hint of that. The whole thing is very curious, and it relates to what we're talking about, I guess, a little bit. I mean, you would hope that if somebody could hack atoms and do the worst, that they would be aware of the consequences and, for self-preservation reasons or whatever, not do it.
 
 [01:21:30] Wil McCarthy:  
-You would hope so, yes. And the real advantage that programmable matter has over these other technologies that we've discussed is that the effects are largely limited to the block of matter in question. You have something that's like a computer chip. You've got a block of silicon with little metal wires in it, and you can program it. You can change its internal electronic structure so that you change its apparent composition. But it can't blow up the world. It can't reproduce. It can't reach out and harm you in creative ways.
+You would hope so, yes. And the real advantage that programmable matter has over these other technologies that we've discussed is that the effects are largely limited to the block of matter in question. You have something that's like a computer chip. You've got a block of silicon with little metal wires in it.
+
+[01:21:47] Art Bell:  
+Right.
+
+[01:21:47] Wil McCarthy:  
+And you can program it. You can change its internal electronic structure so that you change its apparent composition. But it can't blow up the world. It can't reproduce. It can't reach out and harm you in creative ways.
 
 [01:22:03] Art Bell:  
 Or in the ways that nanotechnology conceivably could do, right?
@@ -1613,7 +1619,13 @@ We could produce it with the same kind of economies of scale that we produce com
 Really?
 
 [02:20:22] Wil McCarthy:  
-So in principle, they could be as cheap as computer chips. But when the transistor was first invented, it was a large, bulky, expensive device. That's true. It took quite a while before people figured out how to miniaturize it, how to put it in large numbers on a computer chip.
+So in principle, they could be as cheap as computer chips. But when the transistor was first invented, it was a large, bulky, expensive device.
+
+[02:20:31] Art Bell:  
+That's true.
+
+[02:20:31] Wil McCarthy:  
+It took quite a while before people figured out how to miniaturize it, how to put it in large numbers on a computer chip.
 
 [02:20:38] Art Bell:  
 But here's what I was saying earlier in the show. Not not really. I mean, from our perspective of humans who trudge around for seventy whatever years we get these days, and then we're gone. It's a long time. But if you look at the history of man, my God Almighty, from the beginning of computers till now, it's hardly a blink of an eye, my friend.

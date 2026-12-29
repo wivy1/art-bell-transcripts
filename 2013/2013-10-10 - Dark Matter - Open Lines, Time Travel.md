@@ -331,7 +331,13 @@ I would try to go back to 1963 and warn the president, John F. Kennedy, not to g
 You know, thank you very much. That's a good answer. Even, can you imagine trying to do that if you could? If you could go back, and you could warn President Kennedy that he was going to be shot in Dallas, think of how that would go. You'd go back with the sure knowledge that President Kennedy was going to be assassinated, the absolute knowledge that he was going to be assassinated, and you would run. I'm sure you'd tell the Secret Service. You'd try to get to the very president himself and say, "Mr. President, you're going to be shot." You go to Dallas, and you know where you'd end up. You'd end up in a Secret Service holding cell. This is the problem that I see with time travel. Now, perhaps you could go to the book repository and attempt to stop it that way. But if you went back and told the Secret Service, or tried to tell the president, warn him, whatever, as that lady said, you'd end up in a holding cell for sure. Dark Matter, you're on the air. Hello. Hello.
 
 [00:29:45] Caller 7 (Gus):  
-Hello. Hi. Hello.
+Hello.
+
+[00:29:47] Art Bell:  
+Hi.
+
+[00:29:49] Caller 7 (Gus):  
+Um, hello.
 
 [00:29:50] Art Bell:  
 Hello.
@@ -757,7 +763,13 @@ Yes.
 Do you when you hear the phrase "tasty Canadian"? Do you pound the table and get upset?
 
 [00:52:33] Caller 15 (Todd):  
-No. Okay. No. So, I. I. What. What do you mean by that?
+No.
+
+[00:52:35] Art Bell:  
+Okay.
+
+[00:52:35] Caller 15 (Todd):  
+No. So, I. I. What. What do you mean by that?
 
 [00:52:40] Art Bell:  
 Well, actually, it goes back a long, long way. To, we were joking about a war between Canada and the U.S. We were joking about aliens, and you know, we got to talking about who would be tasty, and I don't know, tasty Canadians came up somehow or another, and you know, I just was wondering if it was horribly offensive to you, or I mean, it's a sort of a lovable, kind of a lovable term.

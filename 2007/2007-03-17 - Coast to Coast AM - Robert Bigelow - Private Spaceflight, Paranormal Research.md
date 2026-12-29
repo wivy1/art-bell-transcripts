@@ -1201,7 +1201,7 @@ That's true. That is true for multiple reasons.
 Yes. All right, Anne in Walnut Creek, California. You're on with Robert.
 
 [02:23:57] Caller 3 (Anne):  
-I was afraid I was going to have to follow that because I wasn't going to be anywhere near as complimentary.
+Oh dear. I was afraid I was going to have to follow that because I wasn't going to be anywhere near as complimentary.
 
 [02:24:06] Art Bell:  
 Right.

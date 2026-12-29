@@ -776,7 +776,13 @@ Well, okay,
 They weren't complete. They were completed in 2500 BC under Chephren. I'll grant you that, but they were started actually, and that I will deal with in a. They were actually under the supervision of both extraterrestrials and time travelers. The pharaohs really had nothing to do with the building.
 
 [01:37:04] Art Bell:  
-All right, there's a lot of people on the line. Let's see if we can field a question or two before the bottom of the hour. First-time caller line. You're on the air with Dr. Bruce Goldberg. Hello. Hi. Hi. Where are you?
+All right, there's a lot of people on the line. Let's see if we can field a question or two before the bottom of the hour. First-time caller line. You're on the air with Dr. Bruce Goldberg. Hello.
+
+[01:37:14] Caller 1:  
+Hi.
+
+[01:37:15] Art Bell:  
+Hi. Where are you?
 
 [01:37:16] Caller 1:  
 I'm in Winnipeg right now.
@@ -806,13 +812,13 @@ Fire away.
 Like from an early age of two years old, my first conscious memories were actually being out of the body, like I'd actually see myself, right, from where I like where I've been positioned. Okay, but like throughout my life, I've been experiencing like a lot of spiritual things too. Like I've had spirits like visit me and take me places and show me things and help me with the solutions for these things.
 
 [01:37:50] Bruce Goldberg:  
-Well, I'm assuming these were not near-death experiences. You were just leaving your body, just actually projecting, so to speak.
+Well, I'm assuming these were not near-death experiences. You were just leaving your body, just astrally projecting, so to speak.
 
 [01:37:55] Caller 1:  
-Yes. Okay.
+Yes.
 
 [01:37:56] Bruce Goldberg:  
-Now, between the ages of two and five, are you familiar with the work of Professor Ian Stevenson from the University of Virginia?
+Okay. Now, between the ages of two and five, are you familiar with the work of Professor Ian Stevenson from the University of Virginia?
 
 [01:38:02] Caller 1:  
 No, but I could be.

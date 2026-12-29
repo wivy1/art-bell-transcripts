@@ -1009,7 +1009,13 @@ Hi, Bill. I was curious if you had ever heard about two UFOs that were? I'll try
 You're doing fine, sir.
 
 [01:04:35] Caller 6 (Tony):  
-Okay, that were spotted over Santa Barbara in like 19. It was 48 or something like that.
+Okay.
+
+[01:04:35] Art Bell:  
+Go ahead.
+
+[01:04:37] Caller 6 (Tony):  
+That were spotted over Santa Barbara in like nineteen, believe it was forty-eight or something like that.
 
 [01:04:45] Art Bell:  
 Would that be Santa Barbara in Florida?

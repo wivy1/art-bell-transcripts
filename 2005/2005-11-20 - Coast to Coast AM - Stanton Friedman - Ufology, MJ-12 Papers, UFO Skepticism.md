@@ -437,7 +437,13 @@ We operated jet engines on nuclear power in 1957.
 What would be the characteristics of a nuclear airplane? I mean,
 
 [00:57:21] Stanton Friedman:  
-Well, it would be big. That's one thing. It would be able to operate for a few thousand hours without refueling, so that you know you'd change crews, but you don't need to refuel the reactor.
+Well, it would be big. That's one thing. It would be able to operate for a few thousand hours without refueling.
+
+[00:57:29] Art Bell:  
+Huh.
+
+[00:57:30] Stanton Friedman:  
+So that you know you'd change crews, but you don't need to refuel the reactor.
 
 [00:57:34] Art Bell:  
 And so, just like submarines, they could go to the air and remain there for very long periods.

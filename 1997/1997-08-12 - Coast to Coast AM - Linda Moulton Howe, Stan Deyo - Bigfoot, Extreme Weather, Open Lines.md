@@ -1496,10 +1496,10 @@ You'd be one of those, huh?
 Might be one of us. All right, my friend.
 
 [01:47:43] Art Bell:  
-Thank you. Right, all the ships at sea. Somebody used to say, right? One night we ought to do that. We ought to just open a special line for ships at sea. That'd be fun, huh? West of the Rockies, you're on the air.
+Thank you. Right, all the ships at sea. Somebody used to say, right? One night we ought to do that. We ought to just open a special line for ships at sea. That'd be fun, huh? West of the Rockies, you're on the air. Hi.
 
-[01:47:57] Caller 16:  
-Hi. Hi, Art. I was wondering about the fidget guy. You know, if he's real, why didn't he go ahead in time to see what's going to happen to you?
+[01:47:59] Caller 16:  
+Hi, Art. I was wondering about the fidget guy. You know, if he's real, why didn't he go ahead in time to see what's going to happen to you?
 
 [01:48:04] Art Bell:  
 Oh, he's real. He's I mean, in the sense that I got emails from all over the world about fidgets. I guarantee you. Apparently my fidget will arrive later today, and you know I'm going to try it.

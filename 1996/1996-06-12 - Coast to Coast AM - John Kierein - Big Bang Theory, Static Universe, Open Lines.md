@@ -749,10 +749,10 @@ Just if you would please imagine that a model of the universe would include conc
 No, no, you misunderstand. I don't believe that everything is going away. I believe everything is static. That's not moving, but the light as it travels to us from these distant sources is losing energy to the intervening medium. I believe there are free electrons between galaxies that are picking up energy from distant galaxies, and the more distant galaxy loses more energy than the more nearby galaxy.
 
 [01:17:12] Caller 10:  
-Well, I
+Well, I can, I can-
 
 [01:17:13] John Kierein:  
-Can so I I don't don't think that they are expanding. The idea of the music of the spheres here you're talking about the old pre Copernican view of the universe, I guess, that you're bringing up.
+So I don't think that they are expanding. The idea of the music of the spheres here you're talking about the old pre Copernican view of the universe, I guess, that you're bringing up.
 
 [01:17:30] Caller 10:  
 Well, it's based on a personal experience I had, as far as a kind of an awareness, you might say, and it's way beyond what the time constraints of this program would allow to explain how I came at that conclusion. But I just wanted to know if, as far as from your standpoint, if a person could observe what you have determined exists in a static universe, if a person could observe that phenomenon or what you have determined exists in a static universe in a universe where it is expanding. Do you know what I'm saying?
@@ -1354,13 +1354,13 @@ Very. Extremely interesting. Yeah.
 Yeah. Anyway, what I wanted to talk about was the black churches, and this whole thing about Christianity and white separatism, and it's yeah, it just doesn't line up at all. In fact, if you look at a little bit of church history, especially in this country, probably the greatest spiritual movement of the 20th century was something called the Azusa Street Revival in Los Angeles, and it was started by a black man and a couple other people, and it was pretty tremendous, and the whole modern Pentecostal movement came out of that.
 
 [02:06:02] Art Bell:  
-Well, if you look at
+Well, if you look at-
 
 [02:06:04] Caller 21 (Russell):  
-Yeah,
+Spiritual movement.
 
 [02:06:05] Art Bell:  
-If you look at today's thank you violence, almost all of it is done either in the name of God, a God, a deity, the Constitution, whether it's done on the part of the government or the part of people who would protest and make loans and cash hot checks and all the rest of it. All of this is done by people who respectively wave religion and the Constitution in our face as they make their claims. Correct. Wildcard line, you're on the air. Hello.
+Yeah, if you look at today's, thank you, violence, almost all of it is done either in the name of God, a God, a deity, the Constitution, whether it's done on the part of the government or the part of people who would protest and make loans and cash hot checks and all the rest of it. All of this is done by people who respectively wave religion and the Constitution in our face as they make their claims. Correct. Wildcard line, you're on the air. Hello.
 
 [02:06:39] Caller 22 (Bill):  
 Hello, Art.

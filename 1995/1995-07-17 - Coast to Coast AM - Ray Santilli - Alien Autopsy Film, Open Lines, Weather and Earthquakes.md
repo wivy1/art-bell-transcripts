@@ -49,10 +49,10 @@ Okay, let us open the lines. Anything you want to talk about, fair game. Here ar
 Zenith, America's last TV maker, bought for $350 million by a Korean company. Goodbye, Zenith. East of the Rockies, you're on the air.
 
 [00:26:20] Caller 1:  
-Hi, Art.
+Hi, Art. How you doing?
 
 [00:26:22] Art Bell:  
-How you doing? I'm doing.
+I'm doing.
 
 [00:26:23] Caller 1:  
 Oh, good. Today on Chuck Harder, he had on a Captain Joyce Riley. She's a military nurse, and Peter, he's a researcher, and I didn't get his last name. And they're investigating the biological Gulf War syndrome. I'd like to see him as guests on your show, if possible. But from their interview, I just wonder, you know, are our troops being used as pawns? Are the people being used as pawns? Is this, you know, it's like for population control or something?
@@ -2784,10 +2784,10 @@ All right, let's do it. Wildcard line, you're on the air with Ray Santilli in Lo
 Excuse me?
 
 [02:35:31] Art Bell:  
-You're on the air with Ray Santilli in London, sir. Where are you calling from?
+You're on the air with Ray Santilli in London, sir. Where are you calling from? Hello?
 
-[02:35:36] Caller 34:  
-Hello? Hello? Let me turn my radio down.
+[02:35:37] Caller 34:  
+Hello? Let me turn my radio down.
 
 [02:35:39] Art Bell:  
 Turn it off, sir.
@@ -3097,10 +3097,7 @@ I mean, it's unbelievable.
 [02:51:17] Art Bell:  
 I know. Thank, thank you very much. See, that's a universal reaction. It's really, really interesting because the ufology community, the people deeply into this now for years, originally seemed to be very much in doubt. Thought, oh no, it's a fake, because these creatures did not seem to fit into the category that they had in mind. You know, the greys. Why isn't it a grey? Why isn't it a creature of light or a Nordic or one of the many, many that have been talked about? And it seemed, and and so their reaction was predictable.
 
-But when I saw the photos, I went, "Holy smokes!" Actually, that's not quite what I said, but you get the idea. East of the Rockies, you're on the air.
-
-[02:52:09] Art Bell:  
-Hi.
+But when I saw the photos, I went, "Holy smokes!" Actually, that's not quite what I said, but you get the idea. East of the Rockies, you're on the air. Hi.
 
 [02:52:10] Caller 40 (Kip):  
 Hi. This is Kip from Decatur, Alabama.

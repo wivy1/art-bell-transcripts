@@ -2796,7 +2796,13 @@ Okay.
 Yeah.
 
 [02:25:48] Art Bell:  
-Something else. Yes.
+So-
+
+[02:25:48] Caller 37:  
+Can I address something else?
+
+[02:25:49] Art Bell:  
+Yes.
 
 [02:25:50] Caller 37:  
 All right. The quickening.

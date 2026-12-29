@@ -101,7 +101,13 @@ No, I'm not talking about them. I'm talking about you.
 No, the doctors had them, and I was hurting so bad. Sometimes I didn't really care, but I'm staying. We are living in the greatest times ever.
 
 [00:13:33] Art Bell:  
-So, Dannion, the late news on you is all three of the aneurysms stopped bleeding. There are clots, but they're beginning to dissolve now, right?
+So, Dannion, the late news on you is all three of the aneurysms stopped bleeding.
+
+[00:13:39] Dannion Brinkley:  
+Mm-hmm.
+
+[00:13:40] Art Bell:  
+There are clots, but they're beginning to dissolve now, right?
 
 [00:13:44] Dannion Brinkley:  
 Well, two of them are, and then there's one that they have to worry about.
@@ -4268,7 +4274,13 @@ Right. No. What? Yeah. I understand that. I was just getting at during that one 
 Yeah. It's hard to say how much more of that there was, but yeah, probably about a minute.
 
 [03:05:58] Caller 36 (Mike):  
-About a minute. And during that time, you couldn't relay to the audience anything additionally as to what the caller was saying or about disasters or anything else. Did he give anything more specific, or could you hear anything in the background? I mean, was it like did someone run up to the phone and knock it out of his hand, or you know, could you tell?
+About a minute.
+
+[03:05:59] Mark Ehrman:  
+Mm-hmm.
+
+[03:06:00] Caller 36 (Mike):  
+And during that time, you couldn't relay to the audience anything additionally as to what the caller was saying or about disasters or anything else. Did he give anything more specific, or could you hear anything in the background? I mean, was it like did someone run up to the phone and knock it out of his hand, or you know, could you tell?
 
 [03:06:18] Mark Ehrman:  
 Well, it could. I actually thought it sounded something like that, or the phone dropping. It was hard to tell, and I think it got kind of more and more rambling toward the end, and more disconnected. But

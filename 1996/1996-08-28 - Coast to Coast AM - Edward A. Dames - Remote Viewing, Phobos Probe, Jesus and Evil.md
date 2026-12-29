@@ -464,10 +464,10 @@ We would subject it to further study. We're not going to put anything on. My com
 I understand you've got to maintain the reputation of the company because that is everything that you are, and so when you say something, you've got to be very certain of it. Would you care to comment on anything that you knew about beforehand, but were hesitant or not sure enough to announce publicly, and then did occur?
 
 [00:41:48] Edward A. Dames:  
-I think there would be one instance where that might be the case, and that was with regard to an event that was in the Four Corners area. Do you remember the hantavirus? Oh yes,
+I think there would be one instance where that might be the case, and that was with regard to an event that was in the Four Corners area. Do you remember the hantavirus problem?
 
-[00:42:02] Art Bell:  
-Oh of course.
+[00:42:01] Art Bell:  
+Oh yes. Oh, of course.
 
 [00:42:03] Edward A. Dames:  
 The Hanta virus. There was another problem that that aggravated the Hanta virus epidemic, and that was what was called an algal bloom. And my company picked up on the growth in the cisterns, particularly in the Navajo lands and in the pueblos along the Rio Grande. The cisterns were... had an overgrowth of blue-green algae. Blue-green algae produces an extremely deadly toxin. That toxin suppressed the immune systems of many people and led to aggravation of the toxicological insult by the hantavirus. We were pretty sure that this was going to and I did. I was on the phone with the Center for Disease Control and other agencies, but not quickly enough.
@@ -1376,10 +1376,10 @@ Okay.
 Don't have a Ouija board in your house, and do not allow your children to play with one.
 
 [01:50:18] Art Bell:  
-I'm not surprised with that. It is as
+I'm not surprised at that.
 
-[01:50:20] Edward A. Dames:  
-If you sent a searchlight up into a dark dimension, and the searchlight invite is like is like an open door to a lot of different things that you probably don't want affecting your loved ones and yourself. I would not have a Ouija board in my house.
+[01:50:19] Edward A. Dames:  
+It is as if you sent a searchlight up into a dark dimension, and the searchlight invite is like is like an open door to a lot of different things that you probably don't want affecting your loved ones and yourself. I would not have a Ouija board in my house.
 
 [01:50:37] Art Bell:  
 I'm not surprised at your answer. I'm really not surprised. Please ask the major if he or his firm has ever targeted either of the following: Art's Parts, those parts delivered to me, and I well know you have, or the near death experience. Now let's forget about Art's Parts for a moment, and what about the near-death experience?
@@ -1451,7 +1451,7 @@ We don't have timelines on that event. We know that it's beginning to happen now
 Interesting little item for you, Major. I and I remembered what you said when I heard this about oh, I don't know, two three weeks ago. There was a report that they had experienced 120-mile-per-hour winds in Arizona, and I don't recall in my lifetime, other than in a tornado or perhaps you know a major hurricane, 120 mile an hour winds. That just doesn't happen.
 
 [01:56:02] Edward A. Dames:  
-It hasn't happened.
+It hasn't happened, you mean.
 
 [01:56:05] Art Bell:  
 Well, actually, it has happened, but in my memory prior to that, it had not happened. There was a very great deal of damage in parts of Arizona, and it was due to 120 mile an hour winds, and when I heard that, I remembered what you said. Now, now somebody else writes: When the major was last on your show, you asked him what he saw regarding earth changes, earthquakes. There was a long pause before he answered. "Quote: Beyond all that, humans are more durable. We appear to undergo some changes." Then he expanded on the durability of future generations and stated, in terms of earth changes, only what my company stands by. In other words, high winds and other atmospheric, geological changes he previously discussed. It appeared to me from the major's long pause and comment regarding human durability that he was specifically sidestepping the earthquake question, Major.

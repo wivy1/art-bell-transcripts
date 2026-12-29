@@ -2284,7 +2284,13 @@ I had a liver transplant. What would happen to me?
 Good question.
 
 [01:47:40] Steven Gibbs:  
-Oh boy. I would imagine it would just restructure around your liver transplant. Then would it make you better? Should I say? Would it regrow the liver? I would imagine so. I would say it would rejuvenate everything. It would replace the liver transplant that you had with another one.
+Oh boy. I would imagine it would just restructure around your liver transplant then.
+
+[01:47:49] Caller 10 (Fred):  
+Would it make you better, or should I say, would it regrow the liver?
+
+[01:47:56] Steven Gibbs:  
+I would imagine so. I would say it would rejuvenate everything. It would replace the liver transplant that you had with another one.
 
 [01:48:09] Caller 10 (Fred):  
 Oh.
@@ -3043,7 +3049,13 @@ No, I just let's say I was part of the assembly team.
 The assembly team. All right.
 
 [02:38:07] Caller 22:  
-And that's about 5,000 people. So, but and what I was going to say, you know, the thing that gets me about these. you know, if we ever talk one on one, we could probably share some things with you sometime.
+And that's about 5,000 people. So...
+
+[02:38:10] Art Bell:  
+Uh-huh.
+
+[02:38:11] Caller 22:  
+But, and what I was going to say, you know, the thing that gets me about these. you know, if we ever talk one on one, we could probably share some things with you sometime.
 
 [02:38:21] Art Bell:  
 You could, you could violate.

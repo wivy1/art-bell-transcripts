@@ -748,7 +748,13 @@ Wow, this is incredible. Yes, my prediction is I listened to your show with Mr. 
 Oh, yes.
 
 [00:59:39] Caller 12:  
-And my prediction will be that Catholicism will be in resurgence, and especially with regard to Mary. And also, I have a recommended guest for you now that Father Malachi Martin is no longer with us, and that would be Father Benedict Groeschel. Now he has written many books, and
+And my prediction will be that Catholicism will be in resurgence, and especially with regard to Mary. And also, I have a recommended guest for you now that Father Malachi Martin is no longer with us.
+
+[00:59:55] Art Bell:  
+Uh-huh.
+
+[00:59:56] Caller 12:  
+And that would be Father Benedict Groeschel. Now he has written many books, and
 
 [01:00:04] Art Bell:  
 Just email me how to get hold of him. And you think he would be a really interesting guest?
@@ -1543,7 +1549,13 @@ Israel will find the Ark of the Covenant, and when they find it, because it's a 
 Really. If you were standing in front of the Ark of the Covenant, and you had an opportunity to open it, there it would be. All you would have to do would be to reach down and open it. Would you do that?
 
 [01:38:58] Caller 22 (Norm):  
-No, sir. What I would do is I'd go back to my Bible and look up Revelations, because I don't think it's my purpose to open up the Ark of the Covenant.
+No, sir. What I would do is I'd go back to my Bible and look up Revelations.
+
+[01:39:04] Art Bell:  
+Uh-huh.
+
+[01:39:05] Caller 22 (Norm):  
+Because I don't think it's my purpose to open up the Ark of the Covenant. It's for the Israelites.
 
 [01:39:10] Art Bell:  
 Well, well, you could look at it a different way. If you had an opportunity to somehow be right in front of it and it was there to be opened, then you might feel differently.
@@ -2068,7 +2080,19 @@ It's the passengers that we have now. They say that the flying public that they'
 Meaner.
 
 [02:11:22] Caller 30:  
-Meaner. I had a 92-year-old woman flying from Newark to Palm Beach last week, and I was speaking with her and assigning her bulkhead seats because she uses a walker.
+Meaner. I had a 92-year-old woman flying from Newark to Palm Beach last week.
+
+[02:11:28] Art Bell:  
+Yeah.
+
+[02:11:28] Caller 30:  
+And I was speaking with her.
+
+[02:11:30] Art Bell:  
+Yeah.
+
+[02:11:30] Caller 30:  
+And assigning her bulkhead seats because she uses a walker.
 
 [02:11:34] Art Bell:  
 Right.
@@ -2713,7 +2737,19 @@ Well, if we look back in history, we will realize that when the Third World War 
 Yeah, you already said that, but you didn't explain it.
 
 [02:39:00] Caller 38 (Blue Moon Rising):  
-Well, the United States and Russia became friends, and that left the only other semi-big superpower all alone. And China will begin their march to become the one ruling country in the globe. And
+Well, the United States and Russia became friends.
+
+[02:39:05] Art Bell:  
+Yes.
+
+[02:39:05] Caller 38 (Blue Moon Rising):  
+And that left the only other semi-big superpower
+
+[02:39:11] Art Bell:  
+China.
+
+[02:39:11] Caller 38 (Blue Moon Rising):  
+all alone. And China will begin their march to become the one ruling country in the globe. And
 
 [02:39:24] Art Bell:  
 Well, you know, I don't know about that. I think China is going to become the ruler of Asia. I think there's a very substantial possibility that China is going to become to Asia what we are to the Americas, to a few select countries are to Europe. Certainly, that process is underway right now. But as far as China taking over the whole world, I don't think so. But nevertheless, we'll record it. First-time caller line, you're on the air.

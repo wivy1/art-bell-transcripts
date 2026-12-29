@@ -938,7 +938,13 @@ We sure did.
 But you know, for instance, if you, I would not be comfortable with the Iranians having a nuclear weapon and making that same and thinking we could make that same calculus. That's too many variables and it's too unpredictable.
 
 [02:39:57] Art Bell:  
-They recently have sort of changed their tune and they've been actually saying friendly things lately to us by, believe it or not, tweeting us, social ways. And so, do you think that that is all kind of a stall while they continue to work as hard as they can?
+They recently have sort of changed their tune and they've been actually saying friendly things lately to us by, believe it or not, tweeting us, in other
+
+[02:40:13] Charles Faddis:  
+Right.
+
+[02:40:14] Art Bell:  
+Social ways. And so, do you think that that is all kind of a stall while they continue to work as hard as they can?
 
 [02:40:25] Charles Faddis:  
 Yes. Yeah. That there's this is all nonsense and none of it means anything other than a tactical maneuver. It does not change their objective. Their objective is not necessarily at this stage to make the decision to finally finish assembling the bomb, but to definitely be in a position where they have all the pieces and they can assemble it very, very, very quickly to have what the Israelis call a virtual bomb, so close that they can effectively jump across that threshold at a moment's notice. And every other decision is tactical. So if they need to, if they can speed up in that process at certain times, they will run. And if people are really watching them and threatening them, and they need to put down their tools for a moment and make soothing noises until people stop leaning on them. Then they'll do that. But none of it changes the fact that in the end, they their intention remains precisely the same. They haven't changed anything.

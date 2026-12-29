@@ -1944,7 +1944,7 @@ I'm in Denver, Colorado. We listen on KHOW. 630 on the AM dial.
 Yes, sir.
 
 [02:01:09] Caller 8:  
-I'm a layman, but I'm a hieroglyphics encoder by hobby and passion, and I've been doing it for 11 years now. And I've discovered something really remarkable that seems to be fitting with this Pegasus thing. I've broken a code, and it has its roots in the figure 666. And I'm not-
+I'm a layman, but I'm a hieroglyphics encoder by hobby and passion, and I've been doing it for 11 years now. And I've discovered something really remarkable that seems to be fitting with this Pegasus thing. I've broken a code, a hieroglyphics code, and it's, it has its roots in the figure 666. And I'm not-
 
 [02:01:39] Richard C. Hoagland:  
 Why am I not surprised?
@@ -2277,7 +2277,13 @@ You know, I don't remember. I'd have to go back and look at the videos.
 I believe it was, and that that payload carried plutonium.
 
 [02:24:45] Richard C. Hoagland:  
-Oh no, it did not carry plutonium. Art actually had me check that out, and we know that that was not an accurate report. It did blow up. The spacecraft indeed blew up, but it was not carrying plutonium.
+Oh no, it did not carry plutonium. Art actually had me check that out, and we know that that was not an accurate report.
+
+[02:24:54] Art Bell:  
+It did blow up. The spacecraft indeed blew up.
+
+[02:24:56] Richard C. Hoagland:  
+Blew up, but it was not carrying plutonium.
 
 [02:25:00] Art Bell:  
 Thank God. West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
@@ -2331,7 +2337,7 @@ Out of New Mexico. Being in Chandler, kind of curious. Was there any more inform
 There is, and I'm deliberately holding it back. I'm hoping that someone will call in tonight with more specifics that we can use that to check and test against.
 
 [02:26:51] Caller 15 (Don):  
-Okay, because I had missed part of that conversation.
+Okay, because I had missed part of that conversation there at that time.
 
 [02:26:54] Richard C. Hoagland:  
 I can report one important thing. Art, we had a team take a light aircraft and fly over the site yesterday with video cameras.

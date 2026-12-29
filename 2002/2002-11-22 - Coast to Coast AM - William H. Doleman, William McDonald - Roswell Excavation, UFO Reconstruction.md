@@ -653,7 +653,13 @@ What happened?
 Yeah. Do you recall getting a look at any of these unidentifiables?
 
 [00:54:43] William H. Doleman:  
-Very few of them, and the reason for that was there were a number of reasons for that. One, I didn't have the time. I was running around like a headless chicken, running an operation that involves eight volunteers, a camera crew from California, VIPs from the Sci Fi Channel, visitations from BLM archaeologists and other folks, the caterer, et cetera, et cetera, et cetera. Two, anything that might be that, I pretty much wanted it to just go in a bag, and we weren't going to talk about it anymore.
+Very few of them, and the reason for that was there were a number of reasons for that. One, I didn't have the time. I was running around like a headless chicken, running an operation that involves eight volunteers, a camera crew from California,
+
+[00:54:58] Art Bell:  
+Sure.
+
+[00:54:58] William H. Doleman:  
+VIPs from the Sci Fi Channel, visitations from BLM archaeologists and other folks, the caterer, et cetera, et cetera, et cetera. Two, anything that might be that, I pretty much wanted it to just go in a bag, and we weren't going to talk about it anymore.
 
 [00:55:15] Art Bell:  
 I see,

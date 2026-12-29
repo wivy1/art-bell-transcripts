@@ -116,7 +116,13 @@ That's right. Then slowly he ventured out from there, and now his new home is be
 I couldn't have a water bed.
 
 [00:09:37] Art Bell:  
-Now this cat is bonded to me, Teresa. And when I say bonded to me, I really mean that. If anybody else comes in this house, anybody, like a shot, he's gone. Now I passed by the part where he bloodied my hand and sent me to the hospital. He doesn't do that anymore, and I can pick him up. And we have bonded. I have bonded with this animal. But anybody else, anybody else, and he will be behind that bed, like an orange flash, and doesn't want anything to do with him. This is a wild feral animal, but he has bonded with me, and I guess you're telling me that's what can occur with the wolf.
+Now this cat is bonded to me, Teresa.
+
+[00:09:43] Teresa Martino:  
+Mm-hmm.
+
+[00:09:44] Art Bell:  
+And when I say bonded to me, I really mean that. If anybody else comes in this house, anybody, like a shot, he's gone. Now I passed by the part where he bloodied my hand and sent me to the hospital. He doesn't do that anymore, and I can pick him up. And we have bonded. I have bonded with this animal. But anybody else, anybody else, and he will be behind that bed, like an orange flash, and doesn't want anything to do with him. This is a wild feral animal, but he has bonded with me, and I guess you're telling me that's what can occur with the wolf.
 
 [00:10:22] Teresa Martino:  
 That's what happens with the wolf. Yeah. And I have a wolf den under my house. I have a wolf den. A 15-foot wolf den. Yeah, the wolves dug a big tunnel and then a den at the end of it, and they go down in there. And I've crawled down in there too. It's really cool. Except one time it collapsed and I was standing over the top of it during after a really heavy rain, and I kind of went through the top of the wolf den into the kind of chamber wolf kind of room underneath.
@@ -1379,7 +1385,13 @@ We tried to get him out of Peru, folks, and he would not budge.
 By the way, and that is quite an announcement. Yeah, we'll be there electronically. I think it's my best place, Richard. I would love to come down, but I am best suited to be here and to interface between what you're doing and the audience.
 
 [01:33:09] Richard C. Hoagland:  
-Well, what we're going to be able to do is an electronic Donahue kind of thing, because through your good offices, we can have the country participate and ask questions of our panelists. We can in turn have reaction from the floor of people who've seen the whole data presentation, so that they can get, you know, your audience, your radio audience, get a feel for what people are thinking and feeling and reacting to what we're going to lay out for them. And we're going to also have some other surprises. For instance, I have figured out that because of the brilliance of Scotty Rowland, Keith Rowland, and this device called the webcam, we can have you in Phoenix as well.
+Well, what we're going to be able to do is an electronic Donahue kind of thing,
+
+[01:33:13] Art Bell:  
+Sure.
+
+[01:33:14] Richard C. Hoagland:  
+because through your good offices, we can have the country participate and ask questions of our panelists. We can in turn have reaction from the floor of people who've seen the whole data presentation, so that they can get, you know, your audience, your radio audience, get a feel for what people are thinking and feeling and reacting to what we're going to lay out for them. And we're going to also have some other surprises. For instance, I have figured out that because of the brilliance of Scotty Rowland, Keith Rowland, and this device called the webcam, we can have you in Phoenix as well.
 
 [01:33:50] Art Bell:  
 Well, that's true.
@@ -1646,7 +1658,13 @@ What do you mean by that, please?
 Well, the room leading off Gantenbrink's, through Robert Bauval, at least in his work, demonstrated the math that correlated this particular shaft off the Queen's Chamber to point directly to Sirius as it would cross the noon meridian on the south side of the Great Pyramid, or the gateway into the Orion constellation.
 
 [01:54:39] Richard C. Hoagland:  
-Let me stop you there, Larry. In the Egyptian text, there is a profound connection. Over and over again between the pharaonic Egyptian model, the guy at the top of the pyramid, the pharaoh, and the stars of the Orion complex, and Sirius as Isis, the chief consort of Osiris Orion, the pharaoh in the sky, was a key component of this mythology. And so what Bauval has been looking at for many years, and Badawy and Virginia Trimble began looking at years before, back in 1965, was that the alignment of these shafts as they strike up toward the exterior of the pyramid from deep inside, in fact, was not at random that these shafts aimed at key stars in the belt of Orion, and the lower shaft, the one coming up from the queen's chamber, was suspected to be aimed towards Sirius, as Sirius would rise and set. The pyramid would aim like almost like a rifle sight. Exactly. And if the shaft were open, you could stand at the bottom and look up the shaft and see Sirius. But of course, it's not open. There's what maybe 100, 200 feet of solid limestone masonry between the end of that shaft, that little door, and the exterior of the pyramid, and the bottom of the shaft.
+Let me stop you there, Larry. In the Egyptian text, there is a profound connection. Over and over again between the pharaonic Egyptian model, the guy at the top of the pyramid, the pharaoh, and the stars of the Orion complex, and Sirius as Isis, the chief consort of Osiris Orion, the pharaoh in the sky, was a key component of this mythology. And so what Bauval has been looking at for many years, and Badawy and Virginia Trimble began looking at years before, back in 1965, was that the alignment of these shafts as they strike up toward the exterior of the pyramid from deep inside, in fact, was not at random that these shafts aimed at key stars in the belt of Orion, and the lower shaft, the one coming up from the queen's chamber, was suspected to be aimed towards Sirius, as Sirius would rise and set. The pyramid would aim like almost like a rifle sight.
+
+[01:55:52] Art Bell:  
+Exactly.
+
+[01:55:52] Richard C. Hoagland:  
+And if the shaft were open, you could stand at the bottom and look up the shaft and see Sirius. But of course, it's not open. There's what maybe 100, 200 feet of solid limestone masonry between the end of that shaft, that little door, and the exterior of the pyramid, and the bottom of the shaft.
 
 [01:56:13] Art Bell:  
 How big is that shaft?
@@ -2330,16 +2348,16 @@ So in other words, you got the interview this time that you were unable to get l
 Well, the last time I really didn't think I needed it, but Richard seemed to think. See, I'm not a reporter in any sense, so I'm not trained in that level. What Richard was seeing is something that I didn't.
 
 [02:46:07] Art Bell:  
-Well, sure. In other words, you thought it would be okay to come back and tell Richard what the guard had said, right?
+Well, sure. In other words, you thought it would be okay to come back and tell Richard what the guard had said.
 
 [02:46:11] Larry Hunter:  
-Or that that he was that that references to that he was there, not that I ever talked to him. And Richard said, "No, we've really got to have something concrete before we can go public."
+Right. Or that that he was that that references to that he was there, not that I ever talked to him.
 
-[02:46:21] Art Bell:  
-I understand that. Right.
+[02:46:17] Art Bell:  
+And Richard said, "No, we've really got to have something concrete before we can go public." I understand that.
 
 [02:46:22] Larry Hunter:  
-That was two of the new items that he put on this agenda. That I had my own research going on, and I'm doing other things that also at a later time, if we have the time, I'd like to share with you, Art, and your listeners the research that I've been doing over about an 18 year
+Right. That was two of the new items that he put on this agenda. That I had my own research going on, and I'm doing other things that also at a later time, if we have the time, I'd like to share with you, Art, and your listeners the research that I've been doing over about an 18 year
 
 [02:46:39] Art Bell:  
 Period. Okay, we will get to that. Let me ask you this: the confrontation that will occur or is occurring this morning between the general, the police, and Zahi Hawass. If it turns out that that Zahi has been doing this without legitimate authority, what will happen?

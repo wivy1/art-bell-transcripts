@@ -2129,10 +2129,16 @@ Yeah, this is something I've been wanting to say. That's really damning. I mean,
 I think it's damning to both sides. In other words, if they come up with something that would be impeachable, they wouldn't use it. That's damning.
 
 [02:37:10] Caller 20 (Todd):  
-That is-
+That is, 'cause I mean-
 
 [02:37:10] Art Bell:  
-Because if if there's something that's impeachable, then he ought not be in there. Right. That's damning. But either way, the whole system is totally-
+If they- if they- if there's something that's impeachable, then he ought not be in there.
+
+[02:37:14] Caller 20 (Todd):  
+Right.
+
+[02:37:14] Art Bell:  
+That's damning. But either way, the whole system is totally-
 
 [02:37:19] Caller 20 (Todd):  
 They're listening to too many polls because they think it's a dead heat.
@@ -2898,7 +2904,13 @@ They came to get mine. They don't have yours yet.
 No.
 
 [03:22:02] Art Bell:  
-Really? No. Well, the two guys (they're in suits, you know, dark, dark suits) and they are the Waco Tape Collection Committee.
+Really?
+
+[03:22:03] Caller 34:  
+No.
+
+[03:22:03] Art Bell:  
+Well, the two guys (they're in suits, you know, dark, dark suits) and they are the Waco Tape Collection Committee.
 
 [03:22:10] Caller 34:  
 Seriously.

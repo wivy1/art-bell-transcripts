@@ -128,7 +128,13 @@ So to speak, yeah.
 Yeah. No, it's the field, and many strange things will occur, and people, I believe, will begin to act very erratically. Now they talk about birds and migratory patterns and other animals being confused. Do you honestly believe that we are not affected by you know the magnetic field? Of course we are. Of course we are. And if that were to flip, would people begin? And even as the you know thousands of years or less process is underway, would people begin to react differently? Oh yes, indeed. I believe so. West of the Rockies, you're on the air. Hello.
 
 [00:27:28] Caller 3:  
-Hello. Hi. Hi. Thanks for having me on, Art.
+Hello.
+
+[00:27:28] Art Bell:  
+Hi.
+
+[00:27:29] Caller 3:  
+Hi. Thanks for having me on, Art.
 
 [00:27:30] Art Bell:  
 Sure.
@@ -305,7 +311,13 @@ Oh man, what a story! Well, isn't that-
 I know. Hey, after she told me that, I mean, that's my mother. I believe her.
 
 [00:36:31] Art Bell:  
-Yeah, oh, I believe her too. I absolutely believe her too. The thing is, though, what are we to believe about these experiences? Are we to believe that? Well, what do the scientists tell us? They tell us that in the death experience, our brain begins to release, for its own protection and yours, some sort of endorphins, some sort of natural dope, as it were, to shelter you against the dying experience. So the scientists would tell you that that chemical response, and other scientists will say, well, you know, the brain dying from the outside in is going to be centered on the light in the middle, and all the rest of that. That's one side, and then there is the kind of story this man just told about what happens to thousands and thousands and thousands of people who get right on death's door-they have a story to tell, and it's very similar. So, which is it? East of the Rockies, you're on the air. Hello. Hello. Yes. My gosh. What are you calling from?
+Yeah, oh, I believe her too. I absolutely believe her too. The thing is, though, what are we to believe about these experiences? Are we to believe that? Well, what do the scientists tell us? They tell us that in the death experience, our brain begins to release, for its own protection and yours, some sort of endorphins, some sort of natural dope, as it were, to shelter you against the dying experience. So the scientists would tell you that that chemical response, and other scientists will say, well, you know, the brain dying from the outside in is going to be centered on the light in the middle, and all the rest of that. That's one side, and then there is the kind of story this man just told about what happens to thousands and thousands and thousands of people who get right on death's door-they have a story to tell, and it's very similar. So, which is it? East of the Rockies, you're on the air. Hello.
+
+[00:37:38] Caller 5:  
+Hello, Art.
+
+[00:37:39] Art Bell:  
+Yes. My gosh. What are you calling from?
 
 [00:37:43] Caller 5:  
 I'm calling from a cell phone, but we're getting bad reception tonight, it looks like.
@@ -860,10 +872,10 @@ The celestial agency, if you would.
 Yeah, back to the UFOs for a second. Is it possible to state that the majority of them, or no, even some of them, are indeed piloted by or directed by alien, as we understand that word, alien intelligence?
 
 [01:15:41] Edward A. Dames:  
-I, with, beyond doubt, beyond any doubt that I or my colleagues have,
+I, with, beyond doubt, beyond any doubt that I or my colleagues have, yes.
 
-[01:15:50] Art Bell:  
-Yes. Okay. The crop circles are the crop circles. The doings of those same beings are they the doings of UFOs? How do? What are crop circles?
+[01:15:52] Art Bell:  
+Okay. The crop circles, are the crop circles the doings of those same beings? Are they the doings of UFOs? How do- What are crop circles?
 
 [01:16:06] Edward A. Dames:  
 That they are produced by an alien agency for all intents and purposes, the ones that we've talked about on your show for the last seven and a half years. They are produced by an other than human agency.
@@ -953,10 +965,16 @@ All right. How much time between the shot over the bow and the kill shot? An obv
 I'm afraid that the shot across the bow, which occurred on November 3rd of last year, is pretty darn close to a kill shot. A kill shot, which is a series of very large solar flares, probably at the beginning of 2005. On your last show and in the Killshot DVD, I mentioned that the chief signal, big red flag, the real harbinger of disaster and catastrophe on the Earth, where many, many, many, many things go wrong, we're overcome by events and people die, is when a space shuttle is forced down to the deck by a meteor shower.
 
 [01:22:46] Art Bell:  
-Oh, I remember that. Yeah. Yeah.
+Oh, I remember that. Yes.
+
+[01:22:47] Edward A. Dames:  
+Yeah.
+
+[01:22:48] Art Bell:  
+Yes.
 
 [01:22:48] Edward A. Dames:  
-Yes. And the space shuttles are not flying until 2005. They were supposed to fly at the end of this year, but it's been postponed. I think STS-116 or something like that goes up scheduled for March. But we know that when we see that and the sun is covered with sunspots, it looks like it has the measles, and all kinds of meteors are coming down to the deck, so much so that the space shuttles cannot fly. That's when you need to be looking at wherever you need to go. Where you need to go is outlined again in the Killshot DVD, and that is generally speaking in areas that are demarcated by historically demarcated by crop circles.
+And the space shuttles are not flying until 2005. They were supposed to fly at the end of this year, but it's been postponed. I think STS-116 or something like that goes up scheduled for March. But we know that when we see that and the sun is covered with sunspots, it looks like it has the measles, and all kinds of meteors are coming down to the deck, so much so that the space shuttles cannot fly. That's when you need to be looking at wherever you need to go. Where you need to go is outlined again in the Killshot DVD, and that is generally speaking in areas that are demarcated by historically demarcated by crop circles.
 
 [01:23:30] Art Bell:  
 Well, Great Britain, other parts of Europe, much more so than this country, for example.
@@ -1085,10 +1103,10 @@ I don't know how can there not be a linkage, Ed? It's the most powerful force.
 It's counterintuitive, and yet unless you see, unless you know scientifically, unless you can describe the actual dynamics mathematically and scientifically, it remains counterintuitive.
 
 [01:35:22] Art Bell:  
-I wonder. I wonder, Ed. Have you looked at this pole reversal thing? You know. Yes.
+I wonder. I wonder, Ed. Have you looked at this pole reversal thing? You know.
 
-[01:35:29] Edward A. Dames:  
-Yes, I've looked at the magnetic pole reversal thing. I've also looked at the migration.
+[01:35:28] Edward A. Dames:  
+Yes. Yes, I've looked at the magnetic pole reversal thing. I've also looked at the migration.
 
 [01:35:32] Art Bell:  
 Oh, okay. I want to talk about that. I mean, the birds are affected. I believe that men, that mankind, is also affected by our magnetic field. How could we not be?

@@ -2249,10 +2249,10 @@ So then, Christians should not necessarily cower down.
 Oh no! Oh No! No! No! No! No! No! Baptizing them in the name of the Father, the Son, and the Holy Spirit.
 
 [02:20:57] Art Bell:  
-All right. West of the Rockies, you're on the air with Dr. Martin. Hello. Good morning.
+All right. West of the Rockies, you're on the air with Dr. Martin. Hello.
 
-[02:21:02] Caller 4 (Tim):  
-This is Tim in San Diego.
+[02:21:01] Caller 4 (Tim):  
+Good morning. This is Tim in San Diego.
 
 [02:21:03] Art Bell:  
 Hi, Tim.

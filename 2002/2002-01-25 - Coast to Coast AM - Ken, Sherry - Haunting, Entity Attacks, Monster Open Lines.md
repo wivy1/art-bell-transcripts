@@ -2354,7 +2354,13 @@ No, but I had other phenomenon happen in the same house to where it just we even
 Uh huh. Well, it did it for me. Thank you very much. I can only imagine. Of course, everything I own has antennas growing from it, you know my house, my all my cars and the RV. Oh, the RV has a lot of antennas growing from it. And if anything were crunching on my roof, I would react exactly as he did. Maybe. Wildcard line, you're on the air. Hello.
 
 [02:00:17] Caller 10 (David):  
-Hello, Art. Yes, sir. This is David, WGE 1360, Green Bay.
+Hello, Art.
+
+[02:00:18] Art Bell:  
+Yes, hi.
+
+[02:00:18] Caller 10 (David):  
+This is David, WGE 1360, Green Bay.
 
 [02:00:21] Art Bell:  
 Yes, sir.
@@ -2566,19 +2572,19 @@ About 50 miles north of Tokyo.
 Okay.
 
 [02:16:03] Caller 12 (Dave):  
-And so it was in the middle. We had our house in the middle of a probably 100 acres of rice paddies. And this track, this double track, ran right through the rice paddies. Nobody, nobody. You never see anybody walking along the tracks. It's just it's just impossible. One day, my mom said, "Dave, go and buy some a dozen eggs at this old farmer's house across the tracks." So I jump on my bike. I pass over the track. I buy my dozen eggs. I'm coming back, and there's this long train. That's I'm coming up probably about 100 feet to the tracks, and I'm timing it. You know, when you're a kid, you're I'm about eight years old. You know, you like to take stupid chances. So I see the caboose coming around. So and this thing's going maybe 65, 70 miles an hour, just chugging and going. And I'm saying, okay, I'm going to see how fast and how close I can get to that caboose. It's a two-lane railroad track,
+And so it was in the middle. We had our house in the middle of a probably 100 acres of rice paddies. And this track, this double track, ran right through the rice paddies. Nobody, nobody. You never see anybody walking along the tracks. It's just it's just impossible. One day, my mom said, "Dave, go and buy some a dozen eggs at this old farmer's house across the tracks." So I jump on my bike. I pass over the track. I buy my dozen eggs. I'm coming back, and there's this long train. That's I'm coming up probably about 100 feet to the tracks, and I'm timing it. You know, when you're a kid, you're I'm about eight years old. You know, you like to take stupid chances. So I see the caboose coming around. So and this thing's going maybe 65, 70 miles an hour, just chugging and going. And I'm saying, okay, I'm going to see how fast and how close I can get to that caboose. It's a two-lane railroad track, okay?
 
 [02:17:09] Art Bell:  
-Okay? Right.
+Right.
 
 [02:17:09] Caller 12 (Dave):  
 One going one way, one going the other, and there's only about 10 feet, 15 feet at the max separating the two.
 
 [02:17:16] Art Bell:  
-So,
+Uh-huh.
 
-[02:17:17] Caller 12 (Dave):  
-This thing, I'm going up to it, and the train is going to my right, toward my right. I see the caboose coming. I'm timing myself. Okay, I'm going to get this sucker. I'm going to go right. I'm going to, I'm going to kiss this caboose right on the side, and I'm timing that. I'm coming up to that big thing, and I'm going. I'm going. I must be going 15, 20 miles an hour in my, in my, you know, it's-
+[02:17:16] Caller 12 (Dave):  
+So, this thing, I'm going up to it, and the train is going to my right, toward my right. I see the caboose coming. I'm timing myself. Okay, I'm going to get this sucker. I'm going to go right. I'm going to, I'm going to kiss this caboose right on the side, and I'm timing that. I'm coming up to that big thing, and I'm going. I'm going. I must be going 15, 20 miles an hour in my, in my, you know, it's-
 
 [02:17:36] Art Bell:  
 Oh, you're doing-
@@ -3217,7 +3223,13 @@ I sure do.
 And so I asked a few people about it, and most people seemed to think that I had seen some kind of demon.
 
 [02:48:45] Art Bell:  
-You may have seen a demon. I don't know. You may have seen just the classic shadow person. It may be that shadow persons are demons. I wish I had the answers. West for the Rockies, you're on air. Hi. Hi. Turn your radio off for us, please.
+You may have seen a demon. I don't know. You may have seen just the classic shadow person. It may be that shadow persons are demons. I wish I had the answers. West of the Rockies, you're on the air.
+
+[02:49:01] Caller 19:  
+Hi.
+
+[02:49:02] Art Bell:  
+Hi. Turn your radio off for us, please.
 
 [02:49:04] Caller 19:  
 Okay.

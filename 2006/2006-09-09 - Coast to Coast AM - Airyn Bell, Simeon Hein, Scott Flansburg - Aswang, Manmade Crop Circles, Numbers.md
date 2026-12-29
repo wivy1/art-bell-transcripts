@@ -1147,13 +1147,19 @@ All right, Mr. Man, hold it right there. We're at the top of the hour. When we c
 That's so beautiful to hear. I hope every company in America will use that so that all our paychecks fall on a regular day. Everybody would know what day they're supposed to go to work. It would make life so much easier.
 
 [02:01:13] Art Bell:  
-Okay, let's go to the lines and see what's out there. First-time caller line, you're on the air with the Human Calculator, Scott Flansburg.
+Okay, let's go to the lines and see what's out there. First-time caller line, you're on the air with the Human Calculator, Scott Flansburg. Hi.
+
+[02:01:21] Scott Flansburg:  
+Hi.
 
 [02:01:21] Caller 9:  
-Hi. Hey, how are you all this morning?
+Hey, how are y'all this morning?
+
+[02:01:24] Art Bell:  
+Okay.
 
 [02:01:24] Scott Flansburg:  
-Okay.
+Good.
 
 [02:01:25] Caller 9:  
 Good. What I was calling about is he's talking about these numbers in the Bible. I thought the numeric system was in my concordance, but it's not. Do you happen to have a website where I can find these numbers so I can search out like that?

@@ -1675,7 +1675,19 @@ $2,500, and this bill will give you up to $150,000. Art, you want to-
 All right, and do you think this bill could pass by a veto-proof margin?
 
 [01:49:36] Howard Bloom:  
-Ah, well, see. Now you're implying, and you may well be right, that the guys from Bechtel and Brown and Root and whatever the name is of Dick Cheney, who just shot somebody's, Dick Cheney's company Halliburton, and all of these companies that are invested in nuclear plants in particular and in oil, that all of them might want to stop this. I don't know. I really don't know. Art.
+Ah, well, see. Now you're implying, and you may well be right, that the guys from Bechtel and Brown and Root and whatever the name is of Dick Cheney, who just shot somebody's, Dick Cheney's company Halliburton, and all of these companies that are invested in nuclear
+
+[01:50:00] Art Bell:  
+Mm-hmm.
+
+[01:50:01] Howard Bloom:  
+plants in particular and in oil, that all of them might want to stop this.
+
+[01:50:05] Art Bell:  
+No.
+
+[01:50:05] Howard Bloom:  
+I don't know. I really don't know. Art.
 
 [01:50:07] Art Bell:  
 Well, yes, you do.
@@ -1885,7 +1897,13 @@ It's money, and it's idealism because as I said, it's a tidal wave. There are hu
 I'm aware of it.
 
 [02:00:56] Howard Bloom:  
-Okay, Bill Gates has put $40 million into biofuels. Arnold Schwarzenegger has put a bill in front of the Californian legislators that calls for a switch to biofuels. The as I said, there are 73 countries - companies that are already producing biofuels in the United States. There are companies like Changing World Technologies that has a pilot plant in Philadelphia that's making these things from garbage. It has another pilot plant in Carthage, Missouri.
+Okay, Bill Gates has put $40 million into biofuels.
+
+[02:01:00] Art Bell:  
+Mm-hmm.
+
+[02:01:01] Howard Bloom:  
+Arnold Schwarzenegger has put a bill in front of the Californian legislators that calls for a switch to biofuels. The as I said, there are 73 countries - companies that are already producing biofuels in the United States. There are companies like Changing World Technologies that has a pilot plant in Philadelphia that's making these things from garbage. It has another pilot plant in Carthage, Missouri.
 
 [02:01:32] Art Bell:  
 Heard about it, yeah.

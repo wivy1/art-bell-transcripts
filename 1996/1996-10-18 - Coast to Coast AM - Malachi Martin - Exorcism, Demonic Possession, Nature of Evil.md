@@ -428,7 +428,13 @@ Psychiatry. This I gave him a code name of Hammond. That's not his real name, bu
 Doctor, how frequently do you think psychiatrists who are treating patients, or what percentage of their patients, might indeed, instead of suffering psychiatric problems, be suffering some form of...
 
 [00:47:51] Malachi Martin:  
-Well over 50% of the cases I have observed. Well over 50% are really possessed by demons, and of course nothing can be done about it. They're diagnosed as schizophrenic, or as MPDs, or as whatever. And there's no succor for them. There is no succor or help for them at all.
+Well over 50% of the cases I have observed.
+
+[00:47:55] Art Bell:  
+Wow.
+
+[00:47:55] Malachi Martin:  
+Well over 50% are really possessed by demons, and of course nothing can be done about it. They're diagnosed as schizophrenic, or as MPDs, or as whatever. And there's no succor for them. There is no succor or help for them at all.
 
 [00:48:13] Art Bell:  
 When you have done your job, and when we come back from the top of the hour, we'll talk about what an actual exorcism is like. I guess I want to know. But when you have done your job,
@@ -1939,7 +1945,13 @@ I have a question. My sister-in-law that lives with us is mentally retarded.
 Yes.
 
 [03:14:38] Caller 7 (Rita):  
-And I feel that sometimes what I see coming out of her is like a demonic thing. What happens is if you ask her who her friend is, you know, and you ask her in a certain way, she'll say, "My friend is Satan of the Black Mountain." And if my daughter knows how to get her going and just get crazy, and I just wonder sometimes if...
+And I feel that sometimes what I see coming out of her is like a demonic thing. What happens is if you ask her who her friend is, you know, and you ask her in a certain way, she'll say, "My friend is Satan of the Black Mountain."
+
+[03:14:57] Art Bell:  
+Mm.
+
+[03:14:57] Caller 7 (Rita):  
+And if my daughter knows how to get her going and just get crazy, and I just wonder sometimes if...
 
 [03:15:09] Malachi Martin:  
 Has she always been like this?
@@ -3496,7 +3508,13 @@ Hi, Doctor. Did I not understand you to say earlier in the program that many of 
 That's right.
 
 [04:23:04] Caller 18 (Betty):  
-You know, I am the wife of a Baptist preacher, and for years now we have, my husband and I have had the theory that so many times we hear the love of God preached, but there's no, the old-fashioned hellfire and brimstone.
+You know, I am the wife of a Baptist preacher,
+
+[04:23:07] Malachi Martin:  
+Yes.
+
+[04:23:07] Caller 18 (Betty):  
+and for years now we have, my husband and I have had the theory that so many times we hear the love of God preached, but there's no, the old-fashioned hellfire and brimstone.
 
 [04:23:20] Malachi Martin:  
 I know, that's gone, and from Catholic pulpits.

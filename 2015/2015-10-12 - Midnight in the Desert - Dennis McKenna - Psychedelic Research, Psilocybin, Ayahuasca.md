@@ -338,7 +338,13 @@ Yes.
 A lot of people can slip back into their old habits, and so it takes some planning. But the temporary, you know, ability to step out of your own reference frame, essentially for a while, and look at it from that perspective. That is a tremendous opportunity, and then you know whatever the ultimate success depends on whatever follow-up there is to that. So it's complicated.
 
 [00:40:44] Art Bell:  
-That's true of all cessation methods for smoking, for example. But again, they don't get anywhere near a 60%.
+That's true of all cessation methods for smoking, for example. But
+
+[00:40:49] Dennis McKenna:  
+Right.
+
+[00:40:49] Art Bell:  
+Again, they don't get anywhere near a 60%. Oh my goodness.
 
 [00:40:53] Dennis McKenna:  
 Right, because they don't provide, and I think this is important in psychedelic therapy of all kinds. This comes up particularly when we're talking about ayahuasca. I think that catharsis is something that psychedelics can reliably induce. You know, and catharsis is a defined various ways, but it's a kind of it's a spiritual, it's a crisis, it's a personal, spiritual, psychological crisis that leads to renewal, essentially. So it's a sort of reworking of this whole thing. Some of which I think does take place on the neurochemical level. Some of it just takes place on the attitudinal level. You know, the way you understand your relationship to your drug or your medicine or you know, really your whole environment.

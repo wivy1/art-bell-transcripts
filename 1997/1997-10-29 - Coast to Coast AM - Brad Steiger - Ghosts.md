@@ -1616,7 +1616,25 @@ Was it always your understanding? It was mine anyway. That the Catholic Church w
 There was a time, of course, when every educated person had to know astrology, and that would include. I suppose it will depend who you ask. There will be scholars who will say that astrology and astronomy were both taught as equal disciplines, and that an educated person, which would include the clergy most of the time throughout our evolution spiritually and religiously, would be part of something that they would learn.
 
 [02:33:46] Art Bell:  
-Well, on this recent trip we made, we went into the Vatican, as I mentioned. In fact, the Sistine Chapel. And as we came into the Sistine Chapel, or the entrance that leads toward it, there was a gigantic globe encased in glass. And on this globe, there were nothing but the signs of the zodiac. Right. Right in the middle of the Vatican, and I've got a photograph, in fact, of my wife pointing at Libra, which is her sign.
+Well, on this recent trip we made, we went into the Vatican, as I mentioned. In fact, the Sistine Chapel. And as we came into the Sistine Chapel, or the entrance that leads toward it, there was a gigantic globe encased in glass.
+
+[02:34:04] Brad Steiger:  
+Mm-hmm.
+
+[02:34:04] Art Bell:  
+And on this globe, there were nothing but the signs of the zodiac.
+
+[02:34:08] Brad Steiger:  
+Right.
+
+[02:34:09] Art Bell:  
+Right in the middle of the Vatican.
+
+[02:34:12] Brad Steiger:  
+Mm-hmm.
+
+[02:34:12] Art Bell:  
+And I've got a photograph, in fact, of my wife pointing at Libra, which is her sign.
 
 [02:34:18] Brad Steiger:  
 Right. I've seen that on your web.

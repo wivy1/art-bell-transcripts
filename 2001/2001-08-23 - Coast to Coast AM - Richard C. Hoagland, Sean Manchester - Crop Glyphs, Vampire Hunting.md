@@ -776,7 +776,13 @@ Well, I refuse. Richard, I refuse to believe that somebody could be technically 
 But let me tell you why it works either way. If it's real, obviously it's imminent contact, and I think it's contact about us and our heritage. People keep saying why England, why England? This is a few miles from Stonehenge, which has the same hyperdimensional numbers as Cydonia. Go to Munck, go to Morton, go to us. Look at the numbers, and you'll see that case is made. People haven't been paying attention because it wasn't time. It's now time. It's 2001. We're on some kind of clock, as I've been saying for the last year and a half. If it's fake, Art, all right, it means it was faked by somebody with extremely sophisticated knowledge. Number one. Okay, this isn't Doug and Dave. This is somebody in the defense intelligence establishment.
 
 [00:37:37] Art Bell:  
-Yes. All right. At the very least.
+Yes.
+
+[00:37:37] Richard C. Hoagland:  
+All right?
+
+[00:37:38] Art Bell:  
+At the very least.
 
 [00:37:39] Richard C. Hoagland:  
 At the very least. And number two, it's somebody who knows things they shouldn't know and are relating things they shouldn't know, and maybe it's an inside leak of this important information. So it works either way.

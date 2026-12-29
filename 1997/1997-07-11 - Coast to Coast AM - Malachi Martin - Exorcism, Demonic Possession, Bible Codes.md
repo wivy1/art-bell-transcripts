@@ -941,7 +941,13 @@ Okay, well thank you very much for the call, and good luck to you.
 God bless you, ma'am.
 
 [01:33:45] Art Bell:  
-East of the Rockies, you're on the air with Father Malachi Martin. Hello. Yes.
+East of the Rockies, you're on the air with Father Malachi Martin. Hi.
+
+[01:33:48] Caller 2 (Richard):  
+Hello.
+
+[01:33:49] Art Bell:  
+Yes.
 
 [01:33:50] Caller 2 (Richard):  
 Hi, how's it going? I need to speak to Art Bell, if I can, please.
@@ -2357,10 +2363,16 @@ Yes, I am.
 All right. The question was, what was on Earth, if anything, before man? Father, you said that Satan and his disciples were here, but you said there were others as well.
 
 [02:34:52] Malachi Martin:  
-Yes, the I take it, Art, that the phrase you used just now, "on Earth," is just refers to the tridimensional existence that we know by our senses.
+Yes, the I take it, Art, that the phrase you used just now, "on Earth," is just refers to the tridimensional existence that we know
 
 [02:35:09] Art Bell:  
-Yes, sir. Yes, sir.
+Yes, sir.
+
+[02:35:09] Malachi Martin:  
+by our senses.
+
+[02:35:10] Art Bell:  
+Yes, sir.
 
 [02:35:11] Malachi Martin:  
 Okay. Now the what in what impedes our minds understanding the answer to Daniel's question, Daniel from Austin's question, is the fact that our minds and our education has been geared, as it were, programmed on the idea of evolution, Darwin's evolution, Darwinian idea of evolution, and it's of course it's a mythical idea, and there has nothing to do with reality, and doesn't explain reality, but it does. It's in our minds, and it blocks our intelligence. If you read, and I may seem to be rambling out, but I'm not really. If you read the first 12 chapters of Genesis, particularly the first six or seven of them, you will find that interlaced with names and supposedly historical references, there is there are phrases and sentences which suppose the existence of beings for which we have no names. They call the sons of men and the sons of God, the Bnei Elohim, as they call it in Hebrew, and the daughters of men, etc., and the giants that lived in those days. It's when all this and the old Yahwist writer, the old writers composing, putting this Bible together in the ninth century B.C. from the records they had, were doing their best to make a coherent statement, and all they could do was gather testimony. The what I was referring to was this: that it would seem. It will take a long time to explain it, though. It would seem that the universe as we know it today, you and I, and Daniel and the rest of us, is a reconstruction of a universe that was almost destroyed by the first phase of God's creation, namely the angelic world, and the very form of our bodies, the very form of our bodies is an ad hoc restoration by God, and we won't have this sort of a body when we're in heaven. We will have our bodies, but not this sort of a body. Now, the reconstruction implies that the revolt of Lucifer and the angels that went with him. The Bible says one third, but you know the Bible's numbers are just numerically interesting. It says that they revolted and they almost destroyed the first handiwork of God, and there was a restoration in view of the coming of Christ later on, much later on. Now, what existed before that, what was destroyed by this terrible war, this terrible revolt by the first creatures that came from God's hands, whom we call angels? Angels itself is a is an ad hoc name, as we say. Doesn't does nothing specific about it at all, and it's very hard to be specific about an angel. But anyway, the beings that existed and the forms they took, we have no human words for it. Those chapters of Genesis, the early chapters, they try to fix names like the sons of God, the Bnei Elohim, and the Bnei Haadam, and the daughters of men, and the sons of God, and the giants, etc. They're all talk names. They also were at a loss because would not recognize them as human in our sense of the word, because what is human for us is something with legs and arms and a belly and genitals and a head and arms and exiting from the birth canal of a woman. But then, what we're left with, and where we can track it, but it's a difficult and a long tracking process, is this that there is this middle plateau, which is the remnant of the old original creation created material cosmos, and that on that plateau, Lucifer and his crowd still function and will until the last day of this cosmos, when it's all blown away by the breath of Christ's mouth, and only heaven and hell exist. Now that may not be much of an explanation, but at least just the start. It's the first level of an expression or explanation of what I meant.
@@ -2549,7 +2561,13 @@ All right. Thank you, Father. All right. Very inspiring.
 Yes. All right. Thank you very much, caller, and take care.
 
 [02:56:10] Caller 15 (Keith):  
-Good morning, gentlemen. Morning. I have a couple questions for Father Malachi. The first one is: Is I'm a Christian, and but I just I love Art Bell.
+Good morning, gentlemen.
+
+[02:56:13] Malachi Martin:  
+Morning.
+
+[02:56:14] Caller 15 (Keith):  
+I have a couple questions for Father Malachi. The first one is: Is I'm a Christian, and but I just I love Art Bell.
 
 [02:56:26] Malachi Martin:  
 Uh huh. Well, we shared that common love.

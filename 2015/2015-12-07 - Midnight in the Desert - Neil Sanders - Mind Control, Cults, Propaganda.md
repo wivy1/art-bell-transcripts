@@ -188,11 +188,17 @@ I said, oh yes, I mean, absolutely. Look, America right now is full of fear, and
 [00:21:17] Neil Sanders:  
 Absolutely. What's strange is that basically your sort of go to position is to go to an authority figure and ask them for help. What's even more curious is that Tavistock Institute. The Tavistock Institute was a psychological think tank that basically came out of the studies of shell shock during the First World War. It's English, but it started by a gentleman called Hugh Crichton-Miller, John Rawlings Rees, and then Kurt Lewin, who was involved in both the Frankfurt School and the starting of the OSS. Basically, the Frankfurt School went on to found certain things that you might have heard of, like MIT, Stanford Research Institute, National Institute of Hypnosis, Esalen, Rand, Wharton School of Economics. It helps with blue chip companies like Unilever, BP, IBM, CBS, and NBC, Shell, Hewlett-Packard, the FBI, the CIA, Naval Intelligence, Department of Defense, U.S. State Department.
 
-[00:22:13] Art Bell:  
-I get it. I get it. Yeah.
+[00:22:12] Art Bell:  
+Okay, I get it. I get it. Yeah.
 
 [00:22:14] Neil Sanders:  
-Right. Right. What was the main point of Tavistock? Tavistock introduced what they called Future Shock. Future Shock was the methodology that they devised and recommended to all companies and governments that they were helping with.
+Right.
+
+[00:22:15] Art Bell:  
+Right.
+
+[00:22:15] Neil Sanders:  
+What was the main point of Tavistock? Tavistock introduced what they called Future Shock. Future Shock was the methodology that they devised and recommended to all companies and governments that they were helping with.
 
 [00:22:32] Art Bell:  
 Okay, what is that?
@@ -1144,7 +1150,13 @@ People put up their best picture?
 Sometimes.
 
 [01:56:26] Art Bell:  
-Oh, gosh. Talk about propaganda.
+Oh, gosh.
+
+[01:56:27] Neil Sanders:  
+Sometimes.
+
+[01:56:27] Art Bell:  
+Talk about propaganda.
 
 [01:56:28] Neil Sanders:  
 You don't put up the minutiae of your life. You couldn't possibly like fit the entire day of your life into Facebook. You're far too fascinating and multifaceted for that.

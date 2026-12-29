@@ -1515,10 +1515,16 @@ Now, having said that, I have to qualify that by adding that I think that the fe
 Including government.
 
 [02:36:49] James Howard Kunstler:  
-Yeah, whether it's government or Walmart or large industrial, Cargill type farming operations, anything big is going to wither during the long emergency. And a lot of my friends are very disturbed about the prospect of a Big Brother government controlling their lives. You know, I think that we'll be lucky if the federal government can answer the phone 20 years from now, and that let alone regulate our lives.
+Yeah, whether it's government or Walmart or large industrial, Cargill type farming operations, anything big is going to wither during the long emergency. And a lot of my friends are very disturbed about the prospect of a Big Brother government controlling their lives. You know, I think that we'll be lucky if the federal government can answer the phone 20 years from now.
+
+[02:37:13] Art Bell:  
+Oh, brother.
+
+[02:37:14] James Howard Kunstler:  
+And that, let alone regulate our lives.
 
 [02:37:17] Art Bell:  
-All right, first.
+All right. First time-
 
 [02:37:18] James Howard Kunstler:  
 But I do think on a local basis, on a local basis, we're liable to see a lot of extremism, and some of it may be quite dangerous because it will involve things like scapegoating and you know, blaming our problems on various groups of people, I think you know, justice is liable to be a lot swifter and cruder. We're going to not tolerate misbehavior, and we're going to deal with it probably fairly swiftly.

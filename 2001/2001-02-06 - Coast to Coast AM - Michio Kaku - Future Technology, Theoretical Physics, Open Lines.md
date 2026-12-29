@@ -1895,7 +1895,7 @@ But unfortunately, that's how it's going to happen. 10 years of kind of sitting 
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or call the wildcard line at 1-775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:30:28] Art Bell:  
-It is indeed. That's me. My guest is Dr. Michio Kaku. Professor Kaku is the author of *Visions* and so many more. If you'd like to read more about Dr. Kaku and what's available to read, you can go to my website. We've got a link up there to his brand new website, and we'll see what other information we can get from him in a moment. Contact information. Stay right where you are. I don't know. It's almost Hawaii Five-O-ish, isn't it? That sound, but it's all right. Once again, Dr. Kaku, Doctor, obviously you have a website. Is there a way people can contact you by email?
+It is indeed. That's me. My guest is Dr. Michio Kaku. Professor Kaku is the author of *Visions* and so many more. If you'd like to read more about Dr. Kaku and what's available to read, you can go to my website. We've got a link up there to his brand new website, and we'll see what other information we can get from him in a moment. Contact information. Stay right where you are. I don't know. It's almost Hawaii Five-O-ish, isn't it? That sound, but it's all right. Once again, Dr. Kaku, Doctor, you have an- obviously you have a website. Is there a way people can contact you by email?
 
 [02:31:11] Michio Kaku:  
 That's right. First, the website address is `www.mkaku.org`. That's M-K-A-K-U, one word, `mkaku.org`.

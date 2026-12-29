@@ -1276,7 +1276,7 @@ Do you think that many millions of people would have any effect on the non-local
 Well, the transcendental meditators have claimed for a long time that there is data to that effect. I simply don't know. It's widely claimed in the TM community that experiments have been done in Washington D.C. in particular. That when they had 2,000 TM people during the summer, during July and August, which is the most violent time in Washington D.C., the TM meditators were meditating for hours a day on increasing the peace, harmony, and coherence in Washington, and there was a highly significant decrease in the amount of violence in the city. And I'm sure you've heard this story. It's been widely described and published in the psychological literature.
 
 [02:03:45] Art Bell:  
-I'm aware of it. Yeah.
+I'm aware of it, yes.
 
 [02:03:47] Russell Targ:  
 So what it indicates is that a large number of coherent, experienced meditators can affect the violent nature of the community.

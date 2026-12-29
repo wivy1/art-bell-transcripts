@@ -475,7 +475,7 @@ No worries. I was assured by this inner voice that everything was going to be al
 Did you see relatives? Did you see beings of light?
 
 [00:53:18] Caller 1:  
-But the interesting thing about the light was that normally, if you were to shine a bright light on you, it reflects.
+Yes. But people- but the interesting thing about the light was that normally, if you were to shine a bright light on you, it reflects.
 
 [00:53:25] Art Bell:  
 Yes.
@@ -505,10 +505,10 @@ I no fear of it. No fear of it. I did before. Not exactly fear, but wondering. W
 We sure do.
 
 [00:55:25] Caller 1:  
-But I also are you sure? I didn't recognize, sir.
+But I also saw people I didn't recognize.
 
-[00:55:28] Art Bell:  
-Oh, you saw people you didn't recognize.
+[00:55:25] Art Bell:  
+Are you sure? Sir, are you- oh, you saw people you didn't recognize.
 
 [00:55:30] Caller 1:  
 I didn't know who they were, and when I came back, I can still see my little mother sitting, who's now in heaven now, but sitting in a chair. And then they brought me home after a certain period of time, and she showed me pictures of my great-great-grandfather, which I had never physically met or never saw a picture of him before, but I did on the other side.
@@ -1618,10 +1618,16 @@ Your prediction, yes.
 My prediction. Okay, I'm saying this non politically.
 
 [01:41:13] Art Bell:  
-Yes. Okay. Yes.
+Yes.
+
+[01:41:14] Caller 15:  
+Okay?
+
+[01:41:14] Art Bell:  
+Yes.
 
 [01:41:15] Caller 15:  
-But it doesn't involve-
+But it does involve-
 
 [01:41:16] Art Bell:  
 That means you're about to make a political statement.
@@ -2272,10 +2278,10 @@ All right. All right.
 And that it that despite what the government said, it was not an accident.
 
 [02:05:31] Art Bell:  
-All right. All right. All right. We don't have a lot of time, so do you have? Okay.
+All right. All right. All right. We don't have a lot of time, so do you have a-
 
 [02:05:33] Caller 24 (Marianne):  
-The other one. Well, there's two. One is that there's going to be a major earthquake in Japan or one of the closer Asian countries. It will be 7.5 or higher on the Richter. It will cause extensive damage and loss of life, and with the probability that it will be followed by a tsunami.
+Okay, the other- the other one, one- well, there's two. One is that there's going to be a major earthquake in Japan or one of the closer Asian countries. It will be 7.5 or higher on the Richter. It will cause extensive damage and loss of life, and with the probability that it will be followed by a tsunami.
 
 [02:05:51] Art Bell:  
 Ah, got you. All right. I'm so sorry we're out of time, but I got that a major earthquake in Japan or in the Far East, that means 7.5 or so. Got it. Number 68. I'm Art Bell, and this is Coast to Coast AM in the nighttime.
@@ -2461,7 +2467,13 @@ Well, you've presented me with a new idea. The soul is fluid, and it's in the bl
 I also think that maybe it might explain like a wrong oil in a machine, like maybe mental retardation or other malformities of the body might have to do with blood types that can't carry the soul correctly. That's just a prediction that I have that'll be proven this year.
 
 [02:14:08] Art Bell:  
-We'll look forward to it, sir. It is officially recorded as number 69, and that's pretty interesting when you think about it, and he could be as correct as anybody else that the soul itself is fluid, and in the totality of the blood, they always call it life blood, right? Well, that's a really interesting theory. First-time caller line, you're on the air. Hello. Hello. Hi there. I can barely hear you, so you're going to have to yell at me.
+We'll look forward to it, sir. It is officially recorded as number 69, and that's pretty interesting when you think about it, and he could be as correct as anybody else that the soul itself is fluid, and in the totality of the blood, they always call it life blood, right? Well, that's a really interesting theory. First-time caller line, you're on the air. Hello.
+
+[02:14:38] Caller 27 (Isabel):  
+Hello.
+
+[02:14:38] Art Bell:  
+Hi there. I can barely hear you, so you're going to have to yell at me.
 
 [02:14:41] Caller 27 (Isabel):  
 Oh no.
@@ -3328,7 +3340,13 @@ Pretty spiffy.
 Yeah, like I traveled in time and went back to my old back. You know.
 
 [02:41:14] Caller 39 (Slacker Slayer):  
-Oh, great. Hey, if I gave you the name Slacker Slayer, would you like to make a prediction? I've been emailing you.
+Oh, great. Hey, if I gave you the name Slacker Slayer, would you like to make a prediction?
+
+[02:41:22] Art Bell:  
+Uh.
+
+[02:41:23] Caller 39 (Slacker Slayer):  
+I've been emailing you.
 
 [02:41:24] Art Bell:  
 I don't know. Do you want to make a prediction? That's what I mean. That's what we're here for. So sure.

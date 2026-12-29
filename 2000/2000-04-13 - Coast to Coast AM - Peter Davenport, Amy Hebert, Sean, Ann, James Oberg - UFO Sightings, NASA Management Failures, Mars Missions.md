@@ -986,7 +986,13 @@ What an honor! A 22-year veteran of Mission Control, NASA's Mission Control. A c
 That's right, on the Mars probe failure, that it got me called wacko, or what? Theory got called wacko by NASA.
 
 [00:58:51] Art Bell:  
-NASA, NASA, yeah, they did come back and call you a wacko. Yeah. Now, you worked for them for 22 years. Isn't it a little difficult for them to characterize you as a wacko after an employment record like that?
+NASA, NASA, yeah, they did come back and call you a wacko, didn't they?
+
+[00:58:54] James Oberg:  
+Yeah, yeah.
+
+[00:58:56] Art Bell:  
+Now, you worked for them for 22 years. Isn't it a little difficult for them to characterize you as a wacko after an employment record like that?
 
 [00:59:05] James Oberg:  
 Well, the theories. We're facing a case here where these Mars probes are all failing, and the question was why, and NASA is basically copping a plea that it was just gross incompetence, and in fact it's a very persuasive case for that. And we can tell where the investigation has been going. But I had heard some stories from people who give me good stuff in the past that some of the early tests of one of the engines, one of the landing engines, had been very irregular. The tests hadn't taken place at the right temperatures, and had they had sort of fudged these tests. Well, were they expecting it to blow up? I don't think so. But that they were expecting something good to happen, but they weren't being cautious enough. They weren't. Space is a situation that is so risky, so dangerous on its own that to bring to make to be careless back on Earth to bring extra hazards with you because of your own sloppiness is may make it impossible. In fact, in this case, it did make it impossible to land safely on Mars.
@@ -1433,10 +1439,16 @@ I think that there has to be. There's more positive steps can be taken, need to 
 Yeah, well I know, but if you saw the news conference the Air Force held on that Roswell case closed, it's like they were inviting people to say, "Who are you kidding?" I mean, it's the way it was handled.
 
 [01:56:40] James Oberg:  
-Yeah, but there's a lot of new data that came out, and we did find William Moore, the-
+Yeah, but there's a lot of new data that came out, and we did find William Moore, who launched the balloon.
 
 [01:56:45] Art Bell:  
-Dummies, and all that. It's true. Listen, we're going to open the phone lines. Can you? All right, stay right there. We'll be right back from the High Desert. This is Coast to Coast AM with James Oberg, 22 years with NASA. I'm Art Bell.
+The dummies, and all that. It's true. Listen, we're going to open the phone lines. Can you-
+
+[01:56:50] James Oberg:  
+All right. I'm here.
+
+[01:56:50] Art Bell:  
+All right, stay right there. We'll be right back from the High Desert. This is Coast to Coast AM with James Oberg, 22 years with NASA. I'm Art Bell.
 
 [01:58:36] Art Bell:  
 Good morning, everybody. James Oberg is here, and in a moment, I've got a question for him about the direction of the agency, and then we're about to get the lines open. So it's question time. Tomorrow night, folks, Mike Siegel will be here, and with Mike Siegel tomorrow night, Zecharia Sitchin. I know you've been waiting for that one, and that followed by Alex Collier should be a really good show tomorrow night. Mike Siegel, right here now. Back to James Oberg. James, just two items before we slash into the phones here. One is, and I find this a little worrisome. It was recently announced by Mr. Goldin that an integral, important part of his staff right now is Bobby Inman. Now, while we're all hoping that NASA is more open and that there are fewer secrets and that we're all sort of made part of this again, I don't think the addition of Mr. Inman gives us a lot of hope. Care to comment on that?

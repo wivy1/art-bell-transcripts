@@ -251,7 +251,13 @@ Huh? Well, I really, I would love to do it, and at age 60, if I could go up, tha
 I do too. It's the most viable way. Like I said, it's an old idea. It's not like oh, it's brand new. 1990. Heck, now it was designed in the '70s, late '70s.
 
 [00:18:47] Art Bell:  
-Well, look here. We've got the mirror, which I call an experiment in mortal terror, and we've got this real expensive space station, $80 billion headed toward $100 billion in cost already, and they're just beginning.
+Well, look. Here we've got the Mir, which I call an experiment in mortal terror.
+
+[00:18:53] David Adair:  
+It's pretty grim.
+
+[00:18:53] Art Bell:  
+And we've got this real expensive space station, $80 billion headed toward $100 billion in cost already, and they're just beginning.
 
 [00:19:02] David Adair:  
 Yeah, you don't need. Yeah, you don't have it. You're just still on the drawing board.

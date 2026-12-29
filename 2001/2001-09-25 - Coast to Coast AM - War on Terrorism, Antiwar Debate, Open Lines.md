@@ -140,7 +140,13 @@ No, no, no, no.
 It worries about our past indiscretions rather than creating future.
 
 [00:13:49] Art Bell:  
-Oh well, then you are saying that. All right. So in other words, your answer to why we should do nothing about this is because of our history and what we have done to others. I'll just let that position sort of hang in the air. Now you see, folks. Now you see why I want to have this series of mini debates. There is a lot of sentiment, like the sentiment you just heard, beginning to build out there, and it's doing a little more than bubbling over right now, but that's exactly what I was talking about. First-time caller line, you're on the air. Hello. Yeah, hello. Hello, I can barely hear you.
+Oh well, then you are saying that. All right. So in other words, your answer to why we should do nothing about this is because of our history and what we have done to others. I'll just let that position sort of hang in the air. Now you see, folks. Now you see why I want to have this series of mini debates. There is a lot of sentiment, like the sentiment you just heard, beginning to build out there, and it's doing a little more than bubbling over right now, but that's exactly what I was talking about. First-time caller line, you're on the air. Hello.
+
+[00:14:19] Caller 2 (Michael):  
+Yeah, hello.
+
+[00:14:20] Art Bell:  
+Hello, I can barely hear you.
 
 [00:14:21] Caller 2 (Michael):  
 Hello.
@@ -751,7 +757,13 @@ How?
 I think it will eventually have to come to an invasion. But I'm not ready to do it right now. I think we should take our time and involve as many other countries as possible.
 
 [00:42:06] Art Bell:  
-We're doing that. Right.
+We're doing that.
+
+[00:42:07] Caller 7 (Chris):  
+Um.
+
+[00:42:08] Art Bell:  
+Right?
 
 [00:42:10] Caller 7 (Chris):  
 Yeah. To some extent, I hear people crying for blood and they want carpet bombing and all this other.
@@ -1177,7 +1189,13 @@ You're just the kind of person I'm looking for. I'm going to put you on hold if 
 This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:58:01] Art Bell:  
-It is indeed. Good morning, everybody. A wild night to be sure. Did you know all of this sentiment was out there? I certainly didn't. Just mention it, and the floodgates open. So, in a moment, we'll have ourselves a little debate. Stay right where you are. All right. As promised, let's give it a try here and see what happens. Let's see. West of the Rockies, you're on the air now. Hello. Hi. Hi. And you're still there, right? And your first name again?
+It is indeed. Good morning, everybody. A wild night to be sure. Did you know all of this sentiment was out there? I certainly didn't. Just mention it, and the floodgates open. So, in a moment, we'll have ourselves a little debate. Stay right where you are. All right. As promised, let's give it a try here and see what happens. Let's see. West of the Rockies, you're on the air now. Hello.
+
+[00:58:24] Caller 10 (Brian):  
+Hi.
+
+[00:58:25] Art Bell:  
+Hi. And you're still there, right? And your first name again?
 
 [00:58:28] Caller 10 (Brian):  
 My name is Brian.
@@ -1839,7 +1857,13 @@ See, that's why people always think when their phone is tapped and stuff, they'l
 Exactly. Yeah. Well, I'd like to make just a couple of points. I'm totally anti-war for sure.
 
 [01:22:43] Art Bell:  
-Oh, you are. Yeah. What is your name?
+Oh, you are.
+
+[01:22:44] Caller 17 (John):  
+Yeah.
+
+[01:22:44] Art Bell:  
+What is your name?
 
 [01:22:45] Caller 17 (John):  
 John.
@@ -2357,7 +2381,19 @@ Okay, so there you are. Anyway, any response to that?
 Yes, I would. First of all, I would hope that in the long run that would turn out not to be true. I believe that we can prosecute this war without losing a lot of our civil liberties and a lot of our freedoms if we act in a sensible way and a united way. And again, I just don't think we're going to be really worrying about that if we're dying of radiation sickness or breathing anthrax.
 
 [01:49:36] Art Bell:  
-All right, listen. At this point, I've got to say thank you both of you, and I've got to move on. But thank you. Thank you. Right.
+All right, listen.
+
+[01:49:36] Caller 20 (Dirk):  
+Oh, excuse me.
+
+[01:49:37] Art Bell:  
+At this point, I've got to say thank you both of you, and I've got to move on. But thank you.
+
+[01:49:41] Caller 21 (Lauren):  
+Thank you.
+
+[01:49:42] Art Bell:  
+Right.
 
 [01:49:42] Caller 20 (Dirk):  
 Okay.
@@ -2417,13 +2453,13 @@ Yeah, I know. I know. I would have felt hell for that, but I couldn't resist.
 Yeah, I know. But you know, I just like to let those terrorists know that all their private property is a target to their enemy, and their enemy is me.
 
 [01:52:05] Art Bell:  
-All right, sir. I appreciate your call. Thank you very much, and take care. West of the Rockies, you're on the air. Hello.
+All right, sir. I appreciate your call. Thank you very much, and take care. West of the Rockies, you're on the air. Hello. Hello there.
 
-[01:52:13] Caller 23 (Scott):  
-Hello there.
+[01:52:15] Caller 23 (Scott):  
+Hello.
 
 [01:52:15] Art Bell:  
-Hello. Yes. Oh, you're on my other fader. Go ahead.
+Yes. Oh, you're on my other fader. Go ahead.
 
 [01:52:17] Caller 23 (Scott):  
 Okay. Yeah. This is Scott from Phoenix, Arizona.

@@ -1378,16 +1378,46 @@ No, well, John, I understand what you're saying. You know, and I do not dispute 
 Well,
 
 [02:17:34] Caller 8 (Dan):  
-Okay, I listened to a rant by, I listened to the rant on the radio the other night. Okay, you have people talking about how our president has lied about the connection.
+Okay, I listened to a rant by, I listened to the rant on the radio the other night. Okay, you have people talking about how our president has lied about the connection between Saddam - between al-Qaeda -
 
 [02:17:46] John Hogue:  
-Well, there is no proven connection yet. You can't deny that. Well, now there may be weapons of mass destruction there. I'm not saying there aren't, but where? But where, Dan? What's the connection between bin Laden and Saddam Hussein?
+Well, there is no proven connection yet. You can't, you can't deny that.
+
+[02:17:49] Caller 8 (Dan):  
+Well, well, the connection -
+
+[02:17:50] John Hogue:  
+Now there may be weapons of mass destruction there.
+
+[02:17:51] Caller 8 (Dan):  
+Well, this was -
+
+[02:17:52] John Hogue:  
+I'm not saying there aren't, but where?
+
+[02:17:52] Caller 8 (Dan):  
+No, but wait a minute. But wait a minute.
+
+[02:17:54] John Hogue:  
+But where, Dan?
+
+[02:17:54] Caller 8 (Dan):  
+There's more to it.
+
+[02:17:55] John Hogue:  
+What is the connection between bin Laden and Saddam Hussein?
+
+[02:17:55] Art Bell:  
+Hold on, caller. Caller, come on.
 
 [02:17:59] Art Bell:  
 Okay.
 
 [02:17:59] John Hogue:  
 It isn't there.
+
+[02:18:00] Art Bell:  
+Oh, okay.
 
 [02:18:00] Caller 8 (Dan):  
 Well, hold on. Now, this rant was made by Al Gore, who the connection was first made in the Clinton administration.

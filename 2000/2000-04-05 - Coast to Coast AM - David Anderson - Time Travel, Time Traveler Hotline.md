@@ -128,10 +128,10 @@ Art, if you ever come over, if I ever meet you, I'll have to take you to where I
 Can you do that? Is that possible?
 
 [00:10:36] Caller 1 (Robert):  
-Yes, that is possible. Basically,
+Yes, that is possible. Basically, the technology-
 
 [00:10:39] Art Bell:  
-What about this terrible conundrum of not being able to meet yourself? Though, I mean, what if I came with you and met Senator Bell? Wouldn't I possibly blink out?
+What about the- what about this terrible conundrum of not being able to meet yourself? Though, I mean, what if I came with you and met Senator Bell? Wouldn't I possibly blink out?
 
 [00:10:49] Caller 1 (Robert):  
 No, no, you're just a different person from him. You're there's you're not sort of difficult to explain. I don't know. I'm my job basically is pretty much to go out. I'm retired. My job.

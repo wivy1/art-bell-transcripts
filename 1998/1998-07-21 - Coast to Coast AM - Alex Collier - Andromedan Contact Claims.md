@@ -1012,7 +1012,13 @@ No, sir, they didn't.
 How many? Do you have any idea roughly how many years were spanned in showing you all of this? What happened to your soul during this whole time?
 
 [01:22:06] Alex Collier:  
-Approximately 817 years, if you add them all together, 817 years.
+Approximately 817 years.
+
+[01:22:11] Art Bell:  
+Um, it, it, you know -
+
+[01:22:13] Alex Collier:  
+If you were to add them all together, 817 years.
 
 [01:22:15] Art Bell:  
 It's almost amazing to even contemplate.
@@ -1192,7 +1198,13 @@ This is supposedly our future: responsible freedom of self-determination, becomi
 All right, here's somebody writing from Grand Rapids, Michigan. Art, where is Woodstock, Michigan? I live. I've been here 25 years, and I've never heard of Woodstock, Michigan. How? Where do I find it on the map?
 
 [01:41:20] Alex Collier:  
-It's in northern Michigan, on the west, northwest side of Michigan. There's a lake, I believe, maybe called Lake Woodstock.
+It's in northern Michigan, on the west.
+
+[01:41:27] Art Bell:  
+Northwest side of Michigan?
+
+[01:41:28] Alex Collier:  
+Yeah. There's a lake, I believe, maybe called Lake Woodstock.
 
 [01:41:31] Art Bell:  
 Okay.

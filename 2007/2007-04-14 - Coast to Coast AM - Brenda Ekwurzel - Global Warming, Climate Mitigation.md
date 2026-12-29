@@ -862,10 +862,13 @@ Hi, Art. Hi, Doctor. You mentioned that scientists were not allowed to talk to t
 She said that I, that's tempered a little bit. She said that some of what the scientists are saying, is being tempered.
 
 [02:10:41] Caller 16 (Sarah):  
-Right, and I saw a Senate or a congressional hearing on C-SPAN not two months ago about that very issue, and testifying was that scientist from NASA. I believe his name was Dr. Hansen.
+Right, and I saw a Senate or a congressional hearing on C-SPAN not two months ago about that very issue, and testifying was that scientist from NASA. I believe his name was Dr. Hansen?
 
 [02:10:56] Art Bell:  
-Yeah.
+Mm-hmm.
+
+[02:10:56] Brenda Ekwurzel:  
+Yes.
 
 [02:10:56] Caller 16 (Sarah):  
 But anyway, he was testifying, and the consensus was that this current Bush administration was ordering that he be silent. And I was wondering if the good doctor saw that hearing, heard of it. Was she is she aware of it?

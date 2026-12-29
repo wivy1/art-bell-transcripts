@@ -128,7 +128,13 @@ Like what kind of contaminant?
 Well, okay, PCBs or PCBs, 1,2,3-trichloropropane, and other known and also suspect carcinogens that are in groundwaters from various industrial practices. So this Fenton's reagent can be used. There have been many studies where they bury iron filings in the ground, and groundwaters are in fact riddled through there, and it does the same thing with the chlorine or halogen. It actually complexes and tends to. I'll just use the word for this evening. It tends to neutralize the chlorine, even though it's not what it's doing.
 
 [00:14:14] Art Bell:  
-It filters it. It's kind of like complexes. I have. We have wells out here where I live, and you go down 160 feet, and the water somehow going through so much dirt and rock and sand and whatever all it goes through that cleans the water. Yes. Yeah, and that's how we're able to have our waste disposal here just below ground level because it doesn't matter. By the time it gets down 160 feet, it's like any other water. Same idea, roughly.
+It filters it. It's kind of like complexes. I have. We have wells out here where I live, and you go down 160 feet, and the water somehow going through so much dirt and rock and sand and whatever all it goes through that cleans the water.
+
+[00:14:31] Mike Castle:  
+Yes. Yeah.
+
+[00:14:33] Art Bell:  
+And that's how we're able to have our waste disposal here just below ground level because it doesn't matter. By the time it gets down 160 feet, it's like any other water. Same idea, roughly.
 
 [00:14:46] Mike Castle:  
 Same idea.
@@ -260,16 +266,22 @@ Absolutely, we can develop the entire protocol.
 You could, huh?
 
 [00:25:53] Mike Castle:  
-The bacterial side and the other thing, starting with GCMS, gas chromatography mass spec. There's very there's various methods of identification of various contaminants, and actually that's in fact the protocol that we would use to identify these compounds. And they're not easy. Excuse me. There's no mystery here, Art. On identification of these compounds. If you, in fact, get something besides a grab sample, the thoroughly ground, the ground sample, the grab sample could have been contaminated.
+The bacterial side and the other thing, starting with GCMS, gas chromatography mass spec. There's very there's various methods of identification of various contaminants, and actually that's in fact the protocol that we would use to identify these compounds. And they're not easy. Excuse me. There's no mystery here, Art. On identification of these compounds. If you, in fact, get something besides a grab sample.
+
+[00:26:21] Art Bell:  
+Sure.
+
+[00:26:21] Mike Castle:  
+The stuff that fell to the ground, the ground sample, the grab sample, we're not sure-
+
+[00:26:23] Art Bell:  
+Could have been contaminated.
+
+[00:26:25] Mike Castle:  
+It could have been contaminated, yeah.
 
 [00:26:26] Art Bell:  
-It could have been contaminated.
-
-[00:26:27] Mike Castle:  
-Yeah.
-
-[00:26:28] Art Bell:  
-Sure. All right. Here's another angle of this that I want to try to understand. We have unbelievable number of reports of people with upper respiratory disease. So many reports, epidemic level than we've ever had before. So could there be a side effect, Mike? In other words, some goes up, but some comes down. Now something is coming down. Some residue or something from this is coming down, obviously. Would it likely have an effect on human beings breathing? You know, on the respiratory systems. Is that a reasonable guess?
+Sure. All right. Here's, here's another angle of this that I want to try to understand. We have unbelievable number of reports of people with upper respiratory disease. So many reports, epidemic level than we've ever had before. So could there be a side effect, Mike? In other words, some goes up, but some comes down. Now something is coming down. Some residue or something from this is coming down, obviously. Would it likely have an effect on human beings breathing? You know, on the respiratory systems. Is that a reasonable guess?
 
 [00:27:08] Mike Castle:  
 Absolutely. Speaking with Don about this very thing, my associate in Sarasota, as Don explained, anytime you ingest bacteria of any sort like that-
@@ -1323,7 +1335,13 @@ He said you're going to try to get you on your show.
 I see. Well, at the moment, other than what I've got planned, and I appreciate the invitation. I am not doing interviews. There will be a short rash of them coming up in connection with the book, The Coming Global Superstorm. It's a hell of a book. It really is a hell of a book, and so we are going to do interviews in connection with the book, but otherwise, I am not doing interviews and have been refusing them for quite some months now. That's just it. Has a lot to do with what's going on in my life and other things. But I'm not doing interviews, and so I would certainly do, Rob, if I were in a mode of doing interviews. But at the moment, we literally have been refusing all of them, all of them. First-time caller line, you are on the air. Good morning.
 
 [01:53:50] Caller 8:  
-Hello. Hello. Is this Art?
+Hello?
+
+[01:53:51] Art Bell:  
+Hello.
+
+[01:53:51] Caller 8:  
+Is this Art?
 
 [01:53:52] Art Bell:  
 Yes.

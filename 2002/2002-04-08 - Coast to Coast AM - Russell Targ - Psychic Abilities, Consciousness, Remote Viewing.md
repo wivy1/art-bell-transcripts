@@ -1403,7 +1403,7 @@ Oh, it's because they've mastered a body of knowledge and are very comfortable w
 Oh, you're quite right about that.
 
 [02:18:03] Russell Targ:  
-I was on a panel with Michio Kaku, and he said he soon will be able to answer all questions. And I said, "Well, what we know is that remote viewers can look into the distance and into the future." And he said, "Well, consciousness isn't part of physics." And I said, "But a person can affect your heart rate, can slow down your heart rate, and that'll show up on a meter. Aren't physicists concerned with meter readings and how fast their heart is going?" And he said, "I don't know about that data."
+I was on a panel with Michio Kaku, and he said he soon will be able to answer all questions. And I said, "Well, what we know is that remote viewers can look into the distance and into the future." And he said, "Well, consciousness isn't part of physics." And I said, "But a person can affect your heart rate, can slow down your heart rate, and that'll show up on a meter. Aren't physicists concerned with meter readings and how fast their heart is going?" And he said, "I don't know about that data." And I believe that.
 
 [02:18:38] Art Bell:  
 You know, that's most interesting. I've asked the good doctor about, for example, the Princeton studies, and presented him with some other evidence, and that's exactly how he always answers me as well. I'm not aware of that data. I said, and this was oh just two weeks ago. I had Dr. Kaku on. I said, well, you know, you're going to get some people sending you some information on all of this, and you can bet his mailbox.
@@ -1676,7 +1676,13 @@ But it's not so much a job for a remote viewer. Okay.
 Could we ask that people pray for these girls and to be returned on your show?
 
 [02:41:14] Art Bell:  
-You can always ask for that, sir. Yes, indeed, thank you. Yes, you can always ask for that. I don't know. I think regarding bin Laden, that there's not a lot of difference, Doctor. I mean, but you said it yourself, bin Laden. You might describe a cave he's in. Well, with a missing child, you might describe a room they're in, perhaps.
+You can always ask for that, sir. Yes, indeed, thank you. Yes, you can always ask for that. I don't know.
+
+[02:41:26] Russell Targ:  
+I think regarding bin Laden, that-
+
+[02:41:29] Art Bell:  
+There's not a lot of difference, Doctor. I mean, but you said it yourself, bin Laden. You might describe a cave he's in. Well, with a missing child, you might describe a room they're in, perhaps.
 
 [02:41:40] Russell Targ:  
 A team of people can often work with a map, however, and through a combination of dowsing and remote viewing and intuition, mark the map and find out where it is.

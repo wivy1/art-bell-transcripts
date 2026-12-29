@@ -198,7 +198,19 @@ I came across this purely by accident. I have an old, obsolete BlackBerry smartp
 A BlackBerry smartphone?
 
 [00:25:30] Patrick Burns:  
-I don't even use it as a phone anymore. I have the radio turned off on it. It's a glorified audio recorder. Not kidding you. The voice note app that comes with this particular phone.
+I don't even use it as a phone anymore. I have the radio turned off on it. It's a glorified audio recorder.
+
+[00:25:38] Art Bell:  
+It figures.
+
+[00:25:39] Patrick Burns:  
+Not kidding you.
+
+[00:25:40] Art Bell:  
+Oh, it figures.
+
+[00:25:40] Patrick Burns:  
+The voice note app that comes with this particular phone, for whatever reason-
 
 [00:25:43] Art Bell:  
 It's digital, right?
@@ -207,7 +219,13 @@ It's digital, right?
 Yes, yes, sir.
 
 [00:25:46] Art Bell:  
-Yes. I know. See, I knew there'd be a use for those things before it was all over, before the world ended, and you found one. Hold on, hold on. Patrick. It just figures, a BlackBerry. Where else? Midnight in the Desert. EVPs tonight. Prepare yourself.
+Yeah.
+
+[00:25:47] Patrick Burns:  
+Yes. I know.
+
+[00:25:49] Art Bell:  
+See, I knew there'd be a use for those things before it was all over, before the world ended, and you found one. Hold on, hold on. Patrick. It just figures, a BlackBerry. Where else? Midnight in the Desert. EVPs tonight. Prepare yourself.
 
 [00:26:36] Ross Mitchell (recording):  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.

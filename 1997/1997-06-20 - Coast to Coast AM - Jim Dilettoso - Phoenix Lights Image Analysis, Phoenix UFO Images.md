@@ -170,7 +170,25 @@ The V formation was the eight o'clock stuff.
 Right. Huh. And by the time it had come, well, basically all the time it was V formation, except when people were seeing pairs of isolated lights, large orbs. What was seen by truck driver Bill Greiner over Luke Air Force Base was a pair of orbs.
 
 [00:17:58] Art Bell:  
-Right. Talkback live, which tried to do a whole segment on it earlier on CNN, and then got interrupted by some sort of breaking news about tobacco, right? They're saying the whole thing lasted 106 minutes. Yes, and they're classifying it as one incident.
+Right. The Talkback Live, which tried to do a whole segment on it earlier on CNN,
+
+[00:18:04] Jim Dilettoso:  
+Mm-hmm.
+
+[00:18:05] Art Bell:  
+And then got interrupted by some sort of breaking news about tobacco,
+
+[00:18:08] Jim Dilettoso:  
+Right.
+
+[00:18:09] Art Bell:  
+Um, said the entire - they're saying the whole thing lasted 106 minutes.
+
+[00:18:17] Jim Dilettoso:  
+Yes.
+
+[00:18:18] Art Bell:  
+And they're classifying it as one incident.
 
 [00:18:21] Jim Dilettoso:  
 Yes,

@@ -2228,10 +2228,10 @@ Ah, me too.
 And I loved your book.
 
 [03:02:17] Art Bell:  
-Thank you. Oh, thank you. *The Quickening*, yes, that is a good book. I sincerely mean it. Not just to push my book. It's a good book. It's an important book. A very very very important book. Please read it. Eventually, I suppose, if you cannot afford to buy it, it'll show up in a library. It'll show up in a place where you can read it. Please read it. It really is an important book. If you can afford to buy it, the number to you can still get an autograph copy just by calling 1-800-864-7991, 1-800-864-7991. East of the Rockies, you're would have been on the air. You're a dial tone. West of the Rockies, you're on the air.
+Thank you. Oh, thank you. *The Quickening*, yes, that is a good book. I sincerely mean it. Not just to push my book. It's a good book. It's an important book. A very very very important book. Please read it. Eventually, I suppose, if you cannot afford to buy it, it'll show up in a library. It'll show up in a place where you can read it. Please read it. It really is an important book. If you can afford to buy it, the number to you can still get an autograph copy just by calling 1-800-864-7991, 1-800-864-7991. East of the Rockies, you're would have been on the air. You're a dial tone. West of the Rockies, you're on the air. Hi.
 
 [03:03:13] Caller 26 (Dave):  
-Hi. Hi. Yeah. This is Dave from Tracy, California.
+Hi. Yeah. This is Dave from Tracy, California.
 
 [03:03:15] Art Bell:  
 Hi, Dave.

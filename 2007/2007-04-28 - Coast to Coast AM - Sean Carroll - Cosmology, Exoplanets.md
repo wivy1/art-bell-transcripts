@@ -415,10 +415,16 @@ I don't have a computer yet, but I sure would have liked to see that. And I have
 Ariel. Ariel. I think one is going to be it for some period of time.
 
 [00:37:35] Caller 8 (Cheryl):  
-Oh, probably. I'm a cat lover just like you too, and I was wondering what little Dolly and Abby and the other one what they look like.
+Oh, probably. I'm a cat lover just like you too, and I was wondering what little Dolly and Abby and the other one -
 
 [00:37:45] Art Bell:  
-Yeah, or what they look like. Well, again, if you had a computer, you'd know that because I'm posting pictures of little fur balls all the time. Abby and Dolly get along. Oh, they're fast friends, very fast friends, as those of you with computers have seen. Yeti holds himself above Dolly to some degree, and Dolly is jealous of Yeti. And whenever Yeti comes near me, Dolly runs over and swings her little paws at him, driving him away. Now I don't understand how that's occurring because Yeti is at least four times the weight of Dolly and could easily trounce Dolly, but doesn't. Wildcard line, you're on the air. Hi,
+Yeti.
+
+[00:37:45] Caller 8 (Cheryl):  
+What they look like. Yeah.
+
+[00:37:46] Art Bell:  
+Or what they look like. Well, again, if you had a computer, you would, you'd know that because I'm posting pictures of little fur balls all the time. Abby and Dolly get along. Oh, they're fast friends, very fast friends, as those of you with computers have seen. Yeti holds himself above Dolly to some degree, and Dolly is jealous of Yeti. And whenever Yeti comes near me, Dolly runs over and swings her little paws at him, driving him away. Now I don't understand how that's occurring because Yeti is at least four times the weight of Dolly and could easily trounce Dolly, but doesn't. Wildcard line, you're on the air. Hi,
 
 [00:38:29] Caller 9 (Jeff):  
 Hi. This is Jeff from Bountiful, Utah.

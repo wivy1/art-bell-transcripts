@@ -332,13 +332,13 @@ And by the time you get down through the mantle, which is what the layers above 
 Okay, do we know this for sure, or is this the best guess?
 
 [00:51:54] Tom Van Flandern:  
-This is best guess. That is, we can make certain properties, such as the density from the gravity field, such as the where the how deep the transition is from the mantle to the core through seismic waves from earthquakes that pass right through the earth. We can make all kinds of measurements, but then from those measurements, we're just making our best guess of what the chemical composition is and what the conditions are like down there.
+This is best guess. That is, we can make measurements of certain properties, such as the density from the gravity field, such as the where the how deep the transition is from the mantle to the core through seismic waves from earthquakes that pass right through the earth. We can make all kinds of measurements, but then from those measurements, we're just making our best guess of what the chemical composition is and what the conditions are like down there.
 
 [00:52:24] Art Bell:  
 All right, let us presume for the sake of the conversation that is exactly the case. What kind of change of state could occur, and what could cause such a change of state that would so destabilize a planet that it would implode or explode?
 
 [00:52:39] Tom Van Flandern:  
-Well, planet- Taking ours as an example, as you have described it, you would have to gradually be changing the conditions to cause something to happen. Because if a planet reaches a steady state where there's a balance between heat intake and heat radiated, then not much is likely to happen to it, even in the deep interior. However, we know from actual measurements of the outer planets in the solar system today-Jupiter, Saturn, Uranus, and Neptune-that these planets are radiating more heat back into space. In Jupiter's case, twice as much heat is radiated back into space than it's presently taking in from the sun. So there have to going on inside the planet that are generating heat too, and at a rate that is at least as strong as the heat coming in from the sun. In the Earth, there is also an excess of heat outflow from heat intake, but it's relatively small. The dominant source of the Earth's heat is the sun, and the extra heat from the interior is believed to be caused from the decay of radioactive elements in the deep interior of the Earth.
+Well, planet- Taking ours as an example, as you have described it, you would have to gradually be changing the conditions to cause something to happen. Because if a planet reaches a steady state where there's a balance between heat intake and heat radiated, then not much is likely to happen to it, even in the deep interior. However, we know from actual measurements of the outer planets in the solar system today-Jupiter, Saturn, Uranus, and Neptune-that these planets are radiating more heat back into space. In Jupiter's case, twice as much heat is radiated back into space than it's presently taking in from the sun. So there have to be processes going on inside the planet that are generating heat too, and at a rate that is at least as strong as the heat coming in from the sun. In the Earth, there is also an excess of heat outflow from heat intake, but it's relatively small. The dominant source of the Earth's heat is the sun, and the extra heat from the interior is believed to be caused from the decay of radioactive elements in the deep interior of the Earth.
 
 [00:53:57] Art Bell:  
 So, would be your view that though we're not perfectly stable, we're probably stable enough that we're not going to blow up or implode?
@@ -623,7 +623,7 @@ Well, it wouldn't have been an unreasonable voyage. I believe it's thought that 
 That's right, with our technology now.
 
 [01:28:47] Art Bell:  
-So, assuming that they were fairly sophisticated spacefarers, and they must have been to build that base, they could have conceivably and reasonably made that trip?
+So, assuming that they were fairly sophisticated spacefarers, and they must have been to build that face, they could have conceivably and reasonably made that trip to Earth?
 
 [01:28:59] Tom Van Flandern:  
 Yes, that's right. That would not be an unreasonable trip at all for them to make. Once they get here, chances are they're not going to be adapted to our atmosphere. They would probably not find it immediately breathable without spacesuits. But we're talking about in this conjectural scenario. We're talking about civilization that had long since reached the point of space travel. So it's not an unreasonable additional conjecture that they knew a little bit more about DNA than we know now, and we are already finding out some amazing things about DNA.
@@ -695,7 +695,7 @@ Well, that's what I mean. So, you've been sort of issuing these warnings, and th
 Yes, it is.
 
 [01:36:13] Art Bell:  
-And he suggested we'll be missing a very good opportunity to get some pictures of Cydonia. Dr. Malin did not at all seem convinced. He said, "I certainly am going to try," but he didn't seem convinced at all that he would get pictures of Cydonia. So. My question is, if you embrace Brookings, and I do, I think it's correct. There would be a great disruption of the force, Doctor. Even if he did get a photograph, now he says, "Of course, you know, I'd be the most famous man around, and I'd get a Nobel and all the rest of it if I were to prove this." I am not convinced that that information would be released. Are you?
+And he suggested we'll be missing a very good opportunity to get some pictures of Cydonia. Dr. Malin did not at all seem convinced. He said, "I certainly am going to try," but he didn't seem convinced at all that he would get pictures of Cydonia. So I guess my question is, if you embrace Brookings, and I do, I think it's correct. There would be a great disruption of the force, Doctor. Even if he did get a photograph, now he says, "Of course, you know, I'd be the most famous man around, and I'd get a Nobel and all the rest of it if I were to prove this." I am not convinced that that information would be released. Are you?
 
 [01:37:03] Tom Van Flandern:  
 Well, it's a question worthy of being asked. But the that decision and the information itself will be in the hands of Mike Malin, not anybody else at NASA. And Mike Malin is not a NASA employee. He's a private contractor, but he has been charged as the principal investigator of this mission. He built the camera that is on the spacecraft. He determines its usage. He gets the images as they come in. Sets the priorities for the targeting and does the quick look on the images and decides what's going to be released and when.
@@ -746,7 +746,7 @@ Once again, here I am, Doctor Tom Van Flandern, who, by the way, in case you hav
 Well, yeah, these are all interesting issues that you raise. I would feel a lot better about it if Mike Malin expressed his scientific objectivity on the matter and reassured us that he was not going to be influenced by peer pressure or personal beliefs. But that hasn't happened. Yes, he would probably have to go to NASA with the pictures. He would certainly not take it upon himself to either release them or to suppress them without consulting with other officials. And I'd say with something of this importance, the decision would ultimately go to the president. I imagine that the decision would ultimately be to release the information. After all, it's knowledge, knowledge which is part of NASA's mission and in the public domain. This is not part of any classified or military or secret program. It's it is for the benefit of mankind.
 
 [01:44:29] Art Bell:  
-Let me tell you a little story, personal story. I'm now on the air at 400 radio stations. I don't know millions, 15 million people maybe. Anything I say gets magnified a million times. Any little sentence, any little utterance doesn't matter. I play on the edge with my radio program, and I'm liable to have anybody on. If I have somebody on who claims to be, for example, a witch, or somebody who will come on and explain they practice the darker crafts, or that they don't believe precisely in the God of the Bible as described in the Bible, I assure you, Doctor, 20% of the mail and responses that I get, which number in the thousands over any given show of that sort, will feel that I am the devil incarnate, that I ought to be burned at the stake, that I shouldn't be allowed into or even allow to be broadcasted, this kind of material, I will get threats. I just can't begin to tell you. A good 20%, doctor, really go off the deep end in response to any sort of broadcast of that sort. Now, I think that translates pretty well into the general population.
+Let me tell you a little story, personal story. I'm now on the air at 400 radio stations. I don't know millions, 15 million people maybe. Anything I say gets magnified a million times. Any little sentence, any little utterance doesn't matter. I play on the edge with my radio program, and I'm liable to have anybody on. If I have somebody on who claims to be, for example, a witch, or somebody who will come on and explain they practice the darker crafts, or that they don't believe precisely in the God of the Bible as described in the Bible, I assure you, Doctor, 20% of the mail and responses that I get, which number in the thousands over any given show of that sort, will feel that I am the devil incarnate, that I ought to be burned at the stake, that I shouldn't be allowed to delve into or even allow to be broadcasted, this kind of material, I will get threats. I just can't begin to tell you. A good 20%, doctor, really go off the deep end in response to any sort of broadcast of that sort. Now, I think that translates pretty well into the general population.
 
 [01:46:01] Tom Van Flandern:  
 Uh-huh.
@@ -785,7 +785,7 @@ Conceptually, according to this theory, nothing. This is not an explosion into s
 But nothing is still empty space.
 
 [01:49:16] Tom Van Flandern:  
-Yes, these are good philosophical questions. I the theory just does not stand up to sound logical underpinnings of its philosophy. But more, we can debate philosophy forever. More relevant is, does it stand up to observational tests of its own prediction?
+Yes, these are good philosophical questions. I think that the theory just does not stand up to sound logical underpinnings of its philosophy. But more, we can debate philosophy forever. More relevant is, does it stand up to observational tests of its own prediction?
 
 [01:49:38] Art Bell:  
 Well, as evidence, of course, they will cite the fact that everything seems to be flying apart, and they will cite as evidence of that the increasing redshift, as though it all came from one place originally.
@@ -1265,10 +1265,22 @@ You mean kind of like the story of the ark?
 I'm not sure how you mean that.
 
 [02:27:38] Art Bell:  
-Well, in other words, as Mars or as rather the parent planet was preparing to blow up, to bring everything on, seed a new planet.
+Well, in other words, as Mars or as rather the parent planet was preparing to blow up, in effect there would have been-
+
+[02:27:47] Caller 4 (Darren):  
+Yeah, yeah, yeah.
+
+[02:27:48] Art Bell:  
+There would have been an ark to bring two of everything along, seed a new planet.
 
 [02:27:52] Caller 4 (Darren):  
-Right. They knew their own planet was demise was coming, and so they sent yes a start here and built on their own moon, a face with answers to our own origins.
+Right. They knew their own planet was demise was coming, and so they sent-
+
+[02:27:57] Art Bell:  
+Yes.
+
+[02:27:58] Caller 4 (Darren):  
+A start here and built on their own moon, a face with answers to our own origins.
 
 [02:28:07] Art Bell:  
 Mm-hmm. All right. I suppose, Doctor, if you can imagine one, you can imagine the other.

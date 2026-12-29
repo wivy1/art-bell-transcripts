@@ -1437,7 +1437,13 @@ All right, Dean was there. Janine Redman and I, and Dean brought in some very, v
 I believe that could be true. Yes,
 
 [01:53:41] Dianne Arcangel:  
-Just for the two cameras. So of course, with the cameras, Stanford, who was the rental company, sent in what I would call a bouncer. It was a protector, someone to protect their precious equipment. We brought in six people before George Anderson to test the circumstances, we had a room. We put the two cameras. We had all sorts of measuring equipment, and this, by the way, is in the book. It measured the heat in the room, any kind of temperature change.
+Just for the two cameras. So of course, with the cameras, Stanford, who was the rental company, sent in what I would call a bouncer. It was a protector, someone to protect their precious equipment.
+
+[01:53:54] Art Bell:  
+Uh-huh.
+
+[01:53:55] Dianne Arcangel:  
+We brought in six people before George Anderson to test the circumstances, we had a room. We put the two cameras. We had all sorts of measuring equipment, and this, by the way, is in the book. It measured the heat in the room, any kind of temperature change.
 
 [01:54:13] Art Bell:  
 Right.

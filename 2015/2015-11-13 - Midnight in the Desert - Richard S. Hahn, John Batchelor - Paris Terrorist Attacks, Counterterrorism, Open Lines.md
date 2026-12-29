@@ -119,7 +119,13 @@ What do you think? You can take a shot at this if you want to. Has changed in Am
 Specifically, what has changed is our methods of communication. The director of the FBI testified this summer about the fact of the matter that things like Twitter allow these organizations to be literally in the pocket of people who may be recruited. That didn't exist 10 years ago. These days, you start visiting various websites, you communicate with people on Twitter, and suddenly, in your pocket, there's constant reminders that, gee, you could, you know, you may be a bus driver in New Jersey, but you could be a jihadi. You could be a freedom fighter for the you know the great Islamification of the world, and that's the sort of thing that I think has really influenced a lot of young people and not only recruited them to take terrorist actions, but recruited them to do other things to support organizations, including raising money and sending money on onto the organizations.
 
 [00:19:13] Art Bell:  
-So basically, your answer is social media. Yes. Okay, that's a pretty good area to explore social media. So should we go to the twitters of the world? There are now many of them like that, I suppose. And then there's even the dark net. I have no idea how we control that. That's probably where they're communicating. But I mean, should we go to these? The Twitters allow real distribution to the masses, and so should they responsibly stop this? In your
+So basically, your answer is social media.
+
+[00:19:17] Richard S. Hahn:  
+Yes, exactly.
+
+[00:19:18] Art Bell:  
+Okay, that's a pretty good area to explore social media. So should we go to the twitters of the world? There are now many of them like that, I suppose. And then there's even the dark net. I have no idea how we control that. That's probably where they're communicating. But I mean, should we go to these? The Twitters allow real distribution to the masses, and so should they responsibly stop this? In your
 
 [00:19:47] Richard S. Hahn:  
 Now that now we're getting into the area of that that Mr. Edward Snowden obviously took umbrage to, and that is you know at what point does the government intrude into these sorts of communications?
@@ -1300,7 +1306,25 @@ I love you.
 But you may have noticed that when you get on the line, you automatically begin hearing, you know, the audio from the show. So at that point, you can turn your radio down.
 
 [01:46:44] Caller 15 (Spike):  
-Okay. Well, it was I could listen to you on the phone, and then it would come on the radio. That was cool. But anyway, I'm an ex-vet, right? I'm an ex-combat vet, right? And I'm tempered by war and disciplined by a hardened bittersweet. When I got out of the military, I commanded a 15-man fire team, and we guarded nuclear weapons, warheads, components. I even guarded the president of the United States. My call sign was Spike. S-P-I-K-E.
+Okay. Well, it was I could listen to you on the phone, and then it would come on the radio. That was cool. But anyway,
+
+[01:46:53] Art Bell:  
+That's how it works.
+
+[01:46:53] Caller 15 (Spike):  
+I'm an ex-vet.
+
+[01:46:55] Art Bell:  
+Right.
+
+[01:46:55] Caller 15 (Spike):  
+I'm an ex-combat vet.
+
+[01:46:57] Art Bell:  
+Right.
+
+[01:46:57] Caller 15 (Spike):  
+And I'm tempered by war and disciplined by a hardened bittersweet. When I got out of the military, I commanded a 15-man fire team, and we guarded nuclear weapons, warheads, components. I even guarded the president of the United States. My call sign was Spike. S-P-I-K-E.
 
 [01:47:22] Art Bell:  
 I got it.

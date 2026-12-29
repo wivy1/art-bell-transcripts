@@ -369,7 +369,25 @@ But any rate, I mean that's not the voice of the scientist. That's the voice of 
 Yes.
 
 [00:31:00] Budd Hopkins:  
-And but this is the point I'd like to make. He started attacking abductees a long time ago, saying if they really had these experiences, they would report them to the FBI. Which is kind of funny if you're Charles Hickson and you're in Tuscaloosa, Mississippi, in the middle of the night. How do you find the FBI? Absolutely. You go to the local police. But any rate, he said the reason they don't report to the FBI is because there's a federal law against falsely reporting a kidnapping, which would imply that they are aware of that law and therefore they're they've made up the whole story. They're afraid to report it. Right. Well, of course, to report it, that the police is a there's a state law always against falsely reporting a kidnapping too. It's the same same thing. It doesn't make any difference. You don't have to bring in the FBI.
+And but this is the point I'd like to make. He started attacking abductees a long time ago, saying if they really had these experiences, they would report them to the FBI. Which is kind of funny if you're Charles Hickson and you're in Pascagoula, Mississippi, in the middle of the night.
+
+[00:31:15] Art Bell:  
+Sure.
+
+[00:31:16] Budd Hopkins:  
+How do you find the FBI?
+
+[00:31:17] Art Bell:  
+Absolutely.
+
+[00:31:17] Budd Hopkins:  
+You go to the local police. But any rate, he said the reason they don't report to the FBI is because there's a federal law against falsely reporting a kidnapping, which would imply that they are aware of that law and therefore they're, since they've made up the whole story, they're afraid to report it.
+
+[00:31:31] Art Bell:  
+Right.
+
+[00:31:31] Budd Hopkins:  
+Well, of course, to report it to the police is a there's a state law always against falsely reporting a kidnapping too. It's the same same thing. It doesn't make any difference. You don't have to bring in the FBI.
 
 But years ago, under the Freedom Information Act, we got a an internal FBI memo describing an abduction reported to it in 1967, and copies of that was sent to Klass, of course. Meanwhile, when I did the Oprah Winfrey Show with him one time, the only time I and I will never do it again. The only time I ever appeared with him, I handed him a copy of my letter to the FBI reporting all of the cases that I had been working on and demanding an investigation.
 
@@ -558,7 +576,10 @@ Portland, Oregon.
 Portland, Oregon. All right, go ahead.
 
 [00:50:38] Caller 1:  
-Well, I had a recent experience, and I was just wondering how familiar this is. Not too long ago, I was I had just gone to bed with my fiance, and it was quite late. It was about midnight, and I felt as though something had entered my room. Mm-hmm.
+Well, I had a recent experience, and I was just wondering how familiar this is. Not too long ago, I was I had just gone to bed with my fiance, and it was quite late. It was about midnight, and I felt as though something had entered my room.
+
+[00:50:56] Budd Hopkins:  
+Mm-hmm.
 
 [00:50:57] Caller 1:  
 And I opened my eyes or tried to open my eyes, and my vision started to just kind of blur, and then my hearing went out, and I was completely paralyzed. And all I really do remember seeing is something kind of dark, and not too huge, but kind of large. And then I remember trying to yell or scream for my fiance, and all I remember being able to do is kind of mumble and groan a little bit. And then not too long after that, he was shaking me, trying to as if he was trying to wake me up. And then after that had happened, I still couldn't move or hear or anything. And then there was like this loud wind in my ears, and then I was able to get up and scream and tell them to turn the lights, and that's basically all I remember. Except for that, the next morning I woke up and had a bruise across my shoulder that hadn't been there before.
@@ -1416,14 +1437,32 @@ Yes, I'm calling from Seattle, Washington.
 Seattle, yes.
 
 [01:38:02] Caller 13:  
-Budd. Mm-hmm. Yes, hi, Budd. Listen, I've been trying to discuss this situation for a long time, and I tried calling that number out in Arizona, and they would never return my call. Here's what happened: the night that all of the lights went out on the East Coast, I think it was like '65 or '66. Well, that afternoon, while I was with my parent, my mother, we were driving in West Covina, California, and I would say I saw a flying saucer.
+Budd?
+
+[01:38:02] Budd Hopkins:  
+Mm-hmm.
+
+[01:38:03] Caller 13:  
+Yes, hi, Budd. Listen, I've been trying to discuss this situation for a long time, and I tried calling that number out in Arizona, and they would never return my call. Here's what happened: the night that all of the lights went out on the East Coast, I think it was like '65 or '66. Well, that afternoon, while I was with my parent, my mother, we were driving in West Covina, California, and I would say I saw a flying saucer.
 
 This thing was about, I'd say, it was between seven and eight thousand feet. I was amazed at the time because I was a young fellow, about 15. I saw three or four jet planes following it, and I noticed that they fired what I thought was a missile, and the thing exploded. And it was headed eastbound. This would have been toward the Pomona area.
 
 And that night, as I say, all of the lights went out on the East Coast. The lights also went out in the San Gabriel Valley of California around 8:30 that night.
 
 [01:39:11] Budd Hopkins:  
-Well, now you said you reported this to a number in Arizona. I'm not sure what number. There are lots of numbers that come and go here. Yes. What I would appreciate if you could write to us at the address that we've given, and we have somebody get in touch with you to get some more information. Yes, be happy to. And I thank you very much.
+Well, now you said you reported this to a number in Arizona. I'm not sure what number. There are lots of numbers that come and go here.
+
+[01:39:17] Caller 13:  
+Yes.
+
+[01:39:17] Budd Hopkins:  
+What I would appreciate if you could write to us at the address that we've given, and we have somebody get in touch with you to get some more information.
+
+[01:39:24] Caller 13:  
+Yes, be happy to.
+
+[01:39:25] Budd Hopkins:  
+And I thank you very much.
 
 [01:39:27] Art Bell:  
 All right, thank you, caller. Bye. But what about effects of UFOs electromagnetic effects on radios, television, automobiles? Any sense to any of that?

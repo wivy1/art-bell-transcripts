@@ -728,10 +728,22 @@ KSTE, in Sacramento, and I believe they're on 650 on the dial.
 That's great, and your show is great. Okay, I enjoy it every Sunday also.
 
 [01:04:00] Art Bell:  
-Thank you very much for the call, sir. On the first-time caller line, you're on the air with Katharina Wilson. Hello. Yes, hello.
+Thank you very much for the call, sir. On the first-time caller line, you're on the air with Katharina Wilson.
+
+[01:04:05] Caller 2 (Julie):  
+Hi, Art.
+
+[01:04:05] Art Bell:  
+Hello.
+
+[01:04:06] Caller 2 (Julie):  
+Art?
+
+[01:04:06] Art Bell:  
+Yes, hello.
 
 [01:04:07] Caller 2 (Julie):  
-Yes, hi, Eric. This is Julie from Eagle River.
+Yes, hi, Art. This is Julie from Eagle River.
 
 [01:04:10] Art Bell:  
 Eagle River, Alaska. Okay, you're gonna have to speak up for us, good and loud.

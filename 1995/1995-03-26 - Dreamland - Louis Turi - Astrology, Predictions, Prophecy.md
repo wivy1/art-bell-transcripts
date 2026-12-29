@@ -973,10 +973,10 @@ The moon control our psyche. When she is waxing, like the farmers used to do, th
 All right, East of the Rockies, you're on the air with Dr. Turi. Where are you calling from, please?
 
 [00:57:13] Caller 12:  
-I'm calling from Chapel Hill, North
+I'm calling from Chapel Hill.
 
 [00:57:15] Art Bell:  
-Carolina.
+North Carolina?
 
 [00:57:16] Caller 12:  
 Uh-huh.

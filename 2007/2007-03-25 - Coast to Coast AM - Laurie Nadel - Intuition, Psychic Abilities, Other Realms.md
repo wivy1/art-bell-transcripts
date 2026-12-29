@@ -1199,8 +1199,8 @@ Well, if they can be averted, if they can be averted, then we're not marionettes
 [02:34:41] Laurie Nadel:  
 Exactly, exactly, and that's why you get the voice that says "jump" or the feeling that says, you know, "stop the car," because you're being given advance information. The decision to act on it-I mean, that's where your free will comes in.
 
-[02:34:57] Art Bell:  
-All right, very quickly, Rodney in Hampton, Virginia, you're on with Dr. Nadel.
+[02:34:56] Art Bell:  
+Mm-hmm. All right, very quickly, Rodney in Hampton, Virginia, you're on with Dr. Nadel.
 
 [02:35:03] Caller 23 (Rodney):  
 Hello, Dr. Nadel, Art, and the thing I wanted to ask: How do you make this stop? Because this synchronicity thing has been just happening more and more frequently, and then it's hard to stop. I had a vision the other day, four days before the event. I saw one of our officers being hit in the head by somebody, and sure enough, it happened. But it was okay.

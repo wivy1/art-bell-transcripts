@@ -68,7 +68,13 @@ Absolutely, control. Constantine thought it would be a good idea to consolidate 
 So you in no way deny Jesus. You simply deny the accuracy of his teachings. Well, I think it was no, that's wrong. I'm sorry. The way they were passed on.
 
 [00:09:02] Elizabeth Clare Prophet:  
-That's right, and Origen of Alexandria, and many very sharp people were not able to undo this. So Nicaea led inevitably to the rejection of reincarnation, since reincarnation goes along with the idea that salvation is a matter of individual effort rather than status in the church.
+That's right, and Origen of Alexandria, and many very sharp people were not able to undo this. So Nicaea led inevitably to the rejection of reincarnation,
+
+[00:09:13] Art Bell:  
+Mm-hmm.
+
+[00:09:14] Elizabeth Clare Prophet:  
+since reincarnation goes along with the idea that salvation is a matter of individual effort rather than status in the church.
 
 [00:09:22] Art Bell:  
 Elizabeth, what do you consider to be the best evidence for reincarnation? Regressive hypnosis, that sort of thing. What is the best evidence?
@@ -437,7 +443,13 @@ Of course. I...
 There's no question about that.
 
 [00:45:41] Art Bell:  
-All right. So that the audience might understand and I might understand. I read a lot of the Heaven's Gate material, and frankly, there is not a lot of difference in terms of what they believed regarding planes of existence and some of what you talk about. What is the difference between the path that they took and the path that you are on?
+All right. So that the audience might understand and I might understand. I read a lot of the Heaven's Gate material,
+
+[00:45:50] Elizabeth Clare Prophet:  
+Yes.
+
+[00:45:50] Art Bell:  
+and frankly, there is not a lot of difference in terms of what they believed regarding planes of existence and some of what you talk about. What is the difference between the path that they took and the path that you are on?
 
 [00:46:09] Elizabeth Clare Prophet:  
 On the path that I'm on, suicide is always unacceptable because it's taking God into your own hands, and that's what I feel is the downfall of anyone who takes his life.

@@ -340,7 +340,19 @@ I was stunned, more than anything else. It was just kind of a, it was actually k
 A neutral feeling.
 
 [00:27:30] Sarah:  
-Yeah. Kind of. Okay. Where am I? And why am I here? And why is it that there's nothing here but me?
+Yeah. Kind of. Okay. Where am I? And why am I here?
+
+[00:27:37] Art Bell:  
+Yeah.
+
+[00:27:37] Sarah:  
+And why is it that there's nothing
+
+[00:27:40] Art Bell:  
+Yeah.
+
+[00:27:40] Sarah:  
+here but me?
 
 [00:27:42] Art Bell:  
 Right. No sense of anything else, any other presence, beings, or
@@ -526,7 +538,13 @@ Yes, I was
 On your bike when you got hit by a hit-and-run driver.
 
 [00:33:47] Sarah:  
-Yes, in fact, I was getting ready to get getting ready to do a job as a deaconess at the church the very next day, and I was coming home happy, happy, happy when this happened to me.
+Yes, in fact, I was
+
+[00:33:48] Art Bell:  
+Oh, boy.
+
+[00:33:49] Sarah:  
+getting ready to ha- I get- getting ready to do a job as a deaconess at the church the very next day, and I was coming home happy, happy, happy when this happened to me.
 
 [00:33:59] Sarah:  
 So I was on top of the world at that point.
@@ -1726,7 +1744,7 @@ Well, I know that I know it's hard to describe. It is hard to put in words. I, b
 You know, Art, a real classic word used to describe these experiences and is ineffable, and the word means you simply can't put the experience in words, and that's so typical of what the barriers are of people trying to describe the rather profound experiences they've been through.
 
 [01:53:24] Caller 2:  
-I mean, I was wondering if maybe I had, see, I wasn't at home. I had been working late that night, and I actually slept, went upstairs where I was working, and slept on a cot in a sleeping bag. And you know, I mean, because I wasn't at home, I wasn't in my bed, you know, and it was just, you know, I just got up and paced around and said, "What the heck just happened to me? Did I lose consciousness? Was I suffocating in the sleeping bag, or you know, was I having sleep apnea?" You- I said, I don't know if it was a actual NDE or OBE gone terribly bad, because I really don't know that that much about it.
+I mean, I was wondering if maybe I had, see, I wasn't at home. I had been working late that night, and I actually slept, went upstairs where I was working, and slept on a cot in a sleeping bag. And you know, I mean, because I wasn't at home, I wasn't in my bed, you know, and it was just, you know, I just got up and paced around and said, "What the heck just happened to me? Did I lose consciousness? Was I suffocating in the sleeping bag, or you know, was I having sleep apnea?" You know, um, as I said, I don't know if it was a actual NDE or OBE gone terribly bad, because I really don't know that that much about it.
 
 [01:54:11] Art Bell:  
 Believe me, I understand, and I want to thank you for the call. And I'm going to pause for a specific reason here for a moment. We'll be right back. With Y2K looming ever nearer every day, many many experts are advising it to be a great time to have some gold on hand for your personal protection. Gold is an ideal hedge against a falling stock market should it do that because it moves generally in the direction opposite to the market. Gold is a great bargain right now. It's selling at less than 40% of its previous high. For over 5,000 years, gold has been the financial measure of wealth. Certainly, gold will always be a safe haven. Countries, central banks, all hold gold for financial protection. Why not? You- my friends at David Hall's North American Trading, are suggesting that now is an ideal time to move some of your assets into gold, and I agree. As a service to my listeners, David Hall's North American Trading will now sell you gold bullion at their actual cost. They're doing this because they hope to sell you other products in the future. I said at cost. Call today 1-800-359-4255. Truly a great deal. Write the number down 1-800-359-4255. Well, all right. I was trying to get through to somebody that sent me a very, very interesting email, and I'm going to read it to you. I'm going to try to get through to them here at the top of the hour. I didn't manage it because I couldn't get a line, you two. But here it is. I listened to Sarah about her experience while she was in. Let me see. Let me bring back up everybody. Do we have everybody here?

@@ -1934,7 +1934,22 @@ Well, let me put it this way. I think that the compromise is a compromise that l
 How many stem cell lines do you think Bill Clinton would have given us?
 
 [02:40:16] Ronald Munson:  
-I think he would have let us have what we needed. That would be the right way to go. But you know, we live in a society in which compromise is necessary to get along.
+I think he would have let us have what we needed.
+
+[02:40:20] Ronald Munson:  
+And I think
+
+[02:40:20] Art Bell:  
+Okay, no, I'll - I'll stay away.
+
+[02:40:21] Ronald Munson:  
+that would be the right way to go. But you know, we live in a society in which compromise
+
+[02:40:28] Art Bell:  
+Yes, we do.
+
+[02:40:28] Ronald Munson:  
+is necessary to get along.
 
 [02:40:30] Art Bell:  
 Uh-huh. And if I don't go to these phones, I'll be shot. East of the Rockies, you're on the air with Professor Munson. Good morning.
@@ -2186,7 +2201,13 @@ I'm sorry, I'm ignorant on the topic.
 You don't know about the Raelians? Really?
 
 [02:52:47] Ronald Munson:  
-I'm sorry. Oh, it's not a proud ignorance; it's just a real ignorance.
+I'm sorry.
+
+[02:52:48] Art Bell:  
+Oh.
+
+[02:52:48] Ronald Munson:  
+It's not a proud ignorance; it's just a real ignorance.
 
 [02:52:52] Art Bell:  
 Oh well, they're big time into cloning, and they may have somebody.

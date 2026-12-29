@@ -638,7 +638,13 @@ I see.
 And while I'm writing, I'm listening to it because you're on the air when I'm actually writing in the morning.
 
 [01:12:49] Art Bell:  
-I see. When did the news reach you, Stuart, that I had written a book called The Quickening? Because I assume the emails probably went both ways.
+I see.
+
+[01:12:49] Stuart Wilde:  
+Yeah.
+
+[01:12:51] Art Bell:  
+When did the news reach you, Stuart, that I had written a book called The Quickening? Because I assume the emails probably went both ways.
 
 [01:12:57] Stuart Wilde:  
 A few people emailed me to let me know. I mean, I don't know when your book came out, but was it like about nine months or a year ago or something?

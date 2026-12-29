@@ -55,7 +55,13 @@ Well, that was my big claim to fame. I think. But the thing is I mean what is in
 1,480 to be exact.
 
 [00:08:37] Kevin D. Randle:  
-I was close. And to make these determinations is just incredible. And now they have a structure that they can't explain scientifically, other than it might be artificial, and that would be just wonderful news. Although I think given the distance, we don't need to worry about them showing up tomorrow, unless they understand something about space travel that we do not. And obviously, if you're traveling interstellar distances, you certainly do.
+I was close.
+
+[00:08:39] Art Bell:  
+Mm-hmm.
+
+[00:08:39] Kevin D. Randle:  
+And to make these determinations is just incredible. And now they have a structure that they can't explain scientifically, other than it might be artificial, and that would be just wonderful news. Although I think given the distance, we don't need to worry about them showing up tomorrow, unless they understand something about space travel that we do not. And obviously, if you're traveling interstellar distances, you certainly do.
 
 [00:09:02] Art Bell:  
 Kevin. Well, nobody's saying they travel interstellar distances, but they have this megastructure which would be harnessing the power of a sun. Now, you might want to move the microphone a little further away from your mouth, where I keep mine, just so you know, Kevin, is between my lips and my chin. If you put it there, then you don't get a lot of breath sounds, and you don't have a lot of trouble.
@@ -907,7 +913,13 @@ I saw an extensive interview on television by one of the news channels in which 
 Yes.
 
 [01:39:32] Caller 2:  
-He was considered the finest lie detector expert in the state of Arizona, and actually did the work for the FBI in Arizona. And he was there, and I mean, they interviewed him right there. And out of his own mouth came the words that he had been contacted by the National Enquirer and hired by them. And they said that they did not want him to tell anybody, even in his family, where he was going. And he said he would not do that, and that he was. They told him he was going to this hotel where he would do the polygraph. So he, they said, well, okay, they relented. You can tell your wife, you know, what hotel you're going to be at. He administered the lie detector tests to all of them, and he said all of them failed. And at that point, the National Enquirer took him into another room in the hotel.
+He was considered the finest lie detector expert in the state of Arizona, and actually did the work for the FBI in Arizona. And he was there, and I mean, they interviewed him right there. And out of his own mouth came the words that he had been contacted by the National Enquirer and hired by them. And they said that they did not want him to tell anybody, even in his family, where he was going. And he said he would not do that, and that he was. They told him he was going to this hotel where he would do the polygraph. So he, they said, well, okay, they relented. You can tell your wife, you know, what hotel you're going to be at. He administered the lie detector tests to all of them.
+
+[01:40:21] Art Bell:  
+Yes.
+
+[01:40:21] Caller 2:  
+And he said all of them failed. And at that point, the National Enquirer took him into another room in the hotel.
 
 [01:40:29] Art Bell:  
 Oh, please, you're beginning by telling me this man is beyond reproach, the very best, and now you're telling me that he got paid off by the National Enquirer.

@@ -1475,7 +1475,13 @@ Yeah, you can. I mean, that's not unusual in I guess in show business with all i
 In general, yeah.
 
 [01:26:38] Chuck Barris:  
-That you open your doors up, you know, to the public in this kind of offbeat, weird sort of way. Like, what kind of ridiculous thing can you do on our show that'll be funny? One of the things that used to amaze me is when they got to me, and they were still really not airable. I would just talk to these people. I'd say, you know, what possessed you to think of this act? I mean, why did you think this would be airable on coast to coast television? I was just amazed at their thinking.
+That you open your doors up, you know, to the public in this kind of offbeat, weird sort of way.
+
+[01:26:45] Art Bell:  
+That's right.
+
+[01:26:45] Chuck Barris:  
+Like, what kind of ridiculous thing can you do on our show that'll be funny? One of the things that used to amaze me is when they got to me, and they were still really not airable. I would just talk to these people. I'd say, you know, what possessed you to think of this act? I mean, why did you think this would be airable on coast to coast television? I was just amazed at their thinking.
 
 [01:27:12] Art Bell:  
 Well, do you think it's generally true that a large segment of the population, or at least enough of the population, will do anything at all to have face time on television or whatever?

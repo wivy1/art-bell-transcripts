@@ -278,10 +278,10 @@ Well, all right, you said he had a great deal of specific technical information.
 Yeah.
 
 [00:46:16] Art Bell:  
-Can you hit? Can you hit a few high points of that? I'm very interested.
+Can you hit? Can you hit a few high points of that? I'm very interested in any-
 
 [00:46:20] Timothy Good:  
-Oh my goodness! You put me on the spot there. Well, if I'll have to just have a look because technologically, I don't understand a lot of it myself, I have to say, but there is certainly some information. If I can just flick through my book here, just to get some information.
+Oh my goodness me! You put me on the spot there. Well, if I'll have to just have a look because technologically, I don't understand a lot of it myself, I have to say, but there is certainly some information. If I can just flick through my book here, just to get some information.
 
 [00:46:43] Art Bell:  
 Because anything technical is particularly fascinating to me, and many others, even if you don't get it.

@@ -881,10 +881,16 @@ A peek? I asked him about the monuments of Mars and the Sphinx of Mars and the D
 They're working for nothing. What does that mean?
 
 [01:17:48] Lindsey Tackett:  
-It means the way that I interpreted it, it meant that that you're inconsequential. All the work that you're doing is is is a waste of time. It's a waste of the world's time. You're not you're not worth the oxygen you're breathing. That's how I interpreted it. This man hates Richard. This man hates you and everything about you. He hates the fact that you're alive. And
+It means the way that I interpreted it, it meant that that you're inconsequential. All the work that you're doing is is is a waste of time. It's a waste of the world's time. You're not you're not worth the oxygen you're breathing. That's how I interpreted it. This man hates Richard. This man hates you and everything about you. He hates the fact that you're alive. And, and I can't, I can't-
 
-[01:18:14] Richard C. Hoagland:  
-I can't. I can't. Let me stop you there. Yes. All right. Now, Art, since Harry Rosenthal and I have literally interacted only once in our entire lives directly, which was in Washington, he was there in the audience. I didn't meet him, and I only talked to him once two days ago for you know a few minutes. What my question would be is where is where is this invective and this deep abiding emotion coming from? In other words, is Harry Rosenthal reflecting the attitudes of people with whom he associates at, i.e., NASA.
+[01:18:13] Richard C. Hoagland:  
+Art, uh, Lindsey, let, let me stop you there.
+
+[01:18:16] Lindsey Tackett:  
+Yes.
+
+[01:18:16] Richard C. Hoagland:  
+All right. Now, Art, since Harry Rosenthal and I have literally interacted only once in our entire lives directly, which was in Washington, he was there in the audience. I didn't meet him, and I only talked to him once two days ago for you know a few minutes. What my question would be is where is where is this invective and this deep abiding emotion coming from? In other words, is Harry Rosenthal reflecting the attitudes of people with whom he associates at, i.e., NASA.
 
 [01:18:52] Art Bell:  
 Or is this an opinion he has formed on his own?
@@ -1495,7 +1501,13 @@ No, I'm not.
 I'll bet he isn't. If he was familiar with this, he wouldn't make those brash statements that he was making. Because, I mean,
 
 [02:03:28] Richard C. Hoagland:  
-Well wait a minute. Let me stop you there. Yeah. You know, I'm not making the brash statements. Betty Grissom.
+Well wait a minute. Let me stop you there.
+
+[02:03:30] Caller 5:  
+Yep.
+
+[02:03:30] Richard C. Hoagland:  
+You know, I'm not making the brash statements. Betty Grissom.
 
 [02:03:33] Caller 5:  
 Well, no, you're mentioning to me as far as
@@ -1621,7 +1633,7 @@ Sure.
 All right.
 
 [02:07:32] Caller 5:  
-Oh, glad. Oh, I'd like to do that. But let me get a pencil here, so I can get your fax number down.
+Oh, glad. Oh, I'd like to do that. But let me, let me get a pencil here, so I can get your fax number down.
 
 [02:07:36] Art Bell:  
 All right. Sure.

@@ -1840,7 +1840,19 @@ Yeah. Well, you're right. I mean, it's always unless you get personally involved
 Yeah. I, you know, I guess it's the kind of thing that you would have to see with your own eyes, and nothing short of that really would do. And even then, gosh, I, you know, magicians are capable of sleight of hand. Hi, East of the Rockies, you're on the air with Dr. Swanson. Hi.
 
 [02:01:03] Caller 18:  
-Hello, Art and Dr. Swanson. Dr. Swanson, my mother lives in Southwest Utah and goes to a chiropractor in the St. George area, and he does something that supposedly involves this chi energy called kinesiology, and that's not body language, as that term is sometimes used. But he asked her to bring in all her nutritional supplements. And he would then use his kinesiology to tell which of the supplements were bad for her and which were good. And he would do this by asking her to hold the bottle of supplements in her outstretched arm, and then he would push down on the arm. And if the arm would go down, that meant that the supplement would be bad for her.
+Hello, Art and Dr. Swanson. Dr. Swanson, my mother lives in Southwest Utah and goes to a chiropractor in the St. George area, and he does something that supposedly involves this chi energy called kinesiology,
+
+[02:01:19] Claude Swanson:  
+Uh-huh.
+
+[02:01:20] Caller 18:  
+and that's not body language, as that term is sometimes used. But he asked her to bring in all her nutritional supplements. And he would then use his kinesiology to tell which of the supplements were bad for her and which were good.
+
+[02:01:38] Art Bell:  
+Mm-hmm.
+
+[02:01:39] Caller 18:  
+And he would do this by asking her to hold the bottle of supplements in her outstretched arm, and then he would push down on the arm. And if the arm would go down, that meant that the supplement would be bad for her.
 
 [02:01:58] Claude Swanson:  
 Right.

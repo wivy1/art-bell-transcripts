@@ -191,13 +191,10 @@ And the very same to you.
 The reason I called was I wanted to tell you about what I've read in our local paper about cold fusion.
 
 [00:40:04] Art Bell:  
-What did it say? Very quickly, we're almost
+What did it say? Very quickly, we're almost out of-
 
 [00:40:05] Caller 6 (Jill):  
-Okay.
-
-[00:40:07] Caller 6 (Jill):  
-That the Department of Energy has awarded Oak Ridge National Laboratory $12 billion to build the first full-size cold fusion reactor.
+Okay. That the Department of Energy has awarded Oak Ridge National Laboratory $12 billion to build the first full-size cold fusion reactor.
 
 [00:40:17] Art Bell:  
 Really?
@@ -212,10 +209,13 @@ Do you have a do you have a something you could send me on that a newspaper stor
 My computer's down.
 
 [00:40:26] Art Bell:  
-Right.
+All right.
+
+[00:40:26] Caller 6 (Jill):  
+But it was-
 
 [00:40:27] Art Bell:  
-If you can get one or anybody else, please. I do want to know about that. Send it to Art Bell at mindspring dot com. Somebody else will send it to me. That's really true, huh?
+If you can get to one or anybody else, please. I do want to know about that. Send it to Art Bell at mindspring dot com. Somebody else will send it to me. That's really true, huh?
 
 [00:40:35] Caller 6 (Jill):  
 Uh huh. Yes, it's along with the French government.

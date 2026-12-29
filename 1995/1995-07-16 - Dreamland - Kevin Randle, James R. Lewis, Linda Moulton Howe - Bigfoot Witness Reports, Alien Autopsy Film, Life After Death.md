@@ -157,7 +157,13 @@ Hmm.
 And then I walked out into a hallway, and then there's a gap in memory again until I got to a room with a table on it, in it, and there was, there was some small ones in there, and, and there was some kind of medical experiment done, and I'm not entirely sure about that. I get a little confused about that.
 
 [00:09:24] Linda Moulton Howe:  
-So, Art, there's much more to this woman's story, clearly, but she has never done hypnosis. I think it's especially interesting that she described seeing the being's head moving up and down around the object. Other abductees have described a kind of insect-like cocking of the head from side to side in other encounters, whether recalled by hypnosis or not.
+So, Art, there's much more to this woman's story, clearly, but she has never done hypnosis.
+
+[00:09:31] Art Bell:  
+Mm-hmm.
+
+[00:09:31] Linda Moulton Howe:  
+I think it's especially interesting that she described seeing the being's head moving up and down around the object. Other abductees have described a kind of insect-like cocking of the head from side to side in other encounters, whether recalled by hypnosis or not.
 
 [00:09:50] Art Bell:  
 Yes.

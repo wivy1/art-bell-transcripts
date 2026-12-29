@@ -950,7 +950,19 @@ It's huge.
 All right. Did this thing just suddenly disappear? Did it suddenly take off? What did the craft do?
 
 [00:57:13] Sue Watson:  
-Well, it was going very slow with absolutely no noise. Right on it. Yeah, no, we couldn't hear anything. Yeah, unlike like an airplane that we would hear, like normally hear, right, or a jet or something. Yeah. So we were out there somewhere, you know, between three and five minutes watching it. And again, I'm not more than a mile and a half from that mountain that it came over. So it was, it and it passed our house, and we kept we could see it. It was so huge, and we're looking at planes. I mean, that's what was weird. You could see jets just around in the normal pattern around Phoenix. That, by the way, I went out later and I could cover with my thumb just to give you an idea. And these are low jets, ready to make the circle to go land at Sky Harbor. And we kept watching it. Approximately, I would guess down to McDowell, which is 2 miles away from me. And then we were just so fascinated. And all of a sudden, we saw it just jet off. I mean, jet south, just like just.
+Well, it, it, it was going very slow with absolutely no noise. Right, Monica?
+
+[00:57:19] Monica Watson:  
+Yeah, yeah, no, we couldn't hear anything. Yeah, unlike like an airplane that we would hear, like normally hear.
+
+[00:57:24] Art Bell:  
+Right.
+
+[00:57:24] Monica Watson:  
+Or a jet or something.
+
+[00:57:25] Sue Watson:  
+Yeah. So we were out there somewhere, you know, between three and five minutes watching it. And again, I'm not more than a mile and a half from that mountain that it came over. So it was, it and it passed our house, and we kept we could see it. It was so huge, and we're looking at planes. I mean, that's what was weird. You could see jets just around in the normal pattern around Phoenix. That, by the way, I went out later and I could cover with my thumb just to give you an idea. And these are low jets, ready to make the circle to go land at Sky Harbor. And we kept watching it. Approximately, I would guess down to McDowell, which is 2 miles away from me. And then we were just so fascinated. And all of a sudden, we saw it just jet off. I mean, jet south, just like just.
 
 [00:58:17] Art Bell:  
 All right. Now you see that's very important. So you actually saw motion. You saw it take off, just like that.

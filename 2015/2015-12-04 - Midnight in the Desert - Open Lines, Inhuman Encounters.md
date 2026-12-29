@@ -589,7 +589,13 @@ Mm-hmm.
 We're in there bombing ISIS. Two very different objectives, but if they get Russian ground troops, American ground troops, American jets, Russian jets, all flying around in the same airspace, all walking and fighting on the same ground, eventually something really awful will probably happen.
 
 [00:41:13] Caller 6 (Justin):  
-Right. So, but they're going at ISIS is going after Russia, trying to draw Russia out. But at the same time, Turkey is a NATO nation, and there's a conflict between Turkey and Russia. So that's kind of two different things. I see it.
+Right. So, but they're going at ISIS is going after Russia, trying to draw Russia out. But at the same time, Turkey is a NATO nation, and there's a conflict between Turkey and Russia. So
+
+[00:41:25] Art Bell:  
+Yes.
+
+[00:41:25] Caller 6 (Justin):  
+That's kind of two different things. I see it.
 
 [00:41:28] Art Bell:  
 Well, not really. I mean, the end of any of this could be catastrophic. Could be World War Three.
@@ -1888,7 +1894,13 @@ Well, okay, yeah, we'll call it that.
 Okay. All right.
 
 [01:45:42] Caller 20 (Fontaine):  
-It's the early '90s. It's the early '90s, and I had been practicing certain tantric yoga practices for about two years in order to try to cause a spiritual event in my life. It's called Kundalini awakening.
+It's the early '90s. It's the early '90s, and I had been practicing certain tantric yoga practices for about two years
+
+[01:45:51] Art Bell:  
+Yeah.
+
+[01:45:51] Caller 20 (Fontaine):  
+In order to try to cause a spiritual event in my life. It's called Kundalini awakening.
 
 [01:45:59] Art Bell:  
 Okay.

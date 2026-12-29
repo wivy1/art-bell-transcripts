@@ -1238,7 +1238,13 @@ All right. Well, all of those areas are in the middle of their own industrial re
 Yes.
 
 [01:38:29] Art Bell:  
-And the people in these places and elsewhere, Eastern Europe, all of these places, Africa, they're no different than we are. Absolutely. They want. They want a car or two in a garage. They want modern conveniences. They want their children
+And the people in these places and elsewhere, Eastern Europe, all of these places, Africa, they're no different than we are. They want-
+
+[01:38:38] John Brandenburg:  
+Absolutely.
+
+[01:38:39] Art Bell:  
+They want a car or two in a garage. They want modern conveniences. They want their children
 
 [01:38:46] John Brandenburg:  
 To have a better life than they have.
@@ -1928,7 +1934,13 @@ Yes.
 The theory was worked out by a fellow named Langmuir, who was the father of plasma physics, who showed that if you arrange spherical grids, and these things were just made out of baling wire and kitchen, you know, and window screen. And charge them by voltage, you'll create this little star right in the center. And they did just that. And lo and behold, so by the way, no one can tell me that you can't have sustained, controlled thermonuclear reactions for at low cost.
 
 [02:16:52] Art Bell:  
-How do you just turned it on and it ran? Yeah, how do you contain it?
+How do you-
+
+[02:16:52] John Brandenburg:  
+They just turned it on and it ran.
+
+[02:16:54] Art Bell:  
+Yeah, how do you contain it?
 
 [02:16:56] John Brandenburg:  
 Well, this was producing very little power. I mean, it was only producing a microwatt of fusion power, but it was only consuming about as much as a microwave oven, you know, the kilowatt. It was very simple, and inexpensive. So if we can make more progress on that approach, hot fusion will perhaps be harnessed on small scale much sooner than 10 years.

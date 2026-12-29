@@ -3818,27 +3818,31 @@ Hi, Art. My name's Mark. I'm calling from Hilo, Hawaii.
 Hilo, Hawaii, the Big Island.
 
 [02:21:29] Caller 21 (Mark):  
-Yeah, yeah. I'm listening to you on KTH. Can barely pick you up with my sea-paint selected antenna. Where I live here, Hilo. Oh yeah.
+Yeah, yeah. I'm listening to you on KTH. Can barely pick you up with my C. Crane Select-A-Tenna. Where I live here, Hilo. Oh yeah.
 
 [02:21:37] Art Bell:  
 Yeah.
 
 [02:21:38] Caller 21 (Mark):  
-Oh okay. Well, I'm a frequent. I surf the net a lot. Check out Art on his website, and. I was going to ask you about PGP encryption. Yeah, go ahead. You're familiar with. Is the U.S. has they made regulations that have made encryption more or less unsafe, and you should use the international version of PGP? In trying to understand that, I was wondering something else.
+Oh okay. Well, I'm a frequent. I surf the net a lot. Check out Art on his website, and. I was going to ask you about PGP encryption.
+
+[02:21:52] John Draper:  
+Yeah, go ahead.
+
+[02:21:52] Caller 21 (Mark):  
+You're familiar with. Is the U.S. have they made regulations that have made encryption more or less unsafe, and you should use the international version of PGP? In trying to understand that, I was wondering something else.
 
 [02:22:08] Art Bell:  
 All right, what's safe, in other words?
 
-[02:22:10] Caller 21 (Mark):  
+[02:22:10] John Draper:  
 Well, okay. There are several different versions of PGP. There are U.S. domestic versions which are not allowed to be exported.
 
 [02:22:22] Art Bell:  
 Really?
 
-Uh-huh.
-
-[02:22:23] Caller 21 (Mark):  
-That's right. The our government has encryption is classified as a weapon, as a weapon, and a lot of companies that get licenses, export cryptography software for handling credit card transactions and things like that actually have to become a weapons dealer legally in order for them to be able to have the ability to or the permission to sell this kind of technology overseas. Weapons dealer. Now, PGP was originally written and developed overseas, and in that case, a lot of the tight encryption. Now, these are earlier versions of PGP. 2.3, I think, is one of them. Or 2.1 or 2.2. Did not range.
+[02:22:23] John Draper:  
+Uh-huh. That's right. The our government has encryption is classified as a weapon, as a weapon, and a lot of companies that get licenses, export cryptography software for handling credit card transactions and things like that actually have to become a weapons dealer legally in order for them to be able to have the ability to or the permission to sell this kind of technology overseas. Weapons dealer. Now, PGP was originally written and developed overseas, and in that case, a lot of the tight encryption. Now, these are earlier versions of PGP. 2.3, I think, is one of them. Or 2.1 or 2.2. Did not range.
 
 [02:23:12] Art Bell:  
 Do they have varying? Do they have varying degrees of safety. That's really the question.

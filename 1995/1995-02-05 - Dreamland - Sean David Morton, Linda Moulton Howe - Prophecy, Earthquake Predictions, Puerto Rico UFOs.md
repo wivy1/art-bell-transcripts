@@ -1090,6 +1090,9 @@ Illinois, alright.
 [01:33:03] Caller 8 (Moki):  
 I wanted to ask Sean if there was any one vision that he had about UFOs or anything that made him believe. I mean, one that stuck out more than all the other ones that made him believe that UFOs existed.
 
+[01:33:17] Art Bell:  
+All right.
+
 [01:33:17] Sean David Morton:  
 Well, the greatest thing for me was, I mean, I'd never seen anything like this before. I grew up with it when I was younger, because my dad was a PR director at NASA. You know, Gordon Cooper was a good friend of ours. The astronauts would talk about things that they'd seen, and I'd never seen a UFO in my life until I went out to Area 51 in February of 1991, and we got within probably 500 yards of one of these devices bouncing between like 50 and about 250 feet off the ground, and we got within about 500 yards of this thing, and then I started going out to Area 51 and taking big gangs of people out there, and we'd all rent a bus and we'd go camp out, and then I found the mountain peak that looks right down on the base, and of course from my efforts and a lot of efforts like Bob Lazar and George Knapp and some of the-
 

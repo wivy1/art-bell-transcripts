@@ -132,16 +132,16 @@ So how long? How long was the top 40 on?
 About the first 10 minutes of your show.
 
 [00:29:35] Art Bell:  
-10 minutes, huh? I guess we didn't say too much.
+10 minutes, huh?
 
 [00:29:37] Caller 2:  
-I got you on WAI though.
+I guess we didn't miss too much. I got you on WOAI though.
 
 [00:29:39] Art Bell:  
-Well, we live in the electronic age. Right.
+Well, we live in the electronic age.
 
-[00:29:44] Caller 2:  
-I just don't know what else to say except I wasn't prepared to get through this early.
+[00:29:42] Caller 2:  
+Right. I just don't know what else to say except I wasn't prepared to get through this early.
 
 [00:29:50] Art Bell:  
 Well, when you're dialing over there, you know, then you should imagine you might get through.

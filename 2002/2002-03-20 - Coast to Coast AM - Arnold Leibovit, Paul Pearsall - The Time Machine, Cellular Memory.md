@@ -530,7 +530,10 @@ He might be, but you never know till you.
 It's an obvious question.
 
 [00:38:55] Arnold Leibovit:  
-Yeah, he might be. He might even there might be some contractual things, but I'm not aware of those specifically, but he might, he might very well be. I think that a lot of the performers in the picture, they're not big stars, and I think that was smart. One of the things, again, going back to Pal, because this is something I always did, advised on the picture. I always advised them on all these things about Pal and the elements and all that, all that input was given. And one of the things that he did was he usually made his pictures without big names. He made them into big names, but he didn't use big names because when you do a film about the future, you don't want the audience to be thinking, oh, that's Mel Gibson of the present.
+Yeah, he might be. He might even there might be some contractual things, but I'm not aware of those specifically, but he might, he might very well be. I think that a lot of the performers in the picture, they're not big stars, and I think that was smart. One of the things, again, going back to Pal, because this is something I always did, advised on the picture. I always advised them on all these things about Pal and the elements and all that, all that input was given. And one of the things that he did was he usually made his pictures without big names. He made them into big names, but he didn't use big names because when you do a film about the future, you don't want the audience to be thinking, oh, that's Mel Gibson.
+
+[00:39:34] Art Bell:  
+Of the present.
 
 [00:39:35] Arnold Leibovit:  
 Right.

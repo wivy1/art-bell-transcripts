@@ -946,10 +946,10 @@ Dave, I'm very familiar with that. You're talking about the work of Dr. Robert S
 Now, the Egyptians themselves, if you look at the ancient Egyptian writings themselves, they have a list of pharaohs going back 400,000 years. The Babylonians also have king lists going back 400,000 years. So, this is- most people are not aware of these facts. You read in your standard textbooks about Egyptian history; it only goes back a few thousand years.
 
 [01:15:14] Art Bell:  
-Huh. All right. First-time caller line. You're on the air with Michael Cremo. Good evening.
+Huh. All right. First-time caller line. You're on the air with Michael Cremo. Good evening. Hello?
 
-[01:15:21] Caller 7:  
-Hello? Are we on the air, right?
+[01:15:22] Caller 7:  
+Are we on the air, right?
 
 [01:15:23] Art Bell:  
 Yes, we're on the air, sir.

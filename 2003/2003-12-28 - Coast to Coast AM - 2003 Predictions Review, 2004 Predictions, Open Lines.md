@@ -1801,7 +1801,13 @@ I understand, but I have to. I just have to tell you this because I don't usuall
 It's your premonition.
 
 [01:24:00] Caller 24 (Curtis):  
-So this is important to me. So, I'm just saying January 14. I just I feel like something is going to happen that will create a moment of clarity, sort of like 9/11 did for the country.
+So this is important to me.
+
+[01:24:01] Art Bell:  
+Okay.
+
+[01:24:02] Caller 24 (Curtis):  
+So, I'm just saying January 14. I just I feel like something is going to happen that will create a moment of clarity, sort of like 9/11 did for the country.
 
 [01:24:16] Art Bell:  
 Okay, you think it'll be of the proportion of 9/11? Something. Do you see it being something really bad?
@@ -2086,7 +2092,19 @@ Yes.
 Abduction.
 
 [01:37:22] Caller 27 (Ramona):  
-Yes. Yes. I have lost. Well, put it this way: I had to have a complete hysterectomy. It started out where I lost one ovary, then I lost another ovary, and then the next thing you know, all the other body parts started going as well. Oh my! And it's kind of hard to talk about, but I know that this prediction
+Yes. Yes. I have lost. Well, put it this way: I had to have a complete hysterectomy. It started out where I lost one ovary, then I lost another ovary,
+
+[01:37:38] Art Bell:  
+Mm-hmm.
+
+[01:37:38] Caller 27 (Ramona):  
+and then the next thing you know, all the other body parts started going as well.
+
+[01:37:42] Art Bell:  
+Oh my.
+
+[01:37:43] Caller 27 (Ramona):  
+And it's kind of hard to talk about, but I know that this prediction
 
 [01:37:48] Art Bell:  
 Kind of like from A to Z.
@@ -2398,7 +2416,13 @@ But it could possibly match up with some of those people's January 14 prediction
 Really?
 
 [01:52:45] Caller 31 (Dave):  
-That were kind of uncertain. And here's what I see. I think that Ariel Sharon is gonna invade Palestine with a massive assault because of the terrorist bombings, and you're gonna see, yes, or Arafat assassinated during that assault, and that is going to cause a eruption in the Arab world.
+That were kind of uncertain. And here's what I see. I think that Ariel Sharon is gonna invade Palestine with a massive assault because of the terrorist bombings, and you're gonna see Yasser Arafat assassinated during that assault,
+
+[01:53:17] Art Bell:  
+Okay.
+
+[01:53:17] Caller 31 (Dave):  
+and that is going to cause a eruption in the Arab world.
 
 [01:53:22] Art Bell:  
 Certainly would. That could be Armageddon, my friend. That you know what he just said could occur. I mean, Israel at any time they you know always reserve the right to strike back and the right to self-defense. And nothing we say is going to change that. And word, of course, is that they have a lot of atomic weapons buried in the desert, and you can be pretty darn sure they do. And Israel will stop at nothing to ensure its own survival, which includes the use of those nuclear weapons buried in the desert. So you know, the Bible, of course, says it will occur there. That's where it's going to happen. That's where it's going to begin. So any prediction of this sort has to be taken very gravely indeed. West of the Rockies, you're on the air. Hello. Hello. Going once.
@@ -3520,7 +3544,13 @@ Yes, sir.
 Let's have it.
 
 [02:44:36] Caller 46 (Jacob):  
-Well, let me just say real quick. I've been studying this subject for a couple of years now, and I believe I might have found something that may point in what our near future may hold. I and I'm not a religious man by any means, but I study the Bible, Revelations, and I believe starting at chapter 6, it describes the opening of seven seals.
+Well, let me just say real quick. I've been studying this subject for a couple of years now, and I believe I might have found something that may point in what our near future may hold.
+
+[02:44:49] Art Bell:  
+Mm-hmm.
+
+[02:44:49] Caller 46 (Jacob):  
+I and I'm not a religious man by any means, but I study the Bible, Revelations, and I believe starting at chapter 6, it describes the opening of seven seals.
 
 [02:45:02] Art Bell:  
 I know all about this. Now we're going to have to shorten this up a little bit before we get to be reading the Bible here.

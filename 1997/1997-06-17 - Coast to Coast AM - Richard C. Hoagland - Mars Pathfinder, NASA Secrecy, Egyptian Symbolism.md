@@ -524,10 +524,10 @@ Yes, sir.
 All right, I'm really glad that you at least spilled a couple of the STS-80 beans for everybody, because I couldn't hold it very much longer. It was killing me.
 
 [00:42:20] Richard C. Hoagland:  
-It's terrible to give a radio person a tape and then say you can't
+It's terrible to give a radio person a tape and then say you can't say anything.
 
 [00:42:25] Art Bell:  
-Say anything. Yeah, that's right.
+Yeah, that's right.
 
 [00:42:27] Richard C. Hoagland:  
 Well, it is worthwhile. It's worth waiting for. We have to do this right. The science has got to be there. The numbers have to be there, and of course it has to be the credibility of the proper people doing the analysis. And the people that I've been able to choose, you know, lucky enough to have as part of our extended enterprise family are people who literally did everything on orbits, on rendezvous, on docking, for the space agency for 30, 40 years. And if those people aren't believed, then nobody will be believed. So that's the caliber of people that we've involved, and we have to wait until their work is done.
@@ -1261,7 +1261,13 @@ Oh, it'd be incredible! And there are simulations on the NASA website. You can a
 Yes, indeed.
 
 [01:43:17] Richard C. Hoagland:  
-But it's the ideal way to land something if you need to get into a place that is dangerous to get into. Right. It's the only way, in fact.
+But it's the ideal way to land something if you need to get into a place that is dangerous to get into.
+
+[01:43:23] Art Bell:  
+Right.
+
+[01:43:24] Richard C. Hoagland:  
+It's the only way, in fact.
 
 [01:43:26] Art Bell:  
 All right.
@@ -2207,7 +2213,7 @@ And the good guys will most assuredly win. I wanted to share some data points wi
 Okay,
 
 [02:44:42] Caller 9:  
-The Great Pyramid actually was. I don't know what you're going on as the dating points that you're starting from for reference points having to do with the other pyramids in the area. But the Great Pyramid itself actually is totally different from the others, and it was built unbeknownst to most scholars, it was built with the cornerstone being laid on June 21st, 3434 BC, which puts it considerably earlier than most scholars would.
+The Great Pyramid actually was. I don't know what you're going on as the dating points that you're starting from for reference points having to do with the other pyramids in the area. But the Great Pyramid itself actually is totally different from the others, and it was built unbeknownst to most scholars, it was built with the cornerstone being laid on June 21st, 3434 BC, which puts it considerably earlier than most scholars would like to have it.
 
 [02:45:10] Richard C. Hoagland:  
 Now let me stop you there. What is your source reference on this?

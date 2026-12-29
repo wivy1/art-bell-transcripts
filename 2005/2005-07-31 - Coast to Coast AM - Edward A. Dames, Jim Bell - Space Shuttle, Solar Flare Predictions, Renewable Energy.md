@@ -983,7 +983,7 @@ Well, that is true. How far into the Earth must one go to reach a somewhat neutr
 About 5 feet.
 
 [01:06:49] Art Bell:  
-5 feet. So if -
+5 feet. So if people -
 
 [01:06:51] Jim Bell:  
 Maybe 6 feet there, you know.
@@ -2192,7 +2192,13 @@ Good enough.
 It's like the Emperor's New Clothes story, and your friend is a pioneer, and that's the inventive spirit of the United States, and really everybody you know has that in them, and we're the leader of that, and if we do the right things, we will, you know, there'll be so many ideas like the things I'm proposing will seem quaint.
 
 [02:07:58] Caller 6 (David):  
-Well, I'm from Canada myself, but he also has water troughs and reserves for people if it ever came necessary. So he's got waterfalls and reserve tanks, and he's got a hot water heater built on my vessel, which is the simplest thing you could possibly imagine. A little bit of black spray paint, a piece of glass, and a nice small little unit that gets the water temperature in 15 minutes on a sunny day up to 140 degrees Celsius.
+Well, I'm from Canada myself, but he also has water troughs and reserves for people if it ever came necessary.
+
+[02:08:05] Jim Bell:  
+Sure.
+
+[02:08:06] Caller 6 (David):  
+So he's got waterfalls and reserve tanks, and he's got a hot water heater built on my vessel, which is the simplest thing you could possibly imagine. A little bit of black spray paint, a piece of glass, and a nice small little unit that gets the water temperature in 15 minutes on a sunny day up to 140 degrees Celsius.
 
 [02:08:29] Art Bell:  
 Wow! So that's a there. You have it. It's a good example. The truth of the matter is, all of these things really can be done, and all it comes down to is the dollar. It always comes down to the dollar, and how much it costs to do them, and how much it costs not to do them?

@@ -376,11 +376,11 @@ Yeah, well, even if you don't give the $50,000, you ought to give that lady her 
 [00:17:10] The Amazing Kreskin:  
 I did not tell her.
 
-[00:17:11] Art Bell:  
-Well, then she should
+[00:17:10] Art Bell:  
+Anyway, anyway, anyway, listen to me.
 
-[00:17:12] The Amazing Kreskin:  
-Have perhaps if she flew first class. But the point of the matter is, there was a sighting involving thousands of people, and it was live. And as MSNBC and Fox News, in long discussions with me, verified, it did take place in the hour of a quarter of ten to to twelve midnight. Yes, it did. And consequently, I was successful in that that part of the prediction came about. You had planned. Okay. Yeah. Listen. I'll. By the way, I had it. I happened to have been the night before, performing fifty. I don't even want to tell you how close to the twin towers. Five days later, I walk there while Regis was coming back towards me, and it's a setting I can never forget. Yeah,
+[00:17:11] The Amazing Kreskin:  
+Well, then she should have perhaps if she flew first class. But the point of the matter is, there was a sighting involving thousands of people, and it was live. And as MSNBC and Fox News, in long discussions with me, verified, it did take place in the hour of a quarter of ten to to twelve midnight. Yes, it did. And consequently, I was successful in that that part of the prediction came about. You had planned. Okay. Yeah. Listen. I'll. By the way, I had it. I happened to have been the night before, performing fifty. I don't even want to tell you how close to the twin towers. Five days later, I walk there while Regis was coming back towards me, and it's a setting I can never forget. Yeah,
 
 [00:18:00] Art Bell:  
 And what you did? The twin towers have no relationship whatsoever, except they're both acts. In my opinion of terrorism, take care, Kreskin. I'll tell you something else. I'll tell you something else. I have in all the years that I've done this kind of programming, I have never banned, but let's see, one, two, three, or four people from my show. So you can still count it on one hand, but add one, Kreskin. You're you're banned from my show. He hung up. He's banned forevermore from my show. While I do this program, he will never again appear. I know exactly how it came down, and I read his press release today. And in his own press release, he admits that he intended to deceive, as compared to what he said twice on my program, to the entire listening audience. It was, I thought, very clear. Was it not very clear to you? He claims 41 people here saw it. This again is in his own press release, dated today, June 7th, from his office, and it has quotes around his words. "Quote: My original intention was to demonstrate a scenario how an enemy possessing the same skill and abilities as myself might create a mass happening on an even larger scale and over a much larger territorial area." End quote. In other words, from the he knew damn well when he came on my program and said there would be as many as three or four craft. It would be the sighting of the century, and there would be hundreds of people involved in seeing it. And he went out there and about at about ten fifteen or twenty in that area and dropped two handkerchiefs. Now he had done some work with an audience and maintained about three hundred of that audience inside during a show, and he'd been doing a little mental work with them. And I guess the dropping of the handkerchief was some sort of key for them to see something. So his original intent, whatever the hell happened later in the night after everybody left and was packing up is completely irrelevant, totally, completely irrelevant. And I draw a line between those guests that I have on the program who claim to be visionaries or mentalists or psychics or whatever word they use and claim to have had a vision or information come to them that's come to them that says something or another will happen. Well, if it doesn't happen, at least they came to me honestly, and I don't feel that was the case with the somewhat, in my opinion, very much less than amazing Kreskin. That was not the case. He did not come to me honestly, and yes, I'm pissed. You bet, I'm pissed. And he is banned, banned from this show forever. I'm Art Bell. This is Coast.
@@ -980,10 +980,22 @@ Well,
 They'd get here pretty quick.
 
 [01:09:31] Caller 1:  
-Well, yeah, if they can exceed if they can go faster than the speed of light, like say maybe 10 times faster, because I don't see how anybody could be in space traveling.
+Well, yeah, if they can exceed if they can go faster than the speed of light, like say maybe 10 times faster,
+
+[01:09:36] Art Bell:  
+There's a lot-
+
+[01:09:36] Caller 1:  
+because, well, I don't, I don't see how anybody could be in
+
+[01:09:39] Art Bell:  
+Yeah, I know, I know.
+
+[01:09:39] Caller 1:  
+space traveling.
 
 [01:09:40] Art Bell:  
-The other thing is I don't know if you're a Star Trek devotee or not. Do you ever watch Star Trek?
+The other, the other thing is I don't know if you're a Star Trek devotee or not. Do you ever watch Star Trek?
 
 [01:09:46] Caller 1:  
 Oh, I've watched it since its first come on since ' sixty-six.

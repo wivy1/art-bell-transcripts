@@ -1583,7 +1583,13 @@ If you are successful beyond all belief, and you get a connection to your brain 
 Yeah.
 
 [02:01:36] Art Bell:  
-Would you quickly back away from that and how would you treat that if all of a sudden your entire brain came alive with a whole new reality which was coming from a computer which you plan to hook up to? I know. Would you immediately disconnect and go, uh-oh?
+Would you quickly back away from that and how would you treat that if all of a sudden your entire brain came alive with a whole new reality
+
+[02:01:52] Kevin Warwick:  
+Yeah.
+
+[02:01:52] Art Bell:  
+Which was coming from a computer which you plan to hook up to, I know. Would you immediately disconnect and go, uh-oh?
 
 [02:02:00] Kevin Warwick:  
 Well, this is a big question. We've got a team of guys here ready, but it's dependent on my reaction, I guess. So if there is a something that's extremely painful, a big negative, then the hope is that I will still be mentally capable of either saying to someone, "Okay, switch it off," cut it off, or doing it myself, even if physically I can't actually operate something with my hand.

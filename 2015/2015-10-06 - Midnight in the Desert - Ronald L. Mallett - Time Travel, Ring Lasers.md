@@ -701,7 +701,7 @@ Well, I'm just asking for a guess. I mean, would it be a note that would flutter
 No, it would. It would have to be in a way like SETI. I mean, you know, you're not going to get extraterrestrial information in that form. It's going to have to be in a form that they can receive the communication. So we really have to set up a way in which we would think that it's going to be received here. Terrestrially, we will be controlling that. In other words, when we are when this device goes online to try to receive information, we will have detectors that detect neutron spin orientations that would allow us to digitalize or to translate that into binary code, and we know how to read binary code. So we're anticipating that that's the way we're going to be sending the information because we have, in fact, will be doing that. In other words, once we have this process, that's how we're going to set it up. So we're going to have to with extraterrestrials. It's going to be a lot harder because the only other way that we could get the information would be you know like from SETI, and they might be they might send us information in terms of a binary code or something else. The problem is that we have to know we have to be able to determine that we're getting information from them. In fact, it's funny because originally pulsars were thought to be information.
 
 [01:42:12] Art Bell:  
-Yes. All right, let's try a couple of calls here and see what kind of questions we get. You're on the air with Professor Ronald Mallett. Hi.
+Yes. All right, let's, let's try a couple of calls here and see what kind of questions we get. You're on the air with Professor Ronald Mallett. Hi.
 
 [01:42:21] Caller 1:  
 Hello, Art.
@@ -865,8 +865,8 @@ Right. That's right. The thing is, is that you have to remember that once again,
 [01:50:58] Caller 3 (Al):  
 Wow. Yeah, that's amazing.
 
-[01:51:01] Art Bell:  
-It is. Yes.
+[01:51:00] Art Bell:  
+Wow. It is. Yes.
 
 [01:51:03] Caller 3 (Al):  
 My other quick question was, if let's say we know that now that there could be Earth-like planets, even super Earths that could be even millions of years more ahead than us in terms of advanced life, and if that's possible, this is really out there, but it's fun, a fun idea. If that's possible, and this super advanced civilization created a time machine and they turned on that time machine at the time, say, when Earth had dinosaurs roaming on it, would it be possible for those aliens to say they had this time machine aboard a spaceship that just lasts a long time? Could they visit Earth and visit Earth back when it was the time of the dinosaurs?

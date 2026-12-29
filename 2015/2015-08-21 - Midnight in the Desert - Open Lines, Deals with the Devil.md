@@ -181,7 +181,13 @@ Things I wanted to escape.
 I get it. So, what was your wish at the time? You wanted economic prosperity. You wanted money.
 
 [00:14:25] Caller 3:  
-Well, in actuality, I had already done a couple of candle magic things that I had learned by purchasing books at a new age bookshop bookstore for money, and that had kind of worked. And a girl, and that had kind of worked. I'd seen some results from doing those repetitive meditative things around that. So, the actual request that I had at that time was, I know this is silly, but the ability to levitate another human.
+Well, in actuality, I had already done a couple of candle magic things that I had learned by purchasing books at a new age bookshop bookstore for money, and that had kind of worked. And a girl, and that had kind of worked. I'd seen some results from doing those repetitive meditative things around that.
+
+[00:14:42] Art Bell:  
+Right.
+
+[00:14:42] Caller 3:  
+So, the actual request that I had at that time was, I know this is silly, but the ability to levitate another human.
 
 [00:14:50] Art Bell:  
 To levitate, not yourself, but another.
@@ -1255,7 +1261,13 @@ By the way, I'm Jared from Salt Lake City.
 Maybe I should say, "Oh goodness." When did you make the deal, Jared?
 
 [00:57:03] Caller 15 (Jared):  
-Well, I fell in love with a girl. I was 24, and she was 18.
+Well, I fell in love with a girl. I was 24,
+
+[00:57:08] Art Bell:  
+Mm-hmm.
+
+[00:57:09] Caller 15 (Jared):  
+and she was 18.
 
 [00:57:11] Art Bell:  
 Oh, yes.
@@ -1459,7 +1471,13 @@ I mean, I you know I prayed and prayed even to God, you know that just she would
 Yes,
 
 [01:01:38] Caller 16:  
-Yeah, went unanswered. I kind of lost faith, and, you know, I started praying.
+Yeah, went unanswered. I kind of lost faith,
+
+[01:01:42] Art Bell:  
+Mm-hmm.
+
+[01:01:43] Caller 16:  
+and, you know, I started praying.
 
 [01:01:47] Art Bell:  
 I suppose you were saying things like, "What kind of God wouldn't take her away?" Right.
