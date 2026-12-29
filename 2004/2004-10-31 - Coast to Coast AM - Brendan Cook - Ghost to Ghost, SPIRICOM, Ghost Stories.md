@@ -506,10 +506,10 @@ Right.
 And I wake up in the middle of the night and I hear a knock on the door, which I thought was must have been three o'clock in the morning, and I thought, oh, you know, the outside door was locked. Who can this be? So I, you know, I said, who is it? Nothing. They just kept on knocking on the door. It just got louder and louder and louder. I thought maybe it was an animal or something, so I picked up my sneaker ready to throw it.
 
 [01:10:37] Art Bell:  
-And
+Hmm.
 
 [01:10:38] Caller 2 (Gregory):  
-All of a sudden, the two doors, the French doors, just started shaking violently, like boom, boom, boom, boom, boom, boom.
+And all of a sudden, the two doors, the French doors, just started shaking violently, like boom, boom, boom, boom, boom, boom.
 
 [01:10:42] Art Bell:  
 Oh.
@@ -1100,13 +1100,7 @@ Well, I don't know what to tell you, except thank you for the story.
 You're welcome. We also found out afterwards that they built our homes on an Indian burial ground.
 
 [01:42:17] Art Bell:  
-Okay. Thank you very much. A lot of that, too, of course, associated with ghost stories of various sorts. It's apparently not good to build on a graveyard. I would guess any graveyard. Now, people often say Native American, but I would think any graveyard at all wouldn't be exactly a perfect site for your new house. On our international line, you're on the air. Hello.
-
-[01:42:43] Caller 11 (Holly):  
-Hello.
-
-[01:42:45] Art Bell:  
-I'm gonna have to hang up if you don't speak.
+Okay. Thank you very much. A lot of that, too, of course, associated with ghost stories of various sorts. It's apparently not good to build on a graveyard. I would guess any graveyard. Now, people often say Native American, but I would think any graveyard at all wouldn't be exactly a perfect site for your new house. On our international line, you're on the air. Hello. Hello? I'm gonna have to hang up if you don't speak.
 
 [01:42:47] Caller 11 (Holly):  
 Hello.
@@ -1505,7 +1499,7 @@ I have a story I would like to share with all of your listeners, and
 Please,
 
 [02:04:25] Caller 18 (Tammy):  
-It's really true, and it's very terrifying for me even talk about it.
+It's really, it's true, and it's very terrifying for me even talk about it.
 
 [02:04:29] Art Bell:  
 Okay.
@@ -2186,7 +2180,13 @@ Sure.
 One night, you know, maybe a month into the recording, I went out running, and I would run along this bike path. It would go about five blocks before it got to this wooded area, and the bike path would go down the down by the ocean where there were no lights, which was not really a big deal. And I would run; it was about an hour run, and I would do this every night. And one night, when I came to the wooded area, it was pretty foggy, and I tried to run down the path, but something compelled me not to. Like it was definitely fear, completely stopping me. And I thought that was ridiculous, and I kept trying to run down the path, and I couldn't do it. I literally was standing there going, "This is ridiculous. I'm a grown man." But I actually went back to the studio and just ran around the block a couple of times. In the very next night, I went to do the same run, and I went down the path. It was no big deal, but on my way back, when I cleared the wooded area and got back into the city. There was this street light that lights up the area right there, and there was this big dumpster. And just as I got to the dumpster, a man ran out from behind the dumpster and ran straight towards me. He was wearing huge boots and a big long trench coat, and he was totally silhouetted. And as he came toward me, he disappeared just as he got to me. And I had like braced myself to fight. I was like looking on all directions, and he was gone. And I literally ran back to the studio as fast as I can. The four blocks, I ran to the studio and swung the door open. And he was like, "What happened? What happened?" And I was like, I didn't even know what to say because it just seemed so absurd. They all felt like I got into a fight, and I must stress that I was kind of like the skeptic of the band, you know. And now, and I'm completely not skeptical at all. But the guy who ran the recording studio looked at me and goes, "He goes, was he wearing a long black trench coat and a hat?" I said, "Yes, he was." He said, "That was Mr. Colt." I said, "Mr. Colt." He goes, "Everybody sees Mr. Colt around here."
 
 [02:49:04] Art Bell:  
-And Mr. Colt is.
+And Mr. Colt-
+
+[02:49:05] Caller 29 (Paris):  
+And he went on to-
+
+[02:49:05] Art Bell:  
+Mr. Colt is?
 
 [02:49:06] Caller 29 (Paris):  
 He went on to explain that it's the man who created the Colt 45. He had apparently died in war in Rhode Island. Later on, when I was back in New York after we made the record, I actually went online and looked him up, and I saw a photograph of him. And even though I only saw him in silhouette, I definitely recognized the form and the jacket and the big coat he was wearing. And that's the story.

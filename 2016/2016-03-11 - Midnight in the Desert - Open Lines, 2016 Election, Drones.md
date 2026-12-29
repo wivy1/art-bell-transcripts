@@ -584,7 +584,13 @@ Why not? Why not take their coat and their shirt? Now, see, that's embarrassing.
 Well, no, because you're not supposed to do that to people that disagree with what you say.
 
 [00:53:11] Art Bell:  
-Yeah. Right. Yeah, I guess that's right. Yeah. But in a way, I'll argue. You know, just for the sake of argument, for you now, these protesters, they are trying to and did in fact infringe on his right to free speech. Right.
+Yeah.
+
+[00:53:12] Caller 8 (Heather):  
+Right?
+
+[00:53:13] Art Bell:  
+Yeah. I guess that's right. Yeah. But in a way, I'll argue. You know, just for the sake of argument, for you now, these protesters, they are trying to and did in fact infringe on his right to free speech. Right.
 
 [00:53:32] Caller 8 (Heather):  
 Well, yeah, they were trying to.

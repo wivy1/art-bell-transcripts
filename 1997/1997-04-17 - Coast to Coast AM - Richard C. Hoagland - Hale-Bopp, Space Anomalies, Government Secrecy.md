@@ -932,7 +932,13 @@ It wasn't! That's my point, Art. That's the contradiction. When you pack your ba
 Your point is well taken. Your point is well taken. Let's move on, if we can now. Leave this alone, and for a second, talk about this new video. And I would presume, maybe I shouldn't, that the new material is now up on the website.
 
 [01:26:04] Richard C. Hoagland:  
-No, no, no, no. This is not the video we're going to talk about tonight. The video is on in the process of analysis. This came to my attention into our hands a couple few days ago. What is it? What is it? It is official footage from the space shuttle mission of Columbia in Earth orbit in December of 1996. The mission where the astronauts were supposed to take several spacewalks and go outside and basically build mock space station furniture, duplicating some of the tasks that will be undertaken during the construction and assembly of the space station components later in the next couple of years.
+No, no, no, no. This is not the video we're going to talk about tonight. The video is on in the process of analysis. This came to my attention into our hands a couple few days ago.
+
+[01:26:15] Art Bell:  
+What is it? What is it?
+
+[01:26:17] Richard C. Hoagland:  
+It is official footage from the space shuttle mission of Columbia in Earth orbit in December of 1996. The mission where the astronauts were supposed to take several spacewalks and go outside and basically build mock space station furniture, duplicating some of the tasks that will be undertaken during the construction and assembly of the space station components later in the next couple of years.
 
 [01:26:50] Art Bell:  
 Just prove they could do the work.

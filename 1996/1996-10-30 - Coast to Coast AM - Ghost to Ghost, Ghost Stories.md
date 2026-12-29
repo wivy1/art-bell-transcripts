@@ -1947,7 +1947,13 @@ I'm glad this didn't happen in front.
 Yeah, but it's it was really crazy. I mean, we all went wacko, of course. Time goes by, and we start communicating.
 
 [01:40:13] Art Bell:  
-Wait, wait, wait! Slow up. Yeah. He said his name was Harry.
+Wait, wait, wait! Slow up.
+
+[01:40:15] Caller 20:  
+Yeah.
+
+[01:40:15] Art Bell:  
+He said his name was Harry.
 
 [01:40:17] Caller 20:  
 He said his name was Harry.
@@ -2126,7 +2132,7 @@ Morning, Art.
 Morning.
 
 [01:49:43] Caller 22:  
-And happy Saint. Hal's Eve.
+And happy Saint Hallow's Eve.
 
 [01:49:45] Art Bell:  
 Yeah, so it is.
@@ -2957,8 +2963,8 @@ You know, we were real little. All of us, those three of us, my brother and myse
 [02:23:22] Art Bell:  
 Sure.
 
-[02:23:23] Caller 31:  
-Pretty much wake to turn that.
+[02:23:22] Caller 31:  
+'Cause I was pretty much awake during that time.
 
 [02:23:24] Art Bell:  
 You get used to the rhythm of a house.
@@ -3504,9 +3510,10 @@ KFMB, right?
 [02:48:16] Caller 38 (Jose):  
 Yep, San Diego.
 
-[02:48:17] Caller 38 (Jose):  
-Huh.
+[02:48:17] Art Bell:  
+Uh-huh.
 
+[02:48:18] Caller 38 (Jose):  
 And my story has to do with your radio show.
 
 [02:48:21] Art Bell:  
@@ -3856,9 +3863,13 @@ Sure.
 It was almost dark.
 
 [03:07:33] Caller 44 (Jeff):  
-I turned around and it was going there, and my heart just leaped into my throat. I thought, what the heck?
+I turned around and there was no one there, and my heart just leaped into my throat. I thought, what the heck?
 
-I must have been imagining things. I turned around, started to walk again, and very definitely, I was listening this time. I heard it again,
+[03:07:38] Art Bell:  
+Mm-hmm.
+
+[03:07:38] Caller 44 (Jeff):  
+I must have been imagining things. So I turned around, started to walk again, and very definitely, I was listening this time. I heard it again,
 
 [03:07:45] Art Bell:  
 Crunching.

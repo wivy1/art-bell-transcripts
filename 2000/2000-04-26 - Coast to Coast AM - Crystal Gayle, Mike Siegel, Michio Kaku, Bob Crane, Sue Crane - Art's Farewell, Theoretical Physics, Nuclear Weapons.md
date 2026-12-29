@@ -1319,7 +1319,13 @@ Definitely, $4 billion a year are being pumped into a Star Wars program. That's 
 That's a lot of money.
 
 [02:14:00] Michio Kaku:  
-$4 billion a year, and ultimately, well, so far it's consumed about $100 billion. Not one weapon system has come out of it so far.
+$4 billion a year.
+
+[02:14:01] Art Bell:  
+Mm-hmm.
+
+[02:14:02] Michio Kaku:  
+And ultimately, well, so far it's consumed about $100 billion. Not one weapon system has come out of it so far.
 
 [02:14:10] Art Bell:  
 That they're telling us about.

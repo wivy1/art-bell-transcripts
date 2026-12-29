@@ -58,10 +58,10 @@ Yep.
 They have no right to take our nighttime.
 
 [00:13:52] Caller 1 (Dan):  
-No, I think they're playing around too much with nature. Yeah.
+No, I think they're playing around too much with nature.
 
-[00:13:56] Art Bell:  
-Me too.
+[00:13:55] Art Bell:  
+Yeah. Me too.
 
 [00:13:57] Caller 1 (Dan):  
 Screw up everybody.
@@ -535,7 +535,13 @@ But that's what they used back then.
 Well, what I found surprising about this Carnival Cruise Line story is that a number of passengers that I saw interviewed on CNN said, complained bitterly, and I don't blame them, that they saw coverage of the fire on TV in their cabins and weren't told about it by the crew.
 
 [00:34:06] Caller 8 (John):  
-I believe some of them called on their cell phones. Yeah, to tell them there was a fire. You know
+I believe some of them called on their cell phones.
+
+[00:34:09] Art Bell:  
+Yeah.
+
+[00:34:09] Caller 8 (John):  
+To tell them there was a fire. You know
 
 [00:34:11] Art Bell:  
 Exactly.
@@ -721,10 +727,16 @@ Now you said that in no way is this an abduction, but that sounds like an abduct
 Well, maybe not the initial, but you know, let me finish.
 
 [00:58:07] Art Bell:  
-Okay.
+Okay. All right.
 
 [00:58:08] Alex Collier:  
-Let me finish the rest. Okay. Okay. What occurred to me was I was brought on board of a ship. I was. I woke up. I was lying on a table, and there were two beings standing next to me. To my right was a very tall man with blue skin, with no hair, and to my left was a very short man, very, very old looking, whose skin was very pale white. And, Art, I had instant recognition of them. Instant recognition-I knew them. And there are two beings. The tall one, his name is Morenae. If you were to take the tone of his symbol or holographic symbol, because they are a telepathic race, Morenae has learned to speak English to use his vocal cords. Vissaeus never did. He was strictly telepathic.
+Let me finish the rest.
+
+[00:58:10] Art Bell:  
+Okay.
+
+[00:58:10] Alex Collier:  
+Okay. What occurred to me was I was brought on board of a ship. I was. I woke up. I was lying on a table, and there were two beings standing next to me. To my right was a very tall man with blue skin, with no hair, and to my left was a very short man, very, very old looking, whose skin was very pale white. And, Art, I had instant recognition of them. Instant recognition-I knew them. And there are two beings. The tall one, his name is Morenae. If you were to take the tone of his symbol or holographic symbol, because they are a telepathic race, Morenae has learned to speak English to use his vocal cords. Vissaeus never did. He was strictly telepathic.
 
 [00:59:01] Art Bell:  
 Okay, you're racing past this. I want to back you up. I mean, suddenly you're on a ship.
@@ -895,7 +907,7 @@ Wow. So they not only have come to us through space, but through time as well.
 That is correct.
 
 [01:08:07] Art Bell:  
-Do you know the manner of their people? Will say that those distances cannot be traversed. So how do they come through both time and space to us?
+Do you know the manner of their- People will say that those distances cannot be traversed. So how do they come through both time and space to us?
 
 [01:08:21] Alex Collier:  
 Well, if you know if you're still running on you know gasoline engines and fossil fuel engines, of course you would say that it's impossible. But if you were to go to ask some of the scientists at Area 51 who have, you know, or those in Denmark and those in Finland who have taken extraterrestrial craft apart, they know for a fact that you can do it. How they do it is they fold space. It's very similar to the Pleiadian technology, except the Andromedans specifically use a lot of holographic technology as well.
@@ -1117,10 +1129,10 @@ Yeah, you can say that.
 Okay.
 
 [01:28:39] Art Bell:  
-Do you buy into that? Now I've.
+Do you, do you buy into that? Now I've- I, I-
 
 [01:28:42] Alex Collier:  
-No question that it's fact.
+There's no question that it's fact.
 
 [01:28:44] Art Bell:  
 No question. All right.
@@ -1981,13 +1993,13 @@ Ah, fine.
 Hi there, Alex. Got a question for you.
 
 [02:30:23] Art Bell:  
-Where are you, sir?
+Where, where are you, sir?
 
 [02:30:25] Caller 10:  
-Pardon
+Pardon me?
 
 [02:30:25] Art Bell:  
-Me. Where are you?
+Where are you?
 
 [02:30:26] Caller 10:  
 Fresno, California.
@@ -2065,13 +2077,25 @@ Yep, he's got a pretty good point here.
 There is no evolution of certain animals; they suddenly appear in the fossil record fully formed.
 
 [02:33:16] Art Bell:  
-Yeah, It's true.
+Yeah.
 
-[02:33:18] Alex Collier:  
+[02:33:17] Alex Collier:  
+How did that happen?
+
+[02:33:18] Art Bell:  
+It's true.
+
+[02:33:19] Alex Collier:  
 How did that happen?
 
 [02:33:20] Caller 10:  
-That is true. Have to ask yourself that. But on the other hand, you can take a, for example, a brook trout and raise three generations in complete darkness, and they soon begin to lose their eyes.
+That is true.
+
+[02:33:21] Alex Collier:  
+Have to ask yourself that.
+
+[02:33:22] Caller 10:  
+But on the other hand, you can take a, for example, a brook trout and raise three generations in complete darkness, and they soon begin to lose their eyes.
 
 [02:33:33] Alex Collier:  
 That's correct.

@@ -32,7 +32,19 @@ Yes,
 Did one week of documentary, one hour each week night on UFOs, and they had me as one of the consultants for the first and second night to kind of comment on the what my thoughts were regarding the abduction stories, and they just wanted a different viewpoint.
 
 [00:06:17] Art Bell:  
-And wait a minute, what did you say? What did you tell them? Well, they asked your viewpoint on abduction. What did you say?
+And wait a minute, what did you say? What did you tell them?
+
+[00:06:20] The Amazing Kreskin:  
+Well-
+
+[00:06:20] Art Bell:  
+They asked your viewpoint on abduction.
+
+[00:06:21] The Amazing Kreskin:  
+On the abduction-
+
+[00:06:22] Art Bell:  
+What did you say?
 
 [00:06:23] The Amazing Kreskin:  
 Well, on the abduction incident, and I have felt that I've never been convinced of abductions. I know that people are sincere, but I felt that most abductions were working best, if it were a few guys fishing in a swamp that have been drinking heavily. Don't misunderstand me. I know there are some people who are seriously convinced they've been abducted, and just as there's some people who've been seriously convinced that they are multiple personalities, and the pattern, personality pattern, seems to be the same. That the memories seem to be dredged up that they didn't seem to be aware of for a long, long time, which interests me because while we are under the influence, the opinion in the Western world that under some highly specialized techniques such as hypnosis, people can be made to recall repressed memories regarding hypnosis. That's a bunch of hogwash.
@@ -2216,10 +2228,28 @@ Oh, absolutely. Just because something may be cleaner or more humane doesn't alw
 Yeah,
 
 [01:54:52] Gabriel:  
-And sometimes there's a necessity to be quiet. Yeah, even with suppressors, you're not quiet.
+And sometimes there's a necessity to be quiet.
+
+[01:54:56] Art Bell:  
+Yeah.
+
+[01:54:56] Gabriel:  
+And even with suppressors, you're not quiet.
 
 [01:55:00] Art Bell:  
-Yeah. Suppose you're in a situation where you have to take on multiple attackers. Yourself. I don't know how often you put yourself in that kind of situation. I assume most times you're with it daily.
+Yeah. Suppose you're in a situation where you have to take on multiple attackers.
+
+[01:55:07] Gabriel:  
+By myself?
+
+[01:55:10] Art Bell:  
+I don't know how often you put yourself in that kind of situation. I assume most times you're with a-
+
+[01:55:14] Gabriel:  
+Daily.
+
+[01:55:15] Art Bell:  
+Daily?
 
 [01:55:17] Gabriel:  
 That's part of my practice regimen.
@@ -2819,13 +2849,13 @@ Ah, there's you know, there's a damn good possibility of that. You could have hi
 Because I and because of my involvement, like that I had with my sisters, with someone like you, people know of that involvement, and it's a small circle, and I can honestly say, after that happened, a couple of years later, I had an episode happen, and I get a phone call from someone, and they need some help.
 
 [02:21:52] Gabriel:  
-Exactly, and
+Exactly. And that's how my-
 
 [02:21:53] Caller 2 (Paunch):  
-That's how my and it was just a product procurement of a this and a this and a this and a this
+And it was just a product procurement of a this and a this and a this and a this and a this.
 
-[02:21:59] Gabriel:  
-And a this. It's the story of my life, sir.
+[02:22:00] Gabriel:  
+It's the story of my life, sir.
 
 [02:22:01] Caller 2 (Paunch):  
 And then I just hear all of a sudden, who's involved? I said, Oh, yeah, I know this guy from way way back, way way back. And the next thing you know,
@@ -3407,13 +3437,19 @@ You mentioned that you have some specialized sniping background or some training
 A .308 bolt. Yeah, it's-
 
 [02:45:21] Caller 7 (Derek):  
-Why don't you? Can you tell me what bullet weight you would use at that? Well, let me ask you. Let me start off at an even more obvious point. Anyone trained in the discipline of sniping can tell me in an instant what the bullet drop is going to be for their bullet. Say, 168 grain match boat tail. 400 yards. If you can tell me that.
+Why don't you? Can you tell me what bullet weight you would use at that? Well, let me ask you. Let me start off at an even more obvious point. Anyone trained in the discipline of sniping can tell me in an instant what the bullet drop is going to be for their bullet. Say, 168 grain match boat tail.
+
+[02:45:37] Gabriel:  
+Mm-hmm.
+
+[02:45:38] Caller 7 (Derek):  
+400 yards. If you can tell me that.
 
 [02:45:40] Gabriel:  
-If I'm using PMC ammo, it's going be
+If I'm using PMC ammo, it's going to be-
 
 [02:45:45] Caller 7 (Derek):  
-Well if you're sitting there with a box of PMC, we're looking at the information.
+Well, if you're sitting there with a box of PMC looking at the information-
 
 [02:45:48] Gabriel:  
 No, I wish I had one.

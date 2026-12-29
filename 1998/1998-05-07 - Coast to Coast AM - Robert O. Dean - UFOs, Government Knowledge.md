@@ -767,7 +767,19 @@ Well, let me give you my little test.
 Okay.
 
 [00:44:58] Art Bell:  
-Have you had envy? Envy. Envy. Have you ever been envious?
+Have you had envy?
+
+[00:45:01] Caller 8:  
+Envy?
+
+[00:45:02] Art Bell:  
+Envy. Envy.
+
+[00:45:04] Caller 8:  
+Envy.
+
+[00:45:04] Art Bell:  
+Have you ever been envious?
 
 [00:45:06] Caller 8:  
 No, not really.
@@ -1658,7 +1670,13 @@ Whether you liked his politics or not, let's be honest, he was, and he was brigh
 I believe that as well. Now, if I were to say the story you have just told, I mean, is pretty incredible. A melted thermonuclear warhead, the 30-ton cover lifted like a cookie. You said, and I were to say, how can you prove this?
 
 [01:43:51] Robert O. Dean:  
-What kind of proof would you want? I mean, well, I wasn't there, and you weren't there. Would you believe guys who were there?
+What kind of proof would you want? I mean,
+
+[01:43:53] Art Bell:  
+Well, uh,
+
+[01:43:53] Robert O. Dean:  
+I wasn't there, and you weren't there. Would you believe guys who were there?
 
 [01:43:57] Art Bell:  
 Well, yeah, that'd be a real good start.
@@ -2822,7 +2840,13 @@ Yeah. This is Brad in Poulsbo, Washington, again.
 Hello, Brad.
 
 [02:56:01] Caller 12 (Brad):  
-Yeah. And I had an incident I'd like to talk about in 1968 that occurred with me in Germany in a track park. What occurred? Okay, I was with a bunch of other men who were working on one of the track vehicles, replacing track pads. And one of the guys was working with the radio. He's a PRC five.
+Yeah. And I had an incident I'd like to talk about in 1968 that occurred with me in Germany in a track park.
+
+[02:56:18] Art Bell:  
+What occurred?
+
+[02:56:19] Caller 12 (Brad):  
+Okay, I was with a bunch of other men who were working on one of the track vehicles, replacing track pads. And one of the guys was working with the radio. He's a PRC five.
 
 [02:56:35] Art Bell:  
 You're going to have to excuse me. Track pads?
@@ -3212,10 +3236,10 @@ Well, I'm not into the concept of martyrdom, you know.
 Yeah.
 
 [03:24:09] Art Bell:  
-I mean,
+Well, I guess-
 
 [03:24:10] Caller 16 (Eric):  
-Neither am I. I mean, I was when I first got into this. I was so passionate because I had a real life experience with it. But now, you know.
+I mean, either am I. I mean, I was when I first got into this. I was so passionate because I had a real life experience with it. But now, you know.
 
 [03:24:20] Art Bell:  
 That'll do it. I know.

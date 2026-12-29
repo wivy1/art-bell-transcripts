@@ -1844,10 +1844,13 @@ Correct.
 And the other one was what?
 
 [01:38:06] Evelyn Paglini:  
-818-407. 407-1951.
+818-407.
+
+[01:38:09] Art Bell:  
+407.
 
 [01:38:10] Evelyn Paglini:  
-And for those still using snail mail, I will send out a free catalog. They can write me at Paglini, P-A-G-L-I-N-I, at P.O. Box 57932, Sherman Oaks, California, 91413.
+1951. And for those still using snail mail, I will send out a free catalog. They can write me at Paglini, P-A-G-L-I-N-I, at P.O. Box 57932, Sherman Oaks, California, 91413.
 
 [01:38:42] Art Bell:  
 Sherman Oaks, home of the network.

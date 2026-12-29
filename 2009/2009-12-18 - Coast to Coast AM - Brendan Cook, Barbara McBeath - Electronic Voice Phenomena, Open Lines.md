@@ -89,7 +89,13 @@ And well, you know, it's the same guy who did The Day After Tomorrow,
 Right? Oh, I tell you, right. And I wondered whether he had even sent you a note about that because tomorrow night Jim Marrs is going to be on, and he's written his first novel called The Sisterhood of the Rose. And so Jim takes a lot of his research that he has been putting together for years in various nonfiction works, and he's assembled a cast of fictional characters to help tell the story of something which he believes could have happened. It may still be influencing us today.
 
 [00:23:24] Art Bell:  
-That should be a good program. You know, novels are interesting, Ian, and I guess I would have to technically say yes. I mean, my- you know, they were novelized. It's kind of protection for people when you're writing about something you think is going to happen, but you're not sure. So,
+That should be a good program. You know, novels are interesting, Ian, and I guess I would have to technically say yes. I mean, my- you know, they were novelized. It's kind of protection for
+
+[00:23:36] Ian Punnett:  
+Right.
+
+[00:23:36] Art Bell:  
+People when you're writing about something you think is going to happen, but you're not sure. So,
 
 [00:23:39] Ian Punnett:  
 Well, I'd like to see what you come up with. You're still a young man. Yet, I'd like to. It'd be interesting to see if you actually sat down to write one. Would it be science fiction? Do you think?
@@ -485,13 +491,25 @@ Right?
 And it could be even my fault for you know I'm taking her saying, the woman that recorded this, "say goodbye," and then I hear that man and I'm thinking he says "say goodbye."
 
 [00:50:30] Barbara McBeath:  
-And but that's okay. You don't hear the same thing because I disagree with a lot that others hear.
+And but that's okay that
+
+[00:50:30] Art Bell:  
+Either way.
+
+[00:50:32] Barbara McBeath:  
+You don't hear the same thing because I disagree with a lot that others hear.
 
 [00:50:39] Art Bell:  
 So what do you guys do? You usually simply come to some sort of consensus on what was said, or the most votes is what gets put down.
 
 [00:50:47] Brendan Cook:  
-Yeah, pretty much. That's pretty much what we do. I mean, ultimately, it is the fact that there's a voice that should not be there, and especially in the cases of the children's voices. Right. We've mentioned this how many times? I don't know. It's in our protocol on our website. No one under 18 is allowed to go with us on investigation. And a lot of these children's voices are very, very young. I mean, four- or five-year-old kids. It's the fact that that voice is there.
+Yeah, pretty much. That's pretty much what we do. I mean, ultimately, it is the fact that there's a voice that should not be there, and especially in the cases of the children's voices.
+
+[00:50:58] Art Bell:  
+Right.
+
+[00:50:58] Brendan Cook:  
+We've mentioned this how many times? I don't know. It's in our protocol on our website. No one under 18 is allowed to go with us on investigation. And a lot of these children's voices are very, very young. I mean, four- or five-year-old kids. It's the fact that that voice is there.
 
 [00:51:18] Barbara McBeath:  
 Yeah, I mean, there's been times when five of us hear five different things.
@@ -675,10 +693,22 @@ You're inviting something in.
 Yeah, you're inviting something in. But as you, how does that differ if you see where I'm going from listening to these?
 
 [01:03:20] Brendan Cook:  
-That's definitely where Barbara and I differ because I look at it as, you know, a Ouija board is really. I mean, I don't recommend people use it. I mean, if they want, they can. Barbara is dead set against it. I don't think it's, you know, I don't think there's anything to it. You're playing with a piece of wood. That to me, that's what it is.
+That's definitely where
+
+[01:03:21] Barbara McBeath:  
+There's a big difference.
+
+[01:03:22] Brendan Cook:  
+Barbara and I differ because I look at it as, you know, a Ouija board is really. I mean, I don't recommend people use it. I mean, if they want, they can. Barbara is dead set against it. I don't think it's, you know, I don't think there's anything to it. You're playing with a piece of wood. That to me, that's what it is.
 
 [01:03:41] Barbara McBeath:  
-You're not playing with a piece of wood. Okay. It's promoted as a game, and it's not a game.
+No, you're not playing with a piece of wood.
+
+[01:03:44] Art Bell:  
+Okay.
+
+[01:03:44] Barbara McBeath:  
+It's promoted as a game, and it's not a game.
 
 [01:03:48] Art Bell:  
 Well, you know, it is in one sense just a piece of wood. But when you sit down and play with a Ouija board, you are in fact inviting entities in. If they exist, you're inviting them in.
@@ -1343,7 +1373,7 @@ Get out. Ooh. Get out.
 Get out.
 
 [01:43:13] Art Bell:  
-I-
+Ay yi yi.
 
 [01:43:15] Barbara McBeath:  
 And if you recall from past shows, we get told that a lot.
@@ -1881,7 +1911,7 @@ Well, I think it was supposed to be "that was funny," but it was hard. I didn't 
 [02:24:28] Caller 8 (Luanne):  
 No, I didn't think it was anything you know near funny. But-
 
-[02:24:33] Art Bell:  
+[02:24:33] Barbara McBeath:  
 What did you think it was?
 
 [02:24:34] Caller 8 (Luanne):  

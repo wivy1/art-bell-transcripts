@@ -1043,10 +1043,16 @@ Yeah.
 The first several weeks, I really lost so much sleep, Kathleen. I just didn't sleep at all. You know, I was on here nightly talking about it, and it all sunk in, and I understood exactly where we were and are, and I see no deviation from that yet, and it looks like it could be headed to a really rough place.
 
 [00:57:15] Kathleen Keating:  
-Were you surprised? I mean, were you physically affected on 9/11 when you saw what happened? I mean, were you? Did your heart palpitate a little bit, even though you knew it was coming eventually?
+Were you surprised? I mean, were you physically affected on 9/11 when you saw what happened? I mean, were you-
+
+[00:57:21] Art Bell:  
+I was-
+
+[00:57:21] Kathleen Keating:  
+Did your heart palpitate a little bit, even though you knew it was coming eventually?
 
 [00:57:25] Art Bell:  
-I was in no. I went into shock.
+I was in- No, I went into shock.
 
 [00:57:28] Kathleen Keating:  
 Yeah.
@@ -1901,10 +1907,25 @@ My question to Kathleen is, which version of the Bible is she using to run the B
 That is a very good question, Kathleen.
 
 [01:38:07] Kathleen Keating:  
-It uses a standard Torah in the Bible Code software itself. However, I have people that I have am in contact with that use the Douay-Rheims. They use Greek text. They use the Hebrew. It can be found in any Bible, but we use the most the Bible that is less least translated. The ones that are originally translated from the Latin Vulgate. Does that help you?
+It uses a standard Torah in the Bible Code software itself. However, I have people that I have am in contact with that use the Douay-Rheims. They use Greek text. They use the Hebrew. It can be found in any Bible, but we use the most the Bible that is less least translated. The ones that are originally translated from the Latin Vulgate.
+
+[01:38:33] Art Bell:  
+Does that help you?
 
 [01:38:35] Caller 12:  
-Yes, it did. And for you, Art, sure. I would your bumper music that you're playing as to what's going on in these times.
+Yes, it did.
+
+[01:38:35] Art Bell:  
+Okay.
+
+[01:38:35] Caller 12:  
+And for you, Art.
+
+[01:38:36] Art Bell:  
+Sure.
+
+[01:38:37] Caller 12:  
+I would- Your bumper music that you're playing as to what's going on in these times?
 
 [01:38:41] Art Bell:  
 Yes.
@@ -2348,7 +2369,13 @@ You do believe that the way is being paved for his appearance?
 Absolutely, absolutely. I think all of these things that we're seeing are the birth pangs before he shows up on the scene.
 
 [01:58:08] Caller 22:  
-Right. Well, I am myself a Satanist, and then with many others. And the way is being paved, and it's not long coming. But I mean, if you are a Satanist, yes,
+Right. Well, I am myself a Satanist, and then with many others. And the way is being paved, and it's not long coming. But I mean, if-
+
+[01:58:21] Art Bell:  
+You are a Satanist?
+
+[01:58:22] Caller 22:  
+Yes.
 
 [01:58:23] Art Bell:  
 You worship Satan?
@@ -2627,10 +2654,10 @@ Absolutely.
 Okay, so
 
 [02:07:34] Kathleen Keating:  
-She was given a vision that day, and other visionaries were also given the same sort of vision on September 11th, in 1990,
+She was given a vision that day, and other visionaries were also given the same sort of vision on September 11th, in 1990, 1991.
 
 [02:07:43] Caller 27 (Val):  
-1991\. Right. I used to listen to her on the radio, and when I first when I heard what happened at the World Trade Center, the first thing that came to my mind is, it's beginning.
+Right. I used to listen to her on the radio, and when I first when I heard what happened at the World Trade Center, the first thing that came to my mind is, it's beginning.
 
 [02:07:53] Kathleen Keating:  
 Veronica mentioned the World Trade Center and other things in New York, and she saw the destruction, the total destruction of New York in her visions.

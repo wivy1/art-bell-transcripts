@@ -254,10 +254,16 @@ Correct.
 Now, do you dismiss that one?
 
 [00:38:09] Steven M. Greer:  
-No, not in the least. And in fact, this is that this is the geopolitical and economic, financial implications of this is really one of the big ones, and in fact, the Department of Energy official that I have met with has said he was at a meeting with the an admiral in charge of the Office of Naval Research, who said his job was about maintaining the status quo of the world's energy supply. And in fact, there's so much wrapped up in that, both in terms of finances, national security, economic security. Well,
+No, not in the least. And in fact, this is that this is the geopolitical and economic, financial implications of this is really one of the big ones, and in fact, the Department of Energy official that I have met with has said he was at a meeting with the an admiral in charge of the Office of Naval Research, who said his job was about maintaining the status quo of the world's energy supply. And in fact, there's so much wrapped up in that, both in terms of finances, national security, economic security.
 
 [00:38:39] Art Bell:  
-But his job-I want to be sure I understand this. His job was to be sure the status quo of energy is maintained.
+Wait a minute. His job-
+
+[00:38:40] Steven M. Greer:  
+You know.
+
+[00:38:40] Art Bell:  
+I want to be sure I understand this. His job was to be sure the status quo of energy is maintained.
 
 [00:38:47] Steven M. Greer:  
 Yes, and this is a shocking statement this guy made.
@@ -584,7 +590,13 @@ Well, we've about gone broke. I mean, you know, it's been out of our back pocket
 And then that was my next question: How much wind are they twisting in? In other words, since disclosure,
 
 [01:14:25] Steven M. Greer:  
-Some of them quite a bit. Really, some of them quite a bit. And no one's been threatened, no one's been harmed, but there's been other kinds of pressure that's been exerted. And we really need to get the masses of the public behind us, and we need to do it quickly. That's why you know Rhiannon says how important it is for people to really take action and look, come out and meet, come and see the testimony when we're in your city. And if you can volunteer, but we don't have a paid staff, so if you can help host us in your city, we'll try to come there and we'll present the evidence and the testimony, and I'll make a presentation. We'll organize the local effort.
+Some of them quite a bit.
+
+[01:14:26] Art Bell:  
+Really?
+
+[01:14:27] Steven M. Greer:  
+Some of them quite a bit. And no one's been threatened, no one's been harmed, but there's been other kinds of pressure that's been exerted. And we really need to get the masses of the public behind us, and we need to do it quickly. That's why you know Rhiannon says how important it is for people to really take action and look, come out and meet, come and see the testimony when we're in your city. And if you can volunteer, but we don't have a paid staff, so if you can help host us in your city, we'll try to come there and we'll present the evidence and the testimony, and I'll make a presentation. We'll organize the local effort.
 
 [01:15:02] Art Bell:  
 How are you even able to cut enough time out? Forget the money side. Time out to do this personally.
@@ -1541,13 +1553,19 @@ You're sure, or you know?
 With friends of friends,
 
 [02:10:52] Art Bell:  
-Friends and friends,
+Friends of friends.
 
 [02:10:52] Caller 13:  
-You pick up. Yeah, you know. No confirmed proof.
+You pick up. Yeah, you know.
+
+[02:10:54] Art Bell:  
+Uh-huh.
+
+[02:10:55] Caller 13:  
+No confirmed proof.
 
 [02:10:57] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:10:58] Caller 13:  
 But when you look at the reality of, they retired the SR-71. We all know the Aurora Project's online. Everybody else doesn't really understand what this plane can do. I'm told that Mach 12 is not beyond the realm of believability. Maneuverability is

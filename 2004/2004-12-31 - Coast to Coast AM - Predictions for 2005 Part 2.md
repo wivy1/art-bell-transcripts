@@ -2633,13 +2633,7 @@ Okay, we'll call it a car industry depression.
 Right. I mean, I've felt this for years.
 
 [02:18:02] Art Bell:  
-You honestly think there's really-
-
-[02:18:03] Caller 39 (Bud):  
-Yeah.
-
-[02:18:03] Art Bell:  
-But are there really too many out there? I mean, I know there's this old.
+You honestly think there's really- Yeah, but are there really too many out there? I mean, I know there's this old.
 
 [02:18:06] Caller 39 (Bud):  
 My God, yes.
@@ -3519,7 +3513,13 @@ Happy New Year to you and everybody else too. We're short on time, sir.
 Okay, it's John listening to you on 560 KPQ in Wenatchee, Washington.
 
 [02:52:34] Art Bell:  
-Way to go! Your prediction is going to be 109, 109. Yeah.
+Way to go! Your prediction is going to be 109, 109.
+
+[02:52:37] Caller 54 (John):  
+109.
+
+[02:52:38] Art Bell:  
+Yeah.
 
 [02:52:38] Caller 54 (John):  
 Great.

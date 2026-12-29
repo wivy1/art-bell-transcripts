@@ -1843,8 +1843,8 @@ And it's a very good place to take a break. Richard C. Hoagland is my guest. Alw
 [01:51:49] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[01:54:00] Jason Walker:  
-Network News. I'm Jason Walker. He Middle East talks in Texas. That story from USA's Connie Lawn.
+[01:54:02] Jason Walker:  
+USA Radio Network News. I'm Jason Walker. He Middle East talks in Texas. That story from USA's Connie Lawn.
 
 [01:54:10] Connie Lawn:  
 President Bush has announced the Crown Prince of Saudi Arabia will be a guest at his Texas ranch next week. The president hopes the Middle East crisis will be a bit calmer by that time, but no one expects it to be near a resolution. The president has given his full support to Secretary Colin Powell's efforts to arrange a ceasefire and keep the war from spreading to other parts of the region. Secretary Powell soon returns to Washington to brief the president on his Middle East trip. Connie Lawn, USA Radio News, Washington.

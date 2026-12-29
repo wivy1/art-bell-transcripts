@@ -479,7 +479,7 @@ It's like an instant cup of coffee.
 Uh huh. It wakes you up right away.
 
 [00:36:04] Art Bell:  
-Was this a solid apparition? I mean,
+Was this a solid apparition? I mean, it looked like-
 
 [00:36:07] Caller 9 (Steve):  
 It looked very solid to me. It was a man. The room was fairly dark, so I couldn't make out everything. But there was a man bent over my bed, staring me right in the face.
@@ -617,7 +617,13 @@ All right.
 I just got out of the hospital and I had pneumonia and I was on my way home and I was waiting on the bus at the bus stop and I fell asleep while I was sitting there and I could see myself. I don't know if it was a dream or if it was out of the body experience, but I got on the bus and as I'm sitting on the bus, I looked out the window and I'm sitting on the bench, and it really freaked me out. And about I don't know how long it was, but maybe a couple minutes, I woke up and I'm sitting back on the bench.
 
 [00:40:06] Art Bell:  
-That is so weird. That's kind of like I don't know the phone call we got a little while ago about the answering machine. My God, what are the answers to the anybody else out there have these time slips? I what else to call them? They seem to be time slips. A couple of them already tonight. So there's a good thing to go after. How many of you have had those time slips, or whatever they are, east of the Rockies. You're on the air. Hi. Hello. Hello. Turn your radio off for us, please.
+That is so weird. That's kind of like I don't know the phone call we got a little while ago about the answering machine. My God, what are the answers to the anybody else out there have these time slips? I what else to call them? They seem to be time slips. A couple of them already tonight. So there's a good thing to go after. How many of you have had those time slips, or whatever they are? East of the Rockies, you're on the air. Hi.
+
+[00:40:36] Caller 12 (Josie):  
+Hello?
+
+[00:40:36] Art Bell:  
+Hello. Turn your radio off for us, please.
 
 [00:40:38] Caller 12 (Josie):  
 Okay.
@@ -814,7 +820,10 @@ And your colleagues, Doctor, obviously, since you talk about this so much, you m
 [00:58:02] Jeffrey Long:  
 Well, like other doctors, they really aren't exposed to near-death experience because they're so focused on their medical knowledge, which isn't all bad. They need that to help save lives. But when I talk to my colleagues, if I have a chance to sit down and it's quiet and it's over a supper and they become aware of what I do, by the time you actually start talking to doctors and they lower their initial resistance to near-death experience, it's amazing how many doctors are open to this. I haven't had a single doctor yet, after explaining all the details of near-death experience and what happens, not one doctor who's carefully listened to all the evidence believes it's medically explicable.
 
-[00:58:38] Jeffrey Long:  
+[00:58:38] Art Bell:  
+Hmm.
+
+[00:58:39] Jeffrey Long:  
 That's really sat down and listened. So it's really quite rewarding.
 
 [00:58:44] Art Bell:  
@@ -1802,6 +1811,9 @@ But Jesus then allegedly says back, "But it's okay"?
 Words to that, concepts to that effect. I mean, it's basically when people encounter Jesus in near-death experiences. First of all, I don't know that I've ever encountered a near-death experience where this entity states they are Jesus. That's just simply not reported. What happens is people say this is a knowing or an understanding, like so much else they encounter far along in their near-death experience.
 
 [02:09:08] Art Bell:  
+All right.
+
+[02:09:08] Jeffrey Long:  
 They know.
 
 [02:09:09] Art Bell:  
@@ -2330,10 +2342,7 @@ The conclusion of this study was that their experiences, right down to the detai
 Are you at all familiar in real life, not the movies, but in real life, with anybody anywhere who has become so intrigued with near death that they have attempted what essentially what occurred in Flatliners?
 
 [02:49:10] Jeffrey Long:  
-Yeah,
-
-[02:49:11] Jeffrey Long:  
-I run into this periodically, and we have people that have an interest basically in suicide because they think the afterlife is wonderful and it beats the heck out of the misery they're experiencing.
+Yeah, I run into this periodically. I mean, we have people that have an interest basically in suicide because they think the afterlife is wonderful and it beats the heck out of the misery they're experiencing.
 
 [02:49:21] Art Bell:  
 No, no, no, no, not that so much. But really, Flatliners where it would certainly be possible, wouldn't it, to stop somebody's heart and then to bring them back again a minute later, a minute and a half later.
@@ -2389,20 +2398,23 @@ Oh, I thought I'd bring up the unspeakable. That's what I'm for. Listen, we're o
 [02:51:27] Jeffrey Long:  
 `www.nderf.org`.
 
-[02:51:33] Art Bell:  
-That's `www.N` as in Nancy, D as in dog, e r as in radio, f as in Frank. Dot o r g.
+[02:51:34] Art Bell:  
+That's `www.N` as in Nancy, D as in dog, e r as in radio, f as in Frank. Dot o r g. Right?
 
-[02:51:37] Art Bell:  
-Right.
-
-[02:51:38] Jeffrey Long:  
+[02:51:42] Jeffrey Long:  
 You got it.
 
-[02:51:39] Art Bell:  
+[02:51:43] Art Bell:  
 All right, my friend. Thank you for being here.
 
-[02:51:44] Jeffrey Long:  
+[02:51:45] Jeffrey Long:  
 Art, amazing show tonight.
 
 [02:51:46] Art Bell:  
-Yes, sir. Amazing. Take care. And here's Crystal, and always the right words to get us out of here. Have a great week, everybody. From the High Desert. Good night.
+Yes, sir.
+
+[02:51:46] Jeffrey Long:  
+Just amazing.
+
+[02:51:47] Art Bell:  
+Take care. And here's Crystal, and always the right words to get us out of here. Have a great week, everybody. From the High Desert. Good night.
