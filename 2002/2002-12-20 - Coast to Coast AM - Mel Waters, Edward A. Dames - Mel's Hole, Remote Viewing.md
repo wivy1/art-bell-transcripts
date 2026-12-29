@@ -572,10 +572,10 @@ No, I have not, and I. The reason why is that I feel at this point I am. People 
 Have you detected people following you?
 
 [00:24:03] Mel Waters:  
-Well, I'm, well, I tell you, some of the people that I was trying to find have found me. I mean, and I have not left a trail of breadcrumbs out there. But so yeah,
+Well, I'm, well, I tell you, some of the people that I was trying to find have found me. I mean, and I have not left a trail of breadcrumbs out there. But so I, I don't-
 
 [00:24:18] Art Bell:  
-You're not an easy guy to find.
+Yeah, you're not an easy guy to find.
 
 [00:24:20] Mel Waters:  
 I'm not an easy guy to find. In fact, that is that all that is also my message to Charlotte, and that is that I'm not around because people badger me all the time, even though I don't have a nickel in my pocket.
@@ -1396,13 +1396,19 @@ Yes, this is not just like World War II or World War I. It's not just like World
 A lot of people are saying something may be approaching the planet, Ed.
 
 [01:16:28] Edward A. Dames:  
-It isn't just that either, it's isn't just the physical Nibiru coming in or something like that. It's something I can't grasp. Where my colleagues and I are actually acting on that information. We're not. We're doing something else that deals with Project Starman, which was a success. I'll talk about that later in the show. I wanted to mention that to you before you. You pull the plug. That Project Starman was a success, and in fact, we think that is that it's very important. A success.
+It isn't just that either, it's isn't just the physical Nibiru coming in or something like that. It's something I can't grasp. Where my colleagues and I are actually acting on that information. We're not. We're doing something else that deals with Project Starman, which was a success. I'll talk about that later in the show. I wanted to mention that to you before you. You pull the plug. That Project Starman was a success, and in fact, we think that is that it's very important.
 
 [01:17:06] Art Bell:  
-I mean, in what way? What contact?
+A success. I mean, in what way? What-
+
+[01:17:09] Edward A. Dames:  
+Contact. Yeah, contact.
+
+[01:17:11] Art Bell:  
+Contact.
 
 [01:17:11] Edward A. Dames:  
-Yeah, contact.
+Uh-huh.
 
 [01:17:12] Art Bell:  
 All right. Let's hear a little bit about that.
@@ -1576,10 +1582,10 @@ You know we're essentially it's the 2001 Space Odyssey scenario where the monoli
 So they're technically our creators.
 
 [01:27:16] Edward A. Dames:  
-I think that they are. I actually feel that way. Now that does not-
+I, I think, I think that they are. I actually, I actually feel that way. And I think it's time-
 
-[01:27:22] Art Bell:  
-That doesn't negate the concept of a creator.
+[01:27:20] Art Bell:  
+Now that does not- That doesn't negate the concept of a creator.
 
 [01:27:25] Edward A. Dames:  
 No, absolutely not, absolutely not. The creator is much further away in eternity. You know, and these are kind of like middlemen, so to speak. Who knows what they are? But I feel that they we have at least remote viewing evidence data to suggest that they are our progenitors and they have been manipulating on Earth, they have in the past, especially in the Rift Valley.
@@ -1726,13 +1732,13 @@ Uh-huh. They're not an evolved life form. They're a designed life form. I know y
 Ah, Ed, what sort of entity manufactured these to gather the intelligence?
 
 [01:37:05] Edward A. Dames:  
-I don't know about entity, but they but the intelligence is passed to a subterranean location on Mars, on the planet Mars, and that's the where the that's the fusion center, if you will. Fusion center is the term we used to use in intelligence for when all where all the information comes and is collected and analyzed,
+I don't know about entity, but they but the intelligence is passed to a subterranean location on Mars, on the planet Mars, and that's the where the that's the fusion center, if you will. Fusion center is the term we used to use in intelligence for when all where all the information comes and is collected and analyzed, right?
 
 [01:37:23] Art Bell:  
-Right beneath the surface of Mars.
+Beneath the surface of Mars.
 
 [01:37:24] Edward A. Dames:  
-Yes, that projection booth that I talked about in the past, that sort of transmits a signal. It's like a physical mass accumulator. It transmits a pattern and puts things together. I'll elaborate upon that.
+Yes. Mm-hmm. That, that projection booth that I talked about in the past, that sort of transmits a signal. It's like a physical mass accumulator. It transmits a pattern and puts things together. I'll elaborate upon that.
 
 [01:37:41] Art Bell:  
 Well, you've been talking about the below the surface of Mars now, also for years.
@@ -2524,7 +2530,7 @@ On each count. We could know how Osama bin Laden died, but we didn't check. We j
 Hopefully, a giant clod of dirt hit him like a cave collapsing.
 
 [02:33:26] Edward A. Dames:  
-Yeah, no. It appears that his body is in a resting place, like somebody put him in a mausoleum.
+Yeah, no, Art. It appears that his body is in a, a resting place, like somebody put him in a mausoleum.
 
 [02:33:34] Art Bell:  
 Really?

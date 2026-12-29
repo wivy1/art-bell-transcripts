@@ -656,7 +656,19 @@ That's better.
 There you go. It really does work. So what's up?
 
 [00:29:58] Caller 4:  
-Well, I just have a bizarre sighting, I guess you would call it, tonight coming home from a gig. I play music tonight. Yes.
+Well, I just have a bizarre sighting, I guess you would call it.
+
+[00:30:00] Art Bell:  
+Oh?
+
+[00:30:00] Caller 4:  
+Tonight coming home from a gig. I play music.
+
+[00:30:03] Art Bell:  
+Tonight?
+
+[00:30:04] Caller 4:  
+Yes.
 
 [00:30:07] Art Bell:  
 Okay.
@@ -992,7 +1004,13 @@ And it was-
 Yeah. How would you describe its movements, or was it flying, or was it floating?
 
 [00:40:11] Caller 8:  
-You know, the thing is, there was no sound at all, and it was just like it was just sitting up there for the longest time. I had a 40-minute show, literally a 40-minute show, and it was sitting there mostly in one spot,
+You know, the thing is, there was no sound at all,
+
+[00:40:12] Art Bell:  
+No sound.
+
+[00:40:13] Caller 8:  
+And it was just like it was just sitting up there for the longest time. I had a 40-minute show, literally a 40-minute show, and it was sitting there mostly in one spot,
 
 [00:40:22] Art Bell:  
 Hovering.
@@ -2031,13 +2049,19 @@ Yes,
 Then it is immediately shut down. And in the qualification runs, the black box concept is tested in a variety of ways to make sure that no matter what happens, that vehicle will shut down in a safe manner. And if it does not shut down in a safe manner, it isn't allowed into the race.
 
 [01:23:41] Art Bell:  
-Huh? Well, wouldn't the prospect of somebody who's unaware of the race, for example, I mean, looking over at one of the robots and seeing a car with no driver? Now that's going to cause-
+Huh? Well, wouldn't the prospect of somebody who's unaware of the race,
+
+[01:23:44] Ron Fink:  
+Mm-hmm.
+
+[01:23:44] Art Bell:  
+For example, I mean, looking over at one of the robots and seeing a car with no driver? Now that's going to cause-
 
 [01:23:53] Ron Fink:  
 No.
 
 [01:23:54] Art Bell:  
-Societal problems right there.
+Societal problems right there, right?
 
 [01:23:56] Ron Fink:  
 It would.
@@ -2400,7 +2424,7 @@ All I'm curious, Ron, do you know offhand what large companies like Ford and Che
 They would get there eventually, but eventually could be 5 or 10 or even 20 years.
 
 [01:38:57] Art Bell:  
-They're not actively working on it now, do you know?
+They're not actively working on it now, do you know offhand?
 
 [01:39:00] Ron Fink:  
 On an autonomous vehicle? I don't think so, and the reason would be is because it's too far out, and that's, I think, the genius behind DARPA's decision to turn this into a contest.

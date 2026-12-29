@@ -677,10 +677,10 @@ What was the circa on that picture?
 That will provoke some serious thought. We're talking. We're talking twenty, two or three years ago.
 
 [01:17:32] Caller 6 (Steve):  
-Wow. Huh.
+Wow.
 
 [01:17:36] Art Bell:  
-I know. Now, now you're starting to depress me.
+Huh. I know. Now, now you're starting to depress me.
 
 [01:17:39] Caller 6 (Steve):  
 Oh no, no, no, no! I don't want to do that.
@@ -3230,10 +3230,10 @@ In your big truck in Fort Myers.
 Yeah, I'm an owner-operator and I listen to your show all the time.
 
 [02:50:24] Art Bell:  
-Are you a
+Are you a-
 
-[02:50:25] Caller 27:  
-Pick up on several stations down here?
+[02:50:24] Caller 27:  
+I pick you up on several stations down here.
 
 [02:50:27] Art Bell:  
 Are you able to hear us on WWNZ?

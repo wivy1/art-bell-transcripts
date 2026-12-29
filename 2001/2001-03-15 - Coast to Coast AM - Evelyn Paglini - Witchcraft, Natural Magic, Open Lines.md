@@ -1244,7 +1244,7 @@ The evil eye comes from a person who has either vengeance or jealousy and wants 
 Yes. Well, you see, that action, though, without motivation or without acting in effect in self-defense, to toss around that kind of magic, to throw the evil eye, and to doom a child to a life of health problems or something awful, that really seems like it's coming from the dark side. I mean,
 
 [01:19:09] Evelyn Paglini:  
-Yes, it is, and it's not even done ritualistically. This is just intent.
+And yes, it is, and it's not even done ritualistically. This is just intent.
 
 [01:19:16] Art Bell:  
 Do you believe, Evelyn, in heaven and hell?
@@ -1340,7 +1340,13 @@ Yes, sir. I could.
 What would be the repercussions for you, and could you protect yourself against them?
 
 [01:26:26] Evelyn Paglini:  
-If that person was innocent and I deliberately went after them for no justification reason, right? Then I would have a karmic payback. I would pay the price.
+If that person was innocent and I deliberately went after them for no justification reason.
+
+[01:26:35] Art Bell:  
+Right.
+
+[01:26:35] Evelyn Paglini:  
+Then I would have a karmic payback. I would pay the price.
 
 [01:26:41] Art Bell:  
 When?
@@ -1424,7 +1430,13 @@ Neither did I.
 In today's world, we do. It's prolific. It's happening more and more and more. And I guess I wondered out loud if it was real evil at work in the world, real external, real evil, not just people making choices in their minds individually. Although I guess that happens, but I mean real evil at work.
 
 [01:31:32] Evelyn Paglini:  
-Yes, you have a oh, how do I put this? There are certain societies, organizations, lodges, etc., whose ultimate goal is the manipulation and control of the masses, the population. They are doing mind control and ritual to affect children as well as adults.
+Yes, you have a oh, how do I put this? There are certain societies, organizations, lodges, etc., whose ultimate goal is the manipulation and control of the masses, the population.
+
+[01:31:47] Art Bell:  
+Mm-hmm.
+
+[01:31:48] Evelyn Paglini:  
+They are doing mind control and ritual to affect children as well as adults.
 
 [01:31:55] Art Bell:  
 It's apparently working.
@@ -1673,7 +1685,7 @@ For the average person out there, no. It's just like the same thing. Don't have 
 How much work is there if you have protected yourself and you're going after someone to harm them? How much work is there to do ritualistically to achieve that goal?
 
 [01:48:58] Evelyn Paglini:  
-Quite a bit, depending on the practitioner, depending on the person you're going after. What is their talent? In other words, do they come from a specific discipline? And so, therefore, you have got to make sure that you have a strong enough barrier and guard and reinforce because otherwise you can be hit.
+Quite a bit, depending on the practitioner, depending on the person you're going after. What is their talent? In other words, do they come from a specific discipline? And so, therefore, you have got to make sure that you have a strong enough barrier and guard and reinforce it because otherwise you can be hit.
 
 [01:49:27] Art Bell:  
 But it's something that I mean. Would it to go after somebody to make them ill or even kill them? Would you have to work at this all day long, every day? Is this a full-time job, Evelyn, or is it something a ritual you do and then walk away from, and it just happens? Or give me-I don't need.

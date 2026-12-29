@@ -266,7 +266,13 @@ Why do you imagine they might have been? I'm curious. Why do you imagine they mi
 I don't know. I honestly, I do not know the answer to that question. It is beyond me. It is beyond any training. It is beyond any healthcare information or education I could possibly have consumed in my past that I could even project the reason why. But here is what I have a problem with: we brought these troops back here, and even before they came back, they were complaining of symptoms of gastrointestinal problems, severe problems. I'm not talking about just throwing up once in a while. I'm talking about severe problems. Many of them were air evacuated to Rheinmain, Germany, and they were not treated. They were given Pepto Bismol-like drugs. They were given Motrin for the joint pain. They were not treated. They were brought back to the United States, and now, Art, at least, according to the people that I have talked with, 90% of our military has now been given a psychiatric diagnosis, a diagnosis of some type of mental disorder that is putting them out of the category of a physical illness, so that the VA can say, "Gee, we don't see any Gulf War illness." 80% of the British Gulf War veterans, because we had coalition troops that served, 80% of the British Gulf War veterans have been labeled psychiatric problems, and 90% recently in the New York Times just this week of the Czech troops have been given a diagnosis of a psychiatric problem.
 
 [00:29:31] Art Bell:  
-Recent news on the Czechs was the Czechs did don the gear, according to the sixty minutes piece. Correct that we did not don. Yes. Did it not protect them?
+Recent news on the Czechs was the Czechs did don the gear, according to the sixty minutes piece, correct? That we did not don.
+
+[00:29:41] Joyce Riley:  
+Yes.
+
+[00:29:43] Art Bell:  
+Did it not protect them?
 
 [00:29:45] Joyce Riley:  
 I believe that it did to a certain extent. I do not believe that it totally protected them because there are sick and dying Gulf War veterans in the Czech Republic. Now we need to talk about the Czech issue because this plays a very, very big part in this.

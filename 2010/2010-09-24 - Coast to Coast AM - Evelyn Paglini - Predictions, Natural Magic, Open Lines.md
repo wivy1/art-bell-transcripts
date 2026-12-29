@@ -1542,8 +1542,8 @@ Yeah, if something is announced, then he's right. I mean, everybody said, "Oh my
 [02:23:17] Evelyn Paglini:  
 Started it out a long time ago with focusing your audience's mind and the power.
 
-[02:23:28] Art Bell:  
-Good morning. Let's see. This would be East of the Rockies. You're on the air with Dr. Evelyn Paglini.
+[02:23:24] Art Bell:  
+Indeed so. Mm-hmm. Good morning. Let's see. This would be East of the Rockies. You're on the air with Dr. Evelyn Paglini.
 
 [02:23:35] Caller 16:  
 Hi, Art. Evelyn.

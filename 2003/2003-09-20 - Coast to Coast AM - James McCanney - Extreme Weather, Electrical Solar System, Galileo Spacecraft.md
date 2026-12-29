@@ -620,7 +620,7 @@ Yes,
 And I mean, it took probably 45 minutes to an hour to 2 hours, possibly, of this alternating to actually drill through the atmosphere.
 
 [00:58:23] Art Bell:  
-And then once they got through.
+And then once they, once they got through?
 
 [00:58:25] James McCanney:  
 Once they got through, they had no control electronics to control the surge that came down, and and it poof they drained the ionosphere. Down the grid system, it came.
@@ -659,13 +659,13 @@ Well, the the what we started to look for, what I I have kind of feelers I put o
 Yes.
 
 [01:00:40] James McCanney:  
-And what I was looking for was some kind of a base at that location up there near Ottawa, and it turns out that there is an Area 51 type of base at a place called Kanata, just west of Ottawa. Oh,
+And what I was looking for was some kind of a base at that location up there near Ottawa, and it turns out that there is an Area 51 type of base at a place called Kanata, just west of Ottawa.
 
-[01:00:54] Art Bell:  
-The alarmed. See, I didn't know that.
+[01:00:55] Art Bell:  
+I'll be darned. See, I didn't know that.
 
-[01:00:55] James McCanney:  
-And so that was the.
+[01:00:57] James McCanney:  
+And so that was the-
 
 [01:00:59] Art Bell:  
 But how do you pin it on them?
@@ -2119,7 +2119,7 @@ Well, actually, I'm I monitor power outages around the country.
 Oh, you do.
 
 [02:39:05] James McCanney:  
-Something I do as one of the things I do, and I have detailed, you know, 24/7 monitoring of that.
+Something I do as one of the things I do, and I have detailed, you know, 24/7 monitoring of that, but-
 
 [02:39:14] Art Bell:  
 Gotcha.

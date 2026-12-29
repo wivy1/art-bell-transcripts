@@ -338,16 +338,16 @@ Okay, tell me what you do. What do you do, Art? You're a survivalist. What does 
 Well, in your case, it means you have a profession on TV, if you want it, or you write books, or you teach classes.
 
 [00:31:55] Cody Lundin:  
-On what though? On what?
+On- on what though? On what?
 
 [00:31:58] Art Bell:  
 Survival.
 
 [00:31:59] Cody Lundin:  
-What does that mean?
+Well, what does that mean? Survival.
 
-[00:32:01] Art Bell:  
-Survival means how you get your internet back up.
+[00:32:02] Art Bell:  
+Means how you get your internet back up?
 
 [00:32:07] Cody Lundin:  
 You got me there. Okay, so here's my next point because eventually we're going to talk a dirty word, and I know it's this isn't it'll seem like profanity to a lot of people, but it's not. It's called credibility and integrity, and those things have gone by the wayside. So if someone's a survivalist, quote unquote, and just let me finish. If someone's a survivalist, then I would ask them, "Oh, really? What do you teach?" You know, because saying survivalist is kind of like saying tree in the forest. Well, is it a softwood? Is it a hardwood? Is it spring, summer, autumn? Is it a good bow wood? Can you make fire with it? It doesn't mean anything. And that's my point: is the word survivalist is used by networks because you don't have to vet it because it doesn't really have a meaning. It's unvettable, which makes it nice when you hire phony people on TV to portray a survival expert, so to speak, according to them. So if someone asks me, one, I don't like the term, and I'm telling you why I don't like the term, but they'll ask me, "What do you do?" I said, and I'll say, "What do you want? Do you want urban preparedness? Do you want modern outdoor survival skills?
@@ -1170,13 +1170,19 @@ Huh.
 Yeah, of course. Sure. It's just you know, fortunately for somebody like yourself or myself, we are the talent. So it doesn't matter ultimately how we get delivered to receptive eyes or ears-there'll always be a way. It's going to be tough on the people who own the hardware, big AM stations and FM stations. Now, tough on them. Going to be tough on cable. Going to be tough on everybody. It's going to be tough on DIRECTV. Going to be tough on everybody. So, but that doesn't mean that you can't get your show to people and I can't get my show to people. We're the talent. There's always a way, just a different tube to send it down. You know,
 
 [01:27:42] Cody Lundin:  
-Right. Thank God for that.
+Right. Thank God for that. You know?
 
 [01:27:45] Art Bell:  
-Yeah, yeah. Thank God. Right. So, how much can you talk about, or can you not talk about? Probably you can talk about it, right? What you're about to do?
+Well, yeah. Thank God. Right. So, so, how much can you talk about, or can you not talk about? Probably you can talk about it, right? What you're about to do?
 
 [01:27:59] Cody Lundin:  
-No, I can't. So I'm sorry. You know, I just needed to. I wouldn't have ever brought it up unless it came to a natural bringing it up because you segued into it. But the cookies are still baking. This industry is toxic.
+No, I can't. So I'm sorry.
+
+[01:28:02] Art Bell:  
+It's all right.
+
+[01:28:02] Cody Lundin:  
+You know, I just needed to. I- I- I wouldn't have ever brought it up unless it came to a natural bringing it up because you segued into it. But the cookies are still baking. This industry is toxic.
 
 [01:28:17] Art Bell:  
 I know. I know.

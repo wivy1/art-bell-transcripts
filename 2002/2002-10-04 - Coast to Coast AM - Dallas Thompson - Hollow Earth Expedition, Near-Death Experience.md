@@ -47,7 +47,13 @@ Hey, it's great to talk to you.
 Great to talk to you.
 
 [00:22:34] Caller 1 (Chris):  
-I had a great experience tonight. Oh. Longtime listener, first-time caller.
+I had a great experience tonight.
+
+[00:22:36] Art Bell:  
+Oh.
+
+[00:22:36] Caller 1 (Chris):  
+Longtime listener, first-time caller.
 
 [00:22:39] Art Bell:  
 Yeah.
@@ -563,7 +569,13 @@ Well, okay. The thing is, handgun statistics, crime statistics, tell us that whe
 It makes sense.
 
 [00:35:55] Caller 4:  
-So, if we have weapons that cause death by apparently natural means. Yeah. The people closest to the people who have those weapons should have an increased rate of death by natural means, especially their spouse or ex-spouse.
+So, if we have weapons that cause death by apparently natural means.
+
+[00:36:02] Art Bell:  
+Yeah.
+
+[00:36:03] Caller 4:  
+The people closest to the people who have those weapons should have an increased rate of death by natural means, especially their spouse or ex-spouse.
 
 [00:36:15] Art Bell:  
 Why? I still, I would like to understand the larger point that you're trying to make here. I mean,
@@ -1559,7 +1571,13 @@ Yes, they exist. Well, they're in the last phase of production.
 Okay. What will this vehicle be able to do? I mean, obviously it's a vertical air or personal craft of some sort.
 
 [01:15:13] Dallas Thompson:  
-It can fly close to the ground, getting past radar, which is pretty nifty. It's made for confined spaces, which is really good. It's actually how long will it run? I have the stats actually on it. Let's see here.
+It can fly close to the ground, getting past radar, which is pretty nifty. It's made for confined spaces, which is really good. It's actually-
+
+[01:15:22] Art Bell:  
+How long will it run?
+
+[01:15:24] Dallas Thompson:  
+I have the stats actually on it. Let's see here.
 
 [01:15:30] Art Bell:  
 It runs on what, gas?
@@ -1766,7 +1784,19 @@ Okay.
 That lava is actually a vent system that just it goes around the mantle.
 
 [01:21:38] Art Bell:  
-So it's vented. It's not everywhere. No. So in other words, it'll be what a constant cool temperature then?
+So it's vented.
+
+[01:21:38] Dallas Thompson:  
+So you can avoid it.
+
+[01:21:39] Art Bell:  
+It's not everywhere.
+
+[01:21:40] Dallas Thompson:  
+No.
+
+[01:21:40] Art Bell:  
+So, so in other words, it'll be what a constant cool temperature then?
 
 [01:21:45] Dallas Thompson:  
 Some parts it's so cold it's hot. So that's kind of spooky, but-
@@ -4274,7 +4304,13 @@ You got to listen very carefully because it does come fast.
 It does come fast. It does come fast. But you know, it's good. It's probably just popping here and there like it's supposed to. Second, I wanted to say, hey, I'm not blonde, but I'm a professional actress. If you need any reporters to do play-by-plays, I'll email you my resume.
 
 [02:33:21] Dallas Thompson:  
-Hey, I'd appreciate that. I really would. I look forward to it. I'll keep my eye open. What's your name, by the way?
+Hey, I'd appreciate that.
+
+[02:33:22] Caller 17 (Darlene):  
+No problem.
+
+[02:33:22] Dallas Thompson:  
+I really would. I'll look forward to it. I'll keep my eye open. What's your name, by the way?
 
 [02:33:26] Caller 17 (Darlene):  
 My name is Darlene. I'm in North Carolina.
@@ -4676,7 +4712,13 @@ California will be underwater.
 Yeah.
 
 [02:42:12] Art Bell:  
-So many people are saying that. Yeah. Very worrisome.
+So many people are saying that.
+
+[02:42:14] Dallas Thompson:  
+Yeah.
+
+[02:42:14] Art Bell:  
+Very worrisome.
 
 [02:42:15] Dallas Thompson:  
 So that will come to that. That is a true prediction, and it will unfold.

@@ -155,7 +155,7 @@ So there's a lot more than betting and gambling, especially this kind of gamblin
 There's a little bit of deceit, a little bit of.
 
 [00:13:31] Art Bell:  
-Was going to say grifting.
+I was going to say grifting.
 
 [00:13:32] Amarillo Slim:  
 Well, yeah, because see, some of the things-the only one I ever did that was just an out-and-out-I'd call damn near a swindle-was about that eating a quail a day for 30 days.
@@ -668,7 +668,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 It absolutely is. It's the weekend, everybody, and you're off. And boy, do I have a guest for you, Bob Lazar. He is a man who is probably one of the more controversial people in the entire field of ufology. I mean, really controversial. Bob Lazar is president of United Nuclear. They specialize in research and development of cutting-edge technologies, design and manufacture of radiation detection equipment for the nuclear weapons industry and the retail of scientific equipment and supplies. He was formerly senior staff physicist for the U.S. Department of Naval Intelligence at the Nevada Test Site. You know that area near me, and the nuclear physicist at Los Alamos National Labs, where he was involved in advanced nuclear weapon design and development, and in the middle of all that, he's seen things that very few living Americans have ever seen. He's actually seen the ships. He's actually seen the saucers. In a moment, Bob Lazar. Some of you I know probably didn't hear the first program or the last program. I guess I had to say I did with Bob Lazar. He is a fascinating guy who got to see the real McCoy at Area S-4 near, of course, seen from Area 51. I just, I guess it was last book a few weeks ago now. I interviewed our mutual friend John Lear. Oh, what an interview that was, Bob. It was really something. Welcome to the program.
 
 [00:46:42] Bob Lazar:  
-Well, thanks. All right.
+Well, thanks, Art.
 
 [00:46:44] Art Bell:  
 Gee, Bob. You know what? I'm going to start at the end. Why do you hate talking about UFOs?
@@ -746,7 +746,7 @@ And was pretty much playing with the game. So it started causing suspicion in my
 Yeah, but you had to know what you were risking, right?
 
 [00:50:49] Bob Lazar:  
-Oh, I did, and you know I can't really say what the actual motivation was back then. You know specifically what made it you know what made me snap on that day, but
+Oh, I did, and you know I can't-I can't really say what the actual motivation was back then. You know specifically what made it you know what made me snap on that day, but
 
 [00:51:03] Art Bell:  
 Were you angry at them? Were you showing?
@@ -2015,10 +2015,10 @@ Oh, absolutely. And I
 Now that really intrigues me. Why would you say that?
 
 [02:11:58] Art Bell:  
-Because some of the things that John said are so far beyond the pale that the religious implications, the social implications, the fact that I do believe people would go berserk-I mean, completely berserk-it would take down our government. It would disturb the world. It would disturb the force. It would be-
+Because-because some of the things that John said are so far beyond the pale that the religious implications, the social implications, the fact that I do believe people would go berserk-I mean, completely berserk-it would take down our government. It would disturb the world. It would disturb the force. It would be-
 
 [02:12:24] Bob Lazar:  
-You really think people really wouldn't be able to handle this?
+You really think people would-really wouldn't be able to handle this?
 
 [02:12:28] Art Bell:  
 Well, you've got to remember now that the test was given from the John Lear perspective, and remember that John believes a lot of things to be true that you don't, right?

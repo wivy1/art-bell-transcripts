@@ -687,10 +687,10 @@ Yes.
 And the clock, and since you're at the time traveler, so am I. I can empathize with you, let me bring my point to fruition, as they say.
 
 [00:42:20] Art Bell:  
-Sure.
+Sure. Sure.
 
 [00:42:21] Caller 6 (Jack):  
-Sure. Do you remember the interview you did with Father Malachi Martin in 1997 regarding the and to get to the point, the Vatican having built an observatory in Mount Graham, in Arizona?
+Do you remember the interview you did with Father Malachi Martin in 1997 regarding the and to get to the point, the Vatican having built an observatory in Mount Graham, in Arizona?
 
 [00:42:35] Art Bell:  
 Oh, yes.
@@ -812,7 +812,13 @@ And so what we did. Linda here was pretty much shattered from nose to toe in a t
 Oh my God!
 
 [00:49:09] Caller 7:  
-He's doing good today, but Linda has went through about what 12 now. Not count yet. She's went through about 12 botched surgeries. They've cut nerves. They've left her to a state where she would never walk again.
+He's doing good today, but Linda has went through about what 12 now. Not count yet. She's went through about 12 botched surgeries. They've cut nerves. They've left her-
+
+[00:49:26] Art Bell:  
+Yeah.
+
+[00:49:27] Caller 7:  
+-to a state where she would never walk again.
 
 [00:49:29] Art Bell:  
 Oh my! Very bad. Yes.
@@ -2332,7 +2338,7 @@ And also today, my husband just got out of surgery, and I have to give great kud
 We do, and they do. Yes.
 
 [01:56:27] Caller 21 (Joy):  
-Anyway, my paranormal experience goes back to I think about 1996, and I was having dinner with friends overlooking the Monterey Bay.
+Anyway, my paranormal experience goes back to I think about 1996, and I was having dinner with friends overlooking the Monterey Bay, which is beautiful.
 
 [01:56:42] Art Bell:  
 Oh, that's a beautiful place. Yes.
@@ -2389,10 +2395,10 @@ Right. I lived in Moss Landing once.
 Oh, okay. So you know this area really well.
 
 [01:58:23] Art Bell:  
-I do.
+I do. I do.
 
 [01:58:25] Caller 21 (Joy):  
-I do. And this rose up out of the bay very, very slowly, and was hovering over the bay, and then started moving slowly all the way to Moss Landing, until it was about parallel to the top of the power of-
+And this rose up out of the bay very, very slowly, and was hovering over the bay, and then started moving slowly all the way to Moss Landing, until it was about parallel to the top of the power of-
 
 [01:58:43] Caller 21 (Joy):  
 The big power lines that come over.

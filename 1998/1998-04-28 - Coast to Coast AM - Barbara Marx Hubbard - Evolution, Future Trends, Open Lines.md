@@ -266,10 +266,10 @@ And believe me, before they ever get there, we will become extinct as a species 
 Well, yes, you're quite right. Unless they skip over the worst problems of the industrial revolution and move into renewable sources of energy, and then way beyond that, there's real possible breakthroughs like nanotechnology and zero point energy.
 
 [00:18:06] Art Bell:  
-Yes.
+Yes, yes.
 
 [00:18:07] Barbara Marx Hubbard:  
-And the question is, can we evolve past the industrial technologies quickly enough to move to the renewables and the non-polluting energy systems?
+And the question is, Art, can we evolve past the industrial technologies quickly enough to move to the renewables and the non-polluting energy systems?
 
 [00:18:17] Art Bell:  
 Well, I wish I could agree with you, but the way

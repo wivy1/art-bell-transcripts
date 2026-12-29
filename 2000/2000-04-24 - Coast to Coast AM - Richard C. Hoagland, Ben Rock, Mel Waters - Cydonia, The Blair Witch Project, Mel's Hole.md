@@ -1028,19 +1028,25 @@ Well, listen, I can sympathize with that. Take the money and run. Hell yes.
 Hey, you know, to me it was fine. I got
 
 [00:40:54] Art Bell:  
-On the one hand you got the guys with the automatic weapons and on the other hand you got the guys with the money and the ticket.
+On the one hand you got the guys with the automatic weapons-
 
-[00:40:59] Mel Waters:  
+[00:40:57] Mel Waters:  
 Yeah, yeah.
 
+[00:40:57] Art Bell:  
+And on the other hand you got the guys with the money and the ticket.
+
+[00:40:59] Mel Waters:  
+Yeah, yeah. So I-
+
 [00:41:01] Art Bell:  
-So not a hard choice.
+Not, not a hard choice.
 
 [00:41:03] Mel Waters:  
-No, no. I- 99 of 100 people in the same situation would take it. You know,
+No, no. I- 99 of 100 people in the same situation would take it. You know, I do believe.
 
 [00:41:09] Art Bell:  
-I do, and I don't blame you for one second. And so you went to Australia.
+And I don't blame you for one second. And so you went to Australia.
 
 [00:41:12] Mel Waters:  
 Oh, it was wonderful. I loved it. I did a lot of good work out there.

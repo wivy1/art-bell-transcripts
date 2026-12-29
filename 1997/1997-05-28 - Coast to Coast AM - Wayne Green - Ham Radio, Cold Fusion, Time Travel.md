@@ -1672,7 +1672,13 @@ Well, I didn't. I didn't either. But one other thing, if you wouldn't mind, plea
 He stole my staple machine.
 
 [01:34:43] Caller 1 (Dave):  
-Yeah, no, that's true. Secondly, is that making money? For example. I mean, I've read hundreds of making money books. I mean, that's we all like to read those kinds of things. But you just-it's more of an autobiography, and you know, you're telling someone finally to get a PowerBook of you know old Macintosh and write newsletters, you know. And that's one-that's one-
+Yeah.
+
+[01:34:46] Wayne Green:  
+No, that's true.
+
+[01:34:46] Caller 1 (Dave):  
+Secondly, is, is that making money, for example. I mean, I've read hundreds of making money books. I mean, that's we all like to read those kinds of things. But you just-it's more of an autobiography, and you know, you're telling someone finally to get a PowerBook of you know old Macintosh and write newsletters, you know. And that's one-that's one-
 
 [01:35:03] Wayne Green:  
 Approach, right?
@@ -2969,13 +2975,19 @@ Yeah, sure.
 Right. And yes, it is true that some people will succumb to being bribed.
 
 [02:23:57] Art Bell:  
-No, most.
+No, most. And, and, and-
 
-[02:23:57] Wayne Green:  
-And most people are not. Don't think that way.
+[02:23:59] Wayne Green:  
+I think most people are not, don't think that way.
 
 [02:24:01] Art Bell:  
-And an increasing number. Individually, they don't. Collectively and privately, they do. Wayne.
+And an increasing number. Individually, they don't. Collectively and-
+
+[02:24:05] Wayne Green:  
+Right.
+
+[02:24:06] Art Bell:  
+Privately, they do. Wayne.
 
 [02:24:07] Wayne Green:  
 Because I'm in fairly good touch with New Hampshire, and I am not aware of how the federal government is benefiting us.

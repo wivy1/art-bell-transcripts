@@ -40,10 +40,16 @@ Excuse me. Now let me finish, and then you can go. Okay.
 All right.
 
 [00:00:54] Art Bell:  
-And put in all kinds of protections specifically, so because they understood that the government could get out of control.
+And put in all kinds of protections-
+
+[00:00:57] Caller 1:  
+Mm-hmm.
+
+[00:00:57] Art Bell:  
+specifically, so because they understood that the government could get out of control.
 
 [00:01:02] Caller 1:  
-Well, it could, and it might, and it would. It is not out of control. Our government is a great and beautiful thing, and people like you who try to tear it down and who try to rip down the foundations of our nation by supporting Bigfoot. I mean, I can't believe you, Bigfoot. You're a grown man, and you're taking hysteria.
+Well, it could, and it might, and it would. It is not out of control. Our government is a great and beautiful thing, and people like you who try to tear it down and who try to rip down the foundations of our nation by supporting Bigfoot. I mean, I can't believe you, Bigfoot. You're a grown man, and you're taking this serious.
 
 [00:01:22] Art Bell:  
 I love.
@@ -133,7 +139,7 @@ What?
 Why do you listen?
 
 [00:02:38] Caller 1:  
-Someone has to keep you in check and counterbalance the lies you put out.
+I have- someone has to keep you in check and counterbalance the lies you put out.
 
 [00:02:43] Art Bell:  
 You are compelled to listen, aren't you?

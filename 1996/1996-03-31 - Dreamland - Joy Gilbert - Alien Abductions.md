@@ -177,7 +177,19 @@ I remembered the experiences. I remembered the light. I remembered the beings. I
 So I, you know, you know, I mean, I was not pleased at all the first time I saw the ship. Now you have to understand, even though I did do art, I did do a lot of work in what you might consider spiritual. My reasons for going to India and my reasons for studying with the region the Tibetan lamas was only to integrate the things that were happening to me on a precognitive level. It wasn't like I thought I was going to be a Tibetan Buddhist or thought I was going to be a Hindu. It was merely a way to integrate and all in those cultures, the kinds of experiences I was having as a child and in my early adulthood were considered normal. Now, experiences where in our Western society, the kinds of experiences I was having were not acceptable. They were schizophrenic, if you will. And so I came back after studying with these people and went to school and got my degrees and was very successful in the world. Have a beautiful daughter, is just about ready to graduate from college, and have a wonderful husband and became a successful citizen. Nobody knew I'd been to India. Nobody knew I did that stuff. That was that was mine. It was personal. It had nothing to do with anybody else.
 
 [00:10:37] Art Bell:  
-Well, I'm you know I'm sure I'm like everybody else. Yeah. I'm listening to you carefully, and it's just like when you meet somebody. You're very articulate, and you're very you sound very normal to me. And I'm listening for any tinges of schizophrenic vibration, and I'm not getting that. You sound very, very normal. Now you're not saying very normal things, but you sound very normal.
+Well, I'm-
+
+[00:10:38] Joy Gilbert:  
+You know?
+
+[00:10:39] Art Bell:  
+I'm sure I'm like everybody else.
+
+[00:10:41] Joy Gilbert:  
+Yeah.
+
+[00:10:41] Art Bell:  
+I'm listening to you carefully, and it's just like when you meet somebody. You're very articulate, and you're very you sound very normal to me. And I'm listening for any tinges of schizophrenic vibration, and I'm not getting that. You sound very, very normal. Now you're not saying very normal things, but you sound very normal.
 
 [00:11:04] Joy Gilbert:  
 Thank you. Yes, I am very normal.
@@ -338,7 +350,13 @@ My perception is is that it allowed me to tune my physical form to that layer of
 All right, why you?
 
 [00:21:06] Joy Gilbert:  
-Oh, I don't think it is just me, Art. You know, I mean, you go around the world. You know, I listen. All the people that come up to me when I lecture-it's just stunning the amount of people who are having exactly the same kinds of experiences I have. Only there's such a stigma and so much fear surrounding this phenomena that they're afraid to come out and even talk about the fact that they feel love for these beings and they're having powerfully spiritual awakenings inside themselves. I mean, they're just-you know-I mean-they're so used to all this negative hurrah, you know, surrounding the phenomena that they don't want to come forward. Well. but you know.
+Oh, I don't think it is just me, Art. You know, I mean, you go around the world. You know, I listen. All the people that come up to me when I lecture-it's just stunning the amount of people who are having exactly the same kinds of experiences I have. Only there's such a stigma and so much fear surrounding this phenomena that they're afraid to come out and even talk about the fact that they feel love for these beings and they're having powerfully spiritual awakenings inside themselves. I mean, they're just-you know-I mean-they're so used to all this negative hurrah, you know, surrounding the phenomena that they don't want to come forward. But you-
+
+[00:21:45] Art Bell:  
+Well.
+
+[00:21:46] Joy Gilbert:  
+You know?
 
 [00:21:47] Art Bell:  
 Well, I, I, thinking about it objectively now, I don't think I've had an experience, at least none that I remember, and I really don't want one.

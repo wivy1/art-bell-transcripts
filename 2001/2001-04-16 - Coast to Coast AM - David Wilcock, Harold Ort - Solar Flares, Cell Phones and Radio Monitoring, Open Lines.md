@@ -1646,7 +1646,13 @@ Very yeah. You've got to they're relying on a lot of you know depending on the s
 So that's, I assume, how they usually get caught, rather than the FCC tracking them down.
 
 [01:33:13] Harold Ort:  
-Or you know, like some, because you have to say they are criminals in the strict sense of the word. Oh yes, they'll brag about it.
+Or you know, like some, because you have to say they are criminals in the strict sense of the word.
+
+[01:33:18] Art Bell:  
+Oh yes.
+
+[01:33:18] Harold Ort:  
+So they'll brag about it.
 
 [01:33:19] Art Bell:  
 Absolutely.

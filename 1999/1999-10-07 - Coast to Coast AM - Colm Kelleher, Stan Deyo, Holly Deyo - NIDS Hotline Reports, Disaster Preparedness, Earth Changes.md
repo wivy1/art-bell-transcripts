@@ -269,10 +269,22 @@ There's really no reproducibility, and also there's absolutely no control of whe
 What about frequency? Can we find any commonality there? In other words, in this country, worldwide, in fact, we have what most people call flaps, where all kinds of stuff begins to happen all at once, and then it goes quiet for a long time, and then boom, there we are again. Any commonality there? Full moons, planetary alignments, anything.
 
 [00:27:09] Colm Kelleher:  
-We've run that whole spectrum of the full moon and the planets and the weather and the time of the day. Right. All of that, and again, so far it's absolutely. There's been no patterns that leap out. However, the beauty of getting new data all the time is that they can eventually, if there's a broad enough baseline, something will emerge.
+We've run that whole spectrum of the full moon and the planets and the weather and the time of the day. Right. All of that, and again, so far it's absolutely. There's been no patterns that leap out. However, the beauty of getting new data all the time is that they can eventually, if there's a broad enough baseline-
+
+[00:27:39] Art Bell:  
+Yes.
+
+[00:27:39] Colm Kelleher:  
+Something will, will, will emerge. Yeah.
 
 [00:27:42] Art Bell:  
-Yeah. Oh yes. If your database gets large enough, and I presume that you commit what you consider to be legitimate to some database with data points in each case.
+Oh yes. If your database gets large enough, and-
+
+[00:27:45] Colm Kelleher:  
+Yeah.
+
+[00:27:45] Art Bell:  
+I presume that you commit what you consider to be legitimate to some database with data points in each case.
 
 [00:27:53] Colm Kelleher:  
 That's right.

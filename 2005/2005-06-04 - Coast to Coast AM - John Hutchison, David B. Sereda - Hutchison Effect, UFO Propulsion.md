@@ -593,7 +593,13 @@ All right, let's back up a little bit. Remember, I mentioned controversy at the 
 It's not something you can switch on. It usually takes roughly about an hour, half hour, for it to warm up.
 
 [00:53:44] Art Bell:  
-Yes, but all of this taken into account, John, there are some times when the attempted repeat experiment, even by you, has not worked. Right?
+Yes, but all of this taken into account, John, there are some times when the attempted repeat experiment, even by you,
+
+[00:53:52] John Hutchison:  
+Mm-hmm.
+
+[00:53:52] Art Bell:  
+Has not worked. Right?
 
 [00:53:55] John Hutchison:  
 Yes, basically yes. But-
@@ -1204,7 +1210,13 @@ All right. Listen, the evidence for UFO propulsion apparently led to the conclus
 Not using thruster engines because it's quiet.
 
 [01:38:44] Art Bell:  
-What? Dead quiet. Crickets at a quarter mile. Quiet. Right. So, John, do you think they might have essentially perfected what you did and are using it now? That's-
+What? Dead quiet. Crickets at a quarter mile quiet.
+
+[01:38:48] David B. Sereda:  
+Right.
+
+[01:38:49] Art Bell:  
+So, John, do you think they might have essentially perfected what you did and are using it now? That's-
 
 [01:38:58] John Hutchison:  
 I feel they are, Art. Because of all the emails I get from different scientists, and some of the scientists appear on TLC shows, along with Nick Cook, like Boyd Bushman, Lockheed Martin.
@@ -1532,7 +1544,7 @@ I haven't grown a - like, six fingers or -
 Didn't Tesla expose himself to a lot of those fields?
 
 [02:04:56] Art Bell:  
-I would certainly imagine that. True.
+I would certainly imagine that. True, yes.
 
 [02:04:58] John Hutchison:  
 I feel addicted, though.
@@ -1703,7 +1715,7 @@ You're going to - F-18s are going to be obsolete. The B-2 bomber, the stealth is
 How much evidence is there that others are working in this area?
 
 [02:16:25] David B. Sereda:  
-Well, I have found, you know, there in the Indianet Daily, there's this defense contractor there that's studying UFOs. How far they've gotten in duplicating anti-gravity, I don't know. The only reports in physics journals today are only the repulsive gravity effect, where you have two positive charges or negative charges repelling each other. It's not real anti-gravity. Hutchison, to me, all the evidence of years that I've spent in the UFO phenomena point to that John's work is the most close - that most closely resembles what I'm seeing in the wave transforming in UFO cases, and that it we should be spending a fortune on it. We should be building a $100 million lab. And I approached you know guys like Joe Firmage who sold USWeb for $1 billion, and you know not a word out of them. I mean I've talked to them on the phone, can't get them to do anything. So then you got to go. Well, if the free thinking billionaires like you know Bill Gates and Paul Allen are too scared to put money in high risk stuff like this, then our government should, and that would be DARPA and different levels of the military, the Air Force. And I've you know I - you just-
+Well, I have found, you know, there in the Indianet Daily, there's this defense contractor there that's studying UFOs. How far they've gotten in duplicating anti-gravity, I don't know. The only reports in physics journals today are only the repulsive gravity effect, where you have two positive charges or negative charges repelling each other. It's not real anti-gravity. Hutchison, to me, all the evidence of years that I've spent in the UFO phenomena point to that John's work is the most close - that most closely resembles what I'm seeing in the wave transforming in UFO cases, and that it we should be spending a fortune on it. We should be building a $100 million lab. And I approached you know guys like Joe Firmage who sold USWeb for $1 billion, and you know not a word out of them. I mean I've talked to them on the phone, can't get them to do anything. So then you got to go. Well, if the free thinking billionaires like you know Bill Gates and Paul Allen are too scared to put money in high risk stuff like this, then our government should, and that would be DARPA and different levels of the military, the Air Force. And I've, you know, I - you just find the same story.
 
 [02:17:38] Art Bell:  
 All right. What it comes down to with DARPA and people like that is they say okay, prove it, and they want you to set up a demonstration, and they want to see it before they you know open their wallets. They will open their wallets, but they want proof.

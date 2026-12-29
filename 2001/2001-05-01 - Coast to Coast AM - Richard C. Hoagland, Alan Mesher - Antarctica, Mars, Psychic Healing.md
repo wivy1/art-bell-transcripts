@@ -1775,7 +1775,25 @@ You know, I tell you what I can do that would be interesting. This might be inte
 Make me an offer.
 
 [01:51:12] Alan Mesher:  
-Here it is. I have a couple of CDs. One called Harmony and Balance. The other called Vitality. And on one level, they have some very nice music. I hired a very good professional L.A. musician to do some wonderful music. And then- but underneath that, we have recorded that healing energy. It is on these CDs, and depending on people's degrees of sensitivities, they have all sorts of experience with it. Some people find that if they have trouble sleeping, they play Harmony and Balance, they sleep very well. Other people have found that Vitality charges them up. I mean, the energy. So-
+Here it is. I have a couple of CDs. One called Harmony and Balance. The other called Vitality. And on one level, they have some very nice music. I hired a very good professional
+
+[01:51:23] Art Bell:  
+I like music.
+
+[01:51:23] Alan Mesher:  
+L.A. musician to do some
+
+[01:51:24] Art Bell:  
+I like music.
+
+[01:51:25] Alan Mesher:  
+Wonderful music.
+
+[01:51:26] Art Bell:  
+Okay.
+
+[01:51:26] Alan Mesher:  
+And then- but underneath that, we have recorded that healing energy. It is on these CDs, and depending on people's degrees of sensitivities, they have all sorts of experience with it. Some people find that if they have trouble sleeping, they play Harmony and Balance, they sleep very well. Other people have found that Vitality charges them up. I mean, the energy. So-
 
 [01:51:46] Art Bell:  
 There are hidden messages, right?

@@ -1259,7 +1259,19 @@ Ah, sort of, kind of, yeah.
 Yeah, sort of. But when you're working, what do you mean weird alien stuff?
 
 [01:46:19] Laura Lee Mistycah:  
-Okay, when you do ghost busting, anybody thinks that everything that goes bump in the night is a ghost. Not true. In fact, we have come across alien ghosts, and when that happens, they don't necessarily go with the angelic kingdom.
+Okay, when you do ghost busting, anybody thinks that everything that goes bump in the night is a ghost. Not true.
+
+[01:46:26] Art Bell:  
+Right.
+
+[01:46:27] Laura Lee Mistycah:  
+In fact, we have come across-
+
+[01:46:27] Art Bell:  
+I figured that.
+
+[01:46:30] Laura Lee Mistycah:  
+Alien ghosts, and when that happens, they don't necessarily go with the angelic kingdom.
 
 [01:46:37] Art Bell:  
 Isn't that interesting? Alien ghosts, yeah. And why not? If there really are aliens, then they may have, as we do, a life cycle, and at some point, whatever point, it may end, in which case they become dis, discaled, whatever, and then they are just, I guess, little lights bouncing about like everybody else, or whatever it is we become.
@@ -2107,11 +2119,20 @@ That's a special space rock
 [02:36:43] Laura Lee Mistycah:  
 With Aulmauracite rocks.
 
-[02:36:46] Caller 9 (Steve):  
-Okay. Wow. Thank you. I'll be sure to get one.
+[02:36:46] Art Bell:  
+Okay.
+
+[02:36:47] Caller 9 (Steve):  
+Wow. Thank you. I'll be sure to get one.
 
 [02:36:49] Laura Lee Mistycah:  
 Okay. But it has to be my website.
+
+[02:36:51] Art Bell:  
+All right.
+
+[02:36:51] Caller 9 (Steve):  
+Thank you for the help.
 
 [02:36:52] Art Bell:  
 Right. And thank you for the call, sir. Take care. Let's go to Washington and Rock. Your name is Rock.
@@ -2533,7 +2554,7 @@ Got it. You're right, and I think you're dead on. So thank you.
 To Canada and Bert. Hi, Bert.
 
 [03:05:29] Caller 17 (Bert):  
-Hello. How are you today?
+Hello. How are you tonight?
 
 [03:05:31] Art Bell:  
 Just spiffy.

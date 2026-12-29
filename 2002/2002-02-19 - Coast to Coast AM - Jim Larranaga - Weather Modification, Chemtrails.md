@@ -63,7 +63,7 @@ Yes.
 And on a previous program some time ago, you mentioned that Saint, I mean Mother Teresa, had an exorcism.
 
 [00:26:44] Art Bell:  
-That she had been exorcised. Yes. Huh?
+That she had been exorcised. Yes. Uh-huh?
 
 [00:26:46] Caller 1 (Mary):  
 Right. And the thing is that the holier a person gets, the harder the devil wants to attack them. And this is what my personal experience has been. I had kind of a spiritual awakening about 15 years ago.
@@ -75,7 +75,13 @@ Did somebody perform an exorcism on you?
 Yes, they did.
 
 [00:27:06] Art Bell:  
-They did. Yes. And why? In other words, what were the symptoms that led up? I mean, that's pretty. Who did this? A priest?
+They did.
+
+[00:27:07] Caller 1 (Mary):  
+Yes.
+
+[00:27:07] Art Bell:  
+And why? In other words, what were the symptoms that led up? I mean, that's pretty. Who did this? A priest?
 
 [00:27:15] Caller 1 (Mary):  
 No, it was.
@@ -1636,7 +1642,13 @@ And then recently, Mister Hazel.
 Hazlewood.
 
 [02:16:14] Caller 15:  
-Hazlewood. Yeah. And so my correlation is I'm wondering if this weather control could be some sort of an attempt to keep people, you know, see apparently thinking, well, gee, the weather seems to be going fine, or you know, or maybe it's not so fine, but just to try and put a little bit of a control on it. Meanwhile, perhaps Nibiru, or maybe a dark star with you know planetary orbits.
+Hazlewood.
+
+[02:16:15] Art Bell:  
+Yes.
+
+[02:16:15] Caller 15:  
+Yeah. And so my correlation is I'm wondering if this weather control could be some sort of an attempt to keep people, you know, see apparently thinking, well, gee, the weather seems to be going fine, or you know, or maybe it's not so fine, but just to try and put a little bit of a control on it. Meanwhile, perhaps Nibiru, or maybe a dark star with you know planetary orbits.
 
 [02:16:40] Art Bell:  
 Well, that's imagining for our vicinity. Yeah, so this is sort of a cover for that, is what you're saying.

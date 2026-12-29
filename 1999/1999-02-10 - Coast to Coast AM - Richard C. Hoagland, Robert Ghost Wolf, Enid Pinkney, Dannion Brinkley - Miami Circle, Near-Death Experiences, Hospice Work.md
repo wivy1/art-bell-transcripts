@@ -997,7 +997,13 @@ Yes.
 I mean, it was amazing, Art. The expansive power of being a spiritual being again. I could sense anything I wanted to sense. I had just seen enough of bad things, I guess. If that was what I was after, I would have seen more. I mean, after my panoramic life review, but when I moved into the Crystal Cities and I lived in these events, these boxes, where I was back in a world of like this reality, the physical reality, and I was actually there.
 
 [01:07:46] Art Bell:  
-It's kind of like Scrooge, isn't it? Really, I mean, you were sent into the past, into the present, into the future. You got to actually look at what would occur. You came back. You documented it. Nobody can argue about that.
+It's kind of like Scrooge, isn't it? Really, I mean,
+
+[01:07:48] Dannion Brinkley:  
+Yeah.
+
+[01:07:48] Art Bell:  
+You were sent into the past, into the present, into the future. You got to actually look at what would occur. You came back. You documented it. Nobody can argue about that.
 
 [01:07:59] Dannion Brinkley:  
 No,

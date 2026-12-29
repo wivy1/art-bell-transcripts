@@ -4062,7 +4062,13 @@ Because of the Rebecca Schaeffer problems and everything.
 Oh yeah.
 
 [03:11:40] Edmund Pankau:  
-But you know you're going to have a difficult time doing that, particularly in California. If you were going to get different driver's licenses, you get one in one state and one in another. Yeah. Nevada is very nice this time of year.
+But you know you're going to have a difficult time doing that, particularly in California. If you were going to get different driver's licenses, you get one in one state and one in another.
+
+[03:11:53] Caller 36:  
+Yeah.
+
+[03:11:54] Edmund Pankau:  
+Nevada is very nice this time of year.
 
 [03:11:56] Caller 36:  
 I know where Yuma, Arizona, is too.

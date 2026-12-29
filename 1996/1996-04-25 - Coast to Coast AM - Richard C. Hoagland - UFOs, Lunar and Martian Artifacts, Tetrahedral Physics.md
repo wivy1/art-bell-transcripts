@@ -523,6 +523,10 @@ Wait a minute. Why wait a minute? Why are they classified?
 [00:47:33] Richard C. Hoagland:  
 Exactly. Good question. Ask Bill Clinton. Don't ask me. Why do we send a military mission to the moon? Why do the SDI people, the Strategic Defense Initiative people, the Star Wars people, now called Ballistic Missile Defense Organization (BMDO), why did they suddenly two years ago or three years ago now, at about the same time that we were beginning to look at the moon seriously, why did they suddenly craft onto the Clementine mission, which was an unmanned deep space throw a projectile at at a at an asteroid kind of mission.
 
+[00:48:05] Art Bell:  
+Mhm.
+
+[00:48:06] Richard C. Hoagland:  
 Why did they craft on the beginning of that mission a lunar probe? Why did they decide suddenly to stick this thing into orbit about the moon, take 2 million pictures, and then leave from the moon and go off to the asteroid? In other words, the moon the lunar part was an add-on. It was an ad hoc, sudden change, an enhancement of the previously defined deep space mission called Clementine.
 
 [00:48:30] Art Bell:  
@@ -2619,7 +2623,13 @@ It shows up as a fine film.
 Of course.
 
 [02:39:33] Richard C. Hoagland:  
-Well, this stuff is so transparent that if I were to put the numbers, the only glass in our experience now which is as transparent over hundreds of miles is the glass in the optical fibers where Miss Bergen is talking about in the Sprint commercials. Now, is it possible since AT&T slashed Bellcom was in charge of the site selection for the Apollo program? You didn't know that, did you?
+Well, this stuff is so transparent that if I were to put the numbers, the only glass in our experience now which is as transparent over hundreds of miles is the glass in the optical fibers where Miss Bergen is talking about in the Sprint commercials.
+
+[02:39:52] Art Bell:  
+Ah.
+
+[02:39:53] Richard C. Hoagland:  
+Now, is it possible since AT&T slashed Bellcom was in charge of the site selection for the Apollo program? You didn't know that, did you?
 
 [02:40:03] Art Bell:  
 I did not.
@@ -3213,7 +3223,13 @@ That's right. You got to have it on the. In other words, the sphere has to rotat
 Right.
 
 [03:04:04] Richard C. Hoagland:  
-And you could put the tetrahedron anywhere inside, and there would be no magic 19.5. It's all in relation to the spinning rotational axis. The physics is all keyed to rotation. That's why the non-rotating gyros in Apollo 13 are a major clue.
+And you could put the tetrahedron anywhere inside, and there would be no magic 19.5. It's all in relation to the spinning rotational axis. The physics is all keyed to rotation.
+
+[03:04:14] Art Bell:  
+Mhm.
+
+[03:04:14] Richard C. Hoagland:  
+That's why the non-rotating gyros in Apollo 13 are a major clue.
 
 [03:04:19] Art Bell:  
 Ah ah ah ah ah! All of a sudden, that makes sense.

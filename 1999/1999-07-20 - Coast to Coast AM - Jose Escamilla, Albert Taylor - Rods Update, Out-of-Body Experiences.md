@@ -748,7 +748,13 @@ That's how it happened. It was not voluntary.
 Right.
 
 [01:15:24] Art Bell:  
-Believe me. Now, where, I mean, how? Once you have achieved taking the right fork in the road, what can you do?
+Believe me. Now, where, I mean, how? Once you have achieved taking the right fork in the road-
+
+[01:15:35] Albert Taylor:  
+Mm-hmm.
+
+[01:15:35] Art Bell:  
+What can you do?
 
 [01:15:38] Albert Taylor:  
 Well, the thing is, is once you take that turn and your body falls asleep and the gate swings open, let's say.
@@ -907,7 +913,13 @@ Well, maybe this will set up what I'm about to ask Al here. A beautiful blonde g
 Okay, I'm ready.
 
 [01:30:36] Art Bell:  
-Is there any? I mean, sex is, after all, a pretty physical thing, but it's also somewhat spiritual as well. There are spiritual aspects to it.
+Is there any? I mean, sex is, after all, a pretty physical thing, but it's also-
+
+[01:30:46] Albert Taylor:  
+Ah.
+
+[01:30:46] Art Bell:  
+Somewhat spiritual as well. There are spiritual aspects to it.
 
 [01:30:49] Albert Taylor:  
 Is it a physical thing, Art? We've all heard of-

@@ -158,7 +158,7 @@ People wouldn't understand, would they?
 No, it is turning into Disneyland now.
 
 [00:17:49] Merle Haggard:  
-Yeah, it's family oriented. They're trying to do everything. I'm afraid they're going to lose the it all. That's I. I have the pleasure of being well acquainted with Steve Wynn.
+Yeah, it's family oriented. They're trying to do everything. I'm afraid they're going to lose the uniqueness of it all. That's- I have the pleasure of being well acquainted with Steve Wynn.
 
 [00:18:07] Art Bell:  
 Yes.
@@ -530,13 +530,25 @@ And it's a business, and they've got unfair laws. If you're a young black man, y
 Yeah.
 
 [00:50:41] Merle Haggard:  
-Things were handled in different ways then. And, you know, drugs is a bad thing, but there's no drug on earth as bad as wine. You know, you go downtown, you see these guys stumbling around looking up in the air. It wasn't because the of crack, it's because of wine.
+Things were handled in different ways then. And, you know, drugs is a bad thing, but there's no drug on earth as bad as wine. You know, you go downtown, you see these guys stumbling around looking up in the air. It wasn't because of crack, it's because of wine.
 
 [00:51:02] Art Bell:  
-Yeah, that's right. That's absolutely right. You know, our values, our powers, our double meanings, our double standards for everything thing is really beginning to bite us in the ankle, I think. Would you end the drug war? Legalize drugs?
+Yeah, that's right. That's absolutely right.
+
+[00:51:05] Merle Haggard:  
+You know, our values, our priorities, our double meanings for- our double standards for everything is really beginning to bite us in the ankle, I think.
+
+[00:51:19] Art Bell:  
+Would you end the drug war? Legalize drugs?
 
 [00:51:22] Merle Haggard:  
-Absolutely. Just. I don't see any other way. Immediately, you'd do away with the. You know, the war would be over. There wouldn't be any drug war. You know, other countries don't do it the way we do. Holland gets along very well. They have more problems out of the coffee houses over there than they do the pot houses.
+Absolutely.
+
+[00:51:24] Art Bell:  
+Just-
+
+[00:51:25] Merle Haggard:  
+I don't see any other way. Immediately, you'd do away with the. You know, the war would be over. There wouldn't be any drug war. You know, other countries don't do it the way we do. Holland gets along very well. They have more problems out of the coffee houses over there than they do the pot houses.
 
 [00:51:53] Art Bell:  
 Yeah, I know. That is true. I've long been for the legalization of pot.
@@ -887,7 +899,7 @@ We thought it was.
 Now that all that's changed, and I'm pretty much prepared to believe the government's doing just about anything.
 
 [01:28:46] Merle Haggard:  
-I think they're totally out of control. When they look us straight in the eye and deny that that the Area 51 exists, is this bold rebellion in regard to the Constitution? It's
+I think they're totally out of control. When they look us straight in the eye and deny that that the Area 51 exists, it's just bold rebellion in regard to the Constitution. It's-
 
 [01:29:06] Art Bell:  
 Well, America, the home of the free and the brave, and all that. Fed plutonium to kids. Did all kinds of experiments on the American people that they had no knowledge of. I mean, this is stuff you'd expect to have heard maybe back in Germany, but not here.
@@ -1526,7 +1538,7 @@ And you're getting rid of poisons and things maybe that may have been in there s
 That's right. So consult your doctor, tell him what you're going to do, and see if he says okay. I wonder how many doctors would say okay, or would say you're out of your mind.
 
 [02:08:33] Merle Haggard:  
-I think there's a lot of doctors that are, they're trying to update themselves on the health kick of America. The sudden need for an alternative medicine. It's really big.
+I think there's a lot of doctors that are, they're trying to update themselves on the health kick of America. The sudden need for an alternative medicine. It's really, it's really big.
 
 [02:08:56] Art Bell:  
 So you're more likely to find one that would be sympathetic to it
@@ -2072,10 +2084,16 @@ Thank you very much. I have an interesting offer. There's a lot about organized 
 I heard the interview.
 
 [02:42:40] Art Bell:  
-Oh, all right. He actually told me that contact me. I will get you down into the Vatican archives, 7 miles of archives below the Vatican, in these catacombs. And that's to me, that's absolutely incredible. Things that he may know more than the president.
+Oh, all right. He actually told me that contact me. I will get you down into the Vatican archives, 7 miles of archives below the Vatican, in these catacombs. And that's to me, that's absolutely incredible. Things that-
 
-[02:43:03] Merle Haggard:  
-Yeah, you know what I'm saying?
+[02:43:00] Merle Haggard:  
+He may know more than the president.
+
+[02:43:03] Art Bell:  
+Yeah.
+
+[02:43:04] Merle Haggard:  
+You know what I'm saying?
 
 [02:43:06] Art Bell:  
 I know exactly. You said it perfectly.

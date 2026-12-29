@@ -1598,9 +1598,15 @@ Pain. Whether then let it just go.
 Yeah, that's really- Oh boy, is that a good point!
 
 [02:06:19] Joel Rothschild:  
-Well, I'm way past the grieving period myself. And what a clinical social worker said to me, who called me on another show, is that in some cases these type experiences are written off to grieving, to people's grief, grief hallucinations.
+Well, I'm way past the grieving period myself. And what a clinical social worker said to me, who called me on another show, is that in some cases these type experiences are written off to grieving, to people's grief.
 
-[02:06:39] Art Bell:  
+[02:06:38] Art Bell:  
+Sure.
+
+[02:06:38] Joel Rothschild:  
+Grief hallucinations.
+
+[02:06:40] Art Bell:  
 Sure.
 
 [02:06:40] Joel Rothschild:  

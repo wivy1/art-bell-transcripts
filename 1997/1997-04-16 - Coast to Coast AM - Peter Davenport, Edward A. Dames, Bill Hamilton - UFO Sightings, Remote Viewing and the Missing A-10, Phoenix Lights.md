@@ -2262,11 +2262,11 @@ Two things. Number one, on a lighter side, nothing important can happen because 
 [02:29:49] Art Bell:  
 It's a good point.
 
-[02:29:49] Caller 25 (Skip):  
-I.
+[02:29:51] Caller 25 (Skip):  
+Num-
 
 [02:29:51] Art Bell:  
-Hope it's true.
+I hope it's true.
 
 [02:29:52] Caller 25 (Skip):  
 Number two, on the opposite side, I think we need our horn, Art. After tonight,

@@ -781,7 +781,13 @@ It's certainly not benign, but I've always thought of them as being not overtly 
 Well, look, Kevin. If that would be true if they're, let's say, taking human fetuses that are partially developed and taking these from women who have been pregnant and suddenly are not pregnant. A lot of information about all of that. Then, to me, that's hostile. You know, it's. I don't know how to put it. It's insidious and it's hostile.
 
 [01:30:27] Kevin D. Randle:  
-Insidious is a good word for it. It's certainly insidious, and you know, it's certainly a way of opening up a planet to your populations.
+Insidious is a good word for it.
+
+[01:30:30] Art Bell:  
+Uh-huh.
+
+[01:30:30] Kevin D. Randle:  
+It's certainly insidious, and you know, it's certainly a way of opening up a planet to your populations.
 
 [01:30:43] Art Bell:  
 Right. Don't feel obligated to agree with me at all.
@@ -1333,10 +1339,19 @@ Yeah,
 I think of people like Marc D'Antonio, who brings a scientific background to his study of the UFOs. I think of people like that. I don't really know many, many people who are, I would consider, the new guard.
 
 [02:03:45] Art Bell:  
-Well, Then you're answering the question kind of negatively in a way.
+Well, then you're answering the question kind of-
+
+[02:03:49] Kevin D. Randle:  
+Yeah.
+
+[02:03:49] Art Bell:  
+Neg- negatively in a way.
 
 [02:03:51] Kevin D. Randle:  
-Yeah, I think a little scary.
+Yeah. I- I- I think that's-
+
+[02:03:53] Caller 10 (Chaz):  
+Yeah, that's a little scary.
 
 [02:03:55] Art Bell:  
 It is.

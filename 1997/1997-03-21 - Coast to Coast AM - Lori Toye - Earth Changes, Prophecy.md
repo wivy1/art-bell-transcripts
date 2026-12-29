@@ -1514,7 +1514,13 @@ Well, the I AM America Map is roughly 3 feet by 2 feet. It's full color. It's pr
 Right.
 
 [01:45:24] Lori Toye:  
-It's a beautiful map. I think people will not be disappointed. I agree. People like to frame their maps.
+It's a beautiful map. I think people will not be disappointed.
+
+[01:45:27] Art Bell:  
+I agree.
+
+[01:45:27] Lori Toye:  
+A lot of people like to frame their maps.
 
 [01:45:29] Art Bell:  
 Actually, a good friend of mine who passed away who introduced me to you through that map brought it over, and that's when I contacted you. It was awesome.
@@ -2225,10 +2231,16 @@ Actually, going along with all of the things that you've been talking about from
 Always, as in these prophecies, the spiritual teachers have always said that we must prepare inside first. So it's always spiritual preparation is where they always put the emphasis. They never have yet said, you know, to do physical preparation, but that doesn't mean that we can't do that as well. Sometimes I think the act of physical preparation is just as sound as the spiritual preparation. So it's a combination of both.
 
 [02:24:12] Caller 18:  
-And you don't have specific that you use, especially or have. Oh,
+And you don't have specific that you use, especially or have given-
 
 [02:24:14] Lori Toye:  
-For the spiritual preparation. Yeah. Well, it's interesting. On the Freedom Star map, I printed up nine ideas, of spiritual insights on or changes to consider. And these are just different perspectives or ideas. And I'll name a few of these.
+Oh, for the spiritual preparation?
+
+[02:24:16] Caller 18:  
+Yeah.
+
+[02:24:17] Lori Toye:  
+Well, it's interesting. On the Freedom Star map, I printed up nine ideas, of spiritual insights on or changes to consider. And these are just different perspectives or ideas. And I'll name a few of these.
 
 [02:24:36] Art Bell:  
 Yeah, go ahead.

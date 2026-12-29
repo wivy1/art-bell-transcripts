@@ -1519,10 +1519,22 @@ Well, the human race as a race is probably not evolving at all anymore. Anyone c
 You really think so?
 
 [01:36:57] Michio Kaku:  
-Einstein was not a prodigy. I just finished writing a biography of Einstein. It'll come out next year. But I did a lot of research into Einstein's early life. He was not a prodigy by any means. He had the ability, this horse sense, to be able to zero in on simple physical pictures, pictures that a child could understand, that would unravel the paradoxes of light and Newtonian mechanics. And so I think he had a keen physical instinct, which can be learned. I think it can be learned. So I think that it's not all genes. Okay. Einstein's children were not necessarily exceptionally gifted. One was in fact schizophrenic. The other one became an engineer. So I don't think it's genetic. I think you can learn this by having you know a lot of mentors when you were a child, a lot of interest, a lot of encouragement as a child, and a lot, of course, a lot of what is called butt power. I mean, you're looking to sit on your butt for hours at a time, contemplating equations in the universe.
+Einstein was not a prodigy. I just finished writing a biography of Einstein. It'll come out next year. But I did a lot of research into Einstein's early life. He was not a prodigy by any means. He had the ability, this horse sense, to be able to zero in on simple physical pictures, pictures that a child could understand, that would unravel the paradoxes of light and Newtonian mechanics. And so I think he had a keen physical instinct, which can be learned. I think it can be learned. So I think that it's not all genes. Okay. Einstein's children were not necessarily exceptionally gifted. One was in fact schizophrenic. The other one became an engineer. So I don't think it's genetic. I think you can learn this by having you know a lot of mentors when you were a child, a lot of interest, a lot of encouragement as a child, and a lot, of course, a lot of what is called butt power. The ability to sit on your butt
+
+[01:37:55] Art Bell:  
+Yes.
+
+[01:37:55] Michio Kaku:  
+For hours at a time,
+
+[01:37:56] Art Bell:  
+Yes, yes.
+
+[01:37:57] Michio Kaku:  
+Contemplating equations in the universe.
 
 [01:37:59] Art Bell:  
-Does do you believe that the process of natural selection drove the? Was that the engine that drove evolution?
+Does- do you believe that the process of natural selection drove the- was that the engine that drove evolution?
 
 [01:38:08] Michio Kaku:  
 Well, so far that is the only mechanism that biologists have found that can Take you know random bits of DNA and create more and more complex beings. We can simulate that on a computer screen now.

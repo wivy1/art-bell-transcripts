@@ -593,7 +593,7 @@ Dissolves our lungs.
 Dissolves your lungs. You'll start coughing blood up, which will actually be your own blood and lung tissue, and you can be gone in about eight hours.
 
 [00:45:00] Art Bell:  
-Why does this virus cause this overreaction? I mean, we get other viruses, a cold, or you know, another standard Asian flu, and we don't overreact. We get sick, but we don't overreact. What's different that causes this?
+Why-why does this virus cause this overreaction? I mean, we get other viruses, a cold, or you know, another standard Asian flu, and we don't overreact. We get sick, but we don't overreact. What's different that causes this?
 
 [00:45:20] Gary C. Ridenour:  
 Well, this one it's called antigenic shift. In other words, it has its structure. Is immune systems look at things like a virus and read the structure of the virus, and then decide what they're going to do with it and how they're going to get rid of it. When it sees the structure of the avian flu virus, it looks at it as being an ultimate foreign body and just attacks it, and in as a result causes what we call a cytokine storm, which is a trigger of a whole bunch of chemicals released to go after the virus, which unfortunately kills the surrounding lung cells also.
@@ -857,7 +857,7 @@ Might work against it. Does it?
 We just had some problems with Tamiflu. First off, resistance is almost one-third of the patients. Just normally with the flu in China, Tamiflu did not work at all. Just recently in Japan, they've been using a lot of Tamiflu, and they had four teenagers commit suicide from one dose of Tamiflu because of unbelievable hallucinations when they took the Tamiflu. And so they've taken a big step back on Tamiflu now and said, you know, this is probably not going to work.
 
 [01:08:53] Art Bell:  
-But that that said, again, is it effective against? Is it possibly effective against bird flu or not?
+Uh-huh. But that that said, again, is it effective against- Is it possibly effective against bird flu or not?
 
 [01:09:03] Gary C. Ridenour:  
 Right now, the answer is no, and we've got Flumadine, which is another one, and Relenza, which is another one.

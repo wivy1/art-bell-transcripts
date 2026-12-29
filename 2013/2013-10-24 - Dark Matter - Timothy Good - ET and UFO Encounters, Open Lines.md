@@ -1324,7 +1324,13 @@ Yeah, well, I have this other theory that you know, since we all have a part of 
 So then, God could be like a trucker going down I-40.
 
 [02:15:23] Caller 14 (S J):  
-Absolutely. Why not? He is a trucker going down I-40.
+Absolutely.
+
+[02:15:24] Art Bell:  
+Uh-huh.
+
+[02:15:24] Caller 14 (S J):  
+Why not? He is a trucker going down I-40.
 
 [02:15:27] Art Bell:  
 Right. I've got the picture. Okay. Well, very interesting, and I appreciate the lighter side of anything. Trust me, enjoy it very much, and that was a good Skype call. Okay, let's go to Canada and Craig. Hi, Craig.
@@ -2050,10 +2056,10 @@ How are you, Art?
 Very well, thank you.
 
 [02:47:13] Caller 26 (Dave):  
-First-time caller, a long-time listener. I grew up over in Vegas, over the hills from you. My dad was on the Air Force base. We lived on Nellis from '77 to I think about '81. And do you know where Sheephead Mountain is?
+First-time caller, a long-time listener. I grew up over in Vegas, over the hills from you. My dad was on the Air Force base. We lived on Nellis from '77 to I think about '81. And do you know where Sheephead Mountain is? From-
 
 [02:47:33] Art Bell:  
-From what? I'm sorry. What mountain?
+What? I'm sorry. What mountain?
 
 [02:47:36] Caller 26 (Dave):  
 Sheephead Mountain.

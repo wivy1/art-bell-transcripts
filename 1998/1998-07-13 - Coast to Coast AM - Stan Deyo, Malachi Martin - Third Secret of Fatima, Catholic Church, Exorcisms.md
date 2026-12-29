@@ -798,13 +798,19 @@ There sure is.
 There's a great deal of it. Is it justified?
 
 [01:28:05] Malachi Martin:  
-To a certain degree, no, it's not justified. But then there's the justification arises from this, Art, that I think, if you've done the reflection necessary, there are such huge questions being decided beyond our will. Understand me, beyond our.
+To a certain degree, no, it's not justified. But then there's the justification arises from this, Art, that I think, if you've done the reflection necessary, there are such huge questions being decided beyond our will.
+
+[01:28:25] Art Bell:  
+Mm-hmm.
+
+[01:28:26] Malachi Martin:  
+You understand me? Beyond our-
 
 [01:28:27] Art Bell:  
 Oh, I do.
 
 [01:28:28] Malachi Martin:  
-Capacity of touch them, Princess. I am a citizen. I vote. You're a citizen. You vote. But we know you and I. But that by the time our vote, which we faithfully record each time there's an election, local, state, or federal, or presidential, that by the time it reaches those who make the laws which govern us, it is much diluted because of our political system. And we know that decisions are made, not at the will of the American people, for instance, or the will of the Canadian people, but at the will of people who govern the flow of capital and capital goods throughout the world each day, on which our world now depends, that is such a hazardous situation, as we've all learnt watching the Asian tigers crumble into puppies, and the biggest Asian tiger, Japan, faltering when 5 years ago it was threatening our economy. Remember that time? And now it's not. And we have this precarious balance of the European Union. Britain is in and is not in. Germany is the great power, but it isn't. France, by the way, France is the most economically sound member of Europe. France, and not because they won the soccer victory. But somebody said France didn't win. Brazil just lost.
+Capacity of touch them. For instance, I am a citizen. I vote. You're a citizen. You vote. But we know you and I. But that by the time our vote, which we faithfully record each time there's an election, local, state, or federal, or presidential, that by the time it reaches those who make the laws which govern us, it is much diluted because of our political system. And we know that decisions are made, not at the will of the American people, for instance, or the will of the Canadian people, but at the will of people who govern the flow of capital and capital goods throughout the world each day, on which our world now depends, that is such a hazardous situation, as we've all learnt watching the Asian tigers crumble into puppies, and the biggest Asian tiger, Japan, faltering when 5 years ago it was threatening our economy. Remember that time? And now it's not. And we have this precarious balance of the European Union. Britain is in and is not in. Germany is the great power, but it isn't. France, by the way, France is the most economically sound member of Europe. France, and not because they won the soccer victory. But somebody said France didn't win. Brazil just lost.
 
 [01:29:59] Art Bell:  
 Well, as a matter of fact, it's interesting you should mention all this. Number one, I just got back from Paris.

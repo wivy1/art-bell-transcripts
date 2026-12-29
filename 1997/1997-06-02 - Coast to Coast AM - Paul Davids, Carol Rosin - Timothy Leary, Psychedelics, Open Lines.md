@@ -2394,7 +2394,13 @@ Yes, but does it supply with it the evidence that these people were innocent?
 Yeah, it gives full case histories.
 
 [02:54:04] Art Bell:  
-Well, look, I, I'm, I'll even back away a little bit, and I'll suggest that certainly it's possible that it has happened, but I'd be willing to bet you, in modern times, I say now modern times, and I don't know what the dates are on these, uh-huh, with our justice system, which is not perfect, that about 99-point-something percent of the people that are executed in modern day, are guilty of the crime.
+Well, look, I, I'm, I'll even back away a little bit, and I'll suggest that certainly it's possible that it has happened, but I'd be willing to bet you, in modern times, I say now modern times, and I don't know what the dates are on these,
+
+[02:54:19] Caller 22 (Craig):  
+Uh-huh.
+
+[02:54:20] Art Bell:  
+With our justice system, which is not perfect, that about 99-point-something percent of the people that are executed in modern day, are guilty of the crime.
 
 [02:54:33] Caller 22 (Craig):  
 Well, I think that I think that's probably true, but I'm not sure if it's worth the
@@ -2487,7 +2493,19 @@ And that guy that got had an error message proved that I was right not to do so.
 In other words, as long as you're in, you're getting refreshed.
 
 [02:59:11] Caller 23 (Marty):  
-Right. Exactly. And now and then it comes up. What I did have a problem, and I brought up a new window, which brings up that same site with that same connection somehow.
+Right. Exactly.
+
+[02:59:14] Art Bell:  
+And, uh-
+
+[02:59:14] Caller 23 (Marty):  
+Every now and then it comes up. What I- I did have a problem, and I brought up a new window, which brings up that same site
+
+[02:59:19] Art Bell:  
+Uh-huh.
+
+[02:59:20] Caller 23 (Marty):  
+With that same connection somehow.
 
 [02:59:21] Art Bell:  
 How's the clarity of the picture you're getting?
@@ -2574,7 +2592,19 @@ Well, what about those who will come and argue? And I haven't heard this one yet
 Yeah, maybe we're still a young country. No, maybe we ought to look at those other countries and see what kind of crime rates we have. I did get to hear the guy from Waco, Texas. You know, executed eight people last month, and they've scheduled eight for this month. I wonder how their crime rates doing down there.
 
 [03:03:04] Art Bell:  
-Well, I don't know that, you know. But again, that that it doesn't. It'll bring us back. Yeah. To the deterrent argument.
+Well, I don't know that, you know. But again, that, that-
+
+[03:03:08] Caller 24:  
+It doesn't.
+
+[03:03:08] Art Bell:  
+It'll bring us back-
+
+[03:03:09] Caller 24:  
+Yeah.
+
+[03:03:09] Art Bell:  
+It'll bring us back to the deterrent argument.
 
 [03:03:11] Caller 24:  
 It may not be a deterrent for others, but it's certainly going to deter the one who committed a crime.

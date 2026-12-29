@@ -331,7 +331,7 @@ And they will form a new tribe. That will there will be a lot of friction as the
 Is Four Corners going to be part of the ocean or still Four Corners?
 
 [00:38:08] Stan Deyo:  
-I don't know. The
+I don't know. The only-
 
 [00:38:10] Art Bell:  
 It's got to be close.
@@ -2154,7 +2154,7 @@ Yes, but it's an artifact. It's an unfortunate consequence, an epiphenomenon of 
 Well, I know, but a pretty significant one, since we
 
 [02:46:23] Edward A. Dames:  
-We
+Well, yeah, it'll be like-
 
 [02:46:23] Art Bell:  
 Sit down on the planet here on very small margins, you know.

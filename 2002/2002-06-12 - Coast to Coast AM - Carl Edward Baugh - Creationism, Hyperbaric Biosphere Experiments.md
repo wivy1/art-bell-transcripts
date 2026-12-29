@@ -91,10 +91,16 @@ I am in San Antonio. W O X I.
 W O A I.
 
 [00:27:08] Caller 2:  
-That's correct. I'm sorry.
+That's correct. I'm sorry. I believe that's your-
 
 [00:27:09] Art Bell:  
-I believe that's your 1200 on the dial. I'll tell you something. You know, like when you go down to Mazatlan or somewhere like that down in Mexico, and you get a good AM radio, which I always take. I used to take a lot of vacations down there. WOAI is like the only American thing just pounding in like a local station. Oh yeah, yeah, yeah.
+1200 on the dial. I'll tell you something. You know, like when you go down to Mazatlan or somewhere like that down in Mexico,
+
+[00:27:15] Caller 2:  
+Mm-hmm.
+
+[00:27:16] Art Bell:  
+And you get a good AM radio, which I always take. I used to take a lot of vacations down there. WOAI is like the only American thing just pounding in like a local station. Oh yeah, yeah, yeah.
 
 [00:27:27] Caller 2:  
 I believe that's your flagship.

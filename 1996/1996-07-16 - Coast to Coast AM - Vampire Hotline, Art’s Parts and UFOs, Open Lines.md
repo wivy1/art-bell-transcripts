@@ -3775,10 +3775,22 @@ Hi, Mike.
 These last couple of nights, boy, between the temple knights and vampires and everything, I'm really not sure where things are going to go anymore. I'm not sure how many more subjects you have left to discover.
 
 [03:08:19] Art Bell:  
-What fun would it be if we talked about the same crap every night? That's true. I mean, you want to spend five hours talking about Bob Dole not winning against Bill Clinton?
+What fun would it be if we talked about the same crap every night?
+
+[03:08:23] Caller 48 (Mike):  
+That's true.
+
+[03:08:24] Art Bell:  
+I mean, you want to spend five hours talking about Bob Dole not winning against Bill Clinton?
 
 [03:08:28] Caller 48 (Mike):  
-No, no, no. But there is one thing I wanted to mention to you about Dole and Clinton.
+No, no.
+
+[03:08:29] Art Bell:  
+No?
+
+[03:08:30] Caller 48 (Mike):  
+But there is one thing I wanted to mention to you about Dole and Clinton.
 
 [03:08:32] Art Bell:  
 Yeah.

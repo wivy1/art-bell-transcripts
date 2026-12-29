@@ -80,10 +80,16 @@ Mm-hmm.
 And I took that stuff for about a year.
 
 [00:25:30] Art Bell:  
-Yeah, they had also on heparin as well.
+Yeah, they had him also on heparin as well.
 
 [00:25:33] Caller 2 (Kirk):  
-Oh gosh! And when I found out what it was, the derivative of d-CON. Yep. I took that stuff and I threw every bit of it in the garbage can. And I've been taking an aspirin a day ever since.
+Oh gosh! And when I found out what it was, the derivative of d-CON.
+
+[00:25:40] Art Bell:  
+Yep.
+
+[00:25:41] Caller 2 (Kirk):  
+I took that stuff and I threw every bit of it in the garbage can. And I've been taking an aspirin a day ever since.
 
 [00:25:48] Art Bell:  
 Well, you're lucky to be able to do that. In Dannion's case, it's more severely required because he's got this heart valve.
@@ -1055,7 +1061,7 @@ And that's what we specialize in technical remote viewing. But we go into the co
 Right.
 
 [01:45:37] Edward A. Dames:  
-When you're engaged in this process of remote viewing and you're doing it correctly, you are indeed hooked with you. You are. It is a robotic act. You are downloading exactly the inform. You are almost a radio. It's almost the idea of mental radio, where you're programmed into this things the way they exist as a pattern of information. And your job is to do it correctly and in a robotic fashion, but not get caught up in the drama, because if you start to experience things, the data stops. And the data is in the form of ideas, ideas about the target, a person, the place, a thing, or an event anywhere in space time.
+When you're engaged in this process of remote viewing and you're doing it correctly, you are indeed hooked in with your- you are- it is a robotic act. You are downloading exactly the inform. You are almost a radio. It's almost the idea of mental radio, where you're programmed into this things the way they exist as a pattern of information. And your job is to do it correctly and in a robotic fashion, but not get caught up in the drama, because if you start to experience things, the data stops. And the data is in the form of ideas, ideas about the target, a person, the place, a thing, or an event anywhere in space time.
 
 [01:46:20] Art Bell:  
 But is there a more casual way this may occur? And here's how I'm asking this. The first I wrote a first book about myself, you know, autobiographical, and it was painful, and it was hard doing a lot of work. The second book, at times, was painful because of the information that I was dealing with. But I'm telling you, Ed, it just came. It just it gushed out. It just poured out, and one could almost make the case that, you know, I don't want to say the thoughts weren't mine because I firmly believe they were. But the way they came out was almost without effort. I knew exactly as I went along, it just came.

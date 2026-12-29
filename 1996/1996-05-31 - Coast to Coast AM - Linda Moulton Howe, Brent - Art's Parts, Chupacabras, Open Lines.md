@@ -218,10 +218,16 @@ Not at this point that anybody has been able to find using a scanning electron m
 The hard well, actually the hardness is off.
 
 [00:22:04] Linda Moulton Howe:  
-It's
+It's right.
 
-[00:22:04] Art Bell:  
-Right. The density is off, and the weight is off, and not by a small amount, but by 1.6 times. Six times. So, so that's that's crazy. And now that we've looked inside of it, it's even crazier. It just
+[00:22:05] Art Bell:  
+The density is off, and the weight is off, and not by a small amount, but by 1.6-
+
+[00:22:11] Linda Moulton Howe:  
+Six.
+
+[00:22:11] Art Bell:  
+Times. So, so that's that's crazy. And now that we've looked inside of it, it's even crazier. It just
 
 [00:22:21] Linda Moulton Howe:  
 That's right.

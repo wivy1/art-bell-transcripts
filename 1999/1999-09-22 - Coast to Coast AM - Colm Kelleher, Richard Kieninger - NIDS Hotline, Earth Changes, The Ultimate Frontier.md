@@ -387,19 +387,25 @@ Yep. Back in 1963. So that's 36 years ago.
 Oh, sure. It's never been out of print, and we- it's been a continuous seller. We stopped advertising a long time ago, mainly because people keep ordering it all the time, and we're usually order multiple copies to give to friends and things of that sort.
 
 [00:45:23] Art Bell:  
-Ah, it predicts all of these terrible things that we talk about frequently. Earth, well, I guess really, the Earth changes.
+Ah, it predicts all of these terrible things that we talk about frequently. Earth, well, I guess really, they're Earth changes.
 
 [00:45:35] Richard Kieninger:  
-Yes,
+Yes, and-
 
 [00:45:36] Art Bell:  
-Earth changes. Right.
+Earth changes, right?
 
 [00:45:37] Richard Kieninger:  
-Things that would just kind of naturally go along with those changes.
+Things that would just kind of naturally go along with-
+
+[00:45:39] Art Bell:  
+With those changes.
+
+[00:45:41] Richard Kieninger:  
+Right.
 
 [00:45:41] Art Bell:  
-Right? Social and political upheavals, that kind of thing. Obviously, in fact, we saw it just happen with the threat of an oncoming hurricane, which of course did devastate Carolina and parts of Virginia, but even in the areas, it was really interesting to watch. Richard, I'm sure you watched it, didn't you?
+Social and political upheavals, that kind of thing. Obviously, in fact, we saw it just happen with the threat of an oncoming hurricane, which of course did devastate Carolina and parts of Virginia, but even in the areas, it was really interesting to watch. Richard, I'm sure you watched it, didn't you?
 
 [00:45:59] Richard Kieninger:  
 Yeah, I've seen certain sections of it.
@@ -2524,7 +2530,13 @@ I understand. You know, there's actually a way to cure that.
 I get you on the internet every now and then.
 
 [03:05:24] Art Bell:  
-Uh huh. Yeah, there's another way to cure it though. There is. You know what Bob Crane sells? He sells a little FM transmitter. And so what you do is, you go to a window in the hospital, and you set a little AM radio there in the window where it plays fine, right?
+Uh huh. Yeah, there's another way to cure it though.
+
+[03:05:27] Caller 20:  
+There is?
+
+[03:05:27] Art Bell:  
+You know what Bob Crane sells? He sells a little FM transmitter. And so what you do is, you go to a window in the hospital, and you set a little AM radio there in the window where it plays fine, right?
 
 [03:05:42] Caller 20:  
 Mm-hmm.

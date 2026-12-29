@@ -1301,10 +1301,16 @@ They will find out soon enough. Eventually, it just seems to me too big a risk f
 Well, because for one thing, a lot of people who have had NDEs come back completely changed people.
 
 [01:25:41] Tess Gerritsen:  
-Yes, some of them do come back serene. That's what I have heard.
+Yes, some of them do come back serene. That's what I have heard, that they-
 
 [01:25:44] Art Bell:  
-They're not afraid. Exactly, they're not afraid of death anymore because what they saw or experienced, and that's kind of convincing. I mean, bad people coming back as much better people and realizing that there is something else. The reason I'm saying this, I mean, after all, our attitudes are formed, aren't they? By if we're sure there's something else and there's some accountability for what we do in this life, then we act one way. If we think there's absolutely no accountability whatsoever, then at least a certain percentage of the people are like likely to act very differently.
+It's a-
+
+[01:25:45] Tess Gerritsen:  
+They're not afraid anymore.
+
+[01:25:46] Art Bell:  
+Exactly, they're not afraid of death anymore because what they saw or experienced, and that's kind of convincing. I mean, bad people coming back as much better people and realizing that there is something else. The reason I'm saying this, I mean, after all, our attitudes are formed, aren't they? By if we're sure there's something else and there's some accountability for what we do in this life, then we act one way. If we think there's absolutely no accountability whatsoever, then at least a certain percentage of the people are like likely to act very differently.
 
 [01:26:19] Tess Gerritsen:  
 Well, a good hallucination will do the same thing. You know, if you really, really believe that's what you saw, it doesn't necessarily mean that was what was there.
@@ -1892,7 +1898,13 @@ Well, I don't know seas parting and all that sort of thing. That's pretty clear.
 Well, you know, a great a number of civilizations have the same kind of myth about floods. You know, some people will say it's Atlantis. It's the Atlantis theory.
 
 [02:02:53] Art Bell:  
-You probably don't know the name Matthew Alper, but he wrote a book called "The God Part of the Brain." Simply saying, "Death is our biggest fear." The brain, in a defense to that fear, because it always forms a defense, demands something like religion, and that even when you go into the deepest forests in the middle of heaven knows where, you find people worshiping something.
+You probably don't know the name Matthew Alper.
+
+[02:02:56] Tess Gerritsen:  
+No.
+
+[02:02:56] Art Bell:  
+But he wrote a book called "The God Part of the Brain." Simply saying, "Death is our biggest fear." The brain, in a defense to that fear, because it always forms a defense, demands something like religion, and that even when you go into the deepest forests in the middle of heaven knows where, you find people worshiping something.
 
 [02:03:19] Tess Gerritsen:  
 Right, we do have a spirituality part of our brain.
@@ -2477,7 +2489,13 @@ Yeah, very, very, very.
 Yeah, it was in the mainstream press that they absolutely believe there was something in kimchi.
 
 [02:40:17] Tess Gerritsen:  
-Well, kimchi is well. Let's see. It's chili peppers and vinegar and garlic. Well, I'm not quite sure what it would be in that combination. Garlic certainly seems to be the cure all for a lot of things.
+Well, kimchi is well. Let's see. It's chili peppers and vinegar and garlic.
+
+[02:40:21] Art Bell:  
+Right.
+
+[02:40:22] Tess Gerritsen:  
+Well, I'm not quite sure what it would be in that combination. Garlic certainly seems to be the cure all for a lot of things.
 
 [02:40:27] Art Bell:  
 It does. Do you think there's any anything at all to it?
@@ -2687,7 +2705,13 @@ As an agnostic, and you ask yourself that, don't you have any fear of what if yo
 I ask that question all myself all the time, and that's why I consider myself an agnostic and not an atheist. I think I'm an open-minded person, and I'm waiting. I'm waiting to find out the consequences if I'm wrong. I guess you have to believe in hell to worry about the consequences at that stage.
 
 [02:48:18] Art Bell:  
-That's a good point. You'd have to worry about hell, or, but you do have an open mind. So if there is something on the other side, suddenly, and awareness and consciousness continues.
+That's a good point.
+
+[02:48:20] Tess Gerritsen:  
+Yeah.
+
+[02:48:20] Art Bell:  
+You'd have to worry about hell, or, but you do have an open mind. So if there is something on the other side, suddenly, and awareness and consciousness continues.
 
 [02:48:30] Tess Gerritsen:  
 Yes, I'm willing to you know to be open to the possibilities. I would also think, and maybe it's only my own version of God. Is that I? You know, my viewpoint of the Christianity is that in their God is merciful, that He is willing to welcome anybody who has been a good person, who has done works of good, and whether or not they believe, I would think that they would be welcomed. So it's a matter of what you how you view you know the Almighty, whether you believe they're merciful or whether you believe they're it's a closed, it's heaven is closed to the to good people.

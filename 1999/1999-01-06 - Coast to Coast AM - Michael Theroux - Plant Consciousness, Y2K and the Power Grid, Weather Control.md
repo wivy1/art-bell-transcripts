@@ -263,7 +263,19 @@ Well, he had these things with him.
 No, that's just it.
 
 [00:25:31] Art Bell:  
-It didn't seem unreasonable to me that he would, and that he would try to document something like this. Hell, if you look, if you saw a UFO.
+It didn't seem unreasonable to me that he would, and-
+
+[00:25:35] Caller 2:  
+No, no.
+
+[00:25:35] Art Bell:  
+That he would try to document something like this. Hell-
+
+[00:25:38] Caller 2:  
+Oh yes.
+
+[00:25:38] Art Bell:  
+If you look, if you saw a UFO.
 
 [00:25:39] Caller 2:  
 Oh, I carry my Nikon with me at all times.

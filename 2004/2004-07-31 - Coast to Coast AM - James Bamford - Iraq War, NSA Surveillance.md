@@ -1298,7 +1298,7 @@ To some degree, and it certainly has worked. But others might say, well, you kno
 But it's not a weakening. Who's winning? We're trying to get foreign countries to send troops there, and the opposite is happening. Their tactics are succeeding in getting these countries to leave.
 
 [02:04:08] Art Bell:  
-All right,
+All right, and yet-
 
 [02:04:09] James Bamford:  
 Even Secretary of State Powell acknowledged that I think yesterday or the day before, saying that it's certainly a problem that we're facing right now.

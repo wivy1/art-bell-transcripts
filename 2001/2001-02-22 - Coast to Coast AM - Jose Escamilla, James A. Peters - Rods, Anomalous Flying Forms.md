@@ -44,10 +44,22 @@ And I have this philosophy about what the rods might mean.
 And that would be?
 
 [00:26:26] Caller 1:  
-That would be possibly midwayers. There's a there are beings between angels and men, and the higher celestials that are midwayers, and they, oh, they tend to the planets. Put it that way. They're you know they do maintenance and-
+That would be possibly midwayers. There's a there are beings between angels and men, and the higher celestials that are midwayers, and they, oh, they tend to the planets. Put it that way. They're you know they do maintenance and spiritual maintenance.
 
 [00:26:49] Art Bell:  
-Yeah, I you know what I don't know if I believe spiritual maintenance or not. Yeah. It's doing but they're doing something. They're a definite life form. They definitely exist, coexist with us on the planet. I think Jose Escamilla has proven this. This is a big thing.
+Yeah, I you know what I don't know if I believe spiritual maintenance or not.
+
+[00:26:56] Caller 1:  
+Yeah.
+
+[00:26:56] Art Bell:  
+It's doing but they're doing something. They're a definite life form.
+
+[00:27:00] Caller 1:  
+Right.
+
+[00:27:00] Art Bell:  
+They definitely exist, coexist with us on the planet. I think Jose Escamilla has proven this. This is a big thing.
 
 [00:27:07] Caller 1:  
 I agree. I agree. Now, I also I chat with one of your chat room folks and chat channels on IRC.
@@ -1205,7 +1217,13 @@ All right, I'm buffering. I think we're starting to get challenged for bandwidth
 That shot. I'm telling you that if-
 
 [01:15:21] Art Bell:  
-Oh, here it is. Here it is. Okay, so there's the guy falling. Yeah. I saw a rod go by him.
+Oh, here it is. Here it is. Okay, so there's the guy falling.
+
+[01:15:24] Jose Escamilla:  
+Yeah.
+
+[01:15:24] Art Bell:  
+I saw a rod go by him.
 
 [01:15:26] Jose Escamilla:  
 Underneath.
@@ -1643,7 +1661,13 @@ So for as long as we've been doing video and television, there have been rods?
 I've seen, yeah. You know, recent you know films that have come out have rods in them. We've got one flying right over Mel Gibson, for example. And this was shot back in, guess what, was it '95, '96 when he was in Scotland doing Braveheart. There's a rod that flies right over him. So, you know, and there's other movies too that other people...
 
 [01:38:07] Art Bell:  
-But still, that's fairly recent, though contemporary. Yeah. I mean, could you go back to the '30s or the '40s and look at some motion pictures or whatever, and find rods? Then I'm trying to determine are they relatively new or have they always been here?
+But still, that's fairly recent, though contemporary.
+
+[01:38:10] Jose Escamilla:  
+Yeah.
+
+[01:38:11] Art Bell:  
+I mean, could you go back to the '30s or the '40s and look at some motion pictures or whatever, and find rods? Then I'm trying to determine are they relatively new or have they always been here?
 
 [01:38:22] Jose Escamilla:  
 No, they've been here. They've definitely been here. I haven't seen any footage from the '40s or '50s, you know, aside from Trevor James Constable's infrared photographs of rods, you know. But I've had other people that said, Hey, Jose, there's this movie with John Wayne where they open up the bomb thing that drops the bombs, and we see our rod fly right through before they drop the bombs, you know. And this was an old John Wayne movie, so I haven't seen the footage myself, but you know, I get reports, so you know, there's people out there.
@@ -3107,7 +3131,13 @@ Right.
 When you see these things moving out of the corner of your eye, and you know it's probably the one thing in common almost everybody has is they have seen something move. But I'm talking in particular about an item that might be-you know-it was there.
 
 [02:46:12] Art Bell:  
-All right. For example, guys, a feather that would be sticking up in the air, and a rod smashes into it going 100 miles an hour. Well, you would-you would imagine the feather might, you know, move. Move a little bit. Yeah. That I think that's what she's saying.
+All right. For example, guys, a feather that would be sticking up in the air, and a rod smashes into it going 100 miles an hour. Well, you would-you would imagine the feather might, you know-
+
+[02:46:24] Caller 10 (Cindy):  
+Move.
+
+[02:46:24] Art Bell:  
+Move a little bit. Yeah. That I think that's what she's saying.
 
 [02:46:26] James A. Peters:  
 Well, well, the guys who claim to have caught a rod and put it in a bottle, and it turned to dust. And with that story, they said that the rods were actually impacting their body. They could not only feel it hit them, but it was also they could see their shirt or whatever clothing they were wearing dent in with the impacts.
@@ -3929,7 +3959,13 @@ Right.
 Well, I guess what you're also saying, though, if it splatters against the windshield or splashes into the ocean, that the rod energy form continued through the physical barrier and-
 
 [03:20:27] Caller 17 (Kim):  
-Bingo. The energy. And another interesting thing, if it is indeed a structural shape and throwing the energy away, the one thing is if it's shaped properly. I think you had mentioned this too, water and air dynamics. They are very similar. It's just that water is more dense. Right. But when if something was shaped properly, I see it look kind of like one of the shapes looked like a tube and kind of like a DNA strand around its shaping. But if something like that were hollow and was and the membrane was thin enough, it would travel really slick through water. No doubt about it. But nonetheless, it just seems to me that maybe what we're seeing is a manifestation of energy, and it seems to tie into some other stuff you're mentioning about in the native Indian people going to places, and these places just happen to have a higher concentration. It may even tie into spirituality because it's actually not necessarily a-
+Bingo. The energy. And another interesting thing, if it is indeed a structural shape and throwing the energy away, the one thing is if it's shaped properly. I think you had mentioned this too, water and air dynamics. They are very similar. It's just that water is more dense. Right. But when if something was shaped properly, I see it look kind of like one of the shapes looked like a tube and kind of like a DNA strand around its shaping.
+
+[03:20:47] Art Bell:  
+Yeah.
+
+[03:20:47] Caller 17 (Kim):  
+But if something like that were hollow and was and the membrane was thin enough, it would travel really slick through water. No doubt about it. But nonetheless, it just seems to me that maybe what we're seeing is a manifestation of energy, and it seems to tie into some other stuff you're mentioning about in the native Indian people going to places, and these places just happen to have a higher concentration. It may even tie into spirituality because it's actually not necessarily a-
 
 [03:21:09] James A. Peters:  
 Higher concentration, just being more attuned into being able to see it, possibly.

@@ -56,7 +56,19 @@ Wonderful.
 I have warned the audience suitably. I hope sufficiently. oh. This is really scary stuff. You guys have not been on the air now for quite some time. Is that correct?
 
 [00:24:17] Jimmy Chunga:  
-Well, Brendan has not been on the show with you since you know since the old days. Yeah. Since 2010. Yeah, yeah, oh ten, yeah ten. I've never had the because I'm I have been a radio show host of my own. I have not had the ability to go on the Art Bell show, the Dark Matter show, until now. And let me tell you something. This has been, you know, Brendan and I talking about this for months. You know, we are so excited. Well, I mean, you know, it's Art Bell for heaven's sakes. You know when you're a young kid, you're a young radio professional, and you're slaving away. You know what this is like, Art. When you're doing radio for 30 years or however long it is that you've been doing this, you have you've got guys that you look up to, right? And you were always one of those guys for me. So this is very, very cool, very exciting.
+Well, Brendan has not been on the show with you since you know since the old days. Yeah. Since 2010. Yeah, yeah, oh ten, yeah ten. I've never had the because I'm I have been a radio show host of my own. I have not had the ability to go on the Art Bell show, the Dark Matter show, until now. And let me tell you something. This has been, you know, Brendan and I talking about this for months. You know,
+
+[00:24:41] Art Bell:  
+Wow.
+
+[00:24:41] Jimmy Chunga:  
+We are so excited. Well, I mean, you know, it's Art Bell for heaven's sakes. You know?
+
+[00:24:46] Art Bell:  
+Oh, please.
+
+[00:24:46] Jimmy Chunga:  
+When you're a young kid, you're a young radio professional, and you're slaving away. You know what this is like, Art. When you're doing radio for 30 years or however long it is that you've been doing this, you have you've got guys that you look up to, right? And you were always one of those guys for me. So this is very, very cool, very exciting.
 
 [00:25:03] Art Bell:  
 Thank you, Jimmy. I've got to ask this. Sue is sending a wormhole message to me, which says for Brendan, what's up with Barbara? I think it's safe to say everybody wishes her the best and misses her, and also is your website active or what? And thanks for all your stuff.
@@ -2798,13 +2810,31 @@ I know. I know.
 Do that.
 
 [02:57:28] Jimmy Chunga:  
-Hey, you want to know something too? I'm going to throw you kind of a curveball here, Art. This goes back to you know back in the days of vaudeville when they were trying to find ways to amplify voices in theaters, they would use copper wiring that would run down through the perimeter of a theater, and they would try to find. I don't know how much you know about this, but you know actors would report hearing voices, picking up EVP off of this copper wiring, out of this reaction in theaters. And so you know the reports of EVPs and this phenomena going on goes way back to before there was any sort of electrified sound. And it would you know challenge yourself. Go read this stuff and grab a tape recorder and go out to a cemetery and just try it on your own. And when you do that, it's like somebody opening up the window shade to an entirely different world. When you know yourself that there was nobody there with you, and yet you have
+Hey, you want to know something too? I'm going to throw you kind of a curveball here, Art. This goes back to you know back in the days of vaudeville when they were trying to find ways to amplify voices in theaters, they would use copper wiring that would run down through the perimeter of a theater, and they would try to find. I don't know how much you know about this, but you know actors would report hearing voices, picking up EVP off of this copper wiring, out of this reaction in theaters. And so you know the reports of EVPs and this phenomena going on goes way back to before there was any sort of electrified sound.
+
+[02:58:06] Art Bell:  
+Gotcha.
+
+[02:58:06] Jimmy Chunga:  
+And it would you know challenge yourself. Go read this stuff and grab a tape recorder and go out to a cemetery and just try it on your own. And when you do that, it's like somebody opening up the window shade to an entirely different world. When you know yourself that there was nobody there with you, and yet you have
 
 [02:58:25] Art Bell:  
 All right, all right. Dark Matter, you're on the air with the GIS. Hi.
 
 [02:58:30] Caller 2:  
-Yes, hello, Art. It's a great honor to speak with you and your guests. I want to reference a couple things from Whitley Strieber's book, *The Key*, in regards to the why the dead come through as children. The one thing, the one reference is the acts of life affect the appearance of the dead in every tiny detail. Everything is imprinted upon the soul.
+Yes, hello, Art. It's a great honor to speak with you and your guests. I want to reference a couple things from Whitley Strieber's book, *The Key*.
+
+[02:58:40] Art Bell:  
+Okay.
+
+[02:58:40] Caller 2:  
+In regards to the why the dead come through as children.
+
+[02:58:47] Art Bell:  
+Okay.
+
+[02:58:47] Caller 2:  
+The one thing, the one reference is the acts of life affect the appearance of the dead in every tiny detail. Everything is imprinted upon the soul.
 
 [02:58:56] Art Bell:  
 Okay, you don't have a very good connection. Say that again, please.
@@ -2971,7 +3001,7 @@ Oh yeah, that I have not heard of.
 I mean, that's a first. Yeah. I you know what we don't know.
 
 [03:07:54] Art Bell:  
-Right. Good answer. When you don't know, that's the best answer. It really isn't in this field. You just can't know. Yeah. Dark Matter. You're on the air.
+Right. Good answer. When you don't know, that's the best answer. It really is. And in this field, you just can't know. Yeah. Dark Matter. You're on the air.
 
 [03:08:03] Caller 6:  
 Hi, Art.
@@ -3310,7 +3340,7 @@ All right. Well, I want to thank both of you for being here tonight. You're leav
 Thank you. Have us back.
 
 [03:27:29] Brendan Cook:  
-Thank you.
+Yep, thank you.
 
 [03:27:30] Art Bell:  
 Oh, we definitely will. We'll take more calls. All right. Later. Yeah, we've got calls and calls and calls and calls.

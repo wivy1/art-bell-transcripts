@@ -1023,7 +1023,13 @@ Hi, Art, Poteau, Oklahoma.
 Yes, sir.
 
 [01:07:35] Caller 15:  
-On the dog versus the cat. Yeah. I'm a dog lover, Great Dane to be particular, but a few years ago I lived in Northern California, about 40 miles south of your Flagstaff station up in Medford.
+On the dog versus the cat.
+
+[01:07:37] Art Bell:  
+Yeah.
+
+[01:07:37] Caller 15:  
+You know, I'm a dog lover, Great Dane to be particular, but a few years ago I lived in Northern California, about 40 miles south of your Flagstaff station up in Medford.
 
 [01:07:49] Art Bell:  
 Yes.
@@ -2089,10 +2095,16 @@ I appreciate the call, thank you. I just have a sort of a general objection to a
 Hey, Art.
 
 [01:54:19] Art Bell:  
-Hey,
+Hey, sir.
 
-[01:54:19] Caller 30 (Chuck):  
-Sir, this is Chuck and Charles in South Carolina. Yeah. Listen, if you're tired of this thing, you ought to see us around here. We're really tired of the Shannon Faulkner thing.
+[01:54:20] Caller 30 (Chuck):  
+This is Chuck in Charleston, South Carolina.
+
+[01:54:23] Art Bell:  
+Yeah.
+
+[01:54:23] Caller 30 (Chuck):  
+Listen, if you're tired of this thing, you ought to see us around here. We're really tired of the Shannon Faulkner thing.
 
 [01:54:30] Art Bell:  
 I bet you are.
@@ -2721,7 +2733,19 @@ All right.
 Would he have come out the way he did the other day?
 
 [02:21:07] Caller 37 (Jim):  
-More than likely not. Yeah. I believe that basically all this is right now is a witch hunt on the tobacco company. As far as a $150 billion, or excuse me, million-dollar price tag for them to keep people from smoking. Yeah. Teenagers, of course. I don't believe in that, of course. But I also believe it was a witch hunt because they did, of course, in the Salem witch trials, believe everybody was witches.
+More than likely not.
+
+[02:21:08] Art Bell:  
+Yeah.
+
+[02:21:09] Caller 37 (Jim):  
+I believe that basically all this is right now is a witch hunt on the tobacco company. As far as a $150 billion, or excuse me, million-dollar price tag for them to keep people from smoking.
+
+[02:21:28] Art Bell:  
+Yeah.
+
+[02:21:28] Caller 37 (Jim):  
+You know, teenagers, of course. I don't believe in that, of course. But I also believe it was a witch hunt because they did, of course, in the Salem witch trials, believe everybody was witches.
 
 [02:21:40] Art Bell:  
 I do have- I do have a question. You're in tobacco country, aren't you?

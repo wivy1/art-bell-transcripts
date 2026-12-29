@@ -603,7 +603,7 @@ You haven't.
 I don't think so.
 
 [00:53:41] Art Bell:  
-You really need to see it, Nick. Shows what appears to be a plasma. Actually, it's the STS-50 shuttle mission, and the ground controller had control of a camera on the outside of the-
+You really need to see it, Nick. It shows what appears to be a plasma. Actually, it's the STS-50 shuttle mission, and the ground controller had control of a camera on the outside of the-
 
 [00:53:54] Nicholas J. Begich:  
 Okay, I know which what you're talking about.
@@ -1332,7 +1332,7 @@ Oh, as far as I'm concerned, I would be willing to lay money that in a lab somew
 To expect otherwise would be naive, given what we know about the evolution of science when it finally hits the public. We know that what's gone on behind the public view is substantial, and when you look at the whole cloning concept, I mean, one of the things that we cite is the idea now that you can they can multiply brain cells in the lab, and they've also figured out how to couple brain cells directly to computer chips, so they can evolve whole new classification of computing capacity based on that concept.
 
 [02:32:19] Art Bell:  
-Yes. You got a chapter on computers in general, don't you?
+Yes. You-you've-you've got a chapter on-on computers in general, don't you?
 
 [02:32:26] Nicholas J. Begich:  
 Yeah. We and we touch on it throughout because the whole idea, what's happening, is the convergence of three main areas of technology: information technology, which we all pretty much understand; biotechnologies, which we are all learning an awful lot about in recent years; and then thirdly is nanotechnology, which is miniaturization that we're starting to hear a little bit more about.

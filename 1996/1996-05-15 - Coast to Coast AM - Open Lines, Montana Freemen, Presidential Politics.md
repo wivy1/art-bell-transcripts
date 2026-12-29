@@ -3148,7 +3148,13 @@ Well, I have a feeling that they will come flying out real quick when they reali
 Entombed in concrete. God, you guys are cruel.
 
 [02:49:59] Caller 47 (Chris):  
-Hey, they deserve it. They're criminals. They deserve anything they get. I mean, if we wanted to get really nasty, we’d just have the Air Force fly over and drop a fuel-air explosive over it, just flatten the whole place. This at least would give them an opportunity to come out.
+Hey, they deserve it. They're criminals.
+
+[02:50:01] Art Bell:  
+Oh, God.
+
+[02:50:02] Caller 47 (Chris):  
+They deserve anything they get. I mean, if we wanted to get really nasty, we’d just have the Air Force fly over and drop a fuel-air explosive over it, just flatten the whole place. This at least would give them an opportunity to come out.
 
 [02:50:13] Art Bell:  
 Don't you think a fuel-air explosion would upset the patriot community?

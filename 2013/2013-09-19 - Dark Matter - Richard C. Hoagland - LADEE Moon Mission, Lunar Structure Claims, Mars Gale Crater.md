@@ -696,7 +696,13 @@ Yeah. Don't worry. I've got the full image.
 Okay. In the bottom left, you see the URL.
 
 [00:39:32] Art Bell:  
-Ah yes, Saurus Berkeley Edu. Right.
+Ah yes, Saurus Berkeley
+
+[00:39:35] Richard C. Hoagland:  
+Yep, yep, yep.
+
+[00:39:36] Art Bell:  
+E-D-U. Right.
 
 [00:39:36] Richard C. Hoagland:  
 That is a paper by a bunch of lunar specialists published in a peer-reviewed journal in 2009, where I got this image from.
@@ -1305,7 +1311,13 @@ Well,
 Means nothing.
 
 [01:15:16] Art Bell:  
-Well, Richard, what if the people at NASA were genuinely going? Okay, maybe it's a face. Let's find out.
+Well, Richard, what if the people at NASA were genuinely going? Okay, maybe it's a face.
+
+[01:15:26] Richard C. Hoagland:  
+Yeah.
+
+[01:15:27] Art Bell:  
+Let's find out.
 
 [01:15:29] Richard C. Hoagland:  
 That's exactly my assessment.

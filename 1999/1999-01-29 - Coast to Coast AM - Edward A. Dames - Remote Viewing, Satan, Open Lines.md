@@ -1769,7 +1769,13 @@ Can I? But I do not agree with you that the soul is a composite of mind and body
 All right. Next question.
 
 [03:29:43] Caller 2:  
-Well, it's like the first thing is like, "Let there be light," and then everything that you touch, see, whatever, it all dances to the speed of light. And I was told that the way the angels, they actually have to slow down in order to enter this material realm to show up. That's correct. When they go out, they speed up, and that you know your astral projection-that you're speeding yourself up, and therefore you can manifest elsewhere. And sometimes it's not a good idea.
+Well, it's like the first thing is like, "Let there be light," and then everything that you touch, see, whatever, it all dances to the speed of light. And I was told that the way the angels, they actually have to slow down in order to enter this material realm to show up.
+
+[03:30:08] Edward A. Dames:  
+Yeah, I- That's correct.
+
+[03:30:09] Caller 2:  
+When they go out, they speed up, and that you know your astral projection-that you're speeding yourself up, and therefore you can manifest elsewhere. And sometimes it's not a good idea.
 
 [03:30:25] Art Bell:  
 You know that she just said the line, "Let there be light," and I guess there was. And the only thing I would wonder is, I wonder if that was a real bright, white, cold light. Ed,

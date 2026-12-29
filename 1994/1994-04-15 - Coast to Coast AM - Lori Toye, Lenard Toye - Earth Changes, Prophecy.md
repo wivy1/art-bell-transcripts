@@ -65,10 +65,10 @@ Are you talking about lifetimes within this lifetime?
 Yeah, within this lifetime. You know, like I have a lifetime, you know, up to high school. I have a lifetime that was in college.
 
 [00:06:36] Art Bell:  
-Oh, well, of course I know it. Yes.
+Oh, well, of course I know what you mean. Yes.
 
-[00:06:39] Lori Toye:  
-That was this farm wife when I received this dream.
+[00:06:37] Lori Toye:  
+I have a lifetime that was this farm wife when I received this dream.
 
 Then I had a lifetime working at my own magazine, which I published and taught me a lot about doing projects of this nature, and now I have this lifetime working with Earth Changes, and I've spent the last six years of my life dedicated to working with these prophecies and working to develop a real broad base understanding of what this type of experience is about, what it means, and the potential that it can unleash for all of us.
 

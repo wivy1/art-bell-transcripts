@@ -766,7 +766,13 @@ It is 60 feet wide.
 God, that's got to be. I don't know what the dimensions of the Sphinx in Egypt are, but it's close.
 
 [01:19:00] Robert Ghost Wolf:  
-That's what I could determine. It's built into the mountain. It's car. It's coming out of the mountain. Yeah. There's no rump on the back. Okay, but it's the front. It's like if I go to the Sphinx that I talked about a while back on your show in St. Louis. What I'm looking at is a Sphinx carved along a mile and a half ravine. But the face is there. The eye is there. You can only determine it from a photograph, an aerial photograph. But it's there, and it's not the whole Sphinx, but it's the head and the chest. Where we're dealing with here is the head, the chest, and what's left of what was the feet.
+That's what I could determine. It's built into the mountain. It's car- it's coming out of the mountain.
+
+[01:19:05] Art Bell:  
+Yeah.
+
+[01:19:05] Robert Ghost Wolf:  
+There's no rump on the back. Okay, but it's the front. It's like if I go to the Sphinx that I talked about a while back on your show in St. Louis. What I'm looking at is a Sphinx carved along a mile and a half ravine. But the face is there. The eye is there. You can only determine it from a photograph, an aerial photograph. But it's there, and it's not the whole Sphinx, but it's the head and the chest. Where we're dealing with here is the head, the chest, and what's left of what was the feet.
 
 [01:19:39] Art Bell:  
 Yeah, and I mean this is a shocker. You look at it. I think anybody who looks at this says Sphinx, symmetrical. All the features are there: the face, the side where it comes down, just as the Egyptian Sphinx does. The whole thing, it's there. I, I just- You know, people are-
@@ -1225,7 +1231,13 @@ We have to go back, and we have to collect more samples and everything else that
 You're going to have people begging, begging you for the location.
 
 [01:55:31] Robert Ghost Wolf:  
-Well, if it stood secret this long, it can stand secret a little longer. I've seen the desecration of sacred sites before. I think, like I was speaking to you this afternoon, two years ago in my book Last Cry, I talk about an opening that the Hopi took me to, and they were rather free, even though they didn't put it in public knowledge and put it on a radio show like this or in a national magazine. But they would take people to this place to show them that what they were saying was not just something out of their heads, not just something created, that these places existed and the records were there of the first, second, third, fourth, and fifth world, how we got here, what happens to man? And I was just back there a couple of weeks ago, and almost half the petroglyphs had been chipped off by rock hunters. Oh my God! I see a lot of sites like this. The you can't let these places be disclosed only for the fact that we have to understand again. When you find something like this, yes, you're going beyond cultural borders. You're going beyond religious borders. You're going to a point of spirituality and awakening that is everybody's heritage. Everybody here,
+Well, if it stood secret this long, it can stand secret a little longer. I've seen the desecration of sacred sites before. I think, like I was speaking to you this afternoon, two years ago in my book Last Cry, I talk about an opening that the Hopi took me to, and they were rather free, even though they didn't put it in public knowledge and put it on a radio show like this or in a national magazine. But they would take people to this place to show them that what they were saying was not just something out of their heads, not just something created, that these places existed and the records were there of the first, second, third, fourth, and fifth world, how we got here, what happens to man? And I was just back there a couple of weeks ago, and almost half the petroglyphs had been chipped off by rock hunters.
+
+[01:56:25] Art Bell:  
+Oh my God!
+
+[01:56:26] Robert Ghost Wolf:  
+I see a lot of sites like this. The you can't let these places be disclosed only for the fact that we have to understand again. When you find something like this, yes, you're going beyond cultural borders. You're going beyond religious borders. You're going to a point of spirituality and awakening that is everybody's heritage. Everybody here,
 
 [01:56:52] Art Bell:  
 Yeah.
@@ -1267,7 +1279,19 @@ Well, you know, if we go down to the petroglyphs, now here's an interesting phen
 I'm aware because I tried desperately to get you, and they kept telling me, "Sorry, he's in ceremony."
 
 [02:01:32] Robert Ghost Wolf:  
-I was finally in a place without a cell phone. Yes, yeah, that's right. And we went to this place that they showed me, that was right next to what they called an Aztec throne. On where you went, and there was this throne, and there were these small group of buildings, but there was this throne chair that you could sit down and you could look directly to the south. That was not strange. A comparison to the way the Sphinx looks to the south. Yeah. And then they took me to the place where they said the other opening was, and I said, "What do you mean the other opening?" And they said to me, "Well, this is the opening that's connected to where you came from." Huh. And when I went to the opening and looked at the petroglyphs at what they call the portal, what they called the sipapu, sipapu, the opening sipapu. There before me, if you go down to the picture that says a kangaroo and a didgeridoo, and if you look at those photographs, there's a kangaroo and a didgeridoo. That's Australian. No kidding. What is it doing in the middle of Arizona? I oh, I said to the elders, I said, well, what does this mean? They said, well, you can go through this opening, but you have to go to another dimension. But you can go through that opening, and you can come up in Australia, you can come up in Bolivia, or you can go back to where you were. Oh, oh my! I said, okay. I said, so are you saying that this is where Sphinx was pointing to, and they just said yes. But there's an incredible.
+I was finally in a place without a cell phone. Yes.
+
+[02:01:35] Art Bell:  
+Yeah.
+
+[02:01:35] Robert Ghost Wolf:  
+That's right. And we went to this place that they showed me, that was right next to what they called an Aztec throne. On where you went, and there was this throne, and there were these small group of buildings, but there was this throne chair that you could sit down and you could look directly to the south. That was not strange. A comparison to the way the Sphinx looks to the south.
+
+[02:01:57] Art Bell:  
+Yeah.
+
+[02:01:58] Robert Ghost Wolf:  
+And then they took me to the place where they said the other opening was, and I said, "What do you mean the other opening?" And they said to me, "Well, this is the opening that's connected to where you came from." Huh. And when I went to the opening and looked at the petroglyphs at what they call the portal, what they called the sipapu, sipapu, the opening sipapu. There before me, if you go down to the picture that says a kangaroo and a didgeridoo, and if you look at those photographs, there's a kangaroo and a didgeridoo. That's Australian. No kidding. What is it doing in the middle of Arizona? I oh, I said to the elders, I said, well, what does this mean? They said, well, you can go through this opening, but you have to go to another dimension. But you can go through that opening, and you can come up in Australia, you can come up in Bolivia, or you can go back to where you were. Oh, oh my! I said, okay. I said, so are you saying that this is where Sphinx was pointing to, and they just said yes. But there's an incredible.
 
 [02:03:07] Art Bell:  
 No wonder you called it Stargate.
@@ -1321,7 +1345,13 @@ So I said, well, go ahead. Here it is. You know.
 All right. So otherwise, if they buy the Winds of Change, if they buy your earlier manuscript,
 
 [02:05:42] Robert Ghost Wolf:  
-Last Cry, Last Cry, or Volume 1, Winds of Change is 2. If they get Volume 1, Volume 2, if they purchase these at this time and from this show, in other words, I'm going to do this from now until say Tuesday. Yep. If they can verify that they heard it on the show, you know, just say we heard it on our and if they get the books, then we will give them the tape that explains the story of where we're going and why this is all coming about. Plus, we'll do copies of the photographs. If they want actual photographs, those can be purchased as well. But they have to be purchased to at least cover the cost.
+Last Cry, Last Cry, or Volume 1, Winds of Change is 2. If they get Volume 1, Volume 2, if they purchase these at this time and from this show, in other words, I'm going to do this from now until say Tuesday.
+
+[02:05:54] Art Bell:  
+Yep.
+
+[02:05:55] Robert Ghost Wolf:  
+If they can verify that they heard it on the show, you know, just say we heard it on Art Bell, and if they get the books, then we will give them the tape that explains the story of where we're going and why this is all coming about. Plus, we'll do copies of the photographs. If they want actual photographs, those can be purchased as well. But they have to be purchased to at least cover the cost.
 
 [02:06:19] Art Bell:  
 They couldn't possibly of course not
@@ -1516,13 +1546,34 @@ Good evening, Art and Robert.
 Hi, where are you?
 
 [02:20:57] Caller 12:  
-East of the Rockies. Robert, I'd like to talk to you about Zecharia Sitchin. Yes. I think did you mention him a little bit earlier?
+East of the Rockies.
+
+[02:20:58] Art Bell:  
+Okay.
+
+[02:20:59] Caller 12:  
+Robert, I'd like to talk to you about Zecharia Sitchin.
+
+[02:21:03] Robert Ghost Wolf:  
+Yes.
+
+[02:21:04] Caller 12:  
+I think, did you mention him a little bit earlier?
 
 [02:21:06] Art Bell:  
 Yes, he did.
 
+[02:21:07] Robert Ghost Wolf:  
+Yes.
+
 [02:21:07] Caller 12:  
-You know, I think this seems to all come back to Zecharia's Anunnaki paradigm. Yes. We're talking about 200,000 or 400,000 or older monuments like this. Do you agree that that Sitchin's paradigm, you know, is the best fit for this, especially in light of what's going on on Mars?
+You know, I think this seems to all come back to Zecharia Sitchin's Anunnaki paradigm.
+
+[02:21:14] Robert Ghost Wolf:  
+Yes.
+
+[02:21:14] Caller 12:  
+We're talking about 200,000 or 400,000 or older monuments like this. Do you agree that that Sitchin's paradigm, you know, is the best fit for this, especially in light of what's going on on Mars?
 
 [02:21:29] Robert Ghost Wolf:  
 In my opinion, Zecharia's extremely accurate, and he's very unprejudiced in what he presents.
@@ -1587,8 +1638,20 @@ In Denver.
 [02:25:11] Art Bell:  
 Denver. All right, you're going to have to yell at us a little bit here.
 
+[02:25:13] Caller 14:  
+Okay, no problem. Can you hear now?
+
+[02:25:14] Art Bell:  
+Yeah.
+
 [02:25:15] Caller 14:  
-Okay, no problem. Can hear now. Yeah. Okay, I'm very astounded by that Sphinx, and it's very clear, yeah, the face. I have a question though. You these pictures were taken? Two questions actually. What time of the day were these pictures and was it recently?
+Okay, I'm very astounded by that Sphinx, and it's very clear,
+
+[02:25:20] Art Bell:  
+Yeah.
+
+[02:25:20] Caller 14:  
+you know, the face. I have a question though. You these pictures were taken? Two questions actually. What time of the day were these pictures taken, and was it recently?
 
 [02:25:32] Robert Ghost Wolf:  
 In the right. They were within the last month, and they were taken at various times. I can't remember the times you took a lot of pictures. The things. But they were basically between 10 o'clock in the morning and 3:30 in the afternoon.
@@ -2110,13 +2173,28 @@ Yes, they do. It's not like going to a place like Sedona where you see things th
 Definitely.
 
 [02:59:24] Robert Ghost Wolf:  
-And all of a sudden you get into a certain space and like you turn around and you go, wow, this is the same rock I was just looking at, and they sort of come out. Well, I would assume. Or one of the terms I like to use is it lights up. You know, it's like you lit it up and you can see it now.
+And all of a sudden you get into a certain space and like you turn around and you go, wow, this is the same rock I was just looking at, and they sort of come out.
+
+[02:59:32] Caller 22:  
+Well, I would assume-
+
+[02:59:32] Robert Ghost Wolf:  
+Or one of the terms I like to use is it lights up. You know, it's like you lit it up and you can see it now.
+
+[02:59:36] Art Bell:  
+Sure.
 
 [02:59:37] Caller 22:  
 There's a certain vibe that it emanates in order to bring it to your attention as well.
 
 [02:59:41] Art Bell:  
-Yeah, I would assume. You wanted to ask about the petroglyphs?
+Yep.
+
+[02:59:41] Caller 22:  
+I would assume.
+
+[02:59:42] Art Bell:  
+You wanted to ask about the petroglyphs?
 
 [02:59:43] Caller 22:  
 Yeah, so I was wondering what some of the petroglyphic carvings that are in the lower images. Did you notice what the depths were in the stone carving? Were there any significant depths, or were most of them shallow scratches, or what was the texture of those?

@@ -392,9 +392,15 @@ I'm sure you'll bring the sunshine with you.
 I hope so. I hear, you know, I got, I've, I got a fax from somebody on board the ship, and they're on their way, of course, from Vancouver up toward Alaska now, and they said, oh man, it's cold.
 
 [00:29:29] Caller 5 (Linda):  
-Yeah, yeah, it's, it, well, it's, I mean, it's been colder, but yeah, they had on our news hour tonight. They were showing the ship leaving the port, so it's on its way. Yeah.
+Yeah, yeah, it's, it, well, it's, I mean, it's been colder, but yeah, they had on our news hour tonight. They were showing the ship leaving the port, so-
 
 [00:29:37] Art Bell:  
+Really?
+
+[00:29:37] Caller 5 (Linda):  
+It's on its way. Yep. Yeah, yeah.
+
+[00:29:38] Art Bell:  
 Oh no kidding! They showed that on the news, huh?
 
 [00:29:39] Caller 5 (Linda):  
@@ -404,7 +410,7 @@ Well, just during the weather report, you know.
 Uh-huh.
 
 [00:29:42] Caller 5 (Linda):  
-But the reason I thought I'd phone is you were looking.
+But the reason I thought I'd phone is you were inquiring about-
 
 [00:29:45] Art Bell:  
 Look at this ship sailing into area of doom.
@@ -2809,10 +2815,10 @@ Well, that's a great argument. That's the arbitrary claimed argument. You can't 
 But see, I would argue that when you look, if it's arbitrary. But I would argue that when you look at a watch sitting on a beach, you would argue that a watch requires a watchmaker. And the point in the Bible that Paul the apostle made is that when you look around, when you see the evidence of design that far exceeds anything ever made by man, that it testifies that there was a mind behind it, and that mind has revealed himself. We believe in the Bible. So foretold many of the things that are happening today, including the fact that interdimensional beings would come and perform a gigantic delusion, and in the end times, we believe the UFO alien phenomenon at least will play a part of that role.
 
 [03:27:30] Art Bell:  
-Well, he came when this call started. He talked about the plate tectonic movement, right? The movement of the continents, and it's
+Well, he came when this call started. He talked about the plate tectonic movement, right? The movement of the continents-
 
 [03:27:36] Mark Eastman:  
-Written about in the Bible.
+And it's written about in the Bible.
 
 [03:27:37] Art Bell:  
 Indeed, but where does it suggest there was a quick movement, then a big slowdown?

@@ -227,7 +227,13 @@ Aloha, how are you?
 I'm really well, thank you. Proceed. I'm not a call screener. You're on the air, so go ahead.
 
 [00:21:52] Caller 3:  
-Sorry, I'm sorry. Thank you, Art. It's a pleasure to be talking to you. I just wanted to say I think Trump is appealing to people because he really doesn't have any filter. He's not surrounded by political insiders, and regardless of if you agree with what he's saying, it's unfiltered and he's speaking his mind. I think that's one of the things that people are attracted to.
+Sorry.
+
+[00:21:53] Art Bell:  
+It's all right.
+
+[00:21:53] Caller 3:  
+I'm sorry. Thank you, Art. It's a pleasure to be talking to you. I just wanted to say I think Trump is appealing to people because he really doesn't have any filter. He's not surrounded by political insiders, and regardless of if you agree with what he's saying, it's unfiltered and he's speaking his mind. I think that's one of the things that people are attracted to.
 
 [00:22:19] Art Bell:  
 Oh, clearly he's got no handlers. I mean, if he did, they'd be saying Donald, no, no, no. But you know, that's not happening. So. Yeah, you're right. I mean, that's part of the appeal. But some of the stuff he's saying, oh my goodness. Oh, I know, absolutely. But to me, it says that the American people are so incredibly fed up that you know they're ready for this.
@@ -398,7 +404,19 @@ That's the way this divide works. And you have a very large minority of Sunni Ar
 Let me quickly go back to something Donald, the Donald said. He said there is no Iraq. Is he right?
 
 [00:44:21] Charles Faddis:  
-Well, he may be right. I mean, as it stands right now, Iraq does not really functionally exist as a nation-state. The Kurds in the north are all but independent. Soon, the western portion of Iraq, this whole area that I'm talking about, filled with Sunni Arabs, is basically almost all of it under the control of ISIS. So, what's left under the control of the national government is whatever that breaks out to. Probably 50% of the land mass of Iraq. And so it doesn't exist now. Is it going back together? I don't know. It. You know, I have said for some time that it is possible that Humpty Dumpty has fallen and it's not going back together again. That and every day that goes by, the more we allow the situation to continue to exist, the more likely that is the case that it will never go back together.
+Well, he may be right. I mean, as it stands right now, Iraq does not really functionally exist as a nation-state. The Kurds in the north are all but independent. Soon, the western portion of Iraq, this whole area that I'm talking about, filled with Sunni Arabs, is basically almost all of it under the control of ISIS. So, what's left under the control of the national government is whatever that breaks out to. Probably 50% of the land mass
+
+[00:44:30] Art Bell:  
+Wow.
+
+[00:44:30] Charles Faddis:  
+of Iraq.
+
+[00:44:31] Art Bell:  
+Mm-hmm.
+
+[00:44:31] Charles Faddis:  
+And so it doesn't exist now. Is it going back together? I don't know. It. You know, I have said for some time that it is possible that Humpty Dumpty has fallen and it's not going back together again. That and every day that goes by, the more we allow the situation to continue to exist, the more likely that is the case that it will never go back together.
 
 [00:45:14] Art Bell:  
 Wow. We are in the middle of a battle with them, sort of. I mean, you know, we've got the drones going overhead, hitting a lot, missing a lot. Actually, I think we hit more than we miss. But we're fighting a war. Are we losing the war right now?

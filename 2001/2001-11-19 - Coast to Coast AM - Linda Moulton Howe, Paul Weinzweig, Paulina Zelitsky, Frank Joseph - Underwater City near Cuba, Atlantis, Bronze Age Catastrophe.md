@@ -689,7 +689,13 @@ Go to the headlines page and scroll down to the top story, and there you will al
 Oh man, here we go. All right. Oh my God, what a story, Linda. All right, stay right there. So Greek-like hieroglyphics, Greek-like hieroglyphics underwater inscriptions underwater on the stuff we've been talking about. They've got it with cameras. That's the big news. We'll be right back.
 
 [00:55:35] Art Bell:  
-All right, this is such a big story that Linda should know that the Earthfiles website, according to everybody, fast blasting me, is down. Really? So maybe you could well, yeah, it's getting slammed, Linda. So maybe you could explain to everybody roughly what the symbols look like. Can you give a graphic description?
+All right, this is such a big story that Linda should know that the Earthfiles website, according to everybody, fast blasting me, is down.
+
+[00:55:43] Linda Moulton Howe:  
+Really?
+
+[00:55:44] Art Bell:  
+And so maybe you could- Well, yeah, it's getting slammed, Linda. So maybe you could explain to everybody roughly what the symbols look like. Can you give a graphic description?
 
 [00:55:53] Linda Moulton Howe:  
 Yes. Think of an oval that is narrow,

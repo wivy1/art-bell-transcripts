@@ -727,7 +727,19 @@ Yes. Toward the end, as I started desperately seeking for solutions outside of t
 Sure.
 
 [00:46:59] Caller 8 (Ronald):  
-And as I tried and tried to seek help for relief from this torment, the attacks got incessant, and then they became physical. To where, for example, it seemed nighttime is a favorite to these things. Of course. I was in my bed at one night. One night, and something jumped on my bed, and I absolutely froze. And it started walking across my bed, and I could feel the feet causing depressions in the mattress, and also stepping on my legs, and then on my midsection. I managed to raise my head, and by the light being filtered through the curtains, moonlight streetlight, I could see what appeared to be something between a tarantula and a dog.
+And as I tried and tried to seek help for relief from this torment, the attacks got incessant, and then they became physical. To where, for example, it seemed nighttime is a favorite to these things.
+
+[00:47:13] Art Bell:  
+Of course.
+
+[00:47:13] Caller 8 (Ronald):  
+I was in my bed at one night. One night, and something jumped on my bed, and I absolutely froze. And it started walking across my bed, and I could feel the feet causing depressions in the mattress, and also
+
+[00:47:26] Art Bell:  
+Oh.
+
+[00:47:26] Caller 8 (Ronald):  
+Stepping on my legs, and then on my midsection. I managed to raise my head, and by the light being filtered through the curtains, moonlight streetlight, I could see what appeared to be something between a tarantula and a dog.
 
 [00:47:42] Art Bell:  
 Oh, brother!

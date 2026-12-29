@@ -749,7 +749,25 @@ Salinas, okay.
 Yeah, my prediction is. I actually had a dream that President Obama went on NBC live TV, announcing that aliens do exist, and then they had a feed with an alien, and he started talking to the whole world.
 
 [00:54:57] Art Bell:  
-So Obama goes on TV and announces that aliens do exist. Wow, that would be quite a story, wouldn't it? And then to sort of bolster the whole thing, he would have an alien there to-I don't know-to show to everybody.
+So Obama goes on TV.
+
+[00:55:01] Caller 15 (Miguel Cano):  
+Mm-hmm.
+
+[00:55:03] Art Bell:  
+And-
+
+[00:55:05] Caller 15 (Miguel Cano):  
+Announces that aliens do exist.
+
+[00:55:09] Art Bell:  
+Wow. That would be quite a story, wouldn't it? And then-
+
+[00:55:14] Caller 15 (Miguel Cano):  
+Yeah.
+
+[00:55:14] Art Bell:  
+And then to sort of bolster the whole thing, he would have an alien there to-I don't know-to show to everybody.
 
 [00:55:22] Caller 15 (Miguel Cano):  
 Yeah, and the alien actually talks to everybody on camera. I actually had that dream; it was pretty scary.
@@ -1228,7 +1246,13 @@ Just fine.
 I'm using a- well. I'll keep it anonymous. What kind of phone I'm using?
 
 [01:24:14] Art Bell:  
-Okay. Hey, it is a good phone. It's not a cell phone, right?
+Okay.
+
+[01:24:16] Caller 25:  
+Hey, uh-
+
+[01:24:17] Art Bell:  
+It is a good phone. It's not a cell phone, right?
 
 [01:24:20] Caller 25:  
 It is a cell phone. I am so surprised you said that.

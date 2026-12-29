@@ -861,16 +861,16 @@ Will not happen by 2050 because of this problem. Maybe late in the 21st century,
 Well, aren't they very likely to? I mean, from our perspective, they will think logically and as quickly, or even eventually faster than we do. No doubt, creating their own successors, like nanotechnology tells us. And eventually, even if we think we have our hand on the plug, they're smarter than we are.
 
 [01:17:08] Michio Kaku:  
-That's right.
+Mm-hmm. That's right.
 
 [01:17:10] Art Bell:  
 So-
 
 [01:17:11] Michio Kaku:  
-Now this is for the 22nd century.
+Now this is for the 22nd century now.
 
 [01:17:13] Art Bell:  
-Now we should approach this very tenuously, shouldn't we?
+We should broach this very tenuously, shouldn't we?
 
 [01:17:16] Michio Kaku:  
 Right. In the 22nd century, now, when we do have optical computers or quantum computers that can compute at the molecular level, and have machines that are every bit as fast as us. Some computer scientists are not worried about this because they claim that we will merge with them, that we are creating the next successor, a Homo superior. Basically, is what we are creating: individuals that will be bioengineered, that will have cybernetics included. They'll be stronger, healthier, prettier. You know, can compute faster and have better personalities and won't be so cranky and what have you. We could be creating our successors. Now, I don't know about this, but I was shocked to find that many of the leading people in this field believe this: that we are creating the next step in human evolution, Homo superior. That'll be half machine, half genetically engineered, to be better than us. Now I say that we need enormous democratic controls over this technology. You know, the ability to create stem cells that could give us a form of immortality, the ability to control telomerase, which will slow the aging process, and the ability to create, you know, computer chips that are every bit as fast as parts of our brain.
@@ -1583,7 +1583,13 @@ That we might not notice stepping on an anthill.
 That's right. Or if you know, think of an ant and an anthill wondering if there's intelligent life in the forest, and just next to them, people are having a picnic, and they communicate at different frequencies. They live in two different universes, and the ants conclude that they're alone.
 
 [02:12:43] Art Bell:  
-By the way, doctor, speaking of frequencies and ants and all the rest of it, there was a big recent controversy when the BBC, well-respected BBC,
+By the way, doctor, speaking of frequencies and ants and all the rest of it, there was a big recent controversy when the BBC,
+
+[02:12:54] Michio Kaku:  
+Mm-hmm.
+
+[02:12:55] Art Bell:  
+well-respected BBC,
 
 [02:12:56] Michio Kaku:  
 That's right.
@@ -1723,7 +1729,13 @@ Oh, that's exciting! And of course, we decided not to build our collider.
 That's right. Our supercollider was canceled. Congress gave us $1 billion to build a hole, and a second billion dollars to fill up the hole. $2 billion to build a hole and fill it up. That's the wisdom of the United States Congress. But the point is that we may be able to verify indirectly signals from the string itself, and that's why I think that experimentally, we're going to pick up signals from the string theory in terms of our Large Hadron Collider. Also, dark matter may be made out of string material. Dark matter pervades the universe. 90% of the universe is dark. It's invisible.
 
 [02:26:13] Art Bell:  
-Well, here's a wild question. Let me follow up. Suppose we get sparticles. Suppose we get some indication of another dimension. Would it be plausible to imagine from that point, if we got that result, that communication could be established?
+Well, here's a wild question. Let me follow up. Suppose we get sparticles. Suppose we get some indication of another dimension. Would it be plausible to imagine from that point, if we got that result,
+
+[02:26:32] Michio Kaku:  
+Mm-hmm.
+
+[02:26:33] Art Bell:  
+that communication could be established?
 
 [02:26:36] Michio Kaku:  
 Well, we would just be scratching the surface of hyperspace.

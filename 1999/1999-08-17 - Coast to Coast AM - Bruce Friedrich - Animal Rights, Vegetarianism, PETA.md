@@ -1576,7 +1576,13 @@ Is it enough? I mean, is it enough for you?
 Well, no. It's not enough. I think that animals have interest in the same way human beings have interest.
 
 [01:38:21] Art Bell:  
-Well, here's another thing. A vegetarian being a vegetarian does not necessarily make you a better person nor a more truthful person, does it? Because here I have in my hand from the UK News Electronic Telegraph. I bet you know about this, don't you?
+Well, here's another thing. A vegetarian being a vegetarian does not necessarily make you a better person nor a more truthful person, does it? Because here
+
+[01:38:29] Bruce Friedrich:  
+Oh, no.
+
+[01:38:30] Art Bell:  
+I have in my hand from the UK News Electronic Telegraph. I bet you know about this, don't you?
 
 [01:38:34] Bruce Friedrich:  
 Sure. The Belgian McDonald's.
