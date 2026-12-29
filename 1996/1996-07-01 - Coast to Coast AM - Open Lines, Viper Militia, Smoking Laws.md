@@ -854,7 +854,7 @@ Hi, this is Lily from Charleston, South Carolina.
 Well, hello, Charleston. Boy, do you sound like a Southern belle?
 
 [01:13:25] Caller 15 (Lily):  
-Well, about that, yeah, they finally got you back on teammates after they don't play your last hour.
+Well, I don't know about that. Yeah, they finally got you back on TMA except they don't play your last hour.
 
 [01:13:30] Art Bell:  
 Well, that happened. I mean, you know, there's a difference in time zones here, dear.

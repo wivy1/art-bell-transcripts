@@ -370,7 +370,7 @@ He heads the legal department, the law department up at the University of Utah, 
 Like father, like son.
 
 [00:44:11] Caller 2 (Amelia):  
-Yeah. And I-
+Yeah. And I've got a-
 
 [00:44:12] Art Bell:  
 Didn't that sound like Ghost Wolf to you?

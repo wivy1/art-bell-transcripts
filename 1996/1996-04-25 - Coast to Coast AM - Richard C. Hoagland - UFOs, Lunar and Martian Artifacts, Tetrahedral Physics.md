@@ -206,10 +206,10 @@ Yes.
 We can paint two scenarios. One is that, like cattle, we are being guided into a chute, not of our making, and herded in a direction not to our liking, to truth not of our, you know, apprehension. The other possibility, which I prefer tonight to maintain, is is at least possible, if not likely, is that there is an inevitability here, and the folks on the inside who obviously know everything we don't know, they know how much there is left for us to find, and what they're seeing is a trend curve, which is rapidly building in this direction, in our favor, and so what you see is the phenomena of what we used to call the rats on the sinking ship. It's every man for himself, and the smartest are getting out in front and claiming, "Well, it was those other guys, it wasn't me." They've been hiding stuff, but not me.
 
 [00:22:32] Art Bell:  
-Okay, and
+Mm-hmm.
 
 [00:22:33] Richard C. Hoagland:  
-Again, you will have a sterling opportunity, Mister Bell, tomorrow night, to put one of these people under a microscope. Remember, this is a public servant. This man went to where no no no large number of people have ever been before at taxpayer expense. If he is to maintain that the photographs, the data, the evidence we have, the testimony of people like Ken Johnston is all made up, and that the government that he claims is lying about everything else, vis-a-vis ETs and UFOs and all that, is being truthful when it claims that it put him there and he never knew what was around him, then he's a better man than I gunged in. But I frankly don't think that he can maintain that very much longer.
+Okay? And again, you will have a sterling opportunity, Mister Bell, tomorrow night, to put one of these people under a microscope. Remember, this is a public servant. This man went to where no no no large number of people have ever been before at taxpayer expense. If he is to maintain that the photographs, the data, the evidence we have, the testimony of people like Ken Johnston is all made up, and that the government that he claims is lying about everything else, vis-a-vis ETs and UFOs and all that, is being truthful when it claims that it put him there and he never knew what was around him, then he's a better man than I gunged in. But I frankly don't think that he can maintain that very much longer.
 
 [00:23:21] Art Bell:  
 Well, how would he approach changing it? I mean, just a flat statement. Here it is.
@@ -523,10 +523,10 @@ That we can't see.
 Right.
 
 [00:48:47] Richard C. Hoagland:  
-And the president of the United States, the night that Clementine departed for the moon, happened to be giving that night, January 25th, 1994, an address to the nation, the State of the Union, from the well of the House of Representatives in Washington D.C. I
+And the president of the United States, the night that Clementine departed for the moon, happened to be giving that night, January 25th, 1994, an address to the nation, the State of the Union, from the well of the House of Representatives in Washington D.C.
 
 [00:49:02] Art Bell:  
-Recall.
+I recall.
 
 [00:49:02] Richard C. Hoagland:  
 And in his entire speech, he quietly neglected to tell anybody. Oh, by the way, boys and girls, we've gone back to the moon tonight.
@@ -2770,10 +2770,10 @@ I think there might be a way to do that.
 That would be terrific.
 
 [02:45:45] Art Bell:  
-All right, thank you very much. I know, but anal-retentive, Richard. East of the Rockies, you're on the air with Richard C. Hoagland.
+All right, thank you very much. I know, but anal-retentive, Richard. East of the Rockies, you're on the air with Richard Hoagland. Hello.
 
 [02:45:55] Caller 9:  
-Hello. Am I really on the air?
+Am I really on the air?
 
 [02:45:57] Art Bell:  
 No.
@@ -2782,7 +2782,13 @@ No.
 Can you hear me? I have a cold.
 
 [02:46:01] Art Bell:  
-Yes, I hear you fine. All right, I can. I can hear you so well. I can even hear your cold. Yeah.
+Yes, I hear you fine.
+
+[02:46:01] Caller 9:  
+All right. I can't speak.
+
+[02:46:01] Art Bell:  
+I can, I can hear you so well. I can even hear your cold. Yes.
 
 [02:46:05] Caller 9:  
 Thank you.

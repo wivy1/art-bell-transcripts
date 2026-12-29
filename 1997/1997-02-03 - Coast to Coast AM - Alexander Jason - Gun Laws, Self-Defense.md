@@ -725,7 +725,13 @@ I would rather have a gun. I'd rather have my grandmother who can't swing a base
 All right, here's a very interesting use of gun question. Please ask your guest. I see a crime in progress. Am I justified in using a 357 Smith and Wesson to stop the car by shooting the engine to limit their means of flight?
 
 [01:08:46] Alexander Jason:  
-You are not. Don't ever do that. Really? Even think about it.
+You are not. Don't ever do that.
+
+[01:08:48] Art Bell:  
+Really?
+
+[01:08:48] Alexander Jason:  
+Don't even think about it.
 
 [01:08:50] Art Bell:  
 Really?

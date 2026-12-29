@@ -689,7 +689,13 @@ That's part of the peace agreement.
 And what about the the Shiite Muslims that are there? Are they going to calm down, or-
 
 [01:09:20] Art Bell:  
-Well, Muslims are- Oh, are they going to come down? How do I know? No, they're not. Is the killing going to stop there? No, it's not. No, the answer is no.
+Well, Muslims are- Oh, are they going to come down? How do I know? No, they're not. Is the killing going to stop there? No, it's not.
+
+[01:09:26] Caller 12 (Joe):  
+Yeah.
+
+[01:09:27] Art Bell:  
+No, the answer is no.
 
 [01:09:29] Caller 12 (Joe):  
 What about?
@@ -1568,10 +1574,10 @@ The seventh. Okay. Now, what I was going to say was that when that happened, Dec
 Yes.
 
 [01:51:29] Caller 26:  
-But that was the day, September the 1st, 1939, that England and France declared war on Germany. Now, in 1940, the Germans invaded Denmark.
+But that was the day, September the 1st, 1939, that England and France declared war on Germany. Now, in 1940, the Germans invaded Denmark, Norway-
 
 [01:51:40] Art Bell:  
-Try and give me a sense of why we're reviewing all this history.
+Try, try, try and give me a sense of why we're reviewing all this history.
 
 [01:51:43] Caller 26:  
 Well, just one thing: when they invaded Denmark and Norway, Belgium, Holland, and France, 1940, France was out of it, and England was fighting alone. And when we got into the war, December the 7th, 1941, because they have the nerve to criticize Mr. Roosevelt, the Japanese already had the whole east coast of China, they had all of Southeast Asia practically, and the Germans were occupying at least 15 countries on the European continent.
@@ -2846,31 +2852,25 @@ If they knew.
 You think there's going to be a mass extinction of Californians?
 
 [02:45:08] Caller 42 (Steve):  
-No, no, no, no.
+No, no, no, no, no.
 
 [02:45:09] Art Bell:  
-Like
+Going to-
 
 [02:45:09] Caller 42 (Steve):  
-A, you know,
+Like a, you know, a tent city.
 
 [02:45:10] Art Bell:  
-Toss them into the Grand Canyon, maybe. Yeah,
+Toss them into the Grand Canyon, maybe?
 
 [02:45:12] Caller 42 (Steve):  
-Like a tent city.
+Yeah, like a tent city, you know, for people.
 
 [02:45:14] Art Bell:  
-Tent city
-
-[02:45:14] Caller 42 (Steve):  
-People.
-
-[02:45:15] Art Bell:  
-I see. Not
+Tent city. I see.
 
 [02:45:16] Caller 42 (Steve):  
-An extinction, you know. Well,
+Not an extinction, you know. Well,
 
 [02:45:19] Art Bell:  
 I mean, it's a big hole in the ground.

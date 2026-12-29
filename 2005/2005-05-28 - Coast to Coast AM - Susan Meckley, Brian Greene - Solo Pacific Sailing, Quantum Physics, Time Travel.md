@@ -321,7 +321,7 @@ Well, sir, we're in the midst of a global weather change. I think there's no dou
 Oh yes, and that's not it. Wait till I tell you the rest.
 
 [00:33:37] Art Bell:  
-The rest.
+The rest of the story.
 
 [00:33:38] Caller 4 (Brooke):  
 Moscow had a heat wave. It was in the 80s, and they lost power on one day because it was 84 degrees, it was 82 degrees this week in Hudson Bay, Canada. 77 in Toronto, and in the 70s in Alberta, Canada. But we in New England have had temperatures in the 40s all month.

@@ -407,14 +407,14 @@ Hi, Bryce.
 [00:40:56] Caller 6 (Bryce):  
 Hi, Dr. Mack. It's a pleasure to talk with you.
 
-[00:40:58] Art Bell:  
-Yeah.
+[00:40:58] John Mack:  
+Yeah. Good, how are you?
 
-[00:40:58] Caller 6 (Bryce):  
-Good. I remember reading a long time ago, and I've been trying to find it. Carl Jung kind of prophesied that there'd be a big surge of flying saucer sightings and contactees and such, and he attributed more to spiritual beings than he did to aliens.
+[00:40:59] Caller 6 (Bryce):  
+I remember reading a long time ago, and I've been trying to find it. Carl Jung kind of prophesied that there'd be a big surge of flying saucer sightings and contactees and such, and he attributed more to spiritual beings than he did to aliens. Have you-
 
 [00:41:20] John Mack:  
-Yeah, he wrote a - this was before the abduction syndrome had been identified, but he wrote about flying saucers and saw them as what he called psychoid phenomenon. So it was something which exists in the psycho-spiritual realm, but shows up in the physical realm and is perceived by people. So it breaks down the barrier between the spiritual, the psychological, and the physical. It's the crossover phenomenon, and I think there's a lot to that.
+Well, yeah, he wrote a - this was before the abduction syndrome had been identified, but he wrote about flying saucers and saw them as what he called psychoid phenomenon. So it was something which exists in the psycho-spiritual realm, but shows up in the physical realm and is perceived by people. So it breaks down the barrier between the spiritual, the psychological, and the physical. It's the crossover phenomenon, and I think there's a lot to that.
 
 I think one of the most extraordinary aspects of this, and I think one of the things that's kind of gotten going back to my critics, [unclear: forgotten] people so mad is that there's kind of a we've created a kind of sacred barrier between the you know spiritual domain and the physical domain, as if they should never meet. You know, it's kind of like separation of church and state. And in fact, I've even been accused of breaking down the distinction of church and state and opening the doors to fascism by my saying that this is both spiritual and physical at the in the at the same time. In other words, that this does that it crosses that sacred barrier. Something that should be in the unseen realm should be in the spiritual realm should be mythic, should be beings that are part of the imagination, or that we would study in departments of anthropology. But that it shows up in this hard-edged way in our physical world - that's a, that's a, that's a crime against humanity from the standpoint of the Western worldview.
 

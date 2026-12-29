@@ -883,7 +883,19 @@ Okay. Subsequent to that, in 1985, my daughter ran away from home, and she calle
 Oh God! It just gets worse and worse.
 
 [00:48:14] Caller 8 (Peggy):  
-It was right then and there that all of a sudden it hit me: there was no motive until that moment for this murder-suicide. And my feeling is that she was trying to get me out of that house, clearly, me and my children, away from him. I believe she killed her children because she could not leave them with him.
+It was right then and there that all of a sudden it hit me: there was no motive until that moment for this murder-suicide.
+
+[00:48:26] Art Bell:  
+Oh, wow!
+
+[00:48:26] Caller 8 (Peggy):  
+And my feeling is that she was trying to get me out of that house.
+
+[00:48:32] Art Bell:  
+Clearly.
+
+[00:48:33] Caller 8 (Peggy):  
+Me and my children, away from him. I believe she killed her children because she could not leave them with him.
 
 [00:48:44] Art Bell:  
 Oh, that's incredible!
@@ -1360,7 +1372,13 @@ Well, well, there are many who believe that on the other side, if we make it, yo
 I know, but she was glowing. I mean, she just had this glowing appearance.
 
 [01:20:20] Art Bell:  
-Very healthy, the exact opposite of what she was in life. That's. I hope that's true. And for you, is it now true? I mean, was it so real that you have no doubt at all in your mind about kind of the nature of the other side now?
+Very healthy.
+
+[01:20:22] Caller 15 (Barbara):  
+Yeah.
+
+[01:20:22] Art Bell:  
+The exact opposite of what she was in life. That's, uh... I hope that's true. And for you, is it now true? I mean, was it so real that you have no doubt at all in your mind about kind of the nature of the other side now?
 
 [01:20:39] Caller 15 (Barbara):  
 Oh, I wish that were true, but I still question myself.
@@ -1699,7 +1717,13 @@ Hey, Art. Very fitting bumper music, Year of the Cat.
 Yes.
 
 [01:35:22] Caller 18 (Mike):  
-We anyway we were at our castle, Ireland, Charleville Castle, and we kind of split off from the wedding party, and immediately we headed up a long spiral staircase that was rickety and almost kind of like in that Julie Harris movie, The Haunting. And couldn't believe it got probably two or three floors up and did the thing you scream at movie characters for doing. I turn around and my wife's gone. She split off down the hallway.
+We anyway we were at our castle, Ireland, Charleville Castle, and we kind of split off from the wedding party, and immediately we headed up a long spiral staircase that was rickety and almost kind of like in that Julie Harris movie, The Haunting.
+
+[01:35:35] Art Bell:  
+Mm-hmm.
+
+[01:35:36] Caller 18 (Mike):  
+And couldn't believe it got probably two or three floors up and did the thing you scream at movie characters for doing. I turn around and my wife's gone. She split off down the hallway.
 
 [01:35:46] Art Bell:  
 Always. Always.
@@ -2311,13 +2335,25 @@ Yeah. Hello, Art.
 Okay. Please continue.
 
 [02:12:37] Caller 27 (Marilyn):  
-Okay. I was hovering up above the ground, and I noticed a large group of people on the road, and I was curious, so I kind of just floated over and I looked in there, and I was really startled when I saw myself laying on the ground, and with that, I just kind of-that's last thing I remember. I was like sucked back into my body. That was just like the beginning of everything that started happening to me.
+Okay. I was hovering up above the ground, and I noticed a large group of people on the road, and I was curious, so I kind of just floated over and I looked in there, and I was really startled when I saw myself laying on the ground.
+
+[02:12:54] Art Bell:  
+Mm-hmm.
+
+[02:12:55] Caller 27 (Marilyn):  
+And with that, I just kind of-that's last thing I remember. I was like sucked back into my body. That was just like the beginning of everything that started happening to me.
 
 [02:13:06] Art Bell:  
 Many, many people who have had near-death experiences have a lot of follow-on stuff happen to them.
 
 [02:13:12] Caller 27 (Marilyn):  
-Mm-hmm. Well, I would get these what I called visitations at night before a close friend or a relative in our family would die. I would have visitations by ghosts, and there would always be more than one night of it. So when it started, I would just be terrified because I couldn't fall asleep. I knew it would keep happening and happening. Well, one time, this visitations had started happening to me, and I knew another one was going to come that night. I had the bed pushed up against the wall, and my husband sleeping on the outside. I was kind of afraid there.
+Mm-hmm. Well, I would get these what I called visitations at night before a close friend or a relative in our family would die. I would have visitations by ghosts.
+
+[02:13:26] Art Bell:  
+Mm-hmm.
+
+[02:13:27] Caller 27 (Marilyn):  
+And there would always be more than one night of it. So when it started, I would just be terrified because I couldn't fall asleep. I knew it would keep happening and happening. Well, one time, this visitations had started happening to me, and I knew another one was going to come that night. I had the bed pushed up against the wall, and my husband sleeping on the outside. I was kind of afraid there.
 
 [02:13:54] Art Bell:  
 Sure.

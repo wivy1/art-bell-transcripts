@@ -3099,8 +3099,14 @@ If somebody rats on the mob or rats on somebody that would you know kill them fo
 [03:22:51] Caller 16:  
 There's a value.
 
-[03:22:56] Art Bell:  
-We lost. Must be a coincidence. We're losing all the important parts here. That's it. Yes. Now, now he's gone. That's it. Well, see now, that phone call. It depends on what you believe with regard to the government's ability to control things. He could have been just obviously passing into a poor cell site, or did you see enemy of the state? Ah, boy. East of the Rockies, you're on the air. Hello.
+[03:22:54] Art Bell:  
+Damn. Damn. We lost- Must be a coincidence. We're losing all the important parts here. That's it.
+
+[03:23:10] Caller 16:  
+Yes.
+
+[03:23:12] Art Bell:  
+Now, now he's gone. That's it. Well, see now, that phone call. It depends on what you believe with regard to the government's ability to control things. He could have been just obviously passing into a poor cell site, or did you see enemy of the state? Ah, boy. East of the Rockies, you're on the air. Hello.
 
 [03:23:45] Caller 17:  
 Hello, Art. Good morning.

@@ -4755,10 +4755,16 @@ And so you think somehow, somehow there's some connection to the whole Heaven's 
 I do believe, and that happened that occurred as you recall about a month after my appearance.
 
 [03:03:30] Art Bell:  
-I recall, yeah, I recall our show.
+I recall, yeah. Well, I recall all right.
 
-[03:03:31] Mel Waters:  
-And I don't want to hurt anybody's feelings.
+[03:03:32] Mel Waters:  
+The show, and I don't want to—
+
+[03:03:36] Art Bell:  
+Well—
+
+[03:03:36] Mel Waters:  
+I don't want to hurt anybody's feelings.
 
 [03:03:39] Art Bell:  
 Well, there's no way for people to get hold of you, is there? I mean, nothing that you can give out.

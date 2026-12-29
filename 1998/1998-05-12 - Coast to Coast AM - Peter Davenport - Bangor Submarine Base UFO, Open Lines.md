@@ -1739,7 +1739,7 @@ I'm not real happy about it, but hey. Hey. Anyway, what I'd like to do can I tal
 What, Wolf? Anything that's on your fanged? Yes. Go right ahead.
 
 [01:53:36] Caller 17 (Wolf):  
-Hey, I've listened. I've got a lither too.
+Hey, I've- listen, I've got a litter too.
 
 [01:53:38] Art Bell:  
 I'm sure you've heard it all.

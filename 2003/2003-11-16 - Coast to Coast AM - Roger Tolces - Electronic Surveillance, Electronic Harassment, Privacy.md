@@ -1842,10 +1842,22 @@ Yes. Good morning, Art. Good morning, Roger. Very interesting program.
 Oh yes.
 
 [02:19:24] Caller 10:  
-I'm reminded of Marshall McLuhan's late 1960 essay, "The Death of Privacy," with the advent of the automated banking machine, and how the technology has really accelerated this. My question is, I guess a very basic one. I had purchased a video camera detector at a very big electronics chain for under $50, and it's called a P3 unit. And where I live in New York,
+I'm reminded of Marshall McLuhan's late 1960 essay, "The Death of Privacy," with the advent of the automated banking machine, and how the technology has really accelerated this. My question is, I guess a very basic one. I had purchased a video camera detector at a very big electronics chain for under $50, and it's called a P3 unit. And where I live in New York-
+
+[02:19:52] Art Bell:  
+Well, let's be straight on-
+
+[02:19:52] Caller 10:  
+I use- Oh, I'm sorry.
 
 [02:19:54] Art Bell:  
-Let's be straight on what we mean. You went and bought something to detect the presence of one of these 2.4 gigahertz video cameras. Correct. Okay.
+Well, let's be straight on what we mean. You bou- went and bought something to detect the presence of one of these 2.4 gigahertz video cameras. Is that correct?
+
+[02:20:01] Caller 10:  
+Correct.
+
+[02:20:02] Art Bell:  
+Okay.
 
 [02:20:03] Caller 10:  
 And it's about the size of a Ronson butane lighter.

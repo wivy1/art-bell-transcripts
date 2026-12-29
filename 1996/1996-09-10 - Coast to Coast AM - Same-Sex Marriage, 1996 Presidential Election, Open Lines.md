@@ -892,10 +892,10 @@ Yes.
 That has a snowball's chance in Hades of winning the thing, and that Nader, although he's you know, and Harry Browne as well, who have tenable you know, legitimate. In some cases, way more legitimate than the two major candidates or the two more, you know, petrochemically backed, you know, signed, sealed, bought, and sold candidates. You know, you know, have to say, but you have to play the game for two months from now, and then we have to. It's not about the president, Art. It's about the state legislatures. It's about do we want to go forward, dividing people into these little ridiculous categories, and privatizing the prisons and the public schools, and making six flags over the earth, and you know the golden arches over the Grand Canyon, or do we want to figure out a way to become harmonious, to harmonize, to emphasize our cooperative spirit, and get ready, and get coalesced, and get together for the changes that your program knows and broadcasts to the world nightly are here and coming-the profound changes, the changes that we can't even conceive of in our day-to-day, self-absorbed "I have the highest standard of living in the world" and I really, in many cases, don't deserve it" lifestyle.
 
 [01:09:22] Art Bell:  
-Okay, well, I think I can admit to you and everybody else that I think I have a prejudice with regard to this issue that I don't have any good logic to back up, and in other words, I feel this way about the gay marriage issue, and yet I don't have any really good, solid arguments about why I feel this way. Okay, I'm
+Okay, well, I think I can admit to you and everybody else that I think I have a prejudice with regard to this issue that I don't have any good logic to back up, and in other words, I feel this way about the gay marriage issue, and yet I don't have any really good, solid arguments about why I feel this way.
 
-[01:09:41] Caller 13:  
-A gay man, Art, and think of what it must be like, first of all, to grow up this way, to grow up in this kind of paradigmic oppressed state where people are constantly running around saying you know gay men are promiscuous, gays are bad, gays are an evil influence on children. Think of how the 15-year-old in Nebraska fields feels right now. Who you know although it's better than it's ever been as we've explored as you know you said Clinton is much more responsive, and as I have said no president before has been at all responsive. So any improvement would be an improvement. Think of how that child feels when you're growing up in a world it's hard enough being you know you know you think you're the only one. There are no role models, no Hollywood actor although half of them are. Well even half of them are as queer as a three dollar bill. They won't walk out and say it because they won't work. So think of how it feels growing up and then on top of it all, society is saying to you, "We don't even think enough of you to let you find the most elusive, most beautiful, most lasting thing." And you, being a married man, know this in this world. Like the affection, the the not just the physical affection. I know you all think that we're all like promiscuous and jumping around from bed to bed. I don't.
+[01:09:40] Caller 13:  
+I'm a gay man, Art, and think of what it must be like, first of all, to grow up this way, to grow up in this kind of paradigmic oppressed state where people are constantly running around saying you know gay men are promiscuous, gays are bad, gays are an evil influence on children. Think of how the 15-year-old in Nebraska fields feels right now. Who you know although it's better than it's ever been as we've explored as you know you said Clinton is much more responsive, and as I have said no president before has been at all responsive. So any improvement would be an improvement. Think of how that child feels when you're growing up in a world it's hard enough being you know you know you think you're the only one. There are no role models, no Hollywood actor although half of them are. Well even half of them are as queer as a three dollar bill. They won't walk out and say it because they won't work. So think of how it feels growing up and then on top of it all, society is saying to you, "We don't even think enough of you to let you find the most elusive, most beautiful, most lasting thing." And you, being a married man, know this in this world. Like the affection, the the not just the physical affection. I know you all think that we're all like promiscuous and jumping around from bed to bed. I don't.
 
 [01:10:50] Art Bell:  
 Well, some some are, some are.
@@ -1087,16 +1087,28 @@ Well, on the all news station here in L.A. the big one, not the network.
 1070.
 
 [01:19:44] Caller 15:  
-No, no, that's the network.
+No.
+
+[01:19:44] Art Bell:  
+No?
+
+[01:19:44] Caller 15:  
+That's the network.
 
 [01:19:45] Art Bell:  
-Oh,
+Oh.
 
 [01:19:46] Caller 15:  
-I'm talking about KFWB. Oh, the big one. They did a exclusive on it before Perot's. Look, I
+I'm talking about KFWB.
+
+[01:19:47] Art Bell:  
+Oh.
+
+[01:19:48] Caller 15:  
+The big one. They did a exclusive on it before Perot's infomercial.
 
 [01:19:59] Art Bell:  
-Think yeah, I think this says it all. Hi, Art, Ross Perot, with his refusal to spend his own money, now his choice of little known economist Pat Choate as VP has managed to snatch political oblivion from the jaws of borderline viability. When I heard Pat Choate this afternoon, yesterday afternoon, excuse me, I couldn't believe it. I really could not believe it. Pat Choate, the harder sidekick of, almost a full year or more, wasn't it? And so they're going to be back with their main campaign thrust, obviously, as the giant sucking sound, which I don't believe is nearly so giant as it was in '92, and it wasn't even really giant then. So, I don't know. I don't think this campaign has been helped by the choice of Pat Choate, as far as I am concerned. Snatching political oblivion from the jaws of borderline viability. Borderline is generous in itself. All right, we will pause here, and when we come back, we will peruse once again the main news headlines, and we will talk about anything you want to talk about, because this is Coast to Coast AM.
+Look, I think, yeah, I think this says it all. Hi, Art, Ross Perot, with his refusal to spend his own money, now his choice of little known economist Pat Choate as VP has managed to snatch political oblivion from the jaws of borderline viability. When I heard Pat Choate this afternoon, yesterday afternoon, excuse me, I couldn't believe it. I really could not believe it. Pat Choate, the harder sidekick of, almost a full year or more, wasn't it? And so they're going to be back with their main campaign thrust, obviously, as the giant sucking sound, which I don't believe is nearly so giant as it was in '92, and it wasn't even really giant then. So, I don't know. I don't think this campaign has been helped by the choice of Pat Choate, as far as I am concerned. Snatching political oblivion from the jaws of borderline viability. Borderline is generous in itself. All right, we will pause here, and when we come back, we will peruse once again the main news headlines, and we will talk about anything you want to talk about, because this is Coast to Coast AM.
 
 [01:21:55] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -1156,10 +1168,10 @@ Oh, I appreciate that comment. Thank you.
 Okay,
 
 [01:33:51] Art Bell:  
-Thank you. Take care. Poor Bob Dole is not going to be allowed to use the Soul Man Dole Man song anymore. The Soul Man people are facing, or telling Bob Dole, he faces legal action if he continues to use that song. So they're probably not Republicans, I guess. So we can talk about whatever you wish. I'm having a terrible, terrible time talking about this gay marriage business. I got a fax from Sean, which is classic in Yucca Valley. It has to be a classic, he says. Hi, Art, Ross Perot, with his refusal to spend his own money, and now his choice of little-known economist Pat Choate as VP, has managed now to snatch political oblivion from the jaws of borderline viability. And I love that statement. The crop circle, which was said to be captured forming in nine seconds flat on videotape, is now on my web page in the form of a diagram of where the lights were, the crop circle itself, and all of the details on my web page now. In addition, the world or the shape of the world. You remember that thing I read that everybody loved so much. If there were a hundred people representing the world, that also is on my web page because so many people asked for it. So that too is there tonight, along with that newspaper article written by me, written by me. Ha ha! About me. You're going to love that. You've got to take a look at that. There is a new Courtney Brown website. The jump point to that for Thursday's show. You might want to take a look also on my web page. All of that is up there for you tonight, right now. It is `www.artbell.com`. Back to the phones west of the Rockies. You're on the air.
+Thank you. Take care. Poor Bob Dole is not going to be allowed to use the Soul Man Dole Man song anymore. The Soul Man people are facing, or telling Bob Dole, he faces legal action if he continues to use that song. So they're probably not Republicans, I guess. So we can talk about whatever you wish. I'm having a terrible, terrible time talking about this gay marriage business. I got a fax from Sean, which is classic in Yucca Valley. It has to be a classic, he says. Hi, Art, Ross Perot, with his refusal to spend his own money, and now his choice of little-known economist Pat Choate as VP, has managed now to snatch political oblivion from the jaws of borderline viability. And I love that statement. The crop circle, which was said to be captured forming in nine seconds flat on videotape, is now on my web page in the form of a diagram of where the lights were, the crop circle itself, and all of the details on my web page now. In addition, the world or the shape of the world. You remember that thing I read that everybody loved so much. If there were a hundred people representing the world, that also is on my web page because so many people asked for it. So that too is there tonight, along with that newspaper article written by me, written by me. Ha ha! About me. You're going to love that. You've got to take a look at that. There is a new Courtney Brown website. The jump point to that for Thursday's show. You might want to take a look also on my web page. All of that is up there for you tonight, right now. It is `www.artbell.com`. Back to the phones west of the Rockies. You're on the air. Hi.
 
 [01:36:05] Caller 17 (Italian Stallion):  
-Hi. Hi, Art Bell, the Italian Stallion.
+Hi, Art Bell, the Italian Stallion.
 
 [01:36:07] Art Bell:  
 Yes, sir.
@@ -1519,10 +1531,10 @@ You've got your radio on. You're going to have to turn that off.
 Okay.
 
 [02:12:31] Art Bell:  
-That's number one. Can't talk until you do it. I
+That's number one. Can't talk until you do it.
 
 [02:12:33] Caller 21:  
-Got it off.
+I got it off.
 
 [02:12:34] Art Bell:  
 All right, go ahead.
@@ -1618,10 +1630,10 @@ Okay, so my libido is as well. Okay, you nailed me there. But the point I want t
 It's just honest. I don't know if it's admirable.
 
 [02:19:10] Caller 23 (Perry):  
-Well, no, I think that kind of honesty is admirable, and I don't think a lot of people are capable of it. Personally, you know, I find it very difficult myself to be humble enough to admit when I have a prejudice. But well, if
+Well, no, I think that kind of honesty is admirable, and I don't think a lot of people are capable of it. Personally, you know, I find it very difficult myself to be humble enough to admit when I have a prejudice. But-
 
-[02:19:22] Art Bell:  
-You have a feeling that you can't support with any logic or reason or constitutional argument, then you're forced to say, obviously, I have a prejudice here, and and yet that's not enough to cause me to walk across a bridge and say I've changed my mind. It's enough to cause me to say I'll think about it. Can you hold through the break?
+[02:19:21] Art Bell:  
+Well, if you have a feeling that you can't support with any logic or reason or constitutional argument, then you're forced to say, obviously, I have a prejudice here, and and yet that's not enough to cause me to walk across a bridge and say I've changed my mind. It's enough to cause me to say I'll think about it. Can you hold through the break?
 
 [02:19:43] Caller 23 (Perry):  
 Sure, I can.

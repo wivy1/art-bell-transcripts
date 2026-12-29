@@ -1348,10 +1348,10 @@ That's fascinating. It doesn't exactly make sense to me. I would have thought wi
 He claimed that because the temperature was one degree higher than the average temperature over the last two decades on those same two days of the year, that that was absolute proof that the emissions from airplanes were causing global warming.
 
 [01:43:56] Art Bell:  
-Okay, well, well, thank you very much. Science, yeah, I've got it. All right, well, you know, they're causing something. They have to be causing something, even if they're not chemtrails, if they're contrails, even as contrails. If you looked at this photograph from above the southeast U.S., there's no way you could not conclude that a lot of sunlight that otherwise would have reached Earth was not reaching that part of the Earth. Now, does that have consequences? I don't know, but I would think so. Wildcard line, you're on the air.
+Okay, well, well, thank you very much. Science, yeah, I've got it. All right, well, you know, they're causing something. They have to be causing something, even if they're not chemtrails, if they're contrails, even as contrails. If you looked at this photograph from above the southeast U.S., there's no way you could not conclude that a lot of sunlight that otherwise would have reached Earth was not reaching that part of the Earth. Now, does that have consequences? I don't know, but I would think so. Wildcard line, you're on the air. Hi.
 
 [01:44:27] Caller 9 (Kalum):  
-Hi. Hi, Art. My name is Kalum. I'm calling from Manitoba on CJOB.
+Hi, Art. My name is Kalum. I'm calling from Manitoba on CJOB.
 
 [01:44:33] Art Bell:  
 Yes, sir.
@@ -2293,10 +2293,10 @@ That's it's urban legend, I think.
 Is that an urban legend? And so when this guy sleeps with his girlfriend, he finds that hell really did freeze over.
 
 [02:24:15] Art Bell:  
-Yeah, I appreciate it. Thank you. It's getting difficult, isn't it, on the internet to separate urban legend from fact? Very difficult. East of the Rockies, you're on the air.
+Yeah, I appreciate it. Thank you. It's getting difficult, isn't it, on the internet to separate urban legend from fact? Very difficult. East of the Rockies, you're on the air. Hello.
 
 [02:24:29] Caller 25:  
-Hello. Hello.
+Hello.
 
 [02:24:31] Art Bell:  
 Hi.

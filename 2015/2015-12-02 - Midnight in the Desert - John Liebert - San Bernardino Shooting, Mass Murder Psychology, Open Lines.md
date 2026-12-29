@@ -1589,7 +1589,13 @@ It's okay. It's an honor to talk to you. I have an opinion about what to do abou
 Oh yes,
 
 [02:13:45] Caller 16:  
-Beheading Christians and then just killing Americans, you know, in different countries, tourists, that type thing. I think we need to get with the people that are with America. The other countries are allies, and maybe close all of our borders just temporarily, and get together and go over here and put boots to asses like we would have back, you know, in the '70s, sixties, and '70s, and just try to eradicate it because it's a disease. These Muslim extremists. That's just my opinion, and people may, everybody may not agree with that.
+Beheading Christians and then just killing Americans, you know, in different countries, tourists, that type thing. I think we need to get with the people that are with America. The other countries are allies, and maybe close all of our borders just temporarily, and get together and go over here and put boots to asses like we would have back, you know, in the '70s, sixties, and '70s, and just try to eradicate it because it's a disease.
+
+[02:14:19] Art Bell:  
+Okay.
+
+[02:14:19] Caller 16:  
+These Muslim extremists. That's just my opinion, and people may, everybody may not agree with that.
 
 [02:14:26] Art Bell:  
 Well, everybody may not, but that's what we're here for-to let you voice it.

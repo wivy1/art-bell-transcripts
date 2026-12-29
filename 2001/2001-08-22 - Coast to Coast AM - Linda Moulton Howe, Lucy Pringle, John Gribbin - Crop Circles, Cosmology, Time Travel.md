@@ -963,7 +963,13 @@ Yes. Might I pose a question?
 Certainly.
 
 [02:00:10] Art Bell:  
-Since you thought that it looks like a bug spatter, I believe you said... Mm-hmm. How were you to able... how were you able to understand what it was that we're all talking about?
+Since you thought that it looks like a bug spatter, I believe you said...
+
+[02:00:17] Caller 3 (Judge Cal):  
+Mm-hmm.
+
+[02:00:17] Art Bell:  
+How were you to able... how were you able to understand what it was that we're all talking about?
 
 [02:00:24] Caller 3 (Judge Cal):  
 What do you mean?
@@ -2190,10 +2196,10 @@ Go ahead.
 What do you suppose that means?
 
 [02:57:14] Caller 21:  
-The crop circle, the new one with it looking
+The crop circle? The new one with it looking at the face?
 
-[02:57:18] Art Bell:  
-At the face. Yes, yes.
+[02:57:17] Art Bell:  
+Yes, yes, yes.
 
 [02:57:20] Caller 21:  
 I think it means we're probably going to be getting some visitors. Not sure whether they'll be the returning Atlanteans or maybe someone from another alien civilization.
@@ -2670,13 +2676,7 @@ Yeah, yeah, she didn't want me to go, and my buddy that was with me, he didn't w
 And you wouldn't have been making this call, right?
 
 [03:17:41] Caller 26:  
-And I probably not.
-
-[03:17:42] Art Bell:  
-Not in
-
-[03:17:43] Caller 26:  
-This manner of voice, anyway.
+And I probably not. Not in this manner of voice, anyway.
 
 [03:17:44] Art Bell:  
 That's right. All right, sir. Thank you very much. I appreciate the call. Oil derrick in the sky. What do you think people are going to say about this face? Other than what we've been hearing tonight? I mean, we've been getting a little sample of some pretty freaked out people, but what do you think people are going to say in general as this news breaks? Wildcard line, you're on the air. Hello.
@@ -3170,17 +3170,8 @@ Yeah.
 [03:34:03] Caller 34:  
 I was in. I'm in transit. I couldn't get. I don't have. I'm not by my computer now.
 
-[03:34:07] Art Bell:  
-No,
-
 [03:34:07] Caller 34:  
-I'll get it tomorrow.
-
-[03:34:08] Art Bell:  
-Don't worry. It looks
-
-[03:34:10] Caller 34:  
-Like a lion's face. I'm going to fall off my chair.
+No, I'll get it tomorrow. Don't worry. If it looks like a lion's face, I'm going to fall off my chair.
 
 [03:34:12] Art Bell:  
 Well, let's put it this way: it has definite feline characteristics to it.

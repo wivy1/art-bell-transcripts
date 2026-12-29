@@ -338,7 +338,13 @@ Hello, this is Tyler calling from Reno, Nevada.
 How you doing, Tyler?
 
 [00:33:08] Caller 5 (Tyler):  
-Good. Quick question for you. Sure. I'm a huge fan of your show. And up until recently, I've been a huge fan of the X-Files. But I've been noticing that they've sort of been having some difficulty with the writing on the show lately. So very quickly, I was wondering: Have you been approached to be a consultant for paranormal and conspiracy style stories for that show? Number one, and the second question is: I understand you had a interview with Chris Carter a while back, which is legendary. I've never heard it. Is there any chance that that might get rebroadcast sometime in the future?
+Good. Quick question for you.
+
+[00:33:09] Art Bell:  
+Sure.
+
+[00:33:09] Caller 5 (Tyler):  
+I'm a big fan of- I'm a huge fan of your show. And up until recently, I've been a huge fan of the X-Files. But I've been noticing that they've sort of been having some difficulty with the writing on the show lately. So very quickly, I was wondering: Have you been approached to be a consultant for paranormal and conspiracy style stories for that show? Number one, and the second question is: I understand you had a interview with Chris Carter a while back, which is legendary. I've never heard it. Is there any chance that that might get rebroadcast sometime in the future?
 
 [00:33:43] Art Bell:  
 Ah, there's always a chance, sure. Yeah, that was good interview. That was a lot of fun. Sure, I'll see what I can do about that. With respect to your first question, no. Well, we did talk. I did talk to Chris a little bit about the X-Files, but I don't. You know, I'm not doing television. I have been approached is the wrong word. I have been besieged by people wanting me to do television shows. You know, big networks, and I won't even name them here. Big networks. And I've thought really long and hard. Believe me, I've thought long and hard about it, and I don't want to do it. The formats that are offered, even in for television. What's a long form format? You know, an hour. It's not enough. It's not enough to do what I do. What I do is well, I don't know what I do. Is whatever I do here on the radio and television just is not suited. It's built into these little segments. It's rehearsed, and even if you have a live show, you know it's pretty well planned out ahead exactly what's going to happen. I can't handle that. I want the unexpected, the unknown, and so I've turned down television many, many, many, many times, and they just cannot understand it. It seems like the more you say no, the more they come after you. But I'm just not going to do it. I've really thought hard about this. This is my medium, this long-form radio stuff, where you can really get your teeth into something, and television just doesn't allow that. You know, they need the visuals, they need a lot of things, and they just can't afford the luxury of sitting back sometimes and just contemplating a subject for a long time. That's not TV. You know, TV's minute by minute. West of the Rockies, you're on the air. Hello.
@@ -1316,13 +1322,13 @@ Regardless if it's true or not, I know that's the image that's going to be etche
 I know. So you're saying there's really no Hannibal Lecter within you, not of hacking.
 
 [02:02:35] Kevin Mitnick:  
-No, no, I would actually character characterize myself as you know a pretty nice guy and the
+No, no, I would actually character characterize myself as you know a pretty nice guy and-
 
 [02:02:42] Art Bell:  
-Mother Teresa of hacking.
+The Mother Teresa of hacking. Something in between there.
 
-[02:02:44] Kevin Mitnick:  
-Something in between there. Well, I would characterize myself as definitely a non-malicious fellow. I was more mischievous. I love pulling pranks and in fact when I was a kid we figured out how we can intercept directory assistance? So when customers of the phone company would call directory assistance for Rhode Island, we would get some of the spillage. So when at a certain time we were able to intercept calls, so when they would come into us, we'd go, you know, what city? And the customer go, Providence, and we'd say, okay, the name, and they'd give us the name, and we'd say, okay, that number is five five five three one half two seven. What five five five three one half two seven? How do I dial a half? Well, don't you have that new phone with a half on it?
+[02:02:47] Kevin Mitnick:  
+Well, I would characterize myself as definitely a non-malicious fellow. I was more mischievous. I love pulling pranks and in fact when I was a kid we figured out how we can intercept directory assistance? So when customers of the phone company would call directory assistance for Rhode Island, we would get some of the spillage. So when at a certain time we were able to intercept calls, so when they would come into us, we'd go, you know, what city? And the customer go, Providence, and we'd say, okay, the name, and they'd give us the name, and we'd say, okay, that number is five five five three one half two seven. What five five five three one half two seven? How do I dial a half? Well, don't you have that new phone with a half on it?
 
 [02:03:35] Art Bell:  
 And then I suppose they'd turn around, call the phone company, and ask for the-
@@ -1361,7 +1367,13 @@ Yeah, but that is a universe within a universe,
 A dimension.
 
 [02:05:00] Art Bell:  
-Yeah, that's one way to think about it. Hold it right there, Kevin. We'll come back and take. You mind taking calls? No, good. Hold it right there. Kevin Mitnick is my guest. I'm Art Bell from the High Desert. This, oh my, this is Coast to Coast AM in the nighttime.
+Yeah, that's one way to think about it. Hold it right there, Kevin. We'll come back and take- You mind taking calls?
+
+[02:05:07] Kevin Mitnick:  
+No.
+
+[02:05:07] Art Bell:  
+Good. Hold it right there. Kevin Mitnick is my guest. I'm Art Bell from the High Desert. This, oh my, this is Coast to Coast AM in the nighttime.
 
 [02:06:02] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1463,10 +1475,22 @@ You do.
 Yes.
 
 [02:10:28] Art Bell:  
-How the hell did you get? Well, I don't want to know. Oh my God! Oh, she got it. She got it.
+How the hell did you get- Well, I don't want to know.
 
-[02:10:33] Kevin Mitnick:  
-All right. Ask her to tell you what number was on there.
+[02:10:30] Unknown Speaker 2:  
+Tell him I got it.
+
+[02:10:31] Art Bell:  
+Oh, she got it.
+
+[02:10:32] Kevin Mitnick:  
+She got it.
+
+[02:10:33] Art Bell:  
+All right.
+
+[02:10:34] Kevin Mitnick:  
+Ask her to tell you what number was on there.
 
 [02:10:36] Art Bell:  
 I've got the number on here. I'm looking at it right now.
@@ -1871,10 +1895,10 @@ Nanotechnology?
 To the degree of self-awareness, that might be a little more than just a basic artificial intelligence. To the point of self-awareness is what he's asking.
 
 [02:29:50] Kevin Mitnick:  
-Do I think it's possible?
+Do I think it's possible, or-
 
 [02:29:51] Art Bell:  
-Or yep, that's the question.
+Yep. Yep, that's the question.
 
 [02:29:54] Kevin Mitnick:  
 Kind of. Really, never gave much thought to it. Yeah, I don't know how to answer that question. Do I? Do I think it's possible in the future that that technology will advance where it could be self-aware? I if I were to make a bet on it, I would bet yes. But it I'm just going on a guess. I'm just making a guesstimate.

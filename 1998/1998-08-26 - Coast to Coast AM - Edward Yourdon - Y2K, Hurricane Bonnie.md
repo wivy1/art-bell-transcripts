@@ -521,7 +521,7 @@ Do the mainframes run? Give people a sense. I mean, what do the mainframes and t
 Well, the mainframes are in the large Fortune 500 kinds of organizations: the banks, the insurance companies, the government agencies, and the power companies. You know, the local power company that has to print a million bills a month is going to have a big fat mainframe. So it's the phone company. So those are the ones that are dealing with the that have the oldest software because they've been printing phone bills for the last 30 or 40 years, as opposed to Silicon Valley. They've got a whole lot of sexy stuff, but they've only been around for two or three years.
 
 [01:03:03] Art Bell:  
-If Ed's projections are correct, this calls for a social comment which you have to make. What's your best guess where this event will find its place in human history?
+If Ed's projections are correct, this calls for a social comment which you don't have to make. What's your best guess where this event will find its place in human history?
 
 [01:03:13] Edward Yourdon:  
 Well, I hope that it's no worse than the Great Depression. Frankly, if you listen to the worst kinds of scenarios from the Gary North, it could be like the Black Plague. You know, civilization continued on, but it was a pretty bad period of time.
@@ -812,7 +812,19 @@ Generally speaking, Latin America and Africa are sound asleep. And generally spe
 Nobody in charge. Wow.
 
 [01:28:18] Edward Yourdon:  
-Now the third world countries are an interesting combination of good news and bad news. The good news is that most of the computers are concentrated in the hands of government. The government runs the phone company and the airlines and the banks and so on. So at least you know where all the computers are, as compared to the U.S., where it's everywhere. We don't even know where half the computers are. The bad news, unfortunately, is the governments generally are you know bureaucratic and slow and don't have enough money and so on. The good news is that the third world countries don't have as many computers as we do, but the bad news is that it's all older computers, much more vulnerable to year 2000 problems. If we just go down the list, I think we're going to have some serious disruptions in the case of raw materials that a lot of our manufacturing companies depend on from Africa and South America. Of course, whether it's mining materials or you know bananas or coffee beans, and the possible vulnerabilities in terms of global banking and global telecommunications, and so on, is actually pretty scary to think about. Even if we get all 11,000 of our banks working, if the Japanese banks aren't ready, if the German banks aren't ready, and so on, there are going to be some very serious consequences.
+Now the third world countries are an interesting combination of good news and bad news. The good news is that most of the computers are concentrated in the hands of government. The government runs the phone company and the airlines and the banks and so on. So at least you know where all the computers are, as compared to the U.S., where it's everywhere. We don't even know where half the computers are. The bad news, unfortunately, is the governments generally are you know bureaucratic and slow and don't have enough money and so on. The good news is that the third world countries don't have as many computers as we do, but the bad news is that it's all older computers, much more vulnerable to year 2000 problems. If we just go down the list, I think we're going to have some serious disruptions in the case of raw materials that a lot of our manufacturing companies depend on
+
+[01:29:05] Art Bell:  
+Of course.
+
+[01:29:05] Edward Yourdon:  
+From Africa and South America.
+
+[01:29:07] Art Bell:  
+Of course.
+
+[01:29:08] Edward Yourdon:  
+Whether it's mining materials or you know bananas or coffee beans, and the possible vulnerabilities in terms of global banking and global telecommunications, and so on, is actually pretty scary to think about. Even if we get all 11,000 of our banks working, if the Japanese banks aren't ready, if the German banks aren't ready, and so on, there are going to be some very serious consequences.
 
 [01:29:31] Art Bell:  
 The Japanese hold an awful lot of our bonds.

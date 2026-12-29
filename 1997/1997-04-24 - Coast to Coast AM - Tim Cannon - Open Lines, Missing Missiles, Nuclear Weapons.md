@@ -1681,7 +1681,13 @@ Yes, and that he said that he was going to go in hiding until the year 2001.
 Well, they weren't that much in hiding. I had them on the show.
 
 [01:15:12] Caller 24 (Ann):  
-No, no, no. I meant around 1997, if I'm not mistaken, when Seattle had them. I think on Channel Five, they carried it for a while. A special about four years ago.
+No, no, no. I meant around 1997, if I'm not mistaken, when Seattle had them. I think on Channel Five,
+
+[01:15:19] Art Bell:  
+Hmm.
+
+[01:15:19] Caller 24 (Ann):  
+They carried it for a while. A special about four years ago.
 
 [01:15:23] Art Bell:  
 It was a very, very strange story indeed, and worthy of an interview. It was very interesting. I interviewed the fellows. A wildcard line. You're on the air. Hello.
@@ -2927,7 +2933,13 @@ Well, it depends on whether you believe it was real or not. It sounded pretty re
 You haven't heard anything about it.
 
 [01:55:18] Art Bell:  
-Or he's 32 levels underneath Area 51, with lots of needles and tubes and bottles hanging over him, and they're sweating him. I mean, really what I'm saying is, who knows?
+Or he's 32 levels underneath Area 51, with lots of needles and tubes and bottles hanging over him, and they're sweating him.
+
+[01:55:33] Caller 38 (Kenny):  
+Hmm.
+
+[01:55:34] Art Bell:  
+I mean, really what I'm saying is, who knows?
 
 [01:55:37] Caller 38 (Kenny):  
 I just thought maybe-

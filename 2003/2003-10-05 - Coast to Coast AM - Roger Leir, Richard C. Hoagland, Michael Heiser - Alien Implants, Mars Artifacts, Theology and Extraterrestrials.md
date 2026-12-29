@@ -725,13 +725,19 @@ Well, all right. When the 2001 image came out a couple years ago, the famous ful
 Right?
 
 [00:53:27] Richard C. Hoagland:  
-You and I had such. By the way, Art, you know, I've been listening to you for years. I have known you for even more years. I'm not the only guy that you really argue with. Normally, that's
+You and I had such. By the way, Art, you know, I've been listening to you for years. I have known you for even more years. I'm about the only guy that you really argue with. Normally your guests-
 
 [00:53:38] Art Bell:  
-Not true. That's not true.
+That's not true. That's not true.
 
 [00:53:40] Richard C. Hoagland:  
-Now, come on. That's not true. You give a lot of your guests a chance to just lay out their story, but you and I, either consciously or unconsciously, have decided that it's much more interesting if we really confront those things we don't agree with.
+Now, come on.
+
+[00:53:41] Art Bell:  
+That's not true.
+
+[00:53:41] Richard C. Hoagland:  
+You give a lot of your guests a chance to just lay out their story, but you and I, either consciously or unconsciously, have decided that it's much more interesting if we really confront those things we don't agree with.
 
 [00:53:55] Art Bell:  
 Maybe it's just that you're fun to argue with.

@@ -656,16 +656,22 @@ And as it fuses, it propagates all kinds of electromagnetic spectrum plus helium
 So, in other words, to have, are we sure that with helium-3 available in quite large quantity, I guess on the moon, that we will come up with a practical fusion reactor to produce energy here on Earth? How locked down a deal is that?
 
 [01:02:39] Charles Proser:  
-Well, it's still you know it's still in the research stages. But I was at the university. I saw a room temperature reaction vessel, which was as big as a large beach ball, and there was two grids inside of this thing. There was helium plasma accelerated from the outside of the sphere into the middle, so that it would hit one coming from the other side. When the two hit, that's a fusion reaction. They're getting milliwatts out of it. Milliwatts, milliwatts.
+Well, it's still you know it's still in the research stages. But I was at the university. I saw a room temperature reaction vessel, which was as big as a large beach ball, and there was two grids inside of this thing. There was helium plasma accelerated from the outside of the sphere into the middle, so that it would hit one coming from the other side. When the two hit, that's a fusion reaction. They're getting milliwatts out of it.
 
-[01:03:15] Art Bell:  
-Very tiny amount.
+[01:03:12] Art Bell:  
+Milliwatts.
+
+[01:03:13] Charles Proser:  
+Milliwatts.
+
+[01:03:14] Art Bell:  
+That's a very tiny amount of power.
 
 [01:03:16] Charles Proser:  
 Very, very tiny.
 
 [01:03:17] Art Bell:  
-But are you talking about a cold fusion reaction now or a
+But are you talking about a cold fusion reaction now or a hot-
 
 [01:03:21] Charles Proser:  
 Cold in the sense that it's not a tokamak?
@@ -1007,7 +1013,13 @@ So then we'd do something. That's how we operate.
 Right.
 
 [01:26:48] Art Bell:  
-So let's say we devoted a Manhattan-style project mentality to this. Mm-hmm. How quick could we do it?
+So let's say we devoted a Manhattan-style project mentality to this.
+
+[01:26:53] Charles Proser:  
+Mm-hmm.
+
+[01:26:55] Art Bell:  
+How quick could we do it?
 
 [01:26:58] Charles Proser:  
 The moon or the space elevator?
@@ -1100,7 +1112,13 @@ I don't know. It would take 62,000 divided by two or three days, but-
 Well, somebody will do the math for us.
 
 [01:30:44] Charles Proser:  
-Somebody will do the math. You should have Brad Edwards on, and he can give you all the exotic details. I'm just a filmmaker here. I failed chemistry in tenth grade.
+Somebody will do the math.
+
+[01:30:45] Art Bell:  
+That's a very interesting question.
+
+[01:30:46] Charles Proser:  
+You should have Brad Edwards on, and he can give you all the exotic details. I'm just a filmmaker here. I failed chemistry in tenth grade.
 
 [01:30:54] Art Bell:  
 I understand. Somebody will do the math for us. It'd be interesting to know how long it would take you to get from Earth to geosync point. Right. But you'd be traveling at a pretty good clip, but not one that you couldn't stand.

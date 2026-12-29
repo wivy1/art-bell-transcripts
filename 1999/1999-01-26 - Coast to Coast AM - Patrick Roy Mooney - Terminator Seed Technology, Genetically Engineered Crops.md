@@ -873,7 +873,7 @@ Exactly.
 That's it, huh?
 
 [01:20:22] Patrick Roy Mooney:  
-That's it. I mean, it's a kind of technology that just doesn't give us any benefits. It does just activate the greed gene, as we said, in the companies. And why go that way?
+That's it. I mean, it's a kind of technology that just doesn't give us any benefits. It does just activate the greed gene, as you said, in the companies. And why go that way?
 
 [01:20:38] Art Bell:  
 How can you get something like this stopped?

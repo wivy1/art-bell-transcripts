@@ -573,7 +573,7 @@ No. Turns out they were. They were their government security agents. They first 
 Right.
 
 [01:17:14] Budd Hopkins:  
-And ultimately they admitted that there was a third person in the car with him, and he was this important political figure, who incidentally I have had an interview with him, in the presence of another person, a reporter.
+And ultimately they admitted that there was a third person in the car with them, and he was this important political figure, who incidentally I have had an interview with him, in the presence of another person, a reporter.
 
 [01:17:28] Art Bell:  
 And is it a name we would know?

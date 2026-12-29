@@ -2406,8 +2406,17 @@ Well, it may have been. I don't recall. I wish I had listened closer. He said th
 [02:20:00] Art Bell:  
 All right, thank you. I generally don't have viewers; I have listeners. Some of them stare blankly at the grill on the radio, but mostly I have listeners. Now, everybody knows that guys who have designed carburetors that get a million miles to a gallon, guys who design cars that run on water or air, are all systematically tortured to death in the patent rooms of the large oil companies, they're strapped into chairs. Bamboo is shoved up their fingernails, and so forth and so on. And then, if that doesn't work, they try actual torture. And that's you know how it goes. So,
 
-[02:20:44] Caller 38 (Leon):  
-Hi. Hi, Art. Yes. Yeah, this is Leon from Eugene.
+[02:20:43] Art Bell:  
+First-time caller line, you're on the air. Hi.
+
+[02:20:46] Caller 38 (Leon):  
+Hi, Art.
+
+[02:20:47] Art Bell:  
+Yes.
+
+[02:20:47] Caller 38 (Leon):  
+Yeah, this is Leon from Eugene.
 
 [02:20:49] Art Bell:  
 Eugene, Oregon. Yes, sir.
@@ -2728,7 +2737,7 @@ Because, in my opinion, they're just terrorists.
 All right. Well, thanks. I, I, that plays right into the hands. See, all we need is a bunch of tanks to show up and military and flatten the places. He said, and that is going to be the beginning of a civil war, and that's exactly what they're concerned with, and I don't blame them. What to do? Oh, what to do with the Freemen? It's got to be handled, and soon, or the wrong message is going to go out to those who would copy what the Freemen are doing, but it can't be a military kind of assault, or it's just going to feed the people that are ready to start, you know what, anyway. So I'm glad I'm not the person making that decision. East of the Rockies, you're on the air. Good morning.
 
 [02:40:11] Caller 43 (God):  
-Good morning, Art. This is this is God, and I've got a little message for you. Because I'm God, I ask you to help me with the Freemen problem. Just a second, we turn the radio down.
+Good morning, Art. This is this is God, and I've got a little message for you. Because I'm God, I ask you to help me with the Freemen problem. Just a second, let me turn the radio down.
 
 [02:40:27] Art Bell:  
 See, even God doesn't turn down his radio.

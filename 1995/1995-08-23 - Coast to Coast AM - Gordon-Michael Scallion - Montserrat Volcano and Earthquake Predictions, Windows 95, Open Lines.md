@@ -327,13 +327,25 @@ All right, I guess, ask and ye shall receive. On our first-time caller line, act
 Hi, I'm okay.
 
 [00:48:56] Art Bell:  
-Where are you? Turn your radio off. That's number one. Where are you?
+Where are you? Turn your radio off.
+
+[00:48:59] Caller 7:  
+Okay.
+
+[00:48:59] Art Bell:  
+That's number one. Where are you?
 
 [00:49:01] Caller 7:  
 I'm in St. Thomas, Virgin Islands.
 
 [00:49:03] Art Bell:  
-St. Thomas. Uh huh. All right. Well, we're hearing a lot of interesting things right now about Montserrat.
+St. Thomas.
+
+[00:49:04] Caller 7:  
+Uh-huh.
+
+[00:49:05] Art Bell:  
+All right. Well, we're hearing a lot of interesting things right now about Montserrat.
 
 [00:49:09] Caller 7:  
 Right.
@@ -2095,7 +2107,13 @@ God, that's great. And let me add to it. As long as we're going to do that, then
 Yeah.
 
 [02:44:16] Art Bell:  
-In many counties here. Uh huh. So why not have the government go into prostitution too? I mean, there's really no difference, and they could, you know, you know, the government's cut from prostitutes. That'd be big.
+In many counties here.
+
+[02:44:18] Caller 34 (Robert):  
+Mm-hmm.
+
+[02:44:19] Art Bell:  
+So why not have the government go into prostitution too? I mean, there's really no difference, and they could, you know, you know, the government's cut from prostitutes. That'd be big.
 
 [02:44:31] Caller 34 (Robert):  
 Yeah.

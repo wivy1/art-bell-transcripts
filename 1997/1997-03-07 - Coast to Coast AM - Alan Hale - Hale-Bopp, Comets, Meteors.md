@@ -1774,10 +1774,22 @@ I don't know.
 Okay.
 
 [01:54:25] Alan Hale:  
-That's a good question. Okay. I've never really investigated it.
+That's a good question.
+
+[01:54:26] Caller 6 (Jack):  
+Okay.
+
+[01:54:26] Alan Hale:  
+I've never really investigated it.
 
 [01:54:28] Caller 6 (Jack):  
-Okay. Well, the one thing I did want to ask you, though, is only had one question for you. My mother, she's long dead now, but she was when she was a little girl, I guess it was back in oh, I don't know, somewhere between 1908 and 1915, she remembers seeing Halley's Comet. Mm-hmm. I guess I'm about right on the dates because she was hearsay for me, and she said it was phenomenal back then. Would you agree with that, or would you say that is anything like this Hale-Bopp comet?
+Okay. Well, the one thing I did want to ask you, though, is only had one question for you. My mother, she's long dead now, but she was when she was a little girl, I guess it was back in oh, I don't know, somewhere between 1908 and 1915, she remembers seeing Halley's Comet.
+
+[01:54:43] Alan Hale:  
+Mm-hmm.
+
+[01:54:43] Caller 6 (Jack):  
+I guess I'm about right on the dates because she was hearsay for me, and she said it was phenomenal back then. Would you agree with that, or would you say that is anything like this Hale-Bopp comet?
 
 [01:54:56] Art Bell:  
 Yeah, that's a fair, fair question. A comparison between Halley's then and Hale-Bopp now.
@@ -2212,10 +2224,10 @@ No, sir.
 It was about 8:30, 8:31.
 
 [02:26:39] Art Bell:  
-Well, that's about the right time. But then I
+Well, that's about the right time. But no.
 
 [02:26:40] Caller 13:  
-Heard some heterodyning, like it was sort of on there. But whoever was tuning the transmitter was going a little up or a little down.
+And then I heard some heterodyning, like it was sort of on there. But whoever was tuning the transmitter was going a little up or a little down.
 
 [02:26:49] Art Bell:  
 Well, you know, somebody of your radio expertise, I would have expected that you would have recorded it. What's the matter with you?

@@ -1851,7 +1851,7 @@ Let me say lastly on this base closing thing, if it was up to you know, if it we
 Sure, you would.
 
 [02:48:17] Caller 25 (Charlie Liberal):  
-Yes, I think other than farm subsidies, it may be corporate welfare. I think military-industrial complex, now that you mentioned it, is one of the biggest welfare programs.
+Yes, I think other than farm subsidies, it may be corporate welfare. I think military-industrial complex, now that you mentioned it, is one of the biggest welfare programs in the United States.
 
 [02:48:30] Art Bell:  
 So tell me, Charlie, now the president is in a bit of a pickle here, and what do you think he ought to do? Should he go and close it, and just the consequences in California be damned?

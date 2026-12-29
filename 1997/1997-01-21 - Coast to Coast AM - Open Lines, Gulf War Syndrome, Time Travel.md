@@ -507,7 +507,7 @@ Why Cats Paint.
 Oh, absolutely yes.
 
 [00:29:52] Caller 11 (Joe B):  
-Oh, good.
+Oh, good. Isn't that wild?
 
 [00:29:53] Art Bell:  
 Your cat calendar is on our wall.
@@ -726,7 +726,13 @@ Hello.
 Hey, I used to listen to you when you were on Brand X, which was KDWN.
 
 [00:33:37] Art Bell:  
-Oh yes, uh huh. KDWN.
+Oh yes, uh huh.
+
+[00:33:38] Caller 13:  
+I used to call-
+
+[00:33:38] Art Bell:  
+KDWN.
 
 [00:33:39] Caller 13:  
 I used to call in from Fortuna.
@@ -3618,16 +3624,28 @@ Well, then why-
 If remote viewing had been the case-
 
 [02:25:23] Art Bell:  
-Then why don't you call this program before an earthquake and tell us so we can verify? I-
+Then why don't you call this program before an earthquake and tell us so we can verify?
 
 [02:25:28] Caller 52 (Kyle):  
-Because
+I- because, because what good would it do? The chain of command-
 
-[02:25:29] Art Bell:  
-Because
+[02:25:31] Art Bell:  
+Well, it'd do a lot of good.
 
-[02:25:29] Caller 52 (Kyle):  
-What good would it do? The chain of command that goes on quake prediction would be not to alarm the public.
+[02:25:32] Caller 52 (Kyle):  
+The chain of command that goes on-
+
+[02:25:34] Art Bell:  
+Sir.
+
+[02:25:34] Caller 52 (Kyle):  
+Quake prediction-
+
+[02:25:35] Art Bell:  
+Sir.
+
+[02:25:35] Caller 52 (Kyle):  
+Would be, would be not to alarm the public, but-
 
 [02:25:38] Art Bell:  
 Sir,
@@ -4416,10 +4434,10 @@ You are?
 Yes. I'm going to be subjecting people like you to slavery, detention camps.
 
 [02:52:59] Caller 62:  
-No, I
+No, I believe nothing of the sort.
 
 [02:52:59] Art Bell:  
-Believe not. If you don't cooperate, if you don't cooperate, then we are going to reeducate you, and if we can't reeducate you, then we're going to put you in chambers and liquidate you.
+If you don't cooperate, if you don't cooperate, then we are going to reeducate you, and if we can't reeducate you, then we're going to put you in chambers and liquidate you.
 
 [02:53:09] Caller 62:  
 No, you're reenforcing.

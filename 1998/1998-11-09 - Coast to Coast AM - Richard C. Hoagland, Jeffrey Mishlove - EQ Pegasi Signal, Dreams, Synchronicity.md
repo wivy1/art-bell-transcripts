@@ -234,7 +234,19 @@ Then there should be some evidence of this in that last communiqué, the one tha
 Yes.
 
 [00:16:47] Richard C. Hoagland:  
-Well, I have actually now done about half of it, and it is a code. It is. The next night or so, I will have it finished. We'll put it on the web, and then we'll go through it.
+Well, I have actually now done about half of it, and it is a code.
+
+[00:16:53] Art Bell:  
+It is a-
+
+[00:16:53] Richard C. Hoagland:  
+And in the next
+
+[00:16:54] Art Bell:  
+It's a code. You-
+
+[00:16:54] Richard C. Hoagland:  
+night or so, I will have it finished. We'll put it on the web, and then we'll go through it.
 
 [00:16:57] Art Bell:  
 You mean that the letter from the hoaxer-

@@ -1304,7 +1304,13 @@ Unless you're going forward, of course. Actually, you don't have to be going tha
 Oh yes, we do. Oh yes, we do. So but still, the question hangs. If you had to do it, are you fairly confident that the Skycar would fly?
 
 [02:08:57] Paul Moller:  
-Oh, we know it'll fly, and we've and we feel very comfortable that it'll fly safely even with a fader, which is the critical part of this device. We've set it up so that there's no single component in this vehicle that could fail that would bring down the entire aircraft. Whereas if you think of a helicopter today and you've seen the number of parts that are going around and everything, you can lose one nut or one bolt in a number of places in that vehicle and you've lost the vehicle.
+Oh, we know it'll fly, and we've and we feel very comfortable that it'll fly safely even with a fader, which is the critical part of this device. We've set it up so that there's no single component in this vehicle that could fail that would bring down the entire aircraft. Whereas if you think of a helicopter today and you've seen the number of parts that are going around and everything.
+
+[02:09:17] Art Bell:  
+Oh yes.
+
+[02:09:18] Paul Moller:  
+You can lose one nut or one bolt in a number of places in that vehicle and you've lost the vehicle.
 
 [02:09:23] Art Bell:  
 Yeah, I know we've had recent tragedies here, Doctor. Have you considered the implications of increasing the rolls of the Mile High Club so far as to make the whole thing meaningless? Hold on, we're at the top of the hour. When we come back, we'll take phone calls for Doctor Paul Moller. I'm Art Bell.

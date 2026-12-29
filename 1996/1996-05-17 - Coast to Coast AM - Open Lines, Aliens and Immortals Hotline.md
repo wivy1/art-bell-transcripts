@@ -259,19 +259,25 @@ Right.
 Okay. Well, I'm just saying maybe we missed that one element.
 
 [00:30:18] Art Bell:  
-Oh, it's. Oh, yeah. Sure. Yes, sir. It's. Thank you. It's possible. Yes, of course. That Earth's creation did not contain all the elements of creation. Oh, yes, that's entirely possible. I'm just saying that as a general rule, if you follow the theory of the Big Bang, then generally you're going to find the same main elements, planet to planet, system to system. That's all. That's probably a good working hypothesis until somebody shows us it is wrong. West of the Rockies, you're on the air.
+Oh, it's. Oh, yeah. Sure. Yes, sir. It's. Thank you. It's possible. Yes, of course. That Earth's creation did not contain all the elements of creation. Oh, yes, that's entirely possible. I'm just saying that as a general rule, if you follow the theory of the Big Bang, then generally you're going to find the same main elements, planet to planet, system to system. That's all. That's probably a good working hypothesis until somebody shows us it is wrong. West of the Rockies, you're on the air. Hi.
 
 [00:30:56] Caller 4:  
-Hi. Hello. Hello. Hello. Let me turn off my radio.
+Hello. Hello.
+
+[00:30:57] Art Bell:  
+Hello.
+
+[00:30:58] Caller 4:  
+Let me turn off my radio.
 
 [00:30:59] Art Bell:  
 Yes, by all means.
 
 [00:31:01] Caller 4:  
-Okay. I just want to say I've been listening to you for four years. Four years?
+Okay. I just want to say I've been listening to you for four years.
 
-[00:31:07] Art Bell:  
-Huh.
+[00:31:06] Art Bell:  
+Four years, huh?
 
 [00:31:07] Caller 4:  
 Yeah. And this is my first-time call.
@@ -364,10 +370,16 @@ And one other thing, you sound like him quite a bit. It would not take much for 
 Well, Art Bell would never do that.
 
 [00:34:23] Caller 5:  
-So, so go ahead and do it. Bob Dole. Bob Dole. Bob Dole.
+So, so go ahead and do it. Bob Dole.
+
+[00:34:27] Art Bell:  
+Bob Dole.
+
+[00:34:28] Caller 5:  
+Bye.
 
 [00:34:28] Art Bell:  
-Bob Dole. Thank you. like Bob Dole. Don't get me wrong. I want to interview Bob Dole, as a matter of fact. In fact, I consider it, frankly imperative. The American people have got to get to know Bob Dole. He took a step at least in the positive direction the other day when he resigned from the Senate. You know, he seemed quite human. But what Bob Dole really needs is a good, relaxed, you know, he can sit at home kind of interview on the telephone, and just let loose. I'm really convinced of it. And if any of you are in contact with his headquarters, please urge him to come on the program. I have been in contact with his campaign, and they promise he will be on. I think if he's going to stand even a chance, he's got to do a lot of that. Just get down with the American people and talk to him. Let us know who he really is. He somehow he never comes through on TV, and I don't think he's going to. So to find out who Bob Dole really is, the man behind the sound bites and the witty humor, he's got a very dry, witty humor. You're just going to have to spend some time with him. That's the only thing I can think is that we've got to spend some time with the man to understand him, and that would really, really, really help. And that's in essence what I told his campaign people, and they agree. They definitely agree, and he may be ready for it soon. West of the Rockies, you're on the air. Hi.
+Bob Dole. Bob Dole. Thank you. I like Bob Dole. Don't get me wrong. I want to interview Bob Dole, as a matter of fact. In fact, I consider it, frankly imperative. The American people have got to get to know Bob Dole. He took a step at least in the positive direction the other day when he resigned from the Senate. You know, he seemed quite human. But what Bob Dole really needs is a good, relaxed, you know, he can sit at home kind of interview on the telephone, and just let loose. I'm really convinced of it. And if any of you are in contact with his headquarters, please urge him to come on the program. I have been in contact with his campaign, and they promise he will be on. I think if he's going to stand even a chance, he's got to do a lot of that. Just get down with the American people and talk to him. Let us know who he really is. He somehow he never comes through on TV, and I don't think he's going to. So to find out who Bob Dole really is, the man behind the sound bites and the witty humor, he's got a very dry, witty humor. You're just going to have to spend some time with him. That's the only thing I can think is that we've got to spend some time with the man to understand him, and that would really, really, really help. And that's in essence what I told his campaign people, and they agree. They definitely agree, and he may be ready for it soon. West of the Rockies, you're on the air. Hi.
 
 [00:36:19] Caller 6 (Barbie):  
 Oh hi, this is Barbie from Bellingham.
@@ -2427,7 +2439,13 @@ No, no, I wouldn't.
 Yeah, me either.
 
 [02:00:54] Caller 34 (Chris, The Crow):  
-Okay. Disgusting. I've been sending you some faxes about being immortal.
+Okay.
+
+[02:00:54] Art Bell:  
+Disgusting.
+
+[02:00:55] Caller 34 (Chris, The Crow):  
+I've been sending you some faxes about being immortal.
 
 [02:00:59] Art Bell:  
 Oh, are you immortal?

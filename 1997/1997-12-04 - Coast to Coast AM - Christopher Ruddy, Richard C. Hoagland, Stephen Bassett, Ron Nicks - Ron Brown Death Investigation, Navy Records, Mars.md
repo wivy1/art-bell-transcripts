@@ -1786,7 +1786,13 @@ Listening to KCMO 710 there with attitude.
 Yeah, with Mike Murphy. There's an air track.
 
 [03:23:21] Caller 3 (Mark):  
-Yeah, listen to him too. Well, good morning, gentlemen. Say, do you know the organization that has stolen the tapes?
+Yeah, listen to him too. Well, good morning, gentlemen. Say, do you know the organization that has stolen the tapes, is one thing I wanted to find out.
+
+[03:23:29] Richard C. Hoagland:  
+We know exactly who has.
+
+[03:23:31] Caller 3 (Mark):  
+Huh?
 
 [03:23:31] Richard C. Hoagland:  
 We know exactly who has. And see, I'm not mentioning names tonight because basically I'm playing brinksmanship.
@@ -1795,10 +1801,16 @@ We know exactly who has. And see, I'm not mentioning names tonight because basic
 I see.
 
 [03:23:37] Richard C. Hoagland:  
-If these things and these efforts do not cease and desist, and we don't get our property back, the next show I do with Art, I will name names.
+If these things and these efforts do not cease and desist, and we don't get our property back-
 
-[03:23:46] Caller 3 (Mark):  
-All right. Okay. Well, I'll be listening then.
+[03:23:42] Caller 3 (Mark):  
+Uh-huh.
+
+[03:23:43] Richard C. Hoagland:  
+The next show I do with Art, I will name names. All right?
+
+[03:23:47] Caller 3 (Mark):  
+Okay. Well, I'll be listening then.
 
 [03:23:50] Art Bell:  
 All right. Good. All right. Thanks a lot. Thank you very much. Yeah, that's brinksmanship. All right. West of the Rockies, you're on the air with Richard C. Hoagland.

@@ -158,7 +158,13 @@ What does Comet think of her?
 Hey, listen, Comet will hardly have anything to do with humans.
 
 [00:27:27] Caller 2 (Jessie):  
-No, I was kind of wondering. I have a programming suggestion for you. Yes. You have talked about everything but the one thing in the world that terrifies me the most.
+No, I was kind of wondering. I have a programming suggestion for you.
+
+[00:27:31] Art Bell:  
+Yes.
+
+[00:27:32] Caller 2 (Jessie):  
+You have talked about everything but the one thing in the world that terrifies me the most.
 
 [00:27:36] Art Bell:  
 What?

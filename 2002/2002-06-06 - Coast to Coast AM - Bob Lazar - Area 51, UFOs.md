@@ -2522,13 +2522,19 @@ Not on the craft that I worked on at all. And you know, everybody's wanted to kn
 Sure.
 
 [02:15:19] Bob Lazar:  
-And you know, that's information I wasn't privy to. I would love to know too. Was this, you know, you hear so many stories in UFO lore about an alleged exchange of technology? You know, did this actually occur? And I've heard people say, well, you know, we know there are crash retrievals. We have inside information, and you can't tell me that somebody came from 30 light years in nine different advanced craft, and they all crashed. It just-it's not possible. So, you know, I could certainly see the Roswell crash occurring, but I just don't believe that flying saucers come here from us a tremendous distance, and they just miscalculate the weather conditions, and they wind up crashing all over the place.
+And you know, that's information I wasn't privy to. I would love to know too. Was this, you know, you hear so many stories in UFO lore about an alleged exchange of technology? You know, did this actually occur? And I've heard people say, well, you know, we know there are crash retrievals. We have inside information, and you can't tell me that somebody came from 30 light years in nine different advanced craft, and they all crashed. It just-it's not possible. So, you know, I could certainly see the Roswell crash occurring, but I just don't believe that flying saucers come here from a tremendous difference, and they just miscalculate the weather conditions, and they wind up crashing all over the place.
 
 [02:16:03] Art Bell:  
-Yeah, I agree. It doesn't make any sense. I hear you. What about? Did you ever learn anything of the material that the craft were made of? In other words, could you take a blowtorch and cut? Could you? Could you damage, dent, or otherwise bend, spindle, or mutilate the material the craft was made of at all?
+Yeah, I hear you.
+
+[02:16:04] Bob Lazar:  
+It doesn't make any sense.
+
+[02:16:05] Art Bell:  
+I hear you. What about? Did you ever learn anything of the material that the craft were made of? In other words, could you take a blowtorch and cut? Could you? Could you damage, dent, or otherwise bend, spindle, or mutilate the material the craft was made of at all?
 
 [02:16:27] Bob Lazar:  
-I don't know. Again, that was compartmentalized. That's the metallurgists that got to play with that. The only contact I ever had was going in the craft, and then the first day walking by it, I stuck my hand out and slid it along the craft, and you know just felt cold. So I assume it's metal. But it certainly could have been an advanced ceramic or some other unknown material.
+I don't know. Again, that was compartmentalized. That's the metallurgy guys that got to play with that. The only contact I ever had was going in the craft, and then the first day walking by it, I stuck my hand out and slid it along the craft, and you know just felt cold. So I assume it's metal. But it certainly could have been an advanced ceramic or some other unknown material.
 
 [02:16:52] Art Bell:  
 But what kind of felt like metal though?

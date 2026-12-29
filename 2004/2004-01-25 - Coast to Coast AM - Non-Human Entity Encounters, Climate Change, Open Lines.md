@@ -663,10 +663,10 @@ Ah, she. It's kind of a strange relationship that she and I have. That this the 
 How strange.
 
 [00:59:45] Caller 8 (David):  
-She works through me. It's almost a vampiric relationship. Almost I know it's something of a taboo word, but it's she actually works through me. I help her do perform energy feeding, which is actually not a malicious experience. Actually, it's quite a pleasant experience for all involved. But it's I mean there's not enough time to go into all the detail. But you have to understand where I'm coming or I'm coming from with this. I'm an engineer. I've been a science and math person my entire life, and is even just as of last year before these things started happening. I was you know I had a lot of friends who were involved with Wicca and with you know spirituality and metaphysics, and I would constantly say I just I wish that something like this could happen to me. I've never felt anything like this. People say they see energy or
+She works through me. It's almost a vampiric relationship. Almost I know it's something of a taboo word, but it's she actually works through me. I help her do perform energy feeding, which is actually not a malicious experience. Actually, it's quite a pleasant experience for all involved. But it's I mean there's not enough time to go into all the detail. But you have to understand where I'm coming or I'm coming from with this. I'm an engineer. I've been a science and math person my entire life, and is even just as of last year before these things started happening. I was you know I had a lot of friends who were involved with Wicca and with you know spirituality and metaphysics, and I would constantly say I just I wish that something like this could happen to me. I've never felt anything like this. People say they see energy or they see auras or-
 
-[01:00:44] Art Bell:  
-That was your mistake. You must be careful what you wish for. And you see, there it happened.
+[01:00:45] Art Bell:  
+Oh, well, there was your mistake. You must be careful what you wish for. And you see, there it happened.
 
 [01:00:51] Caller 8 (David):  
 And honestly, this is a wish that I am extremely glad has come true because-
@@ -2939,7 +2939,7 @@ But the original source was.
 Well, all kinds of varying sources, including U.S. Woods Hole Oceanographic Institute.
 
 [02:45:38] Caller 40:  
-Right. The reason I ask it that way was I know that it takes quite a while for journal articles, for example, to come to print, and it occurs to me that if Woods Hole knows this, then surely the American political establishment-
+Right. The reason I ask it that way was I know that it takes quite a while for journal articles, for example, to come to print, and it occurs to me that if Woods Hole knows this, then surely the American political establishment, government knows this.
 
 [02:45:54] Art Bell:  
 Well, again, Woods Hole, yeah, Woods Hole said the development described as, quote, their words, "the largest and most dramatic oceanic change ever measured in the era of modern instruments."

@@ -2319,10 +2319,22 @@ Well, what were you expecting?
 Art Bell.
 
 [02:38:47] Art Bell:  
-Bingo. Turn your turn your radio off.
+Bingo. Turn your-
+
+[02:38:49] Caller 30 (Brad):  
+Oh, hi.
+
+[02:38:49] Art Bell:  
+Turn, turn your radio off.
 
 [02:38:50] Caller 30 (Brad):  
-All right. Thanks a lot. How you doing?
+All right. Thanks a lot.
+
+[02:38:52] Art Bell:  
+Mm-hmm.
+
+[02:38:53] Caller 30 (Brad):  
+How you doing?
 
 [02:38:54] Art Bell:  
 Everybody asks.
@@ -2543,8 +2555,17 @@ Yeah, well, a copy of the papers dealing with the Roswell, New Mexico crash.
 [02:51:08] Art Bell:  
 Where do you get that?
 
+[02:51:09] Caller 33:  
+Investigation.
+
+[02:51:09] Art Bell:  
+Hmm? Where?
+
+[02:51:10] Caller 33:  
+Huh?
+
 [02:51:10] Art Bell:  
-Where? Where?
+Where?
 
 [02:51:11] Caller 33:  
 Well, there was a line I called an Air Force base.

@@ -328,10 +328,10 @@ I was going to say I know how to get it. I go. I go turn on the tap.
 Well, what we don't realize is that over 50,000 people a day die from waterborne diseases around the world.
 
 [00:25:29] Art Bell:  
-Oh, that's
+Oh.
 
 [00:25:30] Lia Marie Danks:  
-A huge number of people.
+That's a huge number of people.
 
 [00:25:31] Art Bell:  
 That is,
@@ -1741,7 +1741,13 @@ Yeah, it could destroy it anyway.
 The financial mess that would result from even a fairly healthy portion of people going to the bank to take out money would ruin us. Now, CNN's running surveys that say about 46%, I believe, of the American people plan to take extra money out of the bank for Y2K. If that happens, trail off sentence.
 
 [01:30:54] Lia Marie Danks:  
-Yeah, well, I've got a sentence in my book about, and this was last year, even way back then, 38, 37, or 38% of the financial planners interviewed were planning to remove their investments. And somebody said that's like watching the pilot of your plane heading for the door with a parachute.
+Yeah, well, I've got a sentence in my book about, and this was last year, even way back then, 38, 37, or 38% of the financial planners interviewed were planning to remove their investments.
+
+[01:31:09] Art Bell:  
+Oh my God.
+
+[01:31:09] Lia Marie Danks:  
+And somebody said that's like watching the pilot of your plane heading for the door with a parachute.
 
 [01:31:14] Art Bell:  
 It's exactly. Did you say 38%?
@@ -1780,7 +1786,13 @@ Yeah, I am.
 I'm not a financial expert, so don't take my word for it. But you know, gold usually goes opposite the stock market, and if up, the gold is down. So right now it's reasonably priced. But I think if we do have financial difficulties, to put it mildly, that of course gold will increase in value because it's always carried the value of money through hard times.
 
 [01:32:30] Art Bell:  
-Ever since there has been gold, man has- All right. East of the Rockies, you're on the air with Lia Danks. Where are you, please?
+Ever since there has been gold,
+
+[01:32:32] Lia Marie Danks:  
+Oh, yeah.
+
+[01:32:33] Art Bell:  
+Man has- All right. East of the Rockies, you're on the air with Lia Danks. Where are you, please?
 
 [01:32:37] Caller 5:  
 I'm in Westlake.

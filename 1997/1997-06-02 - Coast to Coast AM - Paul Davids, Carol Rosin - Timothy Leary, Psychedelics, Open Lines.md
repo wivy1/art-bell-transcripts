@@ -569,16 +569,34 @@ How many grams of total disintegrated person after cremation is one generally ex
 I you know I don't have that answer, but I think it's a matter of pounds, not grams.
 
 [01:02:54] Art Bell:  
-Pounds, not grams. In
+Pounds, not grams.
 
 [01:02:55] Paul Davids:  
-Other words, this is a very very small part of the remains.
+In other words, this is a very very small part of the remains.
 
 [01:02:58] Art Bell:  
 I mean, typically you see an urn above somebody's fireplace with Uncle Harry there, you know.
 
 [01:03:04] Paul Davids:  
-Mm-hmm. And your Uncle Harry, not mine. Well, whoever you know. Mine chose cryonics. Anyway, Tim had been interested in cryogenics for well over 15 years.
+Mm-hmm.
+
+[01:03:05] Art Bell:  
+And-
+
+[01:03:05] Paul Davids:  
+Your Uncle Harry, not mine. Mine-
+
+[01:03:06] Art Bell:  
+Well, whoever, you know.
+
+[01:03:07] Paul Davids:  
+Mine chose cryonics, bless him.
+
+[01:03:13] Art Bell:  
+Anyway.
+
+[01:03:13] Paul Davids:  
+Tim had been interested in cryogenics for well over 15 years.
 
 [01:03:17] Art Bell:  
 Here's where everybody better begin to brace themselves, and I will ask you because I know you've got to sort of hedge here a little bit.
@@ -1223,7 +1241,7 @@ And I had tremendous opposition in trying to get Roswell made. It took me four y
 Well, all right, the 50th anniversary of Roswell is coming up, and the little town of Roswell is probably going to swell to about a half million people or something overnight.
 
 [01:51:18] Paul Davids:  
-I don't know if it can.
+I don't know if it can to that extent, but-
 
 [01:51:20] Art Bell:  
 It's going to be incredible. Anyway, it's going to be a whole many times more than would normally be residing in Roswell. Will be there for the event. You will, of course, be there, right?
@@ -2106,7 +2124,13 @@ All right, thank you.
 A little HP in the background too.
 
 [02:46:11] Art Bell:  
-Ah, you can see that back there, huh? Yep. Uh huh. That's right. It's a little HP. All right, thank you. That's a HP printer in the background. Wildcard line, you're on the air. Hello.
+Ah, you can see that back there, huh?
+
+[02:46:13] Caller 19:  
+Yep.
+
+[02:46:13] Art Bell:  
+Uh huh. That's right. It's a little HP. All right, thank you. That's a HP printer in the background. Wildcard line, you're on the air. Hello.
 
 [02:46:21] Caller 20:  
 Hello, Art.

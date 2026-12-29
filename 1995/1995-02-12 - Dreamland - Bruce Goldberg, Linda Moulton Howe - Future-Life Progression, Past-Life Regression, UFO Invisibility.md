@@ -1085,6 +1085,9 @@ It keeps you listening to the radio, however.
 [01:27:15] Caller 9 (Tim):  
 Yes. At home, warm and listening to the radio.
 
+[01:27:18] Art Bell:  
+That's good.
+
 [01:27:18] Bruce Goldberg:  
 What's your question, Tim?
 
@@ -1267,7 +1270,13 @@ Okay.
 Yes.
 
 [01:38:38] Bruce Goldberg:  
-Hi, Wes. Excuse me. How are you doing, Wes? Is your name Wes?
+Hi, Wes.
+
+[01:38:38] Caller 11:  
+Excuse me?
+
+[01:38:39] Bruce Goldberg:  
+How are you doing, Wes? Is your name Wes?
 
 [01:38:41] Caller 11:  
 No.

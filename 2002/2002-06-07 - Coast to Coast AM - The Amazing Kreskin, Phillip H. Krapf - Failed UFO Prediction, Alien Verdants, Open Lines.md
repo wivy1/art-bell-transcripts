@@ -698,10 +698,16 @@ You know, Phil, did they give you any indication at all of the species that they
 Right.
 
 [00:48:29] Art Bell:  
-You have to presume a large number did not, and that might tell something about our odds. I mean, is it one in five that gets in, and four four four or five blowing themselves up? Well, they
+You have to presume a large number did not, and that might tell something about our odds. I mean, is it one in five that gets in, and four four four or five blowing themselves up, or-
 
 [00:48:41] Phillip H. Krapf:  
-Didn't give they didn't give me any figures like that, but they did say I think, if I remember, and it's in the book. If I remember, there's about 200 species right now that are currently isolated, who have the capability of going into space. If I recall, I'd have to go back and look at my notes.
+Well, they didn't give- they didn't give me any, any-
+
+[00:48:47] Art Bell:  
+Sense, sense.
+
+[00:48:47] Phillip H. Krapf:  
+Figures like that, but they did say I think, if I remember, and it's in the book. If I remember, there's about 200 species right now that are currently isolated, who have the capability of going into space. If I recall, I'd have to go back and look at my notes.
 
 [00:49:02] Art Bell:  
 Maybe quarantined would be a good word.
@@ -2660,13 +2666,13 @@ Yeah.
 Well, I mean, you know, you could make the offer, sir, but somehow, you know, I picture. Let's think. Our ambassador walking into the capital of India or Pakistan and sitting down and making this proposal. Perhaps you could tell me how you, as a salesperson and ambassador, would sell that to the, you know, the possible warring parties there.
 
 [02:31:12] Caller 24:  
-Well, I guess with some of these countries, you couldn't really appeal to their sense of. No,
+Well, I guess with some of these countries, you couldn't really appeal to their sense of-
 
 [02:31:20] Art Bell:  
-You you could. To
+No, you couldn't. No.
 
 [02:31:22] Caller 24:  
-Their to their sense of sanity.
+To their- to their sense of sanity.
 
 [02:31:24] Art Bell:  
 Well, no, because you would walk in and you would say, "Look, what do you say about a trade?" You know, and we all know it's much lower destructive power, so they're going to figure they're going to trade off their stuff when they're just about to have a war and the other side has nukes. Yeah.
@@ -2753,7 +2759,7 @@ Attack story?
 Yeah.
 
 [02:36:11] Art Bell:  
-Somebody's fast blasted me a little while. Have I ever go? Have I ever seen a shadow person? And I've seen these little flicks in the corner of my eye. I've never seen one straight on. You have an actual attack story? Go ahead.
+Somebody's fast blasted me a little while- have I ever- ago. Have I ever seen a shadow person? And I've seen these little flicks in the corner of my eye. I've never seen one straight on. You have an actual attack story? Go ahead.
 
 [02:36:22] Caller 27:  
 Oh yeah, this happened back in 1993. About three days after I did an Indian sweat lodge. I don't know if that had anything to do with it or not.

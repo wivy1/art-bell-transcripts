@@ -1295,7 +1295,22 @@ Yep. Homeboy, and I've, you know, I'm a Southern California native. Grew up in t
 Right,
 
 [02:13:31] Caller 1:  
-It blew me away. My office is in the San Fernando Valley. I drove over to the valley. Here it is, middle of winter. It was in the 90s. Three days later, on February 7th, I'm sitting in my office, and darn it, if it doesn't start snowing for about 15 minutes, I've never seen that. I've lived here my whole life. I grew up in the valley, and four days earlier it was in the 90s and it was snowing. I had an office full of people gawking out the window. This seems way beyond any type of weather anomaly. Do you really think that this is HAARP-influenced, and what would be the objective of it?
+It blew me away. My office is in the San Fernando Valley. I drove over to the valley. Here it is, middle of winter. It was in the 90s. Three days later, on February 7th, I'm sitting in my office, and darn it, if it doesn't start snowing
+
+[02:13:46] Art Bell:  
+Mm-hmm.
+
+[02:13:46] Caller 1:  
+For about 15 minutes.
+
+[02:13:48] Art Bell:  
+Mm-hmm.
+
+[02:13:48] Sean David Morton:  
+Oh my God.
+
+[02:13:49] Caller 1:  
+I've never seen that. I've lived here my whole life. I grew up in the valley, and four days earlier it was in the 90s and it was snowing. I had an office full of people gawking out the window. This seems way beyond any type of weather anomaly. Do you really think that this is HAARP-influenced, and what would be the objective of it?
 
 [02:14:10] Sean David Morton:  
 You know, I don't know. I know that this is the first time that we've seen snow in the Southern California area that far south since 1983, and my prediction all the way back when I was doing my predictions on the maps, and I just started getting this. I mean, for any of you who do map work or you know who understand this, and when you look at Alaska when they turn this thing on, it is a screeching sound. It is like a blasting 150 decibel white noise that just comes out at you, and I don't you know I don't know what the hell they're up to. I mean, it's not like they call me and say, Hey Sean, this is what we're going to do this week. I just know that when I do my meditations on the maps that these that there are these devices, the HAARP project in Alaska. I know they've got one in Alaska. They've got one in Canada. They seem to also have one in the Gold Coast of Africa. You know, I've been told by friends of mine in intelligence, that TRW developed a space-based HAARP project that they actually were using as part of Desert Storm.
@@ -1387,8 +1402,11 @@ How about your puberty again?
 [02:18:39] Caller 2 (Christopher):  
 Yeah, right. Hey, my hair is turning back again. It's growing in, and it's dark. Well, let's see. Where do I want to start? Okay, I was going to ask you about HAARP. The one thing I'd like to know here is, and my take on it is this: in the 1950s, both you gentlemen are familiar with Wilhelm Reich, right?
 
+[02:19:01] Sean David Morton:  
+Yes.
+
 [02:19:01] Art Bell:  
-Yes. Yes.
+Yes.
 
 [02:19:01] Caller 2 (Christopher):  
 Okay. He was. He built the cloudbuster, and apparently did some testing here in the Hawaiian Islands, and was able to generate storms and do all sorts of things back in the '50s.

@@ -1290,7 +1290,7 @@ Cat.
 Yes.
 
 [01:20:00] Caller 21 (John):  
-Do you still have that cat?
+Do you still have that cat, and what's its name?
 
 [01:20:02] Art Bell:  
 Oh yes. Well, actually, the cat that we got immediately after ghost is named Shadow, and Shadow is doing just great. The newest cat. I've got a good photograph of Comet, and it's right in character. And I don't know what I'm going to do with it. I'll tell you what. Maybe I'll put it on my web page tomorrow for those of you who would like to see the progress of that little waif known as comet. That streaking orange tabby.
@@ -3360,7 +3360,7 @@ Okay. Now, in order to establish executive privilege on documents that are subpo
 That would certainly be my understanding. Yes.
 
 [02:33:27] Caller 57:  
-Okay. And if the president invoked executive privilege on those 1,000 documents, he had to have read those documents in order to have made that decision of establishing executive privilege.
+Okay. And if the president invoked executive privilege on those 1,000 documents, he had to have read those documents in order to have made that decision of establishing executive privilege. Am I correct?
 
 [02:33:39] Art Bell:  
 That certainly is one conclusion. Yes. Executive privilege was never intended to hide political crime.

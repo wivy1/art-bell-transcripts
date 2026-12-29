@@ -1417,7 +1417,13 @@ Yes.
 Sounds like modern-day Archimedes.
 
 [01:17:44] Art Bell:  
-Kind of. Yeah. It was cool. Yeah. Until I thought about it for a while. Focused mirrors erasing chemtrails,
+Kind of. Yeah. It was cool.
+
+[01:17:47] Caller 21:  
+Yeah.
+
+[01:17:48] Art Bell:  
+Until I thought about it for a while. Focused mirrors erasing chemtrails,
 
 [01:17:53] Caller 21:  
 Parabolic mirrors probably.
@@ -1927,7 +1933,13 @@ It's beginning to sound like a Star Wars bar.
 Almost like yeah. There was straw strewn around on the floor, and the strangest thing when they all seen me, they started singing, "Hail, hail, the gang's all here," and I just, Now in my mind, you know, they kind of told me. You know, I wanted to know what it was. I went around and was kind of like, I don't remember. It was a long time ago, and I was kind of talking to some of them, and they said that they're me. And I just kind of at one point.
 
 [01:42:53] Art Bell:  
-In other words, this was like an entire group of people. Wait, wait a minute! People who have actually been you in prior lives greeting you.
+In other words, this was like an entire group of people.
+
+[01:42:57] Caller 27 (Millie):  
+An entire group.
+
+[01:42:57] Art Bell:  
+Wait, wait a minute! People who have actually been you in prior lives greeting you.
 
 [01:43:03] Caller 27 (Millie):  
 Yes, that is what they told me. And at one point, I just got so freaked out. I kind of like backed out. And I know with OBEs, you back out of where you go, of where you come.

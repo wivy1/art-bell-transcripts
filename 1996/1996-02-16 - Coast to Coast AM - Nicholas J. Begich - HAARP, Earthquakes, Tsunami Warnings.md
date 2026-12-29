@@ -1127,7 +1127,7 @@ Yeah, we got quite a bit of information about that after it happened because peo
 That and was there a motive established or anybody caught for the murder? I have no update on it.
 
 [02:40:57] Nicholas J. Begich:  
-No, not as far as we know, in all the press reports that we have, and we have some researchers that have kind of kept us abreast of that one in Fairbanks and one in another location, Alaska, that keep you know kind of checking the reports on and check periodically to the university. And there's it appears to be a random act of violence once again, but who knows? I mean, it's anything anything beyond that would really be highly speculative. We just don't see it. He was a brilliant man. We're sorry to see his passing. He was one of the fathers of the whole idea of plate tectonics, which has changed the way we view our world, and he'll be missed, I'm sure.
+No, not as far as we know, in all the press reports that we have, and we have some researchers that have kind of kept us abreast of that one in Fairbanks and one in another location, Alaska, that keep you know kind of checking the reports on and check periodically to the university. And there's it appears to be a random act of violence once again, but who knows? I mean, it's anything anything beyond that would really be highly speculative. We just don't see it. He was a brilliant man. We're sorry to see his passing. He was one of the fathers of the whole idea of plate tectonics, which has changed the way we view our world, and he'll be missed, I'm sure, by many.
 
 [02:41:37] Art Bell:  
 And may be about to change our world. East of the Rockies, you're on the air with Dr. Nick Begich. Hi.
@@ -1248,10 +1248,10 @@ Okay, the ordering number is area code 907-249-9111. And the book is with fourth
 All right, east of the Rockies. Whoops, you would have been west of the Rockies. You're on the air with Dr. Nick Begich. Hello. Hi.
 
 [02:55:09] Caller 16:  
-In recent years, a lot of UFO activity has seemed to be craft that aren't physical, but more like energy in the sky, flying in formation, etc., going together and coming apart. And do you think there could be any relation between that and HAARP? I
+In recent years, a lot of UFO activity has seemed to be craft that aren't physical, but more like energy in the sky, flying in formation, etc., going together and coming apart. And do you think there could be any relation between that and HAARP?
 
-[02:55:30] Art Bell:  
-Would say that's kind of a reach. There have been many, many reports of the kinds of a craft, or I don't even know if you'd call them craft, sightings of what appear to be energy masses moving together and moving apart. He's right about that, but a relationship to HAARP? Do you see any way?
+[02:55:31] Art Bell:  
+I would say that's kind of a reach. There have been many, many reports of the kinds of a craft, or I don't even know if you'd call them craft, sightings of what appear to be energy masses moving together and moving apart. He's right about that, but a relationship to HAARP? Do you see any way?
 
 [02:55:49] Nicholas J. Begich:  
 No, I don't. There has been some unusual atmospheric observations up near the site. Nothing like that, however. What there was at one point observed, there was a barium rocket launch that that basically allows you to see the magnetic line of force.
@@ -1362,7 +1362,16 @@ Okay, great. That means that you can sort of electronically aim it in any direct
 Yes,
 
 [03:00:26] Caller 19:  
-And also that focusing, the focusing properties would come from that. Absolutely. Okay. The second question is: Last time you were on the program, Doctor, you mentioned the development of a white noise screen.
+And also that focusing, the focusing properties would come from that.
+
+[03:00:30] Art Bell:  
+Absolutely.
+
+[03:00:30] Nicholas J. Begich:  
+Yes.
+
+[03:00:31] Caller 19:  
+Okay. The second question is: Last time you were on the program, Doctor, you mentioned the development of a white noise screen.
 
 [03:00:43] Nicholas J. Begich:  
 Yes.

@@ -1675,7 +1675,13 @@ And the thing is that that emergence is pressed by an osmotic power of the Creat
 Wouldn't it be great, Art? Don't you think it would be great for the father to have a show or to explain how creation was made? It's so easy to understand.
 
 [01:45:06] Art Bell:  
-Well, we can certainly ask. The scientists talk about the Big Bang, Father.
+Well, um-
+
+[01:45:07] Caller 10:  
+It makes so much sense.
+
+[01:45:08] Art Bell:  
+We, uh, we can certainly ask. The scientists talk about the Big Bang, Father.
 
 [01:45:13] Charles L. Moore:  
 Yes, they do.
@@ -2025,8 +2031,8 @@ Hi, Karen.
 [02:08:48] Caller 14 (Karen):  
 Hey, Art. Father, in the Celtic tradition, I know that, like in the movie Willow that Ron Howard did, there were the Tuatha Dé Danann, which means people of Danu, which I think tied in.
 
-[02:09:03] Charles L. Moore:  
-Yes, indeed.
+[02:09:02] Charles L. Moore:  
+Tuatha Dé Danann, yes, indeed.
 
 [02:09:04] Caller 14 (Karen):  
 Yes, and Robert the Bruce was trying to return Scotland to the Celtic belief.
@@ -2062,7 +2068,19 @@ They found out that the Library of Alexandria had a basement.
 Uh huh.
 
 [02:09:41] Charles L. Moore:  
-And the basement was not burned and was underwater, and they're beginning to bring up all those books, and these are the second copies. But we're beginning to find that the Library of Alexandria isn't totally gone after all. All right, that's fun.
+And the basement was not burned and was underwater, and they're beginning to bring up all those books.
+
+[02:09:49] Caller 14 (Karen):  
+Oh, this is wonderful!
+
+[02:09:50] Charles L. Moore:  
+And these are the second copies. But they're- we're beginning to find that the Library of Alexandria isn't totally gone after all.
+
+[02:09:57] Caller 14 (Karen):  
+All right.
+
+[02:09:57] Charles L. Moore:  
+Isn't that fun?
 
 [02:09:58] Caller 14 (Karen):  
 And the shamanic part that you're talking about with Christ in the Book of Thomas from the Nag Hammadi scrolls, he does have that quoting there that I have faxed Art some time back, and I think you're bringing that back out again, where he says, "Bring forth that which is within you, and what you bring forth will save you. If you do not bring forth what is within you, then it will destroy you."

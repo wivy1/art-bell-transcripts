@@ -2303,7 +2303,7 @@ Hello, Art Bell.
 Yes. Uh-huh.
 
 [03:11:27] Caller 23:  
-Just a second. Turn my radio.
+Just a second, let me turn my radio off.
 
 [03:11:28] Art Bell:  
 Oh, that's good. Everybody, do that as soon as you get on the air. Where are you calling from, sir?

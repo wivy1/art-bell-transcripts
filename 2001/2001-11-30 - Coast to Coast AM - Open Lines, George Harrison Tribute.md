@@ -1066,7 +1066,13 @@ No, well, well, yes. Well, no, not really. See, the false prophet is a person th
 Okay. All right. Well, I've got it. I didn't think there was anything particularly biblical about my dream. I did, however, think it was a very weird dream. Now, maybe his interpretation is in some way correct or not. I wouldn't have the slightest idea. Maybe my dream was nothing more than just a dream, but I thought it was, you know, it was in a tragic way. It was very humorous because I could imagine, you know, this company with whatever product they have, you know, it's like they know their product has gone to the Vatican, right? And they know the Pope is about to come out on the balcony and hold their product and give it a thumbs up or thumbs down. Entire corporations would either rise or fall because of the Pope's thumb. That was my dream, and I remember having some involvement in it. It's like my product was going to go to the Pope, or I was involved with a product that was going to the Pope, or something. Anyway, who knows why you dream the things you dream, but there you are, west of the Rockies. You're on the air.
 
 [01:15:03] Caller 19 (Killen):  
-Hello. Hello. Yeah, Art. How are you?
+Hello?
+
+[01:15:03] Art Bell:  
+Hello.
+
+[01:15:04] Caller 19 (Killen):  
+Yeah, Art. How are you?
 
 [01:15:05] Art Bell:  
 I'm okay, sir.
@@ -1933,10 +1939,10 @@ Okay, well that's my point.
 All right.
 
 [01:54:55] Art Bell:  
-Yeah, very interesting. Thank you very much. Yeah, the photograph. I hope ABC doesn't yell at us. They probably won't. I mean, it's good publicity, right? Look at this photograph. How to look at the photograph, everybody? We can't see the photograph. Go to `artbell.com`. What's new? And the first item there is David Blaine levitation photo. The second item is the beginning of the orb collection. People sending orb photographs, and the third is ghost in Indonesia. And the ghost in Indonesia. Oh my my my! It's going to be one of the top 1% ghost photographs we've ever received. I reject, as I said last night, about 99.9% of them, and send on to Keith the ones that I consider to be particularly interesting. Some just fairly interesting. This one, high interest. East of the Rockies, you're on the air.
+Yeah, very interesting. Thank you very much. Yeah, the photograph. I hope ABC doesn't yell at us. They probably won't. I mean, it's good publicity, right? Look at this photograph. How to look at the photograph, everybody? We can't see the photograph. Go to `artbell.com`. What's new? And the first item there is David Blaine levitation photo. The second item is the beginning of the orb collection. People sending orb photographs, and the third is ghost in Indonesia. And the ghost in Indonesia. Oh my my my! It's going to be one of the top 1% ghost photographs we've ever received. I reject, as I said last night, about 99.9% of them, and send on to Keith the ones that I consider to be particularly interesting. Some just fairly interesting. This one, high interest. East of the Rockies, you're on the air. Hi.
 
 [01:55:51] Caller 27 (John):  
-Hi. Hi, Art.
+Hi, Art.
 
 [01:55:51] Art Bell:  
 Yes, sir.

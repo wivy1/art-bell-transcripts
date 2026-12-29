@@ -846,10 +846,10 @@ God blew the hell out of Sodom and Gomorrah.
 Yeah, sorry.
 
 [01:42:57] Art Bell:  
-All right, no problem. Wildcard line, you're on the air with Stan Deyo.
+All right, no problem. Wildcard line, you're on the air with Stan Deyo. Hi.
 
-[01:43:01] Caller 2:  
-Hi. Good evening, gentlemen.
+[01:43:02] Caller 2:  
+Good evening, gentlemen.
 
 [01:43:03] Art Bell:  
 Good evening to you. That's right. You got to sit here and hear the real thing, didn't you?

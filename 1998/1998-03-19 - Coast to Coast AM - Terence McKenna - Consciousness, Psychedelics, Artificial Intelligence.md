@@ -1204,10 +1204,10 @@ Yeah. Yeah.
 Well, maybe they're hoping somebody else will do the job for them. I don't know. I think maybe that the government tolerates a certain level of dissent, almost as a fallback position. In other words, you never quite throw away the smallpox virus; you keep it in case you might need it.
 
 [03:17:03] Art Bell:  
-It's true.
+You got it. It's true. It's true.
 
 [03:17:05] Terence McKenna:  
-It's true. I can imagine the culture crisis getting so crazy that the people at the top will have to turn to their cohorts and say, "Call in McKenna and his friends."
+I can imagine the culture crisis getting so crazy that the people at the top will have to turn to their cohorts and say, "Call in McKenna and his friends."
 
 [03:17:22] Art Bell:  
 Oh boy!

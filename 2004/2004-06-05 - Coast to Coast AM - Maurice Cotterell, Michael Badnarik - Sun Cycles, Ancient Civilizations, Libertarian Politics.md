@@ -940,7 +940,19 @@ It's neither, actually. What we have to imagine is that the first beings, the sh
 So they are-they are-I'm sorry-they are unguided souls, then?
 
 [02:26:39] Maurice Cotterell:  
-They are, but there are-you know-all we've spoken of today basically is the physical world. Although we have touched on the soul world and what soul energy is, but the physical world teaches us about the soul world. For example, if we can have a nervous breakdown in the physical world, the soul can have a soul breakdown in the soul world. And as I say, all of these things are sent to teachers. Now, what happens then if a soul suffers soul breakdown? This is my understanding of the soul from the ancient texts and the ancient pictures. If a soul has a breakdown, it's like throwing a rock through a car windscreen. Instead of being one windscreen, we get 500 little windscreens, and instead of having a 10-volt single soul, we have 500 millivolt souls. But 500 of them, for example, and when those 500 little souls reincarnate, they come back as a shoal of fish, for example. And this is why, when you observe a shoal of fish, if the shoal moves to the left, they all move to the left immediately. Right. It's the same soul. If they move to the right, they all move to the right immediately. We're all in communication with each other.
+They are, but there are-you know-all we've spoken of today basically is the physical world. Although we have touched on the soul world and what soul energy is, but the physical world teaches us about the soul world. For example, if we can have a nervous breakdown in the physical world, the soul can have a soul breakdown in the soul world. And as I say, all of these things are sent to teachers. Now, what happens then if a soul suffers soul breakdown? This is my understanding of the soul from the ancient texts and the ancient pictures. If a soul has a breakdown, it's like throwing a rock through a car windscreen. Instead of being one windscreen, we get 500 little windscreens, and instead of having a 10-volt single soul, we have 500 millivolt souls. But 500 of them, for example, and when those 500 little souls reincarnate, they come back as a shoal of fish, for example. And this is why, when you observe a shoal of fish, if the shoal moves to the left, they all move to the left immediately.
+
+[02:27:36] Art Bell:  
+Right.
+
+[02:27:36] Maurice Cotterell:  
+It's the same soul. If they move to the right,
+
+[02:27:38] Art Bell:  
+Ah.
+
+[02:27:38] Maurice Cotterell:  
+they all move to the right immediately. We're all in communication with each other.
 
 [02:27:42] Art Bell:  
 That's great. I never in a million years thought of it in that way. But you-you really believe that is literally true?

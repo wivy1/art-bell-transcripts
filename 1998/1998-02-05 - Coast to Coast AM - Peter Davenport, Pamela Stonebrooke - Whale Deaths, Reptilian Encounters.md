@@ -2315,7 +2315,13 @@ So I know that you know whatever you've got to walk beyond the criticism and the
 The heart of the gray matter. You could probably avoid that phrase. East of the Rockies, you're on the air with Pamela.
 
 [02:08:06] Caller 7:  
-Hello. Hello. Hey.
+Hello?
+
+[02:08:07] Art Bell:  
+Hello.
+
+[02:08:07] Caller 7:  
+Hey, hey.
 
 [02:08:08] Art Bell:  
 Hey.
@@ -2894,10 +2900,10 @@ Okay, well you can rest assured that's not Pamela. She doesn't have dark hair.
 No, bleached blonde.
 
 [02:29:29] Art Bell:  
-Yep, East of the Rockies. You're on the air with Pamela.
+Yep, East of the Rockies. You're on the air with Pamela. Hi.
 
 [02:29:32] Caller 8 (Mike):  
-Hi. Hey, Art, I was cut off a second ago.
+Hey, Art, I was cut off a second ago.
 
 [02:29:35] Art Bell:  
 Well, I don't know. It depends on what you were saying.

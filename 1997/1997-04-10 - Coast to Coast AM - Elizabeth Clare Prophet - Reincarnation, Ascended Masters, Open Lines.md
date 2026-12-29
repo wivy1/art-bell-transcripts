@@ -410,10 +410,10 @@ Oh, I would say it's capricious. You know, now and then you get a good article, 
 Well, that's right. You had an interview not too long ago with 2020, and I thought they did something of a hatchet job on you. How did you feel about that?
 
 [00:44:22] Elizabeth Clare Prophet:  
-Well, I have my PR department and my man who takes care of the press, and I don't bother looking at
+Well, I have my PR department and my man who takes care of the press, and I don't bother looking at that stuff.
 
 [00:44:31] Art Bell:  
-That stuff. So in other words, you even after the interview, you don't watch to see how much of you has been left on the cutting room floor.
+So in other words, you even after the interview, you don't watch to see how much of you has been left on the cutting room floor.
 
 [00:44:37] Elizabeth Clare Prophet:  
 No, I'm not interested. I am absolutely not interested in it. I, you know, I am in communion with God. I do my job, and I can't just follow what you know people are going to say about me.
@@ -1181,10 +1181,10 @@ Donnie in Baton Rouge.
 Baton Rouge, Louisiana. Yes, sir.
 
 [01:41:59] Caller 7 (Donnie):  
-Okay. Mr. Bell and Miss Prophet. Okay, I've been listening tonight, and in the past I have had myself gone through with my family, my entire family, as a matter of fact, classes that we would talk spiritualism. I just, you know, for lack of a better way of putting it, astral projection and reincarnation and all these things. Okay, and you know, here in the past couple of years I have switched over to capons. Okay, and you know, one of the questions I really have two questions from Miss Prophet. Well, we've
+Okay. Mr. Bell and Miss Prophet. Okay, I've been listening tonight, and in the past I have had myself gone through with my family, my entire family, as a matter of fact, classes that we would talk spiritualism. I just, you know, for lack of a better way of putting it, astral projection and reincarnation and all these things. Okay, and you know, here in the past couple of years I have switched over to Catholicism. Okay, and you know, one of the questions- I really have two questions for Miss Prophet.
 
 [01:42:39] Art Bell:  
-Only got time for one quick one, sir. So give us your best shot.
+Well, we've only got time for one quick one, sir. So give us your best shot.
 
 [01:42:41] Caller 7 (Donnie):  
 Okay, all right, best shot. All right, but in the Bible, you know, I notice that she mixes a lot of Bible with what she's teaching. Yes. And the Bible talks about, "For by grace are you saved through faith, that not of yourselves, it is the gift of God. Not of works, lest any man should boast." Okay. And what I want to key on there is not of works. All right. The reincarnation really teaches works, but all I'm looking for is truth. All right. And I've been listening with a really open mind, and I want to hear what she has to say about, you know, the working part of it.

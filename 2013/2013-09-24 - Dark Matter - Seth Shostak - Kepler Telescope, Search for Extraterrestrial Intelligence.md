@@ -662,7 +662,25 @@ Yeah.
 Ah, I'm not sure that would be released. I'm really not. It would be so disturbing to almost everybody. I mean, if you look around the world at all the religions and what they say about how we got here, they nearly all have a you know lay it out how we got here, and almost none of it talks about people 50 light years away. It would be very disturbing.
 
 [01:19:57] Seth Shostak:  
-Yeah, you know, here's the thing about this idea of panspermia, because it's a legitimate idea, and there are people like Bob Zubrin, who's occasionally on your shows, actually, who think that you know this really has legs that it really could explain a lot of things. And the idea, again, very simple: that life springs up on some planet somewhere, and then you know you just occasionally get rocks hitting your planet. That happens to us all the time, and they kick stuff up, just dirt essentially, into space. Some of it gets kicked very high speed, and it just leaves the planet altogether. And some of that will wander through space and eventually fall on another planet somewhere else, and it might infect that planet. So the idea is that life could come from a distant world by this accidental infection method. You know, one planet kind of sneezes, and another planet.
+Yeah, you know, here's the thing about this idea of panspermia, because it's a legitimate idea, and there are people like Bob Zubrin, who's occasionally on your shows, actually,
+
+[01:20:07] Art Bell:  
+Right.
+
+[01:20:07] Seth Shostak:  
+Who think that, you know, this really has legs, that it really could explain a lot of things.
+
+[01:20:13] Art Bell:  
+Sure it does.
+
+[01:20:13] Seth Shostak:  
+And the idea, again, very simple: that life springs up on some planet somewhere.
+
+[01:20:19] Art Bell:  
+Right.
+
+[01:20:19] Seth Shostak:  
+And then you know you just occasionally get rocks hitting your planet. That happens to us all the time, and they kick stuff up, just dirt essentially, into space. Some of it gets kicked very high speed, and it just leaves the planet altogether. And some of that will wander through space and eventually fall on another planet somewhere else, and it might infect that planet. So the idea is that life could come from a distant world by this accidental infection method. You know, one planet kind of sneezes, and another planet.
 
 [01:20:47] Art Bell:  
 Either accidental or on purpose, either way.

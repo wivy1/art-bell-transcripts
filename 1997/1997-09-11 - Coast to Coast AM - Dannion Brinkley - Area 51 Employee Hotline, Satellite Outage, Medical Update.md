@@ -53,10 +53,10 @@ Well, I remember you're saying when things were really rough that they wanted to
 Yeah,
 
 [00:09:25] Art Bell:  
-And you said, I mean, it's
+And you said, uh-
 
 [00:09:26] Dannion Brinkley:  
-Not like, Art. It's not like the old days when they cut your chest wide open. In the old days, they split me from my neck all the way down to my stomach and they spread it open. They have it's now like 4-inch stuff. You know, it's not like it's tough, but science is better. I've learned a lot about medicine in eight years. But when we finish, and so they were going to have to do that, and then watch it, and you'd have to thin the blood for surgery. You can't, I can't have blood that coagulates, which would keep me alive, because that'll clog my heart valve and my heart would stop.
+I mean, it's not like, Art. It's not like the old days when they cut your chest wide open. In the old days, they split me from my neck all the way down to my stomach and they spread it open. They have it's now like 4-inch stuff. You know, it's not like it's tough, but science is better. I've learned a lot about medicine in eight years. But when we finish, and so they were going to have to do that, and then watch it, and you'd have to thin the blood for surgery. You can't, I can't have blood that coagulates, which would keep me alive, because that'll clog my heart valve and my heart would stop.
 
 [00:10:03] Art Bell:  
 Right,
@@ -1139,7 +1139,7 @@ Egypt.
 Yeah.
 
 [01:09:33] Caller 3:  
-Right. I saw that on the, on your web page. But anyway, there's a place called Kenitra, which was a United States, U.S. Navy base, and at the time, from 1961 until 1970, it was the United States Navy base. But after that, because Congress discovered that this base was there, they decided to shut it down. And the United States government never did; they kept it going. And they basically what they did-they just turned it over to the Royal Air Force. But the base in Kenitra was had a bunch of satellite dishes, and I'm talking like, if you saw the movie Contact,
+Right. I saw that on the, on your web page. But anyway, there's a place called Kenitra, which was a United States, U.S. Navy base, and at the time, from 1961 until 1970, it was the United States Navy base. But after that, because Congress discovered that this base was there, they decided to shut it down. And the United States government never did; they kept it going. And they basically what they did-they just turned it over to the Royal Air Force. But the base in, uh, in, uh, Kenitra, uh, was- had a bunch of satellite dishes, and I'm talking like, if you saw the movie Contact,
 
 [01:10:21] Art Bell:  
 I did. God, I love that movie.
@@ -1715,13 +1715,19 @@ But so, so the two announcers were talking, right? And this, and the other annou
 Look at that Roman numeral.
 
 [01:28:22] Caller 8:  
-Look at- no, he says, "What is that rock?" And then the screen went blank.
+Look at- no, he says, "What is that rock?"
+
+[01:28:25] Art Bell:  
+Uh-huh.
+
+[01:28:25] Caller 8:  
+And then the screen went blank.
 
 [01:28:28] Art Bell:  
-Went
+Uh-huh.
 
 [01:28:28] Caller 8:  
-Off the
+Went off the air.
 
 [01:28:30] Art Bell:  
 Well, all right. Here's something for you to contemplate. Let's just say, for the sake of argument, the whole thing was done on a sound stage. All right, a video stage.
@@ -3380,10 +3386,10 @@ No.
 Until he said the natural something about natural disasters that are going to happen. They know all about it, and then they're going to, you know, destroy it. They want because they want the cities destroyed to make the people more controllable.
 
 [02:30:44] Art Bell:  
-Okay, and that's when
+Okay, and that's where-
 
 [02:30:45] Caller 28 (Stephen):  
-He cut off.
+That's when he cut off.
 
 [02:30:46] Art Bell:  
 That's when he cut off. Yeah, I got that in the fax.
@@ -3782,10 +3788,10 @@ Absolutely, absolutely. They'd come in and they'd go ahead and take and make sur
 Okay, that makes sense.
 
 [02:48:31] Caller 31:  
-Safely, anyhow, all of that had to be confiscated. We weren't allowed to hold on to any records, which proved really interesting because it was pretty tight security for just working on these small aircraft flying back
+Safely, anyhow, all of that had to be confiscated. We weren't allowed to hold on to any records, which proved really interesting because it was pretty tight, tight security for just working on these small aircraft flying back and forth.
 
 [02:48:45] Art Bell:  
-Huh?
+Uh-huh.
 
 [02:48:45] Caller 31:  
 But yeah, you know those cleaning guys didn't mess around. They were pretty serious about their business.
@@ -3944,10 +3950,16 @@ I believe he was. I think you have a couple of callers tonight who were absolute
 I say, yeah, me too. I say it again. I've been broadcasting for 30 years, and in 30 years, I have never seen what happened happen. In 30 years, I never have had a call quite like the one that I had when this occurred.
 
 [02:53:14] Caller 33:  
-Mm-hmm. Well, I remember Jimmy Joe Bob or whatever.
+Mm-hmm. Well, I remember Jimmy Joe Bob or whatever his name was.
 
 [02:53:17] Art Bell:  
-Jimmy Joe Bob. That was weird. Yeah. Yep. That was weird. But it was not quite as weird in its own way as this one.
+Jimmy Joe Bob. That was weird.
+
+[02:53:18] Caller 33:  
+Yeah.
+
+[02:53:19] Art Bell:  
+Yep. That was weird. But it was not quite as weird in its own way as this one.
 
 [02:53:24] Caller 33:  
 For sure. And I also want to say a couple of things. And it's that I wouldn't personally believe General Electric and what they were telling me about what happened with the satellite.

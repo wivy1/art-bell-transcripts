@@ -300,10 +300,16 @@ I think that might be correct.
 Because they kind of look -
 
 [00:37:30] Art Bell:  
-That's kind of an interesting metaphor. I'm, you know, I don't know, maybe.
+That's kind of an interesting metaphor. I'm, you know -
 
-[00:37:34] Caller 7 (Pam):  
-Yeah, I decided that because sometimes you get messages from the unconscious, but it's not always the literal sense of something, you know? So I thought that was kind of interesting to talk about.
+[00:37:38] Caller 7 (Pam):  
+Yeah.
+
+[00:37:39] Art Bell:  
+I don't know, maybe.
+
+[00:37:40] Caller 7 (Pam):  
+Yeah, I just thought of that because sometimes you get messages from the unconscious, but it's not always the literal sense of something, you know? So I thought that was kind of interesting to talk about.
 
 [00:37:43] Art Bell:  
 It is interesting. Thank you very much. It's fascinating. I don't know. Was it called the Stingray? I think there is a possibility that is so. Was the Corvette called a Stingray? He thought he would die early in an automobile accident. Somebody will confirm that for us. That is an interesting observation. East of the Rockies, you're on the air. Hi.

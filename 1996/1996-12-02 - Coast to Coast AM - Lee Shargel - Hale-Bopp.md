@@ -437,10 +437,10 @@ And get them in our newsletter.
 The more people that see it, the more people will know.
 
 [00:25:46] Art Bell:  
-Yeah. All right. Let's take a few calls from the audience. First-time caller line. You're on the air with Doctor Lee Shargel.
+Yeah. All right. Let's take a few calls from the audience. First-time caller line. You're on the air with Doctor Lee Shargel. Hi.
 
 [00:25:52] Caller 1:  
-Hi. Hi, Doctor. I would like to know from the descriptions we've had up to this point.
+Hi, Doctor. I would like to know from the descriptions we've had up to this point.
 
 [00:26:00] Art Bell:  
 You're going to have to speak up, hon. It's kind of hard to hear you. Just go ahead and ask your question.
@@ -461,10 +461,10 @@ Well, it's I believe not projected to hit Earth anyway. It's going to what? The 
 Right. In astronomical terms, it's close, but in actuality, it's going to be very far away. But not too far for a signal to reach up.
 
 [00:26:42] Art Bell:  
-That's exciting. All right, wild card line. You're on the air with Doctor Shargel.
+That's exciting. All right, wild card line. You're on the air with Doctor Shargel. Hello.
 
 [00:26:46] Caller 2:  
-Hello. Hi, Art. Hi, Doctor Shargel. How are you?
+Hi, Art. Hi, Doctor Shargel. How are you?
 
 [00:26:49] Lee Shargel:  
 Fine, thank you.

@@ -152,7 +152,7 @@ In all likelihood.
 I asked you if you thought that all presidents had known. No, Jimmy Carter. No, Bill Clinton. You said probably Ronald Reagan knew. Now, oh yes, he didn't know. There was a man who, throughout his presidency, made constant remarks about what if there was a threat from somewhere else. He kept dropping these little hints all through his presidency.
 
 [00:23:49] Steven M. Greer:  
-Yeah, his handlers, who were people who wanted to militarize the relationship with these visitors, are now, of course, being sort of and this is a real danger to world peace and to our security. Because you know, when I was at Wright-Patterson Air Force Base in 1993, by the way, the previous when the previous people in the J2 position at the Joint Staff had set this meeting up for us at Wright-Patterson at the Foreign Aerospace Science and Technology Division, the same foreign technology division that the Roswell remains were sent to, and my military advisors and I went there, and we had a long meeting with Colonel Canola, who was at the time the guy in charge of that operation, and he said, he says, well, you know, Doctor Greer, do you think these could be a threat to the national security? And I laughed. I said, these are life forms that have the ability to go through interstellar and interdimensional space, whose technologies would make a hydrogen bomb look like a tinker toy. And if they were hostile, you and I wouldn't be having this conversation. He looked at me and was writing down on a pad of paper and stopped. And I said, "Look, you know, they may be here for various reasons, but if there was naked hostility or aggression there, we would not be breathing the free air of Earth."
+Yeah, his handlers, who were people who wanted to militarize the relationship with these visitors, are now, of course, being sort of re-empowered currently, and this is a real danger to world peace and to our security. Because you know, when I was at Wright-Patterson Air Force Base in 1993, by the way, the previous when the previous people in the J2 position at the Joint Staff had set this meeting up for us at Wright-Patterson at the Foreign Aerospace Science and Technology Division, the same foreign technology division that the Roswell remains were sent to, and my military advisors and I went there, and we had a long meeting with Colonel Canola, who was at the time the guy in charge of that operation, and he said, he says, well, you know, Doctor Greer, do you think these could be a threat to the national security? And I laughed. I said, these are life forms that have the ability to go through interstellar and interdimensional space, whose technologies would make a hydrogen bomb look like a tinker toy. And if they were hostile, you and I wouldn't be having this conversation. He looked at me and was writing down on a pad of paper and stopped. And I said, "Look, you know, they may be here for various reasons, but if there was naked hostility or aggression there, we would not be breathing the free air of Earth."
 
 [00:25:09] Art Bell:  
 That's right.
@@ -1082,16 +1082,16 @@ And if the world situation is close to what your guest was illustrating last eve
 Yes.
 
 [01:48:18] Caller 8:  
-I.e., our military opposition throughout the world, specifically the former, in quote, Soviet Union, being much more ready to engage World War III than we are, their number of nuclear weapons and their missile defense shield and so on. Isn't it in our best interest that if we do have some sort of advanced technology, that it remains secret? That we
+I.e., our military opposition throughout the world, specifically the former, in quote, Soviet Union, being much more ready to engage World War III than we are, their number of nuclear weapons and their missile defense shield and so on. Isn't it in our best interest that if we do have some sort of advanced technology, that it remains secret?
 
 [01:48:38] Art Bell:  
-Keep it to ourselves.
+That we keep it to ourselves?
 
 [01:48:40] Caller 8:  
-That at least it doesn't go to our enemies.
+That at least, at least it doesn't go to our enemies.
 
-[01:48:43] Art Bell:  
-Well, that's a pretty interesting question, but I think the answer to it is, and I think the doctor gave the answer to it. If there is a threat to our continued existence, and I believe that to be the case, I told the doctor it's like watching a train heading for another train, you know, head on.
+[01:48:41] Art Bell:  
+Well, well, that's a pretty interesting question, but I think the answer to it is, and I think the doctor gave the answer to it. If there is a threat to our continued existence, and I believe that to be the case, I told the doctor it's like watching a train heading for another train, you know, head on.
 
 [01:49:03] Caller 8:  
 It is.

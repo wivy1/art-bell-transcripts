@@ -2390,7 +2390,13 @@ About six months ago, Pam, I began breaking a story about this remarkable find, 
 Right. The thing is, you know, I really believe that with all of our technology, we are so vulnerable to destruction because we all use computers, but can we build one? And can we network? All of these wonderful things that we have, I think not. We're too specialized for that. And if we have a shutdown or a meltdown, we're right back to planting the seed and harvesting just to stay alive. So it's very easy for me to see how advanced civilizations could go from that kind of advancement right back to agriculture.
 
 [01:49:51] Art Bell:  
-Do you actually see that happening? In other words, you're right. I mean, we're a technological civilization. I'm one who lives clearly right in the very middle of it all the time, and we depend on this. But it's a thin thread indeed, and it wouldn't take much to toss us back.
+Do you actually see that happening? In other words, you're right. I mean, we're a technological civilization. I'm one who lives clearly right in the very middle of it all the time.
+
+[01:50:00] Pamela Reynolds:  
+Mm-hmm.
+
+[01:50:01] Art Bell:  
+And we depend on this. But it's a thin thread indeed, and it wouldn't take much to toss us back.
 
 [01:50:07] Pamela Reynolds:  
 Right. Right.
@@ -2399,7 +2405,13 @@ Right. Right.
 Now...
 
 [01:50:10] Pamela Reynolds:  
-I don't see that happening, but I don't see it happening globally. I think that we've come to a point. Humanity has come to a point that our technology is merging with our spirituality. And as this begins to happen, our memories become more complex, acute. And I believe that we are able to store and pass on to future generations more of that than we were ever before.
+I don't see that happening, but I don't see it happening globally. I think that we've come to a point. Humanity has come to a point that our technology is merging with our spirituality.
+
+[01:50:22] Art Bell:  
+Mm-hmm.
+
+[01:50:23] Pamela Reynolds:  
+And as this begins to happen, our memories become more acute. And I believe that we are able to store and pass on to future generations more of that than we were ever before.
 
 [01:50:36] Art Bell:  
 In this great download of information that occurred to you, was there anything with regard to what's happening in the world, the environment of the world itself?
@@ -3053,7 +3065,13 @@ No, I was definitely a soul. A soul. There were some physical properties to that
 Ah.
 
 [02:19:54] Pamela Reynolds:  
-Not like this body. But there were definite physical properties and sensations.
+Not like this body.
+
+[02:19:56] Caller 14 (Kathy):  
+Uh-huh.
+
+[02:19:56] Pamela Reynolds:  
+But there were definite physical properties and sensations.
 
 [02:20:00] Art Bell:  
 But this was something, if I understand correctly, that you sensed more than you saw. In other words, people- I'm told people who lose their arm still have the exact feeling that their arm is there, right?
@@ -3071,7 +3089,13 @@ Well, more than that, it is as if every cell of my body contained my sensory abi
 Well, don't you think that I don't remember when first the OBEs came around, but prior to listening to Art Bell, I had never heard of them before, and I was wondering if this is a new phenomenon or if it's something that is old as the hills.
 
 [02:20:55] Pamela Reynolds:  
-You know, I couldn't answer that question. I'm not really a student of these things. I'm just a poor innocent bystander that happened to.
+You know, I couldn't answer that question. I'm not really a student of these things.
+
+[02:21:00] Caller 14 (Kathy):  
+Uh-huh.
+
+[02:21:01] Pamela Reynolds:  
+I'm just a poor innocent bystander that happened to.
 
 [02:21:07] Caller 14 (Kathy):  
 Well, my feeling is that these OBEs do definitely prove that there is a soul.

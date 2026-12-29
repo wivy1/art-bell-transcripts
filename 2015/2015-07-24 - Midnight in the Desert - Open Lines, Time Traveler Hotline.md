@@ -2043,7 +2043,7 @@ Yes, yes, yes. Now, now back in the year, well, several years from now, and I mi
 A lot of allergies this year in the desert. Listen, what year have you traveled to or from?
 
 [01:52:32] Caller 20:  
-Well, I'm more like a 2040. I mean, we come. We're a group of people that collect seeds, and just by me collecting those seeds throws me into a different quantum, which you could say a different timeline. At least that's the way we, easiest way you could describe it. You know, Back to the Future is funny. You know, we play clips of that, but you know, it's not it. But it couldn't be. I mean, you got to remember. I mean, you're changing, you're warping, you're phasing space and time around you, and you got to have an endless amount of power. And the only place you can do that is through the sun. And the interesting part in this, I'll leave you with this.
+Well, I'm more like a 2040. I mean, we come. We're a group of people that collect seeds, and just by me collecting those seeds throws me into a different quantum, which you could say a different timeline. At least that's the way we, easiest way you could describe it. You know, Back to the Future is funny. You know, we play clips of that, but you know, it's not it. But it couldn't be. I mean, you got to remember. I mean, you're changing, you're warping, you're phasing, you're phasing space and time around you, and you got to have an endless amount of power. And the only place you can do that is through the sun. And the interesting part in this, I'll leave you with this.
 
 [01:53:12] Art Bell:  
 Yes. Don't leave me yet. I first of all I want to know why you need the seeds. It bodes

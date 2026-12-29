@@ -1847,10 +1847,10 @@ All right, turn your radio off, please, or we cannot proceed.
 Okay. What it is is that.
 
 [02:47:15] Art Bell:  
-Goodbye. East of the Rockies, you're on the air with Dr. Evelyn Paglini.
+Goodbye. East of the Rockies, you're on the air with Dr. Evelyn Paglini. Hello.
 
 [02:47:20] Caller 16:  
-Hello. Hi, I'm here as a third bell.
+Hi, I'm- I'm here. Is this Art Bell?
 
 [02:47:21] Art Bell:  
 Yes.
@@ -2224,10 +2224,10 @@ Yeah.
 Just raise your vibration. They all sing the same tune, and it's the music of the spheres.
 
 [03:12:06] Art Bell:  
-West of the Rockies, you're on the air with Dr. Evelyn Paglini.
+West of the Rockies, you're on the air with Dr. Evelyn Paglini. Hello.
 
-[03:12:09] Caller 23:  
-Hello. Hi, Art.
+[03:12:11] Caller 23:  
+Hi, Art.
 
 [03:12:11] Art Bell:  
 Yes.

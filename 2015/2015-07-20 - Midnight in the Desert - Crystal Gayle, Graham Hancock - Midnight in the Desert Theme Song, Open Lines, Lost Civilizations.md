@@ -1543,10 +1543,16 @@ No, I think it's certainly that's part of it. But I trace it back to a universal
 Okay, boy, we don't have a lot of time left, do we? Hello there, you're on the air. It's midnight, and you're on the air.
 
 [02:54:23] Caller 9:  
-Good afternoon. Oh, good morning. Good morning, actually. Good morning from Scotland. Welcome, Art. How are you doing, my friend?
+Good afternoon. Oh, good morning. Good morning, actually. Good morning from Scotland. Welcome, Art.
+
+[02:54:29] Art Bell:  
+Scotland.
+
+[02:54:30] Caller 9:  
+How are you doing, my friend?
 
 [02:54:33] Art Bell:  
-Scotland. I'm doing very well, thank you.
+I'm doing very well, thank you.
 
 [02:54:34] Caller 9:  
 Wonderful to have you back on the air.

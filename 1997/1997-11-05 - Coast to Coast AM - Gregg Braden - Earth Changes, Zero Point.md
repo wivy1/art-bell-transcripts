@@ -283,10 +283,16 @@ Let me see if I understand. I'm sorry to stop you.
 Sure.
 
 [00:22:09] Art Bell:  
-You're saying when lava is in a molten state, that the electrons within
+You're saying when lava is in a molten state,
+
+[00:22:13] Gregg Braden:  
+Mm-hmm.
+
+[00:22:13] Art Bell:  
+That the electrons within...
 
 [00:22:16] Gregg Braden:  
-The magnetic particles,
+Well, the magnetic particles,
 
 [00:22:18] Art Bell:  
 Magnetic particles, all right, magnetic particles will, like a compass, align themselves with north as a compass with north

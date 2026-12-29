@@ -388,19 +388,25 @@ The Pahrump, immigration. Now that you're back, do you see a change? The new imm
 What do you mean?
 
 [00:38:58] Caller 9 (Chris):  
-Do you think that it has changed quite profoundly as far as since you've left the?
+Do you think that it has changed quite profoundly as far as since you've left, the immigration-
 
 [00:39:05] Art Bell:  
-Oh, you mean Pahrump has Pahrump changed? Uh-huh. No, there's some new stuff here, and Pahrump has grown a little bit. It's very it's very fast growing community, but the basic nature and the character of Pahrump is always is now and what it's always been, and that's kind of the old west. It's the individual, it's the open free space. It's America. I'm Art Bell. This should be very very interesting tonight, Doctor Lee Baumann, author of *God at the Speed of Light: The Melding of Science and Spirituality*, *Window to God: A Physician's Spiritual Pilgrimage*, and *The Akashic Light: Religion's Common Thread*. Beginning his journey as a religious skeptic in the 1970s, Dr. Baumann now writes books defending spirituality based on the incredible link between worldwide descriptions of God and the proven scientific nature of physical light. It's going to be interesting. His first book was considered one of the inspirations for past CBS television series "Joan of Arcadia." Remember that Lee has also been featured in the TV documentaries. Well, actually, a couple of them. TV documentaries: "The Evidence for Heaven" and "The Search for Heaven," both Grizzly Adams productions. Doctor Baumann, welcome to Coast to Coast AM.
+Oh, you mean Pahrump? Has Pahrump changed?
+
+[00:39:07] Caller 9 (Chris):  
+Uh-huh.
+
+[00:39:08] Art Bell:  
+No, there's some new stuff here, and Pahrump has grown a little bit. It's very it's very fast growing community, but the basic nature and the character of Pahrump is always is now and what it's always been, and that's kind of the old west. It's the individual, it's the open free space. It's America. I'm Art Bell. This should be very very interesting tonight, Doctor Lee Baumann, author of *God at the Speed of Light: The Melding of Science and Spirituality*, *Window to God: A Physician's Spiritual Pilgrimage*, and *The Akashic Light: Religion's Common Thread*. Beginning his journey as a religious skeptic in the 1970s, Dr. Baumann now writes books defending spirituality based on the incredible link between worldwide descriptions of God and the proven scientific nature of physical light. It's going to be interesting. His first book was considered one of the inspirations for past CBS television series "Joan of Arcadia." Remember that Lee has also been featured in the TV documentaries. Well, actually, a couple of them. TV documentaries: "The Evidence for Heaven" and "The Search for Heaven," both Grizzly Adams productions. Doctor Baumann, welcome to Coast to Coast AM.
 
 [00:40:46] T. Lee Baumann:  
 Well, Art, thank you. It is a pleasure to be on Coast to Coast.
 
 [00:40:50] Art Bell:  
-Is this your first visit to Coast to Coast?
+Is this your first visit?
 
-[00:40:54] T. Lee Baumann:  
-It is. Yes.
+[00:40:53] T. Lee Baumann:  
+To Coast to Coast it is, yes.
 
 [00:40:55] Art Bell:  
 Yes. Uh huh. Yes, I thought so. All right, Doctor. Now that we have you introduced, I am going to take a very brief break, and we're going to dive into the material. All right.
@@ -439,7 +445,13 @@ Oh, let's see. I graduated from medical school in 1976.
 So it's been about 30 years.
 
 [00:42:52] Art Bell:  
-Yeah, for a while now. Are you still actively practicing?
+Yeah, for a while now.
+
+[00:42:54] T. Lee Baumann:  
+It has.
+
+[00:42:55] Art Bell:  
+Are you still actively practicing?
 
 [00:42:56] T. Lee Baumann:  
 I am not. I got into administrative medicine, basically working for insurance companies back in 1990, and I've just slowly reduced my workload since that time. Especially when I got into this writing, it has just been an overwhelming thrill to be able to influence, you know, so many people without having to without the laying on of hands.

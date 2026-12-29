@@ -1112,10 +1112,10 @@ Hello. This is Dan in Virginia.
 Yes, sir.
 
 [01:27:59] Caller 2 (Dan):  
-I have about three quick questions, Dan. Do you have any recollection of being abducted yourself? This is my first question. And the second one is, have you been checked for implants? Art Bell did have, if I'm not mistaken, Art. I think he had some pictures of some tiny implants on his website a year ago.
+I have about three quick questions, Dan. Do you have any recollection of being abducted yourself? This is my first question. And the second one is, have you been checked for implants? Art Bell did have, if I'm not mistaken, Art, I think you had some pictures of some tiny implants on your website a year ago.
 
-[01:28:24] Art Bell:  
-Yeah. Yep. They're probably still there.
+[01:28:22] Art Bell:  
+Oh yes. Oh yes. Yeah. You- Yep. They're probably still there.
 
 [01:28:26] Caller 2 (Dan):  
 And that's the second part. And the third part: Are you sure you were communicating with aliens?
@@ -1226,10 +1226,16 @@ I definitely would.
 It was a very, very adventurous time. I was totally enamored by the whole thing after getting over the shock of the actual information itself. But you know this had validated every person's childhood dream actually there's life elsewhere, you know.
 
 [01:36:04] Caller 4 (Scott):  
-Yeah, or maybe their nightmare too, though. Well, because first of all, the morality of it they've kidnapped your mother, genetically altered her, and directed your life to be in the military.
+Yeah, or maybe their nightmare too, though. Well, because first of all, the morality of it they've kidnapped your mother, genetically altered her, and directed your life to be in the military. I'd be-
 
-[01:36:20] Art Bell:  
-I'd be well. They didn't genetically alter her. That you know, that's a good point. He said, "I'd be angry." They did abduct your own mother. They genetically altered you, and now they're using you. And I would think that would, as a caller, Joe said, I think that would produce.
+[01:36:19] Dan Sherman:  
+Well, they didn't genetically alter her. They genetically-
+
+[01:36:20] Caller 4 (Scott):  
+I'd be angry.
+
+[01:36:22] Art Bell:  
+You know, that's a good point. He said, "I'd be angry." They did abduct your own mother. They genetically altered you, and now they're using you. And I would think that would, as a caller, Joe said, I think that would produce.
 
 [01:36:36] Dan Sherman:  
 Well, that's not that wasn't my immediate thought. My immediate thoughts were, "Wow, this is pretty cool."
@@ -2306,7 +2312,13 @@ Well, again, a lot of these conversations I had over time, and I kind of assimil
 All right, that's pretty general. You said, yeah, yeah. You said your impression was that they had a shorter lifespan. Can you give me a sense of what added up to that impression?
 
 [02:58:15] Dan Sherman:  
-Well, we were discussing. I think I actually one of the. I think that same discussion. I asked him about the sexes, and you know, if they have a sex, right, sexes and things like that, right, and. And they said he said yes. They have two different sexes, and then somehow we got into the conversation of, and again, this isn't a lengthy you know conversation where you're talking for four hours. I understand. This is they when we did discuss informally, the discussions probably went on for about a minute or even less sometimes. Sure. But I did ask him, and then I guess the question, my thought evolved into their lifespan when they died, and I think that's when I discovered it. But again, when I say I got the impression, it's because the intuitive communication is not a you know. It's not word after word after word. Right. It's not linear. It's a very non-linear communication.
+Well, we were discussing. I think I actually one of the. I think that same discussion. I asked him about the sexes, and you know, if they have a sex, right, sexes and things like that, right, and. And they said he said yes. They have two different sexes, and then somehow we got into the conversation of, and again, this isn't a lengthy you know conversation where you're talking for four hours. I understand. This is they when we did discuss informally, the discussions probably went on for about a minute or even less sometimes.
+
+[02:58:53] Art Bell:  
+Sure.
+
+[02:58:54] Dan Sherman:  
+But I did ask him, and then I guess the question, my thought evolved into their lifespan when they died, and I think that's when I discovered it. But again, when I say I got the impression, it's because the intuitive communication is not a you know. It's not word after word after word. Right. It's not linear. It's a very non-linear communication.
 
 [02:59:24] Art Bell:  
 All right, makes sense to me. East of the Rockies, you're on the air with Dan Sherman. Hello.

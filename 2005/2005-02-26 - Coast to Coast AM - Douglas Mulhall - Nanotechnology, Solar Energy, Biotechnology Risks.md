@@ -1481,7 +1481,31 @@ So in my mind, Douglas, I visualize a scientist holding a I don't know a test tu
 Nanobots.
 
 [02:01:14] Art Bell:  
-Nanobots, a gray goo things in his hand. And oops, dropping it, and then I picture the floor in front of him slowly radiating out, turning gray, and until it's enveloping first his house, then the city, then the state, then the world.
+Nanobots, a gray goo things in his hand. And oops, dropping it, and then I picture the floor in front of him slowly radiating out,
+
+[02:01:27] Douglas Mulhall:  
+Right.
+
+[02:01:27] Art Bell:  
+Turning gray,
+
+[02:01:28] Douglas Mulhall:  
+Right.
+
+[02:01:28] Art Bell:  
+And until it's developing first his house, then
+
+[02:01:31] Douglas Mulhall:  
+Right.
+
+[02:01:32] Art Bell:  
+The city, then the state,
+
+[02:01:33] Douglas Mulhall:  
+And that's the nightmare vision.
+
+[02:01:33] Art Bell:  
+Then the world.
 
 [02:01:35] Douglas Mulhall:  
 Yeah.

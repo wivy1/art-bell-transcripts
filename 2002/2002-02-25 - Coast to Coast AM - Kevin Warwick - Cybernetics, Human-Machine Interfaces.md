@@ -511,16 +511,16 @@ Oh, really? His and hers?
 Yep, yep. Which I'm, well, I'm delighted about, but also, you know, it's not forced her in any way, of course.
 
 [00:40:45] Art Bell:  
-Well, now, how'd you pull that one off? I mean, did you go and listen, hon? I got this idea.
+Well, now, how'd you pull that one off? I mean, did you go and, "Listen, hon, I've got this idea"?
 
 [00:40:51] Kevin Warwick:  
-Exactly.
+Exactly, exactly.
 
 [00:40:51] Art Bell:  
-Exactly. Really?
+Really? Really?
 
-[00:40:52] Kevin Warwick:  
-Well, well, I think the she's sort of pulled along by the excitement of the whole experiment, and it depends on how mine goes. As long as everything is all right, so there's a lot of ifs and buts. Mine has to be okay and medically it's working all right, and there's no physical problems. But really, what we want to do is to send signals from nervous system to nervous system. Yeah.
+[00:40:53] Kevin Warwick:  
+Well, well, I think the... she's, she's sort of pulled along by the excitement of the whole experiment, and it depends on how mine goes. As long as everything is all right, so there's a lot of ifs and buts. Mine has to be okay and medically it's working all right, and there's no physical problems. But really, what we want to do is to send signals from nervous system to nervous system. Yeah.
 
 [00:41:16] Art Bell:  
 When you approach the surgeons about this, and you know you show them what you want to do.

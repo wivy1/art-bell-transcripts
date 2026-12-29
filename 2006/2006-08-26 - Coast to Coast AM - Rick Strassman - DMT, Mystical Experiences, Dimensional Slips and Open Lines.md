@@ -780,7 +780,13 @@ Listen, Art. I know you're quite an avid fan of amateur - well, not amateur radi
 Amateur radio. That's correct. Ham radio.
 
 [01:21:20] Caller 13:  
-Ham radio. I'm sorry. I was wondering how do you feel about computers?
+Ham radio. I'm sorry.
+
+[01:21:22] Art Bell:  
+That's all right.
+
+[01:21:22] Caller 13:  
+I was wondering how do you feel about computers?
 
 [01:21:26] Art Bell:  
 I love computers. I am surrounded by computers.
@@ -936,7 +942,13 @@ Of course, of course, I've never. Well, you know, I saw him once after that to c
 Oh, yeah, that'd be interesting. And what did he say?
 
 [01:35:48] Caller 16 (Paul):  
-I said, number one, I started off with, "You're a snake," and number two, what?
+I said, number one, I started off with, "You're a snake,"
+
+[01:35:52] Art Bell:  
+At the least.
+
+[01:35:52] Caller 16 (Paul):  
+And number two - what?
 
 [01:35:55] Art Bell:  
 At the least.

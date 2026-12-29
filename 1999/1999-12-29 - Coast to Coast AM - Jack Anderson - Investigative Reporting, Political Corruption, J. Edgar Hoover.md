@@ -39,7 +39,7 @@ No, no, no, no.
 Well, no, I'm serious now. You said the cradle. That is the cradle of civilization.
 
 [00:28:32] Caller 1 (Fritz):  
-Well, that's the civilized spot is Bethlehem, Jerusalem, that area.
+Well, that's the civilized spot is Bethlehem, Jerusalem, that area. The uncivilized on the other side.
 
 [00:28:38] Art Bell:  
 Well, that's a Christian. That's a Christian center. But there, you know, a lot of people argue that Saddam's homeland is really the center, the cradle of civilization.
@@ -57,10 +57,10 @@ Well, that's my visualization,
 And yeah, I know you've got a great heart, but it's it wouldn't work out that way, Fritz.
 
 [00:29:23] Caller 1 (Fritz):  
-It's a wake-up call. That doesn't mean they're going to land. It's just as simple. It's just spoon feeding again because there'd be people
+It's a wake-up call. That doesn't mean they're going to land. It's just as simple. It's just spoon feeding again because in Israel-
 
 [00:29:30] Art Bell:  
-Out there, Fritz, shooting they're shooting at them so fast your head would spin. There was a story. Listen, Fritz, I appreciated earlier today about one hunter who killed another while he was trying to kill a deer. That was just a mistake. If aliens landed, first of all, obviously, why land at the White House, right? Can you imagine if the aliens landed in Baghdad? They'd be taken to Saddam Hussein underground somewhere, and he'd say, "Boy, have I got a deal for you!" Now Fritz has a good heart, but most people would view them as enemies if they landed here for sure. And the lead would fly. I've said it a million times. A little gray or green guy walking down the ramp wouldn't last 10 seconds. He'd weigh more in lead than he did an alien body. Herbs or whatever unit of measurement they have. West of the Rockies, you're on the air. Hi.
+There'd be people out there, Fritz, shooting at them so fast your head would spin. There was a story - listen, Fritz, I appreciate it - earlier today about one hunter who killed another while he was trying to kill a deer. That was just a mistake. If aliens landed, first of all, obviously, why land at the White House, right? Can you imagine if the aliens landed in Baghdad? They'd be taken to Saddam Hussein underground somewhere, and he'd say, "Boy, have I got a deal for you!" Now Fritz has a good heart, but most people would view them as enemies if they landed here for sure. And the lead would fly. I've said it a million times. A little gray or green guy walking down the ramp wouldn't last 10 seconds. He'd weigh more in lead than he did an alien body. Herbs or whatever unit of measurement they have. West of the Rockies, you're on the air. Hi.
 
 [00:30:31] Caller 2 (Mike):  
 Let me extinguish my radio.

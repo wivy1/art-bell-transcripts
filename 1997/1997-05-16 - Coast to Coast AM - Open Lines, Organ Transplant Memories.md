@@ -1287,7 +1287,7 @@ Was while they were pregnant.
 I know.
 
 [01:19:29] Caller 17 (Trudy):  
-Seven women, and one thing that you left out about them is that they were all of them poor women.
+Seven hundred women, and one thing that you left out about them is that they were all of them poor women.
 
 [01:19:36] Art Bell:  
 Well, the Tuskegee, yes, you're correct. Tuskegee, of course, was black men. Yes,

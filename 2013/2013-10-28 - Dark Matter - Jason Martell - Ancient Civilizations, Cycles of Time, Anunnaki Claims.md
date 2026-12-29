@@ -1277,14 +1277,23 @@ Okay, so you think time travel is a reality and in use constantly?
 [02:40:43] Jason Martell:  
 I unfortunately do, but I don't fully comprehend it.
 
-[02:40:46] Art Bell:  
+[02:40:45] Art Bell:  
+Okay. That's all right.
+
+[02:40:46] Jason Martell:  
 Yeah.
 
 [02:40:47] Art Bell:  
 On Skype, Jim, you're on the air.
 
 [02:40:50] Caller 9 (Jim):  
-Ah, hi, Art. Hi. There's a little bit of delay, so my timing's a little bit off.
+Ah, hi, Art.
+
+[02:40:51] Art Bell:  
+Hi.
+
+[02:40:53] Caller 9 (Jim):  
+There's a little bit of delay, so my timing's a little bit off.
 
 [02:40:56] Art Bell:  
 Well, just turn your radio off, and not to worry.

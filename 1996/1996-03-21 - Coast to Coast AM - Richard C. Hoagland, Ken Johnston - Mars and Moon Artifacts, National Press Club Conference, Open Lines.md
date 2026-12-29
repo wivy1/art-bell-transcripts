@@ -2186,10 +2186,7 @@ All right, thank you.
 Sure enough.
 
 [02:47:24] Art Bell:  
-Good to hear. Obviously, Richard got a lot more coverage than he thought he got, or we thought he got. I mean, I've seen articles here now on AP and all kinds of articles, and apparently worldwide coverage. So this ball game is not over yet, folks. I'm glad that we were able to bring you this substantial update tonight. Very pleased indeed to have been able to do that. West of the Rockies, you're on the air.
-
-[02:47:50] Art Bell:  
-Hi.
+Good to hear. Obviously, Richard got a lot more coverage than he thought he got, or we thought he got. I mean, I've seen articles here now on AP and all kinds of articles, and apparently worldwide coverage. So this ball game is not over yet, folks. I'm glad that we were able to bring you this substantial update tonight. Very pleased indeed to have been able to do that. West of the Rockies, you're on the air. Hi.
 
 [02:47:51] Caller 20 (John):  
 Hi, Art. This is John in Pasadena, California, KABC country.

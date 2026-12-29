@@ -127,10 +127,10 @@ Absolutely incredible. I mean that is incredible.
 Yes, and the fact that we've been trying to back engineer, and that we haven't gotten much further now than where they began 50 years ago, says something about the kind of technology involved.
 
 [00:09:13] Art Bell:  
-I'm not surprised. That's an incredible report, absolutely incredible.
+I'm not surprised. That's an incredible report, absolutely incredible. And of course-
 
 [00:09:17] Linda Moulton Howe:  
-And of course, yeah, and it goes on because Santilli had told me that in the autopsy on the being that we have not seen that is under the control of Volker Spielberg in Germany, that the other humanoid had a sort of blemished and shriveled look to the skin, and Santilli had almost, I guess, he had just inferred that that was an older being.
+Well, it- yeah, and it goes on because Santilli had told me that in the autopsy on the being that we have not seen that is under the control of Volker Spielberg in Germany, that the other humanoid had a sort of blemished and shriveled look to the skin, and Santilli had almost, I guess, he had just inferred that that was an older being.
 
 Well, Bob Shell, in talking about these panels and the individuation of the panels, he said that there is some possible indication that the autopsy that none of us has seen is actually the being that was dead at this crash site when they arrived on the morning of June 3rd, and that what the cameraman photographed in Fort Worth in July of '47, the two beings and the one that we've seen, that the one we've seen would be the wounded humanoid at the site June 3rd. That Spielberg has the autopsy on the first dead creature, which the cameraman said was put on ice in a truck and hauled off to Wright-Patterson. And the doctors who have seen the autopsy on the second one said it could have been preserved on ice and still had that fluid blood come out from the scalpel, leaving a- two more, uh, for a third one to match. The cameraman said he flew back 2 years later in 1949 to do an autopsy on another one, leaving in the Bob Shell scenario one being still alive.
 
@@ -379,13 +379,19 @@ Yes,
 Comfort, realization that there is more. We are souls inhabiting a fleshly body. There's more to us than even the most imaginative of us tend to believe.
 
 [00:30:37] Art Bell:  
-Okay, I've heard. As a matter of fact, they even did a piece on this on 20/20 or 60 Minutes. Forget what it was. Doesn't matter. They had a doctor say, "Well, we believe this area that people go to, or this light they see, is the brain which is dying from the outside in, and as the outside dies, you see this core of light which is in fact the core of your brain." Mm-hmm. Mm-hmm. In an attempt to explain it medically.
+Okay, I've heard. As a matter of fact, they even did a piece on this on 20/20 or 60 Minutes. Forget what it was. Doesn't matter. They had a doctor say, "Well, we believe this area that people go to, or this light they see, is the brain which is dying from the outside in, and as the outside dies, you see this core of light which is in fact the core of your brain."
+
+[00:31:02] Brad Steiger:  
+Mm-hmm. Mm-hmm.
+
+[00:31:03] Art Bell:  
+In an attempt to explain it medically.
 
 [00:31:06] Brad Steiger:  
-Right.
+Right. Right.
 
 [00:31:07] Art Bell:  
-Right. If you were standing in front of that doctor and listening to that, what would you say?
+If you were standing in front of that doctor and listening to that, what would you say?
 
 [00:31:11] Brad Steiger:  
 Well, I guess one thing I would say is you haven't been there. It's fine to theorize about these things.
@@ -583,10 +589,10 @@ In those places, Art, I have to dissociate myself. I mean, I know, again through
 But in those cases, I have to. Or like you say, I mean, I guess what it did for me too, because I had intellectualized this so much, I realized here again, my massive intellect didn't help at all in that case. I mean, that door went flying off its hinges. Something came up. Something you could not understand. Something you couldn't put in the test tube. Something you couldn't put in the formula and explain away. There was an intelligence. There was a force. There was an energy in that house that didn't want to be messed with.
 
 [00:44:47] Art Bell:  
-How many?
+How many? Yeah, obviously.
 
 [00:44:48] Brad Steiger:  
-Obviously, it wanted to be respected.
+It wanted to be respected.
 
 [00:44:50] Art Bell:  
 How many of- yeah, respected. How many of you were lifted into the air?

@@ -1066,7 +1066,7 @@ All right, if I can actually pin down one of your positions, I think it is that 
 Yeah,
 
 [01:49:07] Art Bell:  
-In order to benefit the modern industrial complex, our nation or yours, right?
+In order to benefit the military-industrial complex, our nation or yours, right?
 
 [01:49:14] Neil Sanders:  
 Yes, I think so. But how they are fomented to happen is interesting. Whether how direct a hand in it, whether like in the first World Trade Center bombing, the FBI are actually giving him the bomb, which was proven, by the way, which he moved to a different place, so it didn't cause the disruption that actually happened, or whether it's just fomenting radicalisation groups and allowing them to do certain things. Yeah, I mean that that has happened many, many, many times throughout history, and I wouldn't be surprised if certain elements of intelligence agencies allowed that to happen on 9/11. I'm very, very suspicious of the official explanation, which I believe has a lot of holes in the narrative.

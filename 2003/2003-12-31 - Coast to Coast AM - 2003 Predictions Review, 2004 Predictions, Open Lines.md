@@ -646,10 +646,10 @@ Yep.
 An earthquake, and so is that
 
 [00:29:27] Caller 9:  
-All kinds of
+All kinds of it.
 
-[00:29:27] Art Bell:  
-It? Was that the good news or the bad news?
+[00:29:28] Art Bell:  
+Was that the good news or the bad news?
 
 [00:29:33] Caller 9:  
 Well, I guess it depends on if you've ever lived in New Mexico or not.
@@ -1903,13 +1903,25 @@ Well, do you know what? If you go around saying things that are unpopular or tha
 Yeah,
 
 [01:19:51] Caller 28 (Randy):  
-You will lose your job, or well, probably you'll be a cast out. You no one will speak to you. You won't be able to shop there.
+You will lose your job, or-
+
+[01:19:53] Art Bell:  
+Well, probably.
+
+[01:19:54] Caller 28 (Randy):  
+You'll be a cast out. You- no one will speak to you. You won't be able to shop there or anything like that.
 
 [01:19:59] Art Bell:  
 Well, I know, but that's not the same as being shot in other countries around the world.
 
-[01:20:03] Caller 28 (Randy):  
-Oh, hey, you're right. You're right there.
+[01:20:02] Caller 28 (Randy):  
+No, it's not.
+
+[01:20:03] Art Bell:  
+Oh, hey. Hey.
+
+[01:20:04] Caller 28 (Randy):  
+Yeah, you're right. You're right there.
 
 [01:20:05] Art Bell:  
 In other countries, they shoot you when they don't like what you say. Here, we don't do that. I mean, yeah, sure, you can make yourself a social outcast by saying idiotic stuff.

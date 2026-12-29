@@ -1597,7 +1597,7 @@ Okay. Well, the first thing they did is about a year ago when they were in Musse
 You don't mean in a metaphoric sense. You mean
 
 [01:48:58] Caller 12:  
-I mean in a literal.
+I mean in a literal sense.
 
 [01:48:59] Art Bell:  
 You mean really hang him?

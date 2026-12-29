@@ -993,7 +993,7 @@ Sure do.
 How do you get to weigh 250 eating vegetables?
 
 [01:07:39] Caller 1:  
-Well, I do eat dairy products and occasionally have eggs, but I eat no meat or fish.
+Well, I do eat dairy products and occasionally have eggs, but I eat no meat or fish all these years.
 
 [01:07:45] Art Bell:  
 You mean you eat those unborn chickens?
@@ -1454,7 +1454,13 @@ Okay, so they can get it one of two ways. But if they call your number, they get
 Yes, exactly. Calling the other number, they get just the book without a chicken scratch in it.
 
 [01:42:18] Art Bell:  
-Not likely. Most of them are going to want an autographed copy. 940 is the area code. 940-748-2048. All right. This is a tough question. You can choose not to answer this if you like. Comes from Greg in British Columbia, and he says, "Art, ask Don if he believes animals have souls.
+Not likely. Most of them are going to want an autographed copy. 940 is the area code. 940-748-2048. All right. This is a tough question. You can choose not to answer this if you like.
+
+[01:42:33] Don Zaidle:  
+All right.
+
+[01:42:33] Art Bell:  
+Comes from Greg in British Columbia, and he says, "Art, ask Don if he believes animals have souls.
 
 [01:42:41] Don Zaidle:  
 No.
@@ -1709,7 +1715,13 @@ All right. Question: A pack of dogs. It does not constitute, you know, more than
 Well, you were fortunate.
 
 [02:04:13] Caller 9 (Dorn):  
-I know I was. Well, I had options too. I had a tree, but I also had an umbrella, and they were about 100 yards off.
+I know I was. Well, I had options too.
+
+[02:04:14] Don Zaidle:  
+You were quite fortunate.
+
+[02:04:15] Caller 9 (Dorn):  
+I had a tree, but I also had an umbrella, and they were about 100 yards off.
 
 [02:04:20] Art Bell:  
 Trees and umbrellas are good.

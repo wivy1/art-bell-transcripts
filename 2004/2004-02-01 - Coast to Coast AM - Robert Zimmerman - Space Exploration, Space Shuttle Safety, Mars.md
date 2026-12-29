@@ -1250,7 +1250,13 @@ No.
 Not pottery.
 
 [01:11:14] Robert Zimmerman:  
-Nothing. Sadly, I mean, I talked to Mike Malin, who runs the, who basically owns the company that runs the camera on Global Surveyor that's been orbiting Mars now for almost six years, taking pictures. And he told me, you know, when they took the close-up of the face, he was he really wished he'd seen a structure there, but it wasn't. It was a mesa, and it was a very strange mesa. It definitely was geologically totally inexplicable by Earth processes, though wind, some form of wind and erosion was going on, but it was not like what you see on Earth. But he was really actually disappointed. He said, "I wished it had been artificial. It wasn't." As that's the unfortunate, you know. So, so no, unfortunately, no. I haven't seen anything, and neither have they. And they wish they could.
+Nothing. Sadly, I mean, I talked to Mike Malin, who runs the, who basically owns the company that runs the camera on Global Surveyor that's been orbiting Mars now for almost six years, taking pictures.
+
+[01:11:26] Art Bell:  
+Yes, yes.
+
+[01:11:28] Robert Zimmerman:  
+And he told me, you know, when they took the close-up of the face, he was he really wished he'd seen a structure there, but it wasn't. It was a mesa, and it was a very strange mesa. It definitely was geologically totally inexplicable by Earth processes, though wind, some form of wind and erosion was going on, but it was not like what you see on Earth. But he was really actually disappointed. He said, "I wished it had been artificial. It wasn't." As that's the unfortunate, you know. So, so no, unfortunately, no. I haven't seen anything, and neither have they. And they wish they could.
 
 [01:12:02] Art Bell:  
 All right.
@@ -1526,7 +1532,13 @@ I think it was appalling. Actually, here was Dennis Tito, a free American. He's 
 Well, yeah. What I've been trying to figure out where our objection was, and I still haven't. I really haven't. What inner part of America objected to that? Was it?
 
 [01:34:28] Robert Zimmerman:  
-Well, I'll tell you. It's very strange, but I mean, it's a macro science. We're coming across the same thing. Americans today seem to want everything to be command from above. I was on a radio show the other day, and I get one call that says, "No, no, the government should run our space program. No one else can do it." And another caller says, "No, no, the government shouldn't do it. We should have a corporate board dictate terms." And my answer was, "No, we should have the citizens should do it, and no one should tell them how to do it." But people seem to want it to be centralized from the top. It's very strange. I find it very baffling. We're supposed to be freedom, you know, free and oriented, and citizens choose. Instead, we want a centralized bureaucracy. It's really strange.
+Well, I'll tell you, Art. It's very strange, but-
+
+[01:34:31] Art Bell:  
+I mean, is it sacrosanct?
+
+[01:34:32] Robert Zimmerman:  
+I keep coming across the same thing. Americans today seem to want everything to be command from above. I was on a radio show the other day, and I get one call that says, "No, no, the government should run our space program. No one else can do it." And another caller says, "No, no, the government shouldn't do it. We should have a corporate board dictate terms." And my answer was, "No, we should have the citizens should do it, and no one should tell them how to do it." But people seem to want it to be centralized from the top. It's very strange. I find it very baffling. We're supposed to be freedom, you know, free and oriented, and citizens choose. Instead, we want a centralized bureaucracy. It's really strange.
 
 [01:35:10] Art Bell:  
 Of all the people you know, and I know a few myself, Robert, who are planning private enterprise missions into space, and I mean completely private sector here. We're talking to hotels and you know things across that line. So if they didn't want to see Tito up there bounding around, they how are they going to feel about a five-star hotel?

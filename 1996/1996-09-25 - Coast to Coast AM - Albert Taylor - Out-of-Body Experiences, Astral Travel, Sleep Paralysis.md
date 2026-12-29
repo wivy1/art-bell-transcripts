@@ -2608,7 +2608,16 @@ I couldn't control what else went on. I could control what I did.
 When you say you couldn't, did you try?
 
 [03:37:28] Caller 11 (Christy):  
-Did I try to control what they did? No, I didn't. I didn't do that.
+Did I try to control what they did?
+
+[03:37:29] Albert Taylor:  
+Mm-hmm.
+
+[03:37:30] Caller 11 (Christy):  
+No, I didn't. I didn't do that.
+
+[03:37:31] Albert Taylor:  
+Yeah.
 
 [03:37:32] Albert Taylor:  
 See, you know, it's kind of like you're driving down the freeway, and a car cuts in front of you. And instead of using the wheel to maneuver out from the way of the car, meaning change lanes, what you did is you panicked and put your hands over your eyes.

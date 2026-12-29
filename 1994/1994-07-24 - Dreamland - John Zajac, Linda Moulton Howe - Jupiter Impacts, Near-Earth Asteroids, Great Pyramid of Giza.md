@@ -1476,7 +1476,7 @@ Hello, Carson, California.
 Yes, Carson.
 
 [01:55:35] Caller 14:  
-I'm curious. One of the interesting Bible verses your guest hasn't alluded to, at least from what I've heard, is the one where a star called Wormwood apparently falls in all fresh water, making all fresh water undrinkable and deadly. And some prophecy-type preacher in the radio has equated that star to be some kind of mineral that is actually poisonous to the fresh water system.
+I'm curious. One of the interesting Bible verses your guest hasn't alluded to, at least from what I've heard, is the one where a star called Wormwood apparently falls in all fresh water, making all fresh water undrinkable and deadly. And some prophecy-type preachers in the radio have equated that star to be some kind of mineral that is actually poisonous to the fresh water system.
 
 And I'm curious, is your guest aware of any asteroid or comet that potentially has some kind of a mineral or a compound in it that could do that kind of damage to all fresh water?
 

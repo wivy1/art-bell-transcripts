@@ -62,7 +62,7 @@ The theory I'm proposing is that language is twofold. That as the human brain is
 Right, and again, the more emotional the person is,
 
 [00:08:53] David John Oates:  
-Correct, and it's extremely predictable in point of fact. In an in argument situation, you may get reversals once every two or three seconds. If you've got a public speech where someone's reading a script and they're extremely left-brained, there's not much emotion. You will get the once every thirty seconds to a minute.
+Correct, and it's extremely predictable in point of fact. In a strong argument situation, you may get reversals once every two or three seconds. If you've got a public speech where someone's reading a script and they're extremely left-brained, there's not much emotion. You will get the once every thirty seconds to a minute.
 
 [00:09:17] Art Bell:  
 Hey, David.
@@ -116,7 +116,7 @@ It's been approved by the United States Department of Labor as a certified occup
 All right, all right. Well, in a way, one would seem to suggest the other. I mean, why would they recognise as a valid occupation something that is not valid?
 
 [00:13:44] David John Oates:  
-A good question. I guess I'm just trying to form the distinction between an occupation and a certified science. I don't want to come out and say the United States government recognises this as a science because that is not what the Department of Labor certification is. But yes, you're quite right. We in our proposal we put forward a mount and a fact, and they went through and they accepted it. I was actually quite stunned, quite frankly, when I got the but yeah, it means that we do have some recognition. Good, as does the state of California recognize me as an instructive language pathology. We have a university in Australia currently, the Monash University, our town, Melbourne, Australia, who have just in the last couple of months begun the first field studies or the first official studies where they're trying to replicate my very early experiment. So we are now so that she finally started the long process for official academic acceptance of this as a brand new science.
+A good question. I guess I'm just trying to form the distinction between an occupation and a certified science. I don't want to come out and say the United States government recognises this as a science because that is not what the Department of Labor certification is. But yes, you're quite right. We in our proposal we put forward a mountain of facts, and they went through and accepted it. I was actually quite stunned, quite frankly, when I got the but yeah, it means that we do have some recognition. Good, as does the state of California recognize me as an instructive language pathology. We have a university in Australia currently, the Monash University, our town, Melbourne, Australia, who have just in the last couple of months begun the first field studies or the first official studies where they're trying to replicate my very early experiment. So we are now so that she finally started the long process for official academic acceptance of this as a brand new science.
 
 [00:14:54] Art Bell:  
 Ah, it is also a very dangerous science for those who are being reversed, and for those who do the reversing, and by that I mean everybody knows there was a fire.
@@ -464,7 +464,7 @@ Yes, yes, it is. And as I say, once every 10 seconds of speech, I keep on saying
 Well, David, are you surprised that they tried to burn you out?
 
 [00:51:45] David John Oates:  
-I'm not anymore. No, I really wasn't. Well, I was surprised at the time. Yeah, I mean, I came to America very naive. I must admit, I kind of figured everyone will be thrilled to bits about this. And but I've begun to see that the that people have a strong, invested interest on keeping their secrets hidden. And any technology that reveals that is has got to be extremely threatening to the power structures. That I can't see how our society can survive unless we come to a state of truth and honesty and candority. But you know, maybe that's just my naivety.
+I'm not anymore. No, I really wasn't. Well, I was surprised at the time. Yeah, I mean, I came to America very naive. I must admit, I kind of figured everyone will be thrilled to bits about this. And but I've begun to see that the that people have a strong, invested interest on keeping their secrets hidden. And any technology that reveals that is has got to be extremely threatening to the power structures. That I can't see how our society can survive unless we come to a state of truth and honesty and congruity. But you know, maybe that's just my naivety.
 
 [00:52:24] Art Bell:  
 Well, I want you to be safe, and I'm not sure you're safe doing this. I'm really not sure you're safe doing this, and I mean that's obvious as a result of the fire. But

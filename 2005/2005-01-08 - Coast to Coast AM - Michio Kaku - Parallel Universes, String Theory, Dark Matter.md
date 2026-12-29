@@ -107,10 +107,10 @@ Right.
 And it's incredible. I mean, you know, people are wearing sandals and shorts here now.
 
 [00:17:49] Art Bell:  
-Well, it's changing everywhere. Thank you very much. And as I mentioned here, we're being inundated. I wonder if perhaps the desert is in the process of rejecting its desertness. In other words, I wonder. I mean, pretty soon, certainly the amount of water we're getting is reaching down to seeds that have not germinated. I'm sure since dinosaurs tromped around the earth, and if this keeps up, they're going to grow. And I have no idea what will come out of this stuff we call well, this dirt, if you want to call it. It's not really dirt. It's more like baby powder. My neighbor, one of my neighbors, describes our dirt as more like baby powder, and you can imagine what that does when it gets wet. But deep down, way deep down, in areas that haven't seen water perhaps in thousands of years, lay seeds of well, who knows? East of the Rockies, you're on the air.
+Well, it's changing everywhere. Thank you very much. And as I mentioned here, we're being inundated. I wonder if perhaps the desert is in the process of rejecting its desertness. In other words, I wonder. I mean, pretty soon, certainly the amount of water we're getting is reaching down to seeds that have not germinated. I'm sure since dinosaurs tromped around the earth, and if this keeps up, they're going to grow. And I have no idea what will come out of this stuff we call well, this dirt, if you want to call it. It's not really dirt. It's more like baby powder. My neighbor, one of my neighbors, describes our dirt as more like baby powder, and you can imagine what that does when it gets wet. But deep down, way deep down, in areas that haven't seen water perhaps in thousands of years, lay seeds of well, who knows? East of the Rockies, you're on the air. Hello.
 
 [00:18:55] Caller 3 (Wade):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:18:56] Art Bell:  
 Yes.
@@ -1787,10 +1787,10 @@ Must be very satisfying.
 Yeah, it's very gratifying.
 
 [02:39:52] Art Bell:  
-All right, first-time caller line. You're on the air with Dr. Kaku.
+All right, first-time caller line. You're on the air with Dr. Kaku. Hi.
 
 [02:39:56] Caller 15 (Sheldon):  
-Hi. Hi. This is Sheldon in Santa Maria, California. Listening on 1240 KSMA.
+Hi. This is Sheldon in Santa Maria, California. Listening on 1240 KSMA.
 
 [02:40:00] Art Bell:  
 Yes, sir.
@@ -1811,10 +1811,10 @@ However, real quantum computers, we think, will be developed perhaps in the next
 Excellent.
 
 [02:41:43] Art Bell:  
-Again, science meets the metaphysical in a way. So amazing. Wildcard line, you're on the air with Dr. Kaku.
+Again, science meets the metaphysical in a way. So amazing. Wildcard line, you're on the air with Dr. Kaku. Hi.
 
 [02:41:52] Caller 16:  
-Hi. Hi, Dr. Kaku. Hi, Art. You have a great program.
+Hi, Dr. Kaku. Hi, Art. You have a great program.
 
 [02:41:54] Art Bell:  
 Thank you.
@@ -1931,10 +1931,10 @@ Oh, it has.
 And planets and stars. So I definitely think that we should save the Hubble Space Telescope. Otherwise, it's a $1 billion waste.
 
 [02:47:10] Art Bell:  
-Ah, it's a lot of money. West of the Rockies, you're on the air with Dr. Kaku.
+Ah, it's a lot of money. West of the Rockies, you're on the air with Dr. Kaku. Hi.
 
 [02:47:15] Caller 18 (Armando):  
-Hi. Hi, this is Armando from Ventura, California.
+Hi, this is Armando from Ventura, California.
 
 [02:47:17] Art Bell:  
 Okay, you're gonna have to yell a little bit. You're not too loud. Go ahead.

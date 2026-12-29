@@ -689,7 +689,7 @@ Oh, how right you are. Oh, how right you are.
 Yes.
 
 [01:03:33] Harlot the Witch:  
-We're waiting for the fulfillment of that quickening, if you will. We call it the beginning and the coming of the apocalypse, the beginning of the end that is to come. We do not go out and do different things. There's no one in my coven that even uses a hallucinogenic drug. We do not allow it. There are no narcotics, no alcohol abuse allowed within the walls of this coven, even in the private set and the private activities with the members of this coven. We do not, repeat, do not authorize the use, or sell, or take part in any of that. Period. Absolutely not. It's not a part of our purpose. We are part of a grand purpose that is a very spiritual, if you will, Art. We have to have justification. We don't just go out and create chaos without cause. When someone gives us, or gives me, let's talk about me, that reason, I will resort to whatever means necessary to obtain my vital existence. Our own individual vital existence is what means most to us. If we are dead, or if we are strung out, if you will, how then can we be vital to Satan's conspiracy? We are a part of the conspiracy that's going on in this world, created by the hands of the devil, and we are going to do everything where we are hell-bent and held bound, to uphold that conspiracy.
+We're waiting for the fulfillment of that quickening, if you will. We call it the beginning and the coming of the apocalypse, the beginning of the end that is to come. We do not go out and do different things. There's no one in my coven that even uses a hallucinogenic drug. We do not allow it. There are no narcotics, no alcohol abuse allowed within the walls of this coven, even in the private set and the private activities with the members of this coven. We do not, repeat, do not authorize the use, or sell, or take part in any of that. Period. Absolutely not. It's not a part of our purpose. We are part of a grand purpose that is a very spiritual, if you will, Art. We have to have justification. We don't just go out and create chaos without cause. When someone gives us, or gives me, let's talk about me, that reason, I will resort to whatever means necessary to obtain my vital existence. Our own individual vital existence is what means most to us. If we are dead, or if we are strung out, if you will, how then can we be vital to Satan's conspiracy? We are a part of the conspiracy that's going on in this world, created by the hands of the devil, and we are going to do everything where we are hell-bent and hell-bound, to uphold that conspiracy.
 
 [01:05:23] Art Bell:  
 What is hell?
@@ -2255,10 +2255,10 @@ Absolutely.
 I'm sorry.
 
 [03:08:14] Harlot the Witch:  
-Absolutely, ma'am.
+Absolutely.
 
 [03:08:15] Caller 17:  
-I will draw the line on my neck for you and bare it for you. Have a nice night, people.
+Ma'am, I will draw the line on my neck for you and bare it for you. Have a nice night, people.
 
 [03:08:18] Harlot the Witch:  
 Oh, I figured he'd leave before I got a chance to say something. That's typically Christian. Art, can I comment?

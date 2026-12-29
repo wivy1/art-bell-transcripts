@@ -85,7 +85,7 @@ No, no, no, no, sir. The answer is no.
 It is not, is it?
 
 [00:34:05] Art Bell:  
-No. Present DVD technology has come quite a ways. We have what's called progressive DVD, and it's not real 1080i, but it is so damn good that when viewed on a high definition television, it's very difficult to discern from high def the real McCoy.
+No. Present DVD technology has come quite a ways. We have what's called progressive DVD, and it's not real 1080i, but it is so damn good that when viewed on a high definition television, it's very difficult to discern from high definit- the real McCoy.
 
 [00:34:27] Caller 2 (Stephen):  
 So in other words, if you buy a progressive scan DVD recorder, you're going to get close?
@@ -229,7 +229,13 @@ Yeah.
 You know he you know I looked at him. He's like, "Well, okay, this guy was probably some military, Air Force or some. Who knows?"
 
 [00:42:29] Art Bell:  
-All right, listen. Listen. Hold your story. We got a break coming up. Can you hold on? All right.
+All right, listen. Listen. Hold your story. We got a break coming up. Can you hold on?
+
+[00:42:32] Caller 4 (Alex):  
+Okay.
+
+[00:42:33] Art Bell:  
+All right.
 
 [00:42:33] Caller 4 (Alex):  
 Sure.
@@ -479,10 +485,16 @@ But you're telling me this is real? No?
 Yes.
 
 [01:02:55] Art Bell:  
-Smokey had you by the throat, and if it did, could have ripped your throat out in a second.
+Smokey had you by the throat and-
 
-[01:03:01] Caller 6 (Dennis):  
-So about two weeks later, this happened. The first time it happened was about the end of November, and then about two weeks later was in the middle of December, and it was Christmas time, and I was laying under the Christmas tree, you know, looking at the lights and my presents and what's going to be in them and everything.
+[01:02:58] Caller 6 (Dennis):  
+Yes, it did.
+
+[01:02:59] Art Bell:  
+Could have ripped your throat out in half a second.
+
+[01:03:00] Caller 6 (Dennis):  
+Yes. So about two weeks later, this happened. The first time it happened was about the end of November, and then about two weeks later was in the middle of December, and it was Christmas time, and I was laying under the Christmas tree, you know, looking at the lights and my presents and what's going to be in them and everything.
 
 [01:03:18] Art Bell:  
 Yeah.

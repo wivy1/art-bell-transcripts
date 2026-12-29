@@ -801,10 +801,16 @@ Yeah, I stayed with my body all the way till it had to be. I don't know how long
 Yeah.
 
 [00:47:58] Dannion Brinkley:  
-Now this is where my mind. Then I hear these chimes. I hear these tones, these frequencies, or this tone elevation, and it was like a series of chimes. And then this darkness, it begins to form. It wasn't blue gray anymore. It was. It's like gold dust or silver dust spread in something like as the light turns, it sparkles, or like in the discos. We used to have that light at the top where it color all the room, and the light would shine on it. And this
+Now this is where my mind. Then I hear these chimes. I hear these tones, these frequencies, or this tone elevation, and it was like a series of chimes. And then this darkness, it begins to form. It wasn't blue gray anymore. It was. It's like gold dust or silver dust spread in something like as the light turns, it sparkles, or like in the discos. We used to have that light at the top where it color all the room, and the light would shine on it.
 
 [00:48:28] Art Bell:  
-Was right after they said he's gone. Yes. And I take it at that point, you weren't seeing yourself or your consciousness of the ambulance and everything you talked about and cars near it and all the rest of it. That faded. That was gone.
+And this was right after they said he's gone.
+
+[00:48:31] Dannion Brinkley:  
+Yeah.
+
+[00:48:31] Art Bell:  
+And I take it at that point, you weren't seeing yourself or your consciousness of the ambulance and everything you talked about and cars near it and all the rest of it. That faded. That was gone.
 
 [00:48:41] Dannion Brinkley:  
 That was gone.
@@ -1092,13 +1098,13 @@ Okay, well, all of that is like the grand maybe the grandest moments of life.
 Yeah.
 
 [01:13:25] Art Bell:  
-Okay. Well, it's just
+Okay.
 
 [01:13:26] Dannion Brinkley:  
-Like that.
+Well, it's just like that.
 
 [01:13:27] Art Bell:  
-But still, there was a presence there that had some kind of physical form.
+But, but still, there was a presence there that had some kind of physical form.
 
 [01:13:33] Dannion Brinkley:  
 Yeah, the it was it molded itself. It looked like a hologram made of color. It looked like a body, a body of a being.
@@ -2151,10 +2157,10 @@ Because what we what you heard tonight was just sort of a gloss over, even here 
 You can go Amazon. You know, it's up on your website.
 
 [02:17:25] Art Bell:  
-Can they still go get? Say by the the
+Can they still go get Saved by the, the Light?
 
 [02:17:28] Dannion Brinkley:  
-Light. Saved by the Light and At Peace in the Light. And for everybody, `dannion.com`. I mean, there is the Twilight Brigade, which is compassion and action. But if you go to `dannion.com`, I'm going to build this website around all of this stuff, Art. I mean, I've been through three of these. I'm 50 years old. I have a lot of opinions about things other than death. I, you know, and you and I were talking about chemtrails.
+Saved by the Light and At Peace in the Light. And for everybody, `dannion.com`. I mean, there is the Twilight Brigade, which is compassion and action. But if you go to `dannion.com`, I'm going to build this website around all of this stuff, Art. I mean, I've been through three of these. I'm 50 years old. I have a lot of opinions about things other than death. I, you know, and you and I were talking about chemtrails.
 
 [02:17:53] Art Bell:  
 Yep, and we'll get to that. Dan, I want to ask you something. I know what you go through with your blood.
@@ -3698,7 +3704,10 @@ Well, that's good. Let me see now. There's speaking about mediums. Yeah, I'm jus
 [03:46:18] Dannion Brinkley:  
 Well, I mean that's a matter of choice. Are there mediums who are capable of doing that? Absolutely. And do you have to be really careful? Absolutely.
 
-[03:46:27] Dannion Brinkley:  
+[03:46:27] Art Bell:  
+Mm-hmm.
+
+[03:46:28] Dannion Brinkley:  
 You know, is this is a very I'm trying to create one of the. I have a place on this website called That Ain't Nothing, and it's just the way I talk.
 
 [03:46:37] Art Bell:  

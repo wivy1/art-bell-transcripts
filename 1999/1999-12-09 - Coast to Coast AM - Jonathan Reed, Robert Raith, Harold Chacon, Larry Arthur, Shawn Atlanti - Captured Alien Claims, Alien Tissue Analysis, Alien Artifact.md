@@ -3359,10 +3359,16 @@ Yes, sir. First, I want to say to you from my heart, I wish you and your family 
 Thank you,
 
 [03:33:52] Caller 11 (Robert):  
-Gentlemen. Just one question. I listened to you on Mr. Bell's show before, and this is a hypothetical question, a scenario that I'd like to have you comment on, if you will. I represent the E.T.s. They came through a van that brought them to the drop-off points. The van had all of these antennas on it, looked like a porcupine, and they were there to take samples and Earth samples as well as other materials,
+Gentlemen. Just one question. I listened to you on Mr. Bell's show before, and this is a hypothetical question, a scenario that I'd like to have you comment on, if you will. I represent the E.T.s. They came through a van that brought them to the drop-off points. The van had all of these antennas on it, looked like a porcupine, and they were there to take samples and Earth samples as well as other materials.
 
 [03:34:31] Art Bell:  
-Sir. This is obviously a long drawn out story that we're not going to have time to properly expand it. If you follow me, well, he's gone. All right, it was obviously a pretty long story, and we have like a minute left, so we'll just move on. East of the Rockies, you're on the air very quickly with Dr. Jonathan Reed and Robert Raith.
+Sir, this is obviously a long drawn out story that we're not going to have time to properly present it.
+
+[03:34:35] Caller 11 (Robert):  
+Okay.
+
+[03:34:38] Art Bell:  
+If you follow me. Well, he's gone. All right, it was obviously a pretty long story, and we have like a minute left, so we'll just move on. East of the Rockies, you're on the air very quickly with Dr. Jonathan Reed and Robert Raith.
 
 [03:34:52] Caller 12:  
 Yes, I wanted to tell your listeners I'm calling from Hamilton, Ontario, Canada.

@@ -1411,7 +1411,7 @@ A lightning bolt. It just suddenly I saw it all. I even saw the way it worked.
 Oh, care to enlighten us about that at all?
 
 [01:32:06] Caller 19:  
-Oh, sure. Schedule me for a program sometime, and I'd be happy to do it, even...
+Oh, sure. Schedule me for a program sometime, and I'd be happy to do it, even a few hours.
 
 [01:32:11] Art Bell:  
 Well, just give me a brief idea. It's some sort of, what, over-unity device?
@@ -2185,10 +2185,16 @@ Yeah,
 We haven't lasted 20,000 years yet, so that's some kind of bet to make, isn't it?
 
 [02:06:11] Caller 31 (John):  
-Yeah, I feel that well, when I said that they already may have formulated it and it may already be in existence, and the reason we don't know about it or may not be informed on it is that there's a huge industry out there to manage this nuclear waste. You bet. I mean, it's a huge, and they
+Yeah, I feel that well, when I said that they already may have formulated it and it may already be in existence, and the reason we don't know about it or may not be informed on it is that there's a huge industry out there to manage this nuclear waste.
 
-[02:06:31] Art Bell:  
-Won't like that salt.
+[02:06:28] Art Bell:  
+You betcha.
+
+[02:06:29] Caller 31 (John):  
+I mean, it's a huge network of...
+
+[02:06:30] Art Bell:  
+And they won't, they, they won't like that salt.
 
 [02:06:33] Caller 31 (John):  
 I mean, just take the manufacturing of those vessels alone; those super, you know, crash-proof vessels, and they're making thousands of them now.
@@ -2638,10 +2644,22 @@ Not going. All right. That's clear. I thank you very much. Between San Diego and
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:52] Art Bell:  
-That's it, and we're doing prophecy tonight from all of you. Trying to take the most talented of you out there and asking you for things that you think are about to occur, prophets, seers. However, you get your information, it really doesn't matter. We are interested if you have foreseen a near-term large event, and that's what we've been taking all evening. Certainly, I've been taking notes as we've been going, and I hope many of you have been doing the same because some of these are going to hit. First-time caller line, you're on the air. Hi. Hello. Hello.
+That's it, and we're doing prophecy tonight from all of you. Trying to take the most talented of you out there and asking you for things that you think are about to occur, prophets, seers. However, you get your information, it really doesn't matter. We are interested if you have foreseen a near-term large event, and that's what we've been taking all evening. Certainly, I've been taking notes as we've been going, and I hope many of you have been doing the same because some of these are going to hit. First-time caller line, you're on the air. Hi. Hello.
+
+[02:32:39] Caller 37:  
+Hello.
+
+[02:32:39] Art Bell:  
+Hello.
 
 [02:32:41] Caller 37:  
-Hey. Hey. Hey. Yeah. I. Now, I don't believe in aliens and so on. I don't. Well, I do, but I don't know if they're coming here or not.
+Hey.
+
+[02:32:41] Art Bell:  
+Hey.
+
+[02:32:42] Caller 37:  
+Hey. Yeah. I. Now, I don't believe in aliens and so on. I don't. Well, I do, but I don't know if they're coming here or not.
 
 [02:32:51] Art Bell:  
 Well, either you do or you don't. You can't say I don't believe in them, and then I do.
@@ -2668,10 +2686,16 @@ I'm not so sure that it would go as well as we might hope.
 I have no idea. Obviously, in my opinion, whatever's going on out there, something's being covered up. That's my opinion.
 
 [02:33:47] Art Bell:  
-Well, there could be a good reason for that, sir, and one of the reasons would be the fact that I'm pretty sure if an alien came zipping down in a saucer and stepped out, he'd be, and I've said this for years, so full of lead that he wouldn't, you know, he'd hit the bottom of the saucer ramp going clank. Because so many people would view him or her, such as it would be, as or it, as a devil, a biblical, hello, devil, and they would dispatch it quite quickly. Wildcard line, you're on the air.
+Well, there could be a good reason for that, sir, and one of the reasons would be the fact that I'm pretty sure if an alien came zipping down in a saucer and stepped out, he'd be, and I've said this for years, so full of lead that he wouldn't, you know, he'd hit the bottom of the saucer ramp going clank. Because so many people would view him or her, such as it would be, as or it, as a devil, a biblical, hello, devil, and they would dispatch it quite quickly. Wildcard line, you're on the air. Hello.
 
 [02:34:23] Caller 38:  
-Hello. Hello, Art. Hi. Before my prediction, you were talking about the oil from Saudi Arabia. There's a show host out in the West Coast that is just against the Saudis as well, and he mentioned we get about 2% of the oil from Saudi Arabia, so losing them would not be a problem.
+Hello, Art.
+
+[02:34:23] Art Bell:  
+Hi.
+
+[02:34:24] Caller 38:  
+Before my prediction, you were talking about the oil from Saudi Arabia. There's a show host out in the West Coast that is just against the Saudis as well, and he mentioned we get about 2% of the oil from Saudi Arabia, so losing them would not be a problem.
 
 [02:34:42] Art Bell:  
 Oh no, no, that's just not true, sir. Because whether the 2%, I think that's totally inaccurate. But even if it was accurate, there's so much oil that comes out of Saudi Arabia that it goes all over the world, and we have a world oil market. If the Saudi oil were suddenly no longer available on the world oil market, I can guarantee you that what happened in the '70s would look like a picnic.
@@ -3109,10 +3133,10 @@ Oh.
 And it's going to start later this year.
 
 [02:48:45] Art Bell:  
-As a result of
+As a result of?
 
 [02:48:47] Caller 46 (Carl):  
-World War III that will break out into open warfare, the Russians are with the Islamic nations. The Russians plan to take a an attack on the whole world and come out the world leader. Our troops are being spread out all over the world.
+Of World War III that will break out into open warfare. The Russians are with the Islamic nations. The Russians plan to take a an attack on the whole world and come out the world leader. Our troops are being spread out all over the world.
 
 [02:49:05] Art Bell:  
 They certainly are

@@ -744,7 +744,19 @@ So it seems to be something that runs through that.
 Apparently,
 
 [00:44:57] Deborah Moffitt:  
-Yeah. So we rented out the house again, where the tenant was from with the bobbleheads. We rented that out again because everything was quiet.
+Yeah. So we rented out the house again, where the tenant was from with the bobbleheads.
+
+[00:45:03] Art Bell:  
+Right.
+
+[00:45:03] Deborah Moffitt:  
+We ren-
+
+[00:45:04] Art Bell:  
+Right.
+
+[00:45:04] Deborah Moffitt:  
+We rented that out again because everything was quiet.
 
 [00:45:06] Art Bell:  
 Sure.
@@ -1802,7 +1814,7 @@ Yes.
 [01:47:12] Deborah Moffitt:  
 Okay. During the middle of the night, I think it was like 3:30 or so. My father-in-law jumps up in bed and he starts coughing like he can't breathe, just coughing and coughing, and shaking. And we thought we were going to have to call the ambulance because he wouldn't stop. Then, just like it started, he laid back down and went right back to sleep like nothing happened. So the next day, I told Doctor Paglini what happened, and she said he's the one that's giving it permission to stay in the house. And I found out the entity actually wrote to me and explained to me that my father-in-law, my father-in-law was a very not a very nice man, not a nice man at all, and he had got to the point he was sick of my mother-in-law, and so he was actually encouraging the entity to kill my mother-in-law. So when the entity explained this to me, I then not only did I have to protect her from the entity, but I had to protect her from her husband. And she was one of these old world Italian ladies. We would say to her, "Ma, you got to get rid of him. He's got to go, or we can't get rid of the entity." Oh no, no, it's not him. It's not him. We even sent him to a psychiatrist. Everything to try to find out if you know the hostility he had towards my mother-in-law. Nothing helped.
 
-Finally, she made him move out. When he moved out, the entity didn't leave. The entity still stayed, but he became more communicative. He liked to talk even more when my father-in-law was gone. Once he, my father-in-law was gone, and I knew nothing was keeping him in the house, and Gary was still living with us at the time. I remember telling Mr. Entity, "You have to go now, Mr. Entity. No one's keeping you here, and you're not going to stay here." Gary was a researcher who was kind of down on his luck. He decided because the entity was so powerful that if he welcomed him into his life, maybe his life would be better. So Gary told me, he said, "I'm going to go in, and I'm going to tell Mr. Entity he can come with me. I'm leaving. I'm going to England. He can come with me." So I remember I went in and I told Mr. Entity, "All right, Mr. Entity, it's time for you to leave now. You have to go." Gary said, "You can go with him." And the entity wrote on the mirror, "I don't want to leave." And then he wrote, "I will not work with an inferior being. I will destroy him."
+Finally, she made him move out. When he moved out, the entity didn't leave. The entity still stayed, but he became more communi- He liked to talk even more when my father-in-law was gone. Once he, my father-in-law was gone, and I knew nothing was keeping him in the house, and Gary was still living with us at the time. I remember telling Mr. Entity, "You have to go now, Mr. Entity. No one's keeping you here, and you're not going to stay here." Gary was a researcher who was kind of down on his luck. He decided because the entity was so powerful that if he welcomed him into his life, maybe his life would be better. So Gary told me, he said, "I'm going to go in, and I'm going to tell Mr. Entity he can come with me. I'm leaving. I'm going to England. He can come with me." So I remember I went in and I told Mr. Entity, "All right, Mr. Entity, it's time for you to leave now. You have to go." Gary said, "You can go with him." And the entity wrote on the mirror, "I don't want to leave." And then he wrote, "I will not work with an inferior being. I will destroy him."
 
 [01:49:33] Art Bell:  
 Okay, I'm going to go to some calls. You actually, this story did a pretty good job on me tonight. Hi there. I think Orleans, Ontario, maybe.

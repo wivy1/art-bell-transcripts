@@ -3136,7 +3136,7 @@ Hi, Bill. This is John from Albany, Oregon.
 How you doing, John?
 
 [02:47:14] Caller 40 (John):  
-Real good. Hey, I don't mean to get you off track, but the question I want to ask you about-you know-you've been talking about UFOs and all that with Mr. Hoagland and the whole bit. My question is, what do you?
+Real good. Hey, I don't mean to get you off track, but the question I want to ask you about-you know-you've been talking about UFOs and all that with Mr. Hoagland and the whole bit. My question is, what do you guys think about-
 
 [02:47:26] Art Bell:  
 Richard Hoagland does not talk about UFOs. Where do you get that? I've never heard Richard Hoagland talk about UFOs.

@@ -86,10 +86,10 @@ But I hear you.
 It's disappointing. You know what? Because believe it or not, we are out out here, and we love you, and we like to hear more of you, rather than-
 
 [00:24:17] Art Bell:  
-I appreciate the sentiment, and all I can say is, we'll say is that soon you'll have news on the subject. That's all I can say. Soon you'll have news on the subject. So, patience for not very much longer. East of the Rockies, you're on the air.
+I appreciate the sentiment, and all I can say is, we'll say is that soon you'll have news on the subject. That's all I can say. Soon you'll have news on the subject. So, patience for not very much longer. East of the Rockies, you're on the air. Hello.
 
 [00:24:36] Caller 2:  
-Hello. Hello.
+Hello.
 
 [00:24:36] Art Bell:  
 Hi. Extinguish your radio, please.
@@ -182,10 +182,10 @@ All right. Is that your final answer?
 That's my final answer.
 
 [00:26:51] Art Bell:  
-Thank you very much for the call. Welcome to the Rockies. You're on the air.
+Thank you very much for the call. West of the Rockies. You're on the air. Hello.
 
-[00:26:55] Caller 3 (Towasi):  
-Hello. Hello, Art. This is Towasi calling from Eugene, Oregon.
+[00:26:56] Caller 3 (Towasi):  
+Hello, Art. This is Towasi calling from Eugene, Oregon.
 
 [00:26:58] Art Bell:  
 Hello, Towasi.
@@ -287,10 +287,10 @@ Yeah.
 And now tomorrow, or should I say later on today, it's supposed to snow. And we had a tornado last night, so I mean, where is the continuity?
 
 [00:31:10] Art Bell:  
-I hear you, sir. I hear you. I appreciate the call. Thank you. There you have it. It's just that simple. It really is that simple. The weather is changing. We all know it. Anybody but a complete idiot would not know it. I think at this point, it's far past any lame attempt at just saying, well, you know, it's part of a cycle, which, actually, in the broader sense, might be true. But it doesn't address the rapid climate change that we seem to be going through. Not slow, really fast. In terms of weather, this is occurring very quickly, wouldn't you say? International line, you're on the air.
+I hear you, sir. I hear you. I appreciate the call. Thank you. There you have it. It's just that simple. It really is that simple. The weather is changing. We all know it. Anybody but a complete idiot would not know it. I think at this point, it's far past any lame attempt at just saying, well, you know, it's part of a cycle, which, actually, in the broader sense, might be true. But it doesn't address the rapid climate change that we seem to be going through. Not slow, really fast. In terms of weather, this is occurring very quickly, wouldn't you say? International line, you're on the air. Hi.
 
-[00:31:58] Caller 5 (Devin):  
-Hi. Hi, Art. It's Devin from Calgary, Canada, calling.
+[00:31:59] Caller 5 (Devin):  
+Hi, Art. It's Devin from Calgary, Canada, calling.
 
 [00:32:01] Art Bell:  
 Hello.
@@ -1753,13 +1753,10 @@ It's not, but it's not anti-government. And
 Well, I didn't say it was. No, I said that it could be heard that way and kicked out like a bad dream to be listened to by some poor operator somewhere.
 
 [01:41:06] Caller 8 (Dago Dave):  
-Yeah. Right,
+Yeah.
 
 [01:41:08] Art Bell:  
-Right,
-
-[01:41:09] Art Bell:  
-Right, John.
+Right, right, right, John?
 
 [01:41:10] John A. Nolan:  
 I would suggest that there's a possibility of that. There's always a possibility that some guy sitting at a console is going to see that pop up. But in point of fact, the issue is that it's not for the purpose of identifying whether they are statements that support your constitutional right to bear arms, your appropriate personal right to bear arms, whether constitutionally guaranteed or not. But the simple fact of the matter is that you're not saying anything that is inflammatory or that is well maybe slightly inflammatory to some people's ears. It is nonetheless a legal expression. If you, however, were to be saying,

@@ -265,7 +265,19 @@ Yeah, 99.99999% of humanity's boats would be lifted. The 0.00001. Forget the 1%.
 What you're going to tell me? It's energy.
 
 [01:04:20] Steven Greer:  
-It's about money and power and energy. So you know, let's cut to the chase here. These UFOs are not operating using the internal combustion engine that Mercedes invented in 1888, or what have you? All right, so this is not your granddad's Oldsmobile.
+It's about money and power and energy. So you know, let's cut to the chase here. These UFOs are not operating using the internal combustion engine that Mercedes invented in 1888, or what have you?
+
+[01:04:35] Art Bell:  
+No.
+
+[01:04:36] Steven Greer:  
+All right, so-
+
+[01:04:36] Art Bell:  
+Sure enough. Right.
+
+[01:04:37] Steven Greer:  
+So this is not your granddad's Oldsmobile.
 
 [01:04:39] Art Bell:  
 Okay, so all right, so there are many different types of propulsion that we can imagine. Here's my next question: Are we actually, Doctor, aware of operational details of propulsion systems that could be applied to U.S. and world energy needs?
@@ -1198,7 +1210,7 @@ No, no, wait, wait, wait, wait. Where was the money coming from? People were pay
 Yes, yeah, and well, it was much more than that. I mean, it started out like that. It started out with this tweaked out guy bouncing around in his house with the lights off because he didn't want his neighbors to know he was up all night. And we were we had little laser lights in there. We'd be up in his attic. He'd be tweaked out.
 
 [03:05:50] Art Bell:  
-Okay, I've got it. I just can't imagine people paying for an episode of somebody, you know, sitting over in the corner with the lights out, as you just pointed out, stoned out of his mind. Great video. That's great stuff. Yes, sir. Well, maybe this is the age of reality TV, right?
+Okay, I've got it. I just can't imagine people paying for an episode of somebody, you know, sitting over in the corner with the lights out, as he just pointed out, stoned out of his mind. Great video. That's great stuff. Yes, sir. Well, maybe this is the age of reality TV, right?
 
 [03:06:14] Art Bell:  
 Dark Matter, you're on the air. Hello.
@@ -1222,7 +1234,13 @@ Oh, okay.
 Halloween. Yeah, we'll do ghost stories from the audience on Halloween. You can depend on it.
 
 [03:06:37] Caller 9 (Kyle):  
-Perfect. Perfect. Well, thanks a lot. I appreciate it.
+Perfect. Perfect.
+
+[03:06:38] Art Bell:  
+Mm-hmm.
+
+[03:06:39] Caller 9 (Kyle):  
+Well, thanks a lot. I appreciate it.
 
 [03:06:40] Art Bell:  
 Oh, that's it, huh? All right. Thank you very much, and take care.

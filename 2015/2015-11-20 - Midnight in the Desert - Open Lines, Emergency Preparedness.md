@@ -1534,7 +1534,13 @@ And after being in there for some time, I kind of came to realize that things ju
 And when they turn their back on us, That's an interesting way to put it. And by that, I guess you mean we have a pretty bad connection. But I guess you mean when they no longer protect us. A lot of people feel as though the government turned its back on them. What about the Katrina victims and a lot of others? If you're going to be in a disaster, you've got to be in a big one, or you're better off being in a big one because then the government does help you. And of course, Katrina was big, but boy, it sure did feel like the government turned their back on those people, didn't it? I guess this man, you know, feels in a bigger way, and it could be coming. Who knows? Vancouver, outside the country, but well within your rights to call this line. You're on the air.
 
 [01:39:05] Caller 19 (Howard):  
-Hello, Art. Hi. This is Howard. I'm listening to you on KXL 101.1 FM out of Portland, Oregon.
+Hello, Art.
+
+[01:39:06] Art Bell:  
+Hi.
+
+[01:39:06] Caller 19 (Howard):  
+This is Howard. I'm listening to you on KXL 101 FM out of Portland, Oregon.
 
 [01:39:11] Art Bell:  
 Portland, Oregon. Yeah, what a signal, huh?
@@ -2428,16 +2434,43 @@ You did indeed. Thank you. Hi, you're on the air.
 Oh, hi. I think people are just overly stressed, and I think we should go to a four-day work week. And I also want to just wish my cousins, American cousins, a happy Thanksgiving.
 
 [02:23:04] Art Bell:  
-Okay, I'm good with the four-day work week thing. Hello there. You're on the air. Going once. Yes.
+Okay, I'm good with the four-day work week thing. Hello there. You're on the air. Going once.
+
+[02:23:10] Caller 45:  
+Hey, Art.
+
+[02:23:11] Art Bell:  
+Yes.
 
 [02:23:12] Caller 45:  
-Hey, Art. Yes. Just wanted to call and say that I got to talk to Art Bell,
+Hey, Art.
+
+[02:23:13] Art Bell:  
+Yes.
+
+[02:23:13] Caller 45:  
+Just wanted to call and say that I got to talk to Art Bell.
+
+[02:23:15] Art Bell:  
+You did.
 
 [02:23:15] Caller 45:  
 And so glad you came back on the air.
 
 [02:23:17] Art Bell:  
-Thank you, brother. Absolutely great, 16-year listener. Thank you for calling, and you're on the air. Hello.
+Thank you, brother.
+
+[02:23:18] Caller 45:  
+Absolutely great.
+
+[02:23:18] Art Bell:  
+Thanks.
+
+[02:23:19] Caller 45:  
+16-year listener.
+
+[02:23:20] Art Bell:  
+Thank you for calling, and you're on the air. Hello.
 
 [02:23:23] Caller 46:  
 Let's make America great again.

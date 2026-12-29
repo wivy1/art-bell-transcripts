@@ -1045,10 +1045,16 @@ Does that help you? Caller. I don't know where the caller. Somehow are. Somehow 
 It's we've never as remote viewers been able to discern the form of an angel. We know they're there. We know a lot about them, but we can't sketch them and we can't discern the form. Historically, when they pop into this dimension, you know they have described as light. People pine away when they disappear. It's probably one of the reasons why angels don't appear a lot because they're so they the apparition is so beautiful that people are loath to see them go pine away.
 
 [02:13:17] Art Bell:  
-I'm just happy to know they're there, Ed. Yeah, east of the Rockies. You're on the air with Ed Dames.
+I'm just happy to know they're there, Ed.
 
-[02:13:23] Caller 3:  
-Hi. Hello, I'm calling from Waco, Texas.
+[02:13:20] Ed Dames:  
+Yeah.
+
+[02:13:21] Art Bell:  
+East of the Rockies. You're on the air with Ed Dames. Hi.
+
+[02:13:24] Caller 3:  
+Hello, I'm calling from Waco, Texas.
 
 [02:13:25] Art Bell:  
 Waco.
@@ -1168,10 +1174,16 @@ I didn't say that. California is not necessarily. I just didn't say it would be 
 I understand. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [02:20:12] Caller 6:  
-Hi. How are you? Not bad.
+Hi.
+
+[02:20:13] Art Bell:  
+How are you?
+
+[02:20:14] Caller 6:  
+Not bad. How are you?
 
 [02:20:15] Art Bell:  
-How are you? All right. Where are you calling from?
+All right. Where are you calling from?
 
 [02:20:17] Caller 6:  
 I'm calling from Ontario, Canada.

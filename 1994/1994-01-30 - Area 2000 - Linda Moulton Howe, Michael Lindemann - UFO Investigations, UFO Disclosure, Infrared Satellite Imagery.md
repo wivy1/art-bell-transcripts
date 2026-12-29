@@ -735,10 +735,22 @@ Well, one way I think I would do it if I were in the disinformation game would b
 
 That's why our American public is open to labeling the Davidians as cult people, and just the eleven Americans mentally dismiss it are a bunch of crazy cult people.
 
-They can lay labels on things, and that kind of disinformation campaign would be very, very terrible.
+They can lay labels on things, and that kind of disinformation campaign would be very, very powerful.
 
-[01:03:27] Michael Lindemann:  
-And yet, we do know that there have been some hoaxes, and even they have done some hoaxes. But some people more clever than they have done other hoaxes, which are quite impressive.
+[01:03:08] Michael Lindemann:  
+Art, that, that kind of disinformation campaign [unclear] waged successfully against the crop circles [unclear] in 1991.
+
+[01:03:17] Art Bell:  
+With those two guys in England.
+
+[01:03:18] Michael Lindemann:  
+Exactly. Now it takes, it does not take a rocket scientist-
+
+[01:03:22] Art Bell:  
+Right.
+
+[01:03:22] Michael Lindemann:  
+-to look at the phenomenon and realize that those two jokers couldn't possibly have done it. And yet, we do know that there have been some hoaxes, and even they have done some hoaxes. But some people more clever than they have done other hoaxes, which are quite impressive.
 
 The fact is, the press wanted desperately to blow this thing away because it was just a very nagging mystery, and they jumped on this flimsy, foolish story with glee, and they festooned it across the English-speaking world. I saw it in papers, literally from all over the country, front-page stuff. My lord, we would kill to get that kind of a story about a genuine UFO.
 

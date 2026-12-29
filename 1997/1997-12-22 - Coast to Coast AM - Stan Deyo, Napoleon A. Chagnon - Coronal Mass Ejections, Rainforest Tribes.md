@@ -379,8 +379,8 @@ Well, I'm a huge fan of yours. I've been listening for about three months, and t
 [00:33:17] Art Bell:  
 Very kind of you. Thank you very much. I know it seems a contradiction, doesn't it? Kind of like, well, if I had the smoking gun in my hand, if I believe, you know, I would weigh it. Whatever it was. Yes, our government has a right to national security. Bet your butt they do. Of course they do. And if you think that our enemies have laid down and have gone away, then man, if I got a bridge for you because they haven't. So, do we have a right to develop weapons, use intelligence services like the CIA? Of course we do. Now, there are some things that are classified as under the great, all encompassing umbrella of national security that damn well don't belong there. So it would depend on what it was. I can't give you a blanket answer, but I can tell you that I will continue to pursue for as long as I am able the truth here, wherever it is that leads. East of the Rockies, you're on the air. Hello.
 
-[00:34:30] Caller 7:  
-Missed the first part of your show, and I wonder if you could tell me in a nutshell what Stan Deyo said about the solar activity.
+[00:34:29] Caller 7:  
+Hi, Art. I missed the first part of your show, and I wonder if you could tell me in a nutshell what Stan Deyo said about the solar activity.
 
 [00:34:38] Art Bell:  
 Yes, there has been a very, very large flare on the sun. A photograph of that has been captured by the SOHO satellite. Stan and others believe that it may be a precursor to a larger event, an ejecta. Should that occur in the next few days, it would be an interesting time here on Earth. Now, if you want to see a photograph of this major event on the sun, it's on my- We've got a link to the SOHO satellite imagery, and it's quite a picture to see if you have a computer or you can get to one. But basically, Stan said that there has been an event. It may be a precursor to a larger event, and we should keep an eye on it.

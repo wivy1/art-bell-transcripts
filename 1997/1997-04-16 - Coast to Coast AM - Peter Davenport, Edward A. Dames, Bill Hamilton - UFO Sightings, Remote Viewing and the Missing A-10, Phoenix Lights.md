@@ -692,16 +692,10 @@ Okay.
 I'll be as brief as possible. I have never actually been inside Cheyenne Mountain. However, I've been. I served in an installation similar to it, and the it is it is hardened completely against any nuclear attack. The buildings are actually shock mounted. Once you're inside it, and the ability it has the ability to seal itself off completely from the outside, including electrical, water, food, communications, anything like that, it would be virtually impossible to cut it off from the outside. An A.10 attack or even a terrorist attack, it would be impervious to that. Once the blast doors are closed and are completely sealed off.
 
 [01:04:44] Art Bell:  
-So I don't know if
+So-
 
 [01:04:44] Caller 7 (Doug):  
-He was aware of
-
-[01:04:45] Art Bell:  
-That or
-
-[01:04:45] Caller 7 (Doug):  
-Not.
+I didn't know if he was aware of that or not.
 
 [01:04:45] Art Bell:  
 So in other words, you don't buy the present reason given for the alert?
@@ -1301,16 +1295,16 @@ Ah. We have these military photographs, these Goznein photographs, of something 
 Well, this is one time, as you know, as a former scientific and technical intelligence officer at the Office of Secretary of Defense levels, very high levels. My job during wartime was to leave the continental United States and be by the theater commanders, a force, a four-star commander, during combat operations. In case there was something surprising on either the tactical or the strategic battlefield, and in that case, it would be my responsibility to discern to use operations research and systems analysis techniques combined with prior intelligence to identify what was killing our systems or our soldiers and airmen on the battlefield. So I've seen many things that are very, very classified, and I actually, this is the one time I think on your show where I cannot discuss what that may be, if it is what it may be, if it is generating all of this activity at NORAD, then we're we have a very, very serious situation. Now I'll I will I will at least append that statement with the following. What might you guess would be the biggest threat to this country militarily?
 
 [01:30:11] Art Bell:  
-That's a question, not an appendment to a statement. Yeah, that's the
+That's a question, not an appendment to a statement.
 
 [01:30:15] Edward A. Dames:  
-Question.
+Yeah, that's the question.
 
 [01:30:17] Art Bell:  
-What is the biggest military threat to America? Obviously,
+What is the biggest military threat to America?
 
 [01:30:20] Edward A. Dames:  
-Nuclear delivery systems.
+Obviously, nuclear delivery systems.
 
 [01:30:22] Art Bell:  
 Yeah.
@@ -2494,10 +2488,10 @@ West of San Francisco, yes.
 West San Francisco. Okay. Do you think that could have been the detonated ICBM?
 
 [02:39:15] Art Bell:  
-I- sir, you're- thank you. You're asking me a question I just can't answer. I don't know what those photos are. Hopefully we have not come to the point where you cannot take a photograph, and say, "Hey, what's this? This is anomalous. This should not be here." And that's all we've done. We're not saying what it is, what it isn't. We are simply putting it up there for your examination. That's all. West of the Rockies, you're on the air.
+I- sir, you're- thank you. You're asking me a question I just can't answer. I don't know what those photos are. Hopefully we have not come to the point where you cannot take a photograph, and say, "Hey, what's this? This is anomalous. This should not be here." And that's all we've done. We're not saying what it is, what it isn't. We are simply putting it up there for your examination. That's all. West of the Rockies, you're on the air. Hi.
 
 [02:39:53] Caller 30 (Les):  
-Hi. Hi, Art Bell. How you doing?
+Hi, Art Bell. How you doing?
 
 [02:39:55] Art Bell:  
 Okay.
@@ -2509,7 +2503,13 @@ This is Les in Alaska.
 Yes, sir.
 
 [02:39:58] Caller 30 (Les):  
-And well, I want to. I used to live in Arizona myself. Yes. In Cottonwood, Northern Arizona, and I've seen a few things a long time ago, though you know, just unexplainable things. And my grandmother, I was raised with my grandparents. She used to work at Fort Wingate in New Mexico.
+And well, I want to. I used to live in Arizona myself.
+
+[02:40:04] Art Bell:  
+Yes.
+
+[02:40:04] Caller 30 (Les):  
+In Cottonwood, Northern Arizona, and I've seen a few things a long time ago, though you know, just unexplainable things. And my grandmother, I was raised with my grandparents. She used to work at Fort Wingate in New Mexico.
 
 [02:40:19] Art Bell:  
 Right.
@@ -2521,7 +2521,13 @@ And she used to, I don't know. She told me that she used to decipher codes and s
 Mm-hmm.
 
 [02:40:51] Caller 30 (Les):  
-Was pretty interesting, you know. Can you guys still see Hale-Bopp down there? Oh yes, pretty good. Yeah, we see it like all night, every night.
+So it was pretty interesting, you know. Can you guys still see Hale-Bopp down there?
+
+[02:40:57] Art Bell:  
+Oh yes.
+
+[02:40:58] Caller 30 (Les):  
+Pretty good? Yeah, we see it like all night, every night.
 
 [02:41:01] Art Bell:  
 Yes, I guess in Alaska you've got a, it comes more or less right overhead or has been.

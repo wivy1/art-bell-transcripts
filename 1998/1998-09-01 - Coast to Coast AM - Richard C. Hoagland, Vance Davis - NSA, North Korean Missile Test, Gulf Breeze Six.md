@@ -194,7 +194,19 @@ Well, we're going to bring on a guest shortly who has already faced that problem
 Vance Davis. That rings a bell.
 
 [00:09:41] Richard C. Hoagland:  
-I met him several years ago in a little town where I was speaking, I actually forget what the town was, but he came up to me. He sought me out at the earlier part of my investigation. It was about the halfway point, and he said he had something he wanted to tell me because he knew that I lived outside New York City. He said in the next year or so there will be a major event in New York, either a gas explosion or perhaps a terrorist attack.
+I met him several years ago in a little town where I was speaking, I actually forget what the town was, but he came up to me. He sought me out at the earlier part of our investigation. It was about the halfway point.
+
+[00:09:53] Art Bell:  
+Mm-hmm.
+
+[00:09:54] Richard C. Hoagland:  
+And he said he had something he wanted to tell me because he knew that I lived outside New York City.
+
+[00:10:00] Art Bell:  
+Mm-hmm.
+
+[00:10:01] Richard C. Hoagland:  
+He said in the next year or so there will be a major event in New York, either a gas explosion or perhaps a terrorist attack.
 
 [00:10:09] Art Bell:  
 All right, I want to be clear now about who you say Vance Davis is, and we'll do that by asking Vance Davis in a moment. But you say he is a former NSA employee. Is that accurate?

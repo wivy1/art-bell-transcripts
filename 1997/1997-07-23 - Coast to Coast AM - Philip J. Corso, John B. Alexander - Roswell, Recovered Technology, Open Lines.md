@@ -380,7 +380,7 @@ No, I send one forward. See, on the Nike system, I had tapes. They looked like a
 And nobody wanted to hear about it.
 
 [00:33:50] Philip J. Corso:  
-No, our headquarters listened to the first report. They said we're not interested. Forget it. So I promptly forgot it, and I didn't report it any longer.
+No, our headquarters, when I sent them the first report, they said we're not interested. Forget it. So I promptly forgot it, and I didn't report it any longer.
 
 [00:33:58] Art Bell:  
 Doctor Alexander, does that make sense to you, or for that matter, Colonel, does it make sense to you? Then certainly, we had not made any statement saying UFOs are no threat to national security. We're not interested. It would seem to me anything flying at three or four thousand miles an hour would have been of intense interest to the military then, or for that matter, now.

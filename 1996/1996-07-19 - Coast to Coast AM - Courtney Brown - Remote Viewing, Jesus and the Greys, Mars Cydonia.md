@@ -408,7 +408,13 @@ Believe me, military careers can slow to a crawl over things like that.
 Yeah, and General Stubblebine was one of those people who took a little bit of flak and was you know all of these people, every one of them had their great moments in the history of this development.
 
 [00:57:37] Art Bell:  
-Well, that would be true, and probably suffered greatly for it, like most founding groups or fathers. well stated. So now you've got a private organization, the Farsight Institute. Is private? Is it?
+Well, that would be true, and probably suffered greatly for it, like most founding groups or fathers, if you will.
+
+[00:57:45] Courtney Brown:  
+Well stated.
+
+[00:57:46] Art Bell:  
+Yeah. So now you've got a private organization, the Farsight Institute. Is private? Is it?
 
 [00:57:54] Courtney Brown:  
 Right now, what we, what I did was I had when I wrote Cosmic Voyage, a scientific discovery of extraterrestrials visiting Earth. That's Dutton. It's a, it's under the Dutton label. It's a Penguin book. When I wrote that, I was originally going to treat this just as any other book. The only difference between my use of remote viewing and the military's was that instead of looking for terrorists or bombing targets or whatever, yes, I used those same procedures but aimed them up towards the extraterrestrials, the ET, the UFO phenomena, the enigma, and I focused just basically on that, but when I did it, I had the expectation, as controversial as the book would be, I knew it. I had the expectation, and I'd walk away from it and start my next book right after that, just like all academics do. We write one book, we finish it, we go on to our next project. But at the very last stages of right before the book went into production, it had gone through all of its editorial stuff. It had gone through everything. I had a conference call with my editor and the lawyers, the best legal minds available in New York on literary matters.
@@ -762,13 +768,19 @@ Let's hear them.
 The first is that the generals themselves have their own traditional belief systems that the remote viewing stuff really goes right against. They're like anybody else.
 
 [01:36:31] Art Bell:  
-Religious
+Religious objection.
 
 [01:36:33] Courtney Brown:  
-Objections, yeah, all types of traditional belief systems, religious and stuff like that. I
+Yeah, all types of traditional belief systems,
+
+[01:36:34] Art Bell:  
+All right.
+
+[01:36:35] Courtney Brown:  
+religious and stuff like that.
 
 [01:36:36] Art Bell:  
-Can buy that.
+I can buy that.
 
 [01:36:36] Courtney Brown:  
 And when you start bringing in the remote viewing stuff, you start challenging basically all belief systems because you're bringing in vastly new information. Okay,

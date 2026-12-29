@@ -1291,7 +1291,19 @@ Oh, that's fine. I bow down.
 Wow. Sell the babble. Oh, God, I love that.
 
 [01:36:38] David John Oates:  
-I'm just- I'm just documenting what I hear and applying the independent unbiased protocols I can. So, all right, let's move on. We faked it; it's not true. Sell the bow, the babble. I'll buy that. And now we get into a little bit of the motivations of why they're doing this.
+I'm just- I'm just documenting what I hear and applying the best independent unbiased protocols I can. So,
+
+[01:36:48] Art Bell:  
+Sell the babble.
+
+[01:36:49] David John Oates:  
+All right, let's move on.
+
+[01:36:51] Art Bell:  
+Sure.
+
+[01:36:51] David John Oates:  
+We faked it; it's not true. Sell the bow, the babble. I'll buy that. And now we get into a little bit of the motivations of why they're doing this.
 
 [01:37:02] John Haynes (recording):  
 Bodies observed in the New Mexico desert were probably test dummies that were carried aloft by U.S. Air Force high altitude balloons for scientific research.
@@ -1486,7 +1498,13 @@ Okay, got to obey it. They killed some. Obey it. They killed some. Obey it. They
 What I hear, what I hear is they killed some. I don't hear the first part.
 
 [01:43:54] David John Oates:  
-Okay, let's run at just a slightly slower speed. The gotu's fairly quick. You should better hear the obey it though. Obey it. They killed some. Let's just pick it up on obey it. Maybe that'll work. Obey it. They killed some. No, I didn't. I didn't. I didn't do it properly. Do it one more time. Obey it. They killed some. There we go. Yeah, obey it. They killed some. I have no idea what that means. It's a little bit concerning.
+Okay, let's run at just a slightly slower speed. The gotu's fairly quick. You should better hear the obey it though. Obey it. They killed some. Let's just pick it up on obey it. Maybe that'll work. Obey it. They killed some. No, I didn't. I didn't. I didn't do it properly. Do it one more time. Obey it. They killed some. There we go.
+
+[01:44:15] Art Bell:  
+Uh-huh.
+
+[01:44:16] David John Oates:  
+Yeah, obey it. They killed some. I have no idea what that means. It's a little bit concerning.
 
 [01:44:24] Art Bell:  
 Well, it makes sense that a lot of what we would hear, frankly, since we don't really know what's going on and we only have suspicion, wouldn't make sense to us.

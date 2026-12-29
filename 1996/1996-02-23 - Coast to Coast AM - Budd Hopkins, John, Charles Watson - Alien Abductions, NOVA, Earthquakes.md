@@ -530,7 +530,19 @@ But the point is, in terms of built-in methods, it isn't that there isn't any of
 Well as you pointed out john John is certainly good-hearted, and I'm sure he feels like he's been struck on the head by lightning here. In your opinion, will this further? Could this endanger his academic standing, or is that now fairly well settled, despite what NOVA may do?
 
 [01:05:54] Budd Hopkins:  
-Oh no, I think that NOVA is attempting thing to... Don't forget, the basic evils that they present on the program are myself and John Mack. I mean, we are the ones who have brought this all all about. We are the ones who put this in the heads of totally innocent people. And in fact, it it what what really emerges is that there's two classes of people: are dealing with charlatans, that's John Mack and myself, and mentally ill people, which are the other piece. Gonna be you, June? Yeah, it would be John. That's exactly the way it boils down. If you read of this of this really, I think, totally dishonest program. Sorry, well, they're out to harm John as as deeply and wound him as harshly as they possibly can, and to do the same to me, and to do the same, of course, to the abductee.
+Oh no, I think that NOVA is attempting thing to... Don't forget, the basic evils that they present on the program are myself and John Mack. I mean, we are the ones who have brought this all all about. We are the ones who put this in the heads of totally innocent people. And in fact, it it what what really emerges is that there's two classes of people: are dealing with charlatans, that's John Mack and myself, and mentally ill people, which are the abductees.
+
+[01:06:32] Art Bell:  
+That'd be you, John.
+
+[01:06:33] Budd Hopkins:  
+Yeah, it would be John. That's exactly the way it boils down. If you read carefully the implications of this, obviously nothing is stated that boldly, but that is exactly the tone of this really, I think, totally dishonest program.
+
+[01:06:49] Art Bell:  
+All right, well, I thi-
+
+[01:06:50] Budd Hopkins:  
+They're out to harm John as deeply and wound him as harshly as they possibly can, and to do the same to me, and to do the same, of course, to the abductees.
 
 [01:07:01] Art Bell:  
 So, in a sense, John's mistake is going to be mixed in in a careful blend with Budd Hopkins.

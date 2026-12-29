@@ -218,7 +218,7 @@ But you know, when someone makes statements, and you know, they held certain sta
 Well, first of all, are you sure that you're hearing what this person really believes? Particularly, for example, when you're talking about talk show hosts, whether it's myself or George or anybody else, this is a program that specializes in airing the views of people that are very non-standard. To put it lightly, and so just because something is said and it appears that a talk show host agrees with what's being said, does not mean that that really represents their line of thought or their value system or anything else.
 
 [00:33:36] Caller 5:  
-Really, so it's just for entertainment's sake. So, like when somebody says -
+Really, so it's just for entertainment's sake. So, like when somebody says, "This is what I believe in" -
 
 [00:33:41] Art Bell:  
 No, no, no, I wouldn't go. Listen, I wouldn't go that far. Not everything is for entertainment's sake, and there's a lot of very important information that crosses these airwaves. But don't believe everything you hear here or anywhere else.
@@ -272,7 +272,7 @@ When I was doing security, I actually came across the car that appeared to be a 
 Oh no! See that - that's pretty weird already.
 
 [00:38:34] Caller 7 (TJ):  
-Yeah, absolutely. The next morning, the car disappeared just as mysteriously as.
+Yeah, absolutely. The next morning, the car disappeared just as mysteriously as it showed up.
 
 [00:38:39] Art Bell:  
 No way! Back up! Back up! I mean, you found hazardous material. You found a hazmat suit. You called 911, and they refused. Why?

@@ -861,7 +861,19 @@ Candles, kerosene lights. I hauled our water by hand.
 I see. And when did that change?
 
 [00:53:37] Richard Perez:  
-Oh, about six or seven years into the process, I decided that hey, it was time to join the 20th century because 1880s life is just too damn tough. Mm-hmm. It's hauling water gets very, very old. But even though I'm 6 miles from the end of the nearest you know 120-volt light socket, I have a high voltage line running three-quarters of a mile from my house.
+Oh, about six or seven years into the process, I decided that hey, it was time to join the 20th century because 1880s life is just too damn tough.
+
+[00:53:48] Art Bell:  
+Mm-hmm.
+
+[00:53:48] Richard Perez:  
+It's- hauling water gets very, very old.
+
+[00:53:52] Art Bell:  
+Sure.
+
+[00:53:52] Richard Perez:  
+But even though I'm 6 miles from the end of the nearest you know 120-volt light socket, I have a high voltage line running three-quarters of a mile from my house.
 
 [00:54:02] Art Bell:  
 All right. Oh, really?
@@ -1485,13 +1497,25 @@ In Japan, if you put up a utility-intertied photovoltaic system, the government 
 Is that a fact?
 
 [01:35:10] Richard Perez:  
-That's a fact. In Germany, similar type incentives are available, so much so that you know photovoltaic modules that are being made in the states here or are being made by multinational corporations here in the states are getting hard to get a hold of because they're going to Japan and Germany because these people are paying more for them than we will.
+That's a fact. In Germany, similar type incentives are available, so much so that you know photovoltaic modules that are being made in the states here or are being made by multinational corporations here in the states
+
+[01:35:28] Art Bell:  
+Yes.
+
+[01:35:28] Richard Perez:  
+Are getting hard to get a hold of because they're going to Japan and Germany because these people are paying more for them than we will.
 
 [01:35:34] Art Bell:  
 Why do you think the Japanese and the Germans are so forward-thinking compared to us?
 
 [01:35:39] Richard Perez:  
-Well, in Japan, it's a an easy thing. I mean, they're a petroleum importing company, their country. Yes. In other words, their energy sources are all imported, and in Germany, it's due in part to a large green party movement there, which is controlling the government and directing it, and they say it's better for the country, and there's a number of reasons: environmental, political. I mean, you know, the sun is very democratic; it shines on everyone every day, and it doesn't say, you know, there's nobody's going to war over sunshine. It's just good for the country to do this, and so that's the argument they're using in Germany, and they're putting up PVs much faster than we are, and in Japan, oh, all their energy is imported; the sun delivered free daily.
+Well, in Japan, it's a an easy thing. I mean, they're a petroleum importing company, they're-
+
+[01:35:48] Art Bell:  
+Country, yes.
+
+[01:35:48] Richard Perez:  
+Country, they're- in other words, their energy sources are all imported, and in Germany, it's due in part to a large green party movement there, which is controlling the government and directing it, and they say it's better for the country, and there's a number of reasons: environmental, political. I mean, you know, the sun is very democratic; it shines on everyone every day, and it doesn't say, you know, there's nobody's going to war over sunshine. It's just good for the country to do this, and so that's the argument they're using in Germany, and they're putting up PVs much faster than we are, and in Japan, oh, all their energy is imported; the sun delivered free daily.
 
 [01:36:36] Art Bell:  
 All right, let's get political for a second. I think we all know who President Bush is by now, and what direction he's taken the country, and we don't know as much about Kerry, do we, or do we? How much difference is there going to be in the next four years of energy policy compared to you know, bearing in mind that one or the other would be elected or re-elected?
@@ -1500,7 +1524,13 @@ All right, let's get political for a second. I think we all know who President B
 Well, as far as the energy policy of George Bush, it was a total disaster. I mean, Dick Cheney won't even tell us what went on on the secret backroom meetings with Ken Lay of Enron fame that structured his entire energy program, and so we don't even know what went on there. What we do know is that oil has hit $44 a barrel, highest ever, and it isn't likely to come down. We've seen an end to cheap oil. Period.
 
 [01:37:38] Art Bell:  
-Do you really believe that's true? Yeah. They talk a little vaguely about maybe energy prices coming down, perhaps after the summer, but by and large, you don't think that's going to happen, do you? You believe that the energy prices have gone up and they're going to keep going up and they're not going down again?
+Do you really believe that's true?
+
+[01:37:39] Richard Perez:  
+Yeah.
+
+[01:37:40] Art Bell:  
+They talk a little vaguely about maybe energy prices coming down, perhaps after the summer, but by and large, you don't think that's going to happen, do you? You believe that the energy prices have gone up and they're going to keep going up and they're not going down again?
 
 [01:37:56] Richard Perez:  
 That's right. That's right. We have a worldwide natural gas shortage. We have a worldwide petroleum shortage. We're demanding more of it all the time. We've passed the peak of easy to get at stuff, easy to mine, easy to pump, easy to transport. It's going to get much, much more expensive, and in transportation particularly. Now, in electricity, well, here in America, we got a lot of coal, and we can keep mining it and we can keep burning it for a while. But the environmental effects of doing this are becoming increasingly obvious. The price of electricity has been going up. The new power plants that utilities have been installing are, by and large, gas-fired, and gas is going up.
@@ -1755,7 +1785,13 @@ Well, look, look here. You know, there's only two. We had Ross Perot once. He wa
 Yeah.
 
 [01:55:04] Art Bell:  
-Other than that, though, realistically, Richard, there's only two men that you can vote for. That's right. That's right. Who are going to win? One of them's going to win. So I take it that you're probably a Kerry voter.
+Other than that, though, realistically, Richard, there's only two men that you can vote for.
+
+[01:55:08] Richard Perez:  
+That's right. That's right.
+
+[01:55:09] Art Bell:  
+Who are going to win? One of them's going to win. So I take it that you're probably a Kerry voter.
 
 [01:55:15] Richard Perez:  
 Yes, that would be a yes. But and you know, Kerry has some good energy policies. He's pushing for things like biodiesel and domestically made fuels from plants, and you know I've heard all kinds of things about this. Of how many acres would it take to grow all the gasoline that you know that this country needs? That kind of "what if" mentality is really doing us a disservice. We're not going to convert this country's electricity from coal or nukes or natural gas overnight. We're not going to convert this country's vehicles from gasoline and diesel fuel overnight. This is going to take a long time, but it's going to take forever unless we get started, and that's the point. And it's just like you said; you don't have to go out and do all these things at once. It's just next time it comes around, make the decision for something that is ecologically sound, sustainable, and renewable. And that's what the whole thing with Home Power is about.

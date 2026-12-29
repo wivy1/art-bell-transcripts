@@ -757,8 +757,11 @@ All right.
 [01:02:24] Caller 10 (Jeff):  
 You always present yourself as being the world leaders.
 
+[01:02:27] Art Bell:  
+What would the walk be?
+
 [01:02:27] Caller 10 (Jeff):  
-What would... I would like to really genuinely see you guys doing something from an entrepreneurial standpoint of being the leaders that you always purport yourself as being.
+But I would like to really genuinely see you guys doing something from an entrepreneurial standpoint of being the leaders that you always purport yourself as being.
 
 [01:02:39] Art Bell:  
 Give me an example.
@@ -1084,7 +1087,13 @@ Do you own a car? Do you drive?
 No, I don't actually.
 
 [01:20:40] Art Bell:  
-Oh, you don't own a car? No. No, it's how incredible is that? And one hour, I've got two people that don't even own a car. Wow, how do you get around?
+Oh, you don't own a car?
+
+[01:20:41] Caller 15:  
+No.
+
+[01:20:42] Art Bell:  
+No, it's... how incredible is that? In one hour, I've got two people that don't even own a car. Wow, how do you get around?
 
 [01:20:49] Caller 15:  
 Well, I use the transit system. It's pretty good in Vancouver here.
@@ -2220,7 +2229,7 @@ Wow! Wow! I think $5. I have four cars in my household now. It with insurance an
 If it came down to a Mad Max kind of deal, would you be prepared to steal or even kill?
 
 [02:18:22] Caller 24 (Joe):  
-In a heartbeat. To protect my family, I'd do what it took to protect my family.
+In a heartbeat. Yeah, to protect my family, I'd do what it took to protect my family.
 
 [02:18:29] Art Bell:  
 As you hear more and more people honestly admitting that this morning, we've got to figure out a way not to get to this place, or it's going to be exactly what we're hearing this morning. Exactly.

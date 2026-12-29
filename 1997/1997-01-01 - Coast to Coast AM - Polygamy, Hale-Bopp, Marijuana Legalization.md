@@ -1410,6 +1410,9 @@ Intriguing.
 [01:17:50] Caller 22:  
 Another one of Clinton's inner circle that we might find bones before anything else.
 
+[01:17:55] Art Bell:  
+Mm.
+
 [01:17:56] Caller 22:  
 Hey, have you checked your email lately? I sent you an email about 20 minutes ago.
 
@@ -1552,7 +1555,13 @@ I hate to say it.
 How's it going to end?
 
 [01:24:29] Caller 24:  
-Well, it's going to end miserably, but- really, you know, that's just the way it is.
+Well, it's going to end miserably, but-
+
+[01:24:31] Art Bell:  
+Really?
+
+[01:24:33] Caller 24:  
+You know, that's just the way it is.
 
 [01:24:36] Art Bell:  
 Well, I mean, what's going to happen?

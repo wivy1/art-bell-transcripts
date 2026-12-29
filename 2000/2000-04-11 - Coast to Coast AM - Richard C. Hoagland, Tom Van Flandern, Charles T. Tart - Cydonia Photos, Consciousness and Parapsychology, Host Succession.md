@@ -602,7 +602,13 @@ They're north of the Tholus. The strip that was taken between the cliff up north
 I see apex tetrahedron.
 
 [00:35:59] Richard C. Hoagland:  
-That's all in that one mosaic. There's another set of mosaics that we're uploading. Keith is uploading. Okay. If people will lighten up, so he can actually get into our own server.
+That's all in that one mosaic. There's another set of mosaics that we're uploading. Keith is uploading.
+
+[00:36:04] Art Bell:  
+Okay.
+
+[00:36:04] Richard C. Hoagland:  
+If people will lighten up, so he can actually get into our own server.
 
 [00:36:07] Art Bell:  
 Yeah.

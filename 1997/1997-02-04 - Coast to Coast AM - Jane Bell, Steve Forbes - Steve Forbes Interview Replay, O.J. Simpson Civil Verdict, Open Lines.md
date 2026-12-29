@@ -133,7 +133,13 @@ Okay, I can't remember his name. I'm sure another listener will. But my comment 
 Yes.
 
 [00:18:23] Caller 3 (Carlson):  
-Now, why would a man who was innocent even be contemplating pleading insanity? That's a virtual guilty plea. Well, I've never heard anyone else point this out.
+Now, why would a man who was innocent even be contemplating pleading insanity? That's a virtual guilty plea.
+
+[00:18:31] Art Bell:  
+Well...
+
+[00:18:31] Caller 3 (Carlson):  
+And I've never heard anyone else point this out.
 
 [00:18:34] Art Bell:  
 Actually, it's not guilty by reason of insanity is what it really is.
@@ -2134,7 +2140,13 @@ And I just like to know, you know, you keep. I heard in your ads that you're say
 Yeah, it's been a rough winter for you, hasn't it?
 
 [01:39:08] Caller 31 (Gary):  
-Yeah, it has. You know, and you know, I've heard your advertisements, and you know, it's going to get worse. You know, where do you get that from?
+Yeah, it has.
+
+[01:39:09] Art Bell:  
+Mm-hmm.
+
+[01:39:10] Caller 31 (Gary):  
+You know, and you know, I've heard your advertisements, and you know, it's going to get worse. You know, where do you get that from?
 
 [01:39:19] Art Bell:  
 Where do I get it from?

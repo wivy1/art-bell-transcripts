@@ -1412,10 +1412,16 @@ And we also have a lot of UFO abduction cases where people describe human-alien 
 Well, that's an awfully good question. Actually, there is research indicating that may be possible soon. Doctor?
 
 [01:59:23] Colm Kelleher:  
-It's an interesting possibility, but we haven't seen any evidence so far of that. But that the case that I described earlier was the cow was definitely pregnant, and the fetus was gone. I mean, we triangulated from- with two different blood tests, but I'm not sure how the rejection of the cross species rejection would work. Obviously, it has been worked on, I'm not sure how it would work.
+It's an interesting possibility, but we haven't seen any evidence so far of that. But that the case that I described earlier was the cow was definitely pregnant, and the fetus was gone. I mean, we triangulated from- with two different blood tests, but I'm not sure how the rejection of the cross species rejection would work. Obviously, it has been worked on, but I'm not sure how it would work.
 
 [02:00:02] Caller 7 (Aaron):  
-Well, I have two other things you might want to check. I mean, in these hot spots, if you see a lot of this happening, maybe you might want to use a sonogram to check the pregnant cows and see, or also the cord blood that's left in the umbilical cord since it never mixes with the mother. You could check maybe the DNA since the cow is only 90% compatible with the human, a chimp's like 98.4. So if you have something like that, it might be something unusual.
+Well, I have two other things you might want to check. I mean, in these-
+
+[02:00:05] Colm Kelleher:  
+Yeah.
+
+[02:00:05] Caller 7 (Aaron):  
+Hot spots, if you see a lot of this happening, maybe you might want to use a sonogram to check the pregnant cows and see, or also the cord blood that's left in the umbilical cord since it never mixes with the mother. You could check maybe the DNA since the cow is only 90% compatible with the human, a chimp's like 98.4. So if you have something like that, it might be something unusual.
 
 [02:00:27] Colm Kelleher:  
 Yeah, that's a good idea. Actually, the cord blood cells might be worth checking.

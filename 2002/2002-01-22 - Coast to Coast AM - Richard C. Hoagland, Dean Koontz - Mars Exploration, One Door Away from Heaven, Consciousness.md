@@ -917,10 +917,7 @@ Yes.
 Oh, I didn't.
 
 [02:28:02] Art Bell:  
-No, see, it's you.
-
-[02:28:04] Art Bell:  
-Go ahead.
+No, see, it's you. Go ahead.
 
 [02:28:05] Caller 2:  
 I'm sorry, I didn't hear you say east of the Rockies. All I heard was Rockies.

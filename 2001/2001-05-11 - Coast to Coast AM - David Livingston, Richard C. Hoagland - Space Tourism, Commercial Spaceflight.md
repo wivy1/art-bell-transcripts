@@ -2189,10 +2189,10 @@ With its own engine, and then you could leave Earth orbit, go into orbit around 
 So you're telling me all it would take then is a refueling there to do it.
 
 [02:52:51] Richard C. Hoagland:  
-That's it. That's it. That's all. Everything else to say exactly the same. The avionics, the electronics, the what you put in the payload bay, the astronaut spacesuits, everything else we've already built. You could take the shuttle to lunar orbit and bring it home again for a fraction of the cost of what we did on Apollo because we already have the infrastructure, and they won't do it because they don't want us to see what's
+That's it. That's it. That's all. Everything else to say exactly the same. The avionics, the electronics, the what you put in the payload bay, the astronaut spacesuits, everything else we've already built. You could take the shuttle to lunar orbit and bring it home again for a fraction of the cost of what we did on Apollo because we already have the infrastructure, and they won't do it because they don't want us to see what's on the lun-
 
 [02:53:15] Art Bell:  
-I remember Armageddon. In Armageddon, that's exactly what they did. They took two shuttles. Where they?
+Well, I remember Armageddon. In Armageddon, that's exactly what they did. They took two shuttles. Where they?
 
 [02:53:22] Richard C. Hoagland:  
 Well, they took two shuttles, but they also had a nuclear stage. Remember, they used nukes.

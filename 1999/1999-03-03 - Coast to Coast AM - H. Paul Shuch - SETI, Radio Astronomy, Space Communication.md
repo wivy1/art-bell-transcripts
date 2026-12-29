@@ -556,10 +556,16 @@ It absolutely will. But would that be recognizable as anything, 10 or 20 or 100 
 Well, truthfully, Art, not while we're talking, because when we're talking, when we're modulating that FM radio, it's generating its power, it's distributing its power all over the spectrum over a 200 kilohertz bandwidth in many, many sidebands. But when I stop to take a breath, those sidebands stop, and all the power for a very brief interval shows up on one frequency on the carrier, and that's our best chance for interstellar detection.
 
 [01:02:15] Art Bell:  
-Fascinating. Well, you're absolutely, of course, right about that. FM deviates outward from the center, and when you pause, there would be this strong signal. But to somebody listening light years away, they probably won't be able to pull out the sidebands because they are spread too wide.
+Fascinating. Well, you're absolutely, of course, right about that. FM deviates outward from the center, and when you pause, there would be this strong signal. But to somebody listening light years away -
+
+[01:02:29] H. Paul Shuch:  
+They probably won't be able to pull out the sidebands because they are spread too wide.
+
+[01:02:33] Art Bell:  
+That's right.
 
 [01:02:33] H. Paul Shuch:  
-That's right. But whenever we pause for a breath, that carrier pops up,
+But whenever we pause for a breath, that carrier pops up,
 
 [01:02:36] Art Bell:  
 Unfortunately, though -

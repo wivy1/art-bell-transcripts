@@ -1021,7 +1021,13 @@ I imagine they get into New Jersey like a laser beam.
 Yeah, oh, they do. Say, I wanted to bring up a thing about that observatory on the mountain in Arizona?
 
 [01:01:32] Art Bell:  
-Ah, yes, sir. It is an observatory. He's talking about Graham, Mount Graham, where the Vatican has the-I guess I would say-controlling interest. Maybe that's the right way to put it. In an observatory, and everybody's wondering why the Vatican would want an observatory.
+Ah, yes, sir. It is an observatory. He's talking about Graham, Mount Graham,
+
+[01:01:37] Caller 17 (Andy):  
+Yeah.
+
+[01:01:37] Art Bell:  
+where the Vatican has the-I guess I would say-controlling interest. Maybe that's not the right way to put it. In an observatory, and everybody's wondering why the Vatican would want an observatory.
 
 [01:01:47] Caller 17 (Andy):  
 Yeah, I know. I listened to your program, but you know, there's a mountain top, and I'm not sure that's the one. But Shirley MacLaine tried to build a wanted to build a nice house on top of the mountain, and she had all kinds of trouble trying to get a variance. You know, to build a mountain on the mountain top.

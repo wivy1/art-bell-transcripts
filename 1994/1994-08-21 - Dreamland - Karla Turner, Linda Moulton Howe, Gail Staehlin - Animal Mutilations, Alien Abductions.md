@@ -1382,15 +1382,12 @@ Well-
 Exactly. Fear incapacitates your ability to react rationally.
 
 [01:32:23] Art Bell:  
-It does. It's true. On the toll-free line, you're on the air with Doctor Turner. Good evening. No, you're not. On the wild card line, you're on the air with Doctor Turner.
+It does. It's true. On the toll-free line, you're on the air with Doctor Turner. Good evening. No, you're not. On the wild card line, you're on the air with Doctor Turner. Hi.
 
-[01:32:30] Caller 11 (Radio Free America):  
-Hi.
-
-[01:32:31] Art Bell:  
+[01:32:31] Caller 11 (Radio Free America):  
 Radio Free America.
 
-[01:32:32] Caller 11 (Radio Free America):  
+[01:32:32] Art Bell:  
 Yes.
 
 [01:32:33] Caller 11 (Radio Free America):  
@@ -1558,7 +1555,10 @@ All right, Doctor John Mack last week and others who have been on this program h
 That's accurate. Many people are given messages or information about upcoming destruction, our crisis situations on the planet. Some are shown scenarios as holographic future events of great physical destruction or other kinds of chaotic situations. Yes, that is reinforced with these scenarios, these visions and scenarios very often.
 
 [01:45:19] Art Bell:  
-All right. What about sending a message to the aliens? Does that sound crazy to you? In other words, if you've got somebody who's repeatedly being abducted, what about the possibility of sending a message with them to the aliens?
+All right. What about sending a message to the aliens? Does that sound crazy to you? In other words, if you've got somebody who's repeatedly being abducted, what about the possibility of sending a message with them?
+
+[01:45:34] Karla Turner:  
+To the aliens?
 
 [01:45:35] Art Bell:  
 Uh huh.

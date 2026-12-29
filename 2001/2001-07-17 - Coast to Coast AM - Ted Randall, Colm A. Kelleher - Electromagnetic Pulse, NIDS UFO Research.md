@@ -50,13 +50,19 @@ There's a track that goes around the park that people walk you know for exercise
 Yeah, I'm looking at one that most of the wing is missing. There's some internal parts of the wing left, and that's kind of hanging out. That's all.
 
 [00:12:45] Ted Randall:  
-So I mean, that was I mean, you know that I guess you know what do you think when something like that happens? I didn't know what to think. I mean, so I immediately went next door and talked to the people at the Vidette, you know, because there was no power there.
+So I mean, that was I mean, you know that I guess you know what do you think when something like that happens? I didn't know what to think. I mean, so I immediately went next door and talked to the people at the Vidette, you know, because there was no power there. Their phones were-
 
 [00:12:59] Art Bell:  
-That's the newspaper, right?
+That's the newspaper.
 
 [00:13:01] Ted Randall:  
-Right. And Julie, I think Julie's the editor. She may not be, but I think she is. But I talked to Julie, and she told me basically what had happened, and that, but she what she said to me was real disturbing because she said there was a flash of light inside the building,
+Right.
+
+[00:13:01] Art Bell:  
+Right.
+
+[00:13:02] Ted Randall:  
+And Julie, I think Julie's the editor. She may not be, but I think she is. But I talked to Julie, and she told me basically what had happened, and that, but she what she said to me was real disturbing because she said there was a flash of light inside the building,
 
 [00:13:18] Art Bell:  
 Inside the building, right?
@@ -266,7 +272,13 @@ What is your name? I'm sorry,
 Julie.
 
 [00:22:03] Ted Randall (recording):  
-Julie. Mm-hmm. Did they finally get your telephone fixed over there?
+Julie.
+
+[00:22:04] Julie (recording):  
+Mm-hmm.
+
+[00:22:04] Ted Randall (recording):  
+Did they finally get your telephone fixed over there?
 
 [00:22:06] Julie (recording):  
 Yes, they came today.
@@ -1088,10 +1100,10 @@ All we saw was nothing. We saw absolutely nothing on the camera except we saw th
 Removed.
 
 [01:27:20] Colm A. Kelleher:  
-Removed. It was cut, and so we had one of the best forensics labs in the country look at that wire. And what came out was that the wire had been cut with a single bladed rusty knife.
+Removed. It was cut, and so we had one of the best forensics labs in the country look at that wire. And what came out was that the wire had been cut with a single bladed rusty knife. Now, what do you make of that?
 
-[01:27:36] Art Bell:  
-Now, how do you make that? Well, I make out that it's impossible. It's impossible if you have one camera time stamped looking at another, and this occurring while you can see nothing as you review it, that's impossible.
+[01:27:37] Art Bell:  
+That's impossible. Well, I make out that it's impossible. It's impossible if you have one camera time stamped looking at another, and this occurring while you can see nothing as you review it, that's impossible.
 
 [01:27:50] Colm A. Kelleher:  
 Well, that's exactly what we what our initial take was. Now, the three cameras that lost power, this was not just a power glitch. The when we went back to the cameras and we checked exactly what had happened, the wiring had been forcibly ripped out of the cameras. The and there was wiring going down the telephone pole and that was anchored to the telephone pole by about half a roll of duct tape. Now, I don't know if you've ever tried to take duct tape off wiring in the hot summer. You know, it's a very sticky, messy job.

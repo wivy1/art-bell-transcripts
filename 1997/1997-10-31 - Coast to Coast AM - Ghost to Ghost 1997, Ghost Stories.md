@@ -289,7 +289,7 @@ No, none of that, none of that. But I came home and I found that they had gone i
 Mm-hmm.
 
 [00:41:41] Caller 4 (Eric):  
-And in our section of the building, we had exclusive use of the basement. And I came home and I looked around and I didn't see them anywhere. And I happened to notice that one of their books was out on the table. So I went down looking for him in the basement, and they'd gone ahead and made the protective circle of sanctified sand, and yes, they had the pentacle in on the inside of the circle of sand, and one of the guys was doing some sort of a summoning, attempting to summon a demon.
+And in our section of the building, we had exclusive use of the basement. And I came home and I looked around and I didn't see them anywhere. And I happened to notice that one of their books was out on the table. So I went down looking for them in the basement, and they'd gone ahead and made the protective circle of sanctified sand, and yes, they had the pentacle in on the inside of the circle of sand, and one of the guys was doing some sort of a summoning, attempting to summon a demon.
 
 [00:42:24] Art Bell:  
 Yes,
@@ -1861,7 +1861,7 @@ Good. I have a ghost story. It's not a scary story, but it's a ghost story.
 All right.
 
 [03:08:02] Caller 21 (Carrie):  
-My mother died in March of '96, and my first the birthday afterwards of mine. You know, I was real sad that you know she wasn't going to be around, and she always made a point of calling her kids on their birthday, even if she had to track him down at work, she always called.
+My mother died in March of '96, and my first the birthday afterwards of mine. You know, I was real sad that you know she wasn't going to be around, and she always made a point of calling her kids on their birthday, even if she had to track them down at work, she always called.
 
 [03:08:20] Art Bell:  
 Right.

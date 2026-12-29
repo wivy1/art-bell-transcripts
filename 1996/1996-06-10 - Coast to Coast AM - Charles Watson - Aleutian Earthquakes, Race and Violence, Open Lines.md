@@ -2544,7 +2544,13 @@ Okay, I'll keep that in mind.
 All right. They've long known about me. East of the Rockies, you're on the air. Oh no, I didn't push the button. There you go. East of the Rockies. Now you're on the air.
 
 [02:16:57] Caller 26:  
-Hello. Hello. Now let me turn this off. Fair enough?
+Hello.
+
+[02:16:58] Art Bell:  
+Hello.
+
+[02:16:59] Caller 26:  
+Now let me turn this off. Fair enough?
 
 [02:17:02] Art Bell:  
 Got it off?
@@ -3526,10 +3532,10 @@ Well, we...
 You just don't want to go through it again.
 
 [03:02:08] Art Bell:  
-That's right. We think we build very sound structures. The Japanese, as a matter of fact, thought they built very sound structures, and they found out their so-called earthquake-resistant structures were not, and they went down like a house of cards. It depends on the kind of quake you get and the kind of shake it produces, but generally we are pathetic indeed when matched up against the best of Mother Nature. And a seven to eight to point earthquake, you know, not much stands at the end of that. East of the Rockies, you're on the air.
+That's right. We think we build very sound structures. The Japanese, as a matter of fact, thought they built very sound structures, and they found out their so-called earthquake-resistant structures were not, and they went down like a house of cards. It depends on the kind of quake you get and the kind of shake it produces, but generally we are pathetic indeed when matched up against the best of Mother Nature. And a seven to eight to point earthquake, you know, not much stands at the end of that. East of the Rockies, you're on the air. Hi.
 
 [03:02:51] Caller 42 (Mike):  
-Hi. Hi, this is Mike from Michigan.
+Hi, this is Mike from Michigan.
 
 [03:02:53] Art Bell:  
 Hello.

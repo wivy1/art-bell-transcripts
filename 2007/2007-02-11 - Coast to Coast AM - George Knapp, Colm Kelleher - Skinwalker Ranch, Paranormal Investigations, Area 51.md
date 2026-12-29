@@ -110,10 +110,7 @@ All right, nobody knows why it's so deep. Now, in terms, if you're really going 
 Jeremy in Rochester, New York, sent me a fast blast. Something you too can do at `coasttocoastam.com`. He asks, "I was wondering what got you started with Coast to Coast," and the answer to that is easy, Jeremy. I did a political talk show. I can do politics as well as the next for years and years. And one night, I got bored. I bored to death, Jeremy. And I said, "There's got to be more to life than politics." Night after night after night, I used to do the show from 1 to 6 in the morning, five nights. No, make that six nights a week. And so one day, I said, "No more." And I started. I think the first interview might have been with John Lear. We talked UFOs. Oh, I'll tell you what. The people who owned that radio station had a, you know, one of those fits, and everybody else connected to the program had a fit. And then when they figured out that so many people apparently were just like me and bored to death with politics, and the ratings came in. Well, then they all smiled. Nothing, you know, succeeds like success. So, Jeremy, that's how it happened. We'll be right back.
 
 [00:22:00] Art Bell:  
-It is indeed a cruel, harsh world. Now, with unscreened open lines, just let them ring. Let it ring until it's answered, and then immediately turn your radio down. Cruel? What do I mean by cruel, hard world? Well, the more interesting your call, the more time you're likely to get on the air. That's cruel and hard, right? Wildcard line, you're on the air.
-
-[00:22:23] Art Bell:  
-Hello.
+It is indeed a cruel, harsh world. Now, with unscreened open lines, just let them ring. Let it ring until it's answered, and then immediately turn your radio down. Cruel? What do I mean by cruel, hard world? Well, the more interesting your call, the more time you're likely to get on the air. That's cruel and hard, right? Wildcard line, you're on the air. Hello.
 
 [00:22:24] Caller 4 (Joe):  
 Art, how are you?
@@ -128,7 +125,7 @@ This is Joe in L.A. I have a question. I've been with you guys now three months.
 All right, here it comes. It is Nye County, N Y E. Nye County, we're like the second or third largest county in the whole country. So that's where it comes from. There is a place up the street called the Kingdom, and a fellow who ran a newspaper here called, and he had a column called the Kingdom of Nye. And very early on, I called him up. I said, "Hey, can I steal that and use it on the air?" He said, "Sure." So that's where the Kingdom of Nye comes from, as well as where I come from, Nye County, Nevada. East of the Rockies. You're on the air. Hi.
 
 [00:23:16] Caller 5 (Adam):  
-Yeah, all right.
+Yeah, Art?
 
 [00:23:17] Art Bell:  
 Yes.

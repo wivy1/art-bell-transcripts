@@ -1538,7 +1538,7 @@ And unfortunately,
 And characterized him as a hero.
 
 [02:00:32] Art Bell:  
-Yeah, unfortunately, our customs people, customs people around the world, really are not prepared nor trained appropriately to understand what it is they're seeing, are they?
+Yeah, unfortunately, our customs people, customs people around the world, really are not prepared nor trained properly to understand what it is they're seeing, are they?
 
 [02:00:48] John A. Nolan:  
 Absolutely not. People don't look. How many times has U.S. Customs ever tossed your bags when you've been on your way out of the United States? Never.

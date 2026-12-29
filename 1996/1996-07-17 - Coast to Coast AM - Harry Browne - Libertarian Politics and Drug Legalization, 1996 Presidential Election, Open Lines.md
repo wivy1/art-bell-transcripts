@@ -748,7 +748,7 @@ I was somewhat saddened when you asked Harry what would he do for the black vote
 No, I didn't ask that. I'm sorry. I said, "What would you say to the black people of America?"
 
 [01:40:11] Caller 4 (Gregory):  
-Yeah, I think that's wrong in my opinion. When we did that, you excluded every other ethnic group in the country. I think we, as a citizen in this country, and Harry should do, is just stick with us American citizens. Look to us as a whole. Not try to divide us racially. So Harry, don't allow these people, and not including you, are building this, but the people like Jesse Jackson and Al Sharpton and so forth, to race pimp this this political year. Now my question is to you, Harry Browne, is this: What is your opinion, and what is the libertarian's opinion on Clarence Thomas, if he's done anything, if he's decided anything wrong or correctly? Give some examples. And I'm hoping that in the future, if you're confronted with these race pimps in the black community and whatever community that should approach you, that you stand strong, do not cower, do not have a bent knee, and become a pit bull. Tell them what the problem is in this country, and it is not racism, but a socialist philosophy that has dogged this country for over 60
+Yeah, I think that's wrong in my opinion. When you did that, you excluded every other ethnic group in the country. I think we, as a citizen in this country, and Harry should do, is just stick with us American citizens. Look to us as a whole. Not try to divide us racially. So Harry, don't allow these people, and not including you, are building this, but the people like Jesse Jackson and Al Sharpton and so forth, to race pimp this this political year. Now my question is to you, Harry Browne, is this: What is your opinion, and what is the libertarian's opinion on Clarence Thomas, if he's done anything, if he's decided anything wrong or correctly? Give some examples. And I'm hoping that in the future, if you're confronted with these race pimps in the black community and whatever community that should approach you, that you stand strong, do not cower, do not have a bent knee, and become a pit bull. Tell them what the problem is in this country, and it is not racism, but a socialist philosophy that has dogged this country for over 60
 
 [01:41:30] Harry Browne:  
 Years.
@@ -1072,7 +1072,19 @@ We have to buy from somebody and we have to work for somebody. They would have a
 All right, caller.
 
 [02:22:33] Harry Browne:  
-The question is: You say they would have this control over us. Who is they? You're talking as though General Motors and Ford and Chrysler get together and decide exactly what the automobile market is going to be. That Microsoft and WordPerfect and all of its competitors get together and impose something upon you. They don't. They're struggling against each other and they're competing with each other to try to get you to buy from them. A Ford is very unhappy when you buy a General Motors car. Microsoft is very upset when you buy WordPerfect instead of Microsoft Word. Federal Express gets very, very antsy when you start doing business with UPS. We don't get together with UPS and decide how to divide up the market.
+The question is: You say they would have this control over us. Who is they? You're talking as though General Motors and Ford and Chrysler get together and decide exactly what the automobile market is going to be. That Microsoft and WordPerfect and all of its competitors get together and impose something upon you. They don't. They're struggling against each other and they're competing with each other to try to get you to buy from them. A Ford is very unhappy when you buy a General Motors car. Microsoft is very upset when you buy WordPerfect instead of Microsoft Word. Federal Express gets very, very antsy when you start doing business with UPS.
+
+[02:23:09] Caller 10:  
+We have no-
+
+[02:23:09] Harry Browne:  
+They don't get together with
+
+[02:23:10] Caller 10:  
+We have no-
+
+[02:23:10] Harry Browne:  
+UPS and decide how to divide up the market.
 
 [02:23:12] Caller 10:  
 We have no power as consumers to any significant extent. We're totally at their mercy as working people, and this idea that we're not going to be paying taxes under your regime is ridiculous. Because if the theoretical tax on our check is reduced, the business men will simply reduce our net pay by that much, so we come back with that same amount. This is really an attempt to save, as usual, the Republican tax mantra of giving even more of a huge windfall tax windfall to big business and to suck the working man into thinking that he's exploited by taxes rather than as a wage worker with his wages being constantly slashed.

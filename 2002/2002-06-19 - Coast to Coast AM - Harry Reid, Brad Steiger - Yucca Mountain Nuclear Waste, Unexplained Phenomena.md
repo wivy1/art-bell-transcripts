@@ -1782,7 +1782,7 @@ Yeah, and what's weird about it is, remember the Canadian guest that you had?
 Ah, yes.
 
 [01:48:09] Caller 5 (John):  
-That made that magnetic wheel.
+That made that magnetic wheel that he talked about?
 
 [01:48:11] Art Bell:  
 Yes, from Vancouver, I believe. Yes,

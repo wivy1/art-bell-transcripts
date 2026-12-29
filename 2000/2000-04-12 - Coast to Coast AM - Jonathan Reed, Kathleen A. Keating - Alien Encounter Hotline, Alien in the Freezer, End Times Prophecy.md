@@ -1883,7 +1883,7 @@ That's it.
 Okay, we crucified His only Son. What would you do as a parent when we continue to do horrible and abominable things? He loves us so much, but you know a parent doesn't let a child touch a hot stove without saying, "Don't touch that; it's hot."
 
 [01:47:30] Art Bell:  
-No, that's right. No, that's right. I didn't expect that answer. That was a good answer. Would you please ask Kathleen, says another, to elucidate upon the identities of some of the visionaries that she's quoting from in such great detail?
+Yeah, that's right. No, that's right. I didn't expect that answer. That was a good answer. Would you please ask Kathleen, says another, to elucidate upon the identities of some of the visionaries that she's quoting from in such great detail?
 
 [01:47:49] Kathleen Keating:  
 Sure, I can start with La Salette. The two children there, Fatima. I cite these in my book, Saint Nilus, Saint John Bosco, innumerable visionaries, and there are over 500 of them, and it's too small of a program to name them.

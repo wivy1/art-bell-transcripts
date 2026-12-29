@@ -556,7 +556,13 @@ Uh huh. Now that's amazing. And then finally, what did they do? Put you in a veh
 Yes, and they once they did that they told me never to say anything about this again.
 
 [00:24:54] Art Bell:  
-And so of course now calling a national talk show you're keeping that promise. Oh yeah. Well, by the way, were there any threats? In other words, if you talked about this whole thing, did they threaten you?
+And so of course now calling a national talk show you're keeping that promise.
+
+[00:24:58] Caller 4:  
+Oh yeah.
+
+[00:24:59] Art Bell:  
+Mm-hmm. Well, by the way, were there any threats? In other words, if you talked about this whole thing, did they threaten you?
 
 [00:25:07] Caller 4:  
 They said, you better not talk about this. Because this is a big desert.
@@ -616,7 +622,13 @@ Uh-huh.
 Are you familiar with composite structures?
 
 [00:26:37] Art Bell:  
-I certainly am. Composite materials. Together. Yeah, composite materials that don't reflect radar signals, or if they do, they reflect them away from the point of origin.
+I certainly am. Composite materials.
+
+[00:26:38] Caller 5:  
+How they get put together?
+
+[00:26:40] Art Bell:  
+Yeah, composite materials that don't reflect radar signals, or if they do, they reflect them away from the point of origin.
 
 [00:26:49] Caller 5:  
 Correct. Sure. I know something about that. On the B-2, when they put the wings to the fuselage, they have these gaps between the composite. There's regular airspace which they have to fill to get the radar signature out. Right. If it's infiltrated. Well, they were making these titanium shims to put in there, and we thought that the shims were just regular, normal grade titanium. And after we did some our own little testing on the bits and pieces that you know were laying around. Yes. We found out that it was a aluminum titanium composite. Really. Yeah. Which really, to this day, I don't think even exists.
@@ -679,7 +691,7 @@ Oh, over the years, I probably have exposed some exotic stuff, but it's nothing.
 One leg has not become shorter than the other, or something.
 
 [00:29:54] Caller 5:  
-If you keep your mouth shut, you do. You play by their rules. You get to fly some of the strangest airplanes in the work on them. Look at them.
+If you keep your mouth shut, you do. You play by their rules. You get to fly some of the strangest airplanes in the world. Work on them. Look at them.
 
 [00:30:02] Art Bell:  
 Did you get? No, wait a minute. Did you ever get to actually fly?

@@ -374,10 +374,16 @@ That's right. That's right. Now here's the story, and then it unbroke.
 This man's testimony establishes the reality of this object. It was on radar. The reality of the cover-up, the fact that the CIA attempted or thought that they had confiscated all the materials, and that this subject was then never pursued. Now he's just one of 20-some people.
 
 [01:01:00] Art Bell:  
-No, let's stick with him for a second. You're really telling me this fourth-highest man during the Reagan years in the FAA is going to come publicly in front of the press and say this all happened? We've got the evidence, and the CIA stood up at the end of the meeting and said, "This never happened." He's going to say that?
+No, let's stick with him for a second. You're really telling me this fourth-highest man during the Reagan years in the FAA-
+
+[01:01:07] Steven M. Greer:  
+Very senior official.
+
+[01:01:08] Art Bell:  
+He is going to come publicly in front of the press and say this all happened? We've got the evidence, and the CIA stood up at the end of the meeting and said, "This never happened." He's going to say that?
 
 [01:01:22] Steven M. Greer:  
-Very senior. Yep, and he's already said it. We already- you should read the transcript of this, by the way. Now, actually, this particular transcript, part of it is already up on a website, which is `www.disclosureproject.org`, O-R-G, `disclosureproject.org`, and there's a 70-some-page executive summary of our 500-page briefing document that we're giving to the congressman and others that we're briefing this week. And this is really extraordinary. Now, again, he's just one of these witnesses, and there are others who are even more extraordinary in the sense that they have dealt directly with extraterrestrial materials, have been on the NBC nuclear, biological, and chemical retrieval teams that serve as a cover for retrieving extraterrestrial devices and bodies.
+Yep, and he's already said it. We already- you should read the transcript of this, by the way. Now, actually, this particular transcript, part of it is already up on a website, which is `www.disclosureproject.org`, O-R-G, `disclosureproject.org`, and there's a 70-some-page executive summary of our 500-page briefing document that we're giving to the congressman and others that we're briefing this week. And this is really extraordinary. Now, again, he's just one of these witnesses, and there are others who are even more extraordinary in the sense that they have dealt directly with extraterrestrial materials, have been on the NBC nuclear, biological, and chemical retrieval teams that serve as a cover for retrieving extraterrestrial devices and bodies.
 
 [01:02:12] Art Bell:  
 Doctor, hold it there for a moment.

@@ -806,7 +806,7 @@ Right?
 And by the time it gets up to where there's about 85% of the nickel is has absorbed hydrogen, and your nickel acts like a sponge as far as that's concerned. And when you get about 85% in there, all of a sudden this reaction starts taking place.
 
 [00:53:48] Art Bell:  
-Wow! And it'll just
+Wow! And it'll just go o-
 
 [00:53:50] Wayne Green:  
 Matter of fact. One of my readers has suggested that you use nickel or palladium as a filter in order to build up hydrogen for use as a hydrogen fuel.
@@ -2816,10 +2816,10 @@ Well, so you've got sense. Yes, now you've got a book on how to get rich, huh?
 How to make money: a beginner's guide.
 
 [02:09:11] Art Bell:  
-You know, I've always
+You know, I've always had kind of-
 
 [02:09:11] Wayne Green:  
-Had and that for anybody, any age.
+And that's for anybody, any age.
 
 [02:09:13] Art Bell:  
 I've always had kind of a strange attitude about money. I'm comfortable now. I'm not rich, but I'm comfortable, and I. It's sort of as though, Wayne, when I get enough money to have the toys I want, and my house, and I'm comfortable, and then I sort of don't care whether I have any more or not. Exactly, isn't that weird?

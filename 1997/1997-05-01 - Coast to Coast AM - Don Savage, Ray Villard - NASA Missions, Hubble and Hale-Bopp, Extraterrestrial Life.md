@@ -98,13 +98,13 @@ No, again, that would not be even if they were little pieces. Hubble cannot reso
 All right, one of the questions that Mr. Van Flandern has had, Doctor Van Flandern, is with respect to Hale-Bopp's now leaving, and there is this apparent five-minute window when Earth's shadow would allow some photography of Comet Hale-Bopp, and he felt might be able to resolve this question once and for all. Of course, very important to him, it's his model. Now, is it absolutely true that there would be no way to get the Hubble Telescope oriented and taking pictures, and then safely back out of the way as the shadow leaves?
 
 [00:13:06] Ray Villard:  
-As you had read from the letter, that is a very tricky observation, and it does put the entire observatory at risk. And nobody wants to be charged with turning a $1.5 billion telescope into a $1.5 billion solar collector. I think the feeling among the astronomers who had to make the decision was that the risk was not worth the reward. We did this only once before as an experiment. We looked at Venus, which of course is very close to the sun, and it just wasn't deemed that important. And also, as had been alluded to, initially we were in the middle of checkout from the last Hubble servicing mission. I don't think people are convinced that by risking Hubble like that, you're going to learn much more than what you are already learning from ground-based telescopes. Certainly, this issue of resolving a flying rubble pile, I'm I'm 99 sure just is not feasible.
+As you had read from the letter, that is a very tricky observation, and it does put the entire observatory at risk. And nobody wants to be charged with turning a $1.5 billion telescope into a $1.5 billion solar collector. I think the feeling among the astronomers who had to make the decision was that the risk was not worth the reward. As I understand it, we did this only once before as an experiment. We looked at Venus, which of course is very close to the sun, and it just wasn't deemed that important. And also, as had been alluded to, initially we were in the middle of checkout from the last Hubble servicing mission. I don't think people are convinced that by risking Hubble like that, you're going to learn much more than what you are already learning from ground-based telescopes. Certainly, this issue of resolving a flying rubble pile, I'm I'm 99 sure just is not feasible.
 
 [00:14:04] Art Bell:  
-All right. Again, I know this is a very direct, accusatory question, but I'll ask it. That images taken since 1995. for example, one released in October, I believe October 17th of 1996, about seven months ago. If you look very closely, would appear to be deliberately degraded to about the same spatial scale as the first taken in 1995. You would deny that? These are pictures of
+All right. Again, I know this is a very direct, accusatory question, but I'll ask it. That images taken since 1995. for example, one released in October, I believe October 17th of 1996, about seven months ago. If you look very closely, would appear to be deliberately degraded to about the same spatial scale as the first taken in 1995. You would deny that?
 
-[00:14:35] Ray Villard:  
-The Hale-Bopp nucleus. Is that what you're saying?
+[00:14:37] Ray Villard:  
+These are pictures of the Hale-Bopp nucleus. Is that what you're saying?
 
 [00:14:41] Art Bell:  
 Yes, yes, sir.
@@ -371,10 +371,10 @@ So we all agree.
 A very intriguing place to go. So everybody was very shocked when we heard the first report. Of course, said NASA rejects a mission to Europa. Now I understand that it was not quite like that, and that there were presentations by scientists for projects to take up what budget there is to apportion money for missions, and that Europa, I think I can quote accurately here, didn't make the cut, or the two proposals to go to Europa did not make the cut. Is that correct?
 
 [00:47:10] Don Savage:  
-Yeah. Let me tell you what this was all about. year, in the middle of last year, there was a proposal or request for proposals that NASA sent out, which we do periodically for various spacecraft programs. And this particular one was for the Discovery program of small, what we call small, in the neighborhood of $150 million to $180 million missions, which historically, let's see, that's a relatively inexpensive planetary spacecraft. And we requested the scientific community and spacecraft designers and builders and scientists to propose missions for this. We were going to select five missions at this point, and for further study, they would be funded at a certain level to then look at in more detail these five missions. Each team would come back later on this year, and out of that five, then one would be selected that would have the greatest chance of making it to its goal. So right now we have some very exciting things going on in the Discovery program, but you know I'll get into that later. But to address the specific question, there were 34 proposals that came in. Two of them had to do with missions to Europa, and these were made you know as I said again last year. These missions were put together. This was before the recent, you know, big excitement about Europa, and when you looked at these particular missions that were proposed against and evaluated against the other 32 (34 total) by a panel of 50 scientists and engineers, both in and out of NASA, I think the majority were actually outside of NASA that reviewed these proposals. They selected the top five that had the greatest chance of succeeding in their mission and answering some very key questions. And these two Europa missions were just not deemed to among the best proposals for doing that. Let me tell you the ones that did make it. We're going to send a we're not going to send a spacecraft. One one of these five would eventually be a mission. One of them proposes to send a spacecraft to study Mercury. Another one the atmosphere of Venus. One mission wants to go to the Martian moons and gather some surface material from there and return them to Earth for study. And one of them wants to one mission wants to collect solar wind and return it to Earth. And one very interesting one it relates to a previous discussion wants to go to a comet nucleus, take images and spectral maps and of at least three comet nuclei, and analyze the dust flowing from
+Yeah. Let me tell you what this was all about. year, in the middle of last year, there was a proposal or request for proposals that NASA sent out, which we do periodically for various spacecraft programs. And this particular one was for the Discovery program of small, what we call small, in the neighborhood of $150 million to $180 million missions, which historically, let's see, that's a relatively inexpensive planetary spacecraft. And we requested the scientific community and spacecraft designers and builders and scientists to propose missions for this. We were going to select five missions at this point, and for further study, they would be funded at a certain level to then look at in more detail these five missions. Each team would come back later on this year, and out of that five, then one would be selected that would have the greatest chance of making it to its goal. So right now we have some very exciting things going on in the Discovery program, but you know I'll get into that later. But to address the specific question, there were 34 proposals that came in. Two of them had to do with missions to Europa, and these were made you know as I said again last year. These missions were put together. This was before the recent, you know, big excitement about Europa, and when you looked at these particular missions that were proposed against and evaluated against the other 32 (34 total) by a panel of 50 scientists and engineers, both in and out of NASA, I think the majority were actually outside of NASA that reviewed these proposals. They selected the top five that had the greatest chance of succeeding in their mission and answering some very key questions. And these two Europa missions were just not deemed to among the best proposals for doing that. Let me tell you the ones that did make it. We're going to send a we're not going to send a spacecraft. One one of these five would eventually be a mission. One of them proposes to send a spacecraft to study Mercury. Another one the atmosphere of Venus. One mission wants to go to the Martian moons and gather some surface material from there and return them to Earth for study. And one of them wants to one mission wants to collect solar wind and return it to Earth. And one very interesting one it relates to a previous discussion wants to go to a comet nucleus, take images and spectral maps and of at least three comet nuclei, and analyze the dust flowing from them. And-
 
 [00:50:21] Art Bell:  
-Them. And well, of all those you just mentioned, Don, do any of them have the possibility of detecting life that a mission to Europa would have?
+Well, of all those you just mentioned, Don, do any of them have the possibility of detecting life that a mission to Europa would have?
 
 [00:50:31] Don Savage:  
 You know, we never really know what discoveries are going to be made by spacecraft. But you know, certainly when you talk about life in our solar system, we outside of the Earth, of course, we look at Mars and we look at Europa. And with this recent excitement about Europa, and then of course these two missions, they were proposed that weren't selected. I think that there was some disappointment that people may have erroneously thought that we were just backing away for some inexplicable reason, but let me tell you that that's that's not true. We're not backing away from Europa. These two particular missions weren't deemed as being as high of scientific value to answer the kinds of questions that we would like as the others. But again, tell you what we are doing with Europa.
@@ -539,13 +539,31 @@ All right, let me address this to Ray. Ray, if there were not a civilization on 
 Oh, that's an interesting question, Art. Let me think about that. I think again, thinking of Hubble, if Hubble were at Mars and at the opposition, like the one we just had, we're talking again about 13 miles per pixel. Yes. So Hubble could not see those pyramids.
 
 [01:12:16] Art Bell:  
-What about an orbiting orbiting spacecraft? Much as we would have orbiting Mars. Well,
+What about an orbiting orbiting spacecraft? Much as we would have orbiting Mars.
 
 [01:12:23] Ray Villard:  
-In other words, for Mars, you sent
+Well, in other words, for Mars, you sent a probe to orbit her.
 
 [01:12:26] Art Bell:  
-A probe to orbit her. That's right, and we looked down at Giza and saw these pyramidal type things. What do you think we might conclude? Sure. About the same thing, huh?
+That's right, and we look-
+
+[01:12:27] Ray Villard:  
+Sure. Yeah.
+
+[01:12:28] Art Bell:  
+We look down at Giza and saw these
+
+[01:12:29] Ray Villard:  
+Sure.
+
+[01:12:30] Art Bell:  
+pyramidal type things. What do you think we might conclude?
+
+[01:12:34] Ray Villard:  
+Sure.
+
+[01:12:35] Art Bell:  
+About the same thing, huh?
 
 [01:12:37] Ray Villard:  
 Well, they well, it's funny because pyramids are kind of shaped like mountains, and they cast the same sort of pointed shadow. I've noted with the Mars face, it casts a pointed shadow too. Yes, frankly tells me it's a mountain. And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars. So, personally, I've never been convinced with this particular feature.
@@ -797,7 +815,13 @@ We really don't know.
 Yes.
 
 [01:50:01] Don Savage:  
-But we actually have a spacecraft, the NEAR spacecraft, near Earth asteroid rendezvous that that will we hope be able to answer a lot of these questions. It's going to fly by an asteroid late next month, just briefly, and not its main objective. Though it will rendezvous with an asteroid in 1999, a near-Earth asteroid called Eros, and it will study that for a year. It will just fly in formation with this asteroid, very close, taking a lot of observations of it for a year. So we're going to learn a great deal about these somewhat mysterious visitors.
+But we actually have a spacecraft, the NEAR spacecraft, near Earth asteroid rendezvous that that will we hope be able to answer a lot of these questions. It's going to fly by an asteroid late next month, just briefly, and not its main objective. Though it will rendezvous with an asteroid in 1999, a near-Earth asteroid called Eros, and it will study that for a year. It will just fly in formation with this asteroid, very close,
+
+[01:50:28] Art Bell:  
+Take a look.
+
+[01:50:29] Don Savage:  
+taking a lot of observations of it for a year. So we're going to learn a great deal about these somewhat mysterious visitors.
 
 [01:50:38] Art Bell:  
 All right, if I might, let me quickly turn to Ray. Ray, this one comes from Tom Van Flandern for you, Doctor Van Flandern. Comet Hale-Bopp has the largest nucleus of any comet seen in recent years. The Hubble Space Telescope provided a rare opportunity to study a large comet nucleus from space. Several amazing discoveries have already been made made with ground-based telescopes, including spiral banded structure in the outer coma, a sodium tail, magnesium iron rock signatures in its spectrum. The comet is so bright that a just a very few minutes of Hubble observations near the time of closest approach might have found whether the spiral bands originate from the nucleus, as in the dirty snowball model, or from material orbiting the nucleus, as in the satellite model. A chlorine, which together with the sodium already found, might have indicated origin from an ancient planetary ocean, consistent with the exploded planet hypothesis for the origin of comets, and proxein, pyroxene, which together with the olivine might have provided the nucleus, proved rather the nucleus was an asteroid, not a dirty snowball. And can you explain NASA's priorities in foregoing these rare and important opportunities, which could have been observed safely with Hubble, for example, from within the Earth's shadow?
@@ -1079,13 +1103,22 @@ Oh yes.
 You have any comments on that? This is Mike.
 
 [02:25:03] Art Bell:  
-Well, yes,
+Well, yes, Mike, I do. I can tell you two things. One, I have read Doctor Walji's book on DHEA and other literature on DHEA, and there is controversy about it. But it also appears that DHEA does as advertised, and I am taking it myself.
 
-[02:25:05] Art Bell:  
-Mike, I do. I can tell you two things. One, I have read Doctor Walji's book on DHEA and other literature on DHEA, and there is controversy about it. But it also appears that DHEA does as advertised, and I am taking it myself. Uh huh. So I weighed in my own mind what I read on both sides and decided to take it, and I am.
+[02:25:22] Caller 8 (Mike):  
+Uh-huh.
+
+[02:25:23] Art Bell:  
+So I weighed in my own mind what I read on both sides and decided to take it, and I am.
 
 [02:25:32] Caller 8 (Mike):  
-Yeah, I was just wondering if you, you know, if you notice all the hoopla over it. Sure. You know, yeah. Also, I was wondering, do you think? Which I would have liked to ask these NASA guys. Say you have a couple billionaires that get together and they want to colonize the moon or colonize a planet or something. Do you think that how much government? What's the right word? Interference or whatever, you know.
+Yeah, I was just wondering if you, you know, if you notice all the hoopla over it.
+
+[02:25:38] Art Bell:  
+Sure.
+
+[02:25:38] Caller 8 (Mike):  
+You know, yeah. Also, I was wondering, do you think? Which I would have liked to ask these NASA guys. Say you have a couple billionaires that get together and they want to colonize the moon or colonize a planet or something. Do you think that how much government? What's the right word? Interference or whatever, you know.
 
 [02:26:05] Art Bell:  
 Oh, I think the answer is there would be a very great deal, and what you're asking is, if billionaires got together and decided to launch their own rocket, how much red tape and trouble there would be for anybody? With that in mind, I think the answer is a lot. That's just my own personal opinion. Impossible? No. Difficult? Very difficult. Yes, indeed. East of the Rockies, you're on the air. Good morning.

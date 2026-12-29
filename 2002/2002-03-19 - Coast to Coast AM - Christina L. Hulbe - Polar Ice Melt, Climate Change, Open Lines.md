@@ -594,7 +594,13 @@ It might be.
 It all depends on where you live.
 
 [01:17:43] Art Bell:  
-Sure, but from a nationalistic point of view, uh huh, it would be pretty bad news.
+Sure, but from a nationalistic point of view...
+
+[01:17:47] Christina L. Hulbe:  
+Mm-hmm.
+
+[01:17:48] Art Bell:  
+Uh, it would be pretty bad news.
 
 [01:17:51] Christina L. Hulbe:  
 That's certainly true. So, and again, I mean, there are a lot of these processes that happen over many thousands of years, and we're having, you know, aside from climate warming and greenhouse gases, we're having big impacts. I teach a class called Global Environmental Change, and one of the things that we think about in that class is, you know, what the feedbacks are in the system, how what's happened in the past has led to the situation that we're in today, and one of the topics that we talked about recently was aquifers in the desert Southwest. So we know that the that communities that farms that have been in place for decades now in the Southwest. We look at irrigation projects in California and many places. The water that went into those aquifers was put there during the last glacial maximum, because the ice sheet in Canada diverted the jet stream further south. The desert Southwest was very moist.
@@ -1167,10 +1173,10 @@ Good morning. This is Olan in Culver City, California.
 Yes, sir.
 
 [02:01:04] Caller 15 (Olan):  
-We all know that three-fourths of the world's volcanoes are under the ocean. We you just mentioned that the fishermen are finding dead black areas in the
+We all know that three-fourths of the world's volcanoes are under the ocean. We... you just mentioned that the fishermen are finding dead black areas in the sea.
 
 [02:01:17] Art Bell:  
-Sea, gigantic dead zones. Yes.
+Gigantic dead zones. Yes.
 
 [02:01:20] Caller 15 (Olan):  
 And we know that there's an ocean conveyor belt to Europe that's weakening.

@@ -1796,10 +1796,16 @@ Yeah, no.
 It's not the power plants. It's not the energy production facilities are a problem. It's the controlling computers.
 
 [02:01:52] Art Bell:  
-I know. Well, if something suddenly says dump the coolant when it shouldn't, you've got a problem. You have a major problem.
+I know. Well, if something suddenly says dump the coolant when it shouldn't, you've got a problem.
+
+[02:01:57] Richard C. Hoagland:  
+You have a major problem.
+
+[02:01:58] Art Bell:  
+Yeah.
 
 [02:01:59] Richard C. Hoagland:  
-No. My point is, we need democratizable energy. One of the things that people are going to confront in this coming crisis is centralized power is going to go offline. If there were portable hyperdimensional sources that were cheap enough for people to buy at Kmart, which there could be in the next couple years, then a lot of those problems could be ameliorated because what you need fundamentally is energy at any level to survive nicely in a major crisis.
+My point is, we need democratizable energy. One of the things that people are going to confront in this coming crisis is centralized power is going to go offline. If there were portable hyperdimensional sources that were cheap enough for people to buy at Kmart, which there could be in the next couple years, then a lot of those problems could be ameliorated because what you need fundamentally is energy at any level to survive nicely in a major crisis.
 
 [02:02:25] Art Bell:  
 Well, that's for sure. All right, hold on. We're at the top of the hour. When we get back, we will open the phones. I promise. So we're moving all over the map this night, the hyperdimensional physics map. But a lot of it makes sense. However, bear in mind, everybody, that like conventional wisdom, it builds upon itself, and if you find a hole in one place, the whole thing could still come tumbling down. I'm Art Bell, and this is Coast to Coast AM.

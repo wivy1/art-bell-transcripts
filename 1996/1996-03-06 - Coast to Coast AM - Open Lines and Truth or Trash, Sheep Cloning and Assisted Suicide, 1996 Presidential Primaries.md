@@ -493,7 +493,13 @@ Oh.
 I want to know how come someone as computer literate and technically savvy as you, and loves electronics, doesn't have a Macintosh?
 
 [00:48:32] Art Bell:  
-Oh, that's your question. Mm-hmm. Well, I'm going to tell you what I told an audience here a few weeks ago about this whole Macintosh, IBM thing. The Macintosh, its users will say, has a far superior operating system, was a much faster computer first, and has superior graphics. Am I about right?
+Oh, that's your question.
+
+[00:48:34] Caller 8 (James):  
+Mm-hmm.
+
+[00:48:35] Art Bell:  
+Well, I'm going to tell you what I told an audience here a few weeks ago about this whole Macintosh, IBM thing. The Macintosh, its users will say, has a far superior operating system, was a much faster computer first, and has superior graphics. Am I about right?
 
 [00:48:55] Caller 8 (James):  
 Sure.
@@ -2422,16 +2428,22 @@ Well, actually, I believe it's true. This is Rebecca calling from Marysville.
 Hi, Rebecca. You think it's true?
 
 [02:11:38] Caller 54 (Rebecca):  
-I think it's true. In fact, my brother Tom had a very similar experience in the Cascade Mountains on a camping trip at least 12, 13 years ago. So I believe that it's 100% true because my brother had a witness. His friend also had seen something that looked very strange and looked like Bigfoot, as we know it.
+I think it's true. In fact, my brother Tom had a very similar experience in the Cascade Mountains on a camping trip at least 12, 13 years ago. So I believe that it's 100% true because my brother had a witness. His friend also had seen something that looked very strange and looked like Bigfoot-
+
+[02:11:57] Art Bell:  
+Sas-
+
+[02:11:57] Caller 54 (Rebecca):  
+As we know it.
 
 [02:11:58] Art Bell:  
-Sort of Sasquatch.
+Sort of Sasquatched.
 
 [02:11:59] Caller 54 (Rebecca):  
 Exactly.
 
 [02:12:00] Art Bell:  
-Right. Thank you very much for the call, Sasquatch. Did you get that? Wildcard line, you're on the air. Hello, Todd's peeked by Bigfoot story, truth or trash?
+Right. Thank you very much for the call. Sasquatched. Did you get that? Wildcard line, you're on the air. Hello, Todd's peeked by Bigfoot story, truth or trash?
 
 [02:12:11] Caller 55:  
 All right, Bill, I love you, man. It's trash.
@@ -3133,7 +3145,13 @@ And that's all there is to it, you know. Then there's a countdown. If anything's
 Yeah, that's right. No, it's not secure, and they stop the countdown.
 
 [02:35:34] Caller 75 (Doug):  
-Right. They have to restart it. I understand. Why? Supposedly. Sure. Protocol. Oh, next next stop, we're walking through a special restricted area by the captain's quarters, and I met the captain. And he he seemed a face was completely white. Was hunched over, seemed very distraught, and he mumbled something that sounded like, "Whatever happens, you have full authority." And then he went into his cabin. I looked at the cameraman. He looked at me. We both shrugged our shoulders. Went what walked in on, threw in to the bridge area. Yeah, he showed me the camera, which had was a strange format, like sixteen millimeter. I believe I'm not sure. It's been so many years. We got. He had a big canister on the back of it.
+Right. They have to restart it, and they have to find out why, supposedly.
+
+[02:35:37] Art Bell:  
+I understand. Sure. Protocol.
+
+[02:35:38] Caller 75 (Doug):  
+Oh, next stop, we're walking through a special restricted area by the captain's quarters, and I met the captain. And he he seemed a face was completely white. Was hunched over, seemed very distraught, and he mumbled something that sounded like, "Whatever happens, you have full authority." And then he went into his cabin. I looked at the cameraman. He looked at me. We both shrugged our shoulders. Went what walked in on, threw in to the bridge area. Yeah, he showed me the camera, which had was a strange format, like sixteen millimeter. I believe I'm not sure. It's been so many years. We got. He had a big canister on the back of it.
 
 [02:36:24] Art Bell:  
 Yeah,

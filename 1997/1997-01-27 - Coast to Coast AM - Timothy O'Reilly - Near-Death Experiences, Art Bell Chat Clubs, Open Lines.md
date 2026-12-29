@@ -1396,7 +1396,13 @@ Well, what you do is you turn your radio off first.
 Oh, turn your radio off.
 
 [01:58:18] Art Bell:  
-Yes. We take it step by step here. Talk radio 101. When you call, do not say, "What do I do now?" Immediately turn off your radio. That is number one. Number two is-
+Yes.
+
+[01:58:18] Caller 13 (Sam):  
+Okay.
+
+[01:58:19] Art Bell:  
+We take it step by step here. Talk radio 101. When you call, do not say, "What do I do now?" Immediately turn off your radio. That is number one. Number two is-
 
 [01:58:30] Caller 13 (Sam):  
 Hello?
@@ -1759,10 +1765,10 @@ Well, that's what somebody else said. That's what Danielle said.
 Yeah. So that was it, Art.
 
 [02:26:57] Art Bell:  
-I'm all right. Unfortunately, there is no proof of that, and I don't know how you would get it. I don't know how you would proceed with a newer test that would confirm that fact. But boy, I'm telling you, this is one fascinating article. Wildcard line, you're on the air.
+I'm all right. Unfortunately, there is no proof of that, and I don't know how you would get it. I don't know how you would proceed with a newer test that would confirm that fact. But boy, I'm telling you, this is one fascinating article. Wildcard line, you're on the air. Hi.
 
 [02:27:17] Caller 19 (Pat):  
-Hi. Good morning, Art, and fellow Earth travelers around the world.
+Good morning, Art, and fellow Earth travelers around the world.
 
 [02:27:19] Art Bell:  
 Yes, sir.
