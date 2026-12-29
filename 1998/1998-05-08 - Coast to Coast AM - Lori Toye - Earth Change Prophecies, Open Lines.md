@@ -167,10 +167,10 @@ I wasn't married at the time.
 Okay. So here you. Oh my God! You're a single mother. You're a single mother.
 
 [00:13:48] Lori Toye:  
-I was a single mother. Three
+I was a single mother.
 
 [00:13:49] Art Bell:  
-Children.
+Three children?
 
 [00:13:50] Lori Toye:  
 Yes.
@@ -1094,7 +1094,13 @@ They know the truth, and they'll stand up for what they believe, and they don't 
 At 17, I was a hormone on two legs.
 
 [01:31:41] Caller 4:  
-Right, but these kids aren't all like that. They're very knowledgeable, and they already see through the illusion of authorities. Oh, definitely. If they think you're wrong, even though they know they're going to lose the car keys, they'll tell you're wrong. I don't believe that. I don't go along with that. You're wrong, and I wouldn't even try doing that.
+Right, but these kids aren't all like that. They're very knowledgeable.
+
+[01:31:45] Art Bell:  
+I know.
+
+[01:31:46] Caller 4:  
+And they already see through the illusion of authorities. Oh, definitely. If they think you're wrong, even though they know they're going to lose the car keys, they'll tell you're wrong. I don't believe that. I don't go along with that. You're wrong, and I wouldn't even try doing that.
 
 [01:32:03] Art Bell:  
 All right. Well, listen, we've got to run. We're out of time, but I really, really appreciate your call, ma'am.

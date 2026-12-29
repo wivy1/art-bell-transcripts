@@ -274,7 +274,7 @@ Now, stupid humans look at that and they say, "What the hell's the matter with t
 Well, I think they meditate.
 
 [00:10:53] Art Bell:  
-I might even. I thought they even see rods. You know. You know what rods are?
+I might even- I've thought they even see rods. You know. You know what rods are?
 
 [00:10:57] Caller 4 (Ten):  
 Yeah, those that rod thing. I always wondered about that.
@@ -547,7 +547,7 @@ Reported that northwest of the eye wall, they had a buoy that just recorded 52-f
 They're part of the family, right? Well, then take food for them because likely they will need it, and for yourself, and you know whatever you've got around that's camping stuff, it'd be a real good idea to have with you. So we're sort of tracking this monster, and a monster it is-the feeder bands now. Bearing in mind where it is, east southeast by 125 miles of the Cape, the feeder bands are slamming into North Carolina with heavy rain. Can you imagine the size of a hurricane that would do that? It's down still east southeast of the Cape, and yet slamming feeder bands into North Carolina-that is one big mother of a storm. First-time caller line. You're on the air. Hi.
 
 [00:21:48] Caller 6:  
-All right.
+Art?
 
 [00:21:49] Art Bell:  
 Yes.
@@ -667,7 +667,7 @@ Well, you call 1-800-917-4278.
 Yes, ma'am. That's it. Thank you very much, and good luck. But with the correct title and name, you've got it. I've had a lot of Davids on, so I forgot myself. It's Leonard G. Horowitz, actually. Wildcard line, you're on the air. Hi.
 
 [00:24:57] Caller 7 (Squam):  
-Honored.
+Art?
 
 [00:24:58] Art Bell:  
 Yes?
@@ -694,10 +694,16 @@ Yes.
 I noticed that most of your guests have got computers or websites or that sort of thing. Would it be possible for you to have a setup where you, on the internet, where you can have a split screen where you would be on one side and your guests would be on the other side. So, us people at home, when we're watching on the internet, we can watch both of you at the same time.
 
 [00:25:36] Art Bell:  
-That would be so cool, wouldn't it? Let me explain to you on the air what that would take, though, and why we can't do it right now. In order to have the streaming video that, for example, I have right now that you can see and hear, it requires a very special line to be installed by the phone company. It's a frame relay. It's called a frame relay line. And in this case, it goes straight from here to Dallas, where `Broadcast.com` is, and delivers a very fast stream to `Broadcast.com`. And then, of course, I've got cameras and I've got lighting and all of that to contend with, so trying to set that up for each and every guest that we would have on the program would be logistically absolutely, completely, utterly impossible. Now, if a guest had a camera already set up, try to think about this. I don't think that we could get streaming video, but we might be able to get the webcam that I've got, so you would see a photograph of the guest if they already had a computer and the right program and a camera. But even that is kind of difficult logistically. So I don't know. East of the Rockies, you're on the air. Good morning. Hi.
+That would be so cool, wouldn't it? Let me explain to you on the air what that would take, though, and why we can't do it right now. In order to have the streaming video that, for example, I have right now that you can see and hear, it requires a very special line to be installed by the phone company. It's a frame relay. It's called a frame relay line. And in this case, it goes straight from here to Dallas, where `Broadcast.com` is, and delivers a very fast stream to `Broadcast.com`. And then, of course, I've got cameras and I've got lighting and all of that to contend with, so trying to set that up for each and every guest that we would have on the program would be logistically absolutely, completely, utterly impossible. Now, if a guest had a camera already set up, try to think about this. I don't think that we could get streaming video, but we might be able to get the webcam that I've got, so you would see a photograph of the guest if they already had a computer and the right program and a camera. But even that is kind of difficult logistically. So I don't know. East of the Rockies, you're on the air. Good morning.
 
-[00:26:56] Caller 8 (Angela):  
-Hi. Calling for Art.
+[00:26:55] Caller 8 (Angela):  
+Hi.
+
+[00:26:56] Art Bell:  
+Hi.
+
+[00:26:57] Caller 8 (Angela):  
+Calling for Art?
 
 [00:26:57] Art Bell:  
 That would be me. Turn your radio off.
@@ -706,7 +712,7 @@ That would be me. Turn your radio off.
 Okay.
 
 [00:27:02] Art Bell:  
-Well, wait while you do that.
+We'll wait while you do that.
 
 [00:27:03] Caller 8 (Angela):  
 My name is Angela. I'm calling from Cape Coral, Florida.

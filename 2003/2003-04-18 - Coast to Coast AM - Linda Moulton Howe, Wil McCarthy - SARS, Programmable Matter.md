@@ -357,7 +357,7 @@ Now, how are quantum dots different than atoms?
 Well, a quantum dot is an electronic device. It's similar to a transistor, only it's a lot smaller.
 
 [00:52:38] Art Bell:  
-Oh, oh, oh!
+Oh, oh, oh, oh!
 
 [00:52:41] Wil McCarthy:  
 And unlike with an ordinary transistor, the electrons that are trapped inside a quantum dot will actually form into these atom-like patterns, which is called an artificial atom. When you get this electron cloud that's trapped in a small enough space, it behaves like an atom, and it's called in that case an artificial atom.

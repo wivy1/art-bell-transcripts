@@ -1649,7 +1649,13 @@ Oh, they're as alien as you.
 Pure sense. All right, you go on to say that SETI is looking the wrong way. Now, obviously, you must have some sense of how SETI could look to find what we're talking about right now. Is that what you mean?
 
 [01:56:48] Edward A. Dames:  
-Yeah, I do. I think that this particular method, it's very possible that this is the standard protocol throughout the cosmos for communicating, because it bypasses space-time. I mean, mind is outside of space and time. Right. And these things, they're not riding through mind necessarily, but they're at a what I call a pre-quantum field effect level, just before light becomes light. That's this area in which mind operates psychokinetically, the way it interacts with the universe in this pre-quantum field. It's not a mind's field; it's a pre-quantum field, and these things are popping in from that field immediately, bypassing space time.
+Yeah, I do. I think that this particular method, it's very possible that this is the standard protocol throughout the cosmos for communicating, because it bypasses space-time. I mean, mind is outside of space and time.
+
+[01:57:01] Art Bell:  
+Right.
+
+[01:57:02] Edward A. Dames:  
+And these things, they're not riding through mind necessarily, but they're at a what I call a pre-quantum field effect level, just before light becomes light. That's this area in which mind operates psychokinetically, the way it interacts with the universe in this pre-quantum field. It's not a mind's field; it's a pre-quantum field, and these things are popping in from that field immediately, bypassing space time.
 
 [01:57:30] Art Bell:  
 Okay. Let's assume that's all true. How does SETI, which now uses radio receivers generally near the hydrogen frequency, looking for life somewhere out there, re-adapt everything and come up with equipment to look for what you're discussing right now. How do they do that?
@@ -2288,7 +2294,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Love them or hate them, and that's what people do. One thing's for sure, Ed Dames is really one of a kind. Major Ed Dames, right back in a moment. Well, certainly for all you do, Ed, and for all you do on this program, it is worth giving you a plug. I want to give you a plug, and I know you've got a what is it? A conference coming up in Las Vegas.
 
 [02:32:16] Edward A. Dames:  
-Not all teaching. I'm an educator, so I teach. Right. And the public, my courses for the public are remote viewing workshops. And the next basic one is in March 27th and 28th, Saturday and Sunday. Actually, you don't have to go to both days. You can come and the first day get your feet wet for a beginner course.
+No, it's all teaching. I'm an educator, so I teach.
+
+[02:32:18] Art Bell:  
+Right.
+
+[02:32:19] Edward A. Dames:  
+And the public, my courses for the public are remote viewing workshops. And the next basic one is in March 27th and 28th, Saturday and Sunday. Actually, you don't have to go to both days. You can come and the first day get your feet wet for a beginner course.
 
 [02:32:36] Art Bell:  
 Sure.
@@ -2654,7 +2666,13 @@ Enjoy your show, Art. Thank you. What a vast variety, Mister Dames. I have a que
 What was the first part of that, sir?
 
 [02:45:20] Art Bell:  
-Well, he's saying he's got had an experience that you can relate to. I don't think he's hearing you very well, caller. So.
+Well, he's saying he's had an experience that you can relate to.
+
+[02:45:23] Edward A. Dames:  
+Oh, okay.
+
+[02:45:24] Art Bell:  
+I don't think he's hearing you very well, caller. So.
 
 [02:45:26] Caller 20:  
 Oh, I'm sorry. How's this? Is it better?

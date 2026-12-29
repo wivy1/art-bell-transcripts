@@ -1185,10 +1185,13 @@ I look at you guys all the time, and you guys are talking about brotherhoods, an
 I have not.
 
 [01:49:23] Caller 1:  
-You have not. Okay. Richard, you have or no?
+You have not. Okay.
+
+[01:49:25] Art Bell:  
+Richard, you have, or have—
 
 [01:49:26] Richard Kieninger:  
-I have not.
+No, I have not.
 
 [01:49:26] Art Bell:  
 All right.
@@ -1766,16 +1769,22 @@ Well, I suppose that could happen. Were you did you ever see 2001?
 Yes. As a matter of fact, I just today I was thinking of renting it again to look at. Now, on that one, they it appears that the planet Jupiter is actually converted into a sun.
 
 [02:28:50] Art Bell:  
-Ah, that's right. What happens is Jupiter ignites. Actually, that was 2010, is what, 2010,
+Ah, that's right. What happens is Jupiter ignites. Actually, that was twenty thousand—2010, is what it was.
 
 [02:28:57] Caller 8 (Bob):  
-correct?
+2010, correct, right.
 
 [02:28:58] Art Bell:  
-Right. Twenty ten, yeah. Right. So, I see.
+Twenty—twenty ten, yeah.
+
+[02:28:59] Caller 8 (Bob):  
+Right.
+
+[02:29:00] Art Bell:  
+So, I see.
 
 [02:29:01] Caller 8 (Bob):  
-Anyway, that's my theory, and I just you know I wonder what happened. It seems to me that life life exists only in this certain range that we have here.
+Well, anyway, that's my theory, and I just you know I wonder what happened. It seems to me that life life exists only in this certain range that we have here.
 
 [02:29:12] Art Bell:  
 Listen, sir, it's as good as anybody else's theory. I gotta run.
@@ -2548,7 +2557,13 @@ And you take the output of the little AM radio, and you plug it into the FM tran
 How much does run?
 
 [03:06:01] Art Bell:  
-Not much. Call them, ask. Okay. Pretty cool idea, huh?
+Not much. Call them, ask.
+
+[03:06:04] Caller 20:  
+Okay.
+
+[03:06:04] Art Bell:  
+Pretty cool idea, huh?
 
 [03:06:05] Caller 20:  
 I think I've heard your commercials a few times.
@@ -2641,13 +2656,13 @@ Yeah.
 You know that's a no no, right?
 
 [03:08:40] Caller 22:  
-I'm in a troubled position. I got it.
+Okay. I—I'm in a troubled position. I got it.
 
 [03:08:44] Art Bell:  
-Okay. When am I going to have Gregg Braden on? I don't know.
+Okay. When am I going to have Gregg Braden on? I don't know. Soon?
 
-[03:08:47] Caller 22:  
-Soon. Yeah, I find him fascinating, and I've been listening to your show on and off now for a good three years plus. My brother turned me on to you, and I just love what you do.
+[03:08:48] Caller 22:  
+Yeah, I find him fascinating, and I've been listening to your show on and off now for a good three years plus. My brother turned me on to you, and I just love what you do.
 
 [03:08:58] Art Bell:  
 And you're still reasonably sane.

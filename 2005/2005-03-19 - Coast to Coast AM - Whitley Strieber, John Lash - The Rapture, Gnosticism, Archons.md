@@ -460,7 +460,13 @@ I'm telling you, John. I get some of the better connections over the kind of dis
 It's remarkable, isn't it?
 
 [00:47:41] Art Bell:  
-Yes, actually, it is. Where, where you're in? Where exactly?
+Yes, actually, it is.
+
+[00:47:42] John Lash:  
+Superb.
+
+[00:47:42] Art Bell:  
+Where, where, you're in where exactly?
 
 [00:47:44] John Lash:  
 I'm near Brussels. I'm outside of the city, actually, in the country.

@@ -905,7 +905,13 @@ Got it from both sides. Right.
 I got you.
 
 [01:07:48] Kent Hovind:  
-Mm-hmm. So after the flood, everybody gets off the ark, and they have really a devastated world, very different, and lifespans begin to drop off immediately. The people born after the flood only live to be 400, and then it drops off to 200, and then down to 100, which is you know pretty much max today. Right. So this was due to the climate changes and probably numerous factors. Increased radiation coming in with this canopy being gone. Water is a great filter to filter out radiation or UV light, and so anyway, dinosaurs began to be smaller, and they began to die off because of the climate changes. Primarily, the second thing that happened, I believe, was they were being killed off by man, which is why we have so many, literally thousands of legends of people killing dragons. Ah, the word dinosaur was just made up in 1841.
+Mm-hmm. So after the flood, everybody gets off the ark, and they have really a devastated world, very different, and lifespans begin to drop off immediately. The people born after the flood only live to be 400, and then it drops off to 200, and then down to 100, which is you know pretty much max today.
+
+[01:08:05] Art Bell:  
+Right.
+
+[01:08:06] Kent Hovind:  
+So this was due to the climate changes and probably numerous factors. Increased radiation coming in with this canopy being gone. Water is a great filter to filter out radiation or UV light, and so anyway, dinosaurs began to be smaller, and they began to die off because of the climate changes. Primarily, the second thing that happened, I believe, was they were being killed off by man, which is why we have so many, literally thousands of legends of people killing dragons. Ah, the word dinosaur was just made up in 1841.
 
 [01:08:35] Art Bell:  
 Right.

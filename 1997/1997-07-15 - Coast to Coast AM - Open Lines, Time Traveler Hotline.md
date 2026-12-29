@@ -145,7 +145,13 @@ No, I don't understand that. It's probably like seeing a green mouse, huh?
 No, it didn't look like a mouse. I knew what it was. I was just afraid of it, and my sister and I both saw it.
 
 [00:20:36] Art Bell:  
-Oh, really? That's very impressive. Now, did the elf have a face?
+Oh, really?
+
+[00:20:37] Caller 2:  
+Mm-hmm.
+
+[00:20:38] Art Bell:  
+That's very impressive. Now, did the elf have a face?
 
 [00:20:42] Caller 2:  
 Yes, it did.

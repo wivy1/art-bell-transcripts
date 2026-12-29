@@ -116,10 +116,16 @@ Wait, have you seen the new ones yet, Fritz?
 No, no, I have not. But an alert here: we have a special coming out Monday night, the 28th. Time zone could be California time, 8 o'clock here in Phoenix at 7 o'clock. Fox Network UFO? Do you believe something like that? The best evidence and caught on tape, so they will show a tremendous amount of footage on UFOs and the Fox Network.
 
 [00:20:10] Art Bell:  
-Is that only in Phoenix? You're out there.
+Is that only in Phoenix? Your outlet there?
 
-[00:20:14] Caller 3 (Fritz):  
-No, nationwide. Yes, so you have it. Look on your television guide page, something one or one. You see the big advertising.
+[00:20:13] Caller 3 (Fritz):  
+Nationwide.
+
+[00:20:14] Art Bell:  
+Oh, nationwide.
+
+[00:20:15] Caller 3 (Fritz):  
+Yes, so you have it. Look on your television guide page, something one oh one. You see the big advertising.
 
 [00:20:20] Art Bell:  
 All right,
@@ -352,22 +358,28 @@ Maybe the answer is it's doing neither. In other words, if you take the guys who
 Well, well,
 
 [00:32:59] Art Bell:  
-What you get is what we got. Think about it. Wildcard line, you're on the air.
+What you get is what we got. Think about it. Wildcard line, you're on the air. Hi.
 
-[00:33:03] Caller 7:  
+[00:33:04] Caller 7:  
 Hi.
 
-[00:33:04] Art Bell:  
-Hi. Hello.
+[00:33:05] Art Bell:  
+Hello.
 
-[00:33:06] Caller 7:  
+[00:33:07] Caller 7:  
 I'm calling from Sheboygan, Wisconsin.
 
-[00:33:08] Art Bell:  
+[00:33:09] Art Bell:  
 Sheboygan.
 
 [00:33:10] Caller 7:  
-All right. First off, I'd like to apologize for a caller from La Crosse you had the other day. He's complaining about some of the advertising you do. I love your show. It's not representative of our state.
+Yep.
+
+[00:33:10] Art Bell:  
+All right.
+
+[00:33:11] Caller 7:  
+First off, I'd like to apologize for a caller from La Crosse you had the other day. He's complaining about some of the advertising you do. I love your show. It's not representative of our state.
 
 [00:33:21] Art Bell:  
 Oh well, that's all right. People can complain about anything they want. I don't care.
@@ -496,10 +508,10 @@ Okay, there are two Chancellor broadcastings.
 Yeah, there are two.
 
 [00:37:57] Art Bell:  
-And that may not be our Chancellor.
+And that may not be our Chancellor. In fact, I can tell you, it is not.
 
-[00:37:58] Caller 10 (Kate):  
-In fact, I can tell you, it is not. Okay. Well. Anyway, what I wanted to ask you is when you have David John Oates on.
+[00:38:01] Caller 10 (Kate):  
+Okay. Well. Anyway, what I wanted to ask you is when you have David John Oates on.
 
 [00:38:07] Art Bell:  
 I talked to him earlier today.
@@ -3499,10 +3511,22 @@ Yes, Art.
 Yes.
 
 [03:18:12] Caller 43 (Matt):  
-I'm calling from East of the Rockies. My name is Matt. I'm calling from Madison, Wisconsin. Okay. I have a comment about the first thing that, or your last guest rather, about the rejection that she's experiencing now.
+I'm calling from East of the Rockies. My name is Matt. I'm calling from Madison, Wisconsin.
+
+[03:18:16] Art Bell:  
+Okay.
+
+[03:18:18] Caller 43 (Matt):  
+I have a comment about the first thing that, or your last guest rather, about the rejection that she's experiencing now.
 
 [03:18:27] Art Bell:  
-Not exactly rejection. Okay. She's experiencing some side effects from the rejection drugs she's taking.
+Not exactly rejection.
+
+[03:18:31] Caller 43 (Matt):  
+Okay.
+
+[03:18:31] Art Bell:  
+She's experiencing some side effects from the rejection drugs she's taking.
 
 [03:18:37] Caller 43 (Matt):  
 Okay. Well.

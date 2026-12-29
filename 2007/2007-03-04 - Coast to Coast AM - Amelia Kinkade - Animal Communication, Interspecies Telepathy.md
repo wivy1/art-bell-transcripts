@@ -117,13 +117,7 @@ So I've had decades now of close-in living with cats, and I'm convinced of many 
 
 Amelia Kinkade is one of the top 100 psychics in America, and has been so named, and really claims that she can talk to animals. Now I've got my own feelings about that. I think it is indeed possible to speak with animals, certainly to communicate with them. I do it on a kind of a regular basis, probably not to the degree that she does. So it's going to be a very interesting night. How many of the rest of you think that animals have souls? That animals are every bit as sentient as we are, as conscious as we are? We'll be right back.
 
-Well, all right. Remember, when I answer the phone, turn your radio off right away, or you'll sound confused on the air. And I know you don't want that because you're going to be X number of seconds behind real time. It's a sort of time travel, so that if something is said that's well not airable, we push a little button and you disappear. And speaking of that, the more interesting you are, the more time you're going to get on the air. So try and make it a good call. You're on the wildcard line. You're on the air.
-
-[00:22:57] Caller 2 (Harry):  
-Good morning.
-
-[00:22:59] Art Bell:  
-It's good static.
+Well, all right. Remember, when I answer the phone, turn your radio off right away, or you'll sound confused on the air. And I know you don't want that because you're going to be X number of seconds behind real time. It's a sort of time travel, so that if something is said that's well not airable, we push a little button and you disappear. And speaking of that, the more interesting you are, the more time you're going to get on the air. So try and make it a good call. You're on the wildcard line. You're on the air. Good morning. It's good static.
 
 [00:23:01] Caller 2 (Harry):  
 Hello.
@@ -392,7 +386,13 @@ And she's staring at the cat. You know, this doesn't make great television. It's
 
 You're quietly learning how to pick up the pictures inside their minds, feel their feelings, feel their emotion, do a body scan, feel what sort of sensations they have in their body. It's a very reflective, quiet, meditative process. So she said to me, "I'm asking him his favorite food, and he says chicken."
 
-And I thought, great, you know, I'm getting hoodwinked here. What kind of an idiot doesn't know that a cat likes to eat chicken? And then she says, "It needs to be white breast chunks in a light sauce."
+And I thought, great, you know, I'm getting hoodwinked here. What kind of an idiot doesn't know that a cat likes to eat chicken?
+
+[00:45:38] Art Bell:  
+Mm-hmm.
+
+[00:45:39] Amelia Kinkade:  
+And then she says, "It needs to be white breast chunks in a light sauce."
 
 [00:45:45] Amelia Kinkade:  
 Okay, that sounds like him.
@@ -1173,8 +1173,8 @@ Hi, Amelia. After I had a beloved cat put to sleep, I felt-I guess you'd say-a m
 [02:08:32] Amelia Kinkade:  
 I love your show, Art. Because where else can we talk about things like this in America on national radio?
 
-[02:08:40] Caller 10 (Margie):  
-Nowhere.
+[02:08:38] Art Bell:  
+That's right. Nowhere.
 
 [02:08:41] Amelia Kinkade:  
 It's a very advanced question, and you're right on the money. One of the things they can do is they share space.
@@ -1260,7 +1260,19 @@ Well, they make a horrible noise.
 They do.
 
 [02:12:04] Amelia Kinkade:  
-I tried it once, and I had four kittens that would run for their lives and then stop using the box because it, you know, has this terrible mechanism in it, like a monster. I think the here's the difference, though, Art. You're saying that they would all use the box, but that's before you learned how to talk to them. If you know how to talk to them, and you give the old king of the house his own box and his own room, and you tell the other ones, you do not touch his territory. He is the king in this house. He's got his own box. He's got his own stuff. Give everyone their own possessions. When you can talk to them, then it's going to change things.
+I tried it once, and I had four kittens that would run for their lives
+
+[02:12:09] Art Bell:  
+That's right.
+
+[02:12:09] Amelia Kinkade:  
+and then stop using the box
+
+[02:12:10] Art Bell:  
+That's right.
+
+[02:12:10] Amelia Kinkade:  
+because it, you know, has this terrible mechanism in it, like a monster. I think the here's the difference, though, Art. You're saying that they would all use the box, but that's before you learned how to talk to them. If you know how to talk to them, and you give the old king of the house his own box and his own room, and you tell the other ones, you do not touch his territory. He is the king in this house. He's got his own box. He's got his own stuff. Give everyone their own possessions. When you can talk to them, then it's going to change things.
 
 [02:12:46] Art Bell:  
 Okay, so you could even explain. Look, this is an automatic box. It's not going to hurt you. It's simply going to clean things up after you're gone. Don't be worried about the noise. And you could impart that message.
@@ -1275,10 +1287,10 @@ Oh yeah, well, it sounds to me like he's figured out a way to jam the thing up.
 Pretty hilarious.
 
 [02:13:08] Amelia Kinkade:  
-What a smart guy,
+What a smart guy, huh?
 
-[02:13:09] Amelia Kinkade:  
-Huh?
+[02:13:08] Art Bell:  
+Lee, Lee-
 
 [02:13:10] Art Bell:  
 Yeah, what a smart guy. Lee in Columbus, Georgia, you're on with Amelia.

@@ -482,10 +482,16 @@ Yeah, no. I think that the God of the Bible is more. You know, that was just you
 You saw the movie Contact, right?
 
 [00:35:38] Melvin Morse:  
-Sure. You remember movie Contact? I think is right on.
+Sure.
+
+[00:35:38] Art Bell:  
+You remember-
+
+[00:35:39] Melvin Morse:  
+Yeah, the movie Contact I think is right on. That's, you know, Carl Sagan-
 
 [00:35:40] Art Bell:  
-That's yeah, totally. But you remember when the person was in the hot seat? Jodie was in the hot seat, and in the end, after a dramatic exchange, she was asked virtually the same question, and her ride or lack of it depended on her answer, and she said, "No," and she didn't ride. Not on, not that time anyway. And so, I've asked some of the best theoretical physicists in the world the same question, and they always answer, "No," not the God of the Bible.
+Yeah, so do I. But you remember when the person was in the hot seat? Jodie was in the hot seat, and in the end, after a dramatic exchange, she was asked virtually the same question, and her ride or lack of it depended on her answer, and she said, "No," and she didn't ride. Not on, not that time anyway. And so, I've asked some of the best theoretical physicists in the world the same question, and they always answer, "No," not the God of the Bible.
 
 [00:36:18] Melvin Morse:  
 Yeah, well, right, because the God of the Bible is written by, you know, ancient man, you know, thousands of years ago, you know, probably, you know, a lot of that is a lot of hallucinations and a lot of, you know, being starved in the desert for days and, you know, and such as that.
@@ -536,7 +542,13 @@ Yeah.
 These are the ideal circumstances. You're there with all the drugs you'll need, the paddles, everything's right there. What would be my chances of coming back?
 
 [00:39:31] Melvin Morse:  
-Boy, it'd be pretty slim. You know, really? Oh, less than 10%, I'm sure.
+Boy, it'd be pretty slim. You know,
+
+[00:39:34] Art Bell:  
+Really?
+
+[00:39:34] Melvin Morse:  
+Oh, less than 10%, I'm sure.
 
 [00:39:36] Art Bell:  
 Really?
@@ -623,19 +635,31 @@ Yeah.
 But except, I'm saying it's our God communicator. It's the thing that allows us to access this non-local reality, this timeless, spaceless.
 
 [00:46:04] Art Bell:  
-The God part of the brain, then. Okay, so
+The God part of the brain, then.
+
+[00:46:05] Melvin Morse:  
+Yeah.
+
+[00:46:05] Art Bell:  
+Okay, so what-
 
 [00:46:06] Melvin Morse:  
-Well, but it also allows for the paranormal talents,
+Well, but it also allows for the paranormal talents such as
 
 [00:46:08] Art Bell:  
-Right?
+Right.
 
 [00:46:09] Melvin Morse:  
 Telepathy,
 
 [00:46:10] Art Bell:  
-Right? Viewing. I'm with you. I'm with you all the way. So we all, I think, agree that exists. At least the three of us and a lot of the audience. So is it unreasonable, Doctor, that people exposed to extremely strong electromagnetic fields would have an effect on that? That would have an effect on that part of the brain, or could?
+Right. Right.
+
+[00:46:10] Melvin Morse:  
+Viewing.
+
+[00:46:11] Art Bell:  
+I'm with you. I'm with you all the way. So we all, I think, agree that exists. At least the three of us and a lot of the audience. So is it unreasonable, Doctor, that people exposed to extremely strong electromagnetic fields would have an effect on that? That would have an effect on that part of the brain, or could?
 
 [00:46:34] Melvin Morse:  
 Well, I don't know that the MRI scanner is an extremely strong electromagnetic field, Art.
@@ -1271,7 +1295,13 @@ No, they'll tell you. They no, no, that's not people who have died. Doctor, you 
 Yeah,
 
 [01:23:07] Art Bell:  
-They haven't died. You haven't talked to people who have died. You've talked correct, okay, people who have almost died,
+They haven't died. You haven't talked to people who have died. You've talked to people
+
+[01:23:09] Melvin Morse:  
+Correct. Okay, people who have-
+
+[01:23:10] Art Bell:  
+Who have almost died,
 
 [01:23:12] Melvin Morse:  
 People who have come to the last few minutes of life.
@@ -1799,10 +1829,10 @@ To which, Doctor Morse, I guess you would say what? Well, maybe.
 Yeah. Well, gosh.
 
 [01:57:46] Art Bell:  
-Yeah.
+Maybe?
 
-[01:57:47] Melvin Morse:  
-You know, I didn't know that there was evidence that something, some piece of energy or something, left our body when.
+[01:57:46] Melvin Morse:  
+Yeah, that's a- You know, I didn't know that there was evidence that something, some piece of energy or something, left our body when.
 
 [01:57:52] Art Bell:  
 Well, let me tell you a little story, and I'm going to have to ask Keith, my webmaster, to dig for it. I heard this as a sort of a myth for years that there had been a real medical study done, doctor. Well, long time ago. Well, it did study in Russia. Late 1800s, early 1900s. I can't remember.

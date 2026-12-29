@@ -560,10 +560,7 @@ Yeah, this is Colin from Northern Ontario, Canada.
 How you doing?
 
 [00:48:11] Caller 5 (Colin):  
-Ah, not too bad. Not too bad.
-
-[00:48:13] Caller 5 (Colin):  
-You know one thing though that that I have to talk to you about, Art.
+Ah, not too bad. Not too bad. You know one thing though that I, that I have to talk to you about, Art.
 
 [00:48:16] Art Bell:  
 What's that?
@@ -1193,10 +1190,13 @@ Dealing with your artificial intelligence, I think you sort of make a false assu
 We're a mixture. There are some moral humans. There are some immoral humans. But we at least have that emotion. I don't think that I'm making much of a leap when I suggest that a machine wouldn't have either one either way.
 
 [01:14:31] Caller 11 (Chris):  
-What would you say that humans are born with this morality, or do we grow it over time?
+Well, would you say that humans are born with this morality, or do we grow it over time?
 
 [01:14:36] Art Bell:  
-Are we taught it to grow it?
+I think-
+
+[01:14:36] Caller 11 (Chris):  
+Are we taught it?
 
 [01:14:37] Art Bell:  
 Well, to some degree, probably both. In other words, if you grew up utterly without direction and teaching, you might still understand the basic value of life. Or you might not. I'm not really sure. In other words, without parents, maybe without direction, I still have a feeling that some basic things would be understood.
@@ -1979,7 +1979,13 @@ Yeah. Well, I never got to really finish the story on that. It toward the end of
 What does a chupacabra smell like, by the way?
 
 [02:12:50] Caller 14 (Brian):  
-Well, you know, I remember I was listening to your show, which was the weirdest thing, and he said it smelled like battery acid. Yes. Sort of. Well, it wasn't to me. It wasn't like that. It was like the most pungent. I hate to use the word, but urine and bo you've ever smelled in your entire life. Now I played football and been you know a wrestler in high school and so I you know and I've
+Well, you know, I remember I was listening to your show, which was the weirdest thing, and he said it smelled like battery acid.
+
+[02:12:57] Art Bell:  
+Ah, yes.
+
+[02:12:58] Caller 14 (Brian):  
+Sort of. Well, it wasn't to me. It wasn't like that. It was like the most pungent. I hate to use the word, but urine and bo you've ever smelled in your entire life. Now I played football and been you know a wrestler in high school and so I you know and I've
 
 [02:13:14] Art Bell:  
 Locker rooms, yeah.
@@ -2126,7 +2132,13 @@ A lot of children that have parents and at the terrible twos do-
 Right.
 
 [02:19:13] Art Bell:  
-Something terrible and gets get the butt spanked for it. Yes, they retreat for a period of time, but ultimately they grow up, and sometimes they turn out to be serial killers.
+Something terrible and gets get the butt spanked for it. Yes, they retreat for a period of time, but ultimately they grow up,
+
+[02:19:21] Caller 15 (Marcus):  
+Right.
+
+[02:19:21] Art Bell:  
+And sometimes they turn out to be serial killers.
 
 [02:19:24] Caller 15 (Marcus):  
 Right. Well, relatively few problems that we've got in society today, I think, are the result of excessive discipline. I think self-indulgence and lack of parental guidance is more of a problem. And the generation that I see coming up, you know, I've been personally rather horrified to find whole generations of high school graduates are being graduated now who can't do basic arithmetic without a pocket calculator,
@@ -2453,7 +2465,7 @@ Yes, sir. It's Roger. I just thought I'd call in and tell you, sounding good.
 Well, thank you very much. That's very kind of you.
 
 [02:38:33] Caller 19 (Roger):  
-What the caller you thought he said gay? I could have sworn he said gay people, though, sir.
+What the caller you thought he said gay? I could have sworn he said day people, though, sir.
 
 [02:38:40] Art Bell:  
 You know what? Maybe you're. Oh gosh, I hope you're right. I could have sworn he said gay.

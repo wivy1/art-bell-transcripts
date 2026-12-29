@@ -420,16 +420,16 @@ Something happened.
 Right. Well, and there's certainly no reason to assume that there couldn't be. We couldn't have been helped along on our development towards intelligent, upright life, and so forth, by aliens from the outside. There's been, of course, infinite amount of speculation about this over the years, but we don't really know for sure.
 
 [00:58:30] Art Bell:  
-Okay, I wrote a book by myself. It's called The Quickening, from a layman's point of view, which looks at nearly every aspect of human endeavor, from politics to social behavior, to the economy, to the environment, and I called it The Quickening because I observed, simply and documented, that in nearly every aspect of human behavior, we're experiencing a quickening. Things are exponentially getting faster and faster.
+Okay, I wrote a book by myself. It's called The Quickening, from a layman's point of view, which looks at nearly every aspect of human endeavor, from politics to social behavior, to the economy, to the environment, and I called it The Quickening because I observed, simply and documented, that in nearly every aspect of human behavior, we're experiencing a quickening. Things are exponentially getting faster and faster and faster.
 
 [00:59:04] Budd Hopkins:  
 Absolutely.
 
 [00:59:05] Art Bell:  
-You agree with that?
+You agree with that? It fits in.
 
 [00:59:06] Budd Hopkins:  
-It fits in. Oh, absolutely. And well, I mean, technologically, I mean, it's an exponential jump. I mean, when you think of where technology was in 1947. Say, where it is now is just incredible. And of course, I think that a great deal of that is just intrinsic to the process of scientific development. I don't know that you have to posit alien interference there, but certainly this intermix with human beings, which seems to me to be central and really quite an alarming aspect of all of it, gives a motivation for the for maintaining a whole covert attack, so to speak. The thing incidentally that I wrote about in my book *Witnessed*, is just now out as a paperback, has to do with a UFO abduction that was not only witnessed, but it was deliberately, it seemed to me, staged so that many important people and independent witnesses would see what they could do. It's the first time we've had any report that I'm aware of that would seem to be like the mythical idea of the landing on the White House lawn, and it seems to herald a new development in their attitude towards even earthly governments.
+Oh, oh, absolutely. And well, I mean, technologically, I mean, it's an exponential jump. I mean, when you think of where technology was in 1947. Say, where it is now is just incredible. And of course, I think that a great deal of that is just intrinsic to the process of scientific development. I don't know that you have to posit alien interference there, but certainly this intermix with human beings, which seems to me to be central and really quite an alarming aspect of all of it, gives a motivation for the for maintaining a whole covert attack, so to speak. The thing incidentally that I wrote about in my book *Witnessed*, is just now out as a paperback, has to do with a UFO abduction that was not only witnessed, but it was deliberately, it seemed to me, staged so that many important people and independent witnesses would see what they could do. It's the first time we've had any report that I'm aware of that would seem to be like the mythical idea of the landing on the White House lawn, and it seems to herald a new development in their attitude towards even earthly governments.
 
 [01:00:30] Art Bell:  
 Witnessed, can you give us a brief idea of what it is about?
@@ -1136,13 +1136,13 @@ And they were larger in size, like more like I think he said five feet, five foo
 Yes.
 
 [01:56:00] Caller 9 (Diane):  
-And
+And, uh, that kind of-
 
 [01:56:01] Art Bell:  
 I'm going to have Colonel Corso as a guest Sunday on Dreamland.
 
 [01:56:04] Caller 9 (Diane):  
-I know. I'm going to be listening to that as well. But I think it kind of correlates with what Budd was talking about, where he was saying that they might be trying to hybridize humans and aliens together, to where, you know, people may not understand why they want to do it. But really, if you had a three-foot-tall person, you know, we have no idea really what they look like other than different reports. If you had a three-foot-tall alien being with huge eyes and not really human body, most people would go into a state of panic. So I think probably what they want.
+I know. I know. I'm going to be listening to that as well. But I think it kind of correlates with what Budd was talking about, where he was saying that they might be trying to hybridize humans and aliens together, to where, you know, people may not understand why they want to do it. But really, if you had a three-foot-tall person, you know, we have no idea really what they look like other than different reports. If you had a three-foot-tall alien being with huge eyes and not really human body, most people would go into a state of panic. So I think probably what they want.
 
 [01:56:44] Art Bell:  
 Well, I know. I certainly would.
@@ -1262,7 +1262,13 @@ Well, gremlins.
 Associated Press, but
 
 [02:01:22] Art Bell:  
-Gremlins in the sense that much has gone wrong with everything, with much of what we have sent to Mars and the Russians have sent to Mars, including a gigantic object that was photographed just before one of the Mars probes the Russians sent suddenly disappeared.
+Gremlins in the sense that much has gone wrong with everything, with much of what we have sent to Mars and the Russians have sent to Mars,
+
+[02:01:30] Caller 11:  
+Right.
+
+[02:01:31] Art Bell:  
+including a gigantic object that was photographed just before one of the Mars probes the Russians sent suddenly disappeared.
 
 [02:01:43] Caller 11:  
 Right. Well, let me just continue. I think there's a theme here,
@@ -2056,10 +2062,10 @@ Voices in the Night. You know, I could work at my house just like you do, becaus
 It's true. Well, no, you'll make money.
 
 [02:43:08] Caller 24 (Ten):  
-Well, yeah,
+Well, yeah, but-
 
 [02:43:08] Art Bell:  
-But. But you'll never really get ahead.
+But you'll never really get ahead.
 
 [02:43:10] Caller 24 (Ten):  
 You know, like I want to have a guy that comes to my house and tells me what to do with so much money that I have. You know, sometimes I get the impression that he's stealing from you.
@@ -2164,7 +2170,7 @@ Chopping off of heads in the whole story.
 That's right. Whether I would get back on the ship or not is a question. We're going to have to see. Thank you. How Egypt resolves itself. I would imagine the antiquities director at Giza is not altogether happy with me at moment. However, a lot of things can occur between now and then. So, to Egypt I shall go. In all probability, I will go to Giza. I may not be fully comfortable about it, but I will go. By the way, if either if anybody out there wants to check on either one of our cruises, it's coming up quick now. Alaska, an incredible cruise, coming up August 23rd, and then October 1st to Egypt and Rome and Greece and the Greek Isles and Pompeii and oh boy, we'll be all over the place. Both of these cruises are incredible, and the way you can find out about them is to call one eight hundred. Oh no, I've forgotten it again. I know the last four are seventy-one twenty. This is really the pits. I used to be able to have this number memorized, and now I've got to hunt it up. I think I found it here. Here we go. I live in fear of giving out a wrong number. 1-800-633-2732 or 1-800-848-7120. I guess that is the main number. 1-800-848-7120. Now they are full, but what you might be able to do is, you know, if somebody drops out, they're filling in the blank spots. So the cruises are all booked up, but if you get on a list, there's a high probability, you know, that something will happen. I mean, you don't want to benefit by somebody's misfortune, but things occur in life, and then all of a sudden you can't go. So, there you are. 1-800-848-7120. West of the Rockies, you're on the air. Hi.
 
 [02:47:13] Caller 25 (Robert):  
-Good morning, Mr. Bell. Good morning, Mr. Bell.
+Good morning, Mr. Bell.
 
 [02:47:14] Art Bell:  
 Good morning.

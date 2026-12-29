@@ -32,7 +32,19 @@ Hello.
 Oh hi.
 
 [00:22:59] Art Bell:  
-Yes, hello. Okay. Turn your radio off. That's number one. Good. Tell us where you are. That's.
+Yes, hello.
+
+[00:22:59] Caller 1:  
+Okay.
+
+[00:23:00] Art Bell:  
+Uh, turn your radio off.
+
+[00:23:01] Caller 1:  
+Yeah.
+
+[00:23:01] Art Bell:  
+That's number one. Good. Tell us where you are. That's number-
 
 [00:23:04] Caller 1:  
 Am I on?
@@ -41,7 +53,7 @@ Am I on?
 On on what?
 
 [00:23:07] Caller 1:  
-On Arthur Doza.
+On Art Bell show?
 
 [00:23:09] Art Bell:  
 Well, yes, I'm the only one here. So.
@@ -160,8 +172,14 @@ Thank you very much. I've been sending you a bunch of emails. I'm a government w
 [00:25:22] Art Bell:  
 You are a government worker in Canada.
 
+[00:25:24] Caller 2:  
+Yes.
+
+[00:25:25] Art Bell:  
+Okay.
+
 [00:25:25] Caller 2:  
-Yes, and I've been sending you emails all the time on various topics.
+Yes, and I've been, I've been sending you emails all the time on various topics.
 
 [00:25:30] Caller 2:  
 A couple things. David Oates, he has a good thing going.
@@ -197,7 +215,25 @@ No, he didn't.
 He missed on most of them.
 
 [00:26:01] Art Bell:  
-No, he missed on as far as I know. The A ten. The A ten. He missed on that one, and that's the only one I know of. And he only guaranteed that at 80%, if you recall.
+No, he missed on, as far as I know-
+
+[00:26:04] Caller 2:  
+The A-10.
+
+[00:26:05] Art Bell:  
+The A-10.
+
+[00:26:06] Caller 2:  
+He missed on that one, and I-
+
+[00:26:07] Art Bell:  
+That's the only, only one I know of.
+
+[00:26:08] Caller 2:  
+And-
+
+[00:26:09] Art Bell:  
+And, and he only guaranteed that at 80%, if you recall.
 
 [00:26:12] Caller 2:  
 And I think he's going to miss at the one coming up in springtime of next year.
@@ -314,10 +350,16 @@ Right. I hadn't heard anything more about the sex scandal than what you said las
 Mm hmm. Well, there was one, and then there was, of course, two transportation tragedies: one a train accident, the other the shuttle. The Mir space station.
 
 [00:30:43] Caller 4 (Ron):  
-Right. Oh, more on that sex deal?
+Right. Uh, anything more on that, uh, sex, uh, deal?
 
 [00:30:49] Art Bell:  
-No, nothing more on that, not confirmed yet. Well, there was a big one in Russia.
+No, nothing more on that. Um-
+
+[00:30:51] Caller 4 (Ron):  
+Not, not confirmed yet?
+
+[00:30:53] Art Bell:  
+Um, well, there was a big one in Russia.
 
 [00:30:56] Caller 4 (Ron):  
 Oh, okay.
@@ -410,7 +452,13 @@ Well, like he indicated that one of the reasons is stuff being seen around Phoen
 Now wait a minute. Now hold on. Wouldn't it be a little brainless of anybody testing a secret craft to do it over a city of 2 million plus people?
 
 [00:35:15] Caller 5:  
-Don't. I've got to talk to some more people about that. But anyway, one of the thing that was recently seen over Phoenix was one of their configurations. It's what I would call it a. It's not a delta. It's really like a swept wing, like a V configuration.
+I don't- I've got to talk to some more people about that. But anyway, one of the thing- the thing that was recently seen over Phoenix-
+
+[00:35:24] Art Bell:  
+Yes.
+
+[00:35:24] Caller 5:  
+-was one of their configurations. It's what I would call it a. It's not a delta. It's really like a swept wing, like a V configuration.
 
 [00:35:33] Art Bell:  
 All right, sir. Well, look, I appreciate all the information, but I fail to understand any logic that would drive the military. Not that I credit them frequently with a lot of logic to fly something gigantic, secret, stealth, anti gravity, whatever you want to call it, over a major U.S. city for 106 minutes. It does not make sense. And as far as Area 51, otherwise known as Groom Lake, which nobody will talk about nor will even admit exists, I don't think it has gone to Arizona. I don't think it has gone to Utah. I don't think it's gone anywhere. I think Groom Lake is right where it always was. The facility and buildings remain. The testing continues, and the employees continue on every morning basis to leave my little town and others and go to work up at Area 51. They've got buses right here in the morning, about four thirty. Says Area 51 right on the side. They leave the VFW right up the street. Our first-time caller line, you're on the air. Hi.

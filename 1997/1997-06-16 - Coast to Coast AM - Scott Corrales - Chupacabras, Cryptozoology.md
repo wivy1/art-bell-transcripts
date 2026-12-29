@@ -2379,7 +2379,13 @@ Well, that means that's kind of like saying when the sun goes down or when the n
 Right.
 
 [02:49:37] Art Bell:  
-That's never true. Yes. Good luck. So when they get the chip in, the odds of it being taken out?
+That's never true.
+
+[02:49:39] Caller 28:  
+Yes. Good luck trying to get that.
+
+[02:49:40] Art Bell:  
+So when they get the chip in, the odds of it being taken out?
 
 [02:49:43] Caller 28:  
 Uh huh.

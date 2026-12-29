@@ -380,7 +380,13 @@ Oh, yes, thank you. And the dimensional question- you mentioned the possibility 
 Well, I think that it's a good question. That- there's no reason to believe that, that entities, beings that have the technology to have UFOs that can flick on and off the radar screen, that can go 7,000 miles an hour in one direction, make a sharp right-angle turn, and with no skid. In other words, they've overcome many ideas we have about gravity, and that they can float people through walls, evidently, and there's no reason to believe that they wouldn't be able to move through time in some way. You know, is that- that's certainly a possibility. So, what was the other part of your question?
 
 [00:37:06] Art Bell:  
-Well, he's gone now, but that, that was the basis of his question. 'Could they be from the future?' I believe he said. Yeah. And I added other dimensions.
+Well, he's gone now, but that, that was the basis of his question. 'Could they be from the future?' I believe he said.
+
+[00:37:12] John Mack:  
+Yeah.
+
+[00:37:13] Art Bell:  
+And I added other dimensions.
 
 [00:37:15] John Mack:  
 Yeah, the other dimension. That was your question. Yeah, I mean, this whole dimension thing is, is - I mean, increasingly physicists are talking. You know, we talk about string theory and talk about you know. There's a physicist, Ron Bryan, who sees in subatomic particles that you can't account for all of them within the physics, the subatomic physics that we have in the four-dimensional universe that we need additional dimensions and that there, Fred Alan Wolf has the guy named [unclear: Penanski] who's who's written a book about other dimensions that these beings could come from. That was originally Jacques Vallée's idea that that they exist in a parallel universe that they pass into our universe so that they again that would tend to go against trying to you know locate that they're from this or that planet or this or that star in, in our - in one or another galaxy. May be that, that they exist in some dimension that we don't even understand.
@@ -723,13 +729,19 @@ I'm calling from KVI in Seattle.
 Yes, ma'am.
 
 [01:08:48] Caller 12:  
-Doctor Mack, has any abductee that you've ever discussed abduction with ever told you that a medical doctor has advised them that they, during a skull X-ray or isotope scan, had had laser surgery on their skull, without.
+Doctor Mack, has any abductee that you've ever discussed abduction with ever told you that a medical doctor has advised them that they, during a skull X-ray or isotope scan, had had laser surgery on their skull, without skin scarring?
 
 [01:09:05] John Mack:  
 I'm not on the skull, but I've certainly had situations where somebody had, say, an implant in the nose, or a one man who had a very a major kind of cut in his nose following an abduction, and then it healed up in a couple of days. And a man looked in his nose and said, "There must be some extraordinary surgery went on here." You know, I mean, that this this was healed up so fast, or there people be asked, "Have you had any surgery?" In other cases, "Have you had any surgery done to your nose or to your mouth?"
 
 [01:09:44] Caller 12:  
-I had this kind of question asked me in 1976 during the isotope scan, and I had no skin scar, but I was shown an incision that the doctor claimed was a, or shown, you know, the isotope scan thing on the whatever those right things was during the scan that I had a size of about a half dollar circle on my right skull.
+I had this kind of question asked me in 1976 during the isotope scan.
+
+[01:09:49] John Mack:  
+Yeah.
+
+[01:09:49] Caller 12:  
+And I had no skin scarring, but I was shown an incision that the doctor claimed was a, or shown, you know, the isotope scan thing on the whatever those right things was during the scan that I had a size of about a half dollar circle on my right skull.
 
 [01:10:08] John Mack:  
 Yeah.

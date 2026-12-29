@@ -878,7 +878,13 @@ That's a whole other issue beyond the 40-year cycle, and it's a good issue. And 
 All right. Well, the original question was whether it's all predestined, and I still want a straightforward answer to that. Is it all unwinding as is written somewhere up on high?
 
 [01:21:23] John Hogue:  
-No. We are programmed to believe it is, and therefore, because we're programmed to believe it is, it looks like it is.
+No. We are programmed to believe it is, and therefore, because we're programmed to believe it is-
+
+[01:21:28] Art Bell:  
+Yes.
+
+[01:21:28] John Hogue:  
+It looks like it is.
 
 [01:21:29] Art Bell:  
 It looks like it is.
@@ -1774,10 +1780,16 @@ Or it's fought over you've got something. In Hitler's case, it's the vast steppe
 Of course.
 
 [02:44:36] John Hogue:  
-And that is the problem. And the other problem with economy is, economy by itself is not a bad thing or a good thing. Just like the atomic atom is not a bad thing or a good thing. One person who's creative and life affirmative makes it light the world. Another person blows up Hiroshima and Nagasaki with it, or you know, one man flies to other wonderful places to discover new worlds and lands, and another man drives a plane into a poor innocent building. You know, with people.
+And that is the problem. And the other problem with economy is, economy by itself is not a bad thing or a good thing. Just like the atomic atom is not a bad thing or a good thing. One person who's creative and life affirmative makes it light the world. Another person blows up Hiroshima and Nagasaki with it, or you know, one man flies to other wonderful places to discover new worlds and lands, and another man drives a plane into a poor innocent building. You know, with people in it.
 
 [02:45:04] Art Bell:  
-Well, business is not the plane; it's us. Yeah, business ultimately is forced to bend to the popular opinion. It's got to serve what people want, right? That's what business does, or it doesn't survive.
+Well, business- business ultimately-
+
+[02:45:05] John Hogue:  
+It's not the plane, it's us. It's our consciousness.
+
+[02:45:07] Art Bell:  
+Yeah, business ultimately is forced to bend to the popular opinion. It's got to serve what people want, right? That's what business does, or it doesn't survive.
 
 [02:45:15] John Hogue:  
 Yes.

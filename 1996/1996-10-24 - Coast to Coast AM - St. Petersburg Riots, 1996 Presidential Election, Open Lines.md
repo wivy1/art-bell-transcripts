@@ -28,10 +28,10 @@ Okay.
 Have you ever asked a man, ah, to say you took a prominent speech out of the past, like say Lincoln's Gettysburg Address, and had two or three different people read it, and you recorded each person?
 
 [00:17:43] Art Bell:  
-Wouldn't work. First,
+Wouldn't work.
 
 [00:17:44] Caller 1:  
-Would wouldn't work.
+First- would- wouldn't work?
 
 [00:17:46] Art Bell:  
 Wouldn't work. And the reason is that you are wishing to read the reversed speech of the person who gave the address and judge their truthfulness or untruthfulness, lack of it, and the only way you can do that is by that specific person. Different people reading it would give different results.
@@ -217,13 +217,19 @@ Comparison. Are
 Well, how can you compare until you have something to compare to?
 
 [00:25:18] Caller 3:  
-Let's talk about something else.
+Art, let's talk about something else.
 
 [00:25:20] Art Bell:  
-Well,
+Well, indeed, let's.
 
 [00:25:21] Caller 3:  
-Indeed. Okay, let's just get off on something else. Go go right ahead, sir. You go wherever you want. Okay. Number one is you're talking about the Pope and Darwin theory, why did he make? Let me let me just say, Art.
+Well, okay, let's just get off on something else.
+
+[00:25:23] Art Bell:  
+Go, go right ahead, sir. You go wherever you want.
+
+[00:25:25] Caller 3:  
+Okay. Number one is you're talking about the Pope and Darwin theory, why did he make? Let me let me just say, Art.
 
 [00:25:36] Art Bell:  
 Go ahead, sir.
@@ -1519,10 +1525,10 @@ And I would frankly be kind of interested, after all this time has passed, to se
 Yeah,
 
 [01:21:26] Art Bell:  
-You know what I mean. So
+You know what I mean?
 
 [01:21:26] Caller 22 (Tony):  
-Would I.
+So would I.
 
 [01:21:27] Art Bell:  
 Because it's very clear in my memory. It's forged in there like steel.
@@ -1531,16 +1537,16 @@ Because it's very clear in my memory. It's forged in there like steel.
 I believe it.
 
 [01:21:32] Art Bell:  
-Oh, and
+Oh, you-
 
-[01:21:33] Caller 22 (Tony):  
-Let me ask you a question, if I may.
+[01:21:32] Caller 22 (Tony):  
+And let me ask you a question, if I may.
 
 [01:21:34] Art Bell:  
 Sure.
 
 [01:21:35] Caller 22 (Tony):  
-You know, all this frog mute and frogs and
+You know, all this frog mut- uh, mutant frogs and
 
 [01:21:39] Art Bell:  
 Yep,
@@ -2065,10 +2071,10 @@ But I came across something very interesting in a are you familiar with the Man 
 Yes, I have seen it. Yes.
 
 [01:41:21] Caller 29:  
-Okay. Well, I just found this really interesting thing where this particular, during the '20s, when the Germans were intensely seeking for identity, this particular person by the last name of Kummer, K-U-M-M-E-R, came up with an interesting runic yoga in which the person
+Okay. Well, I just found this really interesting thing where this particular, during the '20s, when the Germans were intensely seeking for identity, this particular person by the last name of Kummer, K-U-M-M-E-R, came up with an interesting runic yoga in which the person would-
 
 [01:41:41] Art Bell:  
-Would yoga.
+Runic yoga?
 
 [01:41:43] Caller 29:  
 Yeah, they would twist their body into the form of a runic letter, and then yodel intensely, and then they believe it released magical powers. But
@@ -2880,10 +2886,10 @@ I don't know. Everybody would feel the same way, probably.
 Angry. Yeah, because of the race. Also, if you were to run a recording of his conversations with you backwards, some of the stuff would probably come out something like this. Next break. Hurry. Need new cushion for chair. When is next raise? When is quitting time almost here?
 
 [02:17:25] Art Bell:  
-I love working for the
+I love working for the taxpayer.
 
 [02:17:28] Caller 39 (Phil):  
-Taxpayer. If Dole gets in, we'll have to work harder.
+If Dole gets in, we'll have to work harder.
 
 [02:17:33] Art Bell:  
 Well, all right.
@@ -3938,7 +3944,7 @@ Have a good one.
 Yeah, take care. Anybody else want to give us a mutated frog sound? Wildcard line, you're on the air. Hello.
 
 [02:50:01] Caller 51:  
-You're on.
+Whoa, you're on.
 
 [02:50:02] Art Bell:  
 Oh yes.

@@ -740,10 +740,10 @@ On the radio, on the phone.
 Yeah, I understand that, but I mean, how were you able to hear us to know to call from Australia?
 
 [01:04:26] Stan Deyo:  
-Well, the guys on the IRC chat channel told me that.
+Well, the guys on the IRC chat channel told me that, Art.
 
 [01:04:30] Art Bell:  
-Ah,
+Ah, I see.
 
 [01:04:32] Stan Deyo:  
 How you going?

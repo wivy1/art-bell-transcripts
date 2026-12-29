@@ -457,7 +457,7 @@ Tomorrow's premium gas.
 [00:40:12] Marshall Masters:  
 There you go.
 
-[00:40:14] Art Bell:  
+[00:40:14] Marshall Masters:  
 I'm unleaded myself.
 
 [00:40:19] Art Bell:  
@@ -588,6 +588,9 @@ Is or the message ended, and we didn't get the last graph. You know,
 
 [00:50:19] Caller 2 (Lido):  
 Art. I think the next message is not going to be so much a message. It's just going to be this is it.
+
+[00:50:25] Art Bell:  
+Hmm.
 
 [00:50:26] Caller 2 (Lido):  
 Those who don't want to wait.
@@ -776,10 +779,10 @@ All right, so here you are. So here
 I am on the beach. Okay, very busy beach day on a Sunday. Everybody's there. I says, well, you know, I got to get far and away from people if I'm going to make contact. Maybe they'll take me away to a better, better world. Who knows? Because I knew there was something benevolent about a circle. You know, life is a circle, circular shape craft. This has got to be good. So I'm signaling, signaling, signaling. Five minutes. There it is. Okay.
 
 [00:58:19] Art Bell:  
-What?
+What? Where? What is?
 
 [00:58:20] Caller 4:  
-There. What is? I see the pattern of lights. Okay.
+I see the pattern of lights. Okay.
 
 [00:58:22] Art Bell:  
 Okay.
@@ -1305,6 +1308,9 @@ Okay, I had a question about that.
 [01:20:32] Art Bell:  
 I'm still getting residual payments from that.
 
+[01:20:34] Caller 11 (Jeff):  
+Are you?
+
 [01:20:34] Art Bell:  
 Oh, thousands of dollars. No, you want to know the truth? You get these little like dollar fifty checks.
 
@@ -1471,7 +1477,7 @@ Yes.
 And that one was one. You know, I was like 12 years old or so, and so I had no idea what I was looking at, but it certainly wasn't the usual. And that's probably where I started getting interested in what things are in the sky. That
 
 [01:30:41] Art Bell:  
-How could you not? You know, how can you not? I mean, once you have seen, or even twice, you have seen something of that sort. If you're not interested, then your heart's not beaten.
+How could you not? You know, how can you not? I mean, once you have seen, or even twice, you have seen something of that sort. If you're not interested, then your heart's not beating.
 
 [01:30:51] Caller 13 (Matt):  
 Oh yeah, well it's been beating. I'm always looking, and you know, I would like to make contact. And since that's your topic tonight, you know, I think a lot of us would like to make contact.
@@ -1671,6 +1677,9 @@ Well, I wasn't expecting that.
 [01:37:46] Art Bell:  
 Well, I mean, yeah, but you would have been in a certain frame of mind if you're in a church, right?
 
+[01:37:51] Caller 16:  
+Mm-hmm.
+
 [01:37:52] Art Bell:  
 So you think that could have had an effect on why you had that experience?
 
@@ -1696,10 +1705,10 @@ Oh yes, that's correct. Yes.
 Well, I think it should be important for people to know that in the early part of this century, there was a directive sent out by what I would call a secret organization, indicating that if we wanted to ruin the family in this country, we had to attack women's modesty because that's the barrier for morality. The way women treat, in other words, a country is. How do I say this? It's important for a country for the women to be womanly and the men to be manly.
 
 [01:39:47] Art Bell:  
-Well, what does that mean for the women? Should they suddenly start covering up? Is that what you're basically saying? Well,
+Well, what does that mean for the women? Should they suddenly start covering up? Is that what you're basically saying?
 
-[01:39:52] Caller 17 (Mary):  
-They shouldn't go around like prostitutes. For example, when the miniskirt came into Paris,
+[01:39:51] Caller 17 (Mary):  
+Well, well, they shouldn't go around like prostitutes. For example, when the miniskirt came into Paris,
 
 [01:39:57] Art Bell:  
 Now wait a minute here-you're really treading on sensitive territory here. I happen to like the miniskirt. I'm still a fan of the miniskirt.
@@ -2061,6 +2070,9 @@ Huh. This all right. This is a real exorcism.
 [01:57:58] Caller 21:  
 Yes, it is.
 
+[01:57:59] Art Bell:  
+Um.
+
 [01:58:00] Caller 21:  
 He had several. This is just one of the demons that left him.
 
@@ -2203,10 +2215,13 @@ You know, we don't know what happened to it, you know as far as a nuclear reacto
 That really is weird.
 
 [02:04:25] Art Bell:  
+Um.
+
+[02:04:25] Caller 23 (Teresa):  
 Yeah.
 
 [02:04:27] Art Bell:  
-I don't know. I've heard so many stories over years of what appear to be steps into other dimensions, or time slips, or little things that seem out of place that happen in just regular course of life. A lot of people probably don't even notice or don't pay attention, and then every now and then somebody does, and boom, you catch it.
+I don't know. I've heard so many stories over the years of what appear to be steps into other dimensions, or time slips, or little things that seem out of place that happen in just regular course of life. A lot of people probably don't even notice or don't pay attention, and then every now and then somebody does, and boom, you catch it.
 
 [02:04:47] Caller 23 (Teresa):  
 Yeah, this nothing ever you know happened to us like that before. This was just a one-time occurrence, and we both saw. If it had just been one of us, it would be different. But you know, having both seen it, and you know, everybody just saying, "No, there's only been one." We're just wondering, you know, maybe maybe a Coast to Coast listener has had the same experience.

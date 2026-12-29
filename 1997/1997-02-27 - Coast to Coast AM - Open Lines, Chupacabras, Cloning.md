@@ -170,16 +170,19 @@ Who... really, I just want you to be safe, and I hope you have, you know, I hope
 I have lots of things to do that with.
 
 [00:30:55] Caller 3 (Sandy):  
-Oh, good. Okay.
+Oh, good.
+
+[00:30:56] Art Bell:  
+Okay?
 
 [00:30:57] Caller 3 (Sandy):  
 Yes.
 
 [00:30:57] Art Bell:  
-I appreciate your concern, but I'm not going to leave...
+I appreciate your concern, but I...
 
-[00:30:59] Caller 3 (Sandy):  
-Because I... it was... it's something that's been crossing my mind, and I mentioned to my son, "I think I'll call Art and tell him my concern." Maybe he won't want to talk about it, but I...
+[00:30:58] Caller 3 (Sandy):  
+I'm much relieved because I... it was... it's something that's been crossing my mind, and I mentioned to my son, "I think I'll call Art and tell him my concern." Maybe he won't want to talk about it, but I...
 
 [00:31:09] Art Bell:  
 No, I don't mind. I don't mind. I'll talk about anything.
@@ -1183,6 +1186,9 @@ And I was thinking about this and the frogs they have in Minnesota. Maybe this i
 Oh, sure it is. Sheep, frogs, bugs, all deformed fish.
 
 [01:27:02] Caller 14 (Craig):  
+Mm-hmm.
+
+[01:27:03] Art Bell:  
 Yes.
 
 [01:27:03] Caller 14 (Craig):  
@@ -1674,7 +1680,13 @@ Hey, Eric. How you doing?
 I'm all right.
 
 [01:46:52] Caller 31:  
-Now, if I were a dictator, yes, I would have ten-minute trials, more ten-minute trials, and fifteen-minute hangings.
+Now, if I were a dictator,
+
+[01:46:53] Art Bell:  
+Yes.
+
+[01:46:54] Caller 31:  
+I would have ten-minute trials, more ten-minute trials, and fifteen-minute hangings.
 
 [01:47:00] Art Bell:  
 Ten-minute trials and fifteen minute hangings.
@@ -2363,7 +2375,7 @@ Kona, Kona.
 [02:13:15] Art Bell:  
 Kona goes. Finally.
 
-[02:13:17] Caller 57:  
+[02:13:17] Art Bell:  
 It only took me, like, what, 25 minutes?
 
 [02:13:20] Caller 57:  
@@ -2698,8 +2710,8 @@ The next thing I would do is I wouldn't let scientists handle cloning that didn'
 [02:25:45] Art Bell:  
 Well, who would be allowed to mess with cloning?
 
-[02:25:47] Caller 61 (Sherry):  
-Nobody.
+[02:25:47] Art Bell:  
+Nobody?
 
 [02:25:49] Caller 61 (Sherry):  
 I don't think so.

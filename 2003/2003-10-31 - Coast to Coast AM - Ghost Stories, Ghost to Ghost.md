@@ -691,10 +691,16 @@ Those were that my father was going to die, despite the fact that he seemed to b
 Yeah.
 
 [00:37:41] Caller 5 (Robert):  
-Now I had always had a phobia about learning to drive, and one of the reasons I was living in Manhattan rather than commuting was that I'd never learned to drive. The reason I never learned to drive is any time I sat in the front seat of a car, I kept getting this visual in my head of my of going through the windshield. Even when I would go to a store or be window shopping, I wouldn't get too close to the plate glass. Right. Because I would have this visual in my head of going through.
+Now I had always had a phobia about learning to drive, and one of the reasons I was living in Manhattan rather than commuting was that I'd never learned to drive. The reason I never learned to drive is any time I sat in the front seat of a car, I kept getting this visual in my head of my of going through the windshield. Even when I would go to a store or be window shopping, I wouldn't get too close to the plate glass.
 
-[00:38:05] Art Bell:  
-By the way, you apparently were learning to trust your intuition. You're.
+[00:38:00] Art Bell:  
+Right.
+
+[00:38:00] Caller 5 (Robert):  
+Because I would have this visual in my head of going through the glass.
+
+[00:38:03] Art Bell:  
+By then, are you- you apparently were learning to trust your intuition. You're.
 
 [00:38:09] Caller 5 (Robert):  
 As a result of the experience with the cat, I was beginning to wonder.
@@ -1051,7 +1057,19 @@ But when I looked, there was nobody there. So by this time, I was really kind of
 Well, it's about time.
 
 [00:57:14] Caller 8 (Pat):  
-Just come back, you know, don't go. But I did. I called the police. I called 911 and got the police. And it was a very exclusive part of Houston, so they were there as fast as you could put the phone down, almost. And I let them in to the house because they wanted to check it out. And my friend was going, "Oh, please, please, no one is here. Just won't do any good." She was hysterical by then. Yeah. So the police checked the doors, and they decided to walk around the perimeter of the house. Well, it had been raining so much, there were no footprints outside at all. Right. But they could hear the pounding on the garage door, to the kitchen. So, they came into the garage, to the kitchen, and tried to open the garage door.
+Just come back, you know, don't go. But I did. I called the police. I called 911 and got the police. And it was a very exclusive part of Houston, so they were there as fast as you could put the phone down, almost. And I let them in to the house because they wanted to check it out. And my friend was going, "Oh, please, please, no one is here. Just won't do any good." She was hysterical by then.
+
+[00:57:39] Art Bell:  
+Yeah.
+
+[00:57:40] Caller 8 (Pat):  
+So the police checked the doors, and they decided to walk around the perimeter of the house. Well, it had been raining so much, there were no footprints outside at all.
+
+[00:57:51] Art Bell:  
+Right.
+
+[00:57:51] Caller 8 (Pat):  
+But they could hear the pounding on the garage door, to the kitchen. So, they came into the garage, to the kitchen, and tried to open the garage door.
 
 [00:58:04] Art Bell:  
 Yes.
@@ -2992,7 +3010,13 @@ And we'd be sitting in the living room watching TV, and you'd look over, and all
 Of course.
 
 [02:43:42] Caller 28 (Aaron):  
-My thirteenth birthday, I decided. Well, we're getting ready to. My mother was going to throw me a party. We're going to have a few friends over, and so I you know ran, took a shower, whatever. And my bedroom was on the top floor, along with my sister, and nobody was upstairs, and so I went to cut on the light in the hallway to run up the steps. Right. And light went out. Poof! I said, "Oh man!" So I'm 13. I think we just got through watching Jaws. You know, earlier that week, I ran into the kitchen to get the flashlight, which was up over the counter, and had my towel on. Of course, there's a window there, and the towel fell off, and I'm trying to reach for the flashlight. Of course, Mom didn't like that, so get up here and change. So, so I go running up the steps, and I get all the way up to the top of the steps, and a big sweeping arm, you know, to reach in to cut my light on in the bedroom. Boom! I hit something midstream. I'm thinking I know there's nothing there because it's just empty space there.
+My thirteenth birthday, I decided. Well, we're getting ready to. My mother was going to throw me a party. We're going to have a few friends over, and so I you know ran, took a shower, whatever. And my bedroom was on the top floor, along with my sister, and nobody was upstairs, and so I went to cut on the light in the hallway to run up the steps.
+
+[02:44:07] Art Bell:  
+Right.
+
+[02:44:07] Caller 28 (Aaron):  
+And light went out. Poof! I said, "Oh man!" So I'm 13. I think we just got through watching Jaws. You know, earlier that week, I ran into the kitchen to get the flashlight, which was up over the counter, and had my towel on. Of course, there's a window there, and the towel fell off, and I'm trying to reach for the flashlight. Of course, Mom didn't like that, so get up here and change. So, so I go running up the steps, and I get all the way up to the top of the steps, and a big sweeping arm, you know, to reach in to cut my light on in the bedroom. Boom! I hit something midstream. I'm thinking I know there's nothing there because it's just empty space there.
 
 [02:44:48] Art Bell:  
 What do you mean you hit something? Like what?

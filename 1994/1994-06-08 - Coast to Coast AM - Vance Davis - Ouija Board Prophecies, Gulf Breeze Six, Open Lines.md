@@ -1324,10 +1324,16 @@ Area 51.
 Yes.
 
 [00:54:03] Vance Davis:  
-Yeah.
+Yeah, okay.
 
 [00:54:04] Art Bell:  
-Okay. And on any night, when it's clear, if you spend some time outside, you're going to see some things that will make you sound like a weird person when you try to explain them. Yeah. They're not always close up. It's not always a very close encounter, but there will always be some things in our sky you cannot explain. So that's all there is to it.
+Mm-hmm. And on any night, when it's clear, if you spend some time outside, you're going to see some things that will make you sound like a weird person when you try to explain them.
+
+[00:54:18] Vance Davis:  
+Yeah.
+
+[00:54:18] Art Bell:  
+They're not always close up. It's not always a very close encounter, but there will always be some things in our sky you cannot explain. So that's all there is to it.
 
 [00:54:28] Vance Davis:  
 And it has happened for centuries.

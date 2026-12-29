@@ -155,13 +155,19 @@ Yeah.
 [00:14:05] Zecharia Sitchin:  
 Am I an archaeologist? And I'm a little or a lot of all of that. But I describe myself, sorry, or prefer to describe myself as a reporter, because due to my abilities or talents, I'm one of a handful of people who can read the Sumerian tablets. So, due to what I devoted my lifetime to, I'm able to report to people today what the ancient people knew and witnessed, and what they knew was amazing, because they knew about the complete makeup of our solar system, which is more than we knew about 100 or 150 years ago. They knew of and described Pluto, which we have discovered 65 years ago. That's all.
 
-So they knew that their mathematics was incredible. Some tablets deal with mathematical calculations to the eighth to the eighth degree, and so on and so on. I mean, the Sumerian civilization is amazing.
+So they knew that their mathematics was incredible. Some tablets deal with mathematical calculations to the eighth to the eighth degree, and so on and so on. I mean, the-
+
+[00:15:19] Art Bell:  
+So it is your-
+
+[00:15:19] Zecharia Sitchin:  
+Sumerian civilization is amazing.
 
 [00:15:21] Art Bell:  
-It is your-
+It is your- it-
 
 [00:15:22] Zecharia Sitchin:  
-If you ask them, how could they know that? I mean, how would you know that without telescopes and microscopes? They said all that we know was taught to us by the Anunnaki. Now that word in Sumerian literally means those who from heaven to earth came. So the essence out of what I'm reporting is not just that there is one more planet in our own solar system, because if that would be all, then we would not be excited or it wouldn't be more important than the discovery of Pluto 65 years ago.
+And if you ask them, how could they know that? I mean, how would you know that without telescopes and microscopes? They said all that we know was taught to us by the Anunnaki. Now that word in Sumerian literally means those who from heaven to earth came. So the essence out of what I'm reporting is not just that there is one more planet in our own solar system, because if that would be all, then we would not be excited or it wouldn't be more important than the discovery of Pluto 65 years ago.
 
 [00:15:59] Art Bell:  
 What you are reporting is that there are or were others.

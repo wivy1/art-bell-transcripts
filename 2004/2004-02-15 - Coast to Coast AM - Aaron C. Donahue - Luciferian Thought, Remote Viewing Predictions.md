@@ -775,7 +775,10 @@ It's interesting. That would be Mars time, actually.
 [00:54:07] Aaron C. Donahue:  
 Pretty close to it, yes.
 
-[00:54:08] Aaron C. Donahue:  
+[00:54:08] Art Bell:  
+Huh.
+
+[00:54:09] Aaron C. Donahue:  
 The French case studies in the '80s had demonstrated that.
 
 [00:54:11] Art Bell:  
@@ -837,6 +840,9 @@ All right.
 
 [00:57:32] Aaron C. Donahue:  
 Back in 1985 to 1986. This is a number in time that relates to. It's easier to go back in time because things are fixed. It's called historical data.
+
+[00:57:43] Art Bell:  
+Mm-hmm.
 
 [00:57:43] Aaron C. Donahue:  
 I can get Social Security numbers, anything like that, anything back in time, anything that exists now, is very easy to get with these numbers, license plates, you name it. But if we go back in time, if you cue up or you what I call a search, the time in which the totality of the carrying capacity of the earth with respect to human, the human carrying capacity of the earth was breached, completely breached as of 1985 to 1986. This was critical mass for irreversible damage to our ecosystem.
@@ -934,8 +940,17 @@ There are 72 primal fears, and now we're reaching the higher. We're getting into
 [01:10:55] Art Bell:  
 In the same sense, no doubt that others would say they fear God.
 
-[01:11:01] Art Bell:  
-I would say God-fearing, right? Isn't that the phrase?
+[01:11:01] Aaron C. Donahue:  
+Mm.
+
+[01:11:02] Art Bell:  
+God-
+
+[01:11:02] Aaron C. Donahue:  
+I would say-
+
+[01:11:02] Art Bell:  
+God, God-fearing, right? Isn't that the phrase?
 
 [01:11:05] Aaron C. Donahue:  
 I would say my definition of God would be the highest of information systems, and we fear that which we can never understand. And this is something so beyond our collective intelligence, I can't possibly begin to understand it. Therefore, in that sense, yeah, it's scary.
@@ -1493,10 +1508,7 @@ I well, right. You mentioned the large religions.
 Four great religions were all created by angels.
 
 [02:04:12] Art Bell:  
-So what have they done?
-
-[02:04:13] Art Bell:  
-What have they done for us lately?
+So what have they done? What have they done for us lately?
 
 [02:04:16] Aaron C. Donahue:  
 Zero. They're completing their mission to turn man against man. They're completing their mission to make us extinct. Now, why would they do that? Because within us is the divinity of the one they've turned against, Lucifer. A war in heaven over us. We have that divinity within us. That DNA change is something that those angels don't want to evolve. Do you know what our purpose was as man? When you remote view this, it's fascinating.
@@ -2273,7 +2285,7 @@ I understand, General.
 But look what the Christian world has done. The Christian world right now in the West is about ready to throw us into a nuclear war, and right now the Bush administration is looking at bringing up testing. Aaron, get in trouble. The neutron bomb project must be thwarted. This is what this is what Christians are doing to the planet. They're destroying our oceans with communication devices. They're destroying marine life in our oceans with communication devices. They're destroying our atmosphere.
 
 [02:43:39] Art Bell:  
-Well, you know what, Aaron, it's not just the Christian world. Where'd you get that? I mean, the Chinese.
+Well, you know what, Aaron, it's not just the Christian world. Where'd you get that? I mean, the Chinese, the Chinese are-
 
 [02:43:44] Aaron C. Donahue:  
 I understand that, but I'm speaking here in the West. Our technology.

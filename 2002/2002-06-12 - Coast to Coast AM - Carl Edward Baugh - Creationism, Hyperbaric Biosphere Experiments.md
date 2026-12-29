@@ -652,11 +652,11 @@ All right. Well, this was a photograph taken during the 9/11 crisis, and this gi
 [00:57:03] Carl Edward Baugh:  
 Well, it's across the county to my office.
 
-[00:57:04] Art Bell:  
-Too bad. All right. So you're searching for live ones, but what I was going to ask is, with regard to the dead ones, would it be possible if you got something fresh enough to extract DNA
+[00:57:05] Art Bell:  
+Oh, okay, so you can't. That's too bad. All right. So you're searching for live ones, but what I was going to ask is, with regard to the dead ones, would it be possible if you got something fresh enough to extract DNA?
 
 [00:57:21] Carl Edward Baugh:  
-To clone it?
+Mm-hmm. To clone it?
 
 [00:57:24] Art Bell:  
 Well, that's where I was ultimately going. But I mean, can you get the DNA, or is it too damaged?
@@ -1099,7 +1099,13 @@ What do you mean refined?
 Refined became more orchestrated, more attuned.
 
 [01:30:01] Art Bell:  
-I don't know what that means. Were things closer together?
+I don't know what that means.
+
+[01:30:02] Carl Edward Baugh:  
+Okay.
+
+[01:30:03] Art Bell:  
+Were things closer together?
 
 [01:30:05] Carl Edward Baugh:  
 Yes, closer together, more symphonic. In fact, what I saw when I was at NASA, I saw some of the hardware that now is in existence out in space, or now is placed in space. It was in existence at NASA headquarters in Greenbelt, Maryland, at that time. What Dr. Wray found was: so the further back in time we went, the more orchest. Further back in time he went in the calculations, the more orchestrated the entire universe became. 
@@ -1183,8 +1189,8 @@ Time is stretching.
 [01:35:07] Art Bell:  
 That's an easy way to put it so people can understand.
 
-[01:35:10] Carl Edward Baugh:  
-Yeah. So there probably are at the outer edges of galactic areas of the universe, 15 billion years of time elapsed because the space fabric
+[01:35:08] Carl Edward Baugh:  
+So in the very- Yeah. So there probably are at the outer edges of galactic areas of the universe, 15 billion years of time elapsed because the space fabric
 
 [01:35:25] Art Bell:  
 Stretched,
@@ -1193,7 +1199,7 @@ Stretched,
 Stretched, and time dilated. But all of that within a 6,000-year framework.
 
 [01:35:32] Art Bell:  
-Wow.
+Thousand-year period. Wow.
 
 [01:35:38] Carl Edward Baugh:  
 Okay.

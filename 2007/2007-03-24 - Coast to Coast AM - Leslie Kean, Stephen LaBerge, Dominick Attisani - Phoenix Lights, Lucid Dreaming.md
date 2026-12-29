@@ -217,7 +217,7 @@ Oh yes.
 People know what it's about, so I did a follow-up piece to his piece. Basically, I wanted to put the whole thing in a kind of a bigger context of dealing with aviation safety issues, and also I did an interview with the FAA about it, following up on Hilkevitch's interview. But they told me they you know that it was something you know that they first of all they said it was weather, right? As you know, but then they got more specific with me and said it was something called a hole punch cloud, which is a very specific phenomenon that occurs very rarely, but it does happen where you'll see this clear cut hole in a cloud, you know, like people described that this object caused this hole, and anyway, I was able to interview a bunch of cloud physicists and climatologists, and I find out that it absolutely could not have been a hole punch cloud because it was too warm that day. A hole punch cloud can only occur in below freezing temperatures. I mean, that's a simple answer. So here, the FAA is suggesting that it's something that can't even exist in those kinds of conditions. It pretty much wipes out their argument. They've been able to offer nothing else to explain away this situation. So I was hoping in my story.
 
 [00:24:15] Art Bell:  
-Not to mention, I'm sorry.
+Not to mention, I'm sorry. Not to mention-
 
 [00:24:17] Leslie Kean:  
 Yeah, no, I just wanted to keep the attention on the subject. You know,
@@ -645,7 +645,13 @@ That's so interesting! Though you say that. I have cats, I have three cats. So
 Yes,
 
 [00:58:20] Art Bell:  
-I've watched my cats dream, and you can see their little paws running.
+I've watched my cats dream,
+
+[00:58:22] Stephen LaBerge:  
+Oh, yes.
+
+[00:58:22] Art Bell:  
+And you can see their little paws running.
 
 [00:58:23] Stephen LaBerge:  
 Yeah,
@@ -765,7 +771,7 @@ But all right, how did you gentlemen begin to be able to recognize that you were
 Yeah. So for me, my very earliest experiences back in my teens were usually strikingly different experiences of reality. In those days, I would wake up in my dream, flying, flying over the bay in Long Island, New York, where I grew up.
 
 [01:13:06] Art Bell:  
-I love-
+Oh, I love those.
 
 [01:13:06] Dominick Attisani:  
 You know, it was an ecstatic feeling, almost sexual, of flying and ecstasy. The sun, the water, too real to be real. And since I didn't have wings, it sort of dawned on me something was up with this-that I didn't have a plane underneath me and I was flying. At that point, the big difference, you know, I all of a sudden knew that I wasn't in a real place, and then I tried to do something different: fly left, fly right, try going close to the water, go visit a friend. So for oftentimes people, their first lucid dreams are these unusual body sensation dreams, floating and flying are extremely common.
@@ -1237,6 +1243,9 @@ How are you doing?
 
 [02:15:03] Dominick Attisani:  
 Good. How are you?
+
+[02:15:03] Art Bell:  
+Just fine.
 
 [02:15:04] Caller 3 (Jeff):  
 Not too bad. I have a question for Dominick. It's not. It's kind of crazy, but kind of embarrassing. But I'm dying to know. So, if you can answer this, I have a recurring dream. It happens to me. I must have had at least. I kid you not, Dominick. Probably at least 100 or so of these dreams. I know this sounds crazy and sick. I it's not what I want, but it just happens. I have recurring sexual dreams about my cousin.

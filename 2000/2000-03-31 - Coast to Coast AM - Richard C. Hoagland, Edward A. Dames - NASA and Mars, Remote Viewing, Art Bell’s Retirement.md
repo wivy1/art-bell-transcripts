@@ -68,7 +68,13 @@ Several hundred thousand years, because you can basically take the cores from th
 It happened.
 
 [00:05:17] Richard C. Hoagland:  
-Something was going on. You're damn right. You got to take that data and say, wait a minute, are we up against a big set of cycles? And if we are, what can what drives them? That's the major question. What drives them? And then what can we do about it? How can we intelligently intervene?
+Something was going on.
+
+[00:05:19] Art Bell:  
+You're damn right.
+
+[00:05:19] Richard C. Hoagland:  
+And you got to take that data and say, wait a minute, are we up against a big set of cycles? And if we are, what can what drives them? That's the major question. What drives them? And then what can we do about it? How can we intelligently intervene?
 
 [00:05:33] Art Bell:  
 Can or even can we?
@@ -501,8 +507,8 @@ All right. For the past year, there has been an unsatisfactory situation with re
 [00:52:30] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
-[00:53:11] Art Bell:  
-And up, a very good ride it has been. Good morning, everybody. Around the corner, the man they call Doctor Doom. As a matter of fact, earlier today when he called me, he said, "Hi, Art. Doctor Doom. My answering machine." Yet another remote viewer to follow up last night's, I think, incredible interview with Ingo Swann. It should be quite a night tonight. PSI TECH's Major Ed Dames coming right up. All right. Last night we had Ingo Swann here. Ingo Swann is regarded by many. We'll ask Ed, many as you know the, I guess the father of remote viewing. He objected a little to that and said, well, with Hal Puthoff, okay, but Ingo really began it. He told us some incredible things last night about remote viewing. Remarkable man, absolutely remarkable, and I'm honored to have been able to interview him prior to leaving the radio. Through the years, I have been interviewing Major Ed Dames, who is also a remote viewer. Was part of the military remote viewing program. There are some who doubt that. I don't. I have a full copy of his military service record, and I know exactly what he did. As much as they would put in there, at any rate, certainly confirming he was absolutely an integral part of that project, the whole remote viewing project that was revealed one night on Nightline in kind of a wild way and shocked the nation. And then, of course, from that sprang eventually PSI TECH, the company that he formed privately, and now he's moving even beyond that in some ways. He's Major Ed Dames. They nicknamed him Doctor Doom for good reason. A lot of what he saw, or what he chose to see, and we'll talk a little bit about that. I guess I kind of weighed in on the negative side, frankly, to be honest with you. And some of what you're going to hear tonight is going to be on the negative side, some on the positive. But there is going to be some environmental news that is going to be very, very disturbing. So let me issue my normal, hey, you better be careful. Who's listening to this kind of statement? If this sort of thing bothers you, dire news or what seems to be dire news, or you have children around, then send them to bed. They need not hear this. Some of it is pretty rough stuff, and you can already see a lot of it coming, I'm sorry to say. What he talked about two years ago has already, to a great degree, manifested itself. He is Major Ed Dames, and here he is from Hawaii, ensconced in paradise. Ed, how you doing?
+[00:53:15] Art Bell:  
+And to finish up, a very good ride it has been. Good morning, everybody. Around the corner, the man they call Doctor Doom. As a matter of fact, earlier today when he called me, he said, "Hi, Art. Doctor Doom. My answering machine." Yet another remote viewer to follow up last night's, I think, incredible interview with Ingo Swann. It should be quite a night tonight. PSI TECH's Major Ed Dames coming right up. All right. Last night we had Ingo Swann here. Ingo Swann is regarded by many. We'll ask Ed, many as you know the, I guess the father of remote viewing. He objected a little to that and said, well, with Hal Puthoff, okay, but Ingo really began it. He told us some incredible things last night about remote viewing. Remarkable man, absolutely remarkable, and I'm honored to have been able to interview him prior to leaving the radio. Through the years, I have been interviewing Major Ed Dames, who is also a remote viewer. Was part of the military remote viewing program. There are some who doubt that. I don't. I have a full copy of his military service record, and I know exactly what he did. As much as they would put in there, at any rate, certainly confirming he was absolutely an integral part of that project, the whole remote viewing project that was revealed one night on Nightline in kind of a wild way and shocked the nation. And then, of course, from that sprang eventually PSI TECH, the company that he formed privately, and now he's moving even beyond that in some ways. He's Major Ed Dames. They nicknamed him Doctor Doom for good reason. A lot of what he saw, or what he chose to see, and we'll talk a little bit about that. I guess I kind of weighed in on the negative side, frankly, to be honest with you. And some of what you're going to hear tonight is going to be on the negative side, some on the positive. But there is going to be some environmental news that is going to be very, very disturbing. So let me issue my normal, hey, you better be careful. Who's listening to this kind of statement? If this sort of thing bothers you, dire news or what seems to be dire news, or you have children around, then send them to bed. They need not hear this. Some of it is pretty rough stuff, and you can already see a lot of it coming, I'm sorry to say. What he talked about two years ago has already, to a great degree, manifested itself. He is Major Ed Dames, and here he is from Hawaii, ensconced in paradise. Ed, how you doing?
 
 [00:56:36] Ed Dames:  
 I'm skating away on the thin ice of a new day.
@@ -574,7 +580,13 @@ To the general idea about a target, target being a person, place, thing, or even
 How was it decided, Ed? How the target would be assigned? Because that was a big difference from what Ingo did. He searched or assigned his own targets. That is not what's done in technical remote viewing.
 
 [01:03:26] Ed Dames:  
-In those days, Ingo somebody just picked the target, wrote it down. Pat Price was the same way. They wrote the name of the target down, and Mind was able to pick this up and to actually turn its unconscious attention to this target, and conscious awareness would describe it. What the military needed was something a whole lot more systematic than that. What we essentially was the same thing we did for missiles and bombs. I wanted to send a missile to Red Square. I would use the you know eight-digit coordinates for this for where I wanted this nose cone to drop down. Right. Well, we started using the same thing as both as a control and as an operational modality: Cartesian coordinates, latitude and longitude. What is at this specific latitude and longitude? And this is how it started in terms of the systematic target description. What is here? Then Ingo found that he could not only describe the exterior of a site, let's say in the middle of a forest there was a Soviet missile launcher, transporter, erector, launcher. He could describe that, but when he was given coordinates for a building, he was able to find that he could just as easily move inside the building as well as describe the exterior too. And that's how all this started. These are rudimentary now. We've come a long way. Ingo used to wax robed at me when I called him the Wright Brothers of remote viewing. In fact, that's what he is. He's the one. Without him, there would be no flight, allegorically.
+In those days, Ingo somebody just picked the target, wrote it down. Pat Price was the same way. They wrote the name of the target down, and Mind was able to pick this up and to actually turn its unconscious attention to this target, and conscious awareness would describe it. What the military needed was something a whole lot more systematic than that.
+
+[01:03:28] Art Bell:  
+Right. Sure.
+
+[01:03:28] Ed Dames:  
+What we essentially was the same thing we did for missiles and bombs. I wanted to send a missile to Red Square. I would use the you know eight-digit coordinates for this for where I wanted this nose cone to drop down. Right. Well, we started using the same thing as both as a control and as an operational modality: Cartesian coordinates, latitude and longitude. What is at this specific latitude and longitude? And this is how it started in terms of the systematic target description. What is here? Then Ingo found that he could not only describe the exterior of a site, let's say in the middle of a forest there was a Soviet missile launcher, transporter, erector, launcher. He could describe that, but when he was given coordinates for a building, he was able to find that he could just as easily move inside the building as well as describe the exterior too. And that's how all this started. These are rudimentary now. We've come a long way. Ingo used to wax robed at me when I called him the Wright Brothers of remote viewing. In fact, that's what he is. He's the one. Without him, there would be no flight, allegorically.
 
 [01:05:04] Art Bell:  
 I did see a very gracious letter that you sent that Ingo wrote to you when you launched the private PSI TECH effort.
@@ -688,10 +700,22 @@ And also all the loans that Iran, that Iraq.
 So we don't quite really want him out of the way fully. We just want him shut down.
 
 [01:19:26] Ed Dames:  
-You want banks want to be able to keep those loans on the books, right? Not erased them,
+You want- banks want to be able to keep those loans on the books.
+
+[01:19:30] Art Bell:  
+Right.
+
+[01:19:31] Ed Dames:  
+Not erase them.
 
 [01:19:32] Art Bell:  
-Right? So even if we could burst a blood vessel in his putrid little head, we might not do it. We might just let him sort of keep limping along, which is the way we like it, with Iran kept at bay. Is that not somewhat logical?
+Right.
+
+[01:19:33] Ed Dames:  
+Mm-hmm.
+
+[01:19:33] Art Bell:  
+So even if we could burst a blood vessel in his putrid little head, we might not do it. We might just let him sort of keep limping along, which is the way we like it, with Iran kept at bay. Is that not somewhat logical?
 
 [01:19:52] Ed Dames:  
 Well, you know, there's there in the days when I was in the unit and other units like that, we were a little bit. There were some loose cannons. I was one of them. We could have experimented with things like this, and indeed we did. That's why oversight came down so tightly on units like ours. Oliver North got caught in the same way, getting a little bit loose with.
@@ -1108,7 +1132,7 @@ What about some of the other angels?
 The only other ones I looked at were Satan and a lieutenant of Satan's. The lieutenant I think is called in the vernacular the devil, and other many languages have names for him. They're nothing like Lucifer. They're different in form. And although we can't perceive the form of angels, we have ideas about them, and the ideas that about Satan and its lieutenant. I don't know if the angels are sexed, but its lieutenant and Lucifer were very, very different.
 
 [02:12:39] Art Bell:  
-Does that help you? Caller. I don't know where the caller. Somehow are. Somehow we lost the caller.
+Does that help you? Caller? I don't know where the caller- Somehow we lost the caller, Ed.
 
 [02:12:47] Ed Dames:  
 It's we've never as remote viewers been able to discern the form of an angel. We know they're there. We know a lot about them, but we can't sketch them and we can't discern the form. Historically, when they pop into this dimension, you know they have described as light. People pine away when they disappear. It's probably one of the reasons why angels don't appear a lot because they're so they the apparition is so beautiful that people are loath to see them go pine away.

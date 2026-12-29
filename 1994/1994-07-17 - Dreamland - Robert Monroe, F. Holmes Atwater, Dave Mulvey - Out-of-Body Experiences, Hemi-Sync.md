@@ -907,7 +907,13 @@ Yes, it was discreet.
 All right, on the wild card line, you're on the air with Robert Monroe. Hello.
 
 [01:15:28] Caller 4:  
-Hi, John. Let me turn down my radio.
+Hi, this is John.
+
+[01:15:28] Robert Monroe:  
+Hello.
+
+[01:15:29] Caller 4:  
+Let me turn down my radio.
 
 [01:15:30] Art Bell:  
 Thank you. Remember to do that, everybody, right away, please. We have a delay system.
@@ -1083,7 +1089,7 @@ And we would certainly appreciate it. And write to our staff psychologist, Darle
 Faber. Faber. I would say Faber.
 
 [01:22:59] Robert Monroe:  
-Yeah, but they like in Virginia they call it Faber.
+It's Faber, yeah, but they like in Virginia they call it Faber.
 
 [01:23:02] Caller 7 (Dave):  
 Okay, I have one question for you.
@@ -1250,7 +1256,7 @@ Or all during the week, as far as that's concerned.
 One more time, sir. Give us your address, please.
 
 [01:32:13] Robert Monroe:  
-I'll make it real simple. The Monroe Institute, Faber, Virginia. Yes, like the pencil, you know, F-A-B-E-R, Virginia, 22938.
+I'll make it real simple. The Monroe Institute, Faber, Virginia. F, like the pencil, you know, F-A-B-E-R, Virginia, 22938.
 
 [01:32:26] Art Bell:  
 Sir,

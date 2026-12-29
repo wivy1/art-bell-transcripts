@@ -839,10 +839,16 @@ That's right.
 But
 
 [01:07:26] Art Bell:  
-Even if the answer, even if the answer to that is no, which it apparently is, then there's still a moral question based on all kinds of sudden realities that. Oh
+Even if the answer, even if the answer to that is no, which it apparently is,
 
-[01:07:37] Vernon A. Howard:  
-Yes, oh yes. I mean, let's just assume for the sake of argument here that we're not talking about immortality, but the conditions which Dr. Klatz referred to earlier of protracted life up to about 100, 120, 150 years.
+[01:07:31] Vernon A. Howard:  
+Mm-hmm.
+
+[01:07:32] Art Bell:  
+Then there's still a moral question based on all kinds of sudden realities that-
+
+[01:07:38] Vernon A. Howard:  
+Oh yes, oh yes. I mean, let's just assume for the sake of argument here that we're not talking about immortality, but the conditions which Dr. Klatz referred to earlier of protracted life up to about 100, 120, 150 years.
 
 [01:07:54] Art Bell:  
 All right.
@@ -1228,10 +1234,10 @@ I guess we have to get used to thinking of it that way, because I don't right no
 No, no, no.
 
 [01:38:12] Art Bell:  
-Cancer is a disease. Heart disease. I understand that diseases of the brain, but aging-I've never thought of as a disease. I've thought of it as an inevitability, something that, you know, ashes to ashes. I mean, it's meant to be. And
+Cancer is a disease. Heart disease. I understand that diseases of the brain, but aging-I've never thought of as a disease. I've thought of it as an inevitability, something that, you know, ashes to ashes. I mean, it's meant to be, and, and I guess-
 
-[01:38:31] Ronald Klatz:  
-All you just said-the magic words are "it's meant to be." Well, as long as aging is meant to be, we're never going to find a cure for it. It wasn't until polio was not meant to be that you know the medical profession was free to actually look for new ways of treating the disorder.
+[01:38:32] Ronald Klatz:  
+Oh, you just said the magic words, Art. "It's meant to be." Well, as long as aging is meant to be, we're never going to find a cure for it. It wasn't until polio was not meant to be that you know the medical profession was free to actually look for new ways of treating the disorder.
 
 [01:38:51] Art Bell:  
 You're right, of course. All right, hold on, please, doctors. We'll be right back.
@@ -2491,10 +2497,10 @@ Right. Well. Well. Thank you for giving me the opportunity for making that diffe
 Well, I had no idea there were two of you.
 
 [03:14:18] Vernon A. Howard:  
-Or two. It just so happens I usually publish under V A Howard, not or Vernon A, as this other fellow publishes under well the same name but without the A. Oh,
+Or two. It just so happens I usually publish under V A Howard, not or Vernon A, as this other fellow publishes under well the same name but without the A.
 
 [03:14:29] Caller 8:  
-I see. Oh, okay. Well, I wanted to ask him, ask you about one of his books, I guess.
+Oh, I see. Oh, okay. Well, I wanted to ask him, ask you about one of his books, I guess.
 
 [03:14:36] Vernon A. Howard:  
 I don't really know much about them. I couldn't comment.

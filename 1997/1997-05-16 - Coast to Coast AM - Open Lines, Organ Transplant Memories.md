@@ -1246,7 +1246,13 @@ Perhaps so.
 Not actually attached to those organs, but maybe has been hanging around as a caretaker in a sense.
 
 [01:18:17] Art Bell:  
-Oh man, that's kind of wild. It is. Thank you. Thank you very much for the call. It's kind of wild. I mean, what if you were to wake up? I can only relate to myself, so I will. But if I were to wake up, say, in the body of a 12-year-old girl, man, knowing what I know, for one thing, I can tell you this: my attitude about men, it'd be poor, very poor. I mean, knowing what I know about myself, under those circumstances, I would not be. It'd be quite a terror. West of the Rockies, you're on the air. Hello.
+Oh man.
+
+[01:18:19] Caller 16 (Rebecca):  
+That's kind of wild.
+
+[01:18:20] Art Bell:  
+It is. Thank you. Thank you very much for the call. It's kind of wild. I mean, what if you were to wake up? I can only relate to myself, so I will. But if I were to wake up, say, in the body of a 12-year-old girl, man, knowing what I know, for one thing, I can tell you this: my attitude about men, it'd be poor, very poor. I mean, knowing what I know about myself, under those circumstances, I would not be. It'd be quite a terror. West of the Rockies, you're on the air. Hello.
 
 [01:19:03] Caller 17 (Trudy):  
 Hi, Art. It's Trudy.

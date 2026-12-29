@@ -148,8 +148,8 @@ It is.
 [00:29:00] Art Bell:  
 The insurance companies took such. Hold on, sir. Hold on, please. The insurance companies took such big hits in the last few years that some of them went belly up. So, take it easy on them.
 
-[00:29:15] Caller 4 (Mike):  
-Hello.
+[00:29:15] Art Bell:  
+Hello?
 
 [00:29:16] Caller 4 (Mike):  
 In the tens of billions. You hear me?
@@ -980,16 +980,37 @@ Well, yeah, I've studied the Phoenix Lights case, you know, thoroughly, and also
 [01:56:35] Art Bell:  
 Okay.
 
-Well, now David Tim asked you how far
+Well, now, David, Tim asked you how far in-
 
-[01:56:38] Caller 11 (Tim):  
-Political question was that? Instead of using our money on the war machine in Iraq, what would you think about socialized medicine?
+[01:56:36] Caller 11 (Tim):  
+And I have one, one, one political question.
+
+[01:56:39] David B. Sereda:  
+What's that?
+
+[01:56:39] Art Bell:  
+Okay.
+
+[01:56:42] Caller 11 (Tim):  
+Instead of using our money on the war machine in Iraq, what would you think about socialized medicine?
 
 [01:56:49] David B. Sereda:  
 Well, I mean that's a different issue. I mean, of course, you know, but I don't have enough information myself to be able to even answer a question like that. I mean, I think, I think you know when you're if you believe it depends what you believe about the war in Iraq. There's there people are divided over that issue. If you believe it,
 
 [01:57:08] Art Bell:  
-Yeah, let's not even get into that. Yeah, it's not your area of expertise. But what he did ask you was how far you got into investigation of the Phoenix.
+Yeah, let's not even get into that.
+
+[01:57:09] David B. Sereda:  
+Yeah, I don't, yeah.
+
+[01:57:09] Art Bell:  
+It's not your area of expertise.
+
+[01:57:11] David B. Sereda:  
+It's not my area.
+
+[01:57:11] Art Bell:  
+But what he did ask you was how far you got into investigation of the Phoenix.
 
 [01:57:16] David B. Sereda:  
 Oh, very, very deeply. I mean, I've spent time in Phoenix. I've seen the Phoenix Lights film several times. I've interviewed. I mean, I know Lynne Kitei, the producer of the film. I know other people in Phoenix who are seeing UFOs. Some of the footage out of Phoenix, I'm not that impressed with. There's a lot of hills in Phoenix, and so at nighttime you can get something that appears to be a light hovering above the flat general plane, and really it's just a light on a hillside. But there's there is a lot of UFO activity that's genuine that's occurring in the Phoenix area. It's a hot spot. It's an area that that needs to be studied.
@@ -1123,8 +1144,14 @@ And it will be seen where?
 [02:11:43] David B. Sereda:  
 Well, I'm going- I'm going to be distributing it with my executive producers, and you know, we'll make an announcement on your show when it comes out, and get you a screening copy, and start you know talking about it. It's there's really you know when you do documentaries, there's always surprises. You have this plan, you have this general format, which was we were going to start with the end of life on Earth and looking for all the different theories on how we would get to another planet. One of the people I'm going to be interviewing is Robert Thurman, professor of Buddhism at Columbia College, on the ultimate question: If 6 billion souls no longer, if you believe in reincarnation, and there were early Christians actually that believed in reincarnation, the preterist Christians, and there there's some there are some cases for reincarnation in Christianity, but a lot of the other world religions believe in reincarnation. So if 6 billion souls are not evolved enough at the end of their life to enter the clear light or heaven realms, and they are forced to reincarnate, and they don't have a planet anymore, no more bodies to reincarnate in, where do they go? Well, that you'd think, well, they'll go find another planet. But if another planet, which is hard to find, has their own souls and they're doing a good job and they're taking care of their planet, would they want us? Would they allow us to come in and incarnate on bodies on their planet? So that's a really difficult question. In Buddhism, there's a phenomena called hungry ghosts, which are souls that are very low on the priority list to get a new body because they were so irresponsible when they were alive. So and nobody really wants them. So what happens is they crave. It's like the ultimate Got Milk? commercial. You know, got a body, they want food, they want all the things that humans, you know, experience, but they can't get a body, and that is
 
-[02:13:24] David B. Sereda:  
-Lost souls. That is like a lost soul.
+[02:13:24] Art Bell:  
+Lost souls.
+
+[02:13:26] David B. Sereda:  
+That is like a lost soul.
+
+[02:13:26] Art Bell:  
+All right.
 
 [02:13:27] David B. Sereda:  
 It's the most terrifying possibility for the souls on this planet, you know.

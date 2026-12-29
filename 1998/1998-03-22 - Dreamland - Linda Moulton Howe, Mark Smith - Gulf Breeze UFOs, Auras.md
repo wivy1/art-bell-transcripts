@@ -908,7 +908,25 @@ Dogs and cats are kind of tough subjects. When they're still enough so that you 
 Do they have more of an aura than my desk?
 
 [01:23:02] Mark Smith:  
-Oh yeah, oh absolutely, yeah. Any living thing has you know much more energy than your desk. In fact, one of the best things to do is look at the auras of plants. Interesting little thing. If you take a little dense shrubby plant like a bonsai plant, put it on a white tablecloth, ambient lighting. Right. Right. You look at the tablecloth, not you know at the shrub itself or the plant itself. Right. And as you look past it, you'll see this fuzzy, chartreusey green envelope around it. You take a glass of red wine, put it next to the plant, and the not white wine, you know, not water, red wine, and in a thin-walled, you know, glass, the aura of the plant will actually perk up a little bit, and the part of the plant aura that's nearest to the glass of wine will actually expand and move toward the glass of wine.
+Oh yeah, oh absolutely, yeah. Any living thing has you know much more energy than your desk. In fact, one of the best things to do is look at the auras of plants. Interesting little thing. If you take a little dense shrubby plant like a bonsai plant, put it on a white tablecloth,
+
+[01:23:21] Art Bell:  
+Right.
+
+[01:23:21] Mark Smith:  
+Ambient lighting.
+
+[01:23:22] Art Bell:  
+Right.
+
+[01:23:22] Mark Smith:  
+You look at the tablecloth, not you know at the shrub itself or the plant itself.
+
+[01:23:27] Art Bell:  
+Right.
+
+[01:23:27] Mark Smith:  
+And as you look past it, you'll see this fuzzy, chartreusey green envelope around it. You take a glass of red wine, put it next to the plant, and the not white wine, you know, not water, red wine, and in a thin-walled, you know, glass, the aura of the plant will actually perk up a little bit, and the part of the plant aura that's nearest to the glass of wine will actually expand and move toward the glass of wine.
 
 [01:23:52] Art Bell:  
 Really?
@@ -968,7 +986,13 @@ Yes, is well, probably for a variety of reasons: depletion of pocketbook, deplet
 Mark, can you see auras in on television?
 
 [01:28:22] Mark Smith:  
-Very good point. In fact, in Toronto we did it for the first time live on the it was The Dini Petty Show. She's kind of the Oprah of Canada, and we got the camera guys to actually set up their cameras so that they had them against a white background. And she got up, I got up, and we pulled a person out of the audience. And you can see it if the lighting is right, and it's a very high-resolution video camera. It does not seem to come across on film, however, on like a Super VHS or a you know a very high-resolution video camera. Yes, you can see it. In fact, there's a video done of me doing a lecture in a bookstore, a book signing. Right. And as I was working around the energy field of this woman, I bring a white screen with me, a slide screen, but you know the people are the slides. We bring people up from the audience, and everybody gets a chance to look at them. Well, this one lady was complaining of a cold, and I said, Well, see if you can feel my energy as I pass my hands around, but not touching you, right? Because I want to try to send you some energy. Well, and it's right there on the film. You can see an orange to yellow golden ball of energy coming out of my hand, not my forearm, which is also exposed. In other words, and I had this video analyzed at COMSAT Labs here in Gaithersburg, Maryland, and they went down to the pixel level and they said, Nope, that is not a video effect. That is actually some light emanation coming out of your hand.
+Very good point. In fact, in Toronto we did it for the first time live on the it was The Dini Petty Show. She's kind of the Oprah of Canada, and we got the camera guys to actually set up their cameras so that they had them against a white background. And she got up, I got up, and we pulled a person out of the audience. And you can see it if the lighting is right, and it's a very high-resolution video camera. It does not seem to come across on film, however, on like a Super VHS or a you know a very high-resolution video camera. Yes, you can see it. In fact, there's a video done of me doing a lecture in a bookstore, a book signing.
+
+[01:29:10] Art Bell:  
+Right.
+
+[01:29:11] Mark Smith:  
+And as I was working around the energy field of this woman, I bring a white screen with me, a slide screen, but you know the people are the slides. We bring people up from the audience, and everybody gets a chance to look at them. Well, this one lady was complaining of a cold, and I said, Well, see if you can feel my energy as I pass my hands around, but not touching you, right? Because I want to try to send you some energy. Well, and it's right there on the film. You can see an orange to yellow golden ball of energy coming out of my hand, not my forearm, which is also exposed. In other words, and I had this video analyzed at COMSAT Labs here in Gaithersburg, Maryland, and they went down to the pixel level and they said, Nope, that is not a video effect. That is actually some light emanation coming out of your hand.
 
 [01:30:00] Art Bell:  
 Oh boy, oh boy, isn't that ever interesting?

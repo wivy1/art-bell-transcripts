@@ -1392,13 +1392,31 @@ Okay, that they would understand. All right,
 But I have had experience with other animals and that are you know not going to eat me, but that could be dangerous and hurt me. And found that if you go calmly and just talk to them and tell them your intention and then keep your word, they listen. They don't want to interact with you in a painful way. They're just trying to protect themselves.
 
 [01:43:53] Art Bell:  
-What this can be another hard one. What do animals think of being fixed? Now, you know, I understand there's a big social movement all across America to have your animals fixed because they're out of control and we don't want to see them in the chambers and getting killed and all of that sort of thing, but
+What- this is gonna be another hard one. What do animals think of being fixed? Now, you know, I understand there's a big social movement all across America to have your animals fixed
+
+[01:44:11] Penelope Smith:  
+Yeah.
+
+[01:44:11] Art Bell:  
+because they're out of control and we don't want to see them in the chambers and
+
+[01:44:14] Penelope Smith:  
+Right.
+
+[01:44:15] Art Bell:  
+getting killed and all of that sort of thing, but
 
 [01:44:18] Penelope Smith:  
-Well,
+Well, my-
 
 [01:44:18] Art Bell:  
-But this is a different question. I mean, when they're fixed, when they lose their little manhood or their female plumbing or whatever, how do they take that?
+But this is a different question. I mean,
+
+[01:44:20] Penelope Smith:  
+Yeah.
+
+[01:44:20] Art Bell:  
+when they're fixed, when they lose their little manhood or their female plumbing or whatever, how do they take that?
 
 [01:44:30] Penelope Smith:  
 Well, first of all, they come here and they've had a lot of experience with animals. In this, they come here to be with us. Most domesticated animals, the dogs and the cats, come to live with us in a harmonious way as best as they can. So when you explain to them that they won't be running around the neighborhood mating, and this will enable them to be close to you, and they won't be spraying the house, which isn't going to do your relations very well with them, generally animals go great. Whatever it takes to live with you. Now, obviously, an operation is an operation, and it's a painful thing. But obviously, the way it's done by veterinarians now, it's very you know easy operation done well, especially when they're young. And I just explain to the animals what's going to happen. That the purpose of it is you know so they won't have babies, or they won't wander, or they won't get hit by cars or hurt by other cats. And they're generally really accepting of it and grateful.
@@ -2079,7 +2097,7 @@ Hi, Art. Hi, Penelope. I have two cats, a male and a female, and they hate each 
 No, it's a good point. I mean, is it possible that two animals like two cats could grow to? I mean, humans do it.
 
 [02:34:06] Penelope Smith:  
-Do not want to be in each other's space.
+To not want to be in each other's space.
 
 [02:34:08] Art Bell:  
 Yeah, they hate each other's guts.

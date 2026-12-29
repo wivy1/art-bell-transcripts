@@ -341,10 +341,10 @@ Well, I've had to go out and acquire.
 Yeah, you hear.
 
 [00:32:07] Caller 5:  
-A dozen different CDs.
+Half a dozen different CDs here.
 
 [00:32:08] Art Bell:  
-Yeah, I know. I understand. I mean, you hear, you get hooked, you buy. That's how it works.
+I see. Yeah, I know. I understand that. I mean, you hear, you get hooked, you buy. That's how it works.
 
 [00:32:15] Caller 5:  
 Yeah. Well, I've got hooked on a bunch of them.

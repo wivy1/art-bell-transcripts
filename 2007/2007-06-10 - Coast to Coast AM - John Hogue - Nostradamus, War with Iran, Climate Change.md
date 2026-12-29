@@ -596,7 +596,7 @@ And the Iranians also have hundreds of Exocet missiles, which just I think Argen
 Yes.
 
 [01:16:32] John Hogue:  
-You could see U.S. carriers like fishing a barrel, trying not being able to hit and take down every missile that comes. You also see a situation. Another scenario is that Iran doesn't do anything if they're attacked, and they play the martyr, and this becomes the Pearl Harbor. The attack, the air attack on Iran, becomes the Pearl Harbor for the Islamic world, and then one out of six people on the planet are against the West. That actually creates the very thing that a lot of people are trying to avoid: a war. As you and I talked before, you once asked me, I think in the last show we did last year, is there a is this really a war of cultures and religions? Is this a religious world war?
+You could see U.S. carriers like fish in a barrel, trying not being able to hit and take down every missile that comes. You also see a situation. Another scenario is that Iran doesn't do anything if they're attacked, and they play the martyr, and this becomes the Pearl Harbor. The attack, the air attack on Iran, becomes the Pearl Harbor for the Islamic world, and then one out of six people on the planet are against the West. That actually creates the very thing that a lot of people are trying to avoid: a war. As you and I talked before, you once asked me, I think in the last show we did last year, is there a is this really a war of cultures and religions? Is this a religious world war?
 
 [01:17:21] Art Bell:  
 That's right.
@@ -857,10 +857,10 @@ I do. That cyclone that just hit the Strait of Oman was it some sort of omen?
 Well, one wonders. You know, it's it certainly felt like that to me. It hasn't happened in 60 years, and never that strong. And it caused amazing amount of damage on the coast of Oman.
 
 [01:54:13] Art Bell:  
-It
+Mm-hmm.
 
 [01:54:15] John Hogue:  
-It must have been an interesting time for the U.S. Navy to had all those assets just going through the Strait. They must have, if they wanted to come out, they had to stay in the Persian Gulf. The other thing that's not been reported is is with the kind of perspective that that it's having over there in the region is that for the U.S. Navy to come in with nine major units and unannounced, not even telling Iran that it's coming, and go through the Strait of Hormuz in a huge armada like that is quite significant. Also, it's quite significant that the main naval air naval base in the Persian Gulf on land is in Bahrain. They have just undergone a major rehearsal that hasn't been seen since the just before the invasion of Iraq. Kind of preparing for all kinds of contingencies. Some 2,000 Marines were involved in a rehearsal in Kuwait that was a rehearsal for fixing oil fields that would be bombed by missiles.
+It's- it must have been an interesting time for the U.S. Navy to had all those assets just going through the Strait. They must have, if they wanted to come out, they had to stay in the Persian Gulf. The other thing that's not been reported is is with the kind of perspective that that it's having over there in the region is that for the U.S. Navy to come in with nine major units and unannounced, not even telling Iran that it's coming, and go through the Strait of Hormuz in a huge armada like that is quite significant. Also, it's quite significant that the main naval air naval base in the Persian Gulf on land is in Bahrain. They have just undergone a major rehearsal that hasn't been seen since the just before the invasion of Iraq. Kind of preparing for all kinds of contingencies. Some 2,000 Marines were involved in a rehearsal in Kuwait that was a rehearsal for fixing oil fields that would be bombed by missiles.
 
 [01:55:28] Art Bell:  
 Maybe the administration. Do you think the administration feels it cannot succeed in Iraq ultimately without dealing with Iran?
@@ -911,10 +911,10 @@ You want to reach out and predict the vice president.
 Well, I did make a statement in several months ago in a Hogue Prophecy bulletin, which is archived on my website `hogueprophecy.com`, that said that Barack Obama will be offered a chance to be vice president. If he takes it, he has a chance to become a president in the future, but he will not be a president in 2008. And if he doesn't take it, he'll never be president.
 
 [02:03:04] Art Bell:  
-Do you think you okay? You think he? Well, do you think he'll take it?
+Do you think you- okay. You think he- well, do you think he'll take it?
 
 [02:03:09] John Hogue:  
-I'm in the article. I said there's two. There's if if he's mature, if he listens to his maturity, he will. But if he listens to his ego, he'll never be a president.
+I'm- in the article I said there's two. There's if if he's mature, if he listens to his maturity, he will. But if he listens to his ego, he'll never be a president.
 
 [02:03:26] Art Bell:  
 All right, here we go. Wildcard line. You're on the air with John Hogue.
@@ -1025,13 +1025,22 @@ Yes.
 About five years later, these two were also highly involved with the think tank, which wrote the Project for a New American Century document.
 
 [02:09:43] John Hogue:  
-Yes, I wrote that as well in my book.
+Yes, I quote that as well in my book.
 
-[02:09:45] Caller 11 (Mark):  
-Yes, sir.
+[02:09:43] Caller 11 (Mark):  
+Which also- yes, sir.
+
+[02:09:46] John Hogue:  
+The- yeah.
 
 [02:09:46] Caller 11 (Mark):  
-It also explicitly calls for the invasion of Iran as well as Iraq, Syria, and Lebanon. It would certainly seem likely that sooner rather than later, there would be a massive and united retaliation and preemptive war, possibly directly against the United States. In light of this possible, if not probable, scenario of this country's near future history, my first question is: John, have you heard of a fellow prophet named Dumitru Duduman?
+It also explicitly calls for the invasion of Iran as well as Iraq, Syria, and Lebanon.
+
+[02:09:54] John Hogue:  
+Yeah.
+
+[02:09:54] Caller 11 (Mark):  
+It would certainly seem likely that sooner rather than later, there would be a massive and united retaliation and preemptive war, possibly directly against the United States. In light of this possible, if not probable, scenario of this country's near future history, my first question is: John, have you heard of a fellow prophet named Dumitru Duduman?
 
 [02:10:21] John Hogue:  
 No, I haven't.

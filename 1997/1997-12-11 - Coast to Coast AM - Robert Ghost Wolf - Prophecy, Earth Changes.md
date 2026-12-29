@@ -1259,7 +1259,7 @@ One phone call at a time.
 It just came up. Yeah, that's it. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [02:16:48] Caller 3 (Steve):  
-Hi, hi, Robert.
+Hi, Art. Hi, Robert.
 
 [02:16:49] Robert Ghost Wolf:  
 Hello.
@@ -1328,10 +1328,10 @@ Yes, Mark.
 I had a quick question and a few comments. If you don't mind. Anyway, I was wondering, is the end really coming as early as you say it is? I mean, did I hear that right? A few years.
 
 [02:18:24] Robert Ghost Wolf:  
-Well, I. It depends on how you're defining the end here.
+Well, I- It depends on how you're defining the end here. I-
 
-[02:18:29] Caller 4 (Mark):  
-I. The end of life as we know it now. I mean, or you just. Man, you know, I'm. I'm kind of new to all this and everything, so.
+[02:18:28] Caller 4 (Mark):  
+The end of life as we know it now. I mean, are you just- Man, you know, I'm. I'm kind of new to all this and everything, so.
 
 [02:18:39] Robert Ghost Wolf:  
 What we're talking about is that it's already midnight.
@@ -1385,7 +1385,7 @@ And I think it would help you a little bit if you referenced it to cellular memo
 All right. Let me. I'm trying to get as many calls as I can. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.
 
 [02:21:59] Caller 6 (David):  
-Hi. All right.
+Hi, Art.
 
 [02:22:00] Art Bell:  
 Yes, sir.
@@ -1490,7 +1490,13 @@ Yes, I am.
 Okay. And what I was commenting upon is there was in more or less recent years, last 20, 30 years, there was a text found in Egypt, a series of texts rather, called the that are referred to as the Nag Hammadi Library.
 
 [02:26:44] Art Bell:  
-Caller, you're going to have to hold tight through the break here. We've got a break, all right? Okay. Robert, stand by. Everybody, stand by. This is Coast to Coast AM.
+Caller, you're going to have to hold tight through the break here. We've got a break, all right?
+
+[02:26:48] Caller 8 (Andy):  
+Okay.
+
+[02:26:49] Art Bell:  
+Robert, stand by. Everybody, stand by. This is Coast to Coast AM.
 
 [02:27:19] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.

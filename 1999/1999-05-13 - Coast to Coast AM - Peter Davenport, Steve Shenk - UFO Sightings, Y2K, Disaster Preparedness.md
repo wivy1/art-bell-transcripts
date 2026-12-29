@@ -749,10 +749,10 @@ We got stuff coming out of our ears. So what I've got is one of Gordon's maps up
 Well, there's a little caveat there. I don't know about carefree. If it got that bad, Steve, there's a lot of darker sides of this that you would have to talk about before you could talk about carefree.
 
 [01:09:23] Steve Shenk:  
-Oh yeah, I would care about myself getting into a spiritual level such that I could be one of the ones that was accepted. But the bottom line is, I can be carefree if I do all that I can do. You mentioned the fact that everybody can't have a well.
+Oh yeah, I would care about myself getting into a spiritual level such that I could be one of the ones that was accepted. But the bottom line is, I can be carefree if I do all that I can do. You mentioned the fact that everybody can't have a well. That's right.
 
-[01:09:41] Art Bell:  
-That's right. Well, I didn't even mean that. I meant if the power went out, if the power simply went out and stayed out for two or three weeks or a month, it wouldn't be a carefree time. Even though I've got the ability to have all the water I want,
+[01:09:42] Art Bell:  
+Well, I didn't even mean that. I meant if the power went out, if the power simply went out and stayed out for two or three weeks or a month, it wouldn't be a carefree time. Even though I've got the ability to have all the water I want,
 
 [01:09:58] Steve Shenk:  
 That's true.
@@ -1727,10 +1727,10 @@ Yeah, I agree with that.
 Oh, I absolutely agree. And what I was trying to convey, I don't want in any way to be divisive here.
 
 [02:16:57] Caller 3 (Wayne):  
-Right.
+Right, right.
 
 [02:16:58] Steve Shenk:  
-Right. What I was trying to convey is that typically the viewpoint is to not allow those of us who want to take responsibility for our actions to do so, and that tends to be more in the liberal camp. But-
+But what I was trying to convey is that typically the viewpoint is to not allow those of us who want to take responsibility for our actions to do so, and that tends to be more in the liberal camp. But-
 
 [02:17:14] Caller 3 (Wayne):  
 Well, but don't you think that that is a quote-unquote a Washington view or Washington version of liberalism? You know what I mean?
@@ -1985,13 +1985,19 @@ And this is a nice timeshare, and it's a long way from being- It's going to cras
 All right, sir. I appreciate the call. Thank you. Yeah, there's a lot of people out there telling the truth about this, and I, you know, I took the time and trouble to go. I talked to my own power company, the gas company here, and I really, I'm not at liberty to give you all the details, but they're not all that thrilled with the prospects.
 
 [02:29:08] Steve Shenk:  
-Well, I've got two situations that just kind of came to me. One of my good friends' associate, a gal that keeps me out of a lot of trouble, lives up in Wyoming, and one of the people that she knows works for one of the power companies in one of the surrounding states, and they have acquired generators for some of their key personnel and place them in their homes.
+Well, I've got two situations that just kind of came to me. One of my good friends' associate, a gal that keeps me out of a lot of trouble, lives up in Wyoming, and one of the people that she knows works for one of the power companies in one of the surrounding states, and they have acquired generators for some of their key personnel
+
+[02:29:37] Art Bell:  
+I know.
+
+[02:29:37] Steve Shenk:  
+and place them in their homes.
 
 [02:29:38] Art Bell:  
 I know.
 
 [02:29:39] Steve Shenk:  
-I know. So that they can continue to function.
+So that they can continue to function.
 
 [02:29:40] Art Bell:  
 I'm very well aware of this.

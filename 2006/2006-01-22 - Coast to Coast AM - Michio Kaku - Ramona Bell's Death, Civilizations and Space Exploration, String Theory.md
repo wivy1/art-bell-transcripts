@@ -105,7 +105,7 @@ The nuclear force, the electromagnetic force, the gravitational force, all of th
 Tuned by intelligence, professor, or tuned by winning the lottery, the cosmic lottery, and everything -
 
 [00:50:24] Michio Kaku:  
-That's the whole ball of wax, isn't it? Either there is a God who loved our universe so much that He put our universe just right so that we have mild temperatures and a universe that is long enough to create DNA and so on and so forth, or there are other universes, or there are dead universes where the sun never ignited, or universes where the stars burn out very rapidly, universes where the universe expands so rapidly that everything gets cold, or universes where the universe collapses to a big crunch, everything dies in fire. So, in my book, Parallel Worlds, I lay out the fact that in string theory, the theory that I work on, we have a problem that we have many solutions of string theory. All of them seem to be self-consistent mathematically, and so we have this problem. Perhaps the way to choose our universe is that our universe is the only one that allows for life. All the other ones are dead universes, universes that consist of lightning bolts, universes that consist of photons, light beams, but no DNA, no living matter. So, in other words, our universe could be quite special among all possible universes. We now believe in something called a multiverse. A multiverse is an ocean of parallel universes. Think of soap bubbles.
+Well, that's the whole ball of wax, isn't it? Either, either there is a God who loved our universe so much that He put our universe just right so that we have mild temperatures and a universe that is long enough to create DNA and so on and so forth, or there are other universes, or there are dead universes where the sun never ignited, or universes where the stars burn out very rapidly, universes where the universe expands so rapidly that everything gets cold, or universes where the universe collapses to a big crunch, everything dies in fire. So, in my book, Parallel Worlds, I lay out the fact that in string theory, the theory that I work on, we have a problem that we have many solutions of string theory. All of them seem to be self-consistent mathematically, and so we have this problem. Perhaps the way to choose our universe is that our universe is the only one that allows for life. All the other ones are dead universes, universes that consist of lightning bolts, universes that consist of photons, light beams, but no DNA, no living matter. So, in other words, our universe could be quite special among all possible universes. We now believe in something called a multiverse. A multiverse is an ocean of parallel universes. Think of soap bubbles.
 
 [00:51:52] Art Bell:  
 All right, but again, Professor, back to the question that you agreed was the whole ball of wax. And I'm - I guess I just want to know what you believe. Do you? Is it your belief that everything, in fact, is so perfect because it had to be because we won the cosmic lottery? Do you believe that, or do you believe that there is a God's hand in the formation of everything that is admittedly so perfect?
@@ -849,7 +849,7 @@ Right, and our universe just happens to be this other bubble. Sorry about that. 
 I can understand why Mr. Krauss goes nuts on this one because he can't win.
 
 [01:39:39] Michio Kaku:  
-He can't win, and on the other hand, it is a weakness of string theory that it doesn't have the predictive power that we once thought it -
+He can't win, and on the other hand, it is a weakness of string theory that it doesn't have the predictive power that we once thought it had.
 
 [01:39:45] Art Bell:  
 Yes, you said it was discovered by accident. There must be a story there. How was it discovered?
@@ -879,7 +879,19 @@ A formula, a pure mathematical formula -
 That explained?
 
 [01:40:36] Michio Kaku:  
-That explained the collision of subatomic particles. Now, the collision of subatomic particles is one of the deepest secrets of Mother Nature, and yet, thumbing through a math book for God's sake, we had no right to find an elegant, beautiful formula called the Euler beta function that seemed to fit the properties of the collision of subatomic particles. So this sent off a flurry of papers. Hundreds, thousands of papers were published immediately, trying to explain the Veneziano formula, and then finally, around 1972, Nambu, Yoichiro Nambu at Chicago and others said string that there is a vibrating string involved and that's what's causing all the magical properties of the Veneziano formula. And so that if I had this super microscope, could look at a pion meson, I would see that it's really nothing but one vibration of a rubber band.
+That explained the collision of subatomic particles. Now, the collision of subatomic particles is one of the
+
+[01:40:43] Art Bell:  
+Uh-huh.
+
+[01:40:43] Michio Kaku:  
+Deepest secrets of Mother Nature.
+
+[01:40:46] Art Bell:  
+Uh-huh.
+
+[01:40:46] Michio Kaku:  
+And yet, thumbing through a math book for God's sake, we had no right to find an elegant, beautiful formula called the Euler beta function that seemed to fit the properties of the collision of subatomic particles. So this sent off a flurry of papers. Hundreds, thousands of papers were published immediately, trying to explain the Veneziano formula, and then finally, around 1972, Nambu, Yoichiro Nambu at Chicago and others said string that there is a vibrating string involved and that's what's causing all the magical properties of the Veneziano formula. And so that if I had this super microscope, could look at a pion meson, I would see that it's really nothing but one vibration of a rubber band, right?
 
 [01:41:36] Art Bell:  
 How did the scientists in question decide that this formula represented anything at all? How did they? How did the light bulb go off?

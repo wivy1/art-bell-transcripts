@@ -800,7 +800,10 @@ Well, the migration symbol is basically a sign or a mark that describes the path
 All right. Should I call that number then to get that?
 
 [01:49:34] Robert Morning Sky:  
-Yeah. Yes. You can call this evening, or one of my daughters is still up. One of my adopted daughters from Canada. I adopt a family. Karen is here tonight, and she'll help you out tonight. Or you can call in the morning. All right.
+Yeah. Yes. You can call this evening, or one of my daughters is still up. One of my adopted daughters from Canada. I adopt a family. Karen is here tonight, and she'll help you out tonight. Or you can call in the morning.
+
+[01:49:45] Art Bell:  
+All right.
 
 [01:49:45] Caller 4 (Maggie):  
 Thanks very much. And Art, I enjoy your show. Sometimes I don't get to hear as much because it comes on from twelve to to five, and usually I'm asleep. But I hadn't been asleep all night with this one.
@@ -893,7 +896,13 @@ I was struck by the by Mr. Morning Sky's remarks about the swastika symbol and t
 All right, go right ahead, Robert.
 
 [01:54:51] Robert Morning Sky:  
-Okay, actually, I agree with virtually everything that the caller. I'm sorry, that Mark. This is Mark, correct? Why? That he had said because originally the swastika, and when I use the term swastika, it is not the geometric swastika that was used in Germany in World War II. In fact, it is a round-armed, swirling figure. Originally, the swastika in many cultures around the globe was a symbol of good fortune. The Aryan swastika, the German swastika, is actually a mirror image of the original swastika, in other words, the German swastika was flipped over and it has a counterclockwise swirl, where the original swastika has a clockwise swirl. Generally, the swastika, and I suggest in the Southwest with the Anasazi and with other primitive peoples across the globe, that symbol had to do with creation. It had to do with migration. It had to do with the beginning times. I can easily surmise that the swastika could find its origin in the swirling of a galaxy, possibly in a comet. And again, it is an interesting perspective, and it's plausible as Mr. Sagan says, a comet coming head-on would would give off a swirling swastika-like pattern. And so, the swastika generally is tied in with early creation, with the beginning times. I would generally feel that it probably implies the swirling of the stars. We could get into the stories about the cosmology, how the universe was swirling and began. But my feeling has been that it was tied in with the swirling of galaxies, the swirling of the universe. But it would not be altogether implausible that it was a comet headed directly for us. All right,
+Okay, actually, I agree with virtually everything that the caller. I'm sorry, that Mark. This is Mark, correct?
+
+[01:54:59] Art Bell:  
+Why?
+
+[01:54:59] Robert Morning Sky:  
+Um, that he had said because originally the swastika, and when I use the term swastika, it is not the geometric swastika that was used in Germany in World War II. In fact, it is a round-armed, swirling figure. Originally, the swastika in many cultures around the globe was a symbol of good fortune. The Aryan swastika, the German swastika, is actually a mirror image of the original swastika, in other words, the German swastika was flipped over and it has a counterclockwise swirl, where the original swastika has a clockwise swirl. Generally, the swastika, and I suggest in the Southwest with the Anasazi and with other primitive peoples across the globe, that symbol had to do with creation. It had to do with migration. It had to do with the beginning times. I can easily surmise that the swastika could find its origin in the swirling of a galaxy, possibly in a comet. And again, it is an interesting perspective, and it's plausible as Mr. Sagan says, a comet coming head-on would would give off a swirling swastika-like pattern. And so, the swastika generally is tied in with early creation, with the beginning times. I would generally feel that it probably implies the swirling of the stars. We could get into the stories about the cosmology, how the universe was swirling and began. But my feeling has been that it was tied in with the swirling of galaxies, the swirling of the universe. But it would not be altogether implausible that it was a comet headed directly for us. All right,
 
 [01:56:56] Art Bell:  
 Robert. Let me ask you or press the second portion of his question, and that is, in Hopi prophecy, why is or is or why is a comet apparently a harbinger of evil or yeah evil?
@@ -1082,10 +1091,16 @@ Where are you? roughly.
 Iowa.
 
 [02:15:15] Art Bell:  
-Iowa.
+Iowa. All right.
 
 [02:15:17] Caller 10:  
-All right. Yattahey. Robert. Thinking about twins. You mentioned the White Buffalo calf, and are you aware of the other one, May of '96, on the Pine Ridge?
+Yattahey.
+
+[02:15:19] Robert Morning Sky:  
+Yattahey.
+
+[02:15:19] Caller 10:  
+Robert. Thinking about twins. You mentioned the White Buffalo calf, and are you aware of the other one, May of '96, on the Pine Ridge?
 
 [02:15:30] Robert Morning Sky:  
 Yes, I am, and I'll tell you something that that is again, it is a secret that I think has now been revealed to the public. one of the proofs, so to speak, or the confirmations that an event is significant and that it participates in prophecy is that it always appears in pairs. For example, the beginning of the procession it is necessarily a pair. It needs to be twins. Many of the elders did not speak of the fact that once that first white buffalo calf was born and it was a female, it was absolutely significant. But it was only the first one. In order that the prophecies be confirmed, it was absolutely necessary that a second one be born.

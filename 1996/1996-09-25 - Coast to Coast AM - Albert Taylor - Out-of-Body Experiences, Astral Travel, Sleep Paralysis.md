@@ -175,7 +175,13 @@ I would say I was almost in a super conscious state, where I was very, very much
 Interesting,
 
 [00:20:06] Albert Taylor:  
-And I could hear perfectly. Interesting, anything that was going on in the room.
+And I could hear perfectly.
+
+[00:20:09] Art Bell:  
+Interesting.
+
+[00:20:09] Albert Taylor:  
+Anything that was going on in the room. Very aware.
 
 [00:20:11] Art Bell:  
 All your senses, all your other senses, even the sense of smell, everything normal,
@@ -370,16 +376,25 @@ That's my question.
 The difference is, is when you dream, you are definitely not out of your body, you and your body moves and turns with your experiences and your thoughts and your dreams. But when you're OBE or out of body, this is what I tell people: pick a comfortable spot, make sure that you're very comfortable, because if you're out for an hour or so, your body does not move at all, and that's why I wrote an article in a magazine titled "My Body Sleeps, But I Do Not."
 
 [00:36:08] Art Bell:  
-All right, because
+All right, the-
 
 [00:36:08] Albert Taylor:  
-That's exactly what happens.
+Because that's exactly what happens.
+
+[00:36:10] Art Bell:  
+The title-
 
 [00:36:10] Albert Taylor:  
 The body will sleep.
 
 [00:36:11] Art Bell:  
-The title of your book is *Soul Traveler*. So let's stop and let's ask a little bit about the nature of what is, Albert, the soul?
+The title of your book is *Soul Traveler*.
+
+[00:36:14] Albert Taylor:  
+Correct.
+
+[00:36:14] Art Bell:  
+So let's stop and let's ask a little bit about the nature of what is, Albert, the soul?
 
 [00:36:20] Albert Taylor:  
 What is the soul?
@@ -943,16 +958,19 @@ Right?
 Or you may see sparks of light shoot across your eyes, like in front of your vision.
 
 [01:15:10] Art Bell:  
-And these are just warnings that. Well,
+And these are just warnings that-
 
-[01:15:13] Albert Taylor:  
-Warnings is not a good word.
+[01:15:12] Albert Taylor:  
+Well, warnings is not a good word.
 
 [01:15:14] Art Bell:  
-Not a good word. All right, these are indications.
+Not a good word. All right.
 
-[01:15:17] Art Bell:  
-Indications
+[01:15:15] Albert Taylor:  
+These are indications.
+
+[01:15:16] Art Bell:  
+Indications.
 
 [01:15:17] Albert Taylor:  
 Or road signs, so to speak, that you're approaching a disconnection point.
@@ -1089,8 +1107,8 @@ I understand that reaction. Yes,
 [01:19:39] Albert Taylor:  
 I was scared. I was scared. But when I started reading Robert's books, I started finding things in there that were happening to him that were happening to me, and that was a validation for me because then I realized, wow, it's not just me. It's not me having some kind of defect or something's wrong with me. Here's someone else talking about the exact same thing, and that's why I wanted to write my book in very simple terms so anybody could understand something that was happening to them, not to convince them that I'm having OBEs, but to say that you too are having them and you may not even know it.
 
-[01:20:12] Art Bell:  
-Do you have any on? you have any idea, or would you even take a guess, at why so many people suddenly are beginning to have this? Now you mentioned earlier, well, more people are willing to talk about it now. Do you really think?
+[01:20:15] Art Bell:  
+Do you have any idea, or would you even take a guess, at why so many people suddenly are beginning to have this? Now you mentioned earlier, well, more people are willing to talk about it now. Do you really think?
 
 [01:20:30] Albert Taylor:  
 Coming out of the closet theory.
@@ -1519,12 +1537,30 @@ Not unlike you, I've been fighting this thing since I was a child in the '50s. S
 Right.
 
 [02:09:27] Caller 2 (Peter):  
-About 15 years ago, after seeing my only one and only UFO, I had always fought the paralysis.
+About 15 years ago, after seeing my only one and only UFO,
 
-[02:09:38] Caller 2 (Peter):  
-One night, this was within about a week. I saw some sort of a weird probe, it looked like a small satellite in my room. I turned the lights on; it went away. About a week later, it was the first attack of sleep paralysis, maybe in a number of years. At that time, I will swear something was trying to pull me out of my body through the headboard, and I could actually feel myself being pulled. I had to fight for like what seemed an eternity, like five minutes.
+[02:09:34] Albert Taylor:  
+Mm-hmm.
 
-[02:10:10] Caller 2 (Peter):  
+[02:09:36] Caller 2 (Peter):  
+I had always fought the paralysis.
+
+[02:09:38] Albert Taylor:  
+Mm-hmm.
+
+[02:09:39] Caller 2 (Peter):  
+One night, this was within about a week. I saw some sort of a weird probe, it looked like a small satellite in my room. I turned the lights on; it went away. About a week later, it was the first attack of sleep paralysis, maybe in a number of years. At that time, I will swear something was trying to pull me out of my body through the headboard, and I could actually feel myself being pulled.
+
+[02:10:06] Albert Taylor:  
+Mm-hmm.
+
+[02:10:07] Caller 2 (Peter):  
+I had to fight for like what seemed an eternity, like five minutes.
+
+[02:10:11] Albert Taylor:  
+Mm-hmm.
+
+[02:10:11] Caller 2 (Peter):  
 And there was this, unlike the buzzing I had heard the buzzing noises before, but this was making a sound like a loose fan belt.
 
 [02:10:19] Caller 2 (Peter):  
@@ -1741,7 +1777,7 @@ Okay, and that's what I was going to share. My cousin, I sat for hours and expla
 It's a
 
 [02:18:30] Albert Taylor:  
-It's usually enough to help
+And that is usually enough to help you reconnect.
 
 [02:18:31] Art Bell:  
 A reconnection, a reconnection with the physical.
@@ -2914,13 +2950,22 @@ Hi, this is Christy from the Tri Cities, Washington.
 Yes, Christy.
 
 [03:35:40] Caller 11 (Christy):  
-And I, when I was 16, I used to have out-of-body experiences, and with the buzzing you were talking about, I didn't really. I had that, but I also, after I left my body, I'd be like up above. I felt like, and I felt like I was spinning around really fast. I don't know what that was, and I didn't really know a whole lot about it, but I didn't really go anywhere. I kind of went around my house and that, the simple things. And then after I read about it and I started getting into it more, I something else started happening. I would go into you know the paralysis and go beyond that, and I would go into like a dream. It wasn't like an out-of-body experience. It was more, you know, like a dream. Weird things would go on. You know, just you know how dreams are.
+And I, when I was 16, I used to have out-of-body experiences, and with the buzzing you were talking about, I didn't really. I had that, but I also, after I left my body, I'd be like up above. I felt like, and I felt like I was spinning around really fast. I don't know what that was, and I didn't really know a whole lot about it, but I didn't really go anywhere. I kind of went around my house and that, the simple things. And then after I read about it and I started getting into it more, I something else started happening. I would go into you know the paralysis and go beyond that, and I would go into like a dream. It wasn't like an out-of-body experience. It was more, you know, like a dream.
+
+[03:36:32] Albert Taylor:  
+Right.
+
+[03:36:32] Caller 11 (Christy):  
+Weird things would go on. You know, just you know how dreams are.
 
 [03:36:35] Albert Taylor:  
-And
+Mm-hmm.
 
-[03:36:36] Caller 11 (Christy):  
-But I could control it like an out-of-body experience.
+[03:36:35] Caller 11 (Christy):  
+And, but I could control it like an out-of-body experience.
+
+[03:36:39] Albert Taylor:  
+Mm-hmm.
 
 [03:36:39] Caller 11 (Christy):  
 And then they started turning into like nightmares. And then I would try to come out of it to wake up, and I would have to say, I found you know I thought if I said you know I want to wake up, that I could you know come out of it, and I couldn't say it. And then finally, if I did say it, I would think that I woke up. You know, I would you know sit up in bed, but the dream you know the nightmare would continue, and I'd have to do this five or six times before I would actually wake up.
@@ -3207,10 +3252,16 @@ Hi, Mary.
 [03:45:53] Caller 15 (Mary):  
 Hi. I want to share an experience with you that my daughter had 8 years ago. She was five years old, and her father had passed away. And one morning she woke up, and she said, "Mommy, I went flying last night."
 
-[03:46:06] Caller 15 (Mary):  
+[03:46:06] Art Bell:  
+Hmm.
+
+[03:46:07] Caller 15 (Mary):  
 And I do this all the time, so I understood what was going on.
 
-[03:46:12] Caller 15 (Mary):  
+[03:46:11] Albert Taylor:  
+Mm-hmm.
+
+[03:46:11] Caller 15 (Mary):  
 And I said, "Where did you go?" And she said, "Mommy, I saw Jesus." And I started asking her questions, and I said, "What did he look like?" She said, "Mommy, he had a purple robe on, and he told me that everything was going to be just fine." But I just I thought this was a wonderful experience, you know, for her.
 
 [03:46:31] Caller 15 (Mary):  
@@ -3252,11 +3303,14 @@ Uh huh.
 [03:47:24] Albert Taylor:  
 Because that's like saying help me.
 
+[03:47:26] Caller 15 (Mary):  
+Uh huh.
+
 [03:47:26] Albert Taylor:  
-Huh.
+Uh huh.
 
 [03:47:27] Caller 15 (Mary):  
-Uh huh. But I'm so tired all day long.
+But I'm so tired all day long.
 
 [03:47:29] Albert Taylor:  
 Mm hmm. Well, well, you know, sometimes, see, if you were to stay out of body for a long time, then come back, your body wouldn't be as tired. But you sound like you're not leaving completely, or maybe you leave for a little while and you come back, and then you go through a dream state type of thing, a restless sleep.

@@ -101,7 +101,13 @@ I wouldn't have thought so unless you live where I live, and then of course ther
 Well, something like that. But you remember he said-
 
 [00:19:28] Art Bell:  
-Short of that, yeah, I'll ask him for you, okay? All right, thank you. And good morning. Half-hour point. Yes, Ed Dames about 30 minutes from now. It's gonna be grim.
+No, no, short of that, yeah, I'll ask him for you, okay?
+
+[00:19:31] Caller 2 (Nick):  
+Please.
+
+[00:19:31] Art Bell:  
+All right, thank you. And good morning. Half-hour point. Yes, Ed Dames about 30 minutes from now. It's gonna be grim.
 
 [00:22:08] Art Bell:  
 Good morning. It's great to be here. This night, Major Ed Dames will be here about 25 minutes or so, and it really is going to be a wild one. Get the kiddies away. I'm giving you fair warning right now. Yes, I too can become a legally ordained minister, as this fellow is, and I wonder then if I can make other ministers. Can ministers make ministers? Here it seems to indicate so. I thought it took at least a bishop. Anyway, apparently I can. For $29.95, I can do all kinds of religious stuff. Sounds like a real bargain, huh? They didn't mean to write this. I know as a joke, but when you read it, the way they wrote it, it kind of comes out that way. Weddings, marry your brother, sister, and your best friend. Don't settle for being the best man's bride or bridesmaid, best man or bridesmaid. Huh? Don't settle for this. Don't settle for that. Do it yourself. They may have a point. By the way, the winds are blowing here in the desert fiendishly, 30 to 40 miles an hour. We're really getting it. First-time caller line. You're on the air. Hello.
@@ -386,7 +392,19 @@ Why?
 You don't have to pay a thing to become an ordained minister. I've been one for three and a half years.
 
 [00:30:26] Art Bell:  
-And it's free? I thought $29.95 was a pretty dog. No, you'll have to see if I if. How do I get my certificate? I want my certificate.
+And it's free?
+
+[00:30:27] Caller 5 (Marcia):  
+Yes.
+
+[00:30:27] Art Bell:  
+I thought $29.95 was a pretty doggone-
+
+[00:30:30] Caller 5 (Marcia):  
+No.
+
+[00:30:30] Art Bell:  
+Well, yeah, but see, if I- if- How do I get my certificate? I want my certificate.
 
 [00:30:34] Caller 5 (Marcia):  
 I can give you a website to go to, and you will become an ordained minister. Download your credentials from the website.
@@ -869,10 +887,10 @@ Boy, has it been that long, Ed? 14 years.
 It's been 14 years since the military. I've been teaching this for 18, but 4 years into my tenure as an operations and training officer for the military psychic intelligence collection unit, we began to pick these ideas up.
 
 [00:55:02] Art Bell:  
-Well,
+Well, I've had all-
 
 [00:55:02] Edward A. Dames:  
-I've had all. If there's any question about accuracy, I want you to watch this summer. I just got through filming the revival of In Search of that will be purchased by Fox and air. The first episode this summer will air. Very excellent example of the Technical Remote Viewing Institute at work. You will never have seen anything like this. One of my in the classroom, this television crew came in and essentially asked us, we would like to. They wanted to give us a test, a remote viewing test. I said anything you want, anything at all.
+If there's any question about accuracy, I want you to watch this summer. I just got through filming the revival of In Search of that will be purchased by Fox and air. The first episode this summer will air. Very excellent example of the Technical Remote Viewing Institute at work. You will never have seen anything like this. One of my in the classroom, this television crew came in and essentially asked us, we would like to. They wanted to give us a test, a remote viewing test. I said anything you want, anything at all.
 
 [00:55:39] Art Bell:  
 Right.

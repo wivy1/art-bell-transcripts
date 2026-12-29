@@ -130,10 +130,10 @@ Saddam was more smart than that.
 Really?
 
 [00:17:14] Caller 1:  
-Yeah.
+Yeah. Are you talking about-
 
-[00:17:15] Art Bell:  
-You talking about? I mean, how smart was he? They found him hiding in the bottom of a hole.
+[00:17:16] Art Bell:  
+I mean, how smart was he? They found him hiding in the bottom of a hole.
 
 [00:17:20] Caller 1:  
 Yeah.
@@ -619,7 +619,7 @@ Yeah,
 It doesn't really bother me. I mean, the water isn't going to hurt anything.
 
 [00:38:11] Art Bell:  
-No, I mean, haven't you furnished your bomb shelter with you know the normal.
+No, I mean, haven't you furnished your bomb shelter with, you know, the normal stuff? I mean-
 
 [00:38:16] Caller 10:  
 Well, it's furnished like a regular house.
@@ -1491,10 +1491,16 @@ Reduces the load on the grid.
 Sure, it would.
 
 [01:30:22] Richard Perez:  
-And they will pay you what they're charging you.
+And they will pay you what they're charging you for it.
 
 [01:30:26] Art Bell:  
-Yeah, well, some of them will. I, you know, my story. I mean, I put up the solar panels and wind all the rest of it, and I went down to my electric cooperative. Yes. And they said, "Oh, sure, we'll buy from you, but we'll buy only at the wholesale price while selling to you at the retail price." And I thought that was well. Actually, I just walked out.
+Yeah, well, some of them will. I, you know, my story. I mean, I put up the solar panels and wind all the rest of it, and I went down to my electric cooperative.
+
+[01:30:34] Richard Perez:  
+Yes.
+
+[01:30:35] Art Bell:  
+And they said, "Oh, sure, we'll buy from you, but we'll buy only at the wholesale price while selling to you at the retail price." And I thought that was well. Actually, I just walked out.
 
 [01:30:45] Richard Perez:  
 Are you in the state of California?
@@ -1968,13 +1974,10 @@ Oh, definitely.
 It's gone, huh?
 
 [02:00:17] Richard Perez:  
-Yeah, it's gone. I mean, if you want to build a muscle car, you'll build a hybrid muscle car with a battery in there.
+Yeah, it's gone. I mean, if you want to build a muscle car, you'll build a hybrid muscle car with a battery in there. It'll, it'll get off the line much faster.
 
-[02:00:24] Art Bell:  
-It'll get all the way much faster.
-
-[02:00:25] Art Bell:  
-A hybrid muscle car.
+[02:00:23] Art Bell:  
+A hybrid, a hybrid muscle car.
 
 [02:00:26] Richard Perez:  
 Yeah, I mean, it's we're going to have all kinds of options, and what's going to make it happen is people doing it, people buying it. You know, I got to think that it's not politics or religion or whatever that is structuring our lives anymore. It's technology, and we vote for it by the technologies that we choose to adopt. We vote with our bucks. So when you buy an energy efficient refrigerator-
@@ -2289,13 +2292,19 @@ Yeah, because they're not tied down to an electric line all the time. You're oft
 Absolutely. East of the Rockies, you're on the air with Richard Perez. Hello.
 
 [02:27:12] Caller 15 (Nancy):  
-Good morning, buenos dias.
+Good morning, buonasera.
 
 [02:27:14] Art Bell:  
 Ah, good morning. Where are you?
 
 [02:27:16] Caller 15 (Nancy):  
-This is Nancy from Shrewsbury calling. Okay. I had a couple questions. First of all, could there be conversion kits for cars, and would that be plausible? Because maybe we should have some cars that still stay on using gasoline.
+This is Nancy from Shrewsbury calling.
+
+[02:27:18] Art Bell:  
+Okay.
+
+[02:27:18] Caller 15 (Nancy):  
+Um, I had a couple questions. First of all, could there be conversion kits for cars, and would that be plausible? Because maybe we should have some cars that still stay on using gasoline.
 
 [02:27:32] Art Bell:  
 All right.

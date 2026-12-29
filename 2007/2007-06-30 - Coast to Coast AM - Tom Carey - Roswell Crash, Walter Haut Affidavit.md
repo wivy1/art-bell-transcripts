@@ -317,13 +317,19 @@ A UFO is an unidentified flying object. It doesn't mean it's extraterrestrial. I
 Okay, I just wondered if that's what you're coming to the conclusion because you've talked about triangles and it seems to me that that the way you talk about just UFOs, I love your show, is that you believe them to be otherworldly. But I'm not putting words in your mouth if that's what it is.
 
 [00:37:26] Art Bell:  
-Well, good, don't because that's not true. I just, I thought I just clarified it for you. Let me do it again. An object. Okay. I beg your pardon.
+Well, good, don't because that's not true. I just, I thought I just clarified it for you. Let me do it again. An object-
+
+[00:37:33] Caller 7:  
+No, no, you- Okay.
+
+[00:37:35] Art Bell:  
+I beg your pardon?
 
 [00:37:35] Caller 7:  
 Sorry to interrupt.
 
 [00:37:37] Art Bell:  
-All right. An object in the air that is not identified is a UFO. However, for example, with respect to what we're talking about tonight, we're talking about a man who, following his death, told the story of what happened at Roswell. Now, he saw a flying saucer. He saw a disc. He also saw bodies, non-human bodies. What does that sound like to you?
+Huh? That's quite all right. An object in the air that is not identified is a UFO. However, for example, with respect to what we're talking about tonight, we're talking about a man who, following his death, told the story of what happened at Roswell. Now, he saw a flying saucer. He saw a disc. He also saw bodies, non-human bodies. What does that sound like to you?
 
 [00:38:04] Caller 7:  
 Well, I don't know about the bodies, but the discs. The U.S. Air Force has had discs.
@@ -950,7 +956,7 @@ Right?
 Good health, and rather than, you know, because if he was in his 80s when he passed away, 2002, he'd be in his late 70s, right?
 
 [01:41:10] Art Bell:  
-Yes, sir.
+Yes, sir. Correct.
 
 [01:41:11] Tom Carey:  
 So that he said, let's do it now. So, you know there are medical records, I'm sure, but I, you know, I haven't looked at them.
@@ -1319,7 +1325,13 @@ They found out that it was inexplicably
 Missing.
 
 [02:03:09] Tom Carey:  
-There was none. It was. There was a.
+There was none. It was- it was a-
+
+[02:03:11] Art Bell:  
+That's right.
+
+[02:03:11] Tom Carey:  
+There was a-
 
 [02:03:12] Art Bell:  
 That's right.
@@ -1480,11 +1492,11 @@ So yeah. Okay. Fine. Let's keep that private. John, thank you so very much.
 [02:09:26] Caller 8 (John):  
 Well, thank you for all your work, and you too, Mr. Carey, and keep it up.
 
-[02:09:30] Tom Carey:  
-My pleasure.
+[02:09:30] Art Bell:  
+Take care.
 
-[02:09:31] Tom Carey:  
-Nice talking to you.
+[02:09:30] Tom Carey:  
+My pleasure. Nice talking to you.
 
 [02:09:32] Caller 8 (John):  
 Nice to talk to you, please. Thank you, sir.
@@ -1802,7 +1814,7 @@ Good morning, Art. Good morning, Tom. My name's Ed. Hey, fantastic show tonight.
 Oh, Richard Weaver or
 
 [02:32:40] Caller 15 (Ed):  
-I don't know. Yeah, bunch of decorations on his lapel. A lot of fruit salad, and she was interviewing him, and he was telling her about how the dummies were found on Roswell, and that they the people the locals mistook the dummies for being aliens, and you know Joan Lunden even looked at him and said, "But excuse me, General Roswell, the dummies were part of the alleged Project Mogul, which took place in 1954, and Roswell was in 1947." And with a straight face, this general looked at her and he said, "Well, you know those old people-they get 1947 and 1954 confused." He said this on national television, and I taped it at the time. A lot of the media was like belittling the people that were celebrating the 50th anniversary.
+I don't know. Yeah, bunch of decorations on his lapel. A lot of fruit salad, and she was interviewing him, and he was telling her about how the dummies were found on Roswell, and that they the people the locals mistook the dummies for being aliens, and you know Joan Lunden even looked at him and said, "But excuse me, General, Rosw- the dummies were part of the alleged Project Mogul, which took place in 1954, and Roswell was in 1947." And with a straight face, this general looked at her and he said, "Well, you know those old people-they get 1947 and 1954 confused." He said this on national television, and I taped it at the time. A lot of the media was like belittling the people that were celebrating the 50th anniversary.
 
 [02:33:31] Tom Carey:  
 Yeah, of course. Yes, they were.

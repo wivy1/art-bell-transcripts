@@ -2057,19 +2057,31 @@ What we needed as an intelligence collection tool was the consistency to be able
 Yeah,
 
 [02:46:55] Ed Dames:  
-Especially apparent was that the naturals, people with natural ability, the greats, did not know when they were on target and they did not know when they were off. So the information was still waiting for Japan to sink.
+Especially apparent was that the naturals, people with natural ability, the greats, did not know when they were on target and they did not know when they were off.
+
+[02:47:03] Art Bell:  
+So the information-
+
+[02:47:03] Ed Dames:  
+I mean, Jeane Dixon was still waiting for Japan to sink.
 
 [02:47:07] Art Bell:  
 Right, right. So the information is not of great use when you can't
 
 [02:47:12] Ed Dames:  
-Because we don't know when the people who are naturally talented and gifted are on and when they're off because they themselves don't have that. And that's what we teach our students: know when you're on and when you're off.
+Because we don't know when the people who are naturally talented and gifted are on and when they're off.
+
+[02:47:17] Art Bell:  
+Right.
+
+[02:47:17] Ed Dames:  
+Because they themselves don't have that. And that's what we teach our students: know when you're on and when you're off.
 
 [02:47:23] Art Bell:  
-I've got you. First-time caller line. You're on the air.
+I've got you. First-time caller line. You're on the air. Hi.
 
-[02:47:25] Caller 9 (Matt):  
-Hi. Yeah. Good good morning.
+[02:47:26] Caller 9 (Matt):  
+Yeah. Good good morning.
 
 [02:47:28] Art Bell:  
 Good morning, sir.
@@ -2204,7 +2216,13 @@ No, it doesn't.
 East of the Rockies, you're on the air with Major Ed Dames. Good morning.
 
 [02:51:54] Caller 12 (John):  
-Good morning, Art, John from Pittsburgh. Yes, I'd like to ask the major, could he share with the audience? I'm sure that him and his team has remote viewed the Cydonia area.
+Good morning, Art, John from Pittsburgh.
+
+[02:51:55] Art Bell:  
+Yes, sir.
+
+[02:51:56] Caller 12 (John):  
+I'd like to ask the major, could he share with the audience? I'm sure that him and his team has remote viewed the Cydonia area.
 
 [02:52:04] Art Bell:  
 Ah, ah, yes, of course, Cydonia, Mars. What about it, Major?
@@ -2444,7 +2462,7 @@ Because this is their. This is a home. Think of them as colonists.
 Right.
 
 [03:03:56] Ed Dames:  
-Think of them as a resettlement colony, coming back to an ancestral homeland. Either coming back from the past or back in the future. It doesn't matter at this juncture.
+Think of them as a resettlement colony, coming back to an ancestral homeland. Either coming back from the past or back from the future. It doesn't matter at this juncture.
 
 [03:04:04] Caller 16 (Kathy):  
 Okay, and they are upset with the way we are treating their home.
@@ -2513,10 +2531,10 @@ Thank you.
 Where are you?
 
 [03:05:34] Caller 17:  
-I'm back here in Mississippi. Okay,
+I'm back here in Mississippi.
 
 [03:05:36] Art Bell:  
-We just talked to you, sir. One call per show. Let's name the tune. East of the Rockies. You're on the air with Major Ed Dames. Hi.
+Okay, we just talked to you, sir. One call per show. Let's name the tune. East of the Rockies. You're on the air with Major Ed Dames. Hi.
 
 [03:05:42] Caller 18:  
 Hello, Art.
@@ -2531,7 +2549,7 @@ As someone who has been plagued by psychic activity my whole life, I would have 
 You said plagued by.
 
 [03:05:54] Caller 18:  
-Plagued by, very confusing growing up. You know, predicting things and stuff like that. There was one time predicted my father's best friend's death. That was about the age of 12. As remote viewing and stuff goes, though, I mean I've been trying. I'm 27 now. I've been trying to tile this together. And as far as remote viewing goes, and looking in time and stuff, I've been experimenting with sending messages back to myself.
+Plagued by, very confusing growing up. You know, predicting things and stuff like that. There was one time predicted my father's best friend's death. That was about the age of 12. As remote viewing and stuff goes, though, I mean I've been trying. I'm 27 now. I've been trying to tie all this together. And as far as remote viewing goes, and looking in time and stuff, I've been experimenting with sending messages back to myself.
 
 [03:06:25] Art Bell:  
 Really?

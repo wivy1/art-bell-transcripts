@@ -1229,13 +1229,13 @@ Well, we started talking about the militarization of space.
 Yeah, but see, I don't agree with David on that being the reason. I'll give you a couple very simple reasons. The space station is crewed by successive three-man or three-person crews. The first one was an American astronaut. He was commander of the station. Name is Shepherd. That's not an accident, by the way, and that's a whole other discussion. The second is now captained by a Russian cosmonaut, whose name escapes me at the moment. He was the station commander when Tito arrived. So we have the interesting scenario of two Russians came up on Soyuz with Tito. One Russian is commanding the station. Two Americans are with him. So you had three Russians and three Americans. But if Tito hadn't been there, it would have been a disproportionate number in favor of the Russians as opposed to Americans doing something on that space station. And so I don't see that there's a military thing here aimed at any of the normal players, you know, East versus West, terrorist states, whatever. I think if there is a military option going on here, David, it's against somebody out there, which brings us directly to Steven Greer's conference and the idea that we are being visited by a whole bunch of people who are now attested to by a whole bunch of very credible military and other government sources who are willing to stand up in public and say we've been tracking these guys for a long time and you're being lied to.
 
 [01:50:04] Art Bell:  
-By the way, Richard, did you hear the? I read the Washington Post story on the coverage.
+By the way, Richard, did you hear the? I read the Washington Post story on the coverage of the Greer thing.
 
 [01:50:08] Richard C. Hoagland:  
-Yeah, Ockham. Michael Ockham. Box. Weird story. Boy, oh boy,
+Yeah, Achenbach. Joel Achenbach's weird story. Very weird.
 
-[01:50:11] Art Bell:  
-Oh boy.
+[01:50:10] Art Bell:  
+Boy, oh boy, oh boy.
 
 [01:50:12] Richard C. Hoagland:  
 Oh, if he isn't an agent working for the black ops people, I will eat my fedora. You know that was the most satirical diatribe against taking these people seriously that you could do with a straight face and still keep your job.
@@ -1310,7 +1310,13 @@ Nice title.
 But what we have to do is be credible, and so far the credibility has been lacking. It is a problem, and many of the ventures that are presented are bummers to say the least.
 
 [01:54:51] Richard C. Hoagland:  
-And this is one of the incredible abysmal failures slash hidden agendas of NASA. When I was listening to the show in the first hour, and David was going through the extraordinary hurdles that he faced in the academic community, where instead of treating him seriously, they burst into giggles when he mentioned space tourism and space entrepreneurship. Sure. Sure. That is, get this, folks. That's 20 years after human beings walked on the moon. We're not back in the Buck Rogers and Flash Gordon era. We're supposed to be. I mean, there are most of the people in our audience tonight are were actually born, Art, after human beings walked on the surface of another planet, and for there to be such isolation and insulation in the academic community that didn't even know it was possible to send tourists cost effectively into space, and that anybody wanting to come in the front door and do a dissertation on it was considered to be one step above Bozo the Clown, is an extraordinary indictment of NASA's failure to make space a part of human activity and everyday existence.
+And this is one of the incredible abysmal failures slash hidden agendas of NASA. When I was listening to the show in the first hour, and David was going through the extraordinary hurdles that he faced in the academic community, where instead of treating him seriously, they burst into giggles when he mentioned space tourism and space entrepreneurship.
+
+[01:55:13] Art Bell:  
+Sure. Sure.
+
+[01:55:15] Richard C. Hoagland:  
+That is, get this, folks. That's 20 years after human beings walked on the moon. We're not back in the Buck Rogers and Flash Gordon era. We're supposed to be. I mean, there are most of the people in our audience tonight are were actually born, Art, after human beings walked on the surface of another planet, and for there to be such isolation and insulation in the academic community that didn't even know it was possible to send tourists cost effectively into space, and that anybody wanting to come in the front door and do a dissertation on it was considered to be one step above Bozo the Clown, is an extraordinary indictment of NASA's failure to make space a part of human activity and everyday existence.
 
 [01:56:01] Art Bell:  
 Well, I have a question. Let us, for the sake of this discussion, say that we could get $100 a pound, which is saying a lot. But let's say that we get it. If I wanted to buy a ticket for seven lovely days and nights-no, actually, in space you'd have-you could advertise it as probably about three hundred lovely days and nights. Yeah, it would take place. Forty-five minutes per. Whatever, whatever, whatever the math would work out to in space. If I wanted to go to space for a week, what might it cost me at 100 bucks a pound?
@@ -1499,19 +1505,43 @@ And that's essentially to save money. But what this has done is to put us firmly
 So that's the politics of how he got there, Richard. I heard a rumor that Tito, of course, was in training with NASA, and I heard a rumor that they actually at one point refused to train him, and that the Russians, in protest, walked out. Is that true?
 
 [02:05:47] Richard C. Hoagland:  
-That is true. It happened in Houston. They had kind of crew exchanges because, given that the cosmonauts are flying and are going to be on board an American, you know, made space station, they have to understand the American systems, and we have to understand the Russian systems. So they have exchanges back and forth, and we learn on their hardware, and they learn on our hardware.
+That is true. It happened in Houston. They had kind of crew exchanges because, given that the cosmonauts are flying and are going to be on board an American, you know, made space station, they have to understand the American systems, and we have to understand the Russian systems.
+
+[02:06:02] Art Bell:  
+Sure.
+
+[02:06:02] Richard C. Hoagland:  
+So they have crew exchanges back and forth, and we learn on their hardware, and they learn on our hardware.
 
 [02:06:06] Art Bell:  
 Sure.
 
 [02:06:06] Richard C. Hoagland:  
-And when everybody gets upstairs, they can know how to work each other's hardware in case somebody can't do something. Okay. The Russians came to Houston to train. They brought Tito with them, and that's basically like remember what was the governor who stood in the schoolhouse door in Alabama? Wallace. Wallace.
+And when everybody gets upstairs, they can know how to work each other's hardware
 
-[02:06:23] Art Bell:  
-Governor Wallace.
+[02:06:09] Art Bell:  
+Sure.
+
+[02:06:09] Richard C. Hoagland:  
+in case somebody can't do something.
+
+[02:06:11] Art Bell:  
+Okay.
+
+[02:06:12] Richard C. Hoagland:  
+The Russians came to Houston to train. They brought Tito with them, and NASA basically like, remember what was the governor who stood in the schoolhouse door in Alabama?
+
+[02:06:21] David Livingston:  
+Wallace.
+
+[02:06:22] Richard C. Hoagland:  
+Wallace.
+
+[02:06:22] Art Bell:  
+Yes. Governor Wallace.
 
 [02:06:23] Richard C. Hoagland:  
-They stood in the door and said, "You guys can come in, but Tito can't." And the Russians said, "Yes," and they basically went on strike and refused to do their training unless their colleague and comrade Dennis Tito, an American. I mean, this is if you wrote this up as a novel,
+They stood in the door and said, "You guys can come in, but Tito can't." And the Russians said, "Nyet," and they basically went on strike and refused to do their training unless their colleague and comrade Dennis Tito, an American. I mean, this is if you wrote this up as a novel,
 
 [02:06:38] Art Bell:  
 I know it's a movie.
@@ -1574,7 +1604,13 @@ And you'd reuse every single part of it. It would be man-rated to be reliable li
 Yes.
 
 [02:10:49] Richard C. Hoagland:  
-Well, this was a NASA corporate retreat, and I was a young guy invited in the front door. Oh, those glory days! Anyway, I remember we were having a luau on the beach one night, and there was a big stir and commotion. And I looked over, and Wernher von Braun had just arrived. And of course, he is a legend, you know, in his own time, and everybody knew who he was. And he came in. He was so mad. He was furious. And so we kind of gathered around and sat down and we started talking. And he had just come from testifying on the Hill, where the Congress had made such dramatic and drastic cuts in the funding for the then fledgling shuttle program, that the flyback booster concept had been tossed out the window, and they had been forced to create this cantankerous kludge called the shuttle, with the solid rocket boosters and the external tank and the shuttle clinging to its side like a, you know, like a bee or a bat clinging to the side of a cave. Yes. And you throw most of it away, and the solid rockets reduce your man rated reliability because once you light a solid, you can't turn it off, and that's of course what did in the Challenger was the horrible pyrotechnics of solid rockets and the fact they can't be throttled or turned off. So the reliability went down, the man rating went down because of cost factors. And von Braun was beside himself that night because he saw this would keep us chained and trapped in low Earth orbit forever, at a price that would escalate, not decrease over the years. It was very clear that night, and this was like in the early '70s when this all went down, and I watched it happen right in front of me. And the projections that night from that conversation have come awfully, awfully, horribly true. And the question was, you know, in my mind now, looking back all those years, was this simply because they were penny wise and pound foolish? Was it being too cheap? Was it post Watergate? Was it post Moon Landing? Was it public ennui at space or was there a deep secret agenda to keep space so expensive and to keep lighting fuses and running like hell so that we never had the capability of cheap access to orbit, which would democratize space, get lots of people in business out there, and find the things that we know are there?
+Well, this was a NASA corporate retreat, and I was a young guy invited in the front door. Oh, those glory days! Anyway, I remember we were having a luau on the beach one night, and there was a big stir and commotion. And I looked over, and Wernher von Braun had just arrived. And of course, he is a legend, you know, in his own time, and everybody knew who he was. And he came in. He was so mad. He was furious. And so we kind of gathered around and sat down and we started talking. And he had just come from testifying on the Hill, where the Congress had made such dramatic and drastic cuts in the funding for the then fledgling shuttle program, that the flyback booster concept had been tossed out the window, and they had been forced to create this cantankerous kludge called the shuttle, with the solid rocket boosters and the external tank and the shuttle clinging to its side like a, you know, like a bee or a bat clinging to the side of a cave.
+
+[02:11:49] Art Bell:  
+Yes.
+
+[02:11:49] Richard C. Hoagland:  
+And you throw most of it away, and the solid rockets reduce your man rated reliability because once you light a solid, you can't turn it off, and that's of course what did in the Challenger was the horrible pyrotechnics of solid rockets and the fact they can't be throttled or turned off. So the reliability went down, the man rating went down because of cost factors. And von Braun was beside himself that night because he saw this would keep us chained and trapped in low Earth orbit forever, at a price that would escalate, not decrease over the years. It was very clear that night, and this was like in the early '70s when this all went down, and I watched it happen right in front of me. And the projections that night from that conversation have come awfully, awfully, horribly true. And the question was, you know, in my mind now, looking back all those years, was this simply because they were penny wise and pound foolish? Was it being too cheap? Was it post Watergate? Was it post Moon Landing? Was it public ennui at space or was there a deep secret agenda to keep space so expensive and to keep lighting fuses and running like hell so that we never had the capability of cheap access to orbit, which would democratize space, get lots of people in business out there, and find the things that we know are there?
 
 [02:13:16] Art Bell:  
 Well, one of the things that people really chuckled at that they should not have with regard to Dr. Greer's presentation was if what all of these people he brought forward as said is true, then there are drives, there are energy systems that would have impact on getting not only to space, but getting our energy situation here on Earth cleaned up. Precisely. And we all know who doesn't want to do that right now. So, is it too hard to imagine that these technologies are known about, are being used, but are not being made public for obvious reasons?

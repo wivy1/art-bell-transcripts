@@ -1611,7 +1611,7 @@ Yes.
 Indicates that our ability and our looking in space is unbelievable. Spaceships smaller than 30 meters-it's hard for me to imagine tiny little spaceships. In other words, if they were out there, we would see them. There would be record of this. So to get around that, you almost have to invoke really far out energy.
 
 [02:24:48] Art Bell:  
-You don't have to invoke so much. No, you don't. Look, we can make aircraft that are almost completely stealthy. They're stealthy to radar. They're on the verge, if not already, making an invisible to the eye craft. So you don't have to think too many generations ahead in technological advancement to imagine that they can hide from us if they wanted to.
+Well, no, you don't have to invoke so much. No, you don't. Look, we can make aircraft that are almost completely stealthy. They're stealthy to radar. They're on the verge, if not already, making an invisible to the eye craft. So you don't have to think too many generations ahead in technological advancement to imagine that they can hide from us if they wanted to.
 
 [02:25:15] Peter Ward:  
 Yeah, I suppose it's true.

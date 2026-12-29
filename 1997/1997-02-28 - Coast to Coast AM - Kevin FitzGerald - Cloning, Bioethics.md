@@ -1195,7 +1195,7 @@ How's you doing, Art?
 I'm all right.
 
 [01:59:59] Caller 9 (Mike):  
-From Dubuque, Iowa.
+This is Mike from Dubuque, Iowa.
 
 [02:00:00] Art Bell:  
 Hi, Mike.
@@ -1522,7 +1522,13 @@ But I'm tired of hearing about my own death. Really, really, really tired of hea
 I can imagine.
 
 [02:39:56] Art Bell:  
-Thank you very much. Bye. Bye. You know, I'm sure, and I don't blame them. I mean, you know, talk show hosts and others around the country, receiving that kind of message would go, "What? Art Bell dead?" And they might read it on the air. That doesn't mean they're the ones that began it. Now, if I could find the anonymous little creep who wrote the original message, I would. I would consider. Well, I can't say that on the air. I guess west of the Rockies, you're on the air. Hello.
+Thank you very much.
+
+[02:39:57] Caller 13:  
+Bye.
+
+[02:39:58] Art Bell:  
+Bye. You know, I'm sure, and I don't blame them. I mean, you know, talk show hosts and others around the country, receiving that kind of message would go, "What? Art Bell dead?" And they might read it on the air. That doesn't mean they're the ones that began it. Now, if I could find the anonymous little creep who wrote the original message, I would. I would consider. Well, I can't say that on the air. I guess west of the Rockies, you're on the air. Hello.
 
 [02:40:30] Caller 14 (Poker Dave):  
 Good morning, Art.
@@ -2080,13 +2086,25 @@ Oh, I would prefer you don't do that.
 You're gonna love this, so Art.
 
 [02:58:57] Art Bell:  
-Well, no, I I don't allow. I can't allow it because if I do, then I'll get more of it. Okay, it's like it's kind of like yeah you can fax it. Okay,
+Well, no, I I don't allow. I can't allow it because if I do, then I'll get more of it.
+
+[02:59:04] Caller 22 (Wayne):  
+Okay, can I fax it?
+
+[02:59:04] Art Bell:  
+It's like, it's kind of like- Yeah, you can fax it.
 
 [02:59:06] Caller 22 (Wayne):  
-You got to look for this. I'm going to send it right now.
+Okay, you got to look for this. I'm going to send it right now.
 
 [02:59:07] Art Bell:  
-You got it. Okay. Bye. I appreciate that. There's a few things I don't allow on the show. One is scripture quoting Bible scripture. You know we reserve that for church on Sunday. And another is poetry. And a third is singing. And there are a few rare exceptions to the latter, but not many. And I don't do that because when you begin, then there's no end to it. And when you do it for one, you've got to do it for more. And pretty soon you've got a show of poetry, and that's not what this is all about. Or you've got what sounds like something that ought to be coming from a pulpit on Sunday. You know, East of the Rockies. You're on the air. Hi.
+You got it.
+
+[02:59:08] Caller 22 (Wayne):  
+Okay.
+
+[02:59:08] Art Bell:  
+Bye. I appreciate that. There's a few things I don't allow on the show. One is scripture quoting Bible scripture. You know we reserve that for church on Sunday. And another is poetry. And a third is singing. And there are a few rare exceptions to the latter, but not many. And I don't do that because when you begin, then there's no end to it. And when you do it for one, you've got to do it for more. And pretty soon you've got a show of poetry, and that's not what this is all about. Or you've got what sounds like something that ought to be coming from a pulpit on Sunday. You know, East of the Rockies. You're on the air. Hi.
 
 [02:59:46] Caller 23 (Bill):  
 Art, Bill in Wisconsin.
@@ -2467,7 +2485,7 @@ Mm-hmm. It's beautiful. I love it.
 I know. Thank you, my friend. It certainly is, and in about an hour, if you'll go outside here in this clear desert, and it has cleared, thank goodness. And you look to the east and slightly to the north, about 40 degrees up, you're going to see one of the more amazing sights you've ever seen in your whole life: Hale-Bopp. It's clear, it's bright. It'll look like a big old fuzzy star, and it's really bright, and it's astounding. I mean, it's really astounding. We're going to try to—we're going to do all kinds of things, including trying to get a real-time picture of Hale-Bopp on the internet. We'll play all kinds of games and see what we can do, and try to encourage as many of you as possible with a little telescope, binoculars, whatever you've got, your naked eye—you've got to get out and see this sight. So I'm talking to people who are going to be up probably for another hour, and that's all it's going to take. And increasingly, during the period of the comet, we're going to do that. We're also going to have Alan Hale on the program sometime next week, and then on a continuing basis, we will have him on the program because this is going to be one of the wonders of your lifetime. Truly, one of the wonders of your lifetime, or at least it appears to be shaping up that way. So somehow we're going to push you out the door at an odd hour, and you're going to have something to see.
 
 [03:17:51] Art Bell:  
-The Rockies, you're on the air. Hi.
+East of the Rockies, you're on the air. Hi.
 
 [03:17:52] Caller 29:  
 Hello, Art.

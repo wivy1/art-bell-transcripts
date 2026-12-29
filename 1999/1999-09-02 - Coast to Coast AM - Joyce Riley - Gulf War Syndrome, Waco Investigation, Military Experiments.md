@@ -492,10 +492,10 @@ Yes.
 And then some kind of parasite. I mean, this sounds like something out of Alien or something.
 
 [01:06:48] Joyce Riley:  
-Well,
+Well, I'm sorry.
 
 [01:06:48] Art Bell:  
-I'm sorry. Some kind of parasite actually comes out?
+Some kind of parasite actually comes out?
 
 [01:06:51] Joyce Riley:  
 Yes.

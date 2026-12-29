@@ -749,10 +749,22 @@ Oh yeah, about three or four of them slid down so far now.
 Oh boy.
 
 [00:42:42] Caller 13 (Crow):  
-Yeah, I was listening that El Nino That news you had about the monkeys biting the people. Yes, sir. And I have this Doberman, and she was sitting on the floor, kind of laying on the floor next to me, and eating this, eating one of her bones or something. And she stopped eating, and she just picked up her ears, and she was listening, and she started wagging her tail. And then she turned around and gave me one of these one eyed looks, you know. Ah, ah, ah. And she was just laughing. You could tell she was just digging it, really. And I just had to call you and say maybe there is something because she sure was getting a kick out of that, you know. All right. Really eerie.
+Yeah, I was listening that El Nino That news you had about the monkeys biting the people. Yes, sir. And I have this Doberman, and she was sitting on the floor, kind of laying on the floor next to me, and eating this, eating one of her bones or something. And she stopped eating, and she just picked up her ears, and she was listening, and she started wagging her tail. And then she turned around and gave me one of these one eyed looks, you know. Ah, ah, ah. And she was just laughing. You could tell she was just digging it, really. And I just had to call you and say maybe there is something because she sure was getting a kick out of that, you know.
+
+[00:43:18] Art Bell:  
+All right.
+
+[00:43:19] Caller 13 (Crow):  
+Really eerie.
 
 [00:43:20] Art Bell:  
-All right. Thank you, my friend. Right. Take care. The day the animals attacked from the high desert. This is Coast to Coast AM. Stan Friedman's coming up.
+All right. Thank you, my friend.
+
+[00:43:21] Caller 13 (Crow):  
+All right.
+
+[00:43:22] Art Bell:  
+Take care. The day the animals attacked from the high desert. This is Coast to Coast AM. Stan Friedman's coming up.
 
 [00:44:03] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here again is Art Bell.
@@ -1610,10 +1622,16 @@ Last time, I wouldn't have. Last time, no way. East of the Rockies, you're on th
 Yes. My question is: Is my understanding that a certain solar grid alignment is necessary in order to deploy and probably or properly cause the atomic bomb to create the chain reaction?
 
 [02:04:16] Art Bell:  
-Actually, I've heard this a million different times, Stan. That nuclear weapons can only be used at certain times under certain conditions. Baloney.
+Actually, I've heard this a million different times, Stan. That nuclear weapons can only be used at certain times under certain conditions. Baloney?
 
 [02:04:26] Stanton Friedman:  
-Baloney. Not even good baloney. Cheap baloney. Off no matter what, but if the right guy is doing the triggering, of course,
+Baloney. Not even good baloney. Cheap baloney.
+
+[02:04:32] Art Bell:  
+They will go off no matter what.
+
+[02:04:33] Stanton Friedman:  
+But if the right guy is doing the triggering, of course.
 
 [02:04:38] Art Bell:  
 Yes, no question. All right.
@@ -1877,7 +1895,13 @@ Sure.
 I didn't hear any screams of protest about that. You know, that's a respectable publication. The writer has a Pulitzer Prize, and he did no research to check it.
 
 [02:35:43] Art Bell:  
-They just write what they want to write, and if they've got a reputation to back it up, nobody does any digging. It just stands, yeah, unchallenged. All right, East of the Rockies, you're on the air with Stanton Friedman. Good morning. Hello. Hello. You're on the air.
+They just write what they want to write, and if they've got a reputation to back it up, nobody does any digging. It just stands, yeah, unchallenged. All right, East of the Rockies, you're on the air with Stanton Friedman. Good morning. Hello.
+
+[02:35:57] Caller 19:  
+Hello.
+
+[02:35:58] Art Bell:  
+You're on the air.
 
 [02:35:59] Caller 19:  
 Yes, I'm calling because I would like to. First of all, I have two questions. What are the call letters for the Moreno Valley area in Riverside County, California?
@@ -2585,7 +2609,7 @@ All right, West of the Rockies, you're on the air with Stanton Friedman, and not
 Yes, I've got one question as to what is the zip code again? Or Holton, or is it Moulton?
 
 [03:25:25] Art Bell:  
-No, Houlton. H-O-U-L-T-O-N, and the zip code is 0470-0958.
+No, Houlton. H-O-U-L-T-O-N, and the zip code is 04730-0958.
 
 [03:25:37] Caller 28:  
 Okay, now I have no familiarity or love or hate for Bob Lazar, but in some of the comments that I've heard tonight, I look at a situation that I have been in, and I see some question marks that pop up very regularly. I used to work in government security on the East Coast in the early '50s. I transferred out to the West Coast on my own, went to work for a major multinational corporation, and ended up with clearance and ability to get into the San Francisco Mint, the AEC offices in Berkeley, yep, and the Livermore Radiation Labs.

@@ -1709,16 +1709,28 @@ You understand the implications of something like she described being at 2,200 f
 Almost half mile down.
 
 [01:48:16] Caller 4 (Joe):  
-The timeline there is what you're talking about. It takes millions.
+The timeline there is what you're talking about, I take it.
 
-[01:48:19] Art Bell:  
-Right.
+[01:48:18] Art Bell:  
+Millions.
 
 [01:48:19] Caller 4 (Joe):  
-I'm talking millions. Not yeah, not 13,000.
+Right.
+
+[01:48:19] Art Bell:  
+I'm talking millions.
+
+[01:48:20] Caller 4 (Joe):  
+Not, yeah, not 13,000 years.
 
 [01:48:21] Art Bell:  
-That's right. Millions. I understand. You bet.
+That's right.
+
+[01:48:22] Caller 4 (Joe):  
+Millions. I understand.
+
+[01:48:23] Art Bell:  
+You bet.
 
 [01:48:24] Caller 4 (Joe):  
 I'm looking forward to finding more about that.
@@ -2189,13 +2201,7 @@ Well, the only problem with increasing contrast and subtracting light or adding 
 Yeah, but you know it kind of you know doesn't hurt to look at it and imagine.
 
 [02:08:07] Art Bell:  
-You see?
-
-[02:08:07] Caller 9 (Walter):  
-Oh,
-
-[02:08:08] Art Bell:  
-Well, that's fine, and that's my only argument with it. Thank you. That you've got to look at it and imagine it to see it. Let me say that again. In order for me to make the stretch, I have to look at it and imagine it to see it. And that's all I've said. I have an imagination, but if it if my imagination is required to take a leap, I can't do it. I just can't do it. I there's something inside of me that prevents me from making that leap. This subject and quite a few more. Now with the old Viking photo, I think there was it was easy to make the leap. I think when you stared at the old Viking photo, there was a damn good argument to be made about the possibility of artificiality, and I still believe that when I look at the old Viking photo. Now that we have this new photograph and it's in superbly greater detail, I think you can't make the argument is just not there. At least for me, it's not. And I understand if you change something or if you use your imagination that you can begin to see the face, both the hominid face and the feline face. But it does require you to use your imagination, and I guess I can do that, and I can begin to see what others are seeing, but it requires me to make a leap that my mind is not prepared to make. So I see it more the way NASA sees it than Richard sees it. Wildcard line. You're on the air. Hello.
+You see? Oh, yeah. Well, that's fine, and that's my only argument with it. Thank you. That you've got to look at it and imagine it to see it. Let me say that again. In order for me to make the stretch, I have to look at it and imagine it to see it. And that's all I've said. I have an imagination, but if it if my imagination is required to take a leap, I can't do it. I just can't do it. I there's something inside of me that prevents me from making that leap. This subject and quite a few more. Now with the old Viking photo, I think there was it was easy to make the leap. I think when you stared at the old Viking photo, there was a damn good argument to be made about the possibility of artificiality, and I still believe that when I look at the old Viking photo. Now that we have this new photograph and it's in superbly greater detail, I think you can't make the argument is just not there. At least for me, it's not. And I understand if you change something or if you use your imagination that you can begin to see the face, both the hominid face and the feline face. But it does require you to use your imagination, and I guess I can do that, and I can begin to see what others are seeing, but it requires me to make a leap that my mind is not prepared to make. So I see it more the way NASA sees it than Richard sees it. Wildcard line. You're on the air. Hello.
 
 [02:10:02] Caller 10 (Tom):  
 Hi, Art. This is Tom calling from suburbs of Chicago.
@@ -2333,10 +2339,16 @@ Well, no, the resolution's a lot different in the 3D view, and it's a lot less a
 Well, you actually could see a little more detail if you were to have that whole image.
 
 [02:16:10] Art Bell:  
-Well, again, photographers. Again, sir, I understand. In other words, it's more face-like, is what you're saying.
+Well, again, I-
+
+[02:16:10] Caller 11:  
+From a photographer's point of view.
+
+[02:16:12] Art Bell:  
+Again, again, sir, I understand. In other words, it's more face-like, is what you're saying. But-
 
 [02:16:17] Caller 11:  
-But well, actually, it's not a face. It actually looks more like a if you look at the whether you look at the full high-resolution picture or the one that's just that small one that's on site right now,
+Well, actually, it's not a face. It actually looks more like a if you look at the whether you look at the full high-resolution picture or the one that's just that small one that's on site right now,
 
 [02:16:30] Art Bell:  
 Right.

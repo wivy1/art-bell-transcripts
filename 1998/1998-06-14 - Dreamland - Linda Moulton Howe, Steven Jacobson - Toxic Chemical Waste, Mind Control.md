@@ -810,10 +810,16 @@ Sure.
 And the receipt wasn't the money; it was the money substitute. And because it was convenient to use the money substitute instead of carrying around the gold and silver, people began to use the paper receipt as if it were the real money because they had confidence they could go to the goldsmith and reclaim the real wealth being held on deposit.
 
 [01:17:15] Art Bell:  
-I have no no argument with the purity of your argument.
+I have no argu-
 
-[01:17:18] Steven Jacobson:  
-You are correct. I'm just getting into what would happen.
+[01:17:16] Steven Jacobson:  
+Well-
+
+[01:17:17] Art Bell:  
+No argument with the purity of your argument. You are correct.
+
+[01:17:19] Steven Jacobson:  
+Well, I'm just getting into what happened.
 
 [01:17:21] Art Bell:  
 Okay.
@@ -1064,10 +1070,10 @@ Yeah, but ultimately, I would argue with that caller, Steven, that what the Amer
 It's well throughout. It's a illustrated some of the components. The mechanism is to get us in a particular state of mind where information can be implanted and then repeated over a period of time to elicit a conditioned response. The whole point is propaganda, whether it's by an advertiser or a political propagandist, is to build in that conditioned response so that we, when we are presented with that piece of information, we respond automatically without thinking about it. Now, unless we are aware of the mechanism, we are not aware that we are being manipulated. People have a tendency to believe things that are consistent with what they already believe. There's a term for it, cognitive dissonance. What doesn't fit into what we already believe, we have a tendency to involuntarily and automatically reject. So that if someone has a has an inclination not to consider that there could be a conspiracy in operation because they had not heard of it, then any information that tended to go in the direction that there is a conspiracy, they simply wouldn't give it credence and would not.
 
 [01:35:01] Art Bell:  
-I am open. I am certainly open-minded enough to imagine that there could be such a conspiracy. Period. Your early points with regard to the hypnotic state or the trance state induced when you're watching TV, reading, listening to the radio, whatever. Given, I'll give it to you. And TV is stronger than radio with regard to its ability to put you deeper in that state.
+I am open. I am certainly open-minded enough to imagine that there could be such a conspiracy. Period. Your early points with regard to the hypnotic state or the trance state induced when you're watching TV, reading, listening to the radio, whatever. Given, I'll give it to you. And TV is stronger than radio with regard to its ability to put you deeper in that state. No question about it.
 
 [01:35:31] Steven Jacobson:  
-And not just television. A popular music does this as well.
+And not just television. Popular music does this as well.
 
 [01:35:36] Art Bell:  
 Yep.
@@ -1123,14 +1129,11 @@ Right.
 [01:42:26] Caller 2:  
 And so their parents were all quite shocked that they were influenced so much to do this. And what I wanted to know was, it would be interesting to do like a case study on this, other than just a criminal investigation, but to find out what these kids had done prior, for instance, common music that they listened to, you know, what their activities were that led up to this. And I was wondering, is there a investigative company or investigative firm that deals with investigating these incidents?
 
-[01:43:05] Steven Jacobson:  
-I don't know.
-
 [01:43:05] Art Bell:  
-It's a good question, Steven.
+I don't know. It's a good question. Steven?
 
 [01:43:07] Steven Jacobson:  
-Sure, but it's a good question. I think that let's see, there is an organization, and let me see if I can get the Citizens Commission on Human Rights in Los Angeles. They, I believe, do investigate incidents like this. And in fact, in some of their information, they point out the use of psychoactive drugs that are prescribed for young people, Ritalin in particular, and also Prozac. The in this most recent shooting, I believe that.
+Gee, that is a good question. I think that let's see, there is an organization, and let me see if I can get the Citizens Commission on Human Rights in Los Angeles. They, I believe, do investigate incidents like this. And in fact, in some of their information, they point out the use of psychoactive drugs that are prescribed for young people, Ritalin in particular, and also Prozac. The in this most recent shooting, I believe that.
 
 [01:43:44] Art Bell:  
 Oh, absolutely, in general use in America right now. Yeah, yeah, no question about it. All right, here's a fax which says the guest tonight very interesting, especially in light of the fact that he is discussing the exact same subject, which is creating so much furor with the new movie, The Truman Show. Now, I haven't seen The Truman Show. I want to. I have no idea what it's about. Do you know offhand whether it relates to what you are discussing?
@@ -1145,10 +1148,10 @@ Okay, East of the Rockies, you're on the air with Steven Jacobson. Hello.
 Hello, Art. Hello, Steven.
 
 [01:44:36] Steven Jacobson:  
-Hi. Pleasure to talk to you.
+Hi.
 
 [01:44:37] Caller 3 (John):  
-This is John in Minneapolis.
+Pleasure to talk to you. This is John in Minneapolis.
 
 [01:44:38] Art Bell:  
 Hi, John.

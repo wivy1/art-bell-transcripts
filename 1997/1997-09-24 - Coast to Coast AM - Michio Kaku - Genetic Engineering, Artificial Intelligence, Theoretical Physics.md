@@ -350,7 +350,13 @@ No, it's not. The reason why it's going to level off is that as more as people g
 Right.
 
 [00:33:57] Michio Kaku:  
-So as nations become developed, that's when they automatically limit their population. That's happened to every country so far. All of Europe, Japan has already seen it. The population is going backwards. In fact, China is now seeing it as peasants become more middle class, and so the population will probably rise and double and then seal off at around 11 billion or so. Okay. And of course, that's going to put a tremendous strain on resources. So we have to have genetic engineering to give us better crops and so on and so forth. And we're going to have to be very careful because you know pesticides could get out of control. So it is going to be a strain on the world. And by then, we'll hopefully have computers that we can communicate with, and hopefully have a shutoff mechanism so that they don't get out of control and carry out commands that are not good for us.
+So as nations become developed, that's when they automatically limit their population. That's happened to every country so far. All of Europe, Japan has already seen it. The population is going backwards. In fact, China is now seeing it as peasants become more middle class, and so the population will probably rise and double and then seal off at around 11 billion or so. Okay. And of course, that's going to put a tremendous strain on resources.
+
+[00:34:23] Art Bell:  
+Mm-hmm.
+
+[00:34:23] Michio Kaku:  
+So we have to have genetic engineering to give us better crops and so on and so forth. And we're going to have to be very careful because you know pesticides could get out of control. So it is going to be a strain on the world. And by then, we'll hopefully have computers that we can communicate with, and hopefully have a shutoff mechanism so that they don't get out of control and carry out commands that are not good for us.
 
 [00:34:49] Art Bell:  
 As in fewer people now,
@@ -2156,7 +2162,13 @@ I believe we've got somebody from Mexico. Let's see if we do. Hello, first-time 
 In Puebla, near the Popocatépetl volcano.
 
 [02:51:27] Art Bell:  
-In Mexico. Yes. How's the volcano down there?
+In Mexico.
+
+[02:51:28] Caller 9:  
+Yes.
+
+[02:51:29] Art Bell:  
+How's the volcano down there?
 
 [02:51:30] Caller 9:  
 It's calmed down completely.
@@ -2219,7 +2231,13 @@ Other than that, right?
 Other than New York City or Los Angeles disappearing suddenly?
 
 [02:55:52] Michio Kaku:  
-That's right. Other than that, no problem. That's right. So I told him that maybe it's not such a good idea to bake a black hole in your basement. Oh, but the calculations are doable. I went over them myself, right? And there it is. It's conceivable that again, for a type two civilization that can manipulate stellar energies, they can cook a small black hole in a lab. So with a very small event horizon, the event horizon perhaps only maybe 10 feet across, and open up the looking glass.
+That's right.
+
+[02:55:53] Art Bell:  
+Other than that, no problem.
+
+[02:55:54] Michio Kaku:  
+That's right. So I told him that maybe it's not such a good idea to bake a black hole in your basement. Oh, but the calculations are doable. I went over them myself, right? And there it is. It's conceivable that again, for a type two civilization that can manipulate stellar energies, they can cook a small black hole in a lab. So with a very small event horizon, the event horizon perhaps only maybe 10 feet across, and open up the looking glass.
 
 [02:56:19] Art Bell:  
 We're really going to have an interesting future, aren't we?

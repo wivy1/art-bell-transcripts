@@ -261,7 +261,7 @@ Oh hi, Art.
 Yes, we don't have screeners. You just -
 
 [00:36:36] Caller 5:  
-Okay.
+Okay. Thanks.
 
 [00:36:36] Art Bell:  
 Boom on the air.
@@ -822,7 +822,13 @@ But I believe this. I mean it all varies by location, and this goes back to what
 You're probably in a prison or a graveyard, or maybe tonight, like we're going to be in a mental hospital after a while. Because, why? Why? Why these places of, oh, I don't know, pain and disturbance? In the case of a mental hospital, why?
 
 [01:12:33] Brendan Cook:  
-Well, the theory on this is ghosts are caused by emotion or severe distress, which technically I guess is emotion. Okay. And when you look at the case of like a prison, I mean, these people, especially people that have been in there for you know 40, 50 years, this is all they know, and they have become in a way almost insane. And I mean, they just they get so used to this habit of doing the same thing over and over and over again that they end up passing on. They don't know anything else, and that's what they continue doing. And then if you go to say a cemetery, I mean, how much emotion is actually involved in the cemetery? I mean, with people coming to mourn people that have passed or to remember people that have passed.
+Well, the theory on this is ghosts are caused by emotion or severe distress, which, which technically I guess is emotion.
+
+[01:12:44] Art Bell:  
+Okay.
+
+[01:12:44] Brendan Cook:  
+And when you look at the case of like a prison, I mean, these people, especially people that have been in there for you know 40, 50 years, this is all they know, and they have become in a way almost insane. And I mean, they just they get so used to this habit of doing the same thing over and over and over again that they end up passing on. They don't know anything else, and that's what they continue doing. And then if you go to say a cemetery, I mean, how much emotion is actually involved in the cemetery? I mean, with people coming to mourn people that have passed or to remember people that have passed.
 
 [01:13:24] Art Bell:  
 True. True. True.
@@ -1329,7 +1335,16 @@ Ooh, I don't know what that is. I don't know what's being said. Clearly, it's a 
 See, in Ireland, where they have the euros, it was less expensive.
 
 [01:38:23] Art Bell:  
-You know, you want my shot at what was being said? What's that? I thought, I thought the voice might have said, "I seek delirium." Now, see, that's the brain going to work. Now, my having said that, would you all listen one more time, please? Hold on, folks. I thought the voice said, "I seek delirium" or something like that. See if you hear that.
+You know, you want my shot at what was being said?
+
+[01:38:26] Barbara McBeath:  
+Yes.
+
+[01:38:26] Brendan Cook:  
+What's that?
+
+[01:38:27] Art Bell:  
+Um, I thought, I thought the voice might have said, "I seek delirium." Now, see, that's the brain going to work. Now, my having said that, would you all listen one more time, please? Hold on, folks. I thought the voice said, "I seek delirium" or something like that. See if you hear that.
 
 [01:38:46] Jenny Nielsen (recording):  
 See, in Ireland, where they have the euros, it was less expensive.
@@ -1608,7 +1623,7 @@ Really?
 There was absolutely no water in this building. The water, I mean, this building hasn't had water for over 20 years. I mean, it doesn't have water running to it. Period.
 
 [01:58:01] Art Bell:  
-All right, let's let everybody decide for themselves. Here it Can't breathe. Can't breathe. God. All right. I want to go over exactly what they just heard. I've got the transcription here, and it says, "Rough translation: Kid: 'Help me! Can't breathe. I couldn't breathe.' Deep man's voice: 'Murder.' Kid: 'I can't breathe.' Very low man's voice: 'I couldn't breathe.' Kid's voice continues, not sure what's being said. Woman's voice: 'I couldn't breathe.'" Just after this, you begin hearing the water thrashing sounds for around 15 or 20 seconds, followed by a big thud. I heard that, and then silence again. Now, again, folks, this was recorded in a completely empty room, so there should have been nothing at all. Of course, they broke down the voices. What I'm going to do is I'm going to replay this, but I'm not going to play the bit at the end where they just repeat the voices again and again. You will hear again this, and it's pretty hard to hear in the beginning. But boy, when that water starts, so I'm going to play the first part only again. Here we go. You have never, ever had anything like this, and brought us anything like this ever in the past, have you?
+All right, let's let everybody decide for themselves. Here it is. Can't breathe. Can't breathe. God. All right. I want to go over exactly what they just heard. I've got the transcription here, and it says, "Rough translation: Kid: 'Help me! Can't breathe. I couldn't breathe.' Deep man's voice: 'Murder.' Kid: 'I can't breathe.' Very low man's voice: 'I couldn't breathe.' Kid's voice continues, not sure what's being said. Woman's voice: 'I couldn't breathe.'" Just after this, you begin hearing the water thrashing sounds for around 15 or 20 seconds, followed by a big thud. I heard that, and then silence again. Now, again, folks, this was recorded in a completely empty room, so there should have been nothing at all. Of course, they broke down the voices. What I'm going to do is I'm going to replay this, but I'm not going to play the bit at the end where they just repeat the voices again and again. You will hear again this, and it's pretty hard to hear in the beginning. But boy, when that water starts, so I'm going to play the first part only again. Here we go. You have never, ever had anything like this, and brought us anything like this ever in the past, have you?
 
 [02:02:14] Barbara McBeath:  
 We have never heard anything like this that we've recorded. I mean, this or anybody else that's recorded anything like this.
@@ -1805,13 +1820,13 @@ And directly after me saying this, you hear a man. It actually, it almost sounds
 [02:16:01] Art Bell:  
 Oh, brother. Okay, here we go.
 
-[02:16:05] Brendan Cook:  
-Now what we're going to do is we're going to feed it straight into the sound card. Yeah, I mean, in essence, what you're doing, you're just cutting out the middleman. So, I mean, it's going straight in, and then we can take it straight back out. What?
+[02:16:05] Brendan Cook (recording):  
+No, what we're going to do is we're going to feed it straight into the sound card. Yeah, I mean, in essence, what you're doing, you're just cutting out the middleman. So, I mean, it's going straight in, and then we can take it straight back out. What?
 
 [02:16:37] Art Bell:  
 That's there's a strange kind of hitch in that voice before the word won't, but again it's saying for the love of God why won't they die? Brendan's voice is quite clear, clearly understood, and here it is one more time. Listen very carefully.
 
-[02:16:53] Brendan Cook:  
+[02:16:53] Brendan Cook (recording):  
 No, what we're going to do is we're going to feed it straight into the sound card. Yeah, I mean in essence what you're doing you're just cutting out the middleman. So I mean it's going straight in, and then we can take it straight back out. Wow.
 
 [02:17:25] Art Bell:  

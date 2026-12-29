@@ -1231,7 +1231,13 @@ Hello there. Is this Shawn?
 Shawn Atlanti.
 
 [01:42:38] Art Bell:  
-Shawn Atlanti. Shawn Atlanti. You are a member of MUFON, which is a Mutual UFO Network, right?
+Shawn Atlanti. Shawn Atlanti.
+
+[01:42:40] Shawn Atlanti:  
+Right.
+
+[01:42:40] Art Bell:  
+You are a member of MUFON, which is a Mutual UFO Network, right?
 
 [01:42:46] Shawn Atlanti:  
 That's correct. I'm also a MUFON field investigator and a certified hypnotherapist who regresses people that have abduction experiences or contact experiences.
@@ -2827,10 +2833,10 @@ They said that Robert and I were living high on the hog outside of London, laugh
 Oh really?
 
 [03:07:27] Robert Raith:  
-Absolutely absurd.
+Absolutely absurd. So basically-
 
-[03:07:28] Art Bell:  
-So actually, you've been on the run, and a lucrative medical practice you had is all way gone, right?
+[03:07:29] Art Bell:  
+Actually, you've been on the run, and a lucrative medical practice you had is all way gone, right?
 
 [03:07:36] Jonathan Reed:  
 That's for sure. Now I have since regained some of my credentials, and I have been asked to teach this fall in Japan at a university.

@@ -14,10 +14,16 @@ So, hams have always been first, and they're first again. There's something new 
 Both of these demonstrations, just for clarity, are me, my voice, recorded by the same station, who's located about 900 miles away from me in Salem, Oregon. Ben recorded this. The first is standard, old-fashioned single-sideband at 2.4 kilohertz, and frankly, it sounds a little tinny, a little Donald Duckish, right? But then the second one you're going to hear is this new ESSB, which, oh, granted, takes up a tiny bit more bandwidth, not much, a little. But it sounds so much better. In fact, so much better it may induce some people to want to get into ham radio. Listen to the difference. Here's again, this is recorded 900 miles away. My voice. Here it is, the way it usually is broadcast.
 
 [00:05:18] Art Bell (recording):  
-All right, this is W6OBB in Pahrump, Nevada, with a brief recording at standard bandwidth of 2.4. Hello, test one two three four. Once again, this is a recording at a standard bandwidth generally used.
+All right, this is W6OBB in Pahrump, Nevada, with a brief recording at standard bandwidth of 2.4. Hello, test one two three four. Once again, this is a recording at a standard bandwidth generally used at 2.4. Hello, test one two three four.
 
 [00:05:32] Art Bell:  
-I think you get the idea, right? Skinny W6OBB. All right, here now is the way it can sound.
+I think you get the idea, right? Tinny.
+
+[00:05:35] Art Bell (recording):  
+W6OBB, Pahrump-
+
+[00:05:37] Art Bell:  
+All right, here now is the way it can sound.
 
 [00:05:42] Art Bell (recording):  
 Good evening, this is W6 Oscar Bravo Bravo, located in Pahrump, Nevada, where it is a beautiful evening at about 65 degrees right now on a Saturday night. Absolutely wonderful, and I'm giving you a demonstration of what audio at 3.6 sounds like. So there you have it, from Pahrump, Nevada. I'm Art Bell, W6OBB.
@@ -941,8 +947,8 @@ So that it's a really good experience. In telecommunications, they throw away th
 [01:26:49] Art Bell:  
 Oh, you're so correct.
 
-[01:26:50] Peter Cochrane:  
-More money.
+[01:26:49] Peter Cochrane:  
+To gain more money.
 
 [01:26:51] Art Bell:  
 Peter. You're so correct. We're at the top of the hour. You hear that? In telecommunications, they throw away the quality, throw away the bandwidth, and that that relates to what I was talking about in the first hour. It all relates to bandwidth. Good morning, everybody. In the middle of the night, which is where we do biz. I'm Art Bell with Peter Cochrane in Great Britain. Don't touch that dial.
@@ -1769,10 +1775,10 @@ All right, there you are. We're way out of time. We're out of time, Peter. Your 
 Indeed, it is.
 
 [02:54:05] Art Bell:  
-Probably-
+Probably from some-
 
 [02:54:05] Peter Cochrane:  
-If the callers want any more data on me and all of this, I've written up on `cochrane.org.uk`.
+And if the callers want any more data on me and all of this, I've written up on `cochrane.org.uk`.
 
 [02:54:12] Art Bell:  
 `cochrane.org.uk`, is that right?

@@ -77,7 +77,13 @@ And the isotopic ratio is anomalous for silicon. Now silicon just it can be manu
 Could it be?
 
 [00:15:50] Paul Davids:  
-But wait. But here's the key. Here's the clincher. These other elements were trace elements. These four elements that were mentioned: zinc, nickel, silver, and germanium. Right. And they were present in parts per billion. Parts per billion are. Now we're talking about you know, a few atoms here, a few atoms there. We're talking about the finest,
+But wait. But here's the key. Here's the clincher. These other elements were trace elements. These four elements that were mentioned: zinc, nickel, silver, and germanium.
+
+[00:16:01] Art Bell:  
+Right.
+
+[00:16:02] Paul Davids:  
+And they were present in parts per billion. Parts per billion, Art. Now we're talking about you know, a few atoms here, a few atoms there. We're talking about the finest,
 
 [00:16:14] Art Bell:  
 Sure,
@@ -437,7 +443,13 @@ You know the nice Chinese proverb, and it says it is difficult to prophesy, espe
 All right. Now, what about Ray Santilli himself? I interviewed Ray from England long, you know, as the news was breaking, and he admitted to me on the phone. He said, "Sure, I'm, you know, I'm a film person, and I want to make money." And he said that straight out. And I presume he said the same thing to you.
 
 [00:56:46] Michael Hesemann:  
-So he did. And I said, Ray, I mean, look, you can make more money if the thing is verified. So please cooperate with me. If you don't cooperate with me, it's up to you. But you know, it's good for you too. Of course, I never got anything from him. I don't want a percentage. I didn't, you know, I didn't want anything from him. Of course not. I want to know the truth. But he finally realized that a careful, let me say, nearly scientific investigation of the circumstances of the film is also in his interest. And you know, those in the UFO community who didn't do research, who published papers full of mistakes and half truths and allegations and whatever.
+So he did. And I said, Ray, I mean, look, you can make more money if the thing is verified. So please cooperate with me. If you don't cooperate with me, it's up to you. But you know, it's good for you too. Of course, I never got anything from him. I don't want a percentage. I didn't, you know, I didn't want anything from him.
+
+[00:57:05] Art Bell:  
+Mm-hmm.
+
+[00:57:05] Michael Hesemann:  
+Of course not. I want to know the truth. But he finally realized that a careful, let me say, nearly scientific investigation of the circumstances of the film is also in his interest. And you know, those in the UFO community who didn't do research, who published papers full of mistakes and half truths and allegations and whatever.
 
 [00:57:34] Art Bell:  
 Well, can you tell me whether any of the actual film has been examined? I know they gave a piece of the leader of the film to somebody who analyzed it and said, well, yes, you know, this came from the 1940s.
@@ -1667,10 +1679,22 @@ Everything else unwinds.
 And so you're looking at a spider web of deception, where they've gotten in deeper and deeper, and now it's literally the point of no return. They can't go back. Those that have been fooling us cannot become honest because they simply have passed the point of no return.
 
 [02:30:37] Art Bell:  
-All right, Wildcard Line, you're on the air with Richard C. Hoagland. Hi.
+All right, Wildcard Line, you're on the air with Richard Hoagland. Hi.
 
 [02:30:40] Caller 3:  
-Yes, hi. I agree with you, Richard C. Hoagland, 100% for this reason: I don't think you're really paying as much attention as you should to the deaths. Now it seemed that that happened in England, that they had a real weird stretch of murders of high what physicists in their science project. Back in the 1980s. Right. And these deaths, if you stop and think about it, why would they happen unless they were going to cover up something? And I think that just as this major was it Major Danes can stand right there in front of you and lie, and the majority of people believe him. Let's face it.
+Yes, hi. I agree with you, Richard Hoagland, 100% for this reason: I don't think you're really paying as much attention as you should to the deaths. Now it seemed that that happened in England, that they had a real weird stretch of murders of high what physicists in their science project.
+
+[02:31:01] Richard C. Hoagland:  
+Back in the 1980s.
+
+[02:31:02] Caller 3:  
+Right.
+
+[02:31:03] Art Bell:  
+Yep.
+
+[02:31:03] Caller 3:  
+And these deaths, if you stop and think about it, why would they happen unless they were going to cover up something? And I think that just as this major was it Major Danes can stand right there in front of you and lie, and the majority of people believe him. Let's face it.
 
 [02:31:20] Art Bell:  
 Well, ma'am.

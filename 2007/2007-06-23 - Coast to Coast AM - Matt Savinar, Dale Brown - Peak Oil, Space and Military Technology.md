@@ -320,7 +320,10 @@ Well, yeah. Our leaders are telling us that we're in a global war that's going t
 No, I didn't think it was. Every president since I've been alive has said, for example, Matt, that they would use if they had to nuclear weapons to make damn sure that the Straits of Hormuz, through which the oil moves a lot of it, stay open. So if anybody tries to close that, we're going to be at war with them. That would be an act of war against the U.S.
 
 [00:34:44] Matt Savinar:  
-Yeah, that's Carter stated that explicitly back in the '70s, and it's still true.
+Yeah, that's Carter stated that explicitly back in the '70s.
+
+[00:34:47] Art Bell:  
+Mm-hmm. And it's still true.
 
 [00:34:49] Matt Savinar:  
 And yeah, and so and I'm sure previous presidents had stated it more or less too. I just don't recall. But yeah, there is going to be more war. That's what the future that we're looking at. And you know, I mean, I don't know what to tell you other than that. Yes, there is going to be a lot more war.
@@ -617,10 +620,13 @@ I have years ago. I visited Turkey. I visited Israel. It was. It's a when you vi
 I have.
 
 [00:58:39] Dale Brown:  
-It's a that when you realize you realize. I looked at from the eyes of an ex Air Force officer, the defense of Israel. When you could be on the upper upper floor of the Hyatt in Tel Aviv, and you can see the enemy, you can see the Mediterranean Sea, and you can see the West Bank from the upper floor of a hotel. You realize how absolutely indefensible that that nation is when you stand at the Capitol and you realize an aircraft with a nuclear bomb on it can fly within radar coverage to your location in five or six seconds, that's just mind boggling.
+It's a that when you realize you realize. I looked at from the eyes of an ex Air Force officer, the defense of Israel. When you could be on the upper upper floor of the Hyatt in Tel Aviv, and you can see the enemy, you can see the Mediterranean Sea, and you can see the West Bank from the upper floor of a hotel. You realize how absolutely indefensible that that nation is when you stand at the Capitol and you realize an aircraft with a nuclear bomb on it can fly within radar coverage to your location in five or six seconds, that's just mind boggling. We don't-
 
 [00:59:29] Art Bell:  
-That's right. And and and also in the United States.
+That's right. And and and also-
+
+[00:59:30] Dale Brown:  
+We have no conception of that in the United States.
 
 [00:59:32] Art Bell:  
 And also, when you walk on the streets of just about any Israeli town or city, almost everybody is armed. Everybody's carrying submachine guns around. It's unbelievable. But when you look at what you just said about the stated goal of Iran, it's not so unbelievable.
@@ -1043,7 +1049,7 @@ Hello, Mr. Brown. You said that you said that Iraq is the center of our strategy
 Well, I disagree with the million. with the million people first of all, but but but
 
 [02:29:18] Caller 4 (Will):  
-Let injuries.
+Killed or injured.
 
 [02:29:19] Dale Brown:  
 Yeah, first of all, first of all, we were in conflict with Iraq. Conflict. I mean, Saddam Hussein was a sworn enemy of the United States.

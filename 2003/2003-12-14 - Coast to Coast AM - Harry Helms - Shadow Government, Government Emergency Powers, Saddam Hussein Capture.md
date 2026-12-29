@@ -1625,7 +1625,7 @@ Yes, indeed. As I note in my book, in the '90s, the U.S. military began conducti
 Boy, that's a sobering statistic. That was how at what percentage again, please?
 
 [01:51:01] Harry Helms:  
-The exact percentage would be that 26.34% would be willing to fire upon civilians if so ordered by their superiors, and this was done in a 1994 study by Lieutenant Commander Ernest Cunningham for a degree, a master's degree. He was working on at the Naval-
+The exact percentage would be that 26.34% would be willing to fire upon civilians if so ordered by their superiors, and this was done in a 1994 study by Lieutenant Commander Ernest Cunningham for a degree, a master's degree he was working on at the Naval Postgraduate School.
 
 [01:51:23] Art Bell:  
 Yeah, I remember. I remember the big controversy about all of that. But here I go. I'm going to play devil's advocate again. If 20 some odd percent would shoot fellow Americans, that means 70 some odd percent wouldn't.
@@ -1673,7 +1673,7 @@ I find it comforting, but then on the other hand, President Roosevelt's Executiv
 And held.
 
 [01:54:36] Harry Helms:  
-Both times it was upheld. So a future president could insert as though Japanese Americans could have Black Americans, Hispanic Americans, Americans who voted for the other candidate in the last election, and do the same thing, and it's already been pre-approved by the U.S. Supreme Court.
+Both times it was upheld. So a future president could insert, instead of Japanese Americans, could have Black Americans, Hispanic Americans, Americans who voted for the other candidate in the last election, and do the same thing, and it's already been pre-approved by the U.S. Supreme Court.
 
 [01:54:57] Art Bell:  
 Huh. Okay. Wildcard line, you're on the air with Harry Helms. Hello.
@@ -1943,7 +1943,7 @@ Could that be? Says the devil, because there has to be something that radical in
 I always find it interesting that whenever we talk in terms of national security dangers, it seems almost as if the Bill of Rights is the greatest threat to Americans, rather than say foreign terrorists or foreign military powers. That does not affect, let's say, the operational capabilities of say Al Qaeda or say China. It does, however, go right to the heart of the freedoms and rights that make us a unique nation.
 
 [02:07:25] Art Bell:  
-Well, it sure is hard to be legal and constitutional when the other side can do any damn thing they want. But I understand what you're saying, Harry.
+Well, it sure is hard to be legal and constitutional when the other side can do any damn thing they want. But I understand what you're saying, Harry. Whew. Since I've played this or thought about the words.
 
 [02:07:51] Art Bell:  
 Better would be good. This is Coast to Coast AM, cruising through the nighttime with Harry Helms. I'm Art Bell. Good morning.
