@@ -1298,10 +1298,16 @@ Well, okay. The situation you described, of course, was a wife, but I mean, the 
 Now, the only firsthand reports or experience I've had in this direction is with has always been between people who know one another.
 
 [02:37:27] Art Bell:  
-Gotcha. Well. Okay. All right.
+Got...
+
+[02:37:27] Russell Targ:  
+Well.
+
+[02:37:28] Art Bell:  
+Gotcha. Okay. All right. Well, maybe there's...
 
 [02:37:30] Russell Targ:  
-Well, maybe I don't think you can psychically pop in on a movie star and have psychic sex with him or her.
+I don't think you can psychically pop in on a movie star and have psychic sex with him or her.
 
 [02:37:36] Art Bell:  
 That's a good thing. First-time caller line. You're on the air with Russell Targ. Hello.

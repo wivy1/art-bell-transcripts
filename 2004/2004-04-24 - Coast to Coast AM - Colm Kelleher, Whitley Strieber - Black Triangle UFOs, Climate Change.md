@@ -862,7 +862,7 @@ Well. We can also yeah. We can probably we'll be pretty comfortable making that 
 Now wait a minute. This object dropped off a UFO. Could you clarify that a little? What do you mean?
 
 [01:56:09] Colm Kelleher:  
-Well, according to two eyewitnesses who were in a car, this they had a relatively close encounter with this craft, and as it was leaving, they noticed something dropping
+Well, according to two eyewitnesses who were in a car, this- they saw- they had a relatively close encounter with this craft, and as it was leaving, they noticed something dropping
 
 [01:56:26] Art Bell:  
 From it.
@@ -1066,7 +1066,7 @@ We looked at quite a few cattle mutilations in northern New Mexico. Now Clovis, 
 He said yes. He said '74 and particularly '75.
 
 [02:18:25] Colm Kelleher:  
-'74 and '75. We know in the area up around Dulce, New Mexico, which is around Highway 84, there were dozens of cattle mutilations around that same time. Well, a few years later, actually, was more like 1978, 1979, but it's still in roughly the same period. They were investigated by a highway patrol officer there called Gabe Valdez, and Gabe Valdez worked as an investigator for NIDS for several years. We NIDS as an organization investigated several cases in New Mexico of cattle mutilations, primarily around Taos, New Mexico, Dulce, and the northern part. But we have not looked at the southern part. I'm interested in the southern part because we did not have any data about cattle mutilations in that area.
+'74 and '75. We know in the area up around Dulce, New Mexico, which is around Highway 84, there were dozens of cattle mutilations around that same time. Well, a few years later, actually, was more like 1978, 1979, but it's still in roughly the same period. They were investigated by a highway patrol officer there called Gabe Valdez, and Gabe Valdez worked as an investigator for NIDS for several years. We NIDS as an organization investigated several cases in New Mexico of cattle mutilations, primarily around Taos, New Mexico, Dulce, and on the northern part. But we have not looked at the southern part. I'm interested in the southern part because we did not have any data about cattle mutilations in that area.
 
 [02:19:24] Art Bell:  
 Okay. While we're on the subject of New Mexico, there was a recent article. Again. This has been a recurring theme for years and years and years about this doggone hum and noise that appears to come from under the ground, literally to the degree where it keeps people awake in parts of New Mexico and elsewhere. I might add, something going on underground, some vibration, some hum. Has NIDS ever gone to look at that?

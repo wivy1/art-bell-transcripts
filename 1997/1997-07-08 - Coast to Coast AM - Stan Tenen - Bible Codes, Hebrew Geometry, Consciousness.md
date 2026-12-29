@@ -635,7 +635,13 @@ So you tell me.
 Maybe we'll do it tonight.
 
 [01:28:45] Art Bell:  
-Yeah, maybe we'll do it. It says the Great Pyramid has been called the Bible in stone. This is something you sent me. So set it up.
+Yeah, maybe we'll do it. It says the Great Pyramid has been called the Bible in stone. This is something you sent me.
+
+[01:28:52] Stan Tenen:  
+Mm-hmm.
+
+[01:28:53] Art Bell:  
+So set it up.
 
 [01:28:54] Stan Tenen:  
 Well, first let's back up a little and give a little context here. We were talking before about safe and dangerous and all of that.
@@ -1349,7 +1355,19 @@ Yes, I didn't start with any interest in the Kabbalah. I've never even heard the
 Okay, I believe there's a passage that says that Moses knew the ways of God, but Israel saw the acts. In other words, like Moses knew how to do it, and Israel just saw it done.
 
 [02:39:02] Stan Tenen:  
-There's some truth to that. The context of the situation at Mount Sinai is that the Moses and the people were in a state of synesthesia, where it's actually said that they heard the images and saw the sounds, and that's indicative of a psychological state of meditation. And people have reported that in various different spiritual experiences in a wide range of traditions.
+There's some truth to that. The context of the situation at Mount Sinai is that the Moses and the people were in a state of synesthesia, where it's actually said that they heard the images and saw the sounds,
+
+[02:39:21] Caller 7 (John):  
+Okay.
+
+[02:39:21] Stan Tenen:  
+and that's indicative of a psychological state of meditation.
+
+[02:39:26] Caller 7 (John):  
+Right.
+
+[02:39:26] Stan Tenen:  
+And people have reported that in various different spiritual experiences in a wide range of traditions.
 
 [02:39:33] Caller 7 (John):  
 Right, I've had many experiences and done meditation for 25 years.

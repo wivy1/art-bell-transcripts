@@ -533,7 +533,7 @@ I don't know if they're coded to individual devices to avoid crosstalk. You have
 Yeah. Oh, that makes absolute sense. This device does not perhaps have as much application in men, or do men just not have as much of a problem in this area? 30% of women over thirty don't orgasm or never do. Then what about men? Are there any stats about men?
 
 [00:37:12] T. Stuart Meloy:  
-I don't know. I guess the you know you'd be looking at things like ejaculatory incontinence that sort of thing. Frankly, I don't know the statistics on that from the anecdotes in my field. It is effective in men. I personally have never observed it in a man. So, you know, other than just saying I've heard other people tell me yes, it works in men. That's the best I can do.
+I don't know. I guess the you know you'd be looking at things like ejaculatory incompetence, that sort of thing. Frankly, I don't know the statistics on that from the anecdotes in my field. It is effective in men. I personally have never observed it in a man. So, you know, other than just saying I've heard other people tell me yes, it works in men. That's the best I can do.
 
 [00:37:43] Art Bell:  
 That okay. Well, most guys would probably say I don't need it anyway. That's fine.

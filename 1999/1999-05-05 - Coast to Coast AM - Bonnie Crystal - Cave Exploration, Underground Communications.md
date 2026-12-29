@@ -2212,13 +2212,22 @@ The China Syndrome you're talking about, right? If a nuclear reactor melts down,
 Well, what are the connecting points of the caves that are below the earth? If they are caves, how could there be a possibility of a meltdown all the way to China?
 
 [02:32:26] Art Bell:  
-That's sort of a euphemism.
+Hmm.
 
 [02:32:26] Caller 8 (Ed):  
 I'll let you answer that.
 
+[02:32:26] Bonnie Crystal:  
+Well, that's sort of a euphemism.
+
 [02:32:28] Art Bell:  
-All right. In a lot of ways, that's an interesting question. Of course, we've talked about, you know, the scientists tell us the atomic scientists that there could be a nuclear reactor that would melt down, and then potentially that would keep literally going right on through the earth. Could that- or is that science fiction?
+All right. All right.
+
+[02:32:29] Caller 8 (Ed):  
+Thank you.
+
+[02:32:29] Art Bell:  
+In a lot of ways, that's an interesting question. Of course, we've talked about, you know, the scientists tell us the atomic scientists that there could be a nuclear reactor that would melt down, and then potentially that would keep literally going right on through the earth. Could that- or is that science fiction?
 
 [02:32:50] Bonnie Crystal:  
 It's actually fiction. It's science fiction and it's kind of sensationalism, but it can melt down quite a ways. But it wouldn't go down to the center of the earth, and there would be something to stop it. I mean, it's not that that powerful, but there are vents that volcanoes are occurring. That is the molten rock from the center of the earth that comes up through crevices in the earth, places where you have active volcanoes, and that molten rock at 2,000, 5,000 degrees, is flowing out through these fissures, and there is a certain area. If you dig deep enough anywhere on the earth, you will get to this molten rock, the magma, or what people call brimstone.

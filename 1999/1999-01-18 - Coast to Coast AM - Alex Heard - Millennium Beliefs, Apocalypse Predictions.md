@@ -652,7 +652,13 @@ To preserve the brain after death. I interviewed. Do you know who Dr. White is?
 Oh yeah.
 
 [00:31:41] Art Bell:  
-You do. I interviewed Dr. White, who kept monkey brains alive. Are you aware of those?
+You do?
+
+[00:31:42] Alex Heard:  
+Mm-hmm.
+
+[00:31:43] Art Bell:  
+I interviewed Dr. White, who kept monkey brains alive. Are you aware of those?
 
 [00:31:49] Alex Heard:  
 Oh yeah, I had that. That chapter about the immortality seekers is intercut with a time I spent with a fascinating man who calls himself Chet Fleming.

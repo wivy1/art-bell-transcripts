@@ -1260,7 +1260,7 @@ They looked at me in terror and just never said a word and left. I thought you m
 I did.
 
 [01:34:25] Caller 11 (Jeremy):  
-Well, unfortunately didn't make it through last night, but I wish to wish you and every other American veteran. thank you.
+Well, unfortunately didn't get to make it through last night, but I wish to wish you and every other American veteran. thank you.
 
 [01:34:31] Art Bell:  
 Thank you.
@@ -2116,10 +2116,10 @@ Yes, sir.
 Okay, and this goes back to the '60s, but it is in reference to UFOs, not not Art's Parts.
 
 [02:13:28] Art Bell:  
-Well, there may not be a discernible difference. We'll find out. I'm
+Well, there may not be a discernible difference. We'll find out. Thank you.
 
 [02:13:31] Caller 26 (Bruce):  
-Beginning to think and try to read between the lines.
+I'm beginning to think and try to read between the lines.
 
 Maybe I'm wrong, but a lifting body or lifting device does a lot of things.
 

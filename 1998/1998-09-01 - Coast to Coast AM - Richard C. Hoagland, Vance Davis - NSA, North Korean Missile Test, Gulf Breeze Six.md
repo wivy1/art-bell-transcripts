@@ -1630,7 +1630,13 @@ Yes.
 And with things going on in Russia, in Bin Laden and Qaddafi being involved with the information we have, I would like to put out that I hope his security team is really, really checking everything out over there because it is my perception that something has been set up to occur.
 
 [01:26:07] Art Bell:  
-Well, I don't think he should have gone over there in the first place. I fully agree. It's a mission from hell, as far as I'm concerned. The summit from hell. There's absolutely nothing they can do over there about anything. No, they're both presidents. It may not even be presidents very much longer, and they're both in very much danger. Yeah, well, that may be.
+Well, I don't think he should have gone over there in the first place.
+
+[01:26:09] Vance Davis:  
+I totally agree, but he did anyway.
+
+[01:26:09] Art Bell:  
+It's a mission from hell, as far as I'm concerned. The summit from hell. There's absolutely nothing they can do over there about anything. No, they're both presidents. It may not even be presidents very much longer, and they're both in very much danger. Yeah, well, that may be.
 
 [01:26:23] Richard C. Hoagland:  
 All right, let me say something.

@@ -679,7 +679,13 @@ What percentage of Americans do you think now would accept a mandatory identific
 Unfortunately, I think the percentage is probably around 60%, I'd say, and climbing as things intensify. And I think that you know what we've seen in the last you know few months might seem like you know positive movement in terms of containing the threat, but in actuality, I think it's maybe an expression, a little bit of frustration, because the threat is much different than any threat we've had before. And quite frankly, I don't think we've done a lot to solve the real problem underlying all of this, which is a type of mindset, a type of anti-Americanism that springs from all kinds of faltered policies of the past, and for a lot of other reasons. But the fact is, you know, we're facing a very different kind of warfare environment, one that many have been concerned about for, you know, for the better part of a decade in terms of military planners, at least from what we've seen.
 
 [00:51:22] Art Bell:  
-You and I have talked many times about HAARP, right? Which is the an acronym which stands for
+You and I have talked many times about HAARP.
+
+[00:51:25] Nicholas J. Begich:  
+Right.
+
+[00:51:26] Art Bell:  
+Which is the- an acronym which stands for
 
 [00:51:30] Nicholas J. Begich:  
 The High Frequency Active Auroral Research Project, and this project is here based in Alaska. And we've been, of course, I think, in fact, you were the first major person on radio to take this story, you know, public. In fact, we did this same topic almost six years ago to this week, at least, that we first went on the air on that very subject.

@@ -427,7 +427,19 @@ So we turn out all the lights. We're driving down this long dirt road towards th
 Ritual.
 
 [00:34:28] Caller 4 (Chris):  
-Yes. I saw a movie called "Race with the Devil" with Peter Fonda and Warren Oates several years before this, and that movie came to mind. I looked at these people just in time to see two of them turn towards us and start running at us in a not an aggressive manner, but like a like we didn't have any business in their little ritual.
+Yes. I saw a movie called "Race with the Devil" with Peter Fonda and Warren Oates
+
+[00:34:35] Art Bell:  
+Yes.
+
+[00:34:35] Caller 4 (Chris):  
+Several years before this,
+
+[00:34:37] Art Bell:  
+Right.
+
+[00:34:37] Caller 4 (Chris):  
+And that movie came to mind. I looked at these people just in time to see two of them turn towards us and start running at us in a not an aggressive manner, but like a like we didn't have any business in their little ritual.
 
 [00:34:54] Art Bell:  
 Oh, I'm sure you didn't. It was on. This is on the U.S. side of the border, of course, right?
@@ -661,7 +673,13 @@ And the internal perimeter check not only included the inside pits, but also mak
 Right.
 
 [00:48:33] Caller 6 (Larry):  
-And part of the institution was handed over from the Department of Mental Health, and this one particular building, which was right across a service road from another old mental health building that had inmates in it, but the building in question did not. It was not inhabited, and down on the basement level there was a well. It's still there, an extremely heavy steel fire door, and there for about at least twice a week for about six weeks, we would find this door open.
+And part of the institution was handed over from the Department of Mental Health, and this one particular building, which was right across a service road from another old mental health building that had inmates in it,
+
+[00:48:54] Art Bell:  
+Mm-hmm.
+
+[00:48:55] Caller 6 (Larry):  
+But the building in question did not. It was not inhabited, and down on the basement level there was a well. It's still there, an extremely heavy steel fire door, and there for about at least twice a week for about six weeks, we would find this door open.
 
 [00:49:22] Art Bell:  
 The fire door.
@@ -1428,13 +1446,25 @@ Started really benign, with like whispering and just hearing noises. But a coupl
 Oh yes.
 
 [01:49:02] Caller 17 (Michael):  
-And someone had asked him, "Is there any danger with even talking about this stuff?" And he told you, he said, "Art." And I think you asked him the question. He said, "Art." He said, "Even talking about it now can be a problem."
+And someone had asked him, "Is there any danger with even talking about this stuff?"
+
+[01:49:09] Art Bell:  
+Mm-hmm.
+
+[01:49:09] Caller 17 (Michael):  
+And he told you, he said, "Art." And I think you asked him the question. He said, "Art." He said, "Even talking about it now can be a problem."
 
 [01:49:17] Art Bell:  
 That's right. Something you should be thinking about right now.
 
 [01:49:21] Caller 17 (Michael):  
-Well, and what happened? The words "no more" came out of his mouth when we heard this god awful racket in a closet, and our cat ran over to the closet. My wife jumped up from her computer, and we opened the door. And I it sounded if I could describe it to you, it sounded like a bird, a large bird thrashing in the closet.
+Well, and what happened? The words "no more" came out of his mouth when we heard this god awful racket in a closet,
+
+[01:49:33] Art Bell:  
+Uh-huh.
+
+[01:49:33] Caller 17 (Michael):  
+And our cat ran over to the closet. My wife jumped up from her computer, and we opened the door. And I it sounded if I could describe it to you, it sounded like a bird, a large bird thrashing in the closet.
 
 [01:49:46] Art Bell:  
 Oh.
@@ -1650,7 +1680,25 @@ Really? Well, I didn't know that when I took this job. I was an overnight DJ on 
 Okay, Deadwood.
 
 [02:08:42] Caller 20 (Darren):  
-The address, believe it or not, dead serious, was 666 Main Street, Deadwood, South Dakota. So we think it was a portal for ghosts because of the strange address in Deadwood, South Dakota, 666 Main Street. But everybody that worked at the radio station knew about a ghost named Doc Smiley. He was a dentist in the from the 1880s to the 1920s in Deadwood, and he had a dentist practice at the location of the radio station in the second floor, where the radio station was located. We were located right across from the Number Ten Saloon, where Wild Bill Hickok got shot and killed by Jack McCall, you know, in the 1800s. So there's a lot of history in that town. A lot of people met untimely deaths in Deadwood, South Dakota, and that's why I think there are a lot of ghosts in that town too. And one of them used to hang out at the radio station and do crazy things when, especially overnights. One of my
+The address, believe it or not, dead serious, was 666 Main Street, Deadwood, South Dakota. So we think it was a portal for ghosts because of the strange address in Deadwood, South Dakota, 666 Main Street. But everybody that worked at the radio station knew about a ghost named Doc Smiley. He was a dentist in the from the 1880s to the 1920s in Deadwood, and he had a dentist practice at the location of the radio station in the second floor, where the radio station was located. We were located right across from the Number Ten Saloon,
+
+[02:09:19] Art Bell:  
+Right.
+
+[02:09:19] Caller 20 (Darren):  
+Where Wild Bill Hickok got shot and killed by Jack McCall, you know, in the
+
+[02:09:22] Art Bell:  
+Wow.
+
+[02:09:22] Caller 20 (Darren):  
+1800s.
+
+[02:09:24] Art Bell:  
+Sure.
+
+[02:09:24] Caller 20 (Darren):  
+So there's a lot of history in that town. A lot of people met untimely deaths in Deadwood, South Dakota, and that's why I think there are a lot of ghosts in that town too. And one of them used to hang out at the radio station and do crazy things when, especially overnights. One of my
 
 [02:09:40] Art Bell:  
 Yeah, poor overnight guys. So you said there,
@@ -1896,7 +1944,13 @@ Yeah, the heart of the story. Okay. Well, anyway, there was a lot of figurative 
 Physical marks. That can happen in dreams, yeah.
 
 [02:32:10] Caller 25 (Craig):  
-Well, no, I exhibited them to people that saw them and thought, maybe I'll just scratch my leg. No, they there were handprints where I could not put them on my ankle. So, I mean, those were weird enough things. But and there was a lot of other things that tailed into this. But I guess the most amazing thing about this whole story was that I met this gal, and she was very spiritual. As a matter of fact, she was kind of a handler for this.
+Well, no, I exhibited them to people that saw them and thought, maybe I'll just scratch my leg. No, they there were handprints where I could not put them on my ankle.
+
+[02:32:22] Art Bell:  
+Mm-hmm.
+
+[02:32:23] Caller 25 (Craig):  
+So, I mean, those were weird enough things. But and there was a lot of other things that tailed into this. But I guess the most amazing thing about this whole story was that I met this gal, and she was very spiritual. As a matter of fact, she was kind of a handler for this.
 
 [02:32:39] Art Bell:  
 Okay, we're going to actually have to get to the heart of the story, the end of the story. I guess.

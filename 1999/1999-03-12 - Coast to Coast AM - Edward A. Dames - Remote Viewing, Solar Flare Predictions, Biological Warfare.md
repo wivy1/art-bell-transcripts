@@ -1313,7 +1313,7 @@ Okay, let's go. SETI, in terms of radio SETI, right? Turns out, has it backwards
 Yes.
 
 [01:33:00] Edward A. Dames:  
-In Mexico. Oh yes, turns out looks like this plasma ball that is flitting back and forth in this man's backyard. That happens to be a tool that that is essentially a window, an opening through time, space by another race in a distant world. That particular one is a culture of creatures that look like upright newts. Upright newts on a gas giant planet, a planet that we could not survive at, and yet the technology that they use to project this particular tool, this window, the explorer of the world, is the same as other worlds exploring their world. It's standardized. It's a technology that's very advanced. They can use it to peer into our world, to look around like you would, let's say, a laser endoscopy, where you stick a device in a car engine or inside a human being and look around for a tumor.
+In Mexico. Oh yes, turns out looks like this plasma ball that is flitting back and forth in this man's backyard. That happens to be a tool that that is essentially a window, an opening through time, space by another race in a distant world. That particular one is a culture of creatures that look like upright newts. Upright newts on a gas giant planet, a planet that we could not survive at, and yet the technology that they use to project this particular tool, this window, to explore other worlds, is the same as other worlds exploring their world. It's standardized. It's a technology that's very advanced. They can use it to peer into our world, to look around like you would, let's say, a laser endoscopy, where you stick a device in a car engine or inside a human being and look around for a tumor.
 
 [01:34:03] Art Bell:  
 Yes.

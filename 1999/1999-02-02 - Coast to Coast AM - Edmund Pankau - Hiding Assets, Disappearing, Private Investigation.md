@@ -3690,7 +3690,13 @@ Do you really think it's going to get down to poverty?
 I don't. I don't think it's going to get that bad. I really don't. But I think that we are going to suffer a real credit crunch, and we're going to lose a lot of that inflated value that we now have.
 
 [03:00:29] Art Bell:  
-Do you ever run guns? I'll let that serve as your answer.
+Do you ever run guns?
+
+[03:00:33] Edmund Pankau:  
+Not me.
+
+[03:00:33] Art Bell:  
+I'll let that serve as your answer.
 
 [03:00:35] Edmund Pankau:  
 Yeah.

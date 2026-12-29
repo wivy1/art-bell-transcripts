@@ -665,10 +665,10 @@ You know, and it's like, whoa. You know, we start. You know, because I'm really 
 As a skeptic, when your wife pulled up her blouse or whatever, and you saw a bite mark on her back, how'd you react to that?
 
 [00:38:45] Ken:  
-It was like, how in the hell did that get there? You know, I mean, I knew she didn't have it earlier, so it's kind of
+It was like, how in the hell did that get there? You know, I mean, I knew she didn't have it earlier, so it's kind of like...
 
 [00:38:56] Art Bell:  
-Like. In other words, at what point did your skepticism fall away? to, I suppose, terror.
+In other words, at what point did your skepticism fall away to, I suppose, terror?
 
 [00:39:03] Ken:  
 That would be the morning that I seen it.
@@ -782,10 +782,10 @@ Ken, hold on. We're at the top of the hour. Just stay right where you are. Oh, t
 Over the years, this has to be one of the best or worst, depending on your point view, I've ever heard. We'll get back to my sort of temporary guest. I guess that's how it's happening. Ken and Sherry with quite a story about a house in Oregon. Oh my, that house! Stay right where you are.
 
 [00:47:00] Art Bell:  
-Well, all right, Ken, we're down to the last week, the last straw, I suppose, in a way, huh? Last straw. The last
+Well, all right, Ken, we're down to the last week, the last straw, I suppose, in a way, huh? Last straw. The last week
 
 [00:47:08] Ken:  
-Couple of days there, anyway,
+Yeah, the last couple of days there, anyway,
 
 [00:47:10] Art Bell:  
 Was absolutely the last straw. All right, what happened?
@@ -908,10 +908,10 @@ God, Ken. So then what?
 So then what? Well, we go upstairs and we're talking, and it's like you know I'm trying to get a level head view of this thing you know and it's like oh my God you know I mean we there's you know we got to do something about this you know and she says we have to do something because somebody is going to get seriously injured or killed is what she says you know and it's like okay so we go to bed that night now the next morning is when this happens well actually right after that is when I got upset after we had this talk and I go that's it I go all right you whatever you are show yourself I'm tired of this we're going at it you know and I really got upset and I was walking through the house ranting raving that I wanted to see whatever it is show yourself now nothing you know so we go to bed, get up in the morning, take shower, go back into the bedroom. There, I got the stereo in the room's playing. Throw my sweats on and my slippers and t-shirt. You know, we're going to go downstairs and we hear this. You know, as I said last night, this thump, thump. I mean, heavy. I can go up and down the foot or the stairs. I weigh 180 pounds, and I don't even come close to making the sound that this thing was making. And I look at her, and it's like who who's in the house? And so I turn and I look out the window because I can. Our driveway comes up and wraps around, and there's no cars there or nothing. And the dog's laying by the end of the bed on the floor, and I look at the dog, and the dog's head is just starting to turn sideways as it's looking through the doorway, you know, at what's coming up, and she barks at everything.
 
 [00:51:50] Art Bell:  
-And there's something big coming
+And there's something big coming up.
 
 [00:51:52] Ken:  
-Up. There's something coming up, and she's not saying a word. Just her head's just turning, and so I step over, and Sherry steps over, and here it comes up the stair. You know, whatever it is, it's pure black as black can be. I mean, I've got a black snap-on jacket, and it's was as black as that.
+There's something coming up, and she's not saying a word. Just her head's just turning, and so I step over, and Sherry steps over, and here it comes up the stair. You know, whatever it is, it's pure black as black can be. I mean, I've got a black snap-on jacket, and it's was as black as that.
 
 [00:52:12] Art Bell:  
 What kind of shape? Like a shape like a human again, small?
@@ -1549,10 +1549,10 @@ Exactly.
 Could never
 
 [01:25:28] Caller 2 (Chuck):  
-Had had anything. Could
+Had had anything.
 
 [01:25:29] Art Bell:  
-You anything actually pulling on her?
+Could you see anything actually pulling on her?
 
 [01:25:32] Caller 2 (Chuck):  
 Well, no, but she was jerked backwards. She was running at a full tilt, and something grabbed her from behind and pulled her back.
@@ -1803,10 +1803,10 @@ Beautiful. Yes. But as they were above us, our minds were enlisted to where we c
 Like what?
 
 [01:37:29] Caller 5 (Jason):  
-In the year-that's what I'm about to get to-in the year and a half since our first encounter with them, I've somehow been able to channel this great galactic music force, and so far I've completed 83 galactic songs. And they also let me know that once I was done, to get a hold of you because this is
+In the year-that's what I'm about to get to-in the year and a half since our first encounter with them, I've somehow been able to channel this great galactic music force, and so far I've completed 83 galactic songs. And they also let me know that once I was done, to get a hold of you because...
 
 [01:37:48] Art Bell:  
-Beginning to sound like a galactic promo.
+This is beginning to sound like a galactic promo.
 
 [01:37:52] Caller 5 (Jason):  
 Galactic promo.

@@ -404,7 +404,13 @@ Which, as I recall, in the movie, is exactly what they did.
 Correct.
 
 [00:47:16] Art Bell:  
-They created her home in sort of a big soundstage, I guess. Mm-hmm. And that did not really occur.
+They created her home in sort of a big soundstage, I guess.
+
+[00:47:22] Barry Taff:  
+Mm-hmm.
+
+[00:47:23] Art Bell:  
+And that did not really occur.
 
 [00:47:25] Barry Taff:  
 No, that would have cost a fortune. And you know, what's interesting, what I wanted to say just from the last segment, very quickly, was that I believe that if we or any researchers had all the money they wanted, billions and billions of dollars, and all the time they wanted, I think what we'd end up with is knowing what the phenomena isn't. I don't think our technology is sufficiently developed or adequately developed to really put a handle on this. I think we're still investigating the effect of an unknown cause that operates through mechanisms we haven't the foggiest notion of.
@@ -520,10 +526,10 @@ What was the attitude like in the room when all this was going on? How many peop
 Up to 25 or 30 people.
 
 [00:56:53] Art Bell:  
-25 or 30?
+25 or 30 people?
 
 [00:56:54] Barry Taff:  
-Numerous photographers. And I should say that during these frequent outbursts of light, the woman said that she put certain records out- record albums on, some heavy metal stuff, some really weird music, the lights would come on. So we put the records on. The lights appeared, and at one point in the middle of one of these light displays, an apparition appeared in the corner of the bedroom. A large muscular man, the upper torso from about the waist up. You could see the arms, the neck, the shoulders, the head. No salient facial characteristics, but a very distinct large man. And at that point, two assistants who were with us just passed out.
+We had numerous photographers. And I should say that during these frequent outbursts of light, the woman said that she put certain records out- record albums on, some heavy metal stuff, some really weird music, the lights would come on. So we put the records on. The lights appeared, and at one point in the middle of one of these light displays, an apparition appeared in the corner of the bedroom. A large muscular man, the upper torso from about the waist up. You could see the arms, the neck, the shoulders, the head. No salient facial characteristics, but a very distinct large man. And at that point, two assistants who were with us just passed out.
 
 [00:57:31] Art Bell:  
 I understand that. I wonder if we might call that apparition the rapist.

@@ -1970,7 +1970,7 @@ I have been trying to get through, and you, you, you who have made attempts upon
 Now wait a minute. Now wait a minute. That's entirely new. What do you mean I made an attempt on your life?
 
 [02:45:41] Caller 31 (JC):  
-My brakes on my truck were cut, and I checked in not too long before I went out, and when I took them to the mechanic, he said that they were not cut. He said that I was just simply out of fuel. But I know what happened. They were cut, and he was working with them inside the conspiracy, and he ran past it before I could get the chance to prove that there were some traitors in my life, by the New World Order and the Satanists and the Canadian invasion. The fact that and speaking of the Canadians, the fact that there is no Canadian aggression, you mock me by saying that there is no Canadian aggression. Look what they did. They took our fishing boats hostage. It was a prelude to an invasion.
+My brakes on my truck were cut, and I checked them not too long before I went out, and when I took them to the mechanic, he said that they were not cut. He said that I was just simply out of fuel. But I know what happened. They were cut, and he was working with them inside the conspiracy, and he ran past it before I could get the chance to prove that there were some traitors in my life, by the New World Order and the Satanists and the Canadian invasion. The fact that and speaking of the Canadians, the fact that there is no Canadian aggression, you mock me by saying that there is no Canadian aggression. Look what they did. They took our fishing boats hostage. It was a prelude to an invasion.
 
 [02:46:12] Art Bell:  
 I did not cut your brake lines. I did not cut them.
@@ -2198,7 +2198,7 @@ You know something? I wouldn't really associate JC and Christian in the same bre
 Well, I don't. It's JC.
 
 [02:54:33] Caller 32:  
-I saw that as Christians, what we're supposed to do with people we don't agree with who may be wrong or bad, pray for them, love them, and you know, not beat them up or burn him up or whatever.
+I saw that as Christians, what we're supposed to do with people we don't agree with who may be wrong or bad, pray for them, love them, and you know, not beat them up or burn them up or whatever.
 
 [02:54:46] Art Bell:  
 Well, JC prays for him and then puts him on the stake and wants to burn him.

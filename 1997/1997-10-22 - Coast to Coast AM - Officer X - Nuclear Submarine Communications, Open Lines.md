@@ -1399,10 +1399,10 @@ Yes, sir.
 Didn't that bother you at the time?
 
 [01:59:12] Caller 9:  
-I tell you what. If I had known at the time, yes, it would have bothered me. I probably would have been
+I tell you what. If I had known at the time, yes, it would have bothered me. I probably wouldn't have been there.
 
 [01:59:23] Art Bell:  
-There. Oh, you guys are scaring the hell out of me tonight.
+Oh, you guys are scaring the hell out of me tonight.
 
 [01:59:26] Caller 9:  
 Sir, I tell you what. Yes, it is scary. No, the thing being, I bore sighted the weapon, okay, and I laid in the coordinates.

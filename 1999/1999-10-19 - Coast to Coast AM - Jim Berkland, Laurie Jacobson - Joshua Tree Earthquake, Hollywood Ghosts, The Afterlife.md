@@ -1353,7 +1353,19 @@ Besides that, Ozzie has kind of gotten very cozy with the women who have moved i
 Oh no!
 
 [01:48:32] Laurie Jacobson:  
-And taking a few liberties, I might say. Now this activity has died down in the house since Harriet died. We were talking much earlier about, you know, if you don't know you're dead, can someone who is dead help you make that transition?
+And taking a few liberties, I might say.
+
+[01:48:36] Art Bell:  
+Um.
+
+[01:48:37] Laurie Jacobson:  
+Now this-
+
+[01:48:38] Art Bell:  
+Oh gee.
+
+[01:48:39] Laurie Jacobson:  
+This activity has died down in the house since Harriet died. We were talking much earlier about, you know, if you don't know you're dead, can someone who is dead help you make that transition?
 
 [01:48:55] Art Bell:  
 Maybe Harriet got up there and straightened him out, or over there, I don't know, on the other side. I don't know where the other side is. I wish I knew. I guess I wish we all wish we knew. What do you make of people who have near-death experiences? Do you think they actually experience the other side, or just sort of a transitional place?

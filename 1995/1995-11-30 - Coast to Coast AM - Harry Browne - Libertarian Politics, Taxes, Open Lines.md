@@ -248,10 +248,10 @@ Well, there may be about a dime's worth of difference when you're talking about 
 Well, I'll tell you, he's been down in Florida before that straw poll, telling all those senior citizens there that the Republicans were much too harsh on their Medicare cuts,
 
 [00:38:07] Art Bell:  
-When
+Mm-hmm.
 
 [00:38:08] Harry Browne:  
-He knew in fact that there were no Medicare cuts like the rest of them. But I don't doubt his sincerity. I don't doubt any of them. They're all honorable men. So are they all honorable men, as my old friend Mark Anthony used to say. But the fact of the matter is that they are politicians, and they make their living there. And we have to elect somebody who is not. I want to go to Washington, spend four years there, clean up this mess, and come back and live the remaining years of my life in peace and freedom.
+when he knew in fact that there were no Medicare cuts like the rest of them. But I don't doubt his sincerity. I don't doubt any of them. They're all honorable men. So are they all honorable men, as my old friend Mark Anthony used to say. But the fact of the matter is that they are politicians, and they make their living there. And we have to elect somebody who is not. I want to go to Washington, spend four years there, clean up this mess, and come back and live the remaining years of my life in peace and freedom.
 
 [00:38:33] Art Bell:  
 You would not seek a second term.
@@ -524,10 +524,10 @@ Toledo, Ohio. All right. Yes,
 I think the concepts are being misdefined here. I think the real problem with government is not that it's government is is that it's controlled 99% by big business and the transnational corporations. I think you're fairly sensible on foreign policy, but on domestic policy, I think you would give away a totalitarian control that is perhaps 99% control by these corporate lobbyists and military-industrial complex over the government. There would be a total control by big business, and I would mention Newt Gingrich. He was quoted in a speech he gave to the Center for Strategic and International Studies, and it shows the similarity between I think the Democrats, the Republicans, and even yourself, not on this issue, but on domestic policy. The Libertarians seem to be the ultra-right of the Republican Party. He said, "Listen, in effect, he said, let's rename the Department of Defense the Department of Imperialism." When he was talking to the Center for the Strategic and International Studies, says, "You do not need today's defense budget to defend the United States. You need today's defense budget to lead the world. If you're prepared to give up leading the world, we can have a much smaller defense system. But until somebody's prepared to say you need a big defense system in the United States because you're going to lead the planet, there's no good justification for the present defense system on this scale." So there's a frank admission that the purpose of this is really go swaggering around the world, prop up the rule of the United States, Pentagon and NATO to be the bully cop of the world, and use all these humanitarian pretexts from Vietnam, where we slaughtered 3 million people, to.
 
 [01:11:29] Art Bell:  
-All right, sir. I've got the core. I think that's a very good
+All right, sir. I've got the core of your question, I think.
 
-[01:11:31] Caller 2:  
-Point.
+[01:11:31] Harry Browne:  
+Yeah. I think that's a very good point.
 
 [01:11:32] Art Bell:  
 Let's go back to the core of his question. He says, if you eliminate government, then in essence, it would be replaced by a very dictatorial business world, and that could that happen?
@@ -1942,7 +1942,7 @@ So, look, just start in to say what you got to say.
 All righty. You keep referring to Pat Buchanan as an isolationist. Could you elaborate on that, sir?
 
 [02:53:23] Art Bell:  
-Yes, Pat Buchanan would arbitrarily raise tariffs so high that he would attempt to force American industry back into manufacturing, or back into the manufacturing sector, back into manufacturing the things that now come from Japan, come from Mexico, come from other parts of the world. And it is my sincere belief that we have passed way beyond. No, let me let me even go further. That that is a simply incorrect and wrong philosophy. That the earth is becoming one economically, and if we choose to stick our economic heads in the sand, then for a short time there'll be a short-term gain. But in the long term, the rest of the world trading back and forth will get up and gallop straight past us. So I am not an economic isolationist. I am to some degree a military isolationist. In other words, I do agree with Pat that the old boogeyman communism is pretty much dead, and we don't need to be doing things like we're about to do in Bosnia. But economically, I do not agree with him. It is approaching a one-world economy, and it's going to do that whether we like it or not, ladies and gentlemen. I've been to China. I've seen what's happening. If we want to ignore it, as opposed to being part of it, it's going to leave us in the dust. I guarantee you that will occur. I guarantee you that will occur. So I am not the economic isolationist. Mister Buchanan is. I hope that explains it to you, sir. Wildcard line, you're on the air. Hi.
+Glad to. Thank you. Yes, Pat Buchanan would arbitrarily raise tariffs so high that he would attempt to force American industry back into manufacturing, or back into the manufacturing sector, back into manufacturing the things that now come from Japan, come from Mexico, come from other parts of the world. And it is my sincere belief that we have passed way beyond. No, let me let me even go further. That that is a simply incorrect and wrong philosophy. That the earth is becoming one economically, and if we choose to stick our economic heads in the sand, then for a short time there'll be a short-term gain. But in the long term, the rest of the world trading back and forth will get up and gallop straight past us. So I am not an economic isolationist. I am to some degree a military isolationist. In other words, I do agree with Pat that the old boogeyman communism is pretty much dead, and we don't need to be doing things like we're about to do in Bosnia. But economically, I do not agree with him. It is approaching a one-world economy, and it's going to do that whether we like it or not, ladies and gentlemen. I've been to China. I've seen what's happening. If we want to ignore it, as opposed to being part of it, it's going to leave us in the dust. I guarantee you that will occur. I guarantee you that will occur. So I am not the economic isolationist. Mister Buchanan is. I hope that explains it to you, sir. Wildcard line, you're on the air. Hi.
 
 [02:55:28] Caller 22 (Howard):  
 Hi, Art.
@@ -2095,13 +2095,13 @@ But what I'm calling about the standard Bosnia problem, two two items. We hear a
 Yep.
 
 [03:01:31] Caller 24:  
-But we hear very, very little about the troop strength creep, and I do not believe that 20,000.
+But we hear very, very little about the troop strength creep, and I do not believe that 20,000
 
 [03:01:39] Art Bell:  
-Well, they
+Well, they are-
 
 [03:01:39] Caller 24:  
-Are
+combat troops-
 
 [03:01:39] Art Bell:  
 They are one and the same. When you have mission creep, you have troop strength creep along with it.

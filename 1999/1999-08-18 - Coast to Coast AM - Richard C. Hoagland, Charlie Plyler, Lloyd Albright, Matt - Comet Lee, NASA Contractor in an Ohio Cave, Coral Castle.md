@@ -1174,7 +1174,13 @@ And this in the spectrum of various minute changes in the magnetic field that ca
 Right.
 
 [01:14:49] Charlie Plyler:  
-And I picked this up during this particular time that I was looking at anomalies caused by solar burst X-ray radiation, things like that. I really have no way of telling where it's coming from.
+And I picked this up during this particular time that I was looking at anomalies caused by solar burst X-ray radiation, things like that.
+
+[01:15:04] Richard C. Hoagland:  
+But these are uncorrelated, Charlie, right?
+
+[01:15:04] Charlie Plyler:  
+I really have no way of telling where it's coming from.
 
 [01:15:07] Richard C. Hoagland:  
 Charlie?
@@ -1930,10 +1936,28 @@ That's right.
 And he said categorically no. I got it from the internet.
 
 [01:51:54] Art Bell:  
-And Matt, on the other hand, said he had word from somebody at NASA, and he put that together with something else from this lady in Ohio.
+And Matt, on the other hand, said he had word from somebody at NASA,
+
+[01:51:59] Richard C. Hoagland:  
+Precisely.
+
+[01:51:59] Art Bell:  
+and he put that together with something else
+
+[01:52:02] Richard C. Hoagland:  
+Now think about this.
+
+[01:52:03] Art Bell:  
+from this lady in Ohio.
 
 [01:52:04] Richard C. Hoagland:  
-What does it take to motivate someone to load up a car full of everything you got, camping gear? I mean, that's not a trivial thing. You know, you can have marital difficulties, but you don't wind up moving states away and hunkering down in a cave.
+What does it take to motivate someone to load up a car full of everything you got,
+
+[01:52:10] Art Bell:  
+A lot.
+
+[01:52:10] Richard C. Hoagland:  
+camping gear? I mean, that's not a trivial thing. You know, you can have marital difficulties, but you don't wind up moving states away and hunkering down in a cave.
 
 [01:52:22] Art Bell:  
 Well, you probably don't.
@@ -2789,7 +2813,13 @@ That's right. There's plus there's nothing in the article to indicate there was 
 Right.
 
 [02:38:34] Art Bell:  
-So the question is though, after he wait a minute, sir, hold it. After he said he had marital difficulties, wouldn't it be illogical to send him packing back to Florida with guns?
+So the question is though, after he wait a minute, sir, hold it. After he said he had marital difficulties,
+
+[02:38:41] Caller 5:  
+Mm-hmm.
+
+[02:38:42] Art Bell:  
+wouldn't it be illogical to send him packing back to Florida with guns?
 
 [02:38:47] Caller 5:  
 I cannot tell you how many times we will get stories like that. We wonder what is in the heads of sometimes law enforcement because we will have this happen where you hear this happening, for example, in the news where a baby is left off, for example, in a dumpster, and then they take it to the hospital. Once it's better, they bring it back to the mother. They put it back in that environment.

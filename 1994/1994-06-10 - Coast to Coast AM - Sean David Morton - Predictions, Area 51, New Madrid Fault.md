@@ -734,13 +734,13 @@ Good morning.
 Yes, sir. Where are you?
 
 [01:11:50] Caller 1 (John):  
-KSB, St. Louis.
+KSD, St. Louis.
 
 [01:11:51] Art Bell:  
 St. Louis. All right.
 
 [01:11:53] Sean David Morton:  
-Hey, no, who's this?
+How you doing? Who's this?
 
 [01:11:54] Caller 1 (John):  
 This is John.
@@ -749,7 +749,13 @@ This is John.
 Hi, John.
 
 [01:11:56] Caller 1 (John):  
-Hello, Sean. Hi. Boy, this is kind of frightening stuff here. I begin to feel my heart rate increase just hearing you talk talk about this.
+Hello, Sean.
+
+[01:11:56] Sean David Morton:  
+Hi.
+
+[01:11:57] Caller 1 (John):  
+Boy, this is kind of frightening stuff here. I begin to feel my heart rate increase just hearing you talk talk about this.
 
 [01:12:06] Art Bell:  
 Well, go ahead.
@@ -1444,7 +1450,7 @@ Al.
 Hi, Al.
 
 [02:00:17] Caller 8 (Al):  
-Yes, sir. Spokane. I got three things for you. Spokane. Do you see anything in Spokane in reference to the earthquake and or the volcanic Mount Rainier?
+Yes, sir. Spokane. I got three things for you. Spokane. Do you see anything in Spokane in reference to the earthquake and, or the volcano Mount Rainier?
 
 [02:00:26] Sean David Morton:  
 If Mount Rainier blows, there will be no real part of Washington that'll be unaffected. And as I said, most of what will occur, the weak side of Mount Rainier faces Seattle.
@@ -1892,7 +1898,7 @@ Well, Richard's primary aspect in meeting with the Hopis, and I'm just theorizin
 Right.
 
 [02:26:03] Sean David Morton:  
-And if you look at their pottery, their pottery is interesting and unusual because the pottery is actually all exact bas-relief of the surface of Mars.
+And if you look at their pottery, their pottery is interesting and unusual because the pottery is actually all exact bas-reliefs of the surface of Mars.
 
 [02:26:11] Art Bell:  
 What I guess I'm saying is though, that aspect of the investigation aside, is it not likely that they would talk to Richard C. Hoagland about exactly the kind of spiritual revival and return to Earth that you're talking about?

@@ -863,10 +863,16 @@ You do.
 We had some sabotage attempt on our local fiber optic node, and
 
 [01:27:22] Art Bell:  
-Oh, oh, that would account for the little breakup I hear, as well as the static. All right. So this documentary.
+Oh, oh, that would account for the little breakup I hear, as well as the...
 
-[01:27:30] Travis Walton:  
-And took a shotgun to various
+[01:27:26] Travis Walton:  
+Yeah.
+
+[01:27:27] Art Bell:  
+As well as the static. All right. So this documentary...
+
+[01:27:29] Travis Walton:  
+Someone went around and took a shotgun to various
 
 [01:27:32] Art Bell:  
 Wonderful.

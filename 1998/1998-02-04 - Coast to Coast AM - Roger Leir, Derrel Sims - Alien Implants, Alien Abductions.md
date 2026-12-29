@@ -269,7 +269,13 @@ Well, I have some ideas about that too. Also, wanted to mention we have a couple
 I'll bite.
 
 [00:23:02] Roger Leir:  
-Just very simply, only three things. Three things, all which come from the body. One is called a protein coagulum, which is just a fancy way of saying it's made from blood. The proteins of blood. Okay. Like a bowl with Jell-O, clear Jell-O, we'll add a few things to it. One is we'll add some dark brown granules, and this is an iron stain, which is a cousin to the iron stain that's in your red cells, called hemoglobin. And in this instance, it's called hemosiderin. It's an oxygen-binding iron pigment.
+Just very simply, only three things. Three things, all which come from the body. One is called a protein coagulum, which is just a fancy way of saying it's made from blood. The proteins of blood.
+
+[00:23:14] Art Bell:  
+Blood. Okay.
+
+[00:23:15] Roger Leir:  
+Then if you picture that as you would like a bowl with Jell-O, clear Jell-O, we'll add a few things to it. One is we'll add some dark brown granules, and this is an iron stain, which is a cousin to the iron stain that's in your red cells, called hemoglobin. And in this instance, it's called hemosiderin. It's an oxygen-binding iron pigment.
 
 [00:23:38] Art Bell:  
 All right.
@@ -510,7 +516,13 @@ A portion. This is the entire horizontal portion of the T-shaped object. And if 
 So then only when the membrane was moist or in its environment was it invulnerable to even a scalpel.
 
 [00:44:24] Roger Leir:  
-That's correct. And in order to preserve the integrity, now a portion of the story, the whole story is just too long to tell on the air. But I had to do some research prior to doing any of the surgeries because I read in some books that people tried this before and they didn't come up with anything. So I wanted to make sure that if I found something and removed it, it would at least stay there. Of course. I decided to put this in biological solution, and the best biological solution I could think of was blood serum. So we withdrew blood from the individual. It was their own liquid tissue, and then we added preservative and a anticoagulant, and that became then the liquid preservative to put the objects in.
+That's correct. And in order to preserve the integrity, now a portion of the story, the whole story is just too long to tell on the air. But I had to do some research prior to doing any of the surgeries because I read in some books that people tried this before and they didn't come up with anything. So I wanted to make sure that if I found something and removed it, it would at least stay there.
+
+[00:44:51] Art Bell:  
+Of course.
+
+[00:44:51] Roger Leir:  
+So I decided to put this in biological solution, and the best biological solution I could think of was blood serum. So we withdrew blood from the individual. It was their own liquid tissue, and then we added preservative and a anticoagulant, and that became then the liquid preservative to put the objects in.
 
 [00:45:17] Art Bell:  
 All right, in the photographs, aside from the implant or the object itself, there are little oblong and round things that we observe. What are we seeing there?

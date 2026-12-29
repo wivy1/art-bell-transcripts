@@ -271,7 +271,25 @@ Because the patients started doing it to themselves. The algorithm is so simple 
 Oh, I'll be damned! So you're saying the experiment was so successful there that somebody took their own life to continue the road they had already seen in the experiments.
 
 [00:34:30] Caller 4:  
-That will never be known. Basically, the person after one of the other patients, and these are intelligent men, and they master the algorithm so quickly, and they want to experience it time and time again after their first experience. And so, we don't know for certain why this man committed suicide.
+That will never be known.
+
+[00:34:32] Art Bell:  
+Wow. Wow.
+
+[00:34:33] Caller 4:  
+Basically, the person after one of the other patients, and these are intelligent men, and they master the algorithm so quickly, and they want to experience it time and time again
+
+[00:34:50] Art Bell:  
+Gotcha.
+
+[00:34:50] Caller 4:  
+after their first experience.
+
+[00:34:52] Art Bell:  
+Gotcha.
+
+[00:34:52] Caller 4:  
+And so, we don't know for certain why this man committed suicide.
 
 It may have been because he believed that we have stumbled upon. And I got the impression from that psychologist you had on that this was something that he kind of just stumbled upon.
 
@@ -2273,7 +2291,13 @@ And it still satisfies some I guess some creepy curiosity of my own. I just am i
 And so, run through your book titles for me, real quick.
 
 [02:35:09] Tess Gerritsen:  
-Okay, Harvest, which is about organ transplantation, Life Support, which is about mad cow disease, Bloodstream, which is about a small town in Maine where the children all become suddenly violent for biological reasons. Gravity, The Surgeon, which is about the serial killer, and The Apprentice, which is the sequel to The Surgeon. The Sinner, which is the same series but about leprosy, and Body Double, which is about families killed together - serial killer families.
+Okay, Harvest, which is about organ transplantation, Life Support, which is about mad cow disease, Bloodstream, which is about a small town in Maine where the children all become suddenly violent for biological reasons.
+
+[02:35:24] Art Bell:  
+Mm-hmm.
+
+[02:35:25] Tess Gerritsen:  
+Gravity, The Surgeon, which is about the serial killer, and The Apprentice, which is the sequel to The Surgeon. The Sinner, which is the same series but about leprosy, and Body Double, which is about families killed together - serial killer families.
 
 [02:35:43] Art Bell:  
 Now, see, that's really quite a collection of odd

@@ -4038,7 +4038,7 @@ Really?
 Yeah. Well, very rarely. I mean, I'll run into somebody three years later.
 
 [03:10:30] Art Bell:  
-I mean, you would almost remember all your customers. That's quite amazing.
+You mean you would almost remember all your customers. That's quite amazing.
 
 [03:10:33] Mr. Fidget:  
 It is. Well, when they're in front of me, you know, and when I hear, you know, I remember mannerisms and stuff. But I've literally seen 5 million people in the last two years, just in accumulated event attendance. So it's real hard sometimes to tell.

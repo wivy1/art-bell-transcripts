@@ -671,7 +671,7 @@ Well, now, this is according to our good friend and scientific consultant, Dr. J
 In those days, it certainly would have worked.
 
 [01:10:21] Boris Said:  
-That's right. So certainly it fit the legend of the story. I mean, if it can be how old we had a line in my script. How old does the story have to be before it becomes a legend? It clearly fit the story that I'd been told six years before about that area.
+That's right. So certainly it fit the legend of the story. I mean, if it can be how old- we had a- I had a line in my script. How old does the story have to be before it becomes a legend? It clearly fit the story that I'd been told six years before about that area.
 
 [01:10:38] Art Bell:  
 Uh-huh.

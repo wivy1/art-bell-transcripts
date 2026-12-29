@@ -1680,7 +1680,13 @@ Yes, David.
 And I wanted to ask Paul, have you been in touch with British intelligence and had a chance to go through the KGB files that were smuggled out, the vast amount of KGB files that were smuggled out? I think the man's name was Mitrokhin.
 
 [02:25:30] Paul Stonehill:  
-Why would they be in touch with me, a Ukrainian immigrant?
+Why would they be in touch with me,
+
+[02:25:32] Caller 8 (David):  
+Well, I was-
+
+[02:25:32] Paul Stonehill:  
+A Ukrainian immigrant?
 
 [02:25:34] Caller 8 (David):  
 Well, yeah, I understand. But I was wondering if you had any idea if those files contained any information about ufology or?

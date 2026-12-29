@@ -891,16 +891,16 @@ And they had to put a different radio tape program on,
 Yes.
 
 [01:37:12] Caller 12:  
-Do you think that you could put a program on that's a little bit older that maybe some of us haven't heard before? Well,
+Do you think that you could put a program on that's a little bit older that maybe some of us haven't heard before? Um.
 
 [01:37:19] Art Bell:  
-Instead of
+Well, um-
 
 [01:37:20] Caller 12:  
-One that was
+Instead of one that was two days ago.
 
 [01:37:22] Art Bell:  
-As a matter of fact, that particular program that was put on, sir, was one that did not air the previous Friday. That was from about the middle of the week or something the previous week. Wow. And actually, I joined the show live at 2 a.m., so it was only three hours. Yeah, I
+It- as a matter of fact, that particular program that was put on, sir, was one that did not air the previous Friday. That was from about the middle of the week or something the previous week. Wow. And actually, I joined the show live at 2 a.m., so it was only three hours. Yeah, I
 
 [01:37:37] Caller 12:  
 Missed that part.

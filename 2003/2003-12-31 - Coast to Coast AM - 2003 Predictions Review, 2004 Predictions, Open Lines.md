@@ -1360,7 +1360,13 @@ Yes. Why do you believe in it coming in 2004 specifically?
 Well, the signs all call for. First of all, this is the great rebellion against God that's happening on this world, on this earth.
 
 [00:57:12] Art Bell:  
-Yes, but I mean it's been going on for a long time. This rebelliousness. So why 2004?
+Yes, but I mean it's been going on for a long time. This rebelliousness.
+
+[00:57:17] Caller 21 (Peter Zajac):  
+Okay, well-
+
+[00:57:17] Art Bell:  
+So why 2004?
 
 [00:57:19] Caller 21 (Peter Zajac):  
 Why 2004?

@@ -708,7 +708,7 @@ Yes.
 In other words, your phone is going to ring. She's going to knock on here. She is going to knock on your door, or
 
 [00:59:59] Evelyn Paglini:  
-No, you're going to notice that there's a chemistry that is going to start being emitted, and that chemistry between the two of you is going to be enhanced, and so therefore the let's say sexual tension will build between the two of you. Now, if you're dating, okay, if you have this person as already a mate or a lover, then you can take your lover to the next level.
+No, you're going to notice that there's a chemistry that is going to start being emitted, and that chemistry between the two of you is going to be enhanced, and so therefore the let's say sexual tension will build between the two of you. Now, if you're dating, okay, if you have this person as already a mate or a level, then you can take your lover to the next level.
 
 [01:00:24] Art Bell:  
 People are talking about that all the time.

@@ -3535,7 +3535,13 @@ Well, I should have let you go ahead and tell it, but you know, it's like everyb
 Yeah.
 
 [02:10:09] Art Bell:  
-And you're right. They would have said, they would have said true, and you would have got him. Yep. I'm sorry, Uther.
+And you're right. They would have said, they would have said true, and you would have got them.
+
+[02:10:14] Caller 48 (Uther):  
+Yep.
+
+[02:10:15] Art Bell:  
+I'm sorry, Uther.
 
 [02:10:16] Caller 48 (Uther):  
 It's okay.

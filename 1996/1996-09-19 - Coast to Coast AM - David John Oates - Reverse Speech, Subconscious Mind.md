@@ -1298,7 +1298,13 @@ Right. Okay. Essentially, what I'm getting,
 Well, now, now again, David, I understand that it's a matter of ear calibration. Correct. I work for the County of Monterey, California, as a 911 dispatcher. All right. And for weeks before they would allow you to begin work, they would require that you literally sit there with a pair of headphones next to a real dispatcher, a full dispatcher, and listen because, frankly, you things were occurring so rapidly and you were trying to keep track of so much that your ear wasn't calibrated, and you literally didn't hear things. And so they had you sit there for weeks in training, learning how to hear it.
 
 [01:14:25] David John Oates:  
-Right, and that's exactly what I do with reverse speech training as well. It's literally sitting down for hundreds and hundreds of hours, getting used to the different sounds of backward speech. It takes a long time.
+Right, and that's exactly what I do with reverse speech training
+
+[01:14:31] Art Bell:  
+Sure.
+
+[01:14:31] David John Oates:  
+as well. It's literally sitting down for hundreds and hundreds of hours, getting used to the different sounds of backward speech. It takes a long time.
 
 [01:14:42] Art Bell:  
 All right, for the sake of an audience that doesn't have a greatly calibrated ear, some of your earlier ones were just incredible. You know which ones are most easily heard.
@@ -1391,7 +1397,13 @@ That was, he says, "Used to smoke the best marijuana."
 Yes, the best one.
 
 [01:18:43] Art Bell:  
-Oh my God. Oh my! Yeah. Ah, no wonder you're here. Did they run you out of town on a rail?
+Oh my God. Oh my!
+
+[01:18:56] David John Oates:  
+Yeah.
+
+[01:18:57] Art Bell:  
+Ah, no wonder you're here. Did they run you out of town on a rail?
 
 [01:19:00] David John Oates:  
 I got in a little bit of trouble for that one. Ha! Yes, I certainly did. They had lawyers scrambling on that one.
@@ -1418,7 +1430,13 @@ A seven. No, well, I'm just.
 But on the other hand, don't really hold back either. I mean, if you've
 
 [01:19:41] David John Oates:  
-Okay, listen, listen, look, here's a man. How many times have you has people out there gone into business with someone and they've been completely ripped off? Okay, wouldn't you love to know what your potential partner is thinking? Okay, now here's a man I was going to go into business with in Australia, and so here's a small section of our business discussion. Right.
+Okay, listen, listen, look, here's a man. How many times have you has people out there gone into business with someone and they've been completely ripped off?
+
+[01:19:50] Art Bell:  
+Ooh, oh, many times.
+
+[01:19:50] David John Oates:  
+Okay, wouldn't you love to know what your potential partner is thinking? Okay, now here's a man I was going to go into business with in Australia, and so here's a small section of our business discussion. Right.
 
 [01:20:09] Unknown Speaker 7 (recording):  
 Yes, I agree with you. I agree. That way, if we contain sole rights to the books, they're channelled through us.
@@ -2915,7 +2933,13 @@ I think one of the problems, the main problem that we're running into, is the no
 Holy matrimony.
 
 [02:43:25] Caller 17 (Nonpartisan Tim):  
-That's right. And I think you said that you felt the courts would have ultimately decide that same-sex marriage should be legal.
+That's right.
+
+[02:43:26] Art Bell:  
+Mm-hmm.
+
+[02:43:26] Caller 17 (Nonpartisan Tim):  
+And I think you said that you felt the courts would have ultimately decide that same-sex marriage should be legal.
 
 [02:43:36] Art Bell:  
 I believe they will. Yes.

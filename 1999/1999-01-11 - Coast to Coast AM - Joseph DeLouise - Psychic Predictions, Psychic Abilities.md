@@ -1229,7 +1229,13 @@ Yeah, it's a it's important. It was important then, and you know what? As I medi
 So did they use it?
 
 [01:23:48] Joseph DeLouise:  
-No, they used it. They watered it down. I felt there was a lot of drugs, a lot of drunkenness, a lot of fooling around, and that Kennedy never swam across the channel, I don't think he was responsible, but I do think that the whole story was, you know, doctored up
+No, they used it. They watered it down.
+
+[01:23:51] Art Bell:  
+Uh-huh.
+
+[01:23:52] Joseph DeLouise:  
+I felt there was a lot of drugs, a lot of drunkenness, a lot of fooling around, and that Kennedy never swam across the channel, I don't think he was responsible, but I do think that the whole story was, you know, doctored up
 
 [01:24:11] Art Bell:  
 To be much milder.

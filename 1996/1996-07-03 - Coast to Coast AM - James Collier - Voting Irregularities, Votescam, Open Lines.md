@@ -503,7 +503,13 @@ Okay, they sit around and have hole punching parties, and then when the polls cl
 What actually do you have on video?
 
 [00:32:10] James Collier:  
-All right, now I'll tell you. Anyway, we were told we would be arrested if we did do what we're doing. If we followed this ballot cart by David Leahy, the election supervisor of Dade County. So we went to a precinct and we created a lot of noise at seven, ten minutes to seven, and then they called Leahy and the cops, and we ducked out of there and went to another precinct and quietly went in and had a camera. Said we were from the Miami Herald and we photographed the whole process and followed it down to the procedures. The same across America goes from the precinct to like say a high school where ten precincts will bring their twenty or fifty precincts.
+All right, now I'll tell you. Anyway, we were told we would be arrested if we did do what we're doing. If we followed this ballot cart by David Leahy, the election supervisor of Dade County.
+
+[00:32:21] Art Bell:  
+Mm-hmm.
+
+[00:32:23] James Collier:  
+So we went to a precinct and we created a lot of noise at seven, ten minutes to seven, and then they called Leahy and the cops, and we ducked out of there and went to another precinct and quietly went in and had a camera. Said we were from the Miami Herald and we photographed the whole process and followed it down to the procedures. The same across America goes from the precinct to like say a high school where ten precincts will bring their twenty or fifty precincts.
 
 [00:32:50] Art Bell:  
 Sure.

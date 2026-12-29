@@ -1899,7 +1899,7 @@ How can anybody go to sleep after this session? It's unbelievable. I'm so hyper.
 Oh, I'm sure.
 
 [02:13:08] Caller 3 (Fritz):  
-And the cat is out of the bag. I mean, the ins and out of our intelligence system, and the gravity of information that's just coming through. I mean, it's the truth. There's no other way. Like we said, history in the making.
+And the cat is out of the bag. I mean, the ins and out of our intelligence system, and the gravity of information that's just coming through. I mean, it's the truth. There's no other way. Like we said, like you said, history in the making.
 
 [02:13:21] Art Bell:  
 You've got to believe one thing or the other, Fritz. Either he's telling the truth, and I believe him to be.

@@ -440,7 +440,13 @@ I mean, I'm quite frankly I'm astonished. We're talking about the Santilli show 
 Yes, I'm sorry to say I agree with that.
 
 [00:54:07] John Anthony West:  
-And so the fact that they let this stuff out, given you know they have, if the government is willing to do radiation tests on 20,000 of our own citizens who didn't do anything, they're capable of anything. So in a way, it's sort of surprising that it gets out there at all because you know who thinks this is a democracy?
+And so the fact that they let this stuff out, given you know they have, if the government is willing to do radiation tests on 20,000 of our own citizens who didn't do anything,
+
+[00:54:20] Art Bell:  
+Yes.
+
+[00:54:21] John Anthony West:  
+they're capable of anything. So in a way, it's sort of surprising that it gets out there at all because you know who thinks this is a democracy?
 
 [00:54:28] Art Bell:  
 All right, John, back to another call. Okay, west of the Rockies, you're on with John Anthony West. Where are you, please?
@@ -633,10 +639,22 @@ That's what they say.
 But nevertheless, as a means of accessing information, it's brilliant. However, information is just information. It's not understanding, and understanding isn't wisdom. The machine isn't going to give you wisdom. Only study and work, and lots of stuff is going to give you wisdom.
 
 [01:12:23] Art Bell:  
-All right, let's go back to the phones. First-time caller line. You're on the air with John Anthony West.
+All right.
 
-[01:12:29] Caller 4:  
-Hi. Yes, hi. Hello. You know, in the Secrets of the Great Pyramid, he discusses in that book that once the pyramids were faced with granite stone and perhaps coated with a gold film and topped with a crystal, and I just wonder if your guest has any information on that.
+[01:12:23] John Anthony West:  
+But- okay.
+
+[01:12:24] Art Bell:  
+Let's- let's go back to the phones. First-time caller line. You're on the air with John Anthony West. Hi.
+
+[01:12:30] Caller 4:  
+Yes, hi.
+
+[01:12:31] John Anthony West:  
+Hello.
+
+[01:12:31] Caller 4:  
+You know, in the Secrets of the Great Pyramid, he discusses in that book that once the pyramids were faced with granite stone and perhaps coated with a gold film and topped with a crystal, and I just wonder if your guest has any information on that.
 
 [01:12:50] Art Bell:  
 All right, it's a good question. Where are you, by the way?

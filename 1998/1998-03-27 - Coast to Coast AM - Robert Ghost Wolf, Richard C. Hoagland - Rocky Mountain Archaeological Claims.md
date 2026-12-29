@@ -715,10 +715,10 @@ God, that's got to be. I don't know what the dimensions of the Sphinx in Egypt a
 That's what I could determine. It's built into the mountain. It's car. It's coming out of the mountain. Yeah. There's no rump on the back. Okay, but it's the front. It's like if I go to the Sphinx that I talked about a while back on your show in St. Louis. What I'm looking at is a Sphinx carved along a mile and a half ravine. But the face is there. The eye is there. You can only determine it from a photograph, an aerial photograph. But it's there, and it's not the whole Sphinx, but it's the head and the chest. Where we're dealing with here is the head, the chest, and what's left of what was the feet.
 
 [01:19:39] Art Bell:  
-Yeah, and I mean this is a shocker. You look at it. I think anybody who looks at this says Sphinx, symmetrical. All the features are there: the face, the side where it comes down, just as the Egyptian Sphinx does. The whole thing, it's there. I
+Yeah, and I mean this is a shocker. You look at it. I think anybody who looks at this says Sphinx, symmetrical. All the features are there: the face, the side where it comes down, just as the Egyptian Sphinx does. The whole thing, it's there. I, I just- You know, people are-
 
-[01:19:58] Robert Ghost Wolf:  
-Just you know people are that is amazing to me too. Is that they were identical? I mean, I looked at it. Was like, oh, I know you.
+[01:19:59] Robert Ghost Wolf:  
+That, that is amazing to me too, is that they were identical. I mean, I looked at it. Was like, oh, I know you.
 
 [01:20:05] Art Bell:  
 Okay.
@@ -796,10 +796,10 @@ Hi. Good morning, Richard.
 I am looking at oh my god on that's on the screen here. First of all, Robert, good morning.
 
 [01:31:12] Robert Ghost Wolf:  
-Good morning, Richard.
+Good morning, Richard. How are you?
 
-[01:31:12] Richard C. Hoagland:  
-How are you? I can barely hear you.
+[01:31:13] Richard C. Hoagland:  
+I can barely hear you.
 
 [01:31:14] Art Bell:  
 I can barely. Robert, can you hear me? Yeah, that's better. Now I-
@@ -1651,10 +1651,22 @@ And the last thing, Robert, are you familiar with the sighting in May of 1996 ne
 What sighting? I'm not familiar with.
 
 [02:38:47] Caller 16 (Ian):  
-It actually made a couple of major newspapers. Supposedly, two Navajo women on disputed land were visited by two beings. The
+It actually made a couple of major newspapers. Supposedly, two Navajo women on disputed land were visited by two beings.
 
-[02:39:00] Robert Ghost Wolf:  
-All right. I am, and I believe on a previous show with Art, I spoke about that. Okay, and I spoke about how in certain areas around there they were finding corn plants growing where they had been. Right.
+[02:38:59] Robert Ghost Wolf:  
+The Kachinas.
+
+[02:39:00] Caller 16 (Ian):  
+Oh, right, and-
+
+[02:39:01] Robert Ghost Wolf:  
+I, I am, and I believe on a previous show with Art, I, I spoke about that.
+
+[02:39:05] Caller 16 (Ian):  
+Okay.
+
+[02:39:06] Robert Ghost Wolf:  
+And I spoke about how in certain areas around there they were finding corn plants growing where they had been. Right.
 
 [02:39:14] Art Bell:  
 All right, growing. Okay. Thank you. Thanks for that, Robert. You said earlier you alluded to the fact that you were being watched. Do you know who's watching you?

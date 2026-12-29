@@ -318,7 +318,7 @@ Same thing with the Mars Observer. They had some problems with the Mars Observer
 
 It's my understanding from several good sources that yes, in fact that city does exist. It's not occupied now, but there was obviously an intelligent race on Mars, far in advance to us at one time.
 
-But anyway, the bottom line was this Mars orbiter was going to give us some very good pictures, and Michael Malin was in charge of the private kind of companies selected by NASA to oversee these pictures and to categorize them and all that.
+But anyway, the bottom line was this Mars Observer was going to give us some very good pictures, and Michael Malin was in charge of the private kind of companies selected by NASA to oversee these pictures and to categorize them and all that.
 
 Michael Malin said in the first six months that he was going to not going to release any pictures, that after that he would release a selected dozen pictures, and then after that all the pictures would go into computer and would not be available for the public and no hard copies would be made.
 
@@ -528,7 +528,7 @@ Yeah, and certainly they wouldn't leave the mutilations around to invite specula
 
 Kind of an interesting story. When I first met Linda Moulton Howe in 1987 at a conference for UFO researchers in Crestone, Colorado, I drove with her down to Roswell, and on our way we came down through Vaughn and Corona, where the first saucer crashed in 1947, and we were driving across that dirt road that goes from Corona over to the road that comes up from Roswell. I think it's 285, and it's this long dirt road, must be 40 or 50 miles long, and just bouncing along there.
 
-And we come along, and right next to the road, we see a dead cow. And I'm thinking, well now this is really something. Here I am with the foremost investigator of cow mutilations, and here we see a dead cow. So we got out, we looked at it, and there was no classic mutilation cuts. There was a couple of holes, but nothing classic, like no eyes removed or anything.
+And we come along, and right next to the road, we see a dead cow. And I'm thinking, well now this is really something. Here I am with the foremost investigator of cattle mutilations, and here we see a dead cow. So we got out, we looked at it, and there was no classic mutilation cuts. There was a couple of holes, but nothing classic, like no eyes removed or anything.
 
 And I was kind of looking around, and then about 20 feet away, I saw another one. I and I went over to that one, and then I got over to that one. I and I looked about 40 feet away, and there's another one. And I, geez, I wonder what's going on.
 
@@ -710,7 +710,7 @@ Those are that's last one is particularly a good question. Why haven't they shut
 [01:07:43] John Lear:  
 Well, because they don't mess with people who are only dealing with hearsay information. The only people they are quite harsh with are the people who have had a clearance to know this stuff and then go out and talk.
 
-For instance, when Lazar came out, they manufactured felony pandering charges against him and made it stick. It was just it was a BS deal and he actually did get charged and had to plead guilty to them and just finished three years of probation, but that's what they do. I talked to several people at the test site about this, and they said, "Yeah, that's the way they work." And you talk about this, and you're going to pay for it.
+For instance, when Lazar came out, they manufactured felony pandering charges against him and made it stick. It was just it was a BS deal and he actually did get charged and had to plead guilty to them and just finished three years of probation, but that's what they do. I talked to several people at the test site about this, and he said, "Yeah, that's the way they work." And you talk about this, and you're going to pay for it.
 
 But as far as people like myself, they're dealing with I'm dealing with secondhand information, and if they did anything to me, it would just give credibility to the subject. So the best thing is to say nothing.
 
@@ -961,7 +961,7 @@ Sure.
 Okay. Now here's my opinion. This is just my opinion now, so this might not mean anything to you at all. But I am a Christian, and what I have gained from this is that this is just my opinion, but that UFOs have actually been built under the watchful eye of the Illuminati. Does that make any sense to you?
 
 [01:23:00] John Lear:  
-Yes, I've read that before.
+Yes, I've heard that before.
 
 [01:23:01] Caller 7:  
 What do you think about that?

@@ -732,13 +732,10 @@ Alrighty, thanks.
 All right, take care. I've got a feeling we're going to have a good year this year. I kind of like the predictions so far. In other years, we've had too many that were sort of political hopes and dreams that instead of actual predictions. But this year, you're doing very well so far. Indeed, doing very well. Going to the first-time caller line, Danny in Kirkland, Washington.
 
 [01:02:51] Caller 18 (Danny):  
-Hello, Art. How are you?
+Hello, Art. How are you? Well-
 
 [01:02:52] Art Bell:  
-Well, I'm.
-
-[01:02:54] Art Bell:  
-Thank you.
+I'm, I'm... Yes, thank you.
 
 [01:02:55] Caller 18 (Danny):  
 Well, first, I would like to tell you that, or say thank you. A couple weeks ago, we did have a communications and everything else blackout here in the greater Northwest, and the only thing I had was you on the radio at night, and I really appreciate that. So it was very nice, and then always wonderful to have you on on there. So thank you. Anyway, my prediction is that probably in the latter half of this year, that the our economy, which is being propped up now by other countries and stuff, will start to feel the effects of the dollar actually falling and stuff like that, and our will have probably a pretty hard recession there, unfortunately. So
@@ -1673,10 +1670,7 @@ I used to electrocute myself a lot when I was a kid, and then later on in life, 
 Yeah, so I've done myself some number of times in my life, sir.
 
 [02:03:26] Caller 37 (Harlan):  
-Yeah,
-
-[02:03:28] Caller 37 (Harlan):  
-Yeah. I used to put my hands, my face on the TV, the old style TVs, when you turned them off, you know, leave a handprint. But I get in mode, and clocks quit working. I can't wear a watch, or the radio will come on, or just anything electrical around me just starts acting weird. When my room's real dark, when I climb out of my bed, I leave like this low glow blue aura, or sparkles follow.
+Yeah. Yeah. I used to put my hands, my face on the TV, the old style TVs, when you turned them off, you know, leave a handprint. But I get in mode, and clocks quit working. I can't wear a watch, or the radio will come on, or just anything electrical around me just starts acting weird. When my room's real dark, when I climb out of my bed, I leave like this low glow blue aura, or sparkles follow.
 
 [02:04:00] Art Bell:  
 Well, I wouldn't let you anywhere near my equipment. That's for sure. All right,
@@ -1851,8 +1845,17 @@ Right, and first of all, I'd like to let you know that you are a big hit, not on
 [02:12:30] Art Bell:  
 Thank you.
 
+[02:12:30] Caller 41 (Gary):  
+I'll repeat it. The right perspective dot com.
+
 [02:12:32] Art Bell:  
-No, no, no, please. Okay, and your prediction is
+No, no, no, please. Uh-huh. Okay.
+
+[02:12:34] Caller 41 (Gary):  
+And here-
+
+[02:12:34] Art Bell:  
+Your prediction is?
 
 [02:12:36] Caller 41 (Gary):  
 Yes, I have a prediction. America in the in in 2007 will have at least 50 million illegal aliens in it. That'll be the official count. They're holding the number down, and they're gradually escalating that number because they don't want the people, the American people, to be overwhelmed. We live right now in a giant refugee camp. That's what the United States has become. Art. It's unfortunate. I mean, the whole world is coming here because of the technology. It's actually a high tech refugee camp. That's

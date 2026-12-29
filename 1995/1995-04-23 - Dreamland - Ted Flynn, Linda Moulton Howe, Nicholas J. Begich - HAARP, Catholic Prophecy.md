@@ -353,10 +353,10 @@ Well, you know, America and the West. I don't think you could separate a lot of 
 [00:32:13] Art Bell:  
 It doesn't matter the day there was an explosion, as you well are aware, in Oklahoma City, killing many, many, many people. In retaliation, we believe for something the government did in Waco, Texas, where many burned. It seems now a cycle of retribution and violence.
 
-In Rwanda, I turned on the television earlier tonight. They now think as many as 8,000 were killed, and they're throwing them into mass graves. This was
+In Rwanda, I turned on the television earlier tonight. They now think as many as 8,000 were killed, and they're throwing them into mass graves.
 
-[00:32:44] Ted Flynn:  
-Just in the last day or two, I think, there wasn't.
+[00:32:43] Ted Flynn:  
+This was just in the last day or two, I think, there, wasn't it?
 
 [00:32:45] Art Bell:  
 That's right, Ted. You pick the day. You pick the day, and it's becoming more violent. It's becoming a more hard, a more difficult to understand. I call it the quickening. Events appear worldwide to be accelerating at a very rapid pace. Ted, accelerating, quickening, if you will, and I take it that's right, right in line with what you see coming.
@@ -394,7 +394,13 @@ And this is why kids can go out and shoot kids, and you know kids are bringing i
 
 You're going to begin to see more and more violence, even greater than what is happening right now around the world, and it's going to be principally focused on the inner cities, because of the you know the tension that exists there.
 
-But this sort of stuff, you know, this when you are as a nation, let's just take the United States. In 1962, we took prayer out of the classroom. Mm-hmm. Yet they say a prayer in Congress before every session.
+But this sort of stuff, you know, this when you are as a nation, let's just take the United States. In 1962, we took prayer out of the classroom.
+
+[00:37:45] Art Bell:  
+Mm-hmm.
+
+[00:37:46] Ted Flynn:  
+Yet they say a prayer in Congress before every session.
 
 [00:37:49] Art Bell:  
 They do.

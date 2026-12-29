@@ -2639,7 +2639,19 @@ Right.
 Okay. Now, when you are clicked into reptilian brain and you are in survival mode and negative thinking, this has an adverse effect on your physiological function.
 
 [02:55:10] Art Bell:  
-Okay, but the question was, if you were to do the exercises you are talking about, would it possibly compromise his ability to function in the reptilian manner, which he has to do to be successful?
+Okay, but the question was,
+
+[02:55:11] Neil Slade:  
+Yeah.
+
+[02:55:12] Art Bell:  
+if he were to do the exercises you are talking about,
+
+[02:55:15] Neil Slade:  
+Yeah.
+
+[02:55:16] Art Bell:  
+would it possibly compromise his ability to function in the reptilian manner, which he has to do to be successful?
 
 [02:55:25] Neil Slade:  
 No, I don't think so. You know, look at World War II. You know, the people who won the war were the ones who were better organized, better cooperative, had a better view of

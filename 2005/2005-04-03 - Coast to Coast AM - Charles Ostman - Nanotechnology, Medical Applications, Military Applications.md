@@ -458,10 +458,10 @@ Yes.
 It's exactly as you say. Except the one time I decide to act on it, guess what? It's the time I was wrong.
 
 [00:36:21] Art Bell:  
-Really? So -
+Really?
 
-[00:36:21] Caller 10 (Brian):  
-I've got like a 180 degree out of phase on that.
+[00:36:23] Caller 10 (Brian):  
+So I've got like a 180 degree out of phase on that.
 
 [00:36:25] Art Bell:  
 Well, in that case, you know how to act.
@@ -2324,7 +2324,13 @@ I'd like to start by saying new spy equipment. I heard a show that George did al
 Okay.
 
 [02:29:49] Caller 21:  
-And over-the-counter spy equipment is very effective and very advanced, and I was wondering how that might affect this kind of thing. But not only that, I mean, I'd like to, I like to reference Michael Crichton again by saying sometimes we're so enamored by what we can accomplish and we just don't think about whether we should or not.
+And over-the-counter spy equipment is very effective and very advanced, and I was wondering how that might affect this kind of thing.
+
+[02:29:57] Art Bell:  
+Ah.
+
+[02:29:57] Caller 21:  
+But not only that, I mean, I'd like to, I like to reference Michael Crichton again by saying sometimes we're so enamored by what we can accomplish and we just don't think about whether we should or not.
 
 [02:30:10] Art Bell:  
 Oh well, bingo.

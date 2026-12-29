@@ -473,10 +473,16 @@ That you could carry it someplace and then hide it.
 Right.
 
 [00:37:55] Richard C. Hoagland:  
-Well, the portability is defeated if you have a lot of mass shielding to keep it from being detected by Geiger counters and other things. By its very nature, it has to be relatively unshielded because it takes several feet of concrete or steel or tungsten or something super dense to shield it, so you could not detect it. So then, your sources, I believe, are in error.
+Well, the portability is defeated if you have a lot of mass shielding to keep it from being detected by Geiger counters and other things. By its very nature, it has to be relatively unshielded because it takes several feet of concrete or steel or tungsten or something super dense to shield it, so you could not detect it.
 
-[00:38:20] Art Bell:  
-Well, maybe if you're right, then they ought to be able to find this weapon before anything could ever happen.
+[00:38:18] Art Bell:  
+So then-
+
+[00:38:19] Richard C. Hoagland:  
+So your sources, I believe, are in error. And this is the good news.
+
+[00:38:21] Art Bell:  
+Well, maybe so, but if you're right, then they ought to be able to find this weapon before anything could ever happen.
 
 [00:38:27] Richard C. Hoagland:  
 Provided they know enough to look. So you know where my target of choice. If I was Bin Laden and I had done what I had done, assuming, of course, he's the sole proprietor behind this, and we don't really know that yet. We haven't seen the evidence, but the circumstantial evidence is in. It indicates that he's.

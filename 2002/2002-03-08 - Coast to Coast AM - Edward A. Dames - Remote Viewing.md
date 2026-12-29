@@ -2279,10 +2279,10 @@ Yes, we did another show, and I guess I would have to catch you up on all of tha
 Oh yes, yes there is. But we have to sit down with geologists and make sure we're on the same sheet of music about what the reference search terms are. What are they referring to? Let's say the Mohorovičić layer or something like that, the origin of it or something like that, and actually work with the experts.
 
 [02:39:42] Art Bell:  
-Or is there a core of hot lava in the earth, is it solid iron?
+Or is there a core of hot lava in the earth, is it solid iron? Uh, I've heard-
 
 [02:39:49] Edward A. Dames:  
-We can give what we do in our projects is we run controls. For instance, I have a couple of international reporters and I use them as controls a lot. They have no idea of what targets they've been given. They're just tasked with a couple of random numbers, and and they're making so. We would if we were to run a project like this, which is heavily front loaded with our what we taught in school, that those ideas, we would have to use controls.
+We can give- What we do in our projects is we run controls. For instance, I have a couple of international reporters and I use them as controls a lot. They have no idea of what targets they've been given. They're just tasked with a couple of random numbers, and and they're making so. We would if we were to run a project like this, which is heavily front loaded with our what we taught in school, that those ideas, we would have to use controls.
 
 [02:40:16] Art Bell:  
 All right, well Ed, we're coming to the end of it once again. Always absolutely fascinating tonight, definitely no exception. What a pleasure to have you on the air.

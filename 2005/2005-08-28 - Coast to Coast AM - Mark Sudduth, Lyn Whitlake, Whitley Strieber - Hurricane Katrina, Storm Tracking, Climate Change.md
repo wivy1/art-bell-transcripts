@@ -572,7 +572,13 @@ Well, we were doing storm chasing before there was such a terminology.
 That's right. You and I did it. I, you were more of the maniacal suspect in doing this than was I at the time, but I loved it. I admit it. I loved it, and we're lucky we didn't get killed, Lyn. Huh. All right, so here comes this monster hurricane. We were talking on the phone earlier when I asked you to be on with me about the temperatures in the Gulf. You know, it's sort of in passing mentioned in some of the television coverage, but there are astounding temperatures in the Gulf. The water is the engine that drives and builds these monsters. To what degree is that true, Lyn?
 
 [00:54:40] Lyn Whitlake:  
-Well, this is because see, hurricane doesn't run off of water; it runs off of water vapor. And the warmer the water temperature, the more readily the water evaporates into the atmosphere, and it's the water vapor that provides the energy to the hurricane, and once, as an example, you get a hurricane such as this massive storm we have now, to pass over the water, it'll get upwelled quite a bit, and the water temperature will drop considerably. Then, if we have additional hurricanes over that same area later on this season, they will probably not be anything like what we're experiencing out there right now.
+Well, this is because see, hurricane doesn't run off of water; it runs off of water vapor. And the warmer the water temperature, the more readily the water evaporates into the atmosphere, and it's the water vapor that provides the energy to the hurricane,
+
+[00:54:57] Art Bell:  
+Mm-hmm.
+
+[00:54:58] Lyn Whitlake:  
+and once, as an example, you get a hurricane such as this massive storm we have now, to pass over the water, it'll get upwelled quite a bit, and the water temperature will drop considerably. Then, if we have additional hurricanes over that same area later on this season, they will probably not be anything like what we're experiencing out there right now.
 
 [00:55:18] Art Bell:  
 In other words, this hurricane is absorbing the real hot stuff, and
@@ -1550,7 +1556,13 @@ No, there wasn't. At 3 o'clock, when I actually had the ability to leave the cit
 I wonder. I also wonder how many people are going to be caught on the highways.
 
 [02:18:48] Caller 4:  
-I saw significant number of people that don't have the ability. New Orleans is has a high level of poverty. 24% of the people in New Orleans live in poverty, and they just don't have the ability to leave. And Mayor Nagin was trying to commandeer some public transportation buses.
+I saw significant number of people that don't have the ability. New Orleans is has a high level of poverty. 24% of the people in New Orleans live in poverty,
+
+[02:19:00] Art Bell:  
+Right.
+
+[02:19:00] Caller 4:  
+and they just don't have the ability to leave. And Mayor Nagin was trying to commandeer some public transportation buses.
 
 [02:19:09] Art Bell:  
 He mentioned that buildings and vehicles could be commandeered.
@@ -2348,7 +2360,13 @@ Oh, hi, sir. How you doing?
 I'm all right. Where are you?
 
 [03:09:29] Caller 17:  
-I'm in Lafayette, Louisiana. But we left New Orleans. I left first across the causeway, went I-12 to Baton Rouge. It was wonderful. There was no traffic. I was going 65 miles an hour. And then when I got to Lafayette, about four hours later, the causeway I-12 was a parking lot.
+I'm in Lafayette, Louisiana.
+
+[03:09:32] Art Bell:  
+Okay.
+
+[03:09:32] Caller 17:  
+But we left New Orleans. I left first across the causeway, went I-12 to Baton Rouge. It was wonderful. There was no traffic. I was going 65 miles an hour. And then when I got to Lafayette, about four hours later, the causeway I-12 was a parking lot.
 
 [03:09:54] Art Bell:  
 Parking lot?
@@ -2798,7 +2816,13 @@ Yes. Good morning.
 Good morning.
 
 [03:31:59] Caller 27 (Ted):  
-I'm Ted here in Butte La Rose, Louisiana, on the Atchafalaya River, which is the old Mississippi floodway where they built the dam. I wanted to answer that caller's question. He was comparing earlier. He was comparing apples and oranges. What's happening now has no bearing on whether or not there's a spillway above New Orleans, which there is. There's quite an extensive flood control program, but that's for in the spring whenever all the snow melts up north and comes down the Mississippi.
+I'm Ted here in Butte La Rose, Louisiana, on the Atchafalaya River, which is the old Mississippi floodway
+
+[03:32:10] Art Bell:  
+Yes, sir.
+
+[03:32:10] Caller 27 (Ted):  
+where they built the dam. I wanted to answer that caller's question. He was comparing earlier. He was comparing apples and oranges. What's happening now has no bearing on whether or not there's a spillway above New Orleans, which there is. There's quite an extensive flood control program, but that's for in the spring whenever all the snow melts up north and comes down the Mississippi.
 
 [03:32:37] Art Bell:  
 Okay.

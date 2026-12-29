@@ -569,10 +569,22 @@ Metallic.
 And he told us next that as abruptly as the second episode began, his smoking ceased. He rolled down the windows of his car, and the smoke naturally ventilated out. He proceeded to cross the railroad crossing and never told his wife about that second incident for several months. Now, if the Guinness Book of World Records has a category remaining calm under fire, we would like to nominate Peter Jones.
 
 [01:04:39] Art Bell:  
-You. Here's another thing. Many times at the scene of what appears to be spontaneous human combustion, is said there is a sweet smell. Correct. Well, I was in Vietnam, Larry, and I can tell you there's nothing sweet about the smell of burning human flesh. And so, why would there be this? Why would there be this difference? I mean, it's. You have confirmed to Flesh, never.
+Phew. Here's another thing. Many times at the scene of what appears to be spontaneous human combustion, is said there is a sweet smell.
+
+[01:04:50] Larry Arnold:  
+Correct.
+
+[01:04:51] Art Bell:  
+Well, I was in Vietnam, Larry, and I can tell you there's nothing sweet about the smell of burning human flesh. And so, why would there be this? Why would there be this difference? I mean, it's. You have confirmed to Flesh, never.
 
 [01:05:26] Larry Arnold:  
-Never forget it. It only occurs at a fire scene. Sometimes even we've been told for years at a fatal fire scene.
+Never forget it. It only occurs at a fire scene. Sometimes even we've been told for years-
+
+[01:05:31] Art Bell:  
+Mm-hmm.
+
+[01:05:32] Larry Arnold:  
+At a fatal fire scene.
 
 [01:05:33] Art Bell:  
 Yes.

@@ -1198,7 +1198,13 @@ Yes, it's the end of the bananas unless something's done about unless they intro
 Well, that's horrible. That's horrible.
 
 [02:06:48] Bryan Sykes:  
-Yeah, yeah. But that's the danger of cloning. So any species that relies on reproduction without sex, without males and females, is taking that risk. We, of course, and the reason is that you have genetic identity, but and that's actually why sexual reproduction with males and females takes place at all. It's so that you mix up the genes at each generation, and you protect the species against this kind of mass elimination by parasites, or funguses, or viruses or whatever. So even so, in our case, there's been tremendous epidemics, pandemics. Even there's one going on with AIDS, of course now. But it won't kill everybody because there's genetic variation to make sure a few survive at the very least.
+Yeah, yeah. But that's the danger of cloning. So any species that relies on reproduction without sex, without males and females, is taking that risk. We, of course, and the reason is that you have genetic identity, but and that's actually why sexual reproduction with males and females takes place at all. It's so that you mix up the genes at each generation, and you protect the species
+
+[02:07:22] Art Bell:  
+Sure.
+
+[02:07:23] Bryan Sykes:  
+against this kind of mass elimination by parasites, or funguses, or viruses or whatever. So even so, in our case, there's been tremendous epidemics, pandemics. Even there's one going on with AIDS, of course now. But it won't kill everybody because there's genetic variation to make sure a few survive at the very least.
 
 [02:07:46] Art Bell:  
 Right. Since you're a geneticist, I have got a, I've really got a, what I think is a good question for you. Many times on this program, we talk about aliens, as in from another, you know, world, another planet, another whatever. Yeah. Okay. And they're lovingly called grays. And I, you know, I've always wondered with all the interracial breeding that's going on, and boy, there's a lot of it going on in the world right now. Eventually, and it would be you that I'd have to ask, and I will after the break. Won't we all be grays? Aren't we on the way to becoming the grays ourselves? Think about that. Aren't we well underway right now? Aren't we headed toward becoming what we talk about, the grays?

@@ -113,7 +113,13 @@ You're going pretty slow already. So you're in Sacramento.
 Okay. Now, on June 5th, as you know, our former president Ronald Reagan died, and on that date, it made me feel very, very sad. And so what I did, I decided, as I was living in Sacramento, that I would take my camera and go to the state capitol for memory's sake. I wanted to go ahead and just take photos of what was going on that evening.
 
 [00:16:18] Art Bell:  
-Yes. Well, many of us were very sad that. That's right. Very sad. Yes. So.
+Yes. Well, many of us were very sad that-
+
+[00:16:20] Caller 2:  
+That's right.
+
+[00:16:20] Art Bell:  
+Very sad. Yes. So?
 
 [00:16:22] Caller 2:  
 Well, here's the situation. So, down in Sacramento at the state capitol, I've got my digital camera with me, and I was there at around 8:05 p.m.

@@ -92,7 +92,7 @@ Yeah. Well, see, that's what I'm wondering. It was just the weirdest thing, righ
 Was it that kind of brightness?
 
 [00:11:06] Caller 1:  
-It was that bright. It was like a white light, right? But like it wasn't like I couldn't see. I could see all around me, and I'm just like, what is going on? And then it stopped. I looked at my friends and they're like, "What the heck just happened?" Right? We're all dumbfounded. Then a park ranger. This is the weird part, right? A park ranger comes up through the bushes. I don't know what he was doing down there, right? But he comes up and he said, "What the heck was that light?"
+It was that bright. It was like a white light, right? But like it wasn't like I couldn't see. I could see all around me, and I'm just like, what is going on? And then it stopped. I looked at my friends and they're like, "What the heck just happened?" Right? We're all dumbfounded. Then a park ranger. This is the weird part, right? A park ranger comes up through the bushes. I don't know what he was doing down there, right? But he comes up and we said, "What the heck was that light?"
 
 [00:11:28] Art Bell:  
 He asked you?

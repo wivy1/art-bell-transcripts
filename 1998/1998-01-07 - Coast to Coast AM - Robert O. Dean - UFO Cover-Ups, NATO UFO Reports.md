@@ -505,7 +505,7 @@ Are none,
 None.
 
 [00:22:17] Art Bell:  
-You don't hold out any little part of you that says maybe I was fed disinformation, maybe the documents were BS, maybe the photographs were hoaxed up.
+You don't hold out any little part of you that says maybe I was fed disinformation, maybe the documents were BS, maybe the photographs were hoked up.
 
 [00:22:27] Robert O. Dean:  
 Well, from the very beginning, I was a little bit skeptical. I've always been that way. I was trained to be a skeptic. But, Art, I've spent over 30 years at this, close to forty now, and I've looked at so damn much evidence, both in the military and out, and the evidence that I also was able to collect when I worked with FEMA. And the evidence for me is beyond a doubt. I have no more doubts about the reality of it. My big problem is that I'm worried about our constitutional system in this country.

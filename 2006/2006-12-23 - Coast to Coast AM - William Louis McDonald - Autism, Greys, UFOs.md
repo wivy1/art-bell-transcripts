@@ -1065,14 +1065,23 @@ I'm sure that's right. Yeah, I'm sure that's right.
 [02:35:01] Art Bell:  
 Yeah, I don't know how you're doing it. I really don't.
 
+[02:35:02] William Louis McDonald:  
+Well, you know-
+
 [02:35:03] Art Bell:  
-You know, I've seen the effects of it, and I don't know how.
+I've seen the effects
+
+[02:35:04] William Louis McDonald:  
+You get used to it.
+
+[02:35:05] Art Bell:  
+of it, and I don't know how.
 
 [02:35:07] William Louis McDonald:  
-You get used to it, Art. You know, I mean, listen,
+You get used to it, Art. You know, I mean, listen, you survive.
 
 [02:35:10] Art Bell:  
-You've been on a lot of time, Bill. Daphne in Seattle, you're on with Bill McDonald.
+We've been on a lot of time, Bill. Daphne in Seattle, you're on with Bill McDonald.
 
 [02:35:16] Caller 14 (Daphne):  
 Hello, I just wanted to call and say a few things. I'm a speech pathologist and also a mother of a child with autism, and I wanted to bring up the alternative therapies that aren't very well received by many doctors, and a lot of us mothers are basically shunned for going that direction. And wanted to find out if you are familiar with the five levels of healing that have been brought up by Dr. Klinghardt.

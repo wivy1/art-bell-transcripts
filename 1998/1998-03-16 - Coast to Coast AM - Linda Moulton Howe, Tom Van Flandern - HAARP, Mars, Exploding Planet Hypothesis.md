@@ -1298,7 +1298,7 @@ And in fact, with our technology, as best we know it, the answer would be no. Be
 What is your belief about time?
 
 [02:30:15] Tom Van Flandern:  
-Well, as I mentioned before, time would be in this alternative model of the nature of the universe, it would be infinite. It doesn't passes, comes into or passes out of existence, but rather forms in the universe simply get built up and destroyed. That is, but destroyed just means broken down into much smaller, tiny pieces. The energy remains. Energy becomes something else. Yes, as extremely tiny particles. Things in the universe are always changing form, but never really passing into or out of existence. So time would simply the universe.
+Well, as I mentioned before, time would be in this alternative model of the nature of the universe, it would be infinite. That is, nothing ever really passes, comes into or passes out of existence, but rather forms in the universe simply get built up and destroyed. That is, but destroyed just means broken down into much smaller, tiny pieces. The energy remains. Energy becomes something else. Yes, as extremely tiny particles. Things in the universe are always changing form, but never really passing into or out of existence. So time would simply the universe.
 
 [02:31:06] Art Bell:  
 So there really is no time. Time is our invention. It's the measurement of two objects or three objects or relative movement. Time is really nothing at all except our way of measuring change.

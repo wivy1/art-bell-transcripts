@@ -531,10 +531,10 @@ I mean, everybody's saying this is an attack on freedom and liberty and everythi
 Well, for the people who heard his wording, it just sounded. It just sent a chill down my spine. I thought, oh, here it comes. I hope it doesn't happen, but you know.
 
 [00:54:37] Art Bell:  
-I'm with you, sir. Thank you. I hope that we can in some way increase security. Everybody's going to understand that. And right now, I understand as much air rage as there has been around the country, almost everybody is in full, complete understanding of why they're not going anywhere right now. Why nobody's going anywhere right now? Why air shipments are stalled, stopped, and why passengers are either stranded or unable to move as they would have otherwise. Everybody understands. But it is eerie. Oh God, it's eerie. I, you know, out here in the desert, we're right in McCarran's flight path to San Francisco, and so on any given day here, the sky is full of contrails and airplanes. And it's just eerie. It's silent. It's dead. I'm sure many, if not most, of you have experienced the same thing. It's really eerie. East of the Rockies, you're on the air.
+I'm with you, sir. Thank you. I hope that we can in some way increase security. Everybody's going to understand that. And right now, I understand as much air rage as there has been around the country, almost everybody is in full, complete understanding of why they're not going anywhere right now. Why nobody's going anywhere right now? Why air shipments are stalled, stopped, and why passengers are either stranded or unable to move as they would have otherwise. Everybody understands. But it is eerie. Oh God, it's eerie. I, you know, out here in the desert, we're right in McCarran's flight path to San Francisco, and so on any given day here, the sky is full of contrails and airplanes. And it's just eerie. It's silent. It's dead. I'm sure many, if not most, of you have experienced the same thing. It's really eerie. East of the Rockies, you're on the air. Hello.
 
 [00:55:37] Caller 7 (Josh):  
-Hello. Hi, this is Josh. I'm in Omaha. I'm a 22-year-old college student here.
+Hi, Art, this is Josh. I'm in Omaha. I'm a 22-year-old college student here.
 
 [00:55:41] Art Bell:  
 Yes, Josh.
@@ -759,16 +759,28 @@ I hear you, and I take your call really to heart. Thank you.
 Thank you.
 
 [01:12:52] Art Bell:  
-Take care. I do really take that call to heart, and you should too. It may well be that for the great masses there is no. We are not yet to the point where we can successfully deal with our own primitive feelings. Oh, I don't know. That's pretty scary to hear him talk about that. That's pretty scary in a way, isn't it? And yet it's also at a base level very understandable, but scary. First-time caller line. You're on the air.
+Take care. I do really take that call to heart, and you should too. It may well be that for the great masses there is no. We are not yet to the point where we can successfully deal with our own primitive feelings. Oh, I don't know. That's pretty scary to hear him talk about that. That's pretty scary in a way, isn't it? And yet it's also at a base level very understandable, but scary. First-time caller line. You're on the air. Hello.
 
 [01:13:28] Caller 11 (Terry):  
-Hello. Hello, Art. This is Terry in Mobile, Alabama.
+Hello, Art. This is Terry in Mobile, Alabama.
 
 [01:13:30] Art Bell:  
 Hi, Terry.
 
 [01:13:31] Caller 11 (Terry):  
-I have the correct quatrain for you-the one that all the Nostradamus experts said after the '93 explosion applied.
+I have the correct quatrain for you-
+
+[01:13:34] Art Bell:  
+Oh!
+
+[01:13:34] Caller 11 (Terry):  
+The one that all the Nostradamus experts-
+
+[01:13:36] Art Bell:  
+Oh. Okay.
+
+[01:13:36] Caller 11 (Terry):  
+Said after the '93 explosion applied.
 
 [01:13:38] Art Bell:  
 All right. Well, you heard me read what's flying around on the internet, right?
@@ -1141,10 +1153,10 @@ So, in other words, then you don't think the action, for example, that we took i
 No, I you know I think people have got to see the hidden history of the true history of something like that, and in Afghanistan.
 
 [01:37:49] Art Bell:  
-All right, I'd like to point out to you. Listen, I appreciate your calls. Goodbye. But there are hidden histories on both sides, and I know that we haven't been angels. I know that we have had covert operations, and we've overthrown governments or had them overthrown, and we've done our own assassinations and all the rest of it. Anybody would think otherwise is naive. But to suggest we are the evil incarnate. And then probably to go on and suggest that what happened in New York is just punishment for that evil nature and the evil that we have done throughout the world is crazy, absolutely crazy. We have behaved as we've had to behave internationally. We've been dealing with the Russians and Chinese now and many others who do not wish us well, and we've had to get down there in the trenches and fight with them, and that's not always a pretty thing. And so we have not always acted in a pretty way. But still, as I look at our Constitution, even our corporate nation, see, I'm on your side there. Sure, we're a nation of corporations. So what? We do have something that the rest of the world does not have. By and large, we have these precious freedoms. You and I may certainly agree that they're to some degree threatened by what's going on right now. The rest of it sounds like party line to me. Oh, west of the Rockies, you're on the air.
+All right, I'd like to point out to you. Listen, I appreciate your calls. Goodbye. But there are hidden histories on both sides, and I know that we haven't been angels. I know that we have had covert operations, and we've overthrown governments or had them overthrown, and we've done our own assassinations and all the rest of it. Anybody would think otherwise is naive. But to suggest we are the evil incarnate. And then probably to go on and suggest that what happened in New York is just punishment for that evil nature and the evil that we have done throughout the world is crazy, absolutely crazy. We have behaved as we've had to behave internationally. We've been dealing with the Russians and Chinese now and many others who do not wish us well, and we've had to get down there in the trenches and fight with them, and that's not always a pretty thing. And so we have not always acted in a pretty way. But still, as I look at our Constitution, even our corporate nation, see, I'm on your side there. Sure, we're a nation of corporations. So what? We do have something that the rest of the world does not have. By and large, we have these precious freedoms. You and I may certainly agree that they're to some degree threatened by what's going on right now. The rest of it sounds like party line to me. Oh, west of the Rockies, you're on the air. Hello.
 
 [01:39:27] Caller 15 (Mary Ellen):  
-Hello. Hello there.
+Hello there.
 
 [01:39:28] Art Bell:  
 Hi.

@@ -1504,7 +1504,13 @@ I understand that, but I'm trying to tell you.
 I hear you.
 
 [01:40:58] Caller 8:  
-That when in your heart and whenever in everyone else's heart, when they're trying to do something good, the consciousness becomes one. There will never be negative repercussions to that.
+That, that-
+
+[01:40:59] Art Bell:  
+Trust me.
+
+[01:40:59] Caller 8:  
+When in your heart and whenever in everyone else's heart, when they're trying to do something good, the consciousness becomes one. There will never be negative repercussions to that.
 
 [01:41:09] Art Bell:  
 All right, I look, I hear you, sir. Thank you, Ed. Would you care to comment on that? Let us, for the sake of the discussion, because I'm a believer now, Ed. I've seen it work six times, and I'm not that much of a believer in coincidence. So, you know, I think it's real, this power that we tried. But what he just said is that there's no way that there could be negative repercussions ever. Now, do you agree or disagree with that, with regard to the kind of experiments that? I'm curious what you have to say.
@@ -2010,7 +2016,7 @@ The one I use for me. We're going to have a lot of layoffs because the Asians ar
 In other words, imports are going to go through the roof.
 
 [02:05:58] Ed Dames:  
-That's right. And there's a lot and a lot of layoffs. So we let's use you as an example. Let's say that Chancellor Broadcasting says, "Art, need to lay you off." And all of a sudden, the payments on your hot tub or whatever can't be made. So what do you do? You go and you hate to do it, but you have to cash in that CD of yours early. Take the hit. You come out with a cash to pay your bills.
+That's right. And there's a lot and a lot of layoffs. So we get the- let's, let's use you as an example. Let's say that Chancellor Broadcasting says, "Art, need to lay you off." And all of a sudden, the payments on your hot tub or whatever can't be made. So what do you do? You go and you hate to do it, but you have to cash in that CD of yours early. Take the hit. You come out with a cash to pay your bills.
 
 [02:06:29] Art Bell:  
 Not my hot tub, Ed.

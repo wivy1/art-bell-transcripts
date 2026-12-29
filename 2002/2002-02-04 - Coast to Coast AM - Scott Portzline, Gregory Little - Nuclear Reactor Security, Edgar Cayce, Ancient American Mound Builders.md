@@ -236,10 +236,10 @@ Right?
 And that will how reliably tell us?
 
 [00:14:26] Gregory Little:  
-Well, that'll tell us pretty darn reliably about when this individual's ancestors left their major group. Now, for example, if their major group was in say Asia, and they left there in 50,000 BC, and they started interbreeding with other groups, based upon a number of factors, we can take an individual who was who came from that lineage of the people who left Asia in 50,000 BC, and pretty much pinpoint that. We know that then. It's a fascinating area of research that, like I say, it's revolutionized virtually all of both archaeology and genetics. How
+Well, that'll tell us pretty darn reliably about when this individual's ancestors left their major group. Now, for example, if their major group was in say Asia, and they left there in 50,000 BC, and they started interbreeding with other groups, based upon a number of factors, we can take an individual who was who came from that lineage of the people who left Asia in 50,000 BC, and pretty much pinpoint that. We know that then. It's a fascinating area of research that, like I say, it's revolutionized virtually all of both archaeology and genetics.
 
 [00:15:07] Art Bell:  
-Far back does it take us?
+How far back does it take us?
 
 [00:15:09] Gregory Little:  
 It can go back as far as humanity goes. In fact, we can do the same thing with animals; they carry mitochondria also. So we can. It's

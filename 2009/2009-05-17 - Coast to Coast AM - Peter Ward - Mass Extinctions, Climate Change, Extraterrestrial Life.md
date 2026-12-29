@@ -254,7 +254,7 @@ No, and that brings me to, gosh, this is if you pay me to do this, it's great. T
 Cooler, better aliens.
 
 [00:46:56] Peter Ward:  
-Plus, the atmosphere-you can land, you can parachute in, you could have airplanes on it. If the atmosphere is as thick as Earth's, great.
+Plus, the atmosphere-you can land, you can parachute in, you could have airplanes on it. If the atmosphere is as thick as Earth's, great place to go.
 
 [00:47:04] Art Bell:  
 Could you? Could you? Yeah, but could you go? Ah, or would you go? Boom.

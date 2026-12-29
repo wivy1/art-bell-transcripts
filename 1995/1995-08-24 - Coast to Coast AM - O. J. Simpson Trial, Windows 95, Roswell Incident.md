@@ -2814,10 +2814,16 @@ Well, yeah, it's a new operating system.
 Yeah, and I don't know. We lost a lot of our things originally, but I think he got them back. But it's pretty scary to go through it.
 
 [02:49:52] Art Bell:  
-Yeah, I know. I wouldn't wish it on anyone.
+Yeah, I know. I know.
+
+[02:49:53] Caller 38 (Sue):  
+I wouldn't wish it on anyone.
+
+[02:49:55] Art Bell:  
+Well-
 
 [02:49:55] Caller 38 (Sue):  
-Well, I don't. I think we were better off to the way it was.
+I don't. I think we were better off to the way it was.
 
 [02:49:58] Art Bell:  
 Really?

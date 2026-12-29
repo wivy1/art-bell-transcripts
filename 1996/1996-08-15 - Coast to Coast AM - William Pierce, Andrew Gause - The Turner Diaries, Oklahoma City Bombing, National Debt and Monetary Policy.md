@@ -584,7 +584,7 @@ In your book, there is a very provocative chapter about the day of the rope. The
 Yes. You know there was a civil war going on in the book, and the revolutionaries had captured Southern California, but they had not pacified Southern California. There was all sorts of turmoil going on. There was sniping and assassination and sabotage, and so the
 
 [01:05:15] Art Bell:  
-Of like Southern California today.
+Kind of like Southern California today.
 
 [01:05:17] William Pierce:  
 Yeah, sort of like Southern California today. And so there was a pacification program which involved hanging an awful lot of people in order to calm things down. A very unpleasant episode in the book, but one which seems to have stuck in the minds of most of the readers.

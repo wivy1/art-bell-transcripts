@@ -516,7 +516,13 @@ I think when we're dealing with a ghost phenomena, a ghost is like a photograph.
 I've heard that too.
 
 [00:39:57] Brad Steiger:  
-Yeah. So again, there are happy ghosts, but the ones that we seem to hear about, without question, happen around violent death, as we said, of some nature, great emotion involved, and unfortunately, too often, the emotion of hatred. So in this particular case, now did I answer your question? I'm sorry.
+Yeah. So again, there are happy ghosts, but the ones that we seem to hear about, without question, happen around violent death,
+
+[00:40:05] Art Bell:  
+Right.
+
+[00:40:05] Brad Steiger:  
+As you said, of some nature, great emotion involved, and unfortunately, too often, the emotion of hatred. So in this particular case, now did I answer your question? I'm sorry.
 
 [00:40:17] Art Bell:  
 Well, I think you did, but you threw a kink in it when you talked about happy ghosts. Yeah. I too have heard of them. So what does that add up to then? Does that add up to some souls who want to be here can be here? Otherwise,

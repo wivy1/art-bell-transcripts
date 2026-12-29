@@ -2048,16 +2048,31 @@ Theirs, because to my knowledge, there is nothing that I have done to, you know,
 Yeah.
 
 [02:00:57] Caller 20 (James):  
-Also, second question is. Well, that wasn't exactly okay. Okay. Well.
+Also, second question is-
+
+[02:00:59] Art Bell:  
+Well, that wasn't exactly-
+
+[02:01:01] Caller 20 (James):  
+Okay. Okay. Well-
 
 [02:01:02] Art Bell:  
-Was that a question? Are you asking
+Was that a question? Are you asking why that is happening?
 
 [02:01:03] Caller 20 (James):  
-What can I do to ensure that this will stop happening? Okay.
+What can I do to ensure that this will stop happening?
+
+[02:01:09] Art Bell:  
+Okay.
 
 [02:01:10] Evelyn Paglini:  
-Okay. Once again, I'm going to repeat it. If I'm in a negative cycle, I'm going to do a cleansing. Okay. Once I do that, I can do an attraction for prosperity and better business.
+Okay. Once again, I'm going to repeat it. If I'm in a negative cycle, I'm going to do a cleansing.
+
+[02:01:14] Caller 20 (James):  
+Okay.
+
+[02:01:15] Evelyn Paglini:  
+Once I do that, I can do an attraction for prosperity and better business.
 
 [02:01:19] Caller 20 (James):  
 Okay.
@@ -2606,7 +2621,13 @@ That's a really good question, Evelyn.
 Yes, it is a very good question, and there are many people out there who will shut down their psychic ability. They will not allow it to rise to the surface. They don't want to deal with it, or they don't know how to deal with it, or they are afraid of it.
 
 [02:27:25] Art Bell:  
-Yeah, but is there? Yeah, but is there a natural? Are there some people who are as there are people who are blind or deaf, Evelyn? Despite how they might try, it's just not within their grasp.
+Yeah, but is there-
+
+[02:27:26] Evelyn Paglini:  
+So they will numb themselves.
+
+[02:27:27] Art Bell:  
+Yeah, but is there a natural- Are there some people who are as there are people who are blind or deaf, Evelyn? Despite how they might try, it's just not within their grasp.
 
 [02:27:38] Evelyn Paglini:  
 No, everyone has latent psychic abilities. It's just that they have to find out where their niche is.

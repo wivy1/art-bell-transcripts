@@ -425,7 +425,13 @@ Yes,
 We actually told them who we are, and they could see some of us, but they wouldn't listen. They wouldn't listen. They were much interested in the resources instead of the people. We've been there for generations.
 
 [00:54:32] Art Bell:  
-But everybody who came was more interested in the resources. Oh yeah, yeah. Mhm.
+But everybody who came was more interested in the resources.
+
+[00:54:35] Efiong Sam:  
+Oh yeah, yeah.
+
+[00:54:36] Art Bell:  
+Mhm.
 
 [00:54:37] Efiong Sam:  
 That that's it.
@@ -2942,7 +2948,7 @@ Correct.
 I don't know what else would do it.
 
 [03:06:13] Caller 27:  
-Would that clear your mind if you saw a miracle? I mean, you asked the question. You put the question to us. If you were in the presence of
+Would that clear your mind if you saw a miracle? I mean, you asked the question. You put the question to us. If you were in the presence of God.
 
 [03:06:26] Art Bell:  
 God.

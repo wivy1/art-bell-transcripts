@@ -807,10 +807,10 @@ Okay, fine, but
 So it is. There is no time.
 
 [01:15:00] Art Bell:  
-Yes, but if
+Yes, but you, you-
 
 [01:15:00] Caller 3:  
-There is no time,
+If there is no time,
 
 [01:15:01] Art Bell:  
 You travel then to what event?
@@ -1437,7 +1437,7 @@ Yeah, and again, I've never heard any type of experience like this. I've listene
 I hope you're, boy, I hope you're wrong about that one.
 
 [01:49:36] Caller 12 (Gilbert):  
-Well, I was.
+Well, I was very involved in it.
 
 [01:49:37] Art Bell:  
 I hope that was not a vision of the future.
@@ -1910,7 +1910,13 @@ Yes, sir. I just want to relay experience I had. I guess about six years ago, I 
 My kind of job.
 
 [02:11:49] Caller 17 (Don):  
-Well, I usually got home around 6:30, and I usually did the same thing. When I walked through the door, I would put my lunch container on the counter, go to front door and turn the porch light off. Go in and kiss my wife and take my shower. Uh huh. The routine. Yeah, routine. Just about every day. And this particular morning, when I got home, I went through the routine and I went to go kiss my wife and she wasn't there. I said, So I went to the den and she was behind the door, and she looked very frightened. And I thought, what was wrong with her?
+Well, I usually got home around 6:30, and I usually did the same thing. When I walked through the door, I would put my lunch container on the counter, go to front door and turn the porch light off. Go in and kiss my wife and take my shower.
+
+[02:12:04] Art Bell:  
+Uh-huh. The routine.
+
+[02:12:05] Caller 17 (Don):  
+Yeah, routine. Just about every day. And this particular morning, when I got home, I went through the routine and I went to go kiss my wife and she wasn't there. I said, So I went to the den and she was behind the door, and she looked very frightened. And I thought, what was wrong with her?
 
 [02:12:22] Art Bell:  
 Yeah.

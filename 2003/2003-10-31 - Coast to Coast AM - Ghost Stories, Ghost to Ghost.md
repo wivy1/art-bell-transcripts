@@ -2143,7 +2143,13 @@ Oh, thanks. Yeah, this story begins in a hospital, actually, before the ghost, i
 Sure.
 
 [02:04:24] Caller 21 (Tim):  
-And the next morning he died, and immediately after that, just right at the same time, a clock stopped in her house and would not start back up again. A couple of months later, I was on a train from St. Louis to Minneapolis, which was oh several hundred miles away from where my dad died. Right. And when my dad had been in the hospital, he was in a coma for about a week. I kept meeting people that he worked with who were coming by the hospital, and they kept telling me, "Your dad is really proud of you. He talks about you all the time." And that that phrase, "Your dad is really proud of you," is important because several months later, when I'm on this train, I went to the car behind the one we were riding in, which they had cleared out the car because they were going to drop it off over overnight. But I had to go back there to use the bathroom because the bathroom in our car didn't work. There was one man back there, right, and a very old black man with white hair. And as I passed him, we made eye contact, and he said, "I talked to your father the other day. He's really proud of you."
+And the next morning he died, and immediately after that, just right at the same time, a clock stopped in their house and would not start back up again. A couple of months later, I was on a train from St. Louis to Minneapolis, which was oh several hundred miles away from where my dad died.
+
+[02:04:50] Art Bell:  
+Right.
+
+[02:04:51] Caller 21 (Tim):  
+And when my dad had been in the hospital, he was in a coma for about a week. I kept meeting people that he worked with who were coming by the hospital, and they kept telling me, "Your dad is really proud of you. He talks about you all the time." And that that phrase, "Your dad is really proud of you," is important because several months later, when I'm on this train, I went to the car behind the one we were riding in, which they had cleared out the car because they were going to drop it off over overnight. But I had to go back there to use the bathroom because the bathroom in our car didn't work. There was one man back there, right, and a very old black man with white hair. And as I passed him, we made eye contact, and he said, "I talked to your father the other day. He's really proud of you."
 
 [02:05:53] Art Bell:  
 Just out of the blue, he said that.

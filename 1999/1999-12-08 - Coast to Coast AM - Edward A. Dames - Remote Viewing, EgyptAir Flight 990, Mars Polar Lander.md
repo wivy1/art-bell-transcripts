@@ -542,13 +542,13 @@ Well, we swim aimlessly and complacently in the darkness. There's some real ligh
 All right, we have to get something out of the way, and I guess we better do it while we have the early hours here. I know that you've got a TRV session you did that predicts a terrorist act, and I want to be very careful here.
 
 [00:38:35] Edward A. Dames:  
-I don't want to mention the the the the the place though on on the. Okay, maybe
+I don't want to mention the the the the the place though on on the air.
 
 [00:38:41] Art Bell:  
-We better not. I think we better not do that.
+Okay, maybe we better not. I think that we better not do that. I-
 
 [00:38:44] Edward A. Dames:  
-I. No, I'll talk about it, but I do not want to mention the city. I will notify the appropriate authorities myself. I have my own contacts.
+No, I'll talk about it, but I do not want to mention the city. I will notify the appropriate authorities myself. I have my own contacts.
 
 [00:38:54] Art Bell:  
 All right, then let's leave. But the attack itself is. Let me tell the audience that I know where it's going to be. You have told me where it's going to be. So, with that in mind, maybe I ought to put this in a sealed envelope or something. I

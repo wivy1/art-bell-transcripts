@@ -924,7 +924,13 @@ I interviewed a very interesting gentleman named Matthew Alper. Have you ever he
 I haven't heard of him.
 
 [01:18:57] Art Bell:  
-But his hypothesis is that there is virtually a God part of the brain of our brains that we are predisposed to believe in a creator and a higher force, and this is a function of the brain which refuses to accept the possibility of mortality. With not a thing, but the worms crawl in and the worms crawl out, and so our brain, in its own self-defense, cooks up this need to worship. And indeed they find you know natives in the jungles who've not been around anybody, and they're worshiping the sun or something or doing sacrifices. They've you know cooked up something.
+But his hypothesis is that there is virtually a God part of the brain of our brains that we are predisposed to believe in a creator and a higher force, and this is a function of the brain which refuses to accept the possibility of mortality. With not a thing, but the worms crawl in and the worms crawl out, and so our brain, in its own self-defense, cooks up this need to worship.
+
+[01:19:30] Guillermo Gonzalez:  
+Mm-hmm.
+
+[01:19:31] Art Bell:  
+And indeed they find you know natives in the jungles who've not been around anybody, and they're worshiping the sun or something or doing sacrifices. They've you know cooked up something.
 
 [01:19:42] Guillermo Gonzalez:  
 Well, that's the naturalist interpretation of the human felt need for religious worship. That we it's a survival mechanism, and so that evolution concocted to try to project this image of a higher god. But I certainly don't buy into that interpretation. In fact, I think the evidence from neurosciences points strongly to the non-materiality of the mind. I'm getting away a far away.
@@ -1062,7 +1068,13 @@ It's published for the Congress and you can order a copy. And they had an issue,
 Oh,
 
 [01:32:17] Guillermo Gonzalez:  
-And so and then they had another person take the opposite position from me. So I took the con position, and I took it because of my personal conviction that we're alone in the galaxy, but also because there's lots of private funding being directed into SETI research. So there's no need for government funding, the Paul Allen Array, for example. And so the person that took the opposite point of view from me was Jill Tarter.
+And so and then they had another person take the opposite position from me. So I took the con position, and I took it because of my personal conviction that we're alone in the galaxy, but also because there's lots of private funding being directed into SETI research. So there's no need for government funding, the Paul Allen Array, for example.
+
+[01:32:41] Art Bell:  
+Mm-hmm.
+
+[01:32:42] Guillermo Gonzalez:  
+And so the person that took the opposite point of view from me was Jill Tarter.
 
 [01:32:46] Art Bell:  
 Of course, I can imagine.
@@ -1194,7 +1206,13 @@ Especially the atheists,
 Especially
 
 [01:40:56] Guillermo Gonzalez:  
-I would say Peter Ward, my colleague, has a very strong atheistic bias. But the best we could do as human beings is acknowledge our biases, put them on the table, and just present the evidence and hope that you're not fooling yourself and fooling others, and so we do note, for example, that there are some other scientists who have hinted at parts of our argument, and so that makes it more likely that we haven't just kind of invented it out of thin air and kind of fooled ourselves, and that other people have seen bits and pieces of it before us. But yeah, we just say that well, read the book and decide for yourself whether or not you think we're biased. But the first 10 chapters of the book are just empirical. They're just based on mainstream science. There's no religious or metaphysical assumptions anywhere in the first half of the book, where we just present the evidence, and then in the second half we just discuss its implications.
+I would say Peter Ward, my colleague, has a very strong atheistic bias. But the best we could do as human beings is acknowledge our biases, put them on the table, and just present the evidence and hope that you're not fooling yourself and fooling others, and so we do note, for example, that there are some other scientists who have hinted at parts of our argument, and so that makes it more likely that we haven't just kind of invented it out of thin air and kind of fooled ourselves, and that other people have seen bits and pieces of it before us.
+
+[01:41:36] Art Bell:  
+Mm-hmm.
+
+[01:41:37] Guillermo Gonzalez:  
+And but yeah, we just say that well, read the book and decide for yourself whether or not you think we're biased. But the first 10 chapters of the book are just empirical. They're just based on mainstream science. There's no religious or metaphysical assumptions anywhere in the first half of the book, where we just present the evidence, and then in the second half we just discuss its implications.
 
 [01:42:05] Art Bell:  
 If Jill Tarter was here, what do you think she'd be saying to you, or perhaps Seth?
@@ -2025,13 +2043,25 @@ Yeah, I don't know if I can. We can play definite or find definite answers to th
 Okay, you got a question for me?
 
 [02:36:53] Caller 8:  
-Yes, sir. This is about the ongoing discussion on the energy crisis. I was wondering if you had any information about higher powers that be and their influence on our government and leaders and whatnot in prohibiting the development or implication of alternative fuel vehicles. And my reasoning behind that's pretty simple.
+Yes, sir. This is about the ongoing discussion on the energy crisis.
+
+[02:36:58] Art Bell:  
+Mm-hmm.
+
+[02:37:00] Caller 8:  
+I was wondering if you had any information about higher powers that be and their influence on our government and leaders and whatnot in prohibiting the development or implication of alternative fuel vehicles. And my reasoning behind that's pretty simple.
 
 [02:37:15] Art Bell:  
 Hi, sir. You know what? I'm going to say the same thing the professor did. I can't possibly explain the psychology of our leadership or anybody would be even leading them around by the nose or anybody else for not proceeding with the obvious, and that is exploring other energy avenues. You know, that's almost an interesting question for you, Professor. We do seem to be on the cusp of a crisis, and that crisis would be in energy. There is, of course, only so many piles, groups of, I guess, puddles of oil under there, and we're going to eventually need something else. We don't seem to be moving in that direction, and that might weave back into sort of the survival question for mankind.
 
 [02:38:10] Guillermo Gonzalez:  
-I do think, yeah, it's a valid question. We will run out of petroleum and fossil fuels in general eventually, and we've managed to discover new, more efficient sources of energy at just the right time. First, it was wood burning, and England cut down its forests, unfortunately, just before they found the first coal reserves and figured out how to use them to fuel their fires. But now we've developed petroleum and then nuclear energy, so we gradually have more and more advanced sources of energy. And I'm hopeful that the next major source of energy will be fusion. In fact, I have a good friend who's a fusion engineer at the Princeton Tokamak, and I'm hopeful that maybe within a few decades we'll have a workable solution.
+I do think, yeah, it's a valid question. We will run out of petroleum and fossil fuels in general eventually,
+
+[02:38:17] Art Bell:  
+Mm-hmm.
+
+[02:38:18] Guillermo Gonzalez:  
+and we've managed to discover new, more efficient sources of energy at just the right time. First, it was wood burning, and England cut down its forests, unfortunately, just before they found the first coal reserves and figured out how to use them to fuel their fires. But now we've developed petroleum and then nuclear energy, so we gradually have more and more advanced sources of energy. And I'm hopeful that the next major source of energy will be fusion. In fact, I have a good friend who's a fusion engineer at the Princeton Tokamak, and I'm hopeful that maybe within a few decades we'll have a workable solution.
 
 [02:38:58] Art Bell:  
 And fusion, if it were a reality, would not produce the deadly byproducts that we presently get from the reactors we're running.
@@ -2253,7 +2283,13 @@ Positive. And the only way that you can really find anything is if you extrapola
 Yeah.
 
 [02:47:58] Caller 11:  
-And the likelihood of just you know one star and obviously there's probabilities. I'm sure you've got all the numbers for all this going on, but the only the extrapolation just is in my mind. I don't know, overwhelming. To that you know, there's smaller pop. You know, another life, another civilization get as far as it can. And you touched on you know that there's maybe just a brief amount of time where they could be radio friendly, could be for annihilation or who knows or whatever. But I mean, it's so astounding the possibility that we could get in touch with another one. I think that is very unlikely personally, but to rule it out, I think it's absolute that they exist out there. I mean, that's that
+And the likelihood of just you know one star and obviously there's probabilities. I'm sure you've got all the numbers for all this going on, but the only the extrapolation just is in my mind. I don't know, overwhelming. To that you know, there's smaller pop. You know, another life, another civilization get as far as it can. And you touched on you know that there's maybe just a brief amount of time where they could be radio friendly, could be for annihilation
+
+[02:48:27] Guillermo Gonzalez:  
+Right.
+
+[02:48:27] Caller 11:  
+or who knows or whatever. But I mean, it's so astounding the possibility that we could get in touch with another one. I think that is very unlikely personally, but to rule it out, I think it's absolute that they exist out there. I mean, that's that
 
 [02:48:44] Guillermo Gonzalez:  
 So you're saying that it may be a small probability, but the gain that you would have from a positive detection would right and compensate the small probability, so it's worth searching.

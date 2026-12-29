@@ -196,7 +196,13 @@ Hey, hey, Art, long-time listener. Can you hear me fine?
 I hear you. Sure.
 
 [00:23:31] Caller 3 (Ryan):  
-Wonderful. Ryan in Washington State, by the way. I'm getting your signal good up here. Good. But before you went off the air on Sirius,
+Wonderful. Ryan in Washington State, by the way. I'm getting your signal good up here.
+
+[00:23:37] Art Bell:  
+Good.
+
+[00:23:38] Caller 3 (Ryan):  
+But before you went off the air on Sirius,
 
 [00:23:42] Art Bell:  
 Yes,

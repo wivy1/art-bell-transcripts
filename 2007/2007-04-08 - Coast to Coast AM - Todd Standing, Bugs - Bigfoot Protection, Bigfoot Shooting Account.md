@@ -334,13 +334,7 @@ Yes, hello. Well, I think about the bees. Not to make too light of it, but God, 
 Yeah, I suppose even in the possible end of the world or food as we know it, you have to find some humor.
 
 [00:28:16] Caller 6:  
-Well, yes, and you know what they say about the arts that you know it's what keeps us from screaming too much.
-
-[00:28:20] Art Bell:  
-Oh, art! Oh, I just got that.
-
-[00:28:22] Caller 6:  
-Hey, pun optional. Yeah, but you know, I specifically called tonight to tell you to put you on to a word that was a new word to me, and the word is femtosecond. Are you hip to femtosecond?
+Well, yes, and you know what they say about the arts that you know it's what keeps us from screaming too much. Oh, Art! Oh, I just got that. Hey, pun optional. Yeah, but you know, I specifically called tonight to tell you to put you on to a word that was a new word to me, and the word is femtosecond. Are you hip to femtosecond?
 
 [00:28:36] Art Bell:  
 Say it again.

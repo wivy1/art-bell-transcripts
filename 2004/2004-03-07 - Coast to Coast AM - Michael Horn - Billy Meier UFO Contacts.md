@@ -1101,13 +1101,13 @@ Well, you know, in this same document, as I say, this is many pages long. In thi
 Well, right now, though, Michael, the actions that I see that we have taken, I see as still self-defensive. We were attacked. We didn't run over and attack any Islamic country or any training camps. Just be well. We did hit a few of those in Afghanistan a long time ago. But I mean, as more or less, we took no major act of war against the Islamic fundamentalists. They certainly did come after us. So,
 
 [01:43:57] Michael Horn:  
-So let me address how they have been addressing that, if I may.
+So let me address how they have been addressing that, if I may, okay?
 
 [01:44:01] Art Bell:  
-Okay, you may
+You may.
 
 [01:44:02] Michael Horn:  
-Take a sip of water here because we're doing some industrial strength here.
+Let me take a sip of water here because we're doing some industrial strength here.
 
 [01:44:05] Art Bell:  
 Oh yeah.

@@ -1354,16 +1354,22 @@ Laura, how do you spell that last name?
 Oh, Branigan.
 
 [01:39:58] Caller 25 (Joycelyn):  
-Branigan. Oh, that good old Irish
+Branigan. Oh, that good old Irish Branigan.
 
 [01:39:59] Art Bell:  
-Branigan. That's right.
+That's right.
 
 [01:40:00] Caller 25 (Joycelyn):  
-Okay, well I'm Irish too, so I know Branigan. Oh God, thank you so much. You think I can get it?
+Okay, well I'm Irish too, so I ought to know Branigan. Oh God, thank you so much. You think I can get it?
 
 [01:40:06] Art Bell:  
-Of course you can get it. Okay. Just go to the local record store and say that's what you want. Sing a little bit of it for them. They'll get it.
+Of course you can get it.
+
+[01:40:07] Caller 25 (Joycelyn):  
+Okay.
+
+[01:40:08] Art Bell:  
+Just go to the local record store and say that's what you want. Sing a little bit of it for them. They'll get it.
 
 [01:40:13] Caller 25 (Joycelyn):  
 Sing worth a darn, all right? But oh, I just that just haunts me.

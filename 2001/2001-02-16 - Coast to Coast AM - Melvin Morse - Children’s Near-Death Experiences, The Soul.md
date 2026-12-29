@@ -1382,10 +1382,7 @@ Yeah, yeah, obviously, of course, it does. Sure does.
 But I, you know, let's face it. I mean, you know, these are just books written thousands of years ago for different cultures. I think the you know the idea that we sort of cling to them, and yet here we have an area in our brain which allows us to directly communicate with God. I, you know, I don't really, you know, I think that people should start to use their own abilities to, you know, find their own valid spiritual and religious experiences, and not be so dependent on someone else's religious vision, which is after all, I think, you know, what you're dealing with when you're dealing with you know these different religions or Bibles or what have you.
 
 [01:41:47] Art Bell:  
-Mm-hmm. All right. I would like to tentatively go to the phones here and see what we get. I think I have a pretty good hint, but I would ask my audience, you folks out there, keep it civil because I'm seeing these comments that are coming in, and I know what they mean. It means there's a bunch of people out there with Bible in their hand right now, and they're thumping on it, and they're dialing, and they're thumping on it, and they're dialing, and when they get in, look out. So we'll just see what we get out there. Wildcard line, you're on the air.
-
-[01:42:23] Art Bell:  
-Hi.
+Mm-hmm. All right. I would like to tentatively go to the phones here and see what we get. I think I have a pretty good hint, but I would ask my audience, you folks out there, keep it civil because I'm seeing these comments that are coming in, and I know what they mean. It means there's a bunch of people out there with Bible in their hand right now, and they're thumping on it, and they're dialing, and they're thumping on it, and they're dialing, and when they get in, look out. So we'll just see what we get out there. Wildcard line, you're on the air. Hi.
 
 [01:42:24] Caller 1 (Zen Man):  
 Hi. Good evening, gentlemen. This is the Zen Man from Alaska.

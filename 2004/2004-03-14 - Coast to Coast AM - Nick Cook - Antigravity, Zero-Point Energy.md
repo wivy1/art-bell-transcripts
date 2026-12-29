@@ -1394,7 +1394,13 @@ I fail to see the mystery of why everybody thinks this energy source that you're
 That's true.
 
 [02:44:34] Caller 13 (Steve):  
-Well, you're talking about a naturally occurring generator here that's in the billions of tons called Earth. It seems to me like you put up a big enough piece of metal like your antenna and you're bound to generate voltage.
+Well, you're talking about a naturally occurring generator here that's in the billions of tons called Earth. It seems to me like you put up a big enough piece of metal like your antenna
+
+[02:44:46] Art Bell:  
+And you begin
+
+[02:44:47] Caller 13 (Steve):  
+you're bound to generate voltage.
 
 [02:44:49] Art Bell:  
 You begin to see effects of it. No, it's logical to me too. And a number of people have talked about my antenna to me and used the phrase Earth transformer. After all, we do have this magnetic field. We are in rotation, and so actually, that what he just said does make sense, doesn't it, Nick?

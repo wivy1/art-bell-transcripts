@@ -152,7 +152,13 @@ And I love Terence. He is so much fun to interview.
 Oh, definitely, definitely. I've read so many of his works for so many years, and there's always he just blows me away.
 
 [00:23:50] Art Bell:  
-It actually makes a- You want to know something? It makes a lot of people angry. Do you know why? Because of course Terence has done. Apparently has led a rather pharmaceutical life, and yet he still remains so on top of it, so articulate. It's not exactly a poster point for the war on drugs.
+It actually makes a- You want to know something? It makes a lot of people angry. Do you know why? Because of course Terence has done. Apparently has led a rather pharmaceutical life,
+
+[00:24:05] Caller 3:  
+Uh-huh.
+
+[00:24:06] Art Bell:  
+and yet he still remains so on top of it, so articulate. It's not exactly a poster point for the war on drugs.
 
 [00:24:16] Caller 3:  
 Well, that's a we both know where you and I and so many others know where what the war on drugs is about and where it's going.
@@ -2045,7 +2051,19 @@ So I want to ask, Mr. Ghost Wolf, I feel really disheartened and apprehensive ab
 Fair question.
 
 [02:48:09] Robert Ghost Wolf:  
-There's going to be many areas where people are going to take a stand and start to turn the tide back the other way. These things that happen, and the purpose of prophecy, you know, prophecy basically is to warn. It's like this is what the weather looks like. There's a storm coming in. The purpose of prophecy is not ever to say this is absolutely the way it is. What is saying is that this is coming. If you know that a severe storm is coming, then you have the means to prepare for it. If you don't know that it's coming, then you're taken by surprise. Many of the people who will suffer greatly with what we're going to go through, as far as physical cataclysmic earth changes, as they start to intensify, will be those who didn't listen.
+There's going to be many areas where people are going to take a stand and start to turn the tide back the other way. These things that happen, and the purpose of prophecy, you know, prophecy basically is to warn. It's like this is what the weather looks like. There's a storm coming in. The purpose of prophecy is not ever to say this is absolutely the way it is. What is saying is that this is coming. If you know that a severe storm is coming, then you have the means to prepare for it.
+
+[02:48:43] Caller 12 (Casey):  
+Right.
+
+[02:48:44] Robert Ghost Wolf:  
+If you don't know that it's coming, then you're taken by surprise.
+
+[02:48:47] Caller 12 (Casey):  
+Right.
+
+[02:48:48] Robert Ghost Wolf:  
+Many of the people who will suffer greatly with what we're going to go through, as far as physical cataclysmic earth changes, as they start to intensify, will be those who didn't listen.
 
 [02:48:57] Caller 12 (Casey):  
 Right.

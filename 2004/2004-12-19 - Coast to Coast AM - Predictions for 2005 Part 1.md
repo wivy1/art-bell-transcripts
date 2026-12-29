@@ -1145,7 +1145,13 @@ Oh sure, but then you're just talking about British Columbia, right? And then yo
 No, you're right. I know there's a lot of discon- All right, so your prediction.
 
 [00:56:27] Caller 19:  
-My prediction for the year 2005 is you're going to see a big rise in the designer and private usage of stem cell research and productivity, not so much in the United States, but on the global front, you know, they're doing in the University of Toronto, they're doing stem cell research on eyes to you know try to bring sight back to the living. They found if they transplant cells from one rat's eye into another rat's eye, you know that the cell is active, but it's just a matter of -
+My prediction for the year 2005 is you're going to see a big rise in the designer and private usage of stem cell research and productivity,
+
+[00:56:40] Art Bell:  
+Um, really?
+
+[00:56:42] Caller 19:  
+not so much in the United States, but on the global front, you know, they're doing in the University of Toronto, they're doing stem cell research on eyes to you know try to bring sight back to the living. They found if they transplant cells from one rat's eye into another rat's eye, you know that the cell is active, but it's just a matter of -
 
 [00:57:03] Art Bell:  
 Okay. Well, I'm done. There's going to be more stem cell research. Can you pin it down? I mean, is - I'm trying to put -
@@ -1830,7 +1836,13 @@ Will send Iranian troops onto its shores.
 Oh my Lord.
 
 [01:34:48] Caller 33 (Todd):  
-This is what I feel very strongly. Like the 9/11 tragedy, I had a dream before that, and a voice told the souls to go to the light in the dream pre-9/11, the night before.
+This is what I feel very strongly. Like the 9/11 tragedy, I had a dream before that,
+
+[01:34:55] Art Bell:  
+Yes.
+
+[01:34:55] Caller 33 (Todd):  
+and a voice told the souls to go to the light in the dream pre-9/11, the night before.
 
 [01:35:04] Art Bell:  
 Right.
@@ -2202,7 +2214,13 @@ There'll be a food security, and you've already heard little things about mad co
 Right.
 
 [01:54:59] Caller 39:  
-That will cause. In order for you to get the food, you will have to be implanted with the chip, and this will also implement the ports where we have huge containers that are coming in from China. They're lined up down the coast. Ships are lined up to come in and unload, and there's not very much tracking or inspections going on with those crates, as well as the Mexican truck drivers that come in.
+That will cause. In order for you to get the food, you will have to be implanted with the chip, and this will also implement the ports where we have huge containers that are coming in from China. They're lined up down the coast. Ships are lined up to come in and unload,
+
+[01:55:22] Art Bell:  
+Right.
+
+[01:55:22] Caller 39:  
+and there's not very much tracking or inspections going on with those crates, as well as the Mexican truck drivers that come in.
 
 [01:55:29] Art Bell:  
 Right.
@@ -2756,7 +2774,19 @@ Hello, blessings to you and yours.
 And to you as well, sir. Welcome to the program.
 
 [02:23:41] Caller 49 (Phoenix James):  
-Thank you. I remember years ago somebody told me about your show, and I heard it, and then Lynn was on it, Linda Moulton Howe. And I thought you were my principal because after school, Lynn and her brother Lynn Howe and her brother - I don't know if it's the same one - used to watch us. Anyway, I had this deep sense that people in America and probably Canada are going to start taking remote viewing very seriously and learning it and learning different tangents of it instead of just the technical aspects. I have a deep respect for Major Dames, and I know what he's doing. And I don't remote view people.
+Thank you. I remember years ago somebody told me about your show, and I heard it, and then Lynn was on it, Linda Moulton Howe. And I thought you were my principal because after school, Lynn and her brother Lynn Howe and her brother - I don't know if it's the same one - used to watch us. Anyway, I had this deep sense that people in America and probably Canada are going to start taking remote viewing very seriously
+
+[02:24:10] Art Bell:  
+Mm-hmm.
+
+[02:24:10] Caller 49 (Phoenix James):  
+and learning it and learning different tangents of it instead of just the technical aspects.
+
+[02:24:17] Art Bell:  
+Okay.
+
+[02:24:17] Caller 49 (Phoenix James):  
+I have a deep respect for Major Dames, and I know what he's doing. And I don't remote view people.
 
 [02:24:24] Art Bell:  
 I'm expecting a visit from the major at any moment.
