@@ -1834,7 +1834,13 @@ West of the Rockies, you're on the air with Peter Novak. Hello.
 Hello.
 
 [02:24:37] Art Bell:  
-Yes. What is your first name, hon?
+Yes.
+
+[02:24:37] Caller 14 (Brandy):  
+Hi.
+
+[02:24:37] Art Bell:  
+What is your first name, hon?
 
 [02:24:38] Caller 14 (Brandy):  
 This is Brandy.

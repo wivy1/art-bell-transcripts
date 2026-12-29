@@ -524,7 +524,7 @@ Yes, it was amazing.
 And that's exactly what the ancient Egyptians did. But we discovered, in my excavations on the south of the Great Pyramid, I found evidence of the ramp that the Egyptians used to transport the stones. And that is a very important discovery, and it existed just on the south west corner, south west of the Great Pyramid.
 
 [00:40:23] Art Bell:  
-Well, nobody understands how these stones could have been lifted at the higher points of the pyramid. Nobody, you?
+Well, nobody understands how these stones could have been lifted at the higher points of the pyramid. Nobody. Do you?
 
 [00:40:30] Zahi Hawass:  
 Of course, all the stones were taken from the plateau, and I am telling you that until now there was a French movie that they did last summer in the pyramid, and I we showed them, my workmen showed how they were cutting the stones, transporting the stones on sledges, and this was about 240 feet. The quarry located 240 feet away from the base of the pyramid, and we found other evidence that I will show you on the slides in the debate on the cruise about we discovered things about how they made the base, how they cut the base.
@@ -554,7 +554,7 @@ Doctor, has there ever been anything discovered at Giza that does not fit with t
 You know, Art, really until this moment. For the last 10 years, since I came from University of Pennsylvania in 1987, almost excavating everywhere, and I'm starting again my excavation in February 1st. I did not find until this moment no one single piece of evidence to prove the existence of any pre civilization than what we know until this moment of the day.
 
 [00:48:27] Art Bell:  
-And what at this moment?
+And what at this moment? Have you-
 
 [00:48:30] Zahi Hawass:  
 What I'm saying that maybe in the future anything can be discovered, but until this moment, all the excavations that they did at Giza that does not show evidence of anything that proves anything about Atlantis?
@@ -590,7 +590,13 @@ So you knew this was going on.
 Yes, of course. That's not any hidden excavations or anything like that.
 
 [00:50:14] Art Bell:  
-All right. I was surprised. I thought that might surprise you. No. No, huh?
+All right. I was surprised. I thought that might surprise you.
+
+[00:50:22] Zahi Hawass:  
+No.
+
+[00:50:23] Art Bell:  
+No, huh?
 
 [00:50:24] Zahi Hawass:  
 First of all, I mean, why they will do such a thing like that when I'm away for a week? That's really not true. But we cleaned this shaft. There is a water down there about 4 meters down, and there is a lid of sarcophagus, and we took it out, and there is nothing underneath that sarcophagus.
@@ -818,10 +824,10 @@ To talk with Art Bell in the Kingdom of Nye From east of the Rockies, dial 1-800
 Once again, here I am. My guest is the Honorable Dr. Zahi Hawass. We're going on a cruise, as you all know, or should know, in May 10 through the 17th, to Alaska, to one of the most beautiful places in the world. During the course of this cruise, there's going to be a debate with Dr. Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, Dr. Ed Krupp, and myself trying to moderate all this. If you'd like to come along with this, the only way to do this is to call one of the numbers I'm going to give you. Visions Travel is putting this together, and if you book with anybody else other than Visions, you will not get to attend these very, very controversial functions. Boy, is it going to be something! So the national number is 1-800-888-5509. That's 1-800-888-5509. In California, you'll have to call area code 310-568-0138. That's area code 310-568-0138. Back to Dr. Hawass in a moment. I've been once again, Dr. Zahi Hawass. Doctor,
 
 [01:05:40] Zahi Hawass:  
-Yes,
+Yes, hello.
 
-[01:05:40] Art Bell:  
-Hello. Let me ask you how deep the Stanford people drilled in 1978?
+[01:05:41] Art Bell:  
+Let me ask you how deep the Stanford people drilled in 1978?
 
 [01:05:47] Zahi Hawass:  
 They went down something like 6 to 7 meters down on the solid rock.

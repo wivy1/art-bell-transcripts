@@ -168,13 +168,19 @@ Right.
 These are some pretty, pretty well credentialed institutions, and within that framework, these investigators have got a number of research programs going right now. Clinical trials-that's the holy grail, really, when it comes to clinical research with psychedelics. You have to do an FDA-approved clinical trial, and it takes a lot of doing to get the permission to do that. But you can get it.
 
 [00:23:48] Art Bell:  
-All right, I would imagine a lot will
+All right, I would imagine a lot of-
 
 [00:23:48] Dennis McKenna:  
-These all happen.
+And these, these will happen.
 
 [00:23:50] Art Bell:  
-Yeah, a lot of paperwork. All right, hold tight, Dennis. We are at a break point.
+Yeah, a lot of paperwork. All right, um-
+
+[00:23:52] Dennis McKenna:  
+Yeah.
+
+[00:23:52] Art Bell:  
+Hold tight, Dennis. We are at a break point.
 
 [00:23:56] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. The United States has dropped 45 tons of ammunition, including small arms and grenades, for moderate rebels fighting ISIS in northern Syria. This comes after the scrapping of a $500 million plan to train rebels in their continued fight against the spread of Islamic State extremists. According to the BBC, the Pentagon claims that the supply drop of more than 100 pallets was collected safely. More than 250,000 people have been killed since the 2011 uprising against President Assad. An estimated 11.5 million Syrians, roughly half the country's population, have fled their homes. Scientists are claiming that under the current rate of greenhouse gas production, Antarctic melting may double by 2050, threatening a collapse of the Arctic ice shelf by the end of the century. The removal of this barrier would allow Arctic melt to flow into the ocean, causing a rise in sea level. The warming of the oceans is also expected to uncover biomass currently frozen beneath the sea in permafrosts. Once exposed to decay, enormous quantities of methane will be released into the atmosphere. Methane is a powerful greenhouse gas, which causes much more damage to the climate than carbon. The polar ice caps are not just a strong visual indicator of our changing climate, but their melting is also a key contributor to the warming of the planet.
@@ -1238,7 +1244,13 @@ I mean, if people aren't familiar with it, I suggest they click into. There's an
 Okay,
 
 [01:52:26] Dennis McKenna:  
-It's fairly heavily science. There's a lot of ethnobotany, a lot of chemistry, and so on. But there are active conversations about this very topic, you know. And I mean, ranging from people who say, "Well, it's not real," to people who say, "Well, not only is it real, you know, but we need to open an embassy in hyperspace." I mean, you know, they're
+It's fairly heavily science. There's a lot of ethnobotany, a lot of chemistry, and so on. But there are active conversations about this very topic, you know. And I mean, ranging from people who say, "Well, it's not real," to people who say, "Well, not only is it real,
+
+[01:52:43] Art Bell:  
+Mm-hmm.
+
+[01:52:44] Dennis McKenna:  
+You know, but we need to open an embassy in hyperspace." I mean, you know, they're
 
 [01:52:48] Art Bell:  
 An embassy.
@@ -1337,7 +1349,13 @@ Yes,
 But it's absolute sound.
 
 [02:00:21] Dennis McKenna:  
-Well, yeah, I mean, it's hard to say, but that's absolutely right. I mean you know it's a rule of thumb in science. You know that if you have a system and you want to understand how it works, one thing you can do is you can muck with it. You can do something that interferes with the way it works. You could look at it this way, and by making it go off track, like for example, maybe taking a psychedelic is to interfere with normal functions, normal consciousness. But by seeing what happens when you perturb that system in ways that you didn't before, you can understand things about how it works, and that's a common way to investigate phenomenon. That's why you know that's why these drugs are so powerful for really understanding consciousness. Essentially, it's a you know if you look at Franz Vollenweider's work in Zurich, he's one of our Heffter researchers and really a star in the field, he really uses psychedelics, especially psilocybin, in his patients. You know, to study basically neuro neuroscience. How do we perceive lights and sounds and other kinds types of input, and how do we take all that and synthesize it into something coherent? Because which we experience, this is what the brain does. You know, it takes the raw data of experience, it mixes it with internal processing and associations, and all this somehow it extrudes. You can say think of it that way. It extrudes this thing called consciousness, and consciousness makes sense. Consciousness is something that we're immersed in, and we, and it makes sense to us most of the time, and this is what the brain does, and so we can use psychedelics to study. Well, what if we, you know, inject that, you know, put this drug into the mix? How does that change it, and what can we learn from that? So it's interesting also that the caller mentioned psychoacoustics because now people are working with like sound meditation and this kind of thing using acoustics in conjunction with psychedelics to cause profoundly altered states that can really give some insights into, you know, the limits of consciousness, how the brain works, also used in healing and that sort of thing.
+Well, yeah, I mean, it's hard to say, but that's absolutely right. I mean you know it's a rule of thumb in science. You know that if you have a system and you want to understand how it works, one thing you can do is you can muck with it. You can do something that interferes with the way it works. You could look at it this way, and by making it go off track, like for example, maybe taking a psychedelic is to interfere with normal functions,
+
+[02:00:52] Art Bell:  
+Yeah.
+
+[02:00:52] Dennis McKenna:  
+Normal consciousness. But by seeing what happens when you perturb that system in ways that you didn't before, you can understand things about how it works, and that's a common way to investigate phenomenon. That's why you know that's why these drugs are so powerful for really understanding consciousness. Essentially, it's a you know if you look at Franz Vollenweider's work in Zurich, he's one of our Heffter researchers and really a star in the field, he really uses psychedelics, especially psilocybin, in his patients. You know, to study basically neuro neuroscience. How do we perceive lights and sounds and other kinds types of input, and how do we take all that and synthesize it into something coherent? Because which we experience, this is what the brain does. You know, it takes the raw data of experience, it mixes it with internal processing and associations, and all this somehow it extrudes. You can say think of it that way. It extrudes this thing called consciousness, and consciousness makes sense. Consciousness is something that we're immersed in, and we, and it makes sense to us most of the time, and this is what the brain does, and so we can use psychedelics to study. Well, what if we, you know, inject that, you know, put this drug into the mix? How does that change it, and what can we learn from that? So it's interesting also that the caller mentioned psychoacoustics because now people are working with like sound meditation and this kind of thing using acoustics in conjunction with psychedelics to cause profoundly altered states that can really give some insights into, you know, the limits of consciousness, how the brain works, also used in healing and that sort of thing.
 
 [02:02:51] Art Bell:  
 Right. Okay, has there been any scientific evidence that acoustics, in combination with psychedelics, light up even further or different sections of the brain?

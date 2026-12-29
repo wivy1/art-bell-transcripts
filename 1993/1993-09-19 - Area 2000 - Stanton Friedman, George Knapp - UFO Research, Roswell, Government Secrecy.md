@@ -652,7 +652,7 @@ Okay, it's off.
 All right, go ahead.
 
 [01:07:45] Caller 2:  
-My question to Mr. Friedman: has he heard of any pilots that have suffered a psychosis from testing about new technology?
+My question to Mr. Friedman: has he heard of any pilots that have suffered a psychosis from testing that new technology?
 
 [01:07:57] Art Bell:  
 All right. Thank you.
@@ -794,10 +794,10 @@ Well, my observation for both of you is that you both conclude that nobody can f
 Well, the question I have here: if Bob has degrees from MIT and Caltech, where is there any evidence of that at all? My question: if he doesn't, then that means he's intentionally, I guess, is the word, misrepresenting his background.
 
 [01:20:21] George Knapp:  
-Well,
+Well, I-
 
 [01:20:21] Stanton Friedman:  
-Bob, that means there aren't saucers out at Area 51, and I've never said that there weren't out there. I don't know whether there are or aren't. But why should it be up to me to prove that he has degrees from two of the most prestigious universities in the country? And why would anybody accept the notion that they can go that the government can wipe out his yearbook pictures, his memory of what went on there, any indication that he was there?
+None of that means there aren't saucers out at Area 51, and I've never said that there weren't out there. I don't know whether there are or aren't. But why should it be up to me to prove that he has degrees from two of the most prestigious universities in the country? And why would anybody accept the notion that they can go that the government can wipe out his yearbook pictures, his memory of what went on there, any indication that he was there?
 
 [01:20:52] George Knapp:  
 I'll put it this way again. I think the central question is not whether Bob went to a school or not. If he is lying about his educational background, and I have admitted, Stan, even in your presence and in public appearances, that I find this to be the weakest part of Bob's story. I've never caught him in a lie. I've never caught him in an inconsistency, but I have been bothered by the lack of documentation on that. But Bob would not be the first person who has exaggerated his educational background in whatever field.
@@ -861,14 +861,14 @@ All right, take care, George. So there you go, Stan. Again, it seems as though b
 [01:24:59] Caller 4 (Tony):  
 Ah yes, good. I hope you can clear this up. In the '60s on television, I heard an ad lib conversation between Ed McMahon and Johnny Carson. And he, Ed McMahon, said he was stationed at that base and that he was in a bus going on leave with all the other fellows. And they came upon this confusion. And I've forgotten whether he said he saw what had taken place. I'm sure he didn't say that.
 
-[01:25:34] Stanton Friedman:  
-What base was this?
+[01:25:34] Art Bell:  
+What, what base was this?
 
 [01:25:36] Caller 4 (Tony):  
-Stanton Friedman.
+Down at Roswell.
 
-[01:25:37] Stanton Friedman:  
-Yes.
+[01:25:37] Art Bell:  
+Oh yes.
 
 [01:25:38] Caller 4 (Tony):  
 And that the lights, the traffic jam, and silence. And the next day, he didn't get out of the bus. The next day, he and his friends went back to take pictures, and they were taking pictures of this giant crater. And I don't believe they mentioned anything about this is so long ago that they mentioned anything about debris. But the military came and took the film away from them.
@@ -1098,7 +1098,7 @@ Mr. Friedman. I, you know, I'm of the opinion that you know, mathematically, whe
 I don't understand that. Why do you say that?
 
 [01:37:23] Caller 8:  
-Because theoretically, you can't go past.
+Because theoretically, you can't go past, into the past.
 
 [01:37:26] Stanton Friedman:  
 I don't understand that.

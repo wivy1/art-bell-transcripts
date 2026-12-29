@@ -65,7 +65,19 @@ Well, it could be. In other words, the instant of the detonation would create so
 Okay, but everybody was guessing atomic explosion. I was. I just saw something different.
 
 [00:16:47] Art Bell:  
-Well, that's because some people drive white cars and some people drive blue cars. Okay. So I appreciate your assessment. Okay. Thank you very much. Right. You take care. And let's see if we can squeeze one in real quick. West of the Rockies, you're on the air. Hello.
+Well, that's because some people drive white cars and some people drive blue cars.
+
+[00:16:52] Caller 1 (Roddy):  
+Okay.
+
+[00:16:55] Art Bell:  
+So I appreciate your assessment.
+
+[00:16:57] Caller 1 (Roddy):  
+Okay. Thank you very much.
+
+[00:16:58] Art Bell:  
+Right. You take care. And let's see if we can squeeze one in real quick. West of the Rockies, you're on the air. Hello.
 
 [00:17:03] Caller 2 (Tony):  
 How you doing, Art? I was just wondering what your outtake on the solar flare-ups are. This is Tony in Denver.
@@ -1436,7 +1448,19 @@ Linda Howe.
 I looked up on your website and it was not on there because it was a repeat, so it wasn't on there. I tried finding it through that.
 
 [02:12:54] Art Bell:  
-Well, if you can get to my website, then you can go to the audio archives and listen to it. Okay. All right.
+Well, if you can get to my website, then-
+
+[02:12:57] Caller 16:  
+Yeah.
+
+[02:12:58] Art Bell:  
+You can go to the audio archives and listen to it.
+
+[02:13:02] Caller 16:  
+Okay.
+
+[02:13:03] Art Bell:  
+All right?
 
 [02:13:03] Caller 16:  
 Linda Howe?
@@ -1445,7 +1469,13 @@ Linda Howe?
 Yes.
 
 [02:13:05] Caller 16:  
-Okay. All right. I'll give that a try and thanks a lot.
+Okay.
+
+[02:13:06] Art Bell:  
+All right.
+
+[02:13:06] Caller 16:  
+Well, I'll give that a try and thanks a lot.
 
 [02:13:08] Art Bell:  
 You bet.
@@ -1490,10 +1520,10 @@ I'll tell you, I'm you ever see a show called South Park?
 No, I haven't. I'm dying to see it.
 
 [02:14:11] Art Bell:  
-It's on the Comedy Channel. It's very irrelevant. It's.
+It's on the Comedy Channel. It's very irrel- It's-
 
 [02:14:15] Caller 17 (Dennis):  
-Heard of it, and I've heard you speak.
+I've heard of it, and I've heard you speak.
 
 [02:14:18] Art Bell:  
 Irreverent, he's very irreverent, and I'm wearing a T-shirt right now. It says The Many Deaths of Kenny, and they always kill Kenny in the show.
@@ -1760,13 +1790,25 @@ Okay. Yeah, I don't know if it's you know it's really deep or what because.
 Well, that's how you find out.
 
 [02:25:35] Caller 20 (Rand):  
-Where I live here in Southern Utah, it's got a lot of volcanic rock around there. So I don't know whether it just kind of makes those a maze of the volcanic rock, or whether it goes straight down. I don't know.
+Where I live here in Southern Utah, it's got a lot of volcanic rock around there.
+
+[02:25:41] Art Bell:  
+Uh-huh.
+
+[02:25:41] Caller 20 (Rand):  
+So I don't know whether it just kind of makes those a maze of the volcanic rock, or whether it goes straight down. I don't know.
 
 [02:25:48] Art Bell:  
-Well, I don't either. That's how we're going to find out, though. So if you would do that experiment and report back. Okay.
+Well, I don't either. That's how we're going to find out, though. So if you would do that experiment and report back.
 
 [02:25:54] Caller 20 (Rand):  
-All right. Just to let you know, too, your commercial about Father's Day.
+Okay.
+
+[02:25:55] Art Bell:  
+All right.
+
+[02:25:56] Caller 20 (Rand):  
+Just to let you know, too, your commercial about Father's Day.
 
 [02:25:59] Art Bell:  
 Yes.

@@ -203,7 +203,13 @@ Have you ever encountered a werewolf?
 Only in my dreams. Oh, and in that rotten book, Whitley Strieber wrote.
 
 [00:28:00] Art Bell:  
-Good advertisement for his book. Yeah,
+Good advertisement for his book.
+
+[00:28:07] Caller 2 (Jessie):  
+Yeah.
+
+[00:28:08] Art Bell:  
+Yeah.
 
 [00:28:08] Caller 2 (Jessie):  
 I have a question about Whitley Strieber. Actually, I have a comment too.
@@ -695,7 +701,13 @@ Right.
 And that's quite a ways away.
 
 [00:42:58] Art Bell:  
-Yep. You know, it's probably I know, but it's also a very, very large radio station.
+Yep.
+
+[00:42:59] Caller 6:  
+You know, it's probably-
+
+[00:43:00] Art Bell:  
+I know, but it's also a very, very large radio station.
 
 [00:43:05] Caller 6:  
 Uh huh. Anything in that catalog that could that would that you think would do a better job of pulling it in for me?

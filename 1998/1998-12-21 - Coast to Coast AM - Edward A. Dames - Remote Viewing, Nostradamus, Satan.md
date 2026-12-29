@@ -1050,8 +1050,17 @@ Now, Art, we think that those cases are by invitation, not necessarily. You unde
 [01:12:33] Caller 1 (Tony):  
 Part of mankind.
 
+[01:12:34] Edward A. Dames:  
+Or the groups.
+
 [01:12:35] Art Bell:  
-Yeah, yeah, yep. In other words, Satan's tools.
+Yep.
+
+[01:12:35] Edward A. Dames:  
+Yeah.
+
+[01:12:36] Art Bell:  
+Yep. In other words, Satan's tools.
 
 [01:12:37] Caller 1 (Tony):  
 Okay. Well,
@@ -1468,7 +1477,7 @@ I would not automatically assume that, Art. He did not say dark robes anyway. He
 Robe.
 
 [01:35:38] Edward A. Dames:  
-I would not assume that one thing is. We just don't know. That's the reason we need to penetrate into those other dimensions to assess each one of these. Have we? Thank goodness, we now have a tool to do that. Technical remote viewing is a good tool, but we have to take each one of these events at a time and assess it, and then determine whether or not we're dealing with something that is, for all intents and purposes, and subjectively positive or negative.
+I would not assume that one thing is. We just don't know. That's the reason we need to penetrate into those other dimensions to assess each one of these. Thank goodness, we now have a tool to do that. Technical remote viewing is a good tool, but we have to take each one of these events at a time and assess it, and then determine whether or not we're dealing with something that is, for all intents and purposes, and subjectively positive or negative.
 
 [01:36:08] Art Bell:  
 Right. Okay. Fair enough. And the 10th century monks?
@@ -1849,7 +1858,13 @@ Okay. Well, my last- to close my statement, my last words would be something to 
 MKULTRA, is passe as far as I'm concerned.
 
 [01:51:34] Art Bell:  
-Long time ago. Yeah, everybody knows what it was.
+Long time ago. Yeah,
+
+[01:51:35] Edward A. Dames:  
+Yeah.
+
+[01:51:35] Art Bell:  
+Everybody knows what it was.
 
 [01:51:36] Edward A. Dames:  
 And Aquino was a captain in the army and was a loose cannon, and now he's out of the army.
@@ -2065,12 +2080,12 @@ Really. Ed, you want to say a word or two about that?
 Well, those are pretty private things. Each of us has, you know, in our own way, whether through prayer or, and of course, prayer is no substitute, and it's entirely different than remote viewing, and it's far more powerful. We all have our own individual experiences with both God and ideas of Jesus Christ, but those are pretty personal to me, so I'm not going to talk about them on the air, but I-
 
 [02:00:45] Art Bell:  
-Well, you did. You did once say-
+Well, you did. You did once say, though.
 
 [02:00:47] Edward A. Dames:  
 I've got some backstops here.
 
-[02:00:48] Art Bell:  
+[02:00:50] Art Bell:  
 You did once say that
 
 [02:00:51] Edward A. Dames:  

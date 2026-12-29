@@ -152,7 +152,13 @@ Well, yeah, I suppose if somebody out there had something of this magnitude that
 Yeah.
 
 [00:11:58] Art Bell:  
-This is what they do. They'd send it off to me without explanation, and I would do what I always do and put it up there. Anyway, listen, that is not the reason you came on the program tonight, though I appreciate your input. All right. There is something you say odd going on at the South Pole now. Now that's odd beyond the breakup, the incredible breakup of Larsen B. Then there's been another ice shelf. Then the end of the Ross, and oh God, can it get any weirder than that?
+This is what they do. They'd send it off to me without explanation, and I would do what I always do and put it up there. Anyway, listen, that is not the reason you came on the program tonight, though I appreciate your input.
+
+[00:12:11] Stan Deyo:  
+All right.
+
+[00:12:12] Art Bell:  
+There is something you say odd going on at the South Pole now. Now that's odd beyond the breakup, the incredible breakup of Larsen B. Then there's been another ice shelf. Then the end of the Ross, and oh God, can it get any weirder than that?
 
 [00:12:34] Stan Deyo:  
 Well, I think that this is all connected, actually, because if you look at where those pieces have been calving off of the ice shelf down there, south of New Zealand, and a little bit to the east of that, I think it is. You will see if you go to, well, I guess you go to my website there, where we've got the geophysical button, and go into the Finmoc, F-N-M-O-C, the U.S. Naval Center OTIS maps, and go to the one for anomalies today, right now.
@@ -1552,8 +1558,11 @@ It's the expansion of the universe.
 [02:22:26] Caller 2:  
 Okay. Could I propose a possible counterexample?
 
-[02:22:30] Paul J. Steinhardt:  
-Counterexample? Propose.
+[02:22:32] Art Bell:  
+Propose.
+
+[02:22:32] Caller 2:  
+Hello?
 
 [02:22:32] Art Bell:  
 Go ahead.
@@ -1565,10 +1574,10 @@ Could I propose a possible counterexample?
 Yes. Go ahead.
 
 [02:22:36] Paul J. Steinhardt:  
-Okay.
+Yeah.
 
-[02:22:37] Caller 2:  
-Instead of the most of the intergalactic recession velocities that we currently observe are manifest in a red shift, but are there not? And I believe even M31 does not exhibit a blue shift or don't at least some galaxies exist that demonstrate, or-
+[02:22:36] Caller 2:  
+Okay. Instead of the- most of the intergalactic recession velocities that we currently observe are manifest in a red shift, but are there not? And I believe even M31 does not exhibit a blue shift or don't at least some galaxies exist that demonstrate, or-
 
 [02:22:57] Art Bell:  
 I believe they do that there is a blue shift that has been observed, Professor. How would that fit in?
@@ -1767,6 +1776,9 @@ Okay. So there are a number of different ways of trying to detect gravity waves,
 
 [02:44:56] Caller 6:  
 What about near-Earth objects? Detecting those passing our planet could a gravity wave detector possibly detect those?
+
+[02:45:04] Art Bell:  
+Uh-huh.
 
 [02:45:04] Paul J. Steinhardt:  
 Are you thinking of stars or

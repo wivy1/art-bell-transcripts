@@ -160,13 +160,13 @@ If you go back into the occult symbols that are used in religion and the secret 
 I'm hearing something in the background there, Jordan.
 
 [00:14:18] Jordan Maxwell:  
-Yeah, I am too.
+Yeah, I am too. Hold on, just a m-
 
 [00:14:21] Art Bell:  
-Hold on, just a minute.
+Okay.
 
-[00:14:21] Jordan Maxwell:  
-Okay. Okay.
+[00:14:23] Jordan Maxwell:  
+Okay.
 
 [00:14:24] Art Bell:  
 Oh, that's a much better phone, Jordan. Whatever it was you were using, don't use it again.
@@ -496,7 +496,19 @@ And some of the most important people in this country today are very, you know, 
 All right. All right. Having said all that, to the telephones, first-time caller line, you're on the air with Jordan Maxwell. Hi.
 
 [00:45:29] Caller 1:  
-Yes. Hello, Mr. Bell. Mr. Maxwell. Very, very interesting. Thank you. This is my first time hearing Dreamland. On your dissertation regarding intervention, I guess most people think divine intervention like a term, and I just wanted to point out that in Genesis 6:2 it says, and I quote, "And the sons of God found the daughters of men fair, and went into them," which certainly suggests a commingling or intercourse.
+Yes. Hello, Mr. Bell. Mr. Maxwell.
+
+[00:45:33] Jordan Maxwell:  
+Hello.
+
+[00:45:33] Caller 1:  
+Very, very interesting.
+
+[00:45:35] Jordan Maxwell:  
+Thank you.
+
+[00:45:35] Caller 1:  
+This is my first time hearing Dreamland. On your dissertation regarding intervention, I guess most people think divine intervention like a term, and I just wanted to point out that in Genesis 6:2 it says, and I quote, "And the sons of God found the daughters of men fair, and went into them," which certainly suggests a commingling or intercourse.
 
 [00:45:58] Jordan Maxwell:  
 Correct.
@@ -961,7 +973,13 @@ Yes, sir.
 Mr. Maxwell, I just want to make a couple of comments. I think you're right on, and I really appreciate your outspokenness. And I think you really hit it on the head with that comment that that our blindness is due to the fact that we want to identify with these sanctimonious organizations and hold ourselves up. Yeah, that's all I wanted to say.
 
 [01:14:24] Art Bell:  
-All right, thank you. Thank you. There is some support. Yeah, well, it seems, Jordan, as though you're either received well with those who agree or almost violently from those who disagree.
+All right, thank you. Thank you. There is some support.
+
+[01:14:26] Jordan Maxwell:  
+Yeah, well, I'll tell you-
+
+[01:14:27] Art Bell:  
+Seems like you're- it seems, Jordan, as though you're either received well with those who agree or almost violently from those who disagree.
 
 [01:14:34] Jordan Maxwell:  
 Well, the people who are violently disagreeing, I believe, are in, are in - what's the word? They're rejecting because they are rejecting off the - just totally right off the top. They're in denial.

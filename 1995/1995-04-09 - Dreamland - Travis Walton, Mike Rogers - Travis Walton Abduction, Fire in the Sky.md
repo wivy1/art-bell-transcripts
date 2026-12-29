@@ -92,10 +92,10 @@ Yeah, I was kind of into motorcycles at the time.
 All right. Scene-
 
 [00:03:01] Travis Walton:  
-Yeah.
+Still am, I guess.
 
 [00:03:02] Art Bell:  
-Scene shifts, and you guys are on the way up to the mountains to do the contract. And on the way up, Travis, you got into kind of a thing, a bit of a friction with Allen Dalis.
+Yeah. Scene shifts, and you guys are on the way up to the mountains to do the contract. And on the way up, Travis, you got into kind of a thing, a bit of a friction with Allen Dalis.
 
 [00:03:13] Travis Walton:  
 Yeah, well, you know, he was kind of a wild guy, and he'd had a little friction with probably several of the guys on the crew at various times.
@@ -690,14 +690,14 @@ Yeah, but, you know, there were some other things involved there too. But that w
 [00:33:20] Art Bell:  
 Mm-hmm. Did you really get together, the two of you at the end, as they showed, go back out to the area?
 
-[00:33:27] Mike Rogers:  
+[00:33:27] Travis Walton:  
 We've been out there a few times.
 
 [00:33:31] Art Bell:  
-A few times?
+Few times.
 
 [00:33:31] Travis Walton:  
-I might try to avoid.
+It's k- something I try to avoid.
 
 [00:33:35] Art Bell:  
 All right, back now, Mike, to you. So this went on. There was five days of pure hell. I mean, Travis was gone for five days. What did that- what happened? You talked to the police the first time, I guess. They arrived and you started telling them this story.
@@ -724,7 +724,7 @@ Sure.
 And it made it possible for them to go out and conduct a real search.
 
 [00:35:05] Art Bell:  
-Which they did. I guess the movie showed helicopters out.
+Which, which they did. I guess the movie showed helicopters out.
 
 [00:35:08] Mike Rogers:  
 Oh yeah, it was-
@@ -733,7 +733,7 @@ Oh yeah, it was-
 Dog dog teams, the whole thing.
 
 [00:35:11] Mike Rogers:  
-Four days' worth of searching altogether.
+Right. Four days' worth of searching altogether.
 
 [00:35:14] Art Bell:  
 How many men were involved in that?

@@ -307,7 +307,13 @@ All right, Doctor Turner, hold on just a moment. We'll come right back to you. W
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:21:06] Art Bell:  
-Now again, here I am. My guest is Dr. Karla Turner here from rural Arkansas. She's published, is the author of Into the Fringe and Taken: Inside the Alien-Human Abduction Agenda. And we're talking to her about how all this began, which was an experience by her husband. Dr. Turner, you still there? Good.
+Now again, here I am. My guest is Dr. Karla Turner here from rural Arkansas. She's published, is the author of Into the Fringe and Taken: Inside the Alien-Human Abduction Agenda. And we're talking to her about how all this began, which was an experience by her husband. Dr. Turner?
+
+[00:21:28] Karla Turner:  
+Yes.
+
+[00:21:28] Art Bell:  
+You still there? Good.
 
 [00:21:29] Karla Turner:  
 Yes.
@@ -431,10 +437,28 @@ All right. How are you to know, or how can you be sure, or assure us that the ex
 Well, it's limited to what one recalls under hypnosis to begin with, and then elaborates thereof, as I understand it. Would you agree with that?
 
 [00:31:56] Art Bell:  
-Well, you false memory.
+Well, you- false memory?
 
 [00:31:58] Karla Turner:  
-Uh huh. The basis of false memory syndrome, as far as I have seen it presented, is that in hypnotic regressions, ideas are implanted and elaborated, and thereafter are counted as real.
+Uh huh.
+
+[00:31:59] Art Bell:  
+Um.
+
+[00:31:59] Karla Turner:  
+The, the basis of false memory syndrome, as far as I have seen it presented, is that in hypnotic regressions, ideas are implanted and elaborated,
+
+[00:32:08] Art Bell:  
+That's right.
+
+[00:32:08] Karla Turner:  
+and thereafter
+
+[00:32:09] Art Bell:  
+Yes.
+
+[00:32:09] Karla Turner:  
+are counted as real.
 
 [00:32:10] Art Bell:  
 Yes, that's correct.

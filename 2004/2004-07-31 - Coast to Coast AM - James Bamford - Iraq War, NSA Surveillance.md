@@ -389,19 +389,31 @@ Oh, I would give you a hundred to one odds that it is Venus. I have no doubt tha
 But they're saying Venus rarely is seen as a basket or as a, you know, a softball.
 
 [00:30:25] Caller 5:  
-Yeah, and I mean, it's strictly a personal thing. You know, I think well, the sun's no bigger than a nickel. You know, so if I held a nickel up and it would probably cover the sun.
+Yeah, and I mean, it's strictly a personal thing. You know, I think well, the sun's no bigger than a nickel. You know, so if I held a nickel up and it would probably cover the sun. So-
 
-[00:30:36] Art Bell:  
-So. Well, depending on where you held it.
+[00:30:37] Art Bell:  
+Well, depending on where you held it.
 
 [00:30:38] Caller 5:  
 Yeah, exactly. So,
 
 [00:30:40] Art Bell:  
-But I mean, we're just using general observation on size, right? No, I'm a. I mean, softball is way off the mark for Venus.
+But I mean, we're just using general observation on size.
+
+[00:30:44] Caller 5:  
+Right. No, I'm- I'm a-
+
+[00:30:46] Art Bell:  
+I mean, softball is way off the mark for Venus.
 
 [00:30:48] Caller 5:  
-It is. It's way off the mark for the sun, as far as I'm concerned.
+It is.
+
+[00:30:49] Art Bell:  
+Yeah.
+
+[00:30:49] Caller 5:  
+It's way off the mark for the sun, as far as I'm concerned.
 
 [00:30:51] Art Bell:  
 Yeah.
@@ -437,10 +449,10 @@ No, in fact, this is going to sound very strange, but I actually have the abilit
 Ah, so then what you're giving me is more than a theory. You're claiming you have created what she is seeing.
 
 [00:32:30] Caller 6:  
-Well, I'm not.
+Well, I'm not- No, no, I-
 
 [00:32:31] Art Bell:  
-Why have you done this?
+Why have you done- Why have you done this?
 
 [00:32:33] Caller 6:  
 Well, actually, I didn't originally intended to do this,
@@ -1430,19 +1442,16 @@ Yeah, that shouldn't be very hard.
 Who took- what, Fox had a camera on the tower before the plane hit. How the hell they get the picture? Talking with a policeman on the corner, and the man's camera went up and caught the plane hitting the first building.
 
 [02:13:02] James Bamford:  
-That's right. That was a man standing on the street, and he turned the camera.
-
-[02:13:06] Art Bell:  
-But that camera, that
-
-[02:13:07] Caller 10:  
-I'm telling you,
+That's right. That was a man standing on the street, and he turned the camera. But that camera, that, uh, I'm telling you-
 
 [02:13:08] Art Bell:  
-Hold on, ma'am, hold on.
+Hold on, ma'am, hold on, hold on.
 
-[02:13:09] James Bamford:  
-Well, listen. Or the second plane hit.
+[02:13:10] James Bamford:  
+Well, listen, listen.
+
+[02:13:10] Caller 10:  
+Before the second plane hit.
 
 [02:13:12] Art Bell:  
 Okay, we got that. Hold on.
@@ -1733,13 +1742,19 @@ Hi. Good morning.
 Good morning.
 
 [02:43:00] Caller 16:  
-I have two issues to raise just quickly with your guest, Mr. Sanford. One on-
+I have two issues to raise just quickly with your guest, Mr. Sanford. One on the subject-
 
 [02:43:07] Art Bell:  
 James Bamford. Bamford, not-
 
 [02:43:09] Caller 16:  
-I beg pardon. Yeah. On a subject of the U.S. being hated for our presence in Iraq by the terrorists and others, which came first, the chicken or the egg? What were we to do after the 1993 World Trade Center attack, and then the senior Bush's attack on- with the invasion of Kuwait?
+I beg pardon.
+
+[02:43:10] Art Bell:  
+Yeah.
+
+[02:43:10] Caller 16:  
+On the subject of the U.S. being hated for our presence in Iraq by the terrorists and others, which came first, the chicken or the egg? What were we to do after the 1993 World Trade Center attack, and then the senior Bush's attack on- with the invasion of Kuwait?
 
 [02:43:31] Art Bell:  
 Excuse me, caller. I believe that he'd say that you know it didn't hatch that egg, that 9/11 egg. You know, it wasn't hatched from Iraq.

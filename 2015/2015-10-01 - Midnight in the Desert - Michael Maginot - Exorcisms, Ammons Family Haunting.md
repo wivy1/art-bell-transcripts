@@ -415,7 +415,7 @@ Seven-year-old and the nine-year-old.
 So they went for and it didn't seem to. I think the girl was there, but she didn't seem to be affected at that time. It seemed like they brought—the first thing happened to one boy, the next thing happened to the other boy. And then that's when they called the emergency—the ambulance.
 
 [00:54:10] Art Bell:  
-Well, sure, yeah. I can imagine, only imagine, a family doctor in his office seeing all this going. It would be hands up, hands off, take them away.
+Well, sure, yeah. I can imagine, only imagine, a family doctor in his office seeing all this go on. It would be hands up, hands off, take them away.
 
 [00:54:20] Michael Maginot:  
 Yeah. I think the girl went with the mother and grandmother. You know, and they followed the ambulance. The child protective servant agent also went over there. Now, when they got to the emergency room, it's the youngest boy. It was going berserk, and so it took like five guys to hold him down. They try to restrain him and all that, and I think they ended up finally sedating him. You know, and they kept him overnight for observation.
@@ -499,7 +499,13 @@ Good Lord!
 And when they would go and open it, they would see no one, and then other times they would hear dogs barking out there, and then they would open up that door but not see anything.
 
 [01:03:56] Art Bell:  
-Father, especially with regard to somebody coming up the steps to the locked door from the basement and pounding on the door, and then nobody being there. No, no offense, but how does anybody stay in a house with that kind of action going on? I just, you know, you see it in movies, and you're sitting here screaming, "Get the heck out of that house!" And of course, they never do. And I guess they had a good deal on this house, so and they didn't have a lot of money, so no choice.
+Father, especially with regard to somebody coming up the steps to the locked door from the basement and pounding on the door, and then nobody being there. No, no offense, but how does anybody stay in a house with that kind of action going on? I just, you know, you see it in movies, and you're sitting here screaming, "Get the heck out of that house!" And of course, they never do. And I guess-
+
+[01:04:23] Michael Maginot:  
+Yeah.
+
+[01:04:23] Art Bell:  
+They had a good deal on this house, so and they didn't have a lot of money, so no choice.
 
 [01:04:28] Michael Maginot:  
 Yeah, they were kind of trapped. So that's usually the one thing that keeps people from moving out. They have, you know, they sign a lease and things, and so they would be liable to pay the whole thing, and so they really didn't have anywhere else to go, and so it was kind of livable in the early part. It seemed to escalate through the winter time. To as I mentioned, the kids were starting to wake up with blood on their pillows and bloody noses, bloody gums, bloody lips, and things like that. But they couldn't see, you know. There was no the blood would just kind of appear out of nowhere, and you know then kind of go away.
@@ -791,7 +797,13 @@ Sure,
 And to how to deal with that, and so they kind of gave me a quick lesson. Mainly, I needed a ritual, and at that time there was no ritual because there was a little bit of a concern. They recently revised the rite, and many of the exorcists were complaining about the new rite being not as effective. And so, the Pope Benedict at that time gave permission to do the old rite, and they're going to, you know, the church will look at the revised rite and maybe go back to the old one. So. The only way-
 
 [01:40:39] Art Bell:  
-Question for you, Father. I mean, you've been a priest a very long time, but you're a novice, certainly at exorcisms. Were didn't you go into this with trepidation yourself?
+Question for you, Father. I mean, you've been a priest a very long time, but you're a novice, certainly at exorcisms. Were-
+
+[01:40:47] Michael Maginot:  
+Yes.
+
+[01:40:47] Art Bell:  
+Didn't you go into this with trepidation yourself?
 
 [01:40:51] Michael Maginot:  
 Yeah, because I didn't have, but there was kind of nowhere else to go. Because you're kind of the cop on the duty, you know.
@@ -1121,7 +1133,19 @@ Okay.
 But it was reacting. So and then so it was going back and forth, and that happens three times. And so I decided just to do the condemnation part of the rite and just attack the demon because it just can't stand it. And so, it got more and more violent. Her convulsions, and then, like before, then it finally dissipated, and then she finally fell asleep. And then, when she that was happening, I saw that she was trying to speak something, say something. Her mouth was moving, but nothing was coming out. And she also mentioned she felt like did she lift up? She felt something was trying to lift her up. I said, "No, we didn't see her lift." But you know, she's not. You know, it's in a church, so it's hard to get the energy that they need to do that. And also, she's a bigger woman, you know, and you know, a little different with a child. And so, but so we weren't sure if those left or not, and so.
 
 [02:06:09] Art Bell:  
-All right, I'll tell you what-we're right up against a break. We've got one more segment to go, Father. So take it easy. I'm sure this is not easy to talk about. Every time I think I'm hearing the end of the story, it's like a horror movie. You know, there's more. It just keeps coming. But maybe that is the way it is. And
+All right, I'll tell you what-we're right up against a break.
+
+[02:06:15] Michael Maginot:  
+Oh, okay.
+
+[02:06:15] Art Bell:  
+We've got one more segment to go, Father.
+
+[02:06:17] Michael Maginot:  
+Okay.
+
+[02:06:17] Art Bell:  
+So take it easy. I'm sure this is not easy to talk about. Every time I think I'm hearing the end of the story, it's like a horror movie. You know, there's more. It just keeps coming. But maybe that is the way it is. And
 
 [02:06:37] Leo Ashcraft (recording):  
 Dark Matter News. I'm Leo Ashcraft. Police are warning of flakka zombies. They're raising awareness after an encounter with a man on the street, where the drug flakka caused him to lash out uncontrollably like a zombie. It's a street drug coming to us from China, and it's being called bath salts on steroids, which is scary when remembering what happened with that face-eating event down in Florida. $3 to $5 a dose. Flakka takes the form of crystals that can be snorted, injected, vaporized, or eaten, according to the National Institute of Drug Abuse, and it's this ease of retrieval and use that is cause for concern. The drug takes control of the user and sends them into violent, uncontrollable fits, as witnessed by two Southern Illinois police officers last month. The event captured on their body cameras shows a naked man, allegedly high on flakka, violently thrashing around his home, flipping over furniture, banging into walls, yelling, and avoiding all attempts by police to subdue him. They used stun guns to try to subdue the 51-year-old, but by the time medical assistance arrived at the scene, the man had already overdosed and was beyond saving. Flakka use is especially high in Broward County, Florida, where there were 477 reported cases in 2014 alone. This raises concerns that the drug is more dangerous than meth because it is so easy to use and so cheap, and so new that law enforcement and medical science is having trouble keeping up. The Weather Channel has just released a video of an event captured on camera in 2003, 12 years ago. A lake in Kentucky produced a spectacular phenomenon as nature's rapid response to an accident caused a lightning strike at the nearby Jim Beam manufacturing facility. The chain reaction started shortly after the strike when runoff from the blaze accumulated in nearby lakes. The fiery bourbon, attributing a key ingredient to this cocktail alongside a tornado, spawned an extremely rare event known as a firenado. Firefighters were able to dam up a creek and contain the blaze. The ecological impact of the Jim Beam accident, affecting local fish and wildlife, has cost environmental cleanup efforts approximately $70,000 since the 2003 event. The distillery only lost about 2% of its reserves in the blast, and according to the Kentucky Distillers Association, it remains the largest bourbon producer in the state. Take a look at the video: an amazing firenado comprised of bad luck and bourbon at `darkmatternews.com`.

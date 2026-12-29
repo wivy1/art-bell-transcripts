@@ -944,7 +944,13 @@ Well, we've had that.
 I know you've had that. I remember playing them, and so how could that not strike you that way?
 
 [01:29:01] Brendan Cook:  
-I think it's more the fact that, and I think the voice you're thinking of that said "Get out" was from a prison. Yeah, and you know the people that are in prisons, especially that long ago, they weren't there for you know very good crimes. I mean, they did something to get in there, and they weren't the best people. So I mean, you just kind of take that into account when you go into it that these are the kind of people you're going to be dealing with.
+I think it's more the fact that, and I think the voice you're thinking of that said "Get out" was from a prison.
+
+[01:29:08] Art Bell:  
+Yeah.
+
+[01:29:09] Brendan Cook:  
+And you know the people that are in prisons, especially that long ago, they weren't there for you know very good crimes. I mean, they did something to get in there, and they weren't the best people. So I mean, you just kind of take that into account when you go into it that these are the kind of people you're going to be dealing with.
 
 [01:29:27] Art Bell:  
 So then on the other side, we can expect all the very worst rapists and serial killers that we've executed, huh?
@@ -1034,13 +1040,19 @@ I well recall, yes.
 And so this is Rawlins revisited, is what it is.
 
 [01:32:43] Art Bell:  
-Rawlins 2. Okay. So when did you go back? By the way,
+Rawlins 2. Okay.
+
+[01:32:45] Brendan Cook:  
+And, uh-
+
+[01:32:45] Art Bell:  
+So when did you go back, by the way?
 
 [01:32:47] Brendan Cook:  
 This was September 18th. I believe was the day. September 18th of this year was when we went back.
 
 [01:32:54] Art Bell:  
-And number nine here.
+Mm-hmm. And number nine here?
 
 [01:32:56] Brendan Cook:  
 Well, this one, what you're going to hear is, and this was recorded in the death house of the prison, and you're going to hear the prison director start talking about, and he and she says, and he and I were over there, and we were complaining it was cold, and then she says something that you can't really make out, and then she finishes it off with, we got warm, and then here's the real interesting thing. You're going to hear a kid say he was a kid in the death house of this prison.
@@ -1351,8 +1363,17 @@ Do you have any proof of that?
 [01:50:01] Barbara McBeath:  
 We haven't recorded too many happy sounding ones.
 
-[01:50:04] Art Bell:  
-No. All. Good point, but ah, so then would you think then that, well, a sense of humor doesn't get you to heaven? It takes more than that. But ah, well, let's just move on to the next one, I guess. We, you know, you could speculate about this until cows come home, and you almost can't help but do it. You almost can't help but do it because you want to know about the other side. All right, we're still in the Rawlins prison
+[01:50:04] Brendan Cook:  
+No.
+
+[01:50:05] Art Bell:  
+Oh. Hmm. Good point, but ah-
+
+[01:50:12] Barbara McBeath:  
+We've gotten some funny ones.
+
+[01:50:13] Art Bell:  
+So then would you think then that, well, a sense of humor doesn't get you to heaven? It takes more than that. But ah, well, let's just move on to the next one, I guess. We, you know, you could speculate about this until cows come home, and you almost can't help but do it. You almost can't help but do it because you want to know about the other side. All right, we're still in the Rawlins prison
 
 [01:50:39] Brendan Cook:  
 That's right.

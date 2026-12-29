@@ -38,7 +38,13 @@ Yeah, I think it's really difficult to position us because we've always been a m
 Oh, so that's how it happened.
 
 [00:02:27] Bob Guccione:  
-Yeah, yeah. I used to check newsstands. I was editing a weekly newspaper, and I used to check newsstands in London, and I always saw Playboy, and I would ask from time to time, "Well, how's this magazine doing?" Because I was not a reader then; I wasn't really interested. And they said to me, "Well, it's doing very well. It's it sells as best as well as the best selling English magazines." And I couldn't believe that there was no English equivalent. So I, when I finished my term at the paper, I set out and I spent three years trying to find financial backing for this concept, and people would say it was a great idea. But why hasn't somebody else done it? Well, this is the opportunity. Now it's about to be done. You know, you've got to be at the beginning. Yeah, it's been years, and I couldn't find a single person.
+Yeah, yeah. I used to check newsstands. I was editing a weekly newspaper, and I used to check newsstands in London, and I always saw Playboy, and I would ask from time to time, "Well, how's this magazine doing?" Because I was not a reader then; I wasn't really interested. And they said to me, "Well, it's doing very well. It's it sells as best as well as the best selling English magazines." And I couldn't believe that there was no English equivalent. So I, when I finished my term at the paper, I set out and I spent three years trying to find financial backing for this concept, and people would say it was a great idea. But why hasn't somebody else done it? Well, this is the opportunity. Now it's about to be done. You know, you've got to be at the beginning.
+
+[00:03:10] Art Bell:  
+Yeah, isn't that-
+
+[00:03:10] Bob Guccione:  
+Three years and I couldn't find a single person.
 
 [00:03:12] Art Bell:  
 Yeah, isn't that funny? I mean, they say it's a great idea, but we're wary of it because nobody's done it yet. I've run into the same thing.
@@ -155,7 +161,7 @@ Well, there have been local attempts, and they say things like local community s
 Yeah.
 
 [00:10:00] Art Bell:  
-As a matter of fact, there were a lot of channels up on satellite that were broadcasting straight out XXX porn, and there was one DA, I think, down in one of the Carolinas or somewhere down south, who said, uh huh, and actually for a long time got them knocked off the air.
+As a matter of fact, there were a lot of channels up on satellite that were broadcasting straight out XXX porn, and there was one DA, I think, down in one of the Carolinas or somewhere down south, who said, "Uh-uh," and actually for a long time got them knocked off the air.
 
 [00:10:17] Bob Guccione:  
 That's right.
@@ -299,7 +305,13 @@ Now, back to Bob Guccione. Bob, your wife Kathy is now in remission. You said th
 At the same time, it has an effect on the tumor, an effect of shrinking tumors. So it's a absolutely marvelous drug, and the fact that it's not available, generally available. I mean, you can buy it in this country, but have a hard time getting a doctor to prescribe it unless he's very much aware of what's going on. And we get something like 250 oncologists a week calling Gold, calling the research center, asking how to use hydrazine sulfate because it has created that much interest. And who's on it has only good things to report. When, bearing in mind that Kathy's hospital was Mount Sinai is one of the best hospitals in the United States. It is also a bastion to chemotherapy, and it is the recipient of the largest single grant that the National Cancer Institute gives any clinic or research center or hospital in the United States. So they are really bound to their fortunes are bound in with chemotherapy, and chemotherapy is the most expensive kind of treatment.
 
 [00:21:33] Art Bell:  
-So that's what they wanted to do. But you wanted hydrazine, she wanted hydrazine sulfate. Right now, who'd you go to get?
+So that's what they wanted to do. But you wanted hydrazine, she wanted hydrazine sulfate. So-
+
+[00:21:36] Bob Guccione:  
+Right. Now-
+
+[00:21:37] Art Bell:  
+Who would you- who'd you go to to get, uh-
 
 [00:21:38] Bob Guccione:  
 An interesting side light here is that the doctors at Mount Sinai have been watching Kathy carefully. In the beginning, they all thought she was crazy. Then they began to say, Well, you know what's happening here? What's going on? Is she taking anything else? Now they stand around scratching their heads, saying, Well, look, there's got to be something to it. And one of the most prominent doctors at Mount Sinai, a man by the name of Lynn Ratner, who also teaches at Sinai, he's a very famous oncologist. He today has 25 patients on hydrazine sulfate, and guess what? They're all doing well, and a number of them have already shown tumor regression. He is beside himself with joy, and he is calling for national tests of hydrazine sulfate. This is right out of Mount Sinai.
@@ -356,7 +368,7 @@ Exactly, and Agent Orange and all the other stuff. We've got a whole in this iss
 We're reaching millions of people, so there's a real good chance, really good chance that there is a family like that out there. And if there is, they reach through this.
 
 [00:30:53] Bob Guccione:  
-Get in touch with us. If you get in touch with General Media, and we'll handle all the details. We're not looking to anybody for money. We don't want anything. We will. We're going to pay for the trial entirely ourselves. And anyone who, any family who comes forward would conceivably benefit from any award that we eventually get from the NCI. We're going to sue them for a lot of money because they killed an awful lot of people.
+They should get in touch with us. They should get in touch with General Media, and we'll handle all the details. We're not looking to anybody for money. We don't want anything. We will. We're going to pay for the trial entirely ourselves. And anyone who, any family who comes forward would conceivably benefit from any award that we eventually get from the NCI. We're going to sue them for a lot of money because they killed an awful lot of people.
 
 [00:31:19] Art Bell:  
 What you really want, though, are honest tests.

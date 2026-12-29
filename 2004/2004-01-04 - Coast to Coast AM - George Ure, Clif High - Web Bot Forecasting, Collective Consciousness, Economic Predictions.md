@@ -368,7 +368,19 @@ Yes, sir. The USS Nebraska, another nuclear sub, a guided missile cruiser, all E
 Okay. Let us yeah. Let us suppose this is all true. Why? What sudden interest do you think there would be in the Pacific region for us?
 
 [00:26:23] Caller 5 (Billy):  
-The rumor that I've got is Taiwan. Taiwan. I don't know if things are heating up with China because of the space race and Taiwan making noises, or North Korea. But I'd be very interested to hear from other listeners who might be hearing that.
+The rumor that I've got is Taiwan.
+
+[00:26:27] Art Bell:  
+Taiwan.
+
+[00:26:27] Caller 5 (Billy):  
+So, uh-
+
+[00:26:28] Art Bell:  
+That'll do it.
+
+[00:26:28] Caller 5 (Billy):  
+I don't know if things are heating up with China because of the space race and Taiwan making noises, or North Korea. But I'd be very interested to hear from other listeners who might be hearing that.
 
 [00:26:38] Art Bell:  
 All right. Let's see what we can find out. Anybody else know of mass troop movements and assets like aircraft carriers and submarines, nuclear submarines, into the Pacific theater? That would certainly be interesting. East of the Rockies, you're on the air. Hi. Hello.
@@ -632,7 +644,7 @@ You want the number?
 No, that's all right.
 
 [00:34:08] Caller 8 (Max):  
-Okay. Actually, my other question is, when are you going to have an Area 51 line for Area 51 callers? Yeah.
+Okay. Um, actually, I was- my other question is, when are you going to have an Area 51 line for Area 51 callers? Yeah.
 
 [00:34:16] Art Bell:  
 Anytime I feel like it.
@@ -1471,8 +1483,11 @@ Right.
 [01:28:00] George Ure:  
 And so what the web bot said was the entity is, and I'll read this verbatim: the Wahhabi entity is seen as preparing an attack on a site with aspects of South, with specific references to a place where the wood in the earth grows upward. Nearby will be an energy plant filled with tremendous effort work. The target chosen for the entity has associations with a vertical wall ascent, which is near, which is a low land or low lying area, from which there rises power and influence or confluence. This latter may suggest a site where a power plant sits at the base of a cliff or naturally occurring wall.
 
+[01:28:49] Art Bell:  
+Uh-huh.
+
 [01:28:51] George Ure:  
-Huh. Now it goes on from there, including interest. You know, some of the more interesting phrases. Further, there are references to an empty city nearby the target, and one of my website readers suggested that sure sounds like an electrical switchyard with rows of transformers, because that looks kind of like an empty city when you think about it.
+Now it, it goes on from there, including interest. You know, some of the more interesting phrases. Further, there are references to an empty city nearby the target, and one of my website readers suggested that sure sounds like an electrical switchyard with rows of transformers, because that looks kind of like an empty city when you think about it.
 
 [01:29:13] Art Bell:  
 You know, in the manner that you just described what turned out to be the power outage, I would have expected a very similar output, if you will, from a remote viewer. I mean, in almost the same language, in fact. Not quite, but almost the same language.
@@ -2060,10 +2075,16 @@ Well, I don't think so because we haven't really had all of the long wave econom
 You got to be careful not to choke the baby in the cradle.
 
 [02:02:14] George Ure:  
-Yeah, exactly, exactly. On the other hand, some of the things, you know, the last time we made a V12 engine in the U.S. was back in the Depression, and I noticed that I think it's 2004 or 2005, Cadillac's coming out with its V12. Well, you
+Yeah, exactly, exactly. On the other hand, some of the things, you know, the last time we made a V12 engine in the U.S. was back in the Depression, and I noticed that I think it's 2004 or 2005, Cadillac's coming out with its V12.
+
+[02:02:31] Art Bell:  
+Uh-huh.
+
+[02:02:32] George Ure:  
+You know-
 
 [02:02:33] Art Bell:  
-You guys are in the new big business coming for the internet. I mean, you should think that way. Think big, right?
+Well, you, you guys are in the new big business coming for the internet. I mean, you should think that way. Think big, right?
 
 [02:02:42] George Ure:  
 Well, yeah.
@@ -2462,13 +2483,13 @@ But guess what?
 The market went up.
 
 [02:38:29] Art Bell:  
-Yes, but why not just go ahead and bet on the falling dollar? I mean that that's something you had down. Why not? Well,
+Yes, but, but why not just go ahead and bet on the falling dollar? I mean that that's something you had down. Why not bet-
 
 [02:38:36] Clif High:  
-In essence, by buying gold, you are betting on the falling dollar.
+Well, in essence, by buying gold, you are betting on the falling dollar.
 
 [02:38:39] Art Bell:  
-Well, you're right. You are yes.
+Well, you're right. You are. Yes, that's true.
 
 [02:38:40] Clif High:  
 And in fact, we have run some done some special runs for people where I was where I put the web bots back almost a year ago. Did a couple of runs for some European banks, and they did very well as a result of following the advice that came out of it.
@@ -2573,7 +2594,13 @@ We are out of time. What's your website? Give out your website.
 Urbansurvival dot com and Clif's is halfpasthuman dot com.
 
 [02:43:09] Art Bell:  
-Halfpasthuman dot com. Right. And I think we've probably got links to both, gentlemen. I'm sorry, we're out of time. Thank you both.
+Halfpasthuman dot com.
+
+[02:43:11] George Ure:  
+Right.
+
+[02:43:11] Art Bell:  
+And I think we've probably got links to both, gentlemen. I'm sorry, we're out of time. Thank you both.
 
 [02:43:16] George Ure:  
 Thank you.

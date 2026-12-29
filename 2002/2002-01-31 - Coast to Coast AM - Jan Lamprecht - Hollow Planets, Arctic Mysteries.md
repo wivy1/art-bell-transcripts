@@ -209,7 +209,19 @@ So they.
 There's one way of looking at it.
 
 [00:21:37] Art Bell:  
-So they end up being atheists. All right, so let's get back to gravity now. Now, about half the people I talk to, the legit scientists, do think that it's a pressure rather than an attraction, but most seem to agree that it has something, some relationship to mass.
+So they end up being atheists. All right, so let's-
+
+[00:21:41] Jan Lamprecht:  
+Anyway.
+
+[00:21:41] Art Bell:  
+Let's get back to gravity.
+
+[00:21:42] Jan Lamprecht:  
+Gravity.
+
+[00:21:42] Art Bell:  
+Now, now, about half the people I talk to, the legit scientists, do think that it's a pressure rather than an attraction, but most seem to agree that it has something, some relationship to mass.
 
 [00:21:54] Jan Lamprecht:  
 Yes. Now, what's interesting is the original experiment by which they arrive at the mass of the Earth or they think they arrive at the mass of the Earth is a thing called the Cavendish experiment, and in a nutshell, they take two lead balls, they put them a certain distance apart, and then they measure the attraction between them because the attraction is extremely small.
@@ -792,10 +804,10 @@ No reason at all.
 That I know about.
 
 [01:25:53] Jan Lamprecht:  
-You know about that.
+You know about that. Now-
 
 [01:25:54] Art Bell:  
-I do. They're suggesting there are reasons for that, which pretty ominous.
+I do. They're suggesting there are reasons for that, which are pretty ominous.
 
 [01:25:59] Jan Lamprecht:  
 Well, okay. What I saw the other day, which was interesting, was there was a story that came out where scientists had said they'd done some studies in the deep Arctic, and they now can prove that hot water is boiling out of fault lines and things under the Arctic. Again, there we go. The seismic activity that Green was talking about. And I'll tell you another incident was when Admiral Peary was in Greenland. He happened upon an Eskimo who told him about an incident some years earlier where volcanic ash had fallen down in Greenland. And Admiral Peary was very amazed by this. He said that he was convinced this Eskimo was telling him the truth. And the only thing that could explain it was if there was a volcano somewhere in that part of the Arctic, there where we talk about Crocker Land, somewhere out there.
@@ -869,11 +881,8 @@ Yes.
 [01:35:49] Jan Lamprecht:  
 And they had a whole documentary. There was somebody here in South Africa who spent their own money and they went off there and they tried to look for this thing and they produced this little cheap, cheap documentary about it. And I taped it at the time. It's called the Giant Flying Snake of Namibia, and it's one of the most bizarre stories you've ever heard. You know what that is? That young boy is now an old man sitting in an old age home. And they said to him, "you know, did this thing really happen?" And he says, "you know, I was there and I saw the snake on the side of the hill, and it was this weird-looking snake." And the next thing, and he said, "you're not going to believe me. Snakes can't fly, but I saw a snake float in the air." And this, you know, and what happened was he threw a rock at the snake, and the snake was angry and it hissed. And then he went away and he went back to his sheep. And the next thing he knew was he heard the clapping sound, and next to him the snake fell on the ground. And the snake smacked him with his with its tail, and he got such a fright. And he says, as he was running away from the snake, he saw the snake float into the air and sail back up to the hill.
 
-[01:36:54] Art Bell:  
-Okay,
-
-[01:36:55] Jan Lamprecht:  
-And apparently the locals believe in the existence of this anti-gravity snake.
+[01:36:54] Jan Lamprecht:  
+Okay? And apparently the locals believe in the existence of this anti-gravity snake.
 
 [01:37:00] Art Bell:  
 Well, anti-gravity snake. I suppose one could conjecture that this snake, or something else, or anything else, could be ejected in a volcanic eruption. Something that lives under very different circumstances, way below the earth, somehow might get involved in a volcanic eruption.

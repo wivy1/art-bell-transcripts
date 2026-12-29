@@ -341,16 +341,24 @@ I do not charge people. If they want to leave me a donation, or also I have vide
 I tell people that Max is a personal experience, and that's what he is. He's helped many, many people in various different ways. I can never predict. It's just like going to Lourdes and getting into the water. What's going to happen? You just don't know. Max is a very, very personal experience, and he's helped many, many people in many ways. But all of them, every one of them, is a personal experience. As I have many people come here that are just not sick. They just know that Max is a calling. He opens up the key to the mind, letting some unseen energy force enter. But it just needed a little push. He seems to answer questions for people that, for some reason, those questions would come before. Now these are some of those explainable things. I don't even begin to understand Max because of what, how people relate to him. It's astonishing.
 
 [00:31:23] Art Bell:  
-So are you going to continue along the same path? I mean, you sure with Max?
+So are you going to continue along the same path? I mean, you tour with Max. Are you-
 
 [00:31:28] JoAnn Parks:  
 Well, for the first five years, we always called Max again a closet skull, since we didn't know what once I didn't know particularly really what I had. It was a learning process, and I had to learn completely about what Max is, what he does. He seems to guide me through dreams.
 
 He does say he wants to be with the people. He loves people.
 
-He wants to help people. Probably. Probably.
+[00:31:48] Art Bell:  
+He probably-
 
-I didn't go anywhere for the first five years. People came to me, and I went out a couple of times a year. But just in the last year, I've had so many people calling and asking, please bring Max to our organization, our UFO show, our bookstore, our museum. But I started going out with him two or three times a month.
+[00:31:48] JoAnn Parks:  
+He wants to help people.
+
+[00:31:49] Art Bell:  
+Probably had-
+
+[00:31:50] JoAnn Parks:  
+And I didn't go anywhere for the first five years. People came to me, and I went out a couple of times a year. But just in the last year, I've had so many people calling and asking, please bring Max to our organization, our UFO show, our bookstore, our museum. But I started going out with him two or three times a month.
 
 [00:32:05] Art Bell:  
 All right. Has Max been? I mean, he probably has bad dreams. If Max has dreams about closets, I mean, have you elevated him out of the closet?
@@ -470,7 +478,7 @@ Now see that's interesting. Going back to this movie I was talking about, I reca
 That's what they feel off of Max. People who are tuned to the crystal feel this big heat that comes off of him. I don't even try to explain it. I'm telling you that I don't know why these things happen, but it just seems to happen. You know, are we all nuts? Are we all seeing the same thing? I guess.
 
 [00:37:55] Art Bell:  
-Well, what about it? You two of you both been shut out?
+Well, what about it? You two, have you both been checked out?
 
 [00:37:58] JoAnn Parks:  
 Well, yes. You know what? I get a lot of psychiatrists and psychologists here, and I used to wonder. Well, you know, are they checking me out? Are they checking Max out? And they all just say, No, you're right, and they're right on cue, and they love Max too.
@@ -755,10 +763,16 @@ Well, I just like to say that I find it very interesting, and I've read about th
 All right, that's fair enough. Star, what have you seen? Just, I mean, really lay it out. What have you seen a healer do? Have you seen a healer put a hand into a body?
 
 [00:50:52] Star Johnsen-Moser:  
-I have seen manifestation. And Brother Angel never claimed to be putting his hand into the body. I've seen manifestation happen, and I've seen people who crippled come into the room, crippled
+I have seen manifestation. And Brother Angel never claimed to be putting his hand into the body. I've seen manifestation happen, and I've seen people who were crippled
+
+[00:51:06] Art Bell:  
+Well, now, hold it. Hold it.
+
+[00:51:07] Star Johnsen-Moser:  
+Come into the room crippled and ... delivered.
 
 [00:51:08] Art Bell:  
-and down with the little star. Star, you're speaking over my head. You've seen manifestation.
+You're speaking- Star, Star, you're speaking over my head. You've seen manifestation.
 
 [00:51:14] Star Johnsen-Moser:  
 Yes.

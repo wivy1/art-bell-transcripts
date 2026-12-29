@@ -182,7 +182,13 @@ These particular areas, I don't know. I one of the things that has been publishe
 
 Why specific organs are taken around the anogenital area, tongue, and the eye and so on? Why these? I don't really know. The question can come up over and over and over again. Why is this going on?
 
-There really are a number of factors that we have to consider. Number one is that, in terms of what we know as people and investigators, could this in fact be predicted? Secondly, could it be cult behavior? Thirdly, could it be some form of investigation or research being carried on by federal agencies or whatever purpose?
+There really are a number of factors that we have to consider. Number one is that, in terms of what we know as people and investigators, could this in fact be predicted? Secondly, could it be cult behavior?
+
+[00:21:05] Art Bell:  
+Mm-hmm.
+
+[00:21:06] John Altshuler:  
+Thirdly, could it be some form of investigation or research being carried on by federal agencies or whatever purpose?
 
 [00:21:14] Art Bell:  
 Well, I think you dismissed the predator theory pretty well. But
@@ -591,7 +597,7 @@ Okay, again, to the human abductions for a moment. There have been a lot of case
 [01:02:48] John Altshuler:  
 I have seen a number of subjects with these scoop-like marks on their ankles and their lower extremities, and I've so far only had one person who said to me that they'd be willing to have me excise it surgically to examine it and see if I could find any unusual findings, and I haven't done it because she has not volunteered. In reality, just you know, I'll give you a piece of tissue. I don't really know that she would, but nonetheless, I have never examined the biopsy of the scoop area on the skin of a human, so I really can't answer that with any expertise. I simply don't know.
 
-My suspicion, from looking at them and looking at them carefully, is that one would find that the covering, the epithelium, or the covering over the area of scoop excision would not be abnormal. The only abnormality that I would hello
+My suspicion, from looking at them and looking at them carefully, is that one would find that the covering, the epithelium, or the covering over the area of scoop excision would not be abnormal. The only abnormality that I would- Hello?
 
 [01:03:51] Art Bell:  
 Hello.
@@ -693,10 +699,10 @@ I'll hold on to it.
 Ah. Well, all right. I guess I'll just have to let you hold on. I probably shouldn't ask the question now. I'm dying of curiosity.
 
 [01:11:02] John Altshuler:  
-Why did call me on my private line? We can talk about it.
+Well, why don't you call me on my private line and we can talk about it?
 
-[01:11:04] Art Bell:  
-All right. Do you continue to consult closely with Linda Moulton Howe?
+[01:11:06] Art Bell:  
+All right. Do you continue to consult closely with Linda Howe?
 
 [01:11:13] John Altshuler:  
 Ah.
@@ -995,7 +1001,7 @@ Which has been an expensive and devastating event for him. And the last one, the
 Oh, that's-
 
 [01:27:44] John Altshuler:  
-And they had seen the coyotes, and you see him come up and then stop, and not when he closes. Why? I don't know. But that's been an observation by folks who told me about it, and I think he's really honest. I think he knows. Don't the man's been doing quite well.
+And they had seen the coyotes, and you see him come up and then stop, and not go any closer. Why? I don't know. But that's been an observation by folks who told me about it, and I think he's really honest. I think he knows. Don't the man's been doing quite well.
 
 [01:28:01] Art Bell:  
 Well, that's really bizarre and deserves more investigation. No question about that. Good evening on the first-time caller line. You're on the air with Dr. Altshuler.

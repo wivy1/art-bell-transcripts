@@ -215,7 +215,7 @@ That's right.
 How did we possibly get inside of it without destroying it?
 
 [00:17:07] Richard C. Hoagland:  
-I presume that it's got tremendous amounts of holes, and you safely came down through, you know, know, pretty open structure. In other words, the reason that this is apparent at all is when you look parallel to the horizon, you're looking a long way away, tens of miles, and the optical depth gets sufficient where you can see it.
+Well, I presume that it's got tremendous amounts of holes, and you safely came down through, you know, pretty open structure. In other words, the reason that this is apparent at all is when you look parallel to the horizon, you're looking a long way away, tens of miles, and the optical depth gets sufficient where you can see it.
 
 [00:17:29] Art Bell:  
 All right, gentlemen, I've got a break in here. We've got a break at the bottom of the hour. Everybody, take a deep breath, and we'll be right back. My guests, Richard C. Hoagland and Dr. Edgar Mitchell, the Apollo 14 astronaut. Back in a moment. This is CBC. Now back to Richard C. Hoagland near New York and Dr. Edgar Mitchell in Florida. Gentlemen, you're back on the air.
@@ -422,10 +422,16 @@ You're pushing that too far, Richard. Let's let our audience know that most any 
 Yep.
 
 [00:44:51] Edgar Mitchell:  
-So any any structure it doesn't have to be consistent with your dome above the surface theory. Any structure.
+So any any structure it doesn't have to be consistent with your dome above the surface theory. Any structure-
 
 [00:45:00] Richard C. Hoagland:  
-Well, no way. It is consistent with the moon. It doesn't have to be explained by it, but it is consistent with it. And the thing that makes the lunar data so anomalous.
+Well, no, wait. It is consistent.
+
+[00:45:01] Edgar Mitchell:  
+Within the moon itself.
+
+[00:45:02] Richard C. Hoagland:  
+It doesn't have to be explained by it, but it is consistent with it. And the thing that makes the lunar data so anomalous.
 
 [00:45:07] Edgar Mitchell:  
 Wait a minute, wait a minute. You're misleading here. Let's keep our data separate. The ringing is consistent with many, many other properties of the moon, also, not just a structure above the surface.
@@ -878,16 +884,16 @@ Okay.
 Yeah. We're pushing words here, but what I'm talking about is vestiges. If we're implying vestiges of a civilization and intelligent beings constructing something. I think we've got a problem with that.
 
 [01:17:17] Richard C. Hoagland:  
-Well, no way. Let me. All right, let's pursue that.
+Well, no, wait. Let me. All right, let's pursue that.
 
 [01:17:20] Art Bell:  
-Well, if we do that.
+Well, if we do-
 
 [01:17:20] Richard C. Hoagland:  
-Wait a minute.
+Why do we have a problem?
 
-[01:17:22] Art Bell:  
-Richard, hold on. If we have a problem with that, then we should have a problem with Roswell and with other strong hints of extraterrestrial visitation.
+[01:17:21] Art Bell:  
+Wait a minute. Wait. Richard, hold on. If we have a problem with that, then we should have a problem with Roswell and with other strong hints of extraterrestrial visitation.
 
 [01:17:30] Edgar Mitchell:  
 Oh, I think we do. I think we do. I don't think that all of these are foregone conclusions. I have said over and over and over again in the public domain. We don't have smoking gun evidence that Roswell or any other visitation is absolutely real. We haven't put all of that to bed yet. I think the probability, the statistics are getting very, very high. In my opinion, that yes, these are real physical events, and they have been dramatically covered up.
@@ -896,13 +902,13 @@ Oh, I think we do. I think we do. I don't think that all of these are foregone c
 But is it a hundred percent events?
 
 [01:18:04] Richard C. Hoagland:  
-Well, [unclear] let me stop you there. Ed, please let me, let me say something. This is interesting because for Roswell, and I've studied the Roswell case, obviously not as much as the experts, people like Stanton Friedman and the others, but I certainly looked into it because it's the quintessential, you know, ET land, you know, lost far from home, spaceship vanishes, military men are sworn to secrecy, civilians and civilians. I mean, it stands as the pinnacle experience of the so-called field,
+Well, [unclear] let me stop you there. Ed, please let me, let me say something. This is interesting because for Roswell, and I've studied the Roswell case, obviously not as much as the experts, people like Stanton Friedman and the others, but I certainly looked into it because it's the quintessential, you know, ET land, you know, lost far from home, spaceship vanishes, military men are sworn to secrecy, civilians and civilians. I mean, it stands as the pinnacle experience of the so-called field.
 
 [01:18:37] Edgar Mitchell:  
-And
+Yep.
 
 [01:18:38] Richard C. Hoagland:  
-Yet there's not one datum of physical evidence currently existing, and we now know that because of Steven Schiff's work and the GAO report, even the traffic, even the communications traffic in and out of Roswell, which should have been preserved, bureaucracies live on paper, mysteriously was shredded and disappeared over the years. Whereas in in the in the in the lunar example, we have good physical evidence on lots of missions with lots of pictures, excellent database to examine with current technology, and if all that fails, we got the moon, Ed, to go back to, and we're going back to the moon.
+And yet there's not one datum of physical evidence currently existing, and we now know that because of Steven Schiff's work and the GAO report, even the traffic, even the communications traffic in and out of Roswell, which should have been preserved, bureaucracies live on paper, mysteriously was shredded and disappeared over the years. Whereas in in the in the in the lunar example, we have good physical evidence on lots of missions with lots of pictures, excellent database to examine with current technology, and if all that fails, we got the moon, Ed, to go back to, and we're going back to the moon.
 
 [01:19:19] Edgar Mitchell:  
 I totally agree. What's your point, though? I don't see the connection here between.

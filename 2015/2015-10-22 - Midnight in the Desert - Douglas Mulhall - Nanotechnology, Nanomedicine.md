@@ -1188,11 +1188,20 @@ Ah, yes.
 [01:47:37] Caller 4:  
 Now that Islamists are taking over the entire world, and they've already down Europe, and hundreds of thousands are being forced into America and Canada, I want to know how his precepts actually have to do with anything to do with what's going on right now. How will Islam react against his stuff? Even though now that Islam is now being the biggest religion, being proliferated, and it's going to be everywhere, I want to know how he thinks that Islam will be with his stuff. That's all.
 
+[01:48:11] Douglas Mulhall:  
+Okay, so-
+
 [01:48:11] Art Bell:  
-Okay. So your stuff.
+Okay, so your stuff.
 
 [01:48:14] Douglas Mulhall:  
-Yeah, Art, you and I talked about this earlier on the show. One of the things that we outlined in the book was that it's not just Islam, but there is basic religious backlash against the onslaught of technology. So Islam, and we have to be careful when we talk about Islam because there's Islam and there's radicalized Islam, and we also have to be careful when we talk about what's going on because actually I'm right in the middle of it here because the refugees are streaming past our place on the trains on their way to Munich in the thousands. So we're at ground zero in this area. But the reason that this is happening is a confluence of at least two things. Number one is what the caller just described, and that is the radicalization of people in response against technology. And the next one is, and this is no secret, that the United States and Russia are still fighting in the Middle East over oil. And this is, and Putin's regime has made a decision to turn to Asia and turn away from Europe. They've made a strategic decision to do that. And so one of the ways to do that is to weaken Europe by forcing thousands and thousands of refugees into the country.
+Yeah, Art,
+
+[01:48:15] Art Bell:  
+Yes.
+
+[01:48:15] Douglas Mulhall:  
+You and I talked about this earlier on the show. One of the things that we outlined in the book was that it's not just Islam, but there is basic religious backlash against the onslaught of technology. So Islam, and we have to be careful when we talk about Islam because there's Islam and there's radicalized Islam, and we also have to be careful when we talk about what's going on because actually I'm right in the middle of it here because the refugees are streaming past our place on the trains on their way to Munich in the thousands. So we're at ground zero in this area. But the reason that this is happening is a confluence of at least two things. Number one is what the caller just described, and that is the radicalization of people in response against technology. And the next one is, and this is no secret, that the United States and Russia are still fighting in the Middle East over oil. And this is, and Putin's regime has made a decision to turn to Asia and turn away from Europe. They've made a strategic decision to do that. And so one of the ways to do that is to weaken Europe by forcing thousands and thousands of refugees into the country.
 
 [01:49:34] Art Bell:  
 Right, Douglas, I do have a question for you. Since you're in this area, why has Germany been so welcoming to refugees, which are, I think, arguably going to be a mix of both good and bad? While other countries have been trying to put up barriers, close borders, otherwise slow them down and stop them, and yet Germany welcomes with open arms.
