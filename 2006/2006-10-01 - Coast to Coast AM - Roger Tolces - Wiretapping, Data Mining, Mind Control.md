@@ -33,7 +33,7 @@ Hello.
 Hello.
 
 [00:22:24] Caller 1 (Chris):  
-Oh, Art.
+Hello, uh, Art?
 
 [00:22:26] Art Bell:  
 Yes.
@@ -1712,10 +1712,28 @@ Well,
 Laugh. Go ahead, laugh.
 
 [02:35:59] Art Bell:  
-No, no, just answer the question.
+Well, no, no, just answer the question. Do you-
 
 [02:36:01] Roger Tolces:  
-Do I despise him? Well, I really don't like him. That some of the things that he's done, especially I think the war itself is the wrong direction for this country. We can't afford it, and I think that we're stirring up a worldwide war that we're really not going to be able to do much about keeping it contained.
+Do I despise him? Well, I really don't like, uh-
+
+[02:36:05] Art Bell:  
+Him.
+
+[02:36:06] Roger Tolces:  
+That, uh, some of the things that he's done, especially-
+
+[02:36:08] Art Bell:  
+I see.
+
+[02:36:08] Roger Tolces:  
+I think the war itself is- is the wrong direction for this country. We can't-
+
+[02:36:12] Art Bell:  
+I see.
+
+[02:36:12] Roger Tolces:  
+We can't afford it, and I think that we're stirring up a worldwide war that we're really not going to be able to do much about keeping it contained.
 
 [02:36:20] Art Bell:  
 You think we're going to lose it?

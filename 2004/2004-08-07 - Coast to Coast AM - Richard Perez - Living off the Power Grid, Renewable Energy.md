@@ -969,7 +969,7 @@ Oh yes,
 You do. All right.
 
 [00:56:01] Richard Perez:  
-Oh, absolutely. I've garnered the days when everybody ran a 12-volt household. That was the very early days of off grid living back in the early '80s.
+Oh, absolutely. I've- gone are the days when everybody ran a 12-volt household. That was the very early days of off grid living back in the early '80s.
 
 [00:56:11] Art Bell:  
 So in these days, then you can have the solar panels out there, folks, they can be feeding a battery bank, and that battery bank then goes to what's called an inverter, and that changes it into 120 or 240 volts, as you would normally have in your home. You run it into your house, and then what, Richard? What have you done inside the house?
@@ -2073,7 +2073,7 @@ Yes. It's-
 All right, Richard.
 
 [02:15:14] Richard Perez:  
-There's a tremendous amount of inertia when you're in business. When you're in business, you want to keep doing what you're doing, particularly if it's successful, particularly if you're making money.
+There's a tremendous amount of inertia when you're in business. When you're in business, you want to keep doing what you're doing, particularly if it's successful, particularly if you're making money doing it.
 
 [02:15:24] Art Bell:  
 That's right. Yes.

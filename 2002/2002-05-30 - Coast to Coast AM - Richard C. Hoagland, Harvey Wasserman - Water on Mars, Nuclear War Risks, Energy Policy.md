@@ -1642,7 +1642,13 @@ Yeah. I don't know about today, though.
 Yeah, but the reality is that this stuff has got to stay where it is. Art, you can't move it. You got to stop creating it. And as you know, and we've talked it previously, wind power is now cheaper. If there was some economic reason to continue operating these plants, that might be one thing. But there is not. There, there is no place in the country except for the three we mentioned: Chicago, South Carolina, and Vermont. And Vermont, by the way, really wants to shut their nuclear plant. And you know, they're dependent on one because it's a small state. But that plant's going to be shut. And we have plenty of cushion in the grid. These wind power plants, which are getting so big and so efficient and so cheap, can be built very rapidly. The amount of wind, the amount of nuclear power, for example, that's used in Chicago could be very easily supplanted by wind power in a year, because you know you've got the Saudi Arabia of wind between the Mississippi and the Rockies. You've got Minnesota building huge numbers of windmills. You know what? Actually, the biggest state in the country is for wind power now, by far. It's Texas. Texas, Texas is huge on wind power because it's huge as a state and there's unlimited wind. If you look at Iowa, the Dakotas, Minnesota, you could build within a year, literally within a year, enough wind power capacity to shut the nuclear plants around.
 
 [01:32:40] Art Bell:  
-I'm also, if you look at maps that indicate where wind power would work and solar power would be efficient and all the rest of it, I'm also in one of those areas. Yeah. And in fact, there was a proposed giant windmill farm here in from Nevada. Might still happen for all I know, but they were talking about these giant windmills, and Maybe I agree. We should be certainly moving quickly in that direction, and we are not.
+I'm also, if you look at maps that indicate where wind power would work and solar power would be efficient and all the rest of it, I'm also in one of those areas.
+
+[01:32:50] Harvey Wasserman:  
+Yeah.
+
+[01:32:50] Art Bell:  
+And in fact, there was a proposed giant windmill farm here in Pahrump, Nevada. Might still happen for all I know, but they were talking about these giant windmills, and Maybe I agree. We should be certainly moving quickly in that direction, and we are not.
 
 [01:33:07] Harvey Wasserman:  
 Well, I'll tell you, the wind maps show that 100% of the electricity used in the United States could be generated in the Dakotas and Minnesota alone. But you know, it's not practical. You wouldn't be able to move it from there. But the reality is that very clearly, in practical terms, 100% of the electricity used west of the Mississippi could very quickly be produced by wind power. You've got infinite wind between the Mississippi and the Rockies, and offshore, you know, along the California, Oregon, and Washington coast. There is absolutely no reason why every electron of electricity used west of the Mississippi could not be produced by wind power within a very short period of time.
@@ -1852,10 +1858,10 @@ This is a pretty retrograde administration here, and I don't think the next one 
 President Clinton could have changed all of this. And political thought was that President Clinton would be the one to change all this, but of course he shot himself in the groin.
 
 [01:49:18] Harvey Wasserman:  
-You could put it that way, I suppose. Yeah. Well,
+You could put it that way, I suppose. Yeah.
 
 [01:49:21] Art Bell:  
-Isn't that basically what happened?
+Well, isn't that basically what happened?
 
 [01:49:23] Harvey Wasserman:  
 Yeah, it was, and he was a tragic figure, and he really cost us a lot of momentum. And but you know, from my point of view, wind power, which is the cutting edge of the whole renewables revolution, and it is a revolution, and you are going to see it, Art, and we will talk about it over the coming years.

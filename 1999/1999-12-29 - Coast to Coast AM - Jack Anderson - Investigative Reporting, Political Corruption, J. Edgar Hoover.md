@@ -720,7 +720,13 @@ Yeah.
 It was embarrassing. They were so inept that my kids outspied the CIA.
 
 [01:11:31] Art Bell:  
-Now that was a CIA report, right? That's a CIA report. You actually got it in your hands.
+Now that was a CIA report, right?
+
+[01:11:34] Jack Anderson:  
+That was the CIA-
+
+[01:11:34] Art Bell:  
+That's a CIA report. You actually got it in your hands.
 
 [01:11:37] Jack Anderson:  
 Oh yeah. Oh yeah. In my hand, I couldn't hold them all. I had about a-
@@ -978,7 +984,13 @@ Yeah, but your what do you say to your son about this? I mean, he's doing what y
 I don't. I don't. I don't think it's necessary.
 
 [01:26:28] Art Bell:  
-How? Yeah, but how are you going to settle something otherwise?
+How?
+
+[01:26:28] Jack Anderson:  
+I think-
+
+[01:26:29] Art Bell:  
+Yeah, but how are you going to settle something otherwise?
 
 [01:26:31] Jack Anderson:  
 You settle it by requiring the loser to pay the costs of the winner, and

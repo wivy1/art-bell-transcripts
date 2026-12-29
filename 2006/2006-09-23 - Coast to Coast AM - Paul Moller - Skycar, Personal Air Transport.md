@@ -712,7 +712,13 @@ I wouldn't say that the manned vehicle is much farther down the line. I think th
 Well, it seems to me that our car market has been sort of snatched away from us by the Japanese to a large degree, and it seems to me that if we were to proceed, if America got off its stuff and proceeded with something like your Skycar, we could snatch that market right out from under them, couldn't we?
 
 [01:28:20] Paul Moller:  
-I absolutely agree. I think it's to some extent it's a bit of a shame. I suppose that we have to go to Eastern Europe to produce our engine, but that's a fact. The economic cost of producing engines in America is too high. But we still can produce airplanes. Boeing produces airplanes competitively in the world's markets, so we still have that market. And I hope to God we don't lose that, like we lost the automotive market, simply because we're not paying attention.
+I absolutely agree. I think it's to some extent it's a bit of a shame. I suppose that we have to go to Eastern Europe to produce our engine,
+
+[01:28:31] Art Bell:  
+Yeah. Yeah.
+
+[01:28:31] Paul Moller:  
+But that's a fact. The economic cost of producing engines in America is too high. But we still can produce airplanes. Boeing produces airplanes competitively in the world's markets, so we still have that market. And I hope to God we don't lose that, like we lost the automotive market, simply because we're not paying attention.
 
 [01:28:48] Art Bell:  
 Well, I hope not too. But there are signs that that may be just around the corner. So I'm very concerned, and I America should still be leading the way in this sort of development. And the Skycar is not just my dream, but many people's dream out there. Paul, and obviously yours. You're getting on in age. How old are you now?
@@ -1500,8 +1506,8 @@ I would say yes, it's people being very narrow-minded. Yes, I agree with you.
 [02:34:15] Caller 33:  
 But I was going to say because there are so many different forms of life here, there are mammals, but you know, between us and a lion or something else like that, I would think that you know, the possibility of life here would exist in the same fashion someplace else.
 
-[02:34:34] Art Bell:  
-We found life, sir, in the most unlikely places at the bottom of the deepest part of the ocean, surrounding little volcanic vents called smokers. And I'm telling you, life is everywhere. So to make a statement that there is not life and that we are alone on Earth and alone in all that is not only arrogant, it's just plain stupid.
+[02:34:33] Art Bell:  
+Mm-hmm. We found life, sir, in the most unlikely places at the bottom of the deepest part of the oceans, surrounding little volcanic vents called smokers. And I'm telling you, life is everywhere. So to make a statement that there is not life and that we are alone on Earth and alone in all that is not only arrogant, it's just plain stupid.
 
 [02:34:55] Caller 33:  
 Yeah, I agree.

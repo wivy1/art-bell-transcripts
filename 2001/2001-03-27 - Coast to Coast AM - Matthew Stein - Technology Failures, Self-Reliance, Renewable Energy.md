@@ -68,10 +68,22 @@ Well, let me not take too much of your time, and let me make sure I give you som
 No.
 
 [00:25:37] Caller 1 (Kathy):  
-Okay, you're going to be very interested in it. She talked about this a year ago in Regis, and I never got to tell you. The movie's called Just Visiting, and it is about time travel. Oh, oh, oh! I'd say nothing more. I shouldn't give away any more. But you're going to love it. See if you can get her on. Maybe she'll talk.
+Okay, you're going to be very interested in it. She talked about this a year ago in Regis, and I never got to tell you. The movie's called Just Visiting, and it is about time travel.
+
+[00:25:47] Art Bell:  
+Oh, oh, oh, oh!
+
+[00:25:48] Caller 1 (Kathy):  
+I'd say nothing more. I shouldn't give away any more. But you're going to love it. See if you can get her on. Maybe she'll talk.
 
 [00:25:53] Art Bell:  
-I wonder. I've always wanted to interview her anyway.
+I wonder.
+
+[00:25:53] Caller 1 (Kathy):  
+Funny thing is I-
+
+[00:25:54] Art Bell:  
+I've always wanted to interview her anyway.
 
 [00:25:55] Caller 1 (Kathy):  
 No, there's something. I think she was sending a signal to you from Regis last year because she- the only thing she would tell Regis is that the movie wasn't done, and it was about time travel, and he wasn't interested at all.

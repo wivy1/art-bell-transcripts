@@ -3358,7 +3358,13 @@ No, I'm gonna. But
 Remember that who'll stop the rain?
 
 [02:32:26] Caller 26:  
-I'll tell you what I could demonstrate it to you if you give me a reason to. Now this was the reason.
+I'll tell you what, I could, I could demonstrate
+
+[02:32:27] Art Bell:  
+You're the guy.
+
+[02:32:28] Caller 26:  
+It to you if you give me a reason to. Now this was the reason.
 
 [02:32:31] Art Bell:  
 Well, it doesn't rain enough here to make a good demonstration, but

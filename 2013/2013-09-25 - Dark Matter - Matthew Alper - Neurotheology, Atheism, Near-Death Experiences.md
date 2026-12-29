@@ -562,7 +562,13 @@ A bulging bell curve. I have a bulging bell curve.
 Well, I'm sure that makes your wife very happy.
 
 [01:00:22] Art Bell:  
-No, that's not that one. Ah. Anyway.
+No, that's not that one.
+
+[01:00:24] Matthew Alper:  
+Ah.
+
+[01:00:25] Art Bell:  
+Anyway.
 
 [01:00:26] Matthew Alper:  
 Okay. Anyway, so let's take something, you know, a more abstract trait like musicality. Same thing. You take a random sampling of 1,000 people from any culture, and you investigate their musical abilities, and you'll find the same bell curve will ensue. That the average person, the majority of people that you poll, will have what we would call average musical intelligence or musical ability. They can hum a tune. If you clap in rhythm, they can copy you. But on the tapering extremes, they're going to be, let's say, 15% on either side, who are going to be either tone deaf on one end and musical savants on the extreme of the other end.
@@ -705,11 +711,14 @@ Thank God for glutamate, right?
 [01:14:54] Matthew Alper:  
 Huh?
 
-[01:14:55] Art Bell:  
+[01:14:55] Matthew Alper:  
 Thank God for glutamate.
 
+[01:14:55] Art Bell:  
+Thank God for glutamate, yes.
+
 [01:14:57] Matthew Alper:  
-God for glutamate. Yes. Well, what it does is it does a few things. One thing it does is it makes your body start pumping out endorphins, so it relaxes you.
+Mm-hmm. Well, what it does is it does a few things. One thing it does is it makes your body start pumping out endorphins, so it relaxes you.
 
 [01:15:04] Art Bell:  
 Right.
@@ -1246,7 +1255,19 @@ Nevertheless, if it achieves the behavior, then you have to imagine if it were t
 Okay.
 
 [02:02:32] Art Bell:  
-So that's what we're going to do. We're going to open up the phone lines. Yep. Right now.
+So that's what we're going to do.
+
+[02:02:32] Matthew Alper:  
+Okay.
+
+[02:02:33] Art Bell:  
+We're going to open up the phone lines.
+
+[02:02:34] Matthew Alper:  
+Yep.
+
+[02:02:35] Art Bell:  
+Right now.
 
 [02:02:36] Matthew Alper:  
 Okay.

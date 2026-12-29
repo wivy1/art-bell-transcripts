@@ -3594,7 +3594,13 @@ You're off into a territory that I can't answer. Mel, are you gonna- you're gonn
 Have they? I mean, did she tell them about this? And if so, what did they say?
 
 [03:19:43] Mel Waters:  
-Well, the people she talks to, because I nag her about it occasionally, say, "You don't." They're telling her you don't have a hole that deep, you know.
+Well, the people she talks to, because I nag her about it occasionally, say,
+
+[03:19:46] Art Bell:  
+Sure.
+
+[03:19:46] Mel Waters:  
+"You don't- you-" They're telling her you don't have a hole that deep, you know.
 
 [03:19:50] Art Bell:  
 So, in other words, they don't believe her.

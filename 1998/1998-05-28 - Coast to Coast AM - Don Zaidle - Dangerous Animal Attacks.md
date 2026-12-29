@@ -951,13 +951,25 @@ Depending on how well you treat me, I'll think about it.
 All right, how do they get an autographed copy?
 
 [01:04:54] Don Zaidle:  
-Credit card orders can telephone area code 940, yes, 748-2048.
+Credit card orders can telephone area code 940.
+
+[01:04:59] Art Bell:  
+Yes.
+
+[01:05:00] Don Zaidle:  
+748-2048.
 
 [01:05:04] Art Bell:  
 Where are you, by the way?
 
 [01:05:06] Don Zaidle:  
-I am in a log house in the woods of Texas. Texas. Yes.
+I am in a log house in the woods of Texas.
+
+[01:05:10] Art Bell:  
+Texas.
+
+[01:05:11] Don Zaidle:  
+Yes.
 
 [01:05:12] Art Bell:  
 All right. Do I have this right? Area code 940-748-2048.

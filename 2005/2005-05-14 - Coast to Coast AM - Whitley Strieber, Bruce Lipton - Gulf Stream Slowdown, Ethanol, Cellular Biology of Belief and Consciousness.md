@@ -784,7 +784,7 @@ About the or the Human Consciousness Project, it's called.
 Oh yeah, absolutely.
 
 [01:35:54] Art Bell:  
-Are you? Good, You have been following that.
+Are you- are you? Good, you have been following that.
 
 [01:35:56] Bruce Lipton:  
 Yeah.
@@ -1405,7 +1405,13 @@ Yeah. Interesting.
 Well, what's the nanotechnology part that you're referring to that's required?
 
 [02:49:36] Caller 6:  
-As far as diseases, as far as what they what has been propagated on this show, even especially through George's show for nanotechnology, from what they can do for diseases or the cells themselves, does consciousness win out or does technology win out?
+As far as diseases?
+
+[02:49:38] Bruce Lipton:  
+Yeah.
+
+[02:49:38] Caller 6:  
+As far as what they- what- what has been propagated on this show, even especially through George's show for nanotechnology, from what they can do for diseases or the cells themselves, does consciousness win out or does technology win out?
 
 [02:49:53] Bruce Lipton:  
 The significance of the way I would look at it is that consciousness does because the genetic system is highly adaptive and it also does improvisation. In other words, the genetic system isn't controlling us, but the organism is adjusting its genes to conform and survive in its environment. So you can start by giving bacteria penicillin, and you kill most of them. Guess what? Some of them in there start to read that penicillin, change their genetic structure, and as a result, create a protein that is displayed on the surface of the cell like an antibody that blocks the penicillin. And then the intelligence goes one step further, and it says after it can block this penicillin, it can grab it and block it. It learns how to take the same molecule and break the penicillin. So after a short time, those bacteria that are first resistant-

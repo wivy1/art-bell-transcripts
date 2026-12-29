@@ -603,7 +603,13 @@ Yeah, sure. Let me just add a little little detail here for your listeners so th
 [00:51:42] Gordon-Michael Scallion:  
 The visions that I received in '79 showed the United States what it would look like in the year 2000, and it was kind of a general catch. Since that time, I have seen that vision thousands of times, literally, and each time it hasn't changed dramatically, but because I've seen it so often now, I'm able to draw some finer lines of what it looked like.
 
-And finally, in 1993, the visions there were three screens up up in the '80s. When I got to '87, there were only two screens, and then in 1993, there's only one screen. And what that tells me is that that
+And finally, in 1993, the visions there were three screens up up in the '80s. When I got to '87, there were only two screens,
+
+[00:52:18] Art Bell:  
+Mm-hmm.
+
+[00:52:19] Gordon-Michael Scallion:  
+And then in 1993, there's only one screen. And what that tells me is that that
 
 [00:52:24] Art Bell:  
 Our fate is sealed.
@@ -873,10 +879,10 @@ But you haven't seen that for the Los Angeles area.
 No, it's a rarity that I see a newspaper. When it is, it's great because it's so specific that we can pinpoint it. The earlier quakes in '92 were a result of newspapers where we're able to get the epicenter exact and the magnitude exact and the time exact.
 
 [01:16:57] Art Bell:  
-All right, one of your predictions for '95 is Sonoma County in the Bay areas of Northern California to be hit by a magnitude 8.5 plus or minus 0.3, it says. Now, could that vision of the twisted Golden Gate Bridge- I've never heard you say that before. Could it be from that quake? It
+All right, one of your predictions for '95 is Sonoma County in the Bay areas of Northern California to be hit by a magnitude 8.5 plus or minus 0.3, it says. Now, could that vision of the twisted Golden Gate Bridge- I've never heard you say that before. Could it be from that quake?
 
-[01:17:16] Gordon-Michael Scallion:  
-It can be because-
+[01:17:15] Gordon-Michael Scallion:  
+It- it can be because-
 
 [01:17:19] Art Bell:  
 I mean, these are coming so close together, Gordon, that I can almost imagine the damage visually for you as you visualize it would mix together, and it would be very hard to delineate which quake had done what.
@@ -1612,7 +1618,13 @@ The only questions will be is that it's been fabricated by government agencies. 
 Oh, to prove what you just said, the bombing in Oklahoma City. There's a group of people out there right now, Gordon, that is saying that government blew up its own building, its own people. They believe that.
 
 [02:25:33] Gordon-Michael Scallion:  
-I did not specifically see the Oklahoma in a vision. We did, but it was interesting that several weeks before I did have a vision that Cynthia and I talked about, and I didn't understand it. But what it was is it was a large explosion, and then I saw a clock, and the clock ticked away, and when it got to the 10-second mark, there was a second explosion, and then immediately I saw this image play itself again. The first time, the first explosion, and then I saw it was an echo wave that came back down, and it made no sense, and so we didn't report it on our hotline because unless I have the specifics of it, I just don't do it.
+I did not specifically see the Oklahoma in a vision. We did, but it was interesting that several weeks before I did have a vision that Cynthia and I talked about, and I didn't understand it. But what it was is it was a large explosion, and then I saw a clock, and the clock ticked away, and when it got to the 10-second mark, there was a second explosion, and then immediately I saw this image play itself again. The first time, the first explosion, and then I saw it was an echo wave that came back down,
+
+[02:26:12] Art Bell:  
+Wow.
+
+[02:26:13] Gordon-Michael Scallion:  
+And it made no sense, and so we didn't report it on our hotline because unless I have the specifics of it, I just don't do it.
 
 And then after Oklahoma, as soon as I heard about Oklahoma, immediately that vision snapped back, and I said, I think this is this is what may have occurred. This is what may be with the second, because there was there was there was two two seismic recordings that occurred spaced about, I think it was, 10 seconds apart, but it was due to a single explosion, and the visions that I have seen since then indicate to me that it clearly was a terrorist act.
 

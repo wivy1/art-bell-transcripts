@@ -858,10 +858,10 @@ Sure.
 And I thought that was just extraordinarily cruel.
 
 [01:14:43] Art Bell:  
-Well, plus you're about you're a public person. Yeah.
+Well, plus you're about you're a public person, you know.
 
 [01:14:46] Whitley Strieber:  
-Well, exactly. You you you once you're a public person in the U.S., forget it as far as that kind of thing is concerned.
+Yeah, well, exactly. You you you once you're a public person in the U.S., forget it as far as that kind of thing is concerned.
 
 [01:14:52] Art Bell:  
 Bar changes.
@@ -1382,8 +1382,8 @@ All right, but they knew something was there.
 [02:24:12] Whitley Strieber:  
 Something was there. Oh yeah.
 
-[02:24:13] Art Bell:  
-All right, now I should just rush ahead and tell the audience. Look, I had Doctor Roger Leir on. I had the surgeon who operated on Whitley on. I can't recall his name.
+[02:24:14] Art Bell:  
+All right, now I, I should just rush ahead and tell the audience. Look, I had Doctor Roger Leir on. I had the surgeon who operated on Whitley on. I can't recall his name.
 
 [02:24:25] Whitley Strieber:  
 Doctor John Lerman was his name.

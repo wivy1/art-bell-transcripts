@@ -123,10 +123,22 @@ Mm-hmm. It's for the young. And by the way, you are quite a bit older than you w
 I was 22, and now I'm 62.
 
 [00:13:38] Art Bell:  
-Oh my God. Incredible. I'm 70, Travis. So there you go. Wow, you're over 60 now. Holy mackerel.
+Oh my God.
+
+[00:13:40] Travis Walton:  
+Incredible.
+
+[00:13:41] Art Bell:  
+I'm 70, Travis. So there you go. Wow, you're over 60 now. Holy mackerel.
 
 [00:13:49] Travis Walton:  
-Incredible. I don't feel that. I can still outrun my boys.
+Incredible. I don't feel that.
+
+[00:13:52] Art Bell:  
+Oh, boy.
+
+[00:13:52] Travis Walton:  
+I can still outrun my boys.
 
 [00:13:54] Art Bell:  
 I don't feel that either, at all. But it happens, and those years go by. So you guys were, you know, it started out with you everybody in the truck going up there and working. And I guess that you were on your way home. It was dark. And if the movie is accurate, somebody saw something in the distance that, and I guess you were part of this that they claimed looked at first like fire.
@@ -1061,13 +1073,19 @@ All right. I have a question for Travis. It's part of pop culture that the alien
 You mean, did it happen to Travis?
 
 [01:37:40] Caller 5:  
-Yeah. Yes. Yeah, did it happen to Travis?
+Yeah. Yes.
+
+[01:37:41] Art Bell:  
+Okay.
+
+[01:37:41] Caller 5:  
+Yeah, did it happen to Travis?
 
 [01:37:42] Art Bell:  
 Right.
 
 [01:37:42] Caller 5:  
-They like actually penetrated him with any probes or?
+Did they like actually penetrate him with any probes, or did they-
 
 [01:37:44] Art Bell:  
 Right. Right. Okay. I've got it. They showed in the movie about the most horrible scene anybody could imagine with this needle coming to Travis's trapped eye. Oh God, that was awful. I'm so glad that didn't happen to you, Travis. Any other anything else?

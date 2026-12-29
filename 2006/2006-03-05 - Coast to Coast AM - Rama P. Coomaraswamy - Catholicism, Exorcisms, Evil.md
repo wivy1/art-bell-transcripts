@@ -398,7 +398,25 @@ Oh, Art. Yeah. This thing is just cackling away at me, right? And it won't shut 
 Uh huh.
 
 [00:28:08] Caller 7:  
-And I want to sleep, so I get up. I go outside. The goose follows. I was living in a trailer, so you know you can hear people walking inside the trailer. The goose followed me. He was waiting in front of my front door when I went out and just started cooing at me, Art. And I thought, "What is this?" Yeah. And when I was a kid, my brother and I were feeding geese at a pond, and my brother got his hand too close to the goose's mouth with popcorn, and damn near took his hand off. So I'm scared of the goose, right? But before I know it, this goose has got his neck wrapped around my leg, and he's got his wing up, and he's patting me on the bottom.
+And I want to sleep, so I get up. I go outside. The goose follows. I was living in a trailer, so you know you can hear people walking inside the trailer. The goose followed me. He was waiting in front of my front door
+
+[00:28:21] Art Bell:  
+Mmm.
+
+[00:28:22] Caller 7:  
+when I went out,
+
+[00:28:23] Art Bell:  
+Mmm.
+
+[00:28:24] Caller 7:  
+and just started cooing at me, Art. And I thought, "What is this?"
+
+[00:28:29] Art Bell:  
+Yeah.
+
+[00:28:29] Caller 7:  
+And when I was a kid, my brother and I were feeding geese at a pond, and my brother got his hand too close to the goose's mouth with popcorn, and damn near took his hand off. So I'm scared of the goose, right? But before I know it, this goose has got his neck wrapped around my leg, and he's got his wing up, and he's patting me on the bottom.
 
 [00:28:50] Art Bell:  
 Patting you on the bottom?
@@ -1409,7 +1427,13 @@ Let me quote Malachi. He said, "The new church is, in a sense, a dying instituti
 Wow, he was really something, and so are you. And I, I, I wonder. You mentioned earlier sanctions that very nearly got you, and you, and the way you fought it. I would think with a lot of what you've said tonight, that how can you be Catholic? How can they continue to allow you to be officially Catholic, saying these things?
 
 [01:32:09] Rama P. Coomaraswamy:  
-Well, in a certain sense, I think they would consider me not Catholic, and certainly, I would not consider myself Catholic in the sense that I am in obedience to the situation going on in Rome. In essence, for instance, the old Mass, though they cover it up with all kinds of linguistic games, but the old Mass is in essence forbidden.
+Well, in a certain sense, I think they would consider me not Catholic, and certainly, I would not consider myself Catholic in the sense that I am in obedience to the situation going on in Rome.
+
+[01:32:25] Art Bell:  
+Uh-huh.
+
+[01:32:26] Rama P. Coomaraswamy:  
+In essence, for instance, the old Mass, though they cover it up with all kinds of linguistic games, but the old Mass is in essence forbidden.
 
 [01:32:38] Art Bell:  
 Forbidden. Now that's another leap. Forbidden.
@@ -1718,10 +1742,16 @@ Yeah, yeah.
 I didn't know that. I didn't know that.
 
 [01:48:44] Art Bell:  
-Yeah, and I think I did. Yeah, I did, or somebody that worked with him or something. Anyway, definitely, he transferred heads of monkeys and from one monkey to another. And in fact, these heads, the eyes blinked, the senses appeared to be working. He successfully did that. Now we're going to have to turn this into sort of a science question.
+Yeah, and I think I did. Yeah, I did, or somebody that worked with him or something. Anyway, definitely, he transferred heads of monkeys and from one monkey to another. And in fact, these heads, the eyes blinked, the senses appeared to be working.
+
+[01:49:01] Caller 15 (Michael):  
+Uh-huh.
+
+[01:49:01] Art Bell:  
+He successfully did that. Now we're going to have to turn this into sort of a science question.
 
 [01:49:06] Caller 15 (Michael):  
-Yeah, it's actually a question about the soul. Actually.
+Yeah, it's a que- it's actually a question about the soul, actually, Art.
 
 [01:49:09] Art Bell:  
 Fire away. Go ahead.

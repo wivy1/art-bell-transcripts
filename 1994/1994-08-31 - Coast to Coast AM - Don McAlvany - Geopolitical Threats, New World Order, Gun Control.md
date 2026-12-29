@@ -122,13 +122,13 @@ No, Yeltsin is an actor. Gorbachev was an actor, just as Bill Clinton and George
 That's right.
 
 [00:14:26] Don McAlvany:  
-What do they mean? They mean the new king.
+What in the world do they mean? They mean the new king.
 
 [00:14:28] Art Bell:  
-Okay.
+That's right.
 
 [00:14:28] Don McAlvany:  
-Now, the old Soviet Empire was intentionally dismantled. It wasn't working. It was creaking. It was totally disorganized. So they wanted to reorganize and purge from top to bottom. And so the idea was Gorbachev's task was to come in and dismantle. It didn't fall apart spontaneously. Dismantle the old Soviet Empire, but a new Russian Federation, communist federation, is being put together in its place, and it is being assembled as we speak, and it'll become very obvious to people after one of the hardliners, probably Zhirinovsky, not necessarily, but, and I would say most likely Zhirinovsky. But when the hardliners come to power, people will begin to see the form and substance of this thing. The new Russian Federation.
+Okay. Now, the old Soviet Empire was intentionally dismantled. It wasn't working. It was creaking. It was totally disorganized. So they wanted to reorganize and purge from top to bottom. And so the idea was Gorbachev's task was to come in and dismantle. It didn't fall apart spontaneously. Dismantle the old Soviet Empire, but a new Russian Federation, communist federation, is being put together in its place, and it is being assembled as we speak, and it'll become very obvious to people after one of the hardliners, probably Zhirinovsky, not necessarily, but, and I would say most likely Zhirinovsky. But when the hardliners come to power, people will begin to see the form and substance of this thing. The new Russian Federation.
 
 Remember, long live the new king. The new Russian Federation will include Russia. It may include Afghanistan. It will probably include India. It will include the new axis that Russia is putting together right now in the Middle East, which will include Iraq, Iran, Syria, Ethiopia, Sudan, radical Sudan now is under radical Islamic government, Libya, Yemen, the Marxist-Leninist Republic of South Africa. South Africa was handed by the world powers was handed over to the communists on April 27 of this year, and maybe we can come back and talk about that because that's probably the most critical loss to the West since the loss of China. China will be part of the new federation, Vietnam, South- North Korea, and so forth.
 
@@ -315,7 +315,13 @@ But the crime control bill- here's a few of the things it does. It basically wil
 They talked about the pork and the midnight basketball and all the ridiculous stuff. My answer to that was, hey, forget it. I mean, they're throwing away our money every day. I mean, you know, so what's new? As far as the gun control, Yes, they banned 180 different firearms. It was not 19. It was 180 different firearms are to be banned, and even though it sounds like at this point that they will grandfather in people who now own those particular semi-automatic weapons, you see, the gun control, the political left knows before they can establish the New World Order, before they can move us into a socialist police state, a la Nazi Germany, a la, on China, under under Mao, you know, Cuba under under under Castro, they got to disarm the American people, and so this is just a you know Brady, Brady I was the first step. Brady II is now being introduced by Kennedy as we speak. I mean, it's in the hopper now, and this was another major step. Now the problem is whether they will grandfather in the people so it's legal to keep owning these 180 different semi-automatics. But let me let me let me inject this thought: political left are smart, they know how to hang scary labels on things to scare people. When they wanted to get small pistols that people in the inner city used to defend themselves from marauders, they called them Saturday Night Specials. Yeah, okay, we're all scared of Saturday Night Specials. It was the total propaganda ploy. Okay, then they came along with semi-automatic weapons, and they called them assault weapons. Anybody who's been in the military knows an assault method weapon is a fully automatic M16 or fully automatic weapon.
 
 [00:42:58] Art Bell:  
-Of course, are not. Of course.
+Of course.
+
+[00:42:58] Don McAlvany:  
+Which these are not.
+
+[00:42:58] Art Bell:  
+Of course.
 
 [00:42:58] Don McAlvany:  
 And now the next gimmick is going to be, believe it or not, they're already talking, Art, about calling bolt-action rifles

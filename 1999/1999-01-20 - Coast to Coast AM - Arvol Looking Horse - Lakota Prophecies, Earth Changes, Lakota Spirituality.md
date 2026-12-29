@@ -1234,10 +1234,10 @@ All right.
 All right. Thanks.
 
 [01:55:31] Art Bell:  
-Thank you very much, and take care. Yeah.
+Thank you very much, and take care.
 
-[01:55:33] Arvol Looking Horse:  
-Hello.
+[01:55:32] Arvol Looking Horse:  
+Yeah. Hello.
 
 [01:55:34] Art Bell:  
 Yes.

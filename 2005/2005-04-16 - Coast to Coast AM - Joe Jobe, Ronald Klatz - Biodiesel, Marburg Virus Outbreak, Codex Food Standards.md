@@ -2176,10 +2176,10 @@ But but having said that, and I certainly agree with you, a strong immune system
 Yeah. Well,
 
 [02:49:27] Art Bell:  
-Sounds like you've got a or somebody's got. Oh, I see. Okay, go ahead, caller. Yeah,
+Sounds like you've got a or somebody's got. Oh, I see. Okay, go ahead, caller.
 
 [02:49:32] Ronald Klatz:  
-You know, again, this is not my area of expertise. And if there is an attack like this, we're all in trouble because the these biological agents are extremely lethal, and all you can do is try and get away from the area that it's that has been released.
+Yeah, you know, again, this is not my area of expertise. And if there is an attack like this, we're all in trouble because the these biological agents are extremely lethal, and all you can do is try and get away from the area that it's that has been released.
 
 [02:49:51] Art Bell:  
 Yeah, I did ask earlier, and he said he'd put on a barrier, you know, on his face, breathing, and get the hell out of town.

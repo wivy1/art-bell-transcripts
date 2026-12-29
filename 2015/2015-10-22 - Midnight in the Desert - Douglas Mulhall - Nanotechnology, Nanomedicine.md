@@ -1525,7 +1525,13 @@ This is George. Hello.
 Hello, George.
 
 [02:11:34] Caller 9 (George):  
-Yeah, how you doing? I'm glad to get through.
+Yeah, how you doing?
+
+[02:11:35] Douglas Mulhall:  
+Great.
+
+[02:11:35] Caller 9 (George):  
+I'm glad to get through.
 
 [02:11:37] Art Bell:  
 Glad we got you.

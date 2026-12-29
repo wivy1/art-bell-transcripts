@@ -1312,8 +1312,11 @@ Mm-hmm.
 [02:05:11] Caller 4 (Jan):  
 But when they got me to the hospital, they did a brain scan, and I was brain dead. That was the diagnosis.
 
+[02:05:20] Brad Steiger:  
+Wow!
+
 [02:05:20] Art Bell:  
-Wow! Oh my.
+Oh my.
 
 [02:05:22] Caller 4 (Jan):  
 Yeah. Apparently, you have to have a score of such and such in order for you to have enough brain activity to operate your body. I was even below that threshold.
@@ -1328,16 +1331,25 @@ And showing all of the physical attributes of being brain dead as well.
 That is incredible.
 
 [02:05:41] Caller 4 (Jan):  
-Yeah. So, of course, I was in a coma. The prognosis was that I would never come out of the coma. They were talking already on the fourth day. Might as well pull the plug. Mm-hmm.
+Yeah. So, of course, I was in a coma. The prognosis was that I would never come out of the coma. They were talking already on the fourth day. Might as well pull the plug.
+
+[02:05:51] Brad Steiger:  
+Mm-hmm.
 
 [02:05:52] Art Bell:  
-I tell you what. Being the master of interruption, I'm sorry, Jan.
+I tell you what. Being the master of interruption, I'm sorry-
 
-[02:05:57] Caller 4 (Jan):  
+[02:05:56] Caller 4 (Jan):  
+Okay.
+
+[02:05:56] Art Bell:  
+Jan, I-
+
+[02:05:57] Brad Steiger:  
 Not now, Art.
 
 [02:05:58] Art Bell:  
-Oh yes, now. But going to hold Jan on the line, okay, Jan?
+Oh yes, now. But we're gonna hold Jan on the line, okay, Jan?
 
 [02:06:02] Caller 4 (Jan):  
 That's fine.
@@ -1823,7 +1835,7 @@ Oh, most definitely.
 Really?
 
 [02:32:18] Brad Steiger:  
-Most definitely. I mean, you can trace it all the way back to you know the Celtic observation of the dead and the Day of the Dead in Spanish cultures and then of course the Catholic Church assuming it to All Hallows Eve, All Saints Night. But there's something about October, and there's something about October 31st that is significant in so many ways. It seems to be a window area kind of night. It seems to be a doorway to another dimension, and has been. Maybe it's connected with the harvest. Maybe it's connected with things that we can't even dream about at this point. But it significant night. There's no question about it.
+Most definitely. I mean, you can trace it all the way back to you know the Celtic observation of the dead and the Day of the Dead in Spanish cultures and then of course the Catholic Church assuming it to All Hallows Eve, All Saints Night. But there's something about October, and there's something about October 31st that is significant in so many ways. It seems to be a window area kind of night. It seems to be a doorway to another dimension, and has been. Maybe it's connected with the harvest. Maybe it's connected with things that we can't even dream about at this point. But it- but it is a significant night. There's no question about it.
 
 [02:33:02] Art Bell:  
 Was it always your understanding? It was mine anyway. That the Catholic Church was not overly excited about astrology.
@@ -2168,7 +2180,10 @@ And I can speak to the loveliness of the lady Ramona because I met her this week
 So yes, you did.
 
 [02:58:06] Caller 8 (Lee):  
-I haven't seen those other sides, but I wanted to make just a couple of affirmative points. And the first of those, I come from a long family line of women that are quietly connected to occasional paranormal experience, and I your discussion of dreams, I was greatly distressed when I woke from a dream one night, and a light drawing form materialized that was offering just amazing comfort and love. And I reached out because I'm a touchy kind of a person. I reached out and I touched it, and I felt a tingle and a vibration, an electrical buzz, a kind of a low-level shock that really speaks to that electromagnetic force that an entity has. The other point I wanted to make was that you called our earthly experience a schoolhouse, and I listened earlier as some had called and like jailhouse lawyers. I just need to emphasize that with time and with more and more experience, as in school, our outlook really broadens and we begin to understand the enormity of God's love and the encompassing, the all-encompassing nature of it. Exactly. It's been very interesting listening to you tonight because I've been really suppressing my availability to receive over the last few years because I've been very busy and it takes in a lot of energy and the synchronicity that I've been experiencing over the last two years, like I said, just always tickles me. And your discussion tonight truly, truly did that. Wonderful. I enjoyed this very much, and I hope that others have really listened carefully and understood that we are on differing levels, and there are so many things that we can experience and understand if we open ourselves to them, but do it with the protection of God's love, because it makes a big difference. Absolutely.
+I haven't seen those other sides, but I wanted to make just a couple of affirmative points. And the first of those, I come from a long family line of women that are quietly connected to occasional paranormal experience, and I your discussion of dreams, I was greatly distressed when I woke from a dream one night, and a light drawing form materialized that was offering just amazing comfort and love. And I reached out because I'm a touchy kind of a person. I reached out and I touched it, and I felt a tingle and a vibration, an electrical buzz, a kind of a low-level shock that really speaks to that electromagnetic force that an entity has. The other point I wanted to make was that you called our earthly experience a schoolhouse, and I listened earlier as some had called and like jailhouse lawyers. I just need to emphasize that with time and with more and more experience, as in school, our outlook really broadens and we begin to understand the enormity of God's love and the encompassing, the all-encompassing nature of it. Exactly. It's been very interesting listening to you tonight because I've been really suppressing my availability to receive over the last few years because I've been very busy and it takes in a lot of energy and the synchronicity that I've been experiencing over the last two years, like I said, just always tickles me. And your discussion tonight truly, truly did that. Wonderful. I enjoyed this very much, and I hope that others have really listened carefully and understood that we are on differing levels, and there are so many things that we can experience and understand if we open ourselves to them, but do it with the protection of God's love, because it makes a big difference.
+
+[03:00:25] Brad Steiger:  
+Absolutely.
 
 [03:00:27] Art Bell:  
 That's probably. Thank you. That's probably a good place for a warning. There are a lot of people who go, particularly children, teenagers, who just go blundering, blunderbussing into this, and go out and get a Ouija board and invite all kinds of things in. And you'd be a great person to perhaps give them a warning ahead of Halloween here about what's a good idea and what's not such a good idea.

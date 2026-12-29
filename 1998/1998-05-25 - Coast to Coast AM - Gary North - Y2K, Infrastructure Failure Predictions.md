@@ -1940,7 +1940,7 @@ To solve the embedded chip problem, right? Yes, I've got 1,650 documents on my w
 Oh, plenty of people are going to be doing that, I imagine.
 
 [02:32:28] Gary North:  
-I hope it doesn't jam up my system. My system will probably go down, aren't you? Got too many people.
+I hope it doesn't jam up my system. My system will probably go down, Art. You got too many people.
 
 [02:32:32] Art Bell:  
 Well, so far so good. It looks like you're up. You must be on backbone part of the internet somewhere.

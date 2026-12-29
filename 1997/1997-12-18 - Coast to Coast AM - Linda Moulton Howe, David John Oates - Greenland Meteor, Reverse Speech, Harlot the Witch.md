@@ -896,10 +896,10 @@ And one more reversal coming up on the TWA 800, and I want you to listen very ca
 See, I must tell you, I mean, I believe my ears, David, but I do not believe that we shot down. In other words, that statement, my God Almighty, that statement is suggesting, obviously, that we shot down, we murdered our own people, shot down our own plane, and I must tell you, David, I don't believe that.
 
 [00:53:57] David John Oates:  
-I have exactly the same struggles with that question as well, and you know I've had long talks with Richard Hoagland and other people about this, and I'm saying the same thing. Look, I'm hearing these reversals. They're as plain as day, as far as I can tell. They're using the words "we" constantly. We don't serve the law. We beat the crime. We flubbed the wing. We assassinated. And I'm going, why on earth? I mean, why? I know.
+I have exactly the same struggles with that question as well, and you know I've had long talks with Richard Hoagland and other people about this, and I'm saying the same thing. Look, I'm hearing these reversals. They're as plain as day, as far as I can tell. They're using the words "we" constantly. We don't serve the law. We beat the crime. We flubbed the wing. We assassinated. And I'm going, why on earth? I mean, why?
 
 [00:54:25] Art Bell:  
-I'm absolutely willing to believe that a terrorist may have brought down this airplane with a missile. I'm willing to believe variations of that. I'm not willing to believe we killed that plane ourselves and those people. I just. So maybe your reversals would indicate some compliance with a cover-up, with regard to knowledge of who did do it. I can only hope.
+I know. I'm absolutely willing to believe that a terrorist may have brought down this airplane with a missile. I'm willing to believe variations of that. I'm not willing to believe we killed that plane ourselves and those people. I just. So maybe your reversals would indicate some compliance with a cover-up, with regard to knowledge of who did do it. I can only hope.
 
 [00:54:54] David John Oates:  
 That is a way you can interpret that. That we assassinated. That may refer to the investigation, for example.

@@ -356,7 +356,13 @@ Well, I don't do miracles, Art, but I really feel like I can help people with ba
 So this is more of an avocation, and you wouldn't want it to be a vocation. You wouldn't want to be, oh, I don't know, an accountant or something.
 
 [00:25:01] Scott Flansburg:  
-Exactly. Yeah. Like it's - that's the farthest thing from my mind. I've never been to college. I've never studied the higher math. I've always stuck with realistic stuff. And you know, it's really interesting, Art, that we live around numbers and numbers and time are everything around us, and we still think about time and numbers like the Romans did 2,000 years ago. If you'd have met me 2,000 years ago and interviewed me as a human calculator, you wouldn't say 24 times 12. You would say XXIV times XII.
+Exactly.
+
+[00:25:02] Art Bell:  
+Uh-huh.
+
+[00:25:02] Scott Flansburg:  
+Yeah. Like it's - that's the farthest thing from my mind. I've never been to college. I've never studied the higher math. I've always stuck with realistic stuff. And you know, it's really interesting, Art, that we live around numbers and numbers and time are everything around us, and we still think about time and numbers like the Romans did 2,000 years ago. If you'd have met me 2,000 years ago and interviewed me as a human calculator, you wouldn't say 24 times 12. You would say XXIV times XII.
 
 [00:25:31] Art Bell:  
 2,000 years ago, buddy, we'd have burned you.
@@ -2569,7 +2575,13 @@ Nasty.
 And it really, yeah, it really hit me emotionally. It was one of the most despairing feelings I've ever had in my life.
 
 [02:14:20] Art Bell:  
-All right, we'll have to hold it there. But what he said, Albert, about traveling virtually into his wife's body next to him - that's fascinating.
+All right, we'll have to hold it there. But what he said, Albert, about traveling virtually into his wife's body next to him.
+
+[02:14:27] Albert Taylor:  
+Right.
+
+[02:14:27] Art Bell:  
+That's fascinating.
 
 [02:14:29] Albert Taylor:  
 Right. Yeah. And you, and when you do that, you should have been able to. I don't know if she was conscious or not, I guess she was asleep, but you should be able to feel her emotions too. So that's definitely possible. Now, the other thing that you mentioned-you got to really be careful when you're in that state of consciousness, because any wayward thoughts, any kind of thing, can be created out of the substance that surrounds you. But it doesn't mean that it's real. Even something that appears to be an entity can be created. So the haggard, ugly-looking person that you saw may have been that something that you created, and because it was so intense, that's what I was mentioning before. The fear emotion is multiplied tenfold, so it would be so intense it would actually convince you it's real. You just have to be an observer, and it takes practice. But like I said, I've been doing this a long time. I continue to do it. My mother's 83 years old, and she does it, and she doesn't have any negative experiences.

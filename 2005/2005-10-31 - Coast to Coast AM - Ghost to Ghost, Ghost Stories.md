@@ -2713,7 +2713,13 @@ So being a little kid, you know, my mom, we tried to tell my brothers and I trie
 Oh no, no, no! You're doing fine. You're doing great.
 
 [02:29:41] Caller 32 (Zach):  
-This is great. And well, this went on for I forget how long. I was pretty young, eh? Until about the summer that I was 11, my mother and I were alone in the house. My brothers were outside playing, and she had laid down on the couch for a nap. Well, I'm in the bathroom, and I'm taking a bath in this old bathtub, and playing with my toys, whatnot. And all of a sudden, I feel a hand on the back of my neck, kind of stroking me up and down, you know, like just a really loving caress type thing. And it freaked, just freaked me out. So I jumped straight up and yelled for my mother. Of course, she didn't hear me. Well, right about that time, this is where it got really spooky.
+This is great. And well, this went on for I forget how long. I was pretty young, eh? Until about the summer that I was 11, my mother and I were alone in the house. My brothers were outside playing, and she had laid down on the couch for a nap. Well, I'm in the bathroom, and I'm taking a bath in this old bathtub, and playing with my toys, whatnot. And all of a sudden, I feel a hand on the back of my neck, kind of stroking me up and down, you know?
+
+[02:30:15] Art Bell:  
+Yeah.
+
+[02:30:15] Caller 32 (Zach):  
+Like a-like just a really loving caress type thing. And it freaked, just freaked me out. So I jumped straight up and yelled for my mother. Of course, she didn't hear me. Well, right about that time, this is where it got really spooky.
 
 [02:30:28] Art Bell:  
 Okay, we're way short on time.

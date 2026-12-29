@@ -44,7 +44,13 @@ I know. So you really think 30 to 40 years, and we're going to need that kind of
 Yeah, because it's not that I want to pinpoint anyone, but you know we hear about the aerosol cans and all that, and I don't want to make anybody at NASA necessarily mad at me. But what really is tearing our atmosphere, and even my spirit guide says this, is the rockets that we send up because the fuel tears the atmosphere almost like a run in a pantyhose. I mean, it just begins to strip through.
 
 [00:06:22] Art Bell:  
-You know, Sylvia, for a number of years I would get people who would call and say every time that we launch a satellite or particularly the shuttle or other large rockets, it does damage to the upper atmosphere. And I used to scoff at that, Sylvia, until I had some scientists come on and say, no, actually, that's correct.
+You know, Sylvia, for a number of years I would get people who would call and say every time that we launch a satellite or particularly the shuttle or other large rockets, it does damage to the upper atmosphere. And I used to scoff at that, Sylvia,
+
+[00:06:39] Sylvia Browne:  
+Uh huh.
+
+[00:06:40] Art Bell:  
+until I had some scientists come on and say, no, actually, that's correct.
 
 [00:06:45] Sylvia Browne:  
 Yeah, well, see, my spirit guide told me that like 30, maybe 40 years ago, and I said, and I was like, you, I said, oh please, you know, give me a break. She said, no, if they start sending these, I mean these, missiles up with this fuel, it burns right through, and she likened it to like a sheer gossamer top or like a pantyhose type of thing, you know, in which you just literally burn it up.

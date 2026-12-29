@@ -722,7 +722,13 @@ Well, a rose by any other name, still.
 Yeah, yeah, they're doing the same job, and they're trying to, Art. They're scared to death to bring a lot of this out.
 
 [00:45:40] Art Bell:  
-If you, Robert, if you were to try to relate to us what you think their mission is. How would you describe it?
+If you, Robert, if you were to try to relate to us what you think their mission is.
+
+[00:45:50] Robert O. Dean:  
+Well -
+
+[00:45:50] Art Bell:  
+How would you describe it?
 
 [00:45:52] Robert O. Dean:  
 I think that they're simply trying to control the reality of the massive extraterrestrial presence, to keep it from the mass of people, and to utilize it to contain and control the power they've got. Art, this is the biggest story in human history.
@@ -1712,7 +1718,13 @@ Why, Robert, would they create religions?
 Well, it's a good teaching experience, Art. It.
 
 [01:37:05] Art Bell:  
-But it's going to be a barrier to the realization of their existence.
+But it's going to be a barrier to the realization
+
+[01:37:08] Robert O. Dean:  
+Well -
+
+[01:37:09] Art Bell:  
+of their existence.
 
 [01:37:11] Robert O. Dean:  
 You see, I have accepted that today. I think religion is one of the biggest obstacles that we face in trying to reach a point where we look upon each other as human fellows and you know brotherhood of the human race. I think religion is probably one of the greatest obstacles, but I think initially, the way they were taught and initially the way they began, is that they probably attempted to do something fairly decent. They tried to teach some basic laws about love and brotherhood and how to treat your fellow man and things to do and not to do. You know, I think the Ten Commandments is an attempt to try to get these barbaric savages to stop pummeling the hell out of each other and get along together. But over the years, human beings have taken religion and twisted it, used it for their own purposes, and now it's a barrier. I one of the reasons I'm doing remote viewing and one of the reasons I'm talking about it and encouraging other people to do it is it opens a doorway for you, a doorway, I call it, you know, to another realm of existence, a spiritual doorway, so to speak, that transcends religion.

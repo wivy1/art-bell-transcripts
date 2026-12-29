@@ -398,7 +398,19 @@ Uh huh.
 It looks. It looked totally fake, and it started rocking, tipping on end to end. It looked-I thought it was just going to fall onto the desert floor.
 
 [00:21:00] Art Bell:  
-Hey Chad, maybe they were making a movie. Did that occur to you?
+Hey Chad,
+
+[00:21:01] Caller 4 (Desert Chad):  
+Mm-hmm.
+
+[00:21:02] Art Bell:  
+maybe they were making a movie.
+
+[00:21:04] Caller 4 (Desert Chad):  
+Yeah.
+
+[00:21:04] Art Bell:  
+Did that occur to you?
 
 [00:21:05] Caller 4 (Desert Chad):  
 You know, I thought that, but then the way it took off, I thought there was no way. I mean, that thing shot off so quick toward.
@@ -1984,7 +1996,19 @@ Yes, absolutely. We have a constant number of people like this gentleman who jus
 Doctor, is it fair to say that this began post 1945, or have we been visited since you know since I don't know the beginning, or did everything really begin to happen post-'45?
 
 [02:27:27] Steven M. Greer:  
-Well, I think that there was an enormous increase in activity after we detonated the first nuclear weapon at over Hiroshima, Nagasaki, and at the Trinity site at White Sands. There's clear evidence that they were alarmed. The editor, the former editor of Flying Saucer Review, Gordon, told me that, in his opinion, we had basically kicked a hornet's nest because when we started detonating thermonuclear weapons, at the same time we began to have the early capabilities of rocketry and going into space. A big red flag came up over Earth and said, "Oops, society at risk." And not only at risk for ourselves, but potentially looking down the road, at risk to other civilizations. I mean, you know, let's step back, if we can, just for a moment, and look at this situation through the eyes of a civilization that's observing us that have passed this way before and have been able to survive the level of evolution we are at today. And they see a civilization that, in one person's lifespan has gone from an agrarian society to a society launching vehicles into space has gone from having muskets and rifles to having thermonuclear weapons. You would have to think that there would be some concern there, and warranted concern. So I believe that's what we're dealing with, and it's a very serious problem. That in my opinion, and in the opinion of Brigadier General Lovekin and President Eisenhower, according to him, has been in the not in the best of hands. It's been terribly mismanaged. And what we have to begin to say is that how do we correct this problem? Let's not just whistle past the graveyard. Let's fix it.
+Well, I think that there was an enormous increase in activity after we detonated the first nuclear weapon at over Hiroshima, Nagasaki, and at the Trinity site at White Sands. There's clear evidence that they were alarmed. The editor, the former editor of Flying Saucer Review, Gordon, told me that, in his opinion, we had basically kicked a hornet's nest because when we started detonating thermonuclear weapons, at the same time we began to have the early capabilities of rocketry and going into space. A big red flag came up over Earth and said, "Oops, society at risk." And not only at risk for ourselves, but potentially looking down the road, at risk to other civilizations. I mean, you know, let's step back, if we can, just for a moment,
+
+[02:28:13] Art Bell:  
+Yes.
+
+[02:28:13] Steven M. Greer:  
+and look at this situation through the eyes of a civilization that's observing us that have passed this way before
+
+[02:28:20] Art Bell:  
+Right.
+
+[02:28:20] Steven M. Greer:  
+and have been able to survive the level of evolution we are at today. And they see a civilization that, in one person's lifespan has gone from an agrarian society to a society launching vehicles into space has gone from having muskets and rifles to having thermonuclear weapons. You would have to think that there would be some concern there, and warranted concern. So I believe that's what we're dealing with, and it's a very serious problem. That in my opinion, and in the opinion of Brigadier General Lovekin and President Eisenhower, according to him, has been in the not in the best of hands. It's been terribly mismanaged. And what we have to begin to say is that how do we correct this problem? Let's not just whistle past the graveyard. Let's fix it.
 
 [02:29:09] Art Bell:  
 Well, it's always made sense to me that the nuclear detonation would have been like a gigantic light bulb going off to anybody watching us. And where were the first major sightings and maybe the crash?

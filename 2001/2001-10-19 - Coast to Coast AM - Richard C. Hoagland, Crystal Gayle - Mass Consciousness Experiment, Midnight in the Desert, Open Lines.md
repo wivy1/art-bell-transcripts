@@ -562,7 +562,13 @@ Yeah, it's got that feel. That's not a song, yeah. Feel. Anyway, it was a really
 It was wonderful. Well, it was such a delight for us, and the winery, the Pahrump Valley Winery, is very great.
 
 [00:55:40] Art Bell:  
-Oh, it's a super place, isn't it? Yeah, we love it. All right, well, listen, Crystal. When you have more time, I would like to come and see you in Nashville.
+Oh, it's a super place, isn't it?
+
+[00:55:41] Crystal Gayle:  
+Mm. Yeah.
+
+[00:55:43] Art Bell:  
+We love it. All right, well, listen, Crystal. When you have more time, I would like to come and see you in Nashville.
 
 [00:55:50] Crystal Gayle:  
 Okay, great.
@@ -2497,7 +2503,13 @@ And we discussed. You know, I put it to him about whether he thought the mind co
 Right.
 
 [02:44:12] Art Bell:  
-And he sort of politely said, "No way. Not only no, but hell no."
+And he sort of politely said,
+
+[02:44:15] Caller 34 (Tony):  
+No way.
+
+[02:44:16] Art Bell:  
+"Not only no, but hell no."
 
 [02:44:17] Caller 34 (Tony):  
 Right, but if it does and this does work, that's a possibility. And I know that that's part of what you're thinking that you know, it can also be a negative as well as a positive. And if there's a positive, you know, I believe a caller said something about there was an earthquake last night.
@@ -2626,13 +2638,7 @@ Well, do you remember Ed Dames? Didn't he talk about how their remote viewing te
 Yes, but I've got to tell you, I've really got to tell you. I've talked to other remote viewers, and when you start talking to them about this subject, some will deny that that can be done, but others invite you to listen between the lines while they don't deny it.
 
 [02:48:00] Caller 35:  
-Okay.
-
-[02:48:01] Art Bell:  
-Well,
-
-[02:48:04] Caller 35:  
-The creator of all, created all. Correct.
+Okay. Well, the creator, the creator of all created all, correct?
 
 [02:48:07] Art Bell:  
 I believe that.
@@ -2689,10 +2695,10 @@ Thank you very much. Take care. Important in this field. Hello there, first-time
 Well, I was just thinking about earlier. You're saying how it might be the prayer or the sub or the conscience.
 
 [02:49:37] Art Bell:  
-Well, now wouldn't that be a neat experiment? I mean, if you were going to proceed with this, you could try a purely religious effect, and then you could also try a purely non-religious concentration. Exactly.
+Well, now wouldn't that be a neat experiment? I mean, if you were going to proceed with this, you could try a purely religious effect, and then you could also try a purely non-religious concentration.
 
-[02:49:51] Caller 36:  
-Well, I'm saying maybe they should go to the Vatican or something where the Pope is having one of these mass prayers that he always has, and like monitor it there or something. You know. I was just thinking that you know maybe they could do that to find out what it really is.
+[02:49:49] Caller 36:  
+Exactly. Well, I'm saying maybe they should go to the Vatican or something where the Pope is having one of these mass prayers that he always has, and like monitor it there or something. You know. I was just thinking that you know maybe they could do that to find out what it really is.
 
 [02:50:07] Art Bell:  
 Or maybe when the Pope has a mass prayer of some kind, Princeton could correlate that with on a graph, and we could find out if it has the same effect, or we could do that experiment here if we decide to proceed with these experiments.

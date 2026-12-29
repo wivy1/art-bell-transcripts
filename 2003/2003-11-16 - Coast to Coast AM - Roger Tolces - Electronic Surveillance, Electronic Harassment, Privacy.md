@@ -949,7 +949,13 @@ Yeah. No. There's no law relating to video because basically they their original
 Well, where do you think the Fourth Amendment acts should fall on this activity?
 
 [01:13:07] Roger Tolces:  
-Well, the courts seem to want to limit it at our the doors of our homes. There was this one case not too long ago where they were using infrared sensing equipment looking for people that were growing pot inside houses by the fact that the home would have an excessive amount of heat. So they were flying these aircraft over cities looking for houses that were emanating heat, and based on that, they were on that as a probable cause. They were raiding places.
+Yeah. Well, the courts, the courts seem to want to limit it at our, the doors of our homes.
+
+[01:13:13] Art Bell:  
+Mm-hmm.
+
+[01:13:14] Roger Tolces:  
+There was this one case not too long ago where they were using infrared sensing equipment looking for people that were growing pot inside houses by the fact that the home would have an excessive amount of heat. So they were flying these aircraft over cities looking for houses that were emanating heat, and based on that, they were on that as a probable cause. They were raiding places.
 
 [01:13:36] Art Bell:  
 Yeah. Well, did they stop?

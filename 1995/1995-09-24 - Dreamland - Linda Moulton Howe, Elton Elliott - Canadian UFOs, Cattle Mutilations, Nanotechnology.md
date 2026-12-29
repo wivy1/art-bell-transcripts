@@ -1126,7 +1126,13 @@ That's on an exponential curve.
 Yes.
 
 [01:17:50] Elton Elliott:  
-Well, I would like I said it. You know, I mean to complete the analogy, I mean what we do right now would be you know would be considered magic to somebody from Nebuchadnezzar's time. Absolutely, what they would be doing in the future, we would consider magic. However, it would be based on technology. The question is the moral dimension. Do we have the wisdom? Do we have the wisdom to do this? I mean, for instance, if you develop nanotechnology, you have an economic monopoly. But if you go out there and you create smart bricks, how many people do you, you know, do you throw out of work?
+Well, I would like I said it. You know, I mean to complete the analogy, I mean what we do right now would be you know would be considered magic to somebody from Nebuchadnezzar's time.
+
+[01:18:01] Art Bell:  
+Absolutely.
+
+[01:18:02] Elton Elliott:  
+What they would be doing in the future, we would consider magic. However, it would be based on technology. The question is the moral dimension. Do we have the wisdom? Do we have the wisdom to do this? I mean, for instance, if you develop nanotechnology, you have an economic monopoly. But if you go out there and you create smart bricks, how many people do you, you know, do you throw out of work?
 
 [01:18:25] Art Bell:  
 Well, actually, nanotechnology, nanotechnology, if developed, makes money a thing of the past. There wouldn't be

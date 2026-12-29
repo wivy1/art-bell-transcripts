@@ -102,10 +102,16 @@ One, just one thing I wonder: how do you jump from a private, excuse me, a publi
 I'll say that again.
 
 [00:13:10] Art Bell:  
-In other words, with the kind of stuff you did in the military. When you get out of the military, oh,
+In other words, with the kind of stuff you did in the military. When you get out of the military-
 
 [00:13:15] Dannion Brinkley:  
-That's a whole. I got you. Yeah. Oh, all right. That is a whole. That is a whole world of wonderment in how all that operates, and how you get paid, and how all that stuff operates. It's a world of wonderment that it is. I don't. Oh, you know what? When you live in a life for your adult life, and you watched it, it became a world that you've watched, and you watch it from an inside, knowing how it operates, and how ridiculous and how wild and the stuff it does, and all those interactions. It's pretty strange. So sometimes we'll have that conversation, but it won't be on national radio.
+Oh, that's a whole- I got you.
+
+[00:13:17] Art Bell:  
+Yeah.
+
+[00:13:18] Dannion Brinkley:  
+Oh, Art. That is a whole. That is a whole world of wonderment in how all that operates, and how you get paid, and how all that stuff operates. It's a world of wonderment that it is. I don't. Oh, you know what? When you live in a life for your adult life, and you watched it, it became a world that you've watched, and you watch it from an inside, knowing how it operates, and how ridiculous and how wild and the stuff it does, and all those interactions. It's pretty strange. So sometimes we'll have that conversation, but it won't be on national radio.
 
 [00:13:56] Art Bell:  
 You you killed people.
@@ -506,7 +512,13 @@ Okay, when they occur.
 Yeah, now you're talking.
 
 [00:56:40] Art Bell:  
-When they occur, I'll stick with your vocabulary here. Yeah. When they occur, a lot of people. I mean, it's like right now you're talking to a lot of people who aren't going to be here.
+When they occur, I'll stick with your vocabulary here.
+
+[00:56:44] Dannion Brinkley:  
+Yeah.
+
+[00:56:45] Art Bell:  
+When they occur, a lot of people. I mean, it's like right now you're talking to a lot of people who aren't going to be here.
 
 [00:56:54] Dannion Brinkley:  
 Isn't that great?
@@ -1115,7 +1127,13 @@ Well,
 They want it described in terms that will give them comfort, and I understand that, and I don't put them down at all for it. But they're just never going to agree, and they're going to say, "Come on, Dannion, say it. It was God. If you don't say it, then it's a bunch of bunk you're saying."
 
 [01:46:14] Dannion Brinkley:  
-Okay, if that'll help them find their spiritual self, it was God. It was God. I want people to listen. Our mission is that people don't die alone. I hear you. My mission is to get my generation in the streets, learning how to deal with this issue and to use techniques that I've learned from being on both sides, and that I know what it's like to be afraid, pal. I know what it's like to face death. I know what it's like to die. I know what it's like to see the other side. I know what it's like to have to come back and live, and to go through years of pain and stuff to get to where I am and to be able to look at it. But all that, everybody's going to get to do. We're all going to go through that process. We're all going back over there. But I better talk to people about how to use it here. Better write about how to use it here. Better not philosophize. Better say this is this is the way, and then you can get out and you can test it. We have a faith system, but we've built our beliefs off of institutions, religions, and government.
+Okay, if that'll help them find their spiritual self, it was God. It was God. I want people to listen, Art. Our mission is that people don't die alone.
+
+[01:46:23] Art Bell:  
+I hear you.
+
+[01:46:24] Dannion Brinkley:  
+My mission is to get my generation in the streets, learning how to deal with this issue and to use techniques that I've learned from being on both sides, and that I know what it's like to be afraid, pal. I know what it's like to face death. I know what it's like to die. I know what it's like to see the other side. I know what it's like to have to come back and live, and to go through years of pain and stuff to get to where I am and to be able to look at it. But all that, everybody's going to get to do. We're all going to go through that process. We're all going back over there. But I better talk to people about how to use it here. Better write about how to use it here. Better not philosophize. Better say this is this is the way, and then you can get out and you can test it. We have a faith system, but we've built our beliefs off of institutions, religions, and government.
 
 [01:47:11] Art Bell:  
 That's right.

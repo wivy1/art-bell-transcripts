@@ -500,7 +500,7 @@ That's right.
 So you know that's not a trivial decision. And I guess all I can say there is that whatever decisions I really want to make in that area, I'm going to try to do by the end of this year because I think I'll still have all my options available to me.
 
 [00:56:11] Art Bell:  
-Hey, well, you know, people can take their cue from that. Thank you. But what about, you know, I joked earlier about the credit card companies. What about credit card companies and credit? And do you advise people to be out of debt, or will it make any difference? In other words, if things begin to collapse, how are they going to collect a mortgage from you?
+Hey, well, you know, people can take their cue from that. Fine, thank you. But what about, you know, I joked earlier about the credit card companies. What about credit card companies and credit? And do you advise people to be out of debt, or will it make any difference? In other words, if things begin to collapse, how are they going to collect a mortgage from you?
 
 [00:56:34] Edward Yourdon:  
 Well, you realize that you're now asking economic questions of a computer geek. But as just you know, an ordinary intelligent person, I've looked at this whole thing and I've said, well, the first piece of common sense is don't put all your eggs in one basket. Don't bet the farm on any one particular scenario because there are so many unknowns. And the second thing that occurred to me was simply that in the face of uncertainty, I'd like to be as liquid and as flexible and as unconstrained as possible, so you know lots of debt and so on. I mean, you can certainly imagine some scenarios where you might actually do very well by virtue of having a lot of debt, hyperinflation and so on. But from my perspective, I want to have as many options open and avoid as many serious risks. You know, if I end up being unemployed and we have a serious deflation and I'm sitting on a big mortgage, that doesn't sound like a very good scenario to me.
@@ -1013,7 +1013,13 @@ I hear that there are year 2000 vulnerabilities specifically with December 31, 1
 Bad day to fly.
 
 [01:43:08] Edward Yourdon:  
-Well, I don't think you're going to have a chance. Even if the FAA makes it, which is highly doubtful, we've got 500-some-odd airports that are non-compliant. I'm sure. About 290 commercial airlines, each of which have an average of 10,000 to 15,000 suppliers, including airplanes that are not compliant. Always. And at the very end of that chain, you've got the insurance companies. There was something that popped up on the internet this morning from Australia, indicating that the Australian aircraft insurance companies are thinking of withholding insurance.
+Well, I don't think you're going to have a chance. Even if the FAA makes it, which is highly doubtful, we've got 500-some-odd airports that are non-compliant.
+
+[01:43:19] Art Bell:  
+Five hundred.
+
+[01:43:19] Edward Yourdon:  
+We've got 290 commercial airlines, each of which have an average of 10,000 to 15,000 suppliers, including airplanes that are not compliant. Always. And at the very end of that chain, you've got the insurance companies. There was something that popped up on the internet this morning from Australia, indicating that the Australian aircraft insurance companies are thinking of withholding insurance.
 
 [01:43:42] Art Bell:  
 Oh, you know, I actually, I'm glad you mentioned that because there are articles running now, kind of behind the scenes, saying that U.S. insurance companies are quietly now notifying their customers that they are not going to insure them against any Y2K problem. You've been hearing about that?

@@ -1916,10 +1916,22 @@ Oh.
 Now you know that's not a huge traumatic event at this point, but I was wondering, could you explain that?
 
 [02:19:16] Sylvia Browne:  
-You were getting a precognitive signal. But see, here we go again. Death is a spiritual experience, so you were getting a spiritual experience. What is more spiritual than going back home? Right, and what you were doing was doing a precognitive thing.
+You were getting a precognitive signal. But see, here we go again. Death is a spiritual experience, so you were getting a spiritual experience. What is more spiritual than going back home?
+
+[02:19:30] Caller 4 (John):  
+Right.
+
+[02:19:30] Sylvia Browne:  
+And what you were doing was doing a precognitive thing.
 
 [02:19:35] Caller 4 (John):  
-It was a knowing before knowing, but yeah, and since I haven't seen it at all,
+It was, it was a very surreal experience, but-
+
+[02:19:37] Sylvia Browne:  
+Knowing before knowing. Yeah.
+
+[02:19:39] Caller 4 (John):  
+And, and since I haven't seen it at all,
 
 [02:19:41] Sylvia Browne:  
 No, it was it's like I do. It's like knowing something that you know before you know it.
@@ -2249,7 +2261,19 @@ Yes. Good morning, Art, and good morning, Sylvia. First, Art, I want to say I lo
 Thank you.
 
 [02:32:40] Caller 9:  
-And Sylvia, I want to say that there are no such thing as coincidences. I saw on the website that you were going to be on the radio tonight, and I've been trying for I think about two years to call you to tell you how you've changed my life. No. I went to one of your salons, and you told me that I'm sorry. I'm a little nervous. It's very deep breath. Okay. And you told me that I'm a nurse. And you told me that I wasn't finished with my nursing education. That I was going to become a holistic nurse.
+And Sylvia, I want to say that there are no such thing as coincidences. I saw on the website that you were going to be on the radio tonight, and I've been trying for I think about two years to call you to tell you how you've changed my life.
+
+[02:32:55] Sylvia Browne:  
+Oh.
+
+[02:32:55] Caller 9:  
+I went to one of your salons, and you told me that- I'm sorry. I'm a little nervous.
+
+[02:33:01] Sylvia Browne:  
+It's all right.
+
+[02:33:02] Caller 9:  
+Deep breath. Okay. And you told me that I'm a nurse. And you told me that I wasn't finished with my nursing education. That I was going to become a holistic nurse.
 
 [02:33:12] Sylvia Browne:  
 Right.

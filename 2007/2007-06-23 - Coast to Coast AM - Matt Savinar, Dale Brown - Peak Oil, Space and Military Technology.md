@@ -1007,7 +1007,13 @@ And yet you picked yourself up and went on. All right.
 Well, halfway through that book, I got another three book contract, and I knew after that that I was going to make it as a writer. So so it would it still turned out to be a very successful book. Made it to as a number four in the bestseller list. Was was on the bestseller list for eight weeks and and but that's the thing. That's the commitment that that authors have to be willing to do. You have to have an emotional attachment to the story that you're writing, and you have to be willing to put that that emotion and do you have to put a piece of yourself into your writing, and those are the guys who are going to make it successful. Those are the guys who are going to make it as authors, not just not just writing a story, not just picking scenes and picking characters and picking, you know, plots and technology, but actually putting a piece of yourself into your writing. Those are the guys that are going to make it, and that's what editors and publishers and agents in New York City are looking for. They do. They've seen all the stories. That I mean, the old saying is that there's only seven original ideas, and everything else is a spinoff of the original seven ideas. But what what editors and publishers and agents are looking for is the personal attachment. When you write a story, when you come up with an idea, you have to put a piece of yourself into that that writing,
 
 [02:23:15] Art Bell:  
-It's the emotional investment, and you know it when you read it. Michael in Virginia, you're on the air with Dale Brown.
+It's the emotional investment, and you know it when you read it.
+
+[02:23:18] Dale Brown:  
+Absolutely. Ab-
+
+[02:23:19] Art Bell:  
+Michael in Virginia, you're on the air with Dale Brown.
 
 [02:23:22] Caller 3 (Michael):  
 Hi, yes, calling you from Norfolk tonight, Dale, and I appreciate you're speaking up for the American military the way you have tonight on this program.

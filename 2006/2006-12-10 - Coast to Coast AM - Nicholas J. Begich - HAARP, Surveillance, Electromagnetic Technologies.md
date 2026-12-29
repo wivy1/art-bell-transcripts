@@ -172,10 +172,10 @@ That's right.
 For addictiveness to nicotine.
 
 [00:35:54] Art Bell:  
-That's right.
+That's right. Yes.
 
 [00:35:54] Caller 6 (Adam):  
-Yes. Now I've got a question for you. My father is a non-smoker. My grandfather was a smoker. Sorry, he's passed now. But my question to you: My father had mentioned to me, "Hey, you have addictive." He always mentioned this to me. He said, "You have addictive qualities." Now I noticed it, and he-he is saying I noticed it in my father, my grandfather, and I'm wondering if that's something that's going to be coming up as far as something that we may be able to cure. Yes, that and young.
+Um, now I've got a question for you. My father is a non-smoker. My grandfather was a smoker. Sorry, he's passed now. But my question to you: My father had mentioned to me, "Hey, you have addictive." He always mentioned this to me. He said, "You have addictive qualities." Now I noticed it, and he-he is saying I noticed it in my father, my grandfather, and I'm wondering if that's something that's going to be coming up as far as something that we may be able to cure. Yes, that and young.
 
 [00:36:25] Art Bell:  
 Yes, yes, yes, yes, yes. The answer is yes. The first thing they do is identify the gene responsible for the, in this case, addiction. Then, as soon as they begin manipulation of genetics, which is not so far away, it may be our children's lives when that occurs. Then they would be able to switch on or switch off a gene, and cure your addiction. But that's not within reach yet. We're close.
@@ -495,11 +495,11 @@ Oh, of course. And look, all of this, for example, as it would apply to say, a s
 [01:38:33] Nicholas J. Begich:  
 Absolutely, I would support that 100%. And if I were in combat, I think I would probably even take the chip just to know that I could be extracted.
 
-[01:38:41] Art Bell:  
-You bet.
+[01:38:39] Art Bell:  
+You, you bet. You bet. But-
 
 [01:38:41] Nicholas J. Begich:  
-You bet. But in that paper, they talk about implanting business travelers, and the idea was we wouldn't activate the system, of course, unless there was some problem. And if you believe that, you know, I mean, I think we need to re-examine the whole issue. But the idea of positive ID, you know, in terms of ID coming in the passports here. After the first first part of the year, they're going to require biometrics-the idea of something unique identifier to you within your passport. If you want to exit, get through customs a little faster in the most obscure place. Alaska Magazine, Airlines Magazine, December 2006. Riding down on the airplane, they're now putting iris scanners in the Vancouver International Airport, and you can give give an interview, photographs, fingerprints, and background checks, and your iris scan, and then you don't have to go through customs in the way everybody else does. This is the trend and direction in which all customs and all transits between countries will eventually take place.
+But in that paper, they talk about implanting business travelers, and the idea was we wouldn't activate the system, of course, unless there was some problem. And if you believe that, you know, I mean, I think we need to re-examine the whole issue. But the idea of positive ID, you know, in terms of ID coming in the passports here. After the first first part of the year, they're going to require biometrics-the idea of something unique identifier to you within your passport. If you want to exit, get through customs a little faster in the most obscure place. Alaska Magazine, Airlines Magazine, December 2006. Riding down on the airplane, they're now putting iris scanners in the Vancouver International Airport, and you can give give an interview, photographs, fingerprints, and background checks, and your iris scan, and then you don't have to go through customs in the way everybody else does. This is the trend and direction in which all customs and all transits between countries will eventually take place.
 
 [01:39:45] Art Bell:  
 Wow!

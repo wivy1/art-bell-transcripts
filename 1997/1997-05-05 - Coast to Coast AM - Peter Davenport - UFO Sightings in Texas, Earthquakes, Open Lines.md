@@ -1924,25 +1924,31 @@ And I just caught a very small part of that program. And if you could, you had a
 Yes, I did.
 
 [01:45:30] Caller 32:  
-Could you, you know, just go over that a little bit? Just real curious. Like I said, heard a very limited portion. Yeah,
+Could you, you know, just go over that a little bit? Just real curious. Like I said, heard a very limited portion of that program.
 
 [01:45:36] Art Bell:  
-See, the latest actual moving video that they've taken of the face on Mars.
+Yeah, see, the latest actual moving video that they've taken of the face on Mars.
 
 [01:45:41] Caller 32:  
-I've seen the picture.
+I've seen the picture and-
 
-[01:45:41] Art Bell:  
-You've seen the picture, right? And you know, you know where the mouth is.
+[01:45:42] Art Bell:  
+You've seen the picture, right?
+
+[01:45:43] Caller 32:  
+Uncanny.
+
+[01:45:43] Art Bell:  
+And you know, you know where the mouth is?
 
 [01:45:45] Caller 32:  
 No
 
 [01:45:46] Art Bell:  
-Well, yeah. On in in. Oh,
+Well, yeah. On in in.
 
-[01:45:47] Caller 32:  
-I mean,
+[01:45:48] Caller 32:  
+Oh, I mean,
 
 [01:45:49] Art Bell:  
 The mouth or what would be the mouth on the face on Mars?
@@ -2571,7 +2577,13 @@ You can hear them in your light bulbs.
 Yes, and I know they've cranked up the power over the years. The people in the house behind us could hear it on the shower.
 
 [02:17:02] Art Bell:  
-Oh really? Actually, that's right. It can resonate in the plumbing.
+Oh really?
+
+[02:17:04] Caller 41:  
+And-
+
+[02:17:04] Art Bell:  
+Actually, that's right. It can resonate in the plumbing.
 
 [02:17:07] Caller 41:  
 Uh huh.
@@ -3168,7 +3180,13 @@ Oh, you're talking about Madman Marcum near Kansas City. At least that's where h
 Oh, you remember him. Is he still valid?
 
 [02:34:43] Art Bell:  
-Valid? You mean like walking around?
+Valid?
+
+[02:34:43] Caller 49 (Ziggy):  
+Or-
+
+[02:34:43] Art Bell:  
+You mean like walking around?
 
 [02:34:45] Caller 49 (Ziggy):  
 Is he still around?
@@ -3378,7 +3396,7 @@ Yeah, it is.
 Well, good. Glad to have you. What's up?
 
 [02:38:32] Caller 51:  
-Well, I wanted to make a comment on your comment about the environment. You said that you're usually like fiscally conservative and—
+Well, I wanted to make a comment on your comment about the environment. You said that you're usually like fiscally conservative and stuff.
 
 [02:38:41] Art Bell:  
 I'm a kind of a social mixture politically. Yeah.
@@ -4812,10 +4830,16 @@ He still lives.
 He still lives, but you never have him on anymore.
 
 [03:27:07] Art Bell:  
-I haven't had him on in a long time, and that's because he's really not doing public appearances right now. He's not. Nope.
+I haven't had him on in a long time, and that's because he's really not doing public appearances right now.
+
+[03:27:13] Caller 72:  
+Oh, he's not.
+
+[03:27:13] Art Bell:  
+Nope.
 
 [03:27:14] Caller 72:  
-Okay. As long as he's still in good health and everything, then.
+Okay. Just as long as he's still in good health and everything, then.
 
 [03:27:17] Art Bell:  
 Well, he actually had a big battle health wise.

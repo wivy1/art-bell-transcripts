@@ -641,7 +641,7 @@ The first half of my book is a thesis on the Nephilim, and in the second half of
 And we are going to talk of that this night. By the way, the second half of the program this night will be kind of concentrating on that.
 
 [00:57:18] Patrick Heron:  
-That's right. And at the very end of the Book of Revelation, in the second last chapter, it talks about the new heaven and the new earth, and it describes this city descending on the new earth out of heaven, and this city is called the New Jerusalem, and it describes it in great detail. And at the end of the description of this city, it gives us the dimensions of it. It says its length and its breadth and its height is the same. In other words, it's a pyramid in shape, and it's this future pyramid city that is described in detail at the end of the apocalypse that gives the answer to the riddle as to why the pyramids were built in Egypt and Mexico and elsewhere in the first place. But we'll get to that later on, Art.
+That's right. And at the very end of the Book of Revelation, in the second last chapter, it talks about the new heaven and the new earth, and it describes this city descending on the new heav- or on the new earth out of heaven, and this city is called the New Jerusalem, and it describes it in great detail. And at the end of the description of this city, it gives us the dimensions of it. It says its length and its breadth and its height is the same. In other words, it's a pyramid in shape, and it's this future pyramid city that is described in detail at the end of the apocalypse that gives the answer to the riddle as to why the pyramids were built in Egypt and Mexico and elsewhere in the first place. But we'll get to that later on, Art.
 
 [00:57:56] Art Bell:  
 All right.

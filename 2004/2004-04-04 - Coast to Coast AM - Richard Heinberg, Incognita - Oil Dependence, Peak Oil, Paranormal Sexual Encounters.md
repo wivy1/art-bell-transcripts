@@ -1004,7 +1004,19 @@ And a lot of that can be done through efficiency, relatively painlessly. We did 
 I am doing that.
 
 [01:35:30] Richard Heinberg:  
-Yeah. Well, if you have PV photovoltaic electricity, you're motivated to reduce your usage because your PV electricity is expensive.
+Yeah. Well, if you have PV photovoltaic electricity, you're motivated to-
+
+[01:35:35] Art Bell:  
+That's right.
+
+[01:35:36] Richard Heinberg:  
+Reduce your usage-
+
+[01:35:37] Art Bell:  
+That's correct.
+
+[01:35:37] Richard Heinberg:  
+Because your PV electricity is expensive.
 
 [01:35:40] Art Bell:  
 Yes, and I was in fact I swapped out the bulbs in this room, and it is just amazing, Richard. The old 60-watt bulbs that I had on the ceiling fixture here in my room would become so hot that you could not touch them.
@@ -1418,7 +1430,13 @@ Mm-hmm.
 I think we pride ourselves, particularly we intelligent people, that we, you know, we don't pay attention to the advertising, but it's effective. Otherwise, billions of dollars wouldn't be spent on it. So that propaganda stream needs to be altered. It needs to be telling us, in some ways, almost exactly the opposite of the message that it is giving us now. The message we're getting now is buy, consume, waste like there's no tomorrow. And the real message is if we continue to buy and consume and waste the way we are now, there will be no tomorrow.
 
 [02:06:09] Art Bell:  
-All right. Well, I'm going to be honest with you, and I was being honest with you when I told you 90% of the time I'm driving a Geo Metro. But out in one of my other garages, Richard, I have a Firebird Trans Am. That baby kicks butt. And I remember the Super Bowl a few years ago, 1998 actually, and in it they debuted this Firebird Trans Am, and my mouth hit the floor. I fell in love with that thing and the power. And, you know, I've got it out there. I don't use it very often, but every now and then, Richard, I want to get out there and I want to feel that mama take off. I want to be pressed back in the seat. I want to feel the velocity. You know, fun car, that's what it is. And frankly, I don't know how you get people to give that up, Richard. I have no idea. And it's going to have to happen, isn't it?
+All right. Well, I'm going to be honest with you, and I was being honest with you when I told you 90% of the time I'm driving a Geo Metro. But out in one of my other garages, Richard-
+
+[02:06:21] Richard Heinberg:  
+Mm-hmm.
+
+[02:06:21] Art Bell:  
+I have a Firebird Trans Am. That baby kicks butt. And I remember the Super Bowl a few years ago, 1998 actually, and in it they debuted this Firebird Trans Am, and my mouth hit the floor. I fell in love with that thing and the power. And, you know, I've got it out there. I don't use it very often, but every now and then, Richard, I want to get out there and I want to feel that mama take off. I want to be pressed back in the seat. I want to feel the velocity. You know, fun car, that's what it is. And frankly, I don't know how you get people to give that up, Richard. I have no idea. And it's going to have to happen, isn't it?
 
 [02:07:02] Richard Heinberg:  
 Well, ultimately, it'll just be too expensive for any but the very wealthy to be able to afford that kind of experience on a regular basis.
@@ -1589,7 +1607,13 @@ Right, and I'll tell you, I spent most of my career in professional commercial h
 Yes.
 
 [02:16:17] Caller 11 (Ahab):  
-Now you tell me, marginal marshy land where this stuff grows without even any fertilizer. Go out there, crush the seeds. I'm not saying it would solve everything.
+Now you tell me, marginal marshy land where this stuff grows without even any fertilizer?
+
+[02:16:22] Art Bell:  
+Yeah.
+
+[02:16:22] Caller 11 (Ahab):  
+You go out there, crush the seeds. I'm not saying it would solve everything.
 
 [02:16:25] Art Bell:  
 No, you know, you really do raise a good point. It makes you want to believe every damn conspiracy theory out there.

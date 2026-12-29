@@ -1224,16 +1224,37 @@ No, I just thought... your thoughts on John Titor.
 Well, I'd love to interview him. Those are my thoughts. You know, if he's out there and if he crosses this timeline, tell him Art Bell’s on Sirius XM wants to speak to him. Gosh, I would. I wish I had a. You know, I mean, the people who are on the lines right now really want to get through, right? So I can't really. It wouldn't be fair to have them hang up and then say "time travelers only." That just wouldn't be fair. What we need is that special line, and we will work on it. How about that? You're on the air. This is Dark Matter.
 
 [01:16:31] Caller 22 (Wayne):  
-Art, Art Bell. It's wonderful to speak with you. Thank you. Many, many Roswells, many Rendlesham Forests, even. Yeah. Do you remember the magazine back in the 1980s called Omni Magazine?
+Art.
+
+[01:16:32] Art Bell:  
+Hi.
+
+[01:16:32] Caller 22 (Wayne):  
+Art Bell. It's wonderful to speak with you.
+
+[01:16:35] Art Bell:  
+Thank you.
+
+[01:16:36] Caller 22 (Wayne):  
+Many, many Roswells, many Rendlesham Forests, even. Yeah. Do you remember the magazine back in the 1980s called Omni Magazine?
 
 [01:16:48] Art Bell:  
 Of course. Yes.
 
 [01:16:49] Caller 22 (Wayne):  
-Yes. I just want to tell you a little story about a what an article they had about how to control your dreams. Okay. By the way, this is Wayne from Denver.
+Yes. I just want to tell you a little story about a what an article they had about how to control your dreams.
+
+[01:16:58] Art Bell:  
+Okay.
+
+[01:16:58] Caller 22 (Wayne):  
+By the way, this is Wayne from Denver.
 
 [01:17:01] Art Bell:  
-Yes, Wayne. Nice talking with you.
+Yes, Wayne.
+
+[01:17:01] Caller 22 (Wayne):  
+Nice, nice talking with you.
 
 [01:17:03] Caller 22 (Wayne):  
 But this article focused on how to control your dreams, and it gave you a little step-by-step thing that you were supposed to do during the day to prove to yourself that you're awake, and then concentrate really hard when you go to sleep, and it worked, but not in the way I thought it was going to. I think I actually had an out-of-body experience, and I lifted out of my body and I floated out of my bedroom down the hallway and floated past my father. My feet were dragging on the ceiling the whole time, and I could remember feeling the bumps of the doorways that I was going through.
@@ -1332,10 +1353,10 @@ How dare you?
 Oh, here we go. Here we go.
 
 [01:22:29] Caller 24 (Lou):  
-I'm just kidding, Art. How do you like my feet impression?
+I'm just kidding, Art. How do you like my JC impression?
 
-[01:22:33] Art Bell:  
-How do I like it? It was so good that you heard me begin to respond.
+[01:22:31] Art Bell:  
+Oh, really? How do I like it? It was so good that you heard me begin to respond.
 
 [01:22:38] Caller 24 (Lou):  
 Hi, this is Lou. I'm from Buffalo. Driving across Ohio, I'm a truck driver.
@@ -2311,7 +2332,7 @@ I'm really excited that I got in. Actually, I actually contacted you many years 
 Yes.
 
 [02:35:11] Caller 46:  
-I don't know if that rings any bells or not.
+I don't know if that, if that rings any bells or not, but-
 
 [02:35:13] Art Bell:  
 It does. I remember. Yes.
@@ -2460,8 +2481,8 @@ Yeah. Yes, I was walking.
 [02:44:54] Art Bell:  
 And you skipped it somehow.
 
-[02:44:56] Caller 48:  
-Yeah, somehow I lost an hour. It was like 9 o'clock, and I was should have been there at eight.
+[02:44:55] Caller 48:  
+I lost, somehow, I- Yeah, somehow I lost an hour. It was like 9 o'clock, and I was should have been there at eight.
 
 [02:45:02] Art Bell:  
 Boy, that's weird.

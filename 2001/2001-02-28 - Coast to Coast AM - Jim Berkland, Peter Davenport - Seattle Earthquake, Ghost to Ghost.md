@@ -515,7 +515,13 @@ So I'm like, what the?
 Well, that would have been enough for me right there. That's... that would have been my limit.
 
 [00:29:35] Mark Schwab:  
-Oh yeah. Yeah. Okay, so I hear a swish, and I had no idea what that was. I'm thinking, "Middle of the night, maybe I'm hearing stuff." I don't know. Well, I don't know. Another 10, 15 minutes goes by, and it sounds like somebody... you know what it sounds like when you put a glass of water down on a counter?
+Oh yeah?
+
+[00:29:36] Art Bell:  
+Yeah.
+
+[00:29:36] Mark Schwab:  
+Okay, so- So I hear a swish, and I had no idea what that was. I'm thinking, "Middle of the night, maybe I'm hearing stuff." I don't know. Well, I don't know. Another 10, 15 minutes goes by, and it sounds like somebody... you know what it sounds like when you put a glass of water down on a counter?
 
 [00:29:51] Art Bell:  
 Ah, sure.
@@ -1946,8 +1952,8 @@ Good morning. I hope I can be as eloquent as your other speakers. It's kind of w
 [02:05:10] Art Bell:  
 Not monsters. I mean, you could think of them that way. What I said was, in the next hour, I wanted to get stories from people who saw what obviously is an evil entity. And to me, the scariest description of evil are these glowing red eyes that so many people have seen.
 
-[02:05:29] Caller 11 (Mark):  
-What happened to me? I was sleeping in a twin bed by myself, and I thought I was in a dream state, a lucid dream. I mean, because I could picture the bed and picture the wall; everything was as it was. And I noticed at the foot of the bed a figure, and the only way I can make out that it was a figure. The room was dark here. I mean, you know, night no night lights or anything. But and I've heard you mention this before, but honest to goodness, is is truth. The only reason I could I can make it out because it was blacker than-
+[02:05:25] Caller 11 (Mark):  
+I've- I've- What happened to me, I was sleeping in a twin bed by myself, and I thought I was in a dream state, a lucid dream. I mean, because I could picture the bed and picture the wall; everything was as it was. And I noticed at the foot of the bed a figure, and the only way I can make out that it was a figure. The room was dark here. I mean, you know, night no night lights or anything. But and I've heard you mention this before, but honest to goodness, is is truth. The only reason I could I can make it out because it was blacker than-
 
 [02:06:20] Art Bell:  
 Black.
@@ -2049,10 +2055,10 @@ Rage. And so she ended up being a good friend of my mom's, and she let my sister
 Sure.
 
 [02:12:04] Caller 13 (Elizabeth):  
-And they ended up in the TV room, which was the room where the arguments happened. Well, they had no knowledge about this because my mom didn't tell them. She didn't want to scare them. And their prom date went from being a happy, you know, regular boy-girl thing-the way it ought to be.
+And they ended up in the TV room, which was the room where the arguments happened. Well, they had no knowledge about this because my mom didn't tell them. She didn't want to scare them. And their prom date went from being a happy, you know, regular boy-girl thing, two couples-
 
-[02:12:20] Art Bell:  
-Yeah.
+[02:12:19] Art Bell:  
+The way it ought to be, yeah.
 
 [02:12:20] Caller 13 (Elizabeth):  
 Yeah. To just complete hatred among all the couples. All the men and women wanted ended up fighting. Didn't tell each other about it until later. This all came out later on that this room was the focus of the rage. And the nearest that we could figure out was because it was all focused on men, the women felt angry, but the men were the ones that seemed to suffer from it. I mean, they went from being normal, happy, go lucky.

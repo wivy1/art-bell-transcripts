@@ -659,7 +659,13 @@ Okay. Was there any overriding important message or thing they told you that we 
 One of the things that they told me that has bothered me clear to this day was the fact that we would be going through some troubling times, and they said that I would understand it fully when I become at the age of 50. Well, that's come and went, so you know, I don't know what to make of that, other than the fact that I think that it might have been this Earth coming changes that I know about.
 
 [00:53:13] Art Bell:  
-Coming Earth changes of what kind?
+Coming Earth changes-
+
+[00:53:15] Dick Criswell:  
+Mm-hmm.
+
+[00:53:16] Art Bell:  
+Of what kind?
 
 [00:53:17] Dick Criswell:  
 Well, cataclysmic things, kind of like things that you wrote in your book.
@@ -959,10 +965,16 @@ You've had ghost experiences at the same time?
 Yes, and I find that ghost experiences occur to people that have had UFO experiences, and it just seems like it's more. It happens after a UFO experience or before, and I find that with some of my abductees that they've had some kind of experience with the paranormal.
 
 [01:13:17] Art Bell:  
-Do you interview a lot of abductees?
+Mm-hmm. Do you interview a lot of abductees?
 
 [01:13:20] Dick Criswell:  
-Yes, quite a few.
+Yes.
+
+[01:13:21] Art Bell:  
+Mm-hmm.
+
+[01:13:22] Dick Criswell:  
+Quite a few.
 
 [01:13:23] Art Bell:  
 And what causes them to come to you?
@@ -2090,7 +2102,13 @@ No, I didn't. But what happened later was that I had an occasion to call Marcel 
 Yes,
 
 [02:23:18] Caller 33 (Annie):  
-I was writing a film script story, and I called him and I asked him the questions that I needed to about my story. Marcel Vogel was a solid state physicist that worked with IBM, and then he went into crystal work after he retired from IBM. And so, when I was talking to him on the phone, I asked him. I told him. I said, "Oh, I wanted to tell you about an experience I had," and I told him about this experience I had inside the ship. Well, the one part I left out was unintentionally was that I only had enough time in the ship to realize that this was a real experience, and then I was like back in my body. Suddenly, it just shocked me so much. It was like ah, and then I was back in my body. So, in physical Earth time, it was just that instantaneous thing. But in whatever other time that is that you go into, I had feeling that it was a different time, and that it for me to know all of those things that I found out inside the ship were it was a different time, longer than a sigh, you might say. Well, so I told Marcel-
+I was writing a film script story, and I called him and I asked him the questions that I needed to about my story. Marcel Vogel was a solid state physicist that worked with IBM, and then he went into crystal work after he retired from IBM. And so, when I was talking to him on the phone, I asked him. I told him. I said, "Oh, I wanted to tell you about an experience I had," and I told him about this experience I had inside the ship. Well, the one part I left out was unintentionally was that I only had enough time in the ship to realize that this was a real experience, and then I was like back in my body. Suddenly, it just shocked me so much. It was like ah, and then I was back in my body. So, in physical Earth time, it was just that instantaneous thing. But in whatever other time that is that you go into, I had feeling that it was a different time, and that it for me to know all of those things that I found out inside the ship were it was a different time, longer than a sigh, you might say.
+
+[02:24:48] Art Bell:  
+Gotcha.
+
+[02:24:48] Caller 33 (Annie):  
+Well, so I told Marcel-
 
 [02:24:51] Art Bell:  
 On balance, you feel this wasn't a valid, real experience. It wasn't.
@@ -2240,7 +2258,13 @@ Yeah. And my stomach just dropped. And so I asked him. I said, "Were they good t
 This was a two-year-old.
 
 [02:33:37] Caller 37:  
-Two-year-old. Now, I wrote Whitley about this, and he got back to me like the same day. Beautiful letter, and we. I talked to him a little bit about it, but I didn't dwell on it, and we didn't talk much about it after that. But the synchronicity is that when I was writing Whitley or emailing him, my older grandson that found him missing was talking to his mother about it. When I got the response back from Whitley, I said I called my daughter and told her that I had emailed Whitley and gave her the response, and she said, "Mom, just yesterday the older grandson asked her if she remembered the incident." And then I think probably three years, four years after it happened, we were standing outside a restaurant, and out of the clear blue sky, we were just standing there waiting for my daughter to come out. And out of the clear blue sky, he said, "Grandma, what I don't know is how did they get me out of my bed the night they took me?" And I just lost all of our. I couldn't believe he was asking that. It was you know it's kind of sad in a way because I love him so much to think that you know maybe something's happening. And then the next incident was I think was it Mars that was close to Earth or Venus?
+Two-year-old. Now, I wrote Whitley about this, and he got back to me like the same day.
+
+[02:33:44] Art Bell:  
+Uh-huh.
+
+[02:33:44] Caller 37:  
+Beautiful letter, and we- I talked to him a little bit about it, but I didn't dwell on it, and we didn't talk much about it after that. But the synchronicity is that when I was writing Whitley or emailing him, my older grandson that found him missing was talking to his mother about it. When I got the response back from Whitley, I said I called my daughter and told her that I had emailed Whitley and gave her the response, and she said, "Mom, just yesterday the older grandson asked her if she remembered the incident." And then I think probably three years, four years after it happened, we were standing outside a restaurant, and out of the clear blue sky, we were just standing there waiting for my daughter to come out. And out of the clear blue sky, he said, "Grandma, what I don't know is how did they get me out of my bed the night they took me?" And I just lost all of our. I couldn't believe he was asking that. It was you know it's kind of sad in a way because I love him so much to think that you know maybe something's happening. And then the next incident was I think was it Mars that was close to Earth or Venus?
 
 [02:35:07] Art Bell:  
 It was Mars.

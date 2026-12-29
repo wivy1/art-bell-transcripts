@@ -650,7 +650,13 @@ If that fails, everything fails.
 Doctor, would there be, under the worst of all conditions, or if somebody wanted to, the ability for the average person to remove computer control and control flight themselves when in those critical modes?
 
 [01:13:52] Paul Moller:  
-No, quite frankly, I think that this aircraft is, you know, in forward flight. If you're going fast, it wouldn't matter, but you could not land this vehicle without the computer. You could not operate it under any conditions without the computer. Things just happen too fast, and it's absolutely essential. I've had one of these aircraft being flown by a superb pilot who flew it for a small period of time without the computers, but ultimately he crashed it. At least in the sense that he came back to earth. He didn't damage anything, particularly because we weren't flying very far above the ground. But he was extraordinarily talented, much more than the average person would be. Perhaps even better than most pilots.
+No, quite frankly, I think that this aircraft is, you know, in forward flight. If you're going fast, it wouldn't matter, but you could not land this vehicle without the computer. You could not operate it under any conditions without the computer. Things just happen too fast, and it's absolutely essential. I've had one of these aircraft being flown by a superb pilot who flew it for a small period of time without the computers, but ultimately he crashed it. At least in the sense that he came back to earth. He didn't damage anything, particularly because we weren't flying very far above the ground. But he was extraordinarily talented, much more than the average person would be.
+
+[01:14:31] Art Bell:  
+Right.
+
+[01:14:31] Paul Moller:  
+Perhaps even better than most pilots.
 
 [01:14:33] Art Bell:  
 Right, right. And he really just barely sort of handled it.

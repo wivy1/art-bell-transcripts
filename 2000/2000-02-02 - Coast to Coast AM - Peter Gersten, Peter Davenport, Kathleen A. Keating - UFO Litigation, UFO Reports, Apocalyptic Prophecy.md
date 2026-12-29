@@ -2525,7 +2525,13 @@ All right, it's a good point. The coin changers, you know, he's really right. Pe
 Absolutely, and I think that's part of what has to be. I think it's the target, of course, for people that want to take it over, because of that money and because of their their. It's just incredible the power that they actually have.
 
 [02:28:05] Art Bell:  
-So, the Vatican, the very place that Catholics look to, is the very place that now has within it evil.
+So, the Vatican, the very place that Catholics look to,
+
+[02:28:10] Kathleen A. Keating:  
+Mm-hmm.
+
+[02:28:10] Art Bell:  
+is the very place that now has within it evil.
 
 [02:28:16] Kathleen A. Keating:  
 Yes, unfortunately, that's true. I do not think that Pope John Paul II is evil. I think he's a very holy man.

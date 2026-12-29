@@ -382,7 +382,13 @@ Okay.
 Don't read.
 
 [00:28:42] Caller 6:  
-There's a program called the Peaceful Solution Education Program. Teach people how to solve their problems agreeably. And we, as a nation, you know, we could bring this program into all the schools in the world. And with this program, we could start turning, you know, the hearts and the minds of all people to peace and away from the hatred that we see building in us and in all the other nations today.
+There's a program called the Peaceful Solution Education Program.
+
+[00:28:45] Art Bell:  
+Yes.
+
+[00:28:45] Caller 6:  
+Teach people how to solve their problems agreeably. And we, as a nation, you know, we could bring this program into all the schools in the world. And with this program, we could start turning, you know, the hearts and the minds of all people to peace and away from the hatred that we see building in us and in all the other nations today.
 
 [00:29:03] Art Bell:  
 Okay, but how do you get around the fact that 5,000 Americans have been murdered? I mean, surely that cries out for some kind of justice. I'm all for peace.
@@ -2416,7 +2422,13 @@ Yeah, I mean, it would definitely freak them out if they're living in a cave the
 Yeah. Wow! Just blows off right off. Yeah, you know, they'd probably consider that to be an action from Allah.
 
 [01:53:54] Caller 32 (Doug):  
-Exactly. Right. And even you could implant, if you wanted to get really nasty, some anthrax spores in there.
+Exactly.
+
+[01:53:55] Art Bell:  
+Right.
+
+[01:53:55] Caller 32 (Doug):  
+And even you could implant, if you wanted to get really nasty, some anthrax spores in there.
 
 [01:54:00] Art Bell:  
 Well, I think that would seem too earthly for one thing. When you blow up a person's head, it has a definite psychological effect on the person, as you point out, eating yogurt next door. It would probably do the trick.
@@ -3532,10 +3544,16 @@ Well, I think we are, as long as you know we can use it in some kind of controll
 That's the problem with germ warfare. Yeah, there was a guy who called earlier who said, who really had a cool idea. He said, capture one of Bin Laden's children and a real good take on the genetics of the Bin Laden family, right? And then release something that just goes after that genetic code.
 
 [02:41:25] Caller 49 (Robert):  
-Well, you know, this is the thing. I think all of that's in the realm of possibility. If you have to go after these people in villages, I don't know whether you could use some sort of mild gas on them that wouldn't kill them, would incapacitate them, or like use some sort of terror warfare. Another thing is when we take prisoners, if we export, you know, send them to another country, if they could use hypnotics on them, if you guys got these guys really blasted on LSD, and let them think, you know, hallucinate that they're in Mecca, they're before Allah, and they're recounting their victories and how they did this, and you'd get a lot of information out. Yeah.
+Well, you know, this is the thing. I think all of that's in the realm of possibility. If you have to go after these people in villages, I don't know whether you could use some sort of mild gas on them that wouldn't kill them, would incapacitate them, or like use some sort of terror warfare. Another thing is when we take prisoners, if we export, you know, send them to another country, if they could use hypnotics on them, if you guys got these guys really blasted on LSD, and let them think, you know, hallucinate that they're in Mecca, they're before Allah, and they're recounting their victories and how they did this, and you'd get a lot of information out of them.
+
+[02:41:59] Art Bell:  
+Oh, yeah. Yeah.
+
+[02:42:00] Caller 49 (Robert):  
+Another thing-
 
 [02:42:00] Art Bell:  
-Another thing. And actually, sending people on an unexpected trip is something that, under normal circumstances, we would never consider. But you know what? In a situation like this, the idea has a serious amount of merit.
+And actually, sending people on an unexpected trip is something that, under normal circumstances, we would never consider. But you know what? In a situation like this, the idea has a serious amount of merit.
 
 [02:42:18] Caller 49 (Robert):  
 And another thing is that those bats go into caves. I wonder what you could infect them with to carry into the caves.

@@ -527,7 +527,19 @@ Dolly is Asia's protector.
 Oh, that is so cool!
 
 [00:37:51] Art Bell:  
-In fact, if we don't keep Dolly out of her room, she will jump up and sleep with Asia and protect her. But at the same time, perhaps wake up once or twice during the night and do the cat kneading thing, you know, with the paws. Oh yeah, yeah. And wake her up. So yeah, she loves to be with her so much that we've got to keep that door closed.
+In fact, if we don't keep Dolly out of her room, she will jump up and sleep with Asia and protect her. But at the same time, perhaps wake up once or twice during the night and do the cat kneading thing, you know, with the paws.
+
+[00:38:06] Caller 14:  
+Oh yeah, yeah.
+
+[00:38:07] Art Bell:  
+And wake her up. So
+
+[00:38:08] Caller 14:  
+Yeah.
+
+[00:38:09] Art Bell:  
+She loves to be with her so much that we've got to keep that door closed.
 
 [00:38:13] Caller 14:  
 Oh, that's sweet. I mean,
@@ -1652,7 +1664,19 @@ That would be about it. The other problem is too is that a lot of people in 1918
 All right, wild card line one. You're on the air with Doctor Ridenour. Hi,
 
 [02:12:03] Caller 20 (Diane):  
-Hi. This is Diane. I'm calling from Long Beach, California, and it's my pleasure, Art, to speak to you. Thank you. And Doctor, too. Thank you so much. Ironically, almost exactly two years ago, I called in. There was a show on chemtrails, and I got through and spoke to George about it. And I was wondering back then if there was a correlation with chemtrails and population control and a possible.
+Hi. This is Diane. I'm calling from Long Beach, California,
+
+[02:12:06] Art Bell:  
+Mm-hmm.
+
+[02:12:06] Caller 20 (Diane):  
+and it's my pleasure, Art, to speak to you.
+
+[02:12:09] Art Bell:  
+Thank you.
+
+[02:12:10] Caller 20 (Diane):  
+And Doctor, too. Thank you so much. Ironically, almost exactly two years ago, I called in. There was a show on chemtrails, and I got through and spoke to George about it. And I was wondering back then if there was a correlation with chemtrails and population control and a possible.
 
 [02:12:38] Art Bell:  
 Diane, obviously, the doctor isn't going to be able to comment on that.
@@ -1661,7 +1685,13 @@ Diane, obviously, the doctor isn't going to be able to comment on that.
 Oh, okay.
 
 [02:12:43] Art Bell:  
-Okay, he's commenting. He's here to come in on the bird flu, the avian flu. Yeah. And you know, none of us really understands what the implications of these things crisscrossing our skies would be. So, I mean, that's kind of out left field for what we're doing.
+Okay, he's commenting. He's here to comment on the bird flu, the avian flu.
+
+[02:12:49] Caller 20 (Diane):  
+Yeah.
+
+[02:12:49] Art Bell:  
+And you know, none of us really understands what the implications of these things crisscrossing our skies would be. So, I mean, that's kind of out left field for what we're doing.
 
 [02:13:01] Caller 20 (Diane):  
 Well, you know, what's interesting is I did say that on the air a couple years ago, and ironically, the following day when I was driving to work, and my husband has even said this to me. He said, "You know, every time you tell this story, it's like throwing the baby out with the bathwater." But I would like to say this because it's kind of scary, even being on the phone and saying it again. The next day, I was driving to work. There was a black SUV following me, and I had said this on the air, and-

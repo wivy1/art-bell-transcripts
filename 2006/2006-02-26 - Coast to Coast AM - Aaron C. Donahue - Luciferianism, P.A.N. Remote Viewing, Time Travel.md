@@ -701,7 +701,13 @@ Yes, I. Yes, in fact, I was really into it. And by the way, I didn't leave this 
 Yes,
 
 [00:54:29] Aaron C. Donahue:  
-Largely. So I'm using their vernacular, the language to communicate this. But here's the thing: I experienced death full on. It's gone for some 15 minutes. I'm allergic to penicillin. Oh. Some people just go out. I went into anaphylactic shock, stopped breathing, my heart. Whole thing is terrible. The thing is, when I experienced this death, prior to this, I've been exploring irony of life. I've been exploring death, and you know it was my primal fear. You always get that which you fear the most. It comes right at you. If you fear something, you've got something to learn. Learn fear is a great, great teacher. If you fear something, that's exactly what you need to do. And I knew it. I didn't really want to do this. I couldn't figure out how to do this, but I was exploring the idea of death to overcome my fear, to face it, to learn something from it. And what I had learned from death had changed my life forever. You see,
+Largely. So I'm using their vernacular, the language to communicate this. But here's the thing: I experienced death full on. It's gone for some 15 minutes. I'm allergic to penicillin, you know.
+
+[00:54:43] Art Bell:  
+Oh.
+
+[00:54:43] Aaron C. Donahue:  
+Some people just go out. I went into anaphylactic shock, stopped breathing, my heart. Whole thing is terrible. The thing is, when I experienced this death, prior to this, I've been exploring irony of life. I've been exploring death, and you know it was my primal fear. You always get that which you fear the most. It comes right at you. If you fear something, you've got something to learn. Learn fear is a great, great teacher. If you fear something, that's exactly what you need to do. And I knew it. I didn't really want to do this. I couldn't figure out how to do this, but I was exploring the idea of death to overcome my fear, to face it, to learn something from it. And what I had learned from death had changed my life forever. You see,
 
 [00:55:24] Art Bell:  
 And that was
@@ -1616,7 +1622,19 @@ You bet. My sister Jennifer Sharp is actually teaching online, and if you go thr
 Because I clicked on it and there was no links to signing up.
 
 [01:57:28] Aaron C. Donahue:  
-Oh, the only thing was I'm sorry, it's the show. There's so many people. Okay, we have a separate computer that deals with that. I'm guessing that we have a rush of people signing in. If you email me give me your name right now. This your first name? That's fine. Okay. Watch, I'll get tens of people doing the same thing. I'll know who you are as a psychic. Email me, please. Okay. You go to my website and find that email address, and I will make sure that you have a place because I have a really good feeling about you. I really, you can do PAN. I think you have an ability, and you have a spiritual calling. You know, you can feed your family with this.
+Oh, the only thing was I'm sorry, it's the show. There's so many people. Okay, we have a separate computer that deals with that. I'm guessing that we have a rush of people signing in. If you email me and give me your name right now, just your first name, that's fine.
+
+[01:57:45] Caller 10 (Fargo):  
+Okay.
+
+[01:57:45] Aaron C. Donahue:  
+Watch, I'll get ten thousand
+
+[01:57:46] Caller 10 (Fargo):  
+Fargo.
+
+[01:57:46] Aaron C. Donahue:  
+people doing the same thing. I'll know who you are as a psychic. Email me, please. Okay. You go to my website and find that email address, and I will make sure that you have a place because I have a really good feeling about you. I really, you can do PAN. I think you have an ability, and you have a spiritual calling. You know, you can feed your family with this.
 
 [01:58:04] Caller 10 (Fargo):  
 Right.
@@ -2030,7 +2048,13 @@ For her, that may be real. To me, it's symbolic. Now, I was a Satanist. I mean, 
 Well, that's that. There's something to that.
 
 [02:18:40] Aaron C. Donahue:  
-Yeah. So, I mean, she has developed her own mythology, and Satanists do that all the time. Yeah. Wonderful people. They really are harmless, wonderful people.
+Yeah. So, I mean, she has developed her own mythology, and Satanists do that all the time.
+
+[02:18:47] Art Bell:  
+Yeah.
+
+[02:18:47] Aaron C. Donahue:  
+Wonderful people. They, they really are harmless, wonderful people.
 
 [02:18:48] Art Bell:  
 Certainly got put a chill down my spine. I mean, you could hear the absolute conviction with which she said it, as much as any Christian praising God
@@ -2138,7 +2162,13 @@ Actually, no, I did not.
 You didn't.
 
 [02:21:12] Aaron C. Donahue:  
-I'm deeply surprised. I didn't even know you're going to have phone callers. Go. I knew there was so much that I was going to talk about. Well, we did. But I'm really surprised. And Steve, I love you. You're wonderful.
+I'm deeply surprised. I didn't even know you're going to have phone callers. Go. I knew there was so much that I was going to talk about.
+
+[02:21:19] Art Bell:  
+Well, we knew that.
+
+[02:21:19] Aaron C. Donahue:  
+Didn't finish it, but I'm, I'm really surprised. And Steve, I love you. You're wonderful.
 
 [02:21:23] Caller 18 (Steve Oak):  
 You are my brother and friend and Lucifer, Aaron. Art, I have to tell you that this guy is the real deal. I have been searching for him since 1987, when I had my spiritual epiphany. I was religious. I come from a Roman Catholic family, and I went through almost all of the Christian-based religions, including Full Gospel and Southern Baptist, Nazarene, and I could not find what I was looking for. I was ordained into a Wicca coven in Germany in 1987 by a lady who actually got Wicca into the Air Force Chaplain's Handbook, and I still cannot. I couldn't find it then either.

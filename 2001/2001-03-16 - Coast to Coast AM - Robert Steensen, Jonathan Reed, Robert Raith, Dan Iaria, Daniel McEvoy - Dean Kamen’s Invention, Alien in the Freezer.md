@@ -1445,10 +1445,10 @@ Probably trying to figure out what to do next. A lot of people would have gone i
 Well, I basically thought, what am I going to do? You know, what has gone on here? Maybe I need to bury this thing. Maybe I need to hide it because I didn't know what I had killed.
 
 [02:03:29] Art Bell:  
-Yeah, that's a good point. You.
+Yeah, that's a good point. You wouldn't-
 
 [02:03:29] Jonathan Reed:  
-In my mind was spinning out of control because nothing fit my world. And at that point, I basically said, I've got to put this somewhere. I've got to put it somewhere. So I ended up taking it out of the Jeep and putting it in my garage in my large freezer.
+And my mind was spinning out of control because nothing fit my world. And at that point, I basically said, I've got to put this somewhere. I've got to put it somewhere. So I ended up taking it out of the Jeep and putting it in my garage in my large freezer.
 
 [02:03:52] Art Bell:  
 You have one of those casket-like freezers, right? And so you open it. You had enough room, or do you have to take stuff out?

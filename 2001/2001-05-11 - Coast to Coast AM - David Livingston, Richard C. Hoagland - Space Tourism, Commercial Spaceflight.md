@@ -2072,7 +2072,13 @@ Yeah, obviously.
 They zoomed in. That Santiago, Chile, you're looking at there.
 
 [02:47:30] Art Bell:  
-But we're dealing with an MPEG, so two or three minutes ahead of time. Yep. Show us what the camera was doing, and then the event itself. If somebody would MPEG that to me, we'll put that up on the web. It's time.
+But we're dealing with an MPEG, so two or three minutes ahead of time.
+
+[02:47:34] Richard C. Hoagland:  
+Yep.
+
+[02:47:34] Art Bell:  
+Show us what the camera was doing, and then the event itself. If somebody would MPEG that to me, we'll put that up on the web. It's time.
 
 [02:47:42] Richard C. Hoagland:  
 But if that's going on, and we have a lot of other anecdotal evidence that those kind of activities, I mean, for many years, NASA would not show us after those videos came out, any nighttime shot.

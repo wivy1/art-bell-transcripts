@@ -356,13 +356,31 @@ Over time, they expose themselves. Some are obvious. You know, I've been at psyc
 Of my research sample, if we may say, I was- last time I took a, a measurement- 89% of the folks were psychologically sound, normal, outstanding people. They include people like a Republican political figure, a business person, somebody who works for the phone company, a housewife, artist, state workers, and people from all cross sections of life. Media journalists, former intelligence officers, former military officers.
 
 [00:36:26] Art Bell:  
-Do you know? I've got I've got to do this. Yeah. The Republican political figure. You can't give us a name, guy.
+Do you know? I've got, I've got to do this.
+
+[00:36:29] Richard Boylan:  
+Yeah.
+
+[00:36:29] Art Bell:  
+The Republican political figure. You, you, you can't give us a name, can you?
 
 [00:36:33] Richard Boylan:  
-Well, no. I- people saw me as a professional psychologist. Understand my confidentiality rules.
+Well, no. I-
+
+[00:36:34] Art Bell:  
+I had to ask.
+
+[00:36:34] Richard Boylan:  
+People saw me as a professional psychologist,
+
+[00:36:37] Art Bell:  
+I understand.
+
+[00:36:37] Richard Boylan:  
+And my confidentiality rules-
 
 [00:36:39] Art Bell:  
-I understand. I'm sorry. I had to answer.
+Well, I understand. I'm sorry. I had to ask.
 
 [00:36:41] Richard Boylan:  
 Yeah. Well, I do not mean he was elected to office, but he very closely works with political affairs to make certain, shall we say, political initiatives and measures move forward with success towards their conclusion.
