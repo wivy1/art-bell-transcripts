@@ -1396,7 +1396,13 @@ It's about the size of a basketball, glowing in the road.
 Just on the road or above the road?
 
 [01:58:23] Caller 20:  
-No, hovering, kind of in the headlights, hovering. I slammed on the brakes and just looked at this thing, and had no clue what to do, and it disappeared. Just no shot off into space, no nothing, just disappeared. So I'm sitting there wondering, you know, what to do, or you know, not knowing what to do, and I start to accelerate, and I'm driving below the speed limit around this curve, and as I get around the curve, you can't see it, but as my lights come around, there's a herd of cattle in the road, and they're all black Angus. And had this thing not been there,
+No, hovering, kind of in the headlights.
+
+[01:58:26] Art Bell:  
+Hovering.
+
+[01:58:27] Caller 20:  
+I slammed on the brakes and just looked at this thing, and had no clue what to do, and it disappeared. Just no shot off into space, no nothing, just disappeared. So I'm sitting there wondering, you know, what to do, or you know, not knowing what to do, and I start to accelerate, and I'm driving below the speed limit around this curve, and as I get around the curve, you can't see it, but as my lights come around, there's a herd of cattle in the road, and they're all black Angus. And had this thing not been there,
 
 [01:59:06] Art Bell:  
 You'd have been in a collision.
