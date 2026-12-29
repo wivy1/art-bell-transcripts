@@ -442,7 +442,13 @@ Thank you.
 So it's very hard for me to deal with that subject. When it gets to government cover-up and who's doing what, I have enough information, and some of it from case material that I've looked into, including one UFO crash, which is an extremely interesting case. It's not yet been made public, but I have enough information to have no doubt that the government, some branch thereof, has picked up the pieces, so to speak. Whether or not Jimmy Carter knows or Reagan knew and so on, I or Bill Clinton, I have no idea whether this is some sort of self-contained thing.
 
 [00:49:09] Art Bell:  
-Well, thank you for mentioning Bill Clinton. He, one of the first instructions, in fact, the first instruction he gave was to find out two things: who killed Kennedy, and whether there really is anything. What knowledge we have about UFOs? Apparently, he was satisfied on neither point.
+Well, thank you for mentioning Bill Clinton. He, one of the first instructions, in fact, the first instruction he gave was to find out two things: who killed Kennedy,
+
+[00:49:22] Budd Hopkins:  
+Mm-hmm.
+
+[00:49:23] Art Bell:  
+and whether there really is anything. What knowledge we have about UFOs? Apparently, he was satisfied on neither point.
 
 [00:49:31] Budd Hopkins:  
 Right. Well, my guess is that this is so high up in its secrecy quotient, really, that probably some self appointed or government appointed some earlier time MJ12 type of thing, type of organization. If it isn't MJ12, there would have to be something like it. Might even feel empowered to conceal this from the president on the grounds that until something breaks in a dramatic way, that you know, there's some sort of communication, or we know what the aliens' ultimate goals are. If we could trust them, that the president is kept uninformed. Who knows? We do know, for instance, as historical fact, that Harry Truman had not been briefed on the atomic bomb as the vice president of the United States until he succeeded Roosevelt after Roosevelt's death.

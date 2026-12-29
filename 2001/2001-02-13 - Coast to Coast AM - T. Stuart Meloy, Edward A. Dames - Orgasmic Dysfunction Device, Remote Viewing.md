@@ -1934,13 +1934,25 @@ Okay. A few days ago, Ed. Actually, last week, a couple of photographs were pass
 Yes.
 
 [02:40:04] Art Bell:  
-We've got photographs on the website. Two photographs, correct?
+We've got photographs on the website, and-
+
+[02:40:05] Ed Dames:  
+You have two photographs, correct?
+
+[02:40:07] Art Bell:  
+That's right.
 
 [02:40:08] Ed Dames:  
-That's right. Okay, I saw them.
+Okay, I saw them, yes.
 
 [02:40:09] Art Bell:  
-Yes. Well, obviously, we had a cryptozoologist on, who's a good one, one of the world's best.
+Well-
+
+[02:40:09] Ed Dames:  
+Uh-huh.
+
+[02:40:10] Art Bell:  
+Obviously, we had a cryptozoologist on, who's a good one, one of the world's best.
 
 [02:40:16] Ed Dames:  
 I listened to that program.

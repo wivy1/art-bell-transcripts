@@ -984,7 +984,7 @@ All right, I'm sure he'll be watching for your email, Stephen.
 All right, thank you very much.
 
 [02:16:55] Derrel Sims:  
-Quisó mi amigo.
+¿Qué pasó, mi amigo?
 
 [02:16:57] Art Bell:  
 Okay, take care. Yeah, very, very, very, very interesting. That gentleman sounded he sounds very sincere to me, and he's one of millions. I mean, there are millions of people who deeply believe they've had these experiences, and perhaps they have, perhaps they have not. We don't really know for sure. That's the whole thing here. We've got to get the proofs.

@@ -2096,7 +2096,13 @@ Good day.
 Hello.
 
 [02:37:31] Caller 12:  
-Kind of nervous. This is my first time, too. I wonder if there's a reason for that. I'm definitely interested in your research. Fascinated too, but I'm kind of concerned about some of the implications.
+Kind of nervous. This is my first time, too. I wonder if there's a reason for that.
+
+[02:37:36] Art Bell:  
+It's-
+
+[02:37:36] Caller 12:  
+Um, I'm definitely interested in your research. Fascinated too, but I'm kind of concerned about some of the implications.
 
 [02:37:44] Matthew Alper:  
 Okay.

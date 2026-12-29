@@ -2432,7 +2432,13 @@ Okay,
 You're an experienced amygdala clicker. It sounds like.
 
 [03:05:57] Caller 14:  
-Yeah. Yes. Yeah. All right. I was pretty dedicated there for the. I'm sure, well, a couple years now, I guess. Anyways, I was trucking, and after a long evening of trucking, I had parked at my last stop, and had been bent over to pick up something that had fallen out of my driving bag, and I was kind of rummaging around down there, and when I leaned up, I felt really lightheaded, like it stood up too fast, and gosh, I got this just intense amygdala click, and something pushed me back into the truck seat. I kind of sat there at attention, and I was seeing this image, and open, and it opened up and was filled with some really intense light, and I looked around and tried to gather information about what I was seeing, and after a while I came back through a barrier of sound, and was just sitting in the truck again. Wow! I wondered if you, if any of the others reporting had ever experienced things like that.
+Yeah. Yes. Yeah.
+
+[03:05:58] Neil Slade:  
+All right.
+
+[03:05:59] Caller 14:  
+I was pretty dedicated there for the. I'm sure, well, a couple years now, I guess. Anyways, I was trucking, and after a long evening of trucking, I had parked at my last stop, and had been bent over to pick up something that had fallen out of my driving bag, and I was kind of rummaging around down there, and when I leaned up, I felt really lightheaded, like it stood up too fast, and gosh, I got this just intense amygdala click, and something pushed me back into the truck seat. I kind of sat there at attention, and I was seeing this image, and open, and it opened up and was filled with some really intense light, and I looked around and tried to gather information about what I was seeing, and after a while I came back through a barrier of sound, and was just sitting in the truck again. Wow! I wondered if you, if any of the others reporting had ever experienced things like that.
 
 [03:07:03] Neil Slade:  
 Oh, I get that frequently. What is common is that this type of peak experience, and it was a pleasurable, intense sounds like you know just very unusual transcendence type of experience for you. Is that correct?

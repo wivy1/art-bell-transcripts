@@ -816,7 +816,13 @@ Hi, Art. This is Kathy in Greenville, South Carolina.
 Hello, Kathy.
 
 [01:04:34] Caller 9 (Kathy):  
-Hi. I have three quick things for you from a biblical perspective. But first, I have a question. Sure. I ordered your book the day before it was released.
+Hi. I have three quick things for you from a biblical perspective. But first, I have a question.
+
+[01:04:39] Art Bell:  
+Sure.
+
+[01:04:40] Caller 9 (Kathy):  
+I ordered your book the day before it was released. And I ordered it-
 
 [01:04:43] Art Bell:  
 The day before.
@@ -3166,7 +3172,13 @@ Now they just put a needle in your arm and they go to the.
 Yeah, the modern day equivalent would be televising the execution, but there wouldn't be much drama, as you point out, in watching somebody strapped on a table, getting a shot and closing their eyes. But I am not a proponent of state-sponsored or federally-sponsored torture either. I'm an absolute supporter of the death penalty. I mean, absolute. But I see no reason for the state or the federal government to torture people, because then we then you give weight to the argument that we really are doing the same thing that they have done. The punishment is the removal of life, not the slow, torturous removal of life. And if that's what it is, then what separates us from those who have done some terrible thing. So I want that separation. Does that seem clear? It may seem a small distinction, but in my mind, it's a big one. On my timeline, you're on the air. Hi.
 
 [02:57:15] Caller 33:  
-Hello, Art. Hello. Oh, I'm on the air.
+Hello, Art.
+
+[02:57:16] Art Bell:  
+Hello.
+
+[02:57:17] Caller 33:  
+Oh, I'm on the air.
 
 [02:57:18] Art Bell:  
 Yes, on my timeline. So that means you've got to be a time traveler.

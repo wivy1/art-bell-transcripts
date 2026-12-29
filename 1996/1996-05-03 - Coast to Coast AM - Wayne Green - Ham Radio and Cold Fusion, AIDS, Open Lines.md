@@ -1412,10 +1412,10 @@ Fingerprints.
 Fingerprints is it? Oh yeah, right. Fingerprints of the Gods. Right. Thank you. And oh, in one of your commercials, you mentioned asthma and hay fever.
 
 [01:29:19] Art Bell:  
-My wife is plagued
+My wife is plagued with asthma.
 
 [01:29:20] Wayne Green:  
-With asthma. Well, I have it too. And when I read the book by about immunization, I said, "Oh my gosh, that's what happened to me." I had no allergies and no asthma and so forth until I got my immunization shots. And then all of a sudden, I had sinus trouble, ear trouble, and asthma for the rest of my life. And this fellow in the book, immunization, points out how that these immunization shots are doing this to millions and millions and millions of people.
+Well, I have it too. And when I read the book by about immunization, I said, "Oh my gosh, that's what happened to me." I had no allergies and no asthma and so forth until I got my immunization shots. And then all of a sudden, I had sinus trouble, ear trouble, and asthma for the rest of my life. And this fellow in the book, immunization, points out how that these immunization shots are doing this to millions and millions and millions of people.
 
 [01:29:50] Art Bell:  
 Let me tell you though, there's a problem, Wayne. I'm a world traveler, and so are you. You've been all over the world. I'm going to Russia, Scandinavia in August, all over the place, and they won't let you go unless you get the shots, Wayne. You've got to have the shots.
@@ -2255,7 +2255,13 @@ West of the-
 Certainly. Yeah, I lived in Brooklyn for 30 years.
 
 [01:51:53] Art Bell:  
-Did you? Oh, that's right. You did, I guess, didn't you?
+Did you? Oh, that's right.
+
+[01:51:54] Wayne Green:  
+Yeah.
+
+[01:51:54] Art Bell:  
+You did, I guess, didn't you?
 
 [01:51:54] Wayne Green:  
 Yeah, I lived in Brooklyn.
@@ -4408,7 +4414,13 @@ Sure.
 I haven't heard you say anything tonight.
 
 [03:01:31] Art Bell:  
-Oh, I read. What do you mean? I didn't say anything. I read the facts from him when I came on the air. Oh, I missed. I missed. I was listening on and off through the night. I see. Well, sorry you missed it. It's on my web page if you want to get it up there.
+Oh, I read. What do you mean? I didn't say anything. I read the facts from him when I came on the air.
+
+[03:01:37] Caller 32 (Rick):  
+Oh, I missed. I missed. I was listening on and off through the night.
+
+[03:01:41] Art Bell:  
+I see. Well, sorry you missed it. It's on my web page if you want to get it up there.
 
 [03:01:46] Caller 32 (Rick):  
 Well, don't have a computer, but could you just tell me what basically what his announcement was? Would you mind?
@@ -4648,10 +4660,10 @@ That would be awesome, Art.
 It would, huh? All right, I'll do it.
 
 [03:14:43] Caller 36 (Les):  
-Okay. Thanks a lot. All right.
+Okay. Thanks a lot.
 
 [03:14:44] Art Bell:  
-You're welcome. Hit the button on your recorder. I think this is the one you want. Prepare yourself. Oh, there it is. That is either a Bigfoot or somebody with extreme intestinal distress. First-time caller line, you're on the air. Hello.
+All right. You're welcome. Hit the button on your recorder. I think this is the one you want. Prepare yourself. Oh, there it is. That is either a Bigfoot or somebody with extreme intestinal distress. First-time caller line, you're on the air. Hello.
 
 [03:15:22] Caller 37 (Ken):  
 Oh, hi, Art.

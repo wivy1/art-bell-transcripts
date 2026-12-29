@@ -182,7 +182,13 @@ And they knew the minute that they went in that clock tower or the minute they p
 Indeed.
 
 [00:13:03] Candice DeLong:  
-That is not what's going on here. However, what we do see in cases of people that you don't wake up one morning when everything's fine and go, I think I'll go kill some people today. There's always a precipitating event, and it's usually the proverbial straw that broke the proverbial camel's back. And something happened in this man's life that he just. I want to. I refuse to use the word snapped. He didn't snap, but this has been building. The tensions have been building, and something pushed him over the edge.
+That is not what's going on here. However, what we do see in cases of people that you don't wake up one morning when everything's fine and go, I think I'll go kill some people today.
+
+[00:13:13] Art Bell:  
+Yeah, exactly.
+
+[00:13:14] Candice DeLong:  
+There's always a precipitating event, and it's usually the proverbial straw that broke the proverbial camel's back. And something happened in this man's life that he just. I want to. I refuse to use the word snapped. He didn't snap, but this has been building. The tensions have been building, and something pushed him over the edge.
 
 [00:13:35] Art Bell:  
 Snapped is a good word to be used in the courtroom, right?
@@ -374,7 +380,13 @@ You probably have people you can talk to.
 Well, actually, they're not. They'd be in violation of the law if they were to tell me anything, and if I were to use it, well, I'd be exposing them, wouldn't I? So that's certainly not something I would do. And I don't have the information. However, when a crime like this happens, a very high media case, high profile, there's not a lot of accurate information out there, and you're getting a lot of reports coming in. We don't even know for sure about the white van. Someone says they saw this white panel truck.
 
 [00:27:41] Art Bell:  
-Actually, they're beginning to rule that out tonight. They're saying that they actually believe they've interviewed the person who was in that vehicle from last night, right? And they received, I guess, a good report, a good reason for his having been there, and all the rest of it. So
+Actually, they're beginning to rule that out tonight. They're saying that they actually believe they've interviewed the person who was in that vehicle.
+
+[00:27:46] Candice DeLong:  
+From last night, right.
+
+[00:27:47] Art Bell:  
+And they received, I guess, a good report, a good reason for his having been there, and all the rest of it. So
 
 [00:27:54] Candice DeLong:  
 From last night,
@@ -584,7 +596,13 @@ Yeah, I guess it is that, isn't it? Molly, listen, I really want to give you a c
 Highly unlikely, and I'll tell you why. There are a lot of really fine, talented people still employed, and it's their turn to step up to the plate. And they have no interest in calling back former profilers. They all want to be do their job and show what they can do, and they'll do fine.
 
 [00:41:02] Art Bell:  
-Will they? I have faith in you know that's the question, and it's not that I don't have faith in them. It's just that he seems to have really taken care and really be taking care not to get caught. So this is going to be a tough one, and profiling a wisp of wind is not an easy job, is it?
+Will they?
+
+[00:41:03] Candice DeLong:  
+I have faith in them.
+
+[00:41:04] Art Bell:  
+That's- You know that's the question, and it's not that I don't have faith in them. It's just that he seems to have really taken care and really be taking care not to get caught. So this is going to be a tough one, and profiling a wisp of wind is not an easy job, is it?
 
 [00:41:21] Candice DeLong:  
 No, it isn't, and people need to not expect too much. Profiling never put anyone on death row.

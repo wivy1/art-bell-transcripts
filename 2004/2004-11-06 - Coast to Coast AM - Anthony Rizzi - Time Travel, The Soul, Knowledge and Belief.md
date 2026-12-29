@@ -53,7 +53,13 @@ Well, the way it hit me was to essentially physically be in two places at the sa
 Yeah, it seems like the quantum psychic teleportation may be a step up, or maybe two steps up from-
 
 [00:20:29] Art Bell:  
-Perhaps so. One thing's for certain, sir, and that would appear that it would seem to be that we have a very quantum future. It looks like that's where everything's going. So-
+Perhaps so. One thing's for certain, sir, and that would appear that it would seem to be that we have a very quantum future.
+
+[00:20:35] Caller 1 (Wade):  
+Yes.
+
+[00:20:35] Art Bell:  
+It looks like that's where everything's going. So-
 
 [00:20:41] Caller 1 (Wade):  
 It's enough to interest the Air Force, so- and something has apparently caught their attention enough to shell out that much cash.

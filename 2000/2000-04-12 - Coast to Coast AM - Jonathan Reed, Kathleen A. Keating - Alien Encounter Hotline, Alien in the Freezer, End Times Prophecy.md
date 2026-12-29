@@ -2816,7 +2816,13 @@ Okay, we're kind of short on time. Let me bring up that point with her.
 Well-
 
 [02:41:02] Art Bell:  
-Regression hypnotherapy has turned up some astounding things. I mean, people have gone back and described prior lives and things in those lives, specific names and places they could not possibly be familiar with, and yet they are. And how is one to decipher this information?
+Regression hypnotherapy has turned up some astounding things. I mean, people have gone back and described prior lives and things in those lives, specific names and places they could not possibly be familiar with, and yet they are. And-
+
+[02:41:20] Kathleen Keating:  
+Sure. So other spirits are very-
+
+[02:41:21] Art Bell:  
+How is one- how is one to decipher this information?
 
 [02:41:25] Kathleen Keating:  
 You have to be very careful, and I'm sure Malachi has mentioned this. That you cannot open a door to another level because the spirits do have knowledge, and they're not always good spirits that fill you with that knowledge for you to regurgitate.

@@ -1417,7 +1417,13 @@ So there's an interesting psychological twist for you.
 Well, maybe that one creeps right up on the fact that I hear that serial killers in prison get loads and boatloads of fan mail, and a lot of it's from women. Maybe you'd like to explain that one to us all.
 
 [01:45:45] Tess Gerritsen:  
-I think that women are well. They're attracted to the fame, of course. These men are notorious, and fame has its own sort of sexiness to it, and that's what they're responding to. So, and it's true, women do write to serial. It's hard to believe, isn't it? Yes, they do, and they also love books about serial killers, but only when the serial killers kill women.
+I think that women are well. They're attracted to the fame, of course. These men are notorious, and fame has its own sort of sexiness to it, and that's what they're responding to. So, and it's true, women do write to serial. It's hard to believe, isn't it?
+
+[01:46:03] Art Bell:  
+Yes.
+
+[01:46:03] Tess Gerritsen:  
+They do, and they also love books about serial killers, but only when the serial killers kill women.
 
 [01:46:10] Art Bell:  
 Why only when it's women?
@@ -1910,7 +1916,13 @@ Of course.
 So I said, "What did I get wrong, sir?" And he said, "Well, in chapter such and such, you have your hero drive into the Building 30 parking lot and park his car." And I said, "Yeah," and he said, "I've worked here 20 years and I've never found an empty space in that lot."
 
 [02:15:19] Art Bell:  
-That was it, huh? Yeah, all of it seemed very technically accurate. So you know that must have taken a lot of homework. It had to have taken. I mean, you had the medical part of it down, sure, but
+That was it, huh? Yeah,
+
+[02:15:20] Tess Gerritsen:  
+So-
+
+[02:15:20] Art Bell:  
+all of it seemed very technically accurate. So you know that must have taken a lot of homework. It had to have taken. I mean, you had the medical part of it down, sure, but
 
 [02:15:30] Tess Gerritsen:  
 Right. The engineering part. You know what? I downloaded probably 1,000 pages from the NASA website about the shuttle program.

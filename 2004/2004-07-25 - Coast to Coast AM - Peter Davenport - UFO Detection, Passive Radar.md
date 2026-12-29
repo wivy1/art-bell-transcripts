@@ -208,14 +208,20 @@ Mainly. Juneau has a climate not all that different than Seattle.
 [00:32:21] Caller 4 (Mark):  
 Yeah. So wouldn't that the reasoning the same thing as the Gulf Stream turning back in Europe? Would it not be the same kind of mechanism? Would it not be the same kind of possible reaction?
 
-[00:32:30] Art Bell:  
-Yes. Yeah. The answer is yes. The currents that keep Juneau warm and kind of generally wet, if disturbed, could have an equally disturbing outcome should they change. And we are now beginning to monitor these ocean currents very carefully, all of them, and we're beginning to note slowings and the possibility even of stoppings that would have a dramatic and very, very fast outcome. I would recommend that all of you, aside from whatever I'm able to tell you with what information I can glean from listeners around the world, because we do have them around the world. That as much as you're able, you monitor weather conditions outside the U.S. and around the world. We simply are not getting news of what's going on, and baby, there is a lot going on. First-time caller line, you're on the air. Hello.
+[00:32:29] Art Bell:  
+Yes. Yes. Yeah. The answer is yes. The currents that keep Juneau warm and kind of generally wet, if disturbed, could have an equally disturbing outcome should they change. And we are now beginning to monitor these ocean currents very carefully, all of them, and we're beginning to note slowings and the possibility even of stoppings that would have a dramatic and very, very fast outcome. I would recommend that all of you, aside from whatever I'm able to tell you with what information I can glean from listeners around the world, because we do have them around the world. That as much as you're able, you monitor weather conditions outside the U.S. and around the world. We simply are not getting news of what's going on, and baby, there is a lot going on. First-time caller line, you're on the air. Hello.
 
 [00:33:27] Caller 5 (Mark):  
 Hello.
 
 [00:33:28] Art Bell:  
-Hello. Hi. Turn your radio off, please.
+Hello.
+
+[00:33:29] Caller 5 (Mark):  
+Hi, Art.
+
+[00:33:29] Art Bell:  
+Turn your radio off, please.
 
 [00:33:31] Caller 5 (Mark):  
 Oh sure, hold on a second. Sorry about that.

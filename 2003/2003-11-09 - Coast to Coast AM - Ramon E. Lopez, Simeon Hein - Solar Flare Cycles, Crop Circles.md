@@ -636,7 +636,19 @@ I wouldn't want to be quiet about it. In fact, I'm very loud about it, like you 
 Yes, yes.
 
 [00:53:58] Simeon Hein:  
-They said it's impossible. Why? Because things that are heavier than air can't fly. And you know we should all keep this in mind when we ride on airplanes nowadays. The fundamental tenets of science, you know, have to be challenged from time to time. And you know Thomas Kuhn and others have suggested that we get these paradigm shifts not by people changing their mind, but kind of you know by the old cadre just kind of dying off. And I'm afraid that's what's going to have to happen here because there's—it's not only belief systems, Art. It's the whole institutions that are built around these older mindsets. And you know I'm not against people making a living and feeling secure. We all want that, but it's coming at the cost of our own health in lots of different ways because we have this new type of science available to us, and yet there's so much resistance to it, you know.
+They said it's impossible. Why? Because things that are heavier than air can't fly. And you know we should all keep this in mind when we ride on airplanes nowadays. The fundamental tenets of science, you know, have to be challenged from time to time. And you know Thomas Kuhn and others have suggested that we get these paradigm shifts not by people changing their mind, but kind of you know by the old cadre just kind of fading away.
+
+[00:54:20] Art Bell:  
+Dying off?
+
+[00:54:21] Simeon Hein:  
+And I'm afraid that's what's going to have to happen here
+
+[00:54:23] Art Bell:  
+Yeah.
+
+[00:54:24] Simeon Hein:  
+because there's—it's not only belief systems, Art. It's the whole institutions that are built around these older mindsets. And you know I'm not against people making a living and feeling secure. We all want that, but it's coming at the cost of our own health in lots of different ways because we have this new type of science available to us, and yet there's so much resistance to it, you know.
 
 [00:54:44] Art Bell:  
 Well, what if this whole mass consciousness thing really is a gigantic power? Let's think about that for a second. Just suppose for a second that it was all really true, and all of this mass consciousness business, if properly directed, would be a power unlike we've ever experienced on Earth. Let's see. Would you want to keep that quiet?

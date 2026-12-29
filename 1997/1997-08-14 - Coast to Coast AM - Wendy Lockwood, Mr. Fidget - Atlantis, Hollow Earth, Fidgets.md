@@ -59,13 +59,25 @@ When you say octave, do you mean a vibrational frequency? Is would it be like a 
 Yes, it's a frequency.
 
 [00:09:37] Art Bell:  
-Yeah. Okay. That figures. So that's the fourth dimension.
+Yeah. Okay. That figures.
+
+[00:09:39] Wendy Lockwood:  
+Mm-hmm.
+
+[00:09:40] Art Bell:  
+Um, so that's the fourth dimension.
 
 [00:09:43] Wendy Lockwood:  
 So when it reaches a certain octave or a certain level of frequency, then we are in the fourth dimension.
 
 [00:09:49] Art Bell:  
-All right. Is the fourth dimension a is simply is it additional sight? In other words, I have before me now three dimensions. So if I could be in the fourth, would I have three plus one? In other words, would I see everything I'm seeing now plus more?
+All right. Is the fourth dimension a is simply is it additional sight? In other words, I have before me now three dimensions.
+
+[00:09:59] Wendy Lockwood:  
+Mm-hmm.
+
+[00:10:00] Art Bell:  
+So if I could be in the fourth, would I have three plus one? In other words, would I see everything I'm seeing now plus more?
 
 [00:10:09] Wendy Lockwood:  
 Exactly. It is the fourth dimension. Is always right. All dimensions are within us. It's a matter of attunement to those dimensions. Mental attunement. We can be trained to do that. That's how the Easterners do. They train us to attune to those dimensions through various yogic exercises and Mantras and so forth.
@@ -1340,7 +1352,13 @@ I've laid it all out there, and you just pick what you want out of it.
 See, that's hard for me too. That's like somebody saying, "Here's Catholicism. Take what you want. You reject the rest." Most Catholics will say, "You can't do that. That's cherry picking. You can't do that either. You believe or you don't believe." But you're easier than that, huh?
 
 [01:19:19] Wendy Lockwood:  
-Oh, definitely, because life is supposed to flow and is supposed to be very flexible, and we take only what fits into our sense of reasoning. And in the beginning, when we first start to learn things, like now, a lot of people out there are beginning to learn this. No, they can't. They can't believe it, and I didn't either when I first heard about it. We can't believe anything until we learn more about it. We can't make any sense out of anything until we learn more about it.
+Oh, definitely, because life is supposed to flow and is supposed to be very flexible, and we take only what fits into our sense of reasoning.
+
+[01:19:27] Art Bell:  
+Uh-huh.
+
+[01:19:27] Wendy Lockwood:  
+And in the beginning, when we first start to learn things, like now, a lot of people out there are beginning to learn this. No, they can't. They can't believe it, and I didn't either when I first heard about it. We can't believe anything until we learn more about it. We can't make any sense out of anything until we learn more about it.
 
 [01:19:46] Art Bell:  
 That's absolutely correct.

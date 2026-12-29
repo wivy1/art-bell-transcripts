@@ -2400,7 +2400,13 @@ Yeah, sure.
 Until I felt two hands go down on my ankles, lift me solidly off the couch, and hurl me towards the window.
 
 [02:34:24] Art Bell:  
-What? Uh-huh. It picked you up by the ankles and threw you toward the window.
+What?
+
+[02:34:25] Caller 18:  
+Uh-huh.
+
+[02:34:26] Art Bell:  
+It picked you up by the ankles and threw you toward the window?
 
 [02:34:29] Caller 18:  
 Yeah. I came full awake. I yelled, "Lord, help now!" and I hit the floor.

@@ -1037,10 +1037,10 @@ Dark Matter Network News. This is Amy Martin. For the first time in history, ast
 Sally Vander Veer is here. She is president of Medicine Man, one of the largest, most successful marijuana cultivation dispensaries in Colorado, where it's 99.9% legal. And of course, that little tiny percentage I left out was because of the Feds. She runs it with her family. It's an amazing time to be alive in America to see this happen for me. Anyway, I did want to say something and get a reaction to it. My parents. No, and I don't think I've ever said this before. My parents were in the Marines. My dad was a retired Marine colonel. My mom was a retired, by virtue of me, she got pregnant with me, retired drill instructor. That's right, a DI at Camp Lejeune in North Carolina, and so you can, as you can imagine, both my parents were strong-minded, strict disciplinarians, and drinkers. Both my parents were pretty regular drinkers and pretty regular fighters. That's what alcohol does. I don't drink. In fact, they called my parents the Battling Bells. So I learned early on to hate. Actually, I hate alcohol. Don't get me wrong. A few summers, hot summer day, I may grab a beer. If I have two beers a year, that's a lot of alcohol for me. I don't. I just don't drink. And it's because of my childhood and you know what I went through with mom and dad. That effect is minus for the most part or zero as far as I can see with marijuana. What do you think, Sally?
 
 [01:19:27] Sally Vander Veer:  
-Well, I think you're right. As a parent, I would never want to be intoxicated in any way. Anything that would take away from being present with my children, being available for them, being able to react if I needed to. So I would certainly not advocate for you know getting high with your parents with your kids in the room. But certainly compared to alcohol, it's a much safer bet.
+Well, I think you're right. As a parent, I would never want to be intoxicated in any way. Anything that would take away from being present with my children, being available for them, being able to react if I needed to. So I would certainly not advocate for you know getting high with your parent- with your- with your kids in the room. But certainly compared to alcohol, it's a much safer bet. And, you know, when the kids go to bed-
 
 [01:19:55] Art Bell:  
-And you know something about alcohol that puts them in a fighting mood, Sally.
+Something about alcohol that puts them in a fighting mood, Sally.
 
 [01:19:59] Sally Vander Veer:  
 Yeah. No, I see it all the time.

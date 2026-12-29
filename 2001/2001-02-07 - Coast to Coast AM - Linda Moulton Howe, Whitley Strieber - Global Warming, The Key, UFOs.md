@@ -1103,7 +1103,13 @@ Whitley, what do you think? While we're on the subject, take a stab at IT, or Gi
 Well, my wife Anne is the news editor of our website, and she got onto it immediately as soon as it came out. It went into the patent office record, searched patents and so on and so forth. And she said this: either he has developed a way of overcoming gravity using momentum, because that's what he knows or he understands, or it's really not a big deal. Let's hope the first is the correct answer.
 
 [01:52:27] Art Bell:  
-Well, according to the quotes from these folks that have seen it, it is a big deal. I mean, you just can't imagine these people saying the kinds of things they'd say without it really being a big deal. And that's what keeps me hot on it, I guess. I don't know.
+Well, according to the quotes from these hotsy-totsy folks that have seen it, it is a big deal. I mean, you just can't imagine these people saying the kinds of things they'd say
+
+[01:52:38] Whitley Strieber:  
+No, you can't.
+
+[01:52:39] Art Bell:  
+without it really being a big deal. And that's what keeps me hot on it, I guess. I don't know.
 
 [01:52:45] Whitley Strieber:  
 Well, I sure hope it's a big deal. I think I know some people who are going to find out for certain what it is sooner or later. And if they do, I'll publish it. So far, though, I haven't got anything definite. But as I say, there are people who, in the, I'll be enough in the futurist community who are inevitably going to find out the truth.

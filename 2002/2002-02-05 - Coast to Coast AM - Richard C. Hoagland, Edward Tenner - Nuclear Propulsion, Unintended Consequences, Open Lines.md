@@ -958,7 +958,7 @@ This is Rick in San Diego.
 Yes, Rick.
 
 [01:10:02] Caller 1 (Rick):  
-Two things. One is on technology. Some people have a natural gift. I am like you into ham radio and computers and you know the highly technical life. And just about anything and everything I use works beautifully. And if somebody should come along that has a problem, all I need to do but lay hands upon it, and it works for me just fine.
+Two things. One is on technology. Some people have a natural gift. I am like you into ham radio and computers and you know the highly technical life. And just about anything and everything I use works beautifully. And if somebody should come along that has a problem, all I need to do but lay hands upon it, and it works for me just fine. It's amazing.
 
 [01:10:33] Art Bell:  
 What do you mean by lay hands on it? You mean, does I put your hands on the cabinet?
@@ -1547,7 +1547,7 @@ I would love to have dueling Arts just for five minutes.
 The thoughts that could occur to me on that,
 
 [01:36:17] Caller 8 (Damien):  
-Or anyway, I thought I would just call and suggest that to you before I, you know, haggle Phil to get in to come on.
+Or anyway, I thought I would just call and suggest that to you before I, you know, haggle Phil to get him to come on the show.
 
 [01:36:26] Art Bell:  
 Now, you know, it would be disconcerting for me because Phil does me too well.
@@ -1589,10 +1589,10 @@ Well, who else would think different than you know this guy stuck in La La Land 
 Maybe, maybe, and maybe not. You just never know about people. There, he talked about fellow in India. That's a true story, sir. Maybe, maybe there are people like that. I don't expect millions of them in April, but pretty weird stuff.
 
 [01:38:03] Caller 9:  
-Oh well, yeah. I don't know. I'm calling out of Washington. It's just kind of weird that you know everybody says oh Bigfoot's here and da da da da and just stuff like that and I don't know. I'm not really-
+Oh well, yeah. I don't know. I'm calling out of Washington. It's just kind of weird that you know everybody says oh Bigfoot's here and da da da da and just stuff like that and I don't know. I'm not really a belie-
 
 [01:38:14] Art Bell:  
-How do you know Bigfoot is not there?
+Well, how do you know Bigfoot is not there?
 
 [01:38:18] Caller 9:  
 I've never seen him.
@@ -2281,7 +2281,7 @@ Yes. Sort of odd things.
 Yes.
 
 [02:07:22] Caller 18 (Darren):  
-Well, I think the human body may work on the same principles. Our nerve tissue, our brain tissue that are psychically active may have control over that same force created by us.
+Well, I think the human body may work on the same principles. Our nerve tissue, our brain tissue. People that are psychically active may have control over that same force created by us.
 
 [02:07:39] Art Bell:  
 Well, that's not a bad theory, actually.

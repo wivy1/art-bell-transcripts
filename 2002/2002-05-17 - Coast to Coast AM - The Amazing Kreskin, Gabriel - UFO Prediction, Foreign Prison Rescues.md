@@ -1739,7 +1739,13 @@ Oh, really?
 I mean, I'm Italian by descent, but I'm real dark and I grow a very thick beard, so I can pass. It's your ability to assimilate into other cultures, and Americans don't like to assimilate. We don't like to assimilate into other cultures. We like to have other cultures assimilate into ours.
 
 [01:37:55] Art Bell:  
-Yeah, that's our ego, all right. That's true.
+Yeah, that's our ego, all right.
+
+[01:37:57] Gabriel:  
+Mm-hmm.
+
+[01:37:57] Art Bell:  
+That's true.
 
 [01:37:58] Gabriel:  
 And you have to be in this job involves ego, and it involves the void of ego. You have to know when to shut it off.

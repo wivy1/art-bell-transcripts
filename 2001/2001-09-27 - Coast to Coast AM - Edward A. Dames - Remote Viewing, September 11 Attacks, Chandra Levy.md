@@ -458,10 +458,10 @@ No, I wasn't.
 Well, someone had called and they had spoken. They didn't know how God could do this to-
 
 [00:29:50] Art Bell:  
-Yeah, we did have that talk. Yes. Right.
+Yeah, we did have that talk. Yes.
 
 [00:29:51] Caller 7:  
-Well, it says in the Book of Revelations, in chapter 18, okay, that the king the kings of the earth who had
+Right. Well, it says in the Book of Revelations, in chapter 18, okay, that the king the kings of the earth who had
 
 [00:29:59] Art Bell:  
 Don't, don't read, don't.
@@ -2152,11 +2152,23 @@ Yes.
 [02:33:44] Caller 27 (Dietrich):  
 Place a wager on, and one thing I was wondering is if memory serves me correctly, he discussed the use of a nuclear device in an aggressive act in Pakistan or at least that area of the world.
 
+[02:33:56] Art Bell:  
+Korea.
+
 [02:33:56] Edward A. Dames:  
-On the Korean Peninsula.
+On, on the Korean Peninsula.
 
 [02:33:58] Caller 27 (Dietrich):  
-That's on the Korean one. Yeah. Yes. Okay. I just wanted to make sure that because I thought it was Pakistan for some reason.
+That's on the Korean one?
+
+[02:33:59] Art Bell:  
+Yeah.
+
+[02:33:59] Edward A. Dames:  
+Yes.
+
+[02:34:00] Caller 27 (Dietrich):  
+Okay. I just wanted to make sure that because I thought it was Pakistan for some reason.
 
 [02:34:03] Art Bell:  
 No, Korea.

@@ -2033,10 +2033,10 @@ It's a good practical application, though.
 And another one: you get bills in the mail before you open up. What do you see or intuit the amount to be? All different ways. You can do it every day. You can do it. The phone rings. Intuit who's on the other end.
 
 [02:04:00] Art Bell:  
-Who is it? Oh, I see. So sort of a game.
+Who is it? Oh, I see. So sort of-
 
-[02:04:03] James Van Praagh:  
-Make it a game.
+[02:04:00] James Van Praagh:  
+A game. Make it a game.
 
 [02:04:04] Art Bell:  
 Make it a game for next events in life.
@@ -2507,10 +2507,22 @@ How do we keep getting stuck with so many Saddam Husseins and their rape rooms a
 I think that there is a- I wish I could say that the answer, but I would like to go back is to there's a predefined plan somewhere. I just think man is free will, and I wish they would learn their lessons. But maybe that is a lesson. Maybe you know, people ask about 9/11. I say it was a horrible thing, but let's step back and look at it in one way. Look at it this way. Maybe those souls chose to come back and martyr themselves in order for us all on this earth to realize that we're one big community. Because before then, we had no idea about as much as Afghanistan or about the parts of the world. We really didn't. Maybe this was a way for us to be aware of our brothers and sisters in the other parts of the world. Who knows? It's an awareness.
 
 [02:23:59] Art Bell:  
-Wildcard line, you're on the air with James Van Praagh. Hello. Hello. Yes. Hello.
+Wildcard line, you're on the air with James Van Praagh. Hello.
 
-[02:24:05] Caller 6:  
-Yes, I have a quick question. Yes. I wonder if James has ever heard of a situation like I encountered. I was about 22 years old. I'm 56 right now, and I was laying in my uncle's bed. He had deceased about four or five months earlier, and I, with deep emotion, I said, "You know, uncle, I miss you very, very much." And I had tears in my eyes at night, dark room, and I said, "I would do anything to have you back again. I love you very much." And I was falling asleep suddenly, and the room lit up, and I heard the sound of what sounded like chimes, like this, and I was terrified. It was like the sun came into the room, and even with my eyes closed, the light blinded my eyes. And when I opened up my eye for a second, and a piece of paper floated in the air. And I wonder if you could tell me if you've ever heard of anything like that before.
+[02:24:01] Caller 6:  
+Hello.
+
+[02:24:01] Art Bell:  
+Yes. Hello.
+
+[02:24:02] Caller 6:  
+Yes, I have a quick question.
+
+[02:24:06] Art Bell:  
+Yes.
+
+[02:24:06] Caller 6:  
+I wonder if James has ever heard of a situation like I encountered. I was about 22 years old. I'm 56 right now, and I was laying in my uncle's bed. He had deceased about four or five months earlier, and I, with deep emotion, I said, "You know, uncle, I miss you very, very much." And I had tears in my eyes at night, dark room, and I said, "I would do anything to have you back again. I love you very much." And I was falling asleep suddenly, and the room lit up, and I heard the sound of what sounded like chimes, like this, and I was terrified. It was like the sun came into the room, and even with my eyes closed, the light blinded my eyes. And when I opened up my eye for a second, and a piece of paper floated in the air. And I wonder if you could tell me if you've ever heard of anything like that before.
 
 [02:25:03] James Van Praagh:  
 Yes, I have, and there are two different things going on here. First of all, who's to say how many different levels of consciousness there are, and that we fall into the different levels as we're falling to sleep. And as I said earlier, we're leaving the body, so you're, you know, you're meeting into that spiritual world, and the two worlds in a way kind of meet as we go into those other levels. We go, we're sleeping, we're trance. We're going through like a trance state. So I do believe that, and I've seen it myself. I've seen spirits there, and many people have reported that to me as well. As far as materialization, that happens as well, rare but it does happen. Where spirits can actually materialize something in the room, whether it's a piece of paper, whether it's a flower, whether it's some kind of an object, I've seen it happen. I've experienced it myself.

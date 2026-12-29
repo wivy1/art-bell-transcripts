@@ -113,7 +113,19 @@ No. No. No. Hold on. Pensacola,
 Mississippi.
 
 [00:31:27] Art Bell:  
-Okay. All right. Thank you very much. And people can reference it and try and find it from that. There's so much breaking news that it's difficult to separate the wheat from the chaff. But most of the stories that I've read you that seem so frightening, are from really solid sources, a CNN, Associated Press, you know, the top news dispensing agencies about. And so they're not hard to check up on. It's just that if you collect them, if you put them together, and you listen to people like this last caller, and you don't think something is going on, then you're just you have your head. Well, let's be kind. In the sand, at least. Wildcard line, you're on the air. Hello. Hello. Yes, yes, that's me.
+Okay. All right. Thank you very much. And people can reference it and try and find it from that. There's so much breaking news that it's difficult to separate the wheat from the chaff. But most of the stories that I've read you that seem so frightening, are from really solid sources, a CNN, Associated Press, you know, the top news dispensing agencies about. And so they're not hard to check up on. It's just that if you collect them, if you put them together, and you listen to people like this last caller, and you don't think something is going on, then you're just you have your head. Well, let's be kind. In the sand, at least. Wildcard line, you're on the air. Hello. Hello.
+
+[00:32:17] Caller 2 (Lynn):  
+Art?
+
+[00:32:17] Art Bell:  
+Yes.
+
+[00:32:18] Caller 2 (Lynn):  
+Art?
+
+[00:32:18] Art Bell:  
+Yes, that's me.
 
 [00:32:19] Caller 2 (Lynn):  
 Hi.
@@ -1511,7 +1523,13 @@ So we can take that after the break.
 They're still made up of letters, though, right?
 
 [02:27:18] Michael Heiser:  
-Correct. Okay. But they're not sequential in this case.
+Correct.
+
+[02:27:19] Art Bell:  
+Okay.
+
+[02:27:19] Michael Heiser:  
+Correct. But they're not sequential in this case.
 
 [02:27:21] Art Bell:  
 All right. We'll be right back.

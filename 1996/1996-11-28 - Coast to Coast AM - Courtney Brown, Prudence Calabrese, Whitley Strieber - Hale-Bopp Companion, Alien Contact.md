@@ -2008,13 +2008,25 @@ It can't. No, no, no. It can't slip through the cracks because even if it amount
 All right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell. Good evening.
 
 [03:02:58] Caller 13 (David):  
-Hello, Art. Hi. This is David from Franklin, Tennessee.
+Hello, Art.
+
+[03:02:59] Art Bell:  
+Hi.
+
+[03:02:59] Caller 13 (David):  
+This is David from Franklin, Tennessee.
 
 [03:03:01] Art Bell:  
 Hi, David.
 
 [03:03:01] Caller 13 (David):  
-And it is good talking to you. Great. I have so much to say. Well, first of all, you know, I completely understand what Whitley just said because I mean, even on my level, at where I work, people think I'm a nut. For for yeah,
+And Whitley, it's good talking to you.
+
+[03:03:06] Whitley Strieber:  
+Great.
+
+[03:03:06] Caller 13 (David):  
+I have so much to say. Well, first of all, you know, I completely understand what Whitley just said because I mean, even on my level, at where I work, people think I'm a nut. For for yeah,
 
 [03:03:18] Whitley Strieber:  
 Well, I'm used to that.

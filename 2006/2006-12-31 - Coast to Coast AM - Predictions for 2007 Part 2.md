@@ -1803,7 +1803,7 @@ Yes. Okay, my prediction is, or you can call it prediction, you can call it prem
 You know, I can almost feel that coming. If they decide to put more troops in Iraq, and I think that's what they're going to do.
 
 [02:02:34] Caller 45 (Bob):  
-It's going to be more nade art. I do believe, you know, that I think North Korea. I think that guy, even though if he doesn't attack the U.S., he's going to draw the U.S. into a confrontation by sending a missile over to either Japan or South Korea. He can do this. So,
+It's going to be even more than that, Art. I do believe, you know, that I think North Korea. I think that guy, even though if he doesn't attack the U.S., he's going to draw the U.S. into a confrontation by sending a missile over to either Japan or South Korea. He can do this. So,
 
 [02:02:52] Art Bell:  
 Well, I hate to say this, but I think that

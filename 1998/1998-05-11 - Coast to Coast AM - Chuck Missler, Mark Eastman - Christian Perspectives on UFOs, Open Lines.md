@@ -1156,7 +1156,13 @@ Well, we were talking again before you arrived, Chuck, with Dr. Eastman about ge
 And by the way, Art, we cover that in detail in the book, in chapter 5. That's something we can get into tonight as we go on.
 
 [01:21:07] Art Bell:  
-All right. So. All right, gentlemen. Very good. Hold it right where you are. We're going to break, and you've got a good long oh, I don't know, 10 minute or so break here. My guests are Chuck Missler and Doctor Mark Eastman, and we're talking. We're talking about the really the unthinkable for Christians. Many Christians, anyway, and that is the presence of others. Here once again is Loreena McKennitt. If I'm lucky, and I manage to get across town in Vancouver fast enough, this next coming Sunday, I'm going to be seeing her on stage. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
+All right.
+
+[01:21:08] Mark Eastman:  
+So.
+
+[01:21:08] Art Bell:  
+All right, gentlemen. Very good. Hold it right where you are. We're going to break, and you've got a good long oh, I don't know, 10 minute or so break here. My guests are Chuck Missler and Doctor Mark Eastman, and we're talking. We're talking about the really the unthinkable for Christians. Many Christians, anyway, and that is the presence of others. Here once again is Loreena McKennitt. If I'm lucky, and I manage to get across town in Vancouver fast enough, this next coming Sunday, I'm going to be seeing her on stage. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:24:15] Art Bell:  
 Chuck Missler and Dr. Mark Eastman are my guests, and they're talking about UFOs from the Christian perspective. But so far, with the exception of the creation part of the argument, they sound just like most other ufologists with a twist. We'll see.
@@ -1534,10 +1540,10 @@ So this issue, where did Cain get his wife? Is a common topic of interest. But t
 So the two of you then believe that we are being deceived, that there is a grand deception by those who are manipulating us. Is that correct?
 
 [02:01:42] Chuck Missler:  
-By these aliens,
+By, by these aliens, yes.
 
-[02:01:44] Art Bell:  
-Yes. And the purpose of that deception?
+[02:01:45] Art Bell:  
+And the purpose of that deception?
 
 [02:01:48] Chuck Missler:  
 Well, that gets into a whole. I think the fundamental purpose of that deception is to thwart the plan of God, and that opens a whole other issue in terms of what is God's plan, and that's a biblical issue. But I think the fact that these beings appear to present themselves as something they're not, that they're from Pleiades or wherever, is all a facade.

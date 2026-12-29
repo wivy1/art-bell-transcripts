@@ -61,7 +61,13 @@ That's correct.
 Yeah. So the Skycar does take off vertically. Would this realistically be something that could be - You know, I say in a person's driveway. I'm sure there'd be a lot of downward thrust, so you'd have to have maybe a special room, or not, or could you just have it in your driveway?
 
 [00:08:04] Paul Moller:  
-You could have it in your driveway. It does create a fair amount of wind, but as long as you're not operating in a sandy world, you can land it on - We fly them often and land them on the lawn or concrete or asphalt, without any problems.
+You could have it in your driveway. It does create a fair amount of wind, but as long as you're not operating in a sandy world, you can land it on - We fly them often and land them on the lawn or concrete or asphalt -
+
+[00:08:17] Art Bell:  
+Really?
+
+[00:08:18] Paul Moller:  
+Without any problems.
 
 [00:08:19] Art Bell:  
 Really? Really?

@@ -234,7 +234,7 @@ I think that's true. Japan as well, I think. By the way, since you mentioned it,
 I guess I'm sort of a mugwump on this one, with my mug on one side of the fence and my wump on the other. It seems to me it'll probably be locally- There will be local breakdowns, but the whole system, I imagine, will flow around it. I mean, that's my expectation. So it's one of those problems where people are highly motivated to solve it. So if they can't solve this, I don't know. What are they going to do in Kosovo?
 
 [00:40:26] Art Bell:  
-Oh, don't get me started. Absolutely right. I too think that a lot of the warnings that have gone out and a lot of the scare stuff really has motivated a lot of people to action. But still, there may be lurking out there, Terence, hundreds of thousands of embedded chips in power companies around the country, and it's going to be sort of interesting to see what happens. And if we were to lose power on a major portion of the grid for even some fairly serious amount of time, how long civilization as we know it would hang together? You wonder about that? Ever wonder about that?
+Oh, don't get me started. Yeah, you're absolutely right. I too think that a lot of the warnings that have gone out and a lot of the scare stuff really has motivated a lot of people to action. But still, there may be lurking out there, Terence, hundreds of thousands of embedded chips in power companies around the country, and it's going to be sort of interesting to see what happens. And if we were to lose power on a major portion of the grid for even some fairly serious amount of time, how long civilization as we know it would hang together? You wonder about that? Ever wonder about that?
 
 [00:41:10] Terence McKenna:  
 Well, I wonder about it from the confines of a tropical island with mild winters. Yeah, you'll have our sympathy, Art. Maybe you should think of a Hawaiian vacation at the end of the year.
@@ -273,7 +273,13 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 Oh my, how we depend on our civilization. We've been going through gigantic power spikes and drops here. It's been amazing. We're just now coming back onto commercial power. My guest is Terence McKenna. He's a guy who'd know what it's like. He'd know what it's like to be without commercial power, because I don't think he has any. For a long time, the only way he could get out by phone was some sort of radio phone, internet phone, and that's probably what I'm talking to him on right now. He's a very, very interesting guy. Terence is fascinating. I've got a lot of questions for him. He'll be back in a moment. Coast to Coast AM back on commercial power and trying to get the computers back up. Oh my, how we depend on technology! Once again, Terence McKenna. Terence, you know, I talk. In fact, I'm going to be talking to one next week. Another brilliant theoretical physicist. I talk frequently with Dr. Michio Kaku, and it is his view that the odds of our making it through to the other side of the discovery and dealing with element 92 that our odds are very, very teeny weeny indeed. In other words, when any civilization - and there must be many out there - discover element 92, inevitably, almost inevitably, they end up destroying themselves. Any thoughts on that? You think we'll make it through?
 
 [00:48:29] Terence McKenna:  
-Well, I think it's remarkable that we've had atomic weapons for over 50 years now, and they were only used very shortly, within weeks, after their perfection, and after that, somehow, in all the wars, revolutions, and posturing that's gone on, we've never resorted to the nuclear option. So I would argue that maybe the discovery of the transuranium elements and their properties had a marvelously sobering effect on carnivorous monkeys like ourselves. But I can usually find a silver lining, Art.
+Well, I think it's remarkable that we've had atomic weapons for over 50 years now, and they were only used very shortly, within weeks, after their perfection, and after that, somehow, in all the wars, revolutions, and posturing that's gone on, we've never resorted to the nuclear option.
+
+[00:48:53] Art Bell:  
+That's right.
+
+[00:48:55] Terence McKenna:  
+So I would argue that maybe the discovery of the transuranium elements and their properties had a marvelously sobering effect on carnivorous monkeys like ourselves. But I can usually find a silver lining, Art.
 
 [00:49:12] Art Bell:  
 Good. Then you may want to find one in the fact that seven Russian warships are now headed to meet up with and/or in their words, observe what we are doing with regard to the bombing of the Serbs.
@@ -510,7 +516,7 @@ Yes. Well, so are we to turn ourselves into hamburger, or shall we have a gentle
 Well, do you think you would be invited to speak at the Vatican about that?
 
 [01:20:26] Terence McKenna:  
-No, probably not. My Polish is pretty rusty.
+No, probably not. My Polish is pretty rusty, Art.
 
 [01:20:30] Art Bell:  
 There are a few things that stand in the way of that reality. I suppose an intelligence might conclude, well, the wars do seem to be serving some purpose in limiting the numbers.
@@ -906,10 +912,10 @@ On a cell phone. How did you know?
 Just a guess.
 
 [01:51:47] Caller 4:  
-Well, the question that I had was in regards to marijuana use, and I don't know if that's one of the topics that he was talking-
+Well, the question that I had was in regards to marijuana use, and I don't know if that's one of the topics that he was talking about.
 
 [01:51:59] Art Bell:  
-Absolutely, go ahead.
+Absolutely, go right ahead.
 
 [01:52:00] Caller 4:  
 Okay, because I heard the other guy talking about DMT, and I'm not really, really, really sure about, you know, exactly what that is. What exactly is DMT? Did I miss something?

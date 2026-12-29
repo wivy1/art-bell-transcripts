@@ -1481,13 +1481,25 @@ He's right.
 That's why we are launching an initiative to explore the use of nuclear propulsion. One of the major obstacles of deep space travel, O'Keefe said, is finding fast and efficient ways to get around, to get to anywhere. Today's spacecraft travel at speeds only slightly faster than John Glenn's Friendship 7 did 40 years ago, NASA has explored the use of solar sails and ion engines as alternatives to conventional fuels, but their uses are limited and restrict us to very close-in objectives.
 
 [01:42:57] Art Bell:  
-How close in? May I ask you a question? If we had a nuclear engine in space, what could we achieve?
+Richard -
+
+[01:42:57] Richard C. Hoagland:  
+Now, how close in does he -
+
+[01:42:58] Art Bell:  
+May I ask you a question? If we had a nuclear engine in space, what could we achieve?
 
 [01:43:05] Richard C. Hoagland:  
-Anything. Remember, as Heinlein said, once you're in orbit, you're halfway to any.
+Anything. Remember, as Heinlein said, once you're in orbit, you're halfway to anywhere.
 
-[01:43:09] Art Bell:  
-Yeah, absolutely so. But we had nuclear propulsion system in space. Give me the real lowdown. We know what the speed of light is. What? How fast could we go?
+[01:43:10] Art Bell:  
+Yeah, absolutely so. But I -
+
+[01:43:11] Richard C. Hoagland:  
+We had a nuclear propulsion system in space!
+
+[01:43:12] Art Bell:  
+Give me the - give me the real lowdown. We know what the speed of light is. What? How fast could we go?
 
 [01:43:19] Richard C. Hoagland:  
 Ultimately, up to the speed of light. Depends on what kind of nuclear propulsion you're talking about.

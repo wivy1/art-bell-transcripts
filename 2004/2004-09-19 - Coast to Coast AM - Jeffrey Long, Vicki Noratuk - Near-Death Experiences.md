@@ -371,7 +371,13 @@ Right.
 Why would you bother to modulate that much carrier to ionize the ionosphere?
 
 [00:32:25] Art Bell:  
-All right. Let me tell you what I do know, and maybe you can take it from there. But what the people have told me about HAARP is that they're not those tones that you're hearing are kind of irrelevant. When they take tones and beat one tone against the other, then they get a differential tone, which may be something they otherwise could not achieve with all of this power. And in other words, it's a sum and a difference.
+All right. Let me tell you what I do know, and maybe you can take it from there. But what the pe-
+
+[00:32:30] Caller 8 (Kevin):  
+Okay.
+
+[00:32:31] Art Bell:  
+But what the people have told me about HAARP is that they're not those tones that you're hearing are kind of irrelevant. When they take tones and beat one tone against the other, then they get a differential tone, which may be something they otherwise could not achieve with all of this power. And in other words, it's a sum and a difference.
 
 [00:32:54] Caller 8 (Kevin):  
 It sounds to me like what they're trying to do is jam modems that are being used to guide incoming missiles.
@@ -554,7 +560,13 @@ And there's a chemtrail in the sky.
 Now, how do you differentiate it from a contrail?
 
 [00:38:11] Caller 10 (Jeanette):  
-Well, a contrail disappears almost immediately behind the aircraft that makes it, but a chemtrail stays in the sky for a long time and then starts to spread and get diffused.
+Well, a contrail disappears almost immediately behind the aircraft that makes it,
+
+[00:38:16] Art Bell:  
+Mm-hmm.
+
+[00:38:17] Caller 10 (Jeanette):  
+but a chemtrail stays in the sky for a long time and then starts to spread and get diffused.
 
 [00:38:25] Art Bell:  
 But you were watching a movie that may well have been edited, and you know who knows when on time wise with the movie. Nevertheless, you saw it.

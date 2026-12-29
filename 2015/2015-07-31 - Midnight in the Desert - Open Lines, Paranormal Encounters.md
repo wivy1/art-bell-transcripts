@@ -1968,7 +1968,19 @@ Oh yeah, I've heard of. I've only read about it on Wikipedia. It's sort of funny
 All right. Well, listen. When you're ready to spill your guts completely, you call me.
 
 [01:41:24] Caller 17 (John):  
-See, here's the thing: is Edward Snowden can't come back to this country ever again, and I'm worried that if I say what I know, I'll be in the same boat. So. Yeah. Anyway, hey, Art, it is really great to have you back. Thank you for coming back, and I love your show.
+See, here's the thing: is Edward Snowden can't come back to this country ever again, and I'm worried that if I say what I know, I'll be in the same boat. So-
+
+[01:41:33] Art Bell:  
+Yeah.
+
+[01:41:35] Caller 17 (John):  
+Anyway, hey, Art, it is really great to have you back.
+
+[01:41:38] Art Bell:  
+Thank you.
+
+[01:41:38] Caller 17 (John):  
+Thanks for coming back, and I love your show.
 
 [01:41:40] Art Bell:  
 Thank you for calling, and next time, spill your guts. Let's see. North Carolina. I think you're on the air. Hello.
@@ -2119,7 +2131,13 @@ You know, I've actually commented to myself about dreams like that occasionally.
 Mhm.
 
 [01:49:43] Art Bell:  
-Even while you're in the dream, I hear you. Yes. Yeah.
+Even while you're in the dream. I hear you.
+
+[01:49:45] Caller 19:  
+Yes.
+
+[01:49:45] Art Bell:  
+Yeah.
 
 [01:49:46] Caller 19:  
 While I was in the dream. So, but then I realized he's walking towards the payphone, which is facing me, and he's got his back to me, and I suddenly realize, "Wait a minute! If I pay attention right now, real close, I can probably tell."
@@ -2212,10 +2230,22 @@ Hey, I have one really quick comment.
 Yes, yes.
 
 [01:53:21] Caller 20 (James):  
-You're in stereo now, and it sounds absolutely wonderful. Have you thought about panning your voice over to one channel and then your guest over to the other?
+You're in stereo now, and it sounds absolutely wonderful. Have you thought about panning your voice over to one channel and then-
+
+[01:53:28] Art Bell:  
+I- I thought of it.
+
+[01:53:29] Caller 20 (James):  
+Your guest over to the other?
 
 [01:53:30] Art Bell:  
-Yeah, I've thought of it. Yeah.
+Yeah, I've thought of it.
+
+[01:53:30] Caller 20 (James):  
+And then we can kind of listen-
+
+[01:53:31] Art Bell:  
+I've-
 
 [01:53:32] Caller 20 (James):  
 Kind of round table style.
@@ -3013,7 +3043,13 @@ I came across partial documents which contained what appeared to be evidence of 
 The U.S. government's using High-frequency Active Auroral Research Program (HAARP) to cause the devastating drought on the west coast so they can bankrupt and buy out the organic farms to keep prices high. I have to go right now. Goodbye. Have a great show.
 
 [02:32:49] Art Bell:  
-Wow. Well, I'm going to say that's unusual, and we might hear from him again. Or we might never hear from him again. No idea who that was. Just called himself Classified, Classified. And I hope we hear from him again. Frankly, very quickly. I think it's Matthew. Hello. Hi. We've got very small time, Matthew. So you've got to get it out quick.
+Wow. Well, I'm going to say that's unusual, and we might hear from him again. Or we might never hear from him again. No idea who that was. Just called himself Classified, Classified. And I hope we hear from him again. Frankly, very quickly. I think it's Matthew. Hello.
+
+[02:33:18] Caller 28 (Matthew):  
+Yes, sir.
+
+[02:33:18] Art Bell:  
+Hi. We've got very small time, Matthew. So you've got to get it out quick.
 
 [02:33:23] Caller 28 (Matthew):  
 Yes, sir. I want to give a shout out to Haunted Skeptic and to Bradley if he's listening. But I called because your out-of-body experience that you described when you had the call- the guest on the other day.

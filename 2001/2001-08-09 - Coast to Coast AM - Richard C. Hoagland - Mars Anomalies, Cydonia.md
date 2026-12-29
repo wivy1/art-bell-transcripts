@@ -3164,7 +3164,7 @@ All right, hold on, Richard. We're at the bottom of the hour. My guest is Richar
 Call Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:21:25] Art Bell:  
-Well, you've got to admit what Richard has said tonight makes sense. I suppose now the next step is to get all of this peer reviewed. And should it come true, should all of this begin to bear fruit, then I guess we know where the manned mission at Mars would go. There'd be no choice about it. It would go where the water is. Gonna love the double one. That's really cool. Once again, back to Richard C. Hoagland. Richard, you're back on.
+Well, you've got to admit what Richard has said tonight makes sense. I suppose now the next step is to get all of this peer reviewed. And should it come true, should all of this begin to bear fruit, then I guess we know where the manned mission at Mars would go. There'd be no choice about it. It would go where the water is. You gotta love the double one. That's really cool. Once again, back to Richard C. Hoagland. Richard, you're back on.
 
 [02:21:55] Richard C. Hoagland:  
 Ancient lightning on Mars.

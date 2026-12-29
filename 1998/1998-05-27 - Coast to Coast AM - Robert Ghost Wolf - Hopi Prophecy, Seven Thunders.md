@@ -2090,10 +2090,22 @@ Okay.
 These will give you a lot of basics. Okay. Or you can read Mother Earth News.
 
 [02:49:55] Caller 12 (Casey):  
-Mother Earth News. Okay. Well, I think we've covered everything I need to know at this point, and thank you once again. Thank you. Okay.
+Mother Earth News. Okay. Well, I think we've covered everything I need to know at this point.
+
+[02:50:00] Robert Ghost Wolf:  
+Thank you.
+
+[02:50:01] Caller 12 (Casey):  
+And thank you once again.
+
+[02:50:02] Art Bell:  
+Thank you.
+
+[02:50:03] Caller 12 (Casey):  
+Okay. Bye-bye.
 
 [02:50:03] Art Bell:  
-Take care. Bye. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+Take- take care. Bye. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [02:50:07] Caller 13:  
 Hey, good morning, Art. How are you doing?
@@ -2414,13 +2426,19 @@ Hi. This is Donna from Pomona, California.
 Hello, Donna.
 
 [03:04:13] Caller 18 (Donna):  
-Hi. This is the first time listening to your show, and I wish I would have heard about it a lot sooner.
+Hi. This is the first time listening to your show, and I wish I would have heard about it a lot, lot sooner.
 
 [03:04:20] Art Bell:  
-Well, we've been here a long time. Yeah.
+Well, we've been here a long time.
 
-[03:04:21] Caller 18 (Donna):  
-I was interested in a question for Ghost Wolf. Sure. About well, about a year ago, I started meditation. So I've done a lot of meditation and healing energy and all that. What I was wondering is is there a healing group in the area that is familiar with like Ghost Wolf prophecies and whatnot to help heal the planet?
+[03:04:23] Caller 18 (Donna):  
+Yeah. I was interested in a question with- for Ghost Wolf.
+
+[03:04:28] Art Bell:  
+Sure.
+
+[03:04:28] Caller 18 (Donna):  
+About- well, about a year ago, I started meditation. So I've done a lot of meditation and healing energy and all that. What I was wondering is is there a healing group in the area that is familiar with like Ghost Wolf prophecies and whatnot to help heal the planet?
 
 [03:04:46] Robert Ghost Wolf:  
 In your area?

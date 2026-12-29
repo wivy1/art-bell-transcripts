@@ -1448,7 +1448,19 @@ Sure.
 Was this on a ballistic trajectory, or was there any guidance? Was there specific guidance?
 
 [01:32:39] David Adair:  
-Oh, there's specific guidance. Oh yeah, yeah. There was a telemetry guidance system. Also, a soft impact and parachutes. Okay. It wasn't just coming in and smashing in.
+Oh, there's specific guidance. Oh yeah, yeah.
+
+[01:32:41] Art Bell:  
+Okay.
+
+[01:32:41] David Adair:  
+There was a telemetry guidance system. Also, it was soft impact, had parachutes.
+
+[01:32:46] Art Bell:  
+Okay.
+
+[01:32:47] David Adair:  
+It wasn't just coming in and smashing in.
 
 [01:32:49] Art Bell:  
 Oh, I see. All right. Okay.
@@ -1537,8 +1549,8 @@ And but big boy, those big heavy threads have tremendous load bearing. These thi
 [01:37:33] Art Bell:  
 So down 200 feet you go, and what's there?
 
-[01:37:35] David Adair:  
-Well, when we get down there, the hangar floor flushes out with a floor already down there, and when we do, it's a room. Man alive, is huge. It's a big arc-type ceiling, like a rainbow.
+[01:37:34] David Adair:  
+Right. Well, when we get down there, the hangar floor flushes out with a floor already down there, and when we do, it's a room. Man alive, is huge. It's a big arc-type ceiling, like a rainbow.
 
 [01:37:49] Art Bell:  
 Now I saw Independence Day.

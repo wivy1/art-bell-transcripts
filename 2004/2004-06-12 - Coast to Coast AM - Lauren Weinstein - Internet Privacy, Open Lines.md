@@ -154,7 +154,13 @@ So do I.
 I wonder if we're getting the truth at all. I'm originally from New Mexico, the state of New Mexico, and if you recall, in the 2000 election, Gore won New Mexico by 396 votes. Well, there were some accusations that at a very last moment, 600 votes appeared out of thin air.
 
 [00:29:55] Art Bell:  
-I do recall it was hotly contested in New Mexico. Yes.
+I do recall it was hotly contested in New Mexico.
+
+[00:29:58] Caller 3:  
+Right.
+
+[00:29:58] Art Bell:  
+Yes.
 
 [00:29:59] Caller 3:  
 And people have continued to work on it, and there was a CPA. I can give you her name if you want. If you'd rather not, I won't say it. But
@@ -388,10 +394,22 @@ Hi, Mark.
 Just south of Dayton.
 
 [00:38:18] Art Bell:  
-Okay, Mark, turn your radio off, please. Yeah. We'll wait. No, all the way off.
+Okay, Mark, turn your radio off, please.
+
+[00:38:20] Caller 7 (Mark):  
+Yeah.
+
+[00:38:21] Art Bell:  
+We'll wait.
+
+[00:38:21] Caller 7 (Mark):  
+Get that down for you.
+
+[00:38:22] Art Bell:  
+No, all the way off.
 
 [00:38:24] Caller 7 (Mark):  
-Yeah, that's all.
+Yeah, it's off.
 
 [00:38:24] Art Bell:  
 Good.

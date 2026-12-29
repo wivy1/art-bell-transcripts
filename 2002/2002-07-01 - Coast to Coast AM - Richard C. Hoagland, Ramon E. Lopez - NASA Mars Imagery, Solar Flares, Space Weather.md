@@ -605,7 +605,13 @@ Only that it was not the way science should proceed, and I said this was the red
 Richard, did you get the sense in the brief conversation about Brookings that while he disagreed with the concept and the conclusions of Brookings, was there behind that somewhere? But was there a "but" back there? But you know, we've been hamstrung by it?
 
 [00:40:17] Richard C. Hoagland:  
-Yes. And I also get that from my political sources. They say that is the main reason this is moving on a slow curve as opposed to a presidential announcement tomorrow. So we're doing the political dance.
+Yes.
+
+[00:40:18] Art Bell:  
+Huh.
+
+[00:40:19] Richard C. Hoagland:  
+And I also get that from my political sources. They say that is the main reason this is moving on a slow curve as opposed to a presidential announcement tomorrow. So we're doing the political dance.
 
 [00:40:29] Art Bell:  
 So folks, basically, Brookings saying that the American public, the world, would not be ready for evidence that there were ETs, or that we're ETs, or that you know the God that created is an ET or whatever. That's what Brookings said, and that's been for years and years and years the operable. I guess if what we just heard is true, the way they've been operating, not to tell us because we can't handle the info.

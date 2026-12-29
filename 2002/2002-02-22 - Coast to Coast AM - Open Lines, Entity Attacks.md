@@ -1264,22 +1264,28 @@ Well, my point was really that exorcisms are not just common to Christianity. In
 Absolutely, even the Hawaiians still use ti leaves and aspersed the person with seawater.
 
 [01:19:16] Art Bell:  
-So, there you are. So, you see, folks, you've really got to imagine that this is not just something that Christians contend with. This exorcism business is an infestation by generally, I was talking to a psychiatrist earlier. She actually might be a very interesting guest. She was an exorcist earlier this evening. I was speaking with her, and she said about three quarters of those things that are exorcised from people, you would have to consider unfriendly. Or if you want to put the evil label on them, you could do that. But about 75%. Now the other 25% are also very interesting, though they are not evil. They are affecting your life, your destiny. They are affecting the decisions you make and the things you do, even if they are not evil per se. East of the Rockies, you're on the air. Hello. Hello.
+So, there you are. So, you see, folks, you've really got to imagine that this is not just something that Christians contend with. This exorcism business is an infestation by generally, I was talking to a psychiatrist earlier. She actually might be a very interesting guest. She was an exorcist earlier this evening. I was speaking with her, and she said about three quarters of those things that are exorcised from people, you would have to consider unfriendly. Or if you want to put the evil label on them, you could do that. But about 75%. Now the other 25% are also very interesting, though they are not evil. They are affecting your life, your destiny. They are affecting the decisions you make and the things you do, even if they are not evil per se. East of the Rockies, you're on the air. Hello.
+
+[01:20:14] Caller 16 (Dennis):  
+Hello.
+
+[01:20:14] Art Bell:  
+Hello.
 
 [01:20:15] Caller 16 (Dennis):  
 Hello.
 
 [01:20:15] Art Bell:  
-Hello. Yes, sir.
+Yes, sir.
 
-[01:20:15] Caller 16 (Dennis):  
-Oh, the noise was on.
+[01:20:16] Caller 16 (Dennis):  
+Oh, didn't know I was on.
 
 [01:20:17] Art Bell:  
 You are. Turn your radio off, please.
 
 [01:20:18] Caller 16 (Dennis):  
-All right, will. On now.
+I will. On now.
 
 [01:20:20] Art Bell:  
 Turn your radio off, because we can't talk until you do. Thank you. How's that? Okay.
@@ -2311,7 +2317,13 @@ Hey, Art.
 Yes, hi.
 
 [01:57:33] Caller 24:  
-Yes. Yeah, I heard a couple of your callers earlier and how they defended themselves against the shadow people. How they relaxed the things away and got rid of their fear. Exactly. Yeah. May have gone one better. I at least had a different technique. Now, in my experience, I had the a couple of attacks on two consecutive nights. And honestly, to tell you the truth, at the time, I really didn't perceive them as attacks because of the way I accidentally defended myself. I just sort of remembered them as sort of half remembered, hazy dreams with that really unique feel to them. Yeah. Anyway, it started out with how some of the other story, other stories you've heard started. Basically, a weight started pressing down upon me.
+Yes. Yeah, I heard a couple of your callers earlier and how they defended themselves against the shadow people. How they relaxed the things away and got rid of their fear.
+
+[01:57:43] Art Bell:  
+Exactly.
+
+[01:57:44] Caller 24:  
+Yeah. I may have gone one better. I at least had a different technique. Now, in my experience, I had the a couple of attacks on two consecutive nights. And honestly, to tell you the truth, at the time, I really didn't perceive them as attacks because of the way I accidentally defended myself. I just sort of remembered them as sort of half remembered, hazy dreams with that really unique feel to them. Yeah. Anyway, it started out with how some of the other story, other stories you've heard started. Basically, a weight started pressing down upon me.
 
 [01:58:26] Art Bell:  
 Right.

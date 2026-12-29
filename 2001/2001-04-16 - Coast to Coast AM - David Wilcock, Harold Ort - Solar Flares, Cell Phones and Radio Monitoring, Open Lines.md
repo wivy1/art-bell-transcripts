@@ -4031,7 +4031,7 @@ That's sad news.
 I also remember Mandela dying and not being out of prison.
 
 [03:32:52] Art Bell:  
-Yeah, I know. I'm getting so many emails and faxes.
+Yeah, I know. I'm getting so many emails and faxes about the kind of thing you're talking about.
 
 [03:32:56] Caller 24:  
 Makes you wonder what this is all leading up to, doesn't it?

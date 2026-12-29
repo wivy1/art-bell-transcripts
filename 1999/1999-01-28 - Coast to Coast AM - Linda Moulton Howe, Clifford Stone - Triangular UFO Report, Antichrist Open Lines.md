@@ -541,10 +541,16 @@ Well, the philosophy itself does nothing. The philosophy only explains what happ
 I know, but it must cause them to change.
 
 [01:03:07] Caller 2:  
-So nobody can really blame me for what happens. You know, I'm only a messenger, but because I'm a messenger and it changes Christianity, they will tag on me. You know that I'm the Antichrist. I really have no desire to be an Antichrist or to you know destroy the religions and so on and so forth. But there's just no.
+So nobody can really blame me for what happens. You know, I'm only a messenger, but because I'm a messenger and it changes Christianity, they will tag on me. You know that I'm the Antichrist. I really have no desire to be an Antichrist or to you know destroy the religions and so on and so forth. But there's just no other way.
 
 [01:03:24] Art Bell:  
-You have no desire to do it, but in other words, this is your lot in life, like it or not.
+You have no desire to do it, but in other words, this-
+
+[01:03:27] Caller 2:  
+I- It's gotta be done.
+
+[01:03:27] Art Bell:  
+This is your lot in life, like it or not.
 
 [01:03:29] Caller 2:  
 Is what

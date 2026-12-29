@@ -926,13 +926,13 @@ Interesting.
 There you go.
 
 [01:44:38] Art Bell:  
-All right, to the lines we go. First-time caller line, you're on the air with Sean David Morton.
+All right, to the lines we go. First-time caller line, you're on the air with Sean David Morton. Hi.
 
-[01:44:42] Caller 2:  
-Hi.
+[01:44:43] Caller 2:  
+Hello.
 
 [01:44:43] Art Bell:  
-Hello. Hello.
+Hello.
 
 [01:44:44] Sean David Morton:  
 Hi.
@@ -1198,8 +1198,11 @@ All right, east of the Rockies, you're on the air with Sean David Morton. Hello.
 [02:06:54] Caller 8 (Mark):  
 Yes, good morning. This is Mark calling from Montreal.
 
+[02:06:57] Art Bell:  
+Hi, Mark.
+
 [02:06:57] Sean David Morton:  
-Hi, Mark. Hey, how are you doing in Montreal?
+Hey, how are you doing in Montreal?
 
 [02:06:59] Caller 8 (Mark):  
 I'm listening in on CIQC AM 600.

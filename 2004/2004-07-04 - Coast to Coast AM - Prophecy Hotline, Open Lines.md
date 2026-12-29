@@ -457,7 +457,13 @@ We are a little short on time, so right. Let's not review history, but rather lo
 There are targets here in America. They would be the Sears Tower, the St. Louis Arch. I have said it on other radio shows, including the Transamerica Tower. Just landmarks, good old American landmarks. Things that. But here's the thing, Art. They're along waterways and coastal areas, and the reason is is because those areas are not covered by the effectual, fervent prayer of righteous people. I'm not kidding you. That is what is saving America right now. In the Bible, America is totally destroyed. Satan hates America because of the light that we represented for years. I kid you not. And this is known by many people in government. You know, FBI agents and Sandia, people along that line, people that have been working for years to bring this to the attention of the American people. It is that effectual, fervent prayer of righteous people that is holding back the gun confiscation, the all-out attacks at sporting events and religious events. You were going to see all sorts of people, as the Canadian man was, go on the rampage because they've been programmed at various military bases and mind controlled, you know, we have the new
 
 [00:40:33] Art Bell:  
-Now. See, it sounds like you're starting to reach a little bit to my mind. I know these people go on these rampages, but you know, I've never seen one case where it's been proven they were programmed by anybody. You know, taken into a secret.
+Now. See, it sounds like you're starting to reach a little bit to my mind.
+
+[00:40:40] Caller 7 (Professor):  
+No, sir, this is all orchestrated.
+
+[00:40:41] Art Bell:  
+I know these people go on these rampages, but you know, I've never seen one case where it's been proven they were programmed by anybody. You know, taken into a secret.
 
 [00:40:48] Caller 7 (Professor):  
 Maybe you won't. Maybe the American people can. Maybe you can't, Art. You know, you but you can't say that that's impossible. You just cannot say that.

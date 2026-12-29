@@ -783,8 +783,8 @@ So, would you describe it as the energy of destruction and creation, or would th
 [01:15:58] John Lash:  
 You could say that it is a kind of it is both very destructive. Obviously, the potential for such a spike of energy it's as if you know the thing that we could perhaps compare it most to would be some massive solar flare.
 
-[01:16:15] Unknown Speaker 1:  
-Huh.
+[01:16:15] Art Bell:  
+Uh-huh.
 
 [01:16:16] John Lash:  
 Yeah. Imagine what that would do to life forms on Earth. I mean -
@@ -793,7 +793,13 @@ Yeah. Imagine what that would do to life forms on Earth. I mean -
 I can imagine.
 
 [01:16:20] John Lash:  
-It could totally fry everything. But at the same time, because these forces in the center of the galaxy also have a high potentiality to create life, as you observe, then they created. They brought forth this species, which is described exactly by the word anomaly. Our word anomaly. It's an anomalous species, and the species of Archons came to inhabit the solar system before the Earth evolved into the form in which it could support human life.
+Could totally fry everything.
+
+[01:16:22] Art Bell:  
+Yes.
+
+[01:16:22] John Lash:  
+But at the same time, because these forces in the center of the galaxy also have a high potentiality to create life, as you observe, then they created. They brought forth this species, which is described exactly by the word anomaly. Our word anomaly. It's an anomalous species, and the species of Archons came to inhabit the solar system before the Earth evolved into the form in which it could support human life.
 
 [01:16:53] Art Bell:  
 Right.
@@ -1471,7 +1477,13 @@ Right. It states in the Book of Enoch that there were watchers that came to Eart
 Okay, caller. The good angels. Slow up. Hold up. So you're saying this third that was cast down are probably the archons, is what you're saying, right?
 
 [02:18:56] Caller 1 (Francis):  
-No, the minions. These are the cherubim. The minions. They're not. They're not souls like you and I are. They're lower beings, but they are the beings of the fallen angels. Which, if you remember, when what's his name was taken up, Travis Walton?
+No, the minions. These are the cherubim. The minions. They're not. They're not souls like you and I are. They're lower beings, but they are the beings of the fallen angels. Which, if you remember,
+
+[02:19:13] Art Bell:  
+Okay.
+
+[02:19:13] Caller 1 (Francis):  
+when what's his name was taken up, Travis Walton?
 
 [02:19:18] Art Bell:  
 Yes.
@@ -1480,10 +1492,16 @@ Yes.
 Remember, he said there was these Nordic-looking people.
 
 [02:19:24] Art Bell:  
-Yes.
+Yes, I recall.
 
 [02:19:24] Caller 1 (Francis):  
-Beautiful beings. Yes. But they had these beings that did their bidding. Now these are the fallen, these are fallen angels, and these are the locust army.
+Beautiful beings.
+
+[02:19:26] Art Bell:  
+Yes.
+
+[02:19:26] Caller 1 (Francis):  
+But they had these beings that did their bidding. Now these are the fallen, these are fallen angels, and these are the locust army.
 
 [02:19:38] Art Bell:  
 Okay, all right, sir. All right, thank you. All right, so I've got it, John.

@@ -395,7 +395,13 @@ All right. Well, call now, folks in Nova Scotia. Save us. Save the program. All 
 Thank you.
 
 [00:31:07] Art Bell:  
-Thank you very much. Take care. How many? How much sports can anybody handle? What are they going to talk about at 2 o'clock in the morning? A hockey game? At 2 a.m.? I don't think so. East of the Rockies, you're on the air. Hi. Hi. Hi. Extinguish thy radio.
+Thank you very much. Take care. How many? How much sports can anybody handle? What are they going to talk about at 2 o'clock in the morning? A hockey game? At 2 a.m.? I don't think so. East of the Rockies, you're on the air. Hi.
+
+[00:31:23] Caller 7:  
+Hi.
+
+[00:31:24] Art Bell:  
+Hi. Extinguish thy radio.
 
 [00:31:26] Caller 7:  
 Okay.
@@ -1568,7 +1574,13 @@ Yes, I am. I founded the International Psychic Center in 1972, so that gives you
 It gives me some idea indeed. All right, we are we're at the bottom of the hour, Evelyn. Hold on, we'll be right back. I'm Art Bell.
 
 [01:42:42] Art Bell:  
-Hey, Evelyn, you're not all that far from 34th and Vine, are you? No, no, she's down there somewhere. Evelyn Paglini is my guest, and she'll be right back. Here's another question for you. Of worry to a great number of people who will be listening this morning would be our conversation. The conversation we had just a little earlier about groups, secret groups of people who are promulgating evil on society and causing these terrible things to begin to happen, Evelyn.
+Hey, Evelyn, you're not all that far from 34th and Vine, are you?
+
+[01:42:46] Evelyn Paglini:  
+No.
+
+[01:42:47] Art Bell:  
+No, she's down there somewhere. Evelyn Paglini is my guest, and she'll be right back. Here's another question for you. Of worry to a great number of people who will be listening this morning would be our conversation. The conversation we had just a little earlier about groups, secret groups of people who are promulgating evil on society and causing these terrible things to begin to happen, Evelyn.
 
 [01:43:32] Evelyn Paglini:  
 Yes.
@@ -2003,7 +2015,19 @@ Well, he's kind of painted himself as a, you know, at first as an impartial inve
 Absolutely. That's why I said it's too serious. It's not something to be played with.
 
 [02:13:07] Art Bell:  
-Go. Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello. Hello. Hi. Hi. Where are you?
+Go. Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello.
+
+[02:13:13] Caller 14 (Eric):  
+Hello.
+
+[02:13:13] Art Bell:  
+Hi.
+
+[02:13:14] Caller 14 (Eric):  
+Hi.
+
+[02:13:15] Art Bell:  
+Where are you?
 
 [02:13:16] Caller 14 (Eric):  
 Well, this is Eric calling out of Gresham.
@@ -2066,16 +2090,28 @@ Right. Excellent series. Very heavy magic medicine. Yeah. Excellent series. I re
 Oh, I you know I'm glad you say that and you didn't hesitate not at all. That one they you've they love saying Rampa, the Rampa series, excellent. Yes, and quite frankly, you know, it should be mandatory reading for anybody who wants to claim to go into magic. Which I don't claim. I'm just one who is searching for power and I'm looking deep inside and wanting a little help. That's all.
 
 [02:16:46] Art Bell:  
-You have an immediate goal and it sounds like you have a way to get there, sir. I appreciate your call. East of the Rockies, you're on the air with Dr. Paglini. Hello. Hello. Hi there.
+You have an immediate goal and it sounds like you have a way to get there, sir. I appreciate your call. East of the Rockies, you're on the air with Dr. Paglini. Hello.
 
-[02:16:56] Caller 15:  
-Oh hi. Oh, okay. This is wrong. They're asking,
+[02:16:55] Caller 15:  
+Yes, hello?
 
-[02:16:59] Art Bell:  
-But where are you?
+[02:16:56] Art Bell:  
+Hi there.
 
-[02:17:00] Caller 15:  
-Oh, I'm sorry. I'm in Kentucky. Okay. Okay. Here's the jealous kind, like a two-leaf clover. First of all, there is something that I'm extremely concerned about. I decided to call when I heard you mention something like this before. But first, if I don't mention some of the other stuff about me, Art will probably say, "Well, why don't you tell us? That's neat stuff." So I will. I'll go real quickly and just throw a few things about me, and maybe Evelyn will kind of pick up on my personality. How maybe I can help this other person through this? Okay, on me, in my life, a couple of people have said you're a witch, and I'd say, "Oh yeah, well that's interesting. Whatever you say." That's kind of the attitude I have. I have like a little half-inch W in my left hand. Nine months from my birthday is Halloween, and oh okay. If you could pick out the things in your life, like if you pick when you were born and different things, these are all stuff I would have picked because I like the style and it's sort of stuff that you would like. For instance, I like hamburgers and meatballs and stuff. So I'm a lot less occult than I'm. I'm actually more like you with a witch's hat on maybe. But anyway, I was born a Leo, but in July, so I could have a red beret in the year of the cat. I figured you'd like that. And then there's a song which I think you would really like because you like the Moody Blues, and I hope you play it sometime. But I was born on a Tuesday afternoon, and there's I can't.
+[02:16:57] Caller 15:  
+Oh hi. Oh, okay. This is a little nerve-racking, but, um-
+
+[02:17:00] Art Bell:  
+Where are you?
+
+[02:17:01] Caller 15:  
+Oh, I'm sorry. I'm in Kentucky.
+
+[02:17:03] Art Bell:  
+Okay.
+
+[02:17:04] Caller 15:  
+Okay. Here's the jealous kind, like a two-leaf clover. First of all, there is something that I'm extremely concerned about. I decided to call when I heard you mention something like this before. But first, if I don't mention some of the other stuff about me, Art will probably say, "Well, why don't you tell us? That's neat stuff." So I will. I'll go real quickly and just throw a few things about me, and maybe Evelyn will kind of pick up on my personality. How maybe I can help this other person through this? Okay, on me, in my life, a couple of people have said you're a witch, and I'd say, "Oh yeah, well that's interesting. Whatever you say." That's kind of the attitude I have. I have like a little half-inch W in my left hand. Nine months from my birthday is Halloween, and oh okay. If you could pick out the things in your life, like if you pick when you were born and different things, these are all stuff I would have picked because I like the style and it's sort of stuff that you would like. For instance, I like hamburgers and meatballs and stuff. So I'm a lot less occult than I'm. I'm actually more like you with a witch's hat on maybe. But anyway, I was born a Leo, but in July, so I could have a red beret in the year of the cat. I figured you'd like that. And then there's a song which I think you would really like because you like the Moody Blues, and I hope you play it sometime. But I was born on a Tuesday afternoon, and there's I can't.
 
 [02:18:32] Art Bell:  
 We don't have a lot of time.
@@ -2591,7 +2627,13 @@ Hi, Art. Hi, Evelyn. Hi. Wow, what you just said just scared the hell out of me.
 Well, I want to scare the hell out of you because you see, if we bring it to light, then they're not going to be able to stay in the shadows and do these dastardly deeds. I want awareness of the public out there.
 
 [02:47:51] Caller 21 (Zen Man):  
-Okay, well, this is a Zen Man in Alaska, and Art, as you well know, there's a lot of alcoholism up here in Alaska. I know that. Yes. Yeah, and I've known a couple of alcoholics intimately, and they have both been, I guess, possessed. I mean, there's bad smells of rot in cars and buildings wherever they go, and it requires spiritual means to remove it. And I've recorded them rant and rave at times when they're drunk, and later I've heard demon sounds on the tape. And they've always been, you know, manipulatively psychic. They use their knowledge against you. Yes. And later, if you confront the person when they're not having an episode, they're very confused and they cry and they don't understand what you're talking about. And I was wondering, what's this connection between psychic ability and possession, and what's the connection between alcoholism and possession? And can you drive out the alcoholism in somebody that just doesn't want it?
+Okay, well, this is a Zen Man in Alaska, and Art, as you well know, there's a lot of alcoholism up here in Alaska. And-
+
+[02:48:01] Art Bell:  
+I know that, yes.
+
+[02:48:02] Caller 21 (Zen Man):  
+Yeah, and I've known a couple of alcoholics intimately, and they have both been, I guess, possessed. I mean, there's bad smells of rot in cars and buildings wherever they go, and it requires spiritual means to remove it. And I've recorded them rant and rave at times when they're drunk, and later I've heard demon sounds on the tape. And they've always been, you know, manipulatively psychic. They use their knowledge against you. Yes. And later, if you confront the person when they're not having an episode, they're very confused and they cry and they don't understand what you're talking about. And I was wondering, what's this connection between psychic ability and possession, and what's the connection between alcoholism and possession? And can you drive out the alcoholism in somebody that just doesn't want it?
 
 [02:48:58] Evelyn Paglini:  
 You can, but it would take an awful long time, and it would take a lot of psychological interpretation with the person, as well as ritual and a personal nature.
@@ -2714,7 +2756,13 @@ I see. Thank you very much.
 All right. Thank you very much for the call and take care. First-time caller line, you're on the air with Doctor Paglini. Hello.
 
 [02:53:56] Caller 24:  
-Hello. Hello. Yeah, Houston, Texas.
+Hello.
+
+[02:53:57] Art Bell:  
+Hello.
+
+[02:53:58] Caller 24:  
+Yeah, Houston, Texas.
 
 [02:53:59] Art Bell:  
 Yes, sir.
@@ -3128,7 +3176,13 @@ Thank God he hasn't. I've witnessed it. I have counseled people and tried to put
 All right, east of the Rockies, you're on the air with Dr. Paglini. Good morning.
 
 [03:14:22] Caller 29:  
-Hello. Hello. Hey. Should I tell my story now?
+Hello.
+
+[03:14:23] Art Bell:  
+Hello.
+
+[03:14:24] Caller 29:  
+Hey. Um, should I tell my story now?
 
 [03:14:27] Art Bell:  
 I don't know. What's your story? Where are you?

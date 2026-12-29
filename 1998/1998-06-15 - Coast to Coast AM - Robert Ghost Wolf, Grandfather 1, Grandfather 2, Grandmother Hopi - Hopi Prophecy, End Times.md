@@ -272,7 +272,13 @@ Yes. Hello there.
 Hi.
 
 [00:20:29] Art Bell:  
-I hear you just fine. Okay. Thank you for coming on the air tonight, and you are going to give us information, Grandfather Two, and also translate for us. Is that correct?
+I hear you just fine.
+
+[00:20:31] Grandfather 2:  
+Okay.
+
+[00:20:32] Art Bell:  
+Thank you for coming on the air tonight, and you are going to give us information, Grandfather Two, and also translate for us. Is that correct?
 
 [00:20:43] Grandfather 2:  
 Yes.

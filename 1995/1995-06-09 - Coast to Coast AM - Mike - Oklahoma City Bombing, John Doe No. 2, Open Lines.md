@@ -2812,7 +2812,13 @@ Now, now, here's the point that people are making to me, which I think makes som
 Put in a nutshell, yeah. Put in a nutshell, you are supporting isolationism.
 
 [03:01:55] Caller 33 (Mike):  
-Well, okay. For purposes of this discussion right now, I'm going to say yes, I am. Okay. Well, I think it's fair. I'd like to modify that sometime, but we probably don't have the time.
+Well, okay. For purposes of this discussion right now, I'm going to say yes, I am. Okay.
+
+[03:02:02] Art Bell:  
+Well, I think it's fair.
+
+[03:02:03] Caller 33 (Mike):  
+I'd like to modify that sometime, but we probably don't have the time.
 
 But I agree with the basic principle that if you've got a one-factory town and you move that factory into Indonesia, you're going to have social problems in that town in no time, and that's the point Buchanan makes.
 

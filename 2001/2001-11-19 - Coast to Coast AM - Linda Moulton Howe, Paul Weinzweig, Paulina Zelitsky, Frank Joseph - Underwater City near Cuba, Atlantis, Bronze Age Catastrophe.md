@@ -791,10 +791,16 @@ Oh, yeah. Until I interviewed Frank Joseph this weekend, I had not heard about t
 Damn right, like our own navy telling us, for example.
 
 [01:11:46] Linda Moulton Howe:  
-Yeah, and he said that it mystifies him because the information is there, scientists know it, and here it is now beginning to emerge as being so relevant and important to the Atlantis. Possibly Atlantis.
+Yeah, and he said that it mystifies him because the information is there, scientists know it, and here it is now beginning to emerge as being so relevant and important to the Atlantis,
 
 [01:12:02] Art Bell:  
-Linda. There is no question about the fact that our navy, which surely patrols the waters in and around Cuba, for example, and elsewhere, would absolutely have to know about this.
+Linda.
+
+[01:12:02] Linda Moulton Howe:  
+Possibly Atlantis story.
+
+[01:12:03] Art Bell:  
+Linda, there is no question about the fact that our navy, which surely patrols the waters in and around Cuba, for example, and elsewhere, would absolutely have to know about this.
 
 [01:12:15] Linda Moulton Howe:  
 Yeah.

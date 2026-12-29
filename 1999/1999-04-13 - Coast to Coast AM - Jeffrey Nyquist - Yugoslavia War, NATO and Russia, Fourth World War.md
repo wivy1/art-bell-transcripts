@@ -1116,7 +1116,7 @@ Yes.
 How long do you feel before we see repercussions from that?
 
 [01:23:01] Jeffrey Nyquist:  
-I think we already have. The Chinese stole the W88 warhead. They think they stole the neutron bomb. They think they stole technology to be able to merge their warheads. So instead of having 24 ICBMs with 24 warheads, they could have 24 ICBMs with 240 warheads. And I believe that this is already within weeks or months we're going to see these things coming online with the Chinese Navy and with their missiles. Have you been to Newsmax and read my articles?
+I think we already have. The Chinese stole the W88 warhead. They think they stole the neutron bomb. They think they stole technology to be able to merge their warheads. So instead of having 24 ICBMs with 24 warheads, they could have 24 ICBMs with 240 warheads. And I believe that this is already within weeks or months we're going to see these things coming on the line with the Chinese Navy and with their missiles. Have you been to Newsmax and read my articles?
 
 [01:23:39] Caller 7:  
 No, sir.
@@ -1330,7 +1330,7 @@ Yeah, George Washington, the founder of our country, said, "Beware foreign entan
 Why don't you go and answer that for those who just might not be able to answer it themselves?
 
 [01:40:16] Jeffrey Nyquist:  
-Yeah, why? Because they're planning a war against the United States, and we are giving them a reason. We need to sober up, have some good strategy, not concentrate our forces all in this conflict here where we're exposing our flank. We need to strengthen ourselves before we start pushing our weight around and recognize those people over there aren't stupid, and we better get it through our heads that our arrogance is looking more and more stupid by the day.
+Yeah, why? Because they're planning a war against the United States, and we are giving them a reason. We need to sober up, have some good strategy, not concentrate our forces all in this conflict here where we expose ourselves and our flank. We need to strengthen ourselves before we start pushing our weight around and recognize those people over there aren't stupid, and we better get it through our heads that our arrogance is looking more and more stupid by the day.
 
 [01:40:46] Art Bell:  
 Okay, Jeffrey. West of the Rockies, you're on the air with Jeff Nyquist and Art Bell. Hi.

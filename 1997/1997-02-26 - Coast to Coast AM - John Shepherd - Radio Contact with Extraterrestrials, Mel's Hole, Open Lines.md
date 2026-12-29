@@ -596,28 +596,28 @@ Is there any difference between what you were sending then and what you're sendi
 Yes, quite a degree of difference. At that time, of course, the transmitter, the only transmitter on the air, was the 150-watt V L V M B, vertical marker beacon, and that was just basically I had an amplifier wired up that would feed back on itself and would pulse and modulate, make all kinds of racket. That was the best way to describe it. And then after I got that refined to the point where I could control that racket and actually get exact tones or pulses and given time sequences, and I had a tone pulse transmitter, and that signal was what I started with. And then we added about a year later, I added this song from a humpback whale, and then music from the group Soft Machine, which was a rather interesting kind of almost fusion electronic jazz group. And then things just kept going on from there, and I got more and more involved in creating even my own music and signals to send out. And Mike, by nature, was artistically inclined. He had a real strong interest in these areas, music and so forth. And we often played together and created our own music, and even in live settings, recorded it, then brought it back and aired it. So it was kind of like a real grassroots create your own radio program radio station thing.
 
 [00:58:35] Art Bell:  
-Yep. All right. I've got a couple of people who would like to say hello to you. Sure. West of the Rockies, you're on the air with John Shepherd.
+Yep. All right. I've got a couple of people who would like to say hello to you.
+
+[00:58:40] John Shepherd:  
+Sure.
+
+[00:58:40] Art Bell:  
+West of the Rockies, you're on the air with John Shepherd. Hello.
 
 [00:58:44] Caller 1 (Frank):  
-Hello. Yes.
-
-[00:58:44] Art Bell:  
-Hi.
-
-[00:58:44] Caller 1 (Frank):  
-Frank in Seattle.
+Yes, hi. Frank in Seattle.
 
 [00:58:46] Art Bell:  
-Seattle.
-
-[00:58:46] Caller 1 (Frank):  
-Yes.
-
-[00:58:46] Art Bell:  
-Hi, Frank.
+Seattle. Yes, hi, Frank.
 
 [00:58:47] Caller 1 (Frank):  
-Yeah. Hello, John. Myself, I'm also an amateur radio operator here. I don't know, is John a ham operator?
+Yeah, hi, John.
+
+[00:58:47] John Shepherd:  
+Hello there.
+
+[00:58:48] Caller 1 (Frank):  
+Myself, I'm also an amateur radio operator here. I don't know, is John a ham operator?
 
 [00:58:54] John Shepherd:  
 I had considered becoming one. I came real close. I wish now. I may still do it. I am considering again. I would love to become a ham radio operator, fully licensed, etc.
@@ -725,10 +725,10 @@ Oh yes. Out of curiosity, what would any buyer do with this?
 I would imagine it would be a situation where either the person would want to would have to have the kind of eccentric degree of interest in electronics or in the UFO phenomena, or, say, a movie company or somebody that would want this for some use like that for filming or for studio for whatever.
 
 [01:07:59] Art Bell:  
-Yeah, that I can understand. All right, first-time caller line. You're on the air with John Shepherd in Michigan.
+Yeah, that I can understand. All right, first-time caller line. You're on the air with John Shepherd in Michigan. Hello.
 
 [01:08:08] Caller 2 (Jack):  
-Hello. Yes, my name is Jack.
+Yes, my name is Jack.
 
 [01:08:09] Art Bell:  
 Hi, Jack. Where are you?
@@ -2416,7 +2416,13 @@ Okay, and the second thing was a possible reason for the government wanting to s
 As good a theory as anybody, sir. That's all I can say about it. All right, you bet. Take care. Maybe they are. Mel's leased hole. Mel is now set for life. He says, which is certainly a better situation than he had the other day when he was worried about getting arrested and losing his property, having it confiscated, and having somebody say that he had some sort of drug lab on the property. First-time caller line, you're on the air. Hello.
 
 [03:01:28] Caller 34:  
-Hello. Art Bell there?
+Hello.
+
+[03:01:29] Art Bell:  
+Hello.
+
+[03:01:30] Caller 34:  
+Is Art Bell there?
 
 [03:01:32] Art Bell:  
 Somewhere, yes. Is it Art Bell you're wanting to talk to?

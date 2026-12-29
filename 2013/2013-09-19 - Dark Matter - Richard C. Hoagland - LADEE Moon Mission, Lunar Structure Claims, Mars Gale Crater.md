@@ -1179,7 +1179,19 @@ When certainly everything's being monitored, I know that's true now. So you're j
 Well, look, I've said this on the air before, both with you and many other people. We have a space situation where you have one agency which controls the spacecraft, controls the rockets, controls the launch pads, controls the downlink facilities, the big radio antennas, controls the instruments, controls the scientists, controls the public relations. They own the system end to end to end. There's no independent way you and I can go to the moon tonight, take a picture, and come back and say, "Gee, look at that."
 
 [01:05:07] Art Bell:  
-Right. Yes, and they're now there are private folks. They're certainly connected to government, Richard. So
+Mm-hmm.
+
+[01:05:08] Richard C. Hoagland:  
+Right?
+
+[01:05:08] Art Bell:  
+Yes, and they're, they're, they're certainly connected to-
+
+[01:05:10] Richard C. Hoagland:  
+Now there are private folks-
+
+[01:05:10] Art Bell:  
+They're certainly connected to government, Richard. So
 
 [01:05:14] Richard C. Hoagland:  
 In every possible way, there are no independent lunar missions. Yes.
@@ -1578,7 +1590,7 @@ Well, look, if we're doing multiple choice, remember your conversation with Gree
 I agree with that. Yes.
 
 [01:35:24] Richard C. Hoagland:  
-So if
+So if you're-
 
 [01:35:24] Art Bell:  
 And that's and that and since I agree with that, hold on, Richard. We're going to do a quick break here. We do have them. The again is it's got to be a matter of trust. And plus, I want you to go to the C. Crane website, the Senta Ally. This is the coolest thing you've ever seen. I'm telling you, trust me. I've taken this ally and the Senta Ally and shown my friends. Every single one of them said, "I have to have it," and that that includes my wife. We went to see Bob and Sue Crane, and Bob demonstrated the Senta. It wasn't out yet, you know. It was just getting started, and my wife saw it, and my wife started jumping up and down, wanting one. And of course, he gave it to her. What it is is a nine-inch. That's all. I had said more. It's only nine-inch. It's a portable stereo oval cylinder speaker that you can carry anywhere you go. It's very lightweight. Fits into a giant pant pocket, actually, backpack, or even a briefcase. Has excellent audio and delivers crisp, full stereo sound that's totally out of this world. The Senta gets together with anything you've got by Bluetooth. You know, just like that. It's got a USB thumb drive if you want an SD card, eighth inch patch cord, and listen with the Ally, you can stream audio via Bluetooth from your phone, tablet, laptop, satellite radio, da da, or any other Bluetooth-enabled device, and it comes out sounding like you're in a concert hall. It's got rechargeable batteries; it'll play for up to 10 hours. How's that? 10 hours on rechargeables. It's you know good for barbecues, out at the beach, trips to the lake. You can leave it on your kitchen counter, and what's on that little cell phone sounds like an orchestra. Trust me. Call them now. 800-522-8863. That's 800-522-8863. Operators are sitting around right now, waiting for you to call. And by the way, after you get the set and try it, you call me on the air and tell everybody how it sounds. All right? And they've got a free catalog too. `ccrane.com`. It's awesome stuff. Richard C. Hoagland is my guest, and yes, we're having a discussion. It's called a talk show.
@@ -2760,10 +2772,16 @@ Because statistically there is no possible way that we'd wind up in the same pla
 Well, it's not a natural object, so I've got to grasp at something.
 
 [02:45:04] Richard C. Hoagland:  
-And there's more than one. When you see
+And there's more than one. When you see the-
 
 [02:45:06] Art Bell:  
-Dark Matter, Dark Matter. You're on the air with Richard C. Hoagland. Hello, hello. Yes, hello.
+Dark Matter, Dark Matter. You're on the air with Richard Hoagland.
+
+[02:45:10] Caller 8:  
+Hello?
+
+[02:45:11] Art Bell:  
+Hello. Yes, hello.
 
 [02:45:12] Caller 8:  
 Yes. Oh, very nice. Finally, I'm so happy to be on. It's glad to hear you back, Art.
@@ -2907,10 +2925,10 @@ Am I on?
 You're on.
 
 [02:50:55] Art Bell:  
-You are on.
+You are on. Yes.
 
 [02:50:56] Caller 11:  
-Yes. I don't believe it. I have a question about.
+I don't believe it. I have a question about.
 
 [02:51:00] Richard C. Hoagland:  
 You have a really good phone line.
@@ -3238,8 +3256,11 @@ It is you.
 [03:08:49] Art Bell:  
 It is you. Yes.
 
+[03:08:51] Richard C. Hoagland:  
+Look in the mirror.
+
 [03:08:51] Caller 16:  
-Look at that. Okay. First of all, Art, I'd like to say Roswells, and-
+Oh, okay. First of all, Art, I'd like to say Roswells, and-
 
 [03:09:00] Richard C. Hoagland:  
 You've started something, my friend.

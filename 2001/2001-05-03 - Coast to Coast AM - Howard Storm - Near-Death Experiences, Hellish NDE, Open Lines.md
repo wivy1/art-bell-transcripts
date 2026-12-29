@@ -560,7 +560,13 @@ So this was a no-brainer, you know? Like, okay, let's do the surgery.
 Sure.
 
 [00:54:29] Howard Storm:  
-So they took me from that hospital, which was a public hospital, to a few blocks away, to another building, which was a surgical hospital, and put me in a room on the third floor of that building to have the surgery, as they had told me, immediately. They kept saying, "You know, now immediately, urgent."
+So they took me from that hospital, which was a public hospital, to a few blocks away, to another building, which was a surgical hospital, and put me in a room on the third floor of that building to have the surgery, as they had told me, immediately. And they kept saying, "You know, now immediately."
+
+[00:54:54] Art Bell:  
+Urgent.
+
+[00:54:55] Howard Storm:  
+Right.
 
 [00:54:55] Art Bell:  
 Yeah.

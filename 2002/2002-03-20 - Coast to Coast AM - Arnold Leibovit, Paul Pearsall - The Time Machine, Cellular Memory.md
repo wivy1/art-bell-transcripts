@@ -1963,8 +1963,8 @@ Yes, I know that.
 [02:23:23] Paul Pearsall:  
 Millions, and I'm not exaggerating. Millions of replications of data doing that. So, isn't it logical that even a solid kind of mechanical object might be imbued with the energy or nonlocal forces of the body that's already?
 
-[02:23:38] Art Bell:  
-Yes, of course, it's possible. And so, I guess that answers my question. Yes, yes, of course, it's possible. Wow. All right, I've so dominated your time here. I do want to get to take a few calls here after the bottom of the hour. But any other stories you have, like the ones you've been telling?
+[02:23:37] Art Bell:  
+Of course. Yes, of course, it's possible. And so, I guess that answers my question. Yes, yes, of course, it's possible. Wow. All right, I've so dominated your time here. I do want to get to take a few calls here after the bottom of the hour. But any other stories you have, like the ones you've been telling?
 
 [02:23:59] Paul Pearsall:  
 Well, yeah, and as I said, I want to be sure that the ones we're telling now, because we told some others before, are are the ones that are I've given. But I think one of the funniest ones that I did not collect was one of my students who had visited the heart transplant Olympics. Oh, there's enough people who've had transplants. I should call it the transplant Olympics. It wasn't just heart transplant in Australia. So I can't totally stand behind this because it was reported to me by one of my research students.

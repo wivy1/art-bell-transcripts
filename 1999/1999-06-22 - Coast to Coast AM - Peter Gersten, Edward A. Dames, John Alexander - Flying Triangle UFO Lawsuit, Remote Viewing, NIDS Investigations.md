@@ -1007,7 +1007,13 @@ What they are doing, just to revisit the situation, they have discovered. Their 
 Please, I fear you may know where that place is. Please do not give it out.
 
 [01:01:47] Edward A. Dames:  
-Absolutely not. I would never do anything like that. For a number of different reasons: one, just out of general, because it's not right, and two, because we the public should not be streaming into that place. Now, I'll have a lot to say about that in this program, but the work is very important, and they are the right people to be doing it. But I don't want them to make the mistakes that I made with my scientific teams on two separate occasions, in two separate hot spots in the past. Now these hot spots, these are areas where there are cattle mutilations. There are all kinds of enigmatic things that happen in a very small geographical area.
+Absolutely not. I would never do anything like that.
+
+[01:01:50] Art Bell:  
+All right.
+
+[01:01:50] Edward A. Dames:  
+And for a number of different reasons: one, just out of general, because it's not right, and two, because we the public should not be streaming into that place. Now, I'll have a lot to say about that in this program, but the work is very important, and they are the right people to be doing it. But I don't want them to make the mistakes that I made with my scientific teams on two separate occasions, in two separate hot spots in the past. Now these hot spots, these are areas where there are cattle mutilations. There are all kinds of enigmatic things that happen in a very small geographical area.
 
 [01:02:34] Art Bell:  
 Exactly.

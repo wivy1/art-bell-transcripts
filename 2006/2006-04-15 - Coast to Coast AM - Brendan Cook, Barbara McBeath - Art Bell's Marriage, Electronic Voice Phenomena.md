@@ -2832,8 +2832,11 @@ Yes.
 [02:22:21] Caller 18 (Dawson):  
 At the very end, there's a man laughing.
 
+[02:22:24] Brendan Cook:  
+Really?
+
 [02:22:24] Art Bell:  
-Really? Really? Number three. All right. Well, I'll go back and listen to that. I hate to take the time right now. East of the Rockies, you're on the air with the GIS. Hi.
+Really? Number three. All right. Well, I'll go back and listen to that. I hate to take the time right now. East of the Rockies, you're on the air with the GIS. Hi.
 
 [02:22:37] Caller 19 (Cat):  
 Thanks for taking my call.

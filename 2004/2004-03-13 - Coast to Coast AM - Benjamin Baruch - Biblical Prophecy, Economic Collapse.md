@@ -2830,7 +2830,7 @@ Sure.
 Next time you get a chance to talk with him, ask him what's up with that.
 
 [02:48:49] Benjamin Baruch:  
-And if he gives me an answer, I'll forward.
+And if he gives me an answer, I'll forward it to you.
 
 [02:48:52] Art Bell:  
 Well, yeah, exactly. In fact, you know, if he gives you an answer to that one, I'll bring you back.

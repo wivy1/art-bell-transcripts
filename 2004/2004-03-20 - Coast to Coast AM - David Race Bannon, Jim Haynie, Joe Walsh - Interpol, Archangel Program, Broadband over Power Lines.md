@@ -464,10 +464,10 @@ Yeah. East of the Rockies, you're on the air with Jim Haynie. Hi.
 Yes. Is that John on?
 
 [00:56:34] Art Bell:  
-Yes. John is you.
+Yes, that- that is you.
 
-[00:56:36] Caller 3 (John):  
-John in New Orleans.
+[00:56:35] Caller 3 (John):  
+John in- John in New Orleans.
 
 [00:56:37] Art Bell:  
 Yes, John.

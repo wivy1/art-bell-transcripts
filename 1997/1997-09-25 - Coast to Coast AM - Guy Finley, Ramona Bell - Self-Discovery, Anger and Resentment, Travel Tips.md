@@ -1502,13 +1502,19 @@ Part if you went across the street in order to become a better man, in order to 
 That's right.
 
 [01:46:27] Guy Finley:  
-And that's then that's good, but to go across the street for the purpose of that makes you the dupe of the man that you're trying to dupe.
+And that's then that's good, but to go across the street for the purpose of that
 
-[01:46:39] Art Bell:  
-Oh, because
+[01:46:43] Art Bell:  
+Uh-huh.
 
-[01:46:39] Guy Finley:  
-Your because your actions, what you are trying to do is has been given to you to do by the situation. I want so I want to try and again bring us into this different understanding, and we touched on it just before the break. That what we're trying to do, at least as far as I'm concerned, if we're going to make this life a successful one, isn't to try to win these moments in our lives as the sole foundation of our sense of self, but rather to use this life and all of the various things that happen, almost like what this man was saying, to begin to teach us things about ourselves, so that we're less and less the victim of those kind of moments where the world suddenly goes right when we wanted it to go left. It's always going to change. What we can do is begin to find something inside of ourselves that, rather than being punished by the condition or trying to punish someone for the condition, finds a whole different order of life that is quite content. Now listen, not letting people walk over us, but rather elevating ourselves to the point where other people's actions don't hurt us anymore. See the difference. One is this idea that I'm going to let people walk over me. No, no, no. I'm going to find that there is a part of our life of our nature. It's God given. It's the spirit that naturally will elevate itself and elevate its and elevate itself as we learn about who we are and who we're not. And part of who we are not is this self that is going to prove itself by hurting others or so-called winning the next race. Well, there's again,
+[01:46:43] Guy Finley:  
+makes you the dupe of the man that you're trying to dupe.
+
+[01:46:49] Art Bell:  
+Oh, does-
+
+[01:46:49] Guy Finley:  
+Because your- because your actions, what you are trying to do is has been given to you to do by the situation. I want so I want to try and again bring us into this different understanding, and we touched on it just before the break. That what we're trying to do, at least as far as I'm concerned, if we're going to make this life a successful one, isn't to try to win these moments in our lives as the sole foundation of our sense of self, but rather to use this life and all of the various things that happen, almost like what this man was saying, to begin to teach us things about ourselves, so that we're less and less the victim of those kind of moments where the world suddenly goes right when we wanted it to go left. It's always going to change. What we can do is begin to find something inside of ourselves that, rather than being punished by the condition or trying to punish someone for the condition, finds a whole different order of life that is quite content. Now listen, not letting people walk over us, but rather elevating ourselves to the point where other people's actions don't hurt us anymore. See the difference. One is this idea that I'm going to let people walk over me. No, no, no. I'm going to find that there is a part of our life of our nature. It's God given. It's the spirit that naturally will elevate itself and elevate its and elevate itself as we learn about who we are and who we're not. And part of who we are not is this self that is going to prove itself by hurting others or so-called winning the next race. Well, there's again,
 
 [01:48:39] Art Bell:  
 I say there is a constructive reaction to anger and a destructive one. Let me give you another example that perhaps you will understand. Let us say Guy's books are for sale in a store.

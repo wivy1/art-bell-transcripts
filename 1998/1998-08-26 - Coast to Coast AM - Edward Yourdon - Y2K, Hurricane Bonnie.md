@@ -389,7 +389,7 @@ And where was it in the New York Times last October? There was a report from Cha
 You'll be waiting for somebody to make a deposit who is not going to be making it.
 
 [00:50:06] Edward Yourdon:  
-That's right. So, in fact, the biggest problem with all of this stuff is our growing awareness of exactly how interdependent we are. The banks are finding that they've got several thousand vendors and suppliers and so on to deal with. They're not going to be able to operate if the phone lines are down or the lights are out. So again, the good news is that if anybody's going to make it in terms of getting their own house in order, it probably will be the banks. The bad news is that they are not completely in control of their own destiny. And of course, the serious thing for them is that, in the literal sense of the word, they're running a con game. Confidence. If we lose confidence, the game is over.
+That's right. So, in fact, the biggest problem with all of this stuff is our growing awareness of exactly how interdependent we are. Most of the banks are finding that they've got several thousand vendors and suppliers and so on to deal with. They're not going to be able to operate if the phone lines are down or the lights are out. So again, the good news is that if anybody's going to make it in terms of getting their own house in order, it probably will be the banks. The bad news is that they are not completely in control of their own destiny. And of course, the serious thing for them is that, in the literal sense of the word, they're running a con game. Confidence. If we lose confidence, the game is over.
 
 [00:50:48] Art Bell:  
 All right. Let me stop you.
@@ -575,7 +575,7 @@ Right. So the basic phone system is a big part of the equation. Second problem i
 Yep.
 
 [01:08:07] Edward Yourdon:  
-The hardware and the network operating systems and a lot of the basic software has got problems that nobody is paying much because the internet community is, in my opinion, kind of intellectually arrogant and they believe that none of this applies to them. The third problem is that even with the newest sexiest stuff, Java, there's nothing to prevent you from having year 2000 problems. The internet log routine on my website is non-compliant.
+The hardware and the network operating systems and a lot of the basic software has got problems that nobody is paying much attention to because the internet community is, in my opinion, kind of intellectually arrogant and they believe that none of this applies to them. The third problem is that even with the newest sexiest stuff, Java, there's nothing to prevent you from having year 2000 problems. The internet log routine on my website is non-compliant.
 
 [01:08:38] Art Bell:  
 On your website?

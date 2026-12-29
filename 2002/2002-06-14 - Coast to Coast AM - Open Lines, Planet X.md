@@ -206,13 +206,19 @@ Well, yeah, I'm sure it would happen before Planet X gets here.
 So you'd have to think that, or else why even bother talking about it?
 
 [00:34:04] Caller 4 (Kathleen):  
-Yeah. Right. And as far as the government, when do you think they'll tell us? Well, I think they'll wait till the very last week, and and then if the markets all collapse and the financial
+Yeah.
+
+[00:34:06] Art Bell:  
+Right?
+
+[00:34:06] Caller 4 (Kathleen):  
+And as far as the government, when do you think they'll tell us? Well, I think they'll wait till the very last week, and and then if the markets all collapse and the financial
 
 [00:34:15] Art Bell:  
-Then who cares,
+Then who cares, right?
 
 [00:34:16] Caller 4 (Kathleen):  
-Right? Belly up, you know, they're not going to care at that point
+Go belly up, you know, they're not going to care at that point
 
 [00:34:18] Art Bell:  
 Because but you want to make that last dollar.
@@ -2233,10 +2239,10 @@ Keith seed, yeah. The world according to Keith,
 Yeah. And I was also thinking too. I believe I'm nippied, and anyway, I've talked to you several times about my bad luck. I think God would want me here anyway, just to kick the sand in my face.
 
 [01:59:42] Art Bell:  
-All right, sir. Well, listen, I appreciate the call. Thank you. There's another one, see. He's in the. You'd have to put him in the rape, pillage category. Yes, he threw a few words out about repopulating the Earth, but we all know what he had in mind. West of the Rockies, you're on the air.
+All right, sir. Well, listen, I appreciate the call. Thank you. There's another one, see. He's in the. You'd have to put him in the rape, pillage category. Yes, he threw a few words out about repopulating the Earth, but we all know what he had in mind. West of the Rockies, you're on the air. Hello.
 
 [02:00:03] Caller 28 (Natalie):  
-Hello. Art?
+Art?
 
 [02:00:03] Art Bell:  
 Yes.
@@ -2778,7 +2784,13 @@ Uh huh.
 And several years ago, when my sister was a student there, there was a serial rapist loose on the campus, and he managed to rape, if memory serves, 18 coeds.
 
 [02:19:17] Art Bell:  
-You know, I think I certainly remember that. Yes.
+You know, I think I, I certainly remember that.
+
+[02:19:18] Caller 33:  
+Yeah.
+
+[02:19:18] Art Bell:  
+Yes.
 
 [02:19:19] Caller 33:  
 And after they apprehended this animal, one of the psychology professors at the college gave his class an assignment, and the assignment was to survey several thousand male students of varying ages, and they were asked one question: If you were certain you wouldn't have to go to jail, would you commit rape? And approximately 90% of them said yes. Many of them even offered up, "I've already got the girl picked out."

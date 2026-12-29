@@ -884,10 +884,10 @@ Yes, sir.
 And I have two questions. He was talking about taking energy from the ground.
 
 [01:41:47] Art Bell:  
-Oh, oh, the Tesla business.
+Oh, oh, the Tesla business. Yes.
 
 [01:41:49] Caller 2 (Brett):  
-Yes. Yeah. Is that anything like zero point energy?
+Yeah. Is that anything like zero point energy?
 
 [01:41:53] Art Bell:  
 Okay. Is do you have another question?

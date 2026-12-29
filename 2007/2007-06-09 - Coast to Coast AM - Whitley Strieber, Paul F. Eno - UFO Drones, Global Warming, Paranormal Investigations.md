@@ -776,10 +776,10 @@ Well, do you think that when we die, our consciousness dies with us?
 I don't believe that we do die. Not even our bodies. Now that's a mouthful.
 
 [01:34:32] Art Bell:  
-What? Okay, all right, all right.
+What?
 
 [01:34:33] Paul F. Eno:  
-Let me put it this way. Again, you have to kind of forget everything you ever thought you knew about individualism or about ourselves. And with all due respect to the framers of our Declaration of Independence, I don't believe the individual exists. Our sense of self, and Amit Goswami, the physicist slash mystic, has said this. He believes, as I do, that our sense of self is an illusion. It is simply a sense of self-reference, and that life, memory, imagination, all consciousness is shared. And again, this is what's present in the most ancient teachings of all the most ancient religions. So that when we die, when this body that we happen to, or our consciousness happens to be in right now,
+Okay, all right, all right. Let me put it this way. Again, you have to kind of forget everything you ever thought you knew about individualism or about ourselves. And with all due respect to the framers of our Declaration of Independence, I don't believe the individual exists. Our sense of self, and Amit Goswami, the physicist slash mystic, has said this. He believes, as I do, that our sense of self is an illusion. It is simply a sense of self-reference, and that life, memory, imagination, all consciousness is shared. And again, this is what's present in the most ancient teachings of all the most ancient religions. So that when we die, when this body that we happen to, or our consciousness happens to be in right now,
 
 [01:35:17] Art Bell:  
 Yes.

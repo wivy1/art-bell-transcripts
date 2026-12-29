@@ -1549,10 +1549,10 @@ Not drunk or anything, but extremely exhausted.
 Yes, he in fact was, and I did. I've talked to Dannion many times since then, and I will have Dannion back on the program, and he will be fine.
 
 [02:12:10] Caller 6:  
-Because I don't want a near-death experience that goes all the way with him. Anyway, and another thing I was thinking was with all this hoof and mouth stuff, what's going to happen to all the little crop circle watchers traipsing around the countryside? Are they going to not want them? You know, they're going to have to feet disinfected every second when they come back to town.
+Because I don't want a near-death experience that goes all the way with him. Anyway, and another thing I was thinking was with all this hoof and mouth stuff, what's going to happen to all the little crop circle watchers traipsing around the countryside? Are they going to not want them? You know, they're going to have their feet disinfected every second when they come back to town to keep-
 
 [02:12:31] Art Bell:  
-I don't know. I have this awful feeling. There was an order that went out from McDonald's to the beef industry in America yesterday, and I just have this terrible feeling that we should all enjoy our burgers and our steaks while we can.
+Boy, I don't know. I have this awful feeling. There was an order that went out from McDonald's to the beef industry in America yesterday, and I just have this terrible feeling that we should all enjoy our burgers and our steaks while we can.
 
 [02:12:51] Caller 6:  
 Well, I'm vegetarian, but I'm more concerned about the whether it's going to mess up the crop circle season.

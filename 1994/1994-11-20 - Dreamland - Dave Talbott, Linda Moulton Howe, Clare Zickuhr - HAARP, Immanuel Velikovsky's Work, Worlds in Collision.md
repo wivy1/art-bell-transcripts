@@ -205,8 +205,8 @@ I was about to ask about ancient myths. In other words, a lot of these planets w
 [00:22:58] Dave Talbott:  
 That's the fundamental claim of Velikovsky. I believe that completely. I pursued that area of research for many years. I feel that a definitive argument can be made that the ancient gods were planets or planetary in character. That all of mankind was obsessed with the behavior of the planets, and that the origins of ancient civilization, the origins of the great mythical and symbolic traditions, the first expressions of primitive religions, really all of the distinguishing attributes of civilizations themselves, can be related to man's response to these celestial phenomena.
 
-[00:23:42] Art Bell:  
-If locally it was so totally disruptive, with the orbits perturbing all over the place and close calls or even hits, something had to come along and straighten all that out in view of the present alignment.
+[00:23:41] Art Bell:  
+All right. If locally it was so totally disruptive, with the orbits perturbing all over the place and close calls or even hits, something had to come along and straighten all that out in view of the present alignment.
 
 [00:24:00] Dave Talbott:  
 Well, there is a challenge for anyone working within the Velikovskian tradition as to how to explain dynamically a transition from a catastrophic solar system to a very peaceful and quiet and very regular solar system. And there are physicists who are working diligently in that area. I have to emphasize, Art, I am not a physicist myself, and I have pretty much focused my own attention on the ancient records. But the question you ask is indeed a very valid question, and is being actively discussed now. I do firmly believe, from what I've been able to pick up on these issues theoretically. That the answers are there. That we don't have to go outside of present understanding and so on to come to see how that kind of a transition was made. But the dramatic claim of all of the Velikovskian researchers is that the solar system was only a few thousand years ago very unstable.

@@ -490,10 +490,10 @@ Okay, you're on a speakerphone or something. I can't understand what you're sayi
 Oh no. Okay.
 
 [00:39:16] Art Bell:  
-Oh yes, no, no speakerphones. All right,
+Oh yes, no, no speakerphones.
 
 [00:39:19] Caller 10:  
-Hold on a minute.
+All right, hold on a minute.
 
 [00:39:21] Art Bell:  
 I'm hanging. Cell phones, we have to live with these days, but speakerphones on cell phones? Who knew?

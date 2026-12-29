@@ -118,10 +118,16 @@ This is Michael from Portland, Oregon.
 Yes, Michael.
 
 [00:15:44] Caller 2 (Michael):  
-Listen to you for three years plus, and quick and fast, I have a good humor thing. I think we need to put out movies and putting our nasty one in the movies, doing stupid things, falling on his face, saying something that he believes in, and have manure either spilled against him or
+Listen to you for three years plus, and quick and fast, I have a good humor thing. I think we need to put out movies and putting our nasty one in the movies, doing stupid things, falling on his face, saying something that he believes in, and have manure either spilled against him or-
 
 [00:16:08] Art Bell:  
-Bin Laden. You get him. Well, we've got to get him first. I mean, we have to do this, but we don't have him.
+Bin Laden, you're-
+
+[00:16:09] Caller 2 (Michael):  
+You get him.
+
+[00:16:09] Art Bell:  
+Yeah. Well, we've got to get him first. I mean, we have to do this, but we don't have him.
 
 [00:16:13] Caller 2 (Michael):  
 The point is to do this. I think humor after humor movie, just flick, dump things on where he is living to prove the point that he is really stupid in the eyes of everyone else who has to fight him.

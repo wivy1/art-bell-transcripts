@@ -319,10 +319,22 @@ I don't know, but it's giving me chicken skin just thinking about it. Yeah. I lo
 I'm not sure. I can't.
 
 [00:33:09] Caller 5 (Jason):  
-I'm not sure either. It kind of looks like a girl walking down.
+I'm not sure either. It kind of looks like a girl walking down. I'm not sure.
 
 [00:33:16] Art Bell:  
-I'm not sure. Well, whatever it is, but you know, I've heard so many stories. You always hear in ghost stories about people either appearing or disappearing, right? Absolutely. And you know that that occurs because you hear so many stories. But when do you ever get a photograph of it? Usually it's either a mist or it's a solid person, and you can say, well, you know, that's a real person. It's not a ghost, or that's just somebody who fuzzed it in there. But this one, good Lord, you can see right through part of the person and the rest, and some of the person. It's just the best photograph I've ever seen.
+Well, whatever it is,
+
+[00:33:18] Caller 5 (Jason):  
+But-
+
+[00:33:18] Art Bell:  
+It's- you know, I've heard so many stories. You always hear in ghost stories about people either appearing or disappearing, right?
+
+[00:33:27] Caller 5 (Jason):  
+Absolutely.
+
+[00:33:28] Art Bell:  
+And you know that that occurs because you hear so many stories. But when do you ever get a photograph of it? Usually it's either a mist or it's a solid person, and you can say, well, you know, that's a real person. It's not a ghost, or that's just somebody who fuzzed it in there. But this one, good Lord, you can see right through part of the person and the rest- and some of the person is sol- It's just the best photograph I've ever seen.
 
 [00:33:54] Caller 5 (Jason):  
 It looks like a mist with total form and face and everything.

@@ -350,7 +350,7 @@ Hello there.
 Hi.
 
 [00:40:55] Caller 6:  
-Tape recorder doesn't want. Oh, okay. I think I figured out what the cattle mutilation messages are.
+Oh, tape recorder doesn't want to- Oh, okay. I think I figured out what the cattle mutilation messages are.
 
 [00:41:03] Art Bell:  
 Well, that would be brilliant. So it's a message we should be getting from all these cattle being mutilated. What would the message be?

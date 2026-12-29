@@ -281,13 +281,37 @@ And I'm calling to comment on Iraq.
 Yes.
 
 [00:31:29] Caller 5 (Tara):  
-My son just got back from over there. Thank goodness he was a Marine. And the it's not a conventional war. I don't think that we're going to be able to conquer or win this war on terror with conventional methods like we're doing. Our young women and men are over there now, just getting picked off. And I believe you had a guest on, or George did, several months back or months ago. And his idea I had to totally agree with. What was it? I think we need to send undercover, covert men and over there. And if they shoot our people, We need to retaliate on that area of town or whatever. It's horrible. It is unspeakable.
+My son just got back from over there. Thank goodness he was a Marine. And the it's not a conventional war. I don't think that we're going to be able to conquer or win this war on terror with conventional methods like we're doing. Our young women and men are over there now,
+
+[00:31:48] Art Bell:  
+Mm-hmm.
+
+[00:31:49] Caller 5 (Tara):  
+just getting picked off. And-
+
+[00:31:52] Art Bell:  
+Yeah.
+
+[00:31:52] Caller 5 (Tara):  
+I believe you had a guest on, or George did, several months back or a month or so. And his idea I had to totally agree with. I think we need to-
+
+[00:32:03] Art Bell:  
+What was it?
+
+[00:32:04] Caller 5 (Tara):  
+I think we need to send undercover, covert men in over there. And if they shoot our people, We need to retaliate on that area of town or whatever. It's horrible. It is unspeakable.
 
 [00:32:23] Art Bell:  
 We're doing that right now.
 
 [00:32:25] Caller 5 (Tara):  
-Well, no, I don't think we are. I don't think. Oh. Not what I'm saying. It's like if a missile comes from a certain part of town.
+Well, no, I don't think we are. I don't think-
+
+[00:32:30] Art Bell:  
+Oh.
+
+[00:32:31] Caller 5 (Tara):  
+Not what I'm saying. It's like if a missile comes from a certain part of town.
 
 [00:32:32] Art Bell:  
 Yes.

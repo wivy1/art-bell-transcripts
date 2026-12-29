@@ -2441,7 +2441,13 @@ Oh, I'm sorry.
 Yes, it's very important.
 
 [02:41:33] Caller 18:  
-I wanted to know if there is control over the hurricanes. Would it be possible to control the humidity over west of the Rocky Mountains and east of the Sierras by converting our desert into a lush Great Plains or similar situation?
+I wanted to know if there is control over the hurricanes. Would it be possible to control the humidity over west of the Rocky Mountains and east of the Sierras
+
+[02:41:48] Art Bell:  
+Okay.
+
+[02:41:48] Caller 18:  
+by converting our desert into a lush Great Plains or similar situation?
 
 [02:41:56] Art Bell:  
 Okay, converting the take doing something as incredible as converting a desert into arable, good growing land, whatever.

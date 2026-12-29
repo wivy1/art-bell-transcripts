@@ -1479,10 +1479,16 @@ And the reason I hang out there is because I like the FM. I like the quality of 
 Mr. Bell. This is Andrew in Fritzland. Oh, oops, I mean Phoenix.
 
 [02:10:09] Art Bell:  
-Well, it's Fritzland. Yeah, that's all right.
+Well, it's Fritzland.
+
+[02:10:09] Caller 13 (Andrew):  
+How are you doing today?
+
+[02:10:11] Art Bell:  
+Yeah, that's all right. Fine.
 
 [02:10:13] Caller 13 (Andrew):  
-Fine. Good. Guest suggestion.
+Good. Guest suggestion.
 
 [02:10:16] Art Bell:  
 Sure.
@@ -1713,10 +1719,10 @@ All of that could be true.
 So what does the Bible's belief in Armageddon do?
 
 [02:19:02] Art Bell:  
-Your suggestion, of course, is that it's it it it's a self-perpetuating
+Your suggestion, of course, is that it's it it it's a self-perpetuating thing.
 
 [02:19:08] Caller 16 (Brian):  
-Thing. Right.
+Right.
 
 [02:19:10] Art Bell:  
 I've considered that really carefully and don't reject it as absolutely possible. And so the antithesis of everything that we've talked about tonight is certainly possible. And it may be that as you can cure people, you can kill them. In fact, in a way, we touched on that with the doctor a little bit earlier, didn't we? Remember this from the other night? We'll be right back.

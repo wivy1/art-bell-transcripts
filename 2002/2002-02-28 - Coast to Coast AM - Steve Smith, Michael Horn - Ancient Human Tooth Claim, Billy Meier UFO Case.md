@@ -254,7 +254,13 @@ Yeah. So this one was tagged at I think 4,300 feet, and he was just seeing what 
 Well, how has this affected the two of you? You know, your dad, Bill, obviously, as you say, is sort of still nonplussed, but you and your brother.
 
 [00:21:45] Steve Smith:  
-We've talked about it. I mean, it's just you know what can you say? It's staggering implications. That I mean, that's I believe that I looked up that's Jurassic, you know, raptors and T. rex and all that mess. Hundred million. Yeah. Yes. Oh, yes. So you know, here humanoids of some type, a child back then, and you know the way the sedimentary rock forms, this thing had to have fallen down into the water, fallen on the bottom, and then layer after layer of sediment built up on it for millions and millions of years. This was in solid rock, you know. Right. You know what should we do from here? I wonder. In other words, I haven't a clue.
+We've talked about it. I mean, it's just you know what can you say? It's staggering implications. That I mean, that's I believe that I looked up that's Jurassic, you know, raptors and T. rex and all that mess. Hundred million. Yeah. Yes. Oh, yes. So you know, here humanoids of some type, a child back then, and you know the way the sedimentary rock forms, this thing had to have fallen down into the water, fallen on the bottom, and then layer after layer of sediment built up on it for millions and millions of years. This was in solid rock, you know.
+
+[00:22:26] Art Bell:  
+Right. You know, what should we do from here, I wonder? In other words,
+
+[00:22:30] Steve Smith:  
+I haven't a clue.
 
 [00:22:30] Art Bell:  
 Well, we have a lot of resources because we have a lot of investigative tools and people that are willing to devote time to examination of this sort of thing.

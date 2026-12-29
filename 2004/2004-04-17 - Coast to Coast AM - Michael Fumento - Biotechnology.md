@@ -1532,7 +1532,7 @@ And no-
 So that's, you know, in my pecking order, that's my greatest, much greater concern than bioterrorism.
 
 [02:07:14] Art Bell:  
-Now, you see, I feel exactly the opposite. And here's the reason I feel that way, Michael, because a dirty nuke or even a regular nuke, if it goes off, there's going to be an area of devastation, and anyway, it's going to end up to be a regional, horrible as it would, it would be a regional event. But the prospect of real serious bioterrorism is potentially a worldwide event. I said potentially a worldwide event. Can you argue with that?
+Now, you see, I feel exactly the opposite. And here's the reason I feel that way, Michael, because a dirty nuke or even a regular nuke, if it goes off, there's going to be an area of devastation, and anyway, it's going to end up to be a regional, horrible as it would, it would be a regional event. But the prospect of real serious bioterrorism is potentially a worldwide event. I said potentially a worldwide event. You have- Can you argue with that?
 
 [02:07:49] Michael Fumento:  
 No, not at all, which is again why we have to have just as many layers as possible. Everything from, you know, sending spies into these countries to having people in think tanks, not like my think tank, but there's talk that we, the government convenes groups of science fiction writers-

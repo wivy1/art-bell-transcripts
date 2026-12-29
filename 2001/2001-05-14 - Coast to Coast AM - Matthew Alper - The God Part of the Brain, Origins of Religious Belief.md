@@ -753,10 +753,10 @@ Is for every planet like Earth that has organic matter that has given emergence 
 So we might be the only one.
 
 [01:23:12] Art Bell:  
-Yeah, she's using the evidence of all that and so perfect to allow everything that is right now.
+Yeah, she's using the evidence of all that is and so perfect to allow everything that is right now.
 
 [01:23:18] Caller 1:  
-And
+And, and one other thing, Art.
 
 [01:23:19] Art Bell:  
 But the problem with that argument is though that it could be that it all is that way because it that's the only way it could be to allow for us, and it could be evolution as opposed to creation just as easily.

@@ -1580,7 +1580,7 @@ I do pay attention to them because I've always been interested in ghost stories.
 And if you did.
 
 [01:44:29] Tess Gerritsen:  
-I would be. I would. It would. You know what? It would make me rethink entirely my whole view of the world and of life in general. You're talking to the original skeptic, and even though I am so fascinated by the paranormal, I'm just always looking for proof. And I guess it's one of those things you can't find.
+I would be. I would. It would. You know what? It would make me rethink entirely my whole view of the world and of life in general. You're talking to the original skeptic, and even though I am so fascinated by the paranormal, I'm just always looking for proof. And I guess it's one of those things you can't find very often.
 
 [01:44:47] Art Bell:  
 Is it possible to actually go through medical school and all that's required to get to be a doctor, and have a religious belief surviving?

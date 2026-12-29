@@ -599,7 +599,13 @@ Which, if you studied Cipro, which I had, even in the Physicians' Desk Reference
 Well, the government itself was issuing Cipro to those exposed, right?
 
 [01:11:26] Leonard Horowitz:  
-Yes. And you know, if you followed the whole story from three years earlier, as I had, you saw that unprecedented. Somehow, the pharmaceutical powers and that one company, whose name I will not mention, who owns Cipro, somehow wheeled and dealed and got the Food and Drug Administration to do something they've never done. That is unprecedented selection of one single hyperexpensive antibiotic.
+Yes.
+
+[01:11:26] Art Bell:  
+So it- it was-
+
+[01:11:27] Leonard Horowitz:  
+And you know, if you followed the whole story from- from three years earlier, as I had, you saw that unprecedented. Somehow, the pharmaceutical powers and that one company, whose name I will not mention, who owns Cipro, somehow wheeled and dealed and got the Food and Drug Administration to do something they've never done. That is unprecedented selection of one single hyperexpensive antibiotic.
 
 [01:11:53] Art Bell:  
 Right.
@@ -959,13 +965,19 @@ Yes, Doctor, but you've got to admit that what you're giving us this morning is,
 Well, again, those people are simply at a disadvantage because they haven't looked at the documentation that we publish.
 
 [01:37:36] Art Bell:  
-Okay, all right. East of the Rockies, you're on the air with Doctor Horowitz. Good morning. Hello.
+Okay, all right. East of the Rockies, you're on the air with Doctor Horowitz. Good morning.
 
 [01:37:41] Caller 2 (Frank):  
-Hello. Yes, hello. Good morning.
+Hello.
+
+[01:37:42] Art Bell:  
+Hello.
+
+[01:37:42] Caller 2 (Frank):  
+Yes, hello. Good morning.
 
 [01:37:43] Art Bell:  
-Yes, where are you?
+Yes. Yes, where are you?
 
 [01:37:44] Caller 2 (Frank):  
 Yes, this is Frank calling from Western Pennsylvania.

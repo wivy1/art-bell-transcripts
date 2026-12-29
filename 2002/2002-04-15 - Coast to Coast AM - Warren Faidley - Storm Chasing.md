@@ -131,7 +131,13 @@ What can happen is that the I appreciate the call. What can happen is that the j
 Hi, this is Denny in Pahrump.
 
 [00:19:43] Art Bell:  
-Pahrump. Hi there. Hi. Tell 'em what it was like.
+Pahrump. Hi there.
+
+[00:19:44] Caller 3 (Denny):  
+Hi.
+
+[00:19:44] Art Bell:  
+Tell 'em what it was like.
 
 [00:19:46] Caller 3 (Denny):  
 Pretty bad. I don't know what happened, but I something possessed me to walk across the street to the gas station.
@@ -650,10 +656,16 @@ But I just thought it ought to be mentioned.
 I appreciate your mentioning it. Yes, one of them fell 150 feet out of a tree to, I believe, her demise. I read the story on it. I think yesterday. Very sad, and I guess they felt they had accomplished their goal, and were on the way home, and you know that happened. On our local line, you're on the air. Hello.
 
 [00:42:40] Caller 12:  
-Oh well, let me turn the radio down here.
+Hold on, let me turn the radio down here.
 
 [00:42:42] Art Bell:  
-Yep. Okay. Please.
+Yep.
+
+[00:42:42] Caller 12:  
+Okay.
+
+[00:42:43] Art Bell:  
+Please.
 
 [00:42:43] Caller 12:  
 Hi there.
@@ -2198,7 +2210,13 @@ And it doesn't.
 It doesn't. You know, one element fails to arrive at the right time.
 
 [02:50:57] Art Bell:  
-See, that's the danger of what happened to us. They give us these big wind forecasts a lot, and it never happens. And people get complacent. They think, Oh yeah, right. And then all of a sudden, it exceeds the forecast, and nobody was ready. There was some of that went on in our area today. Warren, hold on. We'll go to the phones when we get back. How about that? Okay. All right. Done deal. We will be right back.
+See, that's the danger of what happened to us. They give us these big wind forecasts a lot, and it never happens. And people get complacent. They think, Oh yeah, right. And then all of a sudden, it exceeds the forecast, and nobody was ready. There was some of that went on in our area today. Warren, hold on. We'll go to the phones when we get back. How about that?
+
+[02:51:18] Warren Faidley:  
+Okay.
+
+[02:51:18] Art Bell:  
+All right. Done deal. We will be right back.
 
 [02:51:49] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505. No matter what time you catch Coast to Coast AM with Art Bell, it's always midnight in the desert.

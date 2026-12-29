@@ -146,7 +146,13 @@ That was in Virginia.
 What kind of work was he doing?
 
 [00:14:08] Stephen Quayle:  
-His specialty was DNA sequencing analysis as it relates to Ebola, HIV. Now remember the great Spanish flu epidemic of 1918. We had some of our people from Fort Detrick and the military go and dig up some cadavers and recultivate the Spanish flu. 20 million people died. So do you see when it's when I see everybody who's linked to Ebola being basically wasted?
+His specialty was DNA sequencing analysis as it relates to Ebola,
+
+[00:14:15] Art Bell:  
+Oh my God.
+
+[00:14:15] Stephen Quayle:  
+HIV, and influenza. Now remember the great Spanish flu epidemic of 1918. We had some of our people from Fort Detrick and the military go and dig up some cadavers and recultivate the Spanish flu. 20 million people died. So do you see when it's when I see everybody who's linked to Ebola being basically wasted?
 
 [00:14:38] Art Bell:  
 Now one could imagine a scenario where the terrorist had wheeled around a lot of money, and then let's just imagine for a second they finally got what they wanted from these guys. As just a scenario, of course, what would they do with these guys prior to using this almost doomsday concoction that we're imagining here? Well, they probably would murder these guys because otherwise the trail would go back to them, right?
@@ -1010,13 +1016,19 @@ Yes.
 Okay.
 
 [01:11:29] Red Elk:  
-Anyway, and the creator had already created humans here, and you were talking about those humans last night, the original ones, the ones that we call Yeti and Bigfoot and stuff.
+Anyway, and the creator had already created humans here, and you were talking about those humans last night, the original ones, the ones that we call Yeti and Bigfoot and stuff. And, um-
 
-[01:11:44] Art Bell:  
-And you agree with that? They were the original humans.
+[01:11:45] Art Bell:  
+You, you-
+
+[01:11:45] Red Elk:  
+Anyway-
+
+[01:11:46] Art Bell:  
+You agree with that? They were the original humans?
 
 [01:11:48] Red Elk:  
-They are the original humans. It's not a matter of where they're still here.
+They are the original humans. It's not a matter of were. They're still here.
 
 [01:11:57] Art Bell:  
 So I believe yes.
@@ -1358,7 +1370,7 @@ Excuse me, but the white ancestors on my white side-you know, your own ancestors
 Mm-hmm.
 
 [01:41:09] Red Elk:  
-And by white, I'm encompassing all colors other than Indian, okay, and we've all had our fables, our myths, our tales, our fairies, and little people, and over the ages, it became that, but that did not stop that, and these things do exist, these beings do exist, and you know, in my training, I've learned how to have them come to me or me go to them or whatnot, and even sit down and I don't drink beer, but to the elves, you know, if I know they're coming, I'll go out and buy a couple of beers or three or four beers depending on and we'll sit down and chat and good little people. Then there's the other kind, you know, the bad side. But a lot of those bad side little people are much more recent. They're from the last two earth flips.
+And by white, I'm encompassing all colors other than Indian, okay, and we've all had our fables, our myths, our tales, our fairies, and little people, and over the ages, it became that, but that did not stop that, and these things do exist, these beings do exist, and you know, in my training, I've learned how to have them come to me or me go to them or whatnot, and even sit down and I don't drink beer, but to the elves, you know, if I know they're coming, I'll go out and buy a couple of beers or three or four beers depending how many are coming, and we'll sit down and chat and good little people, good little people. Then there's the other kind, you know, the bad side. But a lot of those bad side little people are much more recent. They're from the last two earth flips.
 
 [01:42:18] Art Bell:  
 Earth flips.
@@ -1376,9 +1388,15 @@ Yes. And they're doing it now too.
 All right, there is a story, Red Elk, that years ago now I first heard about a group of scientists in Siberia who had drilled the very deepest hole in the ground ever drilled, and this was confirmed. This story was confirmed. We have the printed version of it on my website. Lowered, actually heard as they were drilling this hole, some pretty horrible sounds. We should get the printed version of this, I suppose, up on my website because a lot of people doubt that it's true. But it was it actually ran. I think it was Reuters, I can't recall. At any rate, they lowered microphones into the ground, hearing faintly what they were hearing. They were very concerned when they reached this level, and I don't know how many thousand feet down they were. But they lowered mics, microphones into the ground, and recorded a sound. And I have a recording which is allegedly that recording, and I'm going to play it for you, and I'm going to play it for Red Elk, and see what his reaction is. Here that recording is. Listen carefully. Red Elk, that's it.
 
 [01:44:52] Red Elk:  
-Yes, I've heard it many times. I heard it the original night you played it. I understand that the Lucifer and those of him have great power, a tremendous power. And even though Hades exists in a sense in your own mind when you pass over, I've talked to ghosts. They won't go because they're afraid they're going to go down there. But nevertheless, they have the ability to pull out the out of this mind hell if you want, which is a real place. These people and put them into torture chambers, torture caves, torture hell, and play with them. Go around to stab them, bite them, eat them, kill them.
+Yes, I've heard it many times. I heard it the original night you played it. I understand that the Lucifer and those of him have great power, a tremendous power. And even though Hades exists in a sense in your own mind when you pass over, I've talked to ghosts. They won't go because they're afraid they're going to go down there. But nevertheless, they have the ability to pull out the out of this mind hell if you want, which is a real place. These people and put them into torture chambers, torture caves, torture hell, and play with them. Go around to stab them, bite them, eat them,
 
 [01:45:44] Art Bell:  
+Well, it sure-
+
+[01:45:44] Red Elk:  
+kill them, but they don't die.
+
+[01:45:46] Art Bell:  
 It sounded like that's what we were hearing.
 
 [01:45:48] Red Elk:  

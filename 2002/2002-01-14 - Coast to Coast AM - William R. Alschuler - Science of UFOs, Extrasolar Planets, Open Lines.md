@@ -208,10 +208,10 @@ Yeah. Okay. Thank you very much. You know, I should have commented on that at th
 Hello, Art.
 
 [00:25:13] Art Bell:  
-Yes.
+Yes. Hi.
 
 [00:25:13] Caller 6:  
-Hi. Hey, how you doing?
+Hey, how you doing?
 
 [00:25:14] Art Bell:  
 I'm okay, sir. Where are you?
@@ -2138,7 +2138,13 @@ Sure, sir. Sure.
 Software.
 
 [02:24:25] Art Bell:  
-Wildcard line at 775-727-1295. Want to put a particular brand name on the air? Oh, I'm sorry. There are many, many pieces of software out there right now. Many companies make software which will allow you to record audio on your computer that on your hard drive. That's very common. Let's leave it at that.
+Wildcard line at 775-727-1295. Want to put a particular brand name on the air?
+
+[02:24:33] Caller 16:  
+Oh, I'm sorry.
+
+[02:24:34] Art Bell:  
+I, uh, there are many, many pieces of software out there right now. Many companies make software which will allow you to record audio on your computer that on your hard drive. That's very common. Let's leave it at that.
 
 [02:24:46] Caller 16:  
 Okay. Okay. And my question for the professor is, and I jumped in a little late, so if you've already spoken about this, I apologize. But brown dwarfs, and if they would possibly be heading in our direction, what damage they could pose, and any satellites or planets they might have orbiting around them, if that's a possibility, and if life could possibly be on those.

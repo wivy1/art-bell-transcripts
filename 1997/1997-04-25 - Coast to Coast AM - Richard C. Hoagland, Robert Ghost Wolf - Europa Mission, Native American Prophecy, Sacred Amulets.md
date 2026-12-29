@@ -572,7 +572,13 @@ Mm
 So that's the information operator there.
 
 [00:50:50] Richard C. Hoagland:  
-Yes. Okay. And now you just ask for ABC News Nightline.
+Yes.
+
+[00:50:51] Art Bell:  
+Okay.
+
+[00:50:51] Richard C. Hoagland:  
+And now you just ask for ABC, ABC News Nightline.
 
 [00:50:54] Art Bell:  
 Right.
@@ -815,7 +821,13 @@ It's absolutely doesn't make any any conscious sense.
 And it lends credibility to the idea that, in fact, they know damn well what's there and has been there for a long time and been here for a long time, and they don't want the information out yet.
 
 [01:19:58] Robert Ghost Wolf:  
-Well, it's sort of the same thing that's going on with the moon, isn't it? Yeah. They know what's going on in the moon. They've got the undeniable photographs of it, and some of those photographs were even published in early issues of Life magazine, which you now cannot get any longer, and the photographs are now unattainable and unavailable. And if you write to them for copies of the negatives or the photographs, they're just simply not there. Sort of like when you pull up on your net site, 404 Not Found.
+Well, it's sort of the same thing that's going on with the moon, isn't it?
+
+[01:20:02] Art Bell:  
+Yes!
+
+[01:20:02] Robert Ghost Wolf:  
+They, they know what's going on on the moon. They've got the undeniable photographs of it, and some of those photographs were even published in early issues of Life magazine, which you now cannot get any longer, and the photographs are now unattainable and unavailable. And if you write to them for copies of the negatives or the photographs, they're just simply not there. Sort of like when you pull up on your net site, 404 Not Found.
 
 [01:20:26] Art Bell:  
 Yeah.
@@ -2736,13 +2748,19 @@ Yeah.
 Ah, Bill.
 
 [04:49:36] Caller 27 (Bill):  
-I really appreciate your show. Thank you. And I believe your name is Wolf. Ghost Wolf. Ghost Wolf.
+I really appreciate your show.
 
-[04:49:43] Robert Ghost Wolf:  
-Yes.
+[04:49:38] Art Bell:  
+Thank you.
 
-[04:49:46] Caller 27 (Bill):  
-My question is, man. Okay. The quickening. The part I want to speak about the quickening. A lot of people speak has spoken about this when I was a child about the San Francisco Bay Area that falling into the ocean. Is it anything as far as the premonition that you have upon that right there?
+[04:49:39] Caller 27 (Bill):  
+And I believe your name is Wolf?
+
+[04:49:42] Art Bell:  
+Ghost Wolf. Ghost Wolf.
+
+[04:49:43] Caller 27 (Bill):  
+Yes. My question is, man. Okay. The quickening. The part I want to speak about the quickening. A lot of people speak has spoken about this when I was a child about the San Francisco Bay Area that falling into the ocean. Is it anything as far as the premonition that you have upon that right there?
 
 [04:50:04] Art Bell:  
 All right. Well, let's ask. Yeah. A lot of people talk about California cracking off, falling off, all the rest of it. Is there any a prophecy you know of that supports that, Robert?

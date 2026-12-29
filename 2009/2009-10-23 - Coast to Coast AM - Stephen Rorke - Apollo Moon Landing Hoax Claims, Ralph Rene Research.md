@@ -240,6 +240,9 @@ They had to. You can see it. Look, we're looking through the atmosphere here on 
 [00:54:16] Stephen Rorke:  
 Well, you would think.
 
+[00:54:16] Art Bell:  
+They had to.
+
 [00:54:17] Stephen Rorke:  
 Well, if you want to play cut nine, we can hear from Armstrong and Collins, who are quite conflicted on the issue of seeing stars.
 
@@ -1063,10 +1066,10 @@ Okay, thank you.
 All right, thank you very much for the call. And let's go to a wildcard line and say, John in Long Beach, your turn.
 
 [02:21:44] Caller 15 (John):  
-Art, it's great to hear you again. You might not remember this, but I was a newspaper reporter in Long Beach, and I was going to come over in Pahrump many years ago, and I'm still in the newspaper business and be on your on spend a night on the on you on the show. But then a couple things happened that didn't happen, but I always regretted that.
+Art, it's great to hear you again. You might not remember this, but I was a newspaper reporter in Long Beach, and I was going to come over in Pahrump many years ago, and I'm still in the newspaper business and be on your on spend a night on the on you on the show. But then a couple things happened that didn't happen, but I always regretted that I didn't get a chance to-
 
 [02:22:01] Art Bell:  
-Well, come see me now.
+Well, come, come see me now.
 
 [02:22:03] Caller 15 (John):  
 Yeah, I'll go to Manila. I'll stop in. But I wanted to say, you know, I lived in Cincinnati at one time, and Neil Armstrong, of course, teach taught at University of Cincinnati, and the guy was like a hermit. He wouldn't talk about anything, and it always gave me pause a little bit. His unwillingness, of course, Aldrin will sign anything. I have actually, I did a story on him once, and he signed my hometown newspaper this picture of the footprint in the moon. You know, he'll sign anything, but Armstrong always gave me pause a little bit. He seemed like a stand-up guy, you know. And but he just won't talk about this, and it made me think that maybe he was hiding something. And just to make an addendum, one other comment quickly, you know, once people, even a person, makes it digs his heels in about a point, it's hard to get them off of it. And if the government did this, we will never know the truth about it. They'll do anything to keep it keep us from knowing about it because they can never admit it. It's almost like UFOs; it would change our religious structure, everything, you know, aliens. It would change every way we look at things. You know, going to work the next day wouldn't mean as much. They have too much involved in this to ever come off the with the truth. So when you say that search for the truth will eventually happen, I doubt it, even though I agree with a lot of your questions about this. But I mean, do you think the government would ever admit it under any circumstances? And also,

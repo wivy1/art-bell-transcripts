@@ -1193,10 +1193,10 @@ Hi.
 Welcome back. I'm sorry we got reduced to one phone, but such is the-
 
 [01:37:59] Tricia McGill:  
-Actually, we've got another phone now. We dug it out real fast and plugged it in. If you want to call on that other number, the three nine five number,
+Actually, we've got another phone now. We dug it out real fast and plugged it in. If you want to call on that other number, the three nine five number, fine.
 
 [01:38:08] Art Bell:  
-Fine. Okay. Well, once we're back on the air here, I can't do it.
+Okay. Well, once we're back on the air here, I can't do it.
 
 [01:38:13] Tricia McGill:  
 Oh, we can't.
@@ -1484,10 +1484,10 @@ All right.
 I'm glad he was the first one that screwed up.
 
 [01:49:57] Art Bell:  
-Yeah, I understand that both of you are doctors, and that both of you would use the name of the drug by accident, which we just did.
+Yeah, I understand that both of you are doctors, and that both of you would use the name of the drug by accident, which we just did. So...
 
 [01:50:09] Tricia McGill:  
-So. Yeah.
+Yeah.
 
 [01:50:10] Art Bell:  
 Anyway. Your answer, then, Doctor, is you would be a control for Doctor McGill under these circumstances.
@@ -2834,7 +2834,7 @@ Not specifically. Not really.
 Okay, it's coming back from Brian Head, Utah, towards Vegas. Okay. Okay. Anyway, just as I pulled around the corner, I noticed there was this horrible wreck where two of those gigantic trucks that are like double-you know what I'm saying-double container trucks.
 
 [03:00:22] Art Bell:  
-Yes. Oh, I know.
+Yes. Oh, I know them.
 
 [03:00:23] Tricia McGill:  
 Okay, they had crashed head-on. If I had been four minutes earlier, I would have been right in the middle of it in a compact car, and I would have died instantly. As it was, I was there on the site to send two dead people to the light because I sensed that they were confused and they were hanging around their bodies. I sent them both to the light, both dead drivers of the trucks. Okay, this is my perception anyway. And then, after clearing the road of the one was hauling lettuce, the other one cat food. After clearing that out of the way, my husband and I were the first ones to get through. I took a picture of this. As I was putting the camera back in my purse, guess what I saw?
@@ -2924,10 +2924,16 @@ Half the time, when you consider the Clinton thing, you want to die. No, it's no
 Well, now some I have to admit, some religions do still go back on that old what I call fire and brimstone stuff.
 
 [03:03:51] Art Bell:  
-Yeah, and surely you've heard religion called the opiate of the masses. Of course. Okay. Yeah.
+Yeah, and surely you've heard religion called the opiate of the masses.
+
+[03:03:55] Tricia McGill:  
+Of course.
+
+[03:03:55] Art Bell:  
+Okay, well -
 
 [03:03:56] Tricia McGill:  
-In fact, I'm the first one to say that organized religion has been a control method. But today, I don't think the average person is totally controlled. Well, I may be speaking out of turn here. I don't think the majority of people.
+Yeah. In fact, I'm the first one to say that organized religion has been a control method. But today, I don't think the average person is totally controlled. Well, I may be speaking out of turn here. I don't think the majority of people.
 
 [03:04:13] Art Bell:  
 I think Dennis has a point.

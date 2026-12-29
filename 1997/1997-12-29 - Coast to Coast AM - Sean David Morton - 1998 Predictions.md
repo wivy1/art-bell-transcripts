@@ -740,7 +740,13 @@ No, no, no. Unless you live in Montana or something, I think it's, you know, the
 So you're right. You're right. A land every 50 years would change hands, one way or the other.
 
 [00:52:18] Sean David Morton:  
-One way or the other, and you're seeing the economic cycle. It's just that's occurring now in the United States, and it's my belief that the cycle of the U.S. and well, you know, hopefully we've got some time tonight because we'll go through. I've got this whole list of things we'll go through as to what we're seeing. The it's my belief that everybody believes that the United States was begun in 1776. You know, July 4th and Independence Day, but that's just when we declared our independence. We didn't actually become a nation until there was the ratification of the Bill of Rights, and that was in September 27th of 1991. Was actually George Washington took the oath of office as president of these United States April 30th of 1789. But then the Articles of Confederation and the actual Bill of Rights were then signed and ratified, and the 13 colonies finally did not come together under a sort of a unified government until 1791.
+One way or the other, and you're seeing the economic cycle. It's just that's occurring now in the United States, and it's my belief that the cycle of the U.S. and well, you know, hopefully we've got some time tonight because we'll go through. I've got this whole list of things we'll go through as to
+
+[00:52:31] Art Bell:  
+Oh, I have time.
+
+[00:52:32] Sean David Morton:  
+what we're seeing. The it's my belief that everybody believes that the United States was begun in 1776. You know, July 4th and Independence Day, but that's just when we declared our independence. We didn't actually become a nation until there was the ratification of the Bill of Rights, and that was in September 27th of 1991. Was actually George Washington took the oath of office as president of these United States April 30th of 1789. But then the Articles of Confederation and the actual Bill of Rights were then signed and ratified, and the 13 colonies finally did not come together under a sort of a unified government until 1791.
 
 [00:53:15] Art Bell:  
 All right. Why is this distinction important?
@@ -1091,10 +1097,16 @@ Okay, let's go through that because I just did get my notes out here. A lot of p
 Is this like that group that was putting liens on the federal government? And there's sort of a whole group in one part of Idaho that's very intent on doing this kind of thing.
 
 [01:31:12] Sean David Morton:  
-Yeah, I don't know. I'm not familiar with it. I'm just saying that just as in Montana, as there was focus on the Freemen and the Freemen's concerns, there's also going to be focus on Idaho, and it's going to have to do with once again a fight. I think with the federal government over possession of land, but it's going to be some kind of landmark decision in Idaho. Do you see a thing like that in Nevada? A while back.
+Yeah, I don't know. I'm not familiar with it. I'm just saying that just as in Montana, as there was focus on the Freemen and the Freemen's concerns, there's also going to be focus on Idaho, and it's going to have to do with once again a fight. I think with the federal government over possession of land, but it's going to be some kind of landmark decision in Idaho.
+
+[01:31:31] Art Bell:  
+Do you see it as a -
+
+[01:31:32] Sean David Morton:  
+You had a thing like that in Nevada a while back. You had -
 
 [01:31:33] Art Bell:  
-Do you see it as? Oh, we did. Yes. As a matter of fact, here in my county, they were chasing feds with bulldozers. It was really cool. But do you see another thing like Waco or something very violent? Do you see it manifesting as a violent thing?
+Do you see it as a - oh, we did. Yes. As a matter of fact, here in my county, they were chasing feds with bulldozers. It was really cool. But do you see another thing like Waco or something very violent? Do you see it manifesting as a violent thing?
 
 [01:31:48] Sean David Morton:  
 No, it's a lawsuit. Some kind of lawsuit, but it achieves a lot of national attention because it starts out as a confrontation. It has to do between environmentalists and business people. I don't know if they're loggers or miners or what's going on, but there's a lot of political heat happening in the northern part of Idaho.

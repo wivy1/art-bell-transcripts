@@ -329,7 +329,13 @@ Well, see there you are, you and Tim Russert. Thanks.
 Have a good night, man.
 
 [00:38:04] Art Bell:  
-All right, see you later. Wildcard line, you're on the air. Hello. Oh, hello. Hello. It's yet another cell phone, ladies and gentlemen.
+All right, see you later. Wildcard line, you're on the air. Hello.
+
+[00:38:07] Caller 6:  
+Oh, h- hello?
+
+[00:38:09] Art Bell:  
+Hello. It's yet another cell phone, ladies and gentlemen.
 
 [00:38:13] Caller 6:  
 Oh, hey, Art, how's it going?
@@ -365,10 +371,10 @@ Well, I was thinking more about the volatility of what you're carrying.
 Well, you remember what William Donaldson said.
 
 [00:38:53] Art Bell:  
-Actually, I actually I do. Yes. Yeah.
+Actually, I, I actually I do. Yes. Uh-huh.
 
 [00:38:55] Caller 6:  
-It's not as flammable as that everyone thinks it is.
+Yeah, it's, it's not as flammable as everyone thinks it is.
 
 [00:38:58] Art Bell:  
 That's a good point. All right. Well, anyway, what's up?
@@ -1298,13 +1304,19 @@ Sure.
 Well, no one knows how much uranium fuel is in the closet. There are no accountings for this because the commissars were very careful in, you know, squirreling away uranium fuel for a rainy day. Well, that rainy day never came. The Soviet Union broke apart, and who knows how much enriched uranium the Russians really have? They don't. They themselves don't really know, and that's frightening. When I talked to some bomb scientists who went to Russia, and they told me that they were shaken when they realized that even the Russians don't know how much uranium fuel is floating around. So you know, this is the price we paid for going into the peaceful atom.
 
 [01:44:02] Art Bell:  
-You know, after a lecture like this, I'm tempted to ask you about your old scales. Remember, type zero, type one, type two, type three.
+You know, after a lecture like this, I'm tempted to ask you about your old scales. Remember, type zero, type one,
 
-[01:44:11] Michio Kaku:  
-That's right. Right.
+[01:44:12] Michio Kaku:  
+Mm-hmm. Right.
 
 [01:44:13] Art Bell:  
-I mean, it's a little depressing listening to what you just said. If you fully grasp it, and it would seem to me that if I were to ask you now, our chances of making it to what is it a full type one?
+type two, type three.
+
+[01:44:14] Michio Kaku:  
+That's right.
+
+[01:44:15] Art Bell:  
+Right. I mean, it's a little depressing listening to what you just said. If you fully grasp it, and it would seem to me that if I were to ask you now, our chances of making it to what is it a full type one?
 
 [01:44:26] Michio Kaku:  
 Type one.

@@ -122,7 +122,7 @@ Well, consider the word you just used, evolving. Evolving, it's motion, right?
 Yes.
 
 [00:25:32] Art Bell:  
-Yes. And we evolve with what time? The passage of time causes evolution. I'm sorry, we've got time.
+Yes. And we evolve with what? Time. The passage of time causes evolution. I'm sorry, we've got time.
 
 [00:25:45] Caller 2:  
 Okay. One more thing.
@@ -2648,10 +2648,22 @@ Sure,
 Because I'm a late caller. The other thing is, I don't know where you're taking off from. I just tuned in a while ago.
 
 [02:35:09] Art Bell:  
-Oh, you did. Yeah. He's taking off from a point in Oregon, a place in Oregon. Okay. What is your question?
+Oh, you did.
+
+[02:35:10] Caller 11:  
+Yes.
+
+[02:35:10] Art Bell:  
+He's taking off from a point in Oregon, a place in Oregon.
+
+[02:35:15] Caller 11:  
+Okay.
+
+[02:35:15] Art Bell:  
+What is your question?
 
 [02:35:16] Caller 11:  
-Then landing.
+And then landing.
 
 [02:35:17] Art Bell:  
 In a place in Oregon.

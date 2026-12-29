@@ -3155,10 +3155,19 @@ That's a big new one.
 East of the Rockies, you're on the air with Father Malachi Martin. Hi.
 
 [03:16:29] Caller 15 (Mike):  
-Hello. Hello. This is Mike in Minnesota.
+Hello.
+
+[03:16:29] Art Bell:  
+Hello.
+
+[03:16:30] Caller 15 (Mike):  
+This is Mike in Minnesota.
 
 [03:16:32] Art Bell:  
 Hi, Mike.
+
+[03:16:32] Malachi Martin:  
+Hello, Mike.
 
 [03:16:32] Caller 15 (Mike):  
 You guys were talking about Luciferians before, and I got something I clipped out a couple years ago that has something to do with these this cult.
@@ -3260,7 +3269,16 @@ A very tortured individual, and he does deserve our prayers, no matter how he en
 Yes, west of the Rockies, you're on the air with Father Malachi Martin. Hi.
 
 [03:20:46] Caller 16:  
-Hi, Father, and hi, Art. Hi. Hi. If it's easier to get, I think it's easier to get in heaven to get you on this line.
+Hi, Father, and hi, Art.
+
+[03:20:48] Art Bell:  
+Hi.
+
+[03:20:48] Malachi Martin:  
+Hi.
+
+[03:20:49] Caller 16:  
+If it's easier to get... I think it's easier to get in heaven than get through on this line, but...
 
 [03:20:55] Art Bell:  
 Well, since you've made it here, you may have a chance there. Continue. Continue.

@@ -392,16 +392,22 @@ No, we're talking about that.
 Okay. Well, I've got a really interesting theory. I'll start with the frogs. You've noticed that the mutations in the frogs, as of late, the media's briefly touched on that.
 
 [00:33:14] Art Bell:  
-I meant to mention. I've got it in the other room, someplace. Today it rained frogs. Yeah, I forgot to bring it.
+I meant to mention. I've got it in the other room, someplace. Today it rained frogs.
+
+[00:33:20] Caller 5:  
+Yeah.
+
+[00:33:20] Art Bell:  
+I forgot to bring it. Damn it.
 
 [00:33:22] Caller 5:  
-Well,
+Well, well, are you still there, Art?
 
-[00:33:22] Art Bell:  
-Well, are you still there?
+[00:33:23] Art Bell:  
+Yeah, I'm here.
 
-[00:33:23] Caller 5:  
-Yeah, I'm here. Okay. Yeah. Well, what's? I know exactly what's causing. I don't know why they're raining frogs, but I do know why they're mutating, and it's the UVB rays. And
+[00:33:24] Caller 5:  
+Okay. Yeah. Well, what's- I know exactly what's causing. I don't know why they're raining frogs, but I do know why they're mutating, and it's the UVB rays. And
 
 [00:33:38] Art Bell:  
 Why are you maniacal?
@@ -1319,10 +1325,16 @@ Yes, in fact, one of the many issues I think about over the years. There were a 
 All right, you have said that you consider it highly unlikely that there is even a covert program underway in this country.
 
 [01:45:13] Dale Graff:  
-In terms of an official program, that's where I am right now.
+In terms of an official program,
+
+[01:45:15] Art Bell:  
+Right.
+
+[01:45:16] Dale Graff:  
+that's where I am right now, yes.
 
 [01:45:17] Art Bell:  
-Yes. Right. Let me now ask you: Do you consider it as unlikely that there is a continuing program in, oh, perhaps Russia, or Beijing, or other capitals of the world?
+Right. Let me now ask you: Do you consider it as unlikely that there is a continuing program in, oh, perhaps Russia, or Beijing, or other capitals of the world?
 
 [01:45:30] Dale Graff:  
 Well, I don't think there's any doubt that the at least the research part, and also whatever you might call the applications part, is still going on in other countries. There's a tremendous amount of interest. I know under the Chinese side, and what contact I've had over the years suggests to me that there is still interest in the Soviet Union, or I should say Russia. Now I'm sorry about that.
@@ -2018,7 +2030,13 @@ Okay.
 It is jammed. East of the Rockies. You're on the air with Dale Graff. Hi.
 
 [02:36:13] Caller 11 (Terry):  
-Hello. Hello. My name is Terry. Calling from Central Indiana.
+Hello.
+
+[02:36:14] Art Bell:  
+Hello!
+
+[02:36:15] Caller 11 (Terry):  
+My name is Terry. Calling from Central Indiana.
 
 [02:36:17] Art Bell:  
 Hello, Terry.
@@ -2180,7 +2198,19 @@ Hi, Art.
 Where are you, sir?
 
 [02:44:55] Caller 13 (Frank):  
-I'm calling from Rosemont, Illinois. Okay. And this is Frank. Yes, sir. Okay, I have two questions to ask you very quickly. The first question is, as someone interested in learning remote viewing, I mean, what are some of the dangers involved in it?
+Hi, Dale. I'm calling from Rosemont, Illinois.
+
+[02:44:57] Art Bell:  
+Okay.
+
+[02:44:58] Caller 13 (Frank):  
+And this is Frank.
+
+[02:44:58] Art Bell:  
+Yes, sir.
+
+[02:44:59] Caller 13 (Frank):  
+Okay, I have two questions to ask you very quickly. The first question is, as someone interested in learning remote viewing, I mean, what are some of the dangers involved in it?
 
 [02:45:10] Dale Graff:  
 Well, I usually don't play that up too much because that puts suggestions in people's minds. The way I come about it is to make sure that the individual leads a fairly well balanced life, has a good sense of humor, and doesn't take things too seriously.
@@ -2423,19 +2453,31 @@ All right, I don't want to fade on you. Are you hearing me?
 Okay, I got you back now. All right, signing loud and clear. I'm sure I understood the question.
 
 [03:00:33] Art Bell:  
-All right, wildcard line. Wildcard line. You're on the air with Dale Graff. Hello. Hello. Where are you, sir?
+All right, wildcard line. Wildcard line. You're on the air with Dale Graff. Hi.
+
+[03:00:36] Caller 16:  
+Hello.
+
+[03:00:37] Art Bell:  
+Hello.
+
+[03:00:37] Dale Graff:  
+Yes.
+
+[03:00:38] Art Bell:  
+Where are you, sir?
 
 [03:00:39] Caller 16:  
 I'm in Omaha.
 
 [03:00:41] Art Bell:  
-Omaha, Nebraska.
+Omaha, Nebraska, right?
 
 [03:00:43] Caller 16:  
-Right.
+Right, Omaha, Nebraska.
 
-[03:00:45] Art Bell:  
-Right. Omaha, Nebraska. Okay.
+[03:00:46] Art Bell:  
+Okay.
 
 [03:00:47] Caller 16:  
 I'm not for ego purposes, but I want to give you just a little bit of my background. I did my graduate work in general relativity and completed quantum electrodynamics, two-dimensional, with Feynman. He came up to UC Berkeley for a seminar. Now that is going to sound real strange when everything else evolves from that.

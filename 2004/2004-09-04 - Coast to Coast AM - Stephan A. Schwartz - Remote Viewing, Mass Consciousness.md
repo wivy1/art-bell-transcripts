@@ -2249,7 +2249,13 @@ Ah, you are right. Good question.
 Yes, that's a good question. That's a very good question. I think déjà vu is more than one thing. Sometimes I think it's a precognitive awareness. That is, the dream that you have on Tuesday is created and driven by the experience you're going to have on Wednesday because the Wednesday experience is so numinous, so it's sufficiently powerful that it leaks back into your dream life of the previous day. So you have a precognitive dream, or you have a déjà vu experience. That is, you have the sense that you've had this experience before. I think déjà vu is, in an is a way. I hope I don't get misunderstood here, but it's kind of like dowsing. It's a sort of over. It's a kind of hand waving word that may cover several different kinds of phenomena.
 
 [02:26:39] Art Bell:  
-Well, here I'll take you on a walk off the cliff on this one, buddy. We've had the experience. Well, this extends that question. We've had the experience on this program, a mass experience. I had hundreds of emails, Stephan, when it was suggested that hey, you know, Nelson Mandela. A lot of people thought Nelson Mandela died. Oh, but he didn't. Nelson Mandela was released from prison, went on to lead his country.
+Well, here I'll take you on a walk off the cliff on this one, buddy. We've-
+
+[02:26:45] Stephan A. Schwartz:  
+Good question.
+
+[02:26:46] Art Bell:  
+We've had the experi- Well, this extends that question. We've had the experience on this program, a mass experience. I had hundreds of emails, Stephan, when it was suggested that hey, you know, Nelson Mandela. A lot of people thought Nelson Mandela died. Oh, but he didn't. Nelson Mandela was released from prison, went on to lead his country.
 
 [02:27:12] Stephan A. Schwartz:  
 Yeah, of course.
@@ -2576,7 +2582,7 @@ Well, you can train yourself to suppress psychic functioning. Engineers do it. S
 It's beating out of them, huh?
 
 [02:48:41] Stephan A. Schwartz:  
-It's beating out of them. It is because you don't want people thinking. You don't want thinking that way. So it is possible to suppress the ability. The ability itself is spread through the population, about like any other.
+It's beating out of them. It is because you don't want people thinking. You don't want thinking that way. So it is possible to suppress the ability. The ability itself is spread through the population, about like any other human ability.
 
 [02:48:55] Art Bell:  
 I mean, in a sense, the military does that to you. It teaches you to accept orders without question, without any thought process applied whatsoever. Very quickly, wildcard line, you're on the air with Stephan Schwartz. Got a quick question. Hello. Going once, twice. That was too quick.

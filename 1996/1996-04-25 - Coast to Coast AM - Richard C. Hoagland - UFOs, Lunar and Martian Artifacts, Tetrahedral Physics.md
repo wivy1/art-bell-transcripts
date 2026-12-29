@@ -2923,10 +2923,7 @@ Who are doing experiments now where radioactivity is mysteriously disappearing b
 All right. This may seem like a silly question, while I don't think the moon is made of blue cheese or whatever it is people said, a green cheese, I guess it was. Is the moon hollow or solid?
 
 [02:52:05] Richard C. Hoagland:  
-No. No.
-
-[02:52:06] Richard C. Hoagland:  
-The moon has a core. Gary Latham's seismic experiments, taken there by the astronauts and left until NASA mysteriously turned off the network in 1978, reveal a structured planet like the Earth. What makes the moon act weird seismically? What makes it ring for four hours? Is all these glass domes lying around on the surface,
+No. No. The moon has a core. Gary Latham's seismic experiments, taken there by the astronauts and left until NASA mysteriously turned off the network in 1978, reveal a structured planet like the Earth. What makes the moon act weird seismically? What makes it ring for four hours? Is all these glass domes lying around on the surface,
 
 [02:52:31] Art Bell:  
 Sort of like a tuning fork.

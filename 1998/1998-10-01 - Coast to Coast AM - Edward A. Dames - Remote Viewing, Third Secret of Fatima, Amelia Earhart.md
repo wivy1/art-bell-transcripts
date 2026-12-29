@@ -683,10 +683,10 @@ Not deep, and ocean currents and hurricane action over the years, even tsunamis,
 If I were to guess, I'd say it looks a little over halfway from Hawaii toward Papua New Guinea.
 
 [00:40:04] Edward A. Dames:  
-That's correct. It's about halfway. You know, just about halfway to New Guinea, where she took off.
+That's correct. It's about halfway. You know, just about halfway to New Guinea, where she took off. And-
 
 [00:40:12] Art Bell:  
-And. All right. Now you have now pinpointed this, and you've told us - what are your intentions? Are you going to go there?
+All right. Now you have now pinpointed this, and you've told us - what are your intentions? Are you going to go there?
 
 [00:40:20] Edward A. Dames:  
 Yes.
@@ -1101,7 +1101,13 @@ We're tracking a lot. We're it's starting to come together. There are many roads
 But when you heard this story, you must have sat straight up, and you must have said, "Oh, oh my God, this was it."
 
 [01:31:22] Edward A. Dames:  
-Well, you know, remember all the cartoons that we grew up with the bearded, robed guy walking around the streets in New York City with a sign, "Repent for the end is near."
+Well, you know, remember all the cartoons that we grew up with the bearded, robed guy walking around the streets in New York City with a sign,
+
+[01:31:31] Art Bell:  
+Sure.
+
+[01:31:31] Edward A. Dames:  
+"Repent for the end is near."
 
 [01:31:32] Art Bell:  
 That's right. Sure.
@@ -1224,7 +1230,7 @@ They're doing that now.
 Yes, I know. That is what is something perhaps akin to that because we have done a cursory or a modicum amount of work on the mark of the beast, but we stopped short. Now we have to be sure. We have to be sure of those two things.
 
 [01:39:12] Art Bell:  
-All right, Ed, hold on. We're at the bottom of the hour. We're going to shortly take calls. If you have a question for Ed Dames, come on ahead. You can tell what kind of night it is. I guess it's a good way to go out on the way down, huh? I'm Art Bell, and this is Coast to Coast AM. Stay right where you are. Yeah, I haven't heard it all yet.
+All right, Ed, hold on. We're at the bottom of the hour. We're going to shortly take calls. If you have a question for Ed Dames, come on ahead. You can tell what kind of night it is. I guess it's a good way to go out on the way down, huh? I'm Art Bell, and this is Coast to Coast AM. Stay right where you are. You haven't heard it all yet.
 
 [01:40:14] Unknown Speaker 2:  
 KNCO Grass Valley, a service of Nevada County Broadcasters, in our 20th year of broadcast excellence. KNCO News Talk 83.
@@ -1383,10 +1389,34 @@ Yes. I have some information that I think you'll find relevant to tonight's topi
 Let's go right ahead.
 
 [01:51:33] Caller 2 (Violet):  
-Okay. About a month ago, I was listening to a talk show in the evening. It was not a religious program; it was a secular program, and he had a guest on that night by the name of Tim Cohen, who has written a book called The Antichrist and a Cup of Tea, and he comes right out and names him. Have you heard about it?
+Okay. About a month ago, I was listening to a talk show in the evening. It was not a religious program; it was a secular program, and he had a guest on that night by the name of Tim Cohen, who has written a book called The Antichrist and a Cup of Tea.
+
+[01:51:53] Art Bell:  
+Yeah.
+
+[01:51:53] Caller 2 (Violet):  
+And he comes right out and names him.
+
+[01:51:55] Art Bell:  
+Yeah, I know.
+
+[01:51:56] Caller 2 (Violet):  
+Have you heard about it?
 
 [01:51:58] Art Bell:  
-Yes. You know what I say to it? Prince Charles? Give me a break.
+Yes.
+
+[01:51:59] Caller 2 (Violet):  
+He was-
+
+[01:51:59] Art Bell:  
+You know what I say to it? Prince Charles?
+
+[01:52:02] Caller 2 (Violet):  
+Prince Charles.
+
+[01:52:02] Art Bell:  
+Give me a break.
 
 [01:52:03] Caller 2 (Violet):  
 Now wait a minute, Art. You have to remember that they do claim the royal family that they have Jewish lineage, and I was watching Queen Elizabeth's biography.
@@ -1461,7 +1491,7 @@ Bo Gritz, yes. He's not passed on. He's still with us.
 I know, and I did not fight alongside Bo Gritz, but my friends that did, you know, will testify to him as being one of the most courageous men that they knew in the Army. But self-inflicted gunshot wound because I mean he put a bullet in his body because he faced the prospect of losing the one he loved.
 
 [01:55:40] Art Bell:  
-That's the story. Yes.
+That's- that's the story. Yes.
 
 [01:55:42] Edward A. Dames:  
 And you know it is very- because he was still human. All humans need love, and including you know the toughest of warriors.
@@ -1836,7 +1866,7 @@ But does it carry on to '99 and New Year's, or does a big event this spring, thi
 Let me put it this way: many people have asked PSI TECH about Y2K, about the year 2000 event, and our response is that it's made moot by events in 1999 that we never get to Y2K.
 
 [02:15:49] Caller 9:  
-Oh wow! Thank you. Right. I'm going to jump back into the chat room. It's been nice talking to you in real life, and
+Oh wow! Right. I'm going to jump back into the chat room. It's been nice talking to you in real life, and
 
 [02:15:56] Edward A. Dames:  
 I will probably jump into our chat room.

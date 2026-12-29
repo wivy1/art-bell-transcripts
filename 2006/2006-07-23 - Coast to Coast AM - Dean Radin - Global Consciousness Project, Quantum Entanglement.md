@@ -475,10 +475,22 @@ Now you're talking directly to the minds at NSA, and if they wouldn't pony up so
 Well, the Global Consciousness Project is probably related to entanglement because I think it's an important element of this. But we have spoken to people in the government who are interested in the predictive capability, but so far all of the munding, the funding has been from private individuals who are simply interested in the project. So we-
 
 [01:09:31] Art Bell:  
-Yes, but if you're talking about a form of communication that, for example, has no key, nor does it require a key, you're talking about something that would be beyond mildly interesting to organizations like the NSA and the NRO and all the rest of them,
+Yes, but if you're talking about a form of communication that, for example, has no key, nor does it require a key, you're talking about something that would be beyond mildly interesting to organizations like the
+
+[01:09:45] Dean Radin:  
+Right.
+
+[01:09:45] Art Bell:  
+NSA and the NRO and all the rest of them.
 
 [01:09:48] Dean Radin:  
-But that level of research is getting an enormous amount of funding. That's getting government funding and industry funding. That's major and mainstream. What we're talking about is taking these ideas and pushing it a little bit to see what role does it play with consciousness, and that's when we start stepping on controversial ground.
+But that level of research is getting an enormous amount of funding.
+
+[01:09:53] Art Bell:  
+I bet.
+
+[01:09:53] Dean Radin:  
+That's getting government funding and industry funding. That's major and mainstream. What we're talking about is taking these ideas and pushing it a little bit to see what role does it play with consciousness, and that's when we start stepping on controversial ground.
 
 [01:10:13] Art Bell:  
 All right, I want to read you something that a listener sent prior to your coming on the air tonight. "I recently read Dr. Radin's much-needed book, *Entangled Minds*. Dr. Radin reviewed experiments that look into the future by a few seconds. That is, RNGs, for example, as well as experiments that have a dependence on space, distance, ESP, card guessing, and RNGs. Prophecy, such as the Bible contains, is not bounded by time and distance. The prophecies of the Bible are supposed to come from a source that is outside of and not limited by either. Please ask Dr. Radin to comment on the notion that being stuck in time and space, as we are, like flies on a coil of sticky tape, could explain the graduated by time and space success of the experiments."
@@ -1116,7 +1128,13 @@ When Mr. Radin was on back in May 4th, it was my first knowing that there were t
 Right.
 
 [02:08:51] Caller 8 (John):  
-And I had in the back of my head kind of a desire to see if I could affect these generators, and you know, really sparked an experience in my head. About three days, I'm guessing, after he was on, probably about one a.m. plus or minus. I'd been to the bathroom after break, and I came back to my table where I take notes. And instead of sitting down, I just turned and put one hand on the table, and it's like my consciousness turned a little bit, and I found myself like standing in the head of a giant entity. And the earth came out of his chest, and the word one flowed from his mouth across the earth.
+And I had in the back of my head kind of a desire to see if I could affect these generators,
+
+[02:09:02] Art Bell:  
+Mm-hmm.
+
+[02:09:03] Caller 8 (John):  
+and you know, really sparked an experience in my head. About three days, I'm guessing, after he was on, probably about one a.m. plus or minus. I'd been to the bathroom after break, and I came back to my table where I take notes. And instead of sitting down, I just turned and put one hand on the table, and it's like my consciousness turned a little bit, and I found myself like standing in the head of a giant entity. And the earth came out of his chest, and the word one flowed from his mouth across the earth.
 
 [02:09:54] Art Bell:  
 Well, that's quite an experience. I have no idea what it means in the larger scheme of things, but it's an interesting experience. There is, I suppose, one thing somebody could do, Doctor Radin. It's possible to go to Google. I guess you could tell everybody how to go see the eggs. But if you go and you put in Princeton space eggs, it'll get you there. You'll eventually see them. Would it be possible? Are the eggs now marked geographically? Do we know where each one is?
@@ -1331,7 +1349,13 @@ Hi, guys. David from Washington, D.C.
 Yes, David.
 
 [02:27:40] Caller 12 (David):  
-I've got a couple questions, but the throwaway is the attenuation effect makes me wonder the relationship to dark matter, but my real question has to do with your comment last night about our being a warrior species, and the comment that Dr. Paglini made one time about witches fighting it out on Lammas Night during World War II.
+I've got a couple questions, but the throwaway is the attenuation effect makes me wonder the relationship to dark matter, but my real question has to do with your comment last night, Art, about our being a warrior species,
+
+[02:27:55] Art Bell:  
+Mm-hmm.
+
+[02:27:55] Caller 12 (David):  
+and the comment that Dr. Paglini made one time about witches fighting it out on Lammas Night during World War II.
 
 [02:28:04] Art Bell:  
 Yes.
@@ -1349,7 +1373,19 @@ Well, if we were able to visualize the intention itself, I imagine it might look
 Yeah, it wouldn't. Well, what's bothered me about this, Doctor, is that those in the world, for example, who really wish us ill and would plow airplanes into buildings or be willing to kill themselves to take some of us out or whatever, have an extremely strong intent. And of course, we're just sort of whistling in the wind here, going along, hoping for no terrorism or no trouble. But the intent on the part of somebody who's willing to give their life for their cause is going to be strength-wise much stronger than ours.
 
 [02:29:28] Dean Radin:  
-That's probably correct, and the reaction to that is, I think, as someone said in the beginning of the Second World War, that once you awaken the sleeping tiger, you're in trouble. So, in other words, if the intention of the United States is aroused and we become coherent, that's a massively powerful force.
+That's probably correct, and the reaction to that is, I think, as someone said in the beginning of the Second World War, that once you awaken the sleeping tiger,
+
+[02:29:39] Art Bell:  
+Mm-hmm.
+
+[02:29:40] Dean Radin:  
+you're in trouble.
+
+[02:29:41] Art Bell:  
+That's right.
+
+[02:29:41] Dean Radin:  
+So, in other words, if the intention of the United States is aroused and we become coherent, that's a massively powerful force.
 
 [02:29:51] Art Bell:  
 That's correct. Unfortunately, the history of the United States becoming a tiger is not until we've been attacked, and of course, for example, Pearl Harbor being attacked was awful; it was horrible, but it wasn't the end of the world. Now we're beginning to get hold of these weapons that, when used, could conceivably be the end of the world. So, by the time we make it to a dangerous point, that by the time we're actually attacked, it's too late.

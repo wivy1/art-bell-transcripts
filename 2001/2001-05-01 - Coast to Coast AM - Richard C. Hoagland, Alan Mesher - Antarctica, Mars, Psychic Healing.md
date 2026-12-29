@@ -1298,7 +1298,13 @@ So anyway, that's modern America, not just Las Vegas and L.A., but a lot of Amer
 Right. That's very correct. You want me to comment on that?
 
 [01:19:01] Art Bell:  
-Yeah, absolutely. I do. Sure. Well, how does it serve us?
+Yeah, absolutely. I do. Sure.
+
+[01:19:03] Alan Mesher:  
+Well-
+
+[01:19:03] Art Bell:  
+How does it serve us?
 
 [01:19:05] Alan Mesher:  
 It serves us very well because, as I said earlier, with all this energy pouring into the lower nature and all of these negative tendencies in people getting activated and people getting stressed out and reacting in ways they normally wouldn't, what it also means is that all of their hidden emotional, energetic blocks, they're coming to the surface. They're sort of becoming mobilized, and when this material becomes mobilized, if they're open and willing to get healing, then it's easy to move that material out of their system. Let me just give you an example of something that affects an awful lot of people in this vein. I was working today with a client of mine, a wonderful woman in another part of the country, and we've been working for a while, several sessions. And when she was a kid growing up, she had a mom who was critical of her, who never really gave her much support or acknowledgement or approval or just love. I mean, she grew up without that. And as a child, she believed that the reason she didn't get that approval and that love and that acceptance, which every human being craves, was because there was something wrong with her. If a mother couldn't love her easily, there must be something wrong with her. So all her life, she has striven in vain to get love, approval, and acceptance that always is sort of over the horizon.
@@ -2144,16 +2150,28 @@ She's kind of busy right now. She's chanting. She's a Buddhist.
 Nam-myoho-
 
 [02:09:41] Caller 1:  
-Buddha's birthday.
+Today's Buddha's birthday.
 
 [02:09:42] Art Bell:  
-Nam-myoho-renge-kyo. Nam-myoho-renge-
+Nam-myoho-renge-kyo.
 
-[02:09:45] Caller 1:  
+[02:09:43] Caller 1:  
+Okay.
+
+[02:09:44] Art Bell:  
+Nam-myoho-renge-
+
+[02:09:44] Caller 1:  
 Yeah.
 
+[02:09:45] Art Bell:  
+Uh-huh.
+
+[02:09:45] Caller 1:  
+Yeah, yeah.
+
 [02:09:46] Art Bell:  
-Yeah. All right. So there's a Korean version of HBO, is there?
+All right. So there's a Korean version of HBO, is there?
 
 [02:09:52] Caller 1:  
 Yeah, sure is. They got Korean- well, it's HBO. We get like The Sopranos, and we get like Sex and the City, and all that, like that. But then what they do is the Koreans have a law where they can only have 10% of foreign programming.

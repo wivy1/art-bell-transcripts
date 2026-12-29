@@ -1713,16 +1713,16 @@ Well, I I that's because I've learned to kind of reset myself.
 Yeah.
 
 [02:25:29] Art Bell:  
-You know, I that's what I do. Thank you. I it's like the Pointer Sisters, Maria Muldaur, and other music and things that set my mood, and I intentionally set myself going another way. You can do that. You can reset yourself, and it really doesn't matter what's coming. As I said, you know, be excited, live for today, enjoy your life, enjoy your family and your love, and all of that. Live for, live for living. Living's good. You're only going to get one shot at it. You're not. You know, under any circumstances. Here's a way to look at it. Life is short. What is it? It says in the commercial, life is short. Play hard. That's right. Life is short. Play hard. And whether the end comes in four or five years, or six years, or twenty, that's a cosmic blink, you know. It's nothing. We're here for such a short time that if it's twenty years, one way or the other, it's not a big deal. So enjoy what you got while you got it, for it's gone. East of the Rockies, you're on the air.
+You know, I that's what I do. Thank you. I it's like the Pointer Sisters, Maria Muldaur, and other music and things that set my mood, and I intentionally set myself going another way. You can do that. You can reset yourself, and it really doesn't matter what's coming. As I said, you know, be excited, live for today, enjoy your life, enjoy your family and your love, and all of that. Live for, live for living. Living's good. You're only going to get one shot at it. You're not. You know, under any circumstances. Here's a way to look at it. Life is short. What is it? It says in the commercial, life is short. Play hard. That's right. Life is short. Play hard. And whether the end comes in four or five years, or six years, or twenty, that's a cosmic blink, you know. It's nothing. We're here for such a short time that if it's twenty years, one way or the other, it's not a big deal. So enjoy what you got while you got it, for it's gone. East of the Rockies, you're on the air. Hi.
 
 [02:26:42] Caller 5:  
-Hi. How you doing? I'm calling from Charleston.
+How you doing? I'm calling from Charleston, South Carolina.
 
 [02:26:44] Art Bell:  
 Charleston, South Carolina. Yes, sir.
 
 [02:26:45] Caller 5:  
-We don't get you this hour. It seems fit to put.
+Right. We don't get you this hour. They seem fit to put-
 
 [02:26:48] Art Bell:  
 Well, it's getting late.

@@ -111,10 +111,10 @@ That's a whole. I got you. Yeah. Oh, all right. That is a whole. That is a whole
 You you killed people.
 
 [00:13:59] Dannion Brinkley:  
-Sure. Yeah.
+Sure.
 
-[00:14:00] Art Bell:  
-Okay. So here you are.
+[00:13:59] Art Bell:  
+Yeah. Okay. So here you are.
 
 [00:14:01] Dannion Brinkley:  
 So here I am home in this quiet life, and I'm talking to a friend because I restored antique cars. I would restore cars, and like everybody in the South, you know, we mess with cars. I would restore cars, sure. And I was. I found a 1932 LaSalle, which was with teardrop, which was the magnificent car, and I could put it back together really easily. Was all the parts were there and everything. Right. And this friend was supposed to help me fix the garage once I took the car out. Typical afternoon. Just some guy. I just happened to live in that clandestine world. I go to call him on the telephone, and it's like thunder and lightning, like anybody else's life. Any just a normal guy, you know. All of a sudden, I hear a thunder, and I said, "Tommy, I have to get off the phone." And he says, "Well, why?" And I said, "It's what thunder and lightning." He said, "Well, Mr. Macho, you know what's the big deal?" I said. Then I'm thinking. I said, Well, Mom never said talk on the telephone with a thundering lightning. Like, what did he say? Mom was right. Yeah. I mean, you know, don't do it. The next thing he says, Oh, listen to Mister Tough Guy. The next thing that happens is lightning strikes next to the telephone line. It follows down the line. I'm hit in the neck by the lightning. It runs down my spine. It welds the nails of the heels of my shoes to the nails in the floor. It throws me in the air. It suspends me in the air and it slams me back down on the bed and bends the bed frame. I never heard of the near-death experience. I wouldn't have believed it if someone had come and told it to me, I didn't live in that world. I didn't think in that kind of stuff, and I didn't, you know, I didn't even think about death except that I lived around it all the time. It could have been my time, but I wasn't into religion. I didn't have a whole bunch of preconceived notions about it. And all of a sudden, I'm on fire and I'm burning, and I do not know where I am.
@@ -177,7 +177,13 @@ It's unbelievable who we are as the powerful and mighty spiritual beings that we
 Were you during this period of time conscious enough to be asking yourself? questions, or were you?
 
 [00:21:47] Dannion Brinkley:  
-I was too amazed by it. Just an amazed. Yeah, I mean, it was just the most awesome, wondrous, curious, loving kind of thing I'd ever seen. That you know, I'd ever been a part of. It was the most wondrous thing. And this is, and what I'm describing are happens to everybody. It's not just uniquely Dannion Brinkley or the other 14 million people out there who've had one of these. But in the United States, the estimate, but more than 14 million people have had a near-death experience and talked about it. Right. Okay, so it's not just me. This happens to us all. But I wasn't thinking that this guy was working on me. Now I'm paying attention to a lot more things then than I've ever paid attention I was in an ambulance, and this is-I was in an ambulance, and I had never been in the new truck-type ambulances before. It was like the same car that was the hearse. Then all of a sudden, you had a truck that was a paramedic. This is how it happened in the South.
+I was too amazed by it. Just an amazed. Yeah, I mean, it was just the most awesome, wondrous, curious, loving kind of thing I'd ever seen. That you know, I'd ever been a part of. It was the most wondrous thing. And this is, and what I'm describing are happens to everybody. It's not just uniquely Dannion Brinkley or the other 14 million people out there who've had one of these. But in the United States, the estimate, but more than 14 million people have had a near-death experience and talked about it.
+
+[00:22:17] Art Bell:  
+Right.
+
+[00:22:18] Dannion Brinkley:  
+Okay, so it's not just me. This happens to us all. But I wasn't thinking that this guy was working on me. Now I'm paying attention to a lot more things then than I've ever paid attention I was in an ambulance, and this is-I was in an ambulance, and I had never been in the new truck-type ambulances before. It was like the same car that was the hearse. Then all of a sudden, you had a truck that was a paramedic. This is how it happened in the South.
 
 [00:22:44] Art Bell:  
 All right, Dannion, we've got to hold it there. We're at the bottom of the hour, so you're in the ambulance, and we'll pick it up right there as we come back. All right. Thank you, stay right where you are, Dannion Brinkley, Mike. 24 hours a day, because frequently people forget things until the last minute. One eight hundred five
@@ -647,10 +653,19 @@ Well, what? So that's how I came about it, and I've watched it come true. We hav
 What do you think the most likely outcome there is?
 
 [01:21:13] Dannion Brinkley:  
-Well, we're getting ready to start a big war that lasts about nine years. Yeah.
+Well, we're getting ready to start a big war
+
+[01:21:15] Art Bell:  
+Yeah.
+
+[01:21:15] Dannion Brinkley:  
+that lasts about nine years.
+
+[01:21:17] Art Bell:  
+Yeah.
 
 [01:21:18] Dannion Brinkley:  
-In this country, all you have to do is wait till Jerusalem will become the center of the earth again. Soon.
+In this country, and all you have to do is wait till Jerusalem will become the center of the earth again. Soon.
 
 [01:21:26] Art Bell:  
 Well, you know they just built with great and grand effort this bridge that allowed all our heavy armor and war machines to cross into the front.
@@ -1085,16 +1100,25 @@ Well, that may be, but the institution or concept of the institutions is crumbli
 Absolutely, the way it should be. In order for the new to live, the old must surely pass away.
 
 [01:48:09] Art Bell:  
-All right, look, I promise phone calls east of the Rockies. We're on the air with Dannion Brinkley. Hello.
+All right, look, I promise phone calls. East of the Rockies, you're on the air with Dannion Brinkley. Hello.
 
 [01:48:15] Caller 4 (Jack):  
-Yes, yes, sir. My name is Jack, and I'm also a baby boomer.
+Yes. Oh.
+
+[01:48:16] Art Bell:  
+Yes, sir.
+
+[01:48:17] Caller 4 (Jack):  
+My name is Jack, and I'm also a baby boomer.
+
+[01:48:18] Dannion Brinkley:  
+Hi, Jack.
+
+[01:48:19] Caller 4 (Jack):  
+Yes.
 
 [01:48:19] Art Bell:  
-You're a baby boomer.
-
-[01:48:20] Art Bell:  
-Where are you?
+You're, you're a baby boomer. Where are you?
 
 [01:48:21] Caller 4 (Jack):  
 In Boulder, Colorado.

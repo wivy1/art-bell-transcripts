@@ -182,7 +182,13 @@ Because right now, for example, there's a UN report that just came out on our we
 That's exactly the case. In fact, we're seeing it show up more and more. I mean, the good news there is at least people know that there is a HAARP facility, and they know that it has the potential for creating these problems. And this is one of the things the Europeans called for, and we've been asking for ever since we started this independent monitoring. If we had independent monitoring of the HAARP facility and facilities like HAARP, we would all know today, right now, where that signal is being generated from, and perhaps even why it's being propagated. The problem is now.
 
 [00:30:11] Art Bell:  
-Now you directly asked them, and they told you it was not them. Do you believe that 100%?
+Now you directly asked them, and they told you it was not them. Do you-
+
+[00:30:15] Nicholas J. Begich:  
+That's correct.
+
+[00:30:16] Art Bell:  
+Do you believe that 100%?
 
 [00:30:18] Nicholas J. Begich:  
 No, given their history and given their posturing in the last few years, no, I don't believe them 100%. In fact-
@@ -963,7 +969,13 @@ No, that is what Brookings said. I mean, you're right, but isn't there a differe
 Well, I'll tell you, I would like to before the end of the program, I would like to discuss SETI with you.
 
 [01:37:58] Art Bell:  
-Oh no, no, no, but you see how it relates. The analogy relates to what you're saying. If it's an old, if it's evidence of an old alien civilization, yes, I think we could probably handle that with some disruption, if it's something going on there now,
+Oh no, no, no, but you see how it relates. The analogy relates to what you're saying. If it's an old, if it's evidence of an old alien civilization-
+
+[01:38:07] Don Ecker:  
+Yes.
+
+[01:38:07] Art Bell:  
+I think we could probably handle that with some disruption. If it's something going on there now with aliens-
 
 [01:38:13] Don Ecker:  
 Let's be straight, Art. Let's be straight. That SETI, a number of signals have been detected. They've never been announced because they haven't been repeated. But there have been anomalous signals.

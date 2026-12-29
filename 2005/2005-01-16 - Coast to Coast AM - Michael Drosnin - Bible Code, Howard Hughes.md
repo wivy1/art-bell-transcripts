@@ -2135,7 +2135,13 @@ Yes.
 In order to bring out the truth about the war in Vietnam and the fact that our government had lied about it, and the New York Times and the Washington Post published those papers, knowing that they were stolen, because the public's right to know was far more important. I hope that I did the same thing. I didn't commit a crime. I solved a crime, and I persuaded the burglar to help me bring the truth to the people by making public Howard Hughes's secrets.
 
 [02:51:28] Art Bell:  
-Then one might conclude that was the motive, and you were- no, and you were the end to that motive. Why wouldn't that now be the motive?
+Then one might conclude that was the motive. And you were-
+
+[02:51:31] Michael Drosnin:  
+That was my motive.
+
+[02:51:32] Art Bell:  
+You were- well, no, and you were the end to that motive. Why wouldn't that now be the motive?
 
 [02:51:39] Michael Drosnin:  
 I turned it into the motive. It was not the original motive.

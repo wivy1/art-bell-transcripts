@@ -1379,19 +1379,19 @@ So it has now been expunged.
 Oh yeah.
 
 [01:04:54] Art Bell:  
-So this is now at least that part of your life is totally behind
+So this is now at least that part of your life is totally behind you.
 
 [01:04:58] John Draper:  
-You. Yeah.
+Yeah.
 
 [01:04:59] Art Bell:  
-When you think back on those days, and I did a few things, Captain myself, that the statute of limitations, fortunately, is long since passed on. That, that, that when I look back on them, I know it shouldn't be true, but they were fun. Is that the way you look back on that? Well, you probably don't, huh? Because you ended up in jail. Well, that
+When you think back on those days, and I did a few things, Captain myself, that the statute of limitations, fortunately, is long since passed on. That, that, that when I look back on them, I know it shouldn't be true, but they were fun. Is that the way you look back on that? Well, you probably don't, huh? Because you ended up in jail. Or do you?
 
-[01:05:24] John Draper:  
-Part certainly wasn't. That's the part where we had a lot of fun, where the system
+[01:05:23] John Draper:  
+Well, that part certainly wasn't. But the part where we had a lot of fun with the system was.
 
 [01:05:30] Art Bell:  
-Was. Were you ever officially contacted by the phone company?
+Were you ever officially contacted by the phone company?
 
 [01:05:35] John Draper:  
 No, I thought about it, and I thought about what I would do if I were contacted, and I don't understand why they didn't contact me. They probably thought I was such an evil person.
@@ -2011,7 +2011,10 @@ And I don't know if he was a result of their moving into Florida, but he got mov
 You know, wait a minute. One thing at a time, Captain. Is there any truth to that allegation?
 
 [01:29:33] John Draper:  
-No. Wait. Well, run that by me one more time, please. Oh, you know who Trey is?
+No. Wait. Well, run that by me one more time, please.
+
+[01:29:37] Caller 2 (Steve):  
+Oh, you, you know who Trey is?
 
 [01:29:39] Art Bell:  
 Do you?
@@ -3436,7 +3439,13 @@ The phone company needs you, Captain.
 Yeah. And I'm appalled to find that some of these techniques people are using still work.
 
 [02:08:21] Art Bell:  
-I'm appalled too, and that they do. I mean, you could save them millions of dollars. Now the phone company can contact you through your website, right? Oh yeah. Well, I can assure you there are people on high listening right now. So the captain is without job, right?
+I'm appalled too, and that they do. I mean, you could save them millions of dollars. Now the phone company can contact you through your website, right?
+
+[02:08:31] John Draper:  
+Oh yeah.
+
+[02:08:33] Art Bell:  
+Well, I, I can assure you there are people on high listening right now. So the captain is without job, right?
 
 [02:08:40] John Draper:  
 Yeah, I'm crunch at well dot com to send the email, and we'll talk about it.
@@ -5203,10 +5212,19 @@ I'm in well, 805 to 6.7, but I'm small time, so probably a new recognizer. I jus
 Is
 
 [03:04:26] Caller 38:  
-It? Well, it basically says here that it's kind of like a tap without leaving fingerprints. It's kind of like you when you put soap in water and it repels things. Oh. It let's see it lets your phone transmit to another phone basically and it accomplishes the tap. What call
+It? Well, it basically says here that it's kind of like a tap without leaving fingerprints. It's kind of like you when you put soap in water and it repels things. Oh. It let's see it lets your phone transmit to another phone basically and it accomplishes the tap. That's all it says.
 
-[03:04:53] Art Bell:  
-It that? Oh, okay. What would that be, Captain? Don't know. Okay, good enough. Wildcard line, you're on the air, Captain Crunch. Hello.
+[03:04:53] John Draper:  
+Oh, okay.
+
+[03:04:54] Art Bell:  
+What would that be, Captain?
+
+[03:04:56] John Draper:  
+Don't know.
+
+[03:04:58] Art Bell:  
+Okay, good enough. Wildcard line, you're on the air with Captain Crunch. Hello.
 
 [03:05:02] Caller 39 (Mr. White):  
 Good morning. This is Mr. White, area code six zero two. And I basically want to give you a quick analogy and then I'll ask you a question. And this okay, I'm basically a chess player, and sometimes I'll look over the board and analyze a game I played, and I look at the position, and a lot of times I discover that there were opportunities for my opponent, but I didn't realize them either. That's how I ended up winning the game. So my basic point is is that everything has its weaknesses, and whatever man creates can be deciphered. Yeah. So my question is, when are we going to learn this, and when are we going to understand this, especially concerning computers and security?

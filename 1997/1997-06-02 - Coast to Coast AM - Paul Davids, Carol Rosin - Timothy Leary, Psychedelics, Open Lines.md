@@ -163,10 +163,10 @@ Lindbergh.
 Yes. Weren't they convicted and executed?
 
 [00:30:03] Art Bell:  
-Ah, yes. Kidnapping, indeed, was a capital crime.
+Ah, yes. Kidnapping, indeed, was a capital crime. Mm-hmm.
 
 [00:30:08] Caller 3:  
-Mm-hmm. Right. And they were executed, correct?
+Right. And they were executed, correct?
 
 [00:30:11] Art Bell:  
 Yes.
@@ -385,10 +385,10 @@ Thanks.
 Anyway, I just called to let you know that I think you're doing a real good job tonight handling the Timothy McVeigh case, and unlike some other talk show hosts, I won't mention their names. I think everybody knows who they are. Excuse me, who they are. But it's like you're not pulling any punches. I mean, like I've listened to these other talk show hosts, and basically all they've done is just defend McVeigh up and down the line.
 
 [00:38:12] Art Bell:  
-What? What? What? What?
+What? What? What? What? Really?
 
 [00:38:14] Caller 7:  
-Really? Yes.
+Yes.
 
 [00:38:15] Art Bell:  
 On what basis?
@@ -542,13 +542,13 @@ That's fair to say. It might not be.
 What I heard about Tim was that he was cremated, and that his ashes were launched with some other notables into a low Earth orbit, and that Tim would reenter one of these days and sort of burn up, you know, like in the Star Trek movie.
 
 [01:02:06] Paul Davids:  
-Right, launched with Gene
+Right, launched with Gene Roddenberry.
 
-[01:02:07] Art Bell:  
-Roddenberry.
+[01:02:08] Art Bell:  
+Yep, yep, yep.
 
 [01:02:08] Paul Davids:  
-Yep, yep. Gerard O'Neill, who is a Princeton man and also a space visionary, but how much of Tim's remains were sent into space, according to what you heard. How many grams of the ashes do you remember?
+And Gerard O'Neill, who was a Princeton man and also a space visionary. But how much, how much of Tim's remains were sent into space, according to what you heard? How many grams of the ashes do you remember?
 
 [01:02:21] Art Bell:  
 I do not.
@@ -1166,7 +1166,13 @@ Why do you think Nixon called him the most dangerous man alive?
 Because, as Socrates was put to death in ancient Greece for corrupting the youth, Timothy was seen as a corrupter of youth. LSD was seen as a corruption. The concept "turn on, tune in, and drop out." The idea of dropping out from society. It was a time of the Vietnam War and all the opposition to that. But still, it was a seditious thought.
 
 [01:45:58] Art Bell:  
-I lived through it. Yes, I remember it.
+I lived through it.
+
+[01:45:59] Paul Davids:  
+Yes.
+
+[01:45:59] Art Bell:  
+I remember it.
 
 [01:46:01] Paul Davids:  
 Yes. And he, you see, he deliberately set himself out there as a target because he felt somebody had to do it. And he had the academic credentials. He was a scholar, a psychologist, a Harvard professor, a published man.
@@ -1432,7 +1438,13 @@ In other words, I've got you. You're in Chicago, right?
 Yes, this is Imam George from Chicago. Yes.
 
 [02:09:57] Art Bell:  
-All right, I'm going to keep you on hold, and I disconnected that other poor soul. I'm so sorry. Let me see if I can do this. See, I haven't tried this before like this. Let's try this. Hello there.
+All right, I'm going to keep you on hold.
+
+[02:09:59] Caller 9 (George):  
+All right, Art. Thank you.
+
+[02:09:59] Art Bell:  
+And I disconnected that other poor soul. I'm so sorry. Let me see if I can do this. See, I haven't tried this before like this. Let's try this. Hello there.
 
 [02:10:11] Caller 10 (Carol):  
 This is Carol, KPAY. Are you talking to our lovely show? I'm against the death penalty.
@@ -2832,7 +2844,13 @@ Good heavens!
 Yeah, a little bit of tweak in there, but yeah, the image comes up really, really good.
 
 [03:16:37] Art Bell:  
-It's clear, isn't it? Yeah, it is. It's great. It is the best. You know, I've seen a lot of these cams. You know, they've got them on streets and in different places, but I've never seen a system that delivers the kind of clarity that we're getting. It is. It's unreal. It really is. New technology. That is for sure. All right, my friend. Thank you. All righty. Take care. It is an amazing thing, and we're going to be testing this out. I don't know, over the next week or so, and trying to perfect it. So bear with us, if you would, as we make adjustments and try and get it all figured out. But it is something else. You're on the air, Coast to Coast AM with Art Bell. Good morning.
+It's clear, isn't it?
+
+[03:16:38] Caller 30 (Terry):  
+Yeah, it is. It's great.
+
+[03:16:39] Art Bell:  
+It is the best. You know, I've seen a lot of these cams. You know, they've got them on streets and in different places, but I've never seen a system that delivers the kind of clarity that we're getting. It is. It's unreal. It really is. New technology. That is for sure. All right, my friend. Thank you. All righty. Take care. It is an amazing thing, and we're going to be testing this out. I don't know, over the next week or so, and trying to perfect it. So bear with us, if you would, as we make adjustments and try and get it all figured out. But it is something else. You're on the air, Coast to Coast AM with Art Bell. Good morning.
 
 [03:17:15] Caller 31 (Chuck):  
 Good morning. I can't wait till Christmas when you put on your Santa Claus suit.
