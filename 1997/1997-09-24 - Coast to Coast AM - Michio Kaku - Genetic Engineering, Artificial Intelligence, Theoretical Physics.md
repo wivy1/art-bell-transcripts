@@ -173,13 +173,13 @@ Well, we're talking about the potential. You know, most people say that humans c
 Right. Right.
 
 [00:17:58] Michio Kaku:  
-We're talking about doubling it, going into 200s. 200.
+We're talking about doubling it, going into the, going into 200s.
 
 [00:18:03] Art Bell:  
-Oh my god!
+200. Oh my.
 
 [00:18:04] Michio Kaku:  
-Doubling the human lifespan. Now again, it's speculative, and again, you know, there are some doctors going on in the limb, but I have them on record now.
+Doubling the, doubling the human lifespan. Now again, it's speculative, and again, you know, there are some doctors going on in the limb, but I have them on record now.
 
 [00:18:12] Art Bell:  
 That's all right. All right. Well, when we come back, I want to ask you about the social some of the social implications of 240-year-olds wandering around. Professor Michio Kaku is my guest. We've got a lot of ground to cover, so stay right where you are and buckle in.

@@ -710,7 +710,13 @@ Last 20 years of my military service, I was inside Soviet strategic military int
 Really?
 
 [00:51:48] Stanislav Lunev:  
-And yes, and last four years of my military service, I was assigned to Washington D.C. GRU field offices, and work in this country and against this country.
+And yes, and last four years of my military service, I was assigned to Washington D.C.
+
+[00:51:57] Art Bell:  
+Washington D.C.
+
+[00:51:58] Stanislav Lunev:  
+GRU field office, and work in this country and against this country.
 
 [00:52:06] Art Bell:  
 What was your when you were in this country? You say you were assigned to this country. What was you? You must have some kind of cover for the work you were doing.

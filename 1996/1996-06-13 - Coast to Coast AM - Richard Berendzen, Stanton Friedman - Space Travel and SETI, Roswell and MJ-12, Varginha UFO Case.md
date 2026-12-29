@@ -992,7 +992,19 @@ That is a matter. It's interesting you ask, as I sit here looking across the Pot
 Oh no!
 
 [01:36:48] Richard Berendzen:  
-But that amount of temperature increase would begin to melt the giant glaciers and ice flows up in Greenland, which in turn would raise the water table enough to where you would have flooding along the coastal regions of the United States. Yes. It would be very severe indeed. My conservative friends and colleagues claim that the industrialization is not that bad and that in fact volcanoes and other things pump out these materials all the time
+But that amount of temperature increase would begin to melt the giant glaciers and ice flows up in Greenland, which in turn would raise the water table enough to where you would have flooding along the coastal regions of the United States.
+
+[01:37:01] Art Bell:  
+Yes.
+
+[01:37:01] Richard Berendzen:  
+It would be very severe indeed. My conservative friends and colleagues claim
+
+[01:37:06] Art Bell:  
+I know.
+
+[01:37:06] Richard Berendzen:  
+that the industrialization is not that bad and that in fact volcanoes and other things pump out these materials all the time
 
 [01:37:12] Art Bell:  
 That we don't have the power and it's egotistical to imagine we do to affect the environment. Which school of thought scientifically, forget the politics for a moment, do you accept?
@@ -1531,7 +1543,13 @@ Where is bismuth in the elemental table? Do you know?
 It's way up there, like I say, close to lead on the chart, and normally found. It's similar to lead in a lot of its properties. For example, here in New Brunswick, Canada, we mine a lot of lead and zinc, and they recover bismuth at the same time. It's present much lower abundances, but it's a byproduct of the production of these other materials. Compounds. This may sound a little strange, but because lead and bismuth together, they make compounds which have low melting points. They can be used as a heat transfer agent, believe it or not, and they're dense, so they're good gamma ray shielding material. And in a reactor, people have actually run heat transfer systems with lead and bismuth. Now it's heavy, not quite as heavy as mercury, for example. So it's a high atomic number element that most of us won't see. There are some organic chemical compounds with some medical properties and stuff that have bismuth in them, but not in layers with magnesium. Believe me.
 
 [02:29:10] Art Bell:  
-Yes, the other interesting thing about, of course, is it's very charred on the outside, very charred, as though it in it. Well, I don't know, just charred, and I'll let heated. Heated, yes, heated. There you go. And then there's the aluminum pieces. Interesting. They say the spike is of is just tremendous purity. But the interesting thing about the aluminum is the sand. In the electron scanning photographs, there is this aluminum hit something very hard, Stan. It's got sand embedded in it. The pictures are very graphic. So
+Yes, the other interesting thing about, of course, is it's very charred on the outside, very charred, as though it in- it- Well, I don't know, just charred, and I'll let-
+
+[02:29:21] Stanton Friedman:  
+Heated.
+
+[02:29:22] Art Bell:  
+Heated, yes, heated. There you go. And then there's the aluminum pieces. Interesting. They say the spike is of is just tremendous purity. But the interesting thing about the aluminum is the sand. In the electron scanning photographs, there is this aluminum hit something very hard, Stan. It's got sand embedded in it. The pictures are very graphic. So
 
 [02:29:50] Stanton Friedman:  
 Yeah, I saw that discussion fascinating on that end of things.

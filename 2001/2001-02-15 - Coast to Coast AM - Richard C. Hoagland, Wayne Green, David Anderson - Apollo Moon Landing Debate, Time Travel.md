@@ -2422,7 +2422,13 @@ Exactly that. This is really a all the results we've seen are like a general rel
 Gotcha.
 
 [02:32:42] David Anderson:  
-We still don't understand why everything happens there. All right, it does.
+We still don't understand why everything happens there-
+
+[02:32:45] Art Bell:  
+All right.
+
+[02:32:45] David Anderson:  
+The way it does.
 
 [02:32:46] Art Bell:  
 East of the Rockies, you're on the air with Dr. David Anderson. Hello.

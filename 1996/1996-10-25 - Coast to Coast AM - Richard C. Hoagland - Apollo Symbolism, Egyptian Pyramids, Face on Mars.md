@@ -299,10 +299,16 @@ Does it?
 Yes. And then going on to the fact that the location of these two sites on their respective planets, the Giza Plateau, the site of the pyramids and Sphinx on Earth, and the Cydonia Plain, you know, with the Pyramid City and the Face on Mars on Mars, are linked by a remarkable and extraordinarily provocative geodetic connection. Geodetic meaning maps. If you look at a planet and you put a grid around it, latitude, longitude,
 
 [00:23:35] Art Bell:  
-Yes
+Yes, sir.
 
 [00:23:35] Richard C. Hoagland:  
-Sir, like we have on Earth, sure, you can measure the latitude of the Sphinx and the pyramids in Egypt at roughly 30 degrees north latitude. Actually, they're about 29 degrees and several you know fifty some arc minutes, but it's close enough to say 30 degrees as a round number.
+Like we have on Earth.
+
+[00:23:36] Art Bell:  
+Sure.
+
+[00:23:37] Richard C. Hoagland:  
+You can measure the latitude of the Sphinx and the pyramids in Egypt at roughly 30 degrees north latitude. Actually, they're about 29 degrees and several you know fifty some arc minutes, but it's close enough to say 30 degrees as a round number.
 
 [00:23:52] Art Bell:  
 Okay.

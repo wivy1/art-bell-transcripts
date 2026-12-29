@@ -853,7 +853,13 @@ Why can't they shut up?
 Oh man. Okay, so that one on all kinds of levels.
 
 [00:42:46] Brendan Cook:  
-Yeah, but okay, so here's a spin on that voice. You hear Barbara talking about one of the investigators who was alone when he got that voice. Yes. It had nothing to do with the voice we just recorded. It was a previous voice, and it almost makes you wonder if this spirit is refer, or you know, speaking back to Barbara, saying, "Well, why do they keep talking and not us, but the spirits that we're recording?"
+Yeah, but okay, so here's a spin on that voice. You hear Barbara talking about one of the investigators who was alone when he got that voice.
+
+[00:42:56] Art Bell:  
+Yes.
+
+[00:42:56] Brendan Cook:  
+It had nothing to do with the voice we just recorded. It was a previous voice, and it almost makes you wonder if this spirit is refer, or you know, speaking back to Barbara, saying, "Well, why do they keep talking and not us, but the spirits that we're recording?"
 
 [00:43:14] Art Bell:  
 Really? I didn't like it one bit. It sounded like a young person to me. Yes?

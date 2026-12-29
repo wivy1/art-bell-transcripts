@@ -599,10 +599,16 @@ I see. For some odd reason, I've got an internet connection. I have no idea how 
 Well, somehow this local provider we won't mention its name is getting through, but it's the one that's parked over at the power company.
 
 [00:29:03] Art Bell:  
-Huh? I wonder if they've got a separate microwave link. It's really weird. You're right, sir. We're not getting a little taste; we're getting a giant gulp. Oh boy! How's the wind treating you?
+Huh? I wonder if they've got a separate microwave link. It's really weird. You're right, sir. We're not getting a little taste; we're getting a giant gulp.
+
+[00:29:12] Caller 6:  
+Oh boy!
+
+[00:29:12] Art Bell:  
+Y2K. How's the wind treating you?
 
 [00:29:14] Caller 6:  
-The wind not a problem. The dust, I'm used to eating that. That's okay.
+The wind is not a problem. The dust, I'm used to eating that. That's okay.
 
 [00:29:19] Art Bell:  
 You're talking to some hardcore Pahrumpians.
@@ -686,7 +692,13 @@ Right, but if they had a catastrophic failure on the switch here in Pahrump, you
 Wow!
 
 [00:33:03] Caller 7 (Roger):  
-So the switch is a- it's a fair sized machine that's in here. That's a computer, but you know it has a lot of functions going on simultaneously as your desktop does. Sure. And if you get one glitch in there, you know they can isolate it to one area. It could affect just the trunking portion of the switch. It could affect local dial tone.
+So the switch is a- it's a fair sized machine that's in here. That's a computer, but you know it has a lot of functions going on simultaneously as your desktop does.
+
+[00:33:15] Art Bell:  
+Sure.
+
+[00:33:16] Caller 7 (Roger):  
+And if you get one glitch in there, you know they can isolate it to one area. It could affect just the trunking portion of the switch. It could affect local dial tone.
 
 [00:33:25] Art Bell:  
 Have you ever seen it? I too noticed that in the last couple of days, for very, very short periods, it would go out. But not more than about 30 minutes at the longest. It's been out since about 5:30 tonight now.
@@ -746,7 +758,13 @@ Yeah, we don't want to cut you off too early.
 Well, listen, I really appreciate the update.
 
 [00:35:20] Caller 7 (Roger):  
-Well, thanks, and hang in there. Piece of hats is down. Yeah. And listen to that cardboard box I lost from the front of my house. I think it's up against your fence. I'm over off the Gamebird.
+Well, thanks, and hang in there. Keep the hatches battened down.
+
+[00:35:24] Art Bell:  
+Yeah, that's for sure.
+
+[00:35:24] Caller 7 (Roger):  
+And listen for that cardboard box I lost from the front of my house. I think it's up against your fence. I'm over off of Gamebird.
 
 [00:35:31] Art Bell:  
 See you later, sir.

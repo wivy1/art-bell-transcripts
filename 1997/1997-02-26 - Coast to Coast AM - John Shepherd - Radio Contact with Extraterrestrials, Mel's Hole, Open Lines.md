@@ -1717,7 +1717,13 @@ Ah, yes, I do, Steve. They're going to be experimenting on 6.99 megahertz and 3.
 Okay.
 
 [02:23:04] Art Bell:  
-All right. Perfect. Right. Thank you. And if you happen to catch the signals and you get them, they will actually send you a card of confirmation that you have received HAARP, and you can bet that I'm going to be listening. I'm sure you will too. West of the Rockies, you're on the air. Hi. Hello. Goodbye. East of the Rockies, you're on the air.
+All right?
+
+[02:23:05] Caller 20 (Steve):  
+All right, thanks.
+
+[02:23:06] Art Bell:  
+Right. Thank you. And if you happen to catch the signals and you get them, they will actually send you a card of confirmation that you have received HAARP, and you can bet that I'm going to be listening. I'm sure you will too. West of the Rockies, you're on the air. Hi. Hello. Goodbye. East of the Rockies, you're on the air.
 
 [02:23:31] Caller 21 (Will):  
 Yes, Will, WTDY, Madison, Wisconsin. I had a question-

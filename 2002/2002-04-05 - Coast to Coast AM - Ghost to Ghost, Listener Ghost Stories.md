@@ -25,7 +25,13 @@ Hey, Art. Hey. How you doing?
 Okay, where are you?
 
 [00:34:19] Caller 1:  
-I am calling from Chicago, WLS. Of course. I am.
+I am calling from Chicago, WLS.
+
+[00:34:22] Art Bell:  
+Of course.
+
+[00:34:22] Caller 1:  
+I, um...
 
 [00:34:23] Art Bell:  
 Yes, sir.
@@ -739,7 +745,13 @@ Yeah, we heard a noise that sounded like footsteps, and so we're all be quiet, b
 A shove on the car.
 
 [01:15:21] Caller 5 (Joe):  
-Yeah, like someone had you know when someone hits your pushes on your car, you kind of feel a lurch a little bit. Oh yes. And so we were like all sitting there. Well, what the heck was that? And it happened again, and the car starts moving. Starts moving. Yeah.
+Yeah, like someone had you know when someone hits your pushes on your car, you kind of feel a lurch a little bit.
+
+[01:15:26] Art Bell:  
+Oh yes.
+
+[01:15:27] Caller 5 (Joe):  
+And so we were like all sitting there. Well, what the heck was that? And it happened again, and the car starts moving. Starts moving. Yeah.
 
 [01:15:35] Art Bell:  
 So this is without the engine going.
@@ -1747,7 +1759,19 @@ That's actually the first I've ever heard of it. But I mean, we've experienced d
 Duendesses. I don't know. You're going to have to help us out here.
 
 [02:34:15] Caller 15:  
-Okay. A duende is basically think of like an elf, a little mischievous elf. Yes. And they you do have some that are not so friendly, and you do have some that are.
+Okay. A duende is basically think of like an elf.
+
+[02:34:18] Art Bell:  
+Okay.
+
+[02:34:18] Caller 15:  
+A little mischievous elf.
+
+[02:34:20] Art Bell:  
+Yes.
+
+[02:34:20] Caller 15:  
+And they you do have some that are not so friendly, and you do have some that are.
 
 [02:34:25] Art Bell:  
 Well, she said they were. She would. She was getting pinched by them. Is that usual?
@@ -2128,7 +2152,13 @@ A variety of things. That's what I was going to ask you. I'm doing this. My wife
 It would leave bruises on your wife. Now, right?
 
 [03:08:22] Caller 19:  
-That's a common thing on Guam. Is it's a belief that if the taotaomonas or spirits like you, they'll pinch you and leave blue, black, and blue marks on your body, brother. That's right. As a sign of like a mark on you. Yes. They'll bite you. They'll pinch you. They'll like they can slap you. Leave handprint. You see all sorts of things on your body. My girlfriend, and this is she's like I said from Ohio. She's she didn't grow up on Guam. She would wake up with bruising on her leg, and you know we'd be sleeping in the same bed, and it only affected her. Well, it finally got to the point where things started to be missing, and my sister got really scared. The night it appeared to her that we decided to bring a custom here on Guam to chase out the spirit is to burn blessed palm leaves. The palm. 90% of us are Catholic here, so when you go to Palm Sunday, you have the palms blessed. Well, you take those blessed palms and you burn them, and the smoke will eradicate or chase out the spirit. Well, when we were doing it that day, that what you do is you open up your closets, you go under the beds, everywhere where it could possibly hide.
+That's a common thing on Guam. Is it's a belief that if the taotaomonas or spirits like you, they'll pinch you and leave blue, black, and blue marks on your body, brother. That's right. As a sign of like a mark on you.
+
+[03:08:34] Art Bell:  
+Yes.
+
+[03:08:34] Caller 19:  
+They'll bite you. They'll pinch you. They'll like they can slap you. Leave handprint. You see all sorts of things on your body. My girlfriend, and this is she's like I said from Ohio. She's she didn't grow up on Guam. She would wake up with bruising on her leg, and you know we'd be sleeping in the same bed, and it only affected her. Well, it finally got to the point where things started to be missing, and my sister got really scared. The night it appeared to her that we decided to bring a custom here on Guam to chase out the spirit is to burn blessed palm leaves. The palm. 90% of us are Catholic here, so when you go to Palm Sunday, you have the palms blessed. Well, you take those blessed palms and you burn them, and the smoke will eradicate or chase out the spirit. Well, when we were doing it that day, that what you do is you open up your closets, you go under the beds, everywhere where it could possibly hide.
 
 [03:09:25] Art Bell:  
 Right.
@@ -2179,10 +2209,28 @@ Where are you, sir?
 I'm on Long Island, New York.
 
 [03:12:19] Art Bell:  
-Long Island.
+Long Island. All right.
 
 [03:12:20] Caller 20:  
-All right. Yeah. We had the top down, and we were taking a ride out east, away from where we lived, and we're going to see what the night brought us. Yeah. Okay. As we're riding along, we hear this sound coming from the front of the car, a moan, this moan. The way they described it is if, as if it was something like somebody that was being tortured in hell. I mean, it was just the strangest sound. Oh. So what it turns out, we pulled over, look at the front of the car. We had a flat tire.
+Yeah. We had the top down, and we were taking a ride out east, away from where we lived, and...
+
+[03:12:25] Art Bell:  
+Right.
+
+[03:12:25] Caller 20:  
+We're gonna see what the night brought us.
+
+[03:12:27] Art Bell:  
+Yeah. Okay.
+
+[03:12:28] Caller 20:  
+And as we're riding along, we hear this sound coming from the front of the car, a moan, this moan. The way they described it is if, as if it was something like somebody that was being tortured in hell. I mean, it was just the strangest sound.
+
+[03:12:43] Art Bell:  
+Oh.
+
+[03:12:43] Caller 20:  
+And so what it turns out, we pulled over, look at the front of the car. We had a flat tire.
 
 [03:12:49] Art Bell:  
 Okay, okay.
@@ -2506,7 +2554,19 @@ Exactly. They could probably. It is just the strangest thing. We when we are rai
 Yes.
 
 [03:40:38] Caller 24:  
-You change your plan. You don't tear down that taotaomona tree. You build around the tree because these trees we are we believe hold the spirits, the ancient spirits, as their home. Oh, interesting. It is. It is. If the taotaomonas do not like you, they play mean tricks to you. They, if they like you, they even play cute tricks on you. Like a friend of mine, her windows would be shut. They're the kind that you wind and you lock them up. Yes. But she come home at the end of the day, all her windows will be open. All her lights are on. And it's just the strangest thing. The taotaomonas, they
+You change your plan. You don't tear down that taotaomona tree. You build around the tree because these trees we are we believe hold the spirits, the ancient spirits, as their home.
+
+[03:40:50] Art Bell:  
+Oh, isn't that interesting.
+
+[03:40:51] Caller 24:  
+And it is. It is. If the taotaomonas do not like you, they play mean tricks to you. They, if they like you, they even play cute tricks on you. Like a friend of mine, her windows would be shut. They're the kind that you wind and you lock them up.
+
+[03:41:09] Art Bell:  
+Yes.
+
+[03:41:09] Caller 24:  
+When she come home at the end of the day, all her windows will be open. All her lights are on. And it's just the strangest thing. The taotaomonas, they
 
 [03:41:18] Art Bell:  
 Well, that's better than that's much better than possession and bruises all over your body.

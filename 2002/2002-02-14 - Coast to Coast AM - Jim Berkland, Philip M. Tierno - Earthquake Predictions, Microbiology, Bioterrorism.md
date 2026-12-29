@@ -988,7 +988,13 @@ Yeah, I personally would be against such a thing. No question that we are in eno
 Sure.
 
 [01:32:38] Philip M. Tierno:  
-Putting that in a human, making those cells very much like a monkey cell, would protect the human against the HIV. Yes. I mean, I can understand that. I'm not familiar with the case, but on the other side of that coin, when you're fooling with Mother Nature to that degree, and you don't know all of the consequences, the inherent dangers are extraordinary.
+Putting that in a human, making those cells very much like a monkey cell, would protect the human against the HIV.
+
+[01:32:46] Art Bell:  
+Yes.
+
+[01:32:46] Philip M. Tierno:  
+I mean, I can understand that. I'm not familiar with the case, but on the other side of that coin, when you're fooling with Mother Nature to that degree, and you don't know all of the consequences, the inherent dangers are extraordinary.
 
 [01:32:59] Art Bell:  
 I thought so.

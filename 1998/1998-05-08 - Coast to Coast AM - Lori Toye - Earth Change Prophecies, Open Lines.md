@@ -2057,7 +2057,7 @@ Hey, before we get cut off, because I see we're coming up to the bottom of the h
 You know, I have been thinking about that lately. I'll go to work on that. All right.
 
 [02:42:11] Caller 16:  
-How about between the Mississippi and the Rockies being his own?
+How about between the Mississippi and the Rockies being a zone?
 
 [02:42:13] Art Bell:  
 Oh, that'd be so hard to say, though. I look. I'll see what I can do.
@@ -2318,16 +2318,22 @@ And have you noticed that it came upon you onset shortly after a black helicopte
 Well, no. It's happened—the times it's happened to me has been at night. I never had it before, and I was standing outside one night, and I'd been out hiking, and it was dark, and all of a sudden it was like somebody just hit me over the head with a hammer, and it started bothering me, and I didn't know what it was, and then I mentioned it to some people, and they just said, "Oh yeah, everyone here has sinuses and stuff," and it would it seems to three times it's happened to me, it's happened like real suddenly where I was fine one minute and then the next minute my I was like totally congested and everything like that, so I was just wondering if you had heard anything to that effect.
 
 [02:59:42] Art Bell:  
-Nothing. I appreciate the call though. Now I can imagine that makers of certain over the counter medicines might fly some choppers for that reason. I've always wondered about that. But the government, no, you know, I don't think they'd mess with your sinuses. What they would do would be far more ominous. Wildcard line, you're on the air.
+Nothing. I appreciate the call though. Now I can imagine that makers of certain over the counter medicines might fly some choppers for that reason. I've always wondered about that. But the government, no, you know, I don't think they'd mess with your sinuses. What they would do would be far more ominous. Wildcard line, you're on the air. Hi.
 
-[03:00:07] Caller 21:  
-Hi, Art.
+[03:00:09] Caller 21:  
+Art?
 
 [03:00:09] Art Bell:  
 Yes.
 
 [03:00:11] Caller 21:  
-Hi. Hi. I'm calling from outside of Denver, Colorado.
+Hi.
+
+[03:00:11] Art Bell:  
+Hi!
+
+[03:00:12] Caller 21:  
+I'm calling from outside of Denver, Colorado.
 
 [03:00:15] Art Bell:  
 Okay. Oh, near the Denver International Airport.

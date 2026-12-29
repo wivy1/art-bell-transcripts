@@ -166,10 +166,10 @@ Wow, I know it is an amazing radio. Here, a couple of days ago, I asked for some
 Yeah, I understand that. But anyhow, have a happy Thanksgiving.
 
 [00:28:01] Art Bell:  
-Thank you, and good morning. What's going on here? Two in a row. People are going to think it's a setup. It's not. This radio is an astounding radio. This new CCRadio. It's you know, it's taking everybody by storm. And well, it should. This radio, literally, you know, when you say it hears radio stations that other radios don't even know are there, that's not brag. That's fact. East of the Rockies, you're on the air. Hi.
+Thank you, and good morning. What's going on here? Two in a row. People are going to think it's a setup. It's not. This radio is an astounding radio. This new CCRadio. It's you know, it's taking everybody by storm. And well, it should. This radio, literally, you know, when you say it hears radio stations that other radios don't even know are there, that's not brag. That's fact. East of the Rockies, you're on the air. Hi. Hello.
 
 [00:28:34] Caller 3:  
-Hello. Hello.
+Hello.
 
 [00:28:35] Art Bell:  
 Hi. Extinguish your radio, please.
@@ -829,10 +829,16 @@ Yes, it is. It's been increasing.
 Not surprised.
 
 [01:01:48] Alan Vaughan:  
-I investigated those sightings, the times when people see UFOs, they see aliens, Bigfoot.
+I investigated those sightings, the times when people see UFOs, they see aliens,
+
+[01:01:53] Art Bell:  
+Yes.
+
+[01:01:53] Alan Vaughan:  
+they see Bigfoot.
 
 [01:01:54] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:01:54] Alan Vaughan:  
 Now this was in collaboration with a researcher in the paranormal, especially a Bigfoot named Peter Guttilla. So he was able to find all this data and send it over to me, and I looked at the you know the tables of geomagnetic activity. A physicist friend wrote computer software to analyze all this, and so we got a very significant effect that links ESP, precognition, UFOs, all these with other dimensions, and that. But that's why time is, shall I say, subjective. It's not. It doesn't stay put.
@@ -1678,10 +1684,16 @@ My guest is Dr. Alan Vaughan, documentably, I said documentably, the most accura
 Back now to Dr. Vaughan. Dr. Vaughan, the question about time travel brought an interesting response. We can do it now.
 
 [02:14:35] Alan Vaughan:  
-Yes, well, if you understand that our reality, as we perceive it, the solid, concrete world, is in a sense an illusion, and that time is what is well, in a sense, in our minds. But I know from having done it lots of times that it's possible to go into the past as well as into let's call it possible futures, it to be focused on this, to be disciplined, and to have a reason to do it. It's not a game. Psychometry, you know, where you're handed an object and you then perceive information about that object.
+Yes, well, if you understand that our reality, as we perceive it, the solid, concrete world, is in a sense an illusion, and that time is what is well, in a sense, in our minds. But I know from having done it lots of times that it's possible to go into the past as well as into let's call it possible futures, it to be focused on this, to be disciplined, and to have a reason to do it. It's not a game. Psychometry, you know, where you're handed an object and you then perceive information
+
+[02:15:23] Art Bell:  
+Yes.
+
+[02:15:23] Alan Vaughan:  
+about that object.
 
 [02:15:24] Art Bell:  
-Yes. Yes.
+Yes.
 
 [02:15:25] Alan Vaughan:  
 That is often a good way to kind of tune in to the right era, and it's like watching a movie in your head, say of the past, and you can describe many details. Some people will have dreams about this. Now, when it comes to going into the future. Again, we can do that through dreams, but we can also do it in our waking state. An exercise that I often do with people is to take them into the future and then look back and see how they got there. For instance, oh, you know, I had a babysitter. I was living in San Francisco. She had a PhD in theater, but she was out of work. And I said, "All right, I'm going to take you into the future. You know, a year in the future. Are you looking back? What are you doing?" And she said, "Oh, oh, I've got a grant from a foundation. I'm teaching kids how to act." And this strange look came over her face. She said, "I never thought of that." And so, she applied for a grant at a foundation, got it, and started teaching kids theater. This can be a very practical kind of time travel.

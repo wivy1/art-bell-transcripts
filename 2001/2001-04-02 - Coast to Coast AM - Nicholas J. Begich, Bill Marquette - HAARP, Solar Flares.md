@@ -1394,10 +1394,10 @@ I heard you mention the other night that you're a libertarian.
 Yes.
 
 [02:22:27] Caller 10 (Chris):  
-Well, I am too, and I really feel strongly that it's probably a reasonable alternative to the parties that be. Now, Harry Browne, good fellow though he may be, may not have what it takes to be the president. I nominate you to be a candidate for president.
+Well, I am too, and I really feel strongly that it's probably a reasonable alternative to the parties that be. Now, Harry Browne, good fellow though he may be, may not have what it takes to be the president. I nominate you to be a candidate for president, if you so chose.
 
 [02:22:48] Art Bell:  
-No, no, no, sir.
+No, no, no, I won't serve.
 
 [02:22:50] Caller 10 (Chris):  
 Telling you, you got the savvy, you got the intelligence, you got the bully platform.
@@ -2027,7 +2027,7 @@ I really didn't believe it myself. I thought, you know, kids are smarter than th
 Yes,
 
 [02:46:56] Caller 16:  
-I came out that theater just a little warped. But I'm an adult, and I shook it off and said, "We got to watch this."
+I came out that theater just a little warped. But I'm an adult, and I shook it off and said, "We got to watch this. This is weird."
 
 [02:47:03] Art Bell:  
 That was a pretty warped movie, actually.

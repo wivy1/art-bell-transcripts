@@ -5056,7 +5056,7 @@ I say it's true.
 Say it's true. You say it's true. All right. The next vote is going to decide it. First-time caller line, you are on the air. Man in fins, broken bones on the forest floor.
 
 [03:06:04] Caller 96:  
-That's completely yes.
+That's completely B.S.
 
 [03:06:07] Art Bell:  
 That's trash, is what we call it, sir. Thank you very much. All right. The second caller was absolutely right. That is internet folklore. It is utter trash, isn't it?

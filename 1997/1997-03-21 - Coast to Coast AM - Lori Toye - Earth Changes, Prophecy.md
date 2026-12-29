@@ -227,7 +227,13 @@ Yeah, I think we all do. How could we not?
 How could we not?
 
 [00:23:40] Art Bell:  
-Okay, you're one who does know what's coming. Yes. So I, I guess you know the really important question is, what is coming?
+Okay, you're one who does know what's coming.
+
+[00:23:46] Lori Toye:  
+Yes. Well-
+
+[00:23:47] Art Bell:  
+So I, I guess you know the really important question is, what, what is coming?
 
 [00:23:52] Lori Toye:  
 Well, the prophecies that we were shown, you know, getting back to the story when I saw the map again, it's not going to be an easy time. The first event that the masters spoke about was meteor asteroid that was coming towards a planet. They referred. I've come to understand now from updated work with the master teachers. They taught. There's two prophecies. They talk about the blue star, which we are experiencing right now.
@@ -614,7 +620,13 @@ Oh, that's interesting. Well, I'm not surprised. It's almost like there's a coll
 Yes.
 
 [00:55:04] Lori Toye:  
-I think it's important that I relay some of these, just so people understand. Please. the meteor does crash in the Nevada desert, we're going to see a series of earthquakes that will essentially sink the state of California.
+I think it's important that I relay some of these, just so people understand.
+
+[00:55:10] Art Bell:  
+Please.
+
+[00:55:13] Lori Toye:  
+After the meteor does crash in the Nevada desert, we're going to see a series of earthquakes that will essentially sink the state of California.
 
 [00:55:23] Art Bell:  
 California goes.
@@ -1619,7 +1631,13 @@ Yes, sir. I have a question for Lori. I have both of her maps on my wall. I was 
 Well, you got them in a bookstore.
 
 [01:50:47] Caller 8 (Albert):  
-Yes, indeed. I got the Freedom Star in the ceiling and I Am America map here next to the bed here. I've been studying them. I'm very attracted to them. I got these strong impressions about those major, the five cities or the five vortexes. Yeah. getting impressions, you know, when the with the brotherhood, are these city-sized ships coming through these vortexes here?
+Yes, indeed. I got the Freedom Star in the ceiling and I Am America map here next to the bed here. I've been studying them. I'm very attracted to them. I got these strong impressions about those major, the five cities or the five vortexes.
+
+[01:51:03] Lori Toye:  
+Yeah.
+
+[01:51:06] Caller 8 (Albert):  
+I'm getting impressions, you know, when the- with the brotherhood, are these city-sized ships coming through these vortexes here?
 
 [01:51:12] Lori Toye:  
 Well, we don't. We really don't know. You know, one thing that's really interesting is that see, there is prophecy to be a spiritual teacher for every single one of these golden city vortexes, and in a more esoteric way, they all align to particular color. Now, the first one, which is Gobean, aligns to the color blue, and it's real interesting because a lot of that overlays areas that are ancient Hopi lands, and one of their prophecies is, you know, the time is not too far off when the Sakasoha appears in the sky. The blue star Kachina will dance in the plaza, and I've often thought, "Huh? Now I wonder, is the blue star Kachina maybe that master teacher that they prophecy in in these teachings? Well, it's interesting. The master teacher of Gobean, his name, as I've always known it, is El Morya, but he's been known throughout time to be the Hindu teacher Azahulama, and in Hindu that means the blue teacher.
@@ -1958,7 +1976,19 @@ The European prophecies. We're working on those right now. Of course, we've got 
 Assume that, as a general rule, as bad as it may be here, the industrialized world, with its stronger buildings, with its more advanced society, will fare far better than third world nations where they've got houses, for example, in Hong Kong, packed on hills on top of each other.
 
 [02:09:20] Lori Toye:  
-Yeah, where they haven't prepared for these types of changes. Interesting enough, South America and Africa are two countries that that experience less change. Wow! And it's more of the Western industrialized way of life that I see in this series of prophecies, where the changes are.
+Yeah, where they haven't prepared for these types of changes. Interesting enough, South America and Africa are two countries that that experience less change.
+
+[02:09:32] Art Bell:  
+Wow!
+
+[02:09:32] Lori Toye:  
+And it's more of the Western industrialized way of life that I see in this series of prophecies,
+
+[02:09:38] Art Bell:  
+Oh.
+
+[02:09:39] Lori Toye:  
+where the changes are.
 
 [02:09:40] Art Bell:  
 Well, maybe there's a message there. Here's a good question. Please ask Lori to explain how she came upon the name of her organization, specifically, I Am America.

@@ -41,10 +41,10 @@ As a matter of fact, there was a story on that the other day, and people had bee
 They do.
 
 [00:02:20] Art Bell:  
-All right.
+All right. So-
 
 [00:02:21] Richard C. Hoagland:  
-So, but you and Whitley have focused on the possibility that this is global warming mandated by too much carbon dioxide being put in the atmosphere from the burning of fossil fuels.
+But, but you and Whitley have focused on the possibility that this is global warming mandated by too much carbon dioxide being put in the atmosphere from the burning of fossil fuels.
 
 [00:02:30] Art Bell:  
 Or a natural cycle.

@@ -914,7 +914,7 @@ I am. Yes.
 And you'll understand what a thrill it is to do something like this with your daughter. So.
 
 [01:50:42] Art Bell:  
-I am so looking forward.
+I am so looking forward to my daughter.
 
 [01:50:44] Orrin Pilkey:  
 Yeah, I can tell that.

@@ -1711,7 +1711,7 @@ I have not. I'm not quite sure what you're referring to in that last bit. I woul
 Yeah, well, you'd have to have specially. You'd have to be able to get a hold of one of these special designed Altec 817s. But as far as the Navy is concerned, they pretty much pioneered extreme low frequency and was able to use it for submarine communications. They can actually go through the entire. I think they actually go into the Earth's crust or something, and they put a wider frequency within those frequencies.
 
 [02:09:00] Art Bell:  
-Yeah, no, he's right. They are using extreme low frequencies.
+Yeah, no, he's right. They are using extreme low frequencies to communicate.
 
 [02:09:04] Jennifer Ouellette:  
 Right, that makes perfect sense to me because when the lower frequencies have, they're actually able to travel longer distances with less interference. You get much clearer signals, less distortion of the information, and the signal that you graft on. So that makes perfect sense to me.

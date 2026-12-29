@@ -1232,7 +1232,19 @@ Art, I have to bring something up too. Then this is tangential to the conversati
 Sure.
 
 [01:51:32] Edward A. Dames:  
-You don't have to be a you know some people are really in touch with themselves. Let's say, for instance, that you're one of those. Now I know personally that you can make a whole lot of money by having made some decisions, you could be living in Atlanta, be very unhappy and make a lot of money. Yeah, I know. I know you turned down positions because you chose to be happy in a place that was peaceful, where the night sky is as black as an ink pot and beautiful.
+You don't have to be a you know some people are really in touch with themselves. Let's say, for instance, that you're one of those. Now I know personally that you can make a whole lot of money by having made some decisions, you could be living in Atlanta, be very unhappy and make a lot of money.
+
+[01:51:49] Art Bell:  
+Yeah, I know.
+
+[01:51:50] Edward A. Dames:  
+I know you've turned down positions because-
+
+[01:51:51] Art Bell:  
+Yeah, a lot of things.
+
+[01:51:52] Edward A. Dames:  
+You chose to be happy in a place that was peaceful, where the night sky is as black as an ink pot and beautiful.
 
 [01:51:59] Art Bell:  
 You're correct. Yeah, you've got it. That's exactly correct, Ed.

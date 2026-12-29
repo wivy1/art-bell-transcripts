@@ -434,10 +434,10 @@ I think it's important that the devil would also go after people, since, as far 
 Sounds like you've thought this thoroughly through.
 
 [00:35:50] Caller 9 (Ben):  
-It's crossed my mind. It has.
+It's crossed my mind.
 
-[00:35:54] Art Bell:  
-Did you do? You mind if I ask a couple of questions?
+[00:35:52] Art Bell:  
+It has. Did you- do you mind if I ask a couple of questions?
 
 [00:35:57] Caller 9 (Ben):  
 Not at all.
@@ -1472,10 +1472,10 @@ Yeah, I know, but I do think there's a lot of people that care. And why do you t
 I don't know. After hearing what you said about hydrogen, I don't have the slightest idea.
 
 [01:31:33] Mark McLaughlin:  
-I felt like I burst the bubble there, you know. Plus, the fuel cells themselves use, you know, platinum and things, a very expensive metal, and they're a little bit pricey. So, but over time, they will come down, and you know, they probably are better and more fuel-efficient. Like we didn't talk about the hybrid vehicles, you know, that are better out now.
+I felt like I burst the bubble there, you know. Plus, the fuel cells themselves use, you know, platinum and things, a very expensive metal, and they're a little bit pricey. So, but over time, they will come down, and you know, they probably are better and more fuel-efficient. Like we didn't talk about the hybrid vehicles, you know, that are, that are out now.
 
-[01:31:52] Art Bell:  
-That good. I would like to talk about the hybrids. I have most of my driving, even though I have two. We have two other cars that are sort of muscle cars that I have because I like them. So there, I get a lot of criticism about that. I don't care. Most of the time, 90% of our driving, I have a Geo Metro, and we do 90% of our driving in that Geo Metro. Only time we drive the other cars is for pure d power beneath me fun. If you follow,
+[01:31:51] Art Bell:  
+Okay, yeah, that good. I would like to talk about the hybrids. I have most of my driving, even though I have two. We have two other cars that are sort of muscle cars that I have because I like them. So there, I get a lot of criticism about that. I don't care. Most of the time, 90% of our driving, I have a Geo Metro, and we do 90% of our driving in that Geo Metro. Only time we drive the other cars is for pure d power beneath me fun. If you follow,
 
 [01:32:22] Mark McLaughlin:  
 Got it.

@@ -209,10 +209,10 @@ Yes.
 Okay. Well, I was thinking about well, being he's the father of lies, okay. Lucifer. Being he knows that he's being remote reviewed, wouldn't he want to like put that out there to make it look like he's just a little baby conceived in maggots laying in a ditch, when he's actually, you know? And then you did that Antichrist line, which means the spirit of Antichrist is what already in the world. You proved that, right?
 
 [00:26:08] Art Bell:  
-Yep. Yep.
+Yep. Yep. Yep.
 
 [00:26:09] Caller 3:  
-Yep. Okay. So the way that I'm looking about it is, you, I thought maybe somebody calling from your international line, you know you got that son Bin Laden. You know he's from the line of Ishmael.
+Okay. So the way that I'm looking about it is, you, I thought maybe somebody calling from your international line, you know you got that son Bin Laden. You know he's from the line of Ishmael.
 
 [00:26:19] Art Bell:  
 Yep.
@@ -440,10 +440,10 @@ I used to, yes.
 And you had that kind of fungus on it.
 
 [00:33:55] Caller 6 (Andrew):  
-Well, no. I mean, just that it looked like that picture. Whatever it was, I don't know what it was.
+Well, no. I mean, just that it looked like that picture. Whatever it was, I don't know what it was, but-
 
 [00:34:00] Art Bell:  
-But. Well, the person represented it to be the government's new antifungal agent that will destroy hemp plants.
+Well, the person represented it to be the government's new antifungal agent that will destroy hemp plants.
 
 [00:34:09] Caller 6 (Andrew):  
 Yes, I was. I was aware. I just. I don't know. I. If they had it going a couple years ago, then it's a possibility. But.
@@ -1644,19 +1644,22 @@ All right. So would you ever go so far as to sit somebody down for several days 
 Not really. I've had a one of my friends that I well, basically I did yes. And he wanted to do this. His problem was that he had somebody else that he owed a lot of money to that probably ended in a vowel, and he wanted to avoid them. So I helped him do that, and I told him all the ways to do it and what to do and everything else, and he did a pretty good job of it.
 
 [01:30:51] Art Bell:  
-He did, huh? All right, east of the Rockies, you're on the air with Ed Pankau.
+He did, huh? All right, east of the Rockies, you're on the air with Ed Pankau. Hi.
 
-[01:30:55] Caller 11 (Reba):  
+[01:30:56] Caller 11 (Reba):  
 Hi.
 
 [01:30:57] Art Bell:  
-Hi. Hello.
+Hello.
 
 [01:30:57] Caller 11 (Reba):  
 I like to ask Ed a question. This is Reba in Dallas.
 
 [01:31:01] Art Bell:  
-All right. Yeah.
+All right.
+
+[01:31:01] Edmund Pankau:  
+Yeah.
 
 [01:31:02] Caller 11 (Reba):  
 The Unabomber was somebody who eluded everybody.
@@ -1665,7 +1668,7 @@ The Unabomber was somebody who eluded everybody.
 Good point.
 
 [01:31:06] Caller 11 (Reba):  
-Very long time.
+For a very long time.
 
 [01:31:07] Art Bell:  
 He sure did.
@@ -1965,7 +1968,7 @@ And then going native. Now I spent
 That could happen.
 
 [01:44:32] Art Bell:  
-That could happen. I spent 10 years on the island of Okinawa. I lived on Okinawa.
+That could happen. I spent 10 years on the island of Okinawa. I lived on Okinawa for-
 
 [01:44:37] Edmund Pankau:  
 Kadena, Gate 4, Chibana. I was there. Yeah.

@@ -1274,7 +1274,7 @@ So they talk, and they may find out, or the vendors may tell them that you know,
 Right. Gotcha.
 
 [01:04:30] Stuart H. Rodman:  
-If now for years and years that was no problem. In fairness, NERC points out that as the system developed, they made provision for this common mode failure concept. Although I doubt that they ever really expected that they'd actually come face to face with that exact scenario so soon.
+Well, if- Now for years and years that was no problem. In fairness, NERC points out that as the system developed, they made provision for this common mode failure concept. Although I doubt that they ever really expected that they'd actually come face to face with that exact scenario so soon.
 
 [01:04:46] Art Bell:  
 It's just put another way, electric companies tend to use the same vendors and equipment.

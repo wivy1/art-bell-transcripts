@@ -122,7 +122,13 @@ I don't. I. I can't quite see us. I've heard, in the last few days, people argue
 Yeah, I've heard a half million troops.
 
 [00:19:26] Andrew Killgore:  
-I just don't. I just don't see that happening. I. don't know. I think it is. It's difficult to see the end of this game that we're in now, Art.
+I just don't. I just don't see that happening.
+
+[00:19:29] Art Bell:  
+Uh-huh.
+
+[00:19:29] Andrew Killgore:  
+Um, I, I don't know. I think it is. It's difficult to see the end of this game that we're in now, Art.
 
 [00:19:41] Art Bell:  
 It's even difficult to see the game as it's underway right now, Ambassador. Because I can't, I have not yet figured out why we're doing what we're doing. That doesn't mean to say I don't support it in view of Saddam's history, but I can't figure out why we're doing it. Ambassador, stand by. Bottom of the hour break. We'll be right back. I'm Art Bell. This is Coast to Coast AM.
@@ -590,10 +596,16 @@ All right. Listen, I we're coming to the end of the half hour, and you've done a
 Yes, that's very kind of you. Let me give the number again. If anyone wants a free trial copy.
 
 [00:59:01] Art Bell:  
-Well, let's tell them what it is first. The Washington. No, no, no. The Washington Report on. The
+Well, well, let's tell them what it is first. The Washington-
+
+[00:59:03] Andrew Killgore:  
+One eight hundred-
+
+[00:59:04] Art Bell:  
+No, no, no. The Washington Report on-
 
 [00:59:05] Andrew Killgore:  
-Washington Report on Middle East Affairs. It's a monthly magazine.
+The Washington Report on Middle East Affairs. It's a monthly magazine.
 
 [00:59:08] Art Bell:  
 Uh huh.
@@ -1277,7 +1289,13 @@ Okay, they're off now. I'm sorry.
 All right. So the moral, ethical aspect. What would that be?
 
 [01:47:54] Caller 12:  
-Okay. If you take war from a moral or ethical standpoint, which is what the United States has always said it does, and let's assume that the United States usually tells the truth. Saddam attacked defenseless people. Yeah. And when you attack defenseless people, then somebody has to come to their rescue. So whether it's Bill Clinton or George Bush or Bob Dole, I think we all would have. I think all of them would have taken the same.
+Okay. If you take war from a moral or ethical standpoint, which is what the United States has always said it does, and let's assume that the United States usually tells the truth. Saddam attacked defenseless people.
+
+[01:48:08] Art Bell:  
+Yeah.
+
+[01:48:09] Caller 12:  
+And when you attack defenseless people, then somebody has to come to their rescue. So whether it's Bill Clinton or George Bush or Bob Dole, I think we all would have. I think all of them would have taken the same.
 
 [01:48:22] Art Bell:  
 All right, but just one little fly in that ointment, and that is that the defenseless people are still being attacked in northern Iraq, and his force is 40,000 men and tanks and armor and artillery and all that stuff. They're all there.
@@ -2450,10 +2468,10 @@ And you know, radio stations get bought and sold and a lot of times, for example
 Kind of like their own touch.
 
 [02:47:29] Art Bell:  
-Yeah, yeah.
+Yeah, yeah. You know how that works.
 
-[02:47:30] Caller 28 (Tim):  
-You know how that works. Sure. Anyway, one thing I thought was real interesting in this whole mess with Iraq and a definite sign of the quickening, they faxed him the warning.
+[02:47:31] Caller 28 (Tim):  
+Sure. Anyway, one thing I thought was real interesting in this whole mess with Iraq and a definite sign of the quickening, they faxed him the warning.
 
 [02:47:42] Art Bell:  
 I know. They

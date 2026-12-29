@@ -477,16 +477,16 @@ No, I no. I mean, look, this is a public program. So, if you got something to sa
 Well, Mister Bell, I just know a few things about what some people have been trying to do, and I know damn well that there's been contacts made in Pahrump. There's been some contacts made at. Well, for instance, there's a 24-hour gas station out there by you.
 
 [00:39:48] Art Bell:  
-There's many of them now.
+There's many of them now. Pahrump has grown.
 
-[00:39:49] Caller 7:  
-And has grown. The community hospital down there.
+[00:39:50] Caller 7:  
+And the community hospital down there.
 
 [00:39:53] Art Bell:  
-Yeah, that's right. Yeah, and
+Yeah, that's right.
 
-[00:39:55] Caller 7:  
-I happen to know some information about that.
+[00:39:54] Caller 7:  
+Yeah, and I happen to know some information about that.
 
 [00:39:58] Art Bell:  
 About what?
@@ -564,10 +564,10 @@ No.
 Okay. The reason I was calling is because-
 
 [00:41:27] Art Bell:  
-But then again, I don't engage in them, so I won't.
+But then again, I don't engage in them, so I mean-
 
-[00:41:30] Caller 8 (Jeff):  
-Right. Right. Right.
+[00:41:29] Caller 8 (Jeff):  
+Well, right. Right. Right.
 
 [00:41:30] Art Bell:  
 There's a lot of people in this world that are doing things that I don't approve of.
@@ -576,7 +576,13 @@ There's a lot of people in this world that are doing things that I don't approve
 Right.
 
 [00:41:34] Art Bell:  
-All right. Right. My general line when somebody asks me about this is, you know, what two people do in the privacy of their own bedroom is their own damn business, and I'm not about to go barging in. If they keep their hand off my knee, it's cool.
+All right?
+
+[00:41:34] Caller 8 (Jeff):  
+Right.
+
+[00:41:35] Art Bell:  
+My general line when somebody asks me about this is, you know, what two people do in the privacy of their own bedroom is their own damn business, and I'm not about to go barging in. If they keep their hand off my knee, it's cool.
 
 [00:41:46] Caller 8 (Jeff):  
 Which, which I respect your opinion about that very much. That's a good one to have. But but what really what I'm what I was calling to say is with your opinion on extraterrestrials and all that kind of stuff.
@@ -3744,8 +3750,11 @@ More likely, you'd be dead. I mean, they would shoot back, wouldn't they?
 [02:29:49] Caller 45:  
 Well, maybe.
 
+[02:29:51] Art Bell:  
+Maybe?
+
 [02:29:52] Caller 45:  
-Maybe. Well, it depends. I mean,
+Well, it depends. I mean,
 
 [02:29:53] Art Bell:  
 Usually when you shoot.

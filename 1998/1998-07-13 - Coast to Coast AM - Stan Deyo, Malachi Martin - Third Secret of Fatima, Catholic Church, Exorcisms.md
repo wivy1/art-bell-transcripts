@@ -1550,7 +1550,7 @@ Yes.
 [02:15:30] Caller 8 (Barbara):  
 She. It was so violent that I was afraid to try to put her shoulders down on the sofa for fear I might break one of her bones or even one of mine.
 
-[02:15:38] Art Bell:  
+[02:15:38] Malachi Martin:  
 Yes. Yes.
 
 [02:15:39] Caller 8 (Barbara):  
@@ -2205,7 +2205,13 @@ Right. Yeah. Yeah.
 But it's not going to be an easy time.
 
 [02:41:14] Caller 17 (Bonnie):  
-No. It doesn't seem like we're in very easy times now. Anyway,
+No.
+
+[02:41:15] Malachi Martin:  
+Unfortunately.
+
+[02:41:15] Caller 17 (Bonnie):  
+No, it doesn't seem like we're in very easy times now. Anyway,
 
 [02:41:18] Art Bell:  
 No.

@@ -2915,7 +2915,13 @@ Right. We're not talking about light waves hitting the retina. We're talking abo
 Wow, but it was. What about the visions? Is that something that's normal?
 
 [02:54:37] Albert Taylor:  
-Definitely, almost anything. Oh, and what you described, it rarely happens because what you're talking about is borderline what someone experiences in the near-death experience, almost like a panoramic view. You only experience a positive thing, which is great. But a lot of people talk about the cosmic records, and that's supposed to be a record that of of everything we've ever done in this life and any other existence. And I truly believe that you can get glimpses of this at a super state of consciousness, and that may be exactly what happened to you and what you did experience.
+Definitely. I mean, any-
+
+[02:54:37] Caller 10:  
+I mean the visions of my life.
+
+[02:54:39] Albert Taylor:  
+Almost anything. Oh, and what you described, it rarely happens because what you're talking about is borderline what someone experiences in the near-death experience, almost like a panoramic view. You only experience a positive thing, which is great. But a lot of people talk about the cosmic records, and that's supposed to be a record that of of everything we've ever done in this life and any other existence. And I truly believe that you can get glimpses of this at a super state of consciousness, and that may be exactly what happened to you and what you did experience.
 
 [02:55:11] Caller 10:  
 Fantastic!

@@ -841,8 +841,11 @@ Shoot. I heard about that jet that they were making. Like, that could go over. H
 [01:07:12] Glenn Campbell:  
 Oh, you're talking about the Aurora.
 
-[01:07:14] Art Bell:  
-Yeah. All right, that's a good one. What about it? Is the Aurora real?
+[01:07:14] Caller 1:  
+Yeah.
+
+[01:07:15] Art Bell:  
+All right, that's a good one. What about it? Is the Aurora real?
 
 [01:07:19] Glenn Campbell:  
 Ah, there's another big UFO story. I don't know if it's real. What we're talking about is a hypersonic aircraft, presumably the fastest the world. Mach, anywhere from Mach 4 to Mach 7. That was supposedly under development by the Air Force to replace the SR-71, which was mysteriously retired earlier in the '90s.
@@ -1260,7 +1263,13 @@ Oh, another one, St. Paul. All right, welcome. Now turn your radio off.
 Yeah, let me get it.
 
 [01:26:26] Art Bell:  
-Yeah. Right away. Yeah. Okay. Your first name?
+Yeah. Right away.
+
+[01:26:29] Caller 9 (Bob):  
+Yeah.
+
+[01:26:29] Art Bell:  
+Okay. Your first name?
 
 [01:26:31] Caller 9 (Bob):  
 Bob.
@@ -1803,7 +1812,13 @@ Oh, you're talking about a technical problem. I can't say. You probably should s
 Well, I did. Like you said, I typed in Desert Rat in the WebCrawler.
 
 [01:50:51] Glenn Campbell:  
-Okay, you. I would say search for - find any UFO page at all. Right. And that will eventually lead you to the Desert Rat, to the Area 51 page, where you'll find the security manual and other things.
+Okay, you. I would say search for - find any UFO page at all.
+
+[01:50:57] Caller 19:  
+Right.
+
+[01:50:57] Glenn Campbell:  
+And that will eventually lead you to the Desert Rat, to the Area 51 page, where you'll find the security manual and other things.
 
 [01:51:04] Caller 19:  
 Okay, I'd like to ask you too. What? What? How come you don't like Chuck Clark?

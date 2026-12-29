@@ -47,16 +47,22 @@ Yes.
 And then Paramount Pictures. Now that suddenly makes sense.
 
 [00:05:43] Jim Dilettoso:  
-Yes. And the thread with Paramount being still in image processing, signal processing and image processing for a very long time.
+Yes. And the thread with Paramount being still in image processing.
+
+[00:05:48] Art Bell:  
+All right.
+
+[00:05:48] Jim Dilettoso:  
+Signal processing and image processing for a very long time.
 
 [00:05:51] Art Bell:  
-Anybody who in the last two days has turned on CNN knows you well by now. I mean they have been running this story every hour. Oh, really?
+Anybody who in the last two days has turned on CNN knows you well by now. I mean they have been running this story every hour.
 
-[00:06:02] Jim Dilettoso:  
-I haven't seen it actually. I've been here working in the really,
+[00:06:01] Jim Dilettoso:  
+Oh, really? I haven't seen it actually. I've been here working in the lab.
 
-[00:06:05] Art Bell:  
-Really.
+[00:06:04] Art Bell:  
+Really? Really?
 
 [00:06:05] Jim Dilettoso:  
 No, I've seen a couple of the news programs, but I haven't seen any of the stories running on CNN.
@@ -568,8 +574,29 @@ That you better check your monitoring equipment and just simply measure the diff
 [00:53:27] Jim Dilettoso:  
 Richard. I have checked the monitoring equipment. This is a ridiculous set of circumstances.
 
-[00:53:31] Caller 1 (Richard Motzer):  
-I still have all the tapes. All I have to do is give them to CBS or ABC and perform the same test. Let's see what their engineers have. A great thing to do. That's what I'm going to do. ABC has made that offer to do that. Yes.
+[00:53:29] Caller 1 (Richard Motzer):  
+Well, you need to go back and do that, Jim, because I still have all the tapes. All I have to do is
+
+[00:53:35] Jim Dilettoso:  
+Yes.
+
+[00:53:35] Caller 1 (Richard Motzer):  
+give them to CBS or ABC and perform the same test. Let's see what their engineers have.
+
+[00:53:39] Jim Dilettoso:  
+That's a great thing to do.
+
+[00:53:41] Caller 1 (Richard Motzer):  
+That's what I'm going to do.
+
+[00:53:42] Jim Dilettoso:  
+But-
+
+[00:53:42] Caller 1 (Richard Motzer):  
+ABC has made that offer to do that.
+
+[00:53:43] Jim Dilettoso:  
+Yes.
 
 [00:53:44] Art Bell:  
 All right, Richard. Let me ask you this: while we're discussing whether or not the 10 p.m. footage is flares or an object, a UFO of some other sort, you do believe that earlier in the evening, eight shortly after eight o'clock, there was a UFO that you cannot explain. Is that correct, Richard?

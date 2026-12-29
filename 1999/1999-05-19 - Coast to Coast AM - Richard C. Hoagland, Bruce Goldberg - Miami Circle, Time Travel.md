@@ -584,7 +584,13 @@ Right.
 But that's abductions by what they believe are alien beings, and you're saying, "Uh-huh."
 
 [00:32:16] Bruce Goldberg:  
-Well, they would describe the Nordics, and the Nordics are questionable aliens. Some Nordics could very well be from other planets because it could be Pleiadians. I'm not doubting that, but I'm telling you right now, there are nice little blond, blue-eyed, Caucasian guys in white robes who are from the 31st to the 50th century. That I can tell you, and that's what we're talking about here. This gentleman is from the 36th century. But let me just tell you the interesting thing, though, is when the artist, dear friend, did the portraits. You know, I approved three of them with no problem. The fourth one was the most important one, which was the Caucasian because he's the head of a time travel team. And I said, you know, I described the middle-aged Marlboro Man, and she gives me the surfing dude.
+Well, they would describe the Nordics, and the Nordics are questionable.
+
+[00:32:19] Art Bell:  
+That's right.
+
+[00:32:19] Bruce Goldberg:  
+Are they aliens? Some Nordics could very well be from other planets because it could be Pleiadians. I'm not doubting that, but I'm telling you right now, there are nice little blond, blue-eyed, Caucasian guys in white robes who are from the 31st to the 50th century. That I can tell you, and that's what we're talking about here. This gentleman is from the 36th century. But let me just tell you the interesting thing, though, is when the artist, dear friend, did the portraits. You know, I approved three of them with no problem. The fourth one was the most important one, which was the Caucasian because he's the head of a time travel team. And I said, you know, I described the middle-aged Marlboro Man, and she gives me the surfing dude.
 
 [00:32:56] Art Bell:  
 Yeah.
@@ -1025,7 +1031,7 @@ All right, let's talk about timelines. You're going to like this one. Traksa was
 Yes.
 
 [01:02:32] Bruce Goldberg:  
-One before Atlantis, 1,637 BC. And what he's doing is he's defending the Earth against an ET war. His name is Etwar, which stands for ET War in Lemuria. Now he actually lived two other lives as time travelers. One was in the 32nd century, where he was killed in this very same war that he's defending now. He was also living in from the 34th century and went back to Atlantis, where he was also fighting ET wars. There's been a lot of ET wars on this planet, and his name was Lyrat, L-Y-R-A-T, which stands for Lyran, the extraterrestrial he was fighting, and At stands for Atlantean, if you will. So he was involved there. This is his third life. We know he's going to survive because one of his colleagues, who I met, by the name of Muat, which stands for Mu, like the continent and Atlantis, he is Traksa's supervisor, and he's from the 40th century, and Traksa is his buddy. So therefore, we know Traksa lives to the 40th century, where he's nearly 500 years old.
+One before Atlantis, 101,637 BC. And what he's doing is he's defending the Earth against an ET war. His name is Etwar, which stands for ET War in Lemuria. Now he actually lived two other lives as time travelers. One was in the 32nd century, where he was killed in this very same war that he's defending now. He was also living in from the 34th century and went back to Atlantis, where he was also fighting ET wars. There's been a lot of ET wars on this planet, and his name was Lyrat, L-Y-R-A-T, which stands for Lyran, the extraterrestrial he was fighting, and At stands for Atlantean, if you will. So he was involved there. This is his third life. We know he's going to survive because one of his colleagues, who I met, by the name of Muat, which stands for Mu, like the continent and Atlantis, he is Traksa's supervisor, and he's from the 40th century, and Traksa is his buddy. So therefore, we know Traksa lives to the 40th century, where he's nearly 500 years old.
 
 [01:03:33] Art Bell:  
 All right, what can what we know about is it's hard to imagine other dimensions. No, no, it isn't. I can imagine them, but with regard to ours, if time travel is real, then we should be able to know certain things that are going to happen in our dimension.

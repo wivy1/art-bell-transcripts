@@ -1223,13 +1223,13 @@ Yes, good morning, Art.
 If you have comments, as Kynthia unwraps this for us, feel free to make them, Kynthia.
 
 [01:32:56] Kynthia:  
-Well, yes. Well, I found the movie to be entertaining. When it came to the face, I found it rather Mickey Mouse. It doesn't touch the grandeur, the majesty of the real face. And I was at first I was disturbed, and then I thought, Oh, I see. They're actually planting a seed for the next generation here. This is a way of sneaking in, and I do think they snuck in this name, Cydonia. I don't think that NASA was tipped to that because there was no attempt to show any of the rest of Cydonia.
+Well, yes. Well, I found the movie to be entertaining. When it came to the face, I found it rather Mickey Mouse. It doesn't touch the grandeur, the majesty of the real face. And I was at first I was disturbed, and then I thought, Oh, I see. They're actually planting a seed for the next generation here. This is a way of sneaking in, and I do think they snuck in this name, Cydonia. I don't think that NASA was tipped to that because there was no attempt to show Cydonia, any of the struc-
 
-[01:33:39] Art Bell:  
-I pointed that out right.
+[01:33:38] Art Bell:  
+Any of the rest of Cydonia. I pointed that out earlier.
 
 [01:33:40] Kynthia:  
-So I think they just slipped that name in there, and I think that the trailer that they did was that they were testing waters for another movie and, like Stephen Bassett says, probably a theme park. Why not? You know, if they can see how much interest they get from that trailer, yeah, it's quite amazing.
+Right. So I think they just slipped that name in there, and I think that the trailer that they did was that they were testing waters for another movie and, like Stephen Bassett says, probably a theme park. Why not? You know, if they can see how much interest they get from that trailer, yeah, it's quite amazing.
 
 [01:33:59] Richard C. Hoagland:  
 You know, one of the interesting synchronicities of all this. Has anybody been following the news today, Art, Kynthia, Tom? What's been the biggest story all day, including a major presentation at the White House, no less?

@@ -745,10 +745,10 @@ All right. Stop at kill shot. Let's get that one out of the way. This is one of 
 You can use the word remote viewed Remote viewing is through a lens darkly, albeit very accurately, darkly. But we used it. We used the term remote viewed.
 
 [01:02:40] Art Bell:  
-Okay, I'm giving you credit. You absolutely successfully remote viewed the shot across the bow, so-called. We got that tremendous, incredible, unheard of spewing from the sun, which you confirmed was what you said would happen. That would be the shot across the bow. The next event would be the main event, so to speak, a series of kill shots, flares from the suns, so serious they threaten the life of the Earth on the Earth.
+Okay, I'm giving you credit. You absolutely successfully remote viewed the shot across the bow, so-called. We got that tremendous, incredible, unheard of spewing from the sun, which you confirmed was what you said would happen. That would be the shot across the bow. The next event would be the main event, so to speak, a series of kill shots, flares from the sun, so serious they threaten the life of the Earth on the Earth. Yes?
 
 [01:03:11] Ed Dames:  
-Yes. Yes.
+Yes.
 
 [01:03:13] Art Bell:  
 And you believe that the first of this series might begin as soon as?
@@ -1557,11 +1557,17 @@ It's a portal. It really works. I mean, really, is a real thing. You can walk ri
 [02:08:39] Art Bell:  
 But again, nothing's going to mitigate what's coming, contact or not. As far as you know.
 
+[02:08:44] Ed Dames:  
+I don't know that.
+
+[02:08:45] Art Bell:  
+Par-
+
 [02:08:45] Ed Dames:  
 I don't know that.
 
 [02:08:46] Art Bell:  
-I don't know that. Oh, you don't know that.
+Oh, you don't know that.
 
 [02:08:47] Ed Dames:  
 No, maybe. I mean, pie in the sky.

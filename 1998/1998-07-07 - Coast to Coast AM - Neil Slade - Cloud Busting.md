@@ -2573,7 +2573,10 @@ Well, I can also use my left hand as well as my right, except I have to write le
 Yes, well, I recently also had a very similar experience. Thank you very, very much. That was a good, good question. West of the Rockies, you're on air with Neil Slade and Art Bell. Hi.
 
 [02:51:20] Caller 19 (Kevin):  
-Hello. Hello.
+Hello?
+
+[02:51:20] Art Bell:  
+Hello.
 
 [02:51:21] Neil Slade:  
 Hello.
@@ -3158,10 +3161,10 @@ Well, you know,
 A lot of fun.
 
 [03:17:32] Neil Slade:  
-No, I had never done that before. And on the video that I made, I noticed there was kind of there was an area on the left side of the viewfinder. And I say I even say it on the video, and I say, I've never done this before, but I heard you can do it. I'm going to try to make clouds move up and appear on the left side of the video. Now the clouds were just perfectly stationary. 15 seconds later, a big cloud bank just goes whoosh, just like somebody pushes up with their hand and fills in the left side.
+No, I had never done that before. And on the video that I made, I noticed there was kind of there was an area on the left side of the viewfinder. And I say I even say it on the video, and I say, I've never done this before, but I heard you can do it. I'm going to try to make clouds move up and appear on the left side of the video. Now the clouds were just perfectly stationary. 15 seconds later, a big cloud bank just goes whoosh, just like somebody pushes up with their hand and fills in the left side of the viewfinder.
 
-[03:17:59] Caller 25 (Mary):  
-No, you got what, AVI files?
+[03:17:59] Art Bell:  
+Now you've got what, AVI files?
 
 [03:18:02] Neil Slade:  
 Those are actually GIF files. We made them with Snappy.

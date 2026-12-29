@@ -365,10 +365,10 @@ World War Two.
 World War Two. Boy, what a hellish place that must be.
 
 [00:14:35] Caller 2 (Robert):  
-Yes, it is. It's extremely bad. We don't. We basically. Well, I talked to some of the people. They popped in and they saw swastikas in Richmond and they left. Didn't want to.
+Yes, it is. It's extremely bad. We don't. We basically. Well, I talked to some of the people. They popped in and they saw swastikas in Richmond and they left. Didn't want to. That's about all we know.
 
 [00:14:45] Art Bell:  
-That's appalling. Now our theoretical physicists are presently in this dimension, beginning to realize there are other dimensions. Some of our best are saying that, but they're speculating ten some more, and you're saying as many as fifty. Fifty
+Holy moly. Now our theoretical physicists are presently in this dimension, beginning to realize there are other dimensions. Some of our best are saying that, but they're speculating ten some more, and you're saying as many as fifty. Fifty
 
 [00:15:04] Caller 2 (Robert):  
 That we've explored. There are a lot more. We and we didn't find. Basically, we found part of the tech technology in Europa, which is has an intelligent race. I don't know if it has it here. We haven't really got to the point where we could.

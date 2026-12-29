@@ -263,10 +263,10 @@ Well, then usually you have a war.
 Yeah, you usually have a war, but it's true. I mean, if you think about what's wrong with the earth, you know, well, one of the things of the earth right now, it's got literally billions of people on it, and these billions of people, their summing, summing aura field, the summation aura frequency of all of them, is in direct conflict with nature. That's why we have all this violence and all this stuff. Until we start addressing these racial situations, we're not going to be able to balance the energy properly on this planet. You know.
 
 [00:15:49] Art Bell:  
-All right. Well. Right. So
+All right. Well. Right.
 
 [00:15:50] Fred Bell:  
-I get back to the astral plane now, right?
+But anyhow, I'll get- so I get back to the astral plane now, right?
 
 [00:15:52] Art Bell:  
 Yes.
@@ -1401,7 +1401,13 @@ There's a variety of ways it's done. You know, American Indians did it with gins
 Native American remote viewing for battle purposes.
 
 [01:15:42] Fred Bell:  
-Exactly, that's where it really started. The CIA picked up on that years ago, and then when Albert Hofmann discovered LSD, they found that it was an amplifier, you know, from Sandoz. So there's this whole scenario that went on with all of this. But what you're looking at several different things. First of all, one form of remote viewing is looking through somebody else's eyes. In other words, in criminal investigations, there was a thing on TV the other night. This lady goes out and holds an item in her hand and sees a vision of somebody getting killed. That this item belonged to.
+Exactly, that's where it really started. The CIA picked up on that years ago, and then when Albert Hofmann discovered LSD, they found that it was an amplifier, you know, from Sandoz. So there's this whole scenario that went on with all of this. But what you're looking at several different things. First of all, one form of remote viewing is looking through somebody else's eyes. In other words, in criminal investigations, there was a thing on TV the other night. This lady goes out and holds an item in her hand and sees a vision of somebody getting killed that
+
+[01:16:13] Art Bell:  
+Yes.
+
+[01:16:13] Fred Bell:  
+this item belonged to.
 
 [01:16:16] Art Bell:  
 Yes. Yes.
@@ -4620,7 +4626,13 @@ I've been researching, Art, Al Bielek's thing.
 Yes, sir.
 
 [03:20:15] Caller 59:  
-For about a month, and I found that von Neumann algebras exist, and there's books on it. Right. Hilbert space exists. It's a big deal in mathematics, and Norman Levinson wrote a book, well, a couple of books. He was a mathematician from MIT.
+For about a month, and I found that von Neumann algebras exist, and there's books on it.
+
+[03:20:19] Art Bell:  
+All right.
+
+[03:20:20] Caller 59:  
+Hilbert space exists. It's a big deal in mathematics, and Norman Levinson wrote a book, well, a couple of books. He was a mathematician from MIT.
 
 I also found out that a lot of what Tesla was doing, it still isn't understood.
 

@@ -995,7 +995,13 @@ Yes, we charge for the clearings for the businesses and the people, but we do a 
 Pro bono work?
 
 [00:59:27] Diana Burney:  
-Yes. And we also do things like we spent two whole days releasing the trapped souls from the earthquakes in India. We released the Russian sailors that were in the submarine. We released the people trapped in China when the shopping mall collapsed. We do things like that that you know we just do as pro bono work. Yes.
+Yes.
+
+[00:59:28] Art Bell:  
+Uh-huh.
+
+[00:59:29] Diana Burney:  
+And, and we also do things like we spent two whole days releasing the trapped souls from the earthquakes in India. We released the Russian sailors that were in the submarine. We released the people trapped in China when the shopping mall collapsed. We do things like that that you know we just do as pro bono work. Yes.
 
 [00:59:54] Art Bell:  
 Uh-huh. Suppose I were to call you. How much do you charge for a clearing? Typically, I mean, I guess an average clearing.
@@ -2342,13 +2348,25 @@ Yeah. Hi. Just had a story to tell you about a few encounters I've had with para
 Have you now? We I don't know if we have time for a few. Pick out your best one.
 
 [02:14:13] Caller 14:  
-Yeah. Yeah. I have one ready to go. Okay. It actually happened about five years ago. Okay.
+Yeah. Yeah. I have one ready to go.
+
+[02:14:15] Art Bell:  
+Go.
+
+[02:14:15] Caller 14:  
+Okay. It actually happened about five years ago, when I was-
 
 [02:14:22] Art Bell:  
-Now, now talk right into your phone, please.
+Okay. Now, now talk right into your phone, please.
 
 [02:14:24] Caller 14:  
-Okay, I'm actually on a cell phone. Sorry about that. Okay. Yeah, it was. I was 18, just graduated from high school, and I was actually at a friend's house, my dad's friend's house, and I get a little nervous when I tell the story. And she was really big on religion, mostly like a Christian religion.
+Okay, I'm actually on a cell phone. Sorry about that.
+
+[02:14:26] Art Bell:  
+Okay.
+
+[02:14:28] Caller 14:  
+Yeah, it was. I was 18, just graduated from high school, and I was actually at a friend's house, my dad's friend's house, and I get a little nervous when I tell the story. And she was really big on religion, mostly like a Christian religion.
 
 [02:14:46] Art Bell:  
 Yes.
@@ -3059,7 +3077,13 @@ Yes, Art.
 That's me. Turn off your radio, please.
 
 [02:44:46] Caller 22 (Don):  
-It is off, sir. Thank you. Yeah, this is Don in Hillsboro, Oregon, about 20 miles west of Portland.
+It is off, sir.
+
+[02:44:47] Art Bell:  
+Thank you.
+
+[02:44:48] Caller 22 (Don):  
+Yeah, this is Don in Hillsboro, Oregon, about 20 miles west of Portland.
 
 [02:44:52] Art Bell:  
 Yes, Don.

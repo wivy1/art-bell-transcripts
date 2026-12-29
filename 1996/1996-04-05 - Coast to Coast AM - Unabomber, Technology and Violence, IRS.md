@@ -3526,7 +3526,13 @@ Hey, this is Diana from Anchorage calling.
 Yes.
 
 [03:13:35] Caller 56 (Diana):  
-And what I'm calling about is a couple nights ago on the news there was a little piece and I haven't seen any more about it about the Shroud of Turin. Yes. Hear anything about that?
+And what I'm calling about is a couple nights ago on the news there was a little piece and I haven't seen any more about it about the Shroud of Turin.
+
+[03:13:43] Art Bell:  
+Yes.
+
+[03:13:43] Caller 56 (Diana):  
+You hear anything about that?
 
 [03:13:43] Art Bell:  
 Well, I've seen many stories about it. Is there something new?

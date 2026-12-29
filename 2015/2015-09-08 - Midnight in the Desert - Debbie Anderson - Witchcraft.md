@@ -95,7 +95,13 @@ So, do they honestly call it the broom closet?
 Yes, that's how we refer to it. Coming out of the broom closet.
 
 [00:11:18] Art Bell:  
-That's great. Okay. Oh God. Yes. When I originally advertised, I sort of said, well, you know, I want a cauldron stirring, spell casting, broom riding witch. And you are as close as it gets. Now, did you hear the many, many interviews I did with Evelyn Paglini?
+That's great. Okay. Oh God.
+
+[00:11:23] Debbie Anderson:  
+Yes.
+
+[00:11:24] Art Bell:  
+When I originally advertised, I sort of said, well, you know, I want a cauldron stirring, spell casting, broom riding witch. And you are as close as it gets. Now, did you hear the many, many interviews I did with Evelyn Paglini?
 
 [00:11:42] Debbie Anderson:  
 I heard very many of them. Yes. She was an amazing woman and such a great loss. She was such a wonderful teacher. And because of people like Dr. Paglini, it makes it easier for people like me to be out of the broom closet as a witch. She. Because she did so much good.
@@ -113,7 +119,13 @@ Now, I guess there are aspects of what you do that also could be, if applied, ca
 I believe so, Art. To me, spiritual spiritual warrior is someone who sees honesty and fights to bring honesty to the forefront, to bring justice to the forefront. Okay. I have tried as best as possible to integrate that fight in my religion, my crafting, and in my legal practice.
 
 [00:12:50] Art Bell:  
-All right, but now I'm going to ask you a what if question. Sure. And here it is: if you decided that you had a dire enemy, somebody was coming after you, somebody who wanted to do you harm, somebody who wanted to, in some way, injure you, and you wanted to use your craft to either protect yourself against that or to strike at them first, could you do that?
+All right, but now I'm going to ask you a what if question.
+
+[00:12:55] Debbie Anderson:  
+Sure.
+
+[00:12:56] Art Bell:  
+And here it is: if you decided that you had a dire enemy, somebody was coming after you, somebody who wanted to do you harm, somebody who wanted to, in some way, injure you, and you wanted to use your craft to either protect yourself against that or to strike at them first, could you do that?
 
 [00:13:23] Debbie Anderson:  
 I would put up spells, protection spells. I wouldn't strike out at someone. I think I'm a strong enough witch to be able to protect myself without doing harm to someone else.
@@ -851,7 +863,31 @@ Those are the kinds of things that I see as being very beneficial because witchc
 Right.
 
 [00:55:08] Debbie Anderson:  
-So if you're out there doing something that's helping others, that is, I think a very positive way to work light. If you're interest, if you want something that is more personal, I would get a candle, a white. I personally like soy wax or coconut wax candles, I don't like candles that are made from slaughterhouse products because you're taking in an awful lot of suffering and misery along with that candle. So if you get a white candle that's made out of some non-animal product, tie a white ribbon around it. Okay, and if you can get a piece of oak, fortunately we have the internet these days, and we can get anything online. Right, oak is about power and strength, and burn that candle in a private area, and just concentrate on all the good qualities that you have. Okay. And concentrate on the fact that you have come back to witchcraft in this lifetime. Okay. And you're seeing its positive, beautiful aspects. Yeah. So those are the two things that I would do: service to others and peace and healing for yourself.
+So if you're out there doing something that's helping others, that is, I think a very positive way to work light. If you're interest, if you want something that is more personal, I would get a candle, a white. I personally like soy wax or coconut wax candles, I don't like candles that are made from slaughterhouse products because you're taking in an awful lot of suffering and misery along with that candle. So if you get a white candle that's made out of some non-animal product, tie a white ribbon around it. Okay, and if you can get a piece of oak, fortunately we have the internet these days, and we can get anything online. Right, oak is about power and strength, and burn that candle in a private area, and just concentrate on all the good qualities that you have.
+
+[00:56:25] Caller 3 (Stephanie):  
+Okay.
+
+[00:56:25] Debbie Anderson:  
+And concentrate on the fact that you have come back to witchcraft in this lifetime.
+
+[00:56:31] Caller 3 (Stephanie):  
+Okay.
+
+[00:56:32] Debbie Anderson:  
+And you're seeing its positive, beautiful aspects.
+
+[00:56:36] Caller 3 (Stephanie):  
+Yeah.
+
+[00:56:37] Debbie Anderson:  
+So those are the two things that I would do:
+
+[00:56:39] Caller 3 (Stephanie):  
+Okay.
+
+[00:56:39] Debbie Anderson:  
+service to others and peace and healing for yourself.
 
 [00:56:43] Caller 3 (Stephanie):  
 Okay. Excellent. Thank you so much.

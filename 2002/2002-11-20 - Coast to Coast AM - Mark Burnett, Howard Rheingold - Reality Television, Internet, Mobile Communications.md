@@ -113,7 +113,7 @@ It's called Lord of the Flies.
 You guys joke about it a lot behind the scenes, I suppose?
 
 [00:12:45] Mark Burnett:  
-Yeah, kind of. I mean, we, you know, we're all students of human psychology and social psychology. Almost, really, survival is almost social Darwinism.
+Yeah, kind of. I mean, we, you know, we're all students of human psychology and social psychology. Almost, really, Survivor is almost social Darwinism.
 
 [00:12:57] Art Bell:  
 Yes. Yeah, it absolutely is. It certainly is. I was watching Eco-Challenge in Borneo, and I remember one of the teams. I don't remember which one, but oh God, they showed their feet, you know, and it was pathetic. I mean, like, I mean, they were just oozing sores, and you know, no human could walk on those feet. And these people were sitting around in the, I think it was a jungle, in the middle of the night, and the only way they kept going was by figuring out different ways to curse you, and say that you had planned all of this pain, and you knew exactly how to inflict just the right amount of pain and torture, and get them in the very worst way. And they, those people, stayed alive out there by thinking of ways to get you, Mark.
@@ -972,10 +972,16 @@ Every purchase you make on your credit card.
 Right.
 
 [01:24:46] Howard Rheingold:  
-Every time you go through one of those automatic toll collection booths, every time you turn on your cell phone and tell the cell tower where you are, that massive amount of information, they're going to turn computers loose on it to data mine to see whether there are terrorists. Now, I think none of us want to have terrorists running around, and we'd like to have them caught.
+Every time you go through one of those automatic toll collection booths, every time you turn on your cell phone and tell the cell tower where you are, that massive amount of information, they're going to turn computers loose on it to data mine to see whether there are terrorists. Now, I think none of us want to have terrorists running around,
+
+[01:25:07] Art Bell:  
+No, no, no, no, of course not.
+
+[01:25:08] Howard Rheingold:  
+And we'd like to have them caught.
 
 [01:25:09] Art Bell:  
-Yes. Yes.
+Yes, oh yes.
 
 [01:25:10] Howard Rheingold:  
 The question is, are we going to trust this government and all future governments to use that power wisely? Are we trading in a little security?
@@ -1926,7 +1932,13 @@ We're seeing a conflict between the new radio technologies and the old ways of r
 I do, Howard. I watch that very closely.
 
 [02:39:00] Howard Rheingold:  
-You'll see that there's the vested interests in the cellular technologies and the technologies in which a company buys a portion of the spectrum, as does your radio broadcasting company. Yes, that is being challenged by radios that are not as stupid as the old radios. It's all based on the fact that the FCC was set up in the wake of the Titanic disaster, when there were problems with interference, to manage the airwaves on behalf of its owners, us, the citizens.
+You'll see that there's the vested interests in the cellular technologies and the technologies in which a company buys a portion of the spectrum, as does your radio broadcasting company.
+
+[02:39:15] Art Bell:  
+That's right, yes.
+
+[02:39:17] Howard Rheingold:  
+That is being challenged by radios that are not as stupid as the old radios. It's all based on the fact that the FCC was set up in the wake of the Titanic disaster, when there were problems with interference, to manage the airwaves on behalf of its owners, us, the citizens.
 
 [02:39:34] Art Bell:  
 But now you see the FCC has become a bunch of auctioneers.
@@ -2160,7 +2172,13 @@ There you are.
 If you can speak and you can use your eyes, you can use the internet now.
 
 [02:49:46] Art Bell:  
-East of the Rockies, you're on air with Howard Rheingold. Hello. Hello. Hello. Go ahead, sir.
+East of the Rockies, you're on air with Howard Rheingold. Hello.
+
+[02:49:49] Caller 6 (John):  
+Hello?
+
+[02:49:50] Art Bell:  
+Hello. Go ahead, sir.
 
 [02:49:52] Caller 6 (John):  
 Hi, my name is John, and I'm in Lakewood, Colorado.
@@ -2208,7 +2226,13 @@ In other words, you're going to get tagged as having certain interests, and then
 Profiled.
 
 [02:52:45] Art Bell:  
-Yeah, I got you. All right, Howard. How about he's right on this?
+Yeah.
+
+[02:52:46] Caller 7:  
+Exactly.
+
+[02:52:46] Art Bell:  
+I got you. All right, Howard. How about he's right on this?
 
 [02:52:50] Howard Rheingold:  
 That's the holy grail of advertising.

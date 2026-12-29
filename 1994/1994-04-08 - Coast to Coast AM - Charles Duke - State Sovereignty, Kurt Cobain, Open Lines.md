@@ -1552,9 +1552,19 @@ I am. I am calling from Caldwell, Idaho.
 Caldwell, Idaho. All right. Well, you're on the air with Representative Duke in Colorado.
 
 [01:55:46] Caller 19:  
-Yes. Well, good morning, Mister Duke. Good morning. I've been listening. Just tuned in a while ago and listening to you and this proposal. I haven't got all the facts on it, but I am sure delighted to hear what you're talking about.
+Yes. Well, good morning, Mister Duke.
 
-Well, I have been in touch with some people there in Colorado concerning some of these things, particularly the federal jurisdiction problem, which is a constitutional matter, and we have been listening to all these federal mandates have been coming our way, and it seems to me like under the federal jurisdiction proposal that that they are way out of line constitutionally. And I've been wondering why some of our representatives hadn't picked up an ear on this even before now.
+[01:55:49] Charles Duke:  
+Good morning.
+
+[01:55:50] Caller 19:  
+I've been listening. Just tuned in a while ago and listening to you and this proposal. I haven't got all the facts on it, but I am sure delighted to hear what you're talking about.
+
+[01:56:02] Charles Duke:  
+Well-
+
+[01:56:02] Caller 19:  
+I have been in touch with some people there in Colorado concerning some of these things, particularly the federal jurisdiction problem, which is a constitutional matter, and we have been listening to all these federal mandates have been coming our way, and it seems to me like under the federal jurisdiction proposal that that they are way out of line constitutionally. And I've been wondering why some of our representatives hadn't picked up an ear on this even before now.
 
 [01:56:36] Art Bell:  
 All right.

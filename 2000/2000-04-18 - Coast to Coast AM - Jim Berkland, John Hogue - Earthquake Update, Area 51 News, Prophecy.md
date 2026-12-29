@@ -1040,7 +1040,19 @@ The Alaskan quake, which- with which is one of the ways I could answer your ques
 How frequently do the planets align the way they are going to on May 5th?
 
 [02:09:04] John Hogue:  
-Well, that's a little more unusual. All them coming together like that. Not unusual. Well, it's. I would think that it happens every few hundred years that you have so many planets coming close together like that. Every few, only every few hundred years. Yeah, but there, but you know, there have been great earthquakes that have happened. There were a whole cluster of planets in the constellation of Capricorn in early in 1994. It was what's called a stellium, and around a week or so after that happened, you had the Great Northridge quake in L.A. I mean, planets don't have to be so many put together. You could have three or four planets conjuncting every 20 years. We have the Jupiter Saturn conjunction, which is which has often been paralleling a lot of interesting shifts in politics, shifts in seismic activity, and so forth. It's also been seems to happen that every 20 years we lose a president in office who is elected during the year the Jupiter Saturn conjunction. Except for Ronald Reagan, who just survived it by inches, but that's another subject.
+Well, that's a little more unusual. All them coming together like that. But, but it-
+
+[02:09:10] Art Bell:  
+How unusual?
+
+[02:09:11] John Hogue:  
+Well, it's, it's, I would think that it happens every few hundred years that you have so many planets coming close together like that.
+
+[02:09:23] Art Bell:  
+Every few, only every few hundred years.
+
+[02:09:26] John Hogue:  
+Yeah, but there, but you know, there have been great earthquakes that have happened. There were a whole cluster of planets in the constellation of Capricorn in early in 1994. It was what's called a stellium, and around a week or so after that happened, you had the Great Northridge quake in L.A. I mean, planets don't have to be so many put together. You could have three or four planets conjuncting every 20 years. We have the Jupiter Saturn conjunction, which is which has often been paralleling a lot of interesting shifts in politics, shifts in seismic activity, and so forth. It's also been seems to happen that every 20 years we lose a president in office who is elected during the year the Jupiter Saturn conjunction. Except for Ronald Reagan, who just survived it by inches, but that's another subject.
 
 [02:10:18] Art Bell:  
 Well, that's true, though.
@@ -1331,7 +1343,10 @@ Thank you. And if you get an answer, by all means, let us know. First-time calle
 Hello.
 
 [03:04:21] Art Bell:  
-Hello. Hello.
+Hello.
+
+[03:04:22] John Hogue:  
+Hello.
 
 [03:04:23] Caller 2 (Dino):  
 Yes, this is Dino from Hurst, Texas.

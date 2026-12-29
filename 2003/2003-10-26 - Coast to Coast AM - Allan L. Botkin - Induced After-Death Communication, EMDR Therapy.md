@@ -1724,7 +1724,7 @@ One of those is is that the environment that people experience on the other side
 Now that's comforting.
 
 [02:11:58] Allan L. Botkin:  
-And people who you know expect you know for whatever reasons that you know they're going to see the deceased holding a harp and sitting on a cloud up in the sky. Right. They don't get that, and they're surprised. Many of my patients with certain traditional beliefs are surprised by the earthly environment. And if all living things emit this information into this dimension, you know it's not surprising that it would be very earthly. Believe it. We've even ADC pets.
+And people who you know expect you know for whatever reasons that you know they're going to see the deceased holding a harp and sitting on a cloud up in the sky. Right. They don't get that, and they're surprised. Many of my patients with certain traditional beliefs are surprised by the earthly environment. And if all living things emit this information into this dimension, you know it's not surprising that it would be very earthly. Believe it or- we've even ADC'd pets.
 
 [02:12:35] Art Bell:  
 Oh.

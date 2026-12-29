@@ -336,7 +336,13 @@ No, sir. No, no, no, no, no, no.
 Well, I'm being currently bombarded by zillions of emails. Of course, as we approach the fifth anniversary, I'm getting millions of emails from people who think that we did do it to ourselves. Now, there are scientists in the fairly mainstream scientific community who are beginning to join this group, 60 or 70 scientists. So it may be that we have to take a hard look at this. But I am not somebody who believes that we did it to ourselves.
 
 [00:28:42] Caller 4:  
-Now I don't believe that we did it to ourselves either. But you know because I was watching when they were falling, and I have a background as a blacksmith, and at the altitude that those planes hit, you've got a small hole going in, a big hole on the other side. When you get air moving, you know that fast at that height, you're basically you know creating a super hot forge, no, a blacksmith's forge, and steel's going to get soft. It's going to start collapsing down on itself because of the weight, and what a lot of people are saying they saw as explosions down below the damaged areas. I'm pretty sure that would be air pressure being, you know, blowing the windows outward.
+Now I don't believe that we did it to ourselves either. But you know because I was watching when they were falling, and I have a background as a blacksmith, and at the altitude that those planes hit, you've got a small hole going in, a big hole on the other side. When you get air moving, you know that fast at that height, you're basically you know creating a super hot forge, no,
+
+[00:29:18] Art Bell:  
+Mm-hmm.
+
+[00:29:18] Caller 4:  
+A blacksmith's forge, and steel's going to get soft. It's going to start collapsing down on itself because of the weight, and what a lot of people are saying they saw as explosions down below the damaged areas. I'm pretty sure that would be air pressure being, you know, blowing the windows outward.
 
 [00:29:38] Art Bell:  
 Could very easily be. I'm not really sure what to do about all of this. I think that the noise level and the number of people who believe, you know, relatively credible scientific people who believe that this may be so, has risen to the point where another examination of what happened with 9/11 may be in order. Now that does not change what I believe. I don't for one second believe that we did this to ourselves. And for the record, I'm here in the Philippines not because I'm fleeing the United States because I believe something awful like that. I've had questions like that. Not at all. I'm here because there's someone I love here. So on the other hand, if something like that turned out to be true, then that would be a good reason to be here, wouldn't it? It's not the reason. I don't think we did it to ourselves. I don't think that I could ever get over it if I believed that. I understand the emotion, the intense. What's the right word? The intense passion that the people who believe this is true apply to their belief, and I think that enough credible scientists have joined in with this group so that it does demand an examination. It does not change, as I mentioned. The way I feel, I don't for one second think we did it to ourselves. And if I did believe that, it would be a good reason to be here, wouldn't it? But it is not the case. Let's go to Indiana and say hello there. You're on the air. Hi. Hello. Turn your radio off, please.
@@ -1554,8 +1560,11 @@ Zero, not one thing.
 [02:35:45] Caller 22:  
 Oh, very interesting. Thank you.
 
+[02:35:48] Scott Flansburg:  
+You got it.
+
 [02:35:48] Art Bell:  
-You got it. You're very welcome. Take care. We might have time for one more. Wildcard line, you're on the air. Hello.
+You're very welcome. Take care. We might have time for one more. Wildcard line, you're on the air. Hello.
 
 [02:35:55] Caller 23:  
 Hi. On that centigrade to Fahrenheit, Fahrenheit to centigrade.

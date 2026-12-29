@@ -325,7 +325,13 @@ Anyway, this is a giant question. Are you so comfortable, sir? Are you so comfor
 Absolutely, because they say necessity is the mother invention, but the fact of the matter is, the need to kill the other guy is the mother of invention. So it would be more, it would seem more likely to me if we had weapons in space, we would certainly use them on each other before we'd use them on anything else. I mean, we're still to this day, people kill people the world over. It goes on like a vicious cycle.
 
 [00:31:40] Art Bell:  
-Well, all right. Now, now, now, let's enlarge on what you just said. I mean, you're absolutely right. We are without a doubt a warrior-like people.
+Well, all right.
+
+[00:31:40] Caller 3 (Mark):  
+And they always use one excuse or another to-
+
+[00:31:41] Art Bell:  
+Now, now, now, let's, let's en-, let's enlarge on what you just said. I mean, you're absolutely right. We are without a doubt a warrior-like people.
 
 [00:31:51] Caller 3 (Mark):  
 Oh yeah.
@@ -433,19 +439,25 @@ All right. Well, then you and I are not going to be able to. I'm just saying, ca
 It sounds to me like you're trying to justify treason.
 
 [00:35:41] Art Bell:  
-No, no, I would never justify the giving out of a covert operative.
+No, no, I would never justify the giving out of a covert operative's name.
 
 [00:35:46] Caller 3 (Mark):  
 So you admit that was wrong.
 
 [00:35:47] Art Bell:  
-Yes, of course, yes, absolutely.
+Yes, of course, yes, absolutely, but I-
 
-[00:35:50] Caller 3 (Mark):  
-But I tracked down to the person who gave the order.
+[00:35:48] Caller 3 (Mark):  
+And it should be, it should be tracked down to the person who gave the order.
 
 [00:35:52] Art Bell:  
-Yes, but I'm trying to say, I'm trying to say, the size of the story. Keep it in perspective with other things that are going on.
+Yes, but I'm trying to say-
+
+[00:35:53] Caller 3 (Mark):  
+However high that may go.
+
+[00:35:54] Art Bell:  
+I'm trying to say, the size of the story. Keep it in perspective with other things that are going on.
 
 [00:36:00] Caller 3 (Mark):  
 Well, it's national security. I mean, it's our national security.
@@ -2577,7 +2589,7 @@ No, they've been getting a lot of earthquake activity and increased activity, wh
 Okay.
 
 [02:19:49] Edward A. Dames:  
-Hopefully,
+Hopefully it won't.
 
 [02:19:51] Caller 13 (Rosemary):  
 Yeah, and then I'd like to ask you something about you're talking about the kill shot and safe places to be. Now, where would a place in British Columbia be a good place?

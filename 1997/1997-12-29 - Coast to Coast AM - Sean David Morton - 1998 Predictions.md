@@ -2027,7 +2027,19 @@ Yeah, quite a bit more. But just some, you know, nothing huge. I'm not picking u
 So you don't see nothing with Shasta happening at all.
 
 [02:50:14] Sean David Morton:  
-No, not good. Thanks. All right. Seismically quiet this year. Now that all bets are off for very, very late this year and then the early part of 1999.
+No, nothing.
+
+[02:50:15] Caller 13:  
+Good. Thank you.
+
+[02:50:16] Sean David Morton:  
+It's all very-
+
+[02:50:17] Art Bell:  
+All right.
+
+[02:50:17] Sean David Morton:  
+Seismically quiet this year. Now that all bets are off for very, very late this year and then the early part of 1999.
 
 [02:50:24] Art Bell:  
 All right, east of the Rockies, you're on the air with Sean David Morton. Hello.

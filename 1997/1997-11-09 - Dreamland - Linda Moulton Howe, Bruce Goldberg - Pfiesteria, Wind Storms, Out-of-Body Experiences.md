@@ -1079,9 +1079,15 @@ Bangor, Maine.
 Bangor, Maine. All right. Go ahead.
 
 [01:53:20] Caller 8:  
-Oh, I'm on. Okay. Yes. Hi, Dr. Goldberg.
+Oh, I'm on. Okay.
 
-[01:53:23] Art Bell:  
+[01:53:21] Art Bell:  
+Yes.
+
+[01:53:22] Caller 8:  
+Hi, Dr. Goldberg.
+
+[01:53:23] Bruce Goldberg:  
 Hi there.
 
 [01:53:24] Caller 8:  

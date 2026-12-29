@@ -359,7 +359,13 @@ So I would just slip it off to, you know, a month or two from now.
 Have you checked? Is it blue?
 
 [00:30:03] Caller 5:  
-Well, I enjoyed your bumper music. Ah. But what I really called about was the bright object in the morning sky.
+Well, I enjoyed your bumper music.
+
+[00:30:06] Art Bell:  
+Ah.
+
+[00:30:07] Caller 5:  
+But what I really called about was the bright object in the morning sky.
 
 [00:30:10] Art Bell:  
 You too. Yes.
@@ -551,7 +557,13 @@ It was like two rods of woven red light, about as high as a semi truck, and I sa
 Well, yes, I okay. I've seen lots of things like that. For example, here in the desert, many, many times when I used to drive on a daily basis, you know, from here and from to Las Vegas for work to do the program. I did that for many years. I had an opportunity to, you know, get a lot of sky time. You know, going up and down the mountain, and I saw a number of fireballs reenter-really special, large, green, flaming fireballs. And so that may well have been what you saw, especially during a meteor shower. East of the Rockies, you're on the air. Hi.
 
 [00:37:03] Caller 9:  
-Hi, Art. Hello. Art, I kind of want to change the subject here a second.
+Hi, Art.
+
+[00:37:05] Art Bell:  
+Hello.
+
+[00:37:07] Caller 9:  
+Art, I kind of want to change the subject here a second.
 
 [00:37:08] Art Bell:  
 Sure.

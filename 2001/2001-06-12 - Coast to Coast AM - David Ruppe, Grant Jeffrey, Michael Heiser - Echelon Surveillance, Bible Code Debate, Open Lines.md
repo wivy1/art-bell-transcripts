@@ -263,13 +263,25 @@ Section. Oh, you'll like this. Foreign intelligence. I'm reading from it. Foreig
 Organizations and persons. Well, that includes everything.
 
 [00:34:18] David Ruppe:  
-Capabilities, intentions, and activities. Right. It's very general.
+Capabilities, intentions, and activities. Right.
+
+[00:34:21] Art Bell:  
+That's, that's everything.
+
+[00:34:21] David Ruppe:  
+It's, it's, it's very general.
 
 [00:34:23] Art Bell:  
-Yeah, it's
+Yeah, it's everything.
 
 [00:34:23] David Ruppe:  
-Very general. And but I mean, should this? I'm going to say something controversial here. I mean, can this really be so surprising? I mean, you know, wouldn't we presume that our government and other governments around the world would want to know what foreign diplomats are doing? Would want to, you know, be able to anticipate, you know, a terrorist attack or a terrorist plot or you know, all right. Here's the real question.
+It's very general. And, but, but I mean, should this- I'm going to say something controversial here. I mean,
+
+[00:34:30] Art Bell:  
+It's all right.
+
+[00:34:30] David Ruppe:  
+Can this really be so surprising? I mean, you know, wouldn't we presume that our government and other governments around the world would want to know what foreign diplomats are doing? Would want to, you know, be able to anticipate, you know, a terrorist attack or a terrorist plot or you know, all right. Here's the real question.
 
 [00:34:52] Art Bell:  
 I'm sorry, David. Here's the way I've weighed it for myself, and I don't know that I have the answer, but here's how I weigh it. On the one hand, I hold up my hand and I say, okay, we'll put national security here, Bin Laden, terrorist attacks, bombs, people dead, all that. Put that in that hand, and then over in this hand, we'll put privacy and the Fourth Amendment and all of that sort of thing, and try to weigh the two against each other, and I'm thinking personally. On the one hand, hey, I don't write anything that I'd be afraid to have anybody read. Honestly, I don't. In fact, I sort of assume that what I say on the phone is probably monitored by somebody. But you know, there is this Fourth Amendment thing, and maybe it's old-fashioned, huh?
@@ -1565,7 +1577,13 @@ No,
 I don't think he would say that.
 
 [02:39:06] Michael Heiser:  
-Here's what I would say. Here's what I would say. If the code is put into the text by God, and God had the prophet write, okay, the Dead Sea Scroll material is the way the prophets wrote. This is an archaeological fact. It is a scientific fact. You can these manuscripts are real. You can go to museums. They won't let you touch them, but you can see them. This is the material that most closely resembles what the prophets produced.
+Here's what I would say.
+
+[02:39:07] Grant Jeffrey:  
+That's the approach.
+
+[02:39:08] Michael Heiser:  
+Here's what I would say. If the code is put into the text by God, and God had the prophet write, okay, the Dead Sea Scroll material is the way the prophets wrote. This is an archaeological fact. It is a scientific fact. You can these manuscripts are real. You can go to museums. They won't let you touch them, but you can see them. This is the material that most closely resembles what the prophets produced.
 
 [02:39:39] Art Bell:  
 Yeah, that's a good question.

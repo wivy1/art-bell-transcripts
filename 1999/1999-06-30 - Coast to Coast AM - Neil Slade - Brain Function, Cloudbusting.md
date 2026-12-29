@@ -1396,10 +1396,16 @@ As you change it, it slowly transforms into a sine wave, which has a smooth slow
 Oh yes.
 
 [01:13:34] Neil Slade:  
-Okay. And in this way, it doesn't go down as far, and then it can go.
+Okay. And in this way, it doesn't go down as far, and then it can go-
 
 [01:13:39] Art Bell:  
-Is it? Is it? Wouldn't it be good to have a personal set of paddles around? No, you know the kind of paddles where they put it on one side of your chest and the other, and they say, "Clear," and then they give you about 150 amps or something.
+Is it, is it good to-
+
+[01:13:39] Neil Slade:  
+Then it doesn't have quite as far to rise up again.
+
+[01:13:41] Art Bell:  
+Wouldn't it be good to have a personal set of paddles around? No, you know the kind of paddles where they put it on one side of your chest and the other, and they say, "Clear," and then they give you about 150 amps or something.
 
 [01:13:56] Neil Slade:  
 You'll be putting out 250.

@@ -1736,10 +1736,10 @@ Uh huh.
 From them. Now we- that was the thing that we did not want to talk about. That I, in fact, if I thought about what you've said about you know, when we- I mentioned to you before as a businessman, this is the kiss of death because this is about as bizarre a thing as one would imagine.
 
 [02:06:34] Art Bell:  
-Sure.
+Sure. Sure.
 
 [02:06:35] Edward A. Dames:  
-Sure. And I think that if I had to do over again, I may not have mentioned that. And yet we stand by the work. There's nothing we could do about it. It was simply there. The cylinder was filled with something that eventually disseminated itself in the atmosphere on Earth. What turned out to be, as far- as close as we can describe it as a fungal accelerator.
+And I think that if I had it to do over again, I may not have mentioned that. And yet we stand by the work. There's nothing we could do about it. It was simply there. The cylinder was filled with something that eventually disseminated itself in the atmosphere on Earth. What turned out to be, as far- as close as we can describe it as a fungal accelerator.
 
 [02:07:01] Art Bell:  
 And we're getting lots of stories of fungus.
@@ -1799,10 +1799,10 @@ Oh, I'm sorry.
 I said I have no way of knowing whether they're fraudulent- were or not. I looked at them ad nauseam. We had them on my site. How could I miss them?
 
 [02:09:14] Caller 7 (Ron):  
-I see. You're right.
+I see. You're right. Right.
 
 [02:09:17] Art Bell:  
-Right. Okay.
+Okay?
 
 [02:09:17] Caller 7 (Ron):  
 Thank you.

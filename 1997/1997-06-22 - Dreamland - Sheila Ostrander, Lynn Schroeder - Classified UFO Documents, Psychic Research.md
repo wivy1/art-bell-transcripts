@@ -71,7 +71,13 @@ Right? And we put in the book of inventors and all that sort of stuff. Very well
 Even leaves and trees and so forth.
 
 [00:03:29] Lynn Schroeder:  
-Trees and ants and all that sort of stuff. And here you have this aura. But the thing is, whatever it is, it changes with the health of the plant. It changes with the emotions of people. Very specific change. This was a medical instrument. It still in the Soviet Union. In fact, I think it was only a couple years ago they said it was second only to X-ray for diagnosis. Diagnosis.
+Trees and ants and all that sort of stuff. And here you have this aura. But the thing is, whatever it is, it changes with the health of the plant. It changes with the emotions of people. Very specific change. This was a medical instrument. It still is in the Soviet Union. In fact, I think it was only a couple years ago they said it was second only to X-ray-
+
+[00:03:49] Art Bell:  
+Wow.
+
+[00:03:49] Lynn Schroeder:  
+For diagnosis. Diagnosis.
 
 [00:03:51] Art Bell:  
 Quick question: When somebody dies and they do Kirlian photography, what do they see?

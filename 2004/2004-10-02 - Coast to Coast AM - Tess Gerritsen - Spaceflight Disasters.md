@@ -1246,7 +1246,13 @@ You know what? I could buy that. The ones that grab me are the ones where patien
 Yes, they are still there. They're not really dead. Their brain is still functioning.
 
 [01:36:45] Art Bell:  
-Other words, once the blood supply stops, it it how long would a person for? It's kind of morbid. How long might you hear, have hearing, and still have be able to process what you're hearing with your brain?
+Other words, once the blood supply stops, it, it, how long would a person, for ex-
+
+[01:36:51] Tess Gerritsen:  
+You have, you have-
+
+[01:36:51] Art Bell:  
+It's kind of morbid. How long might you hear, have hearing, and still have be able to process what you're hearing with your brain?
 
 [01:36:59] Tess Gerritsen:  
 You know, two minutes probably you have irreversible brain damage with no blood circulation. But in that time, before that two minutes, your brain can probably still register what's going on in the room. It doesn't mean you've left your body and are floating above it, listening to that.

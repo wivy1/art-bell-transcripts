@@ -221,10 +221,22 @@ You know, theft.
 I just, I guess, maybe in one way, I'm more optimistic than you, but in another way, I'm more cynical than you.
 
 [00:25:30] Art Bell:  
-In what way are you more cynical?
+In what way are you more cynical? That's hard, hard to do.
 
 [00:25:32] Caller 5:  
-That's hard to say. Well, I think that we've always had people that have been this big of creeps. Maybe they haven't had the opportunity. Well, no, I even agree that relative to their times, they've had the opportunity to be scandals or you know scoundrels on as large a scale as these guys today. Yeah, the robber barons in the '20s. Yeah. Boy, yeah, medieval times. You know, and we've already suffered some pretty big setbacks. If you look at evolutionary theory and floods and this, that, and the other, we've been knocked down pretty hard a few times. Yeah. But we're scrappers, and we have the technology base now. Where if we did take a hard hit, and I also believe in the survival instinct. If we get a real bad dude out there with his finger on the red button,
+Well, I think that we've always had people that have been this big of creeps. Maybe they haven't had the opportunity. Well, no, I even agree that relative to their times, they've had the opportunity to be scandals or you know scoundrels on as large a scale as these guys today. Yeah, the robber barons in the '20s.
+
+[00:25:49] Art Bell:  
+Yeah.
+
+[00:25:50] Caller 5:  
+Boy, yeah, medieval times. You know, and we've already suffered some pretty big setbacks. If you look at evolutionary theory and floods and this, that, and the other, we've been knocked down pretty hard a few times.
+
+[00:26:00] Art Bell:  
+Yeah.
+
+[00:26:01] Caller 5:  
+But we're scrappers, and we have the technology base now. Where if we did take a hard hit, and I also believe in the survival instinct. If we get a real bad dude out there with his finger on the red button,
 
 [00:26:12] Art Bell:  
 Yes,
@@ -473,10 +485,16 @@ Why would you think he'd want to speak about that, sir?
 Because he's talking about predictions and stuff that things that are going to be coming true and kind of just to reraise a an issue, and also because of my point of view on it as far as being a Latter-day Saint and looking at the Mayan culture.
 
 [00:34:42] Art Bell:  
-All right. Well, let me tell you a little secret. All right. Mm-hmm. This is Art Bell, and you are on the air, and so everybody heard what you just said. Uh-oh.
+All right. Well, let me tell you a little secret. All right.
 
-[00:34:51] Caller 9:  
-Okay. Well, let me. Here's the thing: is there is a scripture in the Book of Mormon that talks about when Christ came to visit the Central American area, and he came down there and talked to some people that became his apostles there, and they. I'm sorry, I'm so nervous.
+[00:34:45] Caller 9:  
+Mm-hmm.
+
+[00:34:45] Art Bell:  
+This is Art Bell, and you are on the air, and so everybody heard what you just said.
+
+[00:34:50] Caller 9:  
+Uh-oh. Okay. Well, let me. Here's the thing: is there is a scripture in the Book of Mormon that talks about when Christ came to visit the Central American area, and he came down there and talked to some people that became his apostles there, and they. I'm sorry, I'm so nervous.
 
 [00:35:30] Art Bell:  
 Just try to get to your point, sir.
@@ -905,16 +923,31 @@ A profits recession.
 All right, well now the banks. You know, I'm hearing some disturbing things about banks in Japan. Disturbing rumors, and of course Argentina. And you know, the companies getting in trouble is one thing. But then, when you look beyond what that means, one of the things it means is that some banks could start to get in trouble. Now, you know, when that happens, then we're all in trouble, right?
 
 [01:08:05] Gerald Celente:  
-Oh, sure. You know exactly. You know, the banks have been part of this great speculative boom. I mean, they're the ones that fueled it. I love it. They call liquidity. You know, cheap money is what it is.
+Oh, sure. You know exactly. You know, the banks have been part of this great speculative boom. I mean, they're the ones that fueled it. I love it. They call liquidity. You know, cheap money
+
+[01:08:14] Art Bell:  
+Yeah.
+
+[01:08:15] Gerald Celente:  
+is what it is.
 
 [01:08:16] Art Bell:  
-A lot of liquidity. Remember what happened with Mexico? A lot of cheap money out there right now. Really?
+There's a lot, a lot of cheap money out there right now.
+
+[01:08:16] Gerald Celente:  
+Yeah, remember what happened with Mexico?
+
+[01:08:18] Art Bell:  
+A lot of cheap money out there right now, really.
 
 [01:08:20] Gerald Celente:  
 Oh yeah, yeah. You keep lowering interest rates, and it gets cheaper and cheaper.
 
-[01:08:24] Gerald Celente:  
-Yep. And look what happened with Mexico back, you know, go back to the late '90s. Remember we had to bail them out.
+[01:08:24] Art Bell:  
+Yep.
+
+[01:08:25] Gerald Celente:  
+And look what happened with Mexico back, you know, go back to the late '90s. Remember we had to bail them out.
 
 [01:08:30] Art Bell:  
 Yes.
@@ -1483,7 +1516,13 @@ Well, I just think generally drugs are viewed as anti-capitalistic.
 Yeah, you're probably right, but you know, didn't they just I think decriminalize it in England today?
 
 [01:56:44] Art Bell:  
-Did they really? Yeah, I'm holding on to a story about the attempt to decriminalize up to 3 ounces in my own state of Nevada. I almost fell out of my chair when I read this. They've actually got enough signatures to get it on the ballot. I've got it here somewhere. Yeah, voters in Nevada, which up until last year had the nation's strictest marijuana law, will decide November whether to let adults legally possess small amounts of a pot. Now they're talking about up to 3 ounces of pot, you know, being able to legally possess here in Nevada. I almost fell out of my chair when I saw this. I cannot believe it, but here you go, Nevada of all places.
+Did they really?
+
+[01:56:45] Gerald Celente:  
+Yeah.
+
+[01:56:45] Art Bell:  
+I'm holding on to a story about the attempt to decriminalize up to 3 ounces in my own state of Nevada. I almost fell out of my chair when I read this. They've actually got enough signatures to get it on the ballot. I've got it here somewhere. Yeah, voters in Nevada, which up until last year had the nation's strictest marijuana law, will decide November whether to let adults legally possess small amounts of a pot. Now they're talking about up to 3 ounces of pot, you know, being able to legally possess here in Nevada. I almost fell out of my chair when I saw this. I cannot believe it, but here you go, Nevada of all places.
 
 [01:57:22] Gerald Celente:  
 Yeah, if this war on drugs is a real loser, as I said, $250 billion a year spent, and it's just getting worse. It's you know,

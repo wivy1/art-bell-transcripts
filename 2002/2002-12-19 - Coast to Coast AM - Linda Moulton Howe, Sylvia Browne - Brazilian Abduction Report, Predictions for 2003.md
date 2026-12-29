@@ -335,7 +335,13 @@ Within hours,
 Yes. And the man who was under 18 years old and underwater and dies-they having the streptococcus A affecting so many Marines. The strange possible change in the Norwalk virus on the ships.
 
 [00:29:32] Art Bell:  
-The one case, you know, of the man with strep A that to go from, oh look, a rash to a rash everywhere to dead within a few hours. Yes. That I'm not familiar with.
+The one case, you know, of the man with strep A that to go from, oh look, a rash to a rash everywhere to dead within a few hours.
+
+[00:29:42] Linda Moulton Howe:  
+Yes.
+
+[00:29:43] Art Bell:  
+That I'm not familiar with.
 
 [00:29:44] Linda Moulton Howe:  
 Yeah. What is that about? And another very interesting part of this story that I will continue to follow up at `earthfiles.com`, Radio and Dreamland Online is the American scientist who still remains anonymous, but I will be able to report the findings that he has and is working on now concerning the ceiling and the bed and some other areas when that report is ready. Hopefully, in the beginning of 2003.
@@ -1229,7 +1235,13 @@ It's not all shut down, Sylvia. You know about the city off the coast of Cuba, 2
 Right.
 
 [01:42:51] Art Bell:  
-Heard about that? Well, yes. That's awfully well documented, and so it would seem that something is 2,200 feet below sea level. Now, the original question would be how anything could get 2,200 feet down. Last ice age would only account for about 300 miles of ocean level, not 2,200 feet. That would be more years than man is known to have.
+Heard about that? Well,
+
+[01:42:52] Sylvia Browne:  
+Yes.
+
+[01:42:53] Art Bell:  
+That's awfully well documented, and so it would seem that something is 2,200 feet below sea level. Now, the original question would be how anything could get 2,200 feet down. Last ice age would only account for about 300 miles of ocean level, not 2,200 feet. That would be more years than man is known to have.
 
 [01:43:12] Sylvia Browne:  
 Exactly. Well, not only that, but if we know, when I was in Alexandria, we know that Cleopatra's temple is submerged because you see it's been close enough in lifetime, and the archaeologists found it. But let's say we had 5,000 or 6,000 years upon, beyond that, we'd say, "Oh, come on!" She didn't have a temple there. But now they know it is.

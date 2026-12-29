@@ -490,7 +490,7 @@ You know that's an eerie prediction that could certainly come true. They're find
 Yeah,
 
 [00:35:08] Art Bell:  
-For all these people that think global warming is baloney and pollution is, you know, there are a lot of people, frankly, religious people who think that it's okay to treat the planet any way at all because pretty soon it's all going to end and we're going to get raptured, and so what difference do it, no differences?
+For all these people that think global warming is baloney and pollution is, you know, there are a lot of people, frankly, religious people who think that it's okay to treat the planet any way at all because pretty soon it's all going to end and we're going to get raptured, and so what difference do it- you know, what difference does it make?
 
 [00:35:30] Caller 10 (Jennifer):  
 Yeah, that's not right. If you've seen that- the new movie Avatar, it's very environmental. It's very, very cool.
@@ -1513,7 +1513,13 @@ Hi, Art. I have a prediction for south of the border in Mexico.
 Okay.
 
 [01:43:08] Caller 33:  
-The drug cartels there are going to get so powerful that the Mexican government is going to lose the war on drugs, despite any the U.S. coming through. And two things will happen: there'll be a coup d'état there, where the government will be toppled. And the U.S. will be forced to consider whether to go down to Mexico to actually fight on one side to have the drugs be toppled. But I mean, but I, but what will ultimately happen is that as a result of it, there's too much fear of getting into another war, and we will legalize all drugs in the United States as a result of it.
+The drug cartels there are going to get so powerful that the Mexican government is going to lose the war on drugs, despite any the U.S. coming through. And two things will happen: there'll be a coup d'état there, where the government will be toppled. And the U.S. will be forced to consider whether to go down to Mexico to actually fight on one side to have the-
+
+[01:43:44] Art Bell:  
+That's fascinating.
+
+[01:43:44] Caller 33:  
+Drug war to be toppled. But I mean, but I, but what will ultimately happen is that as a result of it, there's too much fear of getting into another war, and we will legalize all drugs in the United States as a result of it.
 
 [01:43:59] Art Bell:  
 Wow, I'm with you on the first part of it. The Mexican government, I suppose, given the amount of violence down there, could actually be taken over by the cartels. I think that much is possible, if not probable. Then the United States would have to do something. I don't think that something would be to legalize drugs, but I think that we'd make moves to Mexico. No question about it. Wow, what a fascinating prediction! All right, it is going to be number 88, duly recorded.

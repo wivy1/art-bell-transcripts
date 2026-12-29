@@ -2540,7 +2540,22 @@ Well, you know that's the major premise of this entire body of research at Princ
 How about this morphogenic resonance? Is that Lovelock? I believe.
 
 [03:15:58] John E. Haaland:  
-Sheldrake. Sheldrake. Yes. Sheldrake. Morphogenic fields. You know, it's sort of like talking about that hundredth monkey we were just talking about. Right. You know, something that happens somewhere tends to be reflected elsewhere very quickly, faster than you can predict. Experiments on rats running mazes in England, for example, accelerate the same species of rats running it in California, without a relationship.
+Sheldrake's work.
+
+[03:16:00] Caller 21:  
+Sheldrake, yes.
+
+[03:16:01] John E. Haaland:  
+Sheldrake. Morphogenic fields. You know, it's sort of like talking about that hundredth monkey we were just talking about.
+
+[03:16:06] Caller 21:  
+Right.
+
+[03:16:06] Art Bell:  
+Hmm.
+
+[03:16:07] John E. Haaland:  
+You know, something that happens somewhere tends to be reflected elsewhere very quickly, faster than you can predict. Experiments on rats running mazes in England, for example, accelerate the same species of rats running it in California, without a relationship.
 
 [03:16:22] Caller 21:  
 And David Bohm, he figures.

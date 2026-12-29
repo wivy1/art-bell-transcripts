@@ -272,7 +272,13 @@ Well, imagine-I mean, by now you'd been through several abductions. Imagine the 
 He was terrified, and he just said, "You're in danger."
 
 [00:25:22] Art Bell:  
-Yeah, I've got that. Danger. Yeah, through a brick wall. My God. All right. This janitor and these stories. I mean, they there's so much public witnessing going on with all of this that you would think it would be, I don't know, one of the biggest UFO stories in the world with witnesses.
+Yeah, I've got that.
+
+[00:25:23] Adam Ambrose:  
+"You're in danger."
+
+[00:25:25] Art Bell:  
+Yeah, through a brick wall. My God. All right. This janitor and these stories. I mean, they there's so much public witnessing going on with all of this that you would think it would be, I don't know, one of the biggest UFO stories in the world with witnesses.
 
 [00:25:47] Adam Ambrose:  
 You know what?
