@@ -2132,7 +2132,7 @@ Yeah. Looks like I'm getting pretty close here, but I can't really judge how far
 Oh, I've been stationary since I called you. You know, however long it took you to come from over on the west side, that bugger has not moved.
 
 [01:31:27] Unknown Speaker 13 (recording):  
-Yeah, well, my I'm like, uh, I'm going over 11 right now, and it looks like I'm starting to maybe get next to it here. But it's going out a good ways.
+Yeah, well, my I'm like, uh, I'm going over 11 right now, and it looks like I'm starting to maybe get next to it here. But it's still out a good ways.
 
 [01:31:38] Unknown Speaker 12 (recording):  
 It? No, see it down over here just above the trees?
@@ -2984,7 +2984,7 @@ You can see them?
 I can see them. Not like clear day. I don't see any wings or anything.
 
 [02:06:33] Hutch (recording):  
-Christmas lights.
+But you see lights.
 
 [02:06:34] Baker (recording):  
 Yeah.
@@ -3089,7 +3089,13 @@ Warner Road, south of Merwin Chase. Four up there now. There's four planes.
 Oh, okay.
 
 [02:08:38] Baker (recording):  
-What the? No, I mean the other things are still there. But these are like. Nah, yeah, you.
+What the? No, I mean the other things are still there.
+
+[02:08:40] Hutch (recording):  
+Uh-huh.
+
+[02:08:40] Baker (recording):  
+But these are like. Nah, yeah, you.
 
 [02:08:42] Hutch (recording):  
 Yeah. Oh, you feel.

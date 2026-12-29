@@ -968,8 +968,11 @@ San Diego. Go ahead.
 [01:42:52] Caller 7:  
 Yes. What can you tell us about Area 51?
 
-[01:42:56] Art Bell:  
-Nothing. He can tell you nothing. And if he did know something with the security clearances he had, he could probably not tell you. Thank you.
+[01:42:56] Raymond Fowler:  
+Nothing.
+
+[01:42:57] Art Bell:  
+He can tell you nothing. And if he did know something with the security clearances he had, he could probably not tell you. Thank you.
 
 [01:43:06] Raymond Fowler:  
 I don't know anything about it, even with the security clearances, except for the rumors that come out of there, and I consider them rumors until I see something more substantial.

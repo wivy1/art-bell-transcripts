@@ -712,10 +712,22 @@ And thank God you saw the show. All right. During the show, they showed this Gan
 Yeah.
 
 [01:07:28] Art Bell:  
-Bonnie, are these the same, or not?
+Bonnie, are these the same, or not? If they're-
 
 [01:07:32] Bonnie Crystal:  
-Well, I'm looking at two rock blocks inside the pyramid, inside the Great Pyramid, which was Khufu's pyramid, the Pharaoh Khufu.
+Well, I'm looking at two rock blocks
+
+[01:07:37] Art Bell:  
+Yes.
+
+[01:07:37] Bonnie Crystal:  
+Inside the pyramid,
+
+[01:07:39] Art Bell:  
+Right.
+
+[01:07:39] Bonnie Crystal:  
+Inside the Great Pyramid, which was Khufu's pyramid, the Pharaoh Khufu.
 
 [01:07:44] Art Bell:  
 That's right.
@@ -922,7 +934,13 @@ That's right.
 So we said, okay, you can take this vacuum technology and shrink it down so that it's flat, and then combine that with semiconductor technology to drive the electrons in it and make a display that looks like a regular TV, but it's flat.
 
 [01:17:31] Art Bell:  
-But it's flat. And it runs on low voltage compared to
+But it's flat.
+
+[01:17:32] Bonnie Crystal:  
+And-
+
+[01:17:32] Art Bell:  
+And it runs on low voltage compared to
 
 [01:17:35] Bonnie Crystal:  
 Right, and lower voltage. No longer is it thousands of volts. It doesn't put out X-rays. And what this is going to do is supplant or replace some of the existing expensive technologies like plasma and LCD that are that have drawbacks to them. Like LCD is very sluggish. You can't really, although they have television pictures that run on LCD, and you can have LCD televisions. They're not quite as fast as a regular television set.
@@ -1633,7 +1651,13 @@ Are any of those things in your category of fear?
 Those are not in my category of fear. I don't know if I want to talk about what is my category of fear or not.
 
 [02:01:26] Art Bell:  
-That's a pretty interesting question. Well, let's talk about that. Just for fun, because you said you don't know if you want to talk about it. What does make you afraid? Well, come on, let's hear it.
+That's a pretty int- Well, let's talk about that. Just for fun, because you said you don't know if you want to talk about it. What does make you afraid?
+
+[02:01:38] Bonnie Crystal:  
+Well...
+
+[02:01:41] Art Bell:  
+Come on, let's hear it.
 
 [02:01:42] Bonnie Crystal:  
 I used to be afraid of needles.

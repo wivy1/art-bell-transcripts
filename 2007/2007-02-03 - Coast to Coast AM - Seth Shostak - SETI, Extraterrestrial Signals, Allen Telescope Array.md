@@ -953,13 +953,19 @@ Well, a lot of people just find it very difficult, and I'm one of them, to imagi
 Well, it does, but I would recommend that, and I think you've probably read this book, but there's a book by Kal Korff. He spent 16 years looking into this.
 
 [01:27:05] Art Bell:  
-Oh, I know Kal Korff. Right, knew Kal Korff quite well.
+Oh, I know Kal Korff.
+
+[01:27:07] Seth Shostak:  
+Right.
+
+[01:27:07] Art Bell:  
+Knew Kal Korff quite, quite well.
 
 [01:27:09] Seth Shostak:  
-Okay, well, and
+Okay, well, and he says-
 
 [01:27:10] Art Bell:  
-He - Kal was a debunker. Now, Seth, there's a difference between skepticism and debunking, and Kal was a debunker, which means actively, you know, trying to put all this to bed, just actively debunking.
+Kal, Kal was a debunker. Now, Seth, there's a difference between skepticism and debunking, and Kal was a debunker, which means actively, you know, trying to put all this to bed, just actively debunking.
 
 [01:27:29] Seth Shostak:  
 Well, what I was going to say, what he says about the Colonel, a Major, I think he was a Major Jesse Marcel, was that this was a guy who was prone to exaggeration. Now, I didn't, you know, I did not interview those guys, so that's secondhand knowledge for me. What I would say, because I can't obviously I can't speak to the material on a first hand basis. Most of these guys, unfortunately, have passed on, but not all of them. Charles Moore, whom I have spoken to at New York University, was one of the guys involved with Project Mogul, and he says, "Well, you know, what you see in those photos is our experiment," and he was there.

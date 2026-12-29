@@ -2740,7 +2740,7 @@ So a separate hard drive, like a secondary something.
 It'll be a whole separate server. Yes.
 
 [03:20:37] Caller 18 (Gary):  
-And finally, instructions to make. Can I get it on your website?
+Good. And finally, instructions to make. Can I get it on your website?
 
 [03:20:41] H. Paul Shuch:  
 There is a tech manual on the website. There is also a tech manual available in hard copy for those who don't have access to the web. To get information about the hard copy tech manual, you can email `radio@setileague.org`. Send your postal address, and we'll give you that information.

@@ -658,17 +658,17 @@ Well, what about freedom of travel between Hong Kong, Shenzhen, and the rest of 
 [01:15:17] Emily Lau Wai-hing:  
 I think, especially freedom of the Chinese people to come to Hong Kong. Hong Kong is a very small place. As I said, there are now over 6 million of us in an area of about 400 square miles. And if they want to kill Hong Kong, the easiest thing is to open the border, and we will have 20 million people in a few days, and we're finished.
 
-[01:15:41] Art Bell:  
-That's right.
+[01:15:40] Art Bell:  
+That's right. That's right.
 
 [01:15:42] Emily Lau Wai-hing:  
-That's right. So I think the Chinese understand that. I hope they do.
+So I think the Chinese understand that. I hope they do.
 
 [01:15:45] Art Bell:  
-And you think they have to?
+And you think they-
 
-[01:15:46] Emily Lau Wai-hing:  
-They have to maintain control.
+[01:15:45] Emily Lau Wai-hing:  
+They have to. They have to maintain control.
 
 [01:15:48] Art Bell:  
 And you think they will not do that?
@@ -1223,10 +1223,16 @@ That was 5/5...
 Rather than 5/5/2000.
 
 [02:06:25] Art Bell:  
-Oh, I see. Yes, sir.
+Oh, I see. Yes, uh-huh.
 
 [02:06:26] Caller 13 (Nelson):  
-But it was an interesting comparison between the two. And I did have a question. We have problems with our America Offline up here in Alaska because we only have one line here. I did want...
+But I thought that it was an interesting-
+
+[02:06:27] Art Bell:  
+Yes.
+
+[02:06:28] Caller 13 (Nelson):  
+An interesting comparison between the two. And I did have a question. We have problems with our America Offline up here in Alaska because we only have one line here. I did want...
 
 [02:06:39] Art Bell:  
 Wait, wait a minute. Wait, hold it. One.

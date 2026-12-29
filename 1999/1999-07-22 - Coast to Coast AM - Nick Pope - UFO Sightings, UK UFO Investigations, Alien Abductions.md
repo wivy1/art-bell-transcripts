@@ -409,7 +409,7 @@ Ah, and that's a puzzle to me, Nick. You're a puzzle to me. The others who are s
 I don't know. I think people ask me, "Is there a cover-up in Britain?" And I'm convinced that there isn't. I'm convinced that the solution to this mystery is not going to be found in any files or whatever here in Britain, and that what we're dealing with is people, senior military people, genuinely doing their best to look into what they correctly perceive is an important mystery. I think if there are answers to this, I don't want to, you know, I'm not here to make accusations. But if there is a solution to this mystery, if there is knowledge, I don't want to say complicity, but if there's knowledge about this, it's probably on your side of the pond.
 
 [00:45:31] Art Bell:  
-Yeah, right. Well, you are one of our best allies, and one cannot-
+Yeah, right. Well, you are one of our best allies, and one cannot imag-
 
 [00:45:38] Nick Pope:  
 One of?
@@ -418,7 +418,7 @@ One of?
 Well, well-
 
 [00:45:40] Nick Pope:  
-We're your best ally.
+We're your- we're your best ally.
 
 [00:45:40] Art Bell:  
 There's Canada. There's Canada up to the north, and there's Great Britain. Certainly we're all very close, and I would imagine that your government at some level might well know what my government probably knows, and I guess I've got to ask you, Nick, even though you're in the Ministry of Defence, and I'm sure you've been asked this: Do you imagine it to be possibly true that there would be knowledge above your level that of everything that, or at least some of what's going on, that you are not privy to, and you are an honest but useful spokesman for those who really don't want everything known?
@@ -1045,7 +1045,7 @@ Yeah, this is quite typical, and the feeling of disorientation as well is someth
 Are you tempted, sir, to seek somebody as we've been talking to the other callers, like John Mack or Budd Hopkins or somebody or another, to try and get to the bottom of what you know, fill in the empty spots?
 
 [01:32:56] Caller 6 (Scott):  
-Yes, Art, I am. Especially as time goes on, know, and I have talked to other people about it, not publicly, but I have talked to other people about it. But let me go back to the catch of my story.
+Yes, Art, I am. Especially as time goes on, you know, and I have talked to other people about it, not publicly, but I have talked to other people about it. But let me go back to the catch of my story.
 
 [01:33:09] Art Bell:  
 Sure.
@@ -1183,7 +1183,13 @@ Oh, hello there. This is Gary down in Hobe Sound, Florida.
 Hi, Gary.
 
 [01:39:36] Caller 7 (Gary):  
-Hi. Yeah, my question is, I had missed - I had a missing time thing in the early '70s when I went hunting one day, lost a full day. But my question is, I've noticed looking back since then, seems like I have a harder time sleep. I seem to be more of a night owl since then. I used to sleep very regular hours, and my tendency is to nap more during the day and sleep less at night. And I wondered if that has followed through. That's one question. Followed through with many of the people that have missing time.
+Hi. Yeah, my question is, I had missed - I had a missing time thing in the early '70s when I went hunting one day, lost a full day. But my question is, I've noticed looking back since then, seems like I have a harder time slee- I seem to be more of a night owl since then. I-
+
+[01:39:55] Art Bell:  
+Hmm.
+
+[01:39:56] Caller 7 (Gary):  
+Used to sleep very regular hours, and my tendency is to nap more during the day and sleep less at night. And I wondered if that has followed through. That's one question. Followed through with many of the people that have missing time.
 
 [01:40:17] Art Bell:  
 Well, if that's-

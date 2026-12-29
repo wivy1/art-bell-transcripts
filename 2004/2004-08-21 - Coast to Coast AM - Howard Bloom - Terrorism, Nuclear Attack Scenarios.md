@@ -986,10 +986,10 @@ Right?
 And a nuclear weapon was used against any American interest anywhere, America would immediately retaliate with just absolute knowledge about a state that had sponsored this. So the retaliation from America would be.
 
 [01:36:39] Howard Bloom:  
-It would wipe Pakistan off the map,
+It would wipe Pakistan off the map, right?
 
 [01:36:41] Art Bell:  
-Right? Sure as hell would.
+It sure as hell would.
 
 [01:36:42] Howard Bloom:  
 And Pakistan's one of the five most populous countries in the Islamic world. So you'd think that would make a difference, right?

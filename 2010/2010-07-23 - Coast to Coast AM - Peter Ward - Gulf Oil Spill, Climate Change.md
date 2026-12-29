@@ -376,7 +376,7 @@ That's right.
 In its Philippine eruption, was that the '80s, '90s? I'm with you.
 
 [01:08:57] Art Bell:  
-That would be, I think it was the '80s.
+That would be, I think it was the '80s, wasn't it?
 
 [01:09:00] Peter Ward:  
 I thought, and it just was big enough. It was way worse than St. Helens.
@@ -705,7 +705,13 @@ Like we-
 We don't seem to change much in the U.S. or in the world until we're forced to change. Until there's an emergency or enough people die or that forces change. Other than that, we don't change. You know, we have a comfort level and we don't want that to change.
 
 [01:56:08] Peter Ward:  
-Oh, I know the easiest way. Just put $5 a gallon tax on gasoline. You're going to see a big change. We'll never do it. I mean, anybody who suggested it would be lined up in the dawn and shot. Nevertheless, look what the Europeans do. I mean, they have most of their fiscal money comes from gasoline tax. They spend at least two to three times more per gallon equivalent gallon than we do. You put 5 bucks a gallon on it, and all those trips to the store all by yourself you didn't do anyway they're gone. Right? You're going to start doing rapid transit. We're going to stop sucking so much oil out of the ground. That's going to be a big change.
+Oh, I know the easiest way. Just put $5 a gallon tax on gasoline. You're going to see a big change. We'll never do it. I mean, anybody who suggested it would be lined up in the dawn and shot.
+
+[01:56:21] Art Bell:  
+Mm-hmm.
+
+[01:56:21] Peter Ward:  
+Nevertheless, look what the Europeans do. I mean, they have most of their fiscal money comes from gasoline tax. They spend at least two to three times more per gallon equivalent gallon than we do. You put 5 bucks a gallon on it, and all those trips to the store all by yourself you didn't do anyway they're gone. Right? You're going to start doing rapid transit. We're going to stop sucking so much oil out of the ground. That's going to be a big change.
 
 [01:56:48] Art Bell:  
 You know what? I think you're right. I mean, you actually hit on something. If you were to make add 5 bucks a gallon to gas,
@@ -777,7 +783,13 @@ Good morning. How are you?
 Very well, sir. Where are you?
 
 [02:01:35] Caller 7:  
-Schenectady, New York. I was hoping someday you'd do a program on asthma in honor of your late wife, and someday talk about that as part of even global warming. I don't know if there's any connection or at all with the breathing of human beings and the breathing of plants, and the difficulty people have. Anyway, to discuss the doctor's idea that the world is warming faster than the other planets, that leaves a lot of room for my speculation that planets near the sun might be warming faster than the Earth, and planets farther away might not be warming as fast because they're farther away and they don't get affected by the sun's heating up as much as the Earth would be. So I'm just curious. In addition to worrying about the fact that plants can, other than corn and wheat and all, can adapt to greater CO2 and possibly breathe some more compensating different gases back into the atmosphere, I'm just as well as genetic engineering to work on those crop plants and the possibility that birth control can keep us from the genius necessary to solve these problems, even if they are true, I still need to know about this distance from the other planets being factored in to the doctor's idea that we are warming so much faster than other planets. Does that mean the total of all the planets? Does that mean Mercury and Venus, which are near the Sun, and versus Mars and Jupiter and Pluto? What is it?
+Schenectady, New York.
+
+[02:01:37] Art Bell:  
+Ooh, Schenectady.
+
+[02:01:37] Caller 7:  
+I was hoping someday you'd do a program on asthma in honor of your late wife, and someday talk about that as part of even global warming. I don't know if there's any connection or at all with the breathing of human beings and the breathing of plants, and the difficulty people have. Anyway, to discuss the doctor's idea that the world is warming faster than the other planets, that leaves a lot of room for my speculation that planets near the sun might be warming faster than the Earth, and planets farther away might not be warming as fast because they're farther away and they don't get affected by the sun's heating up as much as the Earth would be. So I'm just curious. In addition to worrying about the fact that plants can, other than corn and wheat and all, can adapt to greater CO2 and possibly breathe some more compensating different gases back into the atmosphere, I'm just as well as genetic engineering to work on those crop plants and the possibility that birth control can keep us from the genius necessary to solve these problems, even if they are true, I still need to know about this distance from the other planets being factored in to the doctor's idea that we are warming so much faster than other planets. Does that mean the total of all the planets? Does that mean Mercury and Venus, which are near the Sun, and versus Mars and Jupiter and Pluto? What is it?
 
 [02:03:32] Art Bell:  
 Okay, professor, it's a pretty good question. You did say that it's very difficult to judge the actual amount of warming going on on the other planets, and I would agree with that. One would think that. Well, how do we prove that the Earth is warming many, many times faster than the other planets? How do we do that?
@@ -824,8 +836,8 @@ Let's see. I was watching a documentary online, and they mentioned a Nicolas Cag
 [02:07:47] Art Bell:  
 Okay.
 
-[02:07:48] Peter Ward:  
-Okay. Go ahead.
+[02:07:47] Peter Ward:  
+Yeah, I do. Okay, go ahead.
 
 [02:07:49] Art Bell:  
 No, go right ahead. I mean, after all, there are a lot of earth changes, an unusual number of earth changes ongoing, and I'm talking about earthquakes and volcanoes and all the rest of it. The Ring of Fire is on fire and has been for some time now, and it seems to be increasing. So it's logical. I mean, after all, we just saw a volcano where in Iceland, you know, right up through the ice, melting it as it blew. So you know it's reasonable to assume there are undersea, there's a lot of undersea venting going on and volcanism increasing, and that could be contributing to all this as well, right, Doctor?
@@ -1062,13 +1074,7 @@ Good morning, Art.
 Hi.
 
 [02:25:48] Caller 13:  
-Peter.
-
-[02:25:48] Peter Ward:  
-Hi.
-
-[02:25:50] Caller 13:  
-Yeah, I just wanted to comment on two things you were talking about. Term limits and big taxes on gasoline. I believe we're never going to change this political system until we outlaw lobbyists. Number one, I think that's the only thing that would really bring change. And as far as global warming and global cooling, I think it's happening at the same time. And I think you know the powers that be, the shadow government, the globalists. I think they're doing it on purpose. I mean, we have all these high-powered lasers, and we have the HAARPs working. And you know, I saw a 60 Minutes interview with a scientist on talking about climate, and in the same room with him, while the interview's going on, there's a NASA watchdog guy sitting right there. I'm sure to make sure he doesn't say the wrong thing. So I think it's all man-made. I think we're melting the poles on purpose, not so much for oil, but for the gold, for the rubies, you know, for the minerals and all that other stuff. And I think they are destroying the planet on purpose. And I don't think we're going to change anything unless we outlaw these big corporations from running the government.
+Peter, hi. Yeah, I just wanted to comment on two things you were talking about. Term limits and big taxes on gasoline. I believe we're never going to change this political system until we outlaw lobbyists. Number one, I think that's the only thing that would really bring change. And as far as global warming and global cooling, I think it's happening at the same time. And I think you know the powers that be, the shadow government, the globalists. I think they're doing it on purpose. I mean, we have all these high-powered lasers, and we have the HAARPs working. And you know, I saw a 60 Minutes interview with a scientist on talking about climate, and in the same room with him, while the interview's going on, there's a NASA watchdog guy sitting right there. I'm sure to make sure he doesn't say the wrong thing. So I think it's all man-made. I think we're melting the poles on purpose, not so much for oil, but for the gold, for the rubies, you know, for the minerals and all that other stuff. And I think they are destroying the planet on purpose. And I don't think we're going to change anything unless we outlaw these big corporations from running the government.
 
 [02:27:16] Art Bell:  
 Okay, all right. She makes a point.
@@ -1136,8 +1142,11 @@ It is. It is for me as well. All right, we don't have a lot of time left. Let us
 [02:34:20] Caller 16 (Michael):  
 Hi, my name's Michael. How are you, Doctor? How are you, Art?
 
+[02:34:23] Art Bell:  
+Fine.
+
 [02:34:23] Peter Ward:  
-Fine. Thanks, Michael.
+I'm good. Thanks, Michael.
 
 [02:34:25] Caller 16 (Michael):  
 Good grief! What a beautiful evening for back and forth. I have a comment, a question. I know it's quick and a challenge for the doctor. A comment is: Were we not in the first instance when we had vehicles using water, such as the Stanley Steamer? My question is: I have another comment. Really, in order to get rid of K Street, we have to get rid of C Street, Jeff Sharlet, The Family. Secondly, if we have the ability and the technology to do all that we say that we do or that we can do, such as your last comment about microwaves, which is a great one, can we not just run vehicles off of water like the military is doing currently right now with their Humvees, and the challenge is, if you want to be a stellar doctor, why not bring that to the forefront, bring the technology, brainstorm, and put together something that the American public can afford, which is water through desalination plants and other things where there's a plenty of abundance. See, that's my call.

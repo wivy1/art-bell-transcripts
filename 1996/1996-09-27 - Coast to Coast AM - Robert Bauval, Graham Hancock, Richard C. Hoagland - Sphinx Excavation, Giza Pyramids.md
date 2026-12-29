@@ -56,7 +56,10 @@ I mean, they must in five hours have told you what they were looking for, and si
 Well, what Doctor Schor, you know, admitted to me as well as he admitted to you, that is, he got very interested in all this because of the Cayce prophecies and the astronomical correlations, and in fact, he would hope that if he is allowed to proceed without censorship and without fetters and in you know in a kind of an investigation that we would all approve of, that he could potentially confirm a very ancient set of artifacts under the plateau that date back to the magical ten thousand five hundred or earlier time frame. He was very open in terms of admitting that that's what he hopes might be found, provided he goes through the proper protocols and satisfies an awful lot of political problems that have to be met when you're doing anything in Egypt.
 
 [00:12:30] Graham Hancock:  
-But this is where we strike a little problem because when we did suggest that we would inform the public of at least a an investigation to look for chambers under the Sphinx. We were told by Dr. Schor himself in a written fax to us that what he was doing there was to look for chasms and faults. He said he was concerned about tourists falling through holes in the ground and felt that it was necessary to prospect for faults under the Giza Plateau. You have to remember this is a plateau with 15 million tons of pyramids on it, and we don't know of people falling through holes in the ground. But one of the things that he specifically threatened to sue us for was mentioning his connection with the Cayce Foundation. So we're very, very amazed to hear what you're telling us, Richard. Why do you think that position was taken? Is it because Dr. Zahi Hawass had put pressure on?
+But this is where we strike a little problem because when we did suggest that we would inform the public of at least a an investigation to look for chambers under the Sphinx. We were told by Dr. Schor himself in a written fax to us that what he was doing there was to look for chasms and faults. He said he was concerned about tourists falling through holes in the ground and felt that it was necessary to prospect for faults under the Giza Plateau. You have to remember this is a plateau with 15 million tons of pyramids on it, and we don't know of people falling through holes in the ground. But one of the things that he specifically threatened to sue us for was mentioning his connection with the Cayce Foundation. So we're very, very amazed to hear what you're telling us, Richard.
+
+[00:13:21] Robert Bauval:  
+Why do you think that position was taken? Is it because Dr. Zahi Hawass had put pressure on?
 
 [00:13:26] Richard C. Hoagland:  
 I think it has to do with domestic politics in Egypt and the sincere difficulty with Islamic fundamentalism, and the things we're seeing going on in Israel, there is a very serious problem. And Robert, you having lived there, know that this is not. We're not just making this up. There are officials who are concerned for their very lives if there is a perception that discoveries are coming out that contradict, as my faxing friend here says, holy knowledge and perceptions of these as they currently exist. And it's this potential for a paradigm shift of stunning proportions that I think has made everyone in the Middle East, particularly around the plateau now, extremely nervous about Western journalists, Western discussions, the idea of openness in the press, the First Amendment, and I think that Doctor Schor, this is now a speculation. I think that he was trying to placate political forces in Egypt when he did not have.
@@ -98,10 +101,10 @@ I think you're referring to Farouk El-Baz, are you not?
 Well, I would not have done that, Graham. And I wish you would do that.
 
 [00:15:50] Graham Hancock:  
-Why not? We're trying to share this with the public.
+Oh, why not? I thought we- We're trying to share this with the public.
 
-[00:15:53] Richard C. Hoagland:  
-This is my information, and I will share exactly politically what is important to move this ball down the field.
+[00:15:52] Richard C. Hoagland:  
+Graham, Graham, this is my information, and I will share exactly politically what is important to move this ball down the field.
 
 [00:15:59] Graham Hancock:  
 Yeah, go on, Richard, go on.
@@ -152,7 +155,19 @@ I'm here. Yes, of course I'm here.
 And hence the reason why we sided with you in London and Leeds, Richard, is very much your long-standing campaign to have the matter concerning the Cydonian enigma, the Mars monuments issue, brought to the public in an open way. We believe that you and us stand for the same thing, and at this stage, I think that we hope that you'll support this openness.
 
 [00:24:19] Richard C. Hoagland:  
-Well, I do support. I'm very, I'm very, very pleased that you have this carte blanche statement by Joe Schor to let us know what went on. Let me let me let me carry on with with. Let me make a couple of points.
+Well, I do support.
+
+[00:24:19] Robert Bauval:  
+Indeed, I'm very, I'm very, very pleased that you have this carte blanche statement by Joe Schor to let us know what went on.
+
+[00:24:29] Richard C. Hoagland:  
+Let me, let me, let me, let me-
+
+[00:24:31] Robert Bauval:  
+Can you carry on with, with-
+
+[00:24:32] Richard C. Hoagland:  
+Let me make a couple of points.
 
 [00:24:33] Robert Bauval:  
 You must have discussed.
@@ -311,10 +326,10 @@ Let me interrupt. I'm some...
 What I am seeing here is a pattern of...
 
 [00:34:33] Art Bell:  
-Richard, hold on, Richard. I'm some media, and I'd be very pleased to be there. And we have a very good audience, but it is radio, and there needs to be more media there-television, print journalists-and I think that's important to understand that the invitation
+Richard, hold on, Richard. I'm some media, and I'd be very pleased to be there. And we have a very good audience, but it is radio, and there needs to be more media there-television, print journalists-and I think that's-
 
-[00:34:51] Graham Hancock:  
-Does have to come from the Egyptian government. Joe Schor or Boris Said, I'm afraid, are not in position to make invitations on behalf of the government of Egypt.
+[00:34:49] Graham Hancock:  
+Important to understand that the invitation does have to come from the Egyptian government. Joe Schor or Boris Said, I'm afraid, are not in position to make invitations on behalf of the government of Egypt.
 
 [00:34:59] Richard C. Hoagland:  
 But they can intercede and represent in terms of good offices that individuals, media representatives, institutions, and all that.

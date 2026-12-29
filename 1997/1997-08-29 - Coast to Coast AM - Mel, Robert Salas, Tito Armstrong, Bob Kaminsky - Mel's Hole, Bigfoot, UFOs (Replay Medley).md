@@ -155,10 +155,10 @@ Lifesavers.
 Yeah. So when it hits the water, the lifesavers will dissolve.
 
 [00:08:30] Art Bell:  
-That's true. Oh, I see. So very smart.
+That's true. Oh, I see. So very smart. So they-
 
 [00:08:33] Mel Waters:  
-So an old shark fisherman's trick. There, we used to send our bait out on a balloon attached to a roll of lifesavers, and the bait would go out into the ocean on the tide.
+Yeah, it's an old shark fisherman's trick. There, we used to send our bait out on a balloon attached to a roll of lifesavers, and the bait would go out into the ocean on the tide.
 
 [00:08:43] Art Bell:  
 Yeah.
@@ -4088,10 +4088,10 @@ Well, it was my job to be one of the interface engineers with the Ogden Air Mate
 In other words, you were the techno geeks.
 
 [03:26:02] Bob Kaminski:  
-Right.
+Right. Right.
 
-[03:26:03] Art Bell:  
-Right. All right. How frequently, Bob, did you guys get a call saying ten ICBMs just shut down with a UFO hovering over them?
+[03:26:04] Art Bell:  
+All right. How frequently, Bob, did you guys get a call saying ten ICBMs just shut down with a UFO hovering over them?
 
 [03:26:15] Bob Kaminski:  
 Art, to my knowledge, that happened only once to us. Now, it happened other places, according to what Bob Salas is saying, but the only project that I know that I was handed was one of them, and it was on Echo Flight-

@@ -77,13 +77,19 @@ Now this is William Moore, who originally wrote the Philadelphia Experiment back
 Yes.
 
 [00:16:59] Jaime Shandera:  
-And he wrote the original book, The Roswell Incident, with Charles Berlitz in around 1980. Right.
+And he wrote the original book, The Roswell Incident, with Charles Berlitz in around 1980.
 
 [00:17:06] Art Bell:  
-Well, we're going to leap ahead for a second, then we'll leap back. The Air Force just held a news conference, as you are well aware. Able to see that in its entirety?
+Right.
+
+[00:17:08] Jaime Shandera:  
+Well-
+
+[00:17:08] Art Bell:  
+We're going to leap ahead for a second, then we'll leap back. The Air Force just held a news conference, as you are well aware. Were you able to see that in its entirety?
 
 [00:17:17] Jaime Shandera:  
-Yes, I saw the whole thing.
+Yes, yes. Yes, I saw the whole thing.
 
 [00:17:18] Art Bell:  
 You saw the whole thing. How did you come away from that?
@@ -212,10 +218,10 @@ All right. So Ramey was in Fort Worth.
 No. Yes, Ramey's in Fort Worth.
 
 [00:34:28] Art Bell:  
-And ultimately, the material went to right that. Right,
+And ultimately, the material went to Wright-Patt.
 
 [00:34:35] Jaime Shandera:  
-Which was Wright Field at that time.
+Right, which was Wright Field at that time.
 
 [00:34:36] Art Bell:  
 Okay, Wright Field. Yeah.

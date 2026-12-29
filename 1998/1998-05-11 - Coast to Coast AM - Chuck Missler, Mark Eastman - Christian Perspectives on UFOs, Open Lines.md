@@ -2284,10 +2284,10 @@ Yes, there's apparently.
 I want to remember that.
 
 [02:42:01] Chuck Missler:  
-The great mystery. The great mystery. When you really get into it, is that he cares that much about us that we're worth the trouble? Because he's gone through an incredible amount of trouble to redeem us. He wrote a love letter to us that was written in blood on a wooden cross 2,000 years ago, and the whole biblical scenario from Genesis through Revelation is really an amplification of the implications of extremes to which he's gone to to to redeem us from the predicament that we ourselves have gotten ourselves into. But we are, if the biblical perspective, we're the
+The great mystery. The great mystery. When you really get into it, is that he cares that much about us that we're worth the trouble? Because he's gone through an incredible amount of trouble to redeem us. He wrote a love letter to us that was written in blood on a wooden cross 2,000 years ago, and the whole biblical scenario from Genesis through Revelation is really an amplification of the implications of extremes to which he's gone to to to redeem us from the predicament that we ourselves have gotten ourselves into. But we are, if the biblical perspective, we're the target.
 
 [02:42:38] Art Bell:  
-It is a predicament that he provided.
+But it is a predicament that he provided.
 
 [02:42:42] Mark Eastman:  
 God gave angels and us, us for sure, but apparently angels the capacity of choice. We have the capacity to choose good and evil, and the capacity to, you know, to choose good or evil, which is what she was alluding to earlier. So apparently angels have that same capacity. Art, you can only experience true love with someone when they have the capacity to not love you. Love has no meaning if someone is pre-programmed to love you.

@@ -71,7 +71,7 @@ In our lifetimes?
 Right.
 
 [00:06:12] Art Bell:  
-Well, that was- that came.
+Well, that was- that came from-
 
 [00:06:15] Bill Marquette:  
 Depending on how old you are.

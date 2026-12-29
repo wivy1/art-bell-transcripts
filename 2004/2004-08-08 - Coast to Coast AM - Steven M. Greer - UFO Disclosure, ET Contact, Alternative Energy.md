@@ -1901,10 +1901,10 @@ Right,
 And we began to have George, George. I mean, we began to have a series of outer zone security violations where something penetrated the outer security zone of the site, and then it was followed by inner zone security violations, and after that, then it wiped out the missile. The missile, the G&C went down. They had G&C no-goes. And when I spoke about this, you know, a month or so ago, and you know, there's been a long time since it happened. I'd forgotten about this, the third problem, the G&C no-goes. And then when I checked my notes, there it was.
 
 [02:13:13] Art Bell:  
-G&C meaning- yeah,
+G&C, G&C meaning what?
 
 [02:13:14] Caller 13 (John):  
-The we lost control of the missile.
+Yeah, the- we lost control of the missile.
 
 [02:13:17] Art Bell:  
 You're a little bit too close to your phone. Back off a little bit. G&C means what?

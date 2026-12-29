@@ -1059,13 +1059,13 @@ Absolutely.
 All right, I wanted to be sure that I did not misinterpret what you gentlemen have been saying. We have a link to the Millennium Group. If people want to get to your website, do you want to give the direct address so they can go read for themselves?
 
 [01:41:31] Earl Crockett:  
-Right, it's posted on the page now. It's you know `www.millenngroup.com`. Again, `www.millenngroup.com`.
+Right, it's posted on the page now. It's, you know, www dot Millenn Group, M-I-L-L-E-N-N-G-R-O-U-P dot com. Again, www dot M-I-L-L-E-N-N-G-R-O-U-P, Millenn Group dot com.
 
-[01:41:37] Art Bell:  
+[01:41:53] Art Bell:  
 And you're not selling tapes. You're not selling books.
 
 [01:41:57] Gary Goodwin:  
-There's nothing for sale on our site, no.
+No, there's nothing for sale on our site, no.
 
 [01:42:00] Earl Crockett:  
 You know I'm sure both of our wives wish we were. Art, but we're not right now.
@@ -1804,10 +1804,13 @@ All right. Wildcard line. You're on the air with Stewart Best and Art Bell. Good
 Amen to that last statement. This is Dave calling from San Jose. The last time Father Malachi Martin was on the show, he was discussing the last, the third secret of Fatima. Excuse me. And I called in and I asked him, "You know, Father, if I read Revelations 12 through 14, would I be close?" And he said, "Well, yes, you would, because Sister Lucia, who is one of the last living people on the earth that knows the secret, said that's really what it was about." Now, when I went back, I emailed him the next day, and this was before his illness. And I had- I got an email back from the people who represent him. They said it's not necessarily Revelations 12 through 14. He misstated it. It was really Revelations 8 through 12 that he was talking about in the third secret of Fatima, and this ties into Comet Lee because when you read Revelations 8 through 12, it starts off on, obviously, Revelation 8 with this event happening, which is the comet coming through. Does your- is he familiar with this?
 
 [02:39:55] Stewart Best:  
-Yes.
+Yes. Oh, absolutely. In fact, the Bible actually makes an indication that there are at least two,
 
-[02:39:56] Stewart Best:  
-Oh, absolutely. In fact, the Bible actually makes an indication that there are at least two, possibly three, asteroid or comet direct hits.
+[02:40:02] Caller 5 (Dave):  
+Mm-hmm.
+
+[02:40:02] Stewart Best:  
+Possibly three, asteroid or comet direct hits.
 
 [02:40:07] Caller 5 (Dave):  
 Right. And if you- I'm sorry.
@@ -2601,8 +2604,8 @@ A phone number?
 [03:23:21] Stewart Best:  
 1-800-257-2672.
 
-[03:23:26] Art Bell:  
-267-
+[03:23:24] Art Bell:  
+257, 267-
 
 [03:23:28] Stewart Best:  
 Or they can write us at P.O. Box 69, Wheeler, W-H-E-E-L-E-R, Wisconsin 54772, and make it to Best Video Productions.

@@ -713,7 +713,13 @@ Atrophy of the brain because you lose your contacts, you lose your community of 
 Yes.
 
 [01:25:47] Bruce Lipton:  
-And the pressure is like so much that the only way out is to disconnect. And so that there would be a how can a thought cause that? And the answer is let me alone. And we and this is really important because the thoughts that we have in our head are actually directives that are being sent to the cells. So you might sit there at the stoplight and hear these thoughts running in your head, like it's entertaining your head. Well, in one sense they may be, in the other sense you have to recognize this. All those thoughts are being broadcast to 50 trillion cells, and these cells are who you are. This is the collective community. Their collective consciousness is our consciousness, and the reality. So we're living in this community, and our central voice, meaning our central nervous system, is sort of like the government talking to the cells. And psychologists tell us 70% or more of those thoughts in your head while you're at that light are negative and redundant.
+And the pressure is like so much that the only way out is to disconnect. And so that there would be a how can a thought cause that? And the answer is-
+
+[01:25:57] Art Bell:  
+Huh.
+
+[01:25:57] Bruce Lipton:  
+Let me alone. And we- and this is really important because the thoughts that we have in our head are actually directives that are being sent to the cells. So you might sit there at the stoplight and hear these thoughts running in your head, like it's entertaining your head. Well, in one sense they may be, in the other sense you have to recognize this. All those thoughts are being broadcast to 50 trillion cells, and these cells are who you are. This is the collective community. Their collective consciousness is our consciousness, and the reality. So we're living in this community, and our central voice, meaning our central nervous system, is sort of like the government talking to the cells. And psychologists tell us 70% or more of those thoughts in your head while you're at that light are negative and redundant.
 
 [01:26:43] Art Bell:  
 All right, doctor, hold it right there. So, what I'm interested in is, if you had such a diagnosis, what precise real steps would you begin to take to reverse it, or would it begin to reverse the moment you decided you were going to reverse it? Fascinating stuff from the high desert. I'm Art Bell and this is Coast to Coast AM.

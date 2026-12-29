@@ -1799,10 +1799,10 @@ Uh-huh. Brendan, how about you?
 Uh-huh. Kind of feel the same way as Barb, although I haven't given it a lot of thought. I guess maybe I probably would hang around for a while.
 
 [01:35:16] Barbara McBeath:  
-My husband, no way, does he want to stay. When he dies, he wants to just go where we're supposed to go. I'm-
+My husband, no way, does he want to stay. When he dies, he wants to just go where we're supposed to go.
 
 [01:35:22] Art Bell:  
-I'm with your husband. That's me too. I especially don't like the concept of hanging around the headstone.
+I'm- I'm with your husband. That's me too. I don't- I especially don't like the concept of hanging around the headstone.
 
 [01:35:29] Barbara McBeath:  
 Yeah, and I don't know. You know, we go to locations where we don't go out looking at places where there's no reported activity going. We usually go to locations where activity has been reported.
@@ -1982,7 +1982,13 @@ Yeah, I mean that's the best way to get a hold of us is just email the website. 
 And there are also, in fact, we hold meetings sometimes in the local library. We've had people. The library knows about us and local residents here, when they've had ghost activity take place, and they've gone to the library to try to find information on ghosts, and if the library happens to find out what they're doing, they'll refer them to.
 
 [01:42:58] Art Bell:  
-That's in your little town, right? All right. Do you have a specific email address, anyway?
+That's in your little town, right?
+
+[01:43:00] Barbara McBeath:  
+Mm-hmm.
+
+[01:43:01] Art Bell:  
+All right. Do you have a specific email address, anyway?
 
 [01:43:06] Brendan Cook:  
 We do. It's G-I-S, G-I-S at `ghostpix.com`.
@@ -2156,16 +2162,19 @@ Yes.
 And it says, the man said, "I ain't ever seen anything that can compare to this."
 
 [01:53:50] Art Bell:  
-But all right, so it usually then comes in relatively either single words, two words, or at the most a sentence.
+But all right, so it usually then comes in relatively either single words, two words, or at the most a sentence. That's generally true?
 
-[01:53:57] Barbara McBeath:  
-That's generally true. Yes.
+[01:53:58] Brendan Cook:  
+Yes.
 
 [01:53:59] Art Bell:  
 Then that must mean that it takes a great amount of energy or effort or whatever is expended to get it from there to here.
 
-[01:54:07] Barbara McBeath:  
-Exactly. I believe it is. You know, and we need scientific explanation for these things. I would love to see mainstream science recognize that there is something here and do some good scientific research. We're very limited on our funds because we fund ourselves.
+[01:54:07] Brendan Cook:  
+Exactly.
+
+[01:54:08] Barbara McBeath:  
+I believe it is. You know, and we need scientific explanation for these things. I would love to see mainstream science recognize that there is something here and do some good scientific research. We're very limited on our funds because we fund ourselves.
 
 [01:54:31] Art Bell:  
 Right.

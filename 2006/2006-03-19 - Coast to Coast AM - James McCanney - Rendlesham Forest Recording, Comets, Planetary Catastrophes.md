@@ -740,7 +740,19 @@ And we believe it.
 But there's still sufficient doubt about whether it actually went by,
 
 [00:48:02] James McCanney:  
-Right? Even though we have photos, we can deny them at a later date. So it's amazing they have. In fact, the point is they haven't found any water or ice of any kind on a comet nucleus. And
+Right? Even though we have photos, we can deny them at a later date. So-
+
+[00:48:11] Art Bell:  
+So-
+
+[00:48:12] James McCanney:  
+It's amazing, they have- In fact, the point is they haven't found any water or ice of any kind
+
+[00:48:18] Art Bell:  
+Hmm.
+
+[00:48:18] James McCanney:  
+On a comet nucleus. And
 
 [00:48:20] Art Bell:  
 Isn't that embarrassing?
@@ -791,9 +803,13 @@ Somewhat yeah
 Data. But ultimately, when it was released, the comet nucleus was too hot to support water, and they actually had to make that statement that the temperature of the nucleus in outer space was so hot that water in any form could not exist on that nucleus.
 
 [00:51:36] Art Bell:  
-Well, now that seems like a smoking gun.
+Well, now that seems like a-
 
-Well, it seems like something a choking gun is what I'd call it. I mean, didn't they choke when they had to say that?
+[00:51:42] James McCanney:  
+A smoking gun?
+
+[00:51:43] Art Bell:  
+Well, it seems like something, a choking gun is what I'd call it. I mean, didn't they choke when they had to say that?
 
 [00:51:50] James McCanney:  
 Well, yes. And then the spectrometer data, which actually got to view the whole nucleus over the course of the passage, was able to identify. It examined the entire surface. Only twenty-five one-thousandths of 1% of the nucleus-that's a small amount-had any trace of water at all.

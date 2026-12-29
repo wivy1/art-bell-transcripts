@@ -578,7 +578,7 @@ And my clients included a company pension plan, a couple of endowment foundation
 Yeah, big time.
 
 [00:47:36] Benjamin Baruch:  
-This was big time, and I was relatively new in this role. I had planned my entire career towards becoming a professional money manager, and
+This was big time, and I was relatively new in this role. I had planned my entire career towards becoming a professional money manager, and had been-
 
 [00:47:49] Art Bell:  
 But that is though what you do though you take their money and you decide where to invest it right.
@@ -781,7 +781,13 @@ Absolutely, yes.
 Well, for one very good reason, I had previously prayed about business matters and had, in fact, heard God answer me about issues relative to my business.
 
 [00:54:42] Art Bell:  
-All right. Is it worth asking how God responded to you? Is it just a resounding feeling of?
+All right. Is it worth asking how God responded to you?
+
+[00:54:47] Benjamin Baruch:  
+Sure.
+
+[00:54:47] Art Bell:  
+Is it just a resounding feeling of-
 
 [00:54:50] Benjamin Baruch:  
 No, I can answer your question.
@@ -1188,13 +1194,13 @@ I believe, yeah, that's correct. The larger apocalypse is
 Is going to happen anyway.
 
 [01:17:42] Benjamin Baruch:  
-Is going to happen whether we individually are judged in that or whether we are among the few that are counted worthy to escape is a function of how we behave and how we respond.
+Is going to happen. Whether we individually are judged in that or whether we are among the few that are counted worthy to escape is a function of how we behave and how we respond.
 
 [01:17:58] Art Bell:  
-So
+Um.
 
 [01:17:59] Benjamin Baruch:  
-It's not without hope, and
+So it's not without hope, and
 
 [01:18:01] Art Bell:  
 All right. Exactly what is going to happen?
@@ -2938,10 +2944,10 @@ But we are still left with the dilemma of reality.
 On, is there a way to ask this? How frequently do you have an opportunity to converse with God?
 
 [02:49:32] Benjamin Baruch:  
-I have been able to hear from Him on some occasions, on a daily basis, and at other times I've spent years without hearing a word.
+I have been able to hear from Him on some occasions, on a daily basis, and at other times I've spent years without hearing a word. So it kind of comes and goes.
 
-[02:49:44] Art Bell:  
-So it kind of comes and goes. How do you and how do you interpret those long absences without word? Do you begin to doubt? Do you begin to question ever your own sanity?
+[02:49:47] Art Bell:  
+How do you and how do you interpret those long absences without word? Do you begin to doubt? Do you begin to question ever your own sanity?
 
 [02:49:59] Benjamin Baruch:  
 Well, no, no. I don't question my sanity, and I don't doubt God or His word. But I do feel a whole lot better when He's talking to me than when it's all quiet for years at a time.

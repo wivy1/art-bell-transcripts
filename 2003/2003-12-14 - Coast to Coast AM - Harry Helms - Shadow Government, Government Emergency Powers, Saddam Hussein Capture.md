@@ -143,7 +143,13 @@ Absolutely. I mean, you've got a tremendous point there. Even though last night 
 Yeah.
 
 [00:11:22] Art Bell:  
-Yeah. But that didn't happen, so he's alive now. And so you think best tried and then in jail?
+Yeah.
+
+[00:11:22] Caller 3 (Wade):  
+Yeah.
+
+[00:11:22] Art Bell:  
+But that didn't happen, so he's alive now. And so you think best tried and then in jail?
 
 [00:11:30] Caller 3 (Wade):  
 Well, I think he. Well, since these boys are already gone, it probably wouldn't hurt to take care of him as well. But
@@ -599,16 +605,16 @@ Ah, thank you. Great to be here. Where are you?
 I'm in on I-5 heading north, and I listen to 640 in L.A.
 
 [00:31:29] Art Bell:  
-All right. That's KFI, of course, the mighty one.
+All right. That's KFI, of course, the mighty one in L.A.
 
 [00:31:32] Caller 13:  
-KFI, the big one. Yeah,
+KFI, the big one. Yeah.
 
 [00:31:33] Art Bell:  
 Yes, sir.
 
 [00:31:34] Caller 13:  
-On the Saddam Hussein thing, I think he ought to be tried in Iraq. But I think each one of the tribes, the Shiite tribes, the Kurdish tribes ought to send a representative, and he ought to be able to face each one of those tribes that he attacked and did these dastardly attacks to, and have them judge him.
+Say, on the Saddam Hussein thing, I think he ought to be tried in Iraq. But I think each one of the tribes, the Shiite tribes, the Kurdish tribes ought to send a representative, and he ought to be able to face each one of those tribes that he attacked and did these dastardly attacks to, and have them judge him.
 
 [00:31:55] Art Bell:  
 I think that's a superb idea. Do you think this administration, as I asked the last caller, will have the sense to recognize that that is the way to do this, or some form of it, as opposed to some great international war crimes? Crimes.
@@ -1496,10 +1502,10 @@ Yes.
 A brainchild of Admiral John Poindexter, also a Iran-Contra fiend. It would have gathered such information as your prescription drug records. It would have gathered such information as which movies you rent from major movie rental outlets.
 
 [01:35:56] Art Bell:  
-Books you read at the library. Yeah.
+Books you read at the library, maybe.
 
 [01:35:58] Harry Helms:  
-So I'd like to know how, for example, knowing that you have a certain medicine for high blood pressure, or that you prefer to watch Kung Fu flicks, how this ties into preventing terrorism? Well, I fail to see the link, and I see the potential for abuse.
+Yes. So I'd like to know how, for example, knowing that you have a certain medicine for high blood pressure, or that you prefer to watch Kung Fu flicks, how this ties into preventing terrorism? Well, I fail to see the link, and I see the potential for abuse.
 
 [01:36:15] Art Bell:  
 Okay, I'm going to have to continue as the devil. It doesn't, Harry, is the answer, and all of that information would be completely useless and irrelevant from the point of view of trying to stop an act of terrorism. However, it may just be that one piece of information, one email sent, one I don't know communication, one telephone call, one something could stop another bunch of airplanes from bumping into buildings real hard, and maybe it could, Harry. You can't deny that fact. It might, and so where and how do we draw that line about what our government can and can't listen to in our defense? They are here supposedly for our welfare, safety.

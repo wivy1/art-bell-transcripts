@@ -530,7 +530,13 @@ Well, that that he that six hours on his end, one hour on our end.
 Well, for that reason, I try not to bother him unless it's something important. There's been television shows that wanted me to prove it, you know, and I've done it on the air. Than taking someone just out of the camera crew, show it can be done.
 
 [00:48:06] Art Bell:  
-Oh, you mean and putting them under and yeah, and content. Oh my,
+Oh, you mean and putting them under and-
+
+[00:48:09] Dolores Cannon:  
+Yeah, and contacting him.
+
+[00:48:10] Art Bell:  
+Doing the conta- Oh my.
 
 [00:48:11] Dolores Cannon:  
 Yeah, we have done this on the air. I've done it for different shows and things, but that's not the idea. You don't want to turn this into something like that.
@@ -1424,7 +1430,13 @@ But they were on the Gulf side. This one, I guess NASA is on the ocean side, I b
 NASA is on the eastern side of Florida.
 
 [01:38:50] Dolores Cannon:  
-Yeah, that would be on the Atlantic side.
+Yeah, that would be on the-
+
+[01:38:51] Art Bell:  
+The eastern coast.
+
+[01:38:51] Dolores Cannon:  
+On the Atlantic side.
 
 [01:38:52] Art Bell:  
 That's correct. Yes.

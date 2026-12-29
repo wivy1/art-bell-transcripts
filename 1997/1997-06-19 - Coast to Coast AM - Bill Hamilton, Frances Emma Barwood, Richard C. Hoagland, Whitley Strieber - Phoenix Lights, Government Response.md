@@ -47,10 +47,22 @@ Yeah.
 That's all over CNN right now.
 
 [00:10:18] Bill Hamilton:  
-Yeah, that is, that, that is correct. There were some of the witnesses could discern a solid object, especially the triangular object. But there was also an object that resembled, like one witness said, a carpenter's square, a boomerang type shaped object.
+Yeah, that is, that, that is correct. There were some of the witnesses could discern a solid object, especially the triangular object. But there was also an object that resembled, like one witness said, a carpenter's square.
+
+[00:10:35] Art Bell:  
+Mm-hmm.
+
+[00:10:36] Bill Hamilton:  
+A boomerang type shaped object.
 
 [00:10:38] Art Bell:  
-Boomerang, yes. And all right, so you got the footage. Is that footage that you got generally what is being nationally run all over the place now?
+Boomerang, yes.
+
+[00:10:40] Bill Hamilton:  
+And, um-
+
+[00:10:41] Art Bell:  
+All right, so you got the footage. Is that footage that you got generally what is being nationally run all over the place now?
 
 [00:10:51] Bill Hamilton:  
 Our footage is being run, and another man's footage, Mike Krzyston's footage. He took videotape from Moon Valley, overlooking Phoenix, and that's where you see this arc of light that appears above the city lights. It's very dramatic footage.
@@ -80,10 +92,16 @@ Yes.
 And it's there, and it's going to be shown tonight.
 
 [00:12:36] Art Bell:  
-Yes, I understand all that, but this synchronicity of all the mass media seems beyond reason and beyond chance. At any rate, you called me earlier this evening.
+Yes, I understand all that, but this synchronicity of all the mass media seems beyond reason and beyond chance. At any rate, you called-
+
+[00:12:49] Bill Hamilton:  
+Ye-
+
+[00:12:50] Art Bell:  
+You called me earlier this evening.
 
 [00:12:51] Bill Hamilton:  
-Yeah.
+Yes.
 
 [00:12:52] Art Bell:  
 And relate to the audience, please, what you told me. Just tell them what you told me.
@@ -203,10 +221,16 @@ But then some of the others have been on the other show, so it's been kind of th
 Okay, let me read you yet another fax I've got that will set this up. At 12:30 this afternoon, the governor of Arizona called a press conference, said that he's going to call for an official investigation of the lights over Phoenix, said that he was going to get to the bottom of it since it's now making a stir in the media nationwide. At five o'clock, he called another conference. This time, he said it was all a joke, and that the press is taking all of this too seriously. At the conference, he had someone who was all dressed up as an alien, and the faxer simply says, "Frances, who in the hell got to him in that five-hour period?"
 
 [00:26:10] Frances Barwood:  
-Well, that's kind of an interesting question. I'll tell you, I started getting phone calls a little bit after the press conference, which was carried live on the TV stations, because apparently everybody thought that something had really occurred that he found out about. And the people that started calling me were very upset when they realized it was a joke.
+Well, that's kind of an interesting question. I'll tell you, I started getting phone calls a little bit after the press conference, which was carried live on the TV stations, because apparently everybody thought that something had really occurred that he found out about. And the people that started calling me were very upset when they realized it was a joke. And-
 
 [00:26:37] Art Bell:  
-And you're in politics, Frances. He's in politics, and you know Governor Symington's history probably better than the rest of us. How would you characterize this man? Is this a man who would do what he did today?
+You're in politics, Frances.
+
+[00:26:38] Frances Barwood:  
+Yes.
+
+[00:26:39] Art Bell:  
+He's in politics, and you know Governor Symington's history probably better than the rest of us. How would you characterize this man? Is this a man who would do what he did today?
 
 [00:26:55] Frances Barwood:  
 This is really quite out of character for Fife. I've known him for a while, and he is just a kind of a common sense and logic type person. He is not a jokester, and he, you know, is somebody that you can sit down and talk with and will be sincere about things.
@@ -683,10 +707,16 @@ Yes,
 Lost in dim memory now, except for a spate of news coverage in the last 24 hours. I said, "I wonder about Phoenix," and that, of course, got me thinking about the meaning of Phoenix. Which, of course, suddenly, you know, you get hit between the eyes. For God's sake, Phoenix is one of two American cities which are tied in to this whole Egyptian mythos. Do you know the other one?
 
 [01:04:20] Art Bell:  
-Washington D.C.
+Washington D.C.?
 
 [01:04:21] Richard C. Hoagland:  
-No, no, Memphis, Tennessee.
+No.
+
+[01:04:22] Art Bell:  
+No?
+
+[01:04:22] Richard C. Hoagland:  
+Memphis, Tennessee.
 
 [01:04:24] Art Bell:  
 Memphis, no kidding.
@@ -1360,7 +1390,7 @@ Sure.
 [02:21:54] Art Bell:  
 Are you confident about your water supply down there?
 
-[02:21:57] Keith Rowland:  
+[02:22:00] Keith Rowland:  
 Don't drink the water.
 
 [02:22:01] Art Bell:  
